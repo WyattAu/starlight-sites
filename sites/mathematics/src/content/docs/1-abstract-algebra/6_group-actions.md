@@ -143,7 +143,7 @@ is abelian, contradicting $|Z(G)| = p$. Thus $|Z(G)| = p^2$ and $G$ is abelian. 
 
 ## Intuition
 
-Group actions describe how symmetry groups interact with sets. A group acts on a set by assigning to each group element a permutation of the set, subject to compatibility conditions. The orbit of an element is the set of all positions reachable by the group action, while the stabiliser is the subgroup that fixes that element. The orbit-stabilizer theorem links these quantities: the size of the orbit equals the index of the stabiliser, relating local symmetry to global structure. Burnside's lemma counts orbits by averaging fixed points, turning a potentially difficult enumeration into a manageable computation. These tools appear throughout mathematics, from counting colourings of objects to classifying crystal structures.
+Group actions describe how symmetry groups interact with sets. A group acts on a set by assigning to each group element a [permutation](/glossary/) of the set, subject to compatibility conditions. The orbit of an element is the set of all positions reachable by the group action, while the stabiliser is the subgroup that fixes that element. The orbit-stabilizer theorem links these quantities: the size of the orbit equals the index of the stabiliser, relating local symmetry to global structure. Burnside's lemma counts orbits by averaging fixed points, turning a potentially difficult enumeration into a manageable computation. These tools appear throughout mathematics, from counting colourings of objects to classifying crystal structures.
 
 ### 6.7 Common Pitfalls
 

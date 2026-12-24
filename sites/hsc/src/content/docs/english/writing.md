@@ -176,7 +176,7 @@ Writing is a transferable skill essential for academic success, professional com
 
 ### Mistake 1: Telling emotions instead of showing them through action
 
-In creative writing, "She was sad" is weak compared to "She stared at the empty chair, her coffee growing cold." The HSC marking criteria reward "showing" over "telling." Instead of stating emotions directly, convey them through physical actions, dialogue, sensory details, and environmental cues. This creates vivid, immersive writing that demonstrates technical skill.
+In creative writing, "She was sad" is weak compared to "She stared at the empty chair, her coffee growing cold." The HSC [marking criteria](/glossary/) reward "showing" over "telling." Instead of stating emotions directly, convey them through physical actions, dialogue, sensory details, and environmental cues. This creates vivid, immersive writing that demonstrates technical skill.
 
 ### Mistake 2: Using vague language instead of specific concrete details
 
@@ -199,4 +199,4 @@ Writing is fundamentally about communication, translating the thoughts in your h
 
 The different modes of writing, creative, persuasive, analytical, are really just variations on the same skill: controlling the reader's experience. In creative writing, you're creating a vivid mental movie. In persuasive writing, you're guiding someone toward a conclusion while making them feel it was their own idea. In analytical writing, you're demonstrating that you can see beneath the surface of a text. The common thread is that you're always making deliberate choices about what to include, what to emphasise, and what tone to strike. Every sentence should serve a purpose, if it doesn't advance your argument or develop your narrative, it's working against you.
 
-For HSC English specifically, the marking criteria reward precision and sophistication. A Band 6 response doesn't just identify techniques, it explains how they create meaning in context. The difference between "the author uses metaphor" and "the author's extended metaphor of decay mirrors the protagonist's psychological deterioration" is the difference between describing and analysing. Train yourself to close the loop: every observation about technique must connect back to theme, character, or the composer's purpose.
+For HSC English specifically, the marking criteria reward precision and sophistication. A [Band 6](/glossary/) response doesn't just identify techniques, it explains how they create meaning in context. The difference between "the author uses metaphor" and "the author's extended metaphor of decay mirrors the protagonist's psychological deterioration" is the difference between describing and analysing. Train yourself to close the loop: every observation about technique must connect back to theme, character, or the composer's purpose.

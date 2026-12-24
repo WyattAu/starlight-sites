@@ -29,7 +29,7 @@ patterns and their implications.
 ## 5.1 Raw `new`/`delete` vs Smart Pointers
 
 Never write raw `delete` in application code. Every `new` should be immediately wrapped in a smart
-Pointer or managed by a container:
+[Pointer](/glossary/) or managed by a container:
 
 ```cpp
 // Bad
@@ -45,7 +45,7 @@ auto obj = std::make_unique<Widget>();
 
 ## 5.2 `std::make_unique` vs `new` in Expressions, Exception Safety
 
-Consider a function call where the argument evaluation order matters:
+Consider a [function](/glossary/) call where the argument evaluation order matters:
 
 ```cpp
 void process(std::unique_ptr<Widget> w, int compute_risk());
@@ -60,15 +60,15 @@ process(std::make_unique<Widget>(), compute_risk());
 ```
 
 :::note
-Order [N4950 S7.6.1.9]. If `compute_risk()` is evaluated before the `unique_ptr` constructor, and it
-Throws, the `new Widget()` allocation is leaked. `make_unique` eliminates this class of bug
+Order [N4950 S7.6.1.9]. If `compute_risk()` is evaluated before the `unique_ptr` [constructor](/glossary/), and it
+Throws, the `new Widget()` allocation is leaked. `make_unique` eliminates this [class](/glossary/) of bug
 Entirely.
 :::
 
 ## 5.3 `shared_ptr` Overuse and Reference Cycles
 
 `shared_ptr` should not be the default ownership model. Its overhead is substantial and its
-Reference cycles are insidious leaks that tools like AddressSanitizer may not detect (the memory is
+[Reference](/glossary/) cycles are insidious leaks that tools like AddressSanitizer may not detect (the memory is
 Still reachable via the cycle).
 
 **Guidelines:**
@@ -81,7 +81,7 @@ Still reachable via the cycle).
 ## 5.4 Aliasing Constructor of `shared_ptr`
 
 The aliasing constructor of `shared_ptr` creates a `shared_ptr` that shares ownership with another
-`shared_ptr` but points to a different object:
+`shared_ptr` but points to a different [object](/glossary/):
 
 ```cpp
 #include <memory>
@@ -144,10 +144,10 @@ void write_to_file(const char* path) {
 
 **Claim:** A stateless deleter (empty class) adds zero size overhead to `std::unique_ptr`.
 
-**Argument:** `std::unique_ptr&lt;T, D&gt;` is specified as a class template containing a data
+**Argument:** `std::unique_ptr&lt;T, D&gt;` is specified as a [class template](/glossary/) containing a data
 Member of type `D` [N4950 S20.11.1.2.1]. When `D` is an empty class (no non-static data members, no
 Virtual functions, no base classes with non-zero size), the Empty Base Optimization (EBO) allows the
-Compiler to make `D` a zero-size base class of the internal compressed pair, rather than a member.
+[Compiler](/glossary/) to make `D` a zero-size base class of the internal compressed pair, rather than a member.
 
 **Formal statement from the standard:** The specification requires that
 `sizeof(unique_ptr&lt;T, D&gt;)` equals `sizeof(T*)` when `D` is an empty class with a specific
@@ -224,12 +224,12 @@ void use_dynamic_lib() {
 
 :::note
 Different lambda deleters (even lexically identical lambdas) are incompatible types [N4950
-S20.11.1.2.1]. Use `decltype` or a named functor if you need a shared type across translation units.
+S20.11.1.2.1]. Use `decltype` or a named [functor](/glossary/) if you need a shared type across translation units.
 :::
 
 #### Lambda Capture Implications on Deleter Type and Storage
 
-The capture list of a lambda directly determines whether the deleter is stateless (zero-overhead via
+The capture [list](/glossary/) of a lambda directly determines whether the deleter is stateless (zero-overhead via
 EBO) or stateful (adds `sizeof(captures)` to the `unique_ptr`):
 
 ```cpp
@@ -278,7 +278,7 @@ int main() {
 </div>
 
 :::caution
-Outlive the `unique_ptr`. Since the deleter runs in the `unique_ptr` destructor, which runs when the
+Outlive the `unique_ptr`. Since the deleter runs in the `unique_ptr` [destructor](/glossary/), which runs when the
 `unique_ptr` goes out of scope, any captured reference must refer to an object with equal or greater
 Scope. This is easy to violate in practice, prefer capturing by value.
 :::
@@ -314,7 +314,7 @@ void process_buffer() {
 
 ### 5.5.4 Array Deleters
 
-When `std::unique_ptr` manages an array, the default deleter calls `delete[]`. But if the array was
+When `std::unique_ptr` manages an [array](/glossary/), the default deleter calls `delete[]`. But if the array was
 Allocated with a custom allocator, you need a custom array deleter:
 
 ```cpp
@@ -529,7 +529,7 @@ Controller::~Controller() = default;
 
 The C++ standard library containers are **allocator-aware**: they accept an allocator type as a
 Template parameter and propagate it through construction, copy, and move operations [N4950 S23.2.1].
-Custom allocators interact with smart pointer custom deleters in important ways.
+Custom allocators interact with [smart pointer](/glossary/) custom deleters in important ways.
 
 When a container uses a custom allocator, elements are allocated and deallocated through that
 Allocator. If you extract a raw pointer from a container element and wrap it in a smart pointer, the
@@ -584,7 +584,7 @@ deleter is a template parameter.
 
 ### Implementation Sketch
 
-The control block uses a virtual function table (or equivalent) to dispatch the deleter call:
+The control block uses a [virtual function](/glossary/) table (or equivalent) to dispatch the deleter call:
 
 ```cpp
 #include <memory>
@@ -802,8 +802,8 @@ behavior. Always pass `std::default_delete<T[]>()` as the deleter, or use `std::
 which has the correct default.
 
 **Custom deleter exceptions.** If a custom deleter throws, the behavior depends on the smart pointer
-Type. For `unique_ptr`Throwing in the deleter causes `std::terminate` during stack unwinding (if The
-destructor is called during exception handling) or direct propagation (if called normally). For
+Type. For `unique_ptr`Throwing in the deleter causes `std::terminate` during [stack](/glossary/) unwinding (if The
+destructor is called during [exception](/glossary/) handling) or direct propagation (if called normally). For
 `shared_ptr`. The behavior is similarly dangerous. **Custom deleters must be `noexcept`.**
 
 **Function pointer deleter overhead.** A function pointer deleter adds 8 bytes to `unique_ptr` on

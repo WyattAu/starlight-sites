@@ -45,7 +45,7 @@ $$
 \hat{\mathbf{a}} = \frac{\mathbf{a}}{|\mathbf{a}|}
 $$
 
-A unit vector has magnitude 1. The standard unit vectors are
+A unit vector has magnitude 1. The standard unit [vectors](/glossary/) are
 $\mathbf{i} = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}$
 $\mathbf{j} = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}$
 $\mathbf{k} = \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
@@ -82,7 +82,7 @@ $$
 Scalar multiplication distributes over vector addition:
 $k(\mathbf{a} + \mathbf{b}) = k\mathbf{a} + k\mathbf{b}$.
 
-**Scalar Product (Dot Product):**
+**[Scalar Product](/glossary/) (Dot Product):**
 
 $$
 \mathbf{a} \cdot \mathbf{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = |\mathbf{a}||\mathbf{b}|\cos\theta
@@ -670,7 +670,7 @@ as columns.
 **Applications:**
 
 - Computing $A^k = PD^kP^{-1}$ is efficient because $D^k$ is trivial (just raise diagonal entries to
-  power $k$).
+  [power](/glossary/) $k$).
 - Solving systems of differential equations.
 
 ---

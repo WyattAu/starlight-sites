@@ -86,7 +86,7 @@ entire town.
 _Chronicle of a Death Foretold_ was immediately recognised as a masterwork of compressed narrative.
 Critics praised its structural ingenuity -- the way the inevitability of the murder is established
 in the very first sentence, and the remainder of the novel functions as an elaborate excavation of
-the mechanisms that produced this inevitability. The book has been adapted for film (1987, directed
+the mechanisms that produced this inevitability. The book has been adapted for [film](/glossary/) (1987, directed
 by Francesco Rosi), for the stage, and for opera, testament to its enduring power as a story. For IB
 English students, the novel is particularly valuable because it rewards close reading at every
 level: sentence, paragraph, chapter, and overall structure. It is a text that demands attention to
@@ -426,7 +426,7 @@ The tension between fate and free will is the novel's most persistent philosophi
 narrative structure -- which announces the murder in the first sentence and then spends the
 remainder of the text explaining how it came to pass -- creates a powerful sense of inevitability.
 Everything that happens seems to lead, with mechanical precision, to Santiago's death. The weather,
-The Bishop's visit, the coincidences of timing and geography -- all conspire to produce the outcome
+The Bishop's visit, the coincidences of timing and [geography](/glossary/) -- all conspire to produce the outcome
 that the title has already foretold.
 
 Yet this sense of inevitability is itself a product of the narrative's retrospective construction.
@@ -831,7 +831,7 @@ Testimony, the blending of journalistic and literary registers, and the incorpor
 Realist elements all reflect a distinctly Latin American mode of storytelling that resists the
 conventions of European realism. The novel is, in this sense, an assertion of cultural identity -- a
 demonstration that Latin American literature can address universal themes through forms that are
-specific to its own history and experience.
+specific to its own [history](/glossary/) and experience.
 
 ### Existentialist Reading: Absurdity of Fate, Authentic Existence
 

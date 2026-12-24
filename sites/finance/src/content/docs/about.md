@@ -14,7 +14,7 @@ description: "What this finance site is and the standard it holds itself to."
 </script>
 
 This site provides free, university-level finance notes in which the core arguments are proved.
-No-arbitrage arguments are written out completely; optimisation results are derived, not stated;
+No-[arbitrage](/glossary/) arguments are written out completely; optimisation results are derived, not stated;
 and every model says which frictions it ignores.
 
 ## The standard
@@ -26,7 +26,7 @@ failure, addressed rather than hidden.
 
 ## Prerequisites and company
 
-Probability through expectation and variance is the only mathematical prerequisite. The
+Probability through expectation and [variance](/glossary/) is the only mathematical prerequisite. The
 [economics site's](https://economics.wyattau.com) econometrics track is the empirical
 continuation, and the [mathematics site](https://mathematics.wyattau.com) covers the
 foundations both assume.
@@ -52,7 +52,7 @@ answers most often blur.
 ## The writing convention
 
 Definitions inline, arguments broken at their genuine moves, and cross-references that name what
-the referenced page proves. The static results (law of one price, parity, bounds) are separated
+the referenced page proves. The static results ([law of one price](/glossary/), parity, bounds) are separated
 cleanly from the equilibrium results (CAPM); pricing needs only no-arbitrage; equilibrium needs
 preferences and clearing; and the site keeps that boundary visible, because conflating the two
 is the most common confusion in the subject.
@@ -80,13 +80,13 @@ between them are maintained by tooling.
 
 ## How to report an error
 
-Anything that looks wrong; a replication step, a bound, a definition; is worth reporting. The
+Anything that looks wrong; a [replication](/glossary/) step, a bound, a definition; is worth reporting. The
 fix lands with the correction recorded, and a page that needs repeated patches gets a rewrite,
 because repeated patches mean the structure is wrong rather than the sentences.
 
 ## The level in one paragraph
 
-The level is the university asset-pricing sequence: present value done properly, mean--variance
+The level is the university asset-pricing sequence: [present value](/glossary/) done properly, mean--variance
 from the Lagrangian, the CAPM from clearing, the binomial model with the replication proof. That
 sequence is the spine of the subject; the pages are its complete arguments, with the empirical
 and institutional layers named as theirs.

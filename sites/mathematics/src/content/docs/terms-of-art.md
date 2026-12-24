@@ -19,7 +19,7 @@ Mathematics has a technical vocabulary that school never defines; not because
 the terms are advanced, but because school mathematics never asks you to *prove*
 anything, and these terms are the language of proof. "Without loss of
 generality" appears 144 times across this site; "if and only if" 87 times; "up
-to isomorphism" 8 times. A reader who does not know what they mean will be lost: not because the mathematics is hard, but because the *English* is.
+to isomorphism" 8 times. A reader who does not know what they [mean](/glossary/) will be lost: not because the mathematics is hard, but because the *English* is.
 
 This page defines each term precisely, with examples of correct and incorrect
 use, so no reader is lost by vocabulary alone. The terms are ordered by how
@@ -72,7 +72,7 @@ argument, and neither implies the other. The most common place this goes wrong
 is in "characterise" problems: "characterise the open sets" means prove both
 directions.
 
-**Synonym.** "Exactly when" (16 uses); "the series converges exactly when
+**Synonym.** "Exactly when" (16 uses); "the [series](/glossary/) converges exactly when
 $a_n \to 0$" is the same claim.
 
 ### 1.2 Hence / therefore / thus / it follows that (67 + uses)
@@ -83,7 +83,7 @@ British-influenced writing and "therefore" in American.
 
 **Why the page bothers to define these.** Because they are not
 interchangeable with "and then": each one is a *claim* that the implication is
-justified, not merely that two statements appear in sequence. If the
+justified, not merely that two statements appear in [sequence](/glossary/). If the
 implication is not justified, the word is a lie.
 
 ### 1.3 Arbitrary (45 uses)
@@ -97,7 +97,7 @@ properties.
 
 **Common error.** Using "arbitrary" when you mean "random." "Arbitrary" means
 *you have no control over which element*; it is a statement of universality.
-"Random" means a probability distribution is involved. In a proof, "arbitrary"
+"Random" means a [probability](/glossary/) distribution is involved. In a proof, "arbitrary"
 is a deterministic claim about all elements; "random" would change the
 mathematics.
 
@@ -115,7 +115,7 @@ directions hold and the characterisation is complete.
 arbitrary choices; the same in every equivalent construction, for every
 mathematician, independent of coordinates, bases, or conventions.
 
-**Correct use.** "The canonical map $V \to V^{**}$"; the map $v \mapsto (\varphi \mapsto \varphi(v))$ requires no basis or choice; it is defined for
+**Correct use.** "The canonical map $V \to V^{**}$"; the map $v \mapsto (\varphi \mapsto \varphi(v))$ requires no [basis](/glossary/) or choice; it is defined for
 every $v$ and is the *same* map regardless of how you think about $V$.
 
 **Common error.** Using "canonical" when you mean "natural" or "standard."
@@ -130,9 +130,9 @@ that are not canonical.
 cannot have $Q$ without $P$). $P$ is **sufficient** for $Q$ means $P \Rightarrow Q$. $P$ is **necessary and sufficient** for $Q$ means both, which is the same
 as "if and only if."
 
-**Correct use.** "For a matrix to be invertible, it is necessary that
+**Correct use.** "For a [matrix](/glossary/) to be invertible, it is necessary that
 $\det \neq 0$ (invertible matrices have nonzero determinants) and sufficient
-that $\det \neq 0$ (by the adjugate formula); so a nonzero determinant is
+that $\det \neq 0$ (by the adjugate formula); so a nonzero [determinant](/glossary/) is
 necessary and sufficient." The two directions come from different arguments;
 the theorem packages them.
 
@@ -162,7 +162,7 @@ $\mathbb{Z}/n$ is well-defined, but defining $[a] \times [b] = [ab] \bmod {n+1}$
 **Definition.** A property holds **almost everywhere** (a.e.) if the set where
 it fails has measure zero.
 
-**Correct use.** "The function $f$ is continuous a.e." means the set of
+**Correct use.** "The [function](/glossary/) $f$ is continuous a.e." means the set of
 discontinuities has Lebesgue measure zero; it can still be infinite, dense,
 or uncountable, as long as its measure is zero.
 
@@ -192,10 +192,10 @@ Each phrase means something different, and conflating them is an error.
 ### 1.10 Degenerate / nontrivial (7 + 6 uses)
 
 **Definition.** A **degenerate** case is one where the usual hypotheses collapse
-to something trivial; a triangle with zero area, a vector space of dimension
+to something trivial; a triangle with zero area, a [vector space](/glossary/) of dimension
 zero, a group of order one. A **nontrivial** case is the opposite.
 
-**Correct use.** "Assume $V$ is a nontrivial vector space" excludes $V = {0}$. "The degenerate case $\theta = 0$" is where the formula simplifies to
+**Correct use.** "Assume $V$ is a nontrivial [vector](/glossary/) space" excludes $V = {0}$. "The degenerate case $\theta = 0$" is where the formula simplifies to
 something vacuous.
 
 **Why they are excluded.** Degenerate cases often require separate arguments
@@ -292,7 +292,7 @@ is the most common error in analysis proofs.
 - **Almost everywhere**; see §1.8.
 - **Uniformly**; the bound does not depend on the point (unlike pointwise).
 - **Dominated**; bounded by an integrable function, licensing dominated
-  convergence.
+  [convergence](/glossary/).
 - **Compactly supported**; nonzero only on a compact set.
 
 ### 4.2 Algebra

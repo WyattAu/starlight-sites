@@ -272,7 +272,7 @@ suspend fun main() = withContext(RequestId("abc-123")) { processRequest() }
 
 ### ThreadLocal
 
-`ThreadLocal` values do not propagate across thread switches in coroutines. Use `asContextElement`
+`ThreadLocal` values do not propagate across thread switches in [coroutines](/glossary/). Use `asContextElement`
 to bridge them:
 
 ```kotlin

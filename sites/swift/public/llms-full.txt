@@ -21,7 +21,7 @@ URL: https://swift.wyattau.com/00-intro/swift-intro/
 
 ## What Is Swift?
 
-Swift is a **general-purpose, compiled programming language** developed by Apple for building
+[Swift](/glossary/) is a **general-purpose, compiled programming language** developed by Apple for building
 applications across all Apple platforms -- iOS, iPadOS, macOS, watchOS, tvOS, and visionOS. It was
 designed to be safe, fast, and expressive, replacing Objective-C as the primary language for Apple
 ecosystem development.
@@ -43,14 +43,14 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - `guard` statement for early exits
 - `error handling` with `throw`, `try`, `catch`
-- Protocol extensions with default implementations
+- [Protocol](/glossary/) extensions with default implementations
 - `defer` statement for cleanup
 - Availability checking with `@available`
 
 ### Swift 3.0 (2016)
 
 - Major syntax changes to improve consistency and readability
-- Renamed parameter labels became first-class citizens
+- Renamed parameter labels became first-[class](/glossary/) citizens
 - `#keyPath` for type-safe key paths
 - Swift on Linux (open source release)
 - API Design Guidelines established
@@ -59,7 +59,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - `Codable` protocol for JSON and plist serialisation
 - `String` became a `Collection` of `Character`
-- Multi-line string literals
+- [Multi-line string](/glossary/) literals
 - Improved `keypaths` with `\.` syntax
 
 ### Swift 5.0 (2019)
@@ -98,7 +98,7 @@ development on platforms beyond Apple, including Linux and Windows.
 | Type system       | Strong, safe | Dynamic     | Gradual       | Strong      |
 | Memory management | ARC          | GC          | GC            | Ownership   |
 | Compilation       | Compiled     | Interpreted | Compiled (JS) | Compiled    |
-| Concurrency       | async/await  | async/await | async/await   | async/await |
+| Concurrency       | [async/await](/glossary/)  | async/await | async/await   | async/await |
 | Primary domain    | Apple        | General     | Web           | Systems     |
 | Null safety       | Optionals    | None        | Union/null    | Option      |
 
@@ -108,7 +108,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 ### Installing Xcode
 
-Xcode is the primary IDE for Swift development on Apple platforms. It includes the Swift compiler,
+[Xcode](/glossary/) is the primary IDE for Swift development on Apple platforms. It includes the [Swift compiler](/glossary/),
 Interface Builder, Instruments for profiling, and the iOS/macOS simulators.
 
 1. Download Xcode from the Mac App Store or developer.apple.com
@@ -129,7 +129,7 @@ creating a full project.
 
 **In Xcode:**
 
-1. File > New > Playground
+1. File > New > [Playground](/glossary/)
 2. Choose "Blank" for a general playground
 3. Write code and see results instantly in the sidebar
 
@@ -137,7 +137,7 @@ creating a full project.
 
 - Download from the App Store
 - Interactive tutorials and coding challenges built in
-- Supports SwiftUI for real-time UI preview
+- Supports [SwiftUI](/glossary/) for real-time UI preview
 
 ```swift
 // Swift Playground example
@@ -357,7 +357,7 @@ struct ContentView: View {
 Swift eliminates entire categories of bugs at compile time:
 
 - **No null pointer dereference** -- optionals force you to handle the absence of values
-- **No buffer overflow** -- array bounds are always checked
+- **No buffer overflow** -- [array](/glossary/) bounds are always checked
 - **No uninitialized variables** -- all variables must be initialised before use
 - **No integer overflow by default** -- arithmetic operations trap on overflow
 - **Memory safety** -- ARC manages memory automatically; strong reference cycles are caught at
@@ -369,7 +369,7 @@ Swift matches or exceeds C++ performance in many benchmarks:
 
 - **LLVM backend** generates highly optimised native code
 - **Value semantics** for structs enable optimisations impossible with reference types
-- **Copy-on-write** for collections avoids unnecessary data copying
+- **[Copy-on-write](/glossary/)** for collections avoids unnecessary data copying
 - **Generic specialisation** eliminates the overhead of abstraction
 - **Whole-module optimisation** enables cross-function inlining
 
@@ -596,7 +596,7 @@ for input in testCases {
 // Error: 200 is outside the valid range
 ```
 
-**Solution:** Each `guard let` safely unwraps the optional, returning `nil` on failure. The function returns `Int?` to signal success or failure. The caller uses `if let` to handle only the valid case. No force-unwrapping (`!`) is used, so the code cannot crash at runtime.
+**Solution:** Each `guard let` safely unwraps the [optional](/glossary/), returning `nil` on failure. The function returns `Int?` to signal success or failure. The caller uses `if let` to handle only the valid case. No force-unwrapping (`!`) is used, so the code cannot crash at runtime.
 
 **Explanation:** Optionals replace null pointers. The compiler enforces that you handle the `nil` case before using the value. `guard let` is preferred over `if let` for early exits, keeping the happy path at the lowest indentation level. This pattern is fundamental to Swift's safety guarantees.
 
@@ -658,17 +658,17 @@ for item in items {
 
 ## Common Mistakes
 
-**Force unwrapping optionals with `!` instead of handling them safely.** Force unwrapping crashes the program if the optional is `nil`. Always use optional binding (`if let`, `guard let`), nil coalescing (`??`), or optional chaining (`?.`) to handle optionals safely. Force unwrap should only be used when you are absolutely certain the value exists.
+**Force unwrapping optionals with `!` instead of handling them safely.** Force unwrapping crashes the program if the optional is `nil`. Always use [optional binding](/glossary/) (`if let`, `guard let`), nil coalescing (`??`), or [optional chaining](/glossary/) (`?.`) to handle optionals safely. Force unwrap should only be used when you are absolutely certain the value exists.
 
-**Confusing value types (structs) with reference types (classes).** Structs are copied on assignment, while classes are shared by reference. Modifying a copy of a struct does not affect the original, but modifying an object through one class reference changes it for all references. This leads to unexpected behaviour when the wrong type is chosen.
+**Confusing value types (structs) with reference types (classes).** Structs are copied on assignment, while classes are shared by reference. Modifying a copy of a [struct](/glossary/) does not affect the original, but modifying an object through one class reference changes it for all references. This leads to unexpected behaviour when the wrong type is chosen.
 
-**Not handling errors with `try`.** Every throwing function call must be preceded by `try`, `try?`, or `try!`. Forgetting `try` causes a compilation error. Using `try?` silently converts errors to `nil`, which may hide bugs. Use `do/catch` for proper error handling when the error reason matters.
+**Not handling errors with `try`.** Every [throwing function](/glossary/) call must be preceded by `try`, `try?`, or `try!`. Forgetting `try` causes a compilation error. Using `try?` silently converts errors to `nil`, which may hide bugs. Use `do/catch` for proper error handling when the error reason matters.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
+- [Variables and Types](/01-basics/variables-and-types/) - Swift's [type inference](/glossary/) system and optionals that underpin safe coding
 - [Functions](/02-functions-closures/functions/) - How closures and function types enable functional programming patterns
-- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and reference type system for object-oriented design
+- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and [reference type](/glossary/) system for object-oriented design
 
 ## Basics
 
@@ -690,7 +690,7 @@ import Citations from '@components/Citations.astro'
 
 ## Variables and Constants
 
-Swift distinguishes between **variables** (mutable) and **constants** (immutable). Prefer `let` over
+[Swift](/glossary/) distinguishes between **variables** (mutable) and **constants** (immutable). Prefer `let` over
 `var` whenever the value does not need to change.
 
 ```swift
@@ -703,7 +703,7 @@ currentAttempt += 1             // OK
 
 ### Naming Conventions
 
-- Use **camelCase** for variables, functions, and enum cases
+- Use **camelCase** for variables, functions, and [enum](/glossary/) cases
 - Use **PascalCase** for types (classes, structs, enums, protocols)
 - Use descriptive names; avoid single-letter names except for loop indices
 - Prefer `is`, `has`, `should` prefixes for boolean properties
@@ -742,7 +742,7 @@ let largeNumber = 1_000_000        // Underscores for readability
 
 <div class="table-wrap">
 
-| Type     | Size (bits) | Range                                        |
+| Type     | Size (bits) | [Range](/glossary/)                                        |
 | -------- | ----------- | -------------------------------------------- |
 | `Int8`   | 8           | -128 to 127                                  |
 | `Int16`  | 16          | -32,768 to 32,767                            |
@@ -1355,7 +1355,7 @@ let handler: CompletionHandler = { result in
 
 ## Intuition
 
-Swift's type inference is like a smart assistant who figures out what you mean without you having to explain everything. When you write let x = 5, Swift knows x is an Int without you saying so. This is like a friend who understands your shorthand: you say grab the thing, and they know exactly which thing you mean.
+Swift's [type inference](/glossary/) is like a smart assistant who figures out what you mean without you having to explain everything. When you write let x = 5, Swift knows x is an Int without you saying so. This is like a friend who understands your shorthand: you say grab the thing, and they know exactly which thing you mean.
 
 Constants with let are like promises. Once you set a constant, you are promising not to change it. This is not just a suggestion; the compiler enforces it. Using let when you do not need to change a value is like writing a contract that prevents future accidents.
 
@@ -1363,7 +1363,7 @@ Constants with let are like promises. Once you set a constant, you are promising
 
 ### Example 1: Safe Optional Chain with Result
 
-**Problem:** Write a function that safely extracts a nested value from a dictionary of type `[String: Any]`, returning a `Result` type.
+**Problem:** Write a function that safely extracts a nested value from a [dictionary](/glossary/) of type `[String: Any]`, returning a `Result` type.
 
 ```swift
 func extractString(from dict: [String: Any], keyPath: String) -> Result<String, ExtractionError> {
@@ -1405,7 +1405,7 @@ case .failure(let error): print("Error: \(error)")
 // Name: Alice
 ```
 
-**Explanation:** The function splits the key path by "." and traverses nested dictionaries. Each cast to `[String: Any]` is guarded with optional binding. The `Result` type makes error handling explicit without exceptions.
+**Explanation:** The function splits the key path by "." and traverses nested dictionaries. Each cast to `[String: Any]` is guarded with [optional](/glossary/) binding. The `Result` type makes error handling explicit without exceptions.
 
 ---
 
@@ -1455,7 +1455,7 @@ print(onlyInFirst(listA, listB))     // [1, 2] (order may vary)
 
 ### Example 3: Enum-Driven UI State
 
-**Problem:** Model a view's loading state using an enum with associated values, then use pattern matching in SwiftUI.
+**Problem:** Model a view's loading state using an enum with associated values, then use pattern matching in [SwiftUI](/glossary/).
 
 ```swift
 enum LoadState<T> {
@@ -1497,7 +1497,7 @@ struct DataView: View {
 
 **Confusing `==` with `===`.** The `==` operator checks value equality (are the contents the same?), while `===` checks reference identity (are they the same object in memory?). For structs, `==` compares all stored properties. For classes, `==` compares values only if `Equatable` is conformed; `===` checks if two references point to the same instance.
 
-**Forgetting that Swift arrays are value types.** When you assign an array to a new variable, it is copied. Modifying the copy does not affect the original. This is different from Objective-C's `NSArray` which uses reference semantics. If you need shared mutable state, use a class or a reference wrapper.
+**Forgetting that Swift arrays are value types.** When you assign an [array](/glossary/) to a new variable, it is copied. Modifying the copy does not affect the original. This is different from Objective-C's `NSArray` which uses reference semantics. If you need shared mutable state, use a [class](/glossary/) or a reference wrapper.
 
 <Citations sources={[
   {title="The Swift Programming Language", author="Apple", year="2024", type="book", url="https://docs.swift.org/swift-book/"},
@@ -1507,7 +1507,7 @@ struct DataView: View {
 ## Cross-References
 
 - [Functions](/02-functions-closures/functions/) - How optionals integrate with function return types and error handling
-- [Error Handling](/04-advanced/error-handling/) - How try/try?/try! interact with optional types
+- [Error Handling](/04-advanced/error-handling/) - How try/[try?](/glossary/)/[try!](/glossary/) interact with optional types
 - [Classes and Structs](/03-oop/classes-and-structs/) - How value types and reference types affect variable semantics
 
 ## Functions-Closures
@@ -1528,8 +1528,8 @@ URL: https://swift.wyattau.com/02-functions-closures/functions/
 
 ## Functions
 
-Functions are self-contained blocks of code that perform a specific task. Swift functions are
-first-class citizens: they can be assigned to variables, passed as arguments, and returned from
+Functions are self-contained blocks of code that perform a specific task. [Swift](/glossary/) functions are
+first-[class](/glossary/) citizens: they can be assigned to variables, passed as arguments, and returned from
 other functions.
 
 ### Basic Syntax
@@ -1702,7 +1702,7 @@ let alphabetical = names.sorted(by: <)
 
 ### Trailing Closure Syntax
 
-When the last argument of a function is a closure, write it after the function call using trailing
+When the last argument of a function is a [closure](/glossary/), write it after the function call using trailing
 closure syntax.
 
 ```swift
@@ -1782,7 +1782,7 @@ class NetworkManager {
 ## Escaping Closures
 
 A closure is **non-escaping** by default, meaning it is executed before the function returns. An
-**escaping closure** is stored or executed after the function returns, requiring the `@escaping`
+**[escaping closure](/glossary/)** is stored or executed after the function returns, requiring the `@escaping`
 annotation.
 
 ```swift
@@ -1950,7 +1950,7 @@ let honours = students
 
 ## Property Wrappers
 
-Property wrappers encapsulate get/set logic in a reusable wrapper type. SwiftUI relies heavily on
+Property wrappers encapsulate get/set logic in a reusable wrapper type. [SwiftUI](/glossary/) relies heavily on
 property wrappers.
 
 ### Creating a Custom Property Wrapper
@@ -2201,9 +2201,9 @@ print(m[0, 1])  // 5.0
 
 ## Intuition
 
-Closures in Swift are like captured moments. A closure remembers the variables from the context where it was created, even after that context is gone. This is like a photograph that preserves not just the subject but the entire scene. The closure carries that scene with it wherever it goes.
+Closures in Swift are like captured moments. A closure remembers the variables from the context where it was created, even after that context is gone. This is like a photograph that preserves not just the subject but the entire [scene](/glossary/). The closure carries that scene with it wherever it goes.
 
-Trailing closure syntax is like putting the most important instruction last. When the last argument to a function is a closure, Swift lets you write it outside the parentheses. This makes the code read more logically, like saying I want to do this, and here is how.
+[Trailing closure](/glossary/) syntax is like putting the most important instruction last. When the last argument to a function is a closure, Swift lets you write it outside the parentheses. This makes the code read more logically, like saying I want to do this, and here is how.
 
 ## Worked Examples
 
@@ -2281,7 +2281,7 @@ let result = try await withRetry(maxAttempts: 3, initialDelay: 1.0, operation: {
 })
 ```
 
-**Explanation:** The function accepts `operation` as an `@escaping` closure because it is called asynchronously across `Task.sleep` boundaries. The optional `onRetry` closure provides a hook for logging or metrics without affecting retry logic. Exponential backoff doubles the delay after each failure.
+**Explanation:** The function accepts `operation` as an `@escaping` closure because it is called asynchronously across `Task.sleep` boundaries. The [optional](/glossary/) `onRetry` closure provides a hook for logging or metrics without affecting retry logic. Exponential backoff doubles the delay after each failure.
 
 ---
 
@@ -2385,14 +2385,14 @@ URL: https://swift.wyattau.com/03-oop/classes-and-structs/
 
 ## Classes vs Structs
 
-Swift provides both **classes** (reference types) and **structs** (value types). The choice between
+[Swift](/glossary/) provides both **classes** (reference types) and **structs** (value types). The choice between
 them is a fundamental design decision.
 
 <div class="table-wrap">
 
-| Feature         | Struct                      | Class                           |
+| Feature         | [Struct](/glossary/)                      | [Class](/glossary/)                           |
 | --------------- | --------------------------- | ------------------------------- |
-| Type            | Value type                  | Reference type                  |
+| Type            | [Value type](/glossary/)                  | [Reference type](/glossary/)                  |
 | Assignment      | Copied                      | Shared reference                |
 | Inheritance     | No                          | Yes                             |
 | Deinitialiser   | No                          | Yes (`deinit`)                  |
@@ -2735,7 +2735,7 @@ class ColoredShape: Shape {
 ## Protocols
 
 Protocols define a **blueprint of methods, properties, and requirements** that conforming types must
-implement. They are central to Swift's protocol-oriented programming paradigm.
+implement. They are central to Swift's [protocol](/glossary/)-oriented programming paradigm.
 
 ### Defining Protocols
 
@@ -3081,7 +3081,7 @@ unit4B = nil
 
 ### weak vs unowned
 
-- **`weak`**: Optional, reference can become nil at any time. Use when the referenced object might
+- **`weak`**: [Optional](/glossary/), reference can become nil at any time. Use when the referenced object might
   be deallocated before the reference.
 - **`unowned`**: Non-optional, reference is assumed to never become nil during its lifetime. Use
   when the referenced object outlives the reference. Accessing a deallocated `unowned` reference
@@ -3212,7 +3212,7 @@ struct APIClient {
 
 ### Example 2: Value Type with Copy-on-Write
 
-**Problem:** Implement a custom collection type that demonstrates copy-on-write semantics.
+**Problem:** Implement a custom collection type that demonstrates [copy-on-write](/glossary/) semantics.
 
 ```swift
 struct UniqueCollection<Element: Equatable> {
@@ -3249,7 +3249,7 @@ print(a.count)  // 4
 print(b.count)  // 3 (unchanged)
 ```
 
-**Explanation:** `isKnownUniquelyReferenced` checks if the underlying array has only one reference. If so, mutation is done in-place. If shared, a copy is made first. This gives value type semantics with efficient sharing, similar to Swift's standard library collections.
+**Explanation:** `isKnownUniquelyReferenced` checks if the underlying [array](/glossary/) has only one reference. If so, mutation is done in-place. If shared, a copy is made first. This gives value type semantics with efficient sharing, similar to Swift's standard library collections.
 
 ---
 
@@ -3339,16 +3339,16 @@ URL: https://swift.wyattau.com/04-advanced/concurrency/
 
 ## Overview of Swift Concurrency
 
-Swift's concurrency model provides **structured concurrency** -- asynchronous tasks are organised in
+[Swift](/glossary/)'s concurrency model provides **[structured concurrency](/glossary/)** -- asynchronous tasks are organised in
 a hierarchy where the lifetime of child tasks is bounded by their parent. This prevents common bugs
 like dangling callbacks, forgotten cleanup, and race conditions.
 
 Key components:
 
-- **async/await**: Asynchronous function syntax
+- **[async/await](/glossary/)**: Asynchronous function syntax
 - **Task**: Unit of asynchronous work
-- **Actor**: Isolated, thread-safe reference type
-- **Sendable**: Protocol for safe data transfer across concurrency boundaries
+- **[Actor](/glossary/)**: Isolated, thread-safe [reference type](/glossary/)
+- **[Sendable](/glossary/)**: [Protocol](/glossary/) for safe data transfer across concurrency boundaries
 - **@MainActor**: Ensures code runs on the main thread (UI updates)
 
 ## async and await
@@ -4149,7 +4149,7 @@ Task {
 
 ### Example 3: @MainActor ViewModel with Error Handling
 
-**Problem:** Build a SwiftUI view model that fetches data on the main actor, handles errors, and provides retry logic.
+**Problem:** Build a [SwiftUI](/glossary/) view model that fetches data on the main actor, handles errors, and provides retry logic.
 
 ```swift
 @MainActor
@@ -4220,7 +4220,7 @@ struct ItemListView: View {
 }
 ```
 
-**Explanation:** The `@MainActor` annotation ensures all published property updates happen on the main thread. The `State` enum models all possible UI states. `load()` implements exponential backoff retry logic. SwiftUI's `.task` modifier starts the async load and automatically cancels when the view disappears.
+**Explanation:** The `@MainActor` annotation ensures all published property updates happen on the main thread. The `State` [enum](/glossary/) models all possible UI states. `load()` implements exponential backoff retry logic. SwiftUI's `.task` [modifier](/glossary/) starts the async load and automatically cancels when the view disappears.
 
 ## Common Mistakes
 
@@ -4232,9 +4232,9 @@ struct ItemListView: View {
 
 ## Cross-References
 
-- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the class model for safe concurrent access
-- [Error Handling](/04-advanced/error-handling/) - How async functions use try/catch for error propagation
-- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and closure patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the [class](/glossary/) model for safe concurrent access
+- [Error Handling](/04-advanced/error-handling/) - How async functions use [try/catch](/glossary/) for error propagation
+- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and [closure](/glossary/) patterns
 
 ---
 
@@ -4252,7 +4252,7 @@ URL: https://swift.wyattau.com/04-advanced/error-handling/
 
 ## Representing Errors
 
-Errors in Swift are represented by types conforming to the `Error` protocol, which is an empty
+Errors in [Swift](/glossary/) are represented by types conforming to the `Error` [protocol](/glossary/), which is an empty
 protocol. Any type can be an error.
 
 ### Enum-Based Errors
@@ -4402,7 +4402,7 @@ func loadConfig() throws -> Config {
 
 ## Result Type
 
-The `Result<Success, Failure>` enum encapsulates a success value or an error, making error handling
+The `Result<Success, Failure>` [enum](/glossary/) encapsulates a success value or an error, making error handling
 explicit and composable.
 
 ### Basic Usage
@@ -4497,7 +4497,7 @@ let pipeline = divide(10, by: 2)
 
 ### Rethrowing Functions
 
-A `rethrows` function passes through errors from its closure argument.
+A `rethrows` function passes through errors from its [closure](/glossary/) argument.
 
 ```swift
 func withRetry<T>(maxAttempts: Int, operation: () throws -> T) rethrows -> T {
@@ -4549,7 +4549,7 @@ struct Config: Decodable {
 ## defer
 
 The `defer` statement executes cleanup code when the current scope exits, regardless of how it exits
-(return, throw, break, or normal completion).
+(return, [throw](/glossary/), break, or normal completion).
 
 ### Resource Management
 
@@ -4825,9 +4825,9 @@ func decodeUser(from data: Data) -> Result<User, Error> {
 
 ## Intuition
 
-Error handling in Swift is like a safety protocol in a laboratory. The try/catch/finally pattern ensures that when something goes wrong, you clean up properly and inform someone about the problem. The do/try/catch syntax makes the error path explicit: you must acknowledge that an operation might fail.
+Error handling in Swift is like a safety protocol in a laboratory. The [try/catch](/glossary/)/finally pattern ensures that when something goes wrong, you clean up properly and inform someone about the problem. The do/try/catch syntax makes the error path explicit: you must acknowledge that an operation might fail.
 
-Optional chaining is like a series of connected pipes. If any pipe in the chain is broken (nil), the water (value) does not flow through. You do not need to check each pipe individually; the chain handles it for you. This is elegant but means you must decide what to do when the chain breaks.
+[Optional](/glossary/) chaining is like a series of connected pipes. If any pipe in the chain is broken (nil), the water (value) does not flow through. You do not need to check each pipe individually; the chain handles it for you. This is elegant but means you must decide what to do when the chain breaks.
 
 ## Worked Examples
 
@@ -5003,9 +5003,9 @@ languages.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with try? and optional chaining
+- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with [try?](/glossary/) and [optional chaining](/glossary/)
 - [Functions](/02-functions-closures/functions/) - How throwing functions and rethrows extend the function type system
-- [Concurrency](/04-advanced/concurrency/) - How async/await integrates with try/catch for concurrent error handling
+- [Concurrency](/04-advanced/concurrency/) - How [async/await](/glossary/) integrates with try/catch for concurrent error handling
 
 ## Overview
 
@@ -5016,7 +5016,7 @@ URL: https://swift.wyattau.com/about/
 
 ## About Wyatt's Notes, Swift
 
-Wyatt's Notes offers comprehensive study materials for Swift programming. These notes cover Swift's type system, protocol-oriented design, SwiftUI, and iOS development patterns, building the skills needed for Apple platform applications.
+Wyatt's Notes offers comprehensive study materials for [Swift](/glossary/) programming. These notes cover Swift's type system, [protocol](/glossary/)-oriented design, [SwiftUI](/glossary/), and iOS development patterns, building the skills needed for Apple platform applications.
 
 ### Why Trust These Resources?
 
@@ -5029,8 +5029,8 @@ Materials emphasise Swift's safety features, value semantics, and protocol-orien
 - **Language fundamentals** covering types, optionals, and control flow
 - **Protocol-oriented design** with protocols, extensions, and generics
 - **SwiftUI** covering views, state management, and declarative UI
-- **Value semantics** with structs, copy-on-write, and immutability
-- **Concurrency** with async/await and structured concurrency
+- **Value semantics** with structs, [copy-on-write](/glossary/), and immutability
+- **Concurrency** with [async/await](/glossary/) and [structured concurrency](/glossary/)
 
 ### Credentials
 
@@ -5129,36 +5129,36 @@ import { flashcardData } from '@/data/flashcards/swift/flashcards-swift-basics-d
 
 ## Swift Basics Flashcards
 
-15 flashcards covering core Swift concepts. Tap a card to reveal the answer.
+15 flashcards covering core [Swift](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Swift is designed for safety and performance, optionals force you to handle nil at compile time, value types (structs, enums) prevent shared state bugs, and ARC manages memory without a garbage collector. Protocols define capabilities that types adopt, and protocol-oriented programming favours composition over inheritance. Enums in Swift are algebraic data types that can carry associated values, making them far more powerful than C-style enums.
+Swift is designed for safety and performance, optionals force you to handle nil at compile time, value types (structs, enums) prevent shared state bugs, and ARC manages memory without a garbage collector. Protocols define capabilities that types adopt, and [protocol](/glossary/)-oriented programming favours composition over inheritance. Enums in Swift are algebraic data types that can carry associated values, making them far more powerful than C-style enums.
 
 ## How to Use These Flashcards
 
 **First pass:** Go through all 15 cards without rating, just flip and read. This familiarises you with the content and identifies weak areas.
 
-**Playground practice:** After reviewing a card, open a Swift Playground and experiment with the concept. Swift'sREPL and playgrounds make rapid experimentation easy.
+**[Playground](/glossary/) practice:** After reviewing a card, open a Swift Playground and experiment with the concept. Swift'sREPL and playgrounds make rapid experimentation easy.
 
-**iOS/macOS connection:** If you're learning Swift for Apple platforms, relate each concept to its framework use case, optionals for UIKit/SwiftUI properties, protocols for delegate patterns, ARC for memory management.
+**iOS/macOS connection:** If you're learning Swift for Apple platforms, relate each concept to its framework use case, optionals for UIKit/[SwiftUI](/glossary/) properties, protocols for delegate patterns, ARC for memory management.
 
 ## Common Pitfalls
 
-- **Force unwrap (`!`)**: Using `!` on an optional that is nil crashes the program, prefer `guard let, if let`or the nil-coalescing operator (`??`).
-- **Reference cycle with closures**: Capturing `self` strongly in a closure creates a retain cycle, use `[weak self]` or `[unowned self]` capture lists.
+- **Force unwrap (`!`)**: Using `!` on an [optional](/glossary/) that is nil crashes the program, prefer `guard let, if let`or the nil-coalescing operator (`??`).
+- **Reference cycle with closures**: Capturing `self` strongly in a [closure](/glossary/) creates a retain cycle, use `[weak self]` or `[unowned self]` capture lists.
 - **Value vs reference semantics**: Structs are value types (copied on assignment), classes are reference types (shared), confusion here leads to unexpected mutations.
 - **String indexing pitfalls**: Swift strings are not randomly accessible by integer index, use `String.Index` methods or `enumerated()` for iteration.
-- **Actor re-entrancy**: Actors protect shared mutable state but are re-entrant, multiple tasks can interleave at `await` boundaries. Use `@Sendable` closures and careful state management to avoid race conditions.
+- **[Actor](/glossary/) re-entrancy**: Actors protect shared mutable state but are re-entrant, multiple tasks can interleave at `await` boundaries. Use `@Sendable` closures and careful state management to avoid race conditions.
 
 ## Study Tips
 
 - **Use Swift Playgrounds for experimentation:** Swift Playgrounds on iPad or Mac let you test code interactively without setting up a full project. This is ideal for learning syntax and APIs.
 - **Study the Swift Evolution proposals:** SE proposals (github.com/apple/swift-evolution) explain why features exist and how they work. Reading SE-0154 (Compact Alternate Roots) and SE-0279 (Add super for single-concat expressions) builds deep understanding.
 - **Build a SwiftUI project:** Applying Swift concepts to a real SwiftUI app reinforces both the language and the framework. Start with a todo app and add features incrementally.
-- **Practise optionals extensively:** Write functions that return optional values and handle them with `if let, guard let, ??`and optional chaining. Optionals are Swift's most distinctive feature.
+- **Practise optionals extensively:** Write functions that return optional values and handle them with `if let, guard let, ??`and [optional chaining](/glossary/). Optionals are Swift's most distinctive feature.
 - **Study ARC behaviour:** Understand strong, weak, and unowned references by creating retain cycles and fixing them. This builds intuition for memory management.
 
 ---
@@ -5435,7 +5435,7 @@ URL: https://swift.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Swift is Apple's programming language for iOS, macOS, watchOS, and tvOS development. It combines the safety of a modern type system with the performance of a compiled language. Swift's optionals eliminate null reference errors, its value types prevent unintended mutation, and its protocol-oriented design enables flexible, composable code. SwiftUI, Apple's declarative UI framework, leverages Swift's language features to make building user interfaces intuitive and productive.
+[Swift](/glossary/) is Apple's programming language for iOS, macOS, watchOS, and tvOS development. It combines the safety of a modern type system with the performance of a compiled language. Swift's optionals eliminate null reference errors, its value types prevent unintended mutation, and its [protocol](/glossary/)-oriented design enables flexible, composable code. [SwiftUI](/glossary/), Apple's declarative UI framework, leverages Swift's language features to make building user interfaces intuitive and productive.
 
 This hub page maps every resource on this site. The learning path takes you from Swift's core language features through SwiftUI, iOS development, and advanced patterns, building a thorough understanding of how to build production-quality Apple platform applications.
 
@@ -5481,10 +5481,10 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 ### Topic Notes
 
 - [Introduction to Swift](/00-intro/swift-intro/), the language, its design goals, and getting started
-- Variables and Types, let vs var, type inference, and basic types
+- Variables and Types, let vs var, [type inference](/glossary/), and basic types
 - [Variables and Types](/01-basics/variables-and-types/), constants, variables, type annotations, and tuples
-- Strings and Characters, string interpolation, multi-line strings, and Unicode
-- Collections, Array, Set, Dictionary, and their mutability
+- Strings and Characters, [string interpolation](/glossary/), multi-line strings, and Unicode
+- Collections, [Array](/glossary/), Set, [Dictionary](/glossary/), and their mutability
 - Control Flow, if/else, switch, for/while, and where clauses
 - Functions and Closures, parameters, return types, trailing closures, and capture lists
 - [Functions](/02-functions-closures/functions/), parameters, return values, argument labels, and overloading
@@ -5494,22 +5494,22 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 
 **let vs var**, `let` declares an immutable constant. `var` declares a mutable variable. Prefer `let` whenever possible, it communicates intent, prevents accidental modification, and enables compiler optimization. Immutable values are easier to reason about and test.
 
-**Value types**, Structs, enums, and tuples are value types. Assigning a value type creates a copy. Classes are reference types, assigning a class creates a shared reference. Value types prevent unintended mutation and are the preferred design choice in Swift.
+**Value types**, Structs, enums, and tuples are value types. Assigning a [value type](/glossary/) creates a copy. Classes are reference types, assigning a [class](/glossary/) creates a shared reference. Value types prevent unintended mutation and are the preferred design choice in Swift.
 
-**Trailing closures**, When the last argument to a function is a closure, you can write it outside the parentheses. `array.map { $0 * 2 }` is equivalent to `array.map({ $0 * 2 })`. Trailing closures make Swift code more readable.
+**Trailing closures**, When the last argument to a function is a [closure](/glossary/), you can write it outside the parentheses. `array.map { $0 * 2 }` is equivalent to `array.map({ $0 * 2 })`. Trailing closures make Swift code more readable.
 
 ---
 
 ## Optionals and Error Handling
 
-Optionals are Swift's most distinctive feature. An optional type (`Type?`) can hold either a value or nil. The compiler forces you to handle the nil case before using the value. This eliminates null reference errors at compile time.
+Optionals are Swift's most distinctive feature. An [optional](/glossary/) type (`Type?`) can hold either a value or nil. The compiler forces you to handle the nil case before using the value. This eliminates null reference errors at compile time.
 
 ### Topic Notes
 
-- Optionals, nil, optional binding, and force unwrapping
-- Optional Chaining, ?. operator and nil coalescing ??
-- Error Handling, throws, try/catch, and Result type
-- [Error Handling](/04-advanced/error-handling/), the Error protocol, throwing functions, and do/catch blocks
+- Optionals, nil, [optional binding](/glossary/), and force unwrapping
+- [Optional Chaining](/glossary/), ?. operator and nil coalescing ??
+- Error Handling, throws, [try/catch](/glossary/), and [Result type](/glossary/)
+- [Error Handling](/04-advanced/error-handling/), the [Error protocol](/glossary/), throwing functions, and do/catch blocks
 - Guard Statements, early returns and unwrapping
 
 ### Key Concepts
@@ -5537,9 +5537,9 @@ Swift's protocol-oriented design is a distinctive feature. Protocols define capa
 
 **Protocol extensions** provide default implementations for protocol methods. A type can conform to a protocol and automatically inherit the default implementation. This enables code reuse without inheritance.
 
-**Protocol composition**, `func process<T: Codable & Identifiable>(_ item: T)` requires T to conform to multiple protocols. Protocols compose naturally, enabling flexible type constraints.
+**[Protocol composition](/glossary/)**, `func process<T: Codable & Identifiable>(_ item: T)` requires T to conform to multiple protocols. Protocols compose naturally, enabling flexible type constraints.
 
-**Associated types**, A protocol can declare an associated type: `protocol Container { associatedtype Item; mutating func append(_ item: Item) }`. The conforming type specifies the concrete type. Associated types enable generic protocols.
+**Associated types**, A protocol can declare an [associated type](/glossary/): `protocol Container { associatedtype Item; mutating func append(_ item: Item) }`. The conforming type specifies the concrete type. Associated types enable generic protocols.
 
 ---
 
@@ -5550,30 +5550,30 @@ SwiftUI is Apple's declarative UI framework for building user interfaces across 
 ### Topic Notes
 
 - SwiftUI Basics, Text, Image, VStack, HStack, and the view hierarchy
-- State Management, @State, @Binding, @ObservedObject, @EnvironmentObject
-- Navigation, NavigationStack, NavigationLink, and sheet presentation
-- Lists and Data, List, ForEach, and data flow patterns
+- State Management, [@State](/glossary/), [@Binding](/glossary/), @ObservedObject, [@EnvironmentObject](/glossary/)
+- Navigation, [NavigationStack](/glossary/), NavigationLink, and sheet presentation
+- Lists and Data, [List](/glossary/), [ForEach](/glossary/), and data flow patterns
 - Animations, withAnimation, transition, and matchedGeometryEffect
 
 ### Key Concepts
 
 **Declarative UI**, You describe what the UI should look like for a given state. SwiftUI handles the diffing and rendering. When state changes, SwiftUI automatically updates the affected views. This eliminates manual UI updates.
 
-**@State and @Binding**, `@State` is a property wrapper that manages view-local state. `@Binding` creates a two-way reference to a parent's state. When @State changes, the view rebuilds. This is the foundation of SwiftUI's data flow.
+**@State and @Binding**, `@State` is a [property wrapper](/glossary/) that manages view-local state. `@Binding` creates a two-way reference to a parent's state. When @State changes, the view rebuilds. This is the foundation of SwiftUI's data flow.
 
-**@Observable** (Swift 5.9+), The modern approach to observable objects. Apply @Observable to a class, and SwiftUI tracks which properties views actually read. This is more efficient than ObservableObject and eliminates the need for @Published.
+**[@Observable](/glossary/)** (Swift 5.9+), The modern approach to observable objects. Apply @Observable to a class, and SwiftUI tracks which properties views actually read. This is more efficient than ObservableObject and eliminates the need for [@Published](/glossary/).
 
 ---
 
 ## iOS Development
 
-Building iOS applications requires understanding the app lifecycle, data persistence, networking, and platform-specific APIs. SwiftUI and UIKit provide the UI layer, while Foundation provides the core APIs.
+Building iOS applications requires understanding the app [lifecycle](/glossary/), data persistence, networking, and platform-specific APIs. SwiftUI and UIKit provide the UI layer, while Foundation provides the core APIs.
 
 ### Topic Notes
 
-- App Lifecycle, @main, App protocol, and scene lifecycle
-- Data Persistence, UserDefaults, SwiftData, and Core Data
-- Networking, URLSession, async/await, and Codable
+- App Lifecycle, @main, [App protocol](/glossary/), and [scene](/glossary/) lifecycle
+- Data Persistence, UserDefaults, [SwiftData](/glossary/), and Core Data
+- Networking, [URLSession](/glossary/), [async/await](/glossary/), and [Codable](/glossary/)
 - Notifications, local and remote notifications
 - App Store, submission, review, and distribution
 
@@ -5581,7 +5581,7 @@ Building iOS applications requires understanding the app lifecycle, data persist
 
 **SwiftData** is Apple's modern persistence framework, replacing Core Data. Define models with @Model macro. SwiftData handles persistence, queries, and migration automatically. It integrates seamlessly with SwiftUI.
 
-**Codable** is a protocol for encoding and decoding JSON, Property Lists, and other formats. Define a struct conforming to Codable, and the compiler generates the encoding/decoding logic automatically. Codable simplifies API integration significantly.
+**Codable** is a protocol for encoding and decoding JSON, Property Lists, and other formats. Define a [struct](/glossary/) conforming to Codable, and the compiler generates the encoding/decoding logic automatically. Codable simplifies API integration significantly.
 
 **async/await**, Swift's concurrency model uses async functions and await for asynchronous operations. URLSession provides async APIs for network requests. This eliminates completion handlers and callback-based code.
 
@@ -5589,13 +5589,13 @@ Building iOS applications requires understanding the app lifecycle, data persist
 
 ## Concurrency
 
-Swift's concurrency model prevents data races at compile time. Actors isolate mutable state, async/await provides structured concurrency, and Swift's strict concurrency checking ensures thread safety.
+Swift's concurrency model prevents data races at compile time. Actors isolate mutable state, async/await provides [structured concurrency](/glossary/), and Swift's strict concurrency checking ensures thread safety.
 
 ### Topic Notes
 
 - async/await, async functions, await, and structured concurrency
-- Actors, actor isolation, Sendable, and thread safety
-- TaskGroup, concurrent tasks and result collection
+- Actors, [actor](/glossary/) isolation, [Sendable](/glossary/), and thread safety
+- [TaskGroup](/glossary/), concurrent tasks and result collection
 - Continuations, bridging callback-based APIs to async
 
 ### Key Concepts
@@ -5674,7 +5674,7 @@ Yes. Swift on the server is possible with frameworks like Vapor and Hummingbird.
 
 ### How do I manage dependencies in Swift?
 
-Use Swift Package Manager (SPM), Apple's built-in dependency manager. Add dependencies in Xcode via File > Add Package Dependencies, or define them in Package.swift. SPM is integrated into Xcode and the Swift toolchain.
+Use [Swift Package Manager (SPM)](/glossary/), Apple's built-in dependency manager. Add dependencies in [Xcode](/glossary/) via File > Add Package Dependencies, or define them in Package.swift. SPM is integrated into Xcode and the Swift toolchain.
 
 ---
 
@@ -5695,11 +5695,11 @@ URL: https://swift.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Swift is a programming language with a rich type system and ecosystem. Work through the Swift sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Functions Closures, Intro and Oop, then check yourself with the practice problems for each topic.
+[Swift](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Swift sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Functions Closures, Intro and Oop, then check yourself with the practice problems for each topic.
 
 ## Intuition
 
-Swift is like a modern sports car: fast, safe, and comfortable. The type system protects you from crashes (both memory and logical), the syntax is clean and expressive, and the performance rivals lower-level languages. The optional system is like the car's safety features: it forces you to check for dangers before they cause accidents.
+Swift is like a modern sports car: fast, safe, and comfortable. The type system protects you from crashes (both memory and logical), the syntax is clean and expressive, and the performance rivals lower-level languages. The [optional](/glossary/) system is like the car's safety features: it forces you to check for dangers before they cause accidents.
 
 These notes guide you from the driver's seat (basic types and functions) to the engine room (concurrency and advanced patterns). Each chapter adds a new capability, like learning to use cruise control before tackling the racetrack. The goal is not just to drive, but to drive well.
 
@@ -5707,15 +5707,15 @@ These notes guide you from the driver's seat (basic types and functions) to the 
 
 ### Mistake 1: Force unwrapping optionals with `!`
 
-Force unwrapping (`value!`) crashes the program if the optional is `nil`. Students often use `!` to quickly unwrap optionals without checking for nil, leading to runtime crashes. Instead, use optional binding (`if let value = optional`), nil coalescing (`value ?? defaultValue`), or guard statements (`guard let value = optional else { return }`). Only force unwrap when you are absolutely certain the value is non-nil.
+Force unwrapping (`value!`) crashes the program if the optional is `nil`. Students often use `!` to quickly unwrap optionals without checking for nil, leading to runtime crashes. Instead, use [optional binding](/glossary/) (`if let value = optional`), nil coalescing (`value ?? defaultValue`), or guard statements (`guard let value = optional else { return }`). Only force unwrap when you are absolutely certain the value is non-nil.
 
 ### Mistake 2: Not handling errors with do-try-catch
 
-Swift's error handling uses the `do-try-catch` pattern. Students sometimes call throwing functions without `try` or without wrapping them in a `do` block, leading to compile errors. The correct pattern is `do { try someThrowingFunction() } catch { handleError(error) }`. Alternatively, use `try?` to silently convert errors to nil, or `try!` to assert the function will not throw (crashes if it does).
+Swift's error handling uses the `do-try-catch` pattern. Students sometimes call throwing functions without `try` or without wrapping them in a `do` block, leading to compile errors. The correct pattern is `do { try someThrowingFunction() } catch { handleError(error) }`. Alternatively, use `try?` to silently convert errors to nil, or `try!` to assert the function will not [throw](/glossary/) (crashes if it does).
 
 ### Mistake 3: Creating retain cycles with strong reference captures in closures
 
-When a closure captures `self` strongly, it creates a retain cycle: the object holds the closure, and the closure holds the object, preventing deallocation. Students often write `closure = { self.doSomething() }` without thinking about memory. Use capture lists to break the cycle: `closure = { [weak self] in self?.doSomething() }` or `[unowned self]` when you know `self` will not be nil during the closure's lifetime.
+When a [closure](/glossary/) captures `self` strongly, it creates a retain cycle: the object holds the closure, and the closure holds the object, preventing deallocation. Students often write `closure = { self.doSomething() }` without thinking about memory. Use capture lists to break the cycle: `closure = { [weak self] in self?.doSomething() }` or `[unowned self]` when you know `self` will not be nil during the closure's lifetime.
 
 ## Topics
 
@@ -5760,7 +5760,7 @@ When a closure captures `self` strongly, it creates a retain cycle: the object h
 ## Cross-References
 
 - [Swift Introduction](00-intro/swift-intro) - Language overview and modern Swift features
-- [Variables and Types](01-basics/variables-and-types) - Type system including optionals and type inference
+- [Variables and Types](01-basics/variables-and-types) - Type system including optionals and [type inference](/glossary/)
 - [Error Handling](04-advanced/error-handling) - do-try-catch patterns and optional-based error propagation
 
 ---
@@ -5779,19 +5779,19 @@ URL: https://swift.wyattau.com/intro/
 
 ## Swift
 
-Welcome to the Swift notes. Swift is a modern language for iOS, macOS, watchOS, and tvOS development, combining the safety of a strong type system with the performance of compiled code and the expressiveness of modern syntax.
+Welcome to the [Swift](/glossary/) notes. Swift is a modern language for iOS, macOS, watchOS, and tvOS development, combining the safety of a strong type system with the performance of compiled code and the expressiveness of modern syntax.
 
 ## Why This Matters
 
-Swift is the primary language for Apple platform development. Its optionals enforce nil safety at compile time, value types (structs, enums) provide predictable behaviour, and protocol-oriented programming favours composition over inheritance. Understanding Swift's type system, memory management (ARC), and concurrency model (async/await, actors) is essential for building reliable, performant apps.
+Swift is the primary language for Apple platform development. Its optionals enforce nil safety at compile time, value types (structs, enums) provide predictable behaviour, and [protocol](/glossary/)-oriented programming favours composition over inheritance. Understanding Swift's type system, memory management (ARC), and concurrency model ([async/await](/glossary/), actors) is essential for building reliable, performant apps.
 
 ## What You Will Find
 
-- **Type system**: Optionals, type inference, and generics for safe, expressive code
+- **Type system**: Optionals, [type inference](/glossary/), and generics for safe, expressive code
 - **Value types vs reference types**: Structs and enums (value) vs classes (reference), understanding when to use each
 - **Protocols and extensions**: Define capabilities and add functionality to existing types without modifying them
 - **Memory management**: Automatic Reference Counting (ARC), strong/weak/unowned references
-- **Concurrency**: async/await, actors, and structured concurrency for safe parallel execution
+- **Concurrency**: async/await, actors, and [structured concurrency](/glossary/) for safe parallel execution
 
 ## Resources
 
@@ -5801,7 +5801,7 @@ Swift is the primary language for Apple platform development. Its optionals enfo
 
 ## How to Get Started
 
-Install Xcode from the Mac App Store (includes Swift) or use Swift.org's toolchain for Linux. Start with Swift Playgrounds for interactive experimentation, then build a small command-line tool or SwiftUI app. The "100 Days of SwiftUI" course (hackingwithswift.com) is an excellent structured learning path.
+Install [Xcode](/glossary/) from the Mac App Store (includes Swift) or use Swift.org's toolchain for Linux. Start with Swift Playgrounds for interactive experimentation, then build a small command-line tool or [SwiftUI](/glossary/) app. The "100 Days of SwiftUI" course (hackingwithswift.com) is an excellent structured learning path.
 
 Browse the content using the sidebar navigation on the left.
 
@@ -5821,7 +5821,7 @@ Start with Swift basics: variables, optionals, functions, and control flow. Then
 
 **Confusing `let` and `var`:** `let` declares a constant (cannot be reassigned). `var` declares a variable. Swift encourages immutability, use `let` everywhere possible. This makes code safer and helps the compiler optimise.
 
-**Ignoring optionals:** Swift uses optionals (Type?) to represent values that may be absent. Forcing an optional with ! crashes the program if nil. Use optional binding (if let, guard let) or nil coalescing (??) to handle optionals safely.
+**Ignoring optionals:** Swift uses optionals (Type?) to represent values that may be absent. Forcing an [optional](/glossary/) with ! crashes the program if nil. Use [optional binding](/glossary/) (if let, [guard let](/glossary/)) or [nil coalescing (??)](/glossary/) to handle optionals safely.
 
 **Not using guard statements for early exits:** guard is like if but for conditions that must be true for the rest of the function to work. Using guard with else { return } makes preconditions explicit and reduces nesting.
 
@@ -5870,7 +5870,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Swift -- Interactive Practice
 
-10 auto-graded practice problems covering core Swift concepts. Select an answer, submit, and review
+10 auto-graded practice problems covering core [Swift](/glossary/) concepts. Select an answer, submit, and review
 the explanation.
 
 ---
@@ -5915,7 +5915,7 @@ the explanation.
 
 ## Intuition
 
-**Swift combines safety with expressiveness:** Type inference, optionals, and value types (structs) catch errors at compile time while keeping code concise. Protocol-oriented design provides flexibility without inheritance complexity.
+**Swift combines safety with expressiveness:** [Type inference](/glossary/), optionals, and value types (structs) catch errors at compile time while keeping code concise. [Protocol](/glossary/)-oriented design provides flexibility without inheritance complexity.
 
 **Why it matters:** Swift's safety features prevent common bugs, while its performance makes it suitable for demanding applications.
 
@@ -5923,11 +5923,11 @@ the explanation.
 
 ## Common Mistakes
 
-**Confusing value types and reference types:** Swift structs and enums are value types (copied on assignment). Classes are reference types (shared reference). Modifying a copy of a struct does not affect the original. Modifying a class instance affects all references to it.
+**Confusing value types and reference types:** Swift structs and enums are value types (copied on assignment). Classes are reference types (shared reference). Modifying a copy of a [struct](/glossary/) does not affect the original. Modifying a [class](/glossary/) instance affects all references to it.
 
-**Forgetting that String is a value type:** Strings in Swift are value types. When you assign let b = a, b is a copy. Mutating a does not affect b. This is different from NSString (reference type) in Objective-C.
+**Forgetting that String is a [value type](/glossary/):** Strings in Swift are value types. When you assign let b = a, b is a copy. Mutating a does not affect b. This is different from NSString ([reference type](/glossary/)) in Objective-C.
 
-**Overusing force unwrapping (!):** Force unwrapping crashes if the optional is nil. Use optional binding, nil coalescing, or optional chaining instead. Reserve ! for cases where you are absolutely certain the value is non-nil.
+**Overusing [force unwrapping (!)](/glossary/):** Force unwrapping crashes if the [optional](/glossary/) is nil. Use [optional binding](/glossary/), nil coalescing, or [optional chaining](/glossary/) instead. Reserve ! for cases where you are absolutely certain the value is non-nil.
 
 ## See Also
 
@@ -6181,13 +6181,13 @@ struct ModifierDemo: View \{
 \}
 ```
 
-**Solution:** `CardModifier` encapsulates the card styling logic in a reusable `ViewModifier`. The `extension View` method provides a fluent API. Different configurations are achieved by passing parameters to the convenience method, keeping the modifier flexible and composable.
+**Solution:** `CardModifier` encapsulates the card styling logic in a reusable `ViewModifier`. The `extension View` method provides a fluent API. Different configurations are achieved by passing parameters to the convenience method, keeping the [modifier](/glossary/) flexible and composable.
 
 ---
 
 ### Exercise 5: Navigation with NavigationStack
 
-**Problem:** Build a list-detail navigation pattern using `NavigationStack`. The list shows items, and tapping navigates to a detail view. Include a search bar and a toolbar button that presents a sheet.
+**Problem:** Build a [list](/glossary/)-detail navigation pattern using `NavigationStack`. The list shows items, and tapping navigates to a detail view. Include a search bar and a toolbar button that presents a sheet.
 
 ```swift
 import SwiftUI
@@ -6272,19 +6272,19 @@ struct InfoSheet: View \{
 
 ## Intuition
 
-**SwiftUI is a declarative UI framework:** Instead of imperatively modifying UI elements, you describe what the UI should look like for a given state, and SwiftUI handles the updates. This eliminates many categories of UI bugs.
+**[SwiftUI](/glossary/) is a declarative UI framework:** Instead of imperatively modifying UI elements, you describe what the UI should look like for a given state, and SwiftUI handles the updates. This eliminates many categories of UI bugs.
 
 **Why it matters:** SwiftUI dramatically reduces the amount of code needed to build reactive, animated user interfaces for Apple platforms.
 
-**The key insight:** SwiftUI's @State and @Binding properties create a unidirectional data flow, state flows down, events flow up, making UI behaviour predictable and testable.
+**The key insight:** SwiftUI's [@State](/glossary/) and [@Binding](/glossary/) properties create a unidirectional data flow, state flows down, events flow up, making UI behaviour predictable and testable.
 
 ## Common Mistakes
 
-**Mutating state in init instead of using @State:** SwiftUI views are structs. If you modify properties in init, those changes are not reflected in the UI. Use @State for mutable view state. @State properties are stored separately from the view struct.
+**Mutating state in init instead of using @State:** SwiftUI views are structs. If you modify properties in init, those changes are not reflected in the UI. Use @State for mutable view state. @State properties are stored separately from the view [struct](/glossary/).
 
 **Confusing @State with @Binding:** @State owns the data (declared in the parent view). @Binding references data owned by a parent. Using @State when you need @Binding creates separate state instances that dont sync.
 
-**Ignoring view identity:** SwiftUI identifies views by their position in the view tree. Using ForEach without stable, unique identifiers causes rendering bugs. Always provide id: or use Identifiable conformance for collections.
+**Ignoring view identity:** SwiftUI identifies views by their position in the view tree. Using [ForEach](/glossary/) without stable, unique identifiers causes rendering bugs. Always provide id: or use Identifiable [conformance](/glossary/) for collections.
 
 ## See Also
 

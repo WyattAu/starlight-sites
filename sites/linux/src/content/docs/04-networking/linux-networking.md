@@ -18,7 +18,7 @@ description: "The suite has replaced the legacy () as the Standard Linux network
 ## Network Interface Management (iproute2)
 
 The `iproute2` suite has replaced the legacy `net-tools` (`ifconfig`, `route`, `netstat`) as the
-Standard Linux network management toolset. It provides a consistent interface for managing
+Standard Linux network management toolset. It provides a consistent [interface](/glossary/) for managing
 Interfaces, addresses, routes, tunnels, and policies.
 
 ```mermaid
@@ -77,12 +77,12 @@ Modern Linux uses **predictable network interface names** instead of `eth0`:
 | `biosdevname` | BIOS-provided names                | `em1``p1p1`       |
 | `systemd`     | Based on bus/slot/location         | `enp3s0``ens3`    |
 | `slot`        | Physical slot number               | `enp3s0`          |
-| `path`        | Physical topology path             | `enx78e7d1ea46da` |
+| `path`        | Physical topology [path](/glossary/)             | `enx78e7d1ea46da` |
 | `mac`         | MAC address (for USB/dock devices) | `enx78e7d1ea46da` |
 
 </div>
 
-To revert to classic names, add `net.ifnames=0 biosdevname=0` to the kernel command line.
+To revert to classic names, add `net.ifnames=0 biosdevname=0` to the [kernel](/glossary/) command line.
 
 ### Link Types
 
@@ -146,7 +146,7 @@ ip route flush table cache    # flush routing cache
 ### Policy Routing
 
 Linux supports multiple routing tables and policy-based routing (PBR). The `ip rule` command selects
-which routing table to use based on source address, destination address, TOS, firewall mark, etc.
+which routing table to use based on source address, destination address, TOS, [firewall](/glossary/) mark, etc.
 
 ```bash
 # List routing rules
@@ -221,7 +221,7 @@ resolvectl domain eth0 ~example.com
 
 ### `/etc/nsswitch.conf`
 
-Name Service Switch determines the order of lookup methods:
+Name [Service](/glossary/) Switch determines the order of lookup methods:
 
 ```text
 hosts: files dns mdns4_minimal [NOTFOUND=return] dns
@@ -445,7 +445,7 @@ Consistent syntax, and atomic rule replacement.
 | **Performance**    | O(n) rule matching per chain          | O(1) lookups with sets and maps   |
 | **Syntax**         | Multiple commands, inconsistent flags | Single consistent syntax          |
 | **Kernel module**  | Multiple (xt\_)                       | Single `nf_tables`                |
-| **IPv4/IPv6**      | Separate (`iptables`/`ip6tables`)     | Unified (`nft`)                   |
+| **[IPv4](/glossary/)/[IPv6](/glossary/)**      | Separate (`iptables`/`ip6tables`)     | Unified (`nft`)                   |
 
 </div>
 
@@ -536,9 +536,9 @@ systemctl enable --now nftables
 
 ## Network Namespaces
 
-Network namespaces provide complete network stack isolation, each namespace has its own interfaces,
+Network [namespaces](/glossary/) provide complete network stack isolation, each namespace has its own interfaces,
 Routing tables, ARP tables, firewall rules, and `/proc/net` view. This is the foundation of
-Container networking.
+[Container](/glossary/) networking.
 
 ```mermaid
 graph TD
@@ -899,7 +899,7 @@ implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Worked Examples
@@ -910,7 +910,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. [Systemd](/glossary/) manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding [process](/glossary/) states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

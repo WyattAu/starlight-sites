@@ -37,7 +37,7 @@ $$
 \nabla^2 \mathbf{E} = \mu_0 \varepsilon_0 \frac{\partial^2 \mathbf{E}}{\partial t^2}
 $$
 
-This is the **electromagnetic wave equation** with wave speed $c = 1/\sqrt{\mu_0 \varepsilon_0}$.
+This is the **[electromagnetic wave](/glossary/) equation** with wave speed $c = 1/\sqrt{\mu_0 \varepsilon_0}$.
 
 The same equation holds for $\mathbf{B}$:
 
@@ -112,7 +112,7 @@ $$
 <summary>Worked Example: Complex amplitude and intensity</summary>
 
 **Problem.** A plane wave propagating in the $+z$ direction has complex amplitude
-$\tilde{\mathbf{E}} = (10 + 5i)\hat{\mathbf{x}}$ V/m in vacuum. Find the real electric field, the
+$\tilde{\mathbf{E}} = (10 + 5i)\hat{\mathbf{x}}$ V/m in vacuum. Find the real [electric field](/glossary/), the
 Intensity, and the phase of the wave relative to $\cos(kz - \omega t)$.
 
 **Solution.** $|\tilde{E}| = \sqrt{10^2 + 5^2} = \sqrt{125} \approx 11.18$ V/m. Phase:
@@ -143,7 +143,7 @@ $$
 
 This is a standing wave with the following properties:
 
-- **Nodes** (points of zero displacement): $kx = m\pi$ I.e., $x = m\lambda/2$ for
+- **Nodes** (points of zero [displacement](/glossary/)): $kx = m\pi$ I.e., $x = m\lambda/2$ for
   $m = 0, 1, 2, \ldots$
 - **Antinodes** (points of maximum displacement): $kx = (m + 1/2)\pi$ I.e., $x = (2m+1)\lambda/4$.
 - All points between two nodes oscillate **in phase** (or in antiphase with adjacent segments).
@@ -194,13 +194,13 @@ $x = 0, 0.217, 0.433, 0.650$ m (the endpoints and two interior nodes).
 For a transverse wave on a string of linear mass density $\mu$ under tension $T$ With
 $v = \sqrt{T/\mu}$:
 
-**Kinetic energy** of an element $dx$:
+**[Kinetic energy](/glossary/)** of an element $dx$:
 
 $$
 dK = \frac{1}{2}\mu\,dx\left(\frac{\partial u}{\partial t}\right)^2
 $$
 
-**Potential energy** (from stretching the string):
+**[Potential energy](/glossary/)** (from stretching the string):
 
 $$
 dU = \frac{1}{2}T\,dx\left(\frac{\partial u}{\partial x}\right)^2
@@ -225,7 +225,7 @@ $$
 \frac{dE}{dx} = dK + dU = \mu\left(\frac{\partial u}{\partial t}\right)^2
 $$
 
-**Energy flux (power):** The rate of energy transport past a point is:
+**Energy flux ([power](/glossary/)):** The rate of energy transport past a point is:
 
 $$
 P = -T\frac{\partial u}{\partial x}\frac{\partial u}{\partial t} = \mu v\left(\frac{\partial u}{\partial t}\right)^2
@@ -284,7 +284,7 @@ $$
 \omega(k) \approx \omega_0 + v_g(k - k_0) + \frac{1}{2}\alpha(k - k_0)^2
 $$
 
-Where $v_g = \left.d\omega/dk\right|_{k_0}$ is the **group velocity** and $\alpha = d^2\omega/dk^2$
+Where $v_g = \left.d\omega/dk\right|_{k_0}$ is the **group [velocity](/glossary/)** and $\alpha = d^2\omega/dk^2$
 is the **group velocity dispersion** (GVD).
 
 Substituting and carrying out the Gaussian integral (for a Gaussian envelope $A(k)$):
@@ -339,7 +339,7 @@ velocity (front velocity) never Exceeds $c$.
 
 ## Intuition
 
-Waves are disturbances that travel without the medium itself moving. Throw a stone into a pond and the ripples spread outward, but the water molecules mostly bob up and down. The wave equation captures this essential behavior: the second time derivative equals a constant times the second spatial derivative, meaning the acceleration of any point is proportional to how different its neighbors are from it. Standing waves are like a dance where two identical waves moving in opposite directions create a pattern of fixed nodes and oscillating antinodes. A guitar string vibrates this way: the ends cannot move, so only certain frequencies fit. Group velocity is how fast information or energy travels, while phase velocity is how fast individual crests move. In dispersive media, these differ, which is why ocean waves can have crests moving faster than the overall wave front.
+Waves are disturbances that travel without the medium itself moving. Throw a stone into a pond and the ripples spread outward, but the water molecules mostly bob up and down. The wave equation captures this essential behavior: the second time derivative equals a constant times the second spatial derivative, meaning the [acceleration](/glossary/) of any point is proportional to how different its neighbors are from it. Standing waves are like a dance where two identical waves moving in opposite directions create a pattern of fixed nodes and oscillating antinodes. A guitar string vibrates this way: the ends cannot move, so only certain frequencies fit. Group velocity is how fast information or energy travels, while phase velocity is how fast individual crests move. In dispersive media, these differ, which is why ocean waves can have crests moving faster than the overall wave front.
 :::
 
 ### 1.7 Common Mistakes
@@ -355,7 +355,7 @@ The superposition principle applies only to linear media. In non-linear optics (
 
 ### 1.8 Attenuation of Travelling Waves in Absorbing Media
 
-The ideal wave equation conserves amplitude: a solution propagates forever without losing energy. Real media dissipate part of the wave's energy as it passes -- internal friction in a rope, viscosity in air, resonant absorption by atoms in glass -- so a travelling wave decays as it advances. This loss is **attenuation**, and because each thin slab of material removes a fixed *fraction* of whatever energy enters it, the decay is exponential in distance.
+The ideal wave equation conserves amplitude: a solution propagates forever without losing energy. Real media dissipate part of the wave's energy as it passes -- internal [friction](/glossary/) in a rope, viscosity in air, resonant absorption by atoms in glass -- so a travelling wave decays as it advances. This loss is **attenuation**, and because each thin slab of material removes a fixed *fraction* of whatever energy enters it, the decay is exponential in distance.
 
 **Deriving the exponential law.** Add a resistive (damping) term to the one-dimensional wave equation, with $\gamma$ measuring the dissipative force per unit mass:
 
@@ -421,7 +421,7 @@ At one depth the surviving fraction is $e^{-1} \approx 37\%$; at two depths $13.
 5. (H) Ultrasound in soft tissue loses roughly 0.5 dB per cm per MHz. For a 3 MHz probe imaging
    10 cm deep, compute the round-trip loss in dB and justify why abdominal imaging drops to 2--3.5 MHz.
 6. (H) Radiography quotes half-value layers rather than penetration depths. Express the HVL in terms
-   of $\alpha$, and argue why a 50% thickness is more operationally useful in shielding work than a 37% one.
+   of $\alpha$, and argue why a 50% thickness is more operationally useful in shielding [work](/glossary/) than a 37% one.
 7. (M) Evaluate the surviving intensity fraction at one, two, and three penetration depths, and
    explain why $\delta = 1/\alpha$ is the natural yardstick even though about 5% of the beam survives at $3\delta$.
 8. (H) A student computes the power arriving at the far end of 100 km of 0.2 dB/km fibre as 20% of

@@ -21,7 +21,7 @@ import Citations from '@components/Citations.astro'
 
 ## Return Value Optimization (RVO) and NRVO
 
-Return value optimization is the compiler's ability to construct a return value directly in the
+Return value optimization is the [compiler](/glossary/)'s ability to construct a return value directly in the
 Caller's storage, eliminating unnecessary copies and moves. C++17 guarantees this for prvalue
 Returns (RVO), while named returns (NRVO) remain an optional but widely-implemented optimization.
 Understanding the fallback chain, RVO, NRVO, implicit move, copy, is essential for writing
@@ -29,8 +29,8 @@ Efficient code.
 
 ## 8.1 Guaranteed Copy Elision (C++17 RVO)
 
-C++17 mandates that a prvalue returned from a function initializes the destination object directly.
-No temporary is created, and no copy or move constructor is invoked [N4950 S8.4.4]. This applies
+C++17 mandates that a prvalue returned from a [function](/glossary/) initializes the destination [object](/glossary/) directly.
+No temporary is created, and no copy or move [constructor](/glossary/) is invoked [N4950 S8.4.4]. This applies
 Specifically to **prvalue returns**, returns of unnamed temporaries.
 
 ```cpp
@@ -69,11 +69,11 @@ Direct construction of `T` in the caller's storage. No temporary object is creat
 1. `T{args}` is a prvalue of type `T` [N4950 S7.3.4].
 2. In C++17 and later, a prvalue is not an object. It is an initializer. A set of instructions for
    constructing an object of type `T` [N4950 S7.3.4]/1.
-3. When a prvalue of type `T` is used to initialize an object of type `T` (whether a local variable,
+3. When a prvalue of type `T` is used to initialize an object of type `T` (whether a local [variable](/glossary/),
    a function parameter, or the return value of a function), the prvalue directly initializes the
    destination object [N4950 S8.4.4].
 4. "Directly initializes" means the constructor for `T` is invoked with the destination object's
-   storage as the `this` pointer. There is no intermediate temporary.
+   storage as the `this` [pointer](/glossary/). There is no intermediate temporary.
 5. In a function `T f() { return T{args}; }`. The prvalue `T{args}` directly initializes the **result
    object** of the function call expression [N4950 S8.4.4]/1.
 6. The result object is the object in the caller's storage that the function call initializes.
@@ -126,7 +126,7 @@ Value's storage:
     ret                          ; No copy, no move
 ```
 
-There is no temporary on the callee's stack. The `Widget` is constructed directly at the address
+There is no temporary on the callee's [stack](/glossary/). The `Widget` is constructed directly at the address
 Provided by the caller. This is not an optimization, it is the ABI contract for C++17.
 
 ### URVO vs. NRVO: The Fundamental Distinction
@@ -143,7 +143,7 @@ Optimization:
 | Fails when         | Never (it is a language rule) | Multiple return paths, address-taken, debug builds |
 | Can be disabled    | No (not an optimization)      | Yes (`-fno-elide-constructors`)                    |
 | Requires move ctor | No (not needed)               | As fallback if NRVO fails                          |
-| Standard reference | [N4950 S8.4.4]                | [N4950 S11.9.6] (implicit move rule)               |
+| Standard [reference](/glossary/) | [N4950 S8.4.4]                | [N4950 S11.9.6] (implicit move rule)               |
 
 </div>
 
@@ -302,7 +302,7 @@ NRVO fails, falls back to move:
 ### The Implicit Move Rule
 
 When NRVO does not apply and a named local variable is returned, the compiler treats the return as
-if the variable were cast to an rvalue reference. This is called the **implicit move rule** [N4950
+if the variable were cast to an [rvalue reference](/glossary/). This is called the **implicit move rule** [N4950
 S11.9.6]/1:
 
 > When the criteria for elision of a copy/move operation are met or would be met save for the fact
@@ -366,12 +366,12 @@ When returning a local variable from a function, the compiler tries each strateg
 3. **Implicit move:** If NRVO does not apply, the compiler treats the return as if
    `std::move(local)` were written. The move constructor is called [N4950 S11.9.6].
 4. **Copy:** If no move constructor exists (or it is deleted), the copy constructor is called. If
-   neither exists, compilation fails.
+   neither exists, [compilation](/glossary/) fails.
 
 :::caution
 Prevents NRVO from applying (because `std::move(local)` is an xvalue, not a named local variable)
 And forces a move. Let the compiler apply NRVO or implicit move automatically. The only correct use
-of `std::move` in a return statement is when returning a member variable or a function parameter.
+of `std::move` in a [return statement](/glossary/) is when returning a member variable or a function parameter.
 :::
 
 ### Decision Table: RVO Applicability
@@ -511,7 +511,7 @@ std::string wrapped_return() {
 :::note
 Of the most performance-critical aspects of C++. In a well-written C++ program, objects are
 Constructed in place (RVO), moved between scopes (move constructors), and swapped (swap idiom).
-Copies are the exception, not the rule. Understanding the fallback chain (RVO → NRVO → implicit move
+Copies are the [exception](/glossary/), not the rule. Understanding the fallback chain (RVO → NRVO → implicit move
 → copy) is essential for writing code that is both correct and efficient.
 :::
 
@@ -583,7 +583,7 @@ int main() {
 
 ## 8.7 RVO with Inheritance
 
-Guaranteed copy elision applies across inheritance hierarchies. When a prvalue of derived type is
+Guaranteed copy elision applies across [inheritance](/glossary/) hierarchies. When a prvalue of derived type is
 Used to initialize a base-type variable, the elision does NOT apply (because the types differ), and
 the copy/move constructor is called. But when the types match, elision applies normally:
 
@@ -734,7 +734,7 @@ NRVO is an optimization that is disabled in debug builds (`-O0`). This has pract
 3. **Destructors are called on moved-from objects in debug builds.** If NRVO applies, the local
    variable is constructed in the return slot and is not destroyed in the callee. If NRVO fails, the
    local variable is moved from, and the moved-from object is destroyed at the end of the callee.
-   This changes the order and count of destructor calls.
+   This changes the order and count of [destructor](/glossary/) calls.
 
 ```cpp
 #include <iostream>
@@ -776,7 +776,7 @@ Requires. For example:
   are returned in registers, not via the hidden return slot pointer. For these types, RVO is
   irrelevant, there is no memory location to elide into.
 
-- **Virtual function returns:** If a virtual function returns a non-trivial type, the ABI must
+- **[Virtual function](/glossary/) returns:** If a virtual function returns a non-trivial type, the ABI must
   ensure that the caller provides a return slot. The callee cannot construct the return value in a
   register because the caller does not know the dynamic type at the call site.
 
@@ -802,8 +802,8 @@ int main() {
 
 ## 8.12 Interaction with `std::initializer_list`
 
-Returning a `std::initializer_list` from a function is dangerous because the list References a
-temporary array. The temporary array's lifetime ends when the function returns, so the Returned
+Returning a `std::initializer_list` from a function is dangerous because the [list](/glossary/) References a
+temporary [array](/glossary/). The temporary array's lifetime ends when the function returns, so the Returned
 `initializer_list` is dangling:
 
 ```cpp
@@ -831,7 +831,7 @@ it references is a temporary whose lifetime does not extend past the function re
 NRVO is an optimization that compilers apply at higher optimization levels. In debug builds (`-O0`
 On GCC/Clang), NRVO is not applied, resulting in extra move constructor calls. This means Code that
 works correctly in debug mode (relying on destructors being called for moved-from objects) May
-exhibit different behavior than optimized builds. Always test move semantics at `-O2` or higher.
+exhibit different behavior than optimized builds. Always test [move semantics](/glossary/) at `-O2` or higher.
 
 ### 2. NRVO and Address-Taken Variables
 

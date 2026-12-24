@@ -13,9 +13,9 @@ sources:
 
 ## What Guide Signs Do
 
-Guide signs are the network's wayfinding layer: green for directions
+[Guide signs](/glossary/) are the network's wayfinding layer: green for directions
 and distances, blue for motorist services, brown for recreation and
-cultural sites. Warning and regulatory signs tell you what to *do*;
+cultural sites. Warning and [regulatory signs](/glossary/) tell you what to *do*;
 guide signs tell you *where you are* and *how to get where you're
 going*. Written tests check both the color meanings and route-marker
 logic.
@@ -28,7 +28,7 @@ logic.
   (post-2000s renumbering), so "Exit 212" means mile 212, a built-in
   navigation check.
 - **Action-point signs**: "Exit 25 to 1 mile", then ½ mile, then the
-  exit gore with an arrow. Position your lane change at the first one.
+  exit gore with an arrow. Position your [lane change](/glossary/) at the first one.
 - **Destination/junction signs**: announce upcoming route numbers;
   a shield with "TO" routes you via a connector.
 - **Advance guide sign test trap**: the correct lane for an exit is

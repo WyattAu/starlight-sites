@@ -24,7 +24,7 @@ categories:
 
 ## Java Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across five major domains of Java programming: Object-Oriented Programming, Collections Framework, Concurrency, Streams API, and Exception Handling. Each problem tests code analysis, debugging, and understanding of Java semantics. Work through all problems before checking the answer key.
+This practice test covers 30 problems across five major domains of Java programming: [Object](/glossary/)-Oriented Programming, Collections Framework, Concurrency, Streams API, and [Exception](/glossary/) Handling. Each problem tests code analysis, debugging, and understanding of Java semantics. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -126,7 +126,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-When a class implements two interfaces with the same default method, the compiler requires the class to override the method and explicitly choose which interface's version to call. `Diplomat` overrides `greet()`calls `Greetable.super.greet()` (outputs "Hello "), then prints "colleague".
+When a [class](/glossary/) implements two interfaces with the same default method, the compiler requires the class to override the method and explicitly choose which [interface](/glossary/)'s version to call. `Diplomat` overrides `greet()`calls `Greetable.super.greet()` (outputs "Hello "), then prints "colleague".
 
 `medium`1 mark
 
@@ -164,7 +164,7 @@ public class Main {
 
 **Correct: B** (index 1)
 
-Records generate `equals()` based on component values, so `p1.equals(p2)` is `true`. However, `==` compares references, `p1` and `p2` are different objects, so `p1 == p2` is `false`. `p1.x()` returns 3, `p2.y()` returns 4, sum is 7.
+[Records](/glossary/) generate `equals()` based on component values, so `p1.equals(p2)` is `true`. However, `==` compares references, `p1` and `p2` are different objects, so `p1 == p2` is `false`. `p1.x()` returns 3, `p2.y()` returns 4, sum is 7.
 
 `easy`1 mark
 
@@ -172,19 +172,19 @@ Records generate `equals()` based on component values, so `p1.equals(p2)` is `tr
 
 ### P4, Sealed Classes
 
-Which statement about sealed classes in Java 17+ is correct?
+Which statement about [sealed classes](/glossary/) in Java 17+ is correct?
 
 | # | Option |
 | --- | --- |
-| A | Sealed classes can only be extended by classes in the same package |
-| B | Permitted subclasses must be final, sealed, or non-sealed |
+| A | Sealed classes can only be extended by classes in the same [package](/glossary/) |
+| B | Permitted subclasses must be [final](/glossary/), sealed, or non-sealed |
 | C | Sealed classes cannot implement interfaces |
 | D | Sealed classes replace abstract classes entirely |
 | E | Permitted subclasses can be in any module |
 
 **Correct: B** (index 1)
 
-A sealed class restricts which classes may extend it by listing `permits` in the class declaration. Each permitted subclass must be declared `final` (no further extension), `sealed` (further restricted), or `non-sealed` (opens the hierarchy back up). Permitted subclasses can be in different packages if they are in the same module.
+A [sealed class](/glossary/) restricts which classes may extend it by listing `permits` in the class declaration. Each permitted subclass must be declared `final` (no further extension), `sealed` (further restricted), or `non-sealed` (opens the hierarchy back up). Permitted subclasses can be in different packages if they are in the same module.
 
 `medium`1 mark
 
@@ -192,7 +192,7 @@ A sealed class restricts which classes may extend it by listing `permits` in the
 
 ### P5, Equals and HashCode Contract
 
-What happens when you use a custom class as a HashMap key without overriding `equals` and `hashCode`?
+What happens when you use a custom class as a [HashMap](/glossary/) key without overriding `equals` and `hashCode`?
 
 ```java
 class FileKey {
@@ -342,7 +342,7 @@ What is the time complexity of `HashMap.get()` in the worst case?
 
 **Correct: C** (index 2)
 
-In the worst case, all keys hash to the same bucket, forming a linked list (or red-black tree after Java 8's treeification threshold of 8). Traversing the bucket is O(n). With treeification, worst case becomes O(log n), but the theoretical worst case before treeification is O(n).
+In the worst case, all keys hash to the same bucket, forming a linked [list](/glossary/) (or red-black tree after Java 8's treeification threshold of 8). Traversing the bucket is O(n). With treeification, worst case becomes O(log n), but the theoretical worst case before treeification is O(n).
 
 `medium`1 mark
 
@@ -398,7 +398,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-Using `Iterator.remove()` is the safe way to remove elements during iteration. It updates the iterator's internal state, so no `ConcurrentModificationException` is thrown. The element "b" is removed, leaving `[a, c, d]`.
+Using `Iterator.remove()` is the safe way to remove elements during iteration. It updates the [iterator](/glossary/)'s internal state, so no `ConcurrentModificationException` is thrown. The element "b" is removed, leaving `[a, c, d]`.
 
 `easy`1 mark
 
@@ -418,7 +418,7 @@ Which statement about `ConcurrentHashMap` is true?
 
 **Correct: C** (index 2)
 
-`ConcurrentHashMap` uses a more fine-grained locking strategy (bucket-level or striping in Java 7, CAS + synchronized on individual buckets in Java 8+). This allows concurrent reads and writes without locking the entire map. It does not permit null keys or values. It is significantly faster than `synchronizedMap` under contention.
+`ConcurrentHashMap` uses a more fine-grained locking strategy (bucket-level or striping in Java 7, CAS + [synchronized](/glossary/) on individual buckets in Java 8+). This allows concurrent reads and writes without locking the entire map. It does not permit null keys or values. It is significantly faster than `synchronizedMap` under contention.
 
 `medium`1 mark
 
@@ -538,7 +538,7 @@ public class Counter {
 
 **Correct: A** (index 0)
 
-The `synchronized (this)` block ensures mutual exclusion, only one thread executes `count++` at a time. Both threads iterate 1000 times, so the result is always 2000. Without synchronization, the result would be nondeterministic (sometimes less than 2000 due to race conditions).
+The `synchronized (this)` block ensures mutual exclusion, only one [thread](/glossary/) executes `count++` at a time. Both threads iterate 1000 times, so the result is always 2000. Without synchronization, the result would be nondeterministic (sometimes less than 2000 due to race conditions).
 
 `medium`1 mark
 
@@ -566,7 +566,7 @@ Which statement about the `volatile` keyword is correct?
 
 ### P17, Virtual Threads Blocking
 
-What is a key characteristic of virtual threads in Java 21+?
+What is a key characteristic of [virtual threads](/glossary/) in Java 21+?
 
 | # | Option |
 | --- | --- |
@@ -612,7 +612,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-`thenCombine` combines the results of two futures once both complete. `f1` produces "Hello", `f2` produces " World". The combiner function concatenates them: "Hello" + " World" = "Hello World". `.get()` blocks until the result is available.
+`thenCombine` combines the results of two futures once both complete. `f1` produces "Hello", `f2` produces " World". The combiner [function](/glossary/) concatenates them: "Hello" + " World" = "Hello World". `.get()` blocks until the result is available.
 
 `easy`1 mark
 
@@ -885,7 +885,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-Try-with-resources acquires the resource first (prints "open "), executes the block (prints "use "), then automatically calls `close()` (prints "close ") even if an exception occurs. This ensures deterministic resource cleanup.
+[Try-with-resources](/glossary/) acquires the resource first (prints "open "), executes the block (prints "use "), then automatically calls `close()` (prints "close ") even if an exception occurs. This ensures deterministic resource cleanup.
 
 `easy`1 mark
 
@@ -1042,9 +1042,9 @@ The inner try throws an `IOException`. The catch block wraps it in an `AppExcept
 
 ## Cross-References
 
-- **[Object-Oriented Programming](https://java.wyattau.com/hub)**, Classes, inheritance, polymorphism, and design patterns
-- **[Collections Framework](https://java.wyattau.com/hub)**, Data structures, iterators, and concurrent collections
-- **[Concurrency](https://java.wyattau.com/hub)**, Threads, locks, virtual threads, and CompletableFuture
+- **[Object-Oriented Programming](https://java.wyattau.com/hub)**, Classes, [inheritance](/glossary/), [polymorphism](/glossary/), and design patterns
+- **[Collections Framework](https://java.wyattau.com/hub)**, Data structures, iterators, and [concurrent collections](/glossary/)
+- **[Concurrency](https://java.wyattau.com/hub)**, Threads, locks, virtual threads, and [CompletableFuture](/glossary/)
 - **[Streams API](https://java.wyattau.com/hub)**, Functional-style operations on collections
 - **[Exception Handling](https://java.wyattau.com/hub)**, Try-with-resources, custom exceptions, and error propagation
 - **[Computer Science](https://computer-science.wyattau.com/hub)**, Algorithms and data structures that underpin Java collections
@@ -1054,7 +1054,7 @@ The inner try throws an `IOException`. The catch block wraps it in an `AppExcept
 
 ## Tips for Using This Practice Test
 
-1. **Trace code by hand.** Follow each variable through the method call stack. Do not guess.
+1. **Trace code by hand.** Follow each variable through the method call [stack](/glossary/). Do not guess.
 2. **Know the Collections contracts.** Understanding `equals`/`hashCode`, `Comparable`and iterator semantics is essential.
 3. **Understand the "why".** Java design decisions (generics type erasure, checked exceptions, virtual threads) have clear rationale. Understanding the motivation makes the rules easier to remember.
 4. **Practise concurrency mentally.** Visualise thread interleavings to identify race conditions and deadlocks.

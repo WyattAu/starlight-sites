@@ -32,7 +32,7 @@ are essential for university-level mathematics, physics, and engineering.
 
 | Board      | Paper    | Notes                                                             |
 | ---------- | -------- | ----------------------------------------------------------------- |
-| AQA        | Paper 1  | Integration by parts, inverse trig integrals, volumes, arc length |
+| AQA        | Paper 1  | [Integration by parts](/glossary/), inverse trig integrals, volumes, arc length |
 | Edexcel    | FP1, FP2 | Parts in FP1; inverse trig, volumes, arc length in FP2            |
 | OCR (A)    | Paper 1  | Parts, inverse trig integrals, volumes                            |
 | CIE (9231) | P1, P2   | Parts and volumes in P1; arc length and surface area in P2        |
@@ -223,7 +223,7 @@ $$
 
 ### 2.2 Irreducible quadratic factors
 
-When the denominator contains an irreducible quadratic $ax^2 + bx + c$ (discriminant
+When the denominator contains an irreducible quadratic $ax^2 + bx + c$ ([discriminant](/glossary/)
 $b^2 - 4ac < 0$), the partial fraction has a linear numerator over the quadratic, leading to $\ln$
 and $\arctan$ terms.
 
@@ -1099,7 +1099,7 @@ Arc length and area calculations are used extensively in mechanics for work-ener
 
 ### 11.4 Calculus and hyperbolic functions
 
-The inverse hyperbolic functions arise from integration:
+The inverse [hyperbolic functions](/glossary/) arise from integration:
 $\displaystyle\int \frac{dx}{\sqrt{x^2+a^2}} = \operatorname{arsinh}(x/a) + C$. See
 [Hyperbolic Functions](/further-maths/pure/hyperbolic-functions/).
 

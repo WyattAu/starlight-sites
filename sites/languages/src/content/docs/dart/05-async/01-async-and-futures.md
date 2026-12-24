@@ -351,7 +351,7 @@ final result = await compute(expensiveFunction, inputData);
 :::
 
 :::caution
-Between isolates. For large data transfers, use `Isolate.exit()` (Dart 2.19+) to transfer ownership
+Between isolates. For large data transfers, use `Isolate.exit()` (Dart 2.19+) to transfer [ownership](/glossary/)
 instead of copying.
 
 ## Event Loop Priority
@@ -400,7 +400,7 @@ Microtasks) run before `Future.delayed` callbacks (which schedule events).
 
 **Why it matters:** This model makes Flutter UIs responsive by design, the event loop always returns to processing UI events between async operations. But CPU-heavy work on the main isolate blocks the receptionist, freezing the entire app.
 
-**The key insight:** Dart's concurrency model trades shared-memory threads for isolated message-passing, eliminating data races by architecture, not by discipline.
+**The key insight:** Dart's concurrency model trades shared-memory threads for isolated message-passing, eliminating [data races](/glossary/) by architecture, not by discipline.
 
 ## Common Pitfalls
 
@@ -478,5 +478,5 @@ implementation, and key applications.
 - **[Error Handling](/dart/error-handling/):** Try-catch patterns for Future errors and zone error handlers.
 - **[Entry Point](/dart/03-basics/entrypoint/):** How the event loop initializes from `main()`.
 - **[Variables](/dart/03-basics/variables/):** Nullable and late variables in asynchronous code.
-- **[Best Practices](/dart/best-practices/):** Recommended patterns for async/await and isolate usage.
+- **[Best Practices](/dart/best-practices/):** Recommended patterns for [async/await](/glossary/) and isolate usage.
 :::

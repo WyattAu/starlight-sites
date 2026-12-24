@@ -21,9 +21,9 @@ categories:
 
 ## Argument Deduction (Class and Function)
 
-Template argument deduction allows the compiler to infer template parameters from the types of
-Arguments provided at call sites or construction sites. This section covers function template
-Argument deduction, class template argument deduction (CTAD, C++17), and explicit deduction guides.
+Template argument deduction allows the [compiler](/glossary/) to infer template parameters from the types of
+Arguments provided at call sites or construction sites. This section covers [function](/glossary/) template
+Argument deduction, [class](/glossary/) template argument deduction (CTAD, C++17), and explicit deduction guides.
 
 ## Function Template Argument Deduction
 
@@ -67,7 +67,7 @@ Type against it. The rules are:
 1. **Top-level CV-qualifiers are stripped** from the argument before matching.
 2. **References are not deduced differently** from non-references at the top level -- `T&` and `T`
    deduce the same `T`.
-3. **Array-to-pointer decay** and **function-to-pointer decay** apply to arguments.
+3. **[Array](/glossary/)-to-[pointer](/glossary/) decay** and **function-to-pointer decay** apply to arguments.
 4. Each deduced template parameter must produce a **consistent type** across all deduction sites.
 
 ```cpp
@@ -100,7 +100,7 @@ int main() {
 
 ### Formal Deduction Algorithm
 
-The deduction algorithm [N4950 S13.8.2.1] proceeds as follows:
+The deduction [algorithm](/glossary/) [N4950 S13.8.2.1] proceeds as follows:
 
 1. For each function parameter `P_i` and corresponding argument `A_i`. The compiler forms a deduction
    pair $\lt P_i, A_i \gt$.
@@ -110,7 +110,7 @@ The deduction algorithm [N4950 S13.8.2.1] proceeds as follows:
    rank, both `T` and `C` are deduced.
 4. If $P_i$ has the form `T(...)`A function type, and $A_i$ is a function type of compatible
    signature, `T` is deduced.
-5. Top-level cv-qualifiers on $A_i$ are ignored. Reference-ness on $A_i$ is ignored unless $P_i$ is
+5. Top-level cv-qualifiers on $A_i$ are ignored. [Reference](/glossary/)-ness on $A_i$ is ignored unless $P_i$ is
    a reference type.
 6. After all deduction pairs are processed, each template parameter must have received exactly one
    consistent deduction. If any parameter received contradictory deductions, deduction fails.
@@ -211,10 +211,10 @@ int main() {
 ```
 
 :::caution
-Parameter of the form `T&&` where `T` is a template parameter of the function template itself. The
+Parameter of the form `T&&` where `T` is a template parameter of the [function template](/glossary/) itself. The
 Following are **not** forwarding references:
 
-- `std::vector&lt;T&gt;&amp;&amp;` (T is a class template parameter, not a function template
+- `std::vector&lt;T&gt;&amp;&amp;` (T is a [class template](/glossary/) parameter, not a function template
   parameter)
 - `T&amp;&amp;` in a class template member function where T is the class template parameter
 - `const T&amp;&amp;` (the `const` prevents the forwarding reference interpretation)
@@ -306,7 +306,7 @@ to the pointer type when the parameter is by value.
 
 ## Class Template Argument Deduction (CTAD)
 
-Starting with C++17, the compiler can deduce class template arguments from constructor arguments
+Starting with C++17, the compiler can deduce class template arguments from [constructor](/glossary/) arguments
 [N4950 S16.3.1.1]. This eliminates the need to repeat type arguments that the compiler can figure
 Out.
 
@@ -555,7 +555,7 @@ int main() {
 
 ## `auto` Deduction vs Template Deduction
 
-The `auto` keyword in variable declarations and function return types uses deduction rules that are
+The `auto` keyword in [variable](/glossary/) declarations and function return types uses deduction rules that are
 Similar to, but not identical with, template argument deduction [N4950 S10.1.7.1]. The key
 Difference appears with braced initializers.
 
@@ -590,7 +590,7 @@ The formal difference [N4950 S10.1.7.1] is:
 
 - **`auto x = {expr};`** always deduces `std::initializer_list`Just like template deduction.
 - **`auto x{expr};`** (direct initialization) in C++17 deduces `std::initializer_list`. But in C++20
-  it deduces the type of `expr` directly (following the rules for copy-list-initialization of a
+  it deduces the type of `expr` directly (following the rules for copy-[list](/glossary/)-initialization of a
   plain `auto`).
 
 ```cpp
@@ -842,7 +842,7 @@ Argument deduction is the compiler playing detective, it looks at the function a
 2. **CV-qualifier stripping.** Top-level `const` and `volatile` qualifiers are stripped from
    arguments during deduction. The template parameter `T` in `f(const T&)` will never be `const`.
 
-3. **CTAD with string literals.** `std::pair p{"hello", "world"}` deduces
+3. **CTAD with [string](/glossary/) literals.** `std::pair p{"hello", "world"}` deduces
    `std::pair&lt;const char*, const char*&gt;`. Not `std::pair&lt;std::string, std::string&gt;`. Use
    `std::pair&lt;std::string, std::string&gt;` explicitly or provide a deduction guide.
 
@@ -855,7 +855,7 @@ Argument deduction is the compiler playing detective, it looks at the function a
 
 6. **Forwarding reference is not `T&&` in all contexts.** The parameter must be exactly `T&&` where
    `T` is a deduced template parameter of the enclosing function template. A `T&&` where `T` is a
-   class template parameter is a plain rvalue reference, not a forwarding reference.
+   class template parameter is a plain [rvalue reference](/glossary/), not a forwarding reference.
 
 7. **Non-deduced contexts in return types.** Template parameters that appear only in the return type
    cannot be deduced. Either make them appear in the parameter list or provide them explicitly.

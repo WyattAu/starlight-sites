@@ -16,7 +16,7 @@ description: "Study notes for Inheritance and Polymorphism with worked examples,
 
 ## Inheritance
 
-Inheritance allows a class (subclass) to extend another class (superclass), acquiring its fields and
+[Inheritance](/glossary/) allows a [class](/glossary/) (subclass) to extend another class (superclass), acquiring its fields and
 Methods. The `extends` keyword establishes an "is-a" relationship. Java supports **single class
 Inheritance**, a class can extend exactly one superclass, but can implement multiple interfaces.
 
@@ -57,7 +57,7 @@ public class Dog extends Animal {
 
 ### Method Overriding with `@Override`
 
-A subclass can override a non-final, non-static method of its superclass. The `@Override` annotation
+A subclass can override a non-[final](/glossary/), non-[static](/glossary/) method of its superclass. The `@Override` annotation
 Tells the compiler to verify that you are actually overriding a superclass method. If you misspell
 the method name or get the signature wrong, the compiler will report an error instead of silently
 Creating an overloaded method.
@@ -77,7 +77,7 @@ public class Dog extends Animal {
 
 **Rules for overriding:**
 
-- The method must have the same name, return type, and parameter list.
+- The method must have the same name, return type, and parameter [list](/glossary/).
 - The access level cannot be more restrictive (can widen, not narrow).
 - Cannot override `static`, `final` or `private` methods (static methods are hidden, not overridden).
 - Cannot throw checked exceptions that are broader than the superclass method"s exceptions (can
@@ -85,7 +85,7 @@ public class Dog extends Animal {
 
 ### The `super` Keyword
 
-`super` has two uses: calling a superclass constructor and accessing a superclass member (field or
+`super` has two uses: calling a superclass [constructor](/glossary/) and accessing a superclass member (field or
 Method).
 
 ```java
@@ -134,7 +134,7 @@ public class Derived extends Base {
 
 Constructor execution order: superclass constructor runs first, then subclass fields are
 Initialized, then subclass constructor body executes. This ensures that the superclass part of the
-Object is fully constructed before the subclass adds its own state.
+[Object](/glossary/) is fully constructed before the subclass adds its own state.
 
 ```java
 public class A {
@@ -162,7 +162,7 @@ new B();
 
 <div class="table-wrap">
 
-| Modifier          | Class | Package | Subclass | World |
+| Modifier          | Class | [Package](/glossary/) | Subclass | World |
 | ----------------- | ----- | ------- | -------- | ----- |
 | `public`          | Yes   | Yes     | Yes      | Yes   |
 | `protected`       | Yes   | Yes     | Yes      | No    |
@@ -203,10 +203,10 @@ public class Base {
 
 ### Compile-Time vs Runtime Polymorphism
 
-**Compile-time polymorphism** (method overloading), the compiler resolves which method to call
+**Compile-time [polymorphism](/glossary/)** ([method overloading](/glossary/)), the compiler resolves which method to call
 Based on the static types of the arguments at compile time.
 
-**Runtime polymorphism** (method overriding), the JVM resolves which method to call based on the
+**Runtime polymorphism** ([method overriding](/glossary/)), the JVM resolves which method to call based on the
 Actual type of the object at runtime. This is the polymorphism that matters for the "is-a"
 Relationship.
 
@@ -276,7 +276,7 @@ public class Point {
 
 ## Abstract Classes
 
-An abstract class is a class declared with the `abstract` keyword. It may contain abstract methods
+An [abstract class](/glossary/) is a class declared with the `abstract` keyword. It may contain abstract methods
 (declared without a body) and concrete methods. You cannot instantiate an abstract class directly.
 
 ```java
@@ -339,7 +339,7 @@ Semantics with no shared state (prior to Java 8).
 
 ## Interfaces
 
-An interface defines a contract that implementing classes must fulfill. Since Java 8, interfaces can
+An [interface](/glossary/) defines a contract that implementing classes must fulfill. Since Java 8, interfaces can
 have default methods, static methods, and (since Java 9) private methods.
 
 ### Interface Evolution
@@ -371,7 +371,7 @@ public interface Drawable {
 
 ### Functional Interfaces
 
-A functional interface has exactly one abstract method. It can be used as the target of a lambda
+A [functional interface](/glossary/) has exactly one abstract method. It can be used as the target of a lambda
 Expression. The `@FunctionalInterface` annotation is optional but recommended, the compiler will
 Verify the constraint.
 
@@ -392,7 +392,7 @@ Built-in functional interfaces in `java.util.function`:
 
 | Interface                 | Abstract Method   | Signature       |
 | ------------------------- | ----------------- | --------------- |
-| `Predicate&lt;T&gt;`      | `boolean test(T)` | T -&gt; boolean |
+| `Predicate&lt;T&gt;`      | `boolean test(T)` | T -&gt; [boolean](/glossary/) |
 | `Function&lt;T,R&gt;`     | `R apply(T)`      | T -&gt; R       |
 | `Consumer&lt;T&gt;`       | `void accept(T)`  | T -&gt; void    |
 | `Supplier&lt;T&gt;`       | `T get()`         | () -&gt; T      |
@@ -626,7 +626,7 @@ if (a instanceof Dog d) {
 
 ### Pattern Matching with `switch` (JDK 21)
 
-Java 21 finalized pattern matching for switch, allowing you to match on types directly:
+Java 21 finalized [pattern matching](/glossary/) for switch, allowing you to match on types directly:
 
 ```java
 public String describe(Object obj) {
@@ -671,7 +671,7 @@ public double area(Shape shape) {
 
 ## Sealed Classes for Restricted Hierarchies
 
-Sealed classes (JDK 17) restrict which classes can extend or implement them. This enables the
+[Sealed classes](/glossary/) (JDK 17) restrict which classes can extend or implement them. This enables the
 Compiler to verify exhaustive pattern matching.
 
 ```java
@@ -700,7 +700,7 @@ public non-sealed class Multiply extends Expr {
 
 **Permitted subclass rules:**
 
-- The permitted subclasses must be in the same module (if the sealed class is in a named module) or
+- The permitted subclasses must be in the same module (if the [sealed class](/glossary/) is in a named module) or
   the same package (if in the unnamed module).
 - Permitted subclasses must use one of: `final`, `sealed` or `non-sealed`.
 - The sealed class and its permitted subclasses must co-compile (or be in the same compilation
@@ -708,7 +708,7 @@ public non-sealed class Multiply extends Expr {
 
 ## Record Patterns
 
-Record patterns (JDK 21, JEP 440) destructure record instances directly in pattern matching:
+[Record](/glossary/) patterns (JDK 21, JEP 440) destructure record instances directly in pattern matching:
 
 ```java
 record Point(double x, double y) {}
@@ -947,5 +947,5 @@ Inheritance establishes an is-a relationship where a subclass inherits fields an
 
 - [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and access modifiers
 - [Streams API](/05-streams/streams-api/) -- functional interfaces and lambdas
-- [Concurrency](/06-concurrency/concurrency/) -- thread safety and synchronization
+- [Concurrency](/06-concurrency/concurrency/) -- [thread](/glossary/) safety and synchronization
 :::

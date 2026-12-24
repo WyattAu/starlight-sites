@@ -13,7 +13,7 @@ categories:
 
 ## Posterior Asymptotics and the Bernstein–von Mises Theorem
 
-**Tier: R (Research).** Builds on measure-theoretic probability and the
+**Tier: R (Research).** Builds on measure-theoretic [probability](/glossary/) and the
 undergraduate treatment of point estimation. This is where Bayesian statistics
 meets asymptotic analysis, and where the question "when is the Bayesian answer
 also the frequentist answer?" becomes a theorem.
@@ -22,7 +22,7 @@ also the frequentist answer?" becomes a theorem.
 
 Attempt these from memory before reading.
 
-- State the weak law of large numbers and the central limit theorem.
+- State the weak law of large numbers and the central [limit](/glossary/) theorem.
 - What is the Fisher information for an i.i.d. sample? For what class of models
   is it well defined?
 - What is a prior, a posterior, and a marginal likelihood; in measure-theoretic
@@ -79,13 +79,13 @@ the beta prior with $\alpha = \beta = 1/2$ puts unbounded density at 0 and 1,
 and consistency at $p_0 = 0$ then requires care.
 
 > **Exercise.** Show the posterior mass outside $(p_0 \pm \varepsilon)$ is
-> bounded by $e^{-c n}$ for some $c > 0$, using Hoeffding's inequality on the
+> bounded by $e^{-c n}$ for some $c > 0$, using Hoeffding's [inequality](/glossary/) on the
 > likelihood ratio.
 
 ### Proofs of the consistency theorems
 
 **Theorem (Doob, proved).** Let the model be identifiable; distinct $\theta$
-give distinct laws of the infinite sequence; and let $\pi(\Theta_0) > 0$. Then
+give distinct laws of the infinite [sequence](/glossary/); and let $\pi(\Theta_0) > 0$. Then
 the posterior is consistent at $\pi$-almost every $\theta$: under the joint law
 $\pi \otimes P_\theta^{\mathbb{N}}$, the posterior of every neighbourhood of
 $\theta_0$ tends to $1$.
@@ -100,7 +100,7 @@ $$
 
 The tower property of conditional expectation gives
 $\mathbb{E}[M_{n+1} \mid X_1, \dots, X_n] = M_n$: the $M_n$ form a **bounded
-martingale**, values in $[0, 1]$. By Doob's martingale convergence theorem,
+martingale**, values in $[0, 1]$. By Doob's martingale [convergence](/glossary/) theorem,
 $M_n \to M_\infty$ almost surely, and the limit is the conditional expectation
 of the indicator against the *full* data σ-field:
 
@@ -256,7 +256,7 @@ the model-based one.
 **Separation and irregular identification.** In mixture models and other
 singularly identifiable models, the Fisher information can be singular and BvM
 fails in a strong sense. Posterior contraction can be slower than any
-polynomial rate; recent work (e.g. on deconvolution and mixture proportions)
+[polynomial](/glossary/) rate; recent work (e.g. on deconvolution and mixture proportions)
 quantifies exactly how much slower.
 
 **High dimension.** If $k = k_n$ grows with $n$, BvM holds only for
@@ -277,7 +277,7 @@ high-dimensional $k_n^5/n \to 0$ condition are all proved by running the same
 argument with harder estimates inside it.
 
 Write it in one dimension. The $k$-dimensional case is identical with
-$I(\theta_0)$ a matrix and $\Delta_n$ a vector; only the notation is heavier.
+$I(\theta_0)$ a [matrix](/glossary/) and $\Delta_n$ a [vector](/glossary/); only the notation is heavier.
 
 **Step 1: local asymptotic normality.** Reparametrise to the *local* parameter
 $h = \sqrt{n}(\theta - \theta_0)$ and expand the log-likelihood ratio about
@@ -324,7 +324,7 @@ $$
 $$
 
 Both factors are now under control: the prior factor is bounded, and tends to
-$1$ uniformly on compacts by continuity of $\pi$ at $\theta_0$; and $Z_{n,h}$ is
+$1$ uniformly on compacts by [continuity](/glossary/) of $\pi$ at $\theta_0$; and $Z_{n,h}$ is
 the LAN expression from Step 2. This is the whole reason the theorem needs the
 prior to be *positive and continuous at $\theta_0$*; positivity keeps the
 normalising constant from vanishing, and continuity makes the prior factor
@@ -344,7 +344,7 @@ decays exponentially, by Schwartz's test condition; the same condition that
 gave posterior consistency in the section above. The theorem is not independent
 of consistency; it is consistency plus a local Gaussian approximation.
 
-**Step 5: the characteristic function.** For the *total variation* statement
+**Step 5: the characteristic [function](/glossary/).** For the *total variation* statement
 claimed, it suffices to prove convergence of characteristic functions on the
 local parameter, since the tails are already handled in Step 4. For
 $t \in \mathbb{R}$,
@@ -424,20 +424,20 @@ unbounded and the parameter space is not locally identifiable.
    $X_i | \theta \sim P_\theta$.
 2. (Real analysis.) Prove the Laplace approximation
    $\int e^{-n f(\theta)} d\theta \approx e^{-n f(\hat\theta)} \sqrt{2\pi/(n f''(\hat\theta))}$ and identify where regularity is used.
-3. (Probability.) Show that for the Bernoulli model the posterior variance is
+3. (Probability.) Show that for the Bernoulli model the posterior [variance](/glossary/) is
    $\hat p (1 - \hat p)/(n + \alpha + \beta)$, and compare to the Cramér–Rao
    bound.
 4. (Functional analysis.) In the white noise model, show the eigenvalues of the
    covariance operator of the Gaussian prior on $H^\beta$ decay as $j^{-2\beta}$,
    and connect that to the contraction rate.
 5. (Decision theory.) Under squared-error loss show the Bayes estimator is the
-   posterior mean, and under BvM show it agrees with the MLE to order
+   posterior [mean](/glossary/), and under BvM show it agrees with the MLE to order
    $O(n^{-1})$.
 
 ## See Also
 
 - [Probability and Statistics](/8-probability-and-statistics/probability-spaces/): the Tier-F probability background
-- [Measure Theory](/10-measure-theory/measures/); the integral the
+- [Measure Theory](/10-measure-theory/measures/); the [integral](/glossary/) the
   posterior is defined with
 - [Functional Analysis](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/): Hilbert spaces in the white-noise model
 - [How to Use These Notes](/how-to-use/); the method

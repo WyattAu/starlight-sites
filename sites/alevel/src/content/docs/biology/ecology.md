@@ -331,7 +331,7 @@ Following Rachel Carson's _Silent Spring_ (1962).
 
 ### 5.3 Deforestation
 
-Removal of forests for agriculture, logging, and urbanisation has consequences:
+Removal of forests for agriculture, logging, and [urbanisation](/glossary/) has consequences:
 
 - Loss of biodiversity (habitat destruction, species extinction).
 - Increased $\mathrm{CO_2}$ (loss of photosynthesis, release from burning).
@@ -784,7 +784,7 @@ eventually woodland. Secondary succession occurs on previously colonised land wh
 Community has been removed but soil remains (e.g., after a forest fire, abandoned farmland, or
 clearance). It proceeds faster because soil (with its nutrients, seed bank, and microorganisms) is
 already present, so the pioneer stage is bypassed and colonisation by higher-order species can begin
-Immediately. Example: regeneration of forest after a wildfire, where grasses and shrubs colonise
+Immediately. Example: [regeneration](/glossary/) of forest after a wildfire, where grasses and shrubs colonise
 Quickly, followed by tree seedlings.
 
 <b>If you get this wrong, revise:</b> [Primary Succession](#41-primary-succession)

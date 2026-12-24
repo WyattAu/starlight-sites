@@ -27,7 +27,7 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ## Intuition
 
-ODEs describe how quantities change in relation to their current state, they're the mathematical language of dynamics. A first-order ODE like dy/dx = f(x, y) defines a slope field, and solutions are curves that follow those slopes. Linear ODEs have superposition: if y₁ and y₂ are solutions, so is any combination. The Laplace transform converts differential equations into algebraic equations, solving initial value problems systematically. The key insight is that ODEs encode rates of change as relationships between a function and its derivatives.
+ODEs describe how quantities change in relation to their current state, they're the mathematical language of dynamics. A first-order ODE like dy/dx = f(x, y) defines a slope field, and solutions are curves that follow those slopes. Linear ODEs have superposition: if y₁ and y₂ are solutions, so is any [combination](/glossary/). The Laplace transform converts differential equations into algebraic equations, solving initial value problems systematically. The key insight is that ODEs encode rates of change as relationships between a [function](/glossary/) and its derivatives.
 
 ## Common Pitfalls
 
@@ -35,7 +35,7 @@ ODEs describe how quantities change in relation to their current state, they're 
 - **Characteristic equation sign errors**: When solving ay'' + by' + cy = 0, the characteristic equation ar² + br + c = 0 must match the ODE's coefficients exactly, sign errors produce wrong roots.
 - **Particular solution forgetting homogeneous**: The general solution is y = y_h + y_p (homogeneous + particular), omitting y_h gives an incomplete solution that doesn't satisfy arbitrary initial conditions.
 - **Forgetting constant solutions in separable equations**: When dividing by h(y), you may lose constant solutions where h(y) = 0. Always check for equilibrium solutions.
-- **Laplace transform domain errors**: The Laplace transform requires the function to be of exponential order. Functions that grow too fast (e.g., `e^{t²}`) do not have Laplace transforms.
+- **Laplace transform [domain](/glossary/) errors**: The Laplace transform requires the function to be of exponential order. Functions that grow too fast (e.g., `e^{t²}`) do not have Laplace transforms.
 
 ---
 
@@ -43,10 +43,10 @@ ODEs describe how quantities change in relation to their current state, they're 
 
 ## Cross-References
 
-- **ODEs:** Differential equation solution methods and classification.
-- **Multivariable Calculus:** Vector fields and gradients used in ODE systems; systems of ODEs require multivariable calculus.
-- **Complex Analysis:** Contour integration for inverse Laplace transforms and solving linear ODEs.
-- **Linear Algebra:** Systems of linear ODEs use eigenvalues and matrix exponentials.
+- **ODEs:** [Differential equation](/glossary/) solution methods and classification.
+- **Multivariable Calculus:** [Vector](/glossary/) fields and gradients used in ODE systems; systems of ODEs require multivariable calculus.
+- **Complex Analysis:** Contour [integration](/glossary/) for inverse Laplace transforms and solving linear ODEs.
+- **Linear Algebra:** Systems of linear ODEs use eigenvalues and [matrix](/glossary/) exponentials.
 
 ## See also
 

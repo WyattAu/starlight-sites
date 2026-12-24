@@ -21,15 +21,15 @@ categories:
 
 ## Thread Execution (`std::jthread`) and Hardware Mapping
 
-This section covers thread creation with `std::thread` and `std::jthread`Hardware concurrency
-Detection, join/detach semantics, RAII-based thread guards, cooperative cancellation via
+This section covers [thread](/glossary/) creation with `std::thread` and `std::jthread`Hardware [concurrency](/glossary/)
+Detection, join/detach [semantics](/glossary/), RAII-based thread guards, cooperative cancellation via
 `std::stop_token`And a thread-safe worker pool implementation.
 
 ## `std::thread` and `std::jthread`
 
 `std::thread` [N4950 §31.4.4.1] represents an individual thread of execution. When a `std::thread`
-Object is constructed, it begins executing the provided callable. The thread callable can be a
-Function pointer, a lambda, a functor, or any movable callable object [N4950 §31.4.4.1.2].
+[Object](/glossary/) is constructed, it begins executing the provided callable. The thread callable can be a
+[Function](/glossary/) pointer, a lambda, a functor, or any movable callable object [N4950 §31.4.4.1.2].
 
 `std::jthread` [N4950 §31.4.4.4] was introduced in C++20 and provides the same functionality as
 `std::thread` with two critical enhancements:
@@ -103,7 +103,7 @@ A `std::thread` object is in one of two states relative to an OS thread [N4950 �
 
 <div class="table-wrap">
 
-| Operation             | Effect                                                                            | Post-state         |
+| Operation             | Effect                                                                            | Post-[state](/glossary/)         |
 | --------------------- | --------------------------------------------------------------------------------- | ------------------ |
 | `join()`              | Blocks until the thread finishes                                                  | Not joinable       |
 | `detach()`            | Separates the thread from the `std::thread` object; the thread runs independently | Not joinable       |
@@ -210,7 +210,7 @@ int main() {
 
 ## Thread-Safe Worker Pool with `jthread` + `stop_token`
 
-The following example implements a simple thread pool using `std::jthread` for automatic lifecycle
+The following example implements a simple [thread pool](/glossary/) using `std::jthread` for automatic lifecycle
 Management and `std::stop_token` for graceful shutdown:
 
 ```cpp
@@ -329,7 +329,7 @@ void thread_id_demo() {
 }
 ```
 
-The `native_handle()` method returns the platform-specific thread handle:
+The `native_handle()` [method](/glossary/) returns the platform-specific thread handle:
 
 ```cpp
 #include <iostream>
@@ -358,7 +358,7 @@ non-portable.
 
 ## Thread Arguments and Race Conditions
 
-Arguments to `std::thread` are passed by value (moved or copied) into the new thread's stack. This
+Arguments to `std::thread` are passed by value (moved or copied) into the new thread's [stack](/glossary/). This
 Prevents dangling references to local variables:
 
 ```cpp
@@ -399,7 +399,7 @@ bypass this protection And must ensure the referenced object outlives the thread
 
 ## `std::jthread` with Return Value via `std::promise`
 
-`std::jthread`'s callable does not return a value directly. To get a return value from a thread, use
+`std::jthread`'s callable does not [return](/glossary/) a value directly. To get a [return value](/glossary/) from a thread, use
 `std::promise` and `std::future` [N4950 §31.6]:
 
 ```cpp
@@ -518,7 +518,7 @@ void stack_size_info() {
 ```
 
 :::caution
-with deep recursion Or large local variables in thread functions. Use heap allocation for large
+with deep [recursion](/glossary/) Or large local variables in thread functions. Use [heap](/glossary/) allocation for large
 buffers, not stack Allocation.
 :::
 
@@ -551,7 +551,7 @@ void constructor_variants() {
 
 ## Intuition
 
-**A thread is like a worker in a factory:** Each thread is an independent worker that can execute tasks concurrently. Just as a factory with 4 workers can produce 4 times as many widgets (assuming the work can be divided), a program with 4 threads can potentially do 4 times as much work. But workers need to coordinate, if two workers try to use the same machine at the same time, things break. The `std::jthread` is like a smart worker contract: it automatically cleans up when done (joining) and can be politely asked to stop (via `stop_token`).
+**A thread is like a worker in a [factory](/glossary/):** Each thread is an independent worker that can execute tasks concurrently. Just as a factory with 4 workers can produce 4 times as many widgets (assuming the work can be divided), a program with 4 threads can potentially do 4 times as much work. But workers need to coordinate, if two workers try to use the same machine at the same time, things [break](/glossary/). The `std::jthread` is like a smart worker contract: it automatically cleans up when done (joining) and can be politely asked to stop (via `stop_token`).
 
 **Why it matters:** Modern CPUs have multiple cores, and threads are how we harness them. Without threads, your program sits idle on one core while the others do nothing. Understanding thread lifecycle, creation, joining, and cancellation, is the foundation of writing programs that actually use the hardware you paid for.
 
@@ -564,7 +564,7 @@ void constructor_variants() {
    automatically.
 
 2. **Detaching threads with references to locals:** A detached thread that references local
-   variables from the creating scope will access dangling memory after the scope exits. Either join
+   variables from the creating [scope](/glossary/) will access dangling memory after the scope exits. Either join
    the thread, or ensure all referenced data outlives the thread (e.g., via `shared_ptr`).
 
 3. **Calling `request_stop()` after `jthread` is joined:** `request_stop()` is safe to call at any
@@ -580,7 +580,7 @@ void constructor_variants() {
    returns 0 (meaning the implementation cannot determine the value). Always handle this case:
    `auto n = std::thread::hardware_concurrency(); if (n == 0) n = 4; /* fallback */`
 
-6. **Thread function exceptions:** If an exception escapes the thread's callable, `std::terminate()`
+6. **Thread function exceptions:** If an [exception](/glossary/) escapes the thread's callable, `std::terminate()`
    is called. Use `std::promise` to transport exceptions to the joining thread, or catch all
    exceptions inside the thread function and store them.
 

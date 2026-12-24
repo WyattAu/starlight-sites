@@ -140,7 +140,7 @@ Original $\times 1.20 = 360$, so original $= 360 \div 1.20 = 300$.
 
 ### Q4, Ratio Problem
 
-> The ratio of boys to girls in a class is 3:5. There are 32 students in total. How many boys are
+> The [ratio](/glossary/) of boys to girls in a class is 3:5. There are 32 students in total. How many boys are
 > there?
 
 <div class="table-wrap">
@@ -239,7 +239,7 @@ $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
 
 ### Q7, Inequality
 
-> Solve the inequality $3x + 4 > 2x - 5$. Which of the following represents the solution?
+> Solve the [inequality](/glossary/) $3x + 4 > 2x - 5$. Which of the following represents the [solution](/glossary/)?
 
 <div class="table-wrap">
 
@@ -305,7 +305,7 @@ $n = 5$: $2(25) + 3(5) = 50 + 15 = 65$.
 
 ### Q9, Angles in a Triangle
 
-> In triangle ABC, angle A = 55° and angle B = 75°. What is angle C?
+> In triangle ABC, [angle](/glossary/) A = 55° and angle B = 75°. What is angle C?
 
 <div class="table-wrap">
 
@@ -370,7 +370,7 @@ The angle subtended by the diameter is a right angle (Thales" theorem). Angle AB
 
 ### Q11, Area of a Circle
 
-> A circle has a radius of 7 cm. Taking $\pi = \frac{22}{7}$, what is the area of the circle?
+> A circle has a radius of 7 cm. Taking $\pi = \frac{22}{7}$, what is the [area](/glossary/) of the circle?
 
 <div class="table-wrap">
 
@@ -437,7 +437,7 @@ $P' = (3 - 4, 2 + 5) = (-1, 7)$.
 
 ### Q13, Mean from a Frequency Table
 
-> The data set is: 3, 5, 5, 7, 9. What is the mean?
+> The data set is: 3, 5, 5, 7, 9. What is the [mean](/glossary/)?
 
 <div class="table-wrap">
 
@@ -469,7 +469,7 @@ Mean $= (3 + 5 + 5 + 7 + 9) \div 5 = 29 \div 5 = 5.8$.
 
 ### Q14, Median
 
-> Find the median of: 2, 7, 1, 8, 3, 5, 6.
+> Find the [median](/glossary/) of: 2, 7, 1, 8, 3, 5, 6.
 
 <div class="table-wrap">
 
@@ -502,7 +502,7 @@ Ordered: 1, 2, 3, **5**, 6, 7, 8. The middle value (4th of 7) is 5.
 ### Q15, Probability
 
 > A bag contains 3 red balls, 5 blue balls, and 2 green balls. One ball is picked at random. What is
-> the probability it is blue?
+> the [probability](/glossary/) it is blue?
 
 <div class="table-wrap">
 
@@ -633,7 +633,7 @@ $2 + 3 + 5 = 10$ parts. One part = £24. Largest share = $5 \times 24 = £120$.
 
 ### Q19, Speed, Distance, Time
 
-> A car travels 180 miles in 2 hours 30 minutes. What is its average speed in mph?
+> A car travels 180 miles in 2 hours 30 minutes. What is its [average](/glossary/) speed in mph?
 
 <div class="table-wrap">
 
@@ -725,7 +725,7 @@ the answer is £180.
 | Topic              | Questions | Easy   | Medium | Hard  | Total Marks |
 | ------------------ | --------- | ------ | ------ | ----- | ----------- |
 | Number             | Q1–Q4     | 3      | 1      | 0     | 9           |
-| Algebra            | Q5–Q8     | 2      | 2      | 0     | 10          |
+| [Algebra](/glossary/)            | Q5–Q8     | 2      | 2      | 0     | 10          |
 | Geometry           | Q9–Q12    | 2      | 2      | 0     | 10          |
 | Statistics         | Q13–Q16   | 3      | 1      | 0     | 9           |
 | Ratio & Proportion | Q17–Q20   | 0      | 3      | 1     | 13          |

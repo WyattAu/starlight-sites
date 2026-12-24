@@ -24,14 +24,14 @@ single codebase.
 
 ### Why Dart?
 
-- **AOT + JIT compilation**: Dart compiles to native machine code ahead of time
+- **AOT + [JIT compilation](/glossary/)**: Dart compiles to native machine code ahead of time
   for production builds, and supports just-in-time compilation with hot reload
   during development.
-- **Sound null safety**: Since Dart 2.12, null safety is enforced at compile
+- **Sound [null safety](/glossary/)**: Since Dart 2.12, null safety is enforced at compile
   time, eliminating null reference errors at runtime.
 - **Single-threaded with isolates**: Dart uses a single-threaded event loop with
   isolates for concurrent programming, avoiding shared-state concurrency bugs.
-- **Rich standard library**: Collections, async/await, streams, and mathematical
+- **Rich standard library**: Collections, [async/await](/glossary/), streams, and mathematical
   utilities are all built in.
 
 ### Flutter vs Dart
@@ -44,7 +44,7 @@ the language; see the Flutter fundamentals section for UI development.
 
 ### Type System
 
-Dart is statically typed with type inference. The `var` keyword infers the type
+Dart is statically typed with [type inference](/glossary/). The `var` keyword infers the type
 at compile time, while `dynamic` bypasses type checking entirely.
 
 ```dart

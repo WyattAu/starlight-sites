@@ -68,14 +68,14 @@ University-level functional analysis notes covering normed spaces, Hilbert space
 
 - **Normed and Banach Spaces**: Definitions, completeness, examples
 - **Hilbert Spaces**: Inner products, orthogonality, projections
-- **Bounded Linear Operators**: Continuity, duality, spectrum
+- **Bounded Linear Operators**: [Continuity](/glossary/), duality, spectrum
 - **Fundamental Theorems**: Hahn-Banach, Open Mapping, Closed Graph
 
 ## Prerequisites
 
-- Real analysis (sequences, series, continuity, differentiation)
-- Linear algebra (vector spaces, linear maps)
-- Basic topology (open sets, compactness)
+- Real analysis (sequences, [series](/glossary/), continuity, [differentiation](/glossary/))
+- Linear algebra ([vector](/glossary/) spaces, linear maps)
+- Basic [topology](/glossary/) (open sets, [compactness](/glossary/))
 - Mathematical proofs and logic
 
 ## How to Use These Notes
@@ -96,7 +96,7 @@ Each section includes:
 
 ## Intuition
 
-Functional analysis extends linear algebra to infinite dimensions, studying spaces of functions rather than finite tuples of numbers. A normed space adds a notion of length to a vector space; completeness ensures that Cauchy sequences converge, producing Banach spaces. When the norm comes from an inner product, we get Hilbert spaces, the natural setting for quantum mechanics. Bounded linear operators are the continuous transformations between these spaces. The great theorems of functional analysis, including Hahn-Banach and the open mapping theorem, reveal the surprisingly rigid structure that completeness imposes. The key insight is that many problems in analysis, differential equations, and quantum theory become statements about geometry in function space.
+Functional analysis extends linear algebra to infinite dimensions, studying spaces of functions rather than finite tuples of numbers. A normed space adds a notion of length to a [vector space](/glossary/); completeness ensures that Cauchy sequences converge, producing Banach spaces. When the norm comes from an inner product, we get Hilbert spaces, the natural setting for quantum mechanics. Bounded linear operators are the continuous transformations between these spaces. The great theorems of functional analysis, including Hahn-Banach and the open mapping theorem, reveal the surprisingly rigid structure that completeness imposes. The key insight is that many problems in analysis, differential equations, and quantum theory become statements about geometry in [function](/glossary/) space.
 
 ## Common Mistakes
 

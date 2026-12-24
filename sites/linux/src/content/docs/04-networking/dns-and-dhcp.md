@@ -63,7 +63,7 @@ ls -la /etc/resolv.conf
 
 ### nsswitch.conf
 
-The Name Service Switch determines the order of lookup mechanisms:
+The Name [Service](/glossary/) Switch determines the order of lookup mechanisms:
 
 ```ini
 # /etc/nsswitch.conf
@@ -112,7 +112,7 @@ hosts:      resolve [!UNAVAIL=return] files myhostname
 
 ## systemd-resolved
 
-`systemd-resolved` is a local DNS resolver and cache that integrates with systemd.
+`systemd-resolved` is a local DNS resolver and cache that integrates with [systemd](/glossary/).
 
 ### Configuration
 
@@ -841,7 +841,7 @@ implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Worked Examples
@@ -852,7 +852,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding [process](/glossary/) states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

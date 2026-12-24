@@ -382,7 +382,7 @@ print(f"Slope: {slope:.2f}, Intercept: {intercept:.2f}")
 
 ### Requirements
 
-1. **Program Design**: Document your program's purpose and design
+1. **Program Design**: Document your program's [purpose](/glossary/) and design
 2. **Development Process**: Show iterative development
 3. **Program Functionality**: Program must be complete and functional
 4. **Video**: 1-minute video demonstrating your program

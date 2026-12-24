@@ -11,11 +11,11 @@ categories:
 
 ## About Wyatt's Notes, UK Driving
 
-Wyatt's Notes provides thorough study materials for the UK driving theory test. These notes cover the Highway Code, road signs, hazard perception, and theory test preparation, building the knowledge needed to pass the DVSA theory and practical driving tests.
+Wyatt's Notes provides thorough study materials for the UK driving [theory test](/glossary/). These notes cover the [Highway Code](/glossary/), road signs, hazard perception, and theory test preparation, building the knowledge needed to pass the DVSA theory and practical driving tests.
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with knowledge of UK driving regulations and test requirements. Content is aligned to the current DVSA (Driver and Vehicle Standards Agency) theory test syllabus.
+These notes are developed by **Wyatt**, an educator and content creator with knowledge of UK driving regulations and test requirements. Content is aligned to the current [DVSA (Driver and Vehicle Standards Agency)](/glossary/) theory test syllabus.
 
 Materials emphasise the practical road knowledge and hazard awareness that safe driving requires. Every topic reflects the actual test format and the real-world driving scenarios that the theory test assesses.
 

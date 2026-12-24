@@ -19,15 +19,15 @@ description: "(Photoelectric effect) A sodium surface has work function eV. When
 
 ### Problems
 
-**1.** (Photoelectric effect) A sodium surface has work function $\phi = 2.28$ eV. When illuminated
-with light of wavelength $\lambda = 400$ nm, find (a) the maximum kinetic energy of emitted
+**1.** (Photoelectric effect) A sodium surface has [work](/glossary/) function $\phi = 2.28$ eV. When illuminated
+with light of wavelength $\lambda = 400$ nm, find (a) the maximum [kinetic energy](/glossary/) of emitted
 Electrons, and (b) the stopping potential.
 
 **2.** (Compton scattering) X-rays of wavelength $0.071$ nm are scattered at $\theta = 45°$ from a
 Carbon target. Find (a) the wavelength of the scattered photons, and (b) the kinetic energy of The
 recoil electrons.
 
-**3.** (de Broglie wavelength) Electrons are accelerated through a potential difference of $200$ V.
+**3.** ([de Broglie wavelength](/glossary/)) Electrons are accelerated through a potential difference of $200$ V.
 Calculate their de Broglie wavelength. If these electrons pass through a double slit with slit
 Separation $d = 100$ nm, find the angular position of the first diffraction maximum. Hint: use the
 Small-angle approximation $\sin\theta \approx \theta$ for the double-slit formula
@@ -42,10 +42,10 @@ $\partial|\psi|^2/\partial t + \nabla\cdot\mathbf{J} = 0$. Show that for a stati
 $\psi(\mathbf{r},t) = \phi(\mathbf{r})e^{-iEt/\hbar}$ The probability current is time-independent.
 What does this imply about the probability distribution?
 
-**6.** (Normalisation) Normalise the wave function $\psi(x) = N\,x(a-x)$ for $0 \lt x \lt a$ (and
+**6.** (Normalisation) Normalise the [wave function](/glossary/) $\psi(x) = N\,x(a-x)$ for $0 \lt x \lt a$ (and
 zero Otherwise). Find $\langle x \rangle$, $\langle x^2 \rangle$ And $\langle p^2 \rangle$.
 
-**7.** (Hermitian operators) Prove that the momentum operator $\hat{p} = -i\hbar\,d/dx$ is Hermitian
+**7.** (Hermitian operators) Prove that the [momentum](/glossary/) operator $\hat{p} = -i\hbar\,d/dx$ is Hermitian
 on the space of wave functions that vanish at infinity. What boundary conditions are required? Show
 by counterexample that $\hat{p}$ is not Hermitian if the boundary terms do not vanish.
 
@@ -77,7 +77,7 @@ $a \to 0$ Verify that you recover the single-delta-function result.
 MeV and width $5 \times 10^{-15}$ m. Estimate the transmission coefficient. Compare with The alpha
 decay of a typical heavy nucleus and comment on the exponential dependence on barrier width.
 
-**14.** (Angular momentum algebra) Using the angular momentum commutation relations and the
+**14.** ([Angular momentum](/glossary/) algebra) Using the angular momentum commutation relations and the
 Raising/lowering operators, prove that $[\hat{L}^2, \hat{L}_\pm] = 0$. Then show that
 $\hat{L}_+|l,l\rangle = 0$ and hence derive the normalisation constant for $\hat{L}_+|l,m\rangle$.
 
@@ -125,14 +125,14 @@ approximation valid?
 
 **22.** (Entanglement) Two spin-1/2 particles are in the Bell state
 $|\Phi^+\rangle = (|00\rangle + |11\rangle)/\sqrt{2}$. (a) Compute the reduced density matrix for
-particle 1. (b) Show that the von Neumann entropy $S(\rho_1) = 1$ bit. (c) If Alice measures $S_z$
+particle 1. (b) Show that the von Neumann [entropy](/glossary/) $S(\rho_1) = 1$ bit. (c) If Alice measures $S_z$
 on particle 1 and obtains $+\hbar/2$, what is the state of particle 2? (d) Verify that the Bell
 state violates the CHSH inequality.
 
 <details>
 <summary>Selected Solutions</summary>
 
-**Problem 1.** The photon energy is $E = hc/\lambda$. Work function $\phi = 2.28$ eV.
+**Problem 1.** The [photon](/glossary/) energy is $E = hc/\lambda$. Work function $\phi = 2.28$ eV.
 (a) $E_{\text{ph}} = 1240/400 = 3.10$ eV. Maximum KE: $K_{\text{max}} = 3.10 - 2.28 = 0.82$ eV.
 (b) Stopping potential: $V_0 = K_{\text{max}}/e = 0.82$ V.
 

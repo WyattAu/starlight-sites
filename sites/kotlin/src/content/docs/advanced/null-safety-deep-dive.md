@@ -20,7 +20,7 @@ categories:
 
 ## Nullable Types
 
-Kotlin's type system distinguishes between nullable and non-null types at compile time:
+[Kotlin](/glossary/)'s type system distinguishes between nullable and non-null types at compile time:
 
 ```kotlin
 var name: String = "Alice"       // non-null: cannot hold null
@@ -190,11 +190,11 @@ if (name != null) {
 }
 ```
 
-The compiler tracks null-check flow and automatically casts inside the safe branch.
+The compiler tracks null-check [flow](/glossary/) and automatically casts inside the safe branch.
 
 ### Compiler Contracts
 
-Contracts tell the compiler about function behaviour. The standard library uses them internally:
+Contracts tell the compiler about [function](/glossary/) behaviour. The standard library uses them internally:
 
 ```kotlin
 public inline fun <T> T?.let(block: (T) -> R): R {
@@ -235,7 +235,7 @@ val withNull: List<String?> = listOf(null)   // list with one null element
 val mixed: List<String?> = listOf("a", null, "b")
 ```
 
-`emptyList<String>()` is an empty list of non-null strings. `listOf(null)` is a list of nullable
+`emptyList<String>()` is an empty [list](/glossary/) of non-null strings. `listOf(null)` is a list of nullable
 strings containing one element.
 
 ### filterNotNull
@@ -270,7 +270,7 @@ val name: String? = map["name"]
 
 ### Exhaustive When with Sealed Classes
 
-Sealed classes restrict inheritance to a known set of subclasses. `when` used as an expression must
+Sealed classes restrict [inheritance](/glossary/) to a known set of subclasses. `when` used as an expression must
 be exhaustive:
 
 ```kotlin
@@ -290,7 +290,7 @@ fun describe(result: Result): String = when (result) {
 
 ### Handling Null Branches
 
-When a sealed class property is nullable, include the null check:
+When a [sealed class](/glossary/) property is nullable, include the null check:
 
 ```kotlin
 val result: Result? = get()
@@ -353,11 +353,11 @@ prove it covers the null case.
 
 ## Intuition
 
-Kotlin's null safety is a compile-time guarantee that eliminates most NullPointerExceptions. The type system distinguishes between nullable (String?) and non-null (String) types, and the compiler enforces this distinction -- you cannot pass a nullable value where a non-null one is expected without explicit handling. The safe call operator (?.) chains through nullable references and short-circuits to null if any link is null. The elvis operator (?:) provides a default value when the left side is null. The let scope function executes a block only when the receiver is non-null, giving you smart-cast access to the unwrapped value. Java interop uses platform types that the compiler treats as potentially nullable.
+Kotlin's null safety is a compile-time guarantee that eliminates most NullPointerExceptions. The type system distinguishes between nullable (String?) and non-null (String) types, and the compiler enforces this distinction -- you cannot pass a nullable value where a non-null one is expected without explicit handling. The [safe call operator (?.)](/glossary/) chains through nullable references and short-circuits to null if any link is null. The [elvis operator (?:)](/glossary/) provides a default value when the left side is null. The let scope function executes a block only when the receiver is non-null, giving you smart-cast access to the unwrapped value. Java interop uses platform types that the compiler treats as potentially nullable.
 
 ## Cross-References
 
-- [Types and Variables](/basics/types-and-variables/) -- nullable type declarations
+- [Types and Variables](/basics/types-and-variables/) -- [nullable type](/glossary/) declarations
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Coroutines](/intermediate/coroutines/) -- null safety in suspend functions
 

@@ -33,7 +33,7 @@ this unreliable foundation to provide the reliability that applications need.
 
 The transport layer is also where **multiplexing** happens. Multiple applications on the same host
 can communicate over the network simultaneously because the transport layer uses port numbers to
-Demultiplex incoming packets to the correct application socket. This is why you can run a web server
+Demultiplex incoming packets to the correct application socket. This is why you can run a web [server](/glossary/)
 (port 80), a database (port 5432), and an SSH daemon (port 22) on the same machine simultaneously.
 
 The socket API is the standard interface for transport-layer communication. Defined in BSD Unix in
@@ -42,7 +42,7 @@ Socket API is the de facto standard across all operating systems.
 
 ## UDP (User Datagram Protocol)
 
-UDP (RFC 768) is the simplest transport protocol. It provides a minimal interface: applications send
+UDP (RFC 768) is the simplest transport [protocol](/glossary/). It provides a minimal interface: applications send
 and receive datagrams with no guarantees of delivery, ordering, or duplicate suppression.
 
 ### UDP Header
@@ -65,7 +65,7 @@ The UDP header is 8 bytes -- the smallest of any transport protocol:
   not respond.
 - **Destination Port (16 bits):** Required. Identifies the receiving process.
 - **Length (16 bits):** Total length of the UDP header and data. Minimum is 8 (header only).
-- **Checksum (16 bits):** Optional in IPv4 (zero means "not computed"), mandatory in IPv6. Covers
+- **Checksum (16 bits):** Optional in [IPv4](/glossary/) (zero means "not computed"), mandatory in [IPv6](/glossary/). Covers
   the UDP header, data, and a pseudo-header (source/destination IP, protocol number, length). The
   pseudo-header binds the UDP checksum to specific IP endpoints, preventing a misdirected datagram
   from being accepted.
@@ -82,18 +82,18 @@ The UDP header is 8 bytes -- the smallest of any transport protocol:
   receive buffer fills up, and new datagrams are discarded. `ss -uanp` shows the receive queue
   depth.
 - **No congestion control:** UDP sends as fast as the application produces data, which can cause
-  packet loss on congested networks. This is why UDP-based protocols that send at high rates (e.g.,
+  [packet](/glossary/) loss on congested networks. This is why UDP-based protocols that send at high rates (e.g.,
   video streaming, VPNs) must implement their own congestion control.
 - **Low overhead:** 8-byte header vs 20-byte minimum for TCP. No connection establishment or
-  teardown latency. A single UDP datagram requires one packet in each direction, compared to TCP's
+  teardown [latency](/glossary/). A single UDP datagram requires one packet in each direction, compared to TCP's
   three-way handshake (3 packets) plus data transfer.
 
 ### Maximum UDP Payload
 
-The theoretical maximum UDP payload is 65,527 bytes (65,535 total minus 8-byte header). In practice:
+The theoretical maximum UDP [payload](/glossary/) is 65,527 bytes (65,535 total minus 8-byte header). In practice:
 
 - **IPv4:** The payload must fit within the path MTU minus IP header (20 bytes) and UDP header (8
-  bytes). Over standard Ethernet, the safe maximum is $1500 - 20 - 8 = 1472$ bytes. Larger datagrams
+  bytes). Over standard [Ethernet](/glossary/), the safe maximum is $1500 - 20 - 8 = 1472$ bytes. Larger datagrams
   are fragmented by the source. Fragmented UDP is unreliable -- if any fragment is lost, the entire
   datagram is lost.
 - **IPv6:** IPv6 requires the source to perform Path MTU Discovery. Fragmentation is only performed
@@ -112,7 +112,7 @@ UDP is the right choice when:
 2. **The application implements its own reliability.** QUIC, WebRTC, and DNS (over TCP for zone
    transfers) implement reliability at the application layer, using UDP as a substrate. QUIC adds
    congestion control, reliability, and ordering on top of UDP.
-3. **Multicast/broadcast delivery is required.** UDP supports multicast and broadcast addressing.
+3. **Multicast/[broadcast](/glossary/) delivery is required.** UDP supports multicast and broadcast addressing.
    TCP does not. Streaming protocols (IPTV), discovery protocols (mDNS, SSDP), and financial market
    data feeds use UDP multicast.
 4. **Simple request-response with small payloads.** DNS queries, NTP, and SNMP use UDP because the
@@ -178,7 +178,7 @@ UDP flows without keepalives will lose their NAT mappings.
 ## TCP (Transmission Control Protocol)
 
 TCP (RFC 793) provides reliable, ordered, error-checked, byte-stream delivery between two endpoints.
-It is the workhorse of the Internet -- virtually every non-real-time application uses TCP.
+It is the workhorse of the [Internet](/glossary/) -- virtually every non-real-time application uses TCP.
 
 ### TCP Connection Management
 
@@ -404,7 +404,7 @@ Mechanism:
 #### Window Scaling
 
 The original TCP header has a 16-bit window field, limiting the window to 65,535 bytes. At high
-Bandwidth-delay products (e.g., satellite links, long-haul fiber), this limits throughput.
+[Bandwidth](/glossary/)-delay products (e.g., satellite links, long-haul fiber), this limits [throughput](/glossary/).
 
 The **Window Scaling** option (RFC 7323) allows the window to be scaled by a factor of
 $2^{\mathrm{scale}}$ Where scale ranges from 0 to 14:
@@ -510,7 +510,7 @@ Segments were lost.
 #### BBR (Bottleneck Bandwidth and RTT)
 
 BBR (Google, 2016, RFC 9438) is a congestion control algorithm that models the network path rather
-than relying solely on packet loss as a congestion signal. Traditional algorithms (Reno, CUBIC)
+than relying solely on [packet loss](/glossary/) as a congestion signal. Traditional algorithms (Reno, CUBIC)
 Treat loss as congestion and reduce `cwnd`. BBR instead estimates two parameters:
 
 - **BtlBw (Bottleneck Bandwidth):** The maximum delivery rate observed.
@@ -695,7 +695,7 @@ Congestion control similar to TCP, but with several improvements:
 4. **User-space implementation.** QUIC is implemented in user space (not in the kernel), allowing
    faster iteration and deployment without kernel upgrades. This is particularly important for
    protocol evolution.
-5. **Built-in encryption.** All QUIC packets are encrypted (using TLS 1.3), preventing middlebox
+5. **Built-in [encryption](/glossary/).** All QUIC packets are encrypted (using TLS 1.3), preventing middlebox
    interference. TCP headers are in plaintext, which has led to middleboxes "optimizing" TCP in ways
    that break protocol evolution.
 
@@ -720,7 +720,7 @@ Table.
    is full, new SYNs are dropped. The cache can be much larger than the full TCB cache because
    half-open connections require less state.
 
-3. **SYN proxy:** A firewall completes the three-way handshake on behalf of the server and only
+3. **SYN proxy:** A [firewall](/glossary/) completes the three-way handshake on behalf of the server and only
    forwards the connection after it is established. This protects the server from SYN floods but
    requires the firewall to maintain state for half-open connections.
 
@@ -794,7 +794,7 @@ sysctl net.ipv4.tcp_retries2            # 15 (retries for established connection
 6. **Firewalls dropping ICMP.** Path MTU Discovery relies on ICMP "Fragmentation Needed" messages.
    If a firewall drops all ICMP, TCP connections that send packets larger than the path MTU will
    hang (the sender never learns it needs to reduce the segment size). This is the classic "black
-   hole router" problem. Allow ICMP type 3 (Destination Unreachable) code 4 (Fragmentation Needed)
+   hole [router](/glossary/)" problem. Allow ICMP type 3 (Destination Unreachable) code 4 (Fragmentation Needed)
    through your firewall.
 
 7. **NAT and connection tracking.** NAT devices maintain per-connection state. High connection rates

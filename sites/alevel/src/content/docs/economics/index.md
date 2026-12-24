@@ -5,7 +5,7 @@ description: "This section covers economics concepts, definitions, and applicati
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
+This section covers microeconomic and macroeconomic theory, from market structures to [fiscal policy](/glossary/). These models provide the analytical framework for evaluating real-world economic questions.
 
 # Economics
 

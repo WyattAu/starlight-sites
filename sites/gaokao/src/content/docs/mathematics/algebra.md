@@ -343,7 +343,7 @@ $$
 
 Algebra is like a balance scale. Whatever you do to one side, you must do to the other to keep it balanced. This is the fundamental principle behind solving equations: you are trying to isolate the variable on one side while keeping the scale balanced. Each operation you perform is like adding or removing weights from both sides.
 
-Functions are like machines in a factory. You put raw materials in (input), the machine processes them according to a specific recipe (the function rule), and成品 comes out (output). Understanding the machine's recipe lets you predict what will come out for any input, and working backward from the output tells you what input was needed.
+[Functions](/glossary/) are like machines in a factory. You put raw materials in (input), the machine processes them according to a specific recipe (the function rule), and成品 comes out (output). Understanding the machine's recipe lets you predict what will come out for any input, and working backward from the output tells you what input was needed.
 
 ## Cross-References
 
@@ -357,7 +357,7 @@ Functions are like machines in a factory. You put raw materials in (input), the 
 
 **Confusing the sum and product of roots.** Vieta's formulas state x1 + x2 = -b/a and x1 * x2 = c/a. Students often forget the negative sign in the sum formula or swap the two formulas. The sum is -b/a (note the negative), while the product is c/a (no negative sign).
 
-**Forgetting to verify the endpoint in set operations.** When solving inequalities involving sets, always check whether endpoints should be included (closed interval) or excluded (open interval). Forgetting to test boundary values can lead to incorrect answers, especially when the inequality is non-strict (<= or >=).
+**Forgetting to verify the endpoint in set operations.** When solving [inequalities](/glossary/) involving sets, always check whether endpoints should be included (closed interval) or excluded (open interval). Forgetting to test boundary values can lead to incorrect answers, especially when the inequality is non-strict (<= or >=).
 
 ## Related in this track
 

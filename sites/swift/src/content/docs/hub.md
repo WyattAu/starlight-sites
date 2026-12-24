@@ -43,7 +43,7 @@ categories:
 
 ## Why This Guide Exists
 
-Swift is Apple's programming language for iOS, macOS, watchOS, and tvOS development. It combines the safety of a modern type system with the performance of a compiled language. Swift's optionals eliminate null reference errors, its value types prevent unintended mutation, and its protocol-oriented design enables flexible, composable code. SwiftUI, Apple's declarative UI framework, leverages Swift's language features to make building user interfaces intuitive and productive.
+[Swift](/glossary/) is Apple's programming language for iOS, macOS, watchOS, and tvOS development. It combines the safety of a modern type system with the performance of a compiled language. Swift's optionals eliminate null reference errors, its value types prevent unintended mutation, and its [protocol](/glossary/)-oriented design enables flexible, composable code. [SwiftUI](/glossary/), Apple's declarative UI framework, leverages Swift's language features to make building user interfaces intuitive and productive.
 
 This hub page maps every resource on this site. The learning path takes you from Swift's core language features through SwiftUI, iOS development, and advanced patterns, building a thorough understanding of how to build production-quality Apple platform applications.
 
@@ -89,10 +89,10 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 ### Topic Notes
 
 - [Introduction to Swift](/00-intro/swift-intro/), the language, its design goals, and getting started
-- Variables and Types, let vs var, type inference, and basic types
+- Variables and Types, let vs var, [type inference](/glossary/), and basic types
 - [Variables and Types](/01-basics/variables-and-types/), constants, variables, type annotations, and tuples
-- Strings and Characters, string interpolation, multi-line strings, and Unicode
-- Collections, Array, Set, Dictionary, and their mutability
+- Strings and Characters, [string interpolation](/glossary/), multi-line strings, and Unicode
+- Collections, [Array](/glossary/), Set, [Dictionary](/glossary/), and their mutability
 - Control Flow, if/else, switch, for/while, and where clauses
 - Functions and Closures, parameters, return types, trailing closures, and capture lists
 - [Functions](/02-functions-closures/functions/), parameters, return values, argument labels, and overloading
@@ -102,22 +102,22 @@ Swift's fundamentals are designed for safety and clarity. The type system catche
 
 **let vs var**, `let` declares an immutable constant. `var` declares a mutable variable. Prefer `let` whenever possible, it communicates intent, prevents accidental modification, and enables compiler optimization. Immutable values are easier to reason about and test.
 
-**Value types**, Structs, enums, and tuples are value types. Assigning a value type creates a copy. Classes are reference types, assigning a class creates a shared reference. Value types prevent unintended mutation and are the preferred design choice in Swift.
+**Value types**, Structs, enums, and tuples are value types. Assigning a [value type](/glossary/) creates a copy. Classes are reference types, assigning a [class](/glossary/) creates a shared reference. Value types prevent unintended mutation and are the preferred design choice in Swift.
 
-**Trailing closures**, When the last argument to a function is a closure, you can write it outside the parentheses. `array.map { $0 * 2 }` is equivalent to `array.map({ $0 * 2 })`. Trailing closures make Swift code more readable.
+**Trailing closures**, When the last argument to a function is a [closure](/glossary/), you can write it outside the parentheses. `array.map { $0 * 2 }` is equivalent to `array.map({ $0 * 2 })`. Trailing closures make Swift code more readable.
 
 ---
 
 ## Optionals and Error Handling
 
-Optionals are Swift's most distinctive feature. An optional type (`Type?`) can hold either a value or nil. The compiler forces you to handle the nil case before using the value. This eliminates null reference errors at compile time.
+Optionals are Swift's most distinctive feature. An [optional](/glossary/) type (`Type?`) can hold either a value or nil. The compiler forces you to handle the nil case before using the value. This eliminates null reference errors at compile time.
 
 ### Topic Notes
 
-- Optionals, nil, optional binding, and force unwrapping
-- Optional Chaining, ?. operator and nil coalescing ??
-- Error Handling, throws, try/catch, and Result type
-- [Error Handling](/04-advanced/error-handling/), the Error protocol, throwing functions, and do/catch blocks
+- Optionals, nil, [optional binding](/glossary/), and force unwrapping
+- [Optional Chaining](/glossary/), ?. operator and nil coalescing ??
+- Error Handling, throws, [try/catch](/glossary/), and [Result type](/glossary/)
+- [Error Handling](/04-advanced/error-handling/), the [Error protocol](/glossary/), throwing functions, and do/catch blocks
 - Guard Statements, early returns and unwrapping
 
 ### Key Concepts
@@ -145,9 +145,9 @@ Swift's protocol-oriented design is a distinctive feature. Protocols define capa
 
 **Protocol extensions** provide default implementations for protocol methods. A type can conform to a protocol and automatically inherit the default implementation. This enables code reuse without inheritance.
 
-**Protocol composition**, `func process<T: Codable & Identifiable>(_ item: T)` requires T to conform to multiple protocols. Protocols compose naturally, enabling flexible type constraints.
+**[Protocol composition](/glossary/)**, `func process<T: Codable & Identifiable>(_ item: T)` requires T to conform to multiple protocols. Protocols compose naturally, enabling flexible type constraints.
 
-**Associated types**, A protocol can declare an associated type: `protocol Container { associatedtype Item; mutating func append(_ item: Item) }`. The conforming type specifies the concrete type. Associated types enable generic protocols.
+**Associated types**, A protocol can declare an [associated type](/glossary/): `protocol Container { associatedtype Item; mutating func append(_ item: Item) }`. The conforming type specifies the concrete type. Associated types enable generic protocols.
 
 ---
 
@@ -158,30 +158,30 @@ SwiftUI is Apple's declarative UI framework for building user interfaces across 
 ### Topic Notes
 
 - SwiftUI Basics, Text, Image, VStack, HStack, and the view hierarchy
-- State Management, @State, @Binding, @ObservedObject, @EnvironmentObject
-- Navigation, NavigationStack, NavigationLink, and sheet presentation
-- Lists and Data, List, ForEach, and data flow patterns
+- State Management, [@State](/glossary/), [@Binding](/glossary/), @ObservedObject, [@EnvironmentObject](/glossary/)
+- Navigation, [NavigationStack](/glossary/), NavigationLink, and sheet presentation
+- Lists and Data, [List](/glossary/), [ForEach](/glossary/), and data flow patterns
 - Animations, withAnimation, transition, and matchedGeometryEffect
 
 ### Key Concepts
 
 **Declarative UI**, You describe what the UI should look like for a given state. SwiftUI handles the diffing and rendering. When state changes, SwiftUI automatically updates the affected views. This eliminates manual UI updates.
 
-**@State and @Binding**, `@State` is a property wrapper that manages view-local state. `@Binding` creates a two-way reference to a parent's state. When @State changes, the view rebuilds. This is the foundation of SwiftUI's data flow.
+**@State and @Binding**, `@State` is a [property wrapper](/glossary/) that manages view-local state. `@Binding` creates a two-way reference to a parent's state. When @State changes, the view rebuilds. This is the foundation of SwiftUI's data flow.
 
-**@Observable** (Swift 5.9+), The modern approach to observable objects. Apply @Observable to a class, and SwiftUI tracks which properties views actually read. This is more efficient than ObservableObject and eliminates the need for @Published.
+**[@Observable](/glossary/)** (Swift 5.9+), The modern approach to observable objects. Apply @Observable to a class, and SwiftUI tracks which properties views actually read. This is more efficient than ObservableObject and eliminates the need for [@Published](/glossary/).
 
 ---
 
 ## iOS Development
 
-Building iOS applications requires understanding the app lifecycle, data persistence, networking, and platform-specific APIs. SwiftUI and UIKit provide the UI layer, while Foundation provides the core APIs.
+Building iOS applications requires understanding the app [lifecycle](/glossary/), data persistence, networking, and platform-specific APIs. SwiftUI and UIKit provide the UI layer, while Foundation provides the core APIs.
 
 ### Topic Notes
 
-- App Lifecycle, @main, App protocol, and scene lifecycle
-- Data Persistence, UserDefaults, SwiftData, and Core Data
-- Networking, URLSession, async/await, and Codable
+- App Lifecycle, @main, [App protocol](/glossary/), and [scene](/glossary/) lifecycle
+- Data Persistence, UserDefaults, [SwiftData](/glossary/), and Core Data
+- Networking, [URLSession](/glossary/), [async/await](/glossary/), and [Codable](/glossary/)
 - Notifications, local and remote notifications
 - App Store, submission, review, and distribution
 
@@ -189,7 +189,7 @@ Building iOS applications requires understanding the app lifecycle, data persist
 
 **SwiftData** is Apple's modern persistence framework, replacing Core Data. Define models with @Model macro. SwiftData handles persistence, queries, and migration automatically. It integrates seamlessly with SwiftUI.
 
-**Codable** is a protocol for encoding and decoding JSON, Property Lists, and other formats. Define a struct conforming to Codable, and the compiler generates the encoding/decoding logic automatically. Codable simplifies API integration significantly.
+**Codable** is a protocol for encoding and decoding JSON, Property Lists, and other formats. Define a [struct](/glossary/) conforming to Codable, and the compiler generates the encoding/decoding logic automatically. Codable simplifies API integration significantly.
 
 **async/await**, Swift's concurrency model uses async functions and await for asynchronous operations. URLSession provides async APIs for network requests. This eliminates completion handlers and callback-based code.
 
@@ -197,13 +197,13 @@ Building iOS applications requires understanding the app lifecycle, data persist
 
 ## Concurrency
 
-Swift's concurrency model prevents data races at compile time. Actors isolate mutable state, async/await provides structured concurrency, and Swift's strict concurrency checking ensures thread safety.
+Swift's concurrency model prevents data races at compile time. Actors isolate mutable state, async/await provides [structured concurrency](/glossary/), and Swift's strict concurrency checking ensures thread safety.
 
 ### Topic Notes
 
 - async/await, async functions, await, and structured concurrency
-- Actors, actor isolation, Sendable, and thread safety
-- TaskGroup, concurrent tasks and result collection
+- Actors, [actor](/glossary/) isolation, [Sendable](/glossary/), and thread safety
+- [TaskGroup](/glossary/), concurrent tasks and result collection
 - Continuations, bridging callback-based APIs to async
 
 ### Key Concepts
@@ -282,7 +282,7 @@ Yes. Swift on the server is possible with frameworks like Vapor and Hummingbird.
 
 ### How do I manage dependencies in Swift?
 
-Use Swift Package Manager (SPM), Apple's built-in dependency manager. Add dependencies in Xcode via File > Add Package Dependencies, or define them in Package.swift. SPM is integrated into Xcode and the Swift toolchain.
+Use [Swift Package Manager (SPM)](/glossary/), Apple's built-in dependency manager. Add dependencies in [Xcode](/glossary/) via File > Add Package Dependencies, or define them in Package.swift. SPM is integrated into Xcode and the Swift toolchain.
 
 ---
 

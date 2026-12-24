@@ -23,7 +23,7 @@ categories:
 
 This section covers `std::future<T>`, `std::promise<T>`, `std::async` launch policies, the
 Future/promise pair as a basic async primitive, composability limitations, async file reading,
-Parallel computation with `std::async`Cancellation via `std::stop_token` integration, and Exception
+Parallel computation with `std::async`Cancellation via `std::stop_token` integration, and [Exception](/glossary/)
 propagation through coroutines.
 
 ## `std::future<T>` [N4950 §33.6.4]
@@ -394,11 +394,11 @@ and can lead to `std::terminate()` in detached scenarios.
 ## Cleanup on Cancellation
 
 When a coroutine is cancelled, all local variables that are still alive must be destroyed. The
-Compiler-generated state machine ensures that destructors run for variables whose lifetime spans the
-Current suspension point [N4950 §8.5.2]. This is analogous to stack unwinding in regular exception
+[Compiler](/glossary/)-generated state machine ensures that destructors run for variables whose lifetime spans the
+Current suspension point [N4950 §8.5.2]. This is analogous to [stack](/glossary/) unwinding in regular exception
 Handling.
 
-The cleanup order follows the reverse construction order, just like normal function scope exit.
+The cleanup order follows the reverse construction order, just like normal [function](/glossary/) scope exit.
 Variables constructed before the suspension point and still live at that point will have their
 Destructors called when `destroy()` is invoked on the coroutine handle.
 
@@ -572,7 +572,7 @@ Manual `stop_token` integration as shown above is the recommended approach.
 
 <div class="table-wrap">
 
-| Concept                          | Standard Reference | Key Feature                                          |
+| Concept                          | Standard [Reference](/glossary/) | Key Feature                                          |
 | :------------------------------- | :----------------- | :--------------------------------------------------- |
 | Coroutine definition             | [N4950 §8.5]       | Stackless, compiler-transformed into state machine   |
 | `co_await`                       | [N4950 §8.5.5]     | Suspension via awaiter protocol                      |

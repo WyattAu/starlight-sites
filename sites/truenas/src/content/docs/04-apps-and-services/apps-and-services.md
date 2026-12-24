@@ -19,10 +19,10 @@ description: "TrueNAS SCALE uses a Kubernetes-based application framework. Apps 
 
 ### Kubernetes-Based App Architecture
 
-TrueNAS SCALE uses a Kubernetes-based application framework. Apps run as Helm charts deployed into a
+[TrueNAS](/glossary/) SCALE uses a Kubernetes-based application framework. Apps run as Helm charts deployed into a
 Lightweight Kubernetes cluster managed by TrueNAS. This provides:
 
-- Container orchestration (restart policies, health checks)
+- [Container](/glossary/) orchestration (restart policies, health checks)
 - Service discovery and networking
 - Persistent storage via iX volumes (backed by ZFS datasets)
 - Resource limits (CPU, memory)
@@ -30,7 +30,7 @@ Lightweight Kubernetes cluster managed by TrueNAS. This provides:
 
 ### App Catalog
 
-TrueNAS SCALE provides two app catalogs:
+[TrueNAS SCALE](/glossary/) provides two app catalogs:
 
 <div class="table-wrap">
 
@@ -95,8 +95,8 @@ The open-source alternative.
 
 **TrueNAS configuration:**
 
-1. Install Plex or Jellyfin from the app catalog.
-2. Create a dataset for media: `tank/media/movies`, `tank/media/tv`, `tank/media/music`.
+1. Install Plex or Jellyfin from the [app catalog](/glossary/).
+2. Create a [dataset](/glossary/) for media: `tank/media/movies`, `tank/media/tv`, `tank/media/music`.
 3. Configure storage mounts in the app settings to point to the media datasets.
 4. Set the container's PUID/PGID to match the user that owns the media files.
 5. For hardware transcoding (Plex Pass), configure GPU passthrough.
@@ -107,7 +107,7 @@ The open-source alternative.
   Quadro/Tesla is recommended.
 - Direct play (no transcoding) requires no CPU/GPU and is preferred. Ensure your media is in a
   format compatible with your clients (H.264/H.265, AAC audio).
-- Metadata databases should be stored on SSD-backed datasets for fast library scanning.
+- [Metadata](/glossary/) databases should be stored on SSD-backed datasets for fast library scanning.
 
 ### Nextcloud
 
@@ -119,7 +119,7 @@ Nextcloud is a self-hosted file sync, collaboration, and communication platform.
 2. Create a dataset for Nextcloud data: `tank/apps/nextcloud/data`.
 3. Create a database (MariaDB/PostgreSQL). Either as a separate app or using the built-in SQLite.
 4. Configure the database connection in Nextcloud's environment variables.
-5. Set up a reverse proxy (Traefik or Nginx Proxy Manager) for HTTPS.
+5. Set up a reverse proxy (Traefik or Nginx Proxy Manager) for [HTTPS](/glossary/).
 
 **Key considerations:**
 
@@ -185,7 +185,7 @@ TrueNAS SCALE supports KVM-based virtual machines with full hardware virtualizat
 | ------------- | -------------- | ------------------------------------------------- |
 | CPU           | 2+ vCPUs       | Pin to specific cores for performance             |
 | Memory        | 4 GB+          | Use dynamic memory if workload varies             |
-| Disk          | ZVOL           | Use `volblocksize=64K` or `128K`                  |
+| Disk          | [ZVOL](/glossary/)           | Use `volblocksize=64K` or `128K`                  |
 | Network       | VirtIO         | VirtIO is fastest; use `e1000` only for legacy OS |
 | Boot firmware | UEFI           | Required for modern OS (Windows 11, Linux)        |
 | Graphics      | VNC or SPICE   | SPICE provides better performance                 |
@@ -317,13 +317,13 @@ Container.
 
 Host path volumes mount an existing ZFS dataset directly into the container. This provides:
 
-- Full control over the dataset properties (compression, snapshots, encryption)
+- Full control over the dataset properties ([compression](/glossary/), snapshots, [encryption](/glossary/))
 - Direct access to the data from the host system
-- Ability to use ZFS snapshots and replication for app data backup
+- Ability to use ZFS snapshots and [replication](/glossary/) for app data backup
 
 ### Storage Best Practices
 
-1. **Separate datasets per app:** This allows per-app snapshot policies and quota management.
+1. **Separate datasets per app:** This allows per-app [snapshot](/glossary/) policies and [quota](/glossary/) management.
 2. **Use SSD-backed datasets for databases and metadata:** SQLite, PostgreSQL, and metadata
    directories benefit from SSD latency.
 3. **Enable snapshots on app data datasets:** This allows point-in-time recovery of app data.
@@ -350,7 +350,7 @@ Host path volumes mount an existing ZFS dataset directly into the container. Thi
 | ------------------- | -------------------- | ----------------------------- |
 | Configuration files | Yes                  | Snapshot or file backup       |
 | Databases           | Yes                  | ZFS snapshot + replication    |
-| Media libraries     | Yes                  | Snapshot + cloud sync         |
+| Media libraries     | Yes                  | Snapshot + [cloud sync](/glossary/)         |
 | Application logs    | Optional             | Log rotation, short retention |
 | Cache/temp data     | No                   | Use ephemeral storage         |
 | Container images    | No                   | Re-downloaded on deploy       |
@@ -390,7 +390,7 @@ zfs rollback tank/apps/nextcloud/data@pre-update-20240101
 | Issue                         | Likely Cause                                       | Solution                          |
 | ----------------------------- | -------------------------------------------------- | --------------------------------- |
 | App won't start               | Port conflict, missing storage, image pull failure | Check logs, verify config         |
-| App starts but is unreachable | Network misconfiguration, firewall                 | Check port mapping, DNS           |
+| App starts but is unreachable | Network misconfiguration, [firewall](/glossary/)                 | Check port mapping, DNS           |
 | App crashes after update      | Data migration issue, config change                | Check logs, rollback snapshot     |
 | Slow performance              | Storage on HDD, insufficient resources             | Move to SSD, increase CPU/RAM     |
 | Cannot connect to database    | Database not ready, wrong credentials              | Wait for DB to initialize, verify |
@@ -414,7 +414,7 @@ midclt call chart.release.query
 
 1. Check the app's changelog for breaking changes before updating.
 2. Snapshot the app's data dataset.
-3. Update the app via the TrueNAS web interface.
+3. Update the app via the TrueNAS [web interface](/glossary/).
 4. Verify the app is functioning correctly after the update.
 5. If the update breaks the app, rollback using the snapshot.
 
@@ -648,9 +648,9 @@ scrape_configs:
 Key panels to include:
 
 - Pool capacity gauge per pool
-- Pool I/O throughput (read/write) time series
+- Pool I/O [throughput](/glossary/) (read/write) time series
 - ARC hit ratio and size time series
-- Disk temperature heatmap
+- [Disk temperature](/glossary/) heatmap
 - SMART health status table (error counts, wear level)
 - Network interface throughput
 - CPU and memory utilization

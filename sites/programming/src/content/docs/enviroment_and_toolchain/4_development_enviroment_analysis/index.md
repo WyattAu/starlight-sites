@@ -30,26 +30,26 @@ The gap between writing code and writing *correct* code is enormous. Professiona
 
 Consider the cost of errors at different stages of development:
 
-- **At compile time:** A compiler catches syntax errors and many type errors immediately. The cost is near zero, you see the error, fix it, and recompile.
+- **At compile time:** A [compiler](/glossary/) catches [syntax](/glossary/) errors and many type errors immediately. The cost is near zero, you see the error, fix it, and recompile.
 - **At analysis time:** A static analysis tool catches potential bugs, undefined behaviour, and style violations before the code runs. The cost is low, a few seconds of additional build time.
-- **At runtime:** A sanitizer catches undefined behaviour, memory errors, and data races while the program is executing. The cost is moderate, the program runs slower but catches errors that static analysis cannot detect.
+- **At [runtime](/glossary/):** A sanitizer catches undefined behaviour, memory errors, and data races while the program is executing. The cost is moderate, the program runs slower but catches errors that static analysis cannot detect.
 - **In production:** A bug in production can cause crashes, data corruption, security vulnerabilities, or incorrect results. The cost is high, debugging production issues is difficult and expensive.
 
 The principle is clear: **the earlier you catch an error, the cheaper it is to fix.** Development environment analysis tools shift error detection to the earliest possible stage.
 
 ## Language Server Protocol (LSP) Configuration
 
-The Language Server Protocol is a standardised protocol that allows code editors and IDEs to communicate with language servers that provide language-specific features. Rather than each editor implementing its own C++ intellisense, refactoring tools, and code navigation, LSP provides a single interface that any editor can use.
+The Language Server Protocol is a standardised protocol that allows code editors and IDEs to communicate with language servers that provide language-specific features. Rather than each editor implementing its own C++ intellisense, refactoring tools, and code navigation, LSP provides a single [interface](/glossary/) that any editor can use.
 
 ### What LSP Provides
 
 A properly configured LSP server gives you:
 
-- **Autocompletion**, As you type, the editor suggests completions for function names, class members, variables, and keywords. This is not just convenience, it prevents typos and helps you discover API functions you did not know existed.
+- **Autocompletion**, As you type, the editor suggests completions for [function](/glossary/) names, [class](/glossary/) members, variables, and keywords. This is not just convenience, it prevents typos and helps you discover API functions you did not know existed.
 
-- **Real-time error detection**, Errors are shown as you type, before you compile. This immediate feedback loop means you fix mistakes while the context is still fresh in your mind.
+- **Real-time error detection**, Errors are shown as you type, before you compile. This immediate feedback [loop](/glossary/) means you fix mistakes while the context is still fresh in your mind.
 
-- **Go to definition**, Click on any function, class, or variable to jump to its declaration. This is invaluable for understanding unfamiliar codebases.
+- **Go to definition**, Click on any function, class, or [variable](/glossary/) to jump to its declaration. This is invaluable for understanding unfamiliar codebases.
 
 - **Find references**, See everywhere a particular function or variable is used. Essential for understanding the impact of changes.
 
@@ -61,7 +61,7 @@ A properly configured LSP server gives you:
 
 ### Configuring LSP for C++
 
-For C++ development, the most common LSP servers are **clangd** and **ccls**. Both use the Clang compiler's AST (Abstract Syntax Tree) to provide accurate language features.
+For C++ development, the most common LSP servers are **clangd** and **ccls**. Both use the Clang compiler's AST (Abstract Syntax [Tree](/glossary/)) to provide accurate language features.
 
 **clangd configuration** (`.clangd` file in project root):
 
@@ -99,11 +99,11 @@ Diagnostics:
 
 ## Debuggers
 
-A debugger is a tool that allows you to pause program execution, inspect the state of the program, and step through code line by line. Debugging is the process of finding and removing bugs (errors) from software, and a good debugger is arguably the most important tool in a developer's arsenal.
+A [debugger](/glossary/) is a tool that allows you to pause program execution, inspect the [state](/glossary/) of the program, and step through code line by line. Debugging is the [process](/glossary/) of finding and removing bugs (errors) from software, and a good debugger is arguably the most important tool in a developer's arsenal.
 
 ### Fundamental Debugger Operations
 
-**Breakpoints:** A breakpoint tells the debugger to pause execution at a specific line of code. When the program hits a breakpoint, you can inspect variables, examine the call stack, and decide what to do next. Breakpoints can be:
+**Breakpoints:** A breakpoint tells the debugger to pause execution at a specific line of code. When the program hits a breakpoint, you can inspect variables, examine the call [stack](/glossary/), and decide what to do next. Breakpoints can be:
 
 - **Line breakpoints**, Pause at a specific line (most common)
 - **Conditional breakpoints**, Pause only when a condition is true (e.g. `i == 42`)
@@ -115,7 +115,7 @@ A debugger is a tool that allows you to pause program execution, inspect the sta
 - **Step over (F10)**, Execute the current line and move to the next line in the same function
 - **Step into (F11)**, Enter a function call and pause at its first line
 - **Step out (Shift+F11)**, Finish executing the current function and pause at the calling line
-- **Continue (F5)**, Resume execution until the next breakpoint or program exit
+- **[Continue](/glossary/) (F5)**, Resume execution until the next breakpoint or program exit
 
 **Inspecting state:** While paused, you can:
 
@@ -127,7 +127,7 @@ A debugger is a tool that allows you to pause program execution, inspect the sta
 
 ### GDB: The GNU Debugger
 
-GDB is the standard debugger on Linux systems. While its command-line interface is less intuitive than graphical debuggers, it is extremely powerful.
+GDB is the standard debugger on Linux systems. While its [command](/glossary/)-line interface is less intuitive than graphical debuggers, it is extremely powerful.
 
 **Essential GDB commands:**
 
@@ -148,7 +148,7 @@ GDB is the standard debugger on Linux systems. While its command-line interface 
 | `info locals` | - | Show all local variables |
 | `info breakpoints` | `i b` | List all breakpoints |
 | `delete 3` | `d 3` | Delete breakpoint number 3 |
-| `watch var` | - | Break when variable changes |
+| `watch var` | - | [Break](/glossary/) when variable changes |
 | `quit` | `q` | Exit GDB |
 
 </div>
@@ -192,7 +192,7 @@ $ lldb ./my_program
 
 1. **Start with the simplest case**, Get the program working for trivial inputs before testing edge cases.
 
-2. **Binary search for bugs**, If you know the bug exists somewhere in a large block of code, set a breakpoint in the middle and determine which half contains the bug. Repeat.
+2. **[Binary search](/glossary/) for bugs**, If you know the bug exists somewhere in a large block of code, set a breakpoint in the middle and determine which half contains the bug. Repeat.
 
 3. **Read the error message carefully**, Compiler errors, runtime errors, and debugger output all contain clues. The line number, error type, and surrounding context usually point directly to the problem.
 
@@ -214,7 +214,7 @@ Static analysis examines source code without executing it, looking for potential
 
 **Bug-finding analysis**, Looks for patterns that are likely to be bugs (e.g. unused variables, memory leaks, null pointer dereferences, buffer overflows).
 
-**Security analysis**, Identifies patterns that could be exploited by attackers (e.g. SQL injection, format string vulnerabilities, use-after-free).
+**Security analysis**, Identifies patterns that could be exploited by attackers (e.g. SQL injection, format [string](/glossary/) vulnerabilities, use-after-free).
 
 ### Clang-Tidy
 
@@ -226,7 +226,7 @@ Clang-Tidy is a Clang-based static analysis tool that checks for common programm
 - `modernize-use-auto`Suggests using `auto` for type deduction
 - `modernize-use-emplace`Suggests `emplace_back` over `push_back`
 - `bugprone-dangling-handle`Detects use of dangling references/pointers
-- `bugprone-use-after-move`Detects use of a moved-from object
+- `bugprone-use-after-move`Detects use of a moved-from [object](/glossary/)
 - `performance-unnecessary-copy`Suggests using const references instead of copies
 - `readability-braces-around-statements`Adds braces to single-statement if/else/for
 
@@ -282,7 +282,7 @@ Sanitizers are runtime analysis tools that detect errors while the program is ex
 
 ASan detects memory errors, including:
 
-- **Buffer overflows**, Reading or writing beyond the bounds of an array or buffer
+- **Buffer overflows**, Reading or writing beyond the bounds of an [array](/glossary/) or buffer
 - **Use-after-free**, Accessing memory that has been deallocated
 - **Double-free**, Deallocating the same memory twice
 - **Memory leaks**, Allocating memory without deallocating it
@@ -319,7 +319,7 @@ This tells you exactly where the overflow occurred, where the buffer was allocat
 
 UBSan detects undefined behaviour, including:
 
-- Signed integer overflow
+- Signed [integer](/glossary/) overflow
 - Division by zero
 - Null pointer dereference
 - Misaligned pointer access
@@ -386,7 +386,7 @@ The four tools discussed in this section are most effective when used together a
 4. **Compiler warnings**, Enable maximum warning levels (`-Wall -Wextra -Wpedantic`). Treat warnings as errors (`-Werror`) to ensure they are addressed.
 
 ### Testing Phase
-5. **Sanitizers**, Run your test suite with ASan, UBSan, and TSan enabled. Catch memory errors, undefined behaviour, and data races.
+5. **Sanitizers**, Run your [test suite](/glossary/) with ASan, UBSan, and TSan enabled. Catch memory errors, undefined behaviour, and data races.
 
 ### CI/CD Phase
 6. **All of the above**, Run the full pipeline on every commit. This ensures that regressions are caught immediately.

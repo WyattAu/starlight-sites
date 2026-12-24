@@ -49,7 +49,7 @@ String literal interning.
 
 ### String Pool (Intern Pool)
 
-The JVM maintains a pool of unique `String` literals. When the bytecode contains a string literal,
+The JVM maintains a pool of unique `String` literals. When the [bytecode](/glossary/) contains a string literal,
 The JVM looks up the pool; if the literal already exists, it reuses the reference. This means two
 Variables assigned the same literal may be the **same object** at runtime:
 

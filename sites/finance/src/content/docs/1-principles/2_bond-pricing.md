@@ -16,13 +16,13 @@ description: "Bond pricing from present value: the bond pricing formula derived,
 ### 1. The Bond Pricing Formula
 
 **Definition.** A bond pays fixed coupons $C$ periodically and returns the face value $F$ at
-maturity in $T$ periods. Its price is the present value of all future cash flows:
+maturity in $T$ periods. Its price is the [present value](/glossary/) of all future cash flows:
 
 $$
 P = \sum_{t=1}^{T} \frac{C}{(1 + y)^t} + \frac{F}{(1 + y)^T},
 $$
 
-where $y$ is the **yield to maturity** (YTM) - the single rate that equates the bond's price to
+where $y$ is the **[yield](/glossary/) to maturity** (YTM) - the single rate that equates the bond's price to
 the present value of its cash flows.
 
 **Theorem 1.1 (Inverse relationship).** Bond prices and yields move in opposite directions:
@@ -154,7 +154,7 @@ and the reinvestment gain is larger. $\blacksquare$
 
 ### Where to go next
 
-- [No-Arbitrage](/1-principles/no-arbitrage/) - the principle underlying the bond pricing
+- [No-Arbitrage](/1-principles/no-arbitrage/) - the principle [underlying](/glossary/) the bond pricing
   formula.
 - [Portfolio Theory](/2-portfolio-theory/mean-variance-and-capm/) - bonds in a multi-asset
   portfolio context.

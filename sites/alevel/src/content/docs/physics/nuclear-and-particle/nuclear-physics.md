@@ -83,7 +83,7 @@ The nucleus contains **protons** and **neutrons** (collectively, **nucleons**).
 number $Z$ (protons). The neutron number is $N = A - Z$.
 
 **Isotopes** have the same $Z$ but different $N$ (hence different $A$). Isotopes have nearly
-Identical chemical properties but different nuclear properties (stability, half-life, decay mode).
+Identical chemical properties but different nuclear properties (stability, [half-life](/glossary/), decay mode).
 
 **Isotones** have the same $N$ but different $Z$. **Isobars** have the same $A$ but different $Z$.
 

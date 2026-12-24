@@ -23,7 +23,7 @@ categories:
 
 This section covers `std::future<T>`, `std::promise<T>`, `std::async` launch policies, the
 Future/promise pair as a basic async primitive, composability limitations, async file reading,
-Parallel computation with `std::async`Cancellation via `std::stop_token` integration, and Exception
+Parallel computation with `std::async`Cancellation via `std::stop_token` integration, and [Exception](/glossary/)
 propagation through coroutines.
 
 ## `std::future<T>` [N4950 §33.6.4]
@@ -34,7 +34,7 @@ that will be available in the future. The caller can:
 - **Block** on the result with `get()`. Which waits until the result is ready and then moves or copies
   it.
 - **Wait** with `wait()`. Which blocks until the result is ready.
-- **Poll** with `wait_for(duration)` or `wait_until(time_point)`. Which return the readiness status
+- **Poll** with `wait_for(duration)` or `wait_until(time_point)`. Which [return](/glossary/) the readiness status
   without blocking indefinitely.
 
 `std::future` is **move-only**, it cannot be copied. After `get()` is called, the future is
@@ -88,7 +88,7 @@ Policy controls execution:
 
 | Policy                                                  | Behavior                                                       |
 | :------------------------------------------------------ | :------------------------------------------------------------- |
-| `std::launch::async`                                    | Runs on a new thread (or thread pool); guaranteed asynchronous |
+| `std::launch::async`                                    | Runs on a new [thread](/glossary/) (or [thread pool](/glossary/)); guaranteed asynchronous |
 | `std::launch::deferred`                                 | Lazy, runs when `get()` is called on the calling thread       |
 | `std::launch::async \| std::launch::deferred` (default) | Implementation chooses (may be either)                         |
 
@@ -104,7 +104,7 @@ Need guaranteed asynchronous execution.
 
 The future/promise pair is the fundamental building block for asynchronous computation in C++. The
 Promise is held by the producer (the code performing the computation), and the future is held by the
-Consumer (the code awaiting the result). They communicate through a **shared state** [N4950
+Consumer (the code awaiting the result). They communicate through a **shared [state](/glossary/)** [N4950
 §33.6.4]:
 
 $$
@@ -122,7 +122,7 @@ The shared state transitions through these phases:
 The primary limitation of `std::future` is **lack of composability** [N4950 §33.6.4]. Unlike
 JavaScript `Promise.then()` or Rust's `Future`C++ `std::future`:
 
-- Has no `.then()` method for chaining.
+- Has no `.then()` [method](/glossary/) for chaining.
 - Cannot be combined with `when_all` or `when_any` from the standard library.
 - Cannot be cancelled.
 - Is not a coroutine awaitable (no `operator co_await`).
@@ -267,7 +267,7 @@ dedicated thread pool or a coroutine-based executor.
 ## Cancellation via `std::stop_token` Integration
 
 C++20 introduced `std::stop_token` [N4950 §33.5.1] as a cooperative cancellation mechanism. A
-`std::stop_token` is a non-owning observer that can check whether a `std::stop_source` has requested
+`std::stop_token` is a non-owning [observer](/glossary/) that can check whether a `std::stop_source` has requested
 Cancellation.
 
 The key types [N4950 §33.5]:
@@ -282,7 +282,7 @@ The key types [N4950 §33.5]:
 
 </div>
 
-To integrate cancellation with coroutines, the `stop_token` is passed as a parameter to The
+To integrate cancellation with coroutines, the `stop_token` is passed as a [parameter](/glossary/) to The
 coroutine or stored in the promise type. The coroutine periodically checks `stop_requested()` at
 Suspension points.
 
@@ -387,18 +387,18 @@ Depends on context [N4950 §8.5.3]:
 - If the coroutine has no caller waiting (e.g., it was detached), `std::terminate()` is called.
 
 :::caution
-`await_resume()` point. Letting exceptions escape `resume()` makes the coroutine interface fragile
+`await_resume()` point. Letting exceptions escape `resume()` makes the coroutine [interface](/glossary/) fragile
 and can lead to `std::terminate()` in detached scenarios.
 :::
 
 ## Cleanup on Cancellation
 
 When a coroutine is cancelled, all local variables that are still alive must be destroyed. The
-Compiler-generated state machine ensures that destructors run for variables whose lifetime spans the
-Current suspension point [N4950 §8.5.2]. This is analogous to stack unwinding in regular exception
+[Compiler](/glossary/)-generated state machine ensures that destructors run for variables whose lifetime spans the
+Current suspension point [N4950 §8.5.2]. This is analogous to [stack](/glossary/) unwinding in regular exception
 Handling.
 
-The cleanup order follows the reverse construction order, just like normal function scope exit.
+The cleanup order follows the reverse construction order, just like normal [function](/glossary/) [scope](/glossary/) exit.
 Variables constructed before the suspension point and still live at that point will have their
 Destructors called when `destroy()` is invoked on the coroutine handle.
 
@@ -591,7 +591,7 @@ Manual `stop_token` integration as shown above is the recommended approach.
 | `std::promise&lt;T&gt;`          | [N4950 §33.6.5]    | Sets async result for a future                       |
 | `std::async`                     | [N4950 §33.6.8]    | Launches async task; returns future                  |
 | `std::stop_token`                | [N4950 §33.5.1]    | Cooperative cancellation mechanism                   |
-| P2300 `std::execution`           | N4984 proposal     | Structured concurrency with senders/receivers        |
+| P2300 `std::execution`           | N4984 proposal     | Structured [concurrency](/glossary/) with senders/receivers        |
 
 </div>
 

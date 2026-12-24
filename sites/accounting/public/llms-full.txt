@@ -15,11 +15,11 @@ URL: https://accounting.wyattau.com/1-foundations/
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "Foundations", "url": "https://accounting.wyattau.com/1-foundations"}]}
 </script>
 
-Foundations states the subject's structural facts and demonstrates each: the accounting equation
+Foundations states the subject's structural facts and demonstrates each: the [accounting equation](/glossary/)
 as an invariant, the debit-credit convention as the rule that preserves it transaction by
-transaction, and the trial balance as the check that the invariant survived posting.
+transaction, and the [trial balance](/glossary/) as the check that the invariant survived [posting](/glossary/).
 
-- **The accounting equation and double entry**; the invariant, the entry rule, worked
+- **The accounting equation and [double entry](/glossary/)**; the invariant, the entry rule, worked
   transactions showing each preservation.
 - **The trial balance**; striking it, reading it, and what it does and does not verify.
 
@@ -32,7 +32,7 @@ example before it is used anywhere else, so nothing must be taken on faith.
 
 ## What the track is for
 
-Every later mechanic; adjusting entries, closing entries, statement construction; is an
+Every later mechanic; [adjusting entries](/glossary/), [closing entries](/glossary/), statement construction; is an
 application of the structural facts this track establishes. The track is also where the subject's
 vocabulary is defined: debit and credit by their effect on the equation, not by rote; the trial
 balance as an invariant check rather than a ritual.
@@ -73,7 +73,7 @@ URL: https://accounting.wyattau.com/1-foundations/the-accounting-equation/
 
 ### 1. The Invariant
 
-**Definition.** The **accounting equation** is
+**Definition.** The **[accounting equation](/glossary/)** is
 
 $$
 \text{Assets} = \text{Liabilities} + \text{Equity}.
@@ -81,7 +81,7 @@ $$
 
 It is not a formula to compute; it is a statement that must remain true after every recorded
 event. Assets are what the entity controls of value; liabilities are outsiders' claims on it;
-equity is the owners' residual claim; what remains for them after every outsider is paid. The
+[equity](/glossary/) is the owners' residual claim; what remains for them after every outsider is paid. The
 equation says the two ways of listing what the entity is worth (the things themselves; the claims
 against them) agree. That agreement is the invariant the whole subject preserves.
 
@@ -122,7 +122,7 @@ derivation.
 
 ### 4. The Trial Balance: The Invariant's Check
 
-**Definition.** The **trial balance** lists every account's balance with total debits and total
+**Definition.** The **[trial balance](/glossary/)** lists every account's balance with total debits and total
 credits.
 
 **Theorem 4.1.** If every entry had equal debits and credits, the trial balance's two totals are
@@ -163,10 +163,10 @@ Every line balances because every entry was double-entry; Theorem 2.1 executing 
 
 ### 6. What This Page Sets Up
 
-Revenue and expense accounts are temporary equity sub-accounts: they accumulate the period's
+Revenue and expense accounts are temporary equity sub-accounts: they accumulate the [period](/glossary/)'s
 changes to equity, then are closed into it. That is why Case 2 covers "revenue earned on credit": the credit to revenue is a credit to a future piece of equity. The
 [accounting cycle](/2-the-accounting-cycle/) runs this machinery across a full period, adding the
-accrual principle's adjustments; the equation remains the invariant throughout.
+[accrual principle](/glossary/)'s adjustments; the equation remains the invariant throughout.
 
 ### Self-test
 
@@ -204,7 +204,7 @@ the balance at each step.
 
 | # | Date | Event | Analysis |
 |---|---|---|---|
-| 1 | Mar 1 | Owners invest \$20,000 cash | Asset (cash) up; equity up |
+| 1 | Mar 1 | Owners invest \$20,000 cash | Asset (cash) up; [equity](/glossary/) up |
 | 2 | Mar 1 | Buy a laptop for \$2,400 cash | Asset swap: equipment up, cash down |
 | 3 | Mar 5 | Buy \$600 of supplies **on account** (pay April) | Asset (supplies) up; liability (payable) up |
 | 4 | Mar 12 | Complete work, collect \$8,000 cash | Asset (cash) up; revenue up |
@@ -239,7 +239,7 @@ expense; April's rent is not March's cost).
 
 ### 2. The Unadjusted Trial Balance (31 March)
 
-Posting every entry to its ledger account and listing the balances:
+[Posting](/glossary/) every entry to its [ledger account](/glossary/) and listing the balances:
 
 <div class="table-wrap">
 
@@ -263,7 +263,7 @@ sum balances). Cash check by hand: $+20{,}000 - 2{,}400 + 8{,}000 - 3{,}500 - 40
 
 ### 3. Adjusting Entries (31 March)
 
-Two facts the journal missed, both from the accrual principle; recorded when incurred/earned,
+Two facts the journal missed, both from the [accrual principle](/glossary/); recorded when incurred/earned,
 not when cash moves:
 
 **Adjustment A; supplies used.** Counting the supply closet: \$200 of supplies remain, so \$400
@@ -290,7 +290,7 @@ B)  Dr Depreciation Expense............ 100
        Cr Accumulated Depreciation........ 100
 ```
 
-**Adjusted trial balance:**
+**Adjusted [trial balance](/glossary/):**
 
 <div class="table-wrap">
 
@@ -317,7 +317,7 @@ Foundations track).
 
 ### 4. The Statements
 
-**Income statement (March)**; revenues minus expenses, from the *temporary* accounts:
+**[Income statement](/glossary/) (March)**; revenues minus expenses, from the *temporary* accounts:
 
 <div class="table-wrap">
 
@@ -331,7 +331,7 @@ Foundations track).
 
 </div>
 
-**Statement of changes in equity:**
+**[Statement of changes in equity](/glossary/):**
 
 <div class="table-wrap">
 
@@ -344,7 +344,7 @@ Foundations track).
 
 </div>
 
-**Balance sheet (31 March)**; the permanent accounts, and the invariant:
+**[Balance sheet](/glossary/) (31 March)**; the permanent accounts, and the invariant:
 
 <div class="table-wrap">
 
@@ -363,7 +363,7 @@ Equipment's net figure: \$2,400 cost − \$100 accumulated depreciation. The bal
 sides agree at \$28,600; and they must: the statements are re-arrangements of the same adjusted
 balances, and the adjusted balances preserved the invariant.
 
-**Cash flow statement (direct method, condensed):** operating +\$4,100 (collected \$8,000, paid
+**[Cash flow statement](/glossary/) (direct method, condensed):** operating +\$4,100 (collected \$8,000, paid
 salaries \$3,500 and April's rent \$400); investing −\$2,400 (laptop); financing +\$20,000 (owner
 investment). Net change in cash: +\$21,700, from \$0 to \$21,700. ✓
 
@@ -386,7 +386,7 @@ Dr Owner's Capital............. 4,000
     Cr Depreciation Expense.......... 100
 ```
 
-After closing, every temporary account is zero and Capital carries 28,000; the balance sheet's
+After closing, every [temporary account](/glossary/) is zero and Capital carries 28,000; the balance sheet's
 figure. April begins clean.
 
 ### 6. The Traceability Discipline
@@ -428,12 +428,12 @@ URL: https://accounting.wyattau.com/2-the-accounting-cycle/
 </script>
 
 The cycle is the subject executed end to end: transactions to journal, journal to ledger, ledger
-to trial balance, adjustments justified by the accrual principle, adjusted trial balance, and the
-four statements built from it; with the interlocks shown (income to retained earnings to balance
+to [trial balance](/glossary/), adjustments justified by the [accrual principle](/glossary/), adjusted trial balance, and the
+four statements built from it; with the interlocks shown (income to [retained earnings](/glossary/) to balance
 sheet, still balancing).
 
-- **Journalising and posting**; the mechanics, worked on a running example company.
-- **Adjusting entries**; accruals, deferrals, and depreciation, each justified by the accrual
+- **Journalising and [posting](/glossary/)**; the mechanics, worked on a running example company.
+- **[Adjusting entries](/glossary/)**; accruals, deferrals, and depreciation, each justified by the accrual
   principle rather than asserted.
 - **Statement construction**; the four statements built from the adjusted trial balance, with
   every number traceable.
@@ -442,8 +442,8 @@ Opening pages landing next in this track.
 
 ## Prerequisites
 
-The [Foundations](/1-foundations/) track: the accounting equation, the entry rule, and the trial
-balance. The cycle is those facts executed on a running company, period after period.
+The [Foundations](/1-foundations/) track: the [accounting equation](/glossary/), the entry rule, and the trial
+balance. The cycle is those facts executed on a running company, [period](/glossary/) after period.
 
 ## What the track is for
 
@@ -484,30 +484,30 @@ each claim here can be checked against a traced line there.
 
 ### The sorting rule
 
-The adjusted trial balance holds every account once. The statements are produced by a single
+The adjusted [trial balance](/glossary/) holds every account once. The statements are produced by a single
 sorting decision:
 
 <div class="table-wrap">
 
 | Account kind | Examples (Ledgerline) | Feeds |
 |---|---|---|
-| **Temporary** – reset to zero at period end | Service Revenue 12,000; Salaries 3,500; Supplies 400; Depreciation 100 | Income statement |
-| **Permanent** – carry forward | Cash 21,700; Receivable 4,000; Supplies 200; Prepaid Rent 400; Equipment 2,300; Payable 600; Capital | Balance sheet |
-| **The cash account, re-cut** | Cash 21,700 | Cash flow statement |
-| **The bridge** | Net income 8,000 | Equity statement, then balance sheet |
+| **Temporary** – reset to zero at [period](/glossary/) end | Service Revenue 12,000; Salaries 3,500; Supplies 400; Depreciation 100 | [Income statement](/glossary/) |
+| **Permanent** – carry forward | Cash 21,700; Receivable 4,000; Supplies 200; Prepaid Rent 400; Equipment 2,300; Payable 600; Capital | [Balance sheet](/glossary/) |
+| **The cash account, re-cut** | Cash 21,700 | [Cash flow statement](/glossary/) |
+| **The bridge** | Net income 8,000 | [Equity](/glossary/) statement, then balance sheet |
 
 </div>
 
 The income statement consumes the temporary accounts; the balance sheet displays the permanent
 ones; the equity statement carries net income into capital; the cash flow statement re-cuts one
-permanent account (cash) by activity. Nothing is counted twice, and nothing is left out – the
+[permanent account](/glossary/) (cash) by activity. Nothing is counted twice, and nothing is left out – the
 sorted partitions reassemble to the adjusted trial balance.
 
 ### Thread 1 – net income becomes equity
 
 The income statement closes: revenue 12,000 minus expenses 4,000 (salaries 3,500 + supplies 400 +
 depreciation 100) leaves **net income 8,000**. That number is not filed away – it is the third
-line of the statement of changes in equity:
+line of the [statement of changes in equity](/glossary/):
 
 <div class="table-wrap">
 
@@ -520,7 +520,7 @@ line of the statement of changes in equity:
 
 </div>
 
-Closing entries (page 1, §5) are the mechanical version of the same link: revenue and expense
+[Closing entries](/glossary/) (page 1, §5) are the mechanical version of the same link: revenue and expense
 balances are folded into capital, so the income statement's bottom line is *inside* the equity
 statement's ending figure.
 
@@ -542,8 +542,8 @@ Capital 28,000 is then a balance-sheet line, and the balance sheet's two sides m
 </div>
 
 They agree at **28,600** – and this is a theorem, not luck. The balance sheet is a re-arrangement
-of the same adjusted balances that preserved the accounting equation at every entry (Foundations,
-Theorem 2.1). If the sides disagreed, some posting broke the invariant, and the trial balance
+of the same adjusted balances that preserved the [accounting equation](/glossary/) at every entry (Foundations,
+Theorem 2.1). If the sides disagreed, some [posting](/glossary/) broke the invariant, and the trial balance
 would have caught it two pages earlier. The statements inherit their correctness from the
 invariant; they cannot generate an error of their own.
 
@@ -663,7 +663,7 @@ the checking.
 ## The standard
 
 Definitions precede use. Each new mechanic is shown on a worked example before it is generalised.
-Adjusting entries are justified by the accrual principle rather than asserted. Where frameworks
+[Adjusting entries](/glossary/) are justified by the [accrual principle](/glossary/) rather than asserted. Where frameworks
 differ (IFRS and US GAAP), the difference is named rather than averaged.
 
 ## The discipline framing
@@ -676,8 +676,8 @@ shortness is the point.
 ## Reading order
 
 [Foundations](/1-foundations/) before [The Accounting Cycle](/2-the-accounting-cycle/). The
-cycle pages assume the equation, the entry rule, and the trial balance as established in
-Foundations, and their worked examples run a full period end to end; so reading them first is
+cycle pages assume the equation, the entry rule, and the [trial balance](/glossary/) as established in
+Foundations, and their worked examples run a full [period](/glossary/) end to end; so reading them first is
 reading the payoff without the setup.
 
 ## Frameworks
@@ -782,12 +782,12 @@ and closes with a self-test.
 
 Everything in accounting follows from these:
 
-1. **The accounting equation**: Assets = Liabilities + Equity. What the entity controls equals
+1. **The [accounting equation](/glossary/)**: Assets = Liabilities + [Equity](/glossary/). What the entity controls equals
    the claims against it. An invariant; true after every properly recorded event, not just at
    the end.
-2. **Double entry**: every transaction posts equal debits and credits across at least two
+2. **[Double entry](/glossary/)**: every transaction posts equal debits and credits across at least two
    accounts. This is the *mechanism* that preserves the invariant transaction by transaction.
-3. **The accrual principle**: revenue when earned, expenses when incurred; cash timing is not
+3. **The [accrual principle](/glossary/)**: revenue when earned, expenses when incurred; cash timing is not
    recognition timing. This is why the books differ from the bank statement, and why adjusting
    entries exist.
 
@@ -830,7 +830,7 @@ When you can answer both for any number, you understand the entry.
    touch? (§1, facts 1–2; an asset up, equity up: both sides grow by 500.)
 3. A running balance shows 4,200 after a row whose In was 1,500 and Out was 2,300. What was the
    previous balance? (§2; 4,200 = previous + 1,500 − 2,300 → previous = 5,000.)
-4. Why is the trial balance not proof the books are right? (§2's checking has limits; it
+4. Why is the [trial balance](/glossary/) not proof the books are right? (§2's checking has limits; it
    verifies equal totals, not correct classification; a debit posted to the wrong account still
    balances.)
 
@@ -848,7 +848,7 @@ Three distinctions that prevent the first week's confusion: **receivable vs paya
 owed TO the entity vs owed BY it; receivables are assets, payables are liabilities);
 **expense vs expenditure** (the recognition of a cost when incurred vs the cash payment -
 they can happen in different periods); **profit vs cash** (net income is accrual-based and
-never equals the change in the bank balance; the cash flow statement exists precisely because
+never equals the change in the bank balance; the [cash flow statement](/glossary/) exists precisely because
 of this).
 
 The [Foundations track](/1-foundations/) defines each at its point of use; the
@@ -996,16 +996,16 @@ URL: https://accounting.wyattau.com/hub/
 </script>
 
 Accounting is not a theorem-proof subject, and this site does not pretend otherwise. It is a
-mechanics-first subject: a small set of structural facts; the accounting equation, the
-double-entry rule, the accrual principle; generate everything else, and mastery means executing
+mechanics-first subject: a small set of structural facts; the [accounting equation](/glossary/), the
+double-entry rule, the [accrual principle](/glossary/); generate everything else, and mastery means executing
 the mechanics without error and knowing *why* each step is forced.
 
 ## The tracks
 
 - **[Foundations](/1-foundations/)**; the accounting equation stated as an invariant,
   double-entry as the rule that preserves it, debits and credits defined by their effect on the
-  equation's sides, and the trial balance as the invariant's check.
-- **[The Accounting Cycle](/2-the-accounting-cycle/)**; journalising, posting, adjusting
+  equation's sides, and the [trial balance](/glossary/) as the invariant's check.
+- **[The Accounting Cycle](/2-the-accounting-cycle/)**; journalising, [posting](/glossary/), adjusting
   entries (accruals and deferrals justified by the accrual principle), the adjusted trial
   balance, and the construction of the four statements; every step worked, every number
   traceable.
@@ -1014,13 +1014,13 @@ the mechanics without error and knowing *why* each step is forced.
 
 Every page here carries a fully worked example in which every number is traceable: transaction
 to journal entry to ledger to trial balance to statement. The examples are small enough to check
-by hand and complete enough to interlock; the income statement feeds retained earnings, which
-feeds the balance sheet, which must still balance, and the pages show it balancing.
+by hand and complete enough to interlock; the [income statement](/glossary/) feeds [retained earnings](/glossary/), which
+feeds the [balance sheet](/glossary/), which must still balance, and the pages show it balancing.
 
 ## The through-line
 
 The single structural fact of the subject is that the accounting equation is an invariant, and
-double-entry is the operation that preserves it. Everything else; adjusting entries, closing
+double-entry is the operation that preserves it. Everything else; [adjusting entries](/glossary/), closing
 entries, statement construction; is bookkeeping around that core, and pages here keep the
 invariant visible at each step rather than burying it under procedure.
 
@@ -1076,7 +1076,7 @@ the simplification is flagged; the flag is part of the standard, not an apology 
 
 ## The one-paragraph version
 
-Assets = Liabilities + Equity always. Every transaction posts equal debits and credits, which is
+Assets = Liabilities + [Equity](/glossary/) always. Every transaction posts equal debits and credits, which is
 why the equation holds after every transaction, not just at the end. The trial balance checks
 it, adjusting entries keep accrual honesty inside it, and the four statements are reports of it.
 That is the subject; the tracks execute it.
@@ -1133,7 +1133,7 @@ URL: https://accounting.wyattau.com/
 </script>
 
 Accounting is a mechanics-first subject: a small set of structural facts; the accounting
-equation, the double-entry rule, the accrual principle; generate everything else. Mastery means
+equation, the double-entry rule, the [accrual principle](/glossary/); generate everything else. Mastery means
 executing the mechanics without error and knowing *why* each step is forced, and this site is
 built to make the why visible.
 
@@ -1141,8 +1141,8 @@ built to make the why visible.
 
 | Track | What it establishes |
 | --- | --- |
-| [Foundations](/1-foundations/) | The accounting equation as an invariant, double entry proved to preserve it, the trial balance as the check |
-| [The Accounting Cycle](/2-the-accounting-cycle/) | Journalising, posting, accrual-basis adjustments, and the four statements; every step worked |
+| [Foundations](/1-foundations/) | The [accounting equation](/glossary/) as an invariant, [double entry](/glossary/) proved to preserve it, the [trial balance](/glossary/) as the check |
+| [The Accounting Cycle](/2-the-accounting-cycle/) | Journalising, [posting](/glossary/), accrual-basis adjustments, and the four statements; every step worked |
 
 </div>
 
@@ -1150,7 +1150,7 @@ built to make the why visible.
 
 - Begin with [The Accounting Equation and Double Entry](/1-foundations/the-accounting-equation/): the invariant, the proof that double entry preserves it through all four entry shapes, and a
   worked example balancing after every event.
-- Then [the cycle](/2-the-accounting-cycle/): the same machinery executed across a full period,
+- Then [the cycle](/2-the-accounting-cycle/): the same machinery executed across a full [period](/glossary/),
   with adjustments justified by the accrual principle and the statements constructed from the
   adjusted trial balance.
 

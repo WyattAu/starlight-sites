@@ -20,13 +20,13 @@ categories: [TypeScript]
 
 ### Definition and Semantics
 
-The `never` type is the **bottom type** of the TypeScript type system. It has no inhabitants: no
+The `never` type is the **bottom type** of the [TypeScript](/glossary/) type system. It has no inhabitants: no
 Value of type `never` can exist at runtime. It is a subtype of every type, and no type is a subtype
 of `never` (except `never` itself).
 
 `never` appears in two principal contexts:
 
-1. **Unreachable code paths** -- functions that never return.
+1. **Unreachable code paths** -- functions that [never](/glossary/) return.
 2. **Exhaustive checking** -- the residual case after all union members are handled.
 
 ### Functions That Never Return
@@ -57,7 +57,7 @@ Function is inferred from the reachable code path.
 
 ### Exhaustive Switch Statements
 
-When a `switch` statement handles all members of a discriminated union, the `default` case receives
+When a `switch` statement handles all members of a [discriminated union](/glossary/), the `default` case receives
 A value of type `never`. Assigning this value to a variable of type `never` proves exhaustiveness:
 
 ```ts
@@ -91,7 +91,7 @@ assignable to `never`.
 
 <div class="table-wrap">
 
-| Type      | Assignable to everything? | Everything assignable to it?  | Type narrowing required? |
+| Type      | Assignable to everything? | Everything assignable to it?  | [Type narrowing](/glossary/) required? |
 | --------- | ------------------------- | ----------------------------- | ------------------------ |
 | `any`     | Yes                       | Yes                           | No                       |
 | `unknown` | Yes                       | No (only `any` and `unknown`) | Yes                      |
@@ -396,7 +396,7 @@ function App() {
 }
 ```
 
-**Common Pitfall:** Error boundaries do not catch errors in event handlers, asynchronous code, or
+**Common Pitfall:** Error boundaries do not catch errors in [event handlers](/glossary/), asynchronous code, or
 Server-side rendering. They only catch errors during React''s rendering lifecycle. Use `try`/`catch`
 For event handlers and async operations.
 

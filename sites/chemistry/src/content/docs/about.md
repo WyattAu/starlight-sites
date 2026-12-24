@@ -27,8 +27,8 @@ Materials emphasise the connection between molecular-level understanding and mac
 
 ### What You'll Find
 
-- **Physical chemistry** covering thermodynamics, kinetics, and quantum chemistry
-- **Organic chemistry** with reaction mechanisms, synthesis, and stereochemistry
+- **Physical chemistry** covering [thermodynamics](/glossary/), [kinetics](/glossary/), and quantum chemistry
+- **Organic chemistry** with reaction mechanisms, synthesis, and [stereochemistry](/glossary/)
 - **Inorganic chemistry** including coordination compounds and solid-state chemistry
 - **Analytical chemistry** covering spectroscopy and chromatography
 
@@ -86,7 +86,7 @@ high school chemistry, basic calculus
 
 - **[Mathematics](https://mathematics.wyattau.com)**, University-level mathematics
 - **[Physics](https://physics.wyattau.com)**, University-level physics
-- **[Computer Science](https://computer-science.wyattau.com)**, Algorithms, data structures, and theory
+- **[Computer Science](https://computer-science.wyattau.com)**, Algorithms, data structures, and [theory](/glossary/)
 - **[Programming](https://programming.wyattau.com)**, Programming fundamentals and practice
 
 ## Contact

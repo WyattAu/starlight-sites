@@ -71,7 +71,7 @@ tags:
 
 - **Péage**: Toll road signs
 - **Priorité à droite**: Priority to the right
-- **Zone 30**: 30 km/h zone
+- **[Zone 30](/glossary/)**: 30 km/h zone
 
 ### Spain
 

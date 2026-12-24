@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## Linear Algebra Practice
 
-15 practice questions covering matrix operations, eigenvalues, vector spaces, and linear transformations.
+15 practice questions covering [matrix](/glossary/) operations, eigenvalues, [vector](/glossary/) spaces, and linear transformations.
 
 ---
 
 ### Matrix Operations
 
-**Question 1.** What is the determinant of the matrix [[3, 1], [2, 4]]?
+**Question 1.** What is the [determinant](/glossary/) of the matrix [[3, 1], [2, 4]]?
 
 (A) 10
 (B) 14
@@ -64,7 +64,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** By definition, Av = lambda *v for eigenvalue lambda and eigenvector v. For the identity matrix, I_n* v = v = 1 * v for any non-zero vector v. Therefore every non-zero vector is an eigenvector with eigenvalue 1. The characteristic polynomial is (1 - lambda)^n, giving n eigenvalues all equal to 1.
+**Explanation:** By definition, Av = lambda *v for [eigenvalue](/glossary/) lambda and [eigenvector](/glossary/) v. For the identity matrix, I_n* v = v = 1 * v for any non-zero vector v. Therefore every non-zero vector is an eigenvector with eigenvalue 1. The characteristic [polynomial](/glossary/) is (1 - lambda)^n, giving n eigenvalues all equal to 1.
 
 ---
 
@@ -109,7 +109,7 @@ sidebar_position: 50
 
 ### Vector Spaces
 
-**Question 8.** The set of all polynomials of degree at most 3 forms a vector space of dimension:
+**Question 8.** The set of all polynomials of degree at most 3 forms a [vector space](/glossary/) of dimension:
 
 (A) 3
 (B) 4
@@ -118,7 +118,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** A basis for this space is \{1, x, x^2, x^3\}, which contains 4 linearly independent vectors. Any polynomial of degree at most 3 can be written as a_0 + a_1*x + a_2*x^2 + a_3*x^3, requiring 4 coefficients. The dimension of a vector space is the number of vectors in any basis, which is 4.
+**Explanation:** A [basis](/glossary/) for this space is \{1, x, x^2, x^3\}, which contains 4 linearly independent vectors. Any polynomial of degree at most 3 can be written as a_0 + a_1*x + a_2*x^2 + a_3*x^3, requiring 4 coefficients. The dimension of a vector space is the number of vectors in any basis, which is 4.
 
 ---
 
@@ -131,14 +131,14 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** A subspace must contain the zero vector, be closed under addition, and be closed under scalar multiplication. The set x^2 + y^2 + z^2 = 1 does not contain the zero vector (since 0 + 0 + 0 = 0, not 1). It also fails closure under scalar multiplication: if v is on the unit sphere, 2v is not. The other options all satisfy the three subspace axioms.
+**Explanation:** A subspace must contain the zero vector, be closed under addition, and be closed under [scalar multiplication](/glossary/). The set x^2 + y^2 + z^2 = 1 does not contain the zero vector (since 0 + 0 + 0 = 0, not 1). It also fails closure under scalar multiplication: if v is on the unit sphere, 2v is not. The other options all satisfy the three subspace axioms.
 
 ---
 
-**Question 10.** The rank of a matrix is equal to:
+**Question 10.** The [rank](/glossary/) of a matrix is equal to:
 
 (A) The number of rows
-(B) The dimension of its column space (or row space)
+(B) The dimension of its [column space](/glossary/) (or [row space](/glossary/))
 (C) The number of non-zero eigenvalues
 (D) Both B and C are correct
 
@@ -150,7 +150,7 @@ sidebar_position: 50
 
 ### Linear Transformations
 
-**Question 11.** A linear transformation T: R^2 to R^2 that rotates vectors by 90 degrees counterclockwise has standard matrix:
+**Question 11.** A [linear transformation](/glossary/) T: R^2 to R^2 that rotates vectors by 90 degrees counterclockwise has standard matrix:
 
 (A) [[0, -1], [1, 0]]
 (B) [[0, 1], [-1, 0]]
@@ -163,7 +163,7 @@ sidebar_position: 50
 
 ---
 
-**Question 12.** The kernel (null space) of a linear transformation T: R^n to R^m consists of:
+**Question 12.** The kernel ([null space](/glossary/)) of a linear transformation T: R^n to R^m consists of:
 
 (A) All vectors in R^m that T maps to zero
 (B) All vectors in R^n that T maps to zero
@@ -172,7 +172,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** The kernel of T, denoted ker(T), is the set of all input vectors v in the domain R^n such that T(v) = 0. It is a subspace of the domain R^n. The rank-nullity theorem relates it to the image: dim(ker(T)) + dim(im(T)) = n. The kernel measures the "information lost" by the transformation.
+**Explanation:** The kernel of T, denoted ker(T), is the set of all input vectors v in the [domain](/glossary/) R^n such that T(v) = 0. It is a subspace of the domain R^n. The rank-nullity theorem relates it to the image: dim(ker(T)) + dim(im(T)) = n. The kernel measures the "information lost" by the transformation.
 
 ---
 
@@ -217,7 +217,7 @@ sidebar_position: 50
 
 ## Intuition
 
-**Practice makes mathematical intuition:** Working through linear algebra problems builds the intuition that lets you see solutions before you compute them, you develop a sense for what a matrix does to space, what eigenvalues mean, and how transformations compose.
+**Practice makes mathematical intuition:** Working through linear algebra problems builds the intuition that lets you see solutions before you compute them, you develop a sense for what a matrix does to space, what eigenvalues [mean](/glossary/), and how transformations compose.
 
 **Why it matters:** Linear algebra is the mathematics of data, every data point is a vector, every operation is a matrix multiplication, and every model is a linear transformation. Practicing these skills makes you a better data scientist, engineer, or researcher.
 

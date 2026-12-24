@@ -22,7 +22,7 @@ categories:
 
 ## Ecology
 
-> **Info:** Board Coverage AQA Paper 2 | Edexcel Paper 2 | OCR A Gateway B3 & B4 | WJEC B4
+> **Info:** Board Coverage AQA [Paper](/glossary/) 2 | Edexcel Paper 2 | OCR A Gateway B3 & B4 | WJEC B4
 >
 ## 1. Ecosystems and Levels of Organisation
 
@@ -33,14 +33,14 @@ $$
 $$
 
 - **Individual:** A single organism.
-- **Population:** All the organisms of one species in a habitat. The size of a population can change
+- **Population:** All the organisms of one species in a [habitat](/glossary/). The size of a population can change
   over time due to birth rate, death rate, immigration, and emigration.
 - **Community:** All the populations of different species in a habitat. The interactions between
   species in a community include predation, competition, and symbiosis.
-- **Ecosystem:** A community of organisms interacting with their non-living environment. An
+- **[Ecosystem](/glossary/):** A community of organisms interacting with their non-living environment. An
   ecosystem includes both biotic (living) and abiotic (non-living) components.
 - **Biosphere:** All the ecosystems on Earth. The biosphere extends from the deepest ocean trenches
-  to the highest mountains, and includes the atmosphere, the hydrosphere, and the upper layers of
+  to the highest mountains, and includes the [atmosphere](/glossary/), the hydrosphere, and the upper layers of
   the lithosphere.
 
 ### 1.2 Biotic and Abiotic Factors
@@ -53,7 +53,7 @@ Speed, mineral availability, oxygen concentration.
 **How biotic and abiotic factors interact.** Abiotic factors set the conditions for life in an
 Ecosystem, but biotic factors can modify abiotic conditions. For example, trees create shade
 (reducing light intensity and temperature), and plant roots stabilise soil and influence water
-Retention. Similarly, the presence of a predator (biotic) can affect the distribution of prey
+Retention. Similarly, the presence of a [predator](/glossary/) (biotic) can affect the distribution of [prey](/glossary/)
 Species, which in turn affects the vegetation (affecting soil stability, an abiotic factor).
 
 **Worked Example: How biotic and abiotic factors affect a population.**
@@ -76,7 +76,7 @@ A population of rabbits lives in a grassland. The population size is affected by
 
 ### 1.3 Adaptations
 
-Organisms are adapted to their environment through natural selection. Adaptations can be:
+Organisms are adapted to their environment through [natural selection](/glossary/). Adaptations can be:
 
 <div class="table-wrap">
 
@@ -102,24 +102,24 @@ Organisms are adapted to their environment through natural selection. Adaptation
 **Polar bear adaptations to the Arctic:**
 
 - **Structural:** White fur for camouflage; thick layer of blubber (fat) for insulation; large body
-  size (small surface-area-to-volume ratio reduces heat loss); black skin under the fur (absorbs
+  size (small surface-[area](/glossary/)-to-[volume](/glossary/) [ratio](/glossary/) reduces heat loss); black skin under the fur (absorbs
   heat); wide, hairy paws (distribute weight on ice and provide grip).
-- **Physiological:** Ability to slow metabolism during periods of food scarcity.
+- **Physiological:** Ability to slow [metabolism](/glossary/) during periods of food scarcity.
 - **Behavioural:** Hunting in groups; building dens for raising young.
 
 **Cactus adaptations to the desert:**
 
-- **Structural:** Thick, waxy cuticle (reduces water loss by evaporation); spines instead of leaves
+- **Structural:** Thick, waxy cuticle (reduces water loss by [evaporation](/glossary/)); spines instead of leaves
   (reduces surface area, deters herbivores); swollen stem (stores water); shallow but extensive root
   system (quickly absorbs water after rain).
-- **Physiological:** CAM (Crassulacean Acid Metabolism) photosynthesis: stomata open at night to
+- **Physiological:** CAM (Crassulacean Acid Metabolism) [photosynthesis](/glossary/): stomata open at night to
   take in $\mathrm{CO_2}$ Reducing water loss during the hot day.
 
 **Worked Example: Surface-area-to-volume ratio and heat loss.**
 
 A small animal (e.g., a mouse) has a larger surface-area-to-volume ratio than a large animal (e.g.,
 An elephant). This means the mouse loses heat more quickly relative to its volume. This is why small
-Mammals in cold environments need to eat more frequently (to fuel respiration for heat production)
+Mammals in cold environments need to eat more frequently (to fuel [respiration](/glossary/) for heat production)
 And why Arctic animals tend to be large (small SA:V ratio reduces heat loss).
 
 For a cube with side length $s$:
@@ -135,7 +135,7 @@ heat.
 
 ### 2.1 Food Chains and Food Webs
 
-A **food chain** shows the transfer of energy from one organism to another:
+A **[food chain](/glossary/)** shows the transfer of energy from one organism to another:
 
 $$
 \mathrm{Producer} \to \mathrm{Primary consumer} \to \mathrm{Secondary consumer} \to \mathrm{Tertiary consumer}
@@ -176,7 +176,7 @@ Each step in a food chain is a **trophic level**:
 **Pyramid of number:** Shows the number of organisms at each trophic level. Can be inverted (e.g.
 One oak tree supporting many insects, because a single producer supports many primary consumers).
 
-**Pyramid of biomass:** Shows the total mass of living material at each trophic level. A Pyramid
+**Pyramid of biomass:** Shows the total [mass](/glossary/) of living material at each trophic level. A Pyramid
 shape (never inverted in a natural ecosystem), because biomass is lost at each trophic Level.
 
 **Pyramid of energy:** Shows the energy available at each trophic level. Always a pyramid shape
@@ -307,7 +307,7 @@ Water back down as precipitation).
   sun.
 - **Transpiration:** Water evaporates from plant leaves through stomata. Transpiration from forests
   contributes significantly to the water cycle.
-- **Condensation:** Water vapour cools and forms clouds. This occurs when warm, moist air rises and
+- **[Condensation](/glossary/):** Water vapour cools and forms clouds. This occurs when warm, moist air rises and
   cools.
 - **Precipitation:** Water falls as rain, snow, sleet, or hail.
 - **Surface runoff:** Water flows over the ground into rivers and streams.
@@ -335,7 +335,7 @@ Organisms and would be unavailable for producers.
 
 **Why temperature matters.** Decomposition is carried out by enzymes in bacteria and fungi. Like all
 Enzymes, these work faster at higher temperatures (up to their optimum) because the substrate
-Molecules have more kinetic energy and collide more frequently with the active sites. Above the
+Molecules have more [kinetic energy](/glossary/) and collide more frequently with the active sites. Above the
 optimum, the enzymes denature and decomposition slows.
 
 ### 3.4 Required Practical: Investigating Decomposition
@@ -350,8 +350,8 @@ optimum, the enzymes denature and decomposition slows.
 
 **Variables:**
 
-- **Independent variable:** environmental condition (temperature, moisture).
-- **Dependent variable:** mass of the sample over time.
+- **[Independent variable](/glossary/):** environmental condition (temperature, moisture).
+- **Dependent [variable](/glossary/):** mass of the sample over time.
 - **Control variables:** type and mass of organic material, volume of container, surface area of
   material.
 
@@ -526,14 +526,14 @@ from fertiliser runoff.
 ### 4.6 Global Warming
 
 **Greenhouse gases** ($\mathrm{CO_2}$ Methane, water vapour, nitrous oxide) trap heat in the
-Atmosphere, causing the Earth's average temperature to rise. This is the **greenhouse effect**.
+Atmosphere, causing the Earth's [average](/glossary/) temperature to rise. This is the **greenhouse effect**.
 
 **Evidence for climate change:**
 
 - Rising global temperatures (measured since the 1800s using thermometer records and ice cores).
 - Rising sea levels (measured by tide gauges and satellite altimetry).
-- Melting ice caps and glaciers (measured by satellite imagery and ground surveys).
-- Increased frequency of extreme weather events (floods, droughts, heatwaves).
+- Melting ice caps and glaciers (measured by satellite [imagery](/glossary/) and ground surveys).
+- Increased [frequency](/glossary/) of extreme weather events (floods, droughts, heatwaves).
 - Increased atmospheric $\mathrm{CO_2}$ concentration (measured at Mauna Loa Observatory since 1958;
   the Keeling Curve shows a steady increase from approximately 315 ppm to over 420 ppm).
 
@@ -569,14 +569,14 @@ in a habitat.
 1. Place the quadrat randomly in the area (use random numbers for coordinates to avoid bias).
 2. Count the number of organisms of each species within the quadrat.
 3. Repeat many times (at least 10) to get a reliable estimate.
-4. Calculate the mean number per quadrat.
+4. Calculate the [mean](/glossary/) number per quadrat.
 5. Multiply by the total area to estimate the total population.
 
 ### 5.2 Transects
 
 A **transect** is a line across a habitat. A quadrat is placed at regular intervals along the
 transect. This is useful for studying how species distribution changes across an environmental
-Gradient (e.g., from the shore of a lake into the surrounding field).
+[Gradient](/glossary/) (e.g., from the shore of a lake into the surrounding field).
 
 **Types:**
 
@@ -651,7 +651,7 @@ Conditions).
   (respiration, excretion, movement, egestion, etc.), not just heat. Respiration releases energy as
   heat, but the energy in undigested food (faeces) and the energy used for movement are also "lost"
   from the food chain.
-- **Confusing the carbon cycle with the nitrogen cycle.** Focus on the specific processes that move
+- **Confusing the [carbon cycle](/glossary/) with the nitrogen cycle.** Focus on the specific processes that move
   carbon between stores (photosynthesis, respiration, combustion, decomposition).
 - **Forgetting that plants respire.** Plants carry out both photosynthesis and respiration. At
   night, plants only respire (no photosynthesis because there is no light).
@@ -687,7 +687,7 @@ Conditions).
 
 10. Explain why deforestation contributes to both climate change and loss of biodiversity.
 
-11. **(Higher Tier)** Describe the nitrogen cycle, naming the bacteria involved in each stage and
+11. **([Higher Tier](/glossary/))** Describe the nitrogen cycle, naming the bacteria involved in each stage and
     explain why their activities are important for plants.
 
 12. **(Higher Tier)** Explain why a pyramid of biomass for a parasitic food chain could be inverted,
@@ -824,7 +824,7 @@ Fertiliser runoff causes eutrophication in nearby water bodies.
 ## 10. Higher Tier: Ecological Succession
 
 **Succession** is the process by which an ecosystem changes over time, from a bare surface (e.g.,
-After a volcanic eruption or glacier retreat) to a mature, stable community called a **climax
+After a volcanic eruption or glacier retreat) to a mature, stable community called a **[climax](/glossary/)
 Community**.
 
 **Primary succession:** Occurs on a surface that has never been colonised before (e.g., bare rock
@@ -999,7 +999,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an [enzyme](/glossary/) determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

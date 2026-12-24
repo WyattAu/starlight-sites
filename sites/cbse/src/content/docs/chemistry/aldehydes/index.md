@@ -60,7 +60,7 @@ These carbonyl compounds are among the most important functional groups in organ
 
 **Solution:**
 
-HCN adds across the C=O bond:
+HCN adds across the C=O [bond](/glossary/):
 
 $$
 \text{CH}_3\text{CHO} + \text{HCN} \rightarrow \text{CH}_3\text{CH(OH)(CN)}

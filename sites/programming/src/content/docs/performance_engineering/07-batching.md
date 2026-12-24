@@ -30,7 +30,7 @@ latency?
 processing, and punch-card decks all priced setup against run. In
 software it arrived with the first disk controllers (seek once, write
 many) and has been rediscovered at every layer since -- TCP's Nagle
-algorithm (1984), database group commit, log-structured merge trees
+[algorithm](/glossary/) (1984), database group commit, log-structured merge trees
 (O'Neil et al., 1996), and now io_uring, whose ring is a batching surface
 by construction (chapter 6).
 
@@ -91,7 +91,7 @@ statements pay all of it 500 times, typically 10-100x slower in total.
 Transactions batch at a lower layer still: N commits grouped into one
 fsync (group commit) pay the disk once while preserving the guarantee
 that every transaction in the group is durable when the fsync returns.
-Durability semantics survive batching here; it is the *ordering* that
+Durability [semantics](/glossary/) survive batching here; it is the *ordering* that
 becomes group-granular.
 
 **Writes.** Log-structured storage turns random writes into sequential
@@ -106,14 +106,14 @@ flushes once per poll, against a database whose group commit shares one
 fsync across concurrent transactions, onto a log-structured disk: each
 level divides a *different* fixed cost, so the gains multiply rather
 than double-count. The corollary is diagnostic, too -- when a batched
-system is still slow, walk the stack until you find the layer still
+system is still slow, walk the [stack](/glossary/) until you find the layer still
 paying per item; that is the one whose fixed cost you have not divided.
 
 ## 3. The anti-patterns
 
-- **Unbounded batches.** A queue with no size cap accumulates without
+- **Unbounded batches.** A [queue](/glossary/) with no size cap accumulates without
   limit under load. The failure is dual: memory grows until something
-  dies, and when the giant batch finally runs it holds a lock, a
+  dies, and when the giant batch [finally](/glossary/) runs it holds a [lock](/glossary/), a
   transaction, or a connection for seconds -- stalling everything behind
   it and stampeding replicas and timeouts. Bound the batch, and bound the
   queue feeding it; excess arrivals get rejected or shed *fast*.
@@ -132,7 +132,7 @@ paying per item; that is the one whose fixed cost you have not divided.
 
 ## 4. Finding the batch size: measure the curve
 
-The batch size is an empirical constant, not a design opinion. Measure
+The batch size is an empirical [constant](/glossary/), not a design opinion. Measure
 throughput and p99 latency across batch sizes -- 1, 2, 4, 8, ... to the
 saturation point -- and read the curve:
 
@@ -150,10 +150,10 @@ a constant chosen two years ago is a rumor.
 ## 5. In this estate
 
 - **crawlkit** (`~/dev/src/github.com/WyattAu/crawlkit/crates/crawlkit-engine/src/backpressure.rs`)
-  bounds the in-flight batch with a semaphore: `BackpressureController`
+  bounds the in-flight batch with a [semaphore](/glossary/): `BackpressureController`
   issues permits up to `max_concurrent`, producers block when the
   permits are out, and bounded channels carry the results -- the crawl
-  engine in `crawl_engine/mod.rs` wraps its fetch loop in the same
+  engine in `crawl_engine/mod.rs` wraps its fetch [loop](/glossary/) in the same
   pattern (`Semaphore::new(concurrency)`). This is the anti-anti-pattern
   in code: the "batch" of concurrent fetches has a hard ceiling, so a
   burst of work becomes backpressure instead of an outage.
@@ -174,7 +174,7 @@ a constant chosen two years ago is a rumor.
 **Quick check.**
 :::note[Quick check]
 
-1. (E) Write the per-item cost formula for a batch of size $B$ with fixed cost $F$ and marginal cost $c$, and state its limit as $B$ grows.
+1. (E) Write the per-item cost formula for a batch of size $B$ with fixed cost $F$ and marginal cost $c$, and [state](/glossary/) its limit as $B$ grows.
 2. (M) Explain the Nagle-plus-delayed-ACK interaction that serializes small writes, and the socket option that ends it.
 3. (M) Compute the per-row cost when a 10 ms commit is amortized over batches of 1, 100, and 10,000 rows with 0.1 ms marginal cost per row, and identify where the curve flattens.
 4. (M) An unbounded batch queue meets a burst of a million items. Describe the two failure modes and the structural bound that prevents both.
@@ -199,8 +199,8 @@ Slot 6: for size-triggered flushing, sketch arrivals uniform over the fill windo
 **1.** Per item it is $\frac{F}{B} + c$: the fixed cost spread over the batch plus the marginal per-item work. As $B \to \infty$ the first term vanishes and per-item cost converges to the floor $c$ -- beyond that, bigger batches buy nothing.
 **2.** Nagle holds a partial segment until the ACK for the previous one arrives; delayed ACK withholds that ACK up to ~40 ms hoping to piggyback it on response data. The two wait on each other, so small write-wait-write patterns crawl at one segment per ACK timeout. `TCP_NODELAY` disables Nagle and restores immediate sends.
 **3.** Batch 1: $10 + 0.1 = 10.1$ ms per row. Batch 100: $\frac{10}{100} + 0.1 = 0.2$ ms -- a 50x gain. Batch 10,000: $0.101$ ms -- barely double the floor. The curve has flattened by 100; nearly all of the win was already banked there.
-**4.** Memory first: the queue grows without limit until the process is starved or killed. Then a mega-batch runs: it holds its transaction or connection for seconds, stalling everything queued behind it and tripping downstream timeouts. The structural fix is a bounded batch and a bounded queue, with overflow shed explicitly.
-**5.** The retry re-executes work that already succeeded, so a failing system receives extra load exactly when it can least afford it -- amplification. Safe retries need: idempotent or resumable batches (skip the succeeded prefix), exponential backoff so the system gets room to recover, and a hard attempt ceiling with jitter to break synchronization.
+**4.** Memory first: the queue grows without limit until the [process](/glossary/) is starved or killed. Then a mega-batch runs: it holds its transaction or connection for seconds, stalling everything queued behind it and tripping downstream timeouts. The structural fix is a bounded batch and a bounded queue, with overflow shed explicitly.
+**5.** The retry re-executes work that already succeeded, so a failing system receives extra load exactly when it can least afford it -- amplification. Safe retries need: idempotent or resumable batches (skip the succeeded prefix), exponential backoff so the system gets room to recover, and a hard attempt ceiling with jitter to [break](/glossary/) synchronization.
 **6.** Size-triggered: arrivals in a fill window of length $\frac{B}{\lambda}$ wait uniformly from $0$ to that length, so the mean is $\frac{B}{2\lambda}$. Timeout-triggered: the worst case is $T$ and the mean is roughly $\frac{T}{2}$ -- the timeout converts an unbounded tail into a bounded one.
 **7.** Batch 64: it is at the knee, so $F/B$ is spent; fill delay of 8 ms is a fifth of the 40 ms budget, leaving headroom for queueing and retries. Doubling to 128 buys no measurable throughput and doubles fill delay; halving to 32 re-enters the steep fixed-cost region. Operate at 64.
 **8.** Each transaction gets the full durability promise: its effects survive crash once the shared fsync completes, because no member is acknowledged before that. What the group trades is per-transaction timing -- commits within one group complete together rather than each at its own instant.

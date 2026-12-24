@@ -738,7 +738,7 @@ When working with mat preparation, follow a structured approach:
 
 ## Summary
 
-- The MAT (Mathematics Admissions Test) is a 2.5-hour paper used by Oxford and Imperial for maths
+- The [MAT (Mathematics Admissions Test)](/glossary/) is a 2.5-hour paper used by Oxford and Imperial for maths
   and computer science admissions.
 - Part A: 10 multiple-choice questions (4 marks each); Parts B and C: longer questions (15 marks
   each) requiring full written solutions.

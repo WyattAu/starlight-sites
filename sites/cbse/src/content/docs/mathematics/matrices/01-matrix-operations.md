@@ -16,7 +16,7 @@ description: "Study notes for Matrix operations with worked examples, practice p
 
 ## Matrix operations
 
-Study notes for CBSE Class 12 mathematics - Matrix operations.
+Study notes for CBSE [Class 12](/glossary/) mathematics - Matrix operations.
 
 ## Key Concepts
 

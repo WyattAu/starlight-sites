@@ -81,7 +81,7 @@ conditions for SHM.
 1. **Question (C.3 & C.4):** Two coherent point sources, S1 and S2, emit sound waves of wavelength
 0.50 m in phase. They are separated by a distance of 1.2 m. A microphone is moved along a line
 Parallel to the line connecting S1 and S2, at a large distance D = 10 m away. At the same time, a
-reflective wall is placed 0.75 m behind the sources, creating standing waves between the sources and
+[reflective](/glossary/) wall is placed 0.75 m behind the sources, creating standing waves between the sources and
 the wall. A) Calculate the number of destructive interference nodes located between S1 and S2 on the
 line connecting them. B) Calculate the separation between the central maximum and the first-order
 Maximum on the distant screen. C) Now consider the wall. Will the point midway between S1 and S2 on
@@ -450,7 +450,7 @@ $$
 
 ### Thin Film Interference
 
-When light reflects off the top and bottom surfaces of a thin film (e.g., soap bubble, oil slick),
+When light reflects off the top and bottom surfaces of a thin [film](/glossary/) (e.g., soap bubble, oil slick),
 The two reflected rays can interfere. Key points:
 
 - A **phase change of $\pi$** occurs when light reflects off a medium with a higher refractive index

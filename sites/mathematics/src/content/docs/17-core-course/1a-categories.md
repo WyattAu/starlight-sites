@@ -24,7 +24,7 @@ what it contains but how it relates to other objects.
 
 **The One-Line Reveal.** Read the definition of a category below. Close the page.
 Try to verify the axioms in **Set** (objects = sets, morphisms = functions). The
-axioms hold because function composition is associative and identity functions
+axioms hold because [function](/glossary/) composition is associative and identity functions
 exist – and that verification *is* the proof that Set is a category.
 
 **History.** Category theory was born in 1945, in Eilenberg and Mac Lane's paper *General Theory of Natural Equivalences*: they built the language to say precisely why certain constructions (the product, the free group, the universal covering) are "the right ones". The name "category" came from the categories of natural transformations they wanted to talk about.
@@ -68,8 +68,8 @@ other) recurs in every uniqueness proof in category theory.
 | $\mathbf{Set}$ | sets | functions | function composition |
 | $\mathbf{Grp}$ | groups | group homomorphisms | function composition |
 | $\mathbf{Top}$ | topological spaces | continuous maps | function composition |
-| $\mathbf{Vect}_k$ | vector spaces over $k$ | linear maps | function composition |
-| $\mathbf{Mat}_k$ | natural numbers | $n \times m$ matrices | matrix multiplication |
+| $\mathbf{Vect}_k$ | [vector](/glossary/) spaces over $k$ | linear maps | function composition |
+| $\mathbf{Mat}_k$ | natural numbers | $n \times m$ matrices | [matrix](/glossary/) multiplication |
 
 </div>
 
@@ -77,7 +77,7 @@ The last example ($\mathbf{Mat}_k$) shows that objects need not be sets: the
 object $n$ is a natural number (a "dimension"), and the morphisms from $m$ to
 $n$ are $n \times m$ matrices. Composition is matrix multiplication, which is
 associative, and the identity matrix is the identity morphism. Choosing a
-basis identifies $\mathbf{Vect}_k^{\mathrm{fd}}$ (finite-dimensional vector
+[basis](/glossary/) identifies $\mathbf{Vect}_k^{\mathrm{fd}}$ (finite-dimensional vector
 spaces) with this matrix category: every finite-dimensional space is
 isomorphic to some $k^n$, and once bases are fixed, linear maps are exactly
 matrices. The matrix category also shows that the axioms never mention
@@ -105,7 +105,7 @@ with a third arrow and let the identity laws force them equal.
 
 Slot 5: the type signature is bookkeeping, not decoration; it says a
 composable pair must meet at a shared object, with codomain of the
-second matching domain of the first.
+second matching [domain](/glossary/) of the first.
 
 </div>
 </details>
@@ -417,7 +417,7 @@ efficient solution to a universal problem." The free group is the *most
 efficient* way to turn a set into a group – no extra relations, no wasted
 structure. Adjunctions formalise this efficiency, and they appear throughout
 mathematics: the tensor-hom adjunction in algebra, the product-hom adjunction
-in topology, the base-change adjunction in geometry.
+in [topology](/glossary/), the base-change adjunction in geometry.
 
 **Quick check.**
 :::note[Quick check]

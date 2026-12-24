@@ -33,9 +33,9 @@ an anti-pattern. Modern CMake resolves this through two architectural components
 ## 1. Toolchain Files (`*.cmake`)
 
 As introduced in Module 1.4, the Toolchain File sets up the build environment _before_ the project
-Configuration runs. It is strict about **compiler selection**.
+Configuration runs. It is strict about **[compiler](/glossary/) selection**.
 
-While toolchain files are mandatory for cross-compilation, they are also Best Practice for enforcing
+While toolchain files are mandatory for cross-[compilation](/glossary/), they are also Best Practice for enforcing
 Specific compiler versions on local machines (e.g., forcing Clang 17 over the system GCC).
 
 ### Anatomy of a Robust Toolchain File
@@ -71,11 +71,11 @@ Critical:
 1. CMake processes command-line arguments (`-D`).
 2. CMake processes the toolchain file.
 3. CMake processes the first `project()` call in `CMakeLists.txt`.
-4. The `CMAKE_SYSTEM_NAME` variable is checked. If it differs from the host, CMake enters
+4. The `CMAKE_SYSTEM_NAME` [variable](/glossary/) is checked. If it differs from the host, CMake enters
    cross-compilation mode and changes `CMAKE_FIND_ROOT_PATH` behavior.
 
 **Key implication:** Variables set in the toolchain file are available before `project()` is called.
-This is the only way to force compiler selection before CMake auto-detects compilers.
+This is the only way to force compiler selection before CMake [auto](/glossary/)-detects compilers.
 
 ### CMAKE_FIND_ROOT_PATH Modes
 
@@ -130,7 +130,7 @@ A `CMakePresets.json` file lives at the root of your repository. It contains thr
 
 ### Inheritance and DRY
 
-Presets support inheritance to keep configurations Don't-Repeat-Yourself (DRY).
+Presets support [inheritance](/glossary/) to keep configurations Don't-Repeat-Yourself (DRY).
 
 ```json
 {
@@ -205,7 +205,7 @@ Presets support inheritance to keep configurations Don't-Repeat-Yourself (DRY).
 
 ### Command Line Usage
 
-1. **List Available Presets:**
+1. **[List](/glossary/) Available Presets:**
 
    ```bash
    cmake --list-presets
@@ -370,10 +370,10 @@ Different platforms by selectively enabling or disabling presets:
 
 | Type        | Description        | Example                    |
 | :---------- | :----------------- | :------------------------- |
-| `equals`    | String equality    | lhs equals rhs             |
+| `equals`    | [String](/glossary/) equality    | lhs equals rhs             |
 | `notEquals` | String inequality  | lhs not equal to rhs       |
 | `matches`   | Regex match        | lhs matches regex pattern  |
-| `inList`    | Member of list     | lhs is in rhs (JSON array) |
+| `inList`    | Member of list     | lhs is in rhs (JSON [array](/glossary/)) |
 | `notInList` | Not member of list | lhs is not in rhs          |
 | `allOf`     | Logical AND        | All nested conditions true |
 | `anyOf`     | Logical OR         | Any nested condition true  |
@@ -502,7 +502,7 @@ For large projects, presets can be split across multiple files using the `includ
 ```
 
 The included files must have `"version"` and `"configurePresets"` (or `"buildPresets"`. Etc.) at the
-Top level. Included presets are merged into the including file's namespace.
+Top level. Included presets are merged into the including file's [namespace](/glossary/).
 
 ## Architectural Best Practices
 
@@ -559,7 +559,7 @@ Inheritance to 2-3 levels. Use `include` files for organization rather than deep
 
 ### 4. Condition Evaluation Errors
 
-Conditions reference variables like `${hostSystemName}`. If a preset with a condition has a typo or
+Conditions [reference](/glossary/) variables like `${hostSystemName}`. If a preset with a condition has a typo or
 References an undefined variable, CMake silently skips the preset (it evaluates the condition as
 False). Use `cmake --list-presets` to verify that all expected presets are visible.
 

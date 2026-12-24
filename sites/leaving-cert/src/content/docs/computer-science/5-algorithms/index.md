@@ -5,7 +5,7 @@ description: "This section covers algorithms concepts, definitions, and applicat
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
 # Algorithms
 
@@ -24,7 +24,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 Use the diagnostic tests to find out whether Algorithms needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

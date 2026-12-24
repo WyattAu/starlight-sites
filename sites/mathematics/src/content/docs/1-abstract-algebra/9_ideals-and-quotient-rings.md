@@ -52,7 +52,7 @@ An ideal $I \neq R$ is **maximal** if there is no ideal $J$ with $I \subsetneq J
 
 **Theorem 9.3.** In a commutative ring $R$ with unity:
 
-1. $I$ is a prime ideal if and only if $R/I$ is an integral domain.
+1. $I$ is a prime ideal if and only if $R/I$ is an [integral](/glossary/) [domain](/glossary/).
 2. $I$ is a maximal ideal if and only if $R/I$ is a field.
 
 **Corollary 9.4.** Every maximal ideal is prime.
@@ -154,7 +154,7 @@ Prime ideals are the ring-theoretic analogue of prime numbers: $I$ is prime if $
 ### 9.7 Applications
 
 - **Cryptography:** RSA encryption relies on $\mathbb{Z}/(n)$ where $n = pq$; the CRT optimises decryption via the isomorphism $\mathbb{Z}/(pq) \cong \mathbb{Z}/(p) \times \mathbb{Z}/(q)$.
-- **Error-correcting codes:** Polynomial rings over finite fields and quotient constructions underpin Reed-Solomon and BCH codes.
+- **Error-correcting codes:** [Polynomial](/glossary/) rings over finite fields and quotient constructions underpin Reed-Solomon and BCH codes.
 - **Algebraic geometry:** The correspondence between ideals of $k[x_1, \ldots, x_n]$ and algebraic varieties (Hilbert's Nullstellensatz) generalises the prime/maximal ideal classification.
 
 ## Cross-References

@@ -30,13 +30,13 @@ study the sections whose answers surprise.
 ## Intuition
 
 Physics quantities come in two kinds. A **scalar**; mass, energy, temperature -
-is a number. A **vector**; displacement, velocity, force; is a number *and* a
+is a number. A **vector**; [displacement](/glossary/), [velocity](/glossary/), force; is a number *and* a
 direction. The single most important upgrade from school physics is learning to
 compute with directions: a car turning a corner at constant *speed* is
 accelerating, because its velocity vector is changing. Nothing in school
 algebra can say that sentence; vectors can.
 
-The second upgrade is calculus. Speed is the derivative of position; acceleration
+The second upgrade is calculus. Speed is the derivative of position; [acceleration](/glossary/)
 is its second derivative. Every equation of motion; the ones school gives you as
 $s = ut + \frac{1}{2}at^2$; is a differential equation, and the school formulas
 are what you get by solving it for constant acceleration. University physics
@@ -79,7 +79,7 @@ suffices to check the two unit vectors along the axes: $\hat{\mathbf{i}}\cdot\ha
 bilinearity then extends it to every pair. $\blacksquare$
 
 The dot product answers "how much of $\mathbf{u}$ points along $\mathbf{v}$" -
-which is the question every projection, every work integral, and every
+which is the question every projection, every [work](/glossary/) integral, and every
 component-of-gravity-along-a-slope calculation is asking.
 
 ## 2. Trigonometry physics actually uses
@@ -167,7 +167,7 @@ separable equation.
 fundamental theorem of calculus says it is computed by antiderivatives:
 $\int_a^b f = F(b) - F(a)$. The work–energy theorem
 $W = \int \mathbf{F}\cdot d\mathbf{r} = \Delta(\tfrac12 mv^2)$ is that theorem
-applied to Newton's second law.
+applied to [Newton's second law](/glossary/).
 
 **Differential equations, in one move.** The statement
 
@@ -175,7 +175,7 @@ $$
 \frac{d^2 x}{dt^2} = -\omega^2 x
 $$
 
-is the simple harmonic motion equation, and $x = A\cos(\omega t + \phi)$ is its
+is the [simple harmonic motion](/glossary/) equation, and $x = A\cos(\omega t + \phi)$ is its
 solution; verifiable by differentiating twice. Verification is a legitimate
 solution method at this level, and it is how the school formulas are recovered
 from the principles.

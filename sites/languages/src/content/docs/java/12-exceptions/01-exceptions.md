@@ -524,7 +524,7 @@ public class FileLoader {
 }
 ```
 
-`@SneakyThrows` works by generating bytecode that throws the checked exception without declaring it.
+`@SneakyThrows` works by generating [bytecode](/glossary/) that throws the checked exception without declaring it.
 The JVM does not enforce checked exceptions, only the compiler does. Use it when wrapping every
 Call in a try-catch would add noise without safety.
 
@@ -917,7 +917,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

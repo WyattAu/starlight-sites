@@ -5,7 +5,7 @@ description: "This section covers modern physics concepts, definitions, and appl
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Modern Physics
 
@@ -24,7 +24,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Use the diagnostic tests to find out whether Modern Physics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

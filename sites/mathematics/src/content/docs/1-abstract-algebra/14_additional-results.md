@@ -24,7 +24,7 @@ Order $p$.
 
 _Proof._ Consider the set $X = {(g_1, g_2, \ldots, g_p) \in G^p : g_1 g_2 \cdots g_p = e}$.
 $|X| = |G|^{p-1}$ (choose $g_1, \ldots, g_{p-1}$ freely; $g_p$ is determined). The cyclic group
-$\mathbb{Z}/p\mathbb{Z}$ acts on $X$ by cyclic permutation. Orbits have size $1$ or $p$. An orbit
+$\mathbb{Z}/p\mathbb{Z}$ acts on $X$ by cyclic [permutation](/glossary/). Orbits have size $1$ or $p$. An orbit
 has size $1$ precisely when $(g, g, \ldots, g) \in X$ I.e., $g^p = e$. Since $|X| = |G|^{p-1}$ is
 divisible by $p$ (as $p$ divides $|G|$), the number of fixed points Is congruent to $0 \pmod{p}$.
 The element $(e, e, \ldots, e)$ is a fixed point, so there exists At least $p - 1$ other fixed
@@ -97,7 +97,7 @@ $$
 G \cong \mathbb{Z}^r \times \mathbb{Z}/p_1^{k_1}\mathbb{Z} \times \cdots \times \mathbb{Z}/p_m^{k_m}\mathbb{Z}
 $$
 
-Where $r \geq 0$ is the **rank** and $p_i^{k_i}$ are powers of (not necessarily distinct) primes.
+Where $r \geq 0$ is the **[rank](/glossary/)** and $p_i^{k_i}$ are powers of (not necessarily distinct) primes.
 The integers $r, k_1, \ldots, k_m$ are uniquely determined.
 
 ### 14.5 Worked Example

@@ -61,7 +61,7 @@ variational method with properly (anti)symmetrised spatial-spin wavefunctions:
 
 **Antibonding (triplet):** $E_{\text{triplet} = 2E_{1s} + \frac{e^2}{R} + \frac{2J - 2K}{1 - S^2}}$
 
-The equilibrium bond length is $R_e \approx 1.4\,a_0$ with binding energy $\sim 3.5$ eV (experiment:
+The [equilibrium](/glossary/) bond length is $R_e \approx 1.4\,a_0$ with binding energy $\sim 3.5$ eV (experiment:
 4.75 eV).
 
 ### 10.4 Key Relationships
@@ -85,7 +85,7 @@ The equilibrium bond length is $R_e \approx 1.4\,a_0$ with binding energy $\sim 
 - **Forgetting the variational principle only gives ground state bounds.** For excited states, the
   trial function must be orthogonal to lower-energy states, which is hard to enforce.
 - **Choosing a trial function with the wrong symmetry.** If the true ground state has a different
-  parity or angular momentum than the trial function, the variational estimate can be very poor.
+  parity or [angular momentum](/glossary/) than the trial function, the variational estimate can be very poor.
 - **Assuming more variational parameters always improves accuracy.** Additional parameters can lead
   to overfitting, numerical instability, and may only marginally improve the energy while
   obscuring the physics.
@@ -154,7 +154,7 @@ $V(x) = -V_0$ for $|x| < a$, $V(x) = 0$ for $|x| \geq a$, using the Gaussian tri
 $\psi(x) = (\beta/\pi)^{1/4} e^{-\beta x^2/2}$.
 
 **Solution.** The Hamiltonian is $\hat{H} = -\frac{\hbar^2}{2m}\frac{d^2}{dx^2} + V(x)$. The kinetic
-energy: $\langle T\rangle = \frac{\hbar^2\beta}{4m}$. The potential energy:
+energy: $\langle T\rangle = \frac{\hbar^2\beta}{4m}$. The [potential energy](/glossary/):
 $\langle V\rangle = -\frac{V_0}{\sqrt{\pi}}\int_{-\sqrt{\beta}a}^{\sqrt{\beta}a} e^{-u^2}\,du
 = -V_0\,\text{erf}(\sqrt{\beta}a)$.
 

@@ -153,7 +153,7 @@ private static void merge(int[] arr, int left, int mid, int right) {
 }
 ```
 
-**Complexity analysis.** The recursion tree has $\log_2 n$ levels. At each level, a total of $n$
+**Complexity [analysis](/glossary/).** The recursion tree has $\log_2 n$ levels. At each level, a total of $n$
 Elements are merged.
 
 $$

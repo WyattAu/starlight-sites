@@ -13,7 +13,7 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Installing a compiler is insufficient for C++23 development. By default, compilers often default to
+Installing a [compiler](/glossary/) is insufficient for C++23 development. By default, compilers often default to
 Older standards (C++14 or C++17) to maintain backward compatibility. This module details the
 Invocation flags required to enable C++23 features and analyzes the critical concept of Application
 Binary Interface (ABI) compatibility across different standard library implementations.
@@ -42,7 +42,7 @@ The following table outlines the flags required to enable strict C++23 support.
 Compilers often provide two modes: strict ISO compliance and GNU/MSVC extensions.
 
 - **`-std=c++23`**: Strict ISO mode. Recommended for cross-platform portability.
-- **`-std=gnu++23`**: ISO C++23 plus GNU extensions (e.g., Statement Expressions, Variable Length
+- **`-std=gnu++23`**: ISO C++23 plus GNU extensions (e.g., Statement Expressions, [Variable](/glossary/) Length
   Arrays). This is the default behavior if `-std` is omitted in GCC, but targeting a lower standard
   version.
 - **`/Permissive-`** (MSVC): Disables non-standard behavior. This is implicitly enabled by
@@ -105,19 +105,19 @@ Machine code. Unlike the API (Source Compatibility), which deals with code synta
 with:
 
 1. **Data Layout:** The size, alignment, and padding of classes (e.g., `sizeof(std::string)`).
-2. **Calling Convention:** How arguments are passed in registers/stack (e.g., x64 System V ABI vs.
+2. **Calling Convention:** How arguments are passed in registers/[stack](/glossary/) (e.g., x64 System V ABI vs.
    Microsoft x64 calling convention).
 3. **Name Mangling:** How C++ symbol names are encoded into unique strings for the linker (e.g.,
    `_ZNK3MapI...`).
 
 The Itanium C++ ABI [Itanium ABI] is the specification used by GCC and Clang on all non-Windows
-Platforms. It governs vtable layout, the order of base class subobjects, the construction and
-Destruction semantics of virtual bases, and the name mangling algorithm. Understanding this
+Platforms. It governs vtable layout, the order of base [class](/glossary/) subobjects, the construction and
+Destruction semantics of virtual bases, and the name mangling [algorithm](/glossary/). Understanding this
 Specification is necessary for diagnosing ABI breakage.
 
 ### The Linkage Rule
 
-**Rule:** All object files (`.o, .obj`) and static libraries (`.a, .lib`) linked into a single
+**Rule:** All [object](/glossary/) files (`.o, .obj`) and static libraries (`.a, .lib`) linked into a single
 Executable **must** be compiled with a compatible ABI.
 
 Violating this results in Linker Errors (best case) or runtime memory corruption (worst case).
@@ -125,7 +125,7 @@ Violating this results in Linker Errors (best case) or runtime memory corruption
 ### Proof of Binary Incompatibility
 
 Consider two translation units compiled with different ABIs. Unit A uses `libstdc++` and Unit B uses
-`libc++`. Both define a function that takes `std::string` by value:
+`libc++`. Both define a [function](/glossary/) that takes `std::string` by value:
 
 ```cpp
 // unit_a.cpp, compiled with -stdlib=libstdc++
@@ -173,7 +173,7 @@ Binary-incompatible even when the source-level API is identical.
 3. If `sizeof(std::string)` differs between implementations, the callee reads bytes that were never
    written by the caller, violating memory safety.
 4. Even when `sizeof` is coincidentally equal, the internal layout (offset of size field, offset of
-   data pointer) differs, causing the callee to interpret data fields incorrectly.
+   data [pointer](/glossary/)) differs, causing the callee to interpret data fields incorrectly.
 
 $\therefore$ No correct program can be formed by linking object files from different standard
 Library ABIs. $\blacksquare$
@@ -189,7 +189,7 @@ Contains **two** versions of these symbols.
 - `std::__cxx11::string` (Modern, SSO-optimized).
 - `std::string` (Legacy, Copy-On-Write).
 
-This is controlled via a preprocessor macro:
+This is controlled via a [preprocessor](/glossary/) macro:
 
 - `-D_GLIBCXX_USE_CXX11_ABI=1` (Default on modern Linux distros).
 - `-D_GLIBCXX_USE_CXX11_ABI=0` (Legacy mode).
@@ -201,7 +201,7 @@ Section.
 
 The root cause is that C++11 prohibited Copy-On-Write semantics for `std::basic_string` [N4950
 §23.4.5]. The legacy `libstdc++` implementation used COW, which means iterators could be invalidated
-by non-const operations on aliased strings. The new ABI uses Small String Optimization (SSO)
+by non-[const](/glossary/) operations on aliased strings. The new ABI uses Small [String](/glossary/) Optimization (SSO)
 Instead, eliminating this class of bugs at the cost of breaking binary compatibility.
 
 #### 2. MSVC vs. MinGW vs. Clang (Windows)
@@ -212,7 +212,7 @@ Windows has two distinct ecosystem ABIs:
 2. **Itanium/GNU ABI:** Used by MinGW-w64.
 
 **Hazard:** You cannot generally link a C++ static library built with MinGW (`libfoo.a`) into an
-MSVC project (`project.exe`). They use different name mangling and exception handling mechanisms
+MSVC project (`project.exe`). They use different name mangling and [exception](/glossary/) handling mechanisms
 (table-based vs. DWARF/SJLJ).
 
 **Clang on Windows Exception:** Clang on Windows can simulate either ABI depending on the driver:
@@ -285,11 +285,11 @@ This configuration automatically translates to:
 C++11 introduced the most significant set of changes since the original standard. Key features:
 
 - `auto` type deduction, range-based for loops, `nullptr, enum class`
-- Move semantics (`std::move, std::forward`Rvalue references)
+- [Move semantics](/glossary/) (`std::move, std::forward`Rvalue references)
 - Smart pointers (`std::unique_ptr, std::shared_ptr, std::weak_ptr`)
 - Lambda expressions, `std::function, std::bind`
 - `constexpr, static_assert, decltype`
-- Variadic templates, template aliases
+- [Variadic templates](/glossary/), template aliases
 - `<thread>, <mutex>, <condition_variable>, <future>`
 - Uniform initialization (`{}` syntax), `std::initializer_list`
 
@@ -405,7 +405,7 @@ The following table catalogs known ABI-breaking changes introduced by various C+
 | :-------------------------------- | :------- | :------------- | :------------------------------------------ |
 | `std::string` COW to SSO          | C++11    | libstdc++      | Dual ABI; `sizeof(std::string)` changed     |
 | `std::list` size field removal    | C++11    | libstdc++      | Dual ABI; `O(1)` size() required node count |
-| `std::vector` bool specialization | C++20    | libstdc++      | Minor layout changes in some configurations |
+| `std::vector` [bool](/glossary/) specialization | C++20    | libstdc++      | Minor layout changes in some configurations |
 | `std::optional` union member      | C++23    | libc++         | ABI version bump via `_LIBCPP_ABI_VERSION`  |
 | `std::function` small buffer      | C++14    | libc++         | Layout change in libc++ ABI v2              |
 | `std::shared_ptr` control block   | C++20    | MSVC STL       | Debug-only layout change (IDL sensitive)    |
@@ -445,7 +445,7 @@ Symbol (it is not a function or global variable).
 
 ### The `-fabi-version` Flags (GCC)
 
-GCC provides flags to control the ABI version used during compilation. These are relevant when
+GCC provides flags to control the ABI version used during [compilation](/glossary/). These are relevant when
 Building code that must interoperate with older binaries.
 
 ```bash
@@ -498,7 +498,7 @@ MSVC uses a different C++ ABI from the Itanium ABI used by GCC/Clang. Key differ
 3. **`sizeof` differences.** Some types have different sizes across ABIs (e.g., `long` is 4 bytes on
    Windows, 8 bytes on Linux x86-64).
 4. **vtable layout.** The vtable structure, RTTI layout, and thunk mechanisms differ.
-5. **Debug iterator support.** MSVC STL includes debug iterator checks in debug builds that change
+5. **Debug [iterator](/glossary/) support.** MSVC STL includes debug iterator checks in debug builds that change
    iterator sizes.
 
 ```cpp
@@ -553,7 +553,7 @@ Evolution without breaking existing binaries.
 
 ### How Inline Namespaces Work
 
-An inline namespace [N4950 S9.8.2] is a nested namespace whose members are automatically accessible
+An inline [namespace](/glossary/) [N4950 S9.8.2] is a nested namespace whose members are automatically accessible
 from the enclosing namespace. However, the mangled symbol name includes the inline namespace name,
 Providing ABI versioning without API changes:
 
@@ -609,7 +609,7 @@ the mangled name omits the `__cxx11` component.
 The linker treats these as entirely different symbols. An object file compiled with ABI=0 references
 `_ZStplIcSt11char_traitsIcESaIcEENSt7__cxx11basic_stringIT_T0_T1_EERKS8_S9_` while an object file
 Compiled with ABI=1 references the same function but without the `__cxx11` inline namespace
-Qualifier. The linker reports "undefined reference" because it cannot find a match.
+Qualifier. The linker reports "undefined [reference](/glossary/)" because it cannot find a match.
 
 ### Practical Implications
 

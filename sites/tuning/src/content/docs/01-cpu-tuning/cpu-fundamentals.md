@@ -231,7 +231,7 @@ Characteristics. This has tuning implications:
 ### Base Clock vs. Boost Clock
 
 - **Base Clock:** The guaranteed minimum frequency all cores can sustain simultaneously at the TDP
-  power limit. For a Core i7-13700K, this is 3.4 GHz (P-cores).
+  [power limit](/glossary/). For a Core i7-13700K, this is 3.4 GHz (P-cores).
 - **Boost Clock:** The maximum single-core frequency under favorable thermal and power conditions.
   For the same CPU, this is 5.4 GHz.
 - **All-Core Boost:** The maximum frequency all P-cores can sustain simultaneously. This is lower
@@ -241,7 +241,7 @@ The actual frequency at any given moment depends on:
 
 1. Active core count (fewer cores = higher per-core boost)
 2. Current power draw vs. PL1/PL2 limits
-3. Current temperature vs. Thermal throttling threshold
+3. Current temperature vs. [Thermal throttling](/glossary/) threshold
 4. Current workload type (AVX-512 heavy loads get lower boost on some Intel SKUs)
 
 ### P-States (Performance States)
@@ -690,7 +690,7 @@ sudo cpupower frequency-set -g performance
 
 CPU fundamentals are like understanding the engine of a car. Clock speed is how fast the engine spins, core count is how many cylinders it has, and cache is the size of the fuel tank. A bigger engine is not always better if the fuel economy is terrible.
 
-Overclocking is like revving the engine higher than the manufacturer intended. It produces more power, but it also generates more heat and uses more fuel. The key is finding the sweet spot where you get the extra performance without cooking the engine.
+[Overclocking](/glossary/) is like revving the engine higher than the manufacturer intended. It produces more power, but it also generates more heat and uses more fuel. The key is finding the sweet spot where you get the extra performance without cooking the engine.
 
 ## Common Pitfalls
 
@@ -731,7 +731,7 @@ the actual average frequency over a period, not the instantaneous value reported
 
 ### Confusing TDP with Actual Power Draw
 
-TDP (Thermal Design Power) is a marketing metric, not a power consumption limit. An Intel CPU with a
+[TDP (Thermal Design Power)](/glossary/) is a marketing metric, not a power consumption limit. An Intel CPU with a
 125 W TDP can draw 200–250 W during multi-core boost (PL2 window). Always monitor actual Power draw
 with `turbostat`, `RAPL` or HWiNFO64 rather than relying on TDP specifications.
 
@@ -863,7 +863,7 @@ Big.LITTLE-style heterogeneous core layouts.
 
 ## AMD Precision Boost Overdrive 2
 
-AMD's PBO2 (also called Curve Optimizer) allows per-core undervolting/overvolting by applying a
+AMD's PBO2 (also called [Curve Optimizer](/glossary/)) allows per-core [undervolting](/glossary/)/overvolting by applying a
 Global offset to the CPU's stock voltage-frequency curve. Unlike traditional undervolting which
 Shifts the entire curve, PBO2 can apply different offsets to individual cores based on their silicon
 Quality (binning).
@@ -1008,9 +1008,9 @@ cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_max_freq | \
 
 On Intel K-series (via BIOS or Intel XTU):
 
-1. Set all-core multiplier to your desired base overclock.
+1. Set all-core [multiplier](/glossary/) to your desired base overclock.
 2. Test each core individually at +2, +3, +4 bins above the all-core setting.
-3. Apply per-core positive offsets only to cores that pass 1-hour stability testing at the higher
+3. Apply per-core positive offsets only to cores that pass 1-hour [stability testing](/glossary/) at the higher
    multiplier.
 4. Pin latency-sensitive processes to the best cores.
 
@@ -1071,7 +1071,7 @@ Points:
 - **Single-core score** correlates directly with max turbo frequency and IPC. If your single-core
   score is below expected values for your CPU model, check that turbo boost is working and that
   thermal throttling is not occurring.
-- **Multi-core score** should scale roughly linearly with core count, minus a degradation factor (
+- **Multi-core score** should scale roughly linearly with core count, minus a [degradation](/glossary/) factor (
   10-25%) due to shared cache contention, memory bandwidth saturation, and thermal limits.
 - **Multi-core ratio** (MT/ST) indicates scaling efficiency. A ratio below `cores * 0.75` suggests
   memory bandwidth or thermal throttling issues.

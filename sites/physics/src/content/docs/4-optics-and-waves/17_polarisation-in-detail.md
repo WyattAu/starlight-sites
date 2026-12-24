@@ -182,7 +182,7 @@ Matrix multiplication is not commutative. The correct order for a sequence of op
 The Stokes parameters describe the polarisation state including partially polarised light, while the Jones vector only describes fully polarised light. For partially polarised light, there is no Jones vector representation. Students sometimes try to invert the Stokes parameters to get a Jones vector without checking whether $P = 1$.
 
 **Mistake 3: Forgetting that the Poincare sphere represents polarisation states, not field amplitudes**
-The Poincare sphere uses the normalised Stokes parameters $(S_1/S_0, S_2/S_0, S_3/S_0)$ as coordinates. Points on the sphere surface represent fully polarised states, while interior points represent partially polarised light. Students sometimes confuse the Poincare sphere with a representation of the electric field vector in real space.
+The Poincare sphere uses the normalised Stokes parameters $(S_1/S_0, S_2/S_0, S_3/S_0)$ as coordinates. Points on the sphere surface represent fully polarised states, while interior points represent partially polarised light. Students sometimes confuse the Poincare sphere with a representation of the [electric field](/glossary/) vector in real space.
 
 ## Cross-References
 

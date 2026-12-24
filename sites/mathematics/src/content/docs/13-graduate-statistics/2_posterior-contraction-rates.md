@@ -17,7 +17,7 @@ description: "Posterior contraction rates: the definition, the prior-mass and en
 </script>
 
 Consistency says the posterior converges; contraction rates say how fast. The
-distinction is not cosmetic; a consistency theorem that permits convergence at
+distinction is not cosmetic; a consistency theorem that permits [convergence](/glossary/) at
 any rate is compatible with the estimate being useless for prediction, and the
 rate is what a practitioner needs to plan a study. The contraction-rate theory
 is also where nonparametric Bayes earns its keep: the parametric rate
@@ -36,7 +36,7 @@ finiteness.
 Picture the posterior as a cloud of uncertainty around the true parameter. In a
 parametric model; one unknown number; the cloud shrinks like $n^{-1/2}$: ten
 times the data, three times the precision. In a nonparametric model; an
-unknown *function*; the cloud must shrink in every direction simultaneously,
+unknown *[function](/glossary/)*; the cloud must shrink in every direction simultaneously,
 and the rate depends on how many "directions" the function space has at the
 truth's smoothness. A twice-differentiable function lives in a space of
 effective dimension $(2\beta + 1)/\beta$ per unit of smoothness $\beta$; the
@@ -49,7 +49,7 @@ condition and the entropy condition; and neither is optional.
 
 ## 1. The definition
 
-**Definition.** Let $d$ be a metric on the parameter space. A sequence
+**Definition.** Let $d$ be a metric on the parameter space. A [sequence](/glossary/)
 $\varepsilon_n \to 0$ (with $n\varepsilon_n^2 \to \infty$) is a **contraction
 rate** at $\theta_0$ if, for every $M_n \to \infty$,
 
@@ -101,7 +101,7 @@ provides the upper bound on the numerator (the posterior mass outside it) via a
 testing argument over the bracketing set. The testing step replaces the finite
 compact of the parametric case with a finite bracketing cover of the infinite-
 dimensional model, and the entropy bound is what makes the cover finite. The
-exponent $n\epsilon_n^2$ appears in both conditions; it is the information
+[exponent](/glossary/) $n\epsilon_n^2$ appears in both conditions; it is the information
 budget, and the rate is the largest $\varepsilon_n$ at which both conditions
 can hold simultaneously. $\blacksquare$
 

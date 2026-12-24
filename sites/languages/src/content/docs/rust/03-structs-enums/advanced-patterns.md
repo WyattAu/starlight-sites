@@ -704,7 +704,7 @@ for color in Color::all() {
 }
 ```
 
-For exhaustive iteration, use the `strum` crate's `EnumIter` derive macro:
+For exhaustive iteration, use the `strum` crate's `EnumIter` derive [macro](/glossary/):
 
 ```toml
 [dependencies]
@@ -1053,7 +1053,7 @@ $\blacksquare$
 
 ### Example 2: Enum with Associated Data and Pattern Matching
 
-**Problem.** Implement a `Shape` enum that computes area using exhaustive pattern matching.
+**Problem.** Implement a `Shape` enum that computes area using exhaustive [pattern matching](/glossary/).
 
 **Solution.**
 
@@ -1103,7 +1103,7 @@ $\blacksquare$
 
 ## Intuition
 
-Advanced Rust patterns leverage the type system for compile-time safety. Builder patterns use method chaining to construct complex objects step by step. The newtype pattern wraps existing types to add semantic meaning without runtime cost. Pattern matching with destructuring extracts data from enums and structs concisely. These patterns combine with ownership and lifetimes to create abstractions that are both flexible and memory-safe without garbage collection.
+Advanced Rust patterns leverage the type system for compile-time safety. Builder patterns use method chaining to construct complex objects step by step. The newtype pattern wraps existing types to add semantic meaning without runtime cost. Pattern matching with destructuring extracts data from enums and structs concisely. These patterns combine with [ownership](/glossary/) and lifetimes to create abstractions that are both flexible and memory-safe without [garbage collection](/glossary/).
 
 ## Cross-References
 

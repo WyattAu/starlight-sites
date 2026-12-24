@@ -22,9 +22,9 @@ categories:
 
 ## Intuition
 
-**The mathematics of certainty:** Discrete mathematics is the mathematics of things that are distinct and separate, like the on/off states of a computer, the yes/no answers of logic, and the finite steps of an algorithm. It's the foundation for reasoning about computation with mathematical rigour.
+**The mathematics of certainty:** Discrete mathematics is the mathematics of things that are distinct and separate, like the on/off states of a computer, the yes/no answers of logic, and the finite steps of an [algorithm](/glossary/). It's the foundation for reasoning about computation with mathematical rigour.
 
-**Why it matters:** Every algorithm proof, every database query, and every cryptographic system relies on discrete math. It gives you the tools to prove things are correct, count possibilities, and reason about structure, skills that separate good engineers from great ones.
+**Why it matters:** Every algorithm proof, every database [query](/glossary/), and every cryptographic system relies on discrete math. It gives you the tools to prove things are correct, count possibilities, and reason about structure, skills that separate good engineers from great ones.
 
 **The key insight:** The pigeonhole principle is deceptively powerful, if you have more pigeons than holes, at least one hole has two pigeons. This simple idea proves everything from handshake problems to the limits of data compression.
 
@@ -360,7 +360,7 @@ Literals.
 - **1-SAT:** solvable in linear time (each clause is a single literal).
 - **2-SAT:** solvable in $O(n + m)$ time using the implication graph and strongly connected
   components, where $n$ is the number of variables and $m$ the number of clauses.
-- **3-SAT:** NP-complete (Cook--Levin theorem, 1971). This was the first problem proven NP-complete.
+- **3-SAT:** [NP-complete](/glossary/) (Cook--Levin theorem, 1971). This was the first problem proven NP-complete.
 
 **Theorem 1.4 (Cook--Levin).** SAT is NP-complete. Consequently, 3-SAT is also NP-complete.
 
@@ -409,7 +409,7 @@ classes.
 **Partial order:** reflexive, antisymmetric, transitive. Written $(A, \preceq)$.
 
 A **Hasse diagram** is a graphical representation of a finite poset $(A, \preceq)$: an element $a$
-is drawn below $b$ whenever $a \prec b$ (i.e., $a \preceq b$ and $a \neq b$), and an edge is drawn
+is drawn below $b$ whenever $a \prec b$ (i.e., $a \preceq b$ and $a \neq b$), and an [edge](/glossary/) is drawn
 from $a$ to $b$ whenever $b$ **covers** $a$ (there is no $c$ with $a \prec c \prec b$).
 
 **Worked Example.** Show that $R$ on $\mathbb{Z}$ defined by $a\,R\,b$ iff
@@ -675,7 +675,7 @@ $\blacksquare$
 For recursively defined structures (lists, trees, formulas), prove a property by induction on the
 Structure:
 
-1. Base cases (empty list, leaf node, atomic formula).
+1. Base cases (empty list, leaf [node](/glossary/), atomic formula).
 2. Inductive cases (cons, node with children, compound formula).
 
 ### 3.6 The Well-Ordering Principle
@@ -836,7 +836,7 @@ _Proof._ If every box contained at most $\lceil n/k \rceil - 1$ objects, the tot
 $k(\lceil n/k \rceil - 1) \lt k \cdot n/k = n$ Contradicting that there are $n$ objects.
 $\blacksquare$
 
-**Worked Example.** In a class of 400 students, at least how many were born in the same month?
+**Worked Example.** In a [class](/glossary/) of 400 students, at least how many were born in the same month?
 
 <details>
 <summary>Solution</summary>
@@ -930,7 +930,7 @@ The first few values: $C_0 = 1$, $C_1 = 1$, $C_2 = 2$, $C_3 = 5$, $C_4 = 14$, $C
 **Catalan numbers count:**
 
 - The number of valid (properly matched) sequences of $n$ pairs of parentheses.
-- The number of binary search trees with $n$ nodes.
+- The number of [binary search](/glossary/) trees with $n$ nodes.
 - The number of ways to triangulate a convex $(n+2)$-gon.
 - The number of lattice paths from $(0,0)$ to $(n,n)$ that never go above the diagonal.
 
@@ -1009,7 +1009,7 @@ A **graph** $G = (V, E)$ consists of a set of vertices $V$ and a set of edges
 $E \subseteq V \times V$.
 
 - **Simple graph:** no loops, no multiple edges.
-- **Directed graph (digraph):** edges have direction.
+- **[Directed graph (digraph)](/glossary/):** edges have direction.
 - **Weighted graph:** edges have weights.
 
 The **degree** of a vertex $v$, $\deg(v)$ Is the number of edges incident to $v$.
@@ -1032,7 +1032,7 @@ component** Is a maximal connected subgraph.
 
 ### 5.3 Trees
 
-A **tree** is a connected acyclic graph. A **forest** is a disjoint union of trees.
+A **[tree](/glossary/)** is a connected acyclic graph. A **forest** is a disjoint union of trees.
 
 **Theorem 5.4.** For a graph $G$ with $n$ vertices, the following are equivalent:
 

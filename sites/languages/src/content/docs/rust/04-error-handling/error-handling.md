@@ -861,8 +861,8 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async

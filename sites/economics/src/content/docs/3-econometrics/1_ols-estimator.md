@@ -29,7 +29,7 @@ $k < n$, $\beta$ is $k \times 1$, and $u$ is $n \times 1$ unobserved.
 
 ### 2. Least Squares as Orthogonality
 
-**Definition.** The OLS estimator $\hat{\beta}$ minimises the residual sum of squares
+**Definition.** The [OLS estimator](/glossary/) $\hat{\beta}$ minimises the residual sum of squares
 $S(\beta) = (y - X\beta)'(y - X\beta)$.
 
 **Proposition 2.1.** $\hat{\beta}$ exists, is unique, and equals $(X'X)^{-1}X'y$.
@@ -84,7 +84,7 @@ $$
 
 Two hypotheses convert this identity into guarantees, and it is worth naming which buys which:
 
-- **Strict exogeneity**: $E[u \mid X] = 0$. This buys *unbiasedness*.
+- **[Strict exogeneity](/glossary/)**: $E[u \mid X] = 0$. This buys *unbiasedness*.
 - **Homoskedasticity + no serial correlation**: $\operatorname{Var}(u \mid X) = \sigma^2 I_n$.
   This buys the *variance formula* and, with the next page's construction, *efficiency*.
 
@@ -103,7 +103,7 @@ matter how large the sample*; bias is a finite-sample disease that more data doe
 
 ### 6. The Variance
 
-**Theorem 6.1.** Under strict exogeneity and spherical errors
+**Theorem 6.1.** Under strict exogeneity and [spherical errors](/glossary/)
 ($\operatorname{Var}(u \mid X) = \sigma^2 I_n$):
 
 $$

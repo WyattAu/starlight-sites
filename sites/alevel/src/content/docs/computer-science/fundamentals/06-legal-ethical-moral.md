@@ -972,7 +972,7 @@ Key issues:
   the life of their devices
 - **Circular economy:** Designing products for disassembly, reuse, and recycling from the outset
 - **Responsible disposal:** Proper recycling and disposal of electronic equipment
-- **Efficient algorithms:** Choosing algorithms with lower computational complexity to reduce energy
+- **Efficient algorithms:** Choosing algorithms with lower [computational complexity](/glossary/) to reduce energy
   consumption
 
 ### 4.6 Censorship and Freedom of Expression

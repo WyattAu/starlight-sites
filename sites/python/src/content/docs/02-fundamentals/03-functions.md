@@ -22,11 +22,11 @@ import Citations from '@components/Citations.astro'
 
 ## Functions as First-Class Objects
 
-In Python, **"first-class"** means that functions are values on equal footing with every other kind
-of value -- integers, strings, lists, class instances. There is no separate "function type
+In Python, **"first-[class](/glossary/)"** means that functions are values on equal footing with every other kind
+of value -- integers, strings, lists, class instances. There is no separate "[function](/glossary/) [type](/glossary/)
 Namespace" or restriction on where a function reference can appear. A function can be assigned to a
-Variable, stored in a data structure, passed as an argument, and returned from another function. The
-Language makes zero distinction between a function object and any other object with respect to what
+[Variable](/glossary/), stored in a data structure, passed as an [argument](/glossary/), and returned from another function. The
+Language makes zero distinction between a function [object](/glossary/) and any other object with respect to what
 you can do with its reference.
 
 This is not true in all languages. In C, function pointers exist but are a distinct type from data
@@ -60,8 +60,8 @@ greet.__code__
 ## <code object greet at 0x7f..., file "<stdin>", line 1>
 ```
 
-The function object carries its own metadata -- name, docstring, annotations, default values,
-Closure cells, the compiled code object, and the module it was defined in. All of these are writable
+The function object carries its own metadata -- name, [docstring](/glossary/), annotations, default values,
+[Closure](/glossary/) cells, the compiled code object, and the [module](/glossary/) it was defined in. All of these are writable
 Attributes on the function object. This is why `functools.wraps` exists: to copy these attributes
 from a wrapped function to its wrapper.
 
@@ -113,7 +113,7 @@ print(dispatchformat_type)  # '**hello**'
 ```
 
 This is the foundation of **strategy patterns**, **command dispatch**, and **plugin registries** in
-Python. A dictionary mapping string keys to function objects is one of the most common patterns in
+Python. A [dictionary](/glossary/) mapping string keys to function objects is one of the most common patterns in
 Production codebases, replacing large `if/elif` chains.
 
 ### Passing as Arguments
@@ -128,7 +128,7 @@ print(apply(str.upper, "hello"))  # 'HELLO'
 print(apply(len, [1, 2, 3]))      # 3
 ```
 
-This is how `sorted`, `map`, `filter`, `min`, `max` and many other built-ins work. The `key` Parameter of
+This is how `sorted`, `map`, `filter`, `min`, `max` and many other built-ins work. The `key` [Parameter](/glossary/) of
 `sorted` is a function object; `map` and `filter` take function objects as their first Argument.
 
 ### Returning from Functions
@@ -167,7 +167,7 @@ This is a closure, covered in detail below.
 - Docstrings
 - Type annotations
 - Multiple expressions and control flow (`if`, `for`, `try`, `with`)
-- Tuple unpacking in parameters
+- [Tuple](/glossary/) [unpacking](/glossary/) in parameters
 - Keyword-only and positional-only parameters
 - `*args` and `**kwargs`
 
@@ -191,7 +191,7 @@ def process_data(
 ### `lambda`: Anonymous Single-Expression Functions
 
 `lambda` creates an anonymous function with a **single expression** as its body. The expression's
-Value is the return value. That is the entire body -- no statements, no assignments, no loops, no
+Value is the [return value](/glossary/). That is the entire body -- no statements, no assignments, no loops, no
 `try`. No `return` (the return is implicit).
 
 ```python
@@ -203,7 +203,7 @@ def add(x, y):
     return x + y
 ```
 
-**Lambda limitations -- these are not oversights, they are deliberate constraints:**
+**[Lambda](/glossary/) limitations -- these are not oversights, they are deliberate constraints:**
 
 1. **Single expression only.** You cannot write `lambda x: if x > 0: x else: -x`. Use a conditional
    expression instead: `lambda x: x if x > 0 else -x`.
@@ -240,7 +240,7 @@ data.sort(key=lambda x: (x[0], x[1]))
 ```
 
 **When to use `def` instead of `lambda`:** If the logic requires more than one expression, if you
-Need a docstring, if you need type annotations, or if the function will be reused. PEP 8 is
+Need a docstring, if you need type annotations, or if the function will be reused. [PEP 8](/glossary/) is
 Explicit: "Always use a def statement instead of an assignment statement that binds a lambda
 Expression directly to a name." The justification is that named functions are easier to debug (they
 Appear in tracebacks by name), easier to introspect (they have `__name__`), and easier to annotate.
@@ -280,7 +280,7 @@ is covered further in the closures section.
 Guido van Rossum has stated that he wanted to remove `lambda` from Python 3. His reasoning: `lambda`
 Is a source of obfuscated code. Programmers use it to cram multi-line logic into a single
 Expression, producing unreadable one-liners. Every legitimate use of `lambda` can be replaced by
-either a named `def` function or a list comprehension. The Python community pushed back, and
+either a named `def` function or a [list](/glossary/) comprehension. The Python community pushed back, and
 `lambda` survived, but the guidance remains: use it only for short, simple expressions where a named
 Function would be more ceremony than clarity.
 
@@ -502,7 +502,7 @@ the counter example above, but this only works for types that support in-place m
 
 ### What Decorators Are
 
-A decorator is a **callable that takes a function as an argument and returns a modified function (or
+A [decorator](/glossary/) is a **callable that takes a function as an argument and returns a modified function (or
 Callable)**. The `@decorator` syntax is syntactic sugar for a function call:
 
 ```python
@@ -517,7 +517,7 @@ func = decorator(func)
 ```
 
 This is not a special language feature -- it is pure function application. The decorator can be any
-Callable: a function, a class, or an object with a `__call__` method. The result is bound to the
+Callable: a function, a class, or an object with a `__call__` [method](/glossary/). The result is bound to the
 Original function's name.
 
 ### Writing Function Decorators
@@ -1037,7 +1037,7 @@ class Temperature:
 
 Properties are descriptors -- they are objects with `__get__`, `__set__` and/or `__delete__` Methods.
 The `@property` decorator creates a `property` object (an instance of `property`) and Assigns it as
-a class attribute. When you access `instance.celsius`Python's descriptor protocol Invokes
+a class attribute. When you access `instance.celsius`Python's [descriptor protocol](/glossary/) Invokes
 `property.__get__`.
 
 ### `@abstractmethod`
@@ -1518,7 +1518,7 @@ decorators, including key theorems, methods, and problem-solving approaches.
 
 ## Intuition
 
-Functions in Python are first-class objects: they can be passed as arguments, returned from other functions, and stored in data structures. Decorators are functions that wrap other functions, adding behaviour without modifying the original code. Think of a decorator as gift wrap: the present inside (the original function) stays the same, but the wrapping adds something extra. Default arguments are evaluated once at function definition time, which is why mutable defaults like `[]` are a common pitfall.
+Functions in Python are first-class objects: they can be passed as arguments, returned from other functions, and stored in data structures. Decorators are functions that wrap other functions, adding behaviour without modifying the original code. Think of a decorator as gift wrap: the present inside (the original function) stays the same, but the wrapping adds something extra. [Default arguments](/glossary/) are evaluated once at function definition time, which is why mutable defaults like `[]` are a common pitfall.
 
 import { Citation } from "@components/Citations.astro"
 

@@ -16,7 +16,7 @@ description: "Study notes for Climate Change with worked examples, practice prob
 
 ## Climate Change
 
-This section covers the IB Geography core extension on global climate -- vulnerability and
+This section covers the IB [Geography](/glossary/) [core](/glossary/) extension on global climate -- vulnerability and
 resilience. It examines the physical and human dimensions of climate change, including the evidence
 for global warming, the role of greenhouse gases, the impacts on different regions and communities,
 and the strategies societies can employ to adapt to and mitigate its effects. Students must be able

@@ -36,7 +36,7 @@ is well-defined on equivalence classes.
 
 ### 7.2 Holder's Inequality
 
-**Theorem 7.1 (Holder's Inequality).** Let $1 \leq p, q \leq \infty$ with $1/p + 1/q = 1$. If
+**Theorem 7.1 (Holder's [Inequality](/glossary/)).** Let $1 \leq p, q \leq \infty$ with $1/p + 1/q = 1$. If
 $f \in L^p(\mu)$ and $g \in L^q(\mu)$, then $fg \in L^1(\mu)$ and
 
 $$
@@ -70,7 +70,7 @@ Divide both sides by $\|f + g\|_p^{p/q}$. $\blacksquare$
 
 **Theorem 7.3.** $(L^p(\mu), \|\cdot\|_p)$ is a Banach space for every $1 \leq p \leq \infty$.
 
-_Proof sketch._ Let ${f_n}$ be a Cauchy sequence in $L^p$. Extract a subsequence $f_{n_k}$ with
+_Proof sketch._ Let ${f_n}$ be a [Cauchy sequence](/glossary/) in $L^p$. Extract a subsequence $f_{n_k}$ with
 $\|f_{n_{k+1}} - f_{n_k}\|_p < 2^{-k}$. Define
 $g = |f_{n_1}| + \sum_{k=1}^{\infty} |f_{n_{k+1}} - f_{n_k}|$. By the triangle inequality,
 $\|g\|_p \leq \|f_{n_1}\|_p + 1$. So $g \in L^p$, hence $g < \infty$ a.e., meaning $f_{n_k}$
@@ -112,7 +112,7 @@ Uniform convexity implies reflexivity for $1 < p < \infty$ and guarantees the ex
 
 ### 7.9 Convergence in $L^p$
 
-**Proposition 7.9.** If $f_n \to f$ in $L^p$, then there exists a subsequence $f_{n_k}$ that converges pointwise a.e. to $f$. The converse is false: pointwise convergence a.e. does not imply $L^p$ convergence (counterexample: $f_n = n\chi_{[0, 1/n]}$ on $[0, 1]$ converges pointwise to $0$ but $\|f_n\|_1 = 1$ for all $n$).
+**Proposition 7.9.** If $f_n \to f$ in $L^p$, then there exists a subsequence $f_{n_k}$ that converges pointwise a.e. to $f$. The converse is false: pointwise [convergence](/glossary/) a.e. does not imply $L^p$ convergence (counterexample: $f_n = n\chi_{[0, 1/n]}$ on $[0, 1]$ converges pointwise to $0$ but $\|f_n\|_1 = 1$ for all $n$).
 
 **Theorem 7.10 (Dominated Convergence in $L^p$).** If $f_n \to f$ a.e. and there exists $g \in L^p$ such that $|f_n| \leq g$ a.e. for all $n$, then $f_n \to f$ in $L^p$.
 
@@ -123,7 +123,7 @@ Uniform convexity implies reflexivity for $1 < p < \infty$ and guarantees the ex
 <details>
 <summary>Solution</summary>
 
-Compute $\int_0^1 |f(x)|^p dx = \int_0^1 x^{-p/2} dx$. This integral converges iff $-p/2 > -1$, i.e., $p < 2$. So $f \in L^p(0, 1)$ precisely for $1 \leq p < 2$. Note $f \notin L^2(0, 1)$ (the integral diverges logarithmically at the boundary).
+Compute $\int_0^1 |f(x)|^p dx = \int_0^1 x^{-p/2} dx$. This [integral](/glossary/) converges iff $-p/2 > -1$, i.e., $p < 2$. So $f \in L^p(0, 1)$ precisely for $1 \leq p < 2$. Note $f \notin L^2(0, 1)$ (the integral diverges logarithmically at the boundary).
 
 $\blacksquare$
 
@@ -151,7 +151,7 @@ $\blacksquare$
 ### 7.14 Common Mistakes
 
 **Mistake 1: Confusing $L^p$ spaces with $\ell^p$ spaces**
-$L^p(\mu)$ consists of measurable functions with finite $p$-norm, while $\ell^p$ consists of sequences with finite $p$-norm. They are different spaces: $L^p$ is a function space and $\ell^p$ is a sequence space. For counting measure on $\mathbb{N}$, $L^p(\mathbb{N})$ coincides with $\ell^p$, but this is a special case.
+$L^p(\mu)$ consists of measurable functions with finite $p$-norm, while $\ell^p$ consists of sequences with finite $p$-norm. They are different spaces: $L^p$ is a [function](/glossary/) space and $\ell^p$ is a [sequence](/glossary/) space. For counting measure on $\mathbb{N}$, $L^p(\mathbb{N})$ coincides with $\ell^p$, but this is a special case.
 
 **Mistake 2: Assuming $L^p$ convergence implies pointwise convergence**
 $L^p$ convergence does not imply pointwise convergence everywhere. A sequence can converge in $L^p$-norm while diverging on a set of measure zero. Conversely, pointwise convergence a.e. does not imply $L^p$ convergence (counterexample: $f_n = n\chi_{[0,1/n]}$). Use the dominated convergence theorem to bridge the two.
@@ -176,7 +176,7 @@ Weak $L^p$ spaces are larger than $L^p$: $L^p \subseteq L^{p,\infty}$ with $\|f\
 ## Cross-References
 
 - **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines the measurability requirement for functions in $L^p$ spaces and the convergence modes that connect to $L^p$ convergence.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Justifies iterated integration over product spaces, essential for computing integrals of functions in $L^p(\mu \times \nu)$.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Justifies iterated [integration](/glossary/) over product spaces, essential for computing integrals of functions in $L^p(\mu \times \nu)$.
 - **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Places $L^p$ spaces in the broader framework of Banach space theory, where they serve as fundamental examples.
 - **[Inner Product Spaces and Hilbert Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)**: Specialises the theory to $L^2$, where the inner product structure enables orthogonal projections and spectral theory.
 

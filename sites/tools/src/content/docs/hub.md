@@ -46,7 +46,7 @@ categories:
 
 Software development is not just about writing code, it is about writing code that works, that is maintainable, and that ships reliably. The tools you use determine how effectively you can write, test, debug, and deploy software. A developer who masters their tools can produce in hours what takes others days.
 
-This hub page maps every resource on this site. The guides cover the essential toolchain of modern software development: version control with Git, testing at every level, debugging techniques, CI/CD pipelines, code quality enforcement, containerisation with Docker and Kubernetes, and productivity workflows that keep you focused. Whether you are a solo developer or part of a large team, these resources will help you work more effectively.
+This hub page maps every resource on this site. The guides cover the essential toolchain of modern software development: version control with Git, testing at every level, debugging techniques, CI/CD pipelines, code quality enforcement, containerisation with [Docker](/glossary/) and [Kubernetes](/glossary/), and productivity workflows that keep you focused. Whether you are a solo developer or part of a large team, these resources will help you work more effectively.
 
 ## Table of Contents
 
@@ -91,11 +91,11 @@ Git is the foundation of modern software development. Every developer must be pr
 ### Core Concepts
 
 - **Repository**, a directory tracked by Git, containing all files and their history
-- **Commit**, a snapshot of the repository at a point in time
-- **Branch**, an independent line of development
-- **Merge**, combining changes from different branches
-- **Rebase**, replaying commits from one branch onto another
-- **Remote**, a version of the repository hosted elsewhere (GitHub, GitLab, Bitbucket)
+- **[Commit](/glossary/)**, a snapshot of the repository at a point in time
+- **[Branch](/glossary/)**, an independent line of development
+- **[Merge](/glossary/)**, combining changes from different branches
+- **[Rebase](/glossary/)**, replaying commits from one branch onto another
+- **[Remote](/glossary/)**, a version of the repository hosted elsewhere (GitHub, GitLab, Bitbucket)
 
 ### Essential Commands
 
@@ -117,16 +117,16 @@ git cherry-pick <commit>    # Apply a specific commit
 
 ### Branching Strategies
 
-- **Git Flow**, develop, feature, release, hotfix branches; suits release-based projects
-- **GitHub Flow**, feature branches off main, merge via pull request; suits continuous deployment
-- **Trunk-Based Development**, everyone commits to main with short-lived branches; suits high-velocity teams
+- **[Git Flow](/glossary/)**, develop, feature, release, hotfix branches; suits release-based projects
+- **[GitHub Flow](/glossary/)**, feature branches off main, merge via [pull](/glossary/) request; suits continuous [deployment](/glossary/)
+- **[Trunk-Based Development](/glossary/)**, everyone commits to main with short-lived branches; suits high-velocity teams
 
 ### Advanced Topics
 
 - **Interactive rebase**, clean up commit history before merging
 - **Bisect**, binary search through commits to find when a bug was introduced
 - **Submodules**, manage external repositories within your project
-- **Hooks**, automate tasks on commit, push, or merge
+- **Hooks**, automate tasks on commit, [push](/glossary/), or merge
 
 ---
 
@@ -154,11 +154,11 @@ Unit tests verify individual functions or methods in isolation. They are fast, d
 
 <div class="table-wrap">
 
-| Language | Framework | Assertion Library |
+| Language | Framework | [Assertion](/glossary/) Library |
 | ---------- | ----------- | ------------------- |
-| JavaScript/TypeScript | Jest, Vitest, Mocha | Jest assertions, Chai |
-| Python | pytest | pytest assertions |
-| Java | JUnit 5 | AssertJ, Hamcrest |
+| JavaScript/TypeScript | [Jest](/glossary/), Vitest, Mocha | Jest assertions, Chai |
+| Python | [pytest](/glossary/) | pytest assertions |
+| Java | [JUnit 5](/glossary/) | AssertJ, Hamcrest |
 | Go | testing (stdlib) | testify |
 | Rust | built-in (#[test]) | assert!, assert_eq! |
 | C++ | Google Test, Catch2 | built-in assertions |
@@ -171,14 +171,14 @@ Unit tests verify individual functions or methods in isolation. They are fast, d
 - Use descriptive test names that explain the expected behaviour
 - Follow Arrange-Act-Assert pattern
 - Test both happy paths and edge cases
-- Mock external dependencies (databases, APIs, file systems)
+- [Mock](/glossary/) external dependencies (databases, APIs, file systems)
 - Aim for high coverage but do not chase 100%, focus on critical paths
 
 ### Integration Testing
 
 Integration tests verify that multiple components work together correctly. They catch issues that unit tests miss, incorrect interfaces, configuration problems, and data flow errors.
 
-**Common integration test targets:**
+**Common [integration test](/glossary/) targets:**
 
 - Database queries and ORM mappings
 - API endpoints (request/response cycle)
@@ -192,8 +192,8 @@ E2E tests simulate real user workflows through the entire application stack. The
 
 **E2E frameworks:**
 
-- **Playwright**, modern, fast, multi-browser
-- **Cypress**, developer-friendly, great debugging
+- **[Playwright](/glossary/)**, modern, fast, multi-browser
+- **[Cypress](/glossary/)**, developer-friendly, great debugging
 - **Selenium**, mature, wide language support
 
 ### Test-Driven Development (TDD)
@@ -201,10 +201,10 @@ E2E tests simulate real user workflows through the entire application stack. The
 TDD is a development methodology where you write tests before writing code:
 
 1. **Red**, write a failing test
-2. **Green**, write the minimum code to pass the test
-3. **Refactor**, improve the code while keeping tests green
+2. **[Green](/glossary/)**, write the minimum code to pass the test
+3. **[Refactor](/glossary/)**, improve the code while keeping tests green
 
-TDD produces cleaner code, better test coverage, and more confident refactoring. It requires discipline but pays dividends in code quality.
+TDD produces cleaner code, better [test coverage](/glossary/), and more confident refactoring. It requires discipline but pays dividends in code quality.
 
 ---
 
@@ -216,9 +216,9 @@ Debugging is the art of finding and fixing defects in software. It is the most t
 
 1. **Reproduce the bug**, create a minimal, reliable reproduction
 2. **Read the error message**, stack traces contain valuable information; read them carefully
-3. **Add logging**, instrument your code to understand what is happening
-4. **Use a debugger**, step through code, inspect variables, set breakpoints
-5. **Rubber duck debugging**, explain the problem out loud (or to a colleague); the act of explaining often reveals the solution
+3. **Add [logging](/glossary/)**, instrument your code to understand what is happening
+4. **Use a [debugger](/glossary/)**, step through code, inspect variables, set breakpoints
+5. **[Rubber duck debugging](/glossary/)**, explain the problem out loud (or to a colleague); the act of explaining often reveals the solution
 6. **Binary search**, comment out halves of the code to narrow down where the bug lives
 7. **Check recent changes**, `git log` and `git diff` to see what changed
 8. **Search for similar issues**, someone has likely encountered the same bug before
@@ -226,9 +226,9 @@ Debugging is the art of finding and fixing defects in software. It is the most t
 ### Debugging Tools
 
 - **Browser DevTools**, Chrome, Firefox, and Safari include powerful debugging tools for web applications
-- **IDE debuggers**, VS Code, IntelliJ, and PyCharm include integrated debuggers
+- **IDE debuggers**, [VS Code](/glossary/), IntelliJ, and PyCharm include integrated debuggers
 - **Postman/Insomnia**, test API endpoints independently of the frontend
-- **Network analysers**, Wireshark, tcpdump for low-level network debugging
+- **[Network](/glossary/) analysers**, Wireshark, tcpdump for low-level network debugging
 - **Memory profilers**, Valgrind, Chrome DevTools Memory tab for memory leaks
 - **Log aggregators**, ELK Stack, Datadog for production debugging
 
@@ -257,7 +257,7 @@ Continuous Integration and Continuous Deployment automate the process of buildin
 
 CI automatically builds and tests code every time a change is pushed to the repository. The goal is to catch integration issues early.
 
-**CI pipeline stages:**
+**CI [pipeline](/glossary/) stages:**
 
 1. **Checkout**, pull the latest code
 2. **Install dependencies**, `npm install`, `pip install`, `cargo build`
@@ -268,10 +268,10 @@ CI automatically builds and tests code every time a change is pushed to the repo
 
 **CI platforms:**
 
-- **GitHub Actions**, tightly integrated with GitHub repositories
-- **GitLab CI/CD**, built into GitLab with powerful pipeline configuration
-- **CircleCI**, fast, Docker-based CI with parallelism
-- **Jenkins**, self-hosted, highly customisable
+- **[GitHub Actions](/glossary/)**, tightly integrated with GitHub repositories
+- **[GitLab CI/CD](/glossary/)**, built into GitLab with powerful pipeline configuration
+- **[CircleCI](/glossary/)**, fast, Docker-based CI with parallelism
+- **[Jenkins](/glossary/)**, self-hosted, highly customisable
 - **Travis CI**, simple, open-source-friendly
 
 ### Continuous Deployment (CD)
@@ -280,10 +280,10 @@ CD extends CI by automatically deploying code that passes all tests to productio
 
 **CD strategies:**
 
-- **Blue-green deployment**, maintain two identical environments; swap traffic between them
-- **Canary deployment**, roll out to a small percentage of users first
-- **Rolling deployment**, gradually replace old instances with new ones
-- **Feature flags**, deploy code with features disabled; enable remotely when ready
+- **[Blue-green deployment](/glossary/)**, maintain two identical environments; swap traffic between them
+- **[Canary deployment](/glossary/)**, roll out to a small percentage of users first
+- **[Rolling deployment](/glossary/)**, gradually replace old instances with new ones
+- **[Feature flags](/glossary/)**, deploy code with features disabled; enable remotely when ready
 
 ### GitHub Actions Example
 
@@ -321,12 +321,12 @@ Linters analyse code for errors, style violations, and potential bugs.
 
 <div class="table-wrap">
 
-| Language | Linter | Configuration |
+| Language | [Linter](/glossary/) | Configuration |
 | ---------- | -------- | --------------- |
-| JavaScript/TypeScript | ESLint | .eslintrc.json |
-| Python | Ruff, Flake8 | pyproject.toml, .flake8 |
+| JavaScript/TypeScript | [ESLint](/glossary/) | .eslintrc.json |
+| Python | [Ruff](/glossary/), Flake8 | pyproject.toml, .flake8 |
 | Go | golangci-lint | .golangci.yml |
-| Rust | Clippy | built-in with Cargo |
+| Rust | [Clippy](/glossary/) | built-in with Cargo |
 | Java | Checkstyle, SpotBugs | checkstyle.xml |
 
 </div>
@@ -335,19 +335,19 @@ Linters analyse code for errors, style violations, and potential bugs.
 
 Formatters automatically reformat code to a consistent style.
 
-- **Prettier**, opinionated formatter for JavaScript, TypeScript, CSS, HTML, JSON
-- **Black**, opinionated Python formatter
-- **gofmt**, built-in Go formatter
-- **rustfmt**, built-in Rust formatter
+- **[Prettier](/glossary/)**, opinionated [formatter](/glossary/) for JavaScript, TypeScript, CSS, HTML, JSON
+- **[Black](/glossary/)**, opinionated Python formatter
+- **[gofmt](/glossary/)**, built-in Go formatter
+- **[rustfmt](/glossary/)**, built-in Rust formatter
 
 ### Static Analysis
 
-Static analysis tools find bugs without running the code.
+[Static analysis](/glossary/) tools find bugs without running the code.
 
 - **TypeScript compiler**, catches type errors at compile time
 - **mypy**, static type checker for Python
-- **SonarQube**, multi-language code quality platform
-- **CodeQL**, semantic code analysis for security vulnerabilities
+- **[SonarQube](/glossary/)**, multi-language code quality platform
+- **[CodeQL](/glossary/)**, semantic code analysis for security vulnerabilities
 
 ### Pre-commit Hooks
 
@@ -390,9 +390,9 @@ docker-compose up -d             # Start multi-container application
 docker-compose down              # Stop and remove containers
 ```
 
-**Dockerfile best practices:**
+**[Dockerfile](/glossary/) best practices:**
 
-- Use multi-stage builds to reduce image size
+- Use multi-[stage](/glossary/) builds to reduce [image](/glossary/) size
 - Order instructions from least to most frequently changing
 - Use `.dockerignore` to exclude unnecessary files
 - Run as non-root user for security
@@ -406,9 +406,9 @@ Kubernetes manages containerised applications across clusters of machines.
 
 - **Pod**, the smallest deployable unit; one or more containers
 - **Deployment**, declares desired state for pods; handles rolling updates
-- **Service**, stable network endpoint for accessing pods
-- **Ingress**, routes external traffic to services
-- **ConfigMap / Secret**, configuration data separate from container images
+- **[Service](/glossary/)**, stable network endpoint for accessing pods
+- **[Ingress](/glossary/)**, routes external traffic to services
+- **[ConfigMap](/glossary/) / [Secret](/glossary/)**, configuration data separate from [container](/glossary/) images
 - **PersistentVolume**, storage that survives pod restarts
 
 **Key resources:**
@@ -451,8 +451,8 @@ Developer productivity is about managing attention, not just time.
 
 ### Terminal Mastery
 
-- Learn shell scripting (bash, zsh)
-- Master keyboard shortcuts in your terminal
+- Learn [shell](/glossary/) scripting ([bash](/glossary/), zsh)
+- Master keyboard shortcuts in your [terminal](/glossary/)
 - Use tools like `fzf`, `ripgrep`and `fd` for fast file searching
 - Customise your shell prompt for context (git branch, exit status)
 
@@ -465,14 +465,14 @@ Developer productivity is about managing attention, not just time.
 
 ### Time Management
 
-- **Pomodoro Technique**, 25 minutes of focused work, 5-minute break
-- **Time blocking**, dedicate specific hours to specific types of work
+- **[Pomodoro Technique](/glossary/)**, 25 minutes of focused work, 5-minute break
+- **[Time blocking](/glossary/)**, dedicate specific hours to specific types of work
 - **Batch similar tasks**, group code reviews, emails, or meetings
-- **Protect deep work**, block uninterrupted time for complex tasks
+- **Protect [deep work](/glossary/)**, block uninterrupted time for complex tasks
 
 ### Documentation
 
-- Write README files that explain what the project does, how to set it up, and how to contribute
+- Write [README](/glossary/) files that explain what the project does, how to set it up, and how to contribute
 - Use ADRs (Architecture Decision Records) to document significant decisions
 - Keep API documentation up to date
 - Document your development environment setup

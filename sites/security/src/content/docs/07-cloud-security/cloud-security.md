@@ -41,7 +41,7 @@ Groups, NACLs).
 | Operating system                           | No                                  | Yes             |
 | Network configuration (firewalls, routing) | No                                  | Yes             |
 | Application security                       | No                                  | Yes             |
-| Data encryption at rest and in transit     | Partial (infrastructure)            | Yes (your data) |
+| Data [encryption](/glossary/) at rest and in transit     | Partial (infrastructure)            | Yes (your data) |
 | Identity and access management             | No (they run IAM; you configure it) | Yes             |
 | Client-side encryption                     | No                                  | Yes             |
 
@@ -74,9 +74,9 @@ is responsible only for data and access.
 | Responsibility                                           | Provider | Customer |
 | -------------------------------------------------------- | -------- | -------- |
 | Physical, hardware, hypervisor, OS, runtime, application | Yes      | No       |
-| Data classification and governance                       | No       | Yes      |
+| [Data classification](/glossary/) and governance                       | No       | Yes      |
 | User access management                                   | Partial  | Yes      |
-| Compliance verification                                  | No       | Yes      |
+| [Compliance](/glossary/) verification                                  | No       | Yes      |
 
 </div>
 
@@ -104,13 +104,13 @@ which resources.
 - **Role:** An identity that can be assumed by a principal, a service, or an instance. Roles provide
   temporary credentials and are the primary mechanism for granting permissions to compute resources.
 - **Group:** A collection of users that share the same permissions. Simplifies administration.
-- **MFA (Multi-Factor Authentication):** Requires two or more verification factors. MFA should be
+- **MFA (Multi-Factor [Authentication](/glossary/)):** Requires two or more verification factors. MFA should be
   enforced on all human accounts, especially those with elevated privileges.
 
 ### Least Privilege
 
 Every principal should have only the permissions necessary to perform its intended function. This is
-the principle of least privilege. In practice, this means:
+the principle of [least privilege](/glossary/). In practice, this means:
 
 - Use read-only permissions for workloads that do not need to write.
 - Scope permissions to specific resources, not wildcards (`*`).
@@ -207,12 +207,12 @@ upon as the sole defense mechanism.
 
 ### KMS (Key Management Service)
 
-AWS KMS provides cryptographic key management. Key concepts:
+AWS KMS provides cryptographic [key management](/glossary/). Key concepts:
 
 - **Customer Master Key (CMK):** A logical key that is used to encrypt and decrypt data. The actual
   encryption is performed by the backing key material stored in HSMs (Hardware Security Modules).
 - **Envelope encryption:** KMS does not encrypt data directly. Instead, it generates a data key,
-  encrypts the data key with the CMK, and returns both the plaintext data key and the encrypted data
+  encrypts the data key with the CMK, and returns both the [plaintext](/glossary/) data key and the encrypted data
   key. The plaintext data key is used to encrypt the data and then discarded from memory. The
   encrypted data key is stored alongside the encrypted data.
 - **Key rotation:** CMKs can be configured for automatic annual rotation. Rotating a CMK does not
@@ -232,7 +232,7 @@ Integrate with CloudWatch Logs or an external SIEM for real-time alerting.
 
 ### GuardDuty
 
-GuardDuty is a threat detection service that uses ML and threat intelligence feeds to identify:
+GuardDuty is a threat detection service that uses ML and [threat intelligence](/glossary/) feeds to identify:
 
 - Unauthorized behavior (e.g., unusual API calls, deployments in unusual regions)
 - Compromised credentials (e.g., credential exfiltration, brute force)
@@ -249,7 +249,7 @@ Remediation actions when a resource drifts from its desired state.
 
 AWS WAF provides rule-based HTTP request filtering. It integrates with CloudFront, ALB, and API
 Gateway. Use managed rule groups (AWSManagedRulesCommonRuleSet, AWSManagedRulesSQLiRuleSet) and
-Custom rules to block common web attacks (SQL injection, XSS, LFI/RFI).
+Custom rules to block common web attacks ([SQL injection](/glossary/), XSS, LFI/RFI).
 
 ## Azure Security
 
@@ -335,10 +335,10 @@ Use cases:
 
 Security Command Center (SCC) provides a centralized view of your GCP security posture. It includes:
 
-- **Security Health Analytics:** Detects misconfigured resources (public buckets, open firewall
+- **Security Health Analytics:** Detects misconfigured resources (public buckets, open [firewall](/glossary/)
   rules, overly permissive IAM).
 - **Web Security Scanner:** Scans web applications for vulnerabilities (XSS, SQL injection, etc.).
-- **Event Threat Detection:** Identifies threats from audit logs (brute force, malware,
+- **Event Threat Detection:** Identifies threats from audit logs (brute force, [malware](/glossary/),
   cryptocurrency mining).
 
 ### GCP IAM Best Practices
@@ -358,7 +358,7 @@ GCP has specific patterns that differ from AWS and Azure:
 
 ### Misconfigured Storage
 
-The most common cloud data breach is a publicly accessible storage bucket or blob container.
+The most common cloud [data breach](/glossary/) is a publicly accessible storage bucket or blob container.
 
 Attack vectors:
 
@@ -420,12 +420,12 @@ Metadata service is accessible from within the instance.
 - **Azure:** `http://169.254.169.254/metadata/instance?api-version=2021-02-01`
 - **GCP:** `http://metadata.google.internal/computeMetadata/v1/`
 
-An attacker who can trigger an SSRF vulnerability in your application can query the metadata service
+An attacker who can trigger an SSRF [vulnerability](/glossary/) in your application can query the metadata service
 and steal IAM credentials.
 
 Prevention:
 
-- Use IMDSv2 (Instance Metadata Service v2) on AWS, which requires a session token obtained via a
+- Use IMDSv2 (Instance Metadata Service v2) on AWS, which requires a session [token](/glossary/) obtained via a
   PUT request
 - Restrict metadata service access with a hop count of 1 (prevents SSRF via proxies)
 - Use network policies to restrict outbound access from application tiers
@@ -459,7 +459,7 @@ Infrastructure:
   package to a public registry. Build systems that check public registries first will install the
   malicious version.
 - **Terraform/IaC module tampering.** Compromised Terraform modules or providers that inject
-  backdoor resources (e.g., a security group rule that allows SSH from any IP).
+  [backdoor](/glossary/) resources (e.g., a security group rule that allows SSH from any IP).
 
 Prevention:
 
@@ -568,7 +568,7 @@ CSPM tools continuously monitor cloud environments for misconfigurations and com
 - **Asset discovery:** Inventory all cloud resources across accounts and regions.
 - **Configuration assessment:** Evaluate resources against security benchmarks (CIS, NIST, vendor
   best practices).
-- **Compliance monitoring:** Track compliance with regulatory frameworks (SOC 2, PCI DSS, HIPAA,
+- **Compliance monitoring:** Track compliance with regulatory frameworks (SOC 2, [PCI DSS](/glossary/), HIPAA,
   FedRAMP).
 - **Alerting and remediation:** Alert on misconfigurations and optionally auto-remediate.
 
@@ -603,7 +603,7 @@ Deploying CSPM in phases provides the best results:
    Prevent misconfigured resources from being deployed in the first place. Use policy-as-code tools
    (Open Policy Agent, Checkov, tfsec) to validate IaC before apply.
 5. **Monitoring phase (ongoing):** Configure real-time alerts for new findings. Integrate CSPM
-   alerts with your SIEM and incident response workflow.
+   alerts with your SIEM and [incident response](/glossary/) workflow.
 
 ## Compliance in Cloud
 
@@ -619,14 +619,14 @@ SOC 2 defines criteria for managing customer data based on five Trust Services C
 
 ### ISO 27001
 
-ISO 27001 is an international standard for information security management systems (ISMS). It
+[ISO 27001](/glossary/) is an international standard for information security management systems (ISMS). It
 Provides a framework for establishing, implementing, maintaining, and continually improving an ISMS.
 Cloud providers (AWS, Azure, GCP) are ISO 27001 certified, but the customer's use of cloud services
 must also comply.
 
 ### FedRAMP
 
-The Federal Risk and Authorization Management Program (FedRAMP) is a US government program that
+The Federal Risk and [Authorization](/glossary/) Management Program (FedRAMP) is a US government program that
 Provides a standardized approach to security assessment for cloud products. Levels:
 
 - **Low Impact:** Basic security controls.
@@ -697,7 +697,7 @@ for securing the API endpoint?
 System, runtime, and execution environment. The customer does not have access to the OS and cannot
 Patch it.
 
-**API endpoint security:** The customer is responsible. This includes:
+**API [endpoint security](/glossary/):** The customer is responsible. This includes:
 
 - Authentication and authorization of API requests (e.g., using Amazon Cognito, API Gateway
   authorizers, or JWT validation)
@@ -885,7 +885,7 @@ Identify the security issues and provide a corrected policy.
 1. `"Principal": "*"` -- Allows any AWS account (and anonymous users, if the bucket does not block
    public access) to read all objects in the bucket. This is a data exposure risk.
 2. No deny for non-TLS access. Data can be accessed over HTTP, exposing it to interception.
-3. No condition to enforce encryption at rest.
+3. No condition to enforce [encryption at rest](/glossary/).
 4. No condition to restrict access to specific IP ranges or VPC endpoints.
 
 **Corrected policy:**

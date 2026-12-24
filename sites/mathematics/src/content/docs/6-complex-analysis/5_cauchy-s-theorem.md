@@ -19,7 +19,7 @@ description: "If is analytic on a connected domain and Is a simple closed contou
 
 ### 5.1 Statement
 
-**Theorem 5.1 (Cauchy's Theorem).** If $f$ is analytic on a connected domain $D$ and $\gamma$ Is a
+**Theorem 5.1 (Cauchy's Theorem).** If $f$ is analytic on a connected [domain](/glossary/) $D$ and $\gamma$ Is a
 simple closed contour in $D$ Then
 
 $$
@@ -32,7 +32,7 @@ $$
 \int_\gamma f\, dz = \int_\gamma (u\, dx - v\, dy) + i\int_\gamma (v\, dx + u\, dy)
 $$
 
-Applying Green's theorem to each integral:
+Applying Green's theorem to each [integral](/glossary/):
 
 $= \iint_D (-v_x - u_y)\, dA + i\iint_D (u_x - v_y)\, dA = 0$
 
@@ -54,7 +54,7 @@ $\int_{z_0}^{z_1} f(z)\, dz$ is independent of the path from $z_0$ to $z_1$ in $
 
 ### 5.4 Antiderivatives
 
-**Theorem 5.3.** If $f$ is analytic on a connected domain $D$ Then $f$ has an antiderivative $F$ in
+**Theorem 5.3.** If $f$ is analytic on a connected domain $D$ Then $f$ has an [antiderivative](/glossary/) $F$ in
 $D$ (i.e., $F'(z) = f(z)$), and
 
 $$
@@ -171,8 +171,8 @@ Hence $\int_0^\infty \frac{\sqrt{x}}{x^2 + 1}\,dx = \frac{\pi}{\sqrt{2}}$.
 - **Evaluating real integrals:** Many difficult real integrals (e.g., $\int_0^\infty \frac{\cos x}{x^2+1}\,dx$) are computed by choosing appropriate contours and applying Cauchy's theorem.
 - **Computing residues:** The residue theorem, which follows from Cauchy's theorem, is the standard tool for evaluating contour integrals in physics and engineering.
 - **Conformal mapping:** Cauchy's theorem underpins the theory of conformal maps, used in fluid dynamics and electrostatics to solve boundary value problems.
-- **Signal processing:** The Laplace and Fourier transforms rely on contour integration techniques derived from Cauchy's theorem.
-- **Number theory:** Contour integrals related to the Riemann zeta function use Cauchy's theorem to establish properties of prime number distribution.
+- **Signal processing:** The Laplace and Fourier transforms rely on contour [integration](/glossary/) techniques derived from Cauchy's theorem.
+- **Number theory:** Contour integrals related to the Riemann zeta [function](/glossary/) use Cauchy's theorem to establish properties of prime number distribution.
 
 ## Intuition
 

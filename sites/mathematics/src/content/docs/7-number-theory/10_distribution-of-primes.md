@@ -25,7 +25,7 @@ $\pi(1000) = 168$.
 
 The primes become sparser on average but never stop. The density near $x$ behaves like
 $1/\ln x$; the heuristic at the heart of everything below: a random integer near $x$ is prime
-with "probability" about $1/\ln x$.
+with "[probability](/glossary/)" about $1/\ln x$.
 
 ### 10.2 Bertrand's Postulate
 
@@ -33,7 +33,7 @@ with "probability" about $1/\ln x$.
 $n < p < 2n$.
 
 *Proof idea (Erdős's elementary argument).* Consider the prime factorisation of the central
-binomial coefficient $\binom{2n}{n}$; its size ($\geq 4^n/(2n+2)$ by elementary bounds) versus the
+[binomial](/glossary/) coefficient $\binom{2n}{n}$; its size ($\geq 4^n/(2n+2)$ by elementary bounds) versus the
 product of prime powers below $2n$ forces at least one prime $p$ with $n < p < 2n$ to divide it -
 such a prime divides the coefficient exactly once, contributing a large factor. $\blacksquare$
 
@@ -68,7 +68,7 @@ Consequences quotable at this level:
 - The average gap between consecutive primes near $x$ is about $\ln x$.
 - The probability that a random integer near $x$ is prime is about $1/\ln x$.
 
-Refinements: the logarithmic integral $\mathrm{Li}(x) = \int_2^x \frac{dt}{\ln t}$ is a better
+Refinements: the logarithmic [integral](/glossary/) $\mathrm{Li}(x) = \int_2^x \frac{dt}{\ln t}$ is a better
 approximation, and the **Riemann Hypothesis** asserts the error is
 $O(\sqrt{x} \ln x)$; the most famous open problem in mathematics.
 
@@ -89,7 +89,7 @@ Without the PNT, elementary bounds still yield marks:
 **Theorem (Euler, 1737).** $\sum_{p\ \mathrm{prime}} \frac{1}{p} = \infty$.
 
 *Proof.* The proof is a rigourisation of the Euler product, and it is worth
-doing in full because the product is the ancestor of the Riemann zeta function.
+doing in full because the product is the ancestor of the Riemann zeta [function](/glossary/).
 
 *Step 1: the finite product identity.* For any $x$ and any finite set of primes
 $P$,
@@ -99,7 +99,7 @@ $$
 $$
 
 where $P$ is taken to be all primes $\leq x$. Why: expanding each factor as the
-geometric series $\left(1 - \frac{1}{p}\right)^{-1} = \sum_{k \geq 0} p^{-k}$,
+geometric [series](/glossary/) $\left(1 - \frac{1}{p}\right)^{-1} = \sum_{k \geq 0} p^{-k}$,
 the product expands into $\sum \frac{1}{p_1^{k_1} \cdots p_r^{k_r}}$ over all
 multisets of the primes in $P$; and every $n \leq x$ factors into primes
 $\leq x \leq$ those in $P$, so its reciprocal $\frac{1}{n}$ is one of the terms
@@ -125,7 +125,7 @@ $$
 (Cleaner than bounding: the sub-sum statement is all Step 4 needs, and it is
 exact.)
 
-*Step 3: the logarithm computation.* Take logarithms of the finite product:
+*Step 3: the [logarithm](/glossary/) computation.* Take logarithms of the finite product:
 
 $$
 \log\prod_{p \leq x}\left(1 - \frac{1}{p}\right)^{-1}
@@ -164,7 +164,7 @@ than squares.
 
 The same product is the Riemann zeta function's Euler product
 $\zeta(s) = \prod_p (1 - p^{-s})^{-1}$, and the PNT is the statement about how
-$\zeta$'s analytic behaviour controls $\pi(x)$. The divergence proved above is
+$\zeta$'s analytic behaviour controls $\pi(x)$. The [divergence](/glossary/) proved above is
 the $s \to 1$ edge of that analytic theory.
 
 ### 10.5 Exam-Level Estimates

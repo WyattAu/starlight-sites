@@ -23,7 +23,7 @@ Preferences; they carry semantic weight that the compiler, runtime, and human re
 
 ### Packages
 
-Package names are all lowercase, with components separated by dots. No underscores, no mixed case.
+[Package](/glossary/) names are all lowercase, with components separated by dots. No underscores, no mixed case.
 The reverse domain name convention (`com.example.project`) remains the standard, though many
 Open-source projects use shorter forms (`org.apache.commons`, `io.netty`).
 
@@ -40,7 +40,7 @@ Preferable because it describes the _domain_ of the types within.
 
 ### Classes and Interfaces
 
-Classes use **PascalCase** (also called UpperCamelCase). Interface names follow the same convention.
+Classes use **PascalCase** (also called UpperCamelCase). [Interface](/glossary/) names follow the same convention.
 There is no universal suffix convention for interfaces; some codebases use a trailing `I`
 (`IUserService`), but this is not standard Java practice and is actively discouraged by the Google
 Java Style Guide. Prefer descriptive names:
@@ -52,8 +52,8 @@ public abstract class AbstractShape { }
 public class RuntimeException extends Exception { }
 ```
 
-Abstract classes sometimes carry the `Abstract` prefix, and exception classes carry the `Exception`
-Suffix. Utility classes (classes with only static methods) should be named for what they _provide_,
+Abstract classes sometimes carry the `Abstract` prefix, and [exception](/glossary/) classes carry the `Exception`
+Suffix. Utility classes (classes with only [static](/glossary/) methods) should be named for what they _provide_,
 Not that they are utilities: `Collections`. Not `CollectionUtils`.
 
 ### Methods
@@ -68,13 +68,13 @@ public boolean isAuthenticated() { }
 public static <T> List<T> unmodifiableList(List<? extends T> list) { }
 ```
 
-Boolean-returning methods conventionally begin with `is`, `has`, `can`, `should` or `will`. Accessors for
+[Boolean](/glossary/)-returning methods conventionally begin with `is`, `has`, `can`, `should` or `will`. Accessors for
 non-boolean fields use the `get` prefix; mutators use `set`. These conventions are Required for
 JavaBeans property introspection and are relied upon by frameworks like Spring, Jackson, and JPA.
 
 ### Constants
 
-Constants are `static final` fields whose value is an immutable object or primitive. They use
+Constants are `static final` fields whose value is an immutable [object](/glossary/) or primitive. They use
 **SCREAMING_SNAKE_CASE** with words separated by underscores:
 
 ```java
@@ -187,7 +187,7 @@ Contexts. For small projects or libraries, layer-first packaging remains accepta
 
 ### Class Structure
 
-The conventional ordering of members within a class, as recommended by the Google Java Style Guide:
+The conventional ordering of members within a [class](/glossary/), as recommended by the Google Java Style Guide:
 
 1. Static fields
 2. Static initializer blocks
@@ -382,7 +382,7 @@ class UserServiceTest {
 }
 ```
 
-The lifecycle annotations `@BeforeEach`, `@AfterEach`, `@BeforeAll` and `@AfterAll` control setup And
+The lifecycle [annotations](/glossary/) `@BeforeEach`, `@AfterEach`, `@BeforeAll` and `@AfterAll` control setup And
 teardown. `@BeforeAll` methods must be `static` unless the test class is annotated with
 `@TestInstance(Lifecycle.PER_CLASS)`.
 
@@ -527,7 +527,7 @@ public class PaymentService {
 
 ### SLF4J + Logback
 
-SLF4J (Simple Logging Facade for Java) is a logging abstraction, not an implementation. Logback is a
+SLF4J (Simple Logging Facade for Java) is a logging [abstraction](/glossary/), not an implementation. Logback is a
 Logging implementation that natively implements SLF4J. This separation means your code depends on
 the SLF4J API (which is stable and minimal) while the actual logging backend can be swapped without
 Changing any application code.
@@ -551,7 +551,7 @@ public class PaymentService {
 }
 ```
 
-The `{}` parameterized formatting is the critical difference. SLF4J defers string concatenation to
+The `{}` parameterized formatting is the critical difference. SLF4J defers [string](/glossary/) concatenation to
 the logging framework, which first checks whether the log level is enabled. If `INFO` is disabled,
 The string concatenation never occurs. With JUL or `System.out.println`. The concatenation happens
 Unconditionally, wasting CPU cycles and allocating objects that are immediately discarded.
@@ -584,8 +584,8 @@ Production code; it cannot be filtered by log level, redirected to files, or for
 ### Singleton
 
 The Singleton pattern restricts instantiation of a class to a single instance. In modern Java, the
-Preferred approach is the **enum singleton**, which is immune to reflection-based attacks and
-Serialization breakage:
+Preferred approach is the **[enum](/glossary/) singleton**, which is immune to [reflection](/glossary/)-based attacks and
+[Serialization](/glossary/) breakage:
 
 ```java
 public enum DatabaseConnectionPool {
@@ -608,12 +608,12 @@ public enum DatabaseConnectionPool {
 
 The enum approach works because the JVM guarantees that enum constants are initialized exactly once,
 And the serialization mechanism handles enum instances specially (they are identified by name, not
-by serialized field data). A traditional class-based singleton with a private constructor can be
-Broken by reflection (`Constructor.setAccessible(true)`) and by deserialization (which creates a new
+by serialized field data). A traditional class-based singleton with a private [constructor](/glossary/) can be
+Broken by reflection (`Constructor.setAccessible(true)`) and by [deserialization](/glossary/) (which creates a new
 Instance unless `readResolve` is implemented).
 
 :::caution
-Expensive resources (connection pools, thread pools). They are inappropriate for stateful objects
+Expensive resources (connection pools, [thread](/glossary/) pools). They are inappropriate for stateful objects
 that represent business domain concepts, because a global mutable singleton is essentially a hidden
 Global variable that makes testing difficult and introduces hidden coupling between unrelated parts
 of the codebase.
@@ -779,7 +779,7 @@ public record HttpRequest(
 ### Strategy
 
 The Strategy pattern defines a family of algorithms, encapsulates each one, and makes them
-Interchangeable. The key insight is that it replaces conditional logic with polymorphism:
+Interchangeable. The key insight is that it replaces conditional logic with [polymorphism](/glossary/):
 
 ```java
 public interface PricingStrategy {
@@ -965,7 +965,7 @@ A non-obvious return type), spell out the type.
 
 ### Records
 
-Records (Java 16+) are immutable data carriers that eliminate boilerplate for classes that are
+[Records](/glossary/) (Java 16+) are immutable data carriers that eliminate boilerplate for classes that are
 Primarily data holders:
 
 ```java
@@ -979,7 +979,7 @@ public record User(Long id, String email, String name, Instant createdAt) {
 }
 ```
 
-A record automatically generates: a canonical constructor, accessor methods (`email()`. Not
+A [record](/glossary/) automatically generates: a canonical constructor, accessor methods (`email()`. Not
 `getEmail()`), `equals`, `hashCode` and `toString`. The compact constructor syntax
 (`public User { ... }`) allows validation without declaring fields or assigning parameters.
 
@@ -989,8 +989,8 @@ Behavior, but ideal for DTOs, value objects, method return types, and keys in co
 
 ### Sealed Classes
 
-Sealed classes (Java 17+) restrict which classes can extend or implement them, providing exhaustive
-Pattern matching:
+[Sealed classes](/glossary/) (Java 17+) restrict which classes can extend or implement them, providing exhaustive
+[Pattern matching](/glossary/):
 
 ```java
 public sealed interface Shape
@@ -1002,7 +1002,7 @@ public record Triangle(double base, double height) implements Shape { }
 ```
 
 The `permits` clause lists exactly which classes can implement the sealed interface. These permitted
-Subclasses must be in the same module (if the sealed class is in a named module) or the same package
+Subclasses must be in the same module (if the [sealed class](/glossary/) is in a named module) or the same package
 (if in the unnamed module). Each permitted subclass must be declared `final`, `sealed` or `non-sealed`.
 
 ### Pattern Matching for `instanceof`
@@ -1075,7 +1075,7 @@ double area = switch (shape) {
 
 ### Text Blocks
 
-Text blocks (Java 15+) provide a multiline string literal without escape sequences:
+[Text blocks](/glossary/) (Java 15+) provide a multiline string literal without escape sequences:
 
 ```java
 String json = """
@@ -1148,7 +1148,7 @@ by sealing), do not provide setters, and ensure that all mutable state reachable
 
 ### Favor Composition Over Inheritance
 
-Inheritance creates a tight coupling between the subclass and the superclass. A change in the
+[Inheritance](/glossary/) creates a tight coupling between the subclass and the superclass. A change in the
 Superclass's implementation can break subclasses that depend on its internal behavior, even if the
 Subclass never overrides the affected methods. This is known as the **fragile base class problem**.
 
@@ -1249,7 +1249,7 @@ Changed, renamed, or deleted without any impact on callers.
 ### Program to Interfaces
 
 "Program to an interface, not an implementation" means that the declared type of a variable,
-Parameter, or return value should be the most general interface or abstract class that provides the
+Parameter, or return value should be the most general interface or [abstract class](/glossary/) that provides the
 Required behavior:
 
 ```java
@@ -1303,7 +1303,7 @@ configuration. The most important categories of flags are:
 Setting `-Xms` equal to `-Xmx` eliminates the overhead of heap resizing at runtime. The JVM will
 Never need to expand or contract the heap, which reduces GC pauses caused by allocation failures.
 
-**Garbage collection:**
+**[Garbage collection](/glossary/):**
 
 ```bash
 # G1GC (default in Java 9+, good general-purpose collector)
@@ -1337,7 +1337,7 @@ Unacceptable.
 
 ### JIT Compiler
 
-The JVM's Just-In-Time compiler translates frequently executed bytecode into native machine code.
+The JVM's Just-In-Time compiler translates frequently executed [bytecode](/glossary/) into native machine code.
 The two JIT compilers are C1 (client compiler, optimized for fast startup and low footprint) and C2
 (server compiler, optimized for peak throughput).
 

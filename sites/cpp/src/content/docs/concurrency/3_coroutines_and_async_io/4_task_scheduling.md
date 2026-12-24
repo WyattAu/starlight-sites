@@ -22,7 +22,7 @@ categories:
 ## Task Scheduling and Executors
 
 This section covers the task concept, coroutine-based pipeline processing, async/await patterns
-across languages, structured concurrency with `when_all`/`when_any`A complete Task class wrapping A
+across languages, structured concurrency with `when_all`/`when_any`A complete Task [class](/glossary/) wrapping A
 coroutine, and a thread pool executor for scheduling coroutines across threads.
 
 ## Task Concept
@@ -36,7 +36,7 @@ The minimal interface for a task is:
 - **Awaitable**: the task can be `co_await`Ed, suspending the awaiting coroutine until the task
   completes.
 - **Result access**: once the task completes, its result is available.
-- **Exception propagation**: if the task throws, the exception is rethrown at the `co_await` point.
+- **[Exception](/glossary/) propagation**: if the task throws, the exception is rethrown at the `co_await` point.
 
 ## Cooperative Scheduling with Coroutines
 
@@ -75,7 +75,7 @@ Threads, which cooperative scheduling does not create.
 | Property            | Thread-Based                | Cooperative Coroutines        |
 | :------------------ | :-------------------------- | :---------------------------- |
 | Context switch cost | ~1-10 $\mu$ S (kernel)       | ~10-100 ns (user-space)       |
-| Stack size per task | ~1-8 MB                     | ~100-1000 bytes (frame)       |
+| [Stack](/glossary/) size per task | ~1-8 MB                     | ~100-1000 bytes (frame)       |
 | Data race risk      | High (preemptive)           | Low (cooperative)             |
 | Deadlock risk       | Possible                    | Possible (less likely)        |
 | Memory usage        | High (stack per thread)     | Low (frame per coroutine)     |

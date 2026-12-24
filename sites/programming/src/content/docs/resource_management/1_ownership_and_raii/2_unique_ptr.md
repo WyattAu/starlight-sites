@@ -21,13 +21,13 @@ categories:
 
 ## Unique Ownership (std::unique_ptr) and EBO
 
-`std::unique_ptr` is the default smart pointer for exclusive ownership of heap-allocated objects. It
+`std::unique_ptr` is the default smart pointer for exclusive ownership of [heap](/glossary/)-allocated objects. It
 is zero-overhead relative to a raw pointer, supports custom deleters with Empty Base Optimization,
-And enforces move-only semantics that make ownership transfers explicit at the call site.
+And enforces move-only [semantics](/glossary/) that make ownership transfers explicit at the call site.
 
 ## 2.1 Definition
 
-`std::unique_ptr<T>` is a smart pointer that holds a heap-allocated object via exclusive ownership.
+`std::unique_ptr<T>` is a smart pointer that holds a heap-allocated [object](/glossary/) via exclusive ownership.
 Exactly one `unique_ptr` owns the pointed-to object at any time. When the `unique_ptr` is destroyed,
 The object is deleted [N4950 §20.11.1].
 
@@ -44,10 +44,10 @@ sizeof(std::unique_ptr<T>) == sizeof(T*)
 Always prefer `std::make_unique<T>(args...)` over `new T(args...)` [N4950 §20.11.3]. The reasons
 are:
 
-1. **Exception safety:** `make_unique` performs a single allocation. Expressions like
+1. **[Exception](/glossary/) safety:** `make_unique` performs a single allocation. Expressions like
    `f(unique_ptr<T>(new T), may_throw())` can leak if evaluation order causes `new T` to succeed but
    `may_throw()` throws before the `unique_ptr` is constructed.
-2. **No raw `new` exposure:** The `new` expression is hidden inside the factory, preventing
+2. **No raw `new` exposure:** The `new` expression is hidden inside the [factory](/glossary/), preventing
    accidental raw pointer use.
 
 ```cpp
@@ -101,10 +101,10 @@ This makes the ownership transfer visible at the call site.
 
 ## 2.4 Custom Deleters
 
-`std::unique_ptr<T, D>` accepts a second template parameter: the **deleter type** `D`. The deleter
+`std::unique_ptr<T, D>` accepts a second template [parameter](/glossary/): the **deleter type** `D`. The deleter
 is a callable invoked instead of `delete` when the `unique_ptr` is destroyed [N4950 §20.11.1.2].
 
-When the deleter is stateless (empty class, no captured data), the compiler applies **Empty Base
+When the deleter is stateless (empty [class](/glossary/), no captured data), the [compiler](/glossary/) applies **Empty Base
 Optimization (EBO)** and the deleter consumes zero bytes:
 
 ```cpp
@@ -127,7 +127,7 @@ void custom_deleter_demo() {
 }
 ```
 
-When the deleter captures state (a lambda with captures), its size is added:
+When the deleter captures [state](/glossary/) (a lambda with captures), its size is added:
 
 ```cpp
 #include <memory>
@@ -375,7 +375,7 @@ is the default (stateless) deleter [N4950 §20.11.1]. This enables the **pimpl (
 Implementation)** idiom: hide implementation details from the header, reducing compilation
 Dependencies.
 
-The key constraint: the destructor (or any function that calls `delete`) must be defined in the
+The key constraint: the destructor (or any [function](/glossary/) that calls `delete`) must be defined in the
 Source file where the type is complete. A default-declared destructor in the header will attempt to
 Generate the body at each call site, causing errors.
 
@@ -604,11 +604,11 @@ are transferring ownership to another mechanism (e.g., a C API that takes owners
 
 ## Intuition
 
-std::unique_ptr is a single-owner smart pointer -- like a house key that only one person holds. When that person leaves (the unique_ptr is destroyed), the house is demolished (the object is deleted). You cannot copy the key (copy semantics are deleted), but you can hand it to someone else (move semantics). make_unique is the safe factory that builds the house and hands you the key in one step, avoiding the dangerous gap where a raw pointer exists without ownership. The zero-cost abstraction means unique_ptr is as efficient as a raw pointer -- it adds safety without adding overhead.
+std::unique_ptr is a single-owner smart pointer -- like a house key that only one person holds. When that person leaves (the unique_ptr is destroyed), the house is demolished (the object is deleted). You cannot copy the key (copy semantics are deleted), but you can hand it to someone else (move semantics). make_unique is the safe factory that builds the house and hands you the key in one step, avoiding the dangerous gap where a raw pointer exists without ownership. The zero-cost [abstraction](/glossary/) means unique_ptr is as efficient as a raw pointer -- it adds safety without adding overhead.
 
 ## Intuition
 
-**`std::unique_ptr` is like a solo ownership contract:** Only one person can own the resource at a time. When you transfer ownership (move the pointer), the original owner no longer has access, like handing someone your car keys. You can't copy a unique pointer (no two people can have the same car keys), but you can move it (hand over the keys). The resource is freed automatically when the last owner goes out of scope, no manual `delete` needed.
+**`std::unique_ptr` is like a solo ownership contract:** Only one person can own the resource at a time. When you transfer ownership (move the pointer), the original owner no longer has access, like handing someone your car keys. You can't copy a unique pointer (no two people can have the same car keys), but you can move it (hand over the keys). The resource is freed automatically when the last owner goes out of [scope](/glossary/), no manual `delete` needed.
 
 **Why it matters:** `unique_ptr` is the default choice for heap-allocated objects. It has zero overhead compared to raw pointers (same size, same performance), but provides automatic cleanup and move semantics. Use it whenever you need heap allocation but don't need shared ownership. It's also the building block for `shared_ptr`the control block is managed by `unique_ptr` internally.
 
@@ -618,7 +618,7 @@ std::unique_ptr is a single-owner smart pointer -- like a house key that only on
 
 ### Using `unique_ptr` with Arrays Incorrectly
 
-`unique_ptr<T>` (singular) calls `delete`. Not `delete[]`. Using it with array-allocated memory is
+`unique_ptr<T>` (singular) calls `delete`. Not `delete[]`. Using it with [array](/glossary/)-allocated memory is
 Undefined behavior:
 
 ```cpp
@@ -661,7 +661,7 @@ int main() {
 
 ### Returning `unique_ptr` from Functions
 
-Returning `unique_ptr` by value does **not** require `std::move` at the return site. Named Return
+Returning `unique_ptr` by value does **not** require `std::move` at the [return](/glossary/) site. Named Return
 Value Optimization (NRVO) and implicit move semantics handle it:
 
 ```cpp

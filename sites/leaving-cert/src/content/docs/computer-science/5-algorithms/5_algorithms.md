@@ -23,8 +23,8 @@ categories:
 ## Computational Thinking
 
 Computational thinking is a problem-solving approach that involves breaking down complex problems,
-Identifying patterns, abstracting details, and designing algorithms. This topic covers
-Decomposition, pattern recognition, abstraction, algorithm design, finite state machines, and
+Identifying patterns, abstracting details, and designing [algorithms](/glossary/). This topic covers
+Decomposition, pattern recognition, [abstraction](/glossary/), algorithm design, finite state machines, and
 regular expressions.
 
 ## Four Pillars of Computational Thinking
@@ -71,7 +71,7 @@ Focusing on the essential features of a problem while ignoring irrelevant detail
 **Example (OL):** When modelling a traffic system, focus on the number of cars, speed, and traffic
 Lights, while ignoring the colour of the cars or the brand.
 
-**Example (HL):** In object-oriented programming, a `Vehicle` class abstracts common properties
+**Example (HL):** In object-oriented [programming](/glossary/), a `Vehicle` class abstracts common properties
 (wheels, speed, colour) while `Car`, `Bicycle` and `Truck` inherit and specialise these properties.
 
 ### Algorithm Design (OL/HL)
@@ -476,7 +476,7 @@ print(merge_sort(numbers))
 
 **Time complexity:** $O(n \log n)$ in all cases.
 
-**Proof sketch.** The recursion tree has $\log_2 n$ levels. At each level, a total of $n$ elements
+**Proof sketch.** The [recursion](/glossary/) tree has $\log_2 n$ levels. At each level, a total of $n$ elements
 Are merged. Total work: $n \times \log_2 n = O(n \log n)$. $\blacksquare$
 
 ## Divide and Conquer in Detail (HL)
@@ -862,7 +862,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - Big O notation and complexity analysis
-- searching algorithms (binary, linear)
+- searching algorithms ([binary](/glossary/), linear)
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming

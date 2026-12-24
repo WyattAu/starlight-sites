@@ -25,11 +25,11 @@ Equation $\partial^2 u/\partial x^2 = (1/v^2)\partial^2 u/\partial t^2$. Identif
 Meaning of each term and find the condition on $\omega$ and $k$.
 
 **3.** A wave packet in a dispersive medium has central angular frequency $\omega_0 = 10^{15}$ rad/s
-and bandwidth $\Delta\omega = 10^{12}$ rad/s. The group velocity dispersion is
+and bandwidth $\Delta\omega = 10^{12}$ rad/s. The group [velocity](/glossary/) dispersion is
 $\alpha = d^2\omega/dk^2 = 2.0 \times 10^6$ m$^2$/s. Estimate the time required for the packet To
 double in spatial width after travelling a distance of 1.0 m.
 
-**4.** The electric field of a plane wave is
+**4.** The [electric field](/glossary/) of a plane wave is
 $\mathbf{E} = (20\hat{\mathbf{x}} - 15\hat{\mathbf{y}})\cos(kz - \omega t)$ V/m in vacuum. Find the
 amplitude, the polarisation state (including the angle and handedness), and the time-averaged
 Intensity.
@@ -54,11 +54,11 @@ is the reflectance of the uncoated lens at normal incidence?
 
 **10.** A Michelson interferometer uses light from a sodium lamp ($\lambda = 589$ nm,
 $\Delta\lambda = 0.6$ nm). (a) If 1000 fringes are counted when one mirror moves, how far did it
-move? (b) Over what range of mirror displacement will interference fringes remain visible?
+move? (b) Over what range of mirror [displacement](/glossary/) will interference fringes remain visible?
 
 **11.** A Fabry-Perot etalon with $R = 0.85$ and plate separation $d = 0.50$ mm is illuminated at
 Normal incidence with $\lambda = 500$ nm. Calculate the finesse, the free spectral range (in Hz),
-And the resolving power. What is the minimum wavelength difference that can be resolved?
+And the resolving [power](/glossary/). What is the minimum wavelength difference that can be resolved?
 
 **12.** Monochromatic light of wavelength $\lambda = 633$ nm passes through a slit of width
 $a = 0.050$ mm onto a screen at distance $L = 3.0$ m. (a) Find the width of the central maximum. (b)

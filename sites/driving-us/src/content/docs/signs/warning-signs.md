@@ -13,11 +13,11 @@ sources:
 
 ## What Warning Signs Do
 
-Warning signs alert you to hazards **ahead**. Under the MUTCD they are
+[Warning signs](/glossary/) alert you to hazards **ahead**. Under the MUTCD they are
 yellow diamonds (or fluorescent yellow-green for pedestrians, bicycles,
 and schools), placed far enough before the hazard to let you react at
 highway speed. The correct test answer is almost always a change in
-speed or position, warning signs never grant right-of-way by
+speed or position, warning signs never grant [right-of-way](/glossary/) by
 themselves.
 
 ## Shape and Placement Rules
@@ -39,8 +39,8 @@ themselves.
 | Crossroad (+) | Intersection ahead | Scan, be ready to yield |
 | T-symbol | Road ends ahead | Prepare to turn |
 | Y-symbol | Side road joins | Watch for entering traffic |
-| Circular arrows | Roundabout ahead | Slow, yield to left |
-| Merge | Traffic merging from right | Adjust speed, open a gap |
+| Circular arrows | [Roundabout](/glossary/) ahead | Slow, yield to left |
+| Merge | Traffic [merging](/glossary/) from right | Adjust speed, open a gap |
 | Lane ends | Your lane merges away | Signal early, change lanes |
 | Two-way traffic | Divided highway ends | Keep right, expect oncoming |
 
@@ -72,13 +72,13 @@ themselves.
   pavement that stays slick.
 - **Bump/dip, rough road**: slow before, not during, the obstacle.
 - **Signal ahead**: prepare to stop; don't accelerate to beat it.
-- **Stop sign ahead**: a yield is not enough, the next stop is full.
+- **[Stop sign](/glossary/) ahead**: a yield is not enough, the next stop is full.
 
 ## How Warning Signs Are Tested
 
 State exams test warning signs in two styles: name-the-meaning
 (picture of a deer, answer "animal crossing ahead") and
-choose-the-action ("you see a merge sign, what should you do?",
+choose-the-action ("you see a [merge sign](/glossary/), what should you do?",
 adjust speed and position to let traffic enter). For the second style,
 memorize the *response*, not just the label. Signs with advisory speed
 plates always pair "slow to the advisory speed" answers with the

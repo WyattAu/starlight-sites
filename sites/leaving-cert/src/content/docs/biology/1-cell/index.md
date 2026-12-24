@@ -24,7 +24,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Work through index alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

@@ -54,7 +54,7 @@ first -- it is the foundation every later page uses -- or browse the
 
 Machine learning is the field of computer science that enables systems to learn from data and improve their performance without being explicitly programmed. It is the foundation of modern AI, from image recognition and natural language processing to recommendation systems and autonomous vehicles.
 
-Work through the Machine Learning sections in order, starting with Diagnostics and building toward Diagnostics, then check yourself with the practice problems for each topic. The guides cover the mathematical foundations, the major algorithm families, neural network architectures, and practical implementation techniques. Whether you are a student encountering machine learning for the first time, a software engineer adding ML capabilities to your applications, or a researcher exploring new frontiers, these resources provide the theory and practice you need.
+Work through the Machine Learning sections in order, starting with Diagnostics and building toward Diagnostics, then check yourself with the practice problems for each topic. The guides cover the mathematical foundations, the major [algorithm](/glossary/) families, [neural network](/glossary/) architectures, and practical implementation techniques. Whether you are a student encountering machine learning for the first time, a software engineer adding ML capabilities to your applications, or a researcher exploring new frontiers, these resources provide the theory and practice you need.
 
 ## Table of Contents
 
@@ -97,11 +97,11 @@ Machine learning requires a foundation in several mathematical and computational
 - **Linear Algebra**, vectors, matrices, eigenvalues, SVD; the language of ML
 - **Calculus**, derivatives, gradients, chain rule; essential for optimisation
 - **Probability and Statistics**, distributions, Bayes' theorem, hypothesis testing
-- **Optimisation**, gradient descent, convex optimisation, Lagrange multipliers
+- **Optimisation**, [gradient descent](/glossary/), convex optimisation, Lagrange multipliers
 
 ### Programming
 
-- **Python**, the dominant language for ML; NumPy, pandas, scikit-learn, PyTorch, TensorFlow
+- **Python**, the dominant language for ML; NumPy, pandas, [scikit-learn](/glossary/), [PyTorch](/glossary/), [TensorFlow](/glossary/)
 - **Data manipulation**, loading, cleaning, transforming, and visualising data
 - **Software engineering**, version control, testing, and deployment of ML models
 
@@ -125,10 +125,10 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 | Type | Description | Examples |
 | ------ | ------------- | ---------- |
-| Supervised Learning | Learn from labelled data | Classification, regression |
-| Unsupervised Learning | Find structure in unlabelled data | Clustering, dimensionality reduction |
-| Semi-Supervised Learning | Learn from partially labelled data | Self-training, co-training |
-| Reinforcement Learning | Learn through interaction with an environment | Game playing, robotics |
+| [Supervised Learning](/glossary/) | Learn from labelled data | Classification, regression |
+| [Unsupervised Learning](/glossary/) | Find structure in unlabelled data | Clustering, dimensionality reduction |
+| [Semi-Supervised Learning](/glossary/) | Learn from partially labelled data | Self-training, co-training |
+| [Reinforcement Learning](/glossary/) | Learn through interaction with an environment | Game playing, robotics |
 
 </div>
 
@@ -136,10 +136,10 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 1. **Data collection**, gather relevant, representative data
 2. **Data preprocessing**, clean, transform, and engineer features
-3. **Model selection**, choose an appropriate algorithm
-4. **Training**, fit the model to the training data
+3. **[Model](/glossary/) selection**, choose an appropriate algorithm
+4. **Training**, fit the model to the [training data](/glossary/)
 5. **Evaluation**, assess performance on held-out data
-6. **Hyperparameter tuning**, optimise model settings
+6. **[Hyperparameter](/glossary/) tuning**, optimise model settings
 7. **Deployment**, put the model into production
 8. **Monitoring**, track performance over time
 
@@ -147,7 +147,7 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 The fundamental challenge in machine learning:
 
-- **Bias**, error from overly simplistic assumptions (underfitting)
+- **[Bias](/glossary/)**, error from overly simplistic assumptions (underfitting)
 - **Variance**, error from sensitivity to training data fluctuations (overfitting)
 - **Irreducible error**, noise inherent in the data
 
@@ -167,12 +167,12 @@ Classification predicts discrete labels. The model learns a decision boundary th
 
 **Key algorithms:**
 
-- **Logistic Regression**, linear model for binary classification
-- **Decision Trees**, hierarchical splitting based on feature values
+- **[Logistic Regression](/glossary/)**, linear model for binary classification
+- **Decision Trees**, hierarchical splitting based on [feature](/glossary/) values
 - **Random Forests**, ensemble of decision trees
 - **Support Vector Machines (SVM)**, maximum-margin classifiers
 - **k-Nearest Neighbours (k-NN)**, instance-based learning
-- **Naive Bayes**, probabilistic classifier based on Bayes' theorem
+- **[Naive Bayes](/glossary/)**, probabilistic classifier based on Bayes' theorem
 - **Neural Networks**, universal function approximators
 
 ### Regression
@@ -181,21 +181,21 @@ Regression predicts continuous values. The model learns a function that maps inp
 
 **Key algorithms:**
 
-- **Linear Regression**, modelling linear relationships
+- **[Linear Regression](/glossary/)**, modelling linear relationships
 - **Polynomial Regression**, extending linear models to non-linear relationships
 - **Ridge and Lasso Regression**, regularised linear models
 - **Support Vector Regression**, SVM adapted for regression
-- **Gradient Boosting**, sequential ensemble of weak learners
+- **[Gradient Boosting](/glossary/)**, sequential ensemble of weak learners
 
 ### Regularisation
 
 Regularisation prevents overfitting by penalising model complexity:
 
-- **L1 (Lasso)**, adds absolute value of coefficients to the loss function; promotes sparsity
+- **L1 (Lasso)**, adds absolute value of coefficients to the [loss function](/glossary/); promotes sparsity
 - **L2 (Ridge)**, adds squared magnitude of coefficients; shrinks all coefficients
-- **Elastic Net**, combines L1 and L2
-- **Dropout**, randomly deactivates neurons during training (neural networks)
-- **Early stopping**, halt training when validation performance degrades
+- **[Elastic Net](/glossary/)**, combines L1 and L2
+- **[Dropout](/glossary/)**, randomly deactivates neurons during training (neural networks)
+- **[Early stopping](/glossary/)**, halt training when validation performance degrades
 
 ---
 
@@ -210,8 +210,8 @@ Clustering groups similar data points together.
 **Key algorithms:**
 
 - **k-Means**, partition data into k clusters by minimising within-cluster variance
-- **Hierarchical Clustering**, build a tree of nested clusters
-- **DBSCAN**, density-based clustering; finds clusters of arbitrary shape
+- **[Hierarchical Clustering](/glossary/)**, build a tree of nested clusters
+- **[DBSCAN](/glossary/)**, density-based clustering; finds clusters of arbitrary shape
 - **Gaussian Mixture Models (GMM)**, probabilistic clustering with soft assignments
 - **Mean Shift**, mode-seeking algorithm; no need to specify number of clusters
 
@@ -221,15 +221,15 @@ Dimensionality reduction projects high-dimensional data to lower dimensions whil
 
 **Key algorithms:**
 
-- **Principal Component Analysis (PCA)**, linear projection to orthogonal axes of maximum variance
-- **t-SNE**, non-linear projection for visualisation
+- **[Principal Component Analysis (PCA)](/glossary/)**, linear projection to orthogonal axes of maximum variance
+- **[t-SNE](/glossary/)**, non-linear projection for visualisation
 - **UMAP**, uniform manifold approximation; faster and better preservation of global structure
 - **Autoencoders**, neural network-based dimensionality reduction
 - **Independent Component Analysis (ICA)**, separating mixed signals
 
 ### Anomaly Detection
 
-Anomaly detection identifies unusual data points that deviate from normal patterns.
+[Anomaly detection](/glossary/) identifies unusual data points that deviate from normal patterns.
 
 - **Isolation Forest**, isolates anomalies by random partitioning
 - **One-Class SVM**, learns a boundary around normal data
@@ -240,12 +240,12 @@ Anomaly detection identifies unusual data points that deviate from normal patter
 
 ## Neural Networks and Deep Learning
 
-Neural networks are computational models inspired by the human brain. Deep learning uses networks with many layers to learn hierarchical representations of data.
+Neural networks are computational models inspired by the human brain. [Deep learning](/glossary/) uses networks with many layers to learn hierarchical representations of data.
 
 ### Neural Network Fundamentals
 
-- **Neuron**, computes a weighted sum of inputs, applies an activation function
-- **Layer**, a collection of neurons; fully connected, convolutional, or recurrent
+- **Neuron**, computes a weighted sum of inputs, applies an [activation function](/glossary/)
+- **[Layer](/glossary/)**, a collection of neurons; fully connected, convolutional, or recurrent
 - **Activation functions**, ReLU, sigmoid, tanh, softmax, GELU
 - **Loss function**, measures prediction error; cross-entropy, MSE, MAE
 - **Optimiser**, updates weights to minimise loss; SGD, Adam, AdamW
@@ -254,9 +254,9 @@ Neural networks are computational models inspired by the human brain. Deep learn
 
 The simplest neural network architecture. Data flows in one direction from input to output.
 
-- **Input layer**, receives features
+- **[Input layer](/glossary/)**, receives features
 - **Hidden layers**, transform features through learned weights
-- **Output layer**, produces predictions
+- **[Output layer](/glossary/)**, produces predictions
 
 ### Convolutional Neural Networks (CNNs)
 
@@ -268,7 +268,7 @@ CNNs are designed for grid-structured data (images, video). They learn spatial h
 - **Pooling layers**, downsample feature maps (max pooling, average pooling)
 - **Fully connected layers**, combine features for final prediction
 
-**Architectures:** LeNet, AlexNet, VGG, ResNet, EfficientNet, Vision Transformer (ViT)
+**Architectures:** LeNet, AlexNet, VGG, ResNet, EfficientNet, Vision [Transformer](/glossary/) (ViT)
 
 ### Recurrent Neural Networks (RNNs)
 
@@ -280,16 +280,16 @@ RNNs process sequential data by maintaining hidden state across time steps.
 
 ### Transformers
 
-Transformers have replaced RNNs for most sequence tasks. They use self-attention to process entire sequences in parallel.
+Transformers have replaced RNNs for most sequence tasks. They use [self-attention](/glossary/) to process entire sequences in parallel.
 
 **Key components:**
 
 - **Self-attention**, each position attends to all other positions
-- **Multi-head attention**, multiple parallel attention mechanisms
-- **Positional encoding**, injects sequence order information
+- **[Multi-head attention](/glossary/)**, multiple parallel attention mechanisms
+- **[Positional encoding](/glossary/)**, injects sequence order information
 - **Layer normalisation**, stabilises training
 
-**Architectures:** BERT, GPT, T5, Vision Transformer, Whisper
+**Architectures:** [BERT](/glossary/), GPT, T5, Vision Transformer, Whisper
 
 ### Generative Models
 
@@ -314,12 +314,12 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 
 | Metric | Description | When to Use |
 | -------- | ------------- | ------------- |
-| Accuracy | Fraction of correct predictions | Balanced classes |
-| Precision | True positives / (true + false positives) | Cost of false positives is high |
+| [Accuracy](/glossary/) | Fraction of correct predictions | Balanced classes |
+| [Precision](/glossary/) | True positives / (true + false positives) | Cost of false positives is high |
 | Recall | True positives / (true + false negatives) | Cost of false negatives is high |
-| F1 Score | Harmonic mean of precision and recall | Imbalanced classes |
-| AUC-ROC | Area under ROC curve | Ranking quality |
-| Log Loss | Probabilistic classification quality | Probabilistic outputs |
+| [F1 Score](/glossary/) | Harmonic mean of precision and recall | Imbalanced classes |
+| AUC-ROC | Area under [ROC curve](/glossary/) | Ranking quality |
+| [Log Loss](/glossary/) | Probabilistic classification quality | Probabilistic outputs |
 
 </div>
 
@@ -339,14 +339,14 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 ### Validation Strategies
 
 - **Hold-out set**, split data into train/validation/test
-- **k-Fold Cross-Validation**, rotate through k folds as validation
+- **k-Fold [Cross-Validation](/glossary/)**, rotate through k folds as validation
 - **Stratified k-Fold**, preserves class distribution in each fold
 - **Leave-One-Out**, each sample is a validation set; computationally expensive
 - **Time series split**, respect temporal order; no future data in training
 
 ### Hyperparameter Tuning
 
-- **Grid Search**, exhaustive search over parameter grid
+- **Grid Search**, exhaustive search over [parameter](/glossary/) grid
 - **Random Search**, sample random combinations; often more efficient
 - **Bayesian Optimisation**, model the objective function and select promising parameters
 - **Early stopping**, halt unpromising runs early
@@ -357,10 +357,10 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 
 ### Transfer Learning
 
-Transfer learning uses a model pre-trained on one task as the starting point for a different task. It is the foundation of modern deep learning, most practical applications use pre-trained models.
+[Transfer learning](/glossary/) uses a model pre-trained on one task as the starting point for a different task. It is the foundation of modern deep learning, most practical applications use pre-trained models.
 
 - **Feature extraction**, freeze pre-trained layers; train only the head
-- **Fine-tuning**, update all layers with a small learning rate
+- **Fine-tuning**, update all layers with a small [learning rate](/glossary/)
 - **Domain adaptation**, adjust a model trained on one domain to work on another
 
 ### Reinforcement Learning
@@ -393,9 +393,9 @@ NLP enables machines to understand, generate, and translate human language.
 
 Computer vision enables machines to interpret visual information.
 
-- **Image classification**, assigning labels to images
-- **Object detection**, localising and classifying objects
-- **Semantic segmentation**, classifying each pixel
+- **[Image classification](/glossary/)**, assigning labels to images
+- **[Object detection](/glossary/)**, localising and classifying objects
+- **[Semantic segmentation](/glossary/)**, classifying each pixel
 - **Instance segmentation**, distinguishing individual object instances
 - **Image generation**, creating new images from text or noise
 
@@ -423,14 +423,14 @@ Computer vision enables machines to interpret visual information.
 - **Data cleaning**, handle missing values, outliers, and inconsistencies
 - **Feature engineering**, create informative features from raw data
 - **Feature scaling**, normalise or standardise features
-- **Data augmentation**, artificially increase training data diversity
+- **[Data augmentation](/glossary/)**, artificially increase training data diversity
 - **Class balancing**, oversample minority classes or undersample majority classes
 
 ### MLOps
 
-- **Experiment tracking**, MLflow, Weights & Biases, TensorBoard
+- **Experiment tracking**, [MLflow](/glossary/), Weights & Biases, TensorBoard
 - **Model versioning**, track model versions and their performance
-- **Model serving**, deploy models as APIs (TorchServe, TensorFlow Serving, Triton)
+- **[Model serving](/glossary/)**, deploy models as APIs (TorchServe, TensorFlow Serving, Triton)
 - **A/B testing**, compare model performance in production
 - **Monitoring**, detect data drift and model degradation
 
@@ -443,7 +443,7 @@ Machine learning connects to many areas of mathematics and computer science:
 - **[Mathematics](https://mathematics.wyattau.com/hub)**, linear algebra, probability, and optimisation foundations
 - **[Physics](https://physics.wyattau.com/hub)**, statistical mechanics informs probabilistic models
 - **[Python](https://python.wyattau.com/hub)**, the primary language for ML implementation
-- **[Developer Tools](https://tools.wyattau.com/hub)**, CI/CD and MLOps tooling
+- **[Developer Tools](https://tools.wyattau.com/hub)**, CI/CD and [MLOps](/glossary/) tooling
 - **[Databases](https://databases.wyattau.com/hub)**, data storage and retrieval for ML pipelines
 - **[Linux Administration](https://linux.wyattau.com/hub)**, GPU server setup and management
 

@@ -141,7 +141,7 @@ $$
 **Principal maxima:** $d\sin\theta = m\lambda$ ($m = 0, \pm 1, \pm 2, \ldots$).
 
 The angular width of a principal maximum is $\Delta\theta = \lambda/(Nd\cos\theta)$. The **resolving
-power** of a grating is:
+[power](/glossary/)** of a grating is:
 
 $$
 R = \frac{\lambda}{\Delta\lambda} = mN

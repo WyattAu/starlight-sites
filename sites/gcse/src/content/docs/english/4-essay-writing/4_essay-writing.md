@@ -42,12 +42,12 @@ following:
 
 **Question:** "Explore how Shakespeare presents ambition in _Macbeth_."
 
-Shakespeare presents ambition as a destructive force that corrodes the moral and psychological
+Shakespeare presents ambition as a destructive [force](/glossary/) that corrodes the moral and psychological
 Fabric of the individual. Through the progressive deterioration of Macbeth's character -- from a
 Valiant soldier who initially recoils from the prospect of murder to a tyrant who orders the
 slaughter of women and children -- Shakespeare demonstrates how the desire for power, once awakened,
 Becomes an insatiable compulsion that destroys everything it touches. This essay will examine how
-Shakespeare uses the imagery of blood and darkness, the structure of Macbeth's soliloquies, and the
+Shakespeare uses the [imagery](/glossary/) of blood and darkness, the structure of Macbeth's soliloquies, and the
 contrast between Macbeth and Banquo to develop this vision of ambition as both alluring and
 Annihilating.
 
@@ -83,11 +83,11 @@ The most widely used paragraph structure for GCSE English Literature:
 
 <div class="table-wrap">
 
-| Element            | Function                                         | Example                                                                                                                                                                                                                                                                                             |
+| [Element](/glossary/)            | Function                                         | Example                                                                                                                                                                                                                                                                                             |
 | ------------------ | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **P** -- Point     | Topic sentence stating the argument              | "Shakespeare presents ambition as a force that isolates the individual from society."                                                                                                                                                                                                               |
 | **E** -- Evidence  | Precise quotation from the text                  | "O, full of scorpions is my mind, dear wife!" (3.2)                                                                                                                                                                                                                                                 |
-| **T** -- Technique | Identification of the literary technique         | Shakespeare uses an extended metaphor comparing Macbeth's mind to a container of scorpions                                                                                                                                                                                                          |
+| **T** -- Technique | Identification of the literary technique         | Shakespeare uses an extended [metaphor](/glossary/) comparing Macbeth's mind to a container of scorpions                                                                                                                                                                                                          |
 | **A** -- Analysis  | Explanation of how the technique creates meaning | The metaphor suggests that Macbeth's thoughts have become a source of self-torment; the scorpions are both real (his anxiety) and self-generated (his guilt). The address to Lady Macbeth -- "dear wife" -- reveals his need for her support, even as his ambition has driven a wedge between them. |
 | **L** -- Link      | Connection back to the thesis or question        | This image of internal torment reinforces Shakespeare's presentation of ambition as a force that turns the individual against themselves.                                                                                                                                                           |
 
@@ -141,7 +141,7 @@ consistent, logical, and well-supported with evidence.
 ### 3.1 Analytical Essays
 
 An analytical essay breaks down a text into its component parts -- language, structure, form,
-Character, theme -- and explains how those parts work together to create meaning. Most GCSE English
+Character, [theme](/glossary/) -- and explains how those parts work together to create meaning. Most GCSE English
 Literature questions require analytical essays. The key is to explain _how_ the text produces its
 effects, not merely _what_ those effects are.
 
@@ -196,7 +196,7 @@ Argument.
 
 Both Owen's "Dulce et Decorum Est" and Hughes's "Bayonet Charge" present war as a dehumanising
 Experience that strips soldiers of their individuality. Owen describes the gas victim as
-"flound'ring like a man in fire or lime," the simile reducing the soldier to a generic figure of
+"flound'ring like a man in fire or lime," the [simile](/glossary/) reducing the soldier to a generic figure of
 suffering; the word "flound'ring" suggests both physical helplessness and the loss of coordination
 and agency. Similarly, Hughes describes the soldier in "Bayonet Charge" as caught in "cold
 Clockwork," an extended metaphor that reduces him to a component of a mechanical system. However,
@@ -233,7 +233,7 @@ An embedded quotation is integrated into the grammatical structure of the writer
 This is the preferred method for GCSE because it creates a more fluid, professional style.
 
 **Less effective (quotation sandwich):** Stevenson uses imagery of fog. He writes, "a great
-Chocolate-coloured pall lowered over heaven." This suggests the oppressive atmosphere of London.
+Chocolate-coloured pall lowered over heaven." This suggests the oppressive [atmosphere](/glossary/) of London.
 
 **More effective (embedded quotation):** Stevenson creates an oppressive atmosphere through the
 Image of "a great chocolate-coloured pall" that "lowered over heaven," the metaphorical language
@@ -299,7 +299,7 @@ world War, when the British electorate had just voted in a Labour government com
 creation of the welfare state. Priestley, a committed socialist, intended the play as a contribution
 to the post-war debate about the kind of society Britain should become. By setting the play in 1912
 -- before the First World War, before the Russian Revolution, before the Labour Party became a
-Significant political force -- Priestley creates dramatic irony: the audience of 1945 knows the
+Significant political force -- Priestley creates [dramatic irony](/glossary/): the audience of 1945 knows the
 catastrophic consequences of the attitudes that the Birlings express with such confidence, and the
 inspector's message reads as both a warning from the past and a call to action in the present.
 
@@ -315,7 +315,7 @@ address AO1 effectively:
 - Answer the question directly. Do not write about the text ; write about the specific aspect the
   question asks about.
 - Maintain a coherent argument throughout the essay. Each paragraph should contribute to the thesis.
-- Use appropriate literary terminology accurately (metaphor, imagery, enjambment, dramatic irony,
+- Use appropriate literary terminology accurately (metaphor, imagery, [enjambment](/glossary/), dramatic [irony](/glossary/),
   etc.).
 - Write and correctly. Spelling, punctuation, and grammar matter.
 
@@ -351,7 +351,7 @@ Extended essays under timed conditions.
 
 ### 8.1 General Principles
 
-- **Read the paper carefully before you begin.** Identify which questions you will answer and in
+- **Read the [paper](/glossary/) carefully before you begin.** Identify which questions you will answer and in
   what order.
 - **Allocate time proportionally to marks.** If a question is worth 34 marks and the paper is 1 hour
   45 minutes, allocate approximately 35 minutes to that question.
@@ -503,9 +503,9 @@ in the divine right of kings and the Great Chain of Being. Macbeth's regicide is
 political act but a sacrilege that disrupts the cosmic order, symbolised by the unnatural events
 that follow Duncan's murder: "Tis unnatural, / Even like the deed that's done. On Tuesday last, / A
 Falcon, towering in her pride of place, / Was by a mousing owl hawked at and killed" (2.4). The
-image of the owl killing the falcon -- a creature of prey killed by a creature normally below it in
+image of the owl killing the falcon -- a creature of [prey](/glossary/) killed by a creature normally below it in
 the natural hierarchy -- mirrors Macbeth's violation of the social and cosmic order. For a Jacobean
-Audience, who had witnessed the Gunpowder Plot of 1605, this association between political treason
+Audience, who had witnessed the Gunpowder [Plot](/glossary/) of 1605, this association between political treason
 and cosmic disorder would have been immediately resonant and politically charged.
 
 [**Paragraph 4: introduces Banquo as a structural contrast.**]
@@ -594,13 +594,13 @@ english literature, including key terminology, approaches, and critical perspect
 **Key concepts include:**
 
 - close textual analysis
-- narrative voice and perspective
+- [narrative voice](/glossary/) and perspective
 - characterisation and motivation
 - thematic development
 - contextual and critical interpretation
 
 Developing a precise analytical vocabulary and practising close reading are essential for strong
-performance in this area.
+performance in this [area](/glossary/).
 
 ## See Also
 

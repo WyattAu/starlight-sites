@@ -20,7 +20,7 @@ description: "This document covers the IB History prescribed subject on Authorit
 
 ## Authoritarian States (20th Century)
 
-This document covers the IB History prescribed subject on Authoritarian States for Paper 2. It
+This document covers the IB [History](/glossary/) prescribed subject on Authoritarian States for Paper 2. It
 examines three case studies, Nazi Germany, Fascist Italy, and the Stalinist USSR, analysing the
 conditions that facilitated their emergence, the methods used to establish and maintain power, and
 the policies pursued by each regime. Comparative analysis and historiographical perspectives are

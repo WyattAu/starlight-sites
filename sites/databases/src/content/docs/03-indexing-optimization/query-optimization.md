@@ -19,7 +19,7 @@ description: "Study notes for Query Optimization with worked examples, practice 
 ### Rule-Based vs Cost-Based Optimization
 
 **Rule-Based Optimizer (RBO):** Uses a fixed set of heuristics to transform queries. Access paths
-Are chosen based on rules like "use an index if available" and "avoid full table scans." RBO does
+Are chosen based on rules like "use an [index](/glossary/) if available" and "avoid full table scans." RBO does
 not consider data distribution, row counts, or I/O costs. Oracle deprecated RBO in Oracle 10g.
 
 **Cost-Based Optimizer (CBO):** Estimates the cost of alternative execution plans using statistics
@@ -42,7 +42,7 @@ flowchart TD
     H --> I[Executor]
 ```
 
-The PostgreSQL optimizer uses a **dynamic programming** approach: it explores join orderings and
+The PostgreSQL optimizer uses a **dynamic programming** approach: it explores [join](/glossary/) orderings and
 Access paths, estimating costs based on:
 
 - `seq_page_cost`: cost of a sequential disk page fetch (default 1.0)
@@ -132,7 +132,7 @@ SELECT * FROM pg_stats_ext WHERE tablename = 'orders';
 
 | Statistic Type | Captures                              | Use Case                               |
 | -------------- | ------------------------------------- | -------------------------------------- |
-| `ndistinct`    | Distinct count of column combinations | GROUP BY multiple columns              |
+| `ndistinct`    | Distinct count of column combinations | [GROUP BY](/glossary/) multiple columns              |
 | `dependencies` | Functional dependencies               | WHERE a = 1 AND b = 2 (b depends on a) |
 | `mcv`          | Most common value combinations        | Multi-column filter selectivity        |
 
@@ -237,7 +237,7 @@ WHERE o.customer_id IN (
 );
 ```
 
-PostgreSQL may rewrite correlated subqueries as joins (subquery flattening or "pull-up"), but this
+PostgreSQL may rewrite correlated subqueries as joins ([subquery](/glossary/) flattening or "pull-up"), but this
 Depends on the specific query shape. Use `EXPLAIN` to verify.
 
 ### Semi-Join
@@ -320,7 +320,7 @@ SELECT * FROM large_a JOIN large_b ON a.id = b.id;
 | ------------------------------ | --------------- | ------------------------------------------ |
 | Full table scan on large table | Yes             | Work distributed across workers            |
 | Aggregates on large tables     | Yes             | Partial aggregates combined at coordinator |
-| Index scan with few rows       | No              | Coordination overhead exceeds scan cost    |
+| [Index scan](/glossary/) with few rows       | No              | Coordination overhead exceeds scan cost    |
 | Foreign data wrapper queries   | No              | FDW does not support parallel execution    |
 | Queries returning few rows     | No              | Gather overhead exceeds benefit            |
 
@@ -332,7 +332,7 @@ you risk OOM.
 
 ## Covering Indexes
 
-A covering index contains all columns needed by the query, enabling an **index-only scan** that
+A [covering index](/glossary/) contains all columns needed by the query, enabling an **index-only scan** that
 Reads the index without touching the heap (table data):
 
 ```sql
@@ -374,7 +374,7 @@ Accurate.
 
 ## Partial Indexes and Conditional Indexes
 
-A partial index only indexes rows that match a `WHERE` clause:
+A [partial index](/glossary/) only indexes rows that match a `WHERE` clause:
 
 ```sql
 -- Index only unshipped orders (smaller, faster)
@@ -535,7 +535,7 @@ server_idle_timeout = 600
 | Mode          | Behavior                                           | Best For                               |
 | ------------- | -------------------------------------------------- | -------------------------------------- |
 | `session`     | Connection assigned to client for entire session   | Applications using SET/ advisory locks |
-| `transaction` | Connection returned to pool after each transaction | Most web applications (default choice) |
+| `transaction` | Connection returned to pool after each [transaction](/glossary/) | Most web applications (default choice) |
 | `statement`   | Connection returned to pool after each statement   | Very high concurrency, stateless       |
 
 </div>
@@ -584,7 +584,7 @@ SET plan_cache_mode = auto;
 :::
 
 :::note
-Transactions. Use the `prepared_statements` option or driver-side prepared statement emulation.
+Transactions. Use the `prepared_statements` option or driver-side [prepared statement](/glossary/) emulation.
 
 ## Auto-Vacuum Tuning
 
@@ -740,7 +740,7 @@ CREATE INDEX idx_orders_created_date ON orders ((DATE(created_at)));
 
 ## Intuition
 
-Query optimization is like planning a route through a city. You can take the highway, the back roads, or a combination. The highway is fast but may have traffic; the back roads are slow but predictable. The query planner chooses the route based on distance, traffic, and road conditions. When the planner's information is stale, it chooses the wrong route and your query takes the scenic path.
+[Query optimization](/glossary/) is like planning a route through a city. You can take the highway, the back roads, or a combination. The highway is fast but may have traffic; the back roads are slow but predictable. The query planner chooses the route based on distance, traffic, and road conditions. When the planner's information is stale, it chooses the wrong route and your query takes the scenic path.
 
 Statistics are the weather report for your query planner. Without accurate statistics, the planner is navigating blind. A column with ten distinct values and a column with a million distinct values require different strategies. If the planner thinks there are ten values when there are actually a million, it will choose the wrong index and the wrong join strategy. Running ANALYZE regularly is like checking the weather before you leave the house.
 
@@ -776,7 +776,7 @@ EXPLAIN (ANALYZE, BUFFERS) SELECT ...;
 
 ### Not Using CONCURRENTLY for Index Creation
 
-`CREATE INDEX` acquires an `ACCESS EXCLUSIVE` lock, blocking all reads and writes. On a production
+`CREATE INDEX` acquires an `ACCESS EXCLUSIVE` [lock](/glossary/), blocking all reads and writes. On a production
 Table, this means downtime:
 
 ```sql
@@ -921,7 +921,7 @@ CREATE INDEX idx_docs_body_gist ON documents USING GiST (body gist_trgm_ops);
 
 ### Constraint-Based Pruning
 
-PostgreSQL prunes partitions at plan time using the query's WHERE clause against the partition
+PostgreSQL prunes partitions at plan time using the query's WHERE clause against the [partition](/glossary/)
 Bounds:
 
 ```sql
@@ -971,9 +971,9 @@ Tables.
 
 | Column Pattern                          | Recommended statistics_target | Reason                                        |
 | --------------------------------------- | ----------------------------- | --------------------------------------------- |
-| Boolean (low cardinality)               | 100 (default)                 | Few distinct values, MCV covers all           |
+| Boolean (low [cardinality](/glossary/))               | 100 (default)                 | Few distinct values, MCV covers all           |
 | Status enum (5-20 values)               | 200                           | MCV needs to capture all values               |
-| Foreign key (many distinct values)      | 100-200                       | Histogram is more important                   |
+| [Foreign key](/glossary/) (many distinct values)      | 100-200                       | Histogram is more important                   |
 | Skewed distribution (power law)         | 500-1000                      | More histogram buckets for accuracy           |
 | Column used in JOINs                    | 200-500                       | Join cardinality estimates matter             |
 | Column used in WHERE with range queries | 200-500                       | Histogram boundaries affect range selectivity |
@@ -1000,8 +1000,8 @@ FROM pg_stats WHERE tablename = 'orders';
 
 - [Indexing and Optimization](/03-indexing-optimization/indexing/) - How B-tree, GIN, and BRIN indexes affect the cost model and plan selection
 - [PostgreSQL Advanced](/05-nosql/postgresql-advanced/) - How pg_stat_statements and auto_explain identify optimization opportunities
-- [Database Design](/06-database-design/database-design/) - How schema design choices influence query execution plans
-- [Transactions and Concurrency](/04-transactions/transactions/) - How isolation levels affect parallel query execution and join strategies
+- [Database Design](/06-database-design/database-design/) - How [schema](/glossary/) design choices influence query execution plans
+- [Transactions and Concurrency](/04-transactions/transactions/) - How [isolation](/glossary/) levels affect parallel query execution and join strategies
 
 ## Worked Examples
 

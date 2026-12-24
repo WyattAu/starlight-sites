@@ -17,11 +17,11 @@ description: "Abnormal psychology is the HL extension unit in IB Psychology. It 
 
 ## Abnormal Psychology
 
-Abnormal psychology is the HL extension unit in IB Psychology. It examines how psychological
+Abnormal [psychology](/glossary/) is the HL extension unit in IB Psychology. It examines how psychological
 disorders are defined, classified, and explained, integrating the biological, cognitive, and
 sociocultural levels of analysis. Students must understand competing explanations for specific
 disorders and critically evaluate the treatments derived from each approach. This unit draws heavily
-on material from the three core levels of analysis, making it an ideal topic for demonstrating
+on material from the three [core](/glossary/) levels of analysis, making it an ideal topic for demonstrating
 integrative thinking.
 
 The strength of the abnormal psychology unit lies in its explicit requirement to apply all three

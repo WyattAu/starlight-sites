@@ -21,8 +21,8 @@ categories:
 
 ## The `noexcept` Specifier
 
-Since C++17, `noexcept` is part of the **function type system** [N4950 §14.5.1]. This has
-Significant implications for overload resolution, optimization, and exception safety guarantees.
+Since C++17, `noexcept` is part of the **[function](/glossary/) type system** [N4950 §14.5.1]. This has
+Significant implications for overload resolution, optimization, and [exception](/glossary/) safety guarantees.
 
 ## 3.1 `noexcept` as Part of the Function Type
 
@@ -49,7 +49,7 @@ int main() {
 }
 ```
 
-A `noexcept` function pointer can be initialized with a non-`noexcept` function pointer (implicit
+A `noexcept` function [pointer](/glossary/) can be initialized with a non-`noexcept` function pointer (implicit
 Conversion), but not vice versa:
 
 ```cpp
@@ -75,7 +75,7 @@ int main() {
 ## 3.2 `std::move_if_noexcept`
 
 The standard library uses `std::move_if_noexcept` to provide the strong exception safety guarantee
-during reallocation [N4950 §20.2.4]. If an element"s move constructor might throw, the library falls
+during reallocation [N4950 §20.2.4]. If an element"s move [constructor](/glossary/) might throw, the library falls
 Back to copying:
 
 $$
@@ -130,7 +130,7 @@ int main() {
 
 ## 3.3 `noexcept` and Optimization
 
-Marking a function `noexcept` gives the compiler permission to:
+Marking a function `noexcept` gives the [compiler](/glossary/) permission to:
 
 1. **Omit unwind tables** for that function on some platforms.
 2. **Assume non-throwing** when inlining. Enabling optimizations that would otherwise be invalid if
@@ -170,7 +170,7 @@ int main() {
 ## 3.4 `noexcept(false)`Explicit Opt-Out
 
 The default for destructors is `noexcept(true)` since C++11 [N4950 §14.5.3]. Use `noexcept(false)`
-Only when absolutely necessary (and the "destructor must never throw" rule still applies, see
+Only when absolutely necessary (and the "[destructor](/glossary/) must never throw" rule still applies, see
 below).
 
 ```cpp
@@ -345,7 +345,7 @@ int main() {
 }
 ```
 
-The relevant type traits for querying noexcept properties:
+The relevant type traits for querying [noexcept](/glossary/) properties:
 
 <div class="table-wrap">
 
@@ -435,7 +435,7 @@ int main() {
 
 **Why it matters:** noexcept helps the compiler generate better code and makes it clear which functions can be trusted not to throw.
 
-**The key insight:** Move constructors should be noexcept whenever possible, it enables better performance in containers like std::vector.
+**The key insight:** Move constructors should be noexcept whenever possible, it enables better performance in containers like std::[vector](/glossary/).
 
 ## Common Pitfalls
 
@@ -461,7 +461,7 @@ void dangerous() noexcept {
 
 Move constructors and move assignment operators should almost always be `noexcept`. If they are not,
 `std::vector` and other containers will fall back to copying instead of moving during reallocation,
-Defeating the purpose of move semantics:
+Defeating the purpose of [move semantics](/glossary/):
 
 ```cpp
 #include <iostream>
@@ -523,7 +523,7 @@ int main() {
 ### 4. `noexcept(false)` on Destructors
 
 Marking a destructor `noexcept(false)` does not make it safe to throw from. If a destructor throws
-during stack unwinding (while another exception is active), `std::terminate()` is called regardless
+during [stack](/glossary/) unwinding (while another exception is active), `std::terminate()` is called regardless
 of the `noexcept` specification [N4950 §14.7]. The only safe use of `noexcept(false)` on a
 Destructor is when you want to catch and handle exceptions thrown by member destructors:
 

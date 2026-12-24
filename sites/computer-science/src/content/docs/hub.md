@@ -22,7 +22,7 @@ Algorithms are the step-by-step procedures that solve computational problems. Th
 
 ### Sorting and Searching
 
-Sorting algorithms, quicksort, mergesort, heapsort, and radix sort, illustrate fundamental design paradigms including divide-and-conquer, priority queues, and comparison-based lower bounds. Searching algorithms, binary search, hash-based lookup, and tree traversal, demonstrate how data organisation affects access time.
+Sorting algorithms, quicksort, mergesort, heapsort, and radix sort, illustrate fundamental design paradigms including divide-and-conquer, priority queues, and comparison-based lower bounds. Searching algorithms, [binary search](/glossary/), hash-based lookup, and [tree](/glossary/) traversal, demonstrate how data organisation affects access time.
 
 Key concepts include:
 
@@ -35,15 +35,15 @@ Key concepts include:
 
 Graphs model relationships between entities. Graph algorithms solve problems in networking, scheduling, social analysis, and geographic systems. Core algorithms include:
 
-- **Breadth-first search (BFS)** and **depth-first search (DFS)** for traversal and connectivity
-- **Dijkstra's algorithm** and **Bellman-Ford** for shortest paths
+- **[Breadth-first search (BFS)](/glossary/)** and **[depth-first search (DFS)](/glossary/)** for traversal and connectivity
+- **Dijkstra's [algorithm](/glossary/)** and **Bellman-Ford** for shortest paths
 - **Minimum spanning trees** using Kruskal's and Prim's algorithms
 - **Topological sorting** for directed acyclic graphs
 - **Network flow** using the Ford-Fulkerson method and max-flow min-cut theorem
 
 ### Dynamic Programming
 
-Dynamic programming solves problems by breaking them into overlapping subproblems and combining their solutions. It is one of the most powerful algorithmic techniques, applicable to optimisation, counting, and sequence analysis problems.
+[Dynamic programming](/glossary/) solves problems by breaking them into overlapping subproblems and combining their solutions. It is one of the most powerful algorithmic techniques, applicable to optimisation, counting, and sequence analysis problems.
 
 Key principles include:
 
@@ -58,13 +58,13 @@ Greedy algorithms make locally optimal choices at each step. They work when the 
 
 ### Complexity and Lower Bounds
 
-Understanding algorithm efficiency requires knowledge of complexity theory. You will analyse time and space complexity using Big-O, Big-Omega, and Big-Theta notation, and prove lower bounds for comparison-based algorithms.
+Understanding algorithm efficiency requires knowledge of [complexity](/glossary/) theory. You will analyse time and space complexity using Big-O, Big-Omega, and Big-Theta notation, and prove lower bounds for comparison-based algorithms.
 
 Read the full guide: [Algorithms Study Guide](/1-algorithms/).
 
 ## Data Structures
 
-Data structures organise information for efficient storage, retrieval, and manipulation. Choosing the right data structure is often the difference between an efficient solution and a slow one.
+Data structures organise information for efficient storage, retrieval, and manipulation. Choosing the right [data structure](/glossary/) is often the difference between an efficient solution and a slow one.
 
 ### Arrays and Linked Lists
 
@@ -76,19 +76,19 @@ Stacks (LIFO) and queues (FIFO) are fundamental abstract data types. Application
 
 ### Trees
 
-Trees are hierarchical data structures with a root node and child nodes. Key variants include:
+Trees are hierarchical data structures with a root [node](/glossary/) and child nodes. Key variants include:
 
 - **Binary search trees (BSTs)** for ordered data with O(log n) average-case operations
 - **AVL trees** and **red-black trees** for guaranteed O(log n) worst-case performance
 - **B-trees** for database indexing and file systems
-- **Heaps** for priority queue operations
+- **Heaps** for priority [queue](/glossary/) operations
 - **Tries** for string storage and prefix-based lookup
 
 ### Hash Tables
 
-Hash tables provide O(1) average-case lookup, insertion, and deletion through hash functions that map keys to array indices. Key topics include:
+Hash tables provide O(1) average-case lookup, insertion, and deletion through hash functions that map keys to [array](/glossary/) indices. Key topics include:
 
-- **Hash function design** and collision resolution strategies (chaining, open addressing)
+- **[Hash function](/glossary/) design** and [collision](/glossary/) resolution strategies (chaining, open addressing)
 - **Load factor** and rehashing
 - **Universal hashing** for worst-case guarantees
 - **Applications** in databases, caches, and symbol tables
@@ -115,11 +115,11 @@ Automata are abstract machines that recognise patterns in strings. You will stud
 
 ### Computability Theory
 
-Computability theory identifies what problems can and cannot be solved by algorithms:
+[Computability](/glossary/) theory identifies what problems can and cannot be solved by algorithms:
 
 - **Turing machines** as the formal model of computation
 - **Decidable and undecidable languages**
-- **The Halting Problem**, a fundamental undecidable problem
+- **The [Halting Problem](/glossary/)**, a fundamental undecidable problem
 - **Reduction** for proving undecidability
 - **Recursive and recursively enumerable languages**
 
@@ -133,7 +133,7 @@ Computational complexity classifies problems by the resources required to solve 
 - **NP-hard problems** and approximation algorithms
 - **Space complexity** and PSPACE
 
-The P vs NP problem, one of the Millennium Prize Problems, asks whether every problem whose solution can be quickly verified can also be quickly solved.
+The [P vs NP problem](/glossary/), one of the Millennium Prize Problems, asks whether every problem whose solution can be quickly verified can also be quickly solved.
 
 Read the full guide: [Theory of Computation Study Guide](/6-theory-of-computation/).
 
@@ -147,8 +147,8 @@ The relational model organises data into tables (relations) with rows (tuples) a
 
 - **Functional dependencies** and **normalisation** (1NF through BCNF)
 - **Keys** (primary, foreign, composite) and **integrity constraints**
-- **Relational algebra** and **relational calculus** as formal query languages
-- **Schema design** and the principles of good database design
+- **Relational algebra** and **relational calculus** as formal [query](/glossary/) languages
+- **[Schema](/glossary/) design** and the principles of good database design
 
 ### SQL
 
@@ -157,7 +157,7 @@ SQL is the standard language for querying and manipulating relational data. You 
 - **DDL** (CREATE, ALTER, DROP) for schema definition
 - **DML** (SELECT, INSERT, UPDATE, DELETE) for data manipulation
 - **Joins**, **aggregation**, **subqueries**, and **views**
-- **Transactions** and **ACID properties** (Atomicity, Consistency, Isolation, Durability)
+- **Transactions** and **[ACID properties](/glossary/)** ([Atomicity](/glossary/), [Consistency](/glossary/), [Isolation](/glossary/), Durability)
 - **Indexing** and query optimisation
 
 ### NoSQL
@@ -171,7 +171,7 @@ NoSQL databases address limitations of the relational model for certain workload
 
 ### Transaction Management
 
-Transaction management ensures data integrity in concurrent and failure-prone environments. Topics include concurrency control (two-phase locking, timestamp ordering), recovery (write-ahead logging, checkpoints), and distributed transactions.
+[Transaction](/glossary/) management ensures data integrity in concurrent and failure-prone environments. Topics include concurrency control (two-phase locking, timestamp ordering), recovery (write-ahead logging, checkpoints), and distributed transactions.
 
 Read the full guide: [Databases Study Guide](/4-databases/).
 
@@ -254,7 +254,7 @@ Computer science is deeply interconnected with mathematics and programming:
 - **[Mathematics](https://mathematics.wyattau.com)**, Discrete mathematics, probability, linear algebra, and logic provide the mathematical foundation for algorithms, complexity theory, and machine learning.
 - **[Programming](https://programming.wyattau.com)**, Programming languages are the tools through which algorithms and systems are implemented. Understanding language design, compilers, and paradigms deepens your CS knowledge.
 - **[Databases](https://databases.wyattau.com)**, Specialised database resources covering SQL, NoSQL, and data modelling.
-- **[Networking](https://networking.wyattau.com)**, Extended networking resources and protocol analysis.
+- **[Networking](https://networking.wyattau.com)**, Extended networking resources and [protocol](/glossary/) analysis.
 - **[AP Resources](https://ap.wyattau.com)**, AP Computer Science A and Principles provide a bridge from secondary school to university-level study.
 - **[Languages](https://languages.wyattau.com)**, Programming language comparisons to help you choose the right tool for each task.
 
@@ -270,7 +270,7 @@ Practice is the most important factor. Work through problems on platforms like L
 
 ### Is theory of computation practical?
 
-Yes. Automata theory underpins compiler design, text processing, and pattern matching. Complexity theory guides you in choosing appropriate algorithms and understanding computational limits. The Halting Problem and undecidability inform software verification and debugging strategies. Even if you never explicitly use a Turing machine in production code, the theoretical framework shapes your thinking about computational problems.
+Yes. Automata theory underpins [compiler](/glossary/) design, text processing, and pattern matching. Complexity theory guides you in choosing appropriate algorithms and understanding computational limits. The Halting Problem and undecidability inform software verification and [debugging](/glossary/) strategies. Even if you never explicitly use a [Turing machine](/glossary/) in production code, the theoretical framework shapes your thinking about computational problems.
 
 ### How much mathematics does computer science require?
 

@@ -40,7 +40,7 @@ description: "This section covers haloalkanes and haloarenes concepts, definitio
 
 ## Haloalkanes and Haloarenes
 
-Haloalkanes are alkanes with one or more halogen atoms. They are important intermediates in organic synthesis due to the reactivity of the C-X bond.
+Haloalkanes are alkanes with one or more halogen atoms. They are important intermediates in organic synthesis due to the reactivity of the C-X [bond](/glossary/).
 
 ## Key Concepts
 

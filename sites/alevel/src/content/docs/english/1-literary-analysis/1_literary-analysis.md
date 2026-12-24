@@ -31,7 +31,7 @@ explore _how_ and _why_ the writer makes specific choices. At A-Level, you are e
 with critical interpretations, apply theoretical frameworks, and construct cogent arguments
 supported by close textual reference.
 
-This section covers the core skills of close reading, the major critical approaches you should know,
+This section covers the core skills of [close reading](/glossary/), the major critical approaches you should know,
 and practical frameworks for building analytical essays.
 
 ## Key Concepts
@@ -192,7 +192,7 @@ A strong analytical paragraph follows this structure:
 | Polyphony               | Multiple independent voices or perspectives within a single text                          |
 | Semantic field          | A group of words related by theme or topic                                                |
 | Symbolism               | The use of objects, characters, or actions to represent abstract ideas                    |
-| Unreliable narrator     | A narrator whose account cannot be fully trusted                                          |
+| [Unreliable narrator](/glossary/)     | A narrator whose account cannot be fully trusted                                          |
 
 </div>
 

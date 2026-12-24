@@ -24,7 +24,7 @@ categories:
 
 ## Cybersecurity Practice Test, 30 Problems
 
-This practice test covers 30 problems across three major domains of cybersecurity: Network Security, Cryptography, and Compliance and Risk. Each problem tests conceptual understanding, threat analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
+This practice test covers 30 problems across three major domains of [cybersecurity](/glossary/): Network Security, Cryptography, and [Compliance](/glossary/) and Risk. Each problem tests conceptual understanding, threat analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -47,19 +47,19 @@ This practice test covers 30 problems across three major domains of cybersecurit
 
 ### P1, CIA Triad
 
-A company's website is defaced by an attacker who modifies the homepage content. Which pillar of the CIA triad is primarily violated?
+A company's website is defaced by an attacker who modifies the homepage content. Which pillar of the [CIA triad](/glossary/) is primarily violated?
 
 | # | Option |
 | --- | --- |
 | A | Confidentiality |
 | B | Integrity |
 | C | Availability |
-| D | Authentication |
+| D | [Authentication](/glossary/) |
 | E | Non-repudiation |
 
 **Correct: B** (index 1)
 
-Integrity ensures data is accurate and unauthorised modification is prevented. Defacing a website modifies data without authorization, a direct integrity violation. Confidentiality is about unauthorised access; availability is about system uptime.
+Integrity ensures data is accurate and unauthorised modification is prevented. Defacing a website modifies data without [authorization](/glossary/), a direct integrity violation. Confidentiality is about unauthorised access; availability is about system uptime.
 
 `easy`1 mark
 
@@ -73,7 +73,7 @@ A database administrator needs to run queries but should not be able to modify d
 | --- | --- |
 | A | Defence in depth |
 | B | Separation of duties |
-| C | Least privilege |
+| C | [Least privilege](/glossary/) |
 | D | Need to know |
 | E | Risk transference |
 
@@ -87,7 +87,7 @@ Least privilege dictates that users should have only the minimum permissions nec
 
 ### P3, Firewall Rules
 
-A firewall rule blocks all inbound traffic on port 23 (Telnet). Which security objective does this primarily achieve?
+A [firewall](/glossary/) rule blocks all inbound traffic on port 23 (Telnet). Which security objective does this primarily achieve?
 
 | # | Option |
 | --- | --- |
@@ -99,7 +99,7 @@ A firewall rule blocks all inbound traffic on port 23 (Telnet). Which security o
 
 **Correct: B** (index 1)
 
-Telnet transmits data (including credentials) in plaintext. Blocking port 23 eliminates an insecure protocol from the network, reducing the attack surface. SSH (port 22) should be used instead for encrypted remote access. This is a hardening measure.
+Telnet transmits data (including credentials) in [plaintext](/glossary/). Blocking port 23 eliminates an insecure protocol from the network, reducing the attack surface. SSH (port 22) should be used instead for encrypted remote access. This is a hardening measure.
 
 `easy`1 mark
 
@@ -113,7 +113,7 @@ An IDS alerts on repeated failed login attempts from a single IP address targeti
 | --- | --- |
 | A | Denial of service |
 | B | Brute force / credential stuffing |
-| C | SQL injection |
+| C | [SQL injection](/glossary/) |
 | D | Cross-site scripting |
 | E | Man-in-the-middle |
 
@@ -132,7 +132,7 @@ Why should payment processing systems be on a separate network segment?
 | # | Option |
 | --- | --- |
 | A | To increase network speed |
-| B | To limit lateral movement in case of a breach and meet PCI DSS requirements |
+| B | To limit lateral movement in case of a breach and meet [PCI DSS](/glossary/) requirements |
 | C | To reduce DNS lookup time |
 | D | To simplify firewall rules |
 | E | To enable faster backups |
@@ -152,7 +152,7 @@ A company deploys a VPN for remote workers. Which threat does the VPN NOT protec
 | # | Option |
 | --- | --- |
 | A | Eavesdropping on public Wi-Fi |
-| B | Compromised endpoints with malware |
+| B | Compromised endpoints with [malware](/glossary/) |
 | C | Man-in-the-middle attacks on the VPN tunnel |
 | D | IP address spoofing on the local network |
 | E | Unencrypted traffic between VPN server and destination |
@@ -179,7 +179,7 @@ What is a key improvement of WPA3 over WPA2?
 
 **Correct: B** (index 1)
 
-WPA3 uses SAE (Dragonfly key exchange) instead of PSK, making it resistant to offline dictionary attacks. An attacker capturing the four-way handshake cannot brute-force the password offline. WPA3 also provides forward secrecy and stronger encryption (GCMP-256).
+WPA3 uses SAE (Dragonfly [key exchange](/glossary/)) instead of PSK, making it resistant to offline dictionary attacks. An attacker capturing the four-way handshake cannot brute-force the password offline. WPA3 also provides forward secrecy and stronger [encryption](/glossary/) (GCMP-256).
 
 `medium`1 mark
 
@@ -207,7 +207,7 @@ Volumetric DDoS floods the network bandwidth. Rate limiting at the edge (or upst
 
 ### P9, Zero Trust Architecture
 
-What is the core principle of Zero Trust?
+What is the core principle of [Zero Trust](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -219,7 +219,7 @@ What is the core principle of Zero Trust?
 
 **Correct: B** (index 1)
 
-Zero Trust assumes no implicit trust based on network location. Every access request is authenticated, authorised, and encrypted, whether it originates inside or outside the network. This eliminates the "trusted internal network" assumption that attackers routinely exploit.
+Zero Trust assumes no implicit trust based on network location. Every access request is authenticated, authorised, and encrypted, whether it originates inside or outside the network. This eliminates the "trusted internal network" assumption that attackers routinely [exploit](/glossary/).
 
 `medium`1 mark
 
@@ -249,7 +249,7 @@ A SIEM collects logs from across the infrastructure (firewalls, IDS, servers, en
 
 ### P11, Symmetric Encryption Keys
 
-How many keys does symmetric encryption use?
+How many keys does [symmetric encryption](/glossary/) use?
 
 | # | Option |
 | --- | --- |
@@ -269,7 +269,7 @@ Symmetric encryption uses a single shared key for both encryption and decryption
 
 ### P12, Asymmetric Encryption Use Case
 
-Which use case is asymmetric encryption best suited for?
+Which use case is [asymmetric encryption](/glossary/) best suited for?
 
 | # | Option |
 | --- | --- |
@@ -289,7 +289,7 @@ Asymmetric encryption (RSA, ECC) is slow for bulk data but solves key distributi
 
 ### P13, Hash Function Properties
 
-Which property makes a hash function suitable for password storage?
+Which property makes a [hash](/glossary/) function suitable for password storage?
 
 | # | Option |
 | --- | --- |
@@ -301,7 +301,7 @@ Which property makes a hash function suitable for password storage?
 
 **Correct: B** (index 1)
 
-Pre-image resistance means you cannot compute the original input from the hash output. For password storage, this means an attacker with the hash database cannot recover the original passwords. Fast computation is actually bad for password hashing, slow algorithms (bcrypt, Argon2) resist brute-force attacks.
+Pre-image resistance means you cannot compute the original input from the hash output. For password storage, this means an attacker with the hash database cannot recover the original passwords. Fast computation is actually bad for [password hashing](/glossary/), slow algorithms (bcrypt, Argon2) resist brute-force attacks.
 
 `medium`1 mark
 
@@ -309,7 +309,7 @@ Pre-image resistance means you cannot compute the original input from the hash o
 
 ### P14, Digital Signatures
 
-What does a digital signature provide?
+What does a [digital signature](/glossary/) provide?
 
 | # | Option |
 | --- | --- |
@@ -321,7 +321,7 @@ What does a digital signature provide?
 
 **Correct: B** (index 1)
 
-Digital signatures prove: (1) Authentication, the signer's identity is verified via their private key, (2) Integrity, the signed hash proves the message was not modified, (3) Non-repudiation, the signer cannot deny signing. They do not provide confidentiality.
+Digital signatures prove: (1) Authentication, the signer's identity is verified via their [private key](/glossary/), (2) Integrity, the signed hash proves the message was not modified, (3) Non-repudiation, the signer cannot deny signing. They do not provide confidentiality.
 
 `medium`1 mark
 
@@ -349,7 +349,7 @@ Diffie-Hellman allows two parties to compute a shared secret over an insecure ch
 
 ### P16, Certificate Authority Role
 
-What is the role of a Certificate Authority (CA)?
+What is the role of a [Certificate Authority (CA)](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -361,7 +361,7 @@ What is the role of a Certificate Authority (CA)?
 
 **Correct: B** (index 1)
 
-A CA issues digital certificates binding a public key to an identity. The CA signs certificates with its private key. Clients verify the signature using the CA's public key (in the trust store). CAs also maintain Certificate Revocation Lists (CRLs) and support OCSP for revocation checking.
+A CA issues digital certificates binding a [public key](/glossary/) to an identity. The CA signs certificates with its private key. Clients verify the signature using the CA's public key (in the trust store). CAs also maintain Certificate Revocation Lists (CRLs) and support OCSP for revocation checking.
 
 `easy`1 mark
 
@@ -457,7 +457,7 @@ Under GDPR, which right allows a user to request deletion of their personal data
 | --- | --- |
 | A | Right to access |
 | B | Right to rectification |
-| C | Right to erasure (right to be forgotten) |
+| C | Right to erasure ([right to be forgotten](/glossary/)) |
 | D | Right to data portability |
 | E | Right to object |
 
@@ -477,7 +477,7 @@ Which requirement is a key part of PCI DSS for organisations handling card payme
 | --- | --- |
 | A | Encrypt all email communications |
 | B | Encrypt transmission of cardholder data across open, public networks |
-| C | Use biometric authentication for all employees |
+| C | Use [biometric authentication](/glossary/) for all employees |
 | D | Store passwords in plaintext for customer support |
 | E | Allow unlimited login attempts |
 
@@ -511,7 +511,7 @@ SOC 2 Trust Services Criteria are: Security, Availability, Processing Integrity,
 
 ### P24, Incident Response Phases
 
-What is the correct order of the incident response lifecycle?
+What is the correct order of the [incident response](/glossary/) lifecycle?
 
 | # | Option |
 | --- | --- |
@@ -531,11 +531,11 @@ The NIST incident response lifecycle: (1) Preparation, plan and train, (2) Detec
 
 ### P25, Risk Assessment Matrix
 
-In a risk assessment, risk is calculated as:
+In a [risk assessment](/glossary/), risk is calculated as:
 
 | # | Option |
 | --- | --- |
-| A | Risk = Vulnerability + Threat |
+| A | Risk = [Vulnerability](/glossary/) + Threat |
 | B | Risk = Threat x Vulnerability x Impact |
 | C | Risk = Impact - Likelihood |
 | D | Risk = Asset x Threat |
@@ -551,7 +551,7 @@ Risk is the product of threat likelihood, vulnerability, and impact. A high-impa
 
 ### P26, Penetration Testing vs Vulnerability Scanning
 
-What is the key difference between penetration testing and vulnerability scanning?
+What is the key difference between [penetration testing](/glossary/) and vulnerability scanning?
 
 | # | Option |
 | --- | --- |
@@ -575,8 +575,8 @@ A company encrypts its database (at rest) and its HTTPS traffic (in transit). A 
 
 | # | Option |
 | --- | --- |
-| A | Encryption in transit |
-| B | Encryption at rest |
+| A | [Encryption in transit](/glossary/) |
+| B | [Encryption at rest](/glossary/) |
 | C | Both protected the data |
 | D | Neither, encryption does not help with stolen devices |
 | E | Only TLS protected the data |
@@ -597,7 +597,7 @@ In a cloud environment, which responsibility is ALWAYS the customer's under the 
 | --- | --- |
 | A | Physical data centre security |
 | B | Hypervisor patching |
-| C | Data classification and access control |
+| C | [Data classification](/glossary/) and access control |
 | D | Network infrastructure maintenance |
 | E | Hardware replacement |
 

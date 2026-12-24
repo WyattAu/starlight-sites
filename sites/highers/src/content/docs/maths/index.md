@@ -20,11 +20,11 @@ categories:
 
 ## Scottish Highers Mathematics
 
-Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after National 5
-Mathematics, typically in S5. It develops algebraic, trigonometric, and calculus skills essential
+Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after [National 5](/glossary/)
+Mathematics, typically in S5. It develops algebraic, trigonometric, and [calculus](/glossary/) skills essential
 for STEM subjects and university entry.
 
-**Quick facts (Higher Mathematics, course code C847 76):**
+**Quick facts (Higher Mathematics, [course code](/glossary/) C847 76):**
 
 <div class="table-wrap">
 
@@ -32,7 +32,7 @@ for STEM subjects and university entry.
 | --- | --- |
 | Course code | C847 76 (assessment: X847 76) |
 | SCQF level | 6 (24 credit points, 160 notional hours) |
-| Assessment | Two question papers, 120 marks total, no coursework |
+| Assessment | Two question papers, 120 marks total, no [coursework](/glossary/) |
 | Paper 1 | 55 marks, 1 hour 15 minutes, calculator NOT allowed |
 | Paper 2 | 65 marks, 1 hour 30 minutes, calculator allowed |
 | Grading | A to D, based on total marks across both papers |
@@ -42,8 +42,8 @@ for STEM subjects and university entry.
 
 Both papers contain short-answer and extended-response questions and sample the whole course:
 numerical, algebraic, geometric, trigonometric, calculus, and reasoning skills. Roughly two thirds
-of the available marks target grade C performance, and about 65 percent of marks assess operational
-skills with the rest combining operational and reasoning skills. Grade boundaries are set each year
+of the available marks target [grade C](/glossary/) performance, and about 65 percent of marks assess operational
+skills with the rest combining operational and reasoning skills. [Grade boundaries](/glossary/) are set each year
 after marking, so there is no fixed pass mark.
 
 ## Topics
@@ -51,14 +51,14 @@ after marking, so there is no fixed pass mark.
 ### Algebra & Functions
 
 Functions, notation, domain/range, quadratic functions, composite and inverse functions, graph
-transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
+transformations, and [polynomial](/glossary/) algebra. Algebra carries the largest mark share in the exam
 (30 to 45 percent across the papers).
 
 → **[Full notes](/maths/1-algebra-functions/algebra-functions/)**
 
 ### Trigonometry & Geometry
 
-Trigonometric functions, identities, equations, addition formulae, wave functions, and geometric
+[Trigonometric functions](/glossary/), identities, equations, addition formulae, wave functions, and geometric
 applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
 percent.
 
@@ -66,7 +66,7 @@ percent.
 
 ### Calculus
 
-Differentiation and integration of polynomial, trigonometric, and exponential functions,
+[Differentiation](/glossary/) and [integration](/glossary/) of polynomial, trigonometric, and exponential functions,
 applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
 and is usually the discriminator between grades.
 
@@ -74,7 +74,7 @@ and is usually the discriminator between grades.
 
 ### Vectors & Matrices
 
-Vector components, scalar product, angle between vectors, vector geometry, and matrix operations.
+Vector components, [scalar product](/glossary/), angle between [vectors](/glossary/), vector geometry, and matrix operations.
 
 → **[Full notes](/maths/4-vectors/vectors/)**
 
@@ -88,10 +88,10 @@ Probability distributions, statistical analysis, data interpretation, and hypoth
 
 No. Mechanics is not part of Higher Mathematics. It appears in the separate SQA course **Advanced
 Higher Mathematics of Mechanics**, which is a progression route after Higher Maths alongside
-Advanced Higher Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
+[Advanced Higher](/glossary/) Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
 Highers mechanics" content, you are most likely looking for that Advanced Higher course; the
 Higher Maths papers themselves test algebra, geometry, trigonometry, calculus, and reasoning only.
-The applied-physics side of mechanics (kinematics, forces, momentum) belongs to Higher Physics.
+The applied-physics side of mechanics ([kinematics](/glossary/), forces, [momentum](/glossary/)) belongs to Higher Physics.
 
 ## Entry requirements and progression
 
@@ -108,7 +108,7 @@ single questions.
 
 ## How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -127,7 +127,7 @@ Qualifications Scotland transition on 1 February 2026.
 - Leaving calculator practice to Paper 2 only: Paper 1 requires fluent non-calculator arithmetic
   and algebraic manipulation, which needs its own practice.
 - Ignoring command words: "show", "prove", "determine", and "calculate" carry different
-  expectations for working and justification in the marking instructions.
+  expectations for working and justification in the [marking instructions](/glossary/).
 
 ## Cross-References
 

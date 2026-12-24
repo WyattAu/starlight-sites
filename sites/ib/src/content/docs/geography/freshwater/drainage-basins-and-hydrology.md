@@ -235,7 +235,7 @@ cross-section.
 
 ### Hydrograph Analysis
 
-Key analytical skills for IB Geography include:
+Key analytical skills for IB [Geography](/glossary/) include:
 
 - **Calculating lag time** from a hydrograph by measuring the time interval between peak rainfall
   and peak discharge.

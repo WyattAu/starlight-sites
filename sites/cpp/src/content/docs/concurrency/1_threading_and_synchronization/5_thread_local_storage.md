@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-Thread-local storage gives each thread its own private copy of a variable, eliminating the need for synchronization when threads need independent state. Unlike static variables shared across threads, `thread_local` variables are created and destroyed with each thread, like giving each worker their own toolkit rather than sharing one. This is useful for thread-specific caches, random number generators, and error state. The tradeoff is that thread-local variables persist across function calls within a thread, which can cause subtle bugs if not managed carefully.
+Thread-local storage gives each thread its own private copy of a [variable](/glossary/), eliminating the need for synchronization when threads need independent state. Unlike static variables shared across threads, `thread_local` variables are created and destroyed with each thread, like giving each worker their own toolkit rather than sharing one. This is useful for thread-specific caches, random number generators, and error state. The tradeoff is that thread-local variables persist across [function](/glossary/) calls within a thread, which can cause subtle bugs if not managed carefully.
 
 ## Thread-Local Storage (TLS)
 
@@ -39,7 +39,7 @@ $$
 \mathrm{thread\_local  T\, x \implies \forall\, t \in \mathrm{Threads: \exists!\, x_t}}
 $$
 
-Thread-local variables can be declared at namespace scope, at block scope, or as `static` class
+Thread-local variables can be declared at [namespace](/glossary/) scope, at block scope, or as `static` [class](/glossary/)
 Members [N4950 §6.7.3]:
 
 ```cpp
@@ -163,7 +163,7 @@ Behavior.
 
 ### `__thread` Keyword (GCC/Clang Extension)
 
-The `__thread` keyword is a compiler extension that provides TLS with static initialization only. It
+The `__thread` keyword is a [compiler](/glossary/) extension that provides TLS with static initialization only. It
 cannot be used with types that require dynamic initialization (non-trivial constructors).
 
 ```cpp
@@ -171,12 +171,12 @@ __thread int per_thread_counter = 0;  // Static init only
 // __thread std::string str;           // ERROR: dynamic init not supported
 ```
 
-`__thread` generates efficient code: the variable address is computed from the thread pointer
+`__thread` generates efficient code: the variable address is computed from the thread [pointer](/glossary/)
 Register with a fixed offset, requiring a single load instruction.
 
 ### `pthread_key_create` (POSIX API)
 
-The POSIX `pthread_key_create` API provides general-purpose TLS with destructor support:
+The POSIX `pthread_key_create` API provides general-purpose TLS with [destructor](/glossary/) support:
 
 ```cpp
 #include <pthread.h>
@@ -250,7 +250,7 @@ when you know the library will not be `dlopen`Ed.
 ### ELF TLS Sections
 
 On ELF platforms (Linux, BSD), `thread_local` variables are stored in special sections of the
-Executable or shared object:
+Executable or shared [object](/glossary/):
 
 <div class="table-wrap">
 
@@ -284,7 +284,7 @@ cannot be computed at load time.
 ### Initialization Overhead
 
 The first access to a `thread_local` variable with dynamic initialization triggers a guard check and
-Possibly a constructor call. The compiler generates code equivalent to:
+Possibly a [constructor](/glossary/) call. The compiler generates code equivalent to:
 
 ```cpp
 // Conceptual: what the compiler generates for thread_local std::string s;
@@ -329,7 +329,7 @@ Each thread, and not before [N4950 §6.7.3].
 
 1. [N4950 §6.7.3] states: "A variable with thread storage duration is initialized before its first
    odr-use (6.3)."
-2. "Odr-use" is defined in [N4950 §6.3] as any use of a variable's name or reference that requires a
+2. "Odr-use" is defined in [N4950 §6.3] as any use of a variable's name or [reference](/glossary/) that requires a
    definition to exist.
 3. The standard specifies that the initialization is "performed before its first odr-use". Meaning
    it occurs no later than the first access.
@@ -624,7 +624,7 @@ void init() {
 ```
 
 The `std::call_once` body runs exactly once, but the `thread_local` variable is per-thread. Other
-Threads will see an empty `data` vector. Use a regular `static` variable inside `call_once` instead.
+Threads will see an empty `data` [vector](/glossary/). Use a regular `static` variable inside `call_once` instead.
 
 ### Destruction Order
 
@@ -828,7 +828,7 @@ Deallocation of the entire pool.
 | `std::condition_variable` | C++11 [§31.5.4]   | Waiting on conditions    | Yes      |
 | `std::latch`              | C++20 [§31.4.4.3] | One-shot barrier         | No       |
 | `std::barrier`            | C++20 [§31.4.4.5] | Reusable phase barrier   | Yes      |
-| `std::jthread`            | C++20 [§31.4.4.4] | Auto-join + cancellation | N/A      |
+| `std::jthread`            | C++20 [§31.4.4.4] | [Auto](/glossary/)-join + cancellation | N/A      |
 | `thread_local`            | C++11 [§6.7.3]    | Per-thread data          | N/A      |
 
 </div>
@@ -846,7 +846,7 @@ Deallocation of the entire pool.
 When working with thread-local storage (tls), follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

@@ -21,13 +21,13 @@ categories:
 
 ## AP Chemistry
 
-Comprehensive revision notes for AP Chemistry, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Chemistry, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
-These notes cover the full AP Chemistry curriculum, from atomic structure and bonding through to
-kinetics, equilibrium, and thermodynamics. Each topic page includes key definitions, worked
+These notes cover the full AP Chemistry curriculum, from [atomic structure](/glossary/) and bonding through to
+kinetics, [equilibrium](/glossary/), and thermodynamics. Each topic page includes key definitions, worked
 calculations, and visual explanations to support both the multiple-choice and free-response sections
-of the AP exam. The content is structured around the College Board's six Big Ideas and their
+of the [AP exam](/glossary/). The content is structured around the College Board's six Big Ideas and their
 associated science practices.
 
 ## Topics
@@ -42,11 +42,11 @@ associated science practices.
 
 - **Atomic Structure and Periodicity**, electron configurations, periodic trends, photoelectric
   effect, spectroscopy
-- **Bonding and Intermolecular Forces**, ionic, covalent, and metallic bonding, VSEPR theory,
+- **Bonding and [Intermolecular Forces](/glossary/)**, ionic, covalent, and metallic bonding, VSEPR theory,
   hybridisation, polarity, IMF types
-- **Stoichiometry**, mole calculations, limiting reagents, per cent composition, empirical and
+- **[Stoichiometry](/glossary/)**, mole calculations, limiting reagents, per cent composition, empirical and
   molecular formulae, solution stoichiometry
-- **Thermodynamics**, enthalpy, Hess's law, calorimetry, entropy, Gibbs free energy, spontaneous
+- **Thermodynamics**, enthalpy, Hess's law, calorimetry, entropy, [Gibbs free energy](/glossary/), spontaneous
   and non-spontaneous processes
 - **Kinetics and Equilibrium**, rate laws, reaction mechanisms, collision theory, Le Chatelier's
   principle, equilibrium constants (Kc, Kp), acid-base equilibria
@@ -66,11 +66,11 @@ associated science practices.
   both multiple-choice and free-response sections
 - Draw particle-level diagrams to explain phenomena such as intermolecular forces and colligative
   properties
-- Review laboratory concepts (experimental design, error analysis, significant figures) as they are
+- Review laboratory concepts (experimental design, error [analysis](/glossary/), significant figures) as they are
   tested on the free-response section
 - Keep a formula reference sheet and annotate it with notes about when each equation applies and
   what units to use
-- Practise explaining chemical reasoning in full sentences; the free-response section requires
+- Practise explaining chemical [reasoning](/glossary/) in full sentences; the free-response section requires
   written justifications, not just numerical answers
 - Use past FRQ scoring guidelines to learn the specific phrasing and level of detail examiners
   expect
@@ -98,7 +98,7 @@ Each page in this section includes:
 
 - **Definitions**: Clear, precise explanations of key concepts
 - **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
+- **Practice Questions**: Examination-[style](/glossary/) questions with detailed solutions
 - **Common Pitfalls**: Errors to avoid and how to fix them
 - **Exam Tips**: Strategies for maximising marks
 

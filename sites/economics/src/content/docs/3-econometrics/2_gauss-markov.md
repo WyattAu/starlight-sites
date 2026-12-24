@@ -18,9 +18,9 @@ description: "The Gauss--Markov theorem proved in full by completing the square:
 
 ### 1. The Claim
 
-**Theorem (Gauss--Markov).** Under the linear model with strict exogeneity
-$E[u \mid X] = 0$ and spherical errors $\operatorname{Var}(u \mid X) = \sigma^2 I_n$, the OLS
-estimator $\hat{\beta} = (X'X)^{-1}X'y$ is the **best linear unbiased estimator** (BLUE): among
+**Theorem (Gauss--Markov).** Under the linear model with [strict exogeneity](/glossary/)
+$E[u \mid X] = 0$ and [spherical errors](/glossary/) $\operatorname{Var}(u \mid X) = \sigma^2 I_n$, the OLS
+estimator $\hat{\beta} = (X'X)^{-1}X'y$ is the **best linear unbiased estimator** ([BLUE](/glossary/)): among
 all estimators of the form $\tilde{\beta} = Cy$ with $C$ any fixed $k \times n$ matrix that is
 unbiased, $\hat{\beta}$ has the smallest variance -
 $\operatorname{Var}(\tilde{\beta} \mid X) - \operatorname{Var}(\hat{\beta} \mid X)$ is positive

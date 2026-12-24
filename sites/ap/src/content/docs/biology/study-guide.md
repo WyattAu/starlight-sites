@@ -22,7 +22,7 @@ categories:
 
 ## AP Biology Study Guide
 
-Comprehensive study guide for AP Biology, aligned with the College Board Course and Exam
+Comprehensive study guide for AP Biology, aligned with the [College Board](/glossary/) Course and Exam
 Description. Covers the full curriculum organised around the four Big Ideas: evolution, energetics,
 information transfer, and systems interactions.
 
@@ -48,7 +48,7 @@ Water's polarity gives it unique properties essential for life:
 
 ### Macromolecules
 
-All biological macromolecules are polymers built from monomers via dehydration synthesis
+All biological macromolecules are polymers built from monomers via dehydration [synthesis](/glossary/)
 (condensation) and broken down by hydrolysis.
 
 **Carbohydrates:**
@@ -93,7 +93,7 @@ All biological macromolecules are polymers built from monomers via dehydration s
 - Enzymes are biological catalysts (in most cases proteins) that lower the activation energy of
   reactions without being consumed
 - **Active site:** specific region that binds the substrate (lock-and-key or induced-fit model)
-- **Induced fit:** binding of the substrate causes a conformational change in the enzyme that
+- **Induced fit:** binding of the substrate causes a conformational change in the [enzyme](/glossary/) that
   tightens the fit
 - **Factors affecting enzyme activity:**
   - Temperature: rate increases with temperature until the enzyme denatures
@@ -130,7 +130,7 @@ All biological macromolecules are polymers built from monomers via dehydration s
 
 | Organelle       | Function                                                                                                          |
 | --------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Nucleus         | Stores DNA, controls gene expression, site of transcription                                                       |
+| Nucleus         | Stores DNA, controls gene expression, site of [transcription](/glossary/)                                                       |
 | Nucleolus       | Ribosomal RNA (rRNA) synthesis, ribosome assembly                                                                 |
 | Rough ER        | Protein synthesis (ribosomes attached), folding and modification                                                  |
 | Smooth ER       | Lipid synthesis, detoxification, calcium storage                                                                  |
@@ -178,10 +178,10 @@ The fluid mosaic model: phospholipid bilayer with embedded proteins that can dri
 
 ### Cell Cycle and Mitosis
 
-**Interphase** ($\text{G}_1 \to \text{S} \to \text{G}_2$): cell growth, DNA replication ($\text{S}$
+**Interphase** ($\text{G}_1 \to \text{S} \to \text{G}_2$): cell growth, [DNA replication](/glossary/) ($\text{S}$
 phase), preparation for division.
 
-**Mitosis** (PMAT):
+**[Mitosis](/glossary/)** (PMAT):
 
 1. **Prophase:** chromatin condenses into chromosomes, spindle fibres form, nucleolus disappears
 2. **Metaphase:** chromosomes align at the cell equator (metaphase plate)
@@ -196,7 +196,7 @@ plate.
 Two rounds of division producing four genetically distinct haploid ($n$) cells from one diploid
 ($2n$) cell:
 
-- **Meiosis I:** homologous chromosomes separate (crossing over occurs in prophase I, increases
+- **[Meiosis](/glossary/) I:** homologous chromosomes separate (crossing over occurs in prophase I, increases
   genetic variation)
 - **Meiosis II:** sister chromatids separate (similar to mitosis)
 
@@ -333,7 +333,7 @@ meiosis (provided they are not linked).
 
 <div class="table-wrap">
 
-| Cross                  | Ratio (phenotype) | Ratio (genotype) |
+| Cross                  | Ratio ([phenotype](/glossary/)) | Ratio ([genotype](/glossary/)) |
 | ---------------------- | ----------------- | ---------------- |
 | Monohybrid (Aa × Aa)   | 3:1               | 1:2:1            |
 | Dihybrid (AaBb × AaBb) | 9:3:3:1           |,                |
@@ -386,7 +386,7 @@ meiosis (provided they are not linked).
    splicing (exons joined)
 4. Mature mRNA exits the nucleus through nuclear pores
 
-**Translation (mRNA → protein):**
+**[Translation](/glossary/) (mRNA → protein):**
 
 1. mRNA binds to a ribosome
 2. The start codon (AUG) establishes the reading frame
@@ -423,7 +423,7 @@ Darwin's theory rests on four observations:
 
 ### Hardy-Weinberg Equilibrium
 
-For a population in Hardy-Weinberg equilibrium (no evolution), allele and genotype frequencies
+For a population in Hardy-Weinberg [equilibrium](/glossary/) (no evolution), allele and genotype frequencies
 remain constant from generation to generation:
 
 $$
@@ -436,7 +436,7 @@ where $p$ = frequency of dominant allele, $q$ = frequency of recessive allele, a
 
 - No mutations
 - Random mating
-- No natural selection
+- No [natural selection](/glossary/)
 - Extremely large population (no genetic drift)
 - No gene flow (no migration)
 
@@ -455,7 +455,7 @@ differences between populations and can introduce new alleles.
 
 ### Speciation
 
-- **Allopatric speciation:** geographic separation of populations leads to reproductive isolation
+- **Allopatric [speciation](/glossary/):** geographic separation of populations leads to reproductive isolation
 - **Sympatric speciation:** new species arise without geographic isolation (e.g., polyploidy in
   plants)
 - **Prezygotic barriers:** habitat isolation, temporal isolation, behavioural isolation, mechanical
@@ -473,7 +473,7 @@ of evolutionary relatedness through sequence similarity.
 1. **Fossil record:** shows gradual change over time and transitional forms
 2. **Comparative anatomy:**
    - Homologous structures: similar anatomy, different function (e.g., forelimbs of vertebrates),
-     evidence of common ancestry
+     [evidence](/glossary/) of common ancestry
    - Analogous structures: similar function, different anatomy (e.g., wings of birds vs insects),
      convergent evolution
    - Vestigial structures: remnants of structures that had a function in ancestors (e.g., appendix,
@@ -529,10 +529,10 @@ of evolutionary relatedness through sequence similarity.
 1. **Practise writing clear, sequential descriptions.** The AP Biology free-response section rewards
    precise explanations of biological processes. Describe steps in order and use correct
    terminology.
-2. **Connect concepts across units.** The AP exam tests Big Ideas that span multiple topics. For
+2. **Connect concepts across units.** The [AP exam](/glossary/) tests Big Ideas that span multiple topics. For
    example, understand how enzymes (Unit 1) relate to metabolic pathways (Unit 3) and gene
    regulation (Unit 5).
-3. **Use the Claim-Evidence-Reasoning (CER) framework.** State your claim, support it with evidence
+3. **Use the Claim-Evidence-[Reasoning](/glossary/) (CER) framework.** State your claim, support it with evidence
    from the question, and provide biological reasoning to connect them.
 4. **Know your experimental design.** Be prepared to identify the independent variable, dependent
    variable, controlled variables, and controls in an experiment. Understand the difference between
@@ -549,7 +549,7 @@ of evolutionary relatedness through sequence similarity.
 
 1. **Confusing mitosis and meiosis.** Mitosis produces two identical diploid cells (growth, repair);
    meiosis produces four genetically distinct haploid cells (gametes). Know the key differences in
-   purpose, outcome, and mechanism.
+   [purpose](/glossary/), outcome, and mechanism.
 2. **Omitting water in photosynthesis and respiration equations.** Water is a reactant in
    photosynthesis and a product in cellular respiration. These details frequently appear in
    multiple-choice questions.

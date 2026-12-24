@@ -25,7 +25,7 @@ GraalVM is a high-performance JDK distribution that extends the standard HotSpot
 Advanced just-in-time compiler (Graal), a native image generator, and polyglot execution
 Capabilities. It compiles Java applications ahead-of-time into standalone native executables,
 Dramatically reducing startup time and memory footprint compared to the traditional JVM. The foreign
-Function and memory API (Project Panama) provides a modern, safe alternative to JNI for calling
+[Function](/glossary/) and memory API (Project Panama) provides a modern, safe alternative to JNI for calling
 Native code and managing off-heap memory.
 
 These technologies matter because they address the three persistent complaints about Java: slow
@@ -64,7 +64,7 @@ Compilation strategy starts with the interpreter, promotes hot methods through C
 Compiles with C2 for maximum throughput.
 
 Graal is a replacement for C2 written in Java. It is itself a Java program that compiles Java
-Bytecode to machine code. Being written in Java means Graal benefits from the same JVM optimizations
+[Bytecode](/glossary/) to machine code. Being written in Java means Graal benefits from the same JVM optimizations
 it produces, and its codebase is far more approachable for contributors than C2 (which is written in
 C++).
 
@@ -116,7 +116,7 @@ native-image -H:ConfigurationFileDirectories=META-INF/native-image \
              -jar app.jar
 ```
 
-The agent records which classes are instantiated, which methods are called, which reflection sites
+The agent [records](/glossary/) which classes are instantiated, which methods are called, which [reflection](/glossary/) sites
 are used, and which resources are loaded. This information feeds the closed-world analysis during
 Native image generation, producing a smaller and faster binary.
 
@@ -124,7 +124,7 @@ Native image generation, producing a smaller and faster binary.
 
 Graal outperforms C2 on workloads involving:
 
-- **Frequent object allocation and escape analysis**: Graal's partial escape analysis can
+- **Frequent [object](/glossary/) allocation and escape analysis**: Graal's partial escape analysis can
   scalar-replace objects that escape only on some paths, where C2 would give up entirely.
 - **Complex control flow**: Graal's IR represents control flow more precisely, enabling
   optimizations that C2 misses.
@@ -137,22 +137,22 @@ Graal outperforms C2 on workloads involving:
 ### How It Works
 
 **Definition.** Native Image performs ahead-of-time (AOT) compilation of a Java application into a
-Standalone native executable using closed-world static analysis. It operates on the SubstrateVM, a
+Standalone native executable using closed-world [static](/glossary/) analysis. It operates on the SubstrateVM, a
 Minimal JVM runtime that replaces HotSpot entirely.
 
 The closed-world analysis works as follows:
 
-1. **Reachability analysis**: Starting from entry points (main method, JNI methods), the analysis
+1. **Reachability analysis**: Starting from entry points ([main method](/glossary/), JNI methods), the analysis
    traces all reachable classes, methods, and fields. Anything not reachable is discarded.
 2. **Points-to analysis**: Determines which concrete types each reference may hold at each program
    point. This drives devirtualization -- turning virtual calls into direct calls.
 3. **Heap snapshot**: Objects allocated at build time are serialized into the image heap. This
-   includes static final fields, interned strings, and classes configured for build-time
+   includes static [final](/glossary/) fields, interned strings, and classes configured for build-time
    initialization.
 4. **Code compilation**: All reachable methods are compiled to native machine code. No bytecode is
    included in the output.
 
-The result is a native executable with no JVM dependency, no class loading at runtime, and no JIT
+The result is a native executable with no JVM dependency, no [class](/glossary/) loading at runtime, and no JIT
 Compilation overhead.
 
 ### Build Workflow
@@ -271,7 +271,7 @@ java -agentlib:native-image-agent=config-output-dir=src/main/resources/META-INF/
      -jar myapp.jar
 ```
 
-Run the application through all code paths (especially reflection-heavy paths like serialization,
+Run the application through all code paths (especially reflection-heavy paths like [serialization](/glossary/),
 Dependency injection, and ORM initialization). The agent writes the configuration files
 Automatically.
 
@@ -288,7 +288,7 @@ By default, most JDK classes are initialized at build time. Application classes 
 Runtime unless they are reachable from build-time-initialized classes.
 
 :::caution
-Static initializer opens a file, creates a thread, or accesses environment variables, these actions
+Static initializer opens a file, creates a [thread](/glossary/), or accesses environment variables, these actions
 Execute on the build machine, not the deployment target. Use `--initialize-at-build-time` and
 `--initialize-at-run-time` flags explicitly to control this:
 
@@ -356,7 +356,7 @@ Image heap. The total memory footprint is 30-50 MB for a typical Spring Boot app
 to 200-500 MB on HotSpot.
 
 The image heap is stored in the executable's data segment and mapped into memory at process start.
-Objects in the image heap are not subject to garbage collection (they are effectively immortal),
+Objects in the image heap are not subject to [garbage collection](/glossary/) (they are effectively immortal),
 Which reduces GC pressure at runtime.
 
 ### Peak Throughput Tradeoffs
@@ -831,7 +831,7 @@ public class OffHeapRingBuffer {
 ```
 
 :::caution
-Closed in the constructor, making the segment inaccessible. In practice, the arena must outlive the
+Closed in the [constructor](/glossary/), making the segment inaccessible. In practice, the arena must outlive the
 Data structure. Use a shared arena or hold a reference to the arena as a field.
 :::
 
@@ -844,7 +844,7 @@ Java. It allows developers to express data-parallel computations that the JVM ma
 Instructions (AVX2, AVX-512, NEON, SVE) without writing intrinsics or architecture-specific code.
 
 **Definition.** A `Vector&lt;E&gt;` represents a fixed number of values of a primitive type `E`
-(byte, short, int, long, float, double) packed into a single hardware register. A
+(byte, short, int, long, float, [double](/glossary/)) packed into a single hardware register. A
 `VectorSpecies&lt;E&gt;` defines the shape (lane count and bit width) of the vector.
 
 ### Basic SIMD Operations
@@ -934,7 +934,7 @@ Still in incubator status as of JDK 23. The API surface may change before final 
 
 ## Virtual Threads (Project Loom)
 
-Virtual threads are covered in depth in
+[Virtual threads](/glossary/) are covered in depth in
 [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/).
 This section provides a condensed reference.
 
@@ -942,7 +942,7 @@ This section provides a condensed reference.
 
 - **JEP 444, Java 21**: Virtual threads are a standard feature.
 - **M:N scheduling**: Many virtual threads multiplex onto a small pool of carrier (OS) threads.
-- **Heap-allocated stacks**: Virtual thread stacks are continuations on the heap, not 1 MB stack
+- **Heap-allocated stacks**: Virtual thread stacks are continuations on the heap, not 1 MB [stack](/glossary/)
   segments. A blocked virtual thread costs a few hundred bytes.
 - **Transparent blocking**: `Thread.sleep`Socket I/O, file I/O, and `Future.get` automatically
   unmount the virtual thread from its carrier.
@@ -1013,7 +1013,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 ## Record Patterns and Pattern Matching
 
-Record patterns and pattern matching for switch are covered in depth in
+[Record](/glossary/) patterns and [pattern matching](/glossary/) for switch are covered in depth in
 [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/).
 This section provides a condensed reference.
 
@@ -1072,7 +1072,7 @@ Before finalization. The examples below reflect the current preview state.
 | `==` operator       | Reference equality     | Structural equality          |
 | Synchronization     | Can use `synchronized` | Not allowed                  |
 | Supertype           | `Object`               | Implicit abstract superclass |
-| Generic type params | Reference types only   | Can be used as type argument |
+| Generic type params | [Reference types](/glossary/) only   | Can be used as type argument |
 
 </div>
 
@@ -1125,7 +1125,7 @@ Improvement is significant.
 
 ### Implications for Generics
 
-Value types solve a long-standing limitation of Java generics: primitive types cannot be used as
+Value types solve a long-standing limitation of Java generics: [primitive types](/glossary/) cannot be used as
 Type arguments. With value types, `List&lt;Point&gt;` can store `Point` instances inline (or at
 least more compactly) without boxing.
 
@@ -1329,7 +1329,7 @@ Linked.
 Resources registered in the resource configuration. Resources not listed are not included in the
 Binary.
 
-**Fix**: Use the agent to detect resource access, or list resources explicitly in
+**Fix**: Use the agent to detect resource access, or [list](/glossary/) resources explicitly in
 `resource-config.json`:
 
 ```json
@@ -1423,13 +1423,13 @@ Need additional configuration.
 | 441 | Pattern Matching for switch            | 21           | Standard  |
 | 443 | Unnamed Patterns and Variables         | 22           | Standard  |
 | 445 | Unnamed Classes and Instance Methods   | 22           | Standard  |
-| 459 | String Templates (preview)             | 21           | Preview   |
+| 459 | [String](/glossary/) Templates (preview)             | 21           | Preview   |
 | 477 | Implicitly Declared Classes/Instances  | 22           | Standard  |
 | 482 | Flexible Constructor Bodies (Valhalla) | 24           | Preview   |
 | 401 | Value Classes (Valhalla)               | TBD          | Preview   |
 | 412 | Foreign Function and Memory API (prev) | 19           | Preview   |
 | 395 | Records                                | 16           | Standard  |
-| 409 | Sealed Classes                         | 17           | Standard  |
+| 409 | [Sealed Classes](/glossary/)                         | 17           | Standard  |
 
 </div>
 

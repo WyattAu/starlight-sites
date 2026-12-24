@@ -38,13 +38,13 @@ Standard EU speed limits (unless otherwise signed):
 
 ## Alcohol Limits
 
-EU countries have strict alcohol limits for drivers:
+EU countries have strict [alcohol limits](/glossary/) for drivers:
 
 - **Most EU countries**: 0.05% BAC (50mg/100ml)
 - **Germany**: 0.05% BAC (0.00% for new drivers)
 - **France**: 0.05% BAC (0.02% for new drivers)
 - **Sweden**: 0.02% BAC
-- **Czech Republic**: 0.00% BAC (zero tolerance)
+- **Czech Republic**: 0.00% BAC ([zero tolerance](/glossary/))
 
 ### Penalties
 
@@ -61,7 +61,7 @@ When driving in the EU, you must carry:
 - Vehicle registration document (V5C or equivalent)
 - Proof of insurance (Green Card or EU insurance card)
 - Passport or national ID card
-- European Health Insurance Card (EHIC)
+- [European Health Insurance Card (EHIC)](/glossary/)
 
 ## Child Safety
 
@@ -114,7 +114,7 @@ You are driving from the UK to France via the Channel Tunnel.
 - Green Card or EU insurance card
 - Passport
 - European Health Insurance Card (EHIC)
-- Warning triangle and reflective vests (required in France)
+- [Warning triangle](/glossary/) and reflective vests (required in France)
 
 ## Cross-References
 

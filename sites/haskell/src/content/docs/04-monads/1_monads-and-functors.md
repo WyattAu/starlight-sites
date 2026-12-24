@@ -21,7 +21,7 @@ categories:
 
 ## The Monad Concept
 
-A monad is a design pattern for structuring computations. In Haskell, a monad wraps a value in a
+A [monad](/glossary/) is a design pattern for structuring computations. In [Haskell](/glossary/), a monad wraps a value in a
 computational context that defines how operations chain together. Each monad provides its own rules
 for sequencing and combining computations.
 
@@ -311,7 +311,7 @@ runMoves = execState (mapM_ move) (0, 0)
 
 ## Reader Monad
 
-The `Reader` monad provides access to a shared read-only environment. It is useful for
+The `Reader` monad provides access to a shared [read](/glossary/)-only environment. It is useful for
 configuration, dependency injection, and computations that need access to a common context:
 
 ```haskell
@@ -514,7 +514,7 @@ main = do
 
 ### Alternative
 
-`Alternative` provides a choice operation for Applicative functors:
+`Alternative` provides a choice operation for [Applicative](/glossary/) functors:
 
 ```haskell
 class Applicative f => Alternative f where
@@ -566,7 +566,7 @@ findValue k = msum [lookup1 k map1, lookup2 k map2]
 
 ## Kleisli Composition
 
-Kleisli composition (`<=<` and `>=>`) composes monadic functions:
+Kleisli [composition](/glossary/) (`<=<` and `>=>`) composes monadic functions:
 
 ```haskell
 -- Kleisli arrow: a -> m b
@@ -698,9 +698,9 @@ runApp config state action =
 
 ## Intuition
 
-Monads are like containers with rules. A Maybe monad is a box that might be empty. An IO monad is a box that performs side effects. The rules say how to put values into the box (return) and how to chain operations on boxed values (>>=). Understanding monads is like understanding how to work with packages: you must follow the shipping rules to move items safely.
+Monads are like containers with rules. A [Maybe monad](/glossary/) is a box that might be empty. An [IO monad](/glossary/) is a box that performs side effects. The rules say how to put values into the box (return) and how to chain operations on boxed values (>>=). Understanding monads is like understanding how to work with packages: you must follow the shipping rules to move items safely.
 
-The do notation is like a recipe. Each line in a do block is a step, and the monad handles the plumbing between steps. Without do notation, you would chain operations manually with >>=. With do notation, it reads like a normal sequential program, even though the underlying operations might be doing something complex like handling failures or performing I/O.
+The [do notation](/glossary/) is like a recipe. Each line in a do block is a step, and the monad handles the plumbing between steps. Without do notation, you would chain operations manually with >>=. With do notation, it reads like a normal sequential program, even though the underlying operations might be doing something complex like handling failures or performing I/O.
 
 ## Worked Examples
 
@@ -732,7 +732,7 @@ computeSuccess = do
 -- computeSuccess => Just 7.25
 ```
 
-**Explanation:** The `do` notation chains `Maybe` computations. If any step returns `Nothing`, the entire chain short-circuits. The final `return` wraps the result in `Just`. This eliminates manual pattern matching at each step.
+**Explanation:** The `do` notation chains `Maybe` computations. If any step returns `Nothing`, the entire chain short-circuits. The final `return` wraps the result in `Just`. This eliminates manual [pattern matching](/glossary/) at each step.
 
 ---
 
@@ -747,7 +747,7 @@ computeSuccess = do
 
 ### Example 2: State Monad for a Counter
 
-**Problem:** Use the State monad to build a counter that increments and decrements, threading state through pure computations.
+**Problem:** Use the [State monad](/glossary/) to build a counter that increments and decrements, threading state through pure computations.
 
 ```haskell
 import Control.Monad.State
@@ -797,7 +797,7 @@ counterProgram = do
 
 ### Example 3: List Monad for Non-Deterministic Computing
 
-**Problem:** Use the list monad to generate all possible combinations of dice rolls.
+**Problem:** Use the [list](/glossary/) monad to generate all possible combinations of dice rolls.
 
 ```haskell
 import Control.Monad (guard)
@@ -839,7 +839,7 @@ pythagoreanTriples = do
 
 ### Example 4: Writer Monad for Logging
 
-**Problem:** Use the Writer monad to compute a value while accumulating log messages.
+**Problem:** Use the [Writer monad](/glossary/) to compute a value while accumulating log messages.
 
 ```haskell
 import Control.Monad.Writer
@@ -872,7 +872,7 @@ combined = do
 
 ## Common Mistakes
 
-**Confusing `fmap` with monadic bind `>>=`.** `fmap` applies a pure function inside a functor: `fmap f x` wraps `f` over the value. The bind operator `>>=` threads an effectful computation: `x >>= f` unwraps `x`, applies `f` (which produces a new monadic value), and combines the effects. Using `fmap` when you need `>>=` gives type errors.
+**Confusing `fmap` with monadic bind `>>=`.** `fmap` applies a [pure function](/glossary/) inside a [functor](/glossary/): `fmap f x` wraps `f` over the value. The bind operator `>>=` threads an effectful computation: `x >>= f` unwraps `x`, applies `f` (which produces a new monadic value), and combines the effects. Using `fmap` when you need `>>=` gives type errors.
 
 **Assuming all monads compose automatically.** Different monads do not automatically stack. To combine effects (like Maybe and IO), you need monad transformers like `MaybeT IO`. Writing a do-block that mixes `Maybe` and `IO` actions directly does not work because they are different monadic types.
 
@@ -880,6 +880,6 @@ combined = do
 
 ## Cross-References
 
-- [Type Classes](/03-type-classes/1_type-classes/) - How Functor, Applicative, and Monad form a type class hierarchy
+- [Type Classes](/03-type-classes/1_type-classes/) - How Functor, Applicative, and Monad form a [type class](/glossary/) hierarchy
 - [Pattern Matching](/02-pattern-matching/1_pattern-matching/) - How pattern matching on Maybe and Either enables monadic error handling
 - [Concurrency](https://ruby.wyattau.com/05-advanced/concurrency/) - How IO monad and STM provide composable concurrency primitives

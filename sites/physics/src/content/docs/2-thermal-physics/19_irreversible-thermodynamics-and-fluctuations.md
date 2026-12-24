@@ -17,9 +17,9 @@ description: "The classical fluctuation-dissipation theorem relates the autocorr
 }
 </script>
 
-**History.** The linear-response synthesis is the Green-Kubo formalism of the 1950s, named for Murray S. Green and Ryogo Kubo, who turned the fluctuation-dissipation theorem into a recipe: every transport coefficient is a time integral of an equilibrium correlation function. The modern chapter came four decades later: Denis Evans and colleagues derived the first fluctuation theorem in 1993, Christopher Jarzynski published his equality in 1997, and Gavin Crooks strengthened it to the full forward-reverse relation in 1999, results that quantify how often a small system appears to run the second law backwards, confirmed in single-molecule experiments within a few years.
+**History.** The linear-response synthesis is the Green-Kubo formalism of the 1950s, named for Murray S. Green and Ryogo Kubo, who turned the fluctuation-dissipation theorem into a recipe: every transport coefficient is a time integral of an [equilibrium](/glossary/) correlation function. The modern chapter came four decades later: Denis Evans and colleagues derived the first fluctuation theorem in 1993, Christopher Jarzynski published his equality in 1997, and Gavin Crooks strengthened it to the full forward-reverse relation in 1999, results that quantify how often a small system appears to run the second law backwards, confirmed in single-molecule experiments within a few years.
 
-**Ponder (attempt the reading).** The time-domain statement says the response function is a derivative of an equilibrium correlation: $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$. Attempt to read the Brownian example against it: the velocity correlation $\langle v(t) v(0) \rangle = \frac{k_B T}{m} e^{-t/\tau}$ must encode the mobility. Attempt to extract the Einstein relation from it.
+**Ponder (attempt the reading).** The time-domain statement says the response function is a derivative of an equilibrium correlation: $\chi(t) = \frac{1}{k_B T} \frac{d}{dt} \langle A(t) A(0) \rangle$. Attempt to read the Brownian example against it: the [velocity](/glossary/) correlation $\langle v(t) v(0) \rangle = \frac{k_B T}{m} e^{-t/\tau}$ must encode the mobility. Attempt to extract the Einstein relation from it.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -49,7 +49,7 @@ Gives the mobility $\mu = e\tau/m$ (Einstein relation).
 
 ### 19.2 Johnson--Nyquist Noise Spectrum
 
-The voltage noise spectrum across a resistor $R$ at temperature $T$:
+The voltage noise spectrum across a [resistor](/glossary/) $R$ at temperature $T$:
 
 $$
 S_V(f) = 4k_BTR
@@ -65,7 +65,7 @@ $$
 
 ### 19.3 Jarzynski Equality
 
-The **Jarzynski equality** (1997) connects non-equilibrium work to equilibrium free energy
+The **Jarzynski equality** (1997) connects non-equilibrium [work](/glossary/) to equilibrium free energy
 differences:
 
 $$
@@ -165,14 +165,14 @@ The fluctuation-dissipation theorem unifies these: the Einstein relation and Joh
 ### 19.6 Common Pitfalls
 
 - **Applying the FDT only to equilibrium systems.** The standard FDT assumes the system is in thermal equilibrium. **Fix:** For non-equilibrium steady states, use generalised fluctuation-dissipation relations that include additional correlation terms.
-- **Confusing white noise with infinite power.** Johnson-Nyquist noise is white only up to $f \sim k_BT/h \approx 6$ THz at 300 K; above this, quantum effects cut off the spectrum. **Fix:** Use $S_V(f) = 4k_BTR \cdot [\hbar f/(k_BT)]/[\exp(\hbar f/k_BT) - 1]$ for the quantum-corrected spectrum.
+- **Confusing white noise with infinite [power](/glossary/).** Johnson-Nyquist noise is white only up to $f \sim k_BT/h \approx 6$ THz at 300 K; above this, quantum effects cut off the spectrum. **Fix:** Use $S_V(f) = 4k_BTR \cdot [\hbar f/(k_BT)]/[\exp(\hbar f/k_BT) - 1]$ for the quantum-corrected spectrum.
 - **Assuming Jarzynski equality only applies to slow processes.** The equality holds for arbitrarily fast (even instantaneous) processes. **Fix:** The work distribution for a fast process has large tails, but the exponential average still equals $e^{-\beta\Delta F}$, verify with the two-level example.
 - **Forgetting to take the exponential average in experiments.** The average $\langle e^{-\beta W}\rangle$ is dominated by rare trajectories with negative work, requiring many samples to converge. **Fix:** Use Bennett's acceptance ratio or Hummer-Szabo estimator for better convergence.
 
 ### 19.7 Applications
 
 - **Single-molecule biophysics:** Optical tweezers measure the work needed to unfold RNA/DNA hairpins; the Jarzynski equality extracts the folding free energy without requiring reversible pulling.
-- **Nanoscale heat transfer:** The FDT predicts thermal noise in nanomechanical resonators (cantilevers, membranes), limiting force sensitivity in AFM and gravitational-wave detectors.
+- **Nanoscale [heat](/glossary/) transfer:** The FDT predicts thermal noise in nanomechanical resonators (cantilevers, membranes), limiting force sensitivity in AFM and gravitational-wave detectors.
 - **Circuit design:** Johnson-Nyquist noise sets the fundamental noise floor in amplifiers and receivers; cryogenic cooling reduces $S_V$ linearly with $T$.
 - **Molecular dynamics:** The Crooks theorem is used to compute free energy differences from non-equilibrium pulling simulations, avoiding expensive equilibrium sampling.
 - **Brownian ratchets:** Fluctuation theorems constrain the efficiency of molecular motors and information-driven devices (Maxwell's demon).
@@ -193,11 +193,11 @@ The fluctuation-dissipation theorem unifies these: the Einstein relation and Joh
 
 ## Intuition
 
-Irreversible thermodynamics describes systems that are driven away from equilibrium and eventually settle into a steady state. The Onsager relations reveal a deep symmetry: the way a temperature gradient drives particle flow is mathematically related to how a concentration gradient drives heat flow. Entropy production is always positive in irreversible processes, providing an arrow of time. Fluctuation theorems extend these ideas to small systems where thermal noise dominates, showing that entropy-decreasing fluctuations are possible but exponentially unlikely. These frameworks connect microscopic randomness to macroscopic irreversibility, explaining why heat flows from hot to cold and why perpetual motion machines are impossible.
+Irreversible thermodynamics describes systems that are driven away from equilibrium and eventually settle into a steady state. The Onsager relations reveal a deep symmetry: the way a temperature gradient drives particle flow is mathematically related to how a concentration gradient drives heat flow. [Entropy](/glossary/) production is always positive in irreversible processes, providing an arrow of time. Fluctuation theorems extend these ideas to small systems where thermal noise dominates, showing that entropy-decreasing fluctuations are possible but exponentially unlikely. These frameworks connect microscopic randomness to macroscopic irreversibility, explaining why heat flows from hot to cold and why perpetual motion machines are impossible.
 
 ### 19.9 Worked Example: Johnson-Nyquist Noise in an RC Circuit
 
-**Problem.** A $10$ k$\Omega$ resistor at $T = 300$ K is connected to a $1$ nF capacitor. Compute the RMS voltage fluctuation across the capacitor and the noise power in a $1$ MHz bandwidth.
+**Problem.** A $10$ k$\Omega$ resistor at $T = 300$ K is connected to a $1$ nF [capacitor](/glossary/). Compute the RMS voltage fluctuation across the capacitor and the noise power in a $1$ MHz bandwidth.
 
 **Solution.** The voltage noise spectral density is $S_V(f) = 4k_BTR = 4(1.38\times10^{-23})(300)(10^4) \approx 1.66\times10^{-16}$ V$^2$/Hz. In a $\Delta f = 1$ MHz bandwidth:
 

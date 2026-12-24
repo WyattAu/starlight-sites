@@ -12,8 +12,8 @@ categories:
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 When a C++ program executes `new int` or `std::vector::push_back`. It requests "Dynamic Storage
-Duration." Unlike the stack, which is managed by a simple pointer increment/decrement instruction,
-The Heap requires complex interaction with the Operating System Kernel.
+Duration." Unlike the [stack](/glossary/), which is managed by a simple pointer increment/decrement instruction,
+The [Heap](/glossary/) requires complex interaction with the Operating System Kernel.
 
 ## 1. Virtual Memory Architecture
 
@@ -45,14 +45,14 @@ On POSIX systems, `malloc` uses two distinct syscalls to acquire memory.
 
 ### Mechanism A: The Program Break (`brk` / `sbrk`)
 
-The "Data Segment" follows the code and static data in memory. The **Program Break** marks the end
+The "Data Segment" follows the code and static data in memory. The **Program [Break](/glossary/)** marks the end
 of this segment.
 
 - **Action:** To allocate memory, `malloc` calls `sbrk(size)` to increment the pointer, effectively
   growing the heap upwards.
 - **Pros:** Extremely fast (simple pointer arithmetic in the kernel).
 - **Cons:**
-- **Contiguous constraint:** You can only grow or shrink the _end_. You cannot return a hole in the
+- **Contiguous constraint:** You can only grow or shrink the _end_. You cannot [return](/glossary/) a hole in the
   middle to the OS.
 - **Serialization:** Modifying the break is a global operation, requiring locking in multi-threaded
   apps.
@@ -89,12 +89,12 @@ Wasting RAM on unused capacity.
 
 If syscalls operate on 4KB pages, why can we `new int` (4 bytes)?
 
-The C++ runtime includes a **User-Space Allocator** (implementations include glibc `ptmalloc`
+The C++ [runtime](/glossary/) includes a **User-Space Allocator** (implementations include glibc `ptmalloc`
 `jemalloc, tcmalloc`Or MSVC Heap). This component acts as a middleman.
 
 ### Architecture of an Allocator
 
-1. **Arenas:** To prevent thread contention, memory is divided into Arenas (one per core/thread).
+1. **Arenas:** To prevent [thread](/glossary/) contention, memory is divided into Arenas (one per core/thread).
 2. **Bins / Free Lists:** Memory chunks are categorized by size (e.g., a list of available 32-byte
    chunks, 64-byte chunks).
 3. **Metadata:** Each chunk has a header (hidden bytes before the pointer returned to you) storing
@@ -117,7 +117,7 @@ This logic makes `new` non-deterministic and significantly slower than stack all
 Glibc's `ptmalloc` (derived from dlmalloc) is the default allocator on most Linux systems. It
 Organizes free chunks into bins:
 
-**Fast Bins:** Small chunks (up to 128 bytes) stored in singly-linked lists per size class.
+**Fast Bins:** Small chunks (up to 128 bytes) stored in singly-linked lists per size [class](/glossary/).
 Allocation and deallocation are O(1) --- just pop/push from the list.
 
 **Unsorted Bin:** A catch-all bin for recently freed chunks. When a chunk is freed, it goes here
@@ -157,7 +157,7 @@ Modern OS kernels (especially Linux) are often configured to **Overcommit**.
 - `malloc(1GB)` may succeed even if the system has only 512MB RAM.
 - The physical RAM is not consumed until you _write_ to the pages.
 - **Risk:** If you write to it and RAM is exhausted, the OOM (Out of Memory) Killer terminates the
-  process.
+  [process](/glossary/).
 
 ## 6. Stack vs Heap Allocation Tradeoffs
 
@@ -169,16 +169,16 @@ Understanding when to use stack vs heap allocation is critical for performance a
 | -------------- | ----------------------------- | ---------------------------------------- |
 | Speed          | ~1 cycle (pointer bump)       | ~100-1000 cycles (search, bookkeeping)   |
 | Size limit     | Small ( 1-8 MB)               | Large (limited by virtual address space) |
-| Lifetime       | Automatic (scope-based)       | Manual (delete/free or smart pointers)   |
+| Lifetime       | Automatic ([scope](/glossary/)-based)       | Manual (delete/free or smart pointers)   |
 | Thread safety  | Each thread has its own stack | Shared heap --- requires synchronization |
 | Fragmentation  | None (LIFO deallocation)      | Both internal and external               |
-| Cache locality | Excellent (contiguous)        | Variable (depends on allocation pattern) |
+| Cache locality | Excellent (contiguous)        | [Variable](/glossary/) (depends on allocation pattern) |
 
 </div>
 
 **Rule of thumb:** Allocate on the stack by default. Use the heap only when:
 
-- The object is too large for the stack
+- The [object](/glossary/) is too large for the stack
 - The object must outlive the current scope
 - The size is not known at compile time
 
@@ -213,7 +213,7 @@ void stack_vs_heap_benchmark() \{
 
 ## 7. Arena Allocation Pattern
 
-Arena (or region) allocation is a strategy that allocates a large block once and then sub-divides it
+Arena (or region) allocation is a [strategy](/glossary/) that allocates a large block once and then sub-divides it
 with simple pointer bumps. All objects in the arena are freed at once when the arena is destroyed.
 This eliminates fragmentation and provides near-stack allocation speed for dynamic workloads:
 
@@ -340,7 +340,7 @@ C++ standard containers parameterize their memory management through the **Alloc
 ### Proof of Allocator Requirements
 
 **Theorem.** A type `A` satisfies the `Allocator` concept for type `T` if and only if it provides
-The following member types and functions, with the specified semantics [N4950 §9.4.2]:
+The following member types and functions, with the specified [semantics](/glossary/) [N4950 §9.4.2]:
 
 **Proof (by enumeration of requirements).** We verify each requirement from [N4950 §9.4.2.1]:
 
@@ -453,7 +453,7 @@ void tracking_demo() \{
 </div>
 
 These numbers are approximate and vary by platform, allocator implementation, allocation size, and
-Fragmentation state.
+Fragmentation [state](/glossary/).
 
 ## 11. Inspection and Verification
 
@@ -533,7 +533,7 @@ It is invaluable for finding:
 
 ## 13. AddressSanitizer for Heap Issues
 
-AddressSanitizer (ASan) is a compiler instrumentation tool that catches heap errors at runtime with
+AddressSanitizer (ASan) is a [compiler](/glossary/) instrumentation tool that catches heap errors at runtime with
 Minimal overhead (~2x slowdown):
 
 ```bash
@@ -629,7 +629,7 @@ The heap is the Wild West of memory, vast and untamed, where any object can live
    long-running workloads with many small allocations.
 
 4. **Not checking `new` failure.** By default, `new` throws `std::bad_alloc` on failure. Use
-   `new(std::nothrow)` to get `nullptr` instead, or catch the exception.
+   `new(std::nothrow)` to get `nullptr` instead, or catch the [exception](/glossary/).
 
 5. **Premature optimization with custom allocators.** The default allocator is highly optimized for
    general use. Only switch to a custom allocator after profiling shows it is a bottleneck.
@@ -651,7 +651,7 @@ The heap is the Wild West of memory, vast and untamed, where any object can live
    leading to confusing accounting. The SBO buffer is part of the object itself, not heap-allocated.
 
 9. **Thread safety of `malloc`/`free`.** The C standard guarantees that `malloc` and `free` are
-   thread-safe [C11 §7.22.1]. However, the global heap lock is a significant contention point in
+   thread-safe [C11 §7.22.1]. However, the global heap [lock](/glossary/) is a significant contention point in
    multi-threaded applications. Arena and pool allocators reduce contention by giving each thread
    its own allocation context.
 

@@ -81,7 +81,7 @@ South Korea, Australia, and New Zealand.
 
 ### The World Trade Organisation (WTO)
 
-The WTO, established in 1995, sets and enforces rules governing international trade. Its core
+The WTO, established in 1995, sets and enforces rules governing international trade. Its [core](/glossary/)
 Principles include most-favoured-nation treatment (non-discrimination between trading partners),
 National treatment (equal treatment of domestic and foreign goods), and the reduction of trade
 Barriers.

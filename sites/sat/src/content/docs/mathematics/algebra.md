@@ -20,12 +20,12 @@ SAT mathematics study notes - Algebra
 
 ## Key Concepts
 
-- **Linear Equations**: y = mx + b models constant rate of change. Slope m = rise/run; b is the starting value. Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
-- **Quadratic Equations**: y = ax² + bx + c models parabolic relationships. Solutions found by factoring, completing the square, or the quadratic formula: x = (-b ± √(b²-4ac)) / 2a.
+- **Linear Equations**: y = mx + b models constant [rate](/glossary/) of change. [Slope](/glossary/) m = rise/run; b is the starting value. Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
+- **Quadratic Equations**: y = ax² + bx + c models parabolic relationships. Solutions found by [factoring](/glossary/), completing the square, or the [quadratic formula](/glossary/): x = (-b ± √(b²-4ac)) / 2a.
 - **Systems of Equations**: two or more equations solved simultaneously. Use substitution (solve one equation, substitute into the other) or elimination (add/subtract equations to eliminate a variable).
-- **Inequalities**: like equations but with <, >, ≤, ≥. Flip the inequality when multiplying/dividing by a negative number.
+- **Inequalities**: like equations but with <, >, ≤, ≥. Flip the [inequality](/glossary/) when multiplying/dividing by a negative number.
 - **Exponents and Radicals**: $a^m \cdot a^n = a^{m+n}$, $(a^m)^n = a^{mn}$, $\sqrt[n]{a^m} = a^{m/n}$.
-- **Absolute Value**: $|x| = x$ if $x \geq 0$, $|x| = -x$ if $x < 0$. Solve by considering both cases.
+- **[Absolute Value](/glossary/)**: $|x| = x$ if $x \geq 0$, $|x| = -x$ if $x < 0$. Solve by considering both cases.
 
 ## Key Formulas
 
@@ -35,8 +35,8 @@ SAT mathematics study notes - Algebra
 | ------- | --------- | ------------- |
 | Slope | $m = \frac{y_2 - y_1}{x_2 - x_1}$ | Finding rate of change between two points |
 | Quadratic Formula | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | Solving $ax^2 + bx + c = 0$ when factoring fails |
-| Discriminant | $\Delta = b^2 - 4ac$ | Positive: 2 real roots; Zero: 1 repeated root; Negative: no real roots |
-| Vertex Form | $y = a(x-h)^2 + k$ | Identifying vertex $(h, k)$ of parabola |
+| [Discriminant](/glossary/) | $\Delta = b^2 - 4ac$ | Positive: 2 real roots; Zero: 1 repeated root; Negative: no real roots |
+| [Vertex](/glossary/) Form | $y = a(x-h)^2 + k$ | Identifying vertex $(h, k)$ of parabola |
 | Distance | $d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$ | Distance between two points |
 | Midpoint | $M = \left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)$ | Finding the centre of a line segment |
 
@@ -141,7 +141,7 @@ Algebra is the art of solving mysteries by letting unknowns represent clues. Whe
 
 ## Cross-References
 
-- [Geometry](/mathematics/geometry/) -- Algebraic techniques are used to solve geometric problems including coordinate geometry and equations of circles.
+- [Geometry](/mathematics/geometry/) -- Algebraic techniques are used to solve geometric problems including [coordinate geometry](/glossary/) and equations of circles.
 - [Data Analysis](/mathematics/data-analysis/) -- Statistical formulas and linear models use algebraic manipulation to calculate means, slopes, and correlations.
 - [Reading Comprehension](/reading/comprehension/) -- Interpreting graphs and tables in reading passages requires algebraic reasoning.
 

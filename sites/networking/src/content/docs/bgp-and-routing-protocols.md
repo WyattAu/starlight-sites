@@ -22,13 +22,13 @@ categories:
 ## Overview
 
 Routing is the process of selecting a path across a network for traffic to travel from a source to a
-Destination. Every packet your systems send -- whether it is an API call to another data center, a
-DNS query to a resolver, or a user request to your load balancer -- relies on routing protocols to
+Destination. Every [packet](/glossary/) your systems send -- whether it is an API call to another data center, a
+DNS query to a resolver, or a user request to your [load balancer](/glossary/) -- relies on routing protocols to
 Determine where it goes.
 
-This section covers the full spectrum of routing, from static routes on a single router to BGP
-Sessions between autonomous systems that make the Internet function. The emphasis is on practical
-Understanding: what each protocol does, how it makes decisions, where it fails, and how to
+This section covers the full spectrum of routing, from static routes on a single [router](/glossary/) to BGP
+Sessions between autonomous systems that make the [Internet](/glossary/) function. The emphasis is on practical
+Understanding: what each [protocol](/glossary/) does, how it makes decisions, where it fails, and how to
 Troubleshoot it.
 
 ## Routing Fundamentals
@@ -36,7 +36,7 @@ Troubleshoot it.
 ### Routed Protocols vs Routing Protocols
 
 **Definition.** A **routed protocol** is a network-layer protocol that defines the packet format and
-Addressing used to deliver data from source to destination. IP (both IPv4 and IPv6) is a routed
+Addressing used to deliver data from source to destination. IP (both [IPv4](/glossary/) and [IPv6](/glossary/)) is a routed
 Protocol. A **routing protocol** is a protocol that routers use to dynamically share routing
 Information and build their routing tables. OSPF, BGP, and EIGRP are routing protocols.
 
@@ -54,7 +54,7 @@ Entry contains:
 | ----------- | --------------------------------------------------------------------------------- |
 | Destination | The network or host address being routed to (prefix)                              |
 | Mask        | The subnet mask defining the prefix length                                        |
-| Gateway     | The next-hop IP address                                                           |
+| [Gateway](/glossary/)     | The next-hop IP address                                                           |
 | Interface   | The outgoing interface to reach the next hop                                      |
 | Metric      | The cost of the route (lower is preferred unless administrative distance differs) |
 | Protocol    | How the route was learned (connected, static, OSPF, BGP, etc.)                    |
@@ -87,7 +87,7 @@ Routes enter the routing table from three sources:
    Administrative distance: 0. These are always the most trusted.
 
 2. **Static routes.** Manually configured by an administrator. Administrative distance: 1 (default),
-   configurable. Used when the network topology is simple or you need explicit control.
+   configurable. Used when the network [topology](/glossary/) is simple or you need explicit control.
 
 3. **Dynamic routes.** Learned through routing protocols (OSPF, BGP, EIGRP, RIP, IS-IS). Each
    protocol has a default administrative distance.
@@ -147,7 +147,7 @@ ip route 192.168.2.0 255.255.255.0 Ethernet0/1
 ```
 
 :::caution
-Ethernet) requires proxy ARP to function correctly, which can cause unexpected behavior. Prefer
+[Ethernet](/glossary/)) requires proxy ARP to function correctly, which can cause unexpected behavior. Prefer
 Next-hop addresses on multi-access links.
 :::
 
@@ -194,7 +194,7 @@ If the primary link to 10.0.0.1 goes down, the floating static route via 10.0.0.
 | Topology changes    | Rare or none                        | Frequent                                 |
 | Administrative load | Low (initially), high to maintain   | Higher initial setup, lower ongoing      |
 | Convergence         | None (or manual failover)           | Automatic                                |
-| Bandwidth usage     | None                                | Protocol overhead                        |
+| [Bandwidth](/glossary/) usage     | None                                | Protocol overhead                        |
 | Predictability      | Full control                        | Protocol-dependent                       |
 | Scalability         | Poor                                | Good                                     |
 | Typical use case    | Stub networks, default routes, DMZs | Enterprise backbones, ISP core, Internet |
@@ -253,8 +253,8 @@ Networks. For anything beyond a lab or a tiny office, use OSPF instead.
 | -------------- | ------------------------ | ------------------------- |
 | Transport      | UDP port 520             | UDP port 520              |
 | Subnet masks   | Not supported (classful) | Included (classless/VLSM) |
-| Authentication | None                     | Plain text or MD5         |
-| Updates        | Broadcast                | Multicast (224.0.0.9)     |
+| [Authentication](/glossary/) | None                     | Plain text or MD5         |
+| Updates        | [Broadcast](/glossary/)                | Multicast (224.0.0.9)     |
 | Next-hop       | Not supported            | Supported                 |
 
 </div>
@@ -275,7 +275,7 @@ RIP implements several mechanisms to prevent routing loops:
 **Maximum hop count (16 = unreachable):** A route that increments past 15 hops is discarded.
 
 **Split horizon:** A router does not advertise a route back out the interface through which it was
-Learned. This prevents the classic two-node routing loop.
+Learned. This prevents the classic two-[node](/glossary/) routing loop.
 
 **Route poisoning:** When a route becomes unreachable, the router advertises it with a metric of 16
 (infinity) instead of waiting for the hold-down timer to expire. This speeds convergence.
@@ -465,7 +465,7 @@ is the IGP of choice for many Tier-1 ISPs.
 ### NET Addresses
 
 IS-IS routers are identified by **Network Entity Titles** (NETs), which are NSAP addresses with an
-N-SEL (Network Service Access Point Selector) of 00. A NET has the format:
+N-SEL (Network Service [Access Point](/glossary/) Selector) of 00. A NET has the format:
 
 ```
 AreaID.SystemID.NSEL
@@ -670,7 +670,7 @@ interface Loopback0
 ### NLRI
 
 **Definition.** **Network Layer Reachability Information** (NLRI) is the set of IP prefixes that a
-BGP speaker advertises. In IPv4 unicast BGP, NLRI is a prefix and length (e.g., 203.0.113.0/24). In
+BGP speaker advertises. In IPv4 [unicast](/glossary/) BGP, NLRI is a prefix and length (e.g., 203.0.113.0/24). In
 MP-BGP, NLRI can carry IPv6 prefixes, VPNv4/VPNv6 prefixes, MPLS labels, and more.
 
 ### BGP Path Attributes
@@ -1029,7 +1029,7 @@ inserted between the layer 2 header and the layer 3 header.
 
 ### Label Switching and LSP
 
-1. An **ingress Label Switch Router** (LSR) receives an IP packet, classifies it, and pushes a label
+1. An **ingress Label [Switch](/glossary/) Router** (LSR) receives an IP packet, classifies it, and pushes a label
    onto the packet.
 2. Intermediate LSRs swap the incoming label for an outgoing label based on their label forwarding
    table (LFIB). No IP lookup is performed.
@@ -1334,7 +1334,7 @@ Flapping rather than suppress the route. Use dampening carefully.
 
 ### Split Horizon Violation Over NBMA
 
-Split horizon is automatically disabled on physical interfaces using Frame Relay encapsulation. On
+Split horizon is automatically disabled on physical interfaces using Frame Relay [encapsulation](/glossary/). On
 NBMA networks (Frame Relay, X.25, ATM), subinterfaces behave differently:
 
 - **Point-to-point subinterfaces:** Split horizon is disabled (correct behavior, since there is only

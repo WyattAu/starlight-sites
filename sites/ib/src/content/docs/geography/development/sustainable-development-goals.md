@@ -99,7 +99,7 @@ Approximately 2 billion people live in countries experiencing high water stress.
 ### SDG 11: Sustainable Cities and Communities
 
 SDG 11 aims to "make cities and human settlements inclusive, safe, resilient and sustainable." This
-goal is central to geography because it addresses urbanisation, one of the defining demographic
+goal is central to [geography](/glossary/) because it addresses urbanisation, one of the defining demographic
 Trends of the 21st century.
 
 **Progress and challenges.** Urban areas are growing rapidly: the global urban population is

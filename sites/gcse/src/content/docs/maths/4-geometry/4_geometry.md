@@ -25,13 +25,13 @@ categories:
 
 Geometry is the mathematics of **shape, size, and space**. The key insight is that geometric properties (angles, lengths, areas) follow logical rules that can be proved from a small number of axioms. Understanding these rules lets you calculate unknown measurements from known ones.
 
-**Why angles matter:** Angles describe rotation and direction. Angles on a straight line sum to 180°, angles around a point sum to 360°, and angles in a triangle sum to 180°. These rules are not arbitrary, they follow from the geometry of flat space. In curved space (like on a sphere), triangle angles sum to more than 180°.
+**Why angles matter:** Angles describe [rotation](/glossary/) and direction. Angles on a straight line sum to 180°, angles around a point sum to 360°, and angles in a triangle sum to 180°. These rules are not arbitrary, they follow from the geometry of flat space. In curved space (like on a sphere), triangle angles sum to more than 180°.
 
-**Congruence vs similarity intuition:** Congruent shapes are identical in size and shape, they can be mapped onto each other by translation, rotation, or reflection. Similar shapes have the same shape but different sizes, one is a scaled version of the other. Congruence preserves lengths and angles; similarity preserves angles and ratios of lengths.
+**[Congruence](/glossary/) vs [similarity](/glossary/) intuition:** Congruent shapes are identical in size and shape, they can be mapped onto each other by [translation](/glossary/), rotation, or [reflection](/glossary/). Similar shapes have the same shape but different sizes, one is a scaled version of the other. Congruence preserves lengths and angles; similarity preserves angles and ratios of lengths.
 
 ## Geometry
 
-> **Info:** Board Coverage AQA Paper 1 & 2 | Edexcel Paper 1 & 2 | OCR Paper 2 & 3 | WJEC Unit 2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 & 2 | Edexcel Paper 1 & 2 | OCR Paper 2 & 3 | WJEC Unit 2
 >
 ## 1. Angle Properties
 
@@ -49,7 +49,7 @@ Geometry is the mathematics of **shape, size, and space**. The key insight is th
 
 </div>
 
-**Theorem (Angle sum of a triangle).** The interior angles of any triangle sum to $180^{\circ}$.
+**Theorem ([Angle](/glossary/) sum of a triangle).** The interior angles of any triangle sum to $180^{\circ}$.
 
 **Proof.** Let triangle $\triangle ABC$ have vertices $A$, $B$, $C$. Draw a line through $C$
 Parallel to $AB$. Label the intersection points of this line with the exterior of the triangle as
@@ -98,7 +98,7 @@ $\angle CFD = 65^{\circ}$ (vertically opposite $\angle EFD$).
 
 $\angle EFB = \angle EFD = 65^{\circ}$ (vertically opposite).
 
-**Worked Example (Higher Tier).** Two parallel lines are cut by a transversal. One interior angle is
+**Worked Example ([Higher Tier](/glossary/)).** Two [parallel lines](/glossary/) are cut by a transversal. One interior angle is
 $3x + 10^{\circ}$ and the co-interior angle is $2x + 20^{\circ}$. Find the value of $x$.
 
 Since co-interior angles sum to $180^{\circ}$:
@@ -171,7 +171,7 @@ $$
 
 ### 1.4 Bearings
 
-A **bearing** is an angle measured clockwise from north, always given as a three-figure number (e.g.
+A **[bearing](/glossary/)** is an angle measured clockwise from north, always given as a three-figure number (e.g.
 $045^{\circ}$ Not $45^{\circ}$).
 
 **Worked Example.** A ship sails from port $A$ on a bearing of $070^{\circ}$ for 80 km to point $B$.
@@ -214,7 +214,7 @@ $$
 a^2 + b^2 = c^2
 $$
 
-**Proof (area-based).** Consider a square of side $(a + b)$. Place four identical right-angled
+**Proof ([area](/glossary/)-based).** Consider a square of side $(a + b)$. Place four identical right-angled
 Triangles inside, each with legs $a$ and $b$ Arranged so that their hypotenuses form a smaller Square
 of side $c$ in the centre.
 
@@ -396,7 +396,7 @@ $B = \sin^{-1}(0.8035) \approx 53.5^{\circ}$ or $B = 180^{\circ} - 53.5^{\circ} 
 Both are valid since $53.5 + 40 = 93.5 \lt 180$ and $126.5 + 40 = 166.5 \lt 180$.
 
 **When to check for the ambiguous case:** Only when finding an _angle_ using the sine rule. If
-Finding a _side_, there is at most one solution.
+Finding a _side_, there is at most one [solution](/glossary/).
 
 ## 3. Circle Theorems
 
@@ -501,7 +501,7 @@ Therefore $AB = AC$. $\blacksquare$
 
 <div class="table-wrap">
 
-| Shape         | Area                         | Perimeter                               |
+| Shape         | Area                         | [Perimeter](/glossary/)                               |
 | ------------- | ---------------------------- | --------------------------------------- |
 | Rectangle     | $l \times w$                 | $2(l + w)$                              |
 | Triangle      | $\frac{1}{2}bh$              | Sum of sides                            |
@@ -522,7 +522,7 @@ $ah + (b-a)h = bh - ah + ah
 
 <div class="table-wrap">
 
-| Shape    | Volume                                          | Surface Area                                   |
+| Shape    | [Volume](/glossary/)                                          | Surface Area                                   |
 | -------- | ----------------------------------------------- | ---------------------------------------------- |
 | Cuboid   | $lwh$                                           | $2(lw + lh + wh)$                              |
 | Cylinder | $\pi r^2 h$                                     | $2\pi r^2 + 2\pi rh$                           |
@@ -566,7 +566,7 @@ frustum.
 
 The large cone has volume $\frac{1}{3}\pi \times 25 \times 12 = 100\pi$.
 
-The small cone has height 4 cm. By similar triangles, the radius ratio is $4/12 = 1/3$ So the small
+The small cone has height 4 cm. By similar triangles, the radius [ratio](/glossary/) is $4/12 = 1/3$ So the small
 Cone has radius $5/3$ cm.
 
 Volume of small cone: $\frac{1}{3}\pi \times \frac{25}{9} \times 4 = \frac{100\pi}{27}$.
@@ -579,12 +579,12 @@ Volume of frustum: $100\pi - \frac{100\pi}{27} = \frac{2600\pi}{27} \approx 302.
 
 <div class="table-wrap">
 
-| Transformation | Description                                                 |
+| [Transformation](/glossary/) | Description                                                 |
 | -------------- | ----------------------------------------------------------- |
 | Translation    | Movement by a vector $\begin{pmatrix} x \\ y \end{pmatrix}$ |
 | Reflection     | Mirror image across a line of reflection                    |
 | Rotation       | Turned about a centre by an angle and direction             |
-| Enlargement    | Scaled from a centre by a scale factor                      |
+| [Enlargement](/glossary/)    | Scaled from a centre by a scale factor                      |
 
 </div>
 
@@ -758,8 +758,8 @@ Height: $h = \sqrt{6^2 - (3\sqrt{2})^2} = \sqrt{36 - 18} = \sqrt{18} = 3\sqrt{2}
 
 ## Common Pitfalls
 
-- **Using degrees when your calculator is in radians mode** (or vice versa). Always check.
-- **Misidentifying which sides are opposite/adjacent** in trigonometry. Draw and label the triangle.
+- **Using degrees when your calculator is in radians [mode](/glossary/)** (or vice versa). Always check.
+- **Misidentifying which sides are opposite/adjacent** in [trigonometry](/glossary/). Draw and label the triangle.
 - **Using Pythagoras for non-right-angled triangles.** Use the sine or cosine rule instead.
 - **Confusing arc length and sector area formulas.** Arc length is a fraction of $2\pi r$; sector
   area is a fraction of $\pi r^2$.

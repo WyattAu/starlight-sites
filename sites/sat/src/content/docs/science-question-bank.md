@@ -24,7 +24,7 @@ description: "This page contains 15 practice problems covering general science t
 
 This page contains 15 practice problems covering general science topics commonly tested on
 standardised science sections such as the **ACT Science** test and other science-based assessments.
-Questions are organised by discipline and include data interpretation and experimental analysis
+Questions are organised by discipline and include [data interpretation](/glossary/) and experimental analysis
 problems.
 
 ---
@@ -89,7 +89,7 @@ $$
 
 In a certain plant species, flower colour is controlled by a single gene with two alleles: red ($R$)
 is dominant over white ($r$). A heterozygous plant ($Rr$) is crossed with a homozygous white plant
-($rr$). What is the expected phenotypic ratio of the offspring?
+($rr$). What is the expected phenotypic [ratio](/glossary/) of the offspring?
 
 **Solution:**
 
@@ -125,7 +125,7 @@ $rr$ displays the recessive white phenotype.
 ### Problem 3: Enzyme Kinetics
 
 An enzyme-catalysed reaction is studied at different substrate concentrations. The initial reaction
-rate is measured and the following data obtained:
+[rate](/glossary/) is measured and the following data obtained:
 
 <div class="table-wrap">
 
@@ -235,7 +235,7 @@ $$
 
 ### Problem 5: Gas Laws
 
-A gas occupies a volume of 2.00 L at a pressure of 1.50 atm and a temperature of 300 K. If the
+A gas occupies a [volume](/glossary/) of 2.00 L at a pressure of 1.50 atm and a temperature of 300 K. If the
 pressure is increased to 3.00 atm and the temperature is raised to 450 K, what is the new volume?
 
 **Solution:**
@@ -581,7 +581,7 @@ What is the acceleration of the ball, and how far does it fall in the first 3 se
 
 **Solution:**
 
-The acceleration is the slope of the velocity–time graph:
+The acceleration is the [slope](/glossary/) of the velocity–time graph:
 
 $$
 a = \frac{\Delta v}{\Delta t} = \frac{9.8 - 0}{1 - 0} = 9.8 \text{ m/s}^2
@@ -589,7 +589,7 @@ $$
 
 (Checking: $\frac{39.2}{4} = 9.8$, consistent throughout.)
 
-Distance in the first 3 seconds (area under the velocity–time graph, or using
+Distance in the first 3 seconds ([area](/glossary/) under the velocity–time graph, or using
 $s = \frac{1}{2}at^2$):
 
 $$
@@ -686,7 +686,7 @@ D indicates the river has sufficient self-purification capacity.
   experimenter changes; the dependent variable is the one measured. Mixing these up leads to
   incorrect conclusions about causation.
 - **Stating a correlation implies causation.** Just because two variables change together does not
-  mean one causes the other. SAT science questions frequently test this distinction.
+  [mean](/glossary/) one causes the other. SAT science questions frequently test this distinction.
 - **Forgetting to mention controlled variables.** Every experiment has variables that must be kept
   constant. Omitting them from an experimental design answer loses marks.
 - **Describing data without using numbers.** Vague descriptions like "the value increases" are

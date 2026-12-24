@@ -80,7 +80,7 @@ Step 2: Explain the literal meaning: The character's physical or emotional scars
 
 Step 3: Explain the figurative meaning: The metaphor suggests that suffering has been transformed into strength; the character uses past trauma as protection
 
-Step 4: Connect to theme: This reflects the broader theme of resilience and the idea that pain can become a source of power
+Step 4: Connect to theme: This reflects the broader theme of resilience and the idea that pain can become a source of [power](/glossary/)
 
 **Answer:** The extended metaphor of "scars as armour" transforms the character's suffering into a symbol of strength, suggesting that past trauma has been repurposed as emotional protection.
 

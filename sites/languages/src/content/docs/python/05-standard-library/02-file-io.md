@@ -644,7 +644,7 @@ the `FileNotFoundError` rather than checking existence first.
 
 ### `Path.glob()` and `Path.rglob()`
 
-Pattern matching for finding files:
+[Pattern matching](/glossary/) for finding files:
 
 ```python
 from pathlib import Path
@@ -1057,7 +1057,7 @@ with open("large_file.bin", "r+b") as f:
   (private).
 
 1. **Concurrency.** For read-write shared mappings, you need external synchronization (mutexes,
-   semaphores, file locks) to prevent data races between processes. `mmap` itself provides no
+   semaphores, file locks) to prevent [data races](/glossary/) between processes. `mmap` itself provides no
    synchronization.
 
 2. **Cannot use with text mode.** `mmap` operates on raw bytes. If you need text processing, you
@@ -1118,7 +1118,7 @@ Every open file consumes a file descriptor. The OS limits the number of file des
 reached, new `open()` calls raise `OSError: [Errno 24] Too many open files`.
 
 The garbage collector will eventually close files, but the timing is nondeterministic. In CPython,
-Reference counting closes files immediately when the last reference is dropped (in most cases), but
+[Reference counting](/glossary/) closes files immediately when the last reference is dropped (in most cases), but
 in other implementations (PyPy, with its garbage collector), the delay can be significant. In all
 Implementations, circular references prevent immediate collection.
 
@@ -1255,7 +1255,7 @@ implementation, and key applications.
 
 ## Intuition
 
-File I/O is the bridge between your program's temporary memory and the permanent world of stored data. Reading a file is like borrowing a book from a library: you open it, read what you need, and return it. The `with` statement ensures you always return the book, even if you get distracted mid-sentence. Text mode and binary mode are like reading a novel versus copying a photograph: one interprets the content, the other preserves it byte-for-byte. Buffered I/O is a librarian who checks out multiple books at once to save you trips to the shelf.
+File I/O is the bridge between your program's temporary memory and the permanent world of stored data. Reading a file is like [borrowing](/glossary/) a book from a library: you open it, read what you need, and return it. The `with` statement ensures you always return the book, even if you get distracted mid-sentence. Text mode and binary mode are like reading a novel versus copying a photograph: one interprets the content, the other preserves it byte-for-byte. Buffered I/O is a librarian who checks out multiple books at once to save you trips to the shelf.
 
 ## Worked Examples
 

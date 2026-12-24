@@ -22,9 +22,9 @@ categories:
 
 ## Irish Leaving Certificate
 
-The **Irish Leaving Certificate** (Leaving Cert or LC) is the final examination of the Irish
+The **Irish [Leaving Certificate](/glossary/)** (Leaving Cert or LC) is the final examination of the Irish
 Secondary school system, administered by the **State Examinations Commission** (SEC). It is taken by
-students aged 16 to 19 after two years of study in the Senior Cycle.
+students aged 16 to 19 after two years of study in the [Senior Cycle](/glossary/).
 
 ## Overview
 
@@ -68,27 +68,27 @@ All students must study:
 
 ### Subjects Covered in These Notes
 
-These notes provide comprehensive coverage for five Leaving Certificate subjects:
+These notes provide comprehensive coverage for five Leaving Certificate [subjects](/glossary/):
 
-1. **Mathematics** -- Algebra, calculus, geometry, trigonometry, probability, statistics, and number
+1. **Mathematics** -- [Algebra](/glossary/), [calculus](/glossary/), [geometry](/glossary/), [trigonometry](/glossary/), [probability](/glossary/), [statistics](/glossary/), and number
    theory.
-2. **Physics** -- Mechanics, light and waves, electricity, modern physics, and heat and
+2. **Physics** -- [Mechanics](/glossary/), light and [waves](/glossary/), [electricity](/glossary/), [modern physics](/glossary/), and [heat](/glossary/) and
    thermodynamics.
-3. **Chemistry** -- Atomic structure, bonding, stoichiometry, acids, bases, and organic chemistry.
-4. **Biology** -- Ecology, cell biology, human body systems, genetics and evolution, and plant
+3. **Chemistry** -- [Atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), acids, bases, and [organic chemistry](/glossary/).
+4. **Biology** -- [Ecology](/glossary/), [cell biology](/glossary/), [human body](/glossary/) systems, [genetics](/glossary/) and evolution, and plant
    biology.
-5. **Computer Science** -- Computer systems, data and databases, algorithms and programming,
+5. **Computer Science** -- Computer systems, data and [databases](/glossary/), [algorithms](/glossary/) and [programming](/glossary/),
    networking and security, and computational thinking.
 
 ## Exam Structure
 
 The Leaving Certificate examination is held annually in June. Each subject consists of one Or two
 written papers, each lasting between two and three hours. Some subjects also include Practical or
-project components that are assessed separately.
+[project](/glossary/) components that are assessed separately.
 
 ### Calculating Points
 
-For CAO (Central Applications Office) entry, Leaving Certificate results are converted to points.
+For [CAO (Central Applications Office)](/glossary/) entry, Leaving Certificate results are converted to points.
 The highest six subjects are counted. Higher Level Mathematics attracts a bonus of 25 points for
 grades H6 and above.
 
@@ -144,7 +144,7 @@ Through past papers under timed conditions is one of the most effective preparat
 
 ## Intuition
 
-The Irish Leaving Certificate is like the final exam of a two-year apprenticeship in learning itself -- it tests not just what you know but how well you can think under pressure. The SEC system values precision (in maths and science) and expression (in English and history) equally. Understanding the marking schemes is as important as understanding the content: knowing what the examiner rewards (showing working, using specific evidence, addressing the question) can mean the difference between grades. The most successful students treat the Leaving Cert as a skill to be practised, not just knowledge to be memorised.
+The Irish Leaving Certificate is like the final exam of a two-year [apprenticeship](/glossary/) in learning itself -- it tests not just what you know but how well you can think under pressure. The SEC system values precision (in maths and science) and expression (in English and history) equally. Understanding the marking schemes is as important as understanding the content: knowing what the examiner rewards (showing working, using specific evidence, addressing the question) can mean the difference between grades. The most successful students treat the Leaving Cert as a skill to be practised, not just knowledge to be memorised.
 
 ## Worked Examples
 

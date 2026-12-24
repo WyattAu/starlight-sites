@@ -13,11 +13,11 @@ description: "The specialization spectrum -- inlining, monomorphization, const-e
 }
 </script>
 
-**The Defect.** Every runtime decision is work performed on every
+**The Defect.** Every [runtime](/glossary/) decision is work performed on every
 execution: the branch evaluated, the indirect call resolved, the value
 fetched, the type tag inspected. Some of that work could have been done
-once, before the program ever ran -- if only the compiler had known
-enough. Compile-time versus runtime is not a syntax debate; it is an
+once, before the program ever ran -- if only the [compiler](/glossary/) had known
+enough. Compile-time versus runtime is not a [syntax](/glossary/) debate; it is an
 accounting question: which costs move out of the per-call ledger into
 the one-time ledger, and what does the move itself cost in binary size,
 compile minutes, and rigidity?
@@ -44,11 +44,11 @@ site.
 - **Full knowledge** (constants, concrete types, sized loops): the
   optimizer folds, dead-codes, and vectorizes. The runtime pays zero
   discovery.
-- **Partial knowledge** (a trait object, a runtime-shaped value):
+- **Partial knowledge** (a trait [object](/glossary/), a runtime-shaped value):
   branches and indirect calls remain, but one machine code copy serves
   all inputs.
 - **No knowledge** (config-file-driven behavior, scripting): an
-  interpreter or reflection layer pays per *access*.
+  [interpreter](/glossary/) or reflection layer pays per *access*.
 
 Moving a decision left shrinks the runtime ledger and grows the
 one-time ledger: bigger binary, longer build, less flexibility to change
@@ -64,16 +64,16 @@ everyone who stops the analysis there underestimates it by two orders
 of magnitude. Inlining is the *enabler* of the optimizer's whole
 cascade, because it merges two optimization scopes into one:
 
-- **Constant folding across the boundary.** A call with constant
+- **[Constant](/glossary/) folding across the boundary.** A call with constant
   arguments becomes a constant result once the body is visible; the
   arithmetic runs at build time, not per call.
-- **Dead branch elimination.** With the argument's value known, each
+- **Dead branch elimination.** With the [argument](/glossary/)'s value known, each
   `if config.enabled` inside the callee collapses; whole code paths
   stop existing in the binary.
-- **Vectorization.** A loop calling a small function per element cannot
+- **Vectorization.** A [loop](/glossary/) calling a small [function](/glossary/) per element cannot
   auto-vectorize while the call is opaque; inline the function and the
   SIMD planner sees a flat arithmetic loop it can lay across lanes.
-- **Escape analysis and allocation removal.** The callee's heap
+- **Escape analysis and allocation removal.** The callee's [heap](/glossary/)
   allocation becomes visible to the caller's optimizer, which can
   often prove it never escapes and eliminate it.
 
@@ -87,13 +87,13 @@ extra indirection; it is the *opacity*.
 Generics in Rust and C++ are compiled per concrete type: one machine
 code copy per instantiation, each with types resolved and call targets
 direct. The vtable alternative (trait objects, virtual methods,
-interface calls) keeps one copy, dispatches through a table of function
+[interface](/glossary/) calls) keeps one copy, dispatches through a table of function
 pointers, and pays per call: a load of the function pointer, an
 indirect branch the predictor must learn, and an optimization wall.
 
 The predictor point deserves honesty. A hot monomorphic call site is a
 single target the branch predictor nails after warmup; an indirect call
-with a stable receiver class is also predicted well in practice. The
+with a stable receiver [class](/glossary/) is also predicted well in practice. The
 *measured* dispatch overhead on a hot, monomorphic-in-practice path is
 often small. The inlining wall is the real bill: specialization wins
 not because the call was slow but because specialization made
@@ -150,7 +150,7 @@ how codebases drown:
   is a *productivity* cost paid by every developer, every day, in
   exchange for a *runtime* cost paid on a path that might not be hot.
 - **Error opacity.** Deep instantiation chains produce error messages
-  and stack traces that are technically precise and practically
+  and [stack](/glossary/) traces that are technically precise and practically
   unreadable.
 - **Rigidity.** Dynamic dispatch's one genuine superpower is extension
   without recompilation: plugins, hot-swappable components, and
@@ -205,7 +205,7 @@ how codebases drown:
 3. (M) A generic is instantiated with 12 concrete types at 2 KB of code each. Compute the emitted size versus one shared copy, and name the second-order cache cost.
 4. (M) Constant propagation meets a call whose arguments are compile-time constants. Trace what the function body becomes after inlining.
 5. (M) What does PGO know that static analysis cannot, and which classic mistakes does it eliminate?
-6. (H) A request pipeline calls middleware once per request but its inner data transformation millions of times per second. Design the dispatch strategy for each half and justify both.
+6. (H) A request pipeline calls middleware once per request but its inner data transformation millions of times per second. Design the dispatch [strategy](/glossary/) for each half and justify both.
 7. (H) A profiler shows five functions owning 80 percent of cycles. Construct the specialization plan: what gets concrete types and const data, what stays generic or dynamic, and why.
 8. (H) Explain why a plugin architecture should keep dynamic dispatch at its boundary even after a profile shows the dispatch is measurable, and what property of plugins makes this rational.
 
@@ -215,7 +215,7 @@ how codebases drown:
 
 Slot 4: once the body is visible with known arguments, every `if` on them has a known direction -- ask what remains of the function when all branches have resolved.
 
-Slot 6: dispatch frequency is the deciding variable -- one call per request and millions per second are not the same problem, so they should not share a mechanism.
+Slot 6: dispatch frequency is the deciding [variable](/glossary/) -- one call per request and millions per second are not the same problem, so they should not share a mechanism.
 
 </div>
 <details class="wn-spoiler">

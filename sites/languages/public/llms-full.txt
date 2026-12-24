@@ -18,7 +18,7 @@ Wyatt's Notes provides comparative study materials across programming languages.
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise across multiple programming languages and paradigms. Content provides objective comparisons grounded in language design theory and practical application.
 
-Materials emphasise the trade-offs between different approaches, static vs dynamic typing, imperative vs functional, compiled vs interpreted, helping developers make informed language choices. Every comparison includes practical examples and explains the contexts where each approach excels.
+Materials emphasise the trade-offs between different approaches, static vs [dynamic typing](/glossary/), imperative vs functional, compiled vs interpreted, helping developers make informed language choices. Every comparison includes practical examples and explains the contexts where each approach excels.
 
 ### What You'll Find
 
@@ -319,7 +319,7 @@ Python is a dynamically typed, interpreted language with a focus on readability 
 
 - Slower execution speed compared to compiled languages
 - Global Interpreter Lock (GIL) limits true multithreading
-- Dynamic typing can lead to runtime errors that static languages catch at compile time
+- [Dynamic typing](/glossary/) can lead to runtime errors that static languages catch at compile time
 
 **Best for:** Data science, machine learning, web backends, scripting, automation, education
 
@@ -338,7 +338,7 @@ Java is a statically typed, compiled language designed for portability ("write o
 - Platform independence through the JVM
 - Mature ecosystem with extensive frameworks (Spring, Hibernate, Maven)
 - Strong tooling support (IntelliJ IDEA, Eclipse)
-- Robust memory management and garbage collection
+- Robust memory management and [garbage collection](/glossary/)
 
 **Key weaknesses:**
 
@@ -368,7 +368,7 @@ C++ is a statically typed, compiled language that provides low-level memory acce
 **Key weaknesses:**
 
 - Complex syntax and steep learning curve
-- Manual memory management can lead to bugs (though RAII and smart pointers mitigate this)
+- Manual memory management can lead to bugs (though [RAII](/glossary/) and smart pointers mitigate this)
 - Long compilation times for large projects
 - Undefined behaviour risks
 
@@ -378,18 +378,18 @@ Read more: [C++ Study Guide](https://cpp.wyattau.com).
 
 ### Rust
 
-Rust is a statically typed, compiled language focused on memory safety without garbage collection. Its ownership system prevents data races, null pointer dereferences, and buffer overflows at compile time.
+Rust is a statically typed, compiled language focused on memory safety without garbage collection. Its [ownership](/glossary/) system prevents [data races](/glossary/), null pointer dereferences, and buffer overflows at compile time.
 
 **Paradigms:** Multi-paradigm, procedural, functional, concurrent
 
-**Type system:** Static, strong typing with ownership and borrowing
+**Type system:** Static, strong typing with ownership and [borrowing](/glossary/)
 
 **Key strengths:**
 
 - Memory safety guaranteed by the compiler (no null, no dangling pointers, no data races)
 - Zero-cost abstractions with performance matching C++
 - Excellent concurrency model with fearless concurrency
-- Growing ecosystem with Cargo package manager
+- Growing ecosystem with Cargo [package manager](/glossary/)
 
 **Key weaknesses:**
 
@@ -460,14 +460,14 @@ Kotlin is a statically typed, modern language that runs on the JVM. It is Google
 
 **Paradigms:** Multi-paradigm, object-oriented, functional
 
-**Type system:** Static, strong typing with smart casts and type inference
+**Type system:** Static, strong typing with smart casts and [type inference](/glossary/)
 
 **Key strengths:**
 
 - Concise syntax that reduces boilerplate compared to Java
-- Null safety built into the type system
+- [Null safety](/glossary/) built into the type system
 - Full interoperability with Java
-- Coroutines for asynchronous programming
+- [Coroutines](/glossary/) for asynchronous programming
 - Multiplatform capabilities (Android, iOS, web, server)
 
 **Key weaknesses:**
@@ -491,7 +491,7 @@ Swift is a statically typed, compiled language designed by Apple for iOS, macOS,
 **Key strengths:**
 
 - Modern syntax with safety features (optionals, type inference)
-- Memory safety through Automatic Reference Counting (ARC)
+- Memory safety through Automatic [Reference Counting](/glossary/) (ARC)
 - Excellent performance close to C++
 - Strong integration with Apple's frameworks and tooling (Xcode)
 
@@ -518,7 +518,7 @@ Dart is a statically typed, compiled language developed by Google. It is the pri
 
 - Hot reload for rapid UI development with Flutter
 - Single codebase for mobile, web, and desktop
-- Predictable performance with AOT and JIT compilation
+- Predictable performance with AOT and [JIT compilation](/glossary/)
 - Growing ecosystem with Flutter's pub.dev package repository
 
 **Key weaknesses:**
@@ -544,7 +544,7 @@ Ruby is a dynamically typed, interpreted language optimised for programmer happi
 
 - Beautiful, expressive syntax that reads like natural English
 - Ruby on Rails remains a powerful framework for web applications
-- Excellent metaprogramming capabilities
+- Excellent [metaprogramming](/glossary/) capabilities
 - Large, welcoming community
 
 **Key weaknesses:**
@@ -560,7 +560,7 @@ Read more: [Ruby Study Guide](https://ruby.wyattau.com).
 
 ### Haskell
 
-Haskell is a statically typed, purely functional programming language with lazy evaluation. It enforces mathematical rigour and has influenced many modern language features across the industry.
+Haskell is a statically typed, purely [functional programming](/glossary/) language with lazy evaluation. It enforces mathematical rigour and has influenced many modern language features across the industry.
 
 **Paradigms:** Functional (purely functional with monadic effects)
 
@@ -605,7 +605,7 @@ Elixir is a dynamically typed, functional language built on the Erlang VM (BEAM)
 - Smaller ecosystem compared to mainstream languages
 - Dynamic typing can lead to runtime errors
 - Less suitable for CPU-intensive computations
-- Learning curve for the actor model
+- Learning curve for the [actor model](/glossary/)
 
 **Best for:** Real-time web applications, distributed systems, IoT, telecommunications, systems requiring high availability
 
@@ -624,11 +624,11 @@ Read more: [Elixir Study Guide](https://elixir.wyattau.com).
 | Go | Static | Native | Goroutines | Garbage collection | Microservices, DevOps |
 | TypeScript | Static | JS transpile | Event loop, workers | Garbage collection | Web applications |
 | Kotlin | Static | JVM / Native | Coroutines | Garbage collection | Android, multiplatform |
-| Swift | Static | Native | async/await, actors | ARC | Apple platforms |
+| Swift | Static | Native | [async/await](/glossary/), actors | ARC | Apple platforms |
 | Dart | Static | AOT / JIT | Isolates | Garbage collection | Flutter, cross-platform |
 | Ruby | Dynamic | Interpreted | Fibers, threads | Garbage collection | Web (Rails), scripting |
-| Haskell | Static | Native / GHC | Green threads | Garbage collection | Academia, correctness |
-| Elixir | Dynamic | BEAM bytecode | Actors (processes) | BEAM garbage collection | Distributed systems |
+| Haskell | Static | Native / GHC | [Green threads](/glossary/) | Garbage collection | Academia, correctness |
+| Elixir | Dynamic | BEAM [bytecode](/glossary/) | Actors (processes) | BEAM garbage collection | Distributed systems |
 
 </div>
 
@@ -740,7 +740,7 @@ It is possible but not recommended for beginners. Learning two languages at once
 
 ### What is the difference between static and dynamic typing?
 
-Static typing checks types at compile time, catching type errors before the program runs. Dynamic typing checks types at runtime, allowing more flexibility but risking type-related bugs in production. Static typing generally catches more errors early; dynamic typing generally allows faster prototyping.
+[Static typing](/glossary/) checks types at compile time, catching type errors before the program runs. Dynamic typing checks types at runtime, allowing more flexibility but risking type-related bugs in production. Static typing generally catches more errors early; dynamic typing generally allows faster prototyping.
 
 ### What is the difference between compiled and interpreted languages?
 
@@ -827,7 +827,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 ## Intuition
 
-**Every programming language is a different way of thinking about problems:** Python thinks in lists and dictionaries. Rust thinks in ownership and borrowing. Haskell thinks in pure functions and types. Learning multiple languages isn't about memorising syntax, it's about expanding your problem-solving toolkit. Each language teaches you a different way to approach challenges.
+**Every programming language is a different way of thinking about problems:** Python thinks in lists and dictionaries. Rust thinks in [ownership](/glossary/) and [borrowing](/glossary/). Haskell thinks in pure functions and types. Learning multiple languages isn't about memorising syntax, it's about expanding your problem-solving toolkit. Each language teaches you a different way to approach challenges.
 
 **Why it matters:** Understanding multiple languages makes you a better programmer in any language. You'll recognise patterns, avoid anti-patterns, and choose the right tool for each job. The best programmers aren't experts in one language, they're fluent in many.
 
@@ -865,7 +865,7 @@ This resource is created as a aggregation of best practices in Dart and Flutter
 </a>
 <a href="/dart/07-dart3-features/pattern-matching/" class="landing-card">
 <Card title="Dart3 Features" icon="document">
-    Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A P...
+    [Pattern matching](/glossary/) in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A P...
   </Card>
 </a>
 <a href="/dart/09-flutter-fundamentals/navigation/" class="landing-card">
@@ -895,7 +895,7 @@ This resource is created as a aggregation of best practices in Dart and Flutter
 </a>
 <a href="/dart/best-practices/" class="landing-card">
 <Card title="Best Practices" icon="document">
-    - Always enable null safety (). - Avoid usage of and declaration, always use or explicit typing. ...
+    - Always enable [null safety](/glossary/) (). - Avoid usage of and declaration, always use or explicit typing. ...
   </Card>
 </a>
 <a href="/dart/error-handling/" class="landing-card">
@@ -960,7 +960,7 @@ This resource is created as a aggregation of best practices in Dart and Flutter
 </a>
 <a href="/elixir/04-advanced/metaprogramming/" class="landing-card">
 <Card title="Advanced" icon="document">
-    Metaprogramming in Elixir is the ability to write code that generates or transforms code at compi...
+    [Metaprogramming](/glossary/) in Elixir is the ability to write code that generates or transforms code at compi...
   </Card>
 </a>
 <a href="/elixir/flashcards-elixir-basics/" class="landing-card">
@@ -1832,7 +1832,7 @@ final result = await compute(expensiveFunction, inputData);
 :::
 
 :::caution
-Between isolates. For large data transfers, use `Isolate.exit()` (Dart 2.19+) to transfer ownership
+Between isolates. For large data transfers, use `Isolate.exit()` (Dart 2.19+) to transfer [ownership](/glossary/)
 instead of copying.
 
 ## Event Loop Priority
@@ -1881,7 +1881,7 @@ Microtasks) run before `Future.delayed` callbacks (which schedule events).
 
 **Why it matters:** This model makes Flutter UIs responsive by design, the event loop always returns to processing UI events between async operations. But CPU-heavy work on the main isolate blocks the receptionist, freezing the entire app.
 
-**The key insight:** Dart's concurrency model trades shared-memory threads for isolated message-passing, eliminating data races by architecture, not by discipline.
+**The key insight:** Dart's concurrency model trades shared-memory threads for isolated message-passing, eliminating [data races](/glossary/) by architecture, not by discipline.
 
 ## Common Pitfalls
 
@@ -1959,7 +1959,7 @@ implementation, and key applications.
 - **[Error Handling](/dart/error-handling/):** Try-catch patterns for Future errors and zone error handlers.
 - **[Entry Point](/dart/03-basics/entrypoint/):** How the event loop initializes from `main()`.
 - **[Variables](/dart/03-basics/variables/):** Nullable and late variables in asynchronous code.
-- **[Best Practices](/dart/best-practices/):** Recommended patterns for async/await and isolate usage.
+- **[Best Practices](/dart/best-practices/):** Recommended patterns for [async/await](/glossary/) and isolate usage.
 :::
 
 ---
@@ -1980,7 +1980,7 @@ URL: https://languages.wyattau.com/dart/best-practices/
 
 ### Null Safety
 
-- Always enable null safety (`dart migrate`).
+- Always enable [null safety](/glossary/) (`dart migrate`).
 - Avoid usage of `dynamic` and `Object` declaration, always use `var` or explicit typing.
 - Follow the order of `const` >> `final` >> `var` with no nullability specifier >> `final late` >>
   `var?`.
@@ -2055,7 +2055,7 @@ URL: https://languages.wyattau.com/dart/best-practices/
 - Test performance in profile mode (`flutter run --profile`).
 - Use DevTools to check for jank, memory leaks, and CPU usage.
 - Dispose controllers (`ScrollController`, `TextEditingController`) and subscriptions.
-- Use `const` widgets to reduce garbage collection.
+- Use `const` widgets to reduce [garbage collection](/glossary/).
 - Minimize `ClipPath`, `Opacity` and `ShaderMask` usages in animations.
 - Prefer `CustomPaint` for complex UIs over deep widget trees.
 - Compress images (use `.webp` format).
@@ -2113,7 +2113,7 @@ URL: https://languages.wyattau.com/dart/best-practices/
 
 - **[Error Handling](https://dart.wyattau.com/error-handling/):** Detailed exception hierarchy and try-catch patterns referenced in best practices.
 - **[Classes and Inheritance](https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/):** Object-oriented design patterns for immutable data classes.
-- **[Async and Futures](https://dart.wyattau.com/05-async/async-and-futures/):** Concurrency best practices including async/await and isolate usage.
+- **[Async and Futures](https://dart.wyattau.com/05-async/async-and-futures/):** Concurrency best practices including [async/await](/glossary/) and isolate usage.
 - **[Class Modifiers](https://dart.wyattau.com/07-dart3-features/class-modifiers/):** Dart 3 modifier patterns for API boundary enforcement.
 
 ## Related in this track
@@ -3093,7 +3093,7 @@ implementation, and key applications.
 
 - **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** Foundational OOP concepts that class modifiers extend and restrict.
 - **[Error Handling](/dart/error-handling/):** Sealed class hierarchies for exhaustive exception handling patterns.
-- **[Variables](/dart/03-basics/variables/):** Type specifiers and null safety concepts underlying modifier design.
+- **[Variables](/dart/03-basics/variables/):** Type specifiers and [null safety](/glossary/) concepts underlying modifier design.
 - **[Best Practices](/dart/best-practices/):** API boundary best practices that motivate modifier usage.
 
 ## Related in this track
@@ -3573,7 +3573,7 @@ Annotations (your code)
 
 ## build_runner
 
-`build_runner` is the canonical build system for Dart code generation. It orchestrates builders that
+`build_runner` is the canonical [build system](/glossary/) for Dart code generation. It orchestrates builders that
 Consume source code and emit generated files.
 
 ### Core Commands
@@ -7222,7 +7222,7 @@ dart format --set-exit-if-changed .   # CI: fail if unformatted
 dart format --output=show .  # dry-run, show diff
 ```
 
-Dart has an opinionated formatter (similar to `gofmt`). There are no configuration options, the
+Dart has an opinionated [formatter](/glossary/) (similar to `gofmt`). There are no configuration options, the
 Formatter enforces a single canonical style. This eliminates style debates in code review.
 
 Line length defaults to 80 characters. Change it in `analysis_options.yaml`:
@@ -7685,7 +7685,7 @@ Access it before initialization, you get a runtime error. Use it when:
 
 ## Null Safety
 
-Dart's null safety (Dart 2.12+) is sound, the compiler guarantees that no `null` value reaches a
+Dart's [null safety](/glossary/) (Dart 2.12+) is sound, the compiler guarantees that no `null` value reaches a
 non-nullable variable at runtime.
 
 ### Nullable and Non-Nullable Types
@@ -7928,7 +7928,7 @@ Object
   encountered. A file does not exist. A network request timed out. JSON failed to parse. The caller
   can catch this, log it, show a user-facing message, retry, or fall back to a default value.
 - **`Error`**, The program is in a state that should never exist if the code were correct. A null
-  dereference where null safety should have prevented it. A stack overflow from infinite recursion.
+  dereference where [null safety](/glossary/) should have prevented it. A stack overflow from infinite recursion.
   An out-of-memory condition. Catching these is dangerous because the program"s internal state is
   unknown and possibly corrupted.
 
@@ -8152,7 +8152,7 @@ class PersistenceException extends AppException {
 }
 ```
 
-With `sealed`Pattern matching on `AppException` is exhaustive at the call site:
+With `sealed`[Pattern matching](/glossary/) on `AppException` is exhaustive at the call site:
 
 ```dart
 void handleException(AppException e) {
@@ -8613,7 +8613,7 @@ result.match(
 ```
 
 `fpdart` provides `Either`, `Option`, `TaskEither` (async Either), `IO` (synchronous side effects), And
-a full suite of functional programming primitives. `dartz` is the older, more established
+a full suite of [functional programming](/glossary/) primitives. `dartz` is the older, more established
 Alternative with similar capabilities.
 
 ### When to Use Result vs Exceptions
@@ -9012,7 +9012,7 @@ URL: https://languages.wyattau.com/dart/ffi-and-advanced/
 
 ## Null Safety Deep Dive
 
-Dart 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
+Dart 2.12 introduced sound [null safety](/glossary/). This is not a nullable annotation system bolted onto an
 Existing type system. It is a fundamental rewrite of the type hierarchy: `Null` is a subtype of
 every type, but only of nullable types. The compiler and runtime together guarantee that a
 non-nullable variable never holds `null` at runtime. This guarantee is **sound**, it holds across
@@ -9314,7 +9314,7 @@ example();            // compile error: missing required parameter
 **Definition.** `Never` is the bottom type of the Dart type system. No value has type `Never`. It is
 The return type of functions that never return normally (they always throw or loop forever).
 
-`Never` is a subtype of every type. This makes it useful for exhaustive analysis in pattern matching
+`Never` is a subtype of every type. This makes it useful for exhaustive analysis in [pattern matching](/glossary/)
 and control flow.
 
 ```dart
@@ -9799,7 +9799,7 @@ final dartResult = result.toDartString();
 :::
 
 :::caution
-Method allocates a new Dart `String` object, it does not take ownership of the C memory. If C
+Method allocates a new Dart `String` object, it does not take [ownership](/glossary/) of the C memory. If C
 Allocated the string, you must free it with C's deallocator, not Dart's `malloc.free`.
 
 ### Arrays
@@ -9911,7 +9911,7 @@ Strictly via message passing through ports.
 
 This is fundamentally different from threads in Java, C++, or Go. In those languages, threads share
 the same heap and require synchronization primitives (mutexes, semaphores, atomics) to prevent data
-Races. Dart's isolates eliminate data races by eliminating shared state.
+Races. Dart's isolates eliminate [data races](/glossary/) by eliminating shared state.
 
 ```
 Isolate A                    Isolate B
@@ -10802,7 +10802,7 @@ $\blacksquare$
 
 - [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Null safety and type system features build on the class fundamentals covered in OOP.
 - [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Isolates and async patterns are both approaches to concurrent programming in Dart.
-- [Rust Ownership](/rust/02-ownership-borrowing/ownership/) -- Rust's ownership model provides memory safety without garbage collection, contrasting with Dart's approach.
+- [Rust Ownership](/rust/02-ownership-borrowing/ownership/) -- Rust's ownership model provides memory safety without [garbage collection](/glossary/), contrasting with Dart's approach.
 - [Java GraalVM](https://java.wyattau.com/graalvm-and-modern-jvm/) -- Both GraalVM native images and Dart FFI address native code interoperability.
 
 ## Related in this track
@@ -10822,7 +10822,7 @@ import { flashcardData } from '@/data/flashcards/dart/flashcards-dart-basics-dat
 
 ## Dart -- Fundamentals Flashcards
 
-30 interactive flashcards covering core Dart concepts from null safety to Dart 3 features and
+30 interactive flashcards covering core Dart concepts from [null safety](/glossary/) to Dart 3 features and
 Flutter basics. Press Space to flip, rate 1-4.
 
 ---
@@ -10831,7 +10831,7 @@ Flutter basics. Press Space to flip, rate 1-4.
 
 - **Null Safety**: `String` is non-nullable; `String?` is nullable. The `?` suffix, `!` (force unwrap), `??` (default), and `?.` (safe call) operators handle nullability.
 
-- **Async/Await**: `async` functions return `Future<T>`. `await` pauses execution until the Future completes. `then()` chains async operations. Error handling with `try-catch`.
+- **[Async/Await](/glossary/)**: `async` functions return `Future<T>`. `await` pauses execution until the Future completes. `then()` chains async operations. Error handling with `try-catch`.
 
 - **Records** (Dart 3): `(int, String)`unnamed, fixed-size collections with named fields. Destructure with `var (a, b) = record`.
 
@@ -11937,7 +11937,7 @@ implementation, and key applications.
 **Key concepts include:**
 
 - command-line fundamentals
-- file permissions and ownership
+- file permissions and [ownership](/glossary/)
 - process management
 - shell scripting with bash
 - package management
@@ -11975,14 +11975,14 @@ single codebase.
 
 ### Why Dart?
 
-- **AOT + JIT compilation**: Dart compiles to native machine code ahead of time
+- **AOT + [JIT compilation](/glossary/)**: Dart compiles to native machine code ahead of time
   for production builds, and supports just-in-time compilation with hot reload
   during development.
-- **Sound null safety**: Since Dart 2.12, null safety is enforced at compile
+- **Sound [null safety](/glossary/)**: Since Dart 2.12, null safety is enforced at compile
   time, eliminating null reference errors at runtime.
 - **Single-threaded with isolates**: Dart uses a single-threaded event loop with
   isolates for concurrent programming, avoiding shared-state concurrency bugs.
-- **Rich standard library**: Collections, async/await, streams, and mathematical
+- **Rich standard library**: Collections, [async/await](/glossary/), streams, and mathematical
   utilities are all built in.
 
 ### Flutter vs Dart
@@ -11995,7 +11995,7 @@ the language; see the Flutter fundamentals section for UI development.
 
 ### Type System
 
-Dart is statically typed with type inference. The `var` keyword infers the type
+Dart is statically typed with [type inference](/glossary/). The `var` keyword infers the type
 at compile time, while `dynamic` bypasses type checking entirely.
 
 ```dart
@@ -13505,7 +13505,7 @@ URL: https://languages.wyattau.com/dart/07-dart3-features/pattern-matching/
 
 ## Pattern Matching Overview
 
-Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
+[Pattern matching](/glossary/) in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
 Pattern is a syntactic construct that describes the **shape** of a value, its type, its structure,
 And the relationships between its parts. When a value is tested against a pattern, the compiler
 either matches (the value conforms) or refutes (the value does not conform).
@@ -13755,7 +13755,7 @@ Type test patterns when you want to conditionally handle a specific type.
 
 ## Null-Check and Null-Assert Patterns
 
-Dart's null safety is sound at compile time, but pattern matching provides runtime null
+Dart's [null safety](/glossary/) is sound at compile time, but pattern matching provides runtime null
 Discrimination within nullable contexts.
 
 ### Null-Check Pattern (`?`)
@@ -16109,7 +16109,7 @@ Variants. This is fundamental in languages like Rust (`enum`), Haskell (`data`),
 (`enum`/`sealed trait`). The key properties:
 
 - **Closed**: No new variants can be added outside the defining module.
-- **Exhaustive**: Pattern matching must handle all variants (or the compiler errors).
+- **Exhaustive**: [Pattern matching](/glossary/) must handle all variants (or the compiler errors).
 - **Heterogeneous**: Each variant can have entirely different fields.
 
 Dart 3's `sealed class` provides exactly these properties.
@@ -17898,7 +17898,7 @@ class AuthError extends AuthState {
 }
 ```
 
-Using `sealed` classes for events and states gives you exhaustive pattern matching and prevents
+Using `sealed` classes for events and states gives you exhaustive [pattern matching](/glossary/) and prevents
 Unhandled cases at compile time. `Equatable` provides value equality for events and states, which
 Prevents the BLoC from emitting duplicate consecutive states.
 
@@ -19056,7 +19056,7 @@ design while keeping tests green (Refactor).
 
 ### Dart-Specific TDD Considerations
 
-Dart's null safety and strong type system make TDD more productive. The compiler catches a category
+Dart's [null safety](/glossary/) and strong type system make TDD more productive. The compiler catches a category
 of errors that would otherwise require tests in dynamically-typed languages, so Dart TDD focuses on
 behavioral correctness rather than type safety.
 
@@ -20728,7 +20728,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Dart Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/) -- Null safety catches many potential bugs at compile time, complementing runtime testing.
+- [Dart Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/) -- [Null safety](/glossary/) catches many potential bugs at compile time, complementing runtime testing.
 - [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Testing async code requires understanding of futures, streams, and isolate patterns.
 - [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Dependency injection and mocking in tests rely on OOP principles and interfaces.
 - [Rust Error Handling](https://dart.wyattau.com/error-handling/) -- Testing error conditions and edge cases is a shared concern across Dart and Rust development.
@@ -20775,7 +20775,7 @@ Object text = "hello";
 Object number = 22;
 ```
 
-One exception is that Flutter also allow dynamic typing, if a declarator `dynamic` is used, the
+One exception is that Flutter also allow [dynamic typing](/glossary/), if a declarator `dynamic` is used, the
 Evaluation will happen at runtime:
 
 ```dart
@@ -21240,7 +21240,7 @@ Directly.
 
 ## Intuition
 
-**Variable specifiers are safety rails on a cliff:** `var` is the default path, type-inferred, mutable, flexible. `final` is a one-way valve, you can set it once, but the object inside can still change. `const` is a frozen block, nothing changes, ever, at compile time. `late` is a sign that says "trust me, this will be initialized", convenient, but if you're wrong, you fall off the cliff at runtime. Null safety (`?`) is the guardrail that prevents you from walking off the edge into null territory without a harness.
+**Variable specifiers are safety rails on a cliff:** `var` is the default path, type-inferred, mutable, flexible. `final` is a one-way valve, you can set it once, but the object inside can still change. `const` is a frozen block, nothing changes, ever, at compile time. `late` is a sign that says "trust me, this will be initialized", convenient, but if you're wrong, you fall off the cliff at runtime. [Null safety](/glossary/) (`?`) is the guardrail that prevents you from walking off the edge into null territory without a harness.
 
 **Why it matters:** Dart's type system catches null errors at compile time, not runtime. The distinction between `final` (immutable reference, mutable object) and `const` (fully immutable) prevents subtle bugs where you think something is frozen but the contents can still change.
 
@@ -22071,7 +22071,7 @@ void dispose() {
 A common anti-pattern is wrapping every widget in a `StatefulWidget` "just in case." This adds
 Memory overhead (the `State` object and its `Element`) and makes the code harder to reason about.
 Start with `StatelessWidget`. Convert to `StatefulWidget` only when you have a concrete need for
-Mutable state, lifecycle hooks, or controller ownership.
+Mutable state, lifecycle hooks, or controller [ownership](/glossary/).
 
 A useful heuristic: if the widget's `build()` output changes only in response to parent rebuilds
 (i.e., the parent passes new constructor arguments), use `StatelessWidget`. If the widget's output
@@ -22674,7 +22674,7 @@ true
 
 ## Pattern Matching
 
-Pattern matching is one of the most powerful features in Elixir. The `=` operator is not assignment
+[Pattern matching](/glossary/) is one of the most powerful features in Elixir. The `=` operator is not assignment
 -- it is a match operator. The left side is a pattern; the right side is a value. If the pattern
 matches the value, any unbound variables in the pattern are bound.
 
@@ -23301,7 +23301,7 @@ URL: https://languages.wyattau.com/elixir/03-concurrency/concurrency-otp/
 
 ### The Actor Model
 
-Elixir's concurrency is built on the **actor model**, where concurrent computation is performed by
+Elixir's concurrency is built on the **[actor model](/glossary/)**, where concurrent computation is performed by
 lightweight, isolated processes that communicate through asynchronous message passing. Each process
 has its own heap, stack, and mailbox. There is no shared memory and no locks.
 
@@ -24155,7 +24155,7 @@ framework:
 - The `:one_for_all` strategy restarts all children when one crashes
 - The `:rest_for_one` strategy restarts the crashed child and all subsequent children
 - DynamicSupervisor handles dynamically spawned children
-- Tasks provide async/await patterns for concurrent computations
+- Tasks provide [async/await](/glossary/) patterns for concurrent computations
 - Agents simplify state management for shared state
 - The "let it crash" philosophy relies on supervision trees for fault tolerance
 
@@ -24193,7 +24193,7 @@ Elixir is a **functional, concurrent, general-purpose** programming language tha
 fault-tolerant applications by combining the battle-tested Erlang runtime with a modern,
 developer-friendly syntax inspired by Ruby.
 
-Elixir programs are compiled to BEAM bytecode and run as lightweight processes that can number in
+Elixir programs are compiled to BEAM [bytecode](/glossary/) and run as lightweight processes that can number in
 the millions on a single machine. Each process is isolated, garbage-collected independently, and
 communicates through asynchronous message passing. This architecture makes Elixir suited
 for distributed systems, real-time applications, and high-availability services.
@@ -24205,7 +24205,7 @@ Key characteristics of Elixir:
 - **Fault-tolerant**: Supervision trees and the "let it crash" philosophy
 - **Immutable**: Data is never modified in place; transformations create new values
 - **Compiled**: Source is compiled to BEAM bytecode for fast execution
-- **Metaprogrammable**: Powerful macro system for compile-time code generation
+- **Metaprogrammable**: Powerful [macro](/glossary/) system for compile-time code generation
 
 ## History and Origins
 
@@ -24225,7 +24225,7 @@ language that would:
 1. **Preserve the Erlang VM's strengths**: Concurrency, distribution, fault tolerance, hot code
    swapping
 2. **Provide a modern syntax**: Inspired by Ruby, with minimal boilerplate and readability
-3. **Enable metaprogramming**: A Lisp-like macro system for extensibility
+3. **Enable [metaprogramming](/glossary/)**: A Lisp-like macro system for extensibility
 4. **Improve the developer experience**: Better tooling, documentation generation, testing
    frameworks
 
@@ -24268,7 +24268,7 @@ scheduler threads. Processes are scheduled across these threads using fair, pree
 with reductions-based time slicing. A "reduction" is a unit of work; each function call costs one
 reduction. When a process exhausts its reduction count, it is preempted.
 
-**Memory management**: Each process has its own heap and stack. Garbage collection is per-process --
+**Memory management**: Each process has its own heap and stack. [Garbage collection](/glossary/) is per-process --
 when a process terminates, its memory is immediately reclaimed. This eliminates stop-the-world GC
 pauses that plague JVM-based languages.
 
@@ -24284,7 +24284,7 @@ This enables zero-downtime deployments.
 
 ### Core Principles
 
-Elixir embraces functional programming with the following principles:
+Elixir embraces [functional programming](/glossary/) with the following principles:
 
 **Immutability**: All data in Elixir is immutable. When you "modify" a variable, you create a new
 binding pointing to a new value. The old value remains unchanged. This eliminates entire categories
@@ -24297,11 +24297,11 @@ new_list = [0 | list]
 # new_list is [0, 1, 2, 3]
 ```
 
-**First-class functions**: Functions are values that can be passed as arguments, returned from
+**[First-class functions](/glossary/)**: Functions are values that can be passed as arguments, returned from
 functions, and stored in data structures. Anonymous functions are created with `fn...end` or the `&`
 shorthand.
 
-**Pattern matching**: Instead of assignment, Elixir uses pattern matching with the `=` operator. The
+**[Pattern matching](/glossary/)**: Instead of assignment, Elixir uses pattern matching with the `=` operator. The
 left side is a pattern; the right side is a value. Elixir attempts to match the value against the
 pattern and binds any variables.
 
@@ -24358,7 +24358,7 @@ produce no side effects) are easier to test, reason about, and compose.
 
 ### Package Management: Hex
 
-**Hex** (hex.pm) is the package manager for the Erlang/Elixir ecosystem, analogous to npm for
+**Hex** (hex.pm) is the [package manager](/glossary/) for the Erlang/Elixir ecosystem, analogous to npm for
 Node.js or Cargo for Rust. It provides:
 
 - **Package repository**: Thousands of open-source packages hosted at hex.pm
@@ -24507,7 +24507,7 @@ xcode-select --install
 
 ## The IEx REPL
 
-IEx (Interactive Elixir) is the REPL that ships with Elixir. It is the primary tool for exploring
+IEx (Interactive Elixir) is the [REPL](/glossary/) that ships with Elixir. It is the primary tool for exploring
 the language, testing snippets, and debugging.
 
 ### Starting IEx
@@ -24900,7 +24900,7 @@ end
 
 ### Formatter
 
-Elixir ships with a built-in code formatter that enforces consistent style:
+Elixir ships with a built-in code [formatter](/glossary/) that enforces consistent style:
 
 ```elixir
 # mix format modifies files in place
@@ -25039,7 +25039,7 @@ import { flashcardData } from '@/data/flashcards/elixir/flashcards-elixir-basics
 
 ### Additional Flashcard Topics
 
-- **Pattern Matching**: `case, with`function heads. `{:ok, value} = {:ok, 42}` binds `value` to 42. Pin operator `^` matches existing values.
+- **[Pattern Matching](/glossary/)**: `case, with`function heads. `{:ok, value} = {:ok, 42}` binds `value` to 42. Pin operator `^` matches existing values.
 
 - **Pipe Operator**: `|>` passes the result of the left side as the first argument to the right. Enables readable function chains: `data |> parse() |> transform() |> save()`.
 
@@ -25061,7 +25061,7 @@ Elixir runs on the Erlang VM (BEAM), designed for building fault-tolerant, distr
 - **Agent vs GenServer**: Using Agent for anything beyond simple state, Agent is a convenience wrapper; GenServer gives you full control over handle_call/handle_cast/handle_info.
 - **Binary pattern matching**: Forgetting that `<<a, b::binary>>` matches a byte and the rest as binary, `b::binary` is required to capture remaining bytes, not just `b`.
 - **Tail recursion**: Not all recursion is tail-recursive. Only the last call being the recursive call (with no further computation) allows the BEAM to optimise stack usage.
-- **Erlang vs Elixir syntax**: Elixir compiles to Erlang bytecode. Understanding Erlang documentation and error messages is essential for debugging.
+- **Erlang vs Elixir syntax**: Elixir compiles to Erlang [bytecode](/glossary/). Understanding Erlang documentation and error messages is essential for debugging.
 
 ---
 
@@ -25071,8 +25071,8 @@ Elixir runs on the Erlang VM (BEAM), designed for building fault-tolerant, distr
 
 - **[Elixir Practice](https://elixir.wyattau.com/practice-elixir-basics/):** Auto-graded problems testing the same core Elixir concepts covered in these flashcards.
 - **[Basics and Pattern Matching](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** Deep dive into pattern matching and data types referenced in the flashcards.
-- **[Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/):** Advanced quote/unquote and macro system concepts.
-- **[Haskell Basics](https://haskell.wyattau.com/flashcards-haskell-basics/):** Functional programming patterns compared across languages.
+- **[Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/):** Advanced quote/unquote and [macro](/glossary/) system concepts.
+- **[Haskell Basics](https://haskell.wyattau.com/flashcards-haskell-basics/):** [Functional programming](/glossary/) patterns compared across languages.
 
 ---
 
@@ -25504,7 +25504,7 @@ Key differences:
 | Directive | Effect                             | Common Use         |
 | --------- | ---------------------------------- | ------------------ |
 | `require` | Makes macros available             | `require Logger`   |
-| `use`     | Calls `__using__/1` macro          | `use GenServer`    |
+| `use`     | Calls `__using__/1` [macro](/glossary/)          | `use GenServer`    |
 | `import`  | Brings functions/macros into scope | `import Enum`      |
 | `alias`   | Creates short name                 | `alias MyApp.User` |
 
@@ -25587,7 +25587,7 @@ true
 | Default values                  | Yes                            | No              |
 | Required keys (`@enforce_keys`) | Yes                            | No              |
 | Type check (`%ModuleName{}`)    | Yes                            | No              |
-| Pattern matching specificity    | Yes (specific struct type)     | No              |
+| [Pattern matching](/glossary/) specificity    | Yes (specific struct type)     | No              |
 | Compile-time dispatch           | Yes (protocols)                | No              |
 | Performance                     | Slightly faster for known keys | General purpose |
 
@@ -26332,8 +26332,8 @@ URL: https://languages.wyattau.com/elixir/04-advanced/metaprogramming/
 
 ## What Is Metaprogramming?
 
-Metaprogramming in Elixir is the ability to write code that generates or transforms code at compile
-time. The primary mechanism for this is the **macro** system, which allows you to manipulate the
+[Metaprogramming](/glossary/) in Elixir is the ability to write code that generates or transforms code at compile
+time. The primary mechanism for this is the **[macro](/glossary/)** system, which allows you to manipulate the
 Abstract Syntax Tree (AST) of Elixir code before it is compiled.
 
 Elixir's macro system is similar to Lisp's but with important differences:
@@ -27063,7 +27063,7 @@ Elixir's metaprogramming system is powerful but should be used judiciously:
 
 ## Cross-References
 
-- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** Pattern matching used in macro dispatch and guard clauses.
+- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** [Pattern matching](/glossary/) used in macro dispatch and guard clauses.
 - **[Elixir Introduction](/elixir/00-intro/elixir-intro/):** Language overview covering the functional paradigm macros extend.
 
 ## Common Mistakes
@@ -27129,7 +27129,7 @@ the explanation.
 ## Cross-References
 
 - **[Elixir Flashcards](https://elixir.wyattau.com/flashcards-elixir-basics/):** Interactive flashcards covering the same core Elixir concepts tested here.
-- **[Basics and Pattern Matching](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** Pattern matching and guard clause fundamentals.
+- **[Basics and Pattern Matching](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** [Pattern matching](/glossary/) and guard clause fundamentals.
 - **[Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/):** Quote/unquote and AST concepts tested in the final practice problem.
 
 ---
@@ -30264,7 +30264,7 @@ Go's standard library is remarkably complete, `fmt` handles formatted I/O, `stri
 - **[I/O](https://go.wyattau.com/standard-library/io/):** Deep dive into io.Reader, io.Writer, and buffered I/O covered in these flashcards.
 - **[net/http](https://go.wyattau.com/standard-library/net-http/):** HTTP server and client patterns using the standard library.
 - **[Go Practice](https://go.wyattau.com/practice-basics/):** Auto-graded problems testing core Go concepts alongside standard library usage.
-- **[Rust Basics](/rust/flashcards-rust-basics/):** Ownership model compared to Go's garbage collection.
+- **[Rust Basics](/rust/flashcards-rust-basics/):** [Ownership](/glossary/) model compared to Go's [garbage collection](/glossary/).
 
 ---
 
@@ -30568,7 +30568,7 @@ Key rules:
 
 **Functions are first-class workers in a factory:** In Go, functions aren't just recipes, they're workers you can hire, fire, and pass around. You can hand a worker (closure) a clipboard with notes from the factory floor (captured variables), and they'll carry that context wherever they go. Methods are just workers assigned to a specific machine (receiver type).
 
-**Why it matters:** First-class functions and closures enable patterns like middleware, callbacks, and functional transformations that would otherwise require elaborate class hierarchies. Multiple return values eliminate the need for wrapper structs just to return "result + error."
+**Why it matters:** [First-class functions](/glossary/) and closures enable patterns like middleware, callbacks, and functional transformations that would otherwise require elaborate class hierarchies. Multiple return values eliminate the need for wrapper structs just to return "result + error."
 
 **The key insight:** Go functions return (value, error) tuples as a convention, making error handling explicit and composable without exceptions.
 
@@ -30873,7 +30873,7 @@ func MapKeys[K comparable, V any](m map[K]V) []K {
 
 ## Type Inference
 
-Go uses type inference for generic functions. The compiler infers type arguments from function
+Go uses [type inference](/glossary/) for generic functions. The compiler infers type arguments from function
 Arguments. When inference is ambiguous, you must specify explicitly:
 
 ```go
@@ -31281,7 +31281,7 @@ Use directional channels in function signatures to make the intended usage expli
 1. **Forgetting to close channels.** If the sender does not close the channel, receivers waiting
    with `range` will block forever. Use `defer close(ch)` or close explicitly when done.
 
-2. **Closing a channel twice.** Closing an already-closed channel panics. Track ownership: only the
+2. **Closing a channel twice.** Closing an already-closed channel panics. Track [ownership](/glossary/): only the
    goroutine responsible for sending should close the channel.
 
 3. **Sending on a closed channel.** Sending a value to a closed channel panics. This is a
@@ -31294,7 +31294,7 @@ Use directional channels in function signatures to make the intended usage expli
    to `sync.RWMutex`, `sync.WaitGroup`, `sync.Cond` and `sync.Pool`. Use pointers.
 
 6. **Using goroutines without synchronization.** Starting a goroutine and not waiting for it or
-   communicating with it via a channel leads to data races. Use `sync.WaitGroup` or channels to
+   communicating with it via a channel leads to [data races](/glossary/). Use `sync.WaitGroup` or channels to
    coordinate.
 
 7. **Deadlock with RWMutex.** A goroutine holding `RLock` cannot upgrade to `Lock` -- it must
@@ -31832,7 +31832,7 @@ fmt.Println(IPAddr{127, 0, 0, 1}) // 127.0.0.1
    system. Prefer specific interfaces. Use generics (Go 1.18+) when you need to abstract over types
    while maintaining type safety.
 
-4. **Duck typing confusion.** Go interfaces are structural, not nominal. Two independently defined
+4. **[Duck typing](/glossary/) confusion.** Go interfaces are structural, not nominal. Two independently defined
    types with the same method set satisfy the same interface. This is a feature, but it means you
    can accidentally satisfy an interface you did not intend to.
 
@@ -31883,12 +31883,12 @@ URL: https://languages.wyattau.com/go/intro/
 
 Go was designed at Google by Rob Pike, Ken Thompson, and Robert Griesemer, first released in 2009.
 It targets the niche between systems languages (C, C++) and managed languages (Java, Python): fast
-Compilation, native performance, garbage collection, and built-in concurrency primitives.
+Compilation, native performance, [garbage collection](/glossary/), and built-in concurrency primitives.
 
 Core design goals:
 
 1. **Simplicity.** The language spec is ~50 pages. There are no exceptions, no inheritance, no
-   operator overloading, no macros. Features are additive, not combinatorial -- the number of
+   [operator overloading](/glossary/), no macros. Features are additive, not combinatorial -- the number of
    concepts you must hold in your head grows linearly with the language, not exponentially.
 
 2. **Fast compilation.** Dependency-aware compilation, minimal syntax, and no header files mean
@@ -31897,7 +31897,7 @@ Core design goals:
 3. **Concurrency as a first-class citizen.** Goroutines are multiplexed onto OS threads by the
    runtime scheduler. Channels provide safe communication between goroutines without locks.
 
-4. **Static typing with inference.** Types are checked at compile time, but the compiler infers
+4. **[Static typing](/glossary/) with inference.** Types are checked at compile time, but the compiler infers
    types where unambiguous. This catches bugs early without the verbosity of explicit annotations
    everywhere.
 
@@ -31921,7 +31921,7 @@ Garbage collector, and all dependencies. No external shared libraries are requir
 
 ## Installation
 
-Download from [go.dev/dl](https://go.dev/dl/) or use a package manager:
+Download from [go.dev/dl](https://go.dev/dl/) or use a [package manager](/glossary/):
 
 ```bash
 ## Linux (snap)
@@ -34831,7 +34831,7 @@ correctly.
 ### Data Race vs Race Condition
 
 A data race is about unsynchronized concurrent access to memory. A race condition is about the
-correctness of a program depending on the timing of events. All data races are bugs, but not all
+correctness of a program depending on the timing of events. All [data races](/glossary/) are bugs, but not all
 race conditions involve data races:
 
 ```go
@@ -35280,7 +35280,7 @@ URL: https://languages.wyattau.com/go/advanced/reflection/
 The `reflect` package provides runtime type introspection and manipulation. It allows programs to
 Examine types, inspect struct fields, call methods by name, and modify values dynamically.
 
-Reflection is powerful but slow and type-unsafe. Use it only when static typing is insufficient:
+Reflection is powerful but slow and type-unsafe. Use it only when [static typing](/glossary/) is insufficient:
 Serialization, ORMs, configuration parsing, testing frameworks.
 
 ## reflect.Type and reflect.Value
@@ -35935,7 +35935,7 @@ URL: https://languages.wyattau.com/go/advanced/testing/
 
 ## Testing Fundamentals
 
-Go has a built-in testing framework. Test files are named `*_test.go` and the build system excludes
+Go has a built-in testing framework. Test files are named `*_test.go` and the [build system](/glossary/) excludes
 them from production binaries. Test functions have the signature `func TestXxx(t *testing.T)`.
 
 ```go
@@ -36526,7 +36526,7 @@ func main() {
 }
 ```
 
-`:=` cannot be used at package level. It is syntactic sugar for `var` with type inference.
+`:=` cannot be used at package level. It is syntactic sugar for `var` with [type inference](/glossary/).
 
 ### `new`
 
@@ -37303,7 +37303,7 @@ type family (&&) (a :: Bool) (b :: Bool) :: Bool where
 
 ## Template Haskell
 
-Template Haskell (TH) enables compile-time metaprogramming -- generating Haskell code
+Template Haskell (TH) enables compile-time [metaprogramming](/glossary/) -- generating Haskell code
 programmatically:
 
 ```haskell
@@ -38100,11 +38100,11 @@ import { flashcardData } from '@/data/flashcards/haskell/flashcards-haskell-basi
 
 - **Type Classes**: ad-hoc polymorphism. `Eq, Ord, Show, Read, Num` are standard type classes. Custom type classes define interfaces for new types.
 
-- **Algebraic Data Types**: `data Shape = Circle Double | Rectangle Double Double`. Sum types (OR) and product types (AND). Pattern matching exhaustively handles all constructors.
+- **Algebraic Data Types**: `data Shape = Circle Double | Rectangle Double Double`. Sum types (OR) and product types (AND). [Pattern matching](/glossary/) exhaustively handles all constructors.
 
 - **Monads**: `IO, Maybe, List, State`. `>>=` (bind) chains effectful computations. `do` notation provides imperative-looking syntax for monadic code.
 
-- **Higher-Order Functions**: functions that take or return functions. `map, filter, foldr` are the building blocks of functional programming.
+- **Higher-Order Functions**: functions that take or return functions. `map, filter, foldr` are the building blocks of [functional programming](/glossary/).
 
 ## Intuition
 
@@ -38147,7 +38147,7 @@ URL: https://languages.wyattau.com/haskell/00-intro/haskell-intro/
 
 Haskell is a **purely functional, statically typed, lazily evaluated** programming language. It was
 designed by a committee of researchers in the late 1980s to serve as a common language for research
-in functional programming, and has evolved into a practical language used in industry for systems
+in [functional programming](/glossary/), and has evolved into a practical language used in industry for systems
 that demand correctness, concurrency, and abstraction.
 
 Unlike imperative languages where computation proceeds through mutable state and explicit
@@ -38158,7 +38158,7 @@ outputs and have no side effects.
 Key characteristics of Haskell:
 
 - **Purely functional**: No mutable variables, no side effects within function bodies
-- **Statically typed**: Types are checked at compile time with powerful type inference
+- **Statically typed**: Types are checked at compile time with powerful [type inference](/glossary/)
 - **Lazily evaluated**: Expressions are evaluated only when their results are needed
 - **Type inference**: The compiler deduces most types automatically via the Hindley-Milner algorithm
 - **Strongly typed**: No implicit conversions; type safety is enforced at compile time
@@ -38199,7 +38199,7 @@ extensions that had become de facto standards. Key additions:
 
 - **Foreign Function Interface (FFI)**: Standardized way to call C functions
 - **Hierarchical module names**: Support for dotted module names like `Data.List`
-- **Pattern guards**: Guards that use pattern matching
+- **Pattern guards**: Guards that use [pattern matching](/glossary/)
 - **No C guards**: Removal of the C-specific guard extension
 - **Generalized algebraic data type syntax improvements**: Minor syntactic cleanups
 
@@ -38212,7 +38212,7 @@ language"s evolution through extensions that are enabled via pragmas. Key GHC ex
 - **TypeFamilies**: Type-level functions for advanced abstraction
 - **DataKinds**: Promoting data types to the kind level
 - **RankNTypes**: Polymorphic function arguments and results
-- **TemplateHaskell**: Metaprogramming via compile-time code generation
+- **TemplateHaskell**: [Metaprogramming](/glossary/) via compile-time code generation
 - **OverloadedStrings**: Automatic conversion of string literals
 - **ViewPatterns**: Pattern matching with arbitrary view functions
 
@@ -38508,8 +38508,8 @@ Haskell to native code via an intermediate representation called STG (Spineless 
 GHC features:
 
 - **Native code generation**: Produces optimized machine code for x86, ARM, and other architectures
-- **LLVM backend**: Can use LLVM for code generation, often producing faster code
-- **Interactive REPL**: GHCi for interactive development and testing
+- **[LLVM](/glossary/) backend**: Can use LLVM for code generation, often producing faster code
+- **Interactive [REPL](/glossary/)**: GHCi for interactive development and testing
 - **Profiling**: Built-in cost-center profiling and heap profiling
 - **Language extensions**: Hundreds of extensions enabled via pragmas
 
@@ -38568,7 +38568,7 @@ ghci> :help
 
 ### Cabal
 
-Cabal is Haskell's original build system and package manager. A Cabal project is defined by a
+Cabal is Haskell's original [build system](/glossary/) and [package manager](/glossary/). A Cabal project is defined by a
 `.cabal` file that specifies dependencies, build options, and metadata:
 
 ```
@@ -39956,7 +39956,7 @@ runApp config state action =
 ## Cross-References
 
 - **[Types and Functions](/haskell/01-basics/types-and-functions/):** Type classes and function composition underlying functor and monad operations.
-- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** Pattern matching on Maybe, Either, and list constructors in monadic code.
+- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** [Pattern matching](/glossary/) on Maybe, Either, and list constructors in monadic code.
 - **[Advanced Types](/haskell/05-advanced/advanced-types/):** Type families and GADTs used to implement custom monad transformers.
 
 ## Common Mistakes
@@ -39983,7 +39983,7 @@ URL: https://languages.wyattau.com/haskell/02-pattern-matching/pattern-matching/
 
 ## What Is Pattern Matching?
 
-Pattern matching is a mechanism for checking data against a pattern and deconstructing data into its
+[Pattern matching](/glossary/) is a mechanism for checking data against a pattern and deconstructing data into its
 components. It is one of the most powerful features in Haskell, enabling concise and expressive code
 that directly reflects the structure of data types.
 
@@ -42121,7 +42121,7 @@ longComputation xs = map (\x ->
 ## Higher-Order Functions
 
 A **higher-order function** either takes a function as an argument, returns a function, or both.
-They are the backbone of functional programming.
+They are the backbone of [functional programming](/glossary/).
 
 ### map
 
@@ -43161,7 +43161,7 @@ int val = (int) arrayVH.getVolatile(arr, 1); // volatile read
 
 ### Invokedynamic (JDK 7)
 
-`invokedynamic` is a JVM bytecode instruction that defers method linkage to runtime. Foundation for
+`invokedynamic` is a JVM [bytecode](/glossary/) instruction that defers method linkage to runtime. Foundation for
 Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and string concatenation (JDK 9+).
 You rarely use it directly unless building a language runtime, the JVM links the call site through
 A `CallSite` object and a bootstrap method.
@@ -43687,7 +43687,7 @@ tasks.jar {
 ### Gradle Tasks
 
 Gradle's build model is based on tasks. Each task has inputs, outputs, and an action. Gradle's
-Incremental build system skips tasks whose inputs and outputs have not changed (up-to-date check).
+Incremental [build system](/glossary/) skips tasks whose inputs and outputs have not changed (up-to-date check).
 
 ```bash
 # List all available tasks
@@ -44495,7 +44495,7 @@ is first actively used (instantiation, static field access, static method invoca
 The process has three phases:
 
 1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` object.
-2. **Linking**: Verify bytecode, prepare static fields (allocate memory, set to defaults), resolve
+2. **Linking**: Verify [bytecode](/glossary/), prepare static fields (allocate memory, set to defaults), resolve
    symbolic references.
 3. **Initialization**: Execute static initializers (`&lt;clinit&gt;` methods) and static field
    assignments.
@@ -44612,7 +44612,7 @@ Foundational assumption behind all modern JVM garbage collectors.
 
 ### GC Roots
 
-Garbage collection starts from GC roots -- objects that are always reachable. Anything not reachable
+[Garbage collection](/glossary/) starts from GC roots -- objects that are always reachable. Anything not reachable
 from a GC root is garbage. GC roots include:
 
 - Local variables on the stack of live threads
@@ -45827,7 +45827,7 @@ public Iterator<E> filteredIterator(final Predicate<? super E> predicate) {
 </div>
 
 :::caution
-Implicit reference to its enclosing instance, which can prevent garbage collection of the enclosing
+Implicit reference to its enclosing instance, which can prevent [garbage collection](/glossary/) of the enclosing
 Object and creates a coupling that makes testing harder. Use a member inner class only when it
 Genuinely needs to access the enclosing instance's state.
 :::
@@ -46573,7 +46573,7 @@ graph TD
 - [Java Interfaces](https://go.wyattau.com/intermediate/interfaces/) -- Interfaces define contracts that classes must implement, complementing class inheritance.
 - [Java Generics](https://kotlin.wyattau.com/intermediate/generics/) -- Generic type parameters enable reusable class designs that work with multiple types.
 - [Java Concurrency](https://java.wyattau.com/06-concurrency/concurrency/) -- Thread safety and synchronization are essential considerations for mutable class state.
-- [GraalVM and Modern JVM](/java/graalvm-and-modern-jvm/) -- AOT compilation and native images affect how classes are loaded and instantiated.
+- [GraalVM and Modern JVM](/java/graalvm-and-modern-jvm/) -- [AOT compilation](/glossary/) and native images affect how classes are loaded and instantiated.
 :::
 
 ---
@@ -48921,7 +48921,7 @@ carrier thread.
 
 The result: you can create millions of virtual threads, each with its own ~1KB stack that grows on
 demand, and the JVM multiplexes them onto a small number of carrier threads ( equal to the number of
-CPU cores). There is no need for reactive programming, callbacks, or async/await syntax. Blocking is
+CPU cores). There is no need for reactive programming, callbacks, or [async/await](/glossary/) syntax. Blocking is
 cheap.
 
 ### Creating Virtual Threads
@@ -50182,7 +50182,7 @@ Exits the enclosing method, not just the switch arm.
 
 ### Pattern Matching in switch (Java 21+)
 
-Pattern matching in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
+[Pattern matching](/glossary/) in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
 Matching not just on constant values but on **types**, with automatic extraction of component
 Values. This eliminates verbose `instanceof` chains.
 
@@ -51610,7 +51610,7 @@ public class FileLoader {
 }
 ```
 
-`@SneakyThrows` works by generating bytecode that throws the checked exception without declaring it.
+`@SneakyThrows` works by generating [bytecode](/glossary/) that throws the checked exception without declaring it.
 The JVM does not enforce checked exceptions, only the compiler does. Use it when wrapping every
 Call in a try-catch would add noise without safety.
 
@@ -52003,7 +52003,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -52032,7 +52032,7 @@ import { flashcardData } from '@/data/flashcards/java/flashcards-java-basics-dat
 
 ### Additional Flashcard Topics
 
-- **JVM Memory Model**: heap (objects), stack (local variables), method area (class data). Garbage collection reclaims heap memory. Young/Old generation generational collection. The JVM uses mark-and-sweep algorithms to identify unreachable objects.
+- **JVM Memory Model**: heap (objects), stack (local variables), method area (class data). [Garbage collection](/glossary/) reclaims heap memory. Young/Old generation generational collection. The JVM uses mark-and-sweep algorithms to identify unreachable objects.
 
 - **Generics**: `List<String>` enforces type safety at compile time. Type erasure removes generic types at runtime. Wildcards: `? extends T` (covariant), `? super T` (contravariant). PECS: Producer Extends, Consumer Super.
 
@@ -52040,13 +52040,13 @@ import { flashcardData } from '@/data/flashcards/java/flashcards-java-basics-dat
 
 - **Records** (Java 16+): `record Point(int x, int y)`immutable data carriers with auto-generated constructor, accessors, equals, hashCode, toString. Records are implicitly final and extend Record.
 
-- **Sealed Classes** (Java 17+): `sealed class Shape permits Circle, Rectangle`restricted hierarchies enabling exhaustive pattern matching. Sealed classes restrict which classes can extend them.
+- **Sealed Classes** (Java 17+): `sealed class Shape permits Circle, Rectangle`restricted hierarchies enabling exhaustive [pattern matching](/glossary/). Sealed classes restrict which classes can extend them.
 
 - **Pattern Matching** (Java 21+): `switch (shape) { case Circle c -> ... }`pattern matching for switch eliminates explicit casts and null checks.
 
 ## Intuition
 
-Java is a class-based, object-oriented language that runs on the JVM, code compiles to platform-independent bytecode. The JVM handles memory management via garbage collection, so you don't manually free memory. Java's type system is statically checked at compile time, with single class inheritance but multiple interface implementation. Modern Java (8+) embraces functional programming with lambdas and streams. Java's "write once, run anywhere" philosophy and massive ecosystem make it a perennial choice for enterprise applications. The JVM's maturity and optimisation make Java performant for most workloads.
+Java is a class-based, object-oriented language that runs on the JVM, code compiles to platform-independent [bytecode](/glossary/). The JVM handles memory management via garbage collection, so you don't manually free memory. Java's type system is statically checked at compile time, with single class inheritance but multiple interface implementation. Modern Java (8+) embraces [functional programming](/glossary/) with lambdas and streams. Java's "write once, run anywhere" philosophy and massive ecosystem make it a perennial choice for enterprise applications. The JVM's maturity and optimisation make Java performant for most workloads.
 
 ## Common Pitfalls
 
@@ -52909,7 +52909,7 @@ java -XX:+UseZGC \
 
 ## Intuition
 
-Garbage collection frees you from manually managing memory, but understanding how it works helps you write code that works *with* the collector instead of against it. The core insight of generational GC is that most objects die young. By separating short-lived objects (young generation) from long-lived ones (old generation), the collector can run frequent, fast scans on the small young generation while doing expensive full collections rarely on the old generation. This matches real-world allocation patterns where temporary buffers, iterators, and intermediate results are created and discarded constantly.
+[Garbage collection](/glossary/) frees you from manually managing memory, but understanding how it works helps you write code that works *with* the collector instead of against it. The core insight of generational GC is that most objects die young. By separating short-lived objects (young generation) from long-lived ones (old generation), the collector can run frequent, fast scans on the small young generation while doing expensive full collections rarely on the old generation. This matches real-world allocation patterns where temporary buffers, iterators, and intermediate results are created and discarded constantly.
 
 The evolution from Serial to G1 to ZGC shows a clear trajectory: minimize pause times by doing more work concurrently with your application. Serial and Parallel collectors stop the world for the entire collection. G1 divides the heap into regions and only collects the dirtiest ones, keeping pauses bounded. ZGC goes further by doing almost all work concurrently, marking, relocating, and compacting while your application keeps running. Load barriers in ZGC transparently fix stale references as your code reads them, making concurrent relocation invisible to the application.
 
@@ -53178,7 +53178,7 @@ When a type parameter has a bound, erasure replaces it with the **first bound**:
 ```
 
 The compiler is smart enough to let you call methods from any bound, it generates the appropriate
-Cast at the call site. But at the bytecode level, the erased type is only the first bound.
+Cast at the call site. But at the [bytecode](/glossary/) level, the erased type is only the first bound.
 
 ## Wildcards and the PECS Principle
 
@@ -53803,7 +53803,7 @@ The one exception is `Class` literals: `List.class` (not `List<String>.class`).
 
 ### Type Inference Limitations
 
-Java's type inference has improved over releases but still has limits. Target type inference (JDK 8)
+Java's [type inference](/glossary/) has improved over releases but still has limits. Target type inference (JDK 8)
 Allows type parameters to be inferred from assignment context, but deeply nested generic types can
 Confuse the compiler.
 
@@ -53831,7 +53831,7 @@ practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -53881,8 +53881,8 @@ JNI mechanism with a type-safe, allocation-tracking API that is practically usab
 | Component            | Purpose                                              | Status               |
 | -------------------- | ---------------------------------------------------- | -------------------- |
 | Graal JIT Compiler   | Replaces C2 as an advanced JIT compiler              | Production (JDK 17+) |
-| Native Image         | AOT compilation to standalone executables            | Production (JDK 22+) |
-| Polyglot Runtime     | Run JavaScript, Python, Ruby, R, LLVM alongside Java | Community Edition    |
+| Native Image         | [AOT compilation](/glossary/) to standalone executables            | Production (JDK 22+) |
+| Polyglot Runtime     | Run JavaScript, Python, Ruby, R, [LLVM](/glossary/) alongside Java | Community Edition    |
 | Truffle Framework    | API for building high-performance language runtimes  | Production           |
 | VisualVM Integration | Profiling and diagnostics for Graal-compiled code    | Production           |
 
@@ -53904,7 +53904,7 @@ Compilation strategy starts with the interpreter, promotes hot methods through C
 Compiles with C2 for maximum throughput.
 
 Graal is a replacement for C2 written in Java. It is itself a Java program that compiles Java
-Bytecode to machine code. Being written in Java means Graal benefits from the same JVM optimizations
+[Bytecode](/glossary/) to machine code. Being written in Java means Graal benefits from the same JVM optimizations
 it produces, and its codebase is far more approachable for contributors than C2 (which is written in
 C++).
 
@@ -54196,7 +54196,7 @@ Image heap. The total memory footprint is 30-50 MB for a typical Spring Boot app
 to 200-500 MB on HotSpot.
 
 The image heap is stored in the executable's data segment and mapped into memory at process start.
-Objects in the image heap are not subject to garbage collection (they are effectively immortal),
+Objects in the image heap are not subject to [garbage collection](/glossary/) (they are effectively immortal),
 Which reduces GC pressure at runtime.
 
 ### Peak Throughput Tradeoffs
@@ -54853,7 +54853,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 ## Record Patterns and Pattern Matching
 
-Record patterns and pattern matching for switch are covered in depth in
+Record patterns and [pattern matching](/glossary/) for switch are covered in depth in
 [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/records-sealed-patterns/).
 This section provides a condensed reference.
 
@@ -56744,7 +56744,7 @@ if (a instanceof Dog d) {
 
 ### Pattern Matching with `switch` (JDK 21)
 
-Java 21 finalized pattern matching for switch, allowing you to match on types directly:
+Java 21 finalized [pattern matching](/glossary/) for switch, allowing you to match on types directly:
 
 ```java
 public String describe(Object obj) {
@@ -56871,7 +56871,7 @@ if (r instanceof Rectangle(
 ```
 
 :::note
-Record components. You can use `var` for type inference or specify the exact type. The number of
+Record components. You can use `var` for [type inference](/glossary/) or specify the exact type. The number of
 Pattern components must match the number of record components.
 :::
 
@@ -57074,7 +57074,7 @@ specific course, please refer to the IB Computer Science notes on this site for 
 ### Core Language
 
 - **Syntax and semantics**, primitive types, operators, control flow, arrays
-- **Object-oriented programming**, classes, objects, inheritance, polymorphism, interfaces,
+- **[Object-oriented programming](/glossary/)**, classes, objects, inheritance, polymorphism, interfaces,
   abstract classes
 - **Exception handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
   exceptions
@@ -57160,7 +57160,7 @@ This page includes:
 
 ## Intuition
 
-Java is the language of "write once, run anywhere." It compiles to bytecode that runs on the JVM, providing platform independence. Everything is an object (except primitives), and inheritance is the primary code reuse mechanism. The JVM handles memory management through garbage collection, so you do not free memory manually. Java's strength is its mature ecosystem: millions of libraries, frameworks (Spring, Hibernate), and tools. The language evolves steadily, adding records, sealed classes, and pattern matching while maintaining backward compatibility.
+Java is the language of "write once, run anywhere." It compiles to [bytecode](/glossary/) that runs on the JVM, providing platform independence. Everything is an object (except primitives), and inheritance is the primary code reuse mechanism. The JVM handles memory management through [garbage collection](/glossary/), so you do not free memory manually. Java's strength is its mature ecosystem: millions of libraries, frameworks (Spring, Hibernate), and tools. The language evolves steadily, adding records, sealed classes, and [pattern matching](/glossary/) while maintaining backward compatibility.
 
 ## Cross-References
 
@@ -58276,14 +58276,14 @@ URL: https://languages.wyattau.com/java/09-jvm-internals/jit-compilation/
 
 ## Interpreter vs JIT Compilation
 
-Java source code is compiled to bytecode (`.class` files) by `javac`. The JVM then has two ways to
+Java source code is compiled to [bytecode](/glossary/) (`.class` files) by `javac`. The JVM then has two ways to
 Execute that bytecode: interpretation and JIT (Just-In-Time) compilation.
 
 **Interpretation** reads each bytecode instruction, decodes it, and executes it. It is simple and
 Portable but slow -- each instruction dispatch has overhead, and there is no opportunity for
 Optimization across instruction boundaries.
 
-**JIT compilation** translates bytecode into native machine code at runtime. The compiled code runs
+**[JIT compilation](/glossary/)** translates bytecode into native machine code at runtime. The compiled code runs
 At native speed, and the JIT can perform optimizations based on runtime profiling data that a static
 Compiler (like `javac` or a C++ compiler) cannot see.
 
@@ -58656,7 +58656,7 @@ native-image -H:Name=myapp -cp myapp.jar com.example.Main
   (Spring, Hibernate, Jackson).
 - **Peak throughput is lower**: Native images achieve 60-80% of JIT peak throughput for
   compute-bound workloads. For I/O-bound workloads, the difference is negligible.
-- **Longer build times**: AOT compilation is slow (seconds to minutes for large applications).
+- **Longer build times**: [AOT compilation](/glossary/) is slow (seconds to minutes for large applications).
 - **Limited debugging**: Stack traces from native images are less informative than JIT stack traces.
   Profiling tools (VisualVM, async profiler) have limited support.
 
@@ -58834,7 +58834,7 @@ public void processAnimals(List&lt;Animal&gt; animals) {
 }
 ```
 
-Fix: use sealed interfaces with pattern matching (switch), which the JIT can optimize into a
+Fix: use sealed interfaces with [pattern matching](/glossary/) (switch), which the JIT can optimize into a
 Tableswitch:
 
 ```java
@@ -61270,7 +61270,7 @@ public record Result<T, E>(T value, E error) {
 ## Sealed Classes (JEP 409, Java 17)
 
 A sealed class restricts which other classes or interfaces can extend or implement it. This makes
-Class hierarchies explicit and enables the compiler to enforce exhaustiveness in pattern matching.
+Class hierarchies explicit and enables the compiler to enforce exhaustiveness in [pattern matching](/glossary/).
 
 ### Syntax
 
@@ -61779,7 +61779,7 @@ underlying theory, practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 
@@ -62662,7 +62662,7 @@ int sum = largeList.parallelStream()
 
 :::danger
 **1. Thread safety of lambdas.** Lambda expressions used in parallel stream operations must be
-thread-safe. Mutable shared state will cause data races.
+thread-safe. Mutable shared state will cause [data races](/glossary/).
 
 ```java
 // BROKEN -- ArrayList is not thread-safe
@@ -63019,7 +63019,7 @@ String literal interning.
 
 ### String Pool (Intern Pool)
 
-The JVM maintains a pool of unique `String` literals. When the bytecode contains a string literal,
+The JVM maintains a pool of unique `String` literals. When the [bytecode](/glossary/) contains a string literal,
 The JVM looks up the pool; if the literal already exists, it reuses the reference. This means two
 Variables assigned the same literal may be the **same object** at runtime:
 
@@ -64968,7 +64968,7 @@ Behavior, but ideal for DTOs, value objects, method return types, and keys in co
 ### Sealed Classes
 
 Sealed classes (Java 17+) restrict which classes can extend or implement them, providing exhaustive
-Pattern matching:
+[Pattern matching](/glossary/):
 
 ```java
 public sealed interface Shape
@@ -65281,7 +65281,7 @@ configuration. The most important categories of flags are:
 Setting `-Xms` equal to `-Xmx` eliminates the overhead of heap resizing at runtime. The JVM will
 Never need to expand or contract the heap, which reduces GC pauses caused by allocation failures.
 
-**Garbage collection:**
+**[Garbage collection](/glossary/):**
 
 ```bash
 # G1GC (default in Java 9+, good general-purpose collector)
@@ -65315,7 +65315,7 @@ Unacceptable.
 
 ### JIT Compiler
 
-The JVM's Just-In-Time compiler translates frequently executed bytecode into native machine code.
+The JVM's Just-In-Time compiler translates frequently executed [bytecode](/glossary/) into native machine code.
 The two JIT compilers are C1 (client compiler, optimized for fast startup and low footprint) and C2
 (server compiler, optimized for peak throughput).
 
@@ -65991,7 +65991,7 @@ void shouldActivateUser() {
 
 ### JaCoCo
 
-JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments bytecode to track which
+JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments [bytecode](/glossary/) to track which
 Lines, branches, and methods are exercised by tests.
 
 **Gradle configuration:**
@@ -66989,7 +66989,7 @@ Runnable r = () -> System.out.println(captured);  // OK, lambda captures effecti
 
 ## `instanceof` Pattern Matching (Java 16+)
 
-Pattern matching for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
+[Pattern matching](/glossary/) for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
 Combines the type test, cast, and variable declaration into a single expression.
 
 ```java
@@ -67742,7 +67742,7 @@ Performance reasoning.
 
 ### Virtual Threads vs Kotlin Coroutines
 
-Kotlin coroutines are compiler-transformed suspending functions, similar to C# async/await. They use
+Kotlin [coroutines](/glossary/) are compiler-transformed suspending functions, similar to C# [async/await](/glossary/). They use
 `suspend` keyword and `Dispatchers` for thread context. Virtual threads are a runtime feature with
 no language changes required.
 
@@ -68132,7 +68132,7 @@ public UserData fetchUserData(String userId) throws Exception {
 - [Collections Framework](/java/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
 - [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/records-sealed-patterns/)
-  -- pattern matching used in structured concurrency
+  -- [pattern matching](/glossary/) used in structured concurrency
 - [Class Loading and Memory Model](/java/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
@@ -68147,7 +68147,7 @@ underlying theory, practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 
@@ -68285,7 +68285,7 @@ class Service {
 }
 ```
 
-`lateinit` bypasses null safety. Use it only when initialization is guaranteed to happen before
+`lateinit` bypasses [null safety](/glossary/). Use it only when initialization is guaranteed to happen before
 First access, in frameworks that call lifecycle methods after construction.
 
 ## Inheritance
@@ -68542,7 +68542,7 @@ val user = spawn(User)  // User(name=default)
 
 ## Intuition
 
-Classes are blueprints for creating objects with shared behavior and state. Kotlin's classes are final by default, encouraging composition over inheritance. Data classes reduce boilerplate for simple data holders, while sealed classes define restricted type hierarchies for exhaustive pattern matching. Companion objects provide a place for factory methods and class-level logic without Java's static keyword. Object declarations create singletons, and class delegation implements interfaces by forwarding to another object.
+Classes are blueprints for creating objects with shared behavior and state. Kotlin's classes are final by default, encouraging composition over inheritance. Data classes reduce boilerplate for simple data holders, while sealed classes define restricted type hierarchies for exhaustive [pattern matching](/glossary/). Companion objects provide a place for factory methods and class-level logic without Java's static keyword. Object declarations create singletons, and class delegation implements interfaces by forwarding to another object.
 
 ## Summary
 
@@ -69267,7 +69267,7 @@ URL: https://languages.wyattau.com/kotlin/intermediate/coroutines/
 
 ## Core Concepts
 
-Coroutines are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
+[Coroutines](/glossary/) are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
 Suspends instead of blocking a thread, allowing a small number of OS threads to handle many
 Concurrent operations.
 
@@ -69897,7 +69897,7 @@ suspend fun main() = withContext(RequestId("abc-123")) { processRequest() }
 
 ### ThreadLocal
 
-`ThreadLocal` values do not propagate across thread switches in coroutines. Use `asContextElement`
+`ThreadLocal` values do not propagate across thread switches in [coroutines](/glossary/). Use `asContextElement`
 to bridge them:
 
 ```kotlin
@@ -70683,7 +70683,7 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ## Kotlin -- Fundamentals Flashcards
 
-30 interactive flashcards covering core Kotlin concepts from null safety to inline functions. Press
+30 interactive flashcards covering core Kotlin concepts from [null safety](/glossary/) to inline functions. Press
 Space to flip, rate 1-4.
 
 ---
@@ -70698,13 +70698,13 @@ Space to flip, rate 1-4.
 
 - **Extension Functions**: `fun String.isEmail() = ...`add methods to existing types without modifying them. Resolved statically (not polymorphic).
 
-- **Coroutines**: `suspend` functions, `launch`, `async`, `withContext`. Lightweight concurrency; coroutines are multiplexed onto threads by the runtime.
+- **[Coroutines](/glossary/)**: `suspend` functions, `launch`, `async`, `withContext`. Lightweight concurrency; coroutines are multiplexed onto threads by the runtime.
 
 - **Delegation**: `by lazy { ... }` for lazy initialization; `by observable { ... }` for change notification; custom delegates via `ReadOnlyProperty`/`ReadWriteProperty`.
 
 ## Intuition
 
-Kotlin is a modern JVM language that combines object-oriented and functional programming. Null safety is enforced at the type level, the compiler prevents null pointer exceptions by making nullable types explicit. Coroutines provide lightweight concurrency without callback hell, and inline functions eliminate the overhead of passing lambdas by inlining the lambda body at the call site. Data classes auto-generate equals, hashCode, toString, and copy methods. Kotlin is fully interoperable with Java, you can use Java libraries from Kotlin and vice versa.
+Kotlin is a modern JVM language that combines object-oriented and [functional programming](/glossary/). Null safety is enforced at the type level, the compiler prevents null pointer exceptions by making nullable types explicit. Coroutines provide lightweight concurrency without callback hell, and inline functions eliminate the overhead of passing lambdas by inlining the lambda body at the call site. Data classes auto-generate equals, hashCode, toString, and copy methods. Kotlin is fully interoperable with Java, you can use Java libraries from Kotlin and vice versa.
 
 ## Common Pitfalls
 
@@ -71653,7 +71653,7 @@ println(user.name)     // calls getName()
 ### Nullability and Platform Types
 
 Java has no nullability information in its type system. When Kotlin calls Java code, the types are
-Represented as **platform types**, written as `T!`. The compiler neither enforces null safety nor
+Represented as **platform types**, written as `T!`. The compiler neither enforces [null safety](/glossary/) nor
 Guarantees non-nullity for platform types.
 
 ```kotlin
@@ -71934,7 +71934,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -71971,18 +71971,18 @@ URL: https://languages.wyattau.com/kotlin/intro/
 ## Overview
 
 Kotlin is a statically typed language targeting the JVM, Android, JavaScript, and native platforms
-via LLVM. Developed by JetBrains, it was designed to address Java's verbosity, null safety issues,
+via [LLVM](/glossary/). Developed by JetBrains, it was designed to address Java's verbosity, [null safety](/glossary/) issues,
 And lack of modern language features while maintaining full interoperability.
 
 Key design goals:
 
 - **Null safety at the type level** -- nullable and non-nullable types are distinct;
   `NullPointerException` is largely eliminated at compile time.
-- **Concise syntax** -- type inference, data classes, default parameters, extension functions reduce
+- **Concise syntax** -- [type inference](/glossary/), data classes, default parameters, extension functions reduce
   boilerplate significantly versus Java.
-- **Full Java interoperability** -- Kotlin compiles to JVM bytecode and can call any Java library
+- **Full Java interoperability** -- Kotlin compiles to JVM [bytecode](/glossary/) and can call any Java library
   without wrappers or adapters.
-- **Coroutines for async** -- first-class language support for suspending functions replaces
+- **[Coroutines](/glossary/) for async** -- first-class language support for suspending functions replaces
   callback hell and reactive boilerplate.
 
 ## JVM vs Kotlin/Native vs Kotlin/JS
@@ -72021,7 +72021,7 @@ actual fun platformName(): String = "Kotlin/Native"
 
 - **JVM**: Default choice. Leverages the mature JVM ecosystem, garbage collector, and existing Java
   libraries. Android uses the JVM target (with ART/Dalvik as the runtime).
-- **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses reference counting with
+- **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses [reference counting](/glossary/) with
   an automated cycle collector. Interop with C/Objective-C/Swift via cinterop.
 - **Kotlin/JS**: Use Kotlin Multiplatform with Compose Multiplatform or when sharing logic between
   backend and browser. IR compiler produces optimizable JavaScript.
@@ -72289,7 +72289,7 @@ annotation class Deprecated(val message: String, val replaceWith: String = "")
 
 | Retention | Behavior                                          |
 | --------- | ------------------------------------------------- |
-| `SOURCE`  | Discarded by the compiler (not in bytecode)       |
+| `SOURCE`  | Discarded by the compiler (not in [bytecode](/glossary/))       |
 | `BINARY`  | Stored in bytecode but not visible via reflection |
 | `RUNTIME` | Stored in bytecode and accessible via reflection  |
 
@@ -72545,14 +72545,14 @@ val config = Config().invoke {
 
 ## Summary
 
-This topic covers the core concepts of metaprogramming, including underlying theory, practical
+This topic covers the core concepts of [metaprogramming](/glossary/), including underlying theory, practical
 implementation, and key applications.
 
 **Key concepts include:**
 
 - variables, data types, and control flow
 - functions and procedures
-- object-oriented programming
+- [object-oriented programming](/glossary/)
 - error handling and debugging
 - modular design
 
@@ -72903,7 +72903,7 @@ prove it covers the null case.
 6. **Overusing !! in tests.** `!!` is common in test code but hides bugs. Prefer `requireNotNull`
    with a descriptive message or use test assertion libraries that give clear failure messages.
 
-7. **Forgetting that `lateinit` does not make a type nullable.** `lateinit var` bypasses null safety
+7. **Forgetting that `lateinit` does not make a type nullable.** `lateinit var` bypasses [null safety](/glossary/)
    for non-null initialization. Accessing it before assignment throws
    `UninitializedPropertyAccessException`, not NPE.
 
@@ -72927,7 +72927,7 @@ Kotlin's null safety is like a building's fire code -- it prevents disasters by 
 
 ## Cross-References
 
-- **[Types and Variables](/kotlin/basics/types-and-variables/):** Nullable type declarations and type inference fundamentals.
+- **[Types and Variables](/kotlin/basics/types-and-variables/):** Nullable type declarations and [type inference](/glossary/) fundamentals.
 - **[Control Flow](/kotlin/basics/control-flow/):** When expressions and null-safe branching patterns.
 - **[Metaprogramming](/kotlin/advanced/metaprogramming/):** Reflection-based null handling and contract annotations.
 
@@ -73017,11 +73017,11 @@ the explanation.
 
 - **[Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/):** Type system fundamentals tested in the types section.
 - **[Control Flow](https://kotlin.wyattau.com/basics/control-flow/):** When expressions and lambda patterns.
-- **[Null Safety Deep Dive](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/):** Nullable type handling tested in null safety problems.
+- **[Null Safety Deep Dive](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/):** Nullable type handling tested in [null safety](/glossary/) problems.
 
 ## Common Mistakes
 
-**Using `GlobalScope.launch`:** GlobalScope creates coroutines that outlive their intended scope and cannot be cancelled properly. Always use structured concurrency with `viewModelScope`, `lifecycleScope`, or custom scopes.
+**Using `GlobalScope.launch`:** GlobalScope creates [coroutines](/glossary/) that outlive their intended scope and cannot be cancelled properly. Always use structured concurrency with `viewModelScope`, `lifecycleScope`, or custom scopes.
 
 **Confusing `let`, `also`, `apply`, and `run`:** `let`/`run` return the last expression; `also`/`apply` return the receiver. Mixing them up leads to unexpected return values and confusing chains.
 
@@ -73044,7 +73044,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Kotlin, Null Safety Practice
 
-13 auto-graded practice problems covering Kotlin null safety, scope functions, sealed classes, and coroutines. Select an answer, submit, and review the explanation.
+13 auto-graded practice problems covering Kotlin [null safety](/glossary/), scope functions, sealed classes, and [coroutines](/glossary/). Select an answer, submit, and review the explanation.
 
 ---
 
@@ -73328,7 +73328,7 @@ object without writing the receiver name repeatedly.
 ## withContext
 
 `withContext` switches the coroutine context for the duration of the block and returns the block
-result. It is used for thread dispatching in coroutines.
+result. It is used for thread dispatching in [coroutines](/glossary/).
 
 ```kotlin
 suspend fun fetchUser(id: Long): User = withContext(Dispatchers.IO) {
@@ -73367,7 +73367,7 @@ used only when thread or context changes are needed.
 
 | Function | Context | Returns      | Primary Use                   |
 | -------- | ------- | ------------ | ----------------------------- |
-| `let`    | `it`    | block result | Null safety, transforms       |
+| `let`    | `it`    | block result | [Null safety](/glossary/), transforms       |
 | `run`    | `this`  | block result | Compute result from object    |
 | `with`   | `this`  | block result | Multiple operations on object |
 | `apply`  | `this`  | receiver     | Configuration, initialization |
@@ -73637,7 +73637,7 @@ class StackTest {
 ## MockK
 
 MockK is the primary mocking library for Kotlin. It handles `final` classes (Kotlin classes are
-Final by default), coroutines, object singletons, and companion objects -- all of which are
+Final by default), [coroutines](/glossary/), object singletons, and companion objects -- all of which are
 Problematic for Mockito.
 
 ### Basic Mocking
@@ -73963,7 +73963,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -74076,7 +74076,7 @@ val flag = true            // inferred: Boolean
 val items = listOf(1, 2)   // inferred: List<Int>
 ```
 
-Type inference does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
+[Type inference](/glossary/) does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
 Compile time.
 
 ```kotlin
@@ -75582,7 +75582,7 @@ whether you need concurrency but **which concurrency model** fits your problem.
 
 Python provides three distinct concurrency mechanisms, each with different trade-offs:
 
-1. **`asyncio`** -- cooperative multitasking within a single thread via coroutines.
+1. **`asyncio`** -- cooperative multitasking within a single thread via [coroutines](/glossary/).
 2. **`threading`** -- OS-level threads managed by the operating system, subject to the GIL.
 3. **`multiprocessing`** -- separate OS processes with independent GILs and memory spaces.
 
@@ -75596,7 +75596,7 @@ the design decisions behind each layer are clear.
 ### What the GIL Is
 
 The GIL is a mutex that protects access to Python objects in CPython. Only the thread that holds the
-GIL is allowed to execute Python bytecode. This means that even on a multi-core machine, **only one
+GIL is allowed to execute Python [bytecode](/glossary/). This means that even on a multi-core machine, **only one
 Thread executes Python code at any given instant**.
 
 ```python
@@ -75628,7 +75628,7 @@ producing a lost update.
 The GIL is not a design oversight. It is a deliberate trade-off that solves a specific problem:
 **CPython's memory management is not thread-safe**.
 
-CPython uses reference counting as its primary garbage collection strategy. Every object carries a
+CPython uses [reference counting](/glossary/) as its primary [garbage collection](/glossary/) strategy. Every object carries a
 `ob_refcnt` field. When you assign an object to a new name, the reference count is incremented. When
 A name goes out of scope, it is decremented. If the count hits zero, the object is deallocated
 Immediately.
@@ -75698,7 +75698,7 @@ Context switching.
 
 The `threading` module provides OS-level threads. Each `Thread` object wraps a POSIX thread
 (Linux/macOS) or Windows thread. Threads share the same memory space, which is both powerful (shared
-Data structures, zero-copy communication) and dangerous (data races, deadlocks).
+Data structures, zero-copy communication) and dangerous ([data races](/glossary/), deadlocks).
 
 ```python
 import threading
@@ -77174,7 +77174,7 @@ Typing of traditional inheritance.
 
 ## Dunder Methods
 
-Dunder (double underscore) methods are Python's protocol for operator overloading and integration
+Dunder (double underscore) methods are Python's protocol for [operator overloading](/glossary/) and integration
 with built-in functions. They are how user-defined classes participate in Python's data model.
 
 ### String Representation
@@ -79940,7 +79940,7 @@ A list in Python is not an array, it is an array of pointers, each pointing to a
 - [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/dicts-sets-counter/), Dictionaries and sets share the same hash table internals as the collections covered here.
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), Understanding Python's type system and reference model is essential for grasping why lists store pointers rather than values.
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), List comprehensions and generator expressions are comprehensions that build on the loop and iteration constructs covered in control flow.
-- [Python Internals](/python/02-fundamentals/python-internals/), CPython's reference counting and memory model explain the performance characteristics of list append, dict lookup, and set membership.
+- [Python Internals](/python/02-fundamentals/python-internals/), CPython's [reference counting](/glossary/) and memory model explain the performance characteristics of list append, dict lookup, and set membership.
 :::
 
 ---
@@ -80552,7 +80552,7 @@ The GIL is released during:
 The GIL is held during:
 
 - Pure Python computation
-- Reference counting operations
+- [Reference counting](/glossary/) operations
 - Attribute access on Python objects
 
 ## asyncio vs Threading vs Multiprocessing
@@ -80889,7 +80889,7 @@ linked above.
 ## Cross-References
 
 - [Serialization](/python/05-standard-library/serialization/): Shows how to serialize and deserialize data for inter-process communication in multiprocessing scenarios.
-- [Async/Await](https://dart.wyattau.com/05-async/async-and-futures/): Explores the asyncio event loop and coroutines as an alternative concurrency model to threads and processes.
+- [Async/Await](https://dart.wyattau.com/05-async/async-and-futures/): Explores the asyncio event loop and [coroutines](/glossary/) as an alternative concurrency model to threads and processes.
 - [File I/O](/python/05-standard-library/file-io/): Demonstrates thread-safe file operations and how concurrency primitives protect shared file resources.
 - [Error Handling](https://dart.wyattau.com/error-handling/): Explains how to handle exceptions in concurrent code, including thread-safe error logging and recovery.
 
@@ -81826,7 +81826,7 @@ def classify_temperature(temp_celsius: float) -> str:
 
 The condition expression can be any Python object. Python evaluates its truthiness using the
 `__bool__()` protocol described in the previous chapter. There is no requirement that the condition
-be a boolean -- this is consistent with Python's broader philosophy of duck typing.
+be a boolean -- this is consistent with Python's broader philosophy of [duck typing](/glossary/).
 
 ```python
 ## All of these are valid conditional expressions
@@ -81909,7 +81909,7 @@ def sign(x: float) -> str:
 
 ## Structural Pattern Matching (`match` / `case`)
 
-Python 3.10 introduced structural pattern matching via PEP 634. This is not a C-style `switch`
+Python 3.10 introduced structural [pattern matching](/glossary/) via PEP 634. This is not a C-style `switch`
 Statement -- it is a fundamentally more powerful construct that performs **destructuring** of data
 Structures.
 
@@ -82777,10 +82777,10 @@ with (
 
 ### Why Context Managers Instead of RAII
 
-Languages like C++ use RAII (Resource Acquisition Is Initialization) -- destructors run
+Languages like C++ use [RAII](/glossary/) (Resource Acquisition Is Initialization) -- destructors run
 Automatically when objects go out of scope. Python does not use RAII because:
 
-1. **Garbage collection is non-deterministic.** Python uses reference counting with a
+1. **[Garbage collection](/glossary/) is non-deterministic.** Python uses [reference counting](/glossary/) with a
    cycle-detecting garbage collector. Objects are not destroyed at a predictable time. An object's
    `__del__` method (Python's equivalent of a destructor) may run long after the object becomes
    unreachable, or not at all if it is part of a reference cycle.
@@ -82838,7 +82838,7 @@ Control flow is the road system of your program. `if`/`elif`/`else` are intersec
 
 - [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), Boolean truthiness, None checks, and the **bool** protocol determine how conditions evaluate in control flow.
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Iterating over lists, dicts, and sets in for loops uses the iterator protocol that underpins all collection types.
-- [Python Internals](/python/02-fundamentals/python-internals/), The bytecode instructions generated by if/else and for loops are visible in the dis module output.
+- [Python Internals](/python/02-fundamentals/python-internals/), The [bytecode](/glossary/) instructions generated by if/else and for loops are visible in the dis module output.
 - [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/dicts-sets-counter/), Pattern matching and dictionary dispatch relate to the dict-based dispatch patterns in collections.
 :::
 
@@ -82895,7 +82895,7 @@ Different concerns, and conflating them leads to confusing error messages and mi
 Cases. A robust approach validates during parsing, failing early with precise error messages that
 Tell the caller exactly what is wrong and where.
 
-**Runtime type checking vs static typing** is another axis worth clarifying. Static type checkers
+**Runtime type checking vs [static typing](/glossary/)** is another axis worth clarifying. Static type checkers
 Like mypy analyze your source code at development time and catch type mismatches in function
 Signatures and variable assignments. They do not -- and cannot -- check data that arrives at runtime
 from external sources. A function annotated as `def process(user_id: int)` tells mypy that callers
@@ -84046,7 +84046,7 @@ Sampling profilers, and explains the _why_ behind each tool"s design.
 
 ## pdb and breakpoint()
 
-The Python debugger (`pdb`) is a bytecode-level, line-oriented debugger implemented in pure Python.
+The Python debugger (`pdb`) is a [bytecode](/glossary/)-level, line-oriented debugger implemented in pure Python.
 It operates by manipulating the frame objects that CPython creates for each function call, setting
 `sys.settrace` callbacks that fire on every call, line, return, and exception event. Understanding
 this is critical: `pdb` is not a separate process observing your program. It is your program, with a
@@ -84069,7 +84069,7 @@ Does three things:
    event.
 
 Once the trace hook is active, execution halts at the next line and you are dropped into the pdb
-REPL.
+[REPL](/glossary/).
 
 Starting with Python 3.7, there is a cleaner built-in:
 
@@ -84639,7 +84639,7 @@ This produces a clean traceback with no mention of the original `ValueError`. Us
 the original exception is an implementation detail that would confuse the user or operator.
 
 The `__cause__` and `__context__` attributes are set by the interpreter. `__suppress_context__` is
-Set to `True` when you use `from e` or `from None`. Which tells the traceback formatter to prefer
+Set to `True` when you use `from e` or `from None`. Which tells the traceback [formatter](/glossary/) to prefer
 `__cause__` over `__context__`. You almost never need to manipulate these attributes directly, the
 `raise ... from` syntax handles everything.
 
@@ -84779,7 +84779,7 @@ with the least external interference from the OS scheduler, cache effects, and o
    allocator all have cold-start effects. `timeit` runs the setup once and then the statement
    multiple times. The first iteration of the statement may be slower due to cache coldness.
 
-4. **Garbage collection**: By default, `timeit` disables garbage collection during timing with
+4. **[Garbage collection](/glossary/)**: By default, `timeit` disables garbage collection during timing with
    `gc.disable()`. If your benchmark creates and discards many objects, this can produce
    misleadingly fast results. Use `timeit.timeit(..., setup="import gc; gc.enable()")` if GC is
    relevant to your measurement.
@@ -85210,7 +85210,7 @@ Tradeoffs:
 `breakpoint()` and `pdb.set_trace()` halt the process and wait for stdin. In a production service,
 This means the process hangs indefinitely, requests time out, and health checks fail. The fix is
 Simple: set `PYTHONBREAKPOINT=0` in your production environment. This makes all `breakpoint()` calls
-no-ops without requiring code changes. Better yet, use a linter rule that forbids `pdb` imports and
+no-ops without requiring code changes. Better yet, use a [linter](/glossary/) rule that forbids `pdb` imports and
 `breakpoint()` calls in production code paths.
 
 ### 2. Trusting cProfile for I/O-Bound Code
@@ -85313,8 +85313,8 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -88187,7 +88187,7 @@ is useful for constructing or parsing paths for remote systems.
 ## `sys`: Interpreter State
 
 The `sys` module exposes the runtime environment: interpreter configuration, the module search path,
-Reference counting, and process-level control.
+[Reference counting](/glossary/), and process-level control.
 
 ### `sys.argv`: Command-Line Arguments
 
@@ -88366,7 +88366,7 @@ print(restored.left.value)  # 2
 
 ### Pattern Fundamentals
 
-Python's `re` module uses a backtracking NFA engine. Patterns are compiled into bytecode that the
+Python's `re` module uses a backtracking NFA engine. Patterns are compiled into [bytecode](/glossary/) that the
 Engine interprets. Compilation is the expensive step; matching is fast on the compiled pattern.
 
 ```python
@@ -89861,7 +89861,7 @@ the `FileNotFoundError` rather than checking existence first.
 
 ### `Path.glob()` and `Path.rglob()`
 
-Pattern matching for finding files:
+[Pattern matching](/glossary/) for finding files:
 
 ```python
 from pathlib import Path
@@ -90274,7 +90274,7 @@ with open("large_file.bin", "r+b") as f:
   (private).
 
 1. **Concurrency.** For read-write shared mappings, you need external synchronization (mutexes,
-   semaphores, file locks) to prevent data races between processes. `mmap` itself provides no
+   semaphores, file locks) to prevent [data races](/glossary/) between processes. `mmap` itself provides no
    synchronization.
 
 2. **Cannot use with text mode.** `mmap` operates on raw bytes. If you need text processing, you
@@ -90335,7 +90335,7 @@ Every open file consumes a file descriptor. The OS limits the number of file des
 reached, new `open()` calls raise `OSError: [Errno 24] Too many open files`.
 
 The garbage collector will eventually close files, but the timing is nondeterministic. In CPython,
-Reference counting closes files immediately when the last reference is dropped (in most cases), but
+[Reference counting](/glossary/) closes files immediately when the last reference is dropped (in most cases), but
 in other implementations (PyPy, with its garbage collector), the delay can be significant. In all
 Implementations, circular references prevent immediate collection.
 
@@ -90472,7 +90472,7 @@ implementation, and key applications.
 
 ## Intuition
 
-File I/O is the bridge between your program's temporary memory and the permanent world of stored data. Reading a file is like borrowing a book from a library: you open it, read what you need, and return it. The `with` statement ensures you always return the book, even if you get distracted mid-sentence. Text mode and binary mode are like reading a novel versus copying a photograph: one interprets the content, the other preserves it byte-for-byte. Buffered I/O is a librarian who checks out multiple books at once to save you trips to the shelf.
+File I/O is the bridge between your program's temporary memory and the permanent world of stored data. Reading a file is like [borrowing](/glossary/) a book from a library: you open it, read what you need, and return it. The `with` statement ensures you always return the book, even if you get distracted mid-sentence. Text mode and binary mode are like reading a novel versus copying a photograph: one interprets the content, the other preserves it byte-for-byte. Buffered I/O is a librarian who checks out multiple books at once to save you trips to the shelf.
 
 ## Worked Examples
 
@@ -90518,7 +90518,7 @@ and the GIL. Press Space to flip, rate 1-4.
 
 ## Intuition
 
-Python is a dynamically typed, interpreted language where everything is an object, including functions, classes, and modules. List comprehensions provide concise syntax for creating lists from iterables, and generators yield values lazily (one at a time) instead of building entire lists in memory. The GIL (Global Interpreter Lock) ensures only one thread executes Python bytecode at a time, simplifying memory management but limiting CPU-bound parallelism. Python's "batteries included" standard library is one of its greatest strengths.
+Python is a dynamically typed, interpreted language where everything is an object, including functions, classes, and modules. List comprehensions provide concise syntax for creating lists from iterables, and generators yield values lazily (one at a time) instead of building entire lists in memory. The GIL (Global Interpreter Lock) ensures only one thread executes Python [bytecode](/glossary/) at a time, simplifying memory management but limiting CPU-bound parallelism. Python's "batteries included" standard library is one of its greatest strengths.
 
 ## Common Pitfalls
 
@@ -90537,7 +90537,7 @@ Python is a dynamically typed, interpreted language where everything is an objec
 - **[Python Practice](/python/practice-python-basics/):** Auto-graded problems testing the same core Python concepts.
 - **[Python Interactive Practice](https://ib.wyattau.com/mathematics/practice-interactive/):** Advanced practice with async, functional, and advanced patterns.
 - **[Packaging and Distribution](/python/07-best-practices/packaging-distribution/):** Package management and distribution best practices.
-- **[Ruby Basics](/ruby/flashcards-ruby-basics/):** Dynamic typing and object-oriented patterns compared across languages.
+- **[Ruby Basics](/ruby/flashcards-ruby-basics/):** [Dynamic typing](/glossary/) and object-oriented patterns compared across languages.
 
 ---
 
@@ -92124,7 +92124,7 @@ while True:
 ```
 
 This is not an approximation or simplification -- it is the literal translation that CPython
-Performs. The bytecode for a `for` loop consists of `GET_ITER` (calls `__iter__`), followed by a
+Performs. The [bytecode](/glossary/) for a `for` loop consists of `GET_ITER` (calls `__iter__`), followed by a
 Loop of `FOR_ITER` (calls `__next__`) and `JUMP_BACK`. When `StopIteration` is raised, `FOR_ITER`
 Pops the iterator and jumps to the block after the loop.
 
@@ -92369,7 +92369,7 @@ The execution model is critical to understand. The generator function's body is 
 Frame object (a code execution frame, the same mechanism Python uses for function call stacks). When
 `next(gen)` is called, CPython resumes execution of the frame from where it last suspended, executes
 until it hits the next `yield`Saves the frame state (local variables, instruction pointer, stack),
-And returns the yielded value. This is not threading or coroutines in the async sense -- it is
+And returns the yielded value. This is not threading or [coroutines](/glossary/) in the async sense -- it is
 Cooperative multitasking within a single thread, controlled entirely by explicit `next()` calls.
 
 ### How Generators Differ from Regular Functions
@@ -93865,7 +93865,7 @@ systems programming.
 - **`pathlib`**, modern path handling; prefer over `os.path`
 - **`typing`**, type hints, `Optional`, `Union`, `Generic`, `Protocol`, `Callable`
 - **`dataclasses`**, `@dataclass` for boilerplate-free class definitions
-- **`asyncio`**, async/await, coroutines, event loops, `asyncio.gather`
+- **`asyncio`**, [async/await](/glossary/), [coroutines](/glossary/), event loops, `asyncio.gather`
 
 ### Best Practices
 
@@ -93993,7 +93993,7 @@ The full sequence when Python encounters `class Foo(Base, metaclass=Meta):` is:
 6. The class object is bound to the class name (`Foo`) in the enclosing scope.
 
 The critical insight is step 4: the class body is arbitrary Python code. It can contain `if`
-Statements, `for` loops, imports, and function calls. This is not syntax sugar -- it is the
+Statements, `for` loops, imports, and function calls. This is not [syntax sugar](/glossary/) -- it is the
 Fundamental mechanism that makes decorators, descriptors, and metaclasses possible.
 
 ```python
@@ -94920,7 +94920,7 @@ When the interpreter encounters an `import` statement, it performs the following
    responsible for creating the module object, executing the module's code, and setting the module's
    attributes.
 
-4. **Execute the module code.** The module's `.py` file is compiled to bytecode and executed in a
+4. **Execute the module code.** The module's `.py` file is compiled to [bytecode](/glossary/) and executed in a
    new namespace. The resulting namespace becomes the module's `__dict__`. All top-level
    assignments, function definitions, and class definitions in the module execute during this step.
 
@@ -95685,7 +95685,7 @@ Key behaviors:
 
 4. `reload()` is not recursive. It does not reload submodules.
 
-`reload()` is primarily useful during interactive development (in the REPL or Jupyter notebooks)
+`reload()` is primarily useful during interactive development (in the [REPL](/glossary/) or Jupyter notebooks)
 Where you want to pick up code changes without restarting the interpreter. It is not suitable for
 Production use because it is inherently racy (what if another thread is calling a function that gets
 Replaced mid-execution?) and because it cannot safely reload C extension modules.
@@ -96434,7 +96434,7 @@ poetry build
 | Lock file       | Manual (pip-tools)    | `poetry.lock`     | `Pipfile.lock` | `environment.yml` |
 | Resolution      | Basic                 | Full (resolvelib) | Full (pip)     | Full              |
 | Non-Python deps | No                    | No                | No             | Yes               |
-| Build system    | setuptools/hatch/flit | Built-in          | pip            | Built-in          |
+| [Build system](/glossary/)    | setuptools/hatch/flit | Built-in          | pip            | Built-in          |
 | Speed           | Fast                  | Medium            | Slow           | Slow              |
 | Ecosystem       | Largest               | Growing           | Declining      | Scientific        |
 
@@ -97241,7 +97241,7 @@ D. Raises a SyntaxError outside async
 <details>
 <summary>Show answer, A</summary>
 
-**Answer: A**, asyncio.gather schedules both coroutines to run concurrently on the event loop. It waits for both to complete and returns a list of results in the order the tasks were passed, not the order they completed."
+**Answer: A**, asyncio.gather schedules both [coroutines](/glossary/) to run concurrently on the event loop. It waits for both to complete and returns a list of results in the order the tasks were passed, not the order they completed."
 
 </details>
 
@@ -98666,7 +98666,7 @@ The execution pipeline in CPython is:
 2. **Parser:** Converts tokens into a Concrete Syntax Tree (CST), then into an Abstract Syntax Tree
    (AST). The parser is generated by a PEG (Parsing Expression Grammar) generator as of Python 3.9
    (replacing the older LL(1) parser).
-3. **Compiler:** Walks the AST and produces bytecode. Located in `Python/compile.c`. The output is a
+3. **Compiler:** Walks the AST and produces [bytecode](/glossary/). Located in `Python/compile.c`. The output is a
    `code` object containing bytecode instructions, constants, variable names, and metadata.
 4. **Eval loop:** Executes bytecode instructions one at a time in a stack-based virtual machine.
    Located in `Python/ceval.c`. This is the heart of CPython and where the GIL lives.
@@ -98701,7 +98701,7 @@ Eval Loop (ceval.c) --> Results
 
 All implementations must conform to the Python Language Reference, but they differ in performance
 Characteristics, memory layout, and C extension compatibility. Code that relies on CPython-specific
-Behavior (reference counting timing, integer caching ranges, `__dict__` implementation) may behave
+Behavior ([reference counting](/glossary/) timing, integer caching ranges, `__dict__` implementation) may behave
 Differently on other implementations.
 
 ## The Object Model
@@ -98866,7 +98866,7 @@ because they can contain references to mutable objects, even though the tuple it
 
 ### `__del__` and the Finalizer Problem
 
-Objects with `__del__` methods complicate garbage collection. The GC cannot safely break a cycle
+Objects with `__del__` methods complicate [garbage collection](/glossary/). The GC cannot safely break a cycle
 that includes objects with `__del__`. Because breaking the cycle requires deallocating at least one
 Object, which triggers `__del__`. Which might access other objects in the cycle that have already Been
 deallocated.
@@ -99410,7 +99410,7 @@ The GIL is not just a performance limitation -- it is deeply entangled with CPyt
 PEP 703 (implemented in Python 3.13 as an experimental feature) removes the GIL. Key changes:
 
 - Reference counts use atomic operations (slower per-operation, but enables parallelism).
-- A per-object "borrowing" mechanism reduces atomic overhead for short-lived references.
+- A per-object "[borrowing](/glossary/)" mechanism reduces atomic overhead for short-lived references.
 - Many internal data structures use fine-grained locks instead of a single global lock.
 - The GIL can be optionally re-enabled via `PYTHON_GIL=1` environment variable.
 - C extensions must opt in to free-threaded support via a new API.
@@ -99522,7 +99522,7 @@ Signal processing), an unexpected GC pause can cause deadline misses. Profile yo
 
 ## Cross-References
 
-- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), The PyObject header, reference counting, and type dispatch explain why dynamic typing has a runtime cost.
+- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/), The PyObject header, reference counting, and type dispatch explain why [dynamic typing](/glossary/) has a runtime cost.
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), List growth strategy, dict hash tables, and set internals are concrete applications of the memory model described here.
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), Bytecode instructions for loops, conditionals, and exception handling are generated from the syntax constructs in control flow.
 - [Dicts, Sets, and Collections Deep Dive](/python/03-data-structures/dicts-sets-counter/), Compact dict design, hash randomisation, and the **slots** mechanism are implementation details of the object model.
@@ -100523,7 +100523,7 @@ URL: https://languages.wyattau.com/python/07-best-practices/style-and-idioms/
 
 Python's design philosophy famously states that "there should be one-- and preferably only one
 --obvious way to do it." This is not merely aesthetic guidance. In a language where indentation is
-Syntactically significant, where dynamic typing defers error detection, and where the same
+Syntactically significant, where [dynamic typing](/glossary/) defers error detection, and where the same
 Abstraction can be expressed through functions, classes, generators, or metaclasses, consistent
 Style is what makes large codebases maintainable. A Python project without enforced style
 Conventions will inevitably fracture into incompatible dialects as different contributors make
@@ -100610,7 +100610,7 @@ Significantly reducing readability on modern displays).
 
 The key insight is that the specific number matters less than having a consistent limit enforced by
 Tooling. Arguments over 79 vs 88 vs 120 are less productive than just picking one and running a
-Formatter.
+[Formatter](/glossary/).
 
 ```python
 # Implicit line continuation inside brackets -- the preferred way
@@ -100825,7 +100825,7 @@ deactivate
 
 ### Why Not Use the System Python
 
-The system Python is managed by the OS package manager (apt, brew, etc.). Installing packages into
+The system Python is managed by the OS [package manager](/glossary/) (apt, brew, etc.). Installing packages into
 it with `pip` can overwrite files that the OS depends on. More importantly, the system Python's
 Package versions are pinned to whatever the OS distributor chose, which may conflict with your
 Project's requirements. Virtual environments eliminate both problems.
@@ -100865,7 +100865,7 @@ pip freeze > requirements-lock.txt  # pin all transitive deps
 ```
 
 **Limitations:** `requirements.txt` does not distinguish between direct and transitive dependencies.
-It cannot specify metadata like entry points, optional dependency groups, or build system
+It cannot specify metadata like entry points, optional dependency groups, or [build system](/glossary/)
 Requirements. It provides no mechanism for managing development vs production dependency groups.
 
 ### pyproject.toml and Modern Tooling
@@ -101270,7 +101270,7 @@ And dozens of flake8 plugins) with a single Rust binary. The practical advantage
 
 5. **Autofix.** `ruff` can automatically fix many issues (`ruff check --fix`), including import
    sorting, unused imports, and simple refactoring suggestions. This reduces the cycle of "run
-   linter, see errors, manually fix, re-run linter."
+   [linter](/glossary/), see errors, manually fix, re-run linter."
 
 ```toml
 # pyproject.toml
@@ -101877,7 +101877,7 @@ URL: https://languages.wyattau.com/python/02-fundamentals/types-and-variables/
 Python is **dynamically typed** and **strongly typed**. These two properties are frequently
 Confused, so it is worth being precise about what they mean.
 
-- **Dynamic typing:** Variables do not carry type annotations that the interpreter enforces at
+- **[Dynamic typing](/glossary/):** Variables do not carry type annotations that the interpreter enforces at
   assignment. A name is bound to an object, and that object has a type. The same name can be rebound
   to an object of a completely different type at any time. Type checking happens at runtime, not at
   compile time.
@@ -101907,8 +101907,8 @@ Rossum designed Python for scripting, prototyping, and teaching -- domains where
 Type declarations is a genuine barrier. Dynamic typing enables:
 
 - Rapid prototyping without ceremony
-- Highly polymorphic code (duck typing)
-- Metaprogramming and runtime introspection via `getattr`, `setattr`, `dir` and `type`
+- Highly polymorphic code ([duck typing](/glossary/))
+- [Metaprogramming](/glossary/) and runtime introspection via `getattr`, `setattr`, `dir` and `type`
 
 The trade-off is that errors a compiler would catch in statically-typed languages surface at
 Runtime. Python mitigates this with extensive testing culture and, since Python 3.5, optional static
@@ -102282,7 +102282,7 @@ now = datetime.now()
 print(f"{now:%Y-%m-%d %H:%M}")    # "2025-06-04 10:00"
 ```
 
-F-strings are faster than `%`-formatting or `str.format()` because the bytecode compiler parses the
+F-strings are faster than `%`-formatting or `str.format()` because the [bytecode](/glossary/) compiler parses the
 F-string into a sequence of `FORMAT_VALUE` opcodes at compile time, avoiding the overhead of parsing
 A format string at runtime.
 
@@ -102871,7 +102871,7 @@ URL: https://languages.wyattau.com/ruby/05-advanced/concurrency/
 
 ## Intuition
 
-Concurrency in Ruby has evolved from green threads through GIL-bound native threads to Ractor-based parallelism. The Global Interpreter Lock ensures only one thread executes Ruby code at a time, meaning CPU-bound tasks do not benefit from threading. However, I/O operations release the GIL, making threads useful for concurrent network requests. Ractors provide true parallelism by isolating objects, and the Fiber Scheduler enables non-blocking I/O without manual callback management.
+Concurrency in Ruby has evolved from [green threads](/glossary/) through GIL-bound native threads to Ractor-based parallelism. The Global Interpreter Lock ensures only one thread executes Ruby code at a time, meaning CPU-bound tasks do not benefit from threading. However, I/O operations release the GIL, making threads useful for concurrent network requests. Ractors provide true parallelism by isolating objects, and the Fiber Scheduler enables non-blocking I/O without manual callback management.
 
 ## Concurrency in Ruby
 
@@ -103787,7 +103787,7 @@ URL: https://languages.wyattau.com/ruby/02-control-flow/control-flow/
 
 ## Intuition
 
-Ruby's control flow is expressive and permissive. Conditionals can be used as expressions that return values, and modifiers let you append conditions to single statements. The `case` statement performs pattern matching against ranges, regexes, and objects. Loops in Ruby are actually method calls with blocks, meaning iterators like `each` and `times` are the idiomatic way to repeat operations. Exceptions provide structured error handling, and blocks create scopes that manage resources like file handles automatically.
+Ruby's control flow is expressive and permissive. Conditionals can be used as expressions that return values, and modifiers let you append conditions to single statements. The `case` statement performs [pattern matching](/glossary/) against ranges, regexes, and objects. Loops in Ruby are actually method calls with blocks, meaning iterators like `each` and `times` are the idiomatic way to repeat operations. Exceptions provide structured error handling, and blocks create scopes that manage resources like file handles automatically.
 
 ## Conditionals
 
@@ -104968,7 +104968,7 @@ import { flashcardData } from '@/data/flashcards/ruby/flashcards-ruby-basics-dat
 
 - **Blocks, Procs, Lambdas**: blocks `{ }` are closures passed to methods. Procs are anonymous functions; lambdas enforce arity. `yield` calls the block passed to a method.
 
-- **Metaprogramming**: `method_missing, define_method, class_eval`. Ruby can modify classes and create methods at runtime, powerful but can be confusing.
+- **[Metaprogramming](/glossary/)**: `method_missing, define_method, class_eval`. Ruby can modify classes and create methods at runtime, powerful but can be confusing.
 
 - **Modules and Mixins**: modules group methods that can be mixed into classes. `include` adds instance methods; `extend` adds class methods. No multiple inheritance.
 
@@ -104993,8 +104993,8 @@ Ruby is a language optimised for developer happiness, everything is an object (i
 ## Cross-References
 
 - **[Ruby Practice](/ruby/practice-ruby-basics/):** Auto-graded problems testing the same core Ruby concepts covered in these flashcards.
-- **[Elixir Basics](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** Functional programming and pattern matching concepts that Ruby also supports.
-- **[Python Basics](/python/flashcards-python-basics/):** Dynamic typing and object-oriented patterns compared across languages.
+- **[Elixir Basics](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** [Functional programming](/glossary/) and [pattern matching](/glossary/) concepts that Ruby also supports.
+- **[Python Basics](/python/flashcards-python-basics/):** [Dynamic typing](/glossary/) and object-oriented patterns compared across languages.
 
 ---
 
@@ -105362,7 +105362,7 @@ URL: https://languages.wyattau.com/ruby/05-advanced/metaprogramming/
 
 ## Intuition
 
-Metaprogramming is code that writes or modifies code. In Ruby, everything is an object and every operation is a message send, making the language highly reflective. Open classes let you modify existing types at runtime, and `method_missing` catches calls to undefined methods, enabling dynamic dispatch. These techniques are powerful but risky: modifying core classes affects the entire program. Refinements provide a safer alternative by limiting monkey patching to specific lexical scopes.
+[Metaprogramming](/glossary/) is code that writes or modifies code. In Ruby, everything is an object and every operation is a message send, making the language highly reflective. Open classes let you modify existing types at runtime, and `method_missing` catches calls to undefined methods, enabling dynamic dispatch. These techniques are powerful but risky: modifying core classes affects the entire program. Refinements provide a safer alternative by limiting monkey patching to specific lexical scopes.
 
 ## What Is Metaprogramming?
 
@@ -106300,7 +106300,7 @@ emp.job_title  # => "Engineer"
 
 **Monkey patching core classes globally:** Adding methods to `String`, `Array`or `Integer` affects the entire program and can cause unexpected conflicts with gems. Use refinements instead to limit scope.
 
-**Forgetting to define `respond_to_missing?`:** If you override `method_missing` but not `respond_to_missing?`, `respond_to?` returns `false` for methods your proxy handles, breaking duck typing.
+**Forgetting to define `respond_to_missing?`:** If you override `method_missing` but not `respond_to_missing?`, `respond_to?` returns `false` for methods your proxy handles, breaking [duck typing](/glossary/).
 
 **Using `eval` with user input:** `eval` executes arbitrary Ruby code, creating a critical security vulnerability. Use `send`, `public_send`or `define_method` instead for dynamic dispatch.
 
@@ -107232,7 +107232,7 @@ URL: https://languages.wyattau.com/ruby/04-oop/oop/
 
 ## Intuition
 
-Object-oriented programming organises code around objects that bundle data with behaviour. Ruby implements OOP through classes, but everything is an object including classes themselves, enabling powerful reflection. Inheritance builds specialised types from general ones, and mixins through modules provide code reuse without the diamond problem of multiple inheritance. Encapsulation hides implementation details behind public interfaces, and polymorphism lets different objects respond to the same message in their own way.
+[Object-oriented programming](/glossary/) organises code around objects that bundle data with behaviour. Ruby implements OOP through classes, but everything is an object including classes themselves, enabling powerful reflection. Inheritance builds specialised types from general ones, and mixins through modules provide code reuse without the diamond problem of multiple inheritance. Encapsulation hides implementation details behind public interfaces, and polymorphism lets different objects respond to the same message in their own way.
 
 ## Classes
 
@@ -108203,7 +108203,7 @@ the explanation.
 ## Cross-References
 
 - **[Ruby Flashcards](/ruby/flashcards-ruby-basics/):** Interactive flashcards covering the same core Ruby concepts.
-- **[Elixir Basics](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** Functional programming patterns shared between Ruby and Elixir.
+- **[Elixir Basics](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** [Functional programming](/glossary/) patterns shared between Ruby and Elixir.
 
 ## Common Mistakes
 
@@ -108254,7 +108254,7 @@ Key characteristics of Ruby:
 
 - First public release by Yukihiro Matsumoto
 - Featured a Perl-like syntax with Smalltalk-like object model
-- Included basic features: classes, modules, iterators, closures, exceptions, garbage collection
+- Included basic features: classes, modules, iterators, closures, exceptions, [garbage collection](/glossary/)
 - Built-in regular expression support inspired by Perl
 - Early adoption in Japan through community mailing lists
 
@@ -108292,7 +108292,7 @@ Key characteristics of Ruby:
 - Required keyword arguments and keyword argument separation (2.7)
 - Frozen string literals pragma: `# frozen_string_literal: true`
 - `Enumerable#compact`, `Array#select!`, `Hash#transform_keys`
-- Pattern matching introduced experimentally in 2.7
+- [Pattern matching](/glossary/) introduced experimentally in 2.7
 - `begin/end` blocks can omit `begin` in method bodies
 - Numbered parameters: `_1`, `_2`, `_3` (2.7)
 
@@ -108481,7 +108481,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 | `pg`            | PostgreSQL adapter                         |
 | `redis`         | Redis client                               |
 | `oj`            | Fast JSON parser and serializer            |
-| `rubocop`       | Static code analyser and formatter         |
+| `rubocop`       | Static code analyser and [formatter](/glossary/)         |
 | `sorbet`        | Static type checker by Stripe              |
 
 </div>
@@ -108491,7 +108491,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 Ruby has multiple implementations, each with different trade-offs:
 
 **MRI (Matz's Ruby Interpreter)**: The reference implementation. Written in C. Includes YARV
-bytecode compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
+[bytecode](/glossary/) compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
 
 **JRuby**: Ruby running on the JVM. Provides access to Java libraries and true parallel threads via
 the JVM. Used when Java ecosystem integration is needed.
@@ -108599,7 +108599,7 @@ sudo dnf install ruby ruby-devel
 
 ### IRB (Interactive Ruby)
 
-IRB is Ruby's interactive REPL (Read-Eval-Print Loop) for experimenting with code:
+IRB is Ruby's interactive [REPL](/glossary/) (Read-Eval-Print Loop) for experimenting with code:
 
 ```bash
 # Start IRB
@@ -108705,7 +108705,7 @@ end
 
 ### RubyGems
 
-RubyGems is Ruby's package manager. It comes bundled with Ruby and manages gem distribution:
+RubyGems is Ruby's [package manager](/glossary/). It comes bundled with Ruby and manages gem distribution:
 
 ```bash
 # Search for gems
@@ -108968,7 +108968,7 @@ Ruby was designed to make programmers happy, which is unusual for a programming 
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/variables-and-types/) introduces Ruby's dynamic typing and variable conventions covered in this overview.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) introduces Ruby's [dynamic typing](/glossary/) and variable conventions covered in this overview.
 - [Control Flow](/ruby/02-control-flow/control-flow/) implements the conditional logic and iteration described in this introduction.
 - [Object-Oriented Programming](/ruby/04-oop/oop/) extends Ruby's basic concepts into full object-oriented design.
 
@@ -109524,7 +109524,7 @@ arr[2...4]   # => [2, 3]
 
 ## Duck Typing
 
-Ruby uses duck typing -- "If it walks like a duck and quacks like a duck, then it must be a duck."
+Ruby uses [duck typing](/glossary/) -- "If it walks like a duck and quacks like a duck, then it must be a duck."
 Objects are classified by what they can do (their methods), not by their class hierarchy:
 
 ```ruby
@@ -109866,7 +109866,7 @@ Integer("abc")     # => ArgumentError
 
 - [Control Flow](/ruby/02-control-flow/control-flow/) uses variable values and type checks in conditional branching and loop constructs.
 - [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) demonstrates how variables are passed to methods and blocks as parameters.
-- [Ruby Introduction](/ruby/00-intro/ruby-intro/) provides the overview of Ruby's dynamic typing system that governs how these types behave.
+- [Ruby Introduction](/ruby/00-intro/ruby-intro/) provides the overview of Ruby's [dynamic typing](/glossary/) system that governs how these types behave.
 
 ## Common Mistakes
 
@@ -110580,7 +110580,7 @@ for color in Color::all() {
 }
 ```
 
-For exhaustive iteration, use the `strum` crate's `EnumIter` derive macro:
+For exhaustive iteration, use the `strum` crate's `EnumIter` derive [macro](/glossary/):
 
 ```toml
 [dependencies]
@@ -110929,7 +110929,7 @@ $\blacksquare$
 
 ### Example 2: Enum with Associated Data and Pattern Matching
 
-**Problem.** Implement a `Shape` enum that computes area using exhaustive pattern matching.
+**Problem.** Implement a `Shape` enum that computes area using exhaustive [pattern matching](/glossary/).
 
 **Solution.**
 
@@ -110979,7 +110979,7 @@ $\blacksquare$
 
 ## Intuition
 
-Advanced Rust patterns leverage the type system for compile-time safety. Builder patterns use method chaining to construct complex objects step by step. The newtype pattern wraps existing types to add semantic meaning without runtime cost. Pattern matching with destructuring extracts data from enums and structs concisely. These patterns combine with ownership and lifetimes to create abstractions that are both flexible and memory-safe without garbage collection.
+Advanced Rust patterns leverage the type system for compile-time safety. Builder patterns use method chaining to construct complex objects step by step. The newtype pattern wraps existing types to add semantic meaning without runtime cost. Pattern matching with destructuring extracts data from enums and structs concisely. These patterns combine with [ownership](/glossary/) and lifetimes to create abstractions that are both flexible and memory-safe without [garbage collection](/glossary/).
 
 ## Cross-References
 
@@ -111657,7 +111657,7 @@ Common non-`Send` types:
 
 8. **Forgetting `move` in spawned tasks.** `tokio::spawn(async { ... })` captures variables by
    reference by default. If the captured variable's lifetime is shorter than the task, you get a
-   compile error. Use `tokio::spawn(async move { ... })` to transfer ownership.
+   compile error. Use `tokio::spawn(async move { ... })` to transfer [ownership](/glossary/).
 
 9. **Task starvation.** A task that never yields (no `.await` in a loop) prevents other tasks on the
    same worker thread from running. Insert `.await` points in long-running loops using
@@ -112927,7 +112927,7 @@ linked above.
 
 ## Intuition
 
-Cargo is Rust's build system and package manager, handling compilation, dependency resolution, and publishing. Crates.io hosts the ecosystem with semantic versioning. Workspaces enable monorepo structures. Cargo features allow conditional compilation, and build scripts handle code generation. The ecosystem's emphasis on small, composable crates means most functionality comes from libraries rather than the standard library, making dependency management a core skill.
+Cargo is Rust's [build system](/glossary/) and [package manager](/glossary/), handling compilation, dependency resolution, and publishing. Crates.io hosts the ecosystem with semantic versioning. Workspaces enable monorepo structures. Cargo features allow conditional compilation, and build scripts handle code generation. The ecosystem's emphasis on small, composable crates means most functionality comes from libraries rather than the standard library, making dependency management a core skill.
 
 ## Cross-References
 
@@ -112958,10 +112958,10 @@ URL: https://languages.wyattau.com/rust/06-concurrency/channels-and-message-pass
 
 ## Channel Fundamentals
 
-Channels implement the actor model, concurrent tasks communicate by sending messages rather than
+Channels implement the [actor model](/glossary/), concurrent tasks communicate by sending messages rather than
 Sharing memory. Rust provides several channel types, each optimized for different communication
 Patterns. The sender and receiver are separate endpoints; messages are moved from sender to
-Receiver, transferring ownership.
+Receiver, transferring [ownership](/glossary/).
 
 ### Channel Categories
 
@@ -114020,7 +114020,7 @@ handle.join().unwrap();
 ### Moving Data into Threads
 
 The closure passed to `thread::spawn` must own all captured values or borrow them for `'static`. The
-`move` keyword transfers ownership into the thread's closure:
+`move` keyword transfers [ownership](/glossary/) into the thread's closure:
 
 ```rust
 use std::thread;
@@ -114094,7 +114094,7 @@ From the parent scope. They are safer (no `'static` requirement) and more ergono
 
 ## Message Passing
 
-Rust's channel implementation is based on the actor model, threads communicate by sending messages,
+Rust's channel implementation is based on the [actor model](/glossary/), threads communicate by sending messages,
 Not by sharing memory.
 
 ### `mpsc` Channels
@@ -114284,7 +114284,7 @@ for handle in handles {
 
 `Arc` vs `Rc`:
 
-- `Arc` uses atomic operations for reference counting, thread-safe but slower.
+- `Arc` uses atomic operations for [reference counting](/glossary/), thread-safe but slower.
 - `Rc` uses non-atomic reference counting, not thread-safe but faster.
 - `Rc` does not implement `Send` or `Sync`the compiler prevents cross-thread use.
 
@@ -114440,7 +114440,7 @@ OS threads are expensive: each thread uses 8 MB of stack (default on Linux), con
 with thousands of concurrent tasks (web servers, database connections), threads do not scale
 Efficiently.
 
-Async/await provides lightweight concurrency, thousands of tasks on a handful of OS threads.
+[Async/await](/glossary/) provides lightweight concurrency, thousands of tasks on a handful of OS threads.
 
 ### `Future` Trait
 
@@ -114665,7 +114665,7 @@ Coming from JavaScript's `Promise.race`.
 ### Data Races vs Race Conditions
 
 A **data race** is undefined behavior, two threads access the same memory location concurrently, at
-least one of them writes, and there is no synchronization. Rust's type system prevents data races at
+least one of them writes, and there is no synchronization. Rust's type system prevents [data races](/glossary/) at
 Compile time (in safe code).
 
 A **race condition** is a logical error where the outcome depends on the timing of concurrent
@@ -114879,7 +114879,7 @@ cannot see).
    `Weak<T>` to break cycles, especially in graph data structures and observer patterns.
 
 5. **Not using scoped threads when possible.** `thread::spawn` requires `'static` bounds, forcing
-   you to `move` or `Arc` everything. `thread::scope` allows borrowing and is safer and more
+   you to `move` or `Arc` everything. `thread::scope` allows [borrowing](/glossary/) and is safer and more
    ergonomic.
 
 6. **Atomic ordering mistakes.** Using `Ordering::Relaxed` when you need `Release`/`Acquire`
@@ -114959,7 +114959,7 @@ URL: https://languages.wyattau.com/rust/01-fundamentals/control-flow/
 
 ## Intuition
 
-Control flow in Rust is expression-oriented, meaning nearly everything returns a value. Pattern matching with `match` is like a Swiss Army knife for branching, destructuring data while simultaneously making decisions. The `if` expression eliminates the need for ternary operators by treating branches as value-producing blocks. Enums with associated data enable algebraic data types where the compiler ensures exhaustive handling of all cases, preventing forgotten branches at compile time rather than runtime.
+Control flow in Rust is expression-oriented, meaning nearly everything returns a value. [Pattern matching](/glossary/) with `match` is like a Swiss Army knife for branching, destructuring data while simultaneously making decisions. The `if` expression eliminates the need for ternary operators by treating branches as value-producing blocks. Enums with associated data enable algebraic data types where the compiler ensures exhaustive handling of all cases, preventing forgotten branches at compile time rather than runtime.
 
 ## `if` / `else`
 
@@ -116011,7 +116011,7 @@ theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
 - structs, enums, and pattern matching
 - traits and generics
 - error handling (Result, Option)
@@ -116890,8 +116890,8 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -117912,8 +117912,8 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -117951,7 +117951,7 @@ import { flashcardData } from '@/data/flashcards/rust/flashcards-rust-basics-dat
 
 ## Rust -- Fundamentals Flashcards
 
-30 interactive flashcards covering core Rust concepts from ownership and borrowing to macros and
+30 interactive flashcards covering core Rust concepts from [ownership](/glossary/) and [borrowing](/glossary/) to macros and
 unsafe. Press Space to flip, rate 1-4.
 
 ---
@@ -117966,13 +117966,13 @@ unsafe. Press Space to flip, rate 1-4.
 
 - **Traits**: define shared behaviour (like interfaces). `trait Animal { fn speak(&self); }`. Trait objects (`dyn Animal`) enable dynamic dispatch; static dispatch uses generics.
 
-- **Enums and Pattern Matching**: `enum Shape { Circle(f64), Rectangle(f64, f64) }`. `match` exhaustively handles all variants. Enums with data are sum types (algebraic data types).
+- **Enums and [Pattern Matching](/glossary/)**: `enum Shape { Circle(f64), Rectangle(f64, f64) }`. `match` exhaustively handles all variants. Enums with data are sum types (algebraic data types).
 
 - **Error Handling**: `Result<T, E>` for recoverable errors; `panic!` for unrecoverable. The `?` operator propagates errors up the call stack. No exceptions.
 
 ## Intuition
 
-Rust achieves memory safety without a garbage collector through its ownership system: every value has exactly one owner, and when that owner goes out of scope, the value is dropped. Borrowing lets you use a value without taking ownership, immutable borrows (`&T`) allow simultaneous read access, while mutable borrows (`&mut T`) grant exclusive write access. The compiler enforces these rules at compile time, catching data races, dangling pointers, and use-after-free before the code ever runs. Zero-cost abstractions mean you pay no runtime penalty for using high-level features.
+Rust achieves memory safety without a garbage collector through its ownership system: every value has exactly one owner, and when that owner goes out of scope, the value is dropped. Borrowing lets you use a value without taking ownership, immutable borrows (`&T`) allow simultaneous read access, while mutable borrows (`&mut T`) grant exclusive write access. The compiler enforces these rules at compile time, catching [data races](/glossary/), dangling pointers, and use-after-free before the code ever runs. Zero-cost abstractions mean you pay no runtime penalty for using high-level features.
 
 ## Common Pitfalls
 
@@ -117991,7 +117991,7 @@ Rust achieves memory safety without a garbage collector through its ownership sy
 - **[Rust Practice](/rust/practice-rust-basics/):** Auto-graded problems testing ownership, borrowing, and concurrency concepts.
 - **[Go Concurrency](https://go.wyattau.com/concurrency/channels/):** Channel-based concurrency patterns compared to Rust's ownership model.
 - **[Haskell Types](https://haskell.wyattau.com/01-basics/1_types-and-functions/):** Type system fundamentals that Rust's traits and generics build upon.
-- **[Swift Value Types](/swift/flashcards-swift-basics/):** Value semantics and memory safety without garbage collection.
+- **[Swift Value Types](/swift/flashcards-swift-basics/):** Value semantics and memory safety without [garbage collection](/glossary/).
 
 ---
 
@@ -118425,8 +118425,8 @@ URL: https://languages.wyattau.com/rust/02-ownership-borrowing/interior-mutabili
 
 ## The Shared Reference Contract
 
-Rust's borrowing rules state that a shared reference (`&T`) is immutable, you cannot modify the
-Data through it. This is a compile-time guarantee that prevents data races and enables safe
+Rust's [borrowing](/glossary/) rules state that a shared reference (`&T`) is immutable, you cannot modify the
+Data through it. This is a compile-time guarantee that prevents [data races](/glossary/) and enables safe
 Concurrency. However, there are legitimate cases where you need to mutate data through a shared
 Reference. Interior mutability types provide this capability while maintaining safety guarantees.
 
@@ -118555,7 +118555,7 @@ assert_eq!(cell.take(), "");  // String::default()
 
 ### `Cell` Use Cases
 
-**1. Reference Counting:**
+**1. [Reference Counting](/glossary/):**
 
 `Rc` uses `Cell` internally for the reference count:
 
@@ -118662,7 +118662,7 @@ assert_eq!(*borrow3, vec![1, 2, 3, 4]);
 
 ### `Ref` and `RefMut` Guards
 
-`Ref<T>` and `RefMut<T>` are RAII guards that track the borrow. When the guard is dropped, the
+`Ref<T>` and `RefMut<T>` are [RAII](/glossary/) guards that track the borrow. When the guard is dropped, the
 Borrow count is decremented:
 
 ```rust
@@ -119091,7 +119091,7 @@ Use `Mutex<T>` when:
 
 8. **Overusing interior mutability.** Interior mutability should be a deliberate design choice, not
    a default. If you find yourself wrapping everything in `RefCell`. Consider restructuring your
-   ownership model. Interior mutability hides mutation from the type system, making code harder to
+   [ownership](/glossary/) model. Interior mutability hides mutation from the type system, making code harder to
    reason about.
 
 9. **`LazyLock` initialization panics.** If the initialization closure panics, the `LazyLock` enters
@@ -119379,7 +119379,7 @@ implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -119428,13 +119428,13 @@ URL: https://languages.wyattau.com/rust/intro/
 
 ## Intuition
 
-Rust combines C-level performance with memory safety guaranteed at compile time. The ownership system is like a library book checkout: only one person holds the book at a time, and it must be returned before anyone else can use it. Borrowing lets you read without taking possession. The compiler enforces these rules, catching bugs that would cause crashes or security vulnerabilities in other languages. Zero-cost abstractions mean high-level code compiles to efficient machine code, so safety does not come at a performance penalty.
+Rust combines C-level performance with memory safety guaranteed at compile time. The [ownership](/glossary/) system is like a library book checkout: only one person holds the book at a time, and it must be returned before anyone else can use it. [Borrowing](/glossary/) lets you read without taking possession. The compiler enforces these rules, catching bugs that would cause crashes or security vulnerabilities in other languages. Zero-cost abstractions mean high-level code compiles to efficient machine code, so safety does not come at a performance penalty.
 
 ## Why Rust
 
 Rust solves a problem that has plagued systems programming for decades: how to write fast,
 Memory-safe code without a garbage collector. C and C++ give you control and speed but let you shoot
-Yourself in the foot with use-after-free, buffer overflows, and data races. Java, Go, and C# give
+Yourself in the foot with use-after-free, buffer overflows, and [data races](/glossary/). Java, Go, and C# give
 you safety but impose GC pauses and runtime overhead. Rust occupies the intersection: compile-time
 Memory safety verification with zero runtime cost.
 
@@ -119448,12 +119448,12 @@ every large technology company that writes systems software.
 Three pillars define Rust:
 
 1. **Memory safety without a garbage collector.** Ownership and borrowing are checked at compile
-   time. There is no runtime GC, no reference counting overhead (unless you opt into it with
+   time. There is no runtime GC, no [reference counting](/glossary/) overhead (unless you opt into it with
    `Rc`/`Arc`), and no stop-the-world pauses. The borrow checker enforces that every reference is
    valid for its entire lifetime, eliminating use-after-free, double-free, and dangling pointer bugs
    at compile time.
 
-2. **Zero-cost abstractions.** High-level constructs (iterators, pattern matching, trait-based
+2. **Zero-cost abstractions.** High-level constructs (iterators, [pattern matching](/glossary/), trait-based
    dispatch) compile down to the same machine code you would write by hand in C. There is no vtable
    indirection unless you explicitly use dynamic dispatch via `dyn Trait`. Monomorphization means
    generic code is instantiated for each concrete type, giving you the performance of hand-written
@@ -119466,7 +119466,7 @@ Three pillars define Rust:
 
 ## Compilation Model
 
-Rust compiles to native machine code via LLVM. There is no VM, no interpreter, no JIT.
+Rust compiles to native machine code via [LLVM](/glossary/). There is no VM, no interpreter, no JIT.
 
 ```
 Source (.rs) → rustc → LLVM IR → LLVM → Native binary
@@ -119475,7 +119475,7 @@ Source (.rs) → rustc → LLVM IR → LLVM → Native binary
 The `rustc` compiler performs:
 
 - **Lexing and parsing** → AST
-- **HIR lowering** → High-level IR for macro expansion and early analysis
+- **HIR lowering** → High-level IR for [macro](/glossary/) expansion and early analysis
 - **MIR lowering** → Mid-level IR for borrow checking, drop elaboration, and optimizations
 - **LLVM IR generation** → Passed to LLVM for backend optimizations and code generation
 
@@ -119497,8 +119497,8 @@ Rust uses a unified toolchain managed by `rustup`:
 | --------------- | ---------------------------------------------------------- |
 | `rustup`        | Toolchain installer and version manager                    |
 | `rustc`         | The compiler                                               |
-| `cargo`         | Build system, package manager, test runner, doc generator  |
-| `rustfmt`       | Code formatter                                             |
+| `cargo`         | [Build system](/glossary/), [package manager](/glossary/), test runner, doc generator  |
+| `rustfmt`       | Code [formatter](/glossary/)                                             |
 | `clippy`        | Lint checker (catches common mistakes beyond the compiler) |
 | `rust-analyzer` | LSP implementation for IDE support                         |
 
@@ -119578,7 +119578,7 @@ Key changes in Rust 2024:
 
 ## Related Topics
 
-- [Resource Management in C++](https://programming.wyattau.com/resource-management/), C++ ownership and RAII compared to Rust's borrow checker.
+- [Resource Management in C++](https://programming.wyattau.com/resource-management/), C++ ownership and [RAII](/glossary/) compared to Rust's borrow checker.
 - [C++ Basics](https://programming.wyattau.com/1_enviroment_and_toolchain/1_cpp_basics/), Fundamentals of C++ for readers transitioning from systems programming.
 
 ## See Also
@@ -120217,7 +120217,7 @@ fn get_parts<'a>(s: &'a str) -> impl Iterator<Item = &'a str> + 'a {
 
 1. **Over-annotating with `'static`.** The compiler suggests `'static` when it cannot infer a
    shorter lifetime. Adding `'static` often reduces API flexibility. Instead, redesign the function
-   to take an explicit lifetime parameter or restructure ownership.
+   to take an explicit lifetime parameter or restructure [ownership](/glossary/).
 
 2. **Confusing lifetime names with actual lifetimes.** `'a` and `'b` are just labels. Two functions
    using `'a` in their signatures do not share a lifetime, the compiler resolves each independently
@@ -120581,7 +120581,7 @@ linked above.
 
 ## Intuition
 
-Lifetimes are Rust's way of tracking how long references remain valid. Every reference has a lifetime that the compiler infers or you annotate explicitly. Lifetime elision rules reduce boilerplate in common patterns. The 'static lifetime means a reference lives for the entire program duration. Lifetimes prevent dangling references by ensuring data outlives the pointers that reference it, and they enable safe borrowing across function boundaries without runtime checks.
+Lifetimes are Rust's way of tracking how long references remain valid. Every reference has a lifetime that the compiler infers or you annotate explicitly. Lifetime elision rules reduce boilerplate in common patterns. The 'static lifetime means a reference lives for the entire program duration. Lifetimes prevent dangling references by ensuring data outlives the pointers that reference it, and they enable safe [borrowing](/glossary/) across function boundaries without runtime checks.
 
 ## Cross-References
 
@@ -120617,11 +120617,11 @@ URL: https://languages.wyattau.com/rust/macros/
 
 ## Intuition
 
-Macros are Rust's compile-time code generation mechanism. Declarative macros are like sophisticated find-and-replace operating on token trees, enabling variadic functions and syntax sugar that the type system cannot express. Procedural macros are Rust programs that transform code, with full access to the abstract syntax tree. They power derive macros that automatically generate trait implementations, eliminating boilerplate while maintaining type safety. Macros trade readability for expressiveness, and should be used when functions and generics are insufficient.
+Macros are Rust's compile-time code generation mechanism. Declarative macros are like sophisticated find-and-replace operating on token trees, enabling variadic functions and [syntax sugar](/glossary/) that the type system cannot express. Procedural macros are Rust programs that transform code, with full access to the abstract syntax tree. They power derive macros that automatically generate trait implementations, eliminating boilerplate while maintaining type safety. Macros trade readability for expressiveness, and should be used when functions and generics are insufficient.
 
 ## Introduction
 
-Macros in Rust are a metaprogramming mechanism that operates on the abstract syntax tree (AST)
+Macros in Rust are a [metaprogramming](/glossary/) mechanism that operates on the abstract syntax tree (AST)
 Rather than on values. They expand at compile time, transforming token sequences into new token
 Sequences that the compiler then processes as ordinary Rust code.
 
@@ -120631,7 +120631,7 @@ Rust macros solve problems that the type system and generics cannot:
 
 - **Variadic functions**: `println!` accepts any number of arguments of any type. A generic function
   cannot express "zero or more arguments, each implementing `Display`" with a single signature.
-- **Syntax extension**: Macros can introduce new syntactic forms (pattern matching on token trees)
+- **Syntax extension**: Macros can introduce new syntactic forms ([pattern matching](/glossary/) on token trees)
   that are not representable as function calls. `vec![1, 2, 3]` is syntactic sugar that would be
   impossible as a plain function.
 - **Code generation**: Macros eliminate boilerplate by generating repetitive code at compile time.
@@ -120649,7 +120649,7 @@ Rust macros solve problems that the type system and generics cannot:
 | Function          | Values                | Runtime      | Logic on concrete values                        |
 | Generic function  | Types (monomorphized) | Compile time | Logic parameterized by type                     |
 | Trait             | Behavior contracts    | Compile time | Shared behavior across types                    |
-| Declarative macro | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
+| Declarative [macro](/glossary/) | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
 | Proc macro        | AST / TokenStream     | Compile time | Code generation requiring full type information |
 
 </div>
@@ -120938,7 +120938,7 @@ macro_rules! assert_eq {
 }
 ```
 
-Note the use of `&$left` and `&$right` inside a `match`. Borrowing the arguments ensures they are
+Note the use of `&$left` and `&$right` inside a `match`. [Borrowing](/glossary/) the arguments ensures they are
 only evaluated once, which matters when the expressions have side effects. This is a critical
 Pattern for any macro that inspects its arguments.
 
@@ -122016,7 +122016,7 @@ macro_rules! debug_print {
 Derive macros are commonly used to generate builder patterns. The key decisions:
 
 - Should the builder use `Option<T>` for required fields or separate required/optional handling?
-- Should setters take ownership or borrow?
+- Should setters take [ownership](/glossary/) or borrow?
 - Should the builder be generic over error types?
 
 The most ergonomic pattern uses `Option<T>` for all fields and returns `Result<T, E>` from
@@ -122296,7 +122296,7 @@ URL: https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/
 </script>
 
 :::note[Historical Context]
-Rust's ownership system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
+Rust's [ownership](/glossary/) system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
 :::
 
 ## The Ownership Rules
@@ -122463,7 +122463,7 @@ r1.push_str(", world");
 println!("{}", r1);
 ```
 
-This is the core rule that prevents data races at compile time. The NLL (Non-Lexical Lifetimes)
+This is the core rule that prevents [data races](/glossary/) at compile time. The NLL (Non-Lexical Lifetimes)
 Borrow checker understands that `r1` is no longer in use after its last usage point, not just at the
 End of the lexical scope:
 
@@ -122665,7 +122665,7 @@ counter.set(counter.get() + 1);
 assert_eq!(counter.get(), 1);
 ```
 
-`Cell<T>` does not allow borrowing the inner value, you can only copy it out or replace it. This
+`Cell<T>` does not allow [borrowing](/glossary/) the inner value, you can only copy it out or replace it. This
 Means there is no risk of creating a dangling reference to the interior.
 
 ### `RefCell<T>`
@@ -122753,7 +122753,7 @@ Platform-specific memory barriers).
 
 ### `Rc<T>`Reference Counted
 
-`Rc<T>` enables multiple ownership of the same data via reference counting. It is single-threaded,
+`Rc<T>` enables multiple ownership of the same data via [reference counting](/glossary/). It is single-threaded,
 The compiler will prevent you from sending an `Rc` across thread boundaries.
 
 ```rust
@@ -123269,7 +123269,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -123282,7 +123282,7 @@ linked above.
 
 ## Intuition
 
-Rust's ownership system enforces three rules at compile time: each value has exactly one owner, ownership transfers on assignment (move), and you can have either many immutable references or one mutable reference. The borrow checker operates on MIR with zero runtime cost. Move semantics transfer the pointer without copying heap data, while the Copy trait marks types that duplicate on assignment. This eliminates garbage collection overhead while preventing dangling pointers and data races.
+Rust's ownership system enforces three rules at compile time: each value has exactly one owner, ownership transfers on assignment (move), and you can have either many immutable references or one mutable reference. The borrow checker operates on MIR with zero runtime cost. Move semantics transfer the pointer without copying heap data, while the Copy trait marks types that duplicate on assignment. This eliminates [garbage collection](/glossary/) overhead while preventing dangling pointers and data races.
 
 ## Cross-References
 
@@ -123360,7 +123360,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Rust -- Interactive Practice
 
-10 auto-graded practice problems covering core Rust concepts from ownership to concurrency. Select
+10 auto-graded practice problems covering core Rust concepts from [ownership](/glossary/) to concurrency. Select
 an answer, submit, and review the explanation.
 
 ---
@@ -123401,13 +123401,13 @@ an answer, submit, and review the explanation.
 
 ## Cross-References
 
-- **[Rust Flashcards](/rust/flashcards-rust-basics/):** Interactive flashcards covering ownership, borrowing, and concurrency.
+- **[Rust Flashcards](/rust/flashcards-rust-basics/):** Interactive flashcards covering ownership, [borrowing](/glossary/), and concurrency.
 - **[Go Concurrency](https://go.wyattau.com/concurrency/channels/):** Channel-based concurrency compared to Rust's async model.
 - **[Haskell Concurrency](https://ruby.wyattau.com/05-advanced/concurrency/):** STM and parallel strategies as alternatives to async cancellation.
 
 ## Common Mistakes
 
-**Using `unwrap()` in production code:** `unwrap()` panics on `None`/`Err`, crashing the program. Use pattern matching, `?` operator, or `unwrap_or`/`unwrap_or_else` for graceful error handling.
+**Using `unwrap()` in production code:** `unwrap()` panics on `None`/`Err`, crashing the program. Use [pattern matching](/glossary/), `?` operator, or `unwrap_or`/`unwrap_or_else` for graceful error handling.
 
 **Confusing `Rc` with `Arc` for threading:** `Rc` is not `Send` or `Sync`it cannot be shared across threads. Use `Arc` for multi-threaded shared ownership and `Rc` for single-threaded scenarios.
 
@@ -123803,7 +123803,7 @@ Contains itself recursively.
 
 ## Pattern Matching
 
-Pattern matching is Rust's primary control flow mechanism for enums and is exhaustively checked by
+[Pattern matching](/glossary/) is Rust's primary control flow mechanism for enums and is exhaustively checked by
 the compiler.
 
 ### `match` Expressions
@@ -124012,7 +124012,7 @@ Ends.
 
 ### `matches!` Macro
 
-The `matches!` macro is a concise way to check whether a value matches a pattern:
+The `matches!` [macro](/glossary/) is a concise way to check whether a value matches a pattern:
 
 ```rust
 let x = Some(5);
@@ -124295,7 +124295,7 @@ let opt: Option<i32> = res.ok(); // Some(42)
 
 2. **Struct update syntax and partial moves.** `Struct { ..other }` moves the remaining fields. If
    `other` has any `Drop` types, the entire struct is considered partially moved and cannot be used
-   as a whole afterward. This is correct behavior, you have transferred ownership of some fields.
+   as a whole afterward. This is correct behavior, you have transferred [ownership](/glossary/) of some fields.
 
 3. **Matching on references without understanding match ergonomics.** Pre-2021 Rust required
    explicit `&` in patterns when matching through references. Match ergonomics simplify this, but
@@ -124348,7 +124348,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
+- ownership, [borrowing](/glossary/), and lifetimes
 - structs, enums, and pattern matching
 - traits and generics
 - error handling (Result, Option)
@@ -124675,7 +124675,7 @@ fn main() {
 ```
 
 The downside: monomorphization increases binary size (code bloat) because each type specialization
-Produces a separate copy of the function. In practice, this is rarely a problem because LLVM can
+Produces a separate copy of the function. In practice, this is rarely a problem because [LLVM](/glossary/) can
 Merge identical machine code after optimization. When code bloat is a concern (e.g., in embedded
 Systems), use dynamic dispatch via `dyn Trait` to share a single implementation.
 
@@ -124865,7 +124865,7 @@ Marker traits have no methods, they exist purely as compile-time markers of capa
 
 ### `Send`
 
-A type is `Send` if it is safe to transfer ownership to another thread. Most types are `Send` by
+A type is `Send` if it is safe to transfer [ownership](/glossary/) to another thread. Most types are `Send` by
 Default. Types containing raw pointers, `Rc`Or non-thread-safe interior mutability are not `Send`.
 
 ### `Sync`
@@ -125365,7 +125365,7 @@ URL: https://languages.wyattau.com/rust/01-fundamentals/types-and-variables/
 
 ## Intuition
 
-Rust's type system is its core safety mechanism. Every value has a definite type known at compile time, enabling the compiler to verify memory safety without runtime checks. Ownership and borrowing replace garbage collection by tracking which part of the code is responsible for each piece of data. Move semantics prevent accidental sharing, and the borrow checker ensures references never outlive the data they point to, eliminating use-after-free bugs at compile time.
+Rust's type system is its core safety mechanism. Every value has a definite type known at compile time, enabling the compiler to verify memory safety without runtime checks. [Ownership](/glossary/) and [borrowing](/glossary/) replace [garbage collection](/glossary/) by tracking which part of the code is responsible for each piece of data. Move semantics prevent accidental sharing, and the borrow checker ensures references never outlive the data they point to, eliminating use-after-free bugs at compile time.
 
 ## Integer Types
 
@@ -125787,7 +125787,7 @@ For interning strings at runtime (deduplicating identical strings), use the `str
 
 ## Type Inference
 
-Rust's type inference is local and flow-insensitive. The compiler infers types from usage within a
+Rust's [type inference](/glossary/) is local and flow-insensitive. The compiler infers types from usage within a
 Single function body but does not perform interprocedural type inference. This is a deliberate
 Design choice with two concrete benefits. First, because each function body is type-checked
 independently, compilation scales linearly with the number of functions rather than
@@ -126209,7 +126209,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Control Flow and Pattern Matching](/rust/01-fundamentals/control-flow/): Shows how to use variables and types in conditional expressions and pattern matching constructs.
+- [Control Flow and Pattern Matching](/rust/01-fundamentals/control-flow/): Shows how to use variables and types in conditional expressions and [pattern matching](/glossary/) constructs.
 - [Ownership and Borrowing](/rust/02-ownership-borrowing/ownership/): Explains how variable ownership and borrowing rules enforce memory safety at compile time.
 - [Structs and Enums](/rust/03-structs-enums/): Demonstrates how to create custom types using the primitive types and variables covered here.
 - [Traits and Generics](https://kotlin.wyattau.com/intermediate/generics/): Extends the type system with polymorphism and shared behaviour across different types.
@@ -126545,7 +126545,7 @@ Unsafe code is sound if it maintains the following invariants:
 2. **No dangling pointers**. Pointers reference valid memory
 3. **No aliasing violations**. No `&T` and `&mut T` to the same data simultaneously
 4. **No out-of-bounds access**. Pointer arithmetic stays within allocation bounds
-5. **No data races**. Concurrent access is properly synchronized
+5. **No [data races](/glossary/)**. Concurrent access is properly synchronized
 6. **No use-after-free**. Memory is not accessed after being deallocated
 
 ### Encapsulation Pattern
@@ -127144,7 +127144,7 @@ linked above.
 
 ## Intuition
 
-Unsafe Rust lets you bypass the borrow checker's guarantees when you can prove safety manually. Raw pointers, unsafe function calls, and trait implementations require unsafe blocks. FFI (Foreign Function Interface) uses unsafe to call C code. The key insight is that unsafe does not disable the type system; it adds five additional capabilities that the compiler cannot verify automatically. Properly encapsulated unsafe code behind safe abstractions maintains the overall safety guarantee.
+Unsafe Rust lets you bypass the borrow checker's guarantees when you can prove safety manually. Raw pointers, unsafe function calls, and trait implementations require unsafe blocks. [FFI (Foreign Function Interface)](/glossary/) uses unsafe to call C code. The key insight is that unsafe does not disable the type system; it adds five additional capabilities that the compiler cannot verify automatically. Properly encapsulated unsafe code behind safe abstractions maintains the overall safety guarantee.
 
 ## Cross-References
 
@@ -127798,7 +127798,7 @@ func makeIterator() -> some IteratorProtocol {
 
 ## Memory Management -- ARC
 
-Automatic Reference Counting (ARC) automatically manages memory for reference types.
+Automatic [Reference Counting](/glossary/) (ARC) automatically manages memory for reference types.
 
 ### Strong References
 
@@ -127976,7 +127976,7 @@ like dangling callbacks, forgotten cleanup, and race conditions.
 
 Key components:
 
-- **async/await**: Asynchronous function syntax
+- **[async/await](/glossary/)**: Asynchronous function syntax
 - **Task**: Unit of asynchronous work
 - **Actor**: Isolated, thread-safe reference type
 - **Sendable**: Protocol for safe data transfer across concurrency boundaries
@@ -128236,7 +128236,7 @@ Task {
 ### Actor Isolation
 
 All access to actor state must go through `await` (or from within the actor itself). The compiler
-enforces this at compile time, eliminating data races.
+enforces this at compile time, eliminating [data races](/glossary/).
 
 ```swift
 actor BankAccount {
@@ -129338,7 +129338,7 @@ import { flashcards1, flashcards2 } from '@/data/flashcards/swift/flashcards-swi
 
 ## Intuition
 
-Swift is designed for safety and performance, optionals force you to handle the possibility of nil values at compile time, value types (structs, enums) are copied rather than shared, and ARC (Automatic Reference Counting) manages memory without a garbage collector. Protocols define capabilities that types can adopt, and protocol-oriented programming (POP) favours composition over inheritance. Enums in Swift are algebraic data types that can carry associated values, making them far more powerful than C-style enums.
+Swift is designed for safety and performance, optionals force you to handle the possibility of nil values at compile time, value types (structs, enums) are copied rather than shared, and ARC (Automatic [Reference Counting](/glossary/)) manages memory without a garbage collector. Protocols define capabilities that types can adopt, and protocol-oriented programming (POP) favours composition over inheritance. Enums in Swift are algebraic data types that can carry associated values, making them far more powerful than C-style enums.
 
 ## Common Pitfalls
 
@@ -129356,7 +129356,7 @@ Swift is designed for safety and performance, optionals force you to handle the 
 
 - **[Kotlin Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/):** Optional handling patterns similar to Swift's optionals.
 - **[Dart Introduction](https://typescript.wyattau.com/intro/):** Language comparison including Swift's compilation and concurrency model.
-- **[Rust Ownership](/rust/flashcards-rust-basics/):** Memory safety without garbage collection; Rust uses ownership instead of ARC.
+- **[Rust Ownership](/rust/flashcards-rust-basics/):** Memory safety without [garbage collection](/glossary/); Rust uses [ownership](/glossary/) instead of ARC.
 
 ---
 
@@ -130480,7 +130480,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - Announced at WWDC 2014 by Chris Lattner
 - Introduced as a modern replacement for Objective-C
-- Key design goals: safety (memory management via ARC), speed (LLVM-based compiler), and
+- Key design goals: safety (memory management via ARC), speed ([LLVM](/glossary/)-based compiler), and
   expressiveness (clean syntax)
 - Interoperable with Objective-C -- existing Cocoa frameworks were accessible
 
@@ -130524,7 +130524,7 @@ development on platforms beyond Apple, including Linux and Windows.
 - `any` keyword for existential types (Swift 5.6+)
 - `if let` shorthand and `switch` on `if` expressions
 - Typed throws (Swift 5.9+)
-- Macro system (Swift 5.9+)
+- [Macro](/glossary/) system (Swift 5.9+)
 
 ### Swift 6.0 (2024)
 
@@ -130541,11 +130541,11 @@ development on platforms beyond Apple, including Linux and Windows.
 | Feature           | Swift        | Python      | TypeScript    | Rust        |
 | ----------------- | ------------ | ----------- | ------------- | ----------- |
 | Type system       | Strong, safe | Dynamic     | Gradual       | Strong      |
-| Memory management | ARC          | GC          | GC            | Ownership   |
+| Memory management | ARC          | GC          | GC            | [Ownership](/glossary/)   |
 | Compilation       | Compiled     | Interpreted | Compiled (JS) | Compiled    |
-| Concurrency       | async/await  | async/await | async/await   | async/await |
+| Concurrency       | [async/await](/glossary/)  | async/await | async/await   | async/await |
 | Primary domain    | Apple        | General     | Web           | Systems     |
-| Null safety       | Optionals    | None        | Union/null    | Option      |
+| [Null safety](/glossary/)       | Optionals    | None        | Union/null    | Option      |
 
 </div>
 
@@ -130825,7 +130825,7 @@ Swift combines the performance of a systems language with the ergonomics of a sc
 - **Protocol-oriented programming** enables flexible abstractions without inheritance
 - **Property wrappers** encapsulate storage logic cleanly
 - **Result builders** create declarative DSLs (used by SwiftUI)
-- **Pattern matching** handles complex data decomposition elegantly
+- **[Pattern matching](/glossary/)** handles complex data decomposition elegantly
 
 ## Key Concepts Overview
 
@@ -130958,11 +130958,11 @@ to server-side services.
 
 ## Intuition
 
-Swift is Apple's answer to the question: can we have C++ performance with Python-like safety? The language uses Automatic Reference Counting for memory management, catching reference cycles at compile time. Value types (structs) versus reference types (classes) is a core design decision that affects performance and thread safety. Protocol-oriented programming favours composition over inheritance, letting you build flexible abstractions without the fragile base class problem.
+Swift is Apple's answer to the question: can we have C++ performance with Python-like safety? The language uses Automatic [Reference Counting](/glossary/) for memory management, catching reference cycles at compile time. Value types (structs) versus reference types (classes) is a core design decision that affects performance and thread safety. Protocol-oriented programming favours composition over inheritance, letting you build flexible abstractions without the fragile base class problem.
 
 ## Cross-References
 
-- [[swift/01-basics/1_variables-and-types]] - Type inference and optionals
+- [[swift/01-basics/1_variables-and-types]] - [Type inference](/glossary/) and optionals
 - [[swift/03-oop/1_classes-and-structs]] - Value versus reference type semantics
 - [[swift/04-advanced/1_error-handling]] - Error handling with do-catch
 - [[swift/04-advanced/2_concurrency]] - Structured concurrency with async/await
@@ -131661,8 +131661,8 @@ let handler: CompletionHandler = { result in
 
 ## Summary
 
-Swift's type system provides strong safety guarantees through explicit optionals, type inference,
-and comprehensive pattern matching. Collections (arrays, dictionaries, sets) are value types with
+Swift's type system provides strong safety guarantees through explicit optionals, [type inference](/glossary/),
+and comprehensive [pattern matching](/glossary/). Collections (arrays, dictionaries, sets) are value types with
 rich functional operations. Control flow with `guard`, `switch`, and pattern matching enables clean,
 safe code that is difficult to write incorrectly.
 
@@ -135177,7 +135177,7 @@ implementation, and key applications.
 
 - type annotations and interfaces
 - generics and utility types
-- async/await and Promises
+- [async/await](/glossary/) and Promises
 - modules and namespaces
 - type guards and narrowing
 
@@ -135982,7 +135982,7 @@ implementation, and key applications.
 
 - type annotations and interfaces
 - generics and utility types
-- async/await and Promises
+- [async/await](/glossary/) and Promises
 - modules and namespaces
 - type guards and narrowing
 
@@ -136048,7 +136048,7 @@ TypeScript adds a compile-time type layer on top of JavaScript, the types exist 
 - **Type assertion vs type guard**: `as` assertions lie to the compiler ("trust me, this is a string"), type guards (`typeof, instanceof`custom predicates) actually check at runtime.
 - **Enum gotchas**: Numeric enums in TypeScript allow reverse mapping and can be assigned any number without a compile error, prefer string enums or union types.
 - **Generic constraints**: Forgetting to constrain generic types, `T` can be anything, so you can't call methods on it without a constraint like `T extends SomeInterface`.
-- **Structural vs nominal typing**: TypeScript uses structural typing, two types are compatible if their structures match, even if they have different names. This can cause unexpected compatibility.
+- **[Structural vs nominal typing](/glossary/)**: TypeScript uses structural typing, two types are compatible if their structures match, even if they have different names. This can cause unexpected compatibility.
 - **Type widening**: `let x = "hello"` infers `string`, not `"hello"`. Use `as const` or explicit type annotations to narrow types.
 
 ---
@@ -137103,7 +137103,7 @@ type Last<T extends any[]> = T extends [...any[], infer L] ? L : never;
 ```
 
 **Common Pitfall:** `infer` declarations in the same type parameter are subject to type-level
-Pattern matching. Multiple `infer` declarations in a single conditional type all infer the same type
+[Pattern matching](/glossary/). Multiple `infer` declarations in a single conditional type all infer the same type
 (the first match):
 
 ```ts
@@ -137581,7 +137581,7 @@ Literal types restrict a variable to a specific set of values. They are extremel
 - Numeric literals: `1 | 2 | 3 | 4 | 5 | 6`
 - Boolean literals: `true | false`
 
-Literal types combined with discriminated unions enable powerful pattern matching in TypeScript.
+Literal types combined with discriminated unions enable powerful [pattern matching](/glossary/) in TypeScript.
 
 ## Functions
 
@@ -137608,7 +137608,7 @@ Functions that accept other functions as parameters or return functions are call
 - Callback functions: `(callback: (result: string) => void) => void`
 - Functions returning functions: `(x: number) => (y: number) => number`
 
-Higher-order functions are fundamental to functional programming and are used extensively in array methods like `map`, `filter`, and `reduce`.
+Higher-order functions are fundamental to [functional programming](/glossary/) and are used extensively in array methods like `map`, `filter`, and `reduce`.
 
 ## Generics
 
@@ -137743,7 +137743,7 @@ TypeScript and React work together to provide type-safe component development:
 
 2. **Type as you go**, Add types to new code immediately. Do not leave typing for later. Retroactive typing is much harder than writing types from the start.
 
-3. **Use the type inference**, TypeScript can often infer types from usage. You do not always need explicit annotations. Let the compiler do the work when the type is obvious.
+3. **Use the [type inference](/glossary/)**, TypeScript can often infer types from usage. You do not always need explicit annotations. Let the compiler do the work when the type is obvious.
 
 4. **Learn the utility types**, `Partial`, `Required`, `Pick`, `Omit`, `Record`, `Exclude`, `Extract`these save you from writing repetitive type definitions.
 
@@ -138488,7 +138488,7 @@ practical implementation, and key applications.
 
 - type annotations and interfaces
 - generics and utility types
-- async/await and Promises
+- [async/await](/glossary/) and Promises
 - modules and namespaces
 - type guards and narrowing
 
@@ -139383,7 +139383,7 @@ implementation, and key applications.
 
 ## Intuition
 
-TypeScript's type system is your compile-time documentation. Primitives like string and number map directly to JavaScript values. The key insight is understanding any versus unknown: any disables type checking entirely while unknown forces you to narrow before use. Union types create value sets where only shared members are accessible, and discriminated unions enable exhaustive pattern matching. Type narrowing through control flow analysis lets the compiler track exactly which type a variable holds at each point in your code.
+TypeScript's type system is your compile-time documentation. Primitives like string and number map directly to JavaScript values. The key insight is understanding any versus unknown: any disables type checking entirely while unknown forces you to narrow before use. Union types create value sets where only shared members are accessible, and discriminated unions enable exhaustive [pattern matching](/glossary/). Type narrowing through control flow analysis lets the compiler track exactly which type a variable holds at each point in your code.
 
 ## Cross-References
 
@@ -139553,7 +139553,7 @@ TypeScript is like giving JavaScript a safety net. Think of types as labels that
 - [[typescript/types-and-annotations]] - Deep dive into TypeScript's type system
 - [[typescript/generics]] - Parametric polymorphism and type-level programming
 - [[typescript/functions]] - Function typing and overload resolution
-- [[typescript/classes]] - Object-oriented programming with TypeScript
+- [[typescript/classes]] - [Object-oriented programming](/glossary/) with TypeScript
 
 ## See Also
 
@@ -140411,7 +140411,7 @@ implementation, and key applications.
 
 - type annotations and interfaces
 - generics and utility types
-- async/await and Promises
+- [async/await](/glossary/) and Promises
 - modules and namespaces
 - type guards and narrowing
 

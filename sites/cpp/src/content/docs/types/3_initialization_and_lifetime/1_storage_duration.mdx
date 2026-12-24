@@ -11,9 +11,9 @@ categories:
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Every object in C++ has a **storage duration** that determines when its storage is allocated, when
+Every [object](/glossary/) in C++ has a **storage duration** that determines when its storage is allocated, when
 it is released, and what its initial state is. Storage duration is orthogonal to scope -- an object
-at block scope can have static storage duration, and a namespace-scope object always has static
+at block scope can have static storage duration, and a [namespace](/glossary/)-scope object always has static
 Storage duration. Understanding these four categories is essential for reasoning about lifetime,
 Thread safety, and program startup/shutdown behavior.
 
@@ -23,7 +23,7 @@ Thread safety, and program startup/shutdown behavior.
 
 | Storage Duration | Allocation Time        | Deallocation Time            | Initial State                                | Thread Safety                         |
 | :--------------- | :--------------------- | :--------------------------- | :------------------------------------------- | :------------------------------------ |
-| **Automatic**    | Block entry            | Block exit                   | Indeterminate (unless initialized)           | N/A (per-thread stack)                |
+| **Automatic**    | Block entry            | Block exit                   | Indeterminate (unless initialized)           | N/A (per-thread [stack](/glossary/))                |
 | **Static**       | Program startup        | Program termination          | Zero-initialized, then constant/dynamic init | Safe (guaranteed by [N4950 §6.6.3.2]) |
 | **Thread**       | Thread creation        | Thread termination           | Zero-initialized, then constant/dynamic init | Per-thread copy                       |
 | **Dynamic**      | `new` / `operator new` | `delete` / `operator delete` | Indeterminate                                | Must synchronize externally           |
@@ -50,8 +50,8 @@ void example() \{
 
 ### Stack Behavior
 
-Automatic storage is allocated on the call stack. The compiler generates prologue/epilogue Code that
-adjusts the stack pointer:
+Automatic storage is allocated on the call stack. The [compiler](/glossary/) generates prologue/epilogue Code that
+adjusts the stack [pointer](/glossary/):
 
 ```cpp
 struct Widget \{
@@ -91,14 +91,14 @@ void use() \{
 ```
 
 See [Reference Lifetime](/types/2_pointers_references_views/reference_lifetime/) for details on
-Reference lifetime extension.
+[Reference](/glossary/) lifetime extension.
 
 ## Static Storage Duration
 
 Objects with static storage duration persist for the entire lifetime of the program. This includes:
 
 - Namespace-scope variables (globals)
-- `static` class members
+- `static` [class](/glossary/) members
 - Block-scope variables declared `static`
 - `const` namespace-scope variables of integral or enumeration type (with constant initializer)
 
@@ -147,12 +147,12 @@ struct Logger \{
 Logger global_logger;  // dynamic initialization
 ```
 
-If `logger.cpp` is initialized before `config.cpp, global_logger`'s constructor calls `get_config()`
+If `logger.cpp` is initialized before `config.cpp, global_logger`'s [constructor](/glossary/) calls `get_config()`
 before `Config::instance` is constructed. The behavior is undefined.
 
 #### The Construct On First Use Idiom
 
-The canonical solution uses a function-local `static` variable. Function-local statics are
+The canonical solution uses a [function](/glossary/)-local `static` [variable](/glossary/). Function-local statics are
 Initialized on first call, and the initialization is thread-safe as of C++11 [N4950 §6.7.6]:
 
 ```cpp
@@ -206,7 +206,7 @@ TLS can be implemented in several ways:
 
 | Implementation                        | Description                                                | Trade-off                                  |
 | :------------------------------------ | :--------------------------------------------------------- | :----------------------------------------- |
-| **PEB/TLS slots** (Windows)           | Per-thread array of pointers, allocated on thread creation | Fast access, limited slots                 |
+| **PEB/TLS slots** (Windows)           | Per-thread [array](/glossary/) of pointers, allocated on thread creation | Fast access, limited slots                 |
 | **`__thread` / `thread_local`** (ELF) | Compiler reserves a TLS segment in the binary              | Fast access via `fs`/`gs` segment register |
 | **`pthread_getspecific`**             | Runtime key-value lookup                                   | Slow, but unlimited slots                  |
 
@@ -296,7 +296,7 @@ void example() \{
 \}
 ```
 
-`std::construct_at` and `std::destroy_at` are preferred over placement new and manual destructor
+`std::construct_at` and `std::destroy_at` are preferred over placement new and manual [destructor](/glossary/)
 Calls because they handle `const` and reference types correctly and are more readable.
 
 ### Overloading `operator new` and `operator delete`
@@ -572,7 +572,7 @@ Use the `nothrow` variant when exceptions are undesirable.
 - **Module 8 (Pointers, References, Views)**: Pointer lifetime, dangling references, reference
   binding
 - **Module 10 (Ownership and RAII)**: RAII pattern for managing dynamic storage duration
-- **Module 13 (Error Handling)**: Exception safety during object construction and destruction
+- **Module 13 (Error Handling)**: [Exception](/glossary/) safety during object construction and destruction
 
 ## Worked Examples
 

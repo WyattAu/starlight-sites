@@ -17,7 +17,7 @@ description: "Rust Advanced Struct and Enum Patterns notes covering key definiti
 
 ## Newtype Pattern
 
-The newtype pattern wraps an existing type in a tuple struct, creating a distinct type with the same
+The [newtype pattern](/glossary/) wraps an existing type in a [tuple struct](/glossary/), creating a distinct type with the same
 Memory representation. This provides type safety without runtime overhead, the compiler eliminates
 the wrapper after optimization.
 
@@ -61,7 +61,7 @@ assert_eq!(std::mem::align_of::<Millimeters>(), 4);
 
 ### `impl Deref` for Transparent Access
 
-Implementing `Deref` and `DerefMut` allows the newtype to behave like the wrapped type for method
+Implementing `Deref` and `DerefMut` allows the newtype to behave like the wrapped type for [method](/glossary/)
 Calls and deref coercion:
 
 ```rust
@@ -328,7 +328,7 @@ let client = Client::new();
 
 ## Enum Dispatch
 
-Enum dispatch uses enums to implement polymorphism without trait objects, providing static dispatch
+[Enum](/glossary/) dispatch uses enums to implement polymorphism without [trait](/glossary/) objects, providing [static dispatch](/glossary/)
 and better performance:
 
 ```rust
@@ -356,7 +356,7 @@ impl Shape {
 | Property           | Enum Dispatch               | Trait Objects (`dyn Trait`)  |
 | ------------------ | --------------------------- | ---------------------------- |
 | Dispatch mechanism | Static (branch table)       | Dynamic (vtable indirection) |
-| Binary size        | One copy per variant        | Shared vtable                |
+| Binary size        | One [copy](/glossary/) per [variant](/glossary/)        | Shared vtable                |
 | Extensibility      | Closed (all variants known) | Open (any implementor)       |
 | Performance        | Predictable, inlinable      | Indirect call, not inlinable |
 | Type information   | Full at compile time        | Erased at runtime            |
@@ -394,7 +394,7 @@ assert_eq!(std::mem::size_of::<Benchmark>(), 0);
 
 ### PhantomData
 
-`PhantomData<T>` is a zero-sized type that makes the compiler behave as if the struct contains a
+`PhantomData<T>` is a zero-sized type that makes the compiler behave as if the [struct](/glossary/) contains a
 `T`. Even though it does not. This is useful for variance and drop check annotations:
 
 ```rust
@@ -417,7 +417,7 @@ in `T`.
 
 ### ZST in Generics
 
-ZSTs enable powerful generic programming patterns. A `Vec<()>` has zero per-element storage cost:
+ZSTs enable powerful [generic](/glossary/) programming patterns. A `Vec<()>` has zero per-element storage cost:
 
 ```rust
 let v: Vec<()> = vec![(); 1_000_000];
@@ -453,7 +453,7 @@ let p2 = Point { y: 5.0, ..p1 };
 // p2.x == 1.0, p2.y == 5.0, p2.z == 3.0
 ```
 
-Struct update syntax moves the remaining fields. After `..p1`, `p1` is partially moved:
+[Struct update syntax](/glossary/) moves the remaining fields. After `..p1`, `p1` is partially moved:
 
 ```rust
 let p1 = Point { x: 1.0, y: 2.0, z: 3.0 };

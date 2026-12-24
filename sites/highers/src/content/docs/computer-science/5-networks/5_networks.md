@@ -43,7 +43,7 @@ categories:
 **DNS resolution steps:**
 
 1. Browser checks its own cache
-2. Operating system checks its DNS cache
+2. [Operating system](/glossary/) checks its DNS cache
 3. Query sent to the recursive DNS resolver (ISP)
 4. Root name server returns TLD server (e.g., .com)
 5. TLD server returns authoritative name server

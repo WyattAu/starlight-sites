@@ -11,7 +11,7 @@ sidebar_position: 50
 ## Exercise 1: Reference Counting
 
 **Problem:**
-Use `Rc<T>` to share ownership of a value across multiple structures.
+Use `Rc<T>` to share [ownership](/glossary/) of a value across multiple structures.
 
 **Hint:** `Rc::clone` increments the reference count; the value is dropped when the last `Rc` is dropped.
 
@@ -46,7 +46,7 @@ fn count_references(node: &Rc<Node>) -> usize \{
 ## Exercise 2: Lifetime Annotations
 
 **Problem:**
-Write a function that returns the longer of two string slices, using explicit lifetime annotations.
+Write a function that returns the longer of two string slices, using explicit [lifetime](/glossary/) annotations.
 
 **Hint:** The returned slice borrows from one of the inputs; the lifetime must outlive both.
 
@@ -137,9 +137,9 @@ fn create_shapes() -> Vec<Box<dyn Shape>> \{
 ## Exercise 4: Self-Referential Structs
 
 **Problem:**
-Use the `ouroboros` crate or manual unsafe code to build a self-referential struct.
+Use the `ouroboros` [crate](/glossary/) or manual unsafe code to build a self-referential [struct](/glossary/).
 
-**Hint:** The `ouroboros` crate provides a safe macro for self-referential types.
+**Hint:** The `ouroboros` crate provides a safe [macro](/glossary/) for self-referential types.
 
 ```rust
 use ouroboros::self_referencing;
@@ -230,15 +230,15 @@ impl<T, const N: usize> Drop for SafeArray<T, N> \{
 
 **Why it matters:** Ownership eliminates memory leaks, dangling pointers, and data races at compile time, bugs that plague C and C++ programs.
 
-**The key insight:** The borrow checker is not fighting you, it is preventing bugs that would otherwise require runtime detection or cause subtle memory corruption.
+**The key insight:** The [borrow](/glossary/) checker is not fighting you, it is preventing bugs that would otherwise require runtime detection or cause subtle memory corruption.
 
 ## Common Mistakes
 
-**Cloning to avoid borrow checker issues:** .clone() copies data, which is expensive for large structures. Its a valid workaround but often indicates a design problem. Restructure code to use references or interior mutability patterns instead.
+**Cloning to avoid [borrow checker](/glossary/) issues:** .[clone](/glossary/)() copies data, which is expensive for large structures. Its a valid workaround but often indicates a design problem. Restructure code to use references or [interior mutability](/glossary/) patterns instead.
 
-**Confusing `Copy` and `Clone`:** Copy is implicit bitwise copying (stack-only types like i32, bool). Clone is explicit deep copying (can be expensive). Types that implement Copy are automatically cloned when moved. Dont assume all types can be Copy.
+**Confusing `Copy` and `Clone`:** [Copy](/glossary/) is implicit bitwise copying (stack-only types like i32, bool). Clone is explicit deep copying (can be expensive). Types that implement Copy are automatically cloned when moved. Dont assume all types can be Copy.
 
-**Ignoring lifetime annotations:** Lifetimes tell the compiler how long references are valid. When a function returns a reference, the lifetime annotation indicates which input the output is tied to. Omitting annotations when required causes compilation errors.
+**Ignoring lifetime annotations:** Lifetimes tell the compiler how long references are valid. When a function returns a reference, the [lifetime annotation](/glossary/) indicates which input the output is tied to. Omitting annotations when required causes compilation errors.
 
 ## Cross-References
 

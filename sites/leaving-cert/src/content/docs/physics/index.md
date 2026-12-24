@@ -21,14 +21,14 @@ categories:
 
 ## Irish LC Physics
 
-Leaving Certificate Physics covers mechanics, waves, electricity, heat, and modern physics. The
+[Leaving Certificate](/glossary/) Physics covers [mechanics](/glossary/), [waves](/glossary/), [electricity](/glossary/), [heat](/glossary/), and [modern physics](/glossary/). The
 course develops analytical and problem-solving skills through mathematical modelling of physical
 phenomena.
 
 ### What is on the Leaving Cert Physics specification?
 
 The specification runs through five topic areas, and every one of them is
-covered in full on this site: mechanics (kinematics, forces, momentum,
+covered in full on this site: mechanics (kinematics, forces, [momentum](/glossary/),
 circular motion, gravity), waves and sound, electricity and
 electromagnetism, heat and temperature, and modern physics (the electron,
 the nucleus, radioactivity). Each topic section pairs the theory notes
@@ -39,13 +39,13 @@ way exam questions use it.
 
 ### Mechanics
 
-Kinematics, forces, momentum, energy, circular motion, and gravity.
+Kinematics, forces, momentum, [energy](/glossary/), circular motion, and gravity.
 
 → **[Full notes](/physics/1-mechanics/mechanics/)**
 
 ### Light & Waves
 
-Wave properties, refraction, diffraction, interference, sound, and the electromagnetic spectrum.
+Wave properties, refraction, diffraction, interference, sound, and the [electromagnetic spectrum](/glossary/).
 
 → **[Full notes](/physics/2-waves/waves/)**
 
@@ -82,7 +82,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes

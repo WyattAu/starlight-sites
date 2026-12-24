@@ -29,7 +29,7 @@ categories:
 **Waterfall Model:** A linear sequential approach where each phase must be completed before the next
 Begins.
 
-1. **Requirements analysis:** Gather and document what the software must do
+1. **Requirements analysis:** Gather and document what the [software](/glossary/) must do
 2. **Design:** Plan the software architecture, data structures, and algorithms
 3. **Implementation:** Write the code
 4. **Testing:** Verify the software meets requirements
@@ -42,7 +42,7 @@ Begins.
 Product Owner, Scrum Master, Development Team.
 
 **Extreme Programming (XP):** Emphasises pair programming, test-driven development, continuous
-Integration, and frequent small releases.
+[Integration](/glossary/), and frequent small releases.
 
 **Waterfall vs Agile comparison:**
 
@@ -104,7 +104,7 @@ Show entities (tables), attributes, and relationships between them.
 - One-to-many (1:M)
 - Many-to-many (M:N) -- requires a junction table
 
-**Example:** A school database with Students, Courses, and Enrolments.
+**Example:** A school [database](/glossary/) with Students, Courses, and Enrolments.
 
 - Student (1) -- (M) Enrolment (M) -- (1) Course
 
@@ -152,7 +152,7 @@ Bars, and messages.
 
 ### Algorithms and Pseudocode
 
-**Standard pseudocode conventions:**
+**Standard [pseudocode](/glossary/) conventions:**
 
 ```
 BEGIN
@@ -424,7 +424,7 @@ finally:
 **Test strategies:**
 
 - **Unit testing:** Testing individual components in isolation
-- **Integration testing:** Testing how components work together
+- **Integration testing:** Testing how components [work](/glossary/) together
 - **System testing:** Testing the complete system
 - **Acceptance testing:** User verifies the system meets requirements
 
@@ -799,7 +799,7 @@ See the examples integrated throughout the sections above.
 7. Draw a use case diagram for an online shopping system with at least three actors and five use
    cases.
 
-8. Write pseudocode for a binary search algorithm and explain its time complexity.
+8. Write pseudocode for a binary search [algorithm](/glossary/) and explain its time complexity.
 
 9. Explain the difference between functional and imperative programming paradigms. Give an example
    where each would be more appropriate.

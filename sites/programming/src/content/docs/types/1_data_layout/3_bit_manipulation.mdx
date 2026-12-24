@@ -15,9 +15,9 @@ Systems programming frequently requires bypassing the C++ type system to manipul
 Representation of data. This includes parsing network protocols, inspecting floating-point
 Representations, or optimizing algorithms via bitwise intrinsics.
 
-Historically, these operations relied on Undefined Behavior (pointer casting), Compiler Intrinsics
+Historically, these operations relied on Undefined Behavior (pointer casting), [Compiler](/glossary/) Intrinsics
 (`__builtin_popcount`), or C headers. C++20 and C++23 standardized these operations into the `<bit>`
-Header, providing a portable, type-safe, and `constexpr`-friendly interface to hardware
+Header, providing a portable, type-safe, and `constexpr`-friendly [interface](/glossary/) to hardware
 Capabilities.
 
 ## 1. Safe Type Punning (`std::bit_cast`)
@@ -112,7 +112,7 @@ When punning between types that have different internal padding, `std::bit_cast`
 Entire bit pattern including padding. This means that padding bits in the destination type are set
 to whatever bits occupy those positions in the source representation. Reading padding bits is
 Technically UB in C++ [N4950 §6.9], but `std::bit_cast` itself is well-defined because it operates
-on the object representation, not the value representation.
+on the [object](/glossary/) representation, not the value representation.
 
 ```cpp
 #include <bit>
@@ -150,7 +150,7 @@ The `<bit>` header standardizes these operations.
 
 <div class="table-wrap">
 
-| Function                  | Description                                | x86_64 Instruction | ARM64 Instruction |
+| [Function](/glossary/)                  | Description                                | x86_64 Instruction | ARM64 Instruction |
 | :------------------------ | :----------------------------------------- | :----------------- | :---------------- |
 | **`std::popcount`**       | Counts number of set bits (1s).            | `POPCNT`           | `CNT`             |
 | **`std::countl_zero`**    | Counts consecutive zeros from MSB (Left).  | `LZCNT` / `BSR`    | `CLZ`             |
@@ -189,7 +189,7 @@ struct ResourcePool \{
 ```
 
 This compiles to branchless machine code relying on hardware bit-scan instructions, significantly
-Faster than a loop-based check.
+Faster than a [loop](/glossary/)-based check.
 
 ### Rotations: `std::rotl` and `std::rotr`
 
@@ -342,7 +342,7 @@ than relying on `std::bit_cast` with raw byte arrays.
 ## 4. `std::bitset` vs. Integer Flags
 
 When managing sets of flags, C++ offers two primary mechanisms: `std::bitset` and raw integers with
-Enum masks.
+[Enum](/glossary/) masks.
 
 ### `std::bitset<N>`
 
@@ -368,7 +368,7 @@ Enum masks.
 
 ### C++23: `std::bitset::reference`
 
-Note that `std::bitset` returns a proxy object for `operator[]`.
+Note that `std::bitset` returns a [proxy](/glossary/) object for `operator[]`.
 
 ```cpp
 std::bitset<8> b;
@@ -377,12 +377,12 @@ bool x = val;    // Implicit conversion works
 auto y = val;    // y is a proxy. If b dies, y dangles? (No, proxy refers to internal storage)
 ```
 
-This proxy behavior can break type deduction in templates (`auto` vs `auto&`). Always cast to `bool`
+This proxy behavior can [break](/glossary/) type deduction in templates (`auto` vs `auto&`). Always cast to `bool`
 Explicitly when storing the value.
 
 ### Type-Safe Bitmasks with `enum class`
 
-For systems where you need both type safety and raw integer performance, the standard pattern is
+For systems where you need both type safety and raw [integer](/glossary/) performance, the standard pattern is
 `enum class` with overloaded bitwise operators:
 
 ```cpp
@@ -482,7 +482,7 @@ Platform.
 
 ## 6. Practical Example: Bloom Filter
 
-A Bloom filter is a probabilistic data structure that tests set membership with a controlled
+A [Bloom filter](/glossary/) is a probabilistic data structure that tests set membership with a controlled
 False-positive rate and zero false negatives. It is implemented entirely with bit manipulation.
 
 ```cpp
@@ -550,7 +550,7 @@ int main() \{
 \}
 ```
 
-The core operation, setting and testing individual bits within a `uint64_t` array, relies on the
+The core operation, setting and testing individual bits within a `uint64_t` [array](/glossary/), relies on the
 Shift (`&lt;&lt;`) and bitwise AND (`&amp;`) operations. The modulo operation for index calculation
 is optimized by the compiler into a bitmask when the table size is a power of two.
 
@@ -632,7 +632,7 @@ uint32_t ok = val << 31;    // OK: shift amount < bit width
 
 ### 3. `std::bit_cast` Size Mismatch
 
-`std::bit_cast` is a compile-time error if the sizes differ. This is by design, it prevents
+`std::bit_cast` is a [compile-time error](/glossary/) if the sizes differ. This is by design, it prevents
 Accidental truncation or zero-extension. If you need to convert between different-sized types, use
 `memcpy` or explicit masking.
 

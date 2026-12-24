@@ -800,7 +800,7 @@ $$
 
 ### Showing Working
 
-In DSE Maths Paper 2 (MC) you select the answer; in Paper 1 you must show full working. For counting
+In DSE Maths [Paper](/glossary/) 2 (MC) you select the answer; in [Paper 1](/glossary/) you must show full working. For counting
 problems, examiners expect:
 
 1. State whether order matters (permutation vs combination).

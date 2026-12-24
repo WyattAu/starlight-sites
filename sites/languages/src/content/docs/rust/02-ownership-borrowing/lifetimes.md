@@ -631,7 +631,7 @@ fn get_parts<'a>(s: &'a str) -> impl Iterator<Item = &'a str> + 'a {
 
 1. **Over-annotating with `'static`.** The compiler suggests `'static` when it cannot infer a
    shorter lifetime. Adding `'static` often reduces API flexibility. Instead, redesign the function
-   to take an explicit lifetime parameter or restructure ownership.
+   to take an explicit lifetime parameter or restructure [ownership](/glossary/).
 
 2. **Confusing lifetime names with actual lifetimes.** `'a` and `'b` are just labels. Two functions
    using `'a` in their signatures do not share a lifetime, the compiler resolves each independently
@@ -995,7 +995,7 @@ linked above.
 
 ## Intuition
 
-Lifetimes are Rust's way of tracking how long references remain valid. Every reference has a lifetime that the compiler infers or you annotate explicitly. Lifetime elision rules reduce boilerplate in common patterns. The 'static lifetime means a reference lives for the entire program duration. Lifetimes prevent dangling references by ensuring data outlives the pointers that reference it, and they enable safe borrowing across function boundaries without runtime checks.
+Lifetimes are Rust's way of tracking how long references remain valid. Every reference has a lifetime that the compiler infers or you annotate explicitly. Lifetime elision rules reduce boilerplate in common patterns. The 'static lifetime means a reference lives for the entire program duration. Lifetimes prevent dangling references by ensuring data outlives the pointers that reference it, and they enable safe [borrowing](/glossary/) across function boundaries without runtime checks.
 
 ## Cross-References
 

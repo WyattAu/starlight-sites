@@ -18,7 +18,7 @@ categories: [TypeScript]
 
 ## Primitive Types
 
-TypeScript provides seven primitive types that correspond directly to JavaScript runtime values:
+[TypeScript](/glossary/) provides seven [primitive types](/glossary/) that correspond directly to JavaScript runtime values:
 
 <div class="table-wrap">
 
@@ -73,7 +73,7 @@ Genuinely not known at compile time.
 
 The `unknown` type is the type-safe counterpart to `any`. A value of type `unknown` is assignable to
 every type, but **no type is assignable to `unknown` except `any` and `unknown` itself**. Before an
-`unknown` value can be used, it must be narrowed through a type guard.
+`unknown` value can be used, it must be narrowed through a [type guard](/glossary/).
 
 ```ts
 function process(value: unknown): string {
@@ -89,12 +89,12 @@ Forces the programmer to prove type safety at the point of use.
 
 ### `never`
 
-The `never` type represents values that never occur. It is the bottom type of the type system -- the
+The `never` type represents values that [never](/glossary/) occur. It is the bottom type of the type system -- the
 Type that is a subtype of every type but which has no inhabitants. `never` appears in two principal
 Contexts:
 
 1. **Unreachable code paths** -- functions that never return (always throw or loop infinitely).
-2. **Exhaustive checking** -- the default case of a `switch` on a discriminated union when all cases
+2. **Exhaustive checking** -- the default case of a `switch` on a [discriminated union](/glossary/) when all cases
    are handled.
 
 ```ts
@@ -163,7 +163,7 @@ interface Point {
 }
 ```
 
-Interfaces support **declaration merging**: multiple interface declarations with the same name in
+Interfaces support **[declaration merging](/glossary/)**: multiple [interface](/glossary/) declarations with the same name in
 the same scope are automatically merged into a single interface.
 
 ```ts
@@ -211,7 +211,7 @@ type Readonly<T> = { readonly [K in keyof T]: T[K] };
 | Mapped types             | No            | Yes     |
 | Conditional types        | No            | Yes     |
 | Tuple types              | No            | Yes     |
-| Extends other interfaces | Yes           | N/A     |
+| [Extends](/glossary/) other interfaces | Yes           | N/A     |
 | Extends classes          | Yes           | No      |
 
 </div>
@@ -283,7 +283,7 @@ This type is `never` because no value can be both a `string` and a `number`.
 
 ## Type Narrowing
 
-Type narrowing is the process by which TypeScript reduces a broad type to a more specific type
+[Type narrowing](/glossary/) is the process by which TypeScript reduces a broad type to a more specific type
 within a control flow branch. Narrowing is essential for safely working with union types.
 
 ### `typeof` Narrowing
@@ -375,7 +375,7 @@ Falsy values (`null`, `undefined`, `""`, `0`, `NaN`, `false`) narrow the type to
 
 ## Literal Types
 
-TypeScript supports **literal types**: types that represent a single specific value.
+TypeScript supports **[literal types](/glossary/)**: types that represent a single specific value.
 
 ### String Literal Types
 
@@ -411,7 +411,7 @@ and conditional types.
 
 ### Template Literal Types
 
-Template literal types (introduced in TypeScript 4.1) allow types to be constructed from string
+[Template literal types](/glossary/) (introduced in TypeScript 4.1) allow types to be constructed from string
 Literals using interpolation:
 
 ```ts
@@ -630,7 +630,7 @@ const doubled = numbers.map((n) => n * 2);
 The type of `n` is inferred as `number` from the context (the `map` method of `number[]`), even
 though the callback has no explicit parameter annotation.
 
-Contextual typing also applies to event handlers, promise callbacks, and object literal assignments:
+Contextual typing also applies to [event handlers](/glossary/), promise callbacks, and object literal assignments:
 
 ```ts
 window.addEventListener('click', (event) => {
@@ -784,7 +784,7 @@ Union types are like a Swiss Army knife. A variable typed as string | number can
 
 ### Pitfall 1: Using `any` as a Escape Hatch
 
-`any` bypasses the type checker entirely. If a function accepts `any`. The caller receives no Guidance
+`any` bypasses the [type checker](/glossary/) entirely. If a function accepts `any`. The caller receives no Guidance
 on what to pass, and the callee receives no guarantees about what it receives. Prefer `unknown` with
 narrowing.
 

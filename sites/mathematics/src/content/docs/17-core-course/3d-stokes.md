@@ -13,17 +13,17 @@ description: "Manifolds with boundary, orientation with the outward-first bounda
 }
 </script>
 
-**The Defect.** The integral theorems of multivariable calculus arrive as
+**The Defect.** The [integral](/glossary/) theorems of multivariable calculus arrive as
 three or four unrelated memorised identities: the fundamental theorem of
-line integrals, Green's theorem, the divergence theorem, and the classical
+line integrals, Green's theorem, the [divergence](/glossary/) theorem, and the classical
 Stokes theorem, each with its own notation for the same boundary-versus-
 interior bookkeeping. They are one theorem. The language that reveals this
-is [Level 3C](/17-core-course/3c-forms/)'s exterior derivative plus the
-integration theory built here, and the proof of the unification is, at
-bottom, the one-variable fundamental theorem of calculus applied $n$ times.
+is [Level 3C](/17-core-course/3c-forms/)'s exterior [derivative](/glossary/) plus the
+[integration](/glossary/) theory built here, and the proof of the unification is, at
+bottom, the one-[variable](/glossary/) [fundamental theorem of calculus](/glossary/) applied $n$ times.
 
 **The One-Line Reveal.** Integrating an $n$-form over an oriented region
-means integrating its coefficient function in an oriented chart; $d$ is the
+means integrating its coefficient [function](/glossary/) in an oriented chart; $d$ is the
 unique operator for which the fundamental theorem of calculus survives the
 change of viewpoint; Stokes says the two copies of that theorem, one inside
 and one on the boundary, are the same statement in every coordinate system
@@ -37,7 +37,7 @@ pointed at the [Real Analysis track](/3-real-analysis/) and any
 multivariable analysis text: **Fubini's theorem** (multiple integrals
 compute as iterated integrals), the **change-of-variables formula**
 (replacement of variables in a multiple integral contributes the absolute
-value of the Jacobian determinant), and the **existence of smooth partitions
+value of the Jacobian [determinant](/glossary/)), and the **existence of smooth partitions
 of unity** on second-countable smooth manifolds subordinate to any open
 cover (a countable family ${\rho_i}$ of smooth functions, $0 \leq \rho_i
 \leq 1$, each with support inside one member of the cover, locally finitely
@@ -67,9 +67,9 @@ boundary of $M$ to be a well-defined subset, independent of the chart used
 to look at it, transitions must respect the boundary hyperplane. For
 atlases arising from level sets and most geometric constructions this is
 automatic; proving it automatic for *every* extendable transition is the
-classical **invariance of domain** theorem (a homeomorphism between open
+classical **invariance of [domain](/glossary/)** theorem (a homeomorphism between open
 subsets of $\mathbb{R}^n$ cannot send a boundary point of $\mathbb{H}^n$ to
-an interior point), which belongs to algebraic topology and is outside this
+an interior point), which belongs to algebraic [topology](/glossary/) and is outside this
 course. Building the clause into the compatibility definition keeps every
 statement below proved. $\blacksquare$
 
@@ -86,16 +86,16 @@ with boundary, their differentials, and forms are defined exactly as in
 and [3C](/17-core-course/3c-forms/): all chart representations are now
 smooth maps on subsets of half-spaces, i.e. extendable ones, and [3C
 Section 3](/17-core-course/3c-forms/)'s pullback and commutation theorems
-apply verbatim, since the chain rule underlies them and extends to the
+apply verbatim, since the [chain rule](/glossary/) underlies them and extends to the
 boundary (both the representation and its extension restrict to the same
 map on the half-space part).
 
 ## 2. Orientation
 
-**Definition.** An **orientation** of an $n$-dimensional vector space $V$ is
+**Definition.** An **orientation** of an $n$-dimensional [vector space](/glossary/) $V$ is
 a choice of one of the two connected components of its set of ordered bases,
 two bases $(v_1, \dots, v_n)$ and $(w_1, \dots, w_n)$ being **equivalent**
-when the change-of-basis matrix has positive determinant. By 1B
+when the change-of-[basis](/glossary/) [matrix](/glossary/) has positive determinant. By 1B
 (Theorem 4.8 and Corollary 4.9), this is an equivalence relation with
 exactly two classes, and a basis $(e_i)$ is declared positive once and for
 all, making $\det$ the sign detector: a basis $(w_i)$ is positive iff the
@@ -136,11 +136,11 @@ $dS_{T(q)} \circ dT_q = I$ by the chain rule), and an invertible linear
 map carrying an $(n-1)$-dimensional subspace *into* an $(n-1)$-dimensional
 subspace carries it *onto* (the image is a subspace of dimension $n-1$
 inside an $(n-1)$-dimensional subspace). Hence $v \notin H_0$ maps outside
-${w_n = 0}$: $(dT_q v)_n \neq 0$. Combined with the inequality:
+${w_n = 0}$: $(dT_q v)_n \neq 0$. Combined with the [inequality](/glossary/):
 $(dT_q v)_n < 0$. $\blacksquare$
 
 **Definition (boundary orientation).** At $p \in \partial M$, a tangent
-vector $v \in T_pM$ is **outward** if in some (by Lemma 2.1, any) chart
+[vector](/glossary/) $v \in T_pM$ is **outward** if in some (by Lemma 2.1, any) chart
 $d\varphi_p(v)$ has negative last coordinate; **inward** if positive.
 Since $d\varphi_p$ is an isomorphism and outward vectors exist (any vector
 mapping to a negative multiple of $e_n$), the outward vectors form an open
@@ -377,7 +377,7 @@ dx^n \wedge dx^I = \operatorname{sgn}(\sigma)\, dx^1 \wedge \cdots \wedge
 dx^n
 $$
 
-where $\sigma$ is the sorting permutation of $(j_0) \concat I$ into
+where $\sigma$ is the sorting [permutation](/glossary/) of $(j_0) \concat I$ into
 increasing order (Lemma 1.1 of 3C). Hence
 
 $$
@@ -469,7 +469,7 @@ Slot 3: the insertion sign from the contraction, the minus from the fundamental 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate antiderivative evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
+**1.** The integral of the derivative over the half-space equals the integral of the form over its boundary (Theorem 4.1). **2.** A missing index other than the last: the compactly supported derivative integrates to zero over the whole line. **3.** The insertion sign; the fundamental theorem's minus; the boundary orientation's sign. **4.** Fubini reduces the integral to the last-coordinate [antiderivative](/glossary/) evaluated at the boundary. **5.** Exactly one: the term whose missing index is the last coordinate.
 
 The trap is reading the local theorem as a consequence of the global one: the local half-space computation IS the proof -- the global theorem is its assembly, not its source.
 
@@ -736,7 +736,7 @@ subtract: the two gradient pairings coincide, so they cancel, and
 the antisymmetric pair is all that survives. $\blacksquare$
 
 Read the second identity as a rigidity statement: the antisymmetric
-bulk combination $f\,\Delta g - g\,\Delta f$ is a pure boundary
+bulk [combination](/glossary/) $f\,\Delta g - g\,\Delta f$ is a pure boundary
 quantity, so two functions' Laplacians cannot be told apart inside
 without consulting the edge.
 
@@ -798,7 +798,7 @@ the other through the cross product of a chart's frame.
 $\gamma(u)$ the tangent plane is spanned by $\Phi_u(u, 0)$ and
 $\Phi_v(u, 0)$, so $n(\gamma(u))$ is parallel to $N(u) = \Phi_u
 \times \Phi_v$ there, and $n(\gamma(u)) = \varepsilon(u)\, N(u) /
-\|N(u)\|$ with $\varepsilon(u) \in \{+1, -1\}$. Continuity makes
+\|N(u)\|$ with $\varepsilon(u) \in \{+1, -1\}$. [Continuity](/glossary/) makes
 $\varepsilon$ locally constant, and the circle is connected, so one
 sign serves the entire loop. Now compute at the seam. The two
 tangents along the midcircle are $\Phi_u(u, 0) = (-2\sin u, 2\cos

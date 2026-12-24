@@ -195,7 +195,7 @@ A-Level Shakespeare requires engagement with different critical readings. Major 
 
 | Approach              | Application                                       | Example                                                        |
 | --------------------- | ------------------------------------------------- | -------------------------------------------------------------- |
-| Formalist             | Close reading of language, imagery, and structure | Analysing the imagery patterns in _Macbeth_                    |
+| Formalist             | [Close reading](/glossary/) of language, imagery, and structure | Analysing the imagery patterns in _Macbeth_                    |
 | Historical            | The play in relation to its original context      | _Macbeth_ as a response to the Gunpowder Plot                  |
 | Feminist              | Gender roles, patriarchy, female agency           | Desdemona's voicelessness in _Othello_                         |
 | Marxist               | Class, power, social hierarchy                    | The gravedigger scene in _Hamlet_ and class critique           |

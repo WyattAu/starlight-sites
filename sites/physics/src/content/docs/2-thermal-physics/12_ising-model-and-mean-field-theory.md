@@ -126,7 +126,7 @@ $$
 m = \left[1 - \sinh^{-4}(2\beta_c J)\right]^{1/8}, \quad T < T_c
 $$
 
-The specific heat diverges logarithmically at $T_c$:
+The specific [heat](/glossary/) diverges logarithmically at $T_c$:
 
 $$
 C \sim -A\ln|T - T_c|
@@ -188,7 +188,7 @@ This is a smooth function with no singularity, confirming no phase transition in
 
 ### 12.4 Critical Exponents and Scaling
 
-Near the critical temperature, physical quantities follow power-law behaviour characterised by
+Near the critical temperature, physical quantities follow [power](/glossary/)-law behaviour characterised by
 **critical exponents**:
 
 $$

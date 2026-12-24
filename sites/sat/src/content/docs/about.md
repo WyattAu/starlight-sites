@@ -15,7 +15,7 @@ Wyatt's Notes offers thorough preparation materials for the SAT, the standardise
 
 ### Why Trust These Resources?
 
-These notes are created by **Wyatt**, an educator and content developer with expertise in SAT test preparation. Content is aligned to the College Board's official test specifications, covering both the Evidence-Based Reading and Writing and the Math sections.
+These notes are created by **Wyatt**, an educator and content developer with expertise in SAT test preparation. Content is aligned to the [College Board](/glossary/)'s official test specifications, covering both the Evidence-Based Reading and Writing and the Math sections.
 
 Materials emphasise the test-taking strategies and content knowledge that maximise scores. Content reflects analysis of official practice tests, scoring rubrics, and the digital SAT format introduced in 2024.
 

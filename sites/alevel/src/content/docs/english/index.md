@@ -58,7 +58,7 @@ writing, and deep engagement with texts across periods and genres.
 
 | Section | Topic                                                             | Description                                                       |
 | ------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1       | [Literary Analysis](/english/1-literary-analysis/literary-analysis/)       | Close reading, critical approaches, and literary devices          |
+| 1       | [Literary Analysis](/english/1-literary-analysis/literary-analysis/)       | [Close reading](/glossary/), critical approaches, and literary devices          |
 | 2       | [Poetry](/english/2-poetry/poetry-analysis/)                    | Form, meter, imagery, sound devices, and anthology study          |
 | 3       | [Prose](/english/3-prose/prose-analysis/)                      | Narrative voice, character, setting, theme, and genre             |
 | 4       | [Drama](/english/4-drama/drama-analysis/)                      | Stagecraft, dramatic structure, dialogue, and theatrical context  |

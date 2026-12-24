@@ -21,13 +21,13 @@ categories:
 
 ## Overview of Class Modifiers
 
-Dart 3 introduces class modifiers, keywords that restrict how a class can be used by other
+[Dart](/glossary/) 3 introduces [class](/glossary/) modifiers, keywords that restrict how a class can be used by other
 Libraries. Before Dart 3, any class could be extended, implemented, or mixed in by any library. This
 was a design choice inherited from Smalltalk: maximum flexibility, minimum restriction.
 
 The problem: maximum flexibility is maximum liability. Library authors could not prevent misuse of
-their APIs. A class designed for inheritance could be `implement`-ed (losing all behavior). A class
-Designed as a pure interface could be `extend`-ed (coupling to implementation details). A class
+their APIs. A class designed for [inheritance](/glossary/) could be `implement`-ed (losing all behavior). A class
+Designed as a pure [interface](/glossary/) could be `extend`-ed (coupling to implementation details). A class
 Designed as a leaf could be subclassed (breaking invariants).
 
 Class modifiers solve this by giving library authors explicit control over the inheritance contract.
@@ -37,7 +37,7 @@ They are compile-time constraints, the compiler enforces them, not runtime check
 
 <div class="table-wrap">
 
-| Modifier      | Can be extended (outside lib) | Can be implemented (outside lib) | Can be used as mixin (outside lib) | Can be constructed     |
+| Modifier      | Can be extended (outside lib) | Can be implemented (outside lib) | Can be used as [mixin](/glossary/) (outside lib) | Can be constructed     |
 | ------------- | ----------------------------- | -------------------------------- | ---------------------------------- | ---------------------- |
 | (none)        | Yes                           | Yes                              | Yes                                | If not abstract        |
 | `sealed`      | No (same lib only)            | No (same lib only)               | No (same lib only)                 | No (implicit abstract) |
@@ -429,7 +429,7 @@ class Link extends Object with Hoverable {
 
 ### Restrictions on `mixin class`
 
-A `mixin class` cannot have a generative constructor that takes parameters (because mixins cannot
+A `mixin class` cannot have a generative [constructor](/glossary/) that takes parameters (because mixins cannot
 have parameterized constructors):
 
 ```dart
@@ -614,7 +614,7 @@ Here is the complete reference table for all class modifiers:
 - **Implements (outside)**: Can code in another library write `class X implements Y`?
 - **Mixin (outside)**: Can code in another library write `class X extends Object with Y`?
 - **Instantiate**: Can the class be instantiated (not abstract)?
-- **Abstract OK**: Can the modifier be applied to an abstract class?
+- **Abstract OK**: Can the modifier be applied to an [abstract class](/glossary/)?
 
 ## Migration from Unrestricted Classes
 
@@ -880,7 +880,7 @@ class Element extends Node {} // OK, same library
 class Text extends Node {} // OK, same library
 ```
 
-All `part` files belong to the same library, so sealed/base/interface/final restrictions do not
+All `part` files belong to the same library, so sealed/base/interface/[final](/glossary/) restrictions do not
 Apply between them.
 
 ### 9. `base` and Method Overriding
@@ -918,7 +918,7 @@ The only redundant combination is `abstract sealed`, `sealed` already implies `a
 
 ### 11. Enums and Modifiers
 
-Enums are implicitly `sealed`. You cannot apply other modifiers to an enum:
+Enums are implicitly `sealed`. You cannot apply other modifiers to an [enum](/glossary/):
 
 ```dart
 // Enums are already sealed

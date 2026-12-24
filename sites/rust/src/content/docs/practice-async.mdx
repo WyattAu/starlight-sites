@@ -11,9 +11,9 @@ sidebar_position: 51
 ## Exercise 1: Async Trait Methods
 
 **Problem:**
-Define a trait with async methods using the `async-trait` crate and implement it for concrete types.
+Define a [trait](/glossary/) with async methods using the `async-trait` [crate](/glossary/) and implement it for concrete types.
 
-**Hint:** Use the `#[async_trait]` attribute macro on both the trait and its implementations.
+**Hint:** Use the `#[async_trait]` [attribute](/glossary/) [macro](/glossary/) on both the trait and its implementations.
 
 ```rust
 use async_trait::async_trait;
@@ -100,7 +100,7 @@ async fn process_stream() -> Vec<i32> \{
 **Problem:**
 Implement a message-passing system using `tokio::sync::mpsc` and `tokio::sync::broadcast`.
 
-**Hint:** `mpsc` is multi-producer single-consumer; `broadcast` is multi-producer multi-consumer.
+**Hint:** `mpsc` is multi-producer single-[consumer](/glossary/); `broadcast` is multi-producer multi-consumer.
 
 ```rust
 use tokio::sync::\{mpsc, broadcast\};
@@ -192,7 +192,7 @@ async fn race_tasks() -> String \{
 **Problem:**
 Implement proper error handling in async code using `tokio::try_join!` and custom error types.
 
-**Hint:** Define an error enum implementing `From` for each source error type.
+**Hint:** Define an error [enum](/glossary/) implementing `From` for each source error type.
 
 ```rust
 use std::fmt;
@@ -255,7 +255,7 @@ async fn combined_operation() -> Result<(String, i32), AppError> \{
 
 ## Common Mistakes
 
-**Spawning too many tasks:** Tokio tasks are lightweight but not free. Each task has overhead. For CPU-bound work, use a thread pool (spawn_blocking) rather than thousands of async tasks.
+**Spawning too many tasks:** Tokio tasks are lightweight but not free. Each task has overhead. For CPU-bound work, use a [thread](/glossary/) pool (spawn_blocking) rather than thousands of async tasks.
 
 **Blocking inside async functions:** Calling .await on a blocking operation blocks the async runtime thread. Use spawn_blocking for CPU-bound work and tokio::fs for async file I/O. Blocking the runtime starves other tasks.
 

@@ -51,9 +51,9 @@ GCSE English Literature is a compulsory qualification across all major examinati
 england, Wales, and Northern Ireland. The course requires students to study a substantial body of
 literary texts spanning from the late sixteenth century to the present day, and to demonstrate the
 ability to read critically, analyse language and form, and construct sustained, well-evidenced
-Arguments in written prose.
+Arguments in written [prose](/glossary/).
 
-The subject is assessed entirely through terminal written examinations. There is no coursework
+The subject is assessed entirely through terminal written examinations. There is no [coursework](/glossary/)
 Component on any of the four main boards, although some legacy specifications retain controlled
 Assessment in Wales. All examinations are closed-book on AQA and Edexcel, meaning students must
 memorise quotations; OCR and WJEC/Eduqas permit the use of clean copies of the texts in the
@@ -63,10 +63,10 @@ examination hall.
 
 <div class="table-wrap">
 
-| Board                      | Paper 1                                            | Paper 2                                                            | Open/Closed Book |
+| Board                      | [Paper](/glossary/) 1                                            | Paper 2                                                            | Open/Closed Book |
 | -------------------------- | -------------------------------------------------- | ------------------------------------------------------------------ | ---------------- |
 | **AQA** (8702)             | Shakespeare and the 19th-Century Novel             | Modern Texts and Poetry                                            | Closed           |
-| **Edexcel** (1ET0)         | Shakespeare and Post-1914 Play or Novel            | 19th-Century Novel and Poetry (Conflict & Power or Comedy & Genre) | Closed           |
+| **Edexcel** (1ET0)         | Shakespeare and Post-1914 Play or Novel            | 19th-Century Novel and Poetry ([Conflict](/glossary/) & Power or [Comedy](/glossary/) & [Genre](/glossary/)) | Closed           |
 | **OCR** (J352)             | Shakespeare and Poetry Pre-1900                    | Modern Texts and 19th-Century Novel                                | Open             |
 | **WJEC/Eduqas** (9-1 7222) | Shakespeare (with Welsh Poetry anthology for WJEC) | Post-1914 Drama/Novel and Poetry Anthology                         | Open             |
 
@@ -125,7 +125,7 @@ requires students to apply their analytical skills to a poem they have not studi
 that their critical abilities are transferable rather than rote-learned.
 
 The poetry anthology varies by board. AQA requires study of 15 poems from the "Power and Conflict"
-Or "Love and Relationships" clusters. Edexcel specifies a collection organised by theme. OCR
+Or "Love and Relationships" clusters. Edexcel specifies a collection organised by [theme](/glossary/). OCR
 Prescribes a pre-1900 poetry anthology studied alongside Shakespeare in Paper 1. WJEC/Eduqas has its
 own anthology of Welsh and English-language poetry.
 
@@ -151,7 +151,7 @@ provides Comprehensive frameworks for structuring and writing examination essays
 ### Comparison
 
 Comparison is assessed on every board, most commonly in the poetry section. Effective comparison
-Requires students to identify points of similarity and difference between texts, and to evaluate the
+Requires students to identify points of [similarity](/glossary/) and difference between texts, and to evaluate the
 significance of those connections. It is not sufficient to write about one text and then the other;
 comparative points must be integrated throughout the response.
 
@@ -189,7 +189,7 @@ Specification for precise details.
 
 ## Common Pitfalls
 
-1. Summarising the plot instead of exploring themes, characterisation, or narrative structure.
+1. Summarising the [plot](/glossary/) instead of exploring themes, characterisation, or narrative structure.
 
 2. Using vague analytical terminology. Be specific about the technique (e.g., 'sibilance' not
    'sound effects').

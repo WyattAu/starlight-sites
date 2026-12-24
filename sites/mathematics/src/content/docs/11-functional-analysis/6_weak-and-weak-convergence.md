@@ -19,10 +19,10 @@ description: "A sequence in a normed space to (written Comprehensive educational
 
 ### 6.1 Weak Convergence
 
-A sequence ${x_n}$ in a normed space $X$ **converges weakly** to $x$ (written
+A [sequence](/glossary/) ${x_n}$ in a normed space $X$ **converges weakly** to $x$ (written
 $x_n \rightharpoonup x$) if $\varphi(x_n) \to \varphi(x)$ for every $\varphi \in X^*$.
 
-**Proposition 6.1.** If $x_n \to x$ in norm, then $x_n \rightharpoonup x$ (strong convergence
+**Proposition 6.1.** If $x_n \to x$ in norm, then $x_n \rightharpoonup x$ (strong [convergence](/glossary/)
 implies weak convergence).
 
 **Proposition 6.2.** If $x_n \rightharpoonup x$ is weakly convergent, then
@@ -43,7 +43,7 @@ $\varphi_n \overset{w^*}{\to} \varphi$) if $\varphi_n(x) \to \varphi(x)$ for eve
 **Theorem 6.5.** In $\ell^p$ ($1 < p < \infty$), $x_n \rightharpoonup x$ if and only if $x_n$ is
 bounded and $x_n(i) \to x(i)$ for each coordinate $i$.
 
-**Example.** In $\ell^2$, the standard basis vectors $e_n$ converge weakly to $0$ but not in norm:
+**Example.** In $\ell^2$, the standard [basis](/glossary/) vectors $e_n$ converge weakly to $0$ but not in norm:
 $\|e_n\| = 1$ for all $n$, but $\langle e_n, y\rangle = y_n \to 0$ for every $y \in \ell^2$.
 
 ### 6.4 Relationships Between Convergence Types
@@ -76,7 +76,7 @@ This is the weak lower semicontinuity of the norm.
 
 **Theorem 6.12 (Eberlein-Smulian).** In a Banach space, a set is weakly compact if and only if it
 is weakly sequentially compact. That is, $A \subseteq X$ is weakly compact iff every sequence in $A$
-has a weakly convergent subsequence with limit in $A$.
+has a weakly convergent subsequence with [limit](/glossary/) in $A$.
 
 **Theorem 6.13 (Kakutani).** A Banach space $X$ is reflexive if and only if the closed unit ball
 $B_X$ is weakly compact (equivalently, weakly sequentially compact).
@@ -97,7 +97,7 @@ $X$, then $T x_n \rightharpoonup T x$ in $Y$. That is, bounded linear operators 
 then $T x_n \to T x$ in norm. Compact operators map weakly convergent sequences to strongly
 convergent sequences.
 
-**Example.** In $L^2([0,1])$, the integral operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
+**Example.** In $L^2([0,1])$, the [integral](/glossary/) operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
 $K \in L^2([0,1]^2)$ is compact. If $f_n \rightharpoonup f$, then $T f_n \to T f$ in $L^2$.
 
 # **Example.** In $L^2([0,1])$, the integral operator $(Tf)(x) = \int_0^1 K(x, y) f(y)\, dy$ with
@@ -121,8 +121,8 @@ pointwise bounded as a family of functionals on $X^*$, and
 $\sup_n \|x_n\| = \sup_n \|(x_n)^{**}\| < \infty$. $\blacksquare$
 
 Note the proof's direction: weak convergence is convergence in the weak*
-topology of the canonical image of $X$ in $X^{**}$, and Banach–Steinhaus needs
-the *domain* complete; which $X^*$ is. The application of the theorem to $X$
+[topology](/glossary/) of the canonical image of $X$ in $X^{**}$, and Banach–Steinhaus needs
+the *[domain](/glossary/)* complete; which $X^*$ is. The application of the theorem to $X$
 itself is the interesting twist, and it is why completeness of $X$ is not needed
 for this proposition.
 
@@ -142,7 +142,7 @@ $$
 
 $\blacksquare$
 
-The inequality is the reason norm is not weakly continuous: weak convergence
+The [inequality](/glossary/) is the reason norm is not weakly continuous: weak convergence
 preserves nothing of the norm except that it cannot drop in the limit. The
 standard example $e_n \rightharpoonup 0$ in $\ell^2$ shows the drop: norms stay
 $1$ while the weak limit has norm $0$.
@@ -163,7 +163,7 @@ $$
 
 But weak convergence gives $\operatorname{Re}\varphi(x_m) \to \operatorname{Re}\varphi(x)$, so for all large $m \geq N$,
 $\operatorname{Re}\varphi(x_m) > c$; and since $C_N$ is *convex*, every convex
-combination $y$ of those tail elements satisfies
+[combination](/glossary/) $y$ of those tail elements satisfies
 $\operatorname{Re}\varphi(y) > c$ too. That contradicts
 $\operatorname{Re}\varphi(y) \leq c$ on $C_N$. So $x \in C_N$ for every $N$.
 
@@ -240,13 +240,13 @@ is not.
 **Application 1: Calculus of Variations.** Weak convergence is central to the direct method in the
 calculus of variations. To minimize a functional $I$ over a space $X$, one takes a minimizing
 sequence $x_n$ with $I(x_n) \to \inf I$. If $I$ is weakly lower semicontinuous and the sequence
-is bounded, weak compactness gives a convergent subsequence whose limit is the minimizer.
+is bounded, weak [compactness](/glossary/) gives a convergent subsequence whose limit is the minimizer.
 
 **Application 2: PDE Theory.** Weak solutions of PDEs are often obtained by constructing
 approximate solutions and extracting a weakly convergent subsequence. The existence theory for
 elliptic PDEs via the Lax-Milgram theorem relies on weak convergence in Hilbert spaces.
 
-**Application 3: Ergodic Theory.** Von Neumann's mean ergodic theorem states that if $T$ is a
+**Application 3: Ergodic Theory.** Von Neumann's [mean](/glossary/) ergodic theorem states that if $T$ is a
 unitary operator on a Hilbert space $H$, then $\frac{1}{n}\sum_{k=0}^{n-1} T^k x$ converges weakly
 to the projection of $x$ onto the subspace of $T$-invariant vectors.
 

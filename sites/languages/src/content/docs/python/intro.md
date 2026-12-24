@@ -46,7 +46,7 @@ systems programming.
 - **`pathlib`**, modern path handling; prefer over `os.path`
 - **`typing`**, type hints, `Optional`, `Union`, `Generic`, `Protocol`, `Callable`
 - **`dataclasses`**, `@dataclass` for boilerplate-free class definitions
-- **`asyncio`**, async/await, coroutines, event loops, `asyncio.gather`
+- **`asyncio`**, [async/await](/glossary/), [coroutines](/glossary/), event loops, `asyncio.gather`
 
 ### Best Practices
 

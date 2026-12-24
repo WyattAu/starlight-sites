@@ -24,7 +24,7 @@ categories:
 
 ## Computer Networking Practice Test, 30 Problems
 
-This practice test covers 30 problems across four major domains of computer networking: OSI Model and TCP/IP, Transport Protocols, Routing and DNS, and Network Security. Each problem tests conceptual understanding, protocol analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
+This practice test covers 30 problems across four major domains of computer networking: OSI Model and TCP/IP, Transport Protocols, Routing and DNS, and Network Security. Each problem tests conceptual understanding, [protocol](/glossary/) analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -48,7 +48,7 @@ This practice test covers 30 problems across four major domains of computer netw
 
 ### P1, Layer Identification
 
-At which OSI layer does a router operate?
+At which OSI layer does a [router](/glossary/) operate?
 
 | # | Option |
 | --- | --- |
@@ -72,7 +72,7 @@ When a host sends an HTTP request, in which order are the protocol headers added
 
 | # | Option |
 | --- | --- |
-| A | TCP → IP → Ethernet → HTTP |
+| A | TCP → IP → [Ethernet](/glossary/) → HTTP |
 | B | HTTP → TCP → IP → Ethernet |
 | C | Ethernet → IP → TCP → HTTP |
 | D | IP → TCP → HTTP → Ethernet |
@@ -80,7 +80,7 @@ When a host sends an HTTP request, in which order are the protocol headers added
 
 **Correct: B** (index 1)
 
-Data flows down the protocol stack. The application adds HTTP headers, the transport layer adds TCP headers, the network layer adds IP headers, and the data link layer adds Ethernet headers (and trailers). This is encapsulation, each layer wraps the data from the layer above.
+Data flows down the protocol stack. The application adds HTTP headers, the transport layer adds TCP headers, the network layer adds IP headers, and the data link layer adds Ethernet headers (and trailers). This is [encapsulation](/glossary/), each layer wraps the data from the layer above.
 
 `easy`1 mark
 
@@ -94,7 +94,7 @@ What is the Protocol Data Unit (PDU) at the Transport layer?
 | --- | --- |
 | A | Bit |
 | B | Frame |
-| C | Packet |
+| C | [Packet](/glossary/) |
 | D | Segment |
 | E | Datagram |
 
@@ -113,7 +113,7 @@ Which TCP/IP layer corresponds to OSI layers 5, 6, and 7?
 | # | Option |
 | --- | --- |
 | A | Link layer |
-| B | Internet layer |
+| B | [Internet](/glossary/) layer |
 | C | Transport layer |
 | D | Application layer |
 | E | Session layer |
@@ -140,7 +140,7 @@ A device receives a frame with a destination MAC address that is not in its forw
 
 **Correct: C** (index 2)
 
-When a switch receives a frame with an unknown destination MAC, it floods the frame out all ports except the source port. This is how switches learn MAC addresses, they observe the source MAC on incoming frames and build their forwarding table.
+When a [switch](/glossary/) receives a frame with an unknown destination MAC, it floods the frame out all ports except the source port. This is how switches learn MAC addresses, they observe the source MAC on incoming frames and build their forwarding table.
 
 `medium`1 mark
 
@@ -148,7 +148,7 @@ When a switch receives a frame with an unknown destination MAC, it floods the fr
 
 ### P6, ARP Purpose
 
-What is the primary purpose of ARP (Address Resolution Protocol)?
+What is the primary purpose of [ARP (Address Resolution Protocol)](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -180,7 +180,7 @@ A host has IP address 192.168.10.67 with subnet mask 255.255.255.192. How many u
 
 **Correct: A** (index 0)
 
-255.255.255.192 = /26 (26 network bits). Host bits = 32 - 26 = 6. Total addresses = 2^6 = 64. Usable hosts = 64 - 2 = 62 (subtract network address and broadcast address). The subnet is 192.168.10.64/26 with host range .65 to .126.
+255.255.255.192 = /26 (26 network bits). Host bits = 32 - 26 = 6. Total addresses = 2^6 = 64. Usable hosts = 64 - 2 = 62 (subtract network address and [broadcast](/glossary/) address). The subnet is 192.168.10.64/26 with host range .65 to .126.
 
 `medium`1 mark
 
@@ -188,7 +188,7 @@ A host has IP address 192.168.10.67 with subnet mask 255.255.255.192. How many u
 
 ### P8, IPv6 Address Size
 
-What is the size of an IPv6 address?
+What is the size of an [IPv6](/glossary/) address?
 
 | # | Option |
 | --- | --- |
@@ -200,7 +200,7 @@ What is the size of an IPv6 address?
 
 **Correct: C** (index 2)
 
-IPv6 addresses are 128 bits, written as eight groups of four hexadecimal digits separated by colons. This provides approximately 3.4 × 10^38 unique addresses, enough for every device on Earth. IPv4 addresses are only 32 bits (approximately 4.3 billion).
+IPv6 addresses are 128 bits, written as eight groups of four [hexadecimal](/glossary/) digits separated by colons. This provides approximately 3.4 × 10^38 unique addresses, enough for every device on Earth. [IPv4](/glossary/) addresses are only 32 bits (approximately 4.3 billion).
 
 `easy`1 mark
 
@@ -222,7 +222,7 @@ What is the correct sequence of the TCP three-way handshake?
 
 **Correct: A** (index 0)
 
-The TCP three-way handshake: (1) Client sends SYN (synchronise), (2) Server responds with SYN-ACK (synchronise-acknowledge), (3) Client sends ACK (acknowledge). After this, the connection is established and data can flow bidirectionally.
+The TCP three-way handshake: (1) Client sends SYN (synchronise), (2) [Server](/glossary/) responds with SYN-ACK (synchronise-acknowledge), (3) Client sends ACK (acknowledge). After this, the connection is established and data can flow bidirectionally.
 
 `easy`1 mark
 
@@ -372,7 +372,7 @@ HTTPS uses port 443. HTTP uses port 80. SSH uses port 22. SMTP uses port 25. DNS
 
 ### P17, Default Gateway Purpose
 
-What is the purpose of a default gateway?
+What is the purpose of a default [gateway](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -417,9 +417,9 @@ Which attribute does BGP use as the primary path selection criterion?
 | # | Option |
 | --- | --- |
 | A | Hop count |
-| B | Highest bandwidth |
+| B | Highest [bandwidth](/glossary/) |
 | C | AS-path length |
-| D | Lowest latency |
+| D | Lowest [latency](/glossary/) |
 | E | Round-trip time |
 
 **Correct: C** (index 2)
@@ -432,7 +432,7 @@ BGP primarily selects paths based on AS-path length, shorter paths are preferred
 
 ### P20, DNS Resolution Steps
 
-In order, what are the correct steps of a DNS lookup?
+In order, what are the correct steps of a [DNS lookup](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -504,7 +504,7 @@ What type of routing protocol is OSPF?
 
 **Correct: C** (index 2)
 
-OSPF (Open Shortest Path First) is a link-state routing protocol. Each router builds a complete topology map of the network and computes shortest paths using Dijkstra's algorithm. Distance-vector protocols (RIP) share routing tables with neighbours. BGP is path-vector.
+[OSPF (Open Shortest Path First)](/glossary/) is a link-state routing protocol. Each router builds a complete [topology](/glossary/) map of the network and computes shortest paths using Dijkstra's algorithm. Distance-vector protocols (RIP) share routing tables with neighbours. BGP is path-vector.
 
 `medium`1 mark
 
@@ -519,7 +519,7 @@ What does the TLS handshake accomplish?
 | # | Option |
 | --- | --- |
 | A | Assigns IP addresses to clients |
-| B | Establishes a secure channel with encryption, authentication, and integrity |
+| B | Establishes a secure channel with [encryption](/glossary/), [authentication](/glossary/), and integrity |
 | C | Routes packets through secure tunnels |
 | D | Compresses data for faster transmission |
 | E | Authenticates users via passwords |
@@ -574,7 +574,7 @@ Certificate verification: (1) The server presents its certificate, (2) The brows
 
 ### P27, Firewall Types
 
-Which firewall type inspects the actual content of network packets beyond headers?
+Which [firewall](/glossary/) type inspects the actual content of network packets beyond headers?
 
 | # | Option |
 | --- | --- |
@@ -586,7 +586,7 @@ Which firewall type inspects the actual content of network packets beyond header
 
 **Correct: C** (index 2)
 
-Packet-filtering firewalls inspect IP/TCP/UDP headers. Stateful firewalls track connection state. Application-layer firewalls (proxies) inspect the payload content, they can block specific HTTP requests, filter malware, and enforce application-level policies. Next-generation firewalls combine all three.
+Packet-filtering firewalls inspect IP/TCP/UDP headers. Stateful firewalls track connection state. Application-layer firewalls (proxies) inspect the [payload](/glossary/) content, they can block specific HTTP requests, filter malware, and enforce application-level policies. Next-generation firewalls combine all three.
 
 `medium`1 mark
 
@@ -622,7 +622,7 @@ What is a distributed denial-of-service (DDoS) attack?
 | B | Multiple compromised systems flooding a target with traffic to overwhelm it |
 | C | Intercepting communication between two parties |
 | D | Injecting malicious code into a web application |
-| E | Stealing credentials through phishing |
+| E | Stealing credentials through [phishing](/glossary/) |
 
 **Correct: B** (index 1)
 

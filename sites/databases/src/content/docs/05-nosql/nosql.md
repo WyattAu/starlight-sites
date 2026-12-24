@@ -20,13 +20,13 @@ categories:
 
 ## The CAP Theorem
 
-The CAP theorem, formalised by Gilbert and Lynch in 2002 based on Brewer's 2000 conjecture, states
+The [CAP theorem](/glossary/), formalised by Gilbert and Lynch in 2002 based on Brewer's 2000 conjecture, states
 that a distributed data store can provide at most two of three guarantees:
 
-- **Consistency (C):** every read receives the most recent write or an error
+- **[Consistency](/glossary/) (C):** every read receives the most recent write or an error
 - **Availability (A):** every request receives a non-error response (without guarantee about which
   data version)
-- **Partition Tolerance (P):** the system continues to operate despite arbitrary message loss or
+- **[Partition](/glossary/) Tolerance (P):** the system continues to operate despite arbitrary message loss or
   delay between nodes
 
 ### Why P Is Non-Negotiable
@@ -40,7 +40,7 @@ Degrades. Any distributed system must tolerate partitions, which means the real 
 
 | Category | Strategy                                                       | Example Systems                                             |
 | -------- | -------------------------------------------------------------- | ----------------------------------------------------------- |
-| CP       | Preserve consistency, sacrifice availability during partitions | PostgreSQL (sync replicas), HBase, Redis (with replication) |
+| CP       | Preserve consistency, sacrifice availability during partitions | PostgreSQL (sync replicas), HBase, Redis (with [replication](/glossary/)) |
 | AP       | Preserve availability, sacrifice consistency during partitions | MongoDB (default, w:1), Cassandra, DynamoDB, CouchDB, Riak  |
 
 </div>
@@ -59,7 +59,7 @@ $$
 $$
 
 This captures a nuance that CAP misses: even during normal operation (no partition), systems make
-Consistency-latency trade-offs. DynamoDB defaults to eventual consistency for low latency but can be
+Consistency-latency trade-offs. DynamoDB defaults to [eventual consistency](/glossary/) for low latency but can be
 Configured for strong consistency (higher latency). Cassandra defaults to eventual consistency but
 Supports tunable consistency per operation.
 
@@ -73,8 +73,8 @@ Consistency is not binary. There is a spectrum of consistency models, from stron
 | ------------------ | ----------------------------------------------------------------- | -------------------------------------- |
 | Linearizable       | Operations appear to execute atomically and in real-time order    | Single-node databases, ZooKeeper       |
 | Sequential         | Operations appear in some total order consistent with real time   | Google Spanner (external consistency)  |
-| Serializable       | Equivalent to some serial execution of transactions               | PostgreSQL SERIALIZABLE                |
-| Snapshot Isolation | Each transaction reads from a consistent snapshot                 | PostgreSQL REPEATABLE READ             |
+| [Serializable](/glossary/)       | Equivalent to some serial execution of transactions               | PostgreSQL SERIALIZABLE                |
+| Snapshot [Isolation](/glossary/) | Each [transaction](/glossary/) reads from a consistent snapshot                 | PostgreSQL [REPEATABLE READ](/glossary/)             |
 | Causal             | Causally related operations are seen by all nodes in order        | DynamoDB (with consistent reads)       |
 | Read-your-writes   | A reader always sees its own writes                               | Most systems with sticky sessions      |
 | Session            | Consistency within a single client session                        | MongoDB (read preference)              |
@@ -112,7 +112,7 @@ graph TB
 ## Document Stores
 
 Document stores model data as JSON/BSON documents. Each document is a self-contained unit with a
-Flexible schema -- documents within the same collection can have different fields.
+Flexible [schema](/glossary/) -- documents within the same collection can have different fields.
 
 ### MongoDB
 
@@ -162,9 +162,9 @@ db.orders.aggregate([
 
 ### Data Modeling in Document Stores
 
-Document stores encourage **denormalization**: embed related data within a document rather than
+Document stores encourage **[denormalization](/glossary/)**: embed related data within a document rather than
 Joining separate collections. The decision between embedding and referencing mirrors the
-Normalization vs denormalization trade-off:
+[Normalization](/glossary/) vs denormalization trade-off:
 
 **Embed when:**
 
@@ -215,12 +215,12 @@ Systems where conflicts are rare and resolution is straightforward.
 ## Key-Value Stores
 
 Key-value stores are the simplest NoSQL category: store a value under a key, retrieve it by key. No
-Queries, no secondary indexes (in the basic form), no joins. The value is opaque to the database --
+Queries, no secondary indexes (in the basic form), no joins. The value is opaque to the [database](/glossary/) --
 It can be a string, a serialized object, a JSON document, or binary data.
 
 ### Redis
 
-Redis is an in-memory key-value store with optional persistence. It is not just a simple key-value
+Redis is an in-memory [key-value store](/glossary/) with optional persistence. It is not just a simple key-value
 Store -- it supports a rich set of data structures and operations.
 
 #### Redis Data Structures
@@ -235,7 +235,7 @@ Store -- it supports a rich set of data structures and operations.
 | Sorted Sets | `ZADD``ZRANGE``ZRANK``ZSCORE`      | Leaderboards, ranges, priority queues       |
 | Hashes      | `HSET``HGET``HMSET``HGETALL`       | Object storage, session data                |
 | Bitmaps     | `SETBIT``GETBIT``BITCOUNT``BITOP`  | Feature flags, analytics                    |
-| HyperLogLog | `PFADD``PFCOUNT``PFMERGE`          | Cardinality estimation (unique visitors)    |
+| HyperLogLog | `PFADD``PFCOUNT``PFMERGE`          | [Cardinality](/glossary/) estimation (unique visitors)    |
 | Streams     | `XADD``XREAD``XREADGROUP``XACK`    | Event sourcing, message queues, time series |
 | Geospatial  | `GEOADD``GEORADIUS``GEOSEARCH`     | Location-based features                     |
 
@@ -262,13 +262,13 @@ appendfsync everysec   # fsync once per second (good balance)
 | --------- | -------------------------------------------------------- | ------------------------------------- |
 | RDB       | Compact files, fast restart, low overhead                | Data loss between snapshots (minutes) |
 | AOF       | Minimal data loss (1 second at most)                     | Larger files, slower restart          |
-| RDB + AOF | Best of both (AOF for durability, RDB for restart speed) | More disk usage, more complexity      |
+| RDB + AOF | Best of both (AOF for [durability](/glossary/), RDB for restart speed) | More disk usage, more complexity      |
 
 </div>
 
 #### Redis Clustering
 
-Redis Cluster provides horizontal partitioning (sharding) across multiple nodes:
+Redis Cluster provides horizontal partitioning ([sharding](/glossary/)) across multiple nodes:
 
 - **Hash slots:** 16,384 hash slots distributed across nodes
 - **Key hash:** `CRC16(key) % 16384` determines the slot
@@ -433,7 +433,7 @@ Relationships: social networks, fraud detection, recommendation engines, knowled
 
 ### Neo4j
 
-Neo4j is the most widely deployed graph database. It provides the Cypher query language for
+Neo4j is the most widely deployed [graph database](/glossary/). It provides the Cypher query language for
 Expressing graph patterns.
 
 ```cypher
@@ -464,7 +464,7 @@ RETURN p
 - Your queries involve multi-hop traversals (friends of friends of friends)
 - Relationships between entities are as important as the entities themselves
 - You need to compute graph algorithms (shortest path, centrality, community detection)
-- The join-heavy queries in a relational database become prohibitively slow
+- The [join](/glossary/)-heavy queries in a [relational database](/glossary/) become prohibitively slow
 
 **Do NOT use a graph database when:**
 
@@ -475,7 +475,7 @@ RETURN p
 :::
 
 :::tip
-Relational database for transactional data and a graph database for relationship-heavy queries. This
+Relational database for transactional data and a graph database for [relationship](/glossary/)-heavy queries. This
 is the **polyglot persistence** pattern: use the right tool for each part of the problem.
 
 ## Time Series Databases
@@ -614,12 +614,12 @@ Consistency levels explicitly based on your application's requirements.
 
 Designing a Cassandra table with many small partitions, or a MongoDB collection with frequent
 Inter-document references that require application-level joins, defeats the purpose of using NoSQL.
-Model around your access patterns, not your entity relationships.
+Model around your access patterns, not your [entity](/glossary/) relationships.
 
 ### Underestimating Operational Complexity
 
 Running a Redis cluster, a Cassandra ring, or a MongoDB replica set in production requires expertise
-in the specific database's failure modes, backup procedures, monitoring, and upgrade paths. Budget
+in the specific database's failure modes, [backup](/glossary/) procedures, monitoring, and upgrade paths. Budget
 for this expertise before adopting a new technology.
 
 ### Not Setting TTL on Cache Data
@@ -684,7 +684,7 @@ Resolution. They guarantee eventual consistency without requiring coordination.
 | ------------ | --------------------------- | ----------------------------------- |
 | G-Counter    | Increment                   | Take maximum                        |
 | PN-Counter   | Increment, Decrement        | Separate positive/negative counters |
-| G-Set        | Add                         | Union (set merge)                   |
+| G-Set        | Add                         | [Union](/glossary/) (set merge)                   |
 | OR-Set       | Add, Remove                 | Observed-remove (tombstone-based)   |
 | LWW-Register | Assign value with timestamp | Last-writer-wins                    |
 
@@ -790,7 +790,7 @@ Dynamo-style architecture.
 **DynamoDB Streams:**
 
 - Time-ordered sequence of item-level changes (insert, modify, delete)
-- Enables event-driven architectures (trigger Lambda on change)
+- Enables event-driven architectures ([trigger](/glossary/) Lambda on change)
 - 24-hour retention by default
 
 ### Elasticsearch as a NoSQL Database
@@ -832,7 +832,7 @@ GET /products/_search
 :::
 
 :::caution
-A search engine, not a primary data store. Use it as a secondary index alongside a relational
+A search engine, not a primary data store. Use it as a secondary [index](/glossary/) alongside a relational
 Database, not as a replacement for one.
 
 ## Benchmarking NoSQL Systems

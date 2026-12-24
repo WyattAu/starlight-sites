@@ -900,7 +900,7 @@ FULL OUTER JOIN Course ON Enrollment.courseID = Course.courseID;
 Within the same entity.
 
 sql
-SELECT e1.firstName AS employee, e2.firstName AS manager
+SELECT e1.firstName AS employee, e2.firstName AS [manager](/glossary/)
 FROM Employee e1
 INNER JOIN Employee e2 ON e1.managerID = e2.employeeID;
 
@@ -2166,7 +2166,7 @@ _If you get this wrong, revise: [Cascading Operations](#cascading-operations), [
   [Computer Science](https://alevel.wyattau.com/computer-science/computer-science/)
 - **DSE Programming and Databases:**
   [Programming and Databases](https://dse.wyattau.com/ict/3-programming-and-databases/)
-- **Computer Science Databases:**
+- **[Computer Science](/glossary/) Databases:**
   [Database Systems](https://computer-science.wyattau.com/)
 
 ## Cross-References

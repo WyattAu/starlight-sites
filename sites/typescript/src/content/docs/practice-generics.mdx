@@ -13,7 +13,7 @@ sidebar_position: 50
 **Problem:**
 Implement a generic `Stack<T>` class with `push`, `pop`, `peek`, and `isEmpty` methods.
 
-**Hint:** Use a type parameter `T` so the stack works with any type.
+**Hint:** Use a [type parameter](/glossary/) `T` so the stack works with any type.
 
 ```typescript
 class Stack<T> \{
@@ -53,7 +53,7 @@ strStack.push("hello");
 ## Exercise 2: Conditional Types
 
 **Problem:**
-Create a conditional type `IsString<T>` that resolves to `true` if `T` is a string, otherwise `false`.
+Create a [conditional type](/glossary/) `IsString<T>` that resolves to `true` if `T` is a string, otherwise `false`.
 
 **Hint:** Use `T extends string ? true : false`.
 
@@ -79,7 +79,7 @@ type Safe = NonNullable2<string | null | undefined>; // string
 **Problem:**
 Implement a `Readonly<T>` type manually and create a `DeepReadonly<T>` that works recursively.
 
-**Hint:** Use `{ readonly [K in keyof T]: T[K] }` for shallow and a conditional mapped type for deep.
+**Hint:** Use `{ readonly [K in keyof T]: T[K] }` for shallow and a conditional [mapped type](/glossary/) for deep.
 
 ```typescript
 type MyReadonly<T> = \{
@@ -113,7 +113,7 @@ type ReadonlyConfig = DeepReadonly<Config>;
 ## Exercise 4: Template Literal Types
 
 **Problem:**
-Create template literal types for CSS event names (`onClick`, `onFocus`) and route parameter extraction.
+Create [template literal types](/glossary/) for CSS event names (`onClick`, `onFocus`) and route parameter extraction.
 
 **Hint:** Use template literal patterns like ,  `on$\{Capitalize<E>\}` ,  and string inference.
 
@@ -144,7 +144,7 @@ type PostRoute = ExtractParams<"/users/:userId/posts/:postId">;
 **Problem:**
 Implement a type-safe event emitter where event names and payload types are constrained by a generic map.
 
-**Hint:** Use a generic constraint `Events extends Record<string, unknown[]>`.
+**Hint:** Use a [generic constraint](/glossary/) `Events extends Record<string, unknown[]>`.
 
 ```typescript
 type EventMap = Record<string, unknown[]>;
@@ -201,17 +201,17 @@ emitter.emit("purchase", 29.99, "item-7");
 
 **Why it matters:** Generics are essential for writing reusable, type-safe libraries and data structures.
 
-**The key insight:** Generic constraints (extends) let you require that type parameters have specific properties, this provides flexibility while maintaining type safety.
+**The key insight:** Generic constraints ([extends](/glossary/)) let you require that type parameters have specific properties, this provides flexibility while maintaining type safety.
 
 ## Common Mistakes
 
 **Using generics when union types suffice:** `function f<T>(x: T): T` is often overkill. If the function doesnt need to be generic, use a union type or overload instead. Generics add complexity, use them only when you need type-parameterised behavior.
 
-**Confusing generic constraints with inheritance:** `T extends Shape` means T must satisfy the Shape interface. It does not mean T inherits from Shape. Constraints narrow what types are acceptable.
+**Confusing generic constraints with inheritance:** `T extends Shape` means T must satisfy the Shape [interface](/glossary/). It does not mean T inherits from Shape. Constraints narrow what types are acceptable.
 
-**Not using default type parameters:** `interface Response<T = unknown>` lets you use Response without specifying T. Without defaults, every usage must provide all type parameters. Defaults make generic APIs easier to use.
+**Not using [default type parameters](/glossary/):** `interface Response<T = unknown>` lets you use Response without specifying T. Without defaults, every usage must provide all type parameters. Defaults make generic APIs easier to use.
 
 ## Cross-References
 
-- **[Site Home](../../):** Main landing page for typescript notes.
+- **[Site Home](../../):** Main landing page for [typescript](/glossary/) notes.
 - **Practice:** Practice problems for revision.

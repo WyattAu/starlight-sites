@@ -35,7 +35,7 @@ This section provides study materials and resources for geography. The Geography
 
 ## Key Topics
 
-- Core concepts and definitions
+- [Core](/glossary/) concepts and definitions
 - Worked examples with step-by-step solutions
 - Practice problems for self-assessment
 - Cross-references to related topics

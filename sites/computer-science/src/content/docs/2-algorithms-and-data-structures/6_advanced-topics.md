@@ -19,13 +19,13 @@ description: "The class of decision problems solvable in polynomial time by a de
 
 ## Intuition
 
-Computational complexity theory classifies problems by their inherent difficulty. P contains problems solvable in polynomial time, while NP contains those whose solutions can be verified in polynomial time. NP-complete problems are the hardest problems in NP, and if any one can be solved efficiently, all can. Polynomial-time reductions are the tool for proving NP-completeness: if problem A can be transformed into problem B efficiently, then B is at least as hard as A. The Cook-Levin theorem establishes SAT as the first NP-complete problem.
+Computational [complexity](/glossary/) theory classifies problems by their inherent difficulty. P contains problems solvable in polynomial time, while NP contains those whose solutions can be verified in polynomial time. [NP-complete](/glossary/) problems are the hardest problems in NP, and if any one can be solved efficiently, all can. Polynomial-time reductions are the tool for proving NP-completeness: if problem A can be transformed into problem B efficiently, then B is at least as hard as A. The Cook-Levin theorem establishes SAT as the first NP-complete problem.
 
 ### 6.1 NP-Completeness
 
 #### 6.1.1 P, NP, and NP-Completeness
 
-**P:** The class of decision problems solvable in polynomial time by a deterministic Turing machine.
+**P:** The [class](/glossary/) of decision problems solvable in polynomial time by a deterministic [Turing machine](/glossary/).
 
 **NP:** The class of decision problems solvable in polynomial time by a **non-deterministic** Turing
 Machine. Equivalently, problems whose "yes" instances have polynomial-time verifiable certificates.
@@ -39,7 +39,7 @@ Time.
 
 #### 6.1.2 Polynomial-Time Reductions
 
-A **polynomial-time reduction** from problem $A$ to problem $B$ is a polynomial-time algorithm that
+A **polynomial-time reduction** from problem $A$ to problem $B$ is a polynomial-time [algorithm](/glossary/) that
 Transforms instances of $A$ into instances of $B$ Preserving the answer.
 
 **Lemma 6.1.** If $A \leq_p B$ and $B \in P$ Then $A \in P$.
@@ -101,7 +101,7 @@ Reduce 3-SAT formula
 $\phi = (x_1 \vee \bar{x}_2 \vee x_3) \wedge (\bar{x}_1 \vee x_2 \vee x_3) \wedge (x_1 \vee x_2 \vee \bar{x}_3)$
 to a vertex cover instance.
 
-For each variable $x_i$ Create two vertices $x_i$ and $\bar{x}_i$ connected by an edge (the "literal edge").
+For each variable $x_i$ Create two vertices $x_i$ and $\bar{x}_i$ connected by an [edge](/glossary/) (the "literal edge").
 
 For each clause $C_j$ Create a triangle of 3 vertices $c_{j1}, c_{j2}, c_{j3}$.
 
@@ -230,7 +230,7 @@ decreases exponentially in $k$. $\blacksquare$
 
 #### 6.3.2 Randomised Select (Quickselect)
 
-**Problem.** Find the $k$-th smallest element in an unsorted array.
+**Problem.** Find the $k$-th smallest element in an unsorted [array](/glossary/).
 
 **Algorithm (Randomised Select):** Like quicksort, but recurse only into the partition containing
 the $k$-th element.
@@ -246,7 +246,7 @@ $T(n) = O(n)$ by induction. $\blacksquare$
 
 Find the 3rd smallest element in $[7, 2, 1, 6, 8, 5, 3, 4]$.
 
-Pivot = randomly chosen. Suppose pivot = 5 (index 5).
+Pivot = randomly chosen. Suppose pivot = 5 ([index](/glossary/) 5).
 
 Partition: $[7, 2, 1, 6, 8, 5, 3, 4] \to [2, 1, 3, 4, 5, 6, 8, 7]$.
 
@@ -314,7 +314,7 @@ expected number of collisions is $\sum_i \mathrm{E}[X_{iy}] \leq (n-1)/m$. $\bla
 
 #### 6.4.1 Aggregate Analysis
 
-**Example: Multi-pop Stack.** A stack supports push ($O(1)$) and multi-pop($k$) (pop $k$ elements,
+**Example: Multi-pop [Stack](/glossary/).** A stack supports push ($O(1)$) and multi-pop($k$) (pop $k$ elements,
 cost $\min(k, s)$ where $s$ is the stack size). Although a single multi-pop can cost $O(n)$ A
 sequence of $n$ push/multi-pop operations costs $O(n)$ total: each element is pushed once and popped
 at most once.
@@ -344,7 +344,7 @@ $\blacksquare$
 
 #### 6.4.3 Potential Method
 
-The **potential function** $\Phi$ maps data structure states to non-negative real numbers. The
+The **potential function** $\Phi$ maps [data structure](/glossary/) states to non-negative real numbers. The
 amortised cost of the $i$-th operation is $\hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})$.
 
 **Theorem 6.11.** If $\Phi(D_i) \geq 0$ for all $i$ Then
@@ -369,8 +369,8 @@ The amortised cost per increment is exactly 2, i.e., $O(1)$.
 <details>
 <summary>Worked Example: Splay Tree Amortised Analysis</summary>
 
-A splay tree is a BST where every access is followed by a **splay** operation that moves the
-accessed node to the root using rotations. Three types of rotations are used: zig (single rotation
+A splay [tree](/glossary/) is a BST where every access is followed by a **splay** operation that moves the
+accessed [node](/glossary/) to the root using rotations. Three types of rotations are used: zig (single rotation
 when parent is root), zig-zig (two rotations in the same direction), and zig-zag (two rotations in
 alternating directions).
 
@@ -400,7 +400,7 @@ $\blacksquare$
 ## Cross-References
 
 - [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithm design uses amortised analysis and potential methods beyond basic complexity.
-- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement dynamic programming.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Advanced topics include approximation algorithms and randomised algorithms that complement [dynamic programming](/glossary/).
 - [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Network flow and matching algorithms are advanced graph problems with practical applications.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

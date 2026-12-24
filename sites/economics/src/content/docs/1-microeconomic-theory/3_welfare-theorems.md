@@ -27,8 +27,8 @@ $(x_1, \dots, x_m)$ with $\sum_i x_i = \bar{\omega}$ (feasibility).
 allocation $(x_i')$ with $x_i' \succsim_i x_i^*$ for every $i$ and $x_i' \succ_i x_i^*$ for
 some $i$.
 
-**Definition.** A **competitive equilibrium** is a price vector $p \in \mathbb{R}^n_+$ and an
-allocation $(x_i^*)$ such that each $x_i^*$ maximises $u_i$ on the budget set
+**Definition.** A **[competitive equilibrium](/glossary/)** is a price vector $p \in \mathbb{R}^n_+$ and an
+allocation $(x_i^*)$ such that each $x_i^*$ maximises $u_i$ on the [budget set](/glossary/)
 ${x : p \cdot x \leq p \cdot \omega_i}$ and markets clear.
 
 ### 2. The First Welfare Theorem
@@ -73,7 +73,7 @@ maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i + T_i}$.
 $A = \{\sum_i y_i : y_i \succ_i x_i^*, \sum_i y_i \leq \bar{\omega}\}$ of allocations that make
 someone strictly better off (with others at least as well off) is, by convexity of preferences,
 a **convex** set; the feasible set $\{\bar{\omega}\}$ is a single point (convex); and; by
-Pareto efficiency; they do not intersect. By the **separating hyperplane theorem** for convex
+[Pareto efficiency](/glossary/); they do not intersect. By the **separating hyperplane theorem** for convex
 sets, there is a nonzero price vector $p^*$ and scalar $c$ with
 
 $$
@@ -128,7 +128,7 @@ hyperplane need not exist, and efficient allocations can be unreachable by any p
 
 - [The OLS estimator](/3-econometrics/ols-estimator/); the empirical machinery for testing
   which theorem's hypotheses a real market violates.
-- Production and general equilibrium (next in track); the firm's profit maximisation joins the
+- Production and [general equilibrium](/glossary/) (next in track); the firm's profit maximisation joins the
   consumer's, and the fixed-point machinery from the game-theory track returns for existence.
 
 ## Related in this track

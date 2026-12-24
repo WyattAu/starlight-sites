@@ -29,13 +29,13 @@ Materials are structured to build practical skills progressively. Every concept 
 ### What You'll Find
 
 - **Language-specific notes** for C++, Python, Java, and more
-- **Programming paradigms** covering procedural, object-oriented, and functional styles
+- **Programming paradigms** covering procedural, [object](/glossary/)-oriented, and functional styles
 - **Data structures and algorithms** implemented across multiple languages
 - **Software engineering principles** including design patterns and testing
 
 ### Credentials
 
-Wyatt develops resources across programming, computer science theory, and systems administration, providing the full-stack perspective that enhances programming materials. Content is informed by industry standards, open-source best practices, and academic CS curricula.
+Wyatt develops resources across programming, computer science theory, and systems administration, providing the full-[stack](/glossary/) perspective that enhances programming materials. Content is informed by industry standards, open-source best practices, and academic CS curricula.
 
 ## Related Sites
 
@@ -45,7 +45,7 @@ Wyatt develops resources across programming, computer science theory, and system
 
 ## Explore the Site
 
-Choose your language to find structured topic breakdowns. Each section progresses from syntax fundamentals to advanced idioms. Use the practice problems to develop your coding skills through hands-on experience.
+Choose your language to find structured topic breakdowns. Each section progresses from [syntax](/glossary/) fundamentals to advanced idioms. Use the practice problems to develop your coding skills through hands-on experience.
 
 Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full network of study resources.
 
@@ -57,7 +57,7 @@ This site provides comprehensive study materials covering:
 - Data structures
 - Algorithms
 - Design patterns
-- Concurrency
+- [Concurrency](/glossary/)
 
 ## How to Use These Notes
 
@@ -75,7 +75,7 @@ This site provides comprehensive study materials covering:
 
 ## Textbooks and References
 
-These notes are informed by standard university textbooks including SICP, Clean Code, Design Patterns. While the notes follow the general structure of these texts, they are not a substitute for reading the primary sources.
+These notes are informed by standard university textbooks including SICP, [Clean Code](/glossary/), Design Patterns. While the notes follow the general structure of these texts, they are not a substitute for reading the primary sources.
 
 ## Prerequisites
 

@@ -22,7 +22,7 @@ categories:
 
 ## Intuition
 
-**Name tags for commits:** References are like name tags stuck on specific commits, without them, commits are just anonymous blobs of data identified only by hash. References give you human-friendly names like `main`, `HEAD`and `v1.0` to navigate the commit graph.
+**Name tags for commits:** References are like name tags stuck on specific commits, without them, commits are just anonymous blobs of data identified only by hash. References give you human-friendly names like `main`, `HEAD`and `v1.0` to navigate the [commit](/glossary/) graph.
 
 **Why it matters:** Without references, you would need to remember 40-character SHA-1 hashes to do anything in Git. References make the history navigable and enable workflows like feature branches and releases.
 
@@ -56,7 +56,7 @@ Hash:
 
 ### Branches
 
-A **branch** is a reference that moves forward as you make commits. It is stored at
+A **[branch](/glossary/)** is a reference that moves forward as you make commits. It is stored at
 `.git/refs/heads/<branch-name>`.
 
 ```bash
@@ -154,7 +154,7 @@ the distinction between lightweight and annotated tags.
 
 ### Remote References
 
-Remote-tracking references are stored at `.git/refs/remotes/<remote>/<branch>` and represent the
+[Remote](/glossary/)-tracking references are stored at `.git/refs/remotes/<remote>/<branch>` and represent the
 State of branches on a remote repository as of the last `git fetch`. They are updated automatically
 by `git fetch` and `git pull`. But **never** by local commits.
 
@@ -176,11 +176,11 @@ $ git log HEAD..origin/main
 | Ref                | Location                | Purpose                                             |
 | ------------------ | ----------------------- | --------------------------------------------------- |
 | `HEAD`             | `.git/HEAD`             | Current branch/commit                               |
-| `MERGE_HEAD`       | `.git/MERGE_HEAD`       | Parent(s) being merged in (during a merge conflict) |
+| `MERGE_HEAD`       | `.git/MERGE_HEAD`       | Parent(s) being merged in (during a [merge](/glossary/) [conflict](/glossary/)) |
 | `CHERRY_PICK_HEAD` | `.git/CHERRY_PICK_HEAD` | Commit being cherry-picked                          |
 | `REVERT_HEAD`      | `.git/REVERT_HEAD`      | Commit being reverted                               |
 | `FETCH_HEAD`       | `.git/FETCH_HEAD`       | Last fetched refs (from `git fetch`)                |
-| `ORIG_HEAD`        | `.git/ORIG_HEAD`        | Previous value of HEAD before a rebase/reset        |
+| `ORIG_HEAD`        | `.git/ORIG_HEAD`        | Previous value of HEAD before a [rebase](/glossary/)/reset        |
 | `REBASE_HEAD`      | `.git/REBASE_HEAD`      | Current commit during interactive rebase            |
 
 </div>
@@ -226,7 +226,7 @@ References. The general form is:
 
 | Component | Meaning                                                       |
 | --------- | ------------------------------------------------------------- |
-| `src`     | The source ref (on the remote for fetch, local for push)      |
+| `src`     | The source ref (on the remote for fetch, local for [push](/glossary/))      |
 | `dst`     | The destination ref (local for fetch, on the remote for push) |
 | `+`       | Force update even if not fast-forward                         |
 | `:` alone | Delete the ref (push only)                                    |

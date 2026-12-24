@@ -43,9 +43,9 @@ categories:
 
 ## Why This Guide Exists
 
-Dart is a client-optimized language developed by Google. It is the language behind Flutter, Google's cross-platform UI framework for building applications for mobile, web, desktop, and embedded devices from a single codebase. Dart combines an easy-to-learn syntax with powerful features like null safety, sound typing, and AOT compilation.
+[Dart](/glossary/) is a client-optimized language developed by Google. It is the language behind Flutter, Google's cross-platform UI framework for building applications for mobile, web, desktop, and embedded devices from a single codebase. Dart combines an easy-to-learn syntax with powerful features like null safety, sound typing, and AOT compilation.
 
-This hub page maps every resource on this site. The learning path takes you from Dart's core language features through Flutter's widget system, state management, and cross-platform deployment, building a thorough understanding of how to build production-quality applications with Dart and Flutter.
+This hub page maps every resource on this site. The learning path takes you from Dart's core language features through Flutter's [widget](/glossary/) system, state management, and cross-platform deployment, building a thorough understanding of how to build production-quality applications with Dart and Flutter.
 
 ## Table of Contents
 
@@ -93,11 +93,11 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, final, const, late, and type inference
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, [final](/glossary/), [const](/glossary/), [late](/glossary/), and [type inference](/glossary/)
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, switch, for/while loops, and collections
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, named parameters, arrow functions, and closures
-- [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, inheritance, mixins, and abstract classes
-- [Collections](https://kotlin.wyattau.com/intermediate/collections/), List, Set, Map, and collection operators
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, [named parameters](/glossary/), arrow functions, and closures
+- [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, [inheritance](/glossary/), mixins, and abstract classes
+- [Collections](https://kotlin.wyattau.com/intermediate/collections/), [List](/glossary/), Set, Map, and collection operators
 
 ### Key Concepts
 
@@ -105,7 +105,7 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 **Named parameters**, Dart functions support named parameters with curly braces: `void greet({required String name, int age = 25})`. Named parameters improve readability at call sites and make optional parameters natural.
 
-**Mixins** enable code reuse without inheritance. A mixin defines methods and properties that can be mixed into classes. Use `with` to apply a mixin: `class MyWidget extends StatefulWidget with AnimationMixin`. Mixins solve the diamond problem that multiple inheritance creates.
+**Mixins** enable code reuse without inheritance. A [mixin](/glossary/) defines methods and properties that can be mixed into classes. Use `with` to apply a mixin: `class MyWidget extends StatefulWidget with AnimationMixin`. Mixins solve the diamond problem that multiple inheritance creates.
 
 ---
 
@@ -117,7 +117,7 @@ Dart's sound null safety ensures that non-nullable types can never contain null.
 
 - Nullable Types, the `?` operator, null-aware operators, and late variables
 - Sound Null Safety, how Dart's type system tracks nullability
-- Type Promotion, how the compiler narrows types based on null checks
+- [Type Promotion](/glossary/), how the compiler narrows types based on null checks
 - Null Safety Migration, migrating pre-null-safety code
 
 ### Key Concepts
@@ -126,18 +126,18 @@ Dart's sound null safety ensures that non-nullable types can never contain null.
 
 **Null-aware operators** provide concise null handling. `?.` (safe access), `??` (default value), `??=` (null-aware assignment), and `!` (assert non-null). These operators replace verbose null checks.
 
-**Late variables** are non-nullable variables initialized after declaration. Use `late String name;` when you cannot initialize the variable in the constructor but know it will be assigned before use. Late variables throw at runtime if accessed before initialization.
+**Late variables** are non-nullable variables initialized after declaration. Use `late String name;` when you cannot initialize the variable in the [constructor](/glossary/) but know it will be assigned before use. Late variables throw at runtime if accessed before initialization.
 
 ---
 
 ## Asynchronous Programming
 
-Dart provides built-in support for asynchronous programming with Futures, async/await, and Streams. These constructs enable non-blocking I/O, network requests, and real-time data processing.
+Dart provides built-in support for asynchronous programming with Futures, [async/await](/glossary/), and Streams. These constructs enable non-blocking I/O, network requests, and real-time data processing.
 
 ### Topic Notes
 
-- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), Future, async/await, and error handling
-- [Streams](https://java.wyattau.com/05-streams/streams-api/), Stream, StreamController, and stream operators
+- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), [Future](/glossary/), async/await, and error handling
+- [Streams](https://java.wyattau.com/05-streams/streams-api/), [Stream](/glossary/), [StreamController](/glossary/), and stream operators
 - Isolates, concurrent execution without shared memory
 - Async Patterns, parallel requests, debouncing, and throttling
 
@@ -147,7 +147,7 @@ Dart provides built-in support for asynchronous programming with Futures, async/
 
 **Streams** deliver asynchronous sequences of values. A Stream can be listened to with `.listen()`. Stream operators (`map`, `filter`, `transform`) process events. Streams are used for real-time data: WebSocket messages, sensor readings, and user input.
 
-**Isolates** provide concurrent execution without shared memory. Each isolate has its own memory and event loop. Communication between isolates uses message passing. Isolates prevent data races and enable parallel computation on multiple cores.
+**Isolates** provide concurrent execution without shared memory. Each [isolate](/glossary/) has its own memory and event loop. Communication between isolates uses message passing. Isolates prevent data races and enable parallel computation on multiple cores.
 
 ---
 
@@ -157,15 +157,15 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 
 ### Topic Notes
 
-- Flutter Basics, MaterialApp, Scaffold, runApp, and the widget tree
-- [Navigation](/09-flutter-fundamentals/navigation/), Navigator, named routes, and push/pop
+- Flutter Basics, [MaterialApp](/glossary/), Scaffold, runApp, and the [widget tree](/glossary/)
+- [Navigation](/09-flutter-fundamentals/navigation/), [Navigator](/glossary/), [named routes](/glossary/), and [push](/glossary/)/pop
 - [Platform Integration](/11-networking-and-data/platform-integration/), platform channels, plugins, and native code
 - [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), unit tests, widget tests, and integration tests
 - [Performance](https://alevel.wyattau.com/economics/macro/macroeconomic-performance/), DevTools, profiling, and optimization
 
 ### Key Concepts
 
-**The widget tree** is Flutter's core abstraction. Everything in Flutter is a widget, buttons, text, layouts, and even padding. Widgets are immutable and describe what the UI should look like for a given configuration. Flutter rebuilds the widget tree when state changes.
+**The widget tree** is Flutter's core abstraction. Everything in Flutter is a widget, buttons, text, layouts, and even [padding](/glossary/). Widgets are immutable and describe what the UI should look like for a given configuration. Flutter rebuilds the widget tree when state changes.
 
 **Hot reload** enables rapid iteration. Changes to the code are reflected in the running application without restarting. Hot reload preserves state, allowing you to see the effect of changes immediately.
 
@@ -175,14 +175,14 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 
 ## Widget System
 
-Flutter's widget system is the foundation of every UI. Widgets are divided into StatelessWidget (immutable, no state) and StatefulWidget (mutable, manages state). Understanding the widget lifecycle, layout system, and composition is essential for building Flutter applications.
+Flutter's widget system is the foundation of every UI. Widgets are divided into [StatelessWidget](/glossary/) (immutable, no state) and [StatefulWidget](/glossary/) (mutable, manages state). Understanding the widget lifecycle, layout system, and composition is essential for building Flutter applications.
 
 ### Topic Notes
 
 - StatelessWidget, creating, composing, and returning widgets
 - StatefulWidget, lifecycle, setState, and state management
-- Layout Widgets, Row, Column, Stack, and Flex
-- Common Widgets, Text, Image, Container, and Card
+- Layout Widgets, Row, [Column](/glossary/), [Stack](/glossary/), and [Flex](/glossary/)
+- Common Widgets, Text, Image, [Container](/glossary/), and Card
 - Custom Widgets, building reusable components and custom painters
 
 ### Key Concepts
@@ -201,18 +201,18 @@ State management is one of the most important architectural decisions in a Flutt
 
 ### Topic Notes
 
-- Provider, ChangeNotifier, ProxyProvider, and Consumer
-- Riverpod, Provider, StateProvider, and modern dependency injection
+- [Provider](/glossary/), [ChangeNotifier](/glossary/), ProxyProvider, and Consumer
+- [Riverpod](/glossary/), Provider, StateProvider, and modern dependency injection
 - [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), Business Logic Component, events, and streams
 - [Other Approaches](https://ib.wyattau.com/psychology/approaches/), GetX, MobX, and Redux
 
 ### Key Concepts
 
-**Provider** is the recommended approach for simple to moderate state management. It wraps InheritedWidget and provides dependency injection. Use `ChangeNotifierProvider` for mutable state and `Provider` for immutable values.
+**Provider** is the recommended approach for simple to moderate state management. It wraps [InheritedWidget](/glossary/) and provides dependency injection. Use `ChangeNotifierProvider` for mutable state and `Provider` for immutable values.
 
 **Riverpod** is a modern, compile-safe alternative to Provider. It removes the context dependency and supports multiple providers for the same type. Riverpod is recommended for new projects.
 
-**BLoC (Business Logic Component)** separates business logic from UI using streams. Events go in, state comes out. BLoC is verbose but explicit, making it suitable for large applications with complex state transitions.
+**[BLoC (Business Logic Component)](/glossary/)** separates business logic from UI using streams. Events go in, state comes out. BLoC is verbose but explicit, making it suitable for large applications with complex state transitions.
 
 ---
 

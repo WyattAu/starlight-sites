@@ -287,7 +287,7 @@ Access it before initialization, you get a runtime error. Use it when:
 
 ## Null Safety
 
-Dart's null safety (Dart 2.12+) is sound, the compiler guarantees that no `null` value reaches a
+Dart's [null safety](/glossary/) (Dart 2.12+) is sound, the compiler guarantees that no `null` value reaches a
 non-nullable variable at runtime.
 
 ### Nullable and Non-Nullable Types

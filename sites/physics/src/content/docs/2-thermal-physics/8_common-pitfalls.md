@@ -19,10 +19,10 @@ description: "- The microcanonical ensemble describes an isolated system with fi
 
 - **Confusing the microcanonical, canonical, and grand canonical ensembles.** The microcanonical
   ensemble describes an isolated system with fixed $E, V, N$. The canonical ensemble describes a
-  system in contact with a heat bath at fixed $T, V, N$. The grand canonical ensemble describes a
+  system in contact with a [heat](/glossary/) bath at fixed $T, V, N$. The grand canonical ensemble describes a
   system exchanging both energy and particles, at fixed $\mu, V, T$.
 
-- **Forgetting the $1/N!$ for indistinguishable particles.** Without this factor, entropy is not
+- **Forgetting the $1/N!$ for indistinguishable particles.** Without this factor, [entropy](/glossary/) is not
   extensive and the Gibbs paradox arises. This is essential for all quantum statistical mechanics.
 
 - **Applying the equipartition theorem to quantum systems.** At temperatures below the
@@ -59,7 +59,7 @@ vibrations.
 
 **Recognizing degeneracy.** The condition $n\lambda_{\mathrm{th}}^3 \ll 1$ must be checked before
 applying Maxwell-Boltzmann statistics. Here $\lambda_{\mathrm{th}} = h/\sqrt{2\pi m k_B T}$ is the
-thermal de Broglie wavelength. If this condition fails, quantum statistics are required.
+thermal [de Broglie wavelength](/glossary/). If this condition fails, quantum statistics are required.
 
 ### Worked Examples
 
@@ -101,7 +101,7 @@ is a key signature of a Fermi liquid. $\blacksquare$
   mixed partial derivatives of thermodynamic potentials. Neglecting them can lead to inconsistent
   thermodynamic cycles.
 
-- **Assuming reversible processes everywhere.** Real processes have irreversibilities (friction,
+- **Assuming reversible processes everywhere.** Real processes have irreversibilities ([friction](/glossary/),
   uncontrolled expansion, mixing). Entropy is not conserved in irreversible processes. Always
   compute $dS \geq \delta Q/T$.
 
@@ -130,7 +130,7 @@ is a key signature of a Fermi liquid. $\blacksquare$
   For water near $4^\circ$ C, $(\partial V/\partial T)_P = 0$ so $C_P = C_V$, which is unusual.
   Always verify the relation for the specific substance.
 - **Neglecting the chemical potential in open systems.** In grand canonical ensembles,
-  $\mu$ is fixed by the reservoir. For photon gases, $\mu = 0$ because photon number is not
+  $\mu$ is fixed by the reservoir. For [photon](/glossary/) gases, $\mu = 0$ because photon number is not
   conserved. For electrons, $\mu$ is determined by the density and temperature via the
   Fermi-Dirac distribution.
 
@@ -153,7 +153,7 @@ is a key signature of a Fermi liquid. $\blacksquare$
 - **Confusing thermodynamic and kinetic stability.** A system can be thermodynamically unstable
   (negative curvature of free energy) yet kinetically stable (metastable) due to energy barriers.
   Diamond at room temperature is metastable, it is kinetically stable but thermodynamically
-  unstable relative to graphite. The phase diagram shows equilibrium, not kinetics.
+  unstable relative to graphite. The phase diagram shows [equilibrium](/glossary/), not kinetics.
 
 - **Misapplying the Sackur-Tetrode equation.** The Sackur-Tetrode equation for the entropy of an
   ideal gas assumes translational degrees of freedom only. For diatomic gases, rotational and

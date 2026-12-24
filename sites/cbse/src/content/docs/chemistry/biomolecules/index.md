@@ -48,7 +48,7 @@ Biomolecules are organic molecules essential for life. This topic covers carbohy
 - Monosaccharides: glucose, fructose, galactose (cannot be hydrolyzed)
 - Disaccharides: sucrose, maltose, lactose (two monosaccharides linked)
 - Polysaccharides: starch, cellulose, glycogen (many monosaccharides)
-- Glycosidic bond: links monosaccharides (loss of water)
+- Glycosidic [bond](/glossary/): links monosaccharides (loss of water)
 - Proteins: polymers of amino acids linked by peptide bonds
 - Amino acids: contain $-\text{NH}_2$ and $-\text{COOH}$ groups
 - Peptide bond: $-\text{CO}-\text{NH}-$ (condensation of $-\text{COOH}$ and $-\text{NH}_2$)

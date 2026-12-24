@@ -95,7 +95,7 @@ If you are behind at any checkpoint, switch to the two-pass system immediately.
 For every multiple-choice question, apply elimination in this order:
 
 1. **Eliminate absurd answers**. Answers that are orders of magnitude wrong, negative when the
-   answer must be positive, or outside the valid range.
+   answer must be positive, or outside the valid [range](/glossary/).
 2. **Eliminate answers that violate a constraint**. If the question states "x > 0", remove any
    option where x ≤ 0.
 3. **Test boundary values**. Substitute 0, 1, or -1 into algebraic expressions to quickly identify
@@ -139,7 +139,7 @@ There is **no penalty for wrong answers** on the digital SAT. This means:
 | ------------------------------------------ | ------------------------------------------------------------- |
 | Can eliminate 0 options                    | Guess immediately, don"t waste time                          |
 | Can eliminate 1 option                     | Guess if under 30 seconds remaining, otherwise eliminate more |
-| Can eliminate 2 options                    | Always guess, 50% success rate                               |
+| Can eliminate 2 options                    | Always guess, 50% success [rate](/glossary/)                               |
 | Running out of time with 3+ questions left | Bubble answers for all remaining questions instantly          |
 
 </div>
@@ -148,8 +148,8 @@ There is **no penalty for wrong answers** on the digital SAT. This means:
 
 Student-produced response questions have no options to eliminate. Strategy:
 
-- If you have no idea, enter a reasonable estimate (e.g., for a geometry question, estimate the
-  area).
+- If you have no idea, enter a reasonable estimate (e.g., for a [geometry](/glossary/) question, estimate the
+  [area](/glossary/)).
 - Common answers tend to be integers or simple fractions, avoid extremely unusual decimals.
 - Never leave blank, there is no penalty.
 
@@ -166,7 +166,7 @@ Student-produced response questions have no options to eliminate. Strategy:
 
 ## Calculator Strategies
 
-The digital SAT provides a built-in Desmos graphing calculator for the entire Math section.
+The digital SAT provides a built-in Desmos graphing calculator for the entire [Math section](/glossary/).
 
 ### When to Use the Calculator
 
@@ -178,20 +178,20 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 | Checking a result you computed by hand              | Yes, quick verification                      |
 | Solving systems of equations                        | Yes, graph both equations, find intersection |
 | Finding roots of a quadratic                        | Yes, graph and identify x-intercepts         |
-| Statistical calculations (mean, standard deviation) | Yes, use Desmos stats tools                  |
+| Statistical calculations ([mean](/glossary/), [standard deviation](/glossary/)) | Yes, use Desmos stats tools                  |
 | Estimating an answer to check reasonableness        | Yes, plug in approximate values              |
 
 </div>
 
 ### Desmos Power Techniques
 
-1. **Graph equations to visualise**. For questions about intercepts, domain, or transformations,
+1. **Graph equations to visualise**. For questions about intercepts, [domain](/glossary/), or transformations,
    type the equation and inspect the graph.
 2. **Slider variables**. Type a parameter like `a` in an equation, and Desmos creates a slider you
    can drag to see how the graph changes.
 3. **Regression**. For data analysis questions, enter data points and use regression to find the
    best-fit line instantly.
-4. **Table mode**. For evaluating a function at multiple values, use the table feature instead of
+4. **Table [mode](/glossary/)**. For evaluating a [function](/glossary/) at multiple values, use the table feature instead of
    substituting manually.
 
 ### Calculator Mistakes to Avoid
@@ -218,9 +218,9 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 
 **Read 1, Skim for structure (30 seconds)**
 
-- Identify the main idea of each paragraph.
-- Note transition words (however, furthermore, in contrast).
-- Determine the author's purpose (argue, inform, entertain).
+- Identify the [main idea](/glossary/) of each paragraph.
+- Note [transition words](/glossary/) (however, furthermore, in contrast).
+- Determine the [author's purpose](/glossary/) (argue, inform, entertain).
 
 **Read 2, Read with the question in mind**
 
@@ -262,15 +262,15 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 
 ### The Big Six Grammar Rules (cover ~70% of Writing questions)
 
-1. **Subject-Verb Agreement**. The subject and verb must match in number. Watch for prepositional
+1. **[Subject-Verb Agreement](/glossary/)**. The subject and verb must match in number. Watch for prepositional
    phrases between them (e.g., "The box of chocolates **is** on the table").
 2. **Pronoun Agreement**. Pronouns must agree with their antecedents in number and gender. Watch
    for ambiguous references.
-3. **Modifier Placement**. Modifying phrases must be placed next to what they modify. "Walking down
+3. **[Modifier Placement](/glossary/)**. Modifying phrases must be placed next to what they modify. "Walking down
    the street, **the trees** were beautiful" is wrong, the trees weren't walking.
-4. **Parallel Structure**. Items in a list or comparison must follow the same grammatical form.
+4. **[Parallel Structure](/glossary/)**. Items in a list or comparison must follow the same grammatical form.
 5. **Tense Consistency**. Maintain consistent verb tense unless there is a clear reason to shift.
-6. **Comma Splices and Run-ons**. Two independent clauses need a conjunction, semicolon, or period
+6. **Comma Splices and Run-ons**. Two independent clauses need a conjunction, [semicolon](/glossary/), or period
    between them, not just a comma.
 
 ### Transition Word Quick Reference
@@ -393,7 +393,7 @@ Advanced SAT strategies are about working smarter, not harder. Elimination is li
 ### Example 1: Applying the Two-Pass System
 
 **Scenario:** You are on question 8 of 22 in a Math module, 14 minutes elapsed. The question
-involves a complex system of equations that you cannot solve quickly. **Approach:** Mark the
+involves a complex [system of equations](/glossary/) that you cannot solve quickly. **Approach:** Mark the
 question and move on. Question 8 should take under 95 seconds. Spending 3+ minutes here risks losing
 time on questions 9-22. Return to it on pass 2 with remaining time.
 

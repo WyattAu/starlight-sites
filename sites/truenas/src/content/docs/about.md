@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, TrueNAS
 
-Wyatt's Notes delivers thorough study materials for TrueNAS storage systems. These notes cover TrueNAS configuration, ZFS administration, storage pool management, and network-attached storage deployment, building the skills needed to manage enterprise and home storage solutions.
+Wyatt's Notes delivers thorough study materials for [TrueNAS](/glossary/) storage systems. These notes cover TrueNAS configuration, ZFS administration, storage pool management, and network-attached storage deployment, building the skills needed to manage enterprise and home storage solutions.
 
 ### Why Trust These Resources?
 
@@ -22,10 +22,10 @@ Materials emphasise the ZFS philosophy of data integrity and the practical admin
 ### What You'll Find
 
 - **Installation and setup** covering initial configuration and network setup
-- **ZFS concepts** with pools, datasets, snapshots, and replication
+- **ZFS concepts** with pools, datasets, snapshots, and [replication](/glossary/)
 - **Storage management** including RAID configurations and disk management
 - **Sharing protocols** covering SMB, NFS, and iSCSI
-- **Backup strategies** with replication, cloud sync, and local backups
+- **Backup strategies** with replication, [cloud sync](/glossary/), and local backups
 
 ### Credentials
 

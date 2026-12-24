@@ -19,7 +19,7 @@ description: 'The model defines seven layers of abstraction for network Communic
 
 ### 1.1 The OSI Reference Model
 
-The **Open Systems Interconnection (OSI)** model defines seven layers of abstraction for network
+The **Open Systems Interconnection (OSI)** model defines seven layers of [abstraction](/glossary/) for network
 Communication:
 
 <div class="table-wrap">
@@ -36,8 +36,8 @@ Communication:
 
 </div>
 
-**Encapsulation.** Each layer adds its own header (and possibly trailer) to the data from the layer
-Above, forming a **protocol data unit (PDU)**:
+**[Encapsulation](/glossary/).** Each layer adds its own header (and possibly trailer) to the data from the layer
+Above, forming a **[protocol](/glossary/) data unit (PDU)**:
 
 $$
 \mathrm{Data} \xrightarrow{+\mathrm{th} \mathrm{Segment} \xrightarrow{+\mathrm{nh} \mathrm{Packet} \xrightarrow{+\mathrm{fh}+ft} \mathrm{Frame} \xrightarrow{\mathrm{encode} \mathrm{Bits}}}}
@@ -78,7 +78,7 @@ Application layer in TCP/IP.
 | Standardisation       | ISO/IEC                                | IETF (RFCs)                         |
 | Adopted by            | Academic, government                   | The global Internet                 |
 | Protocol independence | Layer-independent protocols            | Protocols tightly coupled           |
-| Service interface     | Precisely defined (SAPs)               | Loosely defined                     |
+| Service [interface](/glossary/)     | Precisely defined (SAPs)               | Loosely defined                     |
 | Release               | 1984                                   | Developed 1970s, formalised 1980s   |
 
 </div>
@@ -94,7 +94,7 @@ Layer 2). The resulting data unit is named according to its layer:
 | ----------- | -------- | -------------------- | ------- | -------------- |
 | Application | Data     | Application-specific | None    | Variable       |
 | Transport   | Segment  | TCP/UDP header       | None    | 20--60 bytes   |
-| Network     | Packet   | IP header            | None    | 20--60 bytes   |
+| Network     | [Packet](/glossary/)   | IP header            | None    | 20--60 bytes   |
 | Data Link   | Frame    | MAC header           | FCS     | 14--18 + 4 B   |
 | Physical    | Bits     | None (encoding)      | None    | N/A            |
 
@@ -117,11 +117,11 @@ To the layer above. This process is the reverse of encapsulation.
 - **MTU and fragmentation:** The Maximum Transmission Unit (MTU) of Ethernet is 1500 bytes. IP packets exceeding the MTU must be fragmented (IPv4) or require path MTU discovery (IPv6).
 - **Port numbers:** Transport-layer protocols use 16-bit port numbers (0--65535). Well-known ports (0--1023) are reserved for standard services (HTTP: 80, HTTPS: 443, DNS: 53).
 - **Window size:** TCP uses a sliding window for flow control. The window size determines how many bytes can be sent before requiring an acknowledgement.
-- **Hop limit:** Each router decrements the IP TTL (Time to Live) field. When it reaches zero, the packet is discarded and an ICMP Time Exceeded message is sent back.
+- **Hop limit:** Each [router](/glossary/) decrements the IP TTL (Time to Live) field. When it reaches zero, the packet is discarded and an ICMP Time Exceeded message is sent back.
 
 ### 1.6 Common Pitfalls
 
-- **Confusing the OSI model with protocol stacks:** The OSI model is a conceptual framework. Real networks use the TCP/IP stack. Protocols do not always map cleanly to a single OSI layer.
+- **Confusing the OSI model with protocol stacks:** The OSI model is a conceptual framework. Real networks use the TCP/IP [stack](/glossary/). Protocols do not always map cleanly to a single OSI layer.
 - **Assuming all layers add overhead:** The Physical layer encodes bits without adding headers. Overhead accumulates only at layers 2--4.
 - **Ignoring encapsulation order:** Headers are added in the order Application $\to$ Transport $\to$ Network $\to$ Data Link. Removing them in the wrong order causes parsing errors.
 - **Overlooking the role of ARP:** ARP resolves IP addresses to MAC addresses at Layer 2 but is not part of the TCP/IP or OSI layer definitions, leading to confusion about where it belongs.
@@ -129,8 +129,8 @@ To the layer above. This process is the reverse of encapsulation.
 ### 1.7 Applications
 
 - **Network troubleshooting:** Understanding the layer model allows systematic diagnosis. Physical issues (cables, signal) are Layer 1; IP configuration errors are Layer 3; application bugs are Layer 7.
-- **Firewall design:** Firewalls operate at specific layers. Packet-filtering firewalls inspect Layers 3--4 (IP addresses, ports). Application-layer firewalls inspect Layer 7 content (HTTP headers, payload).
-- **VPN tunneling:** A VPN encapsulates Layer 3 packets inside Layer 4 (or Layer 2) protocols, effectively adding extra headers. Understanding encapsulation is essential for configuring and debugging VPNs.
+- **[Firewall](/glossary/) design:** Firewalls operate at specific layers. Packet-filtering firewalls inspect Layers 3--4 (IP addresses, ports). Application-layer firewalls inspect Layer 7 content (HTTP headers, payload).
+- **VPN tunneling:** A VPN encapsulates Layer 3 packets inside Layer 4 (or Layer 2) protocols, effectively adding extra headers. Understanding encapsulation is essential for configuring and [debugging](/glossary/) VPNs.
 - **Quality of Service (QoS):** QoS mechanisms tag packets at Layer 3 (DSCP/ToS fields) to prioritise traffic. Without understanding the layer model, QoS rules may be applied at the wrong level.
 
 ### 1.8 Worked Example: Packet Tracing

@@ -23,7 +23,7 @@ categories:
 
 **Tier: U (Undergraduate).** Builds on [The Real Number
 System](/3-real-analysis/the-real-number-system/). Everything later -
-continuity, differentiability, integration, and the whole of measure theory -
+[continuity](/glossary/), differentiability, [integration](/glossary/), and the whole of measure theory -
 is built by changing the words in this page's definitions while keeping the
 skeleton.
 
@@ -33,9 +33,9 @@ Attempt these from memory *before* reading. Getting them wrong is the point:
 the failure is what makes the rest stick.
 
 - Define what it means for $a_n \to L$, using only quantifiers.
-- Why is the limit unique?
-- Is every convergent sequence bounded? Is every bounded sequence convergent?
-- What is a Cauchy sequence, and does every Cauchy sequence in $\mathbb{Q}$
+- Why is the [limit](/glossary/) unique?
+- Is every convergent [sequence](/glossary/) bounded? Is every bounded sequence convergent?
+- What is a [Cauchy sequence](/glossary/), and does every Cauchy sequence in $\mathbb{Q}$
   converge?
 - State Bolzano–Weierstrass.
 
@@ -106,7 +106,7 @@ Each clause earns its place:
   "converges" infinitely often.
 - **$|a_n - L| < \varepsilon$**; the metric. Replacing this is how analysis is
   generalised: to $\mathbb{R}^k$ (Euclidean distance), to functions (sup norm),
-  and to measure theory (convergence in measure).
+  and to measure theory ([convergence](/glossary/) in measure).
 
 ## Uniqueness, and boundedness
 
@@ -128,7 +128,7 @@ a contradiction. $\blacksquare$
 convergent sequence is eventually inside *any* gap around its limit. It cannot
 be inside two disjoint gaps at once. This "two balls around distinct points are
 disjoint" move is the reason uniqueness holds in every metric space, and it is
-the reason it fails when the topology is not Hausdorff.
+the reason it fails when the [topology](/glossary/) is not Hausdorff.
 
 **Proposition 2.2.** Every convergent sequence is bounded.
 
@@ -169,9 +169,9 @@ So $|a_n - s| < \varepsilon$. $\blacksquare$
 **Why this theorem is the most important on the page.** Its proof uses
 *completeness*; the existence of suprema; and nothing else. That is the
 property separating $\mathbb{R}$ from $\mathbb{Q}$, and it is the engine behind
-every existence theorem in analysis: the intermediate value theorem, the
-extreme value theorem, Riemann integrability, and the convergence of Fourier
-series all trace back to it.
+every existence theorem in analysis: the [intermediate value theorem](/glossary/), the
+[extreme value theorem](/glossary/), Riemann integrability, and the convergence of Fourier
+[series](/glossary/) all trace back to it.
 
 **Counterexample.** In $\mathbb{Q}$, the sequence $a_n = (1 + 1/n)^n$ is
 increasing and bounded above (by 3, say), but its limit is $e \notin
@@ -209,7 +209,7 @@ $$
 
 **Why this matters.** A space in which Cauchy sequences converge is called
 *complete*. Completeness of $\mathbb{R}$ is what makes Newton's method, fixed
-point iteration, power series and the fundamental theorem of calculus work. In
+point iteration, power series and the [fundamental theorem of calculus](/glossary/) work. In
 functional analysis the same property defines a Banach space, and in that
 setting Picard iteration gives existence and uniqueness of solutions to ODEs.
 
@@ -229,7 +229,7 @@ The proof idea is a *bisection argument*: split a bounded interval in half, at
 least one half contains infinitely many terms, keep that half, and repeat. The
 midpoints converge; choosing one term from each nested interval gives a
 convergent subsequence. Bolzano–Weierstrass is used to prove Theorem 2.5, and
-it is the reason every continuous function on a closed bounded interval is
+it is the reason every continuous [function](/glossary/) on a closed bounded interval is
 bounded and attains its bounds.
 
 ## Counterexamples worth knowing by name
@@ -257,7 +257,7 @@ be constructed as a completion rather than assumed.
 | Pitfall | Why it happens | Fix |
 | ------- | -------------- | --- |
 | "Converges to $\varepsilon$" | Reading $\varepsilon$ as a target | $\varepsilon$ is the tolerance, chosen by the adversary; $N$ is yours |
-| Solving the inequality exactly | Believing the bound must be tight | Any overestimate that tends to 0 is fine |
+| Solving the [inequality](/glossary/) exactly | Believing the bound must be tight | Any overestimate that tends to 0 is fine |
 | Writing "$N$ depends on $n$" | Quantifier swap | $N$ may depend on $\varepsilon$, never on $n$ |
 | $|a_n - L| < \varepsilon$ for some $n$ | Forgetting "for all $n \ge N$" | The closeness must persist |
 | Assuming bounded implies convergent | $(-1)^n$ is the counterexample | Bounded + monotone is the theorem |
@@ -280,7 +280,7 @@ System](/3-real-analysis/the-real-number-system/) and [Series](/3-real-analysis/
    $\mathbb{R}$ did you use?
 5. Show that if every subsequence of $(a_n)$ has a further subsequence
    converging to $L$, then $a_n \to L$. *(This "subsequence of subsequence"
-   argument is used constantly in probability.)*
+   argument is used constantly in [probability](/glossary/).)*
 
 ## See Also
 

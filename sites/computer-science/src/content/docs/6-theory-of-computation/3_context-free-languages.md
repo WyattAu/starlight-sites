@@ -19,9 +19,9 @@ description: "Context-Free Languages: comprehensive educational content notes wi
 
 ## Intuition
 
-Context-free languages extend regular languages by adding **memory through a stack**. This enables matching nested structures: balanced parentheses, matching begin/end blocks in programming languages, and arithmetic expressions. A pushdown automaton is essentially a finite automaton with a stack, it can count, but only one thing at a time.
+Context-free languages extend regular languages by adding **memory through a [stack](/glossary/)**. This enables matching nested structures: balanced parentheses, matching begin/end blocks in programming languages, and arithmetic expressions. A pushdown [automaton](/glossary/) is essentially a finite automaton with a stack, it can count, but only one thing at a time.
 
-**CFG intuition:** A context-free grammar describes a language through recursive rules. The rule `S → aSb | ε` says "an S is an 'a', then another S, then a 'b', or nothing." This generates the language `{aⁿbⁿ : n ≥ 0}`equal numbers of a's and b's. The key property is that each rule has a single non-terminal on the left side, making the language "context-free", the rule applies regardless of surrounding symbols.
+**CFG intuition:** A [context-free grammar](/glossary/) describes a language through recursive rules. The rule `S → aSb | ε` says "an S is an 'a', then another S, then a 'b', or nothing." This generates the language `{aⁿbⁿ : n ≥ 0}`equal numbers of a's and b's. The key property is that each rule has a single non-terminal on the left side, making the language "context-free", the rule applies regardless of surrounding symbols.
 
 **CFL vs regular intuition:** Regular languages can't count or match (e.g., can't recognise `{aⁿbⁿ}`). CFLs can count to arbitrary depth using the stack. But CFLs can't count in two directions simultaneously (e.g., can't recognise `{aⁿbⁿcⁿ}`). Each level of the Chomsky hierarchy adds a specific kind of memory.
 
@@ -100,12 +100,12 @@ the target language. $\blacksquare$
 
 ### 3.2 Parse Trees and Ambiguity
 
-A **parse tree** (derivation tree) for a string $w$ according to grammar $G$ is a tree where:
+A **parse [tree](/glossary/)** (derivation tree) for a string $w$ according to grammar $G$ is a tree where:
 
 - The root is labelled $S$.
 - Internal nodes are labelled with variables.
 - Leaves are labelled with terminals (or $\varepsilon$).
-- Children of a node labelled $A$ are the symbols of the right-hand side of a production
+- Children of a [node](/glossary/) labelled $A$ are the symbols of the right-hand side of a production
   $A \to \alpha$ in left-to-right order.
 
 A CFG is **ambiguous** if some string in its language has two or more distinct parse trees
@@ -155,7 +155,7 @@ A CFG is in **Chomsky Normal Form (CNF)** if every production is of the form:
 
 **Theorem 3.1.** Every CFG has an equivalent CFG in Chomsky Normal Form.
 
-_Proof (conversion algorithm)._
+_Proof (conversion [algorithm](/glossary/))._
 
 1. Add a new start variable $S_0$ with rule $S_0 \to S$ (ensures $S$ does not appear on any right
    side if it generates $\varepsilon$).
@@ -372,7 +372,7 @@ each substring, and every possible split of that substring into two parts. By in
 Substring length, $T[i, j]$ contains exactly those variables that derive $w_i \cdots w_j$.
 $\blacksquare$
 
-**Time complexity.** The table has $O(n^2)$ entries. Each entry considers at most $n$ split points
+**Time [complexity](/glossary/).** The table has $O(n^2)$ entries. Each entry considers at most $n$ split points
 And checks all $|G|$ rules, giving $O(n^3 \cdot |G|)$ total time.
 
 <details>

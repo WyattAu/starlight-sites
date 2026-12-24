@@ -43,7 +43,7 @@ Appear.
 
 ### VS Code
 
-1. Install the Dart extension (dart-code.dart-code)
+1. Install the [Dart](/glossary/) extension (dart-code.dart-code)
 2. Install the Flutter extension (flutter.flutter-vs-code)
 3. Open a Dart file -- the extension auto-detects the SDK
 
@@ -114,7 +114,7 @@ get` to manage dependencies and `dart analyze` to catch issues early.
 ## Cross-References
 
 - [Introduction to Dart](/intro/) - Language overview
-- [Entry Point](/03-basics/entrypoint/) - The main() function
+- [Entry Point](/03-basics/entrypoint/) - The main() [function](/glossary/)
 - [Variables and Types](/03-basics/variables/) - Type system
 
 ---
@@ -133,7 +133,7 @@ URL: https://dart.wyattau.com/02-setup/installation/
 
 ## IDE choice
 
-My recommended IDE for Dart is modifying the text editor VSCode with Dart and Flutter extensions:
+My recommended IDE for [Dart](/glossary/) is modifying the text editor VSCode with Dart and Flutter extensions:
 
 - `dart-code.dart-code`
 - `dart-code.flutter`
@@ -289,7 +289,7 @@ Install VS Code, then add these extensions:
 | Extension        | ID                          | Purpose                                    |
 | ---------------- | --------------------------- | ------------------------------------------ |
 | Dart             | `dart-code.dart-code`       | Syntax, analysis, debugging, pub support   |
-| Flutter          | `dart-code.flutter`         | Widget editing, DevTools, emulator control |
+| Flutter          | `dart-code.flutter`         | [Widget](/glossary/) editing, DevTools, emulator control |
 | Flutter Snippets | `alexisvt.flutter-snippets` | Boilerplate code generation                |
 
 </div>
@@ -623,7 +623,7 @@ This can be find in `lib/main.dart` along with other source code.
 
 ## Overview
 
-Every Dart application starts at the `main()` function. This is the entry point
+Every [Dart](/glossary/) application starts at the `main()` [function](/glossary/). This is the entry point
 that the Dart VM or AOT compiler invokes when the program runs.
 
 ## Key Concepts
@@ -761,7 +761,7 @@ var text = "hello";
 var number = 22;
 ```
 
-Another way of implicit definition is declaring as `Object` class, since all types in Dart inherits
+Another way of implicit definition is declaring as `Object` [class](/glossary/), since all types in [Dart](/glossary/) inherits
 from the `Object` type, implicit definitions can be written as:
 
 ```dart
@@ -769,7 +769,7 @@ Object text = "hello";
 Object number = 22;
 ```
 
-One exception is that Flutter also allow dynamic typing, if a declarator `dynamic` is used, the
+One exception is that Flutter also allow [dynamic](/glossary/) typing, if a declarator `dynamic` is used, the
 Evaluation will happen at runtime:
 
 ```dart
@@ -786,7 +786,7 @@ dynamic number = 22;
 #### `final` specifier
 
 Variables with `final` specifier is instantiated once and will prevent mutation afterwards, The
-instantiation is performed when calling the constructor:
+instantiation is performed when calling the [constructor](/glossary/):
 
 ```dart
 class Foo extends StatelessWidget {
@@ -894,7 +894,7 @@ void main(){
 ```
 
 :::tip
-`var` with no nullability specifier >> `final late` >> `var?`. Also non const top-level variables
+`var` with no nullability specifier >> `final late` >> `var?`. Also non [const](/glossary/) top-level variables
 should be avoided.
 
 ## Data Types
@@ -969,7 +969,7 @@ Assignment. `1` and `0` are not allowed.
 
 Dart `enum` are non-inheritable classes that holds a fixed number of constant values. All `enum`
 Extends from the `Enum` class automatically when declared. Differ from enums in other languages like
-C++, Dart enums can hold fields, methods and const constructors. An example of enum:
+C++, Dart enums can hold fields, methods and const constructors. An example of [enum](/glossary/):
 
 <div className="godbolt-container">
  <iframe
@@ -1017,7 +1017,7 @@ var (lo, hi) = getBounds([3, 1, 4, 1, 5]);
 ```
 
 :::note
-Same fields are equal: `(1, "a') == (1, 'a')` is `true`. They are stack-allocated (when small) and
+Same fields are equal: `(1, "a') == (1, 'a')` is `true`. They are [stack](/glossary/)-allocated (when small) and
 cannot be extended.
 
 #### Functions
@@ -1245,7 +1245,7 @@ URL: https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/
 
 ## Class Fundamentals
 
-Dart is an **object-oriented language with single inheritance**. Every class implicitly extends
+[Dart](/glossary/) is an **object-oriented language with single [inheritance](/glossary/)**. Every [class](/glossary/) implicitly extends
 `Object`. Unlike Java, Dart has no interfaces as a separate construct, classes themselves serve as
 Interfaces.
 
@@ -1296,7 +1296,7 @@ class User {
 
 ### Constructor Variants
 
-Dart provides several constructor patterns:
+Dart provides several [constructor](/glossary/) patterns:
 
 ```dart
 import 'dart:math';
@@ -1342,7 +1342,7 @@ flowchart TD
 
 ### Constructor Initialization List
 
-The initializer list runs **before the constructor body** and can be used to:
+The initializer [list](/glossary/) runs **before the constructor body** and can be used to:
 
 1. Initialize `final` fields.
 2. Assert preconditions.
@@ -1429,7 +1429,7 @@ class Square extends Shape {
 
 ### Interfaces
 
-In Dart, **every class implicitly defines an interface**. Any class can `implement` another class's
+In Dart, **every class implicitly defines an [interface](/glossary/)**. Any class can `implement` another class's
 Interface without inheriting its implementation:
 
 ```dart
@@ -1474,7 +1474,7 @@ flowchart LR
 
 ## Mixins
 
-Mixins provide a way to **inject reusable code** into classes without using inheritance. A mixin is
+Mixins provide a way to **inject reusable code** into classes without using inheritance. A [mixin](/glossary/) is
 Declared with the `mixin` keyword and applied with `with`:
 
 ```dart
@@ -1616,9 +1616,9 @@ URL: https://dart.wyattau.com/05-async/async-and-futures/
 
 ## Why Async Matters in Dart
 
-Dart runs on a **single-threaded event loop** with an isolated memory model. Unlike languages with
+[Dart](/glossary/) runs on a **single-threaded event loop** with an isolated memory model. Unlike languages with
 Threads (Java, C++, Rust), Dart uses **event-driven concurrency**, the single thread processes
-Events from a queue, interleaving async operations without blocking.
+Events from a [queue](/glossary/), interleaving async operations without blocking.
 
 This design is fundamental to Flutter's architecture: the UI must remain responsive (60 fps) while
 Performing I/O (network requests, file reads, database queries). If any operation blocks the thread,
@@ -1640,7 +1640,7 @@ flowchart TD
 
 ## Futures
 
-A `Future<T>` represents a value that will be available at some point in the future, either a value
+A `Future<T>` represents a value that will be available at some point in the [future](/glossary/), either a value
 of type `T` or an error. It is Dart's equivalent of JavaScript's `Promise` or Rust's `Future`.
 
 ### Creating Futures
@@ -1675,7 +1675,7 @@ Future<void> fail() {
 
 ### async/await
 
-The `async`/`await` syntax is syntactic sugar for working with Futures. `async` marks a function as
+The `async`/`await` syntax is syntactic sugar for working with Futures. `async` marks a [function](/glossary/) as
 Asynchronous, and `await` suspends execution until the Future completes:
 
 ```dart
@@ -1860,7 +1860,7 @@ class EventBus {
 
 ## Isolates
 
-Dart's answer to threads. Each isolate has its own **memory heap and event loop**, there is no
+Dart's answer to threads. Each [isolate](/glossary/) has its own **memory heap and event loop**, there is no
 Shared state between isolates. Communication is via **message passing** (ports), similar to Erlang
 Processes or Rust's `mpsc` channels.
 
@@ -2001,7 +2001,7 @@ URL: https://dart.wyattau.com/06-collections/collections-deep-dive/
 
 ## Iterable Interface
 
-`Iterable<T>` is the root of Dart's collection hierarchy. Both `List<T>` and `Set<T>` implement it,
+`Iterable<T>` is the root of [Dart](/glossary/)'s collection hierarchy. Both `List<T>` and `Set<T>` implement it,
 And `Map<K,V>` implements it via its `entries` property. An `Iterable` is a **lazy sequence**, it
 Describes how to produce elements but does not materialize them until a terminal operation (like
 `toList()` or `forEach()`) forces evaluation.
@@ -2010,8 +2010,8 @@ Describes how to produce elements but does not materialize them until a terminal
 
 #### map()
 
-Returns a new lazy `Iterable` by applying a function to each element. The function is not executed
-until the iterable is consumed.
+Returns a new lazy `Iterable` by applying a [function](/glossary/) to each element. The function is not executed
+until the [iterable](/glossary/) is consumed.
 
 ```dart
 final names = ['alice', 'bob', 'charlie'];
@@ -2259,7 +2259,7 @@ list.setRange(1, 4, [10, 20, 30]); // [0, 10, 20, 30, 4, 5]
 list.replaceRange(2, 4, [99]); // [0, 10, 99, 4, 5]
 ```
 
-`sublist` allocates a new list. `getRange` does not, but the returned iterable holds a reference to
+`sublist` allocates a new [list](/glossary/). `getRange` does not, but the returned iterable holds a reference to
 the original list, so mutations to the original are visible through the range view.
 
 ### asMap()
@@ -2385,7 +2385,7 @@ final found = users.lookup(query); // Returns the actual object in the set
 
 ### HashSet vs LinkedHashSet vs SplayTreeSet
 
-The default `Set()` constructor returns a `LinkedHashSet`. Which preserves insertion order and
+The default `Set()` [constructor](/glossary/) returns a `LinkedHashSet`. Which preserves insertion order and
 Provides O(1) amortized operations.
 
 ```dart
@@ -2694,7 +2694,7 @@ Use `List.of(source)` (which copies) or spread into a `const` list.
 ### const Collections
 
 `const` collections are deeply immutable, canonicalized at compile time, and shared across the
-Entire isolate:
+Entire [isolate](/glossary/):
 
 ```dart
 const config = {"host': "localhost'', "port': 8080};
@@ -2713,7 +2713,7 @@ Runtime. Use it for configuration, lookup tables, and any data that is truly con
 | `const`               | No (canonicalized) | Immutable (compile-time)    | Yes          | True constants, config                                    |
 | `List.unmodifiable()` | No (view)          | Read-only (runtime)         | No           | API return values, defensive copies of internal state     |
 | `List.of()`           | Yes (copy)         | Mutable                     | No           | When you need a snapshot                                  |
-| `final list = [...]`  | No                 | Mutable, reference is final | No           | Local mutable collections with non-reassignable reference |
+| `final list = [...]`  | No                 | Mutable, reference is [final](/glossary/) | No           | Local mutable collections with non-reassignable reference |
 
 </div>
 
@@ -3061,12 +3061,12 @@ implementation, and key applications.
 
 ## Intuition
 
-Dart collections are built on three core types: List for ordered indexed access, Set for unique elements with fast membership checks, and Map for key-value lookups. All three implement the Iterable interface, which provides lazy transformation methods like map, where, and expand that process elements on demand without creating intermediate collections. The distinction between growable and fixed-length lists matters at the VM level -- fixed lists pre-allocate exactly the right size, while growable lists use amortized doubling. The operator== on List and Map checks identity, not structural equality, so you need ListEquality from package:collection for deep comparisons. Unmodifiable views are wrappers, not copies, so mutations to the source are visible through the view.
+Dart collections are built on three core types: List for ordered indexed access, Set for unique elements with fast membership checks, and Map for key-value lookups. All three implement the Iterable [interface](/glossary/), which provides lazy transformation methods like map, where, and expand that process elements on demand without creating intermediate collections. The distinction between growable and fixed-length lists matters at the VM level -- fixed lists pre-allocate exactly the right size, while growable lists use amortized doubling. The operator== on List and Map checks identity, not structural equality, so you need ListEquality from package:collection for deep comparisons. Unmodifiable views are wrappers, not copies, so mutations to the source are visible through the view.
 
 ## Cross-References
 
 - [Variables](/03-basics/variables/) -- List, Set, and Map literals
-- [Async and Futures](/05-async/async-and-futures/) -- Stream as an async collection
+- [Async and Futures](/05-async/async-and-futures/) -- [Stream](/glossary/) as an async collection
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- list and map pattern destructuring
 
 ## Dart3-Features
@@ -3087,13 +3087,13 @@ URL: https://dart.wyattau.com/07-dart3-features/class-modifiers/
 
 ## Overview of Class Modifiers
 
-Dart 3 introduces class modifiers, keywords that restrict how a class can be used by other
+[Dart](/glossary/) 3 introduces [class](/glossary/) modifiers, keywords that restrict how a class can be used by other
 Libraries. Before Dart 3, any class could be extended, implemented, or mixed in by any library. This
 was a design choice inherited from Smalltalk: maximum flexibility, minimum restriction.
 
 The problem: maximum flexibility is maximum liability. Library authors could not prevent misuse of
-their APIs. A class designed for inheritance could be `implement`-ed (losing all behavior). A class
-Designed as a pure interface could be `extend`-ed (coupling to implementation details). A class
+their APIs. A class designed for [inheritance](/glossary/) could be `implement`-ed (losing all behavior). A class
+Designed as a pure [interface](/glossary/) could be `extend`-ed (coupling to implementation details). A class
 Designed as a leaf could be subclassed (breaking invariants).
 
 Class modifiers solve this by giving library authors explicit control over the inheritance contract.
@@ -3103,7 +3103,7 @@ They are compile-time constraints, the compiler enforces them, not runtime check
 
 <div class="table-wrap">
 
-| Modifier      | Can be extended (outside lib) | Can be implemented (outside lib) | Can be used as mixin (outside lib) | Can be constructed     |
+| Modifier      | Can be extended (outside lib) | Can be implemented (outside lib) | Can be used as [mixin](/glossary/) (outside lib) | Can be constructed     |
 | ------------- | ----------------------------- | -------------------------------- | ---------------------------------- | ---------------------- |
 | (none)        | Yes                           | Yes                              | Yes                                | If not abstract        |
 | `sealed`      | No (same lib only)            | No (same lib only)               | No (same lib only)                 | No (implicit abstract) |
@@ -3495,7 +3495,7 @@ class Link extends Object with Hoverable {
 
 ### Restrictions on `mixin class`
 
-A `mixin class` cannot have a generative constructor that takes parameters (because mixins cannot
+A `mixin class` cannot have a generative [constructor](/glossary/) that takes parameters (because mixins cannot
 have parameterized constructors):
 
 ```dart
@@ -3680,7 +3680,7 @@ Here is the complete reference table for all class modifiers:
 - **Implements (outside)**: Can code in another library write `class X implements Y`?
 - **Mixin (outside)**: Can code in another library write `class X extends Object with Y`?
 - **Instantiate**: Can the class be instantiated (not abstract)?
-- **Abstract OK**: Can the modifier be applied to an abstract class?
+- **Abstract OK**: Can the modifier be applied to an [abstract class](/glossary/)?
 
 ## Migration from Unrestricted Classes
 
@@ -3946,7 +3946,7 @@ class Element extends Node {} // OK, same library
 class Text extends Node {} // OK, same library
 ```
 
-All `part` files belong to the same library, so sealed/base/interface/final restrictions do not
+All `part` files belong to the same library, so sealed/base/interface/[final](/glossary/) restrictions do not
 Apply between them.
 
 ### 9. `base` and Method Overriding
@@ -3984,7 +3984,7 @@ The only redundant combination is `abstract sealed`, `sealed` already implies `a
 
 ### 11. Enums and Modifiers
 
-Enums are implicitly `sealed`. You cannot apply other modifiers to an enum:
+Enums are implicitly `sealed`. You cannot apply other modifiers to an [enum](/glossary/):
 
 ```dart
 // Enums are already sealed
@@ -4060,7 +4060,7 @@ URL: https://dart.wyattau.com/07-dart3-features/pattern-matching/
 
 ## Pattern Matching Overview
 
-Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
+Pattern matching in [Dart](/glossary/) 3 is a compile-time mechanism for decomposing and inspecting values. A
 Pattern is a syntactic construct that describes the **shape** of a value, its type, its structure,
 And the relationships between its parts. When a value is tested against a pattern, the compiler
 either matches (the value conforms) or refutes (the value does not conform).
@@ -4076,7 +4076,7 @@ This distinction is foundational. Get this wrong and you will write code that cr
 
 **Irrefutable patterns** always match any value of the given type. The compiler enforces that the
 Value can never fail to match. These are allowed anywhere a pattern is accepted, variable
-Declarations, for-in loops, and function parameters.
+Declarations, for-in loops, and [function](/glossary/) parameters.
 
 ```dart
 // Irrefutable: any int matches "var x'
@@ -4146,7 +4146,7 @@ String describe(int value) => switch (value) {
 };
 ```
 
-Or-patterns are particularly useful with enum values where you want to group cases:
+Or-patterns are particularly useful with [enum](/glossary/) values where you want to group cases:
 
 ```dart
 enum HttpMethod { get, post, put, delete, patch, head, options }
@@ -4315,7 +4315,7 @@ Discrimination within nullable contexts.
 
 ### Null-Check Pattern (`?`)
 
-The null-check pattern matches only non-null values. It binds the value with a non-nullable type.
+The null-check pattern matches only non-null values. It binds the value with a [non-nullable type](/glossary/).
 
 ```dart
 String? maybeName;
@@ -4646,7 +4646,7 @@ switch (shape) {
 
 ## List Patterns
 
-List patterns match against list structure, they check length, element values, and types.
+[List](/glossary/) patterns match against list structure, they check length, element values, and types.
 
 ### Basic List Destructuring
 
@@ -4780,7 +4780,7 @@ if (maybeConfig case {'theme': String theme, 'debug': bool debug}?) {
 
 ## Record Patterns
 
-Records are Dart 3's new anonymous aggregate types. Record patterns destructure them by position or
+Records are Dart 3's new anonymous aggregate types. [Record](/glossary/) patterns destructure them by position or
 Name.
 
 ### Positional Record Destructuring
@@ -4841,7 +4841,7 @@ String describe(Object record) => switch (record) {
 ## Sealed Class Exhaustiveness
 
 Sealed classes and pattern matching are designed to work together. When you switch on a sealed
-Class, the compiler verifies that every subtype is handled.
+[Class](/glossary/), the compiler verifies that every subtype is handled.
 
 ### Exhaustive Switch on Sealed Types
 
@@ -4961,7 +4961,7 @@ the pattern matches. Variables bound by the pattern are available in the guard e
 
 ## For-in Patterns
 
-The for-in loop accepts a pattern in its variable declaration. Each element from the iterable is
+The for-in loop accepts a pattern in its variable declaration. Each element from the [iterable](/glossary/) is
 Matched against the pattern.
 
 ### Destructuring Records in a Loop
@@ -5259,8 +5259,8 @@ URL: https://dart.wyattau.com/07-dart3-features/sealed-classes/
 
 ## What Sealed Classes Are
 
-Sealed classes are a language-level constraint that restricts a class hierarchy to a known, finite
-Set of subtypes, all of which must be declared in the same library. They are Dart 3"s mechanism for
+Sealed classes are a language-level constraint that restricts a [class](/glossary/) hierarchy to a known, finite
+Set of subtypes, all of which must be declared in the same library. They are [Dart](/glossary/) 3"s mechanism for
 Implementing **algebraic data types (ADTs)**, specifically, sum types.
 
 ### The Systems Engineering Motivation
@@ -5275,7 +5275,7 @@ Before Dart 3, you had three options for modeling this:
 
 1. **Class hierarchies with `abstract class`**. No exhaustiveness checking, easy to forget a case.
 2. **Enums**. Exhaustive, but all variants share the same fields (no variant-specific data).
-3. **Ad-hoc tagged unions**. Use an enum field as a discriminator, with `switch` and `default`.
+3. **Ad-hoc tagged unions**. Use an [enum](/glossary/) field as a discriminator, with `switch` and `default`.
 
 All three are deficient. Sealed classes solve this by combining the expressiveness of class
 Hierarchies (each variant has its own fields) with the exhaustiveness of enums (the compiler knows
@@ -5432,7 +5432,7 @@ The difference between `extends` and `implements` for sealed subtypes:
 
 - `extends`: Inherits implementation (methods, fields). Is a subtype in both the type hierarchy and
   the sealed hierarchy.
-- `implements`: Does not inherit implementation. Only commits to the interface contract. Is still a
+- `implements`: Does not inherit implementation. Only commits to the [interface](/glossary/) contract. Is still a
   direct subtype of the sealed class for exhaustiveness.
 
 ### `enum` as Sealed Subtype
@@ -5730,10 +5730,10 @@ Use **sealed classes** when:
 - Each variant has a fundamentally different structure (Success has data, Error has message, Loading
   has nothing).
 - Each variant needs its own methods.
-- The type hierarchy is more complex than a flat list of values.
+- The type hierarchy is more complex than a flat [list](/glossary/) of values.
 
 **Enhanced enums in Dart 3 bridge the gap somewhat**, but they cannot have variant-specific fields.
-All enum values share the same constructor parameters.
+All enum values share the same [constructor](/glossary/) parameters.
 
 ## Real-World Patterns
 
@@ -5784,7 +5784,7 @@ void main() async {
 }
 ```
 
-**Why not use exceptions?** Exceptions are invisible in the type signature. A function
+**Why not use exceptions?** Exceptions are invisible in the type signature. A [function](/glossary/)
 `User fetchUser(int id)` does not tell you it can throw. A function
 `Result&lt;User&gt; fetchUser(int id)` makes the failure case explicit in the type. In systems
 Engineering, this is the difference between "trust the documentation" and "trust the compiler."
@@ -6259,7 +6259,7 @@ void render(Component c) => switch (c) {
 };
 ```
 
-The mixin application does not create a new sealed subtype, `Button` is the subtype, regardless of
+The [mixin](/glossary/) application does not create a new sealed subtype, `Button` is the subtype, regardless of
 Mixins.
 
 ### 8. Generic Sealed Classes with Covariance
@@ -6349,14 +6349,14 @@ implementation, and key applications.
 
 ## Intuition
 
-Sealed classes are like a locked menu at a restaurant -- you know exactly what dishes are available, and the waiter (compiler) will not let you order something that is not on the list. This is the power of exhaustive pattern matching: when you add a new dish (subtype), every waiter who handles the menu must update their notes (switch statements). The sealed class enforces this at compile time, not runtime, catching missing cases before they reach production. Think of it as the difference between a restaurant with a fixed menu (sealed) and a buffet where anything can appear (abstract class).
+Sealed classes are like a locked menu at a restaurant -- you know exactly what dishes are available, and the waiter (compiler) will not let you order something that is not on the list. This is the power of exhaustive pattern matching: when you add a new dish (subtype), every waiter who handles the menu must update their notes (switch statements). The sealed class enforces this at compile time, not runtime, catching missing cases before they reach production. Think of it as the difference between a restaurant with a fixed menu (sealed) and a buffet where anything can appear ([abstract class](/glossary/)).
 
 ## Worked Examples
 
 ## Cross-References
 
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted [inheritance](/glossary/) for algebraic data types.
 - [Error Handling](/error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
 
 ## Related in this track
@@ -6395,8 +6395,8 @@ Navigation.
 ### Imperative Navigation
 
 Imperative navigation is the model inherited from many traditional UI frameworks. The developer
-Explicitly tells the framework to "go to this screen now" by calling a function that mutates the
-Navigation stack:
+Explicitly tells the framework to "go to this screen now" by calling a [function](/glossary/) that mutates the
+Navigation [stack](/glossary/):
 
 ```dart
 Navigator.of(context).push(
@@ -6404,13 +6404,13 @@ Navigator.of(context).push(
 );
 ```
 
-The push call directly modifies the navigator"s internal stack. This is analogous to calling
+The [push](/glossary/) call directly modifies the [navigator](/glossary/)"s internal stack. This is analogous to calling
 `startActivity` on Android or presenting a view controller on iOS. The control flow is linear and
 Explicit: every transition is triggered by a discrete function call.
 
 The problems with imperative navigation become apparent as an app grows:
 
-- **Global mutable state**: The navigator's route stack is global state that any widget can modify,
+- **Global mutable state**: The navigator's [route](/glossary/) stack is global state that any [widget](/glossary/) can modify,
   making it difficult to reason about which part of the app caused a navigation event.
 - **No single source of truth**: The current screen is determined by a sequence of push/pop calls
   scattered throughout the codebase. There is no central declaration of "what screens exist" and
@@ -6424,7 +6424,7 @@ The problems with imperative navigation become apparent as an app grows:
 
 Declarative navigation treats the navigation state as a function of application state. Instead of
 Imperatively pushing and popping routes, you declare a mapping from app state (or URL-like location)
-To the widget tree that should be displayed:
+To the [widget tree](/glossary/) that should be displayed:
 
 ```dart
 final _router = GoRouter(
@@ -6453,7 +6453,7 @@ Link, or a redirect), the router reacts and rebuilds the widget tree accordingly
 Benefits of the declarative approach:
 
 - **Centralized route table**: Every route and its parameters are declared in one place.
-- **Deep linking is first-class**: A URL directly maps to a route, no manual push choreography
+- **Deep linking is first-[class](/glossary/)**: A URL directly maps to a route, no manual push choreography
   required.
 - **Predictable back-button behavior**: The router manages the navigation stack based on the
   declarative structure, so the back button always behaves consistently.
@@ -6526,12 +6526,12 @@ class DetailPage extends StatelessWidget {
 ```
 
 `Navigator.push()` adds a new route to the top of the navigation stack. `Navigator.pop()` removes
-the topmost route. Under the hood, `Navigator` maintains an ordered list of `Route` objects, the
+the topmost route. Under the hood, `Navigator` maintains an ordered [list](/glossary/) of `Route` objects, the
 **navigation stack**, and only the topmost route is visible.
 
 ### Passing Data to a Route
 
-Data is passed to a pushed route through its constructor:
+Data is passed to a pushed route through its [constructor](/glossary/):
 
 ```dart
 Navigator.of(context).push(
@@ -6585,7 +6585,7 @@ Navigation uses `Navigator.pushNamed()`:
 Navigator.of(context).pushNamed('/detail');
 ```
 
-Passing arguments to named routes requires the `arguments` parameter:
+Passing arguments to [named routes](/glossary/) requires the `arguments` parameter:
 
 ```dart
 Navigator.of(context).pushNamed(
@@ -6932,7 +6932,7 @@ Call in your codebase.
 
 ## Path Parameters
 
-Path parameters are dynamic segments in a URL path, denoted with a colon prefix. They allow a single
+Path parameters are [dynamic](/glossary/) segments in a URL path, denoted with a colon prefix. They allow a single
 Route definition to match multiple URLs with different values.
 
 ### Defining Path Parameters
@@ -7103,7 +7103,7 @@ final limit = double.tryParse(state.uri.queryParameters['limit'] ?? '10') ?? 10.
 
 GoRouter preserves query parameters when you navigate within the same route hierarchy. However, when
 Navigating to a completely different route, query parameters from the previous route are not carried
-over. If you need to persist filter state, store it in app-level state (e.g., a Riverpod provider or
+over. If you need to persist filter state, store it in app-level state (e.g., a [Riverpod](/glossary/) [provider](/glossary/) or
 BLoC) rather than relying on query parameters.
 
 ---
@@ -7783,7 +7783,7 @@ URL: https://dart.wyattau.com/09-flutter-fundamentals/widgets-and-lifecycle/
 
 Flutter's rendering model is declarative. You do not mutate a view object in place; you describe
 what the UI should look like for a given state, and the framework diffs that description against the
-Current tree and applies the minimal set of changes. A **widget** is the immutable data structure
+Current tree and applies the minimal set of changes. A **[widget](/glossary/)** is the immutable data structure
 that carries that description.
 
 A widget is a **blueprint**, not a visual element. When you write `const Text('hello')`. You have
@@ -7804,7 +7804,7 @@ The critical mental model:
 </div>
 
 When you call `setState()`. The framework marks the owning `Element` as dirty. On the next frame, The
-framework calls `build()` on that Element, which produces a **new** Widget tree. The framework Then
+framework calls `build()` on that Element, which produces a **new** [Widget tree](/glossary/). The framework Then
 reconciles the new widget tree against the old one at the Element level, reusing Elements where
 Possible and destroying/recreating them where the widget type or key changes.
 
@@ -7825,8 +7825,8 @@ Element tree (persistent across rebuilds, owns lifecycle)
 RenderObject tree (persistent, handles layout/paint/hit-test)
 ```
 
-The Widget tree exists only as a momentary configuration snapshot. The Element tree is the actual
-Persistent tree that the framework walks during layout and paint. The RenderObject tree is a subset
+The Widget tree exists only as a momentary configuration snapshot. The [Element tree](/glossary/) is the actual
+Persistent tree that the framework walks during layout and paint. The [RenderObject](/glossary/) tree is a subset
 of the Element tree (only elements that need layout/paint create RenderObjects; structural elements
 like `Column`, `Builder` or `InheritedWidget` do not).
 
@@ -7834,7 +7834,7 @@ like `Column`, `Builder` or `InheritedWidget` do not).
 
 ### StatelessWidget
 
-An immutable widget whose configuration is fully determined by its constructor arguments. It has no
+An immutable widget whose configuration is fully determined by its [constructor](/glossary/) arguments. It has no
 Mutable internal state. The framework calls `build(BuildContext)` once per configuration change.
 
 ```dart
@@ -7851,8 +7851,8 @@ class TemperatureDisplay extends StatelessWidget {
 ```
 
 Use `StatelessWidget` when the widget's output depends solely on its constructor arguments and data
-Obtained from ancestor widgets (via `BuildContext`E.g., `Theme.of(context)`). The build method
-should be a pure function of its inputs.
+Obtained from ancestor widgets (via `BuildContext`E.g., `Theme.of(context)`). The [build method](/glossary/)
+should be a pure [function](/glossary/) of its inputs.
 
 ### StatefulWidget
 
@@ -7886,7 +7886,7 @@ Already available as `widget`.
 ### InheritedWidget
 
 A widget that establishes a shared data scope accessible by all descendants. When the
-InheritedWidget rebuilds, the framework efficiently notifies only those descendants that registered
+[InheritedWidget](/glossary/) rebuilds, the framework efficiently notifies only those descendants that registered
 A dependency (via `context.dependOnInheritedWidgetOfExactType`).
 
 ```dart
@@ -7923,20 +7923,20 @@ Child in a `MultiChildRenderObjectElement`). You rarely implement `ProxyWidget` 
 
 ### PreferredSizeWidget
 
-An interface (`PreferredSizeWidget`) implemented by widgets like `AppBar` that communicate their
+An [interface](/glossary/) (`PreferredSizeWidget`) implemented by widgets like `AppBar` that communicate their
 Preferred size to parent widgets ( `Scaffold`). This allows `Scaffold` to reserve the Correct amount
 of space in the layout without the AppBar needing to measure itself during the layout Phase.
 
 ### const Widgets
 
-When a widget constructor is invoked with `const`. The Dart VM canonicalizes the instance at compile
+When a widget constructor is invoked with `const`. The [Dart](/glossary/) VM canonicalizes the instance at compile
 Time. Every `const SizedBox(height: 8)` in your codebase resolves to the **same object identity** in
 Memory. This means the framework can skip the entire `==` / `runtimeType` check during
 Reconciliation, it performs a pointer identity check, which is O(1) and branch-predictor friendly.
 
 ## 3. BuildContext
 
-`BuildContext` is not a class you instantiate. It is an **abstract interface** implemented by
+`BuildContext` is not a [class](/glossary/) you instantiate. It is an **abstract interface** implemented by
 `Element`. When you receive a `BuildContext` inside `build()`. You are holding a handle to the
 `Element` that owns the widget currently being built. This handle represents that element's position
 in the tree.
@@ -8023,7 +8023,7 @@ cannot prove equivalence via `==`).
 ### const Constructors for Optimization
 
 If you can construct a `StatelessWidget` with `const`. The framework can skip the reconciliation Step
-entirely when the same const instance appears in consecutive builds. This is because pointer
+entirely when the same [const](/glossary/) instance appears in consecutive builds. This is because pointer
 Identity (`identical(oldWidget, newWidget)`) is checked first, before any `runtimeType` or `==`
 Comparison.
 
@@ -8166,7 +8166,7 @@ When you call `setState()`. The following occurs:
 
 1. The callback is executed synchronously (state is mutated immediately).
 2. The framework calls `markNeedsBuild()` on the owning `Element`.
-3. `markNeedsBuild()` adds the element to the `_dirtyElements` list on `WidgetsBinding`.
+3. `markNeedsBuild()` adds the element to the `_dirtyElements` [list](/glossary/) on `WidgetsBinding`.
 4. `WidgetsBinding` schedules a frame via `SchedulerBinding.scheduleFrame()`.
 5. On the next frame, `buildScope` iterates over dirty elements in depth-first order and calls
    `rebuild()` on each.
@@ -8376,7 +8376,7 @@ If the key is not const (e.g., `ValueKey(dynamicValue)`), the constructor cannot
 
 | Widget       | Purpose                                                            | Key Properties                                               |
 | ------------ | ------------------------------------------------------------------ | ------------------------------------------------------------ |
-| `Container`  | Convenience box with padding, margin, decoration, constraints      | `padding``margin``decoration``constraints``alignment``color` |
+| `Container`  | Convenience box with [padding](/glossary/), margin, decoration, constraints      | `padding``margin``decoration``constraints``alignment``color` |
 | `Padding`    | Adds empty space inside a parent                                   | `padding` (EdgeInsets)                                       |
 | `Align`      | Aligns child within itself                                         | `alignment``widthFactor``heightFactor`                       |
 | `Center`     | Centers child (shorthand for `Align(alignment: Alignment.center)`) | `widthFactor``heightFactor`                                  |
@@ -8386,7 +8386,7 @@ If the key is not const (e.g., `ValueKey(dynamicValue)`), the constructor cannot
 | `Wrap`       | Flow layout (wraps to next line)                                   | `direction``spacing``runSpacing``alignment`                  |
 | `Stack`      | Overlapping children                                               | `alignment``fit``clipBehavior`                               |
 | `Positioned` | Positions child within `Stack`                                     | `top``right``bottom``left``width``height`                    |
-| `Row`        | Horizontal flex layout                                             | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
+| `Row`        | Horizontal [flex](/glossary/) layout                                             | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
 | `Column`     | Vertical flex layout                                               | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
 
 </div>
@@ -8439,7 +8439,7 @@ should shrink-wrap).
 ### Stack and Positioned
 
 `Stack` lays children on top of each other. `Positioned` children are placed at absolute offsets
-within the stack. Non-positioned children are laid out by the stack's `alignment` property.
+within the [stack](/glossary/). Non-positioned children are laid out by the stack's `alignment` property.
 `Positioned.fill()` is a convenience for `Positioned(top: 0, right: 0, bottom: 0, left: 0)`.
 
 ## 10. The Element Tree
@@ -8519,7 +8519,7 @@ rebuilds.
 
 As discussed in Section 3, storing `BuildContext` beyond the synchronous scope of a method is
 Unsafe. After `deactivate()`. The context is no longer valid. Always check `mounted` before using a
-Context captured in a closure or async continuation.
+Context captured in a [closure](/glossary/) or async continuation.
 
 ```dart
 void _handleAsync() async {
@@ -8531,7 +8531,7 @@ void _handleAsync() async {
 
 ### Calling setState After dispose
 
-This occurs most frequently with timers, animations, and stream subscriptions that outlive the
+This occurs most frequently with timers, animations, and [stream](/glossary/) subscriptions that outlive the
 Widget's lifetime. The fix is always one of:
 
 - Cancel the resource in `dispose()`.
@@ -8723,8 +8723,8 @@ implementation, and key applications.
 ## Cross-References
 
 - [State Management](/10-state-management/state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
-- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.
+- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to [route](/glossary/) management.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use [inheritance](/glossary/) and mixins to compose reusable UI components.
 
 ## State-Management
 
@@ -8744,7 +8744,7 @@ URL: https://dart.wyattau.com/10-state-management/state-management/
 
 ## What State Management Is
 
-Flutter renders UI by calling `build()` on widgets. The `build()` method returns a widget tree based
+Flutter renders UI by calling `build()` on widgets. The `build()` method returns a [widget](/glossary/) tree based
 on the current state. When state changes, `build()` must be called again to produce an updated tree.
 The problem is: where does the state live, how does it change, and how does the framework know to
 Rebuild?
@@ -8810,7 +8810,7 @@ The problems:
 ### How setState Works
 
 When you call `setState()`Flutter marks the `State` object's element as dirty. On the next frame,
-The framework calls `build()` on that element and reconciles the new widget tree with the old one.
+The framework calls `build()` on that element and reconciles the new [widget tree](/glossary/) with the old one.
 Only widgets whose configuration changes are updated in the render tree.
 
 ```dart
@@ -8977,8 +8977,8 @@ dependencies:
 
 ### ChangeNotifier and ChangeNotifierProvider
 
-`ChangeNotifier` is Dart's built-in observable class from `package:flutter/foundation.dart`. It
-Maintains a list of listeners and notifies them when `notifyListeners()` is called:
+`ChangeNotifier` is [Dart](/glossary/)'s built-in observable [class](/glossary/) from `package:flutter/foundation.dart`. It
+Maintains a [list](/glossary/) of listeners and notifies them when `notifyListeners()` is called:
 
 ```dart
 import 'package:flutter/foundation.dart';
@@ -9006,7 +9006,7 @@ class Counter extends ChangeNotifier {
 ```
 
 `ChangeNotifierProvider` creates the `ChangeNotifier`Makes it available to the subtree, and
-Automatically calls `dispose()` when the provider is removed from the tree:
+Automatically calls `dispose()` when the [provider](/glossary/) is removed from the tree:
 
 ```dart
 void main() {
@@ -9122,16 +9122,16 @@ MultiProvider(
    boilerplate.
 3. **Mutable state**, `ChangeNotifier` is mutable by default. Any code with a reference can mutate
    the state directly, bypassing any validation logic.
-4. **No dependency injection for non-ChangeNotifier types**, `Provider` works best with
+4. **No dependency injection for non-[ChangeNotifier](/glossary/) types**, `Provider` works best with
    `ChangeNotifier`. For plain objects, services, or repositories, you need separate provider types
    (`Provider`, `FutureProvider`, `StreamProvider`).
 5. **BuildContext dependency**, `context.read()` and `context.watch()` require `BuildContext` which
    means state access is tied to the widget tree. You cannot access state outside of widgets (e.g.,
-   in a domain service or route guard).
+   in a domain service or [route](/glossary/) guard).
 
 ## Riverpod
 
-Riverpod was created by the same author as Provider (Remi Rousselet) to address its fundamental
+[Riverpod](/glossary/) was created by the same author as Provider (Remi Rousselet) to address its fundamental
 Limitations. It removes the dependency on `BuildContext`Introduces immutable providers, supports
 Async out of the box, and provides code generation for less boilerplate.
 
@@ -9255,7 +9255,7 @@ final myWidgetProvider = Provider<void>((ref) {
 ### autoDispose
 
 Providers annotated with `autoDispose` are automatically disposed when no widget is watching them.
-This prevents memory leaks for providers that hold large resources (stream subscriptions, cached
+This prevents memory leaks for providers that hold large resources ([stream](/glossary/) subscriptions, cached
 Data):
 
 ```dart
@@ -9356,9 +9356,9 @@ test('fetches user', () async {
 
 ## BLoC
 
-The BLoC (Business Logic Component) pattern enforces a strict separation between the UI and business
+The [BLoC (Business Logic Component)](/glossary/) pattern enforces a strict separation between the UI and business
 Logic by using a unidirectional data flow: Events go in, States come out. The BLoC itself is a pure
-Function from event streams to state streams.
+[Function](/glossary/) from event streams to state streams.
 
 ```yaml
 dependencies:
@@ -9709,7 +9709,7 @@ Simple features, this overhead is not justified.
 
 <div class="table-wrap">
 
-| Factor              | setState         | InheritedWidget | Provider   | Riverpod            | BLoC              |
+| Factor              | setState         | [InheritedWidget](/glossary/) | Provider   | Riverpod            | BLoC              |
 | ------------------- | ---------------- | --------------- | ---------- | ------------------- | ----------------- |
 | Complexity          | Trivial          | Low             | Low        | Medium              | High              |
 | Learning curve      | None             | Low             | Low        | Medium              | High              |
@@ -10049,7 +10049,7 @@ State management is like the nervous system of a Flutter app -- it senses change
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and [inheritance](/glossary/) to encapsulate and expose application state.
 - [Async and Futures](/05-async/async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
 - [Widgets and Lifecycle](/09-flutter-fundamentals/widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.
 
@@ -10078,7 +10078,7 @@ This section covers computer networking fundamentals, from protocol layers to ne
 
 ## Study Approach
 
-Work through the Dart sections in order, starting with Async and Basics and building toward Async, Basics, Collections, Dart3 Features, Flutter Fundamentals, Networking And Data, Object Oriented, Setup, State Management and Testing, then check yourself with the practice problems for each topic.
+Work through the [Dart](/glossary/) sections in order, starting with Async and Basics and building toward Async, Basics, Collections, Dart3 Features, Flutter Fundamentals, Networking And Data, Object Oriented, Setup, State Management and Testing, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -10138,7 +10138,7 @@ Flutter provides a rich set of widgets and plugins, but some capabilities requir
 with the underlying operating system. The device's camera, GPS receiver, Bluetooth radio,
 Accelerometer, file system, biometric hardware, and notification system are all accessed through
 Native platform APIs (Android's Java/Kotlin APIs, iOS's Objective-C/Swift APIs). Flutter's sandbox
-Isolates Dart code from these native APIs, so a bridge mechanism is needed.
+Isolates [Dart](/glossary/) code from these native APIs, so a bridge mechanism is needed.
 
 **Platform channels** are the fundamental bridge between Dart and native code. They allow
 Bidirectional communication: Dart can invoke native methods and receive results, and native code can
@@ -10175,7 +10175,7 @@ Running on.
 
 ### Platform Class
 
-The `dart:io` `Platform` class provides static boolean properties:
+The `dart:io` `Platform` [class](/glossary/) provides static boolean properties:
 
 ```dart
 import 'dart:io';
@@ -10195,7 +10195,7 @@ if (Platform.isAndroid) {
 
 ### defaultTargetPlatform
 
-`defaultTargetPlatform` from `package:flutter/foundation.dart` returns a `TargetPlatform` enum. This
+`defaultTargetPlatform` from `package:flutter/foundation.dart` returns a `TargetPlatform` [enum](/glossary/). This
 is useful for choosing between Material and Cupertino widgets:
 
 ```dart
@@ -10231,7 +10231,7 @@ if (platform == TargetPlatform.iOS) {
 
 Platform checks are necessary for several reasons:
 
-- **UI conventions**: Material Design and Cupertino (iOS Human Interface Guidelines) have different
+- **UI conventions**: Material Design and Cupertino (iOS Human [Interface](/glossary/) Guidelines) have different
   patterns for navigation bars, dialogs, date pickers, and scroll physics.
 - **Feature availability**: Some APIs are only available on certain platforms. The camera plugin,
   for instance, does not work on desktop without a webcam. Biometric authentication works
@@ -10259,7 +10259,7 @@ if (kIsWeb) {
 }
 ```
 
-A cleaner pattern is to isolate platform-specific code into separate files using conditional
+A cleaner pattern is to [isolate](/glossary/) platform-specific code into separate files using conditional
 Imports:
 
 ```dart
@@ -10470,7 +10470,7 @@ desktop) or when the plugin registration is missing.
 ## EventChannel
 
 `EventChannel` is designed for streaming data from native to Dart. While `MethodChannel` follows a
-Request-response model, `EventChannel` establishes a continuous stream of events, similar to a Dart
+Request-response model, `EventChannel` establishes a continuous [stream](/glossary/) of events, similar to a Dart
 `Stream`.
 
 ### Setup (Dart Side)
@@ -10614,7 +10614,7 @@ class SensorStreamHandler: NSObject, FlutterStreamHandler {
 - **Sensor data**: Accelerometer, gyroscope, magnetometer.
 - **GPS location updates**: Continuous location tracking.
 - **Bluetooth scanning**: Discovering nearby devices.
-- **Notification listening**: Receiving push notification payloads.
+- **Notification listening**: Receiving [push](/glossary/) notification payloads.
 - **Battery state changes**: Monitoring charging status transitions.
 - **Network connectivity**: Real-time connectivity status changes.
 
@@ -10817,7 +10817,7 @@ class SearchApi {
 
 ### Generated Kotlin Code
 
-Pigeon generates an abstract class that you implement:
+Pigeon generates an [abstract class](/glossary/) that you implement:
 
 ```kotlin
 abstract class SearchApi {
@@ -10987,7 +10987,7 @@ setMethodCallHandler { call, result ->
 
 If you send many messages in rapid succession via `MethodChannel`. The platform channel does not
 Provide built-in backpressure. Each `invokeMethod` call creates a pending message. If the native
-Side cannot keep up, messages queue up in memory. For high-frequency data (sensor data, video
+Side cannot keep up, messages [queue](/glossary/) up in memory. For high-frequency data (sensor data, video
 Frames), use `EventChannel` instead, which is designed for streaming.
 
 ---
@@ -11355,7 +11355,7 @@ Forgetting to cancel `StreamSubscription` objects from `EventChannel` leads to:
   collection.
 - Native resource leaks: The native `onListen` handler registered listeners that are never cleaned
   up because `onCancel` is never called.
-- Duplicate streams: If the widget is rebuilt and creates a new subscription without cancelling the
+- Duplicate streams: If the [widget](/glossary/) is rebuilt and creates a new subscription without cancelling the
   old one, events are delivered multiple times.
 
 Always cancel in `dispose()`:
@@ -11506,8 +11506,8 @@ Something.
 
 | Type        | Scope                    | Speed      | What It Validates                               |
 | ----------- | ------------------------ | ---------- | ----------------------------------------------- |
-| Unit        | Single function or class | Millis     | Isolated logic correctness                      |
-| Widget      | Single Flutter widget    | 10-100ms   | Rendering, interaction, lifecycle               |
+| Unit        | Single [function](/glossary/) or [class](/glossary/) | Millis     | Isolated logic correctness                      |
+| [Widget](/glossary/)      | Single Flutter widget    | 10-100ms   | Rendering, interaction, lifecycle               |
 | Integration | Multiple units together  | 100-1000ms | Unit interactions, data flow across boundaries  |
 | End-to-End  | Full application flow    | Seconds    | User-visible behavior from launch to completion |
 
@@ -12019,8 +12019,8 @@ void main() {
 
 ### mockito
 
-`mockito` is the dominant mocking library in the Dart ecosystem. It uses code generation to create
-Mock classes that record calls and return configurable values.
+`mockito` is the dominant mocking library in the [Dart](/glossary/) ecosystem. It uses code generation to create
+Mock classes that [record](/glossary/) calls and return configurable values.
 
 ```yaml
 # pubspec.yaml
@@ -12082,7 +12082,7 @@ void main() {
 });
 ```
 
-`thenAnswer` receives the invocation as an argument, which allows dynamic responses:
+`thenAnswer` receives the invocation as an argument, which allows [dynamic](/glossary/) responses:
 
 ```dart
 when(repo.findById(any))
@@ -12218,7 +12218,7 @@ Larger projects where generated mocks provide stronger type guarantees and bette
 
 ### Testing Future-Returning Functions
 
-A test body can be `async`. The test runner `await`s the returned Future:
+A test body can be `async`. The test runner `await`s the returned [Future](/glossary/):
 
 ```dart
 test('fetches data from API', () async {
@@ -12231,7 +12231,7 @@ test('fetches data from API', () async {
 ```
 
 If the Future completes with an error and no `try/catch` wraps it, the test fails with the error
-Message and stack trace. This is correct behavior, the test framework catches the error for you:
+Message and [stack](/glossary/) trace. This is correct behavior, the test framework catches the error for you:
 
 ```dart
 test('propagates API errors', () async {
@@ -12250,7 +12250,7 @@ test('propagates API errors', () async {
 ### expectLater for Streams
 
 `expectLater` returns a Future that completes when the matcher is satisfied. This is essential for
-Testing streams because you cannot `await` a stream in a normal `expect`:
+Testing streams because you cannot `await` a [stream](/glossary/) in a normal `expect`:
 
 ```dart
 test('emits values in order', () {
@@ -12873,13 +12873,13 @@ implementation, and key applications.
 
 ## Intuition
 
-Testing is like a safety net under a trapeze artist -- you hope you never need it, but you cannot perform without it. Unit tests catch individual missteps, widget tests verify that the trapeze (widget tree) is properly rigged, and integration tests ensure the whole act (app flow) works end to end. Mocking with mockito creates stand-in performers who follow a script, letting you test in isolation. The Arrange-Act-Assert pattern is your rehearsal protocol: set up the stage, perform the move, check the landing. Property-based testing stress-tests the net itself by throwing random loads at it to find weak points.
+Testing is like a safety net under a trapeze artist -- you hope you never need it, but you cannot perform without it. Unit tests catch individual missteps, widget tests verify that the trapeze ([widget tree](/glossary/)) is properly rigged, and integration tests ensure the whole act (app flow) works end to end. Mocking with mockito creates stand-in performers who follow a script, letting you test in isolation. The Arrange-Act-Assert pattern is your rehearsal protocol: set up the stage, perform the move, check the landing. Property-based testing stress-tests the net itself by throwing random loads at it to find weak points.
 
 ## Worked Examples
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use [inheritance](/glossary/) and interfaces to simulate dependencies.
 - [Async and Futures](/05-async/async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
 - [Dependency Injection](/dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.
 
@@ -12892,19 +12892,19 @@ URL: https://dart.wyattau.com/about/
 
 ## About Wyatt's Notes, Dart
 
-Wyatt's Notes provides thorough study materials for Dart programming and Flutter development. These notes cover Dart's syntax, async patterns, widget system, and cross-platform mobile development, building the skills needed for production Flutter applications.
+Wyatt's Notes provides thorough study materials for [Dart](/glossary/) programming and Flutter development. These notes cover Dart's syntax, async patterns, [widget](/glossary/) system, and cross-platform mobile development, building the skills needed for production Flutter applications.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content developer with expertise in Dart and Flutter ecosystems. Content follows a structured progression from language fundamentals through Flutter's widget architecture to practical app development.
 
-Materials emphasise Dart's async/await model, null safety, and the widget composition pattern that defines Flutter development. Every concept includes practical examples and explains the cross-platform considerations that matter in production apps.
+Materials emphasise Dart's [async/await](/glossary/) model, null safety, and the widget composition pattern that defines Flutter development. Every concept includes practical examples and explains the cross-platform considerations that matter in production apps.
 
 ### What You'll Find
 
 - **Language fundamentals** covering types, functions, and control flow
 - **Async programming** with Futures, streams, and async/await
-- **Null safety** with sound null safety and late variables
+- **Null safety** with sound null safety and [late](/glossary/) variables
 - **Flutter basics** covering widgets, state management, and layouts
 - **Platform integration** for iOS, Android, web, and desktop
 
@@ -13018,7 +13018,7 @@ URL: https://dart.wyattau.com/best-practices/
 - Avoid usage of `dynamic` and `Object` declaration, always use `var` or explicit typing.
 - Follow the order of `const` >> `final` >> `var` with no nullability specifier >> `final late` >>
   `var?`.
-- Avoid non const top-level variables.
+- Avoid non [const](/glossary/) top-level variables.
 - Favor immutable data classes (with `freezed` or `equatable`).
 
 ### Typing
@@ -13042,13 +13042,13 @@ URL: https://dart.wyattau.com/best-practices/
 ### Error Handling
 
 - Catch specific exceptions (`on SomeException`), not just all `catch (e)`.
-- Use `rethrow` when needed to preserve stack traces.
+- Use `rethrow` when needed to preserve [stack](/glossary/) traces.
 
 ## Flutter Best Practices
 
 ### State Management
 
-- Prefer Provider, Riverpod, Bloc, or GetX over `setState`
+- Prefer [Provider](/glossary/), [Riverpod](/glossary/), Bloc, or GetX over `setState`
 - Avoid global state unless necessary (e.g., use scoped providers).
 - Follow BLoC/Cubit or MVVM patterns.
 - Keep UI (Widgets) and business logic (Models/Controllers) separate.
@@ -13077,12 +13077,12 @@ URL: https://dart.wyattau.com/best-practices/
 
 - Use `LayoutBuilder`, `MediaQuery` or `SafeArea`.
 - Test on multiple screen sizes (e.g., using `DevicePreview`).
-- Add semantic labels (`Semantics` widget), use `ExcludeSemantics` where needed.
-- Support dynamic text sizing (`TextScaler`).
+- Add semantic labels (`Semantics` [widget](/glossary/)), use `ExcludeSemantics` where needed.
+- Support [dynamic](/glossary/) text sizing (`TextScaler`).
 - Use `intl` package with ARB files or `flutter_localizations`.
 - Define a consistent `ThemeData` in `MaterialApp`.
 - Use `ThemeExtensions` for custom theming (Flutter 3+).
-- Use named routes with `go_router` for deep linking and simplified navigation.
+- Use [named routes](/glossary/) with `go_router` for deep linking and simplified navigation.
 
 ### Performance
 
@@ -13124,13 +13124,13 @@ URL: https://dart.wyattau.com/best-practices/
 
 **Why it matters:** Following best practices means fewer bugs, better performance, and more maintainable code. These patterns aren't arbitrary, they're solutions to real problems that have plagued developers for years.
 
-**The key insight:** The most important best practice is using null safety and avoiding `dynamic`these two choices prevent the majority of runtime errors in Dart and Flutter applications.
+**The key insight:** The most important best practice is using null safety and avoiding `dynamic`these two choices prevent the majority of runtime errors in [Dart](/glossary/) and Flutter applications.
 
 ## Common Pitfalls
 
 1. Neglecting to normalise database designs, leading to data redundancy and update anomalies.
 
-2. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+2. Misunderstanding the difference between a stack (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 3. Writing pseudocode that is too language-specific rather than using standard algorithmic
@@ -13173,7 +13173,7 @@ URL: https://dart.wyattau.com/code-generation/
 
 ## What is Code Generation
 
-Code generation in Dart is the process of automatically producing Dart source code from annotations,
+Code generation in [Dart](/glossary/) is the process of automatically producing Dart source code from annotations,
 Builders, and configuration at build time. It reduces boilerplate, eliminates human error in
 Repetitive code (serialization, equality, copyWith), and ensures consistency between models and
 their derived code.
@@ -13371,7 +13371,7 @@ class User with _$User {
 
 After running `dart run build_runner build`Freezed generates:
 
-- `_$User`the private implementation class
+- `_$User`the private implementation [class](/glossary/)
 - `copyWith()`returns a new instance with selected fields changed
 - `==` and `hashCode`deep equality based on all fields
 - `toString()`includes all field values
@@ -14328,8 +14328,8 @@ URL: https://dart.wyattau.com/dependency-injection/
 ## What is Dependency Injection
 
 Dependency Injection (DI) is a design pattern that implements **Inversion of Control (IoC)**:
-Instead of a class creating its own dependencies, they are provided from the outside. This decouples
-Consumers from concrete implementations and is fundamental to writing testable, maintainable Dart
+Instead of a [class](/glossary/) creating its own dependencies, they are provided from the outside. This decouples
+Consumers from concrete implementations and is fundamental to writing testable, maintainable [Dart](/glossary/)
 and Flutter code.
 
 ### Core Principles
@@ -14374,7 +14374,7 @@ class UserService {
 
 Dart and Flutter primarily use two DI approaches:
 
-- **Constructor Injection**: pass dependencies as constructor parameters (preferred)
+- **[Constructor](/glossary/) Injection**: pass dependencies as constructor parameters (preferred)
 - **Service Locator**: central registry where consumers look up dependencies at runtime
 
 The choice between them has significant implications for compile-time safety, testability, and code
@@ -14967,7 +14967,7 @@ abstract class RegisterModule {
 
 ## Riverpod as DI
 
-Riverpod is both a state management solution and a dependency injection framework. Providers serve
+[Riverpod](/glossary/) is both a state management solution and a dependency injection framework. Providers serve
 as dependency containers with compile-time safety.
 
 ### Providers as Dependency Containers
@@ -15401,7 +15401,7 @@ class OrderFactory {
 | Compile-time safety   | Full, missing deps are compile errors      | None, errors at runtime               | Full, missing providers are compile errors       |
 | Testability           | Excellent, pass mocks directly             | Good, must configure locator per test | Excellent, override providers in ProviderScope   |
 | Boilerplate           | Moderate, thread deps through constructors | Low, register once, get anywhere      | Moderate, declare providers, use ref             |
-| Lazy initialization   | Manual                                      | Built-in (lazy singleton)              | Built-in (provider evaluated on first watch/read) |
+| Lazy initialization   | Manual                                      | Built-in (lazy singleton)              | Built-in ([provider](/glossary/) evaluated on first watch/read) |
 | Scoping               | Manual                                      | Manual                                 | Built-in (ProviderScope, nested scopes)           |
 | Dependency visibility | Explicit in constructor signature           | Hidden, read source to discover       | Visible in provider declaration                   |
 | Lifecycle management  | Manual                                      | Singleton/factory/lazy singleton       | Auto-disposed, keepAlive                          |
@@ -15553,7 +15553,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Dependency injection is like ordering food delivery instead of cooking -- you specify what you want (interface), the kitchen (provider) prepares it, and you do not need to know the recipe (implementation). Constructor injection is the transparent kitchen: you see exactly what ingredients go in. GetIt is the mystery box: you ask for a dish by name and trust the kitchen to deliver. Riverpod is the smart kitchen: it knows what ingredients you need, prepares them lazily, and cleans up when you are done eating. The key insight is that DI is not about frameworks -- it is about making dependencies explicit, visible, and replaceable.
+Dependency injection is like ordering food delivery instead of cooking -- you specify what you want ([interface](/glossary/)), the kitchen (provider) prepares it, and you do not need to know the recipe (implementation). Constructor injection is the transparent kitchen: you see exactly what ingredients go in. GetIt is the mystery box: you ask for a dish by name and trust the kitchen to deliver. Riverpod is the smart kitchen: it knows what ingredients you need, prepares them lazily, and cleans up when you are done eating. The key insight is that DI is not about frameworks -- it is about making dependencies explicit, visible, and replaceable.
 
 ## Worked Examples
 
@@ -15586,7 +15586,7 @@ URL: https://dart.wyattau.com/error-handling/
 
 ## Exception vs Error Hierarchy
 
-Dart draws a sharp line between two families of throwable objects: `Exception` and `Error`. This is
+[Dart](/glossary/) draws a sharp line between two families of throwable objects: `Exception` and `Error`. This is
 not a stylistic preference, it is a semantic contract. `Exception` means "something went wrong at
 Runtime that a caller might reasonably recover from." `Error` means "the program has entered a state
 that indicates a programming bug, and recovery is not safe."
@@ -15622,7 +15622,7 @@ Object
   encountered. A file does not exist. A network request timed out. JSON failed to parse. The caller
   can catch this, log it, show a user-facing message, retry, or fall back to a default value.
 - **`Error`**, The program is in a state that should never exist if the code were correct. A null
-  dereference where null safety should have prevented it. A stack overflow from infinite recursion.
+  dereference where null safety should have prevented it. A [stack](/glossary/) overflow from infinite recursion.
   An out-of-memory condition. Catching these is dangerous because the program"s internal state is
   unknown and possibly corrupted.
 
@@ -15775,7 +15775,7 @@ Failures (unrecoverable).
 
 ### Extending Exception
 
-`Exception` is an interface in Dart, any class can implement it. The canonical approach is to
+`Exception` is an [interface](/glossary/) in Dart, any [class](/glossary/) can implement it. The canonical approach is to
 Extend `Exception` (or a more specific base) and provide structured context.
 
 ```dart
@@ -16004,7 +16004,7 @@ A Dart stack trace frame has the format:
 
 ### Uncaught Async Errors
 
-In synchronous code, an uncaught exception crashes the isolate. In async code, the behavior depends
+In synchronous code, an uncaught exception crashes the [isolate](/glossary/). In async code, the behavior depends
 on whether the `Future` has an error handler attached:
 
 ```dart
@@ -16026,7 +16026,7 @@ void main() {
 
 ### Future.error()
 
-Creates a Future that completes with an error:
+Creates a [Future](/glossary/) that completes with an error:
 
 ```dart
 Future<int> failAfterParse(String input) {
@@ -16110,7 +16110,7 @@ is why you must either:
 
 ### Errors as Stream Events
 
-In the `Stream` contract, errors are **first-class events**, they are not exceptions. A stream can
+In the `Stream` contract, errors are **first-class events**, they are not exceptions. A [stream](/glossary/) can
 Deliver multiple errors interleaved with data events. An error event does not terminate a broadcast
 Stream (but it does terminate a single-subscription stream unless handled).
 
@@ -16196,7 +16196,7 @@ If a user enters an invalid email, that is not exceptional; it is an expected va
 Using exceptions for control flow has several problems:
 
 1. **Performance**. Throwing and catching involves stack trace capture, which is expensive.
-2. **Opacity**. You cannot tell from the return type that a function might fail. The caller must
+2. **Opacity**. You cannot tell from the return type that a [function](/glossary/) might fail. The caller must
    read documentation or source code.
 3. **Incomposability**. Exceptions bypass the return value, making it impossible to chain
    operations without `try/catch` blocks everywhere.
@@ -16327,7 +16327,7 @@ Alternative with similar capabilities.
 
 ### ErrorWidget
 
-Flutter replaces any widget that throws during `build()` with a default red error screen. You can
+Flutter replaces any [widget](/glossary/) that throws during `build()` with a default red error screen. You can
 Override this globally:
 
 ```dart
@@ -16701,11 +16701,11 @@ URL: https://dart.wyattau.com/ffi-and-advanced/
 
 ## Null Safety Deep Dive
 
-Dart 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
+[Dart](/glossary/) 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
 Existing type system. It is a fundamental rewrite of the type hierarchy: `Null` is a subtype of
 every type, but only of nullable types. The compiler and runtime together guarantee that a
 non-nullable variable never holds `null` at runtime. This guarantee is **sound**, it holds across
-Function boundaries, class hierarchies, generic instantiations, and asynchronous code paths.
+[Function](/glossary/) boundaries, [class](/glossary/) hierarchies, generic instantiations, and asynchronous code paths.
 
 ### Sound vs Unsounded Null Safety
 
@@ -16833,7 +16833,7 @@ class Database {
 }
 ```
 
-This pattern is common in classes where initialization depends on constructor arguments or
+This pattern is common in classes where initialization depends on [constructor](/glossary/) arguments or
 Configuration that is not available at field declaration time. The `late` keyword avoids making the
 Field nullable, which would require null checks everywhere it is used.
 
@@ -16909,7 +16909,7 @@ int result = count ?? computeDefault();  // prints nothing if count is non-null
 #### Null-Aware Assignment (`??=`)
 
 Assigns the right-hand side to the left-hand side only if the left-hand side is null. Returns the
-Final value of the left-hand side.
+[Final](/glossary/) value of the left-hand side.
 
 ```dart
 String? name;
@@ -16960,7 +16960,7 @@ String? result = name
 
 ### Required Named Parameters
 
-Dart distinguishes between optional named parameters (which may be omitted and may be nullable) and
+Dart distinguishes between optional [named parameters](/glossary/) (which may be omitted and may be nullable) and
 Required named parameters (which must be provided by the caller).
 
 ```dart
@@ -16985,7 +16985,7 @@ void optionalNullable({String? name}) {
 }
 ```
 
-The `required` keyword is orthogonal to nullability. A required parameter can have a nullable type
+The `required` keyword is orthogonal to nullability. A required parameter can have a [nullable type](/glossary/)
 (if the caller must explicitly pass `null`), but in practice `required` is used with non-nullable
 Types to enforce that the caller provides a value.
 
@@ -17083,7 +17083,7 @@ String? getName() => 'Dart';
 :::
 
 :::caution
-Local is captured by a closure that could be invoked after the variable is nulled, the type checker
+Local is captured by a [closure](/glossary/) that could be invoked after the variable is nulled, the type checker
 will not promote it inside the closure.
 
 ### Migration Patterns
@@ -17128,9 +17128,9 @@ class User {
 
 ## Foreign Function Interface (dart:ffi)
 
-**Definition.** `dart:ffi` (Foreign Function Interface) is a Dart library that allows Dart code to
+**Definition.** `dart:ffi` (Foreign Function [Interface](/glossary/)) is a Dart library that allows Dart code to
 Call C functions directly, without writing glue code in an intermediate language. It provides
-Bindings for C types, pointers, structs, callbacks, and dynamic library loading. It is the mechanism
+Bindings for C types, pointers, structs, callbacks, and [dynamic](/glossary/) library loading. It is the mechanism
 by which Dart interacts with native system libraries, operating system APIs, and
 Performance-critical C/C++ code.
 
@@ -17345,7 +17345,7 @@ class PackedPoint extends Struct {
 }
 ```
 
-`@Packed(1)` means no padding between fields. `@Packed(2)` aligns fields to 2-byte boundaries, etc.
+`@Packed(1)` means no [padding](/glossary/) between fields. `@Packed(2)` aligns fields to 2-byte boundaries, etc.
 
 #### Creating and Passing Structs
 
@@ -17402,7 +17402,7 @@ callback.close();
 | Variant                       | Thread Safety        | Exception Handling                 | Use Case                    |
 | ----------------------------- | -------------------- | ---------------------------------- | --------------------------- |
 | `NativeCallable.listener`     | Any thread can call  | Exceptions become unhandled errors | Callbacks from any thread   |
-| `NativeCallable.isolateLocal` | Only calling isolate | Exceptions propagate to caller     | Callbacks from same isolate |
+| `NativeCallable.isolateLocal` | Only calling [isolate](/glossary/) | Exceptions propagate to caller     | Callbacks from same isolate |
 
 </div>
 :::
@@ -17813,7 +17813,7 @@ void main() {
 
 A `Completer<T>` is the manual control interface for a `Future`. Normally, `Future` values are
 Created by `async`/`await` or `Future.value`/`Future.error`. A `Completer` gives you explicit
-Control over when the future completes.
+Control over when the [future](/glossary/) completes.
 
 ```dart
 final completer = Completer<String>();
@@ -17967,7 +17967,7 @@ Pattern from TypeScript.
 
 ### Extension Methods
 
-Extension methods add functionality to existing types without subclassing or modifying the original
+[Extension methods](/glossary/) add functionality to existing types without subclassing or modifying the original
 Class.
 
 ```dart
@@ -18506,22 +18506,22 @@ import { flashcardData } from '@/data/flashcards/dart/flashcards-dart-basics-dat
 
 ## Dart -- Fundamentals Flashcards
 
-20 interactive flashcards covering core Dart concepts from null safety to Dart 3 features and
+20 interactive flashcards covering core [Dart](/glossary/) concepts from null safety to Dart 3 features and
 Flutter basics. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Dart is a language designed for UI development, it compiles to native code for mobile and web, with a single-threaded event loop model similar to JavaScript. Null safety is its biggest safety net: every variable is non-null by default, and the `?` suffix explicitly marks nullable types. Think of it as the compiler refusing to let you forget to check if something exists before using it. Mixins let you compose behaviour without inheritance, like snapping together Lego bricks.
+Dart is a language designed for UI development, it compiles to native code for mobile and web, with a single-threaded event loop model similar to JavaScript. Null safety is its biggest safety net: every variable is non-null by default, and the `?` suffix explicitly marks nullable types. Think of it as the compiler refusing to let you forget to check if something exists before using it. Mixins let you compose behaviour without [inheritance](/glossary/), like snapping together Lego bricks.
 
 ## Common Pitfalls
 
 - **Null safety surprises**: Forgetting that `late` variables can throw at runtime if accessed before initialisation, `late` shifts the null check from compile time to runtime, so use it sparingly.
 - **Async confusion**: Using `await` inside a loop instead of `Future.wait`this serialises what could be parallel work, dramatically slowing down network requests.
-- **Mixin linearisation**: When multiple mixins define the same method, the last one in the `with` clause wins, this ordering can be unintuitive and cause subtle bugs.
-- **Type inference surprises**: Dart infers types in declarations (`var x = 5` infers `int`), but dynamic-typed containers (`List`) can hold unexpected types. Use explicit type annotations when the inferred type is not what you intend.
-- **Isolate communication overhead**: Dart isolates communicate via message passing, not shared memory. Passing large objects between isolates involves copying, which can be slow. Use `TransferableTypedData` for large binary data.
+- **[Mixin](/glossary/) linearisation**: When multiple mixins define the same method, the last one in the `with` clause wins, this ordering can be unintuitive and cause subtle bugs.
+- **[Type inference](/glossary/) surprises**: Dart infers types in declarations (`var x = 5` infers `int`), but [dynamic](/glossary/)-typed containers (`List`) can hold unexpected types. Use explicit type annotations when the inferred type is not what you intend.
+- **[Isolate](/glossary/) communication overhead**: Dart isolates communicate via message passing, not shared memory. Passing large objects between isolates involves copying, which can be slow. Use `TransferableTypedData` for large binary data.
 - **Type inference surprises**: Dart infers types in declarations (`var x = 5` infers `int`), but dynamic-typed containers (`List`) can hold unexpected types. Use explicit type annotations when the inferred type is not what you intend.
 
 ## Study Tips
@@ -18792,9 +18792,9 @@ URL: https://dart.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Dart is a client-optimized language developed by Google. It is the language behind Flutter, Google's cross-platform UI framework for building applications for mobile, web, desktop, and embedded devices from a single codebase. Dart combines an easy-to-learn syntax with powerful features like null safety, sound typing, and AOT compilation.
+[Dart](/glossary/) is a client-optimized language developed by Google. It is the language behind Flutter, Google's cross-platform UI framework for building applications for mobile, web, desktop, and embedded devices from a single codebase. Dart combines an easy-to-learn syntax with powerful features like null safety, sound typing, and AOT compilation.
 
-This hub page maps every resource on this site. The learning path takes you from Dart's core language features through Flutter's widget system, state management, and cross-platform deployment, building a thorough understanding of how to build production-quality applications with Dart and Flutter.
+This hub page maps every resource on this site. The learning path takes you from Dart's core language features through Flutter's [widget](/glossary/) system, state management, and cross-platform deployment, building a thorough understanding of how to build production-quality applications with Dart and Flutter.
 
 ## Table of Contents
 
@@ -18842,11 +18842,11 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, final, const, late, and type inference
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), var, [final](/glossary/), [const](/glossary/), [late](/glossary/), and [type inference](/glossary/)
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, switch, for/while loops, and collections
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, named parameters, arrow functions, and closures
-- [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, inheritance, mixins, and abstract classes
-- [Collections](https://kotlin.wyattau.com/intermediate/collections/), List, Set, Map, and collection operators
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), optional parameters, [named parameters](/glossary/), arrow functions, and closures
+- [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, [inheritance](/glossary/), mixins, and abstract classes
+- [Collections](https://kotlin.wyattau.com/intermediate/collections/), [List](/glossary/), Set, Map, and collection operators
 
 ### Key Concepts
 
@@ -18854,7 +18854,7 @@ Dart is an object-oriented language with C-style syntax. It supports classes, in
 
 **Named parameters**, Dart functions support named parameters with curly braces: `void greet({required String name, int age = 25})`. Named parameters improve readability at call sites and make optional parameters natural.
 
-**Mixins** enable code reuse without inheritance. A mixin defines methods and properties that can be mixed into classes. Use `with` to apply a mixin: `class MyWidget extends StatefulWidget with AnimationMixin`. Mixins solve the diamond problem that multiple inheritance creates.
+**Mixins** enable code reuse without inheritance. A [mixin](/glossary/) defines methods and properties that can be mixed into classes. Use `with` to apply a mixin: `class MyWidget extends StatefulWidget with AnimationMixin`. Mixins solve the diamond problem that multiple inheritance creates.
 
 ---
 
@@ -18866,7 +18866,7 @@ Dart's sound null safety ensures that non-nullable types can never contain null.
 
 - Nullable Types, the `?` operator, null-aware operators, and late variables
 - Sound Null Safety, how Dart's type system tracks nullability
-- Type Promotion, how the compiler narrows types based on null checks
+- [Type Promotion](/glossary/), how the compiler narrows types based on null checks
 - Null Safety Migration, migrating pre-null-safety code
 
 ### Key Concepts
@@ -18875,18 +18875,18 @@ Dart's sound null safety ensures that non-nullable types can never contain null.
 
 **Null-aware operators** provide concise null handling. `?.` (safe access), `??` (default value), `??=` (null-aware assignment), and `!` (assert non-null). These operators replace verbose null checks.
 
-**Late variables** are non-nullable variables initialized after declaration. Use `late String name;` when you cannot initialize the variable in the constructor but know it will be assigned before use. Late variables throw at runtime if accessed before initialization.
+**Late variables** are non-nullable variables initialized after declaration. Use `late String name;` when you cannot initialize the variable in the [constructor](/glossary/) but know it will be assigned before use. Late variables throw at runtime if accessed before initialization.
 
 ---
 
 ## Asynchronous Programming
 
-Dart provides built-in support for asynchronous programming with Futures, async/await, and Streams. These constructs enable non-blocking I/O, network requests, and real-time data processing.
+Dart provides built-in support for asynchronous programming with Futures, [async/await](/glossary/), and Streams. These constructs enable non-blocking I/O, network requests, and real-time data processing.
 
 ### Topic Notes
 
-- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), Future, async/await, and error handling
-- [Streams](https://java.wyattau.com/05-streams/streams-api/), Stream, StreamController, and stream operators
+- [Futures](https://programming.wyattau.com/concurrency/3_coroutines_and_async_io/futures_promises/), [Future](/glossary/), async/await, and error handling
+- [Streams](https://java.wyattau.com/05-streams/streams-api/), [Stream](/glossary/), [StreamController](/glossary/), and stream operators
 - Isolates, concurrent execution without shared memory
 - Async Patterns, parallel requests, debouncing, and throttling
 
@@ -18896,7 +18896,7 @@ Dart provides built-in support for asynchronous programming with Futures, async/
 
 **Streams** deliver asynchronous sequences of values. A Stream can be listened to with `.listen()`. Stream operators (`map`, `filter`, `transform`) process events. Streams are used for real-time data: WebSocket messages, sensor readings, and user input.
 
-**Isolates** provide concurrent execution without shared memory. Each isolate has its own memory and event loop. Communication between isolates uses message passing. Isolates prevent data races and enable parallel computation on multiple cores.
+**Isolates** provide concurrent execution without shared memory. Each [isolate](/glossary/) has its own memory and event loop. Communication between isolates uses message passing. Isolates prevent data races and enable parallel computation on multiple cores.
 
 ---
 
@@ -18906,15 +18906,15 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 
 ### Topic Notes
 
-- Flutter Basics, MaterialApp, Scaffold, runApp, and the widget tree
-- [Navigation](/09-flutter-fundamentals/navigation/), Navigator, named routes, and push/pop
+- Flutter Basics, [MaterialApp](/glossary/), Scaffold, runApp, and the [widget tree](/glossary/)
+- [Navigation](/09-flutter-fundamentals/navigation/), [Navigator](/glossary/), [named routes](/glossary/), and [push](/glossary/)/pop
 - [Platform Integration](/11-networking-and-data/platform-integration/), platform channels, plugins, and native code
 - [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), unit tests, widget tests, and integration tests
 - [Performance](https://alevel.wyattau.com/economics/macro/macroeconomic-performance/), DevTools, profiling, and optimization
 
 ### Key Concepts
 
-**The widget tree** is Flutter's core abstraction. Everything in Flutter is a widget, buttons, text, layouts, and even padding. Widgets are immutable and describe what the UI should look like for a given configuration. Flutter rebuilds the widget tree when state changes.
+**The widget tree** is Flutter's core abstraction. Everything in Flutter is a widget, buttons, text, layouts, and even [padding](/glossary/). Widgets are immutable and describe what the UI should look like for a given configuration. Flutter rebuilds the widget tree when state changes.
 
 **Hot reload** enables rapid iteration. Changes to the code are reflected in the running application without restarting. Hot reload preserves state, allowing you to see the effect of changes immediately.
 
@@ -18924,14 +18924,14 @@ Flutter is Google's UI toolkit for building cross-platform applications from a s
 
 ## Widget System
 
-Flutter's widget system is the foundation of every UI. Widgets are divided into StatelessWidget (immutable, no state) and StatefulWidget (mutable, manages state). Understanding the widget lifecycle, layout system, and composition is essential for building Flutter applications.
+Flutter's widget system is the foundation of every UI. Widgets are divided into [StatelessWidget](/glossary/) (immutable, no state) and [StatefulWidget](/glossary/) (mutable, manages state). Understanding the widget lifecycle, layout system, and composition is essential for building Flutter applications.
 
 ### Topic Notes
 
 - StatelessWidget, creating, composing, and returning widgets
 - StatefulWidget, lifecycle, setState, and state management
-- Layout Widgets, Row, Column, Stack, and Flex
-- Common Widgets, Text, Image, Container, and Card
+- Layout Widgets, Row, [Column](/glossary/), [Stack](/glossary/), and [Flex](/glossary/)
+- Common Widgets, Text, Image, [Container](/glossary/), and Card
 - Custom Widgets, building reusable components and custom painters
 
 ### Key Concepts
@@ -18950,18 +18950,18 @@ State management is one of the most important architectural decisions in a Flutt
 
 ### Topic Notes
 
-- Provider, ChangeNotifier, ProxyProvider, and Consumer
-- Riverpod, Provider, StateProvider, and modern dependency injection
+- [Provider](/glossary/), [ChangeNotifier](/glossary/), ProxyProvider, and Consumer
+- [Riverpod](/glossary/), Provider, StateProvider, and modern dependency injection
 - [BLoC](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), Business Logic Component, events, and streams
 - [Other Approaches](https://ib.wyattau.com/psychology/approaches/), GetX, MobX, and Redux
 
 ### Key Concepts
 
-**Provider** is the recommended approach for simple to moderate state management. It wraps InheritedWidget and provides dependency injection. Use `ChangeNotifierProvider` for mutable state and `Provider` for immutable values.
+**Provider** is the recommended approach for simple to moderate state management. It wraps [InheritedWidget](/glossary/) and provides dependency injection. Use `ChangeNotifierProvider` for mutable state and `Provider` for immutable values.
 
 **Riverpod** is a modern, compile-safe alternative to Provider. It removes the context dependency and supports multiple providers for the same type. Riverpod is recommended for new projects.
 
-**BLoC (Business Logic Component)** separates business logic from UI using streams. Events go in, state comes out. BLoC is verbose but explicit, making it suitable for large applications with complex state transitions.
+**[BLoC (Business Logic Component)](/glossary/)** separates business logic from UI using streams. Events go in, state comes out. BLoC is verbose but explicit, making it suitable for large applications with complex state transitions.
 
 ---
 
@@ -19061,11 +19061,11 @@ URL: https://dart.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Dart is a programming language with a rich type system and ecosystem. Work through the Dart sections in order, starting with Async and Basics and building toward Async, Basics, Collections, Dart3 Features, Flutter Fundamentals, Networking And Data, Object Oriented, Setup, State Management and Testing, then check yourself with the practice problems for each topic.
+[Dart](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Dart sections in order, starting with Async and Basics and building toward Async, Basics, Collections, Dart3 Features, Flutter Fundamentals, Networking And Data, Object Oriented, Setup, State Management and Testing, then check yourself with the practice problems for each topic.
 
 ## Why This Matters
 
-Dart is the language behind Flutter, Google's cross-platform UI framework for building mobile, web, and desktop applications from a single codebase. Understanding Dart's type system, async model, and compilation pipeline is essential for building performant Flutter apps. Beyond Flutter, Dart's strengths in AOT compilation, sound null safety, and isolate-based concurrency make it a capable general-purpose language.
+Dart is the language behind Flutter, Google's cross-platform UI framework for building mobile, web, and desktop applications from a single codebase. Understanding Dart's type system, async model, and compilation pipeline is essential for building performant Flutter apps. Beyond Flutter, Dart's strengths in AOT compilation, sound null safety, and [isolate](/glossary/)-based concurrency make it a capable general-purpose language.
 
 ## Topics
 
@@ -19142,7 +19142,7 @@ Dart is the language behind Flutter, Google's cross-platform UI framework for bu
 
 ## Common Mistakes
 
-**Confusing Dart with JavaScript:** Dart has a sound type system, AOT compilation for production, and different concurrency model (isolates, not threads). Do not assume JavaScript patterns (prototypal inheritance, dynamic typing) apply to Dart.
+**Confusing Dart with JavaScript:** Dart has a sound type system, AOT compilation for production, and different concurrency model (isolates, not threads). Do not assume JavaScript patterns (prototypal [inheritance](/glossary/), [dynamic](/glossary/) typing) apply to Dart.
 
 **Skipping `dart analyze` before running code:** The Dart analyzer catches type errors, unused imports, and API misuse at compile time. Running code without checking analysis output leads to runtime errors that could have been caught earlier.
 
@@ -19169,7 +19169,7 @@ URL: https://dart.wyattau.com/intro/
 
 ## Abstract
 
-This resource is created as a aggregation of best practices in Dart and Flutter listed as a
+This resource is created as a aggregation of best practices in [Dart](/glossary/) and Flutter listed as a
 Tutorial.
 
 :::note
@@ -19189,7 +19189,7 @@ Therefore when Dart code uses Flutter, compiler explorer cannot be used and Dart
 ## Dart Introduction
 
 Dart is an OOP focus programming language developed by Google, desgined for native support by
-Compiling to native machine code with AOT (Ahead-of-Time) compilation, and fast reiteration with JIT
+Compiling to native machine code with [AOT (Ahead-of-Time) compilation](/glossary/), and fast reiteration with JIT
 (Just-in-Time) compilation that enables hot-reload. Parallelism in Dart relies on isolates instead
 of threads appraoch, which are thread-like execution units that have separate memory, therefore no
 State sharing is possible and rely on messaging when communcation between isolates are needed.
@@ -19199,7 +19199,7 @@ Memory management in Dart relies on garbage collector, with no direct memory acc
 
 Flutter is a multi-platform (IOS, Android, Windows, macOS, Linux, web) UI Framework. Flutter rely
 Heavily on immutable widgets, with lifecycle, state, and layout handled by Impeller (Flutter 3.29+).
-Developing Flutter relies heavily on widget compositions and core primitives.
+Developing Flutter relies heavily on [widget](/glossary/) compositions and core primitives.
 
 ## Where Dart Runs
 
@@ -19220,7 +19220,7 @@ The dual JIT/AOT strategy is the defining architectural decision in Dart. During
 Uses JIT compilation with **hot reload**, the VM injects updated source into the running process
 without restarting. In release, the AOT compiler (`dart2native` / `flutter build`) produces a
 Standalone binary with no runtime dependency on the VM. This is not an interpreter trick; the AOT
-Compiler performs tree-shaking, type inference, and inlining to produce code competitive with C++ on
+Compiler performs tree-shaking, [type inference](/glossary/), and inlining to produce code competitive with C++ on
 Numeric benchmarks.
 
 ### Flutter
@@ -19258,8 +19258,8 @@ dynamic anything = 'flexible'; // no static type checking
 Object something = 'typed';    // static type is Object, runtime type is String
 ```
 
-Dart supports generics, mixins, extension methods, abstract classes, and **operator overloading**
-Via user-defined operators. It does not support multiple inheritance or raw pointers.
+Dart supports generics, mixins, [extension methods](/glossary/), abstract classes, and **operator overloading**
+Via user-defined operators. It does not support multiple [inheritance](/glossary/) or raw pointers.
 
 ## Dart vs Kotlin vs Swift
 
@@ -19313,7 +19313,7 @@ This is a complete Dart program. Let's dissect it:
 
 - **`void`**, The return type. `main()` returns nothing. Dart supports `void`, `int`, `double`
   `bool`, `String`, `Null` and user-defined types. `void` is a special type indicating no value.
-- **`main()`**, The entry point. The Dart VM looks for a top-level function named `main`. It can
+- **`main()`**, The entry point. The Dart VM looks for a top-level [function](/glossary/) named `main`. It can
   optionally accept `List<String> args` for command-line arguments.
 - **`print()`**, A top-level function from `dart:core` (implicitly imported). Writes to stdout with
   a newline.
@@ -19343,7 +19343,7 @@ Run it:
 dart run hello.dart --verbose
 ```
 
-This demonstrates imports, nullable-safe list access, string interpolation, and conditional
+This demonstrates imports, nullable-safe [list](/glossary/) access, string interpolation, and conditional
 Execution, all within a single file.
 
 ## Typical Toolchain Required
@@ -19373,7 +19373,7 @@ Mutexes, no shared mutable state.
 
 ### How Isolates Work
 
-Each isolate has its own memory heap, its own event loop, and its own garbage collector. Two
+Each [isolate](/glossary/) has its own memory heap, its own event loop, and its own garbage collector. Two
 Isolates cannot access the same memory location. Communication happens exclusively through message
 Passing via `SendPort` and `ReceivePort`.
 
@@ -19564,7 +19564,7 @@ Dart is a language designed for building user interfaces, particularly with Flut
 ## Cross-References
 
 - [Entry Point](/03-basics/entrypoint/) -- main() and basic types
-- [Async and Futures](/05-async/async-and-futures/) -- Future, Stream, and async/await
+- [Async and Futures](/05-async/async-and-futures/) -- [Future](/glossary/), [Stream](/glossary/), and [async/await](/glossary/)
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- Dart 3 pattern matching
 :::
 
@@ -19584,7 +19584,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Dart -- Interactive Practice
 
-10 auto-graded practice problems covering core Dart concepts. Select an answer, submit, and review
+10 auto-graded practice problems covering core [Dart](/glossary/) concepts. Select an answer, submit, and review
 the explanation.
 
 ---
@@ -19604,7 +19604,7 @@ D. It compiles successfully',
 
 **Q2. What is the type of `List&lt;int&gt;? numbers = [1, 2, 3];`?**
 
-A. The variable is of type `List&lt;int&gt;?` and currently holds a non-null `List&lt;int&gt;
+A. The variable is of type `List&lt;int&gt;?` and currently holds a non-null `[List](/glossary/)&lt;int&gt;
 B. It is of type`List&lt;int&gt;` (the ? is ignored)
 C. Compilation error: cannot assign List&lt;int&gt; to List&lt;int&gt;?
 D. It is of type `dynamic`',
@@ -19618,7 +19618,7 @@ D. It is of type `dynamic`',
 A. List
 B. Set
 C. Map
-D. Queue
+D. [Queue](/glossary/)
 
 **Answer: B**
 - A `Set` is an unordered collection of unique elements backed by a hash table. Adding a duplicate element is silently ignored: `{'a', 'b', 'a'}` becomes `{'a', 'b'}`. Use `Set` for fast O(1) membership checks (`contains`), deduplication (`Set.from(list).toList()`), and mathematical set operations (`union`, `intersection`, `difference`).
@@ -19636,18 +19636,18 @@ C. 6
 D. Compilation error
 
 **Answer: A**
-- `Stream.fromIterable` creates a single-subscription stream that emits each element of the iterable as a separate event. The listener multiplies each value by 2: 1*2=2, 2*2=4, 3*2=6. Events are delivered asynchronously but in order for synchronous iterables. After emitting all three, the stream completes.
+- `Stream.fromIterable` creates a single-subscription [stream](/glossary/) that emits each element of the [iterable](/glossary/) as a separate event. The listener multiplies each value by 2: 1*2=2, 2*2=4, 3*2=6. Events are delivered asynchronously but in order for synchronous iterables. After emitting all three, the stream completes.
 *Difficulty: medium*
 
 **Q5. Given `Future&lt;String&gt; fetchName() async \{ await Future.delayed(Duration(seconds: 1)); return 'Alice'; \}`, what is the type of `var result = fetchName();`?**
 
 A. String
-B. dynamic
-C. Future&lt;String&gt;
+B. [dynamic](/glossary/)
+C. [Future](/glossary/)&lt;String&gt;
 D. void
 
 **Answer: C**
-- Calling an async function without `await` returns the Future immediately without waiting for it to complete. `var result = fetchName();` gives `result` the type `Future&lt;String&gt;`, not `String`. To get the String value, you must `await` it: `var result = await fetchName();` which yields type `String`.
+- Calling an async [function](/glossary/) without `await` returns the Future immediately without waiting for it to complete. `var result = fetchName();` gives `result` the type `Future&lt;String&gt;`, not `String`. To get the String value, you must `await` it: `var result = await fetchName();` which yields type `String`.
 *Difficulty: medium*
 
 ---
@@ -19667,7 +19667,7 @@ D. switch (r) \{ case Result(): ... \}',
 
 **Q7. In Dart 3 records, how do you access the first positional field of `var record = ('Alice', 30);`?**
 
-A. record[0]
+A. [record](/glossary/)[0]
 B. record.first
 C. record.0
 D. record.$1
@@ -19686,10 +19686,10 @@ A. "Prints 'walking' -- Walker's method is mixed into Person
 B. Calls Animal's walk method instead", 'Compilation error: Walker cannot be used with Person',
 
 **Answer: A**
-- Mixins inject their method implementations into the class that uses them. `Person` gains the `walk()` method from `Walker`. If `Person` also defines `walk()`, its own method takes precedence (override). If `Animal` defines `walk()` and `Walker` also defines it, the mixin's linearization order determines which wins -- mixins applied later have higher priority.
+- Mixins inject their method implementations into the [class](/glossary/) that uses them. `Person` gains the `walk()` method from `Walker`. If `Person` also defines `walk()`, its own method takes precedence (override). If `Animal` defines `walk()` and `Walker` also defines it, the [mixin](/glossary/)'s linearization order determines which wins -- mixins applied later have higher priority.
 *Difficulty: medium*
 
-&lt;PracticeProblem client:only="solid-js" question=\{`Given \`extension on String \{ String get reversed => split('').reversed.join(); \}\`, what does \`"hello".reversed\` return?`\} options=\{['"olleh"', '"hello"', 'Compilation error: String already has reversed', 'null']\} correctAnswer=\{0\} explanation="Extension methods add members to existing types. This extension adds a`reversed` getter to `String`.`split('')` creates `['h','e','l','l','o']`,`.reversed` produces `['o','l','l','e','h']`, and`.join()` yields `'olleh'`. Extensions are resolved at compile time -- if`String` later adds a `reversed` member, the real member takes priority." difficulty="medium"  />
+&lt;PracticeProblem client:only="solid-js" question=\{`Given \`extension on String \{ String get reversed => split('').reversed.join(); \}\`, what does \`"hello".reversed\` return?`\} options=\{['"olleh"', '"hello"', 'Compilation error: String already has reversed', 'null']\} correctAnswer=\{0\} explanation="[Extension methods](/glossary/) add members to existing types. This extension adds a`reversed` getter to `String`.`split('')` creates `['h','e','l','l','o']`,`.reversed` produces `['o','l','l','e','h']`, and`.join()` yields `'olleh'`. Extensions are resolved at compile time -- if`String` later adds a `reversed` member, the real member takes priority." difficulty="medium"  />
 
 ---
 
@@ -19706,9 +19706,9 @@ D. Rewrite the project from scratch with null safety from day one',
 - The recommended migration flow: 1) Enable null safety incrementally with `// @dart=2.12` or per-package. 2) Run the migration tool (`dart fix --apply`). 3) Review: add `?` where nulls are intentional, replace `!` with proper null checks, use `late` for fields initialized in `initState` or constructors. 4) Run analysis (`dart analyze`) to find remaining issues. 5) Remove `!` operators one by one -- each removed operator is a safety improvement.
 *Difficulty: hard*
 
-**Q10. In a Flutter StatefulWidget, which lifecycle method should you use to initialize data that depends on `BuildContext` or to subscribe to a stream?**
+**Q10. In a Flutter [StatefulWidget](/glossary/), which lifecycle method should you use to initialize data that depends on `BuildContext` or to subscribe to a stream?**
 
-A. the constructor
+A. the [constructor](/glossary/)
 B. initState
 C. didChangeDependencies
 D. build
@@ -19723,11 +19723,11 @@ D. build
 
 **Why it matters:** Dart is the language behind Flutter, one of the fastest-growing cross-platform app frameworks. Learning Dart opens doors to mobile, web, and desktop development.
 
-**The key insight:** Dart's async/await model simplifies asynchronous programming, instead of callback hell, you write asynchronous code that looks synchronous.
+**The key insight:** Dart's [async/await](/glossary/) model simplifies asynchronous programming, instead of callback hell, you write asynchronous code that looks synchronous.
 
 ## Common Mistakes
 
-**Forgetting that Dart is single-threaded with async/await:** Dart uses an event loop, not threads. `async` does not create a new thread, it schedules work on the event loop. CPU-intensive work on the main isolate blocks the UI. Use `Isolate.spawn` for compute-bound tasks.
+**Forgetting that Dart is single-threaded with async/await:** Dart uses an event loop, not threads. `async` does not create a new thread, it schedules work on the event loop. CPU-intensive work on the main [isolate](/glossary/) blocks the UI. Use `Isolate.spawn` for compute-bound tasks.
 
 **Confusing `late` with non-nullable types:** A `late` variable can hold null until initialized, but accessing it before initialization throws a `LateInitializationError`. Use `late` only when you can guarantee initialization before first access, prefer non-nullable types with immediate initialization when possible.
 
@@ -19763,13 +19763,13 @@ URL: https://dart.wyattau.com/practice-flutter/
 
 ## Flutter Practice
 
-5 exercises covering widget composition, state management, async data loading, custom animations, and navigation.
+5 exercises covering [widget](/glossary/) composition, state management, async data loading, custom animations, and navigation.
 
 ---
 
 ### Exercise 1: Widget Composition
 
-**Problem:** Build a product card widget that composes an image, title, price, and an add-to-cart button. The card should be reusable and accept all data as constructor parameters.
+**Problem:** Build a product card widget that composes an image, title, price, and an add-to-cart button. The card should be reusable and accept all data as [constructor](/glossary/) parameters.
 
 ```dart
 import 'package:flutter/material.dart';
@@ -19834,7 +19834,7 @@ class ProductCard extends StatelessWidget \{
 }
 ```
 
-**Solution:** The widget uses `const` constructor with `required` named parameters for all external data. `Column` and `Expanded` create a flex layout. `ClipRRect` rounds the image corners. `FilledButton` triggers the callback. The widget is stateless and purely declarative.
+**Solution:** The widget uses `const` constructor with `required` [named parameters](/glossary/) for all external data. `Column` and `Expanded` create a [flex](/glossary/) layout. `ClipRRect` rounds the image corners. `FilledButton` triggers the callback. The widget is stateless and purely declarative.
 
 ---
 
@@ -20166,7 +20166,7 @@ class AnimationDemoPage extends StatelessWidget \{
 
 ### Exercise 5: Navigation with Named Routes
 
-**Problem:** Implement a multi-screen app with named routes. The home screen has a list of items. Tapping an item navigates to a detail screen. The detail screen has a button that pushes a settings screen as a modal.
+**Problem:** Implement a multi-screen app with [named routes](/glossary/). The home screen has a [list](/glossary/) of items. Tapping an item navigates to a detail screen. The detail screen has a button that pushes a settings screen as a modal.
 
 ```dart
 import 'package:flutter/material.dart';
@@ -20277,11 +20277,11 @@ class SettingsPage extends StatelessWidget \{
 \}
 ```
 
-**Solution:** `MaterialApp.routes` defines named routes as a `Map<String, WidgetBuilder>`. `Navigator.pushNamed` navigates by route name. `arguments` passes data to the destination. `ModalRoute.of(context)!.settings.arguments` retrieves the passed data. This pattern decouples navigation from direct widget references.
+**Solution:** `MaterialApp.routes` defines named routes as a `Map<String, WidgetBuilder>`. `Navigator.pushNamed` navigates by [route](/glossary/) name. `arguments` passes data to the destination. `ModalRoute.of(context)!.settings.arguments` retrieves the passed data. This pattern decouples navigation from direct widget references.
 
 ## Intuition
 
-**Flutter builds UIs by composing widgets in a tree structure:** The widget tree describes what the UI should look like, and Flutter efficiently renders it using its own drawing engine. State management determines how data flows through this tree.
+**Flutter builds UIs by composing widgets in a tree structure:** The [widget tree](/glossary/) describes what the UI should look like, and Flutter efficiently renders it using its own drawing engine. State management determines how data flows through this tree.
 
 **Why it matters:** Flutter's widget-based architecture enables rapid UI development with consistent rendering across platforms.
 
@@ -20319,7 +20319,7 @@ URL: https://dart.wyattau.com/testing/
 
 Unit tests validate individual functions, methods, and classes in isolation. They are the fastest
 tests to run, the cheapest to maintain, and the most valuable for catching logic errors early. The
-standard test framework in Dart is the `test` package, which provides a lightweight API inspired by
+standard test framework in [Dart](/glossary/) is the `test` package, which provides a lightweight API inspired by
 other xUnit frameworks.
 
 ### The test Package
@@ -20389,7 +20389,7 @@ void main() {
 
 ### Matchers
 
-The `expect` function pairs a value with a matcher. Matchers are composable, they can be nested,
+The `expect` [function](/glossary/) pairs a value with a matcher. Matchers are composable, they can be nested,
 combined with `allOf`, `anyOf`and negated with `isNot`.
 
 ```dart
@@ -20427,7 +20427,7 @@ dart test --reporter json  # JSON output for CI pipelines
 
 ## Mocking
 
-Mocking substitutes real dependencies with test doubles that record interactions and return
+Mocking substitutes real dependencies with test doubles that [record](/glossary/) interactions and return
 programmed responses. This isolates the unit under test from external state, databases, network
 calls, file systems, making tests deterministic and fast.
 
@@ -20447,7 +20447,7 @@ mockito uses code generation to create mock classes from abstract interfaces. Ge
 dart run build_runner build
 ```
 
-Annotate the class you want to mock:
+Annotate the [class](/glossary/) you want to mock:
 
 ```dart
 import 'package:mockito/annotations.dart';
@@ -20480,7 +20480,7 @@ void main() {
 ### Programming Responses
 
 `when` and `thenReturn` handle synchronous returns. `thenAnswer` provides access to invocation
-arguments for dynamic responses. `thenThrow` programs exceptions.
+arguments for [dynamic](/glossary/) responses. `thenThrow` programs exceptions.
 
 ```dart
 when(mockRepo.getById(any)).thenAnswer((invocation) async {
@@ -20520,7 +20520,7 @@ verify(mockRepo.save(argThat(isA<User>())));
 
 ## Widget Testing
 
-Widget tests (component tests in Flutter terminology) render a single widget in a test environment
+[Widget](/glossary/) tests (component tests in Flutter terminology) render a single widget in a test environment
 and verify its behavior, layout, interaction, state changes, without running the full application.
 They are slower than unit tests but orders of magnitude faster than integration tests.
 
@@ -20534,7 +20534,7 @@ dev_dependencies:
 
 ### WidgetTester and pumpWidget
 
-`WidgetTester` drives the widget lifecycle. `pumpWidget` builds and lays out the widget tree. `pump`
+`WidgetTester` drives the widget lifecycle. `pumpWidget` builds and lays out the [widget tree](/glossary/). `pump`
 advances the clock by one frame.
 
 ```dart
@@ -20656,7 +20656,7 @@ flutter test integration_test --coverage         # With coverage
 
 ### App-Level Testing Patterns
 
-Integration tests are not limited to UI flows. They can verify deep links, push notification
+Integration tests are not limited to UI flows. They can verify deep links, [push](/glossary/) notification
 handling, background execution, and platform channel communication.
 
 ```dart
@@ -20684,7 +20684,7 @@ testWidgets('deep link opens correct screen', (tester) async {
 
 Golden tests capture a rendered widget as an image and compare it against a reference image (the
 golden file). Any visual change, intentional or not, fails the test. This catches regressions that
-no amount of logic testing would detect: padding changes, color shifts, font substitutions, layout
+no amount of logic testing would detect: [padding](/glossary/) changes, color shifts, font substitutions, layout
 breaks on different screen sizes.
 
 ### GoldenFileComparator
@@ -20741,7 +20741,7 @@ and DPI scaling can cause false positives. Strategies to manage flakiness:
 
 - Run golden tests on a single consistent CI environment
 - Use `threshold` to allow a small percentage of pixel difference
-- Isolate goldens from data-dependent rendering (use mock data)
+- [Isolate](/glossary/) goldens from data-dependent rendering (use mock data)
 - Keep golden files in version control so changes are reviewed in diffs
 
 ## Asynchronous Testing
@@ -21020,7 +21020,7 @@ testWidgets('navigates to detail on tap', (tester) async {
 ## Common Pitfalls
 
 1. **Testing implementation instead of behavior.** If you refactor the internals and tests break,
-   the tests are coupled to implementation. Write tests against the public interface, inputs and
+   the tests are coupled to implementation. Write tests against the public [interface](/glossary/), inputs and
    outputs, not internal method calls. Verify behavior, not mechanics.
 
 2. **Over-mocking.** If every dependency is mocked, tests verify mocks interacting with mocks, not

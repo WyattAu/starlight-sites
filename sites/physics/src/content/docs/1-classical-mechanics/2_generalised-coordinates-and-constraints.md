@@ -17,7 +17,7 @@ description: "A system with degrees of freedom can be described by Comprehensive
 }
 </script>
 
-**History.** The generalised-coordinate formalism descends from Jean le Rond d'Alembert's *Traite de Dynamique* (1743), where virtual displacements first appeared as the foundation of mechanics, and reached its canonical form in Joseph-Louis Lagrange's *Mechanique Analytique* (1788). Lagrange's preface contains the most famous sentence in the subject's history: the work contains no diagrams, because the methods require neither constructions nor geometrical arguments, only algebraic operations subject to a regular and uniform procedure.
+**History.** The generalised-coordinate formalism descends from Jean le Rond d'Alembert's *Traite de Dynamique* (1743), where virtual displacements first appeared as the foundation of mechanics, and reached its canonical form in Joseph-Louis Lagrange's *Mechanique Analytique* (1788). Lagrange's preface contains the most famous sentence in the subject's history: the [work](/glossary/) contains no diagrams, because the methods require neither constructions nor geometrical arguments, only algebraic operations subject to a regular and uniform procedure.
 
 **Ponder (attempt the counting).** A bead slides on a circular wire in the plane; a pendulum bob swings on a string of fixed length; a coin rolls on a table. Each system lives in 2D or 3D space, yet each needs only ONE number to describe its configuration. Attempt the general rule: how many numbers does a system of N particles with k independent constraints require, and what are those numbers called?
 
@@ -137,7 +137,7 @@ $\blacksquare$
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The displacement is the virtual displacement: any infinitesimal displacement consistent with the constraints at a frozen instant of time. Ideal constraints do no work through virtual displacements (the wire's normal force is perpendicular to the wire, the string's tension perpendicular to the allowed arc), so their total virtual work vanishes identically. Asking only about virtual displacements is what makes the constraint forces irrelevant: d'Alembert's principle says the applied forces balance through the virtual work, and the unknown reactions never enter the equation. Lagrange's whole program is this removal, systematised.
+The [displacement](/glossary/) is the virtual displacement: any infinitesimal displacement consistent with the constraints at a frozen instant of time. Ideal constraints do no work through virtual displacements (the wire's normal force is perpendicular to the wire, the string's tension perpendicular to the allowed arc), so their total virtual work vanishes identically. Asking only about virtual displacements is what makes the constraint forces irrelevant: d'Alembert's principle says the applied forces balance through the virtual work, and the unknown reactions never enter the equation. Lagrange's whole program is this removal, systematised.
 
 </div>
 </details>
@@ -162,7 +162,7 @@ $$
 
 Where $\mathbf{C}_i$ is the constraint force on particle $i$.
 
-**Theorem 2.1 (Principle of Virtual Work).** A system is in static equilibrium if and only if the
+**Theorem 2.1 (Principle of Virtual Work).** A system is in static [equilibrium](/glossary/) if and only if the
 virtual work of the applied forces vanishes for all virtual displacements consistent with the
 constraints.
 
@@ -189,7 +189,7 @@ Where $\mathbf{F}_i$ includes both applied and constraint forces. For ideal cons
 Constraint forces do no virtual work, so only the applied forces contribute.
 
 _Proof._ D'Alembert’s principle extends the principle of virtual work to dynamics by treating
-$-m_i \ddot{\mathbf{r}}_i$ as a "fictitious force" (the **inertia force**). Starting from Newton's
+$-m_i \ddot{\mathbf{r}}_i$ as a "fictitious force" (the **[inertia](/glossary/) force**). Starting from Newton's
 second law $\mathbf{F}_i + \mathbf{C}_i = m_i \ddot{\mathbf{r}}_i$:
 
 $$
@@ -217,7 +217,7 @@ A virtual displacement $\delta\mathbf{r}_i$ is an infinitesimal change consisten
 Non-holonomic constraints (inequalities or non-integrable differential relations) do not reduce the number of degrees of freedom in the same way holonomic constraints do. A holonomic constraint $f(q_1, \ldots, q_n) = 0$ reduces the degrees of freedom by one, but a non-holonomic constraint like $z \geq 0$ restricts the accessible region without reducing the dimensionality of the configuration space.
 
 **Mistake 3: Applying D'Alembert's principle without checking that constraints are ideal**
-D'Alembert's principle requires that constraint forces do no virtual work. This holds for frictionless surfaces, rigid rods, and inextensible strings, but not for sliding friction or deformable boundaries. If the constraints are not ideal, the constraint forces contribute to the virtual work and must be included explicitly.
+D'Alembert's principle requires that constraint forces do no virtual work. This holds for frictionless surfaces, rigid rods, and inextensible strings, but not for sliding [friction](/glossary/) or deformable boundaries. If the constraints are not ideal, the constraint forces contribute to the virtual work and must be included explicitly.
 
 :::note[Quick check]
 

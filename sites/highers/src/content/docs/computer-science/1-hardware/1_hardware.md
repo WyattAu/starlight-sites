@@ -363,7 +363,7 @@ because the human eye cannot perceive small differences in colour or detail.
 
 **Components:**
 
-- **CPU (Central Processing Unit):** ALU, Control Unit, Registers
+- **[CPU (Central Processing Unit)](/glossary/):** ALU, Control Unit, Registers
 - **Memory (RAM):** Stores data and instructions
 - **Input devices:** Send data to the computer
 - **Output devices:** Receive data from the computer
@@ -380,7 +380,7 @@ Sequentially by the CPU.
 | ----------- | --------------------------------- | --------------------------------------------- |
 | Memory      | Shared for data and instructions  | Separate data and instruction memory          |
 | Bus         | Single bus                        | Separate buses                                |
-| Simplicity  | Simpler hardware                  | More complex hardware                         |
+| Simplicity  | Simpler [hardware](/glossary/)                  | More complex hardware                         |
 | Performance | Bottleneck when fetching and data | Can fetch instruction and data simultaneously |
 | Use         | Most general-purpose computers    | DSP, some microcontrollers                    |
 
@@ -544,7 +544,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 
 ### Operating Systems
 
-**Functions of an operating system:**
+**Functions of an [operating system](/glossary/):**
 
 - **Process management:** Allocates CPU time, schedules processes
 - **Memory management:** Allocates memory to processes, virtual memory
@@ -561,7 +561,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 | --------- | ----------------------------- | --------------------- |
 | Desktop   | Personal use, multitasking    | Windows, macOS, Linux |
 | Mobile    | Touch-optimized, app-based    | iOS, Android          |
-| Server    | Network services, high uptime | Windows Server, Linux |
+| Server    | [Network](/glossary/) services, high uptime | Windows Server, Linux |
 | Real-time | Guaranteed response times     | VxWorks, FreeRTOS     |
 | Embedded  | Limited resources, dedicated  | Car ECU, smart TV     |
 
@@ -585,7 +585,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 
 <div class="table-wrap">
 
-| Algorithm                | Description                                            | Fairness |
+| [Algorithm](/glossary/)                | Description                                            | Fairness |
 | ------------------------ | ------------------------------------------------------ | -------- |
 | Round-robin              | Each process gets a fixed time slice in turn           | High     |
 | Priority-based           | Higher-priority processes get CPU time first           | Low      |
@@ -621,9 +621,9 @@ system Spends more time swapping pages than executing instructions.
 
 </div>
 
-**RAM (Random Access Memory):** When you open a program, it is loaded from secondary storage into
-RAM because RAM is much faster. When you save your work, it is copied from RAM to secondary storage
-so it persists after power off.
+**[RAM (Random Access Memory)](/glossary/):** When you open a program, it is loaded from secondary storage into
+RAM because RAM is much faster. When you save your [work](/glossary/), it is copied from RAM to secondary storage
+so it persists after [power](/glossary/) off.
 
 **ROM (Read Only Memory):** Contains the BIOS/UEFI, which is the first code the CPU executes when
 The computer is powered on. The BIOS initialises hardware and loads the operating system from disk
@@ -667,7 +667,7 @@ into RAM.
 
 - A photographer storing thousands of RAW images needs high capacity (HDD or cloud).
 - A video editor needs fast read/write speeds (SSD).
-- A student backing up coursework needs portability (USB flash drive).
+- A student backing up [coursework](/glossary/) needs portability (USB flash drive).
 - A business sharing files across offices needs cloud storage with collaboration features.
 
 **HDD vs SSD in detail:**
@@ -708,7 +708,7 @@ Pacemakers, smart thermostats.
 | Feature                | Embedded System       | General-Purpose Computer  |
 | ---------------------- | --------------------- | ------------------------- |
 | Purpose                | Single, specific task | Multiple tasks            |
-| Software               | Fixed (in ROM/flash)  | Changeable (install apps) |
+| [Software](/glossary/)               | Fixed (in ROM/flash)  | Changeable (install apps) |
 | User interface         | Minimal or none       | Full GUI                  |
 | Processing power       | Limited               | High                      |
 | Real-time requirements | Often required        | Not required              |

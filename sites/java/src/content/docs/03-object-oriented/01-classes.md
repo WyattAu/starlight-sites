@@ -18,7 +18,7 @@ import Citations from '@components/Citations.astro'
 
 ## Class Declaration
 
-A Java class is a template that defines the structure and behavior of objects. Every class
+A Java [class](/glossary/) is a template that defines the structure and behavior of objects. Every class
 Declaration in Java ultimately inherits from `java.lang.Object`Either explicitly or implicitly.
 
 ```java
@@ -49,17 +49,17 @@ public final class ImmutableList<E> extends AbstractList<E> implements List<E>, 
 
 :::note
 [JLS §8.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.1) defines class
-Declarations. The top-level class can be `public` or package-private (no modifier). Only one
+Declarations. The top-level class can be `public` or [package](/glossary/)-private (no modifier). Only one
 `public` class per compilation unit (.java file) is permitted.
 :::
 
-A class body can contain: field declarations, method declarations, constructors, static and instance
-Initializer blocks, nested class and interface declarations, and enum declarations.
+A class body can contain: field declarations, method declarations, constructors, [static](/glossary/) and instance
+Initializer blocks, nested class and [interface](/glossary/) declarations, and [enum](/glossary/) declarations.
 
 ## Constructors
 
-A constructor initializes a new instance of a class. Constructors are not methods -- they have no
-Return type, not even `void`And they are invoked only via the `new` keyword (or reflection).
+A [constructor](/glossary/) initializes a new instance of a class. Constructors are not methods -- they have no
+Return type, not even `void`And they are invoked only via the `new` keyword (or [reflection](/glossary/)).
 
 ### No-Arg Constructor
 
@@ -254,7 +254,7 @@ class SubclassDemo extends AccessDemo {
 :::caution
 Package can access a `protected` member only through `this` or a reference of the subclass's own
 Type. It cannot access the `protected` member through a reference of the superclass type, even if
-the actual object is an instance of the subclass.
+the actual [object](/glossary/) is an instance of the subclass.
 :::
 
 :::note
@@ -393,7 +393,7 @@ Subclasses). Methods on `final` classes are implicitly `final` as well.
 
 ## Abstract Classes
 
-An abstract class is a class that is designed to be subclassed. It may contain abstract methods
+An [abstract class](/glossary/) is a class that is designed to be subclassed. It may contain abstract methods
 (declared without a body) and concrete methods. Abstract classes **cannot be instantiated**
 Directly.
 
@@ -514,7 +514,7 @@ public interface Logger {
 
 ### Functional Interfaces
 
-A functional interface is an interface with exactly one abstract method (SAM -- Single Abstract
+A [functional interface](/glossary/) is an interface with exactly one abstract method (SAM -- Single Abstract
 Method). It serves as the target type for lambda expressions and method references.
 
 ```java
@@ -573,7 +573,7 @@ Interface evolution practically impossible for widely-used interfaces like `Coll
 Default methods solve this by providing a **default implementation** that existing classes inherit
 Automatically. The implementing class does not need to change. This is fundamentally an API
 Evolution mechanism, not a mixin or trait system -- Java chose to keep the solution minimal rather
-than introducing full multiple inheritance of behavior.
+than introducing full multiple [inheritance](/glossary/) of behavior.
 
 The diamond problem is resolved by explicit rules: if a class inherits the same default method from
 Two interfaces, it must override the method and resolve the conflict explicitly using
@@ -689,7 +689,7 @@ Writer w = new Writer() {
 };
 ```
 
-Anonymous classes can capture effectively final local variables from the enclosing scope. Each
+Anonymous classes can capture effectively [final](/glossary/) local variables from the enclosing scope. Each
 Anonymous class instance holds a reference to the enclosing instance (if defined in a non-static
 Context).
 
@@ -752,7 +752,7 @@ public Iterator<E> filteredIterator(final Predicate<? super E> predicate) {
 </div>
 
 :::caution
-Implicit reference to its enclosing instance, which can prevent garbage collection of the enclosing
+Implicit reference to its enclosing instance, which can prevent [garbage collection](/glossary/) of the enclosing
 Object and creates a coupling that makes testing harder. Use a member inner class only when it
 Genuinely needs to access the enclosing instance's state.
 :::
@@ -786,7 +786,7 @@ Which supports multiple inheritance. The reasons are:
    solved.
 
 4. **Interfaces provide multiple subtyping**: Java compensates for single inheritance by allowing a
-   class to implement any number of interfaces. This gives you the type polymorphism benefit of
+   class to implement any number of interfaces. This gives you the type [polymorphism](/glossary/) benefit of
    multiple inheritance without the implementation complexity.
 
 ```mermaid
@@ -955,7 +955,7 @@ Programs.
 
 ### toString()
 
-Returns a string representation of the object. The default implementation returns
+Returns a [string](/glossary/) representation of the object. The default implementation returns
 `getClass().getName() + "@" + Integer.toHexString(hashCode())`. Which is rarely useful.
 
 ```java
@@ -1312,7 +1312,7 @@ public static <T extends Number & Serializable & Cloneable> void process(T item)
 
 ### Wildcards
 
-Wildcards (`?`) represent an unknown type. They are used primarily in method signatures to increase
+[Wildcards](/glossary/) (`?`) represent an unknown type. They are used primarily in method signatures to increase
 API flexibility.
 
 **Upper-bounded wildcard** (`? extends T`): accepts `T` or any subtype of `T`. Used when you only
@@ -1355,7 +1355,7 @@ List<String> strings = new ArrayList<>();
 ```
 
 **Unbounded wildcard** (`?`): accepts any type. Used when you need a generic type but do not depend
-On the specific type parameter.
+On the specific [type parameter](/glossary/).
 
 ```java
 // Can accept List<String>, List<Integer>, List<Object>, etc.
@@ -1367,7 +1367,7 @@ public static int size(List<?> list) {
 // because you don't know what type ? represents
 ```
 
-**PECS mnemonic** (Producer Extends, Consumer Super): if a parameterized type is a **producer** (you
+**PECS mnemonic** (Producer Extends, [Consumer](/glossary/) Super): if a parameterized type is a **producer** (you
 Read from it), use `? extends T`. If it is a **consumer** (you write to it), use `? super T`.
 
 ```java
@@ -1456,7 +1456,7 @@ graph TD
    contract, `HashMap` and `HashSet` would silently fail -- equal objects could end up in different
    buckets. The contract is a correctness invariant, not a suggestion.
 
-4. **Access modifiers enforce encapsulation boundaries.** `private` ensures invariants cannot be
+4. **Access modifiers enforce [encapsulation](/glossary/) boundaries.** `private` ensures invariants cannot be
    violated from outside the class. `protected` provides extension points for subclasses.
    `package-private` enables cooperation within a package. `public` defines the API contract.
 
@@ -1487,7 +1487,7 @@ graph TD
 
 ## Intuition
 
-Classes are blueprints for creating objects. A class defines fields (state) and methods (behavior), and every class ultimately extends Object, inheriting equals, hashCode, and toString. Interfaces are contracts that specify what a class must do without defining how -- Java's implicit interface satisfaction means any type that implements the required methods automatically satisfies the interface. Abstract classes provide partial implementation for closely related types, while interfaces define capabilities that unrelated types can share. The equals/hashCode contract is critical because hash-based collections depend on it -- if two objects are equal, they must have the same hash code or HashMap will silently fail.
+Classes are blueprints for creating objects. A class defines fields (state) and methods (behavior), and every class ultimately extends Object, inheriting equals, hashCode, and toString. Interfaces are contracts that specify what a class must do without defining how -- Java's implicit interface satisfaction means any type that implements the required methods automatically satisfies the interface. Abstract classes provide partial implementation for closely related types, while interfaces define capabilities that unrelated types can share. The equals/hashCode contract is critical because hash-based collections depend on it -- if two objects are equal, they must have the same hash code or [HashMap](/glossary/) will silently fail.
 
 <Citations sources={[
   {title="Effective Java", author="Bloch", year="2018", type="book"},
@@ -1498,5 +1498,5 @@ Classes are blueprints for creating objects. A class defines fields (state) and 
 
 - [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- extending classes and overriding methods
 - [Collections Framework](/04-collections/collections-framework/) -- equals/hashCode in practice
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- records as data carriers
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- [records](/glossary/) as data carriers
 :::

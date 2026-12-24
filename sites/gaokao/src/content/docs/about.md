@@ -11,13 +11,13 @@ categories:
 
 ## About Wyatt's Notes, Gaokao
 
-Wyatt's Notes offers study materials for the Gaokao (高考), China's national college entrance examination. The Gaokao is one of the world's most competitive exams, taken by over 10 million students annually and determining university admissions across all Chinese provinces.
+Wyatt's Notes offers study materials for the [Gaokao (高考)](/glossary/), China's [national college entrance examination](/glossary/). The Gaokao is one of the world's most competitive exams, taken by over 10 million students annually and determining university admissions across all Chinese provinces.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with knowledge of the Chinese national curriculum. Content covers the core subjects tested on the Gaokao, structured according to the Ministry of Education's curriculum standards.
 
-Materials emphasise the problem-solving techniques and mathematical rigour that Gaokao examinations demand. Content is informed by analysis of past papers, provincial variations, and the exam's emphasis on both foundational knowledge and higher-order thinking.
+Materials emphasise the problem-solving techniques and mathematical rigour that Gaokao examinations demand. Content is informed by analysis of [past papers](/glossary/), provincial variations, and the exam's emphasis on both foundational knowledge and higher-order thinking.
 
 ### What You'll Find
 
@@ -60,7 +60,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, spaced repetition flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems

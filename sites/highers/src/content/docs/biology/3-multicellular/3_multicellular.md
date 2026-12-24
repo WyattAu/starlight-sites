@@ -42,7 +42,7 @@ Types.
 
 </div>
 
-**Cell differentiation:** The process by which cells become specialised. All body cells have the
+**Cell [differentiation](/glossary/):** The process by which cells become specialised. All body cells have the
 Same genes, but different genes are switched on (expressed) or off in different cell types.
 
 **Transcription factors** and **epigenetic modifications** (e.g., DNA methylation, histone
@@ -147,7 +147,7 @@ A **synapse** is the junction between two neurones or between a neurone and an e
 4. Neurotransmitter is released into the synaptic cleft
 5. Neurotransmitter binds to receptors on the postsynaptic membrane
 6. Ion channels open, causing depolarisation (excitatory) or hyperpolarisation (inhibitory)
-7. Neurotransmitter is broken down by enzymes or reabsorbed (recycled)
+7. Neurotransmitter is broken down by [enzymes](/glossary/) or reabsorbed (recycled)
 
 **Example:** Acetylcholine is a common excitatory neurotransmitter. It is broken down by
 Acetylcholinesterase in the synaptic cleft.
@@ -188,7 +188,7 @@ bloodstream.
 | Adrenaline | Adrenal medulla        | Fight or flight response      |
 | Insulin    | Pancreas (beta cells)  | Lowers blood glucose          |
 | Glucagon   | Pancreas (alpha cells) | Raises blood glucose          |
-| Thyroxine  | Thyroid                | Regulates metabolism          |
+| Thyroxine  | Thyroid                | Regulates [metabolism](/glossary/)          |
 | ADH        | Posterior pituitary    | Water reabsorption in kidneys |
 | FSH/LH     | Anterior pituitary     | Reproductive cycle            |
 
@@ -206,7 +206,7 @@ bloodstream.
 
 - Glycogenesis (glucose to glycogen in liver and muscle)
 - Increased glucose uptake by cells
-- Increased respiration
+- Increased [respiration](/glossary/)
 
 1. Blood glucose falls to normal
 
@@ -275,7 +275,7 @@ $$
 
 - Large surface area (millions of alveoli)
 - Thin walls (one cell thick)
-- Dense capillary network
+- Dense capillary [network](/glossary/)
 - Moist surface for gas dissolution
 - Maintained concentration gradient by blood flow and ventilation
 
@@ -361,7 +361,7 @@ lacteal (for fatty acids and glycerol).
 4. A person has a stroke volume of $80 \mathrm{ mL}$ and a heart rate of $65 \mathrm{ bpm}$. Calculate
    the cardiac output.
 
-5. Describe how insulin and glucagon work together to maintain blood glucose homeostasis.
+5. Describe how insulin and glucagon [work](/glossary/) together to maintain blood glucose [homeostasis](/glossary/).
 
 6. Explain how alveoli are adapted for efficient gas exchange, referring to Fick's Law.
 
@@ -743,7 +743,7 @@ shortening the sarcomere. The process:
 3. Calcium ions are released from the sarcoplasmic reticulum.
 4. Calcium binds to troponin, which moves tropomyosin away from the myosin-binding sites on actin.
 5. Myosin heads bind to actin, forming cross-bridges.
-6. The myosin heads undergo a power stroke, pulling the actin filaments towards the centre of the
+6. The myosin heads undergo a [power](/glossary/) stroke, pulling the actin filaments towards the centre of the
    sarcomere.
 7. ATP binds to the myosin heads, causing them to detach from actin.
 8. ATP is hydrolysed, re-cocking the myosin heads for another cycle.

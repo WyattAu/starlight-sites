@@ -25,7 +25,7 @@ The `unsafe` keyword grants access to five capabilities that the compiler cannot
 4. **Implement unsafe traits**, `unsafe impl Send for T {}`
 5. **Access union fields**. Unions require unsafe for field access
 
-`unsafe` does not disable the borrow checker. It does not bypass Rust's safety guarantees, it
+`unsafe` does not disable the [borrow](/glossary/) checker. It does not bypass Rust's safety guarantees, it
 Allows you to do things that the compiler cannot prove are safe. You are responsible for maintaining
 all invariants manually.
 
@@ -107,7 +107,7 @@ let reference: Option<&i32> = unsafe { null.as_ref() };
 assert_eq!(reference, None);
 ```
 
-`as_ref()` returns `None` for null pointers, preventing undefined behavior from null dereferences.
+`as_ref()` returns `None` for null pointers, preventing [undefined behavior](/glossary/) from null dereferences.
 
 ### Pointer Arithmetic
 
@@ -201,7 +201,7 @@ The caller of `push` does not need `unsafe`the safety invariant is maintained in
 ### `Send` and `Sync`
 
 The `Send` and `Sync` traits are auto-implemented by the compiler. Manually implementing them is
-`unsafe` because you are asserting thread safety that the compiler cannot verify:
+`unsafe` because you are asserting [thread](/glossary/) safety that the compiler cannot verify:
 
 ```rust
 struct MyType {
@@ -214,8 +214,8 @@ unsafe impl Sync for MyType {}
 :::
 
 :::danger
-Only do this when you can rigorously prove thread safety. This requires that the raw Pointer is only
-accessed through a synchronization mechanism (mutex, atomic, etc.) that the compiler Cannot see.
+Only do this when you can rigorously prove thread safety. This requires that the [raw Pointer](/glossary/) is only
+accessed through a synchronization mechanism ([mutex](/glossary/), [atomic](/glossary/), etc.) that the compiler Cannot see.
 
 ### Global Allocator
 
@@ -317,7 +317,7 @@ cbindgen --config cbindgen.toml --crate my_lib --output my_lib.h
 
 1. Rust `extern "C"` functions must not panic across the FFI boundary
 2. C strings are null-terminated; Rust strings are not. Use `CString`/`CStr`
-3. C does not have Move semantics. Rust values passed to C must be `Copy` or leaked
+3. C does not have [Move](/glossary/) semantics. Rust values passed to C must be `Copy` or leaked
 4. C does not have destructors. Resources allocated by Rust and passed to C must be freed manually
    or through a callback
 5. The ABI must match, `"C"` is the most portable, but platform-specific ABIs exist
@@ -393,7 +393,7 @@ Understanding how `Vec` works internally is essential for writing unsafe code co
 
 Arena allocation allocates from a contiguous memory region. All allocations are freed at once when
 the arena is dropped. This eliminates per-allocation deallocation overhead and ensures all
-References have the same lifetime:
+References have the same [lifetime](/glossary/):
 
 ```rust
 struct Arena {
@@ -498,7 +498,7 @@ cargo +nightly miri run
 - Invalid memory alignment
 - Data races
 - Null pointer dereferences
-- Invalid enum discriminants
+- Invalid [enum](/glossary/) discriminants
 
 ## Testing Unsafe Code
 
@@ -568,8 +568,8 @@ Exercises edge cases that hand-written tests may miss.
 
 ### Anti-Patterns
 
-1. **Bypassing the borrow checker**. If the borrow checker rejects your code, redesign the data
-   flow. `unsafe` to bypass borrow checking almost always introduces soundness bugs.
+1. **Bypassing the [borrow checker](/glossary/)**. If the borrow checker rejects your code, redesign the data
+   flow. `unsafe` to bypass borrow checking almost always introduces [soundness](/glossary/) bugs.
 2. **Premature optimization**. Benchmark first, use `unsafe` only when profiling shows it is
    necessary.
 3. **Raw pointers for convenience**. Use references and smart pointers unless you have a specific
@@ -600,7 +600,7 @@ Exercises edge cases that hand-written tests may miss.
    contain exactly the operations that require `unsafe`. With clear comments explaining why they are
    safe.
 
-8. **Assuming layout.** Unless `#[repr(C)]` is specified, the compiler may reorder struct fields and
+8. **Assuming layout.** Unless `#[repr(C)]` is specified, the compiler may reorder [struct](/glossary/) fields and
    add padding. Do not rely on field order or offset calculations without explicit `repr`.
 
 9. **Thread safety assertions without proof.** Manually implementing `Send` or `Sync` without a
@@ -853,7 +853,7 @@ is a subset of UTF-8), so the conversion is safe.
 
 ### `cxx` Crate
 
-The `cxx` crate provides safe C++ interoperability:
+The `cxx` [crate](/glossary/) provides safe C++ interoperability:
 
 ```toml
 [dependencies]
@@ -931,7 +931,7 @@ linked above.
 
 ## Intuition
 
-Unsafe Rust is the escape hatch from the borrow checker's safety guarantees. Think of it as signing a contract: the compiler says "I cannot verify this is safe, so you are responsible for保证ing it." You get five superpowers: dereferencing raw pointers, calling unsafe functions, accessing mutable statics, implementing unsafe traits, and accessing union fields. The key insight is that unsafe does not disable the borrow checker; it directly lets you do things the checker cannot prove are safe. Most Rust code is safe; unsafe is reserved for FFI, low-level optimisations, and building safe abstractions.
+[Unsafe Rust](/glossary/) is the escape hatch from the borrow checker's safety guarantees. Think of it as signing a contract: the compiler says "I cannot verify this is safe, so you are responsible for保证ing it." You get five superpowers: dereferencing raw pointers, calling unsafe functions, accessing mutable statics, implementing unsafe traits, and accessing union fields. The key insight is that unsafe does not disable the borrow checker; it directly lets you do things the checker cannot prove are safe. Most Rust code is safe; unsafe is reserved for FFI, low-level optimisations, and building safe abstractions.
 
 ## Cross-References
 

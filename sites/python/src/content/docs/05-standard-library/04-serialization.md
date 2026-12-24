@@ -17,7 +17,7 @@ description: "The module is the standard way to serialize Python objects to JSON
 
 ## JSON
 
-The `json` module is the standard way to serialize Python objects to JSON and back. It ships with
+The `json` [module](/glossary/) is the standard way to serialize Python objects to JSON and back. It ships with
 CPython and uses a C extension for performance.
 
 ### Encoding and Decoding
@@ -59,7 +59,7 @@ with open("config.json") as f:
 
 ### Custom Encoders
 
-`json.dumps` accepts a `default` parameter for objects that are not JSON-serializable by default:
+`json.dumps` accepts a `default` [parameter](/glossary/) for objects that are not JSON-serializable by default:
 
 ```python
 import json
@@ -126,7 +126,7 @@ print(f"dumps: {t:.3f}s for 100000 iterations")
 ## pickle
 
 `pickle` serializes Python objects into a binary format. Unlike JSON, it can serialize almost any
-Python object, including custom classes, functions, and circular references.
+Python [object](/glossary/), including custom classes, functions, and circular references.
 
 ### Basic Usage
 
@@ -198,7 +198,7 @@ class Malicious:
 
 ### cloudpickle
 
-The standard `pickle` cannot serialize lambda functions, dynamically defined classes, or objects
+The standard `pickle` cannot serialize [lambda](/glossary/) functions, dynamically defined classes, or objects
 Defined in `__main__`. `cloudpickle` extends pickle to handle these cases:
 
 ```python
@@ -219,7 +219,7 @@ Closures across processes.
 
 ### Pickle and \_\_reduce\_\_
 
-The `__reduce__` method controls how an object is pickled:
+The `__reduce__` [method](/glossary/) controls how an object is pickled:
 
 ```python
 import pickle
@@ -313,7 +313,7 @@ print(data)  # {'host': "localhost'', "port': "localhost''} (or env values)
 ## TOML
 
 TOML (Tom's Obvious Minimal Language) is designed for configuration files. Python 3.11+ includes
-`tomllib` in the standard library.
+`tomllib` in the [standard library](/glossary/).
 
 ### Reading TOML (Python 3.11+)
 
@@ -638,7 +638,7 @@ print(serialized["timestamp"])  # '2025-01-15T00:00:00'
 | Use Case                    | Recommended Format             | Why                               |
 | --------------------------- | ------------------------------ | --------------------------------- |
 | REST API payloads           | JSON                           | Universal support, human-readable |
-| Configuration files         | TOML                           | Clean syntax, type-aware          |
+| Configuration files         | TOML                           | Clean syntax, [type](/glossary/)-aware          |
 | Complex config              | YAML                           | Anchors, references, readability  |
 | Python-only serialization   | pickle                         | Full object graph support         |
 | Distributed Python          | cloudpickle                    | Handles lambdas, closures         |
@@ -969,7 +969,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - Python data structures (lists, dicts, sets)
-- list comprehensions and generators
+- [list](/glossary/) comprehensions and generators
 - object-oriented Python
 - decorators and context managers
 - error handling with try/except

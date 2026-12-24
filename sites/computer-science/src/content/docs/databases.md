@@ -27,8 +27,8 @@ categories:
 A **database** is an organised collection of structured data, managed by a **database management
 System (DBMS)**. A DBMS provides:
 
-- Data definition (schema creation and modification).
-- Data manipulation (query, insert, update, delete).
+- Data definition ([schema](/glossary/) creation and modification).
+- Data manipulation ([query](/glossary/), insert, update, delete).
 - Concurrency control (multiple users accessing data simultaneously).
 - Recovery (restoring data after failures).
 - Security and access control.
@@ -38,10 +38,10 @@ System (DBMS)**. A DBMS provides:
 **Three-schema architecture (ANSI-SPARC):**
 
 The ANSI-SPARC (American National Standards Institute, Standards Planning and Requirements
-Committee) Architecture defines three levels of abstraction:
+Committee) Architecture defines three levels of [abstraction](/glossary/):
 
-1. **External schema (view level):** How different users/applications see the data. Each user group
-   may have a different view. A view may hide or rename columns, join tables, or aggregate data.
+1. **External schema ([view](/glossary/) level):** How different users/applications see the data. Each user group
+   may have a different view. A view may hide or rename columns, [join](/glossary/) tables, or aggregate data.
 2. **Conceptual schema (logical level):** The logical structure of the entire database (tables,
    relationships, constraints). Describes entities, attributes, relationships, integrity
    constraints, and security information. This level is database-wide and is designed by the DBA.
@@ -58,7 +58,7 @@ Internal storage).
   Example: adding a new column to a table does not require modifying existing views that do not
   reference it.
 - **Physical data independence:** The internal schema can change without affecting the conceptual
-  schema. Example: changing from a B+ tree index to a hash index does not require modifying queries
+  schema. Example: changing from a B+ [tree](/glossary/) [index](/glossary/) to a hash index does not require modifying queries
   or table definitions.
 
 ### 1.3 Data Models
@@ -68,7 +68,7 @@ Internal storage).
 - **Entity-Relationship (ER) model:** Conceptual design tool using entities, relationships, and
   attributes.
 - **Object-relational model:** Extends the relational model with object-oriented features
-  (inheritance, complex types, methods). Example: PostgreSQL supports table inheritance and array
+  ([inheritance](/glossary/), complex types, methods). Example: PostgreSQL supports table inheritance and [array](/glossary/)
   types.
 - **NoSQL models:** Document, key-value, graph, column-family (covered in Section 8).
 
@@ -78,17 +78,17 @@ Internal storage).
 
 | Feature        | Relational                       | Object-Relational          | Document                 | Key-Value         | Graph                            | Column-Family                |
 | -------------- | -------------------------------- | -------------------------- | ------------------------ | ----------------- | -------------------------------- | ---------------------------- |
-| Data structure | Tables                           | Tables + objects           | JSON/BSON                | Key-value pairs   | Nodes + edges                    | Column families              |
+| [Data structure](/glossary/) | Tables                           | Tables + objects           | JSON/BSON                | Key-value pairs   | Nodes + edges                    | Column families              |
 | Schema         | Fixed                            | Fixed + extensible         | Flexible                 | Schemaless        | Flexible                         | Flexible per row             |
 | Query language | SQL                              | SQL + extensions           | Varies                   | Get/Set/Scan      | Cypher/Gremlin                   | CQL/SQL-like                 |
-| ACID support   | Full                             | Full                       | Limited                  | Limited           | Per-node                         | Tunable                      |
+| ACID support   | Full                             | Full                       | Limited                  | Limited           | Per-[node](/glossary/)                         | Tunable                      |
 | Scaling        | Vertical                         | Vertical                   | Horizontal               | Horizontal        | Horizontal                       | Horizontal                   |
 | Best for       | Structured data, complex queries | Complex types, inheritance | Content management, APIs | Caching, sessions | Social networks, recommendations | Time series, logs, analytics |
 
 </div>
 
 **Choosing a model.** Relational databases remain the default for structured data with complex
-Queries and strong consistency requirements. NoSQL databases excel when horizontal scalability or
+Queries and strong [consistency](/glossary/) requirements. NoSQL databases excel when horizontal scalability or
 Flexible schemas are paramount. The choice depends on the workload, not on a blanket preference.
 
 ## 2. Relational Model
@@ -115,8 +115,8 @@ Let $R$ be a relation schema.
 - **Superkey:** A set of attributes $K \subseteq R$ such that no two distinct tuples agree on all
   attributes in $K$.
 - **Candidate key:** A minimal superkey (no proper subset is also a superkey).
-- **Primary key:** One of the candidate keys, chosen by the designer.
-- **Foreign key:** An attribute (or set) $FK$ in relation $R_1$ that references the primary key $PK$
+- **[Primary key](/glossary/):** One of the candidate keys, chosen by the designer.
+- **[Foreign key](/glossary/):** An attribute (or set) $FK$ in relation $R_1$ that references the primary key $PK$
   of relation $R_2$. Enforces referential integrity: every value of $FK$ must appear as a value of
   $PK$ in $R_2$ Or be `NULL`.
 
@@ -672,7 +672,7 @@ WHERE E.CourseID = 'CS101';
 ```
 
 `EXPLAIN` shows the estimated plan; `EXPLAIN ANALYZE` also runs the query and shows actual timings.
-Key information: sequential scan vs. Index scan, join algorithm used, estimated vs. Actual row
+Key information: sequential scan vs. Index scan, join [algorithm](/glossary/) used, estimated vs. Actual row
 counts, And execution time.
 
 **Common optimisation guidelines:**
@@ -1010,7 +1010,7 @@ Properties:
 
 **Operations:**
 
-- **Search:** $O(\log_m n)$. At each node, binary search the keys and follow the appropriate child
+- **Search:** $O(\log_m n)$. At each node, [binary search](/glossary/) the keys and follow the appropriate child
   pointer.
 - **Insert:** Find the correct leaf. If the leaf has room, insert. If full, **split** the leaf and
   propagate the median key up. May cascade splits to the root.
@@ -1021,7 +1021,7 @@ Properties:
 **B+ Tree.** Variant where:
 
 - All data records are stored only in leaf nodes (internal nodes store only keys for routing).
-- Leaf nodes are linked in a linked list for efficient range queries.
+- Leaf nodes are linked in a [linked list](/glossary/) for efficient range queries.
 
 This makes B+ trees the standard for database indexing. The linked leaf list allows range scans in
 $O(\log_m n + k)$ where $k$ is the number of records in the range.
@@ -1130,10 +1130,10 @@ me retrace. The point is that deletion can trigger cascading merges up the tree.
 
 ### 5.2 Hash Indexes
 
-**Static hashing.** A hash function $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
+**Static hashing.** A [hash function](/glossary/) $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
 Average lookup: $O(1)$ under uniform hashing. No support for range queries.
 
-**Collision handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
+**[Collision](/glossary/) handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
 
 1. **Separate chaining:** Each bucket contains a linked list of entries. Lookup requires traversing
    the chain. Average chain length under uniform hashing is $n / B$.
@@ -1250,15 +1250,15 @@ Selectivity estimates.
 
 ### 6.1 ACID Properties
 
-A **transaction** is a logical unit of work that must satisfy:
+A **[transaction](/glossary/)** is a logical unit of work that must satisfy:
 
 <div class="table-wrap">
 
 | Property    | Meaning                                                      |
 | ----------- | ------------------------------------------------------------ |
-| Atomicity   | All or nothing: either all operations commit or none         |
+| [Atomicity](/glossary/)   | All or nothing: either all operations commit or none         |
 | Consistency | Transforms the database from one consistent state to another |
-| Isolation   | Concurrent transactions do not interfere with each other     |
+| [Isolation](/glossary/)   | Concurrent transactions do not interfere with each other     |
 | Durability  | Once committed, the effects survive failures                 |
 
 </div>
@@ -1295,7 +1295,7 @@ Transactions execute one after another).
 Access the same data item, and at least one is a write. A schedule is conflict-serialisable if its
 **precedence graph** (also called serialisation graph) is acyclic.
 
-- **Precedence graph:** Nodes are transactions. Draw a directed edge $T_i \to T_j$ if an operation
+- **Precedence graph:** Nodes are transactions. Draw a directed [edge](/glossary/) $T_i \to T_j$ if an operation
   of $T_i$ conflicts with and precedes an operation of $T_j$.
 
 **Theorem 6.1.** A schedule is conflict-serialisable if and only if its precedence graph is acyclic.
@@ -1312,7 +1312,7 @@ Serial schedule $S'$. View equivalence requires:
 3. **Final write:** If $T_i$ performs the final write of $Q$ in $S$ It does so in $S'$.
 
 Every conflict-serialisable schedule is view-serialisable, but the converse does not hold. Testing
-for view serialisability is NP-complete.
+for view serialisability is [NP-complete](/glossary/).
 
 <details>
 <summary>Worked Example 6.1: Testing Conflict Serialisability</summary>
@@ -1344,7 +1344,7 @@ Precedence graph has cycle: $T_1 \to T_2 \to T_1$. **Not conflict-serialisable.*
 
 **Two-Phase Locking (2PL).**
 
-**Protocol:**
+**[Protocol](/glossary/):**
 
 1. **Growing phase:** Acquire locks; do not release any.
 2. **Shrinking phase:** Release locks; do not acquire any.
@@ -1549,7 +1549,7 @@ $$
 
 Efficient for large relations, especially when both are already sorted.
 
-**Hash join.** Build a hash table on the smaller relation (build phase), then probe with the larger
+**Hash join.** Build a [hash table](/glossary/) on the smaller relation (build phase), then probe with the larger
 (probe phase).
 
 $$
@@ -1570,7 +1570,7 @@ Efficient if $S$ has an index on the join attribute and $n_R$ is small.
 
 The optimiser explores the space of equivalent logical plans and physical implementations. For $k$
 Joins, the number of join orderings is $O(k!)$ (left-deep trees) or $O(3^k)$ (bushy trees).
-Practical optimisers use dynamic programming with pruning.
+Practical optimisers use [dynamic programming](/glossary/) with pruning.
 
 **Heuristic transformations:**
 
@@ -1681,7 +1681,7 @@ Since network partitions are inevitable in distributed systems, the real trade-o
 
 </div>
 
-**PACELC.** Extension of CAP: in the absence of partitions, the trade-off is between **latency** And
+**PACELC.** Extension of CAP: in the absence of partitions, the trade-off is between **[latency](/glossary/)** And
 **consistency**.
 
 :::caution
@@ -1859,7 +1859,7 @@ reader returns the most recent version among the 3 responses.
    external views.
 
 2. Compare the relational and graph data models. Give two concrete scenarios where a graph database
-   would be preferable to a relational database, explaining why.
+   would be preferable to a [relational database](/glossary/), explaining why.
 
 3. A university uses a relational database for student records and a document store for course
    materials. Discuss the benefits and challenges of this polyglot persistence approach.
@@ -2031,7 +2031,7 @@ flowchart TD
 - SQL fundamentals: `SELECT`, `JOIN` (inner, left, right, full), `GROUP BY`, `HAVING`, subqueries.
 - Normalisation: 1NF (atomic values), 2NF (no partial dependencies), 3NF (no transitive
   dependencies), BCNF.
-- ACID properties: Atomicity, Consistency, Isolation, Durability, guarantee reliable transactions.
+- [ACID properties](/glossary/): Atomicity, Consistency, Isolation, Durability, guarantee reliable transactions.
 - Indexing: B+ tree indexes speed up point and range queries; trade-off between query speed and
   update overhead.
 
@@ -2053,7 +2053,7 @@ flowchart TD
 
 ## Intuition
 
-Databases solve a deceptively simple problem: how do you store and retrieve structured data reliably, concurrently, and efficiently? The relational model, tables with rows and columns, linked by primary and foreign keys, provides a clean mathematical foundation based on set theory and first-order logic. SQL is the query language that lets you express complex questions (find all students who have taken every CS course) without specifying _how_ to retrieve the answer. The database management system (DBMS) figures out the most efficient execution plan, using indexes (B+ trees) to avoid scanning entire tables and query optimisation to reorder operations.
+Databases solve a deceptively simple problem: how do you store and retrieve structured data reliably, concurrently, and efficiently? The relational model, tables with rows and columns, linked by primary and foreign keys, provides a clean mathematical foundation based on set theory and first-order logic. SQL is the query language that lets you express complex questions (find all students who have taken every CS course) without specifying _how_ to retrieve the answer. The [database management system (DBMS)](/glossary/) figures out the most efficient execution plan, using indexes (B+ trees) to avoid scanning entire tables and query optimisation to reorder operations.
 
 Normalisation is the process of designing tables so that each fact is stored in exactly one place. Without normalisation, updating a student's name might require modifying rows in multiple tables, and if you miss one, the database becomes inconsistent. The normal forms (1NF through BCNF) are progressively stricter conditions that eliminate redundancy and update anomalies. BCNF requires that every non-trivial functional dependency has a superkey as its determinant. The trade-off is that highly normalised schemas may require expensive joins for common queries, so practical database design often denormalises strategically.
 

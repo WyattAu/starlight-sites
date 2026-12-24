@@ -23,7 +23,7 @@ categories:
 ## Plant Biology
 
 This topic covers plant structure, transport in plants, reproduction, growth, and plant responses to
-stimuli. Plant biology is a core area of the Irish Leaving Certificate Biology syllabus and
+stimuli. [Plant biology](/glossary/) is a core area of the Irish [Leaving Certificate](/glossary/) Biology syllabus and
 underpins understanding of ecosystems, agriculture, and human physiology.
 
 ## Plant Structure
@@ -39,7 +39,7 @@ Root hair cells are specialised epidermal cells for absorption. The cuticle is m
 Lipid polymer secreted by epidermal cells, which is impermeable to water. This adaptation is
 particularly important in terrestrial plants that face the constant risk of desiccation.
 
-**Ground tissue (parenchyma):** fills the interior of the plant. Involved in photosynthesis,
+**Ground tissue (parenchyma):** fills the interior of the plant. Involved in [photosynthesis](/glossary/),
 Storage, and support. Parenchyma cells are thin-walled, living cells that remain capable of cell
 Division. In leaves, parenchyma cells in the mesophyll contain chloroplasts for photosynthesis. In
 roots and stems, parenchyma cells store starch, oils, or water. Two specialised forms of ground
@@ -57,7 +57,7 @@ Throughout the plant.
 - **Phloem:** transports organic substances (mainly sucrose) from leaves to the rest of the plant.
   Composed of living cells (sieve tube elements and companion cells). Sieve tube elements have
   perforated end walls called sieve plates that allow sap to flow. Companion cells are metabolically
-  active and provide energy for loading and unloading sugars.
+  active and provide [energy](/glossary/) for loading and unloading sugars.
 
 ### Leaf Structure (OL/HL)
 
@@ -92,7 +92,7 @@ opening the stomata.
 
 ### Root Structure (OL/HL)
 
-**Functions:** anchorage, absorption of water and minerals, and storage (in some species such as
+**[Functions](/glossary/):** anchorage, absorption of water and minerals, and storage (in some species such as
 Carrots and turnips).
 
 **Root hair cells:** increase surface area for absorption. Each root hair is a tubular extension of
@@ -167,7 +167,7 @@ Relies on the physical properties of water molecules.
 1. Water evaporates from the spongy mesophyll cell walls into the air spaces (transpiration).
 2. This creates a tension (negative pressure) that pulls water up the xylem. The water column is
    under tension, which can reach pressures as low as $-2$ MPa in tall trees.
-3. Water molecules cohere to each other via hydrogen bonding, creating a continuous unbroken column
+3. Water molecules cohere to each other via hydrogen [bonding](/glossary/), creating a continuous unbroken column
    from root to leaf.
 4. Water molecules adhere to the walls of the xylem (adhesion), which helps resist the downward pull
    of gravity.
@@ -359,9 +359,9 @@ develops if fertilisation has occurred, avoiding waste of resources.
 
 **Conditions for germination:**
 
-- **Water:** for enzyme activation (hydrolytic enzymes break down stored food), metabolic processes,
+- **Water:** for enzyme activation (hydrolytic [enzymes](/glossary/) break down stored food), metabolic processes,
   and to swell and burst the seed coat (imbibition).
-- **Oxygen:** for aerobic respiration to provide ATP for cell division and growth.
+- **Oxygen:** for aerobic [respiration](/glossary/) to provide ATP for cell division and growth.
 - **Suitable temperature:** for optimal enzyme activity ( $20$--$30\degree C$ for temperate
   species).
 - Some seeds also require light or specific temperature treatments (stratification, scarification)

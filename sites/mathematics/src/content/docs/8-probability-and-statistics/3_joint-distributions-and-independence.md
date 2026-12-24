@@ -36,11 +36,11 @@ about $X$ and everything about $Y$ tells you nothing about how they move
 together.
 
 That is not a technicality; it is the entire subject of dependence. The joint
-distribution is extra information, and covariance and correlation are attempts
+distribution is extra information, and covariance and [correlation](/glossary/) are attempts
 to summarise one aspect of it.
 
 **Worked example (the canonical counterexample).** Let $X$ be standard normal
-and let $Y = X$ with probability $\frac12$ and $Y = -X$ with probability
+and let $Y = X$ with [probability](/glossary/) $\frac12$ and $Y = -X$ with probability
 $\frac12$, independently of $X$'s value. Then $Y$ is also standard normal, so
 $X$ and $Y$ have identical marginals. But $(X, Y)$ and $(X, -X)$ are completely
 different joint distributions: one is concentrated on the diagonal, the other on
@@ -124,11 +124,11 @@ $$
 E[Y | X = x] = \int_{-\infty}^{\infty} y\, f_{Y|X}(y|x)\, dy
 $$
 
-The random variable $E[Y | X]$ has the property that $E[E[Y|X]] = E[Y]$ (law of total expectation).
+The [random variable](/glossary/) $E[Y | X]$ has the property that $E[E[Y|X]] = E[Y]$ (law of total expectation).
 
 ### 3.5 The Bivariate Normal Distribution
 
-The bivariate normal distribution has joint PDF:
+The bivariate [normal distribution](/glossary/) has joint PDF:
 
 $$
 f_{X,Y}(x, y) = \frac{1}{2\pi\sigma_X\sigma_Y\sqrt{1 - \rho^2}} \exp\left(-\frac{1}{2(1 - \rho^2)}\left[\frac{(x - \mu_X)^2}{\sigma_X^2} - 2\rho\frac{(x - \mu_X)(y - \mu_Y)}{\sigma_X\sigma_Y} + \frac{(y - \mu_Y)^2}{\sigma_Y^2}\right]\right)
@@ -151,7 +151,7 @@ $$
 f_{U,V}(u, v) = f_{X,Y}(g^{-1}(u, v)) \cdot |\det J_{g^{-1}}|
 $$
 
-where $J$ is the Jacobian matrix of the inverse transformation.
+where $J$ is the Jacobian [matrix](/glossary/) of the inverse transformation.
 
 **Example.** Let $X, Y$ be independent exponential($\lambda$) random variables. The joint PDF of
 $U = X + Y$ and $V = X/(X + Y)$ factors as $f_{U,V}(u, v) = \lambda^2 u e^{-\lambda u}
@@ -175,14 +175,14 @@ For moment generating functions: $M_Z(t) = M_X(t)\, M_Y(t)$.
 | Claim | True? | Counterexample |
 | ----- | ----- | -------------- |
 | Marginals determine the joint | no | $Y = X$ versus $Y = -X$ with $X$ standard normal |
-| $\operatorname{Cov}(X,Y) = 0$ implies independence | no | $X$ uniform on $[-1,1]$, $Y = X^2$: covariance is exactly 0, but $Y$ is a function of $X$ |
+| $\operatorname{Cov}(X,Y) = 0$ implies independence | no | $X$ uniform on $[-1,1]$, $Y = X^2$: covariance is exactly 0, but $Y$ is a [function](/glossary/) of $X$ |
 | Correlation measures dependence strength | no | Anscombe's quartet: four datasets with identical correlation 0.816 and completely different shapes |
 | The sum of two normals is normal | no | unless they are *jointly* normal (bivariate normal) |
 | Independence is symmetric in marginals | yes | it is, but only because it is defined on the product measure |
 
 </div>
 
-**Uncorrelated does not mean independent.** The $Y = X^2$ example is the one to
+**Uncorrelated does not [mean](/glossary/) independent.** The $Y = X^2$ example is the one to
 remember: $Y$ is completely determined by $X$, yet the covariance is zero by
 symmetry. Correlation measures *linear* dependence only, and it is blind to
 every other kind.
@@ -210,14 +210,14 @@ around -- not because data is normal, but because theorems are provable.
 
 Mix these with material from [Random
 Variables](/8-probability-and-statistics/random-variables/), [Limit
-Theorems](/8-probability-and-statistics/limit-theorems/) and [Measure
+Theorems](/8-probability-and-statistics/[limit](/glossary/)-theorems/) and [Measure
 Theory](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/).
 
 1. (Probability.) Show that if $X$ and $Y$ are independent then
    $\operatorname{Cov}(X, Y) = 0$, and give the counterexample showing the
    converse fails.
 2. (Probability.) Show $\operatorname{Var}(X + Y) = \operatorname{Var}(X) +
-   \operatorname{Var}(Y) + 2\operatorname{Cov}(X, Y)$, and deduce the variance
+   \operatorname{Var}(Y) + 2\operatorname{Cov}(X, Y)$, and deduce the [variance](/glossary/)
    of a sum of independent variables.
 3. (Probability.) Show that the bivariate normal with correlation $
 ho$ has
@@ -251,7 +251,7 @@ Find the joint distribution of $(X, Y)$ and compute $\mathrm{Cov}(X, Y)$.
 
 **Law of total probability:** $f_Y(y) = \int_{-\infty}^{\infty} f_{Y|X}(y|x)\, f_X(x)\, dx$.
 
-**Bayes' theorem:** $f_{X|Y}(x|y) = \frac{f_{Y|X}(y|x)\, f_X(x)}{f_Y(y)} = \frac{f_{Y|X}(y|x)\, f_X(x)}{\int f_{Y|X}(y|t)\, f_X(t)\, dt}$.
+**[Bayes' theorem](/glossary/):** $f_{X|Y}(x|y) = \frac{f_{Y|X}(y|x)\, f_X(x)}{f_Y(y)} = \frac{f_{Y|X}(y|x)\, f_X(x)}{\int f_{Y|X}(y|t)\, f_X(t)\, dt}$.
 
 ### 3.10 Moment Generating Functions for Joint Distributions
 
@@ -262,7 +262,7 @@ M_{X,Y}(s, t) = E[e^{sX + tY}]
 $$
 
 If $X$ and $Y$ are independent, then $M_{X,Y}(s, t) = M_X(s)\, M_Y(t)$. Joint moments can be
-recovered by differentiation:
+recovered by [differentiation](/glossary/):
 
 $$
 E[X^m Y^n] = \frac{\partial^{m+n}}{\partial s^m \partial t^n} M_{X,Y}(s, t)\big|_{s=t=0}
@@ -298,7 +298,7 @@ Linear regression fits a straight line to the data, but if the relationship betw
 
 ## Intuition
 
-Joint distributions describe how two or more random variables vary together. Independence means knowing one variable tells you nothing about the other, which mathematically factorizes the joint distribution into a product. Dependence creates structure: positive correlation means variables tend to move together, negative correlation means they move oppositely. The marginal distribution is what you see when you ignore one variable, like looking at a 3D landscape from above. Conditional distributions slice the joint distribution along one variable, revealing how the other behaves given specific information. These concepts form the backbone of statistical modeling.
+Joint distributions describe how two or more random variables vary together. Independence means knowing one [variable](/glossary/) tells you nothing about the other, which mathematically factorizes the joint distribution into a product. Dependence creates structure: positive correlation means variables tend to move together, negative correlation means they move oppositely. The marginal distribution is what you see when you ignore one variable, like looking at a 3D landscape from above. Conditional distributions slice the joint distribution along one variable, revealing how the other behaves given specific information. These concepts form the backbone of statistical modeling.
 
 ## Cross-References
 

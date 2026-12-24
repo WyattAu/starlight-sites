@@ -21,7 +21,7 @@ the checking.
 ## The standard
 
 Definitions precede use. Each new mechanic is shown on a worked example before it is generalised.
-Adjusting entries are justified by the accrual principle rather than asserted. Where frameworks
+[Adjusting entries](/glossary/) are justified by the [accrual principle](/glossary/) rather than asserted. Where frameworks
 differ (IFRS and US GAAP), the difference is named rather than averaged.
 
 ## The discipline framing
@@ -34,8 +34,8 @@ shortness is the point.
 ## Reading order
 
 [Foundations](/1-foundations/) before [The Accounting Cycle](/2-the-accounting-cycle/). The
-cycle pages assume the equation, the entry rule, and the trial balance as established in
-Foundations, and their worked examples run a full period end to end; so reading them first is
+cycle pages assume the equation, the entry rule, and the [trial balance](/glossary/) as established in
+Foundations, and their worked examples run a full [period](/glossary/) end to end; so reading them first is
 reading the payoff without the setup.
 
 ## Frameworks

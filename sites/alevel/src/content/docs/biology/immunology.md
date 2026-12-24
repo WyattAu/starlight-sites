@@ -1379,7 +1379,7 @@ When tissue is damaged (by infection, trauma, heat, or chemicals):
    tissue debris).
 
 5. **Tissue repair**: once the infection is cleared, macrophages release growth factors that
-   stimulate tissue repair and regeneration.
+   stimulate tissue repair and [regeneration](/glossary/).
 
 6. **Resolution**: anti-inflammatory cytokines (IL-10, TGF-$\beta$) suppress the inflammatory
    response, and the tissue returns to normal.

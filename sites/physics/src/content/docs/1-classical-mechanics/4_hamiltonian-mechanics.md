@@ -53,9 +53,9 @@ The Lagrangian is the better formulation for solving a specific problem
 quickly; the Hamiltonian is the better one for understanding the structure of
 the solution space.
 
-**History.** William Rowan Hamilton's two papers of 1833 and 1835 (*On a General Method in Dynamics*) recast Lagrange's mechanics in terms of the function now bearing his name, building on Adrien-Marie Legendre's 1787 transformation. The term phase space for the geometry of all possible states entered the language through James Clerk Maxwell's 1868 work and Ludwig Boltzmann's statistical mechanics: the picture of nature as points flowing through a space of states is Hamilton's inheritance.
+**History.** William Rowan Hamilton's two papers of 1833 and 1835 (*On a General Method in Dynamics*) recast Lagrange's mechanics in terms of the function now bearing his name, building on Adrien-Marie Legendre's 1787 transformation. The term phase space for the geometry of all possible states entered the language through James Clerk Maxwell's 1868 [work](/glossary/) and Ludwig Boltzmann's statistical mechanics: the picture of nature as points flowing through a space of states is Hamilton's inheritance.
 
-**Ponder (attempt the swap).** The Lagrangian takes positions and velocities. Attempt to invent the transformation that swaps velocity for momentum as the independent variable: given L(q, v), what combination of L and v produces a function of q and p that contains the same physics? Try it on L = (1/2) m v^2 - V(x).
+**Ponder (attempt the swap).** The Lagrangian takes positions and velocities. Attempt to invent the transformation that swaps [velocity](/glossary/) for [momentum](/glossary/) as the independent variable: given L(q, v), what combination of L and v produces a function of q and p that contains the same physics? Try it on L = (1/2) m v^2 - V(x).
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -204,7 +204,7 @@ that single picture carries the physics in four representations at once.
 **The same oscillator, four ways.**
 
 *In words.* Energy sloshes between kinetic and potential. When the mass is at
-maximum displacement it is momentarily at rest; when it passes through the
+maximum [displacement](/glossary/) it is momentarily at rest; when it passes through the
 centre it is moving fastest.
 
 *As equations.* $H = \frac{p^2}{2m} + \frac{1}{2}kx^2 = E$ on each orbit, with
@@ -346,7 +346,7 @@ $$
 | ----- | ----- | -------------- |
 | The Hamiltonian always equals $T + V$ | no | a charged particle in an EM field, or any rheonomic constraint: $H = \sum p_j\dot q_j - L$ comes from the Legendre transform, not from $T + V$ |
 | The Legendre transform always exists | no | $L$ must be convex in $\dot q$; for a relativistic particle near $v = c$ the Hessian degenerates |
-| A Hamiltonian system always reaches equilibrium | no | Liouville forbids attractors entirely |
+| A Hamiltonian system always reaches [equilibrium](/glossary/) | no | Liouville forbids attractors entirely |
 | Every conserved quantity comes from a symmetry of $q$ | no | momentum can be conserved with no obvious coordinate symmetry |
 | Poisson brackets are invariant under any coordinate change | no | only under *canonical* transformations |
 

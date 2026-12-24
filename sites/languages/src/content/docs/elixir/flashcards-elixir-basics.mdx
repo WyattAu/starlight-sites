@@ -20,7 +20,7 @@ import { flashcardData } from '@/data/flashcards/elixir/flashcards-elixir-basics
 
 ### Additional Flashcard Topics
 
-- **Pattern Matching**: `case, with`function heads. `{:ok, value} = {:ok, 42}` binds `value` to 42. Pin operator `^` matches existing values.
+- **[Pattern Matching](/glossary/)**: `case, with`function heads. `{:ok, value} = {:ok, 42}` binds `value` to 42. Pin operator `^` matches existing values.
 
 - **Pipe Operator**: `|>` passes the result of the left side as the first argument to the right. Enables readable function chains: `data |> parse() |> transform() |> save()`.
 
@@ -42,7 +42,7 @@ Elixir runs on the Erlang VM (BEAM), designed for building fault-tolerant, distr
 - **Agent vs GenServer**: Using Agent for anything beyond simple state, Agent is a convenience wrapper; GenServer gives you full control over handle_call/handle_cast/handle_info.
 - **Binary pattern matching**: Forgetting that `<<a, b::binary>>` matches a byte and the rest as binary, `b::binary` is required to capture remaining bytes, not just `b`.
 - **Tail recursion**: Not all recursion is tail-recursive. Only the last call being the recursive call (with no further computation) allows the BEAM to optimise stack usage.
-- **Erlang vs Elixir syntax**: Elixir compiles to Erlang bytecode. Understanding Erlang documentation and error messages is essential for debugging.
+- **Erlang vs Elixir syntax**: Elixir compiles to Erlang [bytecode](/glossary/). Understanding Erlang documentation and error messages is essential for debugging.
 
 ---
 
@@ -52,5 +52,5 @@ Elixir runs on the Erlang VM (BEAM), designed for building fault-tolerant, distr
 
 - **[Elixir Practice](https://elixir.wyattau.com/practice-elixir-basics/):** Auto-graded problems testing the same core Elixir concepts covered in these flashcards.
 - **[Basics and Pattern Matching](https://elixir.wyattau.com/01-basics/basics-and-pattern-matching/):** Deep dive into pattern matching and data types referenced in the flashcards.
-- **[Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/):** Advanced quote/unquote and macro system concepts.
-- **[Haskell Basics](https://haskell.wyattau.com/flashcards-haskell-basics/):** Functional programming patterns compared across languages.
+- **[Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/):** Advanced quote/unquote and [macro](/glossary/) system concepts.
+- **[Haskell Basics](https://haskell.wyattau.com/flashcards-haskell-basics/):** [Functional programming](/glossary/) patterns compared across languages.

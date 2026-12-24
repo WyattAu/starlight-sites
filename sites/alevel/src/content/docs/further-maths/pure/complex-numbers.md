@@ -22,7 +22,7 @@ This document provides a rigorous treatment of modulus-argument form, De Moivre'
 complex numbers, loci in the Argand diagram, and Euler's formula.
 
 :::note
-Difficult to prove in real analysis become straightforward when extended to the complex plane.
+Difficult to prove in real analysis become straightforward when extended to the [complex plane](/glossary/).
 :::
 
 <hr />
@@ -202,7 +202,7 @@ Check: $(1 + i\sqrt{3}) + (-2) + (1 - i\sqrt{3}) = 0$.
 
 ### 2.5 Roots of unity
 
-The **$n$-th roots of unity** are the solutions to $z^n = 1$:
+The **$n$-th [roots of unity](/glossary/)** are the solutions to $z^n = 1$:
 
 $$
 z_k = \cos\frac{2k\pi}{n} + i\sin\frac{2k\pi}{n}, \quad k = 0, 1, \ldots, n-1

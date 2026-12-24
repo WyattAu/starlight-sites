@@ -21,7 +21,7 @@ every systems programmer must understand.
 
 ### Direct Initialization
 
-Uses parentheses or braces without `=`. The constructor is called directly.
+Uses parentheses or braces without `=`. The [constructor](/glossary/) is called directly.
 
 ```cpp
 std::string s1("hello");      // direct: calls string(const char*)
@@ -66,13 +66,13 @@ Widget w3\{42\};         // OK: direct list init
 Widget w4 = \{42\};      // OK in C++11: copy list init ignores explicit (changed in C++17 for copy-list-init)
 ```
 
-In C++17, copy list initialization respects `explicit` [N4950 §9.4.5.3]. Before C++17,
+In C++17, copy [list](/glossary/) initialization respects `explicit` [N4950 §9.4.5.3]. Before C++17,
 `Widget w4 = {42}` would compile, which was a defect.
 
 ## The Most Vexing Parse
 
-C++'s grammar is ambiguous when a declaration can be interpreted as either a variable definition or
-A function declaration. The compiler always chooses the function declaration interpretation [N4950
+C++'s grammar is ambiguous when a declaration can be interpreted as either a [variable](/glossary/) definition or
+A [function](/glossary/) declaration. The [compiler](/glossary/) always chooses the function declaration interpretation [N4950
 §9.4.1].
 
 ```cpp
@@ -105,13 +105,13 @@ Benefit.
 
 ## `std::initializer_list` and Its Pitfalls
 
-`std::initializer_list<T>` is a lightweight proxy object that refers to a temporary array of
+`std::initializer_list<T>` is a lightweight proxy [object](/glossary/) that refers to a temporary [array](/glossary/) of
 `const T` objects [N4950 §16.10]. When a constructor or function takes an `std::initializer_list`
 Brace initialization has special overload resolution behavior.
 
 ### Overload Resolution with `initializer_list`
 
-If a class has a constructor that takes `std::initializer_list`. It will be strongly preferred when
+If a [class](/glossary/) has a constructor that takes `std::initializer_list`. It will be strongly preferred when
 Braces are used:
 
 ```cpp
@@ -295,7 +295,7 @@ public:
 
 ## Return Value Initialization
 
-The return statement also participates in initialization:
+The [return statement](/glossary/) also participates in initialization:
 
 ```cpp
 std::vector<int> make_vector() \{
@@ -456,7 +456,7 @@ std::vector<int> v2(10);   // same
 std::vector<int> v3\{10\};   // ONE element: \{10\}
 ```
 
-If you intend to construct a vector with a count, always use parentheses.
+If you intend to construct a [vector](/glossary/) with a count, always use parentheses.
 
 ### 2. Empty Braces vs Default Construction
 
@@ -502,7 +502,7 @@ int a3[3](1, 2, 3);       // ERROR: arrays can't use parenthesized init
 ## See Also
 
 - **Module 7 (Data Layout)**: Fundamental types, struct layout, and alignment
-- **Module 8 (Pointers, References, Views)**: Reference binding during initialization
+- **Module 8 (Pointers, References, Views)**: [Reference](/glossary/) binding during initialization
 - **Module 9.3 (Aggregate Initialization)**: Detailed aggregate initialization rules and designated
   initializers
 - **Module 9.4 (Constant Expressions)**: `constexpr` and `constinit` initialization

@@ -16,7 +16,7 @@ description: "Study notes for Developmental Psychology with worked examples, pra
 
 ## Developmental Psychology
 
-This section covers developmental psychology, examining how behaviour changes across the lifespan
+This section covers developmental [psychology](/glossary/), examining how behaviour changes across the lifespan
 with a focus on attachment, cognitive development, and adolescence.
 
 ## Pages
@@ -135,7 +135,7 @@ empirical support for scaffolding in classrooms).
 
 ## Summary
 
-This section covers three core areas of developmental psychology: attachment theory (Bowlby,
+This section covers three [core](/glossary/) areas of developmental psychology: attachment theory (Bowlby,
 Ainsworth, cross-cultural research), cognitive development (Piaget's stages, Vygotsky's
 sociocultural theory), and adolescent development (Erikson's identity formation, Marcia's identity
 statuses, the dual-systems model of risk-taking). Each sub-topic requires both theoretical

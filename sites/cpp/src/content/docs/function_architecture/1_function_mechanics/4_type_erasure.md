@@ -22,12 +22,12 @@ categories:
 ## Type Erasure: Function Pointers, std::function, std::move_only_function
 
 Type erasure allows heterogeneous callables to be stored and invoked through a uniform interface.
-This section covers the progression from raw function pointers to `std::function` and the C++23
+This section covers the progression from raw [function](/glossary/) pointers to `std::function` and the C++23
 `std::move_only_function`.
 
 ## 4.1 Function Pointers
 
-A function pointer is the most primitive type-erased callable. It stores the address of a free
+A function [pointer](/glossary/) is the most primitive type-erased callable. It stores the address of a free
 Function or a `static` member function. It has zero overhead beyond the pointer indirection itself.
 
 ```cpp
@@ -83,7 +83,7 @@ int main() {
 ```
 
 This is the one case where a lambda and a function pointer intersect. The closure type for a
-Stateless lambda has no non-static data members, so its size is 1 byte (the minimum object size in
+Stateless lambda has no non-static data members, so its size is 1 byte (the minimum [object](/glossary/) size in
 C++), and it is convertible to a function pointer pointing to its `operator()`.
 
 ## 4.2 `std::function<R(Args...)>` [N4950 §22.10]
@@ -186,7 +186,7 @@ int main() {
 
 :::caution
 16 bytes. Libc++ (Clang) uses 24 bytes (on 64-bit). If avoiding heap allocation is critical, prefer
-Passing lambdas as template parameters or using auto.
+Passing lambdas as template parameters or using [auto](/glossary/).
 :::
 
 ### SBO Threshold Across Implementations
@@ -283,7 +283,7 @@ int main() {
 
 :::note
 Owns exclusive resources (file handles, network connections, GPU buffers). It enables zero-overhead
-Move semantics where `std::function` would force a costly shared_ptr wrapping.
+[Move semantics](/glossary/) where `std::function` would force a costly shared_ptr wrapping.
 :::
 
 ### `std::move_only_function` with `noexcept` Qualification
@@ -404,7 +404,7 @@ Uses the following representation:
 
 | Scenario                        | Size        | Contents                                           |
 | :------------------------------ | :---------- | :------------------------------------------------- |
-| Single inheritance, non-virtual | 8 bytes     | Function pointer only                              |
+| Single [inheritance](/glossary/), non-virtual | 8 bytes     | Function pointer only                              |
 | Multiple inheritance            | 16 bytes    | Function pointer + this-adjustment offset          |
 | Virtual inheritance             | 16-24 bytes | Function pointer + vtable offset + this-adjustment |
 
@@ -610,7 +610,7 @@ Move, destroy) while the buffer provides type-erased storage.
 
 ## 4.9 Non-Owning Function References
 
-For callback interfaces where the callable's lifetime is guaranteed to outlive the reference, a
+For callback interfaces where the callable's lifetime is guaranteed to outlive the [reference](/glossary/), a
 non-owning type-erased wrapper avoids both the heap allocation of `std::function` and the
 Copyability requirement:
 
@@ -664,7 +664,7 @@ the `FunctionRef`.
 
 **Hiding types:** Type erasure is like a universal container, it lets you store different types behind a common interface, hiding the specific type information.
 
-**Why it matters:** Type erasure enables polymorphism without inheritance, making code more flexible and reducing compilation dependencies.
+**Why it matters:** Type erasure enables [polymorphism](/glossary/) without inheritance, making code more flexible and reducing [compilation](/glossary/) dependencies.
 
 **The key insight:** std::function is a classic type erasure example, it can wrap any callable, hiding its specific type.
 
@@ -700,7 +700,7 @@ int main() {
 ### 2. Indirect Call Prevents Inlining
 
 `std::function` always performs an indirect call through a function pointer (or vtable). The
-Compiler cannot inline the callable's body through `std::function`. If performance is critical and
+[Compiler](/glossary/) cannot inline the callable's body through `std::function`. If performance is critical and
 the callable type is known at the call site, pass the callable as a template parameter:
 
 ```cpp

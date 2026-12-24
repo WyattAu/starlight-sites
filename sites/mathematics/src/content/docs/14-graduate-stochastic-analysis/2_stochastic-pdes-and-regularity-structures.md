@@ -14,7 +14,7 @@ categories:
 ## Stochastic PDEs: Multiplicative Noise and Regularity Structures
 
 **Tier: R (Research).** Builds on [Itô
-Integration](/14-graduate-stochastic-analysis/ito-integration-and-formula/),
+[Integration](/glossary/)](/14-graduate-stochastic-analysis/ito-integration-and-formula/),
 [Measure Theory](/10-measure-theory/measures/), [Functional
 Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/) and real
 analysis.
@@ -24,7 +24,7 @@ analysis.
 Attempt these from memory *before* reading.
 
 - What is the stochastic heat equation? Write it down.
-- What does it mean for a PDE to have a solution *as a random variable*?
+- What does it [mean](/glossary/) for a PDE to have a solution *as a [random variable](/glossary/)*?
 - Why does the deterministic parabolic theory not transfer to the stochastic case?
 - State the Wick (Wiener–Itô) product. What does $dW\,dW$ equal, and how does
   that differ from $dW\,dt$?
@@ -39,7 +39,7 @@ turns on: a rule that is wrong in ordinary calculus is exactly right here.
 Ordinary PDEs are deterministic. Given a forcing term you get one solution.
 Replace the forcing with Brownian motion and the question becomes strange: the
 "solution" is now a random field, and asking for it means deciding what kind of
-object it is, in which function space it lives, and what it means for that
+object it is, in which [function](/glossary/) space it lives, and what it means for that
 object to solve the equation.
 
 The canonical example is the **stochastic heat equation** (in physics, the
@@ -51,7 +51,7 @@ $$
 
 where $\xi$ is space-time white noise and $u$ is the unknown. The
 multiplicative term is what makes it hard: the coefficient of the highest
-derivative is not a fixed constant but a random function, so the operator's
+[derivative](/glossary/) is not a fixed constant but a random function, so the operator's
 symbol fluctuates and the usual energy estimates have nothing to hold on to.
 
 **The naive reaction is wrong.** Someone who has just learned Itô's formula
@@ -146,7 +146,7 @@ solution is a *random element of a coarse Banach space*, not a function. The
 noise is integrated, not resolved.
 
 **The Martingale method (A).** Solve the backward problem with an $L^1$ kernel,
-bound the maximal inequality, and sum. Yields solutions in $L^\Omega$ spaces
+bound the maximal [inequality](/glossary/), and sum. Yields solutions in $L^\Omega$ spaces
 that can be far rougher than $L^p$. Better suited to low regularity, and it is
 what makes KPZ-type solutions exist at all.
 
@@ -160,8 +160,8 @@ pointwise values. Closing that gap needs the subject's central invention.
 **The idea (A/R).** Do not try to solve the equation directly. Instead, solve
 it *formally* to infinite order, integrating both the nonlinearity and the
 noise by whatever Itô calculus offers, and use the cancellations that emerge to
-prove that the resulting formal series actually converges. The infinite series
-is the solution; convergence is the theorem.
+prove that the resulting formal [series](/glossary/) actually converges. The infinite series
+is the solution; [convergence](/glossary/) is the theorem.
 
 The three ideas that make it work:
 
@@ -185,10 +185,10 @@ it took until 2011 to formalise, and why it now underpins so much of the field.
 
 ## Proofs
 
-One computation, and it is the one the whole page is about: the pointwise variance
+One computation, and it is the one the whole page is about: the pointwise [variance](/glossary/)
 of the stochastic convolution, which is finite in one spatial dimension and
 infinite in two. The dimension where it diverges is exactly the dimension where
-renormalisation becomes necessary, so this single integral locates the critical
+renormalisation becomes necessary, so this single [integral](/glossary/) locates the critical
 dimension and proves that it is critical.
 
 **Theorem.** Let $Z$ solve $\partial_t Z = \partial_x^2 Z + \xi$ with $Z(0) = 0$,
@@ -233,8 +233,8 @@ $$
 
 $\blacksquare$
 
-The logarithmic divergence in $d = 2$ is not a pathology of a bad estimate; the
-integral genuinely diverges, so $Z(t,x)$ is not a random variable with finite
+The logarithmic [divergence](/glossary/) in $d = 2$ is not a pathology of a bad estimate; the
+integral genuinely diverges, so $Z(t,x)$ is not a random [variable](/glossary/) with finite
 second moment in two dimensions; it is a distribution, of negative Hölder
 regularity, and no pointwise product with itself is defined.
 
@@ -257,7 +257,7 @@ the stochastic heat equation is a genuine function there.
 
 So the theorem above is the reason the section on renormalisation exists: the
 critical dimension is exactly where this integral stops converging, and that is
-read off from the exponent of $s$ rather than from any deep regularity theory.
+read off from the [exponent](/glossary/) of $s$ rather than from any deep regularity theory.
 The general statement; that subcriticality is a condition on regularities
 $\alpha, \beta$ combining as $k\alpha + \beta$; is the same computation carried
 out term by term for every product appearing in the nonlinearity, with the heat
@@ -272,7 +272,7 @@ kernel scaling doing all the work.
 | The deterministic heat equation has a smooth solution for smooth data | no, once noise is multiplicative | white noise is in no $L^p$, so every estimate on $\sup\lVert\xi\rVert$ is void |
 | Stochastic PDE solutions are smooth in time | no | the stochastic heat equation's solution is Hölder continuous in time with exponent $< \tfrac{1}{4}$, and that exponent is sharp |
 | The Wick product solves all the renormalisation problems | no | it is canonical in the subcritical Ginzburg–Landau case; for KPZ-type equations the correct renormalisation is not the Wick product, and getting it wrong changes the answer |
-| Stochastic integration is the same as ordinary integration in the limit of small steps | no | Itô's correction is $-\sigma^2 t/2$; dropping it gives exponential growth instead of geometric Brownian motion |
+| Stochastic integration is the same as ordinary integration in the [limit](/glossary/) of small steps | no | Itô's correction is $-\sigma^2 t/2$; dropping it gives exponential growth instead of geometric Brownian motion |
 | Solutions of SPDEs are functions pointwise | not from the classical methods | Kolmogorov and Martingale methods give random elements of coarse spaces; pointwise behaviour needs regularity structures |
 | More smoothing happens with more noise | no | noise destroys smoothing, it does not add it |
 | Uniqueness holds automatically | no | uniqueness is a theorem requiring subcriticality, and it fails outside it |

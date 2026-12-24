@@ -38,8 +38,8 @@ trait Summary {
 }
 ```
 
-`summarize` is a **required method**, every type implementing `Summary` must provide it. `preview`
-Is a **default method**, types can override it, but if they do not, the default implementation is
+`summarize` is a **required [method](/glossary/)**, every type implementing `Summary` must provide it. `preview`
+Is a **[default method](/glossary/)**, types can override it, but if they do not, the default implementation is
 Used.
 
 ### Implementing a Trait
@@ -70,14 +70,14 @@ impl Summary for Tweet {
 
 ### Orphan Rule
 
-You can only implement a trait for a type if either the trait or the type is defined in your crate.
+You can only implement a [trait](/glossary/) for a type if either the trait or the type is defined in your [crate](/glossary/).
 You cannot implement `Display` for `Vec<T>` (both are from the standard library) in your own crate.
 This prevents coherence issues, two crates could implement the same trait for the same type with
 Different behavior.
 
 Workarounds:
 
-- The **newtype pattern**: wrap `Vec<T>` in your own struct and implement the trait on the wrapper
+- The **[newtype pattern](/glossary/)**: wrap `Vec<T>` in your own [struct](/glossary/) and implement the trait on the wrapper
 - Local traits: define your own trait and implement it for `Vec<T>`
 
 ```rust
@@ -135,7 +135,7 @@ trait Container {
 
 ## Trait Bounds
 
-Trait bounds constrain generic types to those that implement specific traits.
+[Trait bounds](/glossary/) constrain [generic](/glossary/) types to those that implement specific traits.
 
 ### Function Bounds
 
@@ -284,7 +284,7 @@ impl<T: Clone> Maybe<T> {
 
 ## Monomorphization
 
-Rust performs **monomorphization**, the compiler generates a separate copy of each generic function
+Rust performs **monomorphization**, the compiler generates a separate [copy](/glossary/) of each generic function
 for every concrete type used. This happens at compile time and produces optimized, specialized code
 with no runtime overhead.
 
@@ -301,7 +301,7 @@ fn main() {
 The downside: monomorphization increases binary size (code bloat) because each type specialization
 Produces a separate copy of the function. In practice, this is rarely a problem because LLVM can
 Merge identical machine code after optimization. When code bloat is a concern (e.g., in embedded
-Systems), use dynamic dispatch via `dyn Trait` to share a single implementation.
+Systems), use [dynamic dispatch](/glossary/) via `dyn Trait` to share a single implementation.
 
 ### Comparing Static vs Dynamic Dispatch
 
@@ -319,7 +319,7 @@ fn process_dyn(item: &dyn Display) {
 
 <div class="table-wrap">
 
-| Property       | Static Dispatch        | Dynamic Dispatch       |
+| Property       | [Static Dispatch](/glossary/)        | Dynamic Dispatch       |
 | -------------- | ---------------------- | ---------------------- |
 | Overhead       | None (after inlining)  | Vtable lookup per call |
 | Binary size    | Larger (per type copy) | Smaller (single copy)  |
@@ -333,7 +333,7 @@ fn process_dyn(item: &dyn Display) {
 
 ### `dyn Trait`
 
-A trait object `&dyn Trait` or `Box<dyn Trait>` is a fat pointer: a pointer to the data plus a
+A [trait object](/glossary/) `&dyn Trait` or `Box<dyn Trait>` is a fat pointer: a pointer to the data plus a
 Pointer to the vtable. The vtable contains function pointers for each method in the trait.
 
 ```
@@ -438,7 +438,7 @@ let base: Box<dyn Base> = derived;  // upcast
 
 ## Blanket Implementations
 
-A blanket implementation implements a trait for all types that satisfy certain bounds. This is one
+A [blanket implementation](/glossary/) implements a trait for all types that satisfy certain bounds. This is one
 of Rust's most powerful patterns:
 
 ```rust
@@ -489,14 +489,14 @@ Marker traits have no methods, they exist purely as compile-time markers of capa
 
 ### `Send`
 
-A type is `Send` if it is safe to transfer ownership to another thread. Most types are `Send` by
-Default. Types containing raw pointers, `Rc`Or non-thread-safe interior mutability are not `Send`.
+A type is `Send` if it is safe to transfer [ownership](/glossary/) to another [thread](/glossary/). Most types are `Send` by
+Default. Types containing raw pointers, `Rc`Or non-thread-safe [interior mutability](/glossary/) are not `Send`.
 
 ### `Sync`
 
 A type is `Sync` if it is safe to share references to it between threads (i.e., `&T` is `Send`).
 Most types are `Sync` by default. `Rc<T>` is not `Sync` because cloning an `Rc` from multiple
-Threads would create a data race on the reference count.
+Threads would create a [data race](/glossary/) on the reference count.
 
 ### `Copy`
 
@@ -530,7 +530,7 @@ are dynamically sized).
 ## Supertraits
 
 Supertraits define a dependency relationship between traits. A trait that requires another trait as
-A supertrait can only be implemented for types that also implement the supertrait:
+A [supertrait](/glossary/) can only be implemented for types that also implement the supertrait:
 
 ```rust
 trait Animal {
@@ -603,7 +603,7 @@ impl Iterator for Counter {
 
 ### Associated Types vs Generic Parameters
 
-When should you use an associated type vs a generic parameter?
+When should you use an [associated type](/glossary/) vs a generic parameter?
 
 Use an **associated type** when:
 
@@ -659,7 +659,7 @@ fn configure<T: BaudRate>() -> u32 {
 
 ## Const Generics
 
-Const generics allow you to use constant values as generic parameters. This is particularly useful
+[Const generics](/glossary/) allow you to use constant values as generic parameters. This is particularly useful
 for arrays and type-level programming:
 
 ```rust
@@ -737,12 +737,12 @@ fn process<I: StringIterator>(iter: I) {
 ```
 
 As of Rust 1.85, trait aliases are not yet stable. The workaround is to define a new trait with the
-Same bounds and a blanket implementation, or to use a type alias on generic parameters.
+Same bounds and a blanket implementation, or to use a [type alias](/glossary/) on generic parameters.
 
 ## Newtype Pattern with Traits
 
 The newtype pattern combined with traits is a powerful way to extend functionality without violating
-the orphan rule:
+the [orphan rule](/glossary/):
 
 ```rust
 struct Wrapper<T>(Vec<T>);
@@ -822,7 +822,7 @@ impl MyTrait for MyType {
 }
 ```
 
-Since `private::Sealed` is in a private module, external crates cannot implement it, and therefore
+Since `private::Sealed` is in a private [module](/glossary/), external crates cannot implement it, and therefore
 cannot implement `MyTrait`. This is the standard pattern for "private trait, public methods" in
 Library design.
 
@@ -897,11 +897,11 @@ Wizard::fly(&person);              // Wizard::fly
 ## Common Pitfalls
 
 1. **Implementing `Clone` without considering `Copy`.** If all fields are `Copy`. You should also
-   derive `Copy`. Forgetting `Copy` on a type that could be `Copy` forces callers to clone
+   derive `Copy`. Forgetting `Copy` on a type that could be `Copy` forces callers to [clone](/glossary/)
    explicitly, which is unnecessary overhead and a code smell.
 
 2. **Generic bounds that are too loose.** `fn foo<T>(x: T)` where `T` has no bounds means the
-   function cannot do anything with `x` except move it. Always add the minimal set of bounds needed
+   function cannot do anything with `x` except [move](/glossary/) it. Always add the minimal set of bounds needed
    for the function's operations.
 
 3. **Using `dyn Trait` when generics suffice.** Trait objects have runtime overhead (vtable lookup,

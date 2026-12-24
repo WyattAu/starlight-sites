@@ -21,14 +21,14 @@ categories:
 
 ## `@overload`Multiple Signatures for One Function
 
-Python is dynamically typed: a single function object can be called with any combination of
-Arguments. But type checkers need to know what types are acceptable and what the return type is for
+Python is dynamically typed: a single [function](/glossary/) [object](/glossary/) can be called with any combination of
+Arguments. But [type](/glossary/) checkers need to know what types are acceptable and what the return type is for
 each valid combination. `typing.overload` solves this by letting you declare multiple signatures for
 the same callable, followed by a single implementation that carries the actual runtime logic.
 
 ### Mechanism
 
-The `@overload` decorator does **nothing at runtime**. It is a no-op that returns the decorated
+The `@overload` [decorator](/glossary/) does **nothing at runtime**. It is a no-op that returns the decorated
 Function unchanged. Its sole purpose is to signal to static type checkers (mypy, pyright,
 Pyright-based editors) that the decorated function has multiple type signatures. At runtime, only
 the implementation function exists; the overload definitions are effectively erased.
@@ -98,12 +98,12 @@ not a function and would confuse the type checker"s overload tracking. The type 
    programmatically via `__annotations__` or `typing.get_overloads()` (the latter exists in Python
    3.11+ but is rarely used).
 2. **Type checker only:** `@overload` has zero effect on runtime behavior. If you call a function
-   with arguments that match none of the overloads, the code will still execute -- it just means the
+   with arguments that match [none](/glossary/) of the overloads, the code will still execute -- it just means the
    type checker will flag a type error.
 3. **No exhaustiveness checking:** The implementation body has no obligation to handle every
    overload case. A missing branch will only surface at runtime as an unhandled case.
-4. **Overload resolution is based on call-site argument types.** If the argument type is a `Union`
-   the type checker attempts to match against each overload's parameter types individually and picks
+4. **Overload resolution is based on call-site [argument](/glossary/) types.** If the argument type is a `Union`
+   the type checker attempts to match against each overload's [parameter](/glossary/) types individually and picks
    the first match. This means the order of overloads matters when signatures overlap.
 
 ## Literal Types
@@ -200,7 +200,7 @@ Keys, each mapped to a value of a specific type. It bridges the gap between the 
 
 ### Two Syntax Forms
 
-There are two ways to create a `TypedDict`: functional (anonymous) and class-based.
+There are two ways to create a `TypedDict`: functional (anonymous) and [class](/glossary/)-based.
 
 ```python
 from typing import TypedDict
@@ -209,7 +209,7 @@ Movie = TypedDict("Movie", {"name": str, "year": int})
 ```
 
 The functional form is a call that returns a new type. The first argument is the name of the type
-(string), and the second is a dictionary mapping field names to their types.
+(string), and the second is a [dictionary](/glossary/) mapping field names to their types.
 
 The class-based form is more common and supports more features:
 
@@ -252,7 +252,7 @@ class Movie(TypedDict, total=False):
     rating: float
 ```
 
-Under the hood, the `TypedDict` metaclass computes `__required_keys__` and `__optional_keys__` as
+Under the hood, the `TypedDict` [metaclass](/glossary/) computes `__required_keys__` and `__optional_keys__` as
 Frozensets at class creation time. These are runtime attributes:
 
 ```python
@@ -328,7 +328,7 @@ The type checker will not catch it -- you need runtime validation for that.
 ## TypeVarTuple (PEP 646)
 
 `TypeVarTuple` introduces variadic generics to Python's type system. It allows you to define types
-that operate over a variable number of type parameters, analogous to how `*args` captures a variable
+that operate over a [variable](/glossary/) number of type parameters, analogous to how `*args` captures a variable
 Number of positional arguments at runtime.
 
 ### Motivation
@@ -357,7 +357,7 @@ class Array(Generic[*Ts]):
 ```
 
 The `*Ts` in `Generic[*Ts]` means "accept any number of type parameters." The `*shapes: *Ts` in the
-Method signature means "accept a variadic number of arguments, each with one of the types in `Ts`."
+[Method](/glossary/) signature means "accept a variadic number of arguments, each with one of the types in `Ts`."
 
 ### Mapping Over Variadic Args
 
@@ -377,7 +377,7 @@ def concatenate(*arrays: *tuple[*Ts]) -> tuple[*Ts]:
 
 - **Array/tensor operations:** Libraries like NumPy and JAX benefit from variadic generics because
   array shapes are multi-dimensional tuples of integers. `TypeVarTuple` can express "an
-  N-dimensional array" as `Array[*Shape]` where `Shape` is a variadic tuple of integers.
+  N-dimensional array" as `Array[*Shape]` where `Shape` is a variadic [tuple](/glossary/) of integers.
 - **Matrix operations:** You can express "a matrix of shape (M, N)" without hardcoding the number of
   dimensions.
 - **Protocol-level generics:** When defining decorators or middleware that need to preserve the full
@@ -387,8 +387,8 @@ def concatenate(*arrays: *tuple[*Ts]) -> tuple[*Ts]:
 
 - `TypeVarTuple` support varies across type checkers. Mypy added support in mypy 1.0+, pyright
   supports it. Older type checkers will not understand it.
-- You cannot have more than one `TypeVarTuple` in the same generic parameter list (in most type
-  checkers), because unpacking multiple variadic sequences creates ambiguity.
+- You cannot have more than one `TypeVarTuple` in the same generic parameter [list](/glossary/) (in most type
+  checkers), because [unpacking](/glossary/) multiple variadic sequences creates ambiguity.
 - The runtime behavior is unchanged -- `TypeVarTuple` is purely a type-system construct.
 
 ## ParamSpec
@@ -526,7 +526,7 @@ When to use which:
 
 <div class="table-wrap">
 
-| Property                  | `TypeGuard` | `TypeIs` |
+| [Property](/glossary/)                  | `TypeGuard` | `TypeIs` |
 | ------------------------- | ----------- | -------- |
 | Narrows in `True` branch  | Yes         | Yes      |
 | Narrows in `False` branch | No          | Yes      |
@@ -657,7 +657,7 @@ MAX_RETRIES: Final[int] = 3
 API_VERSION: Final = "v1"
 ```
 
-At the module level, `Final` tells the type checker that the name is a constant. Any reassignment
+At the [module](/glossary/) level, `Final` tells the type checker that the name is a constant. Any reassignment
 will be flagged as a type error.
 
 At the class level, `Final` prevents subclasses from overriding the attribute:
@@ -681,7 +681,7 @@ class Config:
     MAX_CONNECTIONS: ClassVar[Final[int]] = 100
 ```
 
-This means: the attribute is a class variable, it is an integer, and it must not be reassigned.
+This means: the attribute is a [class variable](/glossary/), it is an integer, and it must not be reassigned.
 
 ### Runtime Behavior
 
@@ -768,7 +768,7 @@ class Tree(Generic[T]):
 
 ## Type Narrowing
 
-Type narrowing is the process by which a type checker reduces (narrows) the type of a variable based
+Type narrowing is the [process](/glossary/) by which a type checker reduces (narrows) the type of a variable based
 on control flow. Understanding exactly what triggers narrowing is essential for writing type-checked
 Code that compiles cleanly.
 
@@ -1043,12 +1043,12 @@ Annotations but no implementation.
 Type checkers look for `.pyi` files using the same module resolution mechanism as Python's import
 System. For a module `foo.bar`. The type checker looks for:
 
-1. `foo/bar.pyi` (stub file in the package directory)
+1. `foo/bar.pyi` (stub file in the [package](/glossary/) directory)
 2. `foo/bar.py` (regular Python file, with inline annotations)
 3. `foo/__pycache__/bar.pyi` (not standard; some tools use this)
 
 If both `foo/bar.py` and `foo/bar.pyi` exist, the type checker uses the `.pyi` file and ignores the
-`.py` file for type checking purposes. At runtime, Python still imports the `.py` file.
+`.py` file for [type checking](/glossary/) purposes. At runtime, Python still imports the `.py` file.
 
 ### `typeshed`
 
@@ -1080,7 +1080,7 @@ def len(obj: bytearray) -> int: ...
    system. If you genuinely do not know the type, use `Unknown` (pyright) or add a `# type: ignore`
    comment to acknowledge the gap explicitly. `Any` should be a deliberate choice, not a default.
 
-2. **Confusing `Optional[X]` with default arguments.** `Optional[X]` means the value can be `X` or
+2. **Confusing `Optional[X]` with [default arguments](/glossary/).** `Optional[X]` means the value can be `X` or
    `None`. It does not mean the function parameter has a default value. A parameter typed as
    `Optional[str]` with no default still requires an argument -- the caller must explicitly pass
    `None` or a string. Conversely, a parameter with a default value of `None` should be typed as
@@ -1229,7 +1229,7 @@ def merge(left: list[CT], right: list[CT]) -> list[CT]:
 ```
 
 The `Protocol` defines structural typing: any class with `__lt__` and `__gt__` satisfies
-`Comparable` without explicit inheritance. `TypeVar('CT', bound=Comparable)` constrains the generic
+`Comparable` without explicit [inheritance](/glossary/). `TypeVar('CT', bound=Comparable)` constrains the generic
 to comparable types.
 
 $\blacksquare$
@@ -1271,7 +1271,7 @@ $\blacksquare$
 - `TypeVar` with `bound` constrains generics; `TypeVarTuple` and `ParamSpec` handle variadic and
   callable generics.
 - `TypeGuard` and `TypeIs` narrow types in conditional branches for the type checker.
-- `dataclass_transform` decorates functions that create dataclass-like classes from type hints.
+- `dataclass_transform` decorates functions that create [dataclass](/glossary/)-like classes from [type hints](/glossary/).
 
 ## Intuition
 

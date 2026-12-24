@@ -237,7 +237,7 @@ This theme introduces the quantum nature of matter and energy.
 | Component | Paper 1                            | Paper 2 | IA  |
 | :-------- | :--------------------------------- | :------ | :-- |
 | Duration  | 45 min (MCQ) + 75 min (structured) | 75 min  |,   |
-| Weighting | 30% (MCQ) + 20% (structured) = 50% | 25%     | 25% |
+| [Weighting](/glossary/) | 30% (MCQ) + 20% (structured) = 50% | 25%     | 25% |
 
 </div>
 

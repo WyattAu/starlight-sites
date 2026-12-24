@@ -26,7 +26,7 @@ categories:
 
 ### Types of Bonding
 
-**Ionic Bonding:**
+**[Ionic Bonding](/glossary/):**
 
 The electrostatic attraction between oppositely charged ions formed by electron transfer. Occurs
 between metals (Groups 1, 2) and non-metals (Groups 6, 7).
@@ -55,7 +55,7 @@ Transferred from calcium (crosses) to one electron each accepted by two fluorine
 resulting $\mathrm{Ca^{2+}}$ and two $\mathrm{F^-}$ ions are held together by electrostatic attraction
 in a giant ionic lattice.
 
-**Covalent Bonding:**
+**[Covalent Bonding](/glossary/):**
 
 A shared pair of electrons between two atoms. Covalent bonds can be single, double, or triple.
 
@@ -73,7 +73,7 @@ Shell. Each hydrogen ($Z = 1$) contributes one electron. Two single covalent bon
 consisting of one shared pair. The shape predicted by VSEPR is bent (two bonding pairs and two lone
 Pairs on sulfur).
 
-**Metallic Bonding:**
+**[Metallic Bonding](/glossary/):**
 
 Positive metal ions in a "sea" of delocalised electrons.
 
@@ -230,7 +230,7 @@ has Stronger London forces due to more electrons, hydrogen bonding in water domi
 
 ### Bond Enthalpy
 
-**Bond enthalpy** is the energy required to break one mole of a particular bond in the gaseous state
+**Bond [enthalpy](/glossary/)** is the energy required to break one mole of a particular bond in the gaseous state
 (endothermic).
 
 **Average bond enthalpies** are used because bond enthalpies vary slightly depending on the
@@ -597,7 +597,7 @@ $$
 
 ### Polarising Power and Covalent Character
 
-Small, highly charged cations have high polarising power. Large, highly charged anions are
+Small, highly charged cations have high polarising [power](/glossary/). Large, highly charged anions are
 polarised. When polarisation is significant, the ionic bond acquires covalent character.
 
 **Fajans' Rules:**
@@ -746,7 +746,7 @@ polar.
 ### Diamond
 
 Each carbon atom in diamond is covalently bonded to four other carbon atoms in a tetrahedral
-Arrangement, forming a rigid three-dimensional network. Every C-C bond is a strong sigma bond.
+Arrangement, forming a rigid three-dimensional [network](/glossary/). Every C-C bond is a strong sigma bond.
 
 **Properties explained:**
 

@@ -17,8 +17,8 @@ description: "Every Linux process starts with three standard file descriptors, a
 
 ## File Descriptors
 
-Every Linux process starts with three standard file descriptors, and can open additional ones as
-Needed. File descriptors are non-negative integers maintained by the kernel per-process.
+Every Linux [process](/glossary/) starts with three standard file descriptors, and can open additional ones as
+Needed. File descriptors are non-negative integers maintained by the [kernel](/glossary/) per-process.
 
 ### Standard File Descriptors
 
@@ -26,7 +26,7 @@ Needed. File descriptors are non-negative integers maintained by the kernel per-
 
 | FD  | Name   | Default Destination | Description                          |
 | --- | ------ | ------------------- | ------------------------------------ |
-| 0   | stdin  | Keyboard (terminal) | Input stream                         |
+| 0   | stdin  | Keyboard ([terminal](/glossary/)) | Input stream                         |
 | 1   | stdout | Terminal            | Normal output                        |
 | 2   | stderr | Terminal            | Error and diagnostic output          |
 | 3+  | custom | (none)              | Application-defined file descriptors |
@@ -220,7 +220,7 @@ yes | head -n 5; echo "exit: $?"
 
 ## Named Pipes (FIFOs)
 
-Named pipes appear as files in the filesystem but behave like anonymous pipes. They allow unrelated
+Named pipes appear as files in the [filesystem](/glossary/) but behave like anonymous pipes. They allow unrelated
 Processes to communicate.
 
 ### Creating and Using Named Pipes
@@ -878,8 +878,8 @@ I/O redirection is like rerouting pipes in a plumbing system -- stdout is the ma
 
 ## Cross-References
 
-- [Shell Basics](/01-cli-fundamentals/shell-basics/) -- Shell features like pipes and redirection are part of the shell's command-line interface.
-- [Text Processing](/01-cli-fundamentals/text-processing/) -- Text processing pipelines use redirection and pipes to compose sed, awk, and grep.
+- [Shell Basics](/01-cli-fundamentals/shell-basics/) -- [Shell](/glossary/) features like pipes and redirection are part of the shell's command-line [interface](/glossary/).
+- [Text Processing](/01-cli-fundamentals/text-processing/) -- Text processing pipelines use redirection and pipes to compose sed, awk, and [grep](/glossary/).
 - [Processes and Signals](/03-process-management/processes-and-signals/) -- File descriptors are per-process resources managed by the kernel.
 - [Cron and Scheduling](/03-process-management/cron-and-scheduling/) -- Scheduled tasks use redirection to log output to files.
 :::

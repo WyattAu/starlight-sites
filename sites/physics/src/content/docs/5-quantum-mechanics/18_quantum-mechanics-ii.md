@@ -22,7 +22,7 @@ description: "The is the splitting of atomic energy levels by an external electr
 
 ### 1.1 The Stark Effect
 
-The **Stark effect** is the splitting of atomic energy levels by an external electric field
+The **Stark effect** is the splitting of atomic energy levels by an external [electric field](/glossary/)
 $\mathcal{E}$. For hydrogen, the perturbation is $H" = e\mathcal{E}z$ (taking the field along $z$).
 
 **Linear Stark effect (degenerate case).** For hydrogen, states with the same $n$ but different $l$
@@ -115,7 +115,7 @@ $$
 \Delta E_{\text{fs}} = \Delta E_{\text{rel}} + \Delta E_{\text{SO}} + \Delta E_{\text{Darwin}}
 $$
 
-**Relativistic kinetic energy correction:**
+**Relativistic [kinetic energy](/glossary/) correction:**
 
 $$
 \Delta E_{\text{rel}} = -\frac{(E_n - V)^2}{2m_ec^2} \;\longrightarrow\; \Delta E_{\text{rel}} = -\frac{E_n^2}{2m_ec^2}\left[\frac{4n}{l+1/2} - 3\right]
@@ -251,7 +251,7 @@ atoms, $Z \gtrsim 80$):
 ### 2.4 The Wigner–Eckart Theorem
 
 The matrix elements of a spherical tensor operator $T_q^{(k)}$ (rank $k$, component $q$) between
-angular momentum eigenstates are:
+[angular momentum](/glossary/) eigenstates are:
 
 $$
 \langle j'm' | T_q^{(k)} | jm \rangle = \langle jm\, kq | j'm' \rangle \;\langle j' || T^{(k)} || j \rangle
@@ -571,7 +571,7 @@ $$
 $$
 
 where $\omega_k = \sqrt{k^2 + m^2}$ and $a_{\mathbf{k}}^\dagger$, $a_{\mathbf{k}}$ create and
-annihilate particles with momentum $\mathbf{k}$.
+annihilate particles with [momentum](/glossary/) $\mathbf{k}$.
 
 ### 6.2 Fock Space
 
@@ -769,7 +769,7 @@ superpositions into classical bitstrings. The circuit model is **universal**: an
 on $n$ qubits can be decomposed into single-qubit gates and CNOT gates.
 
 **Key fact:** Quantum circuits are reversible (all gates are unitary). Classical circuits need
-irreversible gates (AND, OR), quantum computation gains power from superposition and entanglement,
+irreversible gates (AND, OR), quantum computation gains [power](/glossary/) from superposition and entanglement,
 not from irreversible logic.
 
 ### 8.4 The Deutsch–Jozsa Algorithm
@@ -839,7 +839,7 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
 
 4. **Assuming all cross sections decrease at high energy.** While the Born approximation predicts
    $\sigma \to 0$ for finite-range potentials, the total cross section for some interactions (e.g.,
-   photon–atom) approaches a constant (Thomson cross section $\sigma_T = 8\pi r_e^2/3$).
+   [photon](/glossary/)–atom) approaches a constant (Thomson cross section $\sigma_T = 8\pi r_e^2/3$).
 
 5. **Treating the Dirac equation as a single-particle wave equation.** The Dirac equation inherently
    describes a many-body system (particles and antiparticles). Single-particle interpretations are
@@ -881,7 +881,7 @@ applications in optimisation, cryptanalysis, and amplitude amplification.
   QFT.
 - **QFT concepts** (Fock space, quantised fields, Casimir effect) show that particles are field
   excitations and vacuum fluctuations have measurable physical consequences.
-- **Quantum entanglement** (Bell states, Bell/CHSH inequalities, teleportation) demonstrates that
+- **[Quantum entanglement](/glossary/)** (Bell states, Bell/CHSH inequalities, teleportation) demonstrates that
   quantum correlations exceed any classical description.
 - **Quantum computing** (qubits, gates, Deutsch–Jozsa, Grover) harnesses superposition and
   entanglement for computational advantages over classical algorithms.

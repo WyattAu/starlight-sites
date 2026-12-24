@@ -79,7 +79,7 @@ including:
 ## Common Pitfalls
 
 1. **Trying to learn too much at once**: A1 is about mastering the basics.
-   Focus on a small vocabulary set and basic grammar patterns.
+   Focus on a small vocabulary set and basic [grammar](/glossary/) patterns.
 
 2. **Ignoring pronunciation**: Bad pronunciation habits are hard to break
    later. Start with correct pronunciation from the beginning.

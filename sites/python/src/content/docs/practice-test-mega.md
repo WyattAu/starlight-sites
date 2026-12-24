@@ -24,7 +24,7 @@ categories:
 
 ## Python Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across four major domains of Python programming: Syntax and Fundamentals, Data Structures, Object-Oriented Programming, and Algorithms and Standard Library. Each problem tests code analysis, debugging, and understanding of Python semantics. Work through all problems before checking the answer key.
+This practice test covers 30 problems across four major domains of Python programming: Syntax and Fundamentals, Data Structures, [Object](/glossary/)-Oriented Programming, and Algorithms and [Standard Library](/glossary/). Each problem tests code analysis, debugging, and understanding of Python semantics. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -73,7 +73,7 @@ print(c(), c(), c())
 
 **Correct: C** (index 2)
 
-The closure captures `count` from `make_counter`. The `nonlocal` keyword allows `counter` to modify the enclosing scope's `count`. Each call increments `count` by 1. The first call returns 1, the second 2, the third 3.
+The [closure](/glossary/) captures `count` from `make_counter`. The `nonlocal` keyword allows `counter` to modify the enclosing scope's `count`. Each call increments `count` by 1. The first call returns 1, the second 2, the third 3.
 
 `easy`1 mark
 
@@ -102,7 +102,7 @@ print(append_to(2))
 
 **Correct: B** (index 1)
 
-The default argument `target=[]` is evaluated once at function definition, not at each call. Both calls share the same list object. First call appends 1, returning `[1]`. Second call appends 2 to the same list, returning `[1, 2]`. This is a classic Python gotcha, use `None` as default and create the list inside the function.
+The default [argument](/glossary/) `target=[]` is evaluated once at [function](/glossary/) definition, not at each call. Both calls share the same [list](/glossary/) object. First call appends 1, returning `[1]`. Second call appends 2 to the same list, returning `[1, 2]`. This is a classic Python gotcha, use `None` as default and create the list inside the function.
 
 `medium`1 mark
 
@@ -129,7 +129,7 @@ print(sum(nums))
 
 **Correct: B** (index 1)
 
-Generator expressions are consumed once and exhausted. `sum(nums)` iterates through all values (0+1+4+9+16 = 30). After the first `sum`the generator is exhausted. The second `sum` sees an empty generator and returns 0.
+[Generator](/glossary/) expressions are consumed once and exhausted. `sum(nums)` iterates through all values (0+1+4+9+16 = 30). After the first `sum`the generator is exhausted. The second `sum` sees an empty generator and returns 0.
 
 `medium`1 mark
 
@@ -249,7 +249,7 @@ print(result)
 
 **Correct: B** (index 1)
 
-The dictionary comprehension filters items where the value is even (`v % 2 == 0`). Only `'b': 2` and `'d': 4` satisfy this condition. The result is a new dictionary containing only the even-valued entries.
+The [dictionary](/glossary/) comprehension filters items where the value is even (`v % 2 == 0`). Only `'b': 2` and `'d': 4` satisfy this condition. The result is a new dictionary containing only the even-valued entries.
 
 `easy`1 mark
 
@@ -295,7 +295,7 @@ What is the time complexity of `x in my_list` for a Python list?
 | B | $O(\log n)$ |
 | C | $O(n)$ |
 | D | $O(n \log n)$ |
-| E | Depends on element type |
+| E | Depends on element [type](/glossary/) |
 
 **Correct: C** (index 2)
 
@@ -427,7 +427,7 @@ print(active_users)
 
 **Correct: B** (index 1)
 
-The list comprehension iterates over `data["users"].items()`. For each user, it checks if `info["active"]` is `True`. Only "alice" has `active: True`. The comprehension collects the keys (names), producing `['alice']`.
+The [list comprehension](/glossary/) iterates over `data["users"].items()`. For each user, it checks if `info["active"]` is `True`. Only "alice" has `active: True`. The comprehension collects the keys (names), producing `['alice']`.
 
 `medium`1 mark
 
@@ -455,7 +455,7 @@ print(result)
 
 **Correct: C** (index 2)
 
-Tuple unpacking in the `for` loop assigns `num` and `letter` from each pair. The f-string `f"{letter}{num}"` places the letter first, then the number: "a1", "b2", "c3".
+[Tuple](/glossary/) [unpacking](/glossary/) in the `for` loop assigns `num` and `letter` from each pair. The f-string `f"{letter}{num}"` places the letter first, then the number: "a1", "b2", "c3".
 
 `easy`1 mark
 
@@ -493,7 +493,7 @@ D().greet()
 
 **Correct: B** (index 1)
 
-Python uses C3 linearization (Method Resolution Order). For `D(B, C)`the MRO is D -> B -> C -> A. `D().greet()` looks up `greet` in MRO order. `B` has `greet`so it prints "B". This is Python's solution to the diamond problem.
+Python uses C3 linearization ([Method](/glossary/) Resolution Order). For `D(B, C)`the MRO is D -> B -> C -> A. `D().greet()` looks up `greet` in MRO order. `B` has `greet`so it prints "B". This is Python's solution to the diamond problem.
 
 `medium`1 mark
 
@@ -527,7 +527,7 @@ t.fahrenheit = 212
 
 **Correct: E** (index 4)
 
-`t.fahrenheit` calls the property getter, returning 100 * 9/5 + 32 = 212.0. The property has no setter defined, so `t.fahrenheit = 212` raises `AttributeError: can't set attribute`. Properties are read-only by default unless a setter is defined with `@fahrenheit.setter`.
+`t.fahrenheit` calls the [property](/glossary/) getter, returning 100 * 9/5 + 32 = 212.0. The property has no setter defined, so `t.fahrenheit = 212` raises `AttributeError: can't set attribute`. Properties are read-only by default unless a setter is defined with `@fahrenheit.setter`.
 
 `medium`1 mark
 
@@ -535,14 +535,14 @@ t.fahrenheit = 212
 
 ### P18, `__slots__` Memory Savings
 
-What does `__slots__` do in a Python class?
+What does `__slots__` do in a Python [class](/glossary/)?
 
 | # | Option |
 | --- | --- |
 | A | Prevents instantiation of the class |
 | B | Restricts instance attributes to a fixed set, saving memory |
 | C | Makes all attributes private |
-| D | Enables multiple inheritance |
+| D | Enables multiple [inheritance](/glossary/) |
 | E | Prevents subclassing |
 
 **Correct: B** (index 1)
@@ -652,7 +652,7 @@ with ManagedFile("data.txt") as f:
 
 **Correct: A** (index 0)
 
-The `with` statement calls `__enter__` before the block (prints "opening"), executes the block (prints "processing"), then calls `__exit__` after the block (prints "closing"). This is Python's equivalent of try-with-resources. `__exit__` is called even if an exception occurs.
+The `with` statement calls `__enter__` before the block (prints "opening"), executes the block (prints "processing"), then calls `__exit__` after the block (prints "closing"). This is Python's equivalent of try-with-resources. `__exit__` is called even if an [exception](/glossary/) occurs.
 
 `easy`1 mark
 
@@ -660,14 +660,14 @@ The `with` statement calls `__enter__` before the block (prints "opening"), exec
 
 ### P22, Metaclass Control
 
-What does a metaclass control?
+What does a [metaclass](/glossary/) control?
 
 | # | Option |
 | --- | --- |
 | A | Instance method resolution |
 | B | How classes are created and configured |
 | C | Object destruction order |
-| D | Module import mechanism |
+| D | [Module](/glossary/) import mechanism |
 | E | Garbage collection |
 
 **Correct: B** (index 1)
@@ -822,14 +822,14 @@ Which statement about the GIL is correct?
 | # | Option |
 | --- | --- |
 | A | The GIL prevents all concurrency in Python |
-| B | The GIL allows only one thread to execute Python bytecode at a time |
+| B | The GIL allows only one [thread](/glossary/) to execute Python bytecode at a time |
 | C | The GIL only affects CPython, not other Python implementations |
 | D | The GIL prevents I/O operations from running concurrently |
 | E | The GIL was removed in Python 3.13 |
 
 **Correct: B** (index 1)
 
-The Global Interpreter Lock (GIL) ensures only one thread executes Python bytecode at a time, even on multi-core systems. This simplifies CPython's memory management (reference counting) but limits CPU-bound parallelism. I/O operations release the GIL, so threads can overlap I/O. The GIL exists in CPython but not necessarily in other implementations (Jython, PyPy STM).
+The Global [Interpreter](/glossary/) Lock (GIL) ensures only one thread executes Python bytecode at a time, even on multi-core systems. This simplifies CPython's memory management (reference counting) but limits CPU-bound parallelism. I/O operations release the GIL, so threads can overlap I/O. The GIL exists in CPython but not necessarily in other implementations (Jython, PyPy STM).
 
 `medium`1 mark
 
@@ -885,7 +885,7 @@ print(result)
 
 **Correct: B** (index 1)
 
-`reduce` applies the lambda cumulatively: ((0 + 1^2) + 2^2) + 3^2) + 4^2) + 5^2 = 0 + 1 + 4 + 9 + 16 + 25 = 55. The initial value is 0. The lambda takes the accumulator and the current element, adding the square of each element.
+`reduce` applies the [lambda](/glossary/) cumulatively: ((0 + 1^2) + 2^2) + 3^2) + 4^2) + 5^2 = 0 + 1 + 4 + 9 + 16 + 25 = 55. The initial value is 0. The lambda takes the accumulator and the current element, adding the square of each element.
 
 `easy`1 mark
 
@@ -937,8 +937,8 @@ print(result)
 
 ## Tips for Using This Practice Test
 
-1. **Trace code by hand.** Python's dynamic nature means subtle bugs (mutable defaults, variable scoping) require careful tracing.
-2. **Know the data model.** Understanding `__dunder__` methods, the MRO, and the descriptor protocol is essential for advanced Python.
+1. **Trace code by hand.** Python's dynamic nature means subtle bugs (mutable defaults, [variable](/glossary/) scoping) require careful tracing.
+2. **Know the data model.** Understanding `__dunder__` methods, the MRO, and the [descriptor protocol](/glossary/) is essential for advanced Python.
 3. **Understand the "why".** Python's design philosophy (EAFP over LBYL, duck typing, the GIL) has clear rationale. Understanding the motivation makes the language easier to master.
 4. **Practise reading errors.** Python tracebacks tell you exactly what went wrong, learn to read them efficiently.
 5. **Retake after one week.** Python's flexibility means there are many subtle rules, spaced repetition is essential.

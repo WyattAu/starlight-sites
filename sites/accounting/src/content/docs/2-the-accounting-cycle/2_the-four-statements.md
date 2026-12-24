@@ -19,30 +19,30 @@ each claim here can be checked against a traced line there.
 
 ### The sorting rule
 
-The adjusted trial balance holds every account once. The statements are produced by a single
+The adjusted [trial balance](/glossary/) holds every account once. The statements are produced by a single
 sorting decision:
 
 <div class="table-wrap">
 
 | Account kind | Examples (Ledgerline) | Feeds |
 |---|---|---|
-| **Temporary** – reset to zero at period end | Service Revenue 12,000; Salaries 3,500; Supplies 400; Depreciation 100 | Income statement |
-| **Permanent** – carry forward | Cash 21,700; Receivable 4,000; Supplies 200; Prepaid Rent 400; Equipment 2,300; Payable 600; Capital | Balance sheet |
-| **The cash account, re-cut** | Cash 21,700 | Cash flow statement |
-| **The bridge** | Net income 8,000 | Equity statement, then balance sheet |
+| **Temporary** – reset to zero at [period](/glossary/) end | Service Revenue 12,000; Salaries 3,500; Supplies 400; Depreciation 100 | [Income statement](/glossary/) |
+| **Permanent** – carry forward | Cash 21,700; Receivable 4,000; Supplies 200; Prepaid Rent 400; Equipment 2,300; Payable 600; Capital | [Balance sheet](/glossary/) |
+| **The cash account, re-cut** | Cash 21,700 | [Cash flow statement](/glossary/) |
+| **The bridge** | Net income 8,000 | [Equity](/glossary/) statement, then balance sheet |
 
 </div>
 
 The income statement consumes the temporary accounts; the balance sheet displays the permanent
 ones; the equity statement carries net income into capital; the cash flow statement re-cuts one
-permanent account (cash) by activity. Nothing is counted twice, and nothing is left out – the
+[permanent account](/glossary/) (cash) by activity. Nothing is counted twice, and nothing is left out – the
 sorted partitions reassemble to the adjusted trial balance.
 
 ### Thread 1 – net income becomes equity
 
 The income statement closes: revenue 12,000 minus expenses 4,000 (salaries 3,500 + supplies 400 +
 depreciation 100) leaves **net income 8,000**. That number is not filed away – it is the third
-line of the statement of changes in equity:
+line of the [statement of changes in equity](/glossary/):
 
 <div class="table-wrap">
 
@@ -55,7 +55,7 @@ line of the statement of changes in equity:
 
 </div>
 
-Closing entries (page 1, §5) are the mechanical version of the same link: revenue and expense
+[Closing entries](/glossary/) (page 1, §5) are the mechanical version of the same link: revenue and expense
 balances are folded into capital, so the income statement's bottom line is *inside* the equity
 statement's ending figure.
 
@@ -77,8 +77,8 @@ Capital 28,000 is then a balance-sheet line, and the balance sheet's two sides m
 </div>
 
 They agree at **28,600** – and this is a theorem, not luck. The balance sheet is a re-arrangement
-of the same adjusted balances that preserved the accounting equation at every entry (Foundations,
-Theorem 2.1). If the sides disagreed, some posting broke the invariant, and the trial balance
+of the same adjusted balances that preserved the [accounting equation](/glossary/) at every entry (Foundations,
+Theorem 2.1). If the sides disagreed, some [posting](/glossary/) broke the invariant, and the trial balance
 would have caught it two pages earlier. The statements inherit their correctness from the
 invariant; they cannot generate an error of their own.
 

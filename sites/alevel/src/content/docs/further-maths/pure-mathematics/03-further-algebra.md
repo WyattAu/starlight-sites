@@ -1096,7 +1096,7 @@ $\boxed{\sqrt{1.02} \approx 1.009950}$
 
 ### 11.1 Further algebra and complex numbers
 
-The roots of unity and De Moivre's theorem connect algebra to complex numbers. See
+The [roots of unity](/glossary/) and De Moivre's theorem connect algebra to complex numbers. See
 [Complex Numbers](/further-maths/pure/complex-numbers/).
 
 ### 11.2 Algebra and matrices
@@ -1235,7 +1235,7 @@ When $n$ is a positive integer, this terminates at $k = n$. Otherwise, it is an 
 
 ### 14.2 Summation by parts (discrete integration by parts)
 
-Analogous to integration by parts:
+Analogous to [integration by parts](/glossary/):
 
 $$
 \sum_{r=a}^{b} u_r \Delta v_r = [u_r v_r]_a^{b+1} - \sum_{r=a}^{b} (\Delta u_r) v_{r+1}

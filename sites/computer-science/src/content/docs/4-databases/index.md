@@ -48,7 +48,7 @@ sources:
 
 ## Database Systems
 
-Database systems provide mechanisms for the structured storage, retrieval, and management of data. The relational model, introduced by E.F. Codd, organises data into tables (relations) with well-defined schemas, enabling data integrity and efficient querying through structured query language (SQL). Understanding database design principles is essential for building systems that manage large volumes of data reliably.
+Database systems provide mechanisms for the structured storage, retrieval, and management of data. The relational model, introduced by E.F. Codd, organises data into tables (relations) with well-defined schemas, enabling data integrity and efficient querying through structured [query](/glossary/) language (SQL). Understanding database design principles is essential for building systems that manage large volumes of data reliably.
 
 Every application with persistent data, social media platforms, e-commerce websites, banking systems, healthcare records, scientific databases, relies on database systems. The principles you learn here apply whether you are building a small personal project or managing data for millions of users.
 
@@ -62,13 +62,13 @@ Every application with persistent data, social media platforms, e-commerce websi
 
 ## Key Concepts
 
-Normalisation is the process of decomposing relations to eliminate redundancy and update anomalies, progressing through normal forms from 1NF to BCNF and beyond. Indexing accelerates query processing by providing efficient access paths to data, analogous to an index in a textbook. Transaction management ensures that concurrent operations preserve data consistency through the ACID properties: atomicity, consistency, isolation, and durability.
+Normalisation is the process of decomposing relations to eliminate redundancy and update anomalies, progressing through normal forms from 1NF to BCNF and beyond. Indexing accelerates query processing by providing efficient access paths to data, analogous to an [index](/glossary/) in a textbook. [Transaction](/glossary/) management ensures that concurrent operations preserve data [consistency](/glossary/) through the [ACID properties](/glossary/): [atomicity](/glossary/), consistency, [isolation](/glossary/), and durability.
 
 ### The Relational Model
 
-The relational model represents data as tuples (rows) in relations (tables). Each relation has a schema that specifies the attributes (columns) and their domains (allowed values). Key properties of relations include:
+The relational model represents data as tuples (rows) in relations (tables). Each relation has a [schema](/glossary/) that specifies the attributes (columns) and their domains (allowed values). Key properties of relations include:
 
-- Each tuple is unique (enforced by the primary key)
+- Each tuple is unique (enforced by the [primary key](/glossary/))
 - Attribute values are atomic (no repeating groups, no nested tables)
 - The order of tuples is irrelevant (relations are sets)
 - The order of attributes is irrelevant (conceptually)
@@ -77,7 +77,7 @@ The relational model represents data as tuples (rows) in relations (tables). Eac
 - **Superkey**, A set of attributes that uniquely identifies each tuple
 - **Candidate key**, A minimal superkey (no proper subset is also a superkey)
 - **Primary key**, The candidate key chosen to identify tuples
-- **Foreign key**, An attribute (or set of attributes) that references the primary key of another relation, establishing a link between tables
+- **[Foreign key](/glossary/)**, An attribute (or set of attributes) that references the primary key of another relation, establishing a link between tables
 
 **Integrity constraints:**
 - **Entity integrity**, The primary key of a relation cannot be NULL
@@ -126,7 +126,7 @@ DELETE FROM enrollments WHERE enrollment_id = 42;
 ```
 
 **Key SQL concepts:**
-- **Joins**, Combine rows from two or more tables based on a related column (INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN)
+- **Joins**, Combine rows from two or more tables based on a related column (INNER [JOIN](/glossary/), LEFT JOIN, RIGHT JOIN, FULL OUTER JOIN)
 - **Subqueries**, Queries nested within other queries
 - **Aggregation**, GROUP BY with aggregate functions (COUNT, SUM, AVG, MAX, MIN)
 - **Views**, Virtual tables defined by a query
@@ -190,7 +190,7 @@ Departments(department_id, department_name)
 
 ### Indexing
 
-An index is a data structure that provides fast access to rows in a table based on the values of one or more columns. Without an index, the database must scan every row (full table scan) to find matching rows.
+An index is a [data structure](/glossary/) that provides fast access to rows in a table based on the values of one or more columns. Without an index, the database must scan every row (full table scan) to find matching rows.
 
 **Types of indexes:**
 - **Primary index**, Created on the primary key; entries are sorted by the key
@@ -198,7 +198,7 @@ An index is a data structure that provides fast access to rows in a table based 
 - **Composite index**, Created on multiple columns; useful for queries that filter on multiple columns
 - **Unique index**, Enforces uniqueness of the indexed column(s)
 
-**B-tree indexes:** The most common index structure. B-trees maintain sorted data and allow searches, insertions, and deletions in O(log n) time. They are balanced, meaning all leaf nodes are at the same depth, ensuring consistent performance.
+**B-[tree](/glossary/) indexes:** The most common index structure. B-trees maintain sorted data and allow searches, insertions, and deletions in O(log n) time. They are balanced, meaning all leaf nodes are at the same depth, ensuring consistent performance.
 
 **When to create an index:**
 - Columns used frequently in WHERE clauses
@@ -265,7 +265,7 @@ NoSQL databases provide alternatives to the relational model for specific use ca
 - Schema is highly variable or evolves rapidly
 - Horizontal scaling (sharding) is required
 - Data is naturally hierarchical or graph-structured
-- Low-latency access is critical
+- Low-[latency](/glossary/) access is critical
 
 **When to stick with SQL:**
 - Data is well-structured and relationships are important

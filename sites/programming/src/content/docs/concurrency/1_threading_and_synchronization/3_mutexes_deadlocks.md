@@ -21,13 +21,13 @@ categories:
 
 ## Mutexes, Shared Locks, and Deadlock Prevention
 
-This section covers `std::mutex`, `std::recursive_mutex`, `std::timed_mutex`RAII lock wrappers
+This section covers `std::mutex`, `std::recursive_mutex`, `std::timed_mutex`RAII [lock](/glossary/) wrappers
 (`std::lock_guard`, `std::scoped_lock`), reader-writer locks (`std::shared_mutex`), the four Coffman
-Deadlock conditions, and deadlock prevention strategies.
+[Deadlock](/glossary/) conditions, and deadlock prevention strategies.
 
 ## `std::mutex`
 
-`std::mutex` [N4950 §31.4.3.3] provides exclusive ownership semantics. Only one thread can hold the
+`std::mutex` [N4950 §31.4.3.3] provides exclusive ownership [semantics](/glossary/). Only one [thread](/glossary/) can hold the
 Lock at any time. The basic operations are:
 
 <div class="table-wrap">
@@ -64,7 +64,7 @@ struct my_mutex {
 };
 ```
 
-The Linux `pthread_mutex_t` for the normal type is 40 bytes, containing the lock state, Owner thread
+The Linux `pthread_mutex_t` for the normal type is 40 bytes, containing the lock [state](/glossary/), Owner thread
 ID, and a count for robust mutex tracking. In the uncontended case, `pthread_mutex_lock` compiles to
 a single atomic `cmpxchg` instruction (futex-based).
 
@@ -85,7 +85,7 @@ $$
 \mathrm{recursion depth} = n_{\mathrm{lock}} - n_{\mathrm{unlock}}
 $$
 
-When the recursion depth reaches zero, the mutex is released.
+When the [recursion](/glossary/) depth reaches zero, the mutex is released.
 
 ### Why `std::recursive_mutex` Exists
 
@@ -143,7 +143,7 @@ int main() {
 ```
 
 The better design is to refactor so that `walk_impl` does not acquire the lock, only the public
-`walk()` method acquires it, and `walk_impl` is a private method that assumes the lock is already
+`walk()` [method](/glossary/) acquires it, and `walk_impl` is a private method that assumes the lock is already
 Held:
 
 ```cpp
@@ -217,7 +217,7 @@ int main() {
 the mutex in its constructor and releases it in its destructor.
 
 `std::scoped_lock` [N4950 §31.4.4.2.2] (C++17) generalizes this to zero or more mutexes. When
-Multiple mutexes are provided, it uses a deadlock-avoidance algorithm (similar to `std::lock`) to
+Multiple mutexes are provided, it uses a deadlock-avoidance [algorithm](/glossary/) (similar to `std::lock`) to
 Acquire them without risk of deadlock:
 
 ```cpp
@@ -321,13 +321,13 @@ The deadlock-avoidance algorithm used by `std::scoped_lock` (and `std::lock`) wo
 
 1. Start with all mutexes in an "unlocked" set.
 2. Try to lock the first mutex. If successful, move it to the "locked" set.
-3. Try to lock the next mutex. If successful, continue.
+3. Try to lock the next mutex. If successful, [continue](/glossary/).
 4. If any lock attempt fails (returns `false` from `try_lock`), unlock all previously acquired
    mutexes in **reverse order**, then retry from the beginning.
 5. Repeat until all mutexes are acquired.
 
 This algorithm guarantees that threads acquire the same set of mutexes in the same order, preventing
-Circular wait. The retry loop has no upper bound on iterations, but in practice contention is rare
+Circular wait. The retry [loop](/glossary/) has no upper bound on iterations, but in practice contention is rare
 and the loop terminates quickly.
 
 ## `std::shared_mutex` (Reader-Writer Lock)
@@ -643,7 +643,7 @@ POSIX systems, this maps to `pthread_rwlock_t`.
 
 **Why it matters:** Mutexes are the most common synchronization primitive, but they come with real costs, a contended mutex can cost 1000x more than an uncontended one. Understanding when to use a mutex, when to use a reader-writer lock, and how to avoid deadlocks is essential for writing correct and performant concurrent code.
 
-**The key insight:** Deadlock requires four conditions to be true simultaneously, break any one (like always acquiring locks in the same order) and you prevent it.
+**The key insight:** Deadlock requires four conditions to be true simultaneously, [break](/glossary/) any one (like always acquiring locks in the same order) and you prevent it.
 
 ## Common Pitfalls
 
@@ -668,7 +668,7 @@ void bad_unlock() {
 
 ### Pitfall 2: Forgetting `mutable` on Mutex Members
 
-If a `const` member function needs to acquire a mutex, the mutex must be `mutable`:
+If a `const` member [function](/glossary/) needs to acquire a mutex, the mutex must be `mutable`:
 
 ```cpp
 class Safe {
@@ -685,7 +685,7 @@ public:
 
 ### Pitfall 3: RAII Wrapper Scope
 
-Be careful with the scope of RAII lock wrappers. A lock is released when the wrapper is destroyed,
+Be careful with the [scope](/glossary/) of RAII lock wrappers. A lock is released when the wrapper is destroyed,
 Which happens at the end of the enclosing block:
 
 ```cpp

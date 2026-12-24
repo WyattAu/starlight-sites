@@ -23,7 +23,7 @@ categories:
 
 ### 1.1 Fundamentals
 
-A **relation** is a set of tuples over a relation schema $R(A_1, A_2, \ldots, A_n)$ where each $A_i$
+A **relation** is a set of tuples over a relation [schema](/glossary/) $R(A_1, A_2, \ldots, A_n)$ where each $A_i$
 is an attribute from domain $D_i$.
 
 **Key terms:**
@@ -42,8 +42,8 @@ is an attribute from domain $D_i$.
 | ----------------- | ---------------------------------------------------- |
 | **Superkey**      | A set of attributes that uniquely identifies a tuple |
 | **Candidate key** | A minimal superkey (no proper subset is a superkey)  |
-| **Primary key**   | A chosen candidate key                               |
-| **Foreign key**   | References the primary key of another relation       |
+| **[Primary key](/glossary/)**   | A chosen candidate key                               |
+| **[Foreign key](/glossary/)**   | References the primary key of another relation       |
 | **Composite key** | A key consisting of multiple attributes              |
 
 </div>
@@ -62,7 +62,7 @@ $$
 \pi_{A_1, A_2, \ldots}(R) = {t[A_1, A_2, \ldots] : t \in R}
 $$
 
-**Join** ($\bowtie$): Combine relations.
+**[Join](/glossary/)** ($\bowtie$): Combine relations.
 
 $$
 R \bowtie_{\text{condition}} S = \sigma_{\text{condition}}(R \times S)
@@ -269,11 +269,11 @@ DECOMPOSE(R, F):
 
 ### 4.1 B+ Trees
 
-A **B+ tree** of order $d$ is a balanced search tree optimized for disk access:
+A **B+ [tree](/glossary/)** of order $d$ is a balanced search tree optimized for disk access:
 
 - **Internal nodes:** Store up to $2d$ keys and $2d+1$ pointers.
 - **Leaf nodes:** Store keys and values (or pointers to records). All at the same depth.
-- **Leaf links:** Leaves connected in a linked list for range queries.
+- **Leaf links:** Leaves connected in a [linked list](/glossary/) for range queries.
 
 **Structure:**
 
@@ -293,15 +293,15 @@ A **B+ tree** of order $d$ is a balanced search tree optimized for disk access:
 | Search      | $O(\log_d n)$     | $O(\log_d n)$     |
 | Insert      | $O(\log_d n)$     | $O(\log_d n)$     |
 | Delete      | $O(\log_d n)$     | $O(\log_d n)$     |
-| Range query | $O(\log_d n + k)$ | $O(\log_d n + k)$ |
+| Range [query](/glossary/) | $O(\log_d n + k)$ | $O(\log_d n + k)$ |
 
 </div>
 
-**Choice of $d$:** $d$ is chosen so that one node fits in one disk block.
+**Choice of $d$:** $d$ is chosen so that one [node](/glossary/) fits in one disk block.
 
 ### 4.2 Hash Indexes
 
-**Static hashing:** Use a hash function to map keys to bucket locations.
+**Static hashing:** Use a [hash function](/glossary/) to map keys to bucket locations.
 
 ```
 HASH_INDEX(key):
@@ -317,7 +317,7 @@ HASH_INDEX(key):
 
 <div class="table-wrap">
 
-| Aspect      | B+ Tree             | Hash Index  |
+| Aspect      | B+ Tree             | Hash [Index](/glossary/)  |
 | ----------- | ------------------- | ----------- |
 | Exact match | $O(\log n)$         | $O(1)$ avg  |
 | Range query | Efficient           | Inefficient |
@@ -357,9 +357,9 @@ alone.
 
 | Property        | Description                                                     |
 | --------------- | --------------------------------------------------------------- |
-| **Atomicity**   | All operations succeed or none do (all-or-nothing)              |
-| **Consistency** | Transaction transforms database from one valid state to another |
-| **Isolation**   | Concurrent transactions don't interfere                         |
+| **[Atomicity](/glossary/)**   | All operations succeed or none do (all-or-nothing)              |
+| **[Consistency](/glossary/)** | [Transaction](/glossary/) transforms database from one valid state to another |
+| **[Isolation](/glossary/)**   | Concurrent transactions don't interfere                         |
 | **Durability**  | Once committed, changes survive crashes                         |
 
 </div>
@@ -553,7 +553,7 @@ The query planner chooses the cheapest plan based on cost estimates.
 1. **Not normalizing enough.** Storing denormalized data leads to update anomalies, insertion
    anomalies, and deletion anomalies. Aim for at least 3NF.
 
-2. **Over-normalizing.** Excessive normalization causes many joins, degrading read performance.
+2. **Over-normalizing.** Excessive [normalization](/glossary/) causes many joins, degrading read performance.
    Denormalize deliberately when reads dominate and data is rarely updated.
 
 3. **Missing indexes on foreign keys.** Joins on unindexed foreign keys cause full table scans.
@@ -599,7 +599,7 @@ a candidate key for R2.
   decomposition.
 - **Indexing** (B+ trees, hash indexes, bitmap indexes) accelerates query performance, each suited
   to different access patterns.
-- **Transactions** enforce ACID properties via isolation levels, 2PL, and MVCC.
+- **Transactions** enforce [ACID properties](/glossary/) via isolation levels, 2PL, and MVCC.
 - **Query optimization** transforms logical plans using equivalence rules, selects join algorithms,
   and estimates costs.
 

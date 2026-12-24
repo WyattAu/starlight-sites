@@ -21,7 +21,7 @@ categories:
 
 ## What Is Metaprogramming?
 
-Metaprogramming in Elixir is the ability to write code that generates or transforms code at compile
+Metaprogramming in [Elixir](/glossary/) is the ability to write code that generates or transforms code at compile
 time. The primary mechanism for this is the **macro** system, which allows you to manipulate the
 Abstract Syntax Tree (AST) of Elixir code before it is compiled.
 
@@ -34,15 +34,15 @@ Elixir's macro system is similar to Lisp's but with important differences:
 
 ## The AST
 
-Every piece of Elixir code is represented internally as an AST. The AST is a three-element tuple:
+Every piece of Elixir code is represented internally as an AST. The AST is a three-element [tuple](/glossary/):
 
 ```
 {atom, metadata, arguments}
 ```
 
-- **First element**: An atom representing the operation (e.g., `:+`, `:def`, `:if`)
-- **Second element**: A keyword list of metadata (line numbers, context, etc.)
-- **Third element**: A list of arguments (which may themselves be AST tuples)
+- **First element**: An [atom](/glossary/) representing the operation (e.g., `:+`, `:def`, `:if`)
+- **Second element**: A [keyword list](/glossary/) of metadata (line numbers, context, etc.)
+- **Third element**: A [list](/glossary/) of arguments (which may themselves be AST tuples)
 
 ### Basic AST Examples
 
@@ -122,7 +122,7 @@ iex> quote do: defmodule Foo do
 
 ### unquote
 
-`unquote` injects a runtime value into a quoted expression. It is the bridge between the macro's
+`unquote` injects a [runtime](/glossary/) value into a quoted [expression](/glossary/). It is the bridge between the macro's
 runtime context and the generated AST:
 
 ```elixir
@@ -232,7 +232,7 @@ end
 
 ### defmacrop
 
-`defmacrop` defines a private macro, callable only within the defining module:
+`defmacrop` defines a private macro, callable only within the defining [module](/glossary/):
 
 ```elixir
 defmodule Builder do
@@ -257,7 +257,7 @@ Use macros only when:
 1. You need to create new syntactic constructs (e.g., `if`, `unless`, `defrecord`)
 2. You need to inject code based on module attributes at compile time
 3. You are implementing a DSL (Domain Specific Language)
-4. You need to perform compile-time code analysis or generation
+4. You need to perform [compile-time](/glossary/) code analysis or generation
 
 Prefer regular functions when:
 
@@ -286,7 +286,7 @@ def add(a, b), do: a + b
 
 ## Macros vs Functions
 
-The key distinction: **functions evaluate their arguments at the call site, macros receive
+The key distinction: **functions evaluate their arguments at the call site, macros [receive](/glossary/)
 unevaluated AST as arguments**.
 
 ```elixir
@@ -361,7 +361,7 @@ iex> Macro.expand(quote(do: Logger.info("hi")), __ENV__)
 
 ### Macro.to_string/2
 
-Converts an AST back to source code string:
+Converts an AST back to source code [string](/glossary/):
 
 ```elixir
 iex> Macro.to_string(quote do: if(x, do: y, else: z))
@@ -407,7 +407,7 @@ Macros do NOT have access to:
 
 - Runtime values (user input, database results, etc.)
 - Functions defined in other modules at runtime
-- Process state
+- [Process](/glossary/) state
 
 ```elixir
 defmodule Example do
@@ -759,5 +759,5 @@ Hygiene is like having name tags at a party. When a macro creates a variable cal
 ## Cross-References
 
 - [Functions and Modules](/02-functions-modules/functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
-- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
-- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in [GenServer](/glossary/) and [supervisor](/glossary/) definitions
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with [ExUnit](/glossary/) and property-based testing

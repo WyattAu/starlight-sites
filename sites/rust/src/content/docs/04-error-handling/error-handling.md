@@ -25,7 +25,7 @@ Failures).
 
 Panics are for unrecoverable programming errors, the kind of bugs where the program cannot continue
 Correctly. When a panic occurs, the runtime unwinds the stack (by default), calling destructors for
-all live values, and then aborts the thread (or the process in `panic = "abort"` mode).
+all live values, and then aborts the [thread](/glossary/) (or the process in `panic = "abort"` mode).
 
 ```rust
 fn main() {
@@ -77,7 +77,7 @@ assert!(result.is_err());
 ```
 
 :::caution
-Across FFI boundaries (panics through C callbacks are undefined behavior). It is also not a
+Across FFI boundaries (panics through C callbacks are [undefined behavior](/glossary/)). It is also not a
 Substitute for proper error handling, use it sparingly, for plugin systems or process Isolation.
 
 ## `unwrap` and `expect`
@@ -141,7 +141,7 @@ x.unwrap_or_else(|| {
 });
 ```
 
-Use `unwrap_or_else` when the default value is expensive to compute. The closure is called lazily
+Use `unwrap_or_else` when the default value is expensive to compute. The [closure](/glossary/) is called lazily
 only when the `Option` is `None`.
 
 ### `ok_or` and `ok_or_else`
@@ -316,7 +316,7 @@ fn first_even(nums: &[i32]) -> Option<i32> {
 
 ### `?` and `From` Trait Conversion
 
-The `?` operator automatically converts errors using the `From` trait. If the function returns
+The `?` operator automatically converts errors using the `From` [trait](/glossary/). If the function returns
 `Result<T, E>`. Then `?` on a `Result<T2, E2>` will call `E2::from(e)` to convert the error, Provided
 `impl From<E2> for E` exists:
 
@@ -418,7 +418,7 @@ Error type.
 
 ### `thiserror`Derive Macro for Errors
 
-The `thiserror` crate eliminates the boilerplate:
+The `thiserror` [crate](/glossary/) eliminates the boilerplate:
 
 ```toml
 [dependencies]
@@ -445,7 +445,7 @@ enum AppError {
 ```
 
 `#[from]` automatically generates the `From` implementation, enabling `?` propagation. The
-`#[error]` attribute defines the `Display` message, with `{0}` for the first field, `{field}` for
+`#[error]` [attribute](/glossary/) defines the `Display` message, with `{0}` for the first field, `{field}` for
 Named fields.
 
 ### `thiserror` with Source Chains
@@ -665,7 +665,7 @@ But implementing `Error` enables `source()` chaining and compatibility with `any
 
 ### Error Chains and `std::error::Error::source()`
 
-The `source()` method enables error chain walking, which is used by error reporting libraries:
+The `source()` [method](/glossary/) enables error chain walking, which is used by error reporting libraries:
 
 ```rust
 use std::error::Error;
@@ -884,10 +884,10 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), borrowing, and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -898,7 +898,7 @@ linked above.
 
 ## Intuition
 
-Rust splits errors into two bins: bugs (panics) and expected failures (Results). Panics are for things that should never happen, like indexing out of bounds. Results are for things that might fail, like reading a file. The `?` operator is the magic wand: it either unwraps the success value or propagates the error upward. Think of Result as a postal package that is either delivered (Ok) or returned to sender (Err). The type system forces you to acknowledge every possible failure, so forgotten error handling is impossible.
+Rust splits errors into two bins: bugs (panics) and expected failures (Results). Panics are for things that should never happen, like indexing out of bounds. Results are for things that might fail, like reading a file. The `?` operator is the magic wand: it either unwraps the success value or propagates the error upward. Think of Result as a postal [package](/glossary/) that is either delivered (Ok) or returned to sender (Err). The type system forces you to acknowledge every possible failure, so forgotten error handling is impossible.
 
 <Citations sources={[
   {title="The Rust Programming Language", author="Klabnik and Nichols", year="2024", type="book", url="https://doc.rust-lang.org/book/"},

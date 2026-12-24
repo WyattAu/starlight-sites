@@ -27,7 +27,7 @@ Management, and RAII wrappers for coroutine handles.
 
 ## Coroutines as Suspendable Functions
 
-A **coroutine** is a function that can be suspended and resumed [N4950 §9.5.4]. Unlike ordinary
+A **coroutine** is a [function](/glossary/) that can be suspended and resumed [N4950 §9.5.4]. Unlike ordinary
 Functions, which run to completion before returning to the caller, a coroutine may yield control
 Back to its caller at an arbitrary suspension point and later be resumed from that exact point. The
 C++20 coroutine mechanism is defined in terms of three keywords:
@@ -37,7 +37,7 @@ C++20 coroutine mechanism is defined in terms of three keywords:
   promise"s `yield_value`).
 - `co_return`: complete the coroutine and return a value.
 
-Any function body containing one of these keywords is a **coroutine** [N4950 §9.5.2]. The compiler
+Any function body containing one of these keywords is a **coroutine** [N4950 §9.5.2]. The [compiler](/glossary/)
 Transforms the coroutine into a state machine at compile time. This transformation is entirely
 Implicit, the programmer never writes the state machine manually.
 
@@ -107,7 +107,7 @@ Use [N4950 §9.5.2].
 ## Stackless vs Stackful Coroutines
 
 C++ chose **stackless coroutines**, the coroutine frame is a single heap-allocated block, not a
-Separate stack. This is a deliberate design decision with important trade-offs.
+Separate [stack](/glossary/). This is a deliberate design decision with important trade-offs.
 
 <div class="table-wrap">
 
@@ -202,8 +202,8 @@ Block of memory whose layout is implementation-defined [N4950 §9.5.4]. The gene
 +-----------------------------------------------+
 ```
 
-The frame must be large enough to hold the **promise object**, a copy of **all function
-Parameters**, and **every local variable whose lifetime crosses a suspension point**. Variables that
+The frame must be large enough to hold the **promise [object](/glossary/)**, a copy of **all function
+Parameters**, and **every local [variable](/glossary/) whose lifetime crosses a suspension point**. Variables that
 are dead before or after a suspension point need not be stored in the frame. The compiler performs a
 Liveness analysis to minimize frame size [N4950 §9.5.4].
 
@@ -521,7 +521,7 @@ Key members of `std::coroutine_handle<P>` [N4950 §21.4.4]:
 | `handle.done()`          | Returns `true` if the coroutine reached its final suspend |
 | `handle.resume()`        | Resumes a suspended coroutine                             |
 | `handle.destroy()`       | Destroys the coroutine frame and calls all destructors    |
-| `handle.promise()`       | Returns a reference to the promise object                 |
+| `handle.promise()`       | Returns a [reference](/glossary/) to the promise object                 |
 | `handle.from_promise(p)` | Constructs a handle from a promise reference              |
 | `coroutine_handle<>()`   | Default-constructed handle (null)                         |
 | `handle.operator bool()` | `true` if the handle refers to a coroutine frame          |

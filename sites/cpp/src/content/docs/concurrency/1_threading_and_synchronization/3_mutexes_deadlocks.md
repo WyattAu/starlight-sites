@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-Mutexes are the traffic lights of concurrent programming, ensuring only one thread enters a critical section at a time. An uncontended mutex is essentially a single atomic operation, but contention triggers expensive kernel-level context switches. Deadlock prevention requires understanding the four Coffman conditions: mutual exclusion, hold-and-wait, no preemption, and circular wait. Breaking any one condition prevents deadlock. RAII lock wrappers like `std::lock_guard` and `std::scoped_lock` ensure locks are always released, eliminating a class of bugs where exceptions or early returns leave locks held.
+Mutexes are the traffic lights of concurrent programming, ensuring only one thread enters a critical section at a time. An uncontended mutex is essentially a single atomic operation, but contention triggers expensive kernel-level context switches. Deadlock prevention requires understanding the four Coffman conditions: mutual exclusion, hold-and-wait, no preemption, and circular wait. Breaking any one condition prevents deadlock. RAII lock wrappers like `std::lock_guard` and `std::scoped_lock` ensure locks are always released, eliminating a [class](/glossary/) of bugs where exceptions or early returns leave locks held.
 
 ## Mutexes, Shared Locks, and Deadlock Prevention
 
@@ -218,10 +218,10 @@ int main() {
 ## `std::lock_guard` and `std::scoped_lock`
 
 `std::lock_guard` [N4950 §31.4.4.2] is a lightweight RAII wrapper for a single mutex. It acquires
-the mutex in its constructor and releases it in its destructor.
+the mutex in its [constructor](/glossary/) and releases it in its [destructor](/glossary/).
 
 `std::scoped_lock` [N4950 §31.4.4.2.2] (C++17) generalizes this to zero or more mutexes. When
-Multiple mutexes are provided, it uses a deadlock-avoidance algorithm (similar to `std::lock`) to
+Multiple mutexes are provided, it uses a deadlock-avoidance [algorithm](/glossary/) (similar to `std::lock`) to
 Acquire them without risk of deadlock:
 
 ```cpp
@@ -632,7 +632,7 @@ int main() {
 //   42
 ```
 
-The double-check pattern is essential: between releasing the shared lock and acquiring the exclusive
+The [double](/glossary/)-check pattern is essential: between releasing the shared lock and acquiring the exclusive
 Lock, another thread may have already inserted the key. Without the second check, `try_emplace`
 Would silently discard the existing value.
 
@@ -664,7 +664,7 @@ void bad_unlock() {
 
 ### Pitfall 2: Forgetting `mutable` on Mutex Members
 
-If a `const` member function needs to acquire a mutex, the mutex must be `mutable`:
+If a `const` member [function](/glossary/) needs to acquire a mutex, the mutex must be `mutable`:
 
 ```cpp
 class Safe {

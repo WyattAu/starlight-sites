@@ -46,7 +46,7 @@ $c = 1/\sqrt{\mu_0 \varepsilon_0} \approx 3 \times 10^8$ m/s.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The derivatives turn $\nabla \cdot \mathbf{E} = 0$ into $i\mathbf{k} \cdot \mathbf{E}_0 = 0$: the field is perpendicular to its own propagation direction, with no freedom left. A longitudinal electric wave would need field lines beginning and ending along the direction of travel, which requires charge density in the wave; with $\rho = 0$ there is nothing to end on. Transversality is not an extra fact: it is Gauss's law wearing a travelling-wave costume.
+The derivatives turn $\nabla \cdot \mathbf{E} = 0$ into $i\mathbf{k} \cdot \mathbf{E}_0 = 0$: the field is perpendicular to its own propagation direction, with no freedom left. A longitudinal electric wave would need field lines beginning and ending along the direction of travel, which requires charge density in the wave; with $\rho = 0$ there is nothing to end on. Transversality is not an extra fact: it is [Gauss's law](/glossary/) wearing a travelling-wave costume.
 
 </div>
 </details>
@@ -63,7 +63,7 @@ The derivatives turn $\nabla \cdot \mathbf{E} = 0$ into $i\mathbf{k} \cdot \math
 **Energy.** The energy density of an EM wave is $u = \frac{1}{2}(\varepsilon_0 E^2 + B^2/\mu_0)$.
 
 The **Poynting vector** $\mathbf{S} = \frac{1}{\mu_0}\mathbf{E} \times \mathbf{B}$ represents the
-energy Flux (power per unit area).
+energy Flux ([power](/glossary/) per unit area).
 
 ### 5.3 Worked Example
 
@@ -85,13 +85,13 @@ $\frac{\partial B_y}{\partial t} = -k E_0 \sin(kz - \omega t) \implies B_y = \fr
 
 So $\mathbf{B} = \frac{E_0}{c}\cos(kz - \omega t)\,\hat{\mathbf{y}}$. $\blacksquare$
 
-**Ponder (attempt the energy route).** A capacitor charges up between parallel plates. Attempt to track where its stored energy physically enters: through the wires that connect it, or somewhere else? Compute the Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ between the plates while $\mathbf{E}$ is growing, and give its direction.
+**Ponder (attempt the energy route).** A [capacitor](/glossary/) charges up between parallel plates. Attempt to track where its stored energy physically enters: through the wires that connect it, or somewhere else? Compute the Poynting vector $\mathbf{S} = \mathbf{E} \times \mathbf{B}/\mu_0$ between the plates while $\mathbf{E}$ is growing, and give its direction.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Between the plates $\mathbf{E}$ points across the gap, and the displacement current gives an azimuthal $\mathbf{B}$, so $\mathbf{S} \propto \mathbf{E} \times \mathbf{B}$ points radially inward: energy flows in through the open sides of the gap, not down the wires. The same analysis around a current-carrying wire shows energy flowing into the copper from the fields outside it: conductors guide the fields; the fields carry the energy. Poynting's theorem is the bookkeeping that makes this precise.
+Between the plates $\mathbf{E}$ points across the gap, and the [displacement](/glossary/) current gives an azimuthal $\mathbf{B}$, so $\mathbf{S} \propto \mathbf{E} \times \mathbf{B}$ points radially inward: energy flows in through the open sides of the gap, not down the wires. The same analysis around a current-carrying wire shows energy flowing into the copper from the fields outside it: conductors guide the fields; the fields carry the energy. Poynting's theorem is the bookkeeping that makes this precise.
 
 </div>
 </details>
@@ -132,7 +132,7 @@ $$
 Where $\mathbf{S} = \frac{1}{\mu_0}\mathbf{E} \times \mathbf{B}$ is the Poynting vector and
 $u = \frac{1}{2}\left(\varepsilon_0 E^2 + \frac{B^2}{\mu_0}\right)$ is the energy density.
 
-**Interpretation:** The rate of energy leaving a volume equals the work done on charges plus The
+**Interpretation:** The rate of energy leaving a volume equals the [work](/glossary/) done on charges plus The
 rate of increase of field energy. In integral form:
 
 $$
@@ -151,7 +151,7 @@ $$
 <summary>Example: Radiation pressure</summary>
 
 A plane wave normally incident on a perfectly absorbing surface exerts a radiation pressure. The
-momentum flux of the wave is $\langle S \rangle/c$ per unit area, so:
+[momentum](/glossary/) flux of the wave is $\langle S \rangle/c$ per unit area, so:
 
 $$
 P_{\mathrm{abs} = \frac{\langle S \rangle}{c} = \frac{\varepsilon_0 E_0^2}{2}}
@@ -195,7 +195,7 @@ $\blacksquare$
 
 ### 5.6 EM Waves in Conductors
 
-In a conductor with conductivity $\sigma$ Ohm's law gives $\mathbf{J} = \sigma\mathbf{E}$.
+In a conductor with conductivity $\sigma$ [Ohm's law](/glossary/) gives $\mathbf{J} = \sigma\mathbf{E}$.
 Substituting into the Ampere-Maxwell law:
 
 $$
@@ -281,7 +281,7 @@ $$
 
 For the $\mathrm{TE_}{10}$ mode: $f_c = \frac{c}{2a}$.
 
-**Phase and group velocities.** In a waveguide, the phase velocity exceeds $c$:
+**Phase and group velocities.** In a waveguide, the phase [velocity](/glossary/) exceeds $c$:
 
 $$
 v_p = \frac{\omega}{k_g} = \frac{c}{\sqrt{1 - (\omega_c/\omega)^2}} \gt c
@@ -296,7 +296,7 @@ $$
 They satisfy $v_p\,v_g = c^2$.
 
 :::caution
-special relativity. No information or energy travels faster than $c$; the signal velocity is the
+[special relativity](/glossary/). No information or energy travels faster than $c$; the signal velocity is the
 group velocity $v_g \lt c$. The phase velocity is the speed of the wave crests, which is a purely
 Kinematic quantity.
 
@@ -327,7 +327,7 @@ $$
 P = \frac{\mu_0 p_0^2 \omega^4}{12\pi c}
 $$
 
-**Larmor formula.** For a point charge $q$ undergoing acceleration $a$:
+**Larmor formula.** For a point charge $q$ undergoing [acceleration](/glossary/) $a$:
 
 $$
 P = \frac{q^2 a^2}{6\pi\varepsilon_0 c^3}
@@ -362,7 +362,7 @@ $\blacksquare$
 
 ## Intuition
 
-Electromagnetic waves are self-sustaining ripples in the electric and magnetic fields that regenerate each other as they propagate. A changing electric field creates a magnetic field, which in turn creates an electric field, and this feedback loop allows the wave to travel through empty space. The energy carried by the wave is split equally between the electric and magnetic components, stored in the field configuration itself. Radiation from an accelerating charge becomes more intense at higher frequencies because the charge's acceleration changes direction faster, producing stronger field ripples. The inverse-square law for intensity reflects how the wave's energy spreads over an expanding sphere.
+Electromagnetic waves are self-sustaining ripples in the electric and magnetic fields that regenerate each other as they propagate. A changing [electric field](/glossary/) creates a magnetic field, which in turn creates an electric field, and this feedback loop allows the wave to travel through empty space. The energy carried by the wave is split equally between the electric and magnetic components, stored in the field configuration itself. Radiation from an accelerating charge becomes more intense at higher frequencies because the charge's acceleration changes direction faster, producing stronger field ripples. The inverse-square law for intensity reflects how the wave's energy spreads over an expanding sphere.
 :::
 
 ### 5.9 Reflection and Transmission at Normal Incidence
@@ -444,7 +444,7 @@ intensity weighting is $T = (n_2/n_1)t^2 = (1/1.5)(1.44) = 0.96$, under one as d
 the transmitted medium also carries its fields at different wave speed, so equal amplitudes
 do not mean equal flux. **5.** Substituting, $R + T =
 \frac{(n_1 - n_2)^2 + 4n_1 n_2}{(n_1 + n_2)^2} = \frac{(n_1 + n_2)^2}{(n_1 + n_2)^2} = 1$.
-The algebra restates conservation of energy at a source-free, lossless boundary: whatever
+The algebra restates [conservation of energy](/glossary/) at a source-free, lossless boundary: whatever
 flux does not return continues through. **6.** The ratios run to $r = -1$, $t = 0$,
 $R = 1$: a vanishingly dense medium returns everything and transmits nothing, with the $\pi$
 flip intact. Section 5.6's conductors sit at the same extreme, their skin-depth attenuation
@@ -469,7 +469,7 @@ close at $R + T = 1$.
 ### 5.10 Common Mistakes
 
 **Mistake 1: Assuming $\mathbf{E}$ and $\mathbf{B}$ are in the same direction**
-In an electromagnetic wave, $\mathbf{E}$ and $\mathbf{B}$ are perpendicular to each other and both are perpendicular to the direction of propagation. This is a transverse wave. Students sometimes draw $\mathbf{E}$ and $\mathbf{B}$ parallel, which violates Maxwell's equations. The relation $\mathbf{B} = \hat{\mathbf{k}} \times \mathbf{E}/c$ enforces orthogonality.
+In an [electromagnetic wave](/glossary/), $\mathbf{E}$ and $\mathbf{B}$ are perpendicular to each other and both are perpendicular to the direction of propagation. This is a transverse wave. Students sometimes draw $\mathbf{E}$ and $\mathbf{B}$ parallel, which violates Maxwell's equations. The relation $\mathbf{B} = \hat{\mathbf{k}} \times \mathbf{E}/c$ enforces orthogonality.
 
 **Mistake 2: Confusing phase velocity with group velocity**
 In free space, phase velocity $v_p = \omega/k = c$ and group velocity $v_g = d\omega/dk = c$ are equal. In dispersive media or waveguides, they differ: $v_p > c$ is possible while $v_g < c$ always holds. Information travels at the group velocity, not the phase velocity. Phase velocity exceeding $c$ does not violate relativity.

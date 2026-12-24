@@ -605,7 +605,7 @@ function.
 Cystic fibrosis is an autosomal recessive disorder caused by mutations in the CFTR gene. A pedigree
 Shows the following: unaffected parents (I-1 and I-2) have two children -- one affected son (II-1)
 and One unaffected daughter (II-2). The unaffected daughter marries an unaffected man with no family
-History of cystic fibrosis. Calculate the probability that their first child will have cystic
+[History](/glossary/) of cystic fibrosis. Calculate the probability that their first child will have cystic
 Fibrosis.
 
 <details>

@@ -17,21 +17,21 @@ description: "Reference for deploying and managing TrueNAS (CORE and SCALE), cov
 
 ## Abstract
 
-Reference for deploying and managing TrueNAS (CORE and SCALE), covering ZFS pool design, dataset
-Permissions, SMB/NFS sharing, snapshots, replication, encryption, and backup strategies.
+Reference for deploying and managing [TrueNAS](/glossary/) (CORE and SCALE), covering ZFS pool design, [dataset](/glossary/)
+Permissions, SMB/NFS sharing, snapshots, [replication](/glossary/), [encryption](/glossary/), and backup strategies.
 
 ## What is TrueNAS
 
 TrueNAS is open-source network-attached storage (NAS) software built on top of OpenZFS. It is
 Developed and maintained by iXsystems and comes in two editions:
 
-- **TrueNAS CORE** -- Based on FreeBSD. Mature, battle-tested, and widely deployed in production.
+- **[TrueNAS CORE](/glossary/)** -- Based on FreeBSD. Mature, battle-tested, and widely deployed in production.
   Uses the FreeBSD kernel and ZFS implementation.
-- **TrueNAS SCALE** -- Based on Debian Linux. Supports Docker containers and Kubernetes applications
+- **[TrueNAS SCALE](/glossary/)** -- Based on Debian Linux. Supports Docker containers and Kubernetes applications
   natively. Uses the OpenZFS on Linux (ZoL) implementation. This is the actively developed flagship
   edition.
 
-Both editions share the same web interface, REST API, and core storage management features. The
+Both editions share the same [web interface](/glossary/), REST API, and core storage management features. The
 Primary differences are the underlying OS (FreeBSD vs. Linux) and the application ecosystem.
 
 ## Why TrueNAS
@@ -40,15 +40,15 @@ TrueNAS combines enterprise-grade storage features with a manageable web interfa
 Proposition rests on three pillars:
 
 1. **OpenZFS at the core.** Every dataset is checksummed, every pool is self-healing, and every
-   snapshot is free. ZFS provides data integrity guarantees that traditional filesystems and RAID
+   [snapshot](/glossary/) is free. ZFS provides data integrity guarantees that traditional filesystems and RAID
    controllers cannot match. There is no write hole, no silent corruption, and no rebuild
    degradation -- the filesystem is the volume manager.
 
-2. **Built-in data protection.** Snapshots, replication (ZFS send/receive), cloud sync, and
+2. **Built-in data protection.** Snapshots, replication ([ZFS send/receive](/glossary/)), [cloud sync](/glossary/), and
    scrubbing are first-class features, not add-on products. TrueNAS makes the 3-2-1 backup rule
    achievable without third-party software.
 
-3. **Unified protocol support.** SMB, NFS, iSCSI, and S3-compatible object storage are all
+3. **Unified protocol support.** SMB, NFS, iSCSI, and S3-compatible [object storage](/glossary/) are all
    configurable from the same interface. A single TrueNAS system can serve Windows file shares,
    Linux NFS mounts, VMware iSCSI datastores, and S3 API clients simultaneously.
 
@@ -62,12 +62,12 @@ Sections:
 
 | Section                 | Content                                                        |
 | ----------------------- | -------------------------------------------------------------- |
-| ZFS Deep Dive           | Pool architecture, vdev types, datasets, snapshots, ARC, scrub |
+| ZFS Deep Dive           | Pool architecture, vdev types, datasets, snapshots, ARC, [scrub](/glossary/) |
 | Sharing and Permissions | SMB, NFS, iSCSI, ACLs, Kerberos, shadow copies                 |
 | Backup and Replication  | ZFS send/receive, cloud sync, ransomware protection, RPO/RTO   |
-| Apps and Services       | Container management, common application deployment            |
+| Apps and Services       | [Container](/glossary/) management, common application deployment            |
 | Monitoring and Alerting | Grafana, Prometheus, SMART monitoring, alert configuration     |
-| Performance Tuning      | ARC sizing, recordsize, compression, SMB/NFS tuning, hardware  |
+| Performance Tuning      | ARC sizing, [recordsize](/glossary/), [compression](/glossary/), SMB/NFS tuning, hardware  |
 | ZFS Encryption          | Native encryption, key management, raw send, security          |
 
 </div>

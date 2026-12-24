@@ -27,7 +27,7 @@ when debugging TLS connections, configuring servers, or evaluating cryptographic
 
 ## TLS Architecture
 
-TLS is structured as a layered protocol with four sub-protocols operating over a reliable transport
+TLS is structured as a layered [protocol](/glossary/) with four sub-protocols operating over a reliable transport
 (TCP):
 
 ```
@@ -82,7 +82,7 @@ Content types:
 
 ### Handshake Protocol
 
-The handshake protocol is responsible for authentication, key exchange, and negotiation of
+The handshake protocol is responsible for [authentication](/glossary/), key exchange, and negotiation of
 Cryptographic parameters. Handshake messages are carried inside TLS records with content type 22.
 
 ### Alert Protocol
@@ -130,7 +130,7 @@ Deprecated. Key changes are signaled within the handshake protocol itself.
 | 0-RTT data             | Send application data in the first flight (repeat connections)        |
 | Signature algorithms   | Explicit negotiation of hash+signature pairs (RFC 8446 Section 4.2.3) |
 | Key schedule           | Derived key hierarchy using HKDF (RFC 5869)                           |
-| Post-handshake auth    | Server can request client certificate after the handshake             |
+| Post-handshake auth    | [Server](/glossary/) can request client certificate after the handshake             |
 | Encrypted Server Hello | Server Hello is encrypted (hides server identity from observers)      |
 | KeyUpdate              | In-band key rotation without renegotiation                            |
 
@@ -337,7 +337,7 @@ the (EC)DHE exchange was ephemeral.
 
 ### AEAD Ciphers
 
-AEAD (Authenticated Encryption with Associated Data) provides both confidentiality and integrity in
+AEAD (Authenticated [Encryption](/glossary/) with Associated Data) provides both confidentiality and integrity in
 A single operation. TLS 1.3 requires AEAD ciphers exclusively.
 
 **AES-GCM (Galois/Counter Mode):**
@@ -482,7 +482,7 @@ In TLS 1.3, the maximum record size is negotiated via the `max_fragment_length` 
 
 </div>
 
-Smaller records reduce latency (the receiver can process data sooner) but increase overhead (more
+Smaller records reduce [latency](/glossary/) (the receiver can process data sooner) but increase overhead (more
 Records = more TLS record headers and MACs).
 
 ### MAC-then-Encrypt vs Encrypt-then-MAC

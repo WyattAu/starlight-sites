@@ -59,7 +59,7 @@ println(user.name)     // calls getName()
 ### Nullability and Platform Types
 
 Java has no nullability information in its type system. When Kotlin calls Java code, the types are
-Represented as **platform types**, written as `T!`. The compiler neither enforces null safety nor
+Represented as **platform types**, written as `T!`. The compiler neither enforces [null safety](/glossary/) nor
 Guarantees non-nullity for platform types.
 
 ```kotlin
@@ -340,7 +340,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

@@ -15,7 +15,7 @@ Systems programming frequently requires bypassing the C++ type system to manipul
 Representation of data. This includes parsing network protocols, inspecting floating-point
 Representations, or optimizing algorithms via bitwise intrinsics.
 
-Historically, these operations relied on Undefined Behavior (pointer casting), Compiler Intrinsics
+Historically, these operations relied on Undefined Behavior ([pointer](/glossary/) casting), [Compiler](/glossary/) Intrinsics
 (`__builtin_popcount`), or C headers. C++20 and C++23 standardized these operations into the `<bit>`
 Header, providing a portable, type-safe, and `constexpr`-friendly interface to hardware
 Capabilities.
@@ -95,7 +95,7 @@ Conversion (like `static_cast<int>(3.14f)` would). It preserves the exact bit pa
 
 `std::bit_cast` requires that both the source and destination types are **Copyable** [N4950
 §20.15.4.6]. This excludes types with virtual functions, non-trivial Constructors/destructors, or
-reference members. The sizes must also be equal.
+[reference](/glossary/) members. The sizes must also be equal.
 
 ```cpp
 struct NonTrivial \{
@@ -112,7 +112,7 @@ When punning between types that have different internal padding, `std::bit_cast`
 Entire bit pattern including padding. This means that padding bits in the destination type are set
 to whatever bits occupy those positions in the source representation. Reading padding bits is
 Technically UB in C++ [N4950 §6.9], but `std::bit_cast` itself is well-defined because it operates
-on the object representation, not the value representation.
+on the [object](/glossary/) representation, not the value representation.
 
 ```cpp
 #include <bit>
@@ -150,7 +150,7 @@ The `<bit>` header standardizes these operations.
 
 <div class="table-wrap">
 
-| Function                  | Description                                | x86_64 Instruction | ARM64 Instruction |
+| [Function](/glossary/)                  | Description                                | x86_64 Instruction | ARM64 Instruction |
 | :------------------------ | :----------------------------------------- | :----------------- | :---------------- |
 | **`std::popcount`**       | Counts number of set bits (1s).            | `POPCNT`           | `CNT`             |
 | **`std::countl_zero`**    | Counts consecutive zeros from MSB (Left).  | `LZCNT` / `BSR`    | `CLZ`             |
@@ -550,7 +550,7 @@ int main() \{
 \}
 ```
 
-The core operation, setting and testing individual bits within a `uint64_t` array, relies on the
+The core operation, setting and testing individual bits within a `uint64_t` [array](/glossary/), relies on the
 Shift (`&lt;&lt;`) and bitwise AND (`&amp;`) operations. The modulo operation for index calculation
 is optimized by the compiler into a bitmask when the table size is a power of two.
 
@@ -636,7 +636,7 @@ uint32_t ok = val << 31;    // OK: shift amount < bit width
 
 ### 3. `std::bit_cast` Size Mismatch
 
-`std::bit_cast` is a compile-time error if the sizes differ. This is by design, it prevents
+`std::bit_cast` is a [compile-time error](/glossary/) if the sizes differ. This is by design, it prevents
 Accidental truncation or zero-extension. If you need to convert between different-sized types, use
 `memcpy` or explicit masking.
 

@@ -77,7 +77,7 @@ int main() {
 ```
 
 :::caution
-Access members of the base class. Without `this->`. The name is non-dependent and looked up at Phase
+Access members of the base [class](/glossary/). Without `this->`. The name is non-dependent and looked up at Phase
 1, where the base class members are invisible. This is the single most common two-phase lookup bug
 [N4950 S13.8.3].
 :::
@@ -88,13 +88,13 @@ The standard defines precisely when a name is dependent [N4950 S13.8.3/1]. A nam
 any of the following hold:
 
 1. **A qualified-id whose qualifier is dependent.** `T::member`, `TT&lt;Args&gt;::type`. Etc.
-2. **An unqualified name in a function call** where at least one argument has a dependent type. This
+2. **An unqualified name in a [function](/glossary/) call** where at least one argument has a dependent type. This
    triggers ADL at Phase 2.
 3. **A name used in a type-specifier** where the type is dependent: `sizeof(T)`, `alignof(T)`
    `decltype(expr)` where `expr` is type-dependent.
 4. **A name used in a `new`-expression** or `delete`-expression where the type is dependent.
 5. **A `throw`-expression** where the thrown type is dependent.
-6. **A member access expression** where the object expression is type-dependent: `obj.member` where
+6. **A member access expression** where the [object](/glossary/) expression is type-dependent: `obj.member` where
    `obj` has type `T`.
 
 The following table classifies common patterns:
@@ -144,7 +144,7 @@ int main() {
 ```
 
 The unqualified call `process(arg)` works because ADL is deferred to Phase 2, where it finds
-`lib::process` in the associated namespace of `lib::Widget`. But a qualified call
+`lib::process` in the associated [namespace](/glossary/) of `lib::Widget`. But a qualified call
 `lib::process(arg)` would be resolved at Phase 1 and would fail if `lib::process` is not visible at
 the template definition point. This is why generic code should prefer unqualified calls when ADL is
 Needed.
@@ -152,9 +152,9 @@ Needed.
 ## Name Binding at Definition vs Instantiation
 
 The two-phase lookup model splits name resolution into two distinct phases to allow separate
-Compilation of templates while still supporting late binding for type-dependent behavior.
+[Compilation](/glossary/) of templates while still supporting late binding for type-dependent behavior.
 
-**Phase 1 (Definition Time):** When the template is first parsed, the compiler resolves all
+**Phase 1 (Definition Time):** When the template is first parsed, the [compiler](/glossary/) resolves all
 Non-dependent names. This includes:
 
 - Names that do not involve any template parameter
@@ -266,7 +266,7 @@ The need for `typename` arises from a fundamental ambiguity in the C++ grammar. 
 Expression `T::foo * x` inside a template. Without `typename`. The compiler must decide whether this
 is:
 
-1. A declaration of a pointer variable named `x` of type `T::foo` (if `T::foo` is a type).
+1. A declaration of a [pointer](/glossary/) [variable](/glossary/) named `x` of type `T::foo` (if `T::foo` is a type).
 2. A multiplication of `T::foo` (a static data member) by `x` (if `T::foo` is a value).
 
 At Phase 1, the compiler does not know what `T` is, so it cannot resolve this ambiguity. The
@@ -309,7 +309,7 @@ Per [N4950 S13.8.1], `typename` is required in the following contexts and prohib
 
 <div class="table-wrap">
 
-| Context                                                              | `typename` Required? | Standard Reference |
+| Context                                                              | `typename` Required? | Standard [Reference](/glossary/) |
 | -------------------------------------------------------------------- | -------------------- | ------------------ |
 | `typename T::type x;` (variable declaration)                         | Yes                  | S13.8.1/1          |
 | `using alias = typename T::type;` (type alias)                       | Yes                  | S13.8.1/1          |
@@ -339,7 +339,7 @@ Syntactic requirement --- it does not change the generated code.
 | `typename T::type x;`                               | Yes                  | Dependent qualified name as a type     |
 | `using alias = typename T::type;`                   | Yes                  | Dependent qualified name in type alias |
 | `template &lt;typename T&gt; struct S : T::Base {}` | No                   | Base class specifier                   |
-| `T::Base()` (in initializer list)                   | No                   | Mem-initializer context                |
+| `T::Base()` (in initializer [list](/glossary/))                   | No                   | Mem-initializer context                |
 | `T::static_value` (non-type member)                 | No                   | Accessing a static data member         |
 | `sizeof(typename T::type)`                          | Yes                  | Dependent type inside `sizeof`         |
 
@@ -567,7 +567,7 @@ int main() {
 
 ## The Base Class Dependent Name Lookup Gotcha
 
-The most common and insidious two-phase lookup bug occurs when a class template inherits from a
+The most common and insidious two-phase lookup bug occurs when a [class template](/glossary/) inherits from a
 Dependent base class. Because the base class type depends on the template parameter, the compiler
 cannot inspect its members at Phase 1. Any unqualified access to a base class member is therefore
 non-dependent and fails:

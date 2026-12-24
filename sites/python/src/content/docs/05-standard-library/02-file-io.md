@@ -21,7 +21,7 @@ categories:
 
 ## The `open()` Built-in
 
-`open()` is the primary interface for file I/O in Python. It returns a file object (an instance of
+`open()` is the primary interface for file I/O in Python. It returns a [file object](/glossary/) (an instance of
 `io.TextIOWrapper` for text mode or `io.BufferedReader`/`io.BufferedWriter` for binary mode) that
 Provides methods for reading, writing, and seeking.
 
@@ -67,7 +67,7 @@ It positions the write pointer at the end of the file (or at the beginning if th
 Newly created).
 
 The `x` mode is the safest way to create a new file because it fails atomically if the file already
-Exists. This prevents race conditions in concurrent environments where another process might create
+Exists. This prevents race conditions in concurrent environments where another [process](/glossary/) might create
 the file between your existence check and your open call.
 
 The `+` mode allows simultaneous reading and writing, but the seek position is shared. After
@@ -89,7 +89,7 @@ open("file.txt", "w", encoding="utf-8")
 UTF-8 is the de facto standard for text files in 2024+. If you need to handle legacy files, common
 Encodings include:
 
-- `utf-8`: Variable-width encoding, 1-4 bytes per character. Covers all Unicode code points.
+- `utf-8`: [Variable](/glossary/)-width encoding, 1-4 bytes per character. Covers all Unicode code points.
   Self-synchronizing (any byte position can be identified as a start, continuation, or invalid
   byte).
 - `utf-16`: 2 or 4 bytes per character. May include a BOM (Byte Order Mark: `U+FEFF`) at the start.
@@ -186,7 +186,7 @@ as-is. Use this when you need to preserve the exact byte content of newlines.
 
 ### The `closefd` Parameter
 
-When `closefd=True` (the default), closing the file object also closes the underlying file
+When `closefd=True` (the default), closing the file [object](/glossary/) also closes the underlying file
 Descriptor. When `closefd=False`. The file descriptor is not closed when the file object is closed.
 This is only relevant when passing an existing file descriptor (integer) instead of a file path:
 
@@ -207,7 +207,7 @@ If you open a file by path (the normal case), `closefd` must be `True` (the defa
 
 ### `with open(...) as f:`
 
-The context manager protocol ensures that the file is closed even if an exception occurs during
+The [context manager](/glossary/) protocol ensures that the file is closed even if an [exception](/glossary/) occurs during
 Processing:
 
 ```python
@@ -226,7 +226,7 @@ finally:
     f.close()
 ```
 
-The `__enter__` method returns the file object itself (which is why `as f` gives you the same
+The `__enter__` [method](/glossary/) returns the file object itself (which is why `as f` gives you the same
 Object). The `__exit__` method calls `f.close()`. Which flushes the write buffer and releases the File
 descriptor back to the OS.
 
@@ -251,14 +251,14 @@ descriptor back to the OS.
 
 ### The `__enter__` and `__exit__` Protocol
 
-The context manager protocol consists of two methods:
+The [context manager protocol](/glossary/) consists of two methods:
 
-- `__enter__(self)`: Called when the `with` block is entered. The return value is bound to the
+- `__enter__(self)`: Called when the `with` block is entered. The [return value](/glossary/) is bound to the
   variable after `as`.
 
 - `__exit__(self, exc_type, exc_value, traceback)`: Called when the `with` block exits, whether
   normally or due to an exception. If an exception occurred, the three arguments are the exception
-  type, value, and traceback. If no exception occurred, all three are `None`. If `__exit__` returns
+  [type](/glossary/), value, and traceback. If no exception occurred, all three are `None`. If `__exit__` returns
   `True`. The exception is suppressed.
 
 For file objects, `__exit__` always calls `self.close()` and returns `None` (exceptions propagate).
@@ -312,7 +312,7 @@ Text mode is the default. In text mode:
 - Reading returns `str` objects. The file's bytes are decoded using the specified encoding (default:
   platform encoding, which you should always override with `encoding="utf-8"`).
 - Writing accepts `str` objects. They are encoded using the specified encoding.
-- Newline translation is performed (controlled by the `newline` parameter, as described above).
+- Newline translation is performed (controlled by the `newline` [parameter](/glossary/), as described above).
 - `seek()` and `tell()` operate on character positions, not byte positions. Seeking is only allowed
   at positions that correspond to the start of a character encoding (for UTF-8, seeking to arbitrary
   byte positions within a multi-byte character raises `UnicodeDecodeError`).
@@ -397,7 +397,7 @@ EOF (`""`). This is the only way to tell if the file ends with a trailing newlin
 
 ### `f.readlines()`
 
-Reads all remaining lines into a list:
+Reads all remaining lines into a [list](/glossary/):
 
 ```python
 with open("file.txt", "r", encoding="utf-8") as f:
@@ -508,7 +508,7 @@ Buffer is flushed to the OS (via a `write()` system call) when:
 1. The buffer is full.
 2. `f.flush()` is called explicitly.
 3. The file is closed (`f.close()`).
-4. The program exits normally (the interpreter flushes all open files during shutdown).
+4. The program exits normally (the [interpreter](/glossary/) flushes all open files during shutdown).
 5. In line-buffered mode (`buffering=1`), when a newline is written.
 
 Note the distinction between "flushed to the OS" and "written to disk." The OS maintains its own
@@ -644,7 +644,7 @@ the `FileNotFoundError` rather than checking existence first.
 
 ### `Path.glob()` and `Path.rglob()`
 
-Pattern matching for finding files:
+[Pattern matching](/glossary/) for finding files:
 
 ```python
 from pathlib import Path
@@ -668,14 +668,14 @@ for p in Path(".").glob("**/*.json"):
 `?` matches any single character, `[]` matches any character in the set. `**` matches zero or more
 Directories (only in `rglob()` or when used explicitly as `**/pattern`).
 
-`Path.glob()` returns a generator, not a list. This means it does not build the entire result set in
+`Path.glob()` returns a [generator](/glossary/), not a list. This means it does not build the entire result set in
 Memory -- it yields matches one at a time as it traverses the directory tree. For directories with
 Millions of files, this is significantly more memory-efficient than `glob.glob()` (which returns a
 List).
 
 ## `io` Module
 
-The `io` module provides Python's I/O stack as a set of composable classes. Understanding this stack
+The `io` [module](/glossary/) provides Python's I/O stack as a set of composable classes. Understanding this stack
 is essential for advanced I/O operations, custom stream implementations, and debugging I/O issues.
 
 ### The I/O Stack

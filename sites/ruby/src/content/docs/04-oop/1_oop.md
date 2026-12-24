@@ -902,9 +902,9 @@ Child.new.greet
 
 ## Intuition
 
-Ruby's OOP is like a hierarchy of roles in a theater. Classes are the scripts that define what a character can say and do. Objects are the actors who play those roles. Inheritance is like a understudy who learns from the lead actor: the understudy can do everything the lead can, plus their own special moves.
+[Ruby](/glossary/)'s OOP is like a hierarchy of roles in a theater. Classes are the scripts that define what a character can say and do. Objects are the actors who play those roles. [Inheritance](/glossary/) is like a understudy who learns from the lead actor: the understudy can do everything the lead can, plus their own special moves.
 
-Mixins through modules are like costume changes. A single actor (object) can wear different costumes (mix modules) to take on different roles. The same person might be a detective in one scene and a chef in another, gaining different abilities through each costume.
+Mixins through modules are like costume changes. A single actor ([object](/glossary/)) can wear different costumes (mix modules) to take on different roles. The same person might be a detective in one scene and a chef in another, gaining different abilities through [each](/glossary/) costume.
 
 ## Worked Examples
 
@@ -957,7 +957,7 @@ class Admin < ApplicationRecord
 end
 ```
 
-**Explanation:** `ActiveSupport::Concern` provides a clean way to organize mixins. The `included` block runs when the module is included, setting up associations and `has_secure_password`. `ClassMethods` extends the class with `authenticate`. Both `User` and `Admin` gain authentication without inheritance.
+**Explanation:** `ActiveSupport::Concern` provides a clean way to organize mixins. The `included` [block](/glossary/) runs when the [module](/glossary/) is included, setting up associations and `has_secure_password`. `ClassMethods` extends the [class](/glossary/) with `authenticate`. Both `User` and `Admin` gain authentication without inheritance.
 
 ---
 
@@ -1110,8 +1110,8 @@ end
 
 ## Cross-References
 
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules [extend](/glossary/) object behavior without inheritance
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [method](/glossary/)_missing and included hooks enable dynamic class behavior
 - [Concurrency](/05-advanced/concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
 
 ## Common Mistakes
@@ -1120,4 +1120,4 @@ end
 
 **Forgetting that instance variables are private by default.** Ruby instance variables cannot be accessed directly from outside the object. You must define accessor methods (`attr_reader`, `attr_writer`, `attr_accessor`). Students sometimes try to access `@variable` from outside the class, causing `NoMethodError`.
 
-**Not using modules for mixins instead of multiple inheritance.** Ruby does not support multiple inheritance of classes, but modules provide a way to share behaviour. Students often create deep class hierarchies when a module mixin would be simpler and more flexible.
+**Not using modules for mixins instead of multiple inheritance.** Ruby does not support multiple inheritance of classes, but modules provide a way to share behaviour. Students often create deep class hierarchies when a module [mixin](/glossary/) would be simpler and more flexible.

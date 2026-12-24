@@ -21,13 +21,13 @@ categories:
 
 ## Object Layout, vptr, and the `this` Pointer
 
-Understanding how the compiler lays out objects in memory is fundamental to writing correct and
+Understanding how the [compiler](/glossary/) lays out objects in memory is fundamental to writing correct and
 Efficient C++. This section covers the memory layout of simple and polymorphic classes, the `this`
 Pointer mechanism, and the Empty Base Optimization (EBO).
 
 ## 1.1 Memory Layout of a Simple Class
 
-For a class with no virtual functions and no base classes, the memory layout is straightforward:
+For a [class](/glossary/) with no virtual functions and no base classes, the memory layout is straightforward:
 Data members are laid out in declaration order with potential padding between them for alignment
 [N4950 §11.4.1]. Each non-static data member occupies
 $\lceil \mathrm{size / \mathrm{alignment \rceil \times \mathrm{alignment}}}$ bytes.
@@ -75,7 +75,7 @@ Structs.
 
 ## 1.2 The `this` Pointer [N4950 §11.4.3.2]
 
-Every non-static member function receives an implicit first parameter: a pointer to the object on
+Every non-static member [function](/glossary/) receives an implicit first [parameter](/glossary/): a pointer to the [object](/glossary/) on
 which the function is invoked. This pointer is named `this` and has the type `T*` in a non-const
 Member function, `const T*` in a const member function, and `volatile T*` in a volatile member
 Function.
@@ -113,7 +113,7 @@ int main() {
 The C++ Standard does not specify the mechanism for passing `this`that is determined by the ABI.
 On the dominant 64-bit platforms:
 
-- **System V AMD64 ABI** (Linux, macOS): `this` is passed as the first implicit argument in register
+- **System V AMD64 ABI** (Linux, macOS): `this` is passed as the first implicit [argument](/glossary/) in register
   **rdi** (the same register used for the first explicit parameter of a non-member function). If the
   member function is called on a `const` object, the pointer is passed in the same register; the
   type difference is purely a compile-time distinction.
@@ -240,7 +240,7 @@ Function pointers for each virtual function. On 64-bit platforms, the vptr occup
 
 ## 1.6 Multiple Inheritance Layout
 
-Multiple inheritance introduces a more complex layout because each base class contributes its own
+Multiple [inheritance](/glossary/) introduces a more complex layout because each base class contributes its own
 Vptr (if it has virtual functions) and the compiler must handle `this` pointer adjustments when
 Converting between derived and base pointers.
 
@@ -292,7 +292,7 @@ int main() {
 
 When a virtual function is called through a pointer to a non-first base, the compiler must adjust
 the `this` pointer before invoking the function. This adjustment is encoded in the **vtable** or
-Performed by a **thunk** (a small code stub):
+Performed by a **thunk** (a small code [stub](/glossary/)):
 
 ```cpp
 // When calling b2->f2():
@@ -302,7 +302,7 @@ Performed by a **thunk** (a small code stub):
 // 4. Jump to Derived::f2
 ```
 
-This has a runtime cost: one additional instruction (a `sub` or `add` on the `this` pointer) for
+This has a [runtime](/glossary/) cost: one additional instruction (a `sub` or `add` on the `this` pointer) for
 every virtual call through a non-first base pointer. In hot paths, this can be measurable.
 
 ## 1.7 Virtual Inheritance Layout
@@ -384,7 +384,7 @@ each base constructor is called.
 
 ## 1.8 vtable Internals
 
-The vtable is a compiler-generated array of function pointers, one per virtual function in the class
+The vtable is a compiler-generated [array](/glossary/) of function pointers, one per virtual function in the class
 Hierarchy. Each polymorphic class has its own vtable.
 
 ### vtable Structure (Itanium C++ ABI)
@@ -439,7 +439,7 @@ Disables `dynamic_cast` (except for upcasts, which are compile-time resolved).
 
 A class with at least one **pure virtual function** is abstract, it cannot be instantiated. In the
 Vtable, a pure virtual function's slot points to `__cxa_pure_virtual` (Itanium ABI) or `_purecall`
-(MSVC), which triggers a runtime error if called:
+(MSVC), which triggers a [runtime error](/glossary/) if called:
 
 ```cpp
 #include <cstdio>
@@ -580,7 +580,7 @@ int main() {
    are stored), the compiler can track its exact type.
 2. **`final` on the class:** If the class is `final`. No further derivation is possible, so the
    dynamic type is always the static type.
-3. **`final` on the method:** If the virtual function is `final`. No override exists, so the compiler
+3. **`final` on the [method](/glossary/):** If the virtual function is `final`. No override exists, so the compiler
    can use the static type's vtable entry.
 4. **Speculative devirtualization:** At `-O2`/`-O3`Compilers may emit speculative direct calls
    guarded by a type check (comparing the vptr against the expected vtable).

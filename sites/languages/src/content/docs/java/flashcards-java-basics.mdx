@@ -17,7 +17,7 @@ import { flashcardData } from '@/data/flashcards/java/flashcards-java-basics-dat
 
 ### Additional Flashcard Topics
 
-- **JVM Memory Model**: heap (objects), stack (local variables), method area (class data). Garbage collection reclaims heap memory. Young/Old generation generational collection. The JVM uses mark-and-sweep algorithms to identify unreachable objects.
+- **JVM Memory Model**: heap (objects), stack (local variables), method area (class data). [Garbage collection](/glossary/) reclaims heap memory. Young/Old generation generational collection. The JVM uses mark-and-sweep algorithms to identify unreachable objects.
 
 - **Generics**: `List<String>` enforces type safety at compile time. Type erasure removes generic types at runtime. Wildcards: `? extends T` (covariant), `? super T` (contravariant). PECS: Producer Extends, Consumer Super.
 
@@ -25,13 +25,13 @@ import { flashcardData } from '@/data/flashcards/java/flashcards-java-basics-dat
 
 - **Records** (Java 16+): `record Point(int x, int y)`immutable data carriers with auto-generated constructor, accessors, equals, hashCode, toString. Records are implicitly final and extend Record.
 
-- **Sealed Classes** (Java 17+): `sealed class Shape permits Circle, Rectangle`restricted hierarchies enabling exhaustive pattern matching. Sealed classes restrict which classes can extend them.
+- **Sealed Classes** (Java 17+): `sealed class Shape permits Circle, Rectangle`restricted hierarchies enabling exhaustive [pattern matching](/glossary/). Sealed classes restrict which classes can extend them.
 
 - **Pattern Matching** (Java 21+): `switch (shape) { case Circle c -> ... }`pattern matching for switch eliminates explicit casts and null checks.
 
 ## Intuition
 
-Java is a class-based, object-oriented language that runs on the JVM, code compiles to platform-independent bytecode. The JVM handles memory management via garbage collection, so you don't manually free memory. Java's type system is statically checked at compile time, with single class inheritance but multiple interface implementation. Modern Java (8+) embraces functional programming with lambdas and streams. Java's "write once, run anywhere" philosophy and massive ecosystem make it a perennial choice for enterprise applications. The JVM's maturity and optimisation make Java performant for most workloads.
+Java is a class-based, object-oriented language that runs on the JVM, code compiles to platform-independent [bytecode](/glossary/). The JVM handles memory management via garbage collection, so you don't manually free memory. Java's type system is statically checked at compile time, with single class inheritance but multiple interface implementation. Modern Java (8+) embraces [functional programming](/glossary/) with lambdas and streams. Java's "write once, run anywhere" philosophy and massive ecosystem make it a perennial choice for enterprise applications. The JVM's maturity and optimisation make Java performant for most workloads.
 
 ## Common Pitfalls
 

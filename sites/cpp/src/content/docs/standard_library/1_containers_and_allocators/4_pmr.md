@@ -24,7 +24,7 @@ categories:
 C++17 introduced **polymorphic memory resources** (PMR) in `&lt;memory_resource>`. Enabling Containers
 to use different allocation strategies without changing their type. PMR decouples the Allocation
 strategy from the container, supporting patterns like arena allocation, pool allocation, And
-dependency injection of memory resources. This section covers the `memory_resource` abstraction,
+dependency injection of memory resources. This section covers the `memory_resource` [abstraction](/glossary/),
 `monotonic_buffer_resource`, `unsynchronized_pool_resource` and practical integration patterns.
 
 ### `std::pmr::memory_resource`: The Polymorphic Allocator Interface
@@ -33,7 +33,7 @@ C++17 introduced **polymorphic memory resources** (PMR) in `&lt;memory_resource>
 PMR decouples container allocation strategy from the container type itself, enabling containers to
 Use different allocation strategies without changing the container"s type.
 
-The central abstraction is `std::pmr::memory_resource` [N4950 §23.10.2], an abstract base class with
+The central abstraction is `std::pmr::memory_resource` [N4950 §23.10.2], an abstract base [class](/glossary/) with
 Three virtual functions:
 
 ```cpp
@@ -486,7 +486,7 @@ Single-threaded code, `unsynchronized_pool_resource` is strictly faster.
 
 **1. `monotonic_buffer_resource` and dangling references:** Since individual `deallocate` calls are
 no-ops, destroying a container that allocated from a monotonic buffer does not free memory. If
-another object still holds a reference or pointer to memory from that destroyed container, the
+another [object](/glossary/) still holds a [reference](/glossary/) or [pointer](/glossary/) to memory from that destroyed container, the
 Reference dangles. All objects using a `monotonic_buffer_resource` should share the same lifetime
 Scope as the resource itself.
 
@@ -502,7 +502,7 @@ Allocator type. Design APIs to accept `memory_resource*` and construct PMR conta
 
 **4. `null_memory_resource()` throws on every allocate:** This resource is useful for testing that
 Code does not perform unexpected allocations, but will terminate with `std::bad_alloc` on any
-Allocation attempt. Use it in unit tests to verify stack-only or no-heap-allocation code paths.
+Allocation attempt. Use it in unit tests to verify [stack](/glossary/)-only or no-heap-allocation code paths.
 
 ## See Also
 

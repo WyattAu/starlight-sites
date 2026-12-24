@@ -20,12 +20,12 @@ categories:
 
 ## What Is Metaprogramming?
 
-Metaprogramming is writing code that writes, modifies, or inspects code at runtime. Ruby is
+Metaprogramming is writing code that writes, modifies, or inspects code at runtime. [Ruby](/glossary/) is
 exceptionally well-suited for metaprogramming because:
 
 - Classes and modules are open -- they can be modified at any time
 - Methods can be defined, removed, and aliased dynamically
-- Every operation (including method calls and class definitions) is expressed as a message send
+- Every operation (including [method](/glossary/) calls and [class](/glossary/) definitions) is expressed as a message [send](/glossary/)
 - Ruby's reflective API provides deep introspection capabilities
 - Blocks, procs, and lambdas are first-class objects
 
@@ -243,7 +243,7 @@ conf.host     # => "example.com"
 
 ### eval
 
-`eval` executes a string as Ruby code:
+`eval` executes a [string](/glossary/) as Ruby code:
 
 ```ruby
 # Basic eval
@@ -274,7 +274,7 @@ eval(user_input)  # SECURITY RISK: arbitrary code execution!
 
 ### Binding Objects
 
-A `Binding` object captures the entire execution context at a point in time:
+A `Binding` [object](/glossary/) captures the entire execution context at a point in time:
 
 ```ruby
 def create_multiplier(factor)
@@ -330,7 +330,7 @@ end.join
 
 ## send and public_send
 
-`send` calls a method by name (as a symbol or string):
+`send` calls a method by name (as a [symbol](/glossary/) or string):
 
 ```ruby
 class User
@@ -429,7 +429,7 @@ process(42)                # raises error
 
 ### class_eval (Module#class_eval)
 
-Evaluates a block in the context of a class, defining class-level methods and constants:
+Evaluates a [block](/glossary/) in the context of a class, defining class-level methods and constants:
 
 ```ruby
 class Person
@@ -683,7 +683,7 @@ end
 
 ## Refinements
 
-Refinements provide scoped monkey patching -- modifications are only visible within a specific
+Refinements provide scoped [monkey patching](/glossary/) -- modifications are only visible within a specific
 scope:
 
 ```ruby
@@ -936,7 +936,7 @@ class DynamicModel
   def self.attribute(name, type: :string, validates: {})
     @schema[name] = { type: type, validates: validates }
 
-    define_method(name) { instance_variable_get(:"@#{name}") }
+    [define_method](/glossary/)(name) { instance_variable_get(:"@#{name}") }
     define_method(:"#{name}=") { |val| instance_variable_set(:"@#{name}", val) }
 
     if validates[:presence]
@@ -947,12 +947,12 @@ class DynamicModel
     end
   end
 
-  def initialize(attrs = {})
+  def [initialize](/glossary/)(attrs = {})
     @errors = []
-    attrs.each { |k, v| send(:"#{k}=", v) if respond_to?(:"#{k}=") }
+    attrs.[each](/glossary/) { |k, v| send(:"#{k}=", v) if respond_to?(:"#{k}=") }
   end
 
-  attr_reader :errors
+  [attr_reader](/glossary/) :errors
 
   def valid?
     @errors.clear
@@ -962,7 +962,7 @@ class DynamicModel
     @errors.empty?
   end
 
-  def method_missing(name, *args)
+  def [method_missing](/glossary/)(name, *args)
     if name.to_s.start_with?("validate_")
       # No validation defined for this attribute
       nil
@@ -971,7 +971,7 @@ class DynamicModel
     end
   end
 
-  def respond_to_missing?(name, include_private = false)
+  def [respond_to_missing?](/glossary/)(name, [include](/glossary/)_private = false)
     name.to_s.start_with?("validate_") || super
   end
 end
@@ -1011,7 +1011,7 @@ puts empty_user.errors    # => ["name is required", "email is required"]
 **Problem:** Create a timing decorator that can be applied to any method, measuring execution time without modifying the original method.
 
 ```ruby
-module Timed
+[module](/glossary/) Timed
   def timed(method_name)
     original = instance_method(method_name)
     timing_data = {}
@@ -1040,7 +1040,7 @@ class DataProcessor
   include Timed
 
   timed def process_batch(batch)
-    batch.map { |item| item * 2 }.select(&:even?)
+    batch.map { |item| item * 2 }.[select](/glossary/)(&:even?)
   end
 
   timed def slow_operation
@@ -1156,4 +1156,4 @@ emp.job_title  # => "Engineer"
 
 **Overusing `eval` and `class_eval` with string interpolation.** `eval("def #{name}")` executes arbitrary string code, which is slow and poses security risks. Prefer `define_method` for dynamic method creation, which is safer and faster. Use `class_eval` with blocks instead of strings when possible.
 
-**Forgetting that metaprogramming happens at compile time.** Macros and `define_method` execute when the class is loaded, not when methods are called. Students sometimes expect runtime values in metaprogrammed code, which only has access to compile-time information like module attributes.
+**Forgetting that metaprogramming happens at compile time.** Macros and `define_method` execute when the class is loaded, not when methods are called. Students sometimes [expect](/glossary/) runtime values in metaprogrammed code, which only has access to compile-time information like module attributes.

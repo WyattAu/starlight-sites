@@ -22,9 +22,9 @@ import Citations from '@components/Citations.astro'
 
 ## Move Constructors, Assignment, Swap Idiom
 
-Move semantics allow resources to be transferred between objects without copying. The move
-Constructor steals resources from a source object, leaving it in a valid but unspecified state. The
-Swap idiom generalizes this pattern and serves as a building block for exception-safe assignment and
+[Move semantics](/glossary/) allow resources to be transferred between objects without copying. The move
+[Constructor](/glossary/) steals resources from a source [object](/glossary/), leaving it in a valid but unspecified state. The
+Swap idiom generalizes this pattern and serves as a building block for [exception](/glossary/)-safe assignment and
 Efficient algorithms.
 
 ## 6.1 Move Constructor: `T(T&& other)`
@@ -92,14 +92,14 @@ We can prove this requirement from first principles by examining what the Standa
 
 **Claim:** After `T b(std::move(a));`Object `a` must satisfy:
 
-1. `a.~T()` is well-defined (destructor runs without error).
+1. `a.~T()` is well-defined ([destructor](/glossary/) runs without error).
 2. `a = some_T_value;` is well-defined (assignment can be performed).
 3. No invariant of `T` is violated (no UB from inspecting `a`).
 
 **Proof:**
 
 1. [N4950 S11.4.5.3]/4 states that after a move, the object is in a "valid but unspecified state."
-   "Valid" means the object satisfies all class invariants and can be used in any operation that
+   "Valid" means the object satisfies all [class](/glossary/) invariants and can be used in any operation that
    does not require a _specific_ value.
 2. [N4950 S11.4.7]/4 requires that every object with automatic storage duration is destroyed at the
    end of its scope. Since the Standard mandates destruction of all objects regardless of their
@@ -113,7 +113,7 @@ QED.
 
 This has a practical consequence: your move constructor must leave the source in a state where the
 Destructor and assignment operator can run safely. For a resource-owning type like `Buffer`Setting
-the source's pointer to `nullptr` and size to `0` achieves this because `delete[] nullptr` is a
+the source's [pointer](/glossary/) to `nullptr` and size to `0` achieves this because `delete[] nullptr` is a
 no-op and assignment to a zero-sized buffer is well-defined.
 
 ### What "Valid-But-Unspecified" Means in Practice
@@ -153,7 +153,7 @@ Empty or default-constructed.
 
 ### Implicit vs. Explicit Move Constructors
 
-The compiler implicitly declares a move constructor for a class if [N4950 S11.4.5.3]:
+The [compiler](/glossary/) implicitly declares a move constructor for a class if [N4950 S11.4.5.3]:
 
 1. The class does not declare any user-declared copy constructor.
 2. The class does not declare any user-declared copy assignment operator.
@@ -412,7 +412,7 @@ Class manages a resource (dynamic memory, file handle, socket, lock), then the c
 Special member functions will be wrong.
 
 [N4950 S11.4.5.3] defines the conditions under which the compiler implicitly declares each special
-Member function. The interaction between these rules produces the "Rule of Five" behavior:
+Member [function](/glossary/). The interaction between these rules produces the "Rule of Five" behavior:
 
 <div class="table-wrap">
 
@@ -598,7 +598,7 @@ public:
 | `std::mutex`                      | Yes        | OS synchronization primitive  |
 | `std::atomic<T>`                  | Yes        | Cannot be atomically moved    |
 | `std::unique_lock<Mutex>`         | Yes        | Owns lock state               |
-| `std::shared_ptr<T>`              | No         | Reference-counted, copyable   |
+| `std::shared_ptr<T>`              | No         | [Reference](/glossary/)-counted, copyable   |
 | `std::vector<T>`                  | No         | Deep-copyable                 |
 | `std::function<R(Args...)>`       | No         | Type-erased, copyable         |
 | `std::move_only_function` (C++23) | Yes        | Non-copyable callable wrapper |
@@ -644,7 +644,7 @@ int main() {
 
 ## Common Pitfalls
 
-A move constructor takes `T&&`. Which is an rvalue reference, not a forwarding reference. This means
+A move constructor takes `T&&`. Which is an [rvalue reference](/glossary/), not a forwarding reference. This means
 it can only accept rvalues. If you need a constructor that can accept both lvalues and rvalues with
 Perfect forwarding, you use a variadic template:
 
@@ -931,7 +931,7 @@ Over `std::function` if copyability is not required. This avoids the internal he
 
 ## Common Pitfalls
 
-- **Moving from const objects:** `std::move(const T&)` returns `const T&&`. Which binds to a copy
+- **Moving from [const](/glossary/) objects:** `std::move(const T&)` returns `const T&&`. Which binds to a copy
   constructor (not move constructor). The move is silently downgraded to a copy. If you see this in
   a code review, the object should not be `const` in the first place.
 - **Using moved-from objects:** After a move, the source object is in a valid but unspecified state.
@@ -950,7 +950,7 @@ Over `std::function` if copyability is not required. This avoids the internal he
 - **Self-move assignment without a guard:** `a = std::move(a)` with a naive move assignment operator
   that does not check `this != &other` leads to use-after-free. Always include the guard or use the
   copy-and-swap idiom.
-- **Using `std::move` in a return statement for a local variable:** `return std::move(local);`
+- **Using `std::move` in a [return statement](/glossary/) for a local [variable](/glossary/):** `return std::move(local);`
   prevents NRVO from applying and forces a move. Just write `return local;`.
 
 <Citations sources={[

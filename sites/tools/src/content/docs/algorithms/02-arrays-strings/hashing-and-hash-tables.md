@@ -726,7 +726,7 @@ Counter instead of a single bit) or a cuckoo filter.
 
 - **Spam filtering**: check if an email's hash is in a known-spam bloom filter
 - **Database queries**: Cassandra uses bloom filters to avoid unnecessary disk reads
-- **Network routing**: routers use bloom filters to summarise routing tables
+- **[Network](/glossary/) routing**: routers use bloom filters to summarise routing tables
 - **Cache filtering**: web browsers use bloom filters for malicious URL detection
 - **Deduplication**: check if content has been seen before
 
@@ -905,7 +905,7 @@ Representation:
 
 ### Java `HashMap`
 
-- **Separate chaining** with linked lists, converting to red-black trees when a chain exceeds 8
+- **Separate chaining** with linked lists, converting to red-[black](/glossary/) trees when a chain exceeds 8
   elements (since Java 8).
 - **Load factor**: 0.75 by default. Threshold for tree conversion: 8. Tree-to-list conversion: 6.
 - **Initial capacity**: 16 by default. The capacity is always a power of 2.
@@ -1009,7 +1009,7 @@ practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
+- sorting algorithms (bubble, [merge](/glossary/), quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
 

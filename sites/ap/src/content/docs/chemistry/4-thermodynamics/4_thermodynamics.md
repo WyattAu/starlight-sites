@@ -444,7 +444,7 @@ $$
 \Delta G = \Delta H - T\Delta S
 $$
 
-The Gibbs free energy combines enthalpy and entropy into a single criterion for spontaneity. A
+The [Gibbs free energy](/glossary/) combines enthalpy and entropy into a single criterion for spontaneity. A
 negative $\Delta G$ means the process is spontaneous at constant temperature and pressure.
 
 ### Spontaneity at Constant Temperature and Pressure
@@ -454,7 +454,7 @@ negative $\Delta G$ means the process is spontaneous at constant temperature and
 | Condition        | Spontaneity    |
 | ---------------- | -------------- |
 | $\Delta G \lt 0$ | Spontaneous    |
-| $\Delta G = 0$   | At equilibrium |
+| $\Delta G = 0$   | At [equilibrium](/glossary/) |
 | $\Delta G \gt 0$ | Nonspontaneous |
 
 </div>
@@ -668,7 +668,7 @@ Reactants and low pressure of product drive the reaction forward.
     Given: $\Delta G^\circ = 4.72
  \mathrm{ kJ/mol}$.
 
-13. Predict the sign of $\Delta S^\circ$ for each reaction and explain your reasoning: (a)
+13. Predict the sign of $\Delta S^\circ$ for each reaction and explain your [reasoning](/glossary/): (a)
     $2\mathrm{Na(s)} + \mathrm{Cl_2(g)} \to 2\mathrm{NaCl(s)}$ (b)
     $\mathrm{CaCO_3(s)} \to \mathrm{CaO(s)} + \mathrm{CO_2(g)}$
 
@@ -924,7 +924,7 @@ Cl-Cl).
 
 ## Worked Examples
 
-**Example 1: Conservation of energy**
+**Example 1: [Conservation of energy](/glossary/)**
 
 A $0.50\,\text{kg}$ ball is dropped from a height of $20\,\text{m}$. Calculate its speed just before
 it hits the ground (ignore air resistance).
@@ -939,7 +939,7 @@ $$
 
 ## Intuition
 
-Physics explores the fundamental rules governing matter, energy, space, and time. At its heart lies the principle that complex phenomena emerge from simple interactions - gravity shapes orbits, electromagnetism binds atoms, and quantum mechanics governs the subatomic realm. Understanding these laws allows us to build technologies from smartphones to spacecraft and to comprehend our place in the cosmos.
+Physics explores the fundamental rules governing matter, energy, space, and time. At its heart lies the principle that complex phenomena emerge from simple interactions - gravity shapes orbits, electromagnetism binds atoms, and [quantum mechanics](/glossary/) governs the subatomic realm. Understanding these laws allows us to build technologies from smartphones to spacecraft and to comprehend our place in the cosmos.
 
 ## Cross-References
 
@@ -947,4 +947,4 @@ Physics explores the fundamental rules governing matter, energy, space, and time
 - [Waves](https://hsc.wyattau.com/physics/waves/)
 - [Electricity](https://gaokao.wyattau.com/physics/electricity/)
 - [Fields](https://alevel.wyattau.com/physics/diagnostics/diag-electric-fields/)
-- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/):** The work-energy theorem from physics underpins enthalpy and internal energy calculations in thermodynamics.
+- **[AP Physics, Work, Energy, and Power](https://alevel.wyattau.com/physics/mechanics/work-energy-power/):** The [work-energy theorem](/glossary/) from physics underpins enthalpy and internal energy calculations in thermodynamics.

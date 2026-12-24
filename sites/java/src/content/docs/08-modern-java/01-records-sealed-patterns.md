@@ -17,9 +17,9 @@ categories: ["java"]
 
 ## Records (JEP 395, Java 16)
 
-A record is a transparent carrier for immutable data. The compiler generates the constructor, field
+A [record](/glossary/) is a transparent carrier for immutable data. The compiler generates the [constructor](/glossary/), field
 Accessors, `equals`, `hashCode` and `toString` from a single declaration. This eliminates the Single
-largest source of boilerplate in Java: the dumb data class.
+largest source of boilerplate in Java: the dumb data [class](/glossary/).
 
 ### Syntax and Basic Usage
 
@@ -82,7 +82,7 @@ Implementation is consistent with `equals` by contract.
 ### Compact Constructors
 
 A compact constructor lets you validate or normalize components without repeating the parameter
-List:
+[List](/glossary/):
 
 ```java
 public record Age(int value) {
@@ -131,7 +131,7 @@ Directly. The accessor intercept is the only change.
 
 ### Additional Fields and Methods
 
-Records can have static fields, static methods, and instance methods. They cannot have instance
+[Records](/glossary/) can have [static](/glossary/) fields, static methods, and instance methods. They cannot have instance
 Fields beyond the record components:
 
 ```java
@@ -154,8 +154,8 @@ Immutable. Allowing mutable instance state would violate that contract.
 ### Serialization
 
 Records implement `java.io.Serializable` if they choose to (by declaring `implements Serializable`).
-The serialization mechanism is different from regular classes: the canonical constructor is used for
-Deserialization, which means validation in the compact constructor is enforced during
+The [serialization](/glossary/) mechanism is different from regular classes: the canonical constructor is used for
+[Deserialization](/glossary/), which means validation in the compact constructor is enforced during
 Deserialization. This closes a long-standing attack vector where malicious serialized data could
 Bypass constructor validation.
 
@@ -182,7 +182,7 @@ public record AuthToken(String token, long expiryEpochMs) implements Serializabl
 | Mutability              | Enforced immutable     | Enforced immutable               |
 | Extensibility           | Can extend `Record`    | Can extend any class             |
 | Compact constructors    | Yes                    | No (use `@Builder` etc.)         |
-| Deserialization safety  | Validates on read      | Uses reflection, can be bypassed |
+| Deserialization safety  | Validates on read      | Uses [reflection](/glossary/), can be bypassed |
 | IDE support             | Native                 | Requires plugin                  |
 | Framework compatibility | Full (standard Java)   | May need annotation processing   |
 
@@ -227,8 +227,8 @@ public record Result<T, E>(T value, E error) {
 
 ## Sealed Classes (JEP 409, Java 17)
 
-A sealed class restricts which other classes or interfaces can extend or implement it. This makes
-Class hierarchies explicit and enables the compiler to enforce exhaustiveness in pattern matching.
+A [sealed class](/glossary/) restricts which other classes or interfaces can extend or implement it. This makes
+Class hierarchies explicit and enables the compiler to enforce exhaustiveness in [pattern matching](/glossary/).
 
 ### Syntax
 
@@ -251,7 +251,7 @@ public final class Triangle extends Shape {
 ```
 
 Permitted subclasses must be in the same module (if the sealed class is in a named module) or the
-Same package (if in the unnamed module). Each permitted subclass must use exactly one of three
+Same [package](/glossary/) (if in the unnamed module). Each permitted subclass must use exactly one of three
 Modifiers:
 
 - **`final`** -- cannot be extended further
@@ -320,8 +320,8 @@ public final class JsonCodec implements Codec {
 
 ### Migration from Abstract Classes
 
-Before sealed classes, modeling a closed hierarchy required either abstract classes with
-Package-private constructors (fragile, not enforced by the compiler) or enum singletons (verbose for
+Before [sealed classes](/glossary/), modeling a closed hierarchy required either abstract classes with
+Package-private constructors (fragile, not enforced by the compiler) or [enum](/glossary/) singletons (verbose for
 Stateful types). Sealed classes give you the closed hierarchy guarantee of enums with the
 Flexibility of regular class hierarchies:
 
@@ -546,8 +546,8 @@ static void process(Shape shape) {
 
 ## Text Blocks (JEP 378, Java 15)
 
-Text blocks provide a way to write multi-line strings without escape sequences for newlines and
-Quotes. They use triple double quotes as delimiters.
+[Text blocks](/glossary/) provide a way to write multi-line strings without escape sequences for newlines and
+Quotes. They use triple [double](/glossary/) quotes as delimiters.
 
 ### Basic Syntax
 
@@ -633,7 +633,7 @@ String bad = """
 ### Records Are Not Always a Drop-In Replacement
 
 Records cannot extend other classes (they implicitly extend `java.lang.Record`). If you need
-Inheritance, use a regular class. Records also cannot have mutable state -- if your data carrier
+[Inheritance](/glossary/), use a regular class. Records also cannot have mutable state -- if your data carrier
 Needs to be mutated after construction, a record is the wrong tool.
 
 ```java
@@ -653,7 +653,7 @@ be at least package-private.
 
 ### Pattern Variables and Effectively Final
 
-Pattern variables introduced by `instanceof` are effectively final. You cannot reassign them:
+Pattern variables introduced by `instanceof` are effectively [final](/glossary/). You cannot reassign them:
 
 ```java
 if (obj instanceof String s) {
@@ -693,7 +693,7 @@ Always prefer arrow syntax unless you deliberately need fall-through.
 | 355 | Text Blocks (preview)            | 13           | Preview  |
 | 368 | Text Blocks (second preview)     | 14           | Preview  |
 | 378 | Text Blocks                      | 15           | Standard |
-| 305 | Pattern Matching for instanceof  | 14           | Preview  |
+| 305 | Pattern Matching for [instanceof](/glossary/)  | 14           | Preview  |
 | 375 | Pattern Matching for instanceof  | 15           | Preview  |
 | 394 | Pattern Matching for instanceof  | 16           | Standard |
 | 325 | Switch Expressions (preview)     | 12           | Preview  |
@@ -725,11 +725,11 @@ underlying theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), inheritance, [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
-- exception handling
-- the JVM and garbage collection
+- [exception](/glossary/) handling
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 
@@ -739,6 +739,6 @@ Records are concise data carriers where the compiler generates the constructor, 
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and Object methods
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and [Object](/glossary/) methods
 - [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- abstract classes and interfaces
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- switch expressions and pattern matching

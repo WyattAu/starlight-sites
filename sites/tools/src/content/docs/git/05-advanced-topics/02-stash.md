@@ -24,13 +24,13 @@ categories:
 ## What is Stash
 
 `git stash` temporarily shelves changes in your working directory and index, restoring your
-repository to a clean state (matching HEAD). It is a stack-based mechanism, you can push multiple
+repository to a clean state (matching HEAD). It is a stack-based mechanism, you can [push](/glossary/) multiple
 stashes and pop them in LIFO order.
 
 ### When to Use Stash
 
-- Switching branches with uncommitted work you cannot commit yet.
-- Pulling remote changes that conflict with your local work.
+- Switching branches with uncommitted work you cannot [commit](/glossary/) yet.
+- Pulling [remote](/glossary/) changes that [conflict](/glossary/) with your local work.
 - Running a quick test on a clean working directory.
 - Context-switching between tasks.
 
@@ -50,8 +50,8 @@ git stash show -p            # Show diff of most recent stash
 
 ## Common Pitfalls
 
-1. **Forgetting stash is branch-specific**: Stashes live in the repository,
-   not on a branch. You can apply a stash from any branch, but merge
+1. **Forgetting [stash](/glossary/) is [branch](/glossary/)-specific**: Stashes live in the repository,
+   not on a branch. You can apply a stash from any branch, but [merge](/glossary/)
    conflicts may arise if the working tree has diverged.
 2. **Stashing dirty state**: Stash only saves tracked file changes. Untracked
    files require `git stash -u`. New files added after a stash are not

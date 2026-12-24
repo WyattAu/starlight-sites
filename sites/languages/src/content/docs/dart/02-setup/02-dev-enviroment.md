@@ -209,7 +209,7 @@ dart format --set-exit-if-changed .   # CI: fail if unformatted
 dart format --output=show .  # dry-run, show diff
 ```
 
-Dart has an opinionated formatter (similar to `gofmt`). There are no configuration options, the
+Dart has an opinionated [formatter](/glossary/) (similar to `gofmt`). There are no configuration options, the
 Formatter enforces a single canonical style. This eliminates style debates in code review.
 
 Line length defaults to 80 characters. Change it in `analysis_options.yaml`:

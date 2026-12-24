@@ -8,7 +8,7 @@ sidebar_position: 50
 
 ## Phoenix Practice
 
-5 exercises covering LiveView patterns, PubSub broadcasting, context modules, changeset validation, and channel communication.
+5 exercises covering [LiveView](/glossary/) patterns, [PubSub](/glossary/) broadcasting, context modules, [changeset](/glossary/) validation, and [channel](/glossary/) communication.
 
 ---
 
@@ -55,7 +55,7 @@ defmodule MyAppWeb.CounterLive do
 end
 ```
 
-**Solution:** `mount/3` initializes the socket with `count: 0`. `render/1` returns HEEx template with `phx-click` bindings. Each `handle_event/3` clause pattern matches the event name and updates `socket.assigns`. The `~H` sigil enables compile-time template validation. `{:noreply, socket}` prevents sending a message back to the client.
+**Solution:** `mount/3` initializes the socket with `count: 0`. `render/1` returns HEEx [template](/glossary/) with `phx-click` bindings. Each `handle_event/3` clause pattern matches the event name and updates `socket.assigns`. The `~H` sigil enables [compile-time](/glossary/) template validation. `{:noreply, socket}` prevents sending a message back to the client.
 
 ---
 
@@ -134,7 +134,7 @@ end
 
 ### Exercise 3: Context Module
 
-**Problem:** Implement a context module for a blog that provides a clean API for articles, including listing, creating, updating, and publishing. The context should hide the underlying schema details.
+**Problem:** Implement a context [module](/glossary/) for a blog that provides a clean API for articles, including listing, creating, updating, and publishing. The context should hide the underlying schema details.
 
 ```elixir
 defmodule MyApp.Blog do
@@ -306,7 +306,7 @@ end
 
 ### Exercise 5: Channel Communication
 
-**Problem:** Implement a Phoenix Channel for real-time presence tracking. The channel should handle user joins, track online users, broadcast presence updates, and handle disconnections.
+**Problem:** Implement a [Phoenix](/glossary/) Channel for real-time [presence](/glossary/) tracking. The channel should handle user joins, track online users, broadcast presence updates, and handle disconnections.
 
 ```elixir
 defmodule MyAppWeb.PresenceChannel do
@@ -385,7 +385,7 @@ end
 
 ## Intuition
 
-**Phoenix is Elixir's web framework, optimised for real-time:** Phoenix uses channels and LiveView to build interactive web applications without writing JavaScript. The BEAM VM's concurrency model handles thousands of simultaneous connections efficiently.
+**Phoenix is [Elixir](/glossary/)'s web framework, optimised for real-time:** Phoenix uses channels and LiveView to build interactive web applications without writing JavaScript. The [BEAM](/glossary/) VM's concurrency model handles thousands of simultaneous connections efficiently.
 
 **Why it matters:** Phoenix enables building real-time features (live dashboards, collaborative editing, chat) that are difficult to achieve with traditional request-response frameworks.
 
@@ -393,11 +393,11 @@ end
 
 ## Common Mistakes
 
-**Confusing processes with OS threads:** Elixir/Erlang processes are lightweight (a few KB) and scheduled by the BEAM VM, not the OS. You can spawn millions of processes. Do not worry about thread pools or OS-level concurrency limits.
+**Confusing processes with OS threads:** Elixir/Erlang processes are lightweight (a few KB) and scheduled by the BEAM VM, not the OS. You can [spawn](/glossary/) millions of processes. Do not worry about thread pools or OS-level concurrency limits.
 
-**Blocking in GenServer handle_info:** `handle_info` callbacks run in the GenServer process. If you perform blocking I/O (HTTP calls, file reads), the entire GenServer blocks. Use Task.async or spawn separate processes for blocking work.
+**Blocking in [GenServer](/glossary/) handle_info:** `handle_info` callbacks run in the GenServer [process](/glossary/). If you perform blocking I/O (HTTP calls, file reads), the entire GenServer blocks. Use [Task](/glossary/).async or spawn separate processes for blocking work.
 
-**Ignoring OTP supervision tree design:** Supervisors restart failed processes. If your supervision strategy is `:one_for_one` but processes depend on each other, restarting one may leave others in an inconsistent state. Design supervision trees to match your applications dependency structure.
+**Ignoring OTP [supervision tree](/glossary/) design:** Supervisors restart failed processes. If your supervision strategy is `:one_for_one` but processes depend on each other, restarting one may leave others in an inconsistent state. Design supervision trees to match your applications dependency structure.
 
 ## Cross-References
 

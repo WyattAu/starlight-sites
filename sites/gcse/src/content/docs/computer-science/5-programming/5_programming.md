@@ -29,7 +29,7 @@ categories:
 
 ### 1.1 Variables and Constants
 
-A **variable** is a named storage location whose value can change during program execution.
+A **[variable](/glossary/)** is a named storage location whose value can change during program execution.
 
 A **constant** is a named value that does not change once assigned.
 
@@ -681,7 +681,7 @@ random.shuffle(deck)
 
 ## Common Pitfalls
 
-- **Off-by-one errors with arrays.** Most languages use 0-based indexing; the last element is at
+- **Off-by-one errors with arrays.** Most languages use 0-based indexing; the last [element](/glossary/) is at
   index $n-1$. Accessing `array[n]` causes an `IndexError`.
 - **Confusing = and ==.** A single `=` is assignment; `==` is comparison. Writing `if x = 5` in
   Python is a syntax error, but in some pseudocode contexts it can cause subtle bugs.
@@ -700,7 +700,7 @@ random.shuffle(deck)
 
 ## Practice Questions
 
-1. Write a function that takes an array of integers and returns the average.
+1. Write a function that takes an array of integers and returns the [average](/glossary/).
 
 2. Write a program that reads 20 numbers from a file, sorts them using bubble sort, and writes the
    sorted list to another file.
@@ -713,7 +713,7 @@ random.shuffle(deck)
 5. Write a function that takes a 2D array (3x3) and returns the sum of all elements in the main
    diagonal.
 
-6. Write a program that uses a trace table to count the frequency of each character in a string.
+6. Write a program that uses a trace table to count the [frequency](/glossary/) of each character in a string.
 
 7. Explain the difference between validation and verification, giving an example of each.
 
@@ -726,7 +726,7 @@ random.shuffle(deck)
 10. Write a program that repeatedly asks the user for a number until they enter a valid positive
     integer, then displays the square root.
 
-11. **(Higher Tier)** Write a function that takes two arrays and returns a new array containing
+11. **([Higher Tier](/glossary/))** Write a function that takes two arrays and returns a new array containing
     elements that appear in both arrays (intersection).
 
 12. **(Higher Tier)** Write a program that simulates a simple quiz. It should read questions and

@@ -27,7 +27,7 @@ International system in which two superpowers -- each possessing the capacity to
 and much of civilisation -- engaged in a global struggle for dominance without ever directly
 Confronting each other in open conventional warfare.
 
-For IB History HL Paper 3, students must demonstrate a deep understanding of the causes, key events,
+For IB [History](/glossary/) HL Paper 3, students must demonstrate a deep understanding of the causes, key events,
 And consequences of the Cold War, as well as the ability to evaluate competing historical
 Interpretations. This document provides a rigorous, thematic treatment of the major phases of Cold
 War history, integrating political, economic, military, and diplomatic analysis.
@@ -142,7 +142,7 @@ Afford to support the Greek monarchy against communist insurgents or maintain it
 in the Turkish Straits.
 
 In response, President Truman addressed a joint session of Congress on 12 March 1947, articulating
-what would become known as the Truman Doctrine. The core principle was containment: the United
+what would become known as the Truman Doctrine. The [core](/glossary/) principle was containment: the United
 States would provide political, military, and economic assistance to all democratic nations under
 threat from external or internal authoritarian forces. Truman requested and received $400 million in
 aid for Greece and Turkey.

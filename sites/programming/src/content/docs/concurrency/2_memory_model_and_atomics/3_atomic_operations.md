@@ -22,12 +22,12 @@ categories:
 ## Atomic Operations and Lock-Free Programming
 
 This section covers `std::atomic<T>`, `std::atomic_ref<T>`. The full set of atomic operations,
-`std::atomic_flag`. The lock-free/wait-free/obstruction-free progress guarantees, the ABA problem, a
-Lock-free stack implementation, and a spinlock using `std::atomic_flag`.
+`std::atomic_flag`. The [lock](/glossary/)-free/wait-free/obstruction-free progress guarantees, the ABA problem, a
+Lock-free [stack](/glossary/) implementation, and a spinlock using `std::atomic_flag`.
 
 ## `std::atomic<T>`
 
-`std::atomic<T>` [N4950 §31.7] is a template class that provides atomic access to a value of type
+`std::atomic<T>` [N4950 §31.7] is a template [class](/glossary/) that provides atomic access to a value of type
 `T`. All operations on `std::atomic` are atomic: they are indivisible from the perspective of all
 Threads.
 
@@ -65,7 +65,7 @@ int main() {
 
 ## `std::atomic_ref<T>` (C++20)
 
-`std::atomic_ref<T>` provides atomic access to a non-atomic object through a reference wrapper. This
+`std::atomic_ref<T>` provides atomic access to a non-atomic [object](/glossary/) through a reference wrapper. This
 is useful when you need atomic operations on data that was not declared as `std::atomic`:
 
 ```cpp
@@ -113,7 +113,7 @@ The full set of atomic operations defined in [N4950 §31.7.2]:
 
 ## `std::atomic_flag`
 
-`std::atomic_flag` [N4950 §31.7] is the simplest atomic type: a boolean flag guaranteed to be
+`std::atomic_flag` [N4950 §31.7] is the simplest atomic type: a [boolean](/glossary/) flag guaranteed to be
 Lock-free. It provides only two operations:
 
 - `test_and_set(order)`: Atomically sets the flag to `true` and returns the previous value.
@@ -126,7 +126,7 @@ Lock-free. It provides only two operations:
 | Guarantee            | Definition                                                          | Blocking?        |
 | -------------------- | ------------------------------------------------------------------- | ---------------- |
 | **Obstruction-free** | Progress guaranteed if all other threads are paused                 | No (if alone)    |
-| **Lock-free**        | At least one thread makes progress within a bounded number of steps | No (system-wide) |
+| **Lock-free**        | At least one [thread](/glossary/) makes progress within a bounded number of steps | No (system-wide) |
 | **Wait-free**        | Every thread makes progress within a bounded number of steps        | No (per-thread)  |
 
 </div>
@@ -134,7 +134,7 @@ Lock-free. It provides only two operations:
 These form a hierarchy: wait-free $\implies$ lock-free $\implies$ obstruction-free.
 
 You can query the progress guarantee using `std::atomic<T>::is_always_lock_free` (compile-time)
-[N4950 §31.7.7] and `a.is_lock_free()` (runtime) [N4950 §31.7.2]:
+[N4950 §31.7.7] and `a.is_lock_free()` ([runtime](/glossary/)) [N4950 §31.7.2]:
 
 ```cpp
 #include <iostream>
@@ -163,7 +163,7 @@ $$
 \mathrm{Load(A)} \to \mathrm{Other thread:  A} \to B \to A \to \mathrm{CAS(A, C) \mathrm{ succeeds, incorrectly}}
 $$
 
-`compare_exchange_weak` may fail spuriously (return `false` even when the expected value matches),
+`compare_exchange_weak` may fail spuriously ([return](/glossary/) `false` even when the expected value matches),
 Which can help in some ABA scenarios but does not fully solve the problem. Full solutions include:
 
 1. **Tagged pointers**: Append a monotonically increasing counter to the value.
@@ -318,7 +318,7 @@ low. For Longer critical sections, prefer `std::mutex` which blocks the thread a
 
 ## Memory Order Arguments and Their Semantics
 
-Every atomic operation accepts a `std::memory_order` argument that constrains how the compiler and
+Every [atomic operation](/glossary/) accepts a `std::memory_order` [argument](/glossary/) that constrains how the [compiler](/glossary/) and
 CPU may reorder operations around it [N4950 §31.7.2]. The six memory orders form a hierarchy of
 Strength:
 
@@ -420,7 +420,7 @@ void cas_strong_vs_weak() {
 ```
 
 The **success** and **failure** memory orders can differ. This is a critical optimization: on CAS
-Failure, you do not need acquire semantics (no data was published), so you can use a weaker order:
+Failure, you do not need acquire [semantics](/glossary/) (no data was published), so you can use a weaker order:
 
 ```cpp
 // Optimal pattern: acquire on success, relaxed on failure
@@ -564,8 +564,8 @@ void shared_ptr_atomic_demo() {
 
 :::caution
 so they are Significantly slower than lock-free atomics. For high-performance shared access,
-consider `std::atomic&lt;T*&gt;` with manual reference counting, or redesign to avoid shared mutable
-state.
+consider `std::atomic&lt;T*&gt;` with manual reference counting, or redesign to avoid shared [mutable](/glossary/)
+[state](/glossary/).
 :::
 
 ## Tagged Pointers for ABA Prevention
@@ -659,7 +659,7 @@ tag Alongside the pointer, or use hazard pointers.
 
 **Why it matters:** Atoms are the building blocks of lock-free programming. Instead of using a mutex (which blocks threads), you can use atomic operations to coordinate between threads without ever putting anyone to sleep. But lock-free doesn't mean wait-free, a thread can still starve if other threads keep winning the CAS race.
 
-**The key insight:** `compare_exchange_weak` may fail spuriously, this is not a bug, it's an optimization for architectures that use LL/SC instructions. Always use it in a loop.
+**The key insight:** `compare_exchange_weak` may fail spuriously, this is not a bug, it's an optimization for architectures that use LL/SC instructions. Always use it in a [loop](/glossary/).
 
 ## Common Pitfalls
 
@@ -674,10 +674,10 @@ tag Alongside the pointer, or use hazard pointers.
    `compare_exchange_weak` succeeds.
 
 3. **`std::atomic&lt;T&gt;` is neither copyable nor movable:** This is intentional. Copying an
-   atomic would be a race condition (the copy would not be atomic with respect to other threads).
+   atomic would be a [race condition](/glossary/) (the copy would not be atomic with respect to other threads).
    Use `load()` and `store()` explicitly.
 
-4. **Lock-free does not mean wait-free:** A lock-free algorithm guarantees system-wide progress (at
+4. **Lock-free does not mean wait-free:** A lock-free [algorithm](/glossary/) guarantees system-wide progress (at
    least one thread advances), but individual threads may starve. A spinlock is lock-free but a
    thread waiting for the lock may spin forever under high contention.
 

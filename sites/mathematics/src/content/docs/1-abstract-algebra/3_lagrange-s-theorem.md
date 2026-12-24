@@ -61,7 +61,7 @@ $(\mathbb{Z}/p\mathbb{Z})^*$ has order $p - 1$. The order of $[a]$ divides $p - 
 $[a]^{p-1} = [1]$. $\blacksquare$
 
 **Corollary 3.6 (Euler's Theorem).** If $\gcd(a, n) = 1$ Then $a^{\phi(n)} \equiv 1 \pmod{n}$ Where
-$\phi$ Is Euler's totient function.
+$\phi$ Is Euler's totient [function](/glossary/).
 
 ### 3.3 Worked Example
 

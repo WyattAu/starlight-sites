@@ -21,7 +21,7 @@ categories:
 
 ## Instruction Reordering and Happens-Before
 
-This section covers the as-if rule and compiler reordering, CPU-level store buffers and load
+This section covers the as-if rule and [compiler](/glossary/) reordering, CPU-level store buffers and load
 Buffers, the happens-before and synchronizes-with relationships, sequential consistency vs relaxed
 Consistency, and a demonstration of reordering effects across architectures.
 
@@ -223,7 +223,7 @@ Sequenced-before relation is determined by the abstract machine's evaluation ord
 
 - In a single expression, the order is determined by operator precedence and sequencing rules.
 - Between statements, the order is top-to-bottom.
-- Function arguments are **unsequenced** with respect to each other (prior to C++17). In C++17, the
+- [Function](/glossary/) arguments are **unsequenced** with respect to each other (prior to C++17). In C++17, the
   operands of `=` are indeterminately sequenced.
 
 $$
@@ -240,7 +240,7 @@ The happens-before relation is the **transitive closure** of:
 
 1. **Sequenced-before** ($\xrightarrow{\mathrm{seq}}$): Within a single thread, operations are
    ordered by the abstract machine.
-2. **Synchronizes-with**: A release operation on an atomic object $M$ in thread $A$
+2. **Synchronizes-with**: A release operation on an atomic [object](/glossary/) $M$ in thread $A$
    **synchronizes-with** an acquire operation on $M$ in thread $B$ if $B$ reads a value written (or
    released) by $A$.
 3. **Sequenced-before is transitive**: If $A \xrightarrow{\mathrm{seq} B}$ and
@@ -277,7 +277,7 @@ $\square$
 
 ## Synchronizes-With Relationship
 
-A release store to an atomic variable in thread 1 **synchronizes-with** an acquire load of that same
+A release store to an atomic [variable](/glossary/) in thread 1 **synchronizes-with** an acquire load of that same
 Variable in thread 2 if the load reads the value stored (or a value written later by a release
 Operation) [N4950 §31.7.5]:
 

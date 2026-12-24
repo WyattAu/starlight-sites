@@ -11,7 +11,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## C++ -- Memory Management Practice
 
-15 auto-graded MCQ questions covering stack vs heap allocation, pointers, references, smart
+15 auto-graded MCQ questions covering [stack](/glossary/) vs [heap](/glossary/) allocation, pointers, references, smart
 pointers, RAII, memory leaks, new/delete, sizeof, and alignment. Select an answer, submit, and
 review the explanation.
 
@@ -19,7 +19,7 @@ review the explanation.
 
 ### Stack vs Heap
 
-<PracticeProblem client:only="solid-js"   question="Where is memory allocated for a local variable declared inside a function, and what is the lifetime of that memory?"
+<PracticeProblem client:only="[solid](/glossary/)-js"   question="Where is memory allocated for a local [variable](/glossary/) declared inside a [function](/glossary/), and what is the lifetime of that memory?"
   options={[
     'Heap; persists until explicitly freed',
     'Stack; automatically freed when the function returns',
@@ -27,7 +27,7 @@ review the explanation.
     'Static data segment; persists for the program lifetime',
   ]}
   correctAnswer={1}
-  explanation="Local variables are allocated on the stack. Their memory is automatically reclaimed when the enclosing scope (in most cases the function body) exits. No manual deallocation is needed. This makes stack allocation fast but limited in size (in most cases a few MB depending on the platform)."
+  explanation="Local variables are allocated on the stack. Their memory is automatically reclaimed when the enclosing [scope](/glossary/) (in most cases the function body) exits. No manual deallocation is needed. This makes stack allocation fast but limited in size (in most cases a few MB depending on the platform)."
   difficulty="easy"
  />
 
@@ -35,11 +35,11 @@ review the explanation.
   options={[
     'Heap memory is exhausted and new fails',
     'The program terminates with a stack overflow',
-    'The compiler detects the error at build time',
+    'The [compiler](/glossary/) detects the error at build time',
     'Memory is automatically moved to the heap',
   ]}
   correctAnswer={1}
-  explanation="Each recursive call pushes a new stack frame onto the call stack. Without a base case, frames accumulate until the stack space is exhausted, causing a stack overflow. The stack size is limited (commonly 1--8 MB), so deep recursion is inherently risky."
+  explanation="Each recursive call pushes a new stack frame onto the call stack. Without a base case, frames accumulate until the stack space is exhausted, causing a stack overflow. The stack size is limited (commonly 1--8 MB), so deep [recursion](/glossary/) is inherently risky."
   difficulty="easy"
  />
 
@@ -62,14 +62,14 @@ review the explanation.
     'There is no practical difference in modern C++',
   ]}
   correctAnswer={2}
-  explanation="A reference is an alias for an existing object, must be bound at initialisation, and cannot be changed to refer to a different object. A pointer is a separate object storing an address, can be null, and can be reassigned to point to different objects throughout its lifetime."
+  explanation="A reference is an alias for an existing [object](/glossary/), must be bound at initialisation, and cannot be changed to refer to a different object. A pointer is a separate object storing an address, can be null, and can be reassigned to point to different objects throughout its lifetime."
   difficulty="easy"
  />
 
 <PracticeProblem client:only="solid-js"   question="What does `nullptr` provide that `NULL` or `0` does not when used as a pointer literal?"
   options={[
     'It is faster to dereference',
-    'It has a distinct type (std::nullptr_t) preventing accidental overload resolution to an integer',
+    'It has a distinct type (std::nullptr_t) preventing accidental overload resolution to an [integer](/glossary/)',
     'It automatically frees the pointed-to memory',
     'It works only with smart pointers',
   ]}
@@ -86,7 +86,7 @@ review the explanation.
   options={[
     'The compiler will reject the code at compile time',
     'The behaviour is undefined and may corrupt the heap',
-    'It will leak exactly one element of the array',
+    'It will leak exactly one element of the [array](/glossary/)',
     'It is harmless because the allocator handles both uniformly',
   ]}
   correctAnswer={1}
@@ -102,7 +102,7 @@ review the explanation.
     'It bypasses the heap allocator entirely',
   ]}
   correctAnswer={1}
-  explanation="By default, new throws std::bad_alloc if the heap cannot satisfy the request. The nothrow version returns nullptr on failure instead, allowing the caller to check the return value without exception handling. This is the C++ analogue of malloc returning NULL in C."
+  explanation="By default, new throws std::bad_alloc if the heap cannot satisfy the request. The nothrow version returns nullptr on failure instead, allowing the caller to check the [return](/glossary/) value without [exception](/glossary/) handling. This is the C++ analogue of malloc returning NULL in C."
   difficulty="medium"
  />
 
@@ -114,11 +114,11 @@ review the explanation.
   options={[
     'Shared ownership; yes, it can be freely copied',
     'Exclusive ownership of heap memory; it cannot be copied, only moved',
-    'Automatic garbage collection via a background thread; it can be copied',
+    'Automatic garbage collection via a background [thread](/glossary/); it can be copied',
     'Reference-counted thread-safe ownership; it can be copied',
   ]}
   correctAnswer={1}
-  explanation="std::unique_ptr models exclusive ownership: exactly one unique_ptr owns the managed object at any time. Its copy constructor and copy assignment are deleted, preventing accidental double ownership. Ownership can be transferred via move semantics (std::move). When the unique_ptr is destroyed, delete is called automatically."
+  explanation="std::unique_ptr models exclusive ownership: exactly one unique_ptr owns the managed object at any time. Its copy constructor and copy assignment are deleted, preventing accidental double ownership. Ownership can be transferred via move [semantics](/glossary/) (std::move). When the unique_ptr is destroyed, delete is called automatically."
   difficulty="medium"
  />
 
@@ -154,11 +154,11 @@ review the explanation.
   options={[
     'Random Access Instruction Interleave; it interleaves memory accesses',
     'Resource Acquisition Is Initialisation; resources are acquired in constructors and released in destructors',
-    'Runtime Allocation Integrity Inspection; it checks allocations at runtime',
+    '[Runtime](/glossary/) Allocation Integrity Inspection; it checks allocations at runtime',
     'Reference Aliasing Is Illegal; it prevents aliasing bugs',
   ]}
   correctAnswer={1}
-  explanation="RAII binds resource lifetime to object lifetime: a resource (heap memory, file handle, lock, socket) is acquired in a constructor and released in the corresponding destructor. Because stack-local objects are destroyed automatically when a scope exits (even via exceptions), RAII guarantees cleanup without manual try/catch or goto, eliminating leaks."
+  explanation="RAII binds resource lifetime to object lifetime: a resource (heap memory, file handle, [lock](/glossary/), socket) is acquired in a constructor and released in the corresponding destructor. Because stack-local objects are destroyed automatically when a scope exits (even via exceptions), RAII guarantees cleanup without manual try/catch or goto, eliminating leaks."
   difficulty="medium"
  />
 
@@ -178,7 +178,7 @@ review the explanation.
 
 ### sizeof and Alignment
 
-<PracticeProblem client:only="solid-js"   question="What does sizeof(int) return on a typical 64-bit system, and is the result a compile-time constant?"
+<PracticeProblem client:only="solid-js"   question="What does sizeof(int) return on a typical 64-bit system, and is the result a compile-time [constant](/glossary/)?"
   options={[
     '8 bytes; it is a runtime value',
     '4 bytes; it is a compile-time constant',

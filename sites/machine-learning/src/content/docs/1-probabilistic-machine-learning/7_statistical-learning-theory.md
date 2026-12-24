@@ -16,7 +16,7 @@ description: "Statistical learning theory: the PAC framework, VC dimension with 
 }
 </script>
 
-A model that fits its training data perfectly may know nothing. The central
+A [model](/glossary/) that fits its [training data](/glossary/) perfectly may know nothing. The central
 question of learning theory is: *when does training performance become test
 performance?* The answer is a theorem with three inputs; the amount of data,
 the size of the model class, and the quality of the best model in the class -
@@ -74,7 +74,7 @@ all $h$ at once. That strengthening is what the two routes below provide.
 
 ## 2. The PAC framework
 
-**Definition.** $\mathcal{H}$ is **PAC-learnable** if there is an algorithm
+**Definition.** $\mathcal{H}$ is **PAC-learnable** if there is an [algorithm](/glossary/)
 and a function $n(\epsilon, \delta)$ such that for every distribution $P$ and
 every $h^* \in \mathcal{H}$, given $n \geq n(\epsilon, \delta)$ i.i.d. samples
 labelled by $h^*$, the algorithm returns $\hat h$ with
@@ -93,7 +93,7 @@ P\big(R(\hat h) > \min_{h \in \mathcal{H}} R(h) + \epsilon\big) \leq
 $$
 
 *Proof.* For a fixed $h$, the errors $\mathbf{1}(h(x_i) \neq y_i)$ are i.i.d.
-Bernoulli with parameter $R(h)$, so by Hoeffding's inequality; page 1's tool,
+Bernoulli with [parameter](/glossary/) $R(h)$, so by Hoeffding's inequality; page 1's tool,
 applied to bounded variables -
 
 $$
@@ -116,7 +116,7 @@ $R(\hat h) \leq R(h^*) + \epsilon$. Doubling the exponent for the second
 Hoeffding application gives the display. $\blacksquare$
 
 Read the bound's shape. Sample size scales as
-$n = O(\epsilon^{-2}\log(|\mathcal{H}|/\delta))$; squared in the accuracy
+$n = O(\epsilon^{-2}\log(|\mathcal{H}|/\delta))$; squared in the [accuracy](/glossary/)
 (ε appears squared in the exponent), logarithmic in the confidence (δ inside a
 log), and *linear in the class size*. The linear dependence is what the infinite
 case must replace, and replacing a class size by a combinatorial quantity is the
@@ -130,7 +130,7 @@ dimension** $\mathrm{VC}(\mathcal{H})$ is the largest $m$ for which some
 $m$-point set is shattered.
 
 *Examples.* Intervals on the real line: VC dimension 2 (two points can be
-shattered; label the outer pair positive, inner pair negative; three cannot -
+shattered; [label](/glossary/) the outer pair positive, inner pair negative; three cannot -
 the outer two positive, middle negative is unrealisable). Linear classifiers in
 $\mathbb{R}^n$: VC dimension $n + 1$. Axis-aligned boxes in $\mathbb{R}^n$:
 $2n$.
@@ -239,7 +239,7 @@ dimension is a combinatorial fact.
 ## 5. Regularisation as constrained optimisation
 
 The generalisation bound suggests a recipe: bound the capacity. For linear
-classes, capacity is controlled by the norm of the weight vector; and adding a
+classes, capacity is controlled by the norm of the [weight](/glossary/) vector; and adding a
 norm penalty to the empirical risk is mathematically identical to constraining
 the norm:
 
@@ -251,11 +251,11 @@ $$
 
 for a monotone correspondence between $\lambda$ and $B_\lambda$ (the constraint
 form's Lagrangian). Ridge regression's $\|w\|^2$ penalty, lasso's $\|w\|_1$,
-and early stopping are all capacity control; the theory's one recipe, expressed
+and [early stopping](/glossary/) are all capacity control; the theory's one recipe, expressed
 in the language of three different algorithms.
 
-That is also the honest account of what "regularisation" is in deep learning.
-Norm penalties and early stopping fit the framework; dropout and data
+That is also the honest account of what "regularisation" is in [deep learning](/glossary/).
+Norm penalties and early stopping fit the framework; [dropout](/glossary/) and data
 augmentation do not fit it cleanly, and the learning theory of deep networks is
 an open research area; which is where the course's final page goes.
 
@@ -340,12 +340,12 @@ for depth in [1, 3, 6, None]:                # None = unlimited depth
   claimed. Rademacher bounds tighten this; both remain bounds.
 - **Concluding "deep learning contradicts VC".** Overparameterised networks
   interpolate training data and still generalise; outside classical VC bounds,
-  yes, and inside newer analyses (implicit regularisation of gradient descent,
+  yes, and inside newer analyses (implicit regularisation of [gradient descent](/glossary/),
   norm-based capacity) partially. That tension is the research frontier, not a
   refutation.
 - **Using the test set for model selection.** Each comparison against the test
   set is a hypothesis test at that set's level; twenty comparisons at 5% expect
-  one false winner. Nested cross-validation or a third held-out set is the
+  one false winner. Nested [cross-validation](/glossary/) or a third held-out set is the
   repair.
 
 ## Cross-References

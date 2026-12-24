@@ -46,14 +46,14 @@ my-project/
 - Production code goes in `src/main/java`.
 - Test code goes in `src/test/java`.
 - Resources go alongside the Java source in `src/main/resources` and `src/test/resources`.
-- The default package for production code is `com.yourcompany.project`.
+- The default [package](/glossary/) for production code is `com.yourcompany.project`.
 - The output directory is `target/` (Maven) or `build/` (Gradle).
 
 ## Maven
 
 ### POM Structure
 
-The Project Object Model (POM) is an XML file (`pom.xml`) that describes the project, its
+The Project [Object](/glossary/) Model (POM) is an XML file (`pom.xml`) that describes the project, its
 Dependencies, plugins, and build configuration.
 
 ```xml
@@ -462,7 +462,7 @@ sourceSets {
 | Incremental builds | Limited (re-runs phases)     | Up-to-date checks per task              |
 | Performance        | Slower for large projects    | Build cache, configuration avoidance    |
 | Learning curve     | Lower (conventions)          | Higher (more flexible)                  |
-| Multi-module       | Good (inheritance, profiles) | Excellent (composite builds)            |
+| Multi-module       | Good ([inheritance](/glossary/), profiles) | Excellent (composite builds)            |
 | Ecosystem          | Central (Maven Central)      | Central (can consume Maven repos)       |
 | Custom logic       | Plugins (Java/MXML)          | Any Groovy/Kotlin code in build script  |
 

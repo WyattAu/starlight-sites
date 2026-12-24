@@ -15,7 +15,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 ## Contiguous Memory Views (`std::span`)
 
 `std::span<T>` (C++20, `<span>`) is a non-owning view over a contiguous sequence of objects. It is
-the type-safe replacement for the raw `pointer + size` interface pattern that pervades C and legacy
+the type-safe replacement for the raw `pointer + size` [interface](/glossary/) pattern that pervades C and legacy
 C++ APIs.
 
 If `std::string_view` is the non-owning view for character sequences, `std::span` is the
@@ -34,7 +34,7 @@ class span \{
 On 64-bit systems:
 
 - **Dynamic extent** (`std::span<T>`): 16 bytes (pointer + `size_t`).
-- **Static extent** (`std::span<T, N>`): 8 bytes (pointer only; size is a compile-time constant).
+- **Static extent** (`std::span<T, N>`): 8 bytes (pointer only; size is a compile-time [constant](/glossary/)).
 
 `std::span` is copyable and has the same pass-by-value cost as two registers.
 
@@ -57,7 +57,7 @@ On 64-bit systems:
 
 ## 3. Extent: Static vs Dynamic
 
-The `Extent` template parameter determines whether the size is known at compile time.
+The `Extent` template [parameter](/glossary/) determines whether the size is known at compile time.
 
 ### Dynamic Extent (Default)
 
@@ -124,13 +124,13 @@ void caller() \{
 \}
 ```
 
-**Critical advantage over raw pointers:** Array decay is eliminated. The size information is
+**Critical advantage over raw pointers:** [Array](/glossary/) decay is eliminated. The size information is
 Preserved through the span interface.
 
 ## 5. Subviews and Splitting
 
 `std::span` provides `first(), last()`And `subspan()` for creating views into subsets of the Data.
-These operations return new `span` objects and are **O(1)**, no data is copied.
+These operations [return](/glossary/) new `span` objects and are **O(1)**, no data is copied.
 
 ```cpp
 void parse_header(std::span<const uint8_t> packet) \{
@@ -171,7 +171,7 @@ if (dynamic_view.size() >= 4) \{
 ## 6. Byte-Level Access
 
 `std::as_bytes` and `std::as_writable_bytes` provide a `std::span<const std::byte>` (or
-`std::span<std::byte>`) view over the object representation of the elements.
+`std::span<std::byte>`) view over the [object](/glossary/) representation of the elements.
 
 ```cpp
 #include <span>
@@ -220,7 +220,7 @@ uint32_t crc32(std::span<const std::byte> data) \{
 
 ### The Array Decay Problem (Revisited)
 
-When a C array is passed to a function taking `T*`. The size is lost. `std::span` preserves it:
+When a C array is passed to a [function](/glossary/) taking `T*`. The size is lost. `std::span` preserves it:
 
 ```cpp
 // Legacy: size lost
@@ -254,7 +254,7 @@ ssize_t read_into(int fd, std::span<std::byte> buf) \{
 
 | Feature                    | C array `T[N]` | `std::array<T, N>` | `std::span<T>`                          |
 | :------------------------- | :------------- | :----------------- | :-------------------------------------- |
-| Owns data                  | Yes (stack)    | Yes (stack)        | **No**                                  |
+| Owns data                  | Yes ([stack](/glossary/))    | Yes (stack)        | **No**                                  |
 | Size known at compile time | Yes            | Yes                | Dynamic (or static extent)              |
 | Copyable                   | No (decays)    | Yes                | Yes ( copyable)                         |
 | Dynamic sizing             | No             | No                 | Yes                                     |
@@ -506,7 +506,7 @@ void launch_worker(std::span<const int> data) \{
 \}
 ```
 
-Fix: either copy the data into the thread (e.g., capture a `std::vector` by value) or use a shared
+Fix: either copy the data into the [thread](/glossary/) (e.g., capture a `std::vector` by value) or use a shared
 Ownership model (`std::shared_ptr<std::vector<int>>`).
 
 ### Pitfall 4: Assuming Bounds Checking in `operator[]`
@@ -550,7 +550,7 @@ Policies.
 
 ## See Also
 
-- **Module 8: String Views and SSO**, `std::string_view` as the character-specific specialization.
+- **Module 8: [String](/glossary/) Views and SSO**, `std::string_view` as the character-specific specialization.
 - **Module 7: Data Layout**, Contiguity, alignment, `sizeof, std::byte`.
 - **Module 8: Pointers and References**, Array decay, `std::nullptr_t`Pointer arithmetic.
 - **`std::span`**, [N4950 §22.7.3], C++20.
@@ -569,8 +569,8 @@ theory, practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## Worked Examples

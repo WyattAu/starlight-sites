@@ -377,7 +377,7 @@ $$
 
 **Causes:**
 
-1. **Low income elasticity of demand for primary commodities** (Engel's law): as global income
+1. **Low income [elasticity](/glossary/) of demand for primary commodities** (Engel's law): as global income
    rises, the share spent on food and raw materials falls.
 2. **High income elasticity of demand for manufactured goods**: demand for manufactured goods grows
    faster than income.

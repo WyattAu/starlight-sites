@@ -17,7 +17,7 @@ description: "The (or density operator) provides the most general description of
 }
 </script>
 
-**History.** The density matrix is John von Neumann's, from his 1927 axiomatisation of quantum mechanics: he built it precisely to handle statistical mixtures that a single wavefunction cannot represent. Lev Landau introduced the same object from the other side in 1927, describing a subsystem in contact with an environment by a traced-out state, anticipating decoherence by decades. The entropy formula $-k_B \mathrm{Tr}(\hat\rho \ln \hat\rho)$ carries von Neumann's name, and E. T. Jaynes's 1957 maximum-entropy principle showed that the canonical $\hat\rho = e^{-\beta \hat H}/Z$ is not an assumption about physics at all: it is the least-biased guess consistent with a measured temperature.
+**History.** The density matrix is John von Neumann's, from his 1927 axiomatisation of quantum mechanics: he built it precisely to handle statistical mixtures that a single wavefunction cannot represent. Lev Landau introduced the same object from the other side in 1927, describing a subsystem in contact with an environment by a traced-out state, anticipating decoherence by decades. The [entropy](/glossary/) formula $-k_B \mathrm{Tr}(\hat\rho \ln \hat\rho)$ carries von Neumann's name, and E. T. Jaynes's 1957 maximum-entropy principle showed that the canonical $\hat\rho = e^{-\beta \hat H}/Z$ is not an assumption about physics at all: it is the least-biased guess consistent with a measured temperature.
 
 **Ponder (attempt the purity test).** Why does $\mathrm{Tr}(\hat\rho^2)$ decide purity? Attempt to see it: expand $\hat\rho = \sum_i p_i |\psi_i\rangle\langle\psi_i|$ and square it. What do the cross-terms do, and why is $\mathrm{Tr}(\hat\rho^2) < 1$ a statement about ignorance rather than about physics?
 
@@ -134,14 +134,14 @@ The excited fraction: $N_{\text{ex}}/N = (T/T_c)^{3/2}$.
 
 **Low-$T$ properties of the condensate:**
 
-- Ground state energy: $E_0 = 0$ (no kinetic energy)
-- Heat capacity: $C_V \propto T^3$ (from excited states only)
+- Ground state energy: $E_0 = 0$ (no [kinetic energy](/glossary/))
+- [Heat](/glossary/) capacity: $C_V \propto T^3$ (from excited states only)
 - The condensate does not contribute to $C_V$ (all particles in the ground state have fixed energy)
 - Superfluidity: the condensate flows without viscosity below $T_c$
 
 **Experimental realisation.** BEC was first achieved in dilute alkali gases (Rb, Na, Li) in 1995
 (Cornell, Wieman, Ketterle -- Nobel Prize 2001). Key requirement: $n\lambda_{\text{dB}}^3 \gtrsim 2.612$
-(where $\lambda_{\text{dB}} = h/\sqrt{2\pi mk_BT}$ is the thermal de Broglie wavelength).
+(where $\lambda_{\text{dB}} = h/\sqrt{2\pi mk_BT}$ is the thermal [de Broglie wavelength](/glossary/)).
 
 ### 18.4 Ideal Fermi Gas at Low Temperature
 
@@ -284,7 +284,7 @@ At $T = 0$: $S = 0$ (ground state, pure). At $T = \infty$: $S = k_B\ln 2$ (maxim
 <details>
 <summary>Worked Example 18.2: Blackbody Radiation in $d$ Dimensions</summary>
 
-The photon density of states in $d$ dimensions scales as $g(\omega) \propto \omega^{d-1}$.
+The [photon](/glossary/) density of states in $d$ dimensions scales as $g(\omega) \propto \omega^{d-1}$.
 
 The energy density:
 
@@ -297,7 +297,7 @@ The Stefan--Boltzmann law in $d$ dimensions: $u_d \propto T^{d+1}$.
 For $d = 1$: $u \propto T^2$. For $d = 2$: $u \propto T^3$. For $d = 3$: $u \propto T^4$ (the
 standard result).
 
-The Wien displacement law also changes: $\lambda_{\max} T \propto d$ (the peak wavelength scales
+The Wien [displacement](/glossary/) law also changes: $\lambda_{\max} T \propto d$ (the peak wavelength scales
 linearly with dimension).
 
 In $d = 1$ (nanotubes): the blackbody spectrum peaks at lower temperatures and has a steeper
@@ -393,7 +393,7 @@ $1\,\text{K}$.
 **8.** The grand partition function sums over photon numbers $N = 0$
 to $\infty$; with $\mu > 0$ the $N$-sum diverges (each extra photon
 contributes $e^{\beta\mu} > 1$), so consistency demands $\mu \le 0$,
-and radiation equilibrium with any absorbing wall pins $\mu = 0$
+and radiation [equilibrium](/glossary/) with any absorbing wall pins $\mu = 0$
 exactly: photon number is not conserved, so no chemical potential
 exists. Make photons massive and number-conserving (the S1 delusion),
 and $\mu$ becomes finite: the masslessness is the zero, which is why

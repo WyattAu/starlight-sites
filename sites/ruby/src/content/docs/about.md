@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Ruby
 
-Wyatt's Notes offers comprehensive study materials for Ruby programming. These notes cover Ruby's object model, metaprogramming, Rails framework, and web application development, building the skills needed for rapid web development and scripting.
+Wyatt's Notes offers comprehensive study materials for [Ruby](/glossary/) programming. These notes cover Ruby's [object](/glossary/) model, metaprogramming, Rails framework, and web application development, building the skills needed for rapid web development and scripting.
 
 ### Why Trust These Resources?
 
@@ -23,9 +23,9 @@ Materials emphasise Ruby's object-oriented everything philosophy, blocks and ite
 
 - **Language fundamentals** covering types, blocks, and iterators
 - **Object model** with classes, modules, and mixins
-- **Metaprogramming** including method_missing, define_method, and eval
+- **Metaprogramming** including [method](/glossary/)_missing, [define_method](/glossary/), and eval
 - **Rails framework** covering MVC, ActiveRecord, and RESTful design
-- **Testing** with RSpec and Minitest
+- **Testing** with [RSpec](/glossary/) and Minitest
 
 ### Credentials
 
@@ -39,7 +39,7 @@ Wyatt develops resources across Ruby, web development, and programming, providin
 
 ## Explore the Site
 
-Start with the language fundamentals to build a solid Ruby foundation. Each topic progresses from syntax to metaprogramming techniques. Use the practice problems to develop your Ruby skills through hands-on coding.
+Start with the language fundamentals to build a solid Ruby foundation. [Each](/glossary/) topic progresses from syntax to metaprogramming techniques. Use the practice problems to develop your Ruby skills through hands-on coding.
 
 Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full network of study resources.
 

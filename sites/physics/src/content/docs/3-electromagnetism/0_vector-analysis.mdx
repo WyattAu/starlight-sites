@@ -57,7 +57,7 @@ $$
 $$
 
 Geometrically it is the **circulation density**: shrink a small paddle wheel to a point and the
-component of $\nabla \times \mathbf{F}$ along the wheel's axis equals the torque per unit area
+component of $\nabla \times \mathbf{F}$ along the wheel's axis equals the [torque](/glossary/) per unit area
 that would spin it, in the right-hand-rule sense. Equivalently, curl measures the failure of
 $\mathbf{F} \cdot d\mathbf{l}$ integrals around tiny loops to vanish. In magnetostatics, steady
 current is the source of magnetic circulation: $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$
@@ -166,7 +166,7 @@ property, exactly $-4\pi\,\delta^3(\mathbf{r})$. Steps 1 and 2 together therefor
 identity. Shifting the origin generalizes it to
 $\nabla^2\left(1/|\mathbf{r} - \mathbf{r}'|\right) = -4\pi\,\delta^3(\mathbf{r} - \mathbf{r}')$.
 
-This is **the bridge between Coulomb's law and Poisson's equation**. Start with the point-charge
+This is **the bridge between [Coulomb's law](/glossary/) and Poisson's equation**. Start with the point-charge
 field $\mathbf{E} = \frac{q}{4\pi\varepsilon_0}\frac{\hat{\mathbf{r}}}{r^2}$ and take the
 divergence using the companion form
 $\nabla \cdot (\hat{\mathbf{r}}/r^2) = 4\pi\,\delta^3(\mathbf{r})$:
@@ -247,7 +247,7 @@ $$
 $$
 
 the total outflow through the boundary equals the integral of the flux density inside. It is
-the engine behind Gauss's law: integrating the pointwise relation
+the engine behind [Gauss's law](/glossary/): integrating the pointwise relation
 $\nabla \cdot \mathbf{E} = \rho/\varepsilon_0$ over any volume gives
 $\oint \mathbf{E} \cdot d\mathbf{a} = Q_{\text{enc}}/\varepsilon_0$, and because the pointwise
 law was itself derived from Coulomb's law through the delta identity of Section 0.3, this
@@ -267,8 +267,8 @@ as an integral over the wire, and a (somewhat involved) differentiation extracts
 $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ from it; Stokes then integrates that over any
 surface pierced by the circuit to give $\oint \mathbf{B} \cdot d\mathbf{l} = \mu_0 I_{\text{enc}}$,
 with the theorem guaranteeing the answer is independent of which spanning surface is chosen.
-Faraday's law of induction is Stokes' theorem applied to the induced electric field, and the
-path-independence of electrostatic work ($\oint \mathbf{E} \cdot d\mathbf{l} = 0$) is the
+Faraday's law of induction is Stokes' theorem applied to the induced [electric field](/glossary/), and the
+path-independence of electrostatic [work](/glossary/) ($\oint \mathbf{E} \cdot d\mathbf{l} = 0$) is the
 special case $\nabla \times \mathbf{E} = \mathbf{0}$.
 
 The by-parts character deserves its explicit face, because the uniqueness proofs of
@@ -293,7 +293,7 @@ elements acquire Jacobians. The machinery that generates every coordinate form f
 template is the set of **scale factors** of a curvilinear system.
 
 Let $(q_1, q_2, q_3)$ be orthogonal coordinates with unit vectors
-$\hat{\mathbf{e}}_1, \hat{\mathbf{e}}_2, \hat{\mathbf{e}}_3$. A small displacement resolves
+$\hat{\mathbf{e}}_1, \hat{\mathbf{e}}_2, \hat{\mathbf{e}}_3$. A small [displacement](/glossary/) resolves
 into coordinate steps, each stretched by the local cost of moving along that coordinate:
 
 $$
@@ -384,7 +384,7 @@ without remarking on it.
 6. (M) With your radial operator from slot 4, solve $\nabla^2 V = 0$ for a potential that
    depends only on $r$ in charge-free space, and connect the two integration constants to
    Section 0.3's kernel.
-7. (H) The velocity field of a rigidly rotating fluid is $\mathbf{v} = s\,\hat{\boldsymbol{\phi}}$
+7. (H) The [velocity](/glossary/) field of a rigidly rotating fluid is $\mathbf{v} = s\,\hat{\boldsymbol{\phi}}$
    about the $z$-axis. Compute its curl via the general cylindrical formula and interpret
    the circulation density physically.
 8. (H) At radius $r = 2\,\text{m}$ a potential varies by $3\,\text{V}$ per radian of
@@ -594,7 +594,7 @@ product rule splits the right side into $\phi\,\nabla^2\psi$ plus $\nabla\phi \c
 \nabla\psi$, which is the identity. Handing the difference of two candidate potentials to this
 identity is how every Dirichlet uniqueness argument in the electrostatics chapter runs. **7.** Each static half carries a
 complete specification: electric flux plus vanishing electric circulation for $\mathbf{E}$,
-magnetic circulation plus vanishing magnetic flux for $\mathbf{B}$, so neither field needs the
+magnetic circulation plus vanishing [magnetic flux](/glossary/) for $\mathbf{B}$, so neither field needs the
 other. Once sources vary in time, Faraday's term sets $\nabla \times \mathbf{E}$ from
 $\partial \mathbf{B}/\partial t$ and Maxwell's displacement current sets $\nabla \times
 \mathbf{B}$ partly from $\partial \mathbf{E}/\partial t$: each curl datum now reads the other

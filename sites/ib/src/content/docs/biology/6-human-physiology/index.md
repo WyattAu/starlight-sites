@@ -5,7 +5,7 @@ description: "This section covers human physiology concepts, definitions, and ap
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Physiology alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+This section covers [core](/glossary/) concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Physiology alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Human Physiology
 

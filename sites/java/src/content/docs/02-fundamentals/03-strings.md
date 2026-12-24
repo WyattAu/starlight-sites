@@ -17,14 +17,14 @@ description: "is the most used class in the Java platform. It is Implements And 
 
 ## The `String` Class
 
-`String` is the most used class in the Java platform. It is `final`Implements `Serializable`
+`String` is the most used [class](/glossary/) in the Java platform. It is `final`Implements `Serializable`
 `Comparable<String>`And `CharSequence`And its instances are **immutable**. Every character in a
 `String` is stored internally as UTF-16 code units in a `byte[]` (since JDK 9, compact strings use
 `byte[]` with a coder flag for LATIN1 vs UTF-16).
 
 ### Immutability
 
-Once constructed, a `String` object cannot be modified. Every "mutating" operation, `substring`
+Once constructed, a `String` [object](/glossary/) cannot be modified. Every "mutating" operation, `substring`
 `concat`, `replace`, `toUpperCase`, `trim`returns a **new** `String` object. The original remains
 Unchanged. This is not a suggestion; the `String` class has no public mutating methods, and the
 Backing `byte[]` (the `value` field) is private.
@@ -43,13 +43,13 @@ Immutability is enforced by design:
 - No method on `String` modifies internal state.
 - The class is `final`you cannot subclass it to introduce mutability.
 
-**Why immutable?** Thread safety without synchronization, safe sharing across threads, secure use as
+**Why immutable?** [Thread](/glossary/) safety without synchronization, safe sharing across threads, secure use as
 `HashMap` keys and `HashSet` elements (hash code is cached at construction and never changes), and
-String literal interning.
+[String](/glossary/) literal interning.
 
 ### String Pool (Intern Pool)
 
-The JVM maintains a pool of unique `String` literals. When the bytecode contains a string literal,
+The JVM maintains a pool of unique `String` literals. When the [bytecode](/glossary/) contains a string literal,
 The JVM looks up the pool; if the literal already exists, it reuses the reference. This means two
 Variables assigned the same literal may be the **same object** at runtime:
 
@@ -63,7 +63,7 @@ System.out.println(a == c); // false, new object on the heap
 System.out.println(a.equals(c)); // true, same content
 ```
 
-The `new String(...)` constructor always creates a new object on the heap, bypassing the pool. This
+The `new String(...)` [constructor](/glossary/) always creates a new object on the heap, bypassing the pool. This
 is almost always the wrong thing to do.
 
 ### `intern()`
@@ -111,7 +111,7 @@ Encoding is used; it is determined automatically at construction time.
 | Operation          | `String`                       | `StringBuilder`                  | `StringBuffer`                |
 | ------------------ | ------------------------------ | -------------------------------- | ----------------------------- |
 | Mutability         | Immutable                      | Mutable                          | Mutable                       |
-| Thread safety      | N/A (immutable)                | Not thread-safe                  | Synchronized (thread-safe)    |
+| Thread safety      | N/A (immutable)                | Not thread-safe                  | [Synchronized](/glossary/) (thread-safe)    |
 | Append performance | O(n) per append (copies array) | Amortized O(1)                   | Amortized O(1) + sync cost    |
 | Memory overhead    | New object per operation       | Single buffer, resizes as needed | Single buffer + sync overhead |
 
@@ -171,8 +171,8 @@ concatenations involving non-string types.
 
 ## Text Blocks (JDK 15+)
 
-Text blocks, standardized in JDK 15 (JEP 378), provide a way to write multi-line strings without
-Escape sequences. They are delimited by triple double quotes:
+[Text blocks](/glossary/), standardized in JDK 15 (JEP 378), provide a way to write multi-line strings without
+Escape sequences. They are delimited by triple [double](/glossary/) quotes:
 
 ```java
 String html = """
@@ -296,7 +296,7 @@ String.format("%2$s is %1$d years old", age, name);
 
 ## The `Character` Class
 
-`Character` wraps a single `char` value. It provides static utility methods for classification and
+`Character` wraps a single `char` value. It provides [static](/glossary/) utility methods for classification and
 Conversion:
 
 ```java
@@ -441,7 +441,7 @@ public boolean isValidEmail(String input) {
 
 <div class="table-wrap">
 
-| Encoding   | Variable width | Bytes per char (typical) | Notes                        |
+| Encoding   | Variable width | Bytes per [char](/glossary/) (typical) | Notes                        |
 | ---------- | -------------- | ------------------------ | ---------------------------- |
 | UTF-8      | Yes            | 1-4                      | Dominant on the web, wire    |
 | UTF-16     | Yes            | 2-4                      | Java internal representation |
@@ -516,7 +516,7 @@ String s = String.format("Name: %s, Age: %d, Balance: $%,.2f", "Alice", 30, 1234
 | `%,d`     | Decimal with comma separator     | `1,234,567`             |
 | `%x`      | Hexadecimal                      | `ff`                    |
 | `%o`      | Octal                            | `377`                   |
-| `%b`      | Boolean                          | `true`                  |
+| `%b`      | [Boolean](/glossary/)                          | `true`                  |
 | `%c`      | Character                        | `A`                     |
 | `%n`      | Platform-specific line separator |                         |
 | `%%`      | Literal percent                  | `%`                     |

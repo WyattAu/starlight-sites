@@ -23,7 +23,7 @@ categories:
 
 Haskell is a **purely functional, statically typed, lazily evaluated** programming language. It was
 designed by a committee of researchers in the late 1980s to serve as a common language for research
-in functional programming, and has evolved into a practical language used in industry for systems
+in [functional programming](/glossary/), and has evolved into a practical language used in industry for systems
 that demand correctness, concurrency, and abstraction.
 
 Unlike imperative languages where computation proceeds through mutable state and explicit
@@ -34,7 +34,7 @@ outputs and have no side effects.
 Key characteristics of Haskell:
 
 - **Purely functional**: No mutable variables, no side effects within function bodies
-- **Statically typed**: Types are checked at compile time with powerful type inference
+- **Statically typed**: Types are checked at compile time with powerful [type inference](/glossary/)
 - **Lazily evaluated**: Expressions are evaluated only when their results are needed
 - **Type inference**: The compiler deduces most types automatically via the Hindley-Milner algorithm
 - **Strongly typed**: No implicit conversions; type safety is enforced at compile time
@@ -75,7 +75,7 @@ extensions that had become de facto standards. Key additions:
 
 - **Foreign Function Interface (FFI)**: Standardized way to call C functions
 - **Hierarchical module names**: Support for dotted module names like `Data.List`
-- **Pattern guards**: Guards that use pattern matching
+- **Pattern guards**: Guards that use [pattern matching](/glossary/)
 - **No C guards**: Removal of the C-specific guard extension
 - **Generalized algebraic data type syntax improvements**: Minor syntactic cleanups
 
@@ -88,7 +88,7 @@ language"s evolution through extensions that are enabled via pragmas. Key GHC ex
 - **TypeFamilies**: Type-level functions for advanced abstraction
 - **DataKinds**: Promoting data types to the kind level
 - **RankNTypes**: Polymorphic function arguments and results
-- **TemplateHaskell**: Metaprogramming via compile-time code generation
+- **TemplateHaskell**: [Metaprogramming](/glossary/) via compile-time code generation
 - **OverloadedStrings**: Automatic conversion of string literals
 - **ViewPatterns**: Pattern matching with arbitrary view functions
 
@@ -384,8 +384,8 @@ Haskell to native code via an intermediate representation called STG (Spineless 
 GHC features:
 
 - **Native code generation**: Produces optimized machine code for x86, ARM, and other architectures
-- **LLVM backend**: Can use LLVM for code generation, often producing faster code
-- **Interactive REPL**: GHCi for interactive development and testing
+- **[LLVM](/glossary/) backend**: Can use LLVM for code generation, often producing faster code
+- **Interactive [REPL](/glossary/)**: GHCi for interactive development and testing
 - **Profiling**: Built-in cost-center profiling and heap profiling
 - **Language extensions**: Hundreds of extensions enabled via pragmas
 
@@ -444,7 +444,7 @@ ghci> :help
 
 ### Cabal
 
-Cabal is Haskell's original build system and package manager. A Cabal project is defined by a
+Cabal is Haskell's original [build system](/glossary/) and [package manager](/glossary/). A Cabal project is defined by a
 `.cabal` file that specifies dependencies, build options, and metadata:
 
 ```

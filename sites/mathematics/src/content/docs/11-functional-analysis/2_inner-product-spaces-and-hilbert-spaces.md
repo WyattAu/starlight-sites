@@ -19,7 +19,7 @@ description: "Inner product spaces and Hilbert spaces with every structural theo
 
 ### 2.1 Inner Product Spaces
 
-An **inner product space** is a vector space $H$ with an inner product
+An **inner product space** is a [vector space](/glossary/) $H$ with an inner product
 $\langle \cdot, \cdot \rangle : H \times H \to \mathbb{C}$ satisfying:
 
 1. $\langle x, x\rangle \geq 0$ with equality iff $x = 0$.
@@ -28,7 +28,7 @@ $\langle \cdot, \cdot \rangle : H \times H \to \mathbb{C}$ satisfying:
 
 Every inner product induces a norm: $\|x\| = \sqrt{\langle x, x\rangle}$. That this really is a
 norm follows from the properties below: homogeneity is immediate from axiom 3, and the triangle
-inequality is Cauchy--Schwarz (Theorem 2.4):
+[inequality](/glossary/) is Cauchy--Schwarz (Theorem 2.4):
 
 $$
 \|x + y\|^2 = \|x\|^2 + \langle x, y \rangle + \langle y, x \rangle + \|y\|^2 \leq \|x\|^2 + 2\|x\|\|y\| + \|y\|^2 = (\|x\| + \|y\|)^2.
@@ -147,7 +147,7 @@ $$
 $$
 
 The right side tends to $0$ as $n, k \to \infty$, so $(m_n)$ is Cauchy. Since $H$ is complete and
-$M$ is closed, $m_n \to y \in M$. By continuity of the norm, $\|x - y\| = d$.
+$M$ is closed, $m_n \to y \in M$. By [continuity](/glossary/) of the norm, $\|x - y\| = d$.
 
 *Orthogonality.* For $m \in M$ and $\lambda \in \mathbb{C}$, the point $y + \lambda m \in M$, so
 
@@ -198,7 +198,7 @@ where $\|s\|^2 = \langle s, s \rangle = \sum_{i,j} \langle x, e_i \rangle \overl
 by orthonormality. $\blacksquare$
 
 **Theorem 2.8.** A Hilbert space is separable if and only if it admits a countable orthonormal
-basis.
+[basis](/glossary/).
 
 **Proof.** *($\Leftarrow$)* If ${e_n}$ is a countable orthonormal basis in the sense that
 $\overline{\operatorname{span}}{e_n} = H$, then the set of finite linear combinations with
@@ -228,7 +228,7 @@ By Bessel, $\sum_{n=1}^{\infty} |\langle x, e_n \rangle|^2 \leq \|x\|^2$, so the
 sums of squared coefficients are bounded and converge to some $\ell \leq \|x\|^2$.
 
 It remains to show $\|x - s_N\| \to 0$; then $(*)$ with $N \to \infty$ gives Parseval's identity
-$\|x\|^2 = \ell$ and convergence of $s_N$ to $x$ at once. Suppose not; then some $\varepsilon > 0$
+$\|x\|^2 = \ell$ and [convergence](/glossary/) of $s_N$ to $x$ at once. Suppose not; then some $\varepsilon > 0$
 and a subsequence have $\|x - s_{N_k}\| \geq \varepsilon$. But ${e_n}$ is an orthonormal
 *basis*: $\overline{\operatorname{span}}{e_n} = H$, so there is $v \in \operatorname{span}{e_1, \dots, e_M}$
 with $\|x - v\| < \varepsilon/2$. Choose $N_k > M$. The key property of the Fourier partial sum:
@@ -290,7 +290,7 @@ structural price of the isomorphism. $\blacksquare$
 
 | Structure        | Axioms added                           | Completeness? |
 | ---------------- | -------------------------------------- | ------------- |
-| Inner product space | Vector space + inner product           | Not required  |
+| Inner product space | [Vector](/glossary/) space + inner product           | Not required  |
 | Hilbert space    | Inner product space + completeness     | Yes           |
 | Banach space     | Normed vector space + completeness     | Norm may not come from inner product |
 
@@ -313,13 +313,13 @@ product.
 
 ## Intuition
 
-Inner product spaces generalise the dot product to abstract vector spaces, enabling notions of angle and orthogonality. An inner product measures how aligned two vectors are, with zero indicating perpendicularity. The Cauchy-Schwarz inequality bounds this alignment, and the parallelogram law characterises exactly which norms arise from inner products. Hilbert spaces are complete inner product spaces, and the Riesz representation theorem guarantees that every continuous linear functional on a Hilbert space is itself given by an inner product. This self-referential structure, where a space is isometrically isomorphic to its dual, is what makes Hilbert spaces the natural home for quantum states, Fourier series, and least-squares approximation.
+Inner product spaces generalise the dot product to abstract vector spaces, enabling notions of angle and orthogonality. An inner product measures how aligned two vectors are, with zero indicating perpendicularity. The Cauchy-Schwarz inequality bounds this alignment, and the parallelogram law characterises exactly which norms arise from inner products. Hilbert spaces are complete inner product spaces, and the Riesz representation theorem guarantees that every continuous linear functional on a Hilbert space is itself given by an inner product. This self-referential structure, where a space is isometrically isomorphic to its dual, is what makes Hilbert spaces the natural home for quantum states, Fourier [series](/glossary/), and least-squares approximation.
 
 ### 2.7 Common Pitfalls
 
-- **Assuming every Cauchy sequence converges in an inner product space.** Completeness is an extra
+- **Assuming every [Cauchy sequence](/glossary/) converges in an inner product space.** Completeness is an extra
   requirement. For example, $C([0,1])$ with the $L^2$ inner product is not complete.
-- **Confusing orthogonality with linear independence.** Orthogonal vectors are always linearly
+- **Confusing orthogonality with [linear independence](/glossary/).** Orthogonal vectors are always linearly
   independent, but linearly independent vectors need not be orthogonal.
 - **Forgetting that $M^\perp$ is closed even when $M$ is not.** The orthogonal complement is always
   a closed subspace, regardless of whether $M$ itself is closed.
@@ -329,7 +329,7 @@ Inner product spaces generalise the dot product to abstract vector spaces, enabl
 ### 2.8 Applications
 
 - **Quantum mechanics:** States are vectors in a Hilbert space; observables are self-adjoint
-  operators; inner products give probability amplitudes.
+  operators; inner products give [probability](/glossary/) amplitudes.
 - **Signal processing:** $L^2(\mathbb{R})$ is the space of finite-energy signals; orthonormal bases
   (Fourier, wavelet) enable efficient compression and denoising.
 - **Machine learning:** Kernel methods map data into a reproducing kernel Hilbert space (RKHS) where
@@ -349,7 +349,7 @@ a basis) is the statement of the Fourier series convergence theorem. $\blacksqua
 **Problem 2.** Let $M = {f \in L^2([0,1]) : \int_0^1 f(x)\,dx = 0}$. Find $M^\perp$.
 
 **Solution.** $M^\perp = \{g \in L^2([0,1]) : \langle f,g\rangle = 0 \text{ for all } f \in M\}$.
-The constant function $h(x) = c$ satisfies $\langle f, h\rangle = c\int_0^1 f = 0$ for all $f \in M$.
+The constant [function](/glossary/) $h(x) = c$ satisfies $\langle f, h\rangle = c\int_0^1 f = 0$ for all $f \in M$.
 Conversely, if $g \in M^\perp$, write $g = \bar{g} + c$ where $\bar{g} \in M$ and $c = \int_0^1 g$.
 Then $0 = \langle \bar{g}, g\rangle = \|\bar{g}\|^2 + c\int \bar{g} = \|\bar{g}\|^2$, so $\bar{g}=0$
 and $g$ is constant. Hence $M^\perp$ is the 1-dimensional space of constant functions. $\blacksquare$

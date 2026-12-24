@@ -21,7 +21,7 @@ description: "The singular value decomposition: existence, its relationship to e
 
 Attempt these from memory *before* reading.
 
-- State the SVD of a matrix $A$. What are the shapes of the three factors?
+- State the SVD of a [matrix](/glossary/) $A$. What are the shapes of the three factors?
 - Does every matrix have one? What about a non-square matrix?
 - How are the singular values related to the eigenvalues of $A^TA$?
 - State the Eckart-Young theorem.
@@ -51,7 +51,7 @@ geometric question rather than an algebraic one.
 
 **The geometric picture is the best way in.** Every linear map does three
 things, in this order: rotate, scale along the axes, rotate again. That is all
-the SVD says. The columns of $V$ are the directions in the domain that get
+the SVD says. The columns of $V$ are the directions in the [domain](/glossary/) that get
 mapped to the directions of $U$ in the codomain, and $\Sigma$ says how much
 each is stretched.
 
@@ -62,9 +62,9 @@ is the whole relationship to section 5: the SVD is the spectral theorem applied
 to $A^TA$, written so that it says something about $A$.
 
 **What it buys you.** The Eckart-Young theorem says that truncating the SVD to
-the largest $k$ singular values gives the *best* rank-$k$ approximation, in the
+the largest $k$ singular values gives the *best* [rank](/glossary/)-$k$ approximation, in the
 least-squares sense -- not a good approximation, the best one. That single
-theorem is the basis of data compression, principal component analysis, noise
+theorem is the [basis](/glossary/) of data compression, principal component analysis, noise
 reduction and recommender systems, and it is why the SVD is the most useful
 theorem in applied linear algebra.
 
@@ -99,7 +99,7 @@ $$
 $$
 
 Extend $\{\mathbf{u}_1, \ldots, \mathbf{u}_r\}$ to an orthonormal basis of $\mathbb{R}^m$ to form
-$U$. Then for any vector $\mathbf{x} \in \mathbb{R}^n$:
+$U$. Then for any [vector](/glossary/) $\mathbf{x} \in \mathbb{R}^n$:
 
 $$
 A\mathbf{x} = A\left(\sum_{i=1}^{n} (\mathbf{v}_i^T \mathbf{x})\mathbf{v}_i\right) = \sum_{i=1}^{n} (\mathbf{v}_i^T \mathbf{x}) A\mathbf{v}_i = \sum_{i=1}^{r} \sigma_i (\mathbf{v}_i^T \mathbf{x}) \mathbf{u}_i = U \Sigma V^T \mathbf{x}
@@ -118,7 +118,7 @@ $$
 AA^T \mathbf{u}_i = \frac{A(A^T A)\mathbf{v}_i}{\sigma_i} = \frac{\sigma_i^2 A\mathbf{v}_i}{\sigma_i} = \sigma_i^2 \mathbf{u}_i
 $$
 
-So $\mathbf{u}_i$ is an eigenvector of $AA^T$ with eigenvalue $\sigma_i^2$. The non-zero eigenvalues
+So $\mathbf{u}_i$ is an [eigenvector](/glossary/) of $AA^T$ with [eigenvalue](/glossary/) $\sigma_i^2$. The non-zero eigenvalues
 of $A^T A$ and $AA^T$ coincide (since if $A^T A \mathbf{v} = \lambda \mathbf{v}$ with
 $\lambda \neq 0$ Then $AA^T(A\mathbf{v}) = A(A^T A \mathbf{v}) = \lambda(A\mathbf{v})$ and
 $A\mathbf{v} \neq \mathbf{0}$). $\blacksquare$
@@ -131,7 +131,7 @@ $\sqrt{\lambda_i^2} = |\lambda_i|$. $\blacksquare$
 
 ### 8.3 Geometric Interpretation
 
-The SVD decomposes the linear transformation $T : \mathbb{R}^n \to \mathbb{R}^m$ into three steps:
+The SVD decomposes the [linear transformation](/glossary/) $T : \mathbb{R}^n \to \mathbb{R}^m$ into three steps:
 
 1. $V^T$ rotates (or reflects) $\mathbb{R}^n$ into a coordinate system aligned with the right
    singular vectors.
@@ -159,7 +159,7 @@ $$
 $$
 
 _Proof (Frobenius norm)._ Any rank-$k$ matrix $B$ can be written in terms of an orthonormal basis of
-its column space. Let $W \in \mathcal{M}_{n \times k}(\mathbb{R})$ have orthonormal columns spanning
+its [column space](/glossary/). Let $W \in \mathcal{M}_{n \times k}(\mathbb{R})$ have orthonormal columns spanning
 the column space of $B$. Then $B = CW^T$ for some $C$ And:
 
 $$
@@ -327,7 +327,7 @@ $\det(A^T A) = 2(2) - 1(2) - 1(-1) = 4 - 2 + 1 = 3$.
 
 $\sum$ of principal $2 \times 2$ minors $= (2-1) + (4-1) + (2-0) = 1 + 3 + 2 = 6$.
 
-Characteristic polynomial: $\lambda^3 - 5\lambda^2 + 6\lambda - 3 = 0$.
+Characteristic [polynomial](/glossary/): $\lambda^3 - 5\lambda^2 + 6\lambda - 3 = 0$.
 
 Testing $\lambda = 1$: $1 - 5 + 6 - 3 = -1 \neq 0$. Testing $\lambda = 3$:
 $27 - 45 + 18 - 3 = -3 \neq 0$.
@@ -400,7 +400,7 @@ Think of the SVD as finding the "natural coordinate system" for a transformation
 | Only square matrices have an SVD | no | every $m \times n$ matrix has one, and that is the whole point |
 | The singular values are distinct | no | repeated singular values are common and make the factors $U$ and $V$ non-unique |
 | The SVD is unique | no | $\Sigma$ is unique up to ordering, but $U$ and $V$ are not unique when singular values coincide |
-| Zero singular values mean the matrix is useless | no | they tell you the rank, and the corresponding right singular vectors span the null space -- which is what you want when solving $Ax = 0$ |
+| Zero singular values [mean](/glossary/) the matrix is useless | no | they tell you the rank, and the corresponding right singular vectors span the [null space](/glossary/) -- which is what you want when solving $Ax = 0$ |
 | A large condition number means the answer is wrong | no | it means the answer may be *sensitive*; the computed solution can still be accurate if the data is exact |
 | Truncating the SVD loses information | yes, and that is the point | the rank-$k$ truncation is the closest rank-$k$ matrix there is, so what is lost is the part that is least well determined |
 | The pseudoinverse is computed by inverting $A$ | no | it is computed from the SVD by inverting the non-zero singular values, which works when $A$ is not invertible at all |
@@ -453,7 +453,7 @@ Equations](/2-linear-algebra/systems-of-linear-equations/), [Real Analysis](http
    small singular values do to it.
 4. (Optimisation.) Principal component analysis centres a data matrix and takes
    its SVD. Show that the leading right singular vectors maximise the projected
-   variance, which is why PCA is an optimisation problem rather than a
+   [variance](/glossary/), which is why PCA is an optimisation problem rather than a
    definition.
 5. (Numerical analysis.) A matrix with condition number $10^{16}$ cannot be
    reliably inverted in double precision. Explain what that number means in

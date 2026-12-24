@@ -187,7 +187,7 @@ BITOP AND result:week user:1001:logins user:1002:logins
 
 ### HyperLogLog
 
-Probabilistic cardinality estimation with 0.81% standard error, using only 12KB:
+Probabilistic [cardinality](/glossary/) estimation with 0.81% standard error, using only 12KB:
 
 ```bash
 PFADD pageviews:2024-01-15 "user1" "user2" "user3" "user1"
@@ -266,7 +266,7 @@ Large.
 
 ### AOF (Append Only File)
 
-AOF logs every write command to a file, providing better durability than RDB:
+AOF logs every write command to a file, providing better [durability](/glossary/) than RDB:
 
 ```conf
 # redis.conf
@@ -305,7 +305,7 @@ The AOF file starts with an RDB snapshot (fast loading) followed by AOF incremen
 | File size      | Compact              | Grows over time            | Compact + small tail |
 | Recovery speed | Fast (binary load)   | Slow (replay commands)     | Fast                 |
 | Write overhead | Fork during snapshot | Every write logged         | Moderate             |
-| Best for       | Backup, replication  | Maximum durability         | General purpose      |
+| Best for       | [Backup](/glossary/), [replication](/glossary/)  | Maximum durability         | General purpose      |
 
 </div>
 
@@ -386,7 +386,7 @@ Master address.
 
 ## Redis Cluster
 
-Redis Cluster provides horizontal partitioning (sharding) across multiple nodes:
+Redis Cluster provides horizontal partitioning ([sharding](/glossary/)) across multiple nodes:
 
 ### Hash Slots
 
@@ -426,7 +426,7 @@ MGET user:1001:profile user:1001:settings      # ERROR: keys in different slots
 
 Cluster nodes communicate via a gossip protocol on port `port + 10000`. Each node periodically pings
 A few random nodes and exchanges cluster state information (node status, slot mapping, config
-Epoch). This allows the cluster to detect failures and trigger failover without a centralized
+Epoch). This allows the cluster to detect failures and [trigger](/glossary/) failover without a centralized
 Coordinator.
 
 ### Resharding
@@ -554,8 +554,8 @@ EXEC
 ### Transaction Limitations
 
 - All commands are queued and executed sequentially after `EXEC`
-- No conditional logic inside a transaction
-- `WATCH` provides optimistic locking but requires retry on conflict
+- No conditional logic inside a [transaction](/glossary/)
+- `WATCH` provides [optimistic locking](/glossary/) but requires retry on conflict
 - Transactions are not rolled back on errors within `EXEC` (partial execution)
 
 ## Lua Scripting
@@ -917,7 +917,7 @@ redis-cli -c -p 7000 CLUSTER GETKEYSINSLOT 0 10
 | Maximum keys            | 2^34           | Use sharding across clusters          |
 | Minimum master nodes    | 3              | Required for quorum                   |
 | Multi-key operations    | Same slot only | Use hash tags `{key}`                 |
-| Database count          | 1 (database 0) | Use key prefixes for namespaces       |
+| [Database](/glossary/) count          | 1 (database 0) | Use key prefixes for namespaces       |
 | SELECT in Lua scripts   | Not supported  | Use `redis.call()` for reads          |
 | Pipelining across slots | Not supported  | Pipeline to the correct node directly |
 
@@ -1037,8 +1037,8 @@ redis-cli MEMORY STATS  # Per-allocator stats
 
 ## Cross-References
 
-- [NoSQL Databases](/05-nosql/nosql/) - How Redis fits within the broader NoSQL ecosystem and key-value store category
-- [PostgreSQL Advanced](/05-nosql/postgresql-advanced/) - Comparison of Redis caching with PostgreSQL's pgBouncer connection pooling
+- [NoSQL Databases](/05-nosql/nosql/) - How Redis fits within the broader NoSQL ecosystem and [key-value store](/glossary/) category
+- [PostgreSQL Advanced](/05-nosql/postgresql-advanced/) - Comparison of Redis caching with PostgreSQL's pgBouncer [connection pooling](/glossary/)
 - [Transactions and Concurrency](/04-transactions/transactions/) - How Redis transactions differ from traditional ACID database transactions
 
 ## Worked Examples

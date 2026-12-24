@@ -39,7 +39,7 @@ means "read off an eigenvalue and its weight" and the probabilities in the Born
 rule have somewhere to live.
 
 Physics is not finite-dimensional. The position operator $\hat{x} = x$ and the
-momentum operator $\hat{p} = -i\hbar\,\mathrm{d}/\mathrm{d}x$ are defined on
+[momentum](/glossary/) operator $\hat{p} = -i\hbar\,\mathrm{d}/\mathrm{d}x$ are defined on
 *functions*, and the set of functions on which a differential operator is
 defined is not incidental -- it is part of the operator. Changing the domain
 changes the operator, and can change whether it has real eigenvalues at all.
@@ -137,7 +137,7 @@ $$
 \sigma_A \sigma_B \geq \frac{1}{2}|\langle[\hat{A}, \hat{B}]\rangle|
 $$
 
-**Corollary 4.4 (Heisenberg Uncertainty Principle).** $\sigma_x \sigma_p \geq \hbar/2$.
+**Corollary 4.4 ([Heisenberg Uncertainty Principle](/glossary/)).** $\sigma_x \sigma_p \geq \hbar/2$.
 
 _Proof._ This follows from the generalised uncertainty principle with $[\hat{x}, \hat{p}] = i\hbar$:
 
@@ -394,7 +394,7 @@ Theory](https://mathematics.wyattau.com/12-graduate-analysis/spectral-theory-of-
 
 - **[Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/)**: The postulates establish that observables are represented by Hermitian operators.
 - **[Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/)**: Wave functions are the state vectors that operators act upon to extract physical information.
-- **[Spin](/5-quantum-mechanics/spin/)**: Spin operators illustrate the algebraic properties of angular momentum in quantum mechanics.
+- **[Spin](/5-quantum-mechanics/spin/)**: Spin operators illustrate the algebraic properties of [angular momentum](/glossary/) in quantum mechanics.
 
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/)
 - [Hilbert Spaces](https://mathematics.wyattau.com/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/)

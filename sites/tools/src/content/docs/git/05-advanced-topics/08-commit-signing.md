@@ -17,7 +17,7 @@ description: "Commit signing uses cryptographic signatures to prove that a commi
 
 ## Intuition
 
-Commit signing cryptographically proves who authored a commit by attaching a digital signature that covers the entire commit content. Without signing, Git's author fields are just text that anyone can forge. GPG and SSH keys provide the cryptographic foundation, and platforms like GitHub display a verified badge when signatures validate. This creates a chain of trust from the developer's private key to the commit, making it tamper-evident. Signing is one layer of defence-in-depth, not a complete security solution on its own.
+[Commit](/glossary/) signing cryptographically proves who authored a commit by attaching a digital signature that covers the entire commit content. Without signing, Git's author fields are just text that anyone can forge. GPG and SSH keys provide the cryptographic foundation, and platforms like GitHub display a verified badge when signatures validate. This creates a chain of trust from the developer's private key to the commit, making it tamper-evident. Signing is one layer of defence-in-depth, not a complete security solution on its own.
 
 ## Why Sign Commits
 
@@ -40,7 +40,7 @@ Cryptographic. But in an era of supply chain attacks, this design assumption is 
 
 - **Commit spoofing**: An attacker modifies a repository's history and sets author fields to match
   legitimate contributors, making malicious commits appear authentic.
-- **Man-in-the-middle**: An attacker intercepts a push and replaces commit objects with modified
+- **Man-in-the-middle**: An attacker intercepts a [push](/glossary/) and replaces commit objects with modified
   versions containing backdoors.
 - **Compromised mirror**: A mirror or fork is altered to include malicious commits attributed to
   real maintainers.
@@ -327,7 +327,7 @@ $ git verify-commit abc1234
 ### Rebasing Signed Commits
 
 Rebasing rewrites commit objects, new parent hashes mean new commit hashes. When
-`commit.gpgsign = true`Git automatically re-signs each rewritten commit during the rebase:
+`commit.gpgsign = true`Git automatically re-signs each rewritten commit during the [rebase](/glossary/):
 
 ```bash
 # Rebase with automatic re-signing
@@ -622,7 +622,7 @@ $ echo "test" | gpg --clearsign
 
 **Common causes**:
 
-1. **No terminal for passphrase input**, `gpg-agent` needs a terminal or pinentry program to prompt
+1. **No [terminal](/glossary/) for passphrase input**, `gpg-agent` needs a terminal or pinentry program to prompt
    for your passphrase. In CI/CD environments, there is no terminal.
 2. **`gpg-agent` not running**. The agent must be started before Git can use it.
 3. **`GPG_TTY` not set**. Git (and GPG) need to know which terminal to use for pinentry.
@@ -873,9 +873,9 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- Git fundamentals (add, commit, push, pull)
+- Git fundamentals (add, commit, push, [pull](/glossary/))
 - branching and merging strategies
-- resolving merge conflicts
+- resolving [merge](/glossary/) conflicts
 - rebasing and cherry-picking
 - Git workflows (GitFlow, trunk-based)
 
@@ -895,8 +895,8 @@ implementation, and key applications.
 ## Cross-References
 
 - [Hooks](/git/05-advanced-topics/hooks/) can be configured to enforce commit signing policies automatically before accepting commits.
-- [Branching](/git/03-branching-and-merging/branching/) shows how signed commits maintain integrity across branch operations and merges.
-- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) explains how signed commits are verified during push and pull operations with remote repositories.
+- [Branching](/git/03-branching-and-merging/branching/) shows how signed commits maintain integrity across [branch](/glossary/) operations and merges.
+- [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) explains how signed commits are verified during push and pull operations with [remote](/glossary/) repositories.
 
 ## Related in this track
 

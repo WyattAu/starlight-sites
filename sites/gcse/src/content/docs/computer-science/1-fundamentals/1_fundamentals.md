@@ -30,7 +30,7 @@ Computers store everything as **binary (base 2)**, sequences of 0s and 1s. The k
 
 ## Data Representation
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 1
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 1
 >
 ## 1. Binary
 

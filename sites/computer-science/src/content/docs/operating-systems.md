@@ -26,7 +26,7 @@ categories:
 
 **Why it matters:** Understanding operating systems explains why your computer slows down with too many tabs, how virtual memory extends your RAM, and why processes can't just access any memory address. It's the foundation for systems programming, security, and DevOps.
 
-**The key insight:** The OS creates the illusion of infinite, safe, organised resources through layers of abstraction, virtual memory, process scheduling, and file systems all hide hardware complexity behind clean interfaces.
+**The key insight:** The OS creates the illusion of infinite, safe, organised resources through layers of [abstraction](/glossary/), virtual memory, process scheduling, and file systems all hide hardware [complexity](/glossary/) behind clean interfaces.
 
 ## 1. Introduction to Operating Systems
 
@@ -41,14 +41,14 @@ application programs. It serves as an intermediary between users and the underly
 - **Memory management:** Allocate and protect memory; implement virtual memory.
 - **File system management:** Organise, store, retrieve, and protect data.
 - **I/O management:** Control and mediate access to I/O devices.
-- **Protection and security:** Enforce access controls and resource isolation.
+- **Protection and security:** Enforce access controls and resource [isolation](/glossary/).
 
 ### 1.2 Kernel Architectures
 
-**Monolithic Kernel.** All OS services (file system, device drivers, network stack, scheduler) run
+**Monolithic Kernel.** All OS services (file system, device drivers, network [stack](/glossary/), scheduler) run
 In a single address space in kernel mode. Examples: Linux, FreeBSD.
 
-- _Advantage:_ Low overhead from function-call latency.
+- _Advantage:_ Low overhead from function-call [latency](/glossary/).
 - _Disadvantage:_ A bug in any component can crash the entire system.
 
 **Microkernel.** Only essential services (IPC, scheduling, basic memory management) run in kernel
@@ -63,7 +63,7 @@ a pure monolith. Examples: Windows NT, macOS XNU.
 
 ### 1.3 System Calls
 
-System calls provide the interface between user-mode applications and kernel-mode OS services. They
+System calls provide the [interface](/glossary/) between user-mode applications and kernel-mode OS services. They
 are invoked via software interrupts (e.g., `syscall` on x86-64, `svc` on ARM).
 
 **Categories:**
@@ -103,7 +103,7 @@ A **process** is an instance of a program in execution. The OS maintains a **pro
 | Memory limits   | Base/limit registers or page table pointer |
 | Open files      | List of open file descriptors              |
 | I/O status      | I/O devices allocated and their status     |
-| Scheduling info | Priority, scheduling queue, CPU usage      |
+| Scheduling info | Priority, scheduling [queue](/glossary/), CPU usage      |
 
 </div>
 
@@ -186,7 +186,7 @@ Risk of **starvation**; solved by **aging** (gradually increase priority of wait
 
 **Multilevel Feedback Queue (MLFQ).** Partition the ready queue into multiple priority levels.
 Processes that use too much CPU are demoted; processes that wait are promoted. The most general and
-Widely used approach. Linux CFS uses a variant with red-black trees keyed on virtual runtime.
+Widely used approach. Linux CFS uses a variant with red-black trees keyed on virtual [runtime](/glossary/).
 
 **Theorem 2.1.** SJF gives the minimum average waiting time for a given set of processes.
 
@@ -688,7 +688,7 @@ Eliminate one of the four Coffman conditions:
 
 ### 4.3 Deadlock Avoidance: Banker's Algorithm
 
-The **Banker's algorithm** avoids deadlock by checking whether granting a request leads to a safe
+The **Banker's [algorithm](/glossary/)** avoids deadlock by checking whether granting a request leads to a safe
 State.
 
 **Definitions:**
@@ -931,7 +931,7 @@ Overhead but makes searching for a specific virtual page expensive; solved by ha
 
 ### 5.3 Segmentation
 
-Segments divide the address space into logical units (code, data, stack, heap). Each segment has a
+Segments divide the address space into logical units (code, data, stack, [heap](/glossary/)). Each segment has a
 **base** and **limit**:
 
 $$
@@ -1013,7 +1013,7 @@ critical.
 
 ### 5.6 Translation Lookaside Buffer (TLB)
 
-A **TLB** is a hardware cache of recently used page table entries, avoiding an extra memory access
+A **TLB** is a hardware [cache](/glossary/) of recently used page table entries, avoiding an extra memory access
 per translation.
 
 $$
@@ -1289,7 +1289,7 @@ A **file** is a named collection of related data on secondary storage.
 
 - **Sequential access:** Read bytes in order (tapes, log-structured files).
 - **Direct (random) access:** Read/write at arbitrary offsets (disks).
-- **Indexed access:** Access via an index structure (B-trees, hash tables).
+- **Indexed access:** Access via an [index](/glossary/) structure (B-trees, hash tables).
 
 ### 6.2 File Allocation Methods
 
@@ -1307,7 +1307,7 @@ The starting block and the end block (or a count).
 - _Disadvantage:_ No direct access (must follow pointers); pointer overhead per block; reliability
   (a broken pointer loses the rest of the file).
 
-**Indexed allocation.** The directory entry points to an **index block** that contains an array of
+**Indexed allocation.** The directory entry points to an **index block** that contains an [array](/glossary/) of
 Pointers to data blocks. Supports direct access without external fragmentation.
 
 - _Advantage:_ Direct access; no external fragmentation.
@@ -1349,7 +1349,7 @@ _Indexed:_ Index block at position 0. Index block contains pointers to data bloc
 | ------------- | -------------------------------------------- |
 | Single-level  | All files in one directory                   |
 | Two-level     | Separate directory per user                  |
-| Tree          | Hierarchical tree with subdirectories        |
+| [Tree](/glossary/)          | Hierarchical tree with subdirectories        |
 | Acyclic graph | Tree with shared subdirectories (hard links) |
 | General graph | Allows cycles; requires garbage collection   |
 
@@ -1368,7 +1368,7 @@ Count reaches zero).
 
 ### 6.4 Inode-Based File Systems
 
-An **inode** (index node) stores metadata about a file (but not the file name, which is in the
+An **inode** (index [node](/glossary/)) stores metadata about a file (but not the file name, which is in the
 Directory entry):
 
 <div class="table-wrap">
@@ -1401,7 +1401,7 @@ $48\;\mathrm{KiB} + 4\;\mathrm{MiB} + 4\;\mathrm{GiB} + 4\;\mathrm{TiB} \approx 
 Inodes, lost blocks, incorrect free block count).
 
 **Journaling.** Before modifying the file system, write a description of the modifications to a
-Dedicated **journal**. After a crash, replay the journal to restore consistency.
+Dedicated **journal**. After a crash, replay the journal to restore [consistency](/glossary/).
 
 **Journaling modes (ext4):**
 
@@ -1481,7 +1481,7 @@ of Magnitude higher than RAID 5.
 ### 6.6 FUSE
 
 **FUSE (Filesystem in Userspace)** allows non-privileged users to create file systems without
-Modifying the kernel. The FUSE kernel module routes VFS operations to a user-space daemon.
+Modifying the kernel. The FUSE kernel [module](/glossary/) routes VFS operations to a user-space daemon.
 
 **Workflow:**
 
@@ -1501,7 +1501,7 @@ Modifying the kernel. The FUSE kernel module routes VFS operations to a user-spa
 | Method      | Description                                             |
 | ----------- | ------------------------------------------------------- |
 | Bitmap      | One bit per block; 1 = free, 0 = used. Simple and fast. |
-| Linked list | Free blocks linked together. Slow to traverse.          |
+| [Linked list](/glossary/) | Free blocks linked together. Slow to traverse.          |
 | Grouping    | First free block stores addresses of $n$ free blocks.   |
 | Counting    | Track contiguous free blocks as (start, count) pairs.   |
 
@@ -1778,10 +1778,10 @@ Libraries, and executable code in each process invocation.
 Never both. A buffer overflow that injects shellcode into a writable data region cannot execute it.
 
 - Hardware support: the NX (No-eXecute) bit in page table entries.
-- Compiler support: `-Wl,-z,noexecstack` (GNU ld).
+- [Compiler](/glossary/) support: `-Wl,-z,noexecstack` (GNU ld).
 
 **Control Flow Integrity (CFI).** Verifies that indirect branches (function pointers, returns) jump
-Only to valid targets. Forward-edge CFI checks call targets; backward-edge CFI checks return
+Only to valid targets. Forward-[edge](/glossary/) CFI checks call targets; backward-edge CFI checks return
 Addresses using shadow stacks.
 
 - Implemented in LLVM via `-fsanitize=cfi`.
@@ -2011,7 +2011,7 @@ Without `empty` and `full` semaphores, the producer must busy-wait or use condit
 Semaphores provide **blocking** semantics: the producer blocks on `empty` when the buffer is full
 and is automatically woken when a consumer signals `empty`. Using only `mutex` either causes
 Busy-waiting (wasting CPU cycles) or requires the programmer to correctly implement the Wait/signal
-protocol, which is exactly what semaphores encapsulate.
+[protocol](/glossary/), which is exactly what semaphores encapsulate.
 
 </details>
 
@@ -2354,7 +2354,7 @@ by the overflow would fail the CFI check.
 2. Confusing an algorithm with a program. An algorithm is a step-by-step procedure, not its
    implementation in code.
 
-3. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+3. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in [data structure](/glossary/)
    applications.
 
 4. Mixing up Big O, Big $\Omega$, and Big $\Theta$ notation. Big O is an upper bound, not

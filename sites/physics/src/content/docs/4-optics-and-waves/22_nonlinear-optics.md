@@ -19,7 +19,7 @@ description: "When the electric field is strong (e.g., laser), the polarisation 
 
 ### 18.1 Nonlinear Polarisation
 
-When the electric field is strong (e.g., laser), the polarisation develops nonlinear terms:
+When the [electric field](/glossary/) is strong (e.g., laser), the polarisation develops nonlinear terms:
 
 $$
 P = \varepsilon_0(\chi^{(1)}E + \chi^{(2)}E^2 + \chi^{(3)}E^3 + \cdots)
@@ -39,7 +39,7 @@ $$
 Where $d_{\text{eff} = \chi^{(2)}/2}$ is the effective nonlinear coefficient and
 $\Delta k = k_{2\omega} - 2k_\omega$ is the phase mismatch.
 
-**Phase matching:** Maximum conversion occurs when $\Delta k = 0$ (momentum conservation).
+**Phase matching:** Maximum conversion occurs when $\Delta k = 0$ ([momentum](/glossary/) conservation).
 Techniques:
 
 - **Birefringent phase matching:** Exploit the different refractive indices for ordinary and
@@ -58,7 +58,7 @@ Techniques:
 | Pockels effect             | $\chi^{(2)}$ | Linear electro-optic effect ($\Delta n \propto E$)       |
 | Optical Kerr effect        | $\chi^{(3)}$ | $n = n_0 + n_2 I$ (intensity-dependent refractive index) |
 | Self-focusing              | $\chi^{(3)}$ | Beam collapses when $P > P_{\text{cr}}$                  |
-| Two-photon absorption      | $\chi^{(3)}$ | Simultaneous absorption of two photons                   |
+| Two-[photon](/glossary/) absorption      | $\chi^{(3)}$ | Simultaneous absorption of two photons                   |
 | Stimulated Raman/Brillouin | $\chi^{(3)}$ | Inelastic scattering amplification                       |
 
 </div>
@@ -120,7 +120,7 @@ $$
 1. **Phase matching is essential:** Without phase matching, the second-harmonic signal oscillates with crystal length, with the maximum efficiency at the coherence length $\ell_c = \pi/\Delta k$. Beyond $\ell_c$, back-conversion reduces the output.
 2. **$\chi^{(2)}$ requires non-centrosymmetry:** In centrosymmetric media, all even-order nonlinearities vanish. Do not attempt SHG in glasses or cubic crystals like silicon without symmetry-breaking interfaces.
 3. **Kerr effect saturates at high intensity:** The simple relation $n = n_0 + n_2 I$ holds only for $I \ll I_{\text{sat}}$. At very high intensities, saturation, multiphoton absorption, and plasma generation modify the response.
-4. **Group velocity mismatch:** For ultrashort pulses, the difference in group velocities between $\omega$ and $2\omega$ limits the interaction length. The walk-off length $L_{\text{walk-off}} = \tau_p / |v_g^{-1}(\omega) - v_g^{-1}(2\omega)|$ must exceed the crystal length.
+4. **Group [velocity](/glossary/) mismatch:** For ultrashort pulses, the difference in group velocities between $\omega$ and $2\omega$ limits the interaction length. The walk-off length $L_{\text{walk-off}} = \tau_p / |v_g^{-1}(\omega) - v_g^{-1}(2\omega)|$ must exceed the crystal length.
 
 ### Applications
 

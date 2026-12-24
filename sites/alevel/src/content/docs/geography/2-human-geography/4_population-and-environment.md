@@ -111,7 +111,7 @@ global challenges such as climate change, food insecurity, and environmental deg
 **Birth rate drivers:**
 
 - **Economic development**: Higher incomes are associated with lower fertility (cost of raising
-  children, opportunity cost of women's time)
+  children, [opportunity cost](/glossary/) of women's time)
 - **Education**: Female education is the single strongest predictor of declining fertility,
   educated women marry later, have fewer children, and use contraception
 - **Contraception access**: Availability and acceptance of family planning methods

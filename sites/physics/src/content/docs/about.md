@@ -56,7 +56,7 @@ This site provides comprehensive study materials covering:
 ## How to Use These Notes
 
 1. **Start with fundamentals**, begin with the core topics before moving to advanced material
-2. **Work through examples**, every concept includes worked examples with step-by-step solutions
+2. **[Work](/glossary/) through examples**, every concept includes worked examples with step-by-step solutions
 3. **Test yourself**, use the practice problems and diagnostic tests to identify knowledge gaps
 4. **Cross-reference**, related topics on other sites in the Wyatt's Notes network provide additional perspectives
 

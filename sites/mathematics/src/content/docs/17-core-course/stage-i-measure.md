@@ -13,34 +13,34 @@ description: "The machinery of size: sigma-algebras built from the question of w
 }
 </script>
 
-**The Defect.** The Riemann integral (G8) integrates continuous
+**The Defect.** The Riemann [integral](/glossary/) (G8) integrates continuous
 functions well, and that is where its empire ends. Ask it to
-integrate the function that is $1$ on the rationals of $[0, 1]$ and
+integrate the [function](/glossary/) that is $1$ on the rationals of $[0, 1]$ and
 $0$ on the irrationals, and it refuses: every interval, however
 small, contains both kinds of point, so no lower sum climbs above
 zero and no upper sum drops below one. Yet this function is as
 simple as functions come, and its integral *should* be the measure
 of the rationals times one. The naive conjecture: make the sums
 finer. The repair is deeper: change what "the size of a set" means.
-Riemann chopped the *domain* into intervals; the new theory assigns
+Riemann chopped the *[domain](/glossary/)* into intervals; the new theory assigns
 a size to sets first (a measure), then integrates by weighing the
 function's level sets. The result integrates the unintegrable,
 converges under far weaker hypotheses, and becomes the language of
-probability.
+[probability](/glossary/).
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">Measure
 a set's size with a countably additive function on a sigma-algebra
 (the Borel sets come free from open sets); build the integral from
-simple functions as a supremum; the convergence ladder (almost
+simple functions as a supremum; the [convergence](/glossary/) ladder (almost
 everywhere, in measure, in L^p) replaces pointwise bookkeeping,
 Fubini says double integrals commute, Radon-Nikodym makes densities
-and therefore probability, and Fourier plus the limit laws close the
+and therefore probability, and Fourier plus the [limit](/glossary/) laws close the
 stage.</span>
 
 *The blur is deliberate: form your own reading of the page first, then
 click it.*
 
-**Scope.** Consumes Stage H (completeness, Baire, compactness) and
+**Scope.** Consumes Stage H (completeness, Baire, [compactness](/glossary/)) and
 Stage G (the Riemann integral it replaces, uniform convergence). The
 constructive centrepiece is Carathéodory's outer-measure argument
 (Section 2), proved in full; the monotone and dominated convergence
@@ -126,7 +126,7 @@ about Riemann, not about the function.
 Slot 4: measure the rationals by covering each rational point with an
 interval of length $arepsilon/2^{k}$; add the cover's total length.
 
-Slot 5: the Riemann theory asks about continuity points; the Lebesgue
+Slot 5: the Riemann theory asks about [continuity](/glossary/) points; the Lebesgue
 theory asks about the measure of the discontinuity set.
 
 </div>
@@ -197,9 +197,9 @@ from the test's definition (Problem 1 runs them). Intervals are
 measurable by direct computation, so all opens (countable unions of
 intervals) are measurable. Countable additivity is the deep half:
 for disjoint measurable $A_k$ and any $E$, the test applied in
-sequence telescopes $\lambda^*(E) \geq \sum_k \lambda^*(E \cap
+[sequence](/glossary/) telescopes $\lambda^*(E) \geq \sum_k \lambda^*(E \cap
 A_k) + \lambda^*(E \setminus \bigcup A_k)$, and applying the
-inequality with $E := \bigcup A_k$ and subadditivity the other way
+[inequality](/glossary/) with $E := \bigcup A_k$ and subadditivity the other way
 closes equality. $\blacksquare$
 
 *In words:* outer measure prices every set by the cheapest interval
@@ -214,7 +214,7 @@ The Borel sets pass the audit, and the intervals price honestly.
    and of $\mathbb{Q} \cap [0, 1]$.
 2. State Carathéodory's measurable-set test.
 3. Why do opens pass the audit?
-4. Name the two inequalities whose combination gives countable
+4. Name the two inequalities whose [combination](/glossary/) gives countable
    additivity.
 5. What does "the audit-free price is a real measure" say in
    symbols?
@@ -362,13 +362,13 @@ the value.
 
 ## 4. L^p Spaces: Norms and Completeness
 
-**Ponder 1 (attempt the exponent pairing).** The Hölder bound $\int |fg| \leq \|f\|_p \|g\|_q$ pairs the exponents $p$ and $q$. Attempt the bound on the model case $f = g = \mathbf{1}_{[0, 1/2]}$ in $L^2[0, 1]$: what relation between $p$ and $q$ makes the bound sharp, and what does the case $p = q$ remind you of?
+**Ponder 1 (attempt the [exponent](/glossary/) pairing).** The Hölder bound $\int |fg| \leq \|f\|_p \|g\|_q$ pairs the exponents $p$ and $q$. Attempt the bound on the model case $f = g = \mathbf{1}_{[0, 1/2]}$ in $L^2[0, 1]$: what relation between $p$ and $q$ makes the bound sharp, and what does the case $p = q$ remind you of?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The bound holds with equality exactly when $p = q = 2$: both sides give $1/2$. That case is Cauchy-Schwarz, and the general pairing $1/p + 1/q = 1$ is its generalisation; the proof's engine (Young's inequality $ab \leq a^p/p + b^q/q$) is the one-variable optimisation of Stage G.
+The bound holds with equality exactly when $p = q = 2$: both sides give $1/2$. That case is Cauchy-Schwarz, and the general pairing $1/p + 1/q = 1$ is its generalisation; the proof's engine (Young's inequality $ab \leq a^p/p + b^q/q$) is the one-[variable](/glossary/) optimisation of Stage G.
 
 </div>
 </details>
@@ -383,16 +383,16 @@ supremum.
 $L^p$ is a normed space.
 
 *Proof shape.* Hölder from Young's inequality $ab \leq a^p/p +
-b^q/q$ (one-variable calculus, Stage G's derivative minimisation);
+b^q/q$ (one-variable calculus, Stage G's [derivative](/glossary/) minimisation);
 Minkowski from Hölder applied to the split $(|f| + |g|)^p \leq
 |f|(|f| + |g|)^{p-1} + |g|(|f| + |g|)^{p-1}$. $\blacksquare$
 
 **Theorem (Riesz-Fischer).** $L^p$ is complete: every Cauchy
 sequence in $\| \cdot \|_p$ converges in $L^p$.
 
-*Proof shape.* From a Cauchy sequence extract a rapidly Cauchy
+*Proof shape.* From a [Cauchy sequence](/glossary/) extract a rapidly Cauchy
 subsequence ($\|f_{k+1} - f_k\|_p < 2^{-k}$); the monotone
-convergence theorem shows the series $\sum (f_{k+1} - f_k)$
+convergence theorem shows the [series](/glossary/) $\sum (f_{k+1} - f_k)$
 converges absolutely a.e., its sum is the limit, and domination by
 the geometric tail puts the whole sequence in $L^p$; completeness
 of the real line at each point does the pointwise assembly, the
@@ -400,7 +400,7 @@ same shape as 2B's function-space completeness with integrals in
 place of suprema. $\blacksquare$
 
 **The duality statement, declared.** For $1 < p < \infty$, every
-continuous linear functional on $L^p$ is integration against a
+continuous linear functional on $L^p$ is [integration](/glossary/) against a
 unique $L^q$ function: $(L^p)^* \cong L^q$. The proof needs the
 radon-nikodym theorem of Section 5 and uniform convexity tools; the
 course declares it with Stage M as payee, where it becomes the
@@ -411,7 +411,7 @@ first of the four pillars.
 1. (E) Why identify functions equal almost everywhere?
 2. (E) Formulate Hölder's inequality with the conjugate exponent, and say when equality holds.
 3. (M) Derive Minkowski from Hölder in one line.
-4. (M) What does rapidly Cauchy mean, and why extract it?
+4. (M) What does rapidly Cauchy [mean](/glossary/), and why extract it?
 5. (M) Formulate the duality theorem, and name which stage pays for it.
 6. (M) Compute $\|\mathbf{1}_{[0, 1]}\|_p$ for every $p$.
 7. (H) Prove $\|f\|_1 = 0$ implies $f = 0$ a.e.
@@ -558,7 +558,7 @@ proof first, and why should composing them recover the general case?
 
 Start with maps that change a single coordinate and pin the rest:
 their derivative matrices differ from the identity in one row, the
-Jacobian is then one partial derivative, and Stage G's
+Jacobian is then one [partial derivative](/glossary/), and Stage G's
 one-dimensional substitution theorem does all the real work, one
 slice at a time. Add the simple linear maps: rescaling one
 coordinate by a nonzero constant, swapping two coordinates. Every
@@ -592,10 +592,10 @@ $$
 coordinates are pinned -- distinct inputs give distinct outputs. The
 Jacobian collapses: rows $2$ through $n$ of $D\Phi$ are the pinned
 coordinate functionals $e_2^T, \ldots, e_n^T$, so expansion along
-that identity block leaves $D_1 u$ as the entire determinant. The
+that identity block leaves $D_1 u$ as the entire [determinant](/glossary/). The
 identity is sliced: Fubini cuts both sides along the first
 coordinate; on each slice Stage G's substitution theorem applies to
-the strictly monotone $C^1$ function $u$; the chain rule matches the
+the strictly monotone $C^1$ function $u$; the [chain rule](/glossary/) matches the
 substituted weight with $|D_1 u|$; Tonelli reassembles, needing
 nothing beyond nonnegativity of the pieces. $\blacksquare$
 
@@ -785,7 +785,7 @@ pins the sheet multiplicity at one: that is its entire role in the
 theorem. Specimen two, the wrap: run the polar angle over a doubled
 strip and every plane integral doubles, because each point of the
 plane is now covered by two parameter values. Specimen three, the
-collapsed rank: where $\det D\Phi = 0$, the slices stop being
+collapsed [rank](/glossary/): where $\det D\Phi = 0$, the slices stop being
 strictly monotone, Stage G's substitution loses its grip, and the
 image can drop a dimension entirely. The repair that tracks
 multiplicity honestly -- the area formula, counting folds with
@@ -818,7 +818,7 @@ weight -- is Stage J's payee.
 Slot 3: the integrand is nonnegative, so Tonelli runs on the disk
 exhaustion -- no absolute-convergence check appears anywhere.
 
-Slot 8: at a critical point the slices stop being strictly monotone,
+Slot 8: at a [critical point](/glossary/) the slices stop being strictly monotone,
 and the substitution engine loses its gear -- judge the proof route,
 not only the formula.
 
@@ -911,10 +911,10 @@ equivalent to $u$ and $v$ each measurable, because disks with
 rational centres and radii generate the plane's Borel sets and
 continuity composes with measurability.
 
-**The a.e. fundamental theorem of calculus.** Stage G's theorem
+**The a.e. [fundamental theorem of calculus](/glossary/).** Stage G's theorem
 runs: continuous integrand, then $F(x) = \int_a^x f\, dt$ has $F' =
 f$ at every point. The Lebesgue theory keeps the conclusion and
-drops the hypothesis. For $f \in L^1[a, b]$ the indefinite integral
+drops the hypothesis. For $f \in L^1[a, b]$ the [indefinite integral](/glossary/)
 $F$ is continuous, because $|F(x) - F(y)| \leq \int_y^x |f|\, dt$
 and intervals of small length carry small integrals uniformly (the
 absolute continuity of the integral, a dominated-convergence
@@ -924,7 +924,7 @@ $\frac{1}{2h} \int_{x-h}^{x+h} |f(t) - f(x)|\, dt$ tend to zero.
 The engine is the Hardy-Littlewood maximal inequality (weak type,
 via the rising sun lemma); the course states the theorem here and
 books the engine to Stage M, the same ledger as duality. The gain
-over the Riemann-stage version is structural: differentiation and
+over the Riemann-stage version is structural: [differentiation](/glossary/) and
 integration are inverse operations on all of $L^1$, not merely on
 the continuous functions.
 
@@ -963,7 +963,7 @@ tells why. In polar coordinates the kernel reads $\cos(2\theta) /
 r^2$; the area element donates a factor $r$, and over any sector of
 the square the radial integral $\int_0^{1/2} \frac{dr}{r}$ already
 diverges, so $\iint_{(0, 1)^2} |f| = \infty$. Tonelli applied to
-$|f|$ reports the divergence before any order is chosen: Fubini's
+$|f|$ reports the [divergence](/glossary/) before any order is chosen: Fubini's
 hypothesis fails, and with it the conclusion. The whole
 counterexample class has this shape, functions whose double
 absolute integral diverges while both iterated integrals converge
@@ -1130,7 +1130,7 @@ the absolute double integral grants the exchange.
 
 ## 6. Radon-Nikodym and the Birth of Probability
 
-**Ponder 1 (attempt the partial average).** Stage M2's projection theorem says every vector has a closest point in a closed subspace. Attempt to define "the expectation of $X$ given only partial information $\mathcal{F}'$" as a projection: which subspace, and what property should the projection have with respect to $X$?
+**Ponder 1 (attempt the partial average).** Stage M2's projection theorem says every [vector](/glossary/) has a closest point in a closed subspace. Attempt to define "the expectation of $X$ given only partial information $\mathcal{F}'$" as a projection: which subspace, and what property should the projection have with respect to $X$?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -1142,7 +1142,7 @@ The subspace is the $\mathcal{F}'$-measurable square-integrable functions; the p
 </details>
 
 **Definition (probability space).** A **probability space** is a
-measure space with total mass $1$; a **random variable** is a
+measure space with total mass $1$; a **[random variable](/glossary/)** is a
 measurable function to $\mathbb{R}$; **expectation** is $\mathbb{E}[X]
 := \int X$.
 
@@ -1204,7 +1204,7 @@ projection geometry on the weighted union). $\blacksquare$
    Lebesgue measure on $[0, 1]$.
 7. (H) Show a density integrates to its total mass, and state the
    normalisation a probability density must satisfy.
-8. (H) Define variance, and compute it for the fair die.
+8. (H) Define [variance](/glossary/), and compute it for the fair die.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 6)</summary>
@@ -1235,7 +1235,7 @@ Slot 6: linearity of expectation plus the indicator integral --
 $\mathbb{E}[\mathbf{1}_A] = P(A)$.
 
 The trap is treating a random variable as a number: it is a
-measurable FUNCTION on the sample space, and expectation is an
+measurable FUNCTION on the [sample space](/glossary/), and expectation is an
 integral against the measure -- which is why the Lebesgue machinery
 is not optional.
 
@@ -1299,7 +1299,7 @@ the transform turns differential equations into algebra.
 <summary>Nudges (slots 2 and 7)</summary>
 <div class="wn-spoiler-body">
 
-Slot 2: Parseval is the Pythagorean theorem in $L^2$ -- the exponentials form an orthogonal basis, and the sum of squared coefficients is the energy.
+Slot 2: Parseval is the Pythagorean theorem in $L^2$ -- the exponentials form an orthogonal [basis](/glossary/), and the sum of squared coefficients is the energy.
 
 </div>
 </details>

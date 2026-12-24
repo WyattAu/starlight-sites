@@ -5,7 +5,7 @@ description: "Study notes for Pedestrian Crossings with worked examples, practic
 
 # Pedestrian Crossings
 
-This section covers pedestrian crossings concepts and provides practice questions for driving (uk) preparation.
+This section covers [pedestrian](/glossary/) crossings concepts and provides practice questions for driving (uk) preparation.
 
 ## Key Concepts
 

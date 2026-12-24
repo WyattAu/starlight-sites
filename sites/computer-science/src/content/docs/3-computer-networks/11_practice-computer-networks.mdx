@@ -33,7 +33,7 @@ the explanation.
 
 ## Common Mistakes
 
-**Confusing stop-and-wait with sliding window:** Stop-and-wait sends one packet and waits for acknowledgement. Sliding window sends multiple packets before waiting. Don't assume all protocols are stop-and-wait.
+**Confusing stop-and-wait with sliding window:** Stop-and-wait sends one [packet](/glossary/) and waits for acknowledgement. Sliding window sends multiple packets before waiting. Don't assume all protocols are stop-and-wait.
 
 **Forgetting that TCP uses cumulative acknowledgements:** An ACK for sequence number n acknowledges all bytes up to n-1. Don't assume each packet needs its own ACK.
 

@@ -154,7 +154,7 @@ $$
 
 ### 4.1 The Schrödinger Equation in Spherical Coordinates
 
-For the hydrogen atom (reduced mass $\mu = m_e m_p/(m_e + m_p) \approx m_e$):
+For the hydrogen [atom](/glossary/) (reduced mass $\mu = m_e m_p/(m_e + m_p) \approx m_e$):
 
 $$
 \left[-\frac{\hbar^2}{2\mu}\nabla^2 - \frac{e^2}{4\pi\varepsilon_0 r}\right]\psi = E\psi
@@ -422,7 +422,7 @@ energy levels.
 ### 9.5 Polyatomic Molecular Orbitals
 
 **Definition 8 (Symmetry Adapted Linear Combinations):** For polyatomic molecules, symmetry-adapted
-linear combinations (SALCs) of atomic orbitals are constructed using group theory.
+linear combinations (SALCs) of atomic orbitals are constructed using group [theory](/glossary/).
 
 ## 10. Huckel Molecular Orbital Theory
 
@@ -564,12 +564,12 @@ where $E_0$ is the true ground state energy. This underpins the Hartree-Fock and
 ### Example 1: Calculating the Energy of a Hydrogen Atom
 
 **Problem:** Calculate the energy of the n=3 level of a hydrogen atom and the wavelength of the photon emitted in the transition n=3 to n=2.
-**Solution:** E_n = -13.6/n^2 eV. E_3 = -13.6/9 = -1.51 eV. E_2 = -13.6/4 = -3.40 eV. Delta E = E_3 - E_2 = -1.51 - (-3.40) = 1.89 eV. lambda = hc/Delta E = 1240 eV nm / 1.89 eV = 656 nm (in the visible range, H-alpha line).
+**[Solution](/glossary/):** E_n = -13.6/n^2 eV. E_3 = -13.6/9 = -1.51 eV. E_2 = -13.6/4 = -3.40 eV. Delta E = E_3 - E_2 = -1.51 - (-3.40) = 1.89 eV. lambda = hc/Delta E = 1240 eV nm / 1.89 eV = 656 nm (in the visible range, H-alpha line).
 
 ### Example 2: HOMO-LUMO Gap and MO Diagram
 
 **Problem:** For O2, the molecular orbital ordering has pi_2p below sigma_2p. What is the bond order, and is O2 paramagnetic?
-**Solution:** Electron configuration of O2 (12 electrons): sigma_2s^2 sigma_2s*^2 sigma_2p_z^2 pi_2p_x^2 pi_2p_y^2 pi_2p_x*^1 pi_2p_y*^1. Bond order = (1/2)(bonding - antibonding) = (1/2)(8 - 4) = 2. Since there are two unpaired electrons in the pi_2p* orbitals, O2 is paramagnetic.
+**Solution:** [Electron configuration](/glossary/) of O2 (12 electrons): sigma_2s^2 sigma_2s*^2 sigma_2p_z^2 pi_2p_x^2 pi_2p_y^2 pi_2p_x*^1 pi_2p_y*^1. Bond order = (1/2)(bonding - antibonding) = (1/2)(8 - 4) = 2. Since there are two unpaired electrons in the pi_2p* orbitals, O2 is paramagnetic.
 
 ### Example 3: Particle in a Box Energy Levels
 
@@ -589,7 +589,7 @@ $\blacksquare$
 
 ## Intuition
 
-Quantum chemistry reveals that electrons do not orbit nuclei like planets around a sun. Instead, they exist as probability clouds described by wavefunctions, regions of space where an electron is likely to be found. The particle-in-a-box model is the simplest illustration: confining a wave forces it to take specific shapes, just as a guitar string can only vibrate at certain frequencies. This quantization means electrons can only occupy specific energy levels, explaining why atoms emit light at discrete wavelengths rather than a continuous rainbow. The Schrodinger equation is the master equation that determines these allowed states. Molecular orbital theory extends this idea to molecules: when atoms combine, their atomic orbitals merge into molecular orbitals that span the entire molecule. Bonding orbitals lower the energy by concentrating electron density between nuclei, while antibonding orbitals raise it by placing a node between nuclei. The HOMO-LUMO gap determines how reactive a molecule is: a small gap means electrons are efficiently promoted, making the molecule more reactive and more likely to absorb visible light.
+Quantum chemistry reveals that electrons do not orbit nuclei like planets around a sun. Instead, they exist as probability clouds described by wavefunctions, regions of space where an electron is likely to be found. The particle-in-a-box model is the simplest illustration: confining a wave forces it to take specific shapes, just as a guitar string can only vibrate at certain frequencies. This quantization means electrons can only occupy specific energy levels, explaining why atoms emit light at discrete wavelengths rather than a continuous rainbow. The Schrodinger equation is the master equation that determines these allowed states. [Molecular orbital theory](/glossary/) extends this idea to molecules: when atoms combine, their atomic orbitals merge into molecular orbitals that span the entire molecule. Bonding orbitals lower the energy by concentrating electron density between nuclei, while antibonding orbitals raise it by placing a node between nuclei. The HOMO-LUMO gap determines how reactive a molecule is: a small gap means electrons are efficiently promoted, making the molecule more reactive and more likely to absorb visible light.
 
 ## Cross-References
 
@@ -597,7 +597,7 @@ Quantum chemistry reveals that electrons do not orbit nuclei like planets around
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Thermodynamics           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
+| [Thermodynamics](/glossary/)           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)             |
 | Spectroscopy (Organic)   | WyattsNotes | [View](/2-organic-chemistry/spectroscopy/)                       |
 | Quantum Mechanics        | WyattsNotes | [View](https://physics.wyattau.com/5-quantum-mechanics/flashcards-quantum-mechanics/)                    |

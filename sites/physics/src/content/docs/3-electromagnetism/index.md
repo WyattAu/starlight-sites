@@ -79,9 +79,9 @@ below is the one that keeps each chapter's context in place:
 
 1. [Vector Analysis](/3-electromagnetism/vector-analysis/) -- the whole toolkit (gradient, divergence, curl, and the integral theorems) built before any physics, from scratch.
 2. [Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/) -- the map of the territory: the four equations and what each one claims.
-3. [Electrostatics](/3-electromagnetism/electrostatics/) -- Gauss's law and potentials: solving for fields when charges stand still.
+3. [Electrostatics](/3-electromagnetism/electrostatics/) -- [Gauss's law](/glossary/) and potentials: solving for fields when charges stand still.
 4. [Magnetostatics](/3-electromagnetism/magnetostatics/) -- steady currents: Biot-Savart and Ampere, and the duality with electrostatics.
-5. [Electrodynamics](/3-electromagnetism/electrodynamics/) -- Faraday's law and the displacement current: fields becoming sources of each other.
+5. [Electrodynamics](/3-electromagnetism/electrodynamics/) -- Faraday's law and the [displacement](/glossary/) current: fields becoming sources of each other.
 6. [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- light derived: the wave equation falls out of the four equations.
 7. [Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/) -- the freedom inside the potentials: the seed of every modern gauge theory.
 8. [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- the unification: electricity and magnetism as one field seen from different frames.
@@ -97,10 +97,10 @@ The [flashcard deck](/3-electromagnetism/flashcards-electromagnetism/) and [prac
 ## What you will be able to do
 
 - Compute electrostatic and magnetostatic fields by symmetry (Gauss, Ampere) and by potentials when symmetry fails.
-- Derive the electromagnetic wave equation from Maxwell's equations and say what each equation contributes to it.
+- Derive the [electromagnetic wave](/glossary/) equation from Maxwell's equations and say what each equation contributes to it.
 - Solve boundary-value problems in cylindrical and spherical coordinates, including waveguides and cavities.
 - Transform electric and magnetic fields between inertial frames, and explain why Maxwell's equations needed no relativistic repair.
-- Estimate the radiated power of an accelerating charge and connect the result to antenna and scattering physics.
+- Estimate the radiated [power](/glossary/) of an accelerating charge and connect the result to antenna and scattering physics.
 
 ## Overview
 
@@ -108,10 +108,10 @@ University-level electromagnetism notes covering Maxwell's equations, electrodyn
 
 ## Topics Covered
 
-- **Electrostatics**: Coulomb's law, Gauss's law, potentials, boundary value problems. Electrostatics describes the fields and forces between stationary charges. The electric field E = F/q gives the force per unit charge; the electric potential V relates to work done.
+- **Electrostatics**: [Coulomb's law](/glossary/), Gauss's law, potentials, boundary value problems. Electrostatics describes the fields and forces between stationary charges. The [electric field](/glossary/) E = F/q gives the force per unit charge; the electric potential V relates to [work](/glossary/) done.
 - **Magnetostatics**: Biot-Savart law, Ampere's law, magnetic materials. Magnetostatics describes the fields and forces produced by steady currents. The magnetic field B exerts forces on moving charges: F = qv × B.
 - **Electrodynamics**: Faraday's law, displacement current, electromagnetic waves. Electrodynamics describes how changing electric and magnetic fields produce each other. This mutual generation is the basis of electromagnetic wave propagation.
-- **Relativity**: Four-vectors, Lorentz transformations, relativistic electrodynamics. Maxwell's equations are logically relativistic, electricity and magnetism are unified by special relativity. A moving charge produces both electric and magnetic fields.
+- **Relativity**: Four-vectors, Lorentz transformations, relativistic electrodynamics. Maxwell's equations are logically relativistic, electricity and magnetism are unified by [special relativity](/glossary/). A moving charge produces both electric and magnetic fields.
 
 ## Prerequisites
 
@@ -151,7 +151,7 @@ Each section includes:
 - **Optics and Waves:** Electromagnetic waves and optics; light is an electromagnetic wave.
 - **Classical Mechanics:** Electromagnetic forces in mechanics; charged particle dynamics.
 - **Quantum Mechanics:** Quantum electrodynamics; the quantum theory of electromagnetic interactions.
-- **Particle Physics:** The photon is the gauge boson of electromagnetism in the Standard Model.
+- **Particle Physics:** The [photon](/glossary/) is the gauge boson of electromagnetism in the Standard Model.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)
@@ -161,7 +161,7 @@ Each section includes:
 ## Common Mistakes
 
 - **Confusing electric field lines with magnetic field lines:** Electric field lines start on positive charges and end on negative charges. Magnetic field lines always form closed loops because there are no magnetic monopoles. You cannot terminate a magnetic field line on a point.
-- **Forgetting that changing magnetic fields create electric fields (Faraday's law):** A stationary magnet near a wire produces no EMF. Only a changing magnetic flux through a loop induces an EMF. Motion or time variation is required.
+- **Forgetting that changing magnetic fields create electric fields (Faraday's law):** A stationary magnet near a wire produces no EMF. Only a changing [magnetic flux](/glossary/) through a loop induces an EMF. Motion or time variation is required.
 - **Applying Gauss's law without symmetry:** Gauss's law is always true, but it is only useful for computing $\mathbf{E}$ when the charge distribution has high symmetry (spherical, cylindrical, planar). Without symmetry, the surface integral is too difficult to evaluate directly.
 - **Mixing up the displacement current with conduction current:** The displacement current $\varepsilon_0 \frac{\partial \mathbf{E}}{\partial t}$ is not a real current, it is a term in Ampère's law that accounts for time-varying electric fields. It has the same units as current but does not involve moving charges.
 
@@ -169,6 +169,6 @@ Each section includes:
 
 Electromagnetism is the force that holds atoms together, makes chemistry possible, and generates the light, radio waves, and X-rays that connect and illuminate our world. Its complete description is captured in just four equations, Maxwell's equations, which are among the most elegant and far-reaching results in all of physics. Gauss's law tells you that electric charges are the sources of electric fields. Gauss's law for magnetism tells you there are no magnetic monopoles, magnetic field lines always form closed loops. Faraday's law says that changing magnetic fields create electric fields (the basis of generators and transformers). Ampère's law with Maxwell's correction says that both currents and changing electric fields create magnetic fields.
 
-The deepest insight of electromagnetism is that electricity and magnetism are not separate forces, they are two aspects of a single electromagnetic force, unified by special relativity. A stationary charge produces only an electric field. But move that charge, and it produces both electric and magnetic fields. The magnetic field is what you see when you look at an electric field from a different reference frame. Maxwell's equations are logically relativistic: they don't need to be modified to account for Einstein's special relativity, unlike Newton's laws. This was one of the first clues that relativity was correct.
+The deepest insight of electromagnetism is that electricity and magnetism are not separate forces, they are two aspects of a single electromagnetic force, unified by special relativity. A stationary charge produces only an electric field. But move that charge, and it produces both electric and magnetic fields. The magnetic field is what you see when you look at an electric field from a different [reference frame](/glossary/). Maxwell's equations are logically relativistic: they don't need to be modified to account for Einstein's special relativity, unlike Newton's laws. This was one of the first clues that relativity was correct.
 
 Electromagnetic waves, light, radio, X-rays, are self-propagating disturbances: a changing electric field creates a magnetic field, which creates an electric field, and so on, travelling at the speed of light. This prediction, derived purely from Maxwell's equations, unified optics with electromagnetism and revealed that visible light is just a narrow slice of the electromagnetic spectrum. The quantum version of electromagnetism, quantum electrodynamics (QED), is the most precisely tested theory in physics, predicting the electron's magnetic moment to twelve decimal places. Understanding classical electromagnetism is the essential foundation for everything from antenna design to particle accelerators to quantum computing.

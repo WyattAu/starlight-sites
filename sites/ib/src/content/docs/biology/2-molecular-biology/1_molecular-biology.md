@@ -1295,7 +1295,7 @@ negatively charged? (c) Predict the likely secondary structure of the sequence A
 
 (c) The sequence Ala-Leu-Val-Phe consists of small and hydrophobic amino acids (except for the Pro
 disruption). Without Pro, this would be a strong candidate for an alpha helix (hydrophobic amino
-acids often form helical Regions in globular proteins, especially in the core). However, Pro is a
+acids often form helical Regions in globular proteins, especially in the [core](/glossary/)). However, Pro is a
 known **helix breaker** because Its rigid cyclic structure cannot adopt the phi/psi angles required
 for alpha-helical conformation. The Ala-Leu-Val segment may form part of a helix, but Pro terminates
 it.

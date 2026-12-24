@@ -16,7 +16,7 @@ Wyatt's Notes offers thorough preparation materials for the SAT, the standardise
 
 ### Why Trust These Resources?
 
-These notes are created by **Wyatt**, an educator and content developer with expertise in SAT test preparation. Content is aligned to the College Board's official test specifications, covering both the Evidence-Based Reading and Writing and the Math sections.
+These notes are created by **Wyatt**, an educator and content developer with expertise in SAT test preparation. Content is aligned to the [College Board](/glossary/)'s official test specifications, covering both the Evidence-Based Reading and Writing and the Math sections.
 
 Materials emphasise the test-taking strategies and content knowledge that maximise scores. Content reflects analysis of official practice tests, scoring rubrics, and the digital SAT format introduced in 2024.
 
@@ -204,7 +204,7 @@ If you are behind at any checkpoint, switch to the two-pass system immediately.
 For every multiple-choice question, apply elimination in this order:
 
 1. **Eliminate absurd answers**. Answers that are orders of magnitude wrong, negative when the
-   answer must be positive, or outside the valid range.
+   answer must be positive, or outside the valid [range](/glossary/).
 2. **Eliminate answers that violate a constraint**. If the question states "x > 0", remove any
    option where x ≤ 0.
 3. **Test boundary values**. Substitute 0, 1, or -1 into algebraic expressions to quickly identify
@@ -248,7 +248,7 @@ There is **no penalty for wrong answers** on the digital SAT. This means:
 | ------------------------------------------ | ------------------------------------------------------------- |
 | Can eliminate 0 options                    | Guess immediately, don"t waste time                          |
 | Can eliminate 1 option                     | Guess if under 30 seconds remaining, otherwise eliminate more |
-| Can eliminate 2 options                    | Always guess, 50% success rate                               |
+| Can eliminate 2 options                    | Always guess, 50% success [rate](/glossary/)                               |
 | Running out of time with 3+ questions left | Bubble answers for all remaining questions instantly          |
 
 </div>
@@ -257,8 +257,8 @@ There is **no penalty for wrong answers** on the digital SAT. This means:
 
 Student-produced response questions have no options to eliminate. Strategy:
 
-- If you have no idea, enter a reasonable estimate (e.g., for a geometry question, estimate the
-  area).
+- If you have no idea, enter a reasonable estimate (e.g., for a [geometry](/glossary/) question, estimate the
+  [area](/glossary/)).
 - Common answers tend to be integers or simple fractions, avoid extremely unusual decimals.
 - Never leave blank, there is no penalty.
 
@@ -275,7 +275,7 @@ Student-produced response questions have no options to eliminate. Strategy:
 
 ## Calculator Strategies
 
-The digital SAT provides a built-in Desmos graphing calculator for the entire Math section.
+The digital SAT provides a built-in Desmos graphing calculator for the entire [Math section](/glossary/).
 
 ### When to Use the Calculator
 
@@ -287,20 +287,20 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 | Checking a result you computed by hand              | Yes, quick verification                      |
 | Solving systems of equations                        | Yes, graph both equations, find intersection |
 | Finding roots of a quadratic                        | Yes, graph and identify x-intercepts         |
-| Statistical calculations (mean, standard deviation) | Yes, use Desmos stats tools                  |
+| Statistical calculations ([mean](/glossary/), [standard deviation](/glossary/)) | Yes, use Desmos stats tools                  |
 | Estimating an answer to check reasonableness        | Yes, plug in approximate values              |
 
 </div>
 
 ### Desmos Power Techniques
 
-1. **Graph equations to visualise**. For questions about intercepts, domain, or transformations,
+1. **Graph equations to visualise**. For questions about intercepts, [domain](/glossary/), or transformations,
    type the equation and inspect the graph.
 2. **Slider variables**. Type a parameter like `a` in an equation, and Desmos creates a slider you
    can drag to see how the graph changes.
 3. **Regression**. For data analysis questions, enter data points and use regression to find the
    best-fit line instantly.
-4. **Table mode**. For evaluating a function at multiple values, use the table feature instead of
+4. **Table [mode](/glossary/)**. For evaluating a [function](/glossary/) at multiple values, use the table feature instead of
    substituting manually.
 
 ### Calculator Mistakes to Avoid
@@ -327,9 +327,9 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 
 **Read 1, Skim for structure (30 seconds)**
 
-- Identify the main idea of each paragraph.
-- Note transition words (however, furthermore, in contrast).
-- Determine the author's purpose (argue, inform, entertain).
+- Identify the [main idea](/glossary/) of each paragraph.
+- Note [transition words](/glossary/) (however, furthermore, in contrast).
+- Determine the [author's purpose](/glossary/) (argue, inform, entertain).
 
 **Read 2, Read with the question in mind**
 
@@ -371,15 +371,15 @@ The digital SAT provides a built-in Desmos graphing calculator for the entire Ma
 
 ### The Big Six Grammar Rules (cover ~70% of Writing questions)
 
-1. **Subject-Verb Agreement**. The subject and verb must match in number. Watch for prepositional
+1. **[Subject-Verb Agreement](/glossary/)**. The subject and verb must match in number. Watch for prepositional
    phrases between them (e.g., "The box of chocolates **is** on the table").
 2. **Pronoun Agreement**. Pronouns must agree with their antecedents in number and gender. Watch
    for ambiguous references.
-3. **Modifier Placement**. Modifying phrases must be placed next to what they modify. "Walking down
+3. **[Modifier Placement](/glossary/)**. Modifying phrases must be placed next to what they modify. "Walking down
    the street, **the trees** were beautiful" is wrong, the trees weren't walking.
-4. **Parallel Structure**. Items in a list or comparison must follow the same grammatical form.
+4. **[Parallel Structure](/glossary/)**. Items in a list or comparison must follow the same grammatical form.
 5. **Tense Consistency**. Maintain consistent verb tense unless there is a clear reason to shift.
-6. **Comma Splices and Run-ons**. Two independent clauses need a conjunction, semicolon, or period
+6. **Comma Splices and Run-ons**. Two independent clauses need a conjunction, [semicolon](/glossary/), or period
    between them, not just a comma.
 
 ### Transition Word Quick Reference
@@ -502,7 +502,7 @@ Advanced SAT strategies are about working smarter, not harder. Elimination is li
 ### Example 1: Applying the Two-Pass System
 
 **Scenario:** You are on question 8 of 22 in a Math module, 14 minutes elapsed. The question
-involves a complex system of equations that you cannot solve quickly. **Approach:** Mark the
+involves a complex [system of equations](/glossary/) that you cannot solve quickly. **Approach:** Mark the
 question and move on. Question 8 should take under 95 seconds. Spending 3+ minutes here risks losing
 time on questions 9-22. Return to it on pass 2 with remaining time.
 
@@ -569,30 +569,30 @@ import { flashcard1, flashcard2, flashcard3 } from '@/data/flashcards/sat/flashc
 
 ## SAT Math, Flashcard Deck
 
-15 flashcards with spaced repetition. Press Space to flip, then rate your recall (1–4).
+15 flashcards with spaced repetition. Press Space to flip, then [rate](/glossary/) your recall (1–4).
 
 ---
 
 ### Additional Flashcard Topics
 
-- **Linear Equations**: y = mx + b. m is the slope (rise/run), b is the y-intercept. Point-slope form: y - y₁ = m(x - x₁). Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
+- **Linear Equations**: y = mx + b. m is the [slope](/glossary/) (rise/run), b is the [y-intercept](/glossary/). Point-slope form: y - y₁ = m(x - x₁). Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
 
 - **Systems of Equations**: substitution (solve one equation, substitute into the other) or elimination (add/subtract equations to eliminate a variable). Check solutions by substituting into both original equations.
 
-- **Probability**: P(event) = favorable outcomes / total outcomes. Independent events: P(A and B) = P(A) × P(B). Mutually exclusive: P(A or B) = P(A) + P(B).
+- **[Probability](/glossary/)**: P(event) = favorable outcomes / total outcomes. Independent events: P(A and B) = P(A) × P(B). Mutually exclusive: P(A or B) = P(A) + P(B).
 
-- **Statistics**: mean = sum/count, median = middle value (sort first), mode = most frequent. Standard deviation measures spread from the mean.
+- **Statistics**: [mean](/glossary/) = sum/count, [median](/glossary/) = middle value (sort first), [mode](/glossary/) = most frequent. [Standard deviation](/glossary/) measures spread from the mean.
 
 - **Percent Problems**: percent change = (new - old) / old × 100. Successive percent changes multiply: a 10% increase followed by a 10% decrease does NOT return to the original.
 
 ## Intuition
 
-SAT Math tests your ability to apply mathematical concepts to real-world problems. The core topics, algebra, geometry, and statistics, form the foundation. Algebra handles equations and functions, geometry covers shapes and spatial reasoning, and statistics involves data analysis and probability. The test rewards understanding relationships between concepts, not just memorising formulas. The digital SAT includes a built-in calculator for all math sections, so focus on understanding concepts rather than manual computation.
+SAT Math tests your ability to apply mathematical concepts to real-world problems. The core topics, algebra, [geometry](/glossary/), and statistics, form the foundation. Algebra handles equations and functions, geometry covers shapes and spatial reasoning, and statistics involves data analysis and probability. The test rewards understanding relationships between concepts, not just memorising formulas. The digital SAT includes a built-in calculator for all math sections, so focus on understanding concepts rather than manual computation.
 
 ## Common Pitfalls
 
 - **Substitution errors**: Plugging values into formulas incorrectly, always double-check which variable you're substituting for and watch for negative signs.
-- **Geometry formula mix-ups**: Confusing area (πr²) with circumference (2πr), or volume formulas for different shapes, create a formula sheet and review it regularly.
+- **Geometry formula mix-ups**: Confusing [area](/glossary/) (πr²) with circumference (2πr), or [volume](/glossary/) formulas for different shapes, create a formula sheet and review it regularly.
 - **Statistics misreading**: Misidentifying mean, median, and mode, mean is the average, median is the middle value, and mode is the most frequent value. Practice distinguishing them from data sets.
 - **Negative sign distribution**: Forgetting to distribute negatives across all terms in parentheses. -(2x - 3) = -2x + 3, not -2x - 3.
 - **Assuming diagrams are to scale**: SAT diagrams are not drawn to scale unless stated. Don't trust visual estimates, use the given measurements and mathematical relationships.
@@ -632,32 +632,32 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## SAT Math -- Advanced Flashcard Deck
 
-20 flashcards with spaced repetition. Press Space to flip, then rate your recall (1--4).
+20 flashcards with spaced repetition. Press Space to flip, then [rate](/glossary/) your recall (1--4).
 
 ---
 
 ### Additional Flashcard Topics
 
-- **Quadratic Formula**: x = (-b ± √(b²-4ac)) / 2a. The discriminant b²-4ac determines the number of real roots. Factor first if possible; use the formula when factoring is difficult.
+- **[Quadratic Formula](/glossary/)**: x = (-b ± √(b²-4ac)) / 2a. The [discriminant](/glossary/) b²-4ac determines the number of real roots. Factor first if possible; use the formula when [factoring](/glossary/) is difficult.
 
-- **Trigonometric Ratios**: SOH CAH TOA, sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. The unit circle extends these to all angles.
+- **Trigonometric Ratios**: SOH CAH TOA, sin = opposite/hypotenuse, cos = adjacent/hypotenuse, tan = opposite/adjacent. The unit [circle](/glossary/) extends these to all angles.
 
 - **Exponential Growth/ Decay**: y = a(1±r)^t. Growth uses +; decay uses -. The base (1±r) determines the rate. Doubling time and half-life are common applications.
 
 - **Logarithm Properties**: log_b(xy) = log_b(x) + log_b(y), log_b(x/y) = log_b(x) - log_b(y), log_b(x^n) = n·log_b(x). Change of base: log_b(x) = ln(x)/ln(b).
 
-- **Complex Numbers**: i = √(-1). Operations follow algebraic rules with i² = -1. Complex conjugates: (a+bi)(a-bi) = a²+b².
+- **[Complex Numbers](/glossary/)**: i = √(-1). Operations follow algebraic rules with i² = -1. Complex conjugates: (a+bi)(a-bi) = a²+b².
 
 ## Intuition
 
-Advanced SAT math covers the most challenging topics that distinguish top scorers, quadratics, trigonometry, coordinate geometry, exponentials, logarithms, and complex numbers. Quadratics model parabolic relationships and can be solved by factoring, completing the square, or the quadratic formula. Trigonometry connects angles to side lengths in right triangles and extends to the unit circle. Logarithms are the inverse of exponentiation, useful for solving equations where the unknown is in the exponent. These topics appear in the hardest SAT math questions and require fluency with multiple solution strategies.
+Advanced SAT math covers the most challenging topics that distinguish top scorers, quadratics, trigonometry, [coordinate geometry](/glossary/), exponentials, logarithms, and complex numbers. Quadratics model parabolic relationships and can be solved by factoring, completing the square, or the quadratic formula. Trigonometry connects angles to side lengths in right triangles and extends to the unit circle. Logarithms are the inverse of exponentiation, useful for solving equations where the unknown is in the exponent. These topics appear in the hardest SAT math questions and require fluency with multiple solution strategies.
 
 ## Common Pitfalls
 
 - **Discriminant misinterpretation**: b² - 4ac > 0 means two real roots, = 0 means one repeated root, < 0 means no real roots, confusing these leads to wrong conclusions about solutions.
 - **Unit circle sign errors**: In the unit circle, cosine is the x-coordinate and sine is the y-coordinate, mixing these up produces wrong values in quadrants II, III, and IV.
 - **Logarithm change of base**: Forgetting that log_b(x) = ln(x)/ln(b), the change of base formula is essential when your calculator only has natural log.
-- **Exponential vs polynomial growth**: Exponential functions eventually grow faster than any polynomial. Don't assume 2^x < x^10 for large x, check the crossover point.
+- **Exponential vs [polynomial](/glossary/) growth**: Exponential functions eventually grow faster than any polynomial. Don't assume 2^x < x^10 for large x, check the crossover point.
 - **Completing the square errors**: When completing the square for x² + bx, add (b/2)², not b². The constant term is always (half the linear coefficient) squared.
 
 ---
@@ -669,7 +669,7 @@ Advanced SAT math covers the most challenging topics that distinguish top scorer
 - **[Site Home](../../):** Main landing page for sat notes.
 - **Practice:** Practice problems for revision.
 - **[Algebra](/mathematics/algebra/):** Algebraic foundations for advanced topics.
-- **[Geometry](/mathematics/geometry/):** Coordinate geometry connects algebra and shapes.
+- **[Geometry](/mathematics/geometry/):** Coordinate [geometry](/glossary/) connects algebra and shapes.
 
 ## Detailed Content
 
@@ -695,18 +695,18 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## SAT -- Reading and Writing Flashcards
 
-20 interactive flashcards for SAT Reading and Writing. Press Space to flip, rate 1-4.
+20 interactive flashcards for SAT Reading and Writing. Press Space to flip, [rate](/glossary/) 1-4.
 
 ---
 
 ### Additional Flashcard Topics
 
-- **Main Idea**: the central point the author is making. Found in the introduction or conclusion. Every supporting detail connects back to this idea.
+- **[Main Idea](/glossary/)**: the central point the author is making. Found in the introduction or conclusion. Every supporting detail connects back to this idea.
 - **Evidence-Based Answers**: always verify answers against specific textual evidence. The correct answer is directly supported by the passage; incorrect answers may be true but unsupported.
-- **Inference**: drawing logical conclusions from textual evidence. Inferences must be directly supported, not reasonable guesses or assumptions.
+- **[Inference](/glossary/)**: drawing logical conclusions from textual evidence. Inferences must be directly supported, not reasonable guesses or assumptions.
 - **Vocabulary in Context**: the meaning of a word in a specific passage. Don't rely on your first definition, consider how the word is used in context.
 - **Text Structure**: how the passage is organised, chronological, cause-effect, comparison-contrast, problem-solution. Understanding structure aids comprehension.
-- **Rhetorical Devices**: metaphor, analogy, anecdote, statistic, expert opinion. Authors use these to support claims and engage readers.
+- **Rhetorical Devices**: [metaphor](/glossary/), analogy, anecdote, statistic, expert opinion. Authors use these to support claims and engage readers.
 
 ## Intuition
 
@@ -723,7 +723,7 @@ The SAT Reading and Writing section tests your ability to understand, analyse, a
 **Common Pitfalls**
 
 - **Overthinking inferences**: Choosing an answer that goes beyond what the passage supports, SAT inferences must be directly supported by textual evidence, not reasonable guesses.
-- **Subject-verb agreement across clauses**: Forgetting that a verb must agree with its subject even when a prepositional phrase separates them, "The list of items IS long," not "are."
+- **[Subject-verb agreement](/glossary/) across clauses**: Forgetting that a verb must agree with its subject even when a prepositional phrase separates them, "The list of items IS long," not "are."
 - **Redundancy and wordiness**: The SAT favours concise writing, if two choices say the same thing, the shorter one is in most cases correct. Eliminate unnecessary qualifiers and vague language.
 
 ---
@@ -1007,7 +1007,7 @@ URL: https://sat.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-The SAT is the standardised test used for university admissions across the United States and increasingly around the world. The digital SAT, administered by the College Board, is adaptive, your performance on the first module of each section determines the difficulty of the second module. This means every question matters, and strategic preparation is as important as content knowledge.
+The SAT is the standardised test used for university admissions across the United States and increasingly around the world. The digital SAT, administered by the [College Board](/glossary/), is adaptive, your performance on the first module of each section determines the difficulty of the second module. This means every question matters, and strategic preparation is as important as content knowledge.
 
 This hub page maps every resource on this site, organised by section, with study plans and exam strategies to help you prepare efficiently. Whether you are aiming for a 1200 or a 1600, the guides below give you the content mastery and strategic advantage you need.
 
@@ -1045,14 +1045,14 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 The Mathematics section of the digital SAT consists of **44 questions** across **70 minutes**, split into two adaptive modules of 22 questions each (35 minutes per module). Approximately 75% of questions are multiple-choice with four answer options; the remaining 25% are student-produced response (grid-in) questions where you enter a numerical answer.
 
-The test is divided into four content areas: Algebra, Advanced Math, Problem Solving and Data Analysis, and Geometry and Trigonometry. The College Board provides a built-in calculator (Desmos) for the entire section, so you do not need to bring your own.
+The test is divided into four content areas: Algebra, Advanced Math, Problem Solving and Data Analysis, and [Geometry](/glossary/) and Trigonometry. The College Board provides a built-in calculator (Desmos) for the entire section, so you do not need to bring your own.
 
 ### Topic Notes
 
 - [Mathematics Overview](/mathematics/), section structure, scoring, and adaptive testing
 - [Algebra](/mathematics/algebra/), linear equations, inequalities, systems, and functions
-- [Data Analysis](/mathematics/data-analysis/), statistics, probability, and data interpretation
-- [Geometry](/mathematics/geometry/), angles, triangles, circles, area, volume, and coordinate geometry
+- [Data Analysis](/mathematics/data-analysis/), statistics, [probability](/glossary/), and [data interpretation](/glossary/)
+- [Geometry](/mathematics/geometry/), angles, triangles, circles, [area](/glossary/), [volume](/glossary/), and [coordinate geometry](/glossary/)
 
 ### Practice and Review
 
@@ -1063,13 +1063,13 @@ The test is divided into four content areas: Algebra, Advanced Math, Problem Sol
 
 ### Key Topics to Master
 
-**Algebra** is the foundation of the SAT Math section. You need fluency with linear equations, inequalities, systems of two equations, and function notation. The test often presents algebraic problems in real-world contexts, you must translate word problems into equations before solving them.
+**Algebra** is the foundation of the SAT [Math section](/glossary/). You need fluency with linear equations, inequalities, systems of two equations, and [function](/glossary/) notation. The test often presents algebraic problems in real-world contexts, you must translate word problems into equations before solving them.
 
-**Advanced Math** covers quadratic equations, exponential functions, polynomial expressions, and rational expressions. You should be comfortable completing the square, using the quadratic formula, and manipulating exponents. Functions appear frequently, including piecewise functions and transformations.
+**Advanced Math** covers quadratic equations, exponential functions, [polynomial](/glossary/) expressions, and rational expressions. You should be comfortable completing the square, using the [quadratic formula](/glossary/), and manipulating exponents. Functions appear frequently, including piecewise functions and transformations.
 
-**Problem Solving and Data Analysis** tests your ability to interpret tables, graphs, and scatterplots. You need to understand ratios, percentages, proportional relationships, and statistical measures such as mean, median, standard deviation, and margin of error. Questions often ask you to draw conclusions from real data sets.
+**Problem Solving and Data Analysis** tests your ability to interpret tables, graphs, and scatterplots. You need to understand ratios, percentages, proportional relationships, and statistical measures such as [mean](/glossary/), [median](/glossary/), [standard deviation](/glossary/), and margin of error. Questions often ask you to draw conclusions from real data sets.
 
-**Geometry and Trigonometry** covers area and volume formulas, circle theorems, triangle properties, right-triangle trigonometry, and radian measure. The formula reference sheet provided during the test includes many formulas, but you still need to know when and how to apply them.
+**Geometry and Trigonometry** covers area and volume formulas, [circle](/glossary/) theorems, triangle properties, right-triangle trigonometry, and radian measure. The formula reference sheet provided during the test includes many formulas, but you still need to know when and how to apply them.
 
 ---
 
@@ -1082,9 +1082,9 @@ Questions are organised by passage, each passage (or pair of passages) is accomp
 ### Topic Notes
 
 - [Reading and Writing Overview](/reading-and-writing/), section structure, question types, and scoring
-- [Reading Comprehension](/reading/comprehension/), passage analysis, inference, and evidence-based reasoning
+- [Reading Comprehension](/reading/comprehension/), passage analysis, [inference](/glossary/), and evidence-based reasoning
 - [Grammar](/reading/grammar/), sentence structure, punctuation, and agreement
-- [Writing Language](/writing/language/), tone, style, and rhetorical effectiveness
+- [Writing Language](/writing/language/), [tone](/glossary/), style, and rhetorical effectiveness
 - [Writing Essay](/writing/essay/), optional essay strategies and structure
 
 ### Practice and Review
@@ -1094,11 +1094,11 @@ Questions are organised by passage, each passage (or pair of passages) is accomp
 
 ### Key Topics to Master
 
-**Craft and Structure** questions ask you to determine the meaning of words in context, analyse text structure, and evaluate how parts of a passage relate to the whole. You need to read actively, identifying the author's purpose, tone, and rhetorical choices as you go.
+**Craft and Structure** questions ask you to determine the meaning of words in context, analyse text structure, and evaluate how parts of a passage relate to the whole. You need to read actively, identifying the [author's purpose](/glossary/), tone, and rhetorical choices as you go.
 
 **Information and Ideas** questions test your ability to locate, interpret, and synthesise information from passages and accompanying graphics. You must be able to draw logical inferences, evaluate claims with evidence, and determine how a graph supports or contradicts a passage's argument.
 
-**Standard English Conventions** is the grammar and usage domain. You need mastery of subject-verb agreement, pronoun-antecedent agreement, verb tense consistency, parallel structure, comma usage, semicolons, and colon usage. These questions test whether you can identify and correct errors in sentence structure.
+**Standard English Conventions** is the grammar and usage [domain](/glossary/). You need mastery of [subject-verb agreement](/glossary/), [pronoun-antecedent agreement](/glossary/), verb tense consistency, [parallel structure](/glossary/), comma usage, semicolons, and [colon](/glossary/) usage. These questions test whether you can identify and correct errors in sentence structure.
 
 **Expression of Ideas** questions assess your ability to improve the effectiveness of communication. You will be asked to combine sentences, reorder information for clarity, and choose the most effective phrasing for a given context.
 
@@ -1315,7 +1315,7 @@ URL: https://sat.wyattau.com/intro/
 
 ## Overview
 
-The SAT, administered by the College Board, is a standardised test widely used for undergraduate
+The SAT, administered by the [College Board](/glossary/), is a standardised test widely used for undergraduate
 admissions in the United States. Since 2024 the SAT has been delivered exclusively in a digital
 format at test centres. The exam is scored on a **400-1600 scale**, combining two section scores:
 Reading & Writing and Mathematics.
@@ -1346,7 +1346,7 @@ The test also includes a short break between the Reading & Writing and Mathemati
 - Questions within each module are weighted equally -- there is no penalty for guessing (rights-only
   scoring).
 - The adaptive algorithm adjusts the difficulty of Module 2 based on Module 1 performance, which
-  determines the score range available in that section.
+  determines the score [range](/glossary/) available in that section.
 
 ### Adaptive Model
 
@@ -1369,16 +1369,16 @@ type. See [Reading & Writing](/reading-and-writing/) for full notes.
 
 ### Mathematics
 
-The Mathematics section covers algebra, advanced math, geometry, trigonometry, and data analysis. A
+The Mathematics section covers algebra, advanced math, [geometry](/glossary/), trigonometry, and data analysis. A
 calculator is permitted throughout the entire section. See [Mathematics](/mathematics/) for full
 notes.
 
 ## Registration
 
-- Registration is handled through the **College Board** website: <https://satsuite.collegeboard.org>
+- [Registration](/glossary/) is handled through the **College Board** website: <https://satsuite.collegeboard.org>
 - The SAT is in most cases offered **seven times per year** (March, May, June, August, October,
   November, December) in the US, and fewer dates internationally.
-- Registration in most cases opens about 4-5 weeks before the test date.
+- Registration in most cases opens about 4-5 weeks before the [test date](/glossary/).
 - Fee waivers are available for eligible students in the US.
 
 ## How to Use These Notes
@@ -1431,7 +1431,7 @@ understand.
   practise with it before exam day.
 - **Khan Academy** -- Free official SAT practice partnered with the College Board:
   <https://www.khanacademy.org/sat>
-- **Desmos Calculator** -- The built-in graphing calculator available during the Math section.
+- **Desmos Calculator** -- The built-in graphing calculator available during the [Math section](/glossary/).
   Practise with it at <https://www.desmos.com/calculator>
 
 ## Related in this track
@@ -1459,7 +1459,7 @@ URL: https://sat.wyattau.com/practice-math/
 
 This page contains 25 practice problems organised by the four content domains of the SAT Mathematics
 section. Each problem includes a step-by-step solution, the key concept tested, and common mistakes
-to avoid. These problems span the difficulty range you will encounter on the digital SAT, from
+to avoid. These problems span the difficulty [range](/glossary/) you will encounter on the digital SAT, from
 straightforward applications to multi-step problems requiring careful reasoning.
 
 ---
@@ -1505,7 +1505,7 @@ $$
 x = 10
 $$
 
-**Key concept:** Solving a linear equation by distributing, combining like terms, and isolating the
+**Key concept:** Solving a [linear equation](/glossary/) by distributing, combining like terms, and isolating the
 variable.
 
 **Common mistakes:**
@@ -1587,7 +1587,7 @@ The customer bought 6 notebooks.
 ### Problem 3: Linear Functions
 
 A line passes through the points $(-2, 5)$ and $(4, -7)$. What is the equation of this line in
-slope-intercept form?
+[slope](/glossary/)-intercept form?
 
 **Solution:**
 
@@ -1633,7 +1633,7 @@ The equation is $y = -2x + 1$.
 
 ### Problem 4: Inequalities
 
-Solve the inequality $-3(2x + 1) > 4x - 11$. Express the solution as an inequality.
+Solve the [inequality](/glossary/) $-3(2x + 1) > 4x - 11$. Express the solution as an inequality.
 
 **Solution:**
 
@@ -1705,7 +1705,7 @@ The integer solutions are $-2, -1, 0, 1, 2, 3, 4, 5$.
 
 Sum: $-2 + (-1) + 0 + 1 + 2 + 3 + 4 + 5 = 12$
 
-**Key concept:** Solving an absolute value inequality by rewriting as a compound inequality.
+**Key concept:** Solving an [absolute value](/glossary/) inequality by rewriting as a compound inequality.
 
 **Common mistakes:**
 
@@ -1726,7 +1726,7 @@ Sum: $-2 + (-1) + 0 + 1 + 2 + 3 + 4 + 5 = 12$
 
 ### Problem 6: Linear Word Problem
 
-A tank initially contains 200 litres of water. Water is added at a constant rate of 15 litres per
+A tank initially contains 200 litres of water. Water is added at a constant [rate](/glossary/) of 15 litres per
 minute. At the same time, water drains from a leak at a constant rate of 3 litres per minute. How
 many minutes will it take for the tank to contain 380 litres?
 
@@ -1799,7 +1799,7 @@ $$
 
 The solutions are $x = -\frac{1}{2}$ and $x = 3$.
 
-**Key concept:** Factoring a quadratic by splitting the middle term (AC method).
+**Key concept:** [Factoring](/glossary/) a quadratic by splitting the middle term (AC method).
 
 **Common mistakes:**
 
@@ -1851,7 +1851,7 @@ The remainder is 31.
 
 - Evaluating $f(-3)$ instead of $f(3)$ (the theorem applies to $x - c$, so $c = 3$, not $-3$)
 - Arithmetic errors in computing $3^3$ or $2 \times 9$
-- Attempting full polynomial long division (correct but slower and more error-prone)
+- Attempting full [polynomial](/glossary/) long division (correct but slower and more error-prone)
 
 ---
 
@@ -1930,7 +1930,7 @@ $$
 f(g(4)) = 27
 $$
 
-**Key concept:** Function composition -- evaluating the inner function first, then using its output
+**Key concept:** [Function](/glossary/) composition -- evaluating the inner function first, then using its output
 as the input to the outer function.
 
 **Common mistakes:**
@@ -1976,7 +1976,7 @@ $$
 xy = 12
 $$
 
-**Key concept:** Using the identity $(x + y)^2 = x^2 + 2xy + y^2$ to solve a system of equations
+**Key concept:** Using the identity $(x + y)^2 = x^2 + 2xy + y^2$ to solve a [system of equations](/glossary/)
 without finding $x$ and $y$ individually.
 
 **Common mistakes:**
@@ -2066,7 +2066,7 @@ $$
 h + k = 4 + (-13) = -9
 $$
 
-**Key concept:** Converting a quadratic from standard form to vertex form by completing the square.
+**Key concept:** Converting a quadratic from standard form to [vertex](/glossary/) form by completing the square.
 
 **Common mistakes:**
 
@@ -2185,7 +2185,7 @@ increases by approximately \$3,200 per additional year of experience.
 
 - Forgetting that $\hat{y}$ is in thousands (answering \$27.1 or \$271 instead of \$27,100)
 - Incorrect computation: $3.2 \times 8 = 25.6$, not $24.6$
-- Confusing the slope and y-intercept
+- Confusing the slope and [y-intercept](/glossary/)
 
 ---
 
@@ -2201,7 +2201,7 @@ increases by approximately \$3,200 per additional year of experience.
 ### Problem 17: Probability
 
 A bag contains 4 red marbles, 6 blue marbles, and 5 green marbles. Two marbles are drawn at random
-without replacement. What is the probability that both marbles are blue?
+without replacement. What is the [probability](/glossary/) that both marbles are blue?
 
 **Solution:**
 
@@ -2240,7 +2240,7 @@ probabilities.
 
 ### Problem 18: Statistics
 
-The five numbers $3, 7, a, 11, 15$ have a mean of 10. What is the value of $a$?
+The five numbers $3, 7, a, 11, 15$ have a [mean](/glossary/) of 10. What is the value of $a$?
 
 **Solution:**
 
@@ -2267,7 +2267,7 @@ missing value.
 
 - Addition errors in $3 + 7 + 11 + 15$ (it equals 36)
 - Multiplying $10 \times 5 = 50$ incorrectly
-- Placing $a$ in the wrong position when computing the median instead (the question asks for the
+- Placing $a$ in the wrong position when computing the [median](/glossary/) instead (the question asks for the
   mean)
 
 ---
@@ -2331,7 +2331,7 @@ $$
 \frac{40}{100} = \frac{2}{5}
 $$
 
-**Key concept:** Reading a two-way table and computing a conditional probability/fraction from a
+**Key concept:** Reading a two-way table and computing a [conditional probability](/glossary/)/fraction from a
 specific row.
 
 **Common mistakes:**
@@ -2357,7 +2357,7 @@ specific row.
 ### Problem 21: Area of Composite Shapes
 
 A rectangle has length 12 and width 8. A semicircle is constructed on one of the longer sides as its
-diameter. What is the total area of the composite shape? (Use $\pi \approx 3.14$.)
+diameter. What is the total [area](/glossary/) of the composite shape? (Use $\pi \approx 3.14$.)
 
 **Solution:**
 
@@ -2390,7 +2390,7 @@ Total area: $96 + 56.52 = 152.52$.
 
 ### Problem 22: Circle Theorems
 
-A circle has centre $O$. Points $A$, $B$, and $C$ lie on the circle such that angle $AOC = 140°$.
+A [circle](/glossary/) has centre $O$. Points $A$, $B$, and $C$ lie on the circle such that angle $AOC = 140°$.
 What is the measure of angle $ABC$?
 
 **Solution:**
@@ -2467,7 +2467,7 @@ $\sin(A)$?
 
 **Solution:**
 
-First find $AC$ using the Pythagorean theorem:
+First find $AC$ using the [Pythagorean theorem](/glossary/):
 
 $$
 AC^2 + BC^2 = AB^2
@@ -2518,7 +2518,7 @@ is the area of $DEF$?
 
 **Solution:**
 
-The ratio of areas of similar figures equals the square of the ratio of corresponding lengths.
+The [ratio](/glossary/) of areas of [similar figures](/glossary/) equals the square of the ratio of corresponding lengths.
 
 $$
 \frac{\text{Area of } ABC}{\text{Area of } DEF} = \left(\frac{2}{3}\right)^2 = \frac{4}{9}
@@ -2540,7 +2540,7 @@ The area of $DEF$ is 54 square units.
 
 - Using the length ratio directly ($24 \times \frac{3}{2} = 36$) instead of squaring it
 - Squaring the wrong ratio ($\frac{9}{4}$ vs. $\frac{4}{9}$)
-- Setting up the proportion inverted:
+- Setting up the [proportion](/glossary/) inverted:
   $\frac{\text{Area of } DEF}{\text{Area of } ABC} = \frac{4}{9}$
 
 ---
@@ -2575,7 +2575,7 @@ Total: $376.8 + 2(78.5) = 376.8 + 157 = 533.8$ cm².
 
 - Forgetting to include both circular bases (omitting the factor of 2 on $\pi r^2$)
 - Using the diameter (10) instead of the radius (5)
-- Computing volume ($\pi r^2 h$) instead of surface area
+- Computing [volume](/glossary/) ($\pi r^2 h$) instead of surface area
 
 ---
 
@@ -2756,7 +2756,7 @@ the square.
 
 ## Intuition
 
-**SAT math tests problem-solving, not just computation:** The math section emphasizes reasoning, pattern recognition, and applying concepts to unfamiliar situations. Understanding _why_ a method works is more valuable than memorising procedures.
+**SAT math tests problem-solving, not just computation:** The [math section](/glossary/) emphasizes reasoning, pattern recognition, and applying concepts to unfamiliar situations. Understanding _why_ a method works is more valuable than memorising procedures.
 
 **Why it matters:** SAT math scores significantly affect college admissions and scholarship eligibility.
 
@@ -2764,12 +2764,12 @@ the square.
 
 ## Summary
 
-| Domain                                | Problems | Key Topics                                                                                |
+| [Domain](/glossary/)                                | Problems | Key Topics                                                                                |
 | ------------------------------------- | -------- | ----------------------------------------------------------------------------------------- |
 | **Algebra**                           | 1-6      | Linear equations, systems, inequalities, absolute value                                   |
 | **Advanced Math**                     | 7-13     | Quadratics, polynomials, exponentials, function composition, rational equations           |
 | **Problem Solving and Data Analysis** | 14-20    | Percentages, unit conversions, regression, probability, statistics, two-way tables        |
-| **Geometry and Trigonometry**         | 21-30    | Composite areas, circle theorems, similar triangles, trigonometry, volume, polygon angles |
+| **[Geometry](/glossary/) and Trigonometry**         | 21-30    | Composite areas, circle theorems, similar triangles, trigonometry, volume, polygon angles |
 
 The most effective approach to these problems is:
 
@@ -2972,7 +2972,7 @@ unrealistic D) foreshadow a future conflict between the sisters over ownership
 > condition Section 230 protections on platforms demonstrating that their content moderation systems
 > are "viewpoint neutral." Critics counter that Webb's proposal would paradoxically force platforms
 > to over-moderate, removing legitimate speech to avoid lawsuits. Moreover, they argue, the sheer
-> volume of user-generated content makes true viewpoint neutrality practically impossible to verify.
+> [volume](/glossary/) of user-generated content makes true viewpoint neutrality practically impossible to verify.
 > The algorithmic curation that reformers cite as evidence of editorial intent is, according to
 > computer scientists, driven primarily by engagement metrics rather than ideological preferences.
 
@@ -3021,7 +3021,7 @@ A) disinterested B) unbiased C) colourless D) inactive
 
 | Choice | Analysis                                                                                                                                                                                                                                                 |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A      | More spending on moderators does not directly show over-moderation -- it could directly mean more thorough moderation.                                                                                                                                   |
+| A      | More spending on moderators does not directly show over-moderation -- it could directly [mean](/glossary/) more thorough moderation.                                                                                                                                   |
 | **B**  | This provides direct empirical evidence: platforms without liability shields remove significantly more content, suggesting that removing liability protection leads to over-moderation. This is exactly the critics' concern applied to Webb's proposal. |
 | C      | User support for moderation is irrelevant to whether Webb's proposal would cause over-moderation.                                                                                                                                                        |
 | D      | This supports neither side of the debate about over-moderation.                                                                                                                                                                                          |
@@ -3097,7 +3097,7 @@ A) disinterested B) unbiased C) colourless D) inactive
 >
 > The researchers hypothesised that lower pH would correlate with reduced coral growth. They noted
 > that the shallow zone experienced the greatest pH decrease (0.15) and also showed the largest
-> decline in growth rate (2.6 mm/yr). However, they also observed that water temperature in the
+> decline in growth [rate](/glossary/) (2.6 mm/yr). However, they also observed that water temperature in the
 > shallow zone had increased by 1.2°C over the study period, whereas the deep zone saw only a 0.3°C
 > increase. The biologists cautioned that the growth decline could therefore be driven by
 > temperature, pH, or an interaction between the two factors.
@@ -3386,7 +3386,7 @@ is moving, according to critics
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | A      | "Breakthroughs" is plural, but it is not the subject of "has enabled." The subject is the entire noun clause or the situation described -- more precisely, the singular antecedent of the sentence is the collective concept of breakthroughs as a single development. However, the most important point is that "breakthroughs...has" is grammatically defensible as a collective subject. On the SAT, this sentence could be rewritten, but "has enabled" treats the development as a singular unified event, which is acceptable. |
 | **B**  | "Has enabled" is correct. The verb refers to the overall development -- the breakthroughs collectively have enabled the systems. In SAT conventions, this collective treatment is acceptable.                                                                                                                                                                                                                                                                                                                                        |
-| C      | "Have been enabled" shifts to passive voice and changes the meaning (something enabled the breakthroughs, not the other way around).                                                                                                                                                                                                                                                                                                                                                                                                 |
+| C      | "Have been enabled" shifts to [passive voice](/glossary/) and changes the meaning (something enabled the breakthroughs, not the other way around).                                                                                                                                                                                                                                                                                                                                                                                                 |
 | D      | "Having" creates an awkward construction without a main clause.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 **Q25. Correct answer: C**
@@ -3421,7 +3421,7 @@ is moving, according to critics
 | Choice | Analysis                                                                                                                                                                                                                                                                         |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | A      | Removing "society's ability to establish appropriate safeguards" changes the meaning.                                                                                                                                                                                            |
-| B      | This is barely shorter than the original and does not achieve meaningful conciseness.                                                                                                                                                                                            |
+| B      | This is barely shorter than the original and does not achieve meaningful [conciseness](/glossary/).                                                                                                                                                                                            |
 | **C**  | "Critics warn rapid AI development may outpace the creation of adequate safeguards" conveys the same meaning in fewer words by replacing wordy phrases ("outstrip society's ability to establish appropriate safeguards" becomes "outpace the creation of adequate safeguards"). |
 | D      | This is longer, more informal, and less precise than the original.                                                                                                                                                                                                               |
 
@@ -3446,7 +3446,7 @@ is moving, according to critics
 
 ## Summary
 
-These five passages cover the full range of question types on the digital SAT Reading & Writing
+These five passages cover the full [range](/glossary/) of question types on the digital SAT Reading & Writing
 section:
 
 - **Passage 1 (Literature):** Command of Evidence, Words in Context, Text Structure and Purpose,
@@ -3455,7 +3455,7 @@ section:
   Counterarguments
 - **Passage 3 (Science):** Quantitative Reasoning, Scientific Reasoning, Evaluating Hypotheses
 - **Passage 4 (Paired Passages):** Cross-text comparison, author perspective
-- **Passage 5 (Grammar/Editing):** Subject-verb agreement, pronoun ambiguity, transitions, sentence
+- **Passage 5 (Grammar/Editing):** [Subject-verb agreement](/glossary/), pronoun ambiguity, transitions, sentence
   placement, conciseness
 
 For each question, the key strategy remains the same: the correct answer is always grounded in the
@@ -3542,7 +3542,7 @@ $3x + 7 = 22 \implies 3x = 15 \implies x = 5$. Then $6x + 14 = 30 + 14 = 44$. Al
 
 ### Q2, Linear Equations
 
-A line passes through the points $(2, 5)$ and $(6, 13)$. What is the slope of the line?
+A line passes through the points $(2, 5)$ and $(6, 13)$. What is the [slope](/glossary/) of the line?
 
 | # | Option |
 | --- | --- |
@@ -3591,7 +3591,7 @@ What are the solutions to $x^2 - 5x + 6 = 0$?
 
 **Correct: B** (index 1)
 
-Factoring: $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
+[Factoring](/glossary/): $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
 
 `easy`1 mark
 
@@ -3618,7 +3618,7 @@ $32 = 2^5$, so $x = 5$.
 
 ### Q6, Ratios
 
-The ratio of boys to girls in a class is 3:5. If there are 24 students total, how many are girls?
+The [ratio](/glossary/) of boys to girls in a class is 3:5. If there are 24 students total, how many are girls?
 
 | # | Option |
 | --- | --- |
@@ -3688,7 +3688,7 @@ A rectangle has a length of 12 and a width of 5. What is the length of the diago
 
 **Correct: A** (index 0)
 
-By the Pythagorean theorem: $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169} = 13$.
+By the [Pythagorean theorem](/glossary/): $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169} = 13$.
 
 `easy`1 mark
 
@@ -3696,7 +3696,7 @@ By the Pythagorean theorem: $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169
 
 ### Q10, Circle Geometry
 
-What is the area of a circle with radius 7? (Use $\pi \approx \frac{22}{7}$)
+What is the [area](/glossary/) of a [circle](/glossary/) with radius 7? (Use $\pi \approx \frac{22}{7}$)
 
 | # | Option |
 | --- | --- |
@@ -3715,7 +3715,7 @@ Area $= \pi r^2 = \frac{22}{7} \times 49 = 22 \times 7 = 154$.
 
 ### Q11, Probability
 
-A bag contains 3 red, 5 blue, and 2 green marbles. What is the probability of randomly selecting a blue marble?
+A bag contains 3 red, 5 blue, and 2 green marbles. What is the [probability](/glossary/) of randomly selecting a blue marble?
 
 | # | Option |
 | --- | --- |
@@ -3734,7 +3734,7 @@ Total = 10. Blue = 5. $P(\text{blue}) = \frac{5}{10} = \frac{1}{2}$.
 
 ### Q12, Statistics
 
-The mean of five numbers is 20. If four of the numbers are 15, 18, 22, and 25, what is the fifth number?
+The [mean](/glossary/) of five numbers is 20. If four of the numbers are 15, 18, 22, and 25, what is the fifth number?
 
 | # | Option |
 | --- | --- |
@@ -4014,7 +4014,7 @@ How does the passage transition from the Fleming story to the broader argument?
 
 | # | Option |
 | --- | --- |
-| A | By presenting a counterargument |
+| A | By presenting a [counterargument](/glossary/) |
 | B | By using the penicillin story as a specific example of a general principle |
 | C | By changing the subject entirely |
 | D | By quoting expert opinions |
@@ -4052,7 +4052,7 @@ Both passages emphasise the importance of collaboration, Passage A argues for co
 
 > In 1961, the economist William Nordhaus noted that the price of artificial light had fallen by a factor of more than a thousand over the preceding century. He used this observation to construct an index of economic wellbeing, the Nordhaus light index, arguing that the cost of basic goods is a better measure of living standards than GDP alone. The light index tells a story of extraordinary progress: what once required a day's wages now costs mere minutes of labour.
 >
-> But the light index also reveals something troubling. Despite the dramatic reduction in the cost of light, the average person today spends roughly the same proportion of their income on illumination as they did two centuries ago. This paradox, known as the Jevons paradox, occurs when efficiency gains are offset by increased consumption. We don't just buy cheaper light; we buy more of it: larger homes, brighter screens, illuminated billboards, 24-hour cities. The savings from efficiency are consumed by expansion.
+> But the light index also reveals something troubling. Despite the dramatic reduction in the cost of light, the average person today spends roughly the same [proportion](/glossary/) of their income on illumination as they did two centuries ago. This paradox, known as the Jevons paradox, occurs when efficiency gains are offset by increased consumption. We don't just buy cheaper light; we buy more of it: larger homes, brighter screens, illuminated billboards, 24-hour cities. The savings from efficiency are consumed by expansion.
 >
 > The Jevons paradox has implications beyond light. As cars became more fuel-efficient, people drove more. As computing became cheaper, we created exponentially more data. As communication became instant and free, we produced more messages than we could ever read. Efficiency, it seems, does not guarantee sustainability.
 
@@ -4096,7 +4096,7 @@ The passage states: "We don't just buy cheaper light; we buy more of it: larger 
 
 ### Q30, Tone and Purpose
 
-The author's tone in the final paragraph is best described as:
+The author's [tone](/glossary/) in the final paragraph is best described as:
 
 | # | Option |
 | --- | --- |
@@ -4290,7 +4290,7 @@ Which transition best completes the sentence?
 
 ### Q40, Parallel Structure
 
-Which sentence maintains parallel structure?
+Which sentence maintains [parallel structure](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -4358,7 +4358,7 @@ Which sentence uses apostrophes correctly?
 
 **Correct: B** (index 1)
 
-"It's" (with apostrophe) means "it is," not possessive. "Children's" correctly shows possession. "Teachers meeting" needs an apostrophe: "teachers' meeting." "Cat's" is singular possessive, but "ate all their food" suggests multiple cats (should be "cats' ate" or "cats ate").
+"It's" (with [apostrophe](/glossary/)) means "it is," not possessive. "Children's" correctly shows possession. "Teachers meeting" needs an apostrophe: "teachers' meeting." "Cat's" is singular possessive, but "ate all their food" suggests multiple cats (should be "cats' ate" or "cats ate").
 
 `medium`1 mark
 
@@ -4366,7 +4366,7 @@ Which sentence uses apostrophes correctly?
 
 ### Q44, Active vs Passive Voice
 
-Which sentence uses active voice?
+Which sentence uses [active voice](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -4377,7 +4377,7 @@ Which sentence uses active voice?
 
 **Correct: C** (index 2)
 
-Active voice has the subject performing the action: "The chef (subject) baked (verb) the cake (object)." Passive voice has the subject receiving the action.
+Active voice has the subject performing the action: "The chef (subject) baked (verb) the cake (object)." [Passive voice](/glossary/) has the subject receiving the action.
 
 `easy`1 mark
 
@@ -4385,7 +4385,7 @@ Active voice has the subject performing the action: "The chef (subject) baked (v
 
 ### Q45, Dangling Modifiers
 
-Which sentence contains a dangling modifier?
+Which sentence contains a [dangling modifier](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -4596,7 +4596,7 @@ split into two adaptive modules of 27 questions each (32 minutes per module). Al
 multiple-choice with four answer options.
 
 Questions are organised by passage -- each passage (or pair of passages) is accompanied by a set of
-questions that test a range of skills. Unlike the paper-based SAT, the digital version presents
+questions that test a [range](/glossary/) of skills. Unlike the paper-based SAT, the digital version presents
 shorter passages (in most cases 25-150 words) with a single question per passage (or occasionally
 two).
 
@@ -4604,7 +4604,7 @@ two).
 
 <div class="table-wrap">
 
-| Domain                           | Approximate Weight | Question Count |
+| [Domain](/glossary/)                           | Approximate Weight | Question Count |
 | -------------------------------- | ------------------ | -------------- |
 | **Information and Ideas**        | ~26%               | 12-14          |
 | **Craft and Structure**          | ~28%               | 13-15          |
@@ -4665,11 +4665,11 @@ passage_, not its most common dictionary definition.
 
 1. Read the surrounding sentence carefully to determine the context.
 2. Substitute each answer choice into the sentence and ask: does this make sense?
-3. Eliminate words that are too broad, too narrow, or have the wrong connotation.
+3. Eliminate words that are too broad, too narrow, or have the wrong [connotation](/glossary/).
 4. The correct answer must maintain the logical flow and meaning of the passage.
 
 > **Key principle:** Many answer choices will be valid definitions of the word, but only one will be
-> the correct meaning _in context_. Pay attention to connotation (positive/negative tone) and part
+> the correct meaning _in context_. Pay attention to connotation (positive/negative [tone](/glossary/)) and part
 > of speech.
 
 #### Standard English Conventions
@@ -4678,8 +4678,8 @@ These questions test grammar, punctuation, and sentence structure.
 
 **Strategy:**
 
-1. Identify the grammatical concept being tested (subject-verb agreement, pronoun consistency,
-   parallel structure, etc.).
+1. Identify the grammatical concept being tested ([subject-verb agreement](/glossary/), pronoun consistency,
+   [parallel structure](/glossary/), etc.).
 2. Read the full sentence, not just the underlined portion, to identify errors.
 3. For punctuation questions, consider how each choice affects the sentence structure (independent
    vs. dependent clauses).
@@ -4691,8 +4691,8 @@ These questions focus on logical organisation, clarity, and effectiveness of wri
 
 **Strategy:**
 
-1. Determine what the question is asking about -- transitions, sentence placement, relevance, or
-   conciseness.
+1. Determine what the question is asking about -- transitions, sentence placement, [relevance](/glossary/), or
+   [conciseness](/glossary/).
 2. For transition questions, identify the logical relationship between the sentences (contrast,
    continuation, cause/effect, emphasis).
 3. For placement questions, consider how the sentence connects to the surrounding context.
@@ -4700,7 +4700,7 @@ These questions focus on logical organisation, clarity, and effectiveness of wri
 
 #### Text Structure and Purpose
 
-These questions ask about the overall purpose, structure, or rhetorical strategy of a passage.
+These questions ask about the overall purpose, structure, or [rhetorical strategy](/glossary/) of a passage.
 
 **Strategy:**
 
@@ -4748,7 +4748,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
   - Correct: "The _collection of paintings_ **is** on display."
   - Incorrect: "The collection of paintings _are_ on display."
 
-**Pronoun-Antecedent Agreement:**
+**[Pronoun-Antecedent Agreement](/glossary/):**
 
 - Pronouns must agree in number and person with their antecedents.
   - Correct: "Each student must submit _his or her_ assignment."
@@ -4785,7 +4785,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
 
 - Introduce a list, explanation, or quotation after an independent clause.
   - Correct: "There are three stages: planning, execution, and review."
-- Do not use a colon after a verb or preposition that by definition introduces a list.
+- Do not use a [colon](/glossary/) after a verb or preposition that by definition introduces a list.
 
 **Dashes:**
 
@@ -4801,7 +4801,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
 
 ### Transitions and Logical Structure
 
-Transition words signal the logical relationship between ideas. Common categories:
+[Transition words](/glossary/) signal the logical relationship between ideas. Common categories:
 
 <div class="table-wrap">
 
@@ -4863,7 +4863,7 @@ The SAT tests vocabulary through context, not rote memorisation. Key strategies:
 
 ### Main Idea and Primary Purpose
 
-Identifying the main idea requires distinguishing between:
+Identifying the [main idea](/glossary/) requires distinguishing between:
 
 - **Thesis** -- The author's central claim or argument.
 - **Topic** -- The general subject matter (broader than the thesis).
@@ -4886,7 +4886,7 @@ The SAT tests your ability to identify rhetorical strategies:
 | Strategy                | Purpose                         | Example Signal                         |
 | ----------------------- | ------------------------------- | -------------------------------------- |
 | **Analogy**             | Clarify a concept by comparison | "like," "similar to," "just as"        |
-| **Appeal to emotion**   | Persuade through feeling        | Vivid imagery, emotional language      |
+| **Appeal to emotion**   | Persuade through feeling        | Vivid [imagery](/glossary/), emotional language      |
 | **Appeal to logic**     | Persuade through reason         | Statistics, logical arguments          |
 | **Appeal to authority** | Persuade through expertise      | Citations, expert testimony            |
 | **Repetition**          | Emphasise a point               | Repeated words or phrases              |
@@ -4949,7 +4949,7 @@ The SAT tests your ability to identify rhetorical strategies:
 The Reading & Writing section tests four core domains: Information and Ideas, Craft and Structure,
 Standard English Conventions, and Expression of Ideas. Success depends on:
 
-- Reading passages carefully and identifying the author's purpose, structure, and evidence.
+- Reading passages carefully and identifying the [author's purpose](/glossary/), structure, and evidence.
 - Understanding vocabulary and grammar in context, not through rote memorisation.
 - Applying evidence-based reasoning to every answer choice.
 - Managing time effectively across 54 questions in 64 minutes.
@@ -4959,14 +4959,14 @@ answer is grounded in the text.
 
 ## Cross-References
 
-- [Mathematics](/mathematics/) -- Numerical reasoning and data interpretation skills overlap with the Problem Solving domain here.
+- [Mathematics](/mathematics/) -- Numerical reasoning and [data interpretation](/glossary/) skills overlap with the Problem Solving domain here.
 - [Comprehension](/reading/comprehension/) -- Detailed strategies for command of evidence and main idea questions extend the overview here.
 - [Grammar](/reading/grammar/) -- Comprehensive coverage of standard English conventions builds on the writing rules outlined here.
 - [Essay](/writing/essay/) -- Essay writing strategies apply the analytical and organisational skills tested in Expression of Ideas.
 
 ## Intuition
 
-SAT Reading and Writing tests your ability to understand, analyze, and communicate ideas evidently. Reading is not about speed but about precision: you must identify the author's purpose, tone, and argument structure. Writing questions test whether you can improve clarity and correctness, like an editor who cuts unnecessary words and fixes grammatical errors. The best approach is to read actively, asking yourself "what is the author trying to say?" rather than passively absorbing words.
+SAT Reading and Writing tests your ability to understand, analyze, and communicate ideas evidently. Reading is not about speed but about [precision](/glossary/): you must identify the author's purpose, tone, and [argument structure](/glossary/). Writing questions test whether you can improve clarity and correctness, like an editor who cuts unnecessary words and fixes grammatical errors. The best approach is to read actively, asking yourself "what is the author trying to say?" rather than passively absorbing words.
 
 ## Worked Examples
 
@@ -4995,7 +4995,7 @@ URL: https://sat.wyattau.com/science-question-bank/
 
 This page contains 15 practice problems covering general science topics commonly tested on
 standardised science sections such as the **ACT Science** test and other science-based assessments.
-Questions are organised by discipline and include data interpretation and experimental analysis
+Questions are organised by discipline and include [data interpretation](/glossary/) and experimental analysis
 problems.
 
 ---
@@ -5060,7 +5060,7 @@ $$
 
 In a certain plant species, flower colour is controlled by a single gene with two alleles: red ($R$)
 is dominant over white ($r$). A heterozygous plant ($Rr$) is crossed with a homozygous white plant
-($rr$). What is the expected phenotypic ratio of the offspring?
+($rr$). What is the expected phenotypic [ratio](/glossary/) of the offspring?
 
 **Solution:**
 
@@ -5096,7 +5096,7 @@ $rr$ displays the recessive white phenotype.
 ### Problem 3: Enzyme Kinetics
 
 An enzyme-catalysed reaction is studied at different substrate concentrations. The initial reaction
-rate is measured and the following data obtained:
+[rate](/glossary/) is measured and the following data obtained:
 
 <div class="table-wrap">
 
@@ -5206,7 +5206,7 @@ $$
 
 ### Problem 5: Gas Laws
 
-A gas occupies a volume of 2.00 L at a pressure of 1.50 atm and a temperature of 300 K. If the
+A gas occupies a [volume](/glossary/) of 2.00 L at a pressure of 1.50 atm and a temperature of 300 K. If the
 pressure is increased to 3.00 atm and the temperature is raised to 450 K, what is the new volume?
 
 **Solution:**
@@ -5552,7 +5552,7 @@ What is the acceleration of the ball, and how far does it fall in the first 3 se
 
 **Solution:**
 
-The acceleration is the slope of the velocity–time graph:
+The acceleration is the [slope](/glossary/) of the velocity–time graph:
 
 $$
 a = \frac{\Delta v}{\Delta t} = \frac{9.8 - 0}{1 - 0} = 9.8 \text{ m/s}^2
@@ -5560,7 +5560,7 @@ $$
 
 (Checking: $\frac{39.2}{4} = 9.8$, consistent throughout.)
 
-Distance in the first 3 seconds (area under the velocity–time graph, or using
+Distance in the first 3 seconds ([area](/glossary/) under the velocity–time graph, or using
 $s = \frac{1}{2}at^2$):
 
 $$
@@ -5657,7 +5657,7 @@ D indicates the river has sufficient self-purification capacity.
   experimenter changes; the dependent variable is the one measured. Mixing these up leads to
   incorrect conclusions about causation.
 - **Stating a correlation implies causation.** Just because two variables change together does not
-  mean one causes the other. SAT science questions frequently test this distinction.
+  [mean](/glossary/) one causes the other. SAT science questions frequently test this distinction.
 - **Forgetting to mention controlled variables.** Every experiment has variables that must be kept
   constant. Omitting them from an experimental design answer loses marks.
 - **Describing data without using numbers.** Vague descriptions like "the value increases" are
@@ -5712,12 +5712,12 @@ SAT mathematics study notes - Algebra
 
 ## Key Concepts
 
-- **Linear Equations**: y = mx + b models constant rate of change. Slope m = rise/run; b is the starting value. Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
-- **Quadratic Equations**: y = ax² + bx + c models parabolic relationships. Solutions found by factoring, completing the square, or the quadratic formula: x = (-b ± √(b²-4ac)) / 2a.
+- **Linear Equations**: y = mx + b models constant [rate](/glossary/) of change. [Slope](/glossary/) m = rise/run; b is the starting value. Parallel lines have equal slopes; perpendicular lines have negative reciprocal slopes.
+- **Quadratic Equations**: y = ax² + bx + c models parabolic relationships. Solutions found by [factoring](/glossary/), completing the square, or the [quadratic formula](/glossary/): x = (-b ± √(b²-4ac)) / 2a.
 - **Systems of Equations**: two or more equations solved simultaneously. Use substitution (solve one equation, substitute into the other) or elimination (add/subtract equations to eliminate a variable).
-- **Inequalities**: like equations but with <, >, ≤, ≥. Flip the inequality when multiplying/dividing by a negative number.
+- **Inequalities**: like equations but with <, >, ≤, ≥. Flip the [inequality](/glossary/) when multiplying/dividing by a negative number.
 - **Exponents and Radicals**: $a^m \cdot a^n = a^{m+n}$, $(a^m)^n = a^{mn}$, $\sqrt[n]{a^m} = a^{m/n}$.
-- **Absolute Value**: $|x| = x$ if $x \geq 0$, $|x| = -x$ if $x < 0$. Solve by considering both cases.
+- **[Absolute Value](/glossary/)**: $|x| = x$ if $x \geq 0$, $|x| = -x$ if $x < 0$. Solve by considering both cases.
 
 ## Key Formulas
 
@@ -5727,8 +5727,8 @@ SAT mathematics study notes - Algebra
 | ------- | --------- | ------------- |
 | Slope | $m = \frac{y_2 - y_1}{x_2 - x_1}$ | Finding rate of change between two points |
 | Quadratic Formula | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ | Solving $ax^2 + bx + c = 0$ when factoring fails |
-| Discriminant | $\Delta = b^2 - 4ac$ | Positive: 2 real roots; Zero: 1 repeated root; Negative: no real roots |
-| Vertex Form | $y = a(x-h)^2 + k$ | Identifying vertex $(h, k)$ of parabola |
+| [Discriminant](/glossary/) | $\Delta = b^2 - 4ac$ | Positive: 2 real roots; Zero: 1 repeated root; Negative: no real roots |
+| [Vertex](/glossary/) Form | $y = a(x-h)^2 + k$ | Identifying vertex $(h, k)$ of parabola |
 | Distance | $d = \sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}$ | Distance between two points |
 | Midpoint | $M = \left(\frac{x_1+x_2}{2}, \frac{y_1+y_2}{2}\right)$ | Finding the centre of a line segment |
 
@@ -5833,7 +5833,7 @@ Algebra is the art of solving mysteries by letting unknowns represent clues. Whe
 
 ## Cross-References
 
-- [Geometry](/mathematics/geometry/) -- Algebraic techniques are used to solve geometric problems including coordinate geometry and equations of circles.
+- [Geometry](/mathematics/geometry/) -- Algebraic techniques are used to solve geometric problems including [coordinate geometry](/glossary/) and equations of circles.
 - [Data Analysis](/mathematics/data-analysis/) -- Statistical formulas and linear models use algebraic manipulation to calculate means, slopes, and correlations.
 - [Reading Comprehension](/reading/comprehension/) -- Interpreting graphs and tables in reading passages requires algebraic reasoning.
 
@@ -5862,12 +5862,12 @@ SAT mathematics study notes - Data analysis
 
 ## Key Concepts
 
-- **Mean**: arithmetic average = sum of values / number of values. Sensitive to outliers.
-- **Median**: middle value when sorted. More robust than mean for skewed data.
-- **Mode**: most frequent value. Can have multiple modes.
-- **Standard Deviation**: measures spread from the mean. Low = data clusters near mean; high = data spreads out.
-- **Probability**: P(event) = favorable outcomes / total outcomes. Independent events multiply; mutually exclusive events add.
-- **Percentiles**: the value below which a given percentage of data falls. Median = 50th percentile.
+- **[Mean](/glossary/)**: arithmetic average = sum of values / number of values. Sensitive to outliers.
+- **[Median](/glossary/)**: middle value when sorted. More robust than mean for skewed data.
+- **[Mode](/glossary/)**: most frequent value. Can have multiple modes.
+- **[Standard Deviation](/glossary/)**: measures spread from the mean. Low = data clusters near mean; high = data spreads out.
+- **[Probability](/glossary/)**: P(event) = favorable outcomes / total outcomes. Independent events multiply; mutually exclusive events add.
+- **Percentiles**: the value below which a given percentage of data falls. Median = 50th [percentile](/glossary/).
 - **Scatterplots**: show the relationship between two variables. Look for positive/negative/no correlation and linear/non-linear patterns.
 
 ## Key Formulas
@@ -5878,7 +5878,7 @@ SAT mathematics study notes - Data analysis
 | --------- | --------- | --------- |
 | Mean | $\bar{x} = \frac{\sum x_i}{n}$ | Values 2,4,6: mean = 4 |
 | Median | Middle value (or average of two middle values) | Values 1,3,5: median = 3 |
-| Range | $\text{max} - \text{min}$ | Values 2,5,9: range = 7 |
+| [Range](/glossary/) | $\text{max} - \text{min}$ | Values 2,5,9: range = 7 |
 | Probability | $P(A) = \frac{\text{favourable}}{\text{total}}$ | 3 red out of 10: $P(\text{red}) = 0.3$ |
 | Independent events | $P(A \cap B) = P(A) \cdot P(B)$ | $P(\text{heads}) \cdot P(\text{heads}) = 0.25$ |
 | Mutually exclusive | $P(A \cup B) = P(A) + P(B)$ | $P(1) + P(2) = \frac{1}{6} + \frac{1}{6} = \frac{1}{3}$ |
@@ -5933,10 +5933,10 @@ Step 3: P(both red) = $\frac{3}{8} \times \frac{2}{7} = \frac{6}{56} = \frac{3}{
 
 ### Example 3: Reading a Scatterplot
 
-**Problem:** A scatterplot shows test scores (x-axis) vs study hours (y-axis). The points form an upward-sloping cloud. What can you conclude?
+**Problem:** A [scatterplot](/glossary/) shows test scores (x-axis) vs study hours (y-axis). The points form an upward-sloping cloud. What can you conclude?
 
 **Solution:**
-Step 1: Upward slope = positive correlation (more hours → higher scores)
+Step 1: Upward [slope](/glossary/) = positive correlation (more hours → higher scores)
 Step 2: Cloud shape = correlation is not perfect (some scatter)
 Step 3: You CANNOT conclude causation, other factors (prior knowledge, sleep) may be involved
 
@@ -5968,7 +5968,7 @@ Data analysis is the art of finding signal in noise. A dataset is like a crowd o
 ## Cross-References
 
 - [Algebra](/mathematics/algebra/) -- Linear regression and statistical formulas use algebraic equations to model relationships between variables.
-- [Geometry](/mathematics/geometry/) -- Probability and data interpretation questions may involve geometric representations such as scatterplots.
+- [Geometry](/mathematics/geometry/) -- Probability and [data interpretation](/glossary/) questions may involve geometric representations such as scatterplots.
 - [Writing Language](/writing/language/) -- Interpreting data in evidence-based writing requires understanding of statistics and data presentation.
 
 ## Related in this track
@@ -5992,15 +5992,15 @@ URL: https://sat.wyattau.com/mathematics/geometry/
 
 ## Geometry
 
-SAT mathematics study notes - Geometry
+SAT mathematics study notes - [Geometry](/glossary/)
 
 ## Key Concepts
 
-- **Area Formulas**: triangle = ½bh, rectangle = lw, circle = πr², trapezoid = ½(b₁+b₂)h
-- **Volume Formulas**: rectangular prism = lwh, cylinder = πr²h, sphere = ⁴⁄₃πr³
-- **Pythagorean Theorem**: a² + b² = c² for right triangles. Special triples: 3-4-5, 5-12-13, 8-15-17.
+- **[Area](/glossary/) Formulas**: triangle = ½bh, rectangle = lw, [circle](/glossary/) = πr², trapezoid = ½(b₁+b₂)h
+- **[Volume](/glossary/) Formulas**: rectangular prism = lwh, cylinder = πr²h, sphere = ⁴⁄₃πr³
+- **[Pythagorean Theorem](/glossary/)**: a² + b² = c² for right triangles. Special triples: 3-4-5, 5-12-13, 8-15-17.
 - **Angle Relationships**: vertical angles are equal, supplementary angles sum to 180°, complementary angles sum to 90°.
-- **Coordinate Geometry**: distance formula = √((x₂-x₁)² + (y₂-y₁)²), midpoint = ((x₁+x₂)/2, (y₁+y₂)/2)
+- **[Coordinate Geometry](/glossary/)**: distance formula = √((x₂-x₁)² + (y₂-y₁)²), midpoint = ((x₁+x₂)/2, (y₁+y₂)/2)
 - **Similar Triangles**: proportional sides, equal angles. Scale factor k means area scales by k².
 - **Circle Theorems**: inscribed angle = ½ × central angle; tangent ⊥ radius.
 
@@ -6111,7 +6111,7 @@ Geometry is the language of shapes and space. Angles are the conversation betwee
 ## Cross-References
 
 - [Algebra](/mathematics/algebra/) -- Coordinate geometry combines algebraic equations with geometric shapes to solve problems involving lines and circles.
-- [Data Analysis](/mathematics/data-analysis/) -- Area and volume calculations appear in data interpretation questions involving real-world contexts.
+- [Data Analysis](/mathematics/data-analysis/) -- Area and volume calculations appear in [data interpretation](/glossary/) questions involving real-world contexts.
 - [Reading Comprehension](/reading/comprehension/) -- Visual information in passages such as maps and diagrams requires geometric reasoning.
 
 ## Related in this track
@@ -6205,12 +6205,12 @@ built-in Desmos graphing calculator.
 
 <div class="table-wrap">
 
-| Domain                                | Approximate Weight | Question Count |
+| [Domain](/glossary/)                                | Approximate Weight | Question Count |
 | ------------------------------------- | ------------------ | -------------- |
 | **Algebra**                           | ~35%               | 13-15          |
 | **Advanced Math**                     | ~35%               | 13-15          |
 | **Problem Solving and Data Analysis** | ~15%               | 5-7            |
-| **Geometry and Trigonometry**         | ~15%               | 5-7            |
+| **[Geometry](/glossary/) and Trigonometry**         | ~15%               | 5-7            |
 
 </div>
 
@@ -6262,7 +6262,7 @@ Three solution methods:
 **Key concepts:**
 
 - A system has **one solution** if the lines intersect (different slopes).
-- A system has **no solution** if the lines are parallel (same slope, different intercepts).
+- A system has **no solution** if the lines are parallel (same [slope](/glossary/), different intercepts).
 - A system has **infinitely many solutions** if the lines are identical (same slope and intercept).
 
 ### Linear Functions and Graphs
@@ -6270,9 +6270,9 @@ Three solution methods:
 The equation of a line: $y = mx + b$
 
 - $m$ = slope $= \frac{\Delta y}{\Delta x} = \frac{y_2 - y_1}{x_2 - x_1}$
-- $b$ = y-intercept (value of $y$ when $x = 0$)
+- $b$ = [y-intercept](/glossary/) (value of $y$ when $x = 0$)
 
-**Forms of a linear equation:**
+**Forms of a [linear equation](/glossary/):**
 
 <div class="table-wrap">
 
@@ -6291,7 +6291,7 @@ negative reciprocals ($m_1 \cdot m_2 = -1$).
 
 **Standard form:** $f(x) = ax^2 + bx + c$
 
-**Vertex form:** $f(x) = a(x - h)^2 + k$, where $(h, k)$ is the vertex.
+**[Vertex](/glossary/) form:** $f(x) = a(x - h)^2 + k$, where $(h, k)$ is the vertex.
 
 **Factored form:** $f(x) = a(x - r_1)(x - r_2)$, where $r_1, r_2$ are the x-intercepts (roots).
 
@@ -6305,7 +6305,7 @@ $$
 
 The vertex is at $x = -\frac{b}{2a}$.
 
-**The discriminant** $D = b^2 - 4ac$ determines the nature of the roots:
+**The [discriminant](/glossary/)** $D = b^2 - 4ac$ determines the nature of the roots:
 
 <div class="table-wrap">
 
@@ -6317,9 +6317,9 @@ The vertex is at $x = -\frac{b}{2a}$.
 
 </div>
 
-**Factoring quadratics:** Look for integer factor pairs of $ac$ that sum to $b$.
+**[Factoring](/glossary/) quadratics:** Look for integer factor pairs of $ac$ that sum to $b$.
 
-**The quadratic formula:**
+**The [quadratic formula](/glossary/):**
 
 $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
@@ -6351,15 +6351,15 @@ $$
 (a + b)(a - b) = a^2 - b^2
 $$
 
-**Division:** Use polynomial long division or synthetic division. The Remainder Theorem states that
+**Division:** Use [polynomial](/glossary/) long division or synthetic division. The Remainder Theorem states that
 the remainder when $P(x)$ is divided by $(x - c)$ is $P(c)$. The Factor Theorem states that
 $(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.
 
 ### Functions and Their Graphs
 
-A function $f$ maps each input $x$ to exactly one output $f(x)$.
+A [function](/glossary/) $f$ maps each input $x$ to exactly one output $f(x)$.
 
-**Domain:** The set of all valid inputs. **Range:** The set of all possible outputs.
+**Domain:** The set of all valid inputs. **[Range](/glossary/):** The set of all possible outputs.
 
 **Key function families:**
 
@@ -6367,10 +6367,10 @@ A function $f$ maps each input $x$ to exactly one output $f(x)$.
 
 | Function       | Equation               | Graph Shape       | Key Feature              |
 | -------------- | ---------------------- | ----------------- | ------------------------ |
-| Linear         | $f(x) = mx + b$        | Straight line     | Constant rate of change  |
+| Linear         | $f(x) = mx + b$        | Straight line     | Constant [rate](/glossary/) of change  |
 | Quadratic      | $f(x) = ax^2 + bx + c$ | Parabola          | Vertex, axis of symmetry |
 | Exponential    | $f(x) = a \cdot b^x$   | Exponential curve | Horizontal asymptote     |
-| Absolute value | $f(x) = \|x\|$         | V-shape           | Vertex at origin         |
+| [Absolute value](/glossary/) | $f(x) = \|x\|$         | V-shape           | Vertex at origin         |
 | Square root    | $f(x) = \sqrt{x}$      | Half parabola     | Domain: $x \geq 0$       |
 
 </div>
@@ -6387,7 +6387,7 @@ A function $f$ maps each input $x$ to exactly one output $f(x)$.
 
 ### Inequalities
 
-**Linear inequalities:** Solve like equations, but reverse the inequality sign when multiplying or
+**Linear inequalities:** Solve like equations, but reverse the [inequality](/glossary/) sign when multiplying or
 dividing by a negative number.
 
 - $ax + b > 0 \implies x > -\frac{b}{a}$ (if $a > 0$)
@@ -6493,7 +6493,7 @@ $$
 \cos(2\theta) = \cos^2\theta - \sin^2\theta
 $$
 
-**Unit circle:** A circle of radius 1 centred at the origin. Key values at standard angles:
+**Unit [circle](/glossary/):** A circle of radius 1 centred at the origin. Key values at standard angles:
 
 <div class="table-wrap">
 
@@ -6528,7 +6528,7 @@ $$
 
 **Arc length:** $L = r\theta$ (where $\theta$ is in radians)
 
-**Arc area (sector):** $A = \frac{1}{2}r^2\theta$ (where $\theta$ is in radians)
+**Arc [area](/glossary/) (sector):** $A = \frac{1}{2}r^2\theta$ (where $\theta$ is in radians)
 
 ### Polynomial Equations
 
@@ -6558,7 +6558,7 @@ $$
 
 ### Ratios and Proportions
 
-A ratio $a:b$ expresses a relationship between two quantities. A proportion states that two ratios
+A [ratio](/glossary/) $a:b$ expresses a relationship between two quantities. A [proportion](/glossary/) states that two ratios
 are equal: $\frac{a}{b} = \frac{c}{d}$.
 
 **Strategy:** Set up a proportion and cross-multiply: $ad = bc$.
@@ -6587,11 +6587,11 @@ $$
 
 | Measure                | Definition                                                         |
 | ---------------------- | ------------------------------------------------------------------ |
-| **Mean**               | Sum of values divided by the count: $\bar{x} = \frac{\sum x_i}{n}$ |
-| **Median**             | Middle value when data is sorted                                   |
-| **Mode**               | Most frequently occurring value                                    |
+| **[Mean](/glossary/)**               | Sum of values divided by the count: $\bar{x} = \frac{\sum x_i}{n}$ |
+| **[Median](/glossary/)**             | Middle value when data is sorted                                   |
+| **[Mode](/glossary/)**               | Most frequently occurring value                                    |
 | **Range**              | Maximum minus minimum                                              |
-| **Standard deviation** | Average distance of each value from the mean                       |
+| **[Standard deviation](/glossary/)** | Average distance of each value from the mean                       |
 | **IQR**                | Third quartile minus first quartile ($Q_3 - Q_1$)                  |
 
 </div>
@@ -6609,7 +6609,7 @@ $$
 
 ### Probability
 
-**Basic probability:** $P(A) = \frac{\text{favourable outcomes}}{\text{total outcomes}}$
+**Basic [probability](/glossary/):** $P(A) = \frac{\text{favourable outcomes}}{\text{total outcomes}}$
 
 **Complement:** $P(A^c) = 1 - P(A)$
 
@@ -6617,7 +6617,7 @@ $$
 
 **Intersection (and):** $P(A \cap B) = P(A) \cdot P(B)$ if $A$ and $B$ are independent.
 
-**Conditional probability:** $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$
+**[Conditional probability](/glossary/):** $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$
 
 Two events are independent if and only if $P(A \mid B) = P(A)$.
 
@@ -6629,7 +6629,7 @@ Two events are independent if and only if $P(A \mid B) = P(A)$.
 - $r = -1$: perfect negative linear relationship
 - $r = 0$: no linear relationship
 
-**Line of best fit (least squares regression):** $\hat{y} = mx + b$
+**[Line of best fit](/glossary/) (least squares regression):** $\hat{y} = mx + b$
 
 The coefficient of determination $r^2$ represents the proportion of variance in $y$ explained by the
 linear relationship with $x$.
@@ -6657,7 +6657,7 @@ $$
 | -------- | ------------------------------------------------------------------------ |
 | Length   | 1 foot = 12 inches; 1 yard = 3 feet; 1 mile = 5280 feet                  |
 | Weight   | 1 pound = 16 ounces; 1 ton = 2000 pounds                                 |
-| Volume   | 1 cup = 8 fl oz; 1 pint = 2 cups; 1 quart = 2 pints; 1 gallon = 4 quarts |
+| [Volume](/glossary/)   | 1 cup = 8 fl oz; 1 pint = 2 cups; 1 quart = 2 pints; 1 gallon = 4 quarts |
 | Metric   | 1 km = 1000 m; 1 m = 100 cm; 1 kg = 1000 g                               |
 
 </div>
@@ -6791,8 +6791,8 @@ functions, and applying formulas become automatic.
 
 - [Reading and Writing](/reading-and-writing/) -- Evidence-based reasoning and careful reading of word problems are essential for both SAT sections.
 - [Algebra](/mathematics/algebra/) -- Detailed coverage of linear equations, quadratics, and functions extends the algebra overview here.
-- [Geometry](/mathematics/geometry/) -- Circle equations, coordinate geometry, and trigonometry are covered in greater depth in this topic.
-- [Data Analysis](/mathematics/data-analysis/) -- Statistics, probability, and data interpretation build on the Problem Solving section here.
+- [Geometry](/mathematics/geometry/) -- Circle equations, [coordinate geometry](/glossary/), and trigonometry are covered in greater depth in this topic.
+- [Data Analysis](/mathematics/data-analysis/) -- Statistics, probability, and [data interpretation](/glossary/) build on the Problem Solving section here.
 
 ## Intuition
 
@@ -6833,11 +6833,11 @@ SAT reading study notes - Comprehension
 
 ## Key Concepts
 
-- **Main Idea**: the central point the author is making. Often found in the first or last paragraph. Every detail connects back to this.
-- **Supporting Details**: facts, examples, and evidence that support the main idea. Always verify answer choices against specific textual evidence.
+- **[Main Idea](/glossary/)**: the central point the author is making. Often found in the first or last paragraph. Every detail connects back to this.
+- **[Supporting Details](/glossary/)**: facts, examples, and evidence that support the main idea. Always verify answer choices against specific textual evidence.
 - **Inferences**: logical conclusions drawn from textual evidence. Must be directly supported, not reasonable guesses.
 - **Purpose**: why the author wrote the passage or included a specific detail, to inform, persuade, entertain, or explain.
-- **Tone**: the author's attitude toward the subject, objective, critical, enthusiastic, skeptical. Determined by word choice.
+- **[Tone](/glossary/)**: the author's attitude toward the subject, objective, critical, enthusiastic, skeptical. Determined by word choice.
 - **Structure**: how the passage is organised, chronological, compare/contrast, cause/effect, problem/solution.
 
 ## Question Type Strategy
@@ -6848,7 +6848,7 @@ SAT reading study notes - Comprehension
 | --------------- | ------------- | ---------- |
 | Main idea | "primary purpose", "central claim" | Find the thesis; check first/last paragraph |
 | Detail | "according to the passage", "the author states" | Locate specific text; match exactly |
-| Inference | "implies", "suggests", "most likely" | Go one step beyond the text; no leaps |
+| [Inference](/glossary/) | "implies", "suggests", "most likely" | Go one step beyond the text; no leaps |
 | Purpose | "the author includes X to" | Ask why that detail serves the argument |
 | Tone | "the author's attitude" | Look at word choice (connotations) |
 | Vocabulary | "as used in line X", "most nearly means" | Replace the word in context; test each option |
@@ -6887,7 +6887,7 @@ Step 2: Check what claim the study supports
 Step 3: The study provides evidence for the author's argument, it is not the main point itself
 Step 4: Choose the answer that says "to provide evidence for" or "to support the claim that"
 
-**Key insight:** Specific examples, studies, and data are always in service of a broader claim. The question asks what function they serve.
+**Key insight:** Specific examples, studies, and data are always in service of a broader claim. The question asks what [function](/glossary/) they serve.
 
 ---
 
@@ -6902,7 +6902,7 @@ Step 4: Choose the answer that says "to provide evidence for" or "to support the
 
 ### Example 3: Vocabulary in Context
 
-**Problem:** "The scientist's findings were **provocative**." What does "provocative" most nearly mean?
+**Problem:** "The scientist's findings were **provocative**." What does "provocative" most nearly [mean](/glossary/)?
 
 **Solution:**
 Step 1: Read the surrounding sentences for context
@@ -6960,11 +6960,11 @@ SAT reading study notes - Grammar
 
 ## Key Concepts
 
-- **Subject-Verb Agreement**: the verb must agree with the true subject, not the nearest noun. "The group of students IS ready" (group is the subject).
-- **Pronoun-Antecedent Agreement**: pronouns must agree with their antecedents in number and gender. Use "he or she" for singular gender-neutral antecedents.
+- **[Subject-Verb Agreement](/glossary/)**: the verb must agree with the true subject, not the nearest noun. "The group of students IS ready" (group is the subject).
+- **[Pronoun-Antecedent Agreement](/glossary/)**: pronouns must agree with their antecedents in number and gender. Use "he or she" for singular gender-neutral antecedents.
 - **Comma Usage**: commas separate items in a series, set off introductory clauses, and join independent clauses with a conjunction. Never use a comma alone to join two independent clauses.
 - **Semicolons**: join two independent clauses without a conjunction. "It was late; we went home." Also separate items in complex lists.
-- **Modifier Placement**: modifiers should be placed next to the word they modify. Misplaced modifiers create ambiguity.
+- **[Modifier Placement](/glossary/)**: modifiers should be placed next to the word they modify. Misplaced modifiers create ambiguity.
 - **Apostrophes**: possessives use apostrophes ("the dog's bone"); contractions use apostrophes ("it's" = "it is"). Never use apostrophes for plurals.
 
 ## Quick Reference: Punctuation Rules
@@ -6976,9 +6976,9 @@ SAT reading study notes - Grammar
 | Comma | List items | "apples, bananas, and cherries" |
 | Comma | Introductory clause | "After the meeting, we left" |
 | Comma + conjunction | Join independent clauses | "It was late, so we left" |
-| Semicolon | Join independent clauses (no conjunction) | "It was late; we left" |
-| Colon | Introduce a list or explanation | "You need three things: time, money, and effort" |
-| Apostrophe | Possession | "the teacher's desk" |
+| [Semicolon](/glossary/) | Join independent clauses (no conjunction) | "It was late; we left" |
+| [Colon](/glossary/) | Introduce a list or explanation | "You need three things: time, money, and effort" |
+| [Apostrophe](/glossary/) | Possession | "the teacher's desk" |
 | Apostrophe | Contraction | "don't" = "do not" |
 
 </div>
@@ -7012,7 +7012,7 @@ Step 3: Correct: "Running quickly, the runner reached the finish line"
 **Solution:**
 Step 1: "The experiment failed" is an independent clause
 Step 2: "the team decided to start over" is an independent clause
-Step 3: Two independent clauses joined by only a comma = comma splice
+Step 3: Two independent clauses joined by only a comma = [comma splice](/glossary/)
 Step 4: Fix: "The experiment failed**;** the team decided to start over" (semicolon)
    OR: "The experiment failed**, so** the team decided to start over" (comma + conjunction)
 
@@ -7094,8 +7094,8 @@ SAT writing study notes - Essay
 - **Analysis**: explaining how evidence supports the thesis. Don't just list evidence, explain its significance.
 - **Organisation**: clear introduction, body paragraphs with topic sentences, and conclusion. Each body paragraph focuses on one supporting point.
 - **Transitions**: words and phrases that connect ideas between sentences and paragraphs, "however," "for example," "in contrast."
-- **Counterargument**: acknowledging and refuting opposing views strengthens your argument.
-- **Style**: varied sentence structure, precise vocabulary, and appropriate tone for the audience.
+- **[Counterargument](/glossary/)**: acknowledging and refuting opposing views strengthens your argument.
+- **Style**: varied sentence structure, precise vocabulary, and appropriate [tone](/glossary/) for the audience.
 
 ## Essay Template
 
@@ -7194,7 +7194,7 @@ The SAT essay is an argument about an argument, you are analysing how the author
 
 - [Language](/writing/language/) -- Essay writing applies the same rhetorical analysis skills tested in the writing and language section.
 - [Reading Comprehension](/reading/comprehension/) -- Analysing evidence in reading passages provides practice for constructing evidence-based arguments in essays.
-- [Data Analysis](/mathematics/data-analysis/) -- Using data and statistics as evidence in essays requires understanding of data interpretation.
+- [Data Analysis](/mathematics/data-analysis/) -- Using data and statistics as evidence in essays requires understanding of [data interpretation](/glossary/).
 
 ---
 
@@ -7216,12 +7216,12 @@ SAT writing study notes - Language
 
 ## Key Concepts
 
-- **Subject-Verb Agreement**: the verb must agree with the true subject. Ignore prepositional phrases between subject and verb.
+- **[Subject-Verb Agreement](/glossary/)**: the verb must agree with the true subject. Ignore prepositional phrases between subject and verb.
 - **Pronoun Clarity**: every pronoun must evidently refer to one antecedent. Avoid ambiguous references.
-- **Parallel Structure**: items in a list or comparison must have the same grammatical form, all gerunds, all infinitives, or all clauses.
-- **Conciseness**: eliminate redundant words and phrases. "Due to the fact that" → "because."
-- **Transition Words**: use appropriate transitions to show relationships, cause/effect, contrast, addition, sequence.
-- **Modifier Placement**: modifiers must be next to the word they modify. Dangling modifiers create confusion.
+- **[Parallel Structure](/glossary/)**: items in a list or comparison must have the same grammatical form, all gerunds, all infinitives, or all clauses.
+- **[Conciseness](/glossary/)**: eliminate redundant words and phrases. "Due to the fact that" → "because."
+- **[Transition Words](/glossary/)**: use appropriate transitions to show relationships, cause/effect, contrast, addition, sequence.
+- **[Modifier Placement](/glossary/)**: modifiers must be next to the word they modify. Dangling modifiers create confusion.
 - **Comma Rules**: use commas after introductory elements, between items in a list, and before coordinating conjunctions joining independent clauses.
 
 ## Key Rules
@@ -7234,7 +7234,7 @@ SAT writing study notes - Language
 | Parallel structure | "She likes **swimming, to run, and cycling**" | "She likes **swimming, running, and cycling**" |
 | Modifier placement | "**Walking to school**, the rain started" | "**Walking to school**, I noticed the rain started" |
 | Conciseness | "Due to the fact that" | "Because" |
-| Comma splice | "It was late**,** we went home" | "It was late**;** we went home" |
+| [Comma splice](/glossary/) | "It was late**,** we went home" | "It was late**;** we went home" |
 
 </div>
 
@@ -7291,7 +7291,7 @@ Step 1: "After reviewing the data" is a participial phrase
 Step 2: It must modify the subject of the main clause, but "the conclusion" did not review the data
 Step 3: Correct: "After reviewing the data, **the researchers found** the conclusion obvious"
 
-**Key insight:** A dangling modifier has no logical subject in the main clause. Add the missing subject.
+**Key insight:** A [dangling modifier](/glossary/) has no logical subject in the main clause. Add the missing subject.
 
 ---
 
@@ -7310,9 +7310,9 @@ Language conventions are the traffic rules of writing, they keep communication f
 
 ## Common Mistakes
 
-**Run-on sentences and fused sentences.** A run-on sentence occurs when two independent clauses are joined without proper punctuation or a conjunction. A fused sentence is two independent clauses with no punctuation at all. Fix these by adding a period, semicolon, or comma with a coordinating conjunction between the clauses.
+**Run-on sentences and fused sentences.** A [run-on sentence](/glossary/) occurs when two independent clauses are joined without proper punctuation or a conjunction. A fused sentence is two independent clauses with no punctuation at all. Fix these by adding a period, [semicolon](/glossary/), or comma with a coordinating conjunction between the clauses.
 
-**Incorrect pronoun-antecedent agreement.** Pronouns must agree with their antecedents in number and gender. When the antecedent is singular and gender-neutral, use "he or she" or restructure the sentence to avoid the pronoun. Do not use "they" as a singular pronoun on the SAT, and ensure pronoun references are unambiguous.
+**Incorrect [pronoun-antecedent agreement](/glossary/).** Pronouns must agree with their antecedents in number and gender. When the antecedent is singular and gender-neutral, use "he or she" or restructure the sentence to avoid the pronoun. Do not use "they" as a singular pronoun on the SAT, and ensure pronoun references are unambiguous.
 
 **Faulty parallel structure.** Items in a list or comparison must have the same grammatical form. For example, "She likes swimming, to run, and cycling" is not parallel; correct it to "She likes swimming, running, and cycling." Parallel structure applies to infinitives, gerunds, clauses, and any coordinated elements.
 

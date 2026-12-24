@@ -87,7 +87,7 @@ Braced block.
 
 ## `match` Expressions
 
-`match` is Rust's most powerful control flow construct. It performs exhaustive pattern matching
+`match` is Rust's most powerful control flow construct. It performs exhaustive [pattern matching](/glossary/)
 against a value and executes the first matching arm.
 
 ```rust
@@ -113,7 +113,7 @@ fn value_in_cents(coin: &Coin) -> u8 {
 
 ### Exhaustiveness
 
-The compiler verifies that every possible value is covered. Adding a new variant to an enum causes
+The compiler verifies that every possible value is covered. Adding a new [variant](/glossary/) to an [enum](/glossary/) causes
 every `match` on that enum to produce a compile error until updated:
 
 ```rust
@@ -134,7 +134,7 @@ does not bind the value.
 
 ### Match Guards
 
-Add an `if` condition to a match arm for additional filtering:
+Add an `if` condition to a [match arm](/glossary/) for additional filtering:
 
 ```rust
 let num = Some(4);
@@ -182,7 +182,7 @@ match r {
 
 ### Match as a Destructuring Tool
 
-`match` is the primary mechanism for destructuring tuples, structs, and enums:
+`match` is the primary mechanism for [destructuring](/glossary/) tuples, structs, and enums:
 
 ```rust
 struct Point { x: f64, y: f64 }
@@ -271,7 +271,7 @@ The body never executes.
 ### `for`Iterator-Based Looping
 
 `for` loops iterate over any type implementing `IntoIterator`. This includes arrays, vectors,
-Ranges, strings, hash maps, and any custom iterator:
+Ranges, strings, hash maps, and any [custom iterator](/glossary/):
 
 ```rust
 // Array
@@ -490,7 +490,7 @@ while let Some(top) = stack.pop() {
 // Prints: 3, 2, 1
 ```
 
-`while let` is less common than `for` but useful when consuming values from an iterator with a
+`while let` is less common than `for` but useful when consuming values from an [iterator](/glossary/) with a
 Specific pattern.
 
 ## `match` Ergonomics in Depth
@@ -523,7 +523,7 @@ match msg {
 
 ### Ignoring Values with `..`
 
-Use `..` to ignore remaining fields in a struct or tuple:
+Use `..` to ignore remaining fields in a [struct](/glossary/) or tuple:
 
 ```rust
 struct Point3D { x: f64, y: f64, z: f64 }
@@ -542,7 +542,7 @@ match origin {
 
 ### Binding with `ref` and `ref mut`
 
-When destructuring, values are moved by default. Use `ref` to borrow and `ref mut` to borrow
+When destructuring, values are moved by default. Use `ref` to [borrow](/glossary/) and `ref mut` to borrow
 Mutably:
 
 ```rust
@@ -865,7 +865,7 @@ assert!(result.is_err());
 
 ### Guard Clauses
 
-Move validation and early exits to the top of the function for readability:
+[Move](/glossary/) validation and early exits to the top of the function for readability:
 
 ```rust
 fn process_user(id: u64, db: &Database) -> Result<User, AppError> {
@@ -957,7 +957,7 @@ fn add_verbose(a: i32, b: i32) -> i32 {
 
 ## `panic!` and Unrecoverable Errors
 
-`panic!` terminates the current thread (unwinding by default) and is for unrecoverable bugs:
+`panic!` terminates the current [thread](/glossary/) (unwinding by default) and is for unrecoverable bugs:
 
 ```rust
 fn divide(a: f64, b: f64) -> f64 {
@@ -1065,10 +1065,10 @@ theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
+- [ownership](/glossary/), borrowing, and lifetimes
 - structs, enums, and pattern matching
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples

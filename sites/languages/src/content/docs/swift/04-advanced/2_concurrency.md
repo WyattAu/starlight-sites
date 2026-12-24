@@ -27,7 +27,7 @@ like dangling callbacks, forgotten cleanup, and race conditions.
 
 Key components:
 
-- **async/await**: Asynchronous function syntax
+- **[async/await](/glossary/)**: Asynchronous function syntax
 - **Task**: Unit of asynchronous work
 - **Actor**: Isolated, thread-safe reference type
 - **Sendable**: Protocol for safe data transfer across concurrency boundaries
@@ -287,7 +287,7 @@ Task {
 ### Actor Isolation
 
 All access to actor state must go through `await` (or from within the actor itself). The compiler
-enforces this at compile time, eliminating data races.
+enforces this at compile time, eliminating [data races](/glossary/).
 
 ```swift
 actor BankAccount {

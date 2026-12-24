@@ -19,15 +19,15 @@ description: "A is a logical unit of work that must satisfy: Comprehensive educa
 
 ### 6.1 ACID Properties
 
-A **transaction** is a logical unit of work that must satisfy:
+A **[transaction](/glossary/)** is a logical unit of work that must satisfy:
 
 <div class="table-wrap">
 
 | Property    | Meaning                                                      |
 | ----------- | ------------------------------------------------------------ |
-| Atomicity   | All or nothing: either all operations commit or none         |
-| Consistency | Transforms the database from one consistent state to another |
-| Isolation   | Concurrent transactions do not interfere with each other     |
+| [Atomicity](/glossary/)   | All or nothing: either all operations commit or none         |
+| [Consistency](/glossary/) | Transforms the database from one consistent state to another |
+| [Isolation](/glossary/)   | Concurrent transactions do not interfere with each other     |
 | Durability  | Once committed, the effects survive failures                 |
 
 </div>
@@ -48,7 +48,7 @@ SQL defines four isolation levels with increasing strictness:
 </div>
 
 - **Dirty read:** Reading uncommitted data from another transaction.
-- **Non-repeatable read:** Same query returns different results within the same transaction due to
+- **Non-repeatable read:** Same [query](/glossary/) returns different results within the same transaction due to
   updates by another transaction.
 - **Phantom read:** Same range query returns new rows due to inserts by another transaction.
 
@@ -64,7 +64,7 @@ Transactions execute one after another).
 Access the same data item, and at least one is a write. A schedule is conflict-serialisable if its
 **precedence graph** (also called serialisation graph) is acyclic.
 
-- **Precedence graph:** Nodes are transactions. Draw a directed edge $T_i \to T_j$ if an operation
+- **Precedence graph:** Nodes are transactions. Draw a directed [edge](/glossary/) $T_i \to T_j$ if an operation
   of $T_i$ conflicts with and precedes an operation of $T_j$.
 
 **Theorem 6.1.** A schedule is conflict-serialisable if and only if its precedence graph is acyclic.
@@ -73,7 +73,7 @@ _Proof sketch._ If the precedence graph has a cycle, no serial ordering can resp
 Precedence constraints, so the schedule is not conflict-serialisable. Conversely, a topological sort
 of an acyclic graph gives a serial order equivalent to the schedule. $\blacksquare$
 
-**View serialisability.** A schedule $S$ is view-serialisable if it is **view-equivalent** to a
+**[View](/glossary/) serialisability.** A schedule $S$ is view-serialisable if it is **view-equivalent** to a
 Serial schedule $S"$. View equivalence requires:
 
 1. **Initial read:** If $T_i$ reads the initial value of $Q$ in $S$ It does so in $S'$.
@@ -81,7 +81,7 @@ Serial schedule $S"$. View equivalence requires:
 3. **Final write:** If $T_i$ performs the final write of $Q$ in $S$ It does so in $S'$.
 
 Every conflict-serialisable schedule is view-serialisable, but the converse does not hold. Testing
-for view serialisability is NP-complete.
+for view serialisability is [NP-complete](/glossary/).
 
 <details>
 <summary>Worked Example 6.1: Testing Conflict Serialisability</summary>
@@ -113,7 +113,7 @@ Precedence graph has cycle: $T_1 \to T_2 \to T_1$. **Not conflict-serialisable.*
 
 **Two-Phase Locking (2PL).**
 
-**Protocol:**
+**[Protocol](/glossary/):**
 
 1. **Growing phase:** Acquire locks; do not release any.
 2. **Shrinking phase:** Release locks; do not acquire any.
@@ -220,7 +220,7 @@ describing The modification to stable storage.
 
 **Log records:** `[LSN, TxnID, PageID, BeforeImage, AfterImage, Commit/Abort]`.
 
-**ARIES (Algorithm for Recovery and Isolation Exploiting Semantics).** The standard recovery
+**ARIES ([Algorithm](/glossary/) for Recovery and Isolation Exploiting Semantics).** The standard recovery
 Algorithm used in IBM DB2, PostgreSQL, SQL Server, and others:
 
 1. **Analysis phase:** Scan the log from the last checkpoint. Identify dirty pages and active
@@ -263,7 +263,7 @@ with a Midpoint insertion strategy to avoid scan pollution.
 
 ## Intuition
 
-Transaction management guarantees that database operations follow the ACID properties: Atomicity (all or nothing), Consistency (rules are never violated), Isolation (concurrent transactions do not interfere), and Durability (committed data survives crashes). Think of a transaction as a contract: either all terms are fulfilled or none are, and no partial agreement is acceptable. The two-phase commit protocol is like a wedding ceremony: everyone prepares, then either everyone says "I do" simultaneously or the ceremony is called off.
+Transaction management guarantees that database operations follow the [ACID properties](/glossary/): Atomicity (all or nothing), Consistency (rules are never violated), Isolation (concurrent transactions do not interfere), and Durability (committed data survives crashes). Think of a transaction as a contract: either all terms are fulfilled or none are, and no partial agreement is acceptable. The two-phase commit protocol is like a wedding ceremony: everyone prepares, then either everyone says "I do" simultaneously or the ceremony is called off.
 
 ## Common Mistakes
 

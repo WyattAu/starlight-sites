@@ -17,7 +17,7 @@ description: "Bayesian inference and computation: the posterior as the principal
 </script>
 
 Bayesian inference makes one move the classical theory does not: it treats the
-parameter as a random variable with a distribution, applies Bayes' rule, and
+[parameter](/glossary/) as a random variable with a distribution, applies Bayes' rule, and
 reports the whole posterior rather than a point. The mathematics is one
 multiplication. The difficulty is entirely computational; the posterior is a
 $d$-dimensional density whose normalising constant is an integral nobody can do -
@@ -61,7 +61,7 @@ Everything of interest is a posterior expectation:
 $\mathbb{E}[\phi(\theta) \mid x] = \int \phi\,\pi(\theta\mid x)\,d\theta$. Means,
 credible intervals, predictions; all integrals against $\pi(\theta \mid x)$.
 
-Two regimes. When the model is *conjugate*; as the Beta–Bernoulli pair on
+Two regimes. When the [model](/glossary/) is *conjugate*; as the Beta–Bernoulli pair on
 [page 2](/1-probabilistic-machine-learning/statistical-decision-theory/); the
 posterior has a closed form and no computation is needed. When it is not, the
 integral must be attacked: analytically via Laplace approximation (a Gaussian
@@ -136,7 +136,7 @@ $$
 
 which is the stationarity definition. $\blacksquare$
 
-Read the proof against the algorithm: the acceptance ratio is *constructed* to
+Read the proof against the [algorithm](/glossary/): the acceptance ratio is *constructed* to
 make the flow balance, and the ratio of target densities is all that survives -
 $\pi(x)$ and $\pi(x')$ appear only as a ratio, so $\pi$ may be unnormalised.
 That is why MCMC can sample a posterior whose $m(x)$ is unknown, and it is the
@@ -180,7 +180,7 @@ repairs, and the diagnostics below detect the failure.
 
 Random-walk Metropolis explores distance $\sqrt{T}$ in $T$ steps; a diffusion.
 **Hamiltonian Monte Carlo** replaces the random walk with a physics simulation:
-augment the state with momentum $p$, define the Hamiltonian
+augment the state with [momentum](/glossary/) $p$, define the Hamiltonian
 $H(\theta, p) = -\log\pi(\theta) + \tfrac{1}{2}p^{\!\top}M^{-1}p$, simulate
 Hamiltonian dynamics for $L$ steps to propose a distant point, and accept with a
 Metropolis ratio on $\exp(-H)$. Because the dynamics conserve $H$, acceptance is

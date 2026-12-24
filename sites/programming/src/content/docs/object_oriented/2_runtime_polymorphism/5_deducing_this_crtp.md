@@ -21,23 +21,23 @@ categories:
 
 ## Explicit Object Parameters (Deducing This) and CRTP Replacement
 
-C++23 introduces **explicit object parameters** (deducing this), which eliminates the need for the
+C++23 introduces **explicit [object](/glossary/) parameters** (deducing this), which eliminates the need for the
 Curiously Recurring Template Pattern (CRTP) in most cases. This section covers the CRTP pattern, the
-New `this` parameter syntax, value category preservation, and practical patterns for fluent APIs and
-Mixin classes.
+New `this` [parameter](/glossary/) [syntax](/glossary/), value category preservation, and practical patterns for fluent APIs and
+[Mixin](/glossary/) classes.
 
 ## 5.1 The CRTP Pattern
 
 The **Curiously Recurring Template Pattern (CRTP)** is a compile-time technique where a derived
-Class passes itself as a template parameter to its base class. It enables static polymorphism -- the
+[Class](/glossary/) passes itself as a template parameter to its base class. It enables static [polymorphism](/glossary/) -- the
 Base class can call methods on the derived class without virtual dispatch [N4950 S13.3.3].
 
 ### Formal Definition
 
 CRTP is defined as follows: given a class template `Base&lt;Derived&gt;`A derived class `Derived`
 Inherits from `Base&lt;Derived&gt;`. The base class template can
-`static_cast&lt;const Derived\&>(*this)` to access the derived class"s interface. Because `Derived`
-Is a template parameter, the cast is resolved at compile time, and the call to `Derived`'s method is
+`static_cast&lt;const Derived\&>(*this)` to access the derived class"s [interface](/glossary/). Because `Derived`
+Is a template parameter, the cast is resolved at compile time, and the call to `Derived`'s [method](/glossary/) is
 A direct call (not a virtual dispatch).
 
 ```cpp
@@ -99,10 +99,10 @@ Let `Base&lt;Derived&gt;` be a CRTP base, and let `Derived` inherit from `Base&l
    because `Derived` inherits from `Base&lt;Derived&gt;` [N4950 S7.6.2.9].
 2. The call to `g()` on a reference of static type `const Derived\&` resolves to `Derived::g()` by
    ordinary overload resolution. No virtual dispatch is involved because `g()` is not virtual.
-3. The compiler knows the exact type `Derived` at the point of instantiation, so it can inline
+3. The [compiler](/glossary/) knows the exact type `Derived` at the point of instantiation, so it can inline
    `Derived::g()` into `Base&lt;Derived&gt;::f()`.
 
-Therefore, CRTP achieves static dispatch with zero runtime overhead (no vtable lookup, no
+Therefore, CRTP achieves static dispatch with zero [runtime](/glossary/) overhead (no vtable lookup, no
 Indirection). The cost is compile-time instantiation of the template for each derived type.
 
 ### Limitations of CRTP
@@ -117,7 +117,7 @@ Indirection). The cost is compile-time instantiation of the template for each de
 ## 5.2 C++23 Deducing This
 
 C++23 introduces **explicit object parameters** (also called "deducing this") [N4950 S11.4.8.3]. A
-Member function can declare its object parameter explicitly using the `this` keyword in the
+Member [function](/glossary/) can declare its object parameter explicitly using the `this` keyword in the
 Parameter list:
 
 ```cpp
@@ -189,7 +189,7 @@ struct S {
 };
 ```
 
-When `s.f()` is called, the compiler performs template argument deduction on the first parameter,
+When `s.f()` is called, the compiler performs template [argument](/glossary/) deduction on the first parameter,
 Deducing `Self` as the type of `s` (with cv-qualifiers). The call `s.f(args)` is transformed into
 `f(s, args)`.
 
@@ -246,7 +246,7 @@ int main() {
 The `Self&&` parameter deduces to:
 
 - `Counter&` when called on an lvalue (preserving the lvalue reference).
-- `Counter&&` when called on an rvalue (preserving the rvalue reference, enabling move semantics).
+- `Counter&&` when called on an rvalue (preserving the rvalue reference, enabling move [semantics](/glossary/)).
 
 This is impossible with CRTP, which can only bind to `const Derived&` or `Derived&` -- it cannot
 Distinguish between lvalue and rvalue receivers.
@@ -268,7 +268,7 @@ The deduction follows standard reference collapsing rules [N4950 S9.3.2.6]:
 
 ## 5.5 Deducing This for a Fluent API Builder
 
-Deducing this enables fluent builder patterns where the return type adapts to the most-derived
+Deducing this enables fluent [builder](/glossary/) patterns where the [return](/glossary/) type adapts to the most-derived
 Class:
 
 ```cpp
@@ -422,7 +422,7 @@ Standards, or when explicit template instantiation control is needed.
 ## 5.7 CRTP Use Cases: Static Interface Pattern
 
 CRTP (and by extension deducing this) is commonly used to enforce a compile-time interface. Unlike
-Virtual functions, this pattern produces a compile-time error if a derived class does not provide
+Virtual functions, this pattern produces a [compile-time error](/glossary/) if a derived class does not provide
 the required methods:
 
 ```cpp
@@ -544,7 +544,7 @@ with the added ability to distinguish rvalue receivers.
 
 ## 5.10 Deducing This and Multiple Inheritance
 
-Deducing this interacts with multiple inheritance in a way that requires careful attention. Because
+Deducing this interacts with multiple [inheritance](/glossary/) in a way that requires careful attention. Because
 `Self` is deduced as the **most-derived type**, a deducing-this member function in a base class has
 Access to the complete object, including members of sibling bases:
 
@@ -650,7 +650,7 @@ int main() {
 - **Name lookup differences:** A deducing-this function found by ADL behaves like a hidden friend of
   the class. It is not found by ordinary unqualified lookup unless the object type is visible. This
   can cause surprises when the function is called from a context where the class type is not in
-  scope.
+  [scope](/glossary/).
 - **Deducing this with defaulted comparison operators.** Defaulted `operator==` and `operator<=>`
   are generated as traditional member functions and cannot use deducing this. If you need to
   customize comparison behavior with deducing this, you must write the operator manually.
@@ -753,7 +753,7 @@ int main() {
 When working with deducing this and crtp, follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

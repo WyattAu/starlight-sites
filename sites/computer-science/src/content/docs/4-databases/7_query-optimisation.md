@@ -31,7 +31,7 @@ The optimiser estimates the cost of alternative execution plans and chooses the 
 Dominates.
 
 **Catalog statistics:** Table cardinality ($n$), attribute value cardinality, number of distinct
-Values, histogram of value distribution, index information.
+Values, histogram of value distribution, [index](/glossary/) information.
 
 **Selectivity estimation.** For a predicate $\sigma_{A = v}(R)$ The selectivity is approximately
 $1 / V(A, R)$ where $V(A, R)$ is the number of distinct values of $A$ in $R$.
@@ -49,7 +49,7 @@ $1 / V(A, R)$ where $V(A, R)$ is the number of distinct values of $A$ in $R$.
 
 ### 7.3 Join Algorithms
 
-**Nested-loop join.** For each tuple in $R$ Scan all of $S$.
+**Nested-loop [join](/glossary/).** For each tuple in $R$ Scan all of $S$.
 
 $$
 \mathrm{Cost} = n_R \cdot n_S \mathrm{ page} accesses (worst case)
@@ -72,7 +72,7 @@ $$
 
 Efficient for large relations, especially when both are already sorted.
 
-**Hash join.** Build a hash table on the smaller relation (build phase), then probe with the larger
+**Hash join.** Build a [hash table](/glossary/) on the smaller relation (build phase), then probe with the larger
 (probe phase).
 
 $$
@@ -93,7 +93,7 @@ Efficient if $S$ has an index on the join attribute and $n_R$ is small.
 
 The optimiser explores the space of equivalent logical plans and physical implementations. For $k$
 Joins, the number of join orderings is $O(k!)$ (left-deep trees) or $O(3^k)$ (bushy trees).
-Practical optimisers use dynamic programming with pruning.
+Practical optimisers use [dynamic programming](/glossary/) with pruning.
 
 **Heuristic transformations:**
 
@@ -106,7 +106,7 @@ Practical optimisers use dynamic programming with pruning.
 
 <div class="table-wrap">
 
-| Algorithm            | Best use case                    | Cost (pages)                  | Memory required |
+| [Algorithm](/glossary/)            | Best use case                    | Cost (pages)                  | Memory required |
 | -------------------- | -------------------------------- | ----------------------------- | --------------- |
 | Nested-loop          | Small $n_R$ (outer small)        | $n_R \cdot n_S$               | Minimal         |
 | Block nested-loop    | Medium-sized tables              | $n_R + \lceil n_R/(B-2)\rceil n_S$ | $B$ pages |
@@ -118,7 +118,7 @@ Practical optimisers use dynamic programming with pruning.
 
 ### 7.6 Common Pitfalls
 
-- **Assuming the cheapest plan for one query is best for all.** The optimal join order depends
+- **Assuming the cheapest plan for one [query](/glossary/) is best for all.** The optimal join order depends
   critically on selectivity estimates. Outdated statistics produce poor plans.
 - **Forgetting that selectivity estimates are just estimates.** Uniform distribution assumptions
   are often wrong. Histograms and sampling improve accuracy but never guarantee correctness.
@@ -166,7 +166,7 @@ selectivity $\approx 1/20 = 0.05$. Assuming independence: combined selectivity $
 | Projection pushdown    | Wide tables with few columns needed | Reduces I/O per row               |
 | Join reordering        | Multiple joins with selective filters | Minimises intermediate size       |
 | Index-only scan        | Covered query                       | Avoids table access               |
-| Materialised view      | Expensive aggregations              | Precomputes results               |
+| Materialised [view](/glossary/)      | Expensive aggregations              | Precomputes results               |
 
 </div>
 

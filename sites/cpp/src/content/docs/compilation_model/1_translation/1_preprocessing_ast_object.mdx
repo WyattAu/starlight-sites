@@ -7,15 +7,15 @@ description: "Understanding the translation stages are critical for debugging co
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Understanding the translation stages are critical for debugging compilation errors, optimizing build
+Understanding the translation stages are critical for debugging [compilation](/glossary/) errors, optimizing build
 Times, and understanding.
 The pipeline processes one **Translation Unit (TU)** at a time. A TU is the output of the
-Preprocessor (a single source file plus all included headers).
+[Preprocessor](/glossary/) (a single [source file](/glossary/) plus all included headers).
 
 ## Stage 1: The Preprocessor
 
 The preprocessor is a legacy text-manipulation engine inherited from C. It operates on source text
-_before_ the compiler understands C++ syntax. It does not know what a `class` or `function` is; it
+_before_ the [compiler](/glossary/) understands C++ syntax. It does not know what a `class` or `function` is; it
 only knows tokens.
 
 ### Mechanics
@@ -156,7 +156,7 @@ g++ -S -masm=intel -O3 main.cpp -o main.s
 
 ## Stage 5: The Object File
 
-The Assembler converts the textual assembly (`.s`) into a relocatable object file (`.o` or `.obj`).
+The Assembler converts the textual assembly (`.s`) into a relocatable [object](/glossary/) file (`.o` or `.obj`).
 This file contains machine code, but it is not executable. It contains placeholders for memory
 Addresses (symbols) that are outside the current TU.
 
@@ -178,8 +178,8 @@ Programming and embedded work.
 | **`.text`**   | Executable Code    | The actual machine instructions (read-only, executable).                                                    |
 | **`.data`**   | Initialized Data   | Global/Static variables with non-zero values (read-write).                                                  |
 | **`.bss`**    | Uninitialized Data | Global/Static variables initialized to zero. Does not take space on disk; allocated at runtime.             |
-| **`.rodata`** | Read-Only Data     | String literals, constants, switch tables (`const static`).                                                 |
-| **`.symtab`** | Symbol Table       | List of functions/variables defined in this file (exported) and required by this file (imported/undefined). |
+| **`.rodata`** | Read-Only Data     | [String](/glossary/) literals, constants, switch tables (`const static`).                                                 |
+| **`.symtab`** | Symbol Table       | [List](/glossary/) of functions/variables defined in this file (exported) and required by this file (imported/undefined). |
 
 </div>
 
@@ -228,7 +228,7 @@ dumpbin /SYMBOLS main.obj
 </Tabs>
 
 The compiler produces a collection of **Object Files**. These files contain optimized machine code
-but rely on "Undefined Symbols" (like `std::cout` or function calls to other files). They cannot run
+but rely on "Undefined Symbols" (like `std::cout` or [function](/glossary/) calls to other files). They cannot run
 yet. Resolving these symbols is the job of the **Linker**.
 
 ---
@@ -413,7 +413,7 @@ VarDecl 0x... <line:1:1, col:20> col:15 p 'const int *' cinit
 |   `-CXXNullPtrLiteralExpr 0x... 'std::nullptr_t'
 ```
 
-Note: the type is `const int *` (pointer to const int), not `const int*` (const pointer to int). The
+Note: the type is `const int *` ([pointer](/glossary/) to [const](/glossary/) int), not `const int*` (const pointer to int). The
 AST makes the actual type binding unambiguous, even though the human-readable syntax can be
 Confusing.
 
@@ -444,7 +444,7 @@ The Itanium ABI mangling encodes:
 - `_Z` prefix
 - `N` for nested names
 - Length-prefixed identifiers (`4math` = "math", `3add` = "add")
-- Type encodings (`i` = int, `d` = double, `St` = std::)
+- Type encodings (`i` = int, `d` = [double](/glossary/), `St` = std::)
 
 ```bash
 c++filt _ZN4math3addEii
@@ -557,7 +557,7 @@ Writing it into the appropriate location in the machine code.
 
 **Why it matters:** Understanding the compilation process helps you write better code and debug compilation errors.
 
-**The key insight:** Preprocessor macros are text substitutions, they don't understand C++ syntax, which is why constexpr is preferred.
+**The key insight:** Preprocessor macros are text substitutions, they don't understand C++ syntax, which is why [constexpr](/glossary/) is preferred.
 
 ## Common Pitfalls
 

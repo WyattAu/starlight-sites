@@ -63,7 +63,7 @@ ATX specifications define maximum ripple and noise per rail:
 
 </div>
 
-Excessive ripple can cause instability, random reboots, and long-term degradation of components,
+Excessive ripple can cause instability, random reboots, and long-term [degradation](/glossary/) of components,
 Particularly electrolytic capacitors on motherboards and GPUs. Japanese capacitors (Nichicon,
 Rubycon, Chemi-Con, Panasonic) are the gold standard for bulk and output filtering.
 
@@ -251,7 +251,7 @@ The fundamental approach is to sum the worst-case power draw of every component 
 For each major component:
 
 1. **CPU:** Use the TDP as a starting point, but understand that TDP is a thermal design metric, not
-   a power limit. Modern CPUs can draw significantly more than TDP under multi-core boost. Check PL2
+   a [power limit](/glossary/). Modern CPUs can draw significantly more than TDP under multi-core boost. Check PL2
    (Intel) or PPT (AMD) values for actual peak power. Add 15--25% overhead for motherboard VRM
    losses and transient spikes.
 
@@ -351,7 +351,7 @@ Key metrics to evaluate in independent PSU reviews:
 - **Transient response:** Oscilloscope captures showing how quickly the PSU recovers from sudden
   load changes. Recovery should be within 1--2 ms with minimal overshoot.
 - **Efficiency:** Full curve from 2% to 100% load, not just the three 80 PLUS test points.
-- **Fan curve and acoustics:** At what load percentage does the fan activate? How loud is it at 50%
+- **[Fan curve](/glossary/) and acoustics:** At what load percentage does the fan activate? How loud is it at 50%
   load? At full load?
 
 ---
@@ -595,7 +595,7 @@ Feature a physical BIOS selector switch; others auto-recover from the backup.
 
 The CMOS (Complementary Metal-Oxide-Semiconductor) battery, a CR2032 lithium coin cell, Provides
 power to the CMOS SRAM that stores BIOS settings when the system is powered off. This Includes boot
-order, fan curves, overclocking settings, and hardware configuration.
+order, fan curves, [overclocking](/glossary/) settings, and hardware configuration.
 
 When the CMOS battery dies (typical lifespan 3--5 years), the system loses its settings on every
 Power cycle and reverts to defaults. The system will still boot, but any custom configuration will
@@ -676,7 +676,7 @@ Particularly sub-menus for advanced tuning, may not fully support mouse interact
 
 ### Clock Ratios (Multiplier)
 
-**Definition.** The CPU clock multiplier (or ratio) determines the CPU's operating frequency as a
+**Definition.** The CPU clock [multiplier](/glossary/) (or ratio) determines the CPU's operating frequency as a
 Multiple of the base clock (BCLK). For example, a BCLK of 100 MHz with a multiplier of 50 yields a
 CPU frequency of 5000 MHz (5.0 GHz).
 
@@ -727,8 +727,8 @@ FCLK operates in a 1:1 or 2:1 ratio with the memory (UCLK):
 
 ### Voltage Settings
 
-**Vcore:** The primary CPU core voltage. Set as a fixed value (manual mode) or as an offset from
-VID. Fixed voltage is simpler for stability testing; offset voltage is preferred for daily use
+**[Vcore](/glossary/):** The primary CPU core voltage. Set as a fixed value (manual mode) or as an offset from
+VID. Fixed voltage is simpler for [stability testing](/glossary/); offset voltage is preferred for daily use
 because it allows power-saving features to function normally at idle.
 
 **VDDIO:** The voltage supplied to the CPU's I/O interface (memory controller on Intel platforms).
@@ -749,7 +749,7 @@ The memory controller and Infinity Fabric. Typical range: 0.95--1.15 V on Zen 3,
 Zen 4.
 
 **Load-Line Calibration (LLC):** LLC levels control how aggressively the VRM compensates for voltage
-Droop under load. See the undervolting guide for a detailed LLC level table.
+Droop under load. See the [undervolting](/glossary/) guide for a detailed LLC level table.
 
 ### Power Limits
 
@@ -810,7 +810,7 @@ Boost.
 
 The boost algorithm considers:
 
-- Current temperature (relative to thermal throttling point)
+- Current temperature (relative to [thermal throttling](/glossary/) point)
 - Current power draw (relative to PL2/PPT)
 - Number of active cores (fewer active cores = higher per-core boost)
 - Sustained duration (boost may reduce over time as thermal limits are approached)
@@ -889,7 +889,7 @@ and precharging it. Must be at least tRCD + tRP, but is set higher for stability
 **tRC (Row Cycle Time):** The minimum number of clock cycles between activating one row and
 Activating another in the same bank. TRC = tRAS + tRP (minimum).
 
-**tRFC (Refresh Cycle Time):** The number of clock cycles required for a DRAM refresh operation.
+**[tRFC](/glossary/) (Refresh Cycle Time):** The number of clock cycles required for a DRAM refresh operation.
 DDR5 has significantly higher tRFC than DDR4 due to denser cell structures. This timing has a large
 Impact on real-world latency.
 
@@ -919,7 +919,7 @@ Longevity at that voltage is not guaranteed.
 
 ### Memory Training
 
-**Definition.** Memory training is the process by which the BIOS/UEFI and memory controller
+**Definition.** Memory [training](/glossary/) is the process by which the BIOS/UEFI and memory controller
 Negotiate optimal signaling parameters (timings, voltages, drive strengths) at boot time. This
 Occurs automatically whenever memory settings are changed.
 
@@ -1220,7 +1220,7 @@ Require disabling Fast Boot to access BIOS reliably.
 
 The standard overclocking methodology follows a disciplined, iterative process:
 
-1. **Baseline:** Establish stock performance with benchmarks (Cinebench, y-cruncher, 3DMark,
+1. **Baseline:** Establish stock performance with benchmarks (Cinebench, [y-cruncher](/glossary/), 3DMark,
    MemTest86). Record temperatures, clock speeds, and voltages at stock settings.
 
 2. **Stress test stock:** Run Prime95 (small FFTs) or OCCT (CPU) for 30 minutes at stock settings.
@@ -1288,7 +1288,7 @@ Overclock is limited by cooling, not silicon.
 
 ### Silicon Lottery
 
-**Definition.** Silicon lottery refers to the natural variation in overclocking potential between
+**Definition.** [Silicon lottery](/glossary/) refers to the natural variation in overclocking potential between
 Individual silicon dies of the same model. Due to manufacturing process variation, some chips can
 Achieve higher frequencies or lower voltages than others, even though they are the same product.
 
@@ -1429,7 +1429,7 @@ Q-Code (AMI) diagnostic codes commonly seen on debug displays:
 LLC level selection is one of the most consequential BIOS settings for system stability and silicon
 Longevity. The common mistakes are:
 
-- **LLC too low:** Excessive Vdroop means the CPU receives significantly less voltage under load
+- **LLC too low:** Excessive [Vdroop](/glossary/) means the CPU receives significantly less voltage under load
   than what you set. A Vcore of 1.30 V with LLC Level 1 might deliver only 1.22 V under heavy load,
   causing instability despite what appears to be adequate voltage in BIOS.
 

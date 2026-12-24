@@ -115,7 +115,7 @@ Concatenation, and Kleene star.
 
 ### Definition
 
-A **regular expression** defines a regular language using operators:
+A **[regular expression](/glossary/)** defines a regular language using operators:
 
 <div class="table-wrap">
 

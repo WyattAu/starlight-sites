@@ -25,7 +25,7 @@ The C++ I/O system is built on a layered architecture. High-level stream classes
 `std::ostream`) perform formatting and parsing, then delegate actual character transfer to a
 Low-level **stream buffer** (`std::basic_streambuf`). Locales provide a collection of **facets** ---
 Polymorphic classes that encapsulate cultural conventions like numeric formatting, character
-Classification, and collation. This section covers the stream buffer abstraction, its standard
+Classification, and collation. This section covers the stream buffer [abstraction](/glossary/), its standard
 Specializations, locale facets, and custom stream buffer implementation.
 
 ### The Stream Buffer Abstraction
@@ -37,7 +37,7 @@ I/O [N4950 §30.4]. A stream buffer manages two character buffers:
 - **Get area** (input buffer): characters read from the source and available for consumption.
 
 The stream buffer is responsible for the actual transfer of characters between these in-memory
-Buffers and the external device (file, console, string, network socket). The high-level stream
+Buffers and the external device (file, console, [string](/glossary/), network socket). The high-level stream
 Classes (`std::istream`, `std::ostream`) are thin wrappers that perform formatting and parsing, then
 Delegate the actual I/O to their associated stream buffer.
 
@@ -68,7 +68,7 @@ The standard stream buffer operations [N4950 §30.4.4] are:
 
 <div class="table-wrap">
 
-| Virtual Function            | Direction | Purpose                                                                                |
+| Virtual [Function](/glossary/)            | Direction | Purpose                                                                                |
 | :-------------------------- | :-------- | :------------------------------------------------------------------------------------- |
 | `overflow(int_type c)`      | Output    | Called when the put area is full; writes buffered characters and optionally stores `c` |
 | `underflow()`               | Input     | Called when the get area is empty; fills the get area from the source                  |
@@ -87,7 +87,7 @@ Directly in a dynamically managed string, so no external device is involved [N49
 
 **`std::basic_filebuf&lt;CharT>`**, reads from and writes to a file. Used by `std::ifstream`
 `std::ofstream`And `std::fstream`. Manages a `std::FILE*`-like resource internally, but with full
-C++ semantics (RAII, locale awareness, codecvt for character set conversion) [N4950 §30.4.2.4].
+C++ [semantics](/glossary/) (RAII, locale awareness, codecvt for character set conversion) [N4950 §30.4.2.4].
 
 **`std::basic_spanbuf&lt;CharT>`** (C++23), reads from and writes to a contiguous sequence of
 Characters described by a `std::span`. Unlike `stringbuf`. It does not own the underlying storage.
@@ -125,7 +125,7 @@ void spanbuf_demo() {
 
 :::tip
 Fixed-size pre-allocated buffer (e.g., a network packet buffer or embedded flash region). It avoids
-Heap allocation entirely.
+[Heap](/glossary/) allocation entirely.
 :::
 
 ### Locale Facets
@@ -135,7 +135,7 @@ Conventions for text processing [N4950 §30.3]. The standard defines facets for 
 Classification, numeric formatting, collation, time formatting, and message catalogs.
 
 Each facet is identified by a `std::locale::id` static member and accessed via
-`std::use_facet&lt;F>(loc)`. The locale object holds a reference-counted set of facets; copying a
+`std::use_facet&lt;F>(loc)`. The locale [object](/glossary/) holds a reference-counted set of facets; copying a
 Locale is cheap (shared ownership) [N4950 §30.3.1].
 
 The standard facets [N4950 §30.3.1.1.2]:
@@ -185,8 +185,8 @@ void locale_facet_demo() {
 
 :::note
 `""` locale (empty string) selects the user's preferred locale from environment variables (`LC_ALL`
-`LC_NUMERIC`, `LANG`). Be aware that locale-sensitive operations are **not** thread-safe in the
-Standard: `std::locale::global()` modifies a global variable and is not safe to call concurrently
+`LC_NUMERIC`, `LANG`). Be aware that locale-sensitive operations are **not** [thread](/glossary/)-safe in the
+Standard: `std::locale::global()` modifies a global [variable](/glossary/) and is not safe to call concurrently
 [N4950 §30.3.1.3].
 :::
 
@@ -302,9 +302,9 @@ void rdbuf_redirection_demo() {
 }
 ```
 
-This technique is used in unit testing to capture `std::cout` output for assertion. The call to
+This technique is used in unit testing to capture `std::cout` output for [assertion](/glossary/). The call to
 `rdbuf(new_buf)` returns the previous buffer, which must be saved and restored to avoid dangling
-State.
+[State](/glossary/).
 
 ## See Also
 
@@ -353,7 +353,7 @@ The stream buffer provides three input-related virtual functions [N4950 §30.4.4
 
 | Function       | Purpose                                                  | Modifies `gptr`? |
 | :------------- | :------------------------------------------------------- | :--------------- |
-| `underflow()`  | Fill the get area from the source; return the first char | No (peek)        |
+| `underflow()`  | Fill the get area from the source; [return](/glossary/) the first char | No (peek)        |
 | `uflow()`      | Call `underflow()`Then advance `gptr`                    | Yes (consume)    |
 | `pbackfail(c)` | Put a character back into the get area (unget)           | Yes (retreat)    |
 
@@ -469,7 +469,7 @@ void sync_demo() {
 :::caution
 Effect is irreversible once any standard stream has been used). This is a common pattern in
 Competitive programming for fast I/O, but it is dangerous in library code because it affects the
-Entire process. Never call it in a library.
+Entire [process](/glossary/). Never call it in a library.
 :::
 
 ### Custom Input Stream Buffer
@@ -570,7 +570,7 @@ The stream state is controlled by a bitmask of `std::ios::iostate` flags [N4950 
 
 <div class="table-wrap">
 
-| Flag      | Meaning                                            | Test Method |
+| Flag      | Meaning                                            | Test [Method](/glossary/) |
 | :-------- | :------------------------------------------------- | :---------- |
 | `goodbit` | No errors                                          | `good()`    |
 | `eofbit`  | End of file reached                                | `eof()`     |
@@ -650,7 +650,7 @@ void stream_state_demo() {
 
 **Stream buffers are like water pipes:** The stream (`std::cout`, `std::ifstream`) is like the faucet, you turn it on and water flows. The stream buffer is like the pipe behind the wall, it actually carries the water from the source to the faucet. You rarely interact with stream buffers directly, but they're doing all the work. A custom stream buffer is like installing a water filter, the water still flows through the same faucet, but the pipe behind the wall processes it differently.
 
-**Why it matters:** Stream buffers separate the interface (stream operations like `<<` and `>>`) from the implementation (where the data actually comes from or goes to). This lets you redirect `std::cout` to a file, a network socket, or a custom buffer without changing any code that writes to `std::cout`. It's the Strategy pattern applied to I/O.
+**Why it matters:** Stream buffers separate the [interface](/glossary/) (stream operations like `<<` and `>>`) from the implementation (where the data actually comes from or goes to). This lets you redirect `std::cout` to a file, a network socket, or a custom buffer without changing any code that writes to `std::cout`. It's the [Strategy](/glossary/) pattern applied to I/O.
 
 **The key insight:** Stream buffers separate I/O interface from implementation, you can redirect `std::cout` to anywhere by replacing its stream buffer.
 

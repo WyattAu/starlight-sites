@@ -20,8 +20,8 @@ categories:
 
 ## Overview
 
-The `reflect` package provides runtime type introspection and manipulation. It allows programs to
-Examine types, inspect struct fields, call methods by name, and modify values dynamically.
+The `reflect` [package](/glossary/) provides runtime type introspection and manipulation. It allows programs to
+Examine types, inspect [struct](/glossary/) fields, call methods by name, and modify values dynamically.
 
 Reflection is powerful but slow and type-unsafe. Use it only when static typing is insufficient:
 Serialization, ORMs, configuration parsing, testing frameworks.
@@ -30,7 +30,7 @@ Serialization, ORMs, configuration parsing, testing frameworks.
 
 The two core types:
 
-- `reflect.Type` represents a Go type (int, string, struct, slice, etc.)
+- `reflect.Type` represents a Go type (int, [string](/glossary/), struct, [slice](/glossary/), etc.)
 - `reflect.Value` represents a value of any type
 
 ```go
@@ -68,7 +68,7 @@ fmt.Println(t.Kind()) // int
 
 ## Modifying Values
 
-`reflect.ValueOf` returns a non-settable value (a copy). To modify the original, pass a pointer:
+`reflect.ValueOf` returns a non-settable value (a copy). To modify the original, pass a [pointer](/glossary/):
 
 ```go
 x := 42

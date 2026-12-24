@@ -18,7 +18,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

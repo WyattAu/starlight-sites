@@ -11,8 +11,8 @@ categories:
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-A compiled C++ binary consists of machine code instructions. To map an Instruction Pointer (IP)
-Address back to a specific line of C++ source code, variable name, or stack frame, the debugger
+A compiled C++ binary consists of machine code instructions. To map an Instruction [Pointer](/glossary/) (IP)
+Address back to a specific line of C++ source code, [variable](/glossary/) name, or [stack](/glossary/) frame, the debugger
 Requires **Debug Symbols**.
 
 This module analyzes the architecture of symbol formats, the mechanics of mapping source paths, and
@@ -31,7 +31,7 @@ The format of debug information depends on the platform and toolchain.
 - **Split (dwp/dSYM):** For release builds or to reduce binary size, symbols can be separated.
 - **Linux:** `.debug` files (via `objcopy --only-keep-debug`).
 - **macOS:** `.dSYM` bundles (via `dsymutil`).
-- **Compiler Flag:** `-g` (default level) or `-g3` (includes macro information).
+- **[Compiler](/glossary/) Flag:** `-g` (default level) or `-g3` (includes macro information).
 
 ### 2. PDB (Windows MSVC)
 
@@ -53,8 +53,8 @@ Granularity of source-level mapping.
 | Flag  | Description                                                                                              | Binary Size Impact |
 | :---- | :------------------------------------------------------------------------------------------------------- | :----------------- |
 | `-g0` | No debug information (default for release).                                                              | None               |
-| `-g1` | Minimal: line numbers and source file names only. No local variable information.                         | Small              |
-| `-g2` | Standard (same as `-g`): Full debug info including local variables, function signatures, types.          | Moderate           |
+| `-g1` | Minimal: line numbers and [source file](/glossary/) names only. No local variable information.                         | Small              |
+| `-g2` | Standard (same as `-g`): Full debug info including local variables, [function](/glossary/) signatures, types.          | Moderate           |
 | `-g3` | Maximum: Includes macro definitions and expanded macro locations. Useful for debugging macro-heavy code. | Large              |
 
 </div>

@@ -17,7 +17,7 @@ description: "Response functions measure how thermodynamic quantities change wit
 }
 </script>
 
-**History.** The four Maxwell relations appeared in James Clerk Maxwell's Theory of Heat (1871), read off from the exact differentials of the thermodynamic potentials. Systematic manipulation of any thermodynamic derivative became an industry after Percy Bridgman's 1914 tables reduced every possible derivative to a small set of measurable quantities, a tool generations of cryogenics labs kept at hand. The pedagogical mnemonics (the thermodynamic square, credited to Max Born's school) arrived later, and instructors have argued since over whether mnemonics teach the structure or hide it.
+**History.** The four Maxwell relations appeared in James Clerk Maxwell's Theory of [Heat](/glossary/) (1871), read off from the exact differentials of the thermodynamic potentials. Systematic manipulation of any thermodynamic derivative became an industry after Percy Bridgman's 1914 tables reduced every possible derivative to a small set of measurable quantities, a tool generations of cryogenics labs kept at hand. The pedagogical mnemonics (the thermodynamic square, credited to Max Born's school) arrived later, and instructors have argued since over whether mnemonics teach the structure or hide it.
 
 ### 17.1 General Relations
 
@@ -143,7 +143,7 @@ $$
    higher than the degeneracy temperature $T_F$ (fermions) or $T_c$ (bosons), both Fermi--Dirac and
    Bose--Einstein distributions reduce to the Maxwell--Boltzmann distribution. The quantum
    corrections are of order $n\lambda_{\text{dB}^3}$ where
-   $\lambda_{\text{dB} = h/\sqrt{2\pi mk_BT}}$ is the thermal de Broglie wavelength.
+   $\lambda_{\text{dB} = h/\sqrt{2\pi mk_BT}}$ is the thermal [de Broglie wavelength](/glossary/).
 
 ## Problems
 
@@ -154,7 +154,7 @@ Consider two ideal gases A and B, initially separated by a partition in a contai
 Gas A has $N_A$ particles in volume $V_A$; gas B has $N_B$ particles in volume $V_B$ With
 $V_A + V_B = V$. The partition is removed and the gases mix isothermally at temperature $T$.
 
-(a) Show that the entropy of mixing is:
+(a) Show that the [entropy](/glossary/) of mixing is:
 
 $$
 \Delta S_{\text{mix} = -Nk_B\left[x\ln x + (1-x)\ln(1-x)\right] - Nk_B\left[y\ln y + (1-y)\ln(1-y)\right]}
@@ -240,7 +240,7 @@ $T_c$.)
 
 Photons are massless bosons with zero chemical potential ($\mu = 0$).
 
-(a) Show that the Planck distribution for the photon number in mode $\omega$ is
+(a) Show that the Planck distribution for the [photon](/glossary/) number in mode $\omega$ is
 $\langle n_\omega \rangle = 1/(e^{\beta\hbar\omega} - 1)$.
 
 (b) Derive the Stefan--Boltzmann law for the total energy density: $u = aT^4$ where
@@ -287,7 +287,7 @@ $$
 <details>
 <summary>Problem 4: Chemical Equilibrium</summary>
 
-For the dissociation reaction $\text{H_2} \rightleftharpoons 2\text{H}$ The equilibrium constant is:
+For the dissociation reaction $\text{H_2} \rightleftharpoons 2\text{H}$ The [equilibrium](/glossary/) constant is:
 
 $$
 K(T) = \frac{n_H^2}{n_{H_2}} = \left(\frac{m_H k_B T}{2\pi\hbar^2}\right)^{3/2}\frac{(j_H + 1)^2}{2j_{H_2} + 1}\frac{1}{Z_{\text{rot}Z_{\text{vib}}e^{-D/(k_BT)}}}
@@ -421,7 +421,7 @@ Thermodynamic response functions measure how a system reacts to small changes in
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $C_X = T (\partial S/\partial T)_X$; $\kappa_T = -\tfrac{1}{V} (\partial V/\partial P)_T$; $\alpha = \tfrac{1}{V} (\partial V/\partial T)_P$. The tempting shortcut is reading the sign of a response function as convention; the mistake is that stability inequalities fix the signs, and a negative heat capacity at fixed volume signals an instability, not a definition. **2.** $C_P - C_V = TV\alpha^2/\kappa_T$; for the ideal gas ($\alpha = 1/T$, $\kappa_T = 1/P$) this is $TV(1/T^2)P = Nk_B$. **3.** $C_P - C_V = TV\alpha^2/\kappa_T$ is a product of squares and a positive compressibility: $\alpha^2 \ge 0$ and $\kappa_T > 0$, so the gap cannot go negative. Physically, $C_P$ pays for expansion work the $C_V$ process never does. **4.** $dF = -SdT - PdV$ gives $(\partial S/\partial V)_T = (\partial P/\partial T)_V$. **5.** $dG = -SdT + VdP$ gives $(\partial S/\partial P)_T = -(\partial V/\partial T)_P$. **6.** $(\partial x/\partial y)_z = \partial(x,z)/\partial(y,z)$: every constrained derivative is a ratio of two Jacobians sharing the held variable. **7.** $(\partial x/\partial y)_z (\partial y/\partial z)_x (\partial z/\partial x)_y = -1$: the minus sign appears because each factor holds a different variable fixed. **8.** Monatomic: $C_P/C_V = 1 + Nk_B/(3Nk_B/2) = 5/3$. Diatomic: $1 + Nk_B/(5Nk_B/2) = 7/5 = 1.4$.
+**1.** $C_X = T (\partial S/\partial T)_X$; $\kappa_T = -\tfrac{1}{V} (\partial V/\partial P)_T$; $\alpha = \tfrac{1}{V} (\partial V/\partial T)_P$. The tempting shortcut is reading the sign of a response function as convention; the mistake is that stability inequalities fix the signs, and a negative heat capacity at fixed volume signals an instability, not a definition. **2.** $C_P - C_V = TV\alpha^2/\kappa_T$; for the ideal gas ($\alpha = 1/T$, $\kappa_T = 1/P$) this is $TV(1/T^2)P = Nk_B$. **3.** $C_P - C_V = TV\alpha^2/\kappa_T$ is a product of squares and a positive compressibility: $\alpha^2 \ge 0$ and $\kappa_T > 0$, so the gap cannot go negative. Physically, $C_P$ pays for expansion [work](/glossary/) the $C_V$ process never does. **4.** $dF = -SdT - PdV$ gives $(\partial S/\partial V)_T = (\partial P/\partial T)_V$. **5.** $dG = -SdT + VdP$ gives $(\partial S/\partial P)_T = -(\partial V/\partial T)_P$. **6.** $(\partial x/\partial y)_z = \partial(x,z)/\partial(y,z)$: every constrained derivative is a ratio of two Jacobians sharing the held variable. **7.** $(\partial x/\partial y)_z (\partial y/\partial z)_x (\partial z/\partial x)_y = -1$: the minus sign appears because each factor holds a different variable fixed. **8.** Monatomic: $C_P/C_V = 1 + Nk_B/(3Nk_B/2) = 5/3$. Diatomic: $1 + Nk_B/(5Nk_B/2) = 7/5 = 1.4$.
 
 </div>
 </details>

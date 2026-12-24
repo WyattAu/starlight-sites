@@ -20,7 +20,7 @@ categories:
 
 ## Iterable Interface
 
-`Iterable<T>` is the root of Dart's collection hierarchy. Both `List<T>` and `Set<T>` implement it,
+`Iterable<T>` is the root of [Dart](/glossary/)'s collection hierarchy. Both `List<T>` and `Set<T>` implement it,
 And `Map<K,V>` implements it via its `entries` property. An `Iterable` is a **lazy sequence**, it
 Describes how to produce elements but does not materialize them until a terminal operation (like
 `toList()` or `forEach()`) forces evaluation.
@@ -29,8 +29,8 @@ Describes how to produce elements but does not materialize them until a terminal
 
 #### map()
 
-Returns a new lazy `Iterable` by applying a function to each element. The function is not executed
-until the iterable is consumed.
+Returns a new lazy `Iterable` by applying a [function](/glossary/) to each element. The function is not executed
+until the [iterable](/glossary/) is consumed.
 
 ```dart
 final names = ['alice', 'bob', 'charlie'];
@@ -278,7 +278,7 @@ list.setRange(1, 4, [10, 20, 30]); // [0, 10, 20, 30, 4, 5]
 list.replaceRange(2, 4, [99]); // [0, 10, 99, 4, 5]
 ```
 
-`sublist` allocates a new list. `getRange` does not, but the returned iterable holds a reference to
+`sublist` allocates a new [list](/glossary/). `getRange` does not, but the returned iterable holds a reference to
 the original list, so mutations to the original are visible through the range view.
 
 ### asMap()
@@ -404,7 +404,7 @@ final found = users.lookup(query); // Returns the actual object in the set
 
 ### HashSet vs LinkedHashSet vs SplayTreeSet
 
-The default `Set()` constructor returns a `LinkedHashSet`. Which preserves insertion order and
+The default `Set()` [constructor](/glossary/) returns a `LinkedHashSet`. Which preserves insertion order and
 Provides O(1) amortized operations.
 
 ```dart
@@ -713,7 +713,7 @@ Use `List.of(source)` (which copies) or spread into a `const` list.
 ### const Collections
 
 `const` collections are deeply immutable, canonicalized at compile time, and shared across the
-Entire isolate:
+Entire [isolate](/glossary/):
 
 ```dart
 const config = {"host': "localhost'', "port': 8080};
@@ -732,7 +732,7 @@ Runtime. Use it for configuration, lookup tables, and any data that is truly con
 | `const`               | No (canonicalized) | Immutable (compile-time)    | Yes          | True constants, config                                    |
 | `List.unmodifiable()` | No (view)          | Read-only (runtime)         | No           | API return values, defensive copies of internal state     |
 | `List.of()`           | Yes (copy)         | Mutable                     | No           | When you need a snapshot                                  |
-| `final list = [...]`  | No                 | Mutable, reference is final | No           | Local mutable collections with non-reassignable reference |
+| `final list = [...]`  | No                 | Mutable, reference is [final](/glossary/) | No           | Local mutable collections with non-reassignable reference |
 
 </div>
 
@@ -1080,10 +1080,10 @@ implementation, and key applications.
 
 ## Intuition
 
-Dart collections are built on three core types: List for ordered indexed access, Set for unique elements with fast membership checks, and Map for key-value lookups. All three implement the Iterable interface, which provides lazy transformation methods like map, where, and expand that process elements on demand without creating intermediate collections. The distinction between growable and fixed-length lists matters at the VM level -- fixed lists pre-allocate exactly the right size, while growable lists use amortized doubling. The operator== on List and Map checks identity, not structural equality, so you need ListEquality from package:collection for deep comparisons. Unmodifiable views are wrappers, not copies, so mutations to the source are visible through the view.
+Dart collections are built on three core types: List for ordered indexed access, Set for unique elements with fast membership checks, and Map for key-value lookups. All three implement the Iterable [interface](/glossary/), which provides lazy transformation methods like map, where, and expand that process elements on demand without creating intermediate collections. The distinction between growable and fixed-length lists matters at the VM level -- fixed lists pre-allocate exactly the right size, while growable lists use amortized doubling. The operator== on List and Map checks identity, not structural equality, so you need ListEquality from package:collection for deep comparisons. Unmodifiable views are wrappers, not copies, so mutations to the source are visible through the view.
 
 ## Cross-References
 
 - [Variables](/03-basics/variables/) -- List, Set, and Map literals
-- [Async and Futures](/05-async/async-and-futures/) -- Stream as an async collection
+- [Async and Futures](/05-async/async-and-futures/) -- [Stream](/glossary/) as an async collection
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- list and map pattern destructuring

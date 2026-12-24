@@ -76,7 +76,7 @@ archaea, which have pseudopeptidoglycan or other cell wall compositions).
 **Nucleus:** Contains DNA, controls cell activities via gene expression. Surrounded by a double
 Membrane (nuclear envelope) with nuclear pores.
 
-**Mitochondria:** Site of aerobic respiration (Krebs cycle and oxidative phosphorylation). Has a
+**Mitochondria:** Site of aerobic [respiration](/glossary/) (Krebs cycle and oxidative phosphorylation). Has a
 Double membrane; inner membrane folded into cristae to increase surface area. Contains its own DNA
 (supports endosymbiotic theory).
 
@@ -91,7 +91,7 @@ ER and sends them to their destination.
 **Ribosomes:** Site of protein synthesis (translation). Can be free in the cytoplasm or bound to
 Rough ER.
 
-**Lysosomes:** Contain digestive enzymes for breaking down waste materials and cellular debris.
+**Lysosomes:** Contain digestive [enzymes](/glossary/) for breaking down waste materials and cellular debris.
 
 **Cell Membrane (Plasma Membrane):** Phospholipid bilayer with embedded proteins. Controls the
 Movement of substances in and out of the cell.
@@ -215,7 +215,7 @@ parent cell. It is used for growth, repair, and asexual reproduction.
 
 **Significance of mitosis:**
 
-- Growth of multicellular organisms
+- Growth of [multicellular organisms](/glossary/)
 - Repair of damaged tissue
 - Asexual reproduction
 - Maintains chromosome number (diploid)
@@ -522,7 +522,7 @@ The fluidity of the cell membrane is essential for its function:
 
 ## Review: The Cytoskeleton in Detail
 
-The cytoskeleton is a network of protein fibres that provides structural support, facilitates
+The cytoskeleton is a [network](/glossary/) of protein fibres that provides structural support, facilitates
 Intracellular transport, and enables cell movement and division.
 
 **Microtubules (25 nm):** Hollow tubes made of tubulin. They radiate from the centrosome and form
@@ -581,7 +581,7 @@ It maintains turgor pressure, stores water and dissolved substances, stores pigm
 Defensive compounds (toxins that deter herbivores). The vacuole is surrounded by a membrane called
 the tonoplast.
 
-**Chloroplasts:** The site of photosynthesis. They have a double membrane, internal thylakoid
+**Chloroplasts:** The site of [photosynthesis](/glossary/). They have a double membrane, internal thylakoid
 Membranes (stacked into grana), and stroma. Chloroplasts have their own DNA and ribosomes (70S),
 Supporting the endosymbiotic theory.
 
@@ -658,7 +658,7 @@ activation of thousands of glycogen phosphorylase molecules through the cascade.
 
 ## Review: The Endomembrane System
 
-The endomembrane system is a network of membranes and organelles that work together to modify,
+The endomembrane system is a network of membranes and organelles that [work](/glossary/) together to modify,
 Package, and transport lipids and proteins. It includes the nuclear envelope, endoplasmic reticulum,
 Golgi apparatus, vesicles, lysosomes, and the plasma membrane.
 
@@ -711,7 +711,7 @@ Provides structural support, regulates cell behaviour, and facilitates cell adhe
 
 **Integrins:** Transmembrane receptors that connect the ECM to the cytoskeleton inside the cell.
 They transmit mechanical signals and also participate in cell signalling, affecting cell growth,
-Migration, and differentiation.
+Migration, and [differentiation](/glossary/).
 
 **Worked Example: The role of the ECM in wound healing.**
 
@@ -763,7 +763,7 @@ Proteins because they have no nucleus.
 ## Review: Apoptosis -- Programmed Cell Death
 
 Apoptosis is a highly regulated process of programmed cell death that occurs as a normal part of
-development and tissue homeostasis. Unlike necrosis (accidental cell death), apoptosis is an orderly
+development and tissue [homeostasis](/glossary/). Unlike necrosis (accidental cell death), apoptosis is an orderly
 Process that does not cause inflammation.
 
 **Process of apoptosis:**

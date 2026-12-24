@@ -39,7 +39,7 @@ A tree is a connected, acyclic, undirected graph. In computer science, trees are
 | **Level**   | All nodes at the same depth                                        |
 | **Subtree** | A node and all its descendants                                     |
 | **Degree**  | Number of children of a node                                       |
-| **Path**    | Sequence of nodes from one node to another                         |
+| **[Path](/glossary/)**    | Sequence of nodes from one node to another                         |
 
 </div>
 
@@ -394,7 +394,7 @@ def rotate_left(x):
 </div>
 
 AVL trees guarantee $O(\log n)$ height, which is at most $1.44 \log_2(n+2) - 0.328$. In practice,
-AVL trees are taller and require more rotations than red-black trees, but provide faster lookups
+AVL trees are taller and require more rotations than red-[black](/glossary/) trees, but provide faster lookups
 because the tree is more strictly balanced.
 
 ## Red-Black Trees
@@ -497,7 +497,7 @@ def _sift_down(arr, n, i):
 | Median maintenance   | Two heaps (min + max) | Balance heaps for median      |
 | K largest elements   | Min-heap of size $k$  | Keep smallest of the top $k$  |
 | Dijkstra's algorithm | Min-heap              | Always process closest vertex |
-| Huffman coding       | Min-heap              | Build optimal prefix code     |
+| Huffman coding       | Min-heap              | [Build](/glossary/) optimal prefix code     |
 
 </div>
 

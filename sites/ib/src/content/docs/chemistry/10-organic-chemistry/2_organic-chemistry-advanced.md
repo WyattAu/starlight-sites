@@ -264,7 +264,7 @@ $$
 
 | Monomer                       | Polymer          | Uses                                      |
 | ----------------------------- | ---------------- | ----------------------------------------- |
-| Ethene                        | Polyethene (PE)  | Bags, bottles, film                       |
+| Ethene                        | Polyethene (PE)  | Bags, bottles, [film](/glossary/)                       |
 | Propene                       | Polypropene (PP) | Containers, ropes, carpet fibre           |
 | Chloroethene (vinyl chloride) | PVC              | Pipes, window frames, insulation          |
 | Phenylethene (styrene)        | Polystyrene (PS) | Packaging, insulation, CD cases           |

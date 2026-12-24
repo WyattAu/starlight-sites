@@ -121,7 +121,7 @@ label = score >= 90 ? "A" : score >= 80 ? "B" : score >= 70 ? "C" : "F"
 
 ### case / when
 
-The `case` statement is Ruby's switch construct. It supports both value matching and condition
+The `case` statement is [Ruby](/glossary/)'s switch construct. It supports both value matching and condition
 matching:
 
 ```ruby
@@ -322,7 +322,7 @@ end
 
 ### loop
 
-The `loop` method creates an infinite loop, in standard practice combined with `break`:
+The `loop` [method](/glossary/) creates an infinite loop, in standard practice combined with `break`:
 
 ```ruby
 loop do
@@ -348,11 +348,11 @@ end
 
 ## Iterators
 
-Ruby emphasises iteration over manual loops. Iterators are methods that yield values to a block:
+Ruby emphasises iteration over manual loops. Iterators are methods that [yield](/glossary/) values to a [block](/glossary/):
 
 ### each
 
-The most fundamental iterator -- yields each element of a collection:
+The most fundamental iterator -- yields [each](/glossary/) element of a collection:
 
 ```ruby
 # Array each
@@ -754,7 +754,7 @@ end
 
 ### Exception Hierarchy
 
-Ruby exceptions form a class hierarchy. `Exception` is the root, but you should in standard practice only
+Ruby exceptions form a [class](/glossary/) hierarchy. `Exception` is the root, but you should in standard practice only
 rescue `StandardError` (or its subclasses) in application code:
 
 ```
@@ -1154,7 +1154,7 @@ debug &&= false  # debug is still false, no change
 
 ## Intuition
 
-Ruby's if/unless are like two sides of a coin. If is the standard choice: do something when a condition is true. Unless is the contrarian: do something when a condition is false. Using unless with a negative condition is like saying do not not do something, which is confusing. The golden rule: use unless only when it makes the code clearer, not just shorter.
+Ruby's [if/unless](/glossary/) are like two sides of a coin. If is the standard choice: do something when a condition is true. Unless is the contrarian: do something when a condition is false. Using unless with a negative condition is like saying do not not do something, which is confusing. The golden rule: use unless only when it makes the code clearer, not just shorter.
 
 Ruby's blocks are like instructions you hand to a method. You give the method a task, and it decides when and how many times to execute it. This is like handing a recipe to a chef: you describe what to make, but the chef handles the cooking. The method might call the block once, many times, or not at all.
 
@@ -1170,4 +1170,4 @@ Ruby's blocks are like instructions you hand to a method. You give the method a 
 
 - [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
 - [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and eval can create custom control structures
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [method_missing](/glossary/) and eval can create custom control structures

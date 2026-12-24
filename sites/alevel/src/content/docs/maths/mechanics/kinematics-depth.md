@@ -227,7 +227,7 @@ $$
 
 ### 3.3 The trajectory equation
 
-Eliminating $t$ from the parametric equations:
+Eliminating $t$ from the [parametric equations](/glossary/):
 
 $$
 t = \frac{x}{u\cos\theta}
@@ -659,7 +659,7 @@ $$
 v = \frac{3}{2}t^2 - 6t + 8
 $$
 
-Setting $v = 0$: $3t^2 - 12t + 16 = 0$. Discriminant $= 144 - 192 < 0$, so $v > 0$ for all $t$.
+Setting $v = 0$: $3t^2 - 12t + 16 = 0$. [Discriminant](/glossary/) $= 144 - 192 < 0$, so $v > 0$ for all $t$.
 
 $$
 s = \int_0^4 \!\left(\frac{3}{2}t^2 - 6t + 8\right)dt = \left[\frac{t^3}{2} - 3t^2 + 8t\right]_0^4 = 32 - 48 + 32 = 16\ \mathrm{m}

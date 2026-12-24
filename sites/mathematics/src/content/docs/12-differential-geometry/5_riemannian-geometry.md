@@ -27,7 +27,7 @@ g = g_{ij}(x)\, dx^i \otimes dx^j
 $$
 
 where $g_{ij} = g\left(\frac{\partial}{\partial x^i}, \frac{\partial}{\partial x^j}\right)$ forms a
-symmetric positive-definite matrix.
+symmetric positive-definite [matrix](/glossary/).
 
 **Example 1.** The Euclidean metric on $\mathbb{R}^n$: $g = \sum dx^i \otimes dx^i$, so
 $g_{ij} = \delta_{ij}$.
@@ -95,7 +95,7 @@ $$
 R(X, Y)Z = \nabla_X \nabla_Y Z - \nabla_Y \nabla_X Z - \nabla_{[X, Y]} Z
 $$
 
-**Proposition 5.3 (Symmetries).** For any vector fields $X, Y, Z, W$:
+**Proposition 5.3 (Symmetries).** For any [vector](/glossary/) fields $X, Y, Z, W$:
 
 1. $R(X, Y)Z = -R(Y, X)Z$ (anti-symmetry in first two arguments)
 2. $\langle R(X, Y)Z, W\rangle = -\langle R(X, Y)W, Z\rangle$ (anti-symmetry in last two arguments)
@@ -125,7 +125,7 @@ $$
 \mathrm{Ric}(X, Y) = \sum_{i=1}^n \langle R(X, e_i)Y, e_i\rangle
 $$
 
-where ${e_i}$ is an orthonormal basis. In components: $R_{ij} = R^k_{ikj}$.
+where ${e_i}$ is an orthonormal [basis](/glossary/). In components: $R_{ij} = R^k_{ikj}$.
 
 The **scalar curvature** is the trace of the Ricci tensor: $S = \sum_i \mathrm{Ric}(e_i, e_i) = g^{ij} R_{ij}$.
 
@@ -179,7 +179,7 @@ A Riemannian metric is like a flexible, position-dependent ruler laid across spa
 ## Cross-References
 
 - **[Smooth Manifolds](/12-differential-geometry/smooth-manifolds/)**: A Riemannian metric is defined on a smooth manifold and assigns an inner product to each tangent space.
-- **[Differential Forms](/12-differential-geometry/differential-forms/)**: The Levi-Civita connection and curvature can be expressed using differential forms and the exterior derivative.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**: The Levi-Civita connection and curvature can be expressed using differential forms and the exterior [derivative](/glossary/).
 - **[Geodesics](/12-differential-geometry/geodesics/)**: Geodesics are curves on a Riemannian manifold that locally minimise length, determined by the Christoffel symbols of the metric.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

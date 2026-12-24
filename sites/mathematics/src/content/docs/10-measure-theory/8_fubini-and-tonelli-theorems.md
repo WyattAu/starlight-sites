@@ -44,10 +44,10 @@ $$
 **Proof sketch.** The theorem is proved by a standard monotone class argument. First verify the
 statement for characteristic functions of measurable rectangles $A \times B$. Then extend to
 non-negative simple functions by linearity. Finally, approximate any non-negative measurable $f$
-by an increasing sequence of simple functions and apply the monotone convergence theorem to pass
-to the limit. The $\sigma$-finiteness condition ensures the iterated integrals are well-defined.
+by an increasing [sequence](/glossary/) of simple functions and apply the monotone [convergence](/glossary/) theorem to pass
+to the [limit](/glossary/). The $\sigma$-finiteness condition ensures the iterated integrals are well-defined.
 
-**Corollary 8.3 (Layer Cake Representation).** For a non-negative measurable function $f$ on
+**Corollary 8.3 (Layer Cake Representation).** For a non-negative measurable [function](/glossary/) $f$ on
 $X \times Y$:
 
 $$
@@ -67,7 +67,7 @@ $$
 integrals (since $f \in L^1$). Apply Tonelli's theorem to each separately. The integrability
 condition ensures that the iterated integrals are finite.
 
-**Caution.** The order of integration matters when $f$ is not integrable. For example, the function
+**Caution.** The order of [integration](/glossary/) matters when $f$ is not integrable. For example, the function
 $f(x, y) = (x^2 - y^2)/(x^2 + y^2)^2$ on $[0,1]^2$ has different iterated integrals:
 
 $$
@@ -96,7 +96,7 @@ $$
 \int_0^1 \int_0^1 \frac{x^2}{y^{3/2}} e^{-x^2/y}\, dx\, dy
 $$
 
-For the inner integral, substitute $u = x^2/y$, $dx = \sqrt{y}/(2\sqrt{u})\, du$:
+For the inner [integral](/glossary/), substitute $u = x^2/y$, $dx = \sqrt{y}/(2\sqrt{u})\, du$:
 
 $$
 \int_0^1 \frac{x^2}{y^{3/2}} e^{-x^2/y}\, dx = \frac{1}{2}\int_0^{1/y} \sqrt{u} e^{-u}\, du
@@ -142,7 +142,7 @@ Using the substitution $u = rx$, $v = r(1-x)$ with Jacobian $r$, and applying To
 
 **Application 3: Differentiating Under the Integral.** If $f(x, t)$ is measurable and
 $|\partial f/\partial t| \leq g(x)$ with $g \in L^1$, then Fubini justifies swapping
-differentiation and integration.
+[differentiation](/glossary/) and integration.
 
 ### 8.6 Applications in Probability Theory
 
@@ -154,7 +154,7 @@ from Tonelli: $\iint g(x)h(y) f_X(x) f_Y(y)\, dx\, dy = \int g(x)f_X(x)\, dx \cd
 $\mathbb{R}^2$, the marginal density of $X$ is $f_X(x) = \int f(x,y)\, dy$. Fubini justifies:
 $\int_A f_X(x)\, dx = \int_A \int f(x,y)\, dy\, dx = P(X \in A)$.
 
-**Application 6: Characteristic Functions.** The characteristic function of a random vector
+**Application 6: Characteristic Functions.** The characteristic function of a random [vector](/glossary/)
 $(X,Y)$ is $\varphi_{X,Y}(s,t) = \mathbb{E}[e^{i(sX+tY)}]$. Fubini justifies swapping expectation
 and integration when differentiating under the integral to compute moments.
 
@@ -183,7 +183,7 @@ and integration when differentiating under the integral to compute moments.
 
 ## Intuition
 
-The Fubini and Tonelli theorems justify the interchange of the order of integration for functions of multiple variables. Tonelli's theorem applies to non-negative functions and requires no integrability assumption: you can always swap the order of integration for non-negative measurable functions. Fubini's theorem applies to integrable functions and concludes that the iterated integrals are equal and finite. The key physical intuition is that integrating over a product space can be done one variable at a time, like summing rows then columns of a matrix. The cautionary example of functions with different iterated integrals shows that integrability is essential: without it, the order of integration can matter.
+The Fubini and Tonelli theorems justify the interchange of the order of integration for functions of multiple variables. Tonelli's theorem applies to non-negative functions and requires no integrability assumption: you can always swap the order of integration for non-negative measurable functions. Fubini's theorem applies to integrable functions and concludes that the iterated integrals are equal and finite. The key physical intuition is that integrating over a product space can be done one [variable](/glossary/) at a time, like summing rows then columns of a [matrix](/glossary/). The cautionary example of functions with different iterated integrals shows that integrability is essential: without it, the order of integration can matter.
 
 ### 8.8 Common Pitfalls
 

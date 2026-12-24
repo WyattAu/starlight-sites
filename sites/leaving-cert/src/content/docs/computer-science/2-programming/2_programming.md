@@ -22,7 +22,7 @@ categories:
 
 ## Algorithms and Programming
 
-This topic covers algorithm design, programming constructs, searching and sorting algorithms, and
+This topic covers algorithm design, [programming](/glossary/) constructs, searching and sorting [algorithms](/glossary/), and
 computational problem solving.
 
 ## What is an Algorithm? (OL/HL)
@@ -36,7 +36,7 @@ An algorithm is a step-by-step procedure for solving a problem. It must:
 
 ### Representing Algorithms
 
-- **Pseudocode:** structured English-like description.
+- **[Pseudocode](/glossary/):** structured English-like description.
 - **Flowcharts:** visual diagram using standard symbols (oval for start/end, rectangle for process,
   diamond for decision, parallelogram for I/O).
 
@@ -256,7 +256,7 @@ print(f"Found at index: {result}")  # 4
 
 **Time complexity:** $O(\log n)$.
 
-**Worked Example (HL).** Trace binary search on [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] searching
+**Worked Example (HL).** Trace [binary](/glossary/) search on [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] searching
 For 23.
 
 Initial: low=0, high=9. Mid=4, arr[4]=16. 16 &lt; 23, so low=5. Low=5, high=9. Mid=7, arr[7]=56. 56
@@ -368,7 +368,7 @@ Big O notation describes the worst-case time complexity of an algorithm.
 
 ## Recursion (HL)
 
-A function that calls itself. Must have a base case to prevent infinite recursion.
+A function that calls itself. Must have a base case to prevent infinite [recursion](/glossary/).
 
 ```python
 def factorial(n):

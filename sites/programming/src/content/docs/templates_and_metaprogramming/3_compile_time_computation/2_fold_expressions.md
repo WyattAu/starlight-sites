@@ -21,10 +21,10 @@ categories:
 
 ## Fold Expressions and Pack Expansion
 
-A **fold expression** reduces a parameter pack using a binary operator [N4950 §7.6.1], introduced in
+A **fold expression** reduces a [parameter](/glossary/) pack using a binary operator [N4950 §7.6.1], introduced in
 C++17. Fold expressions come in four forms (unary left/right, binary left/right) and provide a
 Concise, readable way to perform operations across all elements of a parameter pack without manual
-Recursion.
+[Recursion](/glossary/).
 
 ## Formal Grammar and Semantics [N4950 §7.6.1]
 
@@ -43,13 +43,13 @@ The three productions correspond to:
 2. **Unary left fold:** `(... op pack)`
 3. **Binary fold:** `(pack op ... op init)` or `(init op ... op pack)`
 
-A fold expression has the following semantics:
+A fold expression has the following [semantics](/glossary/):
 
 1. The pack is expanded to produce $N$ operands (where $N$ is the pack size).
 2. The binary operator is applied to combine the operands according to the fold direction.
 3. If the pack is empty, the result depends on the operator (see Empty Pack Behavior).
 
-The expansion produces an expression tree whose shape is determined by the fold direction and the
+The expansion produces an expression [tree](/glossary/) whose shape is determined by the fold direction and the
 Associativity of the operator.
 
 ## Fold Expressions
@@ -161,7 +161,7 @@ For a pack $(e_1, e_2, e_3)$ and operator $\oplus$:
 
 <div class="table-wrap">
 
-| Fold Form    | Syntax                  | Expansion                                           | Example with `+`         |
+| Fold Form    | [Syntax](/glossary/)                  | Expansion                                           | Example with `+`         |
 | ------------ | ----------------------- | --------------------------------------------------- | ------------------------ |
 | Unary right  | `(pack op ...)`         | $e_1 \oplus (e_2 \oplus e_3)$                       | `(a + (b + c))`          |
 | Unary left   | `(... op pack)`         | $(e_1 \oplus e_2) \oplus e_3$                       | `((a + b) + c)`          |
@@ -531,7 +531,7 @@ Fold `(expr1, (expr2, (expr3, ...)))`. The expressions are evaluated in order $e
 from left to right (the innermost expression is evaluated first within each Pair, but the tree
 structure ensures left-to-right sequencing for the comma operator specifically).
 
-**Important caveat:** Do not confuse the comma operator fold with function argument lists. In
+**Important caveat:** Do not confuse the comma operator fold with [function](/glossary/) [argument](/glossary/) lists. In
 `func(args...)`. The `args...` is a pack expansion, not a fold expression. The comma in a function
 Call separates arguments; it is not the comma operator. The fold `(f(args), ...)` applies the comma
 Operator to evaluate `f(args)` for each `args` element.
@@ -582,7 +582,7 @@ int main() {
 
 The fold `(... && args)` evaluates left to right and short-circuits: if any element is `false`. The
 Remaining elements are not evaluated. Similarly, `(... || args)` short-circuits on the first `true`
-Element. This means that in a runtime fold, side effects after the short-circuit point are not
+Element. This means that in a [runtime](/glossary/) fold, side effects after the short-circuit point are not
 Executed.
 
 ## Fold Expressions with Lambdas
@@ -719,8 +719,8 @@ binary fold operator.
 
 ## Fold Expression Typing Rules
 
-The return type of a fold expression is determined by the operator and the types of the pack
-Elements (and the initial value, for binary folds). For homogeneous packs, the result type is the
+The [return](/glossary/) type of a fold expression is determined by the operator and the types of the pack
+Elements (and the initial value, for binary folds). For homogeneous packs, the [result type](/glossary/) is the
 Common type. For heterogeneous packs, the usual arithmetic conversion rules apply. For binary folds
 with an initial value, the initial value participates in the type deduction.
 
@@ -882,9 +882,9 @@ int main() {
 
 ## Intuition
 
-**Fold expressions are like a calculator that processes a list:** Instead of writing a recursive template to sum a list of numbers, you write `(... + args)` and the compiler expands it to `(((arg1 + arg2) + arg3) + arg4)`. It's like the difference between writing a loop to sum numbers and just pressing "sum" on a calculator. Fold expressions work with any binary operator: `(... + args)` for sum, `(... * args)` for product, `(... && args)` for logical AND, and even `(... , args)` for comma (sequencing).
+**Fold expressions are like a calculator that processes a list:** Instead of writing a recursive template to sum a list of numbers, you write `(... + args)` and the [compiler](/glossary/) expands it to `(((arg1 + arg2) + arg3) + arg4)`. It's like the difference between writing a [loop](/glossary/) to sum numbers and just pressing "sum" on a calculator. Fold expressions work with any binary operator: `(... + args)` for sum, `(... * args)` for product, `(... && args)` for logical AND, and even `(... , args)` for comma (sequencing).
 
-**Why it matters:** Fold expressions eliminate the need for recursive template metaprogramming for common operations. Before C++17, summing a parameter pack required a recursive template class with base case specialization. With fold expressions, it's a single line: `(... + args)`. This makes variadic templates much easier to write and read.
+**Why it matters:** Fold expressions eliminate the need for recursive template metaprogramming for common operations. Before C++17, summing a parameter pack required a recursive template [class](/glossary/) with base case specialization. With fold expressions, it's a single line: `(... + args)`. This makes variadic templates much easier to write and read.
 
 **The key insight:** Fold expressions expand parameter packs with a binary operator, they eliminate recursive template metaprogramming for common operations.
 
@@ -909,12 +909,12 @@ int main() {
    form).
 
 5. **Short-circuit evaluation.** Folds over `&&` and `||` preserve short-circuit semantics. If a
-   pack element causes a side effect (like throwing), later elements may not be evaluated. Be aware
+   pack element causes a [side effect](/glossary/) (like throwing), later elements may not be evaluated. Be aware
    of this when using folds for side-effect-heavy operations.
 
 6. **Fold expressions require a pack.** A fold expression must expand a parameter pack. You cannot
    use a fold expression to "fold" over a container's elements (e.g., `(vec[i] + ...)` is not
-   valid). Use `std::accumulate` or a range-based algorithm for runtime containers.
+   valid). Use `std::accumulate` or a range-based [algorithm](/glossary/) for runtime containers.
 
 7. **Operator precedence in complex fold expressions.** The fold expression has lower precedence
    than most operators. If the pack expansion involves operators, parenthesize carefully:

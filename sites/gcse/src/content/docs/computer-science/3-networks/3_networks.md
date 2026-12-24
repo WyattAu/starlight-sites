@@ -23,7 +23,7 @@ categories:
 
 ## Networks
 
-> **Info:** Board Coverage AQA Paper 2 | Edexcel Paper 2 | OCR J277 Paper 2 | WJEC Unit 2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 2 | Edexcel Paper 2 | OCR J277 Paper 2 | WJEC Unit 2
 >
 ## 1. Types of Networks
 
@@ -31,7 +31,7 @@ categories:
 
 <div class="table-wrap">
 
-| Feature   | LAN (Local Area Network)            | WAN (Wide Area Network)                |
+| Feature   | LAN (Local [Area](/glossary/) Network)            | WAN (Wide Area Network)                |
 | --------- | ----------------------------------- | -------------------------------------- |
 | Coverage  | Small area (building, school, home) | Large area (cities, countries, global) |
 | Ownership | Owned by the organisation           | Owned by multiple organisations/ISPs   |
@@ -172,7 +172,7 @@ every device receives every message, even if it was not the intended recipient.
 A **switch** learns which device is connected to each port and directs data only to the intended
 Recipient. This is more efficient and reduces collisions.
 
-**Analogy.** A hub is like a person shouting a message in a crowded room -- everyone hears it. A
+**[Analogy](/glossary/).** A hub is like a person shouting a message in a crowded room -- everyone hears it. A
 Switch is like a person handing a sealed envelope directly to the intended recipient.
 
 **Worked Example.** Computer A sends a message to Computer B on a network with a hub. What happens?
@@ -186,7 +186,7 @@ Address and discards the message if it does not match. This wastes bandwidth on 
 A **switch** connects devices within a single LAN and forwards frames based on MAC addresses.
 
 A **router** connects different networks (e.g., a LAN to the Internet) and forwards packets based on
-IP addresses. Routers can also perform NAT (Network Address Translation), allowing multiple devices
+IP addresses. Routers can also perform NAT (Network Address [Translation](/glossary/)), allowing multiple devices
 on a LAN to share a single public IP address.
 
 **Device comparison by OSI layer:**
@@ -429,7 +429,7 @@ Arrives, NAT translates the destination back to 192.168.1.2.
 | Malware                 | Malicious software (viruses, worms, trojans, ransomware, spyware)                  |
 | Phishing                | Fraudulent emails or websites that trick users into revealing personal information |
 | Social engineering      | Manipulating people into breaking security procedures                              |
-| Brute force attacks     | Trying every possible password to gain access                                      |
+| Brute [force](/glossary/) attacks     | Trying every possible password to gain access                                      |
 | Denial of service (DoS) | Overwhelming a server with traffic to make it unavailable                          |
 | Interception            | Eavesdropping on network communications                                            |
 | Data theft              | Unauthorised access to or copying of data                                          |
@@ -488,7 +488,7 @@ Connection using asymmetric encryption, then switch to symmetric encryption for 
 **Hashing:** A one-way function that converts data into a fixed-length hash. Used for storing
 Passwords. Even a small change in input produces a completely different hash.
 
-**Worked Example (Higher Tier).** Explain how a man-in-the-middle attack works and how HTTPS
+**Worked Example ([Higher Tier](/glossary/)).** Explain how a man-in-the-middle attack works and how HTTPS
 Prevents it.
 
 In a MITM attack, an attacker intercepts communication between two parties. Without HTTPS, the
@@ -583,7 +583,7 @@ Data is broken into small packets for transmission across a network. Each packet
 | Fibre optic cable           | Guided   | Very fast | Long        | High                |
 | Wi-Fi (radio waves)         | Unguided | Fast      | Short       | Low (interceptable) |
 | Microwave                   | Unguided | Fast      | Medium-Long | Medium              |
-| Satellite                   | Unguided | Variable  | Very long   | Medium              |
+| Satellite                   | Unguided | [Variable](/glossary/)  | Very long   | Medium              |
 
 </div>
 

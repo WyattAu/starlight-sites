@@ -1581,7 +1581,7 @@ The ECM is a complex network of proteins and polysaccharides secreted by cells:
 | Component       | Description                                    | Function                                                                                   |
 | --------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | Collagen        | Most abundant ECM protein; forms strong fibres | Tensile strength; structural framework                                                     |
-| Elastin         | Elastic protein that can stretch and recoil    | Elasticity in tissues that undergo stretching (blood vessels, lungs, skin)                 |
+| Elastin         | Elastic protein that can stretch and recoil    | [Elasticity](/glossary/) in tissues that undergo stretching (blood vessels, lungs, skin)                 |
 | Fibronectin     | Glycoprotein that connects cells to the ECM    | Cell adhesion; cell migration; wound healing                                               |
 | Proteoglycans   | Core protein + glycosaminoglycan (GAG) chains  | Hydration and resistance to compression (e.g., cartilage); regulate growth factor activity |
 | Hyaluronic acid | Large GAG; not attached to a core protein      | Lubrication in joints; hydration; space-filling                                            |
@@ -2045,7 +2045,7 @@ mitotic index indicates slow division or quiescence.
 ### 34.1 What Is Apoptosis?
 
 Apoptosis is an orderly, genetically programmed process of cell death that occurs during normal
-development and tissue homeostasis.
+development and tissue [homeostasis](/glossary/).
 
 ### 34.2 Process of Apoptosis
 

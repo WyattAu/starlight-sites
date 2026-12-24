@@ -18,7 +18,7 @@ hero:
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Haskell is a programming language with a rich type system and ecosystem. Work through the Haskell sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Intro, Monads, Pattern Matching and Type Classes, then check yourself with the practice problems for each topic.
+[Haskell](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Haskell sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Intro, Monads, [Pattern Matching](/glossary/) and Type Classes, then check yourself with the practice problems for each topic.
 
 ## Intuition
 
@@ -30,7 +30,7 @@ These notes are structured like a math textbook: each concept builds on the prev
 
 ### Mistake 1: Confusing `==` with `Eq` type class membership
 
-In Haskell, `==` is a method of the `Eq` type class and only works on types that implement `Eq`. Students sometimes try to use `==` on functions or other non-`Eq` types and get a compile error. Additionally, `==` compares structural equality, not reference equality. Two different lists with the same elements are equal: `[1,2,3] == [1,2,3]` is `True`.
+In Haskell, `==` is a method of the `Eq` [type class](/glossary/) and only works on types that implement `Eq`. Students sometimes try to use `==` on functions or other non-`Eq` types and get a compile error. Additionally, `==` compares structural equality, not reference equality. Two different lists with the same elements are equal: `[1,2,3] == [1,2,3]` is `True`.
 
 ### Mistake 2: Not handling all cases in pattern matching
 
@@ -38,7 +38,7 @@ Haskell requires exhaustive pattern matching. If you write a function that only 
 
 ### Mistake 3: Forgetting that Haskell is lazily evaluated
 
-Haskell evaluates expressions only when their values are needed (lazy evaluation). Students from strict languages sometimes expect expressions to be evaluated immediately. This means infinite lists are valid (`[1..]`), and `take 5 [1..]` works fine. However, it also means space leaks can occur when thunks accumulate. Use `seq` or strict data types (`Data.Vector`, `Data.ByteString`) when performance matters.
+Haskell evaluates expressions only when their values are needed ([lazy evaluation](/glossary/)). Students from strict languages sometimes expect expressions to be evaluated immediately. This means infinite lists are valid (`[1..]`), and `take 5 [1..]` works fine. However, it also means space leaks can occur when thunks accumulate. Use `seq` or strict data types (`Data.Vector`, `Data.ByteString`) when performance matters.
 
 ## Topics
 
@@ -88,5 +88,5 @@ Haskell evaluates expressions only when their values are needed (lazy evaluation
 ## Cross-References
 
 - [Haskell Introduction](00-intro/1_haskell-intro) - Language overview and functional programming foundations
-- [Types and Functions](01-basics/1_types-and-functions) - Type system basics and pure function definitions
-- [Monads and Functors](04-monads/1_monads-and-functors) - Applicative functors and monadic computation patterns
+- [Types and Functions](01-basics/1_types-and-functions) - Type system basics and [pure function](/glossary/) definitions
+- [Monads and Functors](04-monads/1_monads-and-functors) - [Applicative](/glossary/) functors and monadic computation patterns

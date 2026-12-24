@@ -17,7 +17,7 @@ description: "The (FDT) connects the response of a system to a small perturbatio
 }
 </script>
 
-**History.** The theorem's first instance is Einstein's 1905 Brownian-motion paper, which tied a particle's diffusion coefficient to its mobility in the viscous medium: the same molecular collisions that drag the particle also drive its random walk. The electrical version arrived in a single year at Bell Labs: John Bertrand Johnson measured the thermal noise of a resistor in 1928, and Harry Nyquist explained it the same year with an equipartition argument. Ryogo Kubo's 1957 formalism made the general quantum statement precise, and the theorem has been the working bridge between equilibrium fluctuations and every response coefficient since.
+**History.** The theorem's first instance is Einstein's 1905 Brownian-motion paper, which tied a particle's diffusion coefficient to its mobility in the viscous medium: the same molecular collisions that drag the particle also drive its random walk. The electrical version arrived in a single year at Bell Labs: John Bertrand Johnson measured the thermal noise of a [resistor](/glossary/) in 1928, and Harry Nyquist explained it the same year with an equipartition argument. Ryogo Kubo's 1957 formalism made the general quantum statement precise, and the theorem has been the working bridge between [equilibrium](/glossary/) fluctuations and every response coefficient since.
 
 **Ponder (attempt the invention).** At equilibrium nothing dissipates, yet the theorem equates a dissipation coefficient (the absorptive part $\chi''$) with a fluctuation spectrum $S(\omega)$. Attempt to invent the reason the same bath that damps a motion must also jiggle it: what would equilibrium look like if the bath drained energy without ever returning it?
 
@@ -57,7 +57,7 @@ $$
 ### 13.2 Classical FDT
 
 In the classical limit, the FDT takes a simpler form. The dynamic susceptibility
-$\chi(\omega) = \chi'(\omega) + i\chi''(\omega)$ relates to the power spectrum $S(\omega)$ of
+$\chi(\omega) = \chi'(\omega) + i\chi''(\omega)$ relates to the [power](/glossary/) spectrum $S(\omega)$ of
 fluctuations:
 
 $$
@@ -144,7 +144,7 @@ $$
 D = \frac{1.38 \times 10^{-23} \times 300}{6\pi \times 10^{-3} \times 0.5 \times 10^{-6}} = \frac{4.14 \times 10^{-21}}{9.42 \times 10^{-9}} \approx 4.39 \times 10^{-13} \text{ m}^2/\text{s}
 $$
 
-The mean squared displacement in time $t$ is $\langle x^2 \rangle = 2Dt$. In 1 second:
+The mean squared [displacement](/glossary/) in time $t$ is $\langle x^2 \rangle = 2Dt$. In 1 second:
 $\sqrt{\langle x^2 \rangle} \approx 0.94$ $\mu$ M.
 
 </details>
@@ -186,7 +186,7 @@ The fluctuation-dissipation theorem reveals a profound link between how a system
 
 - **Kramers--Kronig relations:** Causality imposes integral relations between $\chi'(\omega)$ and $\chi''(\omega)$, which are intimately related to the FDT.
 - **Onsager regression hypothesis:** The relaxation of macroscopic nonequilibrium fluctuations follows the same laws as spontaneous fluctuations at equilibrium, a precursor to the FDT.
-- **Nonequilibrium statistical mechanics:** The fluctuation theorem (Evans--Searles, Crooks) extends fluctuation--dissipation ideas to far-from-equilibrium regimes, relating work distributions to free energy differences.
+- **Nonequilibrium statistical mechanics:** The fluctuation theorem (Evans--Searles, Crooks) extends fluctuation--dissipation ideas to far-from-equilibrium regimes, relating [work](/glossary/) distributions to free energy differences.
 - **Quantum optics:** The FDT applied to the electromagnetic field yields the Planck spectrum, connecting blackbody radiation to vacuum fluctuations and dissipation.
 
 ### Summary Table: FDT in Different Contexts
@@ -205,7 +205,7 @@ The fluctuation-dissipation theorem reveals a profound link between how a system
 
 ### Additional Worked Example: Fluctuation-Dissipation in an RLC Circuit
 
-**Problem.** An RLC circuit at temperature $T$ has resistance $R$, inductance $L$, and capacitance $C$. Find the power spectrum of voltage fluctuations across the capacitor using the FDT.
+**Problem.** An RLC circuit at temperature $T$ has resistance $R$, [inductance](/glossary/) $L$, and [capacitance](/glossary/) $C$. Find the power spectrum of voltage fluctuations across the [capacitor](/glossary/) using the FDT.
 
 **Solution.** The impedance of the RLC circuit is $Z(\omega) = R + i(\omega L - 1/(\omega C))$. The FDT in impedance form states: $\langle V^2 \rangle_\omega = 2k_B T \, \text{Re}[Z(\omega)]$. For the RLC circuit:
 
@@ -254,7 +254,7 @@ of $V_n^2/4R$ delivers that to a matched load.
 ## Cross-References
 
 - **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The fluctuation-dissipation theorem connects equilibrium statistical mechanics to transport coefficients measured in non-equilibrium settings.
-- **[Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/)**: Linear response theory is extended to irreversible processes and entropy production in this chapter.
+- **[Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/)**: Linear response theory is extended to irreversible processes and [entropy](/glossary/) production in this chapter.
 - **[Common Pitfalls](/2-thermal-physics/common-pitfalls/)**: Confusing response functions with fluctuation quantities is a frequent error addressed in both sections.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)

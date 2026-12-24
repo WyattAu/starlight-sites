@@ -41,7 +41,7 @@ composition is a non-abelian group for $n \geq 3$. It has order $n!$.
 **Example 4.** $(\mathbb{Z}/n\mathbb{Z}, +)$ is an abelian group of order $n$ Called the **cyclic
 group** of order $n$.
 
-**Example 5.** The set $GL_n(\mathbb{R})$ of all $n \times n$ invertible real matrices, under matrix
+**Example 5.** The set $GL_n(\mathbb{R})$ of all $n \times n$ invertible real matrices, under [matrix](/glossary/)
 multiplication, forms the **general linear group**.
 
 ### 1.3 Dihedral Groups
@@ -64,7 +64,7 @@ $$
 For $n \geq 3$, $D_n$ is non-abelian (e.g., $rs \neq sr$ since $sr = r^{-1}s \neq rs$ when $n > 2$).
 
 **Example 1.6.** $D_3$ (symmetries of an equilateral triangle) has $6$ elements:
-${e, r, r^2, s, rs, r^2s}$. The map sending each symmetry to its permutation of the three vertices
+${e, r, r^2, s, rs, r^2s}$. The map sending each symmetry to its [permutation](/glossary/) of the three vertices
 Gives an isomorphism $D_3 \cong S_3$. The rotations ${e, r, r^2}$ correspond to $A_3$ And the three
 Reflections correspond to the three transpositions.
 
@@ -134,7 +134,7 @@ $g^n = e$. If no such $n$ exists, $|g| = \infty$.
 
 _Proof._ Write $k = q|g| + r$ with $0 \leq r \lt |g|$. Then
 $e = g^k = g^{q|g| + r} = (g^{|g|})^q * g^r = e^q * g^r = g^r$. Since $r \lt |g|$ and $|g|$ is the
-smallest positive exponent giving $e$ We must have $r = 0$ So $|g|$ divides $k$. Conversely, if $|g|$
+smallest positive [exponent](/glossary/) giving $e$ We must have $r = 0$ So $|g|$ divides $k$. Conversely, if $|g|$
 divides $k$ Say $k = m|g|$ Then $g^k = (g^{|g|})^m = e^m = e$. $\blacksquare$
 
 ### 1.7 Subgroup Lattices

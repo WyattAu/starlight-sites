@@ -56,7 +56,7 @@ Object
   encountered. A file does not exist. A network request timed out. JSON failed to parse. The caller
   can catch this, log it, show a user-facing message, retry, or fall back to a default value.
 - **`Error`**, The program is in a state that should never exist if the code were correct. A null
-  dereference where null safety should have prevented it. A stack overflow from infinite recursion.
+  dereference where [null safety](/glossary/) should have prevented it. A stack overflow from infinite recursion.
   An out-of-memory condition. Catching these is dangerous because the program"s internal state is
   unknown and possibly corrupted.
 
@@ -280,7 +280,7 @@ class PersistenceException extends AppException {
 }
 ```
 
-With `sealed`Pattern matching on `AppException` is exhaustive at the call site:
+With `sealed`[Pattern matching](/glossary/) on `AppException` is exhaustive at the call site:
 
 ```dart
 void handleException(AppException e) {
@@ -741,7 +741,7 @@ result.match(
 ```
 
 `fpdart` provides `Either`, `Option`, `TaskEither` (async Either), `IO` (synchronous side effects), And
-a full suite of functional programming primitives. `dartz` is the older, more established
+a full suite of [functional programming](/glossary/) primitives. `dartz` is the older, more established
 Alternative with similar capabilities.
 
 ### When to Use Result vs Exceptions

@@ -56,7 +56,7 @@ all pure mathematics content from algebraic manipulation through to numerical me
 ### Quadratics
 
 - **Solving quadratics**, factorising, quadratic formula, completing the square
-- **The discriminant**, $b^2 - 4ac > 0$ (two real roots), $= 0$ (repeated root), $< 0$ (no real
+- **The [discriminant](/glossary/)**, $b^2 - 4ac > 0$ (two real roots), $= 0$ (repeated root), $< 0$ (no real
   roots)
 - **Graphs of quadratics**, vertex form $y = a(x - h)^2 + k$, transformations, roots and intercepts
 - **Modelling with quadratics**, projectile paths, optimisation problems

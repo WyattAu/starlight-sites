@@ -21,17 +21,17 @@ categories:
 
 ## AP English Language
 
-Comprehensive revision notes for AP English Language and Composition, aligned with the College Board
+Comprehensive revision notes for AP English Language and Composition, aligned with the [College Board](/glossary/)
 Course and Exam Description.
 
 These notes cover the full AP English Language curriculum, from rhetorical strategies and close
-reading through argument construction and synthesis writing. Each topic includes key definitions,
+reading through [argument](/glossary/) construction and [synthesis](/glossary/) writing. Each topic includes key definitions,
 detailed explanations, and worked examples to help you prepare for both the multiple-choice and
-free-response sections of the AP exam.
+free-response sections of the [AP exam](/glossary/).
 
 ## Topics
 
-- **1. Rhetorical Analysis**
+- **1. Rhetorical [Analysis](/glossary/)**
 - **2. Argument**
 - **3. Synthesis**
 - **4. Close Reading**
@@ -39,15 +39,15 @@ free-response sections of the AP exam.
 ## Topics Covered
 
 - **Rhetorical Analysis** -- identifying and analysing rhetorical strategies (ethos, pathos, logos),
-  appeals to credibility, emotion, and logic; understanding authorial purpose, audience, and tone;
-  analysing diction, syntax, imagery, figurative language, and structural choices; analysing visual
-  rhetoric and multimedia texts; understanding the rhetorical situation (SOAPStone: Speaker,
+  appeals to credibility, emotion, and logic; understanding authorial [purpose](/glossary/), [audience](/glossary/), and [tone](/glossary/);
+  analysing [diction](/glossary/), [syntax](/glossary/), imagery, figurative language, and structural choices; analysing visual
+  [rhetoric](/glossary/) and multimedia texts; understanding the rhetorical situation (SOAPStone: Speaker,
   Occasion, Audience, Purpose, Subject, Tone).
-- **Argument** -- constructing effective arguments with clear claims, evidence, and reasoning;
+- **Argument** -- constructing effective arguments with clear claims, [evidence](/glossary/), and [reasoning](/glossary/);
   understanding types of evidence (facts, statistics, examples, expert testimony, anecdotes);
   logical fallacies and how to identify and avoid them; Toulmin model (claim, data, warrant,
   backing, counterargument, qualification); refutation and concession techniques; developing a
-  thesis statement and supporting it with logical reasoning.
+  [thesis statement](/glossary/) and supporting it with logical reasoning.
 - **Synthesis** -- evaluating multiple sources to construct a coherent argument; integrating
   quotations, paraphrases, and summaries from diverse sources; comparing and contrasting source
   perspectives; acknowledging source credibility and potential bias; developing a position that

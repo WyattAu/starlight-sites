@@ -50,7 +50,7 @@ Where $\alpha_i$ is the internal loss and $\alpha_m = -\ln(R_1 R_2)/(2L)$ is the
 
 | Type        | Gain medium   | Wavelength      | Characteristics                            |
 | ----------- | ------------- | --------------- | ------------------------------------------ |
-| He-Ne       | Gas           | 632.8 nm        | CW, low power ($\sim$1 mW), high coherence |
+| He-Ne       | Gas           | 632.8 nm        | CW, low [power](/glossary/) ($\sim$1 mW), high coherence |
 | Ar$^+$      | Gas           | 488, 514 nm     | CW, multiline, moderate power              |
 | CO$_2$      | Gas           | 10.6 $\mu$ M     | High power (kW), efficient ($\sim$20%)     |
 | Nd:YAG      | Solid state   | 1064 nm         | Pulsed or CW, high power                   |
@@ -126,7 +126,7 @@ the waist contribution, valid for $z \gg z_R$).
 
 ## Intuition
 
-Lasers produce coherent light through stimulated emission, where an incoming photon triggers an excited atom to emit an identical photon. Population inversion, where more atoms are in excited than ground states, is essential for amplification. The optical cavity provides feedback, selecting specific frequencies and directions. The result is light that is monochromatic, coherent, and highly directional. Different gain media produce different wavelengths: helium-neon for red, argon-ion for blue-green, semiconductor diodes for infrared. Mode locking produces ultrashort pulses, while Q-switching produces high-energy pulses. Lasers enable precision measurements, surgery, and telecommunications.
+Lasers produce coherent light through stimulated emission, where an incoming [photon](/glossary/) triggers an excited atom to emit an identical photon. Population inversion, where more atoms are in excited than ground states, is essential for amplification. The optical cavity provides feedback, selecting specific frequencies and directions. The result is light that is monochromatic, coherent, and highly directional. Different gain media produce different wavelengths: helium-neon for red, argon-ion for blue-green, semiconductor diodes for infrared. Mode locking produces ultrashort pulses, while Q-switching produces high-energy pulses. Lasers enable precision measurements, surgery, and telecommunications.
 
 ## Cross-References
 

@@ -17,9 +17,9 @@ description: "In the classical (dilute) limit, both Fermi-Dirac and Bose-Einstei
 }
 </script>
 
-**History.** The Gibbs paradox (Josiah Willard Gibbs, 1875) argued against counting identical particles as distinguishable from 1875: mixing two identical gases would double the entropy under that counting. The paradox waited seventy years for quantum indistinguishability to explain the fix: Gibbs's factor 1/N! is the classical shadow of quantum statistics, and the classical limit derived in this section is only honest when that factor is included.
+**History.** The Gibbs paradox (Josiah Willard Gibbs, 1875) argued against counting identical particles as distinguishable from 1875: mixing two identical gases would double the [entropy](/glossary/) under that counting. The paradox waited seventy years for quantum indistinguishability to explain the fix: Gibbs's factor 1/N! is the classical shadow of quantum statistics, and the classical limit derived in this section is only honest when that factor is included.
 
-**Ponder (attempt the criterion).** Attempt to invent the criterion separating the quantum regime from the classical one, using the thermal de Broglie wavelength: when two identical particles' wave packets overlap, what happens to the distinguishable counting that the classical limit assumes?
+**Ponder (attempt the criterion).** Attempt to invent the criterion separating the quantum regime from the classical one, using the thermal [de Broglie wavelength](/glossary/): when two identical particles' wave packets overlap, what happens to the distinguishable counting that the classical limit assumes?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -111,7 +111,7 @@ The Rayleigh-Jeans law integrates the kT/2 per mode over infinitely many modes a
 
 ### 7.4 Equipartition Theorem
 
-**Theorem 7.2 (Equipartition).** For a classical system in thermal equilibrium at temperature $T$, each quadratic degree of freedom in the Hamiltonian contributes $\frac{1}{2}k_B T$ to the mean energy.
+**Theorem 7.2 (Equipartition).** For a classical system in thermal [equilibrium](/glossary/) at temperature $T$, each quadratic degree of freedom in the Hamiltonian contributes $\frac{1}{2}k_B T$ to the mean energy.
 
 For a monatomic ideal gas with 3 translational degrees of freedom: $\langle E \rangle = \frac{3}{2}Nk_B T$. For a diatomic gas with additional rotational degrees of freedom (at sufficiently high $T$): $\langle E \rangle = \frac{5}{2}Nk_B T$.
 
@@ -140,7 +140,7 @@ With $\beta = 1/(k_B T)$, this is the Maxwell-Boltzmann distribution for discret
 <details>
 <summary>Solution</summary>
 
-The gravitational potential energy of a molecule at height $z$ is $mgz$. In equilibrium, the number density follows the Maxwell-Boltzmann distribution:
+The gravitational [potential energy](/glossary/) of a molecule at height $z$ is $mgz$. In equilibrium, the number density follows the Maxwell-Boltzmann distribution:
 
 $$
 n(z) = n_0 \exp\!\left(-\frac{mgz}{k_B T}\right)
@@ -157,7 +157,7 @@ $\blacksquare$
 ### 7.7 Worked Example: Effusion
 
 **Problem.** A gas of molecular mass $m$ at temperature $T$ effuses through a small hole. Find the
-distribution of speeds of the effusing molecules and the mean kinetic energy per effusing molecule.
+distribution of speeds of the effusing molecules and the mean [kinetic energy](/glossary/) per effusing molecule.
 
 <details>
 <summary>Solution</summary>
@@ -209,7 +209,7 @@ $$
 \lambda = \frac{1}{\sqrt{2}\,\pi d^2 n}
 $$
 
-where $n$ is the number density and $d$ is the molecular diameter. From the ideal gas law:
+where $n$ is the number density and $d$ is the molecular diameter. From the [ideal gas law](/glossary/):
 
 $$
 n = \frac{P}{k_B T} = \frac{1.013 \times 10^5}{1.381 \times 10^{-23} \times 273} \approx 2.69 \times 10^{25}\ \text{m}^{-3}
@@ -289,7 +289,7 @@ is relative motion.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** When the thermal occupation is small, equivalently the degeneracy parameter $n \lambda^3 \ll 1$ with $\lambda$ the thermal de Broglie wavelength: wave-packet overlap is rare, the $\pm 1$ in the quantum denominators is negligible, and both distributions collapse to the Maxwell-Boltzmann form. **2.** $f(v) \propto v^2 \exp(-m v^2 / 2 k_B T)$: the Gaussian in momentum times the $v^2$ volume-of-shell factor; the most probable speed is $v_p = \sqrt{2 k_B T / m}$. **3.** $Z_N = z^N / N!$ with $z$ the one-particle partition function. The $1/N!$ counts identical particles as indistinguishable, which makes $Z_N$ and the entropy extensive; without it, mixing two identical gases would double the entropy (the Gibbs paradox). **4.** Each quadratic degree of freedom carries $k_B T / 2$ of mean energy; a free 3D particle has three translational degrees, so $\langle E \rangle = 3 k_B T / 2$. **5.** Maximising the Shannon entropy subject to fixed mean energy yields the exponential Boltzmann weight $\exp(-\beta E)$: the least-biased distribution consistent with a temperature constraint. **6.** Hydrostatic balance $dP/dz = -m g n$ with $P = n k_B T$ gives $n(z) = n_0 \exp(-m g z / k_B T)$: exponential decay with the scale height $k_B T / m g$. **7.** The flux through a hole small compared with the mean free path is $n \langle v \rangle / 4$ with $\langle v \rangle = \sqrt{8 k_B T / \pi m}$, so the rate scales as $P / \sqrt{m T}$: lighter particles escape faster at fixed temperature (Graham's law). **8.** $\lambda = 1 / (\sqrt{2}\, n \sigma)$ with $\sigma$ the collision cross-section; the $\sqrt{2}$ comes from the relative speed of two moving molecules, which exceeds a molecule's own speed by that factor on average.
+**1.** When the thermal occupation is small, equivalently the degeneracy parameter $n \lambda^3 \ll 1$ with $\lambda$ the thermal de Broglie wavelength: wave-packet overlap is rare, the $\pm 1$ in the quantum denominators is negligible, and both distributions collapse to the Maxwell-Boltzmann form. **2.** $f(v) \propto v^2 \exp(-m v^2 / 2 k_B T)$: the Gaussian in [momentum](/glossary/) times the $v^2$ volume-of-shell factor; the most probable speed is $v_p = \sqrt{2 k_B T / m}$. **3.** $Z_N = z^N / N!$ with $z$ the one-particle partition function. The $1/N!$ counts identical particles as indistinguishable, which makes $Z_N$ and the entropy extensive; without it, mixing two identical gases would double the entropy (the Gibbs paradox). **4.** Each quadratic degree of freedom carries $k_B T / 2$ of mean energy; a free 3D particle has three translational degrees, so $\langle E \rangle = 3 k_B T / 2$. **5.** Maximising the Shannon entropy subject to fixed mean energy yields the exponential Boltzmann weight $\exp(-\beta E)$: the least-biased distribution consistent with a temperature constraint. **6.** Hydrostatic balance $dP/dz = -m g n$ with $P = n k_B T$ gives $n(z) = n_0 \exp(-m g z / k_B T)$: exponential decay with the scale height $k_B T / m g$. **7.** The flux through a hole small compared with the mean free path is $n \langle v \rangle / 4$ with $\langle v \rangle = \sqrt{8 k_B T / \pi m}$, so the rate scales as $P / \sqrt{m T}$: lighter particles escape faster at fixed temperature (Graham's law). **8.** $\lambda = 1 / (\sqrt{2}\, n \sigma)$ with $\sigma$ the collision cross-section; the $\sqrt{2}$ comes from the relative speed of two moving molecules, which exceeds a molecule's own speed by that factor on average.
 
 </div>
 </details>

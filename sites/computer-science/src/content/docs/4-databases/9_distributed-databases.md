@@ -22,8 +22,8 @@ description: "A stores data across multiple nodes connected by a network. Motiva
 A **distributed database** stores data across multiple nodes connected by a network. Motivations
 Include:
 
-- **Performance:** Data locality reduces latency; parallel query processing increases throughput.
-- **Availability:** Replication allows the system to survive node failures.
+- **Performance:** Data locality reduces [latency](/glossary/); parallel [query](/glossary/) processing increases throughput.
+- **Availability:** Replication allows the system to survive [node](/glossary/) failures.
 - **Scalability:** Horizontal scaling by adding more nodes.
 
 **Shared-nothing architecture.** Each node has its own CPU, memory, and disk. Nodes communicate Only
@@ -39,7 +39,7 @@ via the network. This is the dominant architecture for distributed databases.
 
 ### 9.2 Distributed Transactions
 
-A distributed transaction involves operations on multiple nodes. The challenge is ensuring atomicity
+A distributed [transaction](/glossary/) involves operations on multiple nodes. The challenge is ensuring [atomicity](/glossary/)
 across nodes.
 
 **Two-Phase Commit (2PC).**
@@ -111,7 +111,7 @@ Node 2). The coordinator manages the distributed transaction.
 
 **Synchronous replication.** A write is not acknowledged until all replicas have applied it.
 
-- Guarantees strong consistency (all replicas identical).
+- Guarantees strong [consistency](/glossary/) (all replicas identical).
 - High latency (wait for the slowest replica).
 - Reduced availability during partitions (cannot acknowledge writes if a replica is unreachable).
 

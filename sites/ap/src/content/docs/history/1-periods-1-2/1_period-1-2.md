@@ -105,7 +105,7 @@ technology, and ideas between the Americas and the Old World following Columbus'
   hill")
 - New England society characterised by religious conformity, town meetings, subsistence farming,
   fishing, shipbuilding, and trade
-- Salem Witch Trials (1692): Reflection of social tensions, religious fervour, and gender dynamics
+- Salem Witch Trials (1692): Reflection of social tensions, religious fervour, and gender [dynamics](/glossary/)
 - Rhode Island founded by Roger Williams (1636) as a haven for religious dissenters and separation
   of church and state
 - Connecticut founded by Thomas Hooker (1636); Fundamental Orders of Connecticut (1639) -- early
@@ -176,7 +176,7 @@ Periods 1-2 (1491-1754) establish the **foundations of American diversity**. Bef
 
 **The Columbian Exchange as turning point:** The transfer of plants, animals, diseases, and people between hemispheres was arguably the most significant event in human history. Diseases killed up to 90% of Native Americans, this demographic collapse, not military superiority, was the primary factor enabling European conquest.
 
-**Regional differences matter:** The Chesapeake (tobacco, labour-intensive, high mortality), New England (subsistence farming, religious communities), Middle Colonies (diverse, commercially oriented), and Southern Colonies (plantation agriculture) developed very different societies from the start. These regional differences would ultimately contribute to the Civil War a century later.
+**Regional differences matter:** The Chesapeake (tobacco, labour-intensive, high mortality), New England (subsistence farming, religious communities), Middle Colonies (diverse, commercially oriented), and Southern Colonies (plantation agriculture) developed very different societies from the start. These regional differences would ultimately contribute to the [Civil War](/glossary/) a century later.
 
 **The evolution of slavery:** Slavery wasn't always racial or permanent. The shift from indentured servitude to chattel slavery in the late 1600s (accelerated by Bacon's Rebellion) was a deliberate choice by elites to create a more controllable labour force. Understanding this evolution is key to understanding American race relations.
 
@@ -190,7 +190,7 @@ Periods 1-2 (1491-1754) establish the **foundations of American diversity**. Bef
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Continues the narrative of colonial development into the American Revolution and early republic, building on themes of governance and colonial resistance.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Continues the narrative of colonial development into the [American Revolution](/glossary/) and early republic, building on themes of governance and colonial resistance.
 - [Period 5 (1844-1877)](/history/3-period-5/period-5/): Explores the consequences of slavery and westward expansion that began in the colonial period.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of colonial American history and identifies gaps in understanding.
-- [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides exam-style questions to reinforce your understanding of colonial America's development.
+- [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides exam-[style](/glossary/) questions to reinforce your understanding of colonial America's development.

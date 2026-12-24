@@ -20,7 +20,7 @@ categories:
 
 ### 6.1 Arithmetic Functions
 
-**Definition.** An **arithmetic function** is a function $f: \mathbb{Z}_{>0} \to \mathbb{C}$.
+**Definition.** An **arithmetic [function](/glossary/)** is a function $f: \mathbb{Z}_{>0} \to \mathbb{C}$.
 
 The subject studies how these functions interact with factorisation. Two operations:
 
@@ -54,7 +54,7 @@ $$
 \sigma(n) = \prod_{i} \frac{p_i^{e_i + 1} - 1}{p_i - 1}.
 $$
 
-*Why.* Divisors choose one power of each prime; the geometric-series sum arises from multiplying
+*Why.* Divisors choose one power of each prime; the geometric-[series](/glossary/) sum arises from multiplying
 out $\prod (1 + p_i + p_i^2 + \cdots + p_i^{e_i})$.
 
 Both are multiplicative. $n$ is **perfect** when $\sigma(n) = 2n$; the even perfect numbers are

@@ -19,7 +19,7 @@ description: "What survives when the finite-sample assumptions weaken: consisten
 ### 1. Why Consistency Is the Practical Guarantee
 
 Unbiasedness is a finite-sample statement: it holds at every $n$ but requires $X$ fixed and
-strict exogeneity. Real data has random regressors, and the questions economists ask usually have
+[strict exogeneity](/glossary/). Real data has random regressors, and the questions economists ask usually have
 no perfect controls. The property that survives is **consistency**:
 
 $$

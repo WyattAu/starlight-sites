@@ -20,13 +20,13 @@ categories:
 
 ## Overview
 
-UDP (User Datagram Protocol, RFC 768) is the simplest transport-layer protocol in the TCP/IP suite:
+UDP (User Datagram [Protocol](/glossary/), RFC 768) is the simplest transport-layer protocol in the TCP/IP suite:
 An 8-byte header, no handshake, no state, no guarantees. Despite (or because of) this simplicity,
-UDP is the foundation for some of the most critical and high-performance protocols on the Internet.
+UDP is the foundation for some of the most critical and high-performance protocols on the [Internet](/glossary/).
 DNS, DHCP, NTP, SNMP, streaming media, gaming, VPNs, and QUIC all ride on UDP.
 
 This document dissects UDP internals, explains when and why UDP is the right choice, covers
-Broadcast and multicast, and examines the reliability patterns that UDP-based protocols implement at
+[Broadcast](/glossary/) and multicast, and examines the reliability patterns that UDP-based protocols implement at
 the application layer.
 
 ## UDP Header Structure
@@ -52,7 +52,7 @@ The UDP header is exactly 8 bytes -- the minimum of any transport protocol:
 | Source Port      | 16   | Optional. Identifies the sender. Zero means "not specified."                        |
 | Destination Port | 16   | Required. Identifies the intended receiver.                                         |
 | Length           | 16   | Total UDP datagram length: header (8) + data. Minimum 8. Maximum 65535.             |
-| Checksum         | 16   | Coverage includes pseudo-header + UDP header + data. Zero = "no check" (IPv4 only). |
+| Checksum         | 16   | Coverage includes pseudo-header + UDP header + data. Zero = "no check" ([IPv4](/glossary/) only). |
 
 </div>
 
@@ -68,8 +68,8 @@ defined by `net.ipv4.ip_local_port_range` (default: 32768-60999 on Linux).
 ### Maximum Datagram Size
 
 The Length field is 16 bits, so the maximum UDP datagram is 65,535 bytes. Subtracting the 8-byte
-Header gives a maximum payload of 65,527 bytes. However, IP fragmentation limits the practical
-Maximum to the path MTU minus IP and UDP headers ( 1472 bytes over standard Ethernet).
+Header gives a maximum [payload](/glossary/) of 65,527 bytes. However, IP fragmentation limits the practical
+Maximum to the path MTU minus IP and UDP headers ( 1472 bytes over standard [Ethernet](/glossary/)).
 
 ```bash
 ## View current UDP buffer sizes
@@ -111,7 +111,7 @@ Length is odd, a zero byte is appended for computation purposes only.
 +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 ```
 
-**IPv6 pseudo-header:**
+**[IPv6](/glossary/) pseudo-header:**
 
 ```
  0                   1                   2                   3
@@ -170,11 +170,11 @@ grep UDP-LITE /proc/net/protocols
 ### DNS (Port 53)
 
 DNS uses UDP for queries and responses under 512 bytes (originally; EDNS0 extends this). If the
-Response exceeds the limit, the server sets the TC (Truncation) bit, and the client retries over
+Response exceeds the limit, the [server](/glossary/) sets the TC (Truncation) bit, and the client retries over
 TCP.
 
 Why UDP: DNS queries are small, a single request-response pair, and the overhead of TCP's three-way
-Handshake (3 packets) would exceed the query itself (1 packet). UDP gets the answer in one round
+Handshake (3 packets) would exceed the query itself (1 [packet](/glossary/)). UDP gets the answer in one round
 Trip instead of three.
 
 ### DHCP (Ports 67/68)
@@ -184,7 +184,7 @@ Connection. The client sends from 0.0.0.0:68 to 255.255.255.255:67 (broadcast).
 
 ### NTP (Port 123)
 
-NTP uses UDP because time synchronization requires low-latency, lightweight exchanges. A single NTP
+NTP uses UDP because time synchronization requires low-[latency](/glossary/), lightweight exchanges. A single NTP
 Packet is 48 bytes. TCP's handshake would add 100ms+ of latency on a WAN link, directly degrading
 Time accuracy.
 
@@ -211,7 +211,7 @@ Multiplayer games use UDP because:
 - Game state updates are small and frequent (20-60 ticks per second)
 - Old state updates are irrelevant (you want the latest position, not the position from 50ms ago)
 - TCP's head-of-line blocking means one lost packet delays all subsequent packets
-- Application-level interpolation and prediction handle packet loss gracefully
+- Application-level interpolation and prediction handle [packet loss](/glossary/) gracefully
 
 ### QUIC (Port 443)
 
@@ -257,14 +257,14 @@ Every subnet has a broadcast address: the last address in the subnet (all host b
 `10.0.0.0/24`. The broadcast is `10.0.0.255`. For `10.0.0.0/23`. The broadcast is `10.0.1.255`.
 
 :::caution
-`net.ipv4.icmp_echo_ignore_broadcasts=1`. Do not rely on ping to test broadcast reachability.
+`net.ipv4.icmp_echo_ignore_broadcasts=1`. Do not rely on [ping](/glossary/) to test broadcast reachability.
 
 ## Multicast
 
 ### Overview
 
 Multicast delivers packets to a group of interested receivers rather than all hosts (broadcast) or a
-Single host (unicast). The sender transmits once, and the network replicates the packet only where
+Single host ([unicast](/glossary/)). The sender transmits once, and the network replicates the packet only where
 Needed.
 
 ### Multicast Address Ranges
@@ -290,7 +290,7 @@ Needed.
 
 ### IGMP (Internet Group Management Protocol)
 
-IGMP (RFC 3376, IGMPv3) is how hosts signal multicast group membership to their local router.
+IGMP (RFC 3376, IGMPv3) is how hosts signal multicast group membership to their local [router](/glossary/).
 
 ```
 Host                          Router
@@ -414,7 +414,7 @@ Fragmentation is especially problematic for UDP because:
 
 1. **No retransmission.** TCP retransmits lost segments; UDP does not. A single lost fragment means
    a lost datagram.
-2. **Firewall interference.** Many firewalls drop fragments or only inspect the first fragment.
+2. **[Firewall](/glossary/) interference.** Many firewalls drop fragments or only inspect the first fragment.
    Non-first fragments lack the UDP header, so stateful firewalls cannot match them to a connection.
 3. **Performance.** Fragmentation and reassembly consume CPU and memory on both endpoints and
    intermediate routers.
@@ -445,7 +445,7 @@ Large ones. Use TCP MSS clamping or UDP packet size limits as a workaround.
 
 ### The Problem
 
-NAT (Network Address Translation) maps internal IP:port pairs to external IP:port pairs. For TCP,
+[NAT (Network Address Translation)](/glossary/) maps internal IP:port pairs to external IP:port pairs. For TCP,
 The NAT tracks the connection state (SYN, ESTABLISHED, FIN) and creates a mapping when the SYN is
 Seen. For UDP, there is no handshake, so the NAT must heuristically create a mapping when it sees
 the first outbound datagram.
@@ -513,7 +513,7 @@ The connection ID remains the same, and the connection survives.
 ### 0-RTT
 
 On repeat connections, QUIC can send application data in the first flight (0-RTT). The client uses a
-Cached session ticket from a previous connection to derive the encryption keys immediately, without
+Cached session ticket from a previous connection to derive the [encryption](/glossary/) keys immediately, without
 Waiting for the server's handshake response.
 :::
 
@@ -552,7 +552,7 @@ Use this decision tree:
 - File transfers (reliability is non-negotiable)
 - HTTP/1.1 and HTTP/2 (web traffic)
 - Database connections (PostgreSQL, MySQL, Redis)
-- SSH (secure shell)
+- [SSH (secure shell)](/glossary/)
 - Email (SMTP, IMAP)
 - API calls (REST, gRPC over TCP)
 

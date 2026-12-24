@@ -22,26 +22,26 @@ categories:
 Part 4 addresses the central problem in systems programming: **who is responsible for releasing a
 Resource, and when does that release occur?**
 
-In garbage-collected languages, the runtime answers this question for you. In C++, the programmer
+In garbage-collected languages, the [runtime](/glossary/) answers this question for you. In C++, the programmer
 must establish explicit ownership contracts. When these contracts are violated, the result is a
 Resource leak, a double-free, or use-after-free, all of which are undefined behavior.
 
 This part covers four tightly coupled topics:
 
 1. **Ownership and RAII (Module 10):** The idiomatic C++ mechanism that binds resource lifetime to
-   scope. Covers `std::unique_ptr`, `std::shared_ptr`, `std::weak_ptr` and custom deleters.
+   [scope](/glossary/). Covers `std::unique_ptr`, `std::shared_ptr`, `std::weak_ptr` and custom deleters.
 
-2. **Value Categories and Move Semantics (Module 11):** The type system machinery that enables
+2. **Value Categories and Move [Semantics](/glossary/) (Module 11):** The type system machinery that enables
    efficient transfer of resources between scopes without copying. Covers lvalues, rvalues, move
    constructors, RVO, and perfect forwarding.
 
-3. **Function Architecture (Module 12):** How ownership interacts with function boundaries. Parameter passing, return values, lambdas, and C FFI.
+3. **[Function](/glossary/) Architecture (Module 12):** How ownership interacts with function boundaries. [Parameter](/glossary/) passing, [return](/glossary/) values, lambdas, and C FFI.
 
-4. **Error Handling (Module 13):** Exception safety guarantees, `noexcept`And the modern algebraic
+4. **Error Handling (Module 13):** [Exception](/glossary/) safety guarantees, `noexcept`And the modern algebraic
    alternatives (`std::expected`, `std::variant`).
 
 :::note
-Allocation (Module 3.5), pointers (Module 3.6), and class basics (Module 9). Exception mechanics are
+Allocation (Module 3.5), pointers (Module 3.6), and [class](/glossary/) basics (Module 9). Exception mechanics are
 Covered in detail in Module 13.
 
 ## Common Pitfalls
@@ -71,7 +71,7 @@ garbage-collected languages. You will learn:
 - The RAII pattern: constructors acquire, destructors release
 - `std::unique_ptr`: exclusive ownership with zero overhead
 - `std::shared_ptr`: shared ownership via reference counting
-- `std::weak_ptr`: non-owning observer that breaks cycles
+- `std::weak_ptr`: non-owning [observer](/glossary/) that breaks cycles
 - Custom deleters for non-memory resources (file handles, sockets, locks)
 
 **Module 11, Move Semantics and Value Categories** explains the type system machinery that makes
@@ -79,9 +79,9 @@ efficient transfer possible:
 
 - lvalue, rvalue, xvalue, prvalue, glvalue classifications
 - Move constructors and move assignment operators
-- Return value optimisation (RVO) and named RVO (NRVO)
+- [Return value](/glossary/) optimisation (RVO) and named RVO (NRVO)
 - Perfect forwarding with `std::forward`
-- When the compiler elides moves entirely
+- When the [compiler](/glossary/) elides moves entirely
 
 **Module 12, Function Architecture** addresses ownership at function boundaries:
 
@@ -95,13 +95,13 @@ efficient transfer possible:
 - The four exception safety guarantees (no guarantee, basic, strong, nothrow)
 - `noexcept` specifications and their performance implications
 - `std::expected<T, E>` as an algebraic alternative to exceptions
-- `std::variant` for type-safe error channels without heap allocation
+- `std::variant` for type-safe error channels without [heap](/glossary/) allocation
 
 ### Prerequisites
 
 Before starting this part, ensure you understand:
 
-1. Stack frames and the call stack (Module 3.4)
+1. [Stack](/glossary/) frames and the call stack (Module 3.4)
 2. Heap allocation and `new`/`delete` (Module 3.5)
 3. Pointers and references (Module 3.6)
 4. Class definitions, constructors, and destructors (Module 9)
@@ -111,7 +111,7 @@ Before starting this part, ensure you understand:
 **RAII (Resource Acquisition Is Initialisation)** is the central C++ idiom for resource management.
 Every resource, heap memory, file descriptors, mutex locks, database connections, should be
 wrapped in a class whose constructor acquires the resource and whose destructor releases it. When
-the object goes out of scope, the destructor is guaranteed to run, even if an exception is thrown.
+the [object](/glossary/) goes out of scope, the destructor is guaranteed to run, even if an exception is thrown.
 
 **Smart pointers** automate RAII for heap memory:
 
@@ -119,7 +119,7 @@ the object goes out of scope, the destructor is guaranteed to run, even if an ex
   runs when the `unique_ptr` is destroyed. Zero overhead compared to a raw pointer in release
   builds.
 - `std::shared_ptr<T>` represents shared ownership via an atomic reference count. The last
-  `shared_ptr` to an object triggers deletion. Useful for graph structures, caches, and observer
+  `shared_ptr` to an object triggers deletion. Useful for [graph](/glossary/) structures, caches, and observer
   patterns.
 - `std::weak_ptr<T>` is a non-owning reference to an object managed by `shared_ptr`. It prevents
   reference cycles in linked data structures.
@@ -135,7 +135,7 @@ the object goes out of scope, the destructor is guaranteed to run, even if an ex
 
 - **Nothrow guarantee**: the operation cannot throw (`noexcept`). Destructors, deallocation, and
   swap operations must be nothrow.
-- **Strong guarantee**: if an exception is thrown, the program state rolls back to before the
+- **Strong guarantee**: if an exception is thrown, the program [state](/glossary/) rolls back to before the
   operation. Achieved by performing all work that might throw before modifying state.
 - **Basic guarantee**: if an exception is thrown, the program is in a valid state (no leaks, no
   dangling pointers, invariants hold).
@@ -151,7 +151,7 @@ handling completes the picture with robust failure modes.
 
 | Pattern              | Smart Pointer                      | Use Case                                        |
 | -------------------- | ---------------------------------- | ----------------------------------------------- |
-| Exclusive ownership  | `unique_ptr`                       | Default for heap objects, factory return values |
+| Exclusive ownership  | `unique_ptr`                       | Default for heap objects, [factory](/glossary/) return values |
 | Shared ownership     | `shared_ptr`                       | Graphs, caches, observer lists                  |
 | Non-owning reference | Raw pointer or `reference_wrapper` | Callbacks, iteration, parameter passing         |
 | Weak observation     | `weak_ptr`                         | Breaking `shared_ptr` cycles                    |
@@ -162,7 +162,7 @@ handling completes the picture with robust failure modes.
 
 1. Is the type cheap to copy (e.g., `int`, `span`)? → Copy by value.
 2. Is ownership being transferred? → `std::move` into a `unique_ptr`.
-3. Is the argument only read? → Pass by `const&`.
+3. Is the [argument](/glossary/) only read? → Pass by `const&`.
 4. Is the argument stored? → Pass by value and move internally (`T param` then
    `member = std::move(param)`).
 

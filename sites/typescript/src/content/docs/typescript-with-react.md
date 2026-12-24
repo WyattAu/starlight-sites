@@ -205,7 +205,7 @@ function Counter() {
 }
 ```
 
-When the initial value is `null` or `undefined`Provide an explicit type parameter:
+When the initial value is `null` or `undefined`Provide an explicit [type parameter](/glossary/):
 
 ```tsx
 const [user, setUser] = useState<User | null>(null);
@@ -515,7 +515,7 @@ function useConfig() {
 }
 ```
 
-When a default value is provided, `useContext` never returns `null`. So the null-check in the hook Is
+When a default value is provided, `useContext` [never](/glossary/) returns `null`. So the null-check in the hook Is
 unnecessary. However, this approach is less type-safe because the default value may not match the
 Actual provider value.
 
@@ -781,7 +781,7 @@ function Example() {
 
 ## Intuition
 
-TypeScript with React is like having a co-pilot. When you write a component, TypeScript checks that you are passing the right props with the right types. This is like a navigator who calls out hazards before you hit them: wrong prop type? The compiler warns you before the component renders incorrectly.
+[TypeScript](/glossary/) with React is like having a co-pilot. When you write a component, TypeScript checks that you are passing the right props with the right types. This is like a navigator who calls out hazards before you hit them: wrong prop type? The compiler warns you before the component renders incorrectly.
 
 Typed hooks are like labeled containers. useState<number>(0) tells TypeScript that this state holds a number. This prevents you from accidentally putting a string in a number container, catching the bug before it causes a runtime error.
 
@@ -859,9 +859,9 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Types and Annotations](/types-and-annotations/) - How TypeScript's type system models React component props and state
-- [Generics](/generics/) - How generic components and hooks enable reusable typed UI patterns
-- [Functions](/functions/) - How typed event handlers and callbacks structure React component logic
+- [Types and Annotations](/types-and-annotations/) - How TypeScript's type system models React [component props](/glossary/) and state
+- [Generics](/generics/) - How [generic components](/glossary/) and hooks enable reusable typed UI patterns
+- [Functions](/functions/) - How typed [event handlers](/glossary/) and callbacks structure React component logic
 
 ## Related in this track
 

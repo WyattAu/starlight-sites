@@ -182,7 +182,7 @@ Customer service rather than solely through price.
   joint profit. Collusion may be **explicit** (cartel, e.g., OPEC) or **tacit** (price leadership,
   conscious parallelism)
 - **Game theory**: oligopoly is the market structure most analysed using game theory (see the Game
-  Theory and Behavioural Economics chapter)
+  Theory and Behavioural [Economics](/glossary/) chapter)
 - **Non-price competition**: advertising, branding, product development, and loyalty programmes are
   more common than price competition
 - **Contestable market theory**: even if an industry has few firms, the threat of potential entry
@@ -656,7 +656,7 @@ $$
 
 In practice, perfect price discrimination is rare because firms cannot perfectly observe each
 consumer's willingness to pay. Approximations include personalised pricing (online, based on
-browsing history), negotiation (car dealerships, real estate), and auctions.
+browsing [history](/glossary/)), negotiation (car dealerships, real estate), and auctions.
 
 ### Second-Degree Price Discrimination
 
@@ -1244,7 +1244,7 @@ USD 3000
 
 (a) Which option does expected utility theory predict?
 
-(b) Which option does prospect theory predict (assuming linear probability weighting)?
+(b) Which option does prospect theory predict (assuming linear probability [weighting](/glossary/))?
 
 (c) How does the result change if the choices are framed as losses?
 

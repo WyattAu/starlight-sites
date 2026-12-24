@@ -21,8 +21,8 @@ categories:
 
 ## Functions
 
-Functions are self-contained blocks of code that perform a specific task. Swift functions are
-first-class citizens: they can be assigned to variables, passed as arguments, and returned from
+Functions are self-contained blocks of code that perform a specific task. [Swift](/glossary/) functions are
+first-[class](/glossary/) citizens: they can be assigned to variables, passed as arguments, and returned from
 other functions.
 
 ### Basic Syntax
@@ -195,7 +195,7 @@ let alphabetical = names.sorted(by: <)
 
 ### Trailing Closure Syntax
 
-When the last argument of a function is a closure, write it after the function call using trailing
+When the last argument of a function is a [closure](/glossary/), write it after the function call using trailing
 closure syntax.
 
 ```swift
@@ -275,7 +275,7 @@ class NetworkManager {
 ## Escaping Closures
 
 A closure is **non-escaping** by default, meaning it is executed before the function returns. An
-**escaping closure** is stored or executed after the function returns, requiring the `@escaping`
+**[escaping closure](/glossary/)** is stored or executed after the function returns, requiring the `@escaping`
 annotation.
 
 ```swift
@@ -443,7 +443,7 @@ let honours = students
 
 ## Property Wrappers
 
-Property wrappers encapsulate get/set logic in a reusable wrapper type. SwiftUI relies heavily on
+Property wrappers encapsulate get/set logic in a reusable wrapper type. [SwiftUI](/glossary/) relies heavily on
 property wrappers.
 
 ### Creating a Custom Property Wrapper
@@ -694,9 +694,9 @@ print(m[0, 1])  // 5.0
 
 ## Intuition
 
-Closures in Swift are like captured moments. A closure remembers the variables from the context where it was created, even after that context is gone. This is like a photograph that preserves not just the subject but the entire scene. The closure carries that scene with it wherever it goes.
+Closures in Swift are like captured moments. A closure remembers the variables from the context where it was created, even after that context is gone. This is like a photograph that preserves not just the subject but the entire [scene](/glossary/). The closure carries that scene with it wherever it goes.
 
-Trailing closure syntax is like putting the most important instruction last. When the last argument to a function is a closure, Swift lets you write it outside the parentheses. This makes the code read more logically, like saying I want to do this, and here is how.
+[Trailing closure](/glossary/) syntax is like putting the most important instruction last. When the last argument to a function is a closure, Swift lets you write it outside the parentheses. This makes the code read more logically, like saying I want to do this, and here is how.
 
 ## Worked Examples
 
@@ -774,7 +774,7 @@ let result = try await withRetry(maxAttempts: 3, initialDelay: 1.0, operation: {
 })
 ```
 
-**Explanation:** The function accepts `operation` as an `@escaping` closure because it is called asynchronously across `Task.sleep` boundaries. The optional `onRetry` closure provides a hook for logging or metrics without affecting retry logic. Exponential backoff doubles the delay after each failure.
+**Explanation:** The function accepts `operation` as an `@escaping` closure because it is called asynchronously across `Task.sleep` boundaries. The [optional](/glossary/) `onRetry` closure provides a hook for logging or metrics without affecting retry logic. Exponential backoff doubles the delay after each failure.
 
 ---
 

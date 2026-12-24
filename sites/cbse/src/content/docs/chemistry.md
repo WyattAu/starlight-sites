@@ -22,11 +22,11 @@ categories:
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Chemistry** syllabus (NCERT). It is divided into three
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Chemistry** syllabus (NCERT). It is divided into three
 branches, Physical, Inorganic, and Organic Chemistry, with key concepts, reactions, and
 exam-focused advice.
 
-The CBSE Class 12 Chemistry board exam carries **70 marks** (theory) + **30 marks** (practical). The
+The CBSE [Class 12](/glossary/) Chemistry board exam carries **70 marks** (theory) + **30 marks** (practical). The
 theory paper is divided roughly into Physical Chemistry (23 marks), Inorganic Chemistry (19 marks),
 and Organic Chemistry (28 marks).
 
@@ -67,7 +67,7 @@ fully-filled $d$-subshells are more stable).
 
 ### 1.2 Chemical Bonding
 
-**Ionic bond:** Transfer of electrons; electrostatic attraction between cations and anions. Lattice
+**Ionic [bond](/glossary/):** Transfer of electrons; electrostatic attraction between cations and anions. Lattice
 energy $U \propto \frac{z_+ z_-}{r_+ + r_-}$.
 
 **Covalent bond:** Sharing of electron pairs.
@@ -153,7 +153,7 @@ At 298 K: $E = E^\circ - \frac{0.0591}{n}\log Q$
 1. $m = Z \cdot Q = \frac{M}{nF} \cdot It$
 2. Same charge liberates equivalent amounts of different substances.
 
-**Conductivity:** $\kappa = \frac{1}{\rho}$; molar conductivity $\Lambda_m = \frac{\kappa}{c}$.
+**Conductivity:** $\kappa = \frac{1}{\rho}$; [molar conductivity](/glossary/) $\Lambda_m = \frac{\kappa}{c}$.
 
 ### 1.6 Chemical Kinetics
 

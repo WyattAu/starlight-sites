@@ -11,7 +11,7 @@ sidebar_position: 51
 ## Exercise 1: Singleton
 
 **Problem:**
-Implement a thread-safe singleton in TypeScript using a private constructor and static instance.
+Implement a thread-safe singleton in [TypeScript](/glossary/) using a private constructor and static instance.
 
 **Hint:** Use a static `getInstance` method and a private constructor.
 
@@ -101,7 +101,7 @@ unsub();
 **Problem:**
 Implement a Strategy pattern where sorting algorithms can be swapped at runtime.
 
-**Hint:** Define a strategy interface and inject the algorithm into the context.
+**Hint:** Define a strategy [interface](/glossary/) and inject the algorithm into the context.
 
 ```typescript
 interface SortStrategy<T> \{
@@ -264,7 +264,7 @@ class NotificationService \{
 
 ## Intuition
 
-**TypeScript patterns solve common design problems:** Discriminated unions, mapped types, conditional types, and template literal types provide powerful abstractions that express complex constraints in the type system.
+**TypeScript patterns solve common design problems:** Discriminated unions, mapped types, conditional types, and [template literal types](/glossary/) provide powerful abstractions that express complex constraints in the type system.
 
 **Why it matters:** These patterns enable type-safe code that would be impossible with JavaScript alone, catching bugs at compile time.
 
@@ -272,7 +272,7 @@ class NotificationService \{
 
 ## Common Mistakes
 
-**Using type assertions instead of type narrowing:** `const el = document.getElementById("app") as HTMLDivElement` assumes the element exists and is a div. If it doesnt exist, this crashes at runtime. Use instanceof or optional chaining instead.
+**Using type assertions instead of [type narrowing](/glossary/):** `const el = document.getElementById("app") as HTMLDivElement` assumes the element exists and is a div. If it doesnt exist, this crashes at runtime. Use instanceof or optional chaining instead.
 
 **Ignoring the difference between `unknown` and `any`:** `unknown` is type-safe, you must narrow before using. `any` is type-unsafe, it bypasses all checking. Prefer `unknown` for values whose type is uncertain.
 

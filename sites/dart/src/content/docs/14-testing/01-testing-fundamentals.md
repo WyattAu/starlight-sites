@@ -58,8 +58,8 @@ Something.
 
 | Type        | Scope                    | Speed      | What It Validates                               |
 | ----------- | ------------------------ | ---------- | ----------------------------------------------- |
-| Unit        | Single function or class | Millis     | Isolated logic correctness                      |
-| Widget      | Single Flutter widget    | 10-100ms   | Rendering, interaction, lifecycle               |
+| Unit        | Single [function](/glossary/) or [class](/glossary/) | Millis     | Isolated logic correctness                      |
+| [Widget](/glossary/)      | Single Flutter widget    | 10-100ms   | Rendering, interaction, lifecycle               |
 | Integration | Multiple units together  | 100-1000ms | Unit interactions, data flow across boundaries  |
 | End-to-End  | Full application flow    | Seconds    | User-visible behavior from launch to completion |
 
@@ -571,8 +571,8 @@ void main() {
 
 ### mockito
 
-`mockito` is the dominant mocking library in the Dart ecosystem. It uses code generation to create
-Mock classes that record calls and return configurable values.
+`mockito` is the dominant mocking library in the [Dart](/glossary/) ecosystem. It uses code generation to create
+Mock classes that [record](/glossary/) calls and return configurable values.
 
 ```yaml
 # pubspec.yaml
@@ -634,7 +634,7 @@ void main() {
 });
 ```
 
-`thenAnswer` receives the invocation as an argument, which allows dynamic responses:
+`thenAnswer` receives the invocation as an argument, which allows [dynamic](/glossary/) responses:
 
 ```dart
 when(repo.findById(any))
@@ -770,7 +770,7 @@ Larger projects where generated mocks provide stronger type guarantees and bette
 
 ### Testing Future-Returning Functions
 
-A test body can be `async`. The test runner `await`s the returned Future:
+A test body can be `async`. The test runner `await`s the returned [Future](/glossary/):
 
 ```dart
 test('fetches data from API', () async {
@@ -783,7 +783,7 @@ test('fetches data from API', () async {
 ```
 
 If the Future completes with an error and no `try/catch` wraps it, the test fails with the error
-Message and stack trace. This is correct behavior, the test framework catches the error for you:
+Message and [stack](/glossary/) trace. This is correct behavior, the test framework catches the error for you:
 
 ```dart
 test('propagates API errors', () async {
@@ -802,7 +802,7 @@ test('propagates API errors', () async {
 ### expectLater for Streams
 
 `expectLater` returns a Future that completes when the matcher is satisfied. This is essential for
-Testing streams because you cannot `await` a stream in a normal `expect`:
+Testing streams because you cannot `await` a [stream](/glossary/) in a normal `expect`:
 
 ```dart
 test('emits values in order', () {
@@ -1425,12 +1425,12 @@ implementation, and key applications.
 
 ## Intuition
 
-Testing is like a safety net under a trapeze artist -- you hope you never need it, but you cannot perform without it. Unit tests catch individual missteps, widget tests verify that the trapeze (widget tree) is properly rigged, and integration tests ensure the whole act (app flow) works end to end. Mocking with mockito creates stand-in performers who follow a script, letting you test in isolation. The Arrange-Act-Assert pattern is your rehearsal protocol: set up the stage, perform the move, check the landing. Property-based testing stress-tests the net itself by throwing random loads at it to find weak points.
+Testing is like a safety net under a trapeze artist -- you hope you never need it, but you cannot perform without it. Unit tests catch individual missteps, widget tests verify that the trapeze ([widget tree](/glossary/)) is properly rigged, and integration tests ensure the whole act (app flow) works end to end. Mocking with mockito creates stand-in performers who follow a script, letting you test in isolation. The Arrange-Act-Assert pattern is your rehearsal protocol: set up the stage, perform the move, check the landing. Property-based testing stress-tests the net itself by throwing random loads at it to find weak points.
 
 ## Worked Examples
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use inheritance and interfaces to simulate dependencies.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Test doubles and mocks use [inheritance](/glossary/) and interfaces to simulate dependencies.
 - [Async and Futures](/05-async/async-and-futures/) -- Testing asynchronous code requires understanding Futures, streams, and the test framework's async support.
 - [Dependency Injection](/dependency-injection/) -- Dependency injection makes code testable by allowing mock objects to replace real implementations.

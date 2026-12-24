@@ -52,7 +52,7 @@ A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language
 ### 1.3 Examples of Formal Languages
 
 Formal languages arise throughout computer science. Here are representative examples Organised by
-complexity class.
+[complexity](/glossary/) [class](/glossary/).
 
 **Finite languages** (always regular):
 
@@ -131,23 +131,23 @@ string. Then $D$ is not in the list, contradiction. This technique reappears in 
 
 | Class | Machine | Decidable? | Recognisable? | Closure (complement) |
 | --- | --- | --- | --- | --- |
-| Regular | Finite automaton | Yes | Yes | Closed |
+| Regular | Finite [automaton](/glossary/) | Yes | Yes | Closed |
 | Context-free | Pushdown automaton | Yes | Yes | Not closed |
-| Decidable (REC) | Turing machine (halts always) | Yes | Yes | Closed |
+| Decidable (REC) | [Turing machine](/glossary/) (halts always) | Yes | Yes | Closed |
 | Turing-recognisable (RE) | Turing machine (may loop) | No | Yes | Not closed |
 
 </div>
 
 ### 1.7 Practical Applications
 
-- **Compiler design:** Lexical analysis uses regular expressions and finite automata; parsing uses context-free grammars.
-- **Protocol verification:** Model checking uses finite-state machines to verify communication protocols.
+- **[Compiler](/glossary/) design:** Lexical analysis uses regular expressions and finite automata; parsing uses context-free grammars.
+- **[Protocol](/glossary/) verification:** Model checking uses finite-state machines to verify communication protocols.
 - **Complexity theory:** Understanding which problems are decidable guides the search for efficient algorithms.
 - **Cryptography:** Security proofs rely on hardness assumptions tied to complexity classes (e.g., NP-hardness).
 
 ## Intuition
 
-Theory of computation asks: what can computers do, and how efficiently? The hierarchy of languages (regular, context-free, decidable, recognisable) defines the limits of computation. Think of it as a power ladder: finite automata can recognise patterns, pushdown automata can match nested structures, and Turing machines can compute anything computable. The halting problem shows that some questions are fundamentally unanswerable. Complexity theory (P vs NP) asks which problems are efficiently solvable, which is the most important open question in computer science.
+Theory of computation asks: what can computers do, and how efficiently? The hierarchy of languages (regular, context-free, decidable, recognisable) defines the limits of computation. Think of it as a power ladder: finite automata can recognise patterns, pushdown automata can match nested structures, and Turing machines can compute anything computable. The [halting problem](/glossary/) shows that some questions are fundamentally unanswerable. Complexity theory (P vs NP) asks which problems are efficiently solvable, which is the most important open question in computer science.
 
 ## Cross-References
 

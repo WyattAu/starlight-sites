@@ -13,11 +13,11 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ## C++ -- Error Handling Flashcards
 
-20 interactive flashcards covering C++ exceptions, the std::exception hierarchy, error codes vs exceptions, std::optional, std::expected, stack unwinding, exception safety guarantees, and noexcept. Press Space to flip, rate 1-4 to schedule next review.
+20 interactive flashcards covering C++ exceptions, the std::[exception](/glossary/) hierarchy, error codes vs exceptions, std::optional, std::expected, [stack](/glossary/) unwinding, exception safety guarantees, and noexcept. Press Space to flip, rate 1-4 to schedule next review.
 
 ---
 
-<FlashcardDeck client:only="solid-js"   deckId="cpp-error-handling"
+<FlashcardDeck client:only="[solid](/glossary/)-js"   deckId="cpp-error-handling"
   title="C++ Error Handling Flashcards"
   description="Interactive flashcards on C++ exceptions, std::exception hierarchy, error codes vs exceptions, std::optional, std::expected, stack unwinding, and safety."
   cards={[...flashcards1, ...flashcards2, ...flashcards3, ...flashcards4]}
@@ -35,11 +35,11 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 1. **Throwing exceptions in destructors:** If an exception escapes a destructor during stack unwinding (while another exception is being handled), `std::terminate` is called. Always wrap destructor bodies in `try/catch` and swallow exceptions, or mark the destructor `noexcept`.
 
-2. **Catching exceptions by value instead of reference:** Catching by value causes slicing, the derived class portion of the exception is lost. Always catch by `const&` to preserve the full exception type and avoid unnecessary copies.
+2. **Catching exceptions by value instead of reference:** Catching by value causes slicing, the derived [class](/glossary/) portion of the exception is lost. Always catch by `const&` to preserve the full exception type and avoid unnecessary copies.
 
 3. **Using exceptions for control flow:** Exceptions are for exceptional cases, not for normal program flow. Using exceptions for expected conditions (like "file not found" when checking if a file exists) is slow and makes the code hard to follow. Use `std::optional` or error codes for expected failures.
 
-4. **Forgetting that `std::expected` is not a monad (yet):** While `std::expected` supports `and_then` and `transform`it doesn't compose as cleanly as Rust's `Result`. Be careful with chaining, each step must return `expected` for the pipeline to work.
+4. **Forgetting that `std::expected` is not a monad (yet):** While `std::expected` supports `and_then` and `transform`it doesn't compose as cleanly as Rust's `Result`. Be careful with chaining, each step must [return](/glossary/) `expected` for the pipeline to work.
 
 ## Cross-References
 

@@ -21,8 +21,8 @@ categories:
 
 ## What Is Metaprogramming?
 
-Metaprogramming in Elixir is the ability to write code that generates or transforms code at compile
-time. The primary mechanism for this is the **macro** system, which allows you to manipulate the
+[Metaprogramming](/glossary/) in Elixir is the ability to write code that generates or transforms code at compile
+time. The primary mechanism for this is the **[macro](/glossary/)** system, which allows you to manipulate the
 Abstract Syntax Tree (AST) of Elixir code before it is compiled.
 
 Elixir's macro system is similar to Lisp's but with important differences:
@@ -752,7 +752,7 @@ Elixir's metaprogramming system is powerful but should be used judiciously:
 
 ## Cross-References
 
-- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** Pattern matching used in macro dispatch and guard clauses.
+- **[Basics and Pattern Matching](/elixir/01-basics/basics-and-pattern-matching/):** [Pattern matching](/glossary/) used in macro dispatch and guard clauses.
 - **[Elixir Introduction](/elixir/00-intro/elixir-intro/):** Language overview covering the functional paradigm macros extend.
 
 ## Common Mistakes

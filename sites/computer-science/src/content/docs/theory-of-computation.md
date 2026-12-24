@@ -24,9 +24,9 @@ categories:
 
 **Mapping the boundaries of computation:** Theory of computation draws a map of what's possible, it separates problems that any computer can solve from those that no computer can solve, and identifies which problems are easy vs. hard. It's like discovering that some puzzles are solvable, some are impossible, and most are somewhere in between.
 
-**Why it matters:** This theory guides real engineering, cryptographers rely on factoring being hard, compiler designers use automata to parse code, and complexity theory tells us which problems to approximate vs. solve exactly.
+**Why it matters:** This theory guides real engineering, cryptographers rely on factoring being hard, [compiler](/glossary/) designers use automata to parse code, and [complexity](/glossary/) theory tells us which problems to approximate vs. solve exactly.
 
-**The key insight:** The Church-Turing thesis says that any "reasonable" model of computation computes exactly the same things as a Turing machine, this universality means that understanding TMs gives you the limits of all computation.
+**The key insight:** The Church-Turing thesis says that any "reasonable" model of computation computes exactly the same things as a [Turing machine](/glossary/), this universality means that understanding TMs gives you the limits of all computation.
 
 ## 1. Introduction
 
@@ -65,7 +65,7 @@ A **language** $L$ over $\Sigma$ is any subset of $\Sigma^*$. The empty language
 ### 1.3 Examples of Formal Languages
 
 Formal languages arise throughout computer science. Here are representative examples Organised by
-complexity class.
+[complexity class](/glossary/).
 
 **Finite languages** (always regular):
 
@@ -134,7 +134,7 @@ technique reappears in the proof of undecidability of $A_{\mathrm{TM}}$ (Section
 
 ### 2.1 Finite Automata
 
-A **deterministic finite automaton (DFA)** is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
+A **[deterministic finite automaton (DFA)](/glossary/)** is a 5-tuple $M = (Q, \Sigma, \delta, q_0, F)$ where:
 
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
@@ -161,7 +161,7 @@ $$
 
 </div>
 
-A **nondeterministic finite automaton (NFA)** allows multiple transitions from a state on the same
+A **nondeterministic finite [automaton](/glossary/) (NFA)** allows multiple transitions from a state on the same
 Symbol, and $\varepsilon$-transitions (transitions without consuming input). Formally,
 $\delta : Q \times (\Sigma \cup {\varepsilon}) \to \mathcal{P}(Q)$.
 
@@ -239,7 +239,7 @@ Every string accepted by $N$ has some path through $N$'s states. The subset cons
 **all** Possible states $N$ could be in after reading each symbol. $D$ accepts exactly when at least
 one Possibility in $N$ leads to acceptance. $\blacksquare$
 
-**Corollary 2.2.** NFA, DFA, and NFA with $\varepsilon$-transitions all recognise exactly the class
+**Corollary 2.2.** NFA, DFA, and NFA with $\varepsilon$-transitions all recognise exactly the [class](/glossary/)
 of Regular languages.
 
 <details>
@@ -416,7 +416,7 @@ Decompositions.
 **Corollary 2.5.** The minimum-state DFA for $L$ has exactly as many states as there are Equivalence
 classes of $\equiv_L$.
 
-**Minimisation algorithm:**
+**Minimisation [algorithm](/glossary/):**
 
 ```
 1. Start with two partitions: F (accepting states) and Q \ F (non-accepting).
@@ -533,7 +533,7 @@ Regular. Closure properties do not apply when one operand is non-regular.
 
 ### 3.1 Context-Free Grammars
 
-A **context-free grammar (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
+A **[context-free grammar](/glossary/) (CFG)** is a 4-tuple $G = (V, \Sigma, R, S)$ where:
 
 - $V$ is a finite set of variables (non-terminals).
 - $\Sigma$ is a finite set of terminals.
@@ -606,12 +606,12 @@ the target language. $\blacksquare$
 
 ### 3.2 Parse Trees and Ambiguity
 
-A **parse tree** (derivation tree) for a string $w$ according to grammar $G$ is a tree where:
+A **parse [tree](/glossary/)** (derivation tree) for a string $w$ according to grammar $G$ is a tree where:
 
 - The root is labelled $S$.
 - Internal nodes are labelled with variables.
 - Leaves are labelled with terminals (or $\varepsilon$).
-- Children of a node labelled $A$ are the symbols of the right-hand side of a production
+- Children of a [node](/glossary/) labelled $A$ are the symbols of the right-hand side of a production
   $A \to \alpha$ in left-to-right order.
 
 A CFG is **ambiguous** if some string in its language has two or more distinct parse trees
@@ -719,7 +719,7 @@ A **pushdown automaton (PDA)** is a 6-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0
 
 - $Q$ is a finite set of states.
 - $\Sigma$ is the input alphabet.
-- $\Gamma$ is the stack alphabet.
+- $\Gamma$ is the [stack](/glossary/) alphabet.
 - $\delta : Q \times (\Sigma \cup {\varepsilon}) \times (\Gamma \cup {\varepsilon}) \to \mathcal{P}(Q \times (\Gamma \cup {\varepsilon}))$
   is the transition function.
 - $q_0 \in Q$ is the start state.
@@ -994,7 +994,7 @@ to Turing Machines.
 4. **Universality.** The existence of universal Turing machines (Section 4.5) shows that a single
    fixed machine can simulate any other, reinforcing the notion of a canonical model.
 
-**Limitations.** The Church-Turing thesis concerns computability _in principle_ (unlimited time and
+**Limitations.** The Church-Turing thesis concerns [computability](/glossary/) _in principle_ (unlimited time and
 Space). It does not address _feasibility_, which is the domain of complexity theory (Section 6).
 Quantum computers do not compute non-Turing-computable functions; they may offer speedups for
 Specific problems but remain within the Turing-computable class.
@@ -1304,7 +1304,7 @@ First.
 ### 5.6 Oracle Machines and the Arithmetical Hierarchy
 
 An **oracle machine** $M^O$ is a Turing machine with access to an **oracle** $O$ for a language
-$O \subseteq \Sigma^*$. In addition to its ordinary transitions, $M^O$ may enter a special "query state," write a string $q$ on a query tape, and enter an "answer state" where the tape Contains `1`
+$O \subseteq \Sigma^*$. In addition to its ordinary transitions, $M^O$ may enter a special "[query](/glossary/) state," write a string $q$ on a query tape, and enter an "answer state" where the tape Contains `1`
 if $q \in O$ and `0` if $q \notin O$. The oracle answers in one step.
 
 **Definition.** $A^O = \{w : M^O \mathrm{ accepts}  w\}$ for a fixed oracle TM $M$ and oracle $O$.
@@ -1315,7 +1315,7 @@ $P^B = NP^B$.
 This result (Baker--Gill--Solovay, 1975) shows that resolving $P \stackrel{?}{=} NP$ will require
 non-relativising techniques, proof methods that do not carry over in the presence of oracles.
 
-**The Turing jump.** Given a language $A$ Define the **halting problem relative to $A$**:
+**The Turing jump.** Given a language $A$ Define the **[halting problem](/glossary/) relative to $A$**:
 
 $$
 A' = \{\langle M^A, w \rangle : M^A \mathrm{ accepts  w\}}
@@ -1432,7 +1432,7 @@ Science. Most researchers believe $\mathrm{P \neq \mathrm{NP}}$.
 Travelling Salesman, graph colouring, protein folding, etc.) would have polynomial-time algorithms.
 This would revolutionise optimisation, cryptography (RSA and most public-key systems would be
 broken), And artificial intelligence. However, after decades of research, no polynomial-time
-algorithm has Been found for any NP-complete problem, providing strong empirical evidence for
+algorithm has Been found for any [NP-complete](/glossary/) problem, providing strong empirical evidence for
 $\mathrm{P \neq \mathrm{NP}}$.
 
 ### 6.4 NP-Completeness
@@ -1534,7 +1534,7 @@ _Proof (sketch)._ Given a 3-CNF formula $\phi$ with $k$ clauses and $n$ variable
 $G$:
 
 1. For each variable $x_i$ Create a **variable gadget**: two vertices $x_i$ and $\bar{x}_i$ connected
-   by an edge. Selecting $x_i$ into the cover corresponds to setting $x_i$ to true (removing
+   by an [edge](/glossary/). Selecting $x_i$ into the cover corresponds to setting $x_i$ to true (removing
    $\bar{x}_i$ from consideration).
 2. For each clause $C_j = (l_a \lor l_b \lor l_c)$ Create a **clause gadget**: a triangle of three
    vertices connected to the corresponding literal vertices in the variable gadgets.

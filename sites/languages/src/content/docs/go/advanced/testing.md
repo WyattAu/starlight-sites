@@ -20,7 +20,7 @@ categories:
 
 ## Testing Fundamentals
 
-Go has a built-in testing framework. Test files are named `*_test.go` and the build system excludes
+Go has a built-in testing framework. Test files are named `*_test.go` and the [build system](/glossary/) excludes
 them from production binaries. Test functions have the signature `func TestXxx(t *testing.T)`.
 
 ```go

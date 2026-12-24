@@ -22,7 +22,7 @@ categories:
 ## Custom Formatting: Extending `std::formatter`
 
 C++20 introduced `<format>`Providing type-safe text formatting through `std::format`. To enable
-Formatting for user-defined types, you specialize `std::formatter<T, CharT>` in namespace `std`.
+Formatting for user-defined types, you specialize `std::formatter<T, CharT>` in [namespace](/glossary/) `std`.
 This section covers the specialization API, custom format specifiers, and practical examples.
 
 ## 6.1 `std::formatter<T, CharT>` Specialization [N4950 §22.14.4]
@@ -31,8 +31,8 @@ To enable formatting for a user-defined type, you specialize `std::formatter<T, 
 `std`. The specialization must provide two member functions:
 
 1. **`constexpr auto parse(format_parse_context& ctx)`**: Parses format specifiers from the format
-   string. Returns an iterator pointing past the last character consumed.
-2. **`auto format(const T& obj, format_context& ctx) const`**: Formats the object and writes the
+   [string](/glossary/). Returns an [iterator](/glossary/) pointing past the last character consumed.
+2. **`auto format(const T& obj, format_context& ctx) const`**: Formats the [object](/glossary/) and writes the
    output. Returns an iterator past the last character written.
 
 ## 6.2 Formatter for an Enum Class
@@ -469,7 +469,7 @@ int main() {
 
 | Aspect                | `operator<<`                    | `std::formatter`                                   |
 | :-------------------- | :------------------------------ | :------------------------------------------------- |
-| Defined in            | Global scope (free function)    | `namespace std` (specialization)                   |
+| Defined in            | Global scope (free [function](/glossary/))    | `namespace std` (specialization)                   |
 | Format control        | None (fixed format)             | Format specifiers (width, precision, custom flags) |
 | Compile-time checking | None                            | Format string checked at compile time              |
 | Return type           | `std::ostream&`                 | Iterator (composable with `std::format_to`)        |

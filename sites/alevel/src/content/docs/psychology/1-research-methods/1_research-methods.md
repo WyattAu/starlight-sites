@@ -28,7 +28,7 @@ Research methods are the backbone of psychology. Understanding how data is colle
 evaluated is essential for every topic on the A-Level specification. This section covers
 experimental and non-experimental methods, sampling techniques, ethical considerations, descriptive
 and inferential statistics, correlations, observations, self-report techniques, case studies, and
-the role of peer review.
+the role of [peer review](/glossary/).
 
 ## Key Concepts
 
@@ -41,7 +41,7 @@ the role of peer review.
 | IV manipulated?        | Yes        | Yes     | No      | No (pre-existing) |
 | Setting                | Controlled | Natural | Natural | Any               |
 | Control                | High       | Low     | Low     | Variable          |
-| Ecological validity    | Low        | Higher  | Higher  | Variable          |
+| [Ecological validity](/glossary/)    | Low        | Higher  | Higher  | Variable          |
 | Demand characteristics | High risk  | Lower   | Low     | Variable          |
 
 </div>
@@ -238,7 +238,7 @@ process; reviewer bias (institutional loyalty, gender bias).
 | Study                          | Researcher(s) | Year | Method                         | Key Findings                                                                         | Evaluation                                                                       |
 | ------------------------------ | ------------- | ---- | ------------------------------ | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
 | On being sane in insane places | Rosenhan      | 1973 | Covert participant observation | Pseudopatients were not detected by staff; labels persisted despite normal behaviour | High ecological validity; ethical concerns (deception); limited generalisability |
-| The halo effect                | Thorndike     | 1920 | Correlational study            | Ratings of one positive trait correlated with ratings of unrelated traits            | Demonstrated cognitive bias; correlational, no causation                        |
+| The halo effect                | Thorndike     | 1920 | Correlational study            | Ratings of one positive trait correlated with ratings of unrelated traits            | Demonstrated [cognitive bias](/glossary/); correlational, no causation                        |
 | Strange Situation              | Ainsworth     | 1978 | Controlled observation         | Identified three attachment types (secure, insecure-avoidant, insecure-resistant)    | High reliability; culturally biased; limited ecological validity                 |
 
 </div>

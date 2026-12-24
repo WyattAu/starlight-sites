@@ -23,7 +23,7 @@ categories:
 
 ### Null Safety
 
-- Always enable null safety (`dart migrate`).
+- Always enable [null safety](/glossary/) (`dart migrate`).
 - Avoid usage of `dynamic` and `Object` declaration, always use `var` or explicit typing.
 - Follow the order of `const` >> `final` >> `var` with no nullability specifier >> `final late` >>
   `var?`.
@@ -98,7 +98,7 @@ categories:
 - Test performance in profile mode (`flutter run --profile`).
 - Use DevTools to check for jank, memory leaks, and CPU usage.
 - Dispose controllers (`ScrollController`, `TextEditingController`) and subscriptions.
-- Use `const` widgets to reduce garbage collection.
+- Use `const` widgets to reduce [garbage collection](/glossary/).
 - Minimize `ClipPath`, `Opacity` and `ShaderMask` usages in animations.
 - Prefer `CustomPaint` for complex UIs over deep widget trees.
 - Compress images (use `.webp` format).
@@ -156,7 +156,7 @@ categories:
 
 - **[Error Handling](https://dart.wyattau.com/error-handling/):** Detailed exception hierarchy and try-catch patterns referenced in best practices.
 - **[Classes and Inheritance](https://dart.wyattau.com/04-object-oriented/classes-and-inheritance/):** Object-oriented design patterns for immutable data classes.
-- **[Async and Futures](https://dart.wyattau.com/05-async/async-and-futures/):** Concurrency best practices including async/await and isolate usage.
+- **[Async and Futures](https://dart.wyattau.com/05-async/async-and-futures/):** Concurrency best practices including [async/await](/glossary/) and isolate usage.
 - **[Class Modifiers](https://dart.wyattau.com/07-dart3-features/class-modifiers/):** Dart 3 modifier patterns for API boundary enforcement.
 
 ## Related in this track

@@ -15,7 +15,7 @@ description: "Free accounting notes built mechanics-first: the accounting equati
 </script>
 
 Accounting is a mechanics-first subject: a small set of structural facts; the accounting
-equation, the double-entry rule, the accrual principle; generate everything else. Mastery means
+equation, the double-entry rule, the [accrual principle](/glossary/); generate everything else. Mastery means
 executing the mechanics without error and knowing *why* each step is forced, and this site is
 built to make the why visible.
 
@@ -23,8 +23,8 @@ built to make the why visible.
 
 | Track | What it establishes |
 | --- | --- |
-| [Foundations](/1-foundations/) | The accounting equation as an invariant, double entry proved to preserve it, the trial balance as the check |
-| [The Accounting Cycle](/2-the-accounting-cycle/) | Journalising, posting, accrual-basis adjustments, and the four statements; every step worked |
+| [Foundations](/1-foundations/) | The [accounting equation](/glossary/) as an invariant, [double entry](/glossary/) proved to preserve it, the [trial balance](/glossary/) as the check |
+| [The Accounting Cycle](/2-the-accounting-cycle/) | Journalising, [posting](/glossary/), accrual-basis adjustments, and the four statements; every step worked |
 
 </div>
 
@@ -32,7 +32,7 @@ built to make the why visible.
 
 - Begin with [The Accounting Equation and Double Entry](/1-foundations/the-accounting-equation/): the invariant, the proof that double entry preserves it through all four entry shapes, and a
   worked example balancing after every event.
-- Then [the cycle](/2-the-accounting-cycle/): the same machinery executed across a full period,
+- Then [the cycle](/2-the-accounting-cycle/): the same machinery executed across a full [period](/glossary/),
   with adjustments justified by the accrual principle and the statements constructed from the
   adjusted trial balance.
 

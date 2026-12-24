@@ -26,7 +26,7 @@ collection of subsets of $X$ called **open sets**, satisfying:
 3. The intersection of any **finite** sub-collection of $\tau$ is in $\tau$ (finite intersections of
    open sets are open).
 
-The collection $\tau$ is called a **topology** on $X$.
+The collection $\tau$ is called a **[topology](/glossary/)** on $X$.
 
 ### 2.2 Examples of Topologies
 
@@ -55,7 +55,7 @@ $(x - \varepsilon, x + \varepsilon) \subseteq U$. The collection of all such ope
 
 ### 2.3 Basis for a Topology
 
-**Definition.** A **basis** for a topology $\tau$ on $X$ is a collection
+**Definition.** A **[basis](/glossary/)** for a topology $\tau$ on $X$ is a collection
 $\mathcal{B} \subseteq \tau$ such that every open set is a union of elements of $\mathcal{B}$.
 
 Equivalently, $\mathcal{B}$ is a basis if and only if:
@@ -131,7 +131,7 @@ positive numbers ${\varepsilon_n}$ can have infimum zero, so the "minimum"
 step has nothing to take. Every equivalent definition of openness inherits the
 restriction, and the failure is not pathological: singletons being open would
 make *every* set open (any set is a union of singletons), collapsing the
-standard topology to the discrete one and destroying convergence as a
+standard topology to the discrete one and destroying [convergence](/glossary/) as a
 topological notion. The axiom is doing the work that makes $\mathbb{R}$
 interesting.
 
@@ -216,7 +216,7 @@ elements" *consistent*: condition 1 keeps the union covering $X$, condition 2
 keeps the basis closed enough under overlap that unions of unions stay unions.
 Open balls in $\mathbb{R}^n$ (Example 2.7) satisfy condition 2 with
 $B_3 = B(p, \min(r_1 - d, r_2 - d))$-style radius-halving; the same
-triangle-inequality geometry the metric-space chapter uses.
+triangle-[inequality](/glossary/) geometry the metric-space chapter uses.
 
 ### 2.6 Key Relationships
 
@@ -224,7 +224,7 @@ triangle-inequality geometry the metric-space chapter uses.
 
 | Topology       | Basis                              | Separation        | Properties                                |
 | -------------- | ---------------------------------- | ----------------- | ----------------------------------------- |
-| Discrete       | ${{x} : x \in X}$              | Completely normal | Every function from $X$ is continuous     |
+| Discrete       | ${{x} : x \in X}$              | Completely normal | Every [function](/glossary/) from $X$ is continuous     |
 | Indiscrete     | ${X}$                            | Not $T_0$         | Every function to $X$ is continuous       |
 | Cofinite       | $\{X \setminus F : F\text{ finite}\}$ | $T_1$ but not $T_2$ | Compact (any $X$)                         |
 | Standard ($\mathbb{R}$) | ${(a,b) : a<b}$        | $T_4$ (normal)    | Connected, separable, Lindelöf            |
@@ -279,9 +279,9 @@ $\blacksquare$
 
 ## Cross-References
 
-- **[Introduction to Topology](/9-topology/introduction-to-topology/)**: Foundational concepts including open sets, continuity, and the motivation for topology.
+- **[Introduction to Topology](/9-topology/introduction-to-topology/)**: Foundational concepts including open sets, [continuity](/glossary/), and the motivation for topology.
 - **[Continuity and Homeomorphisms](/9-topology/continuity-and-homeomorphisms/)**: Continuous functions between topological spaces preserve structure without requiring metrics.
-- **[Compactness](/9-topology/compactness/)**: Compactness is a key property of topological spaces related to finite subcovers and sequential convergence.
+- **[Compactness](/9-topology/compactness/)**: [Compactness](/glossary/) is a key property of topological spaces related to finite subcovers and sequential convergence.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -296,7 +296,7 @@ A topological space is what you get when you strip away all the structure you're
 
 The beauty of topology is that it captures the properties of space that survive continuous deformation, stretching, bending, twisting, but not tearing or gluing. A coffee mug and a donut are "the same" topologically because you can smoothly deform one into the other; both have one hole. The discrete topology (every subset is open) is the finest possible, it distinguishes every point from every other point. The indiscrete topology (only the whole space and empty set are open) is the coarsest, it can't distinguish any points at all. Most interesting topologies live somewhere between these extremes, and the standard topology on the real line is what makes calculus work: a function is continuous exactly when it preserves the open-set structure.
 
-The real power of topological spaces is that they let you define continuity without mentioning numbers or distances. A function is continuous if the preimage of every open set is open, that's it. This simple definition works in settings far beyond Euclidean space: function spaces, quantum state spaces, the space of shapes in computer vision, the space of probability distributions in machine learning. Whenever you need to talk about convergence, continuity, or "sameness" in an abstract setting, topology provides the language. It's the most general framework for understanding the structure of mathematical spaces.
+The real power of topological spaces is that they let you define continuity without mentioning numbers or distances. A function is continuous if the preimage of every open set is open, that's it. This simple definition works in settings far beyond Euclidean space: function spaces, quantum state spaces, the space of shapes in computer vision, the space of [probability](/glossary/) distributions in machine learning. Whenever you need to talk about convergence, continuity, or "sameness" in an abstract setting, topology provides the language. It's the most general framework for understanding the structure of mathematical spaces.
 
 ## Related in this track
 

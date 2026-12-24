@@ -278,7 +278,7 @@ $\ln(\text{concentration})$ to find order (gradient = order).
 ### Rate-Determining Step
 
 The slowest step in a multi-step mechanism determines the overall rate. The reactants appearing in
-the rate equation are in most cases involved in or before the rate-determining step.
+the rate equation are in most cases involved in or before the [rate-determining step](/glossary/).
 
 ### Arrhenius Equation
 
@@ -464,7 +464,7 @@ $$
 E^\ominus_{\text{cell}} = E^\ominus_{\text{reduction}} - E^\ominus_{\text{oxidation}}
 $$
 
-If $E^\ominus_{\text{cell}} > 0$, the reaction is feasible under standard conditions.
+If $E^\ominus_{\text{cell}} > 0$, the reaction is feasible under [standard conditions](/glossary/).
 
 ### Electrode Potentials
 

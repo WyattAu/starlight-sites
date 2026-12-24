@@ -37,7 +37,7 @@ Python is a dynamically typed, interpreted language with a focus on readability 
 
 - Slower execution speed compared to compiled languages
 - Global Interpreter Lock (GIL) limits true multithreading
-- Dynamic typing can lead to runtime errors that static languages catch at compile time
+- [Dynamic typing](/glossary/) can lead to runtime errors that static languages catch at compile time
 
 **Best for:** Data science, machine learning, web backends, scripting, automation, education
 
@@ -56,7 +56,7 @@ Java is a statically typed, compiled language designed for portability ("write o
 - Platform independence through the JVM
 - Mature ecosystem with extensive frameworks (Spring, Hibernate, Maven)
 - Strong tooling support (IntelliJ IDEA, Eclipse)
-- Robust memory management and garbage collection
+- Robust memory management and [garbage collection](/glossary/)
 
 **Key weaknesses:**
 
@@ -86,7 +86,7 @@ C++ is a statically typed, compiled language that provides low-level memory acce
 **Key weaknesses:**
 
 - Complex syntax and steep learning curve
-- Manual memory management can lead to bugs (though RAII and smart pointers mitigate this)
+- Manual memory management can lead to bugs (though [RAII](/glossary/) and smart pointers mitigate this)
 - Long compilation times for large projects
 - Undefined behaviour risks
 
@@ -96,18 +96,18 @@ Read more: [C++ Study Guide](https://cpp.wyattau.com).
 
 ### Rust
 
-Rust is a statically typed, compiled language focused on memory safety without garbage collection. Its ownership system prevents data races, null pointer dereferences, and buffer overflows at compile time.
+Rust is a statically typed, compiled language focused on memory safety without garbage collection. Its [ownership](/glossary/) system prevents [data races](/glossary/), null pointer dereferences, and buffer overflows at compile time.
 
 **Paradigms:** Multi-paradigm, procedural, functional, concurrent
 
-**Type system:** Static, strong typing with ownership and borrowing
+**Type system:** Static, strong typing with ownership and [borrowing](/glossary/)
 
 **Key strengths:**
 
 - Memory safety guaranteed by the compiler (no null, no dangling pointers, no data races)
 - Zero-cost abstractions with performance matching C++
 - Excellent concurrency model with fearless concurrency
-- Growing ecosystem with Cargo package manager
+- Growing ecosystem with Cargo [package manager](/glossary/)
 
 **Key weaknesses:**
 
@@ -178,14 +178,14 @@ Kotlin is a statically typed, modern language that runs on the JVM. It is Google
 
 **Paradigms:** Multi-paradigm, object-oriented, functional
 
-**Type system:** Static, strong typing with smart casts and type inference
+**Type system:** Static, strong typing with smart casts and [type inference](/glossary/)
 
 **Key strengths:**
 
 - Concise syntax that reduces boilerplate compared to Java
-- Null safety built into the type system
+- [Null safety](/glossary/) built into the type system
 - Full interoperability with Java
-- Coroutines for asynchronous programming
+- [Coroutines](/glossary/) for asynchronous programming
 - Multiplatform capabilities (Android, iOS, web, server)
 
 **Key weaknesses:**
@@ -209,7 +209,7 @@ Swift is a statically typed, compiled language designed by Apple for iOS, macOS,
 **Key strengths:**
 
 - Modern syntax with safety features (optionals, type inference)
-- Memory safety through Automatic Reference Counting (ARC)
+- Memory safety through Automatic [Reference Counting](/glossary/) (ARC)
 - Excellent performance close to C++
 - Strong integration with Apple's frameworks and tooling (Xcode)
 
@@ -236,7 +236,7 @@ Dart is a statically typed, compiled language developed by Google. It is the pri
 
 - Hot reload for rapid UI development with Flutter
 - Single codebase for mobile, web, and desktop
-- Predictable performance with AOT and JIT compilation
+- Predictable performance with AOT and [JIT compilation](/glossary/)
 - Growing ecosystem with Flutter's pub.dev package repository
 
 **Key weaknesses:**
@@ -262,7 +262,7 @@ Ruby is a dynamically typed, interpreted language optimised for programmer happi
 
 - Beautiful, expressive syntax that reads like natural English
 - Ruby on Rails remains a powerful framework for web applications
-- Excellent metaprogramming capabilities
+- Excellent [metaprogramming](/glossary/) capabilities
 - Large, welcoming community
 
 **Key weaknesses:**
@@ -278,7 +278,7 @@ Read more: [Ruby Study Guide](https://ruby.wyattau.com).
 
 ### Haskell
 
-Haskell is a statically typed, purely functional programming language with lazy evaluation. It enforces mathematical rigour and has influenced many modern language features across the industry.
+Haskell is a statically typed, purely [functional programming](/glossary/) language with lazy evaluation. It enforces mathematical rigour and has influenced many modern language features across the industry.
 
 **Paradigms:** Functional (purely functional with monadic effects)
 
@@ -323,7 +323,7 @@ Elixir is a dynamically typed, functional language built on the Erlang VM (BEAM)
 - Smaller ecosystem compared to mainstream languages
 - Dynamic typing can lead to runtime errors
 - Less suitable for CPU-intensive computations
-- Learning curve for the actor model
+- Learning curve for the [actor model](/glossary/)
 
 **Best for:** Real-time web applications, distributed systems, IoT, telecommunications, systems requiring high availability
 
@@ -342,11 +342,11 @@ Read more: [Elixir Study Guide](https://elixir.wyattau.com).
 | Go | Static | Native | Goroutines | Garbage collection | Microservices, DevOps |
 | TypeScript | Static | JS transpile | Event loop, workers | Garbage collection | Web applications |
 | Kotlin | Static | JVM / Native | Coroutines | Garbage collection | Android, multiplatform |
-| Swift | Static | Native | async/await, actors | ARC | Apple platforms |
+| Swift | Static | Native | [async/await](/glossary/), actors | ARC | Apple platforms |
 | Dart | Static | AOT / JIT | Isolates | Garbage collection | Flutter, cross-platform |
 | Ruby | Dynamic | Interpreted | Fibers, threads | Garbage collection | Web (Rails), scripting |
-| Haskell | Static | Native / GHC | Green threads | Garbage collection | Academia, correctness |
-| Elixir | Dynamic | BEAM bytecode | Actors (processes) | BEAM garbage collection | Distributed systems |
+| Haskell | Static | Native / GHC | [Green threads](/glossary/) | Garbage collection | Academia, correctness |
+| Elixir | Dynamic | BEAM [bytecode](/glossary/) | Actors (processes) | BEAM garbage collection | Distributed systems |
 
 </div>
 
@@ -458,7 +458,7 @@ It is possible but not recommended for beginners. Learning two languages at once
 
 ### What is the difference between static and dynamic typing?
 
-Static typing checks types at compile time, catching type errors before the program runs. Dynamic typing checks types at runtime, allowing more flexibility but risking type-related bugs in production. Static typing generally catches more errors early; dynamic typing generally allows faster prototyping.
+[Static typing](/glossary/) checks types at compile time, catching type errors before the program runs. Dynamic typing checks types at runtime, allowing more flexibility but risking type-related bugs in production. Static typing generally catches more errors early; dynamic typing generally allows faster prototyping.
 
 ### What is the difference between compiled and interpreted languages?
 

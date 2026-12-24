@@ -14,11 +14,11 @@ import { Aside } from '@astrojs/starlight/components';
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 A common misconception is that the execution of a C++ program begins at `main()`. In reality,
-`main()` is merely a callback function invoked by the **C Runtime (CRT)** after a complex
+`main()` is merely a callback [function](/glossary/) invoked by the **C Runtime (CRT)** after a complex
 Initialization sequence.
 
-The CRT serves as the abstraction layer between the Operating System Kernel and the C++ Abstract
-Machine. It is responsible for setting up the stack, initializing the heap, handling signals, and,
+The CRT serves as the [abstraction](/glossary/) layer between the Operating System Kernel and the C++ Abstract
+Machine. It is responsible for setting up the [stack](/glossary/), initializing the heap, handling signals, and,
 Critically for C++, orchestrating the construction of global objects.
 
 ## What the CRT Provides Beyond Language Features
@@ -32,7 +32,7 @@ Language itself:
   on top of these.
 - **File I/O:** `fopen, fread, fwrite` wrap system calls (`open, read, write`).
 - **Signal handling:** `signal(), raise()` provide POSIX signal semantics.
-- **Exception infrastructure:** Stack unwinding for C++ exceptions requires CRT support
+- **[Exception](/glossary/) infrastructure:** Stack unwinding for C++ exceptions requires CRT support
   (`__cxa_begin_catch, __cxa_throw` on Itanium ABI platforms).
 - **Locale and ctype:** Character classification, numeric formatting, and locale management.
 - **Exit and cleanup:** `atexit, exit, abort`And the termination sequence.
@@ -48,7 +48,7 @@ the address specified in the file header (ELF or PE). This address does **not** 
 ### ELF Entry Point Details
 
 The ELF header's `e_entry` field specifies the virtual address of the entry point. This is Set by
-the linker script (`ENTRY(_start)`) or by the compiler driver when linking with the CRT Startup
+the linker script (`ENTRY(_start)`) or by the [compiler](/glossary/) driver when linking with the CRT Startup
 objects. You can inspect it:
 
 ```bash
@@ -57,7 +57,7 @@ readelf -h ./app | grep Entry
 ```
 
 On modern Linux with PIE (Position-Independent Executables), the entry point is a relative offset
-that the dynamic linker resolves at load time. The kernel sets the instruction pointer to this
+that the dynamic linker resolves at load time. The kernel sets the instruction [pointer](/glossary/) to this
 Address after mapping the binary's `PT_LOAD` segments into memory.
 
 ## The Startup Sequence
@@ -135,15 +135,15 @@ Run before `main`.
 
 ### The `.init_array` Section
 
-The compiler generates a list of function pointers for every global or static object that requires a
-Constructor. These pointers are stored in specific binary sections.
+The compiler generates a [list](/glossary/) of function pointers for every global or static [object](/glossary/) that requires a
+[Constructor](/glossary/). These pointers are stored in specific binary sections.
 
 <Tabs>
  <TabItem label="Linux (ELF)">
 
 **Sections:**
 
-- `.init_array`: An array of function pointers executed by the CRT startup routine
+- `.init_array`: An [array](/glossary/) of function pointers executed by the CRT startup routine
   (`__libc_csu_init`).
 - `.fini_array`: An array of function pointers executed at termination.
 
@@ -185,7 +185,7 @@ Zero) + 1, not 43.
 
 ### Proof: Static Initialization Order Across TUs Is Unspecified
 
-Per [N4950 S6.6.3.2 p2]: "Dynamic initialization of a non-local variable with static storage
+Per [N4950 S6.6.3.2 p2]: "Dynamic initialization of a non-local [variable](/glossary/) with static storage
 Duration is either ordered or unordered." For variables in different translation units, the standard
 Classifies initialization as **unordered** unless the variable has a constant initializer or is an
 Inline variable.
@@ -197,7 +197,7 @@ Change between compiler versions, link orders, or optimization levels.
 
 This is not merely an academic concern. In practice, the initialization order depends on the order
 in which object files appear in the linker's input, which is determined by the build system. A
-Seemingly unrelated change to `CMakeLists.txt` (adding a new source file) can silently reorder the
+Seemingly unrelated change to `CMakeLists.txt` (adding a new [source file](/glossary/)) can silently reorder the
 Linker input and cause a previously correct program to crash during startup.
 
 **Architectural Mitigation:**
@@ -249,7 +249,7 @@ Sequence runs:
 4. **OS Exit:** The CRT invokes the `exit_group` syscall (Linux) or `ExitProcess` API (Windows).
 
 The CRT internally registers static destructors as `atexit` callbacks during startup. This means the
-Destructor order interleaves with explicitly registered `atexit` handlers based on registration
+[Destructor](/glossary/) order interleaves with explicitly registered `atexit` handlers based on registration
 Time.
 
 ```cpp
@@ -629,7 +629,7 @@ Translates it to the process exit status:
   or `GetExitCodeProcess` on Windows). Values $0$ through $255$ are representable.
 
 Per [N4950 S6.6.1 p3], the `argv[0]` element points to the name used to invoke the program (or an
-Empty string if the name is not available). The `argv` array is terminated by a null pointer, and
+Empty [string](/glossary/) if the name is not available). The `argv` array is terminated by a null pointer, and
 `argc` equals the number of elements in `argv` excluding the null terminator.
 
 ## Heap and Stack Initialization
@@ -647,7 +647,7 @@ ulimit -s 65536  # Set to 64 MB
 
 The stack grows downward on x86/x86_64 and upward on ARM. The stack pointer is initialized by the
 Kernel to the top of the allocated stack region before jumping to `_start`. The CRT does not
-Explicitly zero the stack; stack memory contains whatever data was left by the kernel's page
+Explicitly zero the stack; [stack memory](/glossary/) contains whatever data was left by the kernel's page
 Allocation mechanism ( zeroed pages from the page cache, but this is not guaranteed).
 
 ### Heap Initialization

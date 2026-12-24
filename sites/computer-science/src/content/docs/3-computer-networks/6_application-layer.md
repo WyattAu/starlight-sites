@@ -49,13 +49,13 @@ $\to$ subdomain (`www.example.com`).
 5. Authoritative server returns the answer.
 6. Resolver caches the result with a TTL.
 
-**Iterative vs recursive resolution.** The client"s query to its configured resolver is
+**Iterative vs recursive resolution.** The client"s [query](/glossary/) to its configured resolver is
 **recursive** (the resolver does all the work). The resolver's queries to root, TLD, and
 authoritative servers Are **iterative** (each server refers the resolver to the next, or answers
 directly). This Distinction is important: the root and TLD servers are not burdened with recursion.
 
 **DNS caching and TTL.** Each DNS record has a Time-To-Live (TTL) value (in seconds). Resolvers
-cache The record for the TTL duration. Typical TTLs: 300 s (5 min) for dynamic records, 86400 s (24
+[cache](/glossary/) The record for the TTL duration. Typical TTLs: 300 s (5 min) for dynamic records, 86400 s (24
 h) For stable records. Negative caching (NXDOMAIN) also has a TTL (specified in the SOA record's
 Minimum field).
 
@@ -73,7 +73,7 @@ Minimum field).
 Total: 5 RTTs for the resolver, 1 RTT for the client. With caching, subsequent lookups for
 `www.example.com` require only 1 RTT (client to resolver).
 
-**Theorem 6.1.** DNS caching dramatically reduces latency. Without caching, every lookup requires
+**Theorem 6.1.** DNS caching dramatically reduces [latency](/glossary/). Without caching, every lookup requires
 Multiple round trips to root, TLD, and authoritative servers.
 
 ### 6.2 HTTP
@@ -151,7 +151,7 @@ Pre-installed in the browser/OS trust store.
 
 ### 6.4 Email Protocols
 
-**SMTP (Simple Mail Transfer Protocol).** Push protocol for sending email (TCP port 25/587). Uses a
+**SMTP (Simple Mail Transfer [Protocol](/glossary/)).** Push protocol for sending email (TCP port 25/587). Uses a
 Command-response dialogue: `HELO`/`EHLO`, `MAIL FROM`, `RCPT TO`, `DATA`, `QUIT`. Supports extensions For
 authentication (`AUTH`) and encryption (`STARTTLS`).
 
@@ -218,8 +218,8 @@ Client                            Server
 Leases are time-limited; clients must renew before expiry (T1 at 50%, T2 at 87.5% of lease).
 
 **DHCP relay.** In networks with multiple subnets, clients broadcast DHCPDISCOVER, which routers do
-Not forward. A DHCP relay agent (configured on the router) converts the broadcast to a unicast and
-Forwards it to the DHCP server, adding the `giaddr` (gateway IP address) field so the server knows
+Not forward. A DHCP relay agent (configured on the [router](/glossary/)) converts the broadcast to a unicast and
+Forwards it to the DHCP server, adding the `giaddr` (gateway [IP address](/glossary/)) field so the server knows
 which subnet to allocate an address from.
 
 **DHCPv6.** Uses multicast (`ff02::1:2` for servers) and supports rapid commit (2-message exchange
@@ -244,7 +244,7 @@ Model with authentication and encryption).
 
 **Key metrics:**
 
-- **Bandwidth-delay product (BDP):** $\mathrm{BDP} = \mathrm{bandwidth} \times \mathrm{RTT}$. The
+- **[Bandwidth](/glossary/)-delay product (BDP):** $\mathrm{BDP} = \mathrm{bandwidth} \times \mathrm{RTT}$. The
   maximum amount of unacknowledged data that can be in flight. For a 10 Gbps link with 80 ms RTT:
   $\mathrm{BDP} = 10^{10} \times 0.08 = 800\;\mathrm{Mb} = 100\;\mathrm{MB}$.
 
@@ -254,7 +254,7 @@ Model with authentication and encryption).
 - **Latency components:** Propagation delay ($d / c$ Where $d$ is distance), transmission delay
   ($L / R$ Where $L$ is frame length, $R$ is rate), queuing delay, processing delay.
 
-- **Jitter:** Variation in packet arrival times. Critical for real-time applications (VoIP, video).
+- **Jitter:** Variation in [packet](/glossary/) arrival times. Critical for real-time applications (VoIP, video).
   Measured as the standard deviation of delay.
 
 **Theorem 6.2.** The maximum throughput of a TCP connection is bounded by the window size divided by
@@ -271,7 +271,7 @@ formalised in RFC 7766.
 
 ## Intuition
 
-The application layer is the interface between your code and the network, like the front desk of a hotel that handles requests from guests and routes them to the right department. HTTP is the language spoken at this desk, with methods like GET and POST representing different types of requests. DNS is the phone book that translates human-friendly names into machine-friendly addresses, and without it you would need to memorize IP numbers the way you once had to memorize phone numbers.
+The application layer is the [interface](/glossary/) between your code and the network, like the front desk of a hotel that handles requests from guests and routes them to the right department. HTTP is the language spoken at this desk, with methods like GET and POST representing different types of requests. DNS is the phone book that translates human-friendly names into machine-friendly addresses, and without it you would need to memorize IP numbers the way you once had to memorize phone numbers.
 
 ## Common Mistakes
 

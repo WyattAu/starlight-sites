@@ -53,7 +53,7 @@ engineering, physics, and computer science.
 - **Modulus-argument form**, $z = r(\cos\theta + i\sin\theta) = re^{i\theta}$
 - **De Moivre's theorem**, $(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta$; proof by
   induction
-- **Roots of unity**, solving $z^n = 1$; geometric interpretation as regular polygons
+- **[Roots of unity](/glossary/)**, solving $z^n = 1$; geometric interpretation as regular polygons
 - **Euler's formula**, $e^{i\theta} = \cos\theta + i\sin\theta$; applications to trigonometric
   identities
 
@@ -78,7 +78,7 @@ engineering, physics, and computer science.
 
 - **Inverse trigonometric integration**, $\int \frac{1}{\sqrt{1-x^2}}\,dx$,
   $\int \frac{1}{1+x^2}\,dx$
-- **Integration by parts (repeated)**, reduction formulae
+- **[Integration by parts](/glossary/) (repeated)**, reduction formulae
 - **Volumes of revolution**, $V = \pi \int y^2\,dx$; parametric form
 - **Parametric differentiation**, $\frac{dy}{dx} = \frac{\dot{y}}{\dot{x}}$
 
@@ -93,7 +93,7 @@ engineering, physics, and computer science.
 - **Definitions**, $\sinh x = \frac{e^x - e^{-x}}{2}$, $\cosh x = \frac{e^x + e^{-x}}{2}$,
   $\tanh x = \frac{\sinh x}{\cosh x}$
 - **Identities**, $\cosh^2 x - \sinh^2 x = 1$; Osborne's rule
-- **Calculus**, derivatives and integrals of hyperbolic functions; inverse hyperbolic functions
+- **Calculus**, derivatives and integrals of [hyperbolic functions](/glossary/); inverse hyperbolic functions
 
 ### Differential Equations
 

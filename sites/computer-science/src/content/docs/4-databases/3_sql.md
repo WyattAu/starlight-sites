@@ -201,7 +201,7 @@ FROM Student GROUP BY Dept;
 ```
 
 Views are virtual tables. **Updatable views** (single-table, no aggregation) allow `INSERT`
-`UPDATE`, `DELETE` through the view. **Materialised views** store the result physically and must be
+`UPDATE`, `DELETE` through the [view](/glossary/). **Materialised views** store the result physically and must be
 Refreshed.
 
 ### 3.8 Recursive Common Table Expressions
@@ -213,7 +213,7 @@ Recursive CTEs allow queries on hierarchical or graph-structured data. A recursi
 <details>
 <summary>Worked Example 3.2: Employee-Manager Hierarchy</summary>
 
-**Schema:** `Employee(emp_id, name, manager_id)`.
+**[Schema](/glossary/):** `Employee(emp_id, name, manager_id)`.
 
 ```sql
 WITH RECURSIVE OrgChart AS (
@@ -270,7 +270,7 @@ each sub-component.
 ### 3.9 SQL Injection Prevention
 
 **SQL injection** occurs when user input is concatenated directly into a SQL string, allowing an
-Attacker to manipulate the query structure.
+Attacker to manipulate the [query](/glossary/) structure.
 
 **Vulnerable code (Python):**
 
@@ -329,7 +329,7 @@ WHERE E.CourseID = 'CS101';
 ```
 
 `EXPLAIN` shows the estimated plan; `EXPLAIN ANALYZE` also runs the query and shows actual timings.
-Key information: sequential scan vs. Index scan, join algorithm used, estimated vs. Actual row
+Key information: sequential scan vs. [Index](/glossary/) scan, [join](/glossary/) [algorithm](/glossary/) used, estimated vs. Actual row
 counts, And execution time.
 
 **Common optimisation guidelines:**

@@ -22,15 +22,15 @@ categories:
 
 ## Intuition
 
-Cell biology is the study of **the fundamental unit of life**. The key insight is that all living organisms are made of cells, and cells are the smallest units that can carry out all functions of life (growth, reproduction, response to stimuli, metabolism). Understanding cells explains how organisms work at the most basic level.
+[Cell](/glossary/) biology is the study of **the fundamental unit of life**. The key insight is that all living organisms are made of cells, and cells are the smallest units that can carry out all functions of life (growth, reproduction, response to stimuli, [metabolism](/glossary/)). Understanding cells explains how organisms work at the most basic level.
 
-**Why cells are the building blocks:** A cell is like a tiny factory. The nucleus contains the instructions (DNA). The cell membrane controls what enters and leaves. Mitochondria generate energy. Ribosomes build proteins. Each organelle has a specific function, and together they maintain the cell's life processes. This compartmentalisation allows complex chemistry to happen efficiently.
+**Why cells are the building blocks:** A cell is like a tiny factory. The [nucleus](/glossary/) contains the instructions (DNA). The cell membrane controls what enters and leaves. Mitochondria generate energy. Ribosomes build proteins. Each organelle has a specific function, and together they maintain the cell's life processes. This compartmentalisation allows complex chemistry to happen efficiently.
 
-**Diffusion and osmosis intuition:** Substances move from areas of high concentration to low concentration (diffusion). In cells, the selectively permeable membrane allows some substances through but not others. When water moves across a semipermeable membrane, it's called osmosis. These processes explain how cells obtain nutrients and remove waste without needing energy for every exchange.
+**[Diffusion](/glossary/) and osmosis intuition:** Substances move from areas of high concentration to low concentration (diffusion). In cells, the selectively permeable membrane allows some substances through but not others. When water moves across a semipermeable membrane, it's called osmosis. These processes explain how cells obtain nutrients and remove waste without needing energy for every exchange.
 
 ## Cell Biology
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR A Gateway B1 | WJEC B1
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR A Gateway B1 | WJEC B1
 >
 ## 1. Cell Structure
 
@@ -49,11 +49,11 @@ And why plant cells have a fixed, rectangular shape while animal cells are flexi
 | Cell membrane     | Controls what enters and leaves the cell; partially permeable | Both                    |
 | Cytoplasm         | Gel-like substance where chemical reactions occur             | Both                    |
 | Nucleus           | Contains genetic material (DNA); controls cell activities     | Both                    |
-| Mitochondria      | Site of aerobic respiration; produces ATP (energy)            | Both                    |
-| Ribosomes         | Site of protein synthesis                                     | Both                    |
+| Mitochondria      | Site of aerobic [respiration](/glossary/); produces ATP (energy)            | Both                    |
+| Ribosomes         | Site of [protein](/glossary/) synthesis                                     | Both                    |
 | Cell wall         | Made of cellulose; provides structural support                | Plant only              |
 | Permanent vacuole | Contains cell sap; helps maintain cell shape                  | Plant only              |
-| Chloroplasts      | Site of photosynthesis; contain chlorophyll                   | Plant only (some cells) |
+| Chloroplasts      | Site of [photosynthesis](/glossary/); contain chlorophyll                   | Plant only (some cells) |
 
 </div>
 
@@ -61,12 +61,12 @@ And why plant cells have a fixed, rectangular shape while animal cells are flexi
 Structure composed of a phospholipid bilayer with embedded proteins. Small, non-polar molecules
 (such as $\mathrm{O_2}$ and $\mathrm{CO_2}$) can diffuse directly through the lipid bilayer. Larger Or
 polar molecules (such as glucose and ions) require transport proteins to cross. This selective
-Permeability is essential for maintaining the internal conditions of the cell (homeostasis).
+Permeability is essential for maintaining the internal conditions of the cell ([homeostasis](/glossary/)).
 
 **The nucleus as the control centre.** The nucleus contains the cell"s DNA, which carries the
 Instructions for making every protein the cell needs. DNA is organised into structures called
 Chromosomes, which become visible as distinct threads during cell division. When a cell needs to
-make a particular protein, the relevant section of DNA (the gene) is "read" and a copy is made in
+make a particular protein, the relevant section of DNA (the [gene](/glossary/)) is "read" and a copy is made in
 the form of messenger RNA (mRNA). The mRNA leaves the nucleus through nuclear pores and travels to
 the ribosomes, where the protein is assembled.
 
@@ -74,7 +74,7 @@ the ribosomes, where the protein is assembled.
 Glucose is broken down using oxygen to release energy in the form of ATP. Cells that have high
 Energy demands (muscle cells, liver cells, sperm cells) contain large numbers of mitochondria.
 Mitochondria have a double membrane: the outer membrane is smooth, while the inner membrane is
-folded into projections called cristae. The cristae increase the surface area available for the
+folded into projections called cristae. The cristae increase the surface [area](/glossary/) available for the
 chemical reactions of respiration, increasing the rate of ATP production.
 
 **Ribosomes as the protein factories.** Ribosomes are the sites of protein synthesis. They read the
@@ -97,7 +97,7 @@ fixed shape. Unlike the cell membrane, the cell wall is fully permeable to small
 Wall also prevents plant cells from bursting when they take in water by osmosis.
 
 **The permanent vacuole as a hydrostatic skeleton.** The permanent vacuole is a large, central
-Compartment filled with cell sap (a solution of sugars, salts, and pigments). It pushes the
+Compartment filled with cell sap (a [solution](/glossary/) of sugars, salts, and pigments). It pushes the
 cytoplasm against the cell wall, creating turgor pressure. This pressure keeps the cell firm and
 provides structural support to the plant. When a plant is well-watered, all its cells are turgid and
 the plant stands upright. When the plant is dehydrated, the cells lose water, become flaccid, and
@@ -123,7 +123,7 @@ eukaryotic cells is linear and organised into multiple chromosomes.
 
 **Why the size difference matters.** Prokaryotic cells are 1--10 micrometres in diameter, While
 eukaryotic cells are 10--100 micrometres. The smaller size of prokaryotes means they have a Larger
-surface-area-to-volume ratio, which is sufficient because they lack internal organelles and Rely on
+surface-area-to-[volume](/glossary/) [ratio](/glossary/), which is sufficient because they lack internal organelles and Rely on
 diffusion for transport of materials. Eukaryotes, being larger, need internal compartments
 (organelles) to compartmentalise biochemical reactions and maintain locally high concentrations of
 reactants.
@@ -210,7 +210,7 @@ Supply from the mother.
 
 1. Clip a thin section of onion epidermis onto a slide.
 2. Add a drop of iodine solution (stains the cell and makes nuclei visible).
-3. Place a cover slip at an angle to avoid air bubbles.
+3. Place a cover slip at an [angle](/glossary/) to avoid air bubbles.
 4. Start with the lowest magnification objective lens.
 5. Focus using the coarse then fine adjustment.
 6. Increase magnification as needed.
@@ -278,7 +278,7 @@ The cell cycle is not just mitosis. In fact, the majority of the cell's life is 
 **interphase**, not in division. Understanding this distinction is critical because many exam
 Questions test whether you know that DNA replication occurs during interphase, not during mitosis.
 
-1. **Interphase:** The cell grows and replicates its DNA. Each chromosome is copied to form two
+1. **Interphase:** The cell grows and replicates its DNA. Each [chromosome](/glossary/) is copied to form two
    identical chromatids joined at the centromere. Interphase is subdivided into:
 
 - **G1 (Gap 1):** Cell grows and carries out normal functions. The duration of G1 varies enormously
@@ -419,17 +419,17 @@ Suppressor genes**, which inhibit it) cause cells to divide repeatedly without s
   tumour suppressor genes or activating proto-oncogenes.
 - Genetic predisposition: inherited mutations in tumour suppressor genes (e.g., BRCA1 and BRCA2)
   increase the risk of breast and ovarian cancer. People with these mutations do not inevitably
-  develop cancer, but their risk is significantly higher than average.
+  develop cancer, but their risk is significantly higher than [average](/glossary/).
 
 ## 3. Transport Across Cell Membranes
 
 ### 3.1 Diffusion
 
 **Diffusion** is the net movement of particles from an area of higher concentration to an area of
-Lower concentration, down the concentration gradient.
+Lower concentration, down the concentration [gradient](/glossary/).
 
 **Why diffusion works (the physical intuition).** Particles are in constant random motion due to
-Their kinetic energy. In a region of high concentration, there are more particles moving in any
+Their [kinetic energy](/glossary/). In a region of high concentration, there are more particles moving in any
 given direction. In a region of low concentration, there are fewer. The net result is that more
 particles move from high to low concentration than the reverse, until equilibrium is reached (equal
 Concentration on both sides). At equilibrium, particles continue to move, but there is no net
@@ -519,7 +519,7 @@ concentrated sugar solution.
 
 1. Use a cork borer to cut potato cylinders of identical diameter.
 2. Trim them to the same length using a ruler and scalpel.
-3. Measure and record the initial mass of each chip using a balance.
+3. Measure and record the initial [mass](/glossary/) of each chip using a balance.
 4. Place each chip in a beaker with a different concentration of sugar solution (e.g. 0%, 0.2, 0.4,
    0.6, 0.8, 1.0 mol/dm$^3$).
 5. Leave for a set time (e.g. 30 minutes) at the same temperature.
@@ -530,7 +530,7 @@ $$
 \mathrm{Percentage change} = \frac{\mathrm{final mass}} - \mathrm{initial mass}{\mathrm{initial mass} \times 100\%}
 $$
 
-1. Plot a graph of percentage change in mass against sugar concentration.
+1. [Plot](/glossary/) a graph of percentage change in mass against sugar concentration.
 
 **Expected results:**
 
@@ -543,8 +543,8 @@ $$
 
 **Variables:**
 
-- **Independent variable:** concentration of sugar solution.
-- **Dependent variable:** percentage change in mass of the potato chip.
+- **[Independent variable](/glossary/):** concentration of sugar solution.
+- **Dependent [variable](/glossary/):** percentage change in mass of the potato chip.
 - **Control variables:** volume of solution, temperature, time left in solution, surface area of
   chip, type and age of potato.
 
@@ -747,7 +747,7 @@ $$
     mol/dm$^3$ sugar solution increased in mass by 5%, while chips in 0.8 mol/dm$^3$ solution
     decreased in mass by 12%. Explain these results.
 
-11. **(Higher Tier)** Explain why electron microscopes have a higher resolution than light
+11. **([Higher Tier](/glossary/))** Explain why electron microscopes have a higher resolution than light
     microscopes, and describe one limitation of using electron microscopy.
 
 12. **(Higher Tier)** A student observes cheek cells under a microscope at $\times 400$
@@ -869,7 +869,7 @@ Differences: DNA structure, size, ribosome type, etc.)
 <details>
 <summary>Question 4: Enzyme activity and pH</summary>
 
-An enzyme has an optimum pH of 7. A student tests the rate of reaction at pH 5, pH 7, and pH 9.
+An [enzyme](/glossary/) has an optimum pH of 7. A student tests the rate of reaction at pH 5, pH 7, and pH 9.
 Predict the relative rates and explain the shape of the resulting graph.
 
 </details>

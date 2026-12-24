@@ -251,7 +251,7 @@ $$
 = x^2 \sin x - \int 2x \sin x \, dx
 $$
 
-Apply integration by parts again for $\int x \sin x \, dx$:
+Apply [integration](/glossary/) by parts again for $\int x \sin x \, dx$:
 
 Let $u = x$$dv = \sin x \, dx$. Then $du = dx$$v = -\cos x$.
 
@@ -770,16 +770,16 @@ See the examples integrated throughout the sections above.
 
 ## Summary
 
-This topic covers the mathematical techniques and concepts related to further calculus, including
+This topic covers the mathematical techniques and concepts related to further [calculus](/glossary/), including
 key theorems, methods, and problem-solving approaches.
 
 **Key concepts include:**
 
-- differentiation from first principles
+- [differentiation](/glossary/) from first principles
 - product, quotient, and chain rules
 - integration techniques (by parts, substitution)
 - differential equations
-- applications to kinematics
+- applications to [kinematics](/glossary/)
 
 Regular practice with a variety of question types is essential to build fluency and confidence in
 applying these mathematical techniques.

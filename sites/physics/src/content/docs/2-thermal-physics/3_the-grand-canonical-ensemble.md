@@ -17,7 +17,7 @@ description: "In many physical situations, a system exchanges both energy and pa
 }
 </script>
 
-**History.** The grand canonical ensemble descends from Gibbs's *Elementary Principles of Statistical Mechanics* (1902), completed the year before his death, in which the ensembles were named and systematised. Gibbs's thermodynamic surface and phase-rule work made the chemical potential operational, and his notation survives in every derivation of this section.
+**History.** The grand canonical ensemble descends from Gibbs's *Elementary Principles of Statistical Mechanics* (1902), completed the year before his death, in which the ensembles were named and systematised. Gibbs's thermodynamic surface and phase-rule [work](/glossary/) made the chemical potential operational, and his notation survives in every derivation of this section.
 
 **Ponder (attempt the relaxation).** The canonical ensemble fixes particle number N. Attempt to invent the grand canonical relaxation: what Lagrange multiplier relaxes the particle constraint, and what does relaxing it let you compute that the canonical ensemble could not?
 
@@ -25,7 +25,7 @@ description: "In many physical situations, a system exchanges both energy and pa
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The multiplier is the chemical potential mu: maximising entropy subject to fixed average rather than fixed exact N trades the delta-constraint for a mu-weighted counting. Relaxing it computes number fluctuations, the compressibility connection, and every open-system problem (adsorption, semiconductors with variable carriers): the grand ensemble is the natural language of anything that exchanges particles with a reservoir.
+The multiplier is the chemical potential mu: maximising [entropy](/glossary/) subject to fixed average rather than fixed exact N trades the delta-constraint for a mu-weighted counting. Relaxing it computes number fluctuations, the compressibility connection, and every open-system problem (adsorption, semiconductors with variable carriers): the grand ensemble is the natural language of anything that exchanges particles with a reservoir.
 
 </div>
 </details>
@@ -70,7 +70,7 @@ $$
 \Phi_G = -k_BT \ln \Xi = -k_BT \cdot z e^{\beta \mu} = -PV
 $$
 
-The last equality follows from the ideal gas law $PV = Nk_BT$ with $N = z e^{\beta \mu}$. More
+The last equality follows from the [ideal gas law](/glossary/) $PV = Nk_BT$ with $N = z e^{\beta \mu}$. More
 generally, $\Phi_G = -PV$ holds for all systems. $\blacksquare$
 
 **Key relations from $\ln \Xi$:**
@@ -149,7 +149,7 @@ This recovers the equipartition result. $\blacksquare$
 - **Confusing the grand canonical ensemble with the canonical ensemble:** In the canonical ensemble, $N$ is fixed and $T$ is specified. In the grand canonical ensemble, $\mu$ is specified and $N$ fluctuates. Using the wrong ensemble for a problem (e.g., fixing $N$ when the system exchanges particles with a reservoir) leads to incorrect results.
 - **Forgetting that $\Xi$ is a sum over both $N$ and states:** The grand partition function sums over all particle numbers and all microstates for each $N$. It is not a product of single-particle partition functions unless particles are non-interacting.
 - **Assuming fluctuations are always negligible:** While relative fluctuations scale as $1/\sqrt{N}$, in small systems (nanoparticles, quantum dots, biological macromolecules) $N$ can be small enough that fluctuations become significant and the canonical and grand canonical ensembles give different predictions.
-- **Misapplying $\Phi_G = -PV$:** This relation holds for homogeneous systems in thermodynamic equilibrium. For non-equilibrium or inhomogeneous systems (e.g., systems with interfaces or external fields), the grand potential includes additional terms.
+- **Misapplying $\Phi_G = -PV$:** This relation holds for homogeneous systems in thermodynamic [equilibrium](/glossary/). For non-equilibrium or inhomogeneous systems (e.g., systems with interfaces or external fields), the grand potential includes additional terms.
 
 ## Worked Example: Grand Canonical Treatment of Adsorption
 
@@ -187,11 +187,11 @@ $$
 \langle n_i \rangle = -\frac{1}{\beta}\frac{\partial \ln \Xi_i}{\partial \varepsilon_i} = \frac{1}{e^{\beta(\varepsilon_i - \mu)} \pm 1}
 $$
 
-where $+$ is for fermions (Fermi-Dirac) and $-$ is for bosons (Bose-Einstein). This unified derivation from the grand canonical ensemble illustrates its power: both quantum statistics emerge from the same formalism, with the only difference being whether each single-particle state can be occupied at most once (fermions) or any number of times (bosons).
+where $+$ is for fermions (Fermi-Dirac) and $-$ is for bosons (Bose-Einstein). This unified derivation from the grand canonical ensemble illustrates its [power](/glossary/): both quantum statistics emerge from the same formalism, with the only difference being whether each single-particle state can be occupied at most once (fermions) or any number of times (bosons).
 
 ## Key Relationships
 
-- **The grand canonical ensemble extends the canonical ensemble** by allowing particle number fluctuations, making it suitable for open systems in contact with both a heat reservoir and a particle reservoir.
+- **The grand canonical ensemble extends the canonical ensemble** by allowing particle number fluctuations, making it suitable for open systems in contact with both a [heat](/glossary/) reservoir and a particle reservoir.
 - **$\Phi_G = -PV$ connects microscopic statistics to macroscopic thermodynamics:** The grand potential directly gives the equation of state, linking the partition function to pressure and volume.
 - **Fluctuations scale as $1/\sqrt{N}$:** For macroscopic systems ($ N \sim 10^{23}$), relative particle number fluctuations are negligible ($\sim 10^{-12}$), justifying the use of the canonical ensemble for most practical purposes.
 - **The fugacity $z = e^{\beta\mu}$ parameterises particle number:** The grand partition function is a power series in $z$, where each coefficient encodes the thermodynamics of the $N$-particle sector.

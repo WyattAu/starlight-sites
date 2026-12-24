@@ -17,7 +17,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Learning Objectives
 
-- Understand the core principles and definitions covered in this section
+- Understand the [core](/glossary/) principles and definitions covered in this section
 - Apply key concepts to solve problems and answer exam-style questions
 - Connect this material to prerequisite topics and related sections
 

@@ -19,7 +19,7 @@ description: 'An integral domain is a if there exists a function Comprehensive e
 
 ### 11.1 Euclidean Domains
 
-An integral domain $R$ is a **Euclidean domain** if there exists a function
+An [integral](/glossary/) [domain](/glossary/) $R$ is a **Euclidean domain** if there exists a [function](/glossary/)
 $\delta : R \setminus {0} \to \mathbb{N}_0$ such that for all $a, b \in R$ with $b \neq 0$:
 
 1. There exist $q, r \in R$ with $a = bq + r$ and either $r = 0$ or $\delta(r) \lt \delta(b)$.
@@ -131,7 +131,7 @@ The hierarchy Euclidean domain, PID, UFD captures a fundamental question: how we
 
 - **Number theory:** The Euclidean algorithm in $\mathbb{Z}$ computes gcds and is the foundation of
   modular arithmetic and RSA cryptography.
-- **Coding theory:** Polynomial rings over finite fields $F_q[x]$ are Euclidean domains, enabling
+- **Coding theory:** [Polynomial](/glossary/) rings over finite fields $F_q[x]$ are Euclidean domains, enabling
   BCH and Reed-Solomon error-correcting codes.
 - **Computer algebra:** The Euclidean algorithm in $\mathbb{Z}[i]$ solves Diophantine equations and
   factors Gaussian integers, used in lattice-based cryptography.
@@ -151,7 +151,7 @@ Thus $\mathbb{Z}[\sqrt{2}]$ is a Euclidean domain. $\blacksquare$
 **Problem 2.** Is $\mathbb{Z}[x]$ a PID? Justify.
 
 **Solution.** No. Consider the ideal $I = (2, x) = \{2f(x) + xg(x) : f,g \in \mathbb{Z}[x]\}$.
-If $I = (h(x))$, then $h(x) \mid 2$ and $h(x) \mid x$, so $h(x)$ divides any combination. Since
+If $I = (h(x))$, then $h(x) \mid 2$ and $h(x) \mid x$, so $h(x)$ divides any [combination](/glossary/). Since
 $h \mid 2$, $h$ is constant: $\pm 1$ or $\pm 2$. If $h = \pm 2$, then $x \in (2)$ is impossible
 since $x$ has coefficient $1$ for $x$. If $h = \pm 1$, then $(h) = \mathbb{Z}[x]$, but $I$ contains
 only polynomials with even constant term, so $1 \notin I$. Thus $I$ is not principal. $\blacksquare$

@@ -24,17 +24,17 @@ $D_1 \cap D_2 \neq \emptyset$ and $f_1 = f_2$ on $D_1 \cap D_2$, then $f_2$ is a
 continuation** of $f_1$.
 
 **Uniqueness.** If an analytic continuation exists, it is unique. This follows from the
-identity theorem: any two analytic continuations of $f_1$ to the same domain must agree
+identity theorem: any two analytic continuations of $f_1$ to the same [domain](/glossary/) must agree
 everywhere on that domain.
 
 ### 13.2 Identity Theorem
 
 **Theorem 13.1 (Identity Theorem).** If $f$ and $g$ are analytic on a domain $D$ and agree on a set
-with a limit point in $D$, then $f = g$ on all of $D$.
+with a [limit](/glossary/) point in $D$, then $f = g$ on all of $D$.
 
 _Proof._ Let $E = \{z \in D : f^{(n)}(z) = g^{(n)}(z) \mathrm{\ for\ all\ } n \geq 0\}$. $E$ is
-non-empty (it contains the limit point by continuity of derivatives). $E$ is closed (by continuity).
-If $z_0 \in E$, the Taylor series of $f$ and $g$ at $z_0$ coincide, so $f = g$ in a neighbourhood of
+non-empty (it contains the limit point by [continuity](/glossary/) of derivatives). $E$ is closed (by continuity).
+If $z_0 \in E$, the [Taylor series](/glossary/) of $f$ and $g$ at $z_0$ coincide, so $f = g$ in a neighbourhood of
 $z_0$, giving $E$ open. Since $D$ is connected, $E = D$. $\blacksquare$
 
 **Consequence.** If two analytic functions agree on any interval of $\mathbb{R}$, on any open
@@ -43,7 +43,7 @@ defined. This is the core reason why analytic continuation is unique.
 
 ### 13.3 The Gamma Function
 
-The Gamma function $\Gamma(z)$ provides a classic example. The integral representation
+The Gamma [function](/glossary/) $\Gamma(z)$ provides a classic example. The [integral](/glossary/) representation
 
 $$
 \Gamma(z) = \int_0^\infty t^{z-1} e^{-t}\,dt
@@ -62,7 +62,7 @@ $\Gamma(z)\Gamma(1-z) = \pi / \sin(\pi z)$, which relates values across the whol
 
 ### 13.4 The Riemann Zeta Function
 
-The Riemann zeta function is defined for $\mathrm{Re}(s) > 1$ by the Dirichlet series
+The Riemann zeta function is defined for $\mathrm{Re}(s) > 1$ by the Dirichlet [series](/glossary/)
 
 $$
 \zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s}
@@ -95,7 +95,7 @@ natural boundary. The series converges for $|z| < 1$, but every point on $|z| = 
 singularity (the function is unbounded near a dense set of points).
 
 **Lacunary series.** More generally, a power series $\sum a_k z^{n_k}$ with gaps satisfying
-$n_{k+1}/n_k > 1 + \delta$ has the circle of convergence as a natural boundary (Hadamard gap
+$n_{k+1}/n_k > 1 + \delta$ has the circle of [convergence](/glossary/) as a natural boundary (Hadamard gap
 theorem).
 
 ### 13.6 Monodromy Theorem
@@ -126,7 +126,7 @@ continued value meaningful *locally*.
 
 *Step 2: homotopic curves agree, by induction on the number of discs in the
 homotopy's uniform cover.* Let $\gamma_0, \gamma_1$ be homotopic curves in $D$
-with fixed endpoints, and let $H(s,t)$ be the homotopy. Compactness of the
+with fixed endpoints, and let $H(s,t)$ be the homotopy. [Compactness](/glossary/) of the
 image of $H$ gives a finite cover by discs on which continuations exist, and
 uniform continuity partitions the $(s,t)$ square finely enough that adjacent
 horizontal paths $\gamma_{s_j}$ are close; within one covering disc at every

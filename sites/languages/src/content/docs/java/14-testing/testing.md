@@ -615,7 +615,7 @@ void shouldActivateUser() {
 
 ### JaCoCo
 
-JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments bytecode to track which
+JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments [bytecode](/glossary/) to track which
 Lines, branches, and methods are exercised by tests.
 
 **Gradle configuration:**

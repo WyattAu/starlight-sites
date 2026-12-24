@@ -26,7 +26,7 @@ categories:
 :::note[New to networking? Start here]
 Read **[Before You Begin: How the Layers Fit](/before-you-begin/)** first. It
 builds the layered model from the journey of one web page -- what each layer
-promises, what encapsulation is, and why TCP and UDP are two points on a
+promises, what [encapsulation](/glossary/) is, and why TCP and UDP are two points on a
 guarantee spectrum -- and ends with a self-test.
 :::
 
@@ -50,9 +50,9 @@ guarantee spectrum -- and ends with a self-test.
 
 ## Why This Guide Exists
 
-Computer networking is the backbone of modern computing. Every application that communicates over the internet, web browsers, mobile apps, APIs, databases, streaming services, relies on networking protocols and infrastructure. Understanding how networks work is essential for building reliable, secure, and performant systems.
+Computer networking is the backbone of modern computing. Every application that communicates over the [internet](/glossary/), web browsers, mobile apps, APIs, databases, streaming services, relies on networking protocols and infrastructure. Understanding how networks work is essential for building reliable, secure, and performant systems.
 
-This hub page maps every resource on this site. The learning path takes you from the foundational OSI model through IP addressing, transport protocols, application protocols, security, and network tools. Each section includes practical examples, packet captures, and troubleshooting techniques.
+This hub page maps every resource on this site. The learning path takes you from the foundational OSI model through IP addressing, transport protocols, application protocols, security, and network tools. Each section includes practical examples, [packet](/glossary/) captures, and troubleshooting techniques.
 
 ## Table of Contents
 
@@ -105,18 +105,18 @@ The OSI (Open Systems Interconnection) model and the TCP/IP model are the concep
 ### Topic Notes
 
 - [OSI and TCP/IP Overview](/01-osi-model/), the seven-layer OSI model and the four-layer TCP/IP model
-- [OSI and TCP/IP](/01-osi-model/osi-and-tcp-ip/), layer functions, protocol mapping, and encapsulation
+- [OSI and TCP/IP](/01-osi-model/osi-and-tcp-ip/), layer functions, [protocol](/glossary/) mapping, and encapsulation
 
 ### Key Concepts
 
 The **OSI model** divides networking into seven layers, each with specific responsibilities:
 
 1. **Physical**, raw bit transmission over physical media (cables, radio waves)
-2. **Data Link**, node-to-node delivery, MAC addresses, and Ethernet frames
+2. **Data Link**, [node](/glossary/)-to-node delivery, MAC addresses, and [Ethernet](/glossary/) frames
 3. **Network**, end-to-end routing, IP addresses, and packet forwarding
 4. **Transport**, reliable (TCP) or unreliable (UDP) data delivery between processes
 5. **Session**, session management and dialog control
-6. **Presentation**, data formatting, encryption, and compression
+6. **Presentation**, data formatting, [encryption](/glossary/), and compression
 7. **Application**, network services to user applications (HTTP, DNS, SMTP)
 
 The **TCP/IP model** simplifies this into four layers: Link, Internet, Transport, and Application. In practice, TCP/IP is the model used on the internet.
@@ -127,7 +127,7 @@ The **TCP/IP model** simplifies this into four layers: Link, Internet, Transport
 
 ## IP Addressing
 
-IP addressing is the mechanism that allows packets to be routed from source to destination across interconnected networks. IPv4 and IPv6 are the two versions of the Internet Protocol.
+IP addressing is the mechanism that allows packets to be routed from source to destination across interconnected networks. [IPv4](/glossary/) and [IPv6](/glossary/) are the two versions of the Internet Protocol.
 
 ### Topic Notes
 
@@ -137,11 +137,11 @@ IP addressing is the mechanism that allows packets to be routed from source to d
 
 ### Key Concepts
 
-**IPv4 addresses** are 32-bit numbers written in dotted-decimal notation (e.g., 192.168.1.1). There are roughly 4.3 billion IPv4 addresses, not enough for every device on the internet, which is why NAT (Network Address Translation) and IPv6 exist.
+**IPv4 addresses** are 32-bit numbers written in dotted-decimal notation (e.g., 192.168.1.1). There are roughly 4.3 billion IPv4 addresses, not enough for every device on the internet, which is why [NAT (Network Address Translation)](/glossary/) and IPv6 exist.
 
 **Subnetting** divides a network into smaller sub-networks. A subnet mask determines which portion of an IP address identifies the network and which identifies the host. CIDR notation (e.g., /24) specifies the prefix length, the number of network bits.
 
-**IPv6 addresses** are 128-bit numbers written in hexadecimal with colons (e.g., 2001:0db8:85a3::8a2e:0370:7334). IPv6 eliminates the need for NAT and provides a virtually unlimited address space.
+**IPv6 addresses** are 128-bit numbers written in [hexadecimal](/glossary/) with colons (e.g., 2001:0db8:85a3::8a2e:0370:7334). IPv6 eliminates the need for NAT and provides a virtually unlimited address space.
 
 **Private IP ranges** (10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16) are used within local networks and are not routable on the public internet. NAT translates between private and public addresses.
 
@@ -149,7 +149,7 @@ IP addressing is the mechanism that allows packets to be routed from source to d
 
 ## TCP and UDP
 
-TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are the two primary transport layer protocols. They serve different purposes and make different trade-offs between reliability and performance.
+[TCP (Transmission Control Protocol)](/glossary/) and [UDP (User Datagram Protocol)](/glossary/) are the two primary transport layer protocols. They serve different purposes and make different trade-offs between reliability and performance.
 
 ### Topic Notes
 
@@ -172,7 +172,7 @@ TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are the two
 
 ## DNS
 
-DNS (Domain Name System) translates human-readable domain names into IP addresses. It is one of the most critical infrastructure services on the internet, without it, every web request would require users to remember IP addresses.
+[DNS (Domain Name System)](/glossary/) translates human-readable domain names into IP addresses. It is one of the most critical infrastructure services on the internet, without it, every web request would require users to remember IP addresses.
 
 ### Topic Notes
 
@@ -192,13 +192,13 @@ DNS (Domain Name System) translates human-readable domain names into IP addresse
 - **MX** specifies mail servers for a domain
 - **TXT** stores arbitrary text (used for verification and SPF records)
 
-**DNS caching** occurs at every level, browser, operating system, recursive resolver, and authoritative server. The TTL (Time to Live) determines how long a record can be cached. Lower TTLs mean faster propagation of changes but more DNS queries.
+**DNS caching** occurs at every level, browser, operating system, recursive resolver, and authoritative [server](/glossary/). The TTL (Time to Live) determines how long a record can be cached. Lower TTLs mean faster propagation of changes but more DNS queries.
 
 ---
 
 ## HTTP and HTTPS
 
-HTTP (HyperText Transfer Protocol) is the foundation of the World Wide Web. HTTPS adds TLS encryption to HTTP, providing confidentiality and integrity for web communication.
+[HTTP (HyperText Transfer Protocol)](/glossary/) is the foundation of the World Wide Web. HTTPS adds TLS encryption to HTTP, providing confidentiality and integrity for web communication.
 
 ### Topic Notes
 
@@ -219,7 +219,7 @@ HTTP (HyperText Transfer Protocol) is the foundation of the World Wide Web. HTTP
 
 ## TLS
 
-TLS (Transport Layer Security) provides encryption, authentication, and integrity for network communication. HTTPS is HTTP over TLS, every secure website uses TLS.
+TLS (Transport Layer Security) provides encryption, [authentication](/glossary/), and integrity for network communication. HTTPS is HTTP over TLS, every secure website uses TLS.
 
 ### Topic Notes
 
@@ -244,14 +244,14 @@ Network tools are essential for diagnosing, debugging, and understanding network
 ### Topic Notes
 
 - [Network Tools Overview](/07-network-tools/), diagnostic tools and their usage
-- [Network Tools](/07-network-tools/network-tools/), ping, traceroute, netstat, ss, and tcpdump
-- [Traffic Analysis](/07-network-tools/traffic-analysis/), packet captures, Wireshark, and protocol analysis
+- [Network Tools](/07-network-tools/network-tools/), [ping](/glossary/), [traceroute](/glossary/), netstat, ss, and tcpdump
+- [Traffic Analysis](/07-network-tools/traffic-analysis/), packet captures, [Wireshark](/glossary/), and protocol analysis
 
 ### Key Concepts
 
-**ping** tests connectivity by sending ICMP echo requests and measuring round-trip time. It tells you whether a host is reachable and how latency compares to baseline.
+**ping** tests connectivity by sending ICMP echo requests and measuring round-trip time. It tells you whether a host is reachable and how [latency](/glossary/) compares to baseline.
 
-**traceroute** (or tracert on Windows) shows the path packets take to a destination. It identifies which router is causing delays or packet loss.
+**traceroute** (or tracert on Windows) shows the path packets take to a destination. It identifies which [router](/glossary/) is causing delays or [packet loss](/glossary/).
 
 **tcpdump** captures raw packet data on a network interface. It is the most powerful tool for understanding exactly what is happening on the wire. Learn its filter syntax, it is indispensable for debugging.
 
@@ -270,7 +270,7 @@ Layer 2 handles communication within a single network segment. Ethernet is the d
 
 **MAC addresses** are 48-bit hardware addresses burned into network interfaces. They are used for local delivery within a network segment, once a packet reaches the destination network, ARP resolves the IP address to a MAC address.
 
-**VLANs** (Virtual LANs) logically segment a physical network. Devices on different VLANs cannot communicate directly, they must go through a router. VLANs improve security and reduce broadcast traffic.
+**VLANs** (Virtual LANs) logically segment a physical network. Devices on different VLANs cannot communicate directly, they must go through a router. VLANs improve security and reduce [broadcast](/glossary/) traffic.
 
 ---
 
@@ -342,7 +342,7 @@ Networking knowledge builds in layers, literally. Follow this progression.
 
 Wyatt's Notes is a network of interconnected study sites. The networking content connects to related material:
 
-- **[Security Guide](https://security.wyattau.com/hub)**, network security, cryptography, and penetration testing
+- **[Security Guide](https://security.wyattau.com/hub)**, network security, [cryptography](/glossary/), and penetration testing
 - **[C++ Programming Guide](https://cpp.wyattau.com/hub)**, if you are building networked applications in C++
 - **[Python Programming Guide](https://python.wyattau.com/hub)**, if you are using Python for networking (socket, asyncio)
 - **[Database Design Guide](https://databases.wyattau.com/hub)**, how databases communicate over networks

@@ -17,7 +17,7 @@ description: "A is a complete specification of the state of a system (positions 
 }
 </script>
 
-**History.** Ludwig Boltzmann's 1877 identification S = k log W (the equation carved on his Vienna tombstone) built entropy from counting, against a decade of opposition from Ernst Mach's school and Ostwald's energetics. Josiah Willard Gibbs systematised the ensembles in 1902, and Albert Einstein's 1902-1903 fluctuation papers independently recovered much of the same ground, sharpening the case that atoms are real.
+**History.** Ludwig Boltzmann's 1877 identification S = k log W (the equation carved on his Vienna tombstone) built [entropy](/glossary/) from counting, against a decade of opposition from Ernst Mach's school and Ostwald's energetics. Josiah Willard Gibbs systematised the ensembles in 1902, and Albert Einstein's 1902-1903 fluctuation papers independently recovered much of the same ground, sharpening the case that atoms are real.
 
 **Ponder (attempt the derivation).** Attempt to derive the Boltzmann distribution with Stage M2's Lagrange-multiplier technique: maximise the entropy of a system split into subsystems sharing a total energy, and identify the exponential's parameter. What does the multiplier turn out to be?
 
@@ -37,7 +37,7 @@ particles). A **macrostate** is specified by macroscopic variables (energy, volu
 number).
 
 The **fundamental postulate of statistical mechanics** states that for an isolated system in
-equilibrium, every accessible microstate is equally probable.
+[equilibrium](/glossary/), every accessible microstate is equally probable.
 
 **Definition.** The **multiplicity** $\Omega(E, V, N)$ is the number of microstates consistent with
 the macrostate $(E, V, N)$. The **statistical entropy** is
@@ -51,7 +51,7 @@ $\Delta S = k_B \ln(\Omega_f / \Omega_i)$.
 
 ### 2.2 The Boltzmann Distribution
 
-**Theorem 2.1 (Canonical Ensemble).** For a system in thermal equilibrium with a heat bath at
+**Theorem 2.1 (Canonical Ensemble).** For a system in thermal equilibrium with a [heat](/glossary/) bath at
 temperature $T$ The probability of the system being in microstate $i$ with energy $E_i$ is
 
 $$
@@ -103,7 +103,7 @@ $$
 Z_N = \frac{1}{N!}\left(\frac{V}{\lambda_{\mathrm{th}^3}\right)^N, \quad \lambda_{\mathrm{th} = \frac{h}{\sqrt{2\pi m k_B T}}}}
 $$
 
-Where $\lambda_{\mathrm{th}}$ is the **thermal de Broglie wavelength**.
+Where $\lambda_{\mathrm{th}}$ is the **thermal [de Broglie wavelength](/glossary/)**.
 
 _Proof._ The single-particle energy levels in a 3D box of side $L$ ($V = L^3$) are:
 
@@ -119,7 +119,7 @@ $$
 
 For $N$ indistinguishable particles (correct Boltzmann counting): $Z_N = z^N / N!$. $\blacksquare$
 
-**Corollary 2.4.** From $Z_N$ We recover the ideal gas law:
+**Corollary 2.4.** From $Z_N$ We recover the [ideal gas law](/glossary/):
 
 $$
 F = -k_BT \ln Z_N = -k_BT\left[N\ln\left(\frac{V}{\lambda_{\mathrm{th}^3}\right) - \ln N!\right]}
@@ -206,13 +206,13 @@ $$
 u(\nu, T) = \frac{8\pi h \nu^3}{c^3} \cdot \frac{1}{e^{h\nu/(k_BT)} - 1}
 $$
 
-**Stefan--Boltzmann Law:** The total radiated power per unit area:
+**Stefan--Boltzmann Law:** The total radiated [power](/glossary/) per unit area:
 
 $$
 j = \sigma T^4, \quad \sigma = \frac{\pi^2 k_B^4}{60 \hbar^3 c^2}
 $$
 
-**Wien's Displacement Law:** The peak frequency satisfies $\nu_{\mathrm{max} / T = \mathrm{const}}$.
+**Wien's [Displacement](/glossary/) Law:** The peak frequency satisfies $\nu_{\mathrm{max} / T = \mathrm{const}}$.
 
 ### 2.9 Worked Examples
 
@@ -347,7 +347,7 @@ gives $v_\text{mp} = \sqrt{2kT/m}$. For nitrogen ($m = 4.65\times10^{-26}
 \,\text{kg}$): $v_\text{mp} = \sqrt{2 \times 1.38\times10^{-23} \times
 300/4.65\times10^{-26}} \approx 422\,\text{m/s}$, outpacing sound's
 $350\,\text{m/s}$ because the wave is a pattern in the swarm, and its
-speed is set by stiffness over inertia, not by the swarm's favourite
+speed is set by stiffness over [inertia](/glossary/), not by the swarm's favourite
 speed.
 
 **4.** $Z_N = \frac{1}{N!}\left(\frac{V}{\lambda^3}\right)^N$ with the

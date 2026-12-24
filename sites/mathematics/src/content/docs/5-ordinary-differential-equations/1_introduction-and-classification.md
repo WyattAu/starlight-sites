@@ -19,8 +19,8 @@ description: "A is an equation involving an unknown function and its derivatives
 
 ### 1.1 Basic Definitions
 
-A **differential equation (DE)** is an equation involving an unknown function and its derivatives.
-An **ordinary differential equation (ODE)** involves a function of one variable and its ordinary
+A **[differential equation](/glossary/) (DE)** is an equation involving an unknown [function](/glossary/) and its derivatives.
+An **ordinary differential equation (ODE)** involves a function of one [variable](/glossary/) and its ordinary
 Derivatives. A **partial differential equation (PDE)** involves a function of several variables and
 its partial derivatives.
 
@@ -29,7 +29,7 @@ its partial derivatives.
 An ODE is:
 
 - **Ordinary** vs. **partial**: depends on whether partial derivatives appear.
-- **Order**: the highest derivative that appears.
+- **Order**: the highest [derivative](/glossary/) that appears.
 - **Linear** vs. **nonlinear**: linear if the unknown function and its derivatives appear linearly.
 - **Homogeneous** vs. **nonhomogeneous**: for linear ODEs, homogeneous if the forcing term is zero.
 
@@ -141,7 +141,7 @@ $B^2 - 4AC = -4 \lt 0$ (elliptic). $\blacksquare$
 
 ## Intuition
 
-Differential equations describe how things change. An ODE relates a function to its derivatives, capturing the idea that the rate of change depends on the current state. A first-order ODE like $y' = f(x, y)$ says the slope at each point is determined by the coordinates. Linearity means the superposition principle applies: sums of solutions are solutions. The order is the number of times you differentiate, a second-order equation involves acceleration, as in Newton's second law. Homogeneous equations have no external forcing, so the zero solution works. Classification guides the solution method: constant-coefficient equations use characteristic equations, while variable-coefficient equations may require series or numerical methods.
+Differential equations describe how things change. An ODE relates a function to its derivatives, capturing the idea that the rate of change depends on the current state. A first-order ODE like $y' = f(x, y)$ says the slope at each point is determined by the coordinates. Linearity means the superposition principle applies: sums of solutions are solutions. The order is the number of times you differentiate, a second-order equation involves acceleration, as in Newton's second law. Homogeneous equations have no external forcing, so the zero solution works. Classification guides the solution method: constant-coefficient equations use characteristic equations, while variable-coefficient equations may require [series](/glossary/) or numerical methods.
 
 ### 1.9 Applications in Practice
 

@@ -16,9 +16,9 @@ description: "Study notes for Graph Algorithms with worked examples, practice pr
 
 ## Intuition
 
-**Finding the best path through a maze:** Graph algorithms are like navigating a city, Dijkstra finds the fastest route, BFS finds the nearest hospital, and minimum spanning trees connect all buildings with the least road construction. Each algorithm answers a different "best path" question.
+**Finding the best [path](/glossary/) through a maze:** Graph algorithms are like navigating a city, Dijkstra finds the fastest route, BFS finds the nearest hospital, and minimum spanning trees connect all buildings with the least road construction. Each algorithm answers a different "best path" question.
 
-**Why it matters:** Graph algorithms power GPS navigation, social network analysis, network routing, and countless other applications. Understanding them lets you solve problems involving relationships and connectivity efficiently.
+**Why it matters:** Graph algorithms power GPS navigation, social [network](/glossary/) analysis, network routing, and countless other applications. Understanding them lets you solve problems involving relationships and connectivity efficiently.
 
 **The key insight:** Dijkstra greedy strategy works because shortest paths have optimal substructure, the shortest path from A to C through B is the shortest path from A to B plus the shortest path from B to C.
 
@@ -568,7 +568,7 @@ def min_cut(n, capacity, source, sink):
 | Application          | How to Model                                                |
 | -------------------- | ----------------------------------------------------------- |
 | Bipartite matching   | Source to left set, right set to sink, all edges capacity 1 |
-| Image segmentation   | Pixels as vertices, source=foreground, sink=background      |
+| [Image](/glossary/) segmentation   | Pixels as vertices, source=foreground, sink=background      |
 | Project selection    | Source=projects, sink=resources, capacities=profits/costs   |
 | Baseball elimination | Teams as vertices, remaining games as edges                 |
 | Network reliability  | Edge connectivity via min-cut                               |
@@ -720,7 +720,7 @@ def tsp_nearest_neighbour(dist):
 
 - **Kahn's algorithm (BFS):** Process vertices with in-degree 0
 - **DFS-based:** Process in reverse post-order
-- **Application:** Build systems (Make), course scheduling, deadlock detection
+- **Application:** [Build](/glossary/) systems (Make), course scheduling, deadlock detection
 
 ### Pattern 3: Connected Components
 
@@ -864,7 +864,7 @@ def dinic(n, capacity, source, sink):
 | Edmonds-Karp                 | $O(VE^2)$         | Simple implementation, small graphs    |
 | Dinic's                      | $O(V^2 E)$        | General purpose, good constant factors |
 | Dinic's (bipartite)          | $O(E \sqrt{V})$   | Bipartite matching                     |
-| Push-relabel                 | $O(V^3)$          | Dense graphs                           |
+| [Push](/glossary/)-relabel                 | $O(V^3)$          | Dense graphs                           |
 | Push-relabel (highest label) | $O(V^2 \sqrt{E})$ | General purpose                        |
 
 </div>

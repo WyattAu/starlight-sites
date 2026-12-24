@@ -22,8 +22,8 @@ categories:
 
 ## Bonding
 
-Chemical bonding explains how atoms combine to form compounds. This topic covers ionic, covalent,
-And metallic bonding, molecular geometry, intermolecular forces, and electronegativity.
+Chemical [bonding](/glossary/) explains how atoms combine to form compounds. This topic covers ionic, covalent,
+And metallic bonding, molecular [geometry](/glossary/), intermolecular forces, and electronegativity.
 
 ## Types of Bonding
 
@@ -49,14 +49,14 @@ $$
 **Properties of ionic compounds:**
 
 - High melting and boiling points.
-- Conduct electricity when molten or in solution (not when solid).
+- Conduct [electricity](/glossary/) when molten or in solution (not when solid).
 - Brittle.
 - Form crystalline lattices.
 
 **Worked Example 1 (OL):** Explain why $\mathrm{NaCl}$ has a high melting point.
 
 $\mathrm{NaCl}$ has a giant ionic lattice with strong electrostatic forces between $\mathrm{Na^+}$ and
-$\mathrm{Cl^-}$ ions. A large amount of energy is required to overcome these forces, giving a high
+$\mathrm{Cl^-}$ ions. A large amount of [energy](/glossary/) is required to overcome these forces, giving a high
 Melting point (801°C).
 
 ### Covalent Bonding (OL/HL)
@@ -107,7 +107,7 @@ Metals consist of a lattice of positive ions in a "sea" of delocalised electrons
 
 **Properties of metals:**
 
-- Good conductors of heat and electricity (delocalised electrons).
+- Good conductors of [heat](/glossary/) and electricity (delocalised electrons).
 - Malleable and ductile (ions can slide past each other).
 - High melting points (strong electrostatic attraction).
 - Shiny (delocalised electrons absorb and re-emit light).
@@ -624,7 +624,7 @@ Produce stronger electrostatic attraction.
 
 ## Bond Enthalpy (OL/HL)
 
-**Bond enthalpy** is the energy required to break one mole of a particular bond in the gaseous
+**Bond [enthalpy](/glossary/)** is the energy required to break one mole of a particular bond in the gaseous
 State.
 
 ### Average Bond Enthalpies

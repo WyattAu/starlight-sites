@@ -77,14 +77,14 @@ Overwriting return addresses, function pointers, or other control data.
 
 **Defences:**
 
-**Stack canaries.** A random value (`canary`) placed between the local variables and the saved
+**[Stack](/glossary/) canaries.** A random value (`canary`) placed between the local variables and the saved
 Return address on the stack. Before returning, the function checks that the canary is unchanged. If
 Modified, the program aborts.
 
 - Implemented in GCC/Clang with `-fstack-protector-all`.
 - The canary value is randomised per process and stored in a segment register (`%fs:40` on x86-64).
 
-**Address Space Layout Randomisation (ASLR).** Randomises the base addresses of the stack, heap,
+**Address Space Layout Randomisation (ASLR).** Randomises the base addresses of the stack, [heap](/glossary/),
 Libraries, and executable code in each process invocation.
 
 - Defeats return-to-libc and ROP (Return-Oriented Programming) attacks that rely on known addresses.
@@ -95,10 +95,10 @@ Libraries, and executable code in each process invocation.
 Never both. A buffer overflow that injects shellcode into a writable data region cannot execute it.
 
 - Hardware support: the NX (No-eXecute) bit in page table entries.
-- Compiler support: `-Wl,-z,noexecstack` (GNU ld).
+- [Compiler](/glossary/) support: `-Wl,-z,noexecstack` (GNU ld).
 
 **Control Flow Integrity (CFI).** Verifies that indirect branches (function pointers, returns) jump
-Only to valid targets. Forward-edge CFI checks call targets; backward-edge CFI checks return
+Only to valid targets. Forward-[edge](/glossary/) CFI checks call targets; backward-edge CFI checks return
 Addresses using shadow stacks.
 
 - Implemented in LLVM via `-fsanitize=cfi`.
@@ -117,7 +117,7 @@ the damage from any single vulnerability.
 
 **OpenSSH example:**
 
-- The **monitor** process runs as an unprivileged user, handling all network I/O and protocol
+- The **monitor** process runs as an unprivileged user, handling all network I/O and [protocol](/glossary/)
   parsing.
 - The **privileged child** handles authentication secrets, session setup, and PAM interactions.
 - The monitor communicates with the child via a strictly controlled IPC channel.
@@ -153,7 +153,7 @@ the damage from any single vulnerability.
 | Stack canaries | Detects stack buffer overflows | Stack smashing | Bypassed by format string bugs |
 | DEP / W^X | Prevents code execution in data pages | Shellcode injection | JIT compilers need W+X pages |
 | CFI | Validates indirect branch targets | Control-flow hijacking | Overhead; imprecise in some implementations |
-| Privilege separation | Limits damage from compromised components | Full system compromise | Complexity; IPC design errors |
+| Privilege separation | Limits damage from compromised components | Full system compromise | [Complexity](/glossary/); IPC design errors |
 | Least privilege | Reduces attack surface | Unauthorised access | Requires careful capability analysis |
 
 </div>

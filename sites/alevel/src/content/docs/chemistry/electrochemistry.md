@@ -101,7 +101,7 @@ $$
 ### Definition
 
 The **standard electrode potential** $E^\circ$ is the potential difference (voltage) of a half-cell
-relative to the standard hydrogen electrode under standard conditions
+relative to the standard hydrogen electrode under [standard conditions](/glossary/)
 ($298\,\mathrm{K}$$100\,\mathrm{kPa}$$1\,\mathrm{mol/dm}^3$ solutions).
 
 ### The Standard Hydrogen Electrode (SHE)

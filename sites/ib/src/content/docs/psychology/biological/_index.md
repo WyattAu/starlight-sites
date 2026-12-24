@@ -32,7 +32,7 @@ including the brain, neurotransmitters, hormones, and genetics.
 
 The biological level of analysis (BLOA) operates on the premise that behaviour can be explained in
 terms of physiological processes: neural activity, neurotransmitter systems, genetic inheritance,
-and brain structure. Within the IB Psychology course, BLOA provides the materialist counterpoint to
+and brain structure. Within the IB [Psychology](/glossary/) course, BLOA provides the materialist counterpoint to
 the cognitive and sociocultural levels, grounding explanations of behaviour in measurable biological
 mechanisms rather than inferred mental states or social constructs.
 

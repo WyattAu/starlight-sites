@@ -316,7 +316,7 @@ requests==2.31.0 \
 ```
 
 :::caution
-Installed package matches exactly what you tested. Without hashes, a compromised PyPI mirror could
+Installed [package](/glossary/) matches exactly what you tested. Without hashes, a compromised PyPI mirror could
 Serve malicious packages.
 :::
 
@@ -508,7 +508,7 @@ myapp = "mylib.cli:main"
 myapp-admin = "mylib.admin:main"
 ```
 
-This generates a wrapper script that calls the specified function:
+This generates a wrapper [script](/glossary/) that calls the specified [function](/glossary/):
 
 ```python
 # mylib/cli.py
@@ -727,7 +727,7 @@ touch src/mylib/py.typed
 mylib = ["py.typed"]
 ```
 
-Without `py.typed`Downstream users cannot get type hints from your library even if you include
+Without `py.typed`Downstream users cannot get [type](/glossary/) hints from your library even if you include
 `.pyi` stub files or inline annotations.
 
 ### 8. Not Testing the sdist
@@ -788,7 +788,7 @@ Packages.
 | Feature        | setuptools  | hatch    | flit       |
 | -------------- | ----------- | -------- | ---------- |
 | Maturity       | Most mature | Modern   | Minimal    |
-| Legacy compat  | Full        | Partial  | None       |
+| Legacy compat  | Full        | Partial  | [None](/glossary/)       |
 | Plugins        | Many        | Growing  | None       |
 | Speed          | Medium      | Fast     | Fast       |
 | Complexity     | High        | Medium   | Low        |

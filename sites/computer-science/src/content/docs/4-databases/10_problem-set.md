@@ -20,11 +20,11 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 **Problems 1--3:** Introduction and Data Models
 
 1. Explain the three levels of the ANSI-SPARC architecture with an example. Show how logical data
-   independence allows a new column to be added to the conceptual schema without modifying existing
+   independence allows a new column to be added to the conceptual [schema](/glossary/) without modifying existing
    external views.
 
 2. Compare the relational and graph data models. Give two concrete scenarios where a graph database
-   would be preferable to a relational database, explaining why.
+   would be preferable to a [relational database](/glossary/), explaining why.
 
 3. A university uses a relational database for student records and a document store for course
    materials. Discuss the benefits and challenges of this polyglot persistence approach.
@@ -39,7 +39,7 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
    with tuples ${(2,3), (3,5)}$: (a) Compute $\sigma_{B=2}(R)$. (b) Compute $R \bowtie S$. (c)
    Compute $R \div S$.
 
-3. Express the following query in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
+3. Express the following [query](/glossary/) in relational algebra: "Find the names of students who have enrolled in at least two courses taught by the same instructor."
 
 4. Prove that the cross product is commutative: $R \times S \equiv S \times R$. Prove that the cross
    product is associative: $(R \times S) \times T \equiv R \times (S \times T)$.
@@ -79,16 +79,16 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 
 **Problems 15--16:** Indexing
 
-1. Insert the keys 8, 5, 1, 7, 3, 12, 9, 6 into a B+ tree of order 3 (maximum 2 keys per node).
+1. Insert the keys 8, 5, 1, 7, 3, 12, 9, 6 into a B+ [tree](/glossary/) of order 3 (maximum 2 keys per [node](/glossary/)).
     Show the tree after each operation that causes a split. How many leaf-level and internal-level
     splits occur in total?
 
 2. A table has 100000 tuples stored in 5000 pages. The buffer pool has 101 pages. Compare the
     estimated I/O cost of answering `SELECT * FROM T WHERE A = 42` using: (a) A full table scan. (b)
-    A B+ tree index on $A$ of height 3. (c) A static hash index on $A$ with 500 buckets and average
+    A B+ tree [index](/glossary/) on $A$ of height 3. (c) A static hash index on $A$ with 500 buckets and average
     chain length 0.4. State any assumptions you make.
 
-**Problems 17--18:** Transaction Management
+**Problems 17--18:** [Transaction](/glossary/) Management
 
 1. For each schedule below, determine if it is conflict-serialisable by drawing the precedence
     graph. If serialisable, give the equivalent serial order. (a)
@@ -101,7 +101,7 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 
 **Problems 19--20:** Distributed Databases
 
-1. Explain the two-phase commit protocol. Describe what happens in each of the following failure
+1. Explain the two-phase commit [protocol](/glossary/). Describe what happens in each of the following failure
     scenarios: (a) A participant crashes after voting `YES` but before receiving the coordinator's
     decision. (b) The coordinator crashes after sending `COMMIT` to some but not all participants.
     (c) The coordinator crashes after phase 1 (all votes received) but before sending any decision.
@@ -113,7 +113,7 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 
 **Problems 21--22:** NoSQL and Big Data
 
-1. Compare the consistency models of Apache Cassandra (tunable consistency) and MongoDB (primary
+1. Compare the [consistency](/glossary/) models of Apache Cassandra (tunable consistency) and MongoDB (primary
     replica reads). For each, give a concrete scenario where the chosen model causes unexpected
     behaviour, and explain how the application can mitigate it.
 
@@ -128,7 +128,7 @@ description: "UNIVERSITY Computing notes: Problem Set. Comprehensive study mater
 **Problem 1.** External level: individual user views. Conceptual level: logical structure
 (entity-relationship model). Internal level: physical storage (files, indexes). Logical data
 independence: conceptual schema changes (e.g., adding a column) do not require modifying external
-views as long as the view definition still maps to the underlying data.
+views as long as the [view](/glossary/) definition still maps to the underlying data.
 
 **Problem 4.** (a) Candidate keys: AB, AE, C (since C → D → E, and C with AB closure covers all
 attributes). (b) {A,B}$^+$ = {A,B,C,D,E} = all attributes. (c) {C}$^+$ = {C,D,E}, {D}$^+$ = {D,E}.
@@ -166,7 +166,7 @@ default; stale reads occur during failover if reads are allowed on secondaries. 
 
 ## Intuition
 
-Database problems teach you to think about data as a structured resource that must be stored efficiently, queried quickly, and modified safely. Normalization is the process of eliminating redundancy, the way a good filing system avoids storing the same information in multiple folders. Query optimization is about finding the fastest path through a maze of tables and indexes, like a librarian who knows exactly which shelf to check rather than scanning every book in the library.
+Database problems teach you to think about data as a structured resource that must be stored efficiently, queried quickly, and modified safely. [Normalization](/glossary/) is the process of eliminating redundancy, the way a good filing system avoids storing the same information in multiple folders. Query optimization is about finding the fastest path through a maze of tables and indexes, like a librarian who knows exactly which shelf to check rather than scanning every book in the library.
 
 ## Common Mistakes
 

@@ -40,8 +40,8 @@ knowledge and how it can be obtained.
 
 ### Epistemology
 
-Epistemology is the branch of philosophy concerned with the nature, sources, and limits of
-knowledge. The choice between quantitative and qualitative research is, at its core, an
+Epistemology is the branch of [philosophy](/glossary/) concerned with the nature, sources, and limits of
+knowledge. The choice between quantitative and qualitative research is, at its [core](/glossary/), an
 epistemological choice.
 
 - **Positivism** holds that knowledge should be based on observable, measurable facts. The goal of
@@ -53,7 +53,7 @@ epistemological choice.
   the qualitative approach.
 
 In practice, many psychologists adopt a pragmatic or pluralistic stance, using both quantitative and
-qualitative methods depending on the research question. Mixed-methods research, which integrates
+qualitative methods depending on the [research question](/glossary/). Mixed-methods research, which integrates
 quantitative and qualitative approaches within a single study, is increasingly common and is
 recognised as a legitimate and valuable approach by funding bodies and journal editors.
 
@@ -106,7 +106,7 @@ may be unfocused and difficult to interpret; limited comparability across partic
 - **Rapport:** Establishing a comfortable, trusting relationship with the participant is essential.
   Rapport encourages openness and reduces social desirability bias.
 - **Open-ended questions:** Questions that begin with "how," "why," or "can you tell me about..."
-  encourage participants to provide detailed, reflective responses.
+  encourage participants to provide detailed, [reflective](/glossary/) responses.
 - **Probing and prompting:** Follow-up questions such as "Can you say more about that?" or "How did
   that make you feel?" elicit deeper responses and clarify ambiguities.
 - **Active listening:** The interviewer should demonstrate attentiveness through non-verbal cues
@@ -118,7 +118,7 @@ may be unfocused and difficult to interpret; limited comparability across partic
 <summary>Common Pitfalls: Interview Methods</summary>
 
 - **Do not confuse semi-structured interviews with unstructured interviews.** Semi-structured
-  interviews have an interview guide; unstructured interviews do not. The IB Psychology IA requires
+  interviews have an interview guide; unstructured interviews do not. The IB [Psychology](/glossary/) IA requires
   the use of a semi-structured interview if qualitative methods are employed.
 - **Do not ask leading questions.** A leading question suggests the desired answer (e.g., "You must
   have felt angry about that, didn't you?"). Instead, ask open-ended questions that allow the

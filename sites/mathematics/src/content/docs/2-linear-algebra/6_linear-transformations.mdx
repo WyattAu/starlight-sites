@@ -12,8 +12,8 @@ import DesmosGraph from "@components/DesmosGraph";
 
 ### 6.1 Definition
 
-A **linear transformation** (or linear map) $T : V \to W$ between vector spaces $V$ and $W$ over $F$
-is a function satisfying:
+A **[linear transformation](/glossary/)** (or linear map) $T : V \to W$ between [vector](/glossary/) spaces $V$ and $W$ over $F$
+is a [function](/glossary/) satisfying:
 
 1. $T(\mathbf{u} + \mathbf{v}) = T(\mathbf{u}) + T(\mathbf{v})$ for all
    $\mathbf{u}, \mathbf{v} \in V$
@@ -42,13 +42,13 @@ Induction. $\blacksquare$
 If $V$ and $W$ are finite-dimensional with bases
 $\mathcal{B}_V = \{\mathbf{v}_1, \ldots, \mathbf{v}_n\}$ and
 $\mathcal{B}_W = \{\mathbf{w}_1, \ldots, \mathbf{w}_m\}$ Then every $T \in \mathcal{L}(V, W)$ is
-Uniquely represented by a matrix
+Uniquely represented by a [matrix](/glossary/)
 $[T]_{\mathcal{B}_V}^{\mathcal{B}_W} \in \mathcal{M}_{m \times n}(F)$ Where the $j$-th column is the
 coordinate vector of $T(\mathbf{v}_j)$ with respect to $\mathcal{B}_W$.
 
 ### 6.3 Kernel and Image
 
-The **kernel** (null space) and **image** (range) of $T$ are:
+The **kernel** ([null space](/glossary/)) and **image** (range) of $T$ are:
 
 $$
 \ker(T) = \{\mathbf{v} \in V : T(\mathbf{v}) = \mathbf{0}\}
@@ -61,13 +61,13 @@ $$
 
 ### 6.4 Rank-Nullity Theorem for Linear Maps
 
-**Theorem 6.3 (Rank-Nullity).** For $T \in \mathcal{L}(V, W)$ with $V$ finite-dimensional:
+**Theorem 6.3 ([Rank](/glossary/)-Nullity).** For $T \in \mathcal{L}(V, W)$ with $V$ finite-dimensional:
 
 $$
 \dim(\ker(T)) + \dim(\mathrm{im}(T)) = \dim(V)
 $$
 
-_Proof._ Let $\{\mathbf{u}_1, \ldots, \mathbf{u}_k\}$ be a basis for $\ker(T)$ Where
+_Proof._ Let $\{\mathbf{u}_1, \ldots, \mathbf{u}_k\}$ be a [basis](/glossary/) for $\ker(T)$ Where
 $k = \dim(\ker(T))$. Extend to a basis
 $\{\mathbf{u}_1, \ldots, \mathbf{u}_k, \mathbf{u}_{k+1}, \ldots, \mathbf{u}_n\}$ of $V$ Where
 $n = \dim(V)$.
@@ -83,7 +83,7 @@ $$
 
 Since $T(\mathbf{u}_i) = \mathbf{0}$ for $i \leq k$.
 
-_Linear independence:_ If $\sum_{i=k+1}^n \alpha_i T(\mathbf{u}_i) = \mathbf{0}$ Then
+_[Linear independence](/glossary/):_ If $\sum_{i=k+1}^n \alpha_i T(\mathbf{u}_i) = \mathbf{0}$ Then
 $T\left(\sum_{i=k+1}^n \alpha_i \mathbf{u}_i\right) = \mathbf{0}$ So
 $\sum_{i=k+1}^n \alpha_i \mathbf{u}_i \in \ker(T)$. Thus
 $\sum_{i=k+1}^n \alpha_i \mathbf{u}_i = \sum_{j=1}^k \beta_j \mathbf{u}_j$ For some $\beta_j$. By
@@ -119,7 +119,7 @@ $$
 $$
 
 This is the **similarity transformation**. Similar matrices represent the same linear transformation
-in different bases and share the same eigenvalues, determinant, and trace.
+in different bases and share the same eigenvalues, [determinant](/glossary/), and trace.
 
 ### 6.7 Worked Example: Matrix of a Transformation with Change of Basis
 
@@ -166,7 +166,7 @@ $\blacksquare$
 
 ### 6.8 Dual Spaces
 
-**Definition.** The **dual space** of a vector space $V$ over $F$ Denoted $V^*$ Is the space of all
+**Definition.** The **dual space** of a [vector space](/glossary/) $V$ over $F$ Denoted $V^*$ Is the space of all
 Linear functionals $f : V \to F$. Elements of $V^*$ are called **covectors**.
 
 **Proposition 6.6.** If $\dim(V) = n \lt \infty$ Then $\dim(V^*) = n$.
@@ -226,7 +226,7 @@ For linear maps between finite-dimensional spaces of the same dimension, injecti
 If $\ker(T) = \{\mathbf{0}\}$, then $T$ is injective, but it need not be surjective unless $\dim(V) = \dim(W)$. For example, the inclusion map $\mathbb{R}^2 \hookrightarrow \mathbb{R}^3$ is injective but not surjective. Injectivity only tells you that distinct inputs map to distinct outputs, not that every output is achieved.
 
 **Mistake 3: Misapplying the rank-nullity theorem**
-The rank-nullity theorem states $\dim(\ker(T)) + \dim(\mathrm{im}(T)) = \dim(V)$. Students often confuse $\dim(V)$ with $\dim(W)$ or forget that the theorem applies to the domain dimension. The image lives in $W$ but its dimension is bounded by $\min(\dim(V), \dim(W))$, not by $\dim(W)$ alone.
+The rank-nullity theorem states $\dim(\ker(T)) + \dim(\mathrm{im}(T)) = \dim(V)$. Students often confuse $\dim(V)$ with $\dim(W)$ or forget that the theorem applies to the [domain](/glossary/) dimension. The image lives in $W$ but its dimension is bounded by $\min(\dim(V), \dim(W))$, not by $\dim(W)$ alone.
 
 ## Cross-References
 

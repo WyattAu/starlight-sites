@@ -99,10 +99,10 @@ Effects on the compilation model:
 extern template < template-argument-list > declaration
 ```
 
-This tells the compiler: "An instantiation of this template with these arguments exists in some
+This tells the [compiler](/glossary/): "An instantiation of this template with these arguments exists in some
 other translation unit. Do **not** implicitly instantiate it here." The effect is that the
 Translation unit emits an **external reference** (a symbol that the linker must resolve) rather than
-Generating the instantiation"s object code.
+Generating the instantiation"s [object](/glossary/) code.
 
 **Explicit instantiation definition** [N4950 §13.9.2/2]:
 
@@ -123,8 +123,8 @@ The key distinction from the Standard:
 
 This means that an `extern template` declaration suppresses implicit instantiation **only for direct
 Uses**. If the template is used in a context that requires its definition (e.g., taking its address,
-Or using it in a constant expression), the compiler may still need to instantiate it. The practical
-Consequence is that `extern template` is most effective for function templates and class templates
+Or using it in a [constant](/glossary/) expression), the compiler may still need to instantiate it. The practical
+Consequence is that `extern template` is most effective for [function](/glossary/) templates and [class](/glossary/) templates
 whose member functions are called --- the call site emits a reference, not a definition.
 
 ## Proof: Explicit Instantiation Definition Prevents Implicit Instantiation
@@ -147,7 +147,7 @@ whose member functions are called --- the call site emits a reference, not a def
    functions, and static data members.
 
 4. This violates the **One Definition Rule** [N4950 §6.3/1], which states that "every program shall
-   contain exactly one definition of every non-inline function or variable that is odr-used in that
+   contain exactly one definition of every non-inline function or [variable](/glossary/) that is odr-used in that
    program."
 
 5. Therefore, the compiler must **not** generate a separate implicit instantiation when an explicit
@@ -177,7 +177,7 @@ Translation unit:
 
 For templates with deep instantiation hierarchies (e.g., a
 `std::vector<std::map<std::string, std::vector<double>>>`), step 3 alone requires instantiating
-Dozens of internal templates: the allocator, the pair, the tree node, the iterator, the reverse
+Dozens of internal templates: the allocator, the pair, the [tree](/glossary/) node, the iterator, the reverse
 Iterator, and so on. If 50 translation units all use the same `std::vector<int>`. The compiler Repeats
 all five steps 50 times.
 
@@ -449,7 +449,7 @@ Tension: header-only libraries are trivial to integrate (no linking step), but t
 Increase compilation time because every template instantiation is repeated in every translation
 Unit.
 
-**Strategy: Provide explicit instantiation definitions for the types you use most.**
+**[Strategy](/glossary/): Provide explicit instantiation definitions for the types you use most.**
 
 Create a dedicated `.cpp` file that instantiates the library's templates with your common types:
 
@@ -493,7 +493,7 @@ Always add both the Declaration and the definition in the same commit.
 
 ### Pattern 1: The Facade Header
 
-For a template-heavy library, provide a facade header that includes the full template definition but
+For a template-heavy library, provide a [facade](/glossary/) header that includes the full template definition but
 also declares common explicit instantiations. The library ships both the facade header and a
 Pre-compiled object file:
 
@@ -524,7 +524,7 @@ template mylib::Vector<double> mylib::solve(
 ```
 
 Consumers include `mylib_common.h` and link against `libmylib.a`. They get the full template
-Interface but pay the instantiation cost only once.
+[Interface](/glossary/) but pay the instantiation cost only once.
 
 ### Pattern 2: Selective Instantiation for Hot Paths
 
@@ -706,7 +706,7 @@ Contain `template class Foo<int>;`. The program has undefined behavior [N4950 §
 may merge them silently, emit a multiple-definition error, or produce incorrect code. There must be
 Exactly one explicit instantiation definition per instantiation.
 
-**Explicit instantiation definition with incomplete type.** If the template argument is an
+**Explicit instantiation definition with incomplete type.** If the template [argument](/glossary/) is an
 Incomplete type at the point of the explicit instantiation definition, the program is ill-formed
 [N4950 §13.9.2/4]. For class templates, the full definition of the class must be visible. For
 Function templates, the full definition of the function must be visible.
@@ -714,20 +714,20 @@ Function templates, the full definition of the function must be visible.
 **`extern template` does not affect constexpr evaluation.** A `constexpr` function template that is
 Subject to an `extern template` declaration can still be invoked in a constant expression context.
 In such cases, the compiler performs the instantiation internally for constant evaluation purposes,
-But does not emit the generated code as an external symbol. This is an exception to the general rule
+But does not emit the generated code as an external symbol. This is an [exception](/glossary/) to the general rule
 and does not cause linker errors.
 
 ## Explicit Specialization vs. Explicit Instantiation
 
-These two mechanisms are frequently confused but have fundamentally different semantics:
+These two mechanisms are frequently confused but have fundamentally different [semantics](/glossary/):
 
 <div class="table-wrap">
 
 | Aspect                   | Explicit Instantiation                                             | Explicit Specialization                                      |
 | :----------------------- | :----------------------------------------------------------------- | :----------------------------------------------------------- |
-| **Syntax**               | `template void foo<int>()`                                         | `template&lt;&gt; void foo<int>()`                           |
+| **[Syntax](/glossary/)**               | `template void foo<int>()`                                         | `template&lt;&gt; void foo<int>()`                           |
 | **Effect**               | Forces the compiler to generate code from the **primary template** | Provides a **completely new definition** for a specific type |
-| **When used**            | To centralize where instantiation happens                          | When the generic algorithm does not work for a specific type |
+| **When used**            | To centralize where instantiation happens                          | When the generic [algorithm](/glossary/) does not work for a specific type |
 | **Can change behavior?** | No --- must match primary template semantics                       | Yes --- can have entirely different logic                    |
 | **Standard reference**   | [N4950 §13.9.2]                                                    | [N4950 §13.7.3]                                              |
 

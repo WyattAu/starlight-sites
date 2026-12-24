@@ -21,7 +21,7 @@ categories:
 
 ## Representing Errors
 
-Errors in Swift are represented by types conforming to the `Error` protocol, which is an empty
+Errors in [Swift](/glossary/) are represented by types conforming to the `Error` [protocol](/glossary/), which is an empty
 protocol. Any type can be an error.
 
 ### Enum-Based Errors
@@ -171,7 +171,7 @@ func loadConfig() throws -> Config {
 
 ## Result Type
 
-The `Result<Success, Failure>` enum encapsulates a success value or an error, making error handling
+The `Result<Success, Failure>` [enum](/glossary/) encapsulates a success value or an error, making error handling
 explicit and composable.
 
 ### Basic Usage
@@ -266,7 +266,7 @@ let pipeline = divide(10, by: 2)
 
 ### Rethrowing Functions
 
-A `rethrows` function passes through errors from its closure argument.
+A `rethrows` function passes through errors from its [closure](/glossary/) argument.
 
 ```swift
 func withRetry<T>(maxAttempts: Int, operation: () throws -> T) rethrows -> T {
@@ -318,7 +318,7 @@ struct Config: Decodable {
 ## defer
 
 The `defer` statement executes cleanup code when the current scope exits, regardless of how it exits
-(return, throw, break, or normal completion).
+(return, [throw](/glossary/), break, or normal completion).
 
 ### Resource Management
 
@@ -594,9 +594,9 @@ func decodeUser(from data: Data) -> Result<User, Error> {
 
 ## Intuition
 
-Error handling in Swift is like a safety protocol in a laboratory. The try/catch/finally pattern ensures that when something goes wrong, you clean up properly and inform someone about the problem. The do/try/catch syntax makes the error path explicit: you must acknowledge that an operation might fail.
+Error handling in Swift is like a safety protocol in a laboratory. The [try/catch](/glossary/)/finally pattern ensures that when something goes wrong, you clean up properly and inform someone about the problem. The do/try/catch syntax makes the error path explicit: you must acknowledge that an operation might fail.
 
-Optional chaining is like a series of connected pipes. If any pipe in the chain is broken (nil), the water (value) does not flow through. You do not need to check each pipe individually; the chain handles it for you. This is elegant but means you must decide what to do when the chain breaks.
+[Optional](/glossary/) chaining is like a series of connected pipes. If any pipe in the chain is broken (nil), the water (value) does not flow through. You do not need to check each pipe individually; the chain handles it for you. This is elegant but means you must decide what to do when the chain breaks.
 
 ## Worked Examples
 
@@ -772,6 +772,6 @@ languages.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with try? and optional chaining
+- [Variables and Types](/01-basics/variables-and-types/) - How optionals relate to error handling with [try?](/glossary/) and [optional chaining](/glossary/)
 - [Functions](/02-functions-closures/functions/) - How throwing functions and rethrows extend the function type system
-- [Concurrency](/04-advanced/concurrency/) - How async/await integrates with try/catch for concurrent error handling
+- [Concurrency](/04-advanced/concurrency/) - How [async/await](/glossary/) integrates with try/catch for concurrent error handling

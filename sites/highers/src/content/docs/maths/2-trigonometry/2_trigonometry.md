@@ -26,7 +26,7 @@ categories:
 
 ### Trigonometric Functions
 
-The three primary trigonometric functions for an angle $\theta$ in a right-angled triangle are:
+The three primary [trigonometric functions](/glossary/) for an angle $\theta$ in a right-angled triangle are:
 
 $$
 \sin\theta = \frac{\mathrm{opposite}{\mathrm{hypotenuse}, \quad \cos\theta = \frac{\mathrm{adjacent}{\mathrm{hypotenuse}, \quad \tan\theta = \frac{\mathrm{opposite}{\mathrm{adjacent}
@@ -66,8 +66,8 @@ $$
 \pi \mathrm{ radians} = 180°
 $$
 
-**Why radians?** In calculus, the derivative formula $\frac{d}{dx}[\sin x] = \cos x$ holds only when
-$x$ is in radians. If $x$ is in degrees, you get an extra factor of $\frac{\pi}{180}$. Radians arise
+**Why radians?** In [calculus](/glossary/), the derivative formula $\frac{d}{dx}[\sin x] = \cos x$ holds only when
+$x$ is in radians. If $x$ is in degrees, you get an [extra](/glossary/) factor of $\frac{\pi}{180}$. Radians arise
 because the arc length subtended by angle $\theta$ on a unit circle is exactly $\theta$.
 
 **Arc Length:**
@@ -650,7 +650,7 @@ Parametrically: $x = 1 + 3t$$y = 2 - t$$z = -1 + 4t$.
 
 Two lines in 3D can be:
 
-- **Parallel**: direction vectors are scalar multiples
+- **Parallel**: direction [vectors](/glossary/) are scalar multiples
 - **Intersecting**: there exists a common point (same values of $s$ and $t$ satisfy all three
   coordinate equations simultaneously)
 - **Skew**: neither parallel nor intersecting
@@ -865,5 +865,5 @@ applying these mathematical techniques.
 ## Cross-References
 
 - [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
-- [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
+- [Calculus](/maths/3-calculus/calculus/) -- [Differentiation](/glossary/) and [integration](/glossary/) of trigonometric functions are essential techniques in calculus.
 - [Vectors](/maths/4-vectors/vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.

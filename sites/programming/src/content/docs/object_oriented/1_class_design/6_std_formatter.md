@@ -22,7 +22,7 @@ categories:
 ## Custom Formatting: Extending `std::formatter`
 
 C++20 introduced `<format>`Providing type-safe text formatting through `std::format`. To enable
-Formatting for user-defined types, you specialize `std::formatter<T, CharT>` in namespace `std`.
+Formatting for user-defined types, you specialize `std::formatter<T, CharT>` in [namespace](/glossary/) `std`.
 This section covers the specialization API, custom format specifiers, and practical examples.
 
 ## 6.1 `std::formatter<T, CharT>` Specialization [N4950 §22.14.4]
@@ -31,8 +31,8 @@ To enable formatting for a user-defined type, you specialize `std::formatter<T, 
 `std`. The specialization must provide two member functions:
 
 1. **`constexpr auto parse(format_parse_context& ctx)`**: Parses format specifiers from the format
-   string. Returns an iterator pointing past the last character consumed.
-2. **`auto format(const T& obj, format_context& ctx) const`**: Formats the object and writes the
+   [string](/glossary/). Returns an iterator pointing past the last character consumed.
+2. **`auto format(const T& obj, format_context& ctx) const`**: Formats the [object](/glossary/) and writes the
    output. Returns an iterator past the last character written.
 
 ## 6.2 Formatter for an Enum Class
@@ -205,7 +205,7 @@ int main() {
 
 **Why it matters:** Custom formatters let your types integrate seamlessly with `std::format` and `std::print`. Without them, you'd need to convert your types to strings manually, losing type safety and performance. The formatter specialization mechanism is also how the standard library implements formatting for its own types.
 
-**The key insight:** Specialize `std::formatter<T>` in namespace `std` to enable `std::format("{}", your_type)`the `parse` method handles format specifiers, and `format` produces the output.
+**The key insight:** Specialize `std::formatter<T>` in namespace `std` to enable `std::format("{}", your_type)`the `parse` [method](/glossary/) handles format specifiers, and `format` produces the output.
 
 ## See Also
 
@@ -479,15 +479,15 @@ int main() {
 
 | Aspect                | `operator<<`                    | `std::formatter`                                   |
 | :-------------------- | :------------------------------ | :------------------------------------------------- |
-| Defined in            | Global scope (free function)    | `namespace std` (specialization)                   |
+| Defined in            | [Global scope](/glossary/) (free [function](/glossary/))    | `namespace std` (specialization)                   |
 | Format control        | None (fixed format)             | Format specifiers (width, precision, custom flags) |
 | Compile-time checking | None                            | Format string checked at compile time              |
-| Return type           | `std::ostream&`                 | Iterator (composable with `std::format_to`)        |
+| [Return](/glossary/) type           | `std::ostream&`                 | Iterator (composable with `std::format_to`)        |
 | Composability         | Chained via `<<`                | Nested via `std::format` calls                     |
 | Performance           | Virtual dispatch per `<<`       | No virtual dispatch; compile-time resolved         |
 | C++ standard          | C++98                           | C++20                                              |
 | Output target         | `std::ostream` only             | Any output iterator (string, file, stdout, etc.)   |
-| Locale support        | Via `std::locale` imbued stream | Via `std::format` locale parameter                 |
+| Locale support        | Via `std::locale` imbued stream | Via `std::format` locale [parameter](/glossary/)                 |
 | Default formatting    | Required for many types         | Required only for `std::format` usage              |
 
 </div>
@@ -553,7 +553,7 @@ int main() {
 ## Common Pitfalls
 
 - **Specializing `std::formatter` in the wrong namespace.** The specialization must be in
-  `namespace std`. Defining it in your own namespace will not be found by argument-dependent lookup
+  `namespace std`. Defining it in your own namespace will not be found by [argument](/glossary/)-dependent lookup
   for `std::format`.
 - **Returning the wrong iterator from `parse`.** `parse` must return an iterator pointing past the
   last consumed character, `ctx.end()` or the position of `}`. Returning the wrong iterator causes

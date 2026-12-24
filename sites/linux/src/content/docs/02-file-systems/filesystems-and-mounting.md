@@ -17,9 +17,9 @@ description: "The Virtual File System layer is the kernel abstraction that allow
 
 ## Virtual File System (VFS) Layer
 
-The Virtual File System layer is the kernel abstraction that allows Linux to support multiple file
+The Virtual [File System](/glossary/) layer is the [kernel](/glossary/) abstraction that allows Linux to support multiple file
 System types simultaneously. Application code calls `open(2)`, `read(2)`, `write(2)` and `stat(2)`
-Without knowing whether the underlying storage uses ext4, XFS, Btrfs, NFS, or a pseudo-filesystem
+Without knowing whether the underlying storage uses ext4, XFS, Btrfs, NFS, or a pseudo-[filesystem](/glossary/)
 like procfs.
 
 ```mermaid
@@ -50,7 +50,7 @@ The VFS maintains four primary object types:
 | Object         | Description                                                        | Kernel Type          |
 | -------------- | ------------------------------------------------------------------ | -------------------- |
 | **superblock** | Describes a mounted file system (type, size, flags)                | `struct super_block` |
-| **inode**      | Represents a single file (metadata: permissions, size, timestamps) | `struct inode`       |
+| **[inode](/glossary/)**      | Represents a single file (metadata: permissions, size, timestamps) | `struct inode`       |
 | **dentry**     | Directory entry, maps a name to an inode                          | `struct dentry`      |
 | **file**       | Represents an open file (current offset, access mode)              | `struct file`        |
 
@@ -67,8 +67,8 @@ Each file system type registers with the VFS using `register_filesystem()`. The 
 Includes a `struct file_system_type` that provides:
 
 - Name (e.g., "ext4", "xfs", "btrfs")
-- Mount function pointer
-- Kill superblock function pointer
+- [Mount](/glossary/) function pointer
+- [Kill](/glossary/) superblock function pointer
 - Module owner (for loadable modules)
 
 When `mount(2)` is called, the VFS invokes the appropriate file system"s mount function, which reads
@@ -89,9 +89,9 @@ the inode itself).
 | `st_mode`    | File type and permissions (16 bits)               |
 | `st_ino`     | Inode number (unique within file system)          |
 | `st_dev`     | Device number (identifies the file system)        |
-| `st_nlink`   | Hard link count                                   |
+| `st_nlink`   | [Hard link](/glossary/) count                                   |
 | `st_uid`     | Owner user ID                                     |
-| `st_gid`     | Owner group ID                                    |
+| `st_gid`     | Owner [group](/glossary/) ID                                    |
 | `st_size`    | File size in bytes (for regular files)            |
 | `st_blksize` | Preferred block size for I/O                      |
 | `st_blocks`  | Number of 512-byte blocks allocated               |
@@ -105,7 +105,7 @@ the inode itself).
 
 A hard link is an additional directory entry pointing to the same inode. The inode's link Count
 (`st_nlink`) tracks how many directory entries reference it. When the link count reaches zero And no
-process has the file open, the inode and its data blocks are freed.
+[process](/glossary/) has the file open, the inode and its data blocks are freed.
 
 ```bash
 ## Demonstrate hard links
@@ -135,7 +135,7 @@ The file type is encoded in the upper bits of `st_mode`:
 | 004000 | Directory         | Contains directory entries            |
 | 012000 | Symbolic link     | Pointer to another file               |
 | 001000 | FIFO (named pipe) | Inter-process communication           |
-| 006000 | Block device      | Buffered access (e.g., `/dev/sda`)    |
+| 006000 | [Block device](/glossary/)      | Buffered access (e.g., `/dev/sda`)    |
 | 002000 | Character device  | Unbuffered access (e.g., `/dev/null`) |
 | 014000 | Socket            | Network communication endpoint        |
 
@@ -481,7 +481,7 @@ Btrfs is not ideal for:
 
 ## FUSE
 
-FUSE (Filesystem in Userspace) allows non-root users to implement file systems by running a daemon
+FUSE (Filesystem in Userspace) allows non-root users to implement file systems by running a [daemon](/glossary/)
 Process that handles VFS callbacks. The kernel communicates with the FUSE daemon through
 `/dev/fuse`.
 
@@ -583,8 +583,8 @@ tmpfs                                        /tmp           tmpfs   defaults,nos
 
 | Column      | Description                                                 |
 | ----------- | ----------------------------------------------------------- |
-| Device      | Device path, UUID=, LABEL=, or special (proc, sysfs, tmpfs) |
-| Mount point | Directory where the file system is attached                 |
+| Device      | Device [path](/glossary/), UUID=, LABEL=, or special (proc, sysfs, tmpfs) |
+| [Mount point](/glossary/) | Directory where the file system is attached                 |
 | Type        | File system type (auto detects if "auto")                   |
 | Options     | Comma-separated mount options                               |
 | Dump        | Whether to include in `dump` backups (0 = no, 1 = yes)      |
@@ -611,7 +611,7 @@ tmpfs                                        /tmp           tmpfs   defaults,nos
 | `noauto`              | Not mounted at boot                                       |
 | `users`               | Allow any user to mount (implies noexec, nosuid, nodev)   |
 | `nofail`              | Do not fail boot if device is missing                     |
-| `x-systemd.requires=` | systemd dependency declaration                            |
+| `x-systemd.requires=` | [systemd](/glossary/) [dependency](/glossary/) declaration                            |
 
 </div>
 
@@ -628,7 +628,7 @@ Systemd can automount file systems on first access, reducing boot time for rarel
 
 ### tmpfs
 
-Tmpfs is a file system stored entirely in virtual memory (RAM + swap). It is very fast and
+Tmpfs is a file system stored entirely in virtual memory (RAM + [swap](/glossary/)). It is very fast and
 Automatically sized to available memory.
 
 ```bash
@@ -757,7 +757,7 @@ Source code repositories, smaller block sizes reduce wasted space.
 ### Pitfall: Mounting Without `nofail` on Removable Drives
 
 If an `/etc/fstab` entry for a USB drive or network share does not include `nofail`. The system will
-Drop to emergency shell on boot when the device is absent:
+Drop to emergency [shell](/glossary/) on boot when the device is absent:
 
 ```text
 # WRONG, will fail on boot if device missing
@@ -834,12 +834,12 @@ practical implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Intuition
 
-File systems are like different filing systems in an office -- ext4 is the reliable, well-organised filing cabinet; XFS is the high-performance system for large files; Btrfs is the modern system with snapshots and compression. The VFS layer is the universal filing interface that lets you use any filing system without changing how you access files. Mounting is like opening a filing cabinet: you attach a storage device to a directory so its contents become accessible. The mount point is the door through which you access the files. Unmounting is like closing the cabinet -- you must finish using it before you can safely disconnect it.
+File systems are like different filing systems in an office -- ext4 is the reliable, well-organised filing cabinet; XFS is the high-performance system for large files; Btrfs is the modern system with snapshots and compression. The VFS layer is the universal filing [interface](/glossary/) that lets you use any filing system without changing how you access files. Mounting is like opening a filing cabinet: you attach a storage device to a directory so its contents become accessible. The mount point is the door through which you access the files. Unmounting is like closing the cabinet -- you must finish using it before you can safely disconnect it.
 
 ## Worked Examples
 

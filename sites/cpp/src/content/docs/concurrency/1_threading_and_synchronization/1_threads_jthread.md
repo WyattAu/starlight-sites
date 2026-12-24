@@ -28,13 +28,13 @@ Detection, join/detach semantics, RAII-based thread guards, cooperative cancella
 ## `std::thread` and `std::jthread`
 
 `std::thread` [N4950 §31.4.4.1] represents an individual thread of execution. When a `std::thread`
-Object is constructed, it begins executing the provided callable. The thread callable can be a
-Function pointer, a lambda, a functor, or any movable callable object [N4950 §31.4.4.1.2].
+[Object](/glossary/) is constructed, it begins executing the provided callable. The thread callable can be a
+[Function](/glossary/) [pointer](/glossary/), a lambda, a [functor](/glossary/), or any movable callable object [N4950 §31.4.4.1.2].
 
 `std::jthread` [N4950 §31.4.4.4] was introduced in C++20 and provides the same functionality as
 `std::thread` with two critical enhancements:
 
-1. **Automatic joining**: The destructor calls `join()` if the thread is still joinable, preventing
+1. **Automatic joining**: The [destructor](/glossary/) calls `join()` if the thread is still joinable, preventing
    accidental detachment or termination.
 2. **Cooperative cancellation**: A `std::stop_token` is automatically created and can be passed to
    the thread"s callable, enabling request-based cancellation.
@@ -355,7 +355,7 @@ non-portable.
 
 ## Thread Arguments and Race Conditions
 
-Arguments to `std::thread` are passed by value (moved or copied) into the new thread's stack. This
+Arguments to `std::thread` are passed by value (moved or copied) into the new thread's [stack](/glossary/). This
 Prevents dangling references to local variables:
 
 ```cpp
@@ -521,7 +521,7 @@ buffers, not stack Allocation.
 
 ## `std::jthread` Constructor Variants
 
-`std::jthread` supports several constructor forms [N4950 §31.4.4.4.1]:
+`std::jthread` supports several [constructor](/glossary/) forms [N4950 §31.4.4.4.1]:
 
 ```cpp
 #include <iostream>
@@ -569,7 +569,7 @@ void constructor_variants() {
    returns 0 (meaning the implementation cannot determine the value). Always handle this case:
    `auto n = std::thread::hardware_concurrency(); if (n == 0) n = 4; /* fallback */`
 
-6. **Thread function exceptions:** If an exception escapes the thread's callable, `std::terminate()`
+6. **Thread function exceptions:** If an [exception](/glossary/) escapes the thread's callable, `std::terminate()`
    is called. Use `std::promise` to transport exceptions to the joining thread, or catch all
    exceptions inside the thread function and store them.
 

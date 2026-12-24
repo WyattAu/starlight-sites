@@ -19,9 +19,9 @@ categories:
 }
 </script>
 
-In C++, the language specification (syntax, keywords, type system) and the Standard Library (headers
+In C++, the language specification ([syntax](/glossary/), keywords, type system) and the Standard Library (headers
 like `<vector>`, `<iostream>`) are distinct entities. While the ISO C++ standard defines the
-_interface_ and _behavior_ of the library, the actual code is provided by a specific **Standard
+_[interface](/glossary/)_ and _behavior_ of the library, the actual code is provided by a specific **Standard
 Library Implementation**.
 
 ## The Major Implementations
@@ -35,7 +35,7 @@ There are three primary implementations of the C++ Standard Library currently in
 - Historically prioritizes extreme ABI stability.
 - Tightly coupled with GCC but usable by Clang.
 - Implements a "Dual ABI" system to support legacy C++ standards alongside modern ones.
-- **License:** GPL v3 with runtime exception.
+- **License:** GPL v3 with [runtime](/glossary/) [exception](/glossary/).
 
 ### 2. Libc++ ( The LLVM C++ Standard Library)
 
@@ -52,7 +52,7 @@ There are three primary implementations of the C++ Standard Library currently in
 
 - **Maintainer:** Microsoft.
 - **Architecture:**
-- Open-source (GitHub) but specifically targeted for Windows and the MSVC compiler.
+- Open-source (GitHub) but specifically targeted for Windows and the MSVC [compiler](/glossary/).
 - Focuses on ABI compatibility within major Visual Studio versions (VS 2015-2022 are binary
   compatible).
 - Heavily utilizes Windows-specific debugging hooks.
@@ -97,17 +97,17 @@ There are three primary implementations of the C++ Standard Library currently in
 ## ABI Architectures and Symbol Mangling
 
 When a C++ program is compiled, high-level types like `std::vector<int>` are mangled into unique
-Symbol names in the binary. The strategy for this mangling differs by implementation, which enforces
-the rule that **all linked object files must share the same standard library implementation.**
+Symbol names in the binary. The [strategy](/glossary/) for this mangling differs by implementation, which enforces
+the rule that **all linked [object](/glossary/) files must share the same standard library implementation.**
 
 ### libstdc++: The Dual ABI Mechanism
 
 In C++11, the standard forbade Copy-On-Write (COW) implementations for `std::string` [N4950
-S23.4.5]. `libstdc++` historically used COW. To update to a Small-String-Optimization (SSO)
+S23.4.5]. `libstdc++` historically used COW. To update to a Small-[String](/glossary/)-Optimization (SSO)
 Compliant string without breaking binaries compiled 10 years ago, GCC introduced the Dual ABI.
 
 - **`std::string` (Legacy):** Mangled as `std::string`. Uses COW.
-- **`std::__cxx11::string` (Modern):** Mangled with an internal namespace tag. Uses SSO.
+- **`std::__cxx11::string` (Modern):** Mangled with an internal [namespace](/glossary/) tag. Uses SSO.
 
 This behavior is controlled by the preprocessor macro `_GLIBCXX_USE_CXX11_ABI`.
 
@@ -152,7 +152,7 @@ Node allocator, changing the layout of `std::list` and `std::list::iterator`.
 
 This change is also governed by `_GLIBCXX_USE_CXX11_ABI`. Code compiled with the old ABI that passes
 `std::list` across a library boundary to code compiled with the new ABI will corrupt the iterator
-State.
+[State](/glossary/).
 
 ### libc++: Inline Namespace Versioning
 
@@ -162,7 +162,7 @@ State.
 - This prevents a binary linked against `libstdc++` from accidentally linking against `libc++`As the
   symbols will not match.
 
-When libc++ needs to break ABI (e.g., changing the internal layout of `std::optional`), it creates a
+When libc++ needs to [break](/glossary/) ABI (e.g., changing the internal layout of `std::optional`), it creates a
 New inline namespace (e.g., `std::__2`) and re-exports symbols there. The `_LIBCPP_ABI_VERSION`
 Macro controls which version is active.
 
@@ -201,7 +201,7 @@ The following require linking against a runtime library:
 | `dynamic_cast``typeid` (RTTI)         | `libstdc++.so`    | `libc++abi.so` | `msvcprt.lib` |
 | `new` / `delete` (operator overloads) | `libstdc++.so`    | `libc++abi.so` | `msvcrt.lib`  |
 | `std::locale``std::cout` (I/O)        | `libstdc++.so`    | `libc++.so`    | `msvcprt.lib` |
-| Thread support (`std::thread`)        | `libstdc++.so`    | `libc++.so`    | `msvcprt.lib` |
+| [Thread](/glossary/) support (`std::thread`)        | `libstdc++.so`    | `libc++.so`    | `msvcprt.lib` |
 | `std::regex`                          | `libstdc++.so`    | `libc++.so`    | `msvcprt.lib` |
 | `std::filesystem`                     | `libstdc++.so`    | `libc++.so`    | `msvcprt.lib` |
 
@@ -262,9 +262,9 @@ The hardening modes are:
 - **Constraint:** ABI Breaking. The linker will explicitly refuse to link object files with
   mismatched IDL levels (`mismatch detected for "_ITERATOR_DEBUG_LEVEL'`).
 
-MSVC's checked iterators work by adding a `_Container_proxy` object to each container. This proxy
+MSVC's checked iterators work by adding a `_Container_proxy` object to each container. This [proxy](/glossary/)
 Maintains a list of all iterators created from the container. When the container is modified, the
-Proxy invalidates all iterators. Accessing an invalidated iterator triggers an assertion failure
+Proxy invalidates all iterators. Accessing an invalidated iterator triggers an [assertion](/glossary/) failure
 with a detailed diagnostic.
 
 ### Checked Iterators Comparison
@@ -718,9 +718,9 @@ Feature implementations. The following table shows feature support status as of 
 
 | Feature                        | libstdc++ | libc++ | MSVC STL |
 | :----------------------------- | :-------- | :----- | :------- |
-| Thread pool (`std::jthread`)   | Yes       | Yes    | Yes      |
+| [Thread pool](/glossary/) (`std::jthread`)   | Yes       | Yes    | Yes      |
 | Latch / Barrier                | Yes       | Yes    | Yes      |
-| Semaphore                      | Yes       | Yes    | Yes      |
+| [Semaphore](/glossary/)                      | Yes       | Yes    | Yes      |
 | `std::atomic_ref`              | Yes       | Yes    | Yes      |
 | `std::atomic<shared_ptr>`      | Yes       | Yes    | Yes      |
 | Stop token (`std::stop_token`) | Yes       | Yes    | Yes      |
@@ -752,7 +752,7 @@ there is a choice (e.g., Clang on Linux), the following criteria apply:
 **Choose MSVC STL when:**
 
 1. Targeting Windows with MSVC as the primary compiler.
-2. Leveraging Visual Studio's Edit and Continue debugging.
+2. Leveraging Visual Studio's Edit and [Continue](/glossary/) debugging.
 3. Using Windows-specific APIs that integrate with MSVC STL (e.g., COM, WinRT).
 
 ### Mixed-Project Considerations
@@ -799,7 +799,7 @@ extern "C" {
    implementation detail. Use `std::string` normally and let the implementation handle optimization.
 7. **Forgetting that `libstdc++` parallel algorithms require `-fopenmp`:** Including
    `<parallel/algorithm>` without linking with `-fopenmp` results in a sequential fallback with no
-   parallelism. The performance difference can be 4-8x on multi-core systems.
+   [parallelism](/glossary/). The performance difference can be 4-8x on multi-core systems.
 
 ## See Also
 
@@ -819,9 +819,9 @@ practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## Worked Examples
 

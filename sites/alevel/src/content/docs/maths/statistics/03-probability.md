@@ -993,7 +993,7 @@ building a personal test matrix.
 
 ## Common Pitfalls
 
-1. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+1. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 2. Dropping negative signs during algebraic manipulation. Substitute back to verify your answer.

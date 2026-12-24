@@ -53,7 +53,7 @@ $$
 E_k = hf - \phi
 $$
 
-Where $\phi = hf_0$ is the work function of the metal.
+Where $\phi = hf_0$ is the [work](/glossary/) function of the metal.
 
 **Example:** The work function of sodium is $2.28 \mathrm{ eV}$. Find the threshold frequency and the
 Maximum kinetic energy of photoelectrons when illuminated by light of frequency
@@ -71,7 +71,7 @@ $$
 
 ### De Broglie Wavelength
 
-All matter has wave-like properties. The de Broglie wavelength of a particle with momentum $p$ is:
+All matter has wave-like properties. The de Broglie wavelength of a particle with [momentum](/glossary/) $p$ is:
 
 $$
 \lambda = \frac{h}{p} = \frac{h}{mv}
@@ -471,7 +471,7 @@ Since $2.90 \mathrm{ eV \gt 2.0 \mathrm{ eV}}$ Photoelectrons are emitted.
 
 **Maximum KE:** $E_k = 2.90 - 2.0 = 0.90 \mathrm{ eV}$
 
-**Photon flux:** Power per unit area divided by energy per photon:
+**Photon flux:** [Power](/glossary/) per unit area divided by energy per photon:
 
 $$
 \mathrm{flux} = \frac{5}{4.64 \times 10^{-19}} = 1.078 \times 10^{19} \mathrm{ photons/m^2\mathrm{/s}}

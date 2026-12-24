@@ -20,7 +20,7 @@ description: "The package provides functions for manipulating UTF-8 encoded stri
 
 ## strings Package
 
-The `strings` package provides functions for manipulating UTF-8 encoded strings. Strings in Go are
+The `strings` [package](/glossary/) provides functions for manipulating UTF-8 encoded strings. Strings in Go are
 immutable byte slices -- all operations return new strings rather than modifying in place.
 
 ### Searching
@@ -70,7 +70,7 @@ strings.Repeat("ab", 3)                           // "ababab"
 
 ### strings.Builder
 
-For efficient string concatenation in loops, use `strings.Builder` instead of repeated `+=`:
+For efficient [string](/glossary/) concatenation in loops, use `strings.Builder` instead of repeated `+=`:
 
 ```go
 var b strings.Builder
@@ -166,7 +166,7 @@ fmt.Println(t.Format("15:04:05"))          // "14:30:00"
 
 ### Duration
 
-`time.Duration` is an `int64` representing nanoseconds. Constants help construct durations:
+`time.Duration` is an `int64` representing nanoseconds. [Constants](/glossary/) help construct durations:
 
 ```go
 d := 2 * time.Hour + 30 * time.Minute   // 2h30m0s
@@ -221,7 +221,7 @@ if stopped {
 }
 ```
 
-If the timer has already fired or been stopped, `Stop()` returns false. Always drain the channel if
+If the timer has already fired or been stopped, `Stop()` returns false. Always drain the [channel](/glossary/) if
 `Stop()` returns false:
 
 ```go
@@ -244,7 +244,7 @@ for i := 0; i < 5; i++ {
 }
 ```
 
-Always stop tickers with `defer ticker.Stop()` to prevent goroutine leaks.
+Always stop tickers with `defer ticker.Stop()` to prevent [goroutine](/glossary/) leaks.
 
 ### time.After and time.AfterFunc
 
@@ -291,7 +291,7 @@ t1.Equal(t2)  // true
 
 ## Intuition
 
-**Strings are just byte sequences with UTF-8 encoding:** Think of a Go string as an immutable array of bytes that happens to be encoded in UTF-8. The `strings` package gives you tools to manipulate these bytes, searching, splitting, trimming, and converting case. Time handling is about parsing and formatting these byte representations of dates and times.
+**Strings are just byte sequences with UTF-8 encoding:** Think of a Go string as an immutable [array](/glossary/) of bytes that happens to be encoded in UTF-8. The `strings` package gives you tools to manipulate these bytes, searching, splitting, trimming, and converting case. Time handling is about parsing and formatting these byte representations of dates and times.
 
 **Why it matters:** String manipulation is fundamental to data processing, parsing, and formatting. Understanding Go's string handling (UTF-8 aware, immutable) prevents bugs like assuming strings are arrays of characters. Time handling is essential for logging, scheduling, and data processing.
 
@@ -303,7 +303,7 @@ t1.Equal(t2)  // true
    `strings.Builder` for repeated concatenation.
 
 2. **Not checking strconv errors.** `Atoi` and `ParseInt` return errors for invalid input. Ignoring
-   the error yields a zero value, which can silently corrupt data.
+   the error yields a [zero value](/glossary/), which can silently corrupt data.
 
 3. **Using the wrong layout string for time.Parse.** The layout must use the reference date
    `2006-01-02 15:04:05`. Using other values (e.g., `2015-01-02`) causes incorrect parsing.

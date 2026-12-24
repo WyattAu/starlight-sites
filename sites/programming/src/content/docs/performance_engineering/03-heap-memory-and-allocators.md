@@ -13,26 +13,26 @@ description: "What malloc and free actually do -- bins, arenas, fragmentation --
 }
 </script>
 
-**The Defect.** Programmers treat allocation as free because the syntax is
-free: `new`, `malloc`, `vec![]` all read like variable declarations. Each one
-is a function call into a subsystem that must find a suitably sized hole,
+**The Defect.** Programmers treat allocation as free because the [syntax](/glossary/) is
+free: `new`, `malloc`, `vec![]` all read like [variable](/glossary/) declarations. Each one
+is a [function](/glossary/) call into a subsystem that must find a suitably sized hole,
 update its bookkeeping, and remember enough to undo it later -- tens to
 hundreds of nanoseconds per call, with a second bill at deallocation time. On
 a hot path that allocates per request, per message, or per token, the
 allocator quietly becomes one of the largest line items in the profile, and
-it never appears in the source as anything but ordinary object creation.
+it never appears in the source as anything but ordinary [object](/glossary/) creation.
 
-**The One-Line Reveal.** Stack allocation is one arithmetic instruction;
-heap allocation is a search problem -- and every search problem you can move
+**The One-Line Reveal.** [Stack](/glossary/) allocation is one arithmetic instruction;
+[heap](/glossary/) allocation is a search problem -- and every search problem you can move
 off the hot path is latency you get back.
 
 **History.** Doug Lea's malloc (dlmalloc, 1987+) established the free-list
 design every modern allocator still recognises. Wolfram Gloger added
-arenas for multi-thread scaling; Jason Evans built jemalloc (2006) around
+arenas for multi-[thread](/glossary/) scaling; Jason Evans built jemalloc (2006) around
 explicit size classes and per-thread caches, and Google's tcmalloc and
 Microsoft's mimalloc pushed the same thread-cache idea further. The default
 allocator on Linux, glibc's ptmalloc, is a descendant of that lineage -- good
-enough for most programs, and replaceable through a stable interface when
+enough for most programs, and replaceable through a stable [interface](/glossary/) when
 your workload is not most programs.
 
 ## 1. Stack versus heap: the mechanics
@@ -43,7 +43,7 @@ size from the stack pointer register -- one instruction, often fused into the
 function prologue. Deallocation is the inverse add at function exit. There is
 no search: the frame's address was determined the moment the frame was
 entered, its lifetime is bracketed by the call, and its memory is reclaimed
-wholesale, in constant time, with zero bookkeeping. The stack is also cache
+wholesale, in [constant](/glossary/) time, with zero bookkeeping. The stack is also cache
 hot by construction: it is touched constantly, so its top pages almost always
 reside in L1, and each frame reuses the same physical memory the last call at
 that depth used.
@@ -52,18 +52,18 @@ The heap is the opposite contract: allocate at an arbitrary time, free at an
 arbitrary later time, in any order. That freedom costs a manager. The
 allocator maintains a ledger of which regions are live and which are free,
 answers "where can I put $n$ bytes?" by searching that ledger, and updates it
-on every allocation and every free. Even the cheapest path -- a size-class
+on every allocation and every free. Even the cheapest path -- a size-[class](/glossary/)
 hit in a per-thread cache -- is several instructions of bookkeeping plus a
 cache line of allocator metadata that would not otherwise be touched. The
-expensive paths involve a lock, a bin search, or a system call
+expensive paths involve a [lock](/glossary/), a bin search, or a system call
 (`brk`/`mmap` to get more memory from the kernel, which is orders of
 magnitude slower again).
 
-The practical rule falls out directly: values whose lifetime matches a scope
+The practical rule falls out directly: values whose lifetime matches a [scope](/glossary/)
 belong on the stack, and heap allocation should be reserved for values that
 outlive the scope, change size, or are too large to be safe on the stack
 (the default stack is typically 1 to 8 MiB; a careless
-`[[0u8; 8_388_608]]` on a worker thread ends the process). Every heap
+`[[0u8; 8_388_608]]` on a worker thread ends the [process](/glossary/)). Every heap
 allocation you can hoist to the stack is a search you delete.
 
 ## 2. What malloc and free actually do
@@ -76,7 +76,7 @@ kept in **bins** per class. A small allocation is typically:
 1. Round the request up to a size class.
 2. Check the thread-local cache for a free block of that class (lock-free on
    modern allocators; ptmalloc takes an arena lock here).
-3. Pop a block, write the class and size into the block's header, return.
+3. Pop a block, write the class and size into the block's header, [return](/glossary/).
 
 The header is why "I asked for 24 bytes" never costs 24 bytes: rounding plus
 overhead commonly bills 32, 48, or 64. `free` is the mirror image -- identify
@@ -100,7 +100,7 @@ allocations can be *cheaper per byte* than modest ones.
 **Frequent small allocations.** The per-object `new` is the classic tax: a
 parser allocating a 24-byte AST node per token pays the size-class round-up,
 the cache lookup, the header write, the eventual free, and the metadata
-cache misses -- all multiplied by token count. The allocator's own state
+cache misses -- all multiplied by token count. The allocator's own [state](/glossary/)
 grows with the churn, and the deallocation side is the one people forget:
 `free` costs roughly as much as `malloc`, so "allocation-heavy" really means
 "malloc-and-free-heavy".
@@ -108,7 +108,7 @@ grows with the churn, and the deallocation side is the one people forget:
 **Reallocation growth.** A `Vec`/`std::vector` grown by repeated `push`
 doubles capacity as it fills: the $n$-th growth allocates a new block, copies
 every element, and frees the old one. The doubling makes the amortised cost
-$O(1)$ per push, which is why the policy exists, but a loop that pushes a
+$O(1)$ per push, which is why the policy exists, but a [loop](/glossary/) that pushes a
 million elements performs about twenty full copies of ever-larger buffers,
 and each abandoned block fragments the heap a little. Grown by ones instead
 of doubling (some resizable containers in other languages do this), the same
@@ -195,7 +195,7 @@ nothing observable.
 - **aperture-vault** (`~/dev/src/github.com/WyattAu/aperture-vault/crates/cas/src/lib.rs`)
   reserves for a different shape: a hex encoder starts from
   `String::with_capacity(Self::LENGTH * 2)` because the output length is a
-  pure function of the input -- the case where with_capacity is not an
+  [pure function](/glossary/) of the input -- the case where with_capacity is not an
   estimate but an exact bill.
 - **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/crates/clawdius-core/src/llm/cache.rs`)
   shows the cost side of reuse: every cache hit returns `entry.response.clone()`,

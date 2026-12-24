@@ -968,7 +968,7 @@ $$
 \frac{gx^2}{2u^2}\tan^2\theta - x\tan\theta + \frac{gx^2}{2u^2} + y = 0
 $$
 
-For a real angle to exist, the discriminant must be $\geq 0$:
+For a real angle to exist, the [discriminant](/glossary/) must be $\geq 0$:
 
 $$
 x^2 - 4 \cdot \frac{gx^2}{2u^2}\!\left(\frac{gx^2}{2u^2} + y\right) \geq 0
@@ -1114,7 +1114,7 @@ Both topics involve resolving forces and using Newton's second law in 2D. See
 
 ### 11.2 Projectile equations and calculus
 
-The trajectory equation is derived by eliminating the parameter $t$ from the parametric equations, a
+The trajectory equation is derived by eliminating the parameter $t$ from the [parametric equations](/glossary/), a
 standard calculus technique. See
 [Further Calculus](/further-maths/pure-mathematics/further-calculus/).
 

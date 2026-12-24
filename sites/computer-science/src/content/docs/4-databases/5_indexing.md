@@ -19,7 +19,7 @@ description: "A balanced search tree where each internal node has between Compre
 
 ### 5.1 B-Trees and B+ Trees
 
-**B-Tree of order $m$.** A balanced search tree where each internal node has between
+**B-[Tree](/glossary/) of order $m$.** A balanced search tree where each internal [node](/glossary/) has between
 $\lceil m/2
 \rceil$ and $M$ children. All leaves are at the same depth.
 
@@ -32,7 +32,7 @@ Properties:
 
 **Operations:**
 
-- **Search:** $O(\log_m n)$. At each node, binary search the keys and follow the appropriate child
+- **Search:** $O(\log_m n)$. At each node, [binary search](/glossary/) the keys and follow the appropriate child
   pointer.
 - **Insert:** Find the correct leaf. If the leaf has room, insert. If full, **split** the leaf and
   propagate the median key up. May cascade splits to the root.
@@ -43,7 +43,7 @@ Properties:
 **B+ Tree.** Variant where:
 
 - All data records are stored only in leaf nodes (internal nodes store only keys for routing).
-- Leaf nodes are linked in a linked list for efficient range queries.
+- Leaf nodes are linked in a [linked list](/glossary/) for efficient range queries.
 
 This makes B+ trees the standard for database indexing. The linked leaf list allows range scans in
 $O(\log_m n + k)$ where $k$ is the number of records in the range.
@@ -152,10 +152,10 @@ me retrace. The point is that deletion can trigger cascading merges up the tree.
 
 ### 5.2 Hash Indexes
 
-**Static hashing.** A hash function $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
+**Static hashing.** A [hash function](/glossary/) $h : K \to {0, \ldots, B - 1}$ maps keys to $B$ buckets.
 Average lookup: $O(1)$ under uniform hashing. No support for range queries.
 
-**Collision handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
+**[Collision](/glossary/) handling.** When two keys hash to the same bucket, the DBMS must resolve the collision:
 
 1. **Separate chaining:** Each bucket contains a linked list of entries. Lookup requires traversing
    the chain. Average chain length under uniform hashing is $n / B$.
@@ -183,9 +183,9 @@ split. Simpler than extendible hashing but may have slightly higher overflow pro
 
 <div class="table-wrap">
 
-| Property      | B+ Tree                 | Hash Index               |
+| Property      | B+ Tree                 | Hash [Index](/glossary/)               |
 | ------------- | ----------------------- | ------------------------ |
-| Point query   | $O(\log_m n)$           | $O(1)$ average           |
+| Point [query](/glossary/)   | $O(\log_m n)$           | $O(1)$ average           |
 | Range query   | $O(\log_m n + k)$       | Not supported            |
 | Insert/Delete | $O(\log_m n)$           | $O(1)$ average           |
 | Space         | Nodes may be half-empty | May have overflow chains |
@@ -237,11 +237,11 @@ buffer Pool has $B$ pages and each disk page access costs one I/O.
 
 Where $f$ is the fanout (average number of children per internal node).
 
-**Join cost estimation (from Section 7):**
+**[Join](/glossary/) cost estimation (from Section 7):**
 
 <div class="table-wrap">
 
-| Algorithm         | Cost                                                      |
+| [Algorithm](/glossary/)         | Cost                                                      |
 | ----------------- | --------------------------------------------------------- |
 | Block nested-loop | $n_R + \lceil n_R/(B-2)\rceil \cdot n_S$                  |
 | Sort-merge        | $2n_R \log_{B-1}(n_R) + 2n_S \log_{B-1}(n_S) + n_R + n_S$ |

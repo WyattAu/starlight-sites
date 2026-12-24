@@ -11,13 +11,13 @@ tags:
 
 ## Overview
 
-The hazard perception test shows 14 video clips of everyday driving scenes. You need to score 44 out of 75 (59%) to pass.
+The [hazard perception test](/glossary/) shows 14 [video clips](/glossary/) of everyday driving scenes. You need to score 44 out of 75 (59%) to pass.
 
 ## How It Works
 
 ### Scoring System
 
-- **5 points**: Spotting a developing hazard early
+- **5 points**: Spotting a [developing hazard](/glossary/) early
 - **4 points**: Spotting a developing hazard slightly later
 - **3 points**: Spotting a developing hazard at a moderate time
 - **2 points**: Spotting a developing hazard late
@@ -58,14 +58,14 @@ A developing hazard is something that:
 
 ### Clip 1: Pedestrian Crossing
 
-**Scenario**: You're driving on a residential street. A pedestrian is waiting at a crossing.
+**Scenario**: You're driving on a residential street. A [pedestrian](/glossary/) is waiting at a crossing.
 **Developing Hazard**: The pedestrian steps onto the crossing as you approach.
 **Action**: Reduce speed and be prepared to stop.
 **Score**: 5 points (early detection)
 
 ### Clip 2: Cyclist Ahead
 
-**Scenario**: You're following a cyclist on a country road.
+**Scenario**: You're following a [cyclist](/glossary/) on a country road.
 **Developing Hazard**: The cyclist indicates right and moves to the center of the lane.
 **Action**: Slow down and wait for a safe opportunity to pass.
 **Score**: 4 points (good detection)
@@ -79,7 +79,7 @@ A developing hazard is something that:
 
 ## Tips for Success
 
-1. **Click when you see a potential hazard** - Don't wait for it to develop
+1. **Click when you see a [potential hazard](/glossary/)** - Don't wait for it to develop
 2. **Click multiple times** - If the hazard develops over time
 3. **Watch the whole clip** - Hazards can appear at any time
 4. **Practice with official DVSA clips** - They show the expected timing

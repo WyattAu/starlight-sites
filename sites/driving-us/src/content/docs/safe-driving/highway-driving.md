@@ -82,7 +82,7 @@ and techniques is essential for safe travel on interstates and freeways.
 - Use the left lane only for passing
 - Signal all lane changes and exits
 - Keep to the right except to pass
-- Watch for merging traffic
+- Watch for [merging](/glossary/) traffic
 
 ## Emergency Situations
 

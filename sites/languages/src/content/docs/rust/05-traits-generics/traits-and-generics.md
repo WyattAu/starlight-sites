@@ -299,7 +299,7 @@ fn main() {
 ```
 
 The downside: monomorphization increases binary size (code bloat) because each type specialization
-Produces a separate copy of the function. In practice, this is rarely a problem because LLVM can
+Produces a separate copy of the function. In practice, this is rarely a problem because [LLVM](/glossary/) can
 Merge identical machine code after optimization. When code bloat is a concern (e.g., in embedded
 Systems), use dynamic dispatch via `dyn Trait` to share a single implementation.
 
@@ -489,7 +489,7 @@ Marker traits have no methods, they exist purely as compile-time markers of capa
 
 ### `Send`
 
-A type is `Send` if it is safe to transfer ownership to another thread. Most types are `Send` by
+A type is `Send` if it is safe to transfer [ownership](/glossary/) to another thread. Most types are `Send` by
 Default. Types containing raw pointers, `Rc`Or non-thread-safe interior mutability are not `Send`.
 
 ### `Sync`

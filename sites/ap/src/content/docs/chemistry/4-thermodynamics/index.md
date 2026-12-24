@@ -5,7 +5,7 @@ description: "This section covers thermodynamics concepts, definitions, and appl
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Thermodynamics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and bonding to reaction kinetics and [equilibrium](/glossary/). If Thermodynamics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Thermodynamics
 
@@ -18,7 +18,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

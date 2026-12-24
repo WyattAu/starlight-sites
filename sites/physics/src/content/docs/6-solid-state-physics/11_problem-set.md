@@ -51,14 +51,14 @@ nearest-neighbour Spring constant $K_1$ and next-nearest-neighbour spring consta
 the maximum Frequency increases relative to the nearest-neighbour-only case.
 
 **Problem 11.** The Debye temperature of diamond is $\Theta_D = 2230$ K. Calculate the lattice
-specific Heat at $T = 100$ K and $T = 500$ K. At what temperature does the Debye $T^3$ law give a 1%
+specific [Heat](/glossary/) at $T = 100$ K and $T = 500$ K. At what temperature does the Debye $T^3$ law give a 1%
 Accurate approximation?
 
 **Problem 12.** Compare the Einstein and Debye predictions for $C_V/C_{\mathrm{Dulong}--Petit}$ as a
 Function of $T/\Theta$ at $T/\Theta = 0.1$, $0.5$ And $1.0$.
 
 **Problem 13.** Sodium has $n = 2.65 \times 10^{28}\ \mathrm{m}^{-3}$ conduction electrons.
-Calculate The Fermi energy, Fermi wave vector, Fermi velocity, and Fermi temperature.
+Calculate The Fermi energy, Fermi wave vector, Fermi [velocity](/glossary/), and Fermi temperature.
 
 **Problem 14.** Using the tight-binding model for a 1D chain with nearest-neighbour hopping $t$: (a)
 find the effective mass at the band bottom and band top, and (b) calculate the density of states
@@ -124,9 +124,9 @@ field $B$, the Hall conductivity $\sigma_{xy}$ exhibits plateaus at integer mult
 Derive the condition for Landau level filling $\nu = n h/(eB)$ and show that when the Fermi level
 lies between Landau levels, dissipationless transport occurs.
 
-**Problem 23.** Calculate the electron mobility $\mu = e\tau/m^*$ in Si at 300 K given the momentum
+**Problem 23.** Calculate the electron mobility $\mu = e\tau/m^*$ in Si at 300 K given the [momentum](/glossary/)
 relaxation time $\tau \approx 10^{-13}$ s and the effective mass $m^* \approx 0.26 m_e$. Estimate the
-drift velocity in an electric field of $10^5$ V/m. Compare with the saturation velocity in Si
+drift velocity in an [electric field](/glossary/) of $10^5$ V/m. Compare with the saturation velocity in Si
 ($v_{\text{sat}} \approx 10^5$ m/s).
 
 <details>

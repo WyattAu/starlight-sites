@@ -21,9 +21,9 @@ description: "Eigenvalues and eigenvectors: the characteristic polynomial, diago
 
 Attempt these from memory *before* reading.
 
-- Define an eigenvalue and an eigenvector.
+- Define an [eigenvalue](/glossary/) and an [eigenvector](/glossary/).
 - How do you find them? Write the equation whose roots they are.
-- What does it mean for a matrix to be diagonalisable, and what is the
+- What does it [mean](/glossary/) for a [matrix](/glossary/) to be diagonalisable, and what is the
   condition?
 - State the Cayley-Hamilton theorem.
 - What does the spectral theorem guarantee for a real symmetric matrix, and why
@@ -35,16 +35,16 @@ eigenvectors, not eigenvalues.
 
 ## Motivation: eigenvectors are the directions the map does not rotate
 
-A linear map mixes coordinates. Almost every vector you feed in comes out
+A linear map mixes coordinates. Almost every [vector](/glossary/) you feed in comes out
 pointing somewhere unrelated. The eigenvectors are the exceptions: they come
 out pointing along themselves, changed only in length.
 
 That is the whole idea, and everything else follows from wanting to exploit it.
-If a basis of eigenvectors exists, then in that basis the map does nothing but
+If a [basis](/glossary/) of eigenvectors exists, then in that basis the map does nothing but
 scale each coordinate independently -- which is what diagonalisation *is*. A
 hard coupled problem becomes $n$ easy uncoupled ones.
 
-**The characteristic polynomial is where the eigenvalues hide.** An
+**The characteristic [polynomial](/glossary/) is where the eigenvalues hide.** An
 eigenvector satisfies $(A - \lambda I)v = 0$ with $v \neq 0$, which is possible
 only when $A - \lambda I$ is singular, so
 
@@ -52,7 +52,7 @@ $$
 \det(A - \lambda I) = 0 .
 $$
 
-That determinant is a polynomial of degree $n$, so an $n \times n$ matrix has
+That [determinant](/glossary/) is a polynomial of degree $n$, so an $n \times n$ matrix has
 $n$ eigenvalues counted with multiplicity -- over $\mathbb{C}$, always. Over
 $\mathbb{R}$ it may have none at all, and a rotation is the standard example.
 
@@ -161,7 +161,7 @@ $$
 J_i = \begin{pmatrix} \lambda_i & 1 & & \\ & \lambda_i & \ddots & \\ & & \ddots & 1 \\ & & & \lambda_i \end{pmatrix}
 $$
 
-The Jordan form is unique up to permutation of the blocks.
+The Jordan form is unique up to [permutation](/glossary/) of the blocks.
 
 _Intuition._ Each Jordan block corresponds to one eigenvalue. The size of the block equals the
 Number of steps in the chain
@@ -180,7 +180,7 @@ $$
 The characteristic polynomial is $\det(A - \lambda I) = (3 - \lambda)^2$ So $\lambda = 3$ is the Only
 eigenvalue with algebraic multiplicity 2.
 
-$A - 3I = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ Which has rank 1, so the geometric
+$A - 3I = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ Which has [rank](/glossary/) 1, so the geometric
 Multiplicity is $\dim(\ker(A - 3I)) = 2 - 1 = 1$.
 
 Since the geometric multiplicity (1) is less than the algebraic multiplicity (2), $A$ is not
@@ -297,7 +297,7 @@ $\blacksquare$
 
 ### 5.7a Intuition: What Do Eigenvalues and Eigenvectors Mean?
 
-An eigenvector of a linear transformation $A$ is a direction that is preserved by $A$: applying $A$
+An eigenvector of a [linear transformation](/glossary/) $A$ is a direction that is preserved by $A$: applying $A$
 to an eigenvector only stretches or compresses it, without rotating it. The eigenvalue $\lambda$
 measures how much the eigenvector is stretched: if $\lambda > 1$, the eigenvector is elongated; if
 $0 < \lambda < 1$, it is compressed; if $\lambda < 0$, it is reflected and then scaled.
@@ -346,7 +346,7 @@ $$
 A - 2I = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix} \to \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}
 $$
 
-Free variable: $x_1 = t$. Eigenvector: $\mathbf{v}_1 = (1, 0, 0)^T$.
+Free [variable](/glossary/): $x_1 = t$. Eigenvector: $\mathbf{v}_1 = (1, 0, 0)^T$.
 
 For $\lambda_2 = 3$: Solve $(A - 3I)\mathbf{v} = \mathbf{0}$.
 

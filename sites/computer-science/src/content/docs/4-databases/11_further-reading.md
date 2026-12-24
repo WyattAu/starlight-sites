@@ -24,15 +24,15 @@ description: "- Silberschatz, Korth, Sudarshan: _Database System Concepts_ (7th 
 
 ## Intuition
 
-Database systems are built on a tension between correctness and speed. Transactions are the promise that your money will not vanish mid-transfer, ACID properties guarantee that. Indexes are like the index at the back of a textbook, they let you find a topic without reading every page, but they take up space and slow down updates. Normalisation is the art of organising data so that each fact is stored in exactly one place, preventing the chaos of contradictory copies. Query optimisation is the database's way of finding the fastest route through a maze of joins and filters, like a GPS that recalculates when traffic changes.
+Database systems are built on a tension between correctness and speed. Transactions are the promise that your money will not vanish mid-transfer, [ACID properties](/glossary/) guarantee that. Indexes are like the [index](/glossary/) at the back of a textbook, they let you find a topic without reading every page, but they take up space and slow down updates. Normalisation is the art of organising data so that each fact is stored in exactly one place, preventing the chaos of contradictory copies. [Query](/glossary/) optimisation is the database's way of finding the fastest route through a maze of joins and filters, like a GPS that recalculates when traffic changes.
 
 ## Common Pitfalls
 
 - **Confusing 2NF and 3NF.** 2NF removes partial dependencies; 3NF removes transitive dependencies.
   **Fix:** A relation in 3NF is also in 2NF; check for non-prime attributes depending on other
   non-prime attributes.
-- **Wrong isolation level.** Read uncommitted: dirty reads possible. Serializable: no anomalies but
-  lowest concurrency. **Fix:** Balance consistency and performance; most applications use Read
+- **Wrong [isolation](/glossary/) level.** Read uncommitted: dirty reads possible. Serializable: no anomalies but
+  lowest concurrency. **Fix:** Balance [consistency](/glossary/) and performance; most applications use Read
   Committed or Repeatable Read.
 - **Confusing the CAP theorem trade-offs.** A distributed system can guarantee at most 2 of:
   Consistency, Availability, Partition tolerance. **Fix:** Network partitions are inevitable; choose
@@ -41,7 +41,7 @@ Database systems are built on a tension between correctness and speed. Transacti
   protections. Snapshot isolation prevents dirty reads and non-repeatable reads but allows
   write skew.
 - **Denormalising without understanding the read/write ratio.** Denormalisation improves read
-  performance at the cost of write complexity. **Fix:** Profile the workload first; normalise by
+  performance at the cost of write [complexity](/glossary/). **Fix:** Profile the workload first; normalise by
   default, denormalise only when read-heavy.
 
 ## Worked Examples
@@ -92,12 +92,12 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 
 - Normalisation: 1NF (atomic), 2NF (no partial dependencies), 3NF (no transitive dependencies),
   BCNF.
-- ACID properties: Atomicity, Consistency, Isolation, Durability.
+- ACID properties: [Atomicity](/glossary/), Consistency, Isolation, Durability.
 - SQL: DDL (CREATE, ALTER, DROP), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE).
 - CAP theorem: distributed systems trade off consistency, availability, and partition tolerance.
 - Indexing: B+ trees for range queries, hash indexes for equality lookups, bitmap indexes for
   low-cardinality columns.
-- Query optimisation: cost-based selection of join algorithms (nested-loop, sort-merge, hash),
+- Query optimisation: cost-based selection of [join](/glossary/) algorithms (nested-loop, sort-merge, hash),
   predicate pushdown, and query plan caching.
 
 ### Academic Papers and Surveys
@@ -110,7 +110,7 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
   Processing", survey of shared-nothing, shared-memory, and shared-disk architectures.
 - Abiteboul, Hull, Vianu: _Foundations of Databases_, rigorous treatment of database theory,
   query languages, and complexity.
-- Gray _et al._: "Transaction Processing: Concepts and Techniques", encyclopedic reference
+- Gray _et al._: "[Transaction](/glossary/) Processing: Concepts and Techniques", encyclopedic reference
   on transaction processing, recovery, and concurrency control.
 
 ### Online Resources
@@ -178,7 +178,7 @@ snapshot but may still see phantoms (rows appearing/disappearing in range querie
 - **Distributed Databases:** Özsu, Valduriez: _Principles of Distributed Database Systems_,
   standard reference for distributed query processing and transaction management.
 - **Performance Tuning:** Tow: _SQL Tuning_, practical guide to indexing strategies, query plan
-  analysis, and schema design for performance.
+  analysis, and [schema](/glossary/) design for performance.
 - **NoSQL:** Sadalage, Fowler: _NoSQL Distilled_, overview of when to use document, graph, column,
   and key-value stores over relational databases.
 

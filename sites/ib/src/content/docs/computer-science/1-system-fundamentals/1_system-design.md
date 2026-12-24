@@ -654,7 +654,7 @@ Attacker to manipulate query logic. Example: `user_input` = `" OR '1'='1` in
 
 ### Overview
 
-The IA is worth 30% of your final IB Computer Science grade. You must develop a computing solution
+The IA is worth 30% of your final IB [Computer Science](/glossary/) grade. You must develop a computing solution
 for a specified client, documented through five assessment criteria.
 
 ### Criterion A: Planning (6 marks)

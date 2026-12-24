@@ -235,7 +235,7 @@ Characteristics. This has tuning implications:
 ### Base Clock vs. Boost Clock
 
 - **Base Clock:** The guaranteed minimum frequency all cores can sustain simultaneously at the TDP
-  power limit. For a Core i7-13700K, this is 3.4 GHz (P-cores).
+  [power limit](/glossary/). For a Core i7-13700K, this is 3.4 GHz (P-cores).
 - **Boost Clock:** The maximum single-core frequency under favorable thermal and power conditions.
   For the same CPU, this is 5.4 GHz.
 - **All-Core Boost:** The maximum frequency all P-cores can sustain simultaneously. This is lower
@@ -245,7 +245,7 @@ The actual frequency at any given moment depends on:
 
 1. Active core count (fewer cores = higher per-core boost)
 2. Current power draw vs. PL1/PL2 limits
-3. Current temperature vs. Thermal throttling threshold
+3. Current temperature vs. [Thermal throttling](/glossary/) threshold
 4. Current workload type (AVX-512 heavy loads get lower boost on some Intel SKUs)
 
 ### P-States (Performance States)
@@ -694,7 +694,7 @@ sudo cpupower frequency-set -g performance
 
 CPU fundamentals are like understanding the engine of a car. Clock speed is how fast the engine spins, core count is how many cylinders it has, and cache is the size of the fuel tank. A bigger engine is not always better if the fuel economy is terrible.
 
-Overclocking is like revving the engine higher than the manufacturer intended. It produces more power, but it also generates more heat and uses more fuel. The key is finding the sweet spot where you get the extra performance without cooking the engine.
+[Overclocking](/glossary/) is like revving the engine higher than the manufacturer intended. It produces more power, but it also generates more heat and uses more fuel. The key is finding the sweet spot where you get the extra performance without cooking the engine.
 
 ## Common Pitfalls
 
@@ -735,7 +735,7 @@ the actual average frequency over a period, not the instantaneous value reported
 
 ### Confusing TDP with Actual Power Draw
 
-TDP (Thermal Design Power) is a marketing metric, not a power consumption limit. An Intel CPU with a
+[TDP (Thermal Design Power)](/glossary/) is a marketing metric, not a power consumption limit. An Intel CPU with a
 125 W TDP can draw 200–250 W during multi-core boost (PL2 window). Always monitor actual Power draw
 with `turbostat`, `RAPL` or HWiNFO64 rather than relying on TDP specifications.
 
@@ -867,7 +867,7 @@ Big.LITTLE-style heterogeneous core layouts.
 
 ## AMD Precision Boost Overdrive 2
 
-AMD's PBO2 (also called Curve Optimizer) allows per-core undervolting/overvolting by applying a
+AMD's PBO2 (also called [Curve Optimizer](/glossary/)) allows per-core [undervolting](/glossary/)/overvolting by applying a
 Global offset to the CPU's stock voltage-frequency curve. Unlike traditional undervolting which
 Shifts the entire curve, PBO2 can apply different offsets to individual cores based on their silicon
 Quality (binning).
@@ -1012,9 +1012,9 @@ cat /sys/devices/system/cpu/cpu*/cpufreq/scaling_max_freq | \
 
 On Intel K-series (via BIOS or Intel XTU):
 
-1. Set all-core multiplier to your desired base overclock.
+1. Set all-core [multiplier](/glossary/) to your desired base overclock.
 2. Test each core individually at +2, +3, +4 bins above the all-core setting.
-3. Apply per-core positive offsets only to cores that pass 1-hour stability testing at the higher
+3. Apply per-core positive offsets only to cores that pass 1-hour [stability testing](/glossary/) at the higher
    multiplier.
 4. Pin latency-sensitive processes to the best cores.
 
@@ -1075,7 +1075,7 @@ Points:
 - **Single-core score** correlates directly with max turbo frequency and IPC. If your single-core
   score is below expected values for your CPU model, check that turbo boost is working and that
   thermal throttling is not occurring.
-- **Multi-core score** should scale roughly linearly with core count, minus a degradation factor (
+- **Multi-core score** should scale roughly linearly with core count, minus a [degradation](/glossary/) factor (
   10-25%) due to shared cache contention, memory bandwidth saturation, and thermal limits.
 - **Multi-core ratio** (MT/ST) indicates scaling efficiency. A ratio below `cores * 0.75` suggests
   memory bandwidth or thermal throttling issues.
@@ -1311,7 +1311,7 @@ Tight settings:
 
 | Timing | Description                                                                                                                  |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| tRFC   | Refresh Cycle Time, time to complete a full DRAM refresh. Very long on DDR5 (500+ cycles) and often the biggest bottleneck. |
+| [tRFC](/glossary/)   | Refresh Cycle Time, time to complete a full DRAM refresh. Very long on DDR5 (500+ cycles) and often the biggest bottleneck. |
 | tREFI  | Refresh Interval, time between refresh cycles. Higher = better performance but riskier.                                     |
 | tRDWR  | Read to Write turnaround, bus turnaround time when switching from reads to writes.                                          |
 | tWRRD  | Write to Read turnaround, bus turnaround time when switching from writes to reads.                                          |
@@ -1348,7 +1348,7 @@ Or more detailed:
 
 ### XMP (Intel Extreme Memory Profile)
 
-XMP is an Intel-developed standard for storing pre-validated overclocking profiles in the SPD
+XMP is an Intel-developed standard for storing pre-validated [overclocking](/glossary/) profiles in the SPD
 (Serial Presence Detect) EEPROM on the DIMM. When you enable XMP in BIOS, the motherboard reads the
 Profile and applies the specified frequency, timings, and voltages.
 
@@ -1388,7 +1388,7 @@ Real-world stability depends on:
 
 1. **Motherboard memory routing quality**. Trace length matching, impedance control, and layer
    stackup vary between boards.
-2. **CPU memory controller quality**. The silicon lottery applies to the memory controller too.
+2. **CPU memory controller quality**. The [silicon lottery](/glossary/) applies to the memory controller too.
    Some CPUs can drive high-speed memory with two DIMMs populated; others cannot.
 3. **DIMM population**. Two DIMMs is harder than one; four DIMMs is harder still. The memory
    controller must drive twice or four times the electrical load.
@@ -1570,7 +1570,7 @@ Operation less penalizing.
    cycles). These have a measurable impact with relatively low risk.
 
 5. **Tertiary timings (advanced).** Reduce tRFC (this is the biggest tertiary timing on DDR5) and
-   increase tREFI. These require extended stability testing.
+   increase tREFI. These require extended [stability testing](/glossary/).
 
 6. **Increase frequency (optional).** If timings are tight, try increasing frequency by 200 MT/s.
    You may need to relax timings slightly to compensate.
@@ -1607,7 +1607,7 @@ DIMMs.
 | MemTest86 (bootable)         | 4+ passes      | Basic memory errors, cell-level faults   |
 | TestMem5 with Anta777 config | 30–60 min      | Timing instability, marginal errors      |
 | Karhu RAM Test               | 3–4 cycles     | Comprehensive, catches edge cases (paid) |
-| y-cruncher (Pi computation)  | 15–30 min      | Real-world instability under load        |
+| [y-cruncher](/glossary/) (Pi computation)  | 15–30 min      | Real-world instability under load        |
 | HCI MemTest                  | 200%+ coverage | Memory controller stress under Windows   |
 
 </div>
@@ -1850,11 +1850,11 @@ At DDR5 speeds (4800+ MT/s), the signal degrades significantly over the PCB trac
 A Decision Feedback Equalizer (DFE) in the memory controller and on the DIMM to compensate for
 Inter-symbol interference (ISI):
 
-- **Transmit DFE (TX DFE):** On the memory controller side, compensates for signal degradation on
+- **Transmit DFE (TX DFE):** On the memory controller side, compensates for signal [degradation](/glossary/) on
   the write path.
 - **Receive DFE (RX DFE):** On the DIMM side, compensates for signal degradation on the read path.
 
-DFE training occurs during system boot (JEDEC training sequence) and can be a source of
+DFE [training](/glossary/) occurs during system boot (JEDEC training sequence) and can be a source of
 Compatibility issues, some CPU/memory combinations fail DFE training at high speeds.
 
 ### Training and Calibration Sequence
@@ -2452,8 +2452,8 @@ Base and boost clocks.
 NVIDIA's GPU Boost (version 3.0 and later on Maxwell+) is an autonomous frequency scaling algorithm
 that continuously adjusts the GPU clock speed based on:
 
-1. **Power consumption**. Current draw vs. The configured power limit
-2. **Temperature**. Current temperature vs. The thermal throttling threshold
+1. **Power consumption**. Current draw vs. The configured [power limit](/glossary/)
+2. **Temperature**. Current temperature vs. The [thermal throttling](/glossary/) threshold
 3. **Voltage**. Current voltage vs. The maximum allowed voltage
 4. **Software limits**. Any application-specific clock limits
 
@@ -2478,7 +2478,7 @@ NVIDIA GPUs operate along a voltage/frequency (V/F) curve. Each frequency point 
 Voltage required for stability. The GPU Boost algorithm selects the highest frequency point where
 the current conditions (temperature, power, voltage) allow operation.
 
-The V/F curve is non-linear, higher frequencies require disproportionately more voltage. This is
+The [V/F curve](/glossary/) is non-linear, higher frequencies require disproportionately more voltage. This is
 because:
 
 $$
@@ -2486,7 +2486,7 @@ P \propto V^2 \times F
 $$
 
 A small frequency increase at the top of the curve requires a larger voltage increase, which causes
-A quadratic increase in power consumption. This is the fundamental reason why undervolting works:
+A quadratic increase in power consumption. This is the fundamental reason why [undervolting](/glossary/) works:
 You sacrifice a small amount of peak frequency for a large reduction in power consumption, which
 Allows the GPU to sustain higher average frequencies under thermal constraints.
 
@@ -2731,7 +2731,7 @@ than the edge temperature. AMD GPUs report only the junction (hotspot) temperatu
 
 ### Fan Curves
 
-A well-configured fan curve keeps temperatures low while minimizing noise:
+A well-configured [fan curve](/glossary/) keeps temperatures low while minimizing noise:
 
 1. **0–40 °C:** Fans off or at minimum speed (30%). Modern GPUs are designed to run at zero RPM at
    low loads.
@@ -2781,7 +2781,7 @@ Recommended pastes for GPUs:
 
 | Tool                     | Function                                                        |
 | ------------------------ | --------------------------------------------------------------- |
-| MSI Afterburner          | Universal GPU overclocking/undervolting, fan curves, monitoring |
+| MSI Afterburner          | Universal GPU [overclocking](/glossary/)/undervolting, fan curves, monitoring |
 | HWiNFO64                 | Comprehensive hardware monitoring, per-sensor logging           |
 | NVIDIA Profile Inspector | Deep NVIDIA driver settings, power management modes             |
 | GPU-Z                    | GPU information, sensor monitoring, BIOS dump/flash             |
@@ -2868,7 +2868,7 @@ Different benchmarks stress different aspects of the GPU:
 | ----------------------- | ---------------------------------- | --------- | ------------------------------ |
 | 3DMark Time Spy         | Direct3D 12 gaming performance     | 2–3 min   | Quick gaming performance check |
 | 3DMark Speed Way        | Direct3D 12 Ultimate (ray tracing) | 3–4 min   | Modern gaming workload         |
-| Unigine Superposition   | OpenGL/Vulkan, visual quality      | 3–5 min   | Visual stability testing       |
+| Unigine Superposition   | OpenGL/Vulkan, visual quality      | 3–5 min   | Visual [stability testing](/glossary/)       |
 | FurMark                 | Maximum power draw (power virus)   | 10–30 min | Thermal limit verification     |
 | CUDA memtest            | VRAM integrity                     | 10–30 min | Memory overclocking stability  |
 | Blender BMW / Classroom | GPU rendering                      | 5–10 min  | Compute performance            |
@@ -2941,7 +2941,7 @@ Vice versa. Use FurMark only to verify thermal behavior, not as a general stabil
 
 ### Overvolting Without Monitoring
 
-Increasing voltage without monitoring VRM (Voltage Regulator Module) temperatures can damage the
+Increasing voltage without monitoring [VRM (Voltage Regulator Module)](/glossary/) temperatures can damage the
 GPU's power delivery components. VRM temperatures above 105 °C (for most MOSFETs) will cause
 Premature failure. Always monitor VRM temps with HWiNFO64 when increasing voltage.
 
@@ -2982,7 +2982,7 @@ The GA100/102/104/106 chips introduced significant architectural changes:
 - **2nd Gen RT Cores:** Dedicated hardware for ray-triangle intersection testing and BVH traversal.
   Capable of processing up to 84 RT-TI ops per SM per clock.
 - **3rd Gen Tensor Cores:** Support for FP64, TF32, BF16, INT8, INT4, and FP8 data types. The TF32
-  mode provides accelerated matrix multiply-accumulate for AI training without code changes.
+  mode provides accelerated matrix multiply-accumulate for AI [training](/glossary/) without code changes.
 - **MIG (Multi-Instance GPU):** Available on A100 only. Partitions a single GPU into up to 7
   isolated instances, each with its own SMs, L2 cache, and memory bandwidth.
 
@@ -3063,7 +3063,7 @@ graph LR
 
 ### Per-Card Undervolting Profiles
 
-The optimal undervolt varies by card because of silicon lottery and board partner power delivery.
+The optimal undervolt varies by card because of [silicon lottery](/glossary/) and board partner power delivery.
 Here are starting points for common cards:
 
 **RTX 4070:**
@@ -3672,7 +3672,7 @@ with battery-backed write cache (BBWC) or ZFS's copy-on-write transaction model 
 ZFS eliminates many traditional RAID problems:
 
 - No write hole (copy-on-write transactions are always consistent)
-- No RAID rebuild degradation (resilver prioritizes data, not block order)
+- No RAID rebuild [degradation](/glossary/) (resilver prioritizes data, not block order)
 - End-to-end checksumming detects silent corruption
 - Self-healing repairs corrupted data from parity/mirror copies
 - Scrubbing proactively verifies all data integrity
@@ -4512,7 +4512,7 @@ Heatsink is useless if the thermal interface has high thermal resistance.
 | TIM Type                                    | Thermal Conductivity   | Longevity                | Ease of Application | Best For                     |
 | ------------------------------------------- | ---------------------- | ------------------------ | ------------------- | ---------------------------- |
 | Standard paste (NT-H2, MX-4)                | 4–8 W/m·K              | 3–5 years                | Easy                | Most users                   |
-| Premium paste (Kryonaut)                    | 12–13 W/m·K            | 1–3 years                | Moderate            | Overclocking                 |
+| Premium paste (Kryonaut)                    | 12–13 W/m·K            | 1–3 years                | Moderate            | [Overclocking](/glossary/)                 |
 | Liquid metal (Thermal Grizzly Conductonaut) | 73 W/m·K               | 2–5 years (with coating) | Difficult, risky    | Extreme overclocking         |
 | Phase-change pad (PTM7950)                  | 6–8 W/m·K              | 5+ years                 | Very easy           | Low maintenance              |
 | Graphite pad                                | 15–25 W/m·K (in-plane) | Indefinite               | Easy                | Laptops (single application) |
@@ -4830,7 +4830,7 @@ Compared to mesh panels. For high-TDP GPUs (300+ W), a mesh front panel is stron
 
 ### Building a Fan Curve
 
-A well-tuned fan curve keeps temperatures acceptable while minimizing noise:
+A well-tuned [fan curve](/glossary/) keeps temperatures acceptable while minimizing noise:
 
 <div class="table-wrap">
 
@@ -4901,7 +4901,7 @@ sudo turbostat --show Core,CPU,Busy%,Bzy_MHz,PKG%,PkgTmp -i 5
 
 <div class="table-wrap">
 
-| Component              | Maximum Sustained | Thermal Throttling | Danger Zone            |
+| Component              | Maximum Sustained | [Thermal Throttling](/glossary/) | Danger Zone            |
 | ---------------------- | ----------------- | ------------------ | ---------------------- |
 | Intel CPU (12th+ Gen)  | 85 °C             | 100 °C             | &gt; 100 °C            |
 | AMD CPU (Zen 4)        | 80 °C             | 95 °C              | &gt; 95 °C             |
@@ -5398,7 +5398,7 @@ Sensitive (200–4000 Hz), making tonal noise particularly noticeable.
 2. **Enable fan curves.** Never run all fans at 100%. Match fan speed to actual cooling demand.
 3. **Decouple fans from the case.** Use rubber mounts or silicone grommets to prevent vibration
    transmission.
-4. **Use undervolting on CPU and GPU.** Lower voltage = lower heat = lower fan speed = lower noise.
+4. **Use [undervolting](/glossary/) on CPU and GPU.** Lower voltage = lower heat = lower fan speed = lower noise.
 5. **Cable management.** Cables that obstruct airflow force fans to work harder, increasing noise.
 6. **Anti-vibration pads.** Place the case on anti-vibration pads if it is on a hard surface (desk,
    floor).
@@ -5577,17 +5577,17 @@ URL: https://tuning.wyattau.com/06-stress-testing/stress-testing/
 Stress testing serves three purposes for a systems engineer:
 
 1. **Stability verification**. Confirming that hardware operates correctly under worst-case
-   conditions. Tuning changes (undervolting, overclocking, memory timing adjustments) must be
+   conditions. Tuning changes ([undervolting](/glossary/), [overclocking](/glossary/), memory timing adjustments) must be
    validated with systematic testing. A system that boots and runs a web browser is not proven
    stable.
 
 2. **Thermal profiling**. Establishing the thermal ceiling of your system under sustained load.
-   This information guides cooling decisions and identifies whether thermal throttling will occur in
+   This information guides cooling decisions and identifies whether [thermal throttling](/glossary/) will occur in
    production workloads.
 
 3. **Silicon quality assessment**. Stress testing reveals the headroom available in your specific
    silicon sample. Two identical CPUs may have very different thermal and stability profiles due to
-   manufacturing variance (the silicon lottery).
+   manufacturing variance (the [silicon lottery](/glossary/)).
 
 ### The Cost of Insufficient Testing
 
@@ -5596,12 +5596,12 @@ Untested instability can manifest as:
 - **Silent data corruption:** The most dangerous form. The system continues operating but produces
   incorrect results. Database corruption, file system errors, compilation failures with wrong
   output, and machine learning models trained on corrupted data are all possible outcomes.
-- **WHEA errors:** CPU-detected hardware errors that are corrected internally but indicate the
+- **[WHEA errors](/glossary/):** CPU-detected hardware errors that are corrected internally but indicate the
   silicon is operating outside its reliable envelope.
 - **Intermittent crashes:** BSODs, kernel panics, spontaneous reboots, and application crashes that
   are difficult to reproduce and diagnose.
 - **Reduced lifespan:** Sustained operation at excessive voltage and temperature causes
-  electromigration, accelerating silicon degradation.
+  electromigration, accelerating silicon [degradation](/glossary/).
 
 ---
 
@@ -5618,7 +5618,7 @@ Untested instability can manifest as:
 
 ### Prime95
 
-Prime95 is the gold standard for CPU stability testing. It uses GIMPS (Great Internet Mersenne Prime
+Prime95 is the gold standard for CPU [stability testing](/glossary/). It uses GIMPS (Great Internet Mersenne Prime
 Search) algorithms to stress the CPU with varying FFT (Fast Fourier Transform) sizes.
 
 <div class="table-wrap">
@@ -5680,7 +5680,7 @@ Monitoring and is useful for thermal profiling.
 
 ### y-cruncher
 
-Y-cruncher is a multi-threaded Pi computation program that stresses the CPU differently from
+[Y-cruncher](/glossary/) is a multi-threaded Pi computation program that stresses the CPU differently from
 Prime95:
 
 ```text
@@ -5972,10 +5972,10 @@ This tests:
 - CPU Package Temperature (target: &lt; 90 °C)
 - CPU Core Max (target: &lt; 95 °C)
 - CPU Package Power (compare against PL1/PL2 limits)
-- CPU Vcore (should be stable, not fluctuating wildly)
+- CPU [Vcore](/glossary/) (should be stable, not fluctuating wildly)
 - VRM Temperature (target: &lt; 80 °C)
 - GPU Temperature and Hotspot (target: &lt; 80 °C edge, &lt; 100 °C junction)
-- GPU Power Draw (compare against power limit)
+- GPU Power Draw (compare against [power limit](/glossary/))
 - WHEA Errors (target: 0)
 - +12V, +5V, +3.3V rails (should be within 5% of nominal)
 
@@ -6443,7 +6443,7 @@ For extended stress tests, configure HWiNFO64 for comprehensive logging:
 3. Configure logging interval to 1 second.
 4. Select all relevant sensors:
 
-- CPU: Temperature (all cores), Vcore, VID, Package Power, Power Limits, Multiplier, Core
+- CPU: Temperature (all cores), Vcore, VID, Package Power, Power Limits, [Multiplier](/glossary/), Core
   Utilization
 - GPU: Temperature (edge, junction, memory), Power, Core Clock, Memory Clock, Fan Speed, Hotspot
   Temperature
@@ -7003,8 +7003,8 @@ The CPU is the brain of your system. Tuning it involves adjusting clock speeds, 
 Modern CPUs use dynamic frequency scaling, they automatically boost to higher clocks when thermal and power headroom allows. You can influence this behaviour through several mechanisms:
 
 - **Base clock (BCLK)**, the fundamental clock frequency; typically 100 MHz
-- **Multiplier**, BCLK × multiplier = core clock speed
-- **Voltage (Vcore)**, higher voltage allows higher clocks but increases heat and power
+- **[Multiplier](/glossary/)**, BCLK × multiplier = core clock speed
+- **Voltage ([Vcore](/glossary/))**, higher voltage allows higher clocks but increases heat and power
 - **Load-Line Calibration (LLC)**, compensates for voltage droop under load
 
 ### Intel CPU Tuning
@@ -7013,7 +7013,7 @@ Intel CPUs use Thermal Velocity Boost (TVB), Turbo Boost Max 3.0, and traditiona
 
 - **Intel XTU**, software-based tuning utility
 - **BIOS settings**, multiplier, voltage, power limits (PL1, PL2, Tau)
-- **Undervolting**, reducing voltage at stock clocks for lower temperatures
+- **[Undervolting](/glossary/)**, reducing voltage at stock clocks for lower temperatures
 
 ### AMD CPU Tuning
 
@@ -7067,7 +7067,7 @@ For AMD Ryzen, the "sweet spot" is typically DDR4-3600 with CL16 or DDR5-6000 wi
 
 ### Memory Overclocking
 
-Memory overclocking involves:
+Memory [overclocking](/glossary/) involves:
 
 1. Enable XMP/EXPO as a starting point
 2. Increase frequency in small increments (100 MHz for DDR4, 200 MHz for DDR5)
@@ -7091,8 +7091,8 @@ The GPU is the primary performance component for gaming, 3D rendering, and GPU-a
 
 - **Core clock offset**, increase in 15–25 MHz increments
 - **Memory clock offset**, increase in 50–100 MHz increments
-- **Power limit**, increase to maximum for more headroom
-- **Fan curve**, customise fan speed vs. temperature relationship
+- **[Power limit](/glossary/)**, increase to maximum for more headroom
+- **[Fan curve](/glossary/)**, customise fan speed vs. temperature relationship
 - **Voltage**, increase cautiously; most GPUs have voltage locks
 
 ### AMD GPU Tuning
@@ -7197,7 +7197,7 @@ Stress testing validates system stability under maximum load. Never consider a s
 
 ### CPU Stress Tests
 
-- **Prime95**, the gold standard for CPU stability testing; use Small FFTs for maximum heat
+- **Prime95**, the gold standard for CPU [stability testing](/glossary/); use Small FFTs for maximum heat
 - **AIDA64**, comprehensive system stress test
 - **Cinebench**, renders a scene; useful for both testing and benchmarking
 - **Intel Burn Test**, extremely demanding; validates absolute stability
@@ -7459,7 +7459,7 @@ URL: https://tuning.wyattau.com/intro/
 
 ## Abstract
 
-Hardware tuning reference covering undervolting, overclocking, memory tuning, stress testing
+Hardware tuning reference covering [undervolting](/glossary/), [overclocking](/glossary/), memory tuning, stress testing
 Methodology, and platform-specific considerations for Intel, AMD, and Apple Silicon.
 
 ## What Is Hardware Tuning
@@ -7491,7 +7491,7 @@ Headroom, then use that headroom to sustain higher boost clocks for longer durat
 ### Performance
 
 Modern silicon is binned conservatively. A chip rated for 5.0 GHz may be capable of 5.2 GHz, or the
-Same 5.0 GHz at 50 mV less. The silicon lottery means two identical SKUs can behave differently.
+Same 5.0 GHz at 50 mV less. The [silicon lottery](/glossary/) means two identical SKUs can behave differently.
 Tuning lets you reclaim the margin the manufacturer left for worst-case scenarios and batch
 Variance.
 
@@ -7537,7 +7537,7 @@ Zero risk of data corruption during instability. Always save your work before st
 ### Monitoring
 
 - **HWiNFO64**, The gold standard for hardware monitoring on Windows. Reports per-core
-  temperatures, package power, VID, Vcore, DRAM voltage, fan speeds, and WHEA errors. Use the
+  temperatures, package power, VID, [Vcore](/glossary/), DRAM voltage, fan speeds, and [WHEA errors](/glossary/). Use the
   "Sensors Only" mode and enable logging during stress tests. This tool is essential and should be
   running whenever you are tuning.
 
@@ -7563,7 +7563,7 @@ Zero risk of data corruption during instability. Always save your work before st
 
 ### CPU Tuning (AMD)
 
-- **AMD Ryzen Master**, Official AMD tuning utility. Supports Curve Optimizer (per-core or all-core
+- **AMD Ryzen Master**, Official AMD tuning utility. Supports [Curve Optimizer](/glossary/) (per-core or all-core
   undervolting), PPT/TDC/EDC limit adjustment, memory timing changes, and manual frequency control.
   Changes can be saved as profiles that persist across reboots.
 
@@ -7574,14 +7574,14 @@ Zero risk of data corruption during instability. Always save your work before st
 
 - **MSI Afterburner**, Universal GPU overclocking and undervolting tool. Works with NVIDIA and AMD
   GPUs regardless of board partner. Supports voltage/frequency curve editing, custom fan curves,
-  power limit adjustments, and monitoring OSD.
+  [power limit](/glossary/) adjustments, and monitoring OSD.
 
 - **NVIDIA Profile Inspector**, Deep-dive tool for NVIDIA GPU settings that are not exposed in the
   control panel, including power management modes and clock offset persistence.
 
 ### Stress Testing
 
-- **Prime95**, The standard for CPU stability testing. The Small FFTs test generates maximum heat
+- **Prime95**, The standard for CPU [stability testing](/glossary/). The Small FFTs test generates maximum heat
   and is ideal for thermal testing. Blend test stresses both CPU and memory. Run for at least 1–2
   hours; overnight for production systems.
 
@@ -7591,7 +7591,7 @@ Zero risk of data corruption during instability. Always save your work before st
 - **Cinebench R23 / Cinebench 2024**, Quick benchmark for smoke testing. Run multi-core after any
   voltage change. If it crashes, you need more voltage.
 
-- **y-cruncher**, Compute-intensive stress test that exercises the CPU differently from Prime95.
+- **[y-cruncher](/glossary/)**, Compute-intensive stress test that exercises the CPU differently from Prime95.
   The "VST" (Variable Size Transform) test is recommended for stability verification. Run for at
   least 15–30 minutes.
 
@@ -7612,7 +7612,7 @@ Zero risk of data corruption during instability. Always save your work before st
 3. **Change one variable at a time.** If you adjust voltage and frequency simultaneously and the
    system becomes unstable, you will not know which change caused the problem.
 
-4. **Monitor temperatures constantly.** Modern CPUs begin thermal throttling around 95–100 °C.
+4. **Monitor temperatures constantly.** Modern CPUs begin [thermal throttling](/glossary/) around 95–100 °C.
    Sustained operation above 90 °C is not recommended for longevity. AMD's junction temperature
    limit (Tjmax) is 95 °C; Intel's is 100 °C.
 
@@ -7654,7 +7654,7 @@ Zero risk of data corruption during instability. Always save your work before st
   will not fix this, it will make it worse. Diagnose and fix the underlying issue first.
 
 - **You are not comfortable with BIOS settings.** If you do not understand what Load-Line
-  Calibration, Vdroop, or PPT limits are, read the documentation for your specific platform before
+  Calibration, [Vdroop](/glossary/), or PPT limits are, read the documentation for your specific platform before
   making changes. Incorrect settings can cause data corruption even if the system appears to boot
   normally.
 
@@ -7692,7 +7692,7 @@ is handled entirely by the OS and firmware. You cannot undervolt or overclock Ap
   when the load suddenly decreases. Without Vdroop, a rapid drop in CPU load could cause the voltage
   to overshoot and damage the silicon.
 
-- **LLC (Load-Line Calibration)**, A BIOS setting that counteracts Vdroop. Higher LLC levels
+- **[LLC (Load-Line Calibration)](/glossary/)**, A BIOS setting that counteracts Vdroop. Higher LLC levels
   deliver voltage closer to the VID under load, but increase the risk of voltage overshoot on load
   transitions. Level 4 or 5 (on a 1–7 scale) is recommended for overclocking.
 
@@ -7719,7 +7719,7 @@ is handled entirely by the OS and firmware. You cannot undervolt or overclock Ap
 
 PC tuning is like tuning a musical instrument. Each component must work in harmony with the others. If the CPU is overclocked too aggressively while the cooling is inadequate, the system is like a violin with strings too tight: it might sound louder, but it will eventually break. Finding the right balance between performance and stability is the art of tuning.
 
-Benchmarking is like taking a fitness test. Before you start training, you need to know your baseline. Running a benchmark before and after a change tells you whether the change helped or hurt. Without measurement, you are guessing; with measurement, you are informed.
+Benchmarking is like taking a fitness test. Before you start [training](/glossary/), you need to know your baseline. Running a benchmark before and after a change tells you whether the change helped or hurt. Without measurement, you are guessing; with measurement, you are informed.
 
 ## Summary
 
@@ -7896,7 +7896,7 @@ ATX specifications define maximum ripple and noise per rail:
 
 </div>
 
-Excessive ripple can cause instability, random reboots, and long-term degradation of components,
+Excessive ripple can cause instability, random reboots, and long-term [degradation](/glossary/) of components,
 Particularly electrolytic capacitors on motherboards and GPUs. Japanese capacitors (Nichicon,
 Rubycon, Chemi-Con, Panasonic) are the gold standard for bulk and output filtering.
 
@@ -8084,7 +8084,7 @@ The fundamental approach is to sum the worst-case power draw of every component 
 For each major component:
 
 1. **CPU:** Use the TDP as a starting point, but understand that TDP is a thermal design metric, not
-   a power limit. Modern CPUs can draw significantly more than TDP under multi-core boost. Check PL2
+   a [power limit](/glossary/). Modern CPUs can draw significantly more than TDP under multi-core boost. Check PL2
    (Intel) or PPT (AMD) values for actual peak power. Add 15--25% overhead for motherboard VRM
    losses and transient spikes.
 
@@ -8184,7 +8184,7 @@ Key metrics to evaluate in independent PSU reviews:
 - **Transient response:** Oscilloscope captures showing how quickly the PSU recovers from sudden
   load changes. Recovery should be within 1--2 ms with minimal overshoot.
 - **Efficiency:** Full curve from 2% to 100% load, not just the three 80 PLUS test points.
-- **Fan curve and acoustics:** At what load percentage does the fan activate? How loud is it at 50%
+- **[Fan curve](/glossary/) and acoustics:** At what load percentage does the fan activate? How loud is it at 50%
   load? At full load?
 
 ---
@@ -8428,7 +8428,7 @@ Feature a physical BIOS selector switch; others auto-recover from the backup.
 
 The CMOS (Complementary Metal-Oxide-Semiconductor) battery, a CR2032 lithium coin cell, Provides
 power to the CMOS SRAM that stores BIOS settings when the system is powered off. This Includes boot
-order, fan curves, overclocking settings, and hardware configuration.
+order, fan curves, [overclocking](/glossary/) settings, and hardware configuration.
 
 When the CMOS battery dies (typical lifespan 3--5 years), the system loses its settings on every
 Power cycle and reverts to defaults. The system will still boot, but any custom configuration will
@@ -8509,7 +8509,7 @@ Particularly sub-menus for advanced tuning, may not fully support mouse interact
 
 ### Clock Ratios (Multiplier)
 
-**Definition.** The CPU clock multiplier (or ratio) determines the CPU's operating frequency as a
+**Definition.** The CPU clock [multiplier](/glossary/) (or ratio) determines the CPU's operating frequency as a
 Multiple of the base clock (BCLK). For example, a BCLK of 100 MHz with a multiplier of 50 yields a
 CPU frequency of 5000 MHz (5.0 GHz).
 
@@ -8560,8 +8560,8 @@ FCLK operates in a 1:1 or 2:1 ratio with the memory (UCLK):
 
 ### Voltage Settings
 
-**Vcore:** The primary CPU core voltage. Set as a fixed value (manual mode) or as an offset from
-VID. Fixed voltage is simpler for stability testing; offset voltage is preferred for daily use
+**[Vcore](/glossary/):** The primary CPU core voltage. Set as a fixed value (manual mode) or as an offset from
+VID. Fixed voltage is simpler for [stability testing](/glossary/); offset voltage is preferred for daily use
 because it allows power-saving features to function normally at idle.
 
 **VDDIO:** The voltage supplied to the CPU's I/O interface (memory controller on Intel platforms).
@@ -8582,7 +8582,7 @@ The memory controller and Infinity Fabric. Typical range: 0.95--1.15 V on Zen 3,
 Zen 4.
 
 **Load-Line Calibration (LLC):** LLC levels control how aggressively the VRM compensates for voltage
-Droop under load. See the undervolting guide for a detailed LLC level table.
+Droop under load. See the [undervolting](/glossary/) guide for a detailed LLC level table.
 
 ### Power Limits
 
@@ -8643,7 +8643,7 @@ Boost.
 
 The boost algorithm considers:
 
-- Current temperature (relative to thermal throttling point)
+- Current temperature (relative to [thermal throttling](/glossary/) point)
 - Current power draw (relative to PL2/PPT)
 - Number of active cores (fewer active cores = higher per-core boost)
 - Sustained duration (boost may reduce over time as thermal limits are approached)
@@ -8722,7 +8722,7 @@ and precharging it. Must be at least tRCD + tRP, but is set higher for stability
 **tRC (Row Cycle Time):** The minimum number of clock cycles between activating one row and
 Activating another in the same bank. TRC = tRAS + tRP (minimum).
 
-**tRFC (Refresh Cycle Time):** The number of clock cycles required for a DRAM refresh operation.
+**[tRFC](/glossary/) (Refresh Cycle Time):** The number of clock cycles required for a DRAM refresh operation.
 DDR5 has significantly higher tRFC than DDR4 due to denser cell structures. This timing has a large
 Impact on real-world latency.
 
@@ -8752,7 +8752,7 @@ Longevity at that voltage is not guaranteed.
 
 ### Memory Training
 
-**Definition.** Memory training is the process by which the BIOS/UEFI and memory controller
+**Definition.** Memory [training](/glossary/) is the process by which the BIOS/UEFI and memory controller
 Negotiate optimal signaling parameters (timings, voltages, drive strengths) at boot time. This
 Occurs automatically whenever memory settings are changed.
 
@@ -9053,7 +9053,7 @@ Require disabling Fast Boot to access BIOS reliably.
 
 The standard overclocking methodology follows a disciplined, iterative process:
 
-1. **Baseline:** Establish stock performance with benchmarks (Cinebench, y-cruncher, 3DMark,
+1. **Baseline:** Establish stock performance with benchmarks (Cinebench, [y-cruncher](/glossary/), 3DMark,
    MemTest86). Record temperatures, clock speeds, and voltages at stock settings.
 
 2. **Stress test stock:** Run Prime95 (small FFTs) or OCCT (CPU) for 30 minutes at stock settings.
@@ -9121,7 +9121,7 @@ Overclock is limited by cooling, not silicon.
 
 ### Silicon Lottery
 
-**Definition.** Silicon lottery refers to the natural variation in overclocking potential between
+**Definition.** [Silicon lottery](/glossary/) refers to the natural variation in overclocking potential between
 Individual silicon dies of the same model. Due to manufacturing process variation, some chips can
 Achieve higher frequencies or lower voltages than others, even though they are the same product.
 
@@ -9262,7 +9262,7 @@ Q-Code (AMI) diagnostic codes commonly seen on debug displays:
 LLC level selection is one of the most consequential BIOS settings for system stability and silicon
 Longevity. The common mistakes are:
 
-- **LLC too low:** Excessive Vdroop means the CPU receives significantly less voltage under load
+- **LLC too low:** Excessive [Vdroop](/glossary/) means the CPU receives significantly less voltage under load
   than what you set. A Vcore of 1.30 V with LLC Level 1 might deliver only 1.22 V under heavy load,
   causing instability despite what appears to be adequate voltage in BIOS.
 
@@ -9398,7 +9398,7 @@ URL: https://tuning.wyattau.com/undervolting-and-overclocking/
 
 ## Undervolting
 
-Undervolting is the process of reducing the operating voltage (Vcore for CPUs and Vddc for GPUs)
+[Undervolting](/glossary/) is the process of reducing the operating voltage ([Vcore](/glossary/) for CPUs and Vddc for GPUs)
 Supplied below the voltage level defined by the manufacturer at a given clock speeds.
 
 ### Purpose
@@ -9412,7 +9412,7 @@ Voltage supplied, and hence reducing cooling required.
 
 1. Update BIOS/UEFI to latest stable version
 2. Backup BIOS profile
-3. Install monitoring tool (HWiNFO64) and stress testers (Cinebench R23, y-cruncher, MemTest86 and
+3. Install monitoring tool (HWiNFO64) and stress testers (Cinebench R23, [y-cruncher](/glossary/), MemTest86 and
    Prime95)
 4. Press `Del` on boot when the logo can be seen to enter BIOS
 5. Enter advance mode, this can be different depending on the manufacture
@@ -9424,11 +9424,11 @@ Voltage supplied, and hence reducing cooling required.
 11. If the system successfully boot, run the following test, any failure, change the voltage offset
     by $0.010 V$
 12. Smoke test with cinebench R23 multicore
-13. Run HWiNFO with option sensor only, and click logging start then follow the instructions.
+13. Run [HWiNFO](/glossary/) with option sensor only, and click logging start then follow the instructions.
 14. Run y-chruncher with VST for 15 minuites
 15. Run Prime95 for 60 minutes, setting `Test=FFT,MinFFT=4,MaxFFT=4096,RunFFT=1,Memory=90,Time=60`
 16. (Optional) Test the idel stability by `Start-Sleep -Seconds 7200` in powershell for 2 hours.
-17. Check HWiNFO logs for WHEA errors, if any increase voltage.
+17. Check HWiNFO logs for [WHEA errors](/glossary/), if any increase voltage.
 18. If no problem arrises, increase the core voltage offset by $0.010V$ again for stability
 
 #### GPU
@@ -9456,7 +9456,7 @@ Voltage supplied, and hence reducing cooling required.
 ## Voltage Basics
 
 Understanding voltage is foundational to all tuning. This section covers the key concepts that apply
-to both undervolting and overclocking.
+to both undervolting and [overclocking](/glossary/).
 
 ### Vcore and VID
 
@@ -9464,8 +9464,8 @@ to both undervolting and overclocking.
 CPU requests from the Integrated Voltage Regulator (IVR). These two values are not always the same:
 
 - At idle: Vcore may be close to or slightly below VID due to power-saving states (C-states).
-- Under load: Vcore is below VID due to Vdroop.
-- The delta between VID and Vcore is affected by LLC (Load-Line Calibration) settings.
+- Under load: Vcore is below VID due to [Vdroop](/glossary/).
+- The delta between VID and Vcore is affected by [LLC (Load-Line Calibration)](/glossary/) settings.
 
 When you set a voltage offset of -75 mV, you are telling the VRM to deliver 75 mV less than the VID
 the CPU requests. The actual Vcore will be even lower due to Vdroop.
@@ -9504,7 +9504,7 @@ Level 4 or 5 provides a good balance.
 
 ### Safe Voltage Limits
 
-Exceeding these limits can cause electromigration and permanent silicon degradation:
+Exceeding these limits can cause electromigration and permanent silicon [degradation](/glossary/):
 
 <div class="table-wrap">
 
@@ -9513,7 +9513,7 @@ Exceeding these limits can cause electromigration and permanent silicon degradat
 | Intel 12th Gen (Alder Lake)          | 1.40 V             | Long-term degradation above 1.35 V                   |
 | Intel 13th Gen (Raptor Lake)         | 1.40 V             | Known Vmin Shift Instability issue; keep &lt; 1.35 V |
 | Intel 14th Gen (Raptor Lake Refresh) | 1.40 V             | Same Vmin Shift concern                              |
-| AMD Zen 3 (Ryzen 5000)               | 1.35 V             | Curve Optimizer recommended over fixed offset        |
+| AMD Zen 3 (Ryzen 5000)               | 1.35 V             | [Curve Optimizer](/glossary/) recommended over fixed offset        |
 | AMD Zen 4 (Ryzen 7000)               | 1.30 V             | DDR5 memory controller is voltage-sensitive          |
 | AMD Zen 5 (Ryzen 9000)               | 1.30 V             | Similar to Zen 4                                     |
 
@@ -9687,7 +9687,7 @@ The recommended approach is to undervolt first, then enable PBO.
 ## CPU Overclocking
 
 CPU overclocking increases the clock speed beyond the manufacturer's rated specifications. This can
-be done by adjusting the base clock (BCLK), multiplier, or both.
+be done by adjusting the base clock (BCLK), [multiplier](/glossary/), or both.
 
 ### Base Clock (BCLK) vs. Multiplier
 
@@ -9695,7 +9695,7 @@ Modern CPUs have two ways to increase frequency:
 
 - **Multiplier:** The CPU's internal clock multiplier. On unlocked CPUs (Intel K-series, AMD Black
   Edition / Ryzen), this is freely adjustable. Changing the multiplier only affects CPU frequency.
-- **BCLK (Base Clock):** The reference clock that drives the CPU, memory, PCIe, and DMI/UPI
+- **[BCLK (Base Clock)](/glossary/):** The reference clock that drives the CPU, memory, PCIe, and DMI/UPI
   interconnects. Increasing BCLK overclocks everything simultaneously. This is more complex and
   risky because it can destabilize PCIe devices, storage controllers, and memory.
 
@@ -9837,7 +9837,7 @@ Performance:
   manually.
 - **tFAW** (Four Activate Window): Minimum time between four activate commands. Important for
   four-DIMM configurations.
-- **tRFC** (Refresh Cycle Time): Time to complete a DRAM refresh cycle. Very long on DDR5; can often
+- **[tRFC](/glossary/)** (Refresh Cycle Time): Time to complete a DRAM refresh cycle. Very long on DDR5; can often
   be tightened significantly.
 - **tREFI** (Refresh Interval): Time between refresh cycles. Increasing this improves performance
   but may cause data errors if set too high.
@@ -9894,7 +9894,7 @@ Follow this order after any tuning change:
 
 ### Prime95 Configuration
 
-For CPU stability testing, use these settings:
+For CPU [stability testing](/glossary/), use these settings:
 
 ```
 Test=FFT, MinFFT=4, MaxFFT=4096, RunFFT=1, Memory=90, Time=60
@@ -9925,7 +9925,7 @@ OCCT is particularly good at catching instability that Prime95 misses:
 | ------------------------------------- | ---------------------------------------- | ----------------------------------------- |
 | Immediate crash or BSOD on test start | Voltage too low or settings incompatible | Increase voltage or revert changes        |
 | Crash after 5–30 minutes              | Marginal stability, near the edge        | Increase voltage by 10–20 mV              |
-| Crash after 1–4 hours                 | Thermal throttling or VRM issues         | Check temperatures, improve cooling       |
+| Crash after 1–4 hours                 | [Thermal throttling](/glossary/) or VRM issues         | Check temperatures, improve cooling       |
 | WHEA errors with no crash             | Silent instability, data corruption risk | Increase voltage by 10 mV, retest         |
 | Crash only when idle                  | C-state instability                      | Increase offset voltage, disable C-states |
 
@@ -10097,7 +10097,7 @@ AMD GPUs can be tuned with MSI Afterburner or AMD's own Adrenalin software:
 
 - **Adrenalin Undervolting:** Use the "Tuning" tab → "Automatic Undervolting" or set a manual curve.
   The interface is less flexible than MSI Afterburner.
-- **Power Limit:** AMD GPUs have a power limit slider that can be increased by 10–15%. Combined with
+- **[Power Limit](/glossary/):** AMD GPUs have a power limit slider that can be increased by 10–15%. Combined with
   undervolting, this can yield higher sustained clocks at lower temperatures.
 
 ---

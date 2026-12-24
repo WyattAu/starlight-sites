@@ -111,7 +111,7 @@ milliseconds.
 
 <div class="table-wrap">
 
-| Record Type | Purpose                                  | Example                            |
+| Record Type | [Purpose](/glossary/)                                  | Example                            |
 | ----------- | ---------------------------------------- | ---------------------------------- |
 | A           | Maps domain to IPv4 address              | example.com -&gt; 93.184.216.34    |
 | AAAA        | Maps domain to IPv6 address              | example.com -&gt; 2606:2800:...    |
@@ -550,7 +550,7 @@ lease Before it expires.
 ### NAT (Network Address Translation)
 
 NAT allows multiple devices on a LAN to share a single public IP address. The router maintains a
-translation table that maps private IP addresses to the public IP address and port numbers.
+[translation](/glossary/) table that maps private IP addresses to the public IP address and port numbers.
 
 **Why NAT is necessary.** IPv4 has a limited number of addresses (4.3 billion). NAT allows a single
 Public IP to serve many private devices, conserving the address space.

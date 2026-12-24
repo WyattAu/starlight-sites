@@ -22,8 +22,8 @@ categories:
 
 ## Geometry and Trigonometry
 
-Geometry and trigonometry form a significant part of the Leaving Certificate syllabus, particularly
-Paper 2. This topic covers coordinate geometry, trigonometric functions, identities, and geometric
+[Geometry](/glossary/) and [trigonometry](/glossary/) form a significant part of the [Leaving Certificate](/glossary/) syllabus, particularly
+[Paper 2](/glossary/). This topic covers coordinate geometry, trigonometric [functions](/glossary/), identities, and geometric
 Theorems and proofs.
 
 ## Coordinate Geometry

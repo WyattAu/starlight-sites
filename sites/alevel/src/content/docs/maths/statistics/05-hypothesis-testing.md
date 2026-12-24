@@ -265,7 +265,7 @@ However, a one-tailed test has **zero power** to detect an effect in the opposit
 ### 9.1 When to use the normal approximation
 
 When $n$ is sufficiently large, the binomial distribution $B(n, p)$ can be approximated by a normal
-Distribution. The standard conditions are:
+Distribution. The [standard conditions](/glossary/) are:
 
 $$
 np \gt 5 \quad \mathrm{and} \quad n(1 - p) \gt 5

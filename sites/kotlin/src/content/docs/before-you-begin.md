@@ -16,7 +16,7 @@ description: "The transition into Kotlin: null safety, data classes, coroutines,
 }
 </script>
 
-Kotlin is not "Java with better syntax." It is a different contract between you
+[Kotlin](/glossary/) is not "Java with better syntax." It is a different contract between you
 and the compiler: the compiler proves more about your program at compile time,
 so fewer things go wrong at runtime. Every feature on this page; null safety,
 data classes, sealed classes, coroutines; exists because a Java pattern that
@@ -74,7 +74,7 @@ the type system prevents.
 
 ## 2. Data classes
 
-**Definition.** A **data class** automatically generates `equals()`,
+**Definition.** A **[data class](/glossary/)** automatically generates `equals()`,
 `hashCode()`, `toString()`, `copy()`, and component functions from the
 constructor parameters.
 
@@ -100,7 +100,7 @@ same entity).
 
 ## 3. Sealed classes
 
-**Definition.** A **sealed class** restricts its subtypes to those declared in
+**Definition.** A **[sealed class](/glossary/)** restricts its subtypes to those declared in
 the same file. The compiler knows all possible subtypes and can verify that a
 `when` expression covers every one.
 
@@ -126,7 +126,7 @@ a hope and a proof.
 
 ## 4. Coroutines
 
-**Definition.** A **coroutine** is a lightweight thread that can suspend and
+**Definition.** A **[coroutine](/glossary/)** is a lightweight thread that can suspend and
 resume without blocking the underlying thread. Coroutines enable asynchronous
 programming without callbacks.
 
@@ -143,7 +143,7 @@ suspend fun loadProfile(id: Int): Profile = coroutineScope {
 }
 ```
 
-`suspend` marks a function that can pause and resume. Inside `coroutineScope`,
+`suspend` marks a [function](/glossary/) that can pause and resume. Inside `coroutineScope`,
 `async` launches concurrent coroutines and `await()` waits for each result.
 The two network calls run concurrently, and the function *reads sequentially* -
 no callback nesting, no `CompletableFuture` chaining.
@@ -153,14 +153,14 @@ are managed by the Kotlin runtime. A coroutine can suspend without blocking
 its thread, so 100,000 concurrent coroutines use less memory than 100,000
 threads. The switching cost is a function call, not a context switch.
 
-**Structured concurrency.** Every coroutine runs inside a scope, and the scope
+**[Structured concurrency](/glossary/).** Every coroutine runs inside a scope, and the scope
 cancels its children when it is cancelled. This eliminates the "forgot to
 cancel the background task" bug; the compiler and runtime enforce the
 parent-child relationship.
 
 ## 5. Extension functions
 
-**Definition.** An **extension function** adds a function to an existing class
+**Definition.** An **[extension function](/glossary/)** adds a function to an existing class
 without modifying the class; a syntactic convenience that resolves
 statically.
 

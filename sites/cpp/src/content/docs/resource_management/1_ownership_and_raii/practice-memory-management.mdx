@@ -19,7 +19,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## C++ -- Memory Management Practice
 
-15 auto-graded MCQ questions covering stack vs heap allocation, pointers, references, smart
+15 [auto](/glossary/)-graded MCQ questions covering [stack](/glossary/) vs heap allocation, pointers, references, smart
 pointers, RAII, memory leaks, new/delete, sizeof, and alignment. Select an answer, submit, and
 review the explanation.
 
@@ -27,7 +27,7 @@ review the explanation.
 
 ### Stack vs Heap
 
-<PracticeProblem client:only="solid-js"   question="Where is memory allocated for a local variable declared inside a function, and what is the lifetime of that memory?"
+<PracticeProblem client:only="solid-js"   question="Where is memory allocated for a local [variable](/glossary/) declared inside a [function](/glossary/), and what is the lifetime of that memory?"
   options={[
     'Heap; persists until explicitly freed',
     'Stack; automatically freed when the function returns',
@@ -41,9 +41,9 @@ review the explanation.
 
 <PracticeProblem client:only="solid-js"   question="What happens when a function recursively calls itself too many times without a proper base case?"
   options={[
-    'Heap memory is exhausted and new fails',
+    '[Heap memory](/glossary/) is exhausted and new fails',
     'The program terminates with a stack overflow',
-    'The compiler detects the error at build time',
+    'The [compiler](/glossary/) detects the error at build time',
     'Memory is automatically moved to the heap',
   ]}
   correctAnswer={1}
@@ -58,11 +58,11 @@ review the explanation.
 <PracticeProblem client:only="solid-js"   question="What is printed by `int a = 10; int* p = &amp;a; *p = 20; std::cout &lt;&lt; a;`?"
   options={['10', '20', 'A memory address', 'Undefined behaviour']}
   correctAnswer={1}
-  explanation="p is a pointer that stores the address of a. Dereferencing p with *p accesses the value at that address, which is a itself. Assigning 20 to*p modifies a. Therefore a becomes 20 and the output is 20."
+  explanation="p is a [pointer](/glossary/) that stores the address of a. Dereferencing p with *p accesses the value at that address, which is a itself. Assigning 20 to*p modifies a. Therefore a becomes 20 and the output is 20."
   difficulty="easy"
  />
 
-<PracticeProblem client:only="solid-js"   question="What is the key difference between a pointer and a reference in C++?"
+<PracticeProblem client:only="solid-js"   question="What is the key difference between a pointer and a [reference](/glossary/) in C++?"
   options={[
     'References can be reassigned to refer to different objects',
     'Pointers must be initialised; references need not be',
@@ -70,7 +70,7 @@ review the explanation.
     'There is no practical difference in modern C++',
   ]}
   correctAnswer={2}
-  explanation="A reference is an alias for an existing object, must be bound at initialisation, and cannot be changed to refer to a different object. A pointer is a separate object storing an address, can be null, and can be reassigned to point to different objects throughout its lifetime."
+  explanation="A reference is an alias for an existing [object](/glossary/), must be bound at initialisation, and cannot be changed to refer to a different object. A pointer is a separate object storing an address, can be null, and can be reassigned to point to different objects throughout its lifetime."
   difficulty="easy"
  />
 
@@ -94,23 +94,23 @@ review the explanation.
   options={[
     'The compiler will reject the code at compile time',
     'The behaviour is undefined and may corrupt the heap',
-    'It will leak exactly one element of the array',
+    'It will leak exactly one element of the [array](/glossary/)',
     'It is harmless because the allocator handles both uniformly',
   ]}
   correctAnswer={1}
-  explanation="Using mismatched new/delete forms causes undefined behaviour. new calls operator new and constructs one object; delete calls the destructor once. new[] may allocate extra memory to store the array count and constructs multiple objects; delete[] reads that count and destructs all elements. Mismatching them means destructors are called incorrectly and the heap metadata is corrupted."
+  explanation="Using mismatched new/delete forms causes undefined behaviour. new calls operator new and constructs one object; delete calls the [destructor](/glossary/) once. new[] may allocate extra memory to store the array count and constructs multiple objects; delete[] reads that count and destructs all elements. Mismatching them means destructors are called incorrectly and the heap metadata is corrupted."
   difficulty="medium"
  />
 
 <PracticeProblem client:only="solid-js"   question="What does `new (std::nothrow) int` do differently from `new int`?"
   options={[
-    'It does not call the constructor',
+    'It does not call the [constructor](/glossary/)',
     'It returns nullptr instead of throwing std::bad_alloc if allocation fails',
     'It allocates on the stack',
     'It bypasses the heap allocator entirely',
   ]}
   correctAnswer={1}
-  explanation="By default, new throws std::bad_alloc if the heap cannot satisfy the request. The nothrow version returns nullptr on failure instead, allowing the caller to check the return value without exception handling. This is the C++ analogue of malloc returning NULL in C."
+  explanation="By default, new throws std::bad_alloc if the heap cannot satisfy the request. The nothrow version returns nullptr on failure instead, allowing the caller to check the return value without [exception](/glossary/) handling. This is the C++ analogue of malloc returning NULL in C."
   difficulty="medium"
  />
 
@@ -126,7 +126,7 @@ review the explanation.
     'Reference-counted thread-safe ownership; it can be copied',
   ]}
   correctAnswer={1}
-  explanation="std::unique_ptr models exclusive ownership: exactly one unique_ptr owns the managed object at any time. Its copy constructor and copy assignment are deleted, preventing accidental double ownership. Ownership can be transferred via move semantics (std::move). When the unique_ptr is destroyed, delete is called automatically."
+  explanation="std::unique_ptr models exclusive ownership: exactly one unique_ptr owns the managed object at any time. Its copy constructor and copy assignment are deleted, preventing accidental [double](/glossary/) ownership. Ownership can be transferred via [move semantics](/glossary/) (std::move). When the unique_ptr is destroyed, delete is called automatically."
   difficulty="medium"
  />
 
@@ -194,7 +194,7 @@ review the explanation.
     '4 bytes; it is a runtime value determined by the OS',
   ]}
   correctAnswer={1}
-  explanation="On virtually all modern 64-bit platforms (LP64 or LLP64 data models), sizeof(int) is 4 bytes (32 bits). sizeof is a compile-time operator (except when applied to variable-length arrays in C). It returns size_t, an unsigned integer type. The C++ standard guarantees sizeof(char) == 1 but does not specify the size of int beyond requiring it to be at least 16 bits."
+  explanation="On virtually all modern 64-bit platforms (LP64 or LLP64 data models), sizeof(int) is 4 bytes (32 bits). sizeof is a compile-time operator (except when applied to variable-length arrays in C). It returns size_t, an unsigned integer type. The C++ standard guarantees sizeof([char](/glossary/)) == 1 but does not specify the size of int beyond requiring it to be at least 16 bits."
   difficulty="medium"
  />
 
@@ -214,7 +214,7 @@ review the explanation.
 
 ### Memory Leaks
 
-<PracticeProblem client:only="solid-js"   question="Which of the following scenarios most reliably causes a memory leak in C++?"
+<PracticeProblem client:only="solid-js"   question="Which of the following scenarios most reliably causes a [memory leak](/glossary/) in C++?"
   options={[
     'Declaring a large stack-allocated array in main()',
     'Allocating with new and losing the last pointer to that memory without deleting it',
@@ -222,13 +222,13 @@ review the explanation.
     'Returning a reference to a local variable from a function',
   ]}
   correctAnswer={1}
-  explanation="A memory leak occurs when heap memory is allocated (via new/malloc) and the program loses all pointers to that allocation without freeing it. The memory remains allocated but unreachable for the rest of the program lifetime. Passing by value copies (no leak). Returning a reference to a local is undefined behaviour (dangling reference), not a leak. Stack memory is always reclaimed."
+  explanation="A memory leak occurs when heap memory is allocated (via new/malloc) and the program loses all pointers to that allocation without freeing it. The memory remains allocated but unreachable for the rest of the program lifetime. Passing by value copies (no leak). Returning a reference to a local is undefined behaviour (dangling reference), not a leak. [Stack memory](/glossary/) is always reclaimed."
   difficulty="medium"
  />
 
 ## Common Mistakes
 
-**Mixing new[] with delete (or new with delete[]):** Using `delete` on memory allocated with `new[]` (or vice versa) is undefined behaviour. The runtime may call the wrong number of destructors and corrupt heap metadata. Always match allocation form with deallocation form, or better yet, use std::vector or std::array instead of raw new[].
+**Mixing new[] with delete (or new with delete[]):** Using `delete` on memory allocated with `new[]` (or vice versa) is undefined behaviour. The runtime may call the wrong number of destructors and corrupt heap metadata. Always match allocation form with deallocation form, or better yet, use std::[vector](/glossary/) or std::array instead of raw new[].
 
 **Returning a reference to a local variable:** A function that returns `int&` to a stack-local variable creates a dangling reference, the local is destroyed when the function returns, and the reference points to invalid memory. This is undefined behaviour that may appear to work in debug builds but crash in release. Return by value or use heap allocation with smart pointers.
 
@@ -236,6 +236,6 @@ review the explanation.
 
 ## Cross-References
 
-- **[Memory Management Flashcards](/resource_management/1_ownership_and_raii/flashcards-memory-management/):** Interactive flashcards for quick revision of RAII and smart pointer concepts.
+- **[Memory Management Flashcards](/resource_management/1_ownership_and_raii/flashcards-memory-management/):** Interactive flashcards for quick revision of RAII and [smart pointer](/glossary/) concepts.
 - **Object-Oriented Programming:** OOP patterns that depend on proper resource management.
 - **[Error Handling](/function_architecture/2_error_handling/):** Exception safety patterns that use RAII for cleanup.

@@ -20,7 +20,7 @@ categories:
 
 ## Calling Java from Kotlin
 
-Kotlin code can call any Java class, method, or field without adapters or wrappers. This is a
+[Kotlin](/glossary/) code can call any Java class, method, or field without adapters or wrappers. This is a
 Fundamental design principle of the language.
 
 ```kotlin
@@ -231,7 +231,7 @@ Database.Companion.disconnect();  // without @JvmStatic
 ## SAM Conversions
 
 SAM (Single Abstract Method) conversions allow a lambda to be converted to a Java functional
-Interface implementation.
+[Interface](/glossary/) implementation.
 
 ```kotlin
 // Java functional interface
@@ -280,7 +280,7 @@ Generates three constructors accessible from Java: `Button(String)`, `Button(Str
 ### @Throws for Checked Exceptions
 
 Kotlin does not have checked exceptions, but Java callers may need them declared. Use `@Throws` to
-Specify which exceptions the function can throw.
+Specify which exceptions the [function](/glossary/) can throw.
 
 ```kotlin
 @Throws(IOException::class)
@@ -319,7 +319,7 @@ Interfaces for compatibility.
 
 - \*\* Ignoring platform types. Always annotate Java APIs with nullability annotations when both
   Java and Kotlin code share the codebase. Unannotated Java APIs create a null safety gap.
-- \*\* Forgetting `@JvmStatic` on companion object members. Without it, Java callers must use
+- \*\* Forgetting `@JvmStatic` on [companion object](/glossary/) members. Without it, Java callers must use
   `ClassName.Companion.method()`. Which is awkward.
 - \*\* Forgetting `@JvmOverloads` for constructors and methods with default parameters. Java cannot
   use Kotlin default parameters.
@@ -336,7 +336,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles (encapsulation, [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling

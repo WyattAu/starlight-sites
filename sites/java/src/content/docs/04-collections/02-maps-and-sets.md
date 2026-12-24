@@ -18,7 +18,7 @@ description: "maps keys to values. It is not part of the hierarchy, it models a 
 ## The `Map` Interface
 
 `Map<K,V>` maps keys to values. It is not part of the `Collection` hierarchy, it models a
-Fundamentally different abstraction. Each key maps to at most one value, and each key can appear
+Fundamentally different [abstraction](/glossary/). Each key maps to at most one value, and each key can appear
 only once.
 
 ```java
@@ -64,7 +64,7 @@ int missing = scores.getOrDefault("Dave", 0); // 0
 ```
 
 **Internal structure (JDK 8+):** `HashMap` stores entries in a `Node<K,V>[] table`. The index is
-`hash(key) & (table.length - 1)`. Each bucket starts as a linked list. When a bucket exceeds
+`hash(key) & (table.length - 1)`. Each bucket starts as a linked [list](/glossary/). When a bucket exceeds
 `TREEIFY_THRESHOLD` (default 8) entries, the list is converted to a red-black tree. When the tree
 Shrinks below `UNTREEIFY_THRESHOLD` (default 6), it reverts to a linked list.
 
@@ -168,7 +168,7 @@ NavigableMap<String, Integer> subMap =
 
 ### `ConcurrentHashMap`
 
-Thread-safe map designed for high-concurrency access. Uses fine-grained locking (lock stripping on
+[Thread](/glossary/)-safe map designed for high-concurrency access. Uses fine-grained locking (lock stripping on
 Buckets) to allow concurrent reads and writes to different segments. JDK 8+ uses CAS operations for
 even better concurrency.
 
@@ -244,7 +244,7 @@ map.forEach((key, value) -&gt; System.out.println(key + "=" + value));
 ## The `Set` Interface
 
 `Set<E>` is a collection that cannot contain duplicate elements. It models the mathematical set
-Abstraction. The `Set` interface extends `Collection` and adds no new methods, it only constrains
+Abstraction. The `Set` [interface](/glossary/) extends `Collection` and adds no new methods, it only constrains
 Behavior: `add` returns `false` if the element already exists.
 
 ## Set Implementations
@@ -300,8 +300,8 @@ ordered.add("B");
 
 ### `EnumSet`
 
-A specialized `Set` implementation for enum types. Backed by a bit vector. Extremely fast (O(1) for
-all operations) and memory-efficient. The iterator traverses elements in their natural enum
+A specialized `Set` implementation for [enum](/glossary/) types. Backed by a bit vector. Extremely fast (O(1) for
+all operations) and memory-efficient. The [iterator](/glossary/) traverses elements in their natural enum
 Declaration order.
 
 ```java
@@ -358,7 +358,7 @@ contract (from `Object.hashCode()` Javadoc):
 
 1. If two objects are equal according to `equals`. They **must** have the same hash code.
 2. If two objects have the same hash code, they are **not required** to be equal.
-3. If `equals` is called multiple times on the same object, it must consistently return the same
+3. If `equals` is called multiple times on the same [object](/glossary/), it must consistently return the same
    result (unless the object is modified).
 4. `hashCode` must be consistent with `equals`.
 
@@ -417,7 +417,7 @@ public int hashCode() {
 
 ### `Comparable<T>`
 
-Defines the **natural ordering** of a class. Implemented by the class itself.
+Defines the **natural ordering** of a [class](/glossary/). Implemented by the class itself.
 
 ```java
 public record Employee(String name, int salary) implements Comparable<Employee> {
@@ -522,7 +522,7 @@ System.out.println(unmodifiable); // [A, B, C]
 
 ## The `Collections` Utility Class
 
-`Collections` provides static methods for operating on collections:
+`Collections` provides [static](/glossary/) methods for operating on collections:
 
 ```java
 // Singleton and empty collections
@@ -769,7 +769,7 @@ TreeMap<List<String>, String> treeMap2 = new TreeMap<>(
 
 ### Composite Key with Records
 
-When you need a compound key for a `HashMap`. Use a record (or a properly implemented class with
+When you need a compound key for a `HashMap`. Use a [record](/glossary/) (or a properly implemented class with
 `equals` and `hashCode`):
 
 ```java
@@ -781,13 +781,13 @@ orgChart.computeIfAbsent(new CompositeKey("Engineering", "Senior"),
     k -> new ArrayList<>()).add(alice);
 ```
 
-Records automatically generate correct `equals` and `hashCode` based on all components, making them
+[Records](/glossary/) automatically generate correct `equals` and `hashCode` based on all components, making them
 Ideal for use as map keys and set elements.
 
 ### `IdentityHashMap`
 
 `IdentityHashMap` uses `==` (reference equality) instead of `equals()` for key comparison. This is
-Useful for implementing object graphs, serialization frameworks, or proxy-based caching where you
+Useful for implementing object graphs, [serialization](/glossary/) frameworks, or proxy-based caching where you
 Want distinct objects to remain distinct even if they are logically equal.
 
 ```java
@@ -995,10 +995,10 @@ implementation, and key applications.
 
 ## Intuition
 
-Maps associate keys with values, and Sets enforce uniqueness -- both rely on equals and hashCode to function correctly. HashMap is the workhorse: it hashes keys to find buckets, handles collisions with linked lists (treeified at 8 entries), and resizes when load factor exceeds 0.75. TreeMap keeps keys sorted using a red-black tree, enabling efficient range queries. ConcurrentHashMap provides thread-safe operations without locking the entire map, using CAS on individual buckets. HashSet is just a HashMap with a dummy value, and TreeSet wraps TreeMap. The equals/hashCode contract is non-negotiable: overriding equals without hashCode causes objects to vanish from hash-based collections.
+Maps associate keys with values, and Sets enforce uniqueness -- both rely on equals and hashCode to [function](/glossary/) correctly. [HashMap](/glossary/) is the workhorse: it hashes keys to find buckets, handles collisions with linked lists (treeified at 8 entries), and resizes when load factor exceeds 0.75. [TreeMap](/glossary/) keeps keys sorted using a red-black tree, enabling efficient range queries. ConcurrentHashMap provides thread-safe operations without locking the entire map, using CAS on individual buckets. [HashSet](/glossary/) is just a HashMap with a dummy value, and [TreeSet](/glossary/) wraps TreeMap. The equals/hashCode contract is non-negotiable: overriding equals without hashCode causes objects to vanish from hash-based collections.
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/collections-framework/) -- List, Queue, and collection hierarchy
-- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and concurrent collections
+- [Collections Framework](/04-collections/collections-framework/) -- List, [Queue](/glossary/), and collection hierarchy
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and [concurrent collections](/glossary/)
 - [Streams API](/05-streams/streams-api/) -- stream operations on maps and sets

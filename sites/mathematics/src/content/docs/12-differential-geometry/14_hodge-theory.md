@@ -24,16 +24,16 @@ one solving a PDE.
 
 That turns a topological invariant into a statement about analysis. The dimension
 of $H^k_{\mathrm{dR}}(M)$ equals the dimension of the space of harmonic $k$-forms,
-which is the eigenspace of a self-adjoint elliptic operator at eigenvalue zero -
+which is the eigenspace of a self-adjoint elliptic operator at [eigenvalue](/glossary/) zero -
 and so everything proved about self-adjoint operators in
 [the fundamental theorems](/11-functional-analysis/the-fundamental-theorems/)
-applies to topology. This is the cleanest instance of a pattern that runs through
+applies to [topology](/glossary/). This is the cleanest instance of a pattern that runs through
 all of geometry: to study topology, build an elliptic operator and compute its
 kernel.
 
 ## Intuition
 
-Picture the space of all $k$-forms as a big vector space, chopped into the
+Picture the space of all $k$-forms as a big [vector space](/glossary/), chopped into the
 subspace of exact forms $B^k$ sitting inside the closed forms $Z^k$. A cohomology
 class is a coset; a whole affine copy of $B^k$. The Riemannian metric gives the
 ambient space an orthogonal complement, and the Hodge theorem says: each coset
@@ -184,7 +184,7 @@ dual cell structures, here follows from $*^2 = 1$.
 **The flat torus $T^n$.** Take $M = \mathbb{R}^n/\mathbb{Z}^n$ with the flat
 metric. The $k$-forms $dx_{i_1}\wedge\dots\wedge dx_{i_k}$ have constant
 coefficients, and $\Delta$ on constant-coefficient forms is zero. So
-$\dim\mathcal{H}^k = \binom{n}{k}$ and every Betti number is binomial; computed
+$\dim\mathcal{H}^k = \binom{n}{k}$ and every Betti number is [binomial](/glossary/); computed
 without solving a PDE, because on a flat torus every form with constant
 coefficients is harmonic and there are no others. The general theorem says any
 metric on $T^n$ gives the same answer, which is the content: the Laplacian
@@ -210,9 +210,9 @@ That is a feature, not a defect, but it means Hodge theory answers "is there a
 canonical representative" at the cost of choosing a metric first.
 
 It sees no torsion, for the same reason de Rham theory does not: everything is a
-real vector space. $\mathbb{R}P^2$ remains the standing warning.
+real [vector](/glossary/) space. $\mathbb{R}P^2$ remains the standing warning.
 
-And on non-compact manifolds the theory changes character entirely: compactness
+And on non-compact manifolds the theory changes character entirely: [compactness](/glossary/)
 is what makes $\ker\Delta$ finite-dimensional, and without it the space of
 harmonic forms can be infinite-dimensional and the theorem fails. $L^2$ Hodge
 theory is the repair, and it is a genuinely different subject.
@@ -243,7 +243,7 @@ theory is the repair, and it is a genuinely different subject.
 ## Cross-References
 
 - **[De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/)**; the quotient that Hodge theory picks representatives for.
-- **[Differential Forms](/12-differential-geometry/differential-forms/)**; the exterior derivative and the Hodge star.
+- **[Differential Forms](/12-differential-geometry/differential-forms/)**; the exterior [derivative](/glossary/) and the Hodge star.
 - **[Riemannian Geometry](/12-differential-geometry/riemannian-geometry/)**; the metric inducing $*$ and $d^*$.
 - **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**; self-adjointness and the orthogonal decomposition used in §2.
 - **[Introduction to Algebraic Topology](/9-topology/introduction-to-algebraic-topology/)**; $b_k$, Poincaré duality, and the Mayer–Vietoris computation of $H^*(S^2)$ recovered analytically in §4.

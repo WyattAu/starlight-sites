@@ -68,7 +68,7 @@ $$
 
 Where $E_I = 13.6$ eV is the ionisation energy of hydrogen. Recombination occurs at
 $T_{\text{rec} \approx 3000}$ K (lower than $E_I/k_B \approx 158\,000$ K) because of the large
-photon-to-baryon ratio $\eta \sim 10^9$: even when $k_BT \ll E_I$ There are enough high-energy
+[photon](/glossary/)-to-baryon ratio $\eta \sim 10^9$: even when $k_BT \ll E_I$ There are enough high-energy
 photons in the tail of the Planck distribution to keep hydrogen ionised until the number of ionising
 photons drops sufficiently.
 
@@ -194,7 +194,7 @@ with $M \sim 10^{14}$--$10^{15}$ GeV explains the tiny neutrino masses.
    proton lifetimes.
 
 5. **Inflation is not a specific model:** Inflation is a paradigm (exponential expansion solving the
-   horizon, flatness, and monopole problems) supported by the near-scale-invariant CMB power
+   horizon, flatness, and monopole problems) supported by the near-scale-invariant CMB [power](/glossary/)
    spectrum. There are hundreds of specific inflation models (single-field, multi-field, hilltop,
    plateau, hybrid, eternal, etc.), and current data cannot distinguish between them.
 
@@ -215,7 +215,7 @@ $$
 (b) Using $P_{qq}(z) = C_F\left[\frac{1+z^2}{(1-z)_+}\right]$ where $(1-z)_+$ is the plus
 prescription, and the leading-order running
 $\alpha_s(Q^2) = \alpha_s(Q_0^2)/(1 + b_0\alpha_s(Q_0^2)\ln(Q^2/Q_0^2)/2\pi)$ Show that the average
-momentum fraction $\langle x \rangle_q$ decreases with $Q^2$.
+[momentum](/glossary/) fraction $\langle x \rangle_q$ decreases with $Q^2$.
 
 **Solution:**
 

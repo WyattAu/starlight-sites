@@ -49,9 +49,9 @@ Cloud computing is the on-demand delivery of compute power, database storage, ap
 
 ### Cloud Service Models
 
-1. **IaaS (Infrastructure as a Service)**: Provides virtualized computing resources
-2. **PaaS (Platform as a Service)**: Provides platform for developing applications
-3. **SaaS (Software as a Service)**: Provides software applications over the internet
+1. **[IaaS (Infrastructure as a Service)](/glossary/)**: Provides virtualized computing resources
+2. **[PaaS (Platform as a Service)](/glossary/)**: Provides platform for developing applications
+3. **[SaaS (Software as a Service)](/glossary/)**: Provides software applications over the internet
 
 ### AWS Global Infrastructure
 
@@ -66,7 +66,7 @@ Cloud computing is the on-demand delivery of compute power, database storage, ap
 ### AWS Shared Responsibility Model
 
 - **AWS Responsibility**: Security OF the cloud (hardware, software, networking, facilities)
-- **Customer Responsibility**: Security IN the cloud (data, identity, encryption, network traffic)
+- **Customer Responsibility**: Security IN the cloud (data, identity, [encryption](/glossary/), network traffic)
 
 ### AWS Identity and Access Management (IAM)
 
@@ -91,7 +91,7 @@ Cloud computing is the on-demand delivery of compute power, database storage, ap
 - **Amazon EC2**: Virtual servers in the cloud
 - **AWS Lambda**: Serverless compute service
 - **Amazon ECS**: Container orchestration service
-- **Amazon EKS**: Kubernetes service
+- **Amazon EKS**: [Kubernetes](/glossary/) service
 
 ### Storage Services
 
@@ -143,7 +143,7 @@ Cloud computing is the on-demand delivery of compute power, database storage, ap
 
 ### Question 1
 
-What is the AWS Shared Responsibility Model?
+What is the [AWS Shared Responsibility Model](/glossary/)?
 A) AWS is responsible for all security
 B) Customer is responsible for all security
 C) AWS secures the cloud, customer secures what's in the cloud

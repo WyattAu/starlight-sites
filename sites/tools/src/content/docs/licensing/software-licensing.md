@@ -24,13 +24,13 @@ categories:
 ### AGPLv3 (Affero General Public License v3)
 
 AGPLv3 is the GNU Affero General Public License version 3, published by the Free Software Foundation
-in 2007. It is identical to GPLv3 with one critical addition: **Section 13, the "Network
+in 2007. It is identical to GPLv3 with one critical addition: **Section 13, the "[Network](/glossary/)
 Interaction" clause.**
 
 Section 13 states that if you modify the program and offer users the ability to interact with it
 Remotely over a computer network, you must provide those users with the complete corresponding
 Source code of your version. This closes what is known as the **"ASP loophole"** (Application
-Service Provider loophole) present in GPLv2 and GPLv3, where hosting software as a service did not
+[Service](/glossary/) Provider loophole) present in GPLv2 and GPLv3, where hosting software as a service did not
 Trigger the distribution requirement because no copy was being "distributed" or "conveyed" in the
 Traditional copyright law sense.
 
@@ -54,7 +54,7 @@ Traditional copyright law sense.
 
 AGPLv3 combines the strong copyleft of GPLv3 with the network interaction trigger of Section 13. No
 other widely-used license requires source code distribution for network-accessible services. This
-Means AGPLv3 reaches situations where GPLv3 and GPLv2 do not: any SaaS deployment, any internal
+Means AGPLv3 reaches situations where GPLv3 and GPLv2 do not: any SaaS [deployment](/glossary/), any internal
 Microservice architecture where services communicate over HTTP, any web application.
 
 **Real-world consequences:**
@@ -143,7 +143,7 @@ Static linking, to the combined work as a whole. The specific rules:
   distributed under LGPLv3, regardless of whether the application that uses the library is
   statically or dynamically linked.
 
-**When proprietary apps CAN use LGPL libraries:** Dynamic linking is the safe path. If your
+**When proprietary apps CAN use LGPL libraries:** Dynamic linking is the safe [path](/glossary/). If your
 Application loads the LGPL library at runtime (via `dlopen`Shared library loading, or equivalent),
 Your application can remain proprietary. You must still provide the LGPL library source and allow
 Relinking, but your own code is not subject to copyleft.
@@ -241,7 +241,7 @@ Applied to new repositories on GitHub.
 
 **What you CAN do:**
 
-- Use, copy, modify, merge, publish, distribute, sublicense, and sell copies of the software
+- Use, copy, modify, [merge](/glossary/), publish, distribute, sublicense, and sell copies of the software
 - Use it in proprietary, closed-source products without any obligation to release your modifications
 - Distribute it under a different license entirely (the "sublicense" right, you can take MIT code
   and redistribute it under Apache 2.0, GPL, or even a proprietary license)
@@ -423,7 +423,7 @@ Permitted by law.
   license text redistribution requirements, which CC0 explicitly does not impose
 - CC0 is not formally GPL-compatible, the FSF considers public domain works to have "no license,"
   which can create theoretical problems in GPL compliance (in practice, public domain code can be
-  included in GPL projects because there are no copyright restrictions to conflict with)
+  included in GPL projects because there are no copyright restrictions to [conflict](/glossary/) with)
 
 **Use case:** CC0 is most commonly used for data sets, documentation, images, and other creative
 Works where the author genuinely wants no restrictions whatsoever. It is less common for software,
@@ -689,8 +689,8 @@ Holder (17 U.S.C. § 106(3)). Key forms of distribution:
 - **Physical distribution:** Shipping software on media (USB drives, optical discs)
 - **Electronic distribution:** Making software available for download from a server or file share
 - **Transferring a copy:** Giving a copy to another party on any medium
-- **Container distribution:** Shipping a Docker image or other container that contains the software
-a container image is a distributable artifact that embeds copies of the software
+- **[Container](/glossary/) distribution:** Shipping a [Docker](/glossary/) [image](/glossary/) or other container that contains the software
+a container image is a distributable [artifact](/glossary/) that embeds copies of the software
 - **Application store distribution:** Publishing software through an app store, package repository,
   or similar distribution channel
 
@@ -744,14 +744,14 @@ Increasingly relevant as containerization becomes the standard deployment model.
 
 **Does shipping a container count as distributing the software inside it?**
 
-Yes, in essentially all interpretations. A Docker image is a distributable artifact, when you push
+Yes, in essentially all interpretations. A Docker image is a distributable artifact, when you [push](/glossary/)
 an image to a registry (Docker Hub, ECR, GCR, etc.) and another party pulls it, you have distributed
 Copies of every piece of software in that image. This means:
 
 - If the container includes GPL-licensed code, the copyleft obligations apply to the entire
   container image as a combined work
 - If the container includes LGPL-licensed code, the dynamic linking analysis applies, but in
-  practice, container images often bundle statically linked binaries (via multi-stage builds), which
+  practice, container images often bundle statically linked binaries (via multi-[stage](/glossary/) builds), which
   means static linking rules apply
 - License notices must be included in the container image ( as files in the image filesystem)
 - For AGPLv3-licensed code in the container, network users must have access to the source code
@@ -820,7 +820,7 @@ your dependency tree and to identify compliance risks before they become legal p
   communicating software bill of materials (SBOM) and license information. The SPDX License List at
   spdx.org/licenses/ provides canonical, standardized identifiers for every known license. These
   identifiers can be used in `package.json`, `Cargo.toml`, `pyproject.toml` and other package manifests.
-- **FOSSA, Snyk, Black Duck**, commercial dependency scanning tools that provide license compliance
+- **FOSSA, Snyk, [Black](/glossary/) Duck**, commercial dependency scanning tools that provide license compliance
   reports, vulnerability scanning, and SBOM generation.
 
 **Manual approaches:**

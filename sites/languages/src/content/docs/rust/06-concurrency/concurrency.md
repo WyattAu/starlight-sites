@@ -44,7 +44,7 @@ handle.join().unwrap();
 ### Moving Data into Threads
 
 The closure passed to `thread::spawn` must own all captured values or borrow them for `'static`. The
-`move` keyword transfers ownership into the thread's closure:
+`move` keyword transfers [ownership](/glossary/) into the thread's closure:
 
 ```rust
 use std::thread;
@@ -118,7 +118,7 @@ From the parent scope. They are safer (no `'static` requirement) and more ergono
 
 ## Message Passing
 
-Rust's channel implementation is based on the actor model, threads communicate by sending messages,
+Rust's channel implementation is based on the [actor model](/glossary/), threads communicate by sending messages,
 Not by sharing memory.
 
 ### `mpsc` Channels
@@ -308,7 +308,7 @@ for handle in handles {
 
 `Arc` vs `Rc`:
 
-- `Arc` uses atomic operations for reference counting, thread-safe but slower.
+- `Arc` uses atomic operations for [reference counting](/glossary/), thread-safe but slower.
 - `Rc` uses non-atomic reference counting, not thread-safe but faster.
 - `Rc` does not implement `Send` or `Sync`the compiler prevents cross-thread use.
 
@@ -464,7 +464,7 @@ OS threads are expensive: each thread uses 8 MB of stack (default on Linux), con
 with thousands of concurrent tasks (web servers, database connections), threads do not scale
 Efficiently.
 
-Async/await provides lightweight concurrency, thousands of tasks on a handful of OS threads.
+[Async/await](/glossary/) provides lightweight concurrency, thousands of tasks on a handful of OS threads.
 
 ### `Future` Trait
 
@@ -689,7 +689,7 @@ Coming from JavaScript's `Promise.race`.
 ### Data Races vs Race Conditions
 
 A **data race** is undefined behavior, two threads access the same memory location concurrently, at
-least one of them writes, and there is no synchronization. Rust's type system prevents data races at
+least one of them writes, and there is no synchronization. Rust's type system prevents [data races](/glossary/) at
 Compile time (in safe code).
 
 A **race condition** is a logical error where the outcome depends on the timing of concurrent
@@ -903,7 +903,7 @@ cannot see).
    `Weak<T>` to break cycles, especially in graph data structures and observer patterns.
 
 5. **Not using scoped threads when possible.** `thread::spawn` requires `'static` bounds, forcing
-   you to `move` or `Arc` everything. `thread::scope` allows borrowing and is safer and more
+   you to `move` or `Arc` everything. `thread::scope` allows [borrowing](/glossary/) and is safer and more
    ergonomic.
 
 6. **Atomic ordering mistakes.** Using `Ordering::Relaxed` when you need `Release`/`Acquire`

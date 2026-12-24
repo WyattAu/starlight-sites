@@ -13,7 +13,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Rust -- Interactive Practice
 
-10 auto-graded practice problems covering core Rust concepts from ownership to concurrency. Select
+10 auto-graded practice problems covering core Rust concepts from [ownership](/glossary/) to concurrency. Select
 an answer, submit, and review the explanation.
 
 ## Worked Examples
@@ -98,7 +98,7 @@ r1=hello world, r2=hello world
 Final: hello world!
 ```
 
-**Key insight:** Rust's borrow checker ensures you can have either many immutable references OR one mutable reference, never both simultaneously. This prevents data races at compile time.
+**Key insight:** Rust's [borrow](/glossary/) checker ensures you can have either many immutable references OR one mutable reference, never both simultaneously. This prevents data races at compile time.
 
 ---
 
@@ -158,7 +158,7 @@ Hello, Alice!
 First char: A
 ```
 
-**Key insight:** `Option<T>` replaces null with a type-safe enum. Use `match`, `if let`, `map`, `and_then`, and `?` to handle optional values without panicking.
+**Key insight:** `Option<T>` replaces null with a type-safe [enum](/glossary/). Use `match`, `if let`, `map`, `and_then`, and `?` to handle optional values without panicking.
 
 ---
 
@@ -220,7 +220,7 @@ Breaking news: Rust Ownership: Ownership prevents memory leaks...
 Preview: Rust Ownership: Owner...
 ```
 
-**Key insight:** Traits define shared behavior. Generic functions with trait bounds (`impl Trait` or `T: Trait`) work with any type that implements the required traits, enabling zero-cost polymorphism.
+**Key insight:** Traits define shared behavior. [Generic](/glossary/) functions with [trait](/glossary/) bounds (`impl Trait` or `T: Trait`) work with any type that implements the required traits, enabling zero-cost polymorphism.
 
 ---
 
@@ -236,7 +236,7 @@ Preview: Rust Ownership: Owner...
 
 ### Lifetimes and Trait Bounds
 
-<PracticeProblem client:only="solid-js" question={`Why does this function compile without explicit lifetime annotations?\n\`fn first_word(s: &str) -> &str { ... }\`, `} options={[ 'Lifetime elision rule 2 applies: with one input lifetime, it is assigned to all output references', 'Lifetimes are optional for all functions in Rust', 'The compiler infers a static lifetime for the return value', 'It would not compile -- explicit annotations are always required', ]} correctAnswer={0} explanation="Rust has three lifetime elision rules for function signatures. Rule 2 states: if there is exactly one input lifetime parameter, that lifetime is assigned to all output lifetime parameters. Since first_word has one reference parameter (s: &str), the output &str automatically gets the same lifetime. The function is equivalent to fn first_word<'a>(s: &'a str) -> &'a str." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`Why does this function compile without explicit lifetime annotations?\n\`fn first_word(s: &str) -> &str { ... }\`, `} options={[ 'Lifetime elision rule 2 applies: with one input lifetime, it is assigned to all output references', 'Lifetimes are optional for all functions in Rust', 'The compiler infers a static lifetime for the return value', 'It would not compile -- explicit annotations are always required', ]} correctAnswer={0} explanation="Rust has three [lifetime](/glossary/) elision rules for function signatures. Rule 2 states: if there is exactly one input lifetime parameter, that lifetime is assigned to all output lifetime parameters. Since first_word has one reference parameter (s: &str), the output &str automatically gets the same lifetime. The function is equivalent to fn first_word<'a>(s: &'a str) -> &'a str." difficulty="medium"  />
 
 <PracticeProblem client:only="solid-js" question={`What constraint does the trait bound \`T: Clone + std::fmt::Display\` impose on a generic type T?`} options={[ 'T must implement both Clone and Display traits, enabling .clone() calls and formatting with {}', 'T must be either Clone or Display, but not necessarily both', 'T must inherit from Clone and Display as base classes', 'T must be a primitive type that can be printed and copied', ]} correctAnswer={0} explanation="The + syntax in trait bounds means T must implement all listed traits simultaneously. T: Clone + Display means T must have both clone() (from Clone) and fmt::Display (enabling {} formatting). This allows the generic function to call .clone() and use {} format syntax on any T passed to it. Multiple bounds use + to combine them, and where clauses can express more complex constraints." difficulty="medium"  />
 
@@ -260,7 +260,7 @@ Preview: Rust Ownership: Owner...
 
 ## Intuition
 
-**Rust combines low-level control with high-level ergonomics:** Pattern matching, algebraic data types (Option, Result), and traits provide expressive abstractions without runtime overhead. Zero-cost abstractions mean you do not pay for features you do not use.
+**Rust combines low-level control with high-level ergonomics:** [Pattern matching](/glossary/), algebraic data types (Option, [Result](/glossary/)), and traits provide expressive abstractions without runtime overhead. Zero-cost abstractions mean you do not pay for features you do not use.
 
 **Why it matters:** Rust's memory safety guarantees make it ideal for systems programming, embedded devices, and performance-critical applications.
 
@@ -272,7 +272,7 @@ Preview: Rust Ownership: Owner...
 
 **Forgetting that match must be exhaustive:** Rust requires match to handle all possible cases. A missing arm causes a compilation error. Use _ as a catch-all when you dont need to handle all cases explicitly.
 
-**Not using `Result` for error handling:** Rust prefers `Result<T, E>` over panics for recoverable errors. Functions that can fail return `Result`, and callers must handle the error with match, ?, or .unwrap(). Panicking should be reserved for truly unrecoverable situations.
+**Not using `Result` for error handling:** Rust prefers `Result<T, E>` over panics for recoverable errors. Functions that can fail return `Result`, and callers must handle the error with match, ?, or .[unwrap()](/glossary/). Panicking should be reserved for truly unrecoverable situations.
 
 ## Cross-References
 

@@ -81,7 +81,7 @@ $$
 $$
 
 Equality holds only for reversible processes. This implies the existence of a state function $S$
-(entropy) such that:
+([entropy](/glossary/)) such that:
 
 $$
 dS \geq \frac{\delta q}{T}
@@ -135,7 +135,7 @@ $$
 
 ### 2.4 The Third Law
 
-**Theorem 3 (Third Law of Thermodynamics):** The entropy of a perfect crystal at absolute zero is zero:
+**Theorem 3 (Third Law of [Thermodynamics](/glossary/)):** The entropy of a perfect crystal at absolute zero is zero:
 
 $$
 \lim_{T \to 0} S = 0
@@ -157,7 +157,7 @@ $$
 dA = -S\,dT - P\,dV
 $$
 
-**Definition 3 (Gibbs Free Energy):**
+**Definition 3 ([Gibbs Free Energy](/glossary/)):**
 
 $$
 G = H - TS = U + PV - TS
@@ -376,10 +376,10 @@ $$
 
 ### 8.3 Le Chatelier's Principle
 
-**Definition 6 (Le Chatelier's Principle):** If a system at equilibrium is subjected to a disturbance,
+**Definition 6 ([Le Chatelier's Principle](/glossary/)):** If a system at equilibrium is subjected to a disturbance,
 the system shifts to partially counteract the change.
 
-- Increasing $T$ favors the endothermic direction.
+- Increasing $T$ favors the [endothermic](/glossary/) direction.
 - Increasing $P$ favors the direction with fewer moles of gas.
 - Adding a reactant shifts equilibrium toward products.
 
@@ -387,7 +387,7 @@ the system shifts to partially counteract the change.
 
 ### 9.1 Hess's Law
 
-**Theorem 8 (Hess's Law):** The enthalpy change for a reaction is independent of the pathway; it equals
+**Theorem 8 ([Hess's Law](/glossary/)):** The enthalpy change for a reaction is independent of the pathway; it equals
 the sum of enthalpy changes for any series of steps into which the reaction can be divided.
 
 $$
@@ -438,13 +438,13 @@ For a binary mixture: $n_A\,d\mu_A + n_B\,d\mu_B = 0$.
 
 ### 10.3 Chemical Potential of Real Solutions
 
-For a real solution, the chemical potential is:
+For a real [solution](/glossary/), the chemical potential is:
 
 $$
 \mu_i = \mu_i^\circ + RT\ln a_i = \mu_i^\circ + RT\ln(\gamma_i\,x_i)
 $$
 
-where $\gamma_i$ is the activity coefficient and $x_i$ is the mole fraction. For ideal solutions
+where $\gamma_i$ is the activity coefficient and $x_i$ is the [mole](/glossary/) fraction. For ideal solutions
 ($\gamma_i = 1$):
 
 $$
@@ -528,7 +528,7 @@ $$
    Use $dU = \delta q + \delta w$, not $dU = T\,dS + \ldots$ for irreversible processes.
 2. **Using $\Delta G < 0$ as the sole spontaneity criterion.** This only applies at constant $T$ and $P$.
    **Fix:** Use $dA < 0$ at constant $T$, $V$, or $dS > 0$ for isolated systems.
-3. **Ignoring the standard state.** $\Delta G^\circ$ and $K$ are related, but $\Delta G = \Delta G^\circ + RT\ln Q$,
+3. **Ignoring the [standard state](/glossary/).** $\Delta G^\circ$ and $K$ are related, but $\Delta G = \Delta G^\circ + RT\ln Q$,
    where $Q$ is the reaction quotient. **Fix:** Only at equilibrium does $\Delta G = 0$ and $Q = K$.
 4. **Assuming $\Delta H$ and $\Delta S$ are temperature-independent.** This is an approximation valid
    only over small temperature ranges. **Fix:** Use Kirchhoff's law or integrate $C_p$ data when
@@ -536,9 +536,9 @@ $$
 5. **Confusing intensive and extensive properties.** $G$ is extensive; $\mu = G/n$ is intensive. **Fix:**
    Always use molar quantities when comparing substances with different amounts.
 6. **Wrong sign in the Clausius-Clapeyron equation.** The negative sign appears because $\ln(P)$
-   decreases as $1/T$ increases for exothermic vaporization. **Fix:** Write it as
+   decreases as $1/T$ increases for [exothermic](/glossary/) vaporization. **Fix:** Write it as
    $\ln(P_2/P_1) = -(\Delta H/R)(1/T_2 - 1/T_1)$ and check units.
-7. **Applying the ideal gas law to phase equilibrium without correction.** The integrated
+7. **Applying the [ideal gas law](/glossary/) to phase equilibrium without correction.** The integrated
    Clausius-Clapeyron equation assumes $V_g \gg V_l$ and ideal gas behavior. **Fix:** Use fugacity
    corrections for high-pressure systems.
 
@@ -589,7 +589,7 @@ Thermodynamics tells us which processes can happen and how much energy they invo
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Chemical Kinetics        | WyattsNotes | [View](/1-physical-chemistry/chemical-kinetics/)                  |
+| Chemical [Kinetics](/glossary/)        | WyattsNotes | [View](/1-physical-chemistry/chemical-kinetics/)                  |
 | Quantum Chemistry        | WyattsNotes | [View](/1-physical-chemistry/quantum-chemistry/)                  |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)               |
 | Thermodynamics, MIT 5.60| MIT OCW     | [View](https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/) |

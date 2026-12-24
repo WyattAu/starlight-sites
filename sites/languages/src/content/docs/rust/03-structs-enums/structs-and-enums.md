@@ -391,7 +391,7 @@ Contains itself recursively.
 
 ## Pattern Matching
 
-Pattern matching is Rust's primary control flow mechanism for enums and is exhaustively checked by
+[Pattern matching](/glossary/) is Rust's primary control flow mechanism for enums and is exhaustively checked by
 the compiler.
 
 ### `match` Expressions
@@ -600,7 +600,7 @@ Ends.
 
 ### `matches!` Macro
 
-The `matches!` macro is a concise way to check whether a value matches a pattern:
+The `matches!` [macro](/glossary/) is a concise way to check whether a value matches a pattern:
 
 ```rust
 let x = Some(5);
@@ -883,7 +883,7 @@ let opt: Option<i32> = res.ok(); // Some(42)
 
 2. **Struct update syntax and partial moves.** `Struct { ..other }` moves the remaining fields. If
    `other` has any `Drop` types, the entire struct is considered partially moved and cannot be used
-   as a whole afterward. This is correct behavior, you have transferred ownership of some fields.
+   as a whole afterward. This is correct behavior, you have transferred [ownership](/glossary/) of some fields.
 
 3. **Matching on references without understanding match ergonomics.** Pre-2021 Rust required
    explicit `&` in patterns when matching through references. Match ergonomics simplify this, but
@@ -936,7 +936,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
+- ownership, [borrowing](/glossary/), and lifetimes
 - structs, enums, and pattern matching
 - traits and generics
 - error handling (Result, Option)

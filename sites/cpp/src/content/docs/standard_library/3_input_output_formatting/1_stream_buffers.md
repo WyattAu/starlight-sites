@@ -29,7 +29,7 @@ The C++ I/O system is built on a layered architecture. High-level stream classes
 `std::ostream`) perform formatting and parsing, then delegate actual character transfer to a
 Low-level **stream buffer** (`std::basic_streambuf`). Locales provide a collection of **facets** ---
 Polymorphic classes that encapsulate cultural conventions like numeric formatting, character
-Classification, and collation. This section covers the stream buffer abstraction, its standard
+Classification, and collation. This section covers the stream buffer [abstraction](/glossary/), its standard
 Specializations, locale facets, and custom stream buffer implementation.
 
 ### The Stream Buffer Abstraction
@@ -41,7 +41,7 @@ I/O [N4950 §30.4]. A stream buffer manages two character buffers:
 - **Get area** (input buffer): characters read from the source and available for consumption.
 
 The stream buffer is responsible for the actual transfer of characters between these in-memory
-Buffers and the external device (file, console, string, network socket). The high-level stream
+Buffers and the external device (file, console, [string](/glossary/), network socket). The high-level stream
 Classes (`std::istream`, `std::ostream`) are thin wrappers that perform formatting and parsing, then
 Delegate the actual I/O to their associated stream buffer.
 
@@ -72,7 +72,7 @@ The standard stream buffer operations [N4950 §30.4.4] are:
 
 <div class="table-wrap">
 
-| Virtual Function            | Direction | Purpose                                                                                |
+| [Virtual Function](/glossary/)            | Direction | Purpose                                                                                |
 | :-------------------------- | :-------- | :------------------------------------------------------------------------------------- |
 | `overflow(int_type c)`      | Output    | Called when the put area is full; writes buffered characters and optionally stores `c` |
 | `underflow()`               | Input     | Called when the get area is empty; fills the get area from the source                  |
@@ -139,7 +139,7 @@ Conventions for text processing [N4950 §30.3]. The standard defines facets for 
 Classification, numeric formatting, collation, time formatting, and message catalogs.
 
 Each facet is identified by a `std::locale::id` static member and accessed via
-`std::use_facet&lt;F>(loc)`. The locale object holds a reference-counted set of facets; copying a
+`std::use_facet&lt;F>(loc)`. The locale [object](/glossary/) holds a [reference](/glossary/)-counted set of facets; copying a
 Locale is cheap (shared ownership) [N4950 §30.3.1].
 
 The standard facets [N4950 §30.3.1.1.2]:
@@ -190,7 +190,7 @@ void locale_facet_demo() {
 :::note
 `""` locale (empty string) selects the user's preferred locale from environment variables (`LC_ALL`
 `LC_NUMERIC`, `LANG`). Be aware that locale-sensitive operations are **not** thread-safe in the
-Standard: `std::locale::global()` modifies a global variable and is not safe to call concurrently
+Standard: `std::locale::global()` modifies a global [variable](/glossary/) and is not safe to call concurrently
 [N4950 §30.3.1.3].
 :::
 
@@ -306,7 +306,7 @@ void rdbuf_redirection_demo() {
 }
 ```
 
-This technique is used in unit testing to capture `std::cout` output for assertion. The call to
+This technique is used in unit testing to capture `std::cout` output for [assertion](/glossary/). The call to
 `rdbuf(new_buf)` returns the previous buffer, which must be saved and restored to avoid dangling
 State.
 
@@ -353,9 +353,9 @@ The stream buffer provides three input-related virtual functions [N4950 §30.4.4
 
 <div class="table-wrap">
 
-| Function       | Purpose                                                  | Modifies `gptr`? |
+| [Function](/glossary/)       | Purpose                                                  | Modifies `gptr`? |
 | :------------- | :------------------------------------------------------- | :--------------- |
-| `underflow()`  | Fill the get area from the source; return the first char | No (peek)        |
+| `underflow()`  | Fill the get area from the source; return the first [char](/glossary/) | No (peek)        |
 | `uflow()`      | Call `underflow()`Then advance `gptr`                    | Yes (consume)    |
 | `pbackfail(c)` | Put a character back into the get area (unget)           | Yes (retreat)    |
 
@@ -624,7 +624,7 @@ void stream_state_demo() {
    or be lost. Either stay synchronized (the default) or use only one I/O system.
 
 4. **`rdbuf()` ownership:** `std::cout.rdbuf(new_buf)` does **not** delete the old buffer. It
-   replaces the pointer. If you dynamically allocate a custom stream buffer, you must delete it
+   replaces the [pointer](/glossary/). If you dynamically allocate a custom stream buffer, you must delete it
    yourself after restoring the original buffer. Alternatively, wrap the buffer in a
    `std::unique_ptr` and manage its lifetime explicitly.
 

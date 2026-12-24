@@ -37,20 +37,20 @@ graph TD
    snapshots. All writes are handled as atomic transactions. The DMU also manages the ARC (Adaptive
    Replacement Cache).
 3. **SPA (Storage Pool Allocator):** The lowest layer that manages physical storage. It handles vdev
-   topology, I/O scheduling, checksumming, compression, and self-healing.
+   topology, I/O scheduling, checksumming, [compression](/glossary/), and self-healing.
 
 ### Copy-on-Write Transaction Model
 
 ZFS never overwrites data in place. Every write creates a new copy of the data block, and only after
-the new block is written and its checksum verified does ZFS update the metadata to point to the new
+the new block is written and its [checksum](/glossary/) verified does ZFS update the [metadata](/glossary/) to point to the new
 Block. This has several consequences:
 
-- **Snapshots are instantaneous and free** (initially). A snapshot is a marker in the transaction
+- **Snapshots are instantaneous and free** (initially). A [snapshot](/glossary/) is a marker in the transaction
   history that prevents old blocks from being freed.
 - **No write hole.** Unlike hardware RAID, a power loss during a write cannot leave data and parity
   in an inconsistent state. Either the old data or the new data is referenced, never a partial
   update.
-- **Fragmentation is inevitable.** Over time, as blocks are updated and freed, the pool becomes
+- **[Fragmentation](/glossary/) is inevitable.** Over time, as blocks are updated and freed, the pool becomes
   fragmented. This is the primary trade-off of copy-on-write.
 
 ### Merkle Tree and Checksumming
@@ -103,7 +103,7 @@ Excellent collision resistance.
 
 ### vdev Types
 
-A ZFS pool (zpool) is constructed from one or more vdevs (virtual devices). The vdev is the
+A ZFS [pool (zpool)](/glossary/) is constructed from one or more vdevs (virtual devices). The vdev is the
 Fundamental unit of redundancy and performance. Data is striped across vdevs for performance.
 
 ```mermaid
@@ -124,9 +124,9 @@ graph TD
 | ------------- | ---------- | ---------------- | ------------------- | ----------------- | ---------------- |
 | stripe (none) | 1          | None             | 100%                | N ×               | N ×              |
 | mirror        | 2          | N-1 drives       | 1/N ×               | 1 × (per mirror)  | N ×              |
-| raidz1        | 3          | 1 drive          | (N-1)/N ×           | Moderate          | Good             |
-| raidz2        | 4          | 2 drives         | (N-2)/N ×           | Moderate          | Good             |
-| raidz3        | 5          | 3 drives         | (N-3)/N ×           | Moderate          | Good             |
+| [raidz1](/glossary/)        | 3          | 1 drive          | (N-1)/N ×           | Moderate          | Good             |
+| [raidz2](/glossary/)        | 4          | 2 drives         | (N-2)/N ×           | Moderate          | Good             |
+| [raidz3](/glossary/)        | 5          | 3 drives         | (N-3)/N ×           | Moderate          | Good             |
 | draid1        | 3          | 1 drive + spare  | Similar to raidz1   | Good              | Good             |
 | draid2        | 4          | 2 drives + spare | Similar to raidz2   | Good              | Good             |
 
@@ -144,7 +144,7 @@ Write:
 - Medium writes may leave some sectors unused (wasted space).
 
 This is why RAIDZ capacity is slightly less than the theoretical (N-P)/N formula, where P is the
-Parity count. The actual usable capacity depends on the recordsize and write patterns.
+Parity count. The actual usable capacity depends on the [recordsize](/glossary/) and write patterns.
 
 ### ashift (Sector Size)
 
@@ -153,7 +153,7 @@ Set at pool creation time and cannot be changed afterward.
 
 <div class="table-wrap">
 
-| ashift | Sector Size | When to Use                                 |
+| [ashift](/glossary/) | Sector Size | When to Use                                 |
 | ------ | ----------- | ------------------------------------------- |
 | 9      | 512 bytes   | Legacy drives only                          |
 | 12     | 4 KB        | Most modern HDDs and SSDs                   |
@@ -164,7 +164,7 @@ Set at pool creation time and cannot be changed afterward.
 
 :::caution
 With 4 KB physical sectors causes read-modify-write amplification, devastating performance. On
-TrueNAS, the default `ashift` is 12, which is correct for virtually all modern drives.
+[TrueNAS](/glossary/), the default `ashift` is 12, which is correct for virtually all modern drives.
 :::
 
 ### Pool Creation Examples
@@ -197,7 +197,7 @@ zpool create -o ashift=12 tank \
 
 ### Datasets and Properties
 
-A dataset (zfs filesystem) is a logical namespace within a pool. Each dataset has its own
+A [dataset](/glossary/) (zfs filesystem) is a logical namespace within a pool. Each dataset has its own
 Properties, mount point, and can have its own snapshots, quotas, and compression settings.
 
 ```bash
@@ -225,9 +225,9 @@ zfs get all tank/data
 | recordsize     | 128K                    | Maximum block size for a file      | 128K for media, 16K-64K for VMs, 8K for databases     |
 | dedup          | off                     | Deduplicate blocks                 | Generally off (high memory cost)                      |
 | sync           | standard                | Synchronous write behavior         | `standard` for NFS, `disabled` for scratch            |
-| logbias        | latency                 | Optimize for latency vs throughput | `latency` for databases, `throughput` for media       |
+| logbias        | latency                 | Optimize for latency vs [throughput](/glossary/) | `latency` for databases, `throughput` for media       |
 | primarycache   | all                     | What to store in ARC               | `all` for most workloads                              |
-| secondarycache | all                     | What to store in L2ARC             | `all` if L2ARC present                                |
+| secondarycache | all                     | What to store in [L2ARC](/glossary/)             | `all` if L2ARC present                                |
 
 </div>
 
@@ -243,7 +243,7 @@ Variable-size blocks up to this maximum. The optimal recordsize depends on the w
 | Media files (video, audio, images) | 128K (default)         | Large sequential reads benefit from large blocks |
 | Virtual machine images             | 64K or 16K             | VMs do mixed random/sequential I/O               |
 | Databases (MySQL, PostgreSQL)      | 8K or 16K              | Match the database page size                     |
-| General file storage               | 128K                   | Good balance for mixed workloads                 |
+| General [file storage](/glossary/)               | 128K                   | Good balance for mixed workloads                 |
 | NFS home directories               | 128K                   | Mixed workload, default is fine                  |
 
 </div>
@@ -407,7 +407,7 @@ Acceptable. Consumer NVMe SSDs without PLP should not be used as SLOG devices.
 
 ### Scrub
 
-A scrub reads all data in the pool and verifies checksums. If a checksum mismatch is detected (the
+A [scrub](/glossary/) reads all data in the pool and verifies checksums. If a checksum mismatch is detected (the
 Block is corrupted), ZFS automatically repairs it from a redundant copy (mirror or parity).
 
 ```bash
@@ -433,7 +433,7 @@ zpool status tank
 
 ### Resilver
 
-A resilver rebuilds the data on a replaced drive. Unlike traditional RAID rebuilds, ZFS resilvers
+A [resilver](/glossary/) rebuilds the data on a replaced drive. Unlike traditional RAID rebuilds, ZFS resilvers
 only copy the actual data (not the entire disk), and they prioritize data based on its metadata
 Importance.
 
@@ -465,7 +465,7 @@ Resilver progress and ensure the pool is healthy before and after.
 
 ### Incremental Replication
 
-ZFS send/receive is the native mechanism for replicating datasets between pools or systems. It works
+[ZFS send/receive](/glossary/) is the native mechanism for replicating datasets between pools or systems. It works
 at the block level, sending only the changed blocks between two snapshots.
 
 ```bash
@@ -491,7 +491,7 @@ zfs send -w tank/data@snapshot1 | zfs recv backup/data
 | Full periodic                         | High      | High    | Low        |
 | Incremental periodic                  | Low       | Medium  | Medium     |
 | Continuous (zfs-auto-snapshot + cron) | Low       | Medium  | Medium     |
-| TrueNAS replication task              | Low       | Medium  | Low (GUI)  |
+| TrueNAS [replication](/glossary/) task              | Low       | Medium  | Low (GUI)  |
 
 </div>
 
@@ -567,7 +567,7 @@ TB.
 
 ### Setting dedup=on Without Sufficient RAM
 
-Deduplication maintains an in-memory hash table of every unique block. This table requires
+[Deduplication](/glossary/) maintains an in-memory hash table of every unique block. This table requires
 Approximately 320 bytes per unique block. A 10 TB pool with 4 TB of unique data can require 100+ GB
 of RAM for the dedup table. If the system runs out of RAM and must swap, performance collapses. Only
 Enable dedup if your data is highly redundant (VM templates, ISO images) and you have sufficient
@@ -614,7 +614,7 @@ zpool create -o ashift=12 -O compression=lz4 -O atime=off tank \
 ```
 
 Mirror pools provide the best random I/O performance because every vdev can serve reads
-Independently. A 6-disk mirror pool (3 mirror vdevs) can serve 3× the random IOPS of a single disk.
+Independently. A 6-disk mirror pool (3 mirror vdevs) can serve 3× the random IOPS of a [single disk](/glossary/).
 
 ### RAIDZ2 Pool Design
 
@@ -676,7 +676,7 @@ HDD vdev, dramatically improving directory listing performance.
 
 <div class="table-wrap">
 
-| Data Type                         | lz4 Ratio | zstd-3 Ratio | Compressible |
+| Data Type                         | lz4 Ratio | [zstd](/glossary/)-3 Ratio | Compressible |
 | --------------------------------- | --------- | ------------ | ------------ |
 | Text files (source code, docs)    | 2.0–3.0x  | 2.5–4.0x     | Yes          |
 | JSON, XML, CSV                    | 3.0–5.0x  | 4.0–7.0x     | Yes          |
@@ -734,7 +734,7 @@ The replacement algorithm:
   not its content.
 - If a ghost entry is accessed again (cache miss → hit in ghost list), the data is fetched from disk
   and placed at the head of the appropriate active list.
-- The ARC size is bounded by `arc_max` (primary cache) and `arc_meta_limit` (metadata cache).
+- The [ARC size](/glossary/) is bounded by `arc_max` (primary cache) and `arc_meta_limit` (metadata cache).
 
 ### ARC Metadata Limit
 
@@ -762,7 +762,7 @@ kstat -p zfs:0:arcstats:arc_meta_max
 
 | Property      | Values                               | Default       | Description                  |
 | ------------- | ------------------------------------ | ------------- | ---------------------------- |
-| compression   | off, lz4, lzjb, zstd, gzip-1..9, zle | lz4 (TrueNAS) | Compress data before writing |
+| compression   | off, lz4, lzjb, zstd, [gzip](/glossary/)-1..9, zle | lz4 (TrueNAS) | Compress data before writing |
 | compressratio | Read-only                            | 1.00x         | Current compression ratio    |
 
 </div>
@@ -785,9 +785,9 @@ kstat -p zfs:0:arcstats:arc_meta_max
 
 | Property       | Values       | Default | Description                                   |
 | -------------- | ------------ | ------- | --------------------------------------------- |
-| quota          | Size or none | none    | Maximum space for dataset + children          |
+| [quota](/glossary/)          | Size or none | none    | Maximum space for dataset + children          |
 | refquota       | Size or none | none    | Maximum space for dataset only (not children) |
-| reservation    | Size or none | none    | Minimum space guaranteed for dataset          |
+| [reservation](/glossary/)    | Size or none | none    | Minimum space guaranteed for dataset          |
 | refreservation | Size or none | none    | Minimum space for dataset only                |
 
 </div>
@@ -937,7 +937,7 @@ Force export if necessary.
 | Two disk failures in RAIDZ2   | No data loss, no redundancy      | Replace both disks, resilver |
 | Two disk failures in RAIDZ1   | **Total data loss**              | Restore from backup          |
 | Cache device failure          | Performance degradation only     | Remove and replace cache     |
-| SLOG device failure           | Sync writes fall back to pool    | Remove and replace SLOG      |
+| SLOG device failure           | [Sync writes](/glossary/) fall back to pool    | Remove and replace SLOG      |
 
 </div>
 
@@ -951,7 +951,7 @@ ZFS batches writes into transaction groups for efficiency:
 2. The block is checksummed and added to the current TXG.
 3. When the TXG fills (every ~5 seconds) or is flushed, the entire group is written to disk
    atomically.
-4. The ZIL (ZFS Intent Log) ensures that synchronous writes survive power loss by writing the intent
+4. The [ZIL (ZFS Intent Log)](/glossary/) ensures that synchronous writes survive power loss by writing the intent
    to the log before the TXG is flushed.
 
 ### ZIL (ZFS Intent Log)
@@ -1179,4 +1179,4 @@ linked above.
 
 - [Sharing and Permissions](/02-sharing-and-permissions/sharing-and-permissions/) -- ZFS datasets are shared through protocols like SMB and NFS, connecting pool management to file access.
 - [Backup and Replication](/03-backup-and-replication/backup-and-replication/) -- ZFS snapshots are the foundation for replication-based backup strategies.
-- [ZFS Encryption](/zfs-encryption/) -- Encryption is configured at the dataset level, building on the ZFS pool and dataset architecture.
+- [ZFS Encryption](/zfs-encryption/) -- [Encryption](/glossary/) is configured at the dataset level, building on the ZFS pool and dataset architecture.

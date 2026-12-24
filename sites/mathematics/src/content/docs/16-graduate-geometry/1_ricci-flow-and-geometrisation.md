@@ -28,7 +28,7 @@ Attempt these from memory *before* reading.
 - State the heat equation. What does the heat equation do to a temperature
   distribution?
 - State the uniformisation theorem for surfaces.
-- What is a 3-manifold? What does "simply connected" mean?
+- What is a 3-manifold? What does "simply connected" [mean](/glossary/)?
 
 ## Motivation: a heat equation for geometry
 
@@ -54,7 +54,7 @@ where $\operatorname{Ric}$ is the Ricci tensor. Positive curvature decreases
 under the flow, exactly as heat diffuses from hot to cold.
 
 **Why it is not just a heat equation.** The heat equation is parabolic because
-the second derivative in space is elliptic. The Ricci flow is only *weakly
+the second [derivative](/glossary/) in space is elliptic. The Ricci flow is only *weakly
 parabolic*: the operator has a kernel caused by the diffeomorphism invariance
 of the equation -- pulling back by a diffeomorphism gives the same metric
 geometrically but a different point in the space of metrics. DeTurck's trick
@@ -180,7 +180,7 @@ $$
 The first is the scalar curvature evolution already stated. The second is the
 first variation of volume for the variation field $-\operatorname{Ric}$. The third
 is the compatibility of the Levi-Civita connection with the flow. Differentiating
-under the integral and substituting $\partial_t f = -\Delta f - R$:
+under the [integral](/glossary/) and substituting $\partial_t f = -\Delta f - R$:
 
 $$
 \frac{d}{dt}\mathcal{F}
@@ -228,7 +228,7 @@ shrinks to a point in finite time $T$, with curvature blowing up like $1/(T-t)$:
 flow has done its job.
 
 On a general 3-manifold, singularities can be worse: necks can pinch, and the
-topology can change. Two strategies:
+[topology](/glossary/) can change. Two strategies:
 
 - **Surgery (Hamilton–Perelman).** Cut out singular regions before they form,
   cap the holes, restart the flow. If the singular regions are precisely the
@@ -247,7 +247,7 @@ $$
 $$
 
 - which is non-decreasing under the coupled flow of the metric and the
-function $f$. Monotonicity gives non-collapsing (a lower volume bound at
+[function](/glossary/) $f$. Monotonicity gives non-collapsing (a lower volume bound at
 singularities), which is what makes the blow-up limits non-trivial and
 classifiable.
 
@@ -264,7 +264,7 @@ boundary must be the 3-sphere.
 
 | Tool | What it gives | Where else it is used |
 | ---- | ------------- | --------------------- |
-| Perelman's reduced volume | non-collapsing at singularities | convergence of Ricci flow, Ricci solitons |
+| Perelman's reduced volume | non-collapsing at singularities | [convergence](/glossary/) of Ricci flow, Ricci solitons |
 | κ-solutions | classification of blow-up limits | singularity analysis in any dimension |
 | Surgery | topology change under flow | the proof structure for geometrisation |
 | Pseudolocality | small-scale almost-Euclidean behaviour | regularity of the flow |

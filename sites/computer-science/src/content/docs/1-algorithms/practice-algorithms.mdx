@@ -11,9 +11,9 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## University CS -- Algorithms Practice Problems
 
-10 MCQ questions covering algorithm design paradigms, complexity analysis, divide-and-conquer,
-dynamic programming, greedy algorithms, and amortized analysis. Select an option to check your
-answer and view the explanation.
+10 MCQ questions covering [algorithm](/glossary/) design paradigms, [complexity](/glossary/) analysis, divide-and-conquer,
+[dynamic programming](/glossary/), greedy algorithms, and amortized analysis. Select an option to check your
+answer and [view](/glossary/) the explanation.
 
 ## Intuition
 
@@ -45,7 +45,7 @@ $$
 T(n) = \Theta(n^2 \log n)
 $$
 
-**Verification:** The recursion tree has $\log_2 n$ levels. At each level $i$, there are $4^i$ subproblems of size $n/2^i$, each costing $(n/2^i)^2 = n^2/4^i$. Total work per level: $4^i \times n^2/4^i = n^2$. Summing over $\log_2 n$ levels: $T(n) = n^2 \log_2 n = \Theta(n^2 \log n)$. ✓
+**Verification:** The recursion [tree](/glossary/) has $\log_2 n$ levels. At each level $i$, there are $4^i$ subproblems of size $n/2^i$, each costing $(n/2^i)^2 = n^2/4^i$. Total work per level: $4^i \times n^2/4^i = n^2$. Summing over $\log_2 n$ levels: $T(n) = n^2 \log_2 n = \Theta(n^2 \log n)$. ✓
 
 ---
 
@@ -69,7 +69,7 @@ $$
 
 **Answer:** $dp[4][8] = 10$ (items 2 and 4: weight $3+5=8$, value $4+6=10$)
 
-**Space-optimized version:** Use 1D array of size $W+1$, iterate items in outer loop, weights in reverse inner loop. Space: $O(W)$ instead of $O(nW)$.
+**Space-optimized version:** Use 1D [array](/glossary/) of size $W+1$, iterate items in outer loop, weights in reverse inner loop. Space: $O(W)$ instead of $O(nW)$.
 
 ---
 

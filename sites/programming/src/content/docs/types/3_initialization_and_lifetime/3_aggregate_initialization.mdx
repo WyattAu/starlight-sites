@@ -24,7 +24,7 @@ The definition of aggregate has evolved across C++ standards:
 
 ### C++11/14: The Original Definition [N4950 §11.6.1]
 
-An aggregate is a class with:
+An aggregate is a [class](/glossary/) with:
 
 - No user-declared constructors (not even defaulted ones)
 - No private or protected non-static data members
@@ -219,7 +219,7 @@ void func() \{
 
 When does default-initialization apply?
 
-- Declaring a variable without an initializer: `int x;`
+- Declaring a [variable](/glossary/) without an initializer: `int x;`
 - Dynamic allocation without initializer: `new int;`
 - Base class and member default initialization when not in the member initializer list
 
@@ -287,7 +287,7 @@ Buffer b3 = \{"hello"\}; // data = "hello\0\0...\0", length = 0 (!)
                         // length is zero because the second initializer is missing
 ```
 
-The `b3` case is especially dangerous: the string fills `data`. But `length` is zero-initialized
+The `b3` case is especially dangerous: the [string](/glossary/) fills `data`. But `length` is zero-initialized
 because no initializer was provided for it. This is not what you'd expect from a C-style struct
 Initialization.
 
@@ -420,7 +420,7 @@ Flags f2\{.read = 1, .write = 1\};  // C++20: r=1, w=1, x=0, reserved=0
 
 ### Aggregate Initialization and `constexpr`
 
-Since aggregates with trivial special member functions can be used in constant expressions, they are
+Since aggregates with trivial special member functions can be used in [constant](/glossary/) expressions, they are
 Ideal for compile-time configuration:
 
 ```cpp
@@ -602,7 +602,7 @@ including key principles and practical applications.
 
 ## Intuition
 
-Aggregate initialization lets you fill a struct's fields in order using a simple list of values, like filling in the blanks on a form from top to bottom. The compiler matches each value to the next uninitialized member, ensuring you cannot accidentally skip a field or put data in the wrong slot. Designated initializers in C++20 let you name the fields explicitly, the way you might address an envelope to a specific department rather than hoping the mailroom sorts it correctly.
+Aggregate initialization lets you fill a struct's fields in order using a simple list of values, like filling in the blanks on a form from top to bottom. The [compiler](/glossary/) matches each value to the next uninitialized member, ensuring you cannot accidentally skip a field or put data in the wrong slot. Designated initializers in C++20 let you name the fields explicitly, the way you might address an envelope to a specific department rather than hoping the mailroom sorts it correctly.
 
 ## Worked Examples
 

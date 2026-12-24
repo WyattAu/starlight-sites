@@ -13,29 +13,29 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-Sanitizers are like having a careful supervisor watching your program execute, checking every memory access and arithmetic operation against the rules. Unlike static analysis that reads code without running it, sanitizers instrument the binary to detect actual runtime violations. Address Sanitizer wraps memory allocations with guard zones that catch overflows. Thread Sanitizer tracks which thread accesses what and when, catching data races. Undefined Behavior Sanitizer catches the subtle violations that the C++ standard leaves to the implementation, preventing silent corruption that might appear harmless but can cause arbitrary bugs.
+Sanitizers are like having a careful supervisor watching your program execute, checking every memory access and arithmetic operation against the rules. Unlike static analysis that reads code without running it, sanitizers instrument the binary to detect actual [runtime](/glossary/) violations. Address Sanitizer wraps memory allocations with guard zones that catch overflows. [Thread](/glossary/) Sanitizer tracks which thread accesses what and when, catching data races. Undefined Behavior Sanitizer catches the subtle violations that the C++ standard leaves to the implementation, preventing silent corruption that might appear harmless but can cause arbitrary bugs.
 
 Static analysis predicts defects by parsing source code. **Runtime Sanitizers** detect defects by
 Monitoring the program during execution.
 
-Sanitizers utilize **Compile-Time Instrumentation**. The compiler injects checking instructions
+Sanitizers utilize **Compile-Time Instrumentation**. The [compiler](/glossary/) injects checking instructions
 around memory accesses, atomic operations, and arithmetic logic. A runtime library then tracks the
-State of memory and threads, reporting violations immediately (often halting execution).
+[State](/glossary/) of memory and threads, reporting violations immediately (often halting execution).
 
 ## The Sanitizer Taxonomy
 
 ### 1. Address Sanitizer (ASan)
 
 - **Target:** Memory safety errors.
-- **Detects:** Out-of-bounds accesses (heap/stack/global), Use-after-free, Use-after-return,
-  Use-after-scope, Double-free, Memory leaks.
+- **Detects:** Out-of-bounds accesses ([heap](/glossary/)/[stack](/glossary/)/global), Use-after-free, Use-after-[return](/glossary/),
+  Use-after-[scope](/glossary/), Double-free, Memory leaks.
 - **Mechanism:** Replaces `malloc`/`free` and surrounds memory objects with "Redzones". Every memory
   access is instrumented to check the shadow memory state.
 
 ### 2. Thread Sanitizer (TSan)
 
-- **Target:** Concurrency errors.
-- **Detects:** Data races (simultaneous read/write without synchronization), Deadlocks, Lock order
+- **Target:** [Concurrency](/glossary/) errors.
+- **Detects:** Data races (simultaneous read/write without synchronization), Deadlocks, [Lock](/glossary/) order
   inversions.
 - **Mechanism:** Tracks "Happens-Before" relationships and lock acquisition history.
 - **Constraint:** Mutually exclusive with ASan.
@@ -43,8 +43,8 @@ State of memory and threads, reporting violations immediately (often halting exe
 ### 3. Undefined Behavior Sanitizer (UBSan)
 
 - **Target:** C++ Standard violations.
-- **Detects:** Signed integer overflow, division by zero, null pointer dereference, alignment
-  violations, invalid enum casts.
+- **Detects:** Signed [integer](/glossary/) overflow, division by zero, null pointer dereference, alignment
+  violations, invalid [enum](/glossary/) casts.
 - **Mechanism:** Injects branching logic before arithmetic and pointer operations.
 
 ### 4. Memory Sanitizer (MSan)
@@ -58,7 +58,7 @@ State of memory and threads, reporting violations immediately (often halting exe
 ## CMake Integration Strategy
 
 Sanitizers should not be enabled globally. They effectively create a new Build Configuration (e.g.,
-`SanitizeAddress`). The best practice is to expose CMake boolean options.
+`SanitizeAddress`). The best practice is to expose CMake [boolean](/glossary/) options.
 
 ### Implementation Module
 
@@ -322,7 +322,7 @@ void stack_overflow_demo() \{
 
 ### Leak Detection (LSan)
 
-LeakSanitizer (LSan) is integrated into ASan on Linux. It runs at process exit and scans memory for
+LeakSanitizer (LSan) is integrated into ASan on Linux. It runs at [process](/glossary/) exit and scans memory for
 Unreachable allocations. It distinguishes between:
 
 - **Directly leaked:** Memory with no pointers to it anywhere.
@@ -344,7 +344,7 @@ void leak_demo() \{
 
 ### Happens-Before Model
 
-TSan implements the **vector clock** algorithm to track happens-before relationships between memory
+TSan implements the **vector clock** [algorithm](/glossary/) to track happens-before relationships between memory
 Operations across threads [N4950 §6.9.2.2]. Every memory access is assigned a vector clock
 Representing the thread's view of synchronization events.
 
@@ -400,7 +400,7 @@ WARNING: ThreadSanitizer: data race (pid=12345)
 ### TSan and std::atomic
 
 TSan correctly handles `std::atomic` operations, it recognizes that `load, store`And
-`compare_exchange` are synchronization points. A race on an atomic variable with
+`compare_exchange` are synchronization points. A race on an atomic [variable](/glossary/) with
 `memory_order_relaxed` is still flagged if the intent is synchronization:
 
 ```cpp
@@ -442,8 +442,8 @@ UBSan can detect a wide range of undefined behavior. Key checks include:
 | `alignment`                 | Misaligned pointer access               | Cast `char*` to `int*` at unaligned addr |
 | `bool`                      | Loading invalid bool value              | `bool b = 2;`                            |
 | `enum`                      | Loading value outside enum range        | Cast 42 to enum with range 0-10          |
-| `float-cast-overflow`       | Cast float to integer when out of range | `(int)1e30`                              |
-| `object-size`               | Accessing past end of object            | Array OOB via pointer arithmetic         |
+| `float-cast-overflow`       | Cast [float](/glossary/) to integer when out of range | `(int)1e30`                              |
+| `object-size`               | Accessing past end of [object](/glossary/)            | [Array](/glossary/) OOB via pointer arithmetic         |
 
 </div>
 

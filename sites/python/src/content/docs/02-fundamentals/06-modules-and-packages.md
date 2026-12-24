@@ -21,10 +21,10 @@ categories:
 
 ## The Import System
 
-The import system is the mechanism by which Python locates, loads, and binds module objects into the
-Current namespace. It is one of the most critical subsystems in the interpreter because every piece
+The import system is the mechanism by which Python locates, loads, and binds [module](/glossary/) objects into the
+Current namespace. It is one of the most critical subsystems in the [interpreter](/glossary/) because every piece
 of code you write depends on it, yet most developers treat it as magic. Understanding the import
-System is essential for debugging import errors, designing package layouts, and avoiding circular
+System is essential for debugging import errors, designing [package](/glossary/) layouts, and avoiding circular
 Dependency traps.
 
 ### The `import` Statement
@@ -41,7 +41,7 @@ import json as json_module
 
 Each form does something subtly different at the namespace level:
 
-1. `import os` binds the module object to the name `os` in the current namespace. The module"s
+1. `import os` binds the module [object](/glossary/) to the name `os` in the current namespace. The module"s
    attributes are accessed as `os.path`, `os.environ`. Etc. No names from inside `os` are injected into
    the current scope.
 
@@ -56,7 +56,7 @@ Each form does something subtly different at the namespace level:
 
 When the interpreter encounters an `import` statement, it performs the following steps in order:
 
-1. **Check `sys.modules`.** This is a dictionary mapping fully qualified module names to
+1. **Check `sys.modules`.** This is a [dictionary](/glossary/) mapping fully qualified module names to
    already-loaded module objects. If the module is present, the import returns immediately -- the
    existing object is bound to the target name. This means a module's top-level code executes **at
    most once** per interpreter session, regardless of how many times it is imported or from how many
@@ -73,7 +73,7 @@ When the interpreter encounters an `import` statement, it performs the following
 
 4. **Execute the module code.** The module's `.py` file is compiled to bytecode and executed in a
    new namespace. The resulting namespace becomes the module's `__dict__`. All top-level
-   assignments, function definitions, and class definitions in the module execute during this step.
+   assignments, [function](/glossary/) definitions, and [class](/glossary/) definitions in the module execute during this step.
 
 5. **Cache the result.** The module object is stored in `sys.modules` under its fully qualified
    name.
@@ -99,17 +99,17 @@ print(os is sys.modules['os'])    # True
 ```
 
 The critical implication of `sys.modules` caching: if module A imports module B, and module B
-Modifies a global variable at module level, module A will see that modification even if A imported B
+Modifies a global [variable](/glossary/) at module level, module A will see that modification even if A imported B
 before the modification, because both references point to the same module object. Conversely, if
 Module B is not yet in `sys.modules` when A imports it, B's top-level code runs as a side effect of
 the import.
 
 ### `sys.path`
 
-`sys.path` is a list of strings that determines where Python looks for modules. It is populated in
+`sys.path` is a [list](/glossary/) of strings that determines where Python looks for modules. It is populated in
 the following order (first match wins):
 
-1. The directory containing the script being run (or the current directory if running interactively
+1. The directory containing the [script](/glossary/) being run (or the current directory if running interactively
    or with `-c`). This is **not** `os.getcwd()` in all cases -- it is the directory of the
    entry-point script as resolved by the OS. This is why running `python subdir/myscript.py` adds
    `subdir/` to `sys.path`. Not the project root.
@@ -136,7 +136,7 @@ sys.path.insert(0, "/my/custom/modules")
 
 Modifying `sys.path` at runtime is a common but fragile pattern. It makes imports depend on the
 Order of execution and can cause hard-to-debug shadowing issues where a local module masks a
-Standard library module or an installed package. The recommended approach is to use proper package
+[Standard library](/glossary/) module or an installed package. The recommended approach is to use proper package
 Installation via `pip install -e .` or to set `PYTHONPATH` in the environment.
 
 ### `PYTHONPATH`
@@ -151,7 +151,7 @@ python -m mypackage.main
 ```
 
 In production, you should rarely rely on `PYTHONPATH`. Instead, install packages properly into a
-Virtual environment so that `sys.path` is populated by the installation mechanism, not by
+[Virtual environment](/glossary/) so that `sys.path` is populated by the installation mechanism, not by
 Environment variable hacks. `PYTHONPATH` is useful for development and testing where you want to
 Avoid repeated installs.
 
@@ -203,7 +203,7 @@ if __name__ == "__main__":
 
 This guard prevents the code block from executing when the module is imported. It is not optional
 for modules that have side effects at import time (starting servers, opening files, spawning
-Processes) -- without it, importing the module for testing or type checking would trigger those side
+Processes) -- without it, importing the module for testing or [type](/glossary/) checking would trigger those side
 Effects.
 
 **`__file__`** is the path to the file from which the module was loaded. For `.pyc` files, it still
@@ -216,7 +216,7 @@ Sources, `__file__` may be a synthetic path or `None`. For namespace packages, `
 When a module uses `from . import sibling`. The import system resolves the dot by looking at
 `__package__`.
 
-**`__doc__`** is the module's docstring -- the first string literal in the module body, if any. It
+**`__doc__`** is the module's [docstring](/glossary/) -- the first string literal in the module body, if any. It
 is accessible as `module.__doc__` and is what `help()` displays.
 
 **`__spec__`** is a `ModuleSpec` instance that encapsulates all the information the import system
@@ -317,7 +317,7 @@ The difference from regular packages:
 
 <div class="table-wrap">
 
-| Property      | Regular Package         | Namespace Package             |
+| [Property](/glossary/)      | Regular Package         | Namespace Package             |
 | ------------- | ----------------------- | ----------------------------- |
 | `__init__.py` | Required                | Absent                        |
 | `__path__`    | Single directory        | Multiple directories          |
@@ -381,7 +381,7 @@ import mypackage.submodule
 ```
 
 Absolute imports are unambiguous: the name resolution does not depend on where the importing file is
-Located. PEP 8 recommends absolute imports as the default style.
+Located. [PEP 8](/glossary/) recommends absolute imports as the default style.
 
 ### Relative Imports
 
@@ -472,7 +472,7 @@ Telling you that the module object exists in `sys.modules` but its namespace is 
 
 ### Common Patterns That Cause Circular Imports
 
-1. **Mutual type dependencies.** Module A defines a function that takes an argument of type B, and
+1. **Mutual type dependencies.** Module A defines a function that takes an [argument](/glossary/) of type B, and
    module B defines a function that takes an argument of type A.
 
 2. **Model-repo coupling.** A model module imports a repository module for database access, and the
@@ -838,7 +838,7 @@ Key behaviors:
 
 `reload()` is primarily useful during interactive development (in the REPL or Jupyter notebooks)
 Where you want to pick up code changes without restarting the interpreter. It is not suitable for
-Production use because it is inherently racy (what if another thread is calling a function that gets
+Production use because it is inherently racy (what if another [thread](/glossary/) is calling a function that gets
 Replaced mid-execution?) and because it cannot safely reload C extension modules.
 
 ### Plugin Systems
@@ -942,7 +942,7 @@ for ep in eps.select(group="myapp.plugins"):
     print(f"Loaded plugin: {ep.name} from {ep.dist.name} v{version(ep.dist.name)}")
 ```
 
-The `entry_points()` function returns all registered entry points. The `select(group=...)` method
+The `entry_points()` function returns all registered entry points. The `select(group=...)` [method](/glossary/)
 Filters by group name. The `load()` method dynamically imports the module and returns the callable.
 
 ### `pkg_resources` vs `importlib.metadata`

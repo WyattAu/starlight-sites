@@ -21,16 +21,16 @@ categories:
 ## SQL Standards and Dialects
 
 SQL is defined by ANSI/ISO standards (SQL-86, SQL-89, SQL-92, SQL:1999, SQL:2003, SQL:2006,
-SQL:2008, SQL:2011, SQL:2016, SQL:2019, SQL:2023). No database implements the full standard.
+SQL:2008, SQL:2011, SQL:2016, SQL:2019, SQL:2023). No [database](/glossary/) implements the full standard.
 PostgreSQL has the broadest standards compliance among open-source databases. MySQL diverges
-Significantly. SQLite implements a large subset but omits many features (e.g., RIGHT JOIN, FULL
+Significantly. SQLite implements a large subset but omits many features (e.g., RIGHT [JOIN](/glossary/), FULL
 OUTER JOIN were added in 3.39.0, 2022).
 
 When this document specifies behaviour, it defaults to PostgreSQL syntax unless otherwise noted.
 
 ## Data Definition Language (DDL)
 
-DDL defines and modifies the database schema. These statements are transactional in PostgreSQL and
+DDL defines and modifies the database [schema](/glossary/). These statements are transactional in PostgreSQL and
 SQLite but often auto-commit in MySQL.
 
 ### CREATE TABLE
@@ -57,7 +57,7 @@ Key elements:
 - `UNIQUE` -- no two rows can have the same value in this column
 - `CHECK` -- an arbitrary boolean expression evaluated on insert/update
 - `DEFAULT` -- value used when no explicit value is provided
-- `REFERENCES` -- foreign key constraint with referential action
+- `REFERENCES` -- [foreign key](/glossary/) constraint with referential action
 
 ### Column Data Types
 
@@ -185,7 +185,7 @@ WHERE e.emp_id = 42;
 
 :::caution
 Same `WHERE` clause first to verify which rows will be affected. Consider wrapping destructive
-Updates in a transaction with a `SAVEPOINT` so you can roll back if the results are wrong.
+Updates in a [transaction](/glossary/) with a `SAVEPOINT` so you can roll back if the results are wrong.
 
 ### DELETE
 
@@ -427,7 +427,7 @@ WHERE e.salary > (
 :::
 
 :::caution
-Tables, this is $O(n)$ subquery executions. Rewrite as a join or a window function when possible:
+Tables, this is $O(n)$ [subquery](/glossary/) executions. Rewrite as a join or a window function when possible:
 
 ```sql
 -- Equivalent join (in most cases faster):
@@ -596,7 +596,7 @@ GROUP BY CUBE (region, channel, product_line);
 ## Window Functions
 
 Window functions perform a calculation across a set of table rows related to the current row. Unlike
-Aggregate functions with `GROUP BY`. They do not collapse rows -- every input row produces an output
+[Aggregate functions](/glossary/) with `GROUP BY`. They do not collapse rows -- every input row produces an output
 Row.
 
 ### Syntax
@@ -631,7 +631,7 @@ FROM employees;
 
 </div>
 
-- `ROW_NUMBER`: assigns a unique sequential integer to each row within the partition
+- `ROW_NUMBER`: assigns a unique sequential integer to each row within the [partition](/glossary/)
 - `RANK`: ties get the same rank; next rank skips (1, 1, 3, 3, 5)
 - `DENSE_RANK`: ties get the same rank; next rank does not skip (1, 1, 2, 2, 3)
 
@@ -678,7 +678,7 @@ FROM employees;
 
 :::caution
 `RANGE BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW`. Which includes all peers (rows with the same
-ORDER BY value). This means `SUM(amount) OVER (ORDER BY date)` gives a running total that includes
+[ORDER BY](/glossary/) value). This means `SUM(amount) OVER (ORDER BY date)` gives a running total that includes
 all rows with the same date. Use `ROWS` instead of `RANGE` if you want strict positional framing.
 
 ## Common Table Expressions (CTEs)
@@ -830,7 +830,7 @@ Division-by-zero errors: `ratio = a / NULLIF(b, 0)` returns NULL instead of rais
 
 SQL is like a conversation with your database. You ask questions (SELECT), you give instructions (INSERT, UPDATE, DELETE), and you make requests (CREATE, ALTER). The grammar of SQL is the structure of this conversation: each sentence must follow the rules, or the database will not understand you.
 
-Joins are like matching puzzle pieces. An inner join finds only the pieces that fit together. A left join keeps all the pieces from the left side and matches what it can from the right. Understanding joins is understanding how your tables relate to each other, like understanding how departments relate to employees in an organization.
+Joins are like matching puzzle pieces. An [inner join](/glossary/) finds only the pieces that fit together. A left join keeps all the pieces from the left side and matches what it can from the right. Understanding joins is understanding how your tables relate to each other, like understanding how departments relate to employees in an organization.
 
 ## Common Pitfalls
 

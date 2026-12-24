@@ -23,7 +23,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Use the diagnostic tests to find out whether Evolution needs another pass before your exam, rather than revising topics you have already mastered.
+Use the diagnostic tests to find out whether [Evolution](/glossary/) needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

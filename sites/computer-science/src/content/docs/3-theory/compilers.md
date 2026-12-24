@@ -36,7 +36,7 @@ Source Code
 
 ### 1.2 Symbol Table
 
-A data structure maintained throughout compilation storing:
+A [data structure](/glossary/) maintained throughout compilation storing:
 
 <div class="table-wrap">
 
@@ -44,7 +44,7 @@ A data structure maintained throughout compilation storing:
 | ---------- | ------------------------------ |
 | Name       | Lexeme / identifier            |
 | Kind       | Variable, function, type, etc. |
-| Type       | Int, float, struct, array      |
+| Type       | Int, float, struct, [array](/glossary/)      |
 | Scope      | Block, function, file          |
 | Offset     | Memory location                |
 | Attributes | Array dimensions, parameters   |
@@ -301,7 +301,7 @@ generation.
 
 ### 4.1 From Parse Tree to AST
 
-The parse tree preserves all grammar details. The **AST** simplifies to essential structure:
+The parse [tree](/glossary/) preserves all grammar details. The **AST** simplifies to essential structure:
 
 ```
 Parse tree:  (E (E (T (F id:x))) + (T (T (F num:42)) * (T (F id:y))))
@@ -312,7 +312,7 @@ AST:         BinOp('+', Var('x'), BinOp('*', Num(42), Var('y')))
 
 - Remove punctuation tokens (parentheses, commas).
 - Collapse chains of single-child nodes.
-- Use operator-specific node types.
+- Use operator-specific [node](/glossary/) types.
 
 ### 4.2 AST Node Types
 
@@ -392,7 +392,7 @@ Algorithm W:
                                   return (τ2, Γ'')
 ```
 
-**Unification algorithm:**
+**Unification [algorithm](/glossary/):**
 
 ```
 UNIFY(t1, t2):
@@ -422,7 +422,7 @@ function g():
     return f()
 ```
 
-**Symbol table implementation:** Nested hash maps or a stack of scopes.
+**Symbol table implementation:** Nested hash maps or a [stack](/glossary/) of scopes.
 
 ## 6. Intermediate Representations
 
@@ -674,7 +674,7 @@ a = t2                mov ecx, [d]
 Map IR operations to target machine instructions. Can use:
 
 - **Pattern matching:** Match IR patterns against instruction templates.
-- **Tree pattern matching:** AST tree rewriting with optimal cover (dynamic programming / BURG).
+- **Tree pattern matching:** AST tree rewriting with optimal cover ([dynamic programming](/glossary/) / BURG).
 
 ### 8.3 Instruction Scheduling
 
@@ -777,7 +777,7 @@ Compilers translate source code to machine code through phases: lexical analysis
 | ----------------------------- | ----------------------------------------------------------------------- |
 | Automata and Formal Languages | [View](/3-theory/automata-and-formal-languages/) |
 | Algorithm Design              | [View](/1-algorithms/algorithm-design/)              |
-| Complexity Theory             | [View](/1-algorithms/complexity-theory/)             |
+| [Complexity](/glossary/) Theory             | [View](/1-algorithms/complexity-theory/)             |
 
 </div>
 

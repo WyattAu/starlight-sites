@@ -236,7 +236,7 @@ object without writing the receiver name repeatedly.
 ## withContext
 
 `withContext` switches the coroutine context for the duration of the block and returns the block
-result. It is used for thread dispatching in coroutines.
+result. It is used for thread dispatching in [coroutines](/glossary/).
 
 ```kotlin
 suspend fun fetchUser(id: Long): User = withContext(Dispatchers.IO) {
@@ -275,7 +275,7 @@ used only when thread or context changes are needed.
 
 | Function | Context | Returns      | Primary Use                   |
 | -------- | ------- | ------------ | ----------------------------- |
-| `let`    | `it`    | block result | Null safety, transforms       |
+| `let`    | `it`    | block result | [Null safety](/glossary/), transforms       |
 | `run`    | `this`  | block result | Compute result from object    |
 | `with`   | `this`  | block result | Multiple operations on object |
 | `apply`  | `this`  | receiver     | Configuration, initialization |

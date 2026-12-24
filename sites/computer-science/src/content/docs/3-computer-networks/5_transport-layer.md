@@ -19,7 +19,7 @@ description: "Transport Layer: comprehensive educational content notes with prec
 
 ## Intuition
 
-The transport layer provides end-to-end communication services between applications. UDP is the minimalist option: connectionless, unreliable, but fast, suitable for real-time applications where occasional loss is acceptable. TCP is the reliable option: it establishes connections through handshakes, numbers bytes for ordering, acknowledges receipt, and retransmits lost data. Flow control prevents the sender from overwhelming the receiver, and congestion control prevents the sender from overwhelming the network. The choice between TCP and UDP depends on whether reliability or latency matters more.
+The transport layer provides end-to-end communication services between applications. UDP is the minimalist option: connectionless, unreliable, but fast, suitable for real-time applications where occasional loss is acceptable. TCP is the reliable option: it establishes connections through handshakes, numbers bytes for ordering, acknowledges receipt, and retransmits lost data. Flow control prevents the sender from overwhelming the receiver, and congestion control prevents the sender from overwhelming the network. The choice between TCP and UDP depends on whether reliability or [latency](/glossary/) matters more.
 
 ### 5.1 UDP
 
@@ -210,7 +210,7 @@ Slow Start: ssthresh = cwnd/2, cwnd = 1
 ```
 
 **TCP Cubic.** Default in Linux since 2.6.19. Uses a cubic function of time since last congestion
-Event. Better performance on high-bandwidth, high-latency networks.
+Event. Better performance on high-[bandwidth](/glossary/), high-latency networks.
 
 <details>
 <summary>Worked Example: TCP Congestion Window Evolution</summary>
@@ -334,7 +334,7 @@ The smoothed RTT converges toward the true average (~240 ms) and the RTO stabili
 - **Confusing flow control with congestion control:** Flow control prevents the sender from overwhelming the receiver (per-connection); congestion control prevents the sender from overwhelming the network (global). They solve different problems with different mechanisms.
 - **Assuming TCP retransmission is always reliable:** TCP retransmits lost segments, but if the network is severely congested, retransmissions can make the problem worse (congestion collapse). Slow start and congestion avoidance are designed to prevent this.
 - **Forgetting that the three-way handshake adds latency:** A TCP connection requires one full RTT before data can be sent. For short-lived connections (e.g., HTTP requests), this overhead is significant. HTTP/2 and QUIC reduce this by multiplexing or using 0-RTT handshakes.
-- **Mixing up port numbers and IP addresses:** An IP address identifies a host; a port number identifies a process on that host. Two connections can have the same IP addresses but different port numbers (multiplexing), or the same port numbers but different IP addresses.
+- **Mixing up port numbers and IP addresses:** An [IP address](/glossary/) identifies a host; a port number identifies a process on that host. Two connections can have the same IP addresses but different port numbers (multiplexing), or the same port numbers but different IP addresses.
 
 ## Related in this track
 

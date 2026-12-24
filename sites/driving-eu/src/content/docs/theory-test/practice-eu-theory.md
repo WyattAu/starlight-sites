@@ -133,7 +133,7 @@ adverse conditions.
 2. **Know country-specific variations**: While signs are standardised, speed
    limits and rules may vary by country.
 
-3. **Review alcohol limits**: Know the BAC limits for each country you plan
+3. **Review [alcohol limits](/glossary/)**: Know the BAC limits for each country you plan
    to visit (0.05% is standard, but Sweden is 0.02%, Czech Republic is 0.00%).
 
 4. **Practice with official materials**: Many EU countries provide official

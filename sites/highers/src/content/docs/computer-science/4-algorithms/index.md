@@ -5,7 +5,7 @@ description: "This section covers algorithms concepts, definitions, and applicat
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+This section covers computational thinking, data structures, algorithms, and systems. [Work](/glossary/) through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
 # Algorithms
 

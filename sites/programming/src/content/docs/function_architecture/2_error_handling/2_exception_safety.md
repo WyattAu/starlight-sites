@@ -21,7 +21,7 @@ categories:
 
 ## Exception Safety Guarantees
 
-The exception safety taxonomy, formalized by Abrahams (2001) and referenced in the C++ Standard
+The [exception](/glossary/) safety taxonomy, formalized by Abrahams (2001) and referenced in the C++ Standard
 Library requirements, classifies every operation into four levels [N4950 §16.4.6.3].
 
 ## 2.1 No-Throw Guarantee (Strongest)
@@ -132,16 +132,16 @@ int main() {
 ```
 
 When `std::vector::push_back` is `noexcept`Callers can make stronger guarantees about their own
-Exception safety. If `push_back` throws, any function calling it can only provide the basic
+Exception safety. If `push_back` throws, any [function](/glossary/) calling it can only provide the basic
 Guarantee at best. The conditional `noexcept` mechanism propagates this information through the type
-System, enabling the compiler to generate tighter code for non-throwing paths (no unwinding tables
+System, enabling the [compiler](/glossary/) to generate tighter code for non-throwing paths (no unwinding tables
 Needed).
 
 ### Destructors and `noexcept`
 
 Destructors are implicitly `noexcept` in C++11 and later [N4950 §14.7.5.2]. If a destructor attempts
-to throw, `std::terminate` is called immediately. This is non-negotiable: during stack unwinding, if
-A second exception propagates while a first is already active, the runtime calls `std::terminate`
+to throw, `std::terminate` is called immediately. This is non-negotiable: during [stack](/glossary/) unwinding, if
+A second exception propagates while a first is already active, the [runtime](/glossary/) calls `std::terminate`
 There is no way to catch both.
 
 ```cpp
@@ -172,7 +172,7 @@ Suppress throws during unwinding.
 
 ## 2.2 Strong Guarantee (Transactional)
 
-The operation either **succeeds completely** or **has no observable effect**, the state of the
+The operation either **succeeds completely** or **has no observable effect**, the [state](/glossary/) of the
 Program is rolled back to before the operation began [N4950 §16.4.6.3].
 
 The canonical technique is **copy-and-swap**: perform all work on a copy, then atomically swap the
@@ -326,12 +326,12 @@ int main() {
 ```
 
 Since `std::make_unique` and `int` moves never throw, this `push_back` provides the strong guarantee
-without copy-and-swap. The key insight: if every sub-operation is non-throwing, the composite
+without copy-and-swap. The key insight: if every sub-operation is non-throwing, the [composite](/glossary/)
 Operation is automatically strong.
 
 ## 2.3 Basic Guarantee
 
-The operation **does not leak resources** and leaves every object in a **valid state**, but the
+The operation **does not leak resources** and leaves every [object](/glossary/) in a **valid state**, but the
 State may be unspecified (different from the original state). This is the minimum acceptable
 Guarantee for any operation [N4950 §16.4.6.3].
 
@@ -390,7 +390,7 @@ int main() {
 
 ### Class Invariants After Basic Guarantee
 
-"Valid state" means all class invariants hold. This does not mean the state is predictable or useful
+"Valid state" means all [class](/glossary/) invariants hold. This does not mean the state is predictable or useful
 - only that you can call `begin()`, `end()`, `size()` and the destructor without causing undefined
 Behavior:
 
@@ -498,7 +498,7 @@ is a non-exhaustive mapping of commonly used operations:
 | `std::vector::insert`         | Strong    | Copy elements to new buffer, swap on success                          |
 | `std::vector::erase`          | No-throw  | Element destruction + move-assignment of trailing elements            |
 | `std::vector::reserve`        | Basic     | If allocation succeeds but move throws, elements may be in new buffer |
-| `std::map::insert`            | Strong    | Node allocation is separate from tree rebalancing                     |
+| `std::map::insert`            | Strong    | Node allocation is separate from [tree](/glossary/) rebalancing                     |
 | `std::unordered_map::insert`  | Basic     | Rehash may fail after partial element insertion                       |
 | `std::sort`                   | Basic     | In-place partition; mid-sort throw leaves valid but scrambled state   |
 | `std::make_shared`            | Strong    | Allocation succeeds before construction begins                        |
@@ -515,7 +515,7 @@ Element is allocated in its own node, if construction throws, the node is freed 
 Untouched. But `std::unordered_map` must maintain its hash table, and if a rehash is triggered
 during insertion, the table must be rebuilt. If rehash allocation fails after some nodes have been
 Re-linked, the container is valid (no leaks, no dangling pointers) but elements may have been moved
-to a new bucket array that was only partially constructed.
+to a new bucket [array](/glossary/) that was only partially constructed.
 
 ## Intuition
 
@@ -654,7 +654,7 @@ On platforms using the Itanium C++ ABI (Linux, macOS, BSD, most non-Windows), ex
 Implemented using **zero-cost tables**. When no exception is thrown, there is zero runtime overhead
 - the compiler generates DWARF `.eh_frame` tables that describe how to unwind each function. Only
 When an exception is thrown does the runtime walk these tables, which is significantly slower than a
-Normal function return.
+Normal function [return](/glossary/).
 
 This design choice means that exception-heavy code paths are expensive, but exception-free code
 Paths pay nothing. This is the rationale behind `noexcept`: marking a function `noexcept` tells the

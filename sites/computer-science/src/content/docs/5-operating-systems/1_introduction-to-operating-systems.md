@@ -28,14 +28,14 @@ application programs. It serves as an intermediary between users and the underly
 - **Memory management:** Allocate and protect memory; implement virtual memory.
 - **File system management:** Organise, store, retrieve, and protect data.
 - **I/O management:** Control and mediate access to I/O devices.
-- **Protection and security:** Enforce access controls and resource isolation.
+- **Protection and security:** Enforce access controls and resource [isolation](/glossary/).
 
 ### 1.2 Kernel Architectures
 
-**Monolithic Kernel.** All OS services (file system, device drivers, network stack, scheduler) run
+**Monolithic Kernel.** All OS services (file system, device drivers, network [stack](/glossary/), scheduler) run
 In a single address space in kernel mode. Examples: Linux, FreeBSD.
 
-- _Advantage:_ Low overhead from function-call latency.
+- _Advantage:_ Low overhead from function-call [latency](/glossary/).
 - _Disadvantage:_ A bug in any component can crash the entire system.
 
 **Microkernel.** Only essential services (IPC, scheduling, basic memory management) run in kernel
@@ -50,7 +50,7 @@ a pure monolith. Examples: Windows NT, macOS XNU.
 
 ### 1.3 System Calls
 
-System calls provide the interface between user-mode applications and kernel-mode OS services. They
+System calls provide the [interface](/glossary/) between user-mode applications and kernel-mode OS services. They
 are invoked via software interrupts (e.g., `syscall` on x86-64, `svc` on ARM).
 
 **Categories:**
@@ -119,7 +119,7 @@ File systems organise persistent data on storage devices. Common layouts:
 
 - **Contiguous allocation:** Fast sequential access but suffers from external fragmentation.
 - **Linked allocation:** Each block points to the next; no fragmentation but poor random access.
-- **Indexed allocation:** An index block contains pointers to data blocks; good for both sequential and random access (used in Unix inode-based systems).
+- **Indexed allocation:** An [index](/glossary/) block contains pointers to data blocks; good for both sequential and random access (used in Unix inode-based systems).
 
 ### 1.8 Worked Example: System Call Flow
 
@@ -148,11 +148,11 @@ A **deadlock** occurs when two or more processes are each waiting for resources 
 3. **No preemption:** Resources cannot be forcibly taken.
 4. **Circular wait:** A cycle of processes each waiting for the next.
 
-Deadlock prevention strategies: eliminate one of the four conditions. Deadlock avoidance (banker's algorithm) requires advance knowledge of maximum resource needs. Detection and recovery (resource allocation graph) is used in practice.
+Deadlock prevention strategies: eliminate one of the four conditions. Deadlock avoidance (banker's [algorithm](/glossary/)) requires advance knowledge of maximum resource needs. Detection and recovery (resource allocation graph) is used in practice.
 
 ## Intuition
 
-An operating system is the government of a computer: it manages resources (CPU time, memory, I/O devices) and provides services to applications. Process management handles who runs when (scheduling), memory management handles what goes where (pagination, segmentation), and file management handles how data is stored. System calls are the interface between applications and the OS: when a program needs to read a file or send a network packet, it asks the OS through a system call. The OS runs in kernel mode with full hardware access, while applications run in user mode with restricted access.
+An operating system is the government of a computer: it manages resources (CPU time, memory, I/O devices) and provides services to applications. Process management handles who runs when (scheduling), memory management handles what goes where (pagination, segmentation), and file management handles how data is stored. System calls are the interface between applications and the OS: when a program needs to read a file or send a network [packet](/glossary/), it asks the OS through a system call. The OS runs in kernel mode with full hardware access, while applications run in user mode with restricted access.
 
 ## Common Mistakes
 

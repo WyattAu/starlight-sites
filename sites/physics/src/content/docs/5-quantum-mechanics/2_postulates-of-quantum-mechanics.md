@@ -127,7 +127,7 @@ operator can map a superposition to a single eigenstate with the correct probabi
 - **Copenhagen interpretation.** Collapse is a fundamental, irreducible process. The classical
   measuring apparatus triggers the collapse. No further mechanism is specified.
 
-- **Many-worlds interpretation (Everett, 1957).** The universal wave function never collapses.
+- **Many-worlds interpretation (Everett, 1957).** The universal [wave function](/glossary/) never collapses.
   Instead, measurement causes the observer and system to entangle, branching into multiple
   non-interacting "worlds," each corresponding to one measurement outcome.
 
@@ -241,7 +241,7 @@ interpretation is extra structure layered on top.
 - **Quantum error correction and thresholds.** The threshold theorem says
   below a critical error rate, arbitrarily long computation is possible. The
   frontier is pushing the threshold up to make the requirement physically
-  attainable, and understanding decoherence in the codes that do the work.
+  attainable, and understanding decoherence in the codes that do the [work](/glossary/).
 - **Contextuality as a resource.** Kochen-Specker contextuality was a
   obstruction to classical models and has become the resource that powers
   certain advantage-based computation and measurement tasks.
@@ -254,7 +254,7 @@ interpretation is extra structure layered on top.
 Mix these with [Linear
 Algebra](https://mathematics.wyattau.com/2-linear-algebra/vectors-and-vector-spaces/),
 [Angular Momentum and the Hydrogen
-Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/), [Symplectic
+Atom](/5-quantum-mechanics/angular-[momentum](/glossary/)-and-the-hydrogen-atom/), [Symplectic
 Structure and KAM Theory](/1-classical-mechanics/symplectic-structure-and-kam-theory/)
 and [Hamiltonian
 Mechanics](/1-classical-mechanics/hamiltonian-mechanics/).
@@ -273,7 +273,7 @@ Mechanics](/1-classical-mechanics/hamiltonian-mechanics/).
    Hilbert space and identify the natural symplectic form there. Then say what
    the Hamiltonian flow on that space has in common with classical Hamiltonian
    mechanics, and where the analogy stops.
-4. (Angular momentum.) Show that $\lvert L^2\rvert = \hbar^2 l(l+1)$ and not
+4. ([Angular momentum](/glossary/).) Show that $\lvert L^2\rvert = \hbar^2 l(l+1)$ and not
    $\hbar^2 l^2$, using only the postulates and the commutation relations.
    The extra factor is a pure consequence of quantisation.
 5. (Density matrices.) Show that $\hat{\rho} = \lvert\psi\rangle\langle\psi\rvert$

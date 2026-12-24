@@ -21,7 +21,7 @@ unbiasedness, which buys efficiency, which makes an equilibrium exist.
 
 ## The tracks
 
-- **[Microeconomic Theory](/1-microeconomic-theory/)**; preferences, the utility representation
+- **[Microeconomic Theory](/1-microeconomic-theory/)**; preferences, the [utility representation](/glossary/)
   theorem, the consumer problem, expenditure duality with Shephard's lemma proved, the Slutsky
   decomposition derived exactly, and the welfare theorems. Start here: the consumer's problem is
   the load-bearing model for everything downstream, and the duality machinery is reused by every
@@ -30,7 +30,7 @@ unbiasedness, which buys efficiency, which makes an equilibrium exist.
   are derived rather than described: the Solow steady state proved to exist and be stable, the
   Ramsey Euler equation derived from the household problem, and the multiplier read off the
   Keynesian cross before IS--LM is laid over it.
-- **[Econometrics](/3-econometrics/)**; the OLS estimator from the orthogonality condition up,
+- **[Econometrics](/3-econometrics/)**; the [OLS estimator](/glossary/) from the orthogonality condition up,
   unbiasedness with the exact location of the exogeneity input located inside the proof, and
   Gauss--Markov in full by completing the square; including the table of which hypothesis buys
   which part of the conclusion, because that table is what applied work consults when a result
@@ -62,7 +62,7 @@ proof standard is the bar this site holds itself to.
 A-Level and IB economics teach institutions, diagrams, and evaluation technique; this site
 teaches the machinery underneath. Supply and demand is the exam-board treatment of what the
 micro track proves as constrained optimisation meeting market clearing; elasticity is a
-comparative static; game theory at IB level is the informal version of the equilibrium existence
+[comparative static](/glossary/); game theory at IB level is the informal version of the equilibrium existence
 result proved here. The two levels reinforce each other, and the cross-references between them
 are deliberate.
 
@@ -111,7 +111,7 @@ occurs.
 
 ## Where the site is going
 
-The macro track's growth pages land next, then general equilibrium with the welfare theorems
+The macro track's growth pages land next, then [general equilibrium](/glossary/) with the welfare theorems
 proved, then the econometrics track's asymptotics and inference pages. The game-theory track
 continues into sequential games and subgame perfection. Each addition follows the site standard:
 proved, hypotheses named, defined before use.

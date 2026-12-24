@@ -210,7 +210,7 @@ Paper 1 consists of four questions worth a total of 24 marks (20% at SL and HL).
 
 ## Paper 2 Strategies
 
-Paper 2 requires two essays from a choice of questions covering two of the five world history topics. Each essay is worth 15 marks.
+Paper 2 requires two essays from a choice of questions covering two of the five world [history](/glossary/) topics. Each essay is worth 15 marks.
 
 ### Introduction (3–4 sentences)
 
@@ -277,7 +277,7 @@ IB History is assessed against the following criteria:
 
 | Criterion | Description |
 | :-------- | :---------- |
-| **A: Identification and Evaluation of Sources (6 marks)** | Quality of research question. Critical evaluation of two sources (origin, purpose, content, value, limitation). |
+| **A: Identification and Evaluation of Sources (6 marks)** | Quality of [research question](/glossary/). Critical evaluation of two sources (origin, purpose, content, value, limitation). |
 | **B: Investigation (15 marks)** | Depth and breadth of research. Quality of analysis and argument. Use of primary and secondary sources. |
 | **C: Reflection (4 marks)** | Reflection on the research process, challenges encountered, and lessons learned about historical methodology. |
 

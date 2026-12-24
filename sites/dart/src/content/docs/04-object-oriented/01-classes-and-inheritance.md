@@ -21,7 +21,7 @@ categories:
 
 ## Class Fundamentals
 
-Dart is an **object-oriented language with single inheritance**. Every class implicitly extends
+[Dart](/glossary/) is an **object-oriented language with single [inheritance](/glossary/)**. Every [class](/glossary/) implicitly extends
 `Object`. Unlike Java, Dart has no interfaces as a separate construct, classes themselves serve as
 Interfaces.
 
@@ -72,7 +72,7 @@ class User {
 
 ### Constructor Variants
 
-Dart provides several constructor patterns:
+Dart provides several [constructor](/glossary/) patterns:
 
 ```dart
 import 'dart:math';
@@ -118,7 +118,7 @@ flowchart TD
 
 ### Constructor Initialization List
 
-The initializer list runs **before the constructor body** and can be used to:
+The initializer [list](/glossary/) runs **before the constructor body** and can be used to:
 
 1. Initialize `final` fields.
 2. Assert preconditions.
@@ -205,7 +205,7 @@ class Square extends Shape {
 
 ### Interfaces
 
-In Dart, **every class implicitly defines an interface**. Any class can `implement` another class's
+In Dart, **every class implicitly defines an [interface](/glossary/)**. Any class can `implement` another class's
 Interface without inheriting its implementation:
 
 ```dart
@@ -250,7 +250,7 @@ flowchart LR
 
 ## Mixins
 
-Mixins provide a way to **inject reusable code** into classes without using inheritance. A mixin is
+Mixins provide a way to **inject reusable code** into classes without using inheritance. A [mixin](/glossary/) is
 Declared with the `mixin` keyword and applied with `with`:
 
 ```dart

@@ -49,7 +49,7 @@ Expected.
 
 ## 5.2 Default Comparisons with `= default`
 
-When you write `auto operator<=>(const T&) const = default;`. The compiler generates the `<=>`
+When you write `auto operator<=>(const T&) const = default;`. The [compiler](/glossary/) generates the `<=>`
 Operator by lexicographically comparing each non-static data member in declaration order [N4950
 §11.4.5.4]. Furthermore, if `<=>` is defaulted and returns `std::strong_ordering`. The compiler also
 Synthesizes the six relational operators: `==`, `!=`, `<`, `>`, `<=`, `>=`.
@@ -191,9 +191,9 @@ Comparison that avoids allocation.
 
 ## Intuition
 
-**The spaceship operator is like a universal comparison tool:** Instead of writing six separate comparison functions (`==`, `!=`, `<`, `<=`, `>`, `>=`), you write one function that returns "less," "equal," or "greater." The compiler then generates all six comparisons from that single function. It's like having a single "comparison function" that answers "which comes first?", and the compiler derives all the other questions from that answer.
+**The spaceship operator is like a universal comparison tool:** Instead of writing six separate comparison functions (`==`, `!=`, `<`, `<=`, `>`, `>=`), you write one [function](/glossary/) that returns "less," "equal," or "greater." The compiler then generates all six comparisons from that single function. It's like having a single "comparison function" that answers "which comes first?", and the compiler derives all the other questions from that answer.
 
-**Why it matters:** The spaceship operator eliminates massive boilerplate for comparable types. A point class with x and y coordinates would need 6 comparison operators (or at least 2 with the rest derived). With `<=>`you write one three-way comparison and `= default` the rest. It also handles the tricky cases (like comparing different types) correctly by default.
+**Why it matters:** The spaceship operator eliminates massive boilerplate for comparable types. A point [class](/glossary/) with x and y coordinates would need 6 comparison operators (or at least 2 with the rest derived). With `<=>`you write one three-way comparison and `= default` the rest. It also handles the tricky cases (like comparing different types) correctly by default.
 
 **The key insight:** `<=>` returns a comparison category type (`std::strong_ordering`, `std::weak_ordering`or `std::partial_ordering`) that encodes the comparison result, the compiler uses this to generate all six relational operators.
 
@@ -449,7 +449,7 @@ int main() {
 
 ### Custom Comparator with `<=>`
 
-For non-default ordering (e.g., sorting by `id` only), provide a custom comparator:
+For non-default ordering (e.g., [sorting](/glossary/) by `id` only), provide a custom comparator:
 
 ```cpp
 #include <set>

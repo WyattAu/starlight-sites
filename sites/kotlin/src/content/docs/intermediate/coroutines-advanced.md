@@ -18,13 +18,13 @@ description: "This document builds on the coroutine fundamentals covered in . It
 }
 </script>
 
-This document builds on the coroutine fundamentals covered in
+This document builds on the [coroutine](/glossary/) fundamentals covered in
 [coroutines](/intermediate/coroutines/). It assumes familiarity with suspend
-functions, coroutine builders, dispatchers, structured concurrency, and basic Flow usage.
+functions, coroutine builders, dispatchers, [structured concurrency](/glossary/), and basic [Flow](/glossary/) usage.
 
 ## Flow Error Handling
 
-Error handling in Flow differs from regular exception handling because Flow is cold and lazy. Errors
+Error handling in Flow differs from regular exception handling because Flow is cold and [lazy](/glossary/). Errors
 propagate downstream through the operator chain and terminate the flow unless explicitly caught.
 
 ### catch Operator
@@ -303,7 +303,7 @@ replace the inherited value while everything else is preserved.
 
 <div class="table-wrap">
 
-| Dispatcher                   | Behavior                                          |
+| [Dispatcher](/glossary/)                   | Behavior                                          |
 | ---------------------------- | ------------------------------------------------- |
 | `StandardTestDispatcher()`   | Executes eagerly but respects ordering and delays |
 | `UnconfinedTestDispatcher()` | Executes immediately on the current thread        |
@@ -476,7 +476,7 @@ scope.cancel()  // cancels parent and all descendants
 
 ### Example 1: Implementing a Retry with Exponential Backoff
 
-**Problem:** Implement a retry function that retries a failing suspend function with exponential
+**Problem:** Implement a retry [function](/glossary/) that retries a failing [suspend function](/glossary/) with exponential
 backoff (delays of 1s, 2s, 4s) up to 3 attempts. **Solution:**
 
 ```kotlin
@@ -558,7 +558,7 @@ correct order. No delays are needed for StateFlow tests since values update sync
 
 **Flows are lazy pipelines that only execute when someone asks for data:** Think of a Flow like a water pipe system, water doesn't flow until you turn on the tap (call collect). Each operator (map, filter, catch) is a valve or filter in the pipeline. If something goes wrong upstream, the error travels downstream until it hits a catch operator or reaches the collector.
 
-**Why it matters:** Kotlin coroutines enable writing asynchronous code that reads like synchronous code. Understanding Flow error handling, sharing, and lifecycle management is essential for building reactive Android apps, server-side services, and any system that processes streams of data.
+**Why it matters:** [Kotlin](/glossary/) coroutines enable writing asynchronous code that reads like synchronous code. Understanding Flow error handling, sharing, and lifecycle management is essential for building reactive Android apps, server-side services, and any system that processes streams of data.
 
 **The key insight:** StateFlow and SharedFlow serve different purposes, StateFlow is for holding current state (like a dashboard display), while SharedFlow is for broadcasting one-time events (like navigation commands). Using the wrong one leads to subtle bugs like dropped events or stale state.
 
@@ -569,7 +569,7 @@ correct order. No delays are needed for StateFlow tests since values update sync
    leaked coroutines.
 2. **Using StateFlow for one-time events.** StateFlow conflates values and replays the latest to new
    collectors. One-time events must use SharedFlow with replay=0.
-3. **Testing with runBlocking instead of runTest.** runBlocking does not control virtual time.
+3. **Testing with [runBlocking](/glossary/) instead of runTest.** runBlocking does not control virtual time.
    Always use runTest with TestDispatchers for deterministic tests.
 4. **Forgetting that flow{} is cold and lazy.** Each collect call re-executes the entire upstream.
    Use shareIn for side-effecting sources.

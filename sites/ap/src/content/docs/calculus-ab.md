@@ -22,7 +22,7 @@ categories:
 
 ## AP Calculus AB Study Guide
 
-Comprehensive study guide for AP Calculus AB, aligned with the College Board Course and Exam
+Comprehensive study guide for AP Calculus AB, aligned with the [College Board](/glossary/) Course and Exam
 Description. Covers all AB-only topics: limits, derivatives, integrals, and differential equations.
 
 ## 1. Limits and Continuity
@@ -416,7 +416,7 @@ $$
 
 ## 7. Exam Tips
 
-1. **Show all working.** The AP exam awards partial credit for correct intermediate steps even when
+1. **Show all working.** The [AP exam](/glossary/) awards partial credit for correct intermediate steps even when
    the final answer is wrong. Write out every step evidently.
 2. **Justify your answers.** On free-response questions, explicitly state which theorem, test, or
    rule you are applying (e.g., "by the Intermediate Value Theorem" or "by the Second Derivative
@@ -428,7 +428,7 @@ $$
 5. **Verify answers graphically.** On the calculator-active section, use your calculator to sketch
    graphs and check that your analytical results (extrema, inflection points, intercepts) match.
 6. **Do not leave blanks.** Even if you cannot complete a problem, write down relevant formulas,
-   diagrams, or reasoning, partial credit may be awarded.
+   diagrams, or [reasoning](/glossary/), partial credit may be awarded.
 7. **Time management.** Spend roughly 15 minutes per free-response question. If stuck, move on and
    return later.
 

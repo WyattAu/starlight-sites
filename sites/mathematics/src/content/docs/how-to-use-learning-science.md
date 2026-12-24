@@ -107,7 +107,7 @@ concepts from earlier tracks.
 
 **How to use it.** Do not work through a track's problems in order without
 revisiting earlier material. After finishing the measure-theory page, attempt a
-problem from the topology page. The mixing forces you to *identify which
+problem from the [topology](/glossary/) page. The mixing forces you to *identify which
 technique to use*; a skill that blocked practice never develops because the
 technique is always the same as the previous problem.
 
@@ -168,7 +168,7 @@ different cognitive systems and create independent memory traces (Paivio,
 
 **How this site implements it.** Every major concept has both a verbal
 description and a visual or diagrammatic representation. The topology page's
-continuity section has both the epsilon-delta definition and the intuitive
+[continuity](/glossary/) section has both the epsilon-delta definition and the intuitive
 description. The ML course's code examples produce visual output (plots,
 printed values) alongside the mathematical statements.
 

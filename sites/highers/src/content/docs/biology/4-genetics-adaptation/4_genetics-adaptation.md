@@ -100,7 +100,7 @@ Semi-conservative replication.
 
 **Operon model (Jacob and Monod, 1961):**
 
-The **lac operon** in E. Coli controls the metabolism of lactose:
+The **lac operon** in E. Coli controls the [metabolism](/glossary/) of lactose:
 
 - **Structural genes:** lacZ (beta-galactosidase), lacY (permease), lacA (transacetylase)
 - **Promoter:** Where RNA polymerase binds
@@ -117,7 +117,7 @@ The **lac operon** in E. Coli controls the metabolism of lactose:
 - Lactose (allolactose) binds to the repressor, changing its shape
 - Repressor cannot bind to the operator
 - RNA polymerase transcribes the structural genes
-- Enzymes for lactose metabolism are produced
+- [Enzymes](/glossary/) for lactose metabolism are produced
 
 **Eukaryotic gene regulation:**
 
@@ -287,7 +287,7 @@ The null hypothesis is rejected.
 
 **Frameshift mutations:**
 
-- **Insertion:** Extra base added
+- **Insertion:** [Extra](/glossary/) base added
 - **Deletion:** Base removed
 - These shift the reading frame and have severe effects
 
@@ -369,7 +369,7 @@ Protein structures).
 
 **Hardy-Weinberg Principle:**
 
-For a population in equilibrium (no evolution):
+For a population in [equilibrium](/glossary/) (no [evolution](/glossary/)):
 
 $$
 p^2 + 2pq + q^2 = 1
@@ -383,7 +383,7 @@ Where $p$ = frequency of dominant allele, $q$ = frequency of recessive allele.
 - No mutations
 - No migration (no gene flow)
 - Random mating
-- No natural selection
+- No [natural selection](/glossary/)
 
 **Example:** In a population, 16% of individuals show the recessive phenotype. Find the allele
 Frequencies.
@@ -525,7 +525,7 @@ See the examples integrated throughout the sections above.
 
 ## Review: DNA Replication in Detail
 
-DNA replication is a complex process involving multiple enzymes that work together with high
+DNA replication is a complex process involving multiple enzymes that [work](/glossary/) together with high
 Fidelity.
 
 **Enzymes involved:**
@@ -844,7 +844,7 @@ A severe genetic disorder.
 
 ## Summary
 
-This topic covers the biological principles of genetics and adaptation, including key concepts,
+This topic covers the biological principles of [genetics](/glossary/) and adaptation, including key concepts,
 experimental evidence, and real-world applications.
 
 **Key concepts include:**

@@ -54,7 +54,7 @@ When a thread calls `wait(lock)`. The following sequence occurs:
 
 On Linux, `std::condition_variable` is implemented using `pthread_cond_t`. Which uses the Futex system
 call. The mutex is released atomically with the futex wait via `pthread_cond_wait` Which internally
-calls `futex_wait` with the mutex address as part of the wait queue.
+calls `futex_wait` with the mutex address as part of the wait [queue](/glossary/).
 
 ## Spurious Wakeups and the Predicate Loop
 
@@ -62,7 +62,7 @@ A **spurious wakeup** is an unwarranted wakeup where `wait()` returns even thoug
 Or `notify_all()` was called. The C++ standard explicitly permits this [N4950 §31.5.4.1]:
 
 > "Calls to functions that unblock the execution of any of the threads blocked on a condition
-> variable may unblock zero or more threads that are blocked on that condition variable."
+> [variable](/glossary/) may unblock zero or more threads that are blocked on that condition variable."
 
 Because of spurious wakeups, the predicate-overloaded version of `wait()` must always be used:
 
@@ -379,7 +379,7 @@ Resets its counter after all threads arrive, allowing it to be reused across mul
 
 </div>
 
-The barrier can accept a **completion function** that is executed once when all threads arrive,
+The barrier can accept a **completion [function](/glossary/)** that is executed once when all threads arrive,
 Before any waiting thread is released:
 
 $$
@@ -675,7 +675,7 @@ barriers, including key principles and practical applications.
 Condition variables solve a fundamental problem: how do you wait for something to happen without
 wasting CPU cycles? Imagine a factory worker who needs a part from a supplier. Instead of standing
 at the door endlessly asking "is it here yet?" (busy-waiting), the worker puts their name on a
-waiting list and goes to sleep. When the part arrives, the supplier calls the worker's phone to
+waiting [list](/glossary/) and goes to sleep. When the part arrives, the supplier calls the worker's phone to
 wake them up. That's essentially what a condition variable does, threads register their interest
 in a condition and then sleep until another thread signals that the condition is met.
 

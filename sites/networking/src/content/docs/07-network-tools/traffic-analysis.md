@@ -22,8 +22,8 @@ categories:
 
 Network traffic analysis is the process of capturing, examining, and interpreting network traffic to
 Troubleshoot problems, detect anomalies, optimize performance, and investigate security incidents.
-This document covers packet capture methodology, advanced tcpdump and Wireshark usage, network flow
-Analysis (NetFlow/sFlow/IPFIX), bandwidth monitoring, and incident response workflows.
+This document covers [packet](/glossary/) capture methodology, advanced tcpdump and [Wireshark](/glossary/) usage, network flow
+Analysis (NetFlow/sFlow/IPFIX), [bandwidth](/glossary/) monitoring, and incident response workflows.
 
 The fundamental skill is being able to answer the question: "what is actually on the wire?" --
 Independently of what you expect to be there.
@@ -46,11 +46,11 @@ monitor session 1 source interface Gi0/1 both
 monitor session 1 destination interface Gi0/24
 ```
 
-Advantages: no hardware cost, works on any switch. Disadvantages: may drop packets under heavy load
+Advantages: no hardware cost, works on any [switch](/glossary/). Disadvantages: may drop packets under heavy load
 (ASIC limitations), does not capture errors on the source port, may not mirror all VLAN tags
 Correctly.
 
-**Network TAP (Test Access Point):**
+**Network TAP (Test [Access Point](/glossary/)):**
 
 A hardware device inserted inline between two network devices. TAPs provide a passive copy of all
 Traffic (including errors and malformed frames) to the capture device.
@@ -67,7 +67,7 @@ Point of failure.
 
 **Inline Capture:**
 
-Capture traffic at the endpoint itself (on the server, VM, or container). Uses libpcap to capture
+Capture traffic at the endpoint itself (on the [server](/glossary/), VM, or container). Uses libpcap to capture
 Packets as they enter and leave the network interface.
 
 Advantages: captures the endpoint"s perspective (including locally-generated traffic), no additional
@@ -82,9 +82,9 @@ before libpcap sees it.
 | -------------------------------- | ------------------------------------------------------ |
 | Troubleshoot server connectivity | On the server (tcpdump)                                |
 | Full link visibility             | TAP (if available) or SPAN                             |
-| Packet loss investigation        | TAP (captures errors)                                  |
+| [Packet loss](/glossary/) investigation        | TAP (captures errors)                                  |
 | Multi-point analysis             | SPAN + server capture, correlated                      |
-| Encrypted traffic analysis       | On the endpoint (before encryption / after decryption) |
+| Encrypted traffic analysis       | On the endpoint (before [encryption](/glossary/) / after decryption) |
 | Container networking             | On the host's veth interface or inside the container   |
 
 </div>
@@ -326,7 +326,7 @@ Wireshark's Expert Info (Analyze menu) automatically annotates packets with pote
 
 ### Protocol Preferences
 
-Wireshark allows per-protocol configuration:
+Wireshark allows per-[protocol](/glossary/) configuration:
 
 - **TLS:** Decrypt using a pre-master secret (SSLKEYLOGFILE), RSA private key, or session keys
 - **HTTP:** Set TCP port for HTTP (if using non-standard ports)
@@ -456,7 +456,7 @@ Destination IP, source port, destination port, protocol).
 
 ### sFlow
 
-SFlow (Sampled Flow) uses statistical sampling rather than tracking every packet. The router samples
+SFlow (Sampled Flow) uses statistical sampling rather than tracking every packet. The [router](/glossary/) samples
 1 in N packets (configurable, 1:1000) and exports the sample to a collector.
 
 Advantages over NetFlow: lower CPU overhead on the router, works at line rate, can export interface
@@ -661,7 +661,7 @@ hping3 -S -c 10 -p 443 example.com
 ### Why Baseline
 
 You cannot detect anomalies if you do not know what normal looks like. A network baseline records
-Typical traffic patterns, throughput, latency, packet loss, and protocol distribution during normal
+Typical traffic patterns, [throughput](/glossary/), [latency](/glossary/), packet loss, and protocol distribution during normal
 Operation.
 
 ### What to Measure
@@ -676,7 +676,7 @@ Operation.
 | TCP connections      | conntrack / ss  | 1 minute  |
 | DNS query volume     | dns query logs  | 1 minute  |
 | HTTP request rate    | access logs     | 1 minute  |
-| Packet loss          | ping / SLA      | 1 minute  |
+| Packet loss          | [ping](/glossary/) / SLA      | 1 minute  |
 | Latency (RTT)        | ping / SLA      | 1 minute  |
 
 </div>
@@ -834,7 +834,7 @@ tcpdump -i eth0 -B 524288000   # 500MB
 
 ### 4. Not Considering VLAN Tags
 
-If your network uses VLANs, the VLAN tag (802.1Q) is prepended to the Ethernet frame. Tcpdump may
+If your network uses VLANs, the VLAN tag (802.1Q) is prepended to the [Ethernet](/glossary/) frame. Tcpdump may
 not match filters against VLAN-tagged traffic. Use `vlan` in the BPF filter:
 
 ```bash

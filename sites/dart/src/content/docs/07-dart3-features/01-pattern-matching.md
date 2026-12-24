@@ -21,7 +21,7 @@ categories:
 
 ## Pattern Matching Overview
 
-Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
+Pattern matching in [Dart](/glossary/) 3 is a compile-time mechanism for decomposing and inspecting values. A
 Pattern is a syntactic construct that describes the **shape** of a value, its type, its structure,
 And the relationships between its parts. When a value is tested against a pattern, the compiler
 either matches (the value conforms) or refutes (the value does not conform).
@@ -37,7 +37,7 @@ This distinction is foundational. Get this wrong and you will write code that cr
 
 **Irrefutable patterns** always match any value of the given type. The compiler enforces that the
 Value can never fail to match. These are allowed anywhere a pattern is accepted, variable
-Declarations, for-in loops, and function parameters.
+Declarations, for-in loops, and [function](/glossary/) parameters.
 
 ```dart
 // Irrefutable: any int matches "var x'
@@ -107,7 +107,7 @@ String describe(int value) => switch (value) {
 };
 ```
 
-Or-patterns are particularly useful with enum values where you want to group cases:
+Or-patterns are particularly useful with [enum](/glossary/) values where you want to group cases:
 
 ```dart
 enum HttpMethod { get, post, put, delete, patch, head, options }
@@ -276,7 +276,7 @@ Discrimination within nullable contexts.
 
 ### Null-Check Pattern (`?`)
 
-The null-check pattern matches only non-null values. It binds the value with a non-nullable type.
+The null-check pattern matches only non-null values. It binds the value with a [non-nullable type](/glossary/).
 
 ```dart
 String? maybeName;
@@ -607,7 +607,7 @@ switch (shape) {
 
 ## List Patterns
 
-List patterns match against list structure, they check length, element values, and types.
+[List](/glossary/) patterns match against list structure, they check length, element values, and types.
 
 ### Basic List Destructuring
 
@@ -741,7 +741,7 @@ if (maybeConfig case {'theme': String theme, 'debug': bool debug}?) {
 
 ## Record Patterns
 
-Records are Dart 3's new anonymous aggregate types. Record patterns destructure them by position or
+Records are Dart 3's new anonymous aggregate types. [Record](/glossary/) patterns destructure them by position or
 Name.
 
 ### Positional Record Destructuring
@@ -802,7 +802,7 @@ String describe(Object record) => switch (record) {
 ## Sealed Class Exhaustiveness
 
 Sealed classes and pattern matching are designed to work together. When you switch on a sealed
-Class, the compiler verifies that every subtype is handled.
+[Class](/glossary/), the compiler verifies that every subtype is handled.
 
 ### Exhaustive Switch on Sealed Types
 
@@ -922,7 +922,7 @@ the pattern matches. Variables bound by the pattern are available in the guard e
 
 ## For-in Patterns
 
-The for-in loop accepts a pattern in its variable declaration. Each element from the iterable is
+The for-in loop accepts a pattern in its variable declaration. Each element from the [iterable](/glossary/) is
 Matched against the pattern.
 
 ### Destructuring Records in a Loop

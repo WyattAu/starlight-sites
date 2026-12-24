@@ -11,8 +11,8 @@ categories:
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-The introduction of Modules alters the C++ compilation model. In the header-based model, source
-Files are compiled in parallel because `#include` is handled locally by the preprocessor.
+The introduction of Modules alters the C++ [compilation](/glossary/) model. In the header-based model, source
+Files are compiled in parallel because `#include` is handled locally by the [preprocessor](/glossary/).
 
 In the module-based model, compilation becomes a **Directed Acyclic Graph (DAG)**. If Module B
 Imports Module A, Module A must be compiled _first_ to generate a binary definition of its
@@ -23,10 +23,10 @@ Interface (BMI)** and the **Dependency Scanner**.
 
 ## 1. Binary Module Interfaces (BMI)
 
-When a compiler processes a module interface unit (`.cppm` / `.ixx`), it generates two distinct
+When a [compiler](/glossary/) processes a module interface unit (`.cppm` / `.ixx`), it generates two distinct
 Outputs:
 
-1. **The Object File (`.o` / `.obj`):** Contains the compiled machine code for the module's
+1. **The [Object](/glossary/) File (`.o` / `.obj`):** Contains the compiled machine code for the module's
    functions and variables. This goes to the Linker.
 2. **The BMI (`.pcm` / `.ifc` / `.gcm`):** Contains a serialized representation of the Abstract
    Syntax Tree (AST), types, and templates exported by the module. This is consumed by the Compiler
@@ -165,7 +165,7 @@ void internal_render_detail() \{ /* ... */ \}
 ### Proof: Modules Enforce the One Definition Rule
 
 The ODR [N4950 S6.3] requires that every program shall contain exactly one definition of every
-non-inline function or variable. In the header model, the ODR is enforced only informally: if two
+non-[inline function](/glossary/) or [variable](/glossary/). In the header model, the ODR is enforced only informally: if two
 TUs include headers that define the same entity differently, the linker _may_ detect this via
 Duplicate symbols, but often the violation is silent.
 
@@ -201,7 +201,7 @@ Implementation units do **not** produce BMIs. They are compiled directly to obje
 Access all declarations from the module interface (both exported and non-exported) but consumers of
 the module cannot see any entity defined only in the implementation unit.
 
-This is the module analog of putting function definitions in a `.cpp` file: the implementation is
+This is the module analog of putting [function](/glossary/) definitions in a `.cpp` file: the implementation is
 Hidden, and changes to it do not trigger recompilation of importers (because no BMI changes).
 
 ### Export and Import Semantics
@@ -248,12 +248,12 @@ export int compute(int x) { return detail::helper(x); }
 ```
 
 The function `detail::helper` has module linkage. It will not appear in the object file's symbol
-Table (it may be inlined or internalized by the compiler). No other module can reference it, and no
+Table (it may be inlined or internalized by the compiler). No other module can [reference](/glossary/) it, and no
 ODR concern arises even if another module defines its own `detail::helper`.
 
 ### Module Dependency Scanning
 
-The build system must discover which modules a source file imports before it can schedule
+The build system must discover which modules a [source file](/glossary/) imports before it can schedule
 Compilation. This is the **dependency scanning** problem.
 
 The scanner parses each source file in a lightweight mode (no template instantiation, no codegen)
@@ -273,7 +273,7 @@ Build systems cache BMIs to avoid redundant recompilation. The cache key include
 - The BMIs of all imported modules (transitive dependencies).
 
 If any of these inputs change, the BMI is invalidated and all downstream importers must be
-Recompiled. This is analogous to how a change in a header file triggers recompilation of all TUs
+Recompiled. This is analogous to how a change in a [header file](/glossary/) triggers recompilation of all TUs
 that include it, but with the critical difference that the BMI is a single artifact rather than a
 Textual inclusion processed independently by each TU.
 

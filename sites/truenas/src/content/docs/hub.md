@@ -44,9 +44,9 @@ categories:
 
 ## Why This Guide Exists
 
-TrueNAS is the leading open-source storage operating system, powering everything from home media servers to enterprise-grade storage arrays. Built on ZFS, the most advanced filesystem available, TrueNAS provides data integrity, snapshotting, replication, and sharing capabilities that rival commercial storage solutions costing many times more.
+[TrueNAS](/glossary/) is the leading open-source storage operating system, powering everything from home media servers to enterprise-grade storage arrays. Built on ZFS, the most advanced filesystem available, TrueNAS provides data integrity, snapshotting, [replication](/glossary/), and sharing capabilities that rival commercial storage solutions costing many times more.
 
-Work through the TrueNAS sections in order, starting with Apps And Services and Backup And Replication and building toward Apps And Services, Backup And Replication, Diagnostics, Monitoring And Alerting, Performance Tuning, Setup, Sharing And Permissions and Zfs, then check yourself with the practice problems for each topic. Whether you are setting up your first NAS, migrating from another storage platform, or optimising an existing TrueNAS deployment, the guides below give you the knowledge to configure, maintain, and troubleshoot your system with confidence. The guides cover both TrueNAS CORE (FreeBSD-based) and TrueNAS SCALE (Linux-based), highlighting where the platforms differ.
+Work through the TrueNAS sections in order, starting with Apps And Services and Backup And Replication and building toward Apps And Services, Backup And Replication, Diagnostics, Monitoring And Alerting, Performance Tuning, Setup, Sharing And Permissions and Zfs, then check yourself with the practice problems for each topic. Whether you are setting up your first NAS, migrating from another storage platform, or optimising an existing TrueNAS deployment, the guides below give you the knowledge to configure, maintain, and troubleshoot your system with confidence. The guides cover both [TrueNAS CORE](/glossary/) (FreeBSD-based) and [TrueNAS SCALE](/glossary/) (Linux-based), highlighting where the platforms differ.
 
 ## Table of Contents
 
@@ -127,17 +127,17 @@ TrueNAS is available in two main variants:
 
 ## ZFS Storage
 
-ZFS (Zettabyte File System) is the foundation of TrueNAS. Understanding ZFS is essential for effective TrueNAS administration.
+[ZFS (Zettabyte File System)](/glossary/) is the foundation of TrueNAS. Understanding ZFS is essential for effective TrueNAS administration.
 
 ### ZFS Concepts
 
-- **Pool (zpool)**, the top-level storage container; made up of one or more virtual devices (vdevs)
-- **Dataset**, a logical division within a pool; similar to a partition but more flexible
-- **Zvol**, a block device exported from a pool; used for iSCSI and VM storage
-- **Snapshot**, a point-in-time, read-only copy of a dataset; nearly instant to create
-- **Scrub**, a data integrity check that reads all blocks and verifies checksums
-- **Resilver**, the process of rebuilding a degraded vdev after replacing a failed disk
-- **RAIDZ**, ZFS's RAID implementation; RAIDZ1, RAIDZ2, and RAIDZ3 provide 1, 2, or 3 disk redundancy
+- **[Pool (zpool)](/glossary/)**, the top-level storage [container](/glossary/); made up of one or more virtual devices (vdevs)
+- **[Dataset](/glossary/)**, a logical division within a pool; similar to a partition but more flexible
+- **[Zvol](/glossary/)**, a block device exported from a pool; used for iSCSI and VM storage
+- **[Snapshot](/glossary/)**, a point-in-time, read-only copy of a dataset; nearly instant to create
+- **[Scrub](/glossary/)**, a data integrity check that reads all blocks and verifies checksums
+- **[Resilver](/glossary/)**, the process of rebuilding a degraded vdev after replacing a failed disk
+- **RAIDZ**, ZFS's RAID implementation; [RAIDZ1](/glossary/), [RAIDZ2](/glossary/), and [RAIDZ3](/glossary/) provide 1, 2, or 3 disk redundancy
 
 ### Pool Layouts
 
@@ -170,10 +170,10 @@ Datasets are ZFS's most powerful feature for storage management. Each dataset ca
 
 - **Quotas**, limit disk usage per dataset
 - **Reservations**, guarantee minimum disk space
-- **Compression**, algorithm and level (lz4, zstd, gzip)
-- **Deduplication**, remove duplicate blocks (memory-intensive)
-- **Snapshot policy**, automatic snapshots at defined intervals
-- **Replication target**, where snapshots are sent
+- **[Compression](/glossary/)**, algorithm and level (lz4, [zstd](/glossary/), [gzip](/glossary/))
+- **[Deduplication](/glossary/)**, remove duplicate blocks (memory-intensive)
+- **[Snapshot policy](/glossary/)**, automatic snapshots at defined intervals
+- **[Replication target](/glossary/)**, where snapshots are sent
 
 ### Key ZFS Commands
 
@@ -213,7 +213,7 @@ Setting up TrueNAS correctly from the start prevents headaches later.
 2. Write to USB or flash drive using Etcher or `dd`
 3. Boot from the installer
 4. Follow the installation prompts
-5. Access the web interface via the IP shown on the console
+5. Access the [web interface](/glossary/) via the IP shown on the console
 6. Complete initial configuration through the web wizard
 
 ### Initial Configuration
@@ -236,7 +236,7 @@ TrueNAS supports multiple sharing protocols for different use cases.
 
 SMB is the most commonly used protocol for file sharing. TrueNAS provides two options:
 
-- **Unix shares**, simple SMB shares with POSIX permissions
+- **Unix shares**, simple SMB shares with [POSIX permissions](/glossary/)
 - **Windows ACL shares**, full Windows Access Control List support
 
 **Configuration steps:**
@@ -245,7 +245,7 @@ SMB is the most commonly used protocol for file sharing. TrueNAS provides two op
 2. Set permissions (owner, group, access mode)
 3. Enable SMB service
 4. Create a share in Sharing → SMB
-5. Create user accounts for access
+5. Create [user accounts](/glossary/) for access
 
 ### NFS (Network File System)
 
@@ -259,7 +259,7 @@ NFS is the standard for Linux and Unix file sharing.
 
 ### WebDAV
 
-WebDAV provides file access over HTTP/HTTPS, useful for remote access without VPN.
+[WebDAV](/glossary/) provides file access over HTTP/[HTTPS](/glossary/), useful for remote access without VPN.
 
 ### AFP (Apple Filing Protocol)
 
@@ -292,21 +292,21 @@ Snapshots are point-in-time, read-only copies of datasets. They are:
 **Best practices:**
 
 - Enable automatic snapshots with a retention policy
-- Keep hourly snapshots for 24 hours, daily for 7 days, weekly for 4 weeks
+- Keep [hourly snapshots](/glossary/) for 24 hours, daily for 7 days, weekly for 4 weeks
 - Verify snapshot integrity with periodic scrub operations
 
 ### Replication
 
 Replication sends snapshots to another TrueNAS system or remote location.
 
-**Local replication:**
+**[Local replication](/glossary/):**
 
 ```bash
 # Send a snapshot to another pool on the same system
 zfs send pool/dataset@snap | zfs receive backup/pool/dataset
 ```
 
-**Remote replication:**
+**[Remote replication](/glossary/):**
 
 1. Set up SSH between source and destination
 2. Create a replication task in Replication → Tasks
@@ -315,7 +315,7 @@ zfs send pool/dataset@snap | zfs receive backup/pool/dataset
 
 ### Cloud Backup
 
-TrueNAS supports cloud backup to:
+TrueNAS supports [cloud backup](/glossary/) to:
 
 - Amazon S3 and Glacier
 - Backblaze B2
@@ -366,8 +366,8 @@ CORE uses FreeBSD jails to isolate services.
 **Installing plugins:**
 
 1. Go to Plugins → Available
-2. Select a plugin
-3. Install into a new jail
+2. Select a [plugin](/glossary/)
+3. Install into a new [jail](/glossary/)
 4. Configure networking and storage
 
 ---
@@ -393,7 +393,7 @@ S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) provides early w
 
 1. Go to Services → S.M.A.R.T.
 2. Enable the service
-3. Configure email alerts for SMART errors
+3. Configure [email alerts](/glossary/) for SMART errors
 4. Run periodic short and long self-tests
 
 ### Alert Configuration
@@ -404,7 +404,7 @@ TrueNAS can send alerts via:
 - Slack
 - Discord
 - PagerDuty
-- Custom webhook
+- Custom [webhook](/glossary/)
 
 **Configure alerts:**
 
@@ -416,8 +416,8 @@ TrueNAS can send alerts via:
 
 For advanced monitoring, integrate with:
 
-- **Grafana + Prometheus**, visual dashboards and metrics
-- **Netdata**, real-time performance monitoring
+- **[Grafana + Prometheus](/glossary/)**, visual dashboards and metrics
+- **[Netdata](/glossary/)**, real-time performance monitoring
 - **Zabbix**, enterprise monitoring platform
 
 ---
@@ -428,25 +428,25 @@ Optimising TrueNAS performance involves tuning ZFS, network, and hardware settin
 
 ### ZFS Tuning
 
-- **Record size**, match to workload (128 KB default; 1 MB for large files, 4 KB for databases)
+- **[Record size](/glossary/)**, match to workload (128 KB default; 1 MB for large files, 4 KB for databases)
 - **Compression**, lz4 is fast with minimal CPU overhead; zstd offers better ratios
-- **ARC size**, ZFS uses RAM for caching; more RAM = better read performance
-- **Sync writes**, synchronous writes ensure data is on disk before acknowledging; use `sync=standard` or `sync=always` based on data criticality
+- **[ARC size](/glossary/)**, ZFS uses RAM for caching; more RAM = better read performance
+- **[Sync writes](/glossary/)**, synchronous writes ensure data is on disk before acknowledging; use `sync=standard` or `sync=always` based on data criticality
 - **Dataset record size**, tune per-dataset for specific workloads
 
 ### Network Tuning
 
-- Enable Jumbo Frames (9000 MTU) if your network supports it
-- Use Link Aggregation (LACP) for multiple network interfaces
-- Configure SMB multichannel for parallel transfers
+- Enable [Jumbo Frames](/glossary/) (9000 MTU) if your network supports it
+- Use [Link Aggregation (LACP)](/glossary/) for multiple network interfaces
+- Configure [SMB multichannel](/glossary/) for parallel transfers
 - Set appropriate send/receive buffer sizes
 
 ### Disk Tuning
 
-- Use SSDs for boot drives and metadata
+- Use SSDs for boot drives and [metadata](/glossary/)
 - Match drive RPM to workload (7200 RPM for performance, 5400 for capacity)
 - Use NAS-rated drives designed for 24/7 operation
-- Monitor disk temperature and vibration
+- Monitor [disk temperature](/glossary/) and vibration
 
 ---
 
@@ -465,13 +465,13 @@ Securing your TrueNAS system protects your data from unauthorised access and thr
 ### Network Security
 
 - Place TrueNAS on a dedicated VLAN if possible
-- Enable the firewall and restrict open ports
+- Enable the [firewall](/glossary/) and restrict open ports
 - Use HTTPS for the web interface (upload an SSL certificate)
 - Disable services you are not using (FTP, Telnet, etc.)
 
 ### Data Security
 
-- Enable disk encryption (GELI on CORE, native ZFS encryption on SCALE)
+- Enable disk [encryption](/glossary/) ([GELI](/glossary/) on CORE, native ZFS encryption on SCALE)
 - Store encryption keys securely (not on the NAS itself)
 - Regularly test backup restoration
 - Monitor access logs for unusual activity
@@ -517,7 +517,7 @@ Add another vdev to the pool. For mirrors, add another mirror pair. For RAIDZ, a
 
 ### Can I use TrueNAS as a Time Machine backup target?
 
-Yes. TrueNAS supports Apple Time Machine backups over SMB. Create a dataset, enable SMB sharing, and configure the share as a Time Machine target. Set a quota to prevent Time Machine from consuming all available space.
+Yes. TrueNAS supports Apple Time Machine backups over SMB. Create a dataset, enable SMB sharing, and configure the share as a Time Machine target. Set a [quota](/glossary/) to prevent Time Machine from consuming all available space.
 
 ### How do I recover data if my pool is degraded?
 

@@ -31,7 +31,7 @@ Go provides signed and unsigned integers at standard widths:
 | `int32` / `uint32` | 4            | -2,147,483,648 to 2,147,483,647                         | 0 to 4,294,967,295              |
 | `int64` / `uint64` | 8            | -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 | 0 to 18,446,744,073,709,551,615 |
 | `int` / `uint`     | 4 or 8       | Same as `int32` or `int64` (platform-dependent)         | Same as `uint32` or `uint64`    |
-| `uintptr`          | 4 or 8       | Unsigned integer large enough to store a pointer value  |                                 |
+| `uintptr`          | 4 or 8       | Unsigned integer large enough to store a [pointer](/glossary/) value  |                                 |
 
 </div>
 
@@ -106,7 +106,7 @@ fmt.Println(!b) // false
 ## String Type
 
 Strings are immutable sequences of UTF-8 bytes. They are not null-terminated and their length is
-Stored explicitly. The zero value is `""`. Not `nil`.
+Stored explicitly. The [zero value](/glossary/) is `""`. Not `nil`.
 
 ```go
 s := "hello"
@@ -115,7 +115,7 @@ fmt.Println(s[0])          // 104 (byte value of 'h')
 fmt.Println(string(s[0]))  // "h"
 ```
 
-String indexing yields bytes, not runes. Use `for range` for character iteration:
+[String](/glossary/) indexing yields bytes, not runes. Use `for range` for character iteration:
 
 ```go
 s := "hello"
@@ -157,12 +157,12 @@ Zero. This eliminates uninitialized variable bugs.
 | `bool`    | `false`                               |
 | `string`  | `""`                                  |
 | Pointer   | `nil`                                 |
-| Slice     | `nil`                                 |
+| [Slice](/glossary/)     | `nil`                                 |
 | Map       | `nil`                                 |
-| Channel   | `nil`                                 |
-| Interface | `nil`                                 |
-| Struct    | All fields set to their zero values   |
-| Array     | All elements set to their zero values |
+| [Channel](/glossary/)   | `nil`                                 |
+| [Interface](/glossary/) | `nil`                                 |
+| [Struct](/glossary/)    | All fields set to their zero values   |
+| [Array](/glossary/)     | All elements set to their zero values |
 
 </div>
 
@@ -199,7 +199,7 @@ func main() {
 }
 ```
 
-`:=` cannot be used at package level. It is syntactic sugar for `var` with type inference.
+`:=` cannot be used at [package](/glossary/) level. It is syntactic sugar for `var` with [type inference](/glossary/).
 
 ### `new`
 
@@ -214,7 +214,7 @@ fmt.Println(*p) // 42
 
 ## Constants
 
-Constants are declared with `const`. They must be computable at compile time.
+[Constants](/glossary/) are declared with `const`. They must be computable at compile time.
 
 ```go
 const Pi = 3.14159
@@ -321,7 +321,7 @@ type Rune = int32
    comparison: `math.Abs(a-b) < epsilon`.
 
 2. **String indexing yields bytes.** `s[i]` returns a `byte`. Not a `rune`. For multi-byte UTF-8, this
-   can split a character. Use `for i, r := range s` for rune iteration.
+   can split a character. Use `for i, r := range s` for [rune](/glossary/) iteration.
 
 3. **Assuming `int` is 64-bit.** On 32-bit systems, `int` is 32 bits. Use `int64` explicitly when
    the value may exceed 2^31 - 1.

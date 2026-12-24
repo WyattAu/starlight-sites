@@ -16,7 +16,7 @@ description: "Study notes for Development Environment Setup with worked examples
 
 ## Intuition
 
-**Your digital workshop:** A development environment is like a well-organised workshop, the right tools (terminal, editor, shell) make you productive, while poor setup creates friction that slows you down. Investing in your environment pays dividends every day.
+**Your digital workshop:** A development environment is like a well-organised workshop, the right tools ([terminal](/glossary/), editor, [shell](/glossary/)) make you productive, while poor setup creates friction that slows you down. Investing in your environment pays dividends every day.
 
 **Why it matters:** The tools you use daily have an outsized impact on your productivity. A fast terminal, a well-configured editor, and efficient shell aliases can save hours per week compared to slow, unconfigured defaults.
 
@@ -27,7 +27,7 @@ description: "Study notes for Development Environment Setup with worked examples
 ### GPU-Accelerated Terminals
 
 Modern terminal emulators use the GPU for rendering, enabling smooth scrolling, proper Unicode
-Support, and fast image rendering:
+Support, and fast [image](/glossary/) rendering:
 
 <div class="table-wrap">
 
@@ -104,7 +104,7 @@ Install a Nerd Font variant for proper icon rendering in terminal prompts and fi
 
 <div class="table-wrap">
 
-| Feature              | Bash                                            | Zsh                           | Fish                    |
+| Feature              | [Bash](/glossary/)                                            | Zsh                           | Fish                    |
 | -------------------- | ----------------------------------------------- | ----------------------------- | ----------------------- |
 | POSIX compliance     | Full                                            | Partial                       | No                      |
 | Script compatibility | Best                                            | Good (mostly compatible)      | Poor (different syntax) |
@@ -307,8 +307,8 @@ Ecosystem:
 
 ### VS Code
 
-VS Code is the most popular editor for good reason: extensive extension ecosystem, integrated
-Terminal, debugger, and Git integration.
+[VS Code](/glossary/) is the most popular editor for good reason: extensive extension ecosystem, integrated
+Terminal, [debugger](/glossary/), and Git integration.
 
 Essential extensions:
 
@@ -323,8 +323,8 @@ Essential extensions:
 | Python        | Python IntelliSense, debugging, linting |
 | Go            | Go language support                     |
 | C/C++         | C/C++ IntelliSense, debugging           |
-| Prettier      | Code formatting                         |
-| ESLint        | JavaScript/TypeScript linting           |
+| [Prettier](/glossary/)      | Code formatting                         |
+| [ESLint](/glossary/)        | JavaScript/TypeScript linting           |
 
 </div>
 
@@ -587,7 +587,7 @@ nix develop  # Enter the development shell
 
 - **Homebrew** is the standard package manager: `brew install tmux neovim ripgrep`
 - **Xcode Command Line Tools** required for many builds: `xcode-select --install`
-- **Path differences:** Homebrew installs to `/opt/homebrew` (Apple Silicon) or `/usr/local` (Intel)
+- **[Path](/glossary/) differences:** Homebrew installs to `/opt/homebrew` (Apple Silicon) or `/usr/local` (Intel)
 - **BSD utilities:** macOS ships BSD versions of `sed`, `grep`, `awk`. Etc. Install GNU versions via
   Homebrew (`gsed`, `ggrep`) for compatibility with Linux.
 
@@ -602,7 +602,7 @@ nix develop  # Enter the development shell
 
 - **Filesystem performance:** Linux files in WSL2 are fast; Windows files accessed from WSL2 are
   slow. Store your code in the WSL2 filesystem (`/home/`), not on `/mnt/c/`.
-- **Docker:** Docker Desktop for Windows integrates with WSL2. Alternatively, run Docker directly
+- **[Docker](/glossary/):** Docker Desktop for Windows integrates with WSL2. Alternatively, run Docker directly
   inside WSL2 for better performance.
 - **GPU passthrough:** WSL2 supports CUDA GPU passthrough for ML workloads.
 - **Systemd:** Modern WSL2 supports systemd. Enable in `/etc/wsl.conf`:
@@ -635,7 +635,7 @@ Something.
 ### Not Version-Controlling Dotfiles
 
 Without version control, a machine reinstall or switch means reconfiguring everything from scratch.
-Use GNU Stow, Chezmoi, or a bare Git repo to manage your dotfiles. Push to a private GitHub
+Use GNU Stow, Chezmoi, or a bare Git repo to manage your dotfiles. [Push](/glossary/) to a private GitHub
 Repository for backup and portability.
 
 ### Ignoring Shell Startup Performance
@@ -653,7 +653,7 @@ Features are available in a script.
 ### Storing Code on Windows Filesystem in WSL2
 
 Accessing Windows files (`/mnt/c/`) from WSL2 has significantly worse I/O performance than accessing
-Native WSL2 files. This affects build times, file watching (hot reload), and Git operations. Always
+Native WSL2 files. This affects [build](/glossary/) times, file watching (hot reload), and Git operations. Always
 Store your projects under `/home/` or another native WSL2 path.
 
 ## Cross-Platform Configuration with Chezmoi

@@ -14,7 +14,7 @@ description: "The transition into university finance: percentages and compound a
 </script>
 
 University finance assumes four tools, and the [Principles track](/1-principles/) uses them from
-its first page: percentage arithmetic you can do in your head, expectation and variance, the
+its first page: percentage arithmetic you can do in your head, expectation and [variance](/glossary/), the
 time-value reflex (discounting without a calculator), and payoff diagrams read as functions. This
 page rebuilds each, with a self-test at the end so confident readers can skip by assessment.
 
@@ -40,9 +40,9 @@ $$
 Three facts finance uses hourly:
 
 1. **Linearity**: $E[aX + bY] = aE[X] + bE[Y]$; always, no independence needed.
-2. **Covariance enters variance**: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) +
+2. **[Covariance](/glossary/) enters variance**: $\operatorname{Var}(X + Y) = \operatorname{Var}(X) +
    \operatorname{Var}(Y) + 2\operatorname{Cov}(X, Y)$. The covariance term is why
-   diversification works and why the portfolio track is a covariance-matrix subject.
+   [diversification](/glossary/) works and why the portfolio track is a covariance-matrix subject.
 3. **Independence kills the covariance**: with independent $X, Y$, the term vanishes; the
    arithmetic behind "don't put all your eggs in one basket".
 
@@ -53,7 +53,7 @@ deviation $= 0.15$ (15%). Being able to do that in your head is the fluency the 
 ### 3. The Time-Value Reflex
 
 A euro today is a claim you can invest at $r$: it becomes $1 + r$ euro next period. So next
-period's certain euro costs $\frac{1}{1+r}$ today; its **present value**. The reflex to build:
+period's certain euro costs $\frac{1}{1+r}$ today; its **[present value](/glossary/)**. The reflex to build:
 
 - A cash flow $C$ in $t$ years at rate $r$: $PV = \frac{C}{(1+r)^t}$.
 - A stream: sum the pieces; never discount a total with an average rate.
@@ -61,11 +61,11 @@ period's certain euro costs $\frac{1}{1+r}$ today; its **present value**. The re
   $(1.12)^{1/12} - 1 \approx 0.9489\%$; know which convention you're using.
 
 The [Principles track](/1-principles/no-arbitrage/) derives why discounting *must* work this
-way from no-arbitrage; the reflex is a consequence, not a rule to memorise.
+way from no-[arbitrage](/glossary/); the reflex is a consequence, not a rule to memorise.
 
 ### 4. Payoff Diagrams as Functions
 
-An option's payoff diagram is a piecewise function of the underlying's price $S_T$ at expiry.
+An option's payoff diagram is a piecewise function of the [underlying](/glossary/)'s price $S_T$ at expiry.
 For a call with strike $K$: payoff $= \max(S_T - K, 0)$; flat at zero for $S_T \leq K$,
 slope-45° above. A put: $\max(K - S_T, 0)$. Two reads to own:
 
@@ -96,7 +96,7 @@ slope-45° above. A put: $\max(K - S_T, 0)$. Two reads to own:
 ### 6. Vocabulary to Pre-Load
 
 Five words whose everyday meanings mislead: **principal** (the amount invested, not a
-principle); **yield** (return as a rate, not a quantity); **short** (having sold what you do
+principle); **[yield](/glossary/)** (return as a rate, not a quantity); **short** (having sold what you do
 not own; a negative position, not "short-term"); **liquidity** (how fast something converts to
 cash without price cost, not how "liquid" it looks); **nominal vs real** (before vs after
 inflation; every historical return in this site is nominal unless marked real).

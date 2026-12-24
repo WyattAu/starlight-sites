@@ -11,11 +11,11 @@ categories:
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Every object in C++ has a **storage duration** that determines when its storage is allocated, when
-it is released, and what its initial state is. Storage duration is orthogonal to scope -- an object
-at block scope can have static storage duration, and a namespace-scope object always has static
+Every [object](/glossary/) in C++ has a **storage duration** that determines when its storage is allocated, when
+it is released, and what its initial [state](/glossary/) is. Storage duration is orthogonal to [scope](/glossary/) -- an object
+at block scope can have static storage duration, and a [namespace](/glossary/)-scope object always has static
 Storage duration. Understanding these four categories is essential for reasoning about lifetime,
-Thread safety, and program startup/shutdown behavior.
+[Thread](/glossary/) safety, and program startup/shutdown behavior.
 
 ## The Four Storage Durations
 
@@ -23,14 +23,14 @@ Thread safety, and program startup/shutdown behavior.
 
 | Storage Duration | Allocation Time        | Deallocation Time            | Initial State                                | Thread Safety                         |
 | :--------------- | :--------------------- | :--------------------------- | :------------------------------------------- | :------------------------------------ |
-| **Automatic**    | Block entry            | Block exit                   | Indeterminate (unless initialized)           | N/A (per-thread stack)                |
-| **Static**       | Program startup        | Program termination          | Zero-initialized, then constant/dynamic init | Safe (guaranteed by [N4950 §6.6.3.2]) |
+| **Automatic**    | Block entry            | Block exit                   | Indeterminate (unless initialized)           | N/A (per-thread [stack](/glossary/))                |
+| **Static**       | Program startup        | Program termination          | Zero-initialized, then [constant](/glossary/)/dynamic init | Safe (guaranteed by [N4950 §6.6.3.2]) |
 | **Thread**       | Thread creation        | Thread termination           | Zero-initialized, then constant/dynamic init | Per-thread copy                       |
 | **Dynamic**      | `new` / `operator new` | `delete` / `operator delete` | Indeterminate                                | Must synchronize externally           |
 
 </div>
 
-[N4950 §6.7] defines these categories and their semantics.
+[N4950 §6.7] defines these categories and their [semantics](/glossary/).
 
 ## Automatic Storage Duration
 
@@ -50,7 +50,7 @@ void example() \{
 
 ### Stack Behavior
 
-Automatic storage is allocated on the call stack. The compiler generates prologue/epilogue Code that
+Automatic storage is allocated on the call stack. The [compiler](/glossary/) generates prologue/epilogue Code that
 adjusts the stack pointer:
 
 ```cpp
@@ -98,7 +98,7 @@ Reference lifetime extension.
 Objects with static storage duration persist for the entire lifetime of the program. This includes:
 
 - Namespace-scope variables (globals)
-- `static` class members
+- `static` [class](/glossary/) members
 - Block-scope variables declared `static`
 - `const` namespace-scope variables of integral or enumeration type (with constant initializer)
 
@@ -152,7 +152,7 @@ before `Config::instance` is constructed. The behavior is undefined.
 
 #### The Construct On First Use Idiom
 
-The canonical solution uses a function-local `static` variable. Function-local statics are
+The canonical solution uses a [function](/glossary/)-local `static` [variable](/glossary/). Function-local statics are
 Initialized on first call, and the initialization is thread-safe as of C++11 [N4950 §6.7.6]:
 
 ```cpp
@@ -206,9 +206,9 @@ TLS can be implemented in several ways:
 
 | Implementation                        | Description                                                | Trade-off                                  |
 | :------------------------------------ | :--------------------------------------------------------- | :----------------------------------------- |
-| **PEB/TLS slots** (Windows)           | Per-thread array of pointers, allocated on thread creation | Fast access, limited slots                 |
+| **PEB/TLS slots** (Windows)           | Per-thread [array](/glossary/) of pointers, allocated on thread creation | Fast access, limited slots                 |
 | **`__thread` / `thread_local`** (ELF) | Compiler reserves a TLS segment in the binary              | Fast access via `fs`/`gs` segment register |
-| **`pthread_getspecific`**             | Runtime key-value lookup                                   | Slow, but unlimited slots                  |
+| **`pthread_getspecific`**             | [Runtime](/glossary/) key-value lookup                                   | Slow, but unlimited slots                  |
 
 </div>
 
@@ -439,7 +439,7 @@ constexpr int table[] = \{1, 2, 3, 4, 5\};
 
 ### Embedded Systems
 
-In embedded firmware, dynamic storage is often avoided entirely due to heap fragmentation:
+In embedded firmware, dynamic storage is often avoided entirely due to [heap](/glossary/) fragmentation:
 
 ```cpp
 // Embedded pattern: pool allocator with static storage
@@ -564,11 +564,11 @@ Use the `nothrow` variant when exceptions are undesirable.
 - **Module 8 (Pointers, References, Views)**: Pointer lifetime, dangling references, reference
   binding
 - **Module 10 (Ownership and RAII)**: RAII pattern for managing dynamic storage duration
-- **Module 13 (Error Handling)**: Exception safety during object construction and destruction
+- **Module 13 (Error Handling)**: [Exception](/glossary/) safety during object construction and destruction
 
 ## Intuition
 
-Storage duration determines when an object's lifetime begins and ends. Automatic storage (stack variables) is like borrowing tools from a shared workshop: they appear when you start working and vanish when you leave. Static storage persists for the entire program, like permanent fixtures in a building. Dynamic storage (heap) is like renting a storage unit: you choose when to acquire and release it, but you must remember to return the key or the space leaks.
+Storage duration determines when an object's lifetime begins and ends. Automatic storage (stack variables) is like borrowing tools from a shared workshop: they appear when you start working and vanish when you leave. Static storage persists for the entire program, like permanent fixtures in a building. Dynamic storage (heap) is like renting a storage unit: you choose when to acquire and release it, but you must remember to [return](/glossary/) the key or the space leaks.
 
 ## Worked Examples
 

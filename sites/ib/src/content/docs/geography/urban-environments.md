@@ -16,7 +16,7 @@ description: "Study notes for Urban Environments with worked examples, practice 
 
 ## Urban Environments
 
-This section covers the IB Geography optional theme on urban environments. It examines the global
+This section covers the IB [Geography](/glossary/) optional theme on urban environments. It examines the global
 trends in urbanisation, the spatial structure of cities, the environmental and social challenges of
 urban growth, and the strategies used to create sustainable and liveable urban areas. With over half
 the world"s population now living in cities, understanding urban processes is essential for

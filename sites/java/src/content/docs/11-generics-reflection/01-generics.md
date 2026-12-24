@@ -57,7 +57,7 @@ The primary motivation was **correctness**: move type errors from runtime to com
 
 ### Generic Classes
 
-A generic class declares one or more type parameters after the class name. These parameters act as
+A [generic class](/glossary/) declares one or more type parameters after the [class](/glossary/) name. These parameters act as
 Type placeholders throughout the class body:
 
 ```java
@@ -120,7 +120,7 @@ public interface Comparable<T> {
 }
 ```
 
-A class can implement a generic interface with a concrete type or pass its own type parameter
+A class can implement a generic [interface](/glossary/) with a concrete type or pass its own [type parameter](/glossary/)
 through:
 
 ```java
@@ -136,7 +136,7 @@ public class InMemoryRepository<T, ID> implements Repository<T, ID> {
 
 ### Generic Methods
 
-A generic method declares its own type parameters before the return type. This allows the method to
+A [generic method](/glossary/) declares its own type parameters before the return type. This allows the method to
 be generic even if the enclosing class is not:
 
 ```java
@@ -168,7 +168,7 @@ String first = Util.getFirst(List.of("a", "b", "c"));
 // Util.<String, Integer>invert(someMap);
 ```
 
-Generic constructors follow the same pattern, type parameters go before the constructor name:
+Generic constructors follow the same pattern, type parameters go before the [constructor](/glossary/) name:
 
 ```java
 public class IdentityWrapper<T> {
@@ -221,7 +221,7 @@ least this capable).
 
 ### Lower Bounds (`super`)
 
-Lower bounds do not appear on type parameter declarations. They appear on **wildcards** (see next
+Lower bounds do not appear on type parameter declarations. They appear on **[wildcards](/glossary/)** (see next
 Section). A type parameter itself can only have upper bounds.
 
 This distinction is important:
@@ -263,13 +263,13 @@ When a type parameter has a bound, erasure replaces it with the **first bound**:
 ```
 
 The compiler is smart enough to let you call methods from any bound, it generates the appropriate
-Cast at the call site. But at the bytecode level, the erased type is only the first bound.
+Cast at the call site. But at the [bytecode](/glossary/) level, the erased type is only the first bound.
 
 ## Wildcards and the PECS Principle
 
 ### Unbounded Wildcard (`?`)
 
-`List<?>` means "a list of some unknown type." You can **read** from it (getting `Object`) but you
+`List<?>` means "a [list](/glossary/) of some unknown type." You can **read** from it (getting `Object`) but you
 cannot **write** to it (except `null`):
 
 ```java
@@ -321,7 +321,7 @@ Joshua Bloch's PECS principle (from _Effective Java_) is the canonical rule for 
 Directions:
 
 - **If the parameter is a producer** (you read from it, it gives you values) → use `? extends T`
-- **If the parameter is a consumer** (you write to it, it takes values) → use `? super T`
+- **If the parameter is a [consumer](/glossary/)** (you write to it, it takes values) → use `? super T`
 
 The `Collections.copy` method is the classic example:
 
@@ -484,7 +484,7 @@ public void setData(Object data) {
 ```
 
 Bridge methods are synthetic, marked with `ACC_BRIDGE` (0x0040) in the class file. They ensure
-Polymorphism works despite erasure. Verify with `javap -v`.
+[Polymorphism](/glossary/) works despite erasure. Verify with `javap -v`.
 
 ### Bridge Methods and Covariant Returns
 
@@ -592,7 +592,7 @@ public class ArrayList<E> {
 List<Class<T>> types = new ArrayList<>(); // instead of Class<T>[]
 ```
 
-**Varargs with generic types**, `@SafeVarargs` (JDK 7) suppresses the heap pollution warning for
+**[Varargs](/glossary/) with generic types**, `@SafeVarargs` (JDK 7) suppresses the heap pollution warning for
 Varargs methods where the caller does not modify the array:
 
 ```java
@@ -618,7 +618,7 @@ public <T> T[] toArray(T[] array) {
 
 A **reified** type is one that retains its full type information at runtime. In Java:
 
-- Primitive types are reified: `int.class`, `double.class` exist at runtime.
+- [Primitive types](/glossary/) are reified: `int.class`, `double.class` exist at runtime.
 - Regular class types are reified: `String.class`, `List.class` exist at runtime.
 - **Generic type parameters are NOT reified**: `List<String>.class` does not exist. At runtime,
   `List<String>` and `List<Integer>` are both just `List`.
@@ -737,7 +737,7 @@ Type type = token.getType(); // java.util.List<java.lang.String>
 ```
 
 This is how Jackson's `TypeReference<T>` and GSON's `TypeToken<T>` work. The anonymous inner class
-Carries the generic type argument in its class metadata, which reflection can read.
+Carries the generic type argument in its class metadata, which [reflection](/glossary/) can read.
 
 ### `Class<T>` as a Type Token
 
@@ -783,7 +783,7 @@ Parameter is gone at runtime.
 
 ### Heap Pollution
 
-Heap pollution occurs when a variable of a parameterized type refers to an object that is not of
+Heap pollution occurs when a variable of a parameterized type refers to an [object](/glossary/) that is not of
 that type. This happens through unchecked casts or mixing raw and generic types:
 
 ```java
@@ -851,13 +851,13 @@ if (obj instanceof List<String>) // compile error
 List<String> list = (List<String>) obj; // unchecked cast warning
 ```
 
-**Cannot throw or catch generic types**, the JVM needs the exception class at runtime:
+**Cannot throw or catch generic types**, the JVM needs the [exception](/glossary/) class at runtime:
 
 ```java
 try { } catch (T e) { } // compile error
 ```
 
-**Static fields cannot reference type parameters**, shared across all `Box<T>` instances:
+**[Static](/glossary/) fields cannot reference type parameters**, shared across all `Box<T>` instances:
 
 ```java
 public class Box<T> {
@@ -934,11 +934,11 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

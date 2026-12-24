@@ -51,7 +51,7 @@ BFS(G, s):
 
 **Properties:**
 
-- Produces a **BFS tree** with shortest-path distances.
+- Produces a **BFS [tree](/glossary/)** with shortest-path distances.
 - $v.dist$ = shortest-path distance from $s$ to $v$ (unweighted graphs).
 
 ### 1.2 Depth-First Search (DFS)
@@ -89,7 +89,7 @@ DFS_VISIT(G, u):
 - Classification of edges:
   - **Tree edges:** Part of DFS forest.
   - **Back edges:** $v$ is an ancestor of $u$ (indicates a cycle).
-  - **Forward edges:** $v$ is a descendant of $u$ (not a tree edge).
+  - **Forward edges:** $v$ is a descendant of $u$ (not a tree [edge](/glossary/)).
   - **Cross edges:** Neither ancestor nor descendant (only in directed graphs).
 
 ### 1.3 BFS vs DFS
@@ -98,7 +98,7 @@ DFS_VISIT(G, u):
 
 | Property       | BFS                    | DFS                           |
 | -------------- | ---------------------- | ----------------------------- |
-| Data structure | Queue                  | Stack (recursion)             |
+| [Data structure](/glossary/) | [Queue](/glossary/)                  | [Stack](/glossary/) (recursion)             |
 | Explores       | Level by level         | Branch by branch              |
 | Shortest path  | Yes (unweighted)       | No                            |
 | Space          | $O(V)$                 | $O(V)$                        |
@@ -222,7 +222,7 @@ RELAX(u, v, w):
         DECREASE_KEY(Q, v, v.dist)
 ```
 
-**Time:** $O((V + E) \log V)$ with binary heap. $O(V \log V + E)$ with Fibonacci heap.
+**Time:** $O((V + E) \log V)$ with binary [heap](/glossary/). $O(V \log V + E)$ with Fibonacci heap.
 
 **Correctness:** Relies on the fact that once a vertex is extracted (added to $S$), its distance is
 final. This holds only for non-negative weights.
@@ -279,7 +279,7 @@ FLOYD_WARSHALL(W):
 
 <div class="table-wrap">
 
-| Algorithm      | Source    | Weights      | Negative | Time              | Space    |
+| [Algorithm](/glossary/)      | Source    | Weights      | Negative | Time              | Space    |
 | -------------- | --------- | ------------ | -------- | ----------------- | -------- |
 | BFS            | Single    | Unit         | N/A      | $O(V + E)$        | $O(V)$   |
 | Dijkstra       | Single    | Non-negative | No       | $O((V+E) \log V)$ | $O(V)$   |
@@ -530,7 +530,7 @@ where $N(S)$ is the set of neighbors of $S$ in $R$.
 
 ### Example 1: Dijkstra's Shortest Path
 
-**Problem:** Find the shortest path from node A to all other nodes in a graph with edges: A->B(4),
+**Problem:** Find the shortest path from [node](/glossary/) A to all other nodes in a graph with edges: A->B(4),
 A->C(2), B->D(3), B->E(1), C->B(1), C->D(5), D->E(2). **Solution:** Initial: dist(A)=0, dist(B)=inf,
 dist(C)=inf, dist(D)=inf, dist(E)=inf. Process A: dist(B)=4, dist(C)=2. Process C: dist(B)=min(4,
 2+1)=3, dist(D)=min(inf, 2+5)=7. Process B: dist(D)=min(7, 3+3)=6, dist(E)=min(inf, 3+1)=4. Process
@@ -570,7 +570,7 @@ Graphs model relationships between entities. BFS explores level by level, findin
 | ----------------- | ----------------------------------------------------------- |
 | Algorithm Design  | [View](/1-algorithms/algorithm-design/)  |
 | Data Structures   | [View](/1-algorithms/data-structures/)   |
-| Complexity Theory | [View](/1-algorithms/complexity-theory/) |
+| [Complexity](/glossary/) Theory | [View](/1-algorithms/complexity-theory/) |
 
 </div>
 

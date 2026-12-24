@@ -24,7 +24,7 @@ categories:
 
 ## University Physics Practice Test, 30 Challenging Problems
 
-This practice test covers 30 problems across four major domains of university physics: Classical Mechanics, Thermodynamics, Electromagnetism, and Quantum Mechanics. Each problem requires multi-step reasoning and the application of fundamental principles. Work through the problems with pen and paper before checking the solutions.
+This practice test covers 30 problems across four major domains of university physics: Classical Mechanics, Thermodynamics, Electromagnetism, and Quantum Mechanics. Each problem requires multi-step reasoning and the application of fundamental principles. [Work](/glossary/) through the problems with pen and paper before checking the solutions.
 
 ## Instructions
 
@@ -48,11 +48,11 @@ This practice test covers 30 problems across four major domains of university ph
 
 ### P1, Lagrangian Mechanics
 
-A particle of mass m slides without friction on the inside surface of a sphere of radius R. Using the angle theta from the vertical as the generalised coordinate, derive the equation of motion and find the condition for the particle to leave the surface.
+A particle of mass m slides without [friction](/glossary/) on the inside surface of a sphere of radius R. Using the angle theta from the vertical as the generalised coordinate, derive the equation of motion and find the condition for the particle to leave the surface.
 
 **Solution:**
 
-The kinetic energy is $T = \frac{1}{2}m(R\dot{\theta})^2$ and the potential energy (taking the bottom of the sphere as reference) is $U = mgR(1 - \cos\theta)$. The Lagrangian is:
+The [kinetic energy](/glossary/) is $T = \frac{1}{2}m(R\dot{\theta})^2$ and the [potential energy](/glossary/) (taking the bottom of the sphere as reference) is $U = mgR(1 - \cos\theta)$. The Lagrangian is:
 
 $$
 L = T - U = \frac{1}{2}mR^2\dot{\theta}^2 - mgR(1 - \cos\theta)
@@ -82,7 +82,7 @@ For a one-dimensional harmonic oscillator with mass m and spring constant k, wri
 
 The Lagrangian is $L = \frac{1}{2}m\dot{x}^2 - \frac{1}{2}kx^2$.
 
-The generalised momentum is $p = \frac{\partial L}{\partial \dot{x}} = m\dot{x}$, so $\dot{x} = p/m$.
+The generalised [momentum](/glossary/) is $p = \frac{\partial L}{\partial \dot{x}} = m\dot{x}$, so $\dot{x} = p/m$.
 
 The Hamiltonian is:
 
@@ -118,7 +118,7 @@ $$
 V_{eff}(r) = \frac{l^2}{2mr^2} + \frac{k}{2r^2} = \frac{1}{2r^2}\left(\frac{l^2}{m} + k\right)
 $$
 
-where $l$ is the angular momentum. Since $V_{eff} \propto 1/r^2$, the effective potential is purely repulsive (for $k > 0$) or purely attractive (for $k < 0$). There is no potential well, so no stable circular orbits exist. The particle either spirals inward or escapes to infinity, closed orbits are not possible.
+where $l$ is the [angular momentum](/glossary/). Since $V_{eff} \propto 1/r^2$, the effective potential is purely repulsive (for $k > 0$) or purely attractive (for $k < 0$). There is no potential well, so no stable circular orbits exist. The particle either spirals inward or escapes to infinity, closed orbits are not possible.
 
 `hard`1 mark
 
@@ -126,13 +126,13 @@ where $l$ is the angular momentum. Since $V_{eff} \propto 1/r^2$, the effective 
 
 ### P4, Rigid Body Dynamics
 
-A uniform solid cylinder of mass M and radius R rolls without slipping down an inclined plane of angle alpha. Find the acceleration of the centre of mass.
+A uniform solid cylinder of mass M and radius R rolls without slipping down an inclined plane of angle alpha. Find the [acceleration](/glossary/) of the centre of mass.
 
 **Solution:**
 
 Forces along the incline: $Mg\sin\alpha - f = Ma$, where $f$ is the static friction force.
 
-Torque about the centre: $fR = I\alpha_{rot} = \frac{1}{2}MR^2 \cdot \frac{a}{R}$, so $f = \frac{1}{2}Ma$.
+[Torque](/glossary/) about the centre: $fR = I\alpha_{rot} = \frac{1}{2}MR^2 \cdot \frac{a}{R}$, so $f = \frac{1}{2}Ma$.
 
 Substituting: $Mg\sin\alpha - \frac{1}{2}Ma = Ma$, giving:
 
@@ -174,7 +174,7 @@ For the antisymmetric mode: $\omega_2 = \sqrt{g/l + 2kh^2/(ml^2)}$.
 
 ### P6, Conservation Laws
 
-A particle of mass $m_1$ moving with velocity $v_0$ collides elastically with a stationary particle of mass $m_2$. Derive the final velocity of $m_2$.
+A particle of mass $m_1$ moving with [velocity](/glossary/) $v_0$ collides elastically with a stationary particle of mass $m_2$. Derive the final velocity of $m_2$.
 
 **Solution:**
 
@@ -244,7 +244,7 @@ For $r > 24.74$: the fixed points become unstable, and trajectories exhibit sens
 
 ### P9, Laws of Thermodynamics
 
-An ideal gas undergoes a cyclic process consisting of two isothermal and two adiabatic steps (Carnot cycle). Show that the efficiency depends only on the temperatures of the hot and cold reservoirs.
+An ideal gas undergoes a cyclic process consisting of two isothermal and two adiabatic steps ([Carnot cycle](/glossary/)). Show that the efficiency depends only on the temperatures of the hot and cold reservoirs.
 
 **Solution:**
 
@@ -307,11 +307,11 @@ The first term is the zero-point energy; the second is the thermal excitation.
 
 ### P11, Entropy
 
-A mole of an ideal monatomic gas at 300 K and 1 atm is expanded isothermally to twice its volume. Calculate the change in entropy.
+A mole of an ideal monatomic gas at 300 K and 1 atm is expanded isothermally to twice its volume. Calculate the change in [entropy](/glossary/).
 
 **Solution:**
 
-For an isothermal process, the change in internal energy is zero (ideal gas), so:
+For an [isothermal process](/glossary/), the change in internal energy is zero (ideal gas), so:
 
 $$
 \Delta S = \frac{Q_{rev}}{T} = \frac{W_{rev}}{T} = \frac{nRT\ln(V_2/V_1)}{T} = nR\ln(V_2/V_1)
@@ -329,7 +329,7 @@ The entropy increases because the gas occupies a larger volume, increasing the n
 
 ### P12, Kinetic Theory
 
-Derive the ideal gas law from the kinetic theory of gases, starting from the momentum transfer of molecules colliding with a wall.
+Derive the [ideal gas law](/glossary/) from the kinetic theory of gases, starting from the momentum transfer of molecules colliding with a wall.
 
 **Solution:**
 
@@ -365,7 +365,7 @@ Describe the differences between first-order and second-order phase transitions,
 
 **Solution:**
 
-**First-order phase transitions** involve a discontinuity in the first derivative of the free energy (Gibbs free energy G). There is a latent heat, and the two phases coexist at the transition temperature. Examples: boiling of water (liquid to gas), melting of ice (solid to liquid), and the normal-superconducting transition.
+**First-order phase transitions** involve a discontinuity in the first derivative of the free energy (Gibbs free energy G). There is a latent [heat](/glossary/), and the two phases coexist at the transition temperature. Examples: boiling of water (liquid to gas), melting of ice (solid to liquid), and the normal-superconducting transition.
 
 At a first-order transition: $\Delta S \neq 0$ (latent heat $L = T\Delta S$), $\Delta V \neq 0$ (volume change), and there is hysteresis and metastability (superheating, supercooling).
 
@@ -407,7 +407,7 @@ where $n = N/V$ is the electron density. For copper ($n \approx 8.5 \times 10^{2
 
 ### P15, Blackbody Radiation
 
-Using Planck's radiation law, derive the Wien displacement law that relates the peak wavelength of blackbody radiation to temperature.
+Using Planck's radiation law, derive the Wien [displacement](/glossary/) law that relates the peak wavelength of blackbody radiation to temperature.
 
 **Solution:**
 
@@ -445,9 +445,9 @@ State Maxwell's equations in differential form and explain the physical signific
 
 **Solution:**
 
-1. **Gauss's law for electricity:** $\nabla \cdot \mathbf{E} = \rho/\epsilon_0$
+1. **[Gauss's law](/glossary/) for electricity:** $\nabla \cdot \mathbf{E} = \rho/\epsilon_0$
 
-   Electric charges are sources and sinks of electric field lines. The divergence of E at any point is proportional to the charge density.
+   Electric charges are sources and sinks of [electric field](/glossary/) lines. The divergence of E at any point is proportional to the charge density.
 
 2. **Gauss's law for magnetism:** $\nabla \cdot \mathbf{B} = 0$
 
@@ -523,7 +523,7 @@ The field is uniform inside and directed along the axis. The direction is given 
 
 ### P19, Electrodynamics
 
-A parallel-plate capacitor with plate area A and separation d is being charged at a rate dQ/dt. Derive the displacement current and show it gives the same magnetic field as the conduction current.
+A parallel-plate [capacitor](/glossary/) with plate area A and separation d is being charged at a rate dQ/dt. Derive the displacement current and show it gives the same magnetic field as the conduction current.
 
 **Solution:**
 

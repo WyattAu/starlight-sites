@@ -20,7 +20,7 @@ description: "experiments (SLAC, 1968) scattered high-energy electrons off proto
 ### 11.1 Deep Inelastic Scattering and Parton Model
 
 **Deep inelastic scattering (DIS)** experiments (SLAC, 1968) scattered high-energy electrons off
-protons. The key observation: at large momentum transfer $Q^2$ The proton behaves as if composed of
+protons. The key observation: at large [momentum](/glossary/) transfer $Q^2$ The proton behaves as if composed of
 nearly free point-like constituents --- the **partons** (identified with quarks and gluons by
 Feynman and Bjorken).
 
@@ -37,7 +37,7 @@ $$
 This relation was experimentally verified, confirming that the partons are fermions (quarks).
 
 **Bjorken scaling:** At large $Q^2$ The structure functions depend only on $x$ Not on $Q^2$
-separately. This is a consequence of the parton model (impulse approximation). In reality, QCD
+separately. This is a consequence of the parton model ([impulse](/glossary/) approximation). In reality, QCD
 predicts logarithmic scaling violations from gluon radiation and quark-antiquark pair production.
 
 **PDFs.** The **parton distribution functions** $f_i(x, Q^2)$ give the probability of finding parton

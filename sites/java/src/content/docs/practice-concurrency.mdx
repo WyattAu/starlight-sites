@@ -11,7 +11,7 @@ sidebar_position: 51
 ## Exercise 1: Producer-Consumer
 
 **Problem:**
-Implement a producer-consumer pattern using a shared bounded buffer with threads.
+Implement a producer-[consumer](/glossary/) pattern using a shared bounded buffer with threads.
 
 **Hint:** Use `wait()` and `notifyAll()` or a `BlockingQueue` for synchronization.
 
@@ -81,9 +81,9 @@ class ProducerConsumerDemo \{
 ## Exercise 2: Thread-Safe Singleton
 
 **Problem:**
-Implement a thread-safe singleton using double-checked locking and a Bill Pugh holder pattern.
+Implement a [thread](/glossary/)-safe singleton using [double](/glossary/)-checked locking and a Bill Pugh holder pattern.
 
-**Hint:** Use `volatile` field with `synchronized` block, or a static inner class holder.
+**Hint:** Use `volatile` field with `synchronized` block, or a [static](/glossary/) inner [class](/glossary/) holder.
 
 ```java
 class DCLSingleton \{
@@ -256,17 +256,17 @@ class AsyncPatterns \{
 
 ## Intuition
 
-**Java concurrency is built into the language and standard library:** From synchronized blocks to ExecutorService to CompletableFuture, Java provides multiple levels of abstraction for concurrent programming. The JVM's memory model defines the rules for shared state access.
+**Java concurrency is built into the language and standard library:** From [synchronized](/glossary/) blocks to [ExecutorService](/glossary/) to [CompletableFuture](/glossary/), Java provides multiple levels of [abstraction](/glossary/) for concurrent programming. The JVM's memory model defines the rules for shared state access.
 
 **Why it matters:** Modern applications must handle thousands of concurrent users. Understanding Java concurrency is essential for building responsive, scalable server applications.
 
-**The key insight:** The java.util.concurrent package is almost always preferable to low-level synchronized blocks, it provides thread-safe collections, executors, and atomic operations that are easier to use correctly.
+**The key insight:** The java.util.concurrent [package](/glossary/) is almost always preferable to low-level synchronized blocks, it provides thread-safe collections, executors, and atomic operations that are easier to use correctly.
 
 ## Common Mistakes
 
 **Using `Thread.stop()` or `Thread.suspend()`:** These methods are deprecated because they leave shared data in inconsistent states. Use interruption and cooperative cancellation instead. Always design threads to check for interruption and exit gracefully.
 
-**Forgetting that `synchronized` is reentrant:** A thread can acquire the same monitor multiple times (reentrant locking). This is by design, it allows a synchronized method to call another synchronized method on the same object. But it means nested synchronized blocks dont cause deadlocks on the same monitor.
+**Forgetting that `synchronized` is reentrant:** A thread can acquire the same monitor multiple times (reentrant locking). This is by design, it allows a synchronized method to call another synchronized method on the same [object](/glossary/). But it means nested synchronized blocks dont cause deadlocks on the same monitor.
 
 **Assuming `volatile` is sufficient for compound operations:** `volatile` ensures visibility (reads/writes go to main memory) but not atomicity. `i++` is not atomic even with volatile (read-modify-write). Use `AtomicInteger` or `synchronized` for compound operations.
 

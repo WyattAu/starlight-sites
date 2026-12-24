@@ -21,7 +21,7 @@ categories:
 
 ## Introduction
 
-Database normalization is the systematic process of structuring a relational schema to minimize data
+[Database](/glossary/) [normalization](/glossary/) is the systematic process of structuring a relational [schema](/glossary/) to minimize data
 Redundancy and eliminate insertion, deletion, and update anomalies. The theory was introduced by
 E.F. Codd in 1970 and formalized through a series of normal forms, each defined in terms of
 Functional dependencies on the relation.
@@ -46,13 +46,13 @@ Unnormalized schemas suffer from three categories of anomalies:
 </div>
 
 These are not theoretical concerns. In production systems with millions of rows, an update anomaly
-Means a single `UPDATE` statement that touches 50,000 rows, requires a table lock, and risks partial
+Means a single `UPDATE` statement that touches 50,000 rows, requires a table [lock](/glossary/), and risks partial
 Failure. Normalization eliminates these problems at the schema level rather than relying on
 Application logic to keep data consistent.
 
 ### Normalization vs Denormalization
 
-Normalization and denormalization are not opposites in the sense that one is "right" and the other
+Normalization and [denormalization](/glossary/) are not opposites in the sense that one is "right" and the other
 is "wrong." They are engineering tradeoffs:
 
 ```text
@@ -73,7 +73,7 @@ Denormalized schema:
 ```
 
 :::note
-Performance bottleneck and understanding the consistency cost. Premature denormalization creates
+Performance bottleneck and understanding the [consistency](/glossary/) cost. Premature denormalization creates
 Maintenance debt that compounds over time.
 
 ### Normal Form Hierarchy
@@ -94,8 +94,8 @@ Discussing any normal form, you must understand FDs thoroughly.
 
 ### Formal Definition
 
-**Definition.** Given a relation schema $R$ and two attribute sets $X \subseteq R$ and
-$Y \subseteq R$ A functional dependency $X \rightarrow Y$ holds on $R$ if and only if, for every Pair
+**Definition.** Given a relation schema $R$ and two [attribute](/glossary/) sets $X \subseteq R$ and
+$Y \subseteq R$ A [functional dependency](/glossary/) $X \rightarrow Y$ holds on $R$ if and only if, for every Pair
 of tuples $t_1$ and $t_2$ in any legal instance of $R$:
 
 $$
@@ -118,14 +118,14 @@ Attributes in $Y$. $X$ is called the **determinant** and $Y$ is called the **dep
 
 These three categories are critical for understanding the progression from 2NF to 3NF:
 
-**Definition.** Let $K$ be a candidate key of relation $R$.
+**Definition.** Let $K$ be a [candidate key](/glossary/) of relation $R$.
 
 - A **full functional dependency** $K \rightarrow A$ means that $A$ depends on all of $K$. Removing
   any attribute from $K$ destroys the dependency. Formally, for no proper subset $K' \subset K$ does
   $K' \rightarrow A$ hold.
 - A **partial functional dependency** $K \rightarrow A$ means that $A$ depends on only a proper
   subset of $K$. There exists some $K' \subset K$ such that $K' \rightarrow A$ holds.
-- A **transitive dependency** occurs when $X \rightarrow Y$ and $Y \rightarrow Z$ both hold, and $Z$
+- A **[transitive dependency](/glossary/)** occurs when $X \rightarrow Y$ and $Y \rightarrow Z$ both hold, and $Z$
   depends on $X$ only through the intermediate $Y$. Formally, $X \rightarrow Z$ holds because
   $X \rightarrow Y$ and $Y \rightarrow Z$ But neither $Y \subseteq X$ nor $Z \subseteq XY$.
 
@@ -166,7 +166,7 @@ Constantly in normalization proofs:
 
 | Rule               | Statement                                                          | Proof Strategy              |
 | ------------------ | ------------------------------------------------------------------ | --------------------------- |
-| Union              | If $X \rightarrow Y$ and $X \rightarrow Z$ Then $X \rightarrow YZ$  | Augmentation + Transitivity |
+| [Union](/glossary/)              | If $X \rightarrow Y$ and $X \rightarrow Z$ Then $X \rightarrow YZ$  | Augmentation + Transitivity |
 | Decomposition      | If $X \rightarrow YZ$ Then $X \rightarrow Y$ and $X \rightarrow Z$  | Reflexivity + Transitivity  |
 | Pseudotransitivity | If $X \rightarrow Y$ and $YW \rightarrow Z$ Then $XW \rightarrow Z$ | Augmentation + Transitivity |
 | Composition        | If $X \rightarrow Y$ and $W \rightarrow Z$ Then $XW \rightarrow YZ$ | Augmentation + Union        |
@@ -360,14 +360,14 @@ Correct.
 
 ### First Normal Form (1NF)
 
-**Definition.** A relation $R$ is in first normal form (1NF) if and only if every attribute of every
+**Definition.** A relation $R$ is in [first normal form (1NF)](/glossary/) if and only if every attribute of every
 Tuple contains an atomic (indivisible) value. Equivalently, the domain of every attribute contains
 only atomic values, and there are no repeating groups.
 
 1NF requires:
 
 - Every cell contains exactly one value (no lists, arrays, sets, or nested relations)
-- Each row is uniquely identifiable (there must be a primary key)
+- Each row is uniquely identifiable (there must be a [primary key](/glossary/))
 - All entries in a column are of the same type (same domain)
 - No repeating columns (e.g., `phone1`, `phone2`, `phone3` -- these violate the spirit of 1NF)
 
@@ -396,12 +396,12 @@ Satisfies 1NF:
 
 :::note
 1NF. This is a pragmatic extension. Use these types when the array is opaque data that you never
-Need to query or join on individually. If you need to query individual elements or enforce
+Need to query or [join](/glossary/) on individually. If you need to query individual elements or enforce
 Referential integrity, model them as separate rows.
 
 ### Second Normal Form (2NF)
 
-**Definition.** A relation $R$ is in second normal form (2NF) if and only if:
+**Definition.** A relation $R$ is in [second normal form (2NF)](/glossary/) if and only if:
 
 1. $R$ is in 1NF, and
 2. No non-prime attribute is partially dependent on any candidate key.
@@ -435,7 +435,7 @@ Decomposition:
 
 ### Third Normal Form (3NF)
 
-**Definition.** A relation $R$ is in third normal form (3NF) if and only if, for every non-trivial
+**Definition.** A relation $R$ is in [third normal form (3NF)](/glossary/) if and only if, for every non-trivial
 Functional dependency $X \rightarrow A$ in $R$:
 
 1. $X$ is a superkey, OR
@@ -494,7 +494,7 @@ Check B -> C:
 
 ### Boyce-Codd Normal Form (BCNF)
 
-**Definition.** A relation $R$ is in Boyce-Codd normal form (BCNF) if and only if, for every
+**Definition.** A relation $R$ is in [Boyce-Codd normal form (BCNF)](/glossary/) if and only if, for every
 Non-trivial functional dependency $X \rightarrow Y$ that holds in $R$, $X$ is a superkey of $R$.
 
 Compare with 3NF:
@@ -563,7 +563,7 @@ Logic, triggers, or CHECK constraints.
 
 ### Fourth Normal Form (4NF)
 
-**Definition.** A relation $R$ is in fourth normal form (4NF) if and only if, for every non-trivial
+**Definition.** A relation $R$ is in [fourth normal form (4NF)](/glossary/) if and only if, for every non-trivial
 Multivalued dependency $X \twoheadrightarrow Y$ that holds in $R$, $X$ is a superkey of $R$.
 
 **Definition.** A multivalued dependency (MVD) $X \twoheadrightarrow Y$ holds in $R$ if and only if,
@@ -605,7 +605,7 @@ Decomposition:
 :::
 
 :::note
-when a single entity has multiple independent multi-valued attributes. If you see a Table where
+when a single [entity](/glossary/) has multiple independent multi-valued attributes. If you see a Table where
 adding a row requires adding $m \times n$ rows (for $m$ values of one attribute and $n$ Values of
 another), you likely have a 4NF violation.
 
@@ -669,7 +669,7 @@ Join SP ⋈ SJ ⋈ PJ:
 
 | Normal Form | Eliminates                                                      | Condition                                                         | Practical Relevance                                        |
 | ----------- | --------------------------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------------------------------- |
-| 1NF         | Repeating groups, non-atomic values                             | Every attribute is atomic                                         | Mandatory for any relational database                      |
+| 1NF         | Repeating groups, non-atomic values                             | Every attribute is atomic                                         | Mandatory for any [relational database](/glossary/)                      |
 | 2NF         | Partial dependencies on composite keys                          | No non-prime attribute partially dependent on any candidate key   | Only matters with composite keys                           |
 | 3NF         | Transitive dependencies                                         | For $X \rightarrow A$: $X$ is a superkey OR $A$ is prime          | Standard target for OLTP schemas                           |
 | BCNF        | Determinants that are not superkeys (prime attribute exception) | For every non-trivial $X \rightarrow Y$: $X$ is a superkey        | Apply when possible; may sacrifice dependency preservation |
@@ -1041,11 +1041,11 @@ For each relation in your schema:
 ### Normalization and Surrogate Keys
 
 Surrogate keys (auto-increment integers, UUIDs) simplify normalization because they make composite
-Natural keys unnecessary in most cases. A single-column surrogate key means:
+Natural keys unnecessary in most cases. A single-column [surrogate key](/glossary/) means:
 
-- 2NF violations are impossible (no composite key to have partial dependencies on)
+- 2NF violations are impossible (no [composite key](/glossary/) to have partial dependencies on)
 - Candidate key computation is trivial (the surrogate alone is the primary key)
-- Foreign key references are simpler and more efficient
+- [Foreign key](/glossary/) references are simpler and more efficient
 
 ```text
 Without surrogate key:
@@ -1092,7 +1092,7 @@ Choice.
    aggregates (materialized views, summary tables) avoid recomputing expensive aggregations on every
    query.
 3. **Geographic distribution.** In multi-region deployments, duplicating data reduces cross-region
-   latency at the cost of eventual consistency.
+   latency at the cost of [eventual consistency](/glossary/).
 4. **Caching layers.** A denormalized cache in front of a normalized database gives you fast reads
    without compromising the source of truth.
 

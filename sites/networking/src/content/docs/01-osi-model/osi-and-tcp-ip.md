@@ -20,13 +20,13 @@ categories:
 
 ## Overview
 
-Network reference models provide a structured vocabulary for discussing protocol behavior. They are
+Network reference models provide a structured vocabulary for discussing [protocol](/glossary/) behavior. They are
 not implementations -- they are abstractions that help engineers reason about where a particular
 Function belongs in the stack and which protocols interact with which others.
 
 Two models dominate: the **OSI 7-layer model** and the **TCP/IP 4-layer model**. The OSI model is
 the one taught in classrooms and used in documentation. The TCP/IP model is the one that actually
-Describes how the Internet works. Understanding both, and the gaps between them, is essential.
+Describes how the [Internet](/glossary/) works. Understanding both, and the gaps between them, is essential.
 
 ### Why Reference Models Matter for Systems Engineers
 
@@ -37,9 +37,9 @@ Reference models are not academic exercises. They provide:
    troubleshooting.
 2. **A troubleshooting framework.** The layered approach provides a systematic methodology: verify
    physical connectivity first, then link-layer, then network-layer, and so on. This prevents wasted
-   time investigating application code when the cable is unplugged.
+   time investigating application code when the [cable](/glossary/) is unplugged.
 3. **An abstraction boundary.** The transport layer abstracts away the details of IP routing and
-   Ethernet framing. Application developers write to the socket API without knowing whether the
+   [Ethernet](/glossary/) framing. Application developers write to the socket API without knowing whether the
    underlying link is Ethernet, Wi-Fi, or fiber. This is what allows the Internet to work over
    vastly different physical media.
 4. **A mental model for protocol design.** When designing a new protocol, the layered model helps
@@ -70,7 +70,7 @@ This principle explains many design decisions:
 The end-to-end principle is not absolute. Some functions are more efficiently implemented in the
 Network than at the endpoints:
 
-- **Congestion control** benefits from network-level signals (ECN, packet loss) even though the
+- **Congestion control** benefits from network-level signals (ECN, [packet](/glossary/) loss) even though the
   endpoints make the decisions.
 - **Multicast** is impossible without network support -- the endpoints cannot duplicate packets to
   multiple recipients.
@@ -141,7 +141,7 @@ Transmission medium. It is concerned with **bits on the wire** (or fiber, or air
 
 ### Layer 2: Data Link
 
-The data link layer provides node-to-node data transfer on the same physical network segment. It is
+The data link layer provides [node](/glossary/)-to-node data transfer on the same physical network segment. It is
 Responsible for **framing**, MAC addressing, and error detection on the local link.
 
 **Responsibilities:**
@@ -156,7 +156,7 @@ Responsible for **framing**, MAC addressing, and error detection on the local li
 
 - **LLC (Logical Link Control):** 802.2 -- provides an interface to the network layer, handles
   multiplexing of protocols (EtherType). The LLC header is 3 bytes: 1 byte DSAP (Destination Service
-  Access Point), 1 byte SSAP (Source Service Access Point), 1 byte Control field.
+  [Access Point](/glossary/)), 1 byte SSAP (Source Service Access Point), 1 byte Control field.
 - **MAC (Media Access Control):** specific to the physical medium (802.3 for Ethernet, 802.11 for
   Wi-Fi). Defines how devices access the shared medium and how frames are formatted.
 
@@ -164,12 +164,12 @@ Responsible for **framing**, MAC addressing, and error detection on the local li
 
 - **Ethernet (IEEE 802.3):** Dominant wired LAN protocol. Frame format includes 8-byte preamble (7
   bytes sync + 1 byte SFD), 6-byte destination MAC, 6-byte source MAC, 2-byte EtherType (or length
-  in 802.3 frames), payload (46-1500 bytes), 4-byte FCS (CRC-32). Maximum frame size is 1518 bytes
+  in 802.3 frames), [payload](/glossary/) (46-1500 bytes), 4-byte FCS (CRC-32). Maximum frame size is 1518 bytes
   (1522 with 802.1Q VLAN tag, 1522 with QinQ double tagging).
 
 Ethernet addressing uses 48-bit MAC addresses, written as six pairs of hex digits (e.g.,
 `00:11:22:33:44:55`). The first three octets are the Organizationally Unique Identifier (OUI)
-assigned by IEEE to the manufacturer. The first bit of the first octet is the Unicast/Multicast bit
+assigned by IEEE to the manufacturer. The first bit of the first octet is the [Unicast](/glossary/)/Multicast bit
 (0 = unicast, 1 = multicast). The second bit is the Locally Administered bit (0 = universally
 administered, 1 = locally assigned).
 
@@ -182,7 +182,7 @@ administered, 1 = locally assigned).
   Protocol) establishes the link; NCP (Network Control Protocol) negotiates network-layer protocols.
   PPP over Ethernet (PPPoE) is used by many DSL ISPs to encapsulate PPP frames in Ethernet frames.
 
-- **ARP (Address Resolution Protocol):** Maps IP addresses to MAC addresses on the local link. ARP
+- **[ARP (Address Resolution Protocol)](/glossary/):** Maps IP addresses to MAC addresses on the local link. ARP
   operates at layer 2 but carries layer-3 information, making it a classic layer violation.
 
 **PDU:** Frames
@@ -204,23 +204,23 @@ the layer that makes internetworking possible.
 
 **Key protocols:**
 
-- **IPv4 (RFC 791):** 32-bit addresses, connectionless, best-effort delivery. Header is 20-60 bytes
+- **[IPv4](/glossary/) (RFC 791):** 32-bit addresses, connectionless, best-effort delivery. Header is 20-60 bytes
   (20 bytes fixed + up to 40 bytes of options). The Identification, Flags, and Fragment Offset
   fields handle fragmentation. The Protocol field identifies the upper-layer protocol (6=TCP,
   17=UDP, 1=ICMP). The Header Checksum covers only the header (not the data), and is recomputed at
   each hop because the TTL changes.
 
-- **IPv6 (RFC 8200):** 128-bit addresses, simplified 40-byte fixed header, built-in support for
+- **[IPv6](/glossary/) (RFC 8200):** 128-bit addresses, simplified 40-byte fixed header, built-in support for
   extension headers (routing, fragmentation, AH, ESP, destination options). The Flow Label field
   enables routers to identify packets belonging to the same flow for QoS treatment. IPv6 requires
   the source to perform Path MTU Discovery -- routers do not fragment.
 
-- **ICMP (RFC 792):** Used for diagnostics (ping, traceroute) and error reporting (destination
+- **ICMP (RFC 792):** Used for diagnostics ([ping](/glossary/), [traceroute](/glossary/)) and error reporting (destination
   unreachable, time exceeded, redirect, parameter problem). ICMP messages are carried in IP packets
   with Protocol=1 (IPv4) or Next Header=58 (IPv6). Not a transport protocol -- it is a companion to
   IP that provides feedback about the network layer.
 
-- **IPSec:** Provides authentication (AH) and encryption (ESP) at the network layer. Used in VPN
+- **IPSec:** Provides [authentication](/glossary/) (AH) and [encryption](/glossary/) (ESP) at the network layer. Used in VPN
   tunnels (site-to-site, remote access) to secure all traffic between endpoints. IKE (Internet Key
   Exchange) negotiates the security association (SA) parameters.
 
@@ -356,7 +356,7 @@ the services that applications use to communicate over the network.
 - **NTP (RFC 5905):** Network time synchronization. Uses UDP port 123. Stratum levels indicate
   distance from the reference clock (Stratum 1 = directly connected to a reference clock like GPS or
   atomic clock). Precision is 1-10 ms over the Internet, sub-millisecond on LANs.
-- **LDAP (RFC 4511):** Directory service protocol used for authentication, authorization, and
+- **LDAP (RFC 4511):** Directory service protocol used for authentication, [authorization](/glossary/), and
   directory lookups. Microsoft Active Directory is based on LDAP.
 - **SIP (RFC 3261):** Session Initiation Protocol for VoIP and video conferencing. Establishes,
   modifies, and terminates multimedia sessions. Used with SDP (Session Description Protocol) to
@@ -500,7 +500,7 @@ Practice.
 ## Encapsulation and De-encapsulation
 
 As data moves down the protocol stack, each layer adds its own header (and sometimes trailer). This
-Process is called **encapsulation**. At the receiving end, each layer strips its header in reverse
+Process is called **[encapsulation](/glossary/)**. At the receiving end, each layer strips its header in reverse
 Order -- **de-encapsulation**.
 
 ```mermaid
@@ -584,7 +584,7 @@ Following table shows the overhead for common encapsulations:
 For small packets (e.g., VoIP with 20-byte payload), the overhead is proportionally much higher. A
 20-byte VoIP payload in an Ethernet + IPv4 + UDP frame uses 20 + 20 + 8 + 14 + 4 = 66 bytes of
 Overhead, for an efficiency of only 23.3%. This is why header compression (ROHC, ROHCv2) is used on
-Bandwidth-constrained links (cellular, satellite).
+[Bandwidth](/glossary/)-constrained links (cellular, satellite).
 
 ## Layer Violations in Real Protocols
 
@@ -594,7 +594,7 @@ Practice.
 
 ### Common Violations
 
-**NAT (Network Address Translation):** NAT operates at layer 3 (modifying IP addresses) and layer 4
+**[NAT (Network Address Translation)](/glossary/):** NAT operates at layer 3 (modifying IP addresses) and layer 4
 (modifying port numbers). It breaks the end-to-end principle by rewriting addresses in transit.
 Peer-to-peer protocols like SIP and FTP active mode have to work around NAT with techniques like
 STUN, TURN, and PASV mode. NAT also breaks IPsec AH (which covers the IP header in its integrity
@@ -604,10 +604,10 @@ Check) because the IP header is modified after the packet leaves the source.
 To test reachability (layer 7 concept). `traceroute` uses ICMP Time Exceeded to discover the path
 (layer 3 concept). Path MTU Discovery (RFC 1191) uses ICMP Fragmentation Needed messages to
 Negotiate packet size. ICMP Redirect messages (type 5, code 0) instruct a host to use a different
-Gateway -- this is a layer-3 routing function performed by an ICMP message.
+[Gateway](/glossary/) -- this is a layer-3 routing function performed by an ICMP message.
 
 **ARP:** ARP maps layer-3 addresses (IP) to layer-2 addresses (MAC). It is a layer-2 protocol that
-Carries layer-3 information. ARP uses Ethernet broadcast (ff:ff:ff:ff:ff:ff) to reach all hosts on
+Carries layer-3 information. ARP uses Ethernet [broadcast](/glossary/) (ff:ff:ff:ff:ff:ff) to reach all hosts on
 the segment, but the payload contains an IP address. In IPv6, NDP (Neighbor Discovery Protocol) uses
 ICMPv6 for the same purpose, further blurring the boundary.
 
@@ -648,7 +648,7 @@ Layer violations are not mistakes. They occur because:
 1. **Performance:** Processing at a lower layer can be faster (e.g., MPLS label switching vs full IP
    routing table lookup). Hardware implementations at lower layers are faster than software
    implementations at higher layers.
-2. **Firewall traversal:** Protocols embed their signaling inside other protocols to bypass
+2. **[Firewall](/glossary/) traversal:** Protocols embed their signaling inside other protocols to bypass
    middleboxes (e.g., SIP over UDP, FTP data connections, HTTP CONNECT tunneling). This is a
    consequence of middleboxes violating the end-to-end principle.
 3. **Deployment reality:** NAT, firewalls, and load balancers all operate between layers and modify
@@ -678,7 +678,7 @@ When a user clicks a link in their browser, data flows through the stack as foll
    table, and re-encapsulate with new Ethernet headers for the next hop
 2. The IP source and destination addresses remain unchanged throughout transit; only the link-layer
    addresses change at each hop
-3. The TTL is decremented by 1 at each router. If TTL reaches 0, the router sends an ICMP Time
+3. The TTL is decremented by 1 at each [router](/glossary/). If TTL reaches 0, the router sends an ICMP Time
    Exceeded message back to the source
 
 **Receiving side:**
@@ -689,7 +689,7 @@ When a user clicks a link in their browser, data flows through the stack as foll
    local address, strips the IP header, and passes the TCP segment to the transport layer
 3. **Transport layer:** TCP reassembles segments in order, acknowledges receipt, delivers data to
     the application socket identified by the destination port
-4. **Application layer:** Web server receives the HTTP request on the listening socket and
+4. **Application layer:** Web [server](/glossary/) receives the HTTP request on the listening socket and
     constructs a response (200 OK with HTML content)
 
 ## Practical Implications
@@ -702,11 +702,11 @@ have root causes at another:
 | Symptom                        | Likely Layer  | Diagnostic Tool            |
 | ------------------------------ | ------------- | -------------------------- |
 | No link light                  | Physical      | `ethtool`Cable tester      |
-| Wrong VLAN tag                 | Data Link     | `tcpdump -e`Switch CLI     |
-| Packet loss on specific routes | Network       | `traceroute``mtr`          |
+| Wrong VLAN tag                 | Data Link     | `tcpdump -e`[Switch](/glossary/) CLI     |
+| [Packet loss](/glossary/) on specific routes | Network       | `traceroute``mtr`          |
 | Connection refused             | Transport     | `ss -tlnp``nc -zv`         |
 | 502 Bad Gateway                | Application   | `curl -v`Application logs  |
-| High latency on first request  | Transport     | TCP slow start, keep-alive |
+| High [latency](/glossary/) on first request  | Transport     | TCP slow start, keep-alive |
 | Intermittent connectivity      | Physical/Link | Cable, duplex mismatch     |
 | ARP flux / MAC flapping        | Data Link     | `arp -a`Switch logs        |
 | MTU black hole                 | Network       | `ping -M do -s 1472`ICMP   |
@@ -715,7 +715,7 @@ have root causes at another:
 </div>
 
 :::tip
-Checking IP configuration. Verify IP connectivity before checking TCP ports. Verify TCP connectivity
+Checking [IP configuration](/glossary/). Verify IP connectivity before checking TCP ports. Verify TCP connectivity
 before debugging application-level issues. This systematic approach saves time and prevents
 Misdiagnosis.
 
@@ -725,7 +725,7 @@ Misdiagnosis.
    protocol stack in production implements all seven layers distinctly. Arguments about "which layer
    is X" are unproductive. The model is a tool for understanding, not a standard for implementation.
 
-2. **Confusing logical and physical topology.** A layer-3 IP network can span multiple layer-2
+2. **Confusing logical and physical [topology](/glossary/).** A layer-3 IP network can span multiple layer-2
    broadcast domains connected by routers. A layer-2 VLAN can span multiple physical switches. The
    topology at each layer is independent. Understanding this distinction is essential for designing
    and troubleshooting networks.
@@ -809,7 +809,7 @@ subnet, and inter-VLAN routing requires a layer-3 device (router or layer-3 swit
 ### Spanning Tree Protocol (STP)
 
 STP (IEEE 802.1D) prevents loops in layer-2 networks by blocking redundant paths. STP elects a root
-Bridge and calculates the shortest path from each bridge to the root, blocking all other paths. If
+[Bridge](/glossary/) and calculates the shortest path from each bridge to the root, blocking all other paths. If
 the active path fails, STP unblocks a redundant path.
 
 STP convergence can take 30-50 seconds (by default), during which traffic is disrupted. Rapid

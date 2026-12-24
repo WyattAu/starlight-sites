@@ -111,11 +111,11 @@ categories rather than as one long list.
 ### The three categories
 
 1. **American Government** (57 questions): the Constitution, the
-   branches of government, checks and balances, and how officials are
+   branches of government, [checks and balances](/glossary/), and how officials are
    elected. The highest-yield category -- the early questions usually
    come from here.
 2. **American History** (30 questions): the colonial period,
-   Independence, the Civil War and its amendments, and
+   Independence, the [Civil War](/glossary/) and its amendments, and
    twentieth-century movements.
 3. **Integrated Civics** (13 questions): geography, symbols, and
    holidays -- the smallest bank and the easiest marks.

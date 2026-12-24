@@ -28,7 +28,7 @@ Materials balance formal definitions and theorems with intuitive explanations an
 
 ### What You'll Find
 
-- **Linear algebra** covering vector spaces, matrices, eigenvalues, and inner products
+- **Linear algebra** covering [vector](/glossary/) spaces, matrices, eigenvalues, and inner products
 - **Calculus** including single and multivariable analysis
 - **Differential equations** for ordinary and partial differential equations
 - **Abstract algebra** covering groups, rings, and fields
@@ -57,7 +57,7 @@ This site provides comprehensive study materials covering:
 - Algebra
 - Calculus
 - Linear algebra
-- Probability
+- [Probability](/glossary/)
 - Statistics
 - Number theory
 

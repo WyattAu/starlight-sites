@@ -21,7 +21,7 @@ categories:
 
 ## What Is Swift?
 
-Swift is a **general-purpose, compiled programming language** developed by Apple for building
+[Swift](/glossary/) is a **general-purpose, compiled programming language** developed by Apple for building
 applications across all Apple platforms -- iOS, iPadOS, macOS, watchOS, tvOS, and visionOS. It was
 designed to be safe, fast, and expressive, replacing Objective-C as the primary language for Apple
 ecosystem development.
@@ -43,14 +43,14 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - `guard` statement for early exits
 - `error handling` with `throw`, `try`, `catch`
-- Protocol extensions with default implementations
+- [Protocol](/glossary/) extensions with default implementations
 - `defer` statement for cleanup
 - Availability checking with `@available`
 
 ### Swift 3.0 (2016)
 
 - Major syntax changes to improve consistency and readability
-- Renamed parameter labels became first-class citizens
+- Renamed parameter labels became first-[class](/glossary/) citizens
 - `#keyPath` for type-safe key paths
 - Swift on Linux (open source release)
 - API Design Guidelines established
@@ -59,7 +59,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - `Codable` protocol for JSON and plist serialisation
 - `String` became a `Collection` of `Character`
-- Multi-line string literals
+- [Multi-line string](/glossary/) literals
 - Improved `keypaths` with `\.` syntax
 
 ### Swift 5.0 (2019)
@@ -98,7 +98,7 @@ development on platforms beyond Apple, including Linux and Windows.
 | Type system       | Strong, safe | Dynamic     | Gradual       | Strong      |
 | Memory management | ARC          | GC          | GC            | Ownership   |
 | Compilation       | Compiled     | Interpreted | Compiled (JS) | Compiled    |
-| Concurrency       | async/await  | async/await | async/await   | async/await |
+| Concurrency       | [async/await](/glossary/)  | async/await | async/await   | async/await |
 | Primary domain    | Apple        | General     | Web           | Systems     |
 | Null safety       | Optionals    | None        | Union/null    | Option      |
 
@@ -108,7 +108,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 ### Installing Xcode
 
-Xcode is the primary IDE for Swift development on Apple platforms. It includes the Swift compiler,
+[Xcode](/glossary/) is the primary IDE for Swift development on Apple platforms. It includes the [Swift compiler](/glossary/),
 Interface Builder, Instruments for profiling, and the iOS/macOS simulators.
 
 1. Download Xcode from the Mac App Store or developer.apple.com
@@ -129,7 +129,7 @@ creating a full project.
 
 **In Xcode:**
 
-1. File > New > Playground
+1. File > New > [Playground](/glossary/)
 2. Choose "Blank" for a general playground
 3. Write code and see results instantly in the sidebar
 
@@ -137,7 +137,7 @@ creating a full project.
 
 - Download from the App Store
 - Interactive tutorials and coding challenges built in
-- Supports SwiftUI for real-time UI preview
+- Supports [SwiftUI](/glossary/) for real-time UI preview
 
 ```swift
 // Swift Playground example
@@ -357,7 +357,7 @@ struct ContentView: View {
 Swift eliminates entire categories of bugs at compile time:
 
 - **No null pointer dereference** -- optionals force you to handle the absence of values
-- **No buffer overflow** -- array bounds are always checked
+- **No buffer overflow** -- [array](/glossary/) bounds are always checked
 - **No uninitialized variables** -- all variables must be initialised before use
 - **No integer overflow by default** -- arithmetic operations trap on overflow
 - **Memory safety** -- ARC manages memory automatically; strong reference cycles are caught at
@@ -369,7 +369,7 @@ Swift matches or exceeds C++ performance in many benchmarks:
 
 - **LLVM backend** generates highly optimised native code
 - **Value semantics** for structs enable optimisations impossible with reference types
-- **Copy-on-write** for collections avoids unnecessary data copying
+- **[Copy-on-write](/glossary/)** for collections avoids unnecessary data copying
 - **Generic specialisation** eliminates the overhead of abstraction
 - **Whole-module optimisation** enables cross-function inlining
 
@@ -596,7 +596,7 @@ for input in testCases {
 // Error: 200 is outside the valid range
 ```
 
-**Solution:** Each `guard let` safely unwraps the optional, returning `nil` on failure. The function returns `Int?` to signal success or failure. The caller uses `if let` to handle only the valid case. No force-unwrapping (`!`) is used, so the code cannot crash at runtime.
+**Solution:** Each `guard let` safely unwraps the [optional](/glossary/), returning `nil` on failure. The function returns `Int?` to signal success or failure. The caller uses `if let` to handle only the valid case. No force-unwrapping (`!`) is used, so the code cannot crash at runtime.
 
 **Explanation:** Optionals replace null pointers. The compiler enforces that you handle the `nil` case before using the value. `guard let` is preferred over `if let` for early exits, keeping the happy path at the lowest indentation level. This pattern is fundamental to Swift's safety guarantees.
 
@@ -658,14 +658,14 @@ for item in items {
 
 ## Common Mistakes
 
-**Force unwrapping optionals with `!` instead of handling them safely.** Force unwrapping crashes the program if the optional is `nil`. Always use optional binding (`if let`, `guard let`), nil coalescing (`??`), or optional chaining (`?.`) to handle optionals safely. Force unwrap should only be used when you are absolutely certain the value exists.
+**Force unwrapping optionals with `!` instead of handling them safely.** Force unwrapping crashes the program if the optional is `nil`. Always use [optional binding](/glossary/) (`if let`, `guard let`), nil coalescing (`??`), or [optional chaining](/glossary/) (`?.`) to handle optionals safely. Force unwrap should only be used when you are absolutely certain the value exists.
 
-**Confusing value types (structs) with reference types (classes).** Structs are copied on assignment, while classes are shared by reference. Modifying a copy of a struct does not affect the original, but modifying an object through one class reference changes it for all references. This leads to unexpected behaviour when the wrong type is chosen.
+**Confusing value types (structs) with reference types (classes).** Structs are copied on assignment, while classes are shared by reference. Modifying a copy of a [struct](/glossary/) does not affect the original, but modifying an object through one class reference changes it for all references. This leads to unexpected behaviour when the wrong type is chosen.
 
-**Not handling errors with `try`.** Every throwing function call must be preceded by `try`, `try?`, or `try!`. Forgetting `try` causes a compilation error. Using `try?` silently converts errors to `nil`, which may hide bugs. Use `do/catch` for proper error handling when the error reason matters.
+**Not handling errors with `try`.** Every [throwing function](/glossary/) call must be preceded by `try`, `try?`, or `try!`. Forgetting `try` causes a compilation error. Using `try?` silently converts errors to `nil`, which may hide bugs. Use `do/catch` for proper error handling when the error reason matters.
 
 ## Cross-References
 
-- [Variables and Types](/01-basics/variables-and-types/) - Swift's type inference system and optionals that underpin safe coding
+- [Variables and Types](/01-basics/variables-and-types/) - Swift's [type inference](/glossary/) system and optionals that underpin safe coding
 - [Functions](/02-functions-closures/functions/) - How closures and function types enable functional programming patterns
-- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and reference type system for object-oriented design
+- [Classes and Structs](/03-oop/classes-and-structs/) - Swift's value and [reference type](/glossary/) system for object-oriented design

@@ -190,7 +190,7 @@ To disprove a universal statement, it suffices to find **one** example where the
 **Claim.** "For all real $x$, $x^2 \gt x$." Counterexample: $x = 0.5$ Since $0.25 \not> 0.5$.
 
 **Claim.** "All quadratics have two distinct real roots." Counterexample: $x^2 + 1 = 0$ has no real
-Roots (discriminant $= -4 \lt 0$).
+Roots ([discriminant](/glossary/) $= -4 \lt 0$).
 
 **Claim.** "If $n$ is prime, then $2^n - 1$ is prime." Counterexample: $n = 11$ is prime, but
 $2^{11}-1 = 2047 = 23 \times 89$.

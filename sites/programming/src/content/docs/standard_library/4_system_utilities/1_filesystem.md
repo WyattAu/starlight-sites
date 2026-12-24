@@ -21,7 +21,7 @@ categories:
 
 ## The Filesystem Library
 
-`std::filesystem` (C++17) provides a portable interface for manipulating paths, querying file
+`std::filesystem` (C++17) provides a portable [interface](/glossary/) for manipulating paths, querying file
 Metadata, iterating directories, and performing file operations. It abstracts away platform
 Differences between POSIX and Windows file systems, normalizing path separators, permissions models,
 And file metadata into a common interface. This section covers `std::filesystem::path`Directory
@@ -31,7 +31,7 @@ Iterators, recursive traversal, and common file operations.
 
 `std::filesystem` (C++17) provides a portable interface for manipulating paths, querying file
 Metadata, iterating directories, and performing file operations [N4950 §30.10]. It is declared in
-`<filesystem>` and lives in the `std::filesystem` namespace.
+`<filesystem>` and lives in the `std::filesystem` [namespace](/glossary/).
 
 The library abstracts away platform differences between POSIX and Windows file systems. Path
 Separators (`/` vs `\`), permissions models, and file metadata are normalized into a common
@@ -46,7 +46,7 @@ Available on one (e.g., file permissions are more expressive on POSIX).
 ### `std::filesystem::path`
 
 `std::filesystem::path` is a portable path type that stores a sequence of path components and
-Provides methods for manipulation, decomposition, and composition [N4950 §30.10.7].
+Provides methods for manipulation, decomposition, and [composition](/glossary/) [N4950 §30.10.7].
 
 ```cpp
 #include <filesystem>
@@ -121,7 +121,7 @@ void path_iteration() {
 
 :::tip
 Filesystem. `fs::canonical()` resolves them by actually querying the filesystem (and throws if the
-Path does not exist). Use `lexically_normal()` for string-level cleanup, `canonical()` when you need
+Path does not exist). Use `lexically_normal()` for [string](/glossary/)-level cleanup, `canonical()` when you need
 the true absolute path.
 :::
 
@@ -225,8 +225,8 @@ void recursive_list(const fs::path& root, int max_depth = 3) {
 ```
 
 :::note
-Directories that the current process lacks permission to read. Without this option, a
-`fs::filesystem_error` exception is thrown. This is essential for recursively scanning directories
+Directories that the current [process](/glossary/) lacks permission to read. Without this option, a
+`fs::filesystem_error` [exception](/glossary/) is thrown. This is essential for recursively scanning directories
 like `/home` or `/tmp` where some subdirectories may have restricted permissions [N4950
 §30.10.11.1].
 :::
@@ -238,12 +238,12 @@ The `std::filesystem` namespace provides free functions for common file operatio
 
 <div class="table-wrap">
 
-| Function                           | Purpose                                         |
+| [Function](/glossary/)                           | Purpose                                         |
 | :--------------------------------- | :---------------------------------------------- |
 | `fs::copy(src, dst, options)`      | Copy files or directories                       |
 | `fs::copy_file(src, dst, options)` | Copy a single file (overwrite control)          |
 | `fs::remove(path)`                 | Remove a file or empty directory                |
-| `fs::remove_all(path)`             | Remove a file or directory tree recursively     |
+| `fs::remove_all(path)`             | Remove a file or directory [tree](/glossary/) recursively     |
 | `fs::rename(old, new)`             | Rename or move a file/directory                 |
 | `fs::resize_file(path, size)`      | Truncate or extend a file                       |
 | `fs::space(path)`                  | Get disk space info (capacity, free, available) |
@@ -521,7 +521,7 @@ void canonical_demo() {
 ### Filesystem Error Handling
 
 The throwing overloads of `fs::` functions throw `fs::filesystem_error` on failure [N4950 §30.10.5].
-Non-throwing overloads accept an `std::error_code&` parameter. `filesystem_error` carries two paths
+Non-throwing overloads accept an `std::error_code&` [parameter](/glossary/). `filesystem_error` carries two paths
 (the source and target of the operation) and a `std::error_code`:
 
 ```cpp
@@ -554,7 +554,7 @@ void error_handling_demo() {
 
 :::tip
 (e.g., checking if a file exists by trying to open it). Exception-based error handling has overhead
-from stack unwinding, while error codes do not.
+from [stack](/glossary/) unwinding, while error codes do not.
 :::
 
 ### Temporary Files and Atomic Write Patterns
@@ -594,7 +594,7 @@ void atomic_write(const fs::path& target, std::string_view content) {
 ### Common Pitfalls
 
 1. **`fs::path` comparison is lexicographic:** `fs::path("a/b") != fs::path("a//b")`. They are not
-   the same path object even though they refer to the same file. Use `fs::canonical()` or
+   the same path [object](/glossary/) even though they refer to the same file. Use `fs::canonical()` or
    `fs::equivalent()` for semantic comparison.
 
 2. **`fs::remove_all` is not undoable:** There is no "trash" mechanism. Once called, the files are

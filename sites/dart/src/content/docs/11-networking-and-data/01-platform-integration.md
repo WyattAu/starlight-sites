@@ -26,7 +26,7 @@ Flutter provides a rich set of widgets and plugins, but some capabilities requir
 with the underlying operating system. The device's camera, GPS receiver, Bluetooth radio,
 Accelerometer, file system, biometric hardware, and notification system are all accessed through
 Native platform APIs (Android's Java/Kotlin APIs, iOS's Objective-C/Swift APIs). Flutter's sandbox
-Isolates Dart code from these native APIs, so a bridge mechanism is needed.
+Isolates [Dart](/glossary/) code from these native APIs, so a bridge mechanism is needed.
 
 **Platform channels** are the fundamental bridge between Dart and native code. They allow
 Bidirectional communication: Dart can invoke native methods and receive results, and native code can
@@ -63,7 +63,7 @@ Running on.
 
 ### Platform Class
 
-The `dart:io` `Platform` class provides static boolean properties:
+The `dart:io` `Platform` [class](/glossary/) provides static boolean properties:
 
 ```dart
 import 'dart:io';
@@ -83,7 +83,7 @@ if (Platform.isAndroid) {
 
 ### defaultTargetPlatform
 
-`defaultTargetPlatform` from `package:flutter/foundation.dart` returns a `TargetPlatform` enum. This
+`defaultTargetPlatform` from `package:flutter/foundation.dart` returns a `TargetPlatform` [enum](/glossary/). This
 is useful for choosing between Material and Cupertino widgets:
 
 ```dart
@@ -119,7 +119,7 @@ if (platform == TargetPlatform.iOS) {
 
 Platform checks are necessary for several reasons:
 
-- **UI conventions**: Material Design and Cupertino (iOS Human Interface Guidelines) have different
+- **UI conventions**: Material Design and Cupertino (iOS Human [Interface](/glossary/) Guidelines) have different
   patterns for navigation bars, dialogs, date pickers, and scroll physics.
 - **Feature availability**: Some APIs are only available on certain platforms. The camera plugin,
   for instance, does not work on desktop without a webcam. Biometric authentication works
@@ -147,7 +147,7 @@ if (kIsWeb) {
 }
 ```
 
-A cleaner pattern is to isolate platform-specific code into separate files using conditional
+A cleaner pattern is to [isolate](/glossary/) platform-specific code into separate files using conditional
 Imports:
 
 ```dart
@@ -358,7 +358,7 @@ desktop) or when the plugin registration is missing.
 ## EventChannel
 
 `EventChannel` is designed for streaming data from native to Dart. While `MethodChannel` follows a
-Request-response model, `EventChannel` establishes a continuous stream of events, similar to a Dart
+Request-response model, `EventChannel` establishes a continuous [stream](/glossary/) of events, similar to a Dart
 `Stream`.
 
 ### Setup (Dart Side)
@@ -502,7 +502,7 @@ class SensorStreamHandler: NSObject, FlutterStreamHandler {
 - **Sensor data**: Accelerometer, gyroscope, magnetometer.
 - **GPS location updates**: Continuous location tracking.
 - **Bluetooth scanning**: Discovering nearby devices.
-- **Notification listening**: Receiving push notification payloads.
+- **Notification listening**: Receiving [push](/glossary/) notification payloads.
 - **Battery state changes**: Monitoring charging status transitions.
 - **Network connectivity**: Real-time connectivity status changes.
 
@@ -705,7 +705,7 @@ class SearchApi {
 
 ### Generated Kotlin Code
 
-Pigeon generates an abstract class that you implement:
+Pigeon generates an [abstract class](/glossary/) that you implement:
 
 ```kotlin
 abstract class SearchApi {
@@ -875,7 +875,7 @@ setMethodCallHandler { call, result ->
 
 If you send many messages in rapid succession via `MethodChannel`. The platform channel does not
 Provide built-in backpressure. Each `invokeMethod` call creates a pending message. If the native
-Side cannot keep up, messages queue up in memory. For high-frequency data (sensor data, video
+Side cannot keep up, messages [queue](/glossary/) up in memory. For high-frequency data (sensor data, video
 Frames), use `EventChannel` instead, which is designed for streaming.
 
 ---
@@ -1243,7 +1243,7 @@ Forgetting to cancel `StreamSubscription` objects from `EventChannel` leads to:
   collection.
 - Native resource leaks: The native `onListen` handler registered listeners that are never cleaned
   up because `onCancel` is never called.
-- Duplicate streams: If the widget is rebuilt and creates a new subscription without cancelling the
+- Duplicate streams: If the [widget](/glossary/) is rebuilt and creates a new subscription without cancelling the
   old one, events are delivered multiple times.
 
 Always cancel in `dispose()`:

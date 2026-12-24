@@ -21,9 +21,9 @@ categories:
 
 ## What Are Type Classes?
 
-Type classes are Haskell's mechanism for **ad hoc polymorphism** -- defining interfaces that types
+Type classes are [Haskell](/glossary/)'s mechanism for **ad hoc polymorphism** -- defining interfaces that types
 can implement. Unlike OOP interfaces, type classes are separate from data types and can be added
-after the type is defined (unlike in most OOP languages). A type class declares a set of functions
+after the type is defined (unlike in most OOP languages). A [type class](/glossary/) declares a set of functions
 (called **methods**) that implementing types must define.
 
 ```haskell
@@ -408,7 +408,7 @@ computeFail = do
 
 ### IO as a Monad
 
-The `IO` monad sequences I/O operations:
+The `IO` [monad](/glossary/) sequences I/O operations:
 
 ```haskell
 main :: IO ()
@@ -435,7 +435,7 @@ greetAndCount = do
 
 ## Do Notation
 
-Do notation is syntactic sugar for monadic bind (`>>=`) and `>>`:
+[Do notation](/glossary/) is syntactic sugar for monadic bind (`>>=`) and `>>`:
 
 ```haskell
 -- Do notation:
@@ -611,7 +611,7 @@ instance Num a => Semigroup (Sum a) where
 
 ### Monoid
 
-A monoid is a semigroup with an identity element:
+A [monoid](/glossary/) is a semigroup with an identity element:
 
 ```haskell
 class Semigroup a => Monoid a where
@@ -697,7 +697,7 @@ When designing your own type classes, consider:
 2. **Laws**: Document what laws instances must satisfy
 3. **Superclasses**: Use superclasses to share functionality (e.g., `Ord` requires `Eq`)
 4. **Avoid orphan instances**: Define instances in the same module as the type or the class
-5. **Consider newtype**: Use newtype wrappers instead of orphan instances when possible
+5. **Consider [newtype](/glossary/)**: Use newtype wrappers instead of orphan instances when possible
 
 ```haskell
 -- Good type class design
@@ -710,15 +710,15 @@ class Hashable a where
 
 ## Intuition
 
-Type classes are like interfaces in other languages, but more flexible. A type class defines a set of behaviors (like Show or Eq), and any type that implements those behaviors can participate. This is like a club membership: the club defines the rules, and any type that follows the rules can join.
+Type classes are like interfaces in other languages, but more flexible. A type class defines a set of behaviors (like [Show](/glossary/) or Eq), and any type that implements those behaviors can participate. This is like a club membership: the club defines the rules, and any type that follows the rules can join.
 
-The difference between type classes and interfaces is that type classes are separate from the types themselves. A type can gain new abilities by being made an instance of a type class after it is defined. This is like getting a new skill certification after you have already started your career: your abilities grow without changing who you are.
+The difference between type classes and interfaces is that type classes are separate from the types themselves. A type can gain new abilities by being made an [instance](/glossary/) of a type class after it is defined. This is like getting a new skill certification after you have already started your career: your abilities grow without changing who you are.
 
 ## Worked Examples
 
 ### Example 1: Custom Functor and Monad for a Parser
 
-**Problem:** Implement a simple parser type that is a Functor, Applicative, and Monad, then use it to parse simple expressions.
+**Problem:** Implement a simple parser type that is a [Functor](/glossary/), [Applicative](/glossary/), and Monad, then use it to parse simple expressions.
 
 ```haskell
 newtype Parser a = Parser { runParser :: String -> Maybe (a, String) }
@@ -880,7 +880,7 @@ getDebug :: Either String Bool
 getDebug = fromConfig config "debug"  -- Right True
 ```
 
-**Explanation:** The `FromConfig` type class defines how to extract a value of type `a` from a `Map String String`. Each instance implements the conversion for its type. `reads` is used for `Int` parsing (returns a list of successful parses). The `Either String a` return type provides explicit error messages.
+**Explanation:** The `FromConfig` type class defines how to extract a value of type `a` from a `Map String String`. Each instance implements the conversion for its type. `reads` is used for `Int` parsing (returns a [list](/glossary/) of successful parses). The `Either String a` return type provides explicit error messages.
 
 ## Common Mistakes
 
@@ -892,6 +892,6 @@ getDebug = fromConfig config "debug"  -- Right True
 
 ## Cross-References
 
-- [Types and Functions](/01-basics/1_types-and-functions/) - How parametric polymorphism works alongside type class constraints
+- [Types and Functions](/01-basics/1_types-and-functions/) - How [parametric polymorphism](/glossary/) works alongside type class constraints
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - How Functor, Applicative, and Monad form a type class hierarchy
 - [Advanced Types](/05-advanced/1_advanced-types/) - Higher-kinded types and type families that extend type class programming

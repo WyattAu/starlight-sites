@@ -20,7 +20,7 @@ description: "Open source licenses fall on a spectrum from permissive to copylef
 
 ## License Classification
 
-Open source licenses fall on a spectrum from permissive to copyleft. Permissive licenses place
+Open source licenses fall on a spectrum from permissive to [copyleft](/glossary/). Permissive licenses place
 minimal restrictions on how the code can be used, they require attribution but do not impose
 conditions on derivative works. Copyleft licenses require that derivative works carry the same
 license, ensuring that modifications remain open source.
@@ -35,9 +35,9 @@ and no restriction on other software distributed alongside the licensed code.
 | Category         | Mechanism                       | Examples                  |
 | ---------------- | ------------------------------- | ------------------------- |
 | Permissive       | Attribution only                | MIT, Apache 2.0, BSD, ISC |
-| Weak copyleft    | Same license for modified files | LGPL v3, MPL 2.0          |
-| Strong copyleft  | Same license for the whole work | GPL v3                    |
-| Network copyleft | Extends strong copyleft to SaaS | AGPL v3                   |
+| [Weak copyleft](/glossary/)    | Same license for modified files | LGPL v3, MPL 2.0          |
+| [Strong copyleft](/glossary/)  | Same license for the whole work | GPL v3                    |
+| [Network copyleft](/glossary/) | Extends strong copyleft to SaaS | AGPL v3                   |
 
 </div>
 
@@ -47,7 +47,7 @@ license can make a project unshippable or expose a company to legal risk.
 
 ## MIT License
 
-The MIT License is the most popular open source license. It is short, a single paragraph, and
+The [MIT License](/glossary/) is the most popular open source license. It is short, a single paragraph, and
 unambiguous. You can do almost anything with MIT-licensed code as long as you include the original
 copyright notice and license text.
 
@@ -76,7 +76,7 @@ tools, and frameworks that serve as infrastructure for other projects.
 
 ## Apache 2.0 License
 
-The Apache 2.0 License is a permissive license with explicit patent protections that MIT lacks. It
+The Apache 2.0 License is a [permissive license](/glossary/) with explicit patent protections that MIT lacks. It
 is the standard license for large organizations and projects where patent risk is a realistic
 concern.
 
@@ -88,7 +88,7 @@ licensee a non-exclusive, worldwide, royalty-free license to use that patent. Se
 includes a patent retaliation clause: if a licensee sues any contributor for patent infringement
 over the software, that licensee loses its patent license.
 
-This is significant. MIT and BSD do not address patents at all. Without an explicit patent grant, a
+This is significant. MIT and BSD do not address patents at all. Without an explicit [patent grant](/glossary/), a
 contributor could theoretically contribute code and later sue users for patent infringement on the
 same code. Apache 2.0 prevents this.
 
@@ -187,7 +187,7 @@ Key requirements of GPL v3:
 2. Modifications must be evidently marked
 3. The GPL license notice and copyright notices must be preserved
 4. No additional restrictions may be imposed beyond GPL v3
-5. Anti-Tivoization provision (Section 6): if the product includes installation information, you
+5. Anti-[Tivoization](/glossary/) provision (Section 6): if the product includes [installation information](/glossary/), you
    must provide that information to users so they can modify and reinstall the software
 
 ### Notable Projects
@@ -275,7 +275,7 @@ move on.
 
 ## License Compatibility Matrix
 
-License compatibility determines which licenses can be combined in a single project. When you
+[License compatibility](/glossary/) determines which licenses can be combined in a single project. When you
 include code under different licenses, the result must satisfy all license requirements
 simultaneously. Some combinations are impossible.
 

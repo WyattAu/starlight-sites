@@ -20,7 +20,7 @@ categories:
 
 ## Collection Hierarchy
 
-Kotlin's collection types are split into two hierarchies: **read-only** and **mutable**.
+[Kotlin](/glossary/)'s collection types are split into two hierarchies: **read-only** and **mutable**.
 
 ```
 Collection (read-only)
@@ -48,7 +48,7 @@ mutable.add(4)
 mutable[0] = 10
 ```
 
-`List` is an ordered collection with index-based access. `listOf()` returns an immutable list
+`List` is an ordered collection with index-based access. `listOf()` returns an immutable [list](/glossary/)
 Implementation. `mutableListOf()` returns a `MutableList`.
 
 ### List Operations
@@ -254,7 +254,7 @@ val byNameV3 = users.associateBy(keySelector = { it.name }, valueTransform = { i
 
 ## Sequence
 
-Sequences are lazy -- transformations are not executed until a terminal operation is invoked. For
+Sequences are [lazy](/glossary/) -- transformations are not executed until a terminal operation is invoked. For
 Large collections or chains of operations, sequences avoid creating intermediate collections.
 
 ```kotlin
@@ -306,7 +306,7 @@ val seq4 = generateSequence(seed = 0) { if (it < 100) it + 1 else null }  // 0..
 - \*\* Modifying a mutable collection while iterating over it. This throws
   `ConcurrentModificationException`. Use `toList()` to create a snapshot or `removeIf` for
   conditional removal.
-- \*\* Assuming read-only collections are immutable. `List<Int>` is a read-only interface; the
+- \*\* Assuming read-only collections are immutable. `List<Int>` is a read-only [interface](/glossary/); the
   underlying implementation may be mutable. Use `toList()` or `toImmutableList()` (Kotlinx
   Collections) for defensive copies.
 
@@ -327,13 +327,13 @@ implementation, and key applications.
 
 ## Intuition
 
-Kotlin collections split into read-only and mutable interfaces, where read-only means no mutation methods are exposed -- but the underlying object may still be mutable through another reference. Transformation operations like map, filter, and flatMap create new collections, enabling a functional style without modifying originals. Sequences are lazy versions of collections that process elements one at a time through the entire pipeline, avoiding intermediate collection allocation for large datasets. Grouping, partitioning, and association operations reorganize collections by keys or predicates. The toList() function creates a defensive snapshot, which is essential when modifying a collection during iteration.
+Kotlin collections split into read-only and mutable interfaces, where read-only means no mutation methods are exposed -- but the underlying object may still be mutable through another reference. Transformation operations like map, filter, and flatMap create new collections, enabling a functional style without modifying originals. Sequences are lazy versions of collections that process elements one at a time through the entire pipeline, avoiding intermediate collection allocation for large datasets. Grouping, partitioning, and association operations reorganize collections by keys or predicates. The toList() [function](/glossary/) creates a defensive snapshot, which is essential when modifying a collection during iteration.
 
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- nullable collections vs collections of nullables
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- higher-order functions like map and filter
-- [Coroutines](/intermediate/coroutines/) -- Flow as a lazy asynchronous collection
+- [Coroutines](/intermediate/coroutines/) -- [Flow](/glossary/) as a lazy asynchronous collection
 
 ## Related in this track
 

@@ -100,8 +100,8 @@ Has no hidden control flow, and has zero overhead compared to error codes.
 3. `has_value()` is a simple discriminant check. It compiles to a single branch instruction.
 4. `value()` and `error()` are unchecked accessors. They compile to a direct read with no
    branching. Calling `value()` when an error is held is undefined behavior (analogous to
-   dereferencing a null pointer).
-5. There is no stack unwinding, no exception object allocation, and no RTTI lookup. The control flow
+   dereferencing a null [pointer](/glossary/)).
+5. There is no [stack](/glossary/) unwinding, no [exception](/glossary/) [object](/glossary/) allocation, and no RTTI lookup. The control flow
    is entirely explicit: the programmer checks `has_value()` and branches accordingly.
 6. Therefore: error handling with `std::expected` is deterministic, explicit, and has zero overhead
    compared to error codes.
@@ -137,7 +137,7 @@ std::expected<int, Err> ok()     { return 42; }                          // valu
 std::expected<int, Err> fail()   { return std::unexpected{Err::Bad}; }   // error
 ```
 
-Without `std::unexpected`. The constructor would be ambiguous when `T` and `E` are the same type
+Without `std::unexpected`. The [constructor](/glossary/) would be ambiguous when `T` and `E` are the same type
 (e.g., `std::expected<int, int>`). The wrapper resolves this ambiguity [N4950 §19.8].
 
 ### `value_or` and Default Fallbacks
@@ -238,7 +238,7 @@ Subsequent `and_then` and `transform` calls without executing their callbacks.
 | `error()`            | `unwrap_err()`           | Access error                     |
 | `value_or(default)`  | `unwrap_or(default)`     | Default on error                 |
 | `and_then(f)`        | `.and_then(f)`           | Monadic bind                     |
-| `transform(f)`       | `.map(f)`                | Functor map                      |
+| `transform(f)`       | `.map(f)`                | [Functor](/glossary/) map                      |
 | `transform_error(f)` | `.map_err(f)`            | Map the error                    |
 | `or_else(f)`         | `.or(f)` / `.or_else(f)` | Monadic recovery                 |
 
@@ -415,12 +415,12 @@ Is the error truly exceptional (should rarely happen)?
 | Normal-path overhead    | ~0 (no branch)                    | 1 branch (check `has_value()`)  | 1 branch + compare             |
 | Error-path overhead     | ~5-20 $\mu$ S (unwind)             | 0 (direct branch)               | 0 (direct return)              |
 | Code clarity            | High (separate happy/error paths) | Medium (explicit checks)        | Low (pervasive error checks)   |
-| Forgetting to handle    | Compiler warns on uncaught        | UB if `value()` called on error | Easy to forget to check return |
+| Forgetting to handle    | [Compiler](/glossary/) warns on uncaught        | UB if `value()` called on error | Easy to forget to check return |
 | Composability           | Implicit (stack unwinding)        | Monadic chains (`and_then`)     | Manual propagation             |
-| Cross-function boundary | Automatic                         | Manual (`and_then` chain)       | Manual (return code check)     |
+| Cross-[function](/glossary/) boundary | Automatic                         | Manual (`and_then` chain)       | Manual (return code check)     |
 | Type safety             | Any type can be thrown            | Typed error `E`                 | Enum/int (weak)                |
 | Binary size             | +5-15% (LSDA tables)              | 0                               | 0                              |
-| Destructor safety       | Must be `noexcept`                | No special requirement          | No special requirement         |
+| [Destructor](/glossary/) safety       | Must be `noexcept`                | No special requirement          | No special requirement         |
 
 </div>
 
@@ -642,7 +642,7 @@ Error handling strategy.
 
 ### Error Aggregation with `expected`
 
-When an operation can produce multiple independent errors, use `expected` with a vector of errors:
+When an operation can produce multiple independent errors, use `expected` with a [vector](/glossary/) of errors:
 
 ```cpp
 #include <iostream>
@@ -818,14 +818,14 @@ int main() {
 - **Throwing from within `expected` operations:** If `transform` or `and_then` callbacks throw, the
   exception propagates normally (bypassing the `expected` mechanism). This mixes error handling
   strategies and should be avoided. Make callbacks `noexcept` or catch internally.
-- **Storing references in `expected`:** `std::expected<T&, E>` is valid but tricky, the reference
+- **Storing references in `expected`:** `std::expected<T&, E>` is valid but tricky, the [reference](/glossary/)
   is stored as a pointer internally, and the referred-to object must outlive the `expected`. Prefer
   `std::expected<T*, E>` for pointer semantics.
 - **Constructing `expected` with brace initialization:** When `T` is a non-moveable type,
   `expected<T, E>{}` requires careful construction. Use `std::expected<T, E>(std::in_place, ...)`
   for in-place construction to avoid copy/move requirements.
 - **Using `expected` as a function parameter:** Passing `expected<T, E>` by value copies the value
-  or error. For large `T`Pass by reference or use `std::expected<T*, E>`. For return values, NRVO
+  or error. For large `T`[Pass by reference](/glossary/) or use `std::expected<T*, E>`. For return values, NRVO
   eliminates the copy.
 - **Mixing error handling strategies in a single function:** A function that returns `expected`
   should not also throw exceptions (unless truly exceptional). Mixing strategies makes it unclear to

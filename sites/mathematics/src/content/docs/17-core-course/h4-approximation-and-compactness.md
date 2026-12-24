@@ -17,7 +17,7 @@ description: "What makes a space of functions tractable: the failure x^n that de
 sequences of functions converge. But most of the sequences analysis
 hands you are not Cauchy; they are merely infinite, and the working
 question is whether some *subsequence* converges. On the line the
-answer was free: bounded sequence, extract a convergent subsequence
+answer was free: bounded [sequence](/glossary/), extract a convergent subsequence
 (Bolzano-Weierstrass). In a space of functions the same claim is
 false, and the false version is seductive: the sequence $x^k$ is
 bounded in the sup-norm, yet no subsequence converges uniformly.
@@ -25,15 +25,15 @@ The naive conjecture: boundedness is enough. The repair is one new
 idea, equicontinuity, and one theorem, Arzelà-Ascoli, that turns
 boundedness plus equicontinuity into convergent subsequences. Its
 sibling, Weierstrass approximation, then lands as a bonus proved by
-construction: every continuous function is uniformly approachable by
+construction: every continuous [function](/glossary/) is uniformly approachable by
 polynomials, and the approaching polynomials have explicit names.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">Bounded
-plus *equally gentle* is the compactness criterion in function
+plus *equally gentle* is the [compactness](/glossary/) criterion in function
 spaces (Arzelà-Ascoli, proved by a diagonal argument through a
 countable dense set); and every continuous function on a closed
 interval is uniformly approximated by its own Bernstein polynomials,
-whose convergence is Stage B's binomial law wearing analysis
+whose [convergence](/glossary/) is Stage B's [binomial](/glossary/) law wearing analysis
 clothing.</span>
 
 *The blur is deliberate: form your own reading of the page first, then
@@ -54,7 +54,7 @@ t^k$ on $[0, 1]$ satisfy $\sup |f_k| = 1$: the sequence is bounded in
 the sup-norm. Pointwise, $f_k(t) \to f(t)$ with $f(t) = 0$ on $[0,
 1)$ and $f(1) = 1$ (Stage G's exchange monster). Attempt the
 subsequence question before reading on: could *some* subsequence
-converge uniformly? The limit of a uniformly convergent subsequence
+converge uniformly? The [limit](/glossary/) of a uniformly convergent subsequence
 must equal the pointwise limit, and uniform limits of continuous
 functions are continuous. What does that chain force?
 
@@ -115,14 +115,14 @@ Slot 5: Stone-Weierstrass needs a subalgebra that separates points and contains 
 discontinuous; uniform limits of continuous functions are
 continuous; contradiction. The tempting shortcut is extracting a pointwise convergent subsequence and calling it done; the error is that pointwise convergence is not uniform convergence, and the limit may leave the space entirely. **2.** One $\delta$ answers every
 $\varepsilon$ *simultaneously for all members of the family*.
-**3.** Yes: continuity provides a $\delta$ per $\varepsilon$, and
+**3.** Yes: [continuity](/glossary/) provides a $\delta$ per $\varepsilon$, and
 with one member there is nobody else to serve. **4.** At $x = 1 -
 \delta/2^{1/k}$-style points: for any $\delta$, pick $k$ with the
 $[0, 1 - \delta]$-to-$[0,1]$ jump visible; concretely $f_k(1) -
 f_k(1 - 1/k) = 1 - (1 - 1/k)^k \to 1 - e^{-1} \approx 0.632$, which
 no common $\delta$ with $\varepsilon < 0.6$ survives. **5.** The
 theorem that uniform limits of continuous functions are continuous.
-**6.** $|\sin(t + k) - \sin(s + k)| \leq |t - s|$ for every $k$ by the mean-value bound $|\cos| \leq 1$: one $\delta = \varepsilon$ serves the whole family. **7.** One Lipschitz constant $L$ gives equicontinuity with $\delta = \varepsilon / L$: the Lipschitz inequality holds identically for every member. **8.** Finitely many members up to the convergence threshold handle $\delta$ individually; the tail members are within $\varepsilon/3$ of the limit, whose own continuity supplies the middle $\delta$.
+**6.** $|\sin(t + k) - \sin(s + k)| \leq |t - s|$ for every $k$ by the [mean](/glossary/)-value bound $|\cos| \leq 1$: one $\delta = \varepsilon$ serves the whole family. **7.** One Lipschitz constant $L$ gives equicontinuity with $\delta = \varepsilon / L$: the Lipschitz [inequality](/glossary/) holds identically for every member. **8.** Finitely many members up to the convergence threshold handle $\delta$ individually; the tail members are within $\varepsilon/3$ of the limit, whose own continuity supplies the middle $\delta$.
 
 The trap is invoking Stone-Weierstrass on a subalgebra that has not been shown to separate points: density fails silently, and in this block the working substitute is compactness -- equicontinuity plus uniform boundedness gives a uniformly convergent subsequence even where no dense subalgebra is in sight.
 
@@ -270,11 +270,11 @@ gives $\delta$; splitting the sum into $|k/n - t| < \delta$ and its
 complement, the inner part is within $\varepsilon$ of $f(t)$ by
 continuity, and the outer part is killed by the concentration
 estimate $\sum_{|k/n - t| \geq \delta} B(n,k) t^k (1-t)^{n-k} \leq
-\frac{1}{4 n \delta^2}$ (an instance of the variance bound, provable
+\frac{1}{4 n \delta^2}$ (an instance of the [variance](/glossary/) bound, provable
 from Stage B's sums). Outside contributions vanish uniformly in $t$
 as $n \to \infty$. $\blacksquare$
 
-*In words:* $B_n(f)(t)$ is the expected value of $f$ evaluated at a
+*In words:* $B_n(f)(t)$ is the [expected value](/glossary/) of $f$ evaluated at a
 random coin-flip frequency near $t$; concentration makes the random
 frequency hug $t$, and uniform continuity of $f$ converts that into
 uniform closeness of the expected value to $f(t)$.
@@ -291,7 +291,7 @@ uniform closeness of the expected value to $f(t)$.
    $\mathcal{C}[0,1]$ being "too big"?
 6. (E) Compute $B_n(1)$ for any $n$.
 7. (M) Prove $B_n(f)(0) = f(0)$ and $B_n(f)(1) = f(1)$ for every $n$.
-8. (M) State what happens to $B_n(f)$ when $f$ itself is a polynomial of
+8. (M) State what happens to $B_n(f)$ when $f$ itself is a [polynomial](/glossary/) of
    degree at most $n$.
 
 <details class="wn-spoiler">
@@ -300,7 +300,7 @@ uniform closeness of the expected value to $f(t)$.
 
 Slot 3: uniform continuity gives $\delta$ for every $\varepsilon$ -- the binomial concentration keeps $(t - T)^2$ small, and the two bounds compose.
 
-Slot 4: the concentration estimate bounds a PROBABILITY -- Bernstein's inequality on the binomial distribution at the mesh scale.
+Slot 4: the concentration estimate bounds a [PROBABILITY](/glossary/) -- Bernstein's inequality on the binomial distribution at the mesh scale.
 
 </div>
 </details>
@@ -385,7 +385,7 @@ normed space has a fixed point; Stage M (functional analysis).
 branch. **5.** Density of polynomials: a dense, well-understood
 subclass; statements can be proved on polynomials and transported
 by uniform approximation.
-**6.** Picard needs Lipschitz (a quantitative contract) and buys uniqueness; Peano needs only continuity and buys existence without uniqueness. **7.** A dense subclass lets you prove statements for the well-understood members and transport by uniform approximation, provided the statement is preserved under uniform limits. **8.** The intermediate value theorem, first proved for polynomials with rational coefficients, transports to all continuous functions; the transport step is uniform convergence plus closure of the property under uniform limits.
+**6.** Picard needs Lipschitz (a quantitative contract) and buys uniqueness; Peano needs only continuity and buys existence without uniqueness. **7.** A dense subclass lets you prove statements for the well-understood members and transport by uniform approximation, provided the statement is preserved under uniform limits. **8.** The [intermediate value theorem](/glossary/), first proved for polynomials with rational coefficients, transports to all continuous functions; the transport step is uniform convergence plus closure of the property under uniform limits.
 
 The trap is preferring Picard because it is constructive: without Lipschitz continuity Picard's iteration never converges -- Peano's compactness argument is what covers the merely continuous case.
 
@@ -468,19 +468,19 @@ results and require full written arguments.
    f(t, y)$, $f$ continuous on a box, define the Euler polygons
    with step $1/n$, show they are uniformly bounded and
    equicontinuous, extract a uniformly convergent subsequence, and
-   prove the limit solves the integral equation $y(t) = y_0 +
+   prove the limit solves the [integral](/glossary/) equation $y(t) = y_0 +
    \int_{t_0}^t f(s, y(s)) ds$.
    *(Hint: the discretised equation passes to the limit because $f$
    is uniformly continuous on the box and the polygons' corners
    approximate the argument $y(s)$ within the convergence tolerance;
-   the fundamental theorem of calculus converts the limit of
+   the [fundamental theorem of calculus](/glossary/) converts the limit of
    difference quotients into the integral form.)*
 
 ## Where to Go Next
 
 Function spaces are now tractable: subsequences extractable,
 polynomials dense. The next chapter faces the price of the century's
-boldest construction: **H5: The quotient topology, gluing and its
+boldest construction: **H5: The quotient [topology](/glossary/), gluing and its
 price**, where the circle is born from a glued interval, Hausdorff
 can fail, and the universal property becomes the classification tool.
 

@@ -22,7 +22,7 @@ categories:
 
 ## Ecology
 
-Ecology is the study of the relationships between living organisms and their environment. This topic
+[Ecology](/glossary/) is the study of the relationships between living organisms and their environment. This topic
 Covers ecosystems, food chains, nutrient cycles, population dynamics, and human impact on the
 environment.
 
@@ -63,7 +63,7 @@ Mineral availability.
 
 ### Food Chains and Food Webs (OL/HL)
 
-A **food chain** shows the flow of energy from producers through consumers.
+A **food chain** shows the flow of [energy](/glossary/) from producers through consumers.
 
 **Example (OL):** Grass $\to$ Rabbit $\to$ Fox $\to$ Hawk.
 
@@ -81,8 +81,8 @@ Relationships in an ecosystem.
 ### Energy Flow (OL/HL)
 
 - Only about 10% of energy is transferred from one trophic level to the next.
-- The rest is lost as heat through respiration, excretion, and uneaten parts.
-- This limits the number of trophic levels in a food chain ( 4-5).
+- The rest is lost as [heat](/glossary/) through [respiration](/glossary/), excretion, and uneaten parts.
+- This [limits](/glossary/) the number of trophic levels in a food chain ( 4-5).
 
 **Example (OL):** If producers have 10,000 kJ of energy, primary consumers have about 1,000 kJ,
 Secondary consumers about 100 kJ, and tertiary consumers about 10 kJ.
@@ -106,7 +106,7 @@ This demonstrates that most energy is lost at each trophic level.
 
 **Key processes:**
 
-1. **Photosynthesis:**
+1. **[Photosynthesis](/glossary/):**
    $\mathrm{CO_2} + \mathrm{H_2\mathrm{O}} \to \mathrm{C_6\mathrm{H_{12}\mathrm{O_6}}} + \mathrm{O_2}$
 2. **Respiration:**
    $\mathrm{C_6\mathrm{H_{12}\mathrm{O_6}}} + \mathrm{O_2} \to \mathrm{CO_2} + \mathrm{H_2\mathrm{O}} + \mathrm{energy}$

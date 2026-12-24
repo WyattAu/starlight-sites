@@ -23,11 +23,11 @@ Concern alongside reliability, performance, and correctness.
 
 The modern threat landscape is defined by scale and sophistication. Nation-state actors operate with
 Resources that rival the budgets of the organizations they target. Organized crime groups monetize
-Access through ransomware, data exfiltration, and credential resale. Insider threats, whether
+Access through [ransomware](/glossary/), data exfiltration, and credential resale. Insider threats, whether
 Malicious or negligent, account for a significant fraction of breaches. Supply chain attacks
 Compromise trusted software to reach thousands of downstream victims simultaneously.
 
-The cost of failure is material. The average data breach costs organizations millions of USD, and
+The cost of failure is material. The average [data breach](/glossary/) costs organizations millions of USD, and
 Regulatory penalties under GDPR, HIPAA, and PCI-DSS can dwarf the direct technical cost of an
 Incident.
 
@@ -58,12 +58,12 @@ Every security property ultimately reduces to one or more of:
 </div>
 
 Most real-world incidents violate multiple triad elements simultaneously. A ransomware attack
-Compromises confidentiality (data exfiltration before encryption), integrity (file encryption), and
+Compromises confidentiality (data exfiltration before [encryption](/glossary/)), integrity (file encryption), and
 Availability (system lockout) in a single operation.
 
 ## Defense in Depth
 
-No single security control is sufficient. Defense in depth layers multiple independent controls so
+No single security control is sufficient. [Defense in depth](/glossary/) layers multiple independent controls so
 that the failure of any one mechanism does not result in total compromise. A web application
 Protected by WAF, input validation, parameterized queries, and least-privilege database credentials
 is resilient in ways that an application relying on any single one of those controls is not.
@@ -84,17 +84,17 @@ this work?" but "what happens when this is used in ways I did not intend?"
 
 This section covers the core security competencies expected of a systems engineer:
 
-1. **Security Fundamentals**. CIA triad, threat modeling, risk assessment, least privilege
+1. **Security Fundamentals**. [CIA triad](/glossary/), threat modeling, [risk assessment](/glossary/), [least privilege](/glossary/)
    ([security-fundamentals](/01-security-fundamentals/security-fundamentals/))
-2. **Cryptography**. Symmetric/asymmetric encryption, hashing, PKI, TLS
+2. **Cryptography**. Symmetric/[asymmetric encryption](/glossary/), hashing, PKI, TLS
    ([cryptography](/02-cryptography/cryptography/))
-3. **Authentication and Authorization**. Passwords, MFA, OAuth 2.0, JWT, RBAC/ABAC
+3. **[Authentication](/glossary/) and [Authorization](/glossary/)**. Passwords, MFA, [OAuth](/glossary/) 2.0, JWT, RBAC/ABAC
    ([authentication](/03-authentication/authentication/))
 4. **Web Security**. XSS, CSRF, injection, CORS, CSP, OWASP Top 10
    ([web-security](/04-web-security/web-security/))
-5. **Network Security**. Firewalls, VPNs, zero trust, DNS security, SIEM
+5. **Network Security**. Firewalls, VPNs, [zero trust](/glossary/), DNS security, SIEM
    ([network-security](/05-network-security/network-security/))
-6. **Incident Response**. NIST IR lifecycle, forensics, containment, post-mortem
+6. **[Incident Response](/glossary/)**. NIST IR lifecycle, forensics, containment, post-mortem
    ([incident-response](/06-incident-response/incident-response/))
 
 :::tip
@@ -107,7 +107,7 @@ and why they fail when they do.
 
 ## Intuition
 
-Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. The CIA triad (Confidentiality, Integrity, Availability) forms the foundation: keep secrets secret, keep data accurate, and keep systems running. Security is not a product but a process that requires constant vigilance, regular updates, and a defense-in-depth approach where multiple controls protect against different attack vectors.
+[Cybersecurity](/glossary/) is the practice of protecting systems, networks, and data from digital attacks. The CIA triad (Confidentiality, Integrity, Availability) forms the foundation: keep secrets secret, keep data accurate, and keep systems running. Security is not a product but a process that requires constant vigilance, regular updates, and a defense-in-depth approach where multiple controls protect against different attack vectors.
 
 ## Common Pitfalls
 
@@ -177,7 +177,7 @@ This page includes:
 
 - [Security Fundamentals](/01-security-fundamentals/security-fundamentals/) provides the core concepts and principles that this introduction to cybersecurity builds upon.
 - [Cryptography](/02-cryptography/cryptography/) covers the mathematical foundations of the security mechanisms introduced here.
-- [Pentesting and Attacks](/pentesting-and-attacks/) extends this introduction into offensive security techniques and vulnerability assessment.
+- [Pentesting and Attacks](/pentesting-and-attacks/) extends this introduction into offensive security techniques and [vulnerability assessment](/glossary/).
 
 ## Related in this track
 

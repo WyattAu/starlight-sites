@@ -36,7 +36,7 @@ Italy fought on the Allied side in the First World War but emerged from the conf
 - Mussolini founded the Fasci di Combattimento in Milan on 23 March 1919.
 - The early programme was eclectic: nationalism, republicanism, universal suffrage, workers' participation in management, and land redistribution.
 - The movement attracted war veterans, discontented middle-class professionals, and disaffected socialists.
-- The Arditi (elite assault troops) and former socialist syndicalists provided a paramilitary core.
+- The Arditi (elite assault troops) and former socialist syndicalists provided a paramilitary [core](/glossary/).
 
 ### The Squadristi and the March on Rome
 
@@ -90,7 +90,7 @@ Italy fought on the Allied side in the First World War but emerged from the conf
 
 Mussolini co-authored *The Doctrine of Fascism* (1932) with the philosopher Giovanni Gentile. Key tenets include:
 
-- **Rejection of liberalism:** Fascism denied the validity of individual rights, parliamentary democracy, and laissez-faire economics.
+- **Rejection of liberalism:** Fascism denied the validity of individual rights, parliamentary democracy, and laissez-faire [economics](/glossary/).
 - **Rejection of socialism:** Fascism rejected class struggle and internationalism, replacing them with national solidarity under authoritarian leadership.
 - **The totalitarian state:** "Everything within the state, nothing outside the state, nothing against the state." The state was the supreme expression of national will.
 - **The cult of action and violence:** Fascism glorified war, physical courage, and the "spiritual" transformation of the nation through struggle.
@@ -154,7 +154,7 @@ Mussolini co-authored *The Doctrine of Fascism* (1932) with the philosopher Giov
 
 - The Opera Nazionale Balilla (1926) organised children and adolescents into age-graded groups: Balilla (8–14), Avanguardisti (14–18).
 - Universities were subjected to ideological control. The 1923 Gentile Reform emphasised classical education and Italian nationalism.
-- The reformed curriculum privileged literature, history, and philosophy over scientific and technical subjects.
+- The reformed curriculum privileged literature, [history](/glossary/), and [philosophy](/glossary/) over scientific and technical subjects.
 
 ### Church-State Relations
 
@@ -236,7 +236,7 @@ For IB Paper 2, Fascist Italy is examined under **Topic 3 (Authoritarian States)
 
 ## Intuition
 
-Fascism is like a political chameleon -- it changed its colours to match whatever audience it needed to seduce. Mussolini's genius was positioning Fascism as the antidote to both liberal capitalism and Bolshevism, offering national solidarity as an alternative to class warfare. But the corporate state was largely theatre: behind the rhetoric of class collaboration lay the reality of employer dominance and worker suppression. Comparing Italy with Germany and the USSR reveals that authoritarian regimes share surface features (one-party state, leader cult, terror) but differ fundamentally in their coherence, efficiency, and ideological depth. Mussolini's Fascism was always more spectacle than substance.
+Fascism is like a political chameleon -- it changed its colours to match whatever audience it needed to seduce. Mussolini's genius was positioning Fascism as the antidote to both liberal capitalism and Bolshevism, offering national solidarity as an alternative to class warfare. But the corporate state was largely [theatre](/glossary/): behind the rhetoric of class collaboration lay the reality of employer dominance and worker suppression. Comparing Italy with Germany and the USSR reveals that authoritarian regimes share surface features (one-party state, leader cult, terror) but differ fundamentally in their coherence, efficiency, and ideological depth. Mussolini's Fascism was always more spectacle than substance.
 
 ## Common Mistakes
 

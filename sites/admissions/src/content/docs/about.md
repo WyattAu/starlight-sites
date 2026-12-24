@@ -22,7 +22,7 @@ Materials emphasise the strategic thinking and authentic self-presentation that 
 ### What You'll Find
 
 - **Application strategy** covering timeline planning and university selection
-- **Personal statements** with structure, content, and revision guidance
+- **Personal statements** with structure, content, and [revision](/glossary/) guidance
 - **Interview preparation** covering common questions and response frameworks
 - **Standardised tests** including SAT, ACT, and subject test preparation
 - **International admissions** for US, UK, and other university systems

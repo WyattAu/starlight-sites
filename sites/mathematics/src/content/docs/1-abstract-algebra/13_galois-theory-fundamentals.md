@@ -31,7 +31,7 @@ This is isomorphic to $\mathbb{Z}/2\mathbb{Z}$.
 ### 13.2 The Fundamental Theorem of Galois Theory
 
 A finite extension $E/F$ is **Galois** if $|\mathrm{Gal}(E/F)| = [E : F]$ Or equivalently, If $E$ is
-the splitting field of a separable polynomial over $F$.
+the splitting field of a separable [polynomial](/glossary/) over $F$.
 
 **Theorem 13.1 (Fundamental Theorem of Galois Theory).** Let $E/F$ be a Galois extension. Then:
 
@@ -79,25 +79,25 @@ Galois Group is a solvable group.
 **Corollary 13.3 (Abel-Ruffini Theorem).** The general polynomial of degree 5 is not solvable by
 Radicals.
 
-_Proof._ The symmetric group $S_5$ is not solvable (its only normal series is
+_Proof._ The symmetric group $S_5$ is not solvable (its only normal [series](/glossary/) is
 $S_5 \triangleright A_5 \triangleright {e}$ And $A_5 / {e} \cong A_5$ is non-abelian). The
 Galois group of $x^5 - x - 1$ (and many other quintics) Over $\mathbb{Q}$ is $S_5$. $\blacksquare$
 
 ### 13.5 The Discriminant and Galois Groups
 
-The **discriminant** of $f(x) = (x - \alpha_1)\cdots(x - \alpha_n)$ is
+The **[discriminant](/glossary/)** of $f(x) = (x - \alpha_1)\cdots(x - \alpha_n)$ is
 
 $$
 \Delta = \prod_{i \lt j} (\alpha_i - \alpha_j)^2
 $$
 
-The discriminant is a symmetric function of the roots, so $\Delta \in \mathbb{Q}$ when
+The discriminant is a symmetric [function](/glossary/) of the roots, so $\Delta \in \mathbb{Q}$ when
 $f \in \mathbb{Q}[x]$.
 
 **Proposition 13.4.** Let $G = \mathrm{Gal}(f) \leq S_n$. Then $G \leq A_n$ (i.e., $G$ is contained
 in the Alternating group) if and only if $\Delta$ is a perfect square in the base field.
 
-_Proof._ The Galois group acts on $\delta = \prod_{i \lt j}(\alpha_i - \alpha_j)$ by permutation.
+_Proof._ The Galois group acts on $\delta = \prod_{i \lt j}(\alpha_i - \alpha_j)$ by [permutation](/glossary/).
 For any $\sigma \in G$, $\sigma(\delta) = \mathrm{sgn}(\sigma) \cdot \delta$. If $\sigma \in A_n$
 $\sigma(\delta) = \delta$; if $\sigma \notin A_n$, $\sigma(\delta) = -\delta$.
 

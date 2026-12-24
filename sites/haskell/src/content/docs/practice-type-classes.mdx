@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## Type Classes Practice
 
-5 exercises covering custom type classes, Functor/Applicative/Monad, monad transformers, type families, and GADTs.
+5 exercises covering custom type classes, [Functor](/glossary/)/[Applicative](/glossary/)/[Monad](/glossary/), monad transformers, type families, and GADTs.
 
 ---
 
 ### Exercise 1: Custom Type Classes
 
-**Problem:** Define a `Describable` type class with a `describe` method. Implement it for three types: `Color, Shape`and `Priority`. Then write a function that takes any `Describable` value and returns a formatted description string.
+**Problem:** Define a `Describable` [type class](/glossary/) with a `describe` method. Implement it for three types: `Color, Shape`and `Priority`. Then write a function that takes any `Describable` value and returns a formatted description string.
 
 ```haskell
 \{-# LANGUAGE DeriveGeneric #-\}
@@ -55,7 +55,7 @@ formatDescription x =
   "[" ++ category x ++ "] " ++ describe x
 ```
 
-**Solution:** The `Describable` class defines two methods: `describe` (required) and `category` (with a default implementation). Each instance provides type-specific behavior. `formatDescription` is polymorphic over any `Describable` type. The `Generic` derive is included for potential future use with serialization.
+**Solution:** The `Describable` class defines two methods: `describe` (required) and `category` (with a default implementation). Each [instance](/glossary/) provides type-specific behavior. `formatDescription` is polymorphic over any `Describable` type. The `Generic` derive is included for potential future use with serialization.
 
 ---
 
@@ -184,13 +184,13 @@ main = do
     Right d  -> putStrLn $ "Success: " ++ show d
 ```
 
-**Solution:** `ReaderT Config` provides read-only access to configuration. `ExceptT AppError` handles errors without exceptions. `IO` performs side effects. `liftIO` lifts IO actions into the transformer stack. `ask` reads the config. `throwError` signals an error. The `runApp` function runs the full stack. `when` conditionally executes based on the debug flag.
+**Solution:** `ReaderT Config` provides [read](/glossary/)-only access to configuration. `ExceptT AppError` handles errors without exceptions. `IO` performs side effects. `liftIO` lifts IO actions into the transformer stack. `ask` reads the config. `throwError` signals an error. The `runApp` function runs the full stack. `when` conditionally executes based on the debug flag.
 
 ---
 
 ### Exercise 4: Type Families
 
-**Problem:** Define a type family `Element` that maps a container type to its element type. Implement it for `List, Maybe`and a custom `Pair` type. Write a generic function that works with any container that has an `Element` type family instance.
+**Problem:** Define a [type family](/glossary/) `Element` that maps a container type to its element type. Implement it for `List, Maybe`and a custom `Pair` type. Write a generic function that works with any container that has an `Element` type family instance.
 
 ```haskell
 \{-# LANGUAGE TypeFamilies #-\}
@@ -241,7 +241,7 @@ filterContainer pred c =
 
 ### Exercise 5: GADTs
 
-**Problem:** Define a GADT `Expr a` that represents a simple expression language. Each constructor returns a different type, allowing the type checker to enforce that only valid operations are performed on expressions.
+**Problem:** Define a GADT `Expr a` that represents a simple [expression](/glossary/) language. Each constructor returns a different type, allowing the type checker to enforce that only valid operations are performed on expressions.
 
 ```haskell
 \{-# LANGUAGE GADTs #-\}
@@ -293,7 +293,7 @@ example3 = eval (If (Equal (LitInt 5) (LitInt 5)) (LitInt 10) (LitInt 20))
 
 **Type classes define interfaces that types can implement:** Unlike Java interfaces, type classes can be added to existing types without modifying them (ad-hoc polymorphism). This enables flexible, extensible code.
 
-**Why it matters:** Type classes are the mechanism behind Haskell's overloaded operators, formatting, and equality testing. Understanding them is essential for reading and writing Haskell code.
+**Why it matters:** Type classes are the mechanism behind [Haskell](/glossary/)'s overloaded operators, formatting, and equality testing. Understanding them is essential for reading and writing Haskell code.
 
 **The key insight:** Type classes enable "the expression problem", you can add new types to an existing interface or new interfaces to an existing type, without modifying existing code.
 

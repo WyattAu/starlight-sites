@@ -32,7 +32,7 @@ $C \notin {\emptyset, X}$, then $U = C$ and $V = X \setminus C$ are nonempty dis
 with $U \cup V = X$; a separation. $\blacksquare$
 
 Equivalently again, $X$ is connected if and only if every continuous map $h : X \to {0, 1}$ into
-the two-point space *with the discrete topology* is constant: preimages of ${0}$ and ${1}$ are
+the two-point space *with the discrete [topology](/glossary/)* is constant: preimages of ${0}$ and ${1}$ are
 clopen in $X$, so a non-constant $h$ is a nontrivial clopen set, and conversely. This formulation -
 connectedness as the statement that there are no non-constant maps into the discrete two-point
 space; is the one that makes the proofs below short.
@@ -88,7 +88,7 @@ $$
 are open in $I$, nonempty ($a \in U$, $b \in V$), disjoint, and cover $I$ (as $c \notin I$). So $I$
 is disconnected. $\blacksquare$
 
-This theorem is why the intermediate value theorem exists and why $\mathbb{Q}$ is dust: connected
+This theorem is why the [intermediate value theorem](/glossary/) exists and why $\mathbb{Q}$ is dust: connected
 subsets of $\mathbb{Q}$, being connected subsets of $\mathbb{R}$, are intervals; but an interval
 containing two distinct rationals contains the irrationals between them, which $\mathbb{Q}$ does
 not. So the only connected subsets of $\mathbb{Q}$ are singletons (Example 6.2).
@@ -96,7 +96,7 @@ not. So the only connected subsets of $\mathbb{Q}$ are singletons (Example 6.2).
 ### 6.3 Path-Connectedness
 
 **Definition.** A space $X$ is **path-connected** if for any two points $x, y \in X$, there exists a
-continuous function $\gamma : [0, 1] \to X$ with $\gamma(0) = x$ and $\gamma(1) = y$.
+continuous [function](/glossary/) $\gamma : [0, 1] \to X$ with $\gamma(0) = x$ and $\gamma(1) = y$.
 
 **Proposition 6.1.** Every path-connected space is connected. The converse is false.
 
@@ -136,8 +136,8 @@ $\overline{A} = S$, after which Proposition 6.7 (closures of connected sets are 
 the proof.
 
 $\overline{A} \subseteq S$: if $(x_n, \sin(1/x_n)) \to (x_0, y_0)$ with $x_n > 0$, then either
-$x_0 > 0$; in which case continuity of $\sin(1/x)$ at $x_0$ forces
-$y_0 = \sin(1/x_0)$, so the limit is in $A$; or $x_0 = 0$, in which case $|\sin(1/x_n)| \leq 1$
+$x_0 > 0$; in which case [continuity](/glossary/) of $\sin(1/x)$ at $x_0$ forces
+$y_0 = \sin(1/x_0)$, so the [limit](/glossary/) is in $A$; or $x_0 = 0$, in which case $|\sin(1/x_n)| \leq 1$
 forces $y_0 \in [-1, 1]$, so the limit is in $V$.
 
 $S \subseteq \overline{A}$: take $(0, y) \in V$ and any ball $B$ around it of radius
@@ -180,7 +180,7 @@ no path can traverse the infinitely many oscillations and still be continuous at
 segment.
 
 **Example 6.4.** $\mathbb{R}^n$ is path-connected for all $n \geq 1$: any two points are joined by
-the straight-line path $\gamma(t) = (1-t)p + tq$, continuous as each coordinate is polynomial in
+the straight-line path $\gamma(t) = (1-t)p + tq$, continuous as each coordinate is [polynomial](/glossary/) in
 $t$. The same paths work in any convex subset of $\mathbb{R}^n$.
 
 ### 6.4 Components
@@ -218,7 +218,7 @@ of $x$, there exists a connected open neighbourhood $V$ of $x$ with $V \subseteq
 $x$ in $U$. Openness gives $\varepsilon > 0$ with $B(x, \varepsilon) \subseteq U$; shrinking along
 the neighbourhood $N$, there is $\delta > 0$ with $B(x, \delta) \subseteq N \cap U$. The open ball
 $B(x, \delta)$ is convex; the straight-line segment between two of its points stays inside it, by
-the triangle inequality $|(1-t)p + tq - x| \leq (1-t)|p - x| + t|q - x| < \delta$; hence
+the triangle [inequality](/glossary/) $|(1-t)p + tq - x| \leq (1-t)|p - x| + t|q - x| < \delta$; hence
 path-connected (linear paths), hence connected. So $B(x, \delta)$ is the required connected open
 neighbourhood of $x$ inside $N$. $\blacksquare$
 
@@ -347,10 +347,10 @@ digits only $0$ and $2$, and that expansion is the required preimage. So
 $|C| = |{0, 1}^{\mathbb{N}}| = |\mathcal{P}(\mathbb{N})|$, uncountable by Cantor's theorem.
 
 *Homeomorphism.* The map $\varphi$ is continuous: if two sequences agree on the first $N$ digits,
-their images differ by at most $\sum_{n > N} 2 \cdot 3^{-n} = 3^{-N}$, which is exactly convergence
+their images differ by at most $\sum_{n > N} 2 \cdot 3^{-n} = 3^{-N}$, which is exactly [convergence](/glossary/)
 in the product topology (a basic open set restricts finitely many coordinates). A continuous
 bijection from the compact space ${0,1}^{\mathbb{N}}$ (a product of finite discrete spaces) to the
-Hausdorff space $C \subseteq \mathbb{R}$ is a homeomorphism; the criterion proved in the compactness
+Hausdorff space $C \subseteq \mathbb{R}$ is a homeomorphism; the criterion proved in the [compactness](/glossary/)
 page. So $C \cong {0, 1}^{\mathbb{N}}$.
 
 *Total disconnectedness.* Let $A \subseteq C$ be connected. As a subset of $\mathbb{R}$, $A$ is an
@@ -369,8 +369,8 @@ matrices with the subspace topology from $\mathbb{R}^4$) is disconnected.
 <details>
 <summary>Solution</summary>
 
-The determinant map $\det : \operatorname{GL}(2, \mathbb{R}) \to \mathbb{R}\setminus{0}$ is
-continuous (it is a polynomial in the matrix entries). The image is $\mathbb{R}\setminus{0}$, which
+The [determinant](/glossary/) map $\det : \operatorname{GL}(2, \mathbb{R}) \to \mathbb{R}\setminus{0}$ is
+continuous (it is a polynomial in the [matrix](/glossary/) entries). The image is $\mathbb{R}\setminus{0}$, which
 is disconnected (separated by $0$). Since the continuous image of a connected space must be connected,
 $\operatorname{GL}(2, \mathbb{R})$ cannot be connected.
 
@@ -402,7 +402,7 @@ $\blacksquare$
 
 ### 6.10 Intuition: What Does Connectedness Mean?
 
-Connectedness asks whether a space comes in separate pieces. A connected space cannot be split into two non-empty open sets that are disjoint, which means there is no "gap" that separates it. Intuitively, you can travel between any two points without leaving the space. The intermediate value theorem is the most familiar consequence: a continuous function on a connected domain must take every value between its endpoints.
+Connectedness asks whether a space comes in separate pieces. A connected space cannot be split into two non-empty open sets that are disjoint, which means there is no "gap" that separates it. Intuitively, you can travel between any two points without leaving the space. The intermediate value theorem is the most familiar consequence: a continuous function on a connected [domain](/glossary/) must take every value between its endpoints.
 
 Path-connectedness is a stronger and more intuitive version: a path-connected space has a continuous path between every pair of points. Every path-connected space is connected, but the converse fails for exotic spaces like the topologist's sine curve, which is connected but has no continuous path crossing the oscillating part. In $\mathbb{R}^n$, connected subsets are exactly the intervals and their higher-dimensional analogues. Connectedness is the topological tool for proving that certain configurations are impossible: if you can show a space is disconnected, you have proven that it splits into distinct parts that cannot be continuously deformed into each other.
 

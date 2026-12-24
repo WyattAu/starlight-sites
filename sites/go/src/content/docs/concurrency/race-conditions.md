@@ -51,7 +51,7 @@ go func() {
 ```
 
 The second example has no data race (accesses are synchronized) but has a race condition (the
-withdrawal may fail due to timing with another goroutine).
+withdrawal may fail due to timing with another [goroutine](/glossary/)).
 
 ## Detecting with go test -race
 
@@ -122,8 +122,8 @@ for i := 0; i < 100; i++ {
 }
 ```
 
-`append` writes the slice header (pointer, length, capacity). Concurrent appends race on these
-fields. Fix with a mutex or pre-allocate and use indexed writes with atomic.
+`append` writes the [slice](/glossary/) header ([pointer](/glossary/), length, capacity). Concurrent appends race on these
+fields. Fix with a [mutex](/glossary/) or pre-allocate and use indexed writes with atomic.
 
 ### Map Concurrent Access
 
@@ -149,7 +149,7 @@ for _, v := range values {
 }
 ```
 
-The goroutine closure captures `v` by reference, not value. By the time the goroutine runs, `v` may
+The goroutine [closure](/glossary/) captures `v` by reference, not value. By the time the goroutine runs, `v` may
 have changed. Fix by passing the variable as an argument:
 
 ```go
@@ -165,7 +165,7 @@ code.
 
 ## sync/atomic Package
 
-The `sync/atomic` package provides atomic operations on primitive types without locks. These
+The `sync/atomic` [package](/glossary/) provides [atomic operations](/glossary/) on primitive types without locks. These
 operations are faster than mutex-based synchronization for simple values.
 
 ### Int32 and Int64
@@ -328,7 +328,7 @@ for !condition() { // MUST be a loop
 mu.Unlock()
 ```
 
-`Broadcast` wakes all waiters. Use `Signal` when only one waiter can make progress -- it is more
+`Broadcast` wakes all waiters. Use `Signal` when only one waiter can [make](/glossary/) progress -- it is more
 efficient.
 
 ## golang.org/x/sync/errgroup
@@ -372,7 +372,7 @@ func fetchAll(urls []string) ([]string, error) {
 ```
 
 `g.Go` launches a goroutine. `g.Wait` blocks until all goroutines finish and returns the first
-non-nil error. The `SetLimit` method limits concurrency:
+non-nil error. The `SetLimit` [method](/glossary/) limits concurrency:
 
 ```go
 var g errgroup.Group
@@ -451,7 +451,7 @@ theory, practical implementation, and key applications.
 
 - **[Goroutines](/concurrency/goroutines/):** Lightweight threads that can introduce race conditions when accessing shared state.
 - **[Channels](/concurrency/channels/):** Communication mechanism that helps prevent race conditions through message passing.
-- **[Interfaces](/intermediate/interfaces/):** Interface design patterns that affect concurrency safety.
+- **[Interfaces](/intermediate/interfaces/):** [Interface](/glossary/) design patterns that affect concurrency safety.
 
 ## Related in this track
 

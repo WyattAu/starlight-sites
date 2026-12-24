@@ -35,7 +35,7 @@ derivative of the Gibbs free energy is discontinuous.
 
 </div>
 
-For a first-order transition at temperature $T_c$ The **latent heat** is:
+For a first-order transition at temperature $T_c$ The **latent [heat](/glossary/)** is:
 
 $$
 L = T_c \Delta S = T_c \left(S_{\text{phase} 2} - S_{\text{phase} 1}\right)
@@ -62,7 +62,7 @@ The critical point sits where dP/dV = 0 and d^2P/dV^2 = 0 simultaneously: for P 
 
 ### 10.2 Van der Waals Equation and Critical Phenomena
 
-The van der Waals equation of state modifies the ideal gas law to account for intermolecular forces:
+The van der Waals equation of state modifies the [ideal gas law](/glossary/) to account for intermolecular forces:
 
 $$
 \left(P + \frac{a}{v^2}\right)(v - b) = k_B T
@@ -96,7 +96,7 @@ $$
 
 Where $\beta = 1/2$ is the **mean-field critical exponent** (van der Waals prediction).
 
-**Ponder (attempt the exponents).** Near the critical point, observables follow power laws: the correlation length xi ~ |T - Tc|^{-nu}, the compressibility diverges, and the critical isotherm P ~ |V - Vc|^delta. Attempt to invent why POWER LAWS appear, from the absence of any characteristic scale at the critical point.
+**Ponder (attempt the exponents).** Near the critical point, observables follow [power](/glossary/) laws: the correlation length xi ~ |T - Tc|^{-nu}, the compressibility diverges, and the critical isotherm P ~ |V - Vc|^delta. Attempt to invent why POWER LAWS appear, from the absence of any characteristic scale at the critical point.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -228,11 +228,11 @@ Phase transitions are sudden rearrangements of matter's structure. First-order t
 :::note[Quick check]
 
 1. (E) Water boils at $100^\circ\text{C}$ with latent heat $L = 2256\,\text{kJ/kg}$ and steam specific volume $1.673\,\text{m}^3/\text{kg}$. Compute the slope $dP/dT$ of the coexistence curve there from the Clausius-Clapeyron relation.
-2. (E) Compute the entropy jump of vaporising $1\,\text{kg}$ of water at $100^\circ\text{C}$, and state why it must be positive.
+2. (E) Compute the [entropy](/glossary/) jump of vaporising $1\,\text{kg}$ of water at $100^\circ\text{C}$, and state why it must be positive.
 3. (M) Derive the van der Waals critical constants $v_c = 3b$, $T_c = 8a/(27Rb)$, $P_c = a/(27b^2)$ from the simultaneous conditions $\partial P/\partial v = \partial^2 P/\partial v^2 = 0$ on the critical isotherm, and verify the universal ratio $P_c v_c/(R T_c) = 3/8$.
 4. (M) Classify a transition whose first derivatives of $G$ are continuous but whose $\partial^2 G/\partial T^2$ diverges, name the observed example, and decide whether a latent heat exists there.
 5. (H) Trap: "Since $Z_c = P_c v_c/(R T_c) = 3/8$ for every van der Waals gas, all fluids have the same critical pressure and temperature." Dissect the error, and state what the universal number actually asserts.
-6. (M) Landau theory writes the free energy as $F = F_0 + \alpha (T - T_c)\eta^2 + B\eta^4$ with $B > 0$. Show the equilibrium order parameter is $\eta = \sqrt{\alpha(T_c - T)/B}$ below $T_c$, and state the exponent $\beta$ it predicts.
+6. (M) Landau theory writes the free energy as $F = F_0 + \alpha (T - T_c)\eta^2 + B\eta^4$ with $B > 0$. Show the [equilibrium](/glossary/) order parameter is $\eta = \sqrt{\alpha(T_c - T)/B}$ below $T_c$, and state the exponent $\beta$ it predicts.
 7. (M) Explain critical opalescence through the divergence of the compressibility $\kappa_T \propto (T_c - T)^{-\gamma}$ and the correlation length, and decide why the effect is visible in light scattering.
 8. (H) Apply the Clausius-Clapeyron relation to water's melting curve ($L = 334\,\text{kJ/kg}$, $\Delta v = v_\text{water} - v_\text{ice} = -9.05\times10^{-5}\,\text{m}^3/\text{kg}$ at $0^\circ\text{C}$): compute $dT/dP$, and use it to audit the claim that pressure melting explains ice skating.
 
@@ -308,7 +308,7 @@ fluctuations shrink below the wavelength and the fluid clears.
 by less than a hundredth of a kelvin: a skater's weight on a blade
 cannot melt the ice it crosses, and the pressure-melting folklore fails
 quantitatively (frictional heating and the quasi-liquid surface layer do
-the real work). The sign is the physics worth keeping: water's melting
+the real [work](/glossary/)). The sign is the physics worth keeping: water's melting
 curve leans backwards because ice contracts on melting, which is also
 why ice floats. (After the standard Clapeyron analysis of the skating
 folklore.)

@@ -150,7 +150,7 @@ Tight settings:
 
 | Timing | Description                                                                                                                  |
 | ------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| tRFC   | Refresh Cycle Time, time to complete a full DRAM refresh. Very long on DDR5 (500+ cycles) and often the biggest bottleneck. |
+| [tRFC](/glossary/)   | Refresh Cycle Time, time to complete a full DRAM refresh. Very long on DDR5 (500+ cycles) and often the biggest bottleneck. |
 | tREFI  | Refresh Interval, time between refresh cycles. Higher = better performance but riskier.                                     |
 | tRDWR  | Read to Write turnaround, bus turnaround time when switching from reads to writes.                                          |
 | tWRRD  | Write to Read turnaround, bus turnaround time when switching from writes to reads.                                          |
@@ -187,7 +187,7 @@ Or more detailed:
 
 ### XMP (Intel Extreme Memory Profile)
 
-XMP is an Intel-developed standard for storing pre-validated overclocking profiles in the SPD
+XMP is an Intel-developed standard for storing pre-validated [overclocking](/glossary/) profiles in the SPD
 (Serial Presence Detect) EEPROM on the DIMM. When you enable XMP in BIOS, the motherboard reads the
 Profile and applies the specified frequency, timings, and voltages.
 
@@ -227,7 +227,7 @@ Real-world stability depends on:
 
 1. **Motherboard memory routing quality**. Trace length matching, impedance control, and layer
    stackup vary between boards.
-2. **CPU memory controller quality**. The silicon lottery applies to the memory controller too.
+2. **CPU memory controller quality**. The [silicon lottery](/glossary/) applies to the memory controller too.
    Some CPUs can drive high-speed memory with two DIMMs populated; others cannot.
 3. **DIMM population**. Two DIMMs is harder than one; four DIMMs is harder still. The memory
    controller must drive twice or four times the electrical load.
@@ -409,7 +409,7 @@ Operation less penalizing.
    cycles). These have a measurable impact with relatively low risk.
 
 5. **Tertiary timings (advanced).** Reduce tRFC (this is the biggest tertiary timing on DDR5) and
-   increase tREFI. These require extended stability testing.
+   increase tREFI. These require extended [stability testing](/glossary/).
 
 6. **Increase frequency (optional).** If timings are tight, try increasing frequency by 200 MT/s.
    You may need to relax timings slightly to compensate.
@@ -446,7 +446,7 @@ DIMMs.
 | MemTest86 (bootable)         | 4+ passes      | Basic memory errors, cell-level faults   |
 | TestMem5 with Anta777 config | 30–60 min      | Timing instability, marginal errors      |
 | Karhu RAM Test               | 3–4 cycles     | Comprehensive, catches edge cases (paid) |
-| y-cruncher (Pi computation)  | 15–30 min      | Real-world instability under load        |
+| [y-cruncher](/glossary/) (Pi computation)  | 15–30 min      | Real-world instability under load        |
 | HCI MemTest                  | 200%+ coverage | Memory controller stress under Windows   |
 
 </div>
@@ -689,11 +689,11 @@ At DDR5 speeds (4800+ MT/s), the signal degrades significantly over the PCB trac
 A Decision Feedback Equalizer (DFE) in the memory controller and on the DIMM to compensate for
 Inter-symbol interference (ISI):
 
-- **Transmit DFE (TX DFE):** On the memory controller side, compensates for signal degradation on
+- **Transmit DFE (TX DFE):** On the memory controller side, compensates for signal [degradation](/glossary/) on
   the write path.
 - **Receive DFE (RX DFE):** On the DIMM side, compensates for signal degradation on the read path.
 
-DFE training occurs during system boot (JEDEC training sequence) and can be a source of
+DFE [training](/glossary/) occurs during system boot (JEDEC training sequence) and can be a source of
 Compatibility issues, some CPU/memory combinations fail DFE training at high speeds.
 
 ### Training and Calibration Sequence

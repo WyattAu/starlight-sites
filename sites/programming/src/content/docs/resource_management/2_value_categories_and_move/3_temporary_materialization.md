@@ -21,7 +21,7 @@ categories:
 
 ## Temporary Materialization
 
-In C++17 and later, a prvalue is not an object, it is a recipe for constructing one. The prvalue is
+In C++17 and later, a prvalue is not an [object](/glossary/), it is a recipe for constructing one. The prvalue is
 **materialized** into an actual object only when the language requires an identity: binding to a
 Reference, accessing a member, or taking an address. This distinction is what makes guaranteed copy
 Elision (RVO) possible.
@@ -61,7 +61,7 @@ void materialization_demo() {
 Value of an operand, as specified by the context in which it appears. Crucially, a prvalue does
 **not** have identity, it is not an object, it is not a reference, and it has no address.
 
-Temporary materialization conversion [N4950 S7.3.5] is the process by which a prvalue of type `T` is
+Temporary materialization conversion [N4950 S7.3.5] is the [process](/glossary/) by which a prvalue of type `T` is
 Converted to an xvalue of type `T`. The conversion creates a temporary object of type `T` by
 Initializing it from the prvalue. The resulting xvalue refers to this temporary. The temporary is
 Created with automatic storage duration, and its lifetime is governed by the usual rules for
@@ -74,7 +74,7 @@ Formally, the Standard states [N4950 S7.3.5]:
 > representation.
 
 This means materialization is **never optional**, it is a language rule triggered by specific
-Syntactic contexts, not a compiler optimization.
+Syntactic contexts, not a [compiler](/glossary/) optimization.
 
 ### The Two-Phase Model: prvalue as Initializer
 
@@ -159,7 +159,7 @@ dtor
 
 ### Proof That C++17 Eliminates Copy/Move in Return Statements
 
-**Claim:** `return T{args};` in a function returning `T` never invokes a copy or move constructor of
+**Claim:** `return T{args};` in a [function](/glossary/) returning `T` never invokes a copy or move constructor of
 `T`Regardless of whether `T`"s copy/move constructors are deleted.
 
 **Proof:**
@@ -167,7 +167,7 @@ dtor
 1. The expression `T{args}` is a prvalue of type `T` [N4950 S7.3.4].
 2. A prvalue is not an object. It is an initializer [N4950 S7.3.4]/1.
 3. When a prvalue of type `T` appears as the operand of a `return` statement in a function with
-   return type `T`. The prvalue initializes the result object directly [N4950 S8.4.4].
+   [return](/glossary/) type `T`. The prvalue initializes the result object directly [N4950 S8.4.4].
 4. Direct initialization of an object from a prvalue of the same type does not involve a copy or
    move constructor, the prvalue _is_ the initialization [N4950 S8.4.4]/1.
 5. Therefore, no copy or move constructor is invoked. QED.
@@ -200,7 +200,7 @@ int main() {
 
 ### Interaction with `decltype`
 
-In C++17, `decltype` applied to a prvalue yields the non-reference type `T`. Not `T&&` [N4950
+In C++17, `decltype` applied to a prvalue yields the non-[reference type](/glossary/) `T`. Not `T&&` [N4950
 S10.1.1]. This is consistent with the prvalue-as-recipe model: since a prvalue is not an object but
 an initializer, there is no object to take a reference to.
 
@@ -226,9 +226,9 @@ int main() {
 
 Two related but distinct optimizations exist:
 
-- **RVO (Return Value Optimization):** The unnamed prvalue returned from a function is used to
+- **RVO ([Return Value](/glossary/) Optimization):** The unnamed prvalue returned from a function is used to
   directly initialize the destination. This is **guaranteed** in C++17 [N4950 S8.4.4].
-- **NRVO (Named Return Value Optimization):** A named local variable returned from a function is
+- **NRVO (Named Return Value Optimization):** A named local [variable](/glossary/) returned from a function is
   constructed directly in the caller's storage. This is **not guaranteed** but is performed by all
   major compilers under `-O2`.
 
@@ -320,7 +320,7 @@ int main() {
 }
 ```
 
-**2. Returning a function parameter.**
+**2. Returning a function [parameter](/glossary/).**
 
 ```cpp
 #include <iostream>
@@ -403,7 +403,7 @@ Materialization points:
 
 1. **Binding to a reference.** When a prvalue binds to a `const T&` or `T&&`A temporary is created
    and the reference binds to it.
-2. **Member access on a prvalue class.** `Point{1, 2}.x` materializes the `Point` temporary.
+2. **Member access on a prvalue [class](/glossary/).** `Point{1, 2}.x` materializes the `Point` temporary.
 3. **Taking the address.** `&Point{1, 2}` is ill-formed in C++17. You cannot take the address of a
    prvalue. You must materialize it first: `const auto& r = Point{1, 2}; &r;`.
 4. **Initializing an object.** `T t = T{...};`. The prvalue initializes `t` directly (no separate
@@ -450,10 +450,10 @@ S7.3.5]. The full list:
 - Binding a reference to a prvalue [N4950 S9.4.4].
 - Performing a member access (`.`) on a class prvalue.
 - Performing a pointer-to-member access (`.*`) on a class prvalue.
-- Performing an array subscript (`[]`) on an array prvalue.
+- Performing an [array](/glossary/) subscript (`[]`) on an array prvalue.
 - Performing a subscript operation on a class prvalue that has `operator[]`.
 - Initializing an object from a prvalue where the prvalue's type differs from the target type.
-- Using a prvalue in a `throw` expression (the exception object is materialized [N4950 S14.2]).
+- Using a prvalue in a `throw` expression (the [exception](/glossary/) object is materialized [N4950 S14.2]).
 - Using a prvalue as an operand where an lvalue is required (e.g., the built-in `&` operator).
 
 ## 5.5 Lifetime Extension Rules
@@ -543,7 +543,7 @@ void aggregate_extension() {
 
 ## 5.6 Materialization and Move Semantics
 
-Materialization interacts with move semantics in subtle ways. When a prvalue initializes an object,
+Materialization interacts with move [semantics](/glossary/) in subtle ways. When a prvalue initializes an object,
 No move occurs, the object is constructed directly. But when an xvalue (materialized temporary
 Bound to an rvalue reference) is used to initialize another object, move semantics apply.
 
@@ -720,7 +720,7 @@ int main() {
 
 ### Materialization in Range-Based For Loops
 
-The range expression in a range-based `for` loop is materialized once, and the resulting temporary
+The range expression in a range-based `for` [loop](/glossary/) is materialized once, and the resulting temporary
 Persists for the duration of the loop [N4950 S8.6.5]/1:
 
 ```cpp

@@ -18,7 +18,7 @@ hero:
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Java is a programming language with a rich type system and ecosystem. Work through the Java sections in order, starting with Best Practices and Build Tools and building toward Best Practices, Build Tools, Collections, Concurrency, Exceptions, Fundamentals, Generics Reflection, Io Nio, Jvm Internals, Modern Java, Object Oriented, Streams and Testing, then check yourself with the practice problems for each topic.
+Java is a programming language with a rich type system and ecosystem. Work through the Java sections in order, starting with Best Practices and Build Tools and building toward Best Practices, Build Tools, Collections, Concurrency, Exceptions, Fundamentals, Generics [Reflection](/glossary/), Io Nio, Jvm Internals, Modern Java, [Object](/glossary/) Oriented, Streams and Testing, then check yourself with the practice problems for each topic.
 
 ## Topics
 
@@ -87,7 +87,7 @@ Java is a programming language with a rich type system and ecosystem. Work throu
 
 ## Intuition
 
-**Java's ecosystem is its greatest strength:** Beyond the language itself, Java has Maven, Spring, JUnit, and thousands of libraries that make building enterprise applications practical. The JVM provides performance, portability, and garbage collection.
+**Java's ecosystem is its greatest strength:** Beyond the language itself, Java has Maven, Spring, JUnit, and thousands of libraries that make building enterprise applications practical. The JVM provides performance, portability, and [garbage collection](/glossary/).
 
 **Why it matters:** Java remains one of the most widely used languages in enterprise, Android development, and big data processing.
 
@@ -95,11 +95,11 @@ Java is a programming language with a rich type system and ecosystem. Work throu
 
 ## What You Will Find
 
-- **Fundamentals:** Types, control flow, exception handling, and the collections framework
-- **Object-Oriented:** Classes, interfaces, inheritance, and design patterns
+- **Fundamentals:** Types, control flow, [exception](/glossary/) handling, and the collections framework
+- **Object-Oriented:** Classes, interfaces, [inheritance](/glossary/), and design patterns
 - **Concurrency:** Threads, executors, locks, and concurrent data structures
-- **JVM Internals:** Class loading, garbage collection, and JIT compilation
-- **Modern Java:** Records, sealed classes, pattern matching, and virtual threads
+- **JVM Internals:** [Class](/glossary/) loading, garbage collection, and JIT compilation
+- **Modern Java:** [Records](/glossary/), [sealed classes](/glossary/), [pattern matching](/glossary/), and [virtual threads](/glossary/)
 
 ## Why This Matters
 
@@ -109,9 +109,9 @@ Java remains one of the most widely used languages in enterprise software, Andro
 
 **Assuming Java is slow because of the JVM:** Modern JVMs use JIT compilation, garbage collection optimisations, and intrinsic methods. Java performance is competitive with C++ for many workloads. The JVM overhead is often negligible compared to algorithmic efficiency.
 
-**Overusing static methods:** Static methods cannot be overridden or mocked efficiently, making testing harder. They also create tight coupling. Prefer instance methods and dependency injection for testable, maintainable code.
+**Overusing [static](/glossary/) methods:** Static methods cannot be overridden or mocked efficiently, making testing harder. They also create tight coupling. Prefer instance methods and dependency injection for testable, maintainable code.
 
-**Ignoring the Java Memory Model:** Concurrent programming in Java requires understanding the Java Memory Model. Without proper synchronization (volatile, synchronized, java.util.concurrent), thread interactions may not see each others writes due to caching and reordering.
+**Ignoring the Java Memory Model:** Concurrent programming in Java requires understanding the Java Memory Model. Without proper synchronization (volatile, [synchronized](/glossary/), java.util.concurrent), [thread](/glossary/) interactions may not see each others writes due to caching and reordering.
 
 ## Cross-References
 

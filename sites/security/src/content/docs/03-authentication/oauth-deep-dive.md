@@ -17,9 +17,9 @@ description: "OAuth 2.0 is an framework defined in RFC 6749. It allows a third-p
 
 ## OAuth 2.0 Overview
 
-OAuth 2.0 is an **authorization** framework defined in RFC 6749. It allows a third-party application
+[OAuth](/glossary/) 2.0 is an **[authorization](/glossary/)** framework defined in RFC 6749. It allows a third-party application
 to obtain limited access to a user's resources on a resource server without sharing the user's
-Credentials. OAuth 2.0 is not an authentication protocol -- it delegates authorization.
+Credentials. OAuth 2.0 is not an [authentication](/glossary/) protocol -- it delegates authorization.
 
 ### Roles
 
@@ -110,7 +110,7 @@ function base64URLEncode(buffer) {
 | 1. Generate verifier | Client creates random `code_verifier`                  |
 | 2. Derive challenge  | Client hashes verifier with SHA-256 → `code_challenge` |
 | 3. Authorization     | Client sends `code_challenge` to auth server           |
-| 4. Token exchange    | Client sends `code_verifier` to auth server            |
+| 4. [Token](/glossary/) exchange    | Client sends `code_verifier` to auth server            |
 | 5. Verification      | Server verifies `SHA256(verifier) == challenge`        |
 
 </div>
@@ -622,4 +622,4 @@ OAuth 2.0 is a delegation protocol that lets users grant third-party application
 
 - [Authentication](/03-authentication/authentication/) covers the foundational authentication mechanisms that OAuth extends through delegated authorisation.
 - [Web Security](/04-web-security/web-security/) addresses the vulnerabilities that can arise when OAuth implementations are misconfigured.
-- [Cryptography](https://computer-science.wyattau.com/3-theory/cryptography/) provides the token signing and encryption methods that secure OAuth flows.
+- [Cryptography](https://computer-science.wyattau.com/3-theory/cryptography/) provides the token signing and [encryption](/glossary/) methods that secure OAuth flows.

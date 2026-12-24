@@ -20,7 +20,7 @@ categories:
 
 ## The io Package
 
-The `io` package defines the fundamental I/O interfaces that permeate Go's standard library:
+The `io` [package](/glossary/) defines the fundamental I/O interfaces that permeate Go's standard library:
 
 ```go
 type Reader interface {
@@ -130,7 +130,7 @@ rune, size, err := reader.ReadRune() // read a single Unicode rune
 
 ### bufio.Scanner
 
-`bufio.Scanner` provides a convenient interface for reading data line by line or token by token:
+`bufio.Scanner` provides a convenient [interface](/glossary/) for reading data line by line or token by token:
 
 ```go
 scanner := bufio.NewScanner(os.Stdin)
@@ -170,7 +170,7 @@ writer.WriteString("world\n")
 writer.Flush() // must flush to ensure all data is written
 ```
 
-Use `defer writer.Flush()` to ensure buffered data is written on function exit.
+Use `defer writer.Flush()` to ensure buffered data is written on [function](/glossary/) exit.
 
 ## The os Package
 
@@ -261,7 +261,7 @@ fmt.Errorf("failed: %w", err)   // format to error
 | Verb  | Meaning                        |
 | ----- | ------------------------------ |
 | `%v`  | Default format                 |
-| `%+v` | Struct with field names        |
+| `%+v` | [Struct](/glossary/) with field names        |
 | `%#v` | Go syntax representation       |
 | `%T`  | Type of the value              |
 | `%d`  | Decimal integer                |
@@ -270,9 +270,9 @@ fmt.Errorf("failed: %w", err)   // format to error
 | `%b`  | Binary integer                 |
 | `%f`  | Decimal float                  |
 | `%e`  | Scientific notation            |
-| `%s`  | String                         |
+| `%s`  | [String](/glossary/)                         |
 | `%q`  | Quoted string                  |
-| `%p`  | Pointer address                |
+| `%p`  | [Pointer](/glossary/) address                |
 | `%t`  | Boolean (true/false)           |
 | `%w`  | Error (wraps for errors.Is/As) |
 
@@ -334,7 +334,7 @@ encoder.Encode(item) // writes JSON followed by newline
 
 ### Raw JSON
 
-Use `json.RawMessage` to defer parsing of a portion of JSON:
+Use `json.RawMessage` to [defer](/glossary/) parsing of a portion of JSON:
 
 ```go
 type Envelope struct {
@@ -397,7 +397,7 @@ func (t *Time) UnmarshalJSON(data []byte) error {
 4. **Scanner token too long.** `bufio.Scanner` has a default 64 KB max token size. If you are
    reading long lines, increase the buffer with `scanner.Buffer()`.
 
-5. **JSON nil vs empty.** A `nil` slice marshals to `null`; an empty slice `[]T{}` marshals to `[]`.
+5. **JSON nil vs empty.** A `nil` [slice](/glossary/) marshals to `null`; an empty slice `[]T{}` marshals to `[]`.
    A `nil` map marshals to `null`; an empty map marshals to `{}`. This difference matters for API
    consumers.
 

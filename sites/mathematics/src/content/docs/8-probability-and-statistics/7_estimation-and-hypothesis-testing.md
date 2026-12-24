@@ -13,20 +13,20 @@ categories:
 ## Estimation and Hypothesis Testing
 
 **Tier: U-A.** Builds on [Probability
-Spaces](/8-probability-and-statistics/probability-spaces/), [Random
+Spaces](/8-[probability](/glossary/)-and-statistics/probability-spaces/), [Random
 Variables](/8-probability-and-statistics/random-variables/) and [Limit
-Theorems](/8-probability-and-statistics/limit-theorems/).
+Theorems](/8-probability-and-statistics/[limit](/glossary/)-theorems/).
 
 ## Recall prompts
 
 Attempt these from memory *before* reading.
 
-- Write down the likelihood function for an iid sample. How does it differ from
+- Write down the likelihood [function](/glossary/) for an iid sample. How does it differ from
   the joint density?
 - State the Cramer-Rao bound. What does the Fisher information measure?
 - What is a p-value? Give the definition, not the popular one.
 - What does the Neyman-Pearson lemma say is the best test, and best at what?
-- In the t-test, what replaces the known variance, and what does that cost?
+- In the t-test, what replaces the known [variance](/glossary/), and what does that cost?
 
 Check your answers against the text. Prompt 3 is the one worth being strict
 about: a p-value is the probability of data at least this extreme *given that
@@ -54,7 +54,7 @@ p-value is the probability of data at least as extreme as observed, *assuming
 the null hypothesis*. It is not the probability that the null is true, and it
 is not the probability that the result happened by chance. The distinction is
 not pedantry: it is the difference between $P(\text{data} \mid H_0)$ and
-$P(H_0 \mid \text{data})$, and they are related by Bayes' theorem with a
+$P(H_0 \mid \text{data})$, and they are related by [Bayes' theorem](/glossary/) with a
 factor for the prior that the p-value does not contain.
 
 **Why the two are the same problem in disguise.** A likelihood ratio test at
@@ -99,9 +99,9 @@ $\hat{\theta}_{\mathrm{MLE} \xrightarrow{p} \theta_0}$ (the true parameter).
 
 _Proof sketch._ By the law of large numbers,
 $\frac{1}{n}\ell(\theta) \xrightarrow{p} E_{\theta_0}[\log f(X \mid \theta)]$ For each $\theta$. The
-Kullback-Leibler divergence
+Kullback-Leibler [divergence](/glossary/)
 $D(\theta_0 \| \theta) = -E_{\theta_0}[\log f(X \mid \theta)] + E_{\theta_0}[\log f(X \mid \theta_0)]$
-is minimised (at zero) when $\theta = \theta_0$ by the information inequality. Therefore the
+is minimised (at zero) when $\theta = \theta_0$ by the information [inequality](/glossary/). Therefore the
 maximiser of $\ell(\theta)$ converges in probability to $\theta_0$.
 
 **Theorem 7.2 (Asymptotic Normality).** Under regularity conditions:
@@ -120,7 +120,7 @@ $$
 I(\theta) = E\left[\left(\frac{\partial}{\partial \theta} \log f(X \mid \theta)\right)^2\right] = -E\left[\frac{\partial^2}{\partial \theta^2} \log f(X \mid \theta)\right]
 $$
 
-Provided the interchange of differentiation and integration is valid.
+Provided the interchange of [differentiation](/glossary/) and [integration](/glossary/) is valid.
 
 **Theorem 7.3 (Cramer-Rao Lower Bound).** For any **unbiased** estimator $T$ of $\theta$:
 
@@ -133,7 +133,7 @@ estimator. An Estimator that achieves this bound is called **efficient**.
 
 **Example 7.1.** For $X \sim N(\mu, \sigma^2)$ with $\sigma^2$ known, the Fisher information about
 $\mu$ is $I(\mu) = 1/\sigma^2$. The MLE $\hat{\mu} = \bar{X}$ has
-$\mathrm{Var}(\bar{X}) = \sigma^2/n = 1/(n \cdot I(\mu))$ So the sample mean achieves the Cramer-Rao
+$\mathrm{Var}(\bar{X}) = \sigma^2/n = 1/(n \cdot I(\mu))$ So the sample [mean](/glossary/) achieves the Cramer-Rao
 bound and is efficient.
 
 ### 1.5 Confidence Intervals
@@ -358,7 +358,7 @@ Under $H_0$, $Z \sim N(0, 1)$.
 
 ### 2.7 t-Test for a Mean
 
-If $\sigma$ is unknown, replace $\sigma$ with the sample standard deviation $S$:
+If $\sigma$ is unknown, replace $\sigma$ with the sample [standard deviation](/glossary/) $S$:
 
 $$
 T = \frac{\bar{X} - \mu_0}{S / \sqrt{n}}
@@ -378,7 +378,7 @@ Under $H_0$, $\chi^2 \sim \chi^2_{n-1}$.
 
 ### 2.9 Chi-Squared Goodness-of-Fit Test
 
-To test whether observed data follow a specified discrete distribution, partition the sample space
+To test whether observed data follow a specified [discrete distribution](/glossary/), partition the [sample space](/glossary/)
 into $k$ cells With expected counts $e_i$ and observed counts $o_i$. The test statistic is
 
 $$

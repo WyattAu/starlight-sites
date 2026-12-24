@@ -20,11 +20,11 @@ SAT reading study notes - Comprehension
 
 ## Key Concepts
 
-- **Main Idea**: the central point the author is making. Often found in the first or last paragraph. Every detail connects back to this.
-- **Supporting Details**: facts, examples, and evidence that support the main idea. Always verify answer choices against specific textual evidence.
+- **[Main Idea](/glossary/)**: the central point the author is making. Often found in the first or last paragraph. Every detail connects back to this.
+- **[Supporting Details](/glossary/)**: facts, examples, and evidence that support the main idea. Always verify answer choices against specific textual evidence.
 - **Inferences**: logical conclusions drawn from textual evidence. Must be directly supported, not reasonable guesses.
 - **Purpose**: why the author wrote the passage or included a specific detail, to inform, persuade, entertain, or explain.
-- **Tone**: the author's attitude toward the subject, objective, critical, enthusiastic, skeptical. Determined by word choice.
+- **[Tone](/glossary/)**: the author's attitude toward the subject, objective, critical, enthusiastic, skeptical. Determined by word choice.
 - **Structure**: how the passage is organised, chronological, compare/contrast, cause/effect, problem/solution.
 
 ## Question Type Strategy
@@ -35,7 +35,7 @@ SAT reading study notes - Comprehension
 | --------------- | ------------- | ---------- |
 | Main idea | "primary purpose", "central claim" | Find the thesis; check first/last paragraph |
 | Detail | "according to the passage", "the author states" | Locate specific text; match exactly |
-| Inference | "implies", "suggests", "most likely" | Go one step beyond the text; no leaps |
+| [Inference](/glossary/) | "implies", "suggests", "most likely" | Go one step beyond the text; no leaps |
 | Purpose | "the author includes X to" | Ask why that detail serves the argument |
 | Tone | "the author's attitude" | Look at word choice (connotations) |
 | Vocabulary | "as used in line X", "most nearly means" | Replace the word in context; test each option |
@@ -74,7 +74,7 @@ Step 2: Check what claim the study supports
 Step 3: The study provides evidence for the author's argument, it is not the main point itself
 Step 4: Choose the answer that says "to provide evidence for" or "to support the claim that"
 
-**Key insight:** Specific examples, studies, and data are always in service of a broader claim. The question asks what function they serve.
+**Key insight:** Specific examples, studies, and data are always in service of a broader claim. The question asks what [function](/glossary/) they serve.
 
 ---
 
@@ -89,7 +89,7 @@ Step 4: Choose the answer that says "to provide evidence for" or "to support the
 
 ### Example 3: Vocabulary in Context
 
-**Problem:** "The scientist's findings were **provocative**." What does "provocative" most nearly mean?
+**Problem:** "The scientist's findings were **provocative**." What does "provocative" most nearly [mean](/glossary/)?
 
 **Solution:**
 Step 1: Read the surrounding sentences for context

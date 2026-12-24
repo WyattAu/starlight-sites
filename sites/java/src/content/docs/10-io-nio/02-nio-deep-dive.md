@@ -27,11 +27,11 @@ Handling thousands of connections, file operations on large files, and memory-ma
 
 | Aspect          | Stream I/O (`java.io`)                    | NIO (`java.nio`)                            |
 | --------------- | ----------------------------------------- | ------------------------------------------- |
-| Data model      | Byte-by-byte or char-by-char              | Blocks of data (buffers)                    |
+| Data model      | Byte-by-byte or [char](/glossary/)-by-char              | Blocks of data (buffers)                    |
 | Direction       | Unidirectional (InputStream/OutputStream) | Bidirectional (channels)                    |
 | Blocking        | Always blocking                           | Blocking or non-blocking                    |
 | File operations | Sequential                                | Random access, memory-mapped                |
-| Threading model | One thread per connection                 | One thread for many connections (selectors) |
+| Threading model | One [thread](/glossary/) per connection                 | One thread for many connections (selectors) |
 
 </div>
 
@@ -43,7 +43,7 @@ for data of a specific primitive type. All buffers extend `Buffer`.
 ### `ByteBuffer`
 
 `ByteBuffer` is the most commonly used buffer. It holds bytes and provides methods for reading and
-Writing both primitive types and byte arrays.
+Writing both [primitive types](/glossary/) and byte arrays.
 
 ```java
 // Allocation
@@ -231,7 +231,7 @@ try (FileChannel src = FileChannel.open(Path.of("source.bin"), StandardOpenOptio
 ```
 
 :::note
-Number transferred). Loop until the return value is zero or an exception is thrown. On Linux with
+Number transferred). Loop until the return value is zero or an [exception](/glossary/) is thrown. On Linux with
 Ext4/xfs, the entire transfer completes in a single system call.
 :::
 
@@ -324,7 +324,7 @@ A `SelectionKey` represents the registration of a channel with a selector. It co
 - The selector it is registered with.
 - The set of operations of interest (`OP_ACCEPT`, `OP_CONNECT`, `OP_READ`, `OP_WRITE`).
 - The set of operations that are ready.
-- An attachment (arbitrary object).
+- An attachment (arbitrary [object](/glossary/)).
 
 ### Selector Event Loop
 
@@ -453,7 +453,7 @@ Always check the return value and manage the buffer position accordingly.
 ## `AsynchronousFileChannel`
 
 Introduced in JDK 7, `AsynchronousFileChannel` provides asynchronous file I/O operations. It
-Supports two usage patterns: Future-based and callback-based.
+Supports two usage patterns: [Future](/glossary/)-based and callback-based.
 
 ### Future-Based Async I/O
 
@@ -630,7 +630,7 @@ try (FileChannel channel = FileChannel.open(Path.of("data.bin"),
 
 ### Use Cases
 
-- **Structured binary file access**, reading/writing fixed-format records at known offsets.
+- **Structured binary file access**, reading/writing fixed-format [records](/glossary/) at known offsets.
 - **Shared memory between processes**, two JVM processes can map the same file and communicate
   through the mapped buffer.
 - **Large file processing**, process terabyte-scale files without loading them into JVM heap.

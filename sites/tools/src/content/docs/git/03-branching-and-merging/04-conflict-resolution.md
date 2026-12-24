@@ -23,7 +23,7 @@ categories:
 
 ## Intuition
 
-**When two people edit the same sentence:** Merge conflicts are like two people editing the same paragraph in a document simultaneously, Git can not automatically decide which version is correct, so it asks you to choose or combine them manually.
+**When two people edit the same sentence:** [Merge](/glossary/) conflicts are like two people editing the same paragraph in a document simultaneously, Git can not automatically decide which version is correct, so it asks you to choose or combine them manually.
 
 **Why it matters:** Conflicts are inevitable in team projects. Understanding how to resolve them quickly and correctly prevents lost work, corrupted merges, and frustrated developers.
 
@@ -31,7 +31,7 @@ categories:
 
 ## Understanding Conflicts
 
-A merge conflict occurs when Git's three-way merge algorithm cannot automatically reconcile changes
+A merge [conflict](/glossary/) occurs when Git's three-way merge algorithm cannot automatically reconcile changes
 from two branches. This happens when **both branches modify the same region of the same file** in
 different ways.
 
@@ -78,7 +78,7 @@ int authenticate(User *user) {
 
 </div>
 
-The text after `>>>>>>>` identifies the branch being merged.
+The text after `>>>>>>>` identifies the [branch](/glossary/) being merged.
 
 ### Multi-Base Conflicts
 
@@ -117,7 +117,7 @@ int authenticate(User *user) {
 }
 ```
 
-Then stage and commit:
+Then [stage](/glossary/) and [commit](/glossary/):
 
 ```bash
 git add src/auth.c
@@ -262,7 +262,7 @@ $ git config merge.img.driver "compare %O %A %B %A"
 
 ### Add/Add Conflicts
 
-When both branches create a new file with the same path but different content:
+When both branches create a new file with the same [path](/glossary/) but different content:
 
 ```
 CONFLICT (add/add): Merge conflict in src/utils.c
@@ -279,11 +279,11 @@ simultaneously:
 
 - **Small, focused branches**: Each branch should modify a small number of files.
 - **Clear ownership**: Assign files or modules to specific developers.
-- **Frequent integration**: Merge or rebase onto `main` daily.
+- **Frequent integration**: Merge or [rebase](/glossary/) onto `main` daily.
 
 ### 2. Communicate
 
-- Use pull requests to signal intent before merging.
+- Use [pull](/glossary/) requests to signal intent before merging.
 - Announce large-scale changes in team channels.
 - Coordinate refactoring efforts.
 

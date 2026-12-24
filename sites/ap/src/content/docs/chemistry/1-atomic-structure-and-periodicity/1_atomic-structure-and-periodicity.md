@@ -82,7 +82,7 @@ $1 \mathrm{
 ### Isotopes and Average Atomic Mass
 
 Isotopes are atoms of the same element with different numbers of neutrons. The average atomic mass
-Shown on the periodic table is the weighted average of all occurring isotopes:
+Shown on the [periodic table](/glossary/) is the weighted average of all occurring isotopes:
 
 $$
 \mathrm{Average atomic mass} = \sum f_i \cdot m_i
@@ -353,7 +353,7 @@ $$
 ### Atomic Spectra as Evidence for Quantized Energy Levels
 
 The observation of discrete lines in atomic emission spectra (rather than a continuous spectrum) is
-direct evidence that electrons in atoms can only occupy specific, quantized energy levels. Each line
+direct [evidence](/glossary/) that electrons in atoms can only occupy specific, quantized energy levels. Each line
 Corresponds to a transition between two specific energy levels.
 
 ## Photoelectric Effect
@@ -415,7 +415,7 @@ $Z_{\mathrm{eff}}$ remains approximately constant.
 | Atomic radius      | Decreases                | Increases           |
 | Ionization energy  | Increases                | Decreases           |
 | Electron affinity  | Generally increases      | Generally decreases |
-| Electronegativity  | Increases                | Decreases           |
+| [Electronegativity](/glossary/)  | Increases                | Decreases           |
 | Metallic character | Decreases                | Increases           |
 
 </div>
@@ -921,7 +921,7 @@ $$
 
 ## Intuition
 
-The molecular world governs our everyday experience. Chemical bonds determine material properties, reactions drive metabolism, and equilibrium governs biological processes. Understanding chemistry means understanding how matter transforms - from cooking food to manufacturing pharmaceuticals. These principles are essential for medicine, environmental science, and materials engineering.
+The molecular world governs our everyday experience. Chemical bonds determine material properties, reactions drive metabolism, and [equilibrium](/glossary/) governs biological processes. Understanding chemistry means understanding how matter transforms - from cooking food to manufacturing pharmaceuticals. These principles are essential for medicine, environmental science, and materials engineering.
 
 ## Cross-References
 
@@ -929,4 +929,4 @@ The molecular world governs our everyday experience. Chemical bonds determine ma
 - [Bonding](https://alevel.wyattau.com/chemistry/bonding-and-structure/)
 - [Stoichiometry](https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/)
 - [Thermodynamics](https://alevel.wyattau.com/chemistry/thermodynamics/)
-- **[AP Physics, Electrostatics](/physics/6-electrostatics/electrostatics/):** Coulomb's law governs electron-nuclear interactions that determine atomic structure and electron configurations.
+- **[AP Physics, Electrostatics](/physics/6-electrostatics/electrostatics/):** [Coulomb's law](/glossary/) governs electron-nuclear interactions that determine [atomic structure](/glossary/) and electron configurations.

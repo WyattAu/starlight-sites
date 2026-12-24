@@ -8,7 +8,7 @@ description: "Theory of Knowledge (TOK) is a core component of the IB Diploma Pr
 
 ## Introduction to TOK
 
-Theory of Knowledge (TOK) is a core component of the IB Diploma Programme. It explores the nature of knowledge and how we know what we claim to know.
+Theory of Knowledge (TOK) is a [core](/glossary/) component of the IB Diploma Programme. It explores the nature of knowledge and how we know what we claim to know.
 
 ### TOK Exhibition (33%)
 
@@ -140,14 +140,14 @@ Theory of Knowledge (TOK) is a core component of the IB Diploma Programme. It ex
 
 - **Historical knowledge**: Knowledge about the past
 - **Historical method**: How historians work
-- **Historical interpretation**: Different perspectives on history
+- **Historical interpretation**: Different perspectives on [history](/glossary/)
 - **Historical truth**: What counts as historical truth
 
 ### Human Sciences
 
-- **Psychology**: Study of mind and behavior
+- **[Psychology](/glossary/)**: Study of mind and behavior
 - **Sociology**: Study of society
-- **Economics**: Study of production and consumption
+- **[Economics](/glossary/)**: Study of production and consumption
 - **Political science**: Study of government and politics
 
 ### Natural Sciences
@@ -166,7 +166,7 @@ Theory of Knowledge (TOK) is a core component of the IB Diploma Programme. It ex
 
 ### The Arts
 
-- **Visual arts**: Painting, sculpture, photography
+- **[Visual arts](/glossary/)**: Painting, sculpture, photography
 - **Performing arts**: Music, dance, theater
 - **Literary arts**: Poetry, prose, drama
 - **Digital arts**: Computer-generated art

@@ -51,7 +51,7 @@ description: "Study notes for Mao and Hitler Authoritarian Regimes with worked e
 
 |               | Mao                                                                                                            | Hitler                                                                                                                                            |
 | ------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Core approach | State-planned economy; collectivization of agriculture; industrialization through mass campaigns               | Mixed economy: private ownership maintained but with heavy state direction through the Four Year Plan (1936); rearmament as the economic priority |
+| [Core](/glossary/) approach | State-planned economy; collectivization of agriculture; industrialization through mass campaigns               | Mixed economy: private ownership maintained but with heavy state direction through the Four Year Plan (1936); rearmament as the economic priority |
 | Key policies  | Great Leap Forward (1958–1962), Cultural Revolution disruption of economic activity                            | Public works (Autobahn, rearmament), New Plan (1934), Four Year Plan (1936)                                                                       |
 | Agricultural  | Collectivization into communes; disastrous Great Leap Forward caused famine killing an estimated 15–45 million | Self-sufficiency through autarky; Hereditary Farm Law (1933) secured peasant farms; food production was managed but less disrupted than in China  |
 | Industrial    | Focus on steel production ("backyard furnaces"); emphasis on heavy industry at the expense of consumer goods   | Rearmament drove industrial growth; unemployment fell from 6 million (1933) to under 1 million (1939); Schacht's Mefo bills financed rearmament   |
@@ -72,7 +72,7 @@ through collectivization and mass mobilization.
 - **Lysenkoism**: Mao adopted Soviet agronomist Trofim Lysenko's pseudo-scientific theories (e.g.,
   close planting, deep plowing), which actually reduced crop yields.
 - **Consequences**: The resulting famine (1959–1961) killed an estimated 15–45 million people, the
-  deadliest famine in human history. Frank Dikötter estimates 45 million deaths in _Mao's Great
+  deadliest famine in human [history](/glossary/). Frank Dikötter estimates 45 million deaths in _Mao's Great
   Famine_.
 - **Aftermath**: Mao was forced to step down as State Chairman (though he remained Party Chairman).
   Liu Shaoqi and Deng Xiaoping introduced modest economic reforms. Mao's response was the Cultural
@@ -167,7 +167,7 @@ Both leaders cultivated extensive cults of personality, though through different
   principle.
 - **Symbols and rituals**: The swastika flag, the Nazi salute ("Heil Hitler"), and the Nuremberg
   Rallies created a powerful sense of collective identity and obedience.
-- **Media control**: Joseph Goebbels' Ministry of Propaganda controlled all press, radio, film, and
+- **Media control**: Joseph Goebbels' Ministry of Propaganda controlled all press, radio, [film](/glossary/), and
   arts. Hitler's speeches were broadcast nationally and attended by massive crowds.
 - **Mechanism**: The cult was built through sophisticated media manipulation, mass rallies, and the
   elimination of alternative sources of authority (independent press, trade unions, political

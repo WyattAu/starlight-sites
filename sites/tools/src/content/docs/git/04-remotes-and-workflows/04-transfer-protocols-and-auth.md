@@ -25,9 +25,9 @@ description: "Git communicates with remote repositories over two primary transpo
 
 ## Protocol Overview
 
-Git communicates with remote repositories over two primary transport protocols: **HTTPS** and
+Git communicates with [remote](/glossary/) repositories over two primary transport protocols: **HTTPS** and
 **SSH**. Both are widely supported by GitHub, GitLab, Bitbucket, Gitea, and self-hosted Git servers.
-Each protocol has distinct tradeoffs in security posture, authentication mechanism, network
+Each protocol has distinct tradeoffs in security posture, authentication mechanism, [network](/glossary/)
 Compatibility, and performance characteristics.
 
 Git also supports a third protocol, the unauthenticated `git://` protocol, but it is disabled by
@@ -49,7 +49,7 @@ CVE-2014-9398, a buffer overflow vulnerability). It is not covered here.
 
 </div>
 
-Git does not enforce a single protocol for a repository. You can fetch over HTTPS and push over SSH,
+Git does not enforce a single protocol for a repository. You can fetch over HTTPS and [push](/glossary/) over SSH,
 Or use different protocols for different remotes. The choice is per-remote URL, not per-repository.
 
 ```bash
@@ -150,8 +150,8 @@ $ ssh-add -D
 
 #### Persisting ssh-agent Across Sessions
 
-On Linux, `ssh-agent` does not persist across reboots or terminal sessions. You must start it in
-each session, or configure your shell to auto-start it:
+On Linux, `ssh-agent` does not persist across reboots or [terminal](/glossary/) sessions. You must start it in
+each session, or configure your [shell](/glossary/) to auto-start it:
 
 ```bash
 # Add to ~/.bashrc or ~/.zshrc
@@ -162,7 +162,7 @@ fi
 ```
 
 On macOS, `ssh-agent` is started automatically by launchd and integrates with the macOS Keychain. On
-Windows, the OpenSSH Agent service handles this automatically.
+Windows, the OpenSSH Agent [service](/glossary/) handles this automatically.
 
 #### ssh-agent Lifetime
 
@@ -270,10 +270,10 @@ Host gitea.internal
 
 | Directive        | Purpose                                                        | Example                          |
 | ---------------- | -------------------------------------------------------------- | -------------------------------- |
-| `Host`           | Pattern-matching alias for the host                            | `Host github-work`               |
+| `Host`           | Pattern-matching [alias](/glossary/) for the host                            | `Host github-work`               |
 | `HostName`       | Actual hostname to connect to                                  | `HostName github.com`            |
 | `User`           | Username for the connection                                    | `User git`                       |
-| `IdentityFile`   | Path to the private key file                                   | `IdentityFile ~/.ssh/id_ed25519` |
+| `IdentityFile`   | [Path](/glossary/) to the private key file                                   | `IdentityFile ~/.ssh/id_ed25519` |
 | `IdentitiesOnly` | Only use the specified IdentityFile, not ssh-agent or defaults | `IdentitiesOnly yes`             |
 | `Port`           | Non-default SSH port                                           | `Port 2222`                      |
 | `ForwardAgent`   | Forward the local ssh-agent to the remote host                 | `ForwardAgent yes`               |
@@ -323,7 +323,7 @@ Host github-work
     IdentitiesOnly yes
 ```
 
-Then clone using the alias for the work account:
+Then [clone](/glossary/) using the alias for the work account:
 
 ```bash
 # Personal repo (uses default github.com Host block)
@@ -586,7 +586,7 @@ GCM Core supports:
 
 - Windows Credential Manager
 - macOS Keychain
-- Linux secret service (libsecret)
+- Linux [secret](/glossary/) service (libsecret)
 - OAuth browser-based authentication (no token management needed)
 
 #### git-credential-osxkeychain (macOS)
@@ -613,7 +613,7 @@ $ git config --global credential.helper osxkeychain
 | macOS    | `osxkeychain` or `manager-core`               | Encrypted at rest (Keychain)       |
 | Windows  | `manager-core` (default with Git for Windows) | Encrypted at rest (Credential Mgr) |
 | CI/CD    | `cache` (short timeout) or env variable       | Ephemeral / job-scoped             |
-| Docker   | `store` (in container) or `cache`             | Container-isolated                 |
+| [Docker](/glossary/)   | `store` (in [container](/glossary/)) or `cache`             | Container-isolated                 |
 
 </div>
 
@@ -716,7 +716,7 @@ the Git server directly. This is used by GitHub and GitLab to reduce load on the
   with multiplexing, and never think about credentials again.
 - **Corporate environment with VPN/proxy**: HTTPS. Port 22 is often blocked, and corporate proxies
   handle HTTP(S) traffic.
-- **CI/CD pipelines**: HTTPS with a scoped PAT injected as an environment variable. SSH requires
+- **CI/CD pipelines**: HTTPS with a scoped PAT injected as an [environment variable](/glossary/). SSH requires
   managing deploy keys and agent sockets in containers, which is more complex.
 - **Open source contributions (fork-based workflow)**: Either works. HTTPS is slightly simpler for
   one-off contributions because you can create a token and start immediately.
@@ -938,11 +938,11 @@ $ git remote set-url origin git@github.com:user/repo.git
 
 ### Token Expiry Breaking CI/CD Pipelines
 
-PATs with a short expiry will silently break CI/CD pipelines when they expire. The pipeline will
+PATs with a short expiry will silently break CI/CD pipelines when they expire. The [pipeline](/glossary/) will
 Fail with a 401 Unauthorized error that is easy to misdiagnose.
 
 Mitigation: set token expiry reminders in your calendar, use a dedicated CI/CD token with a longer
-Expiry, or use platform-native credentials (GitHub Actions' `GITHUB_TOKEN` is auto-managed).
+Expiry, or use platform-native credentials ([GitHub Actions](/glossary/)' `GITHUB_TOKEN` is auto-managed).
 
 ### SSH Agent Forwarding in Untrusted Environments
 
@@ -979,9 +979,9 @@ theory, practical implementation, and key applications.
 
 ## Cross-References
 
-- **[Remote Operations](/git/04-remotes-and-workflows/remote-operations/):** Core remote commands like push, pull, and fetch that use these protocols.
+- **[Remote Operations](/git/04-remotes-and-workflows/remote-operations/):** Core remote commands like push, [pull](/glossary/), and fetch that use these protocols.
 - **[Workflows](/git/04-remotes-and-workflows/workflows/):** Team collaboration workflows that rely on remote access and authentication.
-- **[Pull Requests](/git/04-remotes-and-workflows/pull-requests/):** Code review process that uses remote repositories and access controls.
+- **[Pull Requests](/git/04-remotes-and-workflows/pull-requests/):** [Code review](/glossary/) process that uses remote repositories and access controls.
 
 ## Related in this track
 

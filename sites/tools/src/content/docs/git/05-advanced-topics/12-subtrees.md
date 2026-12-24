@@ -17,7 +17,7 @@ description: "merges a repository into a subdirectory of another repository. Unl
 
 ## Intuition
 
-Git subtrees embed an external repository's files directly into a subdirectory of your project, making them part of your repository's object database. Unlike submodules which maintain a reference to an external repo, subtrees are just regular files that can be committed, branched, and merged normally. The squash option collapses the upstream history into a single commit for a cleaner parent history, while keeping the full history preserves provenance. Subtrees eliminate the complexity of submodule management at the cost of larger repository size.
+Git subtrees embed an external repository's files directly into a subdirectory of your project, making them part of your repository's object database. Unlike submodules which maintain a reference to an external repo, subtrees are just regular files that can be committed, branched, and merged normally. The squash option collapses the upstream history into a single [commit](/glossary/) for a cleaner parent history, while keeping the full history preserves provenance. Subtrees eliminate the complexity of submodule management at the cost of larger repository size.
 
 ## What Subtrees Are
 
@@ -92,9 +92,9 @@ Date:   Mon Jun 2 10:00:00 2025 +0000
  create mode 100644 vendor/lib/Makefile
 ```
 
-With `--squash`. The framework creates a single merge commit whose tree contains the subtree files.
+With `--squash`. The framework creates a single [merge](/glossary/) commit whose tree contains the subtree files.
 The synthetic commit message records the upstream commit SHA that was squashed. This is critical,
-It is the bookmark that `git subtree pull` uses to find the starting point for the next pull.
+It is the bookmark that `git subtree pull` uses to find the starting point for the next [pull](/glossary/).
 
 ### With Full History
 
@@ -119,7 +119,7 @@ b2c3d4e Initial commit for library
 git subtree add --prefix=vendor/lib ../shared-library main
 ```
 
-Local paths work identically to remote URLs. The repository is fetched via the local Git protocol.
+Local paths work identically to [remote](/glossary/) URLs. The repository is fetched via the local Git protocol.
 
 ### With a Specific Tag or Commit
 
@@ -130,7 +130,7 @@ git subtree add --prefix=vendor/lib --squash https://github.com/org/library.git 
 
 ### What Happens Internally
 
-1. `git fetch <repo-url> <ref>`. Fetches the upstream branch/tag.
+1. `git fetch <repo-url> <ref>`. Fetches the upstream [branch](/glossary/)/tag.
 2. `git read-tree --prefix=<dir> -u FETCH_HEAD`. Reads the fetched tree into the index at the
    specified prefix, updating the working tree.
 3. `git commit`. Commits the result.
@@ -187,7 +187,7 @@ CONFLICT (content): Merge conflict in vendor/lib/lib.c
 Automatic squash merge failed; fix conflicts and then commit the result.
 ```
 
-Resolve the conflicts, stage the files, and complete the merge:
+Resolve the conflicts, [stage](/glossary/) the files, and complete the merge:
 
 ```bash
 # Edit vendor/lib/lib.c to resolve conflicts
@@ -236,7 +236,7 @@ Internally, `git subtree push`:
 
 ### Prerequisites for Pushing
 
-You must have push access to the upstream repository. If you do not, the push will fail with a
+You must have [push](/glossary/) access to the upstream repository. If you do not, the push will fail with a
 Permission error. This is by design, subtrees assume a trust relationship between the parent and
 Upstream repositories.
 
@@ -254,7 +254,7 @@ Commits, not the original individual commits. This means:
 - The upstream history is a series of "Squashed content from commit X" commits.
 - Individual commit messages from the parent are not preserved on the upstream side.
 - If multiple developers are pushing to the same upstream from different parent repos, the squash
-  commits will conflict.
+  commits will [conflict](/glossary/).
 
 For bidirectional workflows (pull from upstream AND push to upstream), avoid `--squash`. Use full
 History instead.
@@ -269,7 +269,7 @@ History instead.
 | ------------------------ | ------------------------------------------------------------- | --------------------------------------------------------- |
 | **Storage model**        | Parent stores a commit reference (mode 160000)                | Parent stores the actual files as regular blobs           |
 | **History**              | Separate history in each submodule repo                       | Interleaved with parent (or squashed into single commits) |
-| **Clone behavior**       | Requires `--recurse-submodules`; directories empty without it | Single clone; everything is in one repo                   |
+| **[Clone](/glossary/) behavior**       | Requires `--recurse-submodules`; directories empty without it | Single clone; everything is in one repo                   |
 | **Repository size**      | Minimal (only references)                                     | Larger (full file content stored in parent)               |
 | **Update workflow**      | `git submodule update --remote` + `git add` + commit          | `git subtree pull --prefix=...`                           |
 | **Push workflow**        | Work in submodule repo, push from there                       | `git subtree push --prefix=...`                           |
@@ -277,7 +277,7 @@ History instead.
 | **Detached HEAD**        | `git submodule update` checks out in detached HEAD            | Not applicable (no separate checkout)                     |
 | **Complexity**           | High (two repos, two sets of commands, `.gitmodules`)         | Lower (single repo, single set of commands)               |
 | **CI/CD**                | Must run `git submodule update --init --recursive`            | No special CI handling needed                             |
-| **Offline work**         | Cannot update submodules without network                      | Already have all files; can work offline                  |
+| **Offline work**         | Cannot update submodules without [network](/glossary/)                      | Already have all files; can work offline                  |
 | **Contributor friction** | High, new contributors forget submodule init                 | Low, clone and go                                        |
 | **Removing**             | `git rm` + `git submodule deinit` + clean `.git/modules`      | `git rm -rf <prefix>` + `git remote rm`                   |
 | **Best for**             | Large, independently-developed dependencies                   | Vendor libraries, shared code, small dependencies         |
@@ -591,7 +591,7 @@ upstream is large, submodules may be a better choice.
 
 ### No Automatic Tracking
 
-Unlike submodules (which have `.gitmodules` to record the URL and path), subtrees have no metadata
+Unlike submodules (which have `.gitmodules` to record the URL and [path](/glossary/)), subtrees have no metadata
 File. The framework relies on the squash commit message (or the interleaved history) to track the
 Upstream state. If the squash commit message is edited or the history is rewritten, the framework
 Loses track of the upstream merge base, and subsequent `git subtree pull` operations may fail or

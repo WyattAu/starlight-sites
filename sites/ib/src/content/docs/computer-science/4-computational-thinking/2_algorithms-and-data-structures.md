@@ -1139,7 +1139,7 @@ Arrays.
 ### Arrays
 
 An **array** is a contiguous block of memory that stores a fixed number of elements of the same data
-Type, accessed by their index. Arrays are the most fundamental data structure in computer science.
+Type, accessed by their index. Arrays are the most fundamental data structure in [computer science](/glossary/).
 
 **Static arrays** have a fixed size determined at the time of creation. The size cannot be changed
 During program execution. In languages like C, static arrays are allocated on the stack:
@@ -1345,7 +1345,7 @@ A **stack** is a linear data structure that follows the Last-In, First-Out (LIFO
 most recently added element is the first one to be removed. Think of a stack of plates: you can only
 add or remove the top plate.
 
-**Core operations:**
+**[Core](/glossary/) operations:**
 
 `push(x)` -- adds element `x` to the top of the stack. Time complexity: $O(1)$.
 

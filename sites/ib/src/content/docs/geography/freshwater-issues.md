@@ -16,7 +16,7 @@ description: "Study notes for Freshwater Issues with worked examples, practice p
 
 ## Freshwater Issues
 
-This section covers the IB Geography optional theme on freshwater -- issues and conflicts. It
+This section covers the IB [Geography](/glossary/) optional theme on freshwater -- issues and conflicts. It
 examines the hydrological cycle, the characteristics and functioning of drainage basins, the causes
 and consequences of water scarcity, and the strategies used to manage freshwater resources and flood
 risks. Water resources are unevenly distributed and increasingly under pressure from population

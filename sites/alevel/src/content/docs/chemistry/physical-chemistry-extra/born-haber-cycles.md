@@ -32,7 +32,7 @@ Character in nominally ionic bonds.
 ### Definitions
 
 **Lattice enthalpy of formation** ($\Delta H_\mathrm{lat}^\circ$): The enthalpy change when one mole
-Of an ionic solid is formed from its constituent gaseous ions under standard conditions. This is
+Of an ionic solid is formed from its constituent gaseous ions under [standard conditions](/glossary/). This is
 always exothermic ($\Delta H_\mathrm{lat}^\circ \lt 0$) because the electrostatic attraction between
 oppositely charged ions releases energy.
 

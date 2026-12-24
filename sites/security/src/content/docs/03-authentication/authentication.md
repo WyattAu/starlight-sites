@@ -16,9 +16,9 @@ description: "Study notes for Authentication and Authorization with worked examp
 
 ## Authentication vs Authorization
 
-**Authentication (AuthN)** answers "who are you?", it verifies identity.
+**[Authentication](/glossary/) (AuthN)** answers "who are you?", it verifies identity.
 
-**Authorization (AuthZ)** answers "what can you do?", it enforces permissions.
+**[Authorization](/glossary/) (AuthZ)** answers "what can you do?", it enforces permissions.
 
 These are distinct concerns that are often conflated. A user can be authenticated (their identity is
 Verified) but not authorized (they lack permission for a specific action). Conversely, a system
@@ -33,7 +33,7 @@ might authorize a request without authentication (anonymous access).
 | Failure mode | Authentication failed        | Access denied / Forbidden   |
 | HTTP status  | 401 Unauthorized             | 403 Forbidden               |
 | Frequency    | Once per session ()          | Every request               |
-| Revocation   | Invalidate session/token     | Update permissions/policies |
+| Revocation   | Invalidate session/[token](/glossary/)     | Update permissions/policies |
 
 </div>
 
@@ -45,18 +45,18 @@ might authorize a request without authentication (anonymous access).
 
 | Method               | Why It Fails                                     |
 | -------------------- | ------------------------------------------------ |
-| Plaintext            | Immediate compromise on any data breach          |
+| [Plaintext](/glossary/)            | Immediate compromise on any [data breach](/glossary/)          |
 | MD5                  | Fast, 128-bit output, no salt, broken            |
 | SHA-1                | Fast, 160-bit output, collision broken           |
 | SHA-256 without salt | Fast, no salt, vulnerable to rainbow tables      |
-| Base64 encoding      | Not hashing at all, encoding is not encryption  |
-| Custom encryption    | Key management problem shifts the attack surface |
+| Base64 encoding      | Not hashing at all, encoding is not [encryption](/glossary/)  |
+| Custom encryption    | [Key management](/glossary/) problem shifts the attack surface |
 
 </div>
 
 ### How to Store Passwords
 
-Use a dedicated password hashing function with a unique random salt per password:
+Use a dedicated [password hashing](/glossary/) function with a unique random salt per password:
 
 ```python
 ## Argon2id (recommended)
@@ -75,7 +75,7 @@ hash = hashlib.scrypt(b"user_password", salt=os.urandom(16), n=2**14, r=8, p=1, 
 
 ### Password Hash Format
 
-A password hash must contain:
+A password [hash](/glossary/) must contain:
 
 1. **Algorithm identifier**: Which function was used (allows migration)
 2. **Parameters**: Cost factor, memory, parallelism (allows increasing work factor)
@@ -191,7 +191,7 @@ Where $K$ is the shared secret and $T = \lfloor \mathrm{current\_time / 30 \rflo
 </div>
 
 **Limitations**: TOTP codes are phishable. An attacker can proxy the login page and forward the TOTP
-Code to the real service in real time. TOTP is not a replacement for phishing-resistant MFA.
+Code to the real service in real time. TOTP is not a replacement for [phishing](/glossary/)-resistant MFA.
 
 ### FIDO2 / WebAuthn
 
@@ -216,9 +216,9 @@ Key properties:
 
 - **Phishing-resistant**: The authenticator binds to the relying party (origin), so a phishing site
   cannot replay the credential.
-- **Public-key based**: The server stores a public key, not a shared secret. Compromising the server
+- **Public-key based**: The server stores a [public key](/glossary/), not a shared secret. Compromising the server
   does not allow impersonation.
-- **Hardware-bound**: Private key never leaves the authenticator (YubiKey, Touch ID, Windows Hello).
+- **Hardware-bound**: [Private key](/glossary/) never leaves the authenticator (YubiKey, Touch ID, Windows Hello).
 - **Multi-device**: Passkeys (synced WebAuthn credentials) allow cloud-synced FIDO2 credentials.
 
 ### Hardware Security Keys
@@ -242,7 +242,7 @@ Rate limiting, anomaly detection, and do not use it as the sole second factor.
 
 ## OAuth 2.0
 
-OAuth 2.0 (RFC 6749) is an authorization framework that allows applications to obtain limited access
+[OAuth](/glossary/) 2.0 (RFC 6749) is an authorization framework that allows applications to obtain limited access
 to user accounts on HTTP services. It is a delegation protocol, the user authorizes a third-party
 Application to access their resources without sharing their credentials.
 
@@ -663,7 +663,7 @@ Fine-grained decisions (attribute checks within a role).
 | ----------------- | -------------------------------------------- | -------------------------------- |
 | Server-side (web) | HttpOnly, Secure, SameSite cookie            | Lowest risk, JS cannot access   |
 | SPA (browser)     | In-memory only, or HttpOnly cookie           | XSS exfiltrates in-memory tokens |
-| Mobile (native)   | OS keychain (iOS Keychain, Android Keystore) | Malware, jailbroken devices      |
+| Mobile (native)   | OS keychain (iOS Keychain, Android Keystore) | [Malware](/glossary/), jailbroken devices      |
 | Desktop (native)  | OS credential store                          | Similar to mobile                |
 
 </div>
@@ -700,7 +700,7 @@ password checking instead.
 ### Pitfall 3: JWT in localStorage
 
 Storing JWTs in localStorage or sessionStorage makes them accessible to any JavaScript running on
-the page. A single XSS vulnerability exposes the token. Store access tokens in memory (with silent
+the page. A single XSS [vulnerability](/glossary/) exposes the token. Store access tokens in memory (with silent
 Refresh) or in HttpOnly cookies.
 
 ### Pitfall 4: Missing Token Revocation
@@ -771,8 +771,8 @@ graph TD
 **Advantages:**
 
 - Single source of truth for user identity
-- Centralized MFA and password policy enforcement
-- Single sign-on (SSO) across applications
+- Centralized MFA and [password policy](/glossary/) enforcement
+- [Single sign-on (SSO)](/glossary/) across applications
 - Centralized audit trail of authentication events
 
 **Disadvantages:**

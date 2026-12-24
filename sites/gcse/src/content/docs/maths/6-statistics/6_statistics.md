@@ -24,9 +24,9 @@ categories:
 
 Statistics is the science of **analysing data to draw conclusions**. The key insight is that raw data is meaningless without context, you need to summarise it (measures of central tendency and spread), visualise it (charts and graphs), and interpret it (what does this tell us about the population?).
 
-**Why we sample populations:** Testing every member of a population is in most cases impractical. Instead, we take a sample and use statistical methods to infer properties of the whole population. The quality of your inference depends entirely on the quality of your sample, a biased sample leads to biased conclusions.
+**Why we sample populations:** Testing every member of a population is in most cases impractical. Instead, we take a sample and use statistical methods to infer properties of the whole population. The quality of your [inference](/glossary/) depends entirely on the quality of your sample, a biased sample leads to biased conclusions.
 
-**Probability intuition:** Probability measures the likelihood of an event, from 0 (impossible) to 1 (certain). The key rule is that the sum of all possible outcomes must equal 1. Probability is used in real life for risk assessment, insurance, medical testing, and weather forecasting. Understanding probability helps you make better decisions under uncertainty.
+**[Probability](/glossary/) intuition:** Probability measures the likelihood of an event, from 0 (impossible) to 1 (certain). The key rule is that the sum of all possible outcomes must equal 1. Probability is used in real life for risk assessment, insurance, medical testing, and weather forecasting. Understanding probability helps you make better decisions under uncertainty.
 
 ## Statistics
 
@@ -74,7 +74,7 @@ $$
 \mathrm{Boys} = \frac{600}{1000} \times 50 = 30, \qquad \mathrm{Girls} = \frac{400}{1000} \times 50 = 20
 $$
 
-**Worked Example (Higher Tier).** A population of 1200 is divided into three age groups: Under 18
+**Worked Example ([Higher Tier](/glossary/)).** A population of 1200 is divided into three age groups: Under 18
 (300), 18--40 (500), Over 40 (400). A stratified sample of 60 is required.
 
 Under 18: $\frac{300}{1200} \times 60 = 15$.
@@ -104,9 +104,9 @@ Only one school is still biased if you want to draw conclusions about all school
 
 | Measure | Definition                        | When to use                         |
 | ------- | --------------------------------- | ----------------------------------- |
-| Mean    | $\bar{x} = \frac{\sum x}{n}$      | Uses all data; affected by outliers |
-| Median  | Middle value when data is ordered | Not affected by outliers            |
-| Mode    | Most frequent value               | Useful for categorical data         |
+| [Mean](/glossary/)    | $\bar{x} = \frac{\sum x}{n}$      | Uses all data; affected by outliers |
+| [Median](/glossary/)  | Middle value when data is ordered | Not affected by outliers            |
+| [Mode](/glossary/)    | Most frequent value               | Useful for categorical data         |
 
 </div>
 
@@ -136,7 +136,7 @@ $$
 
 <div class="table-wrap">
 
-| Score $x$ | Frequency $f$ | $f \times x$ |
+| Score $x$ | [Frequency](/glossary/) $f$ | $f \times x$ |
 | --------- | ------------- | ------------ |
 | 1         | 4             | 4            |
 | 2         | 7             | 14           |
@@ -237,7 +237,7 @@ For $n$ data values in order:
 
 ### 3.3 Box Plots
 
-A **box plot** displays the minimum, $Q_1$ Median, $Q_3$ And maximum.
+A **box [plot](/glossary/)** displays the minimum, $Q_1$ Median, $Q_3$ And maximum.
 
 **Worked Example.** Data set: $2, 5, 7, 8, 10, 12, 15, 18, 22, 25$.
 
@@ -277,7 +277,7 @@ Since all values are between $-9.125$ and $35.875$ There are no outliers.
 | Chart                | Best for                                  |
 | -------------------- | ----------------------------------------- |
 | Bar chart            | Comparing categories                      |
-| Pie chart            | Showing proportions                       |
+| [Pie chart](/glossary/)            | Showing proportions                       |
 | Pictogram            | Simple visual comparison                  |
 | Scatter graph        | Relationship between two variables        |
 | Histogram            | Continuous data with unequal class widths |
@@ -287,7 +287,7 @@ Since all values are between $-9.125$ and $35.875$ There are no outliers.
 
 ### 4.2 Histograms
 
-In a histogram, the **area** of each bar represents the frequency, not the height.
+In a histogram, the **[area](/glossary/)** of each bar represents the frequency, not the height.
 
 $$
 \mathrm{Frequency density = \frac{\mathrm{frequency}{\mathrm{class width}
@@ -297,7 +297,7 @@ $$
 
 <div class="table-wrap">
 
-| Distance (km)      | Frequency | Class width | Frequency density |
+| Distance (km)      | Frequency | Class width | Frequency [density](/glossary/) |
 | ------------------ | --------- | ----------- | ----------------- |
 | $0 \leq d \lt 10$  | 15        | 10          | 1.5               |
 | $10 \leq d \lt 25$ | 30        | 15          | 2.0               |
@@ -371,7 +371,7 @@ Factor, or by coincidence.
 Strong positive correlation. The line of best fit passes through $(2, 35)$ and $(10, 85)$. Estimate
 the exam score for a student who revised for 7 hours.
 
-Gradient: $m = \frac{85 - 35}{10 - 2} = \frac{50}{8} = 6.25$.
+[Gradient](/glossary/): $m = \frac{85 - 35}{10 - 2} = \frac{50}{8} = 6.25$.
 
 Equation: $y - 35 = 6.25(x - 2)$ So $y = 6.25x + 22.5$.
 
@@ -527,7 +527,7 @@ $P(T \cap C' \mid T \cup C) = \frac{30}{65} = \frac{6}{13}$.
 
 ### 6.1 The Normal Distribution
 
-The **normal distribution** is a bell-shaped curve defined by its mean $\mu$ and standard deviation
+The **normal distribution** is a bell-shaped curve defined by its mean $\mu$ and [standard deviation](/glossary/)
 $\sigma$.
 
 **Key properties:**
@@ -539,7 +539,7 @@ $\sigma$.
 
 ### 6.2 Standard Deviation
 
-The **standard deviation** measures the average distance of data points from the mean.
+The **standard deviation** measures the [average](/glossary/) distance of data points from the mean.
 
 $$
 \sigma = \sqrt{\frac{\sum (x - \bar{x})^2}{n}}
@@ -715,7 +715,7 @@ variables.
 
 | Correlation | Description                                    |
 | ----------- | ---------------------------------------------- |
-| Positive    | As one variable increases, so does the other   |
+| Positive    | As one [variable](/glossary/) increases, so does the other   |
 | Negative    | As one variable increases, the other decreases |
 | None        | No visible linear pattern                      |
 

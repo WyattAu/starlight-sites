@@ -32,7 +32,7 @@ Google and has since become one of the most in-demand roles in tech.
 
 **Core competencies:**
 
-- Service Level Objectives (SLOs) and error budgets
+- [Service](/glossary/) Level Objectives (SLOs) and error budgets
 - Incident management and post-mortems
 - Capacity planning and performance engineering
 - Automation (Infrastructure as Code, CI/CD)
@@ -58,7 +58,7 @@ Platform engineering builds internal developer platforms that abstract infrastru
 
 **Key skills:**
 
-- Kubernetes and container orchestration
+- [Kubernetes](/glossary/) and [container](/glossary/) orchestration
 - Infrastructure as Code (Terraform, Pulumi)
 - Service mesh and API gateway design
 - Developer experience (DX) design
@@ -66,10 +66,10 @@ Platform engineering builds internal developer platforms that abstract infrastru
 
 ### Infrastructure Engineering
 
-Infrastructure engineers design, build, and operate the physical and virtual infrastructure that
+Infrastructure engineers design, [build](/glossary/), and operate the physical and virtual infrastructure that
 Supports applications:
 
-- Network design (data center, WAN, cloud interconnects)
+- [Network](/glossary/) design (data center, WAN, cloud interconnects)
 - Storage systems (SAN, NAS, object storage, databases)
 - Compute platforms (bare metal, VMs, containers)
 - Security infrastructure (firewalls, WAF, IAM, PKI)
@@ -89,9 +89,9 @@ Database engineers specialize in data storage, retrieval, and optimization:
 
 Security engineers protect systems from threats:
 
-- Application security (code review, penetration testing)
+- Application security ([code review](/glossary/), penetration testing)
 - Infrastructure security (network segmentation, hardening, compliance)
-- Cloud security (IAM policies, encryption, audit logging)
+- Cloud security (IAM policies, encryption, audit [logging](/glossary/))
 - Incident response and forensics
 - Security architecture and threat modeling
 
@@ -170,7 +170,7 @@ The STAR method structures your answers:
 **Common behavioral questions:**
 
 - Tell me about a time you dealt with a production incident.
-- Describe a conflict with a colleague and how you resolved it.
+- Describe a [conflict](/glossary/) with a colleague and how you resolved it.
 - Tell me about a time you made a technical decision that turned out to be wrong.
 - Describe a system you designed that you are proud of.
 - Tell me about a time you had to learn a new technology quickly.
@@ -299,7 +299,7 @@ B.S. Computer Science, University (2019)
    competitive offer based on the responsibilities of the role. What is the budget for this
    position?"
 3. **Negotiate the total package.** Salary is one component. Consider equity, signing bonus, annual
-   bonus, relocation, remote work allowance, and vacation.
+   bonus, relocation, [remote](/glossary/) work allowance, and vacation.
 4. **Be willing to walk away.** The best negotiation leverage is having alternatives. Continue
    interviewing until you have multiple offers.
 5. **Get everything in writing.** Verbal promises are not enforceable. Ensure the offer letter
@@ -348,8 +348,8 @@ B.S. Computer Science, University (2019)
 </div>
 
 **Recommendation:** Start in big tech if possible to learn best practices, then move to a startup
-For broader experience, or vice versa. The ideal path depends on your risk tolerance, career goals,
-And life stage.
+For broader experience, or vice versa. The ideal [path](/glossary/) depends on your risk tolerance, career goals,
+And life [stage](/glossary/).
 
 ---
 
@@ -546,7 +546,7 @@ Rates, and shortens your career. Set boundaries, take vacations, and invest in y
 **Junior SRE (0–2 years):**
 
 - Follow established runbooks for incident response
-- Write basic automation scripts (Python, Bash)
+- Write basic automation scripts (Python, [Bash](/glossary/))
 - Participate in on-call rotations with a mentor
 - Learn monitoring tools (Prometheus, Grafana)
 - Write post-mortems with guidance
@@ -579,7 +579,7 @@ Rates, and shortens your career. Set boundaries, take vacations, and invest in y
 **System Design:**
 
 - "Design a URL shortening service that handles 100K RPS with 99.99% availability."
-- "Design a real-time analytics pipeline that processes 1M events per second."
+- "Design a real-time analytics [pipeline](/glossary/) that processes 1M events per second."
 - "Design a key-value store with strong consistency."
 
 **Coding:**
@@ -603,7 +603,7 @@ Rates, and shortens your career. Set boundaries, take vacations, and invest in y
 | -------- | --------------------- | ------------------ | --------------------------------------- |
 | Focus    | CI/CD pipelines       | Reliability        | Developer experience                    |
 | Customer | Operations team       | Product team       | Development team                        |
-| Output   | Deployment automation | SLOs, monitoring   | Internal developer platform             |
+| Output   | [Deployment](/glossary/) automation | SLOs, monitoring   | Internal developer platform             |
 | Metric   | Deployment frequency  | Error budget, MTTR | Developer satisfaction, deployment time |
 | Scope    | Single application    | All services       | All developers                          |
 
@@ -625,7 +625,7 @@ Rates, and shortens your career. Set boundaries, take vacations, and invest in y
 Use this framework for any system design question:
 
 1. **Requirements gathering:** Functional, non-functional, scale, constraints.
-2. **Capacity estimation:** Users, RPS, data volume, storage.
+2. **Capacity estimation:** Users, RPS, data [volume](/glossary/), storage.
 3. **High-level design:** Components, data flow, communication patterns.
 4. **Deep dive 1:** Database selection, schema design, indexing strategy.
 5. **Deep dive 2:** Caching strategy, CDN, cache invalidation.
@@ -742,8 +742,8 @@ The maintenance window."
 - Linux administration
 - Networking (TCP/IP, HTTP, DNS, TLS)
 - Databases (SQL, NoSQL, time-series)
-- Containers (Docker, Kubernetes)
-- CI/CD (GitHub Actions, Jenkins, GitLab CI)
+- Containers ([Docker](/glossary/), Kubernetes)
+- CI/CD ([GitHub Actions](/glossary/), [Jenkins](/glossary/), GitLab CI)
 - Monitoring (Prometheus, Grafana, ELK)
 - Security (TLS, RBAC, firewalls, OWASP)
 - Scripting (Python, Bash, Go)
@@ -853,7 +853,7 @@ it is the right career path and prepare accordingly.
 2. **Incident management:** Lead incident response, write blameless postmortems, drive action items.
 3. **Capacity planning:** Forecast resource needs based on growth trends and seasonal patterns.
 4. **Toil identification and reduction:** Automate repetitive operational tasks.
-5. **Progressive rollouts:** Implement canary deploys, feature flags, and automated rollbacks.
+5. **Progressive rollouts:** Implement canary deploys, [feature flags](/glossary/), and automated rollbacks.
 
 ## Skills Progression Framework
 

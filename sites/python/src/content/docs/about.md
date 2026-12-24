@@ -11,11 +11,11 @@ categories:
 
 ## About Wyatt's Notes, Python
 
-Wyatt's Notes delivers comprehensive study materials for Python programming. These notes cover the language from fundamentals through advanced topics including type hints, async programming, and metaclasses, building practical coding skills for data science, web development, and automation.
+Wyatt's Notes delivers comprehensive study materials for Python programming. These notes cover the language from fundamentals through advanced topics including [type](/glossary/) hints, async programming, and metaclasses, building practical coding skills for data science, web development, and automation.
 
 ### Why Trust These Resources?
 
-These notes are created by **Wyatt**, an educator and content developer with expertise in Python and its ecosystem. Content follows a structured progression from types and control flow through object-oriented design to advanced language features.
+These notes are created by **Wyatt**, an educator and content developer with expertise in Python and its ecosystem. Content follows a structured progression from types and control flow through [object](/glossary/)-oriented design to advanced language features.
 
 Materials emphasise Python's philosophy of readability while teaching the discipline needed for large-scale projects. Every concept includes worked examples and highlights the common mistakes that trip up beginners and intermediate developers alike.
 
@@ -24,9 +24,9 @@ Materials emphasise Python's philosophy of readability while teaching the discip
 - **Fundamentals** covering types, functions, control flow, and error handling
 - **Data structures** including lists, dictionaries, sets, and comprehensions
 - **Object-oriented programming** with classes, decorators, and the data model
-- **Standard library** covering essential modules and patterns
+- **[Standard library](/glossary/)** covering essential modules and patterns
 - **Async programming** with asyncio and concurrent execution
-- **Advanced topics** including type hints, metaclasses, and the GIL
+- **Advanced topics** including [type hints](/glossary/), metaclasses, and the GIL
 
 ### Credentials
 

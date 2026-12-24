@@ -21,7 +21,7 @@ categories:
 
 ## Irish LC Computer Science
 
-Leaving Certificate Computer Science covers hardware, programming, databases, networking, and
+[Leaving Certificate](/glossary/) Computer Science covers [hardware](/glossary/), [programming](/glossary/), [databases](/glossary/), networking, and
 computational thinking. The course combines theoretical computer science with practical software
 development skills.
 
@@ -53,14 +53,14 @@ Network topologies, protocols, cybersecurity, encryption, and data privacy.
 
 ### Computational Thinking
 
-Problem decomposition, pattern recognition, abstraction, algorithm complexity, and AI fundamentals.
+Problem decomposition, pattern recognition, [abstraction](/glossary/), algorithm complexity, and AI fundamentals.
 
 → **[Full notes](/computer-science/5-algorithms/algorithms/)**
 
 ## Study Tips
 
-Practise coding regularly, the coursework project requires strong programming skills. Understand
-algorithms at the trace-table level. For theory, focus on being able to explain concepts precisely
+Practise coding regularly, the [coursework](/glossary/) [project](/glossary/) requires strong programming skills. Understand
+[algorithms](/glossary/) at the trace-table level. For theory, focus on being able to explain concepts precisely
 and precisely.
 
 ## Exam Information

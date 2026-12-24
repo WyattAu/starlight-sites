@@ -60,13 +60,13 @@ _If you get this wrong, revise:_ Sections 2.4 and 3.1 (Analyticity and Cauchy-Ri
 
 ### Problem 3
 
-Verify that $f(z) = \frac{1}{z^2 + 1}$ satisfies the Cauchy-Riemann equations on its domain and Find
+Verify that $f(z) = \frac{1}{z^2 + 1}$ satisfies the Cauchy-Riemann equations on its [domain](/glossary/) and Find
 $f'(z)$.
 
 <details>
 <summary>Solution</summary>
 
-$f(z) = 1/(z^2 + 1)$ is a rational function with denominator non-zero away from $\pm i$ So $f$ Is
+$f(z) = 1/(z^2 + 1)$ is a rational [function](/glossary/) with denominator non-zero away from $\pm i$ So $f$ Is
 analytic on $\mathbb{C} \setminus {i, -i}$.
 
 By the quotient rule: $f'(z) = \frac{-2z}{(z^2 + 1)^2}$.
@@ -109,7 +109,7 @@ $z = 1$ to $z = -1$.
 <details>
 <summary>Solution</summary>
 
-Since $z^2 + 2z$ is entire, the integral is path-independent. Let $F(z) = z^3/3 + z^2$.
+Since $z^2 + 2z$ is entire, the [integral](/glossary/) is path-independent. Let $F(z) = z^3/3 + z^2$.
 
 $\int_\gamma (z^2 + 2z)\, dz = F(-1) - F(1) = \frac{2}{3} - \frac{4}{3} = -\frac{2}{3}$.
 
@@ -119,7 +119,7 @@ _If you get this wrong, revise:_ Sections 4.5 and 4.7 (Contour Integrals).
 
 ### Problem 6
 
-Use the ML inequality to bound $\left|\int_\gamma \frac{e^z}{z - 2}\, dz\right|$ where $\gamma$ Is
+Use the ML [inequality](/glossary/) to bound $\left|\int_\gamma \frac{e^z}{z - 2}\, dz\right|$ where $\gamma$ Is
 the circle $|z| = 1$.
 
 <details>
@@ -220,8 +220,8 @@ _If you get this wrong, revise:_ Section 9.2 (Rational Function Integrals).
 
 ### Problem 11
 
-Find the Taylor series of $f(z) = \frac{z}{z^2 + 4}$ centered at $z_0 = 0$ and state the radius Of
-convergence.
+Find the [Taylor series](/glossary/) of $f(z) = \frac{z}{z^2 + 4}$ centered at $z_0 = 0$ and state the radius Of
+[convergence](/glossary/).
 
 <details>
 <summary>Solution</summary>
@@ -232,7 +232,7 @@ $\frac{z}{z^2 + 4} = \frac{z}{4} \cdot \frac{1}{1 + z^2/4} = \frac{z}{4}\sum_{n=
 For $|z| \lt 2$. Radius of convergence: distance from $0$ to nearest singularity ($\pm 2i$), which
 is $2$.
 
-_If you get this wrong, revise:_ Section 7.1 (Taylor Series).
+_If you get this wrong, revise:_ Section 7.1 (Taylor [Series](/glossary/)).
 
 </details>
 
@@ -458,7 +458,7 @@ Complex analysis is the study of functions that respect the geometry of the comp
 - **Confusing complex conjugate and complex inverse.** $\bar{z} = a - bi$;
   $z^{-1} = \bar{z}/|z|^2 = (a - bi)/(a^2 + b^2)$. **Fix:** The conjugate is NOT the inverse; the
   inverse involves division by $|z|^2$.
-- **Wrong branch of the logarithm.** $\log z = \ln|z| + i(\arg z + 2k\pi)$ is multi-valued; the
+- **Wrong branch of the [logarithm](/glossary/).** $\log z = \ln|z| + i(\arg z + 2k\pi)$ is multi-valued; the
   principal branch restricts $\arg z \in (-\pi, \pi]$. **Fix:** Always specify the branch when
   working with complex logarithms and powers.
 - **Cauchy's theorem conditions.** The function must be analytic on and inside the contour. **Fix:**

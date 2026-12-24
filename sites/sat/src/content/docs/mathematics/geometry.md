@@ -16,15 +16,15 @@ description: "Study notes for Geometry with worked examples, practice problems, 
 
 ## Geometry
 
-SAT mathematics study notes - Geometry
+SAT mathematics study notes - [Geometry](/glossary/)
 
 ## Key Concepts
 
-- **Area Formulas**: triangle = ½bh, rectangle = lw, circle = πr², trapezoid = ½(b₁+b₂)h
-- **Volume Formulas**: rectangular prism = lwh, cylinder = πr²h, sphere = ⁴⁄₃πr³
-- **Pythagorean Theorem**: a² + b² = c² for right triangles. Special triples: 3-4-5, 5-12-13, 8-15-17.
+- **[Area](/glossary/) Formulas**: triangle = ½bh, rectangle = lw, [circle](/glossary/) = πr², trapezoid = ½(b₁+b₂)h
+- **[Volume](/glossary/) Formulas**: rectangular prism = lwh, cylinder = πr²h, sphere = ⁴⁄₃πr³
+- **[Pythagorean Theorem](/glossary/)**: a² + b² = c² for right triangles. Special triples: 3-4-5, 5-12-13, 8-15-17.
 - **Angle Relationships**: vertical angles are equal, supplementary angles sum to 180°, complementary angles sum to 90°.
-- **Coordinate Geometry**: distance formula = √((x₂-x₁)² + (y₂-y₁)²), midpoint = ((x₁+x₂)/2, (y₁+y₂)/2)
+- **[Coordinate Geometry](/glossary/)**: distance formula = √((x₂-x₁)² + (y₂-y₁)²), midpoint = ((x₁+x₂)/2, (y₁+y₂)/2)
 - **Similar Triangles**: proportional sides, equal angles. Scale factor k means area scales by k².
 - **Circle Theorems**: inscribed angle = ½ × central angle; tangent ⊥ radius.
 
@@ -135,7 +135,7 @@ Geometry is the language of shapes and space. Angles are the conversation betwee
 ## Cross-References
 
 - [Algebra](/mathematics/algebra/) -- Coordinate geometry combines algebraic equations with geometric shapes to solve problems involving lines and circles.
-- [Data Analysis](/mathematics/data-analysis/) -- Area and volume calculations appear in data interpretation questions involving real-world contexts.
+- [Data Analysis](/mathematics/data-analysis/) -- Area and volume calculations appear in [data interpretation](/glossary/) questions involving real-world contexts.
 - [Reading Comprehension](/reading/comprehension/) -- Visual information in passages such as maps and diagrams requires geometric reasoning.
 
 ## Related in this track

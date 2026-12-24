@@ -25,9 +25,9 @@ $$
 f(z) = \sum_{n=0}^{\infty} \frac{f^{(n)}(z_0)}{n!}(z - z_0)^n
 $$
 
-And the series converges uniformly on compact subsets of $|z - z_0| \lt R$.
+And the [series](/glossary/) converges uniformly on compact subsets of $|z - z_0| \lt R$.
 
-_Proof._ For $|z - z_0| \lt r \lt R$ Apply Cauchy's integral formula on $|\zeta - z_0| = r$:
+_Proof._ For $|z - z_0| \lt r \lt R$ Apply Cauchy's [integral](/glossary/) formula on $|\zeta - z_0| = r$:
 
 $f(z) = \frac{1}{2\pi i}\int_{|\zeta - z_0| = r} \frac{f(\zeta)}{\zeta - z}\, d\zeta$
 
@@ -36,9 +36,9 @@ $\frac{1}{\zeta - z} = \frac{1}{(\zeta - z_0) - (z - z_0)} = \frac{1}{\zeta - z_
 $= \sum_{n=0}^{\infty} \frac{(z - z_0)^n}{(\zeta - z_0)^{n+1}}$ (geometric series, convergent since
 $|z - z_0|/|\zeta - z_0| \lt 1$).
 
-Substituting and integrating term by term gives the Taylor series. $\blacksquare$
+Substituting and integrating term by term gives the [Taylor series](/glossary/). $\blacksquare$
 
-_Remark._ The radius of convergence $R$ is the distance from $z_0$ to the nearest singularity of
+_Remark._ The radius of [convergence](/glossary/) $R$ is the distance from $z_0$ to the nearest singularity of
 $f$.
 
 ### 7.2 Common Taylor Series
@@ -111,7 +111,7 @@ Part** is $\sum_{n=0}^{\infty} a_n(z - z_0)^n$ (non-negative powers).
 
 ### 7.5 Classification of Laurent Series
 
-The Laurent series expansion depends on the annulus of convergence. A function may have different
+The Laurent series expansion depends on the annulus of convergence. A [function](/glossary/) may have different
 Laurent expansions in different annuli.
 
 **Proposition 7.3.** The Laurent series expansion of $f$ in an annulus is unique.
@@ -186,13 +186,13 @@ $\blacksquare$
 
 ## Intuition
 
-Every analytic function can be expanded as a power series, like a polynomial of infinite degree. This is possible because analyticity is so restrictive that the function is completely determined by its behavior at a single point. Taylor series capture the function near a point of analyticity. Laurent series extend this to functions with singularities, adding negative powers that encode the residue. The residue is like a local fingerprint of the singularity: it measures how much the function winds around that point, connecting local algebraic data to global topological information about contours.
+Every analytic function can be expanded as a power series, like a [polynomial](/glossary/) of infinite degree. This is possible because analyticity is so restrictive that the function is completely determined by its behavior at a single point. Taylor series capture the function near a point of analyticity. Laurent series extend this to functions with singularities, adding negative powers that encode the residue. The residue is like a local fingerprint of the singularity: it measures how much the function winds around that point, connecting local algebraic data to global topological information about contours.
 
 ## Cross-References
 
 - **[Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)**: The integral formula provides the coefficients for Taylor and Laurent series expansions.
 - **[Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/)**: Laurent series reveal the structure of singularities and enable residue computation.
-- **[Analytic Continuation](/6-complex-analysis/analytic-continuation/)**: Laurent series can extend functions beyond their original domain through analytic continuation.
+- **[Analytic Continuation](/6-complex-analysis/analytic-continuation/)**: Laurent series can extend functions beyond their original [domain](/glossary/) through analytic continuation.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)

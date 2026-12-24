@@ -21,7 +21,7 @@ categories:
 
 ## Exception Safety Guarantees
 
-The exception safety taxonomy, formalized by Abrahams (2001) and referenced in the C++ Standard
+The [exception](/glossary/) safety taxonomy, formalized by Abrahams (2001) and referenced in the C++ Standard
 Library requirements, classifies every operation into four levels [N4950 §16.4.6.3].
 
 ## 2.1 No-Throw Guarantee (Strongest)
@@ -132,15 +132,15 @@ int main() {
 ```
 
 When `std::vector::push_back` is `noexcept`Callers can make stronger guarantees about their own
-Exception safety. If `push_back` throws, any function calling it can only provide the basic
+Exception safety. If `push_back` throws, any [function](/glossary/) calling it can only provide the basic
 Guarantee at best. The conditional `noexcept` mechanism propagates this information through the type
-System, enabling the compiler to generate tighter code for non-throwing paths (no unwinding tables
+System, enabling the [compiler](/glossary/) to generate tighter code for non-throwing paths (no unwinding tables
 Needed).
 
 ### Destructors and `noexcept`
 
-Destructors are implicitly `noexcept` in C++11 and later [N4950 §14.7.5.2]. If a destructor attempts
-to throw, `std::terminate` is called immediately. This is non-negotiable: during stack unwinding, if
+Destructors are implicitly `noexcept` in C++11 and later [N4950 §14.7.5.2]. If a [destructor](/glossary/) attempts
+to throw, `std::terminate` is called immediately. This is non-negotiable: during [stack](/glossary/) unwinding, if
 A second exception propagates while a first is already active, the runtime calls `std::terminate`
 There is no way to catch both.
 
@@ -331,13 +331,13 @@ Operation is automatically strong.
 
 ## 2.3 Basic Guarantee
 
-The operation **does not leak resources** and leaves every object in a **valid state**, but the
+The operation **does not leak resources** and leaves every [object](/glossary/) in a **valid state**, but the
 State may be unspecified (different from the original state). This is the minimum acceptable
 Guarantee for any operation [N4950 §16.4.6.3].
 
 ### RAII as the Foundation of the Basic Guarantee
 
-RAII (Resource Acquisition Is Initialization) is the mechanism that makes the basic guarantee
+[RAII (Resource Acquisition Is Initialization)](/glossary/) is the mechanism that makes the basic guarantee
 Possible. When an exception unwinds the stack, every local object"s destructor runs, releasing its
 Resource. Without RAII, the basic guarantee is extremely difficult to achieve manually:
 
@@ -390,7 +390,7 @@ int main() {
 
 ### Class Invariants After Basic Guarantee
 
-"Valid state" means all class invariants hold. This does not mean the state is predictable or useful
+"Valid state" means all [class](/glossary/) invariants hold. This does not mean the state is predictable or useful
 - only that you can call `begin()`, `end()`, `size()` and the destructor without causing undefined
 Behavior:
 
@@ -503,8 +503,8 @@ is a non-exhaustive mapping of commonly used operations:
 | `std::sort`                   | Basic     | In-place partition; mid-sort throw leaves valid but scrambled state   |
 | `std::make_shared`            | Strong    | Allocation succeeds before construction begins                        |
 | `std::make_unique`            | Strong    | Allocation precedes construction; exception frees memory              |
-| `std::vector::resize(n, val)` | Basic     | If copy of `val` throws mid-resize, vector is valid but partial       |
-| `std::vector::swap`           | No-throw  | O(1) pointer swap                                                     |
+| `std::vector::resize(n, val)` | Basic     | If copy of `val` throws mid-resize, [vector](/glossary/) is valid but partial       |
+| `std::vector::swap`           | No-throw  | O(1) [pointer](/glossary/) swap                                                     |
 
 </div>
 
@@ -515,7 +515,7 @@ Element is allocated in its own node, if construction throws, the node is freed 
 Untouched. But `std::unordered_map` must maintain its hash table, and if a rehash is triggered
 during insertion, the table must be rebuilt. If rehash allocation fails after some nodes have been
 Re-linked, the container is valid (no leaks, no dangling pointers) but elements may have been moved
-to a new bucket array that was only partially constructed.
+to a new bucket [array](/glossary/) that was only partially constructed.
 
 ## Intuition
 

@@ -83,7 +83,7 @@ For quasi-monochromatic light, the visibility of interference fringes equals $|\
 
 ### 8.4 First-Order Coherence and the Wiener-Khinchin Theorem
 
-The **Wiener-Khinchin theorem** relates the power spectral density $S(\omega)$ of a stationary random process to the autocorrelation function via Fourier transform:
+The **Wiener-Khinchin theorem** relates the [power](/glossary/) spectral density $S(\omega)$ of a stationary random process to the autocorrelation function via Fourier transform:
 
 $$
 \Gamma_{11}(\tau) = \int_{-\infty}^{\infty} S(\omega) e^{-i\omega\tau} d\omega
@@ -109,7 +109,7 @@ $$
 g^{(2)}(\tau) = \frac{\langle I(t) I(t+\tau) \rangle}{\langle I(t) \rangle^2}
 $$
 
-- **Thermal light** (chaotic): $g^{(2)}(0) = 2$, exhibiting **photon bunching**.
+- **Thermal light** (chaotic): $g^{(2)}(0) = 2$, exhibiting **[photon](/glossary/) bunching**.
 - **Coherent light** (laser): $g^{(2)}(\tau) = 1$ for all $\tau$.
 - **Antibunched light** (single-photon source): $g^{(2)}(0) < 1$.
 

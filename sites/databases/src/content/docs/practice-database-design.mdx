@@ -8,7 +8,7 @@ sidebar_position: 50
 
 ## Database Design Practice
 
-15 practice questions covering normalization, ER modeling, SQL queries, indexing, transactions, ACID properties, and query optimization.
+15 practice questions covering [normalization](/glossary/), ER modeling, SQL queries, indexing, transactions, [ACID properties](/glossary/), and [query optimization](/glossary/).
 
 ---
 
@@ -23,13 +23,13 @@ sidebar_position: 50
 
 **Correct Answer:** (C)
 
-**Explanation:** The candidate key is A (since A+ = \{A, B, C\}). The dependency B -> C is a transitive dependency (A -> B -> C) where B is not a superkey. This violates 3NF, which prohibits transitive dependencies of non-prime attributes on candidate keys. R is in 2NF because there are no partial dependencies (the only candidate key is a single attribute).
+**Explanation:** The [candidate key](/glossary/) is A (since A+ = \{A, B, C\}). The dependency B -> C is a [transitive dependency](/glossary/) (A -> B -> C) where B is not a superkey. This violates 3NF, which prohibits transitive dependencies of non-prime attributes on candidate keys. R is in 2NF because there are no partial dependencies (the only candidate key is a single [attribute](/glossary/)).
 
 ---
 
 **Question 2.** A relation is in BCNF if and only if:
 
-(A) Every non-trivial functional dependency X -> Y has X as a superkey
+(A) Every non-trivial [functional dependency](/glossary/) X -> Y has X as a superkey
 (B) All attributes are atomic and there are no repeating groups
 (C) There are no transitive dependencies of non-prime attributes on candidate keys
 (D) Every determinant is a candidate key and no partial dependencies exist
@@ -55,23 +55,23 @@ sidebar_position: 50
 
 ### ER Modeling
 
-**Question 4.** In an ER diagram, a many-to-many relationship between Student and Course is best resolved by:
+**Question 4.** In an ER diagram, a many-to-many [relationship](/glossary/) between Student and Course is best resolved by:
 
-(A) Adding a foreign key in the Student table
+(A) Adding a [foreign key](/glossary/) in the Student table
 (B) Adding a foreign key in the Course table
-(C) Creating an associative entity (junction table) with foreign keys to both
+(C) Creating an associative [entity](/glossary/) (junction table) with foreign keys to both
 (D) Merging the two entities into one
 
 **Correct Answer:** (C)
 
-**Explanation:** A many-to-many relationship cannot be directly implemented in a relational schema. The standard resolution is to create an associative entity (also called a junction or bridge table) containing the primary keys of both entities as foreign keys, optionally plus relationship attributes. Options (A) and (B) only work for one-to-many relationships.
+**Explanation:** A many-to-many relationship cannot be directly implemented in a relational [schema](/glossary/). The standard resolution is to create an associative entity (also called a junction or bridge table) containing the primary keys of both entities as foreign keys, optionally plus relationship attributes. Options (A) and (B) only work for one-to-many relationships.
 
 ---
 
 **Question 5.** A weak entity in an ER model:
 
 (A) Can exist independently of any other entity
-(B) Has a primary key that is partially or wholly derived from an identifying owner entity
+(B) Has a [primary key](/glossary/) that is partially or wholly derived from an identifying owner entity
 (C) Always has a composite primary key
 (D) Cannot participate in relationships
 
@@ -85,8 +85,8 @@ sidebar_position: 50
 
 **Question 6.** Given tables Employees(eid, name, did, salary) and Departments(did, dname), which query returns departments where the average salary exceeds 60000?
 
-(A) SELECT did FROM Employees WHERE AVG(salary) > 60000 GROUP BY did
-(B) SELECT did FROM Employees GROUP BY did HAVING AVG(salary) > 60000
+(A) SELECT did FROM Employees WHERE AVG(salary) > 60000 [GROUP BY](/glossary/) did
+(B) SELECT did FROM Employees GROUP BY did [HAVING](/glossary/) AVG(salary) > 60000
 (C) SELECT did FROM Employees GROUP BY did WHERE AVG(salary) > 60000
 (D) SELECT did, AVG(salary) FROM Employees HAVING AVG(salary) > 60000
 
@@ -96,7 +96,7 @@ sidebar_position: 50
 
 ---
 
-**Question 7.** What is the result of a LEFT JOIN between table A and table B on a foreign key, when some rows in A have no match in B?
+**Question 7.** What is the result of a LEFT [JOIN](/glossary/) between table A and table B on a foreign key, when some rows in A have no match in B?
 
 (A) Only matching rows from both tables are returned
 (B) All rows from A are returned; non-matching B columns contain NULL
@@ -111,7 +111,7 @@ sidebar_position: 50
 
 ### Indexing
 
-**Question 8.** A B+ tree index on a column with 1,000,000 distinct values will have approximately how many levels if each node can hold 100 keys?
+**Question 8.** A B+ tree [index](/glossary/) on a column with 1,000,000 distinct values will have approximately how many levels if each node can hold 100 keys?
 
 (A) 2
 (B) 3
@@ -127,41 +127,41 @@ sidebar_position: 50
 **Question 9.** Which index is most appropriate for a column used primarily in equality comparisons?
 
 (A) B+ tree index
-(B) Hash index
-(C) Bitmap index
+(B) [Hash index](/glossary/)
+(C) [Bitmap index](/glossary/)
 (D) GiST index
 
 **Correct Answer:** (B)
 
-**Explanation:** Hash indexes provide O(1) average-case lookup for equality conditions (=, IN) by mapping keys to hash buckets. They cannot support range queries (`>, <, BETWEEN`) because hash values do not preserve ordering. B+ tree indexes are better for range queries. Bitmap indexes are optimal for low-cardinality columns with Boolean operations.
+**Explanation:** Hash indexes provide O(1) average-case lookup for equality conditions (=, IN) by mapping keys to hash buckets. They cannot support range queries (`>, <, BETWEEN`) because hash values do not preserve ordering. B+ tree indexes are better for range queries. Bitmap indexes are optimal for low-[cardinality](/glossary/) columns with Boolean operations.
 
 ---
 
 ### Transactions and ACID
 
-**Question 10.** The ACID property that ensures a transaction's effects are visible to all subsequent transactions only after the transaction commits is:
+**Question 10.** The ACID property that ensures a [transaction](/glossary/)'s effects are visible to all subsequent transactions only after the transaction commits is:
 
-(A) Atomicity
-(B) Consistency
-(C) Isolation
-(D) Durability
+(A) [Atomicity](/glossary/)
+(B) [Consistency](/glossary/)
+(C) [Isolation](/glossary/)
+(D) [Durability](/glossary/)
 
 **Correct Answer:** (D)
 
-**Explanation:** Durability guarantees that once a transaction commits, its effects are permanently recorded in the database and survive system failures (in standard practice enforced via write-ahead logging). Atomicity ensures all-or-nothing execution. Consistency ensures the database moves from one valid state to another. Isolation ensures concurrent transactions do not interfere with each other.
+**Explanation:** Durability guarantees that once a transaction commits, its effects are permanently recorded in the [database](/glossary/) and survive system failures (in standard practice enforced via write-ahead logging). Atomicity ensures all-or-nothing execution. Consistency ensures the database moves from one valid state to another. Isolation ensures concurrent transactions do not interfere with each other.
 
 ---
 
-**Question 11.** Under the READ COMMITTED isolation level, which anomaly can still occur?
+**Question 11.** Under the [READ COMMITTED](/glossary/) isolation level, which anomaly can still occur?
 
-(A) Dirty read
-(B) Non-repeatable read
+(A) [Dirty read](/glossary/)
+(B) [Non-repeatable read](/glossary/)
 (C) Lost update
 (D) All of the above
 
 **Correct Answer:** (B)
 
-**Explanation:** READ COMMITTED prevents dirty reads by only reading committed data, but it does not prevent non-repeatable reads. Between two reads within the same transaction, another transaction may modify and commit the same row, yielding different results. Dirty reads require READ UNCOMMITTED. Preventing non-repeatable reads requires REPEATABLE READ. Preventing phantom reads requires SERIALIZABLE.
+**Explanation:** READ COMMITTED prevents dirty reads by only reading committed data, but it does not prevent non-repeatable reads. Between two reads within the same transaction, another transaction may modify and commit the same row, yielding different results. Dirty reads require [READ UNCOMMITTED](/glossary/). Preventing non-repeatable reads requires [REPEATABLE READ](/glossary/). Preventing phantom reads requires [SERIALIZABLE](/glossary/).
 
 ---
 

@@ -30,7 +30,7 @@ Pattern recognition. This maps a input set of data to be classfied to a output s
 this will result in a discrete probability distribution that shows how probable each classes Are to
 be correct when predicting the labels on the input. When there are only $2$ classes they are Denoted
 as $y \in {0,1}, y \in{-1,+1}$ And given the name binary classification. An example of Classification
-would be determining the car model from an image.
+would be determining the car model from an [image](/glossary/).
 
 ### Design Matrix
 
@@ -206,7 +206,7 @@ statistical convenience.
 3. Focusing only on content knowledge without developing exam technique and question-answering
    skills.
 
-4. Not making connections between different topics within the subject to build a coherent
+4. Not making connections between different topics within the subject to [build](/glossary/) a coherent
    understanding.
 
 ## Summary

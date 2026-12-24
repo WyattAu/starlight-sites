@@ -15,7 +15,7 @@ Wyatt's Notes offers comprehensive study materials for the UK General Certificat
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with detailed knowledge of GCSE specifications across major exam boards (AQA, OCR, Edexcel, WJEC). Content maps directly to the current curriculum requirements, covering both Foundation and Higher tier content where applicable.
+These notes are developed by **Wyatt**, an educator and content creator with detailed knowledge of GCSE specifications across major exam boards (AQA, OCR, Edexcel, WJEC). Content maps directly to the current curriculum requirements, covering both Foundation and [Higher tier](/glossary/) content where applicable.
 
 Materials are designed to build solid fundamentals while preparing students for the specific assessment formats used in GCSE examinations. The emphasis on worked examples and common misconceptions reflects analysis of examiner reports and student performance data.
 

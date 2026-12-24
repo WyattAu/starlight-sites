@@ -13,7 +13,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-The Language Server Protocol is a universal translator between code editors and language intelligence tools. Rather than each editor reimplementing code completion, diagnostics, and refactoring for every language, LSP provides a standard interface where one server can serve many editors. Clangd acts as this server for C++, using the same Clang compiler frontend that builds your code, ensuring that editor suggestions are always consistent with what the compiler accepts. The compilation database bridges the gap between what the editor sees and how the compiler actually builds each file.
+The Language Server Protocol is a universal translator between code editors and language intelligence tools. Rather than each editor reimplementing code completion, diagnostics, and refactoring for every language, LSP provides a standard [interface](/glossary/) where one server can serve many editors. Clangd acts as this server for C++, using the same Clang [compiler](/glossary/) frontend that builds your code, ensuring that editor suggestions are always consistent with what the compiler accepts. The compilation database bridges the gap between what the editor sees and how the compiler actually builds each file.
 
 **Language Server Protocol (LSP)** decouples the specific IDE (VS Code, Neovim, Emacs) from the
 Language intelligence logic.
@@ -21,13 +21,13 @@ Language intelligence logic.
 **clangd** is a LSP implementation for C++. Built on top of the Clang C++ frontend, it provides code
 Completion, compile errors, go-to-definition, and refactoring tools with the exact same precision as
 the Clang compiler itself. Unlike heuristic-based engines (like legacy tag parsers), clangd parses
-the Abstract Syntax Tree (AST), ensuring that if the code compiles, the editor understands it
+the Abstract [Syntax](/glossary/) [Tree](/glossary/) (AST), ensuring that if the code compiles, the editor understands it
 Correctly.
 
 ## 1. LSP Architecture
 
 The Language Server Protocol defines a JSON-RPC communication protocol between the editor (the
-Client) and the language intelligence process (the server). The key lifecycle phases are:
+Client) and the language intelligence [process](/glossary/) (the server). The key lifecycle phases are:
 
 ### 1.1 Initialization
 
@@ -150,7 +150,7 @@ PATH.
  <TabItem label="Linux">
 
 **Debian/Ubuntu:** Use the LLVM apt repositories to get the latest version, as the default
-Repository often lags years behind.
+[Repository](/glossary/) often lags years behind.
 
 ```bash
 bash -c "$(wget -O - https://apt.llvm.org/llvm.sh)"
@@ -234,7 +234,7 @@ InlayHints:
 When multiple configuration files exist, clangd merges them with the following precedence (highest
 to lowest):
 
-1. Command-line arguments (`clangd --compile-commands-dir=...`)
+1. [Command](/glossary/)-line arguments (`clangd --compile-commands-dir=...`)
 2. `.clangd` in the project root (found via `.git` or parent directory)
 3. User config (`~/.config/clangd/config.yaml` on Linux, `~/Library/Preferences/clangd/config.yaml`
    on macOS)
@@ -329,7 +329,7 @@ header.
 Clangd's code completion is AST-based, not text-based. When you type a partial identifier, clangd:
 
 1. Parses the current file up to the cursor position.
-2. Resolves the scope chain (namespaces, classes, function bodies).
+2. Resolves the [scope](/glossary/) chain (namespaces, classes, [function](/glossary/) bodies).
 3. Filters visible declarations that match the partial identifier.
 4. Ranks results by relevance (scope proximity, type compatibility, usage frequency).
 
@@ -341,16 +341,16 @@ Clangd supports the following completion kinds (per the LSP specification):
 
 | Kind            | Icon | Example                            |
 | :-------------- | :--- | :--------------------------------- |
-| Variable        | `v`  | `int x = 42;`                      |
+| [Variable](/glossary/)        | `v`  | `int x = 42;`                      |
 | Function        | `f`  | `void foo();`                      |
-| Class/Struct    | `c`  | `class Widget {};`                 |
-| Enum            | `e`  | `enum Color { Red, Green, Blue };` |
-| Enum Constant   | `E`  | `Color::Red`                       |
-| Namespace       | `N`  | `namespace math {}`                |
+| [Class](/glossary/)/Struct    | `c`  | `class Widget {};`                 |
+| [Enum](/glossary/)            | `e`  | `enum Color { Red, Green, Blue };` |
+| Enum [Constant](/glossary/)   | `E`  | `Color::Red`                       |
+| [Namespace](/glossary/)       | `N`  | `namespace math {}`                |
 | Macro           | `m`  | `#define MAX_SIZE 1024`            |
 | Constructor     | `C`  | `Widget(int x);`                   |
 | Member Function | `m`  | `void foo() const;`                |
-| Type Parameter  | `t`  | `template&lt;typename T&gt;`       |
+| Type [Parameter](/glossary/)  | `t`  | `template&lt;typename T&gt;`       |
 
 </div>
 
@@ -366,12 +366,12 @@ std::vector<int> v(|/*count*/|, |/*value*/|);
 
 ## 7. Go-to-Definition Implementation
 
-Go-to-definition requires clangd to resolve a symbol reference to its declaration. The algorithm:
+Go-to-definition requires clangd to resolve a symbol reference to its declaration. The [algorithm](/glossary/):
 
 1. Locate the AST node under the cursor (a `DeclRefExpr, MemberExpr, TypeLoc`. Etc.).
 2. Walk the AST to find the referenced `NamedDecl`.
 3. If the `NamedDecl` is a `UsingDecl` or `UsingShadowDecl`Resolve to the underlying declaration.
-4. Return the source location of the declaration.
+4. [Return](/glossary/) the source location of the declaration.
 
 ### Background Indexing
 
@@ -421,7 +421,7 @@ Autocomplete lists. This ensures the analysis environment matches the build envi
 
 ## 10. Compilation Database Deep Dive
 
-The `compile_commands.json` file is an array of JSON objects, each describing how a single source
+The `compile_commands.json` file is an [array](/glossary/) of JSON objects, each describing how a single source
 File is compiled. Understanding its structure is essential for debugging LSP issues:
 
 ```json
@@ -450,7 +450,7 @@ File is compiled. Understanding its structure is essential for debugging LSP iss
 | `directory` | The working directory in which the compilation command was invoked  |
 | `command`   | The full compilation command (compiler path, flags, source, output) |
 | `file`      | The source file path (relative to `directory` or absolute)          |
-| `output`    | The output file (object file) path                                  |
+| `output`    | The output file ([object](/glossary/) file) path                                  |
 
 </div>
 
@@ -590,7 +590,7 @@ Rename is implemented as a combination of find-references and text replacement. 
 References and generates workspace edits. Limitations:
 
 - Macros are not renamed (the preprocessor is not fully modeled in the index).
-- String literals containing the symbol name are not renamed.
+- [String](/glossary/) literals containing the symbol name are not renamed.
 - Comments are not updated.
 
 ## 13. Cross-Compilation Configuration
@@ -703,7 +703,7 @@ Extension settings:
 \}
 ```
 
-In Neovim, use the `code_action` LSP method to apply fixes:
+In Neovim, use the `code_action` LSP [method](/glossary/) to apply fixes:
 
 ```lua
 vim.keymap.set('n', '<leader>ca', function()

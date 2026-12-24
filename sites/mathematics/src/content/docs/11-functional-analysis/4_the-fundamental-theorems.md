@@ -19,8 +19,8 @@ Infinite-dimensional analysis fails in ways finite-dimensional analysis does
 not. A linear functional on every finite-dimensional space is automatically
 continuous; on an infinite-dimensional normed space it need not be. A linear
 operator between finite-dimensional spaces is automatically bounded, and on
-infinite-dimensional ones it need not be. Compactness, closedness and
-continuity come apart in ways that have no finite-dimensional analogue.
+infinite-dimensional ones it need not be. [Compactness](/glossary/), closedness and
+[continuity](/glossary/) come apart in ways that have no finite-dimensional analogue.
 
 The four theorems in this section are the repairs. Each one says that a
 plausible pathology cannot occur, provided the spaces are **complete**:
@@ -38,7 +38,7 @@ else.
 
 ## Intuition
 
-The shared idea is this. Completeness means a convergent Cauchy sequence lands
+The shared idea is this. Completeness means a convergent [Cauchy sequence](/glossary/) lands
 somewhere in the space. Baire's theorem turns that single property into: *a
 complete space cannot be a countable union of thin sets.* Once you have that,
 the three Baire-based theorems below all follow from the same three moves --
@@ -62,7 +62,7 @@ in itself. Equivalently, if ${F_n}_{n \geq 1}$ are closed subsets of a
 complete metric space and their interiors are dense, then
 $\bigcap_n F_n$ is dense -- and in particular nonempty.
 
-*Proof.* Let $(x_n)$ be a Cauchy sequence and suppose all $F_n$ are closed with
+*Proof.* Let $(x_n)$ be a Cauchy [sequence](/glossary/) and suppose all $F_n$ are closed with
 dense interior. Define
 
 $$
@@ -91,7 +91,7 @@ mapping theorem. This is why "Banach" appears in every hypothesis below.
 
 ## 4.2 Hahn-Banach
 
-**Theorem 4.2 (Hahn-Banach, analytic form).** Let $X$ be a real vector space and
+**Theorem 4.2 (Hahn-Banach, analytic form).** Let $X$ be a real [vector space](/glossary/) and
 $p : X \to \mathbb{R}$ sublinear, meaning $p(x+y) \leq p(x) + p(y)$ and
 $p(tx) = tp(x)$ for $t \geq 0$. Let $M \leq X$ be a subspace and
 $f : M \to \mathbb{R}$ linear with $f(m) \leq p(m)$ for all $m \in M$. Then there
@@ -110,7 +110,7 @@ $$
 \lambda < 0:\quad \alpha \geq \frac{p(m + \lambda x_0) - f(m)}{\lambda},
 $$
 
-the inequality flipping when dividing by a negative number. Hence we need
+the [inequality](/glossary/) flipping when dividing by a negative number. Hence we need
 $\alpha \in [a, b]$ where
 
 $$
@@ -155,7 +155,7 @@ $\varphi \in X^*$ with $\|\varphi\| = 1$ and $\varphi(x_0) = \|x_0\|$.
 *Proof.* Let $M = \mathbb{R}x_0$ and $f(\lambda x_0) = \lambda\|x_0\|$. Then
 $f \leq \|\cdot\|$ on $M$ and $\|f\| = 1$; extend. $\blacksquare$
 
-**Consequence.** $X^*$ separates points, so ${0}$ is the only vector annihilated
+**Consequence.** $X^*$ separates points, so ${0}$ is the only [vector](/glossary/) annihilated
 by every $\varphi \in X^*$. Equivalently, the canonical embedding
 $J : X \to X^{**}$, $Jx(\varphi) = \varphi(x)$, is injective. Recall from
 [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)
@@ -179,7 +179,7 @@ yet dominate $\|\cdot\|_\infty$ and Hahn-Banach cannot be applied directly to it
 The fix is to define the *limiting set* $A = \{y : y_1 \geq 0,\ y_{n+1} \geq y_n - 1, \ \liminf (y_1 + \dots + y_n) \geq 0\}$ in a larger space, show $A$ is convex and
 does not absorb $n$, and apply Hahn-Banach to obtain $\varphi$ dominated by
 $\|\cdot\|_\infty$ and dominating $L$. Then
-$\mathrm{LIM}(x) = \varphi(L(x))$ extends the ordinary limit, is linear,
+$\mathrm{LIM}(x) = \varphi(L(x))$ extends the ordinary [limit](/glossary/), is linear,
 satisfies $\mathrm{LIM}(x) = \mathrm{LIM}(Sx)$ for the shift $S$, and is positive.
 Such an object cannot be a multiple of the usual limit: it agrees with the limit
 on convergent sequences yet is non-zero on others, which is possible precisely
@@ -273,7 +273,7 @@ $\to y$, so $y = Tx$.
 ($\Leftarrow$) Suppose $\Gamma(T)$ is closed. The naive route -- restricting $T$ to
 $\{x : Tx \in \overline{B_Y(0,1)}\}$ and recursing -- is circular, because the
 recursive instance is a closed graph theorem in its own right. The way out is to
-make the restricted domain complete.
+make the restricted [domain](/glossary/) complete.
 
 Let $X_0 = \{x \in X : Tx \in \overline{B_Y(0,1)}\}$, a subspace, and let
 $\overline{X_0}$ be its closure in $X$ (so $\overline{X_0}$ is Banach). Define
@@ -348,7 +348,7 @@ so $\|Tx\| \leq C\|x\|$, i.e. $T \in \mathcal{B}(X,Y)$. $\blacksquare$
 
 ### Applications
 
-**Fourier series diverge for some continuous functions.** Let
+**Fourier [series](/glossary/) diverge for some continuous functions.** Let
 $S_n f$ be the $n$-th partial sum operator on $C[-\pi,\pi]$. If every continuous
 $f$ had $\|S_n f\|_\infty$ bounded for each fixed $f$, 4.11 would give
 $\sup_n \|S_n\| < \infty$. But $S_n f = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(t) D_n(t)\,dt$
@@ -359,14 +359,14 @@ $$
 $$
 
 So $\sup_n \|S_n\| = \infty$, and by contraposition some $f \in C[-\pi,\pi]$ has
-$\sup_n \|S_n f\|_\infty = \infty$: a continuous function whose Fourier series
+$\sup_n \|S_n f\|_\infty = \infty$: a continuous [function](/glossary/) whose Fourier series
 diverges. This is the classical existence proof, and it is worth noticing what it
 needed -- no explicit bad function, only the failure of a uniform bound that the
 theorem makes unavoidable.
 
 **Weakly bounded implies norm bounded.** For a single family,
 $\sup_\alpha |\langle T_\alpha x, y\rangle| < \infty$ for all $x, y$ implies
-$\sup_\alpha \|T_\alpha\| < \infty$. Weak convergence is weaker than norm
+$\sup_\alpha \|T_\alpha\| < \infty$. Weak [convergence](/glossary/) is weaker than norm
 convergence at the level of sequences, but for *families* the two notions of
 boundedness coincide on a Banach domain. That contrast is the content of
 [Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/).
@@ -382,7 +382,7 @@ norm $1$. Which norm you equip a space with is part of specifying an operator.
 The same Baire argument that proves uniform boundedness produces the classical
 consequence. Let $E_n$ be the set of continuous $f$ that are not differentiable
 on any interval of length $> 1/n$. Each $E_n$ is closed, and each is dense: a
-polynomial plus a small multiple of the Weierstrass nowhere-differentiable
+[polynomial](/glossary/) plus a small multiple of the Weierstrass nowhere-differentiable
 function stays inside $E_n$ while being arbitrarily close to the polynomial. Baire
 gives $\bigcap_n E_n$ dense, so nowhere-differentiable continuous functions are
 residual -- generic, not exotic.
@@ -459,7 +459,7 @@ and identify where completeness of *both* spaces is used.
 $x \in X$. Show the limit functional is bounded. Which theorem applies, and what
 would fail if $X$ were only a normed space?
 
-**Problem 4.** Show the differentiation operator $D : C^1[0,1] \to C[0,1]$, $Df = f'$
+**Problem 4.** Show the [differentiation](/glossary/) operator $D : C^1[0,1] \to C[0,1]$, $Df = f'$
 is unbounded when $C^1[0,1]$ carries $\|\cdot\|_\infty$, and bounded when it
 carries $\|f\|_\infty + \|f'\|_\infty$. What does this say about why a domain is
 part of an operator's definition?

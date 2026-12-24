@@ -24,7 +24,7 @@ categories:
 `std::regex` (C++11) provides regular expression matching, searching, and replacement using the
 ECMAScript regex grammar by default. This section covers the three main operations (`regex_match`
 `regex_search`, `regex_replace`), capture groups with `std::smatch`Practical patterns like email
-Validation, and performance considerations including catastrophic backtracking.
+Validation, and performance considerations including catastrophic [backtracking](/glossary/).
 
 ### Overview
 
@@ -35,9 +35,9 @@ The library provides three main operations:
 
 <div class="table-wrap">
 
-| Function                              | Behavior                                                  |
+| [Function](/glossary/)                              | Behavior                                                  |
 | :------------------------------------ | :-------------------------------------------------------- |
-| `std::regex_match(str, regex)`        | Returns `true` if the **entire** string matches the regex |
+| `std::regex_match(str, regex)`        | Returns `true` if the **entire** [string](/glossary/) matches the regex |
 | `std::regex_search(str, regex)`       | Returns `true` if **any part** of the string matches      |
 | `std::regex_replace(str, regex, fmt)` | Replaces all matches with a formatted string              |
 

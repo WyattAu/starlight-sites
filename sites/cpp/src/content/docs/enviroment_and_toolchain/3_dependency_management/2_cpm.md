@@ -19,7 +19,7 @@ categories:
 }
 </script>
 
-**CPM.cmake** (CMake Package Manager) provides a lightweight abstraction over the standard CMake
+**CPM.cmake** (CMake Package Manager) provides a lightweight [abstraction](/glossary/) over the standard CMake
 `FetchContent` module. It bridges the gap between manual vendoring (git submodules) and full-scale
 Package managers (vcpkg/Conan).
 
@@ -47,13 +47,13 @@ CPM.cmake operates strictly on the **Source-Based Model**.
 Because dependencies are compiled as sub-projects of the main build, they inherit the **exact global
 Build configuration**.
 
-- Same Compiler (Clang/GCC/MSVC).
+- Same [Compiler](/glossary/) (Clang/GCC/MSVC).
 - Same Standard Flags (`-std=c++23`).
 - Same Sanitizer Configuration (ASan/UBSan).
 - Same Runtime Library (UCRT/glibc).
 
 This architecture creates a mathematical guarantee of ABI compatibility, eliminating the "Mismatch
-Linker Error" class of bugs.
+Linker Error" [class](/glossary/) of bugs.
 
 ### Proof of Reproducibility Guarantee
 
@@ -70,7 +70,7 @@ Cache, any two machines produce bit-for-bit identical build outputs.
    deterministic (Git packs are content-addressed).
 4. `add_subdirectory` compiles the source with the global CMake configuration. If the global
    configuration is identical (same compiler, same flags, same toolchain), the compiler produces
-   identical object files.
+   identical [object](/glossary/) files.
 5. The linker combines these object files deterministically given the same input order.
 
 $\therefore$ The output is deterministic given the same pinned versions and build configuration.
@@ -112,7 +112,7 @@ include(${CPM_DOWNLOAD_LOCATION})
 
 ## Adding Packages
 
-Dependencies are declared using `CPMAddPackage`. This function handles version checking, caching,
+Dependencies are declared using `CPMAddPackage`. This [function](/glossary/) handles version checking, caching,
 And target creation.
 
 ### Basic Syntax
@@ -149,7 +149,7 @@ Significant drawbacks:
 1. **Redundant Downloads:** Deleting the `build` folder requires re-downloading all dependencies.
 2. **Disk Usage:** Multiple projects using `fmt` will duplicate the source code.
 
-To resolve this, configure the **CPM Source Cache**. This is an environment variable pointing to a
+To resolve this, configure the **CPM Source Cache**. This is an environment [variable](/glossary/) pointing to a
 Directory outside the build tree.
 
 ### Configuration
@@ -353,7 +353,7 @@ FetchContent_MakeAvailable(fmt)
 ### Configure-Time Only
 
 Because CPM runs at configure time, it has no concept of "build time" package resolution. All
-Packages are resolved before the first compilation command. This means:
+Packages are resolved before the first [compilation](/glossary/) command. This means:
 
 - Adding a new package requires re-running `cmake -S . -B build`.
 - Network failures at configure time block the entire build.
@@ -543,7 +543,7 @@ rm -rf ~/.cache/CPM
    external tooling requirements. The consumer just runs `cmake`.
 3. **Bleeding-edge or unreleased dependencies:** When you need a commit from `main` that has not
    been published to any registry.
-4. **Monorepo subprojects:** CPM can reference other directories in the same repository using
+4. **Monorepo subprojects:** CPM can [reference](/glossary/) other directories in the same repository using
    `SOURCE_DIR`.
 
 ### When to Prefer vcpkg
@@ -565,7 +565,7 @@ rm -rf ~/.cache/CPM
 
 ## Common CPM Packages
 
-Below is a reference list of commonly used C++ libraries and their CPM declarations:
+Below is a reference [list](/glossary/) of commonly used C++ libraries and their CPM declarations:
 
 ```cmake
 # JSON parsing

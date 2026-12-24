@@ -26,7 +26,7 @@ categories:
 
 ### Enthalpy Changes
 
-**Enthalpy ($H$):** The heat content of a system at constant pressure.
+**[Enthalpy](/glossary/) ($H$):** The heat content of a system at constant pressure.
 
 **Standard enthalpy change of reaction ($\Delta H_r^\circ$):** The enthalpy change when molar
 Quantities of reactants as stated in the equation react under standard conditions (298 K, 100 kPa).
@@ -194,7 +194,7 @@ $$
 ### Dynamic Equilibrium
 
 In a **reversible reaction**, when the rate of the forward reaction equals the rate of the reverse
-Reaction, the system is at **dynamic equilibrium**.
+Reaction, the system is at **dynamic [equilibrium](/glossary/)**.
 
 $$
 aA + bB \rightleftharpoons cC + dD
@@ -888,7 +888,7 @@ rate order cannot be predicted from the stoichiometry.
 
 <div class="table-wrap">
 
-| Aspect             | Thermodynamics (Equilibrium)           | Kinetics (Rate)                       |
+| Aspect             | Thermodynamics (Equilibrium)           | [Kinetics](/glossary/) (Rate)                       |
 | ------------------ | -------------------------------------- | ------------------------------------- |
 | What it predicts   | Whether a reaction CAN occur           | How FAST a reaction occurs            |
 | Key equation       | $\Delta G^\circ = -RT\ln K$            | $\mathrm{Rate} = k[A]^m[B]^n$          |

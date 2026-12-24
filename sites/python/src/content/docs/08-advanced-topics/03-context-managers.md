@@ -18,7 +18,7 @@ import Citations from '@components/Citations.astro'
 
 ## The with Statement
 
-The `with` statement guarantees that setup and teardown code runs, even if an exception occurs in
+The `with` statement guarantees that setup and teardown code runs, even if an [exception](/glossary/) occurs in
 the block body. It is the primary mechanism for resource management in Python.
 
 ```python
@@ -60,7 +60,7 @@ Advantage over manual try/finally.
 
 ## \_\_enter\_\_ and \_\_exit\_\_
 
-The context manager protocol requires two methods:
+The [context manager](/glossary/) protocol requires two methods:
 
 ### Protocol
 
@@ -92,11 +92,11 @@ with Resource("db_connection") as r:
 
 <div class="table-wrap">
 
-| Parameter  | Description                                |
+| [Parameter](/glossary/)  | Description                                |
 | ---------- | ------------------------------------------ |
-| `exc_type` | Exception class, or `None` if no exception |
+| `exc_type` | Exception [class](/glossary/), or `None` if no exception |
 | `exc_val`  | Exception instance, or `None`              |
-| `exc_tb`   | Traceback object, or `None`                |
+| `exc_tb`   | Traceback [object](/glossary/), or `None`                |
 
 </div>
 
@@ -125,11 +125,11 @@ with Suppressor():
 
 ## contextlib Module
 
-The `contextlib` module provides utilities for creating and working with context managers.
+The `contextlib` [module](/glossary/) provides utilities for creating and working with context managers.
 
 ### @contextmanager
 
-The `@contextmanager` decorator lets you create context managers using generator functions:
+The `@contextmanager` [decorator](/glossary/) lets you create context managers using [generator](/glossary/) functions:
 
 ```python
 from contextlib import contextmanager
@@ -178,7 +178,7 @@ with transaction("mydb"):
 
 ### closing
 
-`closing()` creates a context manager from any object with a `close()` method:
+`closing()` creates a context manager from any object with a `close()` [method](/glossary/):
 
 ```python
 from contextlib import closing

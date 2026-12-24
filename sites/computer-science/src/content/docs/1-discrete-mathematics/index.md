@@ -103,13 +103,13 @@ Each section includes:
 2. **Practice counting**: Combinatorics requires practice to recognise patterns
 3. **Draw graphs**: Visualise graph problems to find solutions
 4. **Learn standard examples**: Know the properties of common graphs (complete, bipartite, planar)
-5. **Connect to algorithms**: Discrete math is the language of algorithm analysis
+5. **Connect to algorithms**: Discrete math is the language of [algorithm](/glossary/) analysis
 
 ## Common Mistakes
 
 **Confusing "necessary" with "sufficient" conditions.** Students often treat "if and only if" as directly "if," leading to incorrect proofs. For example, a graph being connected is necessary for having an Euler circuit, but not sufficient (all vertices must also have even degree).
 
-**Overlooking edge cases in definitions.** When proving a relation is an equivalence relation, students frequently forget to verify reflexivity for all elements, or assume symmetry implies reflexivity. Every property must be checked explicitly for the given set.
+**Overlooking [edge](/glossary/) cases in definitions.** When proving a relation is an equivalence relation, students frequently forget to verify reflexivity for all elements, or assume symmetry implies reflexivity. Every property must be checked explicitly for the given set.
 
 **Treating discrete structures as continuous.** Applying calculus intuition to discrete objects leads to errors. For example, the Pigeonhole Principle has no continuous analogue, and counting arguments require careful attention to whether items are distinguishable.
 
@@ -123,8 +123,8 @@ Each section includes:
 
 ## Intuition
 
-Discrete mathematics is the mathematics of things that come in distinct, countable chunks, integers, graphs, logical propositions, finite sets, as opposed to the continuous quantities studied in calculus. Computer science is inherently discrete: computers store integers, process finite strings, traverse graphs, and evaluate logical conditions. You cannot run a program on the real number line; you run it on a finite set of bits. This is why discrete math is the foundational language of computer science, it provides the precise vocabulary for reasoning about algorithms, data structures, and computational complexity.
+Discrete mathematics is the mathematics of things that come in distinct, countable chunks, integers, graphs, logical propositions, finite sets, as opposed to the continuous quantities studied in calculus. Computer science is inherently discrete: computers store integers, process finite strings, traverse graphs, and evaluate logical conditions. You cannot run a program on the real number line; you run it on a finite set of bits. This is why discrete math is the foundational language of computer science, it provides the precise vocabulary for reasoning about algorithms, data structures, and computational [complexity](/glossary/).
 
 Logic and proofs are the bedrock. Propositional logic lets you reason about Boolean conditions (if statements, circuit design). Predicate logic lets you quantify over elements (for all x, there exists y). Proof by induction is the tool for establishing statements about all natural numbers, and it's the reasoning behind loop invariants, recursive algorithm correctness, and the analysis of recursive data structures. Without the ability to prove things, you can only hope your code works; with proofs, you can *know* it works.
 
-Graphs model relationships between objects, social networks, computer networks, dependency graphs, state machines. Combinatorics counts the possible configurations, how many ways to arrange items, how many paths exist, how to optimise allocation. These aren't abstract exercises; they're the tools for analysing algorithm complexity (how many comparisons does sorting require?), designing efficient data structures (hash tables, trees), and solving practical optimisation problems (shortest paths, network flow, scheduling). When you understand why a hash table has O(1) average lookup or why Dijkstra's algorithm finds shortest paths, you're applying discrete mathematics.
+Graphs model relationships between objects, social networks, computer networks, dependency graphs, state machines. Combinatorics counts the possible configurations, how many ways to arrange items, how many paths exist, how to optimise allocation. These aren't abstract exercises; they're the tools for analysing algorithm complexity (how many comparisons does sorting require?), designing efficient data structures (hash tables, trees), and solving practical optimisation problems (shortest paths, network flow, scheduling). When you understand why a [hash table](/glossary/) has O(1) average lookup or why Dijkstra's algorithm finds shortest paths, you're applying discrete mathematics.

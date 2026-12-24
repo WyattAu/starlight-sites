@@ -188,7 +188,7 @@ Proton NMR provides information about the hydrogen environments in a molecule.
 **Key features of an NMR spectrum:**
 
 1. **Number of signals:** Equals the number of different proton environments
-2. **Integration (area under peak):** Proportional to the number of protons in that environment
+2. **[Integration](/glossary/) (area under peak):** Proportional to the number of protons in that environment
 3. **Splitting (multiplicity):** Given by the $n + 1$ rule (a signal is split into $n + 1$ peaks by
    $n$ neighbouring protons)
 
@@ -273,7 +273,7 @@ of concentration $c$ and path length $l$ contains $c \times l$ moles per unit ar
 $c$ or $l$ doubles the number of absorbers and hence the absorbance. The proportionality constant is
 the molar absorptivity $\varepsilon$ Which depends on the substance and wavelength.
 
-**Applications:** Determining concentrations, following reaction kinetics, identifying conjugated
+**Applications:** Determining concentrations, following reaction [kinetics](/glossary/), identifying conjugated
 Systems.
 
 **Worked Example 7:** A solution of a compound with

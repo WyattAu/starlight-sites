@@ -300,7 +300,7 @@ small temperature ranges but fails over large ranges where heat capacities chang
 ### Non-Standard Conditions: $\Delta G$ vs $\Delta G^\circ$
 
 The standard free energy change ($\Delta G^\circ$) applies when all reactants and products are in
-their standard states (1 mol/dm$^3$ for solutions, 1 bar for gases). Under non-standard conditions:
+their standard states (1 mol/dm$^3$ for solutions, 1 bar for gases). Under non-[standard conditions](/glossary/):
 
 $$
 \Delta G = \Delta G^\circ + RT\ln Q
@@ -355,7 +355,7 @@ Moles of gas products, but the solid is consumed). At the blast furnace temperat
 
 2. **Using $\Delta G \lt 0$ to predict rate.** Thermodynamics says nothing about kinetics. A
    reaction with $\Delta G \ll 0$ may be immeasurably slow (e.g. Diamond conversion to graphite at
-   room temperature: $\Delta G^\circ \approx -2.9\,\mathrm{kJ/mol}$ But the half-life is effectively
+   room temperature: $\Delta G^\circ \approx -2.9\,\mathrm{kJ/mol}$ But the [half-life](/glossary/) is effectively
    infinite).
 
 3. **Forgetting that $\Delta S^\circ$ values are absolute.** Unlike $\Delta H_f^\circ$ (which is

@@ -13,8 +13,8 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-The Linker (`ld, lld, link.exe`) is the final architect of the binary. While the compiler works In
-isolation on Translation Units (TUs), generating "relocatable object files," the linker is
+The Linker (`ld, lld, link.exe`) is the final architect of the binary. While the [compiler](/glossary/) works In
+isolation on Translation Units (TUs), generating "relocatable [object](/glossary/) files," the linker is
 Responsible for fusing these fragments into a coherent executable memory map.
 
 It performs three critical atomic operations:
@@ -152,8 +152,8 @@ ld: fatal error: duplicate symbol
 
 Common causes include:
 
-- Accidentally defining a non-inline function in a header file included by multiple TUs.
-- Forgetting `inline` on a function defined in a header.
+- Accidentally defining a non-[inline function](/glossary/) in a [header file](/glossary/) included by multiple TUs.
+- Forgetting `inline` on a [function](/glossary/) defined in a header.
 - Violating the ODR by defining a struct differently across TUs (detected at link time only if the
   mangled names differ).
 
@@ -212,7 +212,7 @@ with actual addresses once the final memory layout is determined.
 The compiler generates a `.rela.text` section containing instructions for the linker.
 
 - _Instruction:_ "At offset `0x42` in section `.text`Insert the difference between the address of
-  symbol `foo` and the current instruction pointer (RIP)."
+  symbol `foo` and the current instruction [pointer](/glossary/) (RIP)."
 
 ### Relocation Types (x86_64)
 
@@ -464,7 +464,7 @@ Time.
 
 ### How LTO Works
 
-1. **Compilation:** The compiler generates LLVM IR (or GCC GIMPLE) instead of machine code and
+1. **[Compilation](/glossary/):** The compiler generates LLVM IR (or GCC GIMPLE) instead of machine code and
    embeds it in a `.o` file alongside a thin object file for fast linking without LTO.
 2. **Linking:** The linker extracts the IR from all `.o` files, merges them, and runs
    interprocedural optimization (inlining, dead code elimination, devirtualization).
@@ -494,7 +494,7 @@ Compare type definitions across TUs. GCC's `-Wodr` and Clang's `-Wodr` flags ena
 
 ## 8. Name Demangling
 
-The linker operates on **Mangled Names** (decorated names that encode namespace, class, and argument
+The linker operates on **Mangled Names** (decorated names that encode [namespace](/glossary/), [class](/glossary/), and argument
 Types).
 
 - **Source:** `void foo::bar(int)`
@@ -521,7 +521,7 @@ Back.
 
 ## 9. Debugging Undefined Reference Errors
 
-Undefined reference errors are the most common linker errors. A systematic debugging approach:
+Undefined [reference](/glossary/) errors are the most common linker errors. A systematic debugging approach:
 
 ### Step 1: Demangle the Symbol
 
@@ -573,7 +573,7 @@ nm -D libfoo.so | grep "missing_symbol"
 | nm Symbol Type | Meaning             | Typical Source                                  |
 | :------------- | :------------------ | :---------------------------------------------- |
 | `T` / `t`      | Text (code) section | Function definition                             |
-| `D` / `d`      | Data section        | Initialized global variable                     |
+| `D` / `d`      | Data section        | Initialized global [variable](/glossary/)                     |
 | `B` / `b`      | BSS section         | Uninitialized global variable                   |
 | `U`            | Undefined           | External reference (needs resolution)           |
 | `W` / `w`      | Weak symbol         | Tentative definition or `__attribute__((weak))` |
@@ -675,7 +675,7 @@ Table and typeinfo are not linked in. Common causes:
    but the definition is missing from all TUs, the compiler emits a reference to `vtable for Foo`
    but no definition. The linker reports the error.
 2. **First virtual method is defined out-of-line but not linked:** The compiler places the vtable in
-   the TU that defines the first non-pure virtual function. If that TU is not linked, the vtable is
+   the TU that defines the first non-[pure virtual function](/glossary/). If that TU is not linked, the vtable is
    missing.
 
 ### "relocation truncated to fit: R_X86_64_PC32 against symbol"

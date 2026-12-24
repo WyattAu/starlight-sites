@@ -41,9 +41,9 @@ Store data as JSON/BSON documents. Each document can have a different structure.
 }
 ```
 
-**Strengths:** Flexible schema, nested data, good for content management. **Weaknesses:** No joins
-(requires embedding or application-level joins), eventual consistency in Distributed mode, limited
-transaction support.
+**Strengths:** Flexible [schema](/glossary/), nested data, good for content management. **Weaknesses:** No joins
+(requires embedding or application-level joins), eventual [consistency](/glossary/) in Distributed mode, limited
+[transaction](/glossary/) support.
 
 ### 8.3 Key-Value Stores
 
@@ -92,7 +92,7 @@ CREATE TABLE grades (
 ```
 
 **Strengths:** High write throughput, efficient column-level reads, horizontal scalability,
-Time-series data. **Weaknesses:** No joins, limited query flexibility, eventual consistency.
+Time-series data. **Weaknesses:** No joins, limited [query](/glossary/) flexibility, eventual consistency.
 
 ### 8.6 CAP Theorem
 
@@ -113,11 +113,11 @@ Since network partitions are inevitable in distributed systems, the real trade-o
 | Redis Cluster            | CP     | Partition: some nodes unreachable    |
 | Cassandra                | AP     | Tunable consistency per operation    |
 | MongoDB                  | CP     | Primary unavailable during partition |
-| RDBMS (with replication) | CA     | Not partition-tolerant (single node) |
+| RDBMS (with replication) | CA     | Not partition-tolerant (single [node](/glossary/)) |
 
 </div>
 
-**PACELC.** Extension of CAP: in the absence of partitions, the trade-off is between **latency** And
+**PACELC.** Extension of CAP: in the absence of partitions, the trade-off is between **[latency](/glossary/)** And
 **consistency**.
 
 :::caution
@@ -133,16 +133,16 @@ choice for strongly Structured data with complex queries and transactional requi
 | Feature | Document Store | Key-Value | Graph | Column-Family |
 | ----------------- | -------------- | --------- | -------- | ------------- |
 | Schema flexibility | High | N/A | Medium | Medium |
-| Query complexity | Medium | None | High | Low |
+| Query [complexity](/glossary/) | Medium | None | High | Low |
 | Horizontal scaling | Good | Excellent | Moderate | Excellent |
-| Join support | None | None | Native | None |
+| [Join](/glossary/) support | None | None | Native | None |
 | Best for | Content mgmt | Caching | Relations | Time-series |
 
 </div>
 
 ## Intuition
 
-NoSQL databases are like different types of filing cabinets. Document stores are folders with loose papers, each document can have a different structure. Key-value stores are like coat check tickets, you give a key and get back whatever you stored. Column-family stores are like spreadsheets where each row can have different columns. Graph databases are like mind maps, where relationships are first-class citizens. The CAP theorem is the law of physics for distributed systems, you can only pick two out of three: Consistency (everyone sees the same data), Availability (everyone can always read and write), and Partition tolerance (the system survives network failures). Since network partitions are unavoidable, you must choose between consistency and availability during a partition.
+NoSQL databases are like different types of filing cabinets. Document stores are folders with loose papers, each document can have a different structure. Key-value stores are like coat check tickets, you give a key and get back whatever you stored. Column-family stores are like spreadsheets where each row can have different columns. Graph databases are like mind maps, where relationships are first-[class](/glossary/) citizens. The CAP theorem is the law of physics for distributed systems, you can only pick two out of three: Consistency (everyone sees the same data), Availability (everyone can always read and write), and Partition tolerance (the system survives network failures). Since network partitions are unavoidable, you must choose between consistency and availability during a partition.
 
 ## See Also
 

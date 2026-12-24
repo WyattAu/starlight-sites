@@ -22,12 +22,12 @@ categories:
 ## RTTI, dynamic_cast, and Typeid
 
 Run-Time Type Information (RTTI) allows programs to query the dynamic type of polymorphic objects at
-Runtime. This section covers `dynamic_cast` for safe downcasting, the `typeid` operator for type
+[Runtime](/glossary/). This section covers `dynamic_cast` for safe downcasting, the `typeid` operator for type
 Identification, and practical patterns for type-based dispatch.
 
 ## 4.1 Run-Time Type Information (RTTI)
 
-RTTI is the mechanism by which the type of a polymorphic object can be queried at runtime [N4950
+RTTI is the mechanism by which the type of a polymorphic [object](/glossary/) can be queried at runtime [N4950
 S7.6]. It is enabled by default on most compilers and can be disabled with `-fno-rtti` (GCC/Clang)
 Or `/GR-` (MSVC).
 
@@ -42,7 +42,7 @@ RTTI provides two primary operators:
 
 </div>
 
-RTTI relies on the same vtable infrastructure used for virtual dispatch. Each polymorphic class"s
+RTTI relies on the same vtable infrastructure used for virtual dispatch. Each polymorphic [class](/glossary/)"s
 Vtable contains a pointer to its `std::type_info` object.
 
 ### RTTI Implementation in the Itanium ABI
@@ -141,7 +141,7 @@ Document
 
 ### Proof: Cost of `dynamic_cast` [N4950 S7.6.1.7]
 
-The cost of `dynamic_cast<T*>(p)` depends on the inheritance relationship between the static type of
+The cost of `dynamic_cast<T*>(p)` depends on the [inheritance](/glossary/) relationship between the static type of
 `*p` and `T`:
 
 **Down-cast (single inheritance):** `T` is derived from the static type of `*p`. The implementation
@@ -198,7 +198,7 @@ Cast failed: std::bad_cast
 ```
 
 :::note
-Exception is the only way to signal failure. This is why `dynamic_cast` on pointers is generally
+[Exception](/glossary/) is the only way to signal failure. This is why `dynamic_cast` on pointers is generally
 Preferred -- it allows the caller to check for failure without exception overhead.
 :::
 
@@ -255,7 +255,7 @@ Key points:
 - `typeid` returns a reference to a `std::type_info` object, whose lifetime extends for the entire
   program.
 - `std::type_index` (from `<typeindex>`) is a wrapper around `std::type_info` that provides value
-  semantics and can be used as a key in associative containers.
+  [semantics](/glossary/) and can be used as a key in associative containers.
 
 :::caution
 Useful for debugging but should not be parsed or compared. Use `std::type_index` for type
@@ -362,7 +362,7 @@ int main() {
 For small, stable type hierarchies. However, adding a new derived type requires updating every
 `dynamic_cast` chain. The Visitor pattern localizes changes: adding a new visitor doesn't modify
 Existing types, and adding a new type doesn't modify existing visitors (it only requires extending
-the visitor interface).
+the visitor [interface](/glossary/)).
 :::
 
 ## 4.6 `dynamic_cast` with Multiple and Virtual Inheritance
@@ -594,7 +594,7 @@ int main() {
 }
 ```
 
-Cost: $O(1)$ per dispatch (switch on enum). Downside: requires manual maintenance of the enum and
+Cost: $O(1)$ per dispatch (switch on [enum](/glossary/)). Downside: requires manual maintenance of the enum and
 does not handle deep hierarchies well.
 
 #### Alternative 2: `std::variant` (Closed Type Set)
@@ -693,7 +693,7 @@ Modifying all visitors; adding a new visitor requires modifying all shapes.
 
 ## 4.10 RTTI Overhead Measurement
 
-The following benchmark measures the cost of `dynamic_cast` in a tight loop:
+The following benchmark measures the cost of `dynamic_cast` in a tight [loop](/glossary/):
 
 ```cpp
 #include <chrono>
@@ -768,8 +768,8 @@ only in tight inner loops processing millions of objects.
 ## Common Pitfalls
 
 **1. `dynamic_cast` on non-polymorphic types:** `dynamic_cast` requires the source type to be
-Polymorphic (have at least one virtual function). Attempting `dynamic_cast&lt;Derived*>(base_ptr)`
-Where `Base` has no virtual functions is a **compile-time error** [N4950 S7.6.1.7]. Use
+Polymorphic (have at least one virtual [function](/glossary/)). Attempting `dynamic_cast&lt;Derived*>(base_ptr)`
+Where `Base` has no virtual functions is a **[compile-time error](/glossary/)** [N4950 S7.6.1.7]. Use
 `static_cast` instead for downcasting non-polymorphic types (at your own risk -- no runtime check).
 
 **2. `dynamic_cast` and undefined behavior:** The Standard specifies that if the object pointed to
@@ -786,8 +786,8 @@ Visitor pattern instead.
 **4. `dynamic_cast` across shared library boundaries:** When the base and derived classes are
 Defined in different shared libraries, `type_info` comparison may fail because the `type_info`
 Objects are not unified across library boundaries. This is implementation-specific and can cause
-`dynamic_cast` to return `nullptr` even when the cast is valid. Use the Visitor pattern or manual
-Type tags for cross-library polymorphism.
+`dynamic_cast` to [return](/glossary/) `nullptr` even when the cast is valid. Use the Visitor pattern or manual
+Type tags for cross-library [polymorphism](/glossary/).
 
 **5. Using `typeid` for type comparison:** `typeid(a) == typeid(b)` compares `type_info` objects,
 Which is well-defined. However, `typeid(a).name() == typeid(b).name()` compares

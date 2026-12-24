@@ -43,7 +43,7 @@ Trace elements (required in small amounts): Fe, Cu, Zn, Mn, I, Mo.
 
 **Worked Example: Why specific trace elements matter.** Iron (Fe) is a component of haemoglobin, the
 Oxygen-carrying protein in red blood cells. Without iron, haemoglobin cannot be synthesised, leading
-to iron-deficiency anaemia. Iodine (I) is required for the synthesis of thyroxine, a hormone that
+to iron-deficiency anaemia. Iodine (I) is required for the [synthesis](/glossary/) of thyroxine, a hormone that
 regulates metabolism. Iodine deficiency causes goitre (enlarged thyroid gland).
 
 ### Bonding in Biological Molecules
@@ -113,7 +113,7 @@ $$
 \mathrm{H_2\mathrm{CO_3 \rightleftharpoons \mathrm{H^+}}} + \mathrm{HCO_3^-}
 $$
 
-When $[\mathrm{H^+]}$ increases, the equilibrium shifts left, consuming excess $\mathrm{H^+}$.
+When $[\mathrm{H^+]}$ increases, the [equilibrium](/glossary/) shifts left, consuming excess $\mathrm{H^+}$.
 
 **Worked Example: pH calculations.**
 
@@ -314,7 +314,7 @@ $$
 ### Factors Affecting Enzyme Activity
 
 1. **Temperature:** Rate increases until the optimal temperature, then denaturation occurs.
-2. **pH:** Each enzyme has an optimal pH. Pepsin (stomach) $\approx 2$; trypsin (small intestine)
+2. **pH:** Each [enzyme](/glossary/) has an optimal pH. Pepsin (stomach) $\approx 2$; trypsin (small intestine)
    $\approx 8$.
 3. **Substrate concentration:** Rate increases with [S] until all active sites are saturated
    ($V_{\max}$ is reached). Described by the Michaelis-Menten equation.
@@ -508,7 +508,7 @@ energy from ATP hydrolysis.
 ## Review: Macromolecule Identification Tests
 
 Several biochemical tests are used to identify the presence of specific macromolecules in samples.
-These are commonly tested on the AP exam.
+These are commonly tested on the [AP exam](/glossary/).
 
 <div class="table-wrap">
 
@@ -599,7 +599,7 @@ their functions.
 
 ## Review: Nucleic Acid Structure and Replication
 
-**DNA replication (semiconservative):**
+**[DNA replication](/glossary/) (semiconservative):**
 
 1. **Initiation:** Helicase unwinds the double helix at the origin of replication. Single-strand
    binding proteins prevent the strands from re-annealing. Topoisomerase relieves tension ahead of
@@ -611,7 +611,7 @@ their functions.
 3. **Termination:** The two daughter DNA molecules each contain one original strand and one new
    strand (semiconservative replication).
 
-**Evidence for semiconservative replication:** The Meselson-Stahl experiment (1958) used heavy
+**[Evidence](/glossary/) for semiconservative replication:** The Meselson-Stahl experiment (1958) used heavy
 Nitrogen ($^{15}\mathrm{N}$) to label DNA. After one round of replication in $^{14}\mathrm{N}$ Medium,
 all DNA molecules contained one heavy strand and one light strand (intermediate density), Ruling out
 conservative replication. After two rounds, both light and intermediate density DNA was Observed,
@@ -947,8 +947,8 @@ theories, and practical applications.
 **Key concepts include:**
 
 - ionic, covalent, and metallic bonding
-- electronegativity and bond polarity
-- intermolecular forces
+- [electronegativity](/glossary/) and bond polarity
+- [intermolecular forces](/glossary/)
 - giant and simple molecular structures
 - VSEPR theory
 
@@ -959,7 +959,7 @@ to unfamiliar contexts, particularly in calculation and practical questions.
 
 ## Intuition
 
-Biology explores how living things work, interact, and evolve. Cells are the basic units of life, each containing molecular machines that carry out specialised functions. Genetics encodes the instructions for building organisms, while ecology examines how species coexist in complex communities. These levels of organisation - from molecules to ecosystems - are interconnected through evolution and natural selection.
+Biology explores how living things work, interact, and evolve. Cells are the basic units of life, each containing molecular machines that carry out specialised functions. Genetics encodes the instructions for building organisms, while ecology examines how species coexist in complex communities. These levels of organisation - from molecules to ecosystems - are interconnected through evolution and [natural selection](/glossary/).
 
 ## Cross-References
 

@@ -19,7 +19,7 @@ description: "The TrueNAS dashboard provides a real-time overview of system heal
 
 ### Dashboard
 
-The TrueNAS dashboard provides a real-time overview of system health:
+The [TrueNAS](/glossary/) dashboard provides a real-time overview of system health:
 
 <div class="table-wrap">
 
@@ -28,7 +28,7 @@ The TrueNAS dashboard provides a real-time overview of system health:
 | CPU Usage          | Per-core utilization percentage              |
 | Memory Usage       | Used, free, cached, and wired memory         |
 | Pool Usage         | Per-pool capacity, used, and available space |
-| Network            | Interface throughput (Rx/Tx)                 |
+| Network            | Interface [throughput](/glossary/) (Rx/Tx)                 |
 | Disk I/O           | Read/write throughput per pool or disk       |
 | System Temperature | CPU, disk, and enclosure temperatures        |
 | System Load        | 1, 5, and 15 minute load averages            |
@@ -42,7 +42,7 @@ Navigate to **System** → **Advanced** for detailed system information:
 - **System:** Hostname, uptime, kernel version, platform
 - **Hardware:** CPU model, RAM amount, PCI devices
 - **Network:** Interface configuration, IP addresses, MAC addresses
-- **Storage:** Pool status, disk information, SLOG/L2ARC status
+- **Storage:** [Pool status](/glossary/), disk information, SLOG/[L2ARC](/glossary/) status
 
 ---
 
@@ -123,7 +123,7 @@ Critical attributes to monitor:
 
 ### Scrub Configuration
 
-1. Navigate to **Data Protection** → **Scrub Tasks** → **Add**.
+1. Navigate to **Data Protection** → **[Scrub](/glossary/) Tasks** → **Add**.
 2. Select the pool to scrub.
 3. Set the schedule (Monthly is standard for HDD pools; Weekly for SSD pools).
 4. Set the threshold (minimum days between scrubs).
@@ -173,7 +173,7 @@ zpool status tank
 2. Configure the email settings:
 
 - SMTP server address and port
-- Encryption (TLS/SSL)
+- [Encryption](/glossary/) (TLS/SSL)
 - Authentication (username/password or app-specific password)
 - From address
 - To addresses (comma-separated)
@@ -190,7 +190,7 @@ TrueNAS classifies alerts into severity levels:
 | ----------- | ------------------------- | ------------------------------------- |
 | Critical    | Immediate action required | Pool degraded, disk failure           |
 | Warning     | Attention needed          | SMART predictive failure, temperature |
-| Information | Informational             | Scrub completed, snapshot created     |
+| Information | Informational             | Scrub completed, [snapshot](/glossary/) created     |
 
 </div>
 
@@ -202,7 +202,7 @@ Configure alert rules for:
 - **Temperature:** Disk or CPU temperature exceeding threshold
 - **Pool capacity:** Pool usage exceeding 80% or 90%
 - **Scrub errors:** Any errors found during scrub
-- **Replication lag:** Replication destination falling behind source
+- **[Replication](/glossary/) lag:** Replication destination falling behind source
 - **UPS events:** Power failure, battery low, on battery
 
 ---
@@ -322,7 +322,7 @@ Use the SNMP data with:
 
 TrueNAS can export metrics to Prometheus for visualization in Grafana:
 
-1. Deploy the Prometheus + Grafana stack from the TrueNAS app catalog.
+1. Deploy the Prometheus + Grafana stack from the TrueNAS [app catalog](/glossary/).
 2. Configure Prometheus to scrape TrueNAS metrics (via the node exporter or the TrueNAS API).
 3. Import pre-built Grafana dashboards for TrueNAS.
 
@@ -334,7 +334,7 @@ TrueNAS can export metrics to Prometheus for visualization in Grafana:
 | ------------------ | --------- | ------------------------------------- |
 | Pool capacity      | ZFS       | &gt; 80% warning, &gt; 90% critical   |
 | Pool health        | ZFS       | Any non-ONLINE state                  |
-| Disk temperature   | SMART     | &gt; 55 °C (HDD), &gt; 70 °C (SSD)    |
+| [Disk temperature](/glossary/)   | SMART     | &gt; 55 °C (HDD), &gt; 70 °C (SSD)    |
 | CPU utilization    | System    | &gt; 90% for 5+ minutes               |
 | Memory utilization | System    | &gt; 90% sustained                    |
 | ARC hit ratio      | ZFS       | &lt; 80% (consider more RAM or L2ARC) |
@@ -488,7 +488,7 @@ Alert fatigue occurs when too many low-priority alerts desensitize administrator
 
 ### Not Configuring Email Alerts
 
-A TrueNAS system without email alerts is a silent system. Disk failures, pool degradation, and other
+A TrueNAS system without [email alerts](/glossary/) is a silent system. Disk failures, pool degradation, and other
 Critical events will go unnoticed until data is lost. Always configure email alerts and verify they
 Work with a test email.
 
@@ -502,7 +502,7 @@ Failures early.
 
 A SMART predictive failure warning means the drive has a high probability of failing. Replace the
 Drive immediately, do not wait for it to fail completely. The longer you wait, the higher the risk
-of a second drive failing before the resilver completes.
+of a second drive failing before the [resilver](/glossary/) completes.
 
 ### Not Testing UPS Shutdown
 
@@ -642,7 +642,7 @@ watch -n 5 "smartctl -A /dev/sda | grep -i temperature'
 
 ### Scrub Mechanics
 
-During a scrub, ZFS reads every block in the pool and verifies its checksum:
+During a scrub, ZFS reads every block in the pool and verifies its [checksum](/glossary/):
 
 1. Read the block and its stored checksum.
 2. Compute the checksum of the read data.
@@ -660,7 +660,7 @@ During a scrub, ZFS reads every block in the pool and verifies its checksum:
 | All-SSD      | 500 MB/s – 2 GB/s | Low (SSDs handle concurrent scrub + workload)    |
 | All-HDD      | 50–150 MB/s       | High (scrub consumes significant read bandwidth) |
 | Mirror (SSD) | 1–2 GB/s          | Low                                              |
-| RAIDZ2 (HDD) | 50–100 MB/s       | High                                             |
+| [RAIDZ2](/glossary/) (HDD) | 50–100 MB/s       | High                                             |
 
 </div>
 
@@ -763,12 +763,12 @@ sudo cp node_exporter-1.7.0.linux-amd64/node_exporter /usr/local/bin/
 
 | Metric                           | Source                         | Description                   |
 | -------------------------------- | ------------------------------ | ----------------------------- |
-| `zfs_arc_stats`                  | `/proc/spl/kstat/zfs/arcstats` | ARC hit ratio, size, metadata |
+| `zfs_arc_stats`                  | `/proc/spl/kstat/zfs/arcstats` | ARC hit ratio, size, [metadata](/glossary/) |
 | `zfs_pool_stats`                 | `zpool list`                   | Pool capacity, health, I/O    |
 | `smartmon_device`                | `smartctl`                     | Disk temperatures, health     |
 | `node_cpu_seconds_total`         | `/proc/stat`                   | CPU utilization               |
 | `node_memory_MemAvailable_bytes` | `/proc/meminfo`                | Available memory              |
-| `node_filesystem_avail_bytes`    | `statvfs`                      | Filesystem free space         |
+| `node_filesystem_avail_bytes`    | `statvfs`                      | Filesystem [free space](/glossary/)         |
 
 </div>
 
@@ -1060,7 +1060,7 @@ tail -30 "$LOG" | awk -F',' '
 
 <div class="table-wrap">
 
-| Dataset      | Current Usage | Monthly Growth | Months to 80% | Action Date |
+| [Dataset](/glossary/)      | Current Usage | Monthly Growth | Months to 80% | Action Date |
 | ------------ | ------------- | -------------- | ------------- | ----------- |
 | tank/data    | 4.2 TB        | 50 GB          | 12            | 2026-04     |
 | tank/media   | 8.7 TB        | 100 GB         | 3             | 2025-07     |
@@ -1087,7 +1087,7 @@ tail -30 "$LOG" | awk -F',' '
 1. **Add vdevs:** Add new vdevs to the pool (increases both capacity and performance).
 2. **Replace with larger drives:** Replace drives one at a time with larger drives (increases
    capacity only).
-3. **Cloud sync archival:** Move cold data to cloud storage.
+3. **[Cloud sync](/glossary/) archival:** Move cold data to cloud storage.
 4. **Data pruning:** Delete unnecessary snapshots, old logs, and temporary files.
 
 ## Summary

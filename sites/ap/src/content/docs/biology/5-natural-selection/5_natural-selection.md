@@ -28,7 +28,7 @@ categories:
 2. **Overproduction:** Populations produce more offspring than the environment can support.
 3. **Competition:** Individuals compete for limited resources.
 4. **Differential survival and reproduction:** Individuals with advantageous traits are more likely
-   to survive and reproduce (natural selection).
+   to survive and reproduce ([natural selection](/glossary/)).
 5. **Descent with modification:** Over generations, favorable traits accumulate in the population,
    leading to evolution.
 
@@ -53,7 +53,7 @@ categories:
 ## Hardy-Weinberg Equilibrium (CED Unit 7)
 
 The Hardy-Weinberg principle describes a hypothetical, non-evolving population. If a population is
-in Hardy-Weinberg equilibrium, allele and genotype frequencies remain constant from generation to
+in Hardy-Weinberg [equilibrium](/glossary/), allele and [genotype](/glossary/) frequencies remain constant from generation to
 generation.
 
 ### Equations
@@ -83,7 +83,7 @@ Where:
 If any condition is violated, the population evolves (allele frequencies change).
 
 :::note[Worked Example 1]
-In a population of 1000 individuals, 160 have the recessive phenotype (aa). Find the frequencies of
+In a population of 1000 individuals, 160 have the recessive [phenotype](/glossary/) (aa). Find the frequencies of
 all genotypes and alleles.
 
 Q^2 = \frac{160}{1000} = 0.16 \implies q = 0.4
@@ -281,7 +281,7 @@ A form of natural selection based on mating success.
 
 ### Allopatric Speciation
 
-Speciation that occurs when populations are geographically separated. Gene flow is interrupted, and
+[Speciation](/glossary/) that occurs when populations are geographically separated. Gene flow is interrupted, and
 the populations diverge through genetic drift, natural selection, and/or mutation.
 
 **Process:**
@@ -347,7 +347,7 @@ Time since divergence: $12 / 2 = 6$ million years.
 
 ## Origin of Life (CED Unit 8)
 
-1. **Abiotic synthesis of organic molecules:** Miller-Urey experiment (1953) demonstrated that
+1. **Abiotic [synthesis](/glossary/) of organic molecules:** Miller-Urey experiment (1953) demonstrated that
    organic molecules (amino acids) can form under conditions simulating early Earth.
 2. **Formation of protobionts:** Liposomes and coacervates show that abiotically produced molecules
    can self-assemble into membrane-bound structures.
@@ -416,7 +416,7 @@ Time since divergence: $12 / 2 = 6$ million years.
 11. Describe the conditions under which allopatric speciation is most likely to occur and explain
     why each condition is important.
 
-12. Explain why vestigial structures provide evidence for evolution.
+12. Explain why vestigial structures provide [evidence](/glossary/) for evolution.
 
 13. A researcher compares the DNA sequences of a gene in four species. Species A and B differ by 4
     substitutions; species A and C differ by 10; species B and C differ by 6. Draw a phylogenetic

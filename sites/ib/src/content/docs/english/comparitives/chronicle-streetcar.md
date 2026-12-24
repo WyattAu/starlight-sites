@@ -165,7 +165,7 @@ Both texts examine how sexuality is weaponised within patriarchal systems:
 - **Streetcar:** Blanche's sexuality is used to discredit her (Stanley reveals her past). Her rape
   is the ultimate assertion of power.
 - > "He acts like an animal, has an animal's habits!" ~Blanche
-- The rape scene (Scene 10) is never shown directly on stage, Williams uses "plastic theatre" to
+- The rape scene (Scene 10) is never shown directly on stage, Williams uses "plastic [theatre](/glossary/)" to
   convey it through sound and lighting
 
 **Key Comparison:** Both texts reveal the hypocrisy of sexual norms, women are simultaneously
@@ -325,7 +325,7 @@ Fabrications, and contrasts her with Stanley, who represents a brutal, unvarnish
   and Mitch as a weapon.
 - > "I've been on to you from the start!" ~Stanley
 - Stanley's "truth" is also selective, he ignores his own violence and infidelity while condemning
-  Blanche's sexual history
+  Blanche's sexual [history](/glossary/)
 - The play's climax (the rape) occurs offstage, in a space of narrative ambiguity. Neither Stella
   nor the audience witnesses it directly, and Stella's subsequent denial ("I couldn't believe her
   story and go on living with Stanley") mirrors the town's denial in Chronicle.

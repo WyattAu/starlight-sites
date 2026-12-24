@@ -20,7 +20,7 @@ description: "The describes an isolated system with fixed total energy Particle 
 The **microcanonical ensemble** describes an isolated system with fixed total energy $E$ Particle
 number $N$ And volume $V$.
 
-**History.** Ludwig Boltzmann proposed the counting entropy, $S$ proportional to $\ln W$, in 1877, in a short paper that drew little notice at the time; the idea had come to him as a shift from continuous to combinatorial arguments. Max Planck gave the relation its constant $k_B$ and its modern form $S = k_B \ln W$ in 1900-1901 while introducing the quantum of energy, and it is Planck's version that is engraved on Boltzmann's Vienna gravestone. Josiah Willard Gibbs's 1902 Statistical Mechanics then placed the microcanonical ensemble at the foundation of the subject.
+**History.** Ludwig Boltzmann proposed the counting [entropy](/glossary/), $S$ proportional to $\ln W$, in 1877, in a short paper that drew little notice at the time; the idea had come to him as a shift from continuous to combinatorial arguments. Max Planck gave the relation its constant $k_B$ and its modern form $S = k_B \ln W$ in 1900-1901 while introducing the quantum of energy, and it is Planck's version that is engraved on Boltzmann's Vienna gravestone. Josiah Willard Gibbs's 1902 Statistical Mechanics then placed the microcanonical ensemble at the foundation of the subject.
 
 **Ponder (attempt the logarithm).** Boltzmann's entropy is the logarithm of the state count. Attempt to derive the logarithm rather than assume it: when two independent systems are combined, their state counts multiply, $\Omega = \Omega_1 \Omega_2$. Which property of entropy forces $S = c \ln \Omega$, and what fixes the constant $c$?
 
@@ -91,7 +91,7 @@ $$
 \left\langle \sum_i \mathbf{r}_i \cdot \frac{\partial \mathcal{H}}{\partial \mathbf{r}_i} \right\rangle = -3Nk_B T
 $$
 
-For a power-law potential $U \propto r^n$ This gives:
+For a [power](/glossary/)-law potential $U \propto r^n$ This gives:
 
 $$
 \langle K \rangle = \frac{n}{2}\langle U \rangle
@@ -105,7 +105,7 @@ $$
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Equivalence needs additive energy and a concave $S(E)$. With long-ranged forces, energy no longer scales with volume per particle, $\Delta E/E$ need not vanish, and the microcanonical ensemble allows a negative specific heat: a gravitating cluster that radiates energy away heats up, which the canonical ensemble's bath forbids. A non-concave $S(E)$ makes the Legendre transform $\inf_E [E - \beta^{-1} S(E)]$ non-invertible: the canonical ensemble never visits the states between the concave hull's tangency points, and the two ensembles genuinely disagree.
+Equivalence needs additive energy and a concave $S(E)$. With long-ranged forces, energy no longer scales with volume per particle, $\Delta E/E$ need not vanish, and the microcanonical ensemble allows a negative specific [heat](/glossary/): a gravitating cluster that radiates energy away heats up, which the canonical ensemble's bath forbids. A non-concave $S(E)$ makes the Legendre transform $\inf_E [E - \beta^{-1} S(E)]$ non-invertible: the canonical ensemble never visits the states between the concave hull's tangency points, and the two ensembles genuinely disagree.
 
 </div>
 </details>
@@ -202,7 +202,7 @@ At high $T$ ($n \gg N$): $E \approx Nk_B T$ (equipartition, each oscillator has 
 The paramagnet above counts binary choices, one spin at a time. The **Einstein solid**, Albert
 Einstein's 1907 model of a crystal, counts energy quanta instead, and it is the canonical on-ramp
 to temperature: two of these solids sharing energy across a wall generate the entropy definition
-of $T$, the meaning of thermal equilibrium, and the Boltzmann distribution, all with integer
+of $T$, the meaning of thermal [equilibrium](/glossary/), and the Boltzmann distribution, all with integer
 arithmetic small enough to check by hand.
 
 **The model.** A solid of $N$ independent harmonic oscillators, all of frequency $\omega$, holds
@@ -485,7 +485,7 @@ that disagree until the thermodynamic limit erases the difference.
 ## Cross-References
 
 - **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The canonical ensemble is the fixed-temperature counterpart to the microcanonical ensemble, with equivalent predictions in the thermodynamic limit.
-- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The microcanonical entropy $S = k_B \ln \Omega$ provides the microscopic foundation for the second law of thermodynamics.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The microcanonical entropy $S = k_B \ln \Omega$ provides the microscopic foundation for the [second law of thermodynamics](/glossary/).
 - **[The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/)**: The grand canonical ensemble further extends the framework to systems that exchange both energy and particles with a reservoir.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)

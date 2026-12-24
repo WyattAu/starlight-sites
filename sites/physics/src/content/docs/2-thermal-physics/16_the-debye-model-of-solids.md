@@ -17,7 +17,7 @@ description: "The treats all atoms as independent quantum oscillators with the s
 }
 </script>
 
-**History.** Einstein's 1907 solid was the first application of quantum ideas to matter: quantised oscillators made the specific heat fall at low temperature where classical equipartition demanded the constant $3Nk_B$ of Dulong-Petit. But Walther Nernst's low-temperature measurements around 1910-1911 exposed the model's wrong shape: experiments showed a power law, not an exponential freeze-out. Peter Debye's 1912 fix treated the lattice as a continuum of sound waves with a cutoff chosen to fit exactly $3N$ modes, and the $T^3$ law emerged from the $\omega^2$ density of states. The phonon concept was born in that calculation.
+**History.** Einstein's 1907 solid was the first application of quantum ideas to matter: quantised oscillators made the specific [heat](/glossary/) fall at low temperature where classical equipartition demanded the constant $3Nk_B$ of Dulong-Petit. But Walther Nernst's low-temperature measurements around 1910-1911 exposed the model's wrong shape: experiments showed a [power](/glossary/) law, not an exponential freeze-out. Peter Debye's 1912 fix treated the lattice as a continuum of sound waves with a cutoff chosen to fit exactly $3N$ modes, and the $T^3$ law emerged from the $\omega^2$ density of states. The phonon concept was born in that calculation.
 
 **Ponder (attempt the exponent).** Experiment says $C_V \propto T^3$ at low temperature; Einstein's model gives an exponential. Attempt to find which structural feature of the mode spectrum decides the low-temperature shape: what does a solid do at temperature $T$ when its spectrum has a gap (Einstein) versus a continuum reaching zero (Debye)?
 
@@ -236,7 +236,7 @@ The average sound speed $v_s$ used in the Debye model must account for both long
 2. (E) Compute the low-temperature heat capacity of one mole of an insulating crystal with $\theta_D = 300\,\text{K}$ at $T = 4\,\text{K}$, and compare with the classical Dulong-Petit value $3R$.
 3. (M) Derive the $T^3$ exponent from the Debye integral: at $T \ll \theta_D$ the upper limit runs to infinity, the integral converges to $4\pi^4/15$, and $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. Show each step.
 4. (M) Einstein's model suppresses low-temperature heat capacity exponentially, Debye's as a power law. Compute the Einstein suppression factor at $T = \theta_E/10$ and decide which model the insulating crystals' measured $C \propto T^3$ vindicates.
-5. (H) Trap: "The Debye model assumes one constant sound velocity for modes whose wavelength is two lattice spacings, so the model is wrong for real crystals and the measured $\theta_D$ is meaningless." Diagnose what is true, what is the wrong conclusion, and why the low-temperature limit is exact anyway.
+5. (H) Trap: "The Debye model assumes one constant sound [velocity](/glossary/) for modes whose wavelength is two lattice spacings, so the model is wrong for real crystals and the measured $\theta_D$ is meaningless." Diagnose what is true, what is the wrong conclusion, and why the low-temperature limit is exact anyway.
 6. (M) Compute the mean sound speed from one longitudinal and two transverse branches with $v_L = 5.0\,\text{km/s}$ and $v_T = 3.0\,\text{km/s}$, using $3/v_s^3 = 1/v_L^3 + 2/v_T^3$.
 7. (M) Derive the exponent from the phase-space dimension: show a $d$-dimensional crystal's low-temperature heat capacity scales as $T^d$, and state what a two-dimensional crystal's phonon contribution would be.
 8. (H) Synthesis: a metal's low-temperature heat capacity is $C = \gamma T + A T^3$. Design the measurement that separates the electron and phonon contributions, and compute $\theta_D$ from $A = 0.60\,\text{mJ/(mol K}^4)$.
@@ -279,7 +279,7 @@ integrand dies exponentially past a few $x$), evaluate the standard
 integral $\int_0^\infty \frac{x^4e^x}{(e^x-1)^2}dx = \frac{4\pi^4}{15}$,
 and collect constants: $C_V = \frac{12\pi^4}{5}Nk_B(T/\theta_D)^3$. The
 $T^3$ is the acoustic phase space: modes within energy $kT$ of zero
-occupy a sphere in momentum space whose volume grows as $T^3$.
+occupy a sphere in [momentum](/glossary/) space whose volume grows as $T^3$.
 
 **4.** Einstein at $T = \theta_E/10$: every oscillator's contribution
 carries the factor $(\theta_E/T)^2 e^{\theta_E/T}/(e^{\theta_E/T}-1)^2
@@ -334,7 +334,7 @@ solid-state physics.)
 
 - [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/) -- The heat capacity $C_V$ derived from the Debye model is an example of the response functions treated in that chapter.
 - [Ising Model and Mean-Field Theory](/2-thermal-physics/ising-model-and-mean-field-theory/) -- Both the Debye model and mean-field theory illustrate how simplified models capture essential physics of phase transitions and collective excitations.
-- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/) -- Phonon transport and thermal conductivity connect the equilibrium Debye model to irreversible thermodynamic processes.
+- [Irreversible Thermodynamics and Fluctuations](/2-thermal-physics/irreversible-thermodynamics-and-fluctuations/) -- Phonon transport and thermal conductivity connect the [equilibrium](/glossary/) Debye model to irreversible thermodynamic processes.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)

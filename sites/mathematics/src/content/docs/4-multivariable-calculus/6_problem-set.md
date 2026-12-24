@@ -37,7 +37,7 @@ If you get this wrong, revise: Section 1.4 The Gradient.
 ### Problem 2
 
 Let $f(x,y) = x^3 - 3xy^2 + y^3$. Find all critical points and classify them using the second
-Derivative test.
+[Derivative](/glossary/) test.
 
 <details>
 <summary>Solution</summary>
@@ -50,7 +50,7 @@ If $y = x$: $f_y = 3x(-2x + x) = -3x^2 = 0$ So $x = 0$. Point: $(0,0)$.
 
 If $y = -x$: $f_y = 3(-x)(2x + x) = -9x^2 = 0$ So $x = 0$. Point: $(0,0)$.
 
-The only critical point is $(0, 0)$. Now $f_{xx} = 6x$, $f_{yy} = -6x + 6y$, $f_{xy} = -6y$.
+The only [critical point](/glossary/) is $(0, 0)$. Now $f_{xx} = 6x$, $f_{yy} = -6x + 6y$, $f_{xy} = -6y$.
 
 At $(0,0)$: $D = 0 \cdot 0 - 0 = 0$. The second derivative test is inconclusive.
 
@@ -99,7 +99,7 @@ $$
 \frac{\partial z}{\partial x} = -\frac{F_x}{F_z} = -\frac{2}{3}
 $$
 
-If you get this wrong, revise: Section 1.9 Implicit Differentiation.
+If you get this wrong, revise: Section 1.9 Implicit [Differentiation](/glossary/).
 
 </details>
 
@@ -252,7 +252,7 @@ If you get this wrong, revise: Section 3.3 Green's Theorem.
 
 ### Problem 11
 
-Compute the curl and divergence of $\mathbf{F} = (yz,\, xz,\, xy)$.
+Compute the curl and [divergence](/glossary/) of $\mathbf{F} = (yz,\, xz,\, xy)$.
 
 <details>
 <summary>Solution</summary>
@@ -273,7 +273,7 @@ $$
 \nabla \cdot \mathbf{F} = \frac{\partial (yz)}{\partial x} + \frac{\partial (xz)}{\partial y} + \frac{\partial (xy)}{\partial z} = 0 + 0 + 0 = 0
 $$
 
-Since the curl is zero and the domain is connected, $\mathbf{F}$ is conservative. Indeed,
+Since the curl is zero and the [domain](/glossary/) is connected, $\mathbf{F}$ is conservative. Indeed,
 $\mathbf{F} = \nabla(xyz)$.
 
 If you get this wrong, revise: Section 3.4 Curl and Divergence.
@@ -333,7 +333,7 @@ If you get this wrong, revise: Section 3.6 Divergence Theorem.
 
 ### Problem 14
 
-Find a potential function for $\mathbf{F} = (2x + y,\, x + 2z,\, 2y)$.
+Find a potential [function](/glossary/) for $\mathbf{F} = (2x + y,\, x + 2z,\, 2y)$.
 
 <details>
 <summary>Solution</summary>
@@ -362,7 +362,7 @@ If you get this wrong, revise: Section 3.7 Conservative Fields and Potential Fun
 
 ### Problem 20
 
-Evaluate the surface integral $\iint_S (x^2 + y^2)\, dS$ where $S$ is the cylinder $x^2 + y^2 = 4$,
+Evaluate the surface [integral](/glossary/) $\iint_S (x^2 + y^2)\, dS$ where $S$ is the cylinder $x^2 + y^2 = 4$,
 $0 \leq z \leq 3$.
 
 <details>
@@ -617,7 +617,7 @@ If you get this wrong, revise: Section 2.5 Coordinate System Worked Examples.
 
 ## Intuition
 
-Multivariable calculus extends the ideas of single-variable calculus to higher dimensions. The gradient replaces the derivative as the direction of steepest ascent, and level curves become contour maps of a terrain. Double and triple integrals accumulate quantities over regions and volumes, just as single integrals accumulate over intervals. The major theorems, Green's, Stokes', and the divergence theorem, all say the same thing in different costumes: the total circulation or flux through a boundary equals the integral of the curl or divergence inside. This is the fundamental principle that local behaviour determines global outcomes.
+Multivariable calculus extends the ideas of single-[variable](/glossary/) calculus to higher dimensions. The gradient replaces the derivative as the direction of steepest ascent, and level curves become contour maps of a terrain. Double and triple integrals accumulate quantities over regions and volumes, just as single integrals accumulate over intervals. The major theorems, Green's, Stokes', and the divergence theorem, all say the same thing in different costumes: the total circulation or flux through a boundary equals the integral of the curl or divergence inside. This is the fundamental principle that local behaviour determines global outcomes.
 
 ## Common Pitfalls
 
@@ -627,7 +627,7 @@ Multivariable calculus extends the ideas of single-variable calculus to higher d
 - **Wrong gradient direction.** The gradient $\nabla f$ points in the direction of steepest ascent,
   not descent. **Fix:** $\nabla f$ gives the direction of maximum rate of increase; $-\nabla f$
   gives steepest descent.
-- **Confusing the Jacobian and Hessian.** Jacobian: matrix of first partial derivatives (for
+- **Confusing the Jacobian and Hessian.** Jacobian: [matrix](/glossary/) of first partial derivatives (for
   transformations). Hessian: matrix of second partial derivatives (for convexity). **Fix:** Jacobian
   $J_{ij} = \frac{\partial f_i}{\partial x_j}$; Hessian
   $H_{ij} = \frac{\partial^2 f}{\partial x_i \partial x_j}$.
@@ -658,12 +658,12 @@ $\blacksquare$
 
 ## Summary
 
-- Partial derivatives: treat other variables as constants; chain rule for multivariable functions.
+- Partial derivatives: treat other variables as constants; [chain rule](/glossary/) for multivariable functions.
 - Gradient $\nabla f = (f_x, f_y)$: direction of steepest ascent; level curves are perpendicular to
   $\nabla f$.
-- Multiple integrals: Fubini's theorem allows iterated integration; change order with care on
+- Multiple integrals: Fubini's theorem allows iterated [integration](/glossary/); change order with care on
   bounds.
-- Jacobian determinant: accounts for area/volume scaling under coordinate transformations.
+- Jacobian [determinant](/glossary/): accounts for area/volume scaling under coordinate transformations.
 
 ## Cross-References
 

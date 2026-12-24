@@ -22,9 +22,9 @@ description: "Systems of linear equations: Gaussian elimination, existence and u
 Attempt these from memory *before* reading.
 
 - What are the three possible outcomes for a linear system?
-- What does it mean for a matrix to be in row echelon form? Reduced form?
+- What does it [mean](/glossary/) for a [matrix](/glossary/) to be in row echelon form? Reduced form?
 - What does pivoting protect against, and why is it needed at all?
-- State the rank-nullity theorem and say what it predicts for an $m \times n$
+- State the [rank](/glossary/)-nullity theorem and say what it predicts for an $m \times n$
   system.
 - When is the least-squares solution the right answer?
 
@@ -35,7 +35,7 @@ form, so knowing what you are allowed to conclude from one is the skill.
 ## Motivation: elimination is a change of basis, not an algorithm
 
 Gaussian elimination is usually taught as a procedure with steps. It is better
-understood as applying a sequence of *invertible* row operations, each of which
+understood as applying a [sequence](/glossary/) of *invertible* row operations, each of which
 is multiplication by a simple matrix.
 
 $$
@@ -226,7 +226,7 @@ $$
 If $A$ has full column rank, then $A^T A$ is invertible and
 $\hat{\mathbf{x}} = (A^T A)^{-1} A^T \mathbf{b}$.
 
-_Proof._ The error vector $\mathbf{e} = A\mathbf{x} - \mathbf{b}$ is minimised when
+_Proof._ The error [vector](/glossary/) $\mathbf{e} = A\mathbf{x} - \mathbf{b}$ is minimised when
 $\mathbf{e} \perp \mathrm{col}(A)$ I.e., when $A^T \mathbf{e} = \mathbf{0}$. This gives
 $A^T(A\mathbf{x} - \mathbf{b}) = \mathbf{0}$ Or $A^T A \mathbf{x} = A^T \mathbf{b}$. If $A$ has full
 column rank, then $\ker(A) = \{\mathbf{0}\}$ So $\ker(A^T A) = \ker(A) = \{\mathbf{0}\}$ Meaning
@@ -325,8 +325,8 @@ The solution space is a 2-dimensional affine subspace (a plane) in $\mathbb{R}^4
 - **Not every system has a solution.** Always check consistency via the Rouche--Capelli theorem
   before attempting to solve.
 - **When a system has infinitely many solutions, the solution set is an affine subspace, not a
-  vector space.** The general solution is $\mathbf{x} = \mathbf{x}_p + \mathbf{x}_h$ where
-  $\mathbf{x}_p$ is a particular solution and $\mathbf{x}_h$ is any element of the null space.
+  [vector space](/glossary/).** The general solution is $\mathbf{x} = \mathbf{x}_p + \mathbf{x}_h$ where
+  $\mathbf{x}_p$ is a particular solution and $\mathbf{x}_h$ is any element of the [null space](/glossary/).
   The null space is a vector space, but the affine shift by $\mathbf{x}_p$ means the solution set
   does not contain $\mathbf{0}$ (unless $\mathbf{x}_p = \mathbf{0}$).
 - **Do not confuse the number of equations with the number of unknowns.** A system with more
@@ -336,7 +336,7 @@ The solution space is a 2-dimensional affine subspace (a plane) in $\mathbb{R}^4
 
 ### 4.8 Intuition: What Does Gaussian Elimination Do Geometrically?
 
-Each elementary row operation corresponds to a geometric operation on the system of equations. In
+Each elementary row operation corresponds to a geometric operation on the [system of equations](/glossary/). In
 $\mathbb{R}^3$, each equation $a_1 x + a_2 y + a_3 z = b$ defines a plane. The solution to the
 system is the intersection of all these planes.
 
@@ -346,7 +346,7 @@ system is the intersection of all these planes.
   the line of intersection of the two original planes.
 
 Gaussian elimination systematically rotates and translates the planes so that their intersection
-becomes apparent. After reduction to row echelon form, the last equation involves only one variable,
+becomes apparent. After reduction to row echelon form, the last equation involves only one [variable](/glossary/),
 the second-to-last involves at most two variables, and so on. Back substitution then recovers all
 variables one at a time, starting from the simplest equation.
 
@@ -412,7 +412,7 @@ $\blacksquare$
 
 Gaussian elimination is the systematic process of untangling a web of simultaneous constraints. Each equation in a linear system defines a hyperplane in some high-dimensional space, and a solution is a point where all hyperplanes intersect. Row reduction is the algebraic equivalent of rotating and sliding these hyperplanes until they reveal their intersection evidently. When you swap rows, you are re-ordering which constraint you address first. When you multiply a row by a scalar, you are rescaling a constraint without changing the solution set. When you add a multiple of one row to another, you are using one equation to eliminate a variable from another -- the same logic as solving two equations with two unknowns by substitution.
 
-The deeper insight is that row reduction preserves the solution space while simplifying its description. The row echelon form makes the structure of the solution set transparent: pivot columns identify the dependent variables, free columns identify the independent degrees of freedom, and the rank tells you the dimension of the solution space. This is why the same technique extends to function spaces and operator theory, where infinite-dimensional systems of equations arise logically.
+The deeper insight is that row reduction preserves the solution space while simplifying its description. The row echelon form makes the structure of the solution set transparent: pivot columns identify the dependent variables, free columns identify the independent degrees of freedom, and the rank tells you the dimension of the solution space. This is why the same technique extends to [function](/glossary/) spaces and operator theory, where infinite-dimensional systems of equations arise logically.
 
 ## Counterexamples worth knowing by name
 
@@ -448,19 +448,19 @@ equations answer it.
   degree, nested dissection -- are where the practical gains live.
 - **Iterative methods.** For very large systems, factorisation is too
   expensive and Krylov subspace methods (conjugate gradient, GMRES) are used
-  instead; their convergence theory is where the research is.
+  instead; their [convergence](/glossary/) theory is where the research is.
 - **Randomised linear algebra.** Sketching a large system down to a smaller
-  one and solving that, with probability bounds on the error.
+  one and solving that, with [probability](/glossary/) bounds on the error.
 - **Rounding-error analysis.** The classic backward-error results are decades
   old, and extending them to structured and low-rank matrices is active.
-- **Complexity.** Whether Gaussian elimination is optimal, and the exponent of
+- **Complexity.** Whether Gaussian elimination is optimal, and the [exponent](/glossary/) of
   matrix multiplication, connect this page to the open problem on the
   [matrices page](/2-linear-algebra/matrices/).
 
 ## Interleaving problems
 
 Mix these with [Linear Independence, Span, Basis and
-Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/),
+Dimension](/2-linear-algebra/linear-independence-span-[basis](/glossary/)-and-dimension/),
 [Matrices](/2-linear-algebra/matrices/), [Eigenvalues and
 Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Singular
 Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
@@ -471,7 +471,7 @@ Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
    and say what the null space is.
 2. (Matrices.) Show that a system is uniquely solvable exactly when the
    coefficient matrix is invertible, and that this is equivalent to a non-zero
-   determinant and to full rank. Three statements, one fact.
+   [determinant](/glossary/) and to full rank. Three statements, one fact.
 3. (LU.) Carry out elimination on a $3\times3$ matrix and read the multipliers
    off into $L$. Verify $A = LU$ by multiplication, and explain why $U$ has the
    pivots on its diagonal.
@@ -479,7 +479,7 @@ Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
    diagonal entries, and explain why that makes reduction to triangular form
    the standard route to eigenvalues.
 5. (Inner products.) Derive the normal equations $A^TAx = A^Tb$ from the
-   geometry: the residual $b - Ax$ must be orthogonal to the column space. Then
+   geometry: the residual $b - Ax$ must be orthogonal to the [column space](/glossary/). Then
    explain why orthogonality, rather than "as close as possible", is the real
    condition.
 6. (Numerical analysis.) Construct a $2\times2$ system where elimination
@@ -489,7 +489,7 @@ Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
 ## Cross-References
 
 - **[Matrices](/2-linear-algebra/matrices/)**: The coefficient matrix of a linear system determines its solvability via rank and determinant.
-- **[Linear Transformations](/2-linear-algebra/linear-transformations/)**: A system $A\mathbf{x} = \mathbf{b}$ can be viewed as finding the preimage of $\mathbf{b}$ under the linear transformation defined by $A$.
+- **[Linear Transformations](/2-linear-algebra/linear-transformations/)**: A system $A\mathbf{x} = \mathbf{b}$ can be viewed as finding the preimage of $\mathbf{b}$ under the [linear transformation](/glossary/) defined by $A$.
 - **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The pseudoinverse derived from the SVD provides the minimum-norm least squares solution to inconsistent systems.
 
 ---

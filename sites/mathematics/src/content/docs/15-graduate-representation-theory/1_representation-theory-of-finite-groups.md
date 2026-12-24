@@ -22,8 +22,8 @@ where the tools are much sharper.
 
 Attempt these from memory *before* reading.
 
-- Define a representation of a group $G$ on a vector space $V$.
-- What does it mean for a representation to be irreducible?
+- Define a representation of a group $G$ on a [vector space](/glossary/) $V$.
+- What does it [mean](/glossary/) for a representation to be irreducible?
 - State Schur's lemma.
 - What is the character of a representation?
 - How many irreducible representations does a finite group have?
@@ -35,7 +35,7 @@ and it is unusable: from the table alone, answering "is this group isomorphic to
 that one?" or "does this group have a subgroup of order 12?" is genuinely hard.
 
 A **representation** is a homomorphism $\rho : G \to GL(V)$ -- every group
-element becomes an invertible matrix, and the multiplication table becomes
+element becomes an invertible [matrix](/glossary/), and the multiplication table becomes
 matrix multiplication. The point is not that matrices are familiar. The point is
 that a representation *decomposes*, and the pieces into which it decomposes are
 the irreducible representations. Group theory becomes a classification problem
@@ -56,13 +56,13 @@ regular representation.
 
 ## Definitions
 
-**Definition (F).** A **representation** of $G$ on a complex vector space $V$
+**Definition (F).** A **representation** of $G$ on a complex [vector](/glossary/) space $V$
 is a homomorphism $\rho : G \to GL(V)$. It is **irreducible** if the only
 $G$-invariant subspaces are ${0}$ and $V$.
 
 **Definition (F).** The **character** of $\rho$ is $\chi_\rho(g) = \operatorname{tr}(\rho(g))$.
 
-The character is a *class function*: it is constant on conjugacy classes,
+The character is a *class [function](/glossary/)*: it is constant on conjugacy classes,
 because trace is invariant under conjugation. That is why characters are
 recorded in tables indexed by conjugacy classes -- and why the number of
 irreducibles equals the number of conjugacy classes.
@@ -78,7 +78,7 @@ $G$ and $\varphi : V \to W$ a $G$-linear map.
 *Proof idea.* $\ker \varphi$ and $\operatorname{im}\varphi$ are $G$-invariant,
 so by irreducibility each is $0$ or everything. For (1), $\varphi$ cannot be
 injective and surjective at once or it would be an isomorphism. For (2), $V$ is
-finite-dimensional over $\mathbb{C}$ so $\varphi$ has an eigenvalue $\lambda$;
+finite-dimensional over $\mathbb{C}$ so $\varphi$ has an [eigenvalue](/glossary/) $\lambda$;
 then $\varphi - \lambda I$ is $G$-linear with non-trivial kernel, so by
 irreducibility it is zero. $\blacksquare$
 
@@ -95,7 +95,7 @@ which is $G$-linear for any linear $T$, then read off what Schur's lemma says
 about it.
 
 **Worked example (U).** For an irreducible $V$ and any $v, w \in V$, apply the
-averaged rank-one operator $T(x) = \langle x, w\rangle v$. Schur's lemma gives
+averaged [rank](/glossary/)-one operator $T(x) = \langle x, w\rangle v$. Schur's lemma gives
 $\varphi = \lambda I$, and taking traces computes $\lambda = \langle v, w\rangle / \dim V$. Rearranged:
 
 $$
@@ -112,7 +112,7 @@ orthogonality relation in the subject comes from this one computation.
 
 **Theorem (U, orthogonality).** The irreducible characters are orthonormal:
 $\langle \chi_i, \chi_j \rangle = \delta_{ij}$. Every character is a
-non-negative integer combination of irreducible characters, and the
+non-negative integer [combination](/glossary/) of irreducible characters, and the
 multiplicity of $\chi_i$ in $V$ is $\langle \chi_V, \chi_i \rangle$.
 
 **Worked example (U, the character table of $S_3$).** $S_3$ has three conjugacy
@@ -251,9 +251,9 @@ framework.
   constrains the group: $G$ is solvable iff every character degree is coprime
   to its prime factors... the precise statement is the Itô–Michler theorem, and
   the converse directions of several such results are recent.
-- **Categorification.** Khovanov homology categorifies the Jones polynomial;
+- **Categorification.** Khovanov homology categorifies the Jones [polynomial](/glossary/);
   geometric representation theory categorifies the entire character theory.
-  This is where representation theory meets topology.
+  This is where representation theory meets [topology](/glossary/).
 
 ### More counterexamples
 

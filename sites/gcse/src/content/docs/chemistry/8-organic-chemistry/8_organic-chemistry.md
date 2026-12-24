@@ -22,13 +22,13 @@ categories:
 
 ## Organic Chemistry
 
-> **Info:** Board Coverage AQA Paper 2 | Edexcel Paper 2 | OCR A Gateway C5 & C6 | WJEC C4
+> **Info:** Board Coverage AQA [Paper](/glossary/) 2 | Edexcel Paper 2 | OCR A Gateway C5 & C6 | WJEC C4
 >
 ## 1. Introduction to Organic Chemistry
 
 ### 1.1 What Is Organic Chemistry?
 
-**Organic chemistry** is the study of carbon compounds. Carbon is unique because each carbon atom
+**Organic chemistry** is the study of carbon compounds. Carbon is unique because each carbon [atom](/glossary/)
 Can form four covalent bonds and can bond with other carbon atoms to form chains and rings of
 virtually unlimited length. This property, called **catenation**, gives rise to millions of known
 Organic compounds.
@@ -56,7 +56,7 @@ Chemical properties, and successive members differing by CH$_2$.
 - Same functional group
 - Similar chemical properties (the functional group determines the reactions)
 - Gradual change in physical properties (e.g. Boiling point increases with chain length)
-- Each successive member differs by CH$_2$ (relative molecular mass increases by 14)
+- Each successive member differs by CH$_2$ (relative molecular [mass](/glossary/) increases by 14)
 
 The regular change in physical properties is a consequence of increasing molecular size. Longer
 Chains have stronger London dispersion forces between molecules, leading to higher boiling points,
@@ -115,7 +115,7 @@ to two hydrogens each. Total hydrogens: $2 \times 3 + (n-2) \times 2 = 6 + 2n - 
 </div>
 
 **Trend:** Boiling point increases with chain length due to stronger London forces (more surface
-Area for intermolecular attraction, more electrons to polarise).
+[Area](/glossary/) for intermolecular attraction, more electrons to polarise).
 
 ### 2.2 Combustion of Alkanes
 
@@ -143,7 +143,7 @@ Strongly than oxygen, preventing oxygen transport in the blood. Incomplete combu
 because CO is produced without any visible or olfactory warning.
 
 Incomplete combustion occurs when the oxygen supply is insufficient. The extent of incompleteness
-Depends on the oxygen-to-fuel ratio. With very limited oxygen, solid carbon (soot) is produced; with
+Depends on the oxygen-to-fuel [ratio](/glossary/). With very limited oxygen, solid carbon (soot) is produced; with
 moderately limited oxygen, carbon monoxide is produced.
 
 ### 2.3 Halogenation of Alkanes
@@ -455,7 +455,7 @@ $$
 - React with carbonates to produce a salt, water, and CO$_2$
 - React with metals to produce a salt and hydrogen
 - Form salts called carboxylates (e.g. Sodium ethanoate)
-- Weak acids (partially dissociate in solution)
+- Weak acids (partially dissociate in [solution](/glossary/))
 - Higher boiling points than alkanes and alcohols of similar size (form dimers via hydrogen bonding)
 
 Carboxylic acids are weak acids because the O-H bond in the -COOH group is only partially
@@ -485,7 +485,7 @@ $$
 ### 5.4 Esters
 
 Esters are formed when a carboxylic acid reacts with an alcohol (esterification). This is a
-**condensation reaction** (water is eliminated).
+**[condensation](/glossary/) reaction** (water is eliminated).
 
 The reaction is catalysed by a strong acid (e.g. Concentrated sulfuric acid). The reaction is
 reversible, so the yield can be improved by using an excess of one reactant or by removing the water
@@ -502,7 +502,7 @@ Esters have distinctive sweet/fruity smells and are used in:
 ### 6.1 Formation of Crude Oil
 
 Crude oil is formed from the remains of microscopic marine organisms that died millions of years
-Ago. Under high pressure and temperature, these remains were converted into a mixture of
+Ago. Under high pressure and temperature, these remains were converted into a [mixture](/glossary/) of
 hydrocarbons. This process takes millions of years, making crude oil a non-renewable resource.
 
 ### 6.2 Fractional Distillation
@@ -583,7 +583,7 @@ $$
 | --------- | ----------- | -------------------- |
 | Starch    | Glucose     | Glycosidic bonds     |
 | Cellulose | Glucose     | Glycosidic bonds     |
-| Protein   | Amino acids | Peptide bonds        |
+| [Protein](/glossary/)   | Amino acids | Peptide bonds        |
 | DNA       | Nucleotides | Phosphodiester bonds |
 
 </div>
@@ -710,7 +710,7 @@ Conditions, may contaminate recycling streams if mixed with conventional plastic
 15. Write the balanced equation for the esterification of propanoic acid with ethanol, and name the
     ester produced.
 
-16. Calculate the maximum volume of CO$_2$ produced at RTP when 360 g of glucose undergoes
+16. Calculate the maximum [volume](/glossary/) of CO$_2$ produced at RTP when 360 g of glucose undergoes
     fermentation.
 
 17. Explain why the products of cracking always include at least one alkene.
@@ -822,7 +822,7 @@ with fewer hydrogen atoms relative to their carbon atoms.
 2. What mass of NaCl is produced when 11.7 g of sodium reacts with excess chlorine gas?
 
 3. A student performs a titration and obtains the following results: 24.8, 24.6, 24.7 cm$^3$. What
-    average titre should they use?
+    [average](/glossary/) titre should they use?
 
 4. Calculate the atom economy for the reaction:
     $2\mathrm{Na{} + \mathrm{Cl{}_2 \to 2\mathrm{NaCl{}$.

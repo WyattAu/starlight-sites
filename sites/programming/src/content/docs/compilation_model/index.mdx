@@ -6,7 +6,7 @@ date: 2026-12-22T00:00:00+00:00
 
 Every C++ program passes through a pipeline most developers never inspect: preprocessing, parsing into an AST, optimization as IR, code generation, and linking. Understanding that pipeline explains the errors and the costs that otherwise feel arbitrary -- ODR violations, link-order mysteries, template bloat, and why header-based builds scale so badly.
 
-This track has two chapters. The first follows one source file all the way to a binary, using real tool switches (-Xclang -ast-dump, -emit-llvm, -fdump-tree-all) so you can watch each stage yourself. The second covers C++20 modules: named modules, binary module interface files (.pcm, .gcm), module mappers, and how building consumers differs across GCC, Clang, and MSVC.
+This track has two chapters. The first follows one source file all the way to a binary, using real tool switches (-Xclang -ast-dump, -emit-llvm, -fdump-[tree](/glossary/)-all) so you can watch each stage yourself. The second covers C++20 modules: named modules, binary module [interface](/glossary/) files (.pcm, .gcm), module mappers, and how building consumers differs across GCC, Clang, and MSVC.
 
 ## Who should read this track
 
@@ -15,7 +15,7 @@ C++ developers who want to reason about build behavior rather than memorize fixe
 ## Reading order
 
 1. [Translation](./1_translation/) -- preprocessing to AST, symbol visibility, the linker, binary formats, and name mangling.
-2. [Modules](./2_modules/) -- module interfaces, BMI files, compilation of importers, and per-compiler module mapper differences.
+2. [Modules](./2_modules/) -- module interfaces, BMI files, compilation of importers, and per-[compiler](/glossary/) module mapper differences.
 
 ## What you will be able to do
 
@@ -26,4 +26,4 @@ C++ developers who want to reason about build behavior rather than memorize fixe
 
 ## Prerequisites
 
-Comfort with the C++ compile-and-run loop and the shell. No prior compiler experience needed. Pair with [Environment and Toolchain](../enviroment_and_toolchain/) for the surrounding build and dependency machinery.
+Comfort with the C++ compile-and-run [loop](/glossary/) and the shell. No prior compiler experience needed. Pair with [Environment and Toolchain](../enviroment_and_toolchain/) for the surrounding build and dependency machinery.

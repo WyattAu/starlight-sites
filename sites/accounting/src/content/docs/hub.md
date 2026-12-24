@@ -14,16 +14,16 @@ description: "Accounting built mechanics-first: the accounting equation as an in
 </script>
 
 Accounting is not a theorem-proof subject, and this site does not pretend otherwise. It is a
-mechanics-first subject: a small set of structural facts; the accounting equation, the
-double-entry rule, the accrual principle; generate everything else, and mastery means executing
+mechanics-first subject: a small set of structural facts; the [accounting equation](/glossary/), the
+double-entry rule, the [accrual principle](/glossary/); generate everything else, and mastery means executing
 the mechanics without error and knowing *why* each step is forced.
 
 ## The tracks
 
 - **[Foundations](/1-foundations/)**; the accounting equation stated as an invariant,
   double-entry as the rule that preserves it, debits and credits defined by their effect on the
-  equation's sides, and the trial balance as the invariant's check.
-- **[The Accounting Cycle](/2-the-accounting-cycle/)**; journalising, posting, adjusting
+  equation's sides, and the [trial balance](/glossary/) as the invariant's check.
+- **[The Accounting Cycle](/2-the-accounting-cycle/)**; journalising, [posting](/glossary/), adjusting
   entries (accruals and deferrals justified by the accrual principle), the adjusted trial
   balance, and the construction of the four statements; every step worked, every number
   traceable.
@@ -32,13 +32,13 @@ the mechanics without error and knowing *why* each step is forced.
 
 Every page here carries a fully worked example in which every number is traceable: transaction
 to journal entry to ledger to trial balance to statement. The examples are small enough to check
-by hand and complete enough to interlock; the income statement feeds retained earnings, which
-feeds the balance sheet, which must still balance, and the pages show it balancing.
+by hand and complete enough to interlock; the [income statement](/glossary/) feeds [retained earnings](/glossary/), which
+feeds the [balance sheet](/glossary/), which must still balance, and the pages show it balancing.
 
 ## The through-line
 
 The single structural fact of the subject is that the accounting equation is an invariant, and
-double-entry is the operation that preserves it. Everything else; adjusting entries, closing
+double-entry is the operation that preserves it. Everything else; [adjusting entries](/glossary/), closing
 entries, statement construction; is bookkeeping around that core, and pages here keep the
 invariant visible at each step rather than burying it under procedure.
 
@@ -94,7 +94,7 @@ the simplification is flagged; the flag is part of the standard, not an apology 
 
 ## The one-paragraph version
 
-Assets = Liabilities + Equity always. Every transaction posts equal debits and credits, which is
+Assets = Liabilities + [Equity](/glossary/) always. Every transaction posts equal debits and credits, which is
 why the equation holds after every transaction, not just at the end. The trial balance checks
 it, adjusting entries keep accrual honesty inside it, and the four statements are reports of it.
 That is the subject; the tracks execute it.

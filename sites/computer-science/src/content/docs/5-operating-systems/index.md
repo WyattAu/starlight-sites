@@ -56,7 +56,7 @@ An operating system (OS) is system software that manages computer hardware and s
 
 **Why it matters:** The OS is the invisible layer that makes your computer usable, it manages hardware so you don't have to write raw memory addresses or manually switch between programs. Understanding it explains why programs crash, why memory matters, and how virtualisation works.
 
-**The key insight:** The OS abstracts away hardware complexity through layers of indirection, virtual memory, process abstraction, and file systems all create the illusion of infinite, safe, organised resources.
+**The key insight:** The OS abstracts away hardware [complexity](/glossary/) through layers of indirection, virtual memory, process [abstraction](/glossary/), and file systems all create the illusion of infinite, safe, organised resources.
 
 ## Key Concepts
 
@@ -119,8 +119,8 @@ Each section includes:
 ## Cross-References
 
 - **Systems:** Computer architecture and hardware systems.
-- **Databases:** Transaction management and concurrency control.
-- **Computer Networks:** Network I/O and protocol handling.
+- **Databases:** [Transaction](/glossary/) management and concurrency control.
+- **Computer Networks:** Network I/O and [protocol](/glossary/) handling.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
@@ -129,7 +129,7 @@ Each section includes:
 
 1. **Confusing processes with threads.** A process is an isolated execution environment with its own address space; a thread is a lightweight execution unit within a process that shares memory with other threads. Spawning a new process is far more expensive than spawning a thread because it requires duplicating the address space.
 
-2. **Believing context switching is free.** Context switching involves saving and restoring CPU state, flushing TLBs, and potentially invalidating cache lines. On modern hardware it costs microseconds, but at high thread counts or scheduling frequencies it becomes a significant performance bottleneck.
+2. **Believing context switching is free.** Context switching involves saving and restoring CPU state, flushing TLBs, and potentially invalidating [cache](/glossary/) lines. On modern hardware it costs microseconds, but at high thread counts or scheduling frequencies it becomes a significant performance bottleneck.
 
 3. **Assuming the OS scheduler is "fair" in an intuitive sense.** Most schedulers use weighted fair queueing or priority-based preemption, not round-robin equality. A real-time process can starve a background process indefinitely if priorities are not managed correctly.
 

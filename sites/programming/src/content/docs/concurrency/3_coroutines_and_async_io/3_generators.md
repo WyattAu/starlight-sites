@@ -21,7 +21,7 @@ categories:
 ## Generators (`std::generator<T>`) and Synchronous Yielding
 
 This section covers C++23's `std::generator<T>`, `co_yield` as syntactic sugar, lazy evaluation
-Semantics, a comparison with Python generators, and a complete Fibonacci generator example with
+[Semantics](/glossary/), a comparison with Python generators, and a complete Fibonacci generator example with
 Composable pipeline operations.
 
 ## `std::generator<T>` (C++23)
@@ -50,7 +50,7 @@ $$
 \mathrm{co\_yield \; \mathrm{expr \;\equiv\; \mathrm{co\_await \; \mathrm{promise.yield\_value(\mathrm{expr)}}}}}
 $$
 
-This means that `co_yield` requires the promise type to have a `yield_value` method that returns an
+This means that `co_yield` requires the promise type to have a `yield_value` [method](/glossary/) that returns an
 Awaiter. The `std::generator` promise type internally stores the yielded value and returns a
 `std::suspend_always` awaiter to suspend the coroutine until the caller requests the next value.
 
@@ -62,7 +62,7 @@ Sequences, large data pipelines, or expensive computations where only a prefix o
 Needed.
 
 The memory usage of a generator is $\mathcal{O}(d)$ where $d$ is the depth of the coroutine's local
-Variable state that crosses a suspend point, constant and independent of the number of Values
+[Variable](/glossary/) [state](/glossary/) that crosses a suspend point, [constant](/glossary/) and independent of the number of Values
 produced.
 
 ## Comparison with Python Generators
@@ -71,12 +71,12 @@ produced.
 
 | Feature                     | Python `generator`                        | C++ `std::generator<T>` (C++23)                |
 | :-------------------------- | :---------------------------------------- | :--------------------------------------------- |
-| Syntax                      | `yield expr`                              | `co_yield expr`                                |
-| Return type                 | Implicit                                  | `std::generator<T>` or custom                  |
+| [Syntax](/glossary/)                      | `yield expr`                              | `co_yield expr`                                |
+| [Return](/glossary/) type                 | Implicit                                  | `std::generator<T>` or custom                  |
 | Type safety                 | Dynamically typed                         | Statically typed (templates)                   |
 | Lazy evaluation             | Yes                                       | Yes                                            |
 | Composable via `yield from` | Yes (`yield from gen`)                    | Via nested coroutine calls or range adapters   |
-| Exception propagation       | `throw` inside generator caught by caller | Same, exceptions propagate through `co_await` |
+| [Exception](/glossary/) propagation       | `throw` inside generator caught by caller | Same, exceptions propagate through `co_await` |
 | Standard library support    | Built-in since Python 2.2                 | C++23 (`<generator>`)                          |
 
 </div>
@@ -174,9 +174,9 @@ one element.
 
 ## Intuition
 
-**A generator is like a vending machine that dispenses values one at a time:** Instead of computing all values upfront (like a function that returns a vector), a generator computes values lazily, one per `co_yield`. It's like a vending machine that makes one snack when you press the button, then goes back to sleep until you press again. This is perfect for sequences that are expensive to compute or infinite (like Fibonacci numbers).
+**A generator is like a vending machine that dispenses values one at a time:** Instead of computing all values upfront (like a [function](/glossary/) that returns a vector), a generator computes values lazily, one per `co_yield`. It's like a vending machine that makes one snack when you press the button, then goes back to sleep until you press again. This is perfect for sequences that are expensive to compute or infinite (like Fibonacci numbers).
 
-**Why it matters:** `std::generator` (C++23) brings Python-style generators to C++. Instead of building entire vectors in memory, you can produce values on-demand. This enables composable pipelines (filter, transform, take) that process data lazily, saving both memory and compute time.
+**Why it matters:** `std::generator` (C++23) brings Python-style generators to C++. Instead of building entire vectors in memory, you can produce values on-demand. This enables composable pipelines (filter, transform, take) that [process](/glossary/) data lazily, saving both memory and compute time.
 
 **The key insight:** A generator suspends at each `co_yield`the frame stores the current position, so the next `co_await` or `co_yield` resumes exactly where it left off.
 
@@ -203,7 +203,7 @@ When `co_yield expr` is executed, the coroutine:
 2. The promise stores the value (by reference, copy, or move depending on the signature).
 3. `yield_value` returns a suspend-awaiter ( `std::suspend_always`), suspending the coroutine.
 4. The caller advances the generator's iterator via `++it`. Which resumes the coroutine.
-5. Execution continues after the `co_yield` until the next `co_yield`, `co_return` or end of scope.
+5. Execution continues after the `co_yield` until the next `co_yield`, `co_return` or end of [scope](/glossary/).
 
 ```cpp
 #include <generator>
@@ -292,7 +292,7 @@ int main() {
 | Suspend/resume     | Not supported                                           | Built-in (`co_yield` / `co_await`)        |
 | Complexity         | Boilerplate-heavy (`begin``end``operator++``operator*`) | Minimal, just write the body             |
 | Infinite sequences | Difficult (need sentinel tricks)                        | Natural (`while(true) { co_yield ...; }`) |
-| Exception safety   | Manual                                                  | Stack unwinding on unhandled exception    |
+| Exception safety   | Manual                                                  | [Stack](/glossary/) unwinding on unhandled exception    |
 | Composability      | Limited                                                 | Nest coroutines, use range adaptors       |
 | Memory overhead    | `sizeof(iterator)`                                      | Coroutine frame ( ~100-300 bytes)         |
 
@@ -301,7 +301,7 @@ int main() {
 ## Recursive Generators
 
 Generators can call themselves recursively. Each recursive invocation creates a new coroutine frame
-on the heap. This is useful for tree traversal, combinatorial generation, and recursive descent
+on the [heap](/glossary/). This is useful for [tree](/glossary/) traversal, combinatorial generation, and recursive descent
 Parsing.
 
 ```cpp
@@ -530,13 +530,13 @@ int main() {
 
 - **Dangling references in generators.** If `co_yield` yields a reference to a local variable that
   is modified before the caller reads it, the caller sees the modified value. Always yield by value
-  or ensure the referenced object is stable.
+  or ensure the referenced [object](/glossary/) is stable.
 - **Forgetting to advance.** A generator's values are only computed when the iterator is advanced.
   If you create a generator but never iterate it, the coroutine body never executes.
 - **Exception propagation.** If an exception is thrown inside a generator coroutine and not caught,
   it propagates to the caller on the next `++it` call. Always handle exceptions or document them.
 - **Lifetime of captured references.** If a generator coroutine captures a reference (via lambda or
-  reference parameter), the referenced object must outlive the generator.
+  reference [parameter](/glossary/)), the referenced object must outlive the generator.
 - **Range adaptor eager materialization.** Some range adaptors (like `std::views::reverse`) may need
   to buffer elements, defeating the lazy evaluation benefit of generators.
 

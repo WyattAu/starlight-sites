@@ -22,7 +22,7 @@ description: "Einstein's coefficients: (spontaneous emission), (stimulated emiss
 Einstein's coefficients: $A_{21}$ (spontaneous emission), $B_{21}$ (stimulated emission), $B_{12}$
 (absorption).
 
-At thermal equilibrium:
+At thermal [equilibrium](/glossary/):
 
 $$
 A_{21} + B_{21}\rho(\omega) = B_{12}\rho(\omega) \cdot \frac{g_1}{g_2} e^{\hbar\omega/(k_B T)}
@@ -95,7 +95,7 @@ $$
 $$
 
 where $R_p$ is the pump rate, $\sigma$ is the stimulated emission cross-section, $n_p$ is the
-photon density, $\tau_p$ is the photon cavity lifetime, and $\beta$ is the spontaneous emission
+[photon](/glossary/) density, $\tau_p$ is the photon cavity lifetime, and $\beta$ is the spontaneous emission
 factor.
 
 ### 9.6 Threshold Condition
@@ -121,7 +121,7 @@ reach femtoseconds.
 
 ### 9.8 Types of Lasers
 
-- **He-Ne laser** (gas, 632.8 nm): continuous wave, low power (mW), used in alignment and
+- **He-Ne laser** (gas, 632.8 nm): continuous wave, low [power](/glossary/) (mW), used in alignment and
   interferometry.
 - **Nd:YAG laser** (solid-state, 1064 nm): high power, pulsed or CW, used in machining and surgery.
 - **CO$_2$ laser** (gas, 10.6 $\mu$m): very high power, used in cutting and welding.

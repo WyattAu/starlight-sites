@@ -47,16 +47,16 @@ non-deterministic.
 
 The consequences of a data race include but are not limited to [N4950 §6.9.4.2]:
 
-1. **Torn reads/writes**: A read or write of a non-atomic variable may observe or produce a
+1. **Torn reads/writes**: A read or write of a non-atomic [variable](/glossary/) may observe or produce a
    partially updated value.
-2. **Reordering**: The compiler may reorder non-atomic accesses past synchronization points, since
+2. **Reordering**: The [compiler](/glossary/) may reorder non-atomic accesses past synchronization points, since
    data-race-free programs are the only programs the standard guarantees behavior for.
 3. **Optimization elimination**: The compiler may cache a value in a register and never re-read from
    memory, or may elide a store entirely.
 
 ## Critical Section
 
-A **critical section** is a region of code that accesses shared mutable state. Only one thread
+A **critical section** is a region of code that accesses shared [mutable](/glossary/) [state](/glossary/). Only one [thread](/glossary/)
 should execute within a critical section at a time to prevent data races. The mutual exclusion of
 Critical sections is the fundamental goal of synchronization primitives such as mutexes.
 
@@ -66,7 +66,7 @@ These terms are often confused but have distinct meanings:
 
 <div class="table-wrap">
 
-| Property                    | Data Race                    | Race Condition       |
+| Property                    | Data Race                    | [Race Condition](/glossary/)       |
 | --------------------------- | ---------------------------- | -------------------- |
 | Defined by the C++ standard | Yes [N4950 §6.9.4.2]         | No (informal)        |
 | Results in UB               | Always                       | Not necessarily      |
@@ -151,7 +151,7 @@ A benign data race in C++**.
 Even data races that appear harmless in practice can cause problems because:
 
 1. **Compiler optimizations.** The compiler may assume no data races and optimize accordingly. A
-   value loaded from memory may be cached in a register, causing subsequent loads to return stale
+   value loaded from memory may be cached in a register, causing subsequent loads to [return](/glossary/) stale
    data. A store may be elided if the compiler proves the value is overwritten later. These
    optimizations are valid under the "as-if" rule [N4950 §6.9.1] because a data race makes the
    program's behavior undefined.
@@ -160,14 +160,14 @@ Even data races that appear harmless in practice can cause problems because:
    order), so many data races appear benign. On ARM, POWER, or RISC-V, the hardware may reorder
    loads and stores, making torn reads and stale values far more likely.
 
-3. **Future-proofing.** Code that "works" today with benign data races may break when compiled with
+3. **Future-proofing.** Code that "works" today with benign data races may [break](/glossary/) when compiled with
    a different optimization level, a different compiler version, or a different CPU architecture.
 
 > **Caution:** Warning Writes, use a mutex or `std::atomic` [N4950 §6.9.4.2].
 ## Detecting Data Races with ThreadSanitizer
 
 **ThreadSanitizer** (TSan) is a compile-time instrumentation tool that detects data races at
-Runtime. It is available in GCC and Clang:
+[Runtime](/glossary/). It is available in GCC and Clang:
 
 ```bash
 ## Compile with ThreadSanitizer
@@ -175,7 +175,7 @@ g++ -std=c++23 -fsanitize=thread -g -O1 data_race_demo.cpp -o data_race_demo
 ./data_race_demo
 ```
 
-TSan reports data races with precise source locations and stack traces:
+TSan reports data races with precise source locations and [stack](/glossary/) traces:
 
 ```
 ==================
@@ -211,7 +211,7 @@ Conflicting access without a happens-before edge, it reports a data race.
 
 <div class="table-wrap">
 
-| Tool                         | Method                         | Strengths                                  |
+| Tool                         | [Method](/glossary/)                         | Strengths                                  |
 | ---------------------------- | ------------------------------ | ------------------------------------------ |
 | ThreadSanitizer (TSan)       | Compile-time instrumentation   | Precise, low false-positive rate           |
 | Helgrind (Valgrind)          | Dynamic binary instrumentation | No recompilation needed, works on binaries |
@@ -306,7 +306,7 @@ lines, use `alignas(128)` and adjust the padding accordingly.
 
 ### Contended vs Uncontended Locks
 
-An **uncontended** lock (no thread is waiting) costs ~25–50 cycles on x86. A **contended** lock
+An **uncontended** [lock](/glossary/) (no thread is waiting) costs ~25–50 cycles on x86. A **contended** lock
 Requires a kernel context switch, costing ~1,000–10,000 cycles depending on the OS and scheduler.
 The difference is two orders of magnitude.
 
@@ -385,7 +385,7 @@ default.
 
 ## Practical Data Race Bug and Fix
 
-Consider a real-world pattern: a lazily-initialized singleton accessed from multiple threads.
+Consider a real-world pattern: a lazily-initialized [singleton](/glossary/) accessed from multiple threads.
 
 ### The Bug
 
@@ -468,7 +468,7 @@ public:
 };
 ```
 
-Since C++11, the initialization of function-local static variables is guaranteed to be thread-safe
+Since C++11, the initialization of [function](/glossary/)-local static variables is guaranteed to be thread-safe
 [N4950 §6.9.2.2]. The compiler emits guard variables and implicit synchronization to ensure that
 Exactly one thread performs the initialization, and all other threads wait until it completes. This
 is the preferred idiom in modern C++.
@@ -486,7 +486,7 @@ is the preferred idiom in modern C++.
 **Assuming `volatile` prevents data races.** `volatile` in C++ tells the compiler not to optimize
 Away accesses to a variable. It does **not** provide atomicity, ordering, or thread safety. A
 `volatile int` accessed by two threads without synchronization is still a data race with undefined
-Behavior. `volatile` is for memory-mapped I/O and signal handlers, not concurrency [N4950 §6.9.1].
+Behavior. `volatile` is for memory-mapped I/O and signal handlers, not [concurrency](/glossary/) [N4950 §6.9.1].
 
 **Using `bool` flags instead of atomics.** A plain `bool` used as a signal between threads is a data
 Race. Even on architectures where `bool` loads and stores are atomic (x86), the compiler May cache
@@ -505,7 +505,7 @@ std::atomic<bool> ready{false};
 ```
 
 **Locking the wrong granularity.** A single global mutex for all shared state is correct but creates
-Unnecessary contention. A per-object mutex reduces contention but increases the risk of deadlock if
+Unnecessary contention. A per-[object](/glossary/) mutex reduces contention but increases the risk of [deadlock](/glossary/) if
 Locks are acquired in inconsistent order. Choose the granularity based on your access patterns and
 Measure.
 

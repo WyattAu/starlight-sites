@@ -63,7 +63,7 @@ debug = true
 
 | Field          | Purpose                                              |
 | -------------- | ---------------------------------------------------- |
-| `name`         | Crate name (must match `^[a-zA-Z0-9_-]+$`)           |
+| `name`         | [Crate](/glossary/) name (must match `^[a-zA-Z0-9_-]+$`)           |
 | `version`      | SemVer version (e.g., `0.1.0``1.2.3-beta.1`)         |
 | `edition`      | Rust edition (`2015``2018``2021``2024`)              |
 | `rust-version` | Minimum supported Rust version (MSRV)                |
@@ -124,7 +124,7 @@ expect_used = "warn"
 
 ### Inheriting Workspace Values
 
-Each member crate inherits from the workspace:
+Each member crate inherits from the [workspace](/glossary/):
 
 ```toml
 ## crates/core/Cargo.toml
@@ -194,7 +194,7 @@ pub struct Data {
 
 ### Feature Unification
 
-When two crates in the same dependency graph enable different features of a shared dependency, Cargo
+When two crates in the same dependency graph enable different features of a shared dependency, [Cargo](/glossary/)
 Unifies them, all enabled features are active for all dependents. This can cause unexpected
 Behavior:
 
@@ -392,7 +392,7 @@ cargo publish --allow-dirty # publish with uncommitted changes (not recommended)
 
 ### Unit Tests
 
-Unit tests live in the same file as the code they test, inside a `#[cfg(test)]` module:
+Unit tests live in the same file as the code they test, inside a `#[cfg(test)]` [module](/glossary/):
 
 ```rust
 fn add(a: i32, b: i32) -> i32 {
@@ -429,7 +429,7 @@ mod tests {
 
 ### Integration Tests
 
-Integration tests live in the `tests/` directory and test the crate as an external consumer would:
+Integration tests live in the `tests/` directory and test the crate as an external [consumer](/glossary/) would:
 
 ```
 my-crate/
@@ -688,7 +688,7 @@ async fn process_request(id: u64) {
 }
 ```
 
-The `#[instrument]` attribute automatically creates a span that logs function entry, exit, and
+The `#[instrument]` [attribute](/glossary/) automatically creates a span that logs function entry, exit, and
 Elapsed time. It captures all function arguments by default (use `skip` and `fields` to control what
 is captured).
 
@@ -744,7 +744,7 @@ Key features to enable:
 - `io-util`: Async I/O utilities
 - `fs`: Async file system operations
 - `time`: Timers and delays
-- `sync`: Async mutex, channels, watch, notify
+- `sync`: Async [mutex](/glossary/), channels, watch, notify
 
 ### `clap`CLI Argument Parsing
 
@@ -934,7 +934,7 @@ Chain attacks, and licensing issues. Minimize your dependency tree. Audit regula
 
 4. **Not writing integration tests.** Unit tests verify internal logic but do not test the public
    API. Integration tests exercise the crate as a consumer would, catching issues with module
-   visibility, feature gating, and API ergonomics.
+   [visibility](/glossary/), feature gating, and API ergonomics.
 
 5. **Unoptimized release builds.** The default `Cargo.toml` has minimal release profile settings.
    Add `lto = "thin"` and `codegen-units = 1` for significant performance improvements in

@@ -21,7 +21,7 @@ categories:
 
 ## AP Physics
 
-Comprehensive revision notes for AP Physics C, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Physics C, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
 These notes cover both Mechanics and Electricity & Magnetism, with a calculus-based approach
@@ -41,27 +41,27 @@ to prepare you for both the multiple-choice and free-response sections.
 
 ## Topics Covered
 
-- **Kinematics**, displacement, velocity, acceleration, projectile motion, free-fall, motion
+- **[Kinematics](/glossary/)**, displacement, velocity, acceleration, projectile motion, free-fall, motion
   graphs, vector components
 - **Newton's Laws**, force, mass, acceleration, friction, inclined planes, tension, systems of
   objects, free-body diagrams
-- **Work, Energy, and Power**, work-energy theorem, kinetic and potential energy, conservation of
+- **Work, Energy, and Power**, [work-energy theorem](/glossary/), kinetic and potential energy, conservation of
   energy, power, conservative vs non-conservative forces
-- **Momentum and Impulse**, linear momentum, impulse-momentum theorem, conservation of momentum,
+- **Momentum and Impulse**, linear momentum, impulse-momentum theorem, [conservation of momentum](/glossary/),
   elastic and inelastic collisions, centre of mass
 - **Rotational Motion**, torque, angular momentum, moment of inertia, rotational kinematics,
   rolling motion, angular energy
-- **Electrostatics**, Coulomb's law, electric fields, electric potential, Gauss's law, conductors
+- **Electrostatics**, [Coulomb's law](/glossary/), electric fields, electric potential, Gauss's law, conductors
   and insulators
-- **Circuits**, Ohm's law, Kirchhoff's rules, series and parallel circuits, capacitors, RC circuits
-- **Magnetism**, magnetic fields, Biot-Savart law, Ampere's law, Faraday's law, inductance, Lenz's
+- **Circuits**, [Ohm's law](/glossary/), Kirchhoff's rules, series and parallel circuits, capacitors, RC circuits
+- **Magnetism**, magnetic fields, Biot-Savart law, Ampere's law, [Faraday's law](/glossary/), inductance, Lenz's
   law
 
 ## Study Tips
 
 - Always start free-response problems with a free-body diagram or circuit diagram, it earns points
   and helps organise your thinking
-- Check units at every step; dimensional analysis is a powerful tool for catching mistakes on the AP
+- Check units at every step; dimensional [analysis](/glossary/) is a powerful tool for catching mistakes on the AP
   exam
 - Practise calculus-based derivations (Gauss's law, moment of inertia integrals) as they appear on
   the Physics C exam
@@ -105,7 +105,7 @@ Each page in this section includes:
 
 - **Definitions**: Clear, precise explanations of key concepts
 - **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
+- **Practice Questions**: Examination-[style](/glossary/) questions with detailed solutions
 - **Common Pitfalls**: Errors to avoid and how to fix them
 - **Exam Tips**: Strategies for maximising marks
 
@@ -136,6 +136,6 @@ Each page in this section includes:
 ## Cross-References
 
 - **[AP Calculus](https://hsc.wyattau.com/mathematics/calculus/):** Physics C requires calculus, derivatives for instantaneous rates, integrals for work and accumulation.
-- **[AP Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Thermodynamics and atomic structure appear in both physics and chemistry.
-- **[AP Biology](https://gcse.wyattau.com/biology/):** Biophysics applications include fluid dynamics, optics, and biomechanics.
+- **[AP Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Thermodynamics and [atomic structure](/glossary/) appear in both physics and chemistry.
+- **[AP Biology](https://gcse.wyattau.com/biology/):** Biophysics applications include fluid [dynamics](/glossary/), optics, and biomechanics.
 - **[Computer Science, Algorithms and Data Structures](https://computer-science.wyattau.com/algorithms-and-data-structures):** Computational physics uses numerical algorithms (Euler method, Runge-Kutta) to solve differential equations that model physical systems.

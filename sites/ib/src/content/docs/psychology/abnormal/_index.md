@@ -16,7 +16,7 @@ description: "Study notes for Abnormal Psychology with worked examples, practice
 
 ## Abnormal Psychology
 
-This section covers the HL extension unit on abnormal psychology, examining how psychological
+This section covers the HL extension unit on abnormal [psychology](/glossary/), examining how psychological
 disorders are defined, classified, and explained from biological, cognitive, and sociocultural
 perspectives.
 

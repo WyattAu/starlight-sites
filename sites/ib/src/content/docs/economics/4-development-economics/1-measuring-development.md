@@ -477,7 +477,7 @@ available budget.
 <details>
 <summary>Problem 9: Institutional Quality and Development</summary>
 
-Countries A and B have similar levels of GDP per capita, natural resource endowments, and Geography.
+Countries A and B have similar levels of GDP per capita, natural resource endowments, and [Geography](/glossary/).
 However, Country A has strong institutions (rule of law index = 1.5, control of Corruption index =
 1.3), while Country B has weak institutions (rule of law index = -0.8, control Of corruption index =
 -1.1).
@@ -1023,7 +1023,7 @@ better health outcomes, lower crime, more informed civic participation).
 
 ## Summary
 
-This topic covers the economic theories and principles related to development economics, including
+This topic covers the economic theories and principles related to development [economics](/glossary/), including
 key models, evidence, and policy implications.
 
 **Key concepts include:**

@@ -541,7 +541,7 @@ design while keeping tests green (Refactor).
 
 ### Dart-Specific TDD Considerations
 
-Dart's null safety and strong type system make TDD more productive. The compiler catches a category
+Dart's [null safety](/glossary/) and strong type system make TDD more productive. The compiler catches a category
 of errors that would otherwise require tests in dynamically-typed languages, so Dart TDD focuses on
 behavioral correctness rather than type safety.
 

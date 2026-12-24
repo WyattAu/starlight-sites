@@ -24,10 +24,10 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 | ------------------------ | ---------------------------------------------------------------- |
 | Smooth manifold          | Hausdorff, second countable, locally Euclidean space             |
 | Tangent space $T_p M$    | Space of directional derivatives at $p$                          |
-| Vector field             | Smooth section of $TM$                                           |
+| [Vector](/glossary/) field             | Smooth section of $TM$                                           |
 | Lie bracket $[X, Y]$     | Measures non-commutativity of flows                              |
 | Differential form        | Alternating covariant tensor field                               |
-| Exterior derivative $d$  | $d^2 = 0$, generalizes gradient/curl/div                         |
+| Exterior [derivative](/glossary/) $d$  | $d^2 = 0$, generalizes gradient/curl/div                         |
 | Stokes' theorem          | $\int_{\partial M} \omega = \int_M d\omega$                      |
 | Riemannian metric        | Smooth family of inner products on tangent spaces                |
 | Levi-Civita connection   | Unique torsion-free, metric-compatible connection                |
@@ -39,7 +39,7 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 
 ### Key Theorems
 
-1. **Existence and uniqueness of integral curves**: For every smooth vector field $X$ on $M$ and
+1. **Existence and uniqueness of [integral](/glossary/) curves**: For every smooth vector field $X$ on $M$ and
    every $p \in M$, there exists a unique maximal integral curve through $p$.
 
 2. **Levi-Civita Theorem**: On a Riemannian manifold, there exists a unique metric-compatible,
@@ -120,7 +120,7 @@ $g$ is the **genus**. The Euler characteristic is $\chi = 2 - 2g$.
 | Operator | Action on $f$ / $\omega$ | In coordinates |
 |----------|--------------------------|----------------|
 | Gradient $\nabla f$ | Vector field dual to $df$ | $(\nabla f)^i = g^{ij}\partial_j f$ |
-| Divergence $\nabla \cdot X$ | $\mathcal{L}_X dV = (\nabla \cdot X) dV$ | $\nabla \cdot X = \frac{1}{\sqrt{\|g\|}}\partial_i(\sqrt{\|g\|} X^i)$ |
+| [Divergence](/glossary/) $\nabla \cdot X$ | $\mathcal{L}_X dV = (\nabla \cdot X) dV$ | $\nabla \cdot X = \frac{1}{\sqrt{\|g\|}}\partial_i(\sqrt{\|g\|} X^i)$ |
 | Laplacian $\Delta f$ | $\nabla \cdot \nabla f$ | $\Delta f = \frac{1}{\sqrt{\|g\|}}\partial_i(g^{ij}\sqrt{\|g\|}\partial_j f)$ |
 | Curl $(\nabla \times X)$ | $(\star dX^\flat)^\sharp$ | Depends on dimension; in $\mathbb{R}^3$, $(\nabla \times X)^i = \epsilon^{ijk}\partial_j X_k$ |
 
@@ -129,11 +129,11 @@ $g$ is the **genus**. The Euler characteristic is $\chi = 2 - 2g$.
 ### Important Identities
 
 1. **Cartan's magic formula:** $\mathcal{L}_X \omega = d(i_X \omega) + i_X(d\omega)$.
-2. **Poincaré lemma:** If $d\omega = 0$ (closed form) and the domain is contractible, then
+2. **Poincaré lemma:** If $d\omega = 0$ (closed form) and the [domain](/glossary/) is contractible, then
    $\omega = d\eta$ (exact form).
 3. **Hodge star:** $\star : \Omega^k(M) \to \Omega^{n-k}(M)$ satisfies $\star\star = (-1)^{k(n-k)}$.
 4. **Kodaira vanishing:** On a Kähler manifold with positive line bundle, certain cohomology
-   groups vanish, giving restrictions on the topology.
+   groups vanish, giving restrictions on the [topology](/glossary/).
 
 ### Common Pitfalls
 
@@ -145,7 +145,7 @@ $g$ is the **genus**. The Euler characteristic is $\chi = 2 - 2g$.
    must be checked.
 
 3. **The Lie bracket is not the commutator of flows.** $[X, Y] = 0$ means flows commute, but
-   $[X, Y] \neq 0$ does not mean they do not flow at all, only that the composition order matters.
+   $[X, Y] \neq 0$ does not [mean](/glossary/) they do not flow at all, only that the composition order matters.
 
 4. **Stokes' theorem requires compact support or compact manifold with boundary.** For non-compact
    manifolds, additional decay conditions are needed for the integral to be well-defined.

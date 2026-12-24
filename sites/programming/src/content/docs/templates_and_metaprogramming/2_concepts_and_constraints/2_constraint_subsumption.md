@@ -21,7 +21,7 @@ categories:
 
 ## Constraint Subsumption and Overload Resolution
 
-When multiple constrained function templates are viable for a call, the compiler uses
+When multiple constrained [function](/glossary/) templates are viable for a call, the [compiler](/glossary/) uses
 **subsumption** --- a partial ordering on constraints --- to select the most constrained candidate.
 This mechanism eliminates the ambiguity problems that plagued SFINAE-based overload sets and enables
 Clean, readable overloading based on concept constraints.
@@ -39,7 +39,7 @@ $$
 \forall \mathrm{substitutions  S : P(S) \implies Q(S)}
 $$
 
-This is a structural comparison performed by the compiler, not a runtime check. The rules for
+This is a structural comparison performed by the compiler, not a [runtime](/glossary/) check. The rules for
 Determining subsumption between constraint conjunctions and disjunctions are [N4950 §13.5.4.1]:
 
 <div class="table-wrap">
@@ -64,7 +64,7 @@ $Q$ does not subsume $P$ The overload with constraint $P$ is unambiguously prefe
 
 1. By [N4950 §13.5.4/1], a constraint $P$ _subsumes_ a constraint $Q$ if, after normalizing both
    constraints into sets of atomic constraints, every atomic constraint in $P$"s normalized set is
-   subsumed by at least one atomic constraint in $Q$'s normalized set, using the template parameter
+   subsumed by at least one atomic constraint in $Q$'s normalized set, using the template [parameter](/glossary/)
    mapping.
 
 2. Subsumption is a **preorder** (reflexive and transitive) on the set of constraints. It is not a
@@ -115,7 +115,7 @@ $$
 Each disjunct $(a_1 \land a_2 \land \ldots)$ is a conjunction of atomic constraints. The DNF
 Representation is unique (up to reordering) for a given constraint expression.
 
-**Normalization algorithm:**
+**Normalization [algorithm](/glossary/):**
 
 1. Replace each concept-id `Concept<T, Args...>` with its definition's normalized constraint
    (recursively).
@@ -164,7 +164,7 @@ if:
 1. The template arguments are successfully substituted into the expression.
 2. The resulting expression is `true`.
 
-An atomic constraint is identified by its **structural form** --- the expression tree, including the
+An atomic constraint is identified by its **structural form** --- the expression [tree](/glossary/), including the
 Template parameter mapping. Two atomic constraints are the same if and only if their expression
 Trees are identical (same tokens, same structure) and their template parameter mappings are
 Equivalent.
@@ -211,11 +211,11 @@ Incomparable for subsumption.
 
 ## How the Compiler Selects the Most Constrained Viable Function
 
-When resolving a call to a constrained function template, the compiler follows this process [N4950
+When resolving a call to a constrained function template, the compiler follows this [process](/glossary/) [N4950
 §13.10.3]:
 
 1. **Name lookup** finds all candidate functions.
-2. **Template argument deduction** determines the template arguments for each viable candidate.
+2. **Template [argument](/glossary/) deduction** determines the template arguments for each viable candidate.
 3. **Constraint satisfaction** eliminates candidates whose constraints are not satisfied.
 4. **Partial ordering by constraints** selects the most constrained candidate among the remaining
    viable functions.
@@ -441,7 +441,7 @@ Preferred.
 
 ## Subsumption and `requires` Expressions
 
-A `requires` expression introduces a local scope with template parameters that are checked for
+A `requires` expression introduces a [local scope](/glossary/) with template parameters that are checked for
 Validity. These expressions participate in subsumption based on their structural form [N4950
 §7.1.8].
 
@@ -628,7 +628,7 @@ int main() {
 When comparing constrained variadic templates, subsumption is evaluated per-element in the pack.
 However, packs of different sizes are inherently incomparable --- a constraint requiring "at least
 Two integral types" cannot structurally subsume one requiring "at least one integral type" using
-Standard concept syntax.
+Standard concept [syntax](/glossary/).
 
 ```cpp
 #include <concepts>
@@ -855,7 +855,7 @@ void f(T) { std::cout << "signed integral\n"; }
 
 ## Constraint Subsumption and Class Templates
 
-Concepts can also constrain class template partial specializations. Subsumption determines which
+Concepts can also constrain [class](/glossary/) template partial specializations. Subsumption determines which
 Specialization is selected:
 
 ```cpp

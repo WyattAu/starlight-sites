@@ -90,7 +90,7 @@ $$
 n\text{CH}_2=\text{CHCl} \xrightarrow{\text{initiator}} \left[-\text{CH}_2-\text{CHCl}-\right]_n
 $$
 
-The double bond opens and monomers add end-to-end.
+The double [bond](/glossary/) opens and monomers add end-to-end.
 
 **Common mistake:** Drawing the polymer with double bonds still present. In addition polymerization, the double bond becomes a single bond.
 

@@ -21,7 +21,7 @@ hero:
 
 ## What This Site Covers
 
-Database administration across relational (PostgreSQL, MySQL, SQLite) and NoSQL systems. Topics include SQL query writing, schema design, indexing strategies, performance tuning, backup/recovery, replication, and security. Practical examples use real-world schemas and query patterns.
+[Database](/glossary/) administration across relational (PostgreSQL, MySQL, SQLite) and NoSQL systems. Topics include SQL query writing, [schema](/glossary/) design, indexing strategies, performance tuning, [backup](/glossary/)/recovery, [replication](/glossary/), and security. Practical examples use real-world schemas and query patterns.
 
 ## Why This Matters
 
@@ -29,7 +29,7 @@ Databases are the persistent memory of nearly every application. Understanding h
 
 ## Getting Started
 
-Start with SQL fundamentals, SELECT, JOIN, WHERE, GROUP BY, and subqueries. Then learn schema design principles (normalisation, entity-relationship modelling) before tackling performance optimisation (indexing, EXPLAIN analysis). Work with a real database (PostgreSQL recommended) from the beginning rather than reading about SQL theoretically.
+Start with SQL fundamentals, SELECT, [JOIN](/glossary/), WHERE, [GROUP BY](/glossary/), and subqueries. Then learn schema design principles (normalisation, [entity](/glossary/)-[relationship](/glossary/) modelling) before tackling performance optimisation (indexing, EXPLAIN analysis). Work with a real database (PostgreSQL recommended) from the beginning rather than reading about SQL theoretically.
 
 ## Practical Applications
 
@@ -40,8 +40,8 @@ Start with SQL fundamentals, SELECT, JOIN, WHERE, GROUP BY, and subqueries. Then
 ## Key Topics
 
 - **SQL Fundamentals**, SELECT, JOIN, subqueries, window functions
-- **Schema Design**, Normalization, entity-relationship modelling, migrations
-- **Performance**, Query optimization, indexing, EXPLAIN analysis
+- **Schema Design**, [Normalization](/glossary/), entity-relationship modelling, migrations
+- **Performance**, [Query optimization](/glossary/), indexing, EXPLAIN analysis
 - **Administration**, Backup strategies, replication, monitoring
 
 ## Study Tips
@@ -56,15 +56,15 @@ Start with SQL fundamentals, SELECT, JOIN, WHERE, GROUP BY, and subqueries. Then
 
 **Why it matters:** Every application that stores data, from e-commerce to social media to banking, depends on database design for performance, reliability, and scalability.
 
-**The key insight:** Normalisation eliminates data redundancy by splitting data into logical tables, the trade-off is more complex queries but better data integrity.
+**The key insight:** Normalisation eliminates [data redundancy](/glossary/) by splitting data into logical tables, the trade-off is more complex queries but better data integrity.
 
 ## Common Mistakes
 
 **Assuming SQL syntax is identical across all database systems:** While standard SQL exists, each RDBMS (PostgreSQL, MySQL, SQLite) has proprietary extensions and syntax differences. Always test queries against your target database, not just "SQL as a rule."
 
-**Ignoring database indexing:** A query that runs in milliseconds with proper indexes can take minutes without them. Always consider which columns appear in WHERE, JOIN, and ORDER BY clauses, and create indexes accordingly.
+**Ignoring database indexing:** A query that runs in milliseconds with proper indexes can take minutes without them. Always consider which columns appear in WHERE, JOIN, and [ORDER BY](/glossary/) clauses, and create indexes accordingly.
 
-**Confusing ACID properties:** Atomicity (all or nothing), Consistency (valid state transitions), Isolation (concurrent transactions dont interfere), and Durability (committed data survives crashes) are four distinct properties. Weakening one (e.g., eventual consistency in NoSQL) has specific trade-offs.
+**Confusing [ACID properties](/glossary/):** [Atomicity](/glossary/) (all or nothing), [Consistency](/glossary/) (valid state transitions), [Isolation](/glossary/) (concurrent transactions dont interfere), and [Durability](/glossary/) (committed data survives crashes) are four distinct properties. Weakening one (e.g., [eventual consistency](/glossary/) in NoSQL) has specific trade-offs.
 
 ## Cross-References
 

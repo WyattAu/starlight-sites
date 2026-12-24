@@ -10,14 +10,14 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Data Structures -- Practice Problems
 
-10 MCQ questions covering hash tables, binary search trees, heaps, tries, B-trees, and amortized
-analysis. Select an option to check your answer and view the explanation.
+10 MCQ questions covering hash tables, [binary search](/glossary/) trees, heaps, tries, B-trees, and amortized
+analysis. Select an option to check your answer and [view](/glossary/) the explanation.
 
 ## Intuition
 
-**Specialised containers for different jobs:** Data structures are like different containers in a kitchen, a hash table is a labelled drawer (instant lookup), a tree is a filing cabinet with folders (sorted access), and a heap is a priority inbox (always get the most important item first).
+**Specialised containers for different jobs:** Data structures are like different containers in a kitchen, a [hash table](/glossary/) is a labelled drawer (instant lookup), a [tree](/glossary/) is a filing cabinet with folders (sorted access), and a [heap](/glossary/) is a priority inbox (always get the most important item first).
 
-**Why it matters:** The right data structure makes algorithms fast. Using an array where you need a hash table can turn O(1) lookups into O(n) scans. Understanding data structures is the difference between elegant code and sluggish code.
+**Why it matters:** The right [data structure](/glossary/) makes algorithms fast. Using an [array](/glossary/) where you need a hash table can turn O(1) lookups into O(n) scans. Understanding data structures is the difference between elegant code and sluggish code.
 
 **The key insight:** Every data structure is a trade-off, hash tables give O(1) lookup but poor ordering, trees give O(log n) lookup and ordering, and tries give O(m) prefix search but use more memory. Choose based on what operations you need most.
 
@@ -70,7 +70,7 @@ Let me recalculate:
 | 9 | 31 | 1 |
 | 10 | 10 | 1 |
 
-**Key insight:** Linear probing causes primary clustering, consecutive occupied slots form runs. Double hashing eliminates this by using a second hash function for the probe step size.
+**Key insight:** Linear probing causes primary clustering, consecutive occupied slots form runs. Double hashing eliminates this by using a second [hash function](/glossary/) for the probe step size.
 
 ---
 
@@ -120,7 +120,7 @@ After extracting 6:
 
 **Extracted sequence:** 4, 5, 6 (sorted order, heap sort property)
 
-**Time complexity:** Each extract-min is $O(\log n)$. Building heap: $O(n)$. Total for $k$ extracts: $O(n + k \log n)$.
+**Time [complexity](/glossary/):** Each extract-min is $O(\log n)$. Building heap: $O(n)$. Total for $k$ extracts: $O(n + k \log n)$.
 
 ---
 
@@ -148,7 +148,7 @@ root
 **Prefix search for "ca":**
 
 1. Start at root
-2. Follow 'c' → node at depth 1
+2. Follow 'c' → [node](/glossary/) at depth 1
 3. Follow 'a' → node at depth 2
 4. Collect all words in subtree: \{"cat", "car", "card"\}
 
@@ -172,7 +172,7 @@ root
 
 **Forgetting that Bloom filters have false positives:** A Bloom filter may say an element IS in the set when it ISN'T. But it never says an element ISN'T when it IS. Don't assume it's always correct.
 
-**Mixing up hash table load factor with collision rate:** Load factor is n/m (elements/slots). Collision rate is the fraction of keys that collide. They're related but different metrics.
+**Mixing up hash table load factor with [collision](/glossary/) rate:** Load factor is n/m (elements/slots). Collision rate is the fraction of keys that collide. They're related but different metrics.
 
 ## See Also
 

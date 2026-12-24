@@ -12,13 +12,13 @@ URL: https://gaokao.wyattau.com/about/
 
 ## About Wyatt's Notes, Gaokao
 
-Wyatt's Notes offers study materials for the Gaokao (高考), China's national college entrance examination. The Gaokao is one of the world's most competitive exams, taken by over 10 million students annually and determining university admissions across all Chinese provinces.
+Wyatt's Notes offers study materials for the [Gaokao (高考)](/glossary/), China's [national college entrance examination](/glossary/). The Gaokao is one of the world's most competitive exams, taken by over 10 million students annually and determining university admissions across all Chinese provinces.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with knowledge of the Chinese national curriculum. Content covers the core subjects tested on the Gaokao, structured according to the Ministry of Education's curriculum standards.
 
-Materials emphasise the problem-solving techniques and mathematical rigour that Gaokao examinations demand. Content is informed by analysis of past papers, provincial variations, and the exam's emphasis on both foundational knowledge and higher-order thinking.
+Materials emphasise the problem-solving techniques and mathematical rigour that Gaokao examinations demand. Content is informed by analysis of [past papers](/glossary/), provincial variations, and the exam's emphasis on both foundational knowledge and higher-order thinking.
 
 ### What You'll Find
 
@@ -61,7 +61,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, spaced repetition flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems
@@ -123,13 +123,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Gaokao -- Mathematics Flashcards
 
-20 interactive flashcards for Gaokao Mathematics. Press Space to flip, rate 1-4.
+20 interactive [flashcards](/glossary/) for Gaokao Mathematics. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Gaokao Mathematics tests a broad range of topics from set theory and functions through calculus, analytical geometry, and probability. Functions are the central concept, understanding domain, range, monotonicity, and symmetry is essential. Derivatives measure rates of change and find extrema, while integrals accumulate areas and volumes. Analytical geometry connects algebraic equations to geometric shapes, lines, circles, ellipses, and hyperbolas.
+Gaokao Mathematics tests a broad range of topics from set theory and [functions](/glossary/) through calculus, analytical geometry, and probability. Functions are the central concept, understanding domain, range, monotonicity, and symmetry is essential. Derivatives measure rates of change and find extrema, while integrals accumulate areas and volumes. Analytical geometry connects algebraic equations to geometric shapes, lines, circles, ellipses, and hyperbolas.
 
 ## How to Use These Flashcards
 
@@ -151,7 +151,7 @@ Gaokao Mathematics tests a broad range of topics from set theory and functions t
 
 - **Master the unit circle:** Gaokao trigonometry frequently tests angle relationships. Drawing the unit circle and marking key angles (30°, 45°, 60°, 90°) helps recall exact values quickly.
 - **Practise coordinate geometry with real diagrams:** For ellipse and hyperbola problems, sketch the curve and mark the foci, vertices, and asymptotes. This visual check catches formula errors.
-- **Time yourself on past papers:** Gaokao mathematics papers are time-pressured. Practise completing problems within 2-3 minutes for easy questions and 5-8 minutes for difficult ones.
+- **Time yourself on [past papers](/glossary/):** Gaokao mathematics papers are time-pressured. Practise completing problems within 2-3 minutes for easy questions and 5-8 minutes for difficult ones.
 - **Review marking schemes:** Official Gaokao marking schemes reward specific steps and methods. Study them to understand what examiners look for, partial marks are available for correct working even with wrong answers.
 - **Create formula flashcards:** Key formulae (quadratic formula, trigonometric identities, derivatives, integrals) should be recallable instantly. Use spaced repetition to maintain fluency.
 
@@ -414,7 +414,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Gaokao (高考) is the National College Entrance Examination of China, one of the most important and most gruelling examinations in the world. Every June, approximately 12 million students sit for this exam, and their scores determine which universities they can attend. The Gaokao is not merely a test of knowledge; it is a test of endurance, precision, and strategic thinking under extreme pressure.
+The [Gaokao (高考)](/glossary/) is the [National College Entrance Examination](/glossary/) of China, one of the most important and most gruelling examinations in the world. Every June, approximately 12 million students sit for this exam, and their scores determine which universities they can attend. The Gaokao is not merely a test of knowledge; it is a test of endurance, precision, and strategic thinking under extreme pressure.
 
 This guide exists because preparing for the Gaokao requires more than memorising formulas. It requires understanding the structure of each section, recognising the types of problems that appear year after year, and developing the mental stamina to perform at your best over two gruelling days. The resources below cover every subject in the Gaokao, with topic-by-topic notes, worked examples, and practice problems.
 
@@ -464,8 +464,8 @@ Understanding the structure of the Gaokao is the first step to preparing effecti
 
 | Subject | Duration | Maximum Score |
 |---------|----------|---------------|
-| Chinese (语文) | 150 minutes | 150 |
-| Mathematics (数学) | 120 minutes | 150 |
+| [Chinese (语文)](/glossary/) | 150 minutes | 150 |
+| [Mathematics (数学)](/glossary/) | 120 minutes | 150 |
 
 </div>
 
@@ -475,7 +475,7 @@ Understanding the structure of the Gaokao is the first step to preparing effecti
 
 | Subject | Duration | Maximum Score |
 |---------|----------|---------------|
-| Comprehensive Liberal Arts or Science | 150 minutes | 300 |
+| [Comprehensive Liberal Arts](/glossary/) or Science | 150 minutes | 300 |
 
 </div>
 
@@ -484,23 +484,23 @@ The comprehensive section varies by track:
 - **Liberal Arts (文科)**: Politics, History, Geography
 - **Science (理科)**: Physics, Chemistry, Biology
 
-Some provinces (e.g., Shanghai, Zhejiang, Jiangsu) have adopted new reforms with 3+3 or 3+1+2 models, allowing students to choose which subjects to take. Check your province's specific format.
+Some provinces (e.g., Shanghai, Zhejiang, Jiangsu) have adopted new reforms with 3+3 or 3+1+2 models, allowing students to choose which subjects to take. Check your [province](/glossary/)'s specific format.
 
 ### Scoring and Competition
 
-The Gaokao is scored out of 750 in most provinces (or 660 in Shanghai). Competition is intense, a difference of a few points can mean the difference between a 985 university and a 211 university, or between a 211 university and a provincial institution.
+The Gaokao is scored out of 750 in most provinces (or 660 in Shanghai). Competition is intense, a difference of a few points can mean the difference between a [985 university](/glossary/) and a [211 university](/glossary/), or between a 211 university and a provincial institution.
 
 ---
 
 ## Mathematics (数学)
 
-Mathematics is the most heavily weighted single subject in the Gaokao. It tests algebra, geometry, probability, and problem-solving ability. The exam consists of multiple-choice questions, fill-in-the-blank questions, and free-response problems.
+Mathematics is the most heavily weighted single subject in the Gaokao. It tests algebra, geometry, probability, and problem-solving ability. The exam consists of [multiple-choice questions](/glossary/), [fill-in-the-blank questions](/glossary/), and free-response problems.
 
 ### Core Topics
 
 - **[Sets and Logic](/mathematics/)**, set operations, logical connectives, and quantifiers
 - **[Functions](/mathematics/)**, domain, range, monotonicity, parity, and composition
-- **[Exponential and Logarithmic Functions](/mathematics/)**, properties, equations, and inequalities
+- **[Exponential and Logarithmic Functions](/mathematics/)**, properties, equations, and [inequalities](/glossary/)
 - **[Trigonometric Functions](/mathematics/)**, identities, graphs, and applications
 - **[Sequences and Series](/mathematics/)**, arithmetic and geometric sequences, summation formulas
 - **[Inequalities](/mathematics/)**, AM-GM, Cauchy-Schwarz, and methods for solving inequalities
@@ -515,14 +515,14 @@ The Gaokao mathematics section typically includes:
 
 - 12 multiple-choice questions (each 5 points, total 60)
 - 4 fill-in-the-blank questions (each 5 points, total 20)
-- 6 free-response questions (total 70)
+- 6 [free-response questions](/glossary/) (total 70)
 
 The free-response questions are the most challenging and carry the most weight. They require showing complete working and logical reasoning.
 
 ### Preparation Strategy
 
 1. Master the textbook content, the Gaokao is closely aligned with the curriculum
-2. Work through at least 10 years of past papers
+2. Work through at least 10 years of [past papers](/glossary/)
 3. Identify recurring problem types and develop standard solution methods
 4. Practice speed, you have approximately 2 minutes per multiple-choice question
 5. For free-response questions, practice writing clear, step-by-step solutions
@@ -531,18 +531,18 @@ The free-response questions are the most challenging and carry the most weight. 
 
 ## Physics (物理)
 
-Physics tests your understanding of mechanics, electromagnetism, thermodynamics, optics, and modern physics. The exam emphasises conceptual understanding and the ability to apply physical principles to novel problems.
+Physics tests your understanding of mechanics, electromagnetism, thermodynamics, optics, and [modern physics](/glossary/). The exam emphasises conceptual understanding and the ability to apply physical principles to novel problems.
 
 ### Core Topics
 
 - **[Kinematics](/physics/)**, motion in one and two dimensions, projectile motion, and relative motion
 - **[Newton's Laws](/physics/)**, force analysis, friction, and connected systems
 - **[Work, Energy, and Power](/physics/)**, kinetic energy theorem, potential energy, and conservation of energy
-- **[Momentum](/physics/)**, impulse, conservation of momentum, and collisions
+- **[Momentum](/physics/)**, impulse, conservation of [momentum](/glossary/), and collisions
 - **[Circular Motion and Gravitation](/physics/)**, centripetal force, satellite motion, and Kepler's laws
 - **[Oscillations and Waves](/physics/)**, simple harmonic motion, wave properties, and superposition
 - **[Electrostatics](/physics/)**, Coulomb's law, electric fields, and electric potential
-- **[Circuits](/physics/)**, Ohm's law, Kirchhoff's laws, and AC circuits
+- **[Circuits](/physics/)**, Ohm's law, Kirchhoff's laws, and AC [circuits](/glossary/)
 - **[Magnetism](/physics/)**, magnetic fields, Lorentz force, and electromagnetic induction
 - **[Modern Physics](/physics/)**, photoelectric effect, atomic models, and nuclear physics
 
@@ -550,7 +550,7 @@ Physics tests your understanding of mechanics, electromagnetism, thermodynamics,
 
 1. Identify the physical principles involved
 2. Draw a diagram showing all forces, fields, or components
-3. Set up equations based on conservation laws or Newton's laws
+3. Set up equations based on conservation laws or [Newton's laws](/glossary/)
 4. Solve algebraically before substituting numbers
 5. Check units and whether the answer is physically reasonable
 
@@ -558,7 +558,7 @@ Physics tests your understanding of mechanics, electromagnetism, thermodynamics,
 
 ## Chemistry (化学)
 
-Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and chemical experiments. The exam requires both conceptual understanding and the ability to perform calculations.
+Chemistry tests [inorganic chemistry](/glossary/), [organic chemistry](/glossary/), physical chemistry, and [chemical experiments](/glossary/). The exam requires both conceptual understanding and the ability to perform calculations.
 
 ### Core Topics
 
@@ -574,7 +574,7 @@ Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and 
 ### Key Skills
 
 - Balancing chemical equations (including redox equations)
-- Writing ionic equations
+- Writing [ionic equations](/glossary/)
 - Predicting products of reactions
 - Interpreting experimental data
 - Drawing organic structures and reaction mechanisms
@@ -583,15 +583,15 @@ Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and 
 
 ## English (英语)
 
-The English section tests reading comprehension, grammar, cloze (fill-in-the-blank), and writing. It is the only subject tested in a foreign language, and it can be a significant differentiator for students.
+The English section tests [reading comprehension](/glossary/), grammar, cloze (fill-in-the-blank), and writing. It is the only subject tested in a foreign language, and it can be a significant differentiator for students.
 
 ### Core Topics
 
-- **Reading Comprehension**, understanding passages of varying difficulty and answering inference, detail, and vocabulary questions
-- **Cloze (完形填空)**, choosing the correct word or phrase to complete a passage based on context
-- **Grammar and Usage**, tenses, voice, subject-verb agreement, pronoun reference, and sentence structure
-- **Writing (书面表达)**, composing a letter, essay, or notice based on a prompt
-- **Listening Comprehension**, in provinces where listening is tested
+- **Reading Comprehension**, understanding passages of varying difficulty and answering inference, detail, and [vocabulary](/glossary/) questions
+- **[Cloze (完形填空)](/glossary/)**, choosing the correct word or phrase to complete a passage based on context
+- **[Grammar and Usage](/glossary/)**, tenses, voice, subject-verb agreement, pronoun reference, and sentence structure
+- **[Writing (书面表达)](/glossary/)**, composing a letter, essay, or notice based on a prompt
+- **[Listening Comprehension](/glossary/)**, in provinces where listening is tested
 
 ### Preparation Tips
 
@@ -605,20 +605,20 @@ The English section tests reading comprehension, grammar, cloze (fill-in-the-bla
 
 ## Chinese (语文)
 
-The Chinese section tests literature, language use, classical Chinese (文言文), and writing. It is the longest section of the Gaokao and requires strong reading and writing skills.
+The Chinese section tests literature, language use, [classical Chinese](/glossary/) (文言文), and writing. It is the longest section of the Gaokao and requires strong reading and writing skills.
 
 ### Core Topics
 
-- **Modern Reading Comprehension (现代文阅读)**, understanding and analysing literary and non-fiction texts
+- **[Modern Reading Comprehension (现代文阅读)](/glossary/)**, understanding and analysing literary and non-fiction texts
 - **[Reading](/chinese/reading/)**, the Chinese reading track, comprehension of modern and classical texts
-- **Classical Chinese (文言文阅读)**, translating and comprehending classical Chinese passages
-- **Poetry Appreciation (古代诗歌鉴赏)**, analysing classical Chinese poetry for meaning, technique, and emotion
-- **Language Use (语言文字运用)**, idioms, sentence correction, compression, and rhetoric
-- **Writing (写作)**, composing an argumentative or narrative essay (typically 800+ characters)
+- **[Classical Chinese (文言文阅读)](/glossary/)**, translating and comprehending classical Chinese passages
+- **[Poetry Appreciation (古代诗歌鉴赏)](/glossary/)**, analysing classical Chinese poetry for meaning, technique, and emotion
+- **[Language Use (语言文字运用)](/glossary/)**, idioms, sentence correction, compression, and rhetoric
+- **[Writing (写作)](/glossary/)**, composing an argumentative or narrative essay (typically 800+ characters)
 
 ### Writing Tips
 
-The essay (作文) is worth 60 points and can make or break your score.
+The [essay (作文)](/glossary/) is worth 60 points and can make or break your score.
 
 1. Read the prompt carefully, understand what is being asked
 2. Develop a clear thesis, state your position early
@@ -708,7 +708,7 @@ During the intensive preparation period (typically the final 6 months), 6–8 ho
 
 ### Should I focus on my weakest subjects or my strongest?
 
-Both, but with a strategic emphasis. Your weakest subjects offer the most room for improvement, bringing a low score up is often easier than pushing a high score higher. However, do not neglect your strongest subjects, as they contribute equally to your total score. A balanced approach with 60% time on weak areas and 40% on strong areas works well.
+Both, but with a strategic emphasis. Your weakest subjects offer the most room for improvement, bringing a low score up is often easier than pushing a high score higher. However, do not neglect your strongest subjects, as they contribute equally to your [total score](/glossary/). A balanced approach with 60% time on weak areas and 40% on strong areas works well.
 
 ### How important are past papers?
 
@@ -745,11 +745,11 @@ URL: https://gaokao.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Gaokao revision notes covering core subjects with detailed explanations, worked examples, practice problems, and flashcards.
+Gaokao [revision notes](/glossary/) covering core subjects with detailed explanations, worked examples, practice problems, and [flashcards](/glossary/).
 
 ## Why This Matters
 
-The Gaokao (高考) is China's national college entrance examination, one of the most important and competitive exams in the world. Mathematics is a core subject, testing topics from set theory and functions through calculus, analytical geometry, probability, and combinatorics. These notes provide structured revision material aligned with the national curriculum, with worked examples and flashcards for active recall practice.
+The [Gaokao (高考)](/glossary/) is China's [national college entrance examination](/glossary/), one of the most important and competitive exams in the world. Mathematics is a core subject, testing topics from set theory and [functions](/glossary/) through calculus, analytical geometry, probability, and combinatorics. These notes provide structured revision material aligned with the national curriculum, with worked examples and flashcards for active recall practice.
 
 ## Subjects
 
@@ -770,7 +770,7 @@ The Gaokao (高考) is China's national college entrance examination, one of the
 
 ## Study Strategy
 
-The Gaokao mathematics paper tests breadth across 12 major topic areas. Allocate study time proportionally to your weak areas rather than revising topics you already know well. Use diagnostic tests to identify gaps, then focus your practice on those specific areas. Past papers from the last 5-10 years are the most valuable resource, they reveal question patterns, difficulty distributions, and marking schemes that textbooks cannot replicate.
+The Gaokao mathematics paper tests breadth across 12 major topic areas. Allocate study time proportionally to your weak areas rather than revising topics you already know well. Use diagnostic tests to identify gaps, then focus your practice on those specific areas. [Past papers](/glossary/) from the last 5-10 years are the most valuable resource, they reveal question patterns, difficulty distributions, and marking schemes that textbooks cannot replicate.
 
 ## How to Use These Notes
 
@@ -824,13 +824,13 @@ URL: https://gaokao.wyattau.com/intro/
 
 ## Overview
 
-The **Gaokao** (高考, formally the National College Entrance Examination) is the standardised
+The **Gaokao** (高考, formally the [National College Entrance Examination](/glossary/)) is the standardised
 examination used for university admission in China. It is widely regarded as one of the most
 competitive and consequential examinations in the world, taken by approximately **10–12 million
 students** each year across the country.
 
 The Gaokao is administered annually in **early June** over a period of two to three days, depending
-on the province. The examination results determine university placement, with top-tier universities
+on the [province](/glossary/). The examination results determine university placement, with top-tier universities
 (e.g., Tsinghua University, Peking University, Fudan University) requiring exceptionally high
 scores.
 
@@ -841,7 +841,7 @@ Key features of the Gaokao:
 - Results are the **primary criterion** for university admission in most provinces
 - Content and format vary by **province**, though a national framework is maintained
 - The system has undergone significant reforms in recent years, with many provinces adopting the
-  **3+1+2 model**
+  **[3+1+2 model](/glossary/)**
 
 ## Subject Structure
 
@@ -849,19 +849,19 @@ Key features of the Gaokao:
 
 Historically, most provinces followed the **3+X model**:
 
-- **3 (mandatory subjects):** Chinese (语文), Mathematics (数学), and a Foreign Language (外语),
+- **3 (mandatory subjects):** [Chinese (语文)](/glossary/), [Mathematics (数学)](/glossary/), and a Foreign Language (外语),
   most commonly English
 - **X (elective subjects):** Students choose from a set of electives depending on their province and
   stream (Arts/Humanities or Science). In the traditional system:
   - **Science stream:** Physics (物理), Chemistry (化学), Biology (生物)
   - **Arts stream:** History (历史), Geography (地理), Politics (政治)
 
-Under this model, the total score is in most cases **750 points**:
+Under this model, the [total score](/glossary/) is in most cases **750 points**:
 
 - Chinese: 150 points
 - Mathematics: 150 points
 - Foreign Language: 150 points (including a 30-point listening component)
-- Comprehensive Science / Comprehensive Arts (combined paper): 300 points
+- [Comprehensive Science](/glossary/) / Comprehensive Arts (combined paper): 300 points
 
 ### The 3+1+2 Model (New Reform)
 
@@ -891,7 +891,7 @@ Scoring under the 3+1+2 model:
 
 ### The 3+3 Model
 
-Some provinces (e.g., Zhejiang, Shanghai) adopted an earlier reform using the **3+3 model**:
+Some provinces (e.g., Zhejiang, Shanghai) adopted an earlier reform using the **[3+3 model](/glossary/)**:
 
 - **3 (mandatory):** Chinese, Mathematics, Foreign Language
 - **3 (free electives):** Students choose any 3 from 7 options: Physics, Chemistry, Biology,
@@ -952,15 +952,15 @@ Notable examples:
 
 ## Available Subjects on This Site
 
-This site provides comprehensive revision notes for the following Gaokao subjects:
+This site provides comprehensive [revision notes](/glossary/) for the following Gaokao subjects:
 
 - **Mathematics**, covers both the Arts (文科数学) and Science (理科数学) streams, including all
   topics tested on national and provincial papers
-- **Physics**, mechanics, electromagnetism, thermodynamics, optics, and modern physics
-- **Chemistry**, stoichiometry, chemical bonding, reaction kinetics, equilibrium, organic
-  chemistry, and electrochemistry
+- **Physics**, mechanics, electromagnetism, thermodynamics, optics, and [modern physics](/glossary/)
+- **Chemistry**, [stoichiometry](/glossary/), chemical bonding, reaction kinetics, equilibrium, organic
+  chemistry, and [electrochemistry](/glossary/)
 - **Biology**, cell biology, genetics, ecology, human physiology, and evolution
-- **English**, reading comprehension, writing, vocabulary, grammar, and listening strategies
+- **English**, [reading comprehension](/glossary/), writing, [vocabulary](/glossary/), grammar, and listening strategies
 
 Each subject page covers key concepts aligned with the Gaokao syllabus, worked examples, exam-style
 questions, and detailed solutions.
@@ -971,7 +971,7 @@ questions, and detailed solutions.
 
 - **Master the fundamentals.** The Gaokao emphasises deep understanding of core concepts. Ensure you
   have a solid grasp of foundational knowledge before tackling advanced problems.
-- **Practise extensively.** Complete as many past papers as possible. The Gaokao has a large bank of
+- **Practise extensively.** Complete as many [past papers](/glossary/) as possible. The Gaokao has a large bank of
   published past questions available from various provinces. Aim to solve problems from multiple
   provinces to expose yourself to different question styles.
 - **Time management is critical.** The Gaokao is a timed examination with strict time limits for
@@ -994,11 +994,11 @@ questions, and detailed solutions.
 ### Exam Technique
 
 - **Answer every question.** In the Gaokao, there is generally **no penalty for guessing** on
-  multiple-choice questions. Never leave a blank answer.
+  [multiple-choice questions](/glossary/). Never leave a blank answer.
 - **Show all working for calculation questions.** Partial marks are awarded for correct methods,
   even if the final answer is incorrect.
 - **Read the entire paper before starting.** Quickly scan the paper to identify easy and difficult
-  questions. Start with questions you are confident about to secure marks and build momentum.
+  questions. Start with questions you are confident about to secure marks and build [momentum](/glossary/).
 - **Manage stress effectively.** The Gaokao is a high-pressure examination. Develop healthy coping
   strategies: adequate sleep, regular exercise, and balanced nutrition in the weeks leading up to
   the exam are as important as academic preparation.
@@ -1082,9 +1082,9 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 
 ## Cross-References
 
-- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and inequalities tested in gaokao
+- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and [inequalities](/glossary/) tested in gaokao
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Fundamental function types and transformations that underpin many exam problems
-- [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential inorganic chemistry topics including equilibrium and electrochemistry
+- [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential [inorganic chemistry](/glossary/) topics including equilibrium and electrochemistry
 
 ## Related in this track
 
@@ -1129,7 +1129,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Why it matters:** Mathematics forms the backbone of science and engineering, and strong mathematical skills are essential for competitive examinations.
 
-**The key insight:** Practice with past papers is the most effective preparation, it builds familiarity with question formats and reveals patterns in what examiners test.
+**The key insight:** Practice with [past papers](/glossary/) is the most effective preparation, it builds familiarity with question formats and reveals patterns in what examiners test.
 
 ## Common Mistakes
 
@@ -1566,7 +1566,7 @@ $$\begin{array}{lccc}
 
 ## Intuition
 
-Inorganic chemistry is like learning the periodic table as a map of neighborhoods. Each element lives in a specific neighborhood with specific properties, and elements in the same neighborhood behave similarly. Sodium and potassium are neighbors who both react vigorously with water; fluorine and chlorine are neighbors who both love to steal electrons. Understanding these neighborhood patterns lets you predict behavior without memorizing every individual reaction.
+[Inorganic chemistry](/glossary/) is like learning the periodic table as a map of neighborhoods. Each element lives in a specific neighborhood with specific properties, and elements in the same neighborhood behave similarly. Sodium and potassium are neighbors who both react vigorously with water; fluorine and chlorine are neighbors who both love to steal electrons. Understanding these neighborhood patterns lets you predict behavior without memorizing every individual reaction.
 
 Chemical reactions are like conversations between elements. Some elements are shy and prefer to share electrons gently (covalent bonding), while others are aggressive and demand electrons outright (ionic bonding). Knowing which elements are introverts and which are extroverts helps you predict how they will interact when they meet.
 
@@ -1588,7 +1588,7 @@ In a galvanic cell, oxidation occurs at the anode and reduction at the cathode. 
 
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Organic reaction types and functional group conversions that complement inorganic principles
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How equilibrium constants and rate equations use function concepts
-- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic manipulation skills needed for stoichiometry and concentration calculations
+- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic manipulation skills needed for [stoichiometry](/glossary/) and concentration calculations
 
 ---
 
@@ -1986,7 +1986,7 @@ $$
 
 ## Intuition
 
-Organic chemistry is like a Lego set with a limited number of brick types but unlimited combinations. Carbon, hydrogen, oxygen, and nitrogen are your basic bricks, and the rules of bonding are your building instructions. Once you understand how these bricks connect, you can build millions of different molecules, just as you can build millions of different structures with Lego.
+[Organic chemistry](/glossary/) is like a Lego set with a limited number of brick types but unlimited combinations. Carbon, hydrogen, oxygen, and nitrogen are your basic bricks, and the rules of bonding are your building instructions. Once you understand how these bricks connect, you can build millions of different molecules, just as you can build millions of different structures with Lego.
 
 Functional groups are like personality traits. An alcohol group is like someone who loves to make hydrogen bonds. A carbonyl group is like someone who attracts electrons. When you see a molecule with these groups, you can predict how it will behave in a reaction because you understand its personality.
 
@@ -1994,7 +1994,7 @@ Functional groups are like personality traits. An alcohol group is like someone 
 
 - [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Inorganic reaction principles that provide context for organic reaction mechanisms
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical modeling of reaction rates and yield in organic synthesis
-- [English Reading](/chinese/reading/) - Reading comprehension strategies that help analyze complex chemistry problems
+- [English Reading](/chinese/reading/) - [Reading comprehension](/glossary/) strategies that help analyze complex chemistry problems
 
 ## Common Mistakes
 
@@ -2409,7 +2409,7 @@ D. 苏轼的母亲鼓励他学习范滂
 
 ## Intuition
 
-Reading comprehension on the Gaokao is like being a detective. Each passage is a crime scene full of clues, and you must piece together what the author is really saying. The surface meaning is the obvious evidence, but the deeper meaning is hidden in word choices, sentence structure, and what the author chose not to say. The best readers are the best observers.
+[Reading comprehension](/glossary/) on the Gaokao is like being a detective. Each passage is a crime scene full of clues, and you must piece together what the author is really saying. The surface meaning is the obvious evidence, but the deeper meaning is hidden in word choices, sentence structure, and what the author chose not to say. The best readers are the best observers.
 
 Understanding the author's intent is like reading between the lines of a letter. The words on the page are only half the story; the tone, the emphasis, and the structure reveal what the author truly means. Training yourself to notice these subtle cues is the difference between summarizing what was said and understanding what was meant.
 
@@ -2421,7 +2421,7 @@ In argumentative text reading questions, options containing words like "唯一" 
 
 ### Mistake 2: Providing translations that miss classical Chinese grammar structures
 
-Classical Chinese uses patterns that differ from modern Chinese, such as 使动用法 (causative usage), 意动用法 (considerative usage), and 宾语前置 (object fronting). Students often translate these as ordinary sentences without recognising the special grammar. For example, "固其根本" means "make its roots firm" (causative), not "its roots are firm." Identify grammatical structures before translating.
+[Classical Chinese](/glossary/) uses patterns that differ from modern Chinese, such as 使动用法 (causative usage), 意动用法 (considerative usage), and 宾语前置 (object fronting). Students often translate these as ordinary sentences without recognising the special grammar. For example, "固其根本" means "make its roots firm" (causative), not "its roots are firm." Identify grammatical structures before translating.
 
 ### Mistake 3: Analysing poetry without connecting technique to theme
 
@@ -3529,9 +3529,9 @@ D. confusion
 
 ## Intuition
 
-English reading comprehension on the Gaokao is like solving a puzzle. Each question asks you to find a specific piece of information in the text, and the challenge is locating it quickly among many sentences. Skimming is like scanning the puzzle box for the right color; scanning is like looking for the specific shape of the piece you need.
+English [reading comprehension](/glossary/) on the Gaokao is like solving a puzzle. Each question asks you to find a specific piece of information in the text, and the challenge is locating it quickly among many sentences. Skimming is like scanning the puzzle box for the right color; scanning is like looking for the specific shape of the piece you need.
 
-Vocabulary in context is like deciphering a code. The word itself may have multiple meanings, but the surrounding sentences act as clues that narrow down which meaning fits. Think of it as a crossword puzzle: the intersecting words tell you which definition is correct.
+[Vocabulary](/glossary/) in context is like deciphering a code. The word itself may have multiple meanings, but the surrounding sentences act as clues that narrow down which meaning fits. Think of it as a crossword puzzle: the intersecting words tell you which definition is correct.
 
 ## Cross-References
 
@@ -3908,7 +3908,7 @@ Li Hua
 "Her mother knocked gently on the door. 'Lisa, I know you're disappointed, but locking yourself away won't solve anything.' After a long silence, Lisa opened the door. Tears streamed down her face as she whispered, 'I don't understand what went wrong. I studied every night.' Her mother sat beside her and said softly, 'Sometimes the hardest exams aren't the ones on paper. They're the ones that teach us how to handle failure.'"
 
 第二段：
-"The next morning, Lisa asked her mother to help her make a new study plan. Instead of studying alone in her room, she joined a study group where they explained problems to each other. She also visited her Mathematics teacher, who helped her identify the concepts she had misunderstood. Within weeks, her confidence returned. She realised that one failure did not define her, it was how she responded to it that truly mattered.
+"The next morning, Lisa asked her mother to help her make a new [study plan](/glossary/). Instead of studying alone in her room, she joined a study group where they explained problems to each other. She also visited her Mathematics teacher, who helped her identify the concepts she had misunderstood. Within weeks, her confidence returned. She realised that one failure did not define her, it was how she responded to it that truly mattered.
 
 **考试技巧：** 续写要保持人物性格一致，情节发展合理。使用适当的连接词使文章连贯。
 
@@ -3975,7 +3975,7 @@ In persuasive and argumentative essays, the conclusion should synthesise existin
 
 ## Cross-References
 
-- [English Reading](/chinese/reading/) - Reading comprehension strategies that inform effective writing structure
+- [English Reading](/chinese/reading/) - [Reading comprehension](/glossary/) strategies that inform effective writing structure
 - [Chinese Writing](/chinese/writing/) - Cross-language essay writing techniques for narrative and argumentative styles
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Analytical thinking from chemistry problems that supports structured essay argumentation
 
@@ -4324,7 +4324,7 @@ $$
 
 Algebra is like a balance scale. Whatever you do to one side, you must do to the other to keep it balanced. This is the fundamental principle behind solving equations: you are trying to isolate the variable on one side while keeping the scale balanced. Each operation you perform is like adding or removing weights from both sides.
 
-Functions are like machines in a factory. You put raw materials in (input), the machine processes them according to a specific recipe (the function rule), and成品 comes out (output). Understanding the machine's recipe lets you predict what will come out for any input, and working backward from the output tells you what input was needed.
+[Functions](/glossary/) are like machines in a factory. You put raw materials in (input), the machine processes them according to a specific recipe (the function rule), and成品 comes out (output). Understanding the machine's recipe lets you predict what will come out for any input, and working backward from the output tells you what input was needed.
 
 ## Cross-References
 
@@ -4338,7 +4338,7 @@ Functions are like machines in a factory. You put raw materials in (input), the 
 
 **Confusing the sum and product of roots.** Vieta's formulas state x1 + x2 = -b/a and x1 * x2 = c/a. Students often forget the negative sign in the sum formula or swap the two formulas. The sum is -b/a (note the negative), while the product is c/a (no negative sign).
 
-**Forgetting to verify the endpoint in set operations.** When solving inequalities involving sets, always check whether endpoints should be included (closed interval) or excluded (open interval). Forgetting to test boundary values can lead to incorrect answers, especially when the inequality is non-strict (<= or >=).
+**Forgetting to verify the endpoint in set operations.** When solving [inequalities](/glossary/) involving sets, always check whether endpoints should be included (closed interval) or excluded (open interval). Forgetting to test boundary values can lead to incorrect answers, especially when the inequality is non-strict (<= or >=).
 
 ## Related in this track
 
@@ -4361,7 +4361,7 @@ URL: https://gaokao.wyattau.com/mathematics/functions/
 
 ## Functions
 
-高考 mathematics 学习笔记 - Functions
+高考 mathematics 学习笔记 - [Functions](/glossary/)
 
 ## 核心概念
 
@@ -5508,7 +5508,7 @@ $$
 
 Electricity is like water flowing through pipes. Voltage is the water pressure: higher pressure pushes more water through. Current is the flow rate: how much water passes a point per second. Resistance is the pipe diameter: narrower pipes restrict flow. Ohm's law (V = IR) is like the rule that says flow rate equals pressure divided by restriction.
 
-Circuits are like road networks. Series circuits are single-lane roads where traffic must flow through every checkpoint. Parallel circuits are multiple lanes that split the traffic. Understanding the layout helps you predict where bottlenecks occur and how to reroute when something blocks the road.
+[Circuits](/glossary/) are like road networks. Series circuits are single-lane roads where traffic must flow through every checkpoint. Parallel circuits are multiple lanes that split the traffic. Understanding the layout helps you predict where bottlenecks occur and how to reroute when something blocks the road.
 
 ## Common Mistakes
 
@@ -5534,7 +5534,7 @@ Circuits are like road networks. Series circuits are single-lane roads where tra
 ## Index
 URL: https://gaokao.wyattau.com/physics/
 
-This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Physics, attempt the practice problems cold, and only then check the worked solutions.
+This section covers key physical principles, from classical mechanics to [modern physics](/glossary/). Revision works best in one direction here: read Physics, attempt the practice problems cold, and only then check the worked solutions.
 
 # Physics
 
@@ -5960,7 +5960,7 @@ $$
 
 ## Intuition
 
-Mechanics is like understanding how things move and why. Forces are like pushes and pulls: gravity pulls you down, friction slows you down, and normal force pushes back when you stand on a surface. Newton's laws are the rules of the game: every push has an equal and opposite push back.
+Mechanics is like understanding how things move and why. Forces are like pushes and pulls: gravity pulls you down, friction slows you down, and normal force pushes back when you stand on a surface. [Newton's laws](/glossary/) are the rules of the game: every push has an equal and opposite push back.
 
 Motion is like a story with chapters. Velocity tells you how fast the story is moving, acceleration tells you how the pace is changing, and displacement tells you how far the story has progressed. Understanding these chapters lets you predict what happens next without watching the whole movie.
 
@@ -5974,9 +5974,9 @@ Motion is like a story with chapters. Velocity tells you how fast the story is m
 
 ## Cross-References
 
-- [Electricity](/physics/electricity/) - Electromagnetic forces and circuits that extend classical mechanics into electrical domains
+- [Electricity](/physics/electricity/) - Electromagnetic forces and [circuits](/glossary/) that extend classical mechanics into electrical domains
 - [Optics](/physics/optics/) - Wave optics and geometric optics that apply mechanical principles to light propagation
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical functions used to model motion, energy, and force relationships
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical [functions](/glossary/) used to model motion, energy, and force relationships
 
 ## Related in this track
 

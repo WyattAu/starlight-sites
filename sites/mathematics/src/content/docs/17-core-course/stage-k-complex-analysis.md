@@ -15,22 +15,22 @@ description: "The stage that closes the course's oldest debt: holomorphy and the
 
 **The Defect.** Two debts have been riding in the course map since
 Stage E: the fundamental theorem of algebra, *declared* so that
-Stage F could triangularise and Stage I's central limit theorem
+Stage F could triangularise and Stage I's central [limit](/glossary/) theorem
 could have a payee; and Stage I's characteristic functions, whose
 rigidity theorems were declared to this stage. Both wait on one
 theory. The naive conjecture: complex differentiability is the real
-derivative with two coordinates. The reality is the strangest
+[derivative](/glossary/) with two coordinates. The reality is the strangest
 rigidity in analysis: requiring the limit of $(f(z + h) - f(z))/h$
 to exist for *every direction* of approach $h$ is so restrictive
-that it forces infinite differentiability, power series, and the
-theorem that a bounded entire function is constant. One theorem
-(Liouville) and one supposition (a polynomial without roots) collide
+that it forces infinite differentiability, power [series](/glossary/), and the
+theorem that a bounded entire [function](/glossary/) is constant. One theorem
+(Liouville) and one supposition (a [polynomial](/glossary/) without roots) collide
 in three lines, and the ledger closes.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">Complex
 differentiability splits into the Cauchy-Riemann equations, complex
 contour integrals see only the holes inside them (Cauchy), holomorphic
-functions equal their Taylor series (rigidity), anything bounded and
+functions equal their [Taylor series](/glossary/) (rigidity), anything bounded and
 entire is constant (Liouville), and a polynomial without roots makes
 its reciprocal bounded, entire, and non-constant: contradiction,
 fundamental theorem of algebra, ledger closed.</span>
@@ -38,7 +38,7 @@ fundamental theorem of algebra, ledger closed.</span>
 *The blur is deliberate: form your own reading of the page first, then
 click it.*
 
-**Scope.** Consumes Stage G (differentiation and integration on the
+**Scope.** Consumes Stage G ([differentiation](/glossary/) and [integration](/glossary/) on the
 plane, the elementary functions including Stage D-G's $e^{it}$),
 Stage I (integration by parts against decaying functions, the
 L-structures), and Stage F (linear maps and determinants, for the
@@ -48,7 +48,7 @@ Jacobian reading of Cauchy-Riemann). Three debts are discharged here:
 stated where the CLT's proof needs them), and **Stage E's
 declaration that K exists** (the ledger entry closes with this
 page). Everything on this page is proved, including Cauchy's theorem
-in full (Goursat's nested-square descent, no continuity of the
+in full (Goursat's nested-square descent, no [continuity](/glossary/) of the
 partials assumed).
 
 ## 1. Holomorphy and the Cauchy-Riemann Equations
@@ -99,12 +99,12 @@ neighbourhood, are continuous, and satisfy the equations, then $f$
 is holomorphic.
 
 *Proof.* Take the defining limit along $h$ real: the quotient
-becomes $u_x + i v_x$ (one-variable derivatives of $u$ and $v$ in
+becomes $u_x + i v_x$ (one-[variable](/glossary/) derivatives of $u$ and $v$ in
 $x$). Along $h = it$: $\frac{f(z + it) - f(z)}{it} = \frac{u_y t +
 i v_y t}{it} = v_y - i u_y$. One limit must equal both: $u_x =
 v_y$ and $v_x = -u_y$. Conversely, the continuity of the partials
 makes $f$ differentiable as a plane map (Stage G Section 5's
-$C^1$ theorem), with Jacobian matrix $\begin{pmatrix} u_x & u_y \\
+$C^1$ theorem), with Jacobian [matrix](/glossary/) $\begin{pmatrix} u_x & u_y \\
 v_x & v_y \end{pmatrix}$; the equations say the Jacobian is the
 matrix of one complex number $u_x + i v_x$ acting by rotation-scale,
 which is exactly the statement that the plane derivative is complex
@@ -124,7 +124,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 2. (E) State the Cauchy-Riemann equations for $f = u + iv$.
 3. (M) Check holomorphy of $z^n$ and of $e^z$ via the equations.
 4. (M) Where does Stage G's $C^1$ theorem enter the converse proof?
-5. (M) What does "the Jacobian is a rotation-scaling" mean in matrix
+5. (M) What does "the Jacobian is a rotation-scaling" [mean](/glossary/) in matrix
    form?
 6. (M) Check the Cauchy-Riemann equations for $f(z) = z^3$ by
    writing $u$ and $v$.
@@ -150,7 +150,7 @@ direction: $-1$; no common limit, so $\bar{z}$ is holomorphic
 nowhere. The tempting shortcut is splitting a complex function into real and imaginary parts and applying real theorems; the error is that holomorphicity couples the parts through Cauchy-Riemann, which is where the rigidity comes from. **2.** $u_x = v_y$ and $u_y = -v_x$: the Cauchy-Riemann equations, read
 off the Jacobian of a holomorphic map. **3.** For $z^n$:
 $u, v$ are smooth polynomials satisfying the equations (the
-binomial expansion pairs them); for $e^z = e^x(\cos y + i \sin
+[binomial](/glossary/) expansion pairs them); for $e^z = e^x(\cos y + i \sin
 y)$: $u_x = e^x \cos y = v_y$ and $u_y = -e^x \sin y = -v_x$.
 **4.** It converts the CR equations into plane differentiability,
 whose Jacobian is then complex linear by the equations. **5.**
@@ -167,7 +167,7 @@ The trap is testing complex differentiability along a single path: the limit mus
 
 ## 2. Contour Integrals and Cauchy's Theorem
 
-**Definition (contour integral).** For a piecewise smooth path
+**Definition (contour [integral](/glossary/)).** For a piecewise smooth path
 $\gamma: [a, b] \to U$ and continuous $f$:
 $\int_\gamma f := \int_a^b f(\gamma(t)) \gamma'(t) \, dt$.
 
@@ -190,7 +190,7 @@ i \cdot 2\pi = 2\pi i \neq 0$. And $\bar{z}$ is exactly the
 function that failed holomorphy in Section 1. The pattern: the
 contour integral sees whether $f$ passes the Cauchy-Riemann audit;
 holomorphic functions have zero integrals around closed loops
-staying in their domain.
+staying in their [domain](/glossary/).
 
 </div>
 </details>
@@ -206,7 +206,7 @@ closed quarters; the four small boundary integrals sum to the big
 one (the shared interior edges are traversed twice in opposite
 directions and cancel, 2A's gluing bookkeeping), so some quarter
 $R_1$ satisfies $|\oint_{\partial R_1} f| \geq c/4$. Subdivide
-$R_1$ likewise for $R_2$, and so on: a nested sequence of closed
+$R_1$ likewise for $R_2$, and so on: a nested [sequence](/glossary/) of closed
 squares with $|\oint_{\partial R^{(j)}} f| \geq c/4^j$ for every
 $j$. The squares are nested and closed with diameters tending to
 $0$, so by 2B's Cantor intersection theorem they share exactly one
@@ -236,7 +236,7 @@ argument *is* Goursat's refinement.
 *From squares to all loops.* Any closed piecewise-smooth loop in
 $U$ is deformable onto a grid of small squares (Stage G's
 polygonal approximation, with the grid kept inside $U$ by
-compactness of the loop): the loop's integral equals the sum over
+[compactness](/glossary/) of the loop): the loop's integral equals the sum over
 grid squares (shared grid edges cancel in pairs, and the corners
 are the loop's own vertices), and each square's integral vanishes
 by the square result. So $\oint_\gamma f = 0$ for every closed
@@ -254,7 +254,7 @@ functions are infinitely differentiable**, and the derivative of
 every order is automatically holomorphic.
 
 **The rigidity theorem.** Expanding $\frac{1}{w - z}$ as a geometric
-series in $z/w$ inside the integral (Stage I's convergence ladder
+series in $z/w$ inside the integral (Stage I's [convergence](/glossary/) ladder
 for the uniform exchange) gives: every holomorphic function equals
 its Taylor series,
 $$
@@ -410,7 +410,7 @@ then? Which theorem of Section 3 breaks it?
 For large $|z|$, $|p(z)| \geq |z|^n (1 - \frac{|a_{n-1}|}{|z|} -
 \dots)$: $p$ grows without bound (the leading term dominates). So
 $1/p$ is bounded (large outside a disk, continuous with a finite
-maximum on the disk by compactness, 2A's extreme value theorem
+maximum on the disk by compactness, 2A's [extreme value theorem](/glossary/)
 finally paying its debt). $1/p$ is also entire: $p$ has no roots by
 supposition, so the reciprocal's singularities do not exist. Entire,
 bounded, and plainly non-constant (it tends to $0$): Liouville says
@@ -435,7 +435,7 @@ and induction on degree splits $q$. $\blacksquare$
 
 **The ledger closes.** Stage E declared this theorem and named this
 stage; Stage F spent it to triangularise every complex operator
-(Section 2's induction starts at an eigenvalue guaranteed by the
+(Section 2's induction starts at an [eigenvalue](/glossary/) guaranteed by the
 FTA) and to build the Jordan form; Stage I booked the central limit
 theorem's characteristic-function machinery here, and its rigidity
 input is Section 2's identity theorem consequences (a
@@ -546,7 +546,7 @@ instances, and I8's payee.
 results and require full written arguments.
 
 1. Prove that if $f$ is holomorphic on a domain and $|f|$ attains a
-   local maximum, then $f$ is constant (the maximum modulus
+   [local maximum](/glossary/), then $f$ is constant (the maximum modulus
    principle), using the open-mapping consequence of Cauchy's
    formula.
    *(Hint: the integral formula represents $f(z_0)$ as the average

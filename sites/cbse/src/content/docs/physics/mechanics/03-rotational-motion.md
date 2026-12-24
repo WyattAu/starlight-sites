@@ -16,7 +16,7 @@ description: "Study notes for Rotational motion with worked examples, practice p
 
 ## Rotational motion
 
-Study notes for CBSE Class 12 physics - Rotational motion.
+Study notes for CBSE [Class 12](/glossary/) physics - Rotational motion.
 
 ## Key Concepts
 

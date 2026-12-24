@@ -79,7 +79,7 @@ Students study a body of literary works connected by a specific theme, genre, or
 | --------- | -------- |
 | Duration | SL: 75 minutes; HL: 135 minutes |
 | Texts | SL: one unseen text; HL: two unseen texts (comparative) |
-| Weighting | 25% of final grade |
+| [Weighting](/glossary/) | 25% of final grade |
 | Marking criteria | Knowledge, understanding, and interpretation; Analysis and evaluation; Focus and organisation; Language |
 
 </div>
@@ -158,7 +158,7 @@ The HL Essay is an independent, formal essay on a question or statement of the s
 
 #### Key Requirements
 
-- **Original question**: The student must formulate their own research question.
+- **Original question**: The student must formulate their own [research question](/glossary/).
 - **Sustained argument**: The essay must develop a single, coherent argument over 1,200--1,500 words.
 - **Secondary research**: Students may, but are not required to, incorporate secondary sources.
 - **Formal register**: The essay must be written in a formal, academic register.
@@ -276,7 +276,7 @@ The most significant difference is the scope of text types. Language and Literat
 1. **Read widely and regularly**: The breadth of text types in Language and Literature demands wide reading. Read newspapers, literary journals, and critical essays regularly.
 2. **Annotate actively**: Mark texts with marginal notes that identify techniques, patterns, and connections. Do not merely highlight; annotate with analytical observations.
 3. **Discuss texts with peers**: Collaborative interpretation exposes assumptions and generates new readings. Participate actively in class discussions.
-4. **Reflect on your progress**: Use the reflective writing framework described in The IB Learner Profile in English to track your development and set goals.
+4. **Reflect on your progress**: Use the [reflective](/glossary/) writing framework described in The IB Learner Profile in English to track your development and set goals.
 5. **Seek feedback**: Ask teachers to review drafts and provide specific, actionable feedback on analytical depth, structural coherence, and language precision.
 
 ---

@@ -47,13 +47,13 @@ their own pace.
 
 | Feature               | Description                                                                                                                          |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Type system           | Primitive types, object types, union/intersection types, generics, conditional types, mapped types, template literal types           |
+| Type system           | [Primitive types](/glossary/), object types, union/intersection types, generics, conditional types, mapped types, [template literal types](/glossary/)           |
 | Generics              | Parametric polymorphism with constraints, variance, and type-level inference                                                         |
-| Enums                 | Numeric enums, string enums, const enums, and union enum patterns                                                                    |
+| Enums                 | Numeric enums, string enums, const enums, and union [enum](/glossary/) patterns                                                                    |
 | Decorators            | Stage 3 proposal for class and member decoration (experimental in current TS releases)                                               |
-| Modules               | ES module import/export, declaration merging, ambient modules, namespaces                                                            |
+| Modules               | ES module import/export, [declaration merging](/glossary/), ambient modules, namespaces                                                            |
 | Utility types         | Built-in generic utilities: `Partial``Required``Readonly``Pick``Omit``Record``Exclude``Extract``ReturnType``Parameters``NonNullable` |
-| Type narrowing        | Discriminated unions, `typeof``instanceof``in` operator, user-defined type guards                                                    |
+| [Type narrowing](/glossary/)        | Discriminated unions, `typeof``instanceof``in` operator, user-defined type guards                                                    |
 | Toolchain integration | `tsconfig.json`Declaration files (`.d.ts`), `@types/` packages, project references                                                   |
 
 </div>
@@ -99,7 +99,7 @@ This course is organised into the following modules, each with its own dedicated
 3. **Generics** -- parametric polymorphism, utility types, conditional types, mapped types.
 4. **Classes** -- OOP with TypeScript, abstract classes, interfaces, decorators.
 5. **Enums and Modules** -- enum patterns, ES modules, namespaces, declaration merging.
-6. **Advanced Patterns** -- recursive types, branded types, builder patterns, variadic tuples.
+6. **Advanced Patterns** -- [recursive types](/glossary/), [branded types](/glossary/), builder patterns, variadic tuples.
 7. **Tooling and Configuration** -- `tsconfig.json`Project references, ESLint integration.
 8. **TypeScript with React** -- component typing, hooks, context, refs.
 9. **Error Handling** -- `never`, `unknown`Assert functions, Result types.
@@ -112,18 +112,18 @@ Interdependent.
 
 TypeScript types are like blueprints for a building. The blueprint describes what the building should look like: how many rooms, what goes in each room, and how they connect. JavaScript is the actual building; TypeScript is the blueprint that ensures the building is constructed correctly.
 
-The type checker in TypeScript is like a building inspector who reviews your blueprints before construction begins. If you try to put a bedroom where the blueprint says kitchen, the inspector catches the error before you pour any concrete. This catches bugs at design time rather than at runtime.
+The [type checker](/glossary/) in TypeScript is like a building inspector who reviews your blueprints before construction begins. If you try to put a bedroom where the blueprint says kitchen, the inspector catches the error before you pour any concrete. This catches bugs at design time rather than at runtime.
 
 ## Common Pitfalls
 
 1. Using `any` as a shortcut. It disables all type checking for a value and propagates unsoundness.
-   Prefer `unknown` when the type is genuinely unknown.
+   Prefer `unknown` when the type is genuinely [unknown](/glossary/).
 
 2. Relying on type assertions (`as`) instead of proper narrowing. Every `as` bypasses the
    compiler's verification and can introduce runtime errors that TypeScript was supposed to prevent.
 
 3. Forgetting that `interface` declarations merge while `type` aliases do not. Accidental merging
-   can cause subtle bugs in large codebases where the same interface name is used across files.
+   can cause subtle bugs in large codebases where the same [interface](/glossary/) name is used across files.
 
 4. Over-indexing arrays without `noUncheckedIndexedAccess`. By default, `arr[0]` has type `T`, not
    `T | undefined`, which hides potential undefined values at runtime.
@@ -150,7 +150,7 @@ The type checker in TypeScript is like a building inspector who reviews your blu
 ## Cross-References
 
 - [Types and Annotations](/types-and-annotations/) - How TypeScript's type system builds on JavaScript's dynamic typing
-- [Tooling and Configuration](/tooling-and-configuration/) - How the TypeScript compiler and tsconfig.json configure the development workflow
+- [Tooling and Configuration](/tooling-and-configuration/) - How the TypeScript compiler and [tsconfig.json](/glossary/) configure the development workflow
 - [Functions](/functions/) - How TypeScript adds type safety to JavaScript's function expressions and declarations
 
 ## Related in this track

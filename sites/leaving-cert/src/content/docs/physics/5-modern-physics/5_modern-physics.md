@@ -22,12 +22,12 @@ categories:
 
 ## Modern Physics
 
-Modern physics covers the physics of the very small (atomic and subatomic scale) and the very fast.
-Key topics include the photoelectric effect, atomic models, nuclear physics, and radioactivity.
-These subjects overturned classical mechanics and forced physicists to reconsider the fundamental
-Nature of energy, matter, and determinism.
+[Modern physics](/glossary/) covers the physics of the very small (atomic and subatomic scale) and the very fast.
+Key topics include the photoelectric effect, atomic models, [nuclear physics](/glossary/), and radioactivity.
+These [subjects](/glossary/) overturned classical [mechanics](/glossary/) and forced physicists to reconsider the fundamental
+Nature of [energy](/glossary/), matter, and determinism.
 
-The two pillars of modern physics are quantum mechanics and relativity. This chapter focuses
+The two pillars of modern physics are [quantum](/glossary/) mechanics and relativity. This chapter focuses
 Primarily on the quantum side: the experimental evidence that classical wave theory could not
 explain, and the theoretical framework that replaced it.
 
@@ -111,7 +111,7 @@ This equation explains all three key observations:
 
 ### The Photon Momentum
 
-Einstein also showed that photons carry momentum. From special relativity, for a massless particle:
+Einstein also showed that photons carry [momentum](/glossary/). From special relativity, for a massless particle:
 
 $$
 P = \frac{E}{c} = \frac{hf}{c} = \frac{h}{\lambda}
@@ -348,7 +348,7 @@ $$
 
 ### Spectral Series of Hydrogen
 
-The discrete spectral lines of hydrogen fall into series named after their discoverers:
+The discrete spectral lines of hydrogen fall into [series](/glossary/) named after their discoverers:
 
 <div class="table-wrap">
 
@@ -470,7 +470,7 @@ Clinton Davisson and Lester Germer directed a beam of electrons at a nickel crys
 diffraction pattern. The angles at which the electrons were diffracted matched the predictions of de
 Broglie's equation, providing direct experimental confirmation of wave-particle duality for matter.
 
-This was analogous to X-ray diffraction from crystals: if electrons behave as waves with wavelength
+This was analogous to X-ray diffraction from crystals: if electrons behave as [waves](/glossary/) with wavelength
 $\lambda = h/(mv)$ Then they should diffract from the crystal lattice planes according to Bragg's
 Law:
 
@@ -529,7 +529,7 @@ Spread in momentum, and vice versa.
 **Implications:**
 
 - Electrons in atoms cannot have well-defined orbits (as in the Bohr model). Instead, we describe
-  them using probability distributions (orbitals).
+  them using [probability](/glossary/) distributions (orbitals).
 - An electron confined to a nucleus ($\Delta x \approx 10^{-14}\mathrm{ m}$) would have a momentum
   uncertainty far exceeding $mc$ Implying relativistic speeds -- another argument against electrons
   existing inside the nucleus.

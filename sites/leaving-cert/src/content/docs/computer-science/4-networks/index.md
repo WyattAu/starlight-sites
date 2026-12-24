@@ -5,7 +5,7 @@ description: "This section covers networks concepts, definitions, and applicatio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Networks
 
@@ -23,8 +23,8 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Study Approach
 
-Work through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Work through [Networks](/glossary/) alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

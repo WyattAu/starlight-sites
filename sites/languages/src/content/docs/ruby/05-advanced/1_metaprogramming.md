@@ -20,7 +20,7 @@ categories:
 
 ## Intuition
 
-Metaprogramming is code that writes or modifies code. In Ruby, everything is an object and every operation is a message send, making the language highly reflective. Open classes let you modify existing types at runtime, and `method_missing` catches calls to undefined methods, enabling dynamic dispatch. These techniques are powerful but risky: modifying core classes affects the entire program. Refinements provide a safer alternative by limiting monkey patching to specific lexical scopes.
+[Metaprogramming](/glossary/) is code that writes or modifies code. In Ruby, everything is an object and every operation is a message send, making the language highly reflective. Open classes let you modify existing types at runtime, and `method_missing` catches calls to undefined methods, enabling dynamic dispatch. These techniques are powerful but risky: modifying core classes affects the entire program. Refinements provide a safer alternative by limiting monkey patching to specific lexical scopes.
 
 ## What Is Metaprogramming?
 
@@ -958,6 +958,6 @@ emp.job_title  # => "Engineer"
 
 **Monkey patching core classes globally:** Adding methods to `String`, `Array`or `Integer` affects the entire program and can cause unexpected conflicts with gems. Use refinements instead to limit scope.
 
-**Forgetting to define `respond_to_missing?`:** If you override `method_missing` but not `respond_to_missing?`, `respond_to?` returns `false` for methods your proxy handles, breaking duck typing.
+**Forgetting to define `respond_to_missing?`:** If you override `method_missing` but not `respond_to_missing?`, `respond_to?` returns `false` for methods your proxy handles, breaking [duck typing](/glossary/).
 
 **Using `eval` with user input:** `eval` executes arbitrary Ruby code, creating a critical security vulnerability. Use `send`, `public_send`or `define_method` instead for dynamic dispatch.

@@ -61,7 +61,7 @@ classifies problems by their inherent difficulty.
 ### Regular Expressions
 
 - **Syntax and semantics**, concatenation, alternation (`|`), Kleene star (`*`), grouping
-- **Relationship to FSMs**, every regular expression has an equivalent FSM and vice versa
+- **Relationship to FSMs**, every [regular expression](/glossary/) has an equivalent FSM and vice versa
 - **Pattern matching**, using regular expressions for validation and searching
 
 ### Turing Machines

@@ -73,7 +73,7 @@ spelling is "Lorenz gauge."
 ### 6.3 Derivation of the Lorenz Gauge Condition
 
 Starting from the definitions $\mathbf{E} = -\nabla V - \partial\mathbf{A}/\partial t$ and
-$\mathbf{B} = \nabla \times \mathbf{A}$ Substitute into Gauss's law:
+$\mathbf{B} = \nabla \times \mathbf{A}$ Substitute into [Gauss's law](/glossary/):
 
 $$
 \nabla \cdot \mathbf{E} = -\nabla^2 V - \frac{\partial}{\partial t}(\nabla \cdot \mathbf{A}) = \frac{\rho}{\varepsilon_0}
@@ -204,13 +204,13 @@ $\mathbf{v} = \dot{\mathbf{r}}_s(t_r)$ And $\kappa = 1 - \hat{\mathbf{R}} \cdot 
 The factor $\kappa$ corrects for the **Doppler effect**: when the charge moves toward the
 Observation point, the radiation is compressed (higher density of field lines).
 
-**Fields of a moving charge.** The electric field splits into two parts:
+**Fields of a moving charge.** The [electric field](/glossary/) splits into two parts:
 
 $$
 \mathbf{E} = \mathbf{E}_{\mathrm{vel} + \mathbf{E}_{\mathrm{acc}}}
 $$
 
-The **velocity field** (Coulomb-like, falls off as $1/R^2$):
+The **[velocity](/glossary/) field** (Coulomb-like, falls off as $1/R^2$):
 
 $$
 \mathbf{E}_{\mathrm{vel} = \frac{q}{4\pi\varepsilon_0}\frac{(1-\beta^2)(\hat{\mathbf{R}} - \boldsymbol{\beta})}{\kappa^3 R^2}\bigg|_{t_r}}
@@ -218,7 +218,7 @@ $$
 
 Where $\boldsymbol{\beta} = \mathbf{v}/c$.
 
-The **acceleration field** (radiation, falls off as $1/R$):
+The **[acceleration](/glossary/) field** (radiation, falls off as $1/R$):
 
 $$
 \mathbf{E}_{\mathrm{acc} = \frac{q}{4\pi\varepsilon_0 c}\frac{\hat{\mathbf{R}} \times [(\hat{\mathbf{R}} - \boldsymbol{\beta}) \times \dot{\boldsymbol{\beta}}]}{\kappa^3 R}\bigg|_{t_r}}
@@ -329,7 +329,7 @@ direction of time by itself; ask what Jefimenko's integral keeps and what it dis
 $\frac{1}{4\pi\varepsilon_0}\int[\rho]\hat{\mathbf{R}}/R^2\, d\tau'$ and the matching
 $[\mathbf{J}]/R^2$ integral in $\mathbf{B}$; for static sources the brackets are
 time-independent, so they revert to $\rho(\mathbf{r}')$ and $\mathbf{J}(\mathbf{r}')$,
-which is Coulomb's law and the Biot-Savart law verbatim. **2.** Thirty metres is a
+which is [Coulomb's law](/glossary/) and the Biot-Savart law verbatim. **2.** Thirty metres is a
 hundredth of the wavelength: the Coulomb-shaped $1/R^2$ term dominates and the detector
 reads a nearly instantaneous quasi-static field. Thirty kilometres is ten wavelengths: the
 $1/R$ radiation term carries essentially everything, arriving as free radiation with the
@@ -377,7 +377,7 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 1. (E) Verify the gauge invariance of $\mathbf{E}$ by direct substitution: compute $\mathbf{E}' = -\nabla(V - \partial \chi/\partial t) - \partial(\mathbf{A} + \nabla \chi)/\partial t$ and show every $\chi$-term cancels, naming the property of derivatives you used.
 2. (M) Derive the Lorenz condition: substitute $\mathbf{E} = -\nabla V - \partial \mathbf{A}/\partial t$ and $\mathbf{B} = \nabla \times \mathbf{A}$ into Gauss's and Ampere-Maxwell's laws, and show the mixed terms collapse into $\nabla \cdot \mathbf{A} + \mu_0 \varepsilon_0 \partial V/\partial t = 0$, decoupling the potentials into two wave equations.
 3. (M) A desk lamp sits 3 m away. Compute the light-travel delay of its field changes, and decide why electrostatics textbooks never mention retardation: what is special about static sources?
-4. (M) Classify the gauges by use-case: why does the Coulomb gauge serve magnetostatics and bound-state work while the Lorenz gauge serves radiation and relativity? Base the decision on what each does to $V$ and $\mathbf{A}$'s equations.
+4. (M) Classify the gauges by use-case: why does the Coulomb gauge serve magnetostatics and bound-state [work](/glossary/) while the Lorenz gauge serves radiation and relativity? Base the decision on what each does to $V$ and $\mathbf{A}$'s equations.
 5. (M) Trap: 'potentials satisfying the Lorenz condition are the physically real ones; other gauges describe the same physics less accurately.' Decide what is wrong, and state what is observable in classical electromagnetism.
 6. (H) The wave equation's Green function gives two candidate times, $t' = t \mp R/c$. Prove the retarded choice satisfies causality, and verify that for static $\rho$ the retarded potential reduces to the Coulomb integral: retardation must be invisible in statics.
 7. (M) The Lienard-Wiechert fields split into a velocity field falling as $1/R^2$ and an acceleration field falling as $1/R$. Decide which part a detector a kilometre away measures, and what that implies about the source's motion.
@@ -394,7 +394,7 @@ Gauge symmetry is the idea that potentials are not unique but the fields they pr
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $\nabla(V - \partial_t \chi) = \nabla V - \nabla \partial_t \chi$ and $\partial_t (\mathbf{A} + \nabla \chi) = \partial_t \mathbf{A} + \nabla \partial_t \chi$; the $\nabla \partial_t \chi$ terms cancel in $\mathbf{E}' = -\nabla V' - \partial_t \mathbf{A}'$ because mixed partial derivatives commute. $\mathbf{B}$ survives because $\nabla \times \nabla \chi \equiv 0$. The tempting shortcut is fixing Coulomb gauge out of habit in a radiation problem; the mistake is that gauge choice is a computational strategy, and the wrong gauge hides the physical degrees of freedom. **2.** Gauss gives $\nabla \cdot \mathbf{E} = -\nabla^2 V - \partial_t (\nabla \cdot \mathbf{A}) = \rho/\varepsilon_0$; Ampere-Maxwell's curl gives $\nabla \times (\nabla \times \mathbf{A}) = \nabla(\nabla \cdot \mathbf{A}) - \nabla^2 \mathbf{A} = \mu_0 \mathbf{J} - \mu_0 \varepsilon_0 \nabla \dot{V} - \mu_0 \varepsilon_0 \ddot{\mathbf{A}}$. Imposing $\nabla \cdot \mathbf{A} + \mu_0 \varepsilon_0 \dot{V} = 0$ deletes both gradient terms at once: two independent wave equations, one for $V$, one for $\mathbf{A}$. **3.** Delay $= R/c = 3/(3 \times 10^8) = 10\,\text{ns}$. Static sources make the retarded and present configurations identical: $\rho(\mathbf{r}', t_r) = \rho(\mathbf{r}', t)$ for all $t_r$, so the integral collapses to Coulomb's and retardation has nothing to show. Only changing sources expose the arrow. **4.** Coulomb gauge ($\nabla \cdot \mathbf{A} = 0$): statics stays simple and $\mathbf{A}$ obeys a Poisson equation, but $V$ becomes instantaneous, awkward for waves. Lorenz gauge: both potentials obey symmetric wave equations with retarded solutions, the form special relativity writes as one four-vector equation. Bound-state and numerical work picks Coulomb; radiation picks Lorenz. **5.** Gauge is convention, not physics: every gauge reproduces the same $\mathbf{E}$ and $\mathbf{B}$, which are the classical observables. The Lorenz condition's virtue is symmetry and decoupling, not truth; calling a gauge physical mistakes a coordinate choice for a fact. (Quantum mechanics later complicates the story, but through the phase, not through preferring one gauge.) **6.** The roots $t' = t - R/c$ and $t' = t + R/c$ are both solutions; causality retains the retarded one, since $t + R/c$ would have the field anticipate its source. For static $\rho$, $\rho(\mathbf{r}', t_r)$ is independent of $t_r$, so $V = (1/4\pi\varepsilon_0) \int \rho\, d^3r'/R$: the Coulomb integral, retardation invisible by construction. **7.** Radiation wins by distance: the acceleration field divided by the velocity field grows linearly with $R$, so past some crossover the detector measures pure $1/R$ radiation and the $1/R^2$ term is gone. Radiation exists only when the charge accelerates, since constant-velocity fields just ride along with the charge: the $1/R$ exponent is the verification hook, the slowest falloff consistent with energy conservation. **8.** It collapses the bookkeeping claim: a field-free region still moves the quantum phase, and the loop integral of $\mathbf{A}$ around the flux is gauge-invariant and measurable. The classical statement 'only $\mathbf{E}$ and $\mathbf{B}$ are observable' survives locally, but globally the potentials carry information no local field does: the flag planted here is the quantum chapters' opening.
+**1.** $\nabla(V - \partial_t \chi) = \nabla V - \nabla \partial_t \chi$ and $\partial_t (\mathbf{A} + \nabla \chi) = \partial_t \mathbf{A} + \nabla \partial_t \chi$; the $\nabla \partial_t \chi$ terms cancel in $\mathbf{E}' = -\nabla V' - \partial_t \mathbf{A}'$ because mixed partial derivatives commute. $\mathbf{B}$ survives because $\nabla \times \nabla \chi \equiv 0$. The tempting shortcut is fixing Coulomb gauge out of habit in a radiation problem; the mistake is that gauge choice is a computational strategy, and the wrong gauge hides the physical degrees of freedom. **2.** Gauss gives $\nabla \cdot \mathbf{E} = -\nabla^2 V - \partial_t (\nabla \cdot \mathbf{A}) = \rho/\varepsilon_0$; Ampere-Maxwell's curl gives $\nabla \times (\nabla \times \mathbf{A}) = \nabla(\nabla \cdot \mathbf{A}) - \nabla^2 \mathbf{A} = \mu_0 \mathbf{J} - \mu_0 \varepsilon_0 \nabla \dot{V} - \mu_0 \varepsilon_0 \ddot{\mathbf{A}}$. Imposing $\nabla \cdot \mathbf{A} + \mu_0 \varepsilon_0 \dot{V} = 0$ deletes both gradient terms at once: two independent wave equations, one for $V$, one for $\mathbf{A}$. **3.** Delay $= R/c = 3/(3 \times 10^8) = 10\,\text{ns}$. Static sources make the retarded and present configurations identical: $\rho(\mathbf{r}', t_r) = \rho(\mathbf{r}', t)$ for all $t_r$, so the integral collapses to Coulomb's and retardation has nothing to show. Only changing sources expose the arrow. **4.** Coulomb gauge ($\nabla \cdot \mathbf{A} = 0$): statics stays simple and $\mathbf{A}$ obeys a Poisson equation, but $V$ becomes instantaneous, awkward for waves. Lorenz gauge: both potentials obey symmetric wave equations with retarded solutions, the form [special relativity](/glossary/) writes as one four-vector equation. Bound-state and numerical work picks Coulomb; radiation picks Lorenz. **5.** Gauge is convention, not physics: every gauge reproduces the same $\mathbf{E}$ and $\mathbf{B}$, which are the classical observables. The Lorenz condition's virtue is symmetry and decoupling, not truth; calling a gauge physical mistakes a coordinate choice for a fact. (Quantum mechanics later complicates the story, but through the phase, not through preferring one gauge.) **6.** The roots $t' = t - R/c$ and $t' = t + R/c$ are both solutions; causality retains the retarded one, since $t + R/c$ would have the field anticipate its source. For static $\rho$, $\rho(\mathbf{r}', t_r)$ is independent of $t_r$, so $V = (1/4\pi\varepsilon_0) \int \rho\, d^3r'/R$: the Coulomb integral, retardation invisible by construction. **7.** Radiation wins by distance: the acceleration field divided by the velocity field grows linearly with $R$, so past some crossover the detector measures pure $1/R$ radiation and the $1/R^2$ term is gone. Radiation exists only when the charge accelerates, since constant-velocity fields just ride along with the charge: the $1/R$ exponent is the verification hook, the slowest falloff consistent with energy conservation. **8.** It collapses the bookkeeping claim: a field-free region still moves the quantum phase, and the loop integral of $\mathbf{A}$ around the flux is gauge-invariant and measurable. The classical statement 'only $\mathbf{E}$ and $\mathbf{B}$ are observable' survives locally, but globally the potentials carry information no local field does: the flag planted here is the quantum chapters' opening.
 
 </div>
 </details>

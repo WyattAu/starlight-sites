@@ -17,7 +17,7 @@ description: "is the central logging daemon in systemd-based systems. It collect
 
 ## systemd-journald Architecture
 
-`systemd-journald` is the central logging daemon in systemd-based systems. It collects log messages
+`systemd-journald` is the central logging [daemon](/glossary/) in [systemd](/glossary/)-based systems. It collects log messages
 from multiple sources and stores them in a structured, indexed binary format.
 
 ```mermaid
@@ -37,11 +37,11 @@ flowchart LR
 
 | Source           | Description                                 |
 | ---------------- | ------------------------------------------- |
-| stdout/stderr    | All service output captured by systemd      |
-| Kernel messages  | `printk()` messages (equivalent to `dmesg`) |
+| stdout/stderr    | All [service](/glossary/) output captured by systemd      |
+| [Kernel](/glossary/) messages  | `printk()` messages (equivalent to `dmesg`) |
 | syslog()         | Traditional syslog calls                    |
 | Audit events     | Kernel audit subsystem                      |
-| /dev/kmsg        | Kernel log device                           |
+| [/dev](/glossary/)/kmsg        | Kernel log device                           |
 | Internal journal | Journal's own diagnostic messages           |
 
 </div>
@@ -373,7 +373,7 @@ logrotate -d /etc/logrotate.d/nginx
 
 ## rsyslog
 
-`rsyslog` is the traditional syslog daemon that can receive messages from journald and process them
+`rsyslog` is the traditional syslog daemon that can receive messages from journald and [process](/glossary/) them
 with rules-based routing.
 
 ### Configuration
@@ -971,7 +971,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

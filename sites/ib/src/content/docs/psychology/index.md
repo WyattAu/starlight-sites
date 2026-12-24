@@ -9,7 +9,7 @@ date: 2026-01-01T00:00:00Z
 
 IB Psychology is the systematic scientific study of behaviour and mental processes. The course examines how biological, cognitive, and sociocultural factors influence human behaviour, and develops students' understanding of research methodology and ethics. Psychology sits at the intersection of natural sciences (through its biological basis), social sciences (through its study of social influences), and humanities (through its exploration of the mind and consciousness).
 
-The IB Psychology course is divided into a core component and an elective component. The core covers three levels of analysis, biological, cognitive, and sociocultural, alongside research methodology. The elective allows specialisation in either abnormal psychology or health psychology. The course culminates in internal and external assessments that test your ability to evaluate research, apply theory, and think critically about human behaviour.
+The IB Psychology course is divided into a [core](/glossary/) component and an elective component. The core covers three levels of analysis, biological, cognitive, and sociocultural, alongside research methodology. The elective allows specialisation in either abnormal psychology or health psychology. The course culminates in internal and external assessments that test your ability to evaluate research, apply theory, and think critically about human behaviour.
 
 ## Topics
 
@@ -45,7 +45,7 @@ The IB Psychology course is assessed through three components:
 
 ### Internal Assessment (20% of total grade)
 
-The IA is a psychological investigation that you design and conduct yourself. You choose a research question, review relevant literature, design a study, collect and analyse data, and write a report of 2000 words. This component tests your understanding of research methods and your ability to apply them independently.
+The IA is a psychological investigation that you design and conduct yourself. You choose a [research question](/glossary/), review relevant literature, design a study, collect and analyse data, and write a report of 2000 words. This component tests your understanding of research methods and your ability to apply them independently.
 
 ### Command Terms
 

@@ -29,18 +29,18 @@ was produced. The SOAPStone framework provides a systematic approach:
   topic?
 - **Occasion**: What is the time, place, and context in which the text was written? What triggered
   the need to write?
-- **Audience**: Who is the intended reader? What are their beliefs, values, and knowledge level?
-- **Purpose**: What is the author trying to accomplish? (To persuade, inform, entertain, inspire,
+- **[Audience](/glossary/)**: Who is the intended reader? What are their beliefs, values, and knowledge level?
+- **[Purpose](/glossary/)**: What is the author trying to accomplish? (To persuade, inform, entertain, inspire,
   warn?)
 - **Subject**: What is the text about? What is the main topic and the specific claim?
-- **Tone**: What is the author"s attitude toward the subject and audience?
+- **[Tone](/glossary/)**: What is the author"s attitude toward the subject and audience?
 
 Understanding the rhetorical situation is essential because the author"s choices -- every word,
 sentence structure, and device -- are shaped by these factors.
 
 ## The Rhetorical Triangle
 
-Classical rhetoric identifies three primary means of persuasion:
+Classical [rhetoric](/glossary/) identifies three primary means of persuasion:
 
 ### Ethos (Credibility)
 
@@ -49,20 +49,20 @@ Ethos refers to the author's credibility and trustworthiness. An author establis
 - **Professional credentials and expertise**: Academic titles, professional experience, published
   works, awards, and institutional affiliations
 - **Personal experience**: First-hand accounts that demonstrate direct knowledge of the subject
-- **Fair and balanced reasoning**: Acknowledging opposing views, using qualified language, avoiding
+- **Fair and balanced [reasoning](/glossary/)**: Acknowledging opposing views, using qualified language, avoiding
   exaggeration
-- **Appropriate language and style**: Formal register for academic audiences, conversational tone
+- **Appropriate language and [style](/glossary/)**: Formal register for academic audiences, conversational tone
   for general readers, specialised vocabulary for expert audiences
 - **Moral character**: Demonstrating honesty, integrity, and goodwill toward the audience
 
-On the AP exam, avoid saying "the author uses ethos." Instead, explain how the author establishes
+On the [AP exam](/glossary/), avoid saying "the author uses ethos." Instead, explain how the author establishes
 credibility: "By citing peer-reviewed research from leading epidemiologists, the author establishes
 her expertise on public health policy."
 
 ### Pathos (Emotion)
 
 Pathos appeals to the audience's emotions, values, and desires. Effective use of pathos engages the
-reader and makes the argument more persuasive and memorable. Techniques include:
+reader and makes the [argument](/glossary/) more persuasive and memorable. Techniques include:
 
 - **Anecdotes and personal stories**: Humanising abstract issues with concrete, relatable narratives
 - **Vivid imagery and sensory language**: Creating mental pictures that evoke emotional responses
@@ -78,7 +78,7 @@ excessive emotional appeals weaken credibility.
 
 ### Logos (Logic)
 
-Logos is the use of logical reasoning, evidence, and structured argumentation. Techniques include:
+Logos is the use of logical reasoning, [evidence](/glossary/), and structured argumentation. Techniques include:
 
 - **Facts, statistics, and data**: Quantitative evidence that supports claims objectively
 - **Historical examples and precedents**: Referencing established patterns and documented events
@@ -95,7 +95,7 @@ without context or misleading statistics undermine logical appeals.
 
 ### Diction (Word Choice)
 
-Diction is the author's deliberate selection of words and their effect on meaning and tone.
+[Diction](/glossary/) is the author's deliberate selection of words and their effect on meaning and tone.
 
 - **Formal vs informal**: Academic diction ("furthermore," "thus") vs conversational diction ("so,"
   "anyway")
@@ -112,7 +112,7 @@ emotionally, reinforcing the objective, scientific purpose of the passage."
 
 ### Syntax (Sentence Structure)
 
-Syntax refers to the arrangement of words into sentences and the effect of structural choices.
+[Syntax](/glossary/) refers to the arrangement of words into sentences and the effect of structural choices.
 
 - **Simple sentences**: Emphasise a single idea with force and clarity
 - **Compound sentences**: Connect related ideas, showing equality or contrast
@@ -174,7 +174,7 @@ Authors structure their arguments using recognisable organisational patterns:
 
 - **Narration**: Telling a story or recounting events in chronological order
 - **Description**: Creating vivid sensory impressions of people, places, or things
-- **Process analysis**: Explaining how something works or how to do something
+- **Process [analysis](/glossary/)**: Explaining how something works or how to do something
 - **Comparison and contrast**: Examining similarities and differences between subjects
 - **Cause and effect**: Tracing the reasons for or results of an event or situation
 - **Problem and solution**: Identifying an issue and proposing remedies

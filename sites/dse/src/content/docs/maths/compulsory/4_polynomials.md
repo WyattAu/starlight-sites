@@ -751,7 +751,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For polynomial problems in DSE Paper 1:
+For polynomial problems in DSE [Paper](/glossary/) 1:
 
 1. When using the remainder theorem, write "By the Remainder Theorem, the remainder is $f(c)$"
    before computing.

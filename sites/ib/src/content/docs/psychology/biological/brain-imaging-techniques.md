@@ -19,9 +19,9 @@ description: "Brain imaging techniques allow researchers to observe the structur
 
 Brain imaging techniques allow researchers to observe the structure and function of the living human
 Brain without surgery. These techniques have revolutionised our understanding of brain-behaviour
-Relationships and are essential tools in biological psychology, cognitive neuroscience, and clinical
+Relationships and are essential tools in biological [psychology](/glossary/), cognitive neuroscience, and clinical
 Practice. Each technique has distinct strengths and limitations, and the choice of technique depends
-on the research question being addressed.
+on the [research question](/glossary/) being addressed.
 
 ## Structural Imaging Techniques
 

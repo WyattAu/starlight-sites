@@ -39,10 +39,10 @@ document.
 | Sylow's Second Theorem                                  | Theorem 7.2        |
 | Sylow's Third Theorem                                   | Theorem 7.3        |
 | Ring Isomorphism Theorem                                | Theorem 9.2        |
-| Prime ideals and integral domains                       | Theorem 9.3        |
+| Prime ideals and [integral](/glossary/) domains                       | Theorem 9.3        |
 | Chinese Remainder Theorem                               | Theorem 9.5        |
 | Eisenstein's Criterion                                  | Theorem 10.5       |
-| Euclidean domain $\Rightarrow$ PID $\Rightarrow$ UFD    | Theorem 11.1, 11.3 |
+| Euclidean [domain](/glossary/) $\Rightarrow$ PID $\Rightarrow$ UFD    | Theorem 11.1, 11.3 |
 | Tower Law for field extensions                          | Proposition 12.1   |
 | Kronecker's Theorem                                     | Theorem 12.4       |
 | Finite fields exist and are unique                      | Theorem 12.5       |
@@ -63,7 +63,7 @@ The key dependencies among topics are:
 - **Homomorphisms** $\to$ Isomorphism Theorems $\to$ Correspondence Theorem
 - **Group Actions** $\to$ Orbit-Stabilizer $\to$ Sylow Theorems $\to$ Applications
 - **Rings** $\to$ Ideals $\to$ Quotient Rings $\to$ Prime/Maximal Ideals
-- **Polynomial Rings** $\to$ Euclidean Domains $\to$ PIDs $\to$ UFDs
+- **[Polynomial](/glossary/) Rings** $\to$ Euclidean Domains $\to$ PIDs $\to$ UFDs
 - **Field Extensions** $\to$ Algebraic Extensions $\to$ Splitting Fields $\to$ Galois Theory
 
 Mastering the earlier topics is essential before proceeding to the later ones. The problem set
@@ -164,7 +164,7 @@ $\blacksquare$
 | Ideal | Additive subgroup closed under multiplication by ring elements | $n\mathbb{Z} \trianglelefteq \mathbb{Z}$ |
 | Integral domain | No zero divisors | $\mathbb{Z}$, $\mathbb{Z}[x]$, $\mathbb{Q}$ |
 | Field | Every non-zero element invertible | $\mathbb{Q}$, $\mathbb{R}$, $\mathbb{C}$, $\mathbb{F}_p$ |
-| Euclidean domain | Has degree function for division algorithm | $\mathbb{Z}$, $F[x]$ |
+| Euclidean domain | Has degree [function](/glossary/) for division algorithm | $\mathbb{Z}$, $F[x]$ |
 | PID | Every ideal is principal | $\mathbb{Z}$, $F[x]$ |
 | UFD | Unique factorisation into irreducibles | $\mathbb{Z}$, $\mathbb{Z}[x]$, $F[x]$ |
 

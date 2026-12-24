@@ -76,7 +76,7 @@ PARTITION(A, l, r):
 
 **Randomized pivot:** Pick pivot randomly to get expected $O(n \log n)$.
 
-**Not stable.** In-place (no extra memory beyond recursion stack).
+**Not stable.** In-place (no extra memory beyond recursion [stack](/glossary/)).
 
 ### 1.4 Strassen's Matrix Multiplication
 
@@ -183,7 +183,7 @@ HUFFMAN(C):
     return EXTRACT_MIN(Q)
 ```
 
-**Cost:** $O(n \log n)$ if using a binary heap.
+**Cost:** $O(n \log n)$ if using a binary [heap](/glossary/).
 
 **Optimality proof:** Greedy choice: merge the two lowest-frequency trees.
 
@@ -241,7 +241,7 @@ DIJKSTRA(G, w, s):
 
 **Time:** $O(V \log V + E \log V) = O((V + E) \log V)$ with binary heap. $O(V \log V + E)$ with Fibonacci heap.
 
-**Requires:** Non-negative edge weights.
+**Requires:** Non-negative [edge](/glossary/) weights.
 
 ## 3. Dynamic Programming
 
@@ -472,7 +472,7 @@ Extend backtracking with **bounds** on the best possible solution from a given p
 
 ### 5.2 Branch and Bound for 0/1 Knapsack
 
-Use the **fractional knapsack** solution as an upper bound for each node.
+Use the **fractional knapsack** solution as an upper bound for each [node](/glossary/).
 
 ```
 KNAPSACK_BB(items, W, idx=0, current_value=0, current_weight=0):
@@ -524,11 +524,11 @@ TSP_RECURSE(cost, path, visited, curr, curr_cost, best):
 
 2. **Forgetting base cases in DP.** Every recurrence needs a base case. Missing or incorrect base cases produce wrong answers. For LCS, $c[0][j] = c[i][0] = 0$.
 
-3. **Incorrect DP state definition.** The state must capture all information needed to transition. In knapsack, `dp[i][w]` works because we only need item index and remaining capacity. In harder problems, you may need additional dimensions.
+3. **Incorrect DP state definition.** The state must capture all information needed to transition. In knapsack, `dp[i][w]` works because we only need item [index](/glossary/) and remaining capacity. In harder problems, you may need additional dimensions.
 
-4. **Assuming Dijkstra works with negative weights.** Dijkstra fails with negative edges because it assumes a vertex's distance is finalized when extracted from the priority queue. Use Bellman-Ford for negative weights.
+4. **Assuming Dijkstra works with negative weights.** Dijkstra fails with negative edges because it assumes a vertex's distance is finalized when extracted from the priority [queue](/glossary/). Use Bellman-Ford for negative weights.
 
-5. **Inefficient memoization without tabulation.** Recursion with memoization has overhead (function call stack, hash table lookups). For problems where all subproblems are needed, tabulation is faster and uses less memory.
+5. **Inefficient memoization without tabulation.** Recursion with memoization has overhead (function call stack, [hash table](/glossary/) lookups). For problems where all subproblems are needed, tabulation is faster and uses less memory.
 
 6. **Not pruning in backtracking/branch-and-bound.** Without pruning, backtracking degenerates to brute force ($O(2^n)$ or $O(n!)$). Effective bounding is essential for practical performance.
 
@@ -544,11 +544,11 @@ TSP_RECURSE(cost, path, visited, curr, curr_cost, best):
 ### Example 2: Greedy vs Dynamic Programming
 
 **Problem:** Given a set of coin denominations {1, 3, 4} and a target amount of 6, find the minimum number of coins. Does the greedy approach work?
-**Solution:** Greedy: take largest coin first: 4 + 1 + 1 = 3 coins. Optimal: 3 + 3 = 2 coins. Greedy fails here because the coin denominations are not canonical. Dynamic programming: dp[0]=0, dp[1]=1, dp[2]=2, dp[3]=1, dp[4]=1, dp[5]=2, dp[6]=2. Optimal solution: 2 coins (two 3s).
+**Solution:** Greedy: take largest coin first: 4 + 1 + 1 = 3 coins. Optimal: 3 + 3 = 2 coins. Greedy fails here because the coin denominations are not canonical. [Dynamic programming](/glossary/): dp[0]=0, dp[1]=1, dp[2]=2, dp[3]=1, dp[4]=1, dp[5]=2, dp[6]=2. Optimal solution: 2 coins (two 3s).
 
 ## Summary
 
-- **Divide and conquer** splits problems into independent subproblems: merge sort, quicksort, Strassen. The Master theorem solves recurrences of the form $T(n) = aT(n/b) + f(n)$.
+- **Divide and conquer** splits problems into independent subproblems: [merge sort](/glossary/), quicksort, Strassen. The Master theorem solves recurrences of the form $T(n) = aT(n/b) + f(n)$.
 - **Greedy algorithms** make locally optimal choices. Correctness requires proving the greedy choice property and optimal substructure. Examples: Huffman, Kruskal, Prim, Dijkstra.
 - **Dynamic programming** solves overlapping subproblems via memoization or tabulation. Key problems: LCS, knapsack, coin change, edit distance, matrix chain multiplication.
 - **Backtracking** incrementally builds solutions and prunes invalid paths. Used for N-queens, subset sum, Sudoku.
@@ -556,7 +556,7 @@ TSP_RECURSE(cost, path, visited, curr, curr_cost, best):
 
 ## Intuition
 
-Algorithm design is the art of solving problems efficiently. Divide and conquer splits problems into independent subproblems. Dynamic programming overlaps subproblems and caches solutions. Greedy algorithms make locally optimal choices hoping for global optimum. The key insight is recognizing problem structure: does it have optimal substructure and overlapping subproblems? This determines which technique applies and what time complexity you can achieve.
+[Algorithm](/glossary/) design is the art of solving problems efficiently. Divide and conquer splits problems into independent subproblems. Dynamic programming overlaps subproblems and caches solutions. Greedy algorithms make locally optimal choices hoping for global optimum. The key insight is recognizing problem structure: does it have optimal substructure and overlapping subproblems? This determines which technique applies and what time [complexity](/glossary/) you can achieve.
 
 ## Cross-References
 
@@ -565,7 +565,7 @@ Algorithm design is the art of solving problems efficiently. Divide and conquer 
 | Topic | Link |
 | ------- | ------ |
 | Data Structures | [View](/1-algorithms/data-structures/) |
-| Algorithms Overview | View |
+| Algorithms Overview | [View](/glossary/) |
 | Complexity Theory | [View](/1-algorithms/complexity-theory/) |
 
 </div>

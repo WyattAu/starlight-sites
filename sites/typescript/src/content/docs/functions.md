@@ -36,7 +36,7 @@ The second call is a compile error because `42` is not assignable to `string`.
 
 ### Return Type Annotations
 
-Return type annotations specify the type of the value a function produces. When omitted, TypeScript
+Return type annotations specify the type of the value a function produces. When omitted, [TypeScript](/glossary/)
 Infers the return type from the function body. Explicit annotations are recommended for public API
 Surfaces because they serve as documented contracts.
 
@@ -383,7 +383,7 @@ button.addEventListener('click', (event) => this.handleClick(event));
 
 ## Type Narrowing in Function Bodies
 
-Type narrowing applies within function bodies just as it does in any other scope. Narrowing
+[Type narrowing](/glossary/) applies within function bodies just as it does in any other scope. Narrowing
 Information flows from parameters to the function body and from earlier statements to later ones.
 
 ### Control-Flow Narrowing
@@ -425,7 +425,7 @@ function firstElement<T>(arr: T[]): T {
 ```
 
 After the `if` block, TypeScript narrows control flow to the case where `arr.length > 0`Ensuring
-`arr[0]` is `T` (not `T | undefined` under strict mode).
+`arr[0]` is `T` (not `T | undefined` under [strict mode](/glossary/)).
 
 ## Conditional Types in Return Types
 

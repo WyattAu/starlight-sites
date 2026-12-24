@@ -19,7 +19,7 @@ description: "Divide the array in half, recursively sort each half, then merge. 
 
 ### 3.1 Merge Sort
 
-**Algorithm.** Divide the array in half, recursively sort each half, then merge.
+**[Algorithm](/glossary/).** Divide the [array](/glossary/) in half, recursively sort each half, then merge.
 
 ```
 MergeSort(A, l, r):
@@ -30,7 +30,7 @@ MergeSort(A, l, r):
         Merge(A, l, m, r)
 ```
 
-**Theorem 3.1.** Merge sort runs in $O(n \log n)$ time in all cases (best, average, worst).
+**Theorem 3.1.** [Merge sort](/glossary/) runs in $O(n \log n)$ time in all cases (best, average, worst).
 
 _Proof._ The recurrence is $T(n) = 2T(n/2) + O(n)$. By the Master theorem (case 2): $a = 2$,
 $b = 2$, $f(n) = O(n) = O(n^{\log_b a})$ So $T(n) = O(n \log n)$. $\blacksquare$
@@ -98,7 +98,7 @@ Comparisons is $O(n \log n)$ by an indicator random variable argument.
 
 Let $X_{ij}$ be the indicator random variable that $z_i$ and $z_j$ are compared, where
 $z_1, \ldots, z_n$ are the sorted elements. Since elements are compared only if one is an ancestor
-of the other in the recursion tree, and the pivot is chosen uniformly at random:
+of the other in the recursion [tree](/glossary/), and the pivot is chosen uniformly at random:
 
 $$
 \mathrm{E}[X_{ij}] = \Pr(z_i \mathrm{~and~} z_j \mathrm{~are~compared}) = \frac{2}{j - i + 1}
@@ -113,7 +113,7 @@ $$
 Worst case occurs when the pivot is always the smallest or largest element (e.g., already sorted
 Array with first-element pivot): $T(n) = T(n-1) + O(n) = O(n^2)$. $\blacksquare$
 
-**Theorem 3.6.** Quicksort is not stable but uses $O(\log n)$ expected stack space.
+**Theorem 3.6.** Quicksort is not stable but uses $O(\log n)$ expected [stack](/glossary/) space.
 
 <details>
 <summary>Worked Example: Quicksort with Median-of-Three Pivot</summary>
@@ -135,7 +135,7 @@ Result: $[1, 2, 3, 4, 5, 5, 7, 8, 9]$
 
 ### 3.3 Heapsort
 
-**Algorithm.** Build a max-heap in $O(n)$ time, then repeatedly extract the maximum.
+**Algorithm.** Build a max-[heap](/glossary/) in $O(n)$ time, then repeatedly extract the maximum.
 
 **Theorem 3.7.** Heapsort runs in $O(n \log n)$ time in all cases, uses $O(1)$ auxiliary space, and
 Is not stable.
@@ -150,7 +150,7 @@ $\blacksquare$
 the Worst case.
 
 _Proof._ A comparison-based sort can be modelled as a decision tree. The tree must have at least
-$n!$ Leaves (one for each permutation). A binary tree with $n!$ leaves has height at least
+$n!$ Leaves (one for each permutation). A [binary tree](/glossary/) with $n!$ leaves has height at least
 $\log_2(n!) \geq \log_2((n/2)^{n/2}) = (n/2)\log_2(n/2) = \Omega(n \log n)$.
 
 More precisely, using Stirling's approximation:
@@ -270,7 +270,7 @@ and cannot sort arbitrary objects.
 
 ## Intuition
 
-Sorting is arranging data in a specific order. It is one of the most studied problems in computer science because so many other problems reduce to sorting. Comparison-based sorts (merge sort, quicksort) cannot do better than O(n log n) in the worst case, because each comparison eliminates only one possibility. Non-comparison sorts (counting sort, radix sort) can achieve O(n) but only work on specific data types. The choice of algorithm depends on your data: nearly sorted data favours insertion sort, random data favours quicksort, and guaranteed O(n log n) favours merge sort.
+Sorting is arranging data in a specific order. It is one of the most studied problems in computer science because so many other problems reduce to sorting. Comparison-based sorts (merge sort, quicksort) cannot do better than O(n log n) in the worst case, because each comparison eliminates only one possibility. Non-comparison sorts (counting sort, radix sort) can achieve O(n) but only work on specific data types. The choice of algorithm depends on your data: nearly sorted data favours [insertion sort](/glossary/), random data favours quicksort, and guaranteed O(n log n) favours merge sort.
 
 ## Common Mistakes
 

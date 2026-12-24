@@ -22,13 +22,13 @@ categories:
 
 ## Quantitative Chemistry
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR A Gateway C3 | WJEC C3
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR A Gateway C3 | WJEC C3
 >
 ## 1. Relative Formula Mass
 
 ### 1.1 Calculating Relative Formula Mass
 
-The **relative formula mass** ($M_r$) of a compound is the sum of the relative atomic masses of all
+The **relative formula [mass](/glossary/)** ($M_r$) of a compound is the sum of the relative atomic masses of all
 atoms in the formula. For a molecule, this is also called the relative molecular mass.
 
 **Worked Example.** Calculate $M_r$ for CaCO$_3$.
@@ -45,7 +45,7 @@ $$
 
 :::caution
 The formula, including atoms inside brackets. The subscript outside the bracket applies to every
-atom inside.
+[atom](/glossary/) inside.
 
 **Worked Example.** Calculate $M_r$ for Cu(NO$_3$)$_2$.
 
@@ -99,7 +99,7 @@ are atoms in 12 g of carbon-12.
 
 Without the mole, chemists would have to work with individual atoms -- far too small to weigh. The
 mole provides a convenient scale: instead of saying "react $6.02 \times 10^{23}$ molecules", we say
-"react 1 mole". The balanced equation then directly gives the mole ratio, making calculations
+"react 1 mole". The balanced equation then directly gives the mole [ratio](/glossary/), making calculations
 Straightforward.
 
 ### 2.3 Key Relationships
@@ -184,7 +184,7 @@ $$
 n = \frac{V}{24}
 $$
 
-Where $V$ is the volume in dm$^3$.
+Where $V$ is the [volume](/glossary/) in dm$^3$.
 
 The fact that one mole of any gas occupies the same volume is a consequence of Avogadro's law: equal
 Volumes of gases at the same temperature and pressure contain equal numbers of molecules.
@@ -235,7 +235,7 @@ In a closed system, the total mass of the reactants equals the total mass of the
 are created or destroyed in a chemical reaction.
 
 This law holds exactly in a closed system. In an open system, mass may appear to be lost (e.g., gas
-Escaping) or gained (e.g., gas from the atmosphere dissolving), but the atoms are still conserved.
+Escaping) or gained (e.g., gas from the [atmosphere](/glossary/) dissolving), but the atoms are still conserved.
 
 ### 3.2 Using Equations to Calculate Masses
 
@@ -332,7 +332,7 @@ $$
 n = c \times V, \qquad V = \frac{n}{c}
 $$
 
-**Worked Example.** What is the concentration of a solution containing 0.5 mol of NaCl in 250
+**Worked Example.** What is the concentration of a [solution](/glossary/) containing 0.5 mol of NaCl in 250
 Cm$^3$?
 
 $$V = 0.250 \mathrm{ dm^3}$$ $$c = \frac{0.5}{0.250} = 2.0 \mathrm{ mol/dm^3}$$
@@ -593,7 +593,7 @@ $$
 
 ### 6.2 Titration Calculations
 
-**Worked Example.** 25.0 cm$^3$ of NaOH solution is titrated with 0.100 mol/dm$^3$ HCl. The average
+**Worked Example.** 25.0 cm$^3$ of NaOH solution is titrated with 0.100 mol/dm$^3$ HCl. The [average](/glossary/)
 Titre is 20.0 cm$^3$. Calculate the concentration of the NaOH solution.
 
 $$
@@ -946,7 +946,7 @@ Random errors cause measurements to scatter around the true value. Common source
 
 ### 10.3 Reducing Errors
 
-- Repeat measurements and take a mean
+- Repeat measurements and take a [mean](/glossary/)
 - Use appropriate equipment (burette, not measuring cylinder, for titrations)
 - Control variables (temperature, concentration)
 - Ensure all apparatus is clean and dry

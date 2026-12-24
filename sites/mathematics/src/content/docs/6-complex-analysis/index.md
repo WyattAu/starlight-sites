@@ -68,18 +68,18 @@ sources:
 
 ## Overview
 
-University-level complex analysis notes covering analytic functions, integration, and residue theory.
+University-level complex analysis notes covering analytic functions, [integration](/glossary/), and residue theory.
 
 ## Topics Covered
 
-- **Complex Functions**: Analyticity, Cauchy-Riemann equations, conformal mappings. A function f(z) is analytic if it is differentiable in a neighbourhood, this single condition imposes enormous rigidity.
-- **Complex Integration**: Contour integrals, Cauchy's theorem, integral formula. Contour integrals depend only on singularities, not the path, for analytic functions.
-- **Series and Singularities**: Taylor and Laurent series, residues, poles. Singularities are classified by the Laurent expansion: removable, pole, or essential.
+- **Complex Functions**: Analyticity, Cauchy-Riemann equations, conformal mappings. A [function](/glossary/) f(z) is analytic if it is differentiable in a neighbourhood, this single condition imposes enormous rigidity.
+- **Complex Integration**: Contour integrals, Cauchy's theorem, [integral](/glossary/) formula. Contour integrals depend only on singularities, not the path, for analytic functions.
+- **[Series](/glossary/) and Singularities**: Taylor and Laurent series, residues, poles. Singularities are classified by the Laurent expansion: removable, pole, or essential.
 - **Applications**: Contour integration, argument principle, maximum modulus principle. The residue theorem converts hard real integrals into algebraic computations.
 
 ## Prerequisites
 
-- Single-variable calculus (differentiation, integration). You should be comfortable with derivatives, integrals, and series.
+- Single-[variable](/glossary/) calculus ([differentiation](/glossary/), integration). You should be comfortable with derivatives, integrals, and series.
 - Linear algebra (complex numbers, vectors). Complex numbers are the foundation; polar form and Euler's formula are essential.
 - Mathematical proofs and logic. Complex analysis is proof-based, you will need to write rigorous arguments.
 
@@ -113,7 +113,7 @@ Complex analysis studies functions of a complex variable, where the single requi
 
 ## Cross-References
 
-- **Real Analysis:** Foundational analysis extended to complex numbers; continuity, limits, and convergence are shared concepts.
+- **Real Analysis:** Foundational analysis extended to complex numbers; [continuity](/glossary/), limits, and [convergence](/glossary/) are shared concepts.
 - **Number Theory:** Analytic number theory using complex analysis; the Riemann zeta function is a central object.
 - **ODEs:** Contour integration for solving ODEs; the Laplace transform uses complex analysis.
 

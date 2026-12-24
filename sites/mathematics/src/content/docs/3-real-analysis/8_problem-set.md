@@ -71,12 +71,12 @@ We need $\frac{3}{2n} \lt \varepsilon$ I.e., $n > 3/(2\varepsilon)$. Choose
 $N = \lceil 3/(2\varepsilon) \rceil$. For $n \geq N$: the expression is $\lt \varepsilon$.
 $\blacksquare$
 
-_If you get this wrong, revise:_ Section 2.1 (Convergence), Section 2.7 (Worked Examples).
+_If you get this wrong, revise:_ Section 2.1 ([Convergence](/glossary/)), Section 2.7 (Worked Examples).
 
 </details>
 
 **Problem 4.** Let $a_1 = 1$ and $a_{n+1} = \frac{1}{2}\left(a_n + \frac{2}{a_n}\right)$. Prove
-$(a_n)$ converges And find its limit.
+$(a_n)$ converges And find its [limit](/glossary/).
 
 <details>
 <summary>Solution</summary>
@@ -109,9 +109,9 @@ For even $n = 2k$: $a_{2k} = 2 + \frac{2k}{2k+1} \to 2 + 1 = 3$. For odd $n = 2k
 $a_{2k-1} = 2 - \frac{2k-1}{2k} \to 2 - 1 = 1$.
 
 Since these are the only two subsequential limits: $\limsup a_n = 3$ and $\liminf a_n = 1$. The
-sequence diverges since $\limsup \neq \liminf$. $\blacksquare$
+[sequence](/glossary/) diverges since $\limsup \neq \liminf$. $\blacksquare$
 
-_If you get this wrong, revise:_ Section 2.6 (Limit Superior and Limit Inferior).
+_If you get this wrong, revise:_ Section 2.6 ([Limit Superior](/glossary/) and Limit Inferior).
 
 </details>
 
@@ -120,14 +120,14 @@ _If you get this wrong, revise:_ Section 2.6 (Limit Superior and Limit Inferior)
 <details>
 <summary>Solution</summary>
 
-_Solution._ Apply the integral test with $f(x) = 1/(x(\ln x)^2)$ on $[2, \infty)$. The function is
+_Solution._ Apply the [integral](/glossary/) test with $f(x) = 1/(x(\ln x)^2)$ on $[2, \infty)$. The function is
 Positive, continuous, and decreasing. Compute via $u = \ln x$, $du = dx/x$:
 
 $$
 \int_2^{\infty} \frac{1}{x(\ln x)^2}\, dx = \int_{\ln 2}^{\infty} \frac{1}{u^2}\, du = \left[-\frac{1}{u}\right]_{\ln 2}^{\infty} = \frac{1}{\ln 2} \lt \infty
 $$
 
-The integral converges, so by the integral test, the series converges. $\blacksquare$
+The integral converges, so by the integral test, the [series](/glossary/) converges. $\blacksquare$
 
 _If you get this wrong, revise:_ Section 3.2 (Integral Test), Section 3.6 (Worked Examples).
 
@@ -226,7 +226,7 @@ $$
 
 $\blacksquare$
 
-_If you get this wrong, revise:_ Section 4.2 (Continuity), Section 4.7 (Worked Examples).
+_If you get this wrong, revise:_ Section 4.2 ([Continuity](/glossary/)), Section 4.7 (Worked Examples).
 
 </details>
 
@@ -245,7 +245,7 @@ continuous.
 Here is why: $f$ extends continuously to $[0, 1]$ (define $f(0) = 0$). By the Heine-Cantor theorem
 (Theorem 4.5), $f$ is uniformly continuous on $[0, 1]$ And hence on the subset $(0, 1)$.
 
-The function that is **not** uniformly continuous on $(0, 1)$ is $g(x) = \sin(1/x)$ Which does not
+The [function](/glossary/) that is **not** uniformly continuous on $(0, 1)$ is $g(x) = \sin(1/x)$ Which does not
 Extend continuously to $0$. Or $h(x) = 1/x$ Which is unbounded. But $f(x) = x\sin(1/x)$ is bounded
 and has a continuous extension, so it is uniformly continuous. $\blacksquare$
 
@@ -260,15 +260,15 @@ Constant $C$.
 <summary>Solution</summary>
 
 _Solution._ Let $h(x) = f(x) - g(x)$. Then $h'(x) = f'(x) - g'(x) = 0$ for all $x \in (a, b)$. By
-Corollary 5.4 (a consequence of the Mean Value Theorem), $h$ is constant on $(a, b)$. So
+Corollary 5.4 (a consequence of the [Mean Value Theorem](/glossary/)), $h$ is constant on $(a, b)$. So
 $f(x) - g(x) = C$ for some $C \in \mathbb{R}$ I.e., $f(x) = g(x) + C$. $\blacksquare$
 
-_If you get this wrong, revise:_ Section 5.3 (Mean Value Theorem, Corollary 5.4).
+_If you get this wrong, revise:_ Section 5.3 ([Mean](/glossary/) Value Theorem, Corollary 5.4).
 
 </details>
 
 **Problem 13.** Use Taylor's theorem with remainder to bound the error in approximating $e^{0.2}$
-Using the fourth-degree Maclaurin polynomial.
+Using the fourth-degree Maclaurin [polynomial](/glossary/).
 
 <details>
 <summary>Solution</summary>
@@ -339,7 +339,7 @@ _If you get this wrong, revise:_ Section 6.2 (Integrability Criteria), Theorem 6
 
 </details>
 
-**Problem 15.** Evaluate $\int_0^1 \frac{x}{\sqrt{1 - x^2}}\, dx$ as an improper integral.
+**Problem 15.** Evaluate $\int_0^1 \frac{x}{\sqrt{1 - x^2}}\, dx$ as an [improper integral](/glossary/).
 
 <details>
 <summary>Solution</summary>
@@ -436,7 +436,7 @@ Derivatives, which is why Theorem 7.4 requires the stronger hypothesis of unifor
 $(f_n')$. $\blacksquare$
 
 _If you get this wrong, revise:_ Section 7.2 (Uniform Convergence), Section 7.6 (Uniform Convergence
-and Differentiation).
+and [Differentiation](/glossary/)).
 
 </details>
 
@@ -474,7 +474,7 @@ M-test does not apply directly with these bounds.
 
 However, by the alternating series test, the series converges pointwise for every $|x| \leq 1$
 (since $\frac{|x|^{2n+1}}{2n+1}$ decreases to $0$ for $|x| \leq 1$). The sum is $\arctan x$ Which is
-the Taylor series of $\arctan$ about $0$.
+the [Taylor series](/glossary/) of $\arctan$ about $0$.
 
 For uniform convergence, we use **Abel's test for uniform convergence of series**: if $\sum f_n(x)$
 has uniformly bounded partial sums and $g_n(x)$ decreases uniformly to $0$ Then $\sum f_n(x) g_n(x)$
@@ -494,7 +494,7 @@ Abel's theorem.
 
 ## Intuition
 
-Real analysis is the rigorous foundation of calculus. Where calculus asks "what is the derivative," analysis asks "what does it mean for a derivative to exist, and when can we be sure it does." The epsilon-delta definition replaces geometric intuition with logical precision: limits, continuity, and convergence are all statements about how close you can force outputs to be by constraining inputs. The supremum formalises "least upper bound" without requiring the bound to be attained. Uniform convergence means the approximation works simultaneously across all points, not just point by point.
+Real analysis is the rigorous foundation of calculus. Where calculus asks "what is the [derivative](/glossary/)," analysis asks "what does it mean for a derivative to exist, and when can we be sure it does." The epsilon-delta definition replaces geometric intuition with logical precision: limits, continuity, and convergence are all statements about how close you can force outputs to be by constraining inputs. The supremum formalises "least upper bound" without requiring the bound to be attained. Uniform convergence means the approximation works simultaneously across all points, not just point by point.
 
 ## Common Pitfalls
 

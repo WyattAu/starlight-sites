@@ -17,7 +17,7 @@ description: "Schema changes in a production database are one of the highest-ris
 
 ## Why Migrations Matter
 
-Schema changes in a production database are one of the highest-risk operations you perform. A bad
+[Schema](/glossary/) changes in a production [database](/glossary/) are one of the highest-risk operations you perform. A bad
 Migration can corrupt data, cause extended downtime, or create inconsistencies that are difficult to
 Detect and repair. Migrations solve this by:
 
@@ -353,7 +353,7 @@ ALTER TABLE users DROP COLUMN legacy_field;
 | Concern           | Schema Migration                   | Data Migration                 |
 | ----------------- | ---------------------------------- | ------------------------------ |
 | Duration          | Milliseconds to seconds            | Minutes to hours               |
-| Transaction scope | DDL is transactional in PostgreSQL | May need batch processing      |
+| [Transaction](/glossary/) scope | DDL is transactional in PostgreSQL | May need batch processing      |
 | Rollback          | Reverse DDL                        | May be impossible or very slow |
 | Tool              | Flyway, Liquibase, Alembic         | Application code, batch jobs   |
 
@@ -576,7 +576,7 @@ UPDATE orders SET status = 'archived' WHERE created_at &lt; '2023-01-01';
 
 ### Not Setting Timeouts
 
-A migration that blocks on a lock can wait indefinitely. Always set `lock_timeout` and
+A migration that blocks on a [lock](/glossary/) can wait indefinitely. Always set `lock_timeout` and
 `statement_timeout` before running production migrations.
 
 ## Intuition
@@ -590,7 +590,7 @@ Testing migrations against production data is like rehearsing a surgical procedu
 ### Forgetting That Concurrent Index Creation Can Fail
 
 `CREATE INDEX CONCURRENTLY` can fail if the table is written to during creation. When it fails, it
-Leaves an `INVALID` index. You must manually drop the invalid index before retrying:
+Leaves an `INVALID` [index](/glossary/). You must manually drop the invalid index before retrying:
 
 ```sql
 -- Check for invalid indexes
@@ -606,11 +606,11 @@ CREATE INDEX CONCURRENTLY idx_orders_date ON orders(created_at);
 ### Assuming DDL Is Transactional in All Databases
 
 DDL is transactional in PostgreSQL but NOT in MySQL (most DDL auto-commits). If you wrap DDL in a
-Transaction for atomicity, it works in PostgreSQL but silently auto-commits each statement in MySQL.
+Transaction for [atomicity](/glossary/), it works in PostgreSQL but silently auto-commits each statement in MySQL.
 
 ### Not Backing Up Before Destructive Migrations
 
-Before any migration that drops a table, column, or data, take a backup. `pg_dump` the specific
+Before any migration that drops a table, column, or data, take a [backup](/glossary/). `pg_dump` the specific
 Table:
 
 ```bash

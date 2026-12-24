@@ -22,12 +22,12 @@ are exactly what applied work leans on.
 ## The dependency chain
 
 1. [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/); the axioms,
-   and the theorem that continuous preferences admit a continuous utility representation.
+   and the theorem that continuous preferences admit a continuous [utility representation](/glossary/).
 2. [Utility Maximisation](/1-microeconomic-theory/utility-maximisation/); the consumer problem,
-   Marshallian demand, indirect utility, expenditure function, Shephard's lemma, and the Slutsky
+   Marshallian demand, [indirect utility](/glossary/), [expenditure function](/glossary/), Shephard's lemma, and the Slutsky
    decomposition; with proofs.
 3. [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/); cost minimisation by Lagrangian, Shephard's lemma proved, Hotelling's lemma, and the duality between production and cost.
-4. General equilibrium and the welfare theorems (coming).
+4. [General equilibrium](/glossary/) and the welfare theorems (coming).
 
 ## Prerequisites
 

@@ -24,7 +24,7 @@ categories:
 
 ## Rust Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across five major domains of Rust programming: Ownership and Borrowing, Lifetimes, Traits and Generics, Async Programming, and Error Handling. Each problem tests code analysis, debugging, and understanding of Rust's safety guarantees. Work through all problems before checking the answer key.
+This practice test covers 30 problems across five major domains of Rust programming: [Ownership](/glossary/) and Borrowing, Lifetimes, Traits and Generics, Async Programming, and Error Handling. Each problem tests code analysis, debugging, and understanding of Rust's safety guarantees. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -62,14 +62,14 @@ fn main() {
 | # | Option |
 | --- | --- |
 | A | `hello hello` |
-| B | Compiler error, value used after move |
+| B | Compiler error, value used after [move](/glossary/) |
 | C | Runtime error |
 | D | `hello` |
 | E | Undefined behaviour |
 
 **Correct: B** (index 1)
 
-`let s2 = s1` moves the `String` from `s1` to `s2`. After the move, `s1` is no longer valid. The `println!` tries to use `s1`, which has been moved. Rust's borrow checker catches this at compile time: "value used here after move".
+`let s2 = s1` moves the `String` from `s1` to `s2`. After the move, `s1` is no longer valid. The `println!` tries to use `s1`, which has been moved. Rust's [borrow](/glossary/) checker catches this at compile time: "value used here after move".
 
 `easy`1 mark
 
@@ -162,7 +162,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-The immutable references `r1` and `r2` are used in the first `println!` and then go out of scope (NLL, non-lexical lifetimes). After that, `r3` can take a mutable borrow. The first print outputs "hello hello", the second outputs "hello world". The borrow checker is satisfied because `r1` and `r2` are no longer used when `r3` is created.
+The immutable references `r1` and `r2` are used in the first `println!` and then go out of scope (NLL, non-lexical lifetimes). After that, `r3` can take a mutable borrow. The first print outputs "hello hello", the second outputs "hello world". The [borrow checker](/glossary/) is satisfied because `r1` and `r2` are no longer used when `r3` is created.
 
 `medium`1 mark
 
@@ -208,7 +208,7 @@ fn main() {
 
 ### P6, Self-referential Structs
 
-Why can you not store a reference to a field within the same struct?
+Why can you not store a reference to a field within the same [struct](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -249,7 +249,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-`clone()` creates a deep copy, `s2` gets its own independent `String`. However, `let s3 = s1` still moves `s1`. After the move, `s1` is invalid. The `println!` fails because `s1` has been moved into `s3`.
+`clone()` creates a deep [copy](/glossary/), `s2` gets its own independent `String`. However, `let s3 = s1` still moves `s1`. After the move, `s1` is invalid. The `println!` fails because `s1` has been moved into `s3`.
 
 `medium`1 mark
 
@@ -259,7 +259,7 @@ fn main() {
 
 ### P8, Lifetime Elision
 
-What is the lifetime of the return value in this function?
+What is the [lifetime](/glossary/) of the return value in this function?
 
 ```rust
 fn first_char(s: &str) -> &str {
@@ -277,7 +277,7 @@ fn first_char(s: &str) -> &str {
 
 **Correct: B** (index 1)
 
-Lifetime elision rules apply: when there is exactly one input reference, its lifetime is assigned to all output references. The compiler treats this as `fn first_char<'a>(s: &'a str) -> &'a str`. The return value lives as long as the input.
+[Lifetime elision](/glossary/) rules apply: when there is exactly one input reference, its lifetime is assigned to all output references. The compiler treats this as `fn first_char<'a>(s: &'a str) -> &'a str`. The return value lives as long as the input.
 
 `medium`1 mark
 
@@ -333,7 +333,7 @@ Which statement about `'static` is correct?
 
 **Correct: A** (index 0)
 
-`'static` means the reference is valid for the entire program duration. String literals (`"hello"`) have `'static` lifetimes because they are embedded in the binary. Trait objects can have `'static` bounds. Do not use `'static` to silence lifetime errors, it indicates the data truly lives forever.
+`'static` means the reference is valid for the entire program duration. String literals (`"hello"`) have `'static` lifetimes because they are embedded in the binary. [Trait](/glossary/) objects can have `'static` bounds. Do not use `'static` to silence lifetime errors, it indicates the data truly lives forever.
 
 `easy`1 mark
 
@@ -389,7 +389,7 @@ What does `for<'a> Fn(&'a str) -> &'a str` mean?
 
 **Correct: B** (index 1)
 
-Higher-ranked trait bounds (`for<'a>`) mean the function must work for all possible lifetimes, not just one specific one. This is used when passing closures that borrow references, the closure must be valid regardless of the input reference's lifetime. It is Rust's way of expressing "for any lifetime you give me, I can handle it."
+Higher-ranked [trait bounds](/glossary/) (`for<'a>`) mean the function must work for all possible lifetimes, not just one specific one. This is used when passing closures that borrow references, the [closure](/glossary/) must be valid regardless of the input reference's lifetime. It is Rust's way of expressing "for any lifetime you give me, I can handle it."
 
 `hard`1 mark
 
@@ -425,7 +425,7 @@ fn main() {
 
 **Correct: A** (index 0)
 
-The generic function `print_it` accepts any type `T` that implements `Display`. `i32`, `&str`, and `f64` all implement `Display`. The compiler generates specialised code for each concrete type. All three calls print their argument.
+The [generic](/glossary/) function `print_it` accepts any type `T` that implements `Display`. `i32`, `&str`, and `f64` all implement `Display`. The compiler generates specialised code for each concrete type. All three calls print their argument.
 
 `easy`1 mark
 
@@ -466,7 +466,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-`Greet` provides a default `greet` method returning "Hello!". `User` overrides it to return a personalised greeting. The `impl Greet for User` block provides a custom implementation, so calling `u.greet()` uses the override, not the default.
+`Greet` provides a default `greet` [method](/glossary/) returning "Hello!". `User` overrides it to return a personalised greeting. The `impl Greet for User` block provides a custom implementation, so calling `u.greet()` uses the override, not the default.
 
 `easy`1 mark
 
@@ -479,7 +479,7 @@ What is the key difference between `dyn Trait` and generic `T: Trait`?
 | # | Option |
 | --- | --- |
 | A | `dyn Trait` is faster at runtime |
-| B | Generics use dynamic dispatch; trait objects use static dispatch |
+| B | Generics use [dynamic dispatch](/glossary/); trait objects use [static dispatch](/glossary/) |
 | C | `dyn Trait` uses dynamic dispatch; generics use static dispatch (monomorphization) |
 | D | There is no difference |
 | E | `dyn Trait` cannot be used in collections |
@@ -527,7 +527,7 @@ fn main() {
 
 **Correct: A** (index 0)
 
-Associated types define a type relationship: `Container` has an `Item` type. `Wrapper` specifies `Item = i32`. The `get` method returns `&i32`, which is `&self.0` = `&42`. The macro `println!("{}", ...)` dereferences and prints `42`.
+Associated types define a type relationship: `Container` has an `Item` type. `Wrapper` specifies `Item = i32`. The `get` method returns `&i32`, which is `&self.0` = `&42`. The [macro](/glossary/) `println!("{}", ...)` dereferences and prints `42`.
 
 `easy`1 mark
 
@@ -539,15 +539,15 @@ Which statement about blanket implementations is correct?
 
 | # | Option |
 | --- | --- |
-| A | They can only be defined in the same crate as the trait |
-| B | They apply a trait implementation to all types satisfying a bound |
+| A | They can only be defined in the same [crate](/glossary/) as the trait |
+| B | They apply a [trait implementation](/glossary/) to all types satisfying a bound |
 | C | They override existing trait implementations |
 | D | They are only allowed for `Copy` types |
 | E | They require `unsafe` blocks |
 
 **Correct: B** (index 1)
 
-A blanket implementation provides a trait for all types that meet certain criteria: `impl<T: Display> ToString for T { ... }`. This gives every `Display` type a `to_string()` method. Blanket implementations cannot be overridden, they apply globally.
+A [blanket implementation](/glossary/) provides a trait for all types that meet certain criteria: `impl<T: Display> ToString for T { ... }`. This gives every `Display` type a `to_string()` method. Blanket implementations cannot be overridden, they apply globally.
 
 `medium`1 mark
 
@@ -555,7 +555,7 @@ A blanket implementation provides a trait for all types that meet certain criter
 
 ### P18, Orphan Rule
 
-Why does Rust enforce the orphan rule?
+Why does Rust enforce the [orphan rule](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -581,7 +581,7 @@ What is `PhantomData` used for?
 | --- | --- |
 | A | To allocate memory for unused fields |
 | B | To indicate that a type parameter is used for type-level reasoning without runtime cost |
-| C | To make a struct thread-safe |
+| C | To make a struct [thread](/glossary/)-safe |
 | D | To prevent the struct from being instantiated |
 | E | To implement `Default` automatically |
 
@@ -687,7 +687,7 @@ async fn main() {
 
 **Correct: A** (index 0)
 
-`tokio::spawn` launches an async task on the runtime. `handle.await` waits for the task to complete and returns its result. The task sleeps 10ms, then returns "task done". `unwrap()` extracts the value from the `Result`. The output is "task done".
+`tokio::spawn` launches an async task on the runtime. `handle.await` waits for the task to complete and returns its [result](/glossary/). The task sleeps 10ms, then returns "task done". `unwrap()` extracts the value from the `Result`. The output is "task done".
 
 `easy`1 mark
 
@@ -832,14 +832,14 @@ What is the idiomatic way to create a custom error type in Rust?
 | # | Option |
 | --- | --- |
 | A | Use `panic!` for all errors |
-| B | Define an enum implementing `std::error::Error` (or use `thiserror`) |
+| B | Define an [enum](/glossary/) implementing `std::error::Error` (or use `thiserror`) |
 | C | Use `String` as the error type everywhere |
 | D | Return `()` on error |
 | E | Use `unsafe` blocks to bypass error handling |
 
 **Correct: B** (index 1)
 
-Idiomatic Rust uses enums for error types. Each variant represents a different failure mode. The `thiserror` crate derives `std::error::Error`, `Display`, and `From` automatically. For application-level errors, `anyhow` provides a dynamic error type. Never use `panic!` for recoverable errors.
+[Idiomatic Rust](/glossary/) uses enums for error types. Each [variant](/glossary/) represents a different failure mode. The `thiserror` crate derives `std::error::Error`, `Display`, and `From` automatically. For application-level errors, `anyhow` provides a dynamic error type. Never use `panic!` for recoverable errors.
 
 `medium`1 mark
 
@@ -951,7 +951,7 @@ fn main() {
 - **[Traits and Generics](https://rust.wyattau.com/hub)**, Trait bounds, monomorphization, and trait objects
 - **[Error Handling](https://rust.wyattau.com/hub)**, Result, Option, and the `?` operator
 - **[Async Programming](https://rust.wyattau.com/hub)**, Futures, Tokio, and async patterns
-- **[Systems Programming](https://rust.wyattau.com/hub)**, Unsafe Rust, FFI, and memory layout
+- **[Systems Programming](https://rust.wyattau.com/hub)**, [Unsafe Rust](/glossary/), FFI, and memory layout
 - **[Computer Science](https://computer-science.wyattau.com/hub)**, Algorithms and data structures that apply to Rust
 
 ---

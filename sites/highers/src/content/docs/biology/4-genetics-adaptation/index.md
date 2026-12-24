@@ -5,7 +5,7 @@ description: "This section covers genetics adaptation concepts, definitions, and
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Genetics Adaptation feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If [Genetics](/glossary/) Adaptation feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Genetics Adaptation
 
@@ -23,7 +23,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Work through Genetics Adaptation alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+[Work](/glossary/) through Genetics Adaptation alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

@@ -12,20 +12,20 @@ URL: https://kotlin.wyattau.com/about/
 
 ## About Wyatt's Notes, Kotlin
 
-Wyatt's Notes provides thorough study materials for Kotlin programming. These notes cover Kotlin's syntax, coroutines, null safety, and JVM interoperability, building the skills needed for Android development, server-side applications, and multiplatform projects.
+Wyatt's Notes provides thorough study materials for [Kotlin](/glossary/) programming. These notes cover Kotlin's syntax, coroutines, null safety, and JVM interoperability, building the skills needed for Android development, server-side applications, and multiplatform projects.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with expertise in Kotlin and JVM ecosystems. Content follows a structured progression from language fundamentals through advanced features to practical application development.
 
-Materials emphasise Kotlin's concise syntax, null safety guarantees, and coroutine-based concurrency. Every concept includes practical examples and explains how Kotlin improves upon Java's limitations while maintaining full JVM compatibility.
+Materials emphasise Kotlin's concise syntax, null safety guarantees, and [coroutine](/glossary/)-based concurrency. Every concept includes practical examples and explains how Kotlin improves upon Java's limitations while maintaining full JVM compatibility.
 
 ### What You'll Find
 
-- **Language fundamentals** covering types, functions, and control flow
+- **Language fundamentals** covering types, functions, and control [flow](/glossary/)
 - **Null safety** with the type system's nullable and non-nullable types
-- **Coroutines** covering structured concurrency and async programming
-- **Scope functions** including let, run, with, apply, and also
+- **Coroutines** covering [structured concurrency](/glossary/) and [async](/glossary/) programming
+- **[Scope functions](/glossary/)** including let, run, with, apply, and also
 - **Generics** with variance, type projections, and reified types
 - **JVM interoperability** and Android development patterns
 
@@ -131,7 +131,7 @@ URL: https://kotlin.wyattau.com/before-you-begin/
 }
 </script>
 
-Kotlin is not "Java with better syntax." It is a different contract between you
+[Kotlin](/glossary/) is not "Java with better syntax." It is a different contract between you
 and the compiler: the compiler proves more about your program at compile time,
 so fewer things go wrong at runtime. Every feature on this page; null safety,
 data classes, sealed classes, coroutines; exists because a Java pattern that
@@ -189,7 +189,7 @@ the type system prevents.
 
 ## 2. Data classes
 
-**Definition.** A **data class** automatically generates `equals()`,
+**Definition.** A **[data class](/glossary/)** automatically generates `equals()`,
 `hashCode()`, `toString()`, `copy()`, and component functions from the
 constructor parameters.
 
@@ -215,7 +215,7 @@ same entity).
 
 ## 3. Sealed classes
 
-**Definition.** A **sealed class** restricts its subtypes to those declared in
+**Definition.** A **[sealed class](/glossary/)** restricts its subtypes to those declared in
 the same file. The compiler knows all possible subtypes and can verify that a
 `when` expression covers every one.
 
@@ -241,7 +241,7 @@ a hope and a proof.
 
 ## 4. Coroutines
 
-**Definition.** A **coroutine** is a lightweight thread that can suspend and
+**Definition.** A **[coroutine](/glossary/)** is a lightweight thread that can suspend and
 resume without blocking the underlying thread. Coroutines enable asynchronous
 programming without callbacks.
 
@@ -258,7 +258,7 @@ suspend fun loadProfile(id: Int): Profile = coroutineScope {
 }
 ```
 
-`suspend` marks a function that can pause and resume. Inside `coroutineScope`,
+`suspend` marks a [function](/glossary/) that can pause and resume. Inside `coroutineScope`,
 `async` launches concurrent coroutines and `await()` waits for each result.
 The two network calls run concurrently, and the function *reads sequentially* -
 no callback nesting, no `CompletableFuture` chaining.
@@ -268,14 +268,14 @@ are managed by the Kotlin runtime. A coroutine can suspend without blocking
 its thread, so 100,000 concurrent coroutines use less memory than 100,000
 threads. The switching cost is a function call, not a context switch.
 
-**Structured concurrency.** Every coroutine runs inside a scope, and the scope
+**[Structured concurrency](/glossary/).** Every coroutine runs inside a scope, and the scope
 cancels its children when it is cancelled. This eliminates the "forgot to
 cancel the background task" bug; the compiler and runtime enforce the
 parent-child relationship.
 
 ## 5. Extension functions
 
-**Definition.** An **extension function** adds a function to an existing class
+**Definition.** An **[extension function](/glossary/)** adds a function to an existing class
 without modifying the class; a syntactic convenience that resolves
 statically.
 
@@ -354,13 +354,13 @@ import { flashcardData } from '@/data/flashcards/kotlin/flashcards-kotlin-basics
 
 ## Kotlin Basics Flashcards
 
-15 flashcards covering core Kotlin concepts. Tap a card to reveal the answer.
+15 flashcards covering core [Kotlin](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Kotlin is a modern JVM language that eliminates Java's verbosity while maintaining full interoperability. Null safety is built into the type system, `String` is non-null, `String?` is nullable, and the compiler enforces checks. Extension functions let you add methods to existing classes without modifying them, and scope functions (`let, run, with, apply, also`) provide concise ways to work with objects in context.
+Kotlin is a modern JVM language that eliminates Java's verbosity while maintaining full interoperability. Null safety is built into the type system, `String` is non-null, `String?` is nullable, and the compiler enforces checks. Extension functions let you add methods to existing classes without modifying them, and [scope functions](/glossary/) (`let, run, with, apply, also`) provide concise ways to work with objects in context.
 
 ## How to Use These Flashcards
 
@@ -368,15 +368,15 @@ Kotlin is a modern JVM language that eliminates Java's verbosity while maintaini
 
 **Interoperability practice:** After reviewing a card, consider how the Kotlin concept maps to Java equivalent. Kotlin-Java interop is a common interview topic.
 
-**Android connection:** If you're learning Kotlin for Android, relate each concept to its Android use case, coroutines for async, sealed classes for UI state, extension functions for utility methods.
+**Android connection:** If you're learning Kotlin for Android, relate each concept to its Android use case, coroutines for [async](/glossary/), sealed classes for UI state, extension functions for utility methods.
 
 **Common Pitfalls**
 
 - **`!!` operator overuse**: The not-null assertion (`!!`) throws a NullPointerException if the value is null, prefer safe calls (`?.`) or `let` blocks.
-- **Sealed class exhaustiveness**: Forgetting to handle all cases in a `when` expression on a sealed class, the compiler catches this if you omit the `else` branch, but only for sealed hierarchies.
-- **Coroutine scope leaks**: Launching coroutines in the wrong scope (e.g., `GlobalScope.launch`), always use structured concurrency with `viewModelScope` or `lifecycleScope`.
-- **Data class copy陷阱**: Forgetting that `copy()` does a shallow copy, nested mutable objects are still shared references between original and copy.
-- **Inline function misuse**: Marking functions as `inline` unnecessarily increases code size. Only inline functions with lambda parameters to avoid the overhead of creating Function objects.
+- **[Sealed class](/glossary/) exhaustiveness**: Forgetting to handle all cases in a `when` expression on a sealed class, the compiler catches this if you omit the `else` branch, but only for sealed hierarchies.
+- **[Coroutine](/glossary/) scope leaks**: Launching coroutines in the wrong scope (e.g., `GlobalScope.launch`), always use [structured concurrency](/glossary/) with `viewModelScope` or `lifecycleScope`.
+- **[Data class](/glossary/) copy陷阱**: Forgetting that `copy()` does a shallow copy, nested mutable objects are still shared references between original and copy.
+- **Inline [function](/glossary/) misuse**: Marking functions as `inline` unnecessarily increases code size. Only inline functions with lambda parameters to avoid the overhead of creating Function objects.
 
 ## Study Tips
 
@@ -385,7 +385,7 @@ Kotlin is a modern JVM language that eliminates Java's verbosity while maintaini
 - **Study the Kotlin standard library:** Functions like `also, let, run, apply`and `with` are concise but powerful. Understanding when to use each one is key to idiomatic Kotlin.
 - **Build a small Android app:** If learning Kotlin for Android, create a simple app that demonstrates coroutines, sealed classes for UI state, and extension functions for utility methods.
 - **Explore Kotlin Playground:** The online Kotlin Playground (play.kotlinlang.org) lets you experiment with Kotlin code interactively without installing anything.
-- **Study coroutines deeply:** Kotlin coroutines are essential for async programming. Understand structured concurrency, scope functions, and flow for building responsive applications.
+- **Study coroutines deeply:** Kotlin coroutines are essential for async programming. Understand structured concurrency, scope functions, and [flow](/glossary/) for building responsive applications.
 
 ---
 
@@ -635,7 +635,7 @@ URL: https://kotlin.wyattau.com/hub/
 :::note[Coming from Java or another language? Start here]
 Read **[Before You Begin: What Kotlin Assumes You Know](/before-you-begin/)**
 first. It covers null safety, data classes, sealed classes, coroutines, and
-extension functions -- the concepts that make Kotlin different from Java, each
+extension functions -- the concepts that make [Kotlin](/glossary/) different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
 
@@ -702,9 +702,9 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, type inference, primitive types, and string templates
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, [type inference](/glossary/), primitive types, and [string templates](/glossary/)
 - [Control Flow](/basics/control-flow/), if/when as expressions, for/while loops, and ranges
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), default arguments, named arguments, single-expression functions, and infix notation
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), [default arguments](/glossary/), [named arguments](/glossary/), single-expression functions, and infix notation
 - [Classes and Objects](/basics/classes-and-objects/), primary/secondary constructors, init blocks, companion objects
 - [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/sealed-classes/), copy, destructuring, and exhaustive when expressions
 
@@ -712,7 +712,7 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 **val vs var**, Kotlin distinguishes between immutable (`val`) and mutable (`var`) variables. Prefer `val` whenever possible, it communicates intent, prevents accidental modification, and enables the compiler to optimize. Immutable code is easier to reason about and test.
 
-**Extension functions** let you add methods to existing classes without inheriting from them. They are resolved statically, the compiler determines which extension function to call based on the declared type, not the runtime type. Extension functions are the primary way Kotlin extends existing APIs.
+**Extension functions** let you add methods to existing classes without inheriting from them. They are resolved statically, the compiler determines which [extension function](/glossary/) to call based on the declared type, not the runtime type. Extension functions are the primary way Kotlin extends existing APIs.
 
 **When expressions** replace switch statements with exhaustive, expression-based branching. When used with sealed classes, the compiler ensures all cases are handled, eliminating the need for a default branch.
 
@@ -728,7 +728,7 @@ Kotlin's null safety system is one of its defining features. By distinguishing b
 - Safe Casts and Let, as?, let blocks, and the Elvis operator
 - Platform Types, Java interop, nullability annotations, and platform type inference
 - [Java Interoperability](/advanced/interoperability/), calling Java from Kotlin, exposing Kotlin APIs to Java, and interop annotations
-- [Nullable Collections](/intermediate/collections/), List?, List<String?>, and List<String>?
+- [Nullable Collections](/intermediate/collections/), [List](/glossary/)?, List<String?>, and List<String>?
 
 ### Key Concepts
 
@@ -746,16 +746,16 @@ Kotlin treats functions as first-class citizens. You can pass functions as argum
 
 ### Topic Notes
 
-- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, it keyword, and function types
+- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, [it keyword](/glossary/), and [function](/glossary/) types
 - [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, reduce, fold, and let/run/apply/also
-- Sequences and Lazy Evaluation, sequence builder, intermediate vs terminal operations
-- Delegated Properties, lazy, observable, vetoable, and custom delegates
+- Sequences and [Lazy](/glossary/) Evaluation, sequence builder, intermediate vs terminal operations
+- [Delegated Properties](/glossary/), lazy, [observable](/glossary/), [vetoable](/glossary/), and custom delegates
 
 ### Key Concepts
 
 **Higher-order functions** accept functions as parameters or return functions. They are the foundation of Kotlin's functional style, `list.map { it.toUpperCase() }` transforms each element using a lambda.
 
-**Scope functions** (`let`, `run`, `apply`, `also`, `with`) provide concise ways to work with objects. Each returns a different value and binds `this` or `it` differently. Use `apply` for object configuration, `let` for null checks and transformations, and `also` for side effects.
+**[Scope functions](/glossary/)** (`let`, `run`, `apply`, `also`, `with`) provide concise ways to work with objects. Each returns a different value and binds `this` or `it` differently. Use `apply` for object configuration, `let` for null checks and transformations, and `also` for side effects.
 
 **Sequences** enable lazy evaluation for collections. Instead of creating intermediate lists for each transformation, sequences process elements one at a time. This reduces memory allocation and improves performance for large data sets.
 
@@ -767,19 +767,19 @@ Coroutines are Kotlin's solution to asynchronous and concurrent programming. The
 
 ### Topic Notes
 
-- Coroutine Basics, launch, async, runBlocking, and structured concurrency
+- [Coroutine](/glossary/) Basics, [launch](/glossary/), [async](/glossary/), [runBlocking](/glossary/), and [structured concurrency](/glossary/)
 - [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), suspension points, continuation, and the suspend modifier
-- Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and CoroutineScope
+- Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and [CoroutineScope](/glossary/)
 - [Flow](/basics/control-flow/), cold streams, operators, and collecting values
 - [Error Handling](https://dart.wyattau.com/error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
 
 ### Key Concepts
 
-**Suspend functions** are functions that can be paused and resumed. They are the building blocks of coroutines. A suspend function can call other suspend functions without blocking the thread. The compiler transforms suspend functions into state machines using continuations.
+**Suspend functions** are functions that can be paused and resumed. They are the building blocks of coroutines. A [suspend function](/glossary/) can call other suspend functions without blocking the thread. The compiler transforms suspend functions into state machines using continuations.
 
 **Structured concurrency** ensures that coroutines launched in a scope are completed before the scope is cancelled. This prevents leaked coroutines and simplifies lifecycle management. Use `viewModelScope` in Android and `CoroutineScope` in backend applications.
 
-**Flow** is Kotlin's cold asynchronous stream. It produces values on demand and supports backpressure. Operators like `map`, `filter`, `transform`and `combine` enable composable data pipelines.
+**[Flow](/glossary/)** is Kotlin's cold asynchronous stream. It produces values on demand and supports backpressure. Operators like `map`, `filter`, `transform`and `combine` enable composable data pipelines.
 
 ---
 
@@ -891,7 +891,7 @@ Absolutely. Kotlin with Spring Boot is a popular combination for backend develop
 
 ### How do I manage Kotlin dependencies?
 
-Use Gradle with Kotlin DSL. It is the recommended build system for Kotlin projects. Define dependencies in `build.gradle.kts` using the `implementation`, `testImplementation`and `kapt`/`ksp` configurations. The Kotlin Multiplatform plugin handles shared code across platforms.
+Use Gradle with Kotlin DSL. It is the recommended build system for Kotlin projects. Define dependencies in `build.gradle.kts` using the `implementation`, `testImplementation`and `kapt`/`ksp` configurations. The [Kotlin Multiplatform](/glossary/) plugin handles shared code across platforms.
 
 ---
 
@@ -913,7 +913,7 @@ URL: https://kotlin.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Kotlin is a programming language with a rich type system and ecosystem. Work through the Kotlin sections in order, starting with Advanced and Basics and building toward Advanced, Basics and Intermediate, then check yourself with the practice problems for each topic.
+[Kotlin](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Kotlin sections in order, starting with Advanced and Basics and building toward Advanced, Basics and Intermediate, then check yourself with the practice problems for each topic.
 
 ## Topics
 
@@ -960,9 +960,9 @@ Kotlin is a programming language with a rich type system and ecosystem. Work thr
 
 ## What You Will Find
 
-- **Fundamentals:** Variables, functions, null safety, and control flow
+- **Fundamentals:** Variables, functions, null safety, and control [flow](/glossary/)
 - **Object-Oriented:** Classes, interfaces, data classes, and sealed classes
-- **Intermediate:** Collections, extension functions, and scope functions
+- **Intermediate:** Collections, extension functions, and [scope functions](/glossary/)
 - **Advanced:** Coroutines, Flow, multiplatform, and interoperability with Java
 
 ## Why This Matters
@@ -973,9 +973,9 @@ Kotlin is the preferred language for Android development and a strong choice for
 
 **Assuming Kotlin is just "better Java":** Kotlin has fundamentally different features (coroutines, sealed classes, extension functions, null safety) that change how you design programs. Dont just write Java syntax with Kotlin, embrace Kotlin-specific patterns.
 
-**Overusing extension functions:** Extension functions are powerful but can make code harder to discover and debug. If an extension function is used in many places, consider making it a regular function or utility method. Overuse creates a confusing API surface.
+**Overusing extension functions:** Extension functions are powerful but can make code harder to discover and debug. If an [extension function](/glossary/) is used in many places, consider making it a regular [function](/glossary/) or utility method. Overuse creates a confusing API surface.
 
-**Ignoring Kotlin Multiplatform:** Kotlin is not just for Android. Kotlin Multiplatform allows sharing code between JVM, JS, iOS, and native. If youre only using Kotlin for Android, you may be missing opportunities to share business logic across platforms.
+**Ignoring [Kotlin Multiplatform](/glossary/):** Kotlin is not just for Android. Kotlin Multiplatform allows sharing code between JVM, JS, iOS, and native. If youre only using Kotlin for Android, you may be missing opportunities to share business logic across platforms.
 
 ## Cross-References
 
@@ -1001,7 +1001,7 @@ import Citations from '@components/Citations.astro'
 :::note[Coming from Java or another language? Start here]
 Read **[Before You Begin: What Kotlin Assumes You Know](/before-you-begin/)**
 first. It covers null safety, data classes, sealed classes, coroutines, and
-extension functions -- the concepts that make Kotlin different from Java, each
+extension functions -- the concepts that make [Kotlin](/glossary/) different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
 
@@ -1015,11 +1015,11 @@ Key design goals:
 
 - **Null safety at the type level** -- nullable and non-nullable types are distinct;
   `NullPointerException` is largely eliminated at compile time.
-- **Concise syntax** -- type inference, data classes, default parameters, extension functions reduce
+- **Concise syntax** -- [type inference](/glossary/), data classes, default parameters, extension functions reduce
   boilerplate significantly versus Java.
 - **Full Java interoperability** -- Kotlin compiles to JVM bytecode and can call any Java library
   without wrappers or adapters.
-- **Coroutines for async** -- first-class language support for suspending functions replaces
+- **Coroutines for [async](/glossary/)** -- first-class language support for suspending functions replaces
   callback hell and reactive boilerplate.
 
 ## JVM vs Kotlin/Native vs Kotlin/JS
@@ -1060,7 +1060,7 @@ actual fun platformName(): String = "Kotlin/Native"
   libraries. Android uses the JVM target (with ART/Dalvik as the runtime).
 - **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses reference counting with
   an automated cycle collector. Interop with C/Objective-C/Swift via cinterop.
-- **Kotlin/JS**: Use Kotlin Multiplatform with Compose Multiplatform or when sharing logic between
+- **Kotlin/JS**: Use [Kotlin Multiplatform](/glossary/) with Compose Multiplatform or when sharing logic between
   backend and browser. IR compiler produces optimizable JavaScript.
 
 ## Installation
@@ -1211,13 +1211,13 @@ URL: https://kotlin.wyattau.com/practice-coroutines/
 
 ## Coroutines Practice
 
-5 exercises covering structured concurrency, channel communication, flow operators, exception handling, and context switching.
+5 exercises covering [structured concurrency](/glossary/), channel communication, [flow](/glossary/) operators, exception handling, and context switching.
 
 ---
 
 ### Exercise 1: Structured Concurrency
 
-**Problem:** Write a function that launches three concurrent tasks using structured concurrency. Each task simulates work by delaying for a random duration. The function should wait for all three to complete and return their combined results.
+**Problem:** Write a [function](/glossary/) that launches three concurrent tasks using structured concurrency. Each task simulates work by delaying for a random duration. The function should wait for all three to complete and return their combined results.
 
 ```kotlin
 import kotlinx.coroutines.*
@@ -1251,13 +1251,13 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `coroutineScope` creates a structured concurrency boundary. All three `async` coroutines run concurrently, and `await()` retrieves each result. If any coroutine fails, the scope cancels all others.
+**Solution:** `coroutineScope` creates a structured concurrency boundary. All three `async` coroutines run concurrently, and `await()` retrieves each result. If any [coroutine](/glossary/) fails, the scope cancels all others.
 
 ---
 
 ### Exercise 2: Channel Communication
 
-**Problem:** Implement a producer-consumer pattern using Kotlin channels. The producer sends numbers 1 through 10 into a channel, and three consumers compete to receive items. Print each consumed item with its consumer ID.
+**Problem:** Implement a producer-consumer pattern using [Kotlin](/glossary/) channels. The producer sends numbers 1 through 10 into a channel, and three consumers compete to receive items. Print each consumed item with its consumer ID.
 
 ```kotlin
 import kotlinx.coroutines.*
@@ -1306,7 +1306,7 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `asFlow()` converts the range to a cold Flow. `filter` keeps even numbers (2, 4, 6, ...). `map` squares each (4, 16, 36, ...). `take(5)` limits to the first 5 emissions. `toList()` collects into a list: `[4, 16, 36, 64, 100]`.
+**Solution:** `asFlow()` converts the range to a cold Flow. `filter` keeps even numbers (2, 4, 6, ...). `map` squares each (4, 16, 36, ...). `take(5)` limits to the first 5 emissions. `toList()` collects into a [list](/glossary/): `[4, 16, 36, 64, 100]`.
 
 ---
 
@@ -1391,7 +1391,7 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `withContext` switches the coroutine's dispatcher for a specific block while maintaining structured concurrency. The thread name changes between steps, demonstrating the context switch. The coroutine resumes on the original context after `withContext` completes.
+**Solution:** `withContext` switches the coroutine's [dispatcher](/glossary/) for a specific block while maintaining structured concurrency. The thread name changes between steps, demonstrating the context switch. The coroutine resumes on the original context after `withContext` completes.
 
 ## Intuition
 
@@ -1403,11 +1403,11 @@ suspend fun main() \{
 
 ## Common Mistakes
 
-**Launching coroutines without a scope:** Coroutines must be launched within a CoroutineScope. Using GlobalScope leaks coroutines that survive beyond their intended lifecycle. Always use structured concurrency with appropriate scopes.
+**Launching coroutines without a scope:** Coroutines must be launched within a [CoroutineScope](/glossary/). Using GlobalScope leaks coroutines that survive beyond their intended lifecycle. Always use structured concurrency with appropriate scopes.
 
 **Confusing `launch` with `async`:** `launch` returns a Job (no result). `async` returns a Deferred (awaitable result). Use `launch` for fire-and-forget work. Use `async` when you need the result. Mixing them up leads to either missing results or unnecessary waiting.
 
-**Forgetting to handle coroutine exceptions:** Uncaught exceptions in coroutines propagate to the CoroutineScope and cancel all sibling coroutines. Always use `CoroutineExceptionHandler` or try-catch inside the coroutine to handle errors gracefully.
+**Forgetting to handle coroutine exceptions:** Uncaught exceptions in coroutines propagate to the CoroutineScope and cancel all sibling coroutines. Always use `CoroutineExceptionHandler` or [try-catch](/glossary/) inside the coroutine to handle errors gracefully.
 
 ## Cross-References
 
@@ -1423,7 +1423,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Kotlin -- Fundamentals Practice
 
-10 auto-graded practice problems covering Kotlin fundamentals. Select an answer, submit, and review
+10 auto-graded practice problems covering [Kotlin](/glossary/) fundamentals. Select an answer, submit, and review
 the explanation.
 
 ---
@@ -1480,7 +1480,7 @@ the explanation.
 
 ### Inline and Reified
 
-<PracticeProblem client:only="solid-js" question={ 'Why does this code fail to compile without `reified`?\n`, , \ninline fun <T> myGenericCheck(value: Any) = value is T\n`, , ' } options={[ 'Type parameters are erased at runtime on the JVM, so `T` cannot be checked with `is` without `reified`', '`is` checks are not supported for generic types in Kotlin', 'Inline functions cannot have type parameters', 'The function must be declared as `suspend` to check types at runtime', ]} correctAnswer={0} explanation="The JVM erases generic type parameters at runtime due to type erasure, so `T` is reduced to `Any` and `value is T` would always be true (or fail to compile). The `reified` keyword on an `inline` function tells the compiler to substitute the actual type argument at each call site, making the type available at runtime. Only `inline` functions support `reified` because the compiler inlines the function body with the concrete type." difficulty="hard"  />
+<PracticeProblem client:only="solid-js" question={ 'Why does this code fail to compile without `reified`?\n`, , \ninline fun <T> myGenericCheck(value: Any) = value is T\n`, , ' } options={[ 'Type parameters are erased at runtime on the JVM, so `T` cannot be checked with `is` without `reified`', '`is` checks are not supported for generic types in Kotlin', 'Inline functions cannot have type parameters', 'The function must be declared as `suspend` to check types at runtime', ]} correctAnswer={0} explanation="The JVM erases generic type parameters at runtime due to type erasure, so `T` is reduced to `Any` and `value is T` would always be true (or fail to compile). The `reified` keyword on an `inline` [function](/glossary/) tells the compiler to substitute the actual type argument at each call site, making the type available at runtime. Only `inline` functions support `reified` because the compiler inlines the function body with the concrete type." difficulty="hard"  />
 
 ## Intuition
 
@@ -1496,7 +1496,7 @@ the explanation.
 
 **Forgetting that Kotlin nulls are explicit:** `String?` can hold null; `String` cannot. Forgetting the `?` means the variable cannot be null, and assigning null to it is a compile error. Use `?.` (safe call) and `?:` (Elvis operator) to handle nullable types.
 
-**Misunderstanding data class equality:** Data classes implement `equals()` based on structural equality (property values). Two data class instances with the same properties are equal. Regular classes use referential equality (`==` compares references).
+**Misunderstanding [data class](/glossary/) equality:** Data classes implement `equals()` based on structural equality (property values). Two data class instances with the same properties are equal. Regular classes use referential equality (`==` compares references).
 
 ## Cross-References
 
@@ -1526,7 +1526,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Kotlin, Null Safety Practice
 
-8 auto-graded practice problems covering Kotlin null safety, scope functions, sealed classes, and
+8 auto-graded practice problems covering [Kotlin](/glossary/) null safety, [scope functions](/glossary/), sealed classes, and
 coroutines. Select an answer, submit, and review the explanation.
 
 ---
@@ -1551,7 +1551,7 @@ coroutines. Select an answer, submit, and review the explanation.
 
 **Why it matters:** Null pointer exceptions are the most common runtime error in Java. Kotlin's type system prevents them entirely.
 
-**The key insight:** The safe call operator (?.) and Elvis operator (?:) provide concise ways to handle nullability without verbose null checks.
+**The key insight:** The [safe call operator (?.)](/glossary/) and [Elvis operator (?:)](/glossary/) provide concise ways to handle nullability without verbose null checks.
 
 ## Common Mistakes
 
@@ -1603,7 +1603,7 @@ URL: https://kotlin.wyattau.com/advanced/interoperability/
 
 ## Calling Java from Kotlin
 
-Kotlin code can call any Java class, method, or field without adapters or wrappers. This is a
+[Kotlin](/glossary/) code can call any Java class, method, or field without adapters or wrappers. This is a
 Fundamental design principle of the language.
 
 ```kotlin
@@ -1814,7 +1814,7 @@ Database.Companion.disconnect();  // without @JvmStatic
 ## SAM Conversions
 
 SAM (Single Abstract Method) conversions allow a lambda to be converted to a Java functional
-Interface implementation.
+[Interface](/glossary/) implementation.
 
 ```kotlin
 // Java functional interface
@@ -1863,7 +1863,7 @@ Generates three constructors accessible from Java: `Button(String)`, `Button(Str
 ### @Throws for Checked Exceptions
 
 Kotlin does not have checked exceptions, but Java callers may need them declared. Use `@Throws` to
-Specify which exceptions the function can throw.
+Specify which exceptions the [function](/glossary/) can throw.
 
 ```kotlin
 @Throws(IOException::class)
@@ -1902,7 +1902,7 @@ Interfaces for compatibility.
 
 - \*\* Ignoring platform types. Always annotate Java APIs with nullability annotations when both
   Java and Kotlin code share the codebase. Unannotated Java APIs create a null safety gap.
-- \*\* Forgetting `@JvmStatic` on companion object members. Without it, Java callers must use
+- \*\* Forgetting `@JvmStatic` on [companion object](/glossary/) members. Without it, Java callers must use
   `ClassName.Companion.method()`. Which is awkward.
 - \*\* Forgetting `@JvmOverloads` for constructors and methods with default parameters. Java cannot
   use Kotlin default parameters.
@@ -1919,7 +1919,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles (encapsulation, [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling
@@ -1959,7 +1959,7 @@ URL: https://kotlin.wyattau.com/advanced/metaprogramming/
 
 ## Reflection
 
-Reflection allows inspection of classes, functions, properties, and annotations at runtime. Kotlin
+Reflection allows inspection of classes, functions, properties, and annotations at runtime. [Kotlin](/glossary/)
 Reflection requires an additional dependency.
 
 ```kotlin
@@ -2063,7 +2063,7 @@ annotation class Deprecated(val message: String, val replaceWith: String = "")
 | `AnnotationTarget.CLASS`           | Classes, interfaces, objects, annotations |
 | `AnnotationTarget.FUNCTION`        | Functions (including constructors)        |
 | `AnnotationTarget.PROPERTY`        | Properties                                |
-| `AnnotationTarget.VALUE_PARAMETER` | Function/constructor parameters           |
+| `AnnotationTarget.VALUE_PARAMETER` | [Function](/glossary/)/constructor parameters           |
 | `AnnotationTarget.FIELD`           | Backing fields                            |
 | `AnnotationTarget.TYPE`            | Types in type usages                      |
 
@@ -2154,7 +2154,7 @@ fun render(message: Message): String = when (message) {
 }
 ```
 
-A type can both extend a sealed class and implement a sealed interface:
+A type can both extend a [sealed class](/glossary/) and implement a [sealed interface](/glossary/):
 
 ```kotlin
 sealed class Result<out T>
@@ -2187,7 +2187,7 @@ At runtime, `UserId` is represented as a plain `Long`. No object allocation occu
 
 ### Restrictions
 
-- Must have exactly one property in the primary constructor.
+- Must have exactly one property in the [primary constructor](/glossary/).
 - Cannot have `init` blocks that access the backing property before it is initialized (validation in
   `init` blocks is allowed).
 - Cannot extend other classes (but can implement interfaces).
@@ -2319,12 +2319,12 @@ val config = Config().invoke {
 - \*\* Overusing reflection for tasks that can be solved with compile-time mechanisms. Reflection
   bypasses the type system and has significant performance cost. Prefer code generation, annotation
   processors, or inline functions.
-- \*\* Using value classes where inheritance is needed. Value classes cannot extend other classes.
+- \*\* Using value classes where [inheritance](/glossary/) is needed. Value classes cannot extend other classes.
   If you need a type hierarchy, use a regular class or sealed class.
 - \*\* Overloading operators in ways that violate the principle of least surprise. The `+` operator
   should represent addition or concatenation, not arbitrary behavior.
 - \*\* Forgetting that `equals()` and `hashCode()` are not generated for value classes implementing
-  interfaces that declare them. The interface equality is used instead of structural equality.
+  interfaces that declare them. The [interface](/glossary/) equality is used instead of structural equality.
 - \*\* Using reflection on value classes. Value classes are represented as their underlying type at
   runtime. `KClass` for a value class may not behave as expected -- use the underlying type for
   reflection operations.
@@ -2336,7 +2336,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- variables, data types, and control flow
+- variables, data types, and control [flow](/glossary/)
 - functions and procedures
 - object-oriented programming
 - error handling and debugging
@@ -2352,7 +2352,7 @@ Reflection lets you inspect and manipulate types at runtime when compile-time in
 
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
-- [Coroutines](/intermediate/coroutines/) -- suspend functions and structured concurrency
+- [Coroutines](/intermediate/coroutines/) -- suspend functions and [structured concurrency](/glossary/)
 
 ## Related in this track
 
@@ -2376,7 +2376,7 @@ URL: https://kotlin.wyattau.com/advanced/null-safety-deep-dive/
 
 ## Nullable Types
 
-Kotlin's type system distinguishes between nullable and non-null types at compile time:
+[Kotlin](/glossary/)'s type system distinguishes between nullable and non-null types at compile time:
 
 ```kotlin
 var name: String = "Alice"       // non-null: cannot hold null
@@ -2546,11 +2546,11 @@ if (name != null) {
 }
 ```
 
-The compiler tracks null-check flow and automatically casts inside the safe branch.
+The compiler tracks null-check [flow](/glossary/) and automatically casts inside the safe branch.
 
 ### Compiler Contracts
 
-Contracts tell the compiler about function behaviour. The standard library uses them internally:
+Contracts tell the compiler about [function](/glossary/) behaviour. The standard library uses them internally:
 
 ```kotlin
 public inline fun <T> T?.let(block: (T) -> R): R {
@@ -2591,7 +2591,7 @@ val withNull: List<String?> = listOf(null)   // list with one null element
 val mixed: List<String?> = listOf("a", null, "b")
 ```
 
-`emptyList<String>()` is an empty list of non-null strings. `listOf(null)` is a list of nullable
+`emptyList<String>()` is an empty [list](/glossary/) of non-null strings. `listOf(null)` is a list of nullable
 strings containing one element.
 
 ### filterNotNull
@@ -2626,7 +2626,7 @@ val name: String? = map["name"]
 
 ### Exhaustive When with Sealed Classes
 
-Sealed classes restrict inheritance to a known set of subclasses. `when` used as an expression must
+Sealed classes restrict [inheritance](/glossary/) to a known set of subclasses. `when` used as an expression must
 be exhaustive:
 
 ```kotlin
@@ -2646,7 +2646,7 @@ fun describe(result: Result): String = when (result) {
 
 ### Handling Null Branches
 
-When a sealed class property is nullable, include the null check:
+When a [sealed class](/glossary/) property is nullable, include the null check:
 
 ```kotlin
 val result: Result? = get()
@@ -2709,11 +2709,11 @@ prove it covers the null case.
 
 ## Intuition
 
-Kotlin's null safety is a compile-time guarantee that eliminates most NullPointerExceptions. The type system distinguishes between nullable (String?) and non-null (String) types, and the compiler enforces this distinction -- you cannot pass a nullable value where a non-null one is expected without explicit handling. The safe call operator (?.) chains through nullable references and short-circuits to null if any link is null. The elvis operator (?:) provides a default value when the left side is null. The let scope function executes a block only when the receiver is non-null, giving you smart-cast access to the unwrapped value. Java interop uses platform types that the compiler treats as potentially nullable.
+Kotlin's null safety is a compile-time guarantee that eliminates most NullPointerExceptions. The type system distinguishes between nullable (String?) and non-null (String) types, and the compiler enforces this distinction -- you cannot pass a nullable value where a non-null one is expected without explicit handling. The [safe call operator (?.)](/glossary/) chains through nullable references and short-circuits to null if any link is null. The [elvis operator (?:)](/glossary/) provides a default value when the left side is null. The let scope function executes a block only when the receiver is non-null, giving you smart-cast access to the unwrapped value. Java interop uses platform types that the compiler treats as potentially nullable.
 
 ## Cross-References
 
-- [Types and Variables](/basics/types-and-variables/) -- nullable type declarations
+- [Types and Variables](/basics/types-and-variables/) -- [nullable type](/glossary/) declarations
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Coroutines](/intermediate/coroutines/) -- null safety in suspend functions
 
@@ -2800,7 +2800,7 @@ class UserServiceTest {
 
 ### Assertion Libraries
 
-Kotlin provides its own assertion functions via `kotlin-test`. Which work with any test framework.
+[Kotlin](/glossary/) provides its own assertion functions via `kotlin-test`. Which work with any test framework.
 
 ```kotlin
 import kotlin.test.assertEquals
@@ -2907,7 +2907,7 @@ class OrderServiceTest {
 
 ### Relaxed Mocks
 
-A relaxed mock returns default values for all function calls without explicit stubbing. Useful when
+A relaxed mock returns default values for all [function](/glossary/) calls without explicit stubbing. Useful when
 you only care about verifying specific interactions.
 
 ```kotlin
@@ -3099,7 +3099,7 @@ class StringProperties {
 ### Shrinking
 
 When jqwik finds a failing case, it automatically shrinks the input to the smallest failing example.
-For example, if a list of 100 elements triggers a failure, jqwik will try smaller lists to find the
+For example, if a [list](/glossary/) of 100 elements triggers a failure, jqwik will try smaller lists to find the
 Minimal failing input.
 
 ## Test Fixtures
@@ -3177,7 +3177,7 @@ fun `timeout fires after delay`() = runTest {
 
 - \*\* Using Mockito with Kotlin classes. Mockito cannot mock final classes or `object` declarations
   without the `mockito-inline` extension. Use MockK instead.
-- \*\* Forgetting `runTest` for coroutine tests. Calling suspend functions from a regular `@Test`
+- \*\* Forgetting `runTest` for [coroutine](/glossary/) tests. Calling suspend functions from a regular `@Test`
   function requires a coroutine scope.
 - \*\* Not cleaning up mocks in `@AfterEach` or `@AfterAll`. Use `unmockkAll()` or `unmockkObject()`
   to prevent mock state from leaking between tests.
@@ -3195,7 +3195,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles (encapsulation, [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling
@@ -3237,14 +3237,14 @@ URL: https://kotlin.wyattau.com/basics/classes-and-objects/
 
 ## Classes
 
-Classes in Kotlin are declared with the `class` keyword. They are final by default -- use `open` to
-Allow inheritance.
+Classes in [Kotlin](/glossary/) are declared with the `class` keyword. They are final by default -- use `open` to
+Allow [inheritance](/glossary/).
 
 ```kotlin
 class User(val name: String, var age: Int)
 ```
 
-This single line declares a class with a primary constructor, two properties (`name` is read-only,
+This single line declares a class with a [primary constructor](/glossary/), two properties (`name` is read-only,
 `age` is mutable), and no body.
 
 ### Primary Constructor
@@ -3282,7 +3282,7 @@ class Person(val name: String) {
 }
 ```
 
-Every secondary constructor must delegate to the primary constructor (or another secondary
+Every [secondary constructor](/glossary/) must delegate to the primary constructor (or another secondary
 Constructor that eventually delegates to the primary). This ensures properties are initialized
 Exactly once.
 
@@ -3476,7 +3476,7 @@ fun handle(result: Result<String>) {
 }
 ```
 
-In Kotlin 1.5+, sealed class subclasses can be defined in the same package but not necessarily the
+In Kotlin 1.5+, [sealed class](/glossary/) subclasses can be defined in the same package but not necessarily the
 Same file. In Kotlin 1.7+, sealed interfaces are supported.
 
 ## Enum Classes
@@ -3547,11 +3547,11 @@ val listener = object : MouseAdapter() {
 ```
 
 Anonymous objects used as local variables have an anonymous type. If you need to pass the object
-outside its declaration scope, declare the type explicitly or use an interface.
+outside its declaration scope, declare the type explicitly or use an [interface](/glossary/).
 
 ## Companion Objects
 
-A companion object is an object declaration tied to a class. Members declared in it are accessed via
+A [companion object](/glossary/) is an [object declaration](/glossary/) tied to a class. Members declared in it are accessed via
 the class name -- analogous to Java static members.
 
 ```kotlin
@@ -3625,13 +3625,13 @@ implementation, and key applications.
 
 ## Intuition
 
-Kotlin classes are blueprints for objects, final by default to prevent accidental inheritance. The primary constructor is declared in the class header and can declare properties directly. Data classes are auto-generators for data carriers -- the compiler produces equals, hashCode, toString, copy, and destructuring functions from the property list. Sealed classes restrict inheritance to a known set of subtypes, enabling exhaustive when expressions that the compiler checks at compile time. Object declarations create thread-safe singletons. Companion objects provide static-like members tied to a class, and they can implement interfaces just like any other object.
+Kotlin classes are blueprints for objects, final by default to prevent accidental inheritance. The primary constructor is declared in the class header and can declare properties directly. Data classes are auto-generators for data carriers -- the compiler produces equals, hashCode, toString, copy, and destructuring functions from the property [list](/glossary/). Sealed classes restrict inheritance to a known set of subtypes, enabling exhaustive when expressions that the compiler checks at compile time. Object declarations create thread-safe singletons. Companion objects provide static-like members tied to a class, and they can implement interfaces just like any other object.
 
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- val vs var and nullable types
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
-- [Coroutines](/intermediate/coroutines/) -- object declarations as coroutine scopes
+- [Coroutines](/intermediate/coroutines/) -- object declarations as [coroutine](/glossary/) scopes
 
 ## Related in this track
 
@@ -3655,7 +3655,7 @@ URL: https://kotlin.wyattau.com/basics/control-flow/
 
 ## if/else as Expression
 
-In Kotlin, `if` is an expression -- it returns a value. There is no ternary operator because
+In [Kotlin](/glossary/), `if` is an expression -- it returns a value. There is no ternary operator because
 `if/else` serves that role.
 
 ```kotlin
@@ -3858,7 +3858,7 @@ outer@ for (i in 1..3) {
 
 ### Labeled Returns in Lambdas
 
-A `return` inside a lambda returns from the enclosing function, not just the lambda. Use a label to
+A `return` inside a lambda returns from the enclosing [function](/glossary/), not just the lambda. Use a label to
 Return from the lambda itself.
 
 ```kotlin
@@ -3943,7 +3943,7 @@ val result: String = fail("unreachable")  // type-checks because Nothing is a su
 ## Common Pitfalls
 
 - \*\* Forgetting that `when` used as an expression must be exhaustive. If you add a new case to a
-  sealed class or enum, the compiler will flag all non-exhaustive `when` expressions.
+  [sealed class](/glossary/) or enum, the compiler will flag all non-exhaustive `when` expressions.
 - \*\* Using `return` inside a lambda expecting to return from the lambda. Use labeled returns or
   restructure with standard library functions.
 - \*\* Creating ranges with `..` that are accidentally empty. `10..1` is empty; use `10 downTo 1`.
@@ -3951,7 +3951,7 @@ val result: String = fail("unreachable")  // type-checks because Nothing is a su
 
 ## Summary
 
-This topic covers the core concepts of control flow, including underlying theory, practical
+This topic covers the core concepts of control [flow](/glossary/), including underlying theory, practical
 implementation, and key applications.
 
 **Key concepts include:**
@@ -3966,7 +3966,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even lambdas return values. The when expression replaces switch with pattern matching, type checking, and range containment in one construct. When used as an expression, when must be exhaustive -- the compiler ensures all cases are covered for sealed classes and enums, turning missing cases into compile-time errors. For loops iterate over anything with an iterator, including ranges, collections, and destructuring patterns. Labeled returns let you break out of nested lambdas, though in practice standard library functions like firstOrNull are preferred. Kotlin has no checked exceptions, so try/catch is optional and used only when you can meaningfully recover.
+Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even lambdas return values. The [when expression](/glossary/) replaces switch with pattern matching, type checking, and range containment in one construct. When used as an expression, when must be exhaustive -- the compiler ensures all cases are covered for sealed classes and enums, turning missing cases into compile-time errors. For loops iterate over anything with an iterator, including ranges, collections, and destructuring patterns. Labeled returns let you break out of nested lambdas, though in practice standard library functions like firstOrNull are preferred. Kotlin has no checked exceptions, so try/catch is optional and used only when you can meaningfully recover.
 
 ## Cross-References
 
@@ -3996,7 +3996,7 @@ URL: https://kotlin.wyattau.com/basics/functions/
 
 ## Function Declarations
 
-Kotlin uses the `fun` keyword. The return type follows the parameter list, separated by a colon.
+[Kotlin](/glossary/) uses the `fun` keyword. The return type follows the parameter [list](/glossary/), separated by a colon.
 
 ```kotlin
 fun add(a: Int, b: Int): Int {
@@ -4029,7 +4029,7 @@ fun connect(
 }
 ```
 
-Call with positional arguments or named arguments:
+Call with positional arguments or [named arguments](/glossary/):
 
 ```kotlin
 connect("example.com")                    // all defaults
@@ -4066,7 +4066,7 @@ Parameter names by default; use `-parameters` compiler flag to enable this).
 ## Extension Functions
 
 Extension functions add functions to existing classes without modifying their source code or using
-Inheritance. They are resolved statically -- they are not virtual.
+[Inheritance](/glossary/). They are resolved statically -- they are not virtual.
 
 ```kotlin
 fun String.isPalindrome(): Boolean {
@@ -4081,7 +4081,7 @@ println("racecar".isPalindrome())  // true
 println("hello".addExclamation())  // hello!
 ```
 
-The receiver type (`String` in this case) is the type being extended. Inside the function body,
+The [receiver type](/glossary/) (`String` in this case) is the type being extended. Inside the [function](/glossary/) body,
 `this` refers to the receiver instance.
 
 ### Nullable Receiver Extensions
@@ -4127,7 +4127,7 @@ import com.example.util.capitalizeWords
 println("hello world".capitalizeWords())
 ```
 
-If a member function and an extension function have the same signature, the **member always wins**.
+If a member function and an [extension function](/glossary/) have the same signature, the **member always wins**.
 
 ## Infix Functions
 
@@ -4167,7 +4167,7 @@ val noArgs: () -> Unit = { println("executed") }
 
 ### Trailing Lambda Syntax
 
-When a function"s last parameter is a function type, the lambda can be placed outside the
+When a function"s last parameter is a [function type](/glossary/), the lambda can be placed outside the
 Parentheses.
 
 ```kotlin
@@ -4379,7 +4379,7 @@ Prefer `val` everywhere. Use `var` only when the variable genuinely must be reas
 
 ## Basic Types
 
-Kotlin represents all types as objects at the language level. The compiler maps them to JVM
+[Kotlin](/glossary/) represents all types as objects at the language level. The compiler maps them to JVM
 Primitives when possible (no boxing overhead).
 
 <div class="table-wrap">
@@ -4434,7 +4434,7 @@ val flag = true            // inferred: Boolean
 val items = listOf(1, 2)   // inferred: List<Int>
 ```
 
-Type inference does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
+[Type inference](/glossary/) does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
 Compile time.
 
 ```kotlin
@@ -4452,7 +4452,7 @@ val response: Result<Data> = fetchFromNetwork()
 
 ## Strings
 
-Strings are immutable. Kotlin supports string templates and multiline strings.
+Strings are immutable. Kotlin supports [string templates](/glossary/) and multiline strings.
 
 ```kotlin
 val name = "World"
@@ -4615,7 +4615,7 @@ Type aliases are useful for domain modeling and reducing verbosity in complex ge
 - \*\* Using `!!` liberally. Each `!!` is a potential runtime crash. Prefer safe calls, Elvis
   operator, or early returns.
 - \*\* Forgetting that `val` does not imply immutability of the referenced object.
-  `val list = mutableListOf(1, 2)` is a mutable list behind a read-only reference.
+  `val list = mutableListOf(1, 2)` is a mutable [list](/glossary/) behind a read-only reference.
 - \*\* Confusing nullable collections with collections of nullable elements. `List<Int>?` vs
   `List<Int?>` are fundamentally different types.
 - \*\* Using `lateinit` for properties that can be initialized in the constructor. If the value is
@@ -4647,7 +4647,7 @@ Kotlin's type system is built on three pillars: immutability by default (val ove
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and function types
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and [function](/glossary/) types
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Null Safety Deep Dive](/advanced/null-safety-deep-dive/) -- advanced null handling patterns
 
@@ -4675,7 +4675,7 @@ URL: https://kotlin.wyattau.com/intermediate/collections/
 
 ## Collection Hierarchy
 
-Kotlin's collection types are split into two hierarchies: **read-only** and **mutable**.
+[Kotlin](/glossary/)'s collection types are split into two hierarchies: **read-only** and **mutable**.
 
 ```
 Collection (read-only)
@@ -4703,7 +4703,7 @@ mutable.add(4)
 mutable[0] = 10
 ```
 
-`List` is an ordered collection with index-based access. `listOf()` returns an immutable list
+`List` is an ordered collection with index-based access. `listOf()` returns an immutable [list](/glossary/)
 Implementation. `mutableListOf()` returns a `MutableList`.
 
 ### List Operations
@@ -4909,7 +4909,7 @@ val byNameV3 = users.associateBy(keySelector = { it.name }, valueTransform = { i
 
 ## Sequence
 
-Sequences are lazy -- transformations are not executed until a terminal operation is invoked. For
+Sequences are [lazy](/glossary/) -- transformations are not executed until a terminal operation is invoked. For
 Large collections or chains of operations, sequences avoid creating intermediate collections.
 
 ```kotlin
@@ -4961,7 +4961,7 @@ val seq4 = generateSequence(seed = 0) { if (it < 100) it + 1 else null }  // 0..
 - \*\* Modifying a mutable collection while iterating over it. This throws
   `ConcurrentModificationException`. Use `toList()` to create a snapshot or `removeIf` for
   conditional removal.
-- \*\* Assuming read-only collections are immutable. `List<Int>` is a read-only interface; the
+- \*\* Assuming read-only collections are immutable. `List<Int>` is a read-only [interface](/glossary/); the
   underlying implementation may be mutable. Use `toList()` or `toImmutableList()` (Kotlinx
   Collections) for defensive copies.
 
@@ -4982,13 +4982,13 @@ implementation, and key applications.
 
 ## Intuition
 
-Kotlin collections split into read-only and mutable interfaces, where read-only means no mutation methods are exposed -- but the underlying object may still be mutable through another reference. Transformation operations like map, filter, and flatMap create new collections, enabling a functional style without modifying originals. Sequences are lazy versions of collections that process elements one at a time through the entire pipeline, avoiding intermediate collection allocation for large datasets. Grouping, partitioning, and association operations reorganize collections by keys or predicates. The toList() function creates a defensive snapshot, which is essential when modifying a collection during iteration.
+Kotlin collections split into read-only and mutable interfaces, where read-only means no mutation methods are exposed -- but the underlying object may still be mutable through another reference. Transformation operations like map, filter, and flatMap create new collections, enabling a functional style without modifying originals. Sequences are lazy versions of collections that process elements one at a time through the entire pipeline, avoiding intermediate collection allocation for large datasets. Grouping, partitioning, and association operations reorganize collections by keys or predicates. The toList() [function](/glossary/) creates a defensive snapshot, which is essential when modifying a collection during iteration.
 
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- nullable collections vs collections of nullables
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- higher-order functions like map and filter
-- [Coroutines](/intermediate/coroutines/) -- Flow as a lazy asynchronous collection
+- [Coroutines](/intermediate/coroutines/) -- [Flow](/glossary/) as a lazy asynchronous collection
 
 ## Related in this track
 
@@ -5013,7 +5013,7 @@ URL: https://kotlin.wyattau.com/intermediate/coroutines/
 
 ## Core Concepts
 
-Coroutines are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
+Coroutines are [Kotlin](/glossary/)'s mechanism for asynchronous programming. They are lightweight -- a [coroutine](/glossary/)
 Suspends instead of blocking a thread, allowing a small number of OS threads to handle many
 Concurrent operations.
 
@@ -5035,7 +5035,7 @@ dependencies {
 
 ## Suspend Functions
 
-A `suspend` function can suspend the execution of a coroutine without blocking the underlying
+A `suspend` [function](/glossary/) can suspend the execution of a coroutine without blocking the underlying
 Thread. Only coroutines (or other suspend functions) can call suspend functions.
 
 ```kotlin
@@ -5109,7 +5109,7 @@ fun main() = runBlocking {
 
 ### withContext
 
-Switches the coroutine to a different dispatcher and returns a result.
+Switches the coroutine to a different [dispatcher](/glossary/) and returns a result.
 
 ```kotlin
 suspend fun loadData(): String = withContext(Dispatchers.IO) {
@@ -5150,7 +5150,7 @@ withContext(Dispatchers.Main) {
 
 ## Structured Concurrency
 
-Coroutines follow structured concurrency: child coroutines are bound to a parent scope. When the
+Coroutines follow [structured concurrency](/glossary/): child coroutines are bound to a parent scope. When the
 Parent scope is cancelled, all children are cancelled. When all children complete, the parent
 Completes.
 
@@ -5243,7 +5243,7 @@ suspend fun main() {
 // Output: 16, 25
 ```
 
-Flow is cold -- nothing happens until `collect` is called. Each collector gets its own independent
+[Flow](/glossary/) is cold -- nothing happens until `collect` is called. Each collector gets its own independent
 Stream.
 
 ### Flow Operators
@@ -5354,7 +5354,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Coroutines are Kotlin's answer to asynchronous programming without the complexity of callbacks or reactive streams. A suspend function can pause execution without blocking its thread, and the compiler generates a state machine that saves and restores local variables at each suspension point. Structured concurrency ensures that child coroutines are bound to their parent scope -- when the parent is cancelled or fails, all children are cancelled too, preventing resource leaks. Dispatchers control which thread pool runs each coroutine: Default for CPU work, IO for blocking operations, Main for UI. Flow is a cold asynchronous stream that processes elements lazily, similar to RxJava's Observable but built entirely on coroutines.
+Coroutines are Kotlin's answer to asynchronous programming without the complexity of callbacks or reactive streams. A [suspend function](/glossary/) can pause execution without blocking its thread, and the compiler generates a state machine that saves and restores local variables at each suspension point. Structured concurrency ensures that child coroutines are bound to their parent scope -- when the parent is cancelled or fails, all children are cancelled too, preventing resource leaks. Dispatchers control which thread pool runs each coroutine: Default for CPU work, IO for blocking operations, Main for UI. Flow is a cold asynchronous stream that processes elements lazily, similar to RxJava's [Observable](/glossary/) but built entirely on coroutines.
 
 ## Cross-References
 
@@ -5383,13 +5383,13 @@ URL: https://kotlin.wyattau.com/intermediate/coroutines-advanced/
 }
 </script>
 
-This document builds on the coroutine fundamentals covered in
+This document builds on the [coroutine](/glossary/) fundamentals covered in
 [coroutines](/intermediate/coroutines/). It assumes familiarity with suspend
-functions, coroutine builders, dispatchers, structured concurrency, and basic Flow usage.
+functions, coroutine builders, dispatchers, [structured concurrency](/glossary/), and basic [Flow](/glossary/) usage.
 
 ## Flow Error Handling
 
-Error handling in Flow differs from regular exception handling because Flow is cold and lazy. Errors
+Error handling in Flow differs from regular exception handling because Flow is cold and [lazy](/glossary/). Errors
 propagate downstream through the operator chain and terminate the flow unless explicitly caught.
 
 ### catch Operator
@@ -5668,7 +5668,7 @@ replace the inherited value while everything else is preserved.
 
 <div class="table-wrap">
 
-| Dispatcher                   | Behavior                                          |
+| [Dispatcher](/glossary/)                   | Behavior                                          |
 | ---------------------------- | ------------------------------------------------- |
 | `StandardTestDispatcher()`   | Executes eagerly but respects ordering and delays |
 | `UnconfinedTestDispatcher()` | Executes immediately on the current thread        |
@@ -5841,7 +5841,7 @@ scope.cancel()  // cancels parent and all descendants
 
 ### Example 1: Implementing a Retry with Exponential Backoff
 
-**Problem:** Implement a retry function that retries a failing suspend function with exponential
+**Problem:** Implement a retry [function](/glossary/) that retries a failing [suspend function](/glossary/) with exponential
 backoff (delays of 1s, 2s, 4s) up to 3 attempts. **Solution:**
 
 ```kotlin
@@ -5923,7 +5923,7 @@ correct order. No delays are needed for StateFlow tests since values update sync
 
 **Flows are lazy pipelines that only execute when someone asks for data:** Think of a Flow like a water pipe system, water doesn't flow until you turn on the tap (call collect). Each operator (map, filter, catch) is a valve or filter in the pipeline. If something goes wrong upstream, the error travels downstream until it hits a catch operator or reaches the collector.
 
-**Why it matters:** Kotlin coroutines enable writing asynchronous code that reads like synchronous code. Understanding Flow error handling, sharing, and lifecycle management is essential for building reactive Android apps, server-side services, and any system that processes streams of data.
+**Why it matters:** [Kotlin](/glossary/) coroutines enable writing asynchronous code that reads like synchronous code. Understanding Flow error handling, sharing, and lifecycle management is essential for building reactive Android apps, server-side services, and any system that processes streams of data.
 
 **The key insight:** StateFlow and SharedFlow serve different purposes, StateFlow is for holding current state (like a dashboard display), while SharedFlow is for broadcasting one-time events (like navigation commands). Using the wrong one leads to subtle bugs like dropped events or stale state.
 
@@ -5934,7 +5934,7 @@ correct order. No delays are needed for StateFlow tests since values update sync
    leaked coroutines.
 2. **Using StateFlow for one-time events.** StateFlow conflates values and replays the latest to new
    collectors. One-time events must use SharedFlow with replay=0.
-3. **Testing with runBlocking instead of runTest.** runBlocking does not control virtual time.
+3. **Testing with [runBlocking](/glossary/) instead of runTest.** runBlocking does not control virtual time.
    Always use runTest with TestDispatchers for deterministic tests.
 4. **Forgetting that flow{} is cold and lazy.** Each collect call re-executes the entire upstream.
    Use shareIn for side-effecting sources.
@@ -6000,11 +6000,11 @@ class NameDelegate {
 }
 ```
 
-Kotlin provides several built-in delegates in `kotlin.properties.Delegates`.
+[Kotlin](/glossary/) provides several built-in delegates in `kotlin.properties.Delegates`.
 
 ## by lazy
 
-Lazy initialization defers property initialization until the first access.
+[Lazy](/glossary/) initialization defers property initialization until the first access.
 
 ```kotlin
 val database: Database by lazy {
@@ -6056,7 +6056,7 @@ class UserService(userDao: UserDao) {
 
 ## by Delegates.observable
 
-Observable delegates invoke a callback after the property value changes.
+[Observable](/glossary/) delegates invoke a callback after the property value changes.
 
 ```kotlin
 var score: Int by Delegates.observable(0) { property, oldValue, newValue ->
@@ -6091,7 +6091,7 @@ Use `Delegates.observable` when you need to react to changes but do not need to 
 
 ## by Delegates.vetoable
 
-Vetoable delegates invoke a callback before the property value changes. The callback returns a
+[Vetoable](/glossary/) delegates invoke a callback before the property value changes. The callback returns a
 boolean: `true` to accept the change, `false` to reject it.
 
 ```kotlin
@@ -6149,8 +6149,8 @@ obj2.greet()
 
 ## Class Delegation
 
-The `by` keyword can delegate interface implementations to another object. This provides composition
-without inheritance.
+The `by` keyword can delegate [interface](/glossary/) implementations to another object. This provides composition
+without [inheritance](/glossary/).
 
 ```kotlin
 interface Printer {
@@ -6351,7 +6351,7 @@ fun fetchUserProfile(userId: Long): Result<Profile> {
 
 **Delegation is composition in disguise:** Instead of inheriting behavior from a parent class, you hand off responsibilities to helper objects. The `by` keyword says "I'll just forward calls to this delegate." It's like having an assistant who handles specific tasks while you focus on the main work.
 
-**Why it matters:** Delegation reduces boilerplate code, makes responsibilities explicit, and enables flexible composition. The Result type brings functional error handling to Kotlin, making error paths explicit and composable instead of hidden in exception stacks.
+**Why it matters:** Delegation reduces boilerplate code, makes responsibilities explicit, and enables flexible composition. The [Result type](/glossary/) brings functional error handling to Kotlin, making error paths explicit and composable instead of hidden in exception stacks.
 
 **The key insight:** Result is for expected failures (user input validation, network timeouts), while exceptions are for unexpected bugs (null pointer, index out of bounds). Using the right mechanism makes code intent clear.
 
@@ -6364,7 +6364,7 @@ fun fetchUserProfile(userId: Long): Result<Profile> {
   `UninitializedPropertyAccessException`. Use `::propertyName.isInitialized` to check if a
   `lateinit` property has been set.
 - **Overusing `Delegates.observable` for complex state management.** For reactive UI state, consider
-  `StateFlow` or `LiveData` which integrate with the coroutine and lifecycle ecosystems.
+  `StateFlow` or `LiveData` which integrate with the [coroutine](/glossary/) and lifecycle ecosystems.
 - **Ignoring the `Result` exception.** `result.getOrNull()` silently discards the error. Always
   handle the failure case explicitly with `onFailure`, `fold`, or `getOrElse`.
 - **Nesting `runCatching` blocks without recovery.** Nested `runCatching` wraps exceptions multiple
@@ -6444,7 +6444,7 @@ fun <T : Comparable<T>> maxOf(a: T, b: T): T = if (a > b) a else b
 ## Variance
 
 Variance describes how subtyping relationships between generic type arguments compose with the
-Container type. Kotlin uses **declaration-site variance** with `in` and `out` modifiers.
+Container type. [Kotlin](/glossary/) uses **declaration-site variance** with `in` and `out` modifiers.
 
 ### Invariance
 
@@ -6616,7 +6616,7 @@ println(isType<String>("hello"))  // true
 println(isType<Int>("hello"))     // false
 ```
 
-The `reified` modifier requires the function to be `inline`. The compiler substitutes the actual
+The `reified` modifier requires the [function](/glossary/) to be `inline`. The compiler substitutes the actual
 Type argument at each call site, making the type available at runtime.
 
 ### Common Reified Use Cases
@@ -6689,7 +6689,7 @@ at runtime in Kotlin.
 
 **Variance is about subtyping relationships:** Imagine a box of animals. Can you put a Dog box where an Animal box is expected? Covariance (out) says yes, a Producer<Dog> is a Producer<Animal>. Contravariance (in) says the opposite, a Consumer<Animal> can consume Dogs. Invariance says no conversion is safe.
 
-**Why it matters:** Variance determines how generic types relate to each other in inheritance hierarchies. Getting it wrong causes compile errors or, worse, runtime ClassCastExceptions. Kotlin's declaration-site variance (using `in`/`out` on the class) is cleaner than Java's use-site variance.
+**Why it matters:** Variance determines how generic types relate to each other in [inheritance](/glossary/) hierarchies. Getting it wrong causes compile errors or, worse, runtime ClassCastExceptions. Kotlin's declaration-site variance (using `in`/`out` on the class) is cleaner than Java's use-site variance.
 
 **The key insight:** Reified type parameters work because inline functions are expanded at compile time, the actual type is substituted at each call site, making runtime type information available.
 
@@ -6705,7 +6705,7 @@ at runtime in Kotlin.
 - \*\* Storing reified type parameters in collections. Since reified works through inline expansion,
   you cannot store a type parameter for later use. The type information is only available at the
   call site during compilation.
-- \*_ Using `List<_>` and then trying to add elements. Star projection makes the list effectively
+- \*_ Using `List<_>` and then trying to add elements. Star projection makes the [list](/glossary/) effectively
   read-only for generic types.
 
 ## Summary
@@ -6803,8 +6803,8 @@ URL: https://kotlin.wyattau.com/intermediate/scope-functions/
 
 ## Introduction
 
-Scope functions execute a block of code within the context of an object. Kotlin provides five
-built-in scope functions (`let`, `apply`, `run`, `also`, `with`) and one coroutine-specific function
+[Scope functions](/glossary/) execute a block of code within the context of an object. [Kotlin](/glossary/) provides five
+built-in scope functions (`let`, `apply`, `run`, `also`, `with`) and one [coroutine](/glossary/)-specific [function](/glossary/)
 (`withContext`). They differ in two dimensions: whether the block receives the object as `this`
 (receiver) or as `it` (argument), and what the block returns (the object itself or the block"s
 result).
@@ -6978,7 +6978,7 @@ val result = data
 
 ## with
 
-`with` is not an extension function. It takes the object as its first argument and a lambda as its
+`with` is not an [extension function](/glossary/). It takes the object as its first argument and a lambda as its
 second. Inside the block, the object is `this`. It returns the block result.
 
 ```kotlin
@@ -7048,7 +7048,7 @@ suspend fun processWithTimeout() = withContext(TimeoutCoroutineScope(5000)) {
 }
 ```
 
-`withContext` is a suspend function that can only be called from a coroutine or another suspend
+`withContext` is a [suspend function](/glossary/) that can only be called from a coroutine or another suspend
 function. Unlike the other scope functions, it involves coroutine context switching and should be
 used only when thread or context changes are needed.
 

@@ -42,7 +42,7 @@ social justice.
   brought more antitrust suits than Roosevelt
 - **Conservation**: Roosevelt established national parks, forests, and monuments; Newlands
   Reclamation Act (1902) funded irrigation projects
-- **Women's suffrage**: National American Woman Suffrage Association (NAWSA); 19th Amendment
+- **Women's [suffrage](/glossary/)**: National American Woman Suffrage Association (NAWSA); 19th Amendment
   ratified 1920, granting women the right to vote. Alice Paul and the National Woman's Party used
   more militant tactics.
 - **Child labour**: Keating-Owen Act (1916) restricted child labour but was ruled unconstitutional;
@@ -127,13 +127,13 @@ social justice.
 ### Herbert Hoover's Response
 
 - Believed in voluntary cooperation and limited government intervention
-- Reconstruction Finance Corporation (1932) provided loans to banks and businesses
+- [Reconstruction](/glossary/) Finance Corporation (1932) provided loans to banks and businesses
 - Bonus Army (1932): WWI veterans marched on Washington demanding early payment of bonuses; Hoover
   ordered the army to clear the encampment
 
 ### Franklin D. Roosevelt and the New Deal
 
-**First New Deal (1933-1935)**:
+**First [New Deal](/glossary/) (1933-1935)**:
 
 - Bank Holiday and Emergency Banking Act (1933): Closed all banks and allowed only sound ones to
   reopen; restored public confidence
@@ -208,7 +208,7 @@ social justice.
 - **Korean War (1950-1953)**: Communist North Korea invaded South Korea; UN forces (led by the US)
   intervened; ended in a stalemate at the 38th parallel
 - **McCarthyism (1950s)**: Senator Joseph McCarthy accused numerous government officials of being
-  communists; conducted hearings that ruined careers without evidence; eventually censured by the
+  communists; conducted hearings that ruined careers without [evidence](/glossary/); eventually censured by the
   Senate
 - **Space Race**: Sputnik (1957); NASA created (1958); Apollo 11 moon landing (1969)
 - **Cuban Missile Crisis (1962)**: The closest the world came to nuclear war; Soviet missiles in
@@ -219,7 +219,7 @@ social justice.
   Vietnam fell to communism in 1975
 - **Detente**: Period of eased tensions in the 1970s under Nixon and Kissinger; SALT I (1972),
   Nixon's visit to China (1972)
-- **Reagan and the end of the Cold War**: Reagan increased defence spending and confronted the "evil
+- **Reagan and the end of the [Cold War](/glossary/)**: Reagan increased defence spending and confronted the "evil
   empire"; Gorbachev's reforms (glasnost, perestroika) weakened the Soviet Union; Berlin Wall fell
   (1989); Soviet Union dissolved (1991)
 
@@ -251,7 +251,7 @@ social justice.
 
 ## Key Terms
 
-Progressive Era, Muckrakers, Square Deal, Fourteen Points, League of Nations, Great Migration,
+[Progressive Era](/glossary/), Muckrakers, Square Deal, Fourteen Points, League of Nations, Great Migration,
 Harlem Renaissance, Great Depression, New Deal, Social Security Act, Pearl Harbor, Manhattan
 Project, Truman Doctrine, Marshall Plan, NATO, McCarthyism, Brown v. Board, Civil Rights Act,
 Vietnam War, Watergate, Reagan Revolution, September 11
@@ -271,7 +271,7 @@ Period 7 (1890-1945) encompasses **Progressivism, two world wars, the Great Depr
 - Analyse the Progressive Era as a response to the problems of the Gilded Age
 - Connect the Great Depression to the expansion of federal power under the New Deal
 - Explain the causes and consequences of the Cold War
-- Trace the development of the civil rights movement from legal challenges to mass protest
+- Trace the development of the [civil rights movement](/glossary/) from legal challenges to mass protest
 - Connect events across periods using the thematic framework
 
 ## Cross-References

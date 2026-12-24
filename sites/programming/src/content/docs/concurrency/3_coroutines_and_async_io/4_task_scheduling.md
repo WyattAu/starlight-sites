@@ -22,8 +22,8 @@ categories:
 ## Task Scheduling and Executors
 
 This section covers the task concept, coroutine-based pipeline processing, async/await patterns
-across languages, structured concurrency with `when_all`/`when_any`A complete Task class wrapping A
-coroutine, and a thread pool executor for scheduling coroutines across threads.
+across languages, structured [concurrency](/glossary/) with `when_all`/`when_any`A complete Task [class](/glossary/) wrapping A
+coroutine, and a [thread](/glossary/) pool executor for scheduling coroutines across threads.
 
 ## Task Concept
 
@@ -31,12 +31,12 @@ A **task** is a coroutine that produces a result asynchronously. Unlike a genera
 many values), a task produces exactly one result upon completion. The task coroutine is Lazy, it
 does not begin executing until someone calls `resume()` or an executor schedules it.
 
-The minimal interface for a task is:
+The minimal [interface](/glossary/) for a task is:
 
 - **Awaitable**: the task can be `co_await`Ed, suspending the awaiting coroutine until the task
   completes.
 - **Result access**: once the task completes, its result is available.
-- **Exception propagation**: if the task throws, the exception is rethrown at the `co_await` point.
+- **[Exception](/glossary/) propagation**: if the task throws, the exception is rethrown at the `co_await` point.
 
 ## Cooperative Scheduling with Coroutines
 
@@ -75,9 +75,9 @@ Threads, which cooperative scheduling does not create.
 | Property            | Thread-Based                | Cooperative Coroutines        |
 | :------------------ | :-------------------------- | :---------------------------- |
 | Context switch cost | ~1-10 $\mu$ S (kernel)       | ~10-100 ns (user-space)       |
-| Stack size per task | ~1-8 MB                     | ~100-1000 bytes (frame)       |
+| [Stack](/glossary/) size per task | ~1-8 MB                     | ~100-1000 bytes (frame)       |
 | Data race risk      | High (preemptive)           | Low (cooperative)             |
-| Deadlock risk       | Possible                    | Possible (less likely)        |
+| [Deadlock](/glossary/) risk       | Possible                    | Possible (less likely)        |
 | Memory usage        | High (stack per thread)     | Low (frame per coroutine)     |
 | Debugging           | Harder (timing-dependent)   | Easier (deterministic order)  |
 | CPU-bound work      | Good (parallel)             | Poor (single thread)          |
@@ -240,9 +240,9 @@ int main() {
 | Language   | Keyword(s)                      | Execution model                  | Cancellation            | Error handling        |
 | :--------- | :------------------------------ | :------------------------------- | :---------------------- | :-------------------- |
 | C++20      | `co_await``co_return``co_yield` | Stackless, manual scheduling     | `std::stop_token`       | Exception propagation |
-| JavaScript | `async``await`                  | Event loop (single-threaded)     | `AbortController`       | `try/catch`           |
+| JavaScript | `async``await`                  | Event [loop](/glossary/) (single-threaded)     | `AbortController`       | `try/catch`           |
 | Python     | `async def``await`              | Event loop (`asyncio`)           | `asyncio.Task.cancel()` | `try/except`          |
-| Rust       | `.await`                        | Async runtime (tokio, async-std) | `CancellationToken`     | `?` operator          |
+| Rust       | `.await`                        | Async [runtime](/glossary/) (tokio, async-std) | `CancellationToken`     | `?` operator          |
 | C#         | `async``await`                  | ThreadPool / IOCP                | `CancellationToken`     | `try/catch`           |
 
 </div>
@@ -254,7 +254,7 @@ Scheduling is entirely the programmer"s or library's responsibility.
 ## Structured Concurrency: `when_all` / `when_any`
 
 **Structured concurrency** is the principle that every concurrent operation should have a
-Well-defined lifetime, all child tasks must complete (or be cancelled) before the parent scope
+Well-defined lifetime, all child tasks must complete (or be cancelled) before the parent [scope](/glossary/)
 Exits. C++ does not yet have a standard `when_all` or `when_any` primitive, but these are common
 Library patterns.
 
@@ -650,23 +650,23 @@ int main() {
 ```
 
 :::caution
-Handle: work stealing, priority queues, thread affinity, shutdown semantics, exception aggregation
+Handle: work stealing, priority queues, thread affinity, shutdown [semantics](/glossary/), exception [aggregation](/glossary/)
 across `when_all`And proper cancellation propagation. Libraries like
 [libunifex](https://github.com/facebookexperimental/libunifex) (now `std::execution` proposal,
 P2300) provide production-grade executors.
 
 ## Work-Stealing Concepts
 
-**Work stealing** is a scheduling strategy where idle threads steal tasks from the queues of busy
+**Work stealing** is a scheduling [strategy](/glossary/) where idle threads steal tasks from the queues of busy
 Threads. It provides automatic load balancing without centralized coordination:
 
-1. Each thread has a **local deque** of tasks (double-ended queue).
+1. Each thread has a **local deque** of tasks (double-ended [queue](/glossary/)).
 2. A thread pops tasks from the **bottom** of its own deque (LIFO. Good for cache locality and
    depth-first traversal of task trees).
 3. An idle thread steals tasks from the **top** of another thread's deque (FIFO. Good for breadth
    and reducing contention with the owner).
 
-The work-stealing algorithm has provably optimal time bounds: the expected execution time of a fully
+The work-stealing [algorithm](/glossary/) has provably optimal time bounds: the expected execution time of a fully
 Strict (fork-join) computation with $P$ processors and work $T_1$ is
 $\mathcal{O}(T_1 / P +
 T_{\infty})$, where $T_{\infty}$ is the span (critical path length) [Blumofe
@@ -812,7 +812,7 @@ Computation cannot be cancelled until it reaches the next `co_await`.
 
 ## Intuition
 
-**A task is like a promise to do work later:** When you create a task, you're not starting it immediately, you're creating a description of work that can be scheduled on a thread pool. It's like ordering food at a restaurant: you place the order (create the task), the kitchen schedules it (thread pool), and you get a number (the task object) to track when it's ready. The executor is the restaurant manager who decides which cook handles which order.
+**A task is like a promise to do work later:** When you create a task, you're not starting it immediately, you're creating a description of work that can be scheduled on a [thread pool](/glossary/). It's like ordering food at a restaurant: you place the order (create the task), the kitchen schedules it (thread pool), and you get a number (the task [object](/glossary/)) to track when it's ready. The executor is the restaurant manager who decides which cook handles which order.
 
 **Why it matters:** Task scheduling is how you bridge coroutines with real concurrency. Without an executor, coroutines run on whatever thread resumes them, which might not be the thread you want. Executors let you control which thread pool handles which tasks, enabling work-stealing, priority scheduling, and thread affinity.
 
@@ -832,7 +832,7 @@ Computation cannot be cancelled until it reaches the next `co_await`.
   the handle may outlive the coroutine.
 - **Thread affinity with TLS.** A coroutine suspended on one thread and resumed on another must not
   rely on thread-local storage without careful synchronization. The coroutine frame itself is
-  heap-allocated and thread-safe, but any TLS access in the coroutine body is thread-affine.
+  [heap](/glossary/)-allocated and thread-safe, but any TLS access in the coroutine body is thread-affine.
 - **Blocking in coroutines.** Calling blocking operations (e.g., `std::this_thread::sleep_for`
   synchronous I/O) inside a coroutine defeats the purpose of cooperative scheduling. The entire
   thread is blocked, not just the coroutine. Use asynchronous I/O or suspension-based timers

@@ -45,7 +45,7 @@ auto obj = std::make_unique<Widget>();
 
 ## 5.2 `std::make_unique` vs `new` in Expressions, Exception Safety
 
-Consider a function call where the argument evaluation order matters:
+Consider a [function](/glossary/) call where the [argument](/glossary/) evaluation order matters:
 
 ```cpp
 void process(std::unique_ptr<Widget> w, int compute_risk());
@@ -61,7 +61,7 @@ process(std::make_unique<Widget>(), compute_risk());
 
 :::note
 Order [N4950 S7.6.1.9]. If `compute_risk()` is evaluated before the `unique_ptr` constructor, and it
-Throws, the `new Widget()` allocation is leaked. `make_unique` eliminates this class of bug
+Throws, the `new Widget()` allocation is leaked. `make_unique` eliminates this [class](/glossary/) of bug
 Entirely.
 :::
 
@@ -73,15 +73,15 @@ Still reachable via the cycle).
 
 **Guidelines:**
 
-- Use `unique_ptr` for single-owner semantics (the vast majority of cases).
+- Use `unique_ptr` for single-owner [semantics](/glossary/) (the vast majority of cases).
 - Use `shared_ptr` only when ownership is genuinely shared and the lifetime is non-trivial.
 - Use `weak_ptr` to observe `shared_ptr`-managed objects without extending their lifetime.
-- For tree structures, prefer `unique_ptr` for children and raw pointers for parent back-references.
+- For [tree](/glossary/) structures, prefer `unique_ptr` for children and raw pointers for parent back-references.
 
 ## 5.4 Aliasing Constructor of `shared_ptr`
 
 The aliasing constructor of `shared_ptr` creates a `shared_ptr` that shares ownership with another
-`shared_ptr` but points to a different object:
+`shared_ptr` but points to a different [object](/glossary/):
 
 ```cpp
 #include <memory>
@@ -112,7 +112,7 @@ to members from APIs that need to express shared ownership of the containing obj
 ## 5.5 Custom Deleters
 
 Smart pointers support **custom deleters**, callable objects invoked instead of `delete` when the
-Managed object is destroyed. This is essential for resources that are not heap-allocated with `new`
+Managed object is destroyed. This is essential for resources that are not [heap](/glossary/)-allocated with `new`
 Such as C library handles, memory from custom allocators, or OS file descriptors.
 
 ### 5.5.1 Function Pointer Deleters
@@ -147,7 +147,7 @@ void write_to_file(const char* path) {
 **Argument:** `std::unique_ptr&lt;T, D&gt;` is specified as a class template containing a data
 Member of type `D` [N4950 S20.11.1.2.1]. When `D` is an empty class (no non-static data members, no
 Virtual functions, no base classes with non-zero size), the Empty Base Optimization (EBO) allows the
-Compiler to make `D` a zero-size base class of the internal compressed pair, rather than a member.
+[Compiler](/glossary/) to make `D` a zero-size base class of the internal compressed pair, rather than a member.
 
 **Formal statement from the standard:** The specification requires that
 `sizeof(unique_ptr&lt;T, D&gt;)` equals `sizeof(T*)` when `D` is an empty class with a specific
@@ -196,7 +196,7 @@ The `EmptyDeleter` instance is zero-sized after EBO. The `PaddedDeleter` instanc
 
 **Why this matters:** The standard"s guarantee enables zero-cost abstractions. You can define a
 Semantically rich deleter type (with a descriptive name, a `noexcept` operator, logging in debug
-Mode) without paying any runtime cost in release builds, as long as the deleter carries no state.
+Mode) without paying any [runtime](/glossary/) cost in release builds, as long as the deleter carries no [state](/glossary/).
 
 ### 5.5.2 Lambda Deleters
 
@@ -279,7 +279,7 @@ int main() {
 
 :::caution
 Outlive the `unique_ptr`. Since the deleter runs in the `unique_ptr` destructor, which runs when the
-`unique_ptr` goes out of scope, any captured reference must refer to an object with equal or greater
+`unique_ptr` goes out of [scope](/glossary/), any captured reference must refer to an object with equal or greater
 Scope. This is easy to violate in practice, prefer capturing by value.
 :::
 
@@ -314,7 +314,7 @@ void process_buffer() {
 
 ### 5.5.4 Array Deleters
 
-When `std::unique_ptr` manages an array, the default deleter calls `delete[]`. But if the array was
+When `std::unique_ptr` manages an [array](/glossary/), the default deleter calls `delete[]`. But if the array was
 Allocated with a custom allocator, you need a custom array deleter:
 
 ```cpp
@@ -528,7 +528,7 @@ Controller::~Controller() = default;
 ## 5.9 Allocator-Aware Containers
 
 The C++ standard library containers are **allocator-aware**: they accept an allocator type as a
-Template parameter and propagate it through construction, copy, and move operations [N4950 S23.2.1].
+Template [parameter](/glossary/) and propagate it through construction, copy, and move operations [N4950 S23.2.1].
 Custom allocators interact with smart pointer custom deleters in important ways.
 
 When a container uses a custom allocator, elements are allocated and deallocated through that
@@ -757,7 +757,7 @@ Lambda.
 
 ## Intuition
 
-**Custom deleters are like specialized cleanup instructions:** When you check out of a hotel, you don't just leave, you follow a checkout procedure (return the key, check the minibar, etc.). A custom deleter is the checkout procedure for your resource. For a FILE*, it's `fclose()`. For a socket, it's `close()`. For a GLFW window, it's `glfwDestroyWindow()`. Without a custom deleter, `unique_ptr` calls `delete`which is wrong for non-heap resources.
+**Custom deleters are like specialized cleanup instructions:** When you check out of a hotel, you don't just leave, you follow a checkout procedure ([return](/glossary/) the key, check the minibar, etc.). A custom deleter is the checkout procedure for your resource. For a FILE*, it's `fclose()`. For a socket, it's `close()`. For a GLFW window, it's `glfwDestroyWindow()`. Without a custom deleter, `unique_ptr` calls `delete`which is wrong for non-heap resources.
 
 **Why it matters:** Not all resources are heap-allocated. Files, sockets, GPU buffers, and OS handles all need specific cleanup functions. Custom deleters let `unique_ptr` and `shared_ptr` manage these resources correctly. The deleter is part of the type, `unique_ptr<FILE, decltype(&fclose)>` is a different type from `unique_ptr<int>`so you can't mix them.
 
@@ -767,7 +767,7 @@ Lambda.
 
 <div class="table-wrap">
 
-| Ownership Model    | Smart Pointer        | Size (x86_64) | Semantics                   | Thread-Safe Refcount |
+| Ownership Model    | Smart Pointer        | Size (x86_64) | Semantics                   | [Thread](/glossary/)-Safe Refcount |
 | :----------------- | :------------------- | :------------ | :-------------------------- | :------------------- |
 | Exclusive          | `std::unique_ptr<T>` | 8 bytes       | Move-only                   | N/A (single owner)   |
 | Shared             | `std::shared_ptr<T>` | 16 bytes      | Copyable                    | Yes (atomic)         |
@@ -776,11 +776,11 @@ Lambda.
 </div>
 
 The hierarchy of preference is clear: `unique_ptr` first, `shared_ptr` when genuinely needed, raw
-Pointers only for non-owning observation, and `weak_ptr` specifically to break `shared_ptr` cycles.
+Pointers only for non-owning observation, and `weak_ptr` specifically to [break](/glossary/) `shared_ptr` cycles.
 
 ## Intuition
 
-Smart pointers are safety nets, but misuse still creates holes. Raw new followed by complex logic is like carrying a fragile vase through a crowd -- if you trip (exception), the vase shatters (leaks). make_unique wraps the vase in bubble wrap from the start. shared_ptr overuse is like giving everyone a key to the same house -- eventually nobody knows who is responsible for cleaning up, and the reference cycle is like two people each waiting for the other to turn off the lights. The aliasing constructor lets a shared_ptr point to a sub-object while sharing ownership with the parent, useful for returning internal data safely.
+Smart pointers are safety nets, but misuse still creates holes. Raw new followed by complex logic is like carrying a fragile vase through a crowd -- if you trip ([exception](/glossary/)), the vase shatters (leaks). make_unique wraps the vase in bubble wrap from the start. shared_ptr overuse is like giving everyone a key to the same house -- eventually nobody knows who is responsible for cleaning up, and the reference cycle is like two people each waiting for the other to turn off the lights. The aliasing constructor lets a shared_ptr point to a sub-object while sharing ownership with the parent, useful for returning internal data safely.
 
 ## Common Pitfalls
 
@@ -790,7 +790,7 @@ behavior. Always pass `std::default_delete<T[]>()` as the deleter, or use `std::
 which has the correct default.
 
 **Custom deleter exceptions.** If a custom deleter throws, the behavior depends on the smart pointer
-Type. For `unique_ptr`Throwing in the deleter causes `std::terminate` during stack unwinding (if The
+Type. For `unique_ptr`Throwing in the deleter causes `std::terminate` during [stack](/glossary/) unwinding (if The
 destructor is called during exception handling) or direct propagation (if called normally). For
 `shared_ptr`. The behavior is similarly dangerous. **Custom deleters must be `noexcept`.**
 

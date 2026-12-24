@@ -31,7 +31,7 @@ CPU caches. Each cache line is in one of four states:
 
 <div class="table-wrap">
 
-| State             | Description                                                     | Can Read? | Can Write?                                   |
+| [State](/glossary/)             | Description                                                     | Can Read? | Can Write?                                   |
 | ----------------- | --------------------------------------------------------------- | --------- | -------------------------------------------- |
 | **M** (Modified)  | This cache has the only valid copy; it differs from main memory | Yes       | Yes                                          |
 | **E** (Exclusive) | This cache has the only valid copy; it matches main memory      | Yes       | Yes (transitions to M)                       |
@@ -199,7 +199,7 @@ $$
 \mathrm{False Sharing:  \mathrm{var_1 \in \mathrm{line_L \wedge \mathrm{var_2 \in \mathrm{line_L \wedge \mathrm{thread_1 \mathrm{ writes  \mathrm{var_1 \wedge \mathrm{thread_2 \mathrm{ writes  \mathrm{var_2}}}}}}}}}}}
 $$
 
-Each write by one thread invalidates the cache line for the other thread, causing repeated cache
+Each write by one [thread](/glossary/) invalidates the cache line for the other thread, causing repeated cache
 Misses and coherence traffic. Performance can degrade by orders of magnitude compared to the
 Uncontended case.
 
@@ -325,7 +325,7 @@ struct per_thread_stats {
 };
 ```
 
-For class members that are accessed by different threads, pad each member:
+For [class](/glossary/) members that are accessed by different threads, pad each member:
 
 ```cpp
 class concurrent_metrics {
@@ -355,7 +355,7 @@ Platforms. On platforms where it is not available, fall back to `alignas(64)`.
 
 ### Alignment-Based Fix: Programmatic Verification
 
-You can verify that two variables are on different cache lines at runtime:
+You can verify that two variables are on different cache lines at [runtime](/glossary/):
 
 ```cpp
 #include <cstdint>
@@ -396,7 +396,7 @@ int main() {
 
 Designing data structures for cache efficiency can yield 10-100x performance improvements:
 
-1. **Array of structures (AoS) vs. Structure of arrays (SoA):**
+1. **[Array](/glossary/) of structures (AoS) vs. Structure of arrays (SoA):**
 
 ```cpp
 // AoS: Good for accessing all fields of one entity
@@ -415,13 +415,13 @@ struct Particles {
 };
 ```
 
-Use SoA when you process one field at a time (e.g., updating all positions). Use AoS when you access
+Use SoA when you [process](/glossary/) one field at a time (e.g., updating all positions). Use AoS when you access
 all fields of individual entities (e.g., collision detection).
 
 1. **Compact data types:** Use `float` instead of `double` when precision allows. Use `int32_t`
    instead of `int64_t`. Smaller types mean more elements per cache line.
 
-2. **Avoid pointer chasing:** Linked lists, trees with heap-allocated nodes, and `std::map` cause
+2. **Avoid pointer chasing:** Linked lists, trees with [heap](/glossary/)-allocated nodes, and `std::map` cause
    cache misses on every traversal. Prefer contiguous containers (`std::vector`, `std::deque`) and
    flat data structures.
 
@@ -479,7 +479,7 @@ Value. The write is visible only when:
 The C++ memory model abstracts this into memory ordering constraints:
 
 - `memory_order_release` ensures that prior stores are visible to cores that subsequently perform
-  `memory_order_acquire` on the same atomic variable.
+  `memory_order_acquire` on the same atomic [variable](/glossary/).
 - `memory_order_seq_cst` ensures a single total order over all seq_cst operations.
 
 ### Cache Coherence vs. Memory Model
@@ -488,7 +488,7 @@ The C++ memory model abstracts this into memory ordering constraints:
 View of memory. The MESI protocol guarantees that, given sufficient time, all writes propagate to
 all caches.
 
-**Memory model** is a software contract: it defines which values a read may return and what ordering
+**Memory model** is a software contract: it defines which values a read may [return](/glossary/) and what ordering
 Guarantees exist. The C++ memory model [N4950 §6.9.2.2] is weaker than hardware cache coherence, it
 Allows certain reorderings that cache coherence alone would prevent.
 
@@ -496,7 +496,7 @@ The distinction matters because:
 
 - Cache coherence does not prevent **store-to-load reordering** (the store buffer allows a load to
   bypass a pending store to a different address).
-- Cache coherence does not prevent **compiler reordering** (the compiler may reorder independent
+- Cache coherence does not prevent **[compiler](/glossary/) reordering** (the compiler may reorder independent
   memory operations).
 - The memory model adds ordering constraints on top of cache coherence.
 
@@ -517,7 +517,7 @@ MOESI). Key characteristics:
 ARMv8 processors implement a weaker memory model with optional hardware barriers:
 
 - All four reorderings (store-store, store-load, load-load, load-store) are possible.
-- `LDAR` (Load-Acquire) and `STLR` (Store-Release) provide acquire/release semantics.
+- `LDAR` (Load-Acquire) and `STLR` (Store-Release) provide acquire/release [semantics](/glossary/).
 - `DMB` (Data Memory Barrier) provides full ordering.
 - Cache coherence is still maintained by a MESI-like protocol, but the ordering of when coherence
   effects become visible to the core is weaker.
@@ -630,7 +630,7 @@ DRAM accesses suggest NUMA effects, while high cache-to-cache transfer counts su
 
 ## Cache Coherency in Lock-Free Algorithms
 
-Lock-free algorithms are particularly sensitive to cache coherence behavior because they rely on
+[Lock](/glossary/)-free algorithms are particularly sensitive to cache coherence behavior because they rely on
 Atomic operations rather than locks to coordinate access. The cache line state of the atomic
 Variable directly affects performance:
 
@@ -784,7 +784,7 @@ Lock-free data structures (queues, stacks, hash tables) rely heavily on atomic C
 2. The core attempts the CAS. On success, the line transitions to M.
 3. On failure (another core modified the line), the line is invalidated and the core retries.
 
-The key insight is that a CAS loop under contention generates a stream of I -> S/E -> M -> I
+The key insight is that a CAS [loop](/glossary/) under contention generates a stream of I -> S/E -> M -> I
 Transitions, each costing ~40-100ns in inter-core coherence traffic. Lock-free algorithms must
 Minimize contention on shared cache lines to scale.
 
@@ -853,7 +853,7 @@ Eliminating false sharing entirely. The total is computed by summing all shards.
   Only pad variables that are written concurrently by different threads.
 - **Ignoring NUMA on multi-socket servers:** On servers with more than one CPU socket, memory
   locality matters. Thread migration between sockets causes all cached data to become remote.
-- **Trusting `hardware_destructive_interference_size`:** This constant may not reflect the actual
+- **Trusting `hardware_destructive_interference_size`:** This [constant](/glossary/) may not reflect the actual
   cache line size on all platforms. Always verify with `sysconf(_SC_LEVEL1_DCACHE_LINESIZE)` on
   Linux.
 - **False sharing with read-mostly data:** Even if one thread writes and others only read, the
@@ -889,9 +889,9 @@ underlying theory, practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## Worked Examples
 

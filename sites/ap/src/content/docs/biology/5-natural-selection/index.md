@@ -5,7 +5,7 @@ description: "This section covers natural selection concepts, definitions, and a
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read Natural Selection, attempt the practice problems cold, and only then check the worked solutions.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read [Natural Selection](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
 
 # Natural Selection
 
@@ -18,7 +18,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

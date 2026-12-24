@@ -22,23 +22,23 @@ description: "Study notes for Summary of Key Results | Mathematics with worked e
 
 | Theorem                | Conditions                                | Conclusion                               |
 | ---------------------- | ----------------------------------------- | ---------------------------------------- |
-| Monotone Convergence   | $0 \leq f_n \nearrow f$                   | $\lim \int f_n = \int f$                 |
+| Monotone [Convergence](/glossary/)   | $0 \leq f_n \nearrow f$                   | $\lim \int f_n = \int f$                 |
 | Fatou's Lemma          | $f_n \geq 0$                              | $\int \liminf f_n \leq \liminf \int f_n$ |
 | Dominated Convergence  | $f_n \to f$, $                            \| f_n                                      \| \leq g \in L^1$ | $\lim \int f_n = \int f$ |
-| Holder's Inequality    | $f \in L^p$, $g \in L^q$, $1/p + 1/q = 1$ | $\|fg\|_1 \leq \|f\|_p \|g\|_q$          |
+| Holder's [Inequality](/glossary/)    | $f \in L^p$, $g \in L^q$, $1/p + 1/q = 1$ | $\|fg\|_1 \leq \|f\|_p \|g\|_q$          |
 | Minkowski's Inequality | $f, g \in L^p$                            | $\|f + g\|_p \leq \|f\|_p + \|g\|_p$     |
-| Fubini                 | $f \in L^1(\mu \times \nu)$               | Iterated integrals equal double integral |
+| Fubini                 | $f \in L^1(\mu \times \nu)$               | Iterated integrals equal double [integral](/glossary/) |
 | Radon-Nikodym          | $\nu \ll \mu$, $\sigma$-finite            | $d\nu/d\mu$ exists and is unique a.e.    |
 
 </div>
 
 ### Monotone Convergence Theorem
 
-**Statement.** If ${f_n}$ is a sequence of measurable functions such that
+**Statement.** If ${f_n}$ is a [sequence](/glossary/) of measurable functions such that
 $0 \leq f_1 \leq f_2 \leq \cdots$ and $f_n \to f$ pointwise, then
 $\int f\,d\mu = \lim_{n\to\infty} \int f_n\,d\mu$.
 
-**Intuition.** The monotone convergence theorem (MCT) allows the interchange of limit and integral
+**Intuition.** The monotone convergence theorem (MCT) allows the interchange of [limit](/glossary/) and integral
 when the functions are non-negative and increase monotonically. It is the primary tool for
 proving convergence of integrals when the integrands are positive.
 
@@ -65,9 +65,9 @@ $g \in L^1$. Then $\int f_n \to \int f$.
 
 **Intuition.** The dominated convergence theorem (DCT) is the workhorse of measure theory. It
 allows interchange of limit and integral provided the functions are dominated by an integrable
-function. The dominating function must be in $L^1$, not merely bounded.
+[function](/glossary/). The dominating function must be in $L^1$, not merely bounded.
 
-**Application.** Continuity of the Laplace transform: for $F(t) = \int_0^\infty e^{-tx} f(x)\,dx$,
+**Application.** [Continuity](/glossary/) of the Laplace transform: for $F(t) = \int_0^\infty e^{-tx} f(x)\,dx$,
 if $f \in L^1$, then $F$ is continuous on $[0,\infty)$ by DCT.
 
 ### Holder's Inequality
@@ -87,7 +87,7 @@ $a = |f|/\|f\|_p$, $b = |g|/\|g\|_q$ and integrate.
 $\|f + g\|_p \leq \|f\|_p + \|g\|_p$.
 
 **Intuition.** Minkowski's inequality is the triangle inequality for the $L^p$ norm. It establishes
-that $L^p$ is a normed vector space. For $p < 1$, the reverse inequality holds.
+that $L^p$ is a normed [vector space](/glossary/). For $p < 1$, the reverse inequality holds.
 
 **Proof Sketch.** Write $|f+g|^p \leq |f+g|^{p-1}|f| + |f+g|^{p-1}|g|$, apply H\"older with
 exponents $p$ and $p/(p-1)$, then divide.
@@ -98,7 +98,7 @@ exponents $p$ and $p/(p-1)$, then divide.
 $\int_{X \times Y} f\,d(\mu \times \nu) = \int_X \left(\int_Y f(x,y)\,d\nu(y)\right) d\mu(x)
  = \int_Y \left(\int_X f(x,y)\,d\mu(x)\right) d\nu(y)$.
 
-**Intuition.** Fubini's theorem justifies interchanging the order of integration. The key
+**Intuition.** Fubini's theorem justifies interchanging the order of [integration](/glossary/). The key
 condition is absolute integrability with respect to the product measure.
 
 **Common Pitfall.** Without $L^1$ condition, the iterated integrals may differ. The classic
@@ -111,8 +111,8 @@ are $\pm \pi/4$.
 exists a measurable function $f = d\nu/d\mu$ such that $\nu(A) = \int_A f\,d\mu$ for all
 measurable $A$. The function $f$ is unique almost everywhere.
 
-**Intuition.** The Radon-Nikodym derivative generalises the idea of a density function from
-probability theory. For example, if $\nu$ has density $f$ with respect to Lebesgue measure,
+**Intuition.** The Radon-Nikodym [derivative](/glossary/) generalises the idea of a density function from
+[probability](/glossary/) theory. For example, if $\nu$ has density $f$ with respect to Lebesgue measure,
 then $d\nu = f\,dx$.
 
 **Application.** Conditional expectation in probability theory: $E[X|\mathcal{F}]$ is defined as

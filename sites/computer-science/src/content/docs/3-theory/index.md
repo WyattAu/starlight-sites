@@ -45,19 +45,19 @@ sources:
 
 ## Theory
 
-Theoretical computer science establishes the formal foundations of the discipline. It addresses fundamental questions about what can be computed, how efficiently computation can be performed, and what mathematical structures underpin computational processes. The three principal areas are automata theory, computability theory, and complexity theory.
+Theoretical computer science establishes the formal foundations of the discipline. It addresses fundamental questions about what can be computed, how efficiently computation can be performed, and what mathematical structures underpin computational processes. The three principal areas are automata theory, [computability](/glossary/) theory, and [complexity](/glossary/) theory.
 
 ## Intuition
 
-**A factory with different machines:** Automata theory is like designing machines that recognise patterns, each machine type (finite, pushdown, Turing) has different tools: a finite machine has a simple checklist, a pushdown machine has a stack of sticky notes, and a Turing machine has an infinite scroll. The more powerful the tool, the more complex the patterns it can handle.
+**A factory with different machines:** Automata theory is like designing machines that recognise patterns, each machine type (finite, pushdown, Turing) has different tools: a finite machine has a simple checklist, a pushdown machine has a [stack](/glossary/) of sticky notes, and a [Turing machine](/glossary/) has an infinite scroll. The more powerful the tool, the more complex the patterns it can handle.
 
-**Why it matters:** Automata theory underpins compiler design, protocol verification, and understanding what computers fundamentally can and cannot do. It sets the boundary between tractable and intractable computation.
+**Why it matters:** Automata theory underpins [compiler](/glossary/) design, [protocol](/glossary/) verification, and understanding what computers fundamentally can and cannot do. It sets the boundary between tractable and intractable computation.
 
-**The key insight:** There is a strict hierarchy of computational power, adding memory transforms what's computable, and some problems are provably beyond any algorithm's reach.
+**The key insight:** There is a strict hierarchy of computational power, adding memory transforms what's computable, and some problems are provably beyond any [algorithm](/glossary/)'s reach.
 
 ## Key Concepts
 
-Automata theory studies abstract machines and the languages they recognise, progressing from finite automata (recognising regular languages) to pushdown automata (context-free languages) to Turing machines (recursively enumerable languages). Computability theory identifies problems that no algorithm can solve, such as the Halting Problem. Complexity theory classifies problems by the resources required to solve them, with the class $\text{P}$ containing problems solvable in polynomial time and $\text{NP}$ containing those whose solutions can be verified in polynomial time.
+Automata theory studies abstract machines and the languages they recognise, progressing from finite automata (recognising regular languages) to pushdown automata (context-free languages) to Turing machines (recursively enumerable languages). Computability theory identifies problems that no algorithm can solve, such as the [Halting Problem](/glossary/). Complexity theory classifies problems by the resources required to solve them, with the [class](/glossary/) $\text{P}$ containing problems solvable in polynomial time and $\text{NP}$ containing those whose solutions can be verified in polynomial time.
 
 ## Worked Example: The Halting Problem
 
@@ -107,7 +107,7 @@ Each section includes:
 ## Cross-References
 
 - **Algorithms:** Algorithm design and complexity theory.
-- **Databases:** Query optimisation using automata theory.
+- **Databases:** [Query](/glossary/) optimisation using automata theory.
 - **Computer Networks:** Protocol design based on formal languages.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

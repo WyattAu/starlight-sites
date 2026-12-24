@@ -5,7 +5,7 @@ description: "This section covers organic concepts, definitions, and application
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
 
 # Organic
 
@@ -24,7 +24,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 If Organic feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

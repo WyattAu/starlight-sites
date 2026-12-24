@@ -394,7 +394,7 @@ PROCEDURE binarySearch(list, target)
 }
 ```
 
-**Complexity analysis.** Each iteration halves the search space, so the maximum number of iterations
+**Complexity [analysis](/glossary/).** Each iteration halves the search space, so the maximum number of iterations
 Is $\lceil \log_2 n \rceil$. Time complexity: $O(\log n)$.
 :::
 
@@ -512,7 +512,7 @@ An algorithm is a finite set of unambiguous instructions that solves a problem o
 </div>
 
 Pseudocode is the best compromise for communicating algorithms between humans. It is precise enough
-to unambiguously describe the logic, but does not require knowledge of a specific language's syntax.
+to unambiguously describe the logic, but does not require knowledge of a specific language's [syntax](/glossary/).
 
 ### Proving Termination
 
@@ -759,7 +759,7 @@ Result: index 5. Correct.
 3. **Ignoring edge cases in pseudocode.** Always consider empty inputs, single-element inputs, and
    boundary conditions.
 4. **Confusing procedure parameters with procedure calls.** A parameter is a variable in the
-   procedure definition; an argument is the actual value passed when calling the procedure.
+   procedure definition; an [argument](/glossary/) is the actual value passed when calling the procedure.
 5. **Using programming-language-specific syntax in pseudocode.** AP CSP pseudocode is
    language-agnostic.
 6. **Forgetting that lists in AP CSP pseudocode are 1-indexed**, not 0-indexed like in Java.

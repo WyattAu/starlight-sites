@@ -22,7 +22,7 @@ categories:
 
 ## 1. Definition of Market Failure
 
-We define **market failure** as the condition in which the free market allocation of resources is
+We define **[market failure](/glossary/)** as the condition in which the free market allocation of resources is
 _allocatively inefficient_, that is, the market fails to produce the Pareto-optimal quantity of
 goods and services.
 

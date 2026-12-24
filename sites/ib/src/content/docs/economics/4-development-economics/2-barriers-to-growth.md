@@ -103,7 +103,7 @@ prioritised debt repayment over development.
 The Harrod-Domar model provides a framework for understanding the relationship between savings,
 Investment, and economic growth in developing countries.
 
-**Core equation:**
+**[Core](/glossary/) equation:**
 
 $$
 g = \frac{s}{v}
@@ -353,7 +353,7 @@ Exercised and how citizens are given a voice.
 - Assuming that democracy automatically leads to development. Some authoritarian regimes have
   achieved rapid development (e.g., Singapore, South Korea under military rule), though long-run
   sustainability is debated
-- Overstating the role of institutions. Geography, natural resources, and historical contingency
+- Overstating the role of institutions. [Geography](/glossary/), natural resources, and historical contingency
   also matter
 
 ## Dual Economy Models (HL Extension)

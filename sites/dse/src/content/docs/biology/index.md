@@ -9,7 +9,7 @@ tableOfContents: false
 
 Comprehensive study notes for the Hong Kong DSE Biology examination. Biology is the study of living organisms, their structure, function, growth, evolution, distribution, and taxonomy. The DSE Biology syllabus is designed to help students understand the fundamental principles of life sciences and apply them to real-world contexts, including environmental issues, human health, and biotechnology.
 
-The subject demands both conceptual understanding and the ability to analyse experimental data. You should be comfortable interpreting graphs, evaluating experimental designs, and applying biological knowledge to unfamiliar scenarios. The DSE examination tests these skills through a combination of multiple-choice questions, structured questions, and extended-response questions across Paper 1 (Compulsory Part) and Paper 2 (Elective Part).
+The subject demands both conceptual understanding and the ability to analyse experimental data. You should be comfortable interpreting graphs, evaluating experimental designs, and applying biological knowledge to unfamiliar scenarios. The DSE examination tests these skills through a combination of multiple-choice questions, structured questions, and extended-response questions across [Paper](/glossary/) 1 (Compulsory Part) and [Paper 2](/glossary/) (Elective Part).
 
 ## Topics
 
@@ -23,7 +23,7 @@ The subject demands both conceptual understanding and the ability to analyse exp
 
 ## Overview of the DSE Biology Syllabus
 
-The DSE Biology curriculum is structured around seven major topics, each building on the previous ones. The compulsory part (Paper 1) covers the first four topics in depth, while the elective part (Paper 2) extends into more specialised areas. Understanding how these topics interconnect is essential for answering higher-order questions that require cross-topic reasoning.
+The DSE Biology curriculum is structured around seven major topics, each building on the previous ones. The compulsory part ([Paper 1](/glossary/)) covers the first four topics in depth, while the elective part (Paper 2) extends into more specialised areas. Understanding how these topics interconnect is essential for answering higher-order questions that require cross-topic reasoning.
 
 ### Paper 1: Compulsory Part
 

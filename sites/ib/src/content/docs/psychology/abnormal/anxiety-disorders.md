@@ -44,7 +44,7 @@ types:
 (approximately 0.60), suggesting a strong genetic component for this specific subtype.
 
 **The preparedness hypothesis (Seligman, 1971):** Seligman proposed that humans are biologically
-"prepared" to develop phobias of stimuli that were threats to survival during evolutionary history
+"prepared" to develop phobias of stimuli that were threats to survival during evolutionary [history](/glossary/)
 (e.g., snakes, spiders, heights, darkness, enclosed spaces). Prepared fears are acquired more
 readily, are more resistant to extinction, and are more specific (they do not generalise to Similar
 stimuli) than non-prepared fears. The preparedness hypothesis explains why phobias are not Randomly
@@ -258,7 +258,7 @@ While the gains from exposure therapy were more durable.
 
 </details>
 
-For an overview of abnormal psychology topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
+For an overview of abnormal [psychology](/glossary/) topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
 
 ## Common Pitfalls
 

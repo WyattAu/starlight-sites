@@ -637,7 +637,7 @@ Report. Undocumented analysis steps are not defensible in court.
 
 Volatile evidence (RAM, network state, running processes) is lost when the system is powered off. If
 you pull the plug before acquiring RAM, you lose one of the most valuable evidence sources
-(encryption keys, running malware, network connections).
+([encryption](/glossary/) keys, running [malware](/glossary/), network connections).
 
 ### Trusting System Clocks
 

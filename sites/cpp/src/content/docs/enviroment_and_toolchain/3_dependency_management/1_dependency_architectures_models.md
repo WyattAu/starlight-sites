@@ -21,7 +21,7 @@ categories:
 
 Unlike languages with a unified ecosystem (Rust/Cargo, Node/NPM, Python/Pip), C++ does not utilize a
 Centralized registry or a standard package manager. This fragmentation is not an oversight but a
-Consequence of the language"s compilation model: C++ compiles directly to machine code, heavily
+Consequence of the language"s [compilation](/glossary/) model: C++ compiles directly to machine code, heavily
 Dependent on the Application Binary Interface (ABI).
 
 To manage dependencies effectively, one must select a **Distribution Model** that aligns with the
@@ -40,7 +40,7 @@ Based on:
 
 1. **Operating System:** Windows, Linux, macOS.
 2. **Architecture:** x86_64, ARM64.
-3. **Compiler:** GCC, Clang, MSVC.
+3. **[Compiler](/glossary/):** GCC, Clang, MSVC.
 4. **Runtime Library:** libstdc++, libc++, MSVCRT (Dynamic/Static).
 5. **Standard Version:** C++17, C++20, C++23.
 6. **Build Configuration:** Debug, Release, RelWithDebInfo.
@@ -144,7 +144,7 @@ Package managers can be classified along several axes:
 | -------------------- | -------------------------------- | ----------------------------- | -------------------------------------------------------- |
 | **Mechanism**        | Downloads source, builds locally | Downloads pre-built artifacts | Resolves metadata from a registry, may build or download |
 | **ABI Guarantee**    | Always correct (same compiler)   | Depends on profile matching   | Depends on implementation                                |
-| **First Build Time** | Slow (compiles all deps)         | Fast (downloads)              | Variable                                                 |
+| **First Build Time** | Slow (compiles all deps)         | Fast (downloads)              | [Variable](/glossary/)                                                 |
 | **Infrastructure**   | None (just Git)                  | Requires artifact server      | Requires registry server                                 |
 | **Examples**         | CPM.cmake, vcpkg (default)       | Conan (primary mode)          | Cargo, npm, vcpkg (with binary cache)                    |
 
@@ -297,7 +297,7 @@ A dependency graph is a directed acyclic graph (DAG) where nodes are packages an
 
 ### Depth Metrics
 
-- **Direct dependencies:** Packages you explicitly list in your manifest.
+- **Direct dependencies:** Packages you explicitly [list](/glossary/) in your manifest.
 - **Transitive dependencies:** Dependencies of your dependencies, pulled in automatically.
 - **Graph depth:** The longest path from the root to a leaf node.
 
@@ -542,7 +542,7 @@ Seconds.
 ### Version Conflicts in Transitive Dependencies
 
 A version conflict occurs when two direct (or transitive) dependencies require incompatible versions
-of the same transitive dependency. The package manager's resolution algorithm determines how this is
+of the same transitive dependency. The package manager's resolution [algorithm](/glossary/) determines how this is
 Handled:
 
 <div class="table-wrap">

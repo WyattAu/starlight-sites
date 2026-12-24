@@ -56,11 +56,11 @@ not a lab run on a developer laptop):
 
 </div>
 
-The design intent is that each vital captures a distinct failure class. LCP
+The design intent is that each vital captures a distinct failure [class](/glossary/). LCP
 loads the question "is the main thing there yet" onto one element, so
 optimising it means shortening the whole path to that element. INP exists
 because responsiveness is not loading: a page can paint instantly and still
-hang for seconds on the first tap while hydration monopolizes the main thread.
+hang for seconds on the first tap while hydration monopolizes the main [thread](/glossary/).
 CLS punishes content that arrives late and shoves settled content aside -- the
 metric that made "reserve space for images and embeds" a ranking-adjacent
 requirement rather than a style preference.
@@ -74,7 +74,7 @@ ranking signal actually read.
 ## 2. The rendering path and the weight of a page
 
 The browser's contract is unforgiving: HTML is parsed, CSS is collected into
-the render tree, and **no pixels appear until all render-blocking CSS of the
+the render [tree](/glossary/), and **no pixels appear until all render-blocking CSS of the
 critical path has arrived**; synchronous scripts block the parser outright. LCP
 decomposes along that path:
 
@@ -127,7 +127,7 @@ Three levers dominate:
 - **Structured data as entity grounding.** JSON-LD asserts facts in a grammar
   the reader cannot misparse: this page is a course chapter in this track, by
   this author, in this position (the breadcrumb markup at the top of every
-  chapter in this track is exactly that assertion). Structured data turns
+  chapter in this track is exactly that [assertion](/glossary/)). Structured data turns
   "probably a tutorial" into a typed, citable entity.
 - **`llms.txt` as a curated index.** The file gives inference-time readers the
   site map a model should prefer, in markdown, with the canonical links --
@@ -143,7 +143,7 @@ is why this section sits after section 3, not before it.
 
 ## 5. The estate case study: the dependency posture
 
-The fleet's web-performance platform is this repository: forty-plus Starlight
+The fleet's web-performance platform is this [repository](/glossary/): forty-plus Starlight
 sites built on one shared component library, validated by one pipeline. Its
 most instructive performance decision is not a caching layer -- it is the
 **astro 7 upgrade** (PR #26, landed December 2026), and its motivation was the
@@ -164,12 +164,12 @@ with 134 open alerts cannot be upgraded, reprovisioned, or re-baselined
 without triage friction, so measurement cadence dies and the site freezes. The
 zero-alert floor is what makes the monthly regression layer of section 7
 cheap to run and cheap to trust. Speed of iteration is a performance feature
-of the engineering process, and the audit gate is its enabler.
+of the engineering [process](/glossary/), and the audit gate is its enabler.
 
 ## 6. Enforced measurement: the ratchet and the six-rule gate
 
 The repo's central dogma appears verbatim in its roadmap: "measurement first;
-content second; gates lock it in." Two mechanisms give the dogma teeth, and
+content second; gates [lock](/glossary/) it in." Two mechanisms give the dogma teeth, and
 both are chapter 2's ratchet applied to themselves.
 
 The **coverage ratchet** lives in the CI workflow: component tests run under
@@ -267,7 +267,7 @@ Slot 7: a canonical URL answers one question per address -- ask which question e
 **1.** LCP times the paint of the largest content element (good at or under 2.5 seconds), INP times interaction to next paint (200 ms), CLS accumulates layout-shift impact (0.1). All three are judged at the 75th percentile of real field sessions, so the unlucky quarter of traffic defines the score.
 **2.** The decomposition turns one bad number into four candidate causes: whichever term dominates names the layer to fix -- origin work for TTFB, critical CSS and deferral for blocking, image compression for the resource, and layout stability for paint. It converts a verdict into a diagnosis.
 **3.** The human sees a shell then a late flash of content, with INP suffering while hydration holds the main thread; the crawler indexes an empty or thin document and ranks a ghost; the answer engine has no text to ground, so the page is never selected. Fixes: prerender or SSG the content for the fetchers, split or defer the hydration bundle for the person, and emit the structured data statically for the machine.
-**4.** Weight raises fetch cost per page; crawlers meter each origin by budget and throttle against slow responses, so heavy pages consume budget faster and stretch the interval before the next visit. Index freshness falls because updates wait longer in the queue that the budget order determines.
+**4.** Weight raises fetch cost per page; crawlers meter each origin by budget and throttle against slow responses, so heavy pages consume budget faster and stretch the interval before the next visit. Index freshness falls because updates wait longer in the [queue](/glossary/) that the budget order determines.
 **5.** Same build, same device class, same field percentile: compare INP distributions at the 75th percentile for sessions that touch the new script against those that never do, across a version boundary. A gap localised to exposed sessions indicts the script; a uniform gap indicts the platform.
 **6.** The cadence depends on cheap, trustworthy redeploys: a tree with open alerts turns every base image bump and framework floor move into a triage project, so the monthly compare stops being run and the ratchet rots. Audit zero plus written overrides keeps iteration cost near zero, which is what keeps the measurement layer alive.
 **7.** One address should answer one question: the index asks "what is this course", the guide asks "teach me the topic", so links and rankings split between them and neither accumulates full signal. The split pages need distinct intents, cross-links in both directions, and updated canonicals; the crawl then confirms it by showing each URL ranking and indexed for its own intent instead of competing for one.
@@ -285,7 +285,7 @@ reader classes -- quietly stays broken.
 ## Cross-References
 
 - [Measuring Before Tuning](/performance_engineering/measuring-before-tuning/) -- the measurement
-  pyramid this chapter applies to a site instead of a function.
+  pyramid this chapter applies to a site instead of a [function](/glossary/).
 - [The Memory Hierarchy](/performance_engineering/the-memory-hierarchy/) -- where the track began:
   the same costing discipline, at the hardware floor rather than the wire.
 - [Batching](/performance_engineering/batching/) -- crawl budget and the monthly audit are the

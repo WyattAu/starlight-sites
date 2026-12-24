@@ -21,11 +21,11 @@ description: 'A converges if the sequence of partial sums Comprehensive educatio
 
 Attempt these from memory *before* reading.
 
-- What does it mean for $\sum a_n$ to converge?
+- What does it [mean](/glossary/) for $\sum a_n$ to converge?
 - State the ratio test. When is it inconclusive?
-- What is the difference between absolute and conditional convergence?
+- What is the difference between absolute and conditional [convergence](/glossary/)?
 - Does $\sum 1/n$ converge? Does $\sum (-1)^n/n$?
-- Is the sum of a conditionally convergent series independent of the order of
+- Is the sum of a conditionally convergent [series](/glossary/) independent of the order of
   the terms?
 
 Check your answers against the text. The last prompt is the one most people
@@ -43,7 +43,7 @@ number you like*.
 
 Three series whose terms all tend to zero, with three different behaviours. The
 whole of this page is the machinery for telling them apart, and the machinery
-matters: a series is the discrete analogue of an integral, power series are how
+matters: a series is the discrete analogue of an [integral](/glossary/), power series are how
 functions are computed, and Fourier series are how signals are analysed. Getting
 the convergence tests right is the price of entry to all of that.
 
@@ -55,8 +55,8 @@ that tend to zero can give an infinite answer ($1 + 1/2 + 1/3 + \cdots$).
 
 ### 3.1 Definitions and Convergence
 
-A **series** $\sum_{n=1}^{\infty} a_n$ converges if the sequence of partial sums
-$S_N = \sum_{n=1}^{N} a_n$ Converges. The limit is the sum of the series.
+A **series** $\sum_{n=1}^{\infty} a_n$ converges if the [sequence](/glossary/) of partial sums
+$S_N = \sum_{n=1}^{N} a_n$ Converges. The [limit](/glossary/) is the sum of the series.
 
 If $a_n \geq 0$ for all $n$ The series of partial sums is increasing, so by the monotone convergence
 Theorem, $\sum a_n$ converges if and only if $(S_N)$ is bounded above.
@@ -108,7 +108,7 @@ $$
 \sum_{k=2}^{N} f(k) \leq \int_1^N f(x)\, dx \leq \sum_{k=1}^{N-1} f(k)
 $$
 
-If $\int_1^{\infty} f$ converges, the left inequality shows $\sum f(k)$ is bounded above, hence
+If $\int_1^{\infty} f$ converges, the left [inequality](/glossary/) shows $\sum f(k)$ is bounded above, hence
 converges. If $\int_1^{\infty} f$ diverges, the right inequality shows $\sum f(k)$ is unbounded,
 hence diverges. $\blacksquare$
 
@@ -319,7 +319,7 @@ to the same sum, because the positive and negative parts each converge.
 
 ## Intuition
 
-A series converges when its partial sums settle down to a finite limit. The challenge is determining this without computing infinitely many terms. Convergence tests are comparison tools: if your series behaves like a known convergent series (geometric, $p$-series), it converges too. The ratio test captures exponential decay of terms, if consecutive terms shrink by a constant factor, the series converges. Conditional convergence is subtle: the alternating harmonic series converges, but rearranging its terms can produce any sum. Absolute convergence is robust: rearrangement preserves the sum. The integral test connects discrete sums to continuous areas, treating the series as a Riemann sum.
+A series converges when its partial sums settle down to a finite limit. The challenge is determining this without computing infinitely many terms. Convergence tests are comparison tools: if your series behaves like a known convergent series (geometric, $p$-series), it converges too. The ratio test captures exponential decay of terms, if consecutive terms shrink by a constant factor, the series converges. Conditional convergence is subtle: the alternating harmonic series converges, but rearranging its terms can produce any sum. Absolute convergence is robust: rearrangement preserves the sum. The integral test connects discrete sums to continuous areas, treating the series as a [Riemann sum](/glossary/).
 
 ### 3.8 Common Mistakes
 
@@ -327,7 +327,7 @@ A series converges when its partial sums settle down to a finite limit. The chal
 A series that converges conditionally (like the alternating harmonic series) does not converge absolutely. Applying the ratio test or root test to a conditionally convergent series gives $L = 1$, which is inconclusive. Always test for absolute convergence separately and use the alternating series test when appropriate.
 
 **Mistake 2: Misapplying the ratio test when the limit equals 1**
-When $\lim |a_{n+1}/a_n| = 1$, the ratio test tells you nothing. Many students conclude convergence or divergence incorrectly in this case. For example, $\sum 1/n$ and $\sum 1/n^2$ both give ratio test limit $1$, yet the first diverges and the second converges. Use another test when $L = 1$.
+When $\lim |a_{n+1}/a_n| = 1$, the ratio test tells you nothing. Many students conclude convergence or [divergence](/glossary/) incorrectly in this case. For example, $\sum 1/n$ and $\sum 1/n^2$ both give ratio test limit $1$, yet the first diverges and the second converges. Use another test when $L = 1$.
 
 **Mistake 3: Confusing rearrangement of absolutely and conditionally convergent series**
 The Riemann rearrangement theorem states that any conditionally convergent series can be rearranged to converge to any value. Students often assume that rearranging a series preserves its sum, which is only true for absolutely convergent series. Always check absolute convergence before rearranging terms.
@@ -335,7 +335,7 @@ The Riemann rearrangement theorem states that any conditionally convergent serie
 ## Cross-References
 
 - **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: Series convergence is defined through the convergence of partial sums, which are sequences studied in the preceding chapter.
-- **[Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/)**: The convergence tests for numerical series extend to function series through the Weierstrass M-test and uniform convergence.
+- **[Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/)**: The convergence tests for numerical series extend to [function](/glossary/) series through the Weierstrass M-test and uniform convergence.
 - **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: Complex series and power series in the complex plane extend the convergence theory to two dimensions.
 - **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series are infinite series of trigonometric functions whose convergence depends on the tests developed in this chapter.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

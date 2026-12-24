@@ -19,7 +19,7 @@ description: "If is analytic on a connected domain Containing a simple closed po
 
 ### 6.1 Statement
 
-**Theorem 6.1 (Cauchy's Integral Formula).** If $f$ is analytic on a connected domain Containing a
+**Theorem 6.1 (Cauchy's [Integral](/glossary/) Formula).** If $f$ is analytic on a connected [domain](/glossary/) Containing a
 simple closed positively oriented contour $\gamma$ And $z_0$ is inside $\gamma$ Then
 
 $$
@@ -38,7 +38,7 @@ $= \int_{\gamma_\varepsilon} \frac{f(z_0)}{z - z_0}\, dz + \int_{\gamma_\varepsi
 
 Since $\int_{\gamma_\varepsilon} \frac{dz}{z - z_0} = 2\pi i$ (parameterize
 $z = z_0 + \varepsilon e^{i\theta}$) and $\int_{\gamma_\varepsilon} f'(\zeta)\, dz \to 0$ as
-$\varepsilon \to 0$ by the ML inequality. $\blacksquare$
+$\varepsilon \to 0$ by the ML [inequality](/glossary/). $\blacksquare$
 
 ### 6.2 Derivatives
 
@@ -56,14 +56,14 @@ $f^{(n+1)}(z_0) = \lim_{h \to 0} \frac{f^{(n)}(z_0 + h) - f^{(n)}(z_0)}{h}
 
 $= \frac{(n+1)!}{2\pi i}\int_\gamma \frac{f(z)}{(z - z_0)^{n+2}}\, dz$
 
-Where we justified passing the limit inside the integral by uniform convergence of the integrand On
+Where we justified passing the [limit](/glossary/) inside the integral by uniform [convergence](/glossary/) of the integrand On
 compact subsets. $\blacksquare$
 
 ### 6.3 Consequences of Cauchy's Integral Formula
 
 **Corollary 6.3.** If $f$ is analytic, then $f$ is infinitely differentiable.
 
-This is remarkable: a single complex derivative implies the existence of all derivatives.
+This is remarkable: a single complex [derivative](/glossary/) implies the existence of all derivatives.
 
 **Corollary 6.4 (Cauchy's Estimates).** If $f$ is analytic on and inside a circle $|z - z_0| = R$
 And $|f(z)| \leq M$ on the circle, then
@@ -79,7 +79,7 @@ $\blacksquare$
 
 ### 6.4 Liouville's Theorem
 
-**Theorem 6.5 (Liouville's Theorem).** Every bounded entire function is constant.
+**Theorem 6.5 (Liouville's Theorem).** Every bounded entire [function](/glossary/) is constant.
 
 _Proof._ If $|f(z)| \leq M$ for all $z$ Then by Cauchy's estimates with $R$ arbitrarily large:
 $|f'(z_0)| \leq \frac{M}{R} \to 0$ as $R \to \infty$. So $f'(z) = 0$ for all $z$ Meaning $f$ is
@@ -92,7 +92,7 @@ _Proof._ $1/f$ is entire and bounded by $1/M$ So constant by Liouville. $\blacks
 
 ### 6.5 Fundamental Theorem of Algebra
 
-**Theorem 6.7 (Fundamental Theorem of Algebra).** Every non-constant polynomial
+**Theorem 6.7 (Fundamental Theorem of Algebra).** Every non-constant [polynomial](/glossary/)
 $p(z) \in \mathbb{C}[z]$ has a root in $\mathbb{C}$.
 
 _Proof._ Suppose $p(z)$ has no root. Then $f(z) = 1/p(z)$ is entire. Since $|p(z)| \to \infty$ as
@@ -164,7 +164,7 @@ Cauchy's integral formula says the value of an analytic function inside a contou
 ## Cross-References
 
 - **[Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/)**: Cauchy's theorem provides the foundation for the integral formula by establishing path independence.
-- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: The integral formula leads to power series representations of analytic functions.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: The integral formula leads to power [series](/glossary/) representations of analytic functions.
 - **[Liouville's Theorem](/6-complex-analysis/liouville-s-theorem-and-the-maximum-modulus-principle/)**: Liouville's theorem follows from Cauchy's estimates and characterizes bounded entire functions.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)

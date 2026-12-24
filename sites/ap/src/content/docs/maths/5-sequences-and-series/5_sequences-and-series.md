@@ -47,7 +47,7 @@ If no such limit exists, the sequence **diverges**.
 - **Eventually monotone:** the monotonicity holds for all $n$ beyond some index $N$.
 
 **Monotone Convergence Theorem.** Every bounded monotone sequence converges. This is one of the most
-Powerful existence theorems in analysis: it guarantees convergence without requiring you to find the
+Powerful existence theorems in [analysis](/glossary/): it guarantees convergence without requiring you to find the
 limit explicitly.
 
 **Corollary:** A monotone increasing sequence that is not bounded above diverges to $+\infty$. A
@@ -846,7 +846,7 @@ $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n(n+1)} = \lim_{N \to \infty} \left(1
 hardest questions within the AP specification for this topic, each with a full worked solution.
 
 **Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Sequences
-and Series with other AP Calculus topics to test synthesis under exam conditions.
+and Series with other AP Calculus topics to test [synthesis](/glossary/) under exam conditions.
 
 See for instructions
 on self-marking and building a personal test matrix.

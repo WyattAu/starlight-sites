@@ -21,9 +21,9 @@ categories:
 
 ## Operator Overloading: Arithmetic, Subscript, and Function Call
 
-C++ allows user-defined types to overload most operators, enabling natural syntax for custom types.
+C++ allows user-defined types to overload most operators, enabling natural [syntax](/glossary/) for custom types.
 This section covers the rules for overloading, member vs non-member design, and patterns for common
-Operators including subscript, function call, and increment/decrement.
+Operators including subscript, [function](/glossary/) call, and increment/decrement.
 
 ## 4.1 Rules for Operator Overloading [N4950 S14.5]
 
@@ -33,7 +33,7 @@ by the operator symbol. The following constraints apply [N4950 S14.5.1]:
 - You cannot invent new operators (`operator**` is ill-formed).
 - You cannot change the arity, precedence, or associativity of an operator.
 - The operators `.`, `.*`, `::`, `?:` and `sizeof` cannot be overloaded.
-- At least one operand must be of class or enumeration type [N4950 S14.5.1].
+- At least one operand must be of [class](/glossary/) or enumeration type [N4950 S14.5.1].
 - `operator()`, `operator[]`, `operator->` and `operator->*` must be non-static member functions [N4950
   S14.5.4].
 
@@ -65,7 +65,7 @@ The following operators cannot be overloaded under any circumstances [N4950 S14.
 
 - `.` (member access)
 - `.*` (member pointer access) -- note: `operator->*` **is** overloadable
-- `::` (scope resolution)
+- `::` ([scope](/glossary/) resolution)
 - `?:` (ternary conditional)
 - `sizeof` / `sizeof...` (size of type/pack)
 - `alignof` (alignment requirement)
@@ -92,7 +92,7 @@ $$
 3. If the constructor is `explicit`. The implicit conversion is not permitted [N4950 S11.4.5.2].
 4. Therefore, the expression `3 + Int(2)` would fail if only a member overload exists.
 5. A non-member overload `operator+(int, const Int\&)` is found by ordinary name lookup. The right
-   operand matches directly; the left operand requires no conversion for the `int` parameter.
+   operand matches directly; the left operand requires no conversion for the `int` [parameter](/glossary/).
 
 This is why symmetric operators like `==`, `+`, `*` should be implemented as non-members (often
 non-member friends), so that expressions like `2 + vec` work alongside `vec + 2`.
@@ -135,7 +135,7 @@ int main() {
 | Operator                                    | Recommended Form  | Reason                                             |
 | ------------------------------------------- | ----------------- | -------------------------------------------------- |
 | Binary arithmetic (`+``-``*``/`)            | Non-member friend | Symmetric implicit conversions on both operands    |
-| Compound assignment (`+=``-=`Etc.)          | Member            | Modifies `*this`; left operand must be the object  |
+| Compound assignment (`+=``-=`Etc.)          | Member            | Modifies `*this`; left operand must be the [object](/glossary/)  |
 | Comparison (`==``!=``\&lt;`Etc.)            | Non-member friend | Symmetric; both operands may need conversion       |
 | `operator\&lt;\&lt;` / `operator\&gt;\&gt;` | Non-member        | Left operand is `std::ostream`/`std::istream`      |
 | `operator[]`                                | Member            | Must be non-static member [N4950 S14.5.4]          |
@@ -315,7 +315,7 @@ int main() {
 
 The function call operator `operator()` allows an object to be invoked like a function. Such objects
 are called **function objects** or **functors**. Lambda closures are the most common example: the
-Compiler generates an unnamed class type with an `operator()` [N4950 S7.5.5].
+[Compiler](/glossary/) generates an unnamed class type with an `operator()` [N4950 S7.5.5].
 
 ```cpp
 #include <algorithm>
@@ -403,7 +403,7 @@ int main() {
 ## 4.7 Stream Insertion and Extraction Operators
 
 The stream operators `operator&lt;&lt;` and `operator&gt;&gt;` must be implemented as **non-member
-non-friend functions** (or non-member friends when accessing private state) because the left operand
+non-friend functions** (or non-member friends when accessing private [state](/glossary/)) because the left operand
 is `std::ostream`/`std::istream`. Which you cannot modify [N4950 S30.4.2]:
 
 ```cpp
@@ -452,7 +452,7 @@ int main() {
 
 Key conventions:
 
-- Return `std::ostream&` / `std::istream&` by reference to enable chaining:
+- [Return](/glossary/) `std::ostream&` / `std::istream&` by reference to enable chaining:
   `os &lt;&lt; a &lt;&lt; b`.
 - On parse failure, set the stream's failbit via `is.setstate(std::ios::failbit)`. Do **not** throw
   from stream operators -- the stream error state mechanism handles this.
@@ -461,7 +461,7 @@ Key conventions:
 ## 4.8 Conversion Operators and the `explicit` Specifier
 
 A **conversion operator** defines an implicit conversion from the class type to another type [N4950
-S14.5.3]. Like single-argument constructors, conversion operators can cause surprising implicit
+S14.5.3]. Like single-[argument](/glossary/) constructors, conversion operators can cause surprising implicit
 Conversions. The `explicit` keyword prevents this [N4950 S11.4.5.2]:
 
 ```cpp
@@ -500,7 +500,7 @@ int main() {
 ```
 
 The `explicit` specifier on a conversion operator prevents it from participating in implicit
-Conversions **except** in contextual boolean conversions (conditions in `if`, `while`, `for`, `!`
+Conversions **except** in contextual [boolean](/glossary/) conversions (conditions in `if`, `while`, `for`, `!`
 `\&\&`, `\|\|` and the ternary operator) [N4950 S11.4.5.2]. This is why `explicit operator bool()` Is
 the standard pattern for making objects conditionally testable without enabling surprising Implicit
 conversions to `int` or `double`.
@@ -737,7 +737,7 @@ int main() {
 ```
 
 :::caution
-regular types Creates confusing semantics that mislead readers into expecting pointer-like behavior.
+regular types Creates confusing [semantics](/glossary/) that mislead readers into expecting pointer-like behavior.
 
 ## Intuition
 

@@ -17,12 +17,12 @@ description: "IB Physics (first assessment 2025) is examined through a combinati
 ## Assessment Overview
 
 IB Physics (first assessment 2025) is examined through a combination of external written papers and
-an Internal Assessment (IA). The external component accounts for 80% of the total mark at both SL
+an [Internal Assessment (IA)](/glossary/). The external component accounts for 80% of the total mark at both SL
 and HL, while the IA accounts for the remaining 20%.
 
 <div class="table-wrap">
 
-| Component | SL Weighting | HL Weighting | Duration (SL) | Duration (HL) | Marks (SL) | Marks (HL) |
+| Component | SL [Weighting](/glossary/) | HL Weighting | Duration (SL) | Duration (HL) | Marks (SL) | Marks (HL) |
 | :-------- | :----------- | :----------- | :------------ | :------------ | :--------- | :--------- |
 | Paper 1   | 30%          | 20%          | 45 min        | 60 min        | 30         | 40         |
 | Paper 2   | 50%          | 40%          | 1 h 15 min    | 2 h 15 min    | 50         | 90         |
@@ -62,7 +62,7 @@ Options, only one of which is correct.
 **Key details:**
 
 - All questions carry equal weighting.
-- The paper covers all core topics (Themes A through E, SL content).
+- The paper covers all [core](/glossary/) topics (Themes A through E, SL content).
 - Since calculators are not permitted, questions focus on conceptual understanding, proportional
   reasoning, and estimation rather than numerical computation.
 - No data booklet is provided, so you must recall or derive any formulae needed.
@@ -222,7 +222,7 @@ criterion, 24 marks total):
    question, showing how their own interests, experiences, or observations motivated the
    investigation.
 
-2. **Exploration (6 marks):** The research question must be stated, focused, and scientifically
+2. **Exploration (6 marks):** The [research question](/glossary/) must be stated, focused, and scientifically
    relevant. Background information should be appropriate and properly sourced. The methodology
    should be well described, with appropriate attention to safety, environmental, and ethical
    considerations. Variables must be identified.

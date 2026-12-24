@@ -121,7 +121,7 @@ $\max_{q_j} \int q_j f + \int q_j \log q_j$. By Gibbs' inequality this is
 maximised at $q_j \propto e^{f}$, i.e. proportional to the exponential of the
 expected complete-data log-density. $\blacksquare$
 
-The update is exact given the others, and the algorithm; cycle through the
+The update is exact given the others, and the [algorithm](/glossary/); cycle through the
 coordinates, replacing each; is *coordinate ascent on a jointly concave
 objective in the mean-field case*, so it converges to a stationary point by the
 standard theory. Which stationary point depends on the initialisation, exactly
@@ -163,7 +163,7 @@ $\log p(x) - \mathcal{L}(q) \geq 0$ as the price of tractability.
 **Mean-field underestimates variance.** This is a theorem, not an
 observation: the optimal factorised $q$ matches the posterior's mean but
 *yields* its covariance; setting every off-diagonal entry to zero and shrinking
-the diagonal accordingly. For the Beta–Bernoulli model, page 2's exact posterior
+the diagonal accordingly. For the Beta–Bernoulli [model](/glossary/), page 2's exact posterior
 $\mathrm{Beta}(\alpha + x, \beta + n - x)$ has variance
 $\frac{ab}{(a+b)^2(a+b+1)}$; the mean-field fit to it has smaller variance,
 asymptotically by a factor reflecting the correlation the factorisation
@@ -176,7 +176,7 @@ tightness of the bound, so comparing models by ELBO compares two things at once.
 
 **MCMC and VI measure different errors.** MCMC's error is Monte Carlo noise -
 which shrinks with samples and is quantified by ESS. VI's error is a
-*systematic bias* from the family; which does not shrink with more optimisation,
+*systematic [bias](/glossary/)* from the family; which does not shrink with more optimisation,
 and is quantified only by comparing against ground truth or by enriching the
 family. A well-mixed chain and a converged VI fit are not substitutes; they are
 different approximations with different failure modes, and the honest workflow

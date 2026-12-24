@@ -20,8 +20,8 @@ categories:
 
 ## Projections and Callable Objects
 
-A **projection** is a callable that transforms an element before it is passed to an algorithm's
-Predicate or comparison function. Projections are a C++20 ranges feature that allows algorithms to
+A **projection** is a callable that transforms an element before it is passed to an [algorithm](/glossary/)'s
+Predicate or comparison [function](/glossary/). Projections are a C++20 ranges feature that allows algorithms to
 Operate on **derived data** without modifying the original elements or creating temporary copies.
 The actual swap, move, or assignment operates on the original element, while the algorithm "sees"
 The projected value.
@@ -86,7 +86,7 @@ int main() {
 
 ### `std::ranges::sort` with Projection
 
-`std::ranges::sort` [N4950 §25.7.7] accepts an optional projection parameter. The signature is:
+`std::ranges::sort` [N4950 §25.7.7] accepts an optional projection [parameter](/glossary/). The signature is:
 
 $$
 \mathrm{sort(r, comp} = {}, proj = {})
@@ -231,8 +231,8 @@ Applied lazily, it is not stored or cached. This means:
 
 1. The projection is called **every time** an element is accessed by the algorithm, not once per
    element.
-2. The projection must be a pure function (no side effects) for predictable behavior.
-3. The projection's return type must be comparable with the given comparator.
+2. The projection must be a [pure function](/glossary/) (no side effects) for predictable behavior.
+3. The projection's [return](/glossary/) type must be comparable with the given comparator.
 
 ```cpp
 #include <iostream>
@@ -275,7 +275,7 @@ int main() {
 
 ### Projections with `std::ranges::find_if` and `std::ranges::any_of`
 
-Projections are not limited to sorting. Any ranges algorithm that accepts a callable parameter
+Projections are not limited to [sorting](/glossary/). Any ranges algorithm that accepts a callable parameter
 Supports projections:
 
 ```cpp
@@ -331,7 +331,7 @@ int main() {
 
 ### Identity Projection and `std::identity`
 
-`std::identity` [N4950 §20.14.4] is the identity function object. It returns its argument unchanged.
+`std::identity` [N4950 §20.14.4] is the identity function [object](/glossary/). It returns its [argument](/glossary/) unchanged.
 It is useful as a projection when you want the predicate to receive the element directly, making the
 Intent explicit:
 
@@ -550,7 +550,7 @@ int main() {
 
 ### 3. Projection with Stateful Callables
 
-Using a stateful projection (a lambda that captures mutable state) produces undefined behavior if
+Using a stateful projection (a lambda that captures [mutable](/glossary/) [state](/glossary/)) produces undefined behavior if
 the algorithm copies the projection internally. Most algorithms take the projection by value, so
 Mutations to the original lambda are not visible to the algorithm's copies:
 
@@ -592,8 +592,8 @@ theory, practical implementation, and key applications.
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
 - sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## Worked Examples
 

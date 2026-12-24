@@ -29,7 +29,7 @@ A **file** is a named collection of related data on secondary storage.
 
 - **Sequential access:** Read bytes in order (tapes, log-structured files).
 - **Direct (random) access:** Read/write at arbitrary offsets (disks).
-- **Indexed access:** Access via an index structure (B-trees, hash tables).
+- **Indexed access:** Access via an [index](/glossary/) structure (B-trees, hash tables).
 
 ### 6.2 File Allocation Methods
 
@@ -47,7 +47,7 @@ The starting block and the end block (or a count).
 - _Disadvantage:_ No direct access (must follow pointers); pointer overhead per block; reliability
   (a broken pointer loses the rest of the file).
 
-**Indexed allocation.** The directory entry points to an **index block** that contains an array of
+**Indexed allocation.** The directory entry points to an **index block** that contains an [array](/glossary/) of
 Pointers to data blocks. Supports direct access without external fragmentation.
 
 - _Advantage:_ Direct access; no external fragmentation.
@@ -89,7 +89,7 @@ _Indexed:_ Index block at position 0. Index block contains pointers to data bloc
 | ------------- | -------------------------------------------- |
 | Single-level  | All files in one directory                   |
 | Two-level     | Separate directory per user                  |
-| Tree          | Hierarchical tree with subdirectories        |
+| [Tree](/glossary/)          | Hierarchical tree with subdirectories        |
 | Acyclic graph | Tree with shared subdirectories (hard links) |
 | General graph | Allows cycles; requires garbage collection   |
 
@@ -108,7 +108,7 @@ Count reaches zero).
 
 ### 6.4 Inode-Based File Systems
 
-An **inode** (index node) stores metadata about a file (but not the file name, which is in the
+An **inode** (index [node](/glossary/)) stores metadata about a file (but not the file name, which is in the
 Directory entry):
 
 <div class="table-wrap">
@@ -141,7 +141,7 @@ $48\;\mathrm{KiB} + 4\;\mathrm{MiB} + 4\;\mathrm{GiB} + 4\;\mathrm{TiB} \approx 
 Inodes, lost blocks, incorrect free block count).
 
 **Journaling.** Before modifying the file system, write a description of the modifications to a
-Dedicated **journal**. After a crash, replay the journal to restore consistency.
+Dedicated **journal**. After a crash, replay the journal to restore [consistency](/glossary/).
 
 **Journaling modes (ext4):**
 
@@ -221,7 +221,7 @@ of Magnitude higher than RAID 5.
 ### 6.6 FUSE
 
 **FUSE (Filesystem in Userspace)** allows non-privileged users to create file systems without
-Modifying the kernel. The FUSE kernel module routes VFS operations to a user-space daemon.
+Modifying the kernel. The FUSE kernel [module](/glossary/) routes VFS operations to a user-space daemon.
 
 **Workflow:**
 
@@ -241,7 +241,7 @@ Modifying the kernel. The FUSE kernel module routes VFS operations to a user-spa
 | Method      | Description                                             |
 | ----------- | ------------------------------------------------------- |
 | Bitmap      | One bit per block; 1 = free, 0 = used. Simple and fast. |
-| Linked list | Free blocks linked together. Slow to traverse.          |
+| [Linked list](/glossary/) | Free blocks linked together. Slow to traverse.          |
 | Grouping    | First free block stores addresses of $n$ free blocks.   |
 | Counting    | Track contiguous free blocks as (start, count) pairs.   |
 

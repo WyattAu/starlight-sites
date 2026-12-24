@@ -20,7 +20,7 @@ categories:
 
 ## The Design Process
 
-Database design is not a one-step activity. It is a disciplined process that moves from abstract
+[Database](/glossary/) design is not a one-step activity. It is a disciplined process that moves from abstract
 Requirements to concrete physical implementation. Skipping steps leads to schemas that cannot
 Evolve, queries that cannot perform, and data that cannot be trusted.
 
@@ -39,20 +39,20 @@ Before writing a single CREATE TABLE, you must understand:
 
 ### Phase 2: Conceptual Design
 
-Translate requirements into an Entity-Relationship model. This phase is independent of any specific
+Translate requirements into an [Entity](/glossary/)-[Relationship](/glossary/) model. This phase is independent of any specific
 Database technology. The output is an ER diagram that captures entities, attributes, relationships,
-And cardinality constraints.
+And [cardinality](/glossary/) constraints.
 
 ### Phase 3: Logical Design
 
-Convert the ER model into relational schema (tables, columns, keys, constraints). Apply
+Convert the ER model into relational [schema](/glossary/) (tables, columns, keys, constraints). Apply
 Normalisation to eliminate redundancy. Define views for common access patterns. This phase is still
 Largely independent of the specific RDBMS, though you may start considering data types.
 
 ### Phase 4: Physical Design
 
 Map the logical schema to the specific database system. Choose data types, define indexes, decide on
-Partitioning strategy, configure storage parameters, and set up replication. This is where you
+Partitioning strategy, configure storage parameters, and set up [replication](/glossary/). This is where you
 Optimise for the specific workload based on measured query performance.
 
 ```mermaid
@@ -80,7 +80,7 @@ An entity represents a distinct object or concept in the domain. Entities have:
 
 - A unique name (singular noun)
 - Attributes (properties)
-- An identifier (primary key)
+- An identifier ([primary key](/glossary/))
 
 ```mermaid
 erDiagram
@@ -131,7 +131,7 @@ erDiagram
 
 | Cardinality | ER Notation            | SQL Implementation                                 |
 | ----------- | ---------------------- | -------------------------------------------------- |
-| 1:1         | One line, one mark     | Foreign key in either table with UNIQUE constraint |
+| 1:1         | One line, one mark     | [Foreign key](/glossary/) in either table with UNIQUE constraint |
 | 1:N         | One line, many marks   | Foreign key in the "many" table                    |
 | M:N         | Many lines, many marks | Association table with composite PK                |
 
@@ -207,7 +207,7 @@ CREATE TABLE customers (
 ```
 
 **Pros:** no NULL columns for unrelated attributes, clean normalisation **Cons:** every query
-Requires a JOIN to the parent table, inserting requires multiple INSERT statements
+Requires a [JOIN](/glossary/) to the parent table, inserting requires multiple INSERT statements
 
 ### Shared Table (Concrete Table Inheritance)
 
@@ -231,7 +231,7 @@ CREATE TABLE customers (
 ```
 
 **Pros:** each table is self-contained, no joins for single-type queries **Cons:** shared columns
-Are duplicated, cross-type queries require UNION ALL, schema changes to shared columns must be
+Are duplicated, cross-type queries require [UNION](/glossary/) ALL, schema changes to shared columns must be
 Applied to every table
 
 ## Indexing Strategy
@@ -244,9 +244,9 @@ Applied to every table
    sequential scans on large tables
 3. **Add indexes for the top queries:** start with single-column indexes on WHERE clause columns
 4. **Evaluate composite indexes:** for multi-column WHERE clauses, test the leftmost prefix rule
-5. **Evaluate covering indexes:** if a query accesses a small number of columns, a covering index
+5. **Evaluate covering indexes:** if a query accesses a small number of columns, a [covering index](/glossary/)
    can eliminate heap access entirely
-6. **Monitor index usage:** after deployment, check which indexes are actually used
+6. **Monitor [index](/glossary/) usage:** after deployment, check which indexes are actually used
 
 ```sql
 -- Find unused indexes (candidates for removal):
@@ -361,7 +361,7 @@ CREATE TABLE events_p3 PARTITION OF events FOR VALUES WITH (MODULUS 4, REMAINDER
 
 <div class="table-wrap">
 
-| Factor        | Partition                                        | Do Not Partition                  |
+| Factor        | [Partition](/glossary/)                                        | Do Not Partition                  |
 | ------------- | ------------------------------------------------ | --------------------------------- |
 | Table size    | &gt; 10-50 GB                                    | &lt; 5 GB                         |
 | Query pattern | Frequently queries a subset (date range, region) | Always queries all rows           |
@@ -378,7 +378,7 @@ Partitioning.
 
 ## Sharding
 
-Sharding distributes data across multiple independent database instances (shards). Unlike
+[Sharding](/glossary/) distributes data across multiple independent database instances (shards). Unlike
 Partitioning, which is a single logical database, sharding involves multiple database servers, each
 Responsible for a subset of the data.
 
@@ -416,8 +416,8 @@ $$
 :::
 
 :::tip
-Connection pooling can handle millions of queries per hour. Only shard when you have exhausted
-Vertical scaling and single-node optimisations.
+[Connection pooling](/glossary/) can handle millions of queries per hour. Only shard when you have exhausted
+[Vertical scaling](/glossary/) and single-node optimisations.
 
 ## Connection Pooling
 
@@ -461,7 +461,7 @@ server_reset_query = DISCARD ALL
 | Mode        | Connection Lifetime | Prepared Statements | Use Case                         |
 | ----------- | ------------------- | ------------------- | -------------------------------- |
 | session     | Client session      | Supported           | Legacy applications, batch jobs  |
-| transaction | Single transaction  | Not supported       | Web applications (most common)   |
+| [transaction](/glossary/) | Single transaction  | Not supported       | Web applications (most common)   |
 | statement   | Single statement    | Not supported       | Rarely used; breaks transactions |
 
 </div>
@@ -511,7 +511,7 @@ ALTER TABLE orders DROP COLUMN IF EXISTS status;
 
 ### Zero-Downtime Migration Strategies
 
-For large tables, `ALTER TABLE` can lock the table for hours. Strategies:
+For large tables, `ALTER TABLE` can [lock](/glossary/) the table for hours. Strategies:
 
 1. **Expand-contract pattern:**
 
@@ -550,7 +550,7 @@ A reporting service or a data pipeline can cause silent failures if dropped.
 
 ### Entity-Attribute-Value (EAV)
 
-EAV stores each attribute as a row instead of a column:
+EAV stores each [attribute](/glossary/) as a row instead of a column:
 
 ```sql
 -- EAV anti-pattern:
@@ -571,7 +571,7 @@ JOIN attributes a2 ON e.entity_id = a2.entity_id AND a2.attr_name = 'age' AND a2
 
 Problems:
 
-- No data type enforcement (everything is TEXT)
+- No [data type](/glossary/) enforcement (everything is TEXT)
 - No referential integrity (cannot have foreign keys on attribute values)
 - Queries require multiple self-joins (quadratic complexity)
 - No indexing strategy works well for all attributes
@@ -636,7 +636,7 @@ pg_basebackup -h db-primary -D /var/lib/postgresql/backup -Ft -z -P
 
 ### Incremental Backup
 
-Only copies data changed since the last backup. Faster to create, requires less storage, but more
+Only copies data changed since the last [backup](/glossary/). Faster to create, requires less storage, but more
 Complex to restore (must replay from the last full backup through all incrementals).
 
 ### WAL Archiving (Point-in-Time Recovery)
@@ -700,7 +700,7 @@ graph TB
 Acknowledging the commit to the client. Guarantees no data loss on failover but adds latency.
 
 **Asynchronous replication:** the primary does not wait for replicas. Lower latency but data may be
-Lost on failover (the "replication lag" window).
+Lost on failover (the "[replication lag](/glossary/)" window).
 
 ```sql
 -- PostgreSQL: configure synchronous replication
@@ -732,7 +732,7 @@ Challenges:
 
 ### Leaderless (Dynamo-Style)
 
-Every node can accept writes. Consistency is tunable per operation. Used by Cassandra, DynamoDB,
+Every node can accept writes. [Consistency](/glossary/) is tunable per operation. Used by Cassandra, DynamoDB,
 Riak.
 
 - Writes are sent to N replicas (configurable)
@@ -772,7 +772,7 @@ Consensus-based coordination system (Patroni + etcd) rather than custom scripts.
 
 <div class="table-wrap">
 
-| Dimension     | OLTP (Online Transaction Processing)       | OLAP (Online Analytical Processing)      |
+| Dimension     | [OLTP (Online Transaction Processing)](/glossary/)       | [OLAP (Online Analytical Processing)](/glossary/)      |
 | ------------- | ------------------------------------------ | ---------------------------------------- |
 | Purpose       | Day-to-day operations                      | Analysis, reporting, decision support    |
 | Queries       | Simple, point lookups, small result sets   | Complex aggregations, large scans, joins |
@@ -841,7 +841,7 @@ erDiagram
 ```
 
 **Advantages:** simple, fast query performance (fewer joins), easy to understand **Disadvantages:**
-Data redundancy in dimensions (if a category name changes, all rows with that category must be
+[Data redundancy](/glossary/) in dimensions (if a category name changes, all rows with that category must be
 Updated)
 
 ### Snowflake Schema
@@ -936,10 +936,10 @@ False sense of security.
 
 ## Cross-References
 
-- [Data Modeling Patterns](/06-database-design/data-modeling/) - Detailed normalization, denormalization, and hierarchical data patterns
+- [Data Modeling Patterns](/06-database-design/data-modeling/) - Detailed [normalization](/glossary/), [denormalization](/glossary/), and hierarchical data patterns
 - [Indexing and Optimization](/03-indexing-optimization/indexing/) - How index selection methodology supports the physical design phase
 - [Schema Migrations](/06-database-design/migrations/) - Tools and strategies for evolving schemas after initial design
-- [Transactions and Concurrency](/04-transactions/transactions/) - How isolation levels and MVCC interact with schema design decisions
+- [Transactions and Concurrency](/04-transactions/transactions/) - How [isolation](/glossary/) levels and MVCC interact with schema design decisions
 
 ## Worked Examples
 

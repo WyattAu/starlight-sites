@@ -24,7 +24,7 @@ categories:
 
 ### 1.1 The OSI Reference Model
 
-The **Open Systems Interconnection (OSI)** model defines seven layers of abstraction for network
+The **Open Systems Interconnection (OSI)** model defines seven layers of [abstraction](/glossary/) for network
 Communication:
 
 <div class="table-wrap">
@@ -41,8 +41,8 @@ Communication:
 
 </div>
 
-**Encapsulation.** Each layer adds its own header (and possibly trailer) to the data from the layer
-Above, forming a **protocol data unit (PDU)**:
+**[Encapsulation](/glossary/).** Each layer adds its own header (and possibly trailer) to the data from the layer
+Above, forming a **[protocol](/glossary/) data unit (PDU)**:
 
 \mathrm{Data} \xrightarrow{+\mathrm{th} \mathrm{Segment} \xrightarrow{+\mathrm{nh} \mathrm{Packet} \xrightarrow{+\mathrm{fh}+ft} \mathrm{Frame} \xrightarrow{\mathrm{encode} \mathrm{Bits}}}}
 
@@ -81,7 +81,7 @@ Application layer in TCP/IP.
 | Standardisation       | ISO/IEC                                | IETF (RFCs)                         |
 | Adopted by            | Academic, government                   | The global Internet                 |
 | Protocol independence | Layer-independent protocols            | Protocols tightly coupled           |
-| Service interface     | Precisely defined (SAPs)               | Loosely defined                     |
+| Service [interface](/glossary/)     | Precisely defined (SAPs)               | Loosely defined                     |
 | Release               | 1984                                   | Developed 1970s, formalised 1980s   |
 
 </div>
@@ -97,7 +97,7 @@ Layer 2). The resulting data unit is named according to its layer:
 | ----------- | -------- | -------------------- | ------- | -------------- |
 | Application | Data     | Application-specific | None    | Variable       |
 | Transport   | Segment  | TCP/UDP header       | None    | 20--60 bytes   |
-| Network     | Packet   | IP header            | None    | 20--60 bytes   |
+| Network     | [Packet](/glossary/)   | IP header            | None    | 20--60 bytes   |
 | Data Link   | Frame    | MAC header           | FCS     | 14--18 + 4 B   |
 | Physical    | Bits     | None (encoding)      | None    | N/A            |
 
@@ -121,7 +121,7 @@ To the layer above. This process is the reverse of encapsulation.
 
 **Guided media:** Twisted pair (UTP, STP), coaxial cable, fibre optic.
 
-- **Twisted pair:** Category 5e/6/6a for Ethernet. Bandwidth up to 10 Gbps (Cat 6a, 100 m).
+- **Twisted pair:** Category 5e/6/6a for Ethernet. [Bandwidth](/glossary/) up to 10 Gbps (Cat 6a, 100 m).
 - **Fibre optic:** Single-mode (long distance, laser) and multi-mode (shorter distance, LED).
   Bandwidth up to 100+ Gbps.
 
@@ -335,7 +335,7 @@ corrects 1.
 Codeword positions (1-indexed): $p_1\; p_2\; d_1\; p_3\; d_2\; d_3\; d_4$. Place data bits: position
 3 = 1, position 5 = 0, position 6 = 1, position 7 = 1.
 
-Parity bits cover positions whose binary index has a 1 in the corresponding bit:
+Parity bits cover positions whose binary [index](/glossary/) has a 1 in the corresponding bit:
 
 $p_1$ covers positions with bit 0 set: {1, 3, 5, 7}. $p_2$ covers positions with bit 1 set: {2, 3,
 6, 7}. $p_3$ covers positions with bit 2 set: {4, 5, 6, 7}.
@@ -420,7 +420,7 @@ remainder 0, Confirming no error.
 
 ### 3.3 MAC Protocols
 
-**ALOHA.** Transmit whenever ready; if collision, wait random time and retransmit.
+**ALOHA.** Transmit whenever ready; if [collision](/glossary/), wait random time and retransmit.
 
 - **Pure ALOHA:** Throughput $S = G e^{-2G}$ Maximum at $G = 0.5$:
   $S_{\max} = 1/(2e) \approx 18.4\%$.

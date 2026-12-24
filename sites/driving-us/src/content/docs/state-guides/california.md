@@ -53,7 +53,7 @@ behind-the-wheel test as soon as you feel ready.
 
 ## Renewals and Real ID
 
-California licenses renew every 5 years. The federal **REAL ID**
+California licenses renew every 5 years. The federal **[REAL ID](/glossary/)**
 (upgrade marked with a bear-and-star) requires an office visit with
 proof of identity, Social Security number, and two proofs of
 residency, worth doing well before airport travel deadlines.
@@ -62,10 +62,10 @@ residency, worth doing well before airport travel deadlines.
 
 Based on the official California Driver Handbook:
 
-- Right-of-way at uncontrolled intersections and four-way stops
+- [Right-of-way](/glossary/) at uncontrolled intersections and four-way stops
 - California's "Basic Speed Law": never faster than conditions allow
 - School bus red-light rules and school-zone 25 mph limits
-- Bike lanes and pedestrian right-of-way (heavily tested in CA)
+- Bike lanes and [pedestrian right-of-way](/glossary/) (heavily tested in CA)
 - Blood-alcohol limits: 0.08% adults, 0.01% under 21, 0.04% commercial
 - Carpool-lane rules, turn signals, and parking on hills (curb wheels)
 
@@ -82,7 +82,7 @@ Based on the official California Driver Handbook:
 
 ## Common CA Test Mistakes
 
-- Confusing when passengers must yield to merging traffic on freeways.
+- Confusing when passengers must yield to [merging](/glossary/) traffic on freeways.
 - Misremembering the under-21 BAC limit (0.01%, essentially zero).
 - Missing that bicycles in bike lanes have right-of-way when you turn
   across the lane.
@@ -99,7 +99,7 @@ Based on the official California Driver Handbook:
 | Permit | 15.5 | 46-question test, 38 correct | Three attempts per fee |
 | Practice | 16 | 50 hours, 10 night | Parent-certified log |
 | BTW training | 16 | 6 professional hours | Certificate required for test |
-| Provisional | 16+ | Road test | 11pm-5am curfew, no under-20 passengers |
+| Provisional | 16+ | [Road test](/glossary/) | 11pm-5am curfew, no under-20 passengers |
 | Full license | 17-18 | Restrictions lapse | Clean record holds |
 
 </div>
@@ -118,7 +118,7 @@ Based on the official California Driver Handbook:
 | Passenger limit | No under-20 for 12 months |
 | BAC adult | 0.08% |
 | BAC under 21 | 0.01% |
-| School zone | 25 mph |
+| [School zone](/glossary/) | 25 mph |
 | Vision standard | 20/40 |
 
 </div>

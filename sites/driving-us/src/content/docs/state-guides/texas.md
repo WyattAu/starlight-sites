@@ -45,7 +45,7 @@ the behind-the-wheel driving test. Until 18, Phase 2 restrictions:
 ## Adults 18-24
 
 Texas requires the **6-hour adult driver education course** plus the
-ITD course before the road test for any first-time driver 18-24.
+ITD course before the [road test](/glossary/) for any first-time driver 18-24.
 The 25+ crowd takes only the knowledge and driving tests, though the
 course is still recommended.
 
@@ -62,7 +62,7 @@ course is still recommended.
 
 From the official Texas Driver Handbook:
 
-- Right-of-way: intersections, turn lanes, driveways, emergency
+- [Right-of-way](/glossary/): intersections, turn lanes, driveways, emergency
   vehicles, and funeral processions (a Texas-specific favorite).
 - Speed limits: 70 mph rural interstates, 15 mph school zones,
   night limits on some roads.
@@ -90,7 +90,7 @@ From the official Texas Driver Handbook:
   driveway or parking lot.
 - Forgetting that passing a school bus with red lights flashing is
   illegal on both sides of undivided roads.
-- Assuming turn signals are optional in roundabouts, Texas roundabout
+- Assuming turn signals are optional in roundabouts, Texas [roundabout](/glossary/)
   rules mirror standard yield-to-left practice.
 
 ## TX Fees and Milestones Quick Table
@@ -122,7 +122,7 @@ From the official Texas Driver Handbook:
 | BAC adult | 0.08% |
 | Under-21 | Zero tolerance (DUI) |
 | Rural interstate | 70 mph |
-| School zone | 15 mph when flashing |
+| [School zone](/glossary/) | 15 mph when flashing |
 | Work zones | Fines double with workers |
 
 </div>

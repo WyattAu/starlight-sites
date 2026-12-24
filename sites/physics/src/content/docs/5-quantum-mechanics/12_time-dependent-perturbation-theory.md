@@ -155,7 +155,7 @@ The $3d \to 1s$ transition can proceed via:
 
 - **E2 (electric quadrupole):** $\Delta l = 0, \pm 2$ Rate $\sim \alpha(kR)^2$ times slower than E1
 - **M1 (magnetic dipole):** requires $\Delta l = 0$ Not applicable here
-- **Two-photon decay:** $3d \to 2p \to 1s$ (two successive E1 transitions)
+- **Two-[photon](/glossary/) decay:** $3d \to 2p \to 1s$ (two successive E1 transitions)
 
 The $3d \to 2p$ transition ($\Delta l = -1$) is E1-allowed and dominates, with
 $A_{3d \to 2p} \sim 6.4 \times 10^7$ s$^{-1}$.
@@ -255,7 +255,7 @@ $\Omega^2/(\Omega^2 + \Delta^2) < 1$, and the flopping runs faster, at rate
 $\Omega_R$. For $|\Delta| \gg \Omega$ the motion shrinks to small rapid
 wiggles, the perturbative regime where first order is honest. The resonance
 peak in $\Delta$ has width of order $\Omega$: the stronger the drive, the
-wider the peak (**power broadening**), which is why strongly driven
+wider the peak (**[power](/glossary/) broadening**), which is why strongly driven
 spectroscopy cannot resolve fine detunings.
 
 **A concrete scale.** Drive the sodium D line ($\lambda = 589$ nm,
@@ -376,7 +376,7 @@ condition reads $\dot{w}/w \ll 3\pi^2\hbar/2mw^2$. When it holds, a system
 prepared in level $n$ is still in level $n$ of the wider box: the quantum
 number is frozen while the energy falls as $1/w^2$. Freeze the index
 instead of the state vector and compare with §3.9's sudden expansion, where
-the wave function cannot adjust and its probability is redistributed over
+the [wave function](/glossary/) cannot adjust and its probability is redistributed over
 the new eigenbasis.
 
 A numerical feel for how generous the condition is. For an electron in a
@@ -398,7 +398,7 @@ $$
 J = 2w\,p_n = 2n\pi\hbar = n h .
 $$
 
-The width cancels against the momentum: $J$ is conserved exactly because
+The width cancels against the [momentum](/glossary/): $J$ is conserved exactly because
 $n$ is frozen, and $E_n = J^2/8mw^2$ then follows. This is the quantum
 adiabatic theorem and the classical invariant saying the same thing, which
 is why slow change in either theory preserves the quantised action rather
@@ -485,7 +485,7 @@ The two limits preserve different objects, which is why an instantaneously
 expanded box spreads one eigenfunction over many levels while a slowly
 expanded box spreads it over none. Energy tells the regimes apart as well:
 a sudden expansion leaves $\langle H\rangle$ unchanged because the wall
-never does work on the particle, while the adiabatic expansion lowers the
+never does [work](/glossary/) on the particle, while the adiabatic expansion lowers the
 energy to $E_n(w_f)$, and the difference is exactly the work the slowly
 receding wall extracted. Between them sits the Landau-Zener
 crossing, where the sweep rate competes directly with the minimum gap and
@@ -653,7 +653,7 @@ Mechanics](/2-thermal-physics/thermodynamics-and-statistical-mechanics/).
    writing $\hat{\mathbf{r}}$ in spherical coordinates and using the
    properties of spherical harmonics. Which quantum number is *not* constrained,
    and why?
-3. (Angular momentum.) A photon carries one unit of angular momentum. Show that
+3. ([Angular momentum](/glossary/).) A photon carries one unit of angular momentum. Show that
    this is what makes $\Delta l = \pm 1$ a *conservation* statement rather than
    merely a selection rule, and explain what happens for $\Delta l = \pm 2$.
 4. (Thermal physics.) Einstein's argument: given the $B$ coefficient and the

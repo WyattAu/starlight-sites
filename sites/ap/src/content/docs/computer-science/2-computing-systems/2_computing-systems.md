@@ -408,7 +408,7 @@ Request the kernel to perform privileged operations on their behalf.
 
 ### The Development Life Cycle
 
-1. **Requirements analysis:** Understand what the software should do.
+1. **Requirements [analysis](/glossary/):** Understand what the software should do.
 2. **Design:** Plan the architecture and algorithms.
 3. **Implementation:** Write the code.
 4. **Testing:** Verify correctness and fix bugs.
@@ -614,7 +614,7 @@ $12 / 4 = 3$ pages.
 
 <div class="table-wrap">
 
-| Utility              | Purpose                                     |
+| Utility              | [Purpose](/glossary/)                                     |
 | -------------------- | ------------------------------------------- |
 | Disk defragmenter    | Reorganises data on a HDD for faster access |
 | Disk cleaner         | Removes unnecessary files to free up space  |
@@ -756,7 +756,7 @@ An IDE combines a code editor, compiler/interpreter, debugger, and other tools i
 
 **Examples:** Eclipse, IntelliJ IDEA, Visual Studio Code, PyCharm.
 
-**Features:** Syntax highlighting, auto-completion, error detection, debugging tools, version
+**Features:** [Syntax](/glossary/) highlighting, auto-completion, error detection, debugging tools, version
 Control integration.
 
 ## Additional Practice Questions

@@ -22,12 +22,12 @@ categories:
 ## Stackless Coroutine Frames and Heap Allocation
 
 This section covers coroutines as suspendable functions, the stackless vs stackful design trade-off,
-Coroutine frame layout, heap allocation and elision, `std::coroutine_handle<P>` for manual lifetime
+Coroutine frame layout, [heap](/glossary/) allocation and elision, `std::coroutine_handle<P>` for manual lifetime
 Management, and RAII wrappers for coroutine handles.
 
 ## Coroutines as Suspendable Functions
 
-A **coroutine** is a function that can be suspended and resumed [N4950 §9.5.4]. Unlike ordinary
+A **coroutine** is a [function](/glossary/) that can be suspended and resumed [N4950 §9.5.4]. Unlike ordinary
 Functions, which run to completion before returning to the caller, a coroutine may yield control
 Back to its caller at an arbitrary suspension point and later be resumed from that exact point. The
 C++20 coroutine mechanism is defined in terms of three keywords:
@@ -35,10 +35,10 @@ C++20 coroutine mechanism is defined in terms of three keywords:
 - `co_await`: suspend execution until an awaitable completes [N4950 §9.5.4].
 - `co_yield`: suspend execution while producing a value (syntactic sugar for `co_await` on the
   promise"s `yield_value`).
-- `co_return`: complete the coroutine and return a value.
+- `co_return`: complete the coroutine and [return](/glossary/) a value.
 
-Any function body containing one of these keywords is a **coroutine** [N4950 §9.5.2]. The compiler
-Transforms the coroutine into a state machine at compile time. This transformation is entirely
+Any function body containing one of these keywords is a **coroutine** [N4950 §9.5.2]. The [compiler](/glossary/)
+Transforms the coroutine into a [state](/glossary/) machine at compile time. This transformation is entirely
 Implicit, the programmer never writes the state machine manually.
 
 ```cpp
@@ -107,7 +107,7 @@ Use [N4950 §9.5.2].
 ## Stackless vs Stackful Coroutines
 
 C++ chose **stackless coroutines**, the coroutine frame is a single heap-allocated block, not a
-Separate stack. This is a deliberate design decision with important trade-offs.
+Separate [stack](/glossary/). This is a deliberate design decision with important trade-offs.
 
 <div class="table-wrap">
 
@@ -118,7 +118,7 @@ Separate stack. This is a deliberate design decision with important trade-offs.
 | Allocation                   | Single heap allocation                          | Separate stack allocation                          |
 | Suspend inside callee        | No, only at explicit `co_await` points         | Yes, any function call can be a suspend point     |
 | Implementation cost          | Compiler transforms function into state machine | Context switching (save/restore registers + stack) |
-| Migrating between OS threads | Must resume on same or specified thread         | Can freely migrate (stack is self-contained)       |
+| Migrating between OS threads | Must resume on same or specified [thread](/glossary/)         | Can freely migrate (stack is self-contained)       |
 | Composability                | Requires explicit chaining of coroutines        | composable via call stack                          |
 
 </div>
@@ -202,8 +202,8 @@ Block of memory whose layout is implementation-defined [N4950 §9.5.4]. The gene
 +-----------------------------------------------+
 ```
 
-The frame must be large enough to hold the **promise object**, a copy of **all function
-Parameters**, and **every local variable whose lifetime crosses a suspension point**. Variables that
+The frame must be large enough to hold the **promise [object](/glossary/)**, a copy of **all function
+Parameters**, and **every local [variable](/glossary/) whose lifetime crosses a suspension point**. Variables that
 are dead before or after a suspension point need not be stored in the frame. The compiler performs a
 Liveness analysis to minimize frame size [N4950 §9.5.4].
 
@@ -343,7 +343,7 @@ Allocation occurs. Always profile if allocation overhead is a concern.
 ### Heap Allocation Elision (HALO)
 
 **Heap Allocation Elision Optimization** (HALO) is a compiler optimization that avoids heap
-Allocation when the compiler can prove the coroutine frame does not outlive the scope in which it is
+Allocation when the compiler can prove the coroutine frame does not outlive the [scope](/glossary/) in which it is
 Created. The conditions for HALO are:
 
 1. The coroutine's return type is a prvalue (not bound to a named variable that escapes).
@@ -509,7 +509,7 @@ struct Pooled {
 ## `std::coroutine_handle<P>` for Manual Lifetime Management
 
 `std::coroutine_handle<P>` [N4950 §21.4.4] is a lightweight, copyable, -destructible handle To a
-coroutine frame. It does **not** own the frame, it is a non-owning observer. The programmer is
+coroutine frame. It does **not** own the frame, it is a non-owning [observer](/glossary/). The programmer is
 Responsible for calling `destroy()` when the coroutine is no longer needed.
 
 Key members of `std::coroutine_handle<P>` [N4950 §21.4.4]:
@@ -549,8 +549,8 @@ After `destroy()`. The handle becomes **invalid**, using it is undefined behavio
 `destroy()` is never called and no other mechanism cleans up, the frame leaks.
 
 :::tip
-`std::unique_ptr` with a custom deleter, or a dedicated `coroutine` class) to ensure `destroy()` is
-Called even if an exception propagates.
+`std::unique_ptr` with a custom deleter, or a dedicated `coroutine` [class](/glossary/)) to ensure `destroy()` is
+Called even if an [exception](/glossary/) propagates.
 
 ## Complete Example: Handle Lifecycle Management
 
@@ -668,7 +668,7 @@ Coroutine-to-coroutine chaining prevents unbounded stack growth.
    $C_2$. The compiler generates a tail call from $C_1$'s resume trampoline to $C_2$'s resume
    trampoline. A tail call reuses the current stack frame, so the stack depth is $\mathcal{O}(1)$.
 4. The C++ standard guarantees [N4950 §9.5.4] that when `await_suspend` returns a
-   `coroutine_handle`. The resumption is performed by returning the handle to the language runtime,
+   `coroutine_handle`. The resumption is performed by returning the handle to the language [runtime](/glossary/),
    which then calls `resume()` on it. This is equivalent to a tail call.
 5. Therefore, symmetric transfer bounds stack growth to $\mathcal{O}(1)$.
 
@@ -747,7 +747,7 @@ int main() {
 
 ## Intuition
 
-**A coroutine frame is like a bookmark in a book:** When you read a book and need to stop, you put a bookmark on the page and close the book. When you come back, you open to the bookmark and continue from where you left off. A coroutine frame is that bookmark, it stores the function's state (local variables, the instruction pointer) so it can be suspended and resumed later. Unlike a regular function that has a stack frame (automatically managed), a coroutine frame is heap-allocated and must be explicitly managed.
+**A coroutine frame is like a bookmark in a book:** When you read a book and need to stop, you put a bookmark on the page and close the book. When you come back, you open to the bookmark and [continue](/glossary/) from where you left off. A coroutine frame is that bookmark, it stores the function's state (local variables, the instruction pointer) so it can be suspended and resumed later. Unlike a regular function that has a stack frame (automatically managed), a coroutine frame is heap-allocated and must be explicitly managed.
 
 **Why it matters:** Coroutine frames are the secret sauce that makes coroutines work. They transform a function from "runs to completion" to "can pause and resume." This is what enables generators, async/await, and lazy evaluation, all without blocking the thread. The heap allocation cost is why C++20 coroutines are "stackless", only the coroutine frame is heap-allocated, not the entire call stack.
 

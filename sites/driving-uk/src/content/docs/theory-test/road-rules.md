@@ -57,7 +57,7 @@ tags:
 2. What is the legal minimum tread depth?
    - 1.6mm across the central three-quarters
 
-3. When should you use your hazard lights?
+3. When should you use your [hazard lights](/glossary/)?
    - When stationary and warning of a hazard
    - When driving in a convoy
    - When parking on a single yellow line
@@ -66,7 +66,7 @@ tags:
 
 ### Question 1
 
-What is the speed limit on a single carriageway road?
+What is the [speed limit](/glossary/) on a single carriageway road?
 
 - 30 mph
 - 50 mph

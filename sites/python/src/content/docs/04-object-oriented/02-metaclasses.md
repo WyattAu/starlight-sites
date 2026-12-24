@@ -22,18 +22,18 @@ categories:
 ## How Class Statements Work
 
 The `class` statement in Python is not a declarative construct. It is an executable statement that
-Runs at import time (or at function call time if the class is defined inside a function).
+Runs at import time (or at [function](/glossary/) call time if the [class](/glossary/) is defined inside a function).
 Understanding this is the prerequisite for understanding metaclasses, because the class body is a
 Code block that gets executed, and the result of that execution is handed to a callable -- the
-Metaclass -- which produces the class object.
+[Metaclass](/glossary/) -- which produces the class [object](/glossary/).
 
 The full sequence when Python encounters `class Foo(Base, metaclass=Meta):` is:
 
-1. The class name (`Foo`), base classes (`(Base,)`), and keyword arguments (including `metaclass=`)
+1. The class name (`Foo`), base classes (`(Base,)`), and [keyword arguments](/glossary/) (including `metaclass=`)
    are captured from the class header.
 2. If no `metaclass` keyword is given, the metaclass is determined by looking at the `__class__` of
    the first base class (if any), or defaulting to `type`. This is the metaclass computation rule.
-3. The metaclass"s `__prepare__` method is called with the class name and base classes. It returns a
+3. The metaclass"s `__prepare__` [method](/glossary/) is called with the class name and base classes. It returns a
    namespace mapping (by default, an empty `dict`). This namespace is where all assignments and
    function definitions in the class body will be stored.
 4. The class body is executed as a code block, using the namespace from step 3 as the local
@@ -84,7 +84,7 @@ Overridden. The relationship `isinstance(int, type)` is `True`. The relationship
 `isinstance(type, object)` is `True` because `type` inherits from `object`. This circular
 Relationship between `type` and `object` is the foundation of Python's object model.
 
-`type` has a three-argument form that constructs classes dynamically:
+`type` has a three-[argument](/glossary/) form that constructs classes dynamically:
 
 ```python
 MyClass = type(
@@ -103,7 +103,7 @@ print(type(MyClass))  # <class 'type'>
 ```
 
 The three-argument form is equivalent to what the `class` statement does under the hood. The
-Single-argument form `type(obj)` returns the type of an object, but the three-argument form
+Single-argument form `type(obj)` returns the [type](/glossary/) of an object, but the three-argument form
 `type(name, bases, dict)` creates a new class. These are two completely different operations
 Dispatched on the number of arguments.
 
@@ -122,7 +122,7 @@ exec("x = 10", {}, namespace)
 Foo = type("Foo", (), namespace)
 ```
 
-This is a simplification (the actual process involves `__prepare__` and separate
+This is a simplification (the actual [process](/glossary/) involves `__prepare__` and separate
 `__new__`/`__init__` calls), but it captures the essential mechanism.
 
 ## Custom Metaclasses
@@ -158,7 +158,7 @@ class BadConfig(metaclass=ValidateFields):
     data = [1, 2, 3]  # TypeError at class definition time
 ```
 
-The `mcs` parameter is the metaclass itself (analogous to `cls` in a normal class method). It is
+The `mcs` [parameter](/glossary/) is the metaclass itself (analogous to `cls` in a normal class method). It is
 Conventionally named `mcs` (for "metaclass") but any name works. The name, bases, and namespace are
 the three things that define a class.
 
@@ -407,7 +407,7 @@ any custom metaclass code.
 ### Singleton Pattern
 
 The singleton pattern ensures that only one instance of a class exists. Metaclass-based singletons
-are thread-safe in CPython because `__call__` acquires the GIL for the entire operation, but they
+are [thread](/glossary/)-safe in CPython because `__call__` acquires the GIL for the entire operation, but they
 are not safe against truly concurrent access in free-threaded Python (PEP 703).
 
 ```python
@@ -518,8 +518,8 @@ print(list(User._fields.keys()))
 
 ### Automatic Property Generation
 
-Metaclasses can transform simple attribute declarations into full property objects with validation,
-Type checking, and serialization support.
+Metaclasses can transform simple attribute declarations into full [property](/glossary/) objects with validation,
+[Type checking](/glossary/), and serialization support.
 
 ```python
 class AutoPropertyMeta(type):
@@ -692,7 +692,7 @@ Entirely because they do not introduce a new metaclass into the hierarchy.
 
 <div class="table-wrap">
 
-| Criterion                                  | Metaclass                    | Class Decorator              | Descriptor          | `__init_subclass__`  |
+| Criterion                                  | Metaclass                    | Class [Decorator](/glossary/)              | Descriptor          | `__init_subclass__`  |
 | ------------------------------------------ | ---------------------------- | ---------------------------- | ------------------- | -------------------- |
 | Intercepts namespace before class creation | Yes (`__new__``__prepare__`) | No (class already exists)    | No                  | No                   |
 | Modifies class after creation              | Yes (`__init__`)             | Yes                          | No                  | Yes (runs in parent) |
@@ -781,7 +781,7 @@ If you override `__new__` or `__init__` on a metaclass and forget to call the `s
 Class object will not be properly constructed. The symptoms range from missing base class methods to
 Complete failure to create the class.
 
-**3. Storing mutable state on the metaclass class variable.**
+**3. Storing mutable state on the metaclass [class variable](/glossary/).**
 
 ```python
 class BugMeta(type):
@@ -792,7 +792,7 @@ class BugMeta(type):
         BugMeta.registry.append(cls)
 ```
 
-If `BugMeta.registry` is a list, every class using this metaclass appends to the same list. This is
+If `BugMeta.registry` is a [list](/glossary/), every class using this metaclass appends to the same list. This is
 Often intentional (for a global registry), but can cause unexpected cross-contamination if you
 Expected per-class isolation. Use `cls.registry = []` inside `__init__` to create a per-class list.
 
@@ -821,7 +821,7 @@ class BetterMeta(type):
 
 Metaclass methods are defined on the metaclass, not on the class. A class's `__init__` is inherited
 from its base class (a normal class). A class's metaclass `__init__` is inherited from the
-Metaclass's base class (a metaclass). These are different inheritance chains. If you override a
+Metaclass's base class (a metaclass). These are different [inheritance](/glossary/) chains. If you override a
 Metaclass method in a subclass metaclass, the override applies only to classes using that subclass
 Metaclass, not to all classes using the parent metaclass.
 

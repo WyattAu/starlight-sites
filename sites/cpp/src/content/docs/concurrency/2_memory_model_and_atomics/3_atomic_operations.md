@@ -23,11 +23,11 @@ categories:
 
 This section covers `std::atomic<T>`, `std::atomic_ref<T>`. The full set of atomic operations,
 `std::atomic_flag`. The lock-free/wait-free/obstruction-free progress guarantees, the ABA problem, a
-Lock-free stack implementation, and a spinlock using `std::atomic_flag`.
+Lock-free [stack](/glossary/) implementation, and a spinlock using `std::atomic_flag`.
 
 ## `std::atomic<T>`
 
-`std::atomic<T>` [N4950 §31.7] is a template class that provides atomic access to a value of type
+`std::atomic<T>` [N4950 §31.7] is a template [class](/glossary/) that provides atomic access to a value of type
 `T`. All operations on `std::atomic` are atomic: they are indivisible from the perspective of all
 Threads.
 
@@ -65,7 +65,7 @@ int main() {
 
 ## `std::atomic_ref<T>` (C++20)
 
-`std::atomic_ref<T>` provides atomic access to a non-atomic object through a reference wrapper. This
+`std::atomic_ref<T>` provides atomic access to a non-atomic [object](/glossary/) through a [reference](/glossary/) wrapper. This
 is useful when you need atomic operations on data that was not declared as `std::atomic`:
 
 ```cpp
@@ -313,7 +313,7 @@ low. For Longer critical sections, prefer `std::mutex` which blocks the thread a
 
 ## Memory Order Arguments and Their Semantics
 
-Every atomic operation accepts a `std::memory_order` argument that constrains how the compiler and
+Every atomic operation accepts a `std::memory_order` argument that constrains how the [compiler](/glossary/) and
 CPU may reorder operations around it [N4950 §31.7.2]. The six memory orders form a hierarchy of
 Strength:
 
@@ -470,7 +470,7 @@ fundamentally More efficient than a spinlock for high-contention or long waits.
 
 ## `std::atomic&lt;void*&gt;` and Pointer Atomics
 
-`std::atomic<T*>` supports pointer arithmetic with `fetch_add` and `fetch_sub`Incrementing or
+`std::atomic<T*>` supports [pointer](/glossary/) arithmetic with `fetch_add` and `fetch_sub`Incrementing or
 Decrementing the pointer by `n * sizeof(T)` [N4950 §31.7.2]:
 
 ```cpp
@@ -664,12 +664,12 @@ tag Alongside the pointer, or use hazard pointers.
    atomic would be a race condition (the copy would not be atomic with respect to other threads).
    Use `load()` and `store()` explicitly.
 
-4. **Lock-free does not mean wait-free:** A lock-free algorithm guarantees system-wide progress (at
+4. **Lock-free does not mean wait-free:** A lock-free [algorithm](/glossary/) guarantees system-wide progress (at
    least one thread advances), but individual threads may starve. A spinlock is lock-free but a
    thread waiting for the lock may spin forever under high contention.
 
 5. **`std::atomic_flag` initialization:** Prior to C++20, `std::atomic_flag` had to be initialized
-   with `ATOMIC_FLAG_INIT`. In C++20, it has a default constructor that initializes to clear. The
+   with `ATOMIC_FLAG_INIT`. In C++20, it has a default [constructor](/glossary/) that initializes to clear. The
    `ATOMIC_FLAG_INIT` macro is deprecated in C++20.
 
 6. **False sharing with adjacent atomics:** Two `std::atomic&lt;int&gt;` objects placed next to each
@@ -694,7 +694,7 @@ underlying theory, practical implementation, and key applications.
 
 ## Intuition
 
-Atomic operations are like using a public restroom with an "occupied" sign. When you flip the sign (store), everyone else knows the room is taken. When you check the sign (load), you know if someone is inside. Compare-and-swap is like checking if the sign says "occupied" and flipping it to "occupied" only if it was "vacant" - all in one indivisible operation. Lock-free programming is like having multiple people waiting for the restroom, but they take turns trying instead of forming a queue. The key insight is that atomics provide the building blocks for synchronization without the overhead of mutexes, but they require careful memory ordering to ensure correctness. The ABA problem is like someone leaving the restroom between your check and your entry - the sign looks the same, but the person inside changed.
+Atomic operations are like using a public restroom with an "occupied" sign. When you flip the sign (store), everyone else knows the room is taken. When you check the sign (load), you know if someone is inside. Compare-and-swap is like checking if the sign says "occupied" and flipping it to "occupied" only if it was "vacant" - all in one indivisible operation. Lock-free programming is like having multiple people waiting for the restroom, but they take turns trying instead of forming a [queue](/glossary/). The key insight is that atomics provide the building blocks for synchronization without the overhead of mutexes, but they require careful memory ordering to ensure correctness. The ABA problem is like someone leaving the restroom between your check and your entry - the sign looks the same, but the person inside changed.
 
 ## Cross-References
 

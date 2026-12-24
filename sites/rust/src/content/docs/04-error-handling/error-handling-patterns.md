@@ -43,7 +43,7 @@ fn validate_config(config: &Config) -> Result<(), ValidationError> { ... }
 
 ### Enum-Based Error Types
 
-The most common approach is an enum with a variant for each error category:
+The most common approach is an [enum](/glossary/) with a [variant](/glossary/) for each error category:
 
 ```rust
 use std::fmt;
@@ -121,7 +121,7 @@ fn load_config(path: &str) -> Result<Config, AppError> {
 
 ### `std::error::Error::source()`
 
-The `source()` method enables walking an error chain. Each error can optionally return a reference
+The `source()` [method](/glossary/) enables walking an error chain. Each error can optionally return a reference
 to the underlying error that caused it:
 
 ```rust
@@ -674,7 +674,7 @@ fn handle_request(request: Request) -> Response {
    error. Use `if let Err(e) = result { log::error!("operation failed: {}", e); }`.
 
 4. **Error types that are not `Send + Sync`.** If your error type contains `Rc` or other
-   non-thread-safe types, it cannot be used with `?` in async contexts. Ensure all error fields are
+   non-[thread](/glossary/)-safe types, it cannot be used with `?` in async contexts. Ensure all error fields are
    `Send + Sync`.
 
 5. **Not adding context to errors.** A bare `io::Error` tells you what went wrong but not where or
@@ -906,7 +906,7 @@ impl std::error::Error for MultiError {
 
 ### Error Conversion at Module Boundaries
 
-Convert errors at module boundaries to maintain a clean internal API while providing rich errors at
+Convert errors at [module](/glossary/) boundaries to maintain a clean internal API while providing rich errors at
 the external boundary:
 
 ```rust
@@ -994,10 +994,10 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), borrowing, and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -1008,7 +1008,7 @@ linked above.
 
 ## Intuition
 
-Error handling patterns in Rust are about designing APIs that make failure modes impossible to ignore. The `thiserror` crate turns error enums into proper Display implementations, while `anyhow` gives you a catch-all error type for applications. The `?` operator chains errors like a conveyor belt: each step either passes the value forward or sends the error to the caller. Think of it as a factory quality line: defective parts are routed to the reject bin automatically. The key insight is that error handling is not boilerplate; it is documentation of what can go wrong.
+Error handling patterns in Rust are about designing APIs that make failure modes impossible to ignore. The `thiserror` [crate](/glossary/) turns error enums into proper Display implementations, while `anyhow` gives you a catch-all error type for applications. The `?` operator chains errors like a conveyor belt: each step either passes the value forward or sends the error to the caller. Think of it as a factory quality line: defective parts are routed to the reject bin automatically. The key insight is that error handling is not boilerplate; it is documentation of what can go wrong.
 
 ## Cross-References
 

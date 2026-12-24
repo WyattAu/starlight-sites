@@ -549,7 +549,7 @@ arr[2...4]   # => [2, 3]
 
 ## Duck Typing
 
-Ruby uses duck typing -- "If it walks like a duck and quacks like a duck, then it must be a duck."
+Ruby uses [duck typing](/glossary/) -- "If it walks like a duck and quacks like a duck, then it must be a duck."
 Objects are classified by what they can do (their methods), not by their class hierarchy:
 
 ```ruby
@@ -891,7 +891,7 @@ Integer("abc")     # => ArgumentError
 
 - [Control Flow](/ruby/02-control-flow/control-flow/) uses variable values and type checks in conditional branching and loop constructs.
 - [Methods and Blocks](/ruby/03-methods-blocks/methods-and-blocks/) demonstrates how variables are passed to methods and blocks as parameters.
-- [Ruby Introduction](/ruby/00-intro/ruby-intro/) provides the overview of Ruby's dynamic typing system that governs how these types behave.
+- [Ruby Introduction](/ruby/00-intro/ruby-intro/) provides the overview of Ruby's [dynamic typing](/glossary/) system that governs how these types behave.
 
 ## Common Mistakes
 

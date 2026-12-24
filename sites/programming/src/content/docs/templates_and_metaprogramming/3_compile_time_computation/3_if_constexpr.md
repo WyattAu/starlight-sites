@@ -22,25 +22,25 @@ categories:
 ## Compile-Time Branching and Constexpr Functions
 
 C++ provides multiple mechanisms for compile-time computation: `if constexpr` for type-based
-Dispatch within function bodies, `constexpr` functions that may be evaluated at compile time, and
+Dispatch within [function](/glossary/) bodies, `constexpr` functions that may be evaluated at compile time, and
 `consteval`/`constinit` specifiers that guarantee compile-time evaluation or initialization.
 Together, these tools enable zero-overhead computation that is resolved before the program runs.
 
 ## `if constexpr` --- The Compile-Time Conditional
 
 The `if constexpr` statement [N4950 §8.8.1] is a compile-time conditional that discards the false
-Branch entirely. Unlike a regular `if` statement, which evaluates its condition at runtime and
+Branch entirely. Unlike a regular `if` statement, which evaluates its condition at [runtime](/glossary/) and
 Requires both branches to be well-formed, `if constexpr` evaluates its condition at compile time and
 **does not instantiate the discarded branch**.
 
-The syntax is [N4950 §8.8.1]:
+The [syntax](/glossary/) is [N4950 §8.8.1]:
 
 ```
 if constexpr ( condition ) statement
 if constexpr ( condition ) statement else statement
 ```
 
-The condition must be a **converted constant expression of type `bool`** [N4950 §7.7]. If the
+The condition must be a **converted [constant](/glossary/) expression of type `bool`** [N4950 §7.7]. If the
 Condition is `true`. The discarded statement (if present) is the `else` branch. If the condition is
 `false`. The discarded statement is the `then` branch.
 
@@ -132,13 +132,13 @@ int main() {
 :::caution
 Does not participate in the One Definition Rule (ODR) for the discarded path. However, the
 non-discarded path is still subject to all normal C++ rules. Be careful with side effects in
-`if constexpr` branches --- a discarded branch that would have had a side effect does not execute,
+`if constexpr` branches --- a discarded branch that would have had a [side effect](/glossary/) does not execute,
 But a taken branch with a side effect does execute at runtime.
 :::
 
 ## Type-Safe `to_string` with `if constexpr`
 
-Before `if constexpr`Writing a type-safe string conversion function required either specialization
+Before `if constexpr`Writing a type-safe [string](/glossary/) conversion function required either specialization
 or SFINAE. With `if constexpr`. The implementation is straightforward:
 
 ```cpp
@@ -287,13 +287,13 @@ Output:
 Full/partial template specialization for dispatching based on type properties because it keeps all
 Logic in a single function body, avoids code duplication, and is easier to maintain. Specialization
 is still necessary when different types require fundamentally different function signatures or
-Return types.
+[Return](/glossary/) types.
 :::
 
 ## `constexpr` Functions
 
 A `constexpr` function [N4950 §7.7] is a function that **may** be evaluated at compile time. If all
-of its arguments are constant expressions, the compiler is required to attempt compile-time
+of its arguments are constant expressions, the [compiler](/glossary/) is required to attempt compile-time
 Evaluation. If evaluation fails (e.g., because a runtime-dependent value is encountered), the
 Function is evaluated at runtime instead.
 
@@ -357,7 +357,7 @@ int main() {
 ## `consteval` --- Immediate Functions (C++20)
 
 A `consteval` function (also called an **immediate function**) [N4950 §7.7] **must** be evaluated at
-Compile time. If any argument is not a constant expression, the program is ill-formed. The
+Compile time. If any [argument](/glossary/) is not a constant expression, the program is ill-formed. The
 `consteval` specifier guarantees zero runtime overhead:
 
 $$
@@ -418,7 +418,7 @@ Requirement).
 
 ## `constinit` --- Compile-Time Initialization (C++20)
 
-The `constinit` specifier [N4950 §6.6.3] guarantees that a variable with static or thread storage
+The `constinit` specifier [N4950 §6.6.3] guarantees that a [variable](/glossary/) with static or [thread](/glossary/) storage
 Duration is **zero-initialized at compile time**. It does not make the variable `const` --- the
 Variable can be modified at runtime. `constinit` prevents the **static initialization order fiasco**
 [N4950 §6.6.3.2]:
@@ -553,7 +553,7 @@ HELLO CONSTEXPR WORLD
 
 :::caution
 Allocations must be **transient** --- they must be deallocated before the end of the constant
-Evaluation. The result of a `constexpr` function must not contain heap allocations
+Evaluation. The result of a `constexpr` function must not contain [heap](/glossary/) allocations
 (pointers/references to the heap). This is why `constexpr std::vector<int> v{1, 2, 3};` is valid as
 A local variable in a constexpr context, but you cannot return a heap-allocated vector and use it as
 A template argument. C++23 relaxes this further for non-transient allocations in some contexts.
@@ -628,7 +628,7 @@ key: "key'', value: "value'
 
 **`if constexpr` is like a compile-time switch:** Instead of writing two overloaded functions (one for integral types, one for floating-point types), you write one function with `if constexpr (std::is_integral_v<T>)`. The compiler evaluates the condition at compile time and discards the branch that's not taken, like a switch that's wired into the compiler. The discarded branch doesn't need to compile for all types, only for the types that actually reach it.
 
-**Why it matters:** `if constexpr` replaces SFINAE and template specialization for compile-time branching. Instead of writing separate overloads with `enable_if`, you write a single function with `if constexpr`. This is simpler, more readable, and gives better error messages. It's also the foundation for many modern C++ techniques, including policy-based design and compile-time strategy selection.
+**Why it matters:** `if constexpr` replaces SFINAE and template specialization for compile-time branching. Instead of writing separate overloads with `enable_if`, you write a single function with `if constexpr`. This is simpler, more readable, and gives better error messages. It's also the foundation for many modern C++ techniques, including policy-based design and compile-time [strategy](/glossary/) selection.
 
 **The key insight:** `if constexpr` discards untaken branches at compile time, the discarded branch doesn't need to be valid for all types, only for the types that reach it.
 

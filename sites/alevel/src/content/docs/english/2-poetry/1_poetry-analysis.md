@@ -264,7 +264,7 @@ a deliberate choice with analytical significance.
 
 **Problem:** Explaining what the poem means in your own words rather than analysing how it means.
 
-**Fix:** Replace paraphrase with close reading. Instead of "The poet is saying that she misses her
+**Fix:** Replace paraphrase with [close reading](/glossary/). Instead of "The poet is saying that she misses her
 lover," write "The use of the present tense throughout the poem creates a sense of ongoing loss, as
 though the speaker is trapped in a perpetual present from which the lover is absent."
 

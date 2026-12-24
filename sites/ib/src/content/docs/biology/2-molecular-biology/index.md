@@ -5,7 +5,7 @@ description: "This section covers molecular biology concepts, definitions, and a
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Molecular Biology feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers [core](/glossary/) concepts in biology, from molecular mechanisms to whole-organism physiology. If Molecular Biology feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Molecular Biology
 

@@ -5,7 +5,7 @@ description: "This section covers evolution and biodiversity concepts, definitio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers [core](/glossary/) concepts in biology, from molecular mechanisms to whole-organism physiology. The Biology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Evolution And Biodiversity
 

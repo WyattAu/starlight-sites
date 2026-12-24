@@ -20,7 +20,7 @@ categories:
 
 ## Interface Basics
 
-An interface in Go defines a set of method signatures. A type satisfies an interface by implementing
+An [interface](/glossary/) in Go defines a set of [method](/glossary/) signatures. A type satisfies an interface by implementing
 all of its methods. There is no explicit `implements` declaration -- satisfaction is implicit and
 Structural.
 
@@ -99,11 +99,11 @@ Avoid when:
 
 - You know the concrete type at compile time
 - A parameter accepts a small, known set of types (use a union type or an interface)
-- You are passing `any` through multiple function layers without ever checking the type
+- You are passing `any` through multiple [function](/glossary/) layers without ever checking the type
 
 ## Type Assertions
 
-A type assertion extracts the concrete value from an interface:
+A [type assertion](/glossary/) extracts the concrete value from an interface:
 
 ```go
 var i any = "hello"
@@ -131,7 +131,7 @@ func process(v any) {
 
 ## Type Switches
 
-A type switch performs multiple type assertions in sequence:
+A [type switch](/glossary/) performs multiple type assertions in sequence:
 
 ```go
 func inspect(v any) {
@@ -190,7 +190,7 @@ func main() {
 }
 ```
 
-The rule: if any method of an interface has a pointer receiver, only a pointer to the type (not the
+The rule: if any method of an interface has a [pointer](/glossary/) receiver, only a pointer to the type (not the
 Value itself) satisfies the interface. This is because calling a pointer receiver on a copy of the
 Value would be meaningless -- the method modifies the receiver, but the modification is lost when
 the copy is discarded.
@@ -229,7 +229,7 @@ func process(s Speaker) {
 
 ## Interface Zero Value
 
-The zero value of an interface is `nil`. Calling any method on a nil interface causes a panic:
+The [zero value](/glossary/) of an interface is `nil`. Calling any method on a nil interface causes a panic:
 
 ```go
 var s Speaker
@@ -250,7 +250,7 @@ Go"s standard library defines several pervasive interfaces:
 | `io.Reader`      | `Read(p []byte) (n int, err error)`            | Files, network connections     |
 | `io.Writer`      | `Write(p []byte) (n int, err error)`           | Files, buffers, HTTP responses |
 | `io.Closer`      | `Close() error`                                | Files, connections             |
-| `fmt.Stringer`   | `String() string`                              | Custom string representation   |
+| `fmt.Stringer`   | `String() string`                              | Custom [string](/glossary/) representation   |
 | `error`          | `Error() string`                               | Error values                   |
 | `sort.Interface` | `Len() int``Less(i,j int) bool``Swap(i,j int)` | Sorting                        |
 
@@ -272,7 +272,7 @@ fmt.Println(IPAddr{127, 0, 0, 1}) // 127.0.0.1
 
 **Interfaces are behavioral contracts, not inheritance hierarchies:** In Go, you don't declare that a type implements an interface, it just does. If a duck walks like a duck and quacks like a duck, it satisfies the Duck interface. This structural typing means interfaces emerge logically from concrete types, not from forced inheritance trees.
 
-**Why it matters:** Interfaces enable dependency injection, testability, and polymorphism without complex class hierarchies. The standard library is built on small interfaces (io.Reader, io.Writer) that thousands of types satisfy. Understanding interface satisfaction, pointer receivers, and nil interfaces is essential for writing idiomatic Go.
+**Why it matters:** Interfaces enable dependency injection, testability, and polymorphism without complex class hierarchies. The standard library is built on [small interfaces](/glossary/) (io.Reader, io.Writer) that thousands of types satisfy. Understanding interface satisfaction, pointer receivers, and nil interfaces is essential for writing idiomatic Go.
 
 **The key insight:** An interface value is a (type, value) tuple, even if the value is nil, the interface itself is not nil if it has a type. This is the most common source of nil interface bugs.
 
@@ -315,7 +315,7 @@ implementation, and key applications.
 ## Cross-References
 
 - **[Generics](/intermediate/generics/):** Generic programming as an alternative to interface-based abstraction.
-- **[Error Handling](/intermediate/error-handling/):** Error handling patterns using the error interface.
+- **[Error Handling](/intermediate/error-handling/):** Error handling patterns using the [error interface](/glossary/).
 - **[Practice Interfaces](/practice-interfaces/):** Practice problems covering interface design and implementation.
 
 ## Related in this track

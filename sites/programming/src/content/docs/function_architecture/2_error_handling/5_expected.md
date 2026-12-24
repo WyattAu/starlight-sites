@@ -101,7 +101,7 @@ Has no hidden control flow, and has zero overhead compared to error codes.
 4. `value()` and `error()` are unchecked accessors. They compile to a direct read with no
    branching. Calling `value()` when an error is held is undefined behavior (analogous to
    dereferencing a null pointer).
-5. There is no stack unwinding, no exception object allocation, and no RTTI lookup. The control flow
+5. There is no [stack](/glossary/) unwinding, no [exception](/glossary/) [object](/glossary/) allocation, and no RTTI lookup. The control flow
    is entirely explicit: the programmer checks `has_value()` and branches accordingly.
 6. Therefore: error handling with `std::expected` is deterministic, explicit, and has zero overhead
    compared to error codes.
@@ -120,7 +120,7 @@ $\square$
 | `error()`               | Returns the error; UB if value is held      |
 | `value_or(U)`           | Returns the value, or `U` if error is held  |
 | `operator->``operator*` | Access the contained value                  |
-| `transform(F)`          | Apply `F` to value, return `expected<U, E>` |
+| `transform(F)`          | Apply `F` to value, [return](/glossary/) `expected<U, E>` |
 | `transform_error(F)`    | Apply `F` to error, return `expected<T, G>` |
 | `and_then(F)`           | Monadic bind: `F(T) -> expected<U, E>`      |
 | `or_else(F)`            | Monadic recovery: `F(E) -> expected<T, F>`  |
@@ -234,7 +234,7 @@ Subsequent `and_then` and `transform` calls without executing their callbacks.
 | -------------------- | ------------------------ | -------------------------------- |
 | `has_value()`        | `is_ok()`                | Check for value                  |
 | `!has_value()`       | `is_err()`               | Check for error                  |
-| `value()`            | `unwrap()`               | Access value (UB/panic on error) |
+| `value()`            | `unwrap()`               | Access value (UB/[panic](/glossary/) on error) |
 | `error()`            | `unwrap_err()`           | Access error                     |
 | `value_or(default)`  | `unwrap_or(default)`     | Default on error                 |
 | `and_then(f)`        | `.and_then(f)`           | Monadic bind                     |
@@ -415,10 +415,10 @@ Is the error truly exceptional (should rarely happen)?
 | Normal-path overhead    | ~0 (no branch)                    | 1 branch (check `has_value()`)  | 1 branch + compare             |
 | Error-path overhead     | ~5-20 $\mu$ S (unwind)             | 0 (direct branch)               | 0 (direct return)              |
 | Code clarity            | High (separate happy/error paths) | Medium (explicit checks)        | Low (pervasive error checks)   |
-| Forgetting to handle    | Compiler warns on uncaught        | UB if `value()` called on error | Easy to forget to check return |
+| Forgetting to handle    | [Compiler](/glossary/) warns on uncaught        | UB if `value()` called on error | Easy to forget to check return |
 | Composability           | Implicit (stack unwinding)        | Monadic chains (`and_then`)     | Manual propagation             |
-| Cross-function boundary | Automatic                         | Manual (`and_then` chain)       | Manual (return code check)     |
-| Type safety             | Any type can be thrown            | Typed error `E`                 | Enum/int (weak)                |
+| Cross-[function](/glossary/) boundary | Automatic                         | Manual (`and_then` chain)       | Manual (return code check)     |
+| Type safety             | Any type can be thrown            | Typed error `E`                 | [Enum](/glossary/)/int (weak)                |
 | Binary size             | +5-15% (LSDA tables)              | 0                               | 0                              |
 | Destructor safety       | Must be `noexcept`                | No special requirement          | No special requirement         |
 
@@ -436,7 +436,7 @@ Is the error truly exceptional (should rarely happen)?
 | Expected failure with optional return   | `std::optional<T>`                               |
 | Typed error outcomes (C++23+)           | `std::expected<T, E>`                            |
 | Multiple error types, pre-C++23         | `std::variant<T, E1, E2, ...>`                   |
-| C interface / FFI boundary              | Error codes (`int``enum`)                        |
+| C [interface](/glossary/) / FFI boundary              | Error codes (`int``enum`)                        |
 | Performance-critical hot path           | `noexcept` functions + error codes or `expected` |
 | Destructor cleanup                      | Never throw (see below)                          |
 
@@ -450,7 +450,7 @@ Key guidelines from [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidel
 
 | Guideline | Summary                                                                         |
 | --------- | ------------------------------------------------------------------------------- |
-| **E.1**   | Develop a logical error-handling strategy early.                                |
+| **E.1**   | Develop a logical error-handling [strategy](/glossary/) early.                                |
 | **E.2**   | Throw exceptions to signal exceptional conditions, not for normal control flow. |
 | **E.3**   | Use exceptions for errors in constructors.                                      |
 | **E.5**   | Prefer `noexcept` where feasible.                                               |
@@ -458,7 +458,7 @@ Key guidelines from [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidel
 | **E.14**  | Use `noexcept` move operations.                                                 |
 | **E.16**  | Destructors, deallocation, and `swap` must never fail.                          |
 | **E.25**  | If you can't throw, consider `std::expected` for reporting errors.              |
-| **I.7**   | State preconditions (and prefer `Expects` / `Ensures` contracts).               |
+| **I.7**   | [State](/glossary/) preconditions (and prefer `Expects` / `Ensures` contracts).               |
 
 </div>
 
@@ -808,7 +808,7 @@ int main() {
 
 - **Calling `value()` without checking:** `value()` on an error-holding `expected` is undefined
   behavior. Always check `has_value()` first, or use `value_or()`. The standard deliberately does
-  not throw from `value()` to maintain zero-overhead semantics.
+  not throw from `value()` to maintain zero-overhead [semantics](/glossary/).
 - **Using `std::expected` where `std::optional` suffices:** If the error type is `nullopt` (i.e.,
   the only information is "no value"), use `std::optional<T>` instead. It is simpler and more
   idiomatic.
@@ -824,7 +824,7 @@ int main() {
 - **Constructing `expected` with brace initialization:** When `T` is a non-moveable type,
   `expected<T, E>{}` requires careful construction. Use `std::expected<T, E>(std::in_place, ...)`
   for in-place construction to avoid copy/move requirements.
-- **Using `expected` as a function parameter:** Passing `expected<T, E>` by value copies the value
+- **Using `expected` as a function [parameter](/glossary/):** Passing `expected<T, E>` by value copies the value
   or error. For large `T`Pass by reference or use `std::expected<T*, E>`. For return values, NRVO
   eliminates the copy.
 - **Mixing error handling strategies in a single function:** A function that returns `expected`

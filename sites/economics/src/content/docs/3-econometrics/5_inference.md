@@ -34,7 +34,7 @@ $$
 
 with $s^2 = \hat{u}'\hat{u}/(n-k)$ the unbiased variance estimate (proved on the OLS page).
 
-**Theorem 2.1.** Under strict exogeneity, spherical errors, **and normality**
+**Theorem 2.1.** Under [strict exogeneity](/glossary/), [spherical errors](/glossary/), **and normality**
 ($u_i \overset{iid}{\sim} N(0, \sigma^2)$), $t_j$ follows the $t$ distribution with $n - k$
 degrees of freedom.
 

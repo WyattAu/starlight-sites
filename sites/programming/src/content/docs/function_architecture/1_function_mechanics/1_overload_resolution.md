@@ -21,7 +21,7 @@ categories:
 
 ## Overload Resolution
 
-C++ function resolution is not a simple name match. The compiler performs a multi-phase search
+C++ [function](/glossary/) resolution is not a simple name match. The [compiler](/glossary/) performs a multi-phase search
 through namespaces, ranks candidate functions against a strict hierarchy of conversion ranks, and
 Selects a single best viable function, or rejects the call as ambiguous.
 
@@ -31,10 +31,10 @@ Name lookup determines which set of declarations are considered as candidates fo
 There are three forms of lookup:
 
 1. **Unqualified lookup**: Searches enclosing scopes from innermost to outermost, stopping at the
-   first scope that contains a declaration of the name.
-2. **Qualified lookup**: When a name is prefixed with a namespace or class scope (e.g.,
+   first [scope](/glossary/) that contains a declaration of the name.
+2. **Qualified lookup**: When a name is prefixed with a [namespace](/glossary/) or [class](/glossary/) scope (e.g.,
    `std::sort`), lookup searches only that scope and its inline namespaces.
-3. **Argument-dependent lookup (ADL)**: Also called Koenig lookup. For unqualified function calls,
+3. **[Argument](/glossary/)-dependent lookup (ADL)**: Also called Koenig lookup. For unqualified function calls,
    the namespaces and classes associated with each argument type are additionally searched.
 
 ```cpp
@@ -155,7 +155,7 @@ Resolution in two phases:
 **Phase 1: Build the set of viable functions.** A candidate is viable if:
 
 - It has the right number of parameters (or is variadic).
-- Each argument can be implicitly converted to the corresponding parameter type.
+- Each argument can be implicitly converted to the corresponding [parameter](/glossary/) type.
 - If the function has a trailing parameter pack, it can accept any remaining arguments.
 
 **Phase 2: Select the best viable function.** For each argument position, the compiler ranks the
@@ -216,7 +216,7 @@ Ranking within overload resolution:
 | Lvalue-to-rvalue conversion                     | Standard     | Exact Match  |
 | Qualification conversion (`T` → `const T`)      | Standard     | Exact Match  |
 | Function-to-pointer conversion                  | Standard     | Exact Match  |
-| Null pointer constant → `T*`                    | Standard     | Exact Match  |
+| Null pointer [constant](/glossary/) → `T*`                    | Standard     | Exact Match  |
 | Null pointer constant → `std::nullptr_t`        | Standard     | Exact Match  |
 | Integral promotion (`char` → `int`)             | Promotion    | Promotion    |
 | Floating-point promotion (`float` → `double`)   | Promotion    | Promotion    |
@@ -225,7 +225,7 @@ Ranking within overload resolution:
 | Floating-integral conversion (`int` → `double`) | Conversion   | Conversion   |
 | Pointer conversion (`Derived*` → `Base*`)       | Conversion   | Conversion   |
 | Pointer-to-bool conversion                      | Conversion   | Conversion   |
-| Boolean conversion (`int` → `bool`)             | Conversion   | Conversion   |
+| [Boolean](/glossary/) conversion (`int` → `bool`)             | Conversion   | Conversion   |
 | User-defined converting constructor             | User-Defined | User-Defined |
 | User-defined conversion operator                | User-Defined | User-Defined |
 | Ellipsis conversion                             | Ellipsis     | Ellipsis     |
@@ -723,7 +723,7 @@ int main() {
 }
 ```
 
-The overload resolution rule for `const` member functions: if the object expression is a const
+The overload resolution rule for `const` member functions: if the [object](/glossary/) expression is a const
 Lvalue, only `const` member functions are viable. If the object expression is a non-const lvalue,
 Both `const` and non-`const` members are viable, but the non-`const` version is preferred (exact
 Match vs qualification conversion).
@@ -870,7 +870,7 @@ Dispatch (like Java). In C++, accessibility is a post-resolution check, not a pr
 
 ## Intuition
 
-**Overload resolution is like a dating app for functions:** The compiler takes your function call (your profile) and matches it against all available overloads (potential partners). It ranks them by how well they match, exact matches get top priority, then promotions, then conversions, then ellipsis. If two overloads are equally good, it's an ambiguous error (the compiler can't choose between two equally attractive options). The process is deterministic but complex, understanding the ranking hierarchy is key to predicting which overload gets called.
+**Overload resolution is like a dating app for functions:** The compiler takes your function call (your profile) and matches it against all available overloads (potential partners). It ranks them by how well they match, exact matches get top priority, then promotions, then conversions, then ellipsis. If two overloads are equally good, it's an ambiguous error (the compiler can't choose between two equally attractive options). The [process](/glossary/) is deterministic but complex, understanding the ranking hierarchy is key to predicting which overload gets called.
 
 **Why it matters:** Overload resolution is one of C++'s most complex features. A subtle mismatch in conversion ranks can cause your carefully crafted overload to be silently ignored in favor of another. Understanding the four-step process, name lookup, template argument deduction, overload ranking, and ellipsis fallback, lets you predict which function gets called and why.
 
@@ -900,7 +900,7 @@ Dispatch (like Java). In C++, accessibility is a post-resolution check, not a pr
 - **User-defined conversions are all the same rank.** Even if one converting constructor is "
   better" (e.g., no narrowing), the compiler cannot rank two user-defined conversions against each
   other. The result is ambiguity, not the better conversion winning.
-- **Ellipsis is always the worst.** A variadic function (`void f(...)`) is viable for any argument
+- **Ellipsis is always the worst.** A [variadic function](/glossary/) (`void f(...)`) is viable for any argument
   type, but it always loses to any other viable candidate. Never use `...` for type dispatching.
 
 ## See Also

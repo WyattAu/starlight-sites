@@ -17,7 +17,7 @@ description: "is a Python-based tool for rewriting Git repository history. It is
 
 ## Intuition
 
-Filter-repo is a tool for rewriting Git history that replaces the deprecated and dangerous filter-branch. It works by exporting history through Git's fast-export format, applying transformations via Python callbacks, and reimporting the result. This streaming approach is both fast and memory-efficient because it never loads the full object database. Use cases include removing sensitive files from all commits, restructuring directory layouts, and cleaning up repository history before open-sourcing. The key advantage over filter-branch is safety: it refuses to run on dirty working trees and automatically cleans up refs.
+Filter-repo is a tool for rewriting Git history that replaces the deprecated and dangerous filter-[branch](/glossary/). It works by exporting history through Git's fast-export format, applying transformations via Python callbacks, and reimporting the result. This streaming approach is both fast and memory-efficient because it never loads the full object database. Use cases include removing sensitive files from all commits, restructuring directory layouts, and cleaning up repository history before open-sourcing. The key advantage over filter-branch is safety: it refuses to run on dirty working trees and automatically cleans up refs.
 
 ## What filter-repo Is
 
@@ -30,7 +30,7 @@ Fundamental design flaws of `filter-branch`.
 
 `git filter-branch` suffered from several architectural issues that made it dangerous in practice:
 
-- **Slow**: Rewrote every commit sequentially using shell commands, making it unusably slow on large
+- **Slow**: Rewrote every [commit](/glossary/) sequentially using [shell](/glossary/) commands, making it unusably slow on large
   repositories.
 - **Did not clean up properly**: Left behind `.git/refs/original/` backup refs and failed to expire
   reflogs, meaning rewritten objects persisted and `git gc` would not reclaim disk space.
@@ -38,7 +38,7 @@ Fundamental design flaws of `filter-branch`.
   loss.
 - **State leakage**: Used shell environment variables for inter-process communication, which was
   fragile and could be poisoned by the user"s shell configuration.
-- **No rename detection**: Could not track file renames, so rewriting a file's path would break
+- **No rename detection**: Could not track file renames, so rewriting a file's [path](/glossary/) would break
   history.
 
 `git-filter-repo` fixes all of these. It operates directly on Git's fast-import/fast-export format
@@ -54,7 +54,7 @@ Refuses to run on dirty working trees, and supports rename detection.
 3. Re-importing the modified history using `git fast-import`.
 4. Cleaning up all refs, reflogs, and the original object database.
 
-This pipeline approach means it never needs to read the full object database into memory, it
+This [pipeline](/glossary/) approach means it never needs to read the full object database into memory, it
 Processes objects as a stream, making it both fast and memory-efficient.
 
 ## Installation
@@ -72,7 +72,7 @@ git-filter-repo 2.45.0
 
 ### Standalone Download
 
-If you cannot install via pip (e.g., in a container without Python packaging):
+If you cannot install via pip (e.g., in a [container](/glossary/) without Python packaging):
 
 ```bash
 # Download the standalone script
@@ -363,7 +363,7 @@ WARNING: git-filter-branch has a glut of gotchas generating mangled history
 
 ### Removing Secrets and Credentials from History
 
-This is the most common use case. A secret (API key, password, certificate) was committed to the
+This is the most common use case. A [secret](/glossary/) (API key, password, certificate) was committed to the
 Repository and needs to be removed from all history, not just the current working tree:
 
 ```bash
@@ -470,7 +470,7 @@ $ git filter-repo --subdirectory-filter packages/backend
 # Push to the new backend repository
 ```
 
-Note that each extraction must be done from a fresh clone because `filter-repo` modifies the
+Note that each extraction must be done from a fresh [clone](/glossary/) because `filter-repo` modifies the
 Repository in-place and refuses to run on a repository that has already been filtered (unless you
 Use `--force`).
 
@@ -511,7 +511,7 @@ $ git gc --prune=now --aggressive
 
 ### Force Pushing
 
-After rewriting history, you must force push to the remote because all commit SHAs have changed:
+After rewriting history, you must force [push](/glossary/) to the [remote](/glossary/) because all commit SHAs have changed:
 
 ```bash
 # Force push to overwrite the remote history
@@ -525,7 +525,7 @@ $ git push --force --tags origin
 ```
 
 **Never force push to a shared branch without coordination.** All collaborators must be notified and
-Must re-clone or rebase their local branches.
+Must re-clone or [rebase](/glossary/) their local branches.
 
 ### Notifying Collaborators
 
@@ -543,7 +543,7 @@ $ git rebase origin/main
 ```
 
 The rebase approach is painful for large numbers of commits because every commit will likely
-Conflict (the parent SHAs have all changed, so Git cannot fast-forward). Re-cloning is strongly
+[Conflict](/glossary/) (the parent SHAs have all changed, so Git cannot fast-forward). Re-cloning is strongly
 Recommended.
 
 ### Verifying the Rewrite
@@ -789,7 +789,7 @@ $ git filter-repo --path secret.key --invert-paths
 After rewriting history, any CI/CD pipelines that reference specific commit SHAs will break. Update:
 
 - Pipeline trigger configurations (branch names, tag patterns)
-- Deployment scripts that pin to specific commits
+- [Deployment](/glossary/) scripts that pin to specific commits
 - Release notes that reference commit SHAs
 - Issue tracker links that reference commits
 

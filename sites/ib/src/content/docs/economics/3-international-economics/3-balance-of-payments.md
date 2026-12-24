@@ -392,7 +392,7 @@ Investors demanded much higher yields on Greek bonds because:
 - Greece's debt was far higher (130% vs. 80% of GDP), increasing default risk
 - Greece's deficit was nearly four times larger (15% vs. 4%), indicating unsustainable fiscal
   dynamics
-- Greece had a history of fiscal misreporting (it revised its deficit figures upward in 2009)
+- Greece had a [history](/glossary/) of fiscal misreporting (it revised its deficit figures upward in 2009)
 - Greece's tax collection was weak, with a large informal economy reducing revenue
 - Germany had stronger institutions, a more diversified economy, and greater fiscal credibility
 
@@ -409,7 +409,7 @@ instead.
    a flexible exchange rate regime, drachma depreciation would have restored competitiveness
    gradually; under the euro, the only adjustment mechanisms are internal devaluation (wage cuts,
    price cuts), which are slow and painful
-3. **Capital market integration**: low interest rates encouraged borrowing from core European banks,
+3. **Capital market integration**: low interest rates encouraged borrowing from [core](/glossary/) European banks,
    which accumulated large exposures to Greek sovereign debt
 4. **No lender of last resort**: the ECB was not initially designed to act as a lender of last
    resort for sovereign governments

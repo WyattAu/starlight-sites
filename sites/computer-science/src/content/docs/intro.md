@@ -28,7 +28,7 @@ Welcome to the computer-science notes.
 
 **Why it matters:** Computer science underpins modern life, from the algorithms that power search engines to the protocols that secure your banking. Understanding it gives you the tools to build, debug, and improve the systems that run the world.
 
-**The key insight:** Abstraction is the most powerful tool in computer science, by hiding complexity behind clean interfaces, we can build systems of extraordinary complexity that still work reliably.
+**The key insight:** [Abstraction](/glossary/) is the most powerful tool in computer science, by hiding [complexity](/glossary/) behind clean interfaces, we can build systems of extraordinary complexity that still work reliably.
 
 ## What Is Computer Science?
 
@@ -67,10 +67,10 @@ graphics, computational biology, and cybersecurity.
 
 This site is organised into three major sections:
 
-1. **Algorithms and Data Structures** -- foundational material on algorithm
+1. **Algorithms and Data Structures** -- foundational material on [algorithm](/glossary/)
    design paradigms, complexity analysis, and standard data structures.
 2. **Systems** -- distributed systems, networking, and systems-level topics.
-3. **Theory** -- automata and formal languages, compiler construction, and
+3. **Theory** -- automata and formal languages, [compiler](/glossary/) construction, and
    cryptography.
 
 Each section contains explanatory notes and a set of practice problems. The
@@ -137,10 +137,10 @@ across days (spaced practice) is more effective than cramming.
 | Term | Definition |
 | ------ | ------------ |
 | Algorithm | A finite, well-defined sequence of steps that solves a problem. |
-| Complexity class | A set of problems sharing a resource bound (e.g. time or space). |
-| Abstraction | A mechanism for hiding implementation details behind a clean interface. |
-| Decidability | Whether a Turing machine halts on all inputs for a given problem. |
-| Consistency model | A contract specifying what values a read may return in a distributed store. |
+| [Complexity class](/glossary/) | A set of problems sharing a resource bound (e.g. time or space). |
+| Abstraction | A mechanism for hiding implementation details behind a clean [interface](/glossary/). |
+| Decidability | Whether a [Turing machine](/glossary/) halts on all inputs for a given problem. |
+| [Consistency](/glossary/) model | A contract specifying what values a read may return in a distributed store. |
 | Invariant | A property that holds throughout execution and is maintained by each operation. |
 
 </div>
@@ -154,7 +154,7 @@ across days (spaced practice) is more effective than cramming.
 
 **Confusing complexity classes:** P is problems solvable in polynomial time. NP is problems verifiable in polynomial time. P ⊆ NP but it's unknown if P = NP. Don't assume they're the same.
 
-**Forgetting that recursion has overhead:** Recursive calls use stack space. Very deep recursion can cause stack overflow. Consider iterative alternatives for large inputs.
+**Forgetting that recursion has overhead:** Recursive calls use [stack](/glossary/) space. Very deep recursion can cause stack overflow. Consider iterative alternatives for large inputs.
 
 **Mixing up determinism with randomness:** Deterministic algorithms produce the same output for the same input. Randomised algorithms use random choices. Don't assume all algorithms are deterministic.
 ## See also

@@ -45,7 +45,7 @@ Current electricity deals with the flow of electric charge through conductors. I
 ## Key Concepts
 
 - Ohm's law: $V = IR$ (for ohmic conductors at constant temperature)
-- Resistance: $R = \rho\frac{L}{A}$ where $\rho$ is resistivity, $L$ is length, $A$ is cross-sectional area
+- Resistance: $R = \rho\frac{L}{A}$ where $\rho$ is [resistivity](/glossary/), $L$ is length, $A$ is cross-sectional area
 - Series circuits: $R_{total} = R_1 + R_2 + ...$, current is same through all components
 - Parallel circuits: $\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + ...$, voltage is same across all components
 - Kirchhoff's junction rule: $\sum I_{in} = \sum I_{out}$ (conservation of charge)

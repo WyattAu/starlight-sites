@@ -944,7 +944,7 @@ Geometry with other DSE mathematics topics to test synthesis under exam conditio
 
 ### Showing Working
 
-For coordinate geometry problems in DSE Paper 1:
+For coordinate geometry problems in DSE [Paper](/glossary/) 1:
 
 1. Write the formula before substituting (e.g., distance formula, midpoint formula, gradient
    formula).

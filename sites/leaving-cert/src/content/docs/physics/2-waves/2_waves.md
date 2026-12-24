@@ -23,7 +23,7 @@ categories:
 ## Light and Waves
 
 This topic covers the wave nature of light, sound, reflection, refraction, diffraction,
-Interference, and the electromagnetic spectrum. Waves are a major area of the Leaving Certificate
+Interference, and the [electromagnetic spectrum](/glossary/). [Waves](/glossary/) are a major area of the [Leaving Certificate](/glossary/)
 Physics syllabus.
 
 ## Wave Properties
@@ -48,7 +48,7 @@ light is a transverse wave, not a longitudinal one as Newton had believed.
 | ---------------------- | ------------------------------------------------ |
 | Wavelength ($\lambda$) | Distance between two consecutive points in phase |
 | Frequency ($f$)        | Number of complete oscillations per second (Hz)  |
-| Amplitude ($A$)        | Maximum displacement from equilibrium            |
+| Amplitude ($A$)        | Maximum displacement from [equilibrium](/glossary/)            |
 | Period ($T$)           | Time for one complete oscillation                |
 | Wave speed ($v$)       | Speed at which the wave propagates               |
 
@@ -87,7 +87,7 @@ Proportional for a given wave speed.
 ### Why Reflection Obeys the Law
 
 Huygens" principle: every point on a wavefront acts as a source of secondary wavelets. The envelope
-of these wavelets forms the reflected wavefront. Geometry dictates that the angle of reflection
+of these wavelets forms the reflected wavefront. [Geometry](/glossary/) dictates that the angle of reflection
 Equals the angle of incidence.
 
 ### Snell's Law of Refraction (OL/HL)
@@ -277,7 +277,7 @@ All EM waves travel at $c = 3 \times 10^8\mathrm{ m/s}$ in a vacuum.
 
 ### Why Higher Frequency EM Waves Are More Energetic
 
-The energy of a photon is $E = hf$. Higher frequency means higher energy per photon. This is why
+The [energy](/glossary/) of a photon is $E = hf$. Higher frequency means higher energy per photon. This is why
 Gamma rays (very high frequency) are extremely dangerous: each photon carries enough energy to break
 Chemical bonds and damage DNA. Radio photons have such low energy that they are harmless to
 biological tissue.
@@ -817,4 +817,4 @@ different densities.
 - **[Mechanics](/physics/1-mechanics/mechanics/):** Covers forces, motion, and energy concepts that provide the foundation for understanding wave phenomena.
 - **[Electricity](/physics/3-electricity/electricity/):** Explores electromagnetic induction and AC circuits, connecting to the electromagnetic spectrum covered here.
 - **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers the photoelectric effect and wave-particle duality, extending the wave concepts from this topic.
-- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering waves, optics, and other physics topics.
+- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering waves, [optics](/glossary/), and other physics topics.

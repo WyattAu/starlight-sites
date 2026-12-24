@@ -35,7 +35,7 @@ development on platforms beyond Apple, including Linux and Windows.
 
 - Announced at WWDC 2014 by Chris Lattner
 - Introduced as a modern replacement for Objective-C
-- Key design goals: safety (memory management via ARC), speed (LLVM-based compiler), and
+- Key design goals: safety (memory management via ARC), speed ([LLVM](/glossary/)-based compiler), and
   expressiveness (clean syntax)
 - Interoperable with Objective-C -- existing Cocoa frameworks were accessible
 
@@ -79,7 +79,7 @@ development on platforms beyond Apple, including Linux and Windows.
 - `any` keyword for existential types (Swift 5.6+)
 - `if let` shorthand and `switch` on `if` expressions
 - Typed throws (Swift 5.9+)
-- Macro system (Swift 5.9+)
+- [Macro](/glossary/) system (Swift 5.9+)
 
 ### Swift 6.0 (2024)
 
@@ -96,11 +96,11 @@ development on platforms beyond Apple, including Linux and Windows.
 | Feature           | Swift        | Python      | TypeScript    | Rust        |
 | ----------------- | ------------ | ----------- | ------------- | ----------- |
 | Type system       | Strong, safe | Dynamic     | Gradual       | Strong      |
-| Memory management | ARC          | GC          | GC            | Ownership   |
+| Memory management | ARC          | GC          | GC            | [Ownership](/glossary/)   |
 | Compilation       | Compiled     | Interpreted | Compiled (JS) | Compiled    |
-| Concurrency       | async/await  | async/await | async/await   | async/await |
+| Concurrency       | [async/await](/glossary/)  | async/await | async/await   | async/await |
 | Primary domain    | Apple        | General     | Web           | Systems     |
-| Null safety       | Optionals    | None        | Union/null    | Option      |
+| [Null safety](/glossary/)       | Optionals    | None        | Union/null    | Option      |
 
 </div>
 
@@ -380,7 +380,7 @@ Swift combines the performance of a systems language with the ergonomics of a sc
 - **Protocol-oriented programming** enables flexible abstractions without inheritance
 - **Property wrappers** encapsulate storage logic cleanly
 - **Result builders** create declarative DSLs (used by SwiftUI)
-- **Pattern matching** handles complex data decomposition elegantly
+- **[Pattern matching](/glossary/)** handles complex data decomposition elegantly
 
 ## Key Concepts Overview
 
@@ -513,11 +513,11 @@ to server-side services.
 
 ## Intuition
 
-Swift is Apple's answer to the question: can we have C++ performance with Python-like safety? The language uses Automatic Reference Counting for memory management, catching reference cycles at compile time. Value types (structs) versus reference types (classes) is a core design decision that affects performance and thread safety. Protocol-oriented programming favours composition over inheritance, letting you build flexible abstractions without the fragile base class problem.
+Swift is Apple's answer to the question: can we have C++ performance with Python-like safety? The language uses Automatic [Reference Counting](/glossary/) for memory management, catching reference cycles at compile time. Value types (structs) versus reference types (classes) is a core design decision that affects performance and thread safety. Protocol-oriented programming favours composition over inheritance, letting you build flexible abstractions without the fragile base class problem.
 
 ## Cross-References
 
-- [[swift/01-basics/1_variables-and-types]] - Type inference and optionals
+- [[swift/01-basics/1_variables-and-types]] - [Type inference](/glossary/) and optionals
 - [[swift/03-oop/1_classes-and-structs]] - Value versus reference type semantics
 - [[swift/04-advanced/1_error-handling]] - Error handling with do-catch
 - [[swift/04-advanced/2_concurrency]] - Structured concurrency with async/await

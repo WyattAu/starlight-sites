@@ -152,7 +152,7 @@ def can_partition(nums):
 
 ### Multi-Dimensional Knapsack
 
-When there are multiple constraints (e.g., weight and volume), the DP state has multiple dimensions.
+When there are multiple constraints (e.g., weight and [volume](/glossary/)), the DP state has multiple dimensions.
 
 ```python
 def knapsack_2d(weights, volumes, values, max_weight, max_volume):
@@ -245,7 +245,7 @@ def burst_balloons(nums):
 
 ### Minimum Cost to Merge Stones
 
-Given $n$ piles of stones and an integer $k$ Merge adjacent piles into one pile. Each merge of $k$
+Given $n$ piles of stones and an integer $k$ [Merge](/glossary/) adjacent piles into one pile. Each merge of $k$
 Piles costs the sum of those $k$ piles. Find the minimum total cost, or return -1 if impossible.
 
 ```python

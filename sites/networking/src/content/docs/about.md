@@ -17,7 +17,7 @@ Wyatt's Notes provides thorough study materials for computer networking. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in network engineering and distributed systems. Content follows a structured progression from physical layer concepts through application protocols to network security.
 
-Materials emphasise the layered model that organises networking, connecting each layer to practical protocols and real-world applications. Every concept includes protocol analysis and explains the design decisions that shape modern networks.
+Materials emphasise the layered model that organises networking, connecting each layer to practical protocols and real-world applications. Every concept includes [protocol](/glossary/) analysis and explains the design decisions that shape modern networks.
 
 ### What You'll Find
 
@@ -25,7 +25,7 @@ Materials emphasise the layered model that organises networking, connecting each
 - **Transport protocols** with TCP reliability and UDP performance
 - **Network layer** covering IP addressing, routing, and subnetting
 - **Application protocols** including HTTP, DNS, and DHCP
-- **Network security** with firewalls, encryption, and authentication
+- **Network security** with firewalls, [encryption](/glossary/), and [authentication](/glossary/)
 
 ### Credentials
 

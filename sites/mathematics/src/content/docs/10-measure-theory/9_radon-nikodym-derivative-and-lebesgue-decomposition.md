@@ -35,17 +35,17 @@ $A \in \mathcal{F}$ such that $\mu(A) = 0$ and $\nu(A^c) = 0$.
 
 **Theorem 9.2 (Radon-Nikodym Theorem).** Let $(X, \mathcal{F}, \mu)$ be a $\sigma$-finite measure
 space and $\nu$ a $\sigma$-finite signed measure with $\nu \ll \mu$. Then there exists a unique
-(a.e.) measurable function $f : X \to \mathbb{R}$ such that
+(a.e.) measurable [function](/glossary/) $f : X \to \mathbb{R}$ such that
 
 $$
 \nu(A) = \int_A f\, d\mu \quad \text{for all } A \in \mathcal{F}
 $$
 
-This function $f$ is denoted $d\nu/d\mu$ and called the **Radon-Nikodym derivative** of $\nu$ with
+This function $f$ is denoted $d\nu/d\mu$ and called the **Radon-Nikodym [derivative](/glossary/)** of $\nu$ with
 respect to $\mu$.
 
 *Proof.* The proof maximises a density over the class it must fit into, then
-uses absolute continuity to kill the leftover. Its structure; maximise, then
+uses absolute [continuity](/glossary/) to kill the leftover. Its structure; maximise, then
 show the leftover is both singular and absolutely continuous, hence zero; is
 von Neumann's, and the same shape proves the Lebesgue decomposition below.
 
@@ -57,7 +57,7 @@ $$
 $$
 
 $\mathcal{C}$ is non-empty ($h = 0$) and, $\nu$ being finite, bounded above by
-$\nu(X)$ in integral. Let
+$\nu(X)$ in [integral](/glossary/). Let
 
 $$
 \alpha = \sup_{h \in \mathcal{C}} \int h\,d\mu,
@@ -68,7 +68,7 @@ $f = \sup_n h_n$ (pointwise supremum). *Claim: $f \in \mathcal{C}$ with
 $\int f\,d\mu = \alpha$.* For each $n$, $\max(h_1, \dots, h_n) \in \mathcal{C}$: the set $A$ partitions into the pieces where each $h_k$ attains
 the maximum, and on the piece where $h_k$ attains it,
 $\int \max \le \nu$ follows from $h_k \in \mathcal{C}$. The $f_n$ then
-increase pointwise to $f$, so by monotone convergence
+increase pointwise to $f$, so by monotone [convergence](/glossary/)
 $\int_A f\,d\mu = \lim_n \int_A f_n\,d\mu \leq \nu(A)$; $f \in \mathcal{C}$; and $\int f\,d\mu = \alpha$ by continuity from below.
 
 *Step 2: the leftover measure.* Define
@@ -93,7 +93,7 @@ $$
 $$
 
 and off $P_n$ the insertion only adds where $\nu_0 \le \frac1n\mu$, so the
-inequality $\int \le \nu$ persists on all of $A$. But then
+[inequality](/glossary/) $\int \le \nu$ persists on all of $A$. But then
 
 $$
 \int \left(f + \tfrac{1}{n}\mathbf{1}_{P_n}\right)d\mu
@@ -139,7 +139,7 @@ reason the [Radon–Nikodym property](#96-the-radon-nikodym-property-in-banach-s
 below is a *property of the space* rather than a universal truth.
 
 **Proof sketch.** For the finite case, consider the set of functions $g$ with $\int_A g\, d\mu \leq \nu(A)$
-for all $A$. Let $\alpha = \sup{\int_X g\, d\mu}$ and choose a maximizing sequence $g_n$. The
+for all $A$. Let $\alpha = \sup{\int_X g\, d\mu}$ and choose a maximizing [sequence](/glossary/) $g_n$. The
 pointwise supremum $f = \sup_n g_n$ gives the desired derivative. Extend to $\sigma$-finite case
 by partitioning $X$ into sets of finite measure.
 
@@ -151,7 +151,7 @@ $$
 \frac{d(a\nu_1 + b\nu_2)}{d\mu} = a\frac{d\nu_1}{d\mu} + b\frac{d\nu_2}{d\mu}
 $$
 
-**Proposition 9.4 (Chain Rule).** If $\lambda \ll \nu$ and $\nu \ll \mu$, then $\lambda \ll \mu$ and:
+**Proposition 9.4 ([Chain Rule](/glossary/)).** If $\lambda \ll \nu$ and $\nu \ll \mu$, then $\lambda \ll \mu$ and:
 
 $$
 \frac{d\lambda}{d\mu} = \frac{d\lambda}{d\nu} \cdot \frac{d\nu}{d\mu} \quad \mu\text{-a.e.}
@@ -164,7 +164,7 @@ $$
 $$
 
 **Example 9.1.** If $\nu$ is absolutely continuous with respect to Lebesgue measure $m$ on
-$\mathbb{R}$, then $d\nu/dm$ is the Radon-Nikodym derivative. For a probability distribution with
+$\mathbb{R}$, then $d\nu/dm$ is the Radon-Nikodym derivative. For a [probability](/glossary/) distribution with
 density $p(x)$, we have $\nu(A) = \int_A p(x)\, dx$, so $d\nu/dm = p$.
 
 **Example 9.2.** The Dirac measure $\delta_0$ is not absolutely continuous with respect to Lebesgue
@@ -202,7 +202,7 @@ $\mathbb{E}[X | \mathcal{G}]$ can be defined via the Radon-Nikodym derivative. G
 sub-$\sigma$-algebra $\mathcal{G} \subseteq \mathcal{F}$, define $\nu(G) = \int_G X\, dP$ for
 $G \in \mathcal{G}$. Then $\nu \ll P|_\mathcal{G}$, and $\mathbb{E}[X | \mathcal{G}] = d\nu/d(P|_\mathcal{G})$.
 
-**Application: Differentiation of Measures.** The Radon-Nikodym theorem is essential for the
+**Application: [Differentiation](/glossary/) of Measures.** The Radon-Nikodym theorem is essential for the
 differentiation of measures on $\mathbb{R}^n$. The Lebesgue differentiation theorem states that
 for a locally integrable function $f$:
 
@@ -215,7 +215,7 @@ This is intimately connected with the Radon-Nikodym derivative of the measure $\
 ### 9.6 The Radon-Nikodym Property in Banach Spaces
 
 **Definition.** A Banach space $X$ has the **Radon-Nikodym property** if for every finite measure
-space $(\Omega, \mathcal{F}, \mu)$ and every vector measure $\nu : \mathcal{F} \to X$ that is
+space $(\Omega, \mathcal{F}, \mu)$ and every [vector](/glossary/) measure $\nu : \mathcal{F} \to X$ that is
 absolutely continuous with respect to $\mu$ and has bounded variation, there exists $f \in L^1(\mu, X)$
 such that $\nu(A) = \int_A f\, d\mu$.
 
@@ -250,7 +250,7 @@ $\nu = m + \delta_0$ with $m \ll m$ and $\delta_0 \perp m$. $\blacksquare$
 
 - **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)**: Constructs the Lebesgue measure that serves as the reference measure for the Radon-Nikodym derivative.
 - **[Lebesgue Measurable Sets and Non-Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/)**: Establishes the $\sigma$-algebra of measurable sets needed for the decomposition of measures.
-- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Product measures and integration techniques used in applications of the Radon-Nikodym derivative.
+- **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**: Product measures and [integration](/glossary/) techniques used in applications of the Radon-Nikodym derivative.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -261,7 +261,7 @@ $\nu = m + \delta_0$ with $m \ll m$ and $\delta_0 \perp m$. $\blacksquare$
 
 ## Intuition
 
-The Radon-Nikodym derivative generalises the concept of a density function. If one measure is absolutely continuous with respect to another, meaning it assigns zero to every set that the reference measure does, then the Radon-Nikodym theorem guarantees the existence of a derivative function that converts one measure into the other via integration. This is analogous to the fundamental theorem of calculus: just as differentiation recovers a function from its integral, the Radon-Nikodym derivative recovers the density from a measure. The Lebesgue decomposition theorem shows that any measure can be uniquely split into an absolutely continuous part and a singular part, like decomposing a signal into a smooth component and a spike.
+The Radon-Nikodym derivative generalises the concept of a density function. If one measure is absolutely continuous with respect to another, meaning it assigns zero to every set that the reference measure does, then the Radon-Nikodym theorem guarantees the existence of a derivative function that converts one measure into the other via integration. This is analogous to the [fundamental theorem of calculus](/glossary/): just as differentiation recovers a function from its integral, the Radon-Nikodym derivative recovers the density from a measure. The Lebesgue decomposition theorem shows that any measure can be uniquely split into an absolutely continuous part and a singular part, like decomposing a signal into a smooth component and a spike.
 
 ## Common Mistakes
 

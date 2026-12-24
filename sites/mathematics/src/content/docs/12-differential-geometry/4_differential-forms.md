@@ -28,7 +28,7 @@ functional $\omega_p$ on $T_p M$.
 
 **Examples.**
 
-- A $0$-form is a smooth function $f \in C^\infty(M)$.
+- A $0$-form is a smooth [function](/glossary/) $f \in C^\infty(M)$.
 - A $1$-form is a section of $T^* M$ (a covector field). In local coordinates,
   $\omega = \sum \omega_i\, dx^i$.
 - A $2$-form on $M$ has the local expression $\omega = \sum_{i < j} \omega_{ij}\, dx^i \wedge dx^j$.
@@ -51,13 +51,13 @@ for $v_i \in T_p M$.
 
 ### 4.3 Interior Product and Lie Derivative
 
-**Definition.** The **interior product** (contraction) of a vector field $X$ with a $k$-form $\omega$ is the $(k-1)$-form $\iota_X \omega$ defined by:
+**Definition.** The **interior product** (contraction) of a [vector](/glossary/) field $X$ with a $k$-form $\omega$ is the $(k-1)$-form $\iota_X \omega$ defined by:
 
 $$
 (\iota_X \omega)(v_1, \ldots, v_{k-1}) = \omega(X, v_1, \ldots, v_{k-1})
 $$
 
-**Proposition 4.2 (Cartan's Magic Formula).** The Lie derivative $\mathcal{L}_X$ of a differential form satisfies:
+**Proposition 4.2 (Cartan's Magic Formula).** The Lie [derivative](/glossary/) $\mathcal{L}_X$ of a differential form satisfies:
 
 $$
 \mathcal{L}_X \omega = d(\iota_X \omega) + \iota_X(d\omega)
@@ -99,12 +99,12 @@ $$
 
 **Special Cases:**
 
-- **Fundamental Theorem of Calculus** ($n = 1$): $\int_a^b f'(x)\, dx = f(b) - f(a)$.
+- **[Fundamental Theorem of Calculus](/glossary/)** ($n = 1$): $\int_a^b f'(x)\, dx = f(b) - f(a)$.
 - **Green's Theorem** ($n = 2$):
   $\oint_{\partial D} P\, dx + Q\, dy = \iint_D \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right) dx\, dy$.
 - **Classical Stokes' Theorem** ($n = 3$):
   $\oint_{\partial S} \mathbf{F} \cdot d\mathbf{r} = \iint_S (\nabla \times \mathbf{F}) \cdot d\mathbf{S}$.
-- **Divergence Theorem** ($n = 3$):
+- **[Divergence](/glossary/) Theorem** ($n = 3$):
   $\oint_{\partial V} \mathbf{F} \cdot d\mathbf{S} = \iiint_V (\nabla \cdot \mathbf{F})\, dV$.
 
 ## Proofs
@@ -152,7 +152,7 @@ so the sum equals minus itself and must be zero. $\blacksquare$
 
 The computation says exactly where the identity comes from: $d^2 = 0$ holds
 *because* $d$ builds second derivatives and the wedge product is antisymmetric.
-In the other order; symmetric coefficients, antisymmetric basis; every term
+In the other order; symmetric coefficients, antisymmetric [basis](/glossary/); every term
 cancels its transposed partner. Any putative "boundary of a boundary" argument
 must reduce to this cancellation, and any function $d'$ with symmetric second
 derivatives and an antisymmetric wedge would satisfy it equally, which is why
@@ -173,7 +173,7 @@ d^2(f^*y^{i_r}) \wedge \cdots
 $$
 
 The $d^2$ terms vanish by Proposition 4.3. And
-$d(g \circ f) = f^*(dg)$ by the chain rule, so
+$d(g \circ f) = f^*(dg)$ by the [chain rule](/glossary/), so
 
 $$
 d(f^*\omega) = f^*(dg) \wedge f^*dy^{i_1} \wedge \cdots = f^*(dg \wedge dy^{i_1}
@@ -199,9 +199,9 @@ the half-space $\mathbb{H}^n = {x^n \geq 0}$; the two model cases.
 *The $\mathbb{R}^n$ case, no boundary.* By linearity and the support, reduce to
 a monomial missing one differential. If $\omega$ contains all $n$ of the
 $dx^i$, then $d\omega$ is proportional to $dx^1\wedge\cdots\wedge dx^n$ times
-*derivatives of the compactly supported coefficient*, whose integral over
+*derivatives of the compactly supported coefficient*, whose [integral](/glossary/) over
 $\mathbb{R}^n$ vanishes by Fubini and the fundamental theorem of calculus
-applied one variable at a time; the integral of a pure derivative in $x^i$
+applied one [variable](/glossary/) at a time; the integral of a pure derivative in $x^i$
 over the whole line is zero. So both sides are zero and agree. If $\omega$ is
 missing $dx^i$, write
 $\omega = a(x)\,dx^1 \wedge \cdots \wedge \widehat{dx^i} \wedge \cdots \wedge dx^n$; then
@@ -251,7 +251,7 @@ of unity, which is local by construction.
 
 ## 4.7 Integration of Differential Forms
 
-Integration of an $n$-form over an $n$-dimensional oriented manifold is defined by pulling back to $\mathbb{R}^n$ and integrating in coordinates. If $\omega = f\,dx^1 \wedge \cdots \wedge dx^n$ on a coordinate chart $U$ with parametrisation $\phi : U \to \mathbb{R}^n$:
+[Integration](/glossary/) of an $n$-form over an $n$-dimensional oriented manifold is defined by pulling back to $\mathbb{R}^n$ and integrating in coordinates. If $\omega = f\,dx^1 \wedge \cdots \wedge dx^n$ on a coordinate chart $U$ with parametrisation $\phi : U \to \mathbb{R}^n$:
 
 $$
 \int_U \omega = \int_{\phi(U)} f(x^1, \ldots, x^n)\, dx^1 \cdots dx^n
@@ -311,11 +311,11 @@ The wedge product is anti-commutative: $\alpha \wedge \beta = (-1)^{k\ell} \beta
 The product rule for the exterior derivative is $d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^{\deg(\alpha)} \alpha \wedge d\beta$. The sign factor $(-1)^{\deg(\alpha)}$ is frequently omitted. Forgetting it leads to incorrect computations of $d$ of higher-degree forms.
 
 **Mistake 3: Assuming $d^2 = 0$ means every closed form is exact on any manifold**
-The Poincare lemma guarantees that closed forms are exact only on contractible (or star-shaped) domains. On manifolds with nontrivial topology like $S^1$ or $S^2$, there exist closed forms that are not exact. For example, the angular form $d\theta$ on $S^1$ is closed but not exact.
+The Poincare lemma guarantees that closed forms are exact only on contractible (or star-shaped) domains. On manifolds with nontrivial [topology](/glossary/) like $S^1$ or $S^2$, there exist closed forms that are not exact. For example, the angular form $d\theta$ on $S^1$ is closed but not exact.
 
 ## Intuition
 
-Differential forms are the natural objects to integrate on manifolds. A 0-form is a function, a 1-form is something you integrate along a curve (like work done by a force), a 2-form is something you integrate over a surface (like flux), and a 3-form is something you integrate over a volume. The exterior derivative $d$ increases the degree by one and encodes differentiation: $df$ is the gradient, $d$ of a 1-form is the curl, and $d$ of a 2-form is the divergence. The fundamental identity $d^2 = 0$ unifies the vector calculus identities $\nabla \times \nabla f = 0$ and $\nabla \cdot (\nabla \times \mathbf{F}) = 0$. Stokes' theorem generalises the fundamental theorem of calculus to manifolds.
+Differential forms are the natural objects to integrate on manifolds. A 0-form is a function, a 1-form is something you integrate along a curve (like work done by a force), a 2-form is something you integrate over a surface (like flux), and a 3-form is something you integrate over a volume. The exterior derivative $d$ increases the degree by one and encodes [differentiation](/glossary/): $df$ is the gradient, $d$ of a 1-form is the curl, and $d$ of a 2-form is the divergence. The fundamental identity $d^2 = 0$ unifies the vector calculus identities $\nabla \times \nabla f = 0$ and $\nabla \cdot (\nabla \times \mathbf{F}) = 0$. Stokes' theorem generalises the fundamental theorem of calculus to manifolds.
 
 ### 4.10 Vector Calculus and Differential Forms
 

@@ -223,7 +223,7 @@ $$
 
 ## Intuition
 
-**The -OH group is a double-edged sword:** Think of the hydroxyl group as a magnetic pull on electrons. In alcohols, it pulls electron density toward itself, making the O-H bond polar and the carbon slightly positive. This polarity drives most of alcohol chemistry, nucleophiles attack the carbon, acids efficiently donate the proton, and the oxygen can participate in hydrogen bonding.
+**The -OH group is a double-edged sword:** Think of the hydroxyl group as a magnetic pull on electrons. In alcohols, it pulls electron density toward itself, making the O-H [bond](/glossary/) polar and the carbon slightly positive. This polarity drives most of alcohol chemistry, nucleophiles attack the carbon, acids efficiently donate the proton, and the oxygen can participate in hydrogen bonding.
 
 **Why it matters:** Alcohols are the bridge between simple organic molecules and complex pharmaceuticals. The ability to oxidize, dehydrate, and form ethers makes them essential intermediates in synthesis. Understanding acidity trends helps predict which reactions will work.
 

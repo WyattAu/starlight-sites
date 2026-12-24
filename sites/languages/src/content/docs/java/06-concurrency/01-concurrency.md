@@ -1089,7 +1089,7 @@ carrier thread.
 
 The result: you can create millions of virtual threads, each with its own ~1KB stack that grows on
 demand, and the JVM multiplexes them onto a small number of carrier threads ( equal to the number of
-CPU cores). There is no need for reactive programming, callbacks, or async/await syntax. Blocking is
+CPU cores). There is no need for reactive programming, callbacks, or [async/await](/glossary/) syntax. Blocking is
 cheap.
 
 ### Creating Virtual Threads

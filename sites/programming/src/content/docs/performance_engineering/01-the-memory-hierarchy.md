@@ -53,12 +53,12 @@ memory stalls, the architect's job is to move bytes less often.
 The table's last column is the standard trick: scale each latency up to human
 time and the hierarchy becomes intuitive. If one cycle is one heartbeat, a DRAM
 access is several minutes of waiting -- and a network round-trip is a coffee
-break. Every optimisation in this track is a way to avoid some rung of that
+[break](/glossary/). Every optimisation in this track is a way to avoid some rung of that
 ladder, and every rung avoided is worth 10-100 rungs below it.
 
 Two consequences follow immediately. First, the CPU is not "fast" or "slow" --
 it is fast at compute and slow at waiting, and most real workloads are mostly
-waiting. Second, the hierarchy is why the same algorithm can run 10x faster by
+waiting. Second, the hierarchy is why the same [algorithm](/glossary/) can run 10x faster by
 reordering data without changing a single operation: the operations are the
 same; the cache misses are not.
 
@@ -72,8 +72,8 @@ Reading one `u32` from a cold region costs the same as reading all 16 `u32`s in
 its cache line, because all 16 arrive together. This makes **sequential access
 nearly free** and **pointer-chasing catastrophically expensive**: each hop
 through a pointer lands in a different line, and each line is a fresh miss.
-A linked list traversal is a sequence of guaranteed cache misses; a contiguous
-array scan of the same element count is one miss per 16 elements.
+A [linked list](/glossary/) traversal is a sequence of guaranteed cache misses; a contiguous
+[array](/glossary/) scan of the same element count is one miss per 16 elements.
 
 Design rule: the structure of your data in memory should match the shape of
 your access. Consecutive access to consecutive memory is the contract the
@@ -85,7 +85,7 @@ hardware is optimised to honour.
 still in the cache). **Spatial locality** -- if you used it, you will use its
 neighbours (they came along in the same line). Loops harvest both automatically
 when data is laid out contiguously and processed in order; anything that breaks
-the pattern -- interleaved pointers, random indexing, hashing mid-loop --
+the pattern -- interleaved pointers, random indexing, hashing mid-[loop](/glossary/) --
 pays full price.
 
 ## 4. Sets, associativity, and conflict misses
@@ -103,7 +103,7 @@ only 16 lines' worth of cache. Padding or permuting the stride fixes it.
 
 ## 5. False sharing: two threads, one line
 
-False sharing is the concurrency bug that shows up as a 10x slowdown with no
+False sharing is the [concurrency](/glossary/) bug that shows up as a 10x slowdown with no
 data race. Two threads increment two *different* counters that happen to sit
 in the same cache line. Each increment invalidates the other core's copy of
 the line; the line ping-pongs between the cores through the coherence
@@ -111,7 +111,7 @@ protocol; the counters' arithmetic is trivial but the traffic is a cache miss
 per write.
 
 The fix is to pad each counter to its own cache line (align to 64 bytes) -- or
-better, restructure so each thread owns disjoint data. Rust exposes this as
+better, restructure so each [thread](/glossary/) owns disjoint data. Rust exposes this as
 `#[repr(align(64))]`; C++ as `alignas(64)`. The diagnosis comes from chapter
 2's counters: elevated LLC traffic with tiny working sets is the signature.
 
@@ -143,7 +143,7 @@ each 64-byte line carries 16 bytes of wanted data and 48 bytes of dead weight
 the throughput from the same instructions. Vectorisation compounds it: SIMD
 loads in SoA are contiguous and dense; in AoS they need gathers.
 
-When AoS wins: the workload reads *whole* records (a particle's full state at
+When AoS wins: the workload reads *whole* records (a particle's full [state](/glossary/) at
 once) or the records are small and dense already. When SoA wins: the workload
 processes *one field across many records* -- the hot loop's shape decides the
 layout, which is why the decision belongs after the hot path is measured
@@ -207,7 +207,7 @@ Slot 7: the layout question is "which bytes live together" -- let the fields the
 **4.** Each hop follows a pointer to a node allocated at a different time and address, so successive nodes almost never share a cache line. The array scan reads 16 consecutive elements per line; the list pays a full memory latency per element with nothing else useful arriving.
 **5.** False sharing: both counters occupy one 64-byte line, so every increment invalidates the other core's cached copy and the line ping-pongs through the coherence protocol. The fix is padding each counter to its own line via alignment, or giving each thread disjoint data entirely.
 **6.** A 4,096-byte stride maps to the same set on every access in a 32 KiB 16-way L1, so only 16 lines of that set hold the entire working set -- each access evicts the next. The fix is padding each element past the stride, or restructuring so consecutive accesses land in different sets.
-**7.** SoA: the loop reads two float fields across many particles, so SoA packs 16 wanted floats per line while AoS interleaves them with unused mass and index fields. The arithmetic says SoA runs four times fewer misses, and vectorisation compounds the advantage.
+**7.** SoA: the loop reads two [float](/glossary/) fields across many particles, so SoA packs 16 wanted floats per line while AoS interleaves them with unused mass and index fields. The arithmetic says SoA runs four times fewer misses, and vectorisation compounds the advantage.
 **8.** Every random index walk also misses the TLB -- the page-table walk adds latency on top of the cache miss, and a random working set touches many pages. Huge pages shrink the page-table depth and raise TLB coverage, so large random-access structures keep their translations cached.
 
 The trap is optimising compute before memory: the instinct is to count

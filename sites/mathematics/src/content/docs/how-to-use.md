@@ -101,8 +101,8 @@ the same order:
 
 Skipping to (3) and (4) is how mathematics is usually examined and almost never
 how it is understood. The counterexamples in (6) are the part most notes omit
-and most research depends on: knowing that continuity does not imply
-differentiability is worth less than knowing *Weierstrass' function* and being
+and most research depends on: knowing that [continuity](/glossary/) does not imply
+differentiability is worth less than knowing *Weierstrass' [function](/glossary/)* and being
 able to say what it does.
 
 ## 6. The rigour ladder

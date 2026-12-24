@@ -17,7 +17,7 @@ description: "As repositories grow into monorepos containing hundreds of thousan
 
 ## Intuition
 
-Sparse checkout and partial clone solve the problem of working with massive repositories without downloading everything. Sparse checkout controls which directories appear in your working tree, letting you focus on just the parts you need. Partial clone defers downloading objects until they are actually required, reducing initial clone time and bandwidth. Together they enable developers to work efficiently on monorepos with millions of files by downloading only what matters for their current task. The cone mode introduced in Git 2.37 makes sparse checkout significantly faster by using directory-based matching instead of evaluating every pattern.
+Sparse checkout and partial [clone](/glossary/) solve the problem of working with massive repositories without downloading everything. Sparse checkout controls which directories appear in your working tree, letting you focus on just the parts you need. Partial clone defers downloading objects until they are actually required, reducing initial clone time and bandwidth. Together they enable developers to work efficiently on monorepos with millions of files by downloading only what matters for their current task. The cone mode introduced in Git 2.37 makes sparse checkout significantly faster by using directory-based matching instead of evaluating every pattern.
 
 ## The Problem
 
@@ -27,7 +27,7 @@ Clone becomes prohibitive. The problem manifests in three dimensions: **time**, 
 
 <div class="table-wrap">
 
-| Repository                 | Size (Full Clone) | Files | Build Time (Full Clone)             |
+| Repository                 | Size (Full Clone) | Files | [Build](/glossary/) Time (Full Clone)             |
 | -------------------------- | ----------------- | ----- | ----------------------------------- |
 | Android (AOSP)             | 300+ GB           | 5M+   | N/A (not practical for individuals) |
 | Chromium                   | 40+ GB            | 400K+ | 30+ min                             |
@@ -120,7 +120,7 @@ Specific directories are included.
 ### Non-Cone Mode (Legacy)
 
 Non-cone mode accepts arbitrary gitignore-style patterns. It is slower because Git must evaluate
-every file path against every pattern on every checkout operation. It is retained for backward
+every file [path](/glossary/) against every pattern on every checkout operation. It is retained for backward
 Compatibility but should not be used for new projects.
 
 ```bash
@@ -152,7 +152,7 @@ $ git sparse-checkout disable
 
 ### Sparse Checkout and Branch Switching
 
-Sparse checkout is per-repository, not per-branch. When you switch branches, the same sparse
+Sparse checkout is per-repository, not per-[branch](/glossary/). When you switch branches, the same sparse
 Checkout rules apply. If a branch has files only in excluded directories, the working tree will
 Appear empty (but the branch switch succeeds silently).
 
@@ -206,7 +206,7 @@ remote: Compressing objects: 100% (5000/5000), done.
 Receiving objects: 100% (3000/3000), done.  # Much smaller!
 ```
 
-The initial download includes all commit objects and tree objects (directory structures) but no file
+The initial download includes all [commit](/glossary/) objects and tree objects (directory structures) but no file
 Content. When you run `git log`, `git diff`, `git status` or `git show`Git transparently fetches The
 blobs it needs:
 
@@ -256,7 +256,7 @@ When you create a partial clone, Git writes the filter configuration to `.git/co
     ...
 ```
 
-The `extensions.partialClone = origin` line tells Git that the `origin` remote supports lazy
+The `extensions.partialClone = origin` line tells Git that the `origin` [remote](/glossary/) supports lazy
 Fetching. When Git encounters a missing object, it checks whether a promisor remote exists, and if
 so, fetches the object from that remote.
 
@@ -287,7 +287,7 @@ These two features solve different problems and can be used independently or tog
 | What is downloaded      | All objects (commits, trees, blobs) | Only specified objects (e.g., no blobs)        |
 | What is checked out     | Only specified directories          | Everything (or combined with sparse checkout)  |
 | Disk usage              | Lower working tree size             | Lower `.git` object store size                 |
-| Network usage           | Full download                       | Partial download (fetch on demand)             |
+| [Network](/glossary/) usage           | Full download                       | Partial download (fetch on demand)             |
 | Requires server support | No (client-side only)               | Yes (Git protocol v2)                          |
 | Offline behavior        | Full (all objects are local)        | Limited (missing objects cause fetch failures) |
 
@@ -482,8 +482,8 @@ So a shallow clone saves history but downloads all file content. A partial clone
 | Commit history available  | No (only tip)                                       | Yes (all commits)                    |
 | File contents available   | Yes (all files at tip)                              | On demand (fetched when accessed)    |
 | Can be deepened           | Yes (`git fetch --unshallow`)                       | Yes (objects fetched on demand)      |
-| Can create branches       | Limited (cannot rebase onto history you don't have) | Yes (full history available)         |
-| Can contribute (push PRs) | Limited                                             | Yes                                  |
+| Can create branches       | Limited (cannot [rebase](/glossary/) onto history you don't have) | Yes (full history available)         |
+| Can contribute ([push](/glossary/) PRs) | Limited                                             | Yes                                  |
 | Git log across history    | No                                                  | Yes                                  |
 | Git bisect                | No (not enough history)                             | Yes                                  |
 | Server requirements       | None (works with any Git server)                    | Protocol v2                          |
@@ -574,7 +574,7 @@ $ git fetch --filter=blob:none origin
 ## CI/CD Use Cases
 
 Sparse checkout and partial clone are particularly valuable in CI/CD, where clone speed directly
-Affects pipeline duration.
+Affects [pipeline](/glossary/) duration.
 
 ### Faster CI Checkouts
 

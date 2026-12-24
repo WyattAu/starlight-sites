@@ -22,7 +22,7 @@ categories:
 
 ### The Actor Model
 
-Elixir's concurrency is built on the **actor model**, where concurrent computation is performed by
+Elixir's concurrency is built on the **[actor model](/glossary/)**, where concurrent computation is performed by
 lightweight, isolated processes that communicate through asynchronous message passing. Each process
 has its own heap, stack, and mailbox. There is no shared memory and no locks.
 
@@ -876,7 +876,7 @@ framework:
 - The `:one_for_all` strategy restarts all children when one crashes
 - The `:rest_for_one` strategy restarts the crashed child and all subsequent children
 - DynamicSupervisor handles dynamically spawned children
-- Tasks provide async/await patterns for concurrent computations
+- Tasks provide [async/await](/glossary/) patterns for concurrent computations
 - Agents simplify state management for shared state
 - The "let it crash" philosophy relies on supervision trees for fault tolerance
 

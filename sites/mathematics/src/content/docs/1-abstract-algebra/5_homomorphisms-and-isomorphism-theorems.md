@@ -19,7 +19,7 @@ description: "Study notes for Homomorphisms and Isomorphism Theorems with worked
 
 ### 5.1 Group Homomorphisms
 
-A **homomorphism** $\phi : G \to H$ is a function satisfying $\phi(ab) = \phi(a)\phi(b)$ for all
+A **homomorphism** $\phi : G \to H$ is a [function](/glossary/) satisfying $\phi(ab) = \phi(a)\phi(b)$ for all
 $a, b \in G$.
 
 **Proposition 5.1.** If $\phi : G \to H$ is a homomorphism, then:
@@ -115,7 +115,7 @@ $G$ And its image is ${e_H}$.
 Homomorphism with kernel $A_n$. By the first isomorphism theorem,
 $S_n / A_n \cong \mathbb{Z}/2\mathbb{Z}$.
 
-**Example 5.8 (Determinant Homomorphism).** The determinant
+**Example 5.8 ([Determinant](/glossary/) Homomorphism).** The determinant
 $\det : GL_n(\mathbb{R}) \to \mathbb{R}^*$ Is a surjective group homomorphism with kernel
 $SL_n(\mathbb{R})$. By the first isomorphism theorem,
 $GL_n(\mathbb{R}) / SL_n(\mathbb{R}) \cong \mathbb{R}^*$.

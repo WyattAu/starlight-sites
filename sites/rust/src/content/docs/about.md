@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Rust
 
-Wyatt's Notes provides thorough study materials for Rust programming. These notes cover ownership and borrowing, the type system, async programming, and systems-level development, building the skills needed for memory-safe, high-performance software.
+Wyatt's Notes provides thorough study materials for Rust programming. These notes cover [ownership](/glossary/) and borrowing, the type system, async programming, and systems-level development, building the skills needed for memory-safe, high-performance software.
 
 ### Why Trust These Resources?
 
@@ -23,9 +23,9 @@ Materials emphasise the ownership system, lifetimes, and the zero-cost abstracti
 
 - **Ownership and borrowing** covering Rust's core memory safety model
 - **Type system** with traits, generics, and associated types
-- **Concurrency** with ownership-based thread safety
+- **Concurrency** with ownership-based [thread](/glossary/) safety
 - **Async programming** with futures, async/await, and runtimes
-- **Systems programming** including unsafe Rust and FFI
+- **Systems programming** including [unsafe Rust](/glossary/) and FFI
 
 ### Credentials
 

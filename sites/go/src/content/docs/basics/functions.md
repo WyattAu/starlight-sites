@@ -55,7 +55,7 @@ fmt.Println(result)
 
 ## Named Return Values
 
-Go supports named return values. They act as variables declared at the top of the function:
+Go supports named return values. They act as variables declared at the top of the [function](/glossary/):
 
 ```go
 func split(sum int) (x, y int) {
@@ -110,7 +110,7 @@ fmt.Println(sum(1, 2, 3))     // 6
 fmt.Println(sum(1, 2, 3, 4))  // 10
 ```
 
-Inside the function, `nums` is a slice of type `[]int`.
+Inside the function, `nums` is a [slice](/glossary/) of type `[]int`.
 
 ### Passing a Slice to a Variadic Function
 
@@ -156,7 +156,7 @@ fmt.Println(fn1 == fn2) // false -- different function literals
 
 ## Closures
 
-A closure is a function value that references variables from its enclosing scope. The closure
+A [closure](/glossary/) is a function value that references variables from its enclosing scope. The closure
 Captures the variables by reference, not by value:
 
 ```go
@@ -237,9 +237,9 @@ func (r *Rectangle) Scale(factor float64) {
 ### Value vs Pointer Receivers
 
 - **Value receiver** (`r Rectangle`): operates on a copy. Cannot modify the original. Suitable when
-  the method does not mutate the receiver and the receiver is small (to avoid copying cost).
+  the [method](/glossary/) does not mutate the receiver and the receiver is small (to avoid copying cost).
 
-- **Pointer receiver** (`r *Rectangle`): operates on the original. Can modify it. Required when the
+- **[Pointer](/glossary/) receiver** (`r *Rectangle`): operates on the original. Can modify it. Required when the
   method mutates the receiver or the receiver is large (avoids copying).
 
 Go automatically handles the conversion between `T` and `*T` when calling methods:
@@ -255,7 +255,7 @@ fmt.Println(p.Area()) // OK -- auto-dereferences
 ### Method Sets
 
 The method set of a type `T` contains all value receiver methods. The method set of `*T` contains
-all methods (value and pointer receiver). This matters for interface satisfaction -- if an interface
+all methods (value and pointer receiver). This matters for [interface](/glossary/) satisfaction -- if an interface
 Requires a method with a pointer receiver, only `*T` satisfies it, not `T`.
 
 ## Anonymous Functions
@@ -309,7 +309,7 @@ Key rules:
    value), not the local.
 
 2. **Pointer receivers on non-addressable values.** You cannot call a pointer receiver method on a
-   non-addressable value (e.g., a struct returned by a function call):
+   non-addressable value (e.g., a [struct](/glossary/) returned by a function call):
 
    ```go
    Rectangle{3, 4}.Scale(2) // compile error: cannot call pointer method on non-addressable value
@@ -318,7 +318,7 @@ Key rules:
 3. **Closure capture in loops.** All closures in a loop share the same loop variable. Use the
    `i := i` pattern or pass as an argument.
 
-4. **Defer in loops.** `defer` in a for-loop defers every call until the function returns. For
+4. **[Defer](/glossary/) in loops.** `defer` in a for-loop defers every call until the function returns. For
    resource cleanup in loops, call cleanup directly or wrap in an immediately-invoked function.
 
 5. **Variadic with no arguments.** A variadic parameter is never `nil` when called with at least one

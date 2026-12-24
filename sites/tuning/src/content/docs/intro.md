@@ -17,7 +17,7 @@ description: "Hardware tuning reference covering undervolting, overclocking, mem
 
 ## Abstract
 
-Hardware tuning reference covering undervolting, overclocking, memory tuning, stress testing
+Hardware tuning reference covering [undervolting](/glossary/), [overclocking](/glossary/), memory tuning, stress testing
 Methodology, and platform-specific considerations for Intel, AMD, and Apple Silicon.
 
 ## What Is Hardware Tuning
@@ -49,7 +49,7 @@ Headroom, then use that headroom to sustain higher boost clocks for longer durat
 ### Performance
 
 Modern silicon is binned conservatively. A chip rated for 5.0 GHz may be capable of 5.2 GHz, or the
-Same 5.0 GHz at 50 mV less. The silicon lottery means two identical SKUs can behave differently.
+Same 5.0 GHz at 50 mV less. The [silicon lottery](/glossary/) means two identical SKUs can behave differently.
 Tuning lets you reclaim the margin the manufacturer left for worst-case scenarios and batch
 Variance.
 
@@ -95,7 +95,7 @@ Zero risk of data corruption during instability. Always save your work before st
 ### Monitoring
 
 - **HWiNFO64**, The gold standard for hardware monitoring on Windows. Reports per-core
-  temperatures, package power, VID, Vcore, DRAM voltage, fan speeds, and WHEA errors. Use the
+  temperatures, package power, VID, [Vcore](/glossary/), DRAM voltage, fan speeds, and [WHEA errors](/glossary/). Use the
   "Sensors Only" mode and enable logging during stress tests. This tool is essential and should be
   running whenever you are tuning.
 
@@ -121,7 +121,7 @@ Zero risk of data corruption during instability. Always save your work before st
 
 ### CPU Tuning (AMD)
 
-- **AMD Ryzen Master**, Official AMD tuning utility. Supports Curve Optimizer (per-core or all-core
+- **AMD Ryzen Master**, Official AMD tuning utility. Supports [Curve Optimizer](/glossary/) (per-core or all-core
   undervolting), PPT/TDC/EDC limit adjustment, memory timing changes, and manual frequency control.
   Changes can be saved as profiles that persist across reboots.
 
@@ -132,14 +132,14 @@ Zero risk of data corruption during instability. Always save your work before st
 
 - **MSI Afterburner**, Universal GPU overclocking and undervolting tool. Works with NVIDIA and AMD
   GPUs regardless of board partner. Supports voltage/frequency curve editing, custom fan curves,
-  power limit adjustments, and monitoring OSD.
+  [power limit](/glossary/) adjustments, and monitoring OSD.
 
 - **NVIDIA Profile Inspector**, Deep-dive tool for NVIDIA GPU settings that are not exposed in the
   control panel, including power management modes and clock offset persistence.
 
 ### Stress Testing
 
-- **Prime95**, The standard for CPU stability testing. The Small FFTs test generates maximum heat
+- **Prime95**, The standard for CPU [stability testing](/glossary/). The Small FFTs test generates maximum heat
   and is ideal for thermal testing. Blend test stresses both CPU and memory. Run for at least 1–2
   hours; overnight for production systems.
 
@@ -149,7 +149,7 @@ Zero risk of data corruption during instability. Always save your work before st
 - **Cinebench R23 / Cinebench 2024**, Quick benchmark for smoke testing. Run multi-core after any
   voltage change. If it crashes, you need more voltage.
 
-- **y-cruncher**, Compute-intensive stress test that exercises the CPU differently from Prime95.
+- **[y-cruncher](/glossary/)**, Compute-intensive stress test that exercises the CPU differently from Prime95.
   The "VST" (Variable Size Transform) test is recommended for stability verification. Run for at
   least 15–30 minutes.
 
@@ -170,7 +170,7 @@ Zero risk of data corruption during instability. Always save your work before st
 3. **Change one variable at a time.** If you adjust voltage and frequency simultaneously and the
    system becomes unstable, you will not know which change caused the problem.
 
-4. **Monitor temperatures constantly.** Modern CPUs begin thermal throttling around 95–100 °C.
+4. **Monitor temperatures constantly.** Modern CPUs begin [thermal throttling](/glossary/) around 95–100 °C.
    Sustained operation above 90 °C is not recommended for longevity. AMD's junction temperature
    limit (Tjmax) is 95 °C; Intel's is 100 °C.
 
@@ -212,7 +212,7 @@ Zero risk of data corruption during instability. Always save your work before st
   will not fix this, it will make it worse. Diagnose and fix the underlying issue first.
 
 - **You are not comfortable with BIOS settings.** If you do not understand what Load-Line
-  Calibration, Vdroop, or PPT limits are, read the documentation for your specific platform before
+  Calibration, [Vdroop](/glossary/), or PPT limits are, read the documentation for your specific platform before
   making changes. Incorrect settings can cause data corruption even if the system appears to boot
   normally.
 
@@ -250,7 +250,7 @@ is handled entirely by the OS and firmware. You cannot undervolt or overclock Ap
   when the load suddenly decreases. Without Vdroop, a rapid drop in CPU load could cause the voltage
   to overshoot and damage the silicon.
 
-- **LLC (Load-Line Calibration)**, A BIOS setting that counteracts Vdroop. Higher LLC levels
+- **[LLC (Load-Line Calibration)](/glossary/)**, A BIOS setting that counteracts Vdroop. Higher LLC levels
   deliver voltage closer to the VID under load, but increase the risk of voltage overshoot on load
   transitions. Level 4 or 5 (on a 1–7 scale) is recommended for overclocking.
 
@@ -277,7 +277,7 @@ is handled entirely by the OS and firmware. You cannot undervolt or overclock Ap
 
 PC tuning is like tuning a musical instrument. Each component must work in harmony with the others. If the CPU is overclocked too aggressively while the cooling is inadequate, the system is like a violin with strings too tight: it might sound louder, but it will eventually break. Finding the right balance between performance and stability is the art of tuning.
 
-Benchmarking is like taking a fitness test. Before you start training, you need to know your baseline. Running a benchmark before and after a change tells you whether the change helped or hurt. Without measurement, you are guessing; with measurement, you are informed.
+Benchmarking is like taking a fitness test. Before you start [training](/glossary/), you need to know your baseline. Running a benchmark before and after a change tells you whether the change helped or hurt. Without measurement, you are guessing; with measurement, you are informed.
 
 ## Summary
 

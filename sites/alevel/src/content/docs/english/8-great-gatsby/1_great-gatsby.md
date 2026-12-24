@@ -108,7 +108,7 @@ Myrtle Wilson's attempt to cross class boundaries through her affair with Tom en
 
 ## Assessment Notes
 
-- **AO1 (20%)**: Demonstrate knowledge of form, structure, and language. Use precise terminology (unreliable narrator, symbolism, motif, foreshadowing).
+- **AO1 (20%)**: Demonstrate knowledge of form, structure, and language. Use precise terminology ([unreliable narrator](/glossary/), symbolism, motif, foreshadowing).
 - **AO2 (20%)**: Analyse how meanings are shaped. Focus on how Fitzgerald's narrative choices create ambiguity and irony.
 - **AO3 (20%)**: Contextualise the novel within 1920s America, Prohibition, and post-war disillusionment.
 - **AO4 (20%)**: Connect to other texts studied, particularly those exploring class, ambition, or the American Dream.

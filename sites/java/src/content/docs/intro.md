@@ -17,11 +17,11 @@ description: 'Java Introduction to Java notes covering key definitions, core con
 
 ## Intuition
 
-**Java's "write once, run anywhere" uses the JVM as abstraction:** Java compiles to bytecode that runs on the Java Virtual Machine, separating code from platform specifics. This portability, combined with strong typing and a massive ecosystem, made Java the backbone of enterprise computing.
+**Java's "write once, run anywhere" uses the JVM as [abstraction](/glossary/):** Java compiles to [bytecode](/glossary/) that runs on the Java Virtual Machine, separating code from platform specifics. This portability, combined with strong typing and a massive ecosystem, made Java the backbone of enterprise computing.
 
 **Why it matters:** Java powers millions of enterprise applications, Android apps, and big data platforms. Its tooling and libraries are unmatched in scope.
 
-**The key insight:** Java's garbage collector manages memory automatically, understanding object lifecycle is key to writing efficient, leak-free code.
+**The key insight:** Java's garbage collector manages memory automatically, understanding [object](/glossary/) lifecycle is key to writing efficient, leak-free code.
 
 ## Abstract
 
@@ -32,12 +32,12 @@ specific course, please refer to the IB Computer Science notes on this site for 
 
 ### Core Language
 
-- **Syntax and semantics**, primitive types, operators, control flow, arrays
-- **Object-oriented programming**, classes, objects, inheritance, polymorphism, interfaces,
+- **Syntax and semantics**, [primitive types](/glossary/), operators, control flow, arrays
+- **Object-oriented programming**, classes, objects, [inheritance](/glossary/), [polymorphism](/glossary/), interfaces,
   abstract classes
-- **Exception handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
+- **[Exception](/glossary/) handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
   exceptions
-- **Generics**, type parameters, bounded types, wildcards, type erasure
+- **Generics**, type parameters, bounded types, [wildcards](/glossary/), type erasure
 
 ### Standard Library
 

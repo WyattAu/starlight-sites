@@ -21,7 +21,7 @@ Concurrency is not parallelism. Concurrency is about _dealing with_ many things 
 is about _doing_ many things at once. A single-core processor running an event loop is concurrent
 but not parallel. A GPU running thousands of identical matrix multiplications is parallel but may
 not be concurrent in any meaningful sense. Java has supported concurrency since JDK 1.0 via the
-`Thread` class, and the platform has accumulated nearly three decades of concurrency primitives,
+`Thread` [class](/glossary/), and the platform has accumulated nearly three decades of concurrency primitives,
 each added to address the failure modes of its predecessors.
 
 The fundamental difficulty of concurrent programming is that the number of possible interleavings of
@@ -34,7 +34,7 @@ The Java Memory Model (JMM), introduced in JSR-133 (JDK 5), exists precisely to 
 
 ### Why the Memory Model Matters
 
-On modern hardware, a write to a variable by one thread is not instantly visible to all other
+On modern hardware, a write to a variable by one [thread](/glossary/) is not instantly visible to all other
 threads. Each CPU core has its own cache (L1, L2, L3), and the store buffer may hold writes that
 have not yet been flushed to main memory. Worse, the compiler and CPU may reorder instructions for
 optimization purposes, so even a program whose source code appears to execute operations in a
@@ -78,14 +78,14 @@ The JMM defines the following happens-before relationships:
 | **Thread join**    | All actions in a thread happen-before a return from `Thread.join()` on that thread.                  |
 | **Transitivity**   | If A happens-before B, and B happens-before C, then A happens-before C.                              |
 | **Interruption**   | `Thread.interrupt()` happens-before any thread detects that it has been interrupted.                 |
-| **Finalizer**      | The end of a constructor happens-before the start of a finalizer.                                    |
-| **Initialization** | The static initializer of a class happens-before any use of that class.                              |
+| **Finalizer**      | The end of a [constructor](/glossary/) happens-before the start of a finalizer.                                    |
+| **Initialization** | The [static](/glossary/) initializer of a class happens-before any use of that class.                              |
 
 </div>
 
 ### Safe Publication
 
-An object is said to be _safely published_ when a reference to it is made visible to other threads
+An [object](/glossary/) is said to be _safely published_ when a reference to it is made visible to other threads
 in a way that guarantees all threads see the object in its fully constructed state. Without safe
 publication, other threads may see a partially constructed object (the notorious "partially
 constructed object" problem).
@@ -94,7 +94,7 @@ There are exactly four ways to safely publish an object in Java:
 
 1. **Initializing a reference from a static initializer** -- class loading guarantees visibility.
 2. **Storing a reference to a `volatile` field or `AtomicReference`.**
-3. **Storing a reference to a final field** of a properly constructed object.
+3. **Storing a reference to a [final](/glossary/) field** of a properly constructed object.
 4. **Storing a reference to a field guarded by a lock.**
 
 ```java
@@ -241,7 +241,7 @@ stateDiagram-v2
 :::note
 CPU core" and "ready to execute but waiting for CPU time." The JVM delegates scheduling to the
 operating system, and the OS distinguishes between these two conditions (running vs. Runnable in the
-OS run queue). From the JVM's perspective, both are `RUNNABLE`.
+OS run [queue](/glossary/)). From the JVM's perspective, both are `RUNNABLE`.
 :::
 
 ## Synchronized
@@ -417,7 +417,7 @@ both write `1`Losing one increment. For atomic compound operations, use `AtomicI
 
 ### The Double-Checked Locking Idiom
 
-Before `volatile` was properly specified in JSR-133 (JDK 5), the double-checked locking idiom was
+Before `volatile` was properly specified in JSR-133 (JDK 5), the [double](/glossary/)-checked locking idiom was
 broken. The fix requires `volatile`:
 
 ```java
@@ -454,10 +454,10 @@ making it explicit ensures correctness across all JVMs.
 ### Why Raw Threads Are Wrong
 
 Creating a `new Thread()` for every unit of work is wrong for three reasons: (1) thread creation is
-expensive (each OS thread allocates a ~1MB stack and requires a system call), (2) there is no bound
+expensive (each OS thread allocates a ~1MB [stack](/glossary/) and requires a system call), (2) there is no bound
 on the number of concurrent threads, so a spike in load can exhaust system resources
 (OutOfMemoryError), and (3) there is no reuse -- threads are created and destroyed rather than being
-recycled. The `ExecutorService` abstraction solves all three problems.
+recycled. The `ExecutorService` [abstraction](/glossary/) solves all three problems.
 
 ### The Executors Factory
 
@@ -542,7 +542,7 @@ ThreadPoolExecutor executor = new ThreadPoolExecutor(
 
 `Future` is a read-only promise: you can call `get()` to block until the result is ready, but you
 cannot attach callbacks, compose multiple futures, or handle errors declaratively.
-`CompletableFuture<T>`Introduced in JDK 8, implements the `CompletionStage<T>` interface and
+`CompletableFuture<T>`Introduced in JDK 8, implements the `CompletionStage<T>` [interface](/glossary/) and
 provides a fluent API for composing asynchronous computations. It is to `Future` what `Stream` is to
 `Collection`: a composable, chainable abstraction that eliminates boilerplate.
 
@@ -690,7 +690,7 @@ counts.forEach(2, (key, value) -> {
 ```
 
 :::note
-reflects the state of the map at some point during or since the creation of the iterator. It will
+reflects the state of the map at some point during or since the creation of the [iterator](/glossary/). It will
 never throw `ConcurrentModificationException` and is guaranteed to see each element at most once,
 but it may miss elements that were added after the iterator was created.
 :::
@@ -717,7 +717,7 @@ for (String listener : listeners) {
 ### BlockingQueue
 
 `BlockingQueue` is a queue that supports blocking on `put()` (when full) and `take()` (when empty).
-It is the foundation of the producer-consumer pattern.
+It is the foundation of the producer-[consumer](/glossary/) pattern.
 
 ```java
 BlockingQueue<String> queue = new LinkedBlockingQueue<>(100);
@@ -775,7 +775,7 @@ String peek = queue.peek();  // non-blocking inspect -- returns null if empty
 
 ## Atomic Classes
 
-The `java.util.concurrent.atomic` package provides lock-free, thread-safe variables that support
+The `java.util.concurrent.atomic` [package](/glossary/) provides lock-free, thread-safe variables that support
 atomic read-modify-write operations. They are built on top of CPU-level CAS (compare-and-swap)
 instructions.
 
@@ -1078,7 +1078,7 @@ server handling 10,000 concurrent requests with platform threads requires 10,000
 the number of threads, and the application spends more time context-switching than doing useful
 work.
 
-The fundamental insight behind **Project Loom** (delivered as virtual threads in JDK 21) is that
+The fundamental insight behind **Project Loom** (delivered as [virtual threads](/glossary/) in JDK 21) is that
 most server applications spend the vast majority of their time **blocked on I/O** -- waiting for a
 database query, an HTTP response, or a file read. During this blocked time, the thread holds an OS
 thread and a ~1MB stack hostage, doing nothing. Virtual threads solve this by decoupling the
@@ -1204,7 +1204,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 Structured concurrency prevents thread leaks (you cannot forget to wait for a spawned task),
 propagates exceptions reliably, and makes the lifetime of concurrent tasks visible in the code
-structure (the scope is lexically scoped via try-with-resources).
+structure (the scope is lexically scoped via [try-with-resources](/glossary/)).
 
 ## Summary: Choosing the Right Primitive
 
@@ -1245,7 +1245,7 @@ structure (the scope is lexically scoped via try-with-resources).
 
 ## Intuition
 
-Concurrency is about managing multiple tasks that may execute interleaved on a single core or truly in parallel on multiple cores. The Java Memory Model defines happens-before relationships that guarantee when writes by one thread become visible to another -- without these guarantees, CPU caches and instruction reordering can cause threads to see stale data. Synchronized blocks acquire intrinsic locks that provide mutual exclusion, but they lack fairness, timeout, and multiple condition variables. Volatile guarantees visibility and ordering but not atomicity of compound operations. CompletableFuture chains asynchronous computations with a fluent API, and virtual threads decouple Java threads from OS threads so blocking I/O is cheap.
+Concurrency is about managing multiple tasks that may execute interleaved on a single core or truly in parallel on multiple cores. The Java Memory Model defines happens-before relationships that guarantee when writes by one thread become visible to another -- without these guarantees, CPU caches and instruction reordering can cause threads to see stale data. [Synchronized](/glossary/) blocks acquire intrinsic locks that provide mutual exclusion, but they lack fairness, timeout, and multiple condition variables. Volatile guarantees visibility and ordering but not atomicity of compound operations. [CompletableFuture](/glossary/) chains asynchronous computations with a fluent API, and virtual threads decouple Java threads from OS threads so blocking I/O is cheap.
 
 ## Cross-References
 

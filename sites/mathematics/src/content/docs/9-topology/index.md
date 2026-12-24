@@ -63,18 +63,18 @@ sources:
 
 ## Overview
 
-University-level topology notes covering topological spaces, compactness, and connectedness.
+University-level [topology](/glossary/) notes covering topological spaces, [compactness](/glossary/), and connectedness.
 
 ## Topics Covered
 
-- **Topological Spaces**: Definitions, bases, subbases, continuity. A topology on a set X is a collection of open sets satisfying the axioms: ∅ and X are open, arbitrary unions of open sets are open, finite intersections of open sets are open.
+- **Topological Spaces**: Definitions, bases, subbases, [continuity](/glossary/). A topology on a set X is a collection of open sets satisfying the axioms: ∅ and X are open, arbitrary unions of open sets are open, finite intersections of open sets are open.
 - **Compactness**: Open covers, Heine-Borel theorem, Tychonoff theorem. Compactness is the topological analogue of finiteness, many results that hold for finite sets extend to compact spaces.
 - **Connectedness**: Path connectedness, components, local connectedness. A space is connected if it cannot be written as a union of two disjoint non-empty open sets. Path connectedness is stronger: any two points can be joined by a continuous path.
 - **Algebraic Topology**: Fundamental group, homology, Euler characteristic. These invariants classify spaces up to homeomorphism by associating algebraic objects (groups, numbers) to topological spaces.
 
 ## Prerequisites
 
-- Real analysis (sequences, continuity, metric spaces). You should be comfortable with ε-δ arguments and convergence.
+- Real analysis (sequences, continuity, metric spaces). You should be comfortable with ε-δ arguments and [convergence](/glossary/).
 - Basic set theory and logic. Familiarity with unions, intersections, complements, and proof techniques.
 - Mathematical proofs and logic. Topology is proof-based, you will write many proofs.
 
@@ -96,7 +96,7 @@ Each section includes:
 
 ## Intuition
 
-Topology is the study of properties preserved under continuous deformation. Imagine stretching a rubber sheet without tearing or gluing: a coffee mug can become a donut because they share the same topological structure. The key insight is that topology abstracts away metric details like distance and angle, focusing instead on connectivity, holes, and boundaries. This abstraction makes topological results remarkably general, applying to shapes in any dimension and even to abstract spaces like function spaces. The fundamental group captures one-dimensional holes by counting how many ways loops can wind around obstacles, turning geometric questions into algebraic computations.
+Topology is the study of properties preserved under continuous deformation. Imagine stretching a rubber sheet without tearing or gluing: a coffee mug can become a donut because they share the same topological structure. The key insight is that topology abstracts away metric details like distance and angle, focusing instead on connectivity, holes, and boundaries. This abstraction makes topological results remarkably general, applying to shapes in any dimension and even to abstract spaces like [function](/glossary/) spaces. The fundamental group captures one-dimensional holes by counting how many ways loops can wind around obstacles, turning geometric questions into algebraic computations.
 
 ## Study Tips
 

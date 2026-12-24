@@ -121,7 +121,7 @@ Literal types restrict a variable to a specific set of values. They are extremel
 - Numeric literals: `1 | 2 | 3 | 4 | 5 | 6`
 - Boolean literals: `true | false`
 
-Literal types combined with discriminated unions enable powerful pattern matching in TypeScript.
+Literal types combined with discriminated unions enable powerful [pattern matching](/glossary/) in TypeScript.
 
 ## Functions
 
@@ -148,7 +148,7 @@ Functions that accept other functions as parameters or return functions are call
 - Callback functions: `(callback: (result: string) => void) => void`
 - Functions returning functions: `(x: number) => (y: number) => number`
 
-Higher-order functions are fundamental to functional programming and are used extensively in array methods like `map`, `filter`, and `reduce`.
+Higher-order functions are fundamental to [functional programming](/glossary/) and are used extensively in array methods like `map`, `filter`, and `reduce`.
 
 ## Generics
 
@@ -283,7 +283,7 @@ TypeScript and React work together to provide type-safe component development:
 
 2. **Type as you go**, Add types to new code immediately. Do not leave typing for later. Retroactive typing is much harder than writing types from the start.
 
-3. **Use the type inference**, TypeScript can often infer types from usage. You do not always need explicit annotations. Let the compiler do the work when the type is obvious.
+3. **Use the [type inference](/glossary/)**, TypeScript can often infer types from usage. You do not always need explicit annotations. Let the compiler do the work when the type is obvious.
 
 4. **Learn the utility types**, `Partial`, `Required`, `Pick`, `Omit`, `Record`, `Exclude`, `Extract`these save you from writing repetitive type definitions.
 

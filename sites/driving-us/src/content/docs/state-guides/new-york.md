@@ -36,7 +36,7 @@ alternate-side parking) that appear in the state manual.
 
 ## Mandatory Courses
 
-Before the road test, every New York driver under 18 must complete:
+Before the [road test](/glossary/), every New York driver under 18 must complete:
 
 - **50 hours of supervised practice (15 at night)**, certified by a
   parent or guardian, and
@@ -57,7 +57,7 @@ Passing the road test yields a **junior license** with restrictions:
 
 From the official Driver's Manual:
 
-- Right-of-way: four-way stops, left turns, U-turns, and emergency
+- [Right-of-way](/glossary/): four-way stops, left turns, U-turns, and emergency
   vehicles, New York word-questions these carefully.
 - Signs: 4 of 20 questions; missing the 2-of-4 sign threshold fails
   the whole test even with 14 correct elsewhere.

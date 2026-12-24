@@ -20,7 +20,7 @@ description: "The multi-store model (MSM) proposed by Atkinson and Shiffrin is o
 ### Atkinson and Shiffrin (1968)
 
 The multi-store model (MSM) proposed by Atkinson and Shiffrin is one of the most influential models
-in cognitive psychology. It conceptualises memory as consisting of three structural stores through
+in cognitive [psychology](/glossary/). It conceptualises memory as consisting of three structural stores through
 which information flows in a linear sequence.
 
 #### The Three Stores
@@ -263,7 +263,7 @@ Each other."
   condition.
 - In a follow-up experiment, participants who had been asked the "smashed" question were more likely
   (one week later) to report having seen broken glass at the accident scene, even though no glass
-  was present in the film.
+  was present in the [film](/glossary/).
 
 **Interpretation:** The post-event information (the leading question) altered participants' memory
 Of the event. Loftus proposed two explanations:

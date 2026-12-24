@@ -1435,7 +1435,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Dart Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/) -- Null safety catches many potential bugs at compile time, complementing runtime testing.
+- [Dart Null Safety](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/) -- [Null safety](/glossary/) catches many potential bugs at compile time, complementing runtime testing.
 - [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Testing async code requires understanding of futures, streams, and isolate patterns.
 - [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Dependency injection and mocking in tests rely on OOP principles and interfaces.
 - [Rust Error Handling](https://dart.wyattau.com/error-handling/) -- Testing error conditions and edge cases is a shared concern across Dart and Rust development.

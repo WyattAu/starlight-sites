@@ -107,7 +107,7 @@ University-level particle physics and cosmology notes covering the Standard Mode
 
 ## Prerequisites
 
-Tracks 3 and 5 for gauge structure and perturbation theory, special relativity for four-vectors, and track 2's quantum statistics for the thermal history of the universe -- this is the track where the other six meet.
+Tracks 3 and 5 for gauge structure and perturbation theory, [special relativity](/glossary/) for four-vectors, and track 2's quantum statistics for the thermal history of the universe -- this is the track where the other six meet.
 
 - Quantum mechanics (operators, perturbation theory)
 - Electromagnetism (Maxwell's equations, gauge invariance)

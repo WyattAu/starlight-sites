@@ -22,7 +22,7 @@ Completeness.
 
 ## Instrumentation Mechanics
 
-Coverage tools work by **instrumenting** the binary. During compilation, the compiler inserts hidden
+Coverage tools work by **instrumenting** the binary. During [compilation](/glossary/), the [compiler](/glossary/) inserts hidden
 Counter instructions at the entry points of every **Basic Block** (a linear sequence of code with
 one entry and one exit).
 
@@ -67,7 +67,7 @@ g++ -std=c++23 --coverage -g -O0 main.cpp -o app
 
 ### Step 2: Execution
 
-Run the application (or test suite). This generates `.gcda` files alongside the object files.
+Run the application (or test suite). This generates `.gcda` files alongside the [object](/glossary/) files.
 
 ```bash
 ./app
@@ -267,7 +267,7 @@ Measures the percentage of functions that have been called at least once.
 Functions: 45/50 (90.0%)
 ```
 
-**Limitation:** Calling a function once only proves the entry point is reached. It does not verify
+**Limitation:** Calling a [function](/glossary/) once only proves the entry point is reached. It does not verify
 Internal logic.
 
 ### Metric Comparison
@@ -295,7 +295,7 @@ Understanding the gcov file format helps diagnose coverage issues.
 
 Generated at **compile time** by `-ftest-coverage`. Contains:
 
-- The source file name and line number mapping.
+- The [source file](/glossary/) name and line number mapping.
 - Basic block structure (the CFG - control flow graph).
 - Edge counts between basic blocks (initialized to zero).
 - Location of counters in the generated object file.

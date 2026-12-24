@@ -35,7 +35,7 @@ the impact of MNCs and requires evaluation of trade policies.
 Country (higher productivity).
 
 **Comparative advantage** (Ricardo, 1817): a country should specialise in producing the goods for
-Which it has the **lowest opportunity cost**, even if it has an absolute disadvantage in all goods.
+Which it has the **lowest [opportunity cost](/glossary/)**, even if it has an absolute disadvantage in all goods.
 
 ### 1.2 The Ricardian Model: Proof of Comparative Advantage
 
@@ -215,7 +215,7 @@ $$
 \mathrm{If } e \lt \bar{e} \mathrm{ (appreciation pressure): central bank buys foreign reserves, sells domestic currency}
 $$
 
-Advantages: certainty for trade and investment, discipline on monetary policy (cannot inflate away
+Advantages: certainty for trade and investment, discipline on [monetary policy](/glossary/) (cannot inflate away
 the peg), reduces speculative volatility.
 
 Disadvantages: requires large foreign reserves, loss of independent monetary policy (impossible
@@ -298,7 +298,7 @@ $$
 
 Where:
 
-- $E_X = \frac{\% \Delta Q_X}{\% \Delta P_X}$ = price elasticity of demand for exports
+- $E_X = \frac{\% \Delta Q_X}{\% \Delta P_X}$ = price [elasticity](/glossary/) of demand for exports
 - $E_M = \frac{\% \Delta Q_M}{\% \Delta P_M}$ = price elasticity of demand for imports
 
 **Proof sketch.** The current account balance (in domestic currency):

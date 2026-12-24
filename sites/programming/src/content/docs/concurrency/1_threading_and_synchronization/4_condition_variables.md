@@ -36,7 +36,7 @@ Key operations:
 
 | Operation          | Description                                                          |
 | ------------------ | -------------------------------------------------------------------- |
-| `wait(lock)`       | Releases the lock, blocks the thread, re-acquires the lock on wakeup |
+| `wait(lock)`       | Releases the [lock](/glossary/), blocks the [thread](/glossary/), re-acquires the lock on wakeup |
 | `wait(lock, pred)` | Equivalent to `while (!pred()) wait(lock);`                          |
 | `notify_one()`     | Wakes one waiting thread                                             |
 | `notify_all()`     | Wakes all waiting threads                                            |
@@ -54,7 +54,7 @@ When a thread calls `wait(lock)`. The following sequence occurs:
 
 On Linux, `std::condition_variable` is implemented using `pthread_cond_t`. Which uses the Futex system
 call. The mutex is released atomically with the futex wait via `pthread_cond_wait` Which internally
-calls `futex_wait` with the mutex address as part of the wait queue.
+calls `futex_wait` with the mutex address as part of the wait [queue](/glossary/).
 
 ## Spurious Wakeups and the Predicate Loop
 
@@ -62,7 +62,7 @@ A **spurious wakeup** is an unwarranted wakeup where `wait()` returns even thoug
 Or `notify_all()` was called. The C++ standard explicitly permits this [N4950 §31.5.4.1]:
 
 > "Calls to functions that unblock the execution of any of the threads blocked on a condition
-> variable may unblock zero or more threads that are blocked on that condition variable."
+> [variable](/glossary/) may unblock zero or more threads that are blocked on that condition variable."
 
 Because of spurious wakeups, the predicate-overloaded version of `wait()` must always be used:
 
@@ -90,11 +90,11 @@ Constraints:
 1. **POSIX allows them**: The POSIX specification for `pthread_cond_wait` explicitly permits
    spurious wakeups, and C++ condition variables are built on top of POSIX primitives.
 2. **Performance**: On some architectures, it is cheaper to occasionally spuriously wake a thread
-   than to guarantee exact wakeup semantics. The futex system call on Linux may spuriously return
+   than to guarantee exact wakeup [semantics](/glossary/). The futex system call on Linux may spuriously [return](/glossary/)
    `EINTR` if a signal is delivered to the waiting thread.
 3. **Implementations**: On some platforms, condition variables are implemented using shared memory
    and atomic operations, where distinguishing between a genuine notification and a coincidental
-   state change is impractical.
+   [state](/glossary/) change is impractical.
 
 ### Lost Wakeup Problem
 
@@ -379,7 +379,7 @@ Resets its counter after all threads arrive, allowing it to be reused across mul
 
 </div>
 
-The barrier can accept a **completion function** that is executed once when all threads arrive,
+The barrier can accept a **completion [function](/glossary/)** that is executed once when all threads arrive,
 Before any waiting thread is released:
 
 $$
@@ -516,7 +516,7 @@ int main() {
 
 :::note
 `std::barrier` when you need reusable phase synchronization. `std::latch` is ideal for
-Startup/shutdown patterns and fork-join parallelism [N4950 §31.4.4.3].
+Startup/shutdown patterns and fork-join [parallelism](/glossary/) [N4950 §31.4.4.3].
 :::
 
 ## `std::flex_barrier` (C++20 Alternative)
@@ -572,9 +572,9 @@ int main() {
 
 **A condition variable is like a doorbell for a waiting room:** When you're waiting for something to happen (like a package delivery), you don't want to keep checking the door every second. Instead, you ring the doorbell when the package arrives, and the waiting person wakes up. The predicate is like a security check, even if someone rings the bell, you still verify the package is actually there before getting excited (because of spurious wakeups, the doorbell might ring randomly).
 
-**Why it matters:** Condition variables are the bridge between "I need to wait for something" and "I need to be notified when it's ready." Without them, you'd either waste CPU spinning in a loop or miss notifications entirely. They're the backbone of producer-consumer patterns, thread pools, and any scenario where threads need to coordinate based on changing state.
+**Why it matters:** Condition variables are the bridge between "I need to wait for something" and "I need to be notified when it's ready." Without them, you'd either waste CPU spinning in a [loop](/glossary/) or miss notifications entirely. They're the backbone of producer-consumer patterns, thread pools, and any scenario where threads need to coordinate based on changing state.
 
-**The key insight:** Always use the predicate version of `wait()`without it, spurious wakeups will cause your code to process data that isn't actually ready.
+**The key insight:** Always use the predicate version of `wait()`without it, spurious wakeups will cause your code to [process](/glossary/) data that isn't actually ready.
 
 ## Common Pitfalls
 
@@ -593,7 +593,7 @@ process_data();
 ```
 
 Without the predicate, a spurious wakeup causes `process_data()` to run with invalid state. This is
-A race condition that is extremely difficult to reproduce because on timing.
+A [race condition](/glossary/) that is extremely difficult to reproduce because on timing.
 
 ### Pitfall 2: Notify Without Holding the Lock
 
@@ -630,7 +630,7 @@ cv_.notify_all();  // Correct: all waiters can now proceed
 ### Pitfall 4: `std::latch` Count Underflow
 
 Calling `count_down()` more times than the initial count is undefined behavior. The count is an
-unsigned integer and wraps around, causing `wait()` to never return:
+unsigned [integer](/glossary/) and wraps around, causing `wait()` to never return:
 
 ```cpp
 std::latch l(2);

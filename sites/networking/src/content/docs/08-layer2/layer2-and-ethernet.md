@@ -32,22 +32,22 @@ Responsibilities are concrete and well-defined:
 4. **Flow control.** Prevent a fast sender from overwhelming a slow receiver (relevant in
    half-duplex environments, less so in modern full-duplex switched LANs).
 5. **Media access control.** Determine which device may transmit on a shared medium and when
-   (CSMA/CD for classic Ethernet).
+   (CSMA/CD for classic [Ethernet](/glossary/)).
 
-Layer 2 does not provide routing. It provides node-to-node delivery within the same broadcast
-Domain. If the destination MAC is not on the local segment, the frame is sent to the default gateway
-(router), and Layer 3 handles inter-network delivery.
+Layer 2 does not provide routing. It provides [node](/glossary/)-to-node delivery within the same [broadcast](/glossary/)
+Domain. If the destination MAC is not on the local segment, the frame is sent to the default [gateway](/glossary/)
+([router](/glossary/)), and Layer 3 handles inter-network delivery.
 
 ### Relationship to Layer 1 and Layer 3
 
 Layer 2 builds on Layer 1 (physical layer) by adding structure to the raw bit stream. It receives
-Bits from the physical layer, groups them into frames, and passes the extracted payload up to
+Bits from the physical layer, groups them into frames, and passes the extracted [payload](/glossary/) up to
 Layer 3. Conversely, it takes Layer 3 packets, wraps them in a frame, and hands the resulting bit
 Pattern to Layer 1 for transmission.
 
 The Layer 2 header contains the destination and source MAC addresses. The Layer 3 header contains
 the destination and source IP addresses. Both are needed for a frame to traverse a LAN and for the
-Receiving host to process the packet correctly.
+Receiving host to process the [packet](/glossary/) correctly.
 
 ## Ethernet History
 
@@ -60,7 +60,7 @@ And Xerox -- hence "DIX Ethernet" or "Ethernet Blue Book." This is often called 
 
 Key characteristics of DIX Ethernet:
 
-- 10 Mbps over thick coaxial cable (10BASE5)
+- 10 Mbps over thick [coaxial cable](/glossary/) (10BASE5)
 - CSMA/CD access method
 - 48-bit MAC addresses
 - Frame length: 64 to 1518 bytes
@@ -69,7 +69,7 @@ Key characteristics of DIX Ethernet:
 
 The IEEE standardized Ethernet as 802.3. This created a subtle but important divergence: the IEEE
 Version uses a Length field (where the value $\le$ 1500 indicates an IEEE 802.3 frame), while DIX
-Ethernet II uses an EtherType field (where the value $\ge$ 1536 indicates the upper-layer protocol).
+Ethernet II uses an EtherType field (where the value $\ge$ 1536 indicates the upper-layer [protocol](/glossary/)).
 
 In practice, the industry converged on Ethernet II framing. When you see an Ethernet frame on a
 Modern network, it is almost certainly Ethernet II (also called DIX Ethernet), not 802.3 with SNAP
@@ -92,7 +92,7 @@ or 802.2 LLC.
 </div>
 
 Each generation maintained backward compatibility at the physical layer while dramatically
-Increasing throughput. The shift from shared medium (coax, hubs) to switched (full-duplex point-to-
+Increasing [throughput](/glossary/). The shift from shared medium (coax, hubs) to switched (full-duplex point-to-
 Point links) was the most operationally significant change.
 
 ## Ethernet II Frame Structure
@@ -123,7 +123,7 @@ Address begins.
 
 ### Destination MAC Address (6 bytes)
 
-The 48-bit MAC address of the intended recipient. Can be unicast, multicast, or broadcast.
+The 48-bit MAC address of the intended recipient. Can be [unicast](/glossary/), multicast, or broadcast.
 
 ### Source MAC Address (6 bytes)
 
@@ -138,8 +138,8 @@ Identifies the protocol encapsulated in the payload. Common values:
 
 | EtherType (hex) | Protocol     |
 | --------------- | ------------ |
-| 0x0800          | IPv4         |
-| 0x86DD          | IPv6         |
+| 0x0800          | [IPv4](/glossary/)         |
+| 0x86DD          | [IPv6](/glossary/)         |
 | 0x0806          | ARP          |
 | 0x8035          | RARP         |
 | 0x8100          | 802.1Q VLAN  |
@@ -181,7 +181,7 @@ And any burst error of 32 bits or fewer.
 
 ### Format
 
-A MAC address is a 48-bit identifier written in hexadecimal as six groups of two digits Separated by
+A MAC address is a 48-bit identifier written in [hexadecimal](/glossary/) as six groups of two digits Separated by
 colons or hyphens:
 
 ```
@@ -236,7 +236,7 @@ Used by IPv4 multicast group 224.0.0.1.
 ### MAC Address Table Size Limits
 
 Enterprise switches support between 8,000 and 1,000,000+ MAC address table entries. When The table
-fills, new addresses either replace the oldest entries (LRU eviction) or cause the switch To flood
+fills, new addresses either replace the oldest entries (LRU eviction) or cause the [switch](/glossary/) To flood
 frames to all ports, degrading performance. Plan your network segmentation accordingly.
 
 ## CSMA/CD
@@ -332,7 +332,7 @@ Undetected collision.
 | CSMA/CD            | Required                          | Not used                                      |
 | Collision domain   | Shared segment                    | Point-to-point link                           |
 | Minimum frame size | 64 bytes enforced                 | Not enforced (but standard frames still used) |
-| Cable              | Single pair (old coax) or 2 pairs | Separate TX/RX pairs                          |
+| [Cable](/glossary/)              | Single pair (old coax) or 2 pairs | Separate TX/RX pairs                          |
 | Modern use         | Legacy/hubs only                  | Switches, virtually universal                 |
 
 </div>
@@ -354,7 +354,7 @@ have been obsolete for over two decades.
 | 10BASE-T   | 10 Mbps  | Cat3+ UTP | Manchester      | 2     | 100 m        | Half/full duplex            |
 | 100BASE-TX | 100 Mbps | Cat5 UTP  | 4B5B + MLT-3    | 2     | 100 m        | Full duplex                 |
 | 1000BASE-T | 1 Gbps   | Cat5e UTP | PAM-5 (4D-PAM5) | 4     | 100 m        | Bi-directional on all pairs |
-| 10GBASE-T  | 10 Gbps  | Cat6a UTP | 16QAM / DSQ128  | 4     | 100 m        | 400 MHz bandwidth           |
+| 10GBASE-T  | 10 Gbps  | Cat6a UTP | 16QAM / DSQ128  | 4     | 100 m        | 400 MHz [bandwidth](/glossary/)           |
 | 40GBASE-T  | 40 Gbps  | Cat8 UTP  | PAM-16          | 4     | 30 m         | 2 GHz bandwidth             |
 
 </div>
@@ -559,7 +559,7 @@ the network.
 
 ### Root Bridge Election
 
-STP elects a single root bridge for the entire bridged network. All paths lead to the root bridge,
+STP elects a single root [bridge](/glossary/) for the entire bridged network. All paths lead to the root bridge,
 And STP blocks redundant paths.
 
 The root bridge is the switch with the lowest **Bridge ID (BID)**:
@@ -611,7 +611,7 @@ The total time from blocking to forwarding is the **max age** (20 s) + 2 x **for
 
 ### BPDU (Bridge Protocol Data Unit)
 
-STP uses BPDUs to exchange topology information. There are two types:
+STP uses BPDUs to exchange [topology](/glossary/) information. There are two types:
 
 - **Configuration BPDU:** Sent by the root bridge every 2 seconds (hello time). Contains the root
   BID, root path cost, sender BID, and port IDs.
@@ -833,7 +833,7 @@ Not the destination host. A common error is trying to ARP for a remote address a
 
 Without port security, any device can connect to any switch port and start sending traffic. In an
 Office environment, this means a visitor can plug in a laptop and access the network. In a data
-Center, it means a compromised server can spoof MAC addresses and potentially bypass network
+Center, it means a compromised [server](/glossary/) can spoof MAC addresses and potentially bypass network
 Segmentation.
 
 ## Practice Problems

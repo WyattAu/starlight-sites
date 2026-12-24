@@ -19,7 +19,7 @@ description: "Polynomial Rings: comprehensive educational content notes with pre
 
 ### 10.1 Definition and Basic Properties
 
-The **polynomial ring** $R[x]$ consists of all formal sums $\sum_{i=0}^{n} a_i x^i$ with
+The **[polynomial](/glossary/) ring** $R[x]$ consists of all formal sums $\sum_{i=0}^{n} a_i x^i$ with
 $a_i \in R$. It is a ring under the usual addition and multiplication of polynomials.
 
 **Theorem 10.1 (Division Algorithm).** If $F$ is a field and $f, g \in F[x]$ with $g \neq 0$ Then
@@ -50,7 +50,7 @@ Then $f$ is irreducible in $\mathbb{Q}[x]$.
 
 _Proof._ Suppose $f = gh$ with $g, h \in \mathbb{Z}[x]$ (by Gauss's lemma), $\deg(g) = r \geq 1$
 $\deg(h) = s \geq 1$, $r + s = n$. Modulo $p$: $\bar{f} = \bar{g}\bar{h} = \bar{a}_n x^n$ in
-$(\mathbb{Z}/p\mathbb{Z})[x]$. Since $\mathbb{Z}/p\mathbb{Z}[x]$ is an integral domain,
+$(\mathbb{Z}/p\mathbb{Z})[x]$. Since $\mathbb{Z}/p\mathbb{Z}[x]$ is an [integral](/glossary/) [domain](/glossary/),
 $\bar{g} = bx^r$ And $\bar{h} = cx^s$ for some $b, c \in \mathbb{Z}/p\mathbb{Z}$. In particular, the
 constant terms of $g$ and $h$ are both divisible by $p$. But then $p^2$ divides $a_0$ Contradicting
 condition (3). $\blacksquare$
@@ -127,7 +127,7 @@ Polynomial rings extend arithmetic to algebraic structures. The ring F[x] consis
   The polynomial $x^2 + 1$ is irreducible over $\mathbb{Q}$ but reducible over $\mathbb{C}$.
 - Forgetting that Eisenstein's criterion requires the leading coefficient not to be divisible by $p$.
   If $p \mid a_n$ the criterion gives no information about reducibility.
-- Confusing the polynomial ring $F[x]$ with the ring of formal power series $F[[x]]$.
+- Confusing the polynomial ring $F[x]$ with the ring of formal power [series](/glossary/) $F[[x]]$.
   In $F[[x]]$ every element is a unit except those with zero constant term.
 - Neglecting to check that a proposed factorisation respects the coefficient ring.
   Over $\mathbb{Z}[x]$, a factorisation into monic polynomials in $\mathbb{Q}[x]$ may not lie in $\mathbb{Z}[x]$.

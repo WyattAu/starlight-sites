@@ -12,11 +12,11 @@ URL: https://cbse.wyattau.com/about/
 
 ## About Wyatt's Notes, CBSE
 
-Wyatt's Notes provides comprehensive study materials for the Central Board of Secondary Education (CBSE). CBSE is India's national education board, conducting the Class 10 (AISSE) and Class 12 (AISSCE) examinations that determine university admissions across India and are accepted by institutions worldwide.
+Wyatt's Notes provides comprehensive study materials for the Central Board of Secondary Education (CBSE). CBSE is India's national education board, conducting the Class 10 (AISSE) and [Class 12](/glossary/) (AISSCE) examinations that determine university admissions across India and are accepted by institutions worldwide.
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with thorough knowledge of the CBSE curriculum. Content is aligned to the NCERT textbook framework and the latest CBSE syllabus specifications, ensuring direct relevance to board examinations.
+These notes are developed by **Wyatt**, an educator and content creator with thorough knowledge of the CBSE curriculum. Content is aligned to the [NCERT textbook](/glossary/) framework and the latest CBSE syllabus specifications, ensuring direct relevance to board examinations.
 
 Materials are structured to match CBSE's emphasis on conceptual understanding over rote learning. The notes highlight step-marking approaches, common examiner expectations, and the application-based questions that CBSE increasingly uses.
 
@@ -62,7 +62,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, spaced repetition flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems
@@ -131,11 +131,11 @@ URL: https://cbse.wyattau.com/chemistry/
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Chemistry** syllabus (NCERT). It is divided into three
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Chemistry** syllabus (NCERT). It is divided into three
 branches, Physical, Inorganic, and Organic Chemistry, with key concepts, reactions, and
 exam-focused advice.
 
-The CBSE Class 12 Chemistry board exam carries **70 marks** (theory) + **30 marks** (practical). The
+The CBSE [Class 12](/glossary/) Chemistry board exam carries **70 marks** (theory) + **30 marks** (practical). The
 theory paper is divided roughly into Physical Chemistry (23 marks), Inorganic Chemistry (19 marks),
 and Organic Chemistry (28 marks).
 
@@ -176,7 +176,7 @@ fully-filled $d$-subshells are more stable).
 
 ### 1.2 Chemical Bonding
 
-**Ionic bond:** Transfer of electrons; electrostatic attraction between cations and anions. Lattice
+**Ionic [bond](/glossary/):** Transfer of electrons; electrostatic attraction between cations and anions. Lattice
 energy $U \propto \frac{z_+ z_-}{r_+ + r_-}$.
 
 **Covalent bond:** Sharing of electron pairs.
@@ -262,7 +262,7 @@ At 298 K: $E = E^\circ - \frac{0.0591}{n}\log Q$
 1. $m = Z \cdot Q = \frac{M}{nF} \cdot It$
 2. Same charge liberates equivalent amounts of different substances.
 
-**Conductivity:** $\kappa = \frac{1}{\rho}$; molar conductivity $\Lambda_m = \frac{\kappa}{c}$.
+**Conductivity:** $\kappa = \frac{1}{\rho}$; [molar conductivity](/glossary/) $\Lambda_m = \frac{\kappa}{c}$.
 
 ### 1.6 Chemical Kinetics
 
@@ -642,13 +642,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## CBSE -- Chemistry Class 12 Flashcards
 
-20 interactive flashcards covering electrochemistry, kinetics, surface chemistry, d-block elements, coordination compounds, and biomolecules. Press Space to flip, rate 1-4 to schedule next review.
+20 interactive [flashcards](/glossary/) covering electrochemistry, kinetics, surface chemistry, d-block elements, coordination compounds, and biomolecules. Press Space to flip, rate 1-4 to schedule next review.
 
 ---
 
 ## Intuition
 
-Chemistry at the Class 12 level connects the microscopic world of atoms and electrons to macroscopic observations like colour changes, energy release, and reaction rates. Think of coordination compounds as molecular architecture, central metal ions surrounded by ligand "building blocks" that determine the compound's colour, magnetism, and reactivity. Electrochemistry is the bridge between chemical energy and electrical energy, like a battery converting stored reactions into usable power.
+Chemistry at the [Class 12](/glossary/) level connects the microscopic world of atoms and electrons to macroscopic observations like colour changes, energy release, and reaction rates. Think of coordination compounds as molecular architecture, central metal ions surrounded by ligand "building blocks" that determine the compound's colour, magnetism, and reactivity. Electrochemistry is the bridge between chemical energy and electrical energy, like a battery converting stored reactions into usable power.
 
 ## How to Use These Flashcards
 
@@ -663,7 +663,7 @@ Chemistry at the Class 12 level connects the microscopic world of atoms and elec
 - **Electrochemistry**: Confusing anode/cathode signs in galvanic vs electrolytic cells, in galvanic cells the anode is negative, but in electrolytic cells it is positive.
 - **Kinetics**: Forgetting that catalysts lower activation energy without changing the overall enthalpy change of reaction, ΔH remains the same.
 - **Coordination compounds**: Mixing up the CFT (Crystal Field Theory) splitting diagrams for octahedral and tetrahedral geometries, leading to wrong d-orbital energy level predictions.
-- **Surface chemistry**: Confusing physisorption with chemisorption, physisorption uses weak van der Waals forces (reversible, low energy), while chemisorption involves chemical bond formation (often irreversible, higher energy).
+- **Surface chemistry**: Confusing physisorption with chemisorption, physisorption uses weak van der Waals forces (reversible, low energy), while chemisorption involves chemical [bond](/glossary/) formation (often irreversible, higher energy).
 - **Biomolecules**: Mixing up the structures of DNA and RNA bases, both have purines and pyrimidines, but the sugar (deoxyribose vs ribose) and strand count (double vs single) differ fundamentally.
 
 ## Study Tips
@@ -707,7 +707,7 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## CBSE -- Mathematics Class 12 Flashcards
 
-20 interactive flashcards covering relations and functions, inverse trigonometry, matrices, determinants, calculus, differential equations, vectors, 3D geometry, linear programming, and probability. Press Space to flip, rate 1-4 to schedule next review.
+20 interactive [flashcards](/glossary/) covering relations and functions, inverse trigonometry, matrices, determinants, calculus, differential equations, vectors, 3D geometry, linear programming, and probability. Press Space to flip, rate 1-4 to schedule next review.
 
 ---
 
@@ -778,7 +778,7 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## CBSE -- Physics Class 12 Flashcards
 
-20 interactive flashcards covering electrostatics, current electricity, magnetism, electromagnetic induction, AC circuits, electromagnetic waves, optics, dual nature of matter, atoms, nuclei, and semiconductor electronics. Press Space to flip, rate 1-4 to schedule next review.
+20 interactive [flashcards](/glossary/) covering electrostatics, current electricity, magnetism, electromagnetic induction, AC circuits, electromagnetic waves, optics, dual nature of matter, atoms, nuclei, and semiconductor electronics. Press Space to flip, rate 1-4 to schedule next review.
 
 ---
 
@@ -1066,9 +1066,9 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Central Board of Secondary Education (CBSE) is one of India's largest and most influential school education boards. The CBSE curriculum for Classes 11 and 12 forms the foundation for competitive entrance examinations including JEE Main and Advanced (for engineering) and NEET (for medicine). Mastering the CBSE syllabus is not just about board exams, it is the gateway to India's top institutions.
+The Central Board of Secondary Education (CBSE) is one of India's largest and most influential school education boards. The CBSE curriculum for Classes 11 and 12 forms the foundation for competitive entrance examinations including [JEE Main](/glossary/) and Advanced (for engineering) and [NEET](/glossary/) (for medicine). Mastering the CBSE syllabus is not just about board exams, it is the gateway to India's top institutions.
 
-This hub page maps every resource on this site, organised by subject, with study plans and exam strategies tailored to both CBSE board exams and competitive entrance preparation. Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes.
+This hub page maps every resource on this site, organised by subject, with study plans and exam strategies tailored to both CBSE board exams and competitive entrance preparation. Every topic below links to detailed notes, practice questions, [flashcards](/glossary/), and diagnostic quizzes.
 
 ## Table of Contents
 
@@ -1103,7 +1103,7 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Physics
 
-CBSE Physics covers mechanics, electrostatics, current electricity, magnetic effects of current, electromagnetic induction, optics, dual nature of matter, atoms and nuclei, and semiconductor devices. The Class 11 syllabus builds foundations; Class 12 adds more advanced topics.
+CBSE Physics covers mechanics, electrostatics, current electricity, magnetic effects of current, electromagnetic induction, optics, dual nature of matter, atoms and nuclei, and semiconductor devices. The [Class 11](/glossary/) syllabus builds foundations; [Class 12](/glossary/) adds more advanced topics.
 
 ### Topic Notes
 
@@ -1207,14 +1207,14 @@ Preparing for CBSE requires balancing board exam preparation with competitive ex
 ### Phase 2: Consolidation (Months 7–12)
 
 - Revisit weak areas identified by diagnostic quizzes
-- Begin solving NCERT exemplar problems
+- Begin solving NCERT [exemplar problems](/glossary/)
 - Start practising JEE/NEET-style questions alongside board-level problems
 - Work through past CBSE board papers
 
 ### Phase 3: Board Exam Readiness (Months 13–15)
 
 - Focus entirely on board exam preparation
-- Study the CBSE marking scheme, they show exactly what markers look for
+- Study the CBSE [marking scheme](/glossary/), they show exactly what markers look for
 - Do full-length timed papers under real conditions
 - Revise formulas and derivations daily
 
@@ -1233,7 +1233,7 @@ The JEE (Joint Entrance Examination) and NEET (National Eligibility cum Entrance
 
 ### JEE Main and Advanced
 
-JEE tests Physics, Chemistry, and Mathematics. JEE Main is the qualifying exam; JEE Advanced is for admission to IITs. The key difference from board exams is the difficulty level and time pressure, you have roughly 2 minutes per question in JEE Main.
+JEE tests Physics, Chemistry, and Mathematics. JEE Main is the qualifying exam; [JEE Advanced](/glossary/) is for admission to IITs. The key difference from board exams is the difficulty level and time pressure, you have roughly 2 minutes per question in JEE Main.
 
 ### NEET
 
@@ -1307,15 +1307,15 @@ URL: https://cbse.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-CBSE revision notes covering core subjects with detailed explanations, worked examples, practice problems, and flashcards.
+CBSE [revision notes](/glossary/) covering core subjects with detailed explanations, worked examples, practice problems, and [flashcards](/glossary/).
 
 ## What This Site Covers
 
-Comprehensive CBSE (India) revision notes covering Chemistry, Physics, and Mathematics for Class 12 board examinations. Aligned with the NCERT syllabus with worked examples, practice problems, and flashcards for active recall. Designed to help students master fundamentals and prepare strategically for board exams.
+Comprehensive CBSE (India) revision notes covering Chemistry, Physics, and Mathematics for [Class 12](/glossary/) board examinations. Aligned with the NCERT syllabus with worked examples, practice problems, and flashcards for active recall. Designed to help students master fundamentals and prepare strategically for board exams.
 
 ## Why This Matters
 
-CBSE board exams are a gateway to competitive entrance examinations (JEE, NEET, CUET) and university admissions across India. A strong foundation in these subjects not only secures board exam marks but also prepares you for the analytical thinking required in engineering and medical entrance exams. These notes focus on building conceptual clarity alongside exam technique.
+CBSE board exams are a gateway to competitive entrance examinations (JEE, [NEET](/glossary/), CUET) and university admissions across India. A strong foundation in these subjects not only secures board exam marks but also prepares you for the analytical thinking required in engineering and medical entrance exams. These notes focus on building conceptual clarity alongside exam technique.
 
 ## Subjects
 
@@ -1347,15 +1347,15 @@ CBSE board exams are a gateway to competitive entrance examinations (JEE, NEET, 
 
 ## Common Mistakes
 
-**Ignoring the NCERT textbook in favour of reference books:** The CBSE board exams are based directly on the NCERT syllabus. Many students skip NCERT and study from reference books, missing the exact definitions, examples, and problem patterns that appear in the exam. Always master NCERT first, then supplement with reference materials.
+**Ignoring the [NCERT textbook](/glossary/) in favour of reference books:** The CBSE board exams are based directly on the NCERT syllabus. Many students skip NCERT and study from reference books, missing the exact definitions, examples, and problem patterns that appear in the exam. Always master NCERT first, then supplement with reference materials.
 
 **Memorising derivations without understanding the physics:** CBSE physics requires derivations, but memorising steps without understanding leads to errors when the problem is slightly modified. Understand each step, why does this substitution work? What assumptions are being made? This understanding helps when derivations appear in modified forms.
 
 **Not practising numerical problems enough:** CBSE exams include substantial numerical problem sections. Reading theory and watching videos is not sufficient, you must solve problems with a pen and paper. Time yourself to build speed and accuracy under exam conditions.
 
-**Ignoring NCERT exemplar problems:** NCERT exemplar problems are harder than standard textbook questions and appear in board exams as "HOTS" (Higher Order Thinking Skills) questions. Many students skip these, losing easy marks on challenging questions that test deep understanding.
+**Ignoring NCERT [exemplar problems](/glossary/):** NCERT exemplar problems are harder than standard textbook questions and appear in board exams as "HOTS" (Higher Order Thinking Skills) questions. Many students skip these, losing easy marks on challenging questions that test deep understanding.
 
-**Not revising formulae and key relationships:** CBSE exams test formulae from across the syllabus in integrated questions. Creating a master formula sheet and testing yourself regularly ensures you can recall the right formula under exam pressure.
+**Not revising formulae and key relationships:** CBSE exams test formulae from across the syllabus in integrated questions. Creating a master [formula sheet](/glossary/) and testing yourself regularly ensures you can recall the right formula under exam pressure.
 
 ## Study Strategy
 
@@ -1363,7 +1363,7 @@ CBSE board exams are a gateway to competitive entrance examinations (JEE, NEET, 
 
 **Weekly revision:** Revisit topics covered earlier in the week. Use flashcards to test key definitions and formulae. Spaced repetition prevents forgetting.
 
-**Monthly mock tests:** Take full-length mock tests under timed conditions. This builds exam stamina and reveals time management issues.
+**Monthly mock tests:** Take full-length mock tests under timed conditions. This builds exam stamina and reveals [time management](/glossary/) issues.
 
 ## Cross-References
 
@@ -1396,7 +1396,7 @@ in more than 20 countries.
 CBSE conducts two major board examinations:
 
 - **Class 10 -- All India Secondary School Examination (AISSE)**
-- **Class 12 -- All India Senior School Certificate Examination (AISSCE)**
+- **[Class 12](/glossary/) -- All India Senior School Certificate Examination (AISSCE)**
 
 The Class 10 result determines whether a student progresses to the senior secondary level (Classes
 11-12), while the Class 12 result is used for university admissions across India and is widely
@@ -1440,8 +1440,8 @@ These notes cover the following subjects across Classes 9-12:
 
 | Component             | Marks   | Details                                       |
 | --------------------- | ------- | --------------------------------------------- |
-| Internal Assessment   | 20      | Periodic tests, notebook submission, lab work |
-| Board Examination     | 80      | Written theory paper per subject              |
+| [Internal Assessment](/glossary/)   | 20      | Periodic tests, notebook submission, lab work |
+| [Board Examination](/glossary/)     | 80      | Written theory paper per subject              |
 | **Total per subject** | **100** |                                               |
 
 </div>
@@ -1462,7 +1462,7 @@ assessment components.
 
 </div>
 
-For Science stream subjects (Physics, Chemistry, Biology), the practical component includes
+For [Science stream](/glossary/) subjects (Physics, Chemistry, Biology), the practical component includes
 laboratory experiments and record books. For Computer Science, practicals include programming
 exercises and project demonstrations.
 
@@ -1527,7 +1527,7 @@ calculus, linear programming, and probability in Class 12. Key emphasis areas in
 
 - **Class 9-10:** Number systems, polynomials, coordinate geometry, trigonometry introduction,
   statistics, probability
-- **Class 11:** Sets, relations, functions, mathematical induction, complex numbers, sequences and
+- **[Class 11](/glossary/):** Sets, relations, functions, mathematical induction, complex numbers, sequences and
   series, straight lines, conic sections, limits and derivatives
 - **Class 12:** Relations and functions, inverse trigonometry, matrices and determinants, continuity
   and differentiability, applications of derivatives, integrals, differential equations, vectors,
@@ -1568,7 +1568,7 @@ and Vistas (Class 12) or First Flight and Footprints without Feet (Class 10).
    every chapter thoroughly, including in-text questions, exercises, and summaries.
 2. **Solve previous year papers** -- Practising the last 5-10 years" board exam papers is the single
    most effective preparation strategy. CBSE papers follow predictable patterns.
-3. **Use the marking scheme** -- CBSE's official marking schemes show exactly how marks are
+3. **Use the [marking scheme](/glossary/)** -- CBSE's official marking schemes show exactly how marks are
    allocated. Practise writing answers in the format expected by examiners.
 4. **Focus on concepts, not rote learning** -- While memorisation of formulas and definitions is
    necessary, CBSE increasingly tests conceptual understanding and application.
@@ -1640,10 +1640,10 @@ URL: https://cbse.wyattau.com/maths/
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Mathematics** syllabus (NCERT). It is structured by
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Mathematics** syllabus (NCERT). It is structured by
 topic with definitions, key results, worked examples, and exam-focused advice.
 
-The CBSE Class 12 board exam carries **80 marks** (theory) + **20 marks** (internal assessment). The
+The CBSE [Class 12](/glossary/) board exam carries **80 marks** (theory) + **20 marks** ([internal assessment](/glossary/)). The
 paper consists of objective questions (MCQs), short-answer questions (2-3 marks), and long-answer
 questions (5-6 marks).
 
@@ -2186,7 +2186,7 @@ $$
 
 1. **Show all working.** CBSE awards method marks even if the final answer is wrong. Never skip steps.
 2. **Manage time carefully.** The paper is 3 hours; spend roughly 1 minute per mark. Attempt all questions.
-3. **Memorise the NCERT formulas.** Most exam questions are directly based on NCERT textbook derivations and formulas.
+3. **Memorise the NCERT formulas.** Most exam questions are directly based on [NCERT textbook](/glossary/) derivations and formulas.
 4. **Draw clean diagrams.** In coordinate geometry and trigonometry, a well-labelled diagram often earns partial marks.
 5. **Check the domain of inverse trigonometric functions.** Marks are frequently lost by giving values outside the principal range.
 6. **Use step-marking strategy.** For 6-mark questions, write each step on a new line. Examiners look for specific intermediate results.
@@ -2268,10 +2268,10 @@ URL: https://cbse.wyattau.com/physics/
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Physics** syllabus (NCERT). It is organised by topic
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Physics** syllabus (NCERT). It is organised by topic
 with key concepts, equations, and exam-focused advice.
 
-The CBSE Class 12 Physics board exam carries **70 marks** (theory) + **30 marks** (practical). The
+The CBSE [Class 12](/glossary/) Physics board exam carries **70 marks** (theory) + **30 marks** (practical). The
 theory paper includes MCQs, very-short-answer (1-mark), short-answer (2-3 marks), and long-answer
 (5-mark) questions. Numerical problems carry approximately 15--20 marks.
 
@@ -2497,7 +2497,7 @@ $$
 V = IR
 $$
 
-**Resistivity:** $R = \rho\frac{L}{A}$
+**[Resistivity](/glossary/):** $R = \rho\frac{L}{A}$
 
 **Temperature dependence:** $R_T = R_0[1 + \alpha(T - T_0)]$
 
@@ -3139,7 +3139,7 @@ URL: https://cbse.wyattau.com/chemistry/solutions/colligative-properties/
 
 ## Colligative properties
 
-Study notes for CBSE Class 12 chemistry - Colligative properties.
+Study notes for CBSE [Class 12](/glossary/) chemistry - Colligative properties.
 
 ## Key Concepts
 
@@ -3282,7 +3282,7 @@ URL: https://cbse.wyattau.com/chemistry/solid-state/crystal-structure/
 
 ## Crystal structure
 
-Study notes for CBSE Class 12 chemistry - Crystal structure.
+Study notes for CBSE [Class 12](/glossary/) chemistry - Crystal structure.
 
 ## Key Concepts
 
@@ -3718,7 +3718,7 @@ $$
 
 ## Intuition
 
-**The -OH group is a double-edged sword:** Think of the hydroxyl group as a magnetic pull on electrons. In alcohols, it pulls electron density toward itself, making the O-H bond polar and the carbon slightly positive. This polarity drives most of alcohol chemistry, nucleophiles attack the carbon, acids efficiently donate the proton, and the oxygen can participate in hydrogen bonding.
+**The -OH group is a double-edged sword:** Think of the hydroxyl group as a magnetic pull on electrons. In alcohols, it pulls electron density toward itself, making the O-H [bond](/glossary/) polar and the carbon slightly positive. This polarity drives most of alcohol chemistry, nucleophiles attack the carbon, acids efficiently donate the proton, and the oxygen can participate in hydrogen bonding.
 
 **Why it matters:** Alcohols are the bridge between simple organic molecules and complex pharmaceuticals. The ability to oxidize, dehydrate, and form ethers makes them essential intermediates in synthesis. Understanding acidity trends helps predict which reactions will work.
 
@@ -3798,7 +3798,7 @@ These carbonyl compounds are among the most important functional groups in organ
 
 **Solution:**
 
-HCN adds across the C=O bond:
+HCN adds across the C=O [bond](/glossary/):
 
 $$
 \text{CH}_3\text{CHO} + \text{HCN} \rightarrow \text{CH}_3\text{CH(OH)(CN)}
@@ -4028,7 +4028,7 @@ Amines are found in amino acids, neurotransmitters, pharmaceuticals (ephedrine, 
 
 ## Intuition
 
-**Amines are ammonia wearing different hats:** Picture ammonia (NH₃) with its lone pair of electrons sitting on nitrogen like a raised hand ready to bond. When you replace one or more hydrogens with carbon groups, you get amines. The more alkyl groups you add, the more you push electron density onto nitrogen, making it more eager to accept protons, until steric crowding gets in the way.
+**Amines are ammonia wearing different hats:** Picture ammonia (NH₃) with its lone pair of electrons sitting on nitrogen like a raised hand ready to [bond](/glossary/). When you replace one or more hydrogens with carbon groups, you get amines. The more alkyl groups you add, the more you push electron density onto nitrogen, making it more eager to accept protons, until steric crowding gets in the way.
 
 **Why it matters:** Amines are everywhere in biology, amino acids, neurotransmitters, caffeine, and most drugs contain nitrogen. Understanding basicity trends helps predict drug absorption, and diazonium chemistry enables the synthesis of azo dyes used in textiles and food coloring.
 
@@ -4096,7 +4096,7 @@ Biomolecules are organic molecules essential for life. This topic covers carbohy
 - Monosaccharides: glucose, fructose, galactose (cannot be hydrolyzed)
 - Disaccharides: sucrose, maltose, lactose (two monosaccharides linked)
 - Polysaccharides: starch, cellulose, glycogen (many monosaccharides)
-- Glycosidic bond: links monosaccharides (loss of water)
+- Glycosidic [bond](/glossary/): links monosaccharides (loss of water)
 - Proteins: polymers of amino acids linked by peptide bonds
 - Amino acids: contain $-\text{NH}_2$ and $-\text{COOH}$ groups
 - Peptide bond: $-\text{CO}-\text{NH}-$ (condensation of $-\text{COOH}$ and $-\text{NH}_2$)
@@ -4803,7 +4803,7 @@ The complex is paramagnetic (has unpaired electrons).
 
 **Solution:**
 
-This complex shows **linkage isomerism**. The NO$_2^-$ ligand can bond through:
+This complex shows **linkage isomerism**. The NO$_2^-$ ligand can [bond](/glossary/) through:
 
 - N (nitro): $-\text{NO}_2$ (nitro complex, yellow)
 - O (nitrito): $-\text{ONO}$ (nitrito complex, red)
@@ -5061,7 +5061,7 @@ Electrochemistry deals with the relationship between electrical energy and chemi
 - Standard electrode potential $E^\circ$ measures the tendency of a species to be reduced
 - Nernst equation relates cell potential to concentration: $E = E^\circ - \frac{RT}{nF} \ln Q$
 - Faraday's laws of electrolysis relate mass deposited to charge passed
-- Molar conductivity $\Lambda_m$ varies with concentration for weak electrolytes
+- [Molar conductivity](/glossary/) $\Lambda_m$ varies with concentration for weak electrolytes
 
 ## Worked Example 1, Galvanic Cell Potential
 
@@ -5434,7 +5434,7 @@ URL: https://cbse.wyattau.com/chemistry/haloalkanes/
 
 ## Haloalkanes and Haloarenes
 
-Haloalkanes are alkanes with one or more halogen atoms. They are important intermediates in organic synthesis due to the reactivity of the C-X bond.
+Haloalkanes are alkanes with one or more halogen atoms. They are important intermediates in organic synthesis due to the reactivity of the C-X [bond](/glossary/).
 
 ## Key Concepts
 
@@ -5653,7 +5653,7 @@ With 3 bonding pairs and 2 lone pairs, the lone pairs occupy equatorial position
 
 Molecular shape: **T-shaped** (see-saw arrangement of lone pairs gives T-shaped molecule).
 
-Bond angles: approximately $90°$ and $180°$ (slightly less due to lone pair repulsion).
+[Bond](/glossary/) angles: approximately $90°$ and $180°$ (slightly less due to lone pair repulsion).
 
 **Common mistake:** Assuming the shape is trigonal bipyramidal. The lone pairs reduce the molecular geometry to T-shaped.
 
@@ -5792,7 +5792,7 @@ $$
 n\text{CH}_2=\text{CHCl} \xrightarrow{\text{initiator}} \left[-\text{CH}_2-\text{CHCl}-\right]_n
 $$
 
-The double bond opens and monomers add end-to-end.
+The double [bond](/glossary/) opens and monomers add end-to-end.
 
 **Common mistake:** Drawing the polymer with double bonds still present. In addition polymerization, the double bond becomes a single bond.
 
@@ -8659,7 +8659,7 @@ URL: https://cbse.wyattau.com/mathematics/matrices/matrix-operations/
 
 ## Matrix operations
 
-Study notes for CBSE Class 12 mathematics - Matrix operations.
+Study notes for CBSE [Class 12](/glossary/) mathematics - Matrix operations.
 
 ## Key Concepts
 
@@ -9155,7 +9155,7 @@ URL: https://cbse.wyattau.com/physics/electrostatics/electric-field/
 
 ## Electric field
 
-Study notes for CBSE Class 12 physics - Electric field.
+Study notes for CBSE [Class 12](/glossary/) physics - Electric field.
 
 ## Key Concepts
 
@@ -9579,7 +9579,7 @@ $$
 
 ## Intuition
 
-Atoms are tiny solar systems where electrons orbit the nucleus in quantized energy levels. When an electron jumps between levels, it emits or absorbs a photon with energy exactly equal to the gap -- this is why atoms produce discrete spectral lines rather than a continuous rainbow. The nucleus holds protons and neutrons together with the strong nuclear force, and the mass defect tells you how much energy is locked in that bond. Radioactive decay is random at the individual atom level but predictable in bulk: the half-life tells you how long it takes for half the atoms to decay, regardless of how many you start with.
+Atoms are tiny solar systems where electrons orbit the nucleus in quantized energy levels. When an electron jumps between levels, it emits or absorbs a photon with energy exactly equal to the gap -- this is why atoms produce discrete spectral lines rather than a continuous rainbow. The nucleus holds protons and neutrons together with the strong nuclear force, and the mass defect tells you how much energy is locked in that [bond](/glossary/). Radioactive decay is random at the individual atom level but predictable in bulk: the half-life tells you how long it takes for half the atoms to decay, regardless of how many you start with.
 
 ## Common Mistakes
 
@@ -9646,7 +9646,7 @@ Current electricity deals with the flow of electric charge through conductors. I
 ## Key Concepts
 
 - Ohm's law: $V = IR$ (for ohmic conductors at constant temperature)
-- Resistance: $R = \rho\frac{L}{A}$ where $\rho$ is resistivity, $L$ is length, $A$ is cross-sectional area
+- Resistance: $R = \rho\frac{L}{A}$ where $\rho$ is [resistivity](/glossary/), $L$ is length, $A$ is cross-sectional area
 - Series circuits: $R_{total} = R_1 + R_2 + ...$, current is same through all components
 - Parallel circuits: $\frac{1}{R_{total}} = \frac{1}{R_1} + \frac{1}{R_2} + ...$, voltage is same across all components
 - Kirchhoff's junction rule: $\sum I_{in} = \sum I_{out}$ (conservation of charge)
@@ -11360,7 +11360,7 @@ URL: https://cbse.wyattau.com/physics/mechanics/rotational-motion/
 
 ## Rotational motion
 
-Study notes for CBSE Class 12 physics - Rotational motion.
+Study notes for CBSE [Class 12](/glossary/) physics - Rotational motion.
 
 ## Key Concepts
 
@@ -11588,7 +11588,7 @@ URL: https://cbse.wyattau.com/physics/mechanics/work-energy-power/
 
 ## Work energy power
 
-Study notes for CBSE Class 12 physics - Work energy power.
+Study notes for CBSE [Class 12](/glossary/) physics - Work energy power.
 
 ## Key Concepts
 

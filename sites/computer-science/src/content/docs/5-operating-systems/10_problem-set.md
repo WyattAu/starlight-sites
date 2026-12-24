@@ -171,7 +171,7 @@ Gantt: $\lvert P_1(1) \rvert P_2(1) \rvert P_3(2) \rvert P_2(4) \rvert P_1(6) \r
 <details>
 <summary>Problem 7, Critical Section</summary>
 
-Show that the following solution to the critical section problem is incorrect (Peterson's algorithm
+Show that the following solution to the critical section problem is incorrect (Peterson's [algorithm](/glossary/)
 with the order of `flag[i] = true` and `turn = j` swapped):
 
 ```c
@@ -233,7 +233,7 @@ Without `empty` and `full` semaphores, the producer must busy-wait or use condit
 Semaphores provide **blocking** semantics: the producer blocks on `empty` when the buffer is full
 and is automatically woken when a consumer signals `empty`. Using only `mutex` either causes
 Busy-waiting (wasting CPU cycles) or requires the programmer to correctly implement the Wait/signal
-protocol, which is exactly what semaphores encapsulate.
+[protocol](/glossary/), which is exactly what semaphores encapsulate.
 
 </details>
 
@@ -389,7 +389,7 @@ _FIFO (4 frames):_
 
 Let me redo FIFO more carefully. FIFO replaces the oldest page in memory.
 
-Frames after each reference (FIFO queue, front = oldest):
+Frames after each reference (FIFO [queue](/glossary/), front = oldest):
 
 <div class="table-wrap">
 
@@ -436,7 +436,7 @@ _LRU (4 frames):_ LRU replaces the least recently used page.
 
 </div>
 
-LRU faults: **10**. LRU does not exhibit Belady's anomaly (it is a stack algorithm), but in this
+LRU faults: **10**. LRU does not exhibit Belady's anomaly (it is a [stack](/glossary/) algorithm), but in this
 Particular reference string, 3 and 4 frames happen to produce the same count under LRU.
 
 </details>

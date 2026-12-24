@@ -21,7 +21,7 @@ categories:
 
 ## Instruction Reordering and Happens-Before
 
-This section covers the as-if rule and compiler reordering, CPU-level store buffers and load
+This section covers the as-if rule and [compiler](/glossary/) reordering, CPU-level store buffers and load
 Buffers, the happens-before and synchronizes-with relationships, sequential consistency vs relaxed
 Consistency, and a demonstration of reordering effects across architectures.
 
@@ -39,11 +39,11 @@ Concretely, the compiler may reorder:
 1. **Independent loads**: Two loads from different addresses may be reordered freely.
 2. **Store-buffering**: A store followed by a load to a different address may be reordered so the
    load executes first.
-3. **Common subexpression elimination**: A load may be hoisted out of a loop, potentially reading
+3. **Common subexpression elimination**: A load may be hoisted out of a [loop](/glossary/), potentially reading
    stale data.
 
 The as-if rule is the root cause of most multi-threading bugs. The compiler does not know about
-other threads and is free to optimize as if the current thread were the only one running.
+other threads and is free to optimize as if the current [thread](/glossary/) were the only one running.
 
 ### Formal Definition of the As-If Rule
 
@@ -99,7 +99,7 @@ data[0] = 3;
 
 ## CPU-Level Reordering
 
-Even if the compiler emits instructions in program order, the CPU may reorder them at runtime.
+Even if the compiler emits instructions in program order, the CPU may reorder them at [runtime](/glossary/).
 Different architectures have different memory models:
 
 ### Store Buffers
@@ -223,7 +223,7 @@ Sequenced-before relation is determined by the abstract machine's evaluation ord
 
 - In a single expression, the order is determined by operator precedence and sequencing rules.
 - Between statements, the order is top-to-bottom.
-- Function arguments are **unsequenced** with respect to each other (prior to C++17). In C++17, the
+- [Function](/glossary/) arguments are **unsequenced** with respect to each other (prior to C++17). In C++17, the
   operands of `=` are indeterminately sequenced.
 
 $$
@@ -236,11 +236,11 @@ The **happens-before** relation [N4950 §6.9.4.1] is a strict partial order ($\p
 within a single execution. If evaluation $A$ happens-before evaluation $B$ Then $B$ observes all Side
 effects of $A$.
 
-The happens-before relation is the **transitive closure** of:
+The happens-before relation is the **transitive [closure](/glossary/)** of:
 
 1. **Sequenced-before** ($\xrightarrow{\mathrm{seq}}$): Within a single thread, operations are
    ordered by the abstract machine.
-2. **Synchronizes-with**: A release operation on an atomic object $M$ in thread $A$
+2. **Synchronizes-with**: A release operation on an atomic [object](/glossary/) $M$ in thread $A$
    **synchronizes-with** an acquire operation on $M$ in thread $B$ if $B$ reads a value written (or
    released) by $A$.
 3. **Sequenced-before is transitive**: If $A \xrightarrow{\mathrm{seq} B}$ and
@@ -277,7 +277,7 @@ $\square$
 
 ## Synchronizes-With Relationship
 
-A release store to an atomic variable in thread 1 **synchronizes-with** an acquire load of that same
+A release store to an atomic [variable](/glossary/) in thread 1 **synchronizes-with** an acquire load of that same
 Variable in thread 2 if the load reads the value stored (or a value written later by a release
 Operation) [N4950 §31.7.5]:
 
@@ -408,7 +408,7 @@ A common source of confusion is the relationship between `volatile`, `std::atomi
 | Feature                 | `volatile`                         | `std::atomic`                         | `std::mutex`                    |
 | :---------------------- | :--------------------------------- | :------------------------------------ | :------------------------------ |
 | **Compiler reordering** | Prevents some optimizations        | Prevents (based on memory order)      | Prevents (acquire/release)      |
-| **CPU reordering**      | No effect                          | Prevents (based on memory order)      | Prevents (mfence/lock prefix)   |
+| **CPU reordering**      | No effect                          | Prevents (based on memory order)      | Prevents (mfence/[lock](/glossary/) prefix)   |
 | **Atomicity**           | No                                 | Yes                                   | Yes                             |
 | **Thread safety**       | No                                 | Yes (for individual variables)        | Yes (for arbitrary scopes)      |
 | **Performance**         | Low overhead (but incorrect)       | Low-medium (hardware instructions)    | High (syscall on contention)    |
@@ -425,7 +425,7 @@ to plain `str`/`ldr` without barriers.
 Atomicity and configurable memory ordering.
 
 **`std::mutex` is the safest tool.** It provides the strongest guarantees (sequentially consistent
-Acquire/release semantics) at the cost of potential kernel-level contention.
+Acquire/release [semantics](/glossary/)) at the cost of potential kernel-level contention.
 
 ## Architecture-Specific Memory Models
 
@@ -489,7 +489,7 @@ ARMv8 provides a **weakly ordered** model with optional barrier instructions:
 
 </div>
 
-This means that code relying on "it works on x86" without proper atomics will break when ported to
+This means that code relying on "it works on x86" without proper atomics will [break](/glossary/) when ported to
 ARM (Apple Silicon, Android) or RISC-V (embedded).
 
 ## MESI Cache Protocol Overview
@@ -500,7 +500,7 @@ Provides essential intuition for understanding memory ordering:
 
 <div class="table-wrap">
 
-| State             | Description                                                     |
+| [State](/glossary/)             | Description                                                     |
 | :---------------- | :-------------------------------------------------------------- |
 | **M** (Modified)  | This cache has the only valid copy; it differs from main memory |
 | **E** (Exclusive) | This cache has the only valid copy; it matches main memory      |
@@ -565,7 +565,7 @@ void consumer() {
 
 A release fence $F_r$ **synchronizes-with** an acquire fence $F_a$ if [N4950 §31.7.7]:
 
-1. There exists an atomic operation $X$ such that $F_r$ is sequenced-before $X$ and $X$ is
+1. There exists an [atomic operation](/glossary/) $X$ such that $F_r$ is sequenced-before $X$ and $X$ is
    sequenced-before $F_a$.
 2. $X$ reads a value written by (or releases-after) an atomic operation $Y$ that is sequenced-after
    $F_r$.
@@ -683,7 +683,7 @@ Not ordered by happens-before, the behavior is undefined [N4950 §6.9.4.1].
 3. For non-atomic accesses, the standard is even stricter: any concurrent conflicting access is UB,
    regardless of atomicity.
 4. The rationale: the compiler is free to optimize as-if the program is single-threaded. A data race
-   violates the as-if rule's assumptions, so all guarantees are void.
+   violates the as-if rule's assumptions, so all guarantees are [void](/glossary/).
 
 $\square$
 

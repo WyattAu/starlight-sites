@@ -56,7 +56,7 @@ classifying the gauge field configuration.
 
 ### 9.3 Minimal Surfaces
 
-A **minimal surface** is a surface with zero mean curvature $H = 0$. Such surfaces locally
+A **minimal surface** is a surface with zero [mean](/glossary/) curvature $H = 0$. Such surfaces locally
 minimise area and arise as soap films spanning wire frames.
 
 **Plateau's Problem.** Given a closed curve in $\mathbb{R}^3$, find the surface of minimal area
@@ -182,7 +182,7 @@ In Riemannian geometry the metric is positive-definite, but as a rule relativity
 A minimal surface has zero mean curvature $H = 0$, not zero Gaussian curvature $K$. The catenoid and helicoid are classic examples of minimal surfaces with non-zero Gaussian curvature. Students frequently confuse $H = 0$ with $K = 0$, which would describe a flat surface.
 
 **Mistake 3: Misapplying the Gauss-Bonnet theorem to non-compact or open surfaces**
-The theorem $\int_M K\, dA = 2\pi\chi(M)$ requires $M$ to be compact. Students sometimes attempt to apply it to open surfaces like the plane or hyperbolic space, where the integral diverges and the formula does not hold. The theorem is fundamentally a statement about compact topology.
+The theorem $\int_M K\, dA = 2\pi\chi(M)$ requires $M$ to be compact. Students sometimes attempt to apply it to open surfaces like the plane or hyperbolic space, where the [integral](/glossary/) diverges and the formula does not hold. The theorem is fundamentally a statement about compact [topology](/glossary/).
 
 ## Related in this track
 

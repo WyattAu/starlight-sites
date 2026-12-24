@@ -97,7 +97,7 @@ on that order.* Everything else in testing; LRTs, score tests, Wald tests,
 most of applied practice; is the attempt to use this test when $\theta_1$ is
 not a single point.
 
-**Corollary (UMP for one-sided alternatives).** For one-parameter exponential
+**Corollary (UMP for one-sided alternatives).** For one-[parameter](/glossary/) exponential
 families with $\eta(\theta)$ increasing; the normal with known variance,
 Bernoulli, Poisson; the test rejecting for large $\bar X$ is UMP for
 $H_0: \theta \leq \theta_0$ against $H_1: \theta > \theta_0$.
@@ -165,7 +165,7 @@ Read the definition against the common errors:
   not random, in the supremum; no probability statement about $\theta$ is being
   made. (That statement is a posterior, and needs a prior; page 5.)
 - A $p$-value is **not** the probability of the result being "due to chance".
-  It is a tail probability under a model.
+  It is a tail probability under a [model](/glossary/).
 - A large $p$-value is **not** evidence for $H_0$. The test was designed so that
   large $p$-values occur under $H_0$ with high probability; failing to reject is
   the designed *default*, not a finding. Absence of evidence is not evidence of

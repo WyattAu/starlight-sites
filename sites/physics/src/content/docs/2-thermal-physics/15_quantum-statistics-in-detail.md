@@ -17,7 +17,7 @@ description: "Quantum Statistics in Detail: comprehensive educational content no
 }
 </script>
 
-**History.** The two quantum distributions arrived within two years of each other. Satyendra Nath Bose sent his photon-counting derivation to Albert Einstein in 1924; Einstein translated it himself, extended it to massive particles, and predicted the condensation now bearing both names. Enrico Fermi and Paul Dirac independently wrote down the fermion distribution in 1926, after Wolfgang Pauli's 1925 exclusion principle. Arnold Sommerfeld applied the Fermi gas to metals in 1928 and resolved a puzzle the classical Drude model had carried since 1900: why conduction electrons, apparently thousands of degrees hot, contribute almost nothing to the heat capacity.
+**History.** The two quantum distributions arrived within two years of each other. Satyendra Nath Bose sent his [photon](/glossary/)-counting derivation to Albert Einstein in 1924; Einstein translated it himself, extended it to massive particles, and predicted the condensation now bearing both names. Enrico Fermi and Paul Dirac independently wrote down the fermion distribution in 1926, after Wolfgang Pauli's 1925 exclusion principle. Arnold Sommerfeld applied the Fermi gas to metals in 1928 and resolved a puzzle the classical Drude model had carried since 1900: why conduction electrons, apparently thousands of degrees hot, contribute almost nothing to the [heat](/glossary/) capacity.
 
 **Ponder (attempt the counting).** The classical Maxwell-Boltzmann counting assumes distinguishable particles and unrestricted state occupation. Attempt to construct the two quantum corrections from the counting alone: what changes when a state holds at most one particle, and what changes when any number is allowed but the particles are indistinguishable?
 
@@ -79,7 +79,7 @@ The linear specific heat is a hallmark of degenerate Fermi systems.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Fermions: Pauli exclusion stacks the particles up the momentum ladder, and even at $T = 0$ the gas carries energy $\tfrac{3}{5} N \epsilon_F$. Degeneracy pressure is pure statistics, no interaction required. Bosons: no ceiling exists, and below $T_c$ the excited states can absorb only a bounded number (the thermal cloud saturates when $n \lambda^3$ reaches order one), so the surplus has nowhere to go but the ground state: a macroscopic fraction, $N_0/N = 1 - (T/T_c)^{3/2}$. Exclusion versus bunching: one cap, one attractor.
+Fermions: Pauli exclusion stacks the particles up the [momentum](/glossary/) ladder, and even at $T = 0$ the gas carries energy $\tfrac{3}{5} N \epsilon_F$. Degeneracy pressure is pure statistics, no interaction required. Bosons: no ceiling exists, and below $T_c$ the excited states can absorb only a bounded number (the thermal cloud saturates when $n \lambda^3$ reaches order one), so the surplus has nowhere to go but the ground state: a macroscopic fraction, $N_0/N = 1 - (T/T_c)^{3/2}$. Exclusion versus bunching: one cap, one attractor.
 
 </div>
 </details>
@@ -185,7 +185,7 @@ Quantum statistics is the story of two fundamentally different types of matter. 
 
 ## Common Pitfalls
 
-1. **Confusing FD and BE limits:** At high temperature ($T \gg T_F$ or $T \gg T_c$), both distributions reduce to the Maxwell--Boltzmann distribution. The quantum statistical corrections vanish when the interparticle spacing is much larger than the thermal de Broglie wavelength.
+1. **Confusing FD and BE limits:** At high temperature ($T \gg T_F$ or $T \gg T_c$), both distributions reduce to the Maxwell--Boltzmann distribution. The quantum statistical corrections vanish when the interparticle spacing is much larger than the thermal [de Broglie wavelength](/glossary/).
 
 2. **Chemical potential for bosons:** For bosons, $\mu$ must always be less than the ground state energy. Setting $\mu > \epsilon_0$ gives negative occupation numbers, which is unphysical. At $T_c$, $\mu \to 0$ (for a free gas with $\epsilon_0 = 0$).
 
@@ -227,7 +227,7 @@ Quantum statistics is the story of two fundamentally different types of matter. 
 :::note[Quick check]
 
 1. (E) Compute the mean occupancy of a single-particle state whose energy sits $0.1\,kT$ above the chemical potential: once for fermions, once for bosons. Compare the two numbers and state what one sign change bought.
-2. (E) For copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$), compute the Fermi energy in electron-volts and the Fermi velocity. Verify the Fermi velocity against a rough number: $E_F = \tfrac{1}{2}m_ev_F^2$.
+2. (E) For copper ($n = 8.5\times10^{28}\,\text{m}^{-3}$), compute the Fermi energy in electron-volts and the Fermi [velocity](/glossary/). Verify the Fermi velocity against a rough number: $E_F = \tfrac{1}{2}m_ev_F^2$.
 3. (M) Show that the chemical potential must *fall* with temperature: require the Fermi-Dirac integral to keep the particle number fixed as the distribution smears, and compute the shift for copper at room temperature.
 4. (M) Derive the Bose-Einstein condensation temperature $T_c = \frac{3.3\,\hbar^2 n^{2/3}}{m k_B}$ by asking when the excited states saturate, and compute $T_c$ for rubidium-87 at $n = 1\times10^{20}\,\text{m}^{-3}$.
 5. (H) Trap: "Below $T_c$ the ground-state occupancy becomes infinite, so the excited states are empty." Diagnose the error, compute the excited fraction at $T = T_c/2$, and state what the ground state actually absorbs.
@@ -293,7 +293,7 @@ population as the death of another.
 \times10^{-18}) \approx 3.8\times10^{10}\,\text{Pa} = 38\,\text{GPa}$:
 hundreds of thousands of atmospheres of pure Pauli pressure at zero
 temperature. The metal does not explode because the Coulomb attraction
-to the ion lattice balances it exactly in equilibrium: the electrons'
+to the ion lattice balances it exactly in [equilibrium](/glossary/): the electrons'
 degeneracy and their binding to the ions are two sides of one
 self-consistent bookkeeping.
 

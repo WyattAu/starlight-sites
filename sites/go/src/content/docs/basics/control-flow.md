@@ -45,7 +45,7 @@ if err := doSomething(); err != nil {
 // err is not accessible here -- scoped to the if block
 ```
 
-This keeps the variable scoped to where it is needed and avoids polluting the enclosing function
+This keeps the variable scoped to where it is needed and avoids polluting the enclosing [function](/glossary/)
 Scope.
 
 ### Idiomatic Error Check
@@ -96,7 +96,7 @@ case x > 0:
 
 ### Type Switch
 
-A type switch compares types rather than values. It is used with interface values:
+A [type switch](/glossary/) compares types rather than values. It is used with [interface](/glossary/) values:
 
 ```go
 func inspect(i interface{}) {
@@ -208,7 +208,7 @@ for i, r := range s {
 
 #### Range over Channel
 
-Receives values from a channel until it is closed:
+Receives values from a [channel](/glossary/) until it is closed:
 
 ```go
 ch := make(chan int, 3)
@@ -244,7 +244,7 @@ for i := range items {
 fmt.Println(items) // [{2} {4} {6}]
 ```
 
-For pointers, the copy is still a pointer but dereferences the same underlying data:
+For pointers, the copy is still a [pointer](/glossary/) but dereferences the same underlying data:
 
 ```go
 items := []*int{new(int), new(int), new(int)}
@@ -374,7 +374,7 @@ Functions execute.
    default. This is a feature, not a bug, but surprises C programmers.
 
 2. **Modifying loop variable captures in closures.** The loop variable is reused across iterations.
-   Capturing it in a closure captures the same variable:
+   Capturing it in a [closure](/glossary/) captures the same variable:
 
    ```go
    for _, v := range values {
@@ -390,7 +390,7 @@ Fix: pass as an argument `go func(val int) { ... }(v)`.
    large loops, this can exhaust memory. Use an immediately-invoked function or call the cleanup
    directly.
 
-2. **Range over `nil` map/slice is safe.** `for range nil` does nothing -- it does not panic. This
+2. **Range over `nil` map/[slice](/glossary/) is safe.** `for range nil` does nothing -- it does not panic. This
    is by design.
 
 3. **Range copies values.** Modifying the range variable does not modify the original element. Use
@@ -413,7 +413,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Go's control flow is deliberately simple. There is only one loop construct (for) that handles all iteration patterns -- classic, while, and infinite loops. Switch cases break automatically unless you explicitly fall through, which prevents accidental fall-through bugs from C. The defer keyword schedules cleanup to run when a function returns, executing in LIFO order so nested resources clean up correctly. Range copies values on each iteration, which means modifying the loop variable does not change the original collection -- use index-based access for mutations. Closures capture variables by reference, so loop variables shared across goroutines can cause surprising behavior unless you pass them as arguments.
+Go's control flow is deliberately simple. There is only one loop construct (for) that handles all iteration patterns -- classic, while, and infinite loops. Switch cases break automatically unless you explicitly fall through, which prevents accidental fall-through bugs from C. The [defer](/glossary/) keyword schedules cleanup to run when a function returns, executing in LIFO order so nested resources clean up correctly. Range copies values on each iteration, which means modifying the loop variable does not change the original collection -- use index-based access for mutations. Closures capture variables by reference, so loop variables shared across goroutines can cause surprising behavior unless you pass them as arguments.
 
 ## Cross-References
 

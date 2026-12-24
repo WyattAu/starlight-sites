@@ -16,28 +16,28 @@ description: "Coordinate-free linear algebra: vector spaces, dual spaces, quotie
 **The Defect.** The standard linear algebra course starts with matrices and row
 reduction, a computational approach that treats vectors as column arrays and
 linear maps as grids of numbers. This works for computation but obscures the
-geometry: a vector is not a column of numbers; a linear map is not a grid. The
+geometry: a [vector](/glossary/) is not a column of numbers; a linear map is not a grid. The
 coordinate-free approach of Sergei Treil's *Linear Algebra Done Wrong* treats
-vectors as abstract elements of a vector space and linear maps as
+vectors as abstract elements of a [vector space](/glossary/) and linear maps as
 structure-preserving functions, introducing coordinates only at the very end as
 a computational convenience. This page follows that approach.
 
 **The One-Line Reveal.** The entire page follows from one definition: a vector
-space is a set with addition and scalar multiplication satisfying eight axioms.
+space is a set with addition and [scalar multiplication](/glossary/) satisfying eight axioms.
 Everything else (dual spaces, quotient spaces, exterior algebra, determinants)
 is constructed from this single definition by universal properties and
 dimension counting.
 
 **Scope.** All vector spaces in this course are *finitely generated*: spanned
 by finitely many vectors. For spaces not spanned by any finite list, even the
-existence of a basis is equivalent to the axiom of choice; that set-theoretic
+existence of a [basis](/glossary/) is equivalent to the axiom of choice; that set-theoretic
 territory is never needed downstream and is avoided here. A **field** is a
 system of scalars with addition, multiplication, and division, of
 characteristic different from $2$, such as $\mathbb{Q}$, $\mathbb{R}$, or
 $\mathbb{C}$; nothing below uses more than the field axioms together with $2
 \neq 0$, which the polarisation step of Lemma 4.4 needs.
 
-**History.** The determinant predates the vector space by more than a century: Leibniz introduced determinant-like expressions in 1693, and Cayley formalised the notation in 1841. The abstract definition of a vector space came later still (Peano in 1888, via his *Calcolo Geometrico*), which is why this page can define determinants before it ever states what a vector space is.
+**History.** The [determinant](/glossary/) predates the vector space by more than a century: Leibniz introduced determinant-like expressions in 1693, and Cayley formalised the notation in 1841. The abstract definition of a vector space came later still (Peano in 1888, via his *Calcolo Geometrico*), which is why this page can define determinants before it ever states what a vector space is.
 
 ## 1. Vector Spaces and Linear Maps
 
@@ -48,7 +48,7 @@ identity, additive inverses, scalar identity $1v = v$, compatibility
 $(\alpha\beta)v = \alpha(\beta v)$, and distributivity of scalar
 multiplication over vector addition and over scalar addition.
 
-**Definition.** A function $T: V \to W$ between vector spaces is a **linear
+**Definition.** A [function](/glossary/) $T: V \to W$ between vector spaces is a **linear
 map** if $T(\alpha u + \beta v) = \alpha T(u) + \beta T(v)$ for all $u, v \in
 V$ and $\alpha, \beta \in k$. The set of all linear maps from $V$ to $W$ is
 denoted $\operatorname{Hom}(V, W)$ or $L(V, W)$.
@@ -81,7 +81,7 @@ every $i$. $\blacksquare$
 a basis.
 
 **Proof.** Among all lists spanning $V$, choose one of minimal length,
-$w_1, \dots, w_m$. If it were dependent, some nontrivial combination
+$w_1, \dots, w_m$. If it were dependent, some nontrivial [combination](/glossary/)
 $\sum_i a_i w_i = 0$ would have $a_p \neq 0$ for some $p$; solving gives
 $w_p = -a_p^{-1} \sum_{i \neq p} a_i w_i$. Deleting $w_p$ leaves a shorter
 list that still spans: any expression over the full list can be rewritten with
@@ -147,7 +147,7 @@ $b = 0$, and then all $a_i = 0$ by independence; so the longer list is
 independent, contradicting maximality. Hence the $u$'s span $U$.
 $\blacksquare$
 
-**Theorem 1.7 (rank–nullity).** For every linear map $T: V \to W$,
+**Theorem 1.7 ([rank](/glossary/)–nullity).** For every linear map $T: V \to W$,
 
 $$
 \dim V = \dim \ker T + \dim \operatorname{im} T.
@@ -401,7 +401,7 @@ The trap is adding vectors from different cosets: representatives must be chosen
 This section constructs the determinant honestly: not as an opaque formula,
 but as the unique normalised alternating multilinear form, with the formula
 *derived* rather than decreed. The only combinatorial input is the sign of a
-permutation, which is proved from scratch.
+[permutation](/glossary/), which is proved from scratch.
 
 ### Permutations and their sign
 
@@ -429,7 +429,7 @@ orbit $c$ is the identity and $\rho$ reproduces $\sigma$), and $\rho$ moves
 strictly fewer elements than $\sigma$. Induct on the number of moved
 elements. $\blacksquare$
 
-**Lemma 4.2 (the sign polynomial).** Let
+**Lemma 4.2 (the sign [polynomial](/glossary/)).** Let
 $P = \prod_{1 \leq i < j \leq n} (x_i - x_j)$, a polynomial in
 $x_1, \dots, x_n$. Swapping the variables $x_p$ and $x_q$ (with $p < q$)
 carries $P$ to $-P$.
@@ -583,7 +583,7 @@ $\sigma$-term is $\operatorname{sgn}(\sigma) \prod_l \delta_{\sigma(l), l}$:
 nonzero only if $\sigma(l) = l$ for every $l$, i.e. $\sigma =
 \operatorname{id}$, contributing $+1 \cdot 1 = 1$. $\blacksquare$
 
-**Definition (determinant).** The **determinant** of an $n \times n$ matrix
+**Definition (determinant).** The **determinant** of an $n \times n$ [matrix](/glossary/)
 $B = (b_{ij})$ is the value of the Leibniz form on its columns:
 $\det B = \sum_{\sigma} \operatorname{sgn}(\sigma) b_{\sigma(1) 1} \cdots
 b_{\sigma(n) n}$. The **determinant** of a linear map $T: V \to V$ is
@@ -929,8 +929,8 @@ alternating form, with the Leibniz formula derived rather than decreed.
 
 ### Where to go next
 
-- [Level 2: Topology](/17-core-course/2a-topology/) – continuity,
-  connectedness, and compactness proved from the open-set axioms, building
+- [Level 2: Topology](/17-core-course/2a-topology/) – [continuity](/glossary/),
+  connectedness, and [compactness](/glossary/) proved from the open-set axioms, building
   directly on the quotient and universal-property machinery of this page.
 - [Real Analysis](/3-real-analysis/) – the rigorous
   $\varepsilon$–$\delta$ foundations that underpin the measure theory of

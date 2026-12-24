@@ -49,7 +49,7 @@ Inorganic chemistry covers the chemistry of all elements except carbon in its pr
 
 ## Key Concepts
 
-Transition metal chemistry is characterised by the formation of coordination compounds, in which a central metal ion is surrounded by ligands donating electron pairs. Crystal field theory explains the colour and magnetic properties of these compounds by considering how ligand electric fields split the $d$-orbital energy levels. The magnitude of this splitting ($\Delta$) determines whether a complex is high-spin or low-spin.
+[Transition metal](/glossary/) chemistry is characterised by the formation of coordination compounds, in which a central metal ion is surrounded by ligands donating electron pairs. [Crystal field theory](/glossary/) explains the colour and magnetic properties of these compounds by considering how [ligand](/glossary/) electric fields split the $d$-orbital energy levels. The magnitude of this splitting ($\Delta$) determines whether a complex is high-spin or low-spin.
 
 ## Worked Example: Coordination Number and Geometry
 
@@ -61,7 +61,7 @@ University-level inorganic chemistry notes covering coordination chemistry, orga
 
 ## Topics Covered
 
-- **Coordination Chemistry**: Ligands, geometry, crystal field theory, spectrochemical series
+- **Coordination Chemistry**: Ligands, geometry, crystal field [theory](/glossary/), spectrochemical series
 - **Organometallic Chemistry**: Metal-carbon bonds, catalysis, carbonyl complexes
 - **Materials Science**: Solid-state structures, semiconductors, superconductors
 - **Bioinorganic Chemistry**: Metalloenzymes, metal-based drugs
@@ -69,7 +69,7 @@ University-level inorganic chemistry notes covering coordination chemistry, orga
 ## Prerequisites
 
 - General chemistry (first-year university level)
-- Physical chemistry (thermodynamics, quantum mechanics)
+- Physical chemistry ([thermodynamics](/glossary/), quantum mechanics)
 - Basic spectroscopy principles
 
 ## How to Use These Notes
@@ -90,7 +90,7 @@ Each section includes:
 
 ## Intuition
 
-Inorganic chemistry covers the vast majority of the periodic table beyond carbon compounds. Coordination chemistry studies metal complexes where ligands donate electron pairs to a central metal ion, creating geometric arrangements that determine color, magnetism, and reactivity. Crystal field theory explains how the splitting of d-orbital energies in a ligand field produces characteristic colors and magnetic properties. Bioinorganic chemistry explores how metal centers in enzymes catalyze reactions, from oxygen transport by iron in hemoglobin to electron transfer by copper in cytochrome c oxidase. Inorganic materials include semiconductors, superconductors, and catalysts.
+Inorganic chemistry covers the vast majority of the [periodic table](/glossary/) beyond carbon compounds. Coordination chemistry studies metal complexes where ligands donate electron pairs to a central metal ion, creating geometric arrangements that determine color, magnetism, and reactivity. Crystal field theory explains how the splitting of d-orbital energies in a ligand field produces characteristic colors and magnetic properties. Bioinorganic chemistry explores how metal centers in enzymes catalyze reactions, from oxygen transport by iron in hemoglobin to electron transfer by copper in cytochrome c oxidase. Inorganic materials include semiconductors, superconductors, and catalysts.
 
 ## Study Tips
 
@@ -113,7 +113,7 @@ The trans effect governs the rate of ligand substitution in square planar comple
 
 ## Cross-References
 
-- **[Physical Chemistry](../1-physical-chemistry/):** Covers thermodynamics, kinetics, and quantum chemistry that underpin inorganic chemistry concepts.
+- **[Physical Chemistry](../1-physical-chemistry/):** Covers thermodynamics, [kinetics](/glossary/), and quantum chemistry that underpin inorganic chemistry concepts.
 - **[Organic Chemistry](../2-organic-chemistry/):** Covers reaction mechanisms and synthesis that complement inorganic coordination chemistry.
 - **[Coordination Chemistry](/3-inorganic-chemistry/coordination-chemistry/):** Detailed notes on transition metal complexes and ligand field theory.
 

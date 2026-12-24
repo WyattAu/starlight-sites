@@ -21,13 +21,13 @@ categories:
 
 ## Unique Ownership (std::unique_ptr) and EBO
 
-`std::unique_ptr` is the default smart pointer for exclusive ownership of heap-allocated objects. It
-is zero-overhead relative to a raw pointer, supports custom deleters with Empty Base Optimization,
+`std::unique_ptr` is the default [smart pointer](/glossary/) for exclusive ownership of heap-allocated objects. It
+is zero-overhead relative to a raw [pointer](/glossary/), supports custom deleters with Empty Base Optimization,
 And enforces move-only semantics that make ownership transfers explicit at the call site.
 
 ## 2.1 Definition
 
-`std::unique_ptr<T>` is a smart pointer that holds a heap-allocated object via exclusive ownership.
+`std::unique_ptr<T>` is a smart pointer that holds a heap-allocated [object](/glossary/) via exclusive ownership.
 Exactly one `unique_ptr` owns the pointed-to object at any time. When the `unique_ptr` is destroyed,
 The object is deleted [N4950 §20.11.1].
 
@@ -44,7 +44,7 @@ sizeof(std::unique_ptr<T>) == sizeof(T*)
 Always prefer `std::make_unique<T>(args...)` over `new T(args...)` [N4950 §20.11.3]. The reasons
 are:
 
-1. **Exception safety:** `make_unique` performs a single allocation. Expressions like
+1. **[Exception](/glossary/) safety:** `make_unique` performs a single allocation. Expressions like
    `f(unique_ptr<T>(new T), may_throw())` can leak if evaluation order causes `new T` to succeed but
    `may_throw()` throws before the `unique_ptr` is constructed.
 2. **No raw `new` exposure:** The `new` expression is hidden inside the factory, preventing
@@ -72,7 +72,7 @@ void use_widget() {
 
 ## 2.3 Move-Only Semantics
 
-`unique_ptr` deletes its copy constructor and copy assignment operator. Ownership can only be
+`unique_ptr` deletes its copy [constructor](/glossary/) and copy assignment operator. Ownership can only be
 Transferred via move:
 
 ```cpp
@@ -104,7 +104,7 @@ This makes the ownership transfer visible at the call site.
 `std::unique_ptr<T, D>` accepts a second template parameter: the **deleter type** `D`. The deleter
 is a callable invoked instead of `delete` when the `unique_ptr` is destroyed [N4950 §20.11.1.2].
 
-When the deleter is stateless (empty class, no captured data), the compiler applies **Empty Base
+When the deleter is stateless (empty [class](/glossary/), no captured data), the [compiler](/glossary/) applies **Empty Base
 Optimization (EBO)** and the deleter consumes zero bytes:
 
 ```cpp
@@ -171,7 +171,7 @@ Built-in types). If you need non-zero initialization, use `std::vector` or const
 ## 2.6 `unique_ptr` with Polymorphism
 
 `unique_ptr` is the canonical way to manage polymorphic objects. The deleter calls `delete` on the
-Base-class pointer, which correctly invokes the derived-class destructor via virtual dispatch [N4950
+Base-class pointer, which correctly invokes the derived-class [destructor](/glossary/) via virtual dispatch [N4950
 §11.7.3]. The base class **must** have a virtual destructor.
 
 ```cpp
@@ -306,7 +306,7 @@ int main() {
 ## 2.8 `unique_ptr` in Containers
 
 `std::vector<std::unique_ptr<T>>` is the standard pattern for polymorphic collections with unique
-Ownership. Elements must be moved in; the vector takes ownership.
+Ownership. Elements must be moved in; the [vector](/glossary/) takes ownership.
 
 ```cpp
 #include <iostream>
@@ -364,19 +364,19 @@ int main() {
 ```
 
 :::note
-Iterator invalidation on push_back amortized, only on reallocation). This makes it safe to hold raw
+[Iterator](/glossary/) invalidation on push_back amortized, only on reallocation). This makes it safe to hold raw
 Pointers to elements as long as no insertion triggers a reallocation.
 :::
 
 ## 2.9 `unique_ptr` and Incomplete Types (Pimpl Idiom)
 
-`unique_ptr` can hold a pointer to an **incomplete type** in a header file, as long as the deleter
+`unique_ptr` can hold a pointer to an **incomplete type** in a [header file](/glossary/), as long as the deleter
 is the default (stateless) deleter [N4950 §20.11.1]. This enables the **pimpl (pointer to
-Implementation)** idiom: hide implementation details from the header, reducing compilation
+Implementation)** idiom: hide implementation details from the header, reducing [compilation](/glossary/)
 Dependencies.
 
-The key constraint: the destructor (or any function that calls `delete`) must be defined in the
-Source file where the type is complete. A default-declared destructor in the header will attempt to
+The key constraint: the destructor (or any [function](/glossary/) that calls `delete`) must be defined in the
+[Source file](/glossary/) where the type is complete. A default-declared destructor in the header will attempt to
 Generate the body at each call site, causing errors.
 
 ```cpp
@@ -614,7 +614,7 @@ are transferring ownership to another mechanism (e.g., a C API that takes owners
 
 ### Using `unique_ptr` with Arrays Incorrectly
 
-`unique_ptr<T>` (singular) calls `delete`. Not `delete[]`. Using it with array-allocated memory is
+`unique_ptr<T>` (singular) calls `delete`. Not `delete[]`. Using it with [array](/glossary/)-allocated memory is
 Undefined behavior:
 
 ```cpp
@@ -658,7 +658,7 @@ int main() {
 ### Returning `unique_ptr` from Functions
 
 Returning `unique_ptr` by value does **not** require `std::move` at the return site. Named Return
-Value Optimization (NRVO) and implicit move semantics handle it:
+Value Optimization (NRVO) and implicit [move semantics](/glossary/) handle it:
 
 ```cpp
 #include <memory>

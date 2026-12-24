@@ -22,7 +22,7 @@ categories:
 
 ## Intuition
 
-Git's distributed architecture means every clone is a complete repository with full history, and remotes are directly pointers to other repositories. Push uploads your commits to a remote, fetch downloads new commits without merging, and pull combines fetch with merge. The distinction between bare repositories (server-side, no working directory) and non-bare repositories (developer workstations) explains why you cannot push to a non-bare repo by default. Understanding these operations is fundamental to collaborative development workflows.
+Git's distributed architecture means every [clone](/glossary/) is a complete repository with full history, and remotes are directly pointers to other repositories. [Push](/glossary/) uploads your commits to a [remote](/glossary/), fetch downloads new commits without merging, and [pull](/glossary/) combines fetch with [merge](/glossary/). The distinction between bare repositories (server-side, no working directory) and non-bare repositories (developer workstations) explains why you cannot push to a non-bare repo by default. Understanding these operations is fundamental to collaborative development workflows.
 
 ## Distributed Architecture
 
@@ -63,7 +63,7 @@ flowchart LR
 
 | Type                   | Working Directory | Purpose                                       |
 | ---------------------- | ----------------- | --------------------------------------------- |
-| **Non-bare** (default) | Yes               | Developer workstation, edit, commit, push    |
+| **Non-bare** (default) | Yes               | Developer workstation, edit, [commit](/glossary/), push    |
 | **Bare** (`--bare`)    | No                | Server-side repository, receives pushes only |
 
 </div>
@@ -80,7 +80,7 @@ $ git clone user@server:/path/to/project.git
 ```
 
 :::note
-remote's branch pointer, but the remote's working directory and index will not be updated, causing
+remote's [branch](/glossary/) pointer, but the remote's working directory and index will not be updated, causing
 inconsistencies. If you need a server-side repo with a working tree, use a **post-receive hook** to
 check out the files.
 
@@ -490,7 +490,7 @@ linked above.
 
 - [Branching](/git/03-branching-and-merging/branching/) covers the local branching operations that determine what gets pushed to remotes.
 - [Workflows](/git/04-remotes-and-workflows/workflows/) defines the team conventions for how remote operations are structured and coordinated.
-- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) extends remote operations into code review and collaborative merge processes.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) extends remote operations into [code review](/glossary/) and collaborative merge processes.
 
 ## Related in this track
 

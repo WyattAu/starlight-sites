@@ -22,7 +22,7 @@ categories:
 
 ## Stoichiometry and Formulae
 
-Stoichiometry is the quantitative study of chemical reactions, including mole calculations,
+[Stoichiometry](/glossary/) is the quantitative study of chemical reactions, including mole calculations,
 Balancing equations, and determining empirical and molecular formulae. It also covers titration
 Calculations at Higher Level.
 
@@ -359,7 +359,7 @@ $$
 
 1. **Balancing equations** -- always check atoms on both sides.
 2. **Molar mass units** -- use g/mol for mass calculations.
-3. **Limiting reagent** -- identify which reactant limits the reaction by comparing required vs
+3. **Limiting reagent** -- identify which reactant [limits](/glossary/) the reaction by comparing required vs
    available ratios.
 4. **Titration** -- use the average titre (excluding rough titration) and ensure the balanced
    equation gives the correct mole ratio.
@@ -861,7 +861,7 @@ Errors that vary unpredictably (e.g., reading a burette to different decimal pla
 | ------------------- | ------------------------------- | ----------------------- |
 | Parallax            | Reading meniscus at wrong angle | Read at eye level       |
 | Air bubbles         | In burette or pipette           | Tap to remove           |
-| Heat loss           | Calorimetry                     | Use insulated container |
+| [Heat](/glossary/) loss           | Calorimetry                     | Use insulated container |
 | Incomplete reaction | Not enough reagent              | Use excess              |
 | Impurities          | Sample not pure                 | Recrystallise           |
 
@@ -956,7 +956,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. [Bonding](/glossary/) is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 

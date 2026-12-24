@@ -21,16 +21,16 @@ categories:
 
 ## Overview of Swift Concurrency
 
-Swift's concurrency model provides **structured concurrency** -- asynchronous tasks are organised in
+[Swift](/glossary/)'s concurrency model provides **[structured concurrency](/glossary/)** -- asynchronous tasks are organised in
 a hierarchy where the lifetime of child tasks is bounded by their parent. This prevents common bugs
 like dangling callbacks, forgotten cleanup, and race conditions.
 
 Key components:
 
-- **async/await**: Asynchronous function syntax
+- **[async/await](/glossary/)**: Asynchronous function syntax
 - **Task**: Unit of asynchronous work
-- **Actor**: Isolated, thread-safe reference type
-- **Sendable**: Protocol for safe data transfer across concurrency boundaries
+- **[Actor](/glossary/)**: Isolated, thread-safe [reference type](/glossary/)
+- **[Sendable](/glossary/)**: [Protocol](/glossary/) for safe data transfer across concurrency boundaries
 - **@MainActor**: Ensures code runs on the main thread (UI updates)
 
 ## async and await
@@ -831,7 +831,7 @@ Task {
 
 ### Example 3: @MainActor ViewModel with Error Handling
 
-**Problem:** Build a SwiftUI view model that fetches data on the main actor, handles errors, and provides retry logic.
+**Problem:** Build a [SwiftUI](/glossary/) view model that fetches data on the main actor, handles errors, and provides retry logic.
 
 ```swift
 @MainActor
@@ -902,7 +902,7 @@ struct ItemListView: View {
 }
 ```
 
-**Explanation:** The `@MainActor` annotation ensures all published property updates happen on the main thread. The `State` enum models all possible UI states. `load()` implements exponential backoff retry logic. SwiftUI's `.task` modifier starts the async load and automatically cancels when the view disappears.
+**Explanation:** The `@MainActor` annotation ensures all published property updates happen on the main thread. The `State` [enum](/glossary/) models all possible UI states. `load()` implements exponential backoff retry logic. SwiftUI's `.task` [modifier](/glossary/) starts the async load and automatically cancels when the view disappears.
 
 ## Common Mistakes
 
@@ -914,6 +914,6 @@ struct ItemListView: View {
 
 ## Cross-References
 
-- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the class model for safe concurrent access
-- [Error Handling](/04-advanced/error-handling/) - How async functions use try/catch for error propagation
-- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and closure patterns
+- [Classes and Structs](/03-oop/classes-and-structs/) - How actors extend the [class](/glossary/) model for safe concurrent access
+- [Error Handling](/04-advanced/error-handling/) - How async functions use [try/catch](/glossary/) for error propagation
+- [Functions](/02-functions-closures/functions/) - How async/await changes function signatures and [closure](/glossary/) patterns

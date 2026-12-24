@@ -17,7 +17,7 @@ description: "Paths and path homotopy, loop classes as a group, homotopy invaria
 
 ### 1.1 Paths and Path Homotopy
 
-Stage 2A's invariants -- continuity, connectedness, compactness -- cannot hear
+Stage 2A's invariants -- [continuity](/glossary/), connectedness, [compactness](/glossary/) -- cannot hear
 the difference between a circle and an interval: both are connected and
 compact, and neither comparison quotes a metric. Stage N §1 previewed the
 repair: record how the space treats closed walks. This stage builds that
@@ -71,7 +71,7 @@ game played on the unit interval:
 
 *Historical anchor.* Poincaré's *Analysis Situs* (1895) and its compléments
 introduced the group of closed-path classes for surfaces, the first algebraic
-object topology ever produced. The general-group formulation and the lifting
+object [topology](/glossary/) ever produced. The general-group formulation and the lifting
 technology of section 3 are twentieth-century polish on that 1895 idea.
 
 **Quick check.**
@@ -119,12 +119,12 @@ different parameter value, though all three laps are made in both.
 **3.** The defect is purely one of timing: which parameter window each lap
 occupies. Interpolate the split points linearly from the quarter-half
 partition to the half-three-quarter one; at every stage the composed map
-still makes the same three laps in sequence, the endpoints stay pinned, and
+still makes the same three laps in [sequence](/glossary/), the endpoints stay pinned, and
 at the ends of the interpolation the two products sit -- associativity on
 classes.
 
 **4.** Let the intermediate maps run $f$ at speed $\tfrac{2}{1+t}$ over the
-first part of the domain and sit still at $x_0$ afterward: the constant tail
+first part of the [domain](/glossary/) and sit still at $x_0$ afterward: the constant tail
 fills $[\tfrac{1}{2}, 1]$ at $t = 0$ and shrinks toward $s = 1$ as $t$
 grows. Every vertical edge stays at $x_0$ throughout, and at $t = 1$ the map
 is $f$ itself at unit speed.
@@ -403,7 +403,7 @@ Stage 3E §2.3 proved the FTA with the degree of an extension $S^2 \to S^2$
 and the vanishing of $H_2$ on the punctured plane -- the exact-sequence line
 3F standardized. The loop proof never leaves the circle:
 
-**Theorem.** Every polynomial $p(z) = z^n + a_{n-1}z^{n-1} + \cdots + a_0$
+**Theorem.** Every [polynomial](/glossary/) $p(z) = z^n + a_{n-1}z^{n-1} + \cdots + a_0$
 with $n \geq 1$ has a complex zero.
 
 *Proof.* Suppose $p(z) \neq 0$ everywhere. On the circle $|z| = R$ with $R >
@@ -493,7 +493,7 @@ preimage count requiring smoothness and a regular value -- together with the
 vanishing of $H_2$ on the punctured plane. The loop proof's invariant is
 defined on every continuous loop by lifting, so the argument reads as pure
 topology: the same integer 3E measured with Jacobians, obtained without a
-single derivative.
+single [derivative](/glossary/).
 
 **7.** On $|z| = 10$: $|z^3| = 1000$ dominates $|iz| + 5 \leq 15$, so the
 cubic rules and the map is homotopic -- interpolating the lower coefficients
@@ -687,7 +687,7 @@ read in $U$ along the retraction, spells the rim word $a\, b\, a^{-1}
 b^{-1}$: one trip around the puncture equals one trip around the boundary.
 
 **5.** The relator equates $a b$ with $b a$, so the generators commute and
-the quotient of $F(a, b)$ by it is the free abelian group of rank two. 3F's
+the quotient of $F(a, b)$ by it is the free abelian group of [rank](/glossary/) two. 3F's
 $H_1(T^2) = \mathbb{Z}^2$ matches because abelianisation changes nothing
 here -- the group is already abelian. The Klein bottle's relator $a b
 a^{-1} = b^{-1}$ fails to commute its generators, so its group is
@@ -704,7 +704,7 @@ a copy of $\mathbb{Z}$, and the once-around loop lifts to the path $t
 
 **7.** A lift of the identity would need $\mathrm{id}_*(\mathbb{Z}) =
 \mathbb{Z}$ to sit inside the image group of the 2-fold cover, which is
-$2\mathbb{Z}$ -- a loop of winding $m$ lifts to winding $m/2$, integral only
+$2\mathbb{Z}$ -- a loop of winding $m$ lifts to winding $m/2$, [integral](/glossary/) only
 when $m$ is even. $\mathbb{Z} \not\subseteq 2\mathbb{Z}$: no lift exists.
 The criterion's containment is a real restriction, not a formality.
 

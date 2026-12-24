@@ -32,7 +32,7 @@ additional initial conditions. Together, the DE and its initial conditions form 
 problem** (IVP).
 
 **Why differential equations matter.** Nearly every physical system whose state evolves continuously
-In time is modelled by a DE: orbital mechanics, circuit analysis, fluid dynamics, population
+In time is modelled by a DE: orbital mechanics, circuit [analysis](/glossary/), fluid [dynamics](/glossary/), population
 Biology, heat transfer, and pharmacokinetics all reduce to DEs at their core. The reason is simple:
 If a quantity $y$ changes at a rate that depends on the current state, then by definition
 $\frac{dy}{dt} = f(t, y)$ And that is a differential equation.
@@ -313,7 +313,7 @@ The density of the grid determines how accurately the field represents the DE.
 
 - The general shape of solution curves can be visualized by following the direction of the line
   segments.
-- Equilibrium solutions (horizontal lines) occur where $f(x, y) = 0$ for all $x$.
+- [Equilibrium](/glossary/) solutions (horizontal lines) occur where $f(x, y) = 0$ for all $x$.
 - The slope field is unique to the DE, but multiple solution curves pass through different points.
 - Solution curves cannot cross (by the uniqueness theorem).
 :::
@@ -637,7 +637,7 @@ This is second-order accurate: the global error is $O(\Delta x^2)$.
 
 ### Fourth-Order Runge-Kutta (RK4)
 
-The gold standard for general-purpose ODE solving:
+The gold standard for general-[purpose](/glossary/) ODE solving:
 
 $$
 K_1 = f(x_n, y_n)
@@ -902,7 +902,7 @@ Euler's method approximation: $y(2) \approx 1.5$.
 the hardest questions within the AP specification for this topic, each with a full worked solution.
 
 **Unit tests** probe edge cases and common misconceptions. **Integration tests** combine
-Differential Equations with other AP Calculus topics to test synthesis under exam conditions.
+Differential Equations with other AP Calculus topics to test [synthesis](/glossary/) under exam conditions.
 
 See for instructions
 on self-marking and building a personal test matrix.

@@ -49,7 +49,7 @@ Expected.
 
 ## 5.2 Default Comparisons with `= default`
 
-When you write `auto operator<=>(const T&) const = default;`. The compiler generates the `<=>`
+When you write `auto operator<=>(const T&) const = default;`. The [compiler](/glossary/) generates the `<=>`
 Operator by lexicographically comparing each non-static data member in declaration order [N4950
 §11.4.5.4]. Furthermore, if `<=>` is defaulted and returns `std::strong_ordering`. The compiler also
 Synthesizes the six relational operators: `==`, `!=`, `<`, `>`, `<=`, `>=`.
@@ -545,7 +545,7 @@ The spaceship operator <=> is a three-way comparison that returns a category tel
 - **Defining `operator==` separately from `<=>`.** If you define both, they must agree. If they
   disagree, `std::set` and `std::map` will behave inconsistently.
 - **Forgetting `<compare>` header.** `std::strong_ordering`, `std::weak_ordering` and
-  `std::partial_ordering` are defined in `<compare>`. Forgetting to include it causes compilation
+  `std::partial_ordering` are defined in `<compare>`. Forgetting to include it causes [compilation](/glossary/)
   errors.
 
 ## Summary

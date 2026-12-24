@@ -15,13 +15,13 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-The C Runtime is the hidden scaffolding that supports your C++ program before main() even executes. When the operating system loads your binary, it jumps to a CRT startup routine that sets up the stack, initialises the heap, runs global constructors, and only then calls main(). The CRT provides fundamental services like memory allocation, thread creation, and signal handling that the standard library builds upon. Understanding this startup sequence explains why global objects are constructed before main() and why the order of initialisation across translation units can cause subtle bugs.
+The C [Runtime](/glossary/) is the hidden scaffolding that supports your C++ program before main() even executes. When the operating system loads your binary, it jumps to a CRT startup routine that sets up the [stack](/glossary/), initialises the [heap](/glossary/), runs global constructors, and only then calls main(). The CRT provides fundamental services like memory allocation, [thread](/glossary/) creation, and signal handling that the standard library builds upon. Understanding this startup sequence explains why global objects are constructed before main() and why the order of initialisation across translation units can cause subtle bugs.
 
 A common misconception is that the execution of a C++ program begins at `main()`. In reality,
-`main()` is merely a callback function invoked by the **C Runtime (CRT)** after a complex
+`main()` is merely a callback [function](/glossary/) invoked by the **C Runtime (CRT)** after a complex
 Initialization sequence.
 
-The CRT serves as the abstraction layer between the Operating System Kernel and the C++ Abstract
+The CRT serves as the [abstraction](/glossary/) layer between the Operating System Kernel and the C++ Abstract
 Machine. It is responsible for setting up the stack, initializing the heap, handling signals, and,
 Critically for C++, orchestrating the construction of global objects.
 
@@ -35,8 +35,8 @@ Language itself:
 - **Thread support:** `pthread_create` on Linux, `CreateThread` on Windows. `std::thread` is built
   on top of these.
 - **File I/O:** `fopen, fread, fwrite` wrap system calls (`open, read, write`).
-- **Signal handling:** `signal(), raise()` provide POSIX signal semantics.
-- **Exception infrastructure:** Stack unwinding for C++ exceptions requires CRT support
+- **Signal handling:** `signal(), raise()` provide POSIX signal [semantics](/glossary/).
+- **[Exception](/glossary/) infrastructure:** Stack unwinding for C++ exceptions requires CRT support
   (`__cxa_begin_catch, __cxa_throw` on Itanium ABI platforms).
 - **Locale and ctype:** Character classification, numeric formatting, and locale management.
 - **Exit and cleanup:** `atexit, exit, abort`And the termination sequence.
@@ -52,7 +52,7 @@ the address specified in the file header (ELF or PE). This address does **not** 
 ### ELF Entry Point Details
 
 The ELF header's `e_entry` field specifies the virtual address of the entry point. This is Set by
-the linker script (`ENTRY(_start)`) or by the compiler driver when linking with the CRT Startup
+the linker script (`ENTRY(_start)`) or by the [compiler](/glossary/) driver when linking with the CRT Startup
 objects. You can inspect it:
 
 ```bash
@@ -70,7 +70,7 @@ The full startup path on Linux (glibc) is:
 
 1. **Kernel Handoff:** The OS maps pages into memory and sets the Instruction Pointer (RIP) to the
    Entry Point (`_start`).
-2. **`_start` (in `crt1.o`):** This is a tiny assembly stub. It pops `argc` from the stack, sets up
+2. **`_start` (in `crt1.o`):** This is a tiny assembly [stub](/glossary/). It pops `argc` from the stack, sets up
    `argv`And calls `__libc_start_main`.
 3. **`__libc_start_main` (in libc.so):** The main CRT initialization function. It:
 
@@ -80,7 +80,7 @@ The full startup path on Linux (glibc) is:
   global constructors execute.
 
 1. **`main()` is called** with `argc, argv`And `envp`.
-2. **Return from `main`:** The return value is passed to `exit()`Triggering the termination
+2. **[Return](/glossary/) from `main`:** The [return value](/glossary/) is passed to `exit()`Triggering the termination
    sequence.
 
 ```cpp
@@ -139,7 +139,7 @@ Run before `main`.
 
 ### The `.init_array` Section
 
-The compiler generates a list of function pointers for every global or static object that requires a
+The compiler generates a list of function pointers for every global or static [object](/glossary/) that requires a
 Constructor. These pointers are stored in specific binary sections.
 
 <Tabs>
@@ -147,7 +147,7 @@ Constructor. These pointers are stored in specific binary sections.
 
 **Sections:**
 
-- `.init_array`: An array of function pointers executed by the CRT startup routine
+- `.init_array`: An [array](/glossary/) of function pointers executed by the CRT startup routine
   (`__libc_csu_init`).
 - `.fini_array`: An array of function pointers executed at termination.
 
@@ -189,9 +189,9 @@ Zero) + 1, not 43.
 
 ### Proof: Static Initialization Order Across TUs Is Unspecified
 
-Per [N4950 S6.6.3.2 p2]: "Dynamic initialization of a non-local variable with static storage
+Per [N4950 S6.6.3.2 p2]: "Dynamic initialization of a non-local [variable](/glossary/) with static storage
 Duration is either ordered or unordered." For variables in different translation units, the standard
-Classifies initialization as **unordered** unless the variable has a constant initializer or is an
+Classifies initialization as **unordered** unless the variable has a [constant](/glossary/) initializer or is an
 Inline variable.
 
 Formally, let $v_1$ be defined in $TU_1$ and $v_2$ be defined in $TU_2$ Where $v_2$'s initializer
@@ -433,7 +433,7 @@ __asm__(
 
 ## Program Termination
 
-Returning from `main()` is functionally equivalent to calling `std::exit()`. The process does not
+Returning from `main()` is functionally equivalent to calling `std::exit()`. The [process](/glossary/) does not
 End immediately; the CRT must unwind the environment.
 
 ### The Termination Sequence
@@ -633,7 +633,7 @@ Translates it to the process exit status:
   or `GetExitCodeProcess` on Windows). Values $0$ through $255$ are representable.
 
 Per [N4950 S6.6.1 p3], the `argv[0]` element points to the name used to invoke the program (or an
-Empty string if the name is not available). The `argv` array is terminated by a null pointer, and
+Empty [string](/glossary/) if the name is not available). The `argv` array is terminated by a null pointer, and
 `argc` equals the number of elements in `argv` excluding the null terminator.
 
 ## Heap and Stack Initialization
@@ -708,7 +708,7 @@ Linker resolves it to a single definition.
 
 ## Signal Handling and the CRT
 
-The CRT provides the interface between POSIX/OS signals and C++ exception handling. When a signal is
+The CRT provides the [interface](/glossary/) between POSIX/OS signals and C++ exception handling. When a signal is
 Delivered (e.g., `SIGSEGV, SIGFPE`), the CRT's signal handler may:
 
 1. **Translate to C++ exception:** Some CRTs translate signals like `SIGFPE` (divide by zero) into
@@ -723,7 +723,7 @@ Functions) is part of the CRT, not the compiler.
 
 ## Environment Variables and the CRT
 
-The CRT makes the process environment available to `main` via the third parameter (on some
+The CRT makes the process environment available to `main` via the third [parameter](/glossary/) (on some
 Platforms) or via `std::getenv()`:
 
 ```cpp

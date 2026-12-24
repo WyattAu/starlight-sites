@@ -185,7 +185,7 @@ Males are more likely to be affected because they have only one X chromosome.
 
 ### Recombinant DNA Technology
 
-1. **Isolation:** the desired gene is cut from DNA using restriction enzymes.
+1. **Isolation:** the desired gene is cut from DNA using restriction [enzymes](/glossary/).
 2. **Insertion:** the gene is inserted into a vector (e.g., plasmid) using DNA ligase.
 3. **Transformation:** the vector is introduced into a host cell (e.g., bacterium).
 4. **Expression:** the host cell produces the protein coded by the inserted gene.
@@ -312,7 +312,7 @@ Carrier frequency for blood type A (I$^A$I$): \$2pr = 2(0.084)(0.6) = 0.101 = 10
 2. **Comparative anatomy:** homologous structures (similar origin, different function, e.g.,
    pentadactyl limb).
 3. **Comparative embryology:** early embryos of different species are similar.
-4. **Molecular evidence:** similar DNA sequences in related species.
+4. **Molecular evidence:** similar DNA [sequences](/glossary/) in related species.
 5. **Biogeography:** distribution of species reflects evolutionary history.
 
 ### Speciation (HL)
@@ -382,7 +382,7 @@ See the examples integrated throughout the sections above.
 ## Review: DNA Structure and Replication in Detail
 
 **The double helix:** DNA consists of two antiparallel strands wound into a double helix. The
-Sugar-phosphate backbone is on the outside, and the nitrogenous bases project inward. The two
+Sugar-phosphate backbone is on the outside, and the nitrogenous bases [project](/glossary/) inward. The two
 strands are held together by hydrogen bonds between complementary base pairs: A pairs with T (2
 Hydrogen bonds) and G pairs with C (3 hydrogen bonds).
 
@@ -606,7 +606,7 @@ Events, combining genomes from three different wild grass species.
 
 ## Review: Hardy-Weinberg -- Worked Problems
 
-**Worked Example 1: Determining if a population is in equilibrium.**
+**Worked Example 1: Determining if a population is in [equilibrium](/glossary/).**
 
 A population has the following genotype counts: AA = 360, Aa = 480, aa = 160. Total = 1000.
 
@@ -746,7 +746,7 @@ Fossils provide a record of organisms that lived in the past. The fossil record 
 Homologous structures (structures with a common evolutionary origin) provide evidence for common
 Descent. The pentadactyl limb (five-digit limb) is found in mammals, birds, reptiles, and
 amphibians, with the same basic bone arrangement (humerus, radius, ulna, carpals, metacarpals,
-Phalanges) adapted for different functions (grasping, swimming, flying, running).
+Phalanges) adapted for different [functions](/glossary/) (grasping, swimming, flying, running).
 
 **3. Biogeography:**
 
@@ -763,7 +763,7 @@ parts of the ear and throat in mammals) and a post-anal tail.
 
 ## Summary
 
-This topic covers the biological principles of genetics and evolution, including key concepts,
+This topic covers the biological principles of [genetics](/glossary/) and evolution, including key concepts,
 experimental evidence, and real-world applications.
 
 **Key concepts include:**
@@ -779,7 +779,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by [energy](/glossary/) from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

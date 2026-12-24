@@ -8358,7 +8358,7 @@ The ECM is a complex network of proteins and polysaccharides secreted by cells:
 | Component       | Description                                    | Function                                                                                   |
 | --------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | Collagen        | Most abundant ECM protein; forms strong fibres | Tensile strength; structural framework                                                     |
-| Elastin         | Elastic protein that can stretch and recoil    | Elasticity in tissues that undergo stretching (blood vessels, lungs, skin)                 |
+| Elastin         | Elastic protein that can stretch and recoil    | [Elasticity](/glossary/) in tissues that undergo stretching (blood vessels, lungs, skin)                 |
 | Fibronectin     | Glycoprotein that connects cells to the ECM    | Cell adhesion; cell migration; wound healing                                               |
 | Proteoglycans   | Core protein + glycosaminoglycan (GAG) chains  | Hydration and resistance to compression (e.g., cartilage); regulate growth factor activity |
 | Hyaluronic acid | Large GAG; not attached to a core protein      | Lubrication in joints; hydration; space-filling                                            |
@@ -8822,7 +8822,7 @@ mitotic index indicates slow division or quiescence.
 ### 34.1 What Is Apoptosis?
 
 Apoptosis is an orderly, genetically programmed process of cell death that occurs during normal
-development and tissue homeostasis.
+development and tissue [homeostasis](/glossary/).
 
 ### 34.2 Process of Apoptosis
 
@@ -12962,7 +12962,7 @@ Following Rachel Carson's _Silent Spring_ (1962).
 
 ### 5.3 Deforestation
 
-Removal of forests for agriculture, logging, and urbanisation has consequences:
+Removal of forests for agriculture, logging, and [urbanisation](/glossary/) has consequences:
 
 - Loss of biodiversity (habitat destruction, species extinction).
 - Increased $\mathrm{CO_2}$ (loss of photosynthesis, release from burning).
@@ -13415,7 +13415,7 @@ eventually woodland. Secondary succession occurs on previously colonised land wh
 Community has been removed but soil remains (e.g., after a forest fire, abandoned farmland, or
 clearance). It proceeds faster because soil (with its nutrients, seed bank, and microorganisms) is
 already present, so the pioneer stage is bypassed and colonisation by higher-order species can begin
-Immediately. Example: regeneration of forest after a wildfire, where grasses and shrubs colonise
+Immediately. Example: [regeneration](/glossary/) of forest after a wildfire, where grasses and shrubs colonise
 Quickly, followed by tree seedlings.
 
 <b>If you get this wrong, revise:</b> [Primary Succession](#41-primary-succession)
@@ -18864,7 +18864,7 @@ Gene expression can also be regulated after transcription:
 1. **Alternative splicing**: different exons are included or excluded from the mRNA, producing
    different protein isoforms from the same gene.
 2. **mRNA stability**: the 3' UTR (untranslated region) of mRNA contains sequences that affect its
-   half-life. AU-rich elements (AREs) in the 3' UTR promote rapid degradation.
+   [half-life](/glossary/). AU-rich elements (AREs) in the 3' UTR promote rapid degradation.
 3. **miRNA regulation**: microRNAs bind to complementary sequences in the 3' UTR of target mRNAs,
    either inhibiting translation or promoting mRNA degradation.
 4. **RNA editing**: enzymes (e.g., ADAR) change specific nucleotides in the mRNA after
@@ -22430,7 +22430,7 @@ URL: https://alevel.wyattau.com/biology/homeostasis/
 
 ### 1.1 Definition
 
-**Homeostasis** is the maintenance of a constant internal environment within narrow limits, despite
+**[Homeostasis](/glossary/)** is the maintenance of a constant internal environment within narrow limits, despite
 changes in the external environment. It is essential for the optimal functioning of enzymes and
 metabolic processes, which are sensitive to changes in temperature, pH, water potential, and the
 concentration of dissolved substances.
@@ -23295,7 +23295,7 @@ Chronic hyperglycaemia damages blood vessels through several mechanisms:
 2. **Activation of protein kinase C (PKC)**: high glucose activates PKC, which increases vascular
    permeability and promotes inflammation.
 3. **Polyol pathway**: excess glucose is converted to sorbitol by aldose reductase, depleting NADPH
-   and reducing antioxidant capacity (glutathione regeneration). Sorbitol accumulation damages
+   and reducing antioxidant capacity (glutathione [regeneration](/glossary/)). Sorbitol accumulation damages
    cells.
 
 **Microvascular complications:**
@@ -26451,7 +26451,7 @@ When tissue is damaged (by infection, trauma, heat, or chemicals):
    tissue debris).
 
 5. **Tissue repair**: once the infection is cleared, macrophages release growth factors that
-   stimulate tissue repair and regeneration.
+   stimulate tissue repair and [regeneration](/glossary/).
 
 6. **Resolution**: anti-inflammatory cytokines (IL-10, TGF-$\beta$) suppress the inflammatory
    response, and the tissue returns to normal.
@@ -31833,7 +31833,7 @@ $10\ \mathrm{g\ CO_2\ m^{-2}\ h^{-1}}$ and the greenhouse floor area is $200\ \m
 
 $\mathrm{CO_2}$ consumed per hour $= 10 \times 200 = 2000\ \mathrm{g\ h^{-1}}$.
 
-At standard conditions, 1 mole $\mathrm{CO_2} = 44\ \mathrm{g}$ And 1 mole of gas occupies
+At [standard conditions](/glossary/), 1 mole $\mathrm{CO_2} = 44\ \mathrm{g}$ And 1 mole of gas occupies
 approximately $24\ \mathrm{dm^3}$.
 
 Volume of $\mathrm{CO_2}$ consumed per hour
@@ -32349,7 +32349,7 @@ suppresses photorespiration:
    at a high concentration around Rubisco.
 4. **Calvin cycle**: the concentrated $\mathrm{CO_2}$ enters the Calvin cycle in the bundle sheath
    cells.
-5. **Regeneration**: the 3-carbon product (pyruvate) returns to the mesophyll cells and is converted
+5. **[Regeneration](/glossary/)**: the 3-carbon product (pyruvate) returns to the mesophyll cells and is converted
    back to PEP (using ATP).
 
 **Advantages of C4 photosynthesis:**
@@ -34689,7 +34689,7 @@ extended elevated breathing after the sprint to repay the lactacid debt.
 | Adaptation                                                                        | Effect                                                     |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | Increased muscle glycogen stores                                                  | More substrate for glycolysis                              |
-| Increased creatine phosphate stores                                               | More rapid ATP regeneration at the start of exercise       |
+| Increased creatine phosphate stores                                               | More rapid ATP [regeneration](/glossary/) at the start of exercise       |
 | Increased glycolytic enzyme activity (phosphofructokinase, lactate dehydrogenase) | Faster glycolysis; more rapid lactate production           |
 | Increased lactate tolerance                                                       | Muscles can function at lower pH for longer before fatigue |
 | Increased fast-twitch muscle fibre size                                           | Greater force production per contraction                   |
@@ -35722,7 +35722,7 @@ $$
 
 | Feature                  | Value                                                                                                        |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| Energy released per mole | ~30.5 kJ/mol under standard conditions; may be higher in the cell                                            |
+| Energy released per mole | ~30.5 kJ/mol under [standard conditions](/glossary/); may be higher in the cell                                            |
 | Bond broken              | Phosphoanhydride bond between $\gamma$- and $\beta$-phosphates                                               |
 | Reversible               | ADP can be rephosphorylated to ATP (during photosynthesis, respiration, and substrate-level phosphorylation) |
 
@@ -37886,7 +37886,7 @@ $$
 
 1. Protonation of the alcohol to form an alkyloxonium ion ($\mathrm{ROH}_2^+$), making
    $-\mathrm{OH}_2^+$ a good leaving group.
-2. Loss of water to form a carbocation (rate-determining step).
+2. Loss of water to form a carbocation ([rate-determining step](/glossary/)).
 3. Loss of a proton ($\mathrm{H}^+$) from an adjacent carbon, forming the C=C double bond.
 
 **Zaitsev's rule:** The major product is the more substituted alkene (the one with more alkyl groups
@@ -39474,7 +39474,7 @@ alkenes: **electrophilic addition**.
    bond between one alkene carbon and the electrophile. The other carbon becomes a carbocation.
 2. A nucleophile attacks the carbocation, forming the final product.
 
-The rate-determining step is step 1 (formation of the carbocation). The stability of the carbocation
+The [rate-determining step](/glossary/) is step 1 (formation of the carbocation). The stability of the carbocation
 Intermediate determines the regiochemistry of the reaction.
 
 ### Addition of Hydrogen Halides (HX)
@@ -42551,7 +42551,7 @@ Two steps:
    is exothermic.
 
 The overall reaction is thermodynamically favourable because the aromatic system is regenerated. The
-rate-determining step is the initial electrophilic attack.
+[rate-determining step](/glossary/) is the initial electrophilic attack.
 
 ### Nitration
 
@@ -44563,7 +44563,7 @@ rule):
 ### Lattice Enthalpy and Born-Haber Cycles
 
 The **lattice enthalpy** $\Delta H_\mathrm{lat}$ is the enthalpy change when one mole of an ionic
-compound is formed from its gaseous ions under standard conditions. It is always exothermic
+compound is formed from its gaseous ions under [standard conditions](/glossary/). It is always exothermic
 (negative).
 
 Born-Haber cycles apply Hess's Law to determine lattice enthalpies indirectly, since they cannot be
@@ -45543,7 +45543,7 @@ Character in nominally ionic bonds.
 ### Definitions
 
 **Lattice enthalpy of formation** ($\Delta H_\mathrm{lat}^\circ$): The enthalpy change when one mole
-Of an ionic solid is formed from its constituent gaseous ions under standard conditions. This is
+Of an ionic solid is formed from its constituent gaseous ions under [standard conditions](/glossary/). This is
 always exothermic ($\Delta H_\mathrm{lat}^\circ \lt 0$) because the electrostatic attraction between
 oppositely charged ions releases energy.
 
@@ -55272,7 +55272,7 @@ $$
 ### Definition
 
 The **standard electrode potential** $E^\circ$ is the potential difference (voltage) of a half-cell
-relative to the standard hydrogen electrode under standard conditions
+relative to the standard hydrogen electrode under [standard conditions](/glossary/)
 ($298\,\mathrm{K}$$100\,\mathrm{kPa}$$1\,\mathrm{mol/dm}^3$ solutions).
 
 ### The Standard Hydrogen Electrode (SHE)
@@ -56555,7 +56555,7 @@ small temperature ranges but fails over large ranges where heat capacities chang
 ### Non-Standard Conditions: $\Delta G$ vs $\Delta G^\circ$
 
 The standard free energy change ($\Delta G^\circ$) applies when all reactants and products are in
-their standard states (1 mol/dm$^3$ for solutions, 1 bar for gases). Under non-standard conditions:
+their standard states (1 mol/dm$^3$ for solutions, 1 bar for gases). Under non-[standard conditions](/glossary/):
 
 $$
 \Delta G = \Delta G^\circ + RT\ln Q
@@ -56610,7 +56610,7 @@ Moles of gas products, but the solid is consumed). At the blast furnace temperat
 
 2. **Using $\Delta G \lt 0$ to predict rate.** Thermodynamics says nothing about kinetics. A
    reaction with $\Delta G \ll 0$ may be immeasurably slow (e.g. Diamond conversion to graphite at
-   room temperature: $\Delta G^\circ \approx -2.9\,\mathrm{kJ/mol}$ But the half-life is effectively
+   room temperature: $\Delta G^\circ \approx -2.9\,\mathrm{kJ/mol}$ But the [half-life](/glossary/) is effectively
    infinite).
 
 3. **Forgetting that $\Delta S^\circ$ values are absolute.** Unlike $\Delta H_f^\circ$ (which is
@@ -58382,7 +58382,7 @@ Physical chemistry links the mathematical and conceptual frameworks of chemistry
 
 - **Enthalpy Changes:** $\Delta H$ is the enthalpy change at constant pressure. Exothermic ($\Delta H < 0$): releases heat. Endothermic ($\Delta H > 0$): absorbs heat. Hess's law: the total enthalpy change is independent of the route taken. Born-Haber cycles combine multiple enthalpy changes to find lattice energy.
 - **Bond Enthalpies:** Average bond enthalpy is the energy to break one mole of bonds in the gaseous state. $\Delta H \approx \sum(\text{bonds broken}) - \sum(\text{bonds formed})$. This is an estimate because average bond enthalpies vary between molecules.
-- **Reaction Rates:** Rate $= k[A]^{m}[B]^{n}$ where $k$ is the rate constant and $m$, $n$ are orders. Zero order: rate is constant. First order: rate $\propto$ concentration. Second order: rate $\propto$ concentration$^{2}$. The rate-determining step is the slowest step in a multi-step mechanism.
+- **Reaction Rates:** Rate $= k[A]^{m}[B]^{n}$ where $k$ is the rate constant and $m$, $n$ are orders. Zero order: rate is constant. First order: rate $\propto$ concentration. Second order: rate $\propto$ concentration$^{2}$. The [rate-determining step](/glossary/) is the slowest step in a multi-step mechanism.
 - **Collision Theory:** For a reaction to occur, particles must collide with sufficient energy (activation energy $E_{a}$) and correct orientation. Factors affecting rate: concentration, temperature, surface area, catalysts.
 - **Equilibrium:** At equilibrium, forward and reverse rates are equal. The equilibrium constant $K_{c} = \frac{[\text{products}]}{[\text{reactants}]}$ (each raised to stoichiometric coefficients). $K_{p}$ uses partial pressures for gas equilibria. Le Chatelier's principle: a system at equilibrium opposes any imposed change.
 - **pH and Acids:** $\text{pH} = -\log[H^{+}]$. Strong acids fully dissociate. Weak acids partially dissociate: $K_{a} = \frac{[H^{+}][A^{-}]}{[HA]}$. Buffer solutions resist pH changes. Titration curves show how pH changes as acid is added to base (or vice versa).
@@ -58859,7 +58859,7 @@ the same conditions.
 
 **Solution:**
 
-The mechanism is SN2 (primary substrate). The rate-determining step involves breaking the C--X bond.
+The mechanism is SN2 (primary substrate). The [rate-determining step](/glossary/) involves breaking the C--X bond.
 The C--Cl bond dissociation enthalpy ($339\,\mathrm{kJ/mol}$) is significantly greater than the C--I
 Bond dissociation enthalpy ($238\,\mathrm{kJ/mol}$). The stronger C--Cl bond has a higher activation
 Energy for cleavage, giving a slower reaction rate.
@@ -60898,7 +60898,7 @@ $$
 
 A plot of $\ln[\mathrm{A}]$ vs $t$ is linear with gradient $-k$.
 
-The **half-life** of a first-order reaction is:
+The **[half-life](/glossary/)** of a first-order reaction is:
 
 $$
 T_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}
@@ -61057,7 +61057,7 @@ denaturation above) and pH (each enzyme has an optimum pH).
 
 ## Mechanisms and the Rate-Determining Step
 
-The **rate-determining step** (RDS) is the slowest step in a reaction mechanism. It controls the
+The **[rate-determining step](/glossary/)** (RDS) is the slowest step in a reaction mechanism. It controls the
 overall rate. The rate equation reflects the molecularity of the RDS, not the overall stoichiometry.
 
 **Worked Example.** The reaction
@@ -62207,7 +62207,7 @@ $\ln(\text{concentration})$ to find order (gradient = order).
 ### Rate-Determining Step
 
 The slowest step in a multi-step mechanism determines the overall rate. The reactants appearing in
-the rate equation are in most cases involved in or before the rate-determining step.
+the rate equation are in most cases involved in or before the [rate-determining step](/glossary/).
 
 ### Arrhenius Equation
 
@@ -62393,7 +62393,7 @@ $$
 E^\ominus_{\text{cell}} = E^\ominus_{\text{reduction}} - E^\ominus_{\text{oxidation}}
 $$
 
-If $E^\ominus_{\text{cell}} > 0$, the reaction is feasible under standard conditions.
+If $E^\ominus_{\text{cell}} > 0$, the reaction is feasible under [standard conditions](/glossary/).
 
 ### Electrode Potentials
 
@@ -62536,7 +62536,7 @@ These problems test your ability to apply physical chemistry concepts to quantit
 **Typical question types:**
 
 - **Energetics:** Calculate $\Delta H$ from bond enthalpies, Hess's law cycles, or calorimetry data. Use $\Delta H = -mc\Delta T$ for solution calorimetry. Interpret Born-Haber cycles.
-- **Kinetics:** Determine the order of reaction from rate-concentration data or graphs. Calculate the rate constant with correct units. Use the half-life method: for first-order reactions, $t_{1/2} = \frac{\ln 2}{k}$ (constant half-life).
+- **Kinetics:** Determine the order of reaction from rate-concentration data or graphs. Calculate the rate constant with correct units. Use the [half-life](/glossary/) method: for first-order reactions, $t_{1/2} = \frac{\ln 2}{k}$ (constant half-life).
 - **Equilibrium:** Calculate $K_{c}$ or $K_{p}$ from equilibrium concentrations or partial pressures. Predict the effect of changes on equilibrium position. Relate $K$ to $\Delta G$ via $\Delta G = -RT\ln K$.
 - **pH calculations:** Calculate pH of strong acids, weak acids (using $K_{a}$), and buffer solutions. For buffers: $\text{pH} = \text{p}K_{a} + \log\frac{[\text{base}]}{[\text{acid}]}$. Interpret titration curves.
 - **Redox:** Assign oxidation states. Write and balance half-equations. Identify the oxidising and reducing agents. Relate redox reactions to electrode potentials.
@@ -64931,7 +64931,7 @@ $$
 ### Standard Enthalpy of Formation ($\Delta H_f^\circ$)
 
 The enthalpy change when one mole of a compound is formed from its constituent elements in their
-standard states under standard conditions.
+standard states under [standard conditions](/glossary/).
 
 - $\Delta H_f^\circ$ of an element in its standard state is zero by definition.
 - Example: $\Delta H_f^\circ(\mathrm{H}_2\mathrm{O}(l)) = -286\,\mathrm{kJ/mol}$.
@@ -68134,7 +68134,7 @@ Concatenation, and Kleene star.
 
 ### Definition
 
-A **regular expression** defines a regular language using operators:
+A **[regular expression](/glossary/)** defines a regular language using operators:
 
 <div class="table-wrap">
 
@@ -69556,7 +69556,7 @@ Covered. ✓
 3. Forgetting the $+c$ constant of integration in indefinite integrals, or misusing boundary
    conditions in definite integrals.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 ## Summary
@@ -76248,7 +76248,7 @@ def quadratic(a, b, c):
 <details>
 <summary>Answer</summary>
 
-**Problem: Catastrophic cancellation.** When $4ac$ is small compared to $b^2$ The discriminant is
+**Problem: Catastrophic cancellation.** When $4ac$ is small compared to $b^2$ The [discriminant](/glossary/) is
 Close to $b^2$. Then $\sqrt{b^2 - 4ac} \approx |b|$ And one of the numerators becomes $-b + |b|$ or
 $-b - |b|$. If $b \gt 0$ Then $-b + \sqrt{b^2 - 4ac}$ subtracts nearly equal numbers, losing
 Precision.
@@ -78027,7 +78027,7 @@ For revision on algorithms, see
 
 ## Common Pitfalls
 
-1. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+1. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 2. Confusing the domain and range of functions, or not considering restrictions (e.g., denominator
@@ -80423,7 +80423,7 @@ processes that ensure software meets its requirements reliably and maintainably.
 ### Development Practices
 
 - **Version control**, tracking changes, branching, merging
-- **Code review**, peer review for quality and knowledge sharing
+- **Code review**, [peer review](/glossary/) for quality and knowledge sharing
 - **Documentation**, user guides, technical documentation, maintenance manuals
 - **Maintenance types**, corrective, adaptive, perfective
 
@@ -80589,7 +80589,7 @@ classifies problems by their inherent difficulty.
 ### Regular Expressions
 
 - **Syntax and semantics**, concatenation, alternation (`|`), Kleene star (`*`), grouping
-- **Relationship to FSMs**, every regular expression has an equivalent FSM and vice versa
+- **Relationship to FSMs**, every [regular expression](/glossary/) has an equivalent FSM and vice versa
 - **Pattern matching**, using regular expressions for validation and searching
 
 ### Turing Machines
@@ -81680,7 +81680,7 @@ Key issues:
   the life of their devices
 - **Circular economy:** Designing products for disassembly, reuse, and recycling from the outset
 - **Responsible disposal:** Proper recycling and disposal of electronic equipment
-- **Efficient algorithms:** Choosing algorithms with lower computational complexity to reduce energy
+- **Efficient algorithms:** Choosing algorithms with lower [computational complexity](/glossary/) to reduce energy
   consumption
 
 ### 4.6 Censorship and Freedom of Expression
@@ -95536,7 +95536,7 @@ $$
 | --------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------- |
 | **C** (Consumption)         | Household spending on goods and services        | Disposable income, interest rates, wealth, confidence, expectations             |
 | **I** (Investment)          | Spending on capital goods by firms              | Interest rates, business confidence, technology, expected demand, corporate tax |
-| **G** (Government spending) | Government expenditure on goods and services    | Fiscal policy, political priorities                                             |
+| **G** (Government spending) | Government expenditure on goods and services    | [Fiscal policy](/glossary/), political priorities                                             |
 | **X** (Exports)             | Spending by foreigners on domestic goods        | Foreign income, exchange rate, trade policies                                   |
 | **M** (Imports)             | Spending by domestic residents on foreign goods | Domestic income, exchange rate, tastes                                          |
 
@@ -95722,7 +95722,7 @@ LRAS shifts right when productivity, capital, or labour grow.
 | Technological progress                          | SRAS shifts right |
 | Productivity increase                           | SRAS shifts right |
 | Exchange rate depreciation (imported inflation) | SRAS shifts left  |
-| Supply-side policy (education, deregulation)    | SRAS shifts right |
+| [Supply-side policy](/glossary/) (education, deregulation)    | SRAS shifts right |
 | Expectations of higher inflation                | SRAS shifts left  |
 | Tax increase on firms                           | SRAS shifts left  |
 
@@ -95984,7 +95984,7 @@ Which further raises income, and so on. This can generate business cycles.
 | LRAS             | Vertical at $Y^*$                  | Vertical at $Y^*$       |
 | Wage flexibility | Wages are sticky downward          | Wages are flexible      |
 | Self-correction  | Slow or non-existent (need policy) | Automatic and rapid     |
-| Role of policy   | Active fiscal and monetary policy  | Minimal intervention    |
+| Role of policy   | Active fiscal and [monetary policy](/glossary/)  | Minimal intervention    |
 
 </div>
 
@@ -96996,7 +96996,7 @@ Allocating resources without central direction. It performs three functions:
 
 ### 4.1 Price Elasticity of Demand (PED)
 
-We define the **price elasticity of demand** as:
+We define the **price [elasticity](/glossary/) of demand** as:
 
 $$
 \mathrm{PED} = \frac{\%\Delta Q_d}{\%\Delta P} = \frac{\Delta Q_d / Q_d}{\Delta P / P} = \frac{P}{Q_d} \cdot \frac{\Delta Q_d}{\Delta P}
@@ -97536,7 +97536,7 @@ $$
 
 **Causes:**
 
-1. **Low income elasticity of demand for primary commodities** (Engel's law): as global income
+1. **Low income [elasticity](/glossary/) of demand for primary commodities** (Engel's law): as global income
    rises, the share spent on food and raw materials falls.
 2. **High income elasticity of demand for manufactured goods**: demand for manufactured goods grows
    faster than income.
@@ -100193,7 +100193,7 @@ specific concept, requires 2–5 steps, and includes a revision redirect to the 
 ### Topic 1: The Economic Problem
 
 **Q1.** A student can spend 5 hours revising for Economics and Maths. Her expected marks are
-$E_E = 30\sqrt{h_E}$ and $E_M = 20\sqrt{h_M}$ where $h_E + h_M = 5$. What is the opportunity cost of
+$E_E = 30\sqrt{h_E}$ and $E_M = 20\sqrt{h_M}$ where $h_E + h_M = 5$. What is the [opportunity cost](/glossary/) of
 Spending the third hour on Economics (increasing $h_E$ from 2 to 3)?
 
 <details>
@@ -100236,7 +100236,7 @@ Price consumers pay and producers receive, and (c) the tax incidence on consumer
 <i>Revision: [Demand, Supply, and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)</i>
 </details>
 
-**Q5.** If the price elasticity of demand for bus travel is –0.4 and the bus company raises fares by
+**Q5.** If the price [elasticity](/glossary/) of demand for bus travel is –0.4 and the bus company raises fares by
 10%, what happens to (a) the quantity demanded, and (b) total revenue? Explain the implication for
 the bus company's pricing strategy.
 
@@ -100472,7 +100472,7 @@ inflation rate.
 </details>
 
 **Q24.** Distinguish between cyclical, structural, and frictional unemployment. Explain why the
-Existence of frictional unemployment does not imply market failure.
+Existence of frictional unemployment does not imply [market failure](/glossary/).
 
 <details>
 <summary>Answer</summary>
@@ -100680,7 +100680,7 @@ however: (1) **Demand also surged**, fiscal stimulus, pent-up demand, savings gl
 <i>Revision: [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) and [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)</i>
 </details>
 
-**Q42.** Compare the effectiveness of fiscal policy and monetary policy in (a) a deep recession with
+**Q42.** Compare the effectiveness of [fiscal policy](/glossary/) and [monetary policy](/glossary/) in (a) a deep recession with
 The ZLB binding, and (b) an overheating economy with rising inflation.
 
 <details>
@@ -100718,7 +100718,7 @@ Implications for macroeconomic policy?
 </details>
 
 **Q45.** "The UK's decision to leave the EU has reduced its long-run economic growth rate." Evaluate
-Using the concepts of comparative advantage, trade creation/diversion, and supply-side policy.
+Using the concepts of comparative advantage, trade creation/diversion, and [supply-side policy](/glossary/).
 
 <details>
 <summary>Answer</summary>
@@ -101896,7 +101896,7 @@ institutions), technology, and globalisation, not just the level of income.
 
 ### 16.3 Intergenerational Mobility and the Great Gatsby Curve
 
-**Intergenerational income elasticity (IGE)** measures the correlation between parents' and
+**Intergenerational income [elasticity](/glossary/) (IGE)** measures the correlation between parents' and
 children's incomes:
 
 $$
@@ -102522,7 +102522,7 @@ success in this subject.
 
 ## Cross-References
 
-- [Market Failure](/economics/microeconomics/market-failure/) explains how inequality itself can be a form of market failure and how government intervention addresses it.
+- [Market Failure](/economics/microeconomics/market-failure/) explains how inequality itself can be a form of [market failure](/glossary/) and how government intervention addresses it.
 - [Labour Markets](/economics/microeconomics/labour-markets/) analyses wage determination, the minimum wage, and monopsony power as drivers of income inequality.
 - [Development Economics](/economics/macro/development-economics/) examines how inequality interacts with growth, poverty traps, and institutional quality in developing countries.
 - [Fiscal Policy](/economics/macro/fiscal-policy/) details how progressive taxation and transfer payments are used to redistribute income.
@@ -102577,7 +102577,7 @@ course requires both mathematical fluency and the ability to construct clear, lo
 
 | Topic                                        | AQA     | Edexcel | OCR (A) | CIE (9708) |
 | -------------------------------------------- | ------- | ------- | ------- | ---------- |
-| Markets & Market Failure                     | Paper 1 | P1      | Paper 1 | P1         |
+| Markets & [Market Failure](/glossary/)                     | Paper 1 | P1      | Paper 1 | P1         |
 | The National Economy                         | Paper 2 | P1      | Paper 2 | P2         |
 | Individual & Market Behaviour (Micro)        | Paper 1 | P1      | Paper 1 | P1         |
 | The National & International Economy (Macro) | Paper 2 | P1      | Paper 2 | P2         |
@@ -102596,9 +102596,9 @@ course requires both mathematical fluency and the ability to construct clear, lo
 
 The study of individual economic agents, consumers, firms, and markets:
 
-1. **Methodology & the Economic Problem**. Scarcity, choice, opportunity cost, positive vs
+1. **Methodology & the Economic Problem**. Scarcity, choice, [opportunity cost](/glossary/), positive vs
    normative economics
-2. **Demand, Supply & Market Equilibrium**. The price mechanism, elasticity, and market adjustment
+2. **Demand, Supply & Market Equilibrium**. The price mechanism, [elasticity](/glossary/), and market adjustment
 3. **Market Failure & Government Intervention**. Externalities, public goods, information
    asymmetry, and policy responses
 4. **Theory of the Firm**. Production, costs, market structures (perfect competition, monopoly,
@@ -102613,9 +102613,9 @@ The study of the economy as a whole:
 
 1. **Macroeconomic Performance**. GDP, inflation, unemployment, the balance of payments
 2. **Aggregate Demand & Aggregate Supply**. The AD/AS model, multipliers, and the price level
-3. **The Financial Sector**. Banks, interest rates, monetary policy, the money supply
-4. **Fiscal Policy**. Government spending, taxation, budget deficits, and the national debt
-5. **Supply-Side Policy**. Productivity, labour market reforms, competition policy
+3. **The Financial Sector**. Banks, interest rates, [monetary policy](/glossary/), the money supply
+4. **[Fiscal Policy](/glossary/)**. Government spending, taxation, budget deficits, and the national debt
+5. **[Supply-Side Policy](/glossary/)**. Productivity, labour market reforms, competition policy
 6. **The International Economy**. Trade theory, exchange rates, globalisation, economic development
 7. **Macroeconomic Policy Debates**. Monetarism vs Keynesianism, rules vs discretion
 
@@ -102938,7 +102938,7 @@ URL: https://alevel.wyattau.com/economics/macro/fiscal-policy/
 
 ### 1.1 Definition
 
-We define **fiscal policy** as the use of government spending ($G$) and taxation ($T$) to influence
+We define **[fiscal policy](/glossary/)** as the use of government spending ($G$) and taxation ($T$) to influence
 the level of aggregate demand, economic activity, and the allocation of resources in the economy.
 
 $$
@@ -102946,7 +102946,7 @@ $$
 $$
 
 Fiscal policy is conducted by the government (Chancellor of the Exchequer in the UK, Secretary of
-the Treasury in the US) alongside the central bank"s monetary policy.
+the Treasury in the US) alongside the central bank"s [monetary policy](/glossary/).
 
 ### 1.2 The Government Budget
 
@@ -103291,7 +103291,7 @@ prices, reducing private sector profitability.
 | ------------------------------- | ------------------------------ | ----------------------------------------- |
 | State of the economy            | At full employment             | In deep recession (idle resources)        |
 | Central bank response           | Keeps money supply constant    | Accommodates (increases money supply)     |
-| Elasticity of investment demand | Investment is interest-elastic | Investment is interest-inelastic          |
+| [Elasticity](/glossary/) of investment demand | Investment is interest-elastic | Investment is interest-inelastic          |
 | Source of financing             | Domestic borrowing             | Foreign borrowing / monetary financing    |
 | Type of spending                | Current spending (consumption) | Capital spending (productivity-enhancing) |
 
@@ -103707,7 +103707,7 @@ investing in infrastructure." Evaluate this statement.
   potential output and tax revenue in the long run.
 - Low borrowing costs: despite the debt level, UK gilt yields remain relatively low by historical
   standards, suggesting the market does not view UK debt as unsustainable.
-- The opportunity cost of underinvestment: the UK has a well-documented productivity puzzle.
+- The [opportunity cost](/glossary/) of underinvestment: the UK has a well-documented productivity puzzle.
   Infrastructure investment addresses the supply-side constraints that have held back growth
   since 2008.
 - Counter-cyclical: if the economy is below potential, deficit-financed infrastructure is
@@ -104088,10 +104088,10 @@ These flashcards test your understanding of the economy as a whole. You should b
 - **Gross Domestic Product (GDP):** The total market value of all final goods and services produced within a country in a given time period. Real GDP is adjusted for inflation; nominal GDP is not. GDP per capita = GDP / population. Economic growth is an increase in real GDP.
 - **Inflation:** A sustained increase in the general price level. Measured by CPI (Consumer Prices Index) or RPI (Retail Prices Index). CPI uses a weighted basket of goods. Causes: demand-pull (excess demand), cost-push (rising production costs). Effects: erodes purchasing power, redistributes income from creditors to debtors.
 - **Unemployment:** The number of people actively seeking work but unable to find it. Types: frictional (between jobs), structural (mismatch of skills), cyclical (due to recession), seasonal. The labour force participation rate = employed + unemployed as a percentage of the working-age population. The natural rate of unemployment is the rate when the economy is at full employment.
-- **Fiscal Policy:** Government spending and taxation. Expansionary fiscal policy (increased spending or reduced taxes) increases aggregate demand. Contractionary fiscal policy reduces AD. The government budget deficit = spending - revenue. National debt is the total accumulated borrowing.
-- **Monetary Policy:** Interest rate setting by the central bank. Lower interest rates reduce the cost of borrowing, increasing consumption and investment. Higher rates reduce AD. The money supply can also be adjusted through quantitative easing (buying government bonds to inject money into the economy).
+- **[Fiscal Policy](/glossary/):** Government spending and taxation. Expansionary fiscal policy (increased spending or reduced taxes) increases aggregate demand. Contractionary fiscal policy reduces AD. The government budget deficit = spending - revenue. National debt is the total accumulated borrowing.
+- **[Monetary Policy](/glossary/):** Interest rate setting by the central bank. Lower interest rates reduce the cost of borrowing, increasing consumption and investment. Higher rates reduce AD. The money supply can also be adjusted through quantitative easing (buying government bonds to inject money into the economy).
 - **Supply-Side Policies:** Aim to increase the economy's productive capacity. Examples: education and training (improves human capital), deregulation (reduces costs), tax incentives (encourages work and investment), privatisation (improves efficiency). Supply-side policies shift the LRAS curve to the right.
-- **International Trade:** Comparative advantage: countries should specialise in goods they can produce at a lower opportunity cost. Free trade benefits both parties but can harm domestic industries. Protectionism: tariffs, quotas, and subsidies to protect domestic producers. The balance of payments records all international transactions.
+- **International Trade:** Comparative advantage: countries should specialise in goods they can produce at a lower [opportunity cost](/glossary/). Free trade benefits both parties but can harm domestic industries. Protectionism: tariffs, quotas, and subsidies to protect domestic producers. The balance of payments records all international transactions.
 - **Exchange Rates:** The price of one currency in terms of another. Fixed exchange rates are set by the government; floating exchange rates are determined by market forces. Appreciation makes exports more expensive and imports cheaper. Depreciation has the opposite effect.
 
 ---
@@ -104171,7 +104171,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://alevel.wyattau.com/economics/
 
-This section covers microeconomic and macroeconomic theory, from market structures to fiscal policy. These models provide the analytical framework for evaluating real-world economic questions.
+This section covers microeconomic and macroeconomic theory, from market structures to [fiscal policy](/glossary/). These models provide the analytical framework for evaluating real-world economic questions.
 
 # Economics
 
@@ -104289,12 +104289,12 @@ manage economic performance. This section covers the full A-Level macroeconomics
 
 - **Role of financial markets**, intermediation, risk management, providing liquidity
 - **Commercial banks and central banks**, functions, balance sheets
-- **Monetary policy**, interest rates, quantitative easing, forward guidance
+- **[Monetary policy](/glossary/)**, interest rates, quantitative easing, forward guidance
 
 ### Fiscal Policy and Supply-Side Policy
 
-- **Fiscal policy**, taxation, government spending, budget deficits and national debt
-- **Supply-side policy**, education, infrastructure, deregulation, labour market reform
+- **[Fiscal policy](/glossary/)**, taxation, government spending, budget deficits and national debt
+- **[Supply-side policy](/glossary/)**, education, infrastructure, deregulation, labour market reform
 - **Policy evaluation**, effectiveness, time lags, crowding out, sustainability
 
 ### The International Economy
@@ -104312,7 +104312,7 @@ manage economic performance. This section covers the full A-Level macroeconomics
    higher cost of borrowing $\rightarrow$ reduced consumption and investment $\rightarrow$ leftward
    shift of AD $\rightarrow$ lower output and price level."
 3. **Evaluate every policy**. Strengths, weaknesses, time lags, distributional effects, and
-   opportunity cost. Evaluation marks distinguish A from A\*.
+   [opportunity cost](/glossary/). Evaluation marks distinguish A from A\*.
 4. **Use real-world data**. Reference specific countries, events, and statistics to support your
    arguments.
 5. **Know the key formulas**. Multiplier, GDP deflator, exchange rate calculations.
@@ -104459,7 +104459,7 @@ the full A-Level microeconomics syllabus.
 
 ### The Economic Problem
 
-- **Scarcity, choice, and opportunity cost**, the fundamental economic problem
+- **Scarcity, choice, and [opportunity cost](/glossary/)**, the fundamental economic problem
 - **Production possibility frontiers (PPF)**, illustrating trade-offs, efficiency, and economic
   growth
 - **Economic systems**, free market, command economy, mixed economy
@@ -104469,7 +104469,7 @@ the full A-Level microeconomics syllabus.
 - **Demand**, the law of demand, demand curves, shifts vs. movements along the curve
 - **Supply**, the law of supply, supply curves, factors affecting supply
 - **Market equilibrium**, price determination, surplus and shortage, comparative statics
-- **Elasticity**, price elasticity of demand (PED), price elasticity of supply (PES), income
+- **[Elasticity](/glossary/)**, price elasticity of demand (PED), price elasticity of supply (PES), income
   elasticity (YED), cross elasticity (XED); formulas and interpretation
 - **Consumer and producer surplus**, welfare analysis using demand and supply diagrams
 
@@ -104673,7 +104673,7 @@ $$
 
 1. **Substitutability**: more substitutes for labour $\Rightarrow$ more elastic
 2. **Proportion of labour costs**: higher share of labour in total costs $\Rightarrow$ more elastic
-3. **Price elasticity of demand for the product**: more elastic product demand $\Rightarrow$ more
+3. **Price [elasticity](/glossary/) of demand for the product**: more elastic product demand $\Rightarrow$ more
    elastic labour demand (derived demand)
 4. **Time period**: longer time horizon $\Rightarrow$ more elastic (firms can reorganise production)
 
@@ -104690,7 +104690,7 @@ $$
 
 Where $V$ is non-labour income.
 
-The **opportunity cost of leisure** is the wage rate $w$ (each hour of leisure costs $w$ in foregone
+The **[opportunity cost](/glossary/) of leisure** is the wage rate $w$ (each hour of leisure costs $w$ in foregone
 Earnings).
 
 ### 2.2 Income and Substitution Effects
@@ -106020,7 +106020,7 @@ may drive platforms underground or offshore, leaving workers with no protection 
 
 - [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) -- Employment and unemployment statistics are key macroeconomic indicators derived from labour market data.
 - [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) -- Keynesian and monetarist views on unemployment policy directly relate to labour market theory.
-- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Labour market reforms are a central supply-side policy for reducing structural unemployment.
+- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Labour market reforms are a central [supply-side policy](/glossary/) for reducing structural unemployment.
 - [Market Failure and Government Intervention](/economics/microeconomics/market-failure/) -- Minimum wages and trade unions represent government intervention in labour markets to address monopsony power.
 :::
 
@@ -106272,7 +106272,7 @@ Depreciation (imported inflation), higher taxes.
    further
 3. **Wage rigidity**: nominal wages are sticky downward $\Rightarrow$ real wages rise $\Rightarrow$
    unemployment rises
-4. **Zero lower bound**: interest rates cannot fall below zero, limiting monetary policy response
+4. **Zero lower bound**: interest rates cannot fall below zero, limiting [monetary policy](/glossary/) response
 
 ### 2.5 Real-World Application: UK Inflation History (2021-2023)
 
@@ -106343,7 +106343,7 @@ Discouraged workers, homemakers).
 | Type           | Cause                                                       | Remedy                                                |
 | -------------- | ----------------------------------------------------------- | ----------------------------------------------------- |
 | **Cyclical**   | Insufficient aggregate demand ($Y \lt Y_{fe}$)              | Demand-side policy                                    |
-| **Structural** | Mismatch between skills/location of workers and jobs        | Retraining, geographical mobility, supply-side policy |
+| **Structural** | Mismatch between skills/location of workers and jobs        | Retraining, geographical mobility, [supply-side policy](/glossary/) |
 | **Frictional** | Time taken to match workers with jobs (search, transitions) | Improve job information, reduce search costs          |
 | **Seasonal**   | Regular seasonal patterns (agriculture, tourism)            | Limited scope for policy                              |
 | **Real-wage**  | Wages above equilibrium (minimum wage, union power)         | Reduce wage rigidity                                  |
@@ -106658,7 +106658,7 @@ the other hand... However... Therefore"** structure. Here is a worked example:
 
 **"To what extent can governments simultaneously achieve all four macroeconomic objectives?"**
 
-- **On the one hand**, in the short run there are significant trade-offs. Expansionary fiscal policy
+- **On the one hand**, in the short run there are significant trade-offs. Expansionary [fiscal policy](/glossary/)
   may boost growth and reduce unemployment, but it risks demand-pull inflation and a widening
   current account deficit (as higher incomes increase import demand). The short-run Phillips curve
   illustrates the inflation-unemployment trade-off.
@@ -107222,7 +107222,7 @@ B and C). This is why retired people (who are net savers with fixed incomes) are
 vulnerable to inflation. Young people with mortgages benefit from unexpected inflation (they
 borrowed at fixed nominal rates but repay in depreciated currency).
 
-**Shoe-leather costs:** At 8% inflation, the opportunity cost of holding cash is high. If Person A
+**Shoe-leather costs:** At 8% inflation, the [opportunity cost](/glossary/) of holding cash is high. If Person A
 reduces cash holdings from 10,000 to 5,000 and makes 2 extra trips to the bank per month, the time
 cost is approximately 1 hour/month. At GBP 15/hour, annual cost $= 180$. This is a deadweight loss
 of inflation.
@@ -107534,7 +107534,7 @@ Mechanism ensuring full employment.
 
 1. Prices and wages are **sticky downward**. They do not adjust quickly to clear markets
 2. The economy can be in **equilibrium with involuntary unemployment** (a persistent output gap)
-3. Active **fiscal policy** is needed to manage aggregate demand
+3. Active **[fiscal policy](/glossary/)** is needed to manage aggregate demand
 4. The **multiplier** amplifies the effects of spending changes
 5. **Liquidity preference** determines the interest rate: the demand for money is a stable function
    of income and the interest rate
@@ -107543,7 +107543,7 @@ IS-LM: \quad Y = C(Y - T) + I(r) + G, \quad \frac{M}{P} = L(Y, r)
 
 ### 1.2 The Monetarist Counter-Revolution
 
-Friedman (1968, _The Role of Monetary Policy_) and the monetarists argued:
+Friedman (1968, _The Role of [Monetary Policy](/glossary/)_) and the monetarists argued:
 
 1. **"Inflation is always and everywhere a monetary phenomenon"**: sustained inflation is caused by
    excessive growth of the money supply
@@ -108004,7 +108004,7 @@ following structure:
 | ----------------------------- | ------------------------------------------ | -------------------------------------------------------------------------- |
 | **Recession + low inflation** | Output gap, deflation risk                 | Expansionary fiscal + expansionary monetary (rates cut, QE)                |
 | **Overheating + inflation**   | Output above potential, demand-pull        | Contractionary fiscal + contractionary monetary (rates raised)             |
-| **Stagflation**               | High inflation + low growth (supply shock) | Supply-side policy + tight monetary + targeted fiscal (support vulnerable) |
+| **Stagflation**               | High inflation + low growth (supply shock) | [Supply-side policy](/glossary/) + tight monetary + targeted fiscal (support vulnerable) |
 | **BoP deficit + growth**      | Current account worsening                  | Depreciation + supply-side (improve competitiveness) + fiscal tightening   |
 | **ZLB recession**             | Deep recession, rates at zero              | Aggressive fiscal expansion + QE + forward guidance                        |
 | **Currency crisis**           | Capital flight, sharp depreciation         | Raise rates (defend currency) + IMF support + structural reform            |
@@ -108991,7 +108991,7 @@ URL: https://alevel.wyattau.com/economics/microeconomics/market-failure/
 
 ## 1. Definition of Market Failure
 
-We define **market failure** as the condition in which the free market allocation of resources is
+We define **[market failure](/glossary/)** as the condition in which the free market allocation of resources is
 _allocatively inefficient_, that is, the market fails to produce the Pareto-optimal quantity of
 goods and services.
 
@@ -109390,8 +109390,8 @@ These problems test your ability to analyse macroeconomic data, evaluate policy 
 - **GDP and growth:** Calculate real GDP growth from data. Distinguish between real and nominal GDP. Explain the limitations of GDP as a measure of living standards (ignores inequality, environmental damage, non-market transactions).
 - **Inflation:** Interpret CPI data. Explain the difference between CPI and RPI. Analyse the causes and consequences of inflation. Evaluate policies to control inflation.
 - **Unemployment:** Calculate unemployment rates from data. Distinguish between different types of unemployment. Explain the costs of unemployment (economic, social, fiscal). Evaluate supply-side policies to reduce structural unemployment.
-- **Fiscal policy:** Analyse the effects of changes in government spending or taxation on AD and AS. Evaluate the effectiveness of fiscal policy. Explain the multiplier effect and the accelerator effect.
-- **Monetary policy:** Explain how interest rate changes affect consumption, investment, and the exchange rate. Evaluate the effectiveness of monetary policy (e.g. liquidity trap, time lags). Explain quantitative easing.
+- **[Fiscal policy](/glossary/):** Analyse the effects of changes in government spending or taxation on AD and AS. Evaluate the effectiveness of fiscal policy. Explain the multiplier effect and the accelerator effect.
+- **[Monetary policy](/glossary/):** Explain how interest rate changes affect consumption, investment, and the exchange rate. Evaluate the effectiveness of monetary policy (e.g. liquidity trap, time lags). Explain quantitative easing.
 - **Supply-side policies:** Compare demand-side and supply-side policies. Evaluate the effectiveness of education, training, and deregulation. Explain the time lag for supply-side policies to take effect.
 
 ---
@@ -109442,7 +109442,7 @@ import { practiceQuestions } from '@/data/flashcards/economics/practice-microeco
 
 18 MCQ practice problems on microeconomics. Select an answer, submit, and review the explanation.
 Questions follow A-Level examination style (AQA/OCR/Edexcel) and cover demand and supply, price
-elasticity, market failure, government intervention, theory of the firm, and market structures.
+[elasticity](/glossary/), [market failure](/glossary/), government intervention, theory of the firm, and market structures.
 
 ### What These Questions Test
 
@@ -109516,7 +109516,7 @@ Capacity of the economy by shifting the long-run aggregate supply (LRAS) curve t
 
 \mathrm{LRAS shifts right: } Y^* \uparrow \Rightarrow P \downarrow, Y \uparrow
 
-Unlike demand-side policies (fiscal and monetary policy), which aim to manage AD to smooth the
+Unlike demand-side policies (fiscal and [monetary policy](/glossary/)), which aim to manage AD to smooth the
 business cycle, supply-side policies aim to raise the economy"s **potential output**, improving the
 trade-off between inflation and unemployment in the long run.
 
@@ -109536,7 +109536,7 @@ Where $K$ = capital, $L$ = labour, $A$ = total factor productivity (technology a
 
 :::note
 Supply-side policies and requires evaluation of both. AQA emphasises the effect of supply-side
-Policies on the Phillips curve. Edexcel links supply-side policy to productivity and
+Policies on the Phillips curve. Edexcel links [supply-side policy](/glossary/) to productivity and
 competitiveness.
 :::
 
@@ -109555,7 +109555,7 @@ non-labour income $V$).
 
 A cut in the income tax rate $t$ raises the after-tax wage $w(1-t)$:
 
-- **Substitution effect**: leisure becomes more expensive (higher opportunity cost) $\Rightarrow$
+- **Substitution effect**: leisure becomes more expensive (higher [opportunity cost](/glossary/)) $\Rightarrow$
   work more
 - **Income effect**: higher income allows more leisure $\Rightarrow$ work less
 
@@ -109590,11 +109590,11 @@ Suggest the UK may be closer to $t^*$ due to capital mobility.
 
 :::note
 than the Laffer Curve explicitly, though it can be used in evaluation. OCR includes the Laffer curve
-in the context Of fiscal policy.
+in the context Of [fiscal policy](/glossary/).
 :::
 
 **Evaluation of tax reform.** The effectiveness of tax cuts as a supply-side tool depends on several
-Factors. First, the **elasticity of the tax base** matters, if workers and firms are highly
+Factors. First, the **[elasticity](/glossary/) of the tax base** matters, if workers and firms are highly
 Responsive to tax rates (e.g., high-skilled workers who can emigrate), tax cuts will have a larger
 Supply-side effect. Second, there is a **fiscal trade-off**: tax cuts reduce government revenue,
 Potentially requiring spending cuts that may themselves harm supply-side capacity (e.g., cutting
@@ -109878,7 +109878,7 @@ rather than adhering to a rigid ideological position.
 :::note
 Of market-oriented and interventionist supply-side policies. Edexcel (A) Paper 3 may present a
 scenario requiring analysis of both. CIE (9708) Paper 4 essays frequently require a balanced
-Discussion. OCR (H460) emphasises the role of government in correcting market failure through
+Discussion. OCR (H460) emphasises the role of government in correcting [market failure](/glossary/) through
 supply-side policy. All boards reward nuanced answers that recognise context matters.
 :::
 
@@ -110859,7 +110859,7 @@ want could be satisfied simultaneously and there would be no need to choose, all
 
 :::note
 The start of the syllabus. CIE (9708) Paper 1 frequently opens with MCQs testing precise definitions
-of scarcity and opportunity cost.
+of scarcity and [opportunity cost](/glossary/).
 :::
 
 ### 1.2 Choice
@@ -111106,7 +111106,7 @@ We compare three systems using PPF analysis:
 </div>
 
 **Free market economies** tend to operate near the PPF because price signals allocate resources
-Efficiently. However, they may not achieve allocative efficiency (due to market failure, see Topic
+Efficiently. However, they may not achieve allocative efficiency (due to [market failure](/glossary/), see Topic
 3).
 
 **Command economies** often operate inside the PPF because central planners lack the information to
@@ -111956,7 +111956,7 @@ The **central bank** (Bank of England, ECB, Federal Reserve) performs:
 
 2. **Banker to the government**: manages government accounts, conducts debt issuance
 
-3. **Monetary policy**: sets interest rates, conducts open market operations to control the money
+3. **[Monetary policy](/glossary/)**: sets interest rates, conducts open market operations to control the money
    supply and achieve the inflation target
 
 4. **Financial stability**: regulates and supervises banks, manages systemic risk (macroprudential
@@ -111981,7 +111981,7 @@ Markets to prevent fire sales), and lender of last resort (supporting commercial
 **Evaluation, independence vs accountability:** Central bank independence (adopted by the BoE
 In 1997) is argued to improve policy credibility and anchor inflation expectations. However, critics
 Argue that unelected officials setting interest rates is democratically illegitimate, and that QE
-Decisions (which redistribute wealth and affect government borrowing costs) are fiscal policy by
+Decisions (which redistribute wealth and affect government borrowing costs) are [fiscal policy](/glossary/) by
 another name. During the 2022 cost-of-living crisis, the BoE faced criticism for being slow to raise
 Rates despite inflation exceeding 10%, raising questions about whether independence truly delivers
 Better outcomes.
@@ -112186,7 +112186,7 @@ Understanding of each pathway:
 
 1. **Interest rate channel (cost of borrowing):** Higher policy rates increase commercial banks'
    funding costs, which are passed on to households (mortgages, personal loans, credit cards) and
-   firms (business loans, overdrafts). The effect depends on the _interest elasticity of investment_
+   firms (business loans, overdrafts). The effect depends on the _interest [elasticity](/glossary/) of investment_
 investment is more responsive to rate changes when firms are highly leveraged and when rates
    rise from a low base. In the UK, approximately 35% of mortgages are variable-rate, so rate
    changes transmit relatively quickly to household disposable income.
@@ -113186,7 +113186,7 @@ the impact of MNCs and requires evaluation of trade policies.
 Country (higher productivity).
 
 **Comparative advantage** (Ricardo, 1817): a country should specialise in producing the goods for
-Which it has the **lowest opportunity cost**, even if it has an absolute disadvantage in all goods.
+Which it has the **lowest [opportunity cost](/glossary/)**, even if it has an absolute disadvantage in all goods.
 
 ### 1.2 The Ricardian Model: Proof of Comparative Advantage
 
@@ -113366,7 +113366,7 @@ $$
 \mathrm{If } e \lt \bar{e} \mathrm{ (appreciation pressure): central bank buys foreign reserves, sells domestic currency}
 $$
 
-Advantages: certainty for trade and investment, discipline on monetary policy (cannot inflate away
+Advantages: certainty for trade and investment, discipline on [monetary policy](/glossary/) (cannot inflate away
 the peg), reduces speculative volatility.
 
 Disadvantages: requires large foreign reserves, loss of independent monetary policy (impossible
@@ -113449,7 +113449,7 @@ $$
 
 Where:
 
-- $E_X = \frac{\% \Delta Q_X}{\% \Delta P_X}$ = price elasticity of demand for exports
+- $E_X = \frac{\% \Delta Q_X}{\% \Delta P_X}$ = price [elasticity](/glossary/) of demand for exports
 - $E_M = \frac{\% \Delta Q_M}{\% \Delta P_M}$ = price elasticity of demand for imports
 
 **Proof sketch.** The current account balance (in domestic currency):
@@ -114713,7 +114713,7 @@ $9.50 \times 15 = 142.50$. Discrimination increases profit.
   profitable. Microsoft offers Windows in Home, Pro, and Enterprise editions at very different
   prices, despite the marginal cost of an additional download being negligible. Student discounts
   exploit differences in PED.
-- **Uber surge pricing**: Second-degree discrimination based on real-time demand elasticity. When
+- **Uber surge pricing**: Second-degree discrimination based on real-time demand [elasticity](/glossary/). When
   demand spikes (rain, events), the algorithm raises prices, consumers with inelastic demand still
   ride, while price-sensitive consumers wait or use alternatives.
 
@@ -115056,7 +115056,7 @@ Traditional theory of the firm assumes profit maximisation. Behavioural economic
   may include market share, revenue growth, or managerial prestige.
 - **Principal-agent problem**: in large corporations, shareholders (principals) cannot perfectly
   monitor managers (agents). Managers may pursue their own objectives (empire-building, higher
-  salaries) rather than maximising shareholder profit. This is a form of market failure within the
+  salaries) rather than maximising shareholder profit. This is a form of [market failure](/glossary/) within the
   firm itself.
 - **Loss aversion**: firms may react asymmetrically to price changes, cutting prices reluctantly
   but matching competitors' cuts quickly (consistent with the kinked demand curve, but explained by
@@ -116157,7 +116157,7 @@ AQA requires students to produce a **3000-word essay** on two texts of their cho
 
 ### Edexcel
 
-Edexcel requires a **2500-word comparative essay** on two texts. The essay should demonstrate understanding of how the texts are shaped by their contexts and how they connect to each other. A **critical commentary** (500 words) must accompany the essay, evaluating the student's own analytical process.
+Edexcel requires a **2500-word [comparative essay](/glossary/)** on two texts. The essay should demonstrate understanding of how the texts are shaped by their contexts and how they connect to each other. A **critical commentary** (500 words) must accompany the essay, evaluating the student's own analytical process.
 
 - **Texts**: One text from a prescribed period, one text of the student's choice.
 - **Comparative focus**: The essay must address similarities and differences in theme, form, or technique.
@@ -116207,7 +116207,7 @@ These pairings are illustrative; you are not limited to them. The key is that yo
 A strong coursework essay follows the same principles as an examination essay but with greater depth and nuance:
 
 1. **Introduction**: State your argument, introduce both texts, and indicate the critical perspectives you will engage with.
-2. **Body paragraphs**: Develop your argument across 4-6 paragraphs, each focusing on a specific analytical point. Integrate close reading, context, and critical interpretation.
+2. **Body paragraphs**: Develop your argument across 4-6 paragraphs, each focusing on a specific analytical point. Integrate [close reading](/glossary/), context, and critical interpretation.
 3. **Conclusion**: Synthesise your argument, reflecting on what your comparison reveals about the texts' shared concerns.
 
 ### Critical Engagement
@@ -116912,7 +116912,7 @@ Effective time management depends on understanding mark allocation and planning 
 
 Before writing, confirm:
 
-- [ ] I understand what the question is asking (command word: "explore," "analyse," "compare," "evaluate")
+- [ ] I understand what the question is asking ([command word](/glossary/): "explore," "analyse," "compare," "evaluate")
 - [ ] I have identified the key texts and contexts
 - [ ] I have a clear, arguable thesis (not a statement of fact)
 - [ ] I have selected 3-4 quotations for close analysis
@@ -116967,7 +116967,7 @@ These flashcards test your knowledge of the literary terms and techniques you ne
 - **Figurative Language:** Metaphor (direct comparison: "time is money"). Simile (comparison using "like" or "as": "brave as a lion"). Personification (giving human qualities to non-human things: "the wind whispered"). Hyperbole (exaggeration for effect). Understatement (making something seem less important than it is).
 - **Structural Techniques:** Enjambment (running over the end of a line without punctuation). Caesura (a pause within a line, often marked by punctuation). Anaphora (repetition of a word or phrase at the start of successive clauses). Volta (a turn in thought or argument, often in a sonnet).
 - **Sound Devices:** Alliteration (repetition of initial consonant sounds: "wild and whirling words"). Assonance (repetition of vowel sounds: "the rain in Spain"). Sibilance (repetition of "s" sounds: "the silent snake"). Onomatopoeia (words that imitate sounds: "buzz," "crash").
-- **Narrative Techniques:** First person (narrator is a character), third person limited (narrator knows one character's thoughts), third person omniscient (narrator knows all characters' thoughts). Unreliable narrator (narrator's account is biased or inaccurate). Stream of consciousness (depiction of the flow of thoughts).
+- **Narrative Techniques:** First person (narrator is a character), third person limited (narrator knows one character's thoughts), third person omniscient (narrator knows all characters' thoughts). [Unreliable narrator](/glossary/) (narrator's account is biased or inaccurate). Stream of consciousness (depiction of the flow of thoughts).
 - **Tone and Mood:** Tone is the author's attitude to the subject. Mood is the atmosphere created for the reader. Words like "sombre," "euphoric," "ironic," and "nostalgic" describe tone. Tone shifts signal changes in the text's meaning.
 - **Genre Conventions:** Sonnet (14 lines, iambic pentameter, specific rhyme scheme). Novel (sustained prose narrative). Tragedy (noble protagonist with a fatal flaw, downfall). Comedy (happy ending, social satire). Gothic (horror, decay, the supernatural).
 
@@ -117110,7 +117110,7 @@ Myrtle Wilson's attempt to cross class boundaries through her affair with Tom en
 
 ## Assessment Notes
 
-- **AO1 (20%)**: Demonstrate knowledge of form, structure, and language. Use precise terminology (unreliable narrator, symbolism, motif, foreshadowing).
+- **AO1 (20%)**: Demonstrate knowledge of form, structure, and language. Use precise terminology ([unreliable narrator](/glossary/), symbolism, motif, foreshadowing).
 - **AO2 (20%)**: Analyse how meanings are shaped. Focus on how Fitzgerald's narrative choices create ambiguity and irony.
 - **AO3 (20%)**: Contextualise the novel within 1920s America, Prohibition, and post-war disillusionment.
 - **AO4 (20%)**: Connect to other texts studied, particularly those exploring class, ambition, or the American Dream.
@@ -117878,7 +117878,7 @@ writing, and deep engagement with texts across periods and genres.
 
 | Section | Topic                                                             | Description                                                       |
 | ------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| 1       | [Literary Analysis](/english/1-literary-analysis/literary-analysis/)       | Close reading, critical approaches, and literary devices          |
+| 1       | [Literary Analysis](/english/1-literary-analysis/literary-analysis/)       | [Close reading](/glossary/), critical approaches, and literary devices          |
 | 2       | [Poetry](/english/2-poetry/poetry-analysis/)                    | Form, meter, imagery, sound devices, and anthology study          |
 | 3       | [Prose](/english/3-prose/prose-analysis/)                      | Narrative voice, character, setting, theme, and genre             |
 | 4       | [Drama](/english/4-drama/drama-analysis/)                      | Stagecraft, dramatic structure, dialogue, and theatrical context  |
@@ -118020,7 +118020,7 @@ explore _how_ and _why_ the writer makes specific choices. At A-Level, you are e
 with critical interpretations, apply theoretical frameworks, and construct cogent arguments
 supported by close textual reference.
 
-This section covers the core skills of close reading, the major critical approaches you should know,
+This section covers the core skills of [close reading](/glossary/), the major critical approaches you should know,
 and practical frameworks for building analytical essays.
 
 ## Key Concepts
@@ -118181,7 +118181,7 @@ A strong analytical paragraph follows this structure:
 | Polyphony               | Multiple independent voices or perspectives within a single text                          |
 | Semantic field          | A group of words related by theme or topic                                                |
 | Symbolism               | The use of objects, characters, or actions to represent abstract ideas                    |
-| Unreliable narrator     | A narrator whose account cannot be fully trusted                                          |
+| [Unreliable narrator](/glossary/)     | A narrator whose account cannot be fully trusted                                          |
 
 </div>
 
@@ -118577,7 +118577,7 @@ a deliberate choice with analytical significance.
 
 **Problem:** Explaining what the poem means in your own words rather than analysing how it means.
 
-**Fix:** Replace paraphrase with close reading. Instead of "The poet is saying that she misses her
+**Fix:** Replace paraphrase with [close reading](/glossary/). Instead of "The poet is saying that she misses her
 lover," write "The use of the present tense throughout the poem creates a sense of ongoing loss, as
 though the speaker is trapped in a perpetual present from which the lover is absent."
 
@@ -118678,7 +118678,7 @@ These problems test your ability to identify literary techniques, explain their 
 1. **Use the PEEL structure.** Point (state what the writer does), Evidence (quote a specific example), Explain (analyse the effect on the reader), Link (connect to the wider text or question).
 2. **Zoom in and out.** Start with a specific word or phrase (zoom in), explain its local effect, then zoom out to show how it contributes to the overall meaning of the text.
 3. **Consider multiple interpretations.** A single metaphor can have multiple meanings. The exam rewards you for exploring different possibilities rather than settling on one interpretation.
-4. **Use subject terminology accurately.** Use terms like "metaphor," "enjambment," "unreliable narrator," and "iambic pentameter" correctly. Misusing terminology loses marks.
+4. **Use subject terminology accurately.** Use terms like "metaphor," "enjambment," "[unreliable narrator](/glossary/)," and "iambic pentameter" correctly. Misusing terminology loses marks.
 
 ---
 
@@ -118761,7 +118761,7 @@ Shelley's "Ozymandias" is a compact exploration of the transience of political p
 
 ### Historical and Cultural Context
 
-Victorian poetry responds to the crisis of faith prompted by Darwinism, the expansion of empire, urbanisation, and the "Woman Question." The period is marked by formal experimentation within established forms and a pervasive tension between duty and desire.
+Victorian poetry responds to the crisis of faith prompted by Darwinism, the expansion of empire, [urbanisation](/glossary/), and the "Woman Question." The period is marked by formal experimentation within established forms and a pervasive tension between duty and desire.
 
 ### Alfred, Lord Tennyson (1809-1892)
 
@@ -118789,7 +118789,7 @@ The Metaphysical poets–John Donne, George Herbert, Andrew Marvell, and others�
 
 ### John Donne (1572-1631)
 
-Donne's "The Flea" uses a trivial premise–a flea that has bitten both speaker and beloved–as an elaborate conceit to argue for sexual union: "Mark but this flea, and mark in this, / How little that which thou deniest me is." The poem's wit depends on the disproportion between the vehicle (a flea) and the tenor (physical intimacy). For close reading, students should trace how the conceit is sustained, complicated, and finally subverted across three stanzas.
+Donne's "The Flea" uses a trivial premise–a flea that has bitten both speaker and beloved–as an elaborate conceit to argue for sexual union: "Mark but this flea, and mark in this, / How little that which thou deniest me is." The poem's wit depends on the disproportion between the vehicle (a flea) and the tenor (physical intimacy). For [close reading](/glossary/), students should trace how the conceit is sustained, complicated, and finally subverted across three stanzas.
 
 "The Sun Rising" similarly employs a metaphysical conceit to transform the external world into an extension of the lovers' bedchamber: "She is all states, and all princes, I." The poem's hyperbole enacts the speaker's claim that love transcends temporal and spatial boundaries.
 
@@ -118882,7 +118882,7 @@ how they feel about characters and events, and how reliably information is prese
 | Second person ("You")   | The narrator addresses the reader as "you"                     | Creates urgency, discomfort, or complicity                    |
 | Third person limited    | An external narrator focuses on one character"s thoughts       | Balances distance with interiority                            |
 | Third person omniscient | An external narrator knows all characters' thoughts            | Allows authorial commentary and dramatic irony                |
-| Unreliable narrator     | A narrator whose account is distorted or incomplete            | Forces the reader to question and interpret                   |
+| [Unreliable narrator](/glossary/)     | A narrator whose account is distorted or incomplete            | Forces the reader to question and interpret                   |
 | Free indirect discourse | Third-person narration that blends with a character's thoughts | Creates intimacy without abandoning the external narrator     |
 
 </div>
@@ -119357,7 +119357,7 @@ A-Level Shakespeare requires engagement with different critical readings. Major 
 
 | Approach              | Application                                       | Example                                                        |
 | --------------------- | ------------------------------------------------- | -------------------------------------------------------------- |
-| Formalist             | Close reading of language, imagery, and structure | Analysing the imagery patterns in _Macbeth_                    |
+| Formalist             | [Close reading](/glossary/) of language, imagery, and structure | Analysing the imagery patterns in _Macbeth_                    |
 | Historical            | The play in relation to its original context      | _Macbeth_ as a response to the Gunpowder Plot                  |
 | Feminist              | Gender roles, patriarchy, female agency           | Desdemona's voicelessness in _Othello_                         |
 | Marxist               | Class, power, social hierarchy                    | The gravedigger scene in _Hamlet_ and class critique           |
@@ -119544,7 +119544,7 @@ Twentieth-century literature is assessed across all major A-Level exam boards as
 
 ### Context
 
-Modernism emerged from the convergence of several forces: the trauma of the First World War, Freud's theories of the unconscious, Einstein's relativity, and the rapid urbanisation of European society. Modernist writers rejected Victorian realism in favour of formal experimentation, fragmentation, and subjective perception. The movement was significantly influenced by Imagism, the Vorticist movement, and the work of European writers such as Joyce and Kafka.
+Modernism emerged from the convergence of several forces: the trauma of the First World War, Freud's theories of the unconscious, Einstein's relativity, and the rapid [urbanisation](/glossary/) of European society. Modernist writers rejected Victorian realism in favour of formal experimentation, fragmentation, and subjective perception. The movement was significantly influenced by Imagism, the Vorticist movement, and the work of European writers such as Joyce and Kafka.
 
 ### Virginia Woolf (1882-1941)
 
@@ -119630,12 +119630,12 @@ Postcolonial literature examines the cultural, psychological, and political lega
 
 - **AO1**: Demonstrate knowledge of form, structure, and language across prose, poetry, and drama.
 - **AO2**: Focus on how techniques such as stream of consciousness, fragmentation, and unreliable narration shape meaning.
-- **AO3**: Contextualise within the specific historical moment: modernism's response to WWI, post-war fiction's engagement with totalitarianism and nuclear anxiety, contemporary writing's postcolonial concerns.
+- **AO3**: Contextualise within the specific historical moment: modernism's response to WWI, post-war fiction's engagement with [totalitarianism](/glossary/) and nuclear anxiety, contemporary writing's postcolonial concerns.
 - **AO4**: Draw connections between texts across the twentieth century and earlier periods.
 
 ## Common Mistakes
 
-**Confusing the narrator's perspective with the author's views:** The narrator is a construct within the text, not the author. An unreliable narrator (e.g., Stevens in _The Remains of the Day_) may express views that Fitzgerald, Ishiguro, or Atwood deliberately contradict through irony, structure, or other characters. Always distinguish between narrator and author.
+**Confusing the narrator's perspective with the author's views:** The narrator is a construct within the text, not the author. An [unreliable narrator](/glossary/) (e.g., Stevens in _The Remains of the Day_) may express views that Fitzgerald, Ishiguro, or Atwood deliberately contradict through irony, structure, or other characters. Always distinguish between narrator and author.
 
 **Using context as a list of facts rather than integrated analysis:** Dropping in historical dates or biographical details without connecting them to the text's language and form earns minimal marks. Context should illuminate your analysis of how meaning is created, not replace it. For example, mentioning post-war disillusionment is only useful if you show how it shapes specific word choices or structural decisions.
 
@@ -124726,7 +124726,7 @@ This document provides a rigorous treatment of modulus-argument form, De Moivre'
 complex numbers, loci in the Argand diagram, and Euler's formula.
 
 :::note
-Difficult to prove in real analysis become straightforward when extended to the complex plane.
+Difficult to prove in real analysis become straightforward when extended to the [complex plane](/glossary/).
 :::
 
 <hr />
@@ -124906,7 +124906,7 @@ Check: $(1 + i\sqrt{3}) + (-2) + (1 - i\sqrt{3}) = 0$.
 
 ### 2.5 Roots of unity
 
-The **$n$-th roots of unity** are the solutions to $z^n = 1$:
+The **$n$-th [roots of unity](/glossary/)** are the solutions to $z^n = 1$:
 
 $$
 z_k = \cos\frac{2k\pi}{n} + i\sin\frac{2k\pi}{n}, \quad k = 0, 1, \ldots, n-1
@@ -126097,7 +126097,7 @@ polynomial equations.
 | Board   | Paper   | Notes                                                       |
 | ------- | ------- | ----------------------------------------------------------- |
 | AQA     | Paper 1 | Full coverage including transformations $w = f(z)$          |
-| Edexcel | FP1/FP2 | De Moivre, roots of unity, loci in FP2                      |
+| Edexcel | FP1/FP2 | De Moivre, [roots of unity](/glossary/), loci in FP2                      |
 | OCR (A) | Paper 1 | De Moivre, exponential form, roots of unity                 |
 | CIE     | P1      | Loci required; exponential form and roots of unity in depth |
 
@@ -130011,7 +130011,7 @@ This is the **auxiliary equation** (or **characteristic equation**).
 
 The nature of the roots of $am^2 + bm + c = 0$ determines the form of the general solution.
 
-**Case 1: Two distinct real roots** $m_1 \neq m_2$ (discriminant $\Delta = b^2 - 4ac > 0$):
+**Case 1: Two distinct real roots** $m_1 \neq m_2$ ([discriminant](/glossary/) $\Delta = b^2 - 4ac > 0$):
 
 $$
 \boxed{y = Ae^{m_1 x} + Be^{m_2 x}}
@@ -131155,7 +131155,7 @@ E(X) &= \int_0^{\infty}x\cdot\lambda e^{-\lambda x}\,dx
 \end{aligned}
 $$
 
-Using integration by parts with $u = x$, $dv = \lambda e^{-\lambda x}\,dx$:
+Using [integration by parts](/glossary/) with $u = x$, $dv = \lambda e^{-\lambda x}\,dx$:
 
 $du = dx$, $v = -e^{-\lambda x}$.
 
@@ -132402,13 +132402,13 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ### What These Flashcards Cover
 
-These flashcards cover the advanced pure mathematics content unique to Further Maths. You will work with complex numbers, matrices, hyperbolic functions, and more sophisticated techniques for solving differential equations.
+These flashcards cover the advanced pure mathematics content unique to Further Maths. You will work with complex numbers, matrices, [hyperbolic functions](/glossary/), and more sophisticated techniques for solving differential equations.
 
 **Key areas:**
 
 - **Complex Numbers:** $i^{2} = -1$. A complex number $z = x + iy$ has modulus $|z| = \sqrt{x^{2} + y^{2}}$ and argument $\arg(z) = \tan^{-1}\left(\frac{y}{x}\right)$. Polar form: $z = r(\cos\theta + i\sin\theta) = re^{i\theta}$. De Moivre's theorem: $z^{n} = r^{n}(\cos n\theta + i\sin n\theta)$.
 - **Argand Diagrams:** Represent complex numbers as points on a plane with real axis (horizontal) and imaginary axis (vertical). The modulus is the distance from the origin; the argument is the angle from the positive real axis.
-- **Roots of Unity:** The $n$th roots of unity are $e^{2\pi ik/n}$ for $k = 0, 1, \ldots, n-1$. They lie on a circle of radius 1 in the Argand diagram, equally spaced at angles of $\frac{2\pi}{n}$.
+- **[Roots of Unity](/glossary/):** The $n$th roots of unity are $e^{2\pi ik/n}$ for $k = 0, 1, \ldots, n-1$. They lie on a circle of radius 1 in the Argand diagram, equally spaced at angles of $\frac{2\pi}{n}$.
 - **Matrices:** A matrix is a rectangular array of numbers. Matrix addition and multiplication follow specific rules. Determinant of a $2 \times 2$: $\det\begin{pmatrix} a & b \\ c & d \end{pmatrix} = ad - bc$. Inverse: $\frac{1}{ad-bc}\begin{pmatrix} d & -b \\ -c & a \end{pmatrix}$. A matrix is singular if its determinant is zero.
 - **Proof by Induction:** To prove $P(n)$ for all $n \geq 1$: (1) Show $P(1)$ is true (base case). (2) Assume $P(k)$ is true (inductive hypothesis). (3) Show $P(k+1)$ is true using the hypothesis. Used for series summation, divisibility, and matrix results.
 - **Hyperbolic Functions:** $\cosh x = \frac{e^{x} + e^{-x}}{2}$, $\sinh x = \frac{e^{x} - e^{-x}}{2}$, $\tanh x = \frac{\sinh x}{\cosh x}$. Identity: $\cosh^{2}x - \sinh^{2}x = 1$. Derivatives: $\frac{d}{dx}\sinh x = \cosh x$, $\frac{d}{dx}\cosh x = \sinh x$.
@@ -133534,7 +133534,7 @@ $\boxed{\sqrt{1.02} \approx 1.009950}$
 
 ### 11.1 Further algebra and complex numbers
 
-The roots of unity and De Moivre's theorem connect algebra to complex numbers. See
+The [roots of unity](/glossary/) and De Moivre's theorem connect algebra to complex numbers. See
 [Complex Numbers](/further-maths/pure/complex-numbers/).
 
 ### 11.2 Algebra and matrices
@@ -133673,7 +133673,7 @@ When $n$ is a positive integer, this terminates at $k = n$. Otherwise, it is an 
 
 ### 14.2 Summation by parts (discrete integration by parts)
 
-Analogous to integration by parts:
+Analogous to [integration by parts](/glossary/):
 
 $$
 \sum_{r=a}^{b} u_r \Delta v_r = [u_r v_r]_a^{b+1} - \sum_{r=a}^{b} (\Delta u_r) v_{r+1}
@@ -133793,7 +133793,7 @@ are essential for university-level mathematics, physics, and engineering.
 
 | Board      | Paper    | Notes                                                             |
 | ---------- | -------- | ----------------------------------------------------------------- |
-| AQA        | Paper 1  | Integration by parts, inverse trig integrals, volumes, arc length |
+| AQA        | Paper 1  | [Integration by parts](/glossary/), inverse trig integrals, volumes, arc length |
 | Edexcel    | FP1, FP2 | Parts in FP1; inverse trig, volumes, arc length in FP2            |
 | OCR (A)    | Paper 1  | Parts, inverse trig integrals, volumes                            |
 | CIE (9231) | P1, P2   | Parts and volumes in P1; arc length and surface area in P2        |
@@ -133984,7 +133984,7 @@ $$
 
 ### 2.2 Irreducible quadratic factors
 
-When the denominator contains an irreducible quadratic $ax^2 + bx + c$ (discriminant
+When the denominator contains an irreducible quadratic $ax^2 + bx + c$ ([discriminant](/glossary/)
 $b^2 - 4ac < 0$), the partial fraction has a linear numerator over the quadratic, leading to $\ln$
 and $\arctan$ terms.
 
@@ -134860,7 +134860,7 @@ Arc length and area calculations are used extensively in mechanics for work-ener
 
 ### 11.4 Calculus and hyperbolic functions
 
-The inverse hyperbolic functions arise from integration:
+The inverse [hyperbolic functions](/glossary/) arise from integration:
 $\displaystyle\int \frac{dx}{\sqrt{x^2+a^2}} = \operatorname{arsinh}(x/a) + C$. See
 [Hyperbolic Functions](/further-maths/pure/hyperbolic-functions/).
 
@@ -135205,7 +135205,7 @@ Science at university.
 | Pure: Further Algebra & Functions            | Paper 1 | FP1      | Paper 1 | P1         |
 | Pure: Further Calculus                       | Paper 1 | FP1, FP2 | Paper 1 | P1, P2     |
 | Pure: Polar Coordinates                      | Paper 1 | FP2      |,       | P2         |
-| Pure: Hyperbolic Functions                   | Paper 1 | FP2      | Paper 1 | P2         |
+| Pure: [Hyperbolic Functions](/glossary/)                   | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Differential Equations                 | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Maclaurin & Taylor Series              | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Vectors in 3D                          | Paper 1 | FP1      | Paper 1 | P1         |
@@ -135226,11 +135226,11 @@ Science at university.
 The further pure core extends A Level mathematics into territory that is essential for university
 STEM courses:
 
-- **Complex numbers**, Argand diagrams, De Moivre's theorem, roots of unity, exponential form
+- **Complex numbers**, Argand diagrams, De Moivre's theorem, [roots of unity](/glossary/), exponential form
   $e^{i\theta}$
 - **Matrices**, determinants, inverses, transformations in 2D and 3D, eigenvalues (AQA)
 - **Further algebra**, roots of polynomial equations, partial fractions with irreducible quadratics
-- **Further calculus**, integration by parts (repeated), inverse trigonometric integration, volumes
+- **Further calculus**, [integration by parts](/glossary/) (repeated), inverse trigonometric integration, volumes
   of revolution, parametric differentiation
 - **Polar coordinates**, conversion, sketching curves, area enclosed by polar curves
 - **Hyperbolic functions**, definitions, identities, calculus with $\sinh$, $\cosh$, $\tanh$
@@ -135344,7 +135344,7 @@ URL: https://alevel.wyattau.com/further-maths/pure/hyperbolic-functions/
 
 ## Hyperbolic Functions (Extended Treatment)
 
-This document provides a rigorous treatment of hyperbolic functions, their identities, inverses, and
+This document provides a rigorous treatment of [hyperbolic functions](/glossary/), their identities, inverses, and
 calculus.
 
 :::note
@@ -136797,7 +136797,7 @@ import DesmosGraph from "@components/DesmosGraph";
 
 ## Hyperbolic Functions
 
-Hyperbolic functions are defined in terms of the exponential function and share remarkable
+[Hyperbolic functions](/glossary/) are defined in terms of the exponential function and share remarkable
 Similarities with trigonometric functions. They arise in the solution of differential Equations, the
 description of hanging cables (catenary), special relativity, and many areas of Physics and
 engineering.
@@ -138604,7 +138604,7 @@ engineering, physics, and computer science.
 - **Modulus-argument form**, $z = r(\cos\theta + i\sin\theta) = re^{i\theta}$
 - **De Moivre's theorem**, $(\cos\theta + i\sin\theta)^n = \cos n\theta + i\sin n\theta$; proof by
   induction
-- **Roots of unity**, solving $z^n = 1$; geometric interpretation as regular polygons
+- **[Roots of unity](/glossary/)**, solving $z^n = 1$; geometric interpretation as regular polygons
 - **Euler's formula**, $e^{i\theta} = \cos\theta + i\sin\theta$; applications to trigonometric
   identities
 
@@ -138629,7 +138629,7 @@ engineering, physics, and computer science.
 
 - **Inverse trigonometric integration**, $\int \frac{1}{\sqrt{1-x^2}}\,dx$,
   $\int \frac{1}{1+x^2}\,dx$
-- **Integration by parts (repeated)**, reduction formulae
+- **[Integration by parts](/glossary/) (repeated)**, reduction formulae
 - **Volumes of revolution**, $V = \pi \int y^2\,dx$; parametric form
 - **Parametric differentiation**, $\frac{dy}{dx} = \frac{\dot{y}}{\dot{x}}$
 
@@ -138644,7 +138644,7 @@ engineering, physics, and computer science.
 - **Definitions**, $\sinh x = \frac{e^x - e^{-x}}{2}$, $\cosh x = \frac{e^x + e^{-x}}{2}$,
   $\tanh x = \frac{\sinh x}{\cosh x}$
 - **Identities**, $\cosh^2 x - \sinh^2 x = 1$; Osborne's rule
-- **Calculus**, derivatives and integrals of hyperbolic functions; inverse hyperbolic functions
+- **Calculus**, derivatives and integrals of [hyperbolic functions](/glossary/); inverse hyperbolic functions
 
 ### Differential Equations
 
@@ -140009,7 +140009,7 @@ including key theorems, methods, and problem-solving approaches.
 
 **Key concepts include:**
 
-- quadratic equations and the discriminant
+- quadratic equations and the [discriminant](/glossary/)
 - simultaneous equations
 - polynomial division and the factor theorem
 - partial fractions
@@ -144260,7 +144260,7 @@ $r_2^2$ from $r_1^2$ Not $r_2$ from $r_1$.
 
 ### 5.1 Gradient in polar form
 
-Since $x = r\cos\theta$ and $y = r\sin\theta$ We can treat these as parametric equations with
+Since $x = r\cos\theta$ and $y = r\sin\theta$ We can treat these as [parametric equations](/glossary/) with
 Parameter $\theta$:
 
 $$
@@ -145396,7 +145396,7 @@ These problems test your fluency with the advanced pure mathematics techniques i
 - **Complex numbers:** Convert between Cartesian and polar forms. Find modulus and argument. Use De Moivre's theorem to find powers or roots. Solve equations involving complex conjugates.
 - **Matrices:** Multiply matrices, find determinants, and calculate inverses. Use matrices to solve simultaneous equations. Identify singular matrices. Apply geometric transformations.
 - **Proof by induction:** Prove statements about series (e.g. $\sum r^{2} = \frac{n(n+1)(2n+1)}{6}$), divisibility results, and matrix powers.
-- **Hyperbolic functions:** Differentiate and integrate $\sinh x$, $\cosh x$, $\tanh x$. Use identities like $\cosh^{2}x - \sinh^{2}x = 1$. Solve equations involving hyperbolic functions.
+- **[Hyperbolic functions](/glossary/):** Differentiate and integrate $\sinh x$, $\cosh x$, $\tanh x$. Use identities like $\cosh^{2}x - \sinh^{2}x = 1$. Solve equations involving hyperbolic functions.
 - **Differential equations:** Solve first-order linear DEs using integrating factors. Solve second-order homogeneous DEs with constant coefficients. Find particular integrals for non-homogeneous DEs.
 - **Polar coordinates:** Convert between polar and Cartesian forms. Sketch polar curves. Calculate areas using $A = \frac{1}{2}\int r^{2}\,d\theta$.
 
@@ -146538,7 +146538,7 @@ $$
 \frac{gx^2}{2u^2}\tan^2\theta - x\tan\theta + \frac{gx^2}{2u^2} + y = 0
 $$
 
-For a real angle to exist, the discriminant must be $\geq 0$:
+For a real angle to exist, the [discriminant](/glossary/) must be $\geq 0$:
 
 $$
 x^2 - 4 \cdot \frac{gx^2}{2u^2}\!\left(\frac{gx^2}{2u^2} + y\right) \geq 0
@@ -146684,7 +146684,7 @@ Both topics involve resolving forces and using Newton's second law in 2D. See
 
 ### 11.2 Projectile equations and calculus
 
-The trajectory equation is derived by eliminating the parameter $t$ from the parametric equations, a
+The trajectory equation is derived by eliminating the parameter $t$ from the [parametric equations](/glossary/), a
 standard calculus technique. See
 [Further Calculus](/further-maths/pure-mathematics/further-calculus/).
 
@@ -147235,7 +147235,7 @@ $$
 ### 5.2 Cartesian form
 
 If $\mathbf{a} = \begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix}$ and
-$\mathbf{d} = \begin{pmatrix}d_1\\d_2\\d_3\end{pmatrix}$ The parametric equations are:
+$\mathbf{d} = \begin{pmatrix}d_1\\d_2\\d_3\end{pmatrix}$ The [parametric equations](/glossary/) are:
 
 $$
 x = a_1 + \lambda d_1, \quad y = a_2 + \lambda d_2, \quad z = a_3 + \lambda d_3
@@ -148405,7 +148405,7 @@ The lines intersect at $\boxed{(1,0,0)}$.
 5. Forgetting the $+c$ constant of integration in indefinite integrals, or misusing boundary
    conditions in definite integrals.
 
-6. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+6. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 :::
 
@@ -148459,7 +148459,7 @@ forces. This topic explores how and why places change, examining the demographic
 cultural, and political processes that drive transformation. A central concept is the **sense of
 place**: the subjective and emotional attachment that individuals and communities have to a
 particular location. Understanding how and why places change is essential for evaluating
-regeneration strategies and their impacts on different social groups.
+[regeneration](/glossary/) strategies and their impacts on different social groups.
 
 ---
 
@@ -148635,7 +148635,7 @@ Places change as their populations evolve. Key processes include:
   ageing
 - **Suburbanisation**: Movement of population from urban centres to suburban areas, often driven by
   housing costs, perceived quality of life, and transport improvements
-- **Counter-urbanisation**: Movement from urban to rural areas, often associated with retirement,
+- **Counter-[urbanisation](/glossary/)**: Movement from urban to rural areas, often associated with retirement,
   remote working, and lifestyle choices
 - **Re-urbanisation**: Movement back into urban centres, often driven by regeneration, cultural
   attractions, and student populations
@@ -149239,7 +149239,7 @@ subsidence compounds eustatic rise.
 | --------------------- | --------------------------------------------------- | ------------------------------------------------- | ------------------------------------------ |
 | **Beach nourishment** | Adding sand/shingle to a beach                      | Natural appearance, maintains tourism             | Requires regular maintenance, expensive    |
 | **Beach reprofiling** | Reshaping the beach to a gentler gradient           | Reduces wave energy, cheap                        | Temporary, may need repeated after storms  |
-| **Dune regeneration** | Planting marram grass and building sand fences      | Natural, creates habitats, cheap                  | Takes time, vulnerable to trampling        |
+| **Dune [regeneration](/glossary/)** | Planting marram grass and building sand fences      | Natural, creates habitats, cheap                  | Takes time, vulnerable to trampling        |
 | **Marsh creation**    | Allowing salt marsh to develop without intervention | Excellent wave energy absorber, high biodiversity | Requires land to be surrendered to the sea |
 | **Managed retreat**   | Allowing controlled flooding of low-value land      | Cheaper than hard engineering, creates habitats   | Compensating landowners, loss of farmland  |
 
@@ -149500,7 +149500,7 @@ URL: https://alevel.wyattau.com/geography/2-human-geography/contemporary-urban-e
 
 ## Introduction
 
-Urbanisation is one of the defining processes of the modern era. For the first time in history, more
+[Urbanisation](/glossary/) is one of the defining processes of the modern era. For the first time in history, more
 people live in urban areas than in rural ones, approximately 56% of the global population in 2023,
 projected to reach 68% by 2050 (UN). This topic examines the patterns and processes of urbanisation,
 the physical and social character of urban environments, and the challenges and strategies
@@ -149531,7 +149531,7 @@ governed.
 | **Meta-city**                     | A city with a population exceeding 20 million (e.g., Tokyo-Yokohama, Greater Jakarta)                                              |
 | **Suburbanisation**               | The movement of people, employment, and facilities from the inner city to suburban areas                                           |
 | **Counter-urbanisation**          | The movement of people from urban areas to rural areas beyond the city"s commuter belt                                             |
-| **Re-urbanisation**               | The movement of people back into inner urban areas, often associated with regeneration and gentrification                          |
+| **Re-urbanisation**               | The movement of people back into inner urban areas, often associated with [regeneration](/glossary/) and gentrification                          |
 | **Social segregation**            | The separation of different social groups within a city, based on income, ethnicity, or other factors                              |
 | **Urban heat island (UHI)**       | The phenomenon where urban areas are significantly warmer than surrounding rural areas due to human activity and modified surfaces |
 | **Urban canyon**                  | A street flanked by tall buildings on both sides, affecting wind flow, temperature, and pollution dispersal                        |
@@ -150356,7 +150356,7 @@ A good geographical investigation starts with a focused, manageable question or 
 **Examples:**
 
 - _Hypothesis_: "Cross-profile width of the River X increases with distance downstream."
-- _Research question_: "To what extent has regeneration improved the quality of the urban
+- _Research question_: "To what extent has [regeneration](/glossary/) improved the quality of the urban
   environment in Location Y?"
 - _Hypothesis_: "Perceptions of place differ significantly between long-term residents and recent
   arrivals in Location Z."
@@ -150837,7 +150837,7 @@ These flashcards test your understanding of how humans organise, interact with, 
 **Key areas:**
 
 - **Globalisation:** The increasing interconnectedness of economies, cultures, and populations through trade, technology, and migration. Drivers: improvements in transport and communication, liberalisation of trade, TNCs (transnational corporations). Consequences: economic growth in some regions, deindustrialisation in others, cultural homogenisation, and environmental degradation.
-- **Urbanisation:** The shift from rural to urban living. Megacities (population > 10 million) are growing fastest in the Global South. Urban models: Burgess (concentric zones), Hoyte (sector model), Harris and Ullman (multiple nuclei). Challenges: informal settlements (favelas, shantytowns), inadequate infrastructure, pollution, social inequality.
+- **[Urbanisation](/glossary/):** The shift from rural to urban living. Megacities (population > 10 million) are growing fastest in the Global South. Urban models: Burgess (concentric zones), Hoyte (sector model), Harris and Ullman (multiple nuclei). Challenges: informal settlements (favelas, shantytowns), inadequate infrastructure, pollution, social inequality.
 - **Migration:** Push factors (poverty, conflict, persecution) and pull factors (employment, freedom, safety). Forced migration: refugees and internally displaced people. Voluntary migration: economic migrants. Brain drain: the loss of skilled workers from developing countries. Remittances: money sent home by migrants.
 - **Development:** Measuring development: GDP per capita, HDI (Human Development Index), PPP (Purchasing Power Parity). Development strategies: import substitution, export-oriented industrialisation, microfinance, fair trade. The role of aid: humanitarian, developmental, and tied aid.
 - **Population Dynamics:** Demographic transition model: from high birth and death rates to low. Stage 1: high stationary. Stage 2: early expanding. Stage 3: late expanding. Stage 4: low stationary. Stage 5: declining. Dependency ratio: the ratio of dependents (under 15 and over 65) to working-age population.
@@ -150889,7 +150889,7 @@ These flashcards test your understanding of the physical processes that shape th
 
 **Key areas:**
 
-- **The Water Cycle:** Evaporation, transpiration, condensation, precipitation, infiltration, percolation, surface runoff, and groundwater flow. Human impacts: deforestation reduces transpiration; urbanisation increases surface runoff; agriculture changes infiltration rates.
+- **The Water Cycle:** Evaporation, transpiration, condensation, precipitation, infiltration, percolation, surface runoff, and groundwater flow. Human impacts: deforestation reduces transpiration; [urbanisation](/glossary/) increases surface runoff; agriculture changes infiltration rates.
 - **The Carbon Cycle:** Photosynthesis absorbs CO$_{2}$. Respiration releases CO$_{2}$. Decomposition releases CO$_{2}$. Combustion of fossil fuels releases stored carbon. Ocean absorption. Human impacts: burning fossil fuels increases atmospheric CO$_{2}$; deforestation reduces carbon uptake; cement production releases CO$_{2}$.
 - **Coastal Processes:** Erosion (hydraulic action, abrasion, attrition, corrosion). Transportation (traction, saltation, suspension, solution). Depposition (when energy decreases). Coastal landforms: cliffs, wave-cut platforms, beaches, spits, bars, tombolos.
 - **Coastal Management:** Hold the line (hard engineering: sea walls, groynes, revetments). Work with nature (soft engineering: beach nourishment, managed retreat). Retreat (allow the sea to erode). Strategies involve cost-benefit analysis and environmental impact assessment.
@@ -152737,9 +152737,9 @@ specification. Content is organised into three core areas:
 
 | Topic                                                                                    | Description                                                        |
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Changing Places](/geography/2-human-geography/changing-places/)                                 | Sense of place, endogenous and exogenous factors, and regeneration |
+| [Changing Places](/geography/2-human-geography/changing-places/)                                 | Sense of place, endogenous and exogenous factors, and [regeneration](/glossary/) |
 | [Global Systems and Governance](/geography/2-human-geography/global-systems/)                    | Globalisation, trade, TNCs, global governance, and geopolitics     |
-| [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/) | Urbanisation, urban forms, segregation, and sustainable cities     |
+| [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/) | [Urbanisation](/glossary/), urban forms, segregation, and sustainable cities     |
 | [Population and the Environment](/geography/2-human-geography/population-and-environment/)       | Demographic transition, food security, energy, and health          |
 
 </div>
@@ -152762,7 +152762,7 @@ A-Level Geography is assessed through three written papers and a non-examined fi
   Systems or Glacial Systems or Hazards (two of three)
 - **Paper 2** (2 hours 30 minutes, 40%): Human Geography, Changing Places, Global Systems,
   Contemporary Urban Environments or Population and the Environment
-- **Paper 3** (2 hours, 20%): Geographical Debate, synoptic assessment drawing on content from both
+- **Paper 3** (2 hours, 20%): Geographical Debate, [synoptic assessment](/glossary/) drawing on content from both
   physical and human geography
 - **Non-examined Assessment**: Fieldwork write-up (3,000–4,000 words), internally marked and
   moderated
@@ -152856,7 +152856,7 @@ Each page in this section includes:
 
 ## Exam Preparation
 
-Focus on command word interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
+Focus on [command word](/glossary/) interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
 
 ## Intuition
 
@@ -153046,7 +153046,7 @@ global challenges such as climate change, food insecurity, and environmental deg
 **Birth rate drivers:**
 
 - **Economic development**: Higher incomes are associated with lower fertility (cost of raising
-  children, opportunity cost of women's time)
+  children, [opportunity cost](/glossary/) of women's time)
 - **Education**: Female education is the single strongest predictor of declining fertility,
   educated women marry later, have fewer children, and use contraception
 - **Contraception access**: Availability and acceptance of family planning methods
@@ -153547,7 +153547,7 @@ import { practiceQuestions } from '@/data/flashcards/geography/practice-human-ge
 ## A-Level Geography -- Human Geography Practice
 
 18 MCQ practice problems on human geography. Select an answer, submit, and review the explanation.
-Questions follow A-Level examination style and cover urbanisation, globalisation, migration,
+Questions follow A-Level examination style and cover [urbanisation](/glossary/), globalisation, migration,
 development, population dynamics, cultural diversity, and inequality.
 
 ### What These Questions Test
@@ -153777,7 +153777,7 @@ The **storm hydrograph** shows how river discharge responds to a rainfall event:
 - Impermeable rock (e.g., granite, clay)
 - Steep gradients encouraging overland flow
 - Saturated soil (antecedent moisture)
-- Urbanisation (impermeable surfaces, drains)
+- [Urbanisation](/glossary/) (impermeable surfaces, drains)
 - Deforestation (reduced interception and infiltration)
 
 **Factors decreasing peak discharge and increasing lag time:**
@@ -154767,7 +154767,7 @@ When analysing Cold War sources:
    American films, newsreels, and government publications framed the Cold War as a struggle between
    freedom and tyranny; Soviet sources framed it as anti-imperialist resistance.
 2. **Secret documents and memoranda**. The opening of Soviet, American, and Chinese archives has
-   transformed Cold War historiography. Internal memos often reveal genuine fears and calculations
+   transformed Cold War [historiography](/glossary/). Internal memos often reveal genuine fears and calculations
    hidden from public rhetoric.
 3. **Satellite imagery and reconnaissance**. U-2 photographs and satellite data played a direct
    role in events (e.g., Cuban Missile Crisis). Consider how intelligence shaped decision-making.
@@ -155790,7 +155790,7 @@ To assess how useful a source is for a specific enquiry:
    how it answers the question. Always link evidence back to the argument.
 2. **Taking sources at face value**. Accepting a source's claims without considering provenance,
    purpose, or context. Every source has a perspective; your job is to identify and evaluate it.
-3. **Ignoring historiography**. Presenting a single narrative as fact without acknowledging that
+3. **Ignoring [historiography](/glossary/)**. Presenting a single narrative as fact without acknowledging that
    historians disagree. Examiners reward engagement with different interpretations.
 
 ## Worked Examples
@@ -155930,7 +155930,7 @@ covers the major themes, source analysis techniques, and coursework skills requi
 
 ### Historical Interpretation
 
-- **Historiography**, how and why interpretations of events have changed over time
+- **[Historiography](/glossary/)**, how and why interpretations of events have changed over time
 - **Competing narratives**, orthodox vs. revisionist interpretations (e.g., Cold War
   responsibility)
 - **Evaluating historians' arguments**, identifying evidence used, assumptions made, perspectives
@@ -156058,7 +156058,7 @@ and mines.
 | Pre-industrial foundations | 1700-1760 | Agricultural improvement, proto-industrialisation, colonial trade |
 | Textile revolution         | 1760-1800 | Spinning jenny, water frame, power loom, factory system          |
 | Steam and iron             | 1780-1830 | Watt engine, coke smelting, railways                             |
-| Social transformation      | 1790-1840 | Urbanisation, working conditions, public health crisis           |
+| Social transformation      | 1790-1840 | [Urbanisation](/glossary/), working conditions, public health crisis           |
 | Political reform           | 1815-1840 | Corn Laws, Peterloo, Reform Act 1832, Chartism                   |
 
 </div>
@@ -156268,14 +156268,14 @@ These problems test your knowledge of the political, religious, and social devel
 
 - **Knowledge and understanding:** Identify key dates, events, and figures. Explain the causes and consequences of specific events (e.g. the dissolution of the monasteries, the Spanish Armada).
 - **Analysis and interpretation:** Evaluate the significance of different factors (political, religious, economic, personal) in causing change. Assess the reliability of historical sources. Compare different historians' interpretations.
-- **Historiography:** Know the key historians and their arguments. For example: G.R. Elton emphasised the role of Thomas Cromwell in the Reformation; Geoffrey Dickens stressed popular piety and anti-clericalism; Christopher Haigh argued the Reformation was imposed from above rather than demanded from below.
+- **[Historiography](/glossary/):** Know the key historians and their arguments. For example: G.R. Elton emphasised the role of Thomas Cromwell in the Reformation; Geoffrey Dickens stressed popular piety and anti-clericalism; Christopher Haigh argued the Reformation was imposed from above rather than demanded from below.
 - **Essay technique:** Structure arguments with a clear thesis, supporting evidence, and counter-arguments. Use specific examples rather than vague generalisations.
 
 ---
 
 ### Approach Strategy
 
-1. **Read the question carefully.** Identify the command word (explain, evaluate, compare, to what extent). This determines the structure of your answer.
+1. **Read the question carefully.** Identify the [command word](/glossary/) (explain, evaluate, compare, to what extent). This determines the structure of your answer.
 2. **Use specific evidence.** Instead of saying "Henry VIII was desperate for a male heir," say "Henry's marriage to Catherine of Aragon produced only one surviving child, Mary, and six pregnancies ended in stillbirth or miscarriage."
 3. **Consider multiple factors.** Avoid monocausal explanations. The break with Rome was driven by personal (dynastic), political (national sovereignty), religious (reformation ideas), and economic (monastic wealth) factors.
 4. **Engage with historiography.** Reference at least two historians in an extended response. Show that you understand the debate, not just the facts.
@@ -157684,7 +157684,7 @@ allowed Hitler to be appointed. Versailles was a necessary condition but not a s
 
 ### Example 2: Essay Plan, "Nazi Germany was a totalitarian state." How far do you agree?
 
-**Introduction**: The Nazi regime possessed many features of totalitarianism, a single party,
+**Introduction**: The Nazi regime possessed many features of [totalitarianism](/glossary/), a single party,
 terror apparatus, propaganda machine, and ideological mission, but significant limitations suggest
 "totalitarian" is an imperfect description.
 
@@ -158325,7 +158325,7 @@ X^2 - 3x + 5 &= 0
 \end{aligned}
 $$
 
-Discriminant: $\Delta = 9 - 20 = -11 < 0$. No real solutions.
+[Discriminant](/glossary/): $\Delta = 9 - 20 = -11 < 0$. No real solutions.
 
 </details>
 <b>If you get this wrong, revise:</b> [Algebraic fractions](#6-simplifying-algebraic-fractions) and [Quadratics](/maths/pure-mathematics/quadratics/)
@@ -159572,7 +159572,7 @@ building a personal test matrix.
 2. Forgetting to check that solutions satisfy the original equation (especially with squaring both
    sides or dividing by variables).
 
-3. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+3. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 4. Rounding too early in multi-step calculations. Carry full precision through and round only the
@@ -159842,7 +159842,7 @@ Centre: $(3, -2)$ Radius: $5$.
 ### 4.1 The Tangent Condition
 
 **Theorem.** The line $y = mx + c$ is tangent to the circle $(x - a)^2 + (y - b)^2 = r^2$ if and
-Only if the discriminant of the resulting quadratic is zero.
+Only if the [discriminant](/glossary/) of the resulting quadratic is zero.
 
 _Proof._ Substituting $y = mx + c$ into the circle equation:
 
@@ -160565,7 +160565,7 @@ $|AC| = 4 = 2r$.
 
 <hr />
 
-**Problem 14.** A circle $C$ has parametric equations $x = 1 + 5\cos\theta$, $y = -2 + 5\sin\theta$.
+**Problem 14.** A circle $C$ has [parametric equations](/glossary/) $x = 1 + 5\cos\theta$, $y = -2 + 5\sin\theta$.
 
 (a) State the centre and radius of $C$.
 
@@ -161442,7 +161442,7 @@ building a personal test matrix.
 2. Forgetting to check that solutions satisfy the original equation (especially with squaring both
    sides or dividing by variables).
 
-3. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+3. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 4. Misreading the question, particularly with 'hence' vs 'hence or otherwise'. The former requires
@@ -177467,7 +177467,7 @@ Each row represents one topic. Each row contains:
 | Topic                       | Unit Test | Integration Test | Notes                                    | Date |
 | --------------------------- | --------- | ---------------- | ---------------------------------------- | ---- |
 | Algebraic Expressions       | PASS      | PASS             |                                          |      |
-| Quadratics                  | PASS      | PARTIAL          | Missed the case where discriminant = 0   |      |
+| Quadratics                  | PASS      | PARTIAL          | Missed the case where [discriminant](/glossary/) = 0   |      |
 | Equations and Inequalities  | PARTIAL   | FAIL             | Struggled with quadratic inequalities    |      |
 | Coordinates and Geometry    | PASS      | PASS             |                                          |      |
 | Functions                   | FAIL      | FAIL             | Domain/range confusion; need full review |      |
@@ -177476,7 +177476,7 @@ Each row represents one topic. Each row contains:
 | Trigonometry                | PASS      | PASS             |                                          |      |
 | Exponentials and Logarithms | PASS      | PARTIAL          | Lost a sign on the ln transformation     |      |
 | Differentiation             | PASS      | PASS             |                                          |      |
-| Integration                 | PARTIAL   | FAIL             | Integration by parts selection wrong     |      |
+| Integration                 | PARTIAL   | FAIL             | [Integration by parts](/glossary/) selection wrong     |      |
 | Vectors                     | FAIL      | FAIL             |                                          |      |
 | Proof                       | PASS      | PARTIAL          | Contradiction proof structure weak       |      |
 | Numerical Methods           | PASS      | PASS             |                                          |      |
@@ -179198,7 +179198,7 @@ building a personal test matrix.
 3. Losing marks by not showing sufficient working. Always write out each step, especially in proof
    questions.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 5. Dropping negative signs during algebraic manipulation. Substitute back to verify your answer.
@@ -181082,7 +181082,7 @@ Where $k$ is the **stiffness** (or spring constant) in $\mathrm{N\,m^{-1}}$ and 
 in metres.
 
 Alternatively, $T = \dfrac{\lambda x}{l}$ where $\lambda$ is the **modulus of
-elasticity** and $l$ Is the natural length.
+[elasticity](/glossary/)** and $l$ Is the natural length.
 
 ### 7.2 Elastic potential energy
 
@@ -181516,7 +181516,7 @@ When one equation is linear and the other is quadratic (or of higher degree), we
 3. Solve the resulting quadratic.
 4. Back-substitute to find both variables.
 
-The discriminant of the resulting quadratic determines the number of intersection points.
+The [discriminant](/glossary/) of the resulting quadratic determines the number of intersection points.
 
 <details>
 <summary>Example</summary>
@@ -182441,7 +182441,7 @@ building a personal test matrix.
 3. Rounding too early in multi-step calculations. Carry full precision through and round only the
    final answer.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 ## Cross-References
@@ -182826,7 +182826,7 @@ $$
 N = N_0 e^{-kt}, \quad k > 0
 $$
 
-The **half-life** $t_{1/2}$ satisfies $N_0 e^{-kt_{1/2}} = \frac{N_0}{2}$ So:
+The **[half-life](/glossary/)** $t_{1/2}$ satisfies $N_0 e^{-kt_{1/2}} = \frac{N_0}{2}$ So:
 
 $$
 e^{-kt_{1/2}} = \frac{1}{2} \implies t_{1/2} = \frac{\ln 2}{k}
@@ -183180,7 +183180,7 @@ building a personal test matrix.
 3. Misreading the question, particularly with 'hence' vs 'hence or otherwise'. The former requires
    using previous work.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 ## Summary
@@ -183268,7 +183268,7 @@ These flashcards test your knowledge of the core pure mathematics topics that un
 
 **Key areas:**
 
-- **Algebra and Proof:** Factorising quadratics and cubics. The discriminant $b^{2} - 4ac$ determines the nature of roots. Proof by contradiction (e.g. proving $\sqrt{2}$ is irrational) and proof by induction (used for summing series and divisibility results).
+- **Algebra and Proof:** Factorising quadratics and cubics. The [discriminant](/glossary/) $b^{2} - 4ac$ determines the nature of roots. Proof by contradiction (e.g. proving $\sqrt{2}$ is irrational) and proof by induction (used for summing series and divisibility results).
 - **Trigonometry:** The three trigonometric ratios and their reciprocals. Key identities: $\sin^{2}\theta + \cos^{2}\theta = 1$, $\tan\theta = \frac{\sin\theta}{\cos\theta}$. Addition formulae: $\sin(A \pm B) = \sin A\cos B \pm \cos A\sin B$. Double angle formulae. Solving trigonometric equations in given intervals.
 - **Sequences and Series:** Arithmetic sequences: $u_{n} = a + (n-1)d$. Sum: $S_{n} = \frac{n}{2}(2a + (n-1)d)$. Geometric sequences: $u_{n} = ar^{n-1}$. Sum: $S_{n} = \frac{a(1-r^{n})}{1-r}$. Convergent geometric series: $S_{\infty} = \frac{a}{1-r}$ for $|r| < 1$.
 - **Logarithms and Exponentials:** $y = \ln x \iff x = e^{y}$. Laws: $\ln(ab) = \ln a + \ln b$, $\ln\left(\frac{a}{b}\right) = \ln a - \ln b$, $\ln(a^{n}) = n\ln a$. Solving equations like $2^{x} = 5$ by taking logarithms of both sides.
@@ -184899,7 +184899,7 @@ This gives $-4 \lt x^2 - 3x \lt 4$ I.e., two separate inequalities:
 
 $x^2 - 3x - 4 \lt 0 \implies (x-4)(x+1) \lt 0 \implies -1 \lt x \lt 4$.
 
-$x^2 - 3x + 4 \gt 0$: discriminant $\Delta = 9 - 16 = -7 \lt 0$ And the coefficient of $x^2$ is
+$x^2 - 3x + 4 \gt 0$: [discriminant](/glossary/) $\Delta = 9 - 16 = -7 \lt 0$ And the coefficient of $x^2$ is
 Positive, so this is always true.
 
 Solution: $-1 \lt x \lt 4$.
@@ -185407,7 +185407,7 @@ Equivalently: $(e^{i\theta})^n = e^{in\theta}$.
 
 ### 1.4 Roots of Unity
 
-The $n$th roots of unity are the solutions to $z^n = 1$:
+The $n$th [roots of unity](/glossary/) are the solutions to $z^n = 1$:
 
 $$
 z_k = e^{2\pi i k / n} = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}, \quad k = 0, 1, 2, \ldots, n-1
@@ -185549,7 +185549,7 @@ $$
 **Choosing $u$ and $dv$:** Use the LIATE priority: **L**ogarithmic, **I**nverse trig, **A**lgebraic,
 **T**rigonometric, **E**xponential. Choose $u$ from higher priority.
 
-**Repeated integration by parts** is needed when the integrand includes products like $x^n e^{ax}$,
+**Repeated [integration by parts](/glossary/)** is needed when the integrand includes products like $x^n e^{ax}$,
 $x^n \sin ax$, or $x^n \cos ax$.
 
 ### 3.2 Standard Integrals
@@ -185827,7 +185827,7 @@ $$
 
 ## Intuition
 
-Further Pure 1 extends familiar algebra into the complex plane and beyond. Complex numbers are like二维 coordinates but with multiplication that rotates and scales simultaneously. Matrices encode linear transformations, where multiplication composes actions and determinants measure area scaling. Integration by parts is a controlled exchange of complexity between two factors, and the integrating factor method transforms a difficult differential equation into a recognisable product rule. Polar coordinates replace the Cartesian grid with a compass and ruler, logically describing rotation and radial symmetry.
+Further Pure 1 extends familiar algebra into the [complex plane](/glossary/) and beyond. Complex numbers are like二维 coordinates but with multiplication that rotates and scales simultaneously. Matrices encode linear transformations, where multiplication composes actions and determinants measure area scaling. Integration by parts is a controlled exchange of complexity between two factors, and the integrating factor method transforms a difficult differential equation into a recognisable product rule. Polar coordinates replace the Cartesian grid with a compass and ruler, logically describing rotation and radial symmetry.
 
 ## Common Pitfalls
 
@@ -185842,7 +185842,7 @@ Further Pure 1 extends familiar algebra into the complex plane and beyond. Compl
 
 Further Pure 1 covers complex numbers (modulus-argument form, de Moivre, roots of unity, loci),
 matrices (operations, determinants, transformations, invariants), further calculus (integration by
-parts, standard integrals, first and second order ODEs), polar coordinates, hyperbolic functions,
+parts, standard integrals, first and second order ODEs), polar coordinates, [hyperbolic functions](/glossary/),
 and proof techniques (induction, contradiction, counterexamples). Mastery of these topics is
 essential before progressing to Further Pure 2.
 :::
@@ -186113,7 +186113,7 @@ $a_1 = a_0$, $2a_2 = a_1$, $3a_3 = a_2$, and so $a_n = a_0/n!$, yielding $y = \s
 A **reduction formula** expresses an integral $I_n$ (depending on $n$) in terms of $I_{n-1}$ or
 $I_{n-2}$.
 
-**Method:** Use integration by parts, choosing $u$ and $dv$ so that the resulting integral involves
+**Method:** Use [integration by parts](/glossary/), choosing $u$ and $dv$ so that the resulting integral involves
 $n - 1$ or $n - 2$.
 
 **Example.** For $I_n = \int_0^{\pi/2} \sin^n x\,dx$:
@@ -186385,7 +186385,7 @@ isomorphism.
 
 ## Intuition
 
-Further Pure 2 deepens abstract algebra and geometric reasoning. Groups capture the essence of symmetry, where every element has an inverse and operations compose predictably. Euler's relation unifies exponentials and trigonometry into a single elegant expression, revealing that rotation in the complex plane is exponential growth in disguise. Taylor series approximate complicated functions as infinite polynomials, and reduction formulae break difficult integrals into simpler recursive steps. Conics unify circles, ellipses, parabolas, and hyperbolas under one eccentricity parameter.
+Further Pure 2 deepens abstract algebra and geometric reasoning. Groups capture the essence of symmetry, where every element has an inverse and operations compose predictably. Euler's relation unifies exponentials and trigonometry into a single elegant expression, revealing that rotation in the [complex plane](/glossary/) is exponential growth in disguise. Taylor series approximate complicated functions as infinite polynomials, and reduction formulae break difficult integrals into simpler recursive steps. Conics unify circles, ellipses, parabolas, and hyperbolas under one eccentricity parameter.
 
 ## Common Pitfalls
 
@@ -186409,7 +186409,7 @@ properties, parametric and Cartesian equations, tangents and normals).
 
 - [Further Pure Mathematics 1](/maths/pure-mathematics/further-pure-1/) -- FP2 builds on FP1 foundations in complex numbers, matrices, and further calculus techniques.
 - [Vectors](/maths/pure-mathematics/vectors/) -- The 3D vector geometry in FP2 extends the 2D vector work covered in the core syllabus.
-- [Trigonometry](/maths/pure-mathematics/trigonometry/) -- Euler's relation and parametric equations of conics rely heavily on trigonometric identities.
+- [Trigonometry](/maths/pure-mathematics/trigonometry/) -- Euler's relation and [parametric equations](/glossary/) of conics rely heavily on trigonometric identities.
 - [Integration](/maths/pure-mathematics/integration/) -- Reduction formulae and series solutions require advanced integration by parts and standard integral techniques.
 
 ## Related in this track
@@ -186687,7 +186687,7 @@ However, a one-tailed test has **zero power** to detect an effect in the opposit
 ### 9.1 When to use the normal approximation
 
 When $n$ is sufficiently large, the binomial distribution $B(n, p)$ can be approximated by a normal
-Distribution. The standard conditions are:
+Distribution. The [standard conditions](/glossary/) are:
 
 $$
 np \gt 5 \quad \mathrm{and} \quad n(1 - p) \gt 5
@@ -188123,7 +188123,7 @@ all pure mathematics content from algebraic manipulation through to numerical me
 ### Quadratics
 
 - **Solving quadratics**, factorising, quadratic formula, completing the square
-- **The discriminant**, $b^2 - 4ac > 0$ (two real roots), $= 0$ (repeated root), $< 0$ (no real
+- **The [discriminant](/glossary/)**, $b^2 - 4ac > 0$ (two real roots), $= 0$ (repeated root), $< 0$ (no real
   roots)
 - **Graphs of quadratics**, vertex form $y = a(x - h)^2 + k$, transformations, roots and intercepts
 - **Modelling with quadratics**, projectile paths, optimisation problems
@@ -188692,7 +188692,7 @@ $$
 
 ### 6.4 Reduction formulas
 
-Integration by parts can produce **reduction formulas** relating $I_n$ to $I_{n-1}$.
+[Integration by parts](/glossary/) can produce **reduction formulas** relating $I_n$ to $I_{n-1}$.
 
 **Example.** Find a reduction formula for $I_n = \displaystyle\int x^n e^x\,dx$.
 
@@ -190301,7 +190301,7 @@ $$
 
 ### 3.3 The trajectory equation
 
-Eliminating $t$ from the parametric equations:
+Eliminating $t$ from the [parametric equations](/glossary/):
 
 $$
 t = \frac{x}{u\cos\theta}
@@ -190733,7 +190733,7 @@ $$
 v = \frac{3}{2}t^2 - 6t + 8
 $$
 
-Setting $v = 0$: $3t^2 - 12t + 16 = 0$. Discriminant $= 144 - 192 < 0$, so $v > 0$ for all $t$.
+Setting $v = 0$: $3t^2 - 12t + 16 = 0$. [Discriminant](/glossary/) $= 144 - 192 < 0$, so $v > 0$ for all $t$.
 
 $$
 s = \int_0^4 \!\left(\frac{3}{2}t^2 - 6t + 8\right)dt = \left[\frac{t^3}{2} - 3t^2 + 8t\right]_0^4 = 32 - 48 + 32 = 16\ \mathrm{m}
@@ -190859,7 +190859,7 @@ The pure mathematics core is the backbone of the course. It develops:
 
 </div>
 
-> **Note:** CIE is a linear qualification. AQA, Edexcel, and OCR (A) are also linear (all exams at
+> **Note:** CIE is a [linear qualification](/glossary/). AQA, Edexcel, and OCR (A) are also linear (all exams at
 > end of Year 13), though AS stand-alone qualifications exist.
 
 ### How to Use These Notes
@@ -190905,7 +190905,7 @@ marks are consistently lost.
 | -------------------- | ------------------------------------------------------- |
 | Quadratic formula    | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$             |
 | Chain rule           | $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$ |
-| Integration by parts | $\int u\,dv = uv - \int v\,du$                      |
+| [Integration by parts](/glossary/) | $\int u\,dv = uv - \int v\,du$                      |
 
 </div>
 
@@ -196094,7 +196094,7 @@ These problems test your algebraic fluency, trigonometric reasoning, ability to 
 
 **Typical question types:**
 
-- **Algebra:** Factorising polynomials, solving quadratic and simultaneous equations, using the discriminant to determine the nature of roots, completing the square.
+- **Algebra:** Factorising polynomials, solving quadratic and simultaneous equations, using the [discriminant](/glossary/) to determine the nature of roots, completing the square.
 - **Trigonometry:** Solving equations in given intervals, using identities to simplify expressions, applying addition and double angle formulae, sketching trigonometric graphs.
 - **Sequences and Series:** Finding terms and sums of arithmetic and geometric sequences. Summing geometric series to infinity. Using sigma notation.
 - **Logarithms and Exponentials:** Converting between logarithmic and exponential form. Using log laws to simplify and solve equations. Differentiating and integrating exponential functions.
@@ -197253,7 +197253,7 @@ building a personal test matrix.
 
 ## Common Pitfalls
 
-1. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+1. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 2. Dropping negative signs during algebraic manipulation. Substitute back to verify your answer.
@@ -197823,7 +197823,7 @@ To disprove a universal statement, it suffices to find **one** example where the
 **Claim.** "For all real $x$, $x^2 \gt x$." Counterexample: $x = 0.5$ Since $0.25 \not> 0.5$.
 
 **Claim.** "All quadratics have two distinct real roots." Counterexample: $x^2 + 1 = 0$ has no real
-Roots (discriminant $= -4 \lt 0$).
+Roots ([discriminant](/glossary/) $= -4 \lt 0$).
 
 **Claim.** "If $n$ is prime, then $2^n - 1$ is prime." Counterexample: $n = 11$ is prime, but
 $2^{11}-1 = 2047 = 23 \times 89$.
@@ -198273,7 +198273,7 @@ import DesmosGraph from "@components/DesmosGraph";
 
 **Why it matters:** Quadratics appear everywhere, the path of a ball, the shape of a satellite dish, the profit function of a business, the growth of a population. Understanding them gives you the tools to model any situation where something accelerates or decelerates.
 
-**The key insight:** The discriminant ($b^2 - 4ac$) tells you everything about the roots without solving the equation. Positive means two real roots, zero means one repeated root, negative means no real roots. This is the quickest way to determine the nature of solutions.
+**The key insight:** The [discriminant](/glossary/) ($b^2 - 4ac$) tells you everything about the roots without solving the equation. Positive means two real roots, zero means one repeated root, negative means no real roots. This is the quickest way to determine the nature of solutions.
 
 ## Board Coverage
 
@@ -199483,7 +199483,7 @@ building a personal test matrix.
 1. Losing marks by not showing sufficient working. Always write out each step, especially in proof
    questions.
 
-2. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+2. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 3. Misreading the question, particularly with 'hence' vs 'hence or otherwise'. The former requires
@@ -203605,7 +203605,7 @@ Where $\mathbf{r}$ is the position vector of a general point on the line, and $t
 ### 5.2 Parametric form
 
 If $\mathbf{a} = \begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix}$ and
-$\mathbf{b} = \begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}$ The parametric equations are
+$\mathbf{b} = \begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}$ The [parametric equations](/glossary/) are
 
 $$
 x = a_1 + tb_1, \quad y = a_2 + tb_2, \quad z = a_3 + tb_3
@@ -220343,7 +220343,7 @@ Becoming significant at macroscopic scales where charges cancel almost perfectly
 - OCR commonly tests full derivations from first principles (e.g., deriving $E = -dV/dr$ or the
   potential of a point charge from Coulomb's law).
 - The $V$--$Q$ graph area-under-curve argument for energy is a staple of OCR marking schemes.
-- Gravitational--electrostatic comparison questions are a hallmark of OCR synoptic assessment.
+- Gravitational--electrostatic comparison questions are a hallmark of OCR [synoptic assessment](/glossary/).
 - Multi-part questions often begin with a recall/derivation and build to an application or
   calculation.
 
@@ -222667,7 +222667,7 @@ These flashcards span the mechanics and waves content that forms the backbone of
 - **SUVAT Equations:** The four equations of motion under constant acceleration. $v = u + at$, $s = ut + \frac{1}{2}at^{2}$, $v^{2} = u^{2} + 2as$, $s = \frac{1}{2}(u+v)t$. Remember: these only work when acceleration is constant.
 - **Newton's Laws:** First law (equilibrium), second law ($F = ma$), third law (equal and opposite). Always specify the object and the agent when stating forces. Free-body diagrams are essential.
 - **Momentum and Impulse:** $p = mv$. Impulse $J = F\Delta t = \Delta p$. In a collision, total momentum is conserved if no external resultant force acts. For elastic collisions, kinetic energy is also conserved.
-- **Simple Harmonic Motion (SHM):** Acceleration is proportional to displacement and directed towards the equilibrium position: $a = -\omega^{2}x$. Key equations: $x = A\cos(\omega t)$, $v = \pm\omega\sqrt{A^{2} - x^{2}}$, $T = \frac{2\pi}{\omega}$.
+- **[Simple Harmonic Motion (SHM)](/glossary/):** Acceleration is proportional to displacement and directed towards the equilibrium position: $a = -\omega^{2}x$. Key equations: $x = A\cos(\omega t)$, $v = \pm\omega\sqrt{A^{2} - x^{2}}$, $T = \frac{2\pi}{\omega}$.
 - **Wave Properties:** $v = f\lambda$. Transverse vs longitudinal. Displacement-position and displacement-time graphs. The intensity of a wave is proportional to the square of its amplitude: $I \propto A^{2}$.
 - **Quantum Physics:** Photon energy $E = hf = \frac{hc}{\lambda}$. The photoelectric effect: $hf = \phi + E_{k,\text{max}}$. Work function $\phi$ is the minimum energy to remove an electron. Threshold frequency $f_0 = \frac{\phi}{h}$.
 - **Thermal Physics:** Internal energy is the sum of kinetic and potential energies of molecules. $Q = mc\Delta\theta$ for temperature changes; $Q = mL$ for phase changes. The first law: $\Delta U = Q - W$.
@@ -222720,7 +222720,7 @@ These flashcards test your understanding of the structure of matter at the small
 **Key areas:**
 
 - **Nuclear Structure:** The nucleus contains protons and neutrons (nucleons). The strong nuclear force holds nucleons together, overcoming electrostatic repulsion between protons. It is short-range (~few fm) and attractive at nuclear distances.
-- **Radioactivity:** Alpha ($\alpha$), beta ($\beta^{-}$), and gamma ($\gamma$) radiation. $\alpha$ is a helium nucleus ($^{4}_{2}\text{He}$), $\beta^{-}$ is an electron emitted when a neutron turns into a proton, $\gamma$ is a high-energy photon. The radioactive decay law: $N = N_{0}e^{-\lambda t}$ and $A = A_{0}e^{-\lambda t}$. Half-life $t_{1/2} = \frac{\ln 2}{\lambda}$.
+- **Radioactivity:** Alpha ($\alpha$), beta ($\beta^{-}$), and gamma ($\gamma$) radiation. $\alpha$ is a helium nucleus ($^{4}_{2}\text{He}$), $\beta^{-}$ is an electron emitted when a neutron turns into a proton, $\gamma$ is a high-energy photon. The radioactive decay law: $N = N_{0}e^{-\lambda t}$ and $A = A_{0}e^{-\lambda t}$. [Half-life](/glossary/) $t_{1/2} = \frac{\ln 2}{\lambda}$.
 - **Mass-Energy Equivalence:** $E = mc^{2}$. The mass defect $\Delta m$ is the difference between the mass of the nucleus and the sum of its constituent nucleon masses. Binding energy = $\Delta m \times c^{2}$. Binding energy per nucleon peaks at iron-56, explaining why fusion of light nuclei and fission of heavy nuclei both release energy.
 - **Particle Physics:** The Standard Model classifies particles into quarks and leptons, with forces mediated by gauge bosons. Quarks carry fractional charge (up: $+\frac{2}{3}e$, down: $-\frac{1}{3}e$). Hadrons (baryons and mesons) are made of quarks. Feynman diagrams represent particle interactions.
 - **Stellar Evolution:** Stars form from collapsing gas clouds (nebulae). A main-sequence star fuses hydrogen into helium. Low-mass stars become red giants then white dwarfs; high-mass stars become supergiants, explode as supernovae, and leave neutron stars or black holes.
@@ -225130,7 +225130,7 @@ physics.
   photon, weakly ionising, reduced by lead)
 - **Decay equations**, $\alpha$ decay: ${}_Z^A X \to {}_{Z-2}^{A-4} Y + {}_2^4 \alpha$; $\beta^-$
   decay: ${}_Z^A X \to {}_{Z+1}^{A} Y + {}_{-1}^0 \beta + \bar{\nu}_e$
-- **Half-life**, $N = N_0 \left(\frac{1}{2}\right)^{t/t_{1/2}}$; activity $A = \lambda N$; decay
+- **[Half-life](/glossary/)**, $N = N_0 \left(\frac{1}{2}\right)^{t/t_{1/2}}$; activity $A = \lambda N$; decay
   constant $\lambda = \frac{\ln 2}{t_{1/2}}$
 - **Background radiation**, sources (radon gas, cosmic rays, rocks, medical); measuring and
   subtracting
@@ -229021,7 +229021,7 @@ $F = \Delta p / \Delta t$ is reduced.
 
 ### Coefficient of Restitution
 
-**Definition.** The **coefficient of restitution** $e$ measures the elasticity of a collision:
+**Definition.** The **coefficient of restitution** $e$ measures the [elasticity](/glossary/) of a collision:
 
 $$
 \boxed{e = -\frac{v_1 - v_2}{u_1 - u_2}}
@@ -230044,7 +230044,7 @@ U-235 thermal fission:
 
 <div class="table-wrap">
 
-| Precursor                       | Half-life | Yield per 100 fissions |
+| Precursor                       | [Half-life](/glossary/) | Yield per 100 fissions |
 | ------------------------------- | --------- | ---------------------- |
 | $\prescript{87}{35}\mathrm{Br}$ | 55.7 s    | 0.027                  |
 | $\prescript{137}{53}\mathrm I$ | 24.5 s    | 0.025                  |
@@ -230927,7 +230927,7 @@ The nucleus contains **protons** and **neutrons** (collectively, **nucleons**).
 number $Z$ (protons). The neutron number is $N = A - Z$.
 
 **Isotopes** have the same $Z$ but different $N$ (hence different $A$). Isotopes have nearly
-Identical chemical properties but different nuclear properties (stability, half-life, decay mode).
+Identical chemical properties but different nuclear properties (stability, [half-life](/glossary/), decay mode).
 
 **Isotones** have the same $N$ but different $Z$. **Isobars** have the same $A$ but different $Z$.
 
@@ -231520,7 +231520,7 @@ import PhetSimulation from "@components/PhetSimulation";
 
 ## 1. Simple Harmonic Motion, Definition
 
-**Definition.** A body undergoes **simple harmonic motion (SHM)** if its acceleration is directly
+**Definition.** A body undergoes **[simple harmonic motion (SHM)](/glossary/)** if its acceleration is directly
 Proportional to its displacement from a fixed point and is always directed towards that point:
 
 $$
@@ -233876,7 +233876,7 @@ These problems test your ability to apply nuclear equations, calculate decay qua
 
 **Typical question types:**
 
-- **Radioactive decay:** Write and balance nuclear equations for $\alpha$, $\beta^{-}$, and $\gamma$ decay. Calculate activity, number of undecayed nuclei, or half-life from given data using $N = N_0 e^{-\lambda t}$ and $A = \lambda N$.
+- **Radioactive decay:** Write and balance nuclear equations for $\alpha$, $\beta^{-}$, and $\gamma$ decay. Calculate activity, number of undecayed nuclei, or [half-life](/glossary/) from given data using $N = N_0 e^{-\lambda t}$ and $A = \lambda N$.
 - **Mass-energy:** Calculate the mass defect and binding energy for a given nucleus. Use $E = mc^{2}$ to find energy released in nuclear reactions. Interpret the binding energy per nucleon curve.
 - **Particle physics:** Identify particles from their quark composition. Apply conservation laws (charge, baryon number, lepton number) to particle reactions. Interpret Feynman diagrams.
 - **Stellar evolution:** Describe the life cycle of stars of different masses. Explain the sources of energy at different stages. Identify the products of stellar nucleosynthesis.
@@ -236757,7 +236757,7 @@ import PhetSimulation from "@components/PhetSimulation";
 
 **Why it matters:** Radioactivity powers the Sun, enables medical imaging and cancer treatment, provides energy through nuclear power, and allows carbon dating of ancient artefacts. Understanding it explains why some materials are dangerous and others are harmless.
 
-**The key insight:** Radioactive decay is fundamentally random, you cannot predict when a specific nucleus will decay, only the probability that it will decay within a given time. This is why we use half-life (the time for half the nuclei to decay) rather than exact decay times. The randomness is not due to our ignorance, it's a fundamental property of quantum mechanics.
+**The key insight:** Radioactive decay is fundamentally random, you cannot predict when a specific nucleus will decay, only the probability that it will decay within a given time. This is why we use [half-life](/glossary/) (the time for half the nuclei to decay) rather than exact decay times. The randomness is not due to our ignorance, it's a fundamental property of quantum mechanics.
 
 **Definition.** Radioactivity is the spontaneous emission of radiation from unstable atomic nuclei.
 
@@ -243007,7 +243007,7 @@ adulthood.
 | --------------------------- | ---------------------------- | ---- | ----------------------------------------- | --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
 | Imprinting                  | Lorenz                       | 1935 | Observation (animals)                     | Goslings imprinted on the first moving object they saw; critical period                 | Ethical concerns (manipulation of animals); cannot generalise from geese to humans         |
 | Contact comfort             | Harlow                       | 1958 | Lab experiment (animals)                  | Monkeys preferred cloth mother over wire mother providing food                          | Challenged cupboard love theory; severe animal cruelty; limited generalisability to humans |
-| Strange Situation           | Ainsworth                    | 1978 | Controlled observation                    | Identified three attachment types (secure, avoidant, resistant)                         | High reliability; culturally biased; low ecological validity                               |
+| Strange Situation           | Ainsworth                    | 1978 | Controlled observation                    | Identified three attachment types (secure, avoidant, resistant)                         | High reliability; culturally biased; low [ecological validity](/glossary/)                               |
 | 44 thieves                  | Bowlby                       | 1944 | Retrospective case comparison             | 39% of thieves had early prolonged separation                                           | Supports deprivation hypothesis; retrospective; investigator bias                          |
 | Maternal deprivation        | Bowlby                       | 1951 | Literature review / clinical observations | Prolonged early separation leads to affectionless psychopathy                           | Influential policy impact; based on limited evidence; ignores other caregiver bonds        |
 | Romanian orphans            | Rutter et al.                | 2011 | Longitudinal study                        | Earlier adoption led to better outcomes; sensitive period supported                     | High ecological validity; ethical research; cannot control all variables                   |
@@ -244121,7 +244121,7 @@ This content is regularly updated to reflect the latest specification changes an
 
 4. **Assuming biological explanations are always "more scientific."** Biological approaches use brain scans and genetic studies, but these methods have limitations (e.g., correlations in brain imaging, heritability ≠ determinism). Humanistic and psychodynamic approaches offer insights that biological methods cannot capture.
 
-5. **Forgetting to evaluate research.** The exam rewards evaluation, not just description. For every study, note at least one strength and one limitation. Common evaluation points: ecological validity, demand characteristics, ethical issues, and generalisability.
+5. **Forgetting to evaluate research.** The exam rewards evaluation, not just description. For every study, note at least one strength and one limitation. Common evaluation points: [ecological validity](/glossary/), demand characteristics, ethical issues, and generalisability.
 
 ## Cross-References
 
@@ -244233,7 +244233,7 @@ The multi-store model is like a series of rooms: you pass through the sensory ro
 
 1. **Confusing the multi-store model with the working memory model.** The MSM has three serial stores. The WMM has four components that work together. The WMM was developed because the MSM oversimplified the short-term store.
 2. **Confusing encoding, capacity, and duration.** Encoding: how information is converted (acoustic, visual, semantic). Capacity: how much can be held. Duration: how long it lasts. Mixing these up leads to incorrect evaluation of research.
-3. **Overgeneralising from Loftus's research.** Most of Loftus's studies used lab experiments with low ecological validity. Real-life memory (as shown by Yuille & Cutshall) may be more accurate than lab studies suggest.
+3. **Overgeneralising from Loftus's research.** Most of Loftus's studies used lab experiments with low [ecological validity](/glossary/). Real-life memory (as shown by Yuille & Cutshall) may be more accurate than lab studies suggest.
 4. **Assuming the cognitive interview is always better.** The cognitive interview is time-consuming and requires a trained interviewer. It may not be practical in all real-world situations. It also increases recall quantity, but does it always increase accuracy?
 
 ---
@@ -245203,7 +245203,7 @@ asking open-ended questions, and pausing to allow witnesses time to think.
 | --------------------- | ------------------- | ---- | --------------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
 | Magical number seven  | Miller              | 1956 | Lab experiment        | STM capacity is 7 ± 2 items                                                       | Influential; later research (Cowan, 2001) suggests 4 ± 1 chunks              |
 | Duration of STM       | Peterson & Peterson | 1959 | Lab experiment        | STM duration ≈ 18–30 seconds without rehearsal                                    | Well controlled; artificial stimuli (trigrams); interference may be confound |
-| Duration of LTM       | Bahrick et al.      | 1975 | Natural experiment    | LTM for Spanish lasted 30+ years; recognition better than recall                  | High ecological validity; no control of rehearsal between tests              |
+| Duration of LTM       | Bahrick et al.      | 1975 | Natural experiment    | LTM for Spanish lasted 30+ years; recognition better than recall                  | High [ecological validity](/glossary/); no control of rehearsal between tests              |
 | Coding in STM and LTM | Baddeley            | 1966 | Lab experiment        | STM: acoustic coding; LTM: semantic coding                                        | Clear evidence for separate coding; used word lists (artificial)             |
 | Leading questions     | Loftus & Palmer     | 1974 | Lab experiment        | Verb in question affected speed estimate and false memory of broken glass         | Well controlled; artificial film clips; ethical issues (deception)           |
 | Working memory model  | Baddeley & Hitch    | 1974 | Dual-task experiments | Dual tasks using same component caused interference; different components did not | Strong empirical support; less evidence for central executive                |
@@ -245616,7 +245616,7 @@ These problems test your understanding of how social situations influence indivi
 1. **Know the key studies inside out.** For each study, know the aim, method, results, and conclusions. Also know the ethical and methodological criticisms.
 2. **Distinguish compliance, identification, and internalisation.** This is a common exam question. Compliance is superficial; identification is role-based; internalisation is deep and lasting.
 3. **Apply to real-world examples.** Show how social influence theory explains real phenomena: propaganda, social movements, cult recruitment, peer pressure.
-4. **Evaluate using strengths and weaknesses.** Lab experiments (high control, low ecological validity). Field studies (high ecological validity, low control). Cross-cultural research (generalisability).
+4. **Evaluate using strengths and weaknesses.** Lab experiments (high control, low [ecological validity](/glossary/)). Field studies (high ecological validity, low control). Cross-cultural research (generalisability).
 
 ---
 
@@ -246145,7 +246145,7 @@ Research methods are the backbone of psychology. Understanding how data is colle
 evaluated is essential for every topic on the A-Level specification. This section covers
 experimental and non-experimental methods, sampling techniques, ethical considerations, descriptive
 and inferential statistics, correlations, observations, self-report techniques, case studies, and
-the role of peer review.
+the role of [peer review](/glossary/).
 
 ## Key Concepts
 
@@ -246158,7 +246158,7 @@ the role of peer review.
 | IV manipulated?        | Yes        | Yes     | No      | No (pre-existing) |
 | Setting                | Controlled | Natural | Natural | Any               |
 | Control                | High       | Low     | Low     | Variable          |
-| Ecological validity    | Low        | Higher  | Higher  | Variable          |
+| [Ecological validity](/glossary/)    | Low        | Higher  | Higher  | Variable          |
 | Demand characteristics | High risk  | Lower   | Low     | Variable          |
 
 </div>
@@ -246355,7 +246355,7 @@ process; reviewer bias (institutional loyalty, gender bias).
 | Study                          | Researcher(s) | Year | Method                         | Key Findings                                                                         | Evaluation                                                                       |
 | ------------------------------ | ------------- | ---- | ------------------------------ | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------- |
 | On being sane in insane places | Rosenhan      | 1973 | Covert participant observation | Pseudopatients were not detected by staff; labels persisted despite normal behaviour | High ecological validity; ethical concerns (deception); limited generalisability |
-| The halo effect                | Thorndike     | 1920 | Correlational study            | Ratings of one positive trait correlated with ratings of unrelated traits            | Demonstrated cognitive bias; correlational, no causation                        |
+| The halo effect                | Thorndike     | 1920 | Correlational study            | Ratings of one positive trait correlated with ratings of unrelated traits            | Demonstrated [cognitive bias](/glossary/); correlational, no causation                        |
 | Strange Situation              | Ainsworth     | 1978 | Controlled observation         | Identified three attachment types (secure, insecure-avoidant, insecure-resistant)    | High reliability; culturally biased; limited ecological validity                 |
 
 </div>
@@ -246777,7 +246777,7 @@ legislation or campaigns), people follow the new majority position.
 | Study                     | Researcher(s)  | Year | Method                         | Key Findings                                                                        | Evaluation                                                                             |
 | ------------------------- | -------------- | ---- | ------------------------------ | ----------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | Line conformity           | Asch           | 1951 | Lab experiment                 | 37% conformity rate; group size, unanimity, and task difficulty affected conformity | High control; artificial task; all male, American, cultural and gender bias           |
-| Obedience to authority    | Milgram        | 1963 | Lab experiment                 | 65% obeyed to 450V; proximity, location, and uniform affected obedience             | Deception justified; ethical concerns; high internal validity; low ecological validity |
+| Obedience to authority    | Milgram        | 1963 | Lab experiment                 | 65% obeyed to 450V; proximity, location, and uniform affected obedience             | Deception justified; ethical concerns; high internal validity; low [ecological validity](/glossary/) |
 | Stanford Prison           | Zimbardo       | 1973 | Field experiment               | Guards became abusive; prisoners submissive; terminated early                       | Dramatic demonstration; ethical concerns; researcher bias; small sample                |
 | Blue-green slides         | Moscovici      | 1969 | Lab experiment                 | Consistent minority influenced 8.42% of responses                                   | Supports minority influence; artificial task; only female participants                 |
 | Six Degrees of Milgram    | Milgram        | 1967 | Field experiment (lost letter) | Demonstrated the small-world phenomenon in social networks                          | Innovative method; limited follow-up; ethical issues with deception                    |

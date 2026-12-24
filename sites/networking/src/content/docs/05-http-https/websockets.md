@@ -22,12 +22,12 @@ categories:
 
 WebSockets (RFC 6455) provide full-duplex, bidirectional communication over a single TCP connection.
 Unlike HTTP, which follows a request-response model, WebSocket allows either side to send data at
-any time after the connection is established. This makes WebSockets the protocol of choice for
+any time after the connection is established. This makes WebSockets the [protocol](/glossary/) of choice for
 Real-time applications: chat, collaboration, financial tickers, live dashboards, gaming, and IoT
 Device control.
 
 WebSockets start as an HTTP upgrade. The client sends a regular HTTP request with an
-`Upgrade: websocket` header. If the server agrees, it responds with `101 Switching Protocols`And The
+`Upgrade: websocket` header. If the [server](/glossary/) agrees, it responds with `101 Switching Protocols`And The
 connection becomes a WebSocket from that point forward.
 
 ## HTTP Upgrade Handshake
@@ -136,7 +136,7 @@ After the handshake, communication uses a binary frame format:
 | FIN                     | 1     | 1 = final frame of message, 0 = more frames follow                               |
 | RSV1, RSV2, RSV3        | 3     | Reserved for extensions. Must be 0 unless an extension is negotiated.            |
 | Opcode                  | 4     | Frame type (see opcodes table)                                                   |
-| MASK                    | 1     | 1 = payload is masked (must be 1 for client-to-server frames)                    |
+| MASK                    | 1     | 1 = [payload](/glossary/) is masked (must be 1 for client-to-server frames)                    |
 | Payload length          | 7     | Length of payload: 0-125 = actual length, 126 = next 2 bytes, 127 = next 8 bytes |
 | Extended payload length | 16/64 | Actual payload length when payload length is 126 or 127                          |
 | Masking key             | 32    | 4-byte key used to unmask the payload (if MASK=1)                                |
@@ -156,7 +156,7 @@ Frame 2: FIN=0, opcode=0x0 (continuation), payload="World"
 Frame 3: FIN=1, opcode=0x0 (continuation), payload="!"
 ```
 
-Control frames (ping, pong, close) MUST NOT be fragmented. They must fit in a single frame with
+Control frames ([ping](/glossary/), pong, close) MUST NOT be fragmented. They must fit in a single frame with
 FIN=1.
 
 ## Masking
@@ -197,7 +197,7 @@ Verification:
 ```
 
 :::note
-On modern hardware, this is negligible even at high throughput.
+On modern hardware, this is negligible even at high [throughput](/glossary/).
 
 ## Opcodes
 
@@ -257,7 +257,7 @@ Standard close codes:
 | 1011 | Internal Error             | Unexpected condition                               |
 | 1012 | Service Restart            | Server restarting                                  |
 | 1013 | Try Again Later            | Server temporarily overloaded                      |
-| 1014 | Bad Gateway                | Server acting as gateway received invalid response |
+| 1014 | Bad [Gateway](/glossary/)                | Server acting as gateway received invalid response |
 | 1015 | TLS Handshake Failure      | Reserved (must not be sent by endpoints)           |
 
 </div>
@@ -426,7 +426,7 @@ function createWebSocket(url, protocols) {
 | Overhead       | Low (2 bytes) | High (headers)   | Low              |
 | Browser API    | WebSocket     | fetch/XHR        | EventSource      |
 | Auto-reconnect | Manual        | N/A              | Built-in         |
-| Proxy/firewall | May block     | Works            | Works            |
+| Proxy/[firewall](/glossary/) | May block     | Works            | Works            |
 | Scalability    | Challenging   | Easy             | Moderate         |
 
 </div>
@@ -435,7 +435,7 @@ function createWebSocket(url, protocols) {
 
 - Real-time bidirectional communication (chat, collaboration)
 - High-frequency updates (financial tickers, gaming)
-- Low-latency is critical
+- Low-[latency](/glossary/) is critical
 - Binary data transfer (file upload, streaming)
 
 ### When to Choose SSE
@@ -463,7 +463,7 @@ Affinity methods:
 
 - **IP hash:** Hash the client IP to select a backend. Simple but breaks when clients are behind NAT
   (multiple clients share an IP).
-- **Cookie-based:** The load balancer injects a cookie on the first request. Subsequent requests
+- **Cookie-based:** The [load balancer](/glossary/) injects a cookie on the first request. Subsequent requests
   include the cookie, directing to the same backend. More reliable than IP hash.
 - **Consistent hashing with connection ID:** For WebSocket-specific load balancers, use the
   WebSocket connection parameters.
@@ -508,7 +508,7 @@ const wss = new WebSocketServer({
 :::
 
 :::caution
-Automatically by the browser during the HTTP upgrade request, so cookie-based authentication alone
+Automatically by the browser during the HTTP upgrade request, so cookie-based [authentication](/glossary/) alone
 is insufficient -- a malicious site can initiate a WebSocket connection to your server with the
 Victim's cookies. Always verify the Origin header.
 
@@ -532,7 +532,7 @@ Unlimited messages, which can overwhelm the server if not rate-limited.
 
 ### Redis Pub/Sub
 
-When running multiple backend instances, messages must be broadcast to all relevant connections
+When running multiple backend instances, messages must be [broadcast](/glossary/) to all relevant connections
 regardless of which backend holds the connection. Redis pub/sub provides the message distribution
 Backbone.
 
@@ -561,7 +561,7 @@ Connections, depending on:
   WebSocket servers.
 - **CPU:** Message parsing and framing add CPU overhead. Binary protocols are more efficient than
   JSON.
-- **Network bandwidth:** Each connection consumes bandwidth for control frames and keepalives, even
+- **Network [bandwidth](/glossary/):** Each connection consumes bandwidth for control frames and keepalives, even
   when idle.
 
 ```bash
@@ -849,7 +849,7 @@ linked above.
 
 ## Intuition
 
-WebSockets are like a phone call versus sending letters. HTTP is like sending letters back and forth - each message requires a new request and response. WebSockets are like picking up the phone - once connected, either party can speak at any time without waiting for the other to finish. The upgrade handshake is like calling someone and asking "Can we switch from letters to a phone call?" The server agrees, and from then on, the connection stays open for instant two-way communication. This is essential for real-time applications like chat, gaming, and live feeds where you need immediate updates without the overhead of establishing a new connection for each message.
+WebSockets are like a phone call versus sending letters. HTTP is like sending letters back and forth - each message requires a new request and response. WebSockets are like picking up the phone - once connected, either party can speak at any time without waiting for the other to finish. The upgrade handshake is like calling someone and asking "Can we [switch](/glossary/) from letters to a phone call?" The server agrees, and from then on, the connection stays open for instant two-way communication. This is essential for real-time applications like chat, gaming, and live feeds where you need immediate updates without the overhead of establishing a new connection for each message.
 
 ## Cross-References
 

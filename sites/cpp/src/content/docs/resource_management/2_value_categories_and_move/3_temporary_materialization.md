@@ -21,9 +21,9 @@ categories:
 
 ## Temporary Materialization
 
-In C++17 and later, a prvalue is not an object, it is a recipe for constructing one. The prvalue is
+In C++17 and later, a prvalue is not an [object](/glossary/), it is a recipe for constructing one. The prvalue is
 **materialized** into an actual object only when the language requires an identity: binding to a
-Reference, accessing a member, or taking an address. This distinction is what makes guaranteed copy
+[Reference](/glossary/), accessing a member, or taking an address. This distinction is what makes guaranteed copy
 Elision (RVO) possible.
 
 ## 5.1 From prvalue to xvalue
@@ -74,7 +74,7 @@ Formally, the Standard states [N4950 S7.3.5]:
 > representation.
 
 This means materialization is **never optional**, it is a language rule triggered by specific
-Syntactic contexts, not a compiler optimization.
+Syntactic contexts, not a [compiler](/glossary/) optimization.
 
 ### The Two-Phase Model: prvalue as Initializer
 
@@ -120,7 +120,7 @@ int main() {
 ## 5.2 Guaranteed Copy Elision (C++17)
 
 Since C++17, when a prvalue initializes an object of the same type, no temporary is created and no
-Copy/move constructor is invoked. The prvalue initializes the destination object directly [N4950
+Copy/move [constructor](/glossary/) is invoked. The prvalue initializes the destination object directly [N4950
 S8.4.4]. This is called **guaranteed copy elision** or **mandatory copy elision**.
 
 ```cpp
@@ -159,7 +159,7 @@ dtor
 
 ### Proof That C++17 Eliminates Copy/Move in Return Statements
 
-**Claim:** `return T{args};` in a function returning `T` never invokes a copy or move constructor of
+**Claim:** `return T{args};` in a [function](/glossary/) returning `T` never invokes a copy or move constructor of
 `T`Regardless of whether `T`"s copy/move constructors are deleted.
 
 **Proof:**
@@ -228,7 +228,7 @@ Two related but distinct optimizations exist:
 
 - **RVO (Return Value Optimization):** The unnamed prvalue returned from a function is used to
   directly initialize the destination. This is **guaranteed** in C++17 [N4950 S8.4.4].
-- **NRVO (Named Return Value Optimization):** A named local variable returned from a function is
+- **NRVO (Named Return Value Optimization):** A named local [variable](/glossary/) returned from a function is
   constructed directly in the caller's storage. This is **not guaranteed** but is performed by all
   major compilers under `-O2`.
 
@@ -391,7 +391,7 @@ Materialization points:
 
 1. **Binding to a reference.** When a prvalue binds to a `const T&` or `T&&`A temporary is created
    and the reference binds to it.
-2. **Member access on a prvalue class.** `Point{1, 2}.x` materializes the `Point` temporary.
+2. **Member access on a prvalue [class](/glossary/).** `Point{1, 2}.x` materializes the `Point` temporary.
 3. **Taking the address.** `&Point{1, 2}` is ill-formed in C++17. You cannot take the address of a
    prvalue. You must materialize it first: `const auto& r = Point{1, 2}; &r;`.
 4. **Initializing an object.** `T t = T{...};`. The prvalue initializes `t` directly (no separate
@@ -433,15 +433,15 @@ int main() {
 ### Complete Enumeration of Materialization Contexts
 
 The Standard enumerates every context where a temporary materialization conversion occurs [N4950
-S7.3.5]. The full list:
+S7.3.5]. The full [list](/glossary/):
 
 - Binding a reference to a prvalue [N4950 S9.4.4].
 - Performing a member access (`.`) on a class prvalue.
-- Performing a pointer-to-member access (`.*`) on a class prvalue.
-- Performing an array subscript (`[]`) on an array prvalue.
+- Performing a [pointer](/glossary/)-to-member access (`.*`) on a class prvalue.
+- Performing an [array](/glossary/) subscript (`[]`) on an array prvalue.
 - Performing a subscript operation on a class prvalue that has `operator[]`.
 - Initializing an object from a prvalue where the prvalue's type differs from the target type.
-- Using a prvalue in a `throw` expression (the exception object is materialized [N4950 S14.2]).
+- Using a prvalue in a `throw` expression (the [exception](/glossary/) object is materialized [N4950 S14.2]).
 - Using a prvalue as an operand where an lvalue is required (e.g., the built-in `&` operator).
 
 ## 5.5 Lifetime Extension Rules
@@ -480,7 +480,7 @@ void lifetime_extension() {
     std::cout << "r1 = " << r1 << "\n";  // OK
 
 ```
-// GOOD: direct binding of prvalue to const ref
+// GOOD: direct binding of prvalue to [const](/glossary/) ref
 const Widget& w = Widget{};
 std::cout << "w.data = " << w.data << "\n";  // OK, temporary alive
 ```
@@ -531,9 +531,9 @@ void aggregate_extension() {
 
 ## 5.6 Materialization and Move Semantics
 
-Materialization interacts with move semantics in subtle ways. When a prvalue initializes an object,
+Materialization interacts with [move semantics](/glossary/) in subtle ways. When a prvalue initializes an object,
 No move occurs, the object is constructed directly. But when an xvalue (materialized temporary
-Bound to an rvalue reference) is used to initialize another object, move semantics apply.
+Bound to an [rvalue reference](/glossary/)) is used to initialize another object, move semantics apply.
 
 ```cpp
 #include <iostream>
@@ -585,7 +585,7 @@ int main() {
 
 ### Materialization During Template Argument Deduction
 
-When a prvalue is passed to a function template, materialization depends on the parameter type:
+When a prvalue is passed to a [function template](/glossary/), materialization depends on the parameter type:
 
 - **By value:** The prvalue directly initializes the parameter (guaranteed elision). No separate
   temporary is created.

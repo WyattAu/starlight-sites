@@ -20,7 +20,7 @@ description: "The WKB (Wentzel--Kramers--Brillouin) method provides approximate 
 ### 13.1 The WKB Method
 
 The WKB (Wentzel--Kramers--Brillouin) method provides approximate solutions to the one-dimensional
-Schrodinger equation when the potential varies slowly compared to the de Broglie wavelength.
+Schrodinger equation when the potential varies slowly compared to the [de Broglie wavelength](/glossary/).
 
 The ansatz $\psi(x) = A(x)e^{iS(x)/\hbar}$ substituted into
 $-\frac{\hbar^2}{2m}\psi"' + V\psi = E\psi$ gives, to leading order in $\hbar$:
@@ -73,7 +73,7 @@ $$
 The WKB gives the exact result for the harmonic oscillator --- a fortunate coincidence due to the
 quadratic potential.
 
-**Application: Power-law potential.** For $V(x) = V_0|x/a|^\alpha$:
+**Application: [Power](/glossary/)-law potential.** For $V(x) = V_0|x/a|^\alpha$:
 
 $$
 E_n \propto \left(n + \frac{1}{2}\right)^{2\alpha/(\alpha+2)}
@@ -193,7 +193,7 @@ state and improves for higher $n$. $\blacksquare$
 
 ## Intuition
 
-WKB is the semiclassical bridge between classical and quantum mechanics. When the potential changes slowly compared to the wavelength, the wavefunction behaves like a classical particle with a locally varying momentum. The amplitude adjusts to conserve probability current, getting larger where the particle moves slowly. At turning points where the classical kinetic energy vanishes, the wavefunction transitions from oscillating to decaying, like a wave approaching a cliff. The Bohr-Sommerfeld quantization condition says the phase accumulated over one complete orbit must be a multiple of pi, like a standing wave on a string.
+WKB is the semiclassical bridge between classical and quantum mechanics. When the potential changes slowly compared to the wavelength, the wavefunction behaves like a classical particle with a locally varying [momentum](/glossary/). The amplitude adjusts to conserve probability current, getting larger where the particle moves slowly. At turning points where the classical [kinetic energy](/glossary/) vanishes, the wavefunction transitions from oscillating to decaying, like a wave approaching a cliff. The Bohr-Sommerfeld quantization condition says the phase accumulated over one complete orbit must be a multiple of pi, like a standing wave on a string.
 
 ## Cross-References
 

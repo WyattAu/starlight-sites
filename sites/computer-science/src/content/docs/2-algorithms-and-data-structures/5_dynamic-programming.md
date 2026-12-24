@@ -19,7 +19,7 @@ description: "Dynamic programming (DP) solves problems by: Comprehensive educati
 
 ### 5.1 Principles
 
-Dynamic programming (DP) solves problems by:
+[Dynamic programming](/glossary/) (DP) solves problems by:
 
 1. **Overlapping subproblems:** The same subproblems are solved repeatedly.
 2. **Optimal substructure:** The optimal solution contains optimal solutions to subproblems.
@@ -35,9 +35,9 @@ Dynamic programming (DP) solves problems by:
 
 | Aspect      | Memoisation (Top-Down)          | Tabulation (Bottom-Up) |
 | ----------- | ------------------------------- | ---------------------- |
-| Approach    | Recursive with cache            | Iterative table fill   |
+| Approach    | Recursive with [cache](/glossary/)            | Iterative table fill   |
 | Order       | Natural recursion order         | Dependency order       |
-| Space       | $O(n)$ stack + $O(n)$ table     | $O(n)$ table only      |
+| Space       | $O(n)$ [stack](/glossary/) + $O(n)$ table     | $O(n)$ table only      |
 | Overhead    | Function call overhead          | Minimal                |
 | Subproblems | Computes only needed            | Computes all           |
 | Best for    | When not all subproblems needed | When all needed        |
@@ -49,7 +49,7 @@ Dynamic programming (DP) solves problems by:
 - Use **memoisation** when the subproblem space is sparse (not all subproblems are needed).
 - Use **tabulation** when most subproblems are needed (avoids recursion overhead and stack
   overflow).
-- Both achieve the same asymptotic time complexity.
+- Both achieve the same asymptotic time [complexity](/glossary/).
 
 ### 5.3 Optimal Substructure Proof Technique
 
@@ -93,7 +93,7 @@ $$
 dp[i][c] = \begin{cases} 0 & \mathrm{if}  i = 0 \mathrm{ or}  c = 0 \\ dp[i-1][c] & \mathrm{if}  w_i > c \\ \max(dp[i-1][c], dp[i-1][c - w_i] + v_i) & \mathrm{if}  w_i \leq c \end{cases}
 $$
 
-**Time:** $O(nW)$. **Space:** $O(nW)$ (can be reduced to $O(W)$ with 1D array).
+**Time:** $O(nW)$. **Space:** $O(nW)$ (can be reduced to $O(W)$ with 1D [array](/glossary/)).
 
 _Proof of correctness._ For each item $i$ Either we don't include it (value $dp[i-1][c]$) or we
 include it (value $v_i + dp[i-1][c - w_i]$). The optimal choice is the maximum. The base cases are
@@ -301,8 +301,8 @@ Dynamic programming is solving complex problems by breaking them into overlappin
 ## Cross-References
 
 - **[Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/):** Complexity analysis fundamentals for dynamic programming.
-- **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Algorithm design paradigms including dynamic programming.
-- **Databases:** Query optimization using dynamic programming for join ordering.
+- **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** [Algorithm](/glossary/) design paradigms including dynamic programming.
+- **Databases:** [Query](/glossary/) optimization using dynamic programming for [join](/glossary/) ordering.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 

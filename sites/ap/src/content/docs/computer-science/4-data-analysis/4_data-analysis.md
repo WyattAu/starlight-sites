@@ -303,7 +303,7 @@ Time complexity: $O(n^2)$. A more efficient $O(n \log n)$ approach sorts the lis
 ### Data Privacy
 
 - **Personally identifiable information (PII):** Information that can identify an individual.
-- **Anonymization:** Removing PII from datasets before analysis or sharing.
+- **Anonymization:** Removing PII from datasets before [analysis](/glossary/) or sharing.
 - **Metadata:** Data about data (e.g., timestamps, GPS coordinates in photos).
 
 ### Encryption

@@ -13,10 +13,10 @@ description: "Load, store, fetch-and-add, compare-and-swap -- the Relaxed to Acq
 }
 </script>
 
-**The Defect.** Every lock you have ever taken is built from a handful of
+**The Defect.** Every [lock](/glossary/) you have ever taken is built from a handful of
 atomic machine instructions, and so is every lock-free structure that
 replaces one. The gap between those two worlds is memory *ordering*: cores
-and compilers reorder memory operations freely as long as each thread's own
+and compilers reorder memory operations freely as long as each [thread](/glossary/)'s own
 view stays consistent, so a plain flag plus a payload is a data race even
 when both operations are individually atomic. Ordering annotations are how
 you tell the machine exactly how much reordering to forbid -- pay only for
@@ -35,7 +35,7 @@ inherited almost verbatim, after a decade of lock-free code that worked on
 one vendor's silicon and silently corrupted data on another's. The formal
 _models_ (Lamport's sequential consistency, 1979) predate all usable
 implementations by decades -- the vocabulary is older than the CPUs that
-finally honoured it correctly.
+[finally](/glossary/) honoured it correctly.
 
 ## 1. The operation set
 
@@ -43,12 +43,12 @@ Four operations cover nearly everything:
 
 - **load / store**: read or write the whole word indivisibly. No tearing:
   another core never sees half of a stored value.
-- **fetch-and-add (FAA)**: read, add, return the old value as one step.
+- **fetch-and-add (FAA)**: read, add, [return](/glossary/) the old value as one step.
   The workhorse of counters and ticket locks.
 - **compare-and-swap (CAS)**: if the current value equals an expected one,
   write a new one and report success; otherwise report failure with the
   observed value. The universal building block -- any read-modify-write
-  (queues, stacks, lock acquisition) compiles to a CAS retry loop.
+  (queues, stacks, lock acquisition) compiles to a CAS retry [loop](/glossary/).
 
 On x86 these lower to `mov`, `lock xadd`, `lock cmpxchg`; on ARM to `LDXR`/
 `STXR` pairs or the newer LSE single instructions. The retry loop is the
@@ -66,7 +66,7 @@ only visible across threads. Two consequences define the whole chapter.
 First, atomicity alone is worth little: an atomic store of a flag and a
 plain store of a payload can arrive at the reader in the "wrong" order, so
 the reader sees the flag but stale data. Second, ordering annotations exist
-precisely to fence specific pairs: they constrain what the compiler and the
+precisely to fence specific pairs: they constrain what the [compiler](/glossary/) and the
 coherence machinery may do *relative to* a particular access, at a
 particular cost.
 
@@ -109,7 +109,7 @@ inter-thread ordering and is *not* a substitute). It may not invent an
 atomic access that was not written, split one into many, or reorder across
 an acquire/release edge in a way that breaks a happens-before chain. The
 as-if rule applies per-thread: any transformation is legal as long as a
-*single-threaded* observer cannot tell -- cross-thread visibility is what
+*single-threaded* [observer](/glossary/) cannot tell -- cross-thread visibility is what
 the orderings buy back.
 
 ## 5. ABA and the mitigation menu
@@ -117,7 +117,7 @@ the orderings buy back.
 CAS compares values, not histories. If a thread reads A, stalls, and by
 the time its CAS runs the value went A to B back to A, the CAS succeeds --
 yet the world changed underneath it (the classic victim is a freelist:
-the "same" node is now a different live object). Mitigations, in order of
+the "same" node is now a different live [object](/glossary/)). Mitigations, in order of
 practicality: **tagged versions** (pack a counter into the same machine
 word -- wide pointers or a generation number -- so a revisit changes the
 tag); **epoch-based reclamation** (readers announce their epoch; memory is
@@ -144,7 +144,7 @@ cold-path walk).
 
 The honest accounting: a correct lock-free structure needs ordering
 proofs, ABA machinery, a memory-reclamation story, and (in Rust)
-`unsafe` with a soundness argument -- versus a mutex you can read and a
+`unsafe` with a soundness [argument](/glossary/) -- versus a mutex you can read and a
 padded lock line you can measure. Lock-free wins are real but narrow:
 single-producer/single-consumer rings (bounded queues with a sequence
 protocol, where each side owns its index and atomics hand slots across),
@@ -153,7 +153,7 @@ allocators and schedulers written once by specialists. Meanwhile the
 *default* answer is a well-padded `Mutex` -- correct, debuggable, and
 faster than a badly-tuned lock-free structure under real contention,
 because a waiting thread sleeps instead of burning cycles on CAS retries.
-Progress guarantees (lock-free code cannot deadlock; a mutexed thread can)
+Progress guarantees (lock-free code cannot [deadlock](/glossary/); a mutexed thread can)
 are the tiebreaker only when non-blocking progress is a requirement, not
 a preference.
 
@@ -195,7 +195,7 @@ ever promised.
   serialised store to a temporary path, then `std::fs::rename` it over the
   target -- a crash mid-write leaves the previous store intact, never a
   half-written one. **kestrel** (`~/dev/src/github.com/WyattAu/kestrel/crates/kestrel-storage/src/blob.rs`)
-  hardens the same move for concurrency: its blob commit tolerates the
+  hardens the same move for [concurrency](/glossary/): its blob commit tolerates the
   rename racing a concurrent writer, treating a pre-existing destination
   as success -- the CAS spirit applied to directory entries.
 
@@ -209,7 +209,7 @@ ever promised.
 5. (M) A lock-free freelist pops node A, later frees it, and a second pop hands the same address back while a stalled thread's CAS still succeeds. Diagnose the failure mode and pick two mitigations, with the cost each adds.
 6. (H) Eight threads `fetch_add` one shared `AtomicU64` at maximum rate. Predict the throughput shape as threads scale from 1 to 8, derive it from the coherence traffic on the line, and give the per-thread redesign.
 7. (H) A colleague proposes replacing a padded `Mutex<Queue>` with a general MPMC lock-free ring. Give the honest accounting -- ordering proofs, ABA machinery, reclamation, retry storms under contention -- and the workload facts that would justify going ahead anyway.
-8. (H) A config file must survive a crash at any instant. Lay out the write-temp-then-rename commit, the two fsync points it needs, and the torn-state window that remains if either is skipped.
+8. (H) A config file must survive a crash at any instant. Lay out the write-temp-then-rename commit, the two fsync points it needs, and the torn-[state](/glossary/) window that remains if either is skipped.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 4 and 6)</summary>
@@ -232,7 +232,7 @@ Slot 6: count what one fetch-add does to every other core's copy of the line, th
 **4.** Each thread's release store orders its own writes, but nothing links thread 1's load to thread 2's store in a single global order -- the two happens-before edges are keyed to different variables and simply never meet, so both loads legally read the initial 0 and both threads enter. Sequential consistency places both stores and both loads in one total order all threads agree on, which is the only rung that forbids the double-entry.
 **5.** ABA: CAS compares values, not histories, so a value returning to its old number convinces the stalled thread the world never changed -- its "successful" push now corrupts a live object. Mitigations: pack a generation counter into the same word (a revisit bumps the tag and the CAS fails honestly), or defer reclamation with epoch/hazard schemes so a retired address cannot be recycled while any thread might still hold it -- bookkeeping on every operation, in both cases.
 **6.** Flat, then cliff: one thread saturates its FAA throughput; two to eight do not scale because every operation invalidates the line in all other cores' caches -- each increment forces a coherence round-trip, so total throughput stays near the single-thread number while core count rises. The redesign is per-thread counters on padded, cache-private lines with the sum taken on read -- the hot path becomes purely local traffic.
-**7.** The bill: a memory-ordering argument for every pair of operations, ABA tagging or reclamation machinery (epochs or hazard pointers) that ordinary queues do not need, retry storms under contention (failed CASes burn cycles a sleeping mutex thread does not), and a proof burden that demands model checking to trust. Going ahead is justified when the queue sits on a per-message hot path where mutex parking is measurably the bottleneck, the producer/consumer topology is fixed enough to specialise -- after Vyukov's bounded MPMC designs -- and verification tooling exists to check the result.
+**7.** The bill: a memory-ordering argument for every pair of operations, ABA tagging or reclamation machinery (epochs or hazard pointers) that ordinary queues do not need, retry storms under contention (failed CASes burn cycles a sleeping mutex thread does not), and a proof burden that demands model checking to trust. Going ahead is justified when the [queue](/glossary/) sits on a per-message hot path where mutex parking is measurably the bottleneck, the producer/consumer topology is fixed enough to specialise -- after Vyukov's bounded MPMC designs -- and verification tooling exists to check the result.
 **8.** The commit: serialise to a temporary file, fsync that file, rename it over the target, then fsync the containing directory. The two fsync points are non-negotiable: skipping the pre-rename fsync can replay a rename whose data never reached disk -- a crash yields a valid directory entry pointing at garbage -- and skipping the directory fsync can lose the rename itself, reverting to the old file silently. What remains torn if either is skipped is durability, not atomicity: readers still never see a half-file, they may just see the wrong side of history.
 
 The trap is treating the ordering ladder as bureaucratic decoration: the tempting shortcut is `SeqCst` everywhere on x86 where it hides cheaply -- until the same code lands on weakly-ordered ARM, where the unexamined orderings are real fences and the unexamined data race is real corruption. Order the accesses on purpose: Relaxed for counters, one Acquire/Release pair for publication, SeqCst only where two atomics must agree everywhere.

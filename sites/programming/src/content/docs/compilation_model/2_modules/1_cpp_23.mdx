@@ -13,14 +13,14 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-C++ modules replace the textual inclusion model with a semantic import system. Instead of copying header text into every source file, modules are compiled once into a binary representation that downstream code can import directly. This eliminates macro leakage, reduces build times by avoiding redundant parsing, and provides stronger encapsulation because only exported symbols are visible to importers. The module hierarchy of primary interfaces, partitions, and implementation units mirrors the public API and private implementation separation that header files attempted but could not enforce.
+C++ modules replace the textual inclusion model with a semantic import system. Instead of copying header text into every source file, modules are compiled once into a binary representation that downstream code can import directly. This eliminates macro leakage, reduces build times by avoiding redundant parsing, and provides stronger [encapsulation](/glossary/) because only exported symbols are visible to importers. The module hierarchy of primary interfaces, partitions, and implementation units mirrors the public API and private implementation separation that header files attempted but could not enforce.
 
 The inclusion model (`#include`) has defined C++ physical architecture for decades. It relies on
 Textual substitution, resulting in fragile builds, macro leakage, and redundant parsing of the same
 Header millions of times across a project, precompile headers is a workaround but not a solution.
 
 The **Module System** aims replaces this with a import model. A module is compiled once into a
-Binary representation (Binary Module Interface - BMI). Consumers import this semantic representation
+Binary representation (Binary Module [Interface](/glossary/) - BMI). Consumers import this semantic representation
 Directly, bypassing the preprocessor. Keep in mind that moduels are only partially implemented in
 most compilers.
 
@@ -72,7 +72,7 @@ Implementation Units contain the code that fulfills the promises made in the Int
 for the separation of definition and implementation, similar to the `.h` vs `.cpp` split, but with
 Stronger isolation.
 
-An MIU allows you to modify the implementation details of a function _without_ changing the
+An MIU allows you to modify the implementation details of a [function](/glossary/) _without_ changing the
 Interface BMI. This prevents downstream recompilation avalanches.
 
 ### Syntax
@@ -207,11 +207,11 @@ Always place includes in the GMF or `import` them if they are modularized header
 
 ## 5. Architectural Summary: The Module DAG
 
-When designing a module system, visualize the dependencies as a Directed Acyclic Graph (DAG).
+When designing a module system, visualize the dependencies as a Directed Acyclic [Graph](/glossary/) (DAG).
 
 <div class="table-wrap">
 
-| Component                    | Syntax                  | Role                             | Visibility           |
+| Component                    | [Syntax](/glossary/)                  | Role                             | Visibility           |
 | :--------------------------- | :---------------------- | :------------------------------- | :------------------- |
 | **Primary Interface**        | `export module A;`      | The Root. Defines public API.    | Visible to World     |
 | **Interface Partition**      | `export module A:Part;` | API Fragment. Composes the Root. | Visible to Module A  |
@@ -290,7 +290,7 @@ int main() \{
 
 ### Header Unit vs. Module
 
-A header unit is **not** a module. It is a precompiled header with import semantics. Key
+A header unit is **not** a module. It is a precompiled header with import [semantics](/glossary/). Key
 Differences:
 
 <div class="table-wrap">
@@ -333,7 +333,7 @@ export int global_counter = 0;
 
 ### Implications for Implementation Partitions
 
-Module linkage is what enables implementation partitions to share internal state:
+Module linkage is what enables implementation partitions to share internal [state](/glossary/):
 
 ```cpp
 // File: engine_state.cppm (Implementation Partition)
@@ -383,7 +383,7 @@ of declarations from a larger header, avoiding the need to prefix each declarati
 ## 8. Macros and Modules
 
 Macros are the fundamental impedance mismatch between the inclusion model and the module model.
-Macros are a preprocessor concept, they operate on tokens before the compiler sees any C++ grammar.
+Macros are a preprocessor concept, they operate on tokens before the [compiler](/glossary/) sees any C++ grammar.
 Modules are a compiler concept, they operate on the parsed AST.
 
 ### What Does NOT Cross Module Boundaries
@@ -435,7 +435,7 @@ Compiler implements its own BMI format:
 
 ### BMI as a Serialization of the AST
 
-The BMI encodes enough of the module's abstract syntax tree for a consumer to perform type checking,
+The BMI encodes enough of the module's abstract syntax [tree](/glossary/) for a consumer to perform type checking,
 Name lookup, and overload resolution without re-parsing the module's source. This includes:
 
 - All exported declarations and their types
@@ -468,7 +468,7 @@ Requires a dedicated scanning phase.
 
 ## 10. CMake Integration for Modules
 
-CMake 3.28+ has first-class support for C++20 modules via the `target_sources` command with the
+CMake 3.28+ has first-[class](/glossary/) support for C++20 modules via the `target_sources` [command](/glossary/) with the
 `FILE_SET` keyword and the `CXX_MODULES` file set type.
 
 ```cmake

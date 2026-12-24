@@ -13,9 +13,9 @@ description: "The final stage: martingales and optional stopping proved with the
 }
 </script>
 
-**The Defect.** Stage I built probability as measure theory: sigma-
+**The Defect.** Stage I built [probability](/glossary/) as measure theory: sigma-
 algebras, expectation, the laws of large numbers. But every random
-experiment there was fixed in advance: the sequence $X_1, X_2,
+experiment there was fixed in advance: the [sequence](/glossary/) $X_1, X_2,
 \ldots$ existed whole, and time never touched it. Real randomness
 unfolds: information arrives, expectations are revised, and the
 question is never "what is the average" but "what should I believe
@@ -30,9 +30,9 @@ rule that the corrected quadratic variation forces.
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">A
 martingale is a process whose future expectation given the present
 is the present (the $L^2$-projection reading); Brownian motion is
-the universal scaling limit of independent steps, continuous with
+the universal scaling [limit](/glossary/) of independent steps, continuous with
 quadratic variation equal to time; Itô's formula adds the half
-second-derivative term that ordinary calculus lacks; Feynman-Kac
+second-[derivative](/glossary/) term that ordinary calculus lacks; Feynman-Kac
 solves partial differential equations by running random paths; and
 Girsanov changes the probability measure itself.</span>
 
@@ -43,7 +43,7 @@ click it.*
 expectation's projection definition, $L^p$, the laws of large
 numbers), Stage M (Hilbert projections, Stone's theorem for the
 generator reading), and Stage G (the fundamental theorem for the
-integral form of SDEs). The constructive centrepiece is Itô's
+[integral](/glossary/) form of SDEs). The constructive centrepiece is Itô's
 formula, proved for the special case the quadratic-variation
 computation supports; the martingale representation and Girsanov
 theorems are stated with engines named. No new axioms; no new
@@ -74,7 +74,7 @@ expected gain of round $t$ given the past is
 $\mathbb{E}[X_t - X_{t-1} \mid \mathcal{F}_{t-1}] =
 \mathbb{E}[X_t \mid \mathcal{F}_{t-1}] - X_{t-1} = 0$: the
 martingale property says every conditional expected gain is zero,
-so no function of the past changes the expectation. "Based on the
+so no [function](/glossary/) of the past changes the expectation. "Based on the
 past" enters through adaptedness: a strategy using the future is
 not adapted, is not a strategy anyone can execute, and the
 definition's scope excludes it by construction.
@@ -94,7 +94,7 @@ martingale property kills each conditional expectation in turn:
 the telescoping chase is Problem 2. The gate matters: unbounded or
 ill-behaved stopping times break the conclusion (the classic
 doubling-strategy paradox), and the repair theorems (uniform
-integrability, the hypotheses of Stage I's convergence ladder)
+integrability, the hypotheses of Stage I's [convergence](/glossary/) ladder)
 are the honest hypotheses. $\blacksquare$
 
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that probability at the research level is just more counting; the mistake is forgetting that measure theory's rigor is what makes the limit theorems work.
@@ -156,7 +156,7 @@ The trap is applying optional stopping before checking its gate: the doubling st
 
 **Definition.** **Brownian motion** $B_t$ is a process with
 continuous paths, $B_0 = 0$, independent increments, and
-$B_t - B_s \sim$ normal with mean $0$ and variance $t - s$.
+$B_t - B_s \sim$ normal with [mean](/glossary/) $0$ and [variance](/glossary/) $t - s$.
 
 **Ponder 1 (attempt the construction).** Stage G9's contraction
 method built solutions as limits of approximations. Attempt a
@@ -172,11 +172,11 @@ Take a complete probability space rich enough to carry
 countably many independent normals (Stage I's product-space
 construction); at each dyadic time mesh, interpolate linearly
 between the accumulated coin-flip positions; the mesh refines and
-the continuity moduli tighten by the Kolmogorov criterion
+the [continuity](/glossary/) moduli tighten by the Kolmogorov criterion
 (Stage I's Borel-Cantelli machinery bounds the increments'
 probability), so a uniform limit of continuous paths exists: the
 limit is the Brownian motion. The space being iterated on is a
-function space, so 2B and H4's completeness and compactness are
+function space, so 2B and H4's completeness and [compactness](/glossary/) are
 the engines, exactly as in Picard's theorem.
 
 </div>
@@ -240,7 +240,7 @@ $\sum (B_{t_{j+1}} - B_{t_j})^2$ over refining partitions; it is
 $t$. **5.** For differentiable paths the sum tends to $0$ (each
 increment is $O(h)$, its square $O(h^2)$, the total
 $O(h)$): the nonzero limit is the signature of roughness.
-**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives. The trap is differentiating a Brownian path: the increments scale like $\sqrt{h}$, so the difference quotient blows up like $1/\sqrt{h}$ -- Brownian motion is continuous everywhere and differentiable nowhere, and any computation that treats $\mathrm{d}B_t$ as a small ordinary number inherits exactly that divergence.
+**6.** Mean zero and variance $t$: normal with variance the elapsed time, by definition. **7.** Independent increments add variances, and variances add like the elapsed time: $B_{t+h} - B_t$ has variance $h$, so the natural magnitude is $\sqrt{h}$. **8.** The increment over $h$ is of size $\sqrt{h}$, so the difference quotient $\Delta B / h$ is of size $1/\sqrt{h}$, which diverges: no derivative survives. The trap is differentiating a Brownian path: the increments scale like $\sqrt{h}$, so the difference quotient blows up like $1/\sqrt{h}$ -- Brownian motion is continuous everywhere and differentiable nowhere, and any computation that treats $\mathrm{d}B_t$ as a small ordinary number inherits exactly that [divergence](/glossary/).
 
 </div>
 </details>
@@ -248,7 +248,7 @@ $O(h)$): the nonzero limit is the signature of roughness.
 
 ## 3. The Itô Calculus
 
-**Ponder 1 (attempt the chain rule and watch it fail).** Try
+**Ponder 1 (attempt the [chain rule](/glossary/) and watch it fail).** Try
 ordinary calculus on $f(B_t)$ with $f(x) := x^2$: write $f(B_t) =
 \int f'(B_s) dB_s$-style and attempt to match increments. The
 quadratic variation is $t$, not $0$: which term of the
@@ -283,7 +283,7 @@ take limits: the first-order term converges to the Itô integral
 (defined exactly as the limit of these sums in $L^2$), the
 second-order terms converge to the time integral by the quadratic
 variation's $\sum (\Delta B)^2 \to t$ (each surviving term
-becomes a Riemann sum for $\int f''/2$), and the higher orders die
+becomes a [Riemann sum](/glossary/) for $\int f''/2$), and the higher orders die
 by the increment scaling. The full $L^2$ chase is Problem 4.
 $\blacksquare$
 
@@ -341,7 +341,7 @@ The trap is writing $\int B_s \, dB_s = B_t^2/2$ by ordinary calculus: the Itô 
 
 ## 4. Stochastic Differential Equations and Feynman-Kac
 
-**Definition.** A **stochastic differential equation** (SDE) is
+**Definition.** A **stochastic [differential equation](/glossary/)** (SDE) is
 $dX_t = b(X_t) dt + \sigma(X_t) dB_t$: drift $b$ plus noise
 coefficient $\sigma$ multiplying Brownian increments, read in
 integral form $X_t = X_0 + \int b(X_s) ds + \int \sigma(X_s)

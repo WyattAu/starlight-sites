@@ -21,11 +21,11 @@ description: "Pointwise versus uniform convergence: the distinction that decides
 
 Attempt these from memory *before* reading.
 
-- Define pointwise convergence of $(f_n)$ to $f$.
+- Define pointwise [convergence](/glossary/) of $(f_n)$ to $f$.
 - Define uniform convergence. What exactly changes in the quantifiers?
 - If each $f_n$ is continuous and $f_n \to f$ pointwise, is $f$ continuous?
 - State the Weierstrass M-test.
-- Can you always differentiate a power series term by term?
+- Can you always differentiate a power [series](/glossary/) term by term?
 
 Check your answers against the text. Prompt 3 is the one that motivates the
 entire page, and the answer is the reason uniform convergence exists at all.
@@ -33,22 +33,22 @@ entire page, and the answer is the reason uniform convergence exists at all.
 ## Motivation: when can you swap a limit with something else?
 
 Almost every theorem in analysis is a statement that two operations commute:
-the limit of a sum is the sum of the limits, the integral of a limit is the
-limit of the integral, the derivative of a limit is the limit of the derivative.
+the [limit](/glossary/) of a sum is the sum of the limits, the [integral](/glossary/) of a limit is the
+limit of the integral, the [derivative](/glossary/) of a limit is the limit of the derivative.
 
 For sequences of *numbers* those commutations need very little. For sequences
 of *functions* they need uniform convergence, and the reason is visible in one
 example.
 
 **Worked example (the motivating counterexample).** Let $f_n(x) = x^n$ on
-$[0,1]$. Each $f_n$ is continuous (a polynomial), and $f_n \to f$ pointwise
+$[0,1]$. Each $f_n$ is continuous (a [polynomial](/glossary/)), and $f_n \to f$ pointwise
 where
 
 $$
 f(x) = \begin{cases} 0 & 0 \le x < 1 \\ 1 & x = 1 \end{cases}
 $$
 
-So a limit of continuous functions need not be continuous. The continuity is
+So a limit of continuous functions need not be continuous. The [continuity](/glossary/) is
 lost at exactly one point, and that point is where the convergence is slowest:
 near $x = 1$, the terms $x^n$ take a long time to become small, so for a given
 $\varepsilon$ the required $N$ grows without bound as $x \to 1$.
@@ -61,7 +61,7 @@ $N$ to work for *every* $x$ simultaneously, which rules out the slow spot.
 
 ### 7.1 Pointwise Convergence
 
-Let $(f_n)$ be a sequence of functions defined on a set $E \subseteq \mathbb{R}$.
+Let $(f_n)$ be a [sequence](/glossary/) of functions defined on a set $E \subseteq \mathbb{R}$.
 
 **Definition.** $(f_n)$ **converges pointwise** to $f$ on $E$ if for every $x \in E$ and every
 $\varepsilon > 0$ There exists $N \in \mathbb{N}$ (depending on both $x$ and $\varepsilon$) such that
@@ -104,7 +104,7 @@ all $n$ And $\sum_{n=1}^{\infty} M_n \lt \infty$ Then $\sum_{n=1}^{\infty} f_n$ 
 $E$.
 
 _Proof._ Let $S_n(x) = \sum_{k=1}^{n} f_k(x)$ and $T_n = \sum_{k=1}^{n} M_k$. Since $\sum M_k$
-converges, $(T_n)$ is a Cauchy sequence. Given $\varepsilon > 0$ There exists $N$ such that for
+converges, $(T_n)$ is a [Cauchy sequence](/glossary/). Given $\varepsilon > 0$ There exists $N$ such that for
 $m > n \geq N$:
 
 $$
@@ -172,7 +172,7 @@ Hypothesis is needed.
 1. $(f_n(c))$ converges for some $c \in [a, b]$
 2. $(f_n")$ converges uniformly on $[a, b]$
 
-Then $(f_n)$ converges uniformly to a differentiable function $f$ on $[a, b]$ And
+Then $(f_n)$ converges uniformly to a differentiable [function](/glossary/) $f$ on $[a, b]$ And
 $f'(x) = \lim_{n \to \infty} f_n'(x)$.
 
 _Proof._ Let $g = \lim f_n'$ (uniform limit). Define
@@ -197,12 +197,12 @@ when the limit exists, $R = \lim_{n \to \infty} |c_n/c_{n+1}|$.
 
 _Proof._ Apply the root test to $\sum |c_n (x-a)^n|$: $\limsup \sqrt[n]{|c_n|} |x-a| = |x-a|/R$
 (where $1/R = \limsup \sqrt[n]{|c_n|}$). The root test gives convergence when $|x-a|/R \lt 1$ And
-divergence when $|x-a|/R > 1$. $\blacksquare$
+[divergence](/glossary/) when $|x-a|/R > 1$. $\blacksquare$
 
 **Theorem 7.6.** A power series converges uniformly on every compact subset of its open disk of
 Convergence.
 
-**Theorem 7.6a (Differentiation and Integration of Power Series).** If
+**Theorem 7.6a ([Differentiation](/glossary/) and [Integration](/glossary/) of Power Series).** If
 $f(x) = \sum_{n=0}^{\infty} c_n (x-a)^n$ Has radius of convergence $R > 0$ Then:
 
 1. $f$ is differentiable on $(a - R, a + R)$ and $f'(x) = \sum_{n=1}^{\infty} n c_n (x - a)^{n-1}$
@@ -237,7 +237,7 @@ of $-\ln(1 - x)$ at $x = 1$.
 
 ### 7.8 Taylor Series Convergence
 
-The **Taylor series** of $f$ at $a$ is $\sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x - a)^n$.
+The **[Taylor series](/glossary/)** of $f$ at $a$ is $\sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}(x - a)^n$.
 
 **Definition.** A function $f$ is **analytic** at $a$ if its Taylor series at $a$ converges to
 $f(x)$ In some neighborhood of $a$.
@@ -398,7 +398,7 @@ When applying the ratio or root test, students find $R$ but assume the series co
 
 - **[Series](/3-real-analysis/series/)**: The Weierstrass M-test and convergence criteria for function series build directly on the numerical series tests from this chapter.
 - **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: Pointwise and uniform convergence are generalisations of the sequence convergence concepts from the first chapter.
-- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Taylor series convergence and analyticity connect real analysis to the partial derivative computations in multivariable calculus.
+- **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Taylor series convergence and analyticity connect real analysis to the [partial derivative](/glossary/) computations in multivariable calculus.
 - **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series are function series whose convergence properties are analysed using the uniform convergence theory developed here.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
@@ -406,7 +406,7 @@ When applying the ratio or root test, students find $R$ but assume the series co
 
 ## Intuition
 
-A sequence of functions converges pointwise if each point eventually stabilises, but this is too weak to preserve analytical properties, the limit of continuous functions can be discontinuous. Uniform convergence demands that all points stabilise simultaneously: given any tolerance, there is a single $N$ beyond which every point in the domain is within that tolerance. Think of it as the difference between each person eventually sitting down (pointwise) versus everyone sitting down at the same command (uniform). Power series are the paradigmatic example: within their radius of convergence, they converge uniformly on compact sets, which justifies term-by-term differentiation and integration.
+A sequence of functions converges pointwise if each point eventually stabilises, but this is too weak to preserve analytical properties, the limit of continuous functions can be discontinuous. Uniform convergence demands that all points stabilise simultaneously: given any tolerance, there is a single $N$ beyond which every point in the [domain](/glossary/) is within that tolerance. Think of it as the difference between each person eventually sitting down (pointwise) versus everyone sitting down at the same command (uniform). Power series are the paradigmatic example: within their radius of convergence, they converge uniformly on compact sets, which justifies term-by-term differentiation and integration.
 
 ## Related in this track
 

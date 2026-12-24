@@ -15,8 +15,8 @@ the proof's hypotheses; compact convex strategy spaces, nonempty convex values, 
 are exactly the assumptions whose failure defines the interesting research areas.
 
 - **[Nash Equilibrium](/4-game-theory/nash-equilibrium/)**; dominance and iterated
-  elimination (with the statewise argument for why strict dominance survives and weak dominance
-  does not), best responses, the mixed extension, the Cournot worked example, and the Nash
+  elimination (with the statewise argument for why [strict dominance](/glossary/) survives and weak dominance
+  does not), best responses, the [mixed extension](/glossary/), the Cournot worked example, and the Nash
   existence theorem proved via Kakutani.
 
 ## Prerequisites

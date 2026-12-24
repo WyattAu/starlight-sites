@@ -22,7 +22,7 @@ categories:
 
 ### TCP Connections
 
-The `net` package provides TCP support via `net.Dial` and `net.Listen`:
+The `net` [package](/glossary/) provides TCP support via `net.Dial` and `net.Listen`:
 
 ```go
 // Client
@@ -425,7 +425,7 @@ client := &http.Client{
 3. **Default transport in high-throughput servers.** The default `http.Transport` has conservative
    connection pool limits. Tune `MaxIdleConnsPerHost` for your workload.
 
-4. **Not propagating context.** Handler code that calls external services without context cannot be
+4. **Not propagating [context](/glossary/).** [Handler](/glossary/) code that calls external services without context cannot be
    cancelled on client disconnect. Always use `r.Context()`.
 
 5. **Insecure TLS in production.** `insecure.NewCredentials()` is for development only. Production
@@ -443,7 +443,7 @@ client := &http.Client{
 
 - `net.Dial` / `net.Listen` handle TCP; `net.DialUDP` handles UDP. Always set deadlines.
 - `http.Client` supports configurable timeouts, connection pooling, redirect policies, and TLS.
-- `http.ServeMux` provides longest-prefix routing; middleware chains wrap handlers.
+- `http.ServeMux` provides longest-prefix routing; [middleware](/glossary/) chains wrap handlers.
 - Graceful shutdown via `srv.Shutdown(ctx)` drains in-flight requests on signal.
 - `gorilla/websocket` handles upgrade, ping/pong keepalives, and message framing.
 - gRPC uses protocol buffers for schema and `grpc.Dial` / `grpc.NewServer` for implementation.
@@ -454,7 +454,7 @@ client := &http.Client{
 
 ## Intuition
 
-Networking in Go is built on the net package which provides low-level TCP and UDP primitives, and the net/http package which layers HTTP semantics on top. TCP connections are persistent bidirectional streams -- you always set timeouts to prevent goroutines from blocking forever on a dead connection. The HTTP server uses a multiplexer that routes requests to handlers based on URL patterns, and middleware wraps handlers in a chain to add cross-cutting behavior like logging or authentication. Context propagation lets you cancel in-flight work when a client disconnects. WebSockets upgrade a standard HTTP connection into a persistent bidirectional channel for real-time communication.
+Networking in Go is built on the net package which provides low-level TCP and UDP primitives, and the [net/http](/glossary/) package which layers HTTP semantics on top. TCP connections are persistent bidirectional streams -- you always set timeouts to prevent goroutines from blocking forever on a dead connection. The HTTP server uses a multiplexer that routes requests to handlers based on URL patterns, and middleware wraps handlers in a chain to add cross-cutting behavior like logging or authentication. Context propagation lets you cancel in-flight work when a client disconnects. WebSockets upgrade a standard HTTP connection into a persistent bidirectional [channel](/glossary/) for real-time communication.
 
 ## Cross-References
 

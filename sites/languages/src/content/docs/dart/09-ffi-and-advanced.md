@@ -21,7 +21,7 @@ categories:
 
 ## Null Safety Deep Dive
 
-Dart 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
+Dart 2.12 introduced sound [null safety](/glossary/). This is not a nullable annotation system bolted onto an
 Existing type system. It is a fundamental rewrite of the type hierarchy: `Null` is a subtype of
 every type, but only of nullable types. The compiler and runtime together guarantee that a
 non-nullable variable never holds `null` at runtime. This guarantee is **sound**, it holds across
@@ -323,7 +323,7 @@ example();            // compile error: missing required parameter
 **Definition.** `Never` is the bottom type of the Dart type system. No value has type `Never`. It is
 The return type of functions that never return normally (they always throw or loop forever).
 
-`Never` is a subtype of every type. This makes it useful for exhaustive analysis in pattern matching
+`Never` is a subtype of every type. This makes it useful for exhaustive analysis in [pattern matching](/glossary/)
 and control flow.
 
 ```dart
@@ -808,7 +808,7 @@ final dartResult = result.toDartString();
 :::
 
 :::caution
-Method allocates a new Dart `String` object, it does not take ownership of the C memory. If C
+Method allocates a new Dart `String` object, it does not take [ownership](/glossary/) of the C memory. If C
 Allocated the string, you must free it with C's deallocator, not Dart's `malloc.free`.
 
 ### Arrays
@@ -920,7 +920,7 @@ Strictly via message passing through ports.
 
 This is fundamentally different from threads in Java, C++, or Go. In those languages, threads share
 the same heap and require synchronization primitives (mutexes, semaphores, atomics) to prevent data
-Races. Dart's isolates eliminate data races by eliminating shared state.
+Races. Dart's isolates eliminate [data races](/glossary/) by eliminating shared state.
 
 ```
 Isolate A                    Isolate B
@@ -1811,7 +1811,7 @@ $\blacksquare$
 
 - [Dart Classes and Objects](https://java.wyattau.com/03-object-oriented/classes/) -- Null safety and type system features build on the class fundamentals covered in OOP.
 - [Dart Asynchronous Programming](https://dart.wyattau.com/05-async/async-and-futures/) -- Isolates and async patterns are both approaches to concurrent programming in Dart.
-- [Rust Ownership](/rust/02-ownership-borrowing/ownership/) -- Rust's ownership model provides memory safety without garbage collection, contrasting with Dart's approach.
+- [Rust Ownership](/rust/02-ownership-borrowing/ownership/) -- Rust's ownership model provides memory safety without [garbage collection](/glossary/), contrasting with Dart's approach.
 - [Java GraalVM](https://java.wyattau.com/graalvm-and-modern-jvm/) -- Both GraalVM native images and Dart FFI address native code interoperability.
 
 ## Related in this track

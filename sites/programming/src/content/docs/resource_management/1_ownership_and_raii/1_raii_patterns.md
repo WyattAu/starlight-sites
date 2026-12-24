@@ -22,13 +22,13 @@ categories:
 ## RAII Patterns
 
 RAII (Resource Acquisition Is Initialization) is the foundational C++ idiom that binds resource
-Lifetime to object lifetime. By acquiring resources in constructors and releasing them in
+Lifetime to [object](/glossary/) lifetime. By acquiring resources in constructors and releasing them in
 Destructors, RAII guarantees deterministic cleanup even when exceptions propagate through the call
-Stack.
+[Stack](/glossary/).
 
 ## 1.1 Formal Definition
 
-A class follows the RAII pattern when:
+A [class](/glossary/) follows the RAII pattern when:
 
 1. Its **constructor** acquires a resource (opens a file, locks a mutex, allocates memory).
 2. Its **destructor** releases that same resource (closes the file, unlocks the mutex, deallocates
@@ -37,13 +37,13 @@ A class follows the RAII pattern when:
    held; destruction always releases it.
 
 This binding of resource lifetime to object lifetime is the single most important idiom in C++. It
-is not a language feature, it is a convention that the language"s destructor semantics make natural
+is not a language feature, it is a convention that the language"s destructor [semantics](/glossary/) make natural
 and safe [N4950 §11.4.7].
 
 ## 1.2 Stack Unwinding Guarantee
 
-The critical property that makes RAII work is **stack unwinding**. When an exception propagates out
-of a scope, the C++ runtime calls the destructors of all automatic-storage-duration objects in that
+The critical property that makes RAII work is **stack unwinding**. When an [exception](/glossary/) propagates out
+of a [scope](/glossary/), the C++ [runtime](/glossary/) calls the destructors of all automatic-storage-duration objects in that
 Scope before transferring control to the handler [N4950 §8.4.4].
 
 ```cpp
@@ -160,7 +160,7 @@ void safe_multiple_locks(std::mutex& m1, std::mutex& m2) {
 
 ### `std::unique_ptr` and `std::shared_ptr`
 
-Smart pointers are RAII wrappers for heap memory [N4950 §20.11]:
+Smart pointers are RAII wrappers for [heap](/glossary/) memory [N4950 §20.11]:
 
 ```cpp
 #include <memory>
@@ -274,7 +274,7 @@ for move-only RAII types that wrap non-copyable OS resources [N4950 §11.4.7].
 ## 1.6 Database Connection Wrapper
 
 Database connections are another resource that benefits from RAII. A connection that is not
-Explicitly closed leaks server-side resources (file descriptors, transaction state, connection pool
+Explicitly closed leaks server-side resources (file descriptors, transaction [state](/glossary/), connection pool
 Slots):
 
 ```cpp
@@ -320,7 +320,7 @@ private:
 ```
 
 The destructor automatically rolls back uncommitted transactions and disconnects. Even if an
-Exception propagates out of the function that created the connection, the database is left in a
+Exception propagates out of the [function](/glossary/) that created the connection, the database is left in a
 Consistent state.
 
 ## 1.7 The ScopeGuard Idiom
@@ -468,11 +468,11 @@ The standard library provides RAII wrappers for most common resources:
 
 ## Intuition
 
-RAII is the idea that resource lifetime should be tied to object lifetime, like a library card that is automatically returned when you leave the building. The constructor acquires the resource (opens a file, locks a mutex) and the destructor releases it (closes the file, unlocks the mutex). Stack unwinding guarantees that destructors run even when exceptions fly, making cleanup deterministic. Without RAII, you must remember to release resources manually, which is error-prone -- like remembering to turn off every light when you leave a building. RAII lets the compiler handle cleanup automatically.
+RAII is the idea that resource lifetime should be tied to object lifetime, like a library card that is automatically returned when you leave the building. The constructor acquires the resource (opens a file, locks a mutex) and the destructor releases it (closes the file, unlocks the mutex). Stack unwinding guarantees that destructors run even when exceptions fly, making cleanup deterministic. Without RAII, you must remember to release resources manually, which is error-prone -- like remembering to turn off every light when you leave a building. RAII lets the [compiler](/glossary/) handle cleanup automatically.
 
 ## Intuition
 
-**RAII is like a hotel checkout system:** When you check in (acquire a resource), you get a key card. When you check out (go out of scope), you return the key card (release the resource). If you forget to return the key card, the hotel has a problem (resource leak). RAII ensures the key card is returned automatically, the destructor runs when the object goes out of scope, even if an exception is thrown. This is the C++ way: tie resource lifetime to object lifetime, and let the compiler manage cleanup.
+**RAII is like a hotel checkout system:** When you check in (acquire a resource), you get a key card. When you check out (go out of scope), you [return](/glossary/) the key card (release the resource). If you forget to return the key card, the hotel has a problem (resource leak). RAII ensures the key card is returned automatically, the destructor runs when the object goes out of scope, even if an exception is thrown. This is the C++ way: tie resource lifetime to object lifetime, and let the compiler manage cleanup.
 
 **Why it matters:** RAII is the most important C++ idiom. It eliminates resource leaks, exception safety issues, and manual cleanup code. Every resource, memory, files, locks, network connections, should be managed by an RAII wrapper. The standard library provides `unique_ptr`, `shared_ptr`, `lock_guard`, `fstream`and others, all RAII wrappers.
 
@@ -483,7 +483,7 @@ RAII is the idea that resource lifetime should be tied to object lifetime, like 
 **Forgetting to delete copy constructor and assignment operator.** RAII types that own a resource
 Must be non-copyable (or implement deep copy). If you allow copying, two objects will try to release
 the same resource, double-free or double-close. Always `= delete` the copy operations unless you
-have a deliberate deep-copy strategy:
+have a deliberate deep-copy [strategy](/glossary/):
 
 ```cpp
 class BadRAII {

@@ -27,7 +27,7 @@ categories:
 
 ### Enzymes
 
-**Enzymes** are biological catalysts that speed up biochemical reactions by lowering the activation
+**[Enzymes](/glossary/)** are biological catalysts that speed up biochemical reactions by lowering the activation
 Energy. They are globular proteins with a specific active site complementary in shape to the
 substrate.
 
@@ -215,7 +215,7 @@ $$
 
 ### Homeostasis
 
-**Homeostasis** is the maintenance of a constant internal environment despite changes in the
+**[Homeostasis](/glossary/)** is the maintenance of a constant internal environment despite changes in the
 External environment.
 
 **Key principles:**
@@ -238,7 +238,7 @@ External environment.
 - Vasoconstriction: Blood vessels near the skin constrict, reducing heat loss
 - Shivering: Muscle contractions generate heat
 - Piloerection: Fur stands up to trap air (insulation)
-- Brown fat metabolism: Non-shivering thermogenesis
+- Brown fat [metabolism](/glossary/): Non-shivering thermogenesis
 
 **The thermoregulatory centre** is in the hypothalamus. It receives input from thermoreceptors in
 The skin and in the hypothalamus itself.
@@ -366,7 +366,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
    glucose, showing the contribution from each stage.
 
 3. Explain how the structure of the mitochondrion is adapted for its function in aerobic
-   respiration.
+   [respiration](/glossary/).
 
 4. Describe the role of ADH in osmoregulation and explain what happens when a person drinks a large
    volume of water.
@@ -377,7 +377,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 6. Explain the principle of negative feedback using thermoregulation as an example.
 
 7. Draw and label a Lineweaver-Burk plot showing the effect of a competitive inhibitor on enzyme
-   kinetics.
+   [kinetics](/glossary/).
 
 8. Explain the role of the loop of Henle in producing concentrated urine in desert animals.
 
@@ -405,7 +405,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 17. Explain how the countercurrent multiplier in the loop of Henle creates a concentration gradient
     in the kidney medulla.
 
-18. Compare and contrast the light-dependent and light-independent reactions of photosynthesis.
+18. Compare and contrast the light-dependent and light-independent reactions of [photosynthesis](/glossary/).
 
 19. Describe the role of cytokines in the immune response and explain how they coordinate the
     activities of different immune cells.
@@ -518,7 +518,7 @@ sufficient ATP.
 
 ## Review: The Immune Response -- Vaccination
 
-**How vaccines work:**
+**How vaccines [work](/glossary/):**
 
 A vaccine introduces an antigen (or a weakened/inactivated pathogen) into the body without causing
 Disease. This triggers the primary immune response, producing memory B cells and memory T cells.

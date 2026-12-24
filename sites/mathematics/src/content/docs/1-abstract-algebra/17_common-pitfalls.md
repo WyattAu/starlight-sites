@@ -37,9 +37,9 @@ $(2, x)$ is not principal, But $\mathbb{Z}[x]$ is a UFD (since $\mathbb{Z}$ is a
 :::
 
 :::caution
-polynomial is a subgroup Of $S_n$ (acting on the roots), but it may be a proper subgroup. For
+[polynomial](/glossary/) is a subgroup Of $S_n$ (acting on the roots), but it may be a proper subgroup. For
 example, the Galois group of $x^3 - 2$ over $\mathbb{Q}$ is $S_3$ But the Galois group of
-$x^3 - 3x + 1$ over $\mathbb{Q}$ is $A_3 \cong \mathbb{Z}/3\mathbb{Z}$ (the discriminant is a
+$x^3 - 3x + 1$ over $\mathbb{Q}$ is $A_3 \cong \mathbb{Z}/3\mathbb{Z}$ (the [discriminant](/glossary/) is a
 square).
 :::
 
@@ -74,7 +74,7 @@ constants $c$ Or use Reduction modulo a prime.
 
 :::caution
 not just a prime ideal. For example, $(0)$ is prime in $\mathbb{Z}[x]$ but not maximal, so
-$\mathbb{Z}[x]$ is an integral Domain but not a field. Every maximal ideal is prime, but not
+$\mathbb{Z}[x]$ is an [integral](/glossary/) [Domain](/glossary/) but not a field. Every maximal ideal is prime, but not
 conversely.
 :::
 
@@ -97,8 +97,8 @@ under the group operation.
 :::
 
 :::caution
-The ring $\mathbb{Z}/6\mathbb{Z}$ viewed as a module over itself has basis ${1}$, but also
-${5}$ since $5$ is a unit. Uniqueness of basis holds only over division rings (vector spaces).
+The ring $\mathbb{Z}/6\mathbb{Z}$ viewed as a module over itself has [basis](/glossary/) ${1}$, but also
+${5}$ since $5$ is a unit. Uniqueness of basis holds only over division rings ([vector](/glossary/) spaces).
 :::
 
 :::caution

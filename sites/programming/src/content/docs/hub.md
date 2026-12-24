@@ -96,14 +96,14 @@ C++ topics are deeply interconnected. The following path reflects the dependenci
 Start here. These topics form the basis of every C++ program you will write.
 
 1. **Types**, data layout, pointers, references, and initialization
-2. **Resource Management**, ownership, RAII, and move semantics
+2. **Resource Management**, ownership, RAII, and move [semantics](/glossary/)
 
 ### Phase 2: Abstraction (Weeks 5–8)
 
 Learn to build abstractions that hide complexity and express intent.
 
-1. **Object-Oriented Programming**, class design, polymorphism, and vtables
-2. **Function Architecture**, overload resolution, lambdas, and error handling
+1. **[Object](/glossary/)-Oriented Programming**, [class](/glossary/) design, [polymorphism](/glossary/), and vtables
+2. **[Function](/glossary/) Architecture**, overload resolution, lambdas, and error handling
 
 ### Phase 3: Generic Programming (Weeks 9–12)
 
@@ -116,7 +116,7 @@ Write code that works across types while remaining type-safe.
 
 Master the topics that distinguish professional C++ developers.
 
-1. **Concurrency**, threads, atomics, coroutines, and the memory model
+1. **[Concurrency](/glossary/)**, threads, atomics, coroutines, and the memory model
 
 ### Dependency Diagram
 
@@ -177,11 +177,11 @@ C++ avoids garbage collection in favour of RAII (Resource Acquisition Is Initial
 - [Reference Collapsing](/resource_management/2_value_categories_and_move/reference_collapsing/), how references compose in templates
 - [Temporary Materialization](/resource_management/2_value_categories_and_move/temporary_materialization/), when temporaries become objects
 - [Move Constructors and RVO](/resource_management/2_value_categories_and_move/move_constructors_rvo/), transferring ownership without copies
-- [Return Value Optimisation](/resource_management/2_value_categories_and_move/return_value_optimization/), compiler elision of copies
+- [Return Value Optimisation](/resource_management/2_value_categories_and_move/return_value_optimization/), [compiler](/glossary/) elision of copies
 
 ### Why This Matters
 
-Memory management is the number one source of bugs in C++. RAII eliminates entire categories of resource leaks. Move semantics make zero-cost abstractions possible, you can return large objects from functions without copying them.
+Memory management is the number one source of bugs in C++. RAII eliminates entire categories of resource leaks. Move semantics make zero-cost abstractions possible, you can [return](/glossary/) large objects from functions without copying them.
 
 ### Key Patterns
 
@@ -203,7 +203,7 @@ std::vector<int> create_data() {
 
 ## Object-Oriented Programming
 
-C++ supports multiple inheritance, virtual dispatch, and RTTI, powerful features that are easy to misuse. This section covers class design, polymorphism, and the implementation details (vtables, dynamic_cast) that determine performance and correctness.
+C++ supports multiple [inheritance](/glossary/), virtual dispatch, and RTTI, powerful features that are easy to misuse. This section covers class design, polymorphism, and the implementation details (vtables, dynamic_cast) that determine performance and correctness.
 
 ### Class Design
 
@@ -219,7 +219,7 @@ C++ supports multiple inheritance, virtual dispatch, and RTTI, powerful features
 - [VTables](/object_oriented/2_runtime_polymorphism/vtables/), how virtual dispatch works under the hood
 - [Inheritance and Slicing](/object_oriented/2_runtime_polymorphism/inheritance_slicing/), the object slicing problem and how to avoid it
 - [Devirtualization](/object_oriented/2_runtime_polymorphism/devirtualization/), how compilers eliminate virtual call overhead
-- [RTTI and dynamic_cast](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/), runtime type identification and its costs
+- [RTTI and dynamic_cast](/object_oriented/2_runtime_polymorphism/rtti_dynamic_cast/), [runtime](/glossary/) type identification and its costs
 - [Deducing This and CRTP](/object_oriented/2_runtime_polymorphism/deducing_this_crtp/), C++23 deducing this and the Curiously Recurring Template Pattern
 
 ### Design Guidelines
@@ -230,8 +230,8 @@ C++ supports multiple inheritance, virtual dispatch, and RTTI, powerful features
 | ----------- | ------ | --------- |
 | Rule of Five | If you define any of destructor, copy/move constructor, or copy/move assignment, define all five | RAII classes with raw pointers |
 | Rule of Zero | If possible, let the compiler generate all special member functions | Use `std::string`, `std::vector` instead of raw arrays |
-| Prefer composition | Use inheritance only for "is-a" relationships | A `Dog` is-an `Animal`; a `Car` has-an `Engine` |
-| Avoid public data members | Encapsulate invariants | Use getters/setters or public interface |
+| Prefer [composition](/glossary/) | Use inheritance only for "is-a" relationships | A `Dog` is-an `Animal`; a `Car` has-an `Engine` |
+| Avoid public data members | Encapsulate invariants | Use getters/setters or public [interface](/glossary/) |
 
 </div>
 
@@ -259,7 +259,7 @@ Templates are C++'s mechanism for generic programming, writing code that works a
 ### Compile-Time Computation
 
 - [Parameter Packs](/templates_and_metaprogramming/3_compile_time_computation/parameter_packs/), variadic templates and pack expansion
-- [Fold Expressions](/templates_and_metaprogramming/3_compile_time_computation/fold_expressions/), C++17 fold expressions over parameter packs
+- [Fold Expressions](/templates_and_metaprogramming/3_compile_time_computation/fold_expressions/), C++17 fold expressions over [parameter](/glossary/) packs
 - [if constexpr](/templates_and_metaprogramming/3_compile_time_computation/if_constexpr/), compile-time branching
 - [Type Traits](/templates_and_metaprogramming/3_compile_time_computation/type_traits/), querying and transforming types at compile time
 
@@ -280,7 +280,7 @@ The C++ standard library provides containers, algorithms, iterators, and utiliti
 
 - [Iterator-Sentinel Pairs](/standard_library/2_algorithms_and_ranges/iterator_sentinel/), the modern iterator model
 - [Range Adaptors](/standard_library/2_algorithms_and_ranges/range_adaptors/), `views::filter`, `views::transform`and composition
-- [Projections](/standard_library/2_algorithms_and_ranges/projections/), C++23 projections for sorting and algorithms
+- [Projections](/standard_library/2_algorithms_and_ranges/projections/), C++23 projections for [sorting](/glossary/) and algorithms
 - [Range Materialization](/standard_library/2_algorithms_and_ranges/range_materialization/), `ranges::to` and range constructors
 - [Parallel Algorithms](/standard_library/2_algorithms_and_ranges/parallel_algorithms/), `std::execution::par` and GPU execution
 
@@ -307,7 +307,7 @@ C++ concurrency covers threads, synchronisation primitives, the memory model, at
 
 - [Threads and jthread](/concurrency/1_threading_and_synchronization/threads_jthread/), `std::thread` and C++20 `std::jthread`
 - [Data Races](/concurrency/1_threading_and_synchronization/data_races/), what they are, why they happen, and how to detect them
-- [Mutexes and Deadlocks](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/), `std::mutex`, `std::lock_guard`and deadlock prevention
+- [Mutexes and Deadlocks](/concurrency/1_threading_and_synchronization/mutexes_deadlocks/), `std::mutex`, `std::lock_guard`and [deadlock](/glossary/) prevention
 - [Condition Variables](/concurrency/1_threading_and_synchronization/condition_variables/), `std::condition_variable` and wait patterns
 - [Thread-Local Storage](/concurrency/1_threading_and_synchronization/thread_local_storage/), `thread_local` and its costs
 
@@ -317,7 +317,7 @@ C++ concurrency covers threads, synchronisation primitives, the memory model, at
 - [Cache Coherency](/concurrency/2_memory_model_and_atomics/cache_coherency/), how multi-core systems maintain consistency
 - [Atomic Operations](/concurrency/2_memory_model_and_atomics/atomic_operations/), `std::atomic` and atomic operations
 - [Memory Orderings](/concurrency/2_memory_model_and_atomics/memory_orderings/), `relaxed`, `acquire`, `release`, `seq_cst`
-- [CAS Loops](/concurrency/2_memory_model_and_atomics/cas_loops/), compare-and-swap patterns for lock-free programming
+- [CAS Loops](/concurrency/2_memory_model_and_atomics/cas_loops/), compare-and-swap patterns for [lock](/glossary/)-free programming
 
 ### Coroutines and Async I/O
 
@@ -337,7 +337,7 @@ Functions are the building blocks of C++ programs. This section covers overload 
 
 - [Overload Resolution](/function_architecture/1_function_mechanics/overload_resolution/), how the compiler selects the best function
 - [Calling Conventions](/function_architecture/1_function_mechanics/calling_conventions/), `__cdecl`, `__stdcall`and the impact on ABI
-- [Lambdas](/function_architecture/1_function_mechanics/lambdas/), closure types, capture lists, and generic lambdas
+- [Lambdas](/function_architecture/1_function_mechanics/lambdas/), [closure](/glossary/) types, capture lists, and generic lambdas
 - [Type Erasure](/function_architecture/1_function_mechanics/type_erasure/), `std::function`virtual dispatch, and the pattern
 - [C Interop](/function_architecture/1_function_mechanics/c_interop/), `extern "C"`ABI compatibility, and calling C from C++
 
@@ -345,7 +345,7 @@ Functions are the building blocks of C++ programs. This section covers overload 
 
 - [Exception ABI](/function_architecture/2_error_handling/exception_abi/), how exceptions propagate and their cost
 - [Exception Safety](/function_architecture/2_error_handling/exception_safety/), basic, strong, and no-throw guarantees
-- [noexcept](/function_architecture/2_error_handling/noexcept/), specifying and checking exception safety
+- [noexcept](/function_architecture/2_error_handling/noexcept/), specifying and checking [exception](/glossary/) safety
 - [std::optional and std::variant](/function_architecture/2_error_handling/optional_variant/), representing optional values and sum types
 - [std::expected](/function_architecture/2_error_handling/expected/), C++23 error handling without exceptions
 

@@ -44,7 +44,7 @@ print(f"Unique lengths: \{unique_lengths\}")
 # \{2, 3, 5\}
 ```
 
-**Key insight:** List comprehensions are concise and often faster than equivalent `for` loops. Dict and set comprehensions create dictionaries and sets with similar syntax.
+**Key insight:** [List](/glossary/) comprehensions are concise and often faster than equivalent `for` loops. Dict and set comprehensions create dictionaries and sets with similar syntax.
 
 ---
 
@@ -92,7 +92,7 @@ Expensive: \{'apple': 1.5, 'cherry': 2.0, 'date': 3.0\}
 Name: Bob
 ```
 
-**Key insight:** Use `dict.get()` for safe access with defaults. The `|` operator (Python 3.9+) merges dictionaries. Dictionary comprehensions filter and transform efficiently.
+**Key insight:** Use `dict.get()` for safe access with defaults. The `|` operator (Python 3.9+) merges dictionaries. [Dictionary](/glossary/) comprehensions filter and transform efficiently.
 
 ---
 
@@ -142,7 +142,7 @@ By grade (alt): [('Charlie', 95), ('Alice', 90), ('Bob', 80)]
 Product (alt): 120
 ```
 
-**Key insight:** `map, filter`and `reduce` are functional programming tools. For simple operations, list comprehensions are often more readable. Use `operator` module for named operations.
+**Key insight:** `map, filter`and `reduce` are functional programming tools. For simple operations, list comprehensions are often more readable. Use `operator` [module](/glossary/) for named operations.
 
 ---
 
@@ -194,7 +194,7 @@ Hex: 2a
 Hello, Bob! You are 25 years old.
 ```
 
-**Key insight:** f-strings (Python 3.6+) are the preferred way to format strings. They support expressions, format specs, and are faster than `.format()` or `%` formatting.
+**Key insight:** [f-strings](/glossary/) (Python 3.6+) are the preferred way to format strings. They support expressions, format specs, and are faster than `.format()` or `%` formatting.
 
 ---
 
@@ -233,7 +233,7 @@ B. \<class 'set'\>
 C. \<class 'tuple'\>
 D. \<class 'dict'\>
 
-**Answer: C**, `(1, 2, 3)` with parentheses and commas is a tuple, not a list or set.
+**Answer: C**, `(1, 2, 3)` with parentheses and commas is a [tuple](/glossary/), not a list or set.
 
 <PracticeProblem client:only="solid-js" question={"What does `(yield from x for x in range(3))` do?"} options={['Returns a generator that yields 0, 1, 2','Returns [0, 1, 2]','Raises SyntaxError','Yields a single generator object']} correctAnswer={0} explanation={"This is a generator expression. It returns a generator object that yields 0, 1, 2 when iterated."} difficulty="hard"  />
 
@@ -241,7 +241,7 @@ D. \<class 'dict'\>
 
 **Interactive Python coding builds muscle memory:** Writing code, running it, and seeing results immediately is the fastest way to learn programming. Interactive environments (REPL, Jupyter notebooks) accelerate this feedback loop.
 
-**Why it matters:** Interactive coding develops intuition about how Python behaves, what each function returns, how data structures work, and where errors occur.
+**Why it matters:** Interactive coding develops intuition about how Python behaves, what each [function](/glossary/) returns, how data structures work, and where errors occur.
 
 **The key insight:** Python's interactive mode is ideal for experimenting with new libraries, debugging small functions, and exploring data.
 
@@ -249,7 +249,7 @@ D. \<class 'dict'\>
 
 **Confusing mutable and immutable defaults:** Defining `def f(x=[])` creates a shared mutable default. The list persists between calls. Use `def f(x=None): x = x or []` instead. This is Pythons most notorious gotcha.
 
-**Using `is` for value comparison:** `is` checks identity (same object in memory), not equality. `a is b` may be False even if `a == b` is True. Use `==` for value comparison. Reserve `is` for checking None, True, False, or singletons.
+**Using `is` for value comparison:** `is` checks identity (same [object](/glossary/) in memory), not equality. `a is b` may be False even if `a == b` is True. Use `==` for value comparison. Reserve `is` for checking [None](/glossary/), True, False, or singletons.
 
 **Forgetting that Python uses 0-based indexing:** Lists, strings, and arrays are indexed from 0. `s[0]` is the first character. Using 1-based indexing from other languages causes off-by-one errors, especially in slicing.
 

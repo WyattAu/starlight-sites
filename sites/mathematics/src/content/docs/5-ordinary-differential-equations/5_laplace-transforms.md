@@ -35,14 +35,14 @@ $|f(t)| \leq Me^{at}$ for some $M, a > 0$.
 **Theorem 5.2 (First Shifting).** $\mathcal{L}\{e^{at}f(t)\} = F(s - a)$.
 
 **Theorem 5.3 (Second Shifting).** $\mathcal{L}{u_c(t)f(t - c)} = e^{-cs}F(s)$ Where $u_c(t)$ is
-The unit step function.
+The unit step [function](/glossary/).
 
-**Theorem 5.4 (Derivative).** $\mathcal{L}{f"(t)} = sF(s) - f(0)$.
+**Theorem 5.4 ([Derivative](/glossary/)).** $\mathcal{L}{f"(t)} = sF(s) - f(0)$.
 
 **Theorem 5.5 (n-th Derivative).**
 $\mathcal{L}\{f^{(n)}(t)\} = s^n F(s) - s^{n-1}f(0) - \cdots - f^{(n-1)}(0)$.
 
-**Theorem 5.6 (Integration).**
+**Theorem 5.6 ([Integration](/glossary/)).**
 $\mathcal{L}\left{\int_0^t f(\tau)\, d\tau\right} = \frac{F(s)}{s}$.
 
 **Theorem 5.7 (Convolution).** $\mathcal{L}{f * g} = F(s)G(s)$ Where
@@ -307,20 +307,20 @@ the step.
 
 The Laplace transform converts differential equations into algebraic equations. Instead of solving
 a second-order ODE (which requires finding homogeneous and particular solutions, applying initial
-conditions, etc.), you transform the ODE into a polynomial equation for $Y(s)$, solve for $Y(s)$,
+conditions, etc.), you transform the ODE into a [polynomial](/glossary/) equation for $Y(s)$, solve for $Y(s)$,
 and then invert.
 
 **The key insight:** The derivative property $\mathcal{L}{f'(t)} = sF(s) - f(0)$ converts
-differentiation into multiplication by $s$. This means a differential equation like
+[differentiation](/glossary/) into multiplication by $s$. This means a [differential equation](/glossary/) like
 $y'' + 3y' + 2y = e^t$ becomes $(s^2 + 3s + 2)Y(s) = \frac{1}{s-1} + \text{initial condition
 terms}$, which is just algebra.
 
 **Why the convolution theorem matters:** The convolution $(f * g)(t) = \int_0^t f(\tau)g(t - \tau)\,d\tau$
 is hard to compute directly. But $\mathcal{L}{f * g} = F(s)G(s)$ means that convolution in the
-time domain becomes multiplication in the frequency domain. This is the same principle behind
+time [domain](/glossary/) becomes multiplication in the frequency domain. This is the same principle behind
 Fourier transforms and signal processing.
 
-**Physical interpretation:** The Laplace variable $s$ can be interpreted as a complex frequency.
+**Physical interpretation:** The Laplace [variable](/glossary/) $s$ can be interpreted as a complex frequency.
 $F(s)$ decomposes the signal $f(t)$ into exponential components $e^{st}$. The poles of $F(s)$
 (values of $s$ where $F(s)$ blows up) determine the natural modes of the system, while the zeros
 determine the frequencies that are suppressed.
@@ -380,7 +380,7 @@ The Laplace transform is particularly powerful for several reasons. It handles d
 ### 5.18 Proof Sketch: Picard Iteration
 
 The Picard-Lindelöf theorem can be proved constructively via **Picard iteration**. For the IVP
-$y' = f(x, y)$, $y(x_0) = y_0$ Define the sequence
+$y' = f(x, y)$, $y(x_0) = y_0$ Define the [sequence](/glossary/)
 
 $$
 \phi_0(x) = y_0, \quad \phi_{n+1}(x) = y_0 + \int_{x_0}^x f(t, \phi_n(t))\, dt
@@ -388,8 +388,8 @@ $$
 
 If $f$ and $\partial f/\partial y$ are continuous, one shows by induction that $(\phi_n)$ is
 uniformly Cauchy on some interval $[x_0 - h, x_0 + h]$ Hence converges uniformly to a function
-$\phi$. Passing to the limit in the integral equation shows $\phi$ satisfies the ODE. Uniqueness
-follows From the **Gronwall inequality** applied to the difference of two solutions.
+$\phi$. Passing to the [limit](/glossary/) in the [integral](/glossary/) equation shows $\phi$ satisfies the ODE. Uniqueness
+follows From the **Gronwall [inequality](/glossary/)** applied to the difference of two solutions.
 
 ## Cross-References
 

@@ -118,7 +118,7 @@ When one equation is linear and the other is quadratic (or of higher degree), we
 3. Solve the resulting quadratic.
 4. Back-substitute to find both variables.
 
-The discriminant of the resulting quadratic determines the number of intersection points.
+The [discriminant](/glossary/) of the resulting quadratic determines the number of intersection points.
 
 <details>
 <summary>Example</summary>
@@ -1043,7 +1043,7 @@ building a personal test matrix.
 3. Rounding too early in multi-step calculations. Carry full precision through and round only the
    final answer.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 ## Cross-References

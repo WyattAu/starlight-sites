@@ -13,7 +13,7 @@ tags:
 
 ### Speed Limit Signs
 
-- **Speed Limit**: Maximum speed allowed
+- **[Speed Limit](/glossary/)**: Maximum speed allowed
 - **Minimum Speed**: Minimum speed required
 - **End of Restriction**: End of speed limit zone
 
@@ -37,7 +37,7 @@ tags:
 
 - **Sharp Bend**: Road curves sharply
 - **Narrow Road**: Road becomes narrow
-- **Dual Carriageway Ends**: Dual carriageway ends
+- **[Dual Carriageway](/glossary/) Ends**: Dual carriageway ends
 - **Level Crossing**: Railway crossing ahead
 
 ### Hazards
@@ -45,7 +45,7 @@ tags:
 - **Slippery Road**: Road surface may be slippery
 - **Road Works**: Construction ahead
 - **Traffic Lights**: Traffic signals ahead
-- **Pedestrian Crossing**: Crossing ahead
+- **[Pedestrian](/glossary/) Crossing**: Crossing ahead
 
 ## Information Signs
 

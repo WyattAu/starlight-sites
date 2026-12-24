@@ -17,7 +17,7 @@ description: "The minimum energy dissipation per irreversible bit operation depe
 }
 </script>
 
-**History.** The founding paradox is Maxwell's 1867 demon; the founding quantitative claim is Leo Szilard's 1929 one-molecule engine, which tied one bit of information to one $k_B T \ln 2$ of work, thirty-two years before anyone priced the bit itself. Rolf Landauer's 1961 IBM paper did that: erasure costs at least $k_B T \ln 2$, and the cost sits at erasure, not measurement. Charles Bennett's 1982 analysis completed the demon's exorcism by showing that computation can be made logically reversible, so it is the demon's memory reset, not its measurements, that restores the second law.
+**History.** The founding paradox is Maxwell's 1867 demon; the founding quantitative claim is Leo Szilard's 1929 one-molecule engine, which tied one bit of information to one $k_B T \ln 2$ of [work](/glossary/), thirty-two years before anyone priced the bit itself. Rolf Landauer's 1961 IBM paper did that: erasure costs at least $k_B T \ln 2$, and the cost sits at erasure, not measurement. Charles Bennett's 1982 analysis completed the demon's exorcism by showing that computation can be made logically reversible, so it is the demon's memory reset, not its measurements, that restores the second law.
 
 ### 20.1 Landauer Bound in Practice
 
@@ -40,7 +40,7 @@ erases information. Such a computer dissipates energy only during the initialisa
 during optional output, not during computation.
 
 A logically reversible computation can be embedded in a thermodynamically reversible process by
-driving the system slowly enough that it remains near equilibrium at all times. The energy cost is
+driving the system slowly enough that it remains near [equilibrium](/glossary/) at all times. The energy cost is
 then:
 
 $$
@@ -55,13 +55,13 @@ restore the input tape.
 
 ### 20.3 Information-Theoretic Formulation
 
-The Shannon entropy of a probability distribution ${p_i}$ over microstates is:
+The Shannon [entropy](/glossary/) of a probability distribution ${p_i}$ over microstates is:
 
 $$
 H = -\sum_i p_i \log_2 p_i
 $$
 
-Landauer's principle states that erasing one bit of information dissipates at least $k_B T \ln 2$ of heat. This follows from the second law: the entropy decrease of the information-bearing degrees of freedom must be compensated by an entropy increase in the environment.
+Landauer's principle states that erasing one bit of information dissipates at least $k_B T \ln 2$ of [heat](/glossary/). This follows from the second law: the entropy decrease of the information-bearing degrees of freedom must be compensated by an entropy increase in the environment.
 
 **Ponder (attempt the asymmetry).** Why must erasing one bit cost $k_B T \ln 2$ while writing or copying can be free? Attempt the argument from entropy bookkeeping: an erasure maps two states onto one. What happened to the phase-space volume, and what must the bath absorb?
 
@@ -167,7 +167,7 @@ The Landauer limit is $\ln 2 \approx 0.693\,k_B T$. The flip-flop operates $\sim
 
 ### Additional Worked Example: Erasing a Register
 
-**Problem.** A 64-bit register is initialised to a random value. How much heat must be dissipated to erase it (reset to all zeros) at $T = 300$ K? Compare with the energy to charge a typical DRAM capacitor ($\sim 4$ fJ per bit).
+**Problem.** A 64-bit register is initialised to a random value. How much heat must be dissipated to erase it (reset to all zeros) at $T = 300$ K? Compare with the energy to charge a typical DRAM [capacitor](/glossary/) ($\sim 4$ fJ per bit).
 
 **Solution.** Erasing 64 bits requires at minimum $64 \, k_B T \ln 2$:
 

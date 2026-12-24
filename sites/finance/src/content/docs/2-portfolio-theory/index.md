@@ -10,27 +10,27 @@ description: "Mean-variance optimisation solved by Lagrangian, two-fund separati
 </script>
 
 Portfolio theory turns "diversify" from advice into arithmetic: with correlated returns, portfolio
-variance is a quadratic form, and its minimisation has a closed form. The track proves the
-two-fund separation theorem and derives the CAPM from it.
+[variance](/glossary/) is a quadratic form, and its minimisation has a closed form. The track proves the
+[two-fund separation](/glossary/) theorem and derives the CAPM from it.
 
 - **Mean--variance optimisation**; the frontier derived by Lagrangian; why the minimum-variance
   combination of two risky assets has the closed form it has.
-- **Two-fund separation and the CAPM**; with a risk-free asset, every investor holds a mix of
-  the risk-free asset and one tangency portfolio; market clearing makes the tangency portfolio
-  the market portfolio; the CAPM falls out.
+- **Two-fund separation and the CAPM**; with a [risk-free asset](/glossary/), every investor holds a mix of
+  the risk-free asset and one [tangency portfolio](/glossary/); market clearing makes the tangency portfolio
+  the [market portfolio](/glossary/); the CAPM falls out.
 
 Opening pages landing next in this track.
 
 ## Prerequisites
 
-Expectation, variance, covariance, and the Lagrangian method. The mathematics site's probability
+Expectation, variance, [covariance](/glossary/), and the Lagrangian method. The mathematics site's probability
 and multivariable-calculus tracks cover both.
 
 ## What the track is for
 
 The mean--variance machinery is usually taught as calculation. Here it is taught as an optimisation
 problem whose Lagrangian has a closed form; and whose solution's structure (two funds, market
-clearing, beta) is read off the algebra rather than asserted. The CAPM's testability, and its
+clearing, [beta](/glossary/)) is read off the algebra rather than asserted. The CAPM's testability, and its
 well-known empirical failures, are econometrics questions; the derivation here is what the tests
 are testing.
 

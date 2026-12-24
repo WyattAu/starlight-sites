@@ -21,7 +21,7 @@ categories:
 
 ## What Is Haskell?
 
-Haskell is a **purely functional, statically typed, lazily evaluated** programming language. It was
+[Haskell](/glossary/) is a **purely functional, statically typed, lazily evaluated** programming language. It was
 designed by a committee of researchers in the late 1980s to serve as a common language for research
 in functional programming, and has evolved into a practical language used in industry for systems
 that demand correctness, concurrency, and abstraction.
@@ -34,7 +34,7 @@ outputs and have no side effects.
 Key characteristics of Haskell:
 
 - **Purely functional**: No mutable variables, no side effects within function bodies
-- **Statically typed**: Types are checked at compile time with powerful type inference
+- **Statically typed**: Types are checked at compile time with powerful [type inference](/glossary/)
 - **Lazily evaluated**: Expressions are evaluated only when their results are needed
 - **Type inference**: The compiler deduces most types automatically via the Hindley-Milner algorithm
 - **Strongly typed**: No implicit conversions; type safety is enforced at compile time
@@ -50,7 +50,7 @@ than a dozen such languages at the time, including Miranda, Lazy ML, Orwell, and
 aimed to create a single, open standard that could serve as a basis for research and education.
 
 The resulting language was named after Haskell Curry, the mathematician who made foundational
-contributions to mathematical logic and combinatory logic (and the inspiration behind "currying").
+contributions to mathematical logic and combinatory logic (and the inspiration behind "[currying](/glossary/)").
 The first version of the Haskell report was published in 1990.
 
 ### Haskell 98 (1998)
@@ -58,9 +58,9 @@ The first version of the Haskell report was published in 1990.
 Haskell 98 was the first standardized version of the language. It defined a stable, minimal set of
 features intended for teaching and as a base for future extensions. Key features of Haskell 98:
 
-- Standard libraries including Prelude, List, Char, IO, and Monad
+- Standard libraries including Prelude, [List](/glossary/), Char, IO, and [Monad](/glossary/)
 - Type classes with no extensions
-- Standard derivation for Eq, Ord, Enum, Bounded, Show, Read
+- Standard derivation for Eq, Ord, Enum, Bounded, [Show](/glossary/), [Read](/glossary/)
 - No multi-parameter type classes
 - No functional dependencies
 - No rank-N types
@@ -75,8 +75,8 @@ extensions that had become de facto standards. Key additions:
 
 - **Foreign Function Interface (FFI)**: Standardized way to call C functions
 - **Hierarchical module names**: Support for dotted module names like `Data.List`
-- **Pattern guards**: Guards that use pattern matching
-- **No C guards**: Removal of the C-specific guard extension
+- **Pattern guards**: Guards that use [pattern matching](/glossary/)
+- **No C guards**: Removal of the C-specific [guard](/glossary/) extension
 - **Generalized algebraic data type syntax improvements**: Minor syntactic cleanups
 
 ### Modern Haskell (GHC Extensions)
@@ -86,20 +86,20 @@ language"s evolution through extensions that are enabled via pragmas. Key GHC ex
 
 - **GADTs** (Generalized Algebraic Data Types): More expressive data type definitions
 - **TypeFamilies**: Type-level functions for advanced abstraction
-- **DataKinds**: Promoting data types to the kind level
+- **DataKinds**: Promoting data types to the [kind](/glossary/) level
 - **RankNTypes**: Polymorphic function arguments and results
 - **TemplateHaskell**: Metaprogramming via compile-time code generation
 - **OverloadedStrings**: Automatic conversion of string literals
-- **ViewPatterns**: Pattern matching with arbitrary view functions
+- **ViewPatterns**: Pattern matching with [arbitrary](/glossary/) view functions
 
 ## Pure Functional Programming
 
 ### What Does "Pure" Mean?
 
-A **pure function** has two essential properties:
+A **[pure function](/glossary/)** has two essential properties:
 
 1. **Referential transparency**: The result of a function depends only on its arguments. The
-   expression `f(x)` can always be replaced by its result without changing the program's behavior.
+   [expression](/glossary/) `f(x)` can always be replaced by its result without changing the program's behavior.
 2. **No side effects**: The function does not modify any external state, perform I/O, or interact
    with the outside world.
 
@@ -143,7 +143,7 @@ square 5 + square 5
 
 Haskell does not forbid side effects; it **separates** them from pure code. Side effects are
 represented as values in the `IO` monad, making them explicit in the type system. This means you can
-always tell from a function's type signature whether it performs I/O.
+always tell from a function's [type signature](/glossary/) whether it performs I/O.
 
 ```haskell
 -- Pure: no IO in the type
@@ -168,7 +168,7 @@ codebases.
 ### How Lazy Evaluation Works
 
 In Haskell, expressions are **not evaluated until their results are needed**. This is also called
-**call-by-need** evaluation or non-strict evaluation. Compare with strict (eager) evaluation used by
+**call-by-need** evaluation or non-[strict evaluation](/glossary/). Compare with strict (eager) evaluation used by
 most languages:
 
 ```haskell
@@ -181,8 +181,8 @@ if True then expensiveComputationA else expensiveComputationB
 ### Thunks and WHNF
 
 A **thunk** is a deferred computation -- an unevaluated expression waiting to be needed. When a
-thunk is demanded, it is evaluated to **Weak Head Normal Form (WHNF)**, which means the outermost
-constructor or function application is resolved.
+thunk is demanded, it is evaluated to **Weak [Head](/glossary/) Normal Form (WHNF)**, which means the outermost
+constructor or [function application](/glossary/) is resolved.
 
 ```haskell
 -- This creates a thunk for [1..1000000]
@@ -202,7 +202,7 @@ let total = sum xs
 
 ### Benefits of Laziness
 
-**Working with infinite data structures**: Lazy evaluation allows you to define and work with
+**Working with infinite data structures**: [Lazy evaluation](/glossary/) allows you to define and work with
 infinite lists logically:
 
 ```haskell
@@ -683,7 +683,7 @@ Commonly used extensions:
 - **RecordWildCards**: `let { name = n; age = a } in Person {..}`
 - **LambdaCase**: `\case` instead of `\x -> case x of`
 - **TupleSections**: `(1,)` is equivalent to `\y -> (1, y)`
-- **DerivingStrategies**: Fine-grained control over deriving
+- **DerivingStrategies**: Fine-grained control over [deriving](/glossary/)
 - **StrictData**: All fields in data types are strict by default
 
 Each extension addresses a specific limitation of Haskell 2010. Together, they form the "Modern
@@ -712,12 +712,12 @@ Pure functions in Haskell are like mathematical equations. The expression 2 + 3 
 ## Cross-References
 
 - [Types and Functions](/01-basics/1_types-and-functions/) - Foundational type system and pure function concepts that underpin Haskell's design
-- [Type Classes](/03-type-classes/1_type-classes/) - How Haskell achieves polymorphism through type class constraints
+- [Type Classes](/03-type-classes/1_type-classes/) - How Haskell achieves polymorphism through [type class](/glossary/) constraints
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - The abstraction hierarchy that structures side effects in pure functional code
 
 ## Common Mistakes
 
 - **Assuming Haskell is too difficult to learn productively:** Haskell has a learning curve, but basics like functions, pattern matching, and algebraic data types are straightforward. Start with simple programs and add concepts incrementally rather than trying to learn everything at once.
-- **Writing imperative-style code in Haskell:** Translating loops and mutable variables from other languages produces verbose, non-idiomatic Haskell. Think in terms of recursion, higher-order functions (`map`, `filter`, `fold`), and list comprehensions instead.
+- **Writing imperative-style code in Haskell:** Translating loops and mutable variables from other languages produces verbose, non-idiomatic Haskell. Think in terms of [recursion](/glossary/), higher-order functions (`map`, `filter`, `fold`), and list comprehensions instead.
 - **Ignoring compiler warnings:** GHC warnings often indicate real bugs or non-idiomatic code. Treat warnings as errors during development, they catch problems that type checking alone cannot.
 - **Using `head` and `tail` on empty lists:** These functions throw runtime exceptions on empty lists. Use pattern matching (`case xs of [] -> ...; y:ys -> ...`) or safe alternatives like `Data.List.headMay` to handle empty lists gracefully.

@@ -19,17 +19,17 @@ categories:
 }
 </script>
 
-The distinction between **Compiler Caching** (Module 2.4) and **Binary Package Caching** is
+The distinction between **[Compiler](/glossary/) Caching** (Module 2.4) and **Binary Package Caching** is
 Critical.
 
 - **Compiler Caching (ccache/sccache):** Accelerates the compilation of _your_ source code by
-  hashing translation units. It operates at the object file (`.o`) level.
+  hashing translation units. It operates at the [object](/glossary/) file (`.o`) level.
 - **Binary Package Caching (vcpkg/Conan):** Accelerates the acquisition of _dependencies_ by storing
   pre-compiled libraries. It operates at the package level (`.lib`, `.dll`Headers).
 
 Without binary caching, a Clean Build of a project involving heavy dependencies (e.g., Qt, LLVM,
 Boost, Folly) entails compiling millions of lines of C++ code, often taking hours. With binary
-Caching, this process becomes an I/O-bound download operation, taking seconds.
+Caching, this [process](/glossary/) becomes an I/O-bound download operation, taking seconds.
 
 ## The Artifact Registry Architecture
 
@@ -40,11 +40,11 @@ Eliminating redundant compilation.
 ### Industry Standard Registries
 
 1. **JFrog Artifactory:** The dominant solution in C++. It supports generic storage, Conan
-   repositories, and NuGet feeds (used by vcpkg). It offers distinct repository types:
+   repositories, and NuGet feeds (used by vcpkg). It offers distinct [repository](/glossary/) types:
 
 - **Local:** Artifacts built internally.
 - **Remote:** Proxies to public registries (ConanCenter) with caching.
-- **Virtual:** An aggregation of Local and Remote for a single access point.
+- **Virtual:** An [aggregation](/glossary/) of Local and Remote for a single access point.
 
 1. **Sonatype Nexus:** A strong alternative supporting similar repository formats (Conan, Raw,
    NuGet).
@@ -63,7 +63,7 @@ Directly into the project.
 ### Configuration (`VCPKG_BINARY_SOURCES`)
 
 Vcpkg does not use a config file for caching; it relies on the `VCPKG_BINARY_SOURCES` environment
-Variable. This follows the **Provider Model**.
+[Variable](/glossary/). This follows the **Provider Model**.
 
 #### Scenario A: Local Filesystem Cache (Developer Machine)
 
@@ -173,7 +173,7 @@ This topology ensures that a developer changing `main.cpp` never waits for `Qt6`
 
 ### Immutability
 
-Artifacts in the registry should be **Immutable**. Once version `1.0.0` of a package is uploaded
+Artifacts in the registry should be **[Immutable](/glossary/)**. Once version `1.0.0` of a package is uploaded
 with a specific hash, it should never be overwritten. If the build configuration changes (e.g.,
 Enabling SSL support), the Package ID changes, creating a _new_ binary artifact rather than
 Overwriting the old one.
@@ -183,7 +183,7 @@ Overwriting the old one.
 The "Producer" CI job should sign the artifacts. Consumers should verify signatures to ensure that
 the binary was built by a trusted CI agent and not injected by a compromised developer machine.
 
-- **Conan:** Supports lockfiles (`conan.lock`) to strictly enforce dependency graph reproducibility.
+- **Conan:** Supports lockfiles (`conan.lock`) to strictly enforce dependency [graph](/glossary/) reproducibility.
 - **vcpkg:** Relies on Git SHAs in the registry baseline for provenance.
 
 ## Compiler Caching: ccache and sccache
@@ -207,7 +207,7 @@ The hash is computed from:
 3. **Compiler flags** (e.g., `-std=c++23 -O2 -DNDEBUG`).
 4. **Include file contents** (all `#include`D headers, recursively).
 5. **Preprocessor defines** (both from flags and `#define` directives in included headers).
-6. **Command-line arguments** (output file name, etc.).
+6. **[Command](/glossary/)-line arguments** (output file name, etc.).
 
 If any of these inputs change, the cache misses and the compiler runs normally.
 
@@ -315,12 +315,12 @@ cmake -S . -B build \
 
 - ccache works transparently with GCC.
 - GCC's `-fprofile-generate` / `-fprofile-use` (PGO) is **not** cacheable by ccache because the
-  output depends on runtime profile data, not just source inputs.
+  output depends on [runtime](/glossary/) profile data, not just source inputs.
 
 #### Clang
 
 - ccache and sccache both work with Clang.
-- Clang's modules (`-fmodules`) can cause cache misses because the module cache is a side effect not
+- Clang's modules (`-fmodules`) can cause cache misses because the module cache is a [side effect](/glossary/) not
   captured in the hash key. Use `-fno-implicit-module-maps` if caching is critical.
 
 #### MSVC
@@ -354,7 +354,7 @@ Happen due to:
 - **Disk filesystem errors:** Check with `fsck` or use `ccache -c` to clear the cache.
 - **Concurrent writes:** Multiple build agents writing to the same cache backend. Use
   `SCCACHE_START_SERVER=1` to serialize access.
-- **Storage backend inconsistencies:** S3 eventual consistency can rarely return stale data. Sccache
+- **Storage backend inconsistencies:** S3 eventual consistency can rarely [return](/glossary/) stale data. Sccache
   adds content verification hashes to mitigate this.
 
 ```bash

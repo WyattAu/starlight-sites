@@ -22,10 +22,10 @@ categories:
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Mathematics** syllabus (NCERT). It is structured by
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Mathematics** syllabus (NCERT). It is structured by
 topic with definitions, key results, worked examples, and exam-focused advice.
 
-The CBSE Class 12 board exam carries **80 marks** (theory) + **20 marks** (internal assessment). The
+The CBSE [Class 12](/glossary/) board exam carries **80 marks** (theory) + **20 marks** ([internal assessment](/glossary/)). The
 paper consists of objective questions (MCQs), short-answer questions (2-3 marks), and long-answer
 questions (5-6 marks).
 
@@ -568,7 +568,7 @@ $$
 
 1. **Show all working.** CBSE awards method marks even if the final answer is wrong. Never skip steps.
 2. **Manage time carefully.** The paper is 3 hours; spend roughly 1 minute per mark. Attempt all questions.
-3. **Memorise the NCERT formulas.** Most exam questions are directly based on NCERT textbook derivations and formulas.
+3. **Memorise the NCERT formulas.** Most exam questions are directly based on [NCERT textbook](/glossary/) derivations and formulas.
 4. **Draw clean diagrams.** In coordinate geometry and trigonometry, a well-labelled diagram often earns partial marks.
 5. **Check the domain of inverse trigonometric functions.** Marks are frequently lost by giving values outside the principal range.
 6. **Use step-marking strategy.** For 6-mark questions, write each step on a new line. Examiners look for specific intermediate results.

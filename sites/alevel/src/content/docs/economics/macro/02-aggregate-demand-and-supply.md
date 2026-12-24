@@ -37,7 +37,7 @@ $$
 | --------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------- |
 | **C** (Consumption)         | Household spending on goods and services        | Disposable income, interest rates, wealth, confidence, expectations             |
 | **I** (Investment)          | Spending on capital goods by firms              | Interest rates, business confidence, technology, expected demand, corporate tax |
-| **G** (Government spending) | Government expenditure on goods and services    | Fiscal policy, political priorities                                             |
+| **G** (Government spending) | Government expenditure on goods and services    | [Fiscal policy](/glossary/), political priorities                                             |
 | **X** (Exports)             | Spending by foreigners on domestic goods        | Foreign income, exchange rate, trade policies                                   |
 | **M** (Imports)             | Spending by domestic residents on foreign goods | Domestic income, exchange rate, tastes                                          |
 
@@ -223,7 +223,7 @@ LRAS shifts right when productivity, capital, or labour grow.
 | Technological progress                          | SRAS shifts right |
 | Productivity increase                           | SRAS shifts right |
 | Exchange rate depreciation (imported inflation) | SRAS shifts left  |
-| Supply-side policy (education, deregulation)    | SRAS shifts right |
+| [Supply-side policy](/glossary/) (education, deregulation)    | SRAS shifts right |
 | Expectations of higher inflation                | SRAS shifts left  |
 | Tax increase on firms                           | SRAS shifts left  |
 
@@ -485,7 +485,7 @@ Which further raises income, and so on. This can generate business cycles.
 | LRAS             | Vertical at $Y^*$                  | Vertical at $Y^*$       |
 | Wage flexibility | Wages are sticky downward          | Wages are flexible      |
 | Self-correction  | Slow or non-existent (need policy) | Automatic and rapid     |
-| Role of policy   | Active fiscal and monetary policy  | Minimal intervention    |
+| Role of policy   | Active fiscal and [monetary policy](/glossary/)  | Minimal intervention    |
 
 </div>
 

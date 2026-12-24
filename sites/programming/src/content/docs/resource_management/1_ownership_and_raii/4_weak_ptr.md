@@ -21,8 +21,8 @@ categories:
 
 ## Weak Pointers and Cyclic Reference Breaking
 
-`std::weak_ptr` is a non-owning observer of a `shared_ptr`-managed object. Its primary use case is
-Breaking reference cycles in graph structures, the most common source of memory leaks in
+`std::weak_ptr` is a non-owning [observer](/glossary/) of a `shared_ptr`-managed [object](/glossary/). Its primary use case is
+Breaking reference cycles in [graph](/glossary/) structures, the most common source of memory leaks in
 `shared_ptr`-heavy codebases.
 
 ## 4.1 Definition
@@ -62,15 +62,15 @@ void weak_ptr_demo() {
 
 ### Formal Locking Semantics
 
-The `lock()` method performs the following operations atomically [N4950 S20.11.3.3]:
+The `lock()` [method](/glossary/) performs the following operations atomically [N4950 S20.11.3.3]:
 
 1. Load the current `strong_count` from the control block.
-2. If `strong_count == 0`Return an empty `shared_ptr`.
+2. If `strong_count == 0`[Return](/glossary/) an empty `shared_ptr`.
 3. If `strong_count &gt; 0`Atomically increment `strong_count` and return a `shared_ptr` sharing the
    control block.
 
 The atomicity of step 3 is critical: it ensures that between checking the count and incrementing it,
-No other thread can destroy the object. This is what makes `lock()` safe for concurrent use, unlike
+No other [thread](/glossary/) can destroy the object. This is what makes `lock()` safe for concurrent use, unlike
 the `expired()` + raw access pattern.
 
 ```cpp
@@ -153,12 +153,12 @@ Thread A:                          Thread B:
 ```
 
 The key difference: `lock()` atomically checks the strong count **and** increments it if nonzero.
-This makes the check-and-access a single atomic operation. `expired()` only checks without
+This makes the check-and-access a single [atomic operation](/glossary/). `expired()` only checks without
 Incrementing, leaving a window for another thread to destroy the object.
 
 **Corollary:** In single-threaded code, `expired()` is safe if no code between the check and the
-Access can trigger a `shared_ptr` destruction (e.g., no function calls that might reset a
-`shared_ptr` on the stack). However, this is fragile and error-prone, always prefer `lock()`.
+Access can trigger a `shared_ptr` destruction (e.g., no [function](/glossary/) calls that might reset a
+`shared_ptr` on the [stack](/glossary/)). However, this is fragile and error-prone, always prefer `lock()`.
 
 ## 4.4 Control Block Reference Counting Details
 
@@ -214,7 +214,7 @@ void ref_counting_demo() {
 
 ### Control Block State Transition Diagram
 
-The control block moves through four distinct states during its lifetime. Each state determines
+The control block moves through four distinct states during its lifetime. Each [state](/glossary/) determines
 which operations are valid and what happens when the last reference of each type is released:
 
 ```
@@ -288,7 +288,7 @@ which operations are valid and what happens when the last reference of each type
 
 ## 4.5 Breaking Cyclic References
 
-The primary use case for `weak_ptr` is breaking reference cycles. Consider a parent-child tree
+The primary use case for `weak_ptr` is breaking reference cycles. Consider a parent-child [tree](/glossary/)
 Structure:
 
 ```cpp
@@ -491,9 +491,9 @@ public:
 ```
 
 :::caution
-Attempts to subscribe or unsubscribe, it will deadlock. To avoid this, copy the observer list before
+Attempts to subscribe or unsubscribe, it will [deadlock](/glossary/). To avoid this, copy the observer list before
 Iterating, or use a recursive mutex. Alternatively, collect callbacks into a local vector under the
-Lock, then invoke them after releasing the lock.
+[Lock](/glossary/), then invoke them after releasing the lock.
 :::
 
 ## 4.7 `weak_ptr` with `shared_ptr::reset()`
@@ -816,7 +816,7 @@ Game engines, and database connection pools.
 
 **Claim:** Creating or destroying a `weak_ptr` never affects whether the managed object is alive.
 
-**Argument from the standard [N4950 S20.11.3.5]:**
+**[Argument](/glossary/) from the standard [N4950 S20.11.3.5]:**
 
 1. The managed object is destroyed when `strong_count` reaches 0 [N4950 S20.11.3.5]. This is the
    sole condition for object destruction.
@@ -843,7 +843,7 @@ Controls whether the returned `shared_ptr` is kept alive.
 
 ## 4.14 `weak_ptr` and `enable_shared_from_this` Interaction
 
-When a class inherits from `std::enable_shared_from_this&lt;T&gt;`. The internal mechanism stores a
+When a [class](/glossary/) inherits from `std::enable_shared_from_this&lt;T&gt;`. The internal mechanism stores a
 `weak_ptr` in the base class. This has subtle implications:
 
 ```cpp
@@ -927,7 +927,7 @@ A weak_ptr is a non-owning observer, like a security camera that watches a share
    observe objects managed by `shared_ptr`. Constructing a `weak_ptr` from a non-`shared_ptr` source
    is a compile error.
 
-7. **Calling `lock()` in a loop without backoff.** If the object is being destroyed and recreated
+7. **Calling `lock()` in a [loop](/glossary/) without backoff.** If the object is being destroyed and recreated
    rapidly, a tight `lock()` loop can spin. Use appropriate synchronization or backoff strategies.
 
 ## See Also

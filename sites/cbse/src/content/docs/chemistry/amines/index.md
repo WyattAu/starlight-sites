@@ -130,7 +130,7 @@ Amines are found in amino acids, neurotransmitters, pharmaceuticals (ephedrine, 
 
 ## Intuition
 
-**Amines are ammonia wearing different hats:** Picture ammonia (NH₃) with its lone pair of electrons sitting on nitrogen like a raised hand ready to bond. When you replace one or more hydrogens with carbon groups, you get amines. The more alkyl groups you add, the more you push electron density onto nitrogen, making it more eager to accept protons, until steric crowding gets in the way.
+**Amines are ammonia wearing different hats:** Picture ammonia (NH₃) with its lone pair of electrons sitting on nitrogen like a raised hand ready to [bond](/glossary/). When you replace one or more hydrogens with carbon groups, you get amines. The more alkyl groups you add, the more you push electron density onto nitrogen, making it more eager to accept protons, until steric crowding gets in the way.
 
 **Why it matters:** Amines are everywhere in biology, amino acids, neurotransmitters, caffeine, and most drugs contain nitrogen. Understanding basicity trends helps predict drug absorption, and diazonium chemistry enables the synthesis of azo dyes used in textiles and food coloring.
 

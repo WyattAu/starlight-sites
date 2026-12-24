@@ -25,7 +25,7 @@ to those on the actual test. Most states require a score of 80-90% to pass.
 a) Yield
 b) Stop
 c) No entry
-d) Speed limit
+d) [Speed limit](/glossary/)
 
 **Answer**: b) Stop. A red octagonal (eight-sided) sign with "STOP" in white
 letters means you must come to a complete stop before the stop line or
@@ -59,7 +59,7 @@ indicate traffic laws and regulations such as speed limits.
 
 ### Question 4
 
-**At a four-way stop, who goes first when two vehicles arrive simultaneously?**
+**At a [four-way stop](/glossary/), who goes first when two vehicles arrive simultaneously?**
 
 a) The larger vehicle
 b) The vehicle on the right
@@ -85,7 +85,7 @@ conditions.
 
 ### Question 6
 
-**When must you yield to an emergency vehicle?**
+**When must you yield to an [emergency vehicle](/glossary/)?**
 
 a) Only when it is behind you
 b) Only at intersections

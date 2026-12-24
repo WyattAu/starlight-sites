@@ -19,17 +19,17 @@ description: "Partial Derivatives: comprehensive educational content notes with 
 
 ### 1.1 Definition
 
-Let $f : D \subseteq \mathbb{R}^n \to \mathbb{R}$. The **partial derivative** of $f$ with respect to
+Let $f : D \subseteq \mathbb{R}^n \to \mathbb{R}$. The **[partial derivative](/glossary/)** of $f$ with respect to
 $x_i$ at $\mathbf{a} = (a_1, \ldots, a_n)$ is
 
 $$
 \frac{\partial f}{\partial x_i}(\mathbf{a}) = \lim_{h \to 0} \frac{f(a_1, \ldots, a_i + h, \ldots, a_n) - f(a_1, \ldots, a_n)}{h}
 $$
 
-Provided the limit exists. This is the rate of change of $f$ in the direction of the $x_i$-axis,
+Provided the [limit](/glossary/) exists. This is the rate of change of $f$ in the direction of the $x_i$-axis,
 Holding all other variables fixed.
 
-**Notation.** Common notations for the partial derivative with respect to $x_i$ include $f_{x_i}$,
+**Notation.** Common notations for the partial [derivative](/glossary/) with respect to $x_i$ include $f_{x_i}$,
 $\partial_i f$ And $\frac{\partial f}{\partial x_i}$. We use these interchangeably.
 
 ### 1.2 Clairaut's Theorem
@@ -41,20 +41,20 @@ $$
 \frac{\partial^2 f}{\partial x \partial y}(a,b) = \frac{\partial^2 f}{\partial y \partial x}(a,b)
 $$
 
-_Proof._ Define the second-order difference function
+_Proof._ Define the second-order difference [function](/glossary/)
 
 $$
 \Delta(h, k) = f(a+h,\, b+k) - f(a+h,\, b) - f(a,\, b+k) + f(a, b)
 $$
 
 For $h, k \neq 0$. Define $\phi(s) = f(s, b+k) - f(s, b)$. Then $\Delta(h,k) = \phi(a+h) - \phi(a)$.
-By the Mean Value Theorem, there exists $\theta_1 \in (0, 1)$ such that
+By the [Mean Value Theorem](/glossary/), there exists $\theta_1 \in (0, 1)$ such that
 
 $$
 \Delta(h, k) = h \cdot \phi'(a + \theta_1 h) = h \left[f_x(a + \theta_1 h,\, b+k) - f_x(a + \theta_1 h,\, b)\right]
 $$
 
-Apply the Mean Value Theorem again to the function $g(t) = f_x(a + \theta_1 h,\, t)$ on $[b, b+k]$.
+Apply the [Mean](/glossary/) Value Theorem again to the function $g(t) = f_x(a + \theta_1 h,\, t)$ on $[b, b+k]$.
 There exists $\theta_2 \in (0, 1)$ such that
 
 $$
@@ -74,7 +74,7 @@ $$
 f_{xy}(a + \theta_1 h,\, b + \theta_2 k) = f_{yx}(a + \theta_3 h,\, b + \theta_4 k)
 $$
 
-Taking the limit as $(h, k) \to (0, 0)$ and using continuity of $f_{xy}$ and $f_{yx}$ We obtain
+Taking the limit as $(h, k) \to (0, 0)$ and using [continuity](/glossary/) of $f_{xy}$ and $f_{yx}$ We obtain
 $f_{xy}(a, b) = f_{yx}(a, b)$. $\blacksquare$
 
 _Intuition._ Clairaut's theorem tells us that, under a mild regularity condition (continuity of the
@@ -137,7 +137,7 @@ $f(\mathbf{a} + \mathbf{h}) \to f(\mathbf{a})$. $\blacksquare$
 
 ### 1.5 Directional Derivatives
 
-The **directional derivative** of $f$ at $\mathbf{a}$ in the direction of a unit vector $\mathbf{u}$
+The **directional derivative** of $f$ at $\mathbf{a}$ in the direction of a unit [vector](/glossary/) $\mathbf{u}$
 is
 
 $$
@@ -166,13 +166,13 @@ result. $\blacksquare$
 **Corollary 1.4.** The gradient points in the direction of steepest ascent, and
 $\lVert \nabla f \rVert$ Is the rate of steepest ascent.
 
-_Proof._ By the Cauchy--Schwarz inequality,
+_Proof._ By the Cauchy--Schwarz [inequality](/glossary/),
 $\lvert \nabla f \cdot \mathbf{u} \rvert \leq \lVert \nabla f \rVert \cdot \lVert \mathbf{u} \rVert = \lVert \nabla f \rVert$
 with equality when $\mathbf{u}$ is parallel to $\nabla f$. $\blacksquare$
 
 ### 1.6 Chain Rule
 
-**Theorem 1.5 (Multivariable Chain Rule).** If $\mathbf{g} : \mathbb{R}^m \to \mathbb{R}^n$ is
+**Theorem 1.5 (Multivariable [Chain Rule](/glossary/)).** If $\mathbf{g} : \mathbb{R}^m \to \mathbb{R}^n$ is
 Differentiable at $\mathbf{a}$ and $f : \mathbb{R}^n \to \mathbb{R}$ is differentiable at
 $\mathbf{g}(\mathbf{a})$ Then
 
@@ -180,7 +180,7 @@ $$
 \nabla (f \circ \mathbf{g})(\mathbf{a}) = J\mathbf{g}(\mathbf{a})^T \nabla f(\mathbf{g}(\mathbf{a}))
 $$
 
-Where $J\mathbf{g}$ is the Jacobian matrix of $\mathbf{g}$.
+Where $J\mathbf{g}$ is the Jacobian [matrix](/glossary/) of $\mathbf{g}$.
 
 _Proof._ Write $h(t) = f(\mathbf{g}(\mathbf{a} + t\mathbf{v}))$ for a fixed direction $\mathbf{v}$.
 Then
@@ -382,7 +382,7 @@ R_2 = \frac{1}{6}\left(f_{xxx} h^3 + 3f_{xxy} h^2 k + 3f_{xyy} hk^2 + f_{yyy} k^
 $$
 
 _Proof (sketch)._ Define $\phi(t) = f(\mathbf{a} + t(\mathbf{x} - \mathbf{a}))$ for $t \in [0, 1]$.
-Apply the single-variable Taylor theorem to $\phi$ at $t = 0$:
+Apply the single-[variable](/glossary/) Taylor theorem to $\phi$ at $t = 0$:
 
 $$
 \phi(1) = \phi(0) + \phi'(0) + \frac{1}{2!}\phi''(0) + \cdots + \frac{1}{k!}\phi^{(k)}(0) + \frac{1}{(k+1)!}\phi^{(k+1)}(\tau)
@@ -416,8 +416,8 @@ The key subtlety in multivariable calculus is that knowing all partial derivativ
 
 ## Cross-References
 
-- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Partial derivatives and multiple integrals are linked by the fundamental theorem of calculus in higher dimensions.
-- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, divergence, and curl are built from partial derivatives and form the core operators of vector calculus.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Partial derivatives and multiple integrals are linked by the [fundamental theorem of calculus](/glossary/) in higher dimensions.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, [divergence](/glossary/), and curl are built from partial derivatives and form the core operators of vector calculus.
 - **[Optimization](/4-multivariable-calculus/optimization/)**: Critical points are found by setting partial derivatives to zero, and the Hessian matrix of second partials determines their nature.
 - **[Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/)**: Tangent vectors and normal vectors to surfaces are computed using partial derivatives of parametrisations.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

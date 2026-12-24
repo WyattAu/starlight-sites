@@ -52,7 +52,7 @@ classes.
 **Partial order:** reflexive, antisymmetric, transitive. Written $(A, \preceq)$.
 
 A **Hasse diagram** is a graphical representation of a finite poset $(A, \preceq)$: an element $a$
-is drawn below $b$ whenever $a \prec b$ (i.e., $a \preceq b$ and $a \neq b$), and an edge is drawn
+is drawn below $b$ whenever $a \prec b$ (i.e., $a \preceq b$ and $a \neq b$), and an [edge](/glossary/) is drawn
 from $a$ to $b$ whenever $b$ **covers** $a$ (there is no $c$ with $a \prec c \prec b$).
 
 **Worked Example.** Show that $R$ on $\mathbb{Z}$ defined by $a\,R\,b$ iff
@@ -189,7 +189,7 @@ $\mathbb{R}$ is uncountable. $\blacksquare$
 
 ## Intuition
 
-Sets are unordered collections of distinct elements. Relations connect elements from different sets, with properties like reflexivity, symmetry, and transitivity. Functions are special relations where each input maps to exactly one output. These concepts underpin database theory (relations), type systems (functions), and abstract algebra (groups, rings). Understanding set operations (union, intersection, complement) is essential for query languages and logic.
+Sets are unordered collections of distinct elements. Relations connect elements from different sets, with properties like reflexivity, symmetry, and transitivity. Functions are special relations where each input maps to exactly one output. These concepts underpin database theory (relations), type systems (functions), and abstract algebra (groups, rings). Understanding set operations (union, intersection, complement) is essential for [query](/glossary/) languages and logic.
 
 ## Common Mistakes
 
@@ -203,7 +203,7 @@ Sets are unordered collections of distinct elements. Relations connect elements 
 
 - [[1-discrete-mathematics/1_propositional-and-predicate-logic]] - Logic foundations
 - [[1-discrete-mathematics/3_proof-techniques]] - Proof techniques
-- [[2-systems/databases]] - Relational database theory
+- [[2-systems/databases]] - [Relational database](/glossary/) theory
 - [[1-discrete-mathematics/4_combinatorics]] - Counting and sets
 
 ## See Also

@@ -920,7 +920,7 @@ Depends on the type of the object at runtime.
 
 **Purpose as abstraction:** Polymorphism allows the caller to interact with a hierarchy of classes
 Through a single interface without knowing the specific class of each object. The caller calls
-`shape.area()` without knowing or caring whether the shape is a Rectangle or a Circle.
+`shape.area()` without knowing or [caring](/glossary/) whether the shape is a Rectangle or a Circle.
 
 ```python
 shapes ← ARRAY[0..2] OF Shape
@@ -1685,7 +1685,7 @@ The `teacherID` foreign key in `Subject` enforces that each subject has exactly 
 
 ## Summary
 
-This topic covers the core concepts of abstraction and data management, including underlying theory,
+This topic covers the [core](/glossary/) concepts of abstraction and data management, including underlying theory,
 practical implementation, and key applications.
 
 **Key concepts include:**

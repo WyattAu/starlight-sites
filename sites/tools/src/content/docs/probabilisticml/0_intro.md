@@ -80,7 +80,7 @@ predictions and parameters. This distinction has several practical consequences:
    flag regions where the model is uncertain, improving diagnostic safety.
 2. **Autonomous vehicles**: Gaussian process outputs for obstacle positions enable planners to
    account for worst-case scenarios within credible bounds.
-3. **Financial modeling**: The Black-Litterman model combines investor priors with market data.
+3. **Financial modeling**: The [Black](/glossary/)-Litterman model combines investor priors with market data.
    Bayesian methods handle fat-tailed distributions and regime changes that frequentist models miss.
 4. **Climate science**: Gaussian process emulators surrogate expensive climate simulations,
    providing uncertainty bounds on temperature predictions while running in milliseconds.
@@ -123,7 +123,7 @@ to modern deep generative methods:
 
 ## Common Pitfalls
 
-1. Not making connections between different topics within the subject to build a coherent
+1. Not making connections between different topics within the subject to [build](/glossary/) a coherent
    understanding.
 
 2. Focusing only on content knowledge without developing exam technique and question-answering
@@ -214,7 +214,7 @@ aleatoric (irreducible noise in the data-generating process) and epistemic (igno
 $\theta$ that more data could shrink). Bayes' theorem is then the complete consistency rule for
 updating beliefs, and decision theory converts posteriors into actions with quantified risk.
 That chain, posterior to prediction to decision, is what enables active learning, exploration
-under uncertainty, and safety cases for deployment in medicine, autonomous systems, and
+under uncertainty, and safety cases for [deployment](/glossary/) in medicine, autonomous systems, and
 finance.
 
 ## Cross-References

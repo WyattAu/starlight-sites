@@ -45,11 +45,11 @@ sources:
 
 ## Organic Chemistry
 
-Organic chemistry is the study of carbon-containing compounds and their reactions. It encompasses the identification, synthesis, and mechanistic analysis of molecules that form the basis of pharmaceuticals, polymers, natural products, and biological systems. Understanding organic chemistry requires fluency in reaction mechanisms, stereochemistry, and functional group interconversions.
+Organic chemistry is the study of carbon-containing compounds and their reactions. It encompasses the identification, synthesis, and mechanistic analysis of molecules that form the basis of pharmaceuticals, polymers, natural products, and biological systems. Understanding organic chemistry requires fluency in reaction mechanisms, [stereochemistry](/glossary/), and [functional group](/glossary/) interconversions.
 
 ## Key Concepts
 
-Organic reactions proceed through well-defined mechanisms involving the movement of electron pairs, conventionally represented by curved arrows. The major reaction types include nucleophilic substitution ($S_N1$ and $S_N2$), electrophilic addition, elimination (E1 and E2), and nucleophilic acyl substitution. Each mechanism is governed by factors such as substrate structure, solvent polarity, and the nature of the nucleophile or base.
+Organic reactions proceed through well-defined mechanisms involving the movement of electron pairs, conventionally represented by curved arrows. The major reaction types include [nucleophilic substitution](/glossary/) ($S_N1$ and $S_N2$), electrophilic addition, elimination (E1 and E2), and nucleophilic acyl substitution. Each mechanism is governed by factors such as substrate structure, [solvent](/glossary/) polarity, and the nature of the nucleophile or [base](/glossary/).
 
 ## Worked Example: The $S_N2$ Mechanism
 
@@ -69,13 +69,13 @@ University-level organic chemistry notes covering reaction mechanisms, functiona
 
 - **Reaction Mechanisms**: Nucleophilic substitution, elimination, addition, rearrangement
 - **Functional Groups**: Alcohols, aldehydes, ketones, carboxylic acids, amines
-- **Stereochemistry**: Chirality, enantiomers, diastereomers, optical activity
+- **Stereochemistry**: [Chirality](/glossary/), enantiomers, diastereomers, optical activity
 - **Spectroscopy**: NMR, IR, mass spectrometry for structure determination
 
 ## Prerequisites
 
 - General chemistry (first-year university level)
-- Physical chemistry (thermodynamics, kinetics)
+- Physical chemistry ([thermodynamics](/glossary/), [kinetics](/glossary/))
 - Basic spectroscopy principles
 
 ## How to Use These Notes
@@ -104,7 +104,7 @@ Organic chemistry is the chemistry of carbon compounds, which dominate because c
 2. **Practice regularly**: Organic chemistry requires active practice, not just reading
 3. **Draw mechanisms**: Practice drawing reaction mechanisms by hand
 4. **Use models**: Physical models help understand molecular geometry
-5. **Connect theory to practice**: Relate theoretical concepts to real-world applications
+5. **Connect [theory](/glossary/) to practice**: Relate theoretical concepts to real-world applications
 
 ## Common Mistakes
 
@@ -115,7 +115,7 @@ $S_N2$ reactions require a strong nucleophile, a primary or methyl substrate, an
 E2 elimination competes with $S_N2$ substitution, especially with strong, bulky bases like potassium tert-butoxide. Increasing the temperature or using a bulky base favours elimination over substitution. Students often assume that adding a nucleophile always gives substitution, ignoring the elimination pathway.
 
 **Mistake 3: Misidentifying the leaving group in acyl substitution**
-In nucleophilic acyl substitution, the leaving group is the group that departs from the tetrahedral intermediate. For acid chlorides, $\text{Cl}^-$ is the leaving group. For esters, the alkoxide $\text{RO}^-$ is the leaving group. Confusing which group leaves leads to incorrect product predictions in multi-step syntheses.
+In nucleophilic acyl substitution, the leaving group is the group that departs from the tetrahedral intermediate. For [acid](/glossary/) chlorides, $\text{Cl}^-$ is the leaving group. For esters, the alkoxide $\text{RO}^-$ is the leaving group. Confusing which group leaves leads to incorrect product predictions in multi-step syntheses.
 
 ## Cross-References
 

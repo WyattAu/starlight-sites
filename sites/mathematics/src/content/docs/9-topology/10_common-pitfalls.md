@@ -24,7 +24,7 @@ description: "1. False. Only finite intersections are guaranteed. Counterexample
    $\mathbb{R}$, $\emptyset$ and $\mathbb{R}$ are clopen; $[0, 1)$ is neither.
 
 3. **"Compact implies closed and bounded in every topological space."** False. This is specific to
-   $\mathbb{R}^n$ (Heine--Borel). In the cofinite topology on an infinite set, every subset is
+   $\mathbb{R}^n$ (Heine--Borel). In the cofinite [topology](/glossary/) on an infinite set, every subset is
    compact but not every subset is closed.
 
 4. **"Connected implies path-connected."** False. The topologist's sine curve is connected but not
@@ -46,8 +46,8 @@ $[0, 2\pi)$ is not compact but $S^1$ is.
    the space to be compact: a closed subset of a compact space is compact. These are dual
    statements that are frequently confused.
 
-2. **"Every continuous function is uniformly continuous on a compact set."** True for metric spaces,
-   but the concept of uniform continuity requires a metric. In a general topological space, uniform
+2. **"Every continuous [function](/glossary/) is uniformly continuous on a compact set."** True for metric spaces,
+   but the concept of uniform [continuity](/glossary/) requires a metric. In a general topological space, uniform
    continuity is not defined. The correct statement: a continuous function on a compact metric space
    is uniformly continuous (Heine-Cantor theorem).
 
@@ -63,7 +63,7 @@ $[0, 2\pi)$ is not compact but $S^1$ is.
 5. **"A subspace of a compact space is compact."** False. Only closed subspaces of compact spaces
     are compact. The open interval $(0,1)$ is not compact as a subspace of the compact space $[0,1]$.
 
-6. **"Every limit point is a boundary point."** False. Interior points can also be limit points.
+6. **"Every [limit](/glossary/) point is a boundary point."** False. Interior points can also be limit points.
     In $\mathbb{R}$, $0$ is a limit point of $(-1, 1)$ but is not a boundary point
     ($\partial(-1,1) = {-1, 1}$).
 
@@ -81,7 +81,7 @@ $[0, 2\pi)$ is not compact but $S^1$ is.
 | Connected $\Rightarrow$ path-connected | Topologist's sine curve | Connected but no path between $(0,0)$ and $(1,\sin 1)$ |
 | Hausdorff $\Rightarrow$ regular | $K$-topology on $\mathbb{R}$ | Hausdorff but not regular, the set $K = \{1/n : n \in \mathbb{N}\}$ cannot be separated from $0$ |
 | Regular $\Rightarrow$ normal | Sorgenfrey plane | Regular but not normal (product of Sorgenfrey lines) |
-| First countable $\Rightarrow$ second countable | $\mathbb{R}$ with discrete topology | Singletons form a countable neighborhood basis at each point, but the space is uncountable |
+| First countable $\Rightarrow$ second countable | $\mathbb{R}$ with discrete topology | Singletons form a countable neighborhood [basis](/glossary/) at each point, but the space is uncountable |
 | Sequentially compact $\Rightarrow$ compact | Ordinal space $[0, \omega_1)$ | Every sequence converges but the open cover ${[0,\alpha) : \alpha < \omega_1}$ has no finite subcover |
 
 </div>
@@ -105,7 +105,7 @@ Extract a finite subcover; the corresponding $V_\alpha$ cover $f(K)$. $\blacksqu
 
 **Problem 1.** Show that $X = \mathbb{N}$ with the cofinite topology is compact but not Hausdorff.
 
-*Solution.* For compactness: let ${U_\alpha}$ be any open cover. Pick any non-empty $U_{\alpha_0}$.
+*Solution.* For [compactness](/glossary/): let ${U_\alpha}$ be any open cover. Pick any non-empty $U_{\alpha_0}$.
 Since only finitely many points are missing from $U_{\alpha_0}$, pick one $U_\alpha$ for each
 missing point. This gives a finite subcover. For Hausdorff: any two non-empty open sets in the
 cofinite topology intersect (since their complements are finite), so $X$ is not Hausdorff. $\blacksquare$
@@ -136,7 +136,7 @@ infinitely often, contradicting continuity. $\blacksquare$
     Hausdorff spaces may fail to be Hausdorff because the basis elements are too restrictive.
 
 2. **"Every continuous function on a compact set attains its maximum."** True for functions into
-    $\mathbb{R}$ (extreme value theorem), but the codomain matters. A continuous function from a
+    $\mathbb{R}$ ([extreme value theorem](/glossary/)), but the codomain matters. A continuous function from a
     compact space into an arbitrary topological space need not attain a "maximum", the concept
     of maximum requires an order structure.
 
@@ -152,7 +152,7 @@ infinitely often, contradicting continuity. $\blacksquare$
 5. **"If $X$ is compact and $f : X \to Y$ is continuous, then $f$ is a homeomorphism onto its
     image if $f$ is injective."** This requires $Y$ to be Hausdorff. Counterexample: the identity
     map from $[0,1]$ with the discrete topology to $[0,1]$ with the standard topology is
-    continuous and bijective but not a homeomorphism (the domain is not compact in the discrete
+    continuous and bijective but not a homeomorphism (the [domain](/glossary/) is not compact in the discrete
     topology). For a correct statement: a continuous bijection from a compact space to a
     Hausdorff space is a homeomorphism.
 

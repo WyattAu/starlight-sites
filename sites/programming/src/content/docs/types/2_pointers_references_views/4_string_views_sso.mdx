@@ -14,13 +14,13 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## String Views and Small String Optimization
 
-`std::string` owns its character data and manages heap allocation. This is correct for long-lived
+`std::string` owns its character data and manages [heap](/glossary/) allocation. This is correct for long-lived
 Strings but creates unnecessary overhead when strings are passed between functions, sliced, or
 Inspected without modification.
 
 C++17 introduced `std::string_view` to solve this problem: a non-owning, lightweight reference to
 Contiguous character data. This module covers the ownership model of `std::string`. The mechanics of
-Small String Optimization (SSO), and the lifetime hazards inherent in using non-owning views.
+Small [String](/glossary/) Optimization (SSO), and the lifetime hazards inherent in using non-owning views.
 
 ## 1. `std::string` Ownership Model
 
@@ -63,7 +63,7 @@ Total metadata: 32 bytes on 64-bit systems (pointer + two `size_t`).
 ## 2. Small String Optimization (SSO)
 
 SSO eliminates the heap allocation for short strings by storing the character data **inside** the
-`std::string` object itself, using the space that would otherwise hold the pointer, length, and
+`std::string` [object](/glossary/) itself, using the space that would otherwise hold the pointer, length, and
 Capacity fields.
 
 ### How It Works
@@ -101,7 +101,7 @@ Aligned to at least 16 bytes, so the LSB of a valid pointer is always 0.
 
 <div class="table-wrap">
 
-| Implementation  | Object Size (64-bit) | SSO Threshold | Detection Method         |
+| Implementation  | Object Size (64-bit) | SSO Threshold | Detection [Method](/glossary/)         |
 | :-------------- | :------------------- | :------------ | :----------------------- |
 | libstdc++ (GCC) | 32 bytes             | 15 chars      | First byte LSB = 1       |
 | libc++ (Clang)  | 24 bytes             | 22 chars      | Size stored in last byte |
@@ -241,7 +241,7 @@ The view becomes dangling. Accessing a dangling `string_view` is **Undefined Beh
 ### Proof of When `string_view` Dangles
 
 **Theorem.** A `std::string_view` dangles if and only if the underlying character storage is freed
-Or reallocated while the view is in scope.
+Or reallocated while the view is in [scope](/glossary/).
 
 **Proof.** By definition, `std::string_view` stores a raw pointer and a size [N4950 §22.3.3]. It
 Does not own, share, or extend the lifetime of the pointed-to storage. The view is valid if and only
@@ -342,7 +342,7 @@ std::string null_terminated(sv);
 c_api(null_terminated.c_str());
 ```
 
-Note: `sv.data()` does return a pointer to the character data, and if the `string_view` was
+Note: `sv.data()` does [return](/glossary/) a pointer to the character data, and if the `string_view` was
 Constructed from a null-terminated source without modification, it happens to be null-terminated.
 But this is **not a guarantee of the type**. Relying on it is a latent bug.
 
@@ -421,7 +421,7 @@ std::string_view truncate(std::string s, size_t max_len) \{
 \}
 ```
 
-Fix: take `std::string_view` as the parameter, but the caller must ensure the source outlives the
+Fix: take `std::string_view` as the [parameter](/glossary/), but the caller must ensure the source outlives the
 Returned view.
 
 ```cpp
@@ -433,7 +433,7 @@ std::string_view truncate(std::string_view sv, size_t max_len) \{
 
 ### Accept-and-Store Pattern
 
-When a function needs to store a string for later use, accept `std::string_view` but convert to
+When a [function](/glossary/) needs to store a string for later use, accept `std::string_view` but convert to
 `std::string` at the boundary:
 
 ```cpp
@@ -555,7 +555,7 @@ int main() \{
 
 `std::string_view` is the correct choice when working with text. `std::span<const char>` is
 Appropriate when treating character data as a generic byte buffer (e.g., binary data that happens to
-be in a `char` array).
+be in a `char` [array](/glossary/)).
 
 They are interoperable:
 
@@ -669,7 +669,7 @@ std::string_view prefix = extract(input);  // safe: input outlives prefix
 ### Pitfall 7: `string_view` and Concatenation
 
 `std::string_view` does not support concatenation. You cannot write `sv1 + sv2`. This is by design:
-Concatenation would require allocating a new buffer, which violates the non-owning semantics of
+Concatenation would require allocating a new buffer, which violates the non-owning [semantics](/glossary/) of
 `string_view`:
 
 ```cpp

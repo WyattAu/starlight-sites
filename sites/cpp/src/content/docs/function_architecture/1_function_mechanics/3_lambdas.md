@@ -21,7 +21,7 @@ categories:
 
 ## Lambda Expressions: Capture Layouts and Closure Types
 
-A lambda expression produces a **closure object**, an unnamed object of an unnamed class type (the
+A [lambda expression](/glossary/) produces a **closure [object](/glossary/)**, an unnamed object of an unnamed [class](/glossary/) type (the
 Closure type). This section covers lambda syntax, capture modes, generic lambdas, stateful lambda
 Lifetime issues, and the overhead of type erasure via `std::function`.
 
@@ -32,7 +32,7 @@ Closure type). The closure type contains:
 
 - A public inline `operator()` corresponding to the lambda"s parameters and body.
 - Data members corresponding to each captured entity.
-- A constructor (since C++14, lambdas are default-constructible if no captures are used).
+- A [constructor](/glossary/) (since C++14, lambdas are default-constructible if no captures are used).
 - A closure type is not a struct/class in the traditional sense but behaves as one.
 
 ```cpp
@@ -108,7 +108,7 @@ int main() {
 | :------------- | :-------------------------------------------- |
 | `[]`           | No captures                                   |
 | `[=]`          | Capture all used variables by value (copy)    |
-| `[&]`          | Capture all used variables by reference       |
+| `[&]`          | Capture all used variables by [reference](/glossary/)       |
 | `[x]`          | Capture `x` by value                          |
 | `[&x]`         | Capture `x` by reference                      |
 | `[x, &y]`      | Capture `x` by value, `y` by reference        |
@@ -207,7 +207,7 @@ int main() {
 }
 ```
 
-Note that `[key, value]` alone in the capture list does NOT work for structured bindings, you must
+Note that `[key, value]` alone in the capture [list](/glossary/) does NOT work for structured bindings, you must
 Use init-capture syntax `[k = key, v = value]`.
 
 ## 3.3 Mutable Lambdas
@@ -245,7 +245,7 @@ Correctness throughout C++.
 
 ### Stateful Lambdas as Function Objects
 
-A `mutable` lambda with captured state is a full function object. It can maintain state across
+A `mutable` lambda with captured state is a full [function](/glossary/) object. It can maintain state across
 Invocations, making it useful for algorithms that need accumulation or filtering:
 
 ```cpp
@@ -391,7 +391,7 @@ int main() {
 
 ### Capturing `this` in Member Functions
 
-When a lambda is created inside a member function and captures `this`. It holds a raw pointer to the
+When a lambda is created inside a member function and captures `this`. It holds a raw [pointer](/glossary/) to the
 Object. If the object is destroyed before the lambda executes, the pointer dangles:
 
 ```cpp
@@ -476,7 +476,7 @@ behind a uniform interface. The cost of this flexibility is:
 - **Indirection**: each invocation goes through a virtual dispatch or function pointer.
 - **Potential heap allocation**: large closures (exceeding the Small Buffer Optimization threshold)
   are allocated on the heap.
-- **No inlining**: the call target is determined at runtime, preventing compiler optimization.
+- **No inlining**: the call target is determined at runtime, preventing [compiler](/glossary/) optimization.
 
 ```cpp
 #include <functional>
@@ -710,7 +710,7 @@ and past paper questions, is essential for success in examinations.
 ## Cross-References
 
 - **[Type Erasure](/function_architecture/1_function_mechanics/type_erasure/):** Technique that often uses lambdas to store callable objects.
-- **[Error Handling](/function_architecture/2_error_handling/):** Exception handling patterns used within lambda bodies.
+- **[Error Handling](/function_architecture/2_error_handling/):** [Exception](/glossary/) handling patterns used within lambda bodies.
 - **Object-Oriented Programming:** OOP concepts that lambdas complement as lightweight function objects.
 
 ## Related in this track

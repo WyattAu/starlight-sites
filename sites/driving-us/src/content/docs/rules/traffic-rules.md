@@ -104,7 +104,7 @@ speed is not "reasonable and prudent" for conditions such as:
 
 Traffic rules form the legal framework for safe road use. Key areas include
 speed laws (absolute limits and basic speed law), lane usage (keep right
-except to pass), turning rules (right-on-red with restrictions, yielding
+except to pass), turning rules (right-on-red with restrictions, [yielding](/glossary/)
 for left turns), and parking regulations (12-inch curb rule, 15-foot hydrant
 rule). Violating these rules can result in fines, points, and license
 consequences.

@@ -221,7 +221,7 @@ Radiation, warming the planet.
 
 - **Direct atmospheric measurements**: $\mathrm{CO}_2$ concentration at Mauna Loa Observatory has
   risen from $\approx 315\;\mathrm{ppm}$ (1958) to over $420\;\mathrm{ppm}$ (2024).
-- **Ice core data**: trapped air bubbles in Antarctic ice show $\mathrm{CO}_2$ and temperature over
+- **Ice [core](/glossary/) data**: trapped air bubbles in Antarctic ice show $\mathrm{CO}_2$ and temperature over
   the past $800000$ years; current levels are unprecedented.
 - **Global temperature records**: average global temperature has risen by
   $\approx 1.1^\circ\mathrm{C}$ since pre-industrial times.

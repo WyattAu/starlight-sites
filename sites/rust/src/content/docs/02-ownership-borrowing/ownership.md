@@ -15,7 +15,7 @@ description: "Rust' s memory management rests on three rules enforced at compile
 </script>
 
 :::note[Historical Context]
-Rust's ownership system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
+Rust's [ownership](/glossary/) system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for [lifetime](/glossary/) tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
 :::
 
 ## The Ownership Rules
@@ -27,8 +27,8 @@ Rust's memory management rests on three rules enforced at compile time:
 3. There can be **zero or more immutable references** (`&T`) OR **exactly one mutable reference**
    (`&mut T`) to a value at any point in its lifetime.
 
-These rules are checked by the borrow checker, which operates on MIR (Mid-level Intermediate
-Representation). The borrow checker does not exist at runtime, there is zero overhead for ownership
+These rules are checked by the [borrow](/glossary/) checker, which operates on MIR (Mid-level Intermediate
+Representation). The [borrow checker](/glossary/) does not exist at runtime, there is zero overhead for ownership
 Tracking in the compiled binary.
 
 ```rust
@@ -40,7 +40,7 @@ fn main() {
 }
 ```
 
-The move is a compile-time transfer of ownership. No memory is copied, only the pointer, length,
+The [move](/glossary/) is a compile-time transfer of ownership. No memory is copied, only the pointer, length,
 And capacity (24 bytes for `String` on 64-bit) are copied. The original binding is invalidated.
 
 ## Move Semantics
@@ -59,7 +59,7 @@ Types are divided into two categories based on whether assignment copies or move
 </div>
 
 A type implements `Copy` if and only if every bit pattern of its memory representation is a valid
-Value. This is why types containing heap pointers (like `String`) cannot be `Copy`a bitwise copy
+Value. This is why types containing heap pointers (like `String`) cannot be `Copy`a bitwise [copy](/glossary/)
 would create two owners of the same heap allocation.
 
 ### The `Copy` Trait
@@ -76,7 +76,7 @@ let p2 = p1;  // p1 is COPIED, both p1 and p2 are valid
 println!("{} {}", p1.x, p2.y);  // OK
 ```
 
-`Copy` requires `Clone` and is a marker trait with no methods. The compiler automatically implements
+`Copy` requires `Clone` and is a marker [trait](/glossary/) with no methods. The compiler automatically implements
 `Copy` for types where all fields are `Copy`.
 
 Types that cannot be `Copy`:
@@ -105,7 +105,7 @@ let name = person.name;  // name is moved out of person
 println!("{}", person.age);   // OK, age is Copy, was never moved
 ```
 
-After a partial move, the struct itself is no longer usable as a whole, but its `Copy` fields remain
+After a partial move, the [struct](/glossary/) itself is no longer usable as a whole, but its `Copy` fields remain
 Accessible.
 
 ### Moves in Function Calls
@@ -234,7 +234,7 @@ At any given lifetime scope for a value:
 ## Lifetimes
 
 Lifetimes are Rust's way of tracking how long a reference is valid. Every reference has a lifetime,
-But in most cases the compiler can infer it (lifetime elision rules). Explicit lifetime annotations
+But in most cases the compiler can infer it ([lifetime elision](/glossary/) rules). Explicit lifetime annotations
 are needed when the compiler cannot determine the relationship between input and output lifetimes.
 
 ### Lifetime Annotation Syntax
@@ -355,7 +355,7 @@ Lifetimes are covariant in their position. Given `'a: "b` (a outlives b), `&''a 
 `&"b T`. This means a longer-lived reference can be used where a shorter-lived one is expected.
 
 For `&mut T`Lifetimes are **invariant**, you cannot substitute a `&'a mut T` where a `&'b mut T` Is
-expected, even if `'a: "b`. This prevents soundness issues with mutable aliasing.
+expected, even if `'a: "b`. This prevents [soundness](/glossary/) issues with mutable aliasing.
 
 ```rust
 fn mutate<''a>(r: &"a mut i32) {
@@ -369,7 +369,7 @@ let r: &'static mut i32 = &mut x;  // ERROR: expected 'static, got shorter lifet
 ## Interior Mutability
 
 The borrow checker's rule "either many immutable or one mutable" is strict. Sometimes you need to
-Mutate data through a shared reference. Interior mutability types provide this capability safely.
+Mutate data through a shared reference. [Interior mutability](/glossary/) types provide this capability safely.
 
 ### `Cell<T>`
 
@@ -385,7 +385,7 @@ assert_eq!(counter.get(), 1);
 ```
 
 `Cell<T>` does not allow borrowing the inner value, you can only copy it out or replace it. This
-Means there is no risk of creating a dangling reference to the interior.
+Means there is no risk of creating a [dangling reference](/glossary/) to the interior.
 
 ### `RefCell<T>`
 
@@ -473,7 +473,7 @@ Platform-specific memory barriers).
 ### `Rc<T>`Reference Counted
 
 `Rc<T>` enables multiple ownership of the same data via reference counting. It is single-threaded,
-The compiler will prevent you from sending an `Rc` across thread boundaries.
+The compiler will prevent you from sending an `Rc` across [thread](/glossary/) boundaries.
 
 ```rust
 use std::rc::Rc;
@@ -506,7 +506,7 @@ assert_eq!(data2.borrow().len(), 4);
 
 ### `Arc<T>`Atomic Reference Counted
 
-`Arc<T>` is the thread-safe equivalent of `Rc<T>`. It uses atomic operations for reference counting,
+`Arc<T>` is the thread-safe equivalent of `Rc<T>`. It uses [atomic](/glossary/) operations for reference counting,
 Making it `Send` and `Sync`. `Arc` is the foundation of shared ownership in concurrent Rust.
 
 ```rust
@@ -736,7 +736,7 @@ fn filter_map(vec: &mut Vec<i32>) {
 
 1. **Fighting the borrow checker with `clone()`.** While `clone()` works, it often indicates a
    design problem. Before cloning, consider: can you restructure ownership? Can you use indices
-   instead of references? Can you borrow for a shorter lifetime? Clone is correct when you genuinely
+   instead of references? Can you borrow for a shorter lifetime? [Clone](/glossary/) is correct when you genuinely
    need a second independent copy of the data.
 
 2. **Self-referential structs.** Rust cannot express structs that hold references to their own
@@ -758,15 +758,15 @@ fn filter_map(vec: &mut Vec<i32>) {
 
 6. **Ignoring lifetime variance.** Lifetimes are covariant in output position and invariant in
    mutable reference position. Misunderstanding this leads to subtle soundness bugs when writing
-   generic code over lifetimes. The compiler errors in these cases are often confusing.
+   [generic](/glossary/) code over lifetimes. The compiler errors in these cases are often confusing.
 
 7. **Using `unsafe` to bypass the borrow checker.** `unsafe` lets you create raw pointers and
    convert them to references, but you are now responsible for maintaining all borrow checker
    invariants manually. A single violation (e.g., creating two mutable references to the same data)
-   is undefined behavior, even if it appears to work.
+   is [undefined behavior](/glossary/), even if it appears to work.
 
 8. **Over-borrowing in closures.** Closures capture variables by the least-permissive mode needed.
-   `&x` for immutable access, `&mut x` for mutable access, `x` for ownership. A closure that
+   `&x` for immutable access, `&mut x` for mutable access, `x` for ownership. A [closure](/glossary/) that
    modifies a captured variable will capture it by `&mut`Preventing any other borrow of the same
    variable while the closure exists. Use `move` closures to transfer ownership into the closure and
    avoid borrow conflicts.
@@ -833,7 +833,7 @@ where
 
 ## Higher-Rank Trait Bounds (HRTBs)
 
-Higher-rank trait bounds express constraints on lifetimes that are universally quantified (forall).
+Higher-rank [trait bounds](/glossary/) express constraints on lifetimes that are universally quantified (forall).
 The most common use is with `Fn` traits:
 
 ```rust
@@ -976,8 +976,8 @@ struct Context<'a> {
 // This is automatic, you do not need to write anything special
 ```
 
-The drop checker can be overly conservative. If your struct contains a raw pointer that does not
-Actually reference the lifetime parameter, you can use the `#[may_dangle]` attribute (unsafe) to
+The drop checker can be overly conservative. If your struct contains a [raw pointer](/glossary/) that does not
+Actually reference the lifetime parameter, you can use the `#[may_dangle]` [attribute](/glossary/) (unsafe) to
 Relax the drop check. This is advanced and should be used only when you can prove safety manually.
 
 ## Summary
@@ -988,9 +988,9 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples

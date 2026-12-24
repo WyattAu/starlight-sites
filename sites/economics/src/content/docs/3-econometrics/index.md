@@ -22,7 +22,7 @@ hypothesis is doing the work is only visible inside the proof.
 ## The dependency chain
 
 1. [The OLS Estimator](/3-econometrics/ols-estimator/); the linear model, the orthogonality
-   condition, algebraic properties, and unbiasedness under strict exogeneity. Everything else
+   condition, algebraic properties, and unbiasedness under [strict exogeneity](/glossary/). Everything else
    builds on the decomposition proved here.
 2. [Gauss--Markov](/3-econometrics/gauss-markov/); the theorem that OLS is the **best linear
    unbiased estimator**, proved by completing the square. The proof shows exactly which

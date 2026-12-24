@@ -12,22 +12,22 @@ import PracticeProblem from "@components/PracticeProblem";
 ## C++ -- Error Handling Practice
 
 15 auto-graded MCQ questions covering exceptions, try/catch blocks, noexcept, std::error_code,
-custom exception hierarchies, RAII-based error handling, and stack unwinding. Select an answer,
+custom [exception](/glossary/) hierarchies, RAII-based error handling, and [stack](/glossary/) unwinding. Select an answer,
 submit, and review the explanation.
 
 ---
 
 ### Exceptions and try/catch
 
-<PracticeProblem client:only="solid-js"   question="What happens when an exception is thrown but no matching catch block is found anywhere in the call stack?"
+<PracticeProblem client:only="[solid](/glossary/)-js"   question="What happens when an exception is thrown but no matching catch block is found anywhere in the call stack?"
   options={[
     'The exception is silently ignored and execution continues',
     'std::terminate() is called, which by default aborts the program',
     'The exception is caught by the operating system and logged',
-    'The throwing function re-executes with default parameters',
+    'The throwing [function](/glossary/) re-executes with default parameters',
   ]}
   correctAnswer={1}
-  explanation="If a thrown exception propagates through all stack frames without being caught, the runtime calls std::terminate(). By default, terminate calls abort(), which ends the process with a core dump. You can customise this behaviour by calling std::set_terminate() to install your own handler."
+  explanation="If a thrown exception propagates through all stack frames without being caught, the [runtime](/glossary/) calls std::terminate(). By default, terminate calls abort(), which ends the [process](/glossary/) with a core dump. You can customise this behaviour by calling std::set_terminate() to install your own handler."
   difficulty="easy"
  />
 
@@ -39,13 +39,13 @@ submit, and review the explanation.
     'A compilation error occurs',
   ]}
   correctAnswer={1}
-  explanation="Catch clauses match by type. std::runtime_error and std::logic_error are sibling classes, both deriving from std::exception but neither from the other. A catch for std::runtime_error&amp; does not catch std::logic_error. To catch both, catch std::exception&amp; or add a second catch block. Polymorphic catch works through the inheritance hierarchy."
+  explanation="Catch clauses match by type. std::runtime_error and std::logic_error are sibling classes, both deriving from std::exception but neither from the other. A catch for std::runtime_error&amp; does not catch std::logic_error. To catch both, catch std::exception&amp; or add a second catch block. Polymorphic catch works through the [inheritance](/glossary/) hierarchy."
   difficulty="medium"
  />
 
 <PracticeProblem client:only="solid-js"   question="What is the correct order for multiple catch blocks handling related exception types?"
   options={[
-    'Base class first, then derived classes',
+    'Base [class](/glossary/) first, then derived classes',
     'Derived classes first, then base classes',
     'Order does not matter',
     'Only one catch block is allowed per try',
@@ -64,7 +64,7 @@ submit, and review the explanation.
     'The function is optimised to run faster; the throw is ignored',
     'The function promises not to throw, and if it does throw, std::terminate() is called immediately',
     'The throw is deferred until the function returns',
-    'The compiler replaces the throw with a return statement',
+    'The [compiler](/glossary/) replaces the throw with a [return](/glossary/) statement',
   ]}
   correctAnswer={1}
   explanation="noexcept (or noexcept(true)) is a contract that the function will not propagate exceptions. If an exception escapes a noexcept function, std::terminate() is called without unwinding further. This allows the compiler to optimise code paths (no unwind tables needed) and enables container move operations that provide the strong exception guarantee."
@@ -92,17 +92,17 @@ submit, and review the explanation.
     'It is always faster than exceptions',
     'It provides a value-based, non-throwing error mechanism suitable for performance-critical or exception-averse code',
     'It automatically retries failed operations',
-    'It replaces all exception types with a single integer code',
+    'It replaces all exception types with a single [integer](/glossary/) code',
   ]}
   correctAnswer={1}
-  explanation="std::error_code encapsulates an error value and an error category (a std::error_category), providing structured, comparable error information without heap allocation or stack unwinding. It is useful in: low-latency code (trading, games), C interop, systems programming, and destructors where throwing is prohibited. It pairs with std::error_condition for portable error checking."
+  explanation="std::error_code encapsulates an error value and an error category (a std::error_category), providing structured, comparable error information without [heap](/glossary/) allocation or stack unwinding. It is useful in: low-latency code (trading, games), C interop, systems programming, and destructors where throwing is prohibited. It pairs with std::error_condition for portable error checking."
   difficulty="medium"
  />
 
 <PracticeProblem client:only="solid-js"   question="What is std::expected (C++23) and how does it differ from std::optional for error handling?"
   options={[
     'It is identical to std::optional but with a different name',
-    'It holds either a value or an error object, making the error type explicit rather than absent',
+    'It holds either a value or an error [object](/glossary/), making the error type explicit rather than absent',
     'It throws the error if the value is absent',
     'It is a C-style union wrapper',
   ]}
@@ -117,13 +117,13 @@ submit, and review the explanation.
 
 <PracticeProblem client:only="solid-js"   question="When creating a custom exception class, from which standard library class should it in most cases derive and why?"
   options={[
-    'std::string for convenient message storage',
+    'std::[string](/glossary/) for convenient message storage',
     'std::runtime_error or std::exception (via a standard-derived class) to integrate with the standard hierarchy',
     'std::error_code for consistency with system error codes',
     'No base class is needed; any class can be thrown',
   ]}
   correctAnswer={1}
-  explanation="Deriving from std::runtime_error or std::logic_error (which themselves derive from std::exception) ensures your custom exception integrates with the standard exception hierarchy. This allows callers to catch it via catch (const std::exception&amp; e) while still being able to catch it specifically. It also provides the what() method for a description string."
+  explanation="Deriving from std::runtime_error or std::logic_error (which themselves derive from std::exception) ensures your custom exception integrates with the standard exception hierarchy. This allows callers to catch it via catch (const std::exception&amp; e) while still being able to catch it specifically. It also provides the what() [method](/glossary/) for a description string."
   difficulty="easy"
  />
 
@@ -151,7 +151,7 @@ submit, and review the explanation.
     'Compile-time, link-time, and runtime guarantee',
   ]}
   correctAnswer={0}
-  explanation="No-throw guarantee: the operation will not throw (e.g. destructors, swap, move constructors). Basic guarantee: if an exception is thrown, no resources leak and objects remain in a valid (but unspecified) state. Strong guarantee: if an exception is thrown, the operation has no effect -- the program state is rolled back to exactly what it was before the call (commit-or-rollback semantics)."
+  explanation="No-throw guarantee: the operation will not throw (e.g. destructors, swap, move constructors). Basic guarantee: if an exception is thrown, no resources leak and objects remain in a valid (but unspecified) [state](/glossary/). Strong guarantee: if an exception is thrown, the operation has no effect -- the program state is rolled back to exactly what it was before the call (commit-or-rollback [semantics](/glossary/))."
   difficulty="medium"
  />
 
@@ -193,7 +193,7 @@ submit, and review the explanation.
 
 <PracticeProblem client:only="solid-js"   question="What is the purpose of std::current_exception() and when is it useful?"
   options={[
-    'It returns the last exception thrown in any thread at any time',
+    'It returns the last exception thrown in any [thread](/glossary/) at any time',
     'It retrieves the currently handled exception object inside a catch block, enabling rethrowing or exception_ptr propagation across threads',
     'It creates a new exception of the same type as the active one',
     'It clears the active exception from the stack',
@@ -215,7 +215,7 @@ submit, and review the explanation.
     'No, nothing is destroyed during unwinding',
   ]}
   correctAnswer={1}
-  explanation="Stack unwinding destroys only automatic (stack-local) objects whose constructors completed. Heap memory allocated with new is not tracked by the unwinding mechanism. If the only pointer to a heap object is a local variable, the pointer itself is destroyed but the heap object leaks (the memory is not freed). This is precisely why smart pointers (unique_ptr, shared_ptr) exist: their destructors call delete, providing RAII cleanup for heap objects during unwinding."
+  explanation="Stack unwinding destroys only automatic (stack-local) objects whose constructors completed. Heap memory allocated with new is not tracked by the unwinding mechanism. If the only pointer to a heap object is a local [variable](/glossary/), the pointer itself is destroyed but the heap object leaks (the memory is not freed). This is precisely why smart pointers (unique_ptr, shared_ptr) exist: their destructors call delete, providing RAII cleanup for heap objects during unwinding."
   difficulty="medium"
  />
 

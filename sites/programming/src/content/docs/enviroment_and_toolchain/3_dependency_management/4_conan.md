@@ -24,7 +24,7 @@ Operates on a **Binary-First** model.
 
 Compiling dependencies like Qt, Boost, or LLVM from source for every CI run or developer machine is
 Inefficient. Conan resolves this by caching pre-compiled binaries for specific configurations
-(Operating System, Compiler, Architecture, Build Type). If a matching binary exists on the remote
+(Operating System, [Compiler](/glossary/), Architecture, Build Type). If a matching binary exists on the remote
 Server, Conan downloads it; otherwise, it builds from source and caches the result.
 
 ## The Binary Compatibility Graph
@@ -64,7 +64,7 @@ captures transitive dependency versions.
 **Theorem:** Two machines with identical profiles and identical dependency version constraints will
 Compute the same Package ID.
 
-**Proof:** SHA-1 is a deterministic function: identical inputs always produce identical outputs. The
+**Proof:** SHA-1 is a deterministic [function](/glossary/): identical inputs always produce identical outputs. The
 Profile defines the `settings` dictionary. The `conanfile.txt` (or `conanfile.py`) defines the
 `options` and `requires`. If both are identical on two machines, the SHA-1 input is identical, and
 therefore the output is identical. $\blacksquare$
@@ -75,7 +75,7 @@ Pre-compiled binary. This is the foundation of Conan's binary caching.
 ## Profile Configuration
 
 A **Conan Profile** is a text file that defines the "Settings" used to calculate the Package ID. It
-Represents the target platform's state.
+Represents the target platform's [state](/glossary/).
 
 Conan 2.0 mandates a separation between two contexts to support cross-compilation:
 
@@ -111,7 +111,7 @@ ninja/1.11.1
 
 ### Profile Composition
 
-Profiles supports inheritance using the `include()` directive, allowing architectural layering.
+Profiles supports [inheritance](/glossary/) using the `include()` directive, allowing architectural layering.
 
 **base_linux:**
 
@@ -214,11 +214,11 @@ class SystemRecipe(ConanFile):
 ## CMake Integration
 
 Conan 2.0 integration relies on generating a **CMake Toolchain File** that injects the dependency
-Paths into the build system. This process decouples the package manager from the build system.
+Paths into the build system. This [process](/glossary/) decouples the package manager from the build system.
 
 ### Workflow
 
-1. **Install Dependencies:** Run Conan to resolve the graph and generate toolchains.
+1. **Install Dependencies:** Run Conan to resolve the [graph](/glossary/) and generate toolchains.
 
    ```bash
    conan install . --output-folder=build --build=missing -pr:h=linux-clang-release -pr:b=default
@@ -299,14 +299,14 @@ conan user -p <password> -r internal-artifacts <username>
 
 ## Creating Packages (`conan create`)
 
-The `conan create` command is the primary mechanism for building and publishing Conan packages. It
+The `conan create` [command](/glossary/) is the primary mechanism for building and publishing Conan packages. It
 Executes a five-stage pipeline defined in your `conanfile.py`:
 
 ### The Five Stages of `conan create`
 
 <div class="table-wrap">
 
-| Stage     | Method in `conanfile.py` | Purpose                                                  |
+| Stage     | [Method](/glossary/) in `conanfile.py` | Purpose                                                  |
 | :-------- | :----------------------- | :------------------------------------------------------- |
 | `layout`  | `layout()`               | Configure source/build/package folder structure          |
 | `source`  | `source()`               | Download/extract source code from remote                 |
@@ -425,7 +425,7 @@ before the project's `CMakeLists.txt` is processed. This file configures:
 
 <div class="table-wrap">
 
-| CMake Variable                            | Purpose                                       |
+| CMake [Variable](/glossary/)                            | Purpose                                       |
 | :---------------------------------------- | :-------------------------------------------- |
 | `CMAKE_C_COMPILER` / `CMAKE_CXX_COMPILER` | Compiler executable path (from build profile) |
 | `CMAKE_BUILD_TYPE`                        | Build type (Debug, Release, RelWithDebInfo)   |
@@ -510,7 +510,7 @@ Resolution strategies:
    fmt/10.1.1    # Pin exact version
    ```
 
-2. **Use `conan lock`** to lock the entire dependency graph:
+2. **Use `conan lock`** to [lock](/glossary/) the entire dependency graph:
 
    ```bash
    conan lock create . --lockfile=conan.lock
@@ -543,7 +543,7 @@ Conan 2.x distinguishes between two types of dependencies:
 
 ### `requires` (Runtime Dependencies)
 
-These are libraries that your project links against at runtime. They contribute to the Package ID
+These are libraries that your project links against at [runtime](/glossary/). They contribute to the Package ID
 Hash and their binaries are needed by consumers.
 
 ```python
@@ -718,8 +718,8 @@ Build from source on your exact toolchain) but at the cost of build time.
 ## Common Pitfalls
 
 - **Not using `conan lock` for CI.** Without a lock file, CI builds can silently pick up new
-  dependency versions that pass on one configuration but break on another. Always generate a lock
-  file and commit it to version control.
+  dependency versions that pass on one configuration but [break](/glossary/) on another. Always generate a lock
+  file and commit it to [version control](/glossary/).
 - **Mixing build and host profiles in native builds.** On native (non-cross-compiled) builds, both
   the build and host profiles should match. If they differ, Conan may download a binary built for
   the wrong platform, causing cryptic runtime crashes.
@@ -849,7 +849,7 @@ Unique combination of option values produces a different binary, preventing ABI 
 
 ### ConanCenter
 
-ConanCenter is the public repository of Conan packages maintained by the community. It contains
+ConanCenter is the public [repository](/glossary/) of Conan packages maintained by the community. It contains
 Thousands of popular C++ libraries with tested recipes.
 
 ```bash

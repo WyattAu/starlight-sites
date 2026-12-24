@@ -56,7 +56,7 @@ if For all $a, b \in S$:
 
 ### 8.4 Integral Domains
 
-An **integral domain** is a commutative ring $R$ with unity $1 \neq 0$ in which there are no **zero
+An **[integral](/glossary/) [domain](/glossary/)** is a commutative ring $R$ with unity $1 \neq 0$ in which there are no **zero
 divisors**: if $ab = 0$ for $a, b \in R$ Then $a = 0$ or $b = 0$.
 
 **Proposition 8.2.** Every field is an integral domain.
@@ -94,7 +94,7 @@ $\blacksquare$
 
 ### 8.6 Ring Homomorphisms
 
-A **ring homomorphism** $\phi : R \to S$ is a function satisfying:
+A **ring homomorphism** $\phi : R \to S$ is a [function](/glossary/) satisfying:
 
 1. $\phi(a + b) = \phi(a) + \phi(b)$ for all $a, b \in R$.
 2. $\phi(ab) = \phi(a)\phi(b)$ for all $a, b \in R$.
@@ -125,7 +125,7 @@ $\{f \in \mathbb{R}[x] : f(a) = 0\} = (x - a)$.
 
 A ring is the algebraic structure that captures what it means to do arithmetic. Where a group captures symmetry (one operation), a ring captures the idea of having both addition and multiplication that interact through distributivity. The integers $\mathbb{Z}$ are the prototypical ring: you can add, subtract, and multiply, but you cannot always divide.
 
-The key distinction within rings is whether division is possible. A field allows division by every non-zero element, like the rational or real numbers. An integral domain prevents "zero divisors," meaning $ab = 0$ implies $a = 0$ or $b = 0$, a reasonable expectation inherited from ordinary arithmetic. Non-commutative rings, like matrix rings, reveal that multiplication need not be commutative while still satisfying all other ring axioms. Ring homomorphisms preserve both addition and multiplication, which is stronger than group homomorphisms that only preserve one operation. The kernel of a ring homomorphism is always an ideal, which is the ring-theoretic analogue of a normal subgroup, enabling quotient constructions that build new rings from old ones.
+The key distinction within rings is whether division is possible. A field allows division by every non-zero element, like the rational or real numbers. An integral domain prevents "zero divisors," meaning $ab = 0$ implies $a = 0$ or $b = 0$, a reasonable expectation inherited from ordinary arithmetic. Non-commutative rings, like [matrix](/glossary/) rings, reveal that multiplication need not be commutative while still satisfying all other ring axioms. Ring homomorphisms preserve both addition and multiplication, which is stronger than group homomorphisms that only preserve one operation. The kernel of a ring homomorphism is always an ideal, which is the ring-theoretic analogue of a normal subgroup, enabling quotient constructions that build new rings from old ones.
 
 ### 8.8 Worked Examples: Ring Homomorphisms
 
@@ -176,7 +176,7 @@ $(x) + (x-1) = (1)$. $\blacksquare$
 ### 8.9 Common Mistakes
 
 **Mistake 1: Confusing ideals with subrings**
-An ideal $I$ of $R$ is a subring that is also closed under multiplication by arbitrary ring elements: $rI \subseteq I$ and $Ir \subseteq I$ for all $r \in R$. Not every subring is an ideal. For example, $2\mathbb{Z}$ is a subring of $\mathbb{Z}$ but not an ideal of $\mathbb{Z}[x]$ because $x \cdot 2 = 2x \notin 2\mathbb{Z}$ as a polynomial. Always verify the absorption property.
+An ideal $I$ of $R$ is a subring that is also closed under multiplication by arbitrary ring elements: $rI \subseteq I$ and $Ir \subseteq I$ for all $r \in R$. Not every subring is an ideal. For example, $2\mathbb{Z}$ is a subring of $\mathbb{Z}$ but not an ideal of $\mathbb{Z}[x]$ because $x \cdot 2 = 2x \notin 2\mathbb{Z}$ as a [polynomial](/glossary/). Always verify the absorption property.
 
 **Mistake 2: Confusing zero divisors with units**
 A zero divisor $a$ satisfies $ab = 0$ for some nonzero $b$, while a unit $a$ satisfies $ab = 1$ for some $b$. In $\mathbb{Z}/6\mathbb{Z}$, $[2]$ is a zero divisor (since $[2][3] = [0]$) but not a unit. In $\mathbb{Z}/5\mathbb{Z}$, every nonzero element is a unit and there are no zero divisors. These are opposite extremes of multiplicative behaviour.

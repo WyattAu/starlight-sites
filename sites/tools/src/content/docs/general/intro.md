@@ -34,7 +34,7 @@ of.
 ## What This Section Covers
 
 The General Notes section is a catch-all for topics that do not fit neatly into the structured
-Language-specific or academic sections of this knowledge base. Broadly, it covers:
+Language-specific or academic sections of this [knowledge base](/glossary/). Broadly, it covers:
 
 - **Testing & Integration Patterns**: Notes on embedding external tools and services (e.g., iframes
   for Compiler Explorer, Dartpad) and the quirks involved.
@@ -55,7 +55,7 @@ to keep in mind:
   or tags to find what you need rather than reading top-to-bottom.
 - **Tags and categories are the primary navigation.** Each page has frontmatter with `tags` and
   `categories`. Use them to filter related content.
-- **Examples are concrete.** When a note includes a code snippet, table, or procedure, it is
+- **Examples are concrete.** When a note includes a code [snippet](/glossary/), table, or procedure, it is
   intended to be copy-pasteable or directly actionable.
 
 ## Organization Philosophy
@@ -80,8 +80,8 @@ docs_general-notes/
 ### Naming Conventions
 
 - File names use `kebab-case.md`.
-- Frontmatter `slug` values override the URL path when the default derived slug is undesirable.
-- `sidebar_position` controls ordering; negative values push items to the top or hide them from the
+- Frontmatter `slug` values override the URL [path](/glossary/) when the default derived slug is undesirable.
+- `sidebar_position` controls ordering; negative values [push](/glossary/) items to the top or hide them from the
   main flow.
 - `tags` are flat strings (no hierarchy); `categories` mirror the top-level directory names where
   applicable.
@@ -106,7 +106,7 @@ docs_general-notes/
 2. Add frontmatter with at minimum `title`, `date` and `slug`.
 3. Assign relevant `tags` and `categories`.
 4. Set `sidebar_position` to control placement relative to siblings.
-5. Run `npm run build` locally to verify there are no build errors before committing.
+5. Run `npm run build` locally to verify there are no [build](/glossary/) errors before committing.
 
 ## Site Stack
 

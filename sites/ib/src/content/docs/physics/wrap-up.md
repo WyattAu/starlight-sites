@@ -47,7 +47,7 @@ strategies for final revision.
 IB Physics (first assessment 2025) is organised around five thematic areas:
 
 - **A -- Space, Time, and Motion**: Kinematics, dynamics, work/energy, momentum, rotational motion
-  (core + AHL).
+  ([core](/glossary/) + AHL).
 - **B -- The Particulate Nature of Matter**: Thermodynamics, atomic physics, current electricity
   (core + AHL).
 - **C -- Wave Behaviour**: SHM, wave properties, wave phenomena (core + AHL).

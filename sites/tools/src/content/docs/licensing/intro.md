@@ -32,7 +32,7 @@ through copyright infringement claims.
 
 Intellectual property (IP) law is the foundation. Software is protectable under copyright (the
 Specific expression of code), potentially under patent law (novel algorithms or processes, though
-this is jurisdiction-dependent and controversial), and under trade secret law (if the code is kept
+this is jurisdiction-dependent and controversial), and under trade [secret](/glossary/) law (if the code is kept
 Confidential). Licenses operate primarily within the copyright framework but increasingly include
 Patent provisions to address the intersection of copyright and patent rights in software.
 
@@ -63,9 +63,9 @@ MPL 2.0 (file boundary).
 Obligation propagates to the entire combined work, not just the modified files. Examples: GPLv2,
 GPLv3.
 
-**Network copyleft (AGPL)**, Extends strong copyleft obligations to network interactions. If users
+**[Network](/glossary/) copyleft (AGPL)**, Extends strong copyleft obligations to network interactions. If users
 Interact with the software over a network, you must provide the source to those users. This closes
-the "ASP loophole" (Application Service Provider loophole) that existed in GPLv2 and GPLv3, where
+the "ASP loophole" (Application [Service](/glossary/) Provider loophole) that existed in GPLv2 and GPLv3, where
 Hosting software as a service did not trigger distribution requirements because no copy was being
 Conveyed.
 
@@ -103,7 +103,7 @@ In practice, this translates to different risk profiles for downstream consumers
 Licensing is not a problem you can delegate entirely to legal. As a systems engineer, you make
 Decisions that have licensing implications every day:
 
-**Dependency audits.** Every package you pull from npm, PyPI, Maven Central, Go modules, or any
+**Dependency audits.** Every package you [pull](/glossary/) from npm, PyPI, Maven Central, Go modules, or any
 Other package registry carries a license. If you ship a product that includes a GPLv3-licensed
 Dependency, your entire product may need to be distributed under GPLv3, and if you cannot do that
 (because your product includes proprietary components), you cannot ship the product at all. You need
@@ -125,14 +125,14 @@ Created during employment to the employer), and whether the project's license al
 to use your contribution.
 
 **Corporate policy.** Many organizations maintain approved license lists that categorize licenses
-Into tiers (e.g., "green" for permissive, "yellow" for LGPL, "red" for GPL/AGPL). GPLv3 and AGPLv3
+Into tiers (e.g., "[green](/glossary/)" for permissive, "yellow" for LGPL, "red" for GPL/AGPL). GPLv3 and AGPLv3
 are frequently banned or restricted in enterprise environments because of the risk they pose to
 Proprietary products and SaaS deployments. Understanding why these restrictions exist helps you make
 Better dependency choices and avoid introducing compliance risk.
 
-**Containerization and distribution.** Shipping a Docker image that bundles multiple dependencies
-Raises the question: does distributing a container count as distributing the software inside it? The
-Answer is almost certainly yes, a container image is a distributable artifact that contains copies
+**Containerization and distribution.** Shipping a [Docker](/glossary/) [image](/glossary/) that bundles multiple dependencies
+Raises the question: does distributing a [container](/glossary/) count as distributing the software inside it? The
+Answer is almost certainly yes, a container image is a distributable [artifact](/glossary/) that contains copies
 of the software. This triggers copyleft obligations for any GPL-licensed components in the image,
 And it means license notices must be included.
 
@@ -215,7 +215,7 @@ because they enable the project to relicense the contribution under different te
 Proprietary terms).
 
 **Developer Certificate of Origin (DCO).** A lighter-weight alternative to CLAs. The contributor
-Certifies ( by adding a `Signed-off-by:` line to the commit message) that they have the Legal right
+Certifies ( by adding a `Signed-off-by:` line to the [commit](/glossary/) message) that they have the Legal right
 to submit the contribution and that the contribution complies with the project's License. The Linux
 kernel uses DCO (enforced by the `checkpatch` tool) instead of CLAs. Unlike CLAs, DCOs do not
 transfer any additional rights, they verify that the contributor has the rights They are purporting
@@ -245,7 +245,7 @@ This licensing section is divided into two parts:
 
 ## Intuition
 
-Software licensing is like setting the rules for a public park. By default, the park is private (all rights reserved). A license is like putting up a sign that says "You can walk here, but do not litter." Permissive licenses are like "Use this park however you want, just do not claim you built it." Copyleft licenses are like "You can use this park, but if you build an extension, it must follow the same rules." The key insight is that licensing is about permissions and obligations - you get certain rights (to use, modify, distribute) in exchange for certain duties (attribution, sharing derivatives under the same license). Choosing a license is choosing what kind of community you want around your software.
+Software licensing is like setting the rules for a public park. By default, the park is private (all rights reserved). A license is like putting up a sign that says "You can walk here, but do not litter." Permissive licenses are like "Use this park however you want, just do not claim you built it." Copyleft licenses are like "You can use this park, but if you [build](/glossary/) an extension, it must follow the same rules." The key insight is that licensing is about permissions and obligations - you get certain rights (to use, modify, distribute) in exchange for certain duties (attribution, sharing derivatives under the same license). Choosing a license is choosing what kind of community you want around your software.
 
 ## Cross-References
 

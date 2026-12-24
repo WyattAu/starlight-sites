@@ -15,7 +15,7 @@ Wyatt's Notes delivers thorough study materials for the International Baccalaure
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with expertise in the IB curriculum framework. Every topic map directly to the IB subject guides, covering both Standard Level (SL) and Higher Level (HL) requirements where applicable.
+These notes are developed by **Wyatt**, an educator and content creator with expertise in the IB curriculum framework. Every topic map directly to the IB subject guides, covering both [Standard Level (SL)](/glossary/) and [Higher Level (HL)](/glossary/) requirements where applicable.
 
 Content is designed to address the specific demands of IB assessment, including internal assessments (IA), the Extended Essay, and Theory of Knowledge (TOK). Materials emphasise the IB's approach to learning (ATL) skills such as research, thinking, and communication.
 
@@ -49,13 +49,13 @@ This site provides comprehensive study materials covering:
 - Physics
 - Chemistry
 - Mathematics
-- Computer science
+- [Computer science](/glossary/)
 - Biology
-- Psychology
+- [Psychology](/glossary/)
 
 ## How to Use These Notes
 
-1. **Start with fundamentals**, begin with the core topics before moving to advanced material
+1. **Start with fundamentals**, begin with the [core](/glossary/) topics before moving to advanced material
 2. **Work through examples**, every concept includes worked examples with step-by-step solutions
 3. **Test yourself**, use the practice problems and diagnostic tests to identify knowledge gaps
 4. **Cross-reference**, related topics on other sites in the Wyatt's Notes network provide additional perspectives

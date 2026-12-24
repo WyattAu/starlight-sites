@@ -22,7 +22,7 @@ categories:
 
 ## Bonding
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR A Gateway C2 | WJEC C2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR A Gateway C2 | WJEC C2
 >
 
 Which type of bond forms depends on what is bonding with what:
@@ -47,7 +47,7 @@ The next three sections take each type in turn.
 Ions (cations), and non-metal atoms gain electrons to form negative ions (anions). The oppositely
 Charged ions are attracted to each other by strong **electrostatic forces**.
 
-The driving force is the achievement of a full outer shell. A metal atom in Group 1 loses one
+The driving [force](/glossary/) is the achievement of a full outer shell. A metal [atom](/glossary/) in Group 1 loses one
 electron to attain the electron configuration of the previous noble gas. A non-metal atom in Group 7
 Gains one electron to attain the configuration of the next noble gas. Both species achieve a lower
 Energy state, and the energy released when the ions come together (the lattice energy) is what holds
@@ -363,7 +363,7 @@ The formula of an ionic compound is determined by balancing the charges:
 
 </div>
 
-The method is: write the ions with their charges, then find the smallest whole number ratio that
+The method is: write the ions with their charges, then find the smallest whole number [ratio](/glossary/) that
 makes the total charge zero. For Al$_2$O$_3$: $2 \times (+3) + 3 \times (-2) = 0$.
 
 **Worked Example.** Determine the formula of the compound formed between magnesium ions and oxide
@@ -440,7 +440,7 @@ Melting points. This is a direct consequence of Coulomb's law.
 **Covalent bonding** occurs between non-metals. Atoms share pairs of electrons so that each atom
 Achieves a full outer shell. Each shared pair of electrons is called a **single covalent bond**.
 
-A covalent bond is a localised region of high electron density between two nuclei. The shared
+A covalent bond is a localised region of high electron [density](/glossary/) between two nuclei. The shared
 Electrons are attracted to both nuclei simultaneously, which lowers the energy and holds the atoms
 Together.
 
@@ -726,7 +726,7 @@ from both ionic and covalent substances.
 | ------------------------------ | ---------------------------------------------------------------------------- |
 | High melting/boiling point     | Strong metallic bonds require a lot of energy to overcome                    |
 | Good conductors of electricity | Delocalised electrons are free to carry charge                               |
-| Good conductors of heat        | Delocalised electrons transfer kinetic energy                                |
+| Good conductors of heat        | Delocalised electrons transfer [kinetic energy](/glossary/)                                |
 | Malleable and ductile          | Layers of ions can slide over each other without breaking the metallic bonds |
 | Shiny                          | Delocalised electrons absorb and re-emit light                               |
 | high density                   | Atoms are closely packed in the lattice                                      |
@@ -741,7 +741,7 @@ like charges together and causes fracture.
 
 ### 3.3 Alloys
 
-An **alloy** is a mixture of a metal with one or more other elements ( another metal or Carbon). The
+An **alloy** is a [mixture](/glossary/) of a metal with one or more other elements ( another metal or Carbon). The
 different-sized atoms distort the regular lattice, preventing layers from sliding . This makes
 alloys harder than pure metals.
 
@@ -759,7 +759,7 @@ alloys harder than pure metals.
 </div>
 
 The mechanism of hardening in alloys is straightforward. In a pure metal, all atoms are the same
-size, so layers can slide over each other . In an alloy, the atoms of the added element are a
+size, so layers can slide over each other . In an alloy, the atoms of the added [element](/glossary/) are a
 different size and disrupt the regular arrangement. This creates "roughness" in the lattice that
 Impedes the sliding of layers, making the material harder and less ductile.
 
@@ -854,7 +854,7 @@ Given the type of bonding, you should be able to predict:
 | Constituents     | Positive and negative ions | Discrete molecules | Atoms bonded in a lattice | Positive ions + delocalised e |
 | Melting point    | High                       | Low                | Very high                 | High                          |
 | Electrical cond. | Molten/dissolved only      | None               | Graphite only             | Yes (always)                  |
-| Solubility       | soluble in water           | Variable           | Insoluble                 | Insoluble                     |
+| Solubility       | soluble in water           | [Variable](/glossary/)           | Insoluble                 | Insoluble                     |
 | Example          | NaCl                       | CO$_2$H$_2$O       | Diamond, SiO$_2$          | Cu, Fe                        |
 
 </div>
@@ -871,7 +871,7 @@ Given the type of bonding, you should be able to predict:
 | Movement    | Vibrate in fixed positions | Move freely, sliding past each other | Move rapidly in all directions |
 | Forces      | Strong                     | Weaker than solids                   | Very weak                      |
 | Shape       | Fixed                      | Takes container shape                | Fills container                |
-| Volume      | Fixed                      | Fixed                                | Fills available space          |
+| [Volume](/glossary/)      | Fixed                      | Fixed                                | Fills available space          |
 
 </div>
 
@@ -883,8 +883,8 @@ Given the type of bonding, you should be able to predict:
 | --------------- | ------------------- | --------------- |
 | Solid to liquid | Melting             | Energy absorbed |
 | Liquid to solid | Freezing            | Energy released |
-| Liquid to gas   | Evaporation/Boiling | Energy absorbed |
-| Gas to liquid   | Condensation        | Energy released |
+| Liquid to gas   | [Evaporation](/glossary/)/Boiling | Energy absorbed |
+| Gas to liquid   | [Condensation](/glossary/)        | Energy released |
 | Solid to gas    | Sublimation         | Energy absorbed |
 | Gas to solid    | Deposition          | Energy released |
 
@@ -934,7 +934,7 @@ escape the liquid entirely and become a gas.
 
 ### 5.5 Derivation: Kinetic Energy and Temperature
 
-The average kinetic energy of gas particles is directly proportional to the absolute temperature:
+The [average](/glossary/) kinetic energy of gas particles is directly proportional to the absolute temperature:
 
 $$
 E_k = \frac{3}{2}k_BT
@@ -975,7 +975,7 @@ partially positive hydrogen can then interact with a lone pair on a neighbouring
 Substances with stronger intermolecular forces have higher boiling points.
 
 **Example:** Water has a much higher boiling point than hydrogen sulfide, despite H$_2$S having a
-Larger relative molecular mass. This is because water forms hydrogen bonds, which are much stronger
+Larger relative molecular [mass](/glossary/). This is because water forms hydrogen bonds, which are much stronger
 than the dipole-dipole forces in H$_2$S.
 
 **Example:** Explain why the boiling point increases from F$_2$ to Cl$_2$ to Br$_2$ to I$_2$.
@@ -1010,7 +1010,7 @@ overcome, giving it a significantly higher boiling point.
 ### 6.3 Nanoparticles
 
 **Nanoparticles** are particles with at least one dimension between 1 nm and 100 nm. They have a
-Very large surface area to volume ratio compared to bulk materials, which gives them different
+Very large surface [area](/glossary/) to volume ratio compared to bulk materials, which gives them different
 Properties.
 
 Applications of nanoparticles include catalysts (large surface area increases reaction rate),

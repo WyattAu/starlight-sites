@@ -22,12 +22,12 @@ categories:
 
 Subnetting is the process of dividing a single IP network into smaller, more manageable
 Sub-networks. Every systems engineer needs fluency in subnetting -- it is non-negotiable for network
-Design, troubleshooting, firewall rule authoring, and certification exams. This workshop covers the
-Binary method, VLSM, route summarization, wildcard masks, IPv6 subnetting, and a systematic approach
+Design, troubleshooting, [firewall](/glossary/) rule authoring, and certification exams. This workshop covers the
+Binary method, VLSM, route summarization, wildcard masks, [IPv6](/glossary/) subnetting, and a systematic approach
 to subnet planning.
 
 The core skill is answering this question: given a network and a requirement, find the subnet mask,
-Network address, broadcast address, and usable host range. This document provides the method,
+Network address, [broadcast](/glossary/) address, and usable host range. This document provides the method,
 Practice, and reference material to develop that skill.
 
 ## Binary Method: Step by Step
@@ -320,7 +320,7 @@ Remaining: `192.168.2.168` through `192.168.3.255` for future use.
 
 Route summarization (also called route aggregation or supernetting) is the reverse of subnetting.
 Instead of splitting one network into many, you combine multiple networks into a single
-Advertisement. This reduces routing table size and hides topology changes.
+Advertisement. This reduces routing table size and hides [topology](/glossary/) changes.
 
 ### Method
 
@@ -372,7 +372,7 @@ Our summary starts at `.16` and covers `.16`, `.17`, `.18`, `.19` -- correct.
 
 ### Longest Prefix Match
 
-When a router has both a specific route and a summary route, it uses the **longest prefix match**
+When a [router](/glossary/) has both a specific route and a summary route, it uses the **longest prefix match**
 Rule. For example:
 
 ```
@@ -467,7 +467,7 @@ Anything. This matches `172.16.4.0/22` exactly.
 
 ### Subnetting a /48
 
-The standard enterprise IPv6 allocation from a RIR (Regional Internet Registry) is a `/48`. The RFC
+The standard enterprise IPv6 allocation from a RIR (Regional [Internet](/glossary/) Registry) is a `/48`. The RFC
 6177 recommendation is to give each site a `/48`. Within a site, you subnet the `/48` into `/64`s
 for individual LAN segments.
 
@@ -530,7 +530,7 @@ Within the datacenter `/60`:
 
 | Feature            | SLAAC (RFC 4862)                                | DHCPv6                |
 | ------------------ | ----------------------------------------------- | --------------------- |
-| Address assignment | Host generates from prefix                      | Server assigns        |
+| Address assignment | Host generates from prefix                      | [Server](/glossary/) assigns        |
 | Privacy            | EUI-64 exposes MAC; RFC 7217 adds randomization | Can assign random     |
 | Control            | Stateless                                       | Stateful or stateless |
 | DNS                | Requires RDNSS (RFC 8106)                       | DHCPv6 provides       |
@@ -549,7 +549,7 @@ Integration) and SLAAC with privacy extensions (RFC 7217) for client devices (si
 1. **All LAN segments must be `/64`.** This is not a suggestion. RFC 7421 explains why: many IPv6
    features (NDP, SLAAC, EUI-64) assume `/64`. Do not subnet a LAN to `/112` or `/120` just because
    you think you will not need 2^64 addresses. The address space is vast; use it as designed.
-2. **Point-to-point links should also be `/64`.** Unlike IPv4 where you use `/31` or `/32`IPv6
+2. **Point-to-point links should also be `/64`.** Unlike [IPv4](/glossary/) where you use `/31` or `/32`IPv6
    point-to-point links get a full `/64`. There is no address scarcity.
 3. **Loopback addresses are `/128`.** The loopback `::1/128` is a single address, not a subnet.
 
@@ -705,7 +705,7 @@ Subnet mask: `255.255.0.0` = `/16`.
 ### Step 1: Inventory
 
 Document every location, every VLAN, every point-to-point link, and every special requirement (DMZ,
-Management, load balancer VIPs, anycast, etc.). Get actual host counts, not guesses. Query your
+Management, [load balancer](/glossary/) VIPs, anycast, etc.). Get actual host counts, not guesses. Query your
 Monitoring system, CMDB, or do a physical walkthrough.
 
 ### Step 2: Assign Blocks by Region/Site
@@ -777,7 +777,7 @@ this automatically.
 
 ### 4. Ignoring Gateway Addresses
 
-Remember to account for the default gateway when counting usable hosts. If you need 30 end hosts,
+Remember to account for the default [gateway](/glossary/) when counting usable hosts. If you need 30 end hosts,
 You actually need 31 addresses (30 hosts + 1 gateway), which means you need a `/27` (30 usable). But
 `/27` gives you exactly 30 usable addresses, which is cutting it too close. Use `/26` (62 usable)
 For 30 hosts.
@@ -827,7 +827,7 @@ docker run --network my-network --ip 172.18.0.10 nginx
 docker run --network my-network --ip 172.18.0.11 redis
 ```
 
-Default Docker networks use `172.17.0.0/16` (bridge), and each additional custom network gets the
+Default Docker networks use `172.17.0.0/16` ([bridge](/glossary/)), and each additional custom network gets the
 Next available `/16` from `172.18.0.0/16`, `172.19.0.0/16`. Etc. Be aware of potential overlap with Your
 existing infrastructure when choosing Docker subnets.
 
@@ -842,7 +842,7 @@ kubeadm init \
   --service-cidr=10.96.0.0/12
 ```
 
-Each node gets a `/24` from the pod CIDR (with 254 usable IPs per node). Ensure the pod CIDR is
+Each [node](/glossary/) gets a `/24` from the pod CIDR (with 254 usable IPs per node). Ensure the pod CIDR is
 Large enough for your maximum node count. For 100 nodes, you need at least a `/16` (256 `/24`
 Subnets).
 

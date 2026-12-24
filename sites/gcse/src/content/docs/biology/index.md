@@ -50,7 +50,7 @@ categories:
 Comprehensive revision notes for GCSE Biology, covering all major exam boards (AQA, Edexcel, OCR,
 WJEC).
 
-These notes cover the full GCSE Biology specification, from cell biology and organisation through to
+These notes cover the full GCSE Biology specification, from [cell](/glossary/) biology and organisation through to
 genetics, ecology, and environmental science. Each topic page includes key definitions, clear
 explanations, and exam-style questions to test your understanding. The content is mapped to the
 national curriculum and organised by topic for easy navigation.
@@ -69,10 +69,10 @@ national curriculum and organised by topic for easy navigation.
   meiosis), stem cells, transport across membranes
 - **Organisation**, tissues and organs, the digestive system, the circulatory system, coronary
   heart disease, health and disease
-- **Bioenergetics**, photosynthesis, factors affecting rate of photosynthesis, aerobic and
-  anaerobic respiration, metabolism
-- **Inheritance, Variation & Evolution**, DNA and genes, genetic crosses, sex determination,
-  mutations, natural selection, selective breeding, genetic engineering, cloning
+- **Bioenergetics**, [photosynthesis](/glossary/), factors affecting rate of photosynthesis, aerobic and
+  anaerobic [respiration](/glossary/), [metabolism](/glossary/)
+- **[Inheritance](/glossary/), Variation & Evolution**, DNA and genes, genetic crosses, sex determination,
+  mutations, [natural selection](/glossary/), selective breeding, genetic engineering, cloning
 - **Ecology**, ecosystems, competition, food chains and webs, material cycles (carbon and water),
   biodiversity, human impacts, sustainability
 
@@ -81,7 +81,7 @@ national curriculum and organised by topic for easy navigation.
 - Start with the topics you find most challenging and work through the notes systematically
 - Try to explain each concept back in your own words after reading a section
 - Use the topic links above to jump between related concepts when revising
-- Combine these notes with past paper practice for the best results
+- Combine these notes with past [paper](/glossary/) practice for the best results
 
 ## Study Tips
 
@@ -150,7 +150,7 @@ Each page in this section includes:
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an [enzyme](/glossary/) determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

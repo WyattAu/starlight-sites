@@ -41,7 +41,7 @@ public-key encryption (RSA, Diffie–Hellman).
 
 ### Congruence Arithmetic
 
-3. [Congruences](/7-number-theory/congruences/); residue classes, the ring $\mathbb{Z}/n\mathbb{Z}$, exponent reduction
+3. [Congruences](/7-number-theory/congruences/); residue classes, the ring $\mathbb{Z}/n\mathbb{Z}$, [exponent](/glossary/) reduction
 4. [Fermat, Euler and Wilson Theorems](/7-number-theory/fermat-euler-and-wilson-theorems/); exponent reduction laws, the totient, primality certificates
 5. [Linear Congruences and the Chinese Remainder Theorem](/7-number-theory/linear-congruences-and-the-chinese-remainder-theorem/); solvability, CRT with proof, non-coprime systems
 

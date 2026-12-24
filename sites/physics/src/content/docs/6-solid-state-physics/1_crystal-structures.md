@@ -174,7 +174,7 @@ Real crystals are never perfect. Defects are classified by their dimensionality.
 - **Schottky defect:** Pair of vacancies in ionic crystals (cation + anion vacancies to maintain
   charge neutrality).
 
-The equilibrium concentration of vacancies follows from minimising the free energy
+The [equilibrium](/glossary/) concentration of vacancies follows from minimising the free energy
 $F = n_v E_v - k_B T \ln\binom{N}{n_v}$:
 
 $$

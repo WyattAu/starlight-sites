@@ -74,13 +74,13 @@ US university admissions is holistic, no single factor determines your outcome. 
 
 Key platforms:
 
-- **Common Application**, used by over 900 universities worldwide
-- **Coalition Application**, a smaller platform with a different essay prompt structure
+- **[Common Application](/glossary/)**, used by over 900 universities worldwide
+- **[Coalition Application](/glossary/)**, a smaller platform with a different essay prompt structure
 - **Direct institutional applications**, some universities (MIT, Georgetown, etc.) use their own portals
 
 ### UK Admissions (UCAS)
 
-UK admissions is more specialised and academically focused. You apply through UCAS (Universities and Colleges Admissions Service) and may list up to five universities (Oxford and Cambridge accept only one of the two, and exclude each other). Your application centres on your predicted grades, personal statement, and academic reference. For Oxford, Cambridge, and competitive courses, you will also sit admissions tests and attend interviews.
+UK admissions is more specialised and academically focused. You apply through [UCAS (Universities and Colleges Admissions Service)](/glossary/) and may list up to five universities (Oxford and Cambridge accept only one of the two, and exclude each other). Your application centres on your predicted grades, personal statement, and [academic reference](/glossary/). For Oxford, Cambridge, and competitive courses, you will also sit admissions tests and attend interviews.
 
 ### International Systems
 
@@ -100,7 +100,7 @@ The Common Application is the primary platform for US university admissions. It 
 
 ### The Common App Personal Essay
 
-The personal essay is your opportunity to reveal who you are beyond grades and test scores. The Common App provides seven prompts, but they all ultimately ask the same question: what matters to you, and why?
+The [personal essay](/glossary/) is your opportunity to reveal who you are beyond grades and test scores. The Common App provides seven prompts, but they all ultimately ask the same question: what matters to you, and why?
 
 **The seven prompts:**
 
@@ -115,9 +115,9 @@ The personal essay is your opportunity to reveal who you are beyond grades and t
 **Writing principles:**
 
 - Start with a specific moment or image, not a general statement
-- Show vulnerability, admissions officers read thousands of essays; authenticity stands out
+- Show [vulnerability](/glossary/), admissions officers read thousands of essays; authenticity stands out
 - Use concrete details rather than abstract claims
-- Let your voice come through, write as yourself, not as you think they want you to sound
+- Let your [voice](/glossary/) come through, write as yourself, not as you think they want you to sound
 - Revise extensively, the best essays go through ten or more drafts
 
 ### Supplements
@@ -127,7 +127,7 @@ Most selective universities require additional essays. Common types include:
 - **"Why Us?"**, demonstrate genuine interest by referencing specific programmes, professors, or opportunities
 - **"Why Major?"**, explain the intellectual journey that led you to your intended field
 - **Community or identity essays**, what you would contribute to campus diversity
-- **Short answers**, activities list descriptions, unusual circumstances, or additional information
+- **Short answers**, [activities list](/glossary/) descriptions, unusual circumstances, or additional information
 
 ### Application Timeline
 
@@ -135,13 +135,13 @@ Most selective universities require additional essays. Common types include:
 
 | Month | Action |
 | ------- | -------- |
-| Summer before senior year | Draft personal essay, build activities list, research universities |
+| Summer before senior year | Draft personal essay, build activities list, [research](/glossary/) universities |
 | September–October | Finalise personal essay, complete supplements, request recommendation letters |
 | November | Early Decision/Early Action deadlines - November 1 for most private institutions, November 15 for several public flagships |
 | December | Early decisions released; continue Regular Decision essays |
 | January | Regular Decision deadlines - January 1 for most private institutions, January 15 as the common public-university date |
 | March–April | Decisions released |
-| May 1 | National Decision Day, confirm your enrolment |
+| May 1 | [National Decision Day](/glossary/), confirm your enrolment |
 
 </div>
 
@@ -153,7 +153,7 @@ UCAS applications follow a different structure from US applications. The persona
 
 ### UCAS Personal Statement
 
-The UCAS personal statement has a 4,000-character limit (including spaces) and must address three questions:
+The [UCAS personal statement](/glossary/) has a 4,000-character limit (including spaces) and must address three questions:
 
 1. Why do you want to study this course?
 2. How has your current study been relevant?
@@ -193,7 +193,7 @@ Standardised tests remain an important component of admissions, particularly for
 
 - **SAT**, the primary admissions test; two sections (Math, Reading and Writing)
 - **ACT**, an alternative to the SAT; includes a Science section
-- **SAT Subject Tests**, discontinued by College Board, but some universities still consider AP scores
+- **[SAT Subject Tests](/glossary/)**, discontinued by College Board, but some universities still consider AP scores
 - **AP Exams**, not required for admissions, but strong scores demonstrate college-level achievement
 
 ### UK Tests
@@ -203,7 +203,7 @@ Standardised tests remain an important component of admissions, particularly for
 
 ### Test-Optional Policies
 
-Many US universities have adopted test-optional or test-blind policies. However, submitting strong scores still provides an advantage at most institutions. If your scores are above a university's median, submit them. If they are significantly below, consider whether other parts of your application compensate.
+Many US universities have adopted [test-optional](/glossary/) or [test-blind](/glossary/) policies. However, submitting strong scores still provides an advantage at most institutions. If your scores are above a university's median, submit them. If they are significantly below, consider whether other parts of your application compensate.
 
 ---
 
@@ -215,7 +215,7 @@ Beyond the Common App personal essay and UCAS personal statement, many applicati
 
 A strong personal statement follows a clear arc:
 
-1. **Opening hook**, a specific moment, image, or question that draws the reader in
+1. **Opening [hook](/glossary/)**, a specific moment, image, or question that draws the reader in
 2. **Development**, expand on the themes introduced, showing growth and reflection
 3. **Evidence**, concrete examples that support your claims
 4. **Connection**, link your experiences to your future goals
@@ -224,7 +224,7 @@ A strong personal statement follows a clear arc:
 ### Common Mistakes
 
 - **Clichés**, "I've always been passionate about..." or "The moment that changed my life was..."
-- **Resume repetition**, the essay should add dimension, not repeat your activities list
+- **[Resume repetition](/glossary/)**, the essay should add dimension, not repeat your activities list
 - **Thesaurus abuse**: write in your own register - sophisticated vocabulary should emerge from the ideas, not from word substitution
 - **Lack of self-reflection**, describing what happened is not enough; explain what it means to you
 - **Generic statements**, "I want to make a difference" without explaining how or why
@@ -278,24 +278,24 @@ Interviews are the final component of many admissions processes. Preparation is 
 
 ## Extracurricular Profiles
 
-US admissions values depth over breadth in extracurricular activities. Admissions officers look for sustained commitment, leadership, and impact.
+US admissions values [depth over breadth](/glossary/) in extracurricular activities. Admissions officers look for [sustained commitment](/glossary/), [leadership](/glossary/), and [impact](/glossary/).
 
 ### Building a Strong Profile
 
 - **Depth over breadth**, two or three activities with deep involvement outweigh ten superficial ones
 - **Leadership**, take on roles that let you shape the direction of an organisation
 - **Impact**, measurable outcomes matter: funds raised, people served, projects completed
-- **Initiative**, starting something new is more impressive than joining something existing
+- **[Initiative](/glossary/)**, starting something new is more impressive than joining something existing
 - **Consistency**, sustained involvement over years matters more than a flurry of senior-year activity
 
 ### Categories That Strengthen Applications
 
-- Academic competitions (Math Olympiad, Science Olympiad, Debate)
+- Academic [competitions](/glossary/) (Math Olympiad, Science Olympiad, Debate)
 - Research (independent or university-affiliated)
-- Community service (ongoing, not one-off events)
+- [Community service](/glossary/) (ongoing, not one-off events)
 - Athletics (varsity or club level)
 - Creative pursuits (art, music, writing, film)
-- Work experience (especially if it demonstrates responsibility)
+- [Work experience](/glossary/) (especially if it demonstrates responsibility)
 
 ### The Activities List
 
@@ -324,7 +324,7 @@ Letters of recommendation provide external validation of your character, abiliti
 
 1. Ask early, at least one month before the deadline
 2. Choose teachers who know you well, not necessarily those who gave you the highest grade
-3. Provide a "brag sheet", your activities, achievements, essays, and specific memories you hope they mention
+3. Provide a "[brag sheet](/glossary/)", your activities, achievements, essays, and specific memories you hope they mention
 4. Waive your right to read the letter (this makes the letter more credible to admissions officers)
 
 ### For UK Applications
@@ -340,7 +340,7 @@ University finances should not be a barrier to attendance, but navigating the sy
 ### US Financial Aid
 
 - **FAFSA** (Free Application for Federal Student Aid), required for federal aid; opens October 1
-- **CSS Profile**, required by many private universities for institutional aid
+- **[CSS Profile](/glossary/)**, required by many private universities for institutional aid
 - **Merit scholarships**, awarded by universities based on academic or extracurricular achievement
 - **External scholarships**, from organisations, foundations, and companies
 
@@ -352,7 +352,7 @@ University finances should not be a barrier to attendance, but navigating the sy
 
 ### International Financial Aid
 
-Financial aid for international students varies significantly. Some US universities offer need-based aid to international students (Ivy League schools, MIT, Stanford), while others offer none. Research financial aid policies early in your process.
+Financial aid for international students varies significantly. Some US universities offer [need-based aid](/glossary/) to international students (Ivy League schools, MIT, Stanford), while others offer none. Research financial aid policies early in your process.
 
 ---
 
@@ -375,7 +375,7 @@ If you are waitlisted, you can:
 
 1. Notify the university of your continued interest
 2. Submit any new achievements or grades
-3. Be patient - waitlist movement concentrates after May 1 (the national commitment deadline), when accepted students' deposits reveal open seats
+3. Be patient - [waitlist](/glossary/) movement concentrates after May 1 (the national commitment deadline), when accepted students' deposits reveal open seats
 4. Have a backup plan, commit to a university by May 1 and remain on the waitlist
 
 ---
@@ -404,7 +404,7 @@ For US admissions, a balanced list of 8–12 universities is typical: 2–3 reac
 
 ### Should I apply Early Decision or Early Action?
 
-Early Decision (ED) is binding, if accepted, you must attend. It can significantly improve your chances at selective universities, but you should only apply ED if you have a clear first-choice university and do not need to compare financial aid offers. Early Action (EA) is non-binding and lets you receive a decision early without commitment.
+[Early Decision (ED)](/glossary/) is binding, if accepted, you must attend. It can significantly improve your chances at selective universities, but you should only apply ED if you have a clear first-choice university and do not need to compare financial aid offers. [Early Action (EA)](/glossary/) is non-binding and lets you receive a decision early without commitment.
 
 ### Do extracurricular activities matter more than grades?
 
@@ -416,7 +416,7 @@ Visit campuses if possible, attend virtual information sessions, talk to current
 
 ### What if I am rejected from my top choice?
 
-Rejection is painful but common, even the most qualified applicants are rejected by selective universities. Remember that admissions decisions are not judgments of your worth. Many successful people attended their second or third choice. Focus on the universities that want you, and make the most of the opportunities they offer.
+[Rejection](/glossary/) is painful but common, even the most qualified applicants are rejected by selective universities. Remember that admissions decisions are not judgments of your worth. Many successful people attended their second or third choice. Focus on the universities that want you, and make the most of the opportunities they offer.
 
 ---
 

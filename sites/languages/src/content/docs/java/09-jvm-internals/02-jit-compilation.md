@@ -17,14 +17,14 @@ categories: ["java"]
 
 ## Interpreter vs JIT Compilation
 
-Java source code is compiled to bytecode (`.class` files) by `javac`. The JVM then has two ways to
+Java source code is compiled to [bytecode](/glossary/) (`.class` files) by `javac`. The JVM then has two ways to
 Execute that bytecode: interpretation and JIT (Just-In-Time) compilation.
 
 **Interpretation** reads each bytecode instruction, decodes it, and executes it. It is simple and
 Portable but slow -- each instruction dispatch has overhead, and there is no opportunity for
 Optimization across instruction boundaries.
 
-**JIT compilation** translates bytecode into native machine code at runtime. The compiled code runs
+**[JIT compilation](/glossary/)** translates bytecode into native machine code at runtime. The compiled code runs
 At native speed, and the JIT can perform optimizations based on runtime profiling data that a static
 Compiler (like `javac` or a C++ compiler) cannot see.
 
@@ -397,7 +397,7 @@ native-image -H:Name=myapp -cp myapp.jar com.example.Main
   (Spring, Hibernate, Jackson).
 - **Peak throughput is lower**: Native images achieve 60-80% of JIT peak throughput for
   compute-bound workloads. For I/O-bound workloads, the difference is negligible.
-- **Longer build times**: AOT compilation is slow (seconds to minutes for large applications).
+- **Longer build times**: [AOT compilation](/glossary/) is slow (seconds to minutes for large applications).
 - **Limited debugging**: Stack traces from native images are less informative than JIT stack traces.
   Profiling tools (VisualVM, async profiler) have limited support.
 
@@ -575,7 +575,7 @@ public void processAnimals(List&lt;Animal&gt; animals) {
 }
 ```
 
-Fix: use sealed interfaces with pattern matching (switch), which the JIT can optimize into a
+Fix: use sealed interfaces with [pattern matching](/glossary/) (switch), which the JIT can optimize into a
 Tableswitch:
 
 ```java

@@ -197,7 +197,7 @@ $$
 \mathrm{Fe}: 1s^2\, 2s^2\, 2p^6\, 3s^2\, 3p^6\, 4s^2\, 3d^6
 $$
 
-Noble gas core notation:
+Noble gas [core](/glossary/) notation:
 
 $$
 \mathrm{Fe}: [\mathrm{Ar}]\, 4s^2\, 3d^6

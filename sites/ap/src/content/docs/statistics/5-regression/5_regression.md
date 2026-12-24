@@ -199,7 +199,7 @@ observational data showing correlation.
 
 ## Inference for Regression Slope
 
-On the AP exam, you may be asked to test whether the slope of the population regression line is
+On the [AP exam](/glossary/), you may be asked to test whether the slope of the population regression line is
 significantly different from zero:
 
 $$
@@ -212,7 +212,7 @@ $$
 
 ## Intuition
 
-Regression analysis is about **quantifying the relationship between two quantitative variables** and using it for prediction. The key insight is that the least-squares regression line minimises the sum of squared residuals, the vertical distances between the data points and the line.
+Regression [analysis](/glossary/) is about **quantifying the relationship between two quantitative variables** and using it for prediction. The key insight is that the least-squares regression line minimises the sum of squared residuals, the vertical distances between the data points and the line.
 
 **Correlation vs causation:** A strong correlation ($r$ close to 1 or -1) does NOT imply causation. A lurking variable may be causing both variables to change. Only a randomised experiment can establish causation.
 

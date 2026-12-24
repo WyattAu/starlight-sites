@@ -12,13 +12,13 @@ URL: https://hsc.wyattau.com/about/
 
 ## About Wyatt's Notes, HSC
 
-Wyatt's Notes provides comprehensive study materials for the Australian Higher School Certificate (HSC). The HSC is the qualification awarded to students completing secondary school in New South Wales, with ATAR (Australian Tertiary Admission Rank) scores determining university entry.
+Wyatt's Notes provides comprehensive study materials for the Australian Higher School Certificate (HSC). The HSC is the qualification awarded to students completing secondary school in New South Wales, with [ATAR (Australian Tertiary Admission Rank)](/glossary/) scores determining university entry.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with knowledge of the NSW Education Standards Authority (NESA) curriculum. Content is aligned to the current HSC syllabus documents, covering both the foundational and extension courses.
 
-Materials are structured to address the specific demands of HSC assessments, including the balance between trial exams and the final HSC examinations. Content emphasises the depth of understanding and application skills that Band 6 results require.
+Materials are structured to address the specific demands of HSC assessments, including the balance between trial exams and the final HSC examinations. Content emphasises the depth of understanding and application skills that [Band 6](/glossary/) results require.
 
 ### What You'll Find
 
@@ -29,7 +29,7 @@ Materials are structured to address the specific demands of HSC assessments, inc
 
 ### Credentials
 
-Wyatt develops resources across multiple qualification systems, providing a comparative perspective that enhances HSC content accuracy. Materials are informed by NESA syllabus documents, past papers, and curriculum updates.
+Wyatt develops resources across multiple qualification systems, providing a comparative perspective that enhances HSC content accuracy. Materials are informed by NESA syllabus documents, [past papers](/glossary/), and curriculum updates.
 
 ## Related Sites
 
@@ -61,7 +61,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, [spaced repetition](/glossary/) flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems
@@ -123,17 +123,17 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## NSW HSC Physics -- Flashcard Deck
 
-20 flashcards with spaced repetition. Press Space to flip, then rate your recall (1--4).
+20 [flashcards](/glossary/) with [spaced repetition](/glossary/). Press Space to flip, then rate your recall (1--4).
 
 ---
 
 ## Intuition
 
-HSC Physics spans the entire scale of the physical world, from kinematics (how objects move) through energy transformations to the quantum realm. Forces cause acceleration (Newton's second law), energy is always conserved but changes form (kinetic ↔ potential ↔ thermal), and waves carry information and energy across space. Electromagnetism unifies electricity and magnetism into a single force that powers civilisation.
+HSC Physics spans the entire scale of the physical world, from kinematics (how objects move) through energy transformations to the quantum realm. Forces cause acceleration (Newton's second law), energy is always conserved but changes form (kinetic ↔ potential ↔ thermal), and waves carry information and energy across space. Electromagnetism unifies [electricity and magnetism](/glossary/) into a single force that powers civilisation.
 
 ## Common Pitfalls
 
-- **Projectile motion components**: Forgetting that horizontal and vertical motion are independent, gravity only affects the vertical component, so horizontal velocity remains constant (ignoring air resistance).
+- **[Projectile motion](/glossary/) components**: Forgetting that horizontal and vertical motion are independent, gravity only affects the vertical component, so horizontal velocity remains constant (ignoring air resistance).
 - **Energy conservation in inelastic collisions**: Momentum is conserved in all collisions, but kinetic energy is only conserved in elastic collisions, inelastic collisions convert KE to heat/deformation.
 - **Relativity length contraction vs time dilation**: Confusing which quantity changes, moving clocks run slow (time dilation), and moving objects are shorter along the direction of motion (length contraction). The stationary observer measures both effects.
 
@@ -392,9 +392,9 @@ URL: https://hsc.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-The Higher School Certificate (HSC) is the qualification earned by students in New South Wales, Australia, upon completing secondary school. The HSC is administered by NESA (NSW Education Standards Authority) and is the primary pathway to university admissions in Australia. Physics and Mathematics are among the most challenging and high-value HSC subjects, they develop analytical thinking, problem-solving skills, and the quantitative foundation for university STEM courses.
+The Higher School Certificate (HSC) is the qualification earned by students in New South Wales, Australia, upon completing secondary school. The HSC is administered by [NESA (NSW Education Standards Authority)](/glossary/) and is the primary pathway to university admissions in Australia. Physics and Mathematics are among the most challenging and high-value HSC subjects, they develop analytical thinking, problem-solving skills, and the quantitative foundation for university STEM courses.
 
-This hub page maps every resource on this site, organised by subject, with study plans and exam strategies tailored to the HSC assessment approach. Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes.
+This hub page maps every resource on this site, organised by subject, with study plans and exam strategies tailored to the HSC assessment approach. Every topic below links to detailed notes, practice questions, [flashcards](/glossary/), and diagnostic quizzes.
 
 ## Table of Contents
 
@@ -428,13 +428,13 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Physics
 
-HSC Physics covers mechanics, electricity and magnetism, waves and light, the universe, and additional topics including technological implications. The HSC course emphasises understanding physical principles and applying them to real-world scenarios.
+HSC Physics covers [mechanics](/glossary/), [electricity and magnetism](/glossary/), [waves and light](/glossary/), [the universe](/glossary/), and additional topics including technological implications. The [HSC course](/glossary/) emphasises understanding physical principles and applying them to real-world scenarios.
 
 ### Topic Notes
 
 - [Physics Overview](/physics/), course structure, syllabus topics, and assessment format
-- [Mechanics](/physics/mechanics/), motion, forces, energy, momentum, and circular motion
-- [Waves](/physics/waves/), wave properties, sound, electromagnetic waves, and diffraction
+- [Mechanics](/physics/mechanics/), motion, forces, energy, momentum, and [circular motion](/glossary/)
+- [Waves](/physics/waves/), wave properties, sound, electromagnetic waves, and [diffraction](/glossary/)
 
 ### Practice and Review
 
@@ -447,15 +447,15 @@ HSC Physics requires you to explain, predict, and analyse physical phenomena. Th
 
 The exam is divided into a first paper (typically 1.5 hours) covering all topics and a second paper that may include additional depth. You must manage your time carefully, allocate roughly 1 minute per mark and move on if a question is stalling you.
 
-**The "In-depth Investigation"** (major work) is a significant component of your HSC mark. Plan it carefully, choose a topic that allows genuine investigation with measurable outcomes. Start early, document everything, and ensure your conclusion directly addresses your hypothesis.
+**The "[In-depth Investigation](/glossary/)"** (major work) is a significant component of your HSC mark. Plan it carefully, choose a topic that allows genuine investigation with measurable outcomes. Start early, document everything, and ensure your conclusion directly addresses your hypothesis.
 
 ### Topic Breakdown
 
-**Mechanics** is the foundation of HSC Physics. You must understand Newton's laws, projectile motion, momentum conservation, and energy transformations. The exam frequently combines mechanics concepts, for example, a projectile problem that also involves energy conservation and circular motion. Practise drawing free-body diagrams and applying Newton's second law to objects on inclined planes, in circular motion, and in collision scenarios.
+**Mechanics** is the foundation of HSC Physics. You must understand [Newton's laws](/glossary/), [projectile motion](/glossary/), momentum conservation, and energy transformations. The exam frequently combines mechanics concepts, for example, a projectile problem that also involves energy conservation and circular motion. Practise drawing free-body diagrams and applying Newton's second law to objects on inclined planes, in circular motion, and in collision scenarios.
 
-**Electricity and Magnetism** covers electric fields, magnetic fields, electromagnetic induction, and generators. Understanding the relationship between electricity and magnetism, Faraday's law, Lenz's law, and motor/generator principles, is essential. You should be able to predict the direction of induced current and calculate induced EMF using Faraday's law.
+**Electricity and Magnetism** covers electric fields, magnetic fields, [electromagnetic induction](/glossary/), and generators. Understanding the relationship between electricity and magnetism, Faraday's law, Lenz's law, and motor/generator principles, is essential. You should be able to predict the direction of induced current and calculate induced EMF using Faraday's law.
 
-**Waves and Light** includes mechanical waves, electromagnetic spectrum, reflection, refraction, diffraction, and interference. The HSC tests both the physics of waves and their practical applications. Practise solving problems involving Snell's law, diffraction gratings, and double-slit interference. Understanding the relationship between wavelength, frequency, and wave speed is fundamental.
+**Waves and Light** includes mechanical waves, [electromagnetic spectrum](/glossary/), reflection, refraction, diffraction, and [interference](/glossary/). The HSC tests both the physics of waves and their practical applications. Practise solving problems involving [Snell's law](/glossary/), diffraction gratings, and double-slit interference. Understanding the relationship between wavelength, frequency, and wave speed is fundamental.
 
 **The Universe** covers stellar evolution, cosmology, and the expansion of the universe. This topic requires both factual recall and the ability to apply physical principles to astronomical phenomena. You should understand Hertzsprung-Russell diagrams, the life cycle of stars, redshift, and the Big Bang theory.
 
@@ -463,7 +463,7 @@ The exam is divided into a first paper (typically 1.5 hours) covering all topics
 
 ## Mathematics
 
-HSC Mathematics is available in three levels: General Mathematics, Mathematics (Standard 2), and Mathematics (Advanced). Each level builds on the previous one and serves different academic pathways.
+HSC Mathematics is available in three levels: [General Mathematics](/glossary/), Mathematics (Standard 2), and Mathematics (Advanced). Each level builds on the previous one and serves different academic pathways.
 
 ### Topic Notes
 
@@ -488,7 +488,7 @@ The exam typically consists of a 2-hour paper for Standard and Advanced levels. 
 
 **Mathematics (Standard 2)** covers algebra, measurement, financial modelling, statistical analysis, and networks. It is suitable for students planning university courses that require some mathematical background. Standard 2 provides a solid foundation without the demands of calculus.
 
-**Mathematics (Advanced)** covers functions, calculus, financial modelling, statistical analysis, and networks. It is the prerequisite for Mathematics Extension 1 and is designed for students planning STEM university courses. Calculus, differentiation and integration, forms a major component of the Advanced course.
+**Mathematics (Advanced)** covers functions, calculus, financial modelling, statistical analysis, and networks. It is the prerequisite for [Mathematics Extension 1](/glossary/) and is designed for students planning STEM university courses. Calculus, differentiation and integration, forms a major component of the Advanced course.
 
 ### Mathematics Extension 1
 
@@ -508,7 +508,7 @@ Preparing for the HSC requires sustained effort across your subject selections. 
 
 - Study all topic notes for each subject, building conceptual understanding
 - Complete flashcards daily for formulas and key concepts
-- Aim for one diagnostic quiz per subject per week
+- Aim for one [diagnostic quiz](/glossary/) per subject per week
 - Focus on understanding before memorisation
 - For Physics, practise drawing diagrams and labelling them correctly
 - For Mathematics, work through examples step by step, verifying each calculation
@@ -517,14 +517,14 @@ Preparing for the HSC requires sustained effort across your subject selections. 
 
 - Revisit weak areas identified by diagnostic quizzes
 - Begin practice questions under timed conditions
-- Work through past HSC papers, they reveal the exam's style and marking criteria
+- Work through past HSC papers, they reveal the exam's style and [marking criteria](/glossary/)
 - Practise extended-response questions for Physics
 - For Mathematics, focus on calculus and algebra, they carry the most marks
 - Analyse NESA marking criteria to understand what markers reward
 
 ### Phase 3: Exam Readiness (Months 11–12)
 
-- Focus almost entirely on practice questions and past papers
+- Focus almost entirely on practice questions and [past papers](/glossary/)
 - Study NESA marking criteria, they show exactly what markers look for
 - Do full-length timed papers under real conditions
 - Revise formulas and key concepts daily
@@ -537,7 +537,7 @@ Preparing for the HSC requires sustained effort across your subject selections. 
 
 | Time | Activity |
 | ------ | ---------- |
-| Morning | Active recall, flashcards and formula review for 20 minutes |
+| Morning | [Active recall](/glossary/), flashcards and formula review for 20 minutes |
 | Afternoon | Topic study, read notes on one new topic |
 | Evening | Practice, complete 5–10 practice questions |
 | Weekend | Diagnostic quiz + review weak areas |
@@ -573,7 +573,7 @@ Very. Past HSC papers are the single best resource for exam preparation. They re
 
 ### How often should I use the flashcards?
 
-Daily. Flashcards use spaced repetition to optimise review timing. Spend 15–20 minutes each morning reviewing formulas and key concepts.
+Daily. Flashcards use [spaced repetition](/glossary/) to optimise review timing. Spend 15–20 minutes each morning reviewing formulas and key concepts.
 
 ### What is the difference between the HSC and other Australian state exams?
 
@@ -585,7 +585,7 @@ Start early, the major work is a long-term project. Choose a topic that genuinel
 
 ### What is the ATAR and how does it affect my university options?
 
-The ATAR (Australian Tertiary Admission Rank) is a rank from 0 to 99.95 that determines your eligibility for university courses. Your ATAR is calculated from your best HSC subjects (including any scaling adjustments). Higher ATARs give access to more competitive courses.
+The [ATAR (Australian Tertiary Admission Rank)](/glossary/) is a rank from 0 to 99.95 that determines your eligibility for university courses. Your ATAR is calculated from your best HSC subjects (including any [scaling](/glossary/) adjustments). Higher ATARs give access to more competitive courses.
 
 ### Does HSC Physics scale well for ATAR?
 
@@ -610,7 +610,7 @@ URL: https://hsc.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-HSC revision notes covering core subjects with detailed explanations, worked examples, practice problems, and flashcards.
+HSC revision notes covering core subjects with detailed explanations, worked examples, practice problems, and [flashcards](/glossary/).
 
 ## Why This Matters
 
@@ -643,9 +643,9 @@ The Higher School Certificate is the primary qualification for students completi
 
 ## Common Mistakes
 
-**Ignoring the HSC marking criteria:** HSC exams award marks for specific criteria (knowledge, understanding, application, thinking). Even correct answers lose marks if they do not demonstrate the required criteria. Study marking centre feedback to understand what examiners reward.
+**Ignoring the HSC [marking criteria](/glossary/):** HSC exams award marks for specific criteria (knowledge, understanding, application, thinking). Even correct answers lose marks if they do not demonstrate the required criteria. Study marking centre feedback to understand what examiners reward.
 
-**Not practising with past papers under exam conditions:** HSC is time-pressured. Solving problems at home without timing does not prepare you for the real exam. Use official past papers and strict timing to build exam technique.
+**Not practising with [past papers](/glossary/) under exam conditions:** HSC is time-pressured. Solving problems at home without timing does not prepare you for the real exam. Use official past papers and strict timing to build exam technique.
 
 **Confusing HSC content with university content:** HSC courses are designed for 17-18 year olds and have specific scope. Going beyond the syllabus wastes time and may introduce concepts that are marked differently at university level.
 
@@ -694,7 +694,7 @@ two major school-leaving qualifications in Australia. They are awarded upon comp
 secondary schooling and are the primary pathway to university admission.
 
 - **HSC**, administered by the **New South Wales Education Standards Authority (NESA)**, completed
-  by Year 12 students in NSW and the ACT.
+  by [Year 12](/glossary/) students in NSW and the ACT.
 - **VCE**, administered by the **Victorian Curriculum and Assessment Authority (VCAA)**, completed
   by Year 12 students in Victoria.
 
@@ -711,11 +711,11 @@ Although the two systems share a common purpose, they differ in several importan
 | Feature                | HSC (NSW)                                     | VCE (Victoria)                               |
 | ---------------------- | --------------------------------------------- | -------------------------------------------- |
 | Administering body     | NESA                                          | VCAA                                         |
-| Minimum units required | 12 units Preliminary + 10 units HSC           | 16 units over 2 years                        |
+| Minimum [units](/glossary/) required | 12 units Preliminary + 10 units HSC           | 16 units over 2 years                        |
 | Minimum units examined | At least 6 units (2 units English compulsory) | At least 4 VCE studies (3 English sequences) |
-| Internal assessment    | School-based, moderated by NESA               | School-based (SACs), moderated by VCAA       |
+| [Internal assessment](/glossary/)    | School-based, moderated by NESA               | School-based (SACs), moderated by VCAA       |
 | External exam          | NESA-set final exams                          | VCAA-set final exams                         |
-| Scaling method         | Raw marks scaled by NESA                      | Study scores scaled by VCAA                  |
+| [Scaling](/glossary/) method         | Raw marks scaled by NESA                      | Study scores scaled by VCAA                  |
 | ATAR conversion        | UAC                                           | VTAC                                         |
 
 </div>
@@ -733,8 +733,8 @@ in the HSC year (Year 12), including:
 
 Key KLAs include:
 
-- **Mathematics**, Mathematics Standard 1/2, Mathematics Advanced, Mathematics Extension 1,
-  Mathematics Extension 2
+- **Mathematics**, Mathematics Standard 1/2, [Mathematics Advanced](/glossary/), [Mathematics Extension 1](/glossary/),
+  [Mathematics Extension 2](/glossary/)
 - **Sciences**, Biology, Chemistry, Physics, Earth and Environmental Science, Investigating Science
 - **English**, English Standard, English Advanced, English Extension 1, English Extension 2, EAL/D
 - **Humanities**, Modern History, Ancient History, Geography, Economics, Business Studies, Legal
@@ -755,7 +755,7 @@ Students must complete a minimum of **16 units** over Years 11 and 12, including
 
 Popular VCE subjects include:
 
-- **Mathematics**, General Mathematics, Mathematical Methods, Specialist Mathematics
+- **Mathematics**, [General Mathematics](/glossary/), Mathematical Methods, Specialist Mathematics
 - **Sciences**, Biology, Chemistry, Physics, Psychology
 - **English**, English, English Language, Literature
 - **Humanities**, History (Revolutions), Geography, Economics, Business Management, Legal Studies,
@@ -781,7 +781,7 @@ scores with exam performance.
 
 ### External Exams
 
-**HSC:** Most HSC courses include a written external examination set and marked by NESA. These exams
+**HSC:** Most HSC courses include a written [external examination](/glossary/) set and marked by NESA. These exams
 are in most cases held in October–November. Some courses (e.g., Visual Arts, Music, Design and
 technology) also include a major work or performance submitted externally.
 
@@ -835,7 +835,7 @@ solutions.
 
 - **Start early.** Both HSC and VCE content is cumulative. Building a strong foundation in Year 11
   content is essential for success in Year 12.
-- **Use past papers.** NESA and VCAA publish past exam papers with marking guidelines. These are the
+- **Use [past papers](/glossary/).** NESA and VCAA publish past exam papers with marking guidelines. These are the
   most valuable resource for exam preparation. Aim to complete at least 5–10 past papers per
   subject.
 - **Understand the syllabus.** Both NESA and VCAA provide detailed syllabus documents. Use these as
@@ -968,7 +968,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## HSC Physics -- Practice Problems
 
-15 MCQ questions covering mechanics, electricity, waves, nuclear physics, and thermal physics. Select an option to check your answer and view the explanation.
+15 MCQ questions covering [mechanics](/glossary/), electricity, waves, [nuclear physics](/glossary/), and thermal physics. Select an option to check your answer and view the explanation.
 
 ---
 
@@ -996,11 +996,11 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Why it matters:** Physics understanding enables technological innovation and explains natural phenomena from everyday events to cosmic processes.
 
-**The key insight:** Units are your built-in error checker, if the units do not balance on both sides of an equation, something is wrong.
+**The key insight:** [Units](/glossary/) are your built-in error checker, if the units do not balance on both sides of an equation, something is wrong.
 
 ## Common Mistakes
 
-**Confusing centripetal and centrifugal forces:** Centripetal force is real and directed toward the center of circular motion. Centrifugal force is a fictitious force perceived in a rotating reference frame. In inertial frames, only centripetal force exists.
+**Confusing centripetal and centrifugal forces:** Centripetal force is real and directed toward the center of [circular motion](/glossary/). Centrifugal force is a fictitious force perceived in a rotating reference frame. In inertial frames, only centripetal force exists.
 
 **Using the wrong value for g in energy calculations:** Gravitational potential energy $mgh$ assumes constant $g$ near Earths surface. For satellite orbits or large height changes, use $U = -GMm/r$. Using $mgh$ for orbital mechanics gives wrong answers.
 
@@ -2353,7 +2353,7 @@ Step 2: Explain the literal meaning: The character's physical or emotional scars
 
 Step 3: Explain the figurative meaning: The metaphor suggests that suffering has been transformed into strength; the character uses past trauma as protection
 
-Step 4: Connect to theme: This reflects the broader theme of resilience and the idea that pain can become a source of power
+Step 4: Connect to theme: This reflects the broader theme of resilience and the idea that pain can become a source of [power](/glossary/)
 
 **Answer:** The extended metaphor of "scars as armour" transforms the character's suffering into a symbol of strength, suggesting that past trauma has been repurposed as emotional protection.
 
@@ -2644,7 +2644,7 @@ Writing is a transferable skill essential for academic success, professional com
 
 ### Mistake 1: Telling emotions instead of showing them through action
 
-In creative writing, "She was sad" is weak compared to "She stared at the empty chair, her coffee growing cold." The HSC marking criteria reward "showing" over "telling." Instead of stating emotions directly, convey them through physical actions, dialogue, sensory details, and environmental cues. This creates vivid, immersive writing that demonstrates technical skill.
+In creative writing, "She was sad" is weak compared to "She stared at the empty chair, her coffee growing cold." The HSC [marking criteria](/glossary/) reward "showing" over "telling." Instead of stating emotions directly, convey them through physical actions, dialogue, sensory details, and environmental cues. This creates vivid, immersive writing that demonstrates technical skill.
 
 ### Mistake 2: Using vague language instead of specific concrete details
 
@@ -2667,7 +2667,7 @@ Writing is fundamentally about communication, translating the thoughts in your h
 
 The different modes of writing, creative, persuasive, analytical, are really just variations on the same skill: controlling the reader's experience. In creative writing, you're creating a vivid mental movie. In persuasive writing, you're guiding someone toward a conclusion while making them feel it was their own idea. In analytical writing, you're demonstrating that you can see beneath the surface of a text. The common thread is that you're always making deliberate choices about what to include, what to emphasise, and what tone to strike. Every sentence should serve a purpose, if it doesn't advance your argument or develop your narrative, it's working against you.
 
-For HSC English specifically, the marking criteria reward precision and sophistication. A Band 6 response doesn't just identify techniques, it explains how they create meaning in context. The difference between "the author uses metaphor" and "the author's extended metaphor of decay mirrors the protagonist's psychological deterioration" is the difference between describing and analysing. Train yourself to close the loop: every observation about technique must connect back to theme, character, or the composer's purpose.
+For HSC English specifically, the marking criteria reward precision and sophistication. A [Band 6](/glossary/) response doesn't just identify techniques, it explains how they create meaning in context. The difference between "the author uses metaphor" and "the author's extended metaphor of decay mirrors the protagonist's psychological deterioration" is the difference between describing and analysing. Train yourself to close the loop: every observation about technique must connect back to theme, character, or the composer's purpose.
 
 ## Mathematics
 
@@ -3111,7 +3111,7 @@ HSC mathematics study notes - Calculus
 
 **Common Rules:**
 
-- Power rule: $\frac{d}{dx}[x^n] = nx^{n-1}$
+- [Power](/glossary/) rule: $\frac{d}{dx}[x^n] = nx^{n-1}$
 - Chain rule: $\frac{d}{dx}[f(g(x))] = f'(g(x)) \cdot g'(x)$
 - Product rule: $\frac{d}{dx}[fg] = f'g + fg'$
 - Quotient rule: $\frac{d}{dx}\left[\frac{f}{g}\right] = \frac{f'g - fg'}{g^2}$
@@ -3197,7 +3197,7 @@ $$
 A = \left[\frac{x^2}{2} - \frac{x^3}{3}\right]_0^1 = \left(\frac{1}{2} - \frac{1}{3}\right) - 0 = \frac{1}{6}
 $$
 
-**Answer:** Area $= \frac{1}{6}$ square units
+**Answer:** Area $= \frac{1}{6}$ square [units](/glossary/)
 
 ## Exam Tips
 
@@ -3547,7 +3547,7 @@ Keep practising and reviewing to master this topic.
 ## Index
 URL: https://hsc.wyattau.com/physics/
 
-This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Physics, attempt the practice problems cold, and only then check the worked solutions.
+This section covers key physical principles, from classical [mechanics](/glossary/) to modern physics. Revision works best in one direction here: read Physics, attempt the practice problems cold, and only then check the worked solutions.
 
 # Physics
 
@@ -3616,7 +3616,7 @@ URL: https://hsc.wyattau.com/physics/mechanics/
 
 ## Mechanics
 
-HSC physics study notes - Mechanics
+HSC physics study notes - [Mechanics](/glossary/)
 
 ## Key Concepts
 
@@ -3649,7 +3649,7 @@ $$
 
 **Impulse:** $J = F\Delta t = \Delta p$
 
-**Conservation of momentum:** $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$ (when no external forces)
+**[Conservation of momentum](/glossary/):** $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$ (when no external forces)
 
 ### Energy
 
@@ -3659,7 +3659,7 @@ $$
 
 **Work done:** $W = Fs\cos\theta$
 
-**Work-energy theorem:** $W_{\text{net}} = \Delta E_k$
+**[Work-energy theorem](/glossary/):** $W_{\text{net}} = \Delta E_k$
 
 ## Worked Examples
 
@@ -3720,10 +3720,10 @@ $$
 
 ## Exam Tips
 
-1. Always draw a free-body diagram before applying Newton's laws
-2. For projectile motion, separate horizontal and vertical components
+1. Always draw a free-body diagram before applying [Newton's laws](/glossary/)
+2. For [projectile motion](/glossary/), separate horizontal and vertical components
 3. Momentum is conserved only when there are no external forces
-4. Check units and significant figures in your final answer
+4. Check [units](/glossary/) and significant figures in your final answer
 
 ## Practice Problems
 
@@ -3887,7 +3887,7 @@ $$
 
 **Answer:** The tension is approximately $178\,\text{N}$
 
-**Common mistake:** Using $v = \omega r$ incorrectly. For uniform circular motion, $v = \omega r$ and $T = mv^2/r = m\omega^2 r$.
+**Common mistake:** Using $v = \omega r$ incorrectly. For uniform [circular motion](/glossary/), $v = \omega r$ and $T = mv^2/r = m\omega^2 r$.
 
 ## Intuition
 
@@ -3963,7 +3963,7 @@ HSC physics study notes - Waves
 
 **Superposition principle:** When two waves meet, the resultant displacement is the sum of individual displacements.
 
-**Constructive interference:** Path difference $= n\lambda$ ($n = 0, 1, 2, \ldots$)
+**Constructive [interference](/glossary/):** Path difference $= n\lambda$ ($n = 0, 1, 2, \ldots$)
 
 **Destructive interference:** Path difference $= (n + \frac{1}{2})\lambda$ ($n = 0, 1, 2, \ldots$)
 
@@ -3971,7 +3971,7 @@ HSC physics study notes - Waves
 
 **Single slit:** Central maximum is twice the width of other maxima.
 
-**Diffraction grating:** $d\sin\theta = n\lambda$
+**[Diffraction](/glossary/) grating:** $d\sin\theta = n\lambda$
 
 ## Worked Examples
 
@@ -4109,7 +4109,7 @@ $$
 
 **Answer:** The maximum kinetic energy is $2.72\,\text{eV}$
 
-**Common mistake:** Forgetting to convert between joules and electron volts. Always check the units requested in the answer.
+**Common mistake:** Forgetting to convert between joules and electron volts. Always check the [units](/glossary/) requested in the answer.
 
 ## More Worked Examples
 
@@ -4169,7 +4169,7 @@ $$
 
 Step 2: Since the angle of incidence ($40°$) is less than the critical angle ($41.8°$), total internal reflection does not occur.
 
-Step 3: Apply Snell's law:
+Step 3: Apply [Snell's law](/glossary/):
 $$
 n_1 \sin\theta_1 = n_2 \sin\theta_2
 $$
@@ -4204,4 +4204,4 @@ Waves are energy in motion without matter following it -- think of a Mexican wav
 - [Mechanics](/physics/mechanics/) -- Simple harmonic motion is the foundation for understanding oscillatory wave behaviour.
 - [Algebra](/mathematics/algebra/) -- Logarithmic functions are used in decibel calculations and sound intensity levels.
 - [Calculus](/mathematics/calculus/) -- Differentiation and integration are used in wave equations and standing wave analysis.
-- [Inorganic](/chemistry/inorganic/) -- Electromagnetic spectrum properties connect to atomic structure and electron transitions.
+- [Inorganic](/chemistry/inorganic/) -- [Electromagnetic spectrum](/glossary/) properties connect to atomic structure and electron transitions.

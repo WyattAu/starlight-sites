@@ -19,14 +19,14 @@ description: "Algorithms Advanced Graph Algorithms notes covering key definition
 
 **Finding pockets of mutual reachability:** Strongly connected components are like friend groups where everyone knows everyone, within an SCC, you can reach any node from any other node. Condensing SCCs into single nodes reveals the DAG structure of the graph.
 
-**Why it matters:** SCCs are fundamental to understanding graph structure, they identify cyclic dependencies in build systems, strongly connected regions in social networks, and mutually reachable states in automata.
+**Why it matters:** SCCs are fundamental to understanding graph structure, they identify cyclic dependencies in [build](/glossary/) systems, strongly connected regions in social networks, and mutually reachable states in automata.
 
 **The key insight:** Kosaraju algorithm uses two DFS passes, the first determines the order to process nodes, the second finds SCCs on the transposed graph. This elegant two-pass approach runs in O(V+E) time.
 
 ## Strongly Connected Components
 
 A strongly connected component (SCC) of a directed graph is a maximal set of vertices such that
-there is a path from every vertex to every other vertex within the set.
+there is a [path](/glossary/) from every vertex to every other vertex within the set.
 
 ### Kosaraju's Algorithm
 
@@ -326,7 +326,7 @@ def solve_2sat(n_vars, clauses):
 
 ### Ford-Fulkerson Method
 
-The Ford-Fulkerson method computes the maximum flow in a flow network. It repeatedly finds
+The Ford-Fulkerson method computes the maximum flow in a flow [network](/glossary/). It repeatedly finds
 Augmenting paths in the residual graph and pushes flow along them.
 
 ```python
@@ -496,7 +496,7 @@ class Dinic:
 | Edmonds-Karp     | $O(VE^2)$        | General purpose, simple to implement |
 | Dinic's          | $O(V^2 E)$       | General purpose, fast in practice    |
 | Capacity scaling | $O(E^2 \log U)$  | Large capacities                     |
-| Push-relabel     | $O(V^3)$         | Dense graphs                         |
+| [Push](/glossary/)-relabel     | $O(V^3)$         | Dense graphs                         |
 
 </div>
 

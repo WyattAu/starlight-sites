@@ -14,7 +14,7 @@ sidebar_position: 50
 
 ### Exercise 1: RESTful Controller
 
-**Problem:** Create a fully RESTful articles controller with all seven standard actions. Include strong parameters, before_action filters, and proper HTTP status codes for each response.
+**Problem:** Create a fully RESTful articles [controller](/glossary/) with all seven standard actions. [Include](/glossary/) strong parameters, before_action filters, and proper HTTP status codes for [each](/glossary/) response.
 
 ```ruby
 class ArticlesController < ApplicationController
@@ -133,7 +133,7 @@ end
 
 ### Exercise 3: Database Migration
 
-**Problem:** Write a migration that creates a `subscriptions` table with a polymorphic association to `subscribable` (articles or newsletters), adds an index for fast lookups, and includes a rollback-safe reversible migration.
+**Problem:** Write a [migration](/glossary/) that creates a `subscriptions` table with a polymorphic association to `subscribable` (articles or newsletters), adds an index for fast lookups, and includes a rollback-safe reversible migration.
 
 ```ruby
 class CreateSubscriptions < ActiveRecord::Migration[7.1]
@@ -159,13 +159,13 @@ class CreateSubscriptions < ActiveRecord::Migration[7.1]
 end
 ```
 
-**Solution:** `t.references` with `polymorphic: true` creates both `subscribable_type` (string) and `subscribable_id` (integer) columns with an index. The unique composite index prevents duplicate subscriptions. `null: false` with `default` enforces data constraints at the database level. The `down` method safely drops the table.
+**Solution:** `t.references` with `polymorphic: true` creates both `subscribable_type` ([string](/glossary/)) and `subscribable_id` (integer) columns with an index. The unique composite index prevents duplicate subscriptions. `null: false` with `default` enforces data constraints at the database level. The `down` [method](/glossary/) safely drops the table.
 
 ---
 
 ### Exercise 4: Service Object
 
-**Problem:** Implement a service object that handles the complete article publishing workflow: validating the article, updating its status, notifying subscribers, and logging the event. Include error handling with rollback semantics.
+**Problem:** Implement a service [object](/glossary/) that handles the complete article publishing workflow: validating the article, updating its status, notifying subscribers, and logging the event. Include error handling with rollback semantics.
 
 ```ruby
 class PublishArticle
@@ -332,5 +332,5 @@ end
 
 ## Cross-References
 
-- **[Site Home](../../):** Main landing page for ruby notes.
+- **[Site Home](../../):** Main landing page for [ruby](/glossary/) notes.
 - **Practice:** Practice problems for revision.

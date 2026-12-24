@@ -230,7 +230,7 @@ When analysing Cold War sources:
    American films, newsreels, and government publications framed the Cold War as a struggle between
    freedom and tyranny; Soviet sources framed it as anti-imperialist resistance.
 2. **Secret documents and memoranda**. The opening of Soviet, American, and Chinese archives has
-   transformed Cold War historiography. Internal memos often reveal genuine fears and calculations
+   transformed Cold War [historiography](/glossary/). Internal memos often reveal genuine fears and calculations
    hidden from public rhetoric.
 3. **Satellite imagery and reconnaissance**. U-2 photographs and satellite data played a direct
    role in events (e.g., Cuban Missile Crisis). Consider how intelligence shaped decision-making.

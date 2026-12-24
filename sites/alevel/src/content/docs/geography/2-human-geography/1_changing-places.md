@@ -25,7 +25,7 @@ forces. This topic explores how and why places change, examining the demographic
 cultural, and political processes that drive transformation. A central concept is the **sense of
 place**: the subjective and emotional attachment that individuals and communities have to a
 particular location. Understanding how and why places change is essential for evaluating
-regeneration strategies and their impacts on different social groups.
+[regeneration](/glossary/) strategies and their impacts on different social groups.
 
 ---
 
@@ -201,7 +201,7 @@ Places change as their populations evolve. Key processes include:
   ageing
 - **Suburbanisation**: Movement of population from urban centres to suburban areas, often driven by
   housing costs, perceived quality of life, and transport improvements
-- **Counter-urbanisation**: Movement from urban to rural areas, often associated with retirement,
+- **Counter-[urbanisation](/glossary/)**: Movement from urban to rural areas, often associated with retirement,
   remote working, and lifestyle choices
 - **Re-urbanisation**: Movement back into urban centres, often driven by regeneration, cultural
   attractions, and student populations

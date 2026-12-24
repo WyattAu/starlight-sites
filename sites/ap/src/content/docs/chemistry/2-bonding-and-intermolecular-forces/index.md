@@ -5,7 +5,7 @@ description: "This section covers bonding and intermolecular forces concepts, de
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Use the diagnostic tests to find out whether Bonding And Intermolecular Forces needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and bonding to reaction kinetics and [equilibrium](/glossary/). Use the diagnostic tests to find out whether Bonding And [Intermolecular Forces](/glossary/) needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Bonding And Intermolecular Forces
 
@@ -18,7 +18,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

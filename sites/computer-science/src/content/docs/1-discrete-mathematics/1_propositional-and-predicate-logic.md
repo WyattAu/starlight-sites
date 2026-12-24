@@ -347,7 +347,7 @@ Literals.
 - **1-SAT:** solvable in linear time (each clause is a single literal).
 - **2-SAT:** solvable in $O(n + m)$ time using the implication graph and strongly connected
   components, where $n$ is the number of variables and $m$ the number of clauses.
-- **3-SAT:** NP-complete (Cook--Levin theorem, 1971). This was the first problem proven NP-complete.
+- **3-SAT:** [NP-complete](/glossary/) (Cook--Levin theorem, 1971). This was the first problem proven NP-complete.
 
 **Theorem 1.4 (Cook--Levin).** SAT is NP-complete. Consequently, 3-SAT is also NP-complete.
 

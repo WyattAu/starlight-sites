@@ -27,7 +27,7 @@ background is assumed.
 
 ## Intuition
 
-A Python program is a list of definitions and actions, executed top to bottom.
+A Python program is a [list](/glossary/) of definitions and actions, executed top to bottom.
 Variables are *names bound to values*; not boxes; and the binding can be
 rebound at any time. The two skills this page builds are reading an expression
 from the inside out, and predicting a loop's behaviour by tracing a table. Both
@@ -41,7 +41,7 @@ Monte Carlo experiments are vectorised for exactly that reason.
 ## 1. Values, names, and types
 
 **Definition.** A **value** is a piece of data; a number, a string of
-characters, a list. A **name** (variable) is a label bound to a value by
+characters, a list. A **name** ([variable](/glossary/)) is a label bound to a value by
 **assignment**.
 
 ```python
@@ -52,7 +52,7 @@ temperatures = [36.6, 37.1, 36.9]   # a list of floats
 
 **Types.** Every value has one: `int` (integers), `float` (real numbers, to
 finite precision), `str` (text), `bool` (`True`/`False`), `list` (ordered
-sequences). The `type(x)` function returns it, and the distinction matters: `1 +
+sequences). The `type(x)` [function](/glossary/) returns it, and the distinction matters: `1 +
 1` is `2` but `"1" + "1"` is `"11"`; string concatenation, because `+` on
 strings means *join*.
 
@@ -66,7 +66,7 @@ def area(radius):
 ```
 
 The `def` keyword defines it; `return` produces the result. The triple-quoted
-string is the docstring; the function's own documentation, readable by
+string is the [docstring](/glossary/); the function's own documentation, readable by
 `help(area)`. Everything the courses define is written this way, and reading the
 docstring before the body is the habit that makes unfamiliar code navigable.
 
@@ -83,13 +83,13 @@ else:
 ```
 
 The `for` loop iterates over a *sequence*; a list, a string (character by
-character), a range. The `range(n)` object produces `0, 1, \dots, n-1`; the
+character), a range. The `range(n)` [object](/glossary/) produces `0, 1, \dots, n-1`; the
 `range(a, b)` object produces $a, a+1, \dots, b-1$; the upper bound excluded,
 which is the convention every later page follows when indexing.
 
 ## 2. List comprehensions: the mental model
 
-**Definition.** A **list comprehension** builds a list from another list by an
+**Definition.** A **[list comprehension](/glossary/)** builds a list from another list by an
 expression and an optional condition:
 
 ```python
@@ -110,7 +110,7 @@ one operation, applied to every element; transfers exactly.
 ## 3. NumPy: arrays as vectors
 
 **Definition.** A **NumPy array** is an $n$-dimensional grid of numbers, all of
-the same type, with operations applied elementwise.
+the same [type](/glossary/), with operations applied elementwise.
 
 ```python
 import numpy as np
@@ -131,7 +131,7 @@ coin_flips = rng.random(10000) < 0.5    # ten thousand fair coin flips
 print(coin_flips.mean())                # ~0.5 -- and the SE shrinks as 1/sqrt(n)
 ```
 
-The seed matters and is a principle, not a convenience: a seeded generator
+The seed matters and is a principle, not a convenience: a seeded [generator](/glossary/)
 makes every experiment *reproducible*, so a claim checked once stays checked.
 The ML courses seed every random experiment for exactly that reason.
 
@@ -175,7 +175,7 @@ learning to check the theorem.
 
 **Answers.**
 (1) `[0, 1, 2, 0, 1, 2, 0]`; remainders on division by 3.
-(2) `float`; Python 3's `/` is true division, always producing a float;
+(2) `float`; Python 3's `/` is true division, always producing a [float](/glossary/);
 `//` is integer division.
 (3) `def median3(a, b, c): return sorted([a, b, c])[1]`; sorting places the
 median at index 1.

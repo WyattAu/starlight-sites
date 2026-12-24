@@ -31,7 +31,7 @@ Attempt these from memory before reading.
 Ordinary calculus finds the point where a function has a minimum: you vary a
 number, the output is a number. The calculus of variations varies a whole
 function: the unknown is a curve $y(x)$, the output is a number such as the
-time of descent or the potential energy of a hanging chain, and you seek the
+time of descent or the [potential energy](/glossary/) of a hanging chain, and you seek the
 curve that makes that number stationary. The number is a *functional*, a map
 from functions to reals written as an integral,
 
@@ -90,7 +90,7 @@ retires the chapter-3 Ponder: the proof lives here, complete.
 
 ### 18.2 The brachistochrone: the fastest slide
 
-**Problem.** A bead starts at rest at $A$ and slides without friction along a
+**Problem.** A bead starts at rest at $A$ and slides without [friction](/glossary/) along a
 wire to a lower point $B$. Which wire shape gives the shortest travel time?
 Time is the functional: with $y$ measured *downward* from $A$, energy
 conservation gives $v = \sqrt{2gy}$ and $ds = \sqrt{1 + y'^2}\, dx$, so
@@ -161,7 +161,7 @@ metre*, as for a suspension-bridge cable carrying a heavy deck; the free
 chain's load is uniform per *arc length*, and that difference reshapes cosh
 out of a quadratic. Near the lowest point a catenary and its parabola
 approximation nearly coincide, which is why the naked eye cannot separate
-them -- a power line sagging between pylons is a catenary, a bridge cable is
+them -- a [power](/glossary/) line sagging between pylons is a catenary, a bridge cable is
 a parabola, and the distinction is a standard exam trap.
 
 Flip the catenary upside down and it becomes the strongest arch: an inverted
@@ -220,7 +220,7 @@ physics chooses minimisers.
 difference and therefore zero *mean curvature*: that is what the
 minimal-surface condition says. A soap bubble is a different variational
 problem. It encloses gas at pressure $\Delta p$ above the ambient air, and the
-stationary condition balances surface energy against pressure work,
+stationary condition balances surface energy against pressure [work](/glossary/),
 $\gamma\, dA = \Delta p\, dV$. For a sphere this reads
 
 $$
@@ -321,7 +321,7 @@ where dots now mean $d/d\lambda$. The coordinate $\phi$ is absent from the
 integrand, so $\partial S/\partial \dot\phi =
 R \sin^2\theta\, \dot\phi / \sqrt{\dot\theta^2 + \sin^2\theta \dot\phi^2}$ is
 conserved along the path -- Clairaut's relation in embryonic form, and the
-same cyclic-coordinate mechanism that gave momentum conservation in chapter
+same cyclic-coordinate mechanism that gave [momentum](/glossary/) conservation in chapter
 3. Its consequences: the extremal paths are arcs of **great circles**,
 circles whose centre is the sphere's centre. Meridians of longitude are great
 circle arcs, as is the equator.
@@ -419,7 +419,7 @@ Slots 4 and 8: for slot 4, compare how much speed each curve buys in the first s
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** A continuous function whose integral against every smooth endpoint-vanishing test function is zero must vanish identically on the interval. **2.** It isolates any suspected nonzero spot of the integrand: smooth, compactly supported inside the neighbourhood where the function keeps its sign, it turns the integral strictly positive or negative there, contradicting the hypothesis. **3.** $T = \int ds/v$ with $ds = \sqrt{1+y'^2}\,dx$ and $v = \sqrt{2gy}$, so the integrand is $\sqrt{(1+y'^2)/(2gy)}$; the functional rewards early speed, not short length. **4.** The circle buys speed too slowly near the top; dropping steeply at the start converts height into velocity sooner, and the extra path length is repaid with interest, so the cycloid beats every circular arc. **5.** No explicit $x$ means the Beltrami combination $F - y' \partial F/\partial y'$ is constant; for $\sqrt{(1+y'^2)/y}$ it evaluates to $1/\sqrt{y(1+y'^2)} = \text{const}$, i.e. $y(1+y'^2) = 2a$. **6.** Load placement differs: chain weight is uniform per arc length, deck weight per horizontal metre; the first variation then produces cosh in one case and a quadratic in the other. **7.** The multiplier $\lambda$ adjoins the fixed-arc-length constraint to the energy functional, making the augmented integrand $(wy + \lambda)\sqrt{1+y'^2}$; the constraint enforces inextensibility of the chain. **8.** With $y = a(1-\cos\theta)$ the speed is $\sqrt{2ga(1-\cos\theta)}$ and $ds = 2a\sin(\theta/2)\,d\theta$, so $dt = \sqrt{a/g}\, d\theta$ and the total is $\pi\sqrt{a/g}$, no matter the release point -- adapted from Taylor's ch. 6 treatment.
+**1.** A continuous function whose integral against every smooth endpoint-vanishing test function is zero must vanish identically on the interval. **2.** It isolates any suspected nonzero spot of the integrand: smooth, compactly supported inside the neighbourhood where the function keeps its sign, it turns the integral strictly positive or negative there, contradicting the hypothesis. **3.** $T = \int ds/v$ with $ds = \sqrt{1+y'^2}\,dx$ and $v = \sqrt{2gy}$, so the integrand is $\sqrt{(1+y'^2)/(2gy)}$; the functional rewards early speed, not short length. **4.** The circle buys speed too slowly near the top; dropping steeply at the start converts height into [velocity](/glossary/) sooner, and the extra path length is repaid with interest, so the cycloid beats every circular arc. **5.** No explicit $x$ means the Beltrami combination $F - y' \partial F/\partial y'$ is constant; for $\sqrt{(1+y'^2)/y}$ it evaluates to $1/\sqrt{y(1+y'^2)} = \text{const}$, i.e. $y(1+y'^2) = 2a$. **6.** Load placement differs: chain weight is uniform per arc length, deck weight per horizontal metre; the first variation then produces cosh in one case and a quadratic in the other. **7.** The multiplier $\lambda$ adjoins the fixed-arc-length constraint to the energy functional, making the augmented integrand $(wy + \lambda)\sqrt{1+y'^2}$; the constraint enforces inextensibility of the chain. **8.** With $y = a(1-\cos\theta)$ the speed is $\sqrt{2ga(1-\cos\theta)}$ and $ds = 2a\sin(\theta/2)\,d\theta$, so $dt = \sqrt{a/g}\, d\theta$ and the total is $\pi\sqrt{a/g}$, no matter the release point -- adapted from Taylor's ch. 6 treatment.
 
 The trap on this block is optimizing the wrong currency: the brachistochrone minimizes time and the catenary minimizes energy, and each curve is the fingerprint of its own integrand -- swap them and every derivation quietly dies.
 

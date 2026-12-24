@@ -9,7 +9,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-The C++ compilation pipeline transforms human-readable source code into machine-executable binary through a series of stages. The preprocessor is a text manipulation engine that handles file inclusion and macros before the compiler understands C++ syntax. The frontend then parses tokens into an abstract syntax tree, validates semantics, and generates intermediate representation. Understanding these stages helps you debug cryptic compiler errors, optimise build times, and appreciate why modules represent such a significant improvement over the textual inclusion model.
+The C++ compilation pipeline transforms human-readable source code into machine-executable binary through a series of stages. The preprocessor is a text manipulation engine that handles file inclusion and macros before the [compiler](/glossary/) understands C++ [syntax](/glossary/). The frontend then parses tokens into an abstract syntax [tree](/glossary/), validates [semantics](/glossary/), and generates intermediate representation. Understanding these stages helps you debug cryptic compiler errors, optimise build times, and appreciate why modules represent such a significant improvement over the textual inclusion model.
 
 Understanding the translation stages are critical for debugging compilation errors, optimizing build
 Times, and understanding.
@@ -28,7 +28,7 @@ only knows tokens.
    copy-pastes its entire contents into the current file. This explains why C++ compilation is slow:
    a single `.cpp` file often expands to tens of thousands of lines of code after headers are
    merged.
-2. **Macro Expansion (`#define`):** Token replacement. This happens blindly, disregarding scope or
+2. **Macro Expansion (`#define`):** Token replacement. This happens blindly, disregarding [scope](/glossary/) or
    namespaces.
 3. **Conditional Compilation (`#ifdef`):** Text is stripped or kept based on conditions.
 
@@ -103,7 +103,7 @@ FunctionDecl 0x... <line:3:1, line:5:1> line:3:5 main 'int ()'
 ## Stage 3: Intermediate Representation (IR)
 
 The AST is translated into an **Intermediate Representation**. This is an architecture-agnostic
-Assembly language. This is where the majority of optimizations (inlining, loop unrolling,
+Assembly language. This is where the majority of optimizations (inlining, [loop](/glossary/) unrolling,
 Vectorization) occur.
 
 - **GCC:** Uses GIMPLE and RTL.
@@ -160,7 +160,7 @@ g++ -S -masm=intel -O3 main.cpp -o main.s
 
 ## Stage 5: The Object File
 
-The Assembler converts the textual assembly (`.s`) into a relocatable object file (`.o` or `.obj`).
+The Assembler converts the textual assembly (`.s`) into a relocatable [object](/glossary/) file (`.o` or `.obj`).
 This file contains machine code, but it is not executable. It contains placeholders for memory
 Addresses (symbols) that are outside the current TU.
 
@@ -181,8 +181,8 @@ Programming and embedded work.
 | :------------ | :----------------- | :---------------------------------------------------------------------------------------------------------- |
 | **`.text`**   | Executable Code    | The actual machine instructions (read-only, executable).                                                    |
 | **`.data`**   | Initialized Data   | Global/Static variables with non-zero values (read-write).                                                  |
-| **`.bss`**    | Uninitialized Data | Global/Static variables initialized to zero. Does not take space on disk; allocated at runtime.             |
-| **`.rodata`** | Read-Only Data     | String literals, constants, switch tables (`const static`).                                                 |
+| **`.bss`**    | Uninitialized Data | Global/Static variables initialized to zero. Does not take space on disk; allocated at [runtime](/glossary/).             |
+| **`.rodata`** | Read-Only Data     | [String](/glossary/) literals, constants, switch tables (`const static`).                                                 |
 | **`.symtab`** | Symbol Table       | List of functions/variables defined in this file (exported) and required by this file (imported/undefined). |
 
 </div>
@@ -232,7 +232,7 @@ dumpbin /SYMBOLS main.obj
 </Tabs>
 
 The compiler produces a collection of **Object Files**. These files contain optimized machine code
-but rely on "Undefined Symbols" (like `std::cout` or function calls to other files). They cannot run
+but rely on "Undefined Symbols" (like `std::cout` or [function](/glossary/) calls to other files). They cannot run
 yet. Resolving these symbols is the job of the **Linker**.
 
 ---
@@ -279,7 +279,7 @@ Detect type mismatches.
 
 Macros are textual substitution with no understanding of C++ scope, types, or namespaces. This
 Causes a category of bugs that no other C++ feature can produce.
-**Problem 1: Argument evaluation side effects.**
+**Problem 1: [Argument](/glossary/) evaluation side effects.**
 
 ```cpp
 #include <cstdio>
@@ -311,7 +311,7 @@ instead:
 constexpr int square(int x) \{ return x * x; \}  // Safe: evaluates argument once
 ```
 
-**Problem 3: Name shadowing.**
+**Problem 3: Name [shadowing](/glossary/).**
 
 ```cpp
 #include <vector>
@@ -538,7 +538,7 @@ Each relocation entry specifies:
 - **Offset:** Where in the section to patch.
 - **Type:** How to apply the patch (absolute, PC-relative, GOT-relative, etc.).
 - **Symbol:** Which symbol's address to use.
-- **Addend:** An optional constant offset.
+- **Addend:** An optional [constant](/glossary/) offset.
 The linker resolves these relocations by computing the final virtual address of each symbol and
 Writing it into the appropriate location in the machine code.
 

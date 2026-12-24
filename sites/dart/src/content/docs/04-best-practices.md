@@ -27,7 +27,7 @@ categories:
 - Avoid usage of `dynamic` and `Object` declaration, always use `var` or explicit typing.
 - Follow the order of `const` >> `final` >> `var` with no nullability specifier >> `final late` >>
   `var?`.
-- Avoid non const top-level variables.
+- Avoid non [const](/glossary/) top-level variables.
 - Favor immutable data classes (with `freezed` or `equatable`).
 
 ### Typing
@@ -51,13 +51,13 @@ categories:
 ### Error Handling
 
 - Catch specific exceptions (`on SomeException`), not just all `catch (e)`.
-- Use `rethrow` when needed to preserve stack traces.
+- Use `rethrow` when needed to preserve [stack](/glossary/) traces.
 
 ## Flutter Best Practices
 
 ### State Management
 
-- Prefer Provider, Riverpod, Bloc, or GetX over `setState`
+- Prefer [Provider](/glossary/), [Riverpod](/glossary/), Bloc, or GetX over `setState`
 - Avoid global state unless necessary (e.g., use scoped providers).
 - Follow BLoC/Cubit or MVVM patterns.
 - Keep UI (Widgets) and business logic (Models/Controllers) separate.
@@ -86,12 +86,12 @@ categories:
 
 - Use `LayoutBuilder`, `MediaQuery` or `SafeArea`.
 - Test on multiple screen sizes (e.g., using `DevicePreview`).
-- Add semantic labels (`Semantics` widget), use `ExcludeSemantics` where needed.
-- Support dynamic text sizing (`TextScaler`).
+- Add semantic labels (`Semantics` [widget](/glossary/)), use `ExcludeSemantics` where needed.
+- Support [dynamic](/glossary/) text sizing (`TextScaler`).
 - Use `intl` package with ARB files or `flutter_localizations`.
 - Define a consistent `ThemeData` in `MaterialApp`.
 - Use `ThemeExtensions` for custom theming (Flutter 3+).
-- Use named routes with `go_router` for deep linking and simplified navigation.
+- Use [named routes](/glossary/) with `go_router` for deep linking and simplified navigation.
 
 ### Performance
 
@@ -133,13 +133,13 @@ categories:
 
 **Why it matters:** Following best practices means fewer bugs, better performance, and more maintainable code. These patterns aren't arbitrary, they're solutions to real problems that have plagued developers for years.
 
-**The key insight:** The most important best practice is using null safety and avoiding `dynamic`these two choices prevent the majority of runtime errors in Dart and Flutter applications.
+**The key insight:** The most important best practice is using null safety and avoiding `dynamic`these two choices prevent the majority of runtime errors in [Dart](/glossary/) and Flutter applications.
 
 ## Common Pitfalls
 
 1. Neglecting to normalise database designs, leading to data redundancy and update anomalies.
 
-2. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+2. Misunderstanding the difference between a stack (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 3. Writing pseudocode that is too language-specific rather than using standard algorithmic

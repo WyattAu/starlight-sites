@@ -18,7 +18,7 @@ sources:
 There is no national driver's license in the United States. Each state's
 DMV (or RMV, DPS, MVD, DOT, the names differ) sets its own requirements,
 fees, and testing formats. What the states share is the **graduated
-driver licensing (GDL)** framework: a learner's permit stage, an
+driver licensing (GDL)** framework: a [learner's permit](/glossary/) stage, an
 intermediate/provisional stage with night and passenger limits, and a
 full unrestricted license.
 
@@ -39,7 +39,7 @@ State knowledge tests draw on the same core domains, sourced from the
 federal MUTCD and each state's driver handbook:
 
 - Road signs: regulatory (white/red), warning (yellow), and guide (green/blue)
-- Right-of-way rules at four-way stops, T-intersections, and turn lanes
+- [Right-of-way](/glossary/) rules at four-way stops, T-intersections, and turn lanes
 - Speed management: basic speed law, school and work zones
 - Alcohol and drug limits: zero-tolerance for drivers under 21
 - Safe following distances and hazard perception

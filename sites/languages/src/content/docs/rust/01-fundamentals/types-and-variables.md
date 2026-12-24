@@ -16,7 +16,7 @@ description: "Study notes for Types and Variables with worked examples, practice
 
 ## Intuition
 
-Rust's type system is its core safety mechanism. Every value has a definite type known at compile time, enabling the compiler to verify memory safety without runtime checks. Ownership and borrowing replace garbage collection by tracking which part of the code is responsible for each piece of data. Move semantics prevent accidental sharing, and the borrow checker ensures references never outlive the data they point to, eliminating use-after-free bugs at compile time.
+Rust's type system is its core safety mechanism. Every value has a definite type known at compile time, enabling the compiler to verify memory safety without runtime checks. [Ownership](/glossary/) and [borrowing](/glossary/) replace [garbage collection](/glossary/) by tracking which part of the code is responsible for each piece of data. Move semantics prevent accidental sharing, and the borrow checker ensures references never outlive the data they point to, eliminating use-after-free bugs at compile time.
 
 ## Integer Types
 
@@ -438,7 +438,7 @@ For interning strings at runtime (deduplicating identical strings), use the `str
 
 ## Type Inference
 
-Rust's type inference is local and flow-insensitive. The compiler infers types from usage within a
+Rust's [type inference](/glossary/) is local and flow-insensitive. The compiler infers types from usage within a
 Single function body but does not perform interprocedural type inference. This is a deliberate
 Design choice with two concrete benefits. First, because each function body is type-checked
 independently, compilation scales linearly with the number of functions rather than
@@ -860,7 +860,7 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Control Flow and Pattern Matching](/rust/01-fundamentals/control-flow/): Shows how to use variables and types in conditional expressions and pattern matching constructs.
+- [Control Flow and Pattern Matching](/rust/01-fundamentals/control-flow/): Shows how to use variables and types in conditional expressions and [pattern matching](/glossary/) constructs.
 - [Ownership and Borrowing](/rust/02-ownership-borrowing/ownership/): Explains how variable ownership and borrowing rules enforce memory safety at compile time.
 - [Structs and Enums](/rust/03-structs-enums/): Demonstrates how to create custom types using the primitive types and variables covered here.
 - [Traits and Generics](https://kotlin.wyattau.com/intermediate/generics/): Extends the type system with polymorphism and shared behaviour across different types.

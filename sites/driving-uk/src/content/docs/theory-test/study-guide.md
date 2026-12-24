@@ -5,7 +5,7 @@ description: "Study notes for Theory Test with worked examples, practice problem
 
 # Theory Test
 
-This section covers theory test concepts and provides practice questions for driving (uk) preparation.
+This section covers [theory test](/glossary/) concepts and provides practice questions for driving (uk) preparation.
 
 ## Key Concepts
 
@@ -128,7 +128,7 @@ centre, and you must pass both.
 
 ### Hazard perception
 
-- 14 video clips, each with at least one developing hazard (one clip
+- 14 [video clips](/glossary/), each with at least one [developing hazard](/glossary/) (one clip
   scores two hazards); the pass mark is 44 out of 75.
 - Click when the hazard begins to develop -- clicking too early, too
   late, or in a rhythm scores zero for that clip.
@@ -137,7 +137,7 @@ centre, and you must pass both.
 
 ### Booking facts
 
-- Book with your provisional licence number; the fee is £23 for cars.
+- Book with your [provisional licence](/glossary/) number; the fee is £23 for cars.
 - Fail either part and you resit the whole test, both parts, after
   three clear working days.
 

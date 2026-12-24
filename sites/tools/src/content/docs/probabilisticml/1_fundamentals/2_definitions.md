@@ -1884,7 +1884,7 @@ $\mathcal{M}$.
 
 ## Common Pitfalls
 
-1. Not making connections between different topics within the subject to build a coherent
+1. Not making connections between different topics within the subject to [build](/glossary/) a coherent
    understanding.
 
 2. Ignoring feedback from marked work and failing to address recurring weaknesses.

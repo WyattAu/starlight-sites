@@ -22,8 +22,8 @@ description: "The following are conserved in all known interactions: Comprehensi
 The following are conserved in all known interactions:
 
 - Energy $E$
-- Momentum $\mathbf{p}$
-- Angular momentum $\mathbf{L}$
+- [Momentum](/glossary/) $\mathbf{p}$
+- [Angular momentum](/glossary/) $\mathbf{L}$
 - Electric charge $Q$
 - Colour charge
 - Baryon number $B$ (each quark has $B = 1/3$)
@@ -152,7 +152,7 @@ Is the decay $\pi^0 \to e^+ + e^-$ allowed?
   has $P = +1$. Therefore $P$ is violated.
 
 Since parity is conserved in electromagnetic interactions, this decay cannot proceed
-Electromagnetically. It can only proceed via the weak interaction (through a Two-photon intermediate
+Electromagnetically. It can only proceed via the weak interaction (through a Two-[photon](/glossary/) intermediate
 state), making it extremely suppressed: $\mathrm{BR}(\pi^0 \to e^+e^-) \approx 6.5 \times 10^{-8}$.
 
 </details>

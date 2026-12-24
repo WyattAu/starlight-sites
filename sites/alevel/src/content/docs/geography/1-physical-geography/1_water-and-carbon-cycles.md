@@ -121,7 +121,7 @@ The **storm hydrograph** shows how river discharge responds to a rainfall event:
 - Impermeable rock (e.g., granite, clay)
 - Steep gradients encouraging overland flow
 - Saturated soil (antecedent moisture)
-- Urbanisation (impermeable surfaces, drains)
+- [Urbanisation](/glossary/) (impermeable surfaces, drains)
 - Deforestation (reduced interception and infiltration)
 
 **Factors decreasing peak discharge and increasing lag time:**

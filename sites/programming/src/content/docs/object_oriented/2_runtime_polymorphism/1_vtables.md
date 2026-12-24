@@ -21,14 +21,14 @@ categories:
 
 ## Virtual Functions and Dispatch Tables (vtables)
 
-Virtual functions are the foundation of runtime polymorphism in C++. When a member function is
-Declared `virtual`. The call is resolved at runtime based on the object"s dynamic type through the
+Virtual functions are the foundation of [runtime](/glossary/) [polymorphism](/glossary/) in C++. When a member [function](/glossary/) is
+Declared `virtual`. The call is resolved at runtime based on the [object](/glossary/)"s dynamic type through the
 Vtable dispatch mechanism. This section covers the `virtual` keyword, the vptr/vtable ABI, dispatch
 Costs, and the `final`/`override` specifiers.
 
 ## 1.1 The `virtual` Keyword
 
-A member function declared `virtual` in a base class enables **dynamic dispatch**: the function
+A member function declared `virtual` in a base [class](/glossary/) enables **dynamic dispatch**: the function
 Called depends on the **runtime type** of the object, not the static type of the pointer or
 Reference through which it is invoked [N4950 S13.3.2].
 
@@ -81,13 +81,13 @@ Mechanism.
 ## 1.2 The vptr/vtable Mechanism
 
 The implementation of virtual dispatch is not specified by the C++ Standard -- the Standard only
-Prescribes the _observable behavior_. However, virtually every mainstream compiler (GCC, Clang,
+Prescribes the _observable behavior_. However, virtually every mainstream [compiler](/glossary/) (GCC, Clang,
 MSVC) uses the **vtable** (virtual function table) model, codified in the
 [Itanium C++ ABI](https://itanium-cxx-abi.github.io/cxx-abi/abi.html).
 
 The mechanism works as follows:
 
-1. **One vtable per polymorphic class.** The compiler generates a hidden static array of function
+1. **One vtable per polymorphic class.** The compiler generates a hidden static [array](/glossary/) of function
    pointers -- the vtable -- for every class that has at least one virtual function or inherits from
    a polymorphic class.
 
@@ -158,7 +158,7 @@ Key observations:
 
 - The slot indices for `f` and `g` are preserved across the hierarchy. `Derived::f` occupies the
   same slot as `Base::f`. This is what makes virtual dispatch $O(1)$: the slot index is a
-  compile-time constant.
+  compile-time [constant](/glossary/).
 - `Derived` adds a new slot for `h` at the next available index.
 - The vtable also stores a pointer to `std::type_info` for RTTI support.
 
@@ -174,7 +174,7 @@ Object. The dispatch sequence is:
 Since $k$ is a compile-time constant determined by the function declaration order in the class, and
 the vptr offset within the object is also a compile-time constant (0 in the Itanium ABI), both
 Memory accesses are at fixed, known offsets. The total work is two memory loads and one indirect
-Branch, independent of the depth or breadth of the inheritance hierarchy. Therefore, virtual
+Branch, independent of the depth or breadth of the [inheritance](/glossary/) hierarchy. Therefore, virtual
 Dispatch is $O(1)$.
 
 ## 1.3 Vtable Layout: `sizeof` Demonstration
@@ -423,7 +423,7 @@ By [N4950 S11.9.3], during the execution of a constructor for class `B` (where `
    constructor body. Any virtual call during `A`'s construction dispatches through `A::vtable`.
 2. After `A`'s constructor completes, control enters `B`'s constructor. The vptr is set to
    `B::vtable`. Virtual calls during `B`'s construction dispatch through `B::vtable`.
-3. During destruction, the process reverses: `B`'s destructor runs first (vptr = `B::vtable`), then
+3. During destruction, the [process](/glossary/) reverses: `B`'s destructor runs first (vptr = `B::vtable`), then
    `A`'s destructor runs (vptr = `A::vtable`).
 
 This is necessary for correctness: calling `Derived::do_work()` before the `Derived` members are
@@ -491,7 +491,7 @@ Program.
 
 ## 1.8 NVI (Non-Virtual Interface) Pattern
 
-The **Non-Virtual Interface** pattern makes all public member functions non-virtual and delegates to
+The **Non-Virtual [Interface](/glossary/)** pattern makes all public member functions non-virtual and delegates to
 Private virtual functions. This provides a stable public API while allowing customization through
 Virtual dispatch:
 
@@ -544,7 +544,7 @@ The NVI pattern ensures that:
 - Pre-conditions and post-conditions are checked in the non-virtual wrapper (cannot be bypassed by a
   derived class override).
 - The virtual function signature is a stable extension point.
-- Template Method is easier to implement since the non-virtual function controls the algorithm
+- [Template Method](/glossary/) is easier to implement since the non-virtual function controls the [algorithm](/glossary/)
   skeleton.
 
 ## 1.9 Multiple Inheritance vtable Layout
@@ -588,7 +588,7 @@ C object:
   offset 24:  c_val
 ```
 
-When calling `fb()` through a `B*`. The compiler generates a **thunk** -- a small code stub that
+When calling `fb()` through a `B*`. The compiler generates a **thunk** -- a small code [stub](/glossary/) that
 Adjusts the `this` pointer by the offset between the `B` subobject and the `C` complete object
 before jumping to `C::fb`. This thunk is stored in `B`'s vtable within `C`'s vtable structure.
 
@@ -649,13 +649,13 @@ Access.
 
 ## Common Pitfalls
 
-**1. Forgetting `override`:** Without `override`A misspelled function name or wrong parameter type
+**1. Forgetting `override`:** Without `override`A misspelled function name or wrong [parameter](/glossary/) type
 Silently creates a new function that **hides** (not overrides) the base version. Always use
 `override` on every function intended to be virtual dispatch.
 
 **2. Virtual functions in constructors/destructors:** As shown in section 1.7, virtual dispatch does
 not work as expected during construction and destruction. Never call virtual functions that rely on
-Derived-class state from a base class constructor or destructor.
+Derived-class [state](/glossary/) from a base class constructor or destructor.
 
 **3. Diamond inheritance without `virtual`:** If two intermediate classes both inherit from the same
 Base non-virtually, the most-derived class contains two copies of the base. This causes ambiguity
@@ -680,10 +680,10 @@ struct Derived : Base {
 
 **5. Overhead of virtual dispatch in tight loops:** While the per-call overhead is small (~2--5
 Cycles), the inability to inline virtual calls prevents a wide range of optimizations. If a function
-is called in a tight inner loop and the target is always the same, consider devirtualization (mark
+is called in a tight inner [loop](/glossary/) and the target is always the same, consider devirtualization (mark
 the class or function `final`) or CRTP/deducing-this for static dispatch.
 
-**6. Virtual functions and move semantics:** Virtual functions cannot be templated. If you need a
+**6. Virtual functions and move [semantics](/glossary/):** Virtual functions cannot be templated. If you need a
 Type-parameterized operation that is dispatched at runtime, you must use a type-erased mechanism
 (e.g., `std::function`A virtual wrapper) rather than a virtual template.
 

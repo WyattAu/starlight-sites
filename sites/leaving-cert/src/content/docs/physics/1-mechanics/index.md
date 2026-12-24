@@ -5,7 +5,7 @@ description: "This section covers mechanics concepts, definitions, and applicati
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers key physical principles, from classical mechanics to modern physics. Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Mechanics
 
@@ -24,7 +24,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

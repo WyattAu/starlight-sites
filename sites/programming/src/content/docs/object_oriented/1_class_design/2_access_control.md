@@ -23,11 +23,11 @@ categories:
 
 C++ provides fine-grained access control through `public`, `protected` and `private` specifiers, Plus
 the `friend` mechanism for granting selective access to non-members. Access control is enforced
-Entirely at compile time with zero runtime cost.
+Entirely at compile time with zero [runtime](/glossary/) cost.
 
 ## 2.1 Access Specifiers [N4950 S14.2]
 
-A class member can be declared with one of three access specifiers [N4950 S14.3.1]:
+A [class](/glossary/) member can be declared with one of three access specifiers [N4950 S14.3.1]:
 
 <div class="table-wrap">
 
@@ -46,7 +46,7 @@ Applies to all members declared after it until another access specifier is encou
 And only if the access rules in [N4950 S14.3] permit it. The three access specifiers define the
 Following accessibility sets:
 
-- `public`: the member is a member of the _access interface_ of the class and is accessible from
+- `public`: the member is a member of the _access [interface](/glossary/)_ of the class and is accessible from
   anywhere the class itself is accessible [N4950 S14.3.1.1].
 - `protected`: the member is accessible from member functions and friends of the class, and from
   member functions and friends of derived classes [N4950 S14.3.1.2].
@@ -99,9 +99,9 @@ int main() {
 ### Proof: Access Control is Compile-Time Only
 
 The access rules in [N4950 S14.3] apply during _name lookup_ and _access checking_, which are phases
-of translation (compilation). The generated object code contains no guards, checks, or indirections
+of translation (compilation). The generated [object](/glossary/) code contains no guards, checks, or indirections
 Related to access control. Therefore, the cost is provably zero at runtime: the access specifier
-does not affect the object layout, function calling convention, or any aspect of the execution
+does not affect the object layout, [function](/glossary/) calling convention, or any aspect of the execution
 Model.
 
 ## 2.2 Class vs Struct
@@ -117,7 +117,7 @@ static_assert(sizeof(S) == sizeof(C));
 ```
 
 :::tip
-`class` for types that maintain invariants and require encapsulation.
+`class` for types that maintain invariants and require [encapsulation](/glossary/).
 
 ## 2.3 Friend Declarations [N4950 S14.3]
 
@@ -138,7 +138,7 @@ non-public members. The key properties are:
 3. **Not inherited.** If `A` declares `B` as a friend, and `C` inherits from `B`, `C` does **not**
    have access to `A`'s private members.
 4. **Friendship is not a membership declaration.** A friend function is not a member of the class.
-   It does not have a `this` pointer and is not found by name lookup within the class scope (unless
+   It does not have a `this` pointer and is not found by name lookup within the class [scope](/glossary/) (unless
    it is also declared as a member).
 
 ```cpp
@@ -201,10 +201,10 @@ Class being accessed. If `A` grants friendship to `B`And `B` grants friendship t
 Check for `C` accessing `A`'s private members examines whether `C` is a friend of `A`. Since `C` is
 not declared as a friend of `A`Access is denied.
 
-Similarly, inheritance is irrelevant to friendship: [N4950 S14.3] specifies that "a member of a
+Similarly, [inheritance](/glossary/) is irrelevant to friendship: [N4950 S14.3] specifies that "a member of a
 Derived class... Has no special access to members of a base class" except through the normal access
 Specifiers. Since `C` inherits from `B`And `B` is a friend of `A`, `C` is not a friend of `A` by The
-same argument.
+same [argument](/glossary/).
 
 ## 2.4 Friend Classes and Member Functions
 
@@ -293,7 +293,7 @@ int main() {
 
 Hidden friends are the preferred idiom for defining operators in modern C++ because:
 
-1. They do not pollute the enclosing namespace.
+1. They do not pollute the enclosing [namespace](/glossary/).
 2. They are only found when the associated class is in scope, preventing unintended overload
    resolution.
 3. They have access to private members without needing a separate friend declaration outside the
@@ -306,7 +306,7 @@ Friendship should be used sparingly. The two most common legitimate use cases ar
 1. **Symmetric binary operators**: When the left operand does not belong to the class (e.g.,
    `ostream& operator&lt;&lt;(ostream&, const T&)` or
    `Vector operator*(const Matrix&, const Vector&)`).
-2. **Factory patterns**: When a factory function needs access to a private constructor.
+2. **[Factory](/glossary/) patterns**: When a factory function needs access to a private constructor.
 3. **Internal helpers**: When a utility function needs deep access but should not be a member.
 
 ## 2.7 Access Control and Inheritance
@@ -500,8 +500,8 @@ public:
 
 ### `final` Enables Devirtualization
 
-`final` enables **devirtualization**: if the compiler can prove that a virtual call targets a
-`final` class or method, it can replace the indirect call with a direct call or even inline the
+`final` enables **devirtualization**: if the [compiler](/glossary/) can prove that a virtual call targets a
+`final` class or [method](/glossary/), it can replace the indirect call with a direct call or even inline the
 Function. This is because `final` provides a static guarantee that no further override exists,
 Eliminating the need for runtime dispatch.
 
@@ -640,19 +640,19 @@ Linkage (multiple definitions are allowed across translation units) but has no e
 - **Assuming friendship is transitive or inherited.** If `A` declares `B` as a friend, and `C`
   inherits from `B`, `C` does **not** have access to `A`'s private members. Each class controls its
   own friendship independently.
-- **Using `protected` data members.** While syntactically legal, `protected` data members break
+- **Using `protected` data members.** While syntactically legal, `protected` data members [break](/glossary/)
   encapsulation because any derived class can modify them directly without the base class's
   knowledge. Prefer `protected` member functions (getters/setters) or `private` data with
   `protected` accessors.
 - **Forgetting that `class` defaults to `private` and `struct` defaults to `public`.** A `struct`
   with no access specifier has public members by default, which can accidentally expose
   implementation details. Always be explicit about access specifiers.
-- **Overusing friendship.** Every `friend` declaration creates a tight coupling between two classes.
+- **Overusing friendship.** Every `friend` declaration creates a tight [coupling](/glossary/) between two classes.
   Prefer public interfaces, member functions, or the hidden friend idiom for operators. Reserve
   friendship for cases where no alternative exists (symmetric operators, factories).
-- **Private inheritance confusion.** Private inheritance is not a substitute for composition. It
+- **Private inheritance confusion.** Private inheritance is not a substitute for [composition](/glossary/). It
   inherits the base class's layout (vtable, sizeof), which increases coupling. Use composition
-  (member variable) unless you specifically need `protected` member access or virtual function
+  (member [variable](/glossary/)) unless you specifically need `protected` member access or virtual function
   overriding.
 - **Friend function name hiding.** A friend function defined inside a class body (hidden friend) is
   not found by unqualified lookup outside of ADL. If you need the function to be callable without

@@ -54,7 +54,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Gaokao (高考) is the National College Entrance Examination of China, one of the most important and most gruelling examinations in the world. Every June, approximately 12 million students sit for this exam, and their scores determine which universities they can attend. The Gaokao is not merely a test of knowledge; it is a test of endurance, precision, and strategic thinking under extreme pressure.
+The [Gaokao (高考)](/glossary/) is the [National College Entrance Examination](/glossary/) of China, one of the most important and most gruelling examinations in the world. Every June, approximately 12 million students sit for this exam, and their scores determine which universities they can attend. The Gaokao is not merely a test of knowledge; it is a test of endurance, precision, and strategic thinking under extreme pressure.
 
 This guide exists because preparing for the Gaokao requires more than memorising formulas. It requires understanding the structure of each section, recognising the types of problems that appear year after year, and developing the mental stamina to perform at your best over two gruelling days. The resources below cover every subject in the Gaokao, with topic-by-topic notes, worked examples, and practice problems.
 
@@ -104,8 +104,8 @@ Understanding the structure of the Gaokao is the first step to preparing effecti
 
 | Subject | Duration | Maximum Score |
 |---------|----------|---------------|
-| Chinese (语文) | 150 minutes | 150 |
-| Mathematics (数学) | 120 minutes | 150 |
+| [Chinese (语文)](/glossary/) | 150 minutes | 150 |
+| [Mathematics (数学)](/glossary/) | 120 minutes | 150 |
 
 </div>
 
@@ -115,7 +115,7 @@ Understanding the structure of the Gaokao is the first step to preparing effecti
 
 | Subject | Duration | Maximum Score |
 |---------|----------|---------------|
-| Comprehensive Liberal Arts or Science | 150 minutes | 300 |
+| [Comprehensive Liberal Arts](/glossary/) or Science | 150 minutes | 300 |
 
 </div>
 
@@ -124,23 +124,23 @@ The comprehensive section varies by track:
 - **Liberal Arts (文科)**: Politics, History, Geography
 - **Science (理科)**: Physics, Chemistry, Biology
 
-Some provinces (e.g., Shanghai, Zhejiang, Jiangsu) have adopted new reforms with 3+3 or 3+1+2 models, allowing students to choose which subjects to take. Check your province's specific format.
+Some provinces (e.g., Shanghai, Zhejiang, Jiangsu) have adopted new reforms with 3+3 or 3+1+2 models, allowing students to choose which subjects to take. Check your [province](/glossary/)'s specific format.
 
 ### Scoring and Competition
 
-The Gaokao is scored out of 750 in most provinces (or 660 in Shanghai). Competition is intense, a difference of a few points can mean the difference between a 985 university and a 211 university, or between a 211 university and a provincial institution.
+The Gaokao is scored out of 750 in most provinces (or 660 in Shanghai). Competition is intense, a difference of a few points can mean the difference between a [985 university](/glossary/) and a [211 university](/glossary/), or between a 211 university and a provincial institution.
 
 ---
 
 ## Mathematics (数学)
 
-Mathematics is the most heavily weighted single subject in the Gaokao. It tests algebra, geometry, probability, and problem-solving ability. The exam consists of multiple-choice questions, fill-in-the-blank questions, and free-response problems.
+Mathematics is the most heavily weighted single subject in the Gaokao. It tests algebra, geometry, probability, and problem-solving ability. The exam consists of [multiple-choice questions](/glossary/), [fill-in-the-blank questions](/glossary/), and free-response problems.
 
 ### Core Topics
 
 - **[Sets and Logic](/mathematics/)**, set operations, logical connectives, and quantifiers
 - **[Functions](/mathematics/)**, domain, range, monotonicity, parity, and composition
-- **[Exponential and Logarithmic Functions](/mathematics/)**, properties, equations, and inequalities
+- **[Exponential and Logarithmic Functions](/mathematics/)**, properties, equations, and [inequalities](/glossary/)
 - **[Trigonometric Functions](/mathematics/)**, identities, graphs, and applications
 - **[Sequences and Series](/mathematics/)**, arithmetic and geometric sequences, summation formulas
 - **[Inequalities](/mathematics/)**, AM-GM, Cauchy-Schwarz, and methods for solving inequalities
@@ -155,14 +155,14 @@ The Gaokao mathematics section typically includes:
 
 - 12 multiple-choice questions (each 5 points, total 60)
 - 4 fill-in-the-blank questions (each 5 points, total 20)
-- 6 free-response questions (total 70)
+- 6 [free-response questions](/glossary/) (total 70)
 
 The free-response questions are the most challenging and carry the most weight. They require showing complete working and logical reasoning.
 
 ### Preparation Strategy
 
 1. Master the textbook content, the Gaokao is closely aligned with the curriculum
-2. Work through at least 10 years of past papers
+2. Work through at least 10 years of [past papers](/glossary/)
 3. Identify recurring problem types and develop standard solution methods
 4. Practice speed, you have approximately 2 minutes per multiple-choice question
 5. For free-response questions, practice writing clear, step-by-step solutions
@@ -171,18 +171,18 @@ The free-response questions are the most challenging and carry the most weight. 
 
 ## Physics (物理)
 
-Physics tests your understanding of mechanics, electromagnetism, thermodynamics, optics, and modern physics. The exam emphasises conceptual understanding and the ability to apply physical principles to novel problems.
+Physics tests your understanding of mechanics, electromagnetism, thermodynamics, optics, and [modern physics](/glossary/). The exam emphasises conceptual understanding and the ability to apply physical principles to novel problems.
 
 ### Core Topics
 
 - **[Kinematics](/physics/)**, motion in one and two dimensions, projectile motion, and relative motion
 - **[Newton's Laws](/physics/)**, force analysis, friction, and connected systems
 - **[Work, Energy, and Power](/physics/)**, kinetic energy theorem, potential energy, and conservation of energy
-- **[Momentum](/physics/)**, impulse, conservation of momentum, and collisions
+- **[Momentum](/physics/)**, impulse, conservation of [momentum](/glossary/), and collisions
 - **[Circular Motion and Gravitation](/physics/)**, centripetal force, satellite motion, and Kepler's laws
 - **[Oscillations and Waves](/physics/)**, simple harmonic motion, wave properties, and superposition
 - **[Electrostatics](/physics/)**, Coulomb's law, electric fields, and electric potential
-- **[Circuits](/physics/)**, Ohm's law, Kirchhoff's laws, and AC circuits
+- **[Circuits](/physics/)**, Ohm's law, Kirchhoff's laws, and AC [circuits](/glossary/)
 - **[Magnetism](/physics/)**, magnetic fields, Lorentz force, and electromagnetic induction
 - **[Modern Physics](/physics/)**, photoelectric effect, atomic models, and nuclear physics
 
@@ -190,7 +190,7 @@ Physics tests your understanding of mechanics, electromagnetism, thermodynamics,
 
 1. Identify the physical principles involved
 2. Draw a diagram showing all forces, fields, or components
-3. Set up equations based on conservation laws or Newton's laws
+3. Set up equations based on conservation laws or [Newton's laws](/glossary/)
 4. Solve algebraically before substituting numbers
 5. Check units and whether the answer is physically reasonable
 
@@ -198,7 +198,7 @@ Physics tests your understanding of mechanics, electromagnetism, thermodynamics,
 
 ## Chemistry (化学)
 
-Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and chemical experiments. The exam requires both conceptual understanding and the ability to perform calculations.
+Chemistry tests [inorganic chemistry](/glossary/), [organic chemistry](/glossary/), physical chemistry, and [chemical experiments](/glossary/). The exam requires both conceptual understanding and the ability to perform calculations.
 
 ### Core Topics
 
@@ -214,7 +214,7 @@ Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and 
 ### Key Skills
 
 - Balancing chemical equations (including redox equations)
-- Writing ionic equations
+- Writing [ionic equations](/glossary/)
 - Predicting products of reactions
 - Interpreting experimental data
 - Drawing organic structures and reaction mechanisms
@@ -223,15 +223,15 @@ Chemistry tests inorganic chemistry, organic chemistry, physical chemistry, and 
 
 ## English (英语)
 
-The English section tests reading comprehension, grammar, cloze (fill-in-the-blank), and writing. It is the only subject tested in a foreign language, and it can be a significant differentiator for students.
+The English section tests [reading comprehension](/glossary/), grammar, cloze (fill-in-the-blank), and writing. It is the only subject tested in a foreign language, and it can be a significant differentiator for students.
 
 ### Core Topics
 
-- **Reading Comprehension**, understanding passages of varying difficulty and answering inference, detail, and vocabulary questions
-- **Cloze (完形填空)**, choosing the correct word or phrase to complete a passage based on context
-- **Grammar and Usage**, tenses, voice, subject-verb agreement, pronoun reference, and sentence structure
-- **Writing (书面表达)**, composing a letter, essay, or notice based on a prompt
-- **Listening Comprehension**, in provinces where listening is tested
+- **Reading Comprehension**, understanding passages of varying difficulty and answering inference, detail, and [vocabulary](/glossary/) questions
+- **[Cloze (完形填空)](/glossary/)**, choosing the correct word or phrase to complete a passage based on context
+- **[Grammar and Usage](/glossary/)**, tenses, voice, subject-verb agreement, pronoun reference, and sentence structure
+- **[Writing (书面表达)](/glossary/)**, composing a letter, essay, or notice based on a prompt
+- **[Listening Comprehension](/glossary/)**, in provinces where listening is tested
 
 ### Preparation Tips
 
@@ -245,20 +245,20 @@ The English section tests reading comprehension, grammar, cloze (fill-in-the-bla
 
 ## Chinese (语文)
 
-The Chinese section tests literature, language use, classical Chinese (文言文), and writing. It is the longest section of the Gaokao and requires strong reading and writing skills.
+The Chinese section tests literature, language use, [classical Chinese](/glossary/) (文言文), and writing. It is the longest section of the Gaokao and requires strong reading and writing skills.
 
 ### Core Topics
 
-- **Modern Reading Comprehension (现代文阅读)**, understanding and analysing literary and non-fiction texts
+- **[Modern Reading Comprehension (现代文阅读)](/glossary/)**, understanding and analysing literary and non-fiction texts
 - **[Reading](/chinese/reading/)**, the Chinese reading track, comprehension of modern and classical texts
-- **Classical Chinese (文言文阅读)**, translating and comprehending classical Chinese passages
-- **Poetry Appreciation (古代诗歌鉴赏)**, analysing classical Chinese poetry for meaning, technique, and emotion
-- **Language Use (语言文字运用)**, idioms, sentence correction, compression, and rhetoric
-- **Writing (写作)**, composing an argumentative or narrative essay (typically 800+ characters)
+- **[Classical Chinese (文言文阅读)](/glossary/)**, translating and comprehending classical Chinese passages
+- **[Poetry Appreciation (古代诗歌鉴赏)](/glossary/)**, analysing classical Chinese poetry for meaning, technique, and emotion
+- **[Language Use (语言文字运用)](/glossary/)**, idioms, sentence correction, compression, and rhetoric
+- **[Writing (写作)](/glossary/)**, composing an argumentative or narrative essay (typically 800+ characters)
 
 ### Writing Tips
 
-The essay (作文) is worth 60 points and can make or break your score.
+The [essay (作文)](/glossary/) is worth 60 points and can make or break your score.
 
 1. Read the prompt carefully, understand what is being asked
 2. Develop a clear thesis, state your position early
@@ -348,7 +348,7 @@ During the intensive preparation period (typically the final 6 months), 6–8 ho
 
 ### Should I focus on my weakest subjects or my strongest?
 
-Both, but with a strategic emphasis. Your weakest subjects offer the most room for improvement, bringing a low score up is often easier than pushing a high score higher. However, do not neglect your strongest subjects, as they contribute equally to your total score. A balanced approach with 60% time on weak areas and 40% on strong areas works well.
+Both, but with a strategic emphasis. Your weakest subjects offer the most room for improvement, bringing a low score up is often easier than pushing a high score higher. However, do not neglect your strongest subjects, as they contribute equally to your [total score](/glossary/). A balanced approach with 60% time on weak areas and 40% on strong areas works well.
 
 ### How important are past papers?
 

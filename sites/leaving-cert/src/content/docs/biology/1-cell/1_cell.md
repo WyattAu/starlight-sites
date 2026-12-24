@@ -22,9 +22,9 @@ categories:
 
 ## Cell Biology
 
-Cell biology is the study of the structure and function of cells, the basic units of life. This
+[Cell biology](/glossary/) is the study of the structure and function of cells, the basic units of life. This
 topic covers cell structure, organelles, membrane transport, cell division, and the biochemical
-Processes of photosynthesis and respiration.
+Processes of [photosynthesis](/glossary/) and [respiration](/glossary/).
 
 ## Cell Theory (OL/HL)
 
@@ -97,7 +97,7 @@ Processes of photosynthesis and respiration.
 
 ### Lysosomes
 
-- Contain digestive enzymes for intracellular digestion.
+- Contain digestive [enzymes](/glossary/) for intracellular digestion.
 - Break down worn-out organelles (autophagy).
 
 ### Cell Membrane (Plasma Membrane)
@@ -160,7 +160,7 @@ cell Wall prevents bursting by exerting inward pressure (turgor pressure) that o
 Entry.
 
 (b) $\psi_{\mathrm{solution}} = -700$ kPa (isotonic): No net water movement. The cell is in
-equilibrium with the solution.
+[equilibrium](/glossary/) with the solution.
 
 (c) $\psi_{\mathrm{solution}} = -1000$ kPa (hypertonic): Water leaves the cell. The cell membrane
 Pulls away from the cell wall (plasmolysis). The cell becomes flaccid.
@@ -274,7 +274,7 @@ Temperatures:
 
 </div>
 
-From 10 to 37$^{\circ}$C, the rate increases because higher temperature means more kinetic energy,
+From 10 to 37$^{\circ}$C, the rate increases because higher temperature means more kinetic [energy](/glossary/),
 So more enzyme-substrate collisions per unit time. At 37$^{\circ}$C, the rate is maximum. Above
 37$^{\circ}$C, the rate decreases because the enzyme begins to denature -- the active site changes
 Shape and the substrate can no longer bind. At 60$^{\circ}$C, the enzyme is completely denatured and
@@ -455,7 +455,7 @@ In plant cells, a cell plate forms across the middle, which develops into a new 
 
 - Growth: multicellular organisms grow by increasing cell number through mitosis.
 - Repair: damaged or worn-out cells are replaced by mitosis.
-- Asexual reproduction: some organisms reproduce by mitosis (e.g., binary fission in amoeba,
+- Asexual reproduction: some organisms reproduce by mitosis (e.g., [binary](/glossary/) fission in amoeba,
   vegetative propagation in plants).
 - Maintains chromosome number: each daughter cell receives the same number of chromosomes as the
   parent cell.
@@ -616,7 +616,7 @@ shortest supply (Blackman's law of limiting factors).
 - The rate levels off as $\mathrm{CO_2}$ is no longer limiting (another factor such as light or
   temperature becomes limiting).
 - Very high $\mathrm{CO_2}$ concentrations may reduce the rate of photosynthesis in some plants by
-  causing stomata to close, which limits $\mathrm{CO_2}$ uptake and reduces transpirational cooling.
+  causing stomata to close, which [limits](/glossary/) $\mathrm{CO_2}$ uptake and reduces transpirational cooling.
 
 **Temperature:**
 
@@ -765,7 +765,7 @@ Production at different light intensities.
 
 - Bubbles vary in size, so counting bubbles is imprecise. An improvement is to collect the oxygen
   gas in a gas syringe and measure the volume.
-- Heat from the lamp may affect the temperature. A heat filter (water bath) should be placed between
+- [Heat](/glossary/) from the lamp may affect the temperature. A heat filter (water bath) should be placed between
   the lamp and the plant.
 - The plant may deplete the $\mathrm{CO_2}$ in the water. Using sodium hydrogen carbonate solution
   ensures $\mathrm{CO_2}$ is not limiting.
@@ -788,7 +788,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to [functions](/glossary/), like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

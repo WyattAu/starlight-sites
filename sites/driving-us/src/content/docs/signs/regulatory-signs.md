@@ -13,14 +13,14 @@ categories:
 
 ## Overview
 
-Regulatory signs inform road users of traffic laws and regulations. They are
+[Regulatory signs](/glossary/) inform road users of traffic laws and regulations. They are
 usually white, black, and red. Disobeying a regulatory sign is a traffic
 violation. The Manual on Uniform Traffic Control Devices (MUTCD) classifies
 these signs into several categories.
 
 ## Speed Limit Signs
 
-Speed limit signs are white rectangles with black text. They indicate the
+[Speed limit](/glossary/) signs are white rectangles with black text. They indicate the
 maximum or minimum speed permitted on a road segment.
 
 - **Maximum Speed Limit**: The highest speed allowed under ideal conditions
@@ -42,7 +42,7 @@ black symbol crossed out by a red diagonal line.
 - **No Entry**: Red circle with white horizontal bar; vehicles prohibited
 - **No Right Turn**: Red circle with right arrow crossed out
 - **No Left Turn**: Red circle with left arrow crossed out
-- **No U-Turn**: Red circle with U-shaped arrow crossed out
+- **No [U-Turn](/glossary/)**: Red circle with U-shaped arrow crossed out
 - **No Overtaking**: Red circle with two cars side by side crossed out
 - **No Parking**: Red circle with blue background and red diagonal line
 
@@ -54,17 +54,17 @@ actions.
 - **Turn Left**: Must turn left at the intersection
 - **Turn Right**: Must turn right at the intersection
 - **Proceed Straight**: Must continue straight ahead
-- **Roundabout**: Must proceed clockwise around the roundabout
+- **[Roundabout](/glossary/)**: Must proceed clockwise around the roundabout
 
 ## Warning Signs
 
-Warning signs are yellow diamonds with black symbols. They alert drivers to
+[Warning signs](/glossary/) are yellow diamonds with black symbols. They alert drivers to
 hazards ahead.
 
 - **Curve Ahead**: Road curves to the right or left
 - **Merge**: Traffic merges from the right or left
 - **Pedestrian Crossing**: Pedestrians may be crossing
-- **School Zone**: Children may be present
+- **[School Zone](/glossary/)**: Children may be present
 - **Road Work Ahead**: Construction or maintenance ahead
 
 ## Common Pitfalls
@@ -78,8 +78,8 @@ hazards ahead.
    school zones, and construction zones. Failing to reduce speed is a
    common cause of tickets.
 
-3. **Misunderstanding right-of-way signs**: Stop signs and yield signs have
-   specific rules. A stop sign requires a complete stop; a yield sign allows
+3. **Misunderstanding [right-of-way](/glossary/) signs**: Stop signs and yield signs have
+   specific rules. A [stop sign](/glossary/) requires a complete stop; a [yield sign](/glossary/) allows
    proceeding if the way is clear.
 
 ## Summary

@@ -51,7 +51,7 @@ HSC physics study notes - Waves
 
 **Superposition principle:** When two waves meet, the resultant displacement is the sum of individual displacements.
 
-**Constructive interference:** Path difference $= n\lambda$ ($n = 0, 1, 2, \ldots$)
+**Constructive [interference](/glossary/):** Path difference $= n\lambda$ ($n = 0, 1, 2, \ldots$)
 
 **Destructive interference:** Path difference $= (n + \frac{1}{2})\lambda$ ($n = 0, 1, 2, \ldots$)
 
@@ -59,7 +59,7 @@ HSC physics study notes - Waves
 
 **Single slit:** Central maximum is twice the width of other maxima.
 
-**Diffraction grating:** $d\sin\theta = n\lambda$
+**[Diffraction](/glossary/) grating:** $d\sin\theta = n\lambda$
 
 ## Worked Examples
 
@@ -197,7 +197,7 @@ $$
 
 **Answer:** The maximum kinetic energy is $2.72\,\text{eV}$
 
-**Common mistake:** Forgetting to convert between joules and electron volts. Always check the units requested in the answer.
+**Common mistake:** Forgetting to convert between joules and electron volts. Always check the [units](/glossary/) requested in the answer.
 
 ## More Worked Examples
 
@@ -257,7 +257,7 @@ $$
 
 Step 2: Since the angle of incidence ($40°$) is less than the critical angle ($41.8°$), total internal reflection does not occur.
 
-Step 3: Apply Snell's law:
+Step 3: Apply [Snell's law](/glossary/):
 $$
 n_1 \sin\theta_1 = n_2 \sin\theta_2
 $$
@@ -292,4 +292,4 @@ Waves are energy in motion without matter following it -- think of a Mexican wav
 - [Mechanics](/physics/mechanics/) -- Simple harmonic motion is the foundation for understanding oscillatory wave behaviour.
 - [Algebra](/mathematics/algebra/) -- Logarithmic functions are used in decibel calculations and sound intensity levels.
 - [Calculus](/mathematics/calculus/) -- Differentiation and integration are used in wave equations and standing wave analysis.
-- [Inorganic](/chemistry/inorganic/) -- Electromagnetic spectrum properties connect to atomic structure and electron transitions.
+- [Inorganic](/chemistry/inorganic/) -- [Electromagnetic spectrum](/glossary/) properties connect to atomic structure and electron transitions.

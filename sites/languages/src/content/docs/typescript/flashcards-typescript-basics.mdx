@@ -38,7 +38,7 @@ TypeScript adds a compile-time type layer on top of JavaScript, the types exist 
 - **Type assertion vs type guard**: `as` assertions lie to the compiler ("trust me, this is a string"), type guards (`typeof, instanceof`custom predicates) actually check at runtime.
 - **Enum gotchas**: Numeric enums in TypeScript allow reverse mapping and can be assigned any number without a compile error, prefer string enums or union types.
 - **Generic constraints**: Forgetting to constrain generic types, `T` can be anything, so you can't call methods on it without a constraint like `T extends SomeInterface`.
-- **Structural vs nominal typing**: TypeScript uses structural typing, two types are compatible if their structures match, even if they have different names. This can cause unexpected compatibility.
+- **[Structural vs nominal typing](/glossary/)**: TypeScript uses structural typing, two types are compatible if their structures match, even if they have different names. This can cause unexpected compatibility.
 - **Type widening**: `let x = "hello"` infers `string`, not `"hello"`. Use `as const` or explicit type annotations to narrow types.
 
 ---

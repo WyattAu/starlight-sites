@@ -17,7 +17,7 @@ description: "The module provides low-level thread primitives. Python threads ar
 
 ## threading Module
 
-The `threading` module provides low-level thread primitives. Python threads are OS-level threads
+The `threading` [module](/glossary/) provides low-level [thread](/glossary/) primitives. Python threads are OS-level threads
 Managed by the platform's native threading implementation (pthreads on Linux, Windows threads on
 Windows).
 
@@ -279,7 +279,7 @@ for t in threads:
 
 ## multiprocessing
 
-The `multiprocessing` module creates separate OS processes, each with its own Python interpreter and
+The `multiprocessing` module creates separate OS processes, each with its own Python [interpreter](/glossary/) and
 GIL. This is the primary way to achieve true parallelism for CPU-bound work in Python.
 
 ### Basic Usage
@@ -297,7 +297,7 @@ if __name__ == "__main__":
 ```
 
 :::caution
-Parent process memory (copy-on-write). On Windows, it uses `spawn()`. Which re-imports the module.
+Parent [process](/glossary/) memory (copy-on-write). On Windows, it uses `spawn()`. Which re-imports the module.
 Always protect entry points with `if __name__ == "__main__"` to avoid infinite recursion on Windows.
 :::
 

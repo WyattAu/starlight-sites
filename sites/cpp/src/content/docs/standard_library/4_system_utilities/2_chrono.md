@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-The chrono library uses C++'s type system to prevent accidental mixing of time units. Different duration types like milliseconds and seconds are distinct types, so the compiler catches unit mismatches at compile time. Clocks provide sources of time, with `steady_clock` being monotonic for measuring elapsed time and `system_clock` being the wall clock. Time points represent specific moments relative to a clock's epoch, and durations represent spans of time. C++20 extended this with calendar types and timezone support for real-world date handling.
+The chrono library uses C++'s type system to prevent accidental mixing of time units. Different duration types like milliseconds and seconds are distinct types, so the [compiler](/glossary/) catches unit mismatches at compile time. Clocks provide sources of time, with `steady_clock` being monotonic for measuring elapsed time and `system_clock` being the wall clock. Time points represent specific moments relative to a clock's epoch, and durations represent spans of time. C++20 extended this with calendar types and timezone support for real-world date handling.
 
 ## The Chrono Library
 
@@ -191,7 +191,7 @@ void timer_class_demo() {
 ```
 
 :::tip
-Correctly even when the scope is exited via an exception. This pattern is used in many C++
+Correctly even when the scope is exited via an [exception](/glossary/). This pattern is used in many C++
 Benchmarking and logging frameworks.
 :::
 
@@ -542,7 +542,7 @@ Clamped to the last valid day of the resulting month. This behavior is defined i
 
 ### C++20 Time-of-Day: `hh_mm_ss`
 
-The `hh_mm_ss` class [N4950 §29.8.3] represents a time of day extracted from a duration:
+The `hh_mm_ss` [class](/glossary/) [N4950 §29.8.3] represents a time of day extracted from a duration:
 
 ```cpp
 #include <chrono>

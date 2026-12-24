@@ -625,7 +625,7 @@ practical implementation, and key applications.
 
 - type annotations and interfaces
 - generics and utility types
-- async/await and Promises
+- [async/await](/glossary/) and Promises
 - modules and namespaces
 - type guards and narrowing
 

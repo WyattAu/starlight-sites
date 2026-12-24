@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, C++
 
-Wyatt's Notes provides thorough study materials for C++ programming. These notes cover the language from modern C++17/20 features through templates, move semantics, and systems-level programming, building the expertise needed for performance-critical software development.
+Wyatt's Notes provides thorough study materials for C++ programming. These notes cover the language from modern C++17/20 features through templates, [move semantics](/glossary/), and systems-level programming, building the expertise needed for performance-critical software development.
 
 ### Why Trust These Resources?
 
@@ -59,7 +59,7 @@ This site provides comprehensive study materials covering:
 1. **Start with fundamentals**, begin with the core topics before moving to advanced material
 2. **Work through examples**, every concept includes worked examples with step-by-step solutions
 3. **Test yourself**, use the practice problems and diagnostic tests to identify knowledge gaps
-4. **Cross-reference**, related topics on other sites in the Wyatt's Notes network provide additional perspectives
+4. **Cross-[reference](/glossary/)**, related topics on other sites in the Wyatt's Notes network provide additional perspectives
 
 ## Study Resources
 

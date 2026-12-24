@@ -47,7 +47,7 @@ Object text = "hello";
 Object number = 22;
 ```
 
-One exception is that Flutter also allow dynamic typing, if a declarator `dynamic` is used, the
+One exception is that Flutter also allow [dynamic typing](/glossary/), if a declarator `dynamic` is used, the
 Evaluation will happen at runtime:
 
 ```dart
@@ -512,7 +512,7 @@ Directly.
 
 ## Intuition
 
-**Variable specifiers are safety rails on a cliff:** `var` is the default path, type-inferred, mutable, flexible. `final` is a one-way valve, you can set it once, but the object inside can still change. `const` is a frozen block, nothing changes, ever, at compile time. `late` is a sign that says "trust me, this will be initialized", convenient, but if you're wrong, you fall off the cliff at runtime. Null safety (`?`) is the guardrail that prevents you from walking off the edge into null territory without a harness.
+**Variable specifiers are safety rails on a cliff:** `var` is the default path, type-inferred, mutable, flexible. `final` is a one-way valve, you can set it once, but the object inside can still change. `const` is a frozen block, nothing changes, ever, at compile time. `late` is a sign that says "trust me, this will be initialized", convenient, but if you're wrong, you fall off the cliff at runtime. [Null safety](/glossary/) (`?`) is the guardrail that prevents you from walking off the edge into null territory without a harness.
 
 **Why it matters:** Dart's type system catches null errors at compile time, not runtime. The distinction between `final` (immutable reference, mutable object) and `const` (fully immutable) prevents subtle bugs where you think something is frozen but the contents can still change.
 

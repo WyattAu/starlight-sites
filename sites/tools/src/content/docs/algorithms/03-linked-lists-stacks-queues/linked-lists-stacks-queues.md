@@ -578,7 +578,7 @@ class MinHeap:
 | Insert           | $O(\log n)$ | $O(n)$        | $O(1)$         |
 | Extract min      | $O(\log n)$ | $O(1)$        | $O(n)$         |
 | Peek             | $O(1)$      | $O(1)$        | $O(n)$         |
-| Build from array | $O(n)$      | $O(n \log n)$ | $O(1)$         |
+| [Build](/glossary/) from array | $O(n)$      | $O(n \log n)$ | $O(1)$         |
 
 </div>
 
@@ -678,7 +678,7 @@ Always at the front.
 ## Union-Find (Disjoint Set Union)
 
 Union-Find is a data structure that tracks a partition of elements into disjoint sets, supporting
-Two operations: `find` (which set does an element belong to?) and `union` (merge two sets).
+Two operations: `find` (which set does an element belong to?) and `union` ([merge](/glossary/) two sets).
 
 ```python
 class UnionFind:
@@ -724,7 +724,7 @@ $\alpha(n) \le 4$. This is effectively constant time.
 
 The two optimisations work together:
 
-- **Path compression**: During `find`Make every node on the path point directly to the root
+- **[Path](/glossary/) compression**: During `find`Make every node on the path point directly to the root
 - **Union by rank**: During `union`Attach the shorter tree under the root of the taller tree
 
 Without either optimisation, `find` is $O(\log n)$ and `union` is $O(\log n)$. Without both, worst

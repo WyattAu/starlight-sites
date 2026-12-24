@@ -23,7 +23,7 @@ categories:
 
 ### 1.1 SN2 Mechanism
 
-**Definition 1 (S$\_\text{N}$2):** Bimolecular nucleophilic substitution, a single concerted step
+**Definition 1 (S$\_\text{N}$2):** Bimolecular [nucleophilic substitution](/glossary/), a single concerted step
 with backside attack.
 
 \text{Nu}^- + \text{R–LG} \to [\text{Nu}\cdots\text{R}\cdots\text{LG}]^{\ddagger} \to \text{Nu–R} + \text{LG}^-
@@ -34,8 +34,8 @@ v = k[\text{Nu}^-][\text{R–LG}]
 
 **Features:**
 
-- Second-order kinetics (depends on both nucleophile and substrate).
-- **Walden inversion** (complete inversion of stereochemistry).
+- Second-order [kinetics](/glossary/) (depends on both nucleophile and substrate).
+- **Walden inversion** (complete inversion of [stereochemistry](/glossary/)).
 - Rate: $\text{CH}_3 > \text{1°} > \text{2°} \gg \text{3°}$ (3° essentially inert to
   S$\_\text{N}$2).
 - Transition state: trigonal bipyramidal; the nucleophile and leaving group are at 180°.
@@ -54,7 +54,7 @@ v = k[\text{R–LG}]
 
 **Features:**
 
-- First-order kinetics (rate independent of nucleophile concentration).
+- First-order kinetics (rate independent of nucleophile [concentration](/glossary/)).
 - **Racemization** (with possible slight inversion due to ion pairing).
 - Rate: $\text{3°} > \text{2°} \gg \text{1°} > \text{CH}_3$.
 - Favored by polar protic solvents and good leaving groups.
@@ -78,9 +78,9 @@ Stabilized by:
 (to form a new bond). Measured by S$\_\text{N}$2 rate constants.
 
 **Definition 4 (Basicity):** The thermodynamic tendency to accept a proton. Measured by pK$_a$ of
-the conjugate acid.
+the conjugate [acid](/glossary/).
 
-**Theorem 4:** For the same atom, nucleophilicity roughly parallels basicity. Exceptions:
+**Theorem 4:** For the same [atom](/glossary/), nucleophilicity roughly parallels basicity. Exceptions:
 
 - $\text{I}^-$ is a better nucleophile than $\text{F}^-$ (polarizability outweighs basicity in
   protic solvents).
@@ -89,7 +89,7 @@ the conjugate acid.
 
 ### 1.5 Leaving Groups
 
-**Theorem 5 (Leaving Group Ability):** The weaker the base, the better the leaving group:
+**Theorem 5 (Leaving Group Ability):** The weaker the [base](/glossary/), the better the leaving group:
 
 \text{I}^- > \text{Br}^- > \text{Cl}^- > \text{F}^- > \text{OH}^- \gg \text{NH}_2^-
 
@@ -118,7 +118,7 @@ it $\text{H}_2\text{O}$.
 - Anti-periplanar geometry required (H and LG at 180° dihedral).
 - Rate: $v = k[\text{base}][\text{substrate}]$.
 - Strong bases favor E2; bulky bases (e.g., $t$-BuOK) favor E2 over S$\_\text{N}$2.
-- **Zaitsev's rule:** The more substituted alkene is the major product.
+- **Zaitsev's rule:** The more substituted [alkene](/glossary/) is the major product.
 
 ### 2.2 E1 Mechanism
 
@@ -150,7 +150,7 @@ Favored when the leaving group is poor but the $\alpha$-H is acidic (e.g., carbo
 | ---------------- | ------------------ | ------------------- | ---------------- | ------------- |
 | Substrate        | 1°, CH$_3$         | 3°, 2° (bulky base) | 3°, 2°           | 3°, 2°        |
 | Base/Nucleophile | Strong nucleophile | Strong, bulky base  | Weak nucleophile | Weak base     |
-| Solvent          | Polar aprotic      | Both                | Polar protic     | Polar protic  |
+| [Solvent](/glossary/)          | Polar aprotic      | Both                | Polar protic     | Polar protic  |
 | Stereochemistry  | Inversion          | Anti-periplanar     | Racemization     | Often Zaitsev |
 
 </div>
@@ -406,7 +406,7 @@ No regioselectivity; products are in most cases mixtures.
 ### Example 1: Predicting SN1 vs SN2 Outcome
 
 **Problem:** Predict the mechanism and product when (1-bromo-1-methylpropyl)benzene reacts with NaCN
-in ethanol. The substrate is a tertiary benzylic halide. **Solution:** The tertiary benzylic carbon
+in ethanol. The substrate is a tertiary benzylic halide. **[Solution](/glossary/):** The tertiary benzylic carbon
 stabilises the carbocation through resonance with the benzene ring. SN1 is strongly favoured over
 SN2 (steric hindrance from the benzene ring and three alkyl groups). The carbocation is stabilised,
 leading to a racemic product (if the nucleophile attacks from both faces). Product:
@@ -415,9 +415,9 @@ leading to a racemic product (if the nucleophile attacks from both faces). Produ
 ### Example 2: Diels-Alder Regioselectivity
 
 **Problem:** Predict the product of the Diels-Alder reaction between 1,3-butadiene and methyl vinyl
-ketone (MVK). Include regiochemistry. **Solution:** MVK is an electron-deficient dienophile. The
+[ketone](/glossary/) (MVK). Include regiochemistry. **Solution:** MVK is an electron-deficient dienophile. The
 diene (butadiene) is electron-rich. The endo transition state is favoured (Alder endo rule).
-Regiochemistry: the carbonyl group ends up ortho to the newly formed double bond in the cyclohexene
+Regiochemistry: the [carbonyl group](/glossary/) ends up ortho to the newly formed double bond in the cyclohexene
 product. Product: 4-acetylcyclohexene (endo). The reaction proceeds thermally [4+2] suprafacially.
 
 ### Example 3: Predicting E2 vs SN2 Competition

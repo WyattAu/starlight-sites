@@ -17,7 +17,7 @@ description: "Measure-theoretic probability from first principles: probability s
 </script>
 
 Machine learning makes probabilistic claims constantly: an estimator is
-*consistent*, a credible interval has *coverage*, a training algorithm
+*consistent*, a credible interval has *coverage*, a training [algorithm](/glossary/)
 *converges*. Each of those words is a mode of convergence, the modes are not
 equivalent, and confusing them is how a practitioner concludes that an algorithm
 works when the theorem only says it converges almost surely on a set of measure

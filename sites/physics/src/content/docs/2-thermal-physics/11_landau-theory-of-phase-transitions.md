@@ -20,7 +20,7 @@ description: "Landau theory provides a phenomenological framework for continuous
 Landau theory provides a phenomenological framework for continuous (second-order) phase transitions
 by expanding the free energy in powers of an **order parameter** $\phi$.
 
-**History.** Lev Landau's 1937 theory wrote the free energy as an analytic function of an order parameter and expanded in its powers, and the framework immediately explained superfluidity's two-fluid model with Laszlo Tisza. Landau's school produced the scaling ideas that grew into the modern renormalisation group, and the theory's failures (the lambda transition's divergent specific heat) are what pointed to the deeper structure.
+**History.** Lev Landau's 1937 theory wrote the free energy as an analytic function of an order parameter and expanded in its powers, and the framework immediately explained superfluidity's two-fluid model with Laszlo Tisza. Landau's school produced the scaling ideas that grew into the modern renormalisation group, and the theory's failures (the lambda transition's divergent specific [heat](/glossary/)) are what pointed to the deeper structure.
 
 ### 11.1 Landau Free Energy
 
@@ -43,7 +43,7 @@ $$
 f(\phi, T) = f_0 + \frac{1}{2}a(T)\phi^2 + \frac{1}{4}b\phi^4 - h\phi
 $$
 
-The equilibrium order parameter minimizes $f$:
+The [equilibrium](/glossary/) order parameter minimizes $f$:
 
 $$
 \frac{\partial f}{\partial \phi} = a\phi + b\phi^3 - h = 0
@@ -165,7 +165,7 @@ discontinuously from zero to a finite value.
 
 - **Critical exponents (mean-field):** $\beta = 1/2$ (order parameter), $\gamma = 1$ (susceptibility), $\alpha = 0$ (specific heat jump), $\delta = 3$ (critical isotherm: $h \propto \phi^3$ at $T = T_c$).
 - **Universality:** Systems with the same symmetry and dimensionality share the same critical exponents, regardless of microscopic details. Landau theory gives mean-field exponents, which are exact only above the upper critical dimension ($d > 4$ for short-range interactions).
-- **Clausius-Clapeyron analogue:** At a first-order transition (when $b < 0$), the discontinuity in the order parameter gives a latent heat $L = T_c \Delta s$ where $\Delta s = -\partial f/\partial T$ is the entropy jump.
+- **Clausius-Clapeyron analogue:** At a first-order transition (when $b < 0$), the discontinuity in the order parameter gives a latent heat $L = T_c \Delta s$ where $\Delta s = -\partial f/\partial T$ is the [entropy](/glossary/) jump.
 - **Ginzburg criterion:** Mean-field theory is valid when fluctuations are small, i.e., when $|T - T_c| > T_c(a_0^2 k_B^2)/(32\pi^2 b^2 \xi_0^d)$. For $d < 4$, this fails very close to $T_c$.
 
 ### 11.6 Common Pitfalls
@@ -298,7 +298,7 @@ renormalisation group.
 $\beta = 0.36$ and $\gamma = 1.35$. The relative errors are $28\%$ and
 $35\%$: not small corrections but a qualitative failure of the
 expansion, exactly in the regime ($T \to T_c$) where the theory is
-supposed to work hardest. The repair is the renormalisation group,
+supposed to [work](/glossary/) hardest. The repair is the renormalisation group,
 which resums the critical fluctuations and yields the measured
 exponents: the verdict is Landau's structure with renormalised
 coefficients, the hybrid that Wilson's framework formalised.

@@ -14,7 +14,7 @@ categories:
 ## Spectral Theory of Self-Adjoint Operators
 
 **Tier: A (Advanced).** Assumes the Banach and Hilbert space material, the
-Lebesgue integral, and comfort with the Riesz representation theorem. The
+Lebesgue [integral](/glossary/), and comfort with the Riesz representation theorem. The
 payoff is the infinite-dimensional generalisation of diagonalisation, and it is
 the foundation of quantum mechanics, PDE theory and harmonic analysis.
 
@@ -22,7 +22,7 @@ the foundation of quantum mechanics, PDE theory and harmonic analysis.
 
 Attempt these from memory before reading.
 
-- State the spectral theorem for a self-adjoint matrix. What does the spectrum
+- State the spectral theorem for a self-adjoint [matrix](/glossary/). What does the spectrum
   consist of?
 - Give a bounded operator on a Hilbert space that has no eigenvalues at all.
 - Why is a symmetric operator on a Hilbert space not necessarily self-adjoint?
@@ -50,19 +50,19 @@ self-adjoint operator, and its spectral theory is perfectly good. Whatever
 replaces eigenvalues cannot be a countable set of eigenvectors.
 
 **The sum must become an integral.** Even when eigenvalues exist they may
-accumulate, and the projections $P_i$ may be of infinite rank. The finite sum is
-replaced by integration against a projection-valued measure.
+accumulate, and the projections $P_i$ may be of infinite [rank](/glossary/). The finite sum is
+replaced by [integration](/glossary/) against a projection-valued measure.
 
 The insight that survives is this:
 
-> **A self-adjoint operator is multiplication by a function.** The only question
+> **A self-adjoint operator is multiplication by a [function](/glossary/).** The only question
 > is which function, on which measure space.
 
 Everything below is bookkeeping for that statement.
 
 ## Symmetry is not self-adjointness
 
-**Definition (F, U).** An operator $T$ on $H$ with dense domain $D(T)$ is
+**Definition (F, U).** An operator $T$ on $H$ with dense [domain](/glossary/) $D(T)$ is
 **symmetric** if
 
 $$
@@ -312,7 +312,7 @@ $\langle E(\Delta)x, y \rangle = \mu_{x,y}(\Delta)$; $\mu_{x,y}$ depends
 sesquilinearly on $(x,y)$, so $E(\Delta)$ is a bounded operator, and
 $E(\Delta)^2 = E(\Delta)$ because $\mathbf{1}_\Delta^2 = \mathbf{1}_\Delta$ and
 $\Phi$ is multiplicative on continuous $f$, passing to indicators by dominated
-convergence. So $E(\Delta)$ is a projection. Uniqueness of the measure from
+[convergence](/glossary/). So $E(\Delta)$ is a projection. Uniqueness of the measure from
 Riesz-Markov gives uniqueness of $E$. $\blacksquare$
 
 *Proof, uniqueness.* Suppose $E$ and $F$ both satisfy
@@ -346,9 +346,9 @@ family indexed by a phase, and each gives different physics.
 has deficiency indices $(0,1)$: the equation $T^*\psi = \pm i\psi$ is solved on
 the half-line by one exponential on one side and none on the other, because
 square-integrability at $+\infty$ excludes one and permits the other. Unequal
-indices mean the dimensions cannot match, so no self-adjoint extension exists.
+indices [mean](/glossary/) the dimensions cannot match, so no self-adjoint extension exists.
 The physics consequence is severe: a symmetric Hamiltonian that is not
-self-adjoint generates a non-unitary time evolution, so probability leaks.
+self-adjoint generates a non-unitary time evolution, so [probability](/glossary/) leaks.
 
 By contrast $-d^2/dx^2$ on $C_c^\infty(0,1)$ has indices $(2,2)$ and *does* admit
 self-adjoint extensions -- a one-parameter family indexed by a phase, the
@@ -371,7 +371,7 @@ strictly larger, and that is the point.
 - State the difference between symmetric and self-adjoint, and give an example
   where it matters.
 - What are deficiency indices, and what do they tell you?
-- What does the functional calculus let you do that the polynomial calculus
+- What does the functional calculus let you do that the [polynomial](/glossary/) calculus
   does not?
 
 ## Interleaving problems
@@ -385,9 +385,9 @@ the part blocked practice never trains.
 2. (Real analysis.) Show the position operator on $L^2(\mathbb{R})$ is not
    bounded, by computing $\|M f_n\| / \|f_n\|$ for $f_n = \mathbf{1}_{[n, n+1]}$.
 3. (Functional analysis.) Show a compact self-adjoint operator has an
-   orthonormal basis of eigenvectors for the closure of its range, and that its
+   orthonormal [basis](/glossary/) of eigenvectors for the closure of its range, and that its
    spectrum is countable with $0$ as the only possible accumulation point.
-4. (Topology.) Show $\sigma(T)$ is compact and non-empty for bounded $T$.
+4. ([Topology](/glossary/).) Show $\sigma(T)$ is compact and non-empty for bounded $T$.
 5. (Advanced.) Prove that for self-adjoint $T$, $\|T\| = \sup_{\lambda
    \in \sigma(T)} |\lambda|$, using the $C^*$-identity in the functional
    calculus.
@@ -395,7 +395,7 @@ the part blocked practice never trains.
 ## See Also
 
 - [Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/): the background for bounded operators
-- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/): resolvents and the Neumann series
+- [Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/): resolvents and the Neumann [series](/glossary/)
 - [The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/): Riesz representation, used implicitly throughout
 - [Lebesgue Measurable Sets](/10-measure-theory/lebesgue-measurable-sets-and-non-measurable-sets/): the measure-theoretic background
 - [How to Use These Notes](/how-to-use/); the method, and why recall prompts

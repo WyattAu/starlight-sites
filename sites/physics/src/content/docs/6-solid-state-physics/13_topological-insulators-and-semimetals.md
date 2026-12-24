@@ -50,7 +50,7 @@ impurities or disorder (as long as time-reversal symmetry is preserved).
 **Key properties:**
 
 - Bulk has a band gap, but the surface has gapless Dirac-like states
-- Surface states have a single Dirac cone (spin-momentum locking)
+- Surface states have a single Dirac cone (spin-[momentum](/glossary/) locking)
 - The $Z_2$ topological invariant $\nu = 1$ distinguishes TIs ($\nu = 1$) from trivial insulators
   ($\nu = 0$)
 
@@ -108,7 +108,7 @@ chirality). Examples: Na$_3$Bi, Cd$_3$As$_2$.
 ### 13.6 Applications
 
 - **Spintronics:** The spin-momentum locking in TI surface states enables efficient spin-to-charge
-  conversion without magnetic materials, promising for low-power spintronic devices.
+  conversion without magnetic materials, promising for low-[power](/glossary/) spintronic devices.
 - **Quantum computing:** Majorana zero modes can arise at the interface between a TI and a
   superconductor, forming the basis for topological quantum computation.
 - **Photodetectors:** TIs exhibit broadband photoresponse from terahertz to visible due to their

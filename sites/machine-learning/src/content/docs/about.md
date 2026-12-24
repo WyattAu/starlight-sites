@@ -11,21 +11,21 @@ categories:
 
 ## About Wyatt's Notes, Machine Learning
 
-Wyatt's Notes delivers comprehensive study materials for machine learning. These notes cover supervised and unsupervised learning, neural networks, deep learning, and practical ML engineering, building the skills needed to develop and deploy intelligent systems.
+Wyatt's Notes delivers comprehensive study materials for machine learning. These notes cover supervised and [unsupervised learning](/glossary/), neural networks, [deep learning](/glossary/), and practical ML engineering, building the skills needed to develop and deploy intelligent systems.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with expertise in machine learning and data science. Content follows a structured progression from mathematical foundations through classical ML to deep learning applications.
 
-Materials emphasise the mathematical rigour that distinguishes ML practitioners from API callers. Every algorithm is presented with its mathematical foundations, practical considerations, and the limitations that matter in real applications.
+Materials emphasise the mathematical rigour that distinguishes ML practitioners from API callers. Every [algorithm](/glossary/) is presented with its mathematical foundations, practical considerations, and the limitations that matter in real applications.
 
 ### What You'll Find
 
 - **Foundations** covering linear algebra, probability, and optimization
 - **Classical ML** with regression, SVMs, trees, and ensemble methods
 - **Deep learning** covering neural networks, CNNs, RNNs, and transformers
-- **Practical ML** with feature engineering, evaluation, and deployment
-- **Specialised topics** including NLP, computer vision, and reinforcement learning
+- **Practical ML** with [feature](/glossary/) engineering, evaluation, and deployment
+- **Specialised topics** including NLP, computer vision, and [reinforcement learning](/glossary/)
 
 ### Credentials
 

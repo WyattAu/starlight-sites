@@ -17,7 +17,7 @@ Header millions of times across a project, precompile headers is a workaround bu
 
 The **Module System** aims replaces this with a import model. A module is compiled once into a
 Binary representation (Binary Module Interface - BMI). Consumers import this semantic representation
-Directly, bypassing the preprocessor. Keep in mind that moduels are only partially implemented in
+Directly, bypassing the [preprocessor](/glossary/). Keep in mind that moduels are only partially implemented in
 most compilers.
 
 This module details the physical structure of a modular C++ project, focusing on the hierarchy of
@@ -68,7 +68,7 @@ Implementation Units contain the code that fulfills the promises made in the Int
 for the separation of definition and implementation, similar to the `.h` vs `.cpp` split, but with
 Stronger isolation.
 
-An MIU allows you to modify the implementation details of a function _without_ changing the
+An MIU allows you to modify the implementation details of a [function](/glossary/) _without_ changing the
 Interface BMI. This prevents downstream recompilation avalanches.
 
 ### Syntax
@@ -229,7 +229,7 @@ the type explicitly.
 
 Modules fundamentally change the build dependency graph.
 
-1. **Scanning:** The build system (CMake/Ninja) must scan source files _before_ compilation to
+1. **Scanning:** The build system (CMake/Ninja) must scan source files _before_ [compilation](/glossary/) to
    discover module names and dependencies. Implicit file-to-target mapping is no longer sufficient.
 2. **Ordering:** If `B.cppm` imports `A.cppm, A` must be compiled (to generate the BMI) before `B`
    can be compiled. This serialization eliminates parallel compilation of dependent interfaces,
@@ -294,7 +294,7 @@ Differences:
 | Property          | Module (`export module A;`)        | Header Unit (`import <header>;`)      |
 | :---------------- | :--------------------------------- | :------------------------------------ |
 | **Macro export**  | Macros are not exported            | Macros from the header ARE visible    |
-| **Encapsulation** | Strong isolation of internal names | No isolation; all names are visible   |
+| **[Encapsulation](/glossary/)** | Strong isolation of internal names | No isolation; all names are visible   |
 | **Transitivity**  | Controlled via `export import`     | All includes are transitively visible |
 | **BMI semantics** | Full semantic interface            | Precompiled textual interface         |
 
@@ -379,7 +379,7 @@ of declarations from a larger header, avoiding the need to prefix each declarati
 ## 8. Macros and Modules
 
 Macros are the fundamental impedance mismatch between the inclusion model and the module model.
-Macros are a preprocessor concept, they operate on tokens before the compiler sees any C++ grammar.
+Macros are a preprocessor concept, they operate on tokens before the [compiler](/glossary/) sees any C++ grammar.
 Modules are a compiler concept, they operate on the parsed AST.
 
 ### What Does NOT Cross Module Boundaries
@@ -436,7 +436,7 @@ Name lookup, and overload resolution without re-parsing the module's source. Thi
 
 - All exported declarations and their types
 - Template definitions (bodies are needed for instantiation)
-- Inline function bodies
+- [Inline function](/glossary/) bodies
 - `constexpr` function bodies (needed for compile-time evaluation)
 
 ### Performance Impact
@@ -455,7 +455,7 @@ In large projects, the module system provides significant compilation time impro
 
 The build system must track dependencies carefully. A BMI is invalidated when:
 
-- The module interface source file changes.
+- The module interface [source file](/glossary/) changes.
 - Any file included in the Global Module Fragment changes.
 - Any imported module's BMI changes (transitive dependency).
 
@@ -464,7 +464,7 @@ Requires a dedicated scanning phase.
 
 ## 10. CMake Integration for Modules
 
-CMake 3.28+ has first-class support for C++20 modules via the `target_sources` command with the
+CMake 3.28+ has first-[class](/glossary/) support for C++20 modules via the `target_sources` command with the
 `FILE_SET` keyword and the `CXX_MODULES` file set type.
 
 ```cmake
@@ -532,7 +532,7 @@ do; Visual Studio generators have partial support).
 
 **Modern modules:** C++20 modules are like sealed packages, they export interfaces without exposing implementation details, reducing compile times and name collisions.
 
-**Why it matters:** Modules solve the header file problem, faster compilation, better encapsulation, and no more include guards.
+**Why it matters:** Modules solve the [header file](/glossary/) problem, faster compilation, better encapsulation, and no more include guards.
 
 **The key insight:** Modules are the future of C++, they enable faster builds and better code organization.
 

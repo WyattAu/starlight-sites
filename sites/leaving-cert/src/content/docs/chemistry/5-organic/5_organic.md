@@ -22,7 +22,7 @@ categories:
 
 ## Organic Chemistry
 
-Organic chemistry is the study of carbon compounds. This topic covers homologous series, functional
+[Organic chemistry](/glossary/) is the study of carbon compounds. This topic covers homologous [series](/glossary/), functional
 Groups, nomenclature, reaction mechanisms, and the chemistry of major organic families.
 
 ## Introduction to Organic Chemistry
@@ -34,7 +34,7 @@ Variety of compounds.
 
 ### Homologous Series (OL/HL)
 
-A homologous series is a family of organic compounds with the same functional group and general
+A homologous series is a family of organic compounds with the same [functional group](/glossary/) and general
 Formula, where each member differs from the next by $\mathrm{CH_2}$.
 
 Members of a homologous series show a gradual change in physical properties and similar chemical
@@ -287,7 +287,7 @@ Product: 2-hydroxypropanenitrile.
 ### Properties
 
 - Weak acids (partially dissociate in water).
-- Higher boiling points than comparable alcohols (hydrogen bonding plus additional dipole-dipole
+- Higher boiling points than comparable alcohols (hydrogen [bonding](/glossary/) plus additional dipole-dipole
   interactions).
 
 ### Reactions
@@ -496,7 +496,7 @@ $$
 \mathrm{CH_3\mathrm{COOH}} + \mathrm{CH_3\mathrm{CH_2\mathrm{OH \rightleftharpoons \mathrm{CH_3\mathrm{COOCH_2\mathrm{CH_3}}}}}} + \mathrm{H_2\mathrm{O}}
 $$
 
-Conditions: concentrated $\mathrm{H_2\mathrm{SO_4}}$ catalyst, heat under reflux.
+Conditions: concentrated $\mathrm{H_2\mathrm{SO_4}}$ catalyst, [heat](/glossary/) under reflux.
 
 The mechanism involves protonation of the carboxylic acid, nucleophilic attack by the alcohol,
 Proton transfer, and loss of water.
@@ -949,7 +949,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 

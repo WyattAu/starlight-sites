@@ -28,7 +28,7 @@ correctly.
 ### Data Race vs Race Condition
 
 A data race is about unsynchronized concurrent access to memory. A race condition is about the
-correctness of a program depending on the timing of events. All data races are bugs, but not all
+correctness of a program depending on the timing of events. All [data races](/glossary/) are bugs, but not all
 race conditions involve data races:
 
 ```go

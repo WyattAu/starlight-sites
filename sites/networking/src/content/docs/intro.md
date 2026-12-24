@@ -21,7 +21,7 @@ categories:
 :::note[New to networking? Start here]
 Read **[Before You Begin: How the Layers Fit](/before-you-begin/)** first. It
 builds the layered model from the journey of one web page -- what each layer
-promises, what encapsulation is, and why TCP and UDP are two points on a
+promises, what [encapsulation](/glossary/) is, and why TCP and UDP are two points on a
 guarantee spectrum -- and ends with a self-test.
 :::
 
@@ -33,12 +33,12 @@ with certificate errors -- these are all networking problems that land on the sy
 Desk.
 
 Understanding networking is not optional. It is the substrate on which every distributed system
-Runs. When a microservice architecture adds latency proportional to the number of cross-service
-Calls, that is a networking problem. When a load balancer drops connections under load, that is a
-Networking problem. When a firewall rule blocks health checks but allows production traffic, that is
+Runs. When a microservice architecture adds [latency](/glossary/) proportional to the number of cross-service
+Calls, that is a networking problem. When a [load balancer](/glossary/) drops connections under load, that is a
+Networking problem. When a [firewall](/glossary/) rule blocks health checks but allows production traffic, that is
 A networking problem.
 
-This subject covers the protocol stack from layer 2 through layer 7, with emphasis on the protocols
+This subject covers the [protocol](/glossary/) stack from layer 2 through layer 7, with emphasis on the protocols
 you will encounter daily: IP, TCP, UDP, DNS, HTTP, and TLS. Each section includes practical
 Troubleshooting guidance because theoretical knowledge without diagnostic skill is useless in
 Production.
@@ -49,7 +49,7 @@ Network communication is organized into layers. Each layer provides services to 
 and relies on the layer below it. The two primary reference models are:
 
 - **OSI 7-layer model** -- a theoretical framework for understanding network functions
-- **TCP/IP 4-layer model** (DoD model) -- the practical model that the Internet actually uses
+- **TCP/IP 4-layer model** (DoD model) -- the practical model that the [Internet](/glossary/) actually uses
 
 ```mermaid
 graph TB
@@ -69,7 +69,7 @@ graph TB
 
 The Internet is not a single network. It is a collection of approximately 70,000+ autonomous systems
 (ASes) interconnected through peering agreements and transit relationships. Each AS is administered
-Independently, yet they all agree to exchange traffic using the Border Gateway Protocol (BGP).
+Independently, yet they all agree to exchange traffic using the Border [Gateway](/glossary/) Protocol (BGP).
 
 Traffic between two hosts traverses:
 
@@ -78,7 +78,7 @@ Traffic between two hosts traverses:
 3. **Transit network** -- backbone networks that carry traffic between ASes
 4. **Destination network** -- the target's access and edge networks
 
-Understanding this hierarchy matters because latency, packet loss, and routing policies differ at
+Understanding this hierarchy matters because latency, [packet](/glossary/) loss, and routing policies differ at
 each stage. A problem that looks like "the application is slow" may actually be a BGP route flap at
 A transit provider, or it may be a misconfigured MTU on a VPN tunnel.
 
@@ -89,12 +89,12 @@ A transit provider, or it may be a misconfigured MTU on a VPN tunnel.
 | Topic                 | Focus                                                     |
 | --------------------- | --------------------------------------------------------- |
 | OSI and TCP/IP Models | Reference models, encapsulation, layer violations         |
-| IP Addressing         | IPv4, IPv6, subnetting, CIDR, NAT, DHCP, ARP              |
+| IP Addressing         | [IPv4](/glossary/), [IPv6](/glossary/), subnetting, CIDR, NAT, DHCP, ARP              |
 | TCP and UDP           | Connection management, congestion control, flow control   |
 | DNS                   | Hierarchy, resolution, caching, DNSSEC, DoH/DoT           |
 | HTTP                  | HTTP/1.1, HTTP/2, HTTP/3, caching, REST                   |
 | TLS                   | Handshake, cipher suites, certificates, PKI               |
-| Network Tools         | tcpdump, Wireshark, curl, dig, ss, diagnostic methodology |
+| Network Tools         | tcpdump, [Wireshark](/glossary/), curl, dig, ss, diagnostic methodology |
 
 </div>
 

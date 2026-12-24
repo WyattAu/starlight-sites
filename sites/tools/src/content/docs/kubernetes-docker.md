@@ -8,20 +8,20 @@ description: Complete guide to container orchestration with Kubernetes and Docke
 
 - What are containers?
 - Benefits of containers
-- Container vs VM
-- Docker overview
+- [Container](/glossary/) vs VM
+- [Docker](/glossary/) overview
 
 ## Docker Fundamentals
 
 - Docker installation
 - Docker images
 - Docker containers
-- Dockerfile
-- Docker Compose
+- [Dockerfile](/glossary/)
+- [Docker Compose](/glossary/)
 
 ## Kubernetes Basics
 
-- Kubernetes architecture
+- [Kubernetes](/glossary/) architecture
 - Pods
 - Services
 - Deployments
@@ -29,9 +29,9 @@ description: Complete guide to container orchestration with Kubernetes and Docke
 
 ## Kubernetes Networking
 
-- Service types
-- Ingress
-- Network policies
+- [Service](/glossary/) types
+- [Ingress](/glossary/)
+- [Network](/glossary/) policies
 - DNS
 
 ## Kubernetes Storage
@@ -47,15 +47,15 @@ description: Complete guide to container orchestration with Kubernetes and Docke
 - RBAC
 - Network policies
 - Pod security
-- Image security
+- [Image](/glossary/) security
 
 ## Production Deployment
 
 - Monitoring
-- Logging
+- [Logging](/glossary/)
 - Scaling
 - Rolling updates
-- Helm charts
+- [Helm](/glossary/) charts
 
 ## See Also
 
@@ -78,7 +78,7 @@ CMD ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
 ```
 
 Key principles: use slim base images, copy requirements before source
-(better layer caching), run as non-root in production, use multi-stage
+(better layer caching), run as non-root in production, use multi-[stage](/glossary/)
 builds for compiled languages.
 
 ### Example 2: Kubernetes Deployment with Health Checks
@@ -140,7 +140,7 @@ prevent OOM kills.
 Docker packages applications with their dependencies into portable
 containers. Kubernetes orchestrates containers at scale with automated
 scheduling, scaling, and self-healing. Together they form the foundation
-of modern cloud-native architecture. Docker handles the build/package
+of modern cloud-native architecture. Docker handles the [build](/glossary/)/package
 stage; Kubernetes handles the deploy/run stage.
 
 ## Related in this track

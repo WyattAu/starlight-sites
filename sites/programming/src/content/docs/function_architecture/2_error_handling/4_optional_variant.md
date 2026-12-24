@@ -21,13 +21,13 @@ categories:
 
 ## Algebraic Error Handling
 
-`std::optional` and `std::variant` are stack-allocated, type-safe alternatives to exceptions for
+`std::optional` and `std::variant` are [stack](/glossary/)-allocated, type-safe alternatives to exceptions for
 Representing values that may be absent or that may hold one of several alternative types.
 
 ## 4.1 `std::optional<T>`
 
 `std::optional<T>` models a value that may or may not be present [N4950 §20.6]. It is allocated on
-the stack, stores at most one `T`And requires no heap allocation.
+the stack, stores at most one `T`And requires no [heap](/glossary/) allocation.
 
 ```cpp
 #include <iostream>
@@ -211,7 +211,7 @@ int main() {
 
 **Why it matters:** `optional` and `variant` eliminate entire classes of bugs. `optional` replaces nullable pointers and sentinel values, no more dereferencing nullptr or checking against magic numbers. `variant` replaces `union` with type-safe alternatives, no more accessing the wrong union member. They're the building blocks of modern error handling without exceptions.
 
-**The key insight:** `std::optional` makes the "no value" case explicit in the type system, you can't forget to check for emptiness because the compiler forces you to.
+**The key insight:** `std::optional` makes the "no value" case explicit in the type system, you can't forget to check for emptiness because the [compiler](/glossary/) forces you to.
 
 ## See Also
 
@@ -304,7 +304,7 @@ C++23 added monadic operations that allow chaining optional operations without e
 | Operation   | Signature                            | Behavior                                                                          |
 | :---------- | :----------------------------------- | :-------------------------------------------------------------------------------- |
 | `transform` | `optional<U> transform(F&& f) const` | If engaged, returns `f(value)` wrapped in optional; otherwise `nullopt`           |
-| `and_then`  | `optional<U> and_then(F&& f) const`  | If engaged, calls `f(value)` which must return `optional<U>`; otherwise `nullopt` |
+| `and_then`  | `optional<U> and_then(F&& f) const`  | If engaged, calls `f(value)` which must [return](/glossary/) `optional<U>`; otherwise `nullopt` |
 | `or_else`   | `optional<T> or_else(F&& f) const`   | If empty, calls `f()` which must return `optional<T>`; otherwise returns `*this`  |
 
 </div>
@@ -633,12 +633,12 @@ std::optional is a box that may or may not contain a value, like a treasure ches
 - **Using `*opt` without checking.** Dereferencing an empty `std::optional` is undefined behavior.
   Always use `has_value()`, `value_or()` or `std::get_if`.
 - **Storing references in `std::optional`.** `std::optional<T&>` is valid since C++23 but has
-  different semantics from `std::optional<T>`. Before C++23, use
+  different [semantics](/glossary/) from `std::optional<T>`. Before C++23, use
   `std::optional<std::reference_wrapper<T>>`.
 - **`std::visit` with non-exhaustive visitor.** If the visitor does not handle all alternatives, the
   program will not compile. This is a feature, not a bug.
-- **Exception safety of `std::variant`.** If the constructor of the new alternative throws during
-  assignment, the variant is left in a valid but unspecified state. The previous value is destroyed.
+- **[Exception](/glossary/) safety of `std::variant`.** If the constructor of the new alternative throws during
+  assignment, the variant is left in a valid but unspecified [state](/glossary/). The previous value is destroyed.
 - **Forgetting `std::monostate` for default-constructible variants.** If none of the alternatives is
   default-constructible, use `std::variant<std::monostate, T, U>` to make the variant itself
   default-constructible.

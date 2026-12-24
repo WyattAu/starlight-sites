@@ -21,7 +21,7 @@ categories:
 
 ## Parameter Packs and Variadic Templates
 
-A **variadic template** accepts a variable number of template arguments via a **parameter pack**
+A **variadic template** accepts a [variable](/glossary/) number of template arguments via a **parameter pack**
 [N4950 §13.7.3]. Parameter packs come in two forms: type parameter packs and non-type parameter
 Packs. Combined with **pack expansion** syntax and perfect forwarding, they enable type-safe
 Operations on arbitrary numbers of arguments.
@@ -55,10 +55,10 @@ int main() {
 A **pack expansion** `pattern...` expands the pattern by substituting each element of the pack
 [N4950 §13.7.3]. The expansion can appear in various contexts:
 
-- Function argument lists: `f(args...)`
+- [Function](/glossary/) argument lists: `f(args...)`
 - Template argument lists: `Tuple<Types...>`
 - Initializer lists: `{args...}`
-- Base class lists: `class Derived : Bases...`
+- Base [class](/glossary/) lists: `class Derived : Bases...`
 
 ```cpp
 #include <iostream>
@@ -144,7 +144,7 @@ Important idioms in modern C++ template programming.
 
 ## Variadic Class Templates
 
-Parameter packs are not limited to function templates. A **variadic class template** accepts a pack
+Parameter packs are not limited to function templates. A **variadic [class template](/glossary/)** accepts a pack
 of type parameters, enabling type-safe heterogeneous containers and mixin-style composition [N4950
 §13.7.3].
 
@@ -171,7 +171,7 @@ int main() {
 }
 ```
 
-**Variadic inheritance** uses pack expansion in the base class list [N4950 §13.7.3]:
+**Variadic [inheritance](/glossary/)** uses pack expansion in the base class [list](/glossary/) [N4950 §13.7.3]:
 
 ```cpp
 #include <iostream>
@@ -452,7 +452,7 @@ int main() {
 
 ## Intuition
 
-Parameter packs are like an accordion, they can hold zero, one, or many arguments, and they expand when you need them. Fold expressions are the magic that lets you collapse the accordion into a single result by applying an operator across all elements, like pouring all the water from several buckets into one. Variadic templates are the foundation of modern C++ generic programming because they let you write functions that accept any number of arguments of any type, then process them recursively or with fold expressions. The compiler generates a separate function for each unique combination of types, which is powerful but can produce code bloat if used carelessly.
+Parameter packs are like an accordion, they can hold zero, one, or many arguments, and they expand when you need them. Fold expressions are the magic that lets you collapse the accordion into a single result by applying an operator across all elements, like pouring all the water from several buckets into one. [Variadic templates](/glossary/) are the foundation of modern C++ generic programming because they let you write functions that accept any number of arguments of any type, then process them recursively or with fold expressions. The [compiler](/glossary/) generates a separate function for each unique combination of types, which is powerful but can produce code bloat if used carelessly.
 
 ## Common Pitfalls
 

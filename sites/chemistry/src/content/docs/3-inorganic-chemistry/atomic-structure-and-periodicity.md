@@ -70,7 +70,7 @@ For the hydrogen 1s orbital, the maximum occurs at $r = a_0 = 52.9$ pm (the Bohr
 **Definition 2 (Penetration):** The ability of an electron to get close to the nucleus, bypassing
 shielding by other electrons. Penetration follows $s > p > d > f$.
 
-**Definition 3 (Shielding):** The reduction in effective nuclear charge experienced by an electron
+**Definition 3 (Shielding):** The [reduction](/glossary/) in effective nuclear charge experienced by an electron
 due to repulsion by other electrons.
 
 ## 2. Effective Nuclear Charge
@@ -88,7 +88,7 @@ where $Z$ is the atomic number and $S$ is the shielding constant.
 
 **Calculation of $S$:**
 
-1. Write the electron configuration in groups: $(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)\ldots$
+1. Write the [electron configuration](/glossary/) in groups: $(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)\ldots$
 2. Electrons in groups **to the right** contribute nothing to $S$.
 3. **Same group** ($ns$, $np$): Each other electron contributes $0.35$ (except $1s$: $0.30$).
 4. **$n - 1$ shell:** Each electron contributes $0.85$.
@@ -121,7 +121,7 @@ electronegativity.
 ### 3.1 Atomic Radius
 
 **Definition 4 (Atomic Radius):** Half the distance between nuclei of two bonded atoms of the same
-element (covalent radius) or nearest neighbors in a metallic crystal (metallic radius).
+[element](/glossary/) (covalent radius) or nearest neighbors in a metallic crystal (metallic radius).
 
 **Trends:**
 
@@ -141,7 +141,7 @@ $\blacksquare$
 ### 3.2 Ionization Energy
 
 **Definition 5 (First Ionization Energy):** The energy required to remove the outermost electron
-from a gaseous atom:
+from a gaseous [atom](/glossary/):
 
 $$
 \text{X}(g) \to \text{X}^+(g) + e^- \quad \Delta H = \text{IE}_1
@@ -180,7 +180,7 @@ $$
 
 **Notable exceptions:**
 
-- Noble gases: Positive EA (endothermic).
+- Noble gases: Positive EA ([endothermic](/glossary/)).
 - Group 2 (Be, Mg): Filled s-subshell $\implies$ small EA.
 - Group 15 (N): Half-filled p-subshell $\implies$ small EA.
 
@@ -189,7 +189,7 @@ $$
 **Definition 7 (Electronegativity):** The ability of an atom in a molecule to attract electrons
 toward itself.
 
-**Pauling scale:** Based on bond energy differences:
+**Pauling scale:** Based on [bond energy](/glossary/) differences:
 
 $$
 \chi_A - \chi_B = 0.102\sqrt{D_{AB} - \frac{D_{AA} + D_{BB}}{2}}
@@ -224,7 +224,7 @@ at speeds approaching $c$. This causes:
 
 ### 4.2 Diagonal Relationships
 
-**Definition 9 (Diagonal Relationship):** Elements diagonal to each other in the periodic table show
+**Definition 9 (Diagonal Relationship):** Elements diagonal to each other in the [periodic table](/glossary/) show
 similar properties due to similar $Z_{\text{eff}}$/radius ratios:
 
 - **Li and Mg:** Both form nitrides, oxides with some covalent character.
@@ -250,7 +250,7 @@ $$
 ### 4.4 Inert Pair Effect
 
 **Definition 10 (Inert Pair Effect):** For heavier p-block elements (particularly Group 13–15), the
-$ns^2$ electron pair is reluctant to participate in bonding, favoring lower oxidation states:
+$ns^2$ electron pair is reluctant to participate in bonding, favoring lower [oxidation](/glossary/) states:
 
 $$
 \text{Tl}^+ > \text{Tl}^{3+}, \quad \text{Pb}^{2+} > \text{Pb}^{4+}, \quad \text{Bi}^{3+} > \text{Bi}^{5+}
@@ -266,7 +266,7 @@ $$
   due to lanthanide contraction.
 - **Melting points:** Peak around Group 6 (Cr, Mo, W) due to maximum d-bonding.
 - **Oxidation states:** Range from +1 to +7; common oxidation states depend on electronic
-  configuration and ligand field stabilization.
+  configuration and [ligand](/glossary/) field stabilization.
 
 ## 5. Electronic Configuration Anomalies
 
@@ -344,7 +344,7 @@ Trend: Basicity increases down a group; acidity increases across a period.
 3. **Wrong ionization energy trend exceptions.** Be > B and N > O are due to subshell stability, not
    errors. **Fix:** Remember that filled and half-filled subshells are more stable.
 4. **Assuming the 4s orbital fills before 3d and empties before 3d.** 4s fills before 3d, but loses
-   electrons before 3d when ionized. **Fix:** In transition metal ions, always remove $ns$ first.
+   electrons before 3d when ionized. **Fix:** In [transition metal](/glossary/) ions, always remove $ns$ first.
 5. **Ignoring relativistic effects for heavy elements.** Properties of 5d elements (Hf–Au) differ
    significantly from what non-relativistic predictions would suggest. **Fix:** Account for
    lanthanide contraction and relativistic stabilization of $s$ orbitals.
@@ -372,7 +372,7 @@ Trend: Basicity increases down a group; acidity increases across a period.
 ### Example 1: Predicting Ionisation Energy Trends
 
 **Problem:** Explain why the first ionisation energy of aluminium (578 kJ/mol) is lower than that of
-magnesium (738 kJ/mol), despite aluminium being to the right of magnesium in period 3. **Solution:**
+magnesium (738 kJ/mol), despite aluminium being to the right of magnesium in period 3. **[Solution](/glossary/):**
 Magnesium has the electron configuration [Ne]3s^2. Removing one electron requires breaking a filled
 s-subshell (stable configuration). Aluminium has [Ne]3s^2 3p^1. The 3p electron is higher in energy
 and more effectively shielded than the 3s electrons, so it is removed more readily. This is a

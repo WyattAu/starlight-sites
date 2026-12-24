@@ -464,7 +464,7 @@ Performance reasoning.
 
 ### Virtual Threads vs Kotlin Coroutines
 
-Kotlin coroutines are compiler-transformed suspending functions, similar to C# async/await. They use
+Kotlin [coroutines](/glossary/) are compiler-transformed suspending functions, similar to C# [async/await](/glossary/). They use
 `suspend` keyword and `Dispatchers` for thread context. Virtual threads are a runtime feature with
 no language changes required.
 
@@ -854,7 +854,7 @@ public UserData fetchUserData(String userId) throws Exception {
 - [Collections Framework](/java/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
 - [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/records-sealed-patterns/)
-  -- pattern matching used in structured concurrency
+  -- [pattern matching](/glossary/) used in structured concurrency
 - [Class Loading and Memory Model](/java/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
@@ -869,6 +869,6 @@ underlying theory, practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples

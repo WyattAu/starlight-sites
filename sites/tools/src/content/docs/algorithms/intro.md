@@ -22,9 +22,9 @@ Output. This definition is deceptively simple. In practice, the gap between "an 
 Produces the correct answer" and "an algorithm that produces the correct answer fast enough to
 Matter" is where most of the engineering happens.
 
-Every system you build, maintain, or debug is a composition of algorithms: the B-tree index your
+Every system you [build](/glossary/), maintain, or debug is a composition of algorithms: the B-tree index your
 Database uses to serve a query, the congestion control algorithm in TCP that decides how fast your
-Service can send data, the load balancing algorithm that distributes requests across your fleet, the
+[Service](/glossary/) can send data, the load balancing algorithm that distributes requests across your fleet, the
 Garbage collector that reclaims memory in your runtime. Understanding these algorithms at a deep
 Level is what separates engineers who can diagnose a latency regression from engineers who can only
 Reboot the service.
@@ -85,9 +85,9 @@ This subject assumes familiarity with:
 | Arrays and Strings           | Two pointers, sliding window, prefix sums, hashing, string matching      | Rabin-Karp, KMP                   |
 | Linked Lists, Stacks, Queues | Linear structures, monotonic structures, union-find                      | Floyd's cycle detection           |
 | Trees and Graphs             | BSTs, balanced trees, heaps, tries, graph traversal, topological sort    | BFS, DFS                          |
-| Sorting                      | Comparison and non-comparison sorting, stability, adaptive behaviour     | Merge sort, quicksort, radix sort |
+| Sorting                      | Comparison and non-comparison sorting, stability, adaptive behaviour     | [Merge](/glossary/) sort, quicksort, radix sort |
 | Dynamic Programming          | Memoisation, tabulation, state space reduction, common DP patterns       | Knapsack, LCS, edit distance      |
-| Graph Algorithms             | Shortest paths, MSTs, network flow, strong connectivity                  | Dijkstra, Kruskal, Ford-Fulkerson |
+| Graph Algorithms             | Shortest paths, MSTs, [network](/glossary/) flow, strong connectivity                  | Dijkstra, Kruskal, Ford-Fulkerson |
 
 </div>
 

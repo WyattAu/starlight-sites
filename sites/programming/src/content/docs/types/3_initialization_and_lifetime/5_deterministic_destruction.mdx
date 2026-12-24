@@ -13,15 +13,15 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 C++ guarantees that destructors run at well-defined points in program execution. Unlike Java
 Finalizers or C# `IDisposable`C++ destruction is deterministic, automatic, and intimately tied to
-Scope. This property is the foundation of RAII -- the single most important resource management
+[Scope](/glossary/). This property is the foundation of RAII -- the single most important resource management
 Idiom in the language. Understanding the exact mechanics of destruction, including order guarantees,
-Exception interactions, and partial construction scenarios, is essential for writing correct systems
+[Exception](/glossary/) interactions, and partial construction scenarios, is essential for writing correct systems
 Software.
 
 ## Destructor Semantics
 
-A destructor is a special member function invoked when an object's lifetime ends [N4950 §11.4.7].
-The compiler generates an implicit destructor for every class unless the user declares one.
+A destructor is a special member [function](/glossary/) invoked when an [object](/glossary/)'s lifetime ends [N4950 §11.4.7].
+The [compiler](/glossary/) generates an implicit destructor for every [class](/glossary/) unless the user declares one.
 
 ```cpp
 class FileHandle \{
@@ -43,11 +43,11 @@ public:
 1. **Block scope exit** (normal or exception): Local automatic objects destroyed in reverse order of
    construction.
 2. **`delete` expression**: The pointed-to object is destroyed before deallocation.
-3. **Program termination**: Static and thread-local objects destroyed in reverse order of
+3. **Program termination**: Static and [thread](/glossary/)-local objects destroyed in reverse order of
    construction.
 4. **Container operations**: `vector::erase, vector::clear, map::erase` destroy the removed
    elements.
-5. **Algorithm operations**: `std::destroy, std::destroy_n, std::destroy_at`.
+5. **[Algorithm](/glossary/) operations**: `std::destroy, std::destroy_n, std::destroy_at`.
 
 ### The Reverse-Construction-Order Guarantee
 
@@ -81,7 +81,7 @@ Dangling references.
 
 ## Stack Unwinding During Exception Propagation
 
-When an exception is thrown, the runtime unwinds the stack, calling destructors for all automatic
+When an exception is thrown, the [runtime](/glossary/) unwinds the [stack](/glossary/), calling destructors for all automatic
 Objects in each frame until a matching `catch` is found [N4950 §14.4].
 
 ```cpp

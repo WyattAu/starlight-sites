@@ -44,7 +44,7 @@ inside $A$.
 
 ### 1.2 The Connecting Homomorphism
 
-For each $n$ the quotient construction gives a short exact sequence of chain
+For each $n$ the quotient construction gives a short exact [sequence](/glossary/) of chain
 complexes, commuting with $\partial$:
 $$
 0 \to C_n(A) \xrightarrow{\;i\;} C_n(X) \xrightarrow{\;j\;} C_n(X, A) \to 0.
@@ -315,7 +315,7 @@ bottom, side walls, and top, matching the two sides of the identity.
 
 **1.** The sets are $\operatorname{int} A$ and $X \setminus Z$; they cover
 because any point outside both would belong to $\bar{Z}$ while escaping
-$\operatorname{int} A$, contradicting the hypothesis -- compactness of simplex
+$\operatorname{int} A$, contradicting the hypothesis -- [compactness](/glossary/) of simplex
 images then localizes chains into single members.
 
 **2.** The point $1$ sits in $\bar{Z}$ but outside $\operatorname{int} A =
@@ -422,7 +422,7 @@ Stage 3E's degree theory is the coefficient machine: $d_{\alpha\beta}$ counts,
 signed, how often the attaching map of $e^n_\alpha$ wraps the collapsed sphere
 around the $\beta$-th $(n-1)$-cell. For a 2-dimensional complex the formula
 degenerates into pure bookkeeping: write each 2-cell's attaching word in the
-free group on the 1-cells and abelianize -- exponent sums become
+free group on the 1-cells and abelianize -- [exponent](/glossary/) sums become
 coefficients. Above dimension 2 there is no word, only the collapse-and-degree
 recipe; there is no shortcut around the map $q_\beta \circ \varphi_\alpha$.
 
@@ -507,7 +507,7 @@ tower, so the only candidate differential has an empty codomain and every
 $d_k$ vanishes before geometry is consulted.
 
 **2.** The chain groups are $\mathbb{Z}, 0, \mathbb{Z}$ in degrees $0, 1, 2$;
-both differentials are forced zero -- $d_1$ has zero domain, $d_2$ has zero
+both differentials are forced zero -- $d_1$ has zero [domain](/glossary/), $d_2$ has zero
 codomain -- so $H_0 \cong \mathbb{Z}$, $H_1 = 0$, $H_2 \cong \mathbb{Z}$.
 
 **3.** In dimension 2 the boundary formula is bookkeeping: abelianize the
@@ -539,8 +539,8 @@ example).
 is $q$, the choice of identifying root of unity, which no homology group
 detects -- finer invariants are needed.
 
-**8.** Each $C_n^{CW}$ is finitely generated free with rank the $n$-cell
-count, and $d_n$ is the integer matrix of degrees $d_{\alpha\beta}$; the
+**8.** Each $C_n^{CW}$ is finitely generated free with [rank](/glossary/) the $n$-cell
+count, and $d_n$ is the integer [matrix](/glossary/) of degrees $d_{\alpha\beta}$; the
 identification of cells with generators is licensed by excision plus the
 $(D^n, S^{n-1})$ connecting isomorphism of section 1 -- homology becomes
 Smith normal form on finitely many matrices.
@@ -636,7 +636,7 @@ subject; it was $H_n$ measured one dimension down.
 
 What *is* homology, now that we have three constructions (singular, cellular,
 via covers)? Eilenberg and Steenrod (1945 announcement; *Foundations of
-Algebraic Topology*, 1952) answered by axiomatizing: a (ordinary) homology
+Algebraic [Topology](/glossary/)*, 1952) answered by axiomatizing: a (ordinary) homology
 theory is a sequence of functors $h_n$ from pairs of spaces to abelian
 groups, equipped with natural maps, satisfying the homotopy axiom ($f \simeq g$
 induce equal maps), the exactness axiom (a long exact sequence of every pair
@@ -707,7 +707,7 @@ $\chi = 1 - 2 + 1 = 0$ -- identical Euler characteristic to the torus, but the
 torsion summand is the bottle's signature and the torus has none.
 
 **6.** $H_n(S^n) \cong \mathbb{Z}$ has the generator $[S^n]$, and
-$f_*[S^n]$ must be an integral multiple $m[S^n]$; that $m$ coincides with
+$f_*[S^n]$ must be an [integral](/glossary/) multiple $m[S^n]$; that $m$ coincides with
 3E's signed preimage count for smooth $f$, and $\deg(f \circ g) =
 \deg(f)\deg(g)$ reads directly off $(f \circ g)_* = f_* \circ g_*$ -- no
 determinants, no regular values.

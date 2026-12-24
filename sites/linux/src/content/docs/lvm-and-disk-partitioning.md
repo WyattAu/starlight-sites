@@ -23,19 +23,19 @@ categories:
 
 ### Block Devices
 
-Linux exposes storage devices as block device files under `/dev/`. Block devices support random
+Linux exposes storage devices as [block device](/glossary/) files under `/dev/`. Block devices support random
 Access by fixed-size blocks ( 512 bytes or 4096 bytes), unlike character devices which are Accessed
 as a stream of bytes.
 
 **Definition.** A block device is a storage device that supports reading and writing data in
-Fixed-size blocks, addressed by a linear block number. The kernel caches block device I/O in the
+Fixed-size blocks, addressed by a linear block number. The [kernel](/glossary/) caches block device I/O in the
 Page cache.
 
 Naming conventions:
 
 <div class="table-wrap">
 
-| Device Type   | Path Pattern   | Example        | Notes                               |
+| Device Type   | [Path](/glossary/) Pattern   | Example        | Notes                               |
 | ------------- | -------------- | -------------- | ----------------------------------- |
 | SCSI/SATA     | `/dev/sdX`     | `/dev/sda`     | Letters assigned in detection order |
 | NVMe          | `/dev/nvmeXnY` | `/dev/nvme0n1` | X = controller, Y = namespace       |
@@ -59,7 +59,7 @@ Partitions are numbered after the device name:
 
 ### Partition Tables
 
-**Definition.** A partition table is a data structure stored at the beginning of a disk that
+**Definition.** A [partition](/glossary/) table is a data structure stored at the beginning of a disk that
 Describes the layout of partitions, their starting sectors, sizes, types, and status flags.
 
 #### MBR (Master Boot Record)
@@ -145,7 +145,7 @@ lsblk -o NAME,LOG-SEC,PHY-SEC /dev/sda
 | Type     | Description                                                         |
 | -------- | ------------------------------------------------------------------- |
 | Primary  | One of the four entries in the MBR table                            |
-| Extended | A primary partition that acts as a container for logical partitions |
+| Extended | A primary partition that acts as a [container](/glossary/) for logical partitions |
 | Logical  | Created inside an extended partition using an EBR chain             |
 
 </div>
@@ -157,9 +157,9 @@ lsblk -o NAME,LOG-SEC,PHY-SEC /dev/sda
 | GUID                                   | Type                 |
 | -------------------------------------- | -------------------- |
 | `C12A7328-F81F-11D2-BA4B-00A0C93EC93B` | EFI System Partition |
-| `0657FD6D-A4AB-43C4-84E5-0933C84B4F4F` | Linux filesystem     |
+| `0657FD6D-A4AB-43C4-84E5-0933C84B4F4F` | Linux [filesystem](/glossary/)     |
 | `44479540-F297-41B2-9AF7-D131D5F0458A` | Linux root (x86-64)  |
-| `933AC7E1-2EB4-4F13-B844-0E14E2AEF915` | Linux swap           |
+| `933AC7E1-2EB4-4F13-B844-0E14E2AEF915` | Linux [swap](/glossary/)           |
 | `E3C9E316-0B5C-4DB8-817D-F92DF00215AE` | Microsoft reserved   |
 | `EBD0A0A2-B9E5-4433-87C0-68B6B72699C7` | Windows data         |
 
@@ -386,7 +386,7 @@ PARTUUID=12345678-1234-1234-1234-1234567890ab /boot/efi      vfat    defaults   
 | Field       | Description                                                                           |
 | ----------- | ------------------------------------------------------------------------------------- |
 | Device      | UUID=, PARTUUID=, LABEL=, device path, or special filesystem (proc, tmpfs)            |
-| Mount point | Absolute path to the mount directory                                                  |
+| [Mount](/glossary/) point | [Absolute path](/glossary/) to the mount directory                                                  |
 | Type        | Filesystem type: ext4, xfs, btrfs, vfat, tmpfs, nfs, cifs, auto, etc.                 |
 | Options     | Comma-separated mount options                                                         |
 | Dump        | Whether `dump` includes this filesystem in backups (0 = no, 1 = yes; mostly obsolete) |
@@ -408,7 +408,7 @@ PARTUUID=12345678-1234-1234-1234-1234567890ab /boot/efi      vfat    defaults   
 | `nodev`               | Do not interpret device files                                                          |
 | `noexec`              | Do not allow binary execution                                                          |
 | `nofail`              | Do not fail boot if device is missing (essential for removable/external disks)         |
-| `x-systemd.automount` | systemd automount on first access (reduces boot time)                                  |
+| `x-systemd.automount` | [systemd](/glossary/) automount on first access (reduces boot time)                                  |
 | `discard`             | Enable TRIM/DISCARD (for SSDs; prefer periodic fstrim instead)                         |
 | `errors=remount-ro`   | Remount read-only on error (recommended for root)                                      |
 | `ro`                  | Read-only mount                                                                        |
@@ -609,7 +609,7 @@ Physical Disks / Partitions
 Contains a header with LVM metadata and is divided into fixed-size Physical Extents (PEs). The
 Default PE size is 4 MiB.
 
-**Volume Group (VG):** A pool of storage created from one or more PVs. The VG aggregates all PEs
+**Volume [Group](/glossary/) (VG):** A pool of storage created from one or more PVs. The VG aggregates all PEs
 From its member PVs into a single addressable space. Think of a VG as a virtual disk that can span
 Multiple physical disks.
 
@@ -782,7 +782,7 @@ lvchange -ay -K /dev/vg_data/lv_mysql  # ignore monitoring (for broken VG)
 
 ### Extending Filesystems (Online)
 
-Extending is safe to do online (while mounted). The general process is: extend the underlying
+Extending is safe to do online (while mounted). The general [process](/glossary/) is: extend the underlying
 Storage, then extend the LV, then extend the filesystem. Order matters, the filesystem cannot be
 Larger than the LV.
 
@@ -1524,7 +1524,7 @@ ncdu -e /var                         # enable extended info
 
 ### LUKS1 vs LUKS2
 
-**Definition.** LUKS (Linux Unified Key Setup) is a disk encryption standard that provides a
+**Definition.** LUKS (Linux Unified Key Setup) is a disk [encryption](/glossary/) standard that provides a
 Platform-independent on-disk format for encrypted block devices.
 
 <div class="table-wrap">
@@ -1837,7 +1837,7 @@ lvextend -r -L +50G /dev/vg_data/lv_mysql
 
 Device names like `/dev/sda1` are assigned in kernel detection order and can change between reboots.
 If a disk is added or removed, `/dev/sda` may become `/dev/sdb`And the wrong filesystem will be
-Mounted on the wrong mount point.
+Mounted on the wrong [mount point](/glossary/).
 
 ```text
 WRONG:
@@ -1904,7 +1904,7 @@ vgchange -a n vg_data
 
 ### Omitting `nofail` in /etc/fstab for External Drives
 
-External or removable drives will cause the system to drop to an emergency shell on boot if they are
+External or removable drives will cause the system to drop to an emergency [shell](/glossary/) on boot if they are
 Absent and the fstab entry does not include `nofail`.
 
 ```text
@@ -1969,7 +1969,7 @@ LVM is like having a storage system with rubber walls -- you can resize, move, a
 
 ## Cross-References
 
-- [File Systems and Mounting](/02-file-systems/filesystems-and-mounting/) -- LVM creates logical volumes that are mounted using the standard file system mounting process.
+- [File Systems and Mounting](/02-file-systems/filesystems-and-mounting/) -- LVM creates logical volumes that are mounted using the standard [file system](/glossary/) mounting process.
 - [File Permissions and ACLs](/02-file-systems/file-permissions/) -- Permissions on LVM volumes follow the same Unix permission model as any other file system.
 - [Bash Scripting](/01-cli-fundamentals/bash-scripting/) -- Automating LVM operations like snapshots and resizing is done through bash scripts.
 - [Core Utilities](/01-cli-fundamentals/core-utilities/) -- Commands like fdisk, mkfs, and pvcreate are essential utilities for disk management.

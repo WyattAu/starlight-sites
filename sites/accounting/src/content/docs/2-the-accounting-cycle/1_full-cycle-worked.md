@@ -26,7 +26,7 @@ the balance at each step.
 
 | # | Date | Event | Analysis |
 |---|---|---|---|
-| 1 | Mar 1 | Owners invest \$20,000 cash | Asset (cash) up; equity up |
+| 1 | Mar 1 | Owners invest \$20,000 cash | Asset (cash) up; [equity](/glossary/) up |
 | 2 | Mar 1 | Buy a laptop for \$2,400 cash | Asset swap: equipment up, cash down |
 | 3 | Mar 5 | Buy \$600 of supplies **on account** (pay April) | Asset (supplies) up; liability (payable) up |
 | 4 | Mar 12 | Complete work, collect \$8,000 cash | Asset (cash) up; revenue up |
@@ -61,7 +61,7 @@ expense; April's rent is not March's cost).
 
 ### 2. The Unadjusted Trial Balance (31 March)
 
-Posting every entry to its ledger account and listing the balances:
+[Posting](/glossary/) every entry to its [ledger account](/glossary/) and listing the balances:
 
 <div class="table-wrap">
 
@@ -85,7 +85,7 @@ sum balances). Cash check by hand: $+20{,}000 - 2{,}400 + 8{,}000 - 3{,}500 - 40
 
 ### 3. Adjusting Entries (31 March)
 
-Two facts the journal missed, both from the accrual principle; recorded when incurred/earned,
+Two facts the journal missed, both from the [accrual principle](/glossary/); recorded when incurred/earned,
 not when cash moves:
 
 **Adjustment A; supplies used.** Counting the supply closet: \$200 of supplies remain, so \$400
@@ -112,7 +112,7 @@ B)  Dr Depreciation Expense............ 100
        Cr Accumulated Depreciation........ 100
 ```
 
-**Adjusted trial balance:**
+**Adjusted [trial balance](/glossary/):**
 
 <div class="table-wrap">
 
@@ -139,7 +139,7 @@ Foundations track).
 
 ### 4. The Statements
 
-**Income statement (March)**; revenues minus expenses, from the *temporary* accounts:
+**[Income statement](/glossary/) (March)**; revenues minus expenses, from the *temporary* accounts:
 
 <div class="table-wrap">
 
@@ -153,7 +153,7 @@ Foundations track).
 
 </div>
 
-**Statement of changes in equity:**
+**[Statement of changes in equity](/glossary/):**
 
 <div class="table-wrap">
 
@@ -166,7 +166,7 @@ Foundations track).
 
 </div>
 
-**Balance sheet (31 March)**; the permanent accounts, and the invariant:
+**[Balance sheet](/glossary/) (31 March)**; the permanent accounts, and the invariant:
 
 <div class="table-wrap">
 
@@ -185,7 +185,7 @@ Equipment's net figure: \$2,400 cost − \$100 accumulated depreciation. The bal
 sides agree at \$28,600; and they must: the statements are re-arrangements of the same adjusted
 balances, and the adjusted balances preserved the invariant.
 
-**Cash flow statement (direct method, condensed):** operating +\$4,100 (collected \$8,000, paid
+**[Cash flow statement](/glossary/) (direct method, condensed):** operating +\$4,100 (collected \$8,000, paid
 salaries \$3,500 and April's rent \$400); investing −\$2,400 (laptop); financing +\$20,000 (owner
 investment). Net change in cash: +\$21,700, from \$0 to \$21,700. ✓
 
@@ -208,7 +208,7 @@ Dr Owner's Capital............. 4,000
     Cr Depreciation Expense.......... 100
 ```
 
-After closing, every temporary account is zero and Capital carries 28,000; the balance sheet's
+After closing, every [temporary account](/glossary/) is zero and Capital carries 28,000; the balance sheet's
 figure. April begins clean.
 
 ### 6. The Traceability Discipline

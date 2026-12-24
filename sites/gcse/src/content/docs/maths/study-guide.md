@@ -67,7 +67,7 @@ $$
 \frac{a}{b} \div \frac{c}{d} = \frac{a}{b} \times \frac{d}{c} = \frac{ad}{bc}
 $$
 
-**Simplifying:** Divide numerator and denominator by their highest common factor (HCF).
+**Simplifying:** Divide numerator and denominator by their [highest common factor (HCF)](/glossary/).
 
 $$
 \frac{12}{18} = \frac{12 \div 6}{18 \div 6} = \frac{2}{3}
@@ -98,7 +98,7 @@ $\frac{54}{1 - 0.20} = \frac{54}{0.80} = £67.50$
 
 **Simplifying ratios:** Divide all parts by the HCF. $\;12 : 18 = 2 : 3$
 
-**Sharing in a ratio:** To split £60 in the ratio $2 : 3$:
+**Sharing in a [ratio](/glossary/):** To split £60 in the ratio $2 : 3$:
 Total parts $= 2 + 3 = 5$. One part $= 60 \div 5 = 12$. Shares are $£24$ and $£36$.
 
 **Direct proportion:** $y = kx$ for some constant $k$.
@@ -114,7 +114,7 @@ $$
 Where $P$ is principal, $r$ is the rate per period, and $n$ is the number of periods. Use $+$ for growth,
 $-$ for decay.
 
-**Example.** £5000 invested at 3% compound interest for 4 years:
+**Example.** £5000 invested at 3% [compound interest](/glossary/) for 4 years:
 $5000 \times 1.03^4 = £5627.54$
 
 ### 1.6 Standard Form
@@ -139,7 +139,7 @@ If a length is given as $8.3 \text{ cm}$ to the nearest $0.1 \text{ cm}$:
 
 For calculated values, combine bounds appropriately:
 
-- Maximum area: use upper bounds for all lengths
+- Maximum [area](/glossary/): use upper bounds for all lengths
 - Minimum area: use lower bounds for all lengths
 
 ---
@@ -159,7 +159,7 @@ For calculated values, combine bounds appropriately:
 
 **Collecting like terms:** $3x + 5y - 2x + 4y = x + 9y$
 
-**Using indices laws:**
+**Using [indices](/glossary/) laws:**
 
 $$
 a^m \times a^n = a^{m+n} \qquad \frac{a^m}{a^n} = a^{m-n} \qquad (a^m)^n = a^{mn}
@@ -216,7 +216,7 @@ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
 $$
 
 For $ax^2 + bx + c = 0$. The discriminant $\Delta = b^2 - 4ac$ tells you the number of real solutions:
-$\Delta > 0$: two solutions, $\Delta = 0$: one solution, $\Delta < 0$: no real solutions.
+$\Delta > 0$: two solutions, $\Delta = 0$: one [solution](/glossary/), $\Delta < 0$: no real solutions.
 
 ### 2.5 Inequalities
 
@@ -287,7 +287,7 @@ A function maps each input to exactly one output. $f(x) = 2x + 3$ means $f(4) = 
 
 ### 3.1 Angles
 
-**Parallel lines:**
+**[Parallel lines](/glossary/):**
 
 - Corresponding angles are equal (F-shape)
 - Alternate angles are equal (Z-shape)
@@ -295,7 +295,7 @@ A function maps each input to exactly one output. $f(x) = 2x + 3$ means $f(4) = 
 
 **Triangles:** Interior angles sum to $180°$.
 
-**Polygons:** Interior angle sum $= (n - 2) \times 180°$ where $n$ is the number of sides.
+**Polygons:** Interior [angle](/glossary/) sum $= (n - 2) \times 180°$ where $n$ is the number of sides.
 Each interior angle of a regular polygon $= \frac{(n - 2) \times 180°}{n}$.
 
 **Exterior angles:** Sum to $360°$ for any polygon. Each exterior angle of a regular polygon $= \frac{360°}{n}$.
@@ -357,12 +357,12 @@ $$
 
 <div class="table-wrap">
 
-| Transformation | Description |
+| [Transformation](/glossary/) | Description |
 | --- | --- |
-| **Translation** | Movement by a vector $\begin{pmatrix} x \\ y \end{pmatrix}$ |
-| **Rotation** | Turn about a centre by a given angle and direction |
-| **Reflection** | Mirror image across a given line of symmetry |
-| **Enlargement** | Scale factor $k$ from a centre of enlargement; lengths multiply by $k$, areas by $k^2$, volumes by $k^3$ |
+| **[Translation](/glossary/)** | Movement by a vector $\begin{pmatrix} x \\ y \end{pmatrix}$ |
+| **[Rotation](/glossary/)** | Turn about a centre by a given angle and direction |
+| **[Reflection](/glossary/)** | Mirror image across a given line of [symmetry](/glossary/) |
+| **[Enlargement](/glossary/)** | Scale factor $k$ from a centre of enlargement; lengths multiply by $k$, areas by $k^2$, volumes by $k^3$ |
 
 </div>
 
@@ -402,16 +402,16 @@ $\mathbf{AB} = \mathbf{OB} - \mathbf{OA}$.
 
 | Measure | Definition |
 | --- | --- |
-| **Mean** | $\bar{x} = \frac{\text{sum of values}}{\text{number of values}}$ |
-| **Median** | The middle value when data is arranged in order |
-| **Mode** | The most common value |
+| **[Mean](/glossary/)** | $\bar{x} = \frac{\text{sum of values}}{\text{number of values}}$ |
+| **[Median](/glossary/)** | The middle value when data is arranged in order |
+| **[Mode](/glossary/)** | The most common value |
 | **Range** | $\text{largest value} - \text{smallest value}$ |
 
 </div>
 
 ### 4.2 Grouped Data
 
-For grouped frequency tables, use the midpoint of each class as an estimate:
+For grouped [frequency](/glossary/) tables, use the midpoint of each class as an estimate:
 
 $$
 \text{Estimated mean} = \frac{\sum f \times m}{\sum f}
@@ -421,7 +421,7 @@ where $f$ is the frequency and $m$ is the class midpoint.
 
 ### 4.3 Frequency Tables and Charts
 
-- **Frequency polygon:** Plot the midpoint of each class against its frequency, join with straight lines.
+- **Frequency polygon:** [Plot](/glossary/) the midpoint of each class against its frequency, join with straight lines.
 - **Bar chart:** Height of each bar represents the frequency; gaps between bars for discrete data, no gaps for continuous data.
 
 ### 4.4 Scatter Graphs
@@ -466,7 +466,7 @@ $$
 
 **Tree diagrams:** Multiply along branches for combined events; add between branches for mutually exclusive outcomes.
 
-**Conditional probability:** The probability of event $B$ given event $A$ has occurred:
+**Conditional [probability](/glossary/):** The probability of event $B$ given event $A$ has occurred:
 
 $$
 P(B \mid A) = \frac{P(A \text{ and } B)}{P(A)}
@@ -499,7 +499,7 @@ $$
 | Cosine rule | $a^2 = b^2 + c^2 - 2bc\cos A$ |
 | Arc length | $\text{arc} = \frac{\theta}{360} \times 2\pi r$ |
 | Sector area | $A = \frac{\theta}{360} \times \pi r^2$ |
-| Volume of a cuboid | $V = lwh$ |
+| [Volume](/glossary/) of a cuboid | $V = lwh$ |
 | Volume of a cylinder | $V = \pi r^2 h$ |
 | Volume of a cone | $V = \frac{1}{3}\pi r^2 h$ |
 | Volume of a sphere | $V = \frac{4}{3}\pi r^3$ |
@@ -526,7 +526,7 @@ $$
 
 | Formula | Value |
 | --- | --- |
-| Density | $\rho = \frac{m}{V}$ |
+| [Density](/glossary/) | $\rho = \frac{m}{V}$ |
 | Speed | $s = \frac{d}{t}$ |
 | Pressure | $p = \frac{F}{A}$ |
 
@@ -547,7 +547,7 @@ $$
 
 1. **Show all working.** Method marks are awarded even if the final answer is wrong. An answer with no working shown scores zero if incorrect.
 
-2. **Read the question twice.** Identify exactly what is being asked. Many marks are lost by answering a slightly different question from the one on the paper. Look for phrases like "give your answer in surd form" or "correct to 3 significant figures".
+2. **Read the question twice.** Identify exactly what is being asked. Many marks are lost by answering a slightly different question from the one on the [paper](/glossary/). Look for phrases like "give your answer in surd form" or "correct to 3 significant figures".
 
 3. **Check your answer makes sense.** If asked for the length of a triangle's side and you get a negative number, something is wrong. Use estimation to verify: $4.7 \times 3.1 \approx 5 \times 3 = 15$.
 
@@ -576,7 +576,7 @@ $$
 2. **Forgetting the negative sign when squaring.** $(-3)^2 = 9$, not $-9$. The square of any real number is non-negative.
 3. **Confusing the radius and diameter.** The area formula uses $r^2$ not $d^2$. Always check whether a question gives you the radius or the diameter before substituting.
 4. **Rounding too early in multi-step calculations.** Carry forward the full calculator value and round only the final answer.
-5. **Writing inequalities the wrong way round.** When multiplying or dividing an inequality by a negative number, reverse the inequality sign.
+5. **Writing inequalities the wrong way round.** When multiplying or dividing an [inequality](/glossary/) by a negative number, reverse the inequality sign.
 6. **Using the wrong trigonometric ratio.** Always label the triangle first, then apply SOH CAH TOA systematically.
 7. **Forgetting units in the final answer.** Always include correct units.
 
@@ -603,7 +603,7 @@ GCSE Maths is like learning a musical instrument -- you need both theory (formul
 
 ## Summary
 
-GCSE Mathematics covers number (fractions, decimals, percentages, ratio, standard form, bounds), algebra (simplifying, expanding, factorising, solving equations, inequalities, sequences, functions, graphs), geometry (angles, circles, Pythagoras, trigonometry, transformations, vectors), and statistics (averages, grouped data, scatter graphs, cumulative frequency, box plots, probability, tree diagrams, conditional probability). Key exam skills include showing all working, reading questions twice to identify exact requirements, estimating answers to check reasonableness, and managing time at roughly one mark per minute.
+GCSE Mathematics covers number (fractions, decimals, percentages, ratio, standard form, bounds), [algebra](/glossary/) (simplifying, expanding, factorising, solving equations, inequalities, sequences, functions, graphs), geometry (angles, circles, Pythagoras, [trigonometry](/glossary/), transformations, vectors), and statistics (averages, grouped data, scatter graphs, cumulative frequency, box plots, probability, tree diagrams, conditional probability). Key exam skills include showing all working, reading questions twice to identify exact requirements, estimating answers to check reasonableness, and managing time at roughly one mark per minute.
 
 ## Cross-References
 

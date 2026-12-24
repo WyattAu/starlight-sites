@@ -21,7 +21,7 @@ categories:
 
 ## Scottish Highers Computer Science
 
-Higher Computer Science covers hardware, software development, databases, algorithms, and web
+Higher Computer Science covers [hardware](/glossary/), [software](/glossary/) development, databases, algorithms, and web
 technologies. The course combines theoretical understanding with practical programming and system
 design skills.
 
@@ -47,7 +47,7 @@ Relational databases, SQL, normalisation, entity-relationship modelling, and dat
 
 ### Algorithms & Data Structures
 
-Searching, sorting, complexity analysis, abstract data types, and algorithm design.
+Searching, sorting, complexity analysis, abstract data types, and [algorithm](/glossary/) design.
 
 → **[Full notes](/computer-science/4-algorithms/algorithms/)**
 
@@ -59,24 +59,24 @@ HTML, CSS, JavaScript, web architecture, HTTP, and client-server model.
 
 ## Study Tips
 
-Practise writing pseudocode and tracing algorithms by hand. For the assignment, start early and
+Practise writing [pseudocode](/glossary/) and tracing algorithms by hand. For the assignment, start early and
 document your development process thoroughly. Understand both the how and why of each concept.
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -89,7 +89,7 @@ most recent SQA documentation for definitive syllabus and assessment requirement
 
 ## Intuition
 
-Computer science at Higher level is like learning both the theory and practice of engineering -- you must understand the principles (algorithms, data structures, networking) and apply them (programming, system design). The course spans the full stack: from the physics of silicon (hardware) to the logic of code (software) to the architecture of distributed systems (networks). The key to success is not memorising facts but understanding relationships: how does the choice of data structure affect algorithm performance? How does the network topology affect security? Everything is connected.
+Computer science at Higher level is like learning both the theory and practice of engineering -- you must understand the principles (algorithms, data structures, networking) and apply them (programming, system design). The course spans the full stack: from the physics of silicon (hardware) to the logic of code (software) to the architecture of distributed systems (networks). The key to success is not memorising facts but understanding relationships: how does the choice of data structure affect algorithm performance? How does the [network](/glossary/) topology affect security? Everything is connected.
 
 ## Worked Examples
 
@@ -117,7 +117,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -129,7 +129,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -170,7 +170,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 

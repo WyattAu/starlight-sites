@@ -23,14 +23,14 @@ categories:
 
 ### The Case for `pathlib` Over `os.path`
 
-The `os.path` module is a collection of free functions that operate on path strings. It was designed
-in an era before Python had a coherent object model for paths. `pathlib` (Python 3.4+) replaces this
+The `os.path` [module](/glossary/) is a collection of free functions that operate on path strings. It was designed
+in an era before Python had a coherent [object](/glossary/) model for paths. `pathlib` (Python 3.4+) replaces this
 with an object-oriented API where a `Path` instance represents a single filesystem path.
 
-The argument for `pathlib` is not aesthetic preference. It is about **composability** and
+The [argument](/glossary/) for `pathlib` is not aesthetic preference. It is about **composability** and
 **correctness**:
 
-1. **Method chaining.** `os.path` requires you to thread a string through successive function calls:
+1. **[Method](/glossary/) chaining.** `os.path` requires you to [thread](/glossary/) a string through successive [function](/glossary/) calls:
    `os.path.join(os.path.dirname(os.path.abspath(p)), "config.json')`. The equivalent `Path`
    expression is `Path(p).resolve().parent / 'config.json'`. The `/` operator is overloaded on
    `PurePosixPath` and `PureWindowsPath` to join path components, which reads as natural composition
@@ -39,7 +39,7 @@ The argument for `pathlib` is not aesthetic preference. It is about **composabil
 2. **No silent truncation.** `os.path.join('/etc', '/var')` returns `/var` -- an absolute second
    argument silently discards the first. `Path('/etc') / '/var'` raises no error but returns
    `PosixPath('/var')`. Both are surprising, but `pathlib` at least provides a single consistent
-   type (`PosixPath` or `WindowsPath`) whose semantics are visible in the type.
+   [type](/glossary/) (`PosixPath` or `WindowsPath`) whose semantics are visible in the type.
 
 3. **Uniform access to filesystem operations.** `os.path` only handles path manipulation. Actual I/O
    (reading, writing, stat, mkdir, glob) requires importing `os`, `shutil`, `glob`, `stat` and others.
@@ -74,8 +74,8 @@ print(config_file.stem)           # 'settings'
 - `os.environ`: environment variables (`pathlib` has no equivalent).
 - `os.chdir()`, `os.getcwd()`: changing and querying the current working directory.
 - `os.walk()`: recursive directory traversal (though `Path.rglob()` covers most use cases).
-- `os.umask()`, `os.getuid()`, `os.setsid()`: low-level process and permission operations.
-- `os.path.expandvars()`, `os.path.expanduser()`: shell variable expansion (note: `Path` does expand
+- `os.umask()`, `os.getuid()`, `os.setsid()`: low-level [process](/glossary/) and permission operations.
+- `os.path.expandvars()`, `os.path.expanduser()`: shell [variable](/glossary/) expansion (note: `Path` does expand
   `~` in constructors but not `$VAR`).
 
 ```python
@@ -129,12 +129,12 @@ is useful for constructing or parsing paths for remote systems.
 
 ## `sys`: Interpreter State
 
-The `sys` module exposes the runtime environment: interpreter configuration, the module search path,
+The `sys` module exposes the runtime environment: [interpreter](/glossary/) configuration, the module search path,
 Reference counting, and process-level control.
 
 ### `sys.argv`: Command-Line Arguments
 
-`sys.argv` is a list of strings. `sys.argv[0]` is the script name (or `'-'` for stdin). Everything
+`sys.argv` is a [list](/glossary/) of strings. `sys.argv[0]` is the [script](/glossary/) name (or `'-'` for stdin). Everything
 after is a positional argument. It does not handle options, flags, or defaults -- for that, use
 `argparse`.
 
@@ -168,13 +168,13 @@ sys.path.insert(0, "/opt/custom_libs")
 import mymodule  # found in /opt/custom_libs first
 ```
 
-Modifying `sys.path` at runtime is fragile. For reproducible imports, use proper package
+Modifying `sys.path` at runtime is fragile. For reproducible imports, use proper [package](/glossary/)
 Installation or `PYTHONPATH`. Mutating `sys.path` in library code is particularly dangerous because
 it affects the global import state of the entire process.
 
 ### `sys.modules`: The Module Cache
 
-`sys.modules` is a dictionary mapping module names to loaded module objects. The import system
+`sys.modules` is a [dictionary](/glossary/) mapping module names to loaded module objects. The import system
 Checks this dictionary first -- if a module is already loaded, `import` returns the cached object
 without re-executing the module's code.
 
@@ -192,7 +192,7 @@ This is occasionally useful for reloading modules during development or for test
 ### `sys.exit()`
 
 `sys.exit()` raises `SystemExit`. Which the interpreter catches at the top level to terminate the
-Process with the given exit code. Because it is an exception, it can be caught and handled --
+Process with the given exit code. Because it is an [exception](/glossary/), it can be caught and handled --
 `finally` blocks and context managers still execute.
 
 ```python
@@ -224,12 +224,12 @@ print(type(serialized))     # <class 'str'>
 print(type(deserialized))   # <class 'dict'>
 ```
 
-`json.dumps()` returns a string. `json.dump()` writes directly to a file object. The symmetric pair
+`json.dumps()` returns a string. `json.dump()` writes directly to a [file object](/glossary/). The symmetric pair
 is `json.loads()` (from string) and `json.load()` (from file object).
 
 ### Custom Encoders and Decoders
 
-The `default` parameter of `json.dumps()` is a function called for objects that are not natively
+The `default` [parameter](/glossary/) of `json.dumps()` is a function called for objects that are not natively
 Serializable (i.e., not `dict`, `list`, `str`, `int`, `float`, `bool` or `None`).
 
 ```python
@@ -272,7 +272,7 @@ class CustomDecoder(json.JSONDecoder):
 
 <div class="table-wrap">
 
-| Property          | JSON                        | Pickle                                 |
+| [Property](/glossary/)          | JSON                        | Pickle                                 |
 | ----------------- | --------------------------- | -------------------------------------- |
 | Format            | Text                        | Binary                                 |
 | Language-agnostic | Yes                         | No (Python-only)                       |
@@ -389,7 +389,7 @@ print(result)  # HELLO world TEST
 
 `partial` creates a new callable with some arguments pre-filled. This is not currying -- it does not
 Transform a multi-argument function into a chain of single-argument functions. It binds Positional
-or keyword arguments.
+or [keyword arguments](/glossary/).
 
 ```python
 from functools import partial
@@ -417,7 +417,7 @@ sorted(pairs, key=partial(lambda seq, idx: seq[idx], idx=1))
 
 ### `functools.lru_cache`
 
-`lru_cache` is a decorator that memoizes function calls using a Least Recently Used eviction policy.
+`lru_cache` is a [decorator](/glossary/) that memoizes function calls using a Least Recently Used eviction policy.
 It stores the mapping from arguments to return values in a dictionary-ordered structure (the CPython
 Implementation uses a doubly-linked list combined with a hash table, giving O(1) lookup and O(1)
 Eviction).
@@ -637,7 +637,7 @@ data: Any = json.loads(raw_string)
 
 ### `Protocol`: Structural Typing
 
-`Protocol` (Python 3.8+) enables structural typing. A class is considered a subtype of a Protocol if
+`Protocol` (Python 3.8+) enables structural typing. A [class](/glossary/) is considered a subtype of a Protocol if
 it has the right methods, regardless of whether it explicitly inherits from the Protocol.
 
 ```python
@@ -713,7 +713,7 @@ function's parameters. `ParamSpec` captures the full parameter signature as a ty
 ## `dataclasses`: Beyond Basics
 
 The `@dataclass` decorator (covered in the OOP chapter for fundamentals) supports advanced patterns
-through the `field()` function, `__post_init__`And inheritance.
+through the `field()` function, `__post_init__`And [inheritance](/glossary/).
 
 ### `__post_init__` for Validation and Derived Fields
 
@@ -886,7 +886,7 @@ def process_item(item_id: int) -> None:
 :::
 
 :::note
-Formatting until it determines that the message will actually be emitted. With f-strings, the string
+Formatting until it determines that the message will actually be emitted. With [f-strings](/glossary/), the string
 is always constructed even if the log level is filtered out.
 `logger.debug("Expensive: %r", compute_value())` does not call `compute_value()` if DEBUG is not
 Enabled. `logger.debug(f"Expensive: {compute_value()}")` always calls it.
@@ -1172,7 +1172,7 @@ linked above.
 
 ## Intuition
 
-Python's standard library is "batteries included": it ships with modules for almost everything. `os` and `sys` interact with the operating system, `pathlib` handles file paths in a cross-platform way, `json` and `csv` parse common data formats, and `logging` provides structured output. The key insight is to check the standard library before reaching for a third-party package. Most common tasks, from email parsing to HTTP requests to regular expressions, are already built in.
+Python's [standard library](/glossary/) is "batteries included": it ships with modules for almost everything. `os` and `sys` interact with the operating system, `pathlib` handles file paths in a cross-platform way, `json` and `csv` parse common data formats, and `logging` provides structured output. The key insight is to check the standard library before reaching for a third-party package. Most common tasks, from email parsing to HTTP requests to regular expressions, are already built in.
 
 ## Cross-References
 

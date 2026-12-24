@@ -12,7 +12,7 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ## Kotlin -- Fundamentals Flashcards
 
-30 interactive flashcards covering core Kotlin concepts from null safety to inline functions. Press
+30 interactive flashcards covering core Kotlin concepts from [null safety](/glossary/) to inline functions. Press
 Space to flip, rate 1-4.
 
 ---
@@ -27,13 +27,13 @@ Space to flip, rate 1-4.
 
 - **Extension Functions**: `fun String.isEmail() = ...`add methods to existing types without modifying them. Resolved statically (not polymorphic).
 
-- **Coroutines**: `suspend` functions, `launch`, `async`, `withContext`. Lightweight concurrency; coroutines are multiplexed onto threads by the runtime.
+- **[Coroutines](/glossary/)**: `suspend` functions, `launch`, `async`, `withContext`. Lightweight concurrency; coroutines are multiplexed onto threads by the runtime.
 
 - **Delegation**: `by lazy { ... }` for lazy initialization; `by observable { ... }` for change notification; custom delegates via `ReadOnlyProperty`/`ReadWriteProperty`.
 
 ## Intuition
 
-Kotlin is a modern JVM language that combines object-oriented and functional programming. Null safety is enforced at the type level, the compiler prevents null pointer exceptions by making nullable types explicit. Coroutines provide lightweight concurrency without callback hell, and inline functions eliminate the overhead of passing lambdas by inlining the lambda body at the call site. Data classes auto-generate equals, hashCode, toString, and copy methods. Kotlin is fully interoperable with Java, you can use Java libraries from Kotlin and vice versa.
+Kotlin is a modern JVM language that combines object-oriented and [functional programming](/glossary/). Null safety is enforced at the type level, the compiler prevents null pointer exceptions by making nullable types explicit. Coroutines provide lightweight concurrency without callback hell, and inline functions eliminate the overhead of passing lambdas by inlining the lambda body at the call site. Data classes auto-generate equals, hashCode, toString, and copy methods. Kotlin is fully interoperable with Java, you can use Java libraries from Kotlin and vice versa.
 
 ## Common Pitfalls
 

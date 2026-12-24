@@ -86,7 +86,7 @@ $\mathrm{H_3\mathrm{PO_4}}$.
 | Property              | Strong acid     | Weak acid                             |
 | --------------------- | --------------- | ------------------------------------- |
 | Dissociation          | Complete        | Partial                               |
-| Equilibrium           | Not established | Dynamic equilibrium                   |
+| [Equilibrium](/glossary/)           | Not established | Dynamic equilibrium                   |
 | pH at 0.1 M           | 1.0             | Approximately 2.9                     |
 | Conductivity          | High            | Lower                                 |
 | Reaction rate with Mg | Faster          | Slower (same at same $[\mathrm{H^+]}$) |

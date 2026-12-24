@@ -21,7 +21,7 @@ description: "Identical particles and exchange symmetry: the symmetrisation post
 
 Attempt these from memory *before* reading.
 
-- What happens to the wave function when two identical particles are exchanged?
+- What happens to the [wave function](/glossary/) when two identical particles are exchanged?
 - What distinguishes a boson from a fermion?
 - State the Pauli exclusion principle *precisely*.
 - What is the exchange interaction, and where does it come from?
@@ -212,7 +212,7 @@ $$
 
 ### 10.7 Applications
 
-- **Electron gas in metals:** The Pauli exclusion principle forces electrons into progressively higher energy states, creating the Fermi sea. This accounts for the electronic specific heat and the stability of matter.
+- **Electron gas in metals:** The Pauli exclusion principle forces electrons into progressively higher energy states, creating the Fermi sea. This accounts for the electronic specific [heat](/glossary/) and the stability of matter.
 - **White dwarf and neutron star stability:** Electron degeneracy pressure (from the Pauli principle) supports white dwarfs against gravitational collapse. Neutron degeneracy pressure supports neutron stars.
 - **Bose-Einstein condensation:** Below a critical temperature, a macroscopic fraction of bosons occupies the lowest energy state, producing superfluidity and coherent emission (atom lasers).
 - **Magnetic ordering:** Hund's rules and exchange interactions determine whether a material is ferromagnetic or antiferromagnetic. The exchange integral $K > 0$ favours parallel alignment (ferromagnetism).
@@ -301,7 +301,7 @@ Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/ito-in
    determinant, and show that setting two rows equal makes the determinant
    vanish. That is the Pauli principle, derived rather than asserted.
 4. (Thermal physics.) Show that the Bose-Einstein distribution follows from
-   maximising entropy subject to fixed particle number, and that the
+   maximising [entropy](/glossary/) subject to fixed particle number, and that the
    Fermi-Dirac distribution follows from the same argument with the occupation
    of each state capped at one. The difference is exactly the Pauli principle.
 5. (Approximation methods.) Use first-order perturbation theory to estimate the
@@ -315,8 +315,8 @@ Calculus](https://mathematics.wyattau.com/14-graduate-stochastic-analysis/ito-in
 
 ## Cross-References
 
-- **[Spin](/5-quantum-mechanics/spin/)**: Spin is an intrinsic angular momentum that determines particle statistics and exchange symmetry.
-- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Angular momentum theory provides the foundation for understanding spin statistics.
+- **[Spin](/5-quantum-mechanics/spin/)**: Spin is an intrinsic [angular momentum](/glossary/) that determines particle statistics and exchange symmetry.
+- **[Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/)**: Angular [momentum](/glossary/) theory provides the foundation for understanding spin statistics.
 - **[Approximation Methods](/5-quantum-mechanics/approximation-methods/)**: Perturbation theory and variational methods are essential for solving many-body quantum problems.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)

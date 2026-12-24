@@ -22,7 +22,7 @@ categories:
 Unlike languages with a unified ecosystem (Rust/Cargo, Node/NPM, Python/Pip), C++ does not utilize a
 Centralized registry or a standard package manager. This fragmentation is not an oversight but a
 Consequence of the language"s compilation model: C++ compiles directly to machine code, heavily
-Dependent on the Application Binary Interface (ABI).
+Dependent on the Application Binary [Interface](/glossary/) (ABI).
 
 To manage dependencies effectively, one must select a **Distribution Model** that aligns with the
 Project's requirements regarding reproducibility, build time, and ABI compatibility.
@@ -30,7 +30,7 @@ Project's requirements regarding reproducibility, build time, and ABI compatibil
 ## The C++ Package Management Problem
 
 In bytecode or interpreted languages, dependencies are often distributed as generic artifacts
-Compatible with any runtime version. In C++, a library compiled with GCC 11 in Debug mode is
+Compatible with any [runtime](/glossary/) version. In C++, a library compiled with GCC 11 in Debug mode is
 Binary-incompatible with the same library compiled with MSVC in Release mode.
 
 ### The ABI Matrix
@@ -40,7 +40,7 @@ Based on:
 
 1. **Operating System:** Windows, Linux, macOS.
 2. **Architecture:** x86_64, ARM64.
-3. **Compiler:** GCC, Clang, MSVC.
+3. **[Compiler](/glossary/):** GCC, Clang, MSVC.
 4. **Runtime Library:** libstdc++, libc++, MSVCRT (Dynamic/Static).
 5. **Standard Version:** C++17, C++20, C++23.
 6. **Build Configuration:** Debug, Release, RelWithDebInfo.
@@ -65,7 +65,7 @@ Entirely via source compilation.
 - **Shared Linkage:** provides shared objects (`.so`, `.dll`) linked dynamically.
 - **Critical Drawbacks:**
 - **ABI Mismatch:** The system library might use `libstdc++` while you wish to use `libc++`.
-- **Version Locking:** You are restricted to the version provided by the OS repository (often
+- **Version Locking:** You are restricted to the version provided by the OS [repository](/glossary/) (often
   outdated).
 - **Non-Reproducible:** A developer on Ubuntu 22.04 will have different library versions than a
   developer on Ubuntu 24.04.
@@ -79,7 +79,7 @@ Entirely via source compilation.
 - **Mechanism:** Source code of dependencies is committed directly into the project repository or
   checked out into a subdirectory.
 - **Architecture:**
-- **Source Compilation:** Dependencies are built as part of the main project build graph.
+- **Source Compilation:** Dependencies are built as part of the main project build [graph](/glossary/).
 - **Total Control:** Exact commits are locked.
 - **Critical Drawbacks:**
 - **Repo Bloat:** Cloning the project becomes slow.
@@ -144,7 +144,7 @@ Package managers can be classified along several axes:
 | -------------------- | -------------------------------- | ----------------------------- | -------------------------------------------------------- |
 | **Mechanism**        | Downloads source, builds locally | Downloads pre-built artifacts | Resolves metadata from a registry, may build or download |
 | **ABI Guarantee**    | Always correct (same compiler)   | Depends on profile matching   | Depends on implementation                                |
-| **First Build Time** | Slow (compiles all deps)         | Fast (downloads)              | Variable                                                 |
+| **First Build Time** | Slow (compiles all deps)         | Fast (downloads)              | [Variable](/glossary/)                                                 |
 | **Infrastructure**   | None (just Git)                  | Requires artifact server      | Requires registry server                                 |
 | **Examples**         | CPM.cmake, vcpkg (default)       | Conan (primary mode)          | Cargo, npm, vcpkg (with binary cache)                    |
 
@@ -189,7 +189,7 @@ With a lockfile:
 - The lockfile records `LibA = 1.4.0` and `LibB = 2.2.0`. Every developer and CI agent uses these
   exact versions regardless of when they build.
 - Updating a dependency is an explicit act (modify the manifest, regenerate the lockfile, commit the
-  lockfile). This makes dependency updates auditable via version control.
+  lockfile). This makes dependency updates auditable via [version control](/glossary/).
 
 The lockfile is the only mechanism that guarantees build reproducibility in the presence of version
 Ranges and floating dependencies.
@@ -252,7 +252,7 @@ Per [SemVer 2.0.0](https://semver.org/):
 - **PATCH:** Backward-compatible bug fixes.
 
 C++ libraries rarely follow SemVer strictly because the concept of "breaking change" is
-ABI-dependent. A library that changes a private member variable may break ABI compatibility without
+ABI-dependent. A library that changes a private member variable may [break](/glossary/) ABI compatibility without
 Changing the public API. This makes SemVer an imperfect fit for C++ binary dependencies.
 
 ### Constraint Operators
@@ -277,7 +277,7 @@ Where minor version bumps may introduce regressions.
 
 ### vcpkg Version Constraints
 
-Vcpkg uses its own constraint syntax:
+Vcpkg uses its own constraint [syntax](/glossary/):
 
 ```json
 {
@@ -348,7 +348,7 @@ Often the first manual step.
 
 ### SAT Solving (Boolean Satisfiability)
 
-Modern package managers (Conan 2.x, vcpkg) reduce version resolution to a Boolean satisfiability
+Modern package managers (Conan 2.x, vcpkg) reduce version resolution to a [Boolean](/glossary/) satisfiability
 Problem. Each possible version of each package becomes a Boolean variable. Constraints become
 Clauses in a CNF (Conjunctive Normal Form) formula.
 
@@ -373,11 +373,11 @@ but can produce suboptimal or conflicting results.
 
 <div class="table-wrap">
 
-| Strategy              | Optimality               | Speed                            | Conflict Reporting                 |
+| [Strategy](/glossary/)              | Optimality               | Speed                            | Conflict Reporting                 |
 | --------------------- | ------------------------ | -------------------------------- | ---------------------------------- |
 | **SAT solver**        | Guaranteed optimal       | Moderate (ms for typical graphs) | Precise conflict sets              |
 | **Greedy/first-wins** | May miss valid solutions | Fast                             | Vague ("version conflict")         |
-| **Backtracking**      | Optimal (exhaustive)     | Slow (worst case exponential)    | Can report why each attempt failed |
+| **[Backtracking](/glossary/)**      | Optimal (exhaustive)     | Slow (worst case exponential)    | Can report why each attempt failed |
 
 </div>
 
@@ -428,7 +428,7 @@ For the architecture described in this course, we adhere to the following hierar
 
 C++ dependency management introduces supply chain risks that differ from interpreted languages.
 Because C++ compiles to native machine code, a compromised dependency can execute arbitrary code
-with the full privileges of the host process -- there is no sandbox or bytecode verifier.
+with the full privileges of the host [process](/glossary/) -- there is no sandbox or bytecode verifier.
 
 ### Attack Vectors
 
@@ -445,7 +445,7 @@ with the full privileges of the host process -- there is no sandbox or bytecode 
 ### Mitigation Strategies
 
 - **Pin dependencies to exact SHAs:** Never use floating versions like `>= 1.0.0` in production.
-  Lock to a specific Git commit SHA in `vcpkg.json` or `conan.lock`.
+  [Lock](/glossary/) to a specific Git commit SHA in `vcpkg.json` or `conan.lock`.
 - **Audit the lockfile diff:** When updating dependencies, review the full resolved graph diff, not
   just the direct dependency changes. A transitive dependency update can introduce a vulnerability.
 - **Reproduce from source:** Use source-based package managers (vcpkg, CPM.cmake) to ensure you are
@@ -534,7 +534,7 @@ Seconds.
 ### Version Conflicts in Transitive Dependencies
 
 A version conflict occurs when two direct (or transitive) dependencies require incompatible versions
-of the same transitive dependency. The package manager's resolution algorithm determines how this is
+of the same transitive dependency. The package manager's resolution [algorithm](/glossary/) determines how this is
 Handled:
 
 <div class="table-wrap">

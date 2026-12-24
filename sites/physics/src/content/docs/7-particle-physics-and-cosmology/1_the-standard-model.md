@@ -32,7 +32,7 @@ The fundamental particles are:
 
 **Bosons** (integer spin):
 
-- **Gauge bosons:** photon ($\gamma$), $W^\pm$, $Z^0$ Gluons ($g$8 types).
+- **Gauge bosons:** [photon](/glossary/) ($\gamma$), $W^\pm$, $Z^0$ Gluons ($g$8 types).
 - **Scalar boson:** Higgs ($H$).
 
 **Forces and their gauge bosons:**

@@ -19,7 +19,7 @@ description: "The of over a rectangle is defined as the limit of Riemann sums: C
 
 ### 2.1 Double Integrals
 
-The **double integral** of $f$ over a rectangle $R = [a,b] \times [c,d]$ is defined as the limit of
+The **double [integral](/glossary/)** of $f$ over a rectangle $R = [a,b] \times [c,d]$ is defined as the [limit](/glossary/) of
 Riemann sums:
 
 $$
@@ -32,7 +32,7 @@ $$
 \iint_R f(x,y)\, dA = \int_a^b \left(\int_c^d f(x,y)\, dy\right) dx = \int_c^d \left(\int_a^b f(x,y)\, dx\right) dy
 $$
 
-_Proof (sketch)._ For a continuous function $f$ on the compact rectangle $R$ Define
+_Proof (sketch)._ For a continuous [function](/glossary/) $f$ on the compact rectangle $R$ Define
 
 $$
 F(x) = \int_c^d f(x,y)\, dy
@@ -45,9 +45,9 @@ $$
 S(P) = \sum_{i=1}^m F(x_i^*)\, \Delta x_i = \sum_{i=1}^m \int_c^d f(x_i^*, y)\, dy\, \Delta x_i
 $$
 
-By Fubini's theorem for Riemann integrals (proven via uniform continuity of $f$ on the compact set
+By Fubini's theorem for Riemann integrals (proven via uniform [continuity](/glossary/) of $f$ on the compact set
 $R$), As $\lVert P \rVert \to 0$ these sums converge to both $\iint_R f\, dA$ and
-$\int_a^b F(x)\, dx$. The Reversal of integration order follows by symmetry. $\blacksquare$
+$\int_a^b F(x)\, dx$. The Reversal of [integration](/glossary/) order follows by symmetry. $\blacksquare$
 
 ### 2.2 General Regions
 
@@ -180,7 +180,7 @@ $\blacksquare$
 ### 2.4 Change of Variables
 
 **Theorem 2.2 (Change of Variables).** Let $T : D \subseteq \mathbb{R}^n \to \mathbb{R}^n$ be a
-$C^1$ diffeomorphism with Jacobian determinant $J_T$. Then
+$C^1$ diffeomorphism with Jacobian [determinant](/glossary/) $J_T$. Then
 
 $$
 \int_{T(D)} f(\mathbf{u})\, d\mathbf{u} = \int_D f(T(\mathbf{x}))\, \lvert J_T(\mathbf{x})\rvert\, d\mathbf{x}
@@ -370,15 +370,15 @@ $$
 $\blacksquare$
 
 _Remark._ This integral cannot be evaluated in the original order because $e^{y^2}$ has no
-elementary Antiderivative with respect to $y$. Swapping the order was essential.
+elementary [Antiderivative](/glossary/) with respect to $y$. Swapping the order was essential.
 
 </details>
 
 ### 2.7 Intuition: What Are Multiple Integrals?
 
-A multiple integral extends the idea of area under a curve to higher dimensions. A double integral computes the signed volume under a surface $z = f(x,y)$ over a region in the plane, while a triple integral computes the integral of a function over a three-dimensional region. Fubini's theorem says you can evaluate these integrals one variable at a time, converting a double integral into iterated single integrals, which is the computational workhorse.
+A multiple integral extends the idea of area under a curve to higher dimensions. A double integral computes the signed volume under a surface $z = f(x,y)$ over a region in the plane, while a triple integral computes the integral of a function over a three-dimensional region. Fubini's theorem says you can evaluate these integrals one [variable](/glossary/) at a time, converting a double integral into iterated single integrals, which is the computational workhorse.
 
-The key to setting up multiple integrals is describing the region correctly. Type I and Type II regions in the plane correspond to fixing $x$ and integrating over $y$, or vice versa. When the region has a complicated shape, you may need to split the integral or change the order of integration. Changes of variables, such as polar or spherical coordinates, simplify the integrand or the region at the cost of introducing a Jacobian determinant that accounts for how the coordinate transformation stretches or compresses space. The Jacobian is the multivariable analogue of the chain rule: it measures how much a small volume element is distorted by the transformation.
+The key to setting up multiple integrals is describing the region correctly. Type I and Type II regions in the plane correspond to fixing $x$ and integrating over $y$, or vice versa. When the region has a complicated shape, you may need to split the integral or change the order of integration. Changes of variables, such as polar or spherical coordinates, simplify the integrand or the region at the cost of introducing a Jacobian determinant that accounts for how the coordinate transformation stretches or compresses space. The Jacobian is the multivariable analogue of the [chain rule](/glossary/): it measures how much a small volume element is distorted by the transformation.
 
 ### 2.8 Common Pitfalls
 

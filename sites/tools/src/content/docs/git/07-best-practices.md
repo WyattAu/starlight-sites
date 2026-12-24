@@ -25,7 +25,7 @@ categories:
 
 **The habits of effective developers:** Git best practices are like the habits of a good housekeeper, they keep your repository clean, your history readable, and your team productive. Small commits, clear messages, and consistent workflows prevent the chaos that accumulates in messy repositories.
 
-**Why it matters:** Following best practices prevents common disasters, losing work, introducing bugs through messy merges, and spending hours deciphering cryptic commit messages from six months ago.
+**Why it matters:** Following best practices prevents common disasters, losing work, introducing bugs through messy merges, and spending hours deciphering cryptic [commit](/glossary/) messages from six months ago.
 
 **The key insight:** Write commit messages for your future self, when you are debugging at 2 AM, a clear commit message like "fix: handle null user in login flow" saves more time than any optimisation.
 
@@ -117,7 +117,7 @@ git commit -m "docs: update installation instructions"
 
 ### Staging Partial Changes
 
-Use `git add -p` to stage specific hunks of a file:
+Use `git add -p` to [stage](/glossary/) specific hunks of a file:
 
 ```bash
 $ git add -p src/auth.c
@@ -265,7 +265,7 @@ $ git config core.fsmonitor true
 ## Working with Worktrees
 
 `git worktree` allows you to have multiple working directories from the same repository, each on a
-different branch:
+different [branch](/glossary/):
 
 ```bash
 # Create a worktree for a feature branch

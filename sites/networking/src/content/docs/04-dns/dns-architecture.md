@@ -20,13 +20,13 @@ categories:
 
 ## Overview
 
-DNS infrastructure is the backbone of Internet naming. Beyond the recursive resolution process
+DNS infrastructure is the backbone of [Internet](/glossary/) naming. Beyond the recursive resolution process
 Covered in the DNS fundamentals document, this deep dive covers the operational side: how zones are
 Managed, how delegation works, how DNSSEC provides authenticity, how anycast enables global scale,
 And how enterprise DNS is designed for reliability and security.
 
 Understanding DNS architecture is critical for systems engineers because virtually every service
-Depends on DNS. When DNS fails, everything fails -- websites, APIs, email, authentication, service
+Depends on DNS. When DNS fails, everything fails -- websites, APIs, email, [authentication](/glossary/), service
 Discovery, container orchestration.
 
 ## DNS Infrastructure Components
@@ -38,7 +38,7 @@ Individuals). Examples: GoDaddy, Namecheap, Cloudflare Registrar, AWS Route 53. 
 Interface is where you:
 
 - Register a domain name
-- Set name server records (delegation)
+- Set name [server](/glossary/) records (delegation)
 - Manage WHOIS contact information
 - Configure DNSSEC signing (DS records at the parent)
 
@@ -86,7 +86,7 @@ Served by 13 logical root server networks (A through M) operated by different or
 
 </div>
 
-The "13" is a historical limit from the original DNS specification (UDP packet size constraints).
+The "13" is a historical limit from the original DNS specification (UDP [packet](/glossary/) size constraints).
 Today, each logical root server is deployed as an anycast cluster with dozens to hundreds of
 Physical instances.
 
@@ -214,7 +214,7 @@ A lame delegation occurs when the parent zone's NS records point to name servers
 Authoritative for the child zone. Causes:
 
 - The child's name servers are not configured to serve the zone
-- The child's name servers are unreachable (firewall, network issue)
+- The child's name servers are unreachable ([firewall](/glossary/), network issue)
 - The parent's NS records are stale (zone migration incomplete)
 
 ```bash
@@ -344,7 +344,7 @@ Client in Tokyo           Client in London
 All 13 root server operators use anycast. The a-root (198.41.0.4) has over 100 instances worldwide.
 This provides:
 
-- **Latency reduction:** Queries are answered by the closest instance ( under 50ms)
+- **[Latency](/glossary/) reduction:** Queries are answered by the closest instance ( under 50ms)
 - **Availability:** If one instance fails, BGP withdraws the route and traffic goes to the next
   closest
 - **DDoS resilience:** Attack traffic is distributed across all instances
@@ -688,7 +688,7 @@ Datacenters, on at least 2 different networks.
 
 Many services (email servers, SSH, some APIs) check reverse DNS. If your server's IP does not have a
 PTR record pointing back to your domain, email may be rejected as spam, and SSH connections may be
-Slow (reverse DNS lookup timeout).
+Slow (reverse [DNS lookup](/glossary/) timeout).
 
 ```bash
 # Check reverse DNS
@@ -808,7 +808,7 @@ server:
 
 ### ECS (EDNS Client Subnet, RFC 7871)
 
-ECS allows the recursive resolver to pass the client's subnet ( /24 for IPv4, /56 for IPv6) To the
+ECS allows the recursive resolver to pass the client's subnet ( /24 for [IPv4](/glossary/), /56 for [IPv6](/glossary/)) To the
 authoritative server. This enables geo-DNS and CDN routing to the nearest server based on the
 Client's location, not the resolver's location.
 
@@ -884,5 +884,5 @@ DNS architecture is like a hierarchical phone directory system. The root server 
 
 - [DNS](/04-dns/dns/) - Foundational DNS concepts including record types, resolution process, and domain hierarchy
 - [TCP and UDP](/03-tcp-udp/tcp-and-udp/) - Transport protocols that carry DNS queries between resolvers and authoritative servers
-- [HTTP](/05-http-https/http/) - Application protocol that relies on DNS for hostname resolution before establishing connections
+- [HTTP](/05-http-https/http/) - Application [protocol](/glossary/) that relies on DNS for hostname resolution before establishing connections
 :::

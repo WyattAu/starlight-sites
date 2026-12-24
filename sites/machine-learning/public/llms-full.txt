@@ -20,7 +20,7 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/bayes
 </script>
 
 Bayesian inference makes one move the classical theory does not: it treats the
-parameter as a random variable with a distribution, applies Bayes' rule, and
+[parameter](/glossary/) as a random variable with a distribution, applies Bayes' rule, and
 reports the whole posterior rather than a point. The mathematics is one
 multiplication. The difficulty is entirely computational; the posterior is a
 $d$-dimensional density whose normalising constant is an integral nobody can do -
@@ -64,7 +64,7 @@ Everything of interest is a posterior expectation:
 $\mathbb{E}[\phi(\theta) \mid x] = \int \phi\,\pi(\theta\mid x)\,d\theta$. Means,
 credible intervals, predictions; all integrals against $\pi(\theta \mid x)$.
 
-Two regimes. When the model is *conjugate*; as the Beta–Bernoulli pair on
+Two regimes. When the [model](/glossary/) is *conjugate*; as the Beta–Bernoulli pair on
 [page 2](/1-probabilistic-machine-learning/statistical-decision-theory/); the
 posterior has a closed form and no computation is needed. When it is not, the
 integral must be attacked: analytically via Laplace approximation (a Gaussian
@@ -139,7 +139,7 @@ $$
 
 which is the stationarity definition. $\blacksquare$
 
-Read the proof against the algorithm: the acceptance ratio is *constructed* to
+Read the proof against the [algorithm](/glossary/): the acceptance ratio is *constructed* to
 make the flow balance, and the ratio of target densities is all that survives -
 $\pi(x)$ and $\pi(x')$ appear only as a ratio, so $\pi$ may be unnormalised.
 That is why MCMC can sample a posterior whose $m(x)$ is unknown, and it is the
@@ -183,7 +183,7 @@ repairs, and the diagnostics below detect the failure.
 
 Random-walk Metropolis explores distance $\sqrt{T}$ in $T$ steps; a diffusion.
 **Hamiltonian Monte Carlo** replaces the random walk with a physics simulation:
-augment the state with momentum $p$, define the Hamiltonian
+augment the state with [momentum](/glossary/) $p$, define the Hamiltonian
 $H(\theta, p) = -\log\pi(\theta) + \tfrac{1}{2}p^{\!\top}M^{-1}p$, simulate
 Hamiltonian dynamics for $L$ steps to propose a distant point, and accept with a
 Metropolis ratio on $\exp(-H)$. Because the dynamics conserve $H$, acceptance is
@@ -379,7 +379,7 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/estim
 }
 </script>
 
-An estimator is a rule that turns data into a guess at a parameter. Decision
+An estimator is a rule that turns data into a guess at a [parameter](/glossary/). Decision
 theory asked what "good" means; this page asks what is *achievable*. Two
 questions organise it. How good can any unbiased estimator be?; answered by the
 Cramér–Rao bound, proved from Cauchy–Schwarz. And how good is the estimator
@@ -387,13 +387,13 @@ everyone uses?; answered for maximum likelihood by consistency and asymptotic
 normality, with the proof sketched through the same local-asymptotic machinery
 the Bernstein–von Mises theorem used.
 
-The page closes with the EM algorithm, the workhorse of latent-variable models,
+The page closes with the EM [algorithm](/glossary/), the workhorse of latent-variable models,
 with its monotonicity property proved; the guarantee that makes it safe to run
 and the reason it can stall.
 
 ## Intuition
 
-Estimation is target shooting. **Bias** is how far the shots' centre sits from
+Estimation is target shooting. **[Bias](/glossary/)** is how far the shots' centre sits from
 the bullseye; **variance** is how tightly they cluster. An unbiased estimator
 with huge variance loses to a slightly biased one with tiny variance; which is
 why regularised estimators (ridge, shrinkage, priors) beat "unbiased" ones, and
@@ -401,7 +401,7 @@ why the bias–variance decomposition is not a slogan but the definition of mean
 squared error rearranged.
 
 The Cramér–Rao bound then says the target has a floor: no unbiased estimator can
-be tighter than a quantity set by the model's Fisher information. If your
+be tighter than a quantity set by the [model](/glossary/)'s Fisher information. If your
 estimator attains the floor, stop optimising. If it does not, either the model
 hasn't enough information or the estimator is improvable.
 
@@ -706,14 +706,14 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/gauss
 A Gaussian process is a probability distribution over *functions*: it assigns a
 joint Gaussian distribution to the function's values at any finite set of input
 points, consistently across all choices of that set. That is a nonparametric
-model; the function space is infinite-dimensional; and it comes with something
+[model](/glossary/); the function space is infinite-dimensional; and it comes with something
 point-estimate methods do not provide: at every prediction, an error bar that
 knows where the data is dense and where it is not.
 
 The prerequisite is linear algebra and the exponential families of page 2. The
 kernel is a covariance function, GP regression is Gaussian conditioning, and the
 "trick" in the kernel trick is a rotation of computation from an explicit
-high-dimensional feature space onto inner products computed directly.
+high-dimensional [feature](/glossary/) space onto inner products computed directly.
 
 ## Intuition
 
@@ -790,7 +790,7 @@ $k_{**} - k_*^{\!\top}(K + \sigma_n^2 I)^{-1}k_*$. $\blacksquare$
 The proof is Gaussian conditioning and nothing else. The formulas' structure is
 the lesson: the mean is a kernel-weighted combination of the training labels -
 weights from the solved linear system; and the variance is the prior variance
-$k_{**}$ minus what the training data explains, so it *decreases to zero at
+$k_{**}$ minus what the [training data](/glossary/) explains, so it *decreases to zero at
 training points* and grows in their absence. The error bars are not
 decoration; they are the prior minus the posterior.
 
@@ -915,7 +915,7 @@ inducing values; an assumption the data can then confirm or refute.
   defined.
 - **Scaling GPs past their boundary silently.** $O(n^3)$ at $n = 50{,}000$ is
   hours; sparse approximations change the model, and their inducing-point count
-  is a real hyperparameter that must be validated.
+  is a real [hyperparameter](/glossary/) that must be validated.
 
 ## Cross-References
 
@@ -1027,7 +1027,7 @@ on that order.* Everything else in testing; LRTs, score tests, Wald tests,
 most of applied practice; is the attempt to use this test when $\theta_1$ is
 not a single point.
 
-**Corollary (UMP for one-sided alternatives).** For one-parameter exponential
+**Corollary (UMP for one-sided alternatives).** For one-[parameter](/glossary/) exponential
 families with $\eta(\theta)$ increasing; the normal with known variance,
 Bernoulli, Poisson; the test rejecting for large $\bar X$ is UMP for
 $H_0: \theta \leq \theta_0$ against $H_1: \theta > \theta_0$.
@@ -1095,7 +1095,7 @@ Read the definition against the common errors:
   not random, in the supremum; no probability statement about $\theta$ is being
   made. (That statement is a posterior, and needs a prior; page 5.)
 - A $p$-value is **not** the probability of the result being "due to chance".
-  It is a tail probability under a model.
+  It is a tail probability under a [model](/glossary/).
 - A large $p$-value is **not** evidence for $H_0$. The test was designed so that
   large $p$-values occur under $H_0$ with high probability; failing to reject is
   the designed *default*, not a finding. Absence of evidence is not evidence of
@@ -1264,13 +1264,13 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/
 }
 </script>
 
-Most machine learning books are informal about probability. They state the bias–
+Most machine learning books are informal about probability. They state the [bias](/glossary/)–
 variance decomposition without saying in which space the expectation is taken,
 they use the central limit theorem without saying which mode of convergence it
 delivers, and they prove nothing about the algorithms they recommend. This course
 is the opposite of that. It is built on measure-theoretic probability, every
 theorem is proved, every estimation procedure has its consistency or failure
-stated, and every algorithm is implemented; in Python and R for analysis, and
+stated, and every [algorithm](/glossary/) is implemented; in Python and R for analysis, and
 in C++ where the implementation *is* the lesson.
 
 The prerequisite is the measure theory in the
@@ -1281,7 +1281,7 @@ and "the posterior concentrates" is a theorem with hypotheses that can fail.
 
 ## Intuition
 
-Inference is the inverse of randomness. A probability model describes how data
+Inference is the inverse of randomness. A probability [model](/glossary/) describes how data
 is generated from parameters; inference runs it backwards. The reason this needs
 measure theory is that "running it backwards" is only well posed when the objects
 are measurable, the limits exist, and the approximations are quantified; and
@@ -1371,7 +1371,7 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/linea
 
 Deep networks solve problems linear models cannot, but linear models remain the
 first thing to fit and often the last thing needed; because they are the one
-model class with closed-form fits, provable optimality, and error bars that need
+[model](/glossary/) class with closed-form fits, provable optimality, and error bars that need
 no computation beyond a matrix inverse. This page derives them from the two
 theories already built: least squares as an orthogonal projection in the
 Hilbert-space geometry of [the fundamental theorems](/11-functional-analysis/4_the-fundamental-theorems/),
@@ -1383,7 +1383,7 @@ linear; the decision theory and exponential families of page 2 doing the work.
 Fitting a line by least squares solves for the point in the column space of the
 design matrix closest to the observation vector; geometry, not algebra. That
 geometric picture explains everything at once: why the residuals are orthogonal
-to the fitted values, why adding a feature can never increase training error,
+to the fitted values, why adding a [feature](/glossary/) can never increase training error,
 why the fitted coefficients change when features are collinear, and why ridge
 regression's penalty is a constraint on which directions of the column space the
 model may use.
@@ -1456,7 +1456,7 @@ $$
 with equality iff $D = 0$, i.e. the estimator is OLS. $\blacksquare$
 
 The proof is completing the square in matrices; the same move as the
-bias–variance decomposition of page 3; and the theorem's honest limits matter:
+[bias](/glossary/)–variance decomposition of page 3; and the theorem's honest limits matter:
 "best linear unbiased" is a restricted class, and [page 2's James–Stein
 warning](/1-probabilistic-machine-learning/statistical-decision-theory/)
 already showed that biased estimators beat unbiased ones in three-plus
@@ -1481,7 +1481,7 @@ $\hat\beta_{\mathrm{lasso}} = \arg\min_\beta \lVert y - X\beta\rVert^2 + \lambda
 
 The two penalties are not two spellings of regularisation. Ridge shrinks
 coefficients toward zero smoothly and keeps all of them nonzero; it handles
-collinearity by spreading weight across correlated features. Lasso sets
+collinearity by spreading [weight](/glossary/) across correlated features. Lasso sets
 coefficients *exactly* to zero; because the $\ell_1$ ball has corners; and
 performs feature selection, at the cost of a non-differentiable objective and
 coefficients whose selection is unstable under resampling.
@@ -1497,7 +1497,7 @@ variance.
 **The bias–variance trade, computed.** For fixed $\lambda$,
 $\mathrm{bias}^2$ is increasing in $\lambda$ and variance decreasing; the MSE
 is their sum, and the optimal $\lambda$ is where their slopes cancel. Page 3's
-decomposition is the calculation, and cross-validation is the estimation of it.
+decomposition is the calculation, and [cross-validation](/glossary/) is the estimation of it.
 
 ## 3. Generalised linear models
 
@@ -1516,7 +1516,7 @@ a **link function** $g$ mapping the mean to the linear predictor. Logistic
 regression: Bernoulli family, $g = \log\frac{\mu}{1-\mu}$ (the logit). Poisson
 regression: Poisson family, $g = \log$.
 
-**Why the canonical link.** Setting $g$ equal to the natural parameter map makes
+**Why the canonical link.** Setting $g$ equal to the natural [parameter](/glossary/) map makes
 $\eta_i = x_i^{\!\top}\beta$ *the* natural parameter, at which point the
 log-likelihood is concave in $\beta$; no local maxima; and the sufficient
 statistics are $X^{\!\top}y$. Non-canonical links work but lose both.
@@ -1534,8 +1534,8 @@ $\tilde y$; so iterate: fix $(W, \tilde y)$ at the current $\beta$, solve the
 weighted normal equations exactly, repeat. It is Newton–Raphson on the concave
 log-likelihood, hence monotone-convergent for a canonical link. $\blacksquare$
 
-Logistic regression by IRLS, Newton's method, and Fisher scoring are the same
-algorithm named three ways; and the concavity from the canonical link is what
+[Logistic regression](/glossary/) by IRLS, Newton's method, and Fisher scoring are the same
+[algorithm](/glossary/) named three ways; and the concavity from the canonical link is what
 makes the "converges" claim safe.
 
 ## 4. The code
@@ -1628,7 +1628,7 @@ from any start.
   support is not a small error, it is a contradiction of the family.
 - **Expecting lasso's selected features to be stable.** Under correlated
   features the $\ell_1$ picks one arbitrarily, and resampling changes the pick.
-  Stability selection or elastic net is the repair, and the instability itself
+  Stability selection or [elastic net](/glossary/) is the repair, and the instability itself
   is information about the feature correlation.
 - **Reporting $R^2$ as goodness.** $R^2$ increases with any added feature; the
   projection corollary again. Adjusted $R^2$, cross-validated error, or a test
@@ -1664,7 +1664,7 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/measu
 </script>
 
 Machine learning makes probabilistic claims constantly: an estimator is
-*consistent*, a credible interval has *coverage*, a training algorithm
+*consistent*, a credible interval has *coverage*, a training [algorithm](/glossary/)
 *converges*. Each of those words is a mode of convergence, the modes are not
 equivalent, and confusing them is how a practitioner concludes that an algorithm
 works when the theorem only says it converges almost surely on a set of measure
@@ -2085,8 +2085,8 @@ why it is hard; not to hand down the current best answer as settled.
 
 ## Intuition
 
-The nine pages built inference from i.i.d. data, a finite-dimensional parameter,
-a well-specified model, and a loss fixed in advance. Every one of those four
+The nine pages built inference from i.i.d. data, a finite-dimensional [parameter](/glossary/),
+a well-specified [model](/glossary/), and a loss fixed in advance. Every one of those four
 assumptions is a frontier. Drop the finite dimension and you get nonparametric
 Bayes, where posteriors contract at rates that depend on the prior's smoothness
 and can fail entirely. Drop the well-specified model and you get misspecification,
@@ -2124,7 +2124,7 @@ and honest adaptive credible sets (Bull; Nickl and Szabó).
 estimate; Step 4 on the mathematics page; and in infinite dimensions the
 prior's tail behaviour *is* the rate: a Gaussian prior with length scale $\ell$
 places its mass on functions with $\ell$ derivatives, and if the truth is rougher
-the posterior's bias term dominates. There is no dimension-free version of the
+the posterior's [bias](/glossary/) term dominates. There is no dimension-free version of the
 theorem, and the conditions are conditions on the *interaction* of the prior
 with the truth, not on the prior alone.
 
@@ -2146,7 +2146,7 @@ term of that sentence contradicts the classical bound's mechanism.
 **What is known.** Classical capacity cannot be the whole story, because it is
 data-independent and the phenomenon is data-dependent. Three partial accounts:
 
-- **Implicit regularisation of gradient descent.** The optimiser is not a
+- **Implicit regularisation of [gradient descent](/glossary/).** The optimiser is not a
   neutral ERM solver: gradient descent on overparameterised networks converges
   to particular interpolating solutions; low-norm, flat-minimum ones; and the
   bias is implicit in the dynamics, not in an explicit penalty. The
@@ -2158,7 +2158,7 @@ data-independent and the phenomenon is data-dependent. Three partial accounts:
   now reproduced across model classes, with the peak's location understood in
   linear models and open in general.
 - **Benign overfitting.** Bartlett, Long, Lugosi and Tsigler's analysis of
-  linear regression identifies exactly which spectra of the data covariance
+  [linear regression](/glossary/) identifies exactly which spectra of the data covariance
   allow interpolation without generalisation harm; the variance contributed by
   the interpolating directions is bounded by their small effective dimension.
   The linear case is settled; the nonlinear case is where the frontier is.
@@ -2217,7 +2217,7 @@ heuristic.
 the field's hardest failures are causal questions asked of predictive models:
 distribution shift is a causal event, fairness questions are causal questions
 ("does the model discriminate *because of* the protected attribute"), and
-off-policy evaluation in reinforcement learning is causal inference under
+off-policy evaluation in [reinforcement learning](/glossary/) is causal inference under
 another name. The modern frontier is combining the two: causal assumptions
 making machine learning targets identifiable, and machine learning making
 high-dimensional causal estimators feasible (double/debiased machine learning,
@@ -2269,23 +2269,23 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/stati
 </script>
 
 Every machine learning system is a decision procedure: it maps data to an
-action; a prediction, a class label, a price. Decision theory is the framework
+action; a prediction, a class [label](/glossary/), a price. Decision theory is the framework
 that says what "good" means, and the framework's honesty is its value: a loss
 function must be *chosen*, and the choice is a statement about consequences, not
-a property of the algorithm. Accuracy, squared error, cross-entropy; these are
+a property of the [algorithm](/glossary/). [Accuracy](/glossary/), squared error, cross-entropy; these are
 different losses, they rank different procedures differently, and no theorem
 declares one correct.
 
 This page sets up the framework and proves its first theorems. The prerequisite
 is [measure-theoretic probability](/1-probabilistic-machine-learning/measure-theoretic-probability/):
 expectation is a Lebesgue integral, and "risk" will be an integral against the
-joint law of data and parameter.
+joint law of data and [parameter](/glossary/).
 
 ## Intuition
 
 A doctor chooses a treatment from a test result. Two errors are possible -
 treat a healthy patient, withhold from a sick one; and they are not equally
-bad. Decision theory formalises this: a **loss function** prices each (truth,
+bad. Decision theory formalises this: a **[loss function](/glossary/)** prices each (truth,
 action) pair, the **risk** of a procedure is the expected loss, and the question
 "which procedure should I use" becomes "which has the smallest risk"; which is
 a well-posed question with a unique answer once the loss and the data-generating
@@ -2623,7 +2623,7 @@ and loses near the tails; no rule dominates, which is the non-comparability of
   admissible procedures can be arbitrarily bad; the theorem's use is to rule
   things *out*.
 - **Using $\mathbb{E}[XY] = \mathbb{E}X\mathbb{E}Y$ without independence**, and
-  equally, using independence without stating it in the model. Page 1's warning
+  equally, using independence without stating it in the [model](/glossary/). Page 1's warning
   is repeated because risk computations fail on it.
 - **Computing sufficiency from the likelihood's *value* rather than its
   *shape*.** Sufficiency is about how $\theta$ enters the density, not about
@@ -2658,7 +2658,7 @@ URL: https://machine-learning.wyattau.com/1-probabilistic-machine-learning/stati
 }
 </script>
 
-A model that fits its training data perfectly may know nothing. The central
+A [model](/glossary/) that fits its [training data](/glossary/) perfectly may know nothing. The central
 question of learning theory is: *when does training performance become test
 performance?* The answer is a theorem with three inputs; the amount of data,
 the size of the model class, and the quality of the best model in the class -
@@ -2716,7 +2716,7 @@ all $h$ at once. That strengthening is what the two routes below provide.
 
 ## 2. The PAC framework
 
-**Definition.** $\mathcal{H}$ is **PAC-learnable** if there is an algorithm
+**Definition.** $\mathcal{H}$ is **PAC-learnable** if there is an [algorithm](/glossary/)
 and a function $n(\epsilon, \delta)$ such that for every distribution $P$ and
 every $h^* \in \mathcal{H}$, given $n \geq n(\epsilon, \delta)$ i.i.d. samples
 labelled by $h^*$, the algorithm returns $\hat h$ with
@@ -2735,7 +2735,7 @@ P\big(R(\hat h) > \min_{h \in \mathcal{H}} R(h) + \epsilon\big) \leq
 $$
 
 *Proof.* For a fixed $h$, the errors $\mathbf{1}(h(x_i) \neq y_i)$ are i.i.d.
-Bernoulli with parameter $R(h)$, so by Hoeffding's inequality; page 1's tool,
+Bernoulli with [parameter](/glossary/) $R(h)$, so by Hoeffding's inequality; page 1's tool,
 applied to bounded variables -
 
 $$
@@ -2758,7 +2758,7 @@ $R(\hat h) \leq R(h^*) + \epsilon$. Doubling the exponent for the second
 Hoeffding application gives the display. $\blacksquare$
 
 Read the bound's shape. Sample size scales as
-$n = O(\epsilon^{-2}\log(|\mathcal{H}|/\delta))$; squared in the accuracy
+$n = O(\epsilon^{-2}\log(|\mathcal{H}|/\delta))$; squared in the [accuracy](/glossary/)
 (ε appears squared in the exponent), logarithmic in the confidence (δ inside a
 log), and *linear in the class size*. The linear dependence is what the infinite
 case must replace, and replacing a class size by a combinatorial quantity is the
@@ -2772,7 +2772,7 @@ dimension** $\mathrm{VC}(\mathcal{H})$ is the largest $m$ for which some
 $m$-point set is shattered.
 
 *Examples.* Intervals on the real line: VC dimension 2 (two points can be
-shattered; label the outer pair positive, inner pair negative; three cannot -
+shattered; [label](/glossary/) the outer pair positive, inner pair negative; three cannot -
 the outer two positive, middle negative is unrealisable). Linear classifiers in
 $\mathbb{R}^n$: VC dimension $n + 1$. Axis-aligned boxes in $\mathbb{R}^n$:
 $2n$.
@@ -2881,7 +2881,7 @@ dimension is a combinatorial fact.
 ## 5. Regularisation as constrained optimisation
 
 The generalisation bound suggests a recipe: bound the capacity. For linear
-classes, capacity is controlled by the norm of the weight vector; and adding a
+classes, capacity is controlled by the norm of the [weight](/glossary/) vector; and adding a
 norm penalty to the empirical risk is mathematically identical to constraining
 the norm:
 
@@ -2893,11 +2893,11 @@ $$
 
 for a monotone correspondence between $\lambda$ and $B_\lambda$ (the constraint
 form's Lagrangian). Ridge regression's $\|w\|^2$ penalty, lasso's $\|w\|_1$,
-and early stopping are all capacity control; the theory's one recipe, expressed
+and [early stopping](/glossary/) are all capacity control; the theory's one recipe, expressed
 in the language of three different algorithms.
 
-That is also the honest account of what "regularisation" is in deep learning.
-Norm penalties and early stopping fit the framework; dropout and data
+That is also the honest account of what "regularisation" is in [deep learning](/glossary/).
+Norm penalties and early stopping fit the framework; [dropout](/glossary/) and data
 augmentation do not fit it cleanly, and the learning theory of deep networks is
 an open research area; which is where the course's final page goes.
 
@@ -2982,12 +2982,12 @@ for depth in [1, 3, 6, None]:                # None = unlimited depth
   claimed. Rademacher bounds tighten this; both remain bounds.
 - **Concluding "deep learning contradicts VC".** Overparameterised networks
   interpolate training data and still generalise; outside classical VC bounds,
-  yes, and inside newer analyses (implicit regularisation of gradient descent,
+  yes, and inside newer analyses (implicit regularisation of [gradient descent](/glossary/),
   norm-based capacity) partially. That tension is the research frontier, not a
   refutation.
 - **Using the test set for model selection.** Each comparison against the test
   set is a hypothesis test at that set's level; twenty comparisons at 5% expect
-  one false winner. Nested cross-validation or a third held-out set is the
+  one false winner. Nested [cross-validation](/glossary/) or a third held-out set is the
   repair.
 
 ## Cross-References
@@ -3124,7 +3124,7 @@ $\max_{q_j} \int q_j f + \int q_j \log q_j$. By Gibbs' inequality this is
 maximised at $q_j \propto e^{f}$, i.e. proportional to the exponential of the
 expected complete-data log-density. $\blacksquare$
 
-The update is exact given the others, and the algorithm; cycle through the
+The update is exact given the others, and the [algorithm](/glossary/); cycle through the
 coordinates, replacing each; is *coordinate ascent on a jointly concave
 objective in the mean-field case*, so it converges to a stationary point by the
 standard theory. Which stationary point depends on the initialisation, exactly
@@ -3166,7 +3166,7 @@ $\log p(x) - \mathcal{L}(q) \geq 0$ as the price of tractability.
 **Mean-field underestimates variance.** This is a theorem, not an
 observation: the optimal factorised $q$ matches the posterior's mean but
 *yields* its covariance; setting every off-diagonal entry to zero and shrinking
-the diagonal accordingly. For the Beta–Bernoulli model, page 2's exact posterior
+the diagonal accordingly. For the Beta–Bernoulli [model](/glossary/), page 2's exact posterior
 $\mathrm{Beta}(\alpha + x, \beta + n - x)$ has variance
 $\frac{ab}{(a+b)^2(a+b+1)}$; the mean-field fit to it has smaller variance,
 asymptotically by a factor reflecting the correlation the factorisation
@@ -3179,7 +3179,7 @@ tightness of the bound, so comparing models by ELBO compares two things at once.
 
 **MCMC and VI measure different errors.** MCMC's error is Monte Carlo noise -
 which shrinks with samples and is quantified by ESS. VI's error is a
-*systematic bias* from the family; which does not shrink with more optimisation,
+*systematic [bias](/glossary/)* from the family; which does not shrink with more optimisation,
 and is quantified only by comparing against ground truth or by enriching the
 family. A well-mixed chain and a converged VI fit are not substitutes; they are
 different approximations with different failure modes, and the honest workflow
@@ -3268,21 +3268,21 @@ URL: https://machine-learning.wyattau.com/about/
 
 ## About Wyatt's Notes, Machine Learning
 
-Wyatt's Notes delivers comprehensive study materials for machine learning. These notes cover supervised and unsupervised learning, neural networks, deep learning, and practical ML engineering, building the skills needed to develop and deploy intelligent systems.
+Wyatt's Notes delivers comprehensive study materials for machine learning. These notes cover supervised and [unsupervised learning](/glossary/), neural networks, [deep learning](/glossary/), and practical ML engineering, building the skills needed to develop and deploy intelligent systems.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with expertise in machine learning and data science. Content follows a structured progression from mathematical foundations through classical ML to deep learning applications.
 
-Materials emphasise the mathematical rigour that distinguishes ML practitioners from API callers. Every algorithm is presented with its mathematical foundations, practical considerations, and the limitations that matter in real applications.
+Materials emphasise the mathematical rigour that distinguishes ML practitioners from API callers. Every [algorithm](/glossary/) is presented with its mathematical foundations, practical considerations, and the limitations that matter in real applications.
 
 ### What You'll Find
 
 - **Foundations** covering linear algebra, probability, and optimization
 - **Classical ML** with regression, SVMs, trees, and ensemble methods
 - **Deep learning** covering neural networks, CNNs, RNNs, and transformers
-- **Practical ML** with feature engineering, evaluation, and deployment
-- **Specialised topics** including NLP, computer vision, and reinforcement learning
+- **Practical ML** with [feature](/glossary/) engineering, evaluation, and deployment
+- **Specialised topics** including NLP, computer vision, and [reinforcement learning](/glossary/)
 
 ### Credentials
 
@@ -3343,13 +3343,13 @@ URL: https://machine-learning.wyattau.com/advanced-topics/
 
 ## Attention Mechanisms and Transformers
 
-Attention mechanisms allow a model to focus on different parts of an input sequence when producing
+Attention mechanisms allow a [model](/glossary/) to focus on different parts of an input sequence when producing
 each element of an output. This capability, selectively attending to relevant information,
 replaced recurrence as the dominant paradigm for sequence modeling.
 
 ### Self-Attention
 
-Self-attention computes a weighted sum of all positions in a sequence, where the weights determine
+[Self-attention](/glossary/) computes a weighted sum of all positions in a sequence, where the weights determine
 how much each position contributes to the representation of another position. Given an input
 sequence X, the self-attention output is:
 
@@ -3371,7 +3371,7 @@ context-aware representation for each position.
 
 ### Multi-Head Attention
 
-A single attention head learns one type of relationship. Multi-head attention runs multiple
+A single attention head learns one type of relationship. [Multi-head attention](/glossary/) runs multiple
 attention operations in parallel with different learned projections, then concatenates the results:
 
 ```
@@ -3386,7 +3386,7 @@ transformers their expressiveness.
 ### Positional Encoding
 
 Self-attention is permutation-invariant, it processes a set of vectors, not a sequence. Positional
-encoding injects order information. The original transformer uses sinusoidal encodings:
+encoding injects order information. The original [transformer](/glossary/) uses sinusoidal encodings:
 
 ```
 PE(pos, 2i)   = sin(pos / 10000^(2i/d_model))
@@ -3401,7 +3401,7 @@ based on position, combining absolute and relative position information.
 
 The transformer consists of an encoder and a decoder. The encoder processes the input through
 stacked layers of multi-head self-attention and feed-forward networks with residual connections and
-layer normalization. The decoder adds masked self-attention (prevents attending to future tokens)
+[layer](/glossary/) normalization. The decoder adds masked self-attention (prevents attending to future tokens)
 and cross-attention over the encoder output.
 
 ```
@@ -3422,11 +3422,11 @@ Decoder layer:
 
 ### BERT and GPT
 
-BERT (Bidirectional Encoder Representations from Transformers) uses the encoder stack for
+[BERT](/glossary/) (Bidirectional Encoder Representations from Transformers) uses the encoder stack for
 understanding tasks, classification, question answering, named entity recognition. It is pretrained
 with masked language modeling (predict randomly masked tokens) and next sentence prediction.
 
-GPT (Generative Pre-trained Transformer) uses the decoder stack for generation tasks, text
+[GPT (Generative Pre-trained Transformer)](/glossary/) uses the decoder stack for generation tasks, text
 completion, dialogue, code generation. It is pretrained with causal language modeling (predict the
 next token given all previous tokens). Scaling up GPT models produced the large language model
 family that underpins modern generative AI.
@@ -3444,14 +3444,14 @@ family that underpins modern generative AI.
 
 ## Generative Models
 
-Generative models learn the distribution of training data and can produce new samples from that
+Generative models learn the distribution of [training data](/glossary/) and can produce new samples from that
 distribution. Three dominant families, VAEs, GANs, and diffusion models, approach this problem
 with different trade-offs between sample quality, diversity, and training stability.
 
 ### Variational Autoencoders (VAEs)
 
 A VAE consists of an encoder that maps input to a distribution in latent space and a decoder that
-reconstructs samples from latent samples. Unlike a standard autoencoder, which maps to a fixed
+reconstructs samples from latent samples. Unlike a standard [autoencoder](/glossary/), which maps to a fixed
 point, a VAE maps to a probability distribution. This stochasticity enables generation: sample from
 the latent prior and decode.
 
@@ -3461,7 +3461,7 @@ the latent prior and decode.
 Input x → Encoder q(z|x) → Latent z ~ N(μ, σ²) → Decoder p(x|z) → Reconstruction x̂
 ```
 
-The encoder outputs mean and variance parameters. During training, the loss function is the Evidence
+The encoder outputs mean and variance parameters. During training, the [loss function](/glossary/) is the Evidence
 Lower Bound (ELBO):
 
 ```
@@ -3510,9 +3510,9 @@ outputs 0.5 for everything.
 
 | Variant  | Contribution                  | Key Innovation                          |
 | -------- | ----------------------------- | --------------------------------------- |
-| DCGAN    | Deep convolutional GANs       | Batch norm, transposed convs            |
+| DCGAN    | Deep convolutional GANs       | [Batch](/glossary/) norm, transposed convs            |
 | StyleGAN | Style-based generation        | Mapping network, adaptive instance norm |
-| WGAN     | Wasserstein distance training | Weight clipping / gradient penalty      |
+| WGAN     | Wasserstein distance training | [Weight](/glossary/) clipping / gradient penalty      |
 | CycleGAN | Unpaired image translation    | Cycle consistency loss                  |
 | Pix2Pix  | Paired image translation      | Conditional GAN with L1 loss            |
 
@@ -3543,7 +3543,7 @@ diffusion (operating in a compressed latent space) accelerate this.
 
 ## Reinforcement Learning
 
-Reinforcement learning (RL) trains agents to make sequences of decisions by maximizing cumulative
+[Reinforcement learning](/glossary/) (RL) trains agents to make sequences of decisions by maximizing cumulative
 reward through trial and error. The agent interacts with an environment, receives observations and
 rewards, and learns a policy that maps states to actions.
 
@@ -3573,7 +3573,7 @@ expected return of taking action a in state s and following the optimal policy t
 Q(s, a) ← Q(s, a) + α[R + γ max_a' Q(s', a') - Q(s, a)]
 ```
 
-Deep Q-Networks (DQN) approximate Q(s,a) with a neural network. Key additions to make DQN stable:
+Deep Q-Networks (DQN) approximate Q(s,a) with a [neural network](/glossary/). Key additions to make DQN stable:
 experience replay (break temporal correlation), target networks (stabilize the learning target), and
 double Q-learning (reduce overestimation).
 
@@ -3586,7 +3586,7 @@ optimize the policy. The gradient of the expected return with respect to the pol
 ∇_θ J(θ) = E[Σ_t ∇_θ log π_θ(a_t | s_t) * G_t]
 ```
 
-REINFORCE is the simplest policy gradient algorithm. It samples full trajectories, computes returns,
+REINFORCE is the simplest policy gradient [algorithm](/glossary/). It samples full trajectories, computes returns,
 and updates the policy to increase probability of high-reward actions. The variance of gradient
 estimates is high, baselines, advantage functions, and actor-critic methods reduce this.
 
@@ -3620,7 +3620,7 @@ experience in multiple environments simultaneously.
 | --------- | ------------------------------- | --------------------------- |
 | Games     | Go (AlphaGo), Atari, Dota 2     | Massive state/action spaces |
 | Robotics  | Manipulation, locomotion        | Sim-to-real transfer        |
-| RLHF      | LLM alignment                   | Reward model accuracy       |
+| RLHF      | LLM alignment                   | Reward model [accuracy](/glossary/)       |
 | Finance   | Trading, portfolio optimization | Non-stationarity            |
 | Logistics | Routing, scheduling             | Combinatorial complexity    |
 
@@ -3632,14 +3632,14 @@ that PPO uses to fine-tune the language model.
 
 ## Transfer Learning
 
-Transfer learning applies knowledge gained from one task or domain to a different but related task.
-This is the dominant paradigm in modern deep learning, very few production models are trained from
+[Transfer learning](/glossary/) applies knowledge gained from one task or domain to a different but related task.
+This is the dominant paradigm in modern [deep learning](/glossary/), very few production models are trained from
 random initialization.
 
 ### Fine-Tuning
 
 Fine-tuning takes a pretrained model and continues training on a new task, in most cases with a
-smaller learning rate. The model retains its general knowledge from pretraining while adapting to
+smaller [learning rate](/glossary/). The model retains its general knowledge from pretraining while adapting to
 the specific task.
 
 ```python
@@ -3665,7 +3665,7 @@ optimizer = Adam([
 
 ### Feature Extraction
 
-Feature extraction freezes the entire pretrained model and uses its intermediate representations as
+[Feature](/glossary/) extraction freezes the entire pretrained model and uses its intermediate representations as
 input features for a new classifier. This is effective when the downstream task is simple or the
 dataset is small.
 
@@ -3703,7 +3703,7 @@ Approaches:
 | Meta-learning         | Learn to learn, train across many tasks              | MAML, Reptile        |
 | Prototypical networks | Compare to class prototypes in embedding space        | N-way K-shot         |
 | Prompt tuning         | Adapt pretrained models with text prompts             | GPT-3 in-context     |
-| LoRA                  | Low-rank adapters for parameter-efficient fine-tuning | Rank-4 decomposition |
+| LoRA                  | Low-rank adapters for [parameter](/glossary/)-efficient fine-tuning | Rank-4 decomposition |
 
 </div>
 
@@ -3715,7 +3715,7 @@ the two is where most production ML systems fail.
 ### ONNX
 
 ONNX (Open Neural Network Exchange) is a cross-format representation for trained models. Convert a
-PyTorch or TensorFlow model to ONNX for inference in environments that do not run the training
+[PyTorch](/glossary/) or [TensorFlow](/glossary/) model to ONNX for inference in environments that do not run the training
 framework.
 
 ```python
@@ -3734,7 +3734,7 @@ torch.onnx.export(
 ### TensorRT
 
 TensorRT (NVIDIA) optimizes ONNX or native models for GPU inference. It performs layer fusion,
-kernel auto-tuning, precision calibration (FP16, INT8), and memory optimization. Typical speedups
+kernel auto-tuning, [precision](/glossary/) calibration (FP16, INT8), and memory optimization. Typical speedups
 over naive inference range from 2x to 10x.
 
 ```python
@@ -3818,7 +3818,7 @@ products.
 binary classification task with 1000 labelled examples. **Solution:** Load the model with
 `from_pretrained`. Add a classification head: `Linear(768, 2)`. Freeze all encoder parameters. Train
 only the head with Adam (lr=1e-4) for 10 epochs. If validation loss plateaus, unfreeze the top 4
-encoder layers with lr=1e-5 and continue training. Use binary cross-entropy loss.
+encoder layers with lr=1e-5 and continue training. Use binary [cross-entropy loss](/glossary/).
 
 ### Example 3: PPO Update Calculation
 
@@ -3955,8 +3955,8 @@ $$
    with a 99% majority class is performing worse than random guessing on the minority class. Use
    precision, recall, F1, AUC-ROC, or task-specific metrics that reflect the actual cost of errors.
 
-2. **Training on test data.** Any information from the test set that leaks into the training
-   pipeline, through feature selection, hyperparameter tuning, or preprocessing, inflates
+2. **Training on [test data](/glossary/).** Any information from the test set that leaks into the training
+   [pipeline](/glossary/), through feature selection, [hyperparameter](/glossary/) tuning, or preprocessing, inflates
    performance estimates and produces models that fail in deployment. Maintain strict
    train/validation/test splits.
 
@@ -3970,7 +3970,7 @@ $$
 
 5. **Overfitting to validation set during hyperparameter search.** Running hundreds of
    hyperparameter configurations and selecting the best validation score implicitly fits to the
-   validation set. Use nested cross-validation or hold out a separate test set for final evaluation.
+   validation set. Use nested [cross-validation](/glossary/) or hold out a separate test set for final evaluation.
 
 6. **Ignoring computational cost.** A transformer model that achieves 2% higher accuracy but
    requires 10x the compute may not be worth deploying. Consider latency, memory, energy
@@ -4435,7 +4435,7 @@ first -- it is the foundation every later page uses -- or browse the
 
 Machine learning is the field of computer science that enables systems to learn from data and improve their performance without being explicitly programmed. It is the foundation of modern AI, from image recognition and natural language processing to recommendation systems and autonomous vehicles.
 
-Work through the Machine Learning sections in order, starting with Diagnostics and building toward Diagnostics, then check yourself with the practice problems for each topic. The guides cover the mathematical foundations, the major algorithm families, neural network architectures, and practical implementation techniques. Whether you are a student encountering machine learning for the first time, a software engineer adding ML capabilities to your applications, or a researcher exploring new frontiers, these resources provide the theory and practice you need.
+Work through the Machine Learning sections in order, starting with Diagnostics and building toward Diagnostics, then check yourself with the practice problems for each topic. The guides cover the mathematical foundations, the major [algorithm](/glossary/) families, [neural network](/glossary/) architectures, and practical implementation techniques. Whether you are a student encountering machine learning for the first time, a software engineer adding ML capabilities to your applications, or a researcher exploring new frontiers, these resources provide the theory and practice you need.
 
 ## Table of Contents
 
@@ -4478,11 +4478,11 @@ Machine learning requires a foundation in several mathematical and computational
 - **Linear Algebra**, vectors, matrices, eigenvalues, SVD; the language of ML
 - **Calculus**, derivatives, gradients, chain rule; essential for optimisation
 - **Probability and Statistics**, distributions, Bayes' theorem, hypothesis testing
-- **Optimisation**, gradient descent, convex optimisation, Lagrange multipliers
+- **Optimisation**, [gradient descent](/glossary/), convex optimisation, Lagrange multipliers
 
 ### Programming
 
-- **Python**, the dominant language for ML; NumPy, pandas, scikit-learn, PyTorch, TensorFlow
+- **Python**, the dominant language for ML; NumPy, pandas, [scikit-learn](/glossary/), [PyTorch](/glossary/), [TensorFlow](/glossary/)
 - **Data manipulation**, loading, cleaning, transforming, and visualising data
 - **Software engineering**, version control, testing, and deployment of ML models
 
@@ -4506,10 +4506,10 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 | Type | Description | Examples |
 | ------ | ------------- | ---------- |
-| Supervised Learning | Learn from labelled data | Classification, regression |
-| Unsupervised Learning | Find structure in unlabelled data | Clustering, dimensionality reduction |
-| Semi-Supervised Learning | Learn from partially labelled data | Self-training, co-training |
-| Reinforcement Learning | Learn through interaction with an environment | Game playing, robotics |
+| [Supervised Learning](/glossary/) | Learn from labelled data | Classification, regression |
+| [Unsupervised Learning](/glossary/) | Find structure in unlabelled data | Clustering, dimensionality reduction |
+| [Semi-Supervised Learning](/glossary/) | Learn from partially labelled data | Self-training, co-training |
+| [Reinforcement Learning](/glossary/) | Learn through interaction with an environment | Game playing, robotics |
 
 </div>
 
@@ -4517,10 +4517,10 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 1. **Data collection**, gather relevant, representative data
 2. **Data preprocessing**, clean, transform, and engineer features
-3. **Model selection**, choose an appropriate algorithm
-4. **Training**, fit the model to the training data
+3. **[Model](/glossary/) selection**, choose an appropriate algorithm
+4. **Training**, fit the model to the [training data](/glossary/)
 5. **Evaluation**, assess performance on held-out data
-6. **Hyperparameter tuning**, optimise model settings
+6. **[Hyperparameter](/glossary/) tuning**, optimise model settings
 7. **Deployment**, put the model into production
 8. **Monitoring**, track performance over time
 
@@ -4528,7 +4528,7 @@ Machine learning is the study of algorithms that improve through experience. A m
 
 The fundamental challenge in machine learning:
 
-- **Bias**, error from overly simplistic assumptions (underfitting)
+- **[Bias](/glossary/)**, error from overly simplistic assumptions (underfitting)
 - **Variance**, error from sensitivity to training data fluctuations (overfitting)
 - **Irreducible error**, noise inherent in the data
 
@@ -4548,12 +4548,12 @@ Classification predicts discrete labels. The model learns a decision boundary th
 
 **Key algorithms:**
 
-- **Logistic Regression**, linear model for binary classification
-- **Decision Trees**, hierarchical splitting based on feature values
+- **[Logistic Regression](/glossary/)**, linear model for binary classification
+- **Decision Trees**, hierarchical splitting based on [feature](/glossary/) values
 - **Random Forests**, ensemble of decision trees
 - **Support Vector Machines (SVM)**, maximum-margin classifiers
 - **k-Nearest Neighbours (k-NN)**, instance-based learning
-- **Naive Bayes**, probabilistic classifier based on Bayes' theorem
+- **[Naive Bayes](/glossary/)**, probabilistic classifier based on Bayes' theorem
 - **Neural Networks**, universal function approximators
 
 ### Regression
@@ -4562,21 +4562,21 @@ Regression predicts continuous values. The model learns a function that maps inp
 
 **Key algorithms:**
 
-- **Linear Regression**, modelling linear relationships
+- **[Linear Regression](/glossary/)**, modelling linear relationships
 - **Polynomial Regression**, extending linear models to non-linear relationships
 - **Ridge and Lasso Regression**, regularised linear models
 - **Support Vector Regression**, SVM adapted for regression
-- **Gradient Boosting**, sequential ensemble of weak learners
+- **[Gradient Boosting](/glossary/)**, sequential ensemble of weak learners
 
 ### Regularisation
 
 Regularisation prevents overfitting by penalising model complexity:
 
-- **L1 (Lasso)**, adds absolute value of coefficients to the loss function; promotes sparsity
+- **L1 (Lasso)**, adds absolute value of coefficients to the [loss function](/glossary/); promotes sparsity
 - **L2 (Ridge)**, adds squared magnitude of coefficients; shrinks all coefficients
-- **Elastic Net**, combines L1 and L2
-- **Dropout**, randomly deactivates neurons during training (neural networks)
-- **Early stopping**, halt training when validation performance degrades
+- **[Elastic Net](/glossary/)**, combines L1 and L2
+- **[Dropout](/glossary/)**, randomly deactivates neurons during training (neural networks)
+- **[Early stopping](/glossary/)**, halt training when validation performance degrades
 
 ---
 
@@ -4591,8 +4591,8 @@ Clustering groups similar data points together.
 **Key algorithms:**
 
 - **k-Means**, partition data into k clusters by minimising within-cluster variance
-- **Hierarchical Clustering**, build a tree of nested clusters
-- **DBSCAN**, density-based clustering; finds clusters of arbitrary shape
+- **[Hierarchical Clustering](/glossary/)**, build a tree of nested clusters
+- **[DBSCAN](/glossary/)**, density-based clustering; finds clusters of arbitrary shape
 - **Gaussian Mixture Models (GMM)**, probabilistic clustering with soft assignments
 - **Mean Shift**, mode-seeking algorithm; no need to specify number of clusters
 
@@ -4602,15 +4602,15 @@ Dimensionality reduction projects high-dimensional data to lower dimensions whil
 
 **Key algorithms:**
 
-- **Principal Component Analysis (PCA)**, linear projection to orthogonal axes of maximum variance
-- **t-SNE**, non-linear projection for visualisation
+- **[Principal Component Analysis (PCA)](/glossary/)**, linear projection to orthogonal axes of maximum variance
+- **[t-SNE](/glossary/)**, non-linear projection for visualisation
 - **UMAP**, uniform manifold approximation; faster and better preservation of global structure
 - **Autoencoders**, neural network-based dimensionality reduction
 - **Independent Component Analysis (ICA)**, separating mixed signals
 
 ### Anomaly Detection
 
-Anomaly detection identifies unusual data points that deviate from normal patterns.
+[Anomaly detection](/glossary/) identifies unusual data points that deviate from normal patterns.
 
 - **Isolation Forest**, isolates anomalies by random partitioning
 - **One-Class SVM**, learns a boundary around normal data
@@ -4621,12 +4621,12 @@ Anomaly detection identifies unusual data points that deviate from normal patter
 
 ## Neural Networks and Deep Learning
 
-Neural networks are computational models inspired by the human brain. Deep learning uses networks with many layers to learn hierarchical representations of data.
+Neural networks are computational models inspired by the human brain. [Deep learning](/glossary/) uses networks with many layers to learn hierarchical representations of data.
 
 ### Neural Network Fundamentals
 
-- **Neuron**, computes a weighted sum of inputs, applies an activation function
-- **Layer**, a collection of neurons; fully connected, convolutional, or recurrent
+- **Neuron**, computes a weighted sum of inputs, applies an [activation function](/glossary/)
+- **[Layer](/glossary/)**, a collection of neurons; fully connected, convolutional, or recurrent
 - **Activation functions**, ReLU, sigmoid, tanh, softmax, GELU
 - **Loss function**, measures prediction error; cross-entropy, MSE, MAE
 - **Optimiser**, updates weights to minimise loss; SGD, Adam, AdamW
@@ -4635,9 +4635,9 @@ Neural networks are computational models inspired by the human brain. Deep learn
 
 The simplest neural network architecture. Data flows in one direction from input to output.
 
-- **Input layer**, receives features
+- **[Input layer](/glossary/)**, receives features
 - **Hidden layers**, transform features through learned weights
-- **Output layer**, produces predictions
+- **[Output layer](/glossary/)**, produces predictions
 
 ### Convolutional Neural Networks (CNNs)
 
@@ -4649,7 +4649,7 @@ CNNs are designed for grid-structured data (images, video). They learn spatial h
 - **Pooling layers**, downsample feature maps (max pooling, average pooling)
 - **Fully connected layers**, combine features for final prediction
 
-**Architectures:** LeNet, AlexNet, VGG, ResNet, EfficientNet, Vision Transformer (ViT)
+**Architectures:** LeNet, AlexNet, VGG, ResNet, EfficientNet, Vision [Transformer](/glossary/) (ViT)
 
 ### Recurrent Neural Networks (RNNs)
 
@@ -4661,16 +4661,16 @@ RNNs process sequential data by maintaining hidden state across time steps.
 
 ### Transformers
 
-Transformers have replaced RNNs for most sequence tasks. They use self-attention to process entire sequences in parallel.
+Transformers have replaced RNNs for most sequence tasks. They use [self-attention](/glossary/) to process entire sequences in parallel.
 
 **Key components:**
 
 - **Self-attention**, each position attends to all other positions
-- **Multi-head attention**, multiple parallel attention mechanisms
-- **Positional encoding**, injects sequence order information
+- **[Multi-head attention](/glossary/)**, multiple parallel attention mechanisms
+- **[Positional encoding](/glossary/)**, injects sequence order information
 - **Layer normalisation**, stabilises training
 
-**Architectures:** BERT, GPT, T5, Vision Transformer, Whisper
+**Architectures:** [BERT](/glossary/), GPT, T5, Vision Transformer, Whisper
 
 ### Generative Models
 
@@ -4695,12 +4695,12 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 
 | Metric | Description | When to Use |
 | -------- | ------------- | ------------- |
-| Accuracy | Fraction of correct predictions | Balanced classes |
-| Precision | True positives / (true + false positives) | Cost of false positives is high |
+| [Accuracy](/glossary/) | Fraction of correct predictions | Balanced classes |
+| [Precision](/glossary/) | True positives / (true + false positives) | Cost of false positives is high |
 | Recall | True positives / (true + false negatives) | Cost of false negatives is high |
-| F1 Score | Harmonic mean of precision and recall | Imbalanced classes |
-| AUC-ROC | Area under ROC curve | Ranking quality |
-| Log Loss | Probabilistic classification quality | Probabilistic outputs |
+| [F1 Score](/glossary/) | Harmonic mean of precision and recall | Imbalanced classes |
+| AUC-ROC | Area under [ROC curve](/glossary/) | Ranking quality |
+| [Log Loss](/glossary/) | Probabilistic classification quality | Probabilistic outputs |
 
 </div>
 
@@ -4720,14 +4720,14 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 ### Validation Strategies
 
 - **Hold-out set**, split data into train/validation/test
-- **k-Fold Cross-Validation**, rotate through k folds as validation
+- **k-Fold [Cross-Validation](/glossary/)**, rotate through k folds as validation
 - **Stratified k-Fold**, preserves class distribution in each fold
 - **Leave-One-Out**, each sample is a validation set; computationally expensive
 - **Time series split**, respect temporal order; no future data in training
 
 ### Hyperparameter Tuning
 
-- **Grid Search**, exhaustive search over parameter grid
+- **Grid Search**, exhaustive search over [parameter](/glossary/) grid
 - **Random Search**, sample random combinations; often more efficient
 - **Bayesian Optimisation**, model the objective function and select promising parameters
 - **Early stopping**, halt unpromising runs early
@@ -4738,10 +4738,10 @@ Evaluating a model's performance is essential to ensure it generalises to unseen
 
 ### Transfer Learning
 
-Transfer learning uses a model pre-trained on one task as the starting point for a different task. It is the foundation of modern deep learning, most practical applications use pre-trained models.
+[Transfer learning](/glossary/) uses a model pre-trained on one task as the starting point for a different task. It is the foundation of modern deep learning, most practical applications use pre-trained models.
 
 - **Feature extraction**, freeze pre-trained layers; train only the head
-- **Fine-tuning**, update all layers with a small learning rate
+- **Fine-tuning**, update all layers with a small [learning rate](/glossary/)
 - **Domain adaptation**, adjust a model trained on one domain to work on another
 
 ### Reinforcement Learning
@@ -4774,9 +4774,9 @@ NLP enables machines to understand, generate, and translate human language.
 
 Computer vision enables machines to interpret visual information.
 
-- **Image classification**, assigning labels to images
-- **Object detection**, localising and classifying objects
-- **Semantic segmentation**, classifying each pixel
+- **[Image classification](/glossary/)**, assigning labels to images
+- **[Object detection](/glossary/)**, localising and classifying objects
+- **[Semantic segmentation](/glossary/)**, classifying each pixel
 - **Instance segmentation**, distinguishing individual object instances
 - **Image generation**, creating new images from text or noise
 
@@ -4804,14 +4804,14 @@ Computer vision enables machines to interpret visual information.
 - **Data cleaning**, handle missing values, outliers, and inconsistencies
 - **Feature engineering**, create informative features from raw data
 - **Feature scaling**, normalise or standardise features
-- **Data augmentation**, artificially increase training data diversity
+- **[Data augmentation](/glossary/)**, artificially increase training data diversity
 - **Class balancing**, oversample minority classes or undersample majority classes
 
 ### MLOps
 
-- **Experiment tracking**, MLflow, Weights & Biases, TensorBoard
+- **Experiment tracking**, [MLflow](/glossary/), Weights & Biases, TensorBoard
 - **Model versioning**, track model versions and their performance
-- **Model serving**, deploy models as APIs (TorchServe, TensorFlow Serving, Triton)
+- **[Model serving](/glossary/)**, deploy models as APIs (TorchServe, TensorFlow Serving, Triton)
 - **A/B testing**, compare model performance in production
 - **Monitoring**, detect data drift and model degradation
 
@@ -4824,7 +4824,7 @@ Machine learning connects to many areas of mathematics and computer science:
 - **[Mathematics](https://mathematics.wyattau.com/hub)**, linear algebra, probability, and optimisation foundations
 - **[Physics](https://physics.wyattau.com/hub)**, statistical mechanics informs probabilistic models
 - **[Python](https://python.wyattau.com/hub)**, the primary language for ML implementation
-- **[Developer Tools](https://tools.wyattau.com/hub)**, CI/CD and MLOps tooling
+- **[Developer Tools](https://tools.wyattau.com/hub)**, CI/CD and [MLOps](/glossary/) tooling
 - **[Databases](https://databases.wyattau.com/hub)**, data storage and retrieval for ML pipelines
 - **[Linux Administration](https://linux.wyattau.com/hub)**, GPU server setup and management
 
@@ -4876,28 +4876,28 @@ URL: https://machine-learning.wyattau.com/
 
 ## What This Site Covers
 
-Machine learning fundamentals through advanced topics: supervised learning (regression, classification), unsupervised learning (clustering, dimensionality reduction), neural networks, model evaluation, feature engineering, and deployment. Emphasis on practical implementation with Python/scikit-learn and TensorFlow.
+Machine learning fundamentals through advanced topics: [supervised learning](/glossary/) (regression, classification), [unsupervised learning](/glossary/) (clustering, dimensionality reduction), neural networks, [model](/glossary/) evaluation, [feature](/glossary/) engineering, and deployment. Emphasis on practical implementation with Python/[scikit-learn](/glossary/) and [TensorFlow](/glossary/).
 
 ## Why This Matters
 
-Machine learning is transforming industries from healthcare to finance to autonomous systems. Understanding the mathematical foundations (linear algebra, calculus, probability), algorithm design, and practical implementation details is essential for building models that generalise beyond training data. These notes bridge theory and practice, covering both the "why" and the "how" of modern ML systems.
+Machine learning is transforming industries from healthcare to finance to autonomous systems. Understanding the mathematical foundations (linear algebra, calculus, probability), [algorithm](/glossary/) design, and practical implementation details is essential for building models that generalise beyond [training data](/glossary/). These notes bridge theory and practice, covering both the "why" and the "how" of modern ML systems.
 
 ## Getting Started
 
-Start with the mathematical foundations: linear algebra (vectors, matrices, eigenvalues), calculus (derivatives, gradients), and probability (distributions, Bayes' theorem). Then learn the core algorithms: linear regression, logistic regression, decision trees, and k-nearest neighbours. Build up to neural networks and deep learning once the fundamentals are solid.
+Start with the mathematical foundations: linear algebra (vectors, matrices, eigenvalues), calculus (derivatives, gradients), and probability (distributions, Bayes' theorem). Then learn the core algorithms: [linear regression](/glossary/), [logistic regression](/glossary/), decision trees, and k-nearest neighbours. Build up to neural networks and [deep learning](/glossary/) once the fundamentals are solid.
 
 ## Practical Applications
 
-- **Computer vision:** Image classification, object detection, and segmentation using CNNs and transformers. Applications include autonomous vehicles, medical imaging, and quality control.
+- **Computer vision:** [Image classification](/glossary/), [object detection](/glossary/), and segmentation using CNNs and transformers. Applications include autonomous vehicles, medical imaging, and quality control.
 - **Natural language processing:** Text classification, sentiment analysis, and language generation using transformers. Applications include chatbots, translation, and content moderation.
 - **Recommendation systems:** Collaborative filtering and content-based recommendations for e-commerce, streaming, and social media platforms.
 
 ## Key Topics
 
 - **Supervised Learning**, Linear models, trees, ensembles, SVMs
-- **Unsupervised Learning**, K-means, PCA, t-SNE
+- **Unsupervised Learning**, K-means, PCA, [t-SNE](/glossary/)
 - **Deep Learning**, CNNs, RNNs, transformers, attention
-- **MLOps**, Model serving, monitoring, A/B testing
+- **[MLOps](/glossary/)**, [Model serving](/glossary/), monitoring, A/B testing
 
 ## Resources
 
@@ -4915,7 +4915,7 @@ Start with the mathematical foundations: linear algebra (vectors, matrices, eige
 
 ## Common Mistakes
 
-**Confusing training accuracy with generalisation:** A model can memorise training data (overfitting) while failing on new data. Always evaluate on a held-out test set. Training accuracy alone is misleading.
+**Confusing training [accuracy](/glossary/) with generalisation:** A model can memorise training data (overfitting) while failing on new data. Always evaluate on a held-out test set. Training accuracy alone is misleading.
 
 **Ignoring data preprocessing:** Raw data often contains missing values, outliers, and different scales. Feeding unscaled features into gradient-based optimisers causes slow convergence or divergence. Always normalise/standardise features before training.
 
@@ -4923,7 +4923,7 @@ Start with the mathematical foundations: linear algebra (vectors, matrices, eige
 
 ## Study Approach
 
-Start with the mathematical foundations before jumping into algorithms. Linear algebra, calculus, and probability are prerequisites. Then learn classical algorithms before deep learning. Always evaluate models on held-out test data.
+Start with the mathematical foundations before jumping into algorithms. Linear algebra, calculus, and probability are prerequisites. Then learn classical algorithms before deep learning. Always evaluate models on held-out [test data](/glossary/).
 
 ## Cross-References
 
@@ -4959,9 +4959,9 @@ Machine learning is a subfield of artificial intelligence that enables systems t
 
 Machine learning algorithms identify patterns in data and use those patterns to make predictions or decisions. The three main paradigms are:
 
-- **Supervised learning:** Training on labeled data (input-output pairs) to learn a mapping function $f: X \rightarrow Y$
-- **Unsupervised learning:** Finding structure in unlabeled data (clustering, dimensionality reduction)
-- **Reinforcement learning:** Learning through trial and error by maximizing cumulative reward
+- **[Supervised learning](/glossary/):** Training on labeled data (input-output pairs) to learn a mapping function $f: X \rightarrow Y$
+- **[Unsupervised learning](/glossary/):** Finding structure in unlabeled data (clustering, dimensionality reduction)
+- **[Reinforcement learning](/glossary/):** Learning through trial and error by maximizing cumulative reward
 
 ### The Learning Problem
 
@@ -4969,8 +4969,8 @@ Given a dataset $\mathcal{D} = {(x_i, y_i)}_{i=1}^{n}$ where $x_i \in \mathbb{R}
 
 The fundamental trade-off is between:
 
-- **Bias:** error from overly simplistic assumptions (underfitting)
-- **Variance:** error from sensitivity to training data fluctuations (overfitting)
+- **[Bias](/glossary/):** error from overly simplistic assumptions (underfitting)
+- **Variance:** error from sensitivity to [training data](/glossary/) fluctuations (overfitting)
 
 $$
 \text{Expected Error} = \text{Bias}^2 + \text{Variance} + \text{Irreducible Noise}
@@ -4978,13 +4978,13 @@ $$
 
 ### Model Evaluation
 
-**Training set / validation set / test set split:** Never evaluate on training data. Use validation for hyperparameter tuning, test set only for final reporting.
+**Training set / validation set / test set split:** Never evaluate on training data. Use validation for [hyperparameter](/glossary/) tuning, test set only for final reporting.
 
-**Cross-validation:** k-fold CV partitions data into k subsets, training on k-1 and validating on the remaining fold. Reduces variance of performance estimates.
+**[Cross-validation](/glossary/):** k-fold CV partitions data into k subsets, training on k-1 and validating on the remaining fold. Reduces variance of performance estimates.
 
 **Metrics:**
 
-- Classification: accuracy, precision, recall, F1-score, AUC-ROC
+- Classification: [accuracy](/glossary/), [precision](/glossary/), recall, F1-score, AUC-ROC
 - Regression: MSE, MAE, $R^2$
 
 ## Supervised Learning Algorithms
@@ -5013,7 +5013,7 @@ $$
 
 ### Decision Trees
 
-Partitions feature space through recursive binary splits. Each internal node tests a feature, each leaf predicts a class (classification) or value (regression).
+Partitions [feature](/glossary/) space through recursive binary splits. Each internal node tests a feature, each leaf predicts a class (classification) or value (regression).
 
 **Advantages:** Interpretable, handles mixed data types, no feature scaling needed.
 **Disadvantages:** Prone to overfitting, unstable (small data changes alter tree structure).
@@ -5032,9 +5032,9 @@ Common kernels: polynomial, RBF (Gaussian), sigmoid.
 
 ### Ensemble Methods
 
-**Random Forest:** Bagging with decision trees. Trains multiple trees on bootstrap samples, aggregates predictions. Reduces variance.
+**[Random Forest](/glossary/):** Bagging with decision trees. Trains multiple trees on bootstrap samples, aggregates predictions. Reduces variance.
 
-**Gradient Boosting:** Sequentially trains weak learners, each correcting the previous ensemble's errors. XGBoost, LightGBM, and CatBoost are popular implementations.
+**[Gradient Boosting](/glossary/):** Sequentially trains weak learners, each correcting the previous ensemble's errors. XGBoost, LightGBM, and CatBoost are popular implementations.
 
 ## Unsupervised Learning
 
@@ -5061,15 +5061,15 @@ Soft clustering using $k$ Gaussian distributions. Each point has a probability o
 
 ### Perceptron and Multi-Layer Networks
 
-A single neuron computes $y = \sigma(w^T x + b)$. Multi-layer networks (MLPs) stack layers of neurons with non-linear activations to learn complex mappings.
+A single neuron computes $y = \sigma(w^T x + b)$. Multi-[layer](/glossary/) networks (MLPs) stack layers of neurons with non-linear activations to learn complex mappings.
 
-**Common activations:** ReLU, sigmoid, tanh, softmax (output layer for classification).
+**Common activations:** ReLU, sigmoid, tanh, softmax ([output layer](/glossary/) for classification).
 
 ### Training: Backpropagation
 
 Computes gradients of the loss with respect to all parameters using the chain rule. Gradients flow backward from output to input layers.
 
-**Optimization:** Stochastic Gradient Descent (SGD) with momentum, Adam, AdaGrad, RMSprop.
+**Optimization:** [Stochastic Gradient Descent (SGD)](/glossary/) with [momentum](/glossary/), Adam, AdaGrad, RMSprop.
 
 $$
 w_{t+1} = w_t - \eta \nabla_w \mathcal{L}(w_t)
@@ -5087,13 +5087,13 @@ Process sequential data by maintaining hidden states. LSTMs and GRUs address the
 
 ### Transformers
 
-Use self-attention to process sequences in parallel. The attention mechanism computes weighted sums of all positions:
+Use [self-attention](/glossary/) to process sequences in parallel. The attention mechanism computes weighted sums of all positions:
 
 $$
 \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
 
-Transformers underpin modern language models (BERT, GPT, T5).
+Transformers underpin modern language models ([BERT](/glossary/), GPT, T5).
 
 ## Practical Considerations
 
@@ -5101,7 +5101,7 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 - Normalize/standardize features (z-score, min-max scaling)
 - Handle missing values (imputation, removal)
-- Encode categorical variables (one-hot, label encoding)
+- Encode categorical variables (one-hot, [label](/glossary/) encoding)
 - Feature selection: filter methods, wrapper methods, embedded methods
 
 ### Dealing with Imbalanced Data
@@ -5113,15 +5113,15 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 ### Hyperparameter Tuning
 
-- Grid search: exhaustive search over parameter grid
+- Grid search: exhaustive search over [parameter](/glossary/) grid
 - Random search: sample parameters from distributions
-- Bayesian optimization: model the objective function and choose next evaluation points
-- Early stopping: halt training when validation performance plateaus
+- Bayesian optimization: [model](/glossary/) the objective function and choose next evaluation points
+- [Early stopping](/glossary/): halt training when validation performance plateaus
 
 ## Common Pitfalls
 
 1. **Data leakage:** Using information from the test set during training or feature engineering
-2. **Overfitting:** Model memorizes training data but fails on new data. Mitigate with regularization, dropout, early stopping, more data
+2. **Overfitting:** Model memorizes training data but fails on new data. Mitigate with [regularization](/glossary/), [dropout](/glossary/), early stopping, more data
 3. **Ignoring class imbalance:** A model predicting majority class can achieve high accuracy but be useless
 4. **Not preprocessing data:** Neural networks and SVMs are sensitive to feature scales
 5. **Wrong evaluation metric:** Accuracy is misleading for imbalanced datasets
@@ -5137,13 +5137,13 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 ## Summary
 
-Machine learning spans a rich landscape of algorithms and techniques. The field requires understanding both the mathematical foundations (linear algebra, probability, optimization) and practical engineering (data preprocessing, evaluation, deployment). The accompanying pages cover advanced topics including attention mechanisms, generative models, reinforcement learning, and transfer learning.
+Machine learning spans a rich landscape of algorithms and techniques. The field requires understanding both the mathematical foundations (linear algebra, probability, optimization) and practical engineering (data preprocessing, evaluation, deployment). The accompanying pages cover advanced topics including attention mechanisms, generative models, reinforcement learning, and [transfer learning](/glossary/).
 
 ## Worked Examples
 
 ### Example 1: Gradient Descent for Linear Regression
 
-**Problem:** Given a dataset of house sizes (x) and prices (y), perform one step of gradient descent to update the weights of a linear model y = wx + b.
+**Problem:** Given a dataset of house sizes (x) and prices (y), perform one step of [gradient descent](/glossary/) to update the weights of a linear model y = wx + b.
 
 ```python
 ## Dataset: (size in m^2, price in $1000s)
@@ -5182,7 +5182,7 @@ print(f"New MSE: {new_mse:.4f}")
 
 **Solution:** Initial MSE is approximately 1.64. After one gradient descent step, w decreases toward a value that better fits the data, and b adjusts to reduce bias. The new MSE should be lower than the initial, confirming the update moved in the correct direction.
 
-**Explanation:** Gradient descent computes the partial derivatives of the loss function with respect to each parameter. The gradients point in the direction of steepest ascent, so subtracting them (scaled by the learning rate) moves the parameters toward the minimum. The learning rate controls step size -- too large causes divergence, too small causes slow convergence.
+**Explanation:** Gradient descent computes the partial derivatives of the [loss function](/glossary/) with respect to each parameter. The gradients point in the direction of steepest ascent, so subtracting them (scaled by the [learning rate](/glossary/)) moves the parameters toward the minimum. The learning rate controls step size -- too large causes divergence, too small causes slow convergence.
 
 ---
 
@@ -5228,7 +5228,7 @@ print(f"New centroids: {new_centroids}")
 - Cluster 0 (nearest to [1,2]): points [1,2], [1.5,1.8], [1,0.6] -> centroid becomes [1.17, 1.47]
 - Cluster 1 (nearest to [8,8]): points [5,8], [8,8], [9,11] -> centroid becomes [7.33, 9.0]
 
-**Explanation:** K-means alternates between two steps: (1) assign each point to the nearest centroid using Euclidean distance, and (2) recompute centroids as the mean of all points assigned to that cluster. After convergence, the algorithm minimises within-cluster sum of squares.
+**Explanation:** K-means alternates between two steps: (1) assign each point to the nearest centroid using Euclidean distance, and (2) recompute centroids as the mean of all points assigned to that cluster. After convergence, the [algorithm](/glossary/) minimises within-cluster sum of squares.
 
 ---
 
@@ -5243,7 +5243,7 @@ print(f"New centroids: {new_centroids}")
 
 ### Example 3: Precision, Recall, and F1 Score
 
-**Problem:** A binary classifier produces the following predictions on 10 samples. Compute accuracy, precision, recall, and F1 score.
+**Problem:** A binary classifier produces the following predictions on 10 samples. Compute accuracy, precision, recall, and [F1 score](/glossary/).
 
 ```python
 # Ground truth and predictions
@@ -5305,25 +5305,25 @@ URL: https://machine-learning.wyattau.com/machine-learning-deep-dive/
 
 ## Supervised Learning
 
-- Linear regression
-- Logistic regression
+- [Linear regression](/glossary/)
+- [Logistic regression](/glossary/)
 - Decision trees
 - Random forests
 - SVM
 
 ## Unsupervised Learning
 
-- K-means clustering
-- Hierarchical clustering
+- [K-means clustering](/glossary/)
+- [Hierarchical clustering](/glossary/)
 - PCA
-- t-SNE
+- [t-SNE](/glossary/)
 
 ## Neural Networks
 
 - Perceptrons
-- Backpropagation
+- [Backpropagation](/glossary/)
 - Activation functions
-- Regularization
+- [Regularization](/glossary/)
 
 ## Deep Learning
 
@@ -5335,10 +5335,10 @@ URL: https://machine-learning.wyattau.com/machine-learning-deep-dive/
 
 ## Practical ML
 
-- Feature engineering
-- Hyperparameter tuning
-- Model deployment
-- MLOps
+- [Feature](/glossary/) engineering
+- [Hyperparameter](/glossary/) tuning
+- [Model](/glossary/) deployment
+- [MLOps](/glossary/)
 
 ## See Also
 
@@ -5350,7 +5350,7 @@ URL: https://machine-learning.wyattau.com/machine-learning-deep-dive/
 
 ### Example 1: Bias-Variance Trade-off
 
-A model with high bias (underfitting) makes strong assumptions and misses
+A model with high [bias](/glossary/) (underfitting) makes strong assumptions and misses
 relevant patterns. A model with high variance (overfitting) captures noise
 along with signal. The total error decomposes as:
 
@@ -5358,32 +5358,32 @@ $$
 \text{Error} = \text{Bias}^2 + \text{Variance} + \text{Irreducible Noise}
 $$
 
-A linear regression on non-linear data has high bias. A decision tree with no
+A linear regression on non-linear data has high bias. A [decision tree](/glossary/) with no
 depth limit has high variance. Regularisation (L1/L2) and ensemble methods
 (bagging, boosting) navigate this trade-off.
 
 ### Example 2: Cross-Validation
 
-K-fold cross-validation splits data into K folds, training on K-1 and testing
+K-fold [cross-validation](/glossary/) splits data into K folds, training on K-1 and testing
 on 1, rotating through all folds. This gives a more reliable estimate of
 generalisation performance than a single train/test split, especially with
 limited data.
 
 ## Common Pitfalls
 
-1. **Evaluating on training data**: Always use a held-out test set or
-   cross-validation. Training accuracy is not generalisation accuracy.
+1. **Evaluating on [training data](/glossary/)**: Always use a held-out test set or
+   cross-validation. Training [accuracy](/glossary/) is not generalisation accuracy.
 2. **Ignoring class imbalance**: 99% accuracy on a dataset with 99% negative
-   class means the model learned nothing. Use precision, recall, F1, or AUC.
+   class means the model learned nothing. Use [precision](/glossary/), recall, F1, or AUC.
 3. **Feature scaling for distance-based methods**: KNN, SVM, and k-means
    require normalised features. Tree-based methods do not.
 
 ## Summary
 
-Machine learning encompasses supervised learning (classification, regression),
-unsupervised learning (clustering, dimensionality reduction), and reinforcement
+Machine learning encompasses [supervised learning](/glossary/) (classification, regression),
+[unsupervised learning](/glossary/) (clustering, dimensionality reduction), and reinforcement
 learning. Model selection requires understanding the bias-variance trade-off,
-regularisation, and proper evaluation via cross-validation. Deep learning
+regularisation, and proper evaluation via cross-validation. [Deep learning](/glossary/)
 extends classical ML with neural networks (CNNs, RNNs, Transformers) for
 unstructured data. Practical ML requires feature engineering, hyperparameter
 tuning, and deployment pipelines (MLOps).
@@ -5416,13 +5416,13 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 ## ML Fundamentals Practice
 
-15 practice questions covering supervised and unsupervised learning, bias-variance tradeoff, cross-validation, gradient descent, overfitting, and feature engineering.
+15 practice questions covering supervised and [unsupervised learning](/glossary/), [bias](/glossary/)-variance tradeoff, [cross-validation](/glossary/), [gradient descent](/glossary/), overfitting, and [feature](/glossary/) engineering.
 
 ---
 
 ### Supervised vs. Unsupervised Learning
 
-**Question 1.** Which of the following is an example of a supervised learning task?
+**Question 1.** Which of the following is an example of a [supervised learning](/glossary/) task?
 
 (A) Clustering customer segments from purchase data
 (B) Predicting house prices from features such as square footage and location
@@ -5431,26 +5431,26 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** Supervised learning requires labeled training data where both inputs and target outputs are provided. Predicting house prices uses historical data with known prices (labels) to learn a mapping from features to values. Clustering, PCA, and association rule mining are unsupervised methods that discover structure without labeled targets.
+**Explanation:** Supervised learning requires labeled [training data](/glossary/) where both inputs and target outputs are provided. Predicting house prices uses historical data with known prices (labels) to learn a mapping from features to values. Clustering, PCA, and association rule mining are unsupervised methods that discover structure without labeled targets.
 
 ---
 
-**Question 2.** K-means clustering is an example of:
+**Question 2.** [K-means clustering](/glossary/) is an example of:
 
 (A) Supervised classification
 (B) Unsupervised learning
-(C) Semi-supervised learning
-(D) Reinforcement learning
+(C) [Semi-supervised learning](/glossary/)
+(D) [Reinforcement learning](/glossary/)
 
 **Correct Answer:** (B)
 
-**Explanation:** K-means partitions data into k clusters by minimizing within-cluster variance. It operates on unlabeled data and discovers natural groupings based on feature similarity. No target labels are provided or used during training. This makes it a fundamental unsupervised learning algorithm.
+**Explanation:** K-means partitions data into k clusters by minimizing within-cluster variance. It operates on unlabeled data and discovers natural groupings based on feature similarity. No target labels are provided or used during training. This makes it a fundamental unsupervised learning [algorithm](/glossary/).
 
 ---
 
 ### Bias-Variance Tradeoff
 
-**Question 3.** A model that performs well on training data but poorly on unseen test data most likely suffers from:
+**Question 3.** A [model](/glossary/) that performs well on training data but poorly on unseen [test data](/glossary/) most likely suffers from:
 
 (A) High bias and high variance
 (B) High bias and low variance
@@ -5495,7 +5495,7 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 (A) The dataset is very large
 (B) The dataset has a severe class imbalance
-(C) The model requires hyperparameter tuning
+(C) The model requires [hyperparameter](/glossary/) tuning
 (D) The features are highly correlated
 
 **Correct Answer:** (B)
@@ -5506,12 +5506,12 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 ### Gradient Descent
 
-**Question 7.** In gradient descent, the learning rate determines:
+**Question 7.** In gradient descent, the [learning rate](/glossary/) determines:
 
 (A) The number of training iterations
 (B) The step size for updating model parameters in the direction of the negative gradient
-(C) The batch size used for each parameter update
-(D) The regularization strength applied to the loss function
+(C) The [batch](/glossary/) size used for each [parameter](/glossary/) update
+(D) The [regularization](/glossary/) strength applied to the [loss function](/glossary/)
 
 **Correct Answer:** (B)
 
@@ -5543,16 +5543,16 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** L2 regularization adds a penalty term proportional to the sum of squared weights to the loss function, penalizing large weight values. This encourages the model to use smaller, more distributed weights, reducing the tendency to overfit to noise. Unlike L1 regularization, L2 does not produce sparse solutions.
+**Explanation:** L2 regularization adds a penalty term proportional to the sum of squared weights to the loss function, penalizing large [weight](/glossary/) values. This encourages the model to use smaller, more distributed weights, reducing the tendency to overfit to noise. Unlike L1 regularization, L2 does not produce sparse solutions.
 
 ---
 
-**Question 10.** Early stopping prevents overfitting by:
+**Question 10.** [Early stopping](/glossary/) prevents overfitting by:
 
 (A) Limiting the number of input features
 (B) Terminating training when validation performance stops improving
-(C) Reducing the learning rate to zero after each epoch
-(D) Removing the last layer of a neural network
+(C) Reducing the learning rate to zero after each [epoch](/glossary/)
+(D) Removing the last [layer](/glossary/) of a [neural network](/glossary/)
 
 **Correct Answer:** (B)
 
@@ -5566,7 +5566,7 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 (A) Decision trees and random forests
 (B) Gradient descent-based algorithms and distance-based models
-(C) Naive Bayes classifiers
+(C) [Naive Bayes](/glossary/) classifiers
 (D) Rule-based systems
 
 **Correct Answer:** (B)
@@ -5592,14 +5592,14 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 **Question 13.** For a binary classification problem with 95 percent negative and 5 percent positive examples, which metric is most informative?
 
-(A) Accuracy
-(B) F1 score
-(C) Area under the ROC curve (AUC-ROC)
+(A) [Accuracy](/glossary/)
+(B) [F1 score](/glossary/)
+(C) Area under the [ROC curve](/glossary/) (AUC-ROC)
 (D) Mean squared error
 
 **Correct Answer:** (B)
 
-**Explanation:** With severe class imbalance, accuracy is misleading because a model that predicts all negatives achieves 95 percent accuracy. The F1 score, the harmonic mean of precision and recall, captures both false positives and false negatives and is more informative for imbalanced problems. AUC-ROC is also useful but can be overly optimistic with extreme imbalance. Mean squared error is a regression metric, not applicable to classification.
+**Explanation:** With severe class imbalance, accuracy is misleading because a model that predicts all negatives achieves 95 percent accuracy. The F1 score, the harmonic mean of [precision](/glossary/) and recall, captures both false positives and false negatives and is more informative for imbalanced problems. AUC-ROC is also useful but can be overly optimistic with extreme imbalance. Mean squared error is a regression metric, not applicable to classification.
 
 ---
 
@@ -5612,7 +5612,7 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 **Correct Answer:** (A)
 
-**Explanation:** Precision equals true positives divided by (true positives plus false positives). It answers: of all instances the model labeled positive, how many were actually positive? High precision means few false positives. Recall (sensitivity) equals true positives divided by (true positives plus false negatives) and answers: of all actual positives, how many did the model find? The F1 score balances both.
+**Explanation:** Precision equals true positives divided by (true positives plus false positives). It answers: of all instances the model labeled positive, how many were actually positive? High precision means few false positives. [Recall (sensitivity)](/glossary/) equals true positives divided by (true positives plus false negatives) and answers: of all actual positives, how many did the model find? The F1 score balances both.
 
 ---
 
@@ -5629,7 +5629,7 @@ URL: https://machine-learning.wyattau.com/practice-ml-fundamentals/
 
 ## Intuition
 
-**ML fundamentals connect theory to practice:** Understanding linear regression, decision trees, and neural networks from first principles enables you to choose the right model for the right problem and diagnose when things go wrong.
+**ML fundamentals connect theory to practice:** Understanding [linear regression](/glossary/), decision trees, and neural networks from first principles enables you to choose the right model for the right problem and diagnose when things go wrong.
 
 **Why it matters:** ML skills are increasingly required across all technical disciplines, from biology to finance to engineering.
 

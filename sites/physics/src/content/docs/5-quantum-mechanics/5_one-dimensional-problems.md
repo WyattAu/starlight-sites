@@ -47,7 +47,7 @@ Quantisation is a statement that only certain wavelengths fit, and "fit" is a
 boundary-condition word.
 
 **The zero-point energy is the same argument in disguise.** Localising a
-particle to width $L$ costs momentum of order $\hbar/L$, so the kinetic energy
+particle to width $L$ costs [momentum](/glossary/) of order $\hbar/L$, so the [kinetic energy](/glossary/)
 is at least $\hbar^2/2mL^2$. The exact answer $E_1 = \pi^2\hbar^2/2mL^2$ is
 that estimate with $\pi^2$ in the right place. Shrink the box and the ground
 state energy *rises*, which is why an electron confined to an atom has tens of
@@ -325,7 +325,7 @@ E\big(\langle\partial_\lambda\psi|\psi\rangle + \langle\psi|\partial_\lambda\psi
 = E\,\frac{d}{d\lambda}\langle\psi|\psi\rangle = E\,\frac{d(1)}{d\lambda} = 0,
 $$
 
-where the normalization cancellation removes both wave function derivatives
+where the normalization cancellation removes both [wave function](/glossary/) derivatives
 in one stroke. Only the explicit parameter dependence of $\hat{H}$ survives.
 $\blacksquare$
 
@@ -633,7 +633,7 @@ of about 10.
 
 ## Intuition
 
-One-dimensional quantum problems are the laboratory where quantum weirdness becomes visible. The infinite square well is like a ball bouncing in a perfectly elastic box: the standing waves that fit inside determine the allowed energies, and the zero-point energy means the ball can never be perfectly still. The harmonic oscillator is the quantum version of a pendulum: the ladder operators let you climb up and down the energy ladder one rung at a time, and each rung costs exactly one quantum of energy. The delta function potential is an infinitely sharp spike that still manages to bind a particle, showing that even an infinitely narrow potential can trap a quantum state. Quantum tunneling is the most dramatic departure from classical physics: a particle can pass through a barrier it classically cannot climb over, like a ball rolling through a wall. The thinner and lower the barrier, the more likely the tunnel, which is how nuclear decay and scanning tunneling microscopes work.
+One-dimensional quantum problems are the laboratory where quantum weirdness becomes visible. The infinite square well is like a ball bouncing in a perfectly elastic box: the standing waves that fit inside determine the allowed energies, and the zero-point energy means the ball can never be perfectly still. The harmonic oscillator is the quantum version of a pendulum: the ladder operators let you climb up and down the energy ladder one rung at a time, and each rung costs exactly one quantum of energy. The delta function potential is an infinitely sharp spike that still manages to bind a particle, showing that even an infinitely narrow potential can trap a quantum state. [Quantum tunneling](/glossary/) is the most dramatic departure from classical physics: a particle can pass through a barrier it classically cannot climb over, like a ball rolling through a wall. The thinner and lower the barrier, the more likely the tunnel, which is how nuclear decay and scanning tunneling microscopes [work](/glossary/).
 
 ## Counterexamples worth knowing by name
 
@@ -654,7 +654,7 @@ One-dimensional quantum problems are the laboratory where quantum weirdness beco
 
 The first row is the one that generalises furthest. The zero-point energy is
 not a curiosity of the square well -- it is why atoms do not collapse, why
-helium does not freeze at absolute zero, and why the cosmological constant is
+helium does not freeze at [absolute zero](/glossary/), and why the cosmological constant is
 not obviously zero.
 
 The last row is the one people trip on when moving from the infinite to the

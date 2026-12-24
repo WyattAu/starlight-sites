@@ -20,12 +20,12 @@ SAT mathematics study notes - Data analysis
 
 ## Key Concepts
 
-- **Mean**: arithmetic average = sum of values / number of values. Sensitive to outliers.
-- **Median**: middle value when sorted. More robust than mean for skewed data.
-- **Mode**: most frequent value. Can have multiple modes.
-- **Standard Deviation**: measures spread from the mean. Low = data clusters near mean; high = data spreads out.
-- **Probability**: P(event) = favorable outcomes / total outcomes. Independent events multiply; mutually exclusive events add.
-- **Percentiles**: the value below which a given percentage of data falls. Median = 50th percentile.
+- **[Mean](/glossary/)**: arithmetic average = sum of values / number of values. Sensitive to outliers.
+- **[Median](/glossary/)**: middle value when sorted. More robust than mean for skewed data.
+- **[Mode](/glossary/)**: most frequent value. Can have multiple modes.
+- **[Standard Deviation](/glossary/)**: measures spread from the mean. Low = data clusters near mean; high = data spreads out.
+- **[Probability](/glossary/)**: P(event) = favorable outcomes / total outcomes. Independent events multiply; mutually exclusive events add.
+- **Percentiles**: the value below which a given percentage of data falls. Median = 50th [percentile](/glossary/).
 - **Scatterplots**: show the relationship between two variables. Look for positive/negative/no correlation and linear/non-linear patterns.
 
 ## Key Formulas
@@ -36,7 +36,7 @@ SAT mathematics study notes - Data analysis
 | --------- | --------- | --------- |
 | Mean | $\bar{x} = \frac{\sum x_i}{n}$ | Values 2,4,6: mean = 4 |
 | Median | Middle value (or average of two middle values) | Values 1,3,5: median = 3 |
-| Range | $\text{max} - \text{min}$ | Values 2,5,9: range = 7 |
+| [Range](/glossary/) | $\text{max} - \text{min}$ | Values 2,5,9: range = 7 |
 | Probability | $P(A) = \frac{\text{favourable}}{\text{total}}$ | 3 red out of 10: $P(\text{red}) = 0.3$ |
 | Independent events | $P(A \cap B) = P(A) \cdot P(B)$ | $P(\text{heads}) \cdot P(\text{heads}) = 0.25$ |
 | Mutually exclusive | $P(A \cup B) = P(A) + P(B)$ | $P(1) + P(2) = \frac{1}{6} + \frac{1}{6} = \frac{1}{3}$ |
@@ -91,10 +91,10 @@ Step 3: P(both red) = $\frac{3}{8} \times \frac{2}{7} = \frac{6}{56} = \frac{3}{
 
 ### Example 3: Reading a Scatterplot
 
-**Problem:** A scatterplot shows test scores (x-axis) vs study hours (y-axis). The points form an upward-sloping cloud. What can you conclude?
+**Problem:** A [scatterplot](/glossary/) shows test scores (x-axis) vs study hours (y-axis). The points form an upward-sloping cloud. What can you conclude?
 
 **Solution:**
-Step 1: Upward slope = positive correlation (more hours → higher scores)
+Step 1: Upward [slope](/glossary/) = positive correlation (more hours → higher scores)
 Step 2: Cloud shape = correlation is not perfect (some scatter)
 Step 3: You CANNOT conclude causation, other factors (prior knowledge, sleep) may be involved
 
@@ -126,7 +126,7 @@ Data analysis is the art of finding signal in noise. A dataset is like a crowd o
 ## Cross-References
 
 - [Algebra](/mathematics/algebra/) -- Linear regression and statistical formulas use algebraic equations to model relationships between variables.
-- [Geometry](/mathematics/geometry/) -- Probability and data interpretation questions may involve geometric representations such as scatterplots.
+- [Geometry](/mathematics/geometry/) -- Probability and [data interpretation](/glossary/) questions may involve geometric representations such as scatterplots.
 - [Writing Language](/writing/language/) -- Interpreting data in evidence-based writing requires understanding of statistics and data presentation.
 
 ## Related in this track

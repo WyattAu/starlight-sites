@@ -17,8 +17,8 @@ description: "Every running program in Linux is a, an instance of an executing p
 
 ## Process Lifecycle
 
-Every running program in Linux is a **process**, an instance of an executing program with its own
-Virtual address space, file descriptors, and execution context. The kernel manages processes through
+Every running program in Linux is a **[process](/glossary/)**, an instance of an executing program with its own
+Virtual address space, file descriptors, and execution context. The [kernel](/glossary/) manages processes through
 A `task_struct` (in `include/linux/sched.h`), which tracks PID, state, scheduling priority, open
 Files, signal handlers, and more.
 
@@ -112,8 +112,8 @@ if (WIFEXITED(status)) {
 | ------------ | ---------------------- | ----------------------------------------- |
 | **PID**      | `pid`                  | Process identifier (unique system-wide)   |
 | **TID**      | `pid`                  | Thread identifier (same namespace as PID) |
-| **PPID**     | `real_parent->pid`     | Parent process ID                         |
-| **PGID**     | `group_leader->pid`    | Process group ID (for signal delivery)    |
+| **PPID**     | `real_parent->pid`     | [Parent process](/glossary/) ID                         |
+| **PGID**     | `group_leader->pid`    | Process [group](/glossary/) ID (for signal delivery)    |
 | **SID**      | `signal->leader->pid`  | Session ID (for job control)              |
 | **UID/EUID** | `real_cred/cred`       | Real and effective user ID                |
 | **GID/EGID** | `real_cred/cred`       | Real and effective group ID               |
@@ -170,7 +170,7 @@ stateDiagram-v2
 | State                    | Code | Description                                                    |
 | ------------------------ | ---- | -------------------------------------------------------------- |
 | **TASK_RUNNING**         | R    | Runnable (either executing or on a run queue)                  |
-| **TASK_INTERRUPTIBLE**   | S    | Sleeping, waiting for an event (can be interrupted by signals) |
+| **TASK_INTERRUPTIBLE**   | S    | Sleeping, waiting for an event (can be interrupted by [signals](/glossary/)) |
 | **TASK_UNINTERRUPTIBLE** | D    | Sleeping, waiting for disk I/O (cannot be interrupted)         |
 | **TASK_STOPPED**         | T    | Stopped by `SIGSTOP``SIGTSTP`Or ptrace                         |
 | **TASK_TRACED**          | t    | Stopped by debugger (ptrace)                                   |
@@ -211,20 +211,20 @@ User-space processes.
 
 | Signal    | Number | Default Action | Description                                    |
 | --------- | ------ | -------------- | ---------------------------------------------- |
-| `SIGHUP`  | 1      | Terminate      | Terminal hangup (daemon reload convention)     |
+| `SIGHUP`  | 1      | Terminate      | [Terminal](/glossary/) hangup ([daemon](/glossary/) reload convention)     |
 | `SIGINT`  | 2      | Terminate      | Terminal interrupt (Ctrl+C)                    |
 | `SIGQUIT` | 3      | Core dump      | Terminal quit (Ctrl+\)                         |
 | `SIGILL`  | 4      | Core dump      | Illegal instruction                            |
 | `SIGABRT` | 6      | Core dump      | Abort (from `abort()`)                         |
 | `SIGFPE`  | 8      | Core dump      | Floating-point exception                       |
-| `SIGKILL` | 9      | Terminate      | Kill (cannot be caught or ignored)             |
+| `SIGKILL` | 9      | Terminate      | [Kill](/glossary/) (cannot be caught or ignored)             |
 | `SIGSEGV` | 11     | Core dump      | Segmentation fault                             |
 | `SIGPIPE` | 13     | Terminate      | Broken pipe (write to closed pipe)             |
 | `SIGALRM` | 14     | Terminate      | Alarm clock (from `alarm()`)                   |
 | `SIGTERM` | 15     | Terminate      | Termination (polite kill, default for `kill`) |
 | `SIGUSR1` | 10     | Terminate      | User-defined signal 1                          |
 | `SIGUSR2` | 12     | Terminate      | User-defined signal 2                          |
-| `SIGCHLD` | 17     | Ignore         | Child process status changed                   |
+| `SIGCHLD` | 17     | Ignore         | [Child process](/glossary/) status changed                   |
 | `SIGCONT` | 18     | Continue       | Continue if stopped                            |
 | `SIGSTOP` | 19     | Stop           | Stop (cannot be caught or ignored)             |
 | `SIGTSTP` | 20     | Stop           | Terminal stop (Ctrl+Z)                         |
@@ -448,7 +448,7 @@ Process and always selects the task with the lowest `vruntime` to run next.
 
 ### Nice Values
 
-The nice value ranges from -20 (highest priority) to 19 (lowest priority). Only root can set
+The [nice](/glossary/) value ranges from -20 (highest priority) to 19 (lowest priority). Only root can set
 Negative nice values. Each unit of nice changes the process's weight and thus its share of CPU time.
 
 ```bash
@@ -506,8 +506,8 @@ only for well-understood, bounded workloads (audio processing, industrial contro
 ## cgroups
 
 Control groups (cgroups) are a kernel mechanism for grouping processes and applying resource limits,
-Accounting, and isolation to those groups. They are the foundation for container runtimes (Docker,
-Kubernetes, systemd).
+Accounting, and isolation to those groups. They are the foundation for [container](/glossary/) runtimes ([Docker](/glossary/),
+Kubernetes, [systemd](/glossary/)).
 
 ### cgroups v1 vs v2
 
@@ -516,7 +516,7 @@ Kubernetes, systemd).
 | Aspect      | cgroups v1                    | cgroups v2                         |
 | ----------- | ----------------------------- | ---------------------------------- |
 | Hierarchy   | Multiple (one per controller) | Single unified hierarchy           |
-| Mount point | `/sys/fs/cgroup/memory/`Etc.  | `/sys/fs/cgroup/`                  |
+| [Mount](/glossary/) point | `/sys/fs/cgroup/memory/`Etc.  | `/sys/fs/cgroup/`                  |
 | Controllers | Independent, per-subsystem    | Unified, coordinated               |
 | Delegation  | Complex                       | Simplified                         |
 | Default     | Legacy systems                | Modern distributions (since ~2020) |
@@ -565,7 +565,7 @@ cat /sys/fs/cgroup/mygroup/io.stat
 
 ### systemd and cgroups
 
-Systemd manages cgroups automatically. Each service gets its own cgroup, which means resource limits
+Systemd manages cgroups automatically. Each [service](/glossary/) gets its own cgroup, which means resource limits
 can be configured directly in the unit file:
 
 ```ini
@@ -631,7 +631,7 @@ systemd's override mechanism (`systemctl edit`).
 
 ## Zombie Processes
 
-A zombie process (state `Z`) has completed execution but its parent has not yet called `wait` to
+A [zombie process](/glossary/) (state `Z`) has completed execution but its parent has not yet called `wait` to
 Collect its exit status. The zombie retains its PID and minimal kernel data structures, preventing
 PID reuse.
 
@@ -646,7 +646,7 @@ ps aux | awk '$8 ~ /Z/' | wc -l
 
 ### Dealing with Zombies
 
-1. **Find the parent**: `ps -eo pid,ppid,stat,comm | grep Z`
+1. **[Find](/glossary/) the parent**: `ps -eo pid,ppid,stat,comm | grep Z`
 2. **Kill the parent**: `kill -TERM $PPID`. When the parent dies, its children are reparented to
    PID 1 (or a subreaper), which automatically reaps zombies.
 3. **Fix the parent**: If the parent is your application, add a `SIGCHLD` handler or call `waitpid`
@@ -831,9 +831,9 @@ Processes are like workers in a factory -- each has a task (program), a workspac
 ## Cross-References
 
 - [I/O Redirection](/03-process-management/io-redirection/) -- Processes communicate through file descriptors; redirection and pipes connect process I/O.
-- [Cron and Scheduling](/03-process-management/cron-and-scheduling/) -- Cron creates child processes at scheduled times; understanding process lifecycle helps with job control.
-- [Shell Basics](/01-cli-fundamentals/shell-basics/) -- The shell is a process that creates and manages child processes.
-- [File Permissions](/02-file-systems/file-permissions/) -- Process credentials determine which file permissions apply during execution.
+- [Cron and Scheduling](/03-process-management/cron-and-scheduling/) -- [Cron](/glossary/) creates child processes at scheduled times; understanding process lifecycle helps with job control.
+- [Shell Basics](/01-cli-fundamentals/shell-basics/) -- The [shell](/glossary/) is a process that creates and manages child processes.
+- [File Permissions](/02-file-systems/file-permissions/) -- Process credentials determine which [file permissions](/glossary/) apply during execution.
 :::
 
 ## Related in this track

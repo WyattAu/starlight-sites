@@ -43,7 +43,7 @@ reacting species. A synthon may or may not correspond to a real reagent.
 
 **Definition 4 (Synthetic Equivalent):** The actual reagent used to represent a synthon.
 
-**Example 1:** Disconnection of a secondary alcohol:
+**Example 1:** Disconnection of a secondary [alcohol](/glossary/):
 
 $$
 \text{R}–\text{CH(OH)}–\text{R}" \xRightarrow{\text{disconnect C–OH}} \text{RCHO} + \text{R}'\text{MgBr}
@@ -77,10 +77,10 @@ $\blacksquare$
 | -------- | ------------ | ------------------------------ |
 | R$^-$    | Nucleophile  | Grignard (RMgBr), organolithium |
 | R$^+$    | Electrophile | Alkyl halide (R–X)             |
-| $^-$ CH(OH)R | Nucleophile | Aldehyde (RCHO)               |
+| $^-$ CH(OH)R | Nucleophile | [Aldehyde](/glossary/) (RCHO)               |
 | $^+$ CHO  | Electrophile | Formyl cation equiv. (DMF, etc.) |
-| Ac$^-$   | Nucleophile  | Malonate ester, acetylide       |
-| Ac$^+$   | Electrophile | Acid chloride, acyl anhydride   |
+| Ac$^-$   | Nucleophile  | Malonate [ester](/glossary/), acetylide       |
+| Ac$^+$   | Electrophile | [Acid](/glossary/) chloride, acyl anhydride   |
 
 </div>
 
@@ -88,7 +88,7 @@ $\blacksquare$
 
 ### 2.1 Common Interconversions
 
-**Theorem 2 (FGI Map):** The major functional group interconversions:
+**Theorem 2 (FGI Map):** The major [functional group](/glossary/) interconversions:
 
 $$
 \text{Alkane} \xrightarrow{\text{X}_2/h\nu} \text{Alkyl halide} \xrightarrow{\text{NaOH}} \text{Alcohol} \xrightarrow{[\text{O}]} \text{Aldehyde} \xrightarrow{[\text{O}]} \text{Carboxylic acid}
@@ -133,12 +133,12 @@ $$
 | Transformation           | Reagent                    | Notes                    |
 | ------------------------ | -------------------------- | ------------------------ |
 | Primary alcohol → aldehyde | PCC, PDC, Swern            | Stops at aldehyde        |
-| Primary alcohol → acid    | Jones (CrO$_3$/H$_2$SO$_4$) | Full oxidation           |
-| Secondary alcohol → ketone | PCC, PDC, Jones           |                         |
-| Alkene → epoxide         | mCPBA                      | Stereospecific           |
+| Primary alcohol → acid    | Jones (CrO$_3$/H$_2$SO$_4$) | Full [oxidation](/glossary/)           |
+| Secondary alcohol → [ketone](/glossary/) | PCC, PDC, Jones           |                         |
+| [Alkene](/glossary/) → epoxide         | mCPBA                      | Stereospecific           |
 | Alkene → diol             | OsO$_4$/NMO or KMnO$_4$(cold) | cis-Diol               |
-| Alkyne → trans-alkene     | Na/NH$_3$(l)               | Birch-type reduction     |
-| Alkyne → cis-alkene       | H$_2$/Lindlar's catalyst   | Z-alkene                 |
+| [Alkyne](/glossary/) → trans-alkene     | Na/NH$_3$(l)               | Birch-type [reduction](/glossary/)     |
+| Alkyne → cis-alkene       | H$_2$/Lindlar's [catalyst](/glossary/)   | Z-alkene                 |
 
 </div>
 
@@ -166,7 +166,7 @@ its participation in a reaction, removable under conditions that do not affect o
 | TBDMS (TMS) ether   | TBDMSCl, imidazole  | TBAF or acid        |
 | THP ether           | DHP, acid           | Acid                |
 | Benzyl (Bn) ether   | BnBr, NaH           | H$_2$/Pd-C          |
-| MOM ether           | MOMCl, base         | Acid                |
+| MOM ether           | MOMCl, [base](/glossary/)         | Acid                |
 | Acetate             | Ac$_2$O, pyridine   | Base (K$_2$CO$_3$)  |
 
 </div>
@@ -227,7 +227,7 @@ $$
 | Aldehyde           | Secondary alcohol  |
 | Ketone             | Tertiary alcohol   |
 | Ester              | Tertiary alcohol   |
-| CO$_2$             | Carboxylic acid    |
+| CO$_2$             | [Carboxylic acid](/glossary/)    |
 
 </div>
 
@@ -373,7 +373,7 @@ For $n$ steps at 90% yield: linear gives $0.9^n$; convergent gives higher overal
 2. **Use symmetry:** If the TM is symmetric, disconnect at the symmetry plane.
 3. **Functional group interconversions** should be minimized and placed at the end.
 4. **Protect only when necessary.**
-5. **Consider atom economy** (minimize waste).
+5. **Consider [atom](/glossary/) economy** (minimize waste).
 
 ### 5.3 Example: Synthesis of 4-Methoxyacetophenone
 
@@ -419,14 +419,14 @@ $\blacksquare$
 
 ### 6.3 Chiral Catalysts
 
-**Definition 10 (Asymmetric Catalysis):** A chiral catalyst (often a transition metal complex with
+**Definition 10 (Asymmetric Catalysis):** A chiral catalyst (often a [transition metal](/glossary/) complex with
 chiral ligands) induces enantioselectivity in a reaction.
 
 **Key asymmetric catalysts:**
 
 <div class="table-wrap">
 
-| Catalyst / Ligand         | Reaction Type                |
+| Catalyst / [Ligand](/glossary/)         | Reaction Type                |
 | ------------------------ | ---------------------------- |
 | BINAP-Ru (Noyori)        | Asymmetric hydrogenation    |
 | Sharpless epoxidation     | Allylic alcohol epoxidation  |
@@ -462,7 +462,7 @@ Enzymes provide extremely high enantioselectivity under mild conditions:
    protecting groups.
 3. **Wrong oxidation state in FGIs.** NaBH$_4$ reduces aldehydes and ketones but not esters or acids;
    LiAlH$_4$ reduces all. **Fix:** Choose the correct reagent for the desired transformation.
-4. **Ignoring stereochemistry in Diels-Alder retrosynthesis.** The Diels-Alder is stereospecific:
+4. **Ignoring [stereochemistry](/glossary/) in Diels-Alder retrosynthesis.** The Diels-Alder is stereospecific:
    the stereochemistry of the product reflects the dienophile geometry. **Fix:** Draw the transition
    state and consider endo/exo selectivity.
 5. **Wrong base for enolate formation.** LDA forms the kinetic enolate; weaker bases (alkoxide)
@@ -494,7 +494,7 @@ Enzymes provide extremely high enantioselectivity under mild conditions:
 ### Example 1: Retrosynthetic Analysis of an Alcohol
 
 **Problem:** Propose a synthesis of 2-pentanol (CH3CH2CH2CH(OH)CH3) from starting materials of three or fewer carbons.
-**Solution:** Retrosynthesis: 2-pentanol -> Grignard addition to butanal: CH3CH2CH2CHO + CH3MgBr -> 2-pentanol. Butanal can be made from oxidation of 1-butanol or from a Wittig reaction. The Grignard reagent CH3MgBr is made from methyl bromide and Mg. Route: CH3CH2CH2CH2OH (oxidise with PCC) -> CH3CH2CH2CHO + CH3MgBr (dry ether) -> 2-pentanol. All starting materials are within 4 carbons; butanal can alternatively be prepared via hydroboration-oxidation of 1-butene.
+**[Solution](/glossary/):** Retrosynthesis: 2-pentanol -> Grignard addition to butanal: CH3CH2CH2CHO + CH3MgBr -> 2-pentanol. Butanal can be made from oxidation of 1-butanol or from a Wittig reaction. The Grignard reagent CH3MgBr is made from methyl bromide and Mg. Route: CH3CH2CH2CH2OH (oxidise with PCC) -> CH3CH2CH2CHO + CH3MgBr (dry ether) -> 2-pentanol. All starting materials are within 4 carbons; butanal can alternatively be prepared via hydroboration-oxidation of 1-butene.
 
 ### Example 2: Protecting Group Strategy
 

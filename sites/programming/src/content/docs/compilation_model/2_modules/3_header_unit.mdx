@@ -13,7 +13,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-Header units bridge the gap between the legacy `#include` system and modern C++ modules. Instead of every source file re-parsing the same header text, header units compile the header once into a binary module interface that can be imported like a native module. The Global Module Fragment provides a sandbox where `#include` directives can be used safely within module files without polluting the module's exported interface. This enables incremental adoption of modules without requiring the entire ecosystem to migrate simultaneously.
+Header units bridge the gap between the legacy `#include` system and modern C++ modules. Instead of every source file re-parsing the same header text, header units compile the header once into a binary module [interface](/glossary/) that can be imported like a native module. The Global Module Fragment provides a sandbox where `#include` directives can be used safely within module files without polluting the module's exported interface. This enables incremental adoption of modules without requiring the entire ecosystem to migrate simultaneously.
 
 The transition from a text-based inclusion model (`#include`) to a semantic module model (`import`) cannot happen instantaneously. The C++ ecosystem relies on millions of lines of headers (POSIX,
 Windows SDK, OpenSSL, Boost) that may never be converted to native modules.
@@ -43,7 +43,7 @@ Guarantees:
 ### Formal Basis
 
 The C++ Standard defines a header unit as a synthesized module unit whose module-name is the header
-File's textual representation [N4950 S15.2]. When the compiler encounters `import "foo.h";`. It
+File's textual representation [N4950 S15.2]. When the [compiler](/glossary/) encounters `import "foo.h";`. It
 Constructs a module unit conceptually equivalent to:
 
 ```cpp
@@ -149,20 +149,20 @@ Consider a header `platform.h` that defines `#define MAX_CONNECTIONS 100`. Two s
 
 **Scenario A -- `#include` in every TU:** Every TU that includes `platform.h` or any header that
 Transitively includes it acquires the `MAX_CONNECTIONS` macro. This macro can interfere with
-Unrelated code in any TU that happens to define a local variable named `MAX_CONNECTIONS`Causing
+Unrelated code in any TU that happens to define a local [variable](/glossary/) named `MAX_CONNECTIONS`Causing
 Silent redefinition.
 
 **Scenario B -- GMF in module `Network`:** The macro `MAX_CONNECTIONS` is visible inside
 `network.cppm` but is **not** propagated to any TU that writes `import Network;`. The standard
-Guarantees this because the `export module` declaration terminates the preprocessing scope of the
-GMF [N4950 S15.1 p5], and macros are not entities that participate in module export/import semantics
+Guarantees this because the `export module` declaration terminates the preprocessing [scope](/glossary/) of the
+GMF [N4950 S15.1 p5], and macros are not entities that participate in module export/import [semantics](/glossary/)
 (except in header units, discussed in Section 7).
 
 ## 3. Importing a Header Unit vs Including It
 
 ### Syntax
 
-Instead of `#include "header.h"`. The syntax is `import "header.h";` (or `import &lt;header&gt;;`).
+Instead of `#include "header.h"`. The [syntax](/glossary/) is `import "header.h";` (or `import &lt;header&gt;;`).
 
 ```cpp
 // src/main.cpp
@@ -181,13 +181,13 @@ int main() \{
 | Feature            | `#include "h"`             | `import "h"` (Header Unit)          |
 | :----------------- | :------------------------- | :---------------------------------- |
 | **Parsing**        | Textual copy-paste.        | Semantic load (BMI).                |
-| **Speed**          | Slow (re-parsed every TU). | Fast (parsed once per build graph). |
-| **Macros**         | Leaks everywhere.          | **Leaks**. (Unique exception).      |
+| **Speed**          | Slow (re-parsed every TU). | Fast (parsed once per build [graph](/glossary/)). |
+| **Macros**         | Leaks everywhere.          | **Leaks**. (Unique [exception](/glossary/)).      |
 | **ODR**            | Fragile.                   | Strict.                             |
 | **Include guards** | Required for safety        | Not needed (no textual inclusion).  |
 | **Preprocessing**  | Full preprocessing applied | Single precompile pass.             |
 | **Re-export**      | Not applicable             | Possible via `export import`        |
-| **Include order**  | Matters (textual)          | Matters (macro state dependent)     |
+| **Include order**  | Matters (textual)          | Matters (macro [state](/glossary/) dependent)     |
 
 </div>
 
@@ -237,7 +237,7 @@ With header units, the header is compiled **once** with a specific preprocessor 
 See the **same** definition (the one baked into the BMI). If a different TU needs a different
 Preprocessor configuration, it requires a different BMI, which the build system must track. This
 Makes ODR violations **detectable** at the build system level (mismatched BMIs) rather than
-Remaining latent until runtime.
+Remaining latent until [runtime](/glossary/).
 
 ## 4. Header Unit Naming and File System Layout
 
@@ -412,14 +412,14 @@ This means:
   the header.
 
 This asymmetry exists because many headers (especially configuration headers) are designed to
-Communicate exclusively through macros. Making them invisible would break the entire ecosystem.
+Communicate exclusively through macros. Making them invisible would [break](/glossary/) the entire ecosystem.
 
 ### Proof: Why Named Modules Cannot Export Macros
 
 Macros are not part of the C++ type system. They are preprocessing tokens [N4950 S6.10] that are
 Expanded before the compiler performs semantic analysis. The module system operates at the semantic
 Level -- it exports **declarations** (entities with names, types, and linkage). Macros have no type,
-No linkage, and no namespace qualification. Therefore, the module export mechanism [N4950 S15.5.2]
+No linkage, and no [namespace](/glossary/) qualification. Therefore, the module export mechanism [N4950 S15.5.2]
 Has no way to represent them.
 
 Header units are a special case because they are defined as a _synthesis_ of `#include` and module
@@ -560,7 +560,7 @@ Include guards and `#pragma once` are technically unnecessary for the header uni
 
 However, a header may be **both** `#include`D and `import`Ed across different TUs in the same
 Project. If the header lacks include guards and is `#include`D transitively by another header that
-is imported as a header unit, the preprocessor may process the text multiple times during BMI
+is imported as a header unit, the preprocessor may [process](/glossary/) the text multiple times during BMI
 Generation. Therefore, include guards remain a best practice even for headers intended to be used as
 Header units.
 

@@ -30,11 +30,11 @@ every $s_{-i}$.
 **Proposition 2.1.** A strictly dominated strategy is played with probability zero in every Nash
 equilibrium.
 
-**Proof.** Let $s_i^*$ be strictly dominated by $s_i'$ and suppose $\sigma$ is a Nash equilibrium
+**Proof.** Let $s_i^*$ be strictly dominated by $s_i'$ and suppose $\sigma$ is a [Nash equilibrium](/glossary/)
 in which $\sigma_i(s_i^*) > 0$. Consider the mixed strategy $\tilde{\sigma}_i$ that shifts all of
 $\sigma_i$'s mass on $s_i^*$ to $s_i'$, holding the rest fixed. Player $i$'s payoff changes by
 exactly $\sigma_i(s_i^*)\bigl[u_i(s_i', s_{-i}^{\sigma}) - u_i(s_i^*, s_{-i}^{\sigma})\bigr] > 0$
-for *every* realisation $s_{-i}^{\sigma}$ of the opponents' play (strict dominance holds
+for *every* realisation $s_{-i}^{\sigma}$ of the opponents' play ([strict dominance](/glossary/) holds
 statewise), hence in expectation; contradicting the equilibrium no-profitable-deviation
 condition. $\blacksquare$
 
@@ -62,7 +62,7 @@ solution of best responses *is* the definition of Nash equilibrium. $\blacksquar
 
 Pure equilibria can fail to exist (matching pennies). The fix: randomise.
 
-**Definition.** The **mixed extension** allows $\sigma_i \in \Delta(S_i)$ (probability
+**Definition.** The **[mixed extension](/glossary/)** allows $\sigma_i \in \Delta(S_i)$ (probability
 distributions), with payoffs $u_i(\sigma) = \sum_s \bigl(\prod_j \sigma_j(s_j)\bigr) u_i(s)$. Write
 $\sigma = (\sigma_i, \sigma_{-i})$.
 
@@ -81,7 +81,7 @@ fixed-point theorem:
    function ($u_i$ is a polynomial; multilinear; in the mixed strategies) over the compact set
    $\Delta(S_i)$; Weierstrass delivers the maximum.
 3. $BR_i(\sigma_{-i})$ is convex: $u_i(\cdot, \sigma_{-i})$ is *linear* in $\sigma_i$, so mixing
-   two best responses with any weights is again a best response (the expected payoff of a mixture
+   two best responses with any weights is again a [best response](/glossary/) (the expected payoff of a mixture
    of maximisers is the mixture of the maxima).
 4. $BR_i$ has a closed graph: take $\sigma_{-i}^k \to \sigma_{-i}$ and $s_i^k \in
    BR_i(\sigma_{-i}^k)$ with $s_i^k \to s_i$; for any $s_i'$, $u_i(s_i^k, \sigma_{-i}^k) \geq
@@ -95,7 +95,7 @@ $\blacksquare$
 The proof is worth memorising *structurally*, because almost every existence theorem in economics
 is this proof with different objects: a compact convex strategy space, a correspondence with
 nonempty convex values and closed graph, a fixed-point theorem. What changes across applications
-is which fixed-point theorem the hypotheses support; Kakutani for games and general equilibrium,
+is which fixed-point theorem the hypotheses support; Kakutani for games and [general equilibrium](/glossary/),
 Brouwer when the correspondence is a function, Tarski when it is monotone (supermodular games).
 
 ### 5. Finding Equilibria in Practice

@@ -448,7 +448,7 @@ the same conditions.
 
 **Solution:**
 
-The mechanism is SN2 (primary substrate). The rate-determining step involves breaking the C--X bond.
+The mechanism is SN2 (primary substrate). The [rate-determining step](/glossary/) involves breaking the C--X bond.
 The C--Cl bond dissociation enthalpy ($339\,\mathrm{kJ/mol}$) is significantly greater than the C--I
 Bond dissociation enthalpy ($238\,\mathrm{kJ/mol}$). The stronger C--Cl bond has a higher activation
 Energy for cleavage, giving a slower reaction rate.

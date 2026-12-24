@@ -154,7 +154,7 @@ Effective time management depends on understanding mark allocation and planning 
 
 Before writing, confirm:
 
-- [ ] I understand what the question is asking (command word: "explore," "analyse," "compare," "evaluate")
+- [ ] I understand what the question is asking ([command word](/glossary/): "explore," "analyse," "compare," "evaluate")
 - [ ] I have identified the key texts and contexts
 - [ ] I have a clear, arguable thesis (not a statement of fact)
 - [ ] I have selected 3-4 quotations for close analysis

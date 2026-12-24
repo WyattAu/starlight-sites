@@ -50,9 +50,9 @@ and introduces normalisation -- the concepts the rest of this track assumes.
 
 ## Why This Guide Exists
 
-Databases are the foundation of every application that persists data. Whether you are building a web application, an analytics pipeline, or an embedded system, understanding how databases work, and how to design them well, is a core engineering skill. Poor database design leads to slow queries, data corruption, and maintenance nightmares. Good database design leads to performance, reliability, and maintainability.
+Databases are the foundation of every application that persists data. Whether you are building a web application, an analytics pipeline, or an embedded system, understanding how databases work, and how to design them well, is a core engineering skill. Poor [database](/glossary/) design leads to slow queries, data corruption, and maintenance nightmares. Good database design leads to performance, reliability, and maintainability.
 
-This hub page maps every resource on this site. The learning path takes you from relational theory through SQL mastery, indexing and optimisation, transaction management, NoSQL alternatives, and design patterns. Each section includes practical examples, common pitfalls, and best practices.
+This hub page maps every resource on this site. The learning path takes you from relational theory through SQL mastery, indexing and optimisation, [transaction](/glossary/) management, NoSQL alternatives, and design patterns. Each section includes practical examples, common pitfalls, and best practices.
 
 ## Table of Contents
 
@@ -105,13 +105,13 @@ Relational theory is the mathematical foundation of SQL databases. Understanding
 **Normalisation** is the process of organising data to reduce redundancy and dependency. The normal forms form a hierarchy:
 
 - **1NF (First Normal Form)**: each column contains atomic values, and each row is unique
-- **2NF**: every non-key column depends on the entire primary key
-- **3NF**: no non-key column depends on another non-key column (transitive dependency)
-- **BCNF (Boyce-Codd Normal Form)**: every determinant is a candidate key
+- **2NF**: every non-key column depends on the entire [primary key](/glossary/)
+- **3NF**: no non-key column depends on another non-key column ([transitive dependency](/glossary/))
+- **BCNF (Boyce-Codd Normal Form)**: every determinant is a [candidate key](/glossary/)
 
 Understanding normal forms prevents update anomalies, situations where changing one piece of data requires changes in multiple places, or where deleting a row causes unintended data loss.
 
-**Keys** are fundamental to relational design. A primary key uniquely identifies each row. A foreign key references the primary key of another table, creating relationships between tables. A composite key uses multiple columns as the primary key.
+**Keys** are fundamental to relational design. A primary key uniquely identifies each row. A [foreign key](/glossary/) references the primary key of another table, creating relationships between tables. A [composite key](/glossary/) uses multiple columns as the primary key.
 
 **Functional dependencies** describe the relationships between attributes. If A functionally determines B (A → B), then each value of A is associated with exactly one value of B. Functional dependencies are the foundation of normalisation.
 
@@ -124,24 +124,24 @@ SQL (Structured Query Language) is the language used to interact with relational
 ### Topic Notes
 
 - SQL Fundamentals Overview, SQL syntax, queries, and operations
-- [SQL](/02-sql-fundamentals/sql/), SELECT, INSERT, UPDATE, DELETE, JOIN, and subqueries
+- [SQL](/02-sql-fundamentals/sql/), SELECT, INSERT, UPDATE, DELETE, [JOIN](/glossary/), and subqueries
 - [Advanced SQL](/02-sql-fundamentals/advanced-sql/), window functions, CTEs, pivoting, and recursive queries
 
 ### Key Concepts
 
-**JOINs** combine rows from multiple tables based on related columns. Understanding the difference between INNER JOIN, LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN is essential. Most queries use INNER JOIN (matching rows in both tables) or LEFT JOIN (all rows in the left table, matching rows in the right).
+**JOINs** combine rows from multiple tables based on related columns. Understanding the difference between [INNER JOIN](/glossary/), LEFT JOIN, RIGHT JOIN, and FULL OUTER JOIN is essential. Most queries use INNER JOIN (matching rows in both tables) or LEFT JOIN (all rows in the left table, matching rows in the right).
 
-**Window functions** perform calculations across a set of rows related to the current row. Unlike aggregate functions, window functions do not collapse rows. They are essential for ranking, running totals, moving averages, and lead/lag analysis.
+**Window functions** perform calculations across a set of rows related to the current row. Unlike [aggregate functions](/glossary/), window functions do not collapse rows. They are essential for ranking, running totals, moving averages, and lead/lag analysis.
 
 **Common Table Expressions (CTEs)** use the WITH clause to define temporary named result sets. They improve readability of complex queries and enable recursive queries for hierarchical data.
 
-**Subqueries** are queries nested inside other queries. They can appear in SELECT, FROM, WHERE, and HAVING clauses. Correlated subqueries reference the outer query and execute once per outer row, they are powerful but can be slow.
+**Subqueries** are queries nested inside other queries. They can appear in SELECT, FROM, WHERE, and [HAVING](/glossary/) clauses. Correlated subqueries reference the outer query and execute once per outer row, they are powerful but can be slow.
 
 ---
 
 ## Indexing and Optimisation
 
-Indexes are the single most important factor in database query performance. A well-designed index can make a query 100x faster. A missing index can make it unusable.
+Indexes are the single most important factor in database query performance. A well-designed [index](/glossary/) can make a query 100x faster. A missing index can make it unusable.
 
 ### Topic Notes
 
@@ -151,11 +151,11 @@ Indexes are the single most important factor in database query performance. A we
 
 ### Key Concepts
 
-**B-tree indexes** are the default index type in most databases. They maintain sorted data and support range queries, equality queries, and prefix queries efficiently. A B-tree index on a column allows the database to find rows by that column's value without scanning the entire table.
+**B-tree indexes** are the default index type in most databases. They maintain sorted data and support range queries, equality queries, and prefix queries efficiently. A [B-tree index](/glossary/) on a column allows the database to find rows by that column's value without scanning the entire table.
 
 **Covering indexes** include all columns needed by a query in the index itself. When a query can be answered entirely from the index, the database never reads the table rows, this is the fastest possible query execution.
 
-**Index selectivity** measures how many distinct values an index can distinguish. High selectivity (many distinct values) means the index eliminates most rows quickly. Low selectivity (few distinct values, like a boolean column) means the index is less useful.
+**[Index selectivity](/glossary/)** measures how many distinct values an index can distinguish. High selectivity (many distinct values) means the index eliminates most rows quickly. Low selectivity (few distinct values, like a boolean column) means the index is less useful.
 
 **EXPLAIN plans** show how the database executes a query. Learn to read EXPLAIN output, it reveals which indexes are used, how joins are performed, and where bottlenecks occur.
 
@@ -167,20 +167,20 @@ Transactions ensure that database operations are atomic, consistent, isolated, a
 
 ### Topic Notes
 
-- Transactions Overview, ACID properties and transaction management
+- Transactions Overview, [ACID properties](/glossary/) and transaction management
 - [Transactions](/04-transactions/transactions/), BEGIN, COMMIT, ROLLBACK, and savepoints
-- [Locking and Deadlocks](/04-transactions/locking-and-deadlocks/), lock types, deadlock detection, and avoidance strategies
+- [Locking and Deadlocks](/04-transactions/locking-and-deadlocks/), [lock](/glossary/) types, [deadlock](/glossary/) detection, and avoidance strategies
 
 ### Key Concepts
 
 **ACID properties** guarantee reliable transaction processing:
 
-- **Atomicity**: all operations in a transaction succeed, or none do
-- **Consistency**: a transaction brings the database from one valid state to another
-- **Isolation**: concurrent transactions do not interfere with each other
-- **Durability**: committed data survives system failures
+- **[Atomicity](/glossary/)**: all operations in a transaction succeed, or none do
+- **[Consistency](/glossary/)**: a transaction brings the database from one valid state to another
+- **[Isolation](/glossary/)**: concurrent transactions do not interfere with each other
+- **[Durability](/glossary/)**: committed data survives system failures
 
-**Isolation levels** trade correctness for performance. Read Uncommitted allows dirty reads but is fastest. Serializable provides full isolation but may reduce concurrency. Most applications use Read Committed or Repeatable Read.
+**[Isolation levels](/glossary/)** trade correctness for performance. [Read Uncommitted](/glossary/) allows dirty reads but is fastest. [Serializable](/glossary/) provides full isolation but may reduce concurrency. Most applications use [Read Committed](/glossary/) or [Repeatable Read](/glossary/).
 
 **Deadlocks** occur when two transactions wait for each other's locks. Database systems detect deadlocks and roll back one transaction. Prevent deadlocks by acquiring locks in a consistent order and keeping transactions short.
 
@@ -215,7 +215,7 @@ Good database design balances normalisation, performance, and application requir
 
 - Database Design Overview, design principles and methodology
 - [Data Modelling](/06-database-design/data-modeling/), conceptual, logical, and physical models
-- [Database Design](/06-database-design/database-design/), schema design, naming conventions, and best practices
+- [Database Design](/06-database-design/database-design/), [schema](/glossary/) design, naming conventions, and best practices
 - [Migrations](/06-database-design/migrations/), schema versioning, rollback strategies, and deployment
 
 ### Practice and Review
@@ -225,7 +225,7 @@ Good database design balances normalisation, performance, and application requir
 
 ### Key Concepts
 
-**Conceptual modelling** identifies entities, relationships, and constraints without worrying about implementation. Draw an entity-relationship diagram (ERD) before writing any SQL.
+**Conceptual modelling** identifies entities, relationships, and constraints without worrying about implementation. Draw an [entity-relationship diagram (ERD)](/glossary/) before writing any SQL.
 
 **Logical modelling** translates the conceptual model into a relational schema, tables, columns, primary keys, foreign keys, and constraints. This is where normalisation is applied.
 
@@ -242,7 +242,7 @@ Database knowledge builds in layers. Follow this progression.
 ### Stage 1: Foundations (Weeks 1–4)
 
 - Study relational theory, understand normalisation and functional dependencies
-- Learn SQL basics, SELECT, JOIN, GROUP BY, and subqueries
+- Learn SQL basics, SELECT, JOIN, [GROUP BY](/glossary/), and subqueries
 - Practise writing queries against a sample database
 
 ### Stage 2: Intermediate (Weeks 5–8)
@@ -259,8 +259,8 @@ Database knowledge builds in layers. Follow this progression.
 
 ### Stage 4: Expert (Weeks 13–16)
 
-- Study advanced topics, partitioning, replication, and sharding
-- Learn database administration, backup, recovery, and monitoring
+- Study advanced topics, partitioning, [replication](/glossary/), and [sharding](/glossary/)
+- Learn database administration, [backup](/glossary/), recovery, and monitoring
 - Build a complete database design for a real application
 
 ---
@@ -297,7 +297,7 @@ Not using foreign keys. Foreign keys enforce referential integrity at the databa
 
 ### How do I optimise a slow query?
 
-Start with EXPLAIN, identify which indexes are used and how joins are performed. Add indexes on columns used in WHERE, JOIN, and ORDER BY clauses. Rewrite queries to avoid unnecessary subqueries. Consider covering indexes for frequently-run queries.
+Start with EXPLAIN, identify which indexes are used and how joins are performed. Add indexes on columns used in WHERE, JOIN, and [ORDER BY](/glossary/) clauses. Rewrite queries to avoid unnecessary subqueries. Consider covering indexes for frequently-run queries.
 
 ### Should I learn database administration?
 

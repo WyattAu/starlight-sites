@@ -118,14 +118,14 @@ $\blacksquare$
 The uniqueness proof is worth understanding deeply. It works because the interval $[0, b)$ is
 *strictly smaller* than the spacing between consecutive multiples of $b$. If you widened the
 interval to $[0, b]$, two quotients could work. This is not pedantry; in $\mathbb{Z}[i]$ (Gaussian
-integers), the "remainder" is measured by a norm, and the norm function does not always decrease
+integers), the "remainder" is measured by a norm, and the norm [function](/glossary/) does not always decrease
 the way $\mathbb{Z}$'s does. When it does decrease, the ring has unique factorisation (like
 $\mathbb{Z}[i]$); when it doesn't, it doesn't (like $\mathbb{Z}[\sqrt{-5}]$). The division
 algorithm is not just a computational tool; it is the property that makes the entire edifice of
 arithmetic stand.
 
 > **Exercise 0.4.** Prove the division algorithm for $b < 0$ by reducing to the case $b > 0$.
-> What changes in the inequality $0 \leq r < |b|$?
+> What changes in the [inequality](/glossary/) $0 \leq r < |b|$?
 >
 > **Exercise 0.5.** Show that for any integer $a$, $a^2 - a$ is divisible by 3.
 > *Hint:* $a \equiv 0, 1, \text{ or } 2 \pmod 3$; but you can also prove it by factoring
@@ -167,7 +167,7 @@ But $0 \leq r < d$ contradicts the minimality of $d$ unless $r = 0$. So $d \mid 
 $d \mid b$.
 
 **Step 2: $d$ is the greatest common divisor.** If $c \mid a$ and $c \mid b$, then $c \mid d$
-(because $d = ax_0 + by_0$ is a linear combination). So $c \leq d$. $\blacksquare$
+(because $d = ax_0 + by_0$ is a [linear combination](/glossary/)). So $c \leq d$. $\blacksquare$
 
 **Why this proof matters.** Look at Step 1 again. The key move is that the *remainder* $r$ is
 itself an element of $S$; because $S$ is closed under subtraction of elements of the form $ax +
@@ -180,7 +180,7 @@ a gcd; it proves a structural theorem about the integers.
 > *Answer:* $\gcd = 6$; $12(-3) + 42(1) = 6$; all solutions are $x = -3 + 7t$, $y = 1 - 2t$.
 >
 > **Exercise 0.7.** Show that $\gcd(a, b) = \gcd(a, b - a) = \gcd(a, a + b)$.
-> *Why this matters:* this is the mathematical basis of the subtraction-based Euclidean algorithm
+> *Why this matters:* this is the mathematical [basis](/glossary/) of the subtraction-based Euclidean algorithm
 > that Euclid actually wrote down (Elements, Book VII, Propositions 1–2).
 
 **A consequence you'll need later.** $\gcd(a, b) = 1$ (coprimality) is equivalent to the
@@ -213,7 +213,7 @@ $$
 (a, b) \to (b, r_1) \to (r_1, r_2) \to (r_2, r_3) \to \cdots
 $$
 
-The remainders satisfy $r_1 > r_2 > r_3 > \cdots \geq 0$, so the sequence must terminate. When
+The remainders satisfy $r_1 > r_2 > r_3 > \cdots \geq 0$, so the [sequence](/glossary/) must terminate. When
 it terminates, the last non-zero remainder is $\gcd(a, b)$.
 
 **Worked example.** $\gcd(252, 198)$:
@@ -233,7 +233,7 @@ Answer: $\gcd(252, 198) = 18$.
 
 ### 0.6 The Extended Euclidean Algorithm
 
-Back-substitute through the table to express the gcd as a linear combination:
+Back-substitute through the table to express the gcd as a linear [combination](/glossary/):
 
 $$
 \begin{aligned}
@@ -250,7 +250,7 @@ This back-substitution is mechanical and tedious. The extended Euclidean algorit
 by maintaining the coefficients alongside the remainders; and this is what you actually
 implement when computing modular inverses for RSA decryption.
 
-**The connection to cryptography.** To find the decryption exponent $d$ in RSA, you compute the
+**The connection to cryptography.** To find the decryption [exponent](/glossary/) $d$ in RSA, you compute the
 inverse of $e$ modulo $\varphi(n)$; which is exactly the extended Euclidean algorithm applied to
 $(e, \varphi(n))$. The 2,300-year-old algorithm is running in every TLS handshake.
 

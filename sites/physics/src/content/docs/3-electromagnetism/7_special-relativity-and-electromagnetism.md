@@ -17,7 +17,7 @@ description: "The laws of electromagnetism are inherently relativistic. In fact,
 }
 </script>
 
-**History.** Einstein's 1905 paper is titled *On the Electrodynamics of Moving Bodies*, and special relativity was born from an asymmetry inside electromagnetism itself. His opening paragraph moves a magnet past a conductor and then a conductor past a magnet: the observed current is identical, yet the field theory of the day explained one case by an induced electric field and the other by a $\mathbf{v} \times \mathbf{B}$ force. Einstein demanded one explanation, and relativity is the demand granted. Minkowski completed the geometry in 1908, announcing that 'space by itself and time by itself are doomed to fade away': the four-dimensional form this section develops.
+**History.** Einstein's 1905 paper is titled *On the Electrodynamics of Moving Bodies*, and [special relativity](/glossary/) was born from an asymmetry inside electromagnetism itself. His opening paragraph moves a magnet past a conductor and then a conductor past a magnet: the observed current is identical, yet the field theory of the day explained one case by an induced [electric field](/glossary/) and the other by a $\mathbf{v} \times \mathbf{B}$ force. Einstein demanded one explanation, and relativity is the demand granted. Minkowski completed the geometry in 1908, announcing that 'space by itself and time by itself are doomed to fade away': the four-dimensional form this section develops.
 
 **Ponder (attempt the demand).** Run Einstein's opening case yourself: a magnet and a wire loop approach each other. In the magnet's frame the loop sees a changing $\mathbf{B}$ and Faraday induces the current; in the loop's frame the charges feel $\mathbf{v} \times \mathbf{B}$. Attempt to state precisely what is wrong, given that both frames predict the same current.
 
@@ -47,7 +47,7 @@ $$
 This interval is invariant under Lorentz transformations --- all inertial observers agree on its
 Value. We use the metric signature $\eta_{\mu\nu} = \mathrm{diag}(-1, +1, +1, +1)$.
 
-**Lorentz transformations.** For a boost with velocity $v$ along the $x$-axis, define $\beta = v/c$
+**Lorentz transformations.** For a boost with [velocity](/glossary/) $v$ along the $x$-axis, define $\beta = v/c$
 and $\gamma = 1/\sqrt{1-\beta^2}$:
 
 $$
@@ -70,7 +70,7 @@ Key four-vectors in electromagnetism:
 **Four-velocity:** $U^\mu = \frac{dx^\mu}{d\tau} = \gamma(c, v_x, v_y, v_z)$ where $\tau$ is proper
 time.
 
-**Four-momentum:** $p^\mu = mU^\mu = (E/c, p_x, p_y, p_z)$ With $E = \gamma mc^2$.
+**Four-[momentum](/glossary/):** $p^\mu = mU^\mu = (E/c, p_x, p_y, p_z)$ With $E = \gamma mc^2$.
 
 **Four-current density:**
 
@@ -147,13 +147,13 @@ K^\mu = \frac{dp^\mu}{d\tau} = qF^{\mu\nu}U_\nu
 $$
 
 The spatial components reduce to $\mathbf{F} = q(\mathbf{E} + \mathbf{v} \times \mathbf{B})$ And the
-time component gives the power equation $dE/dt = q\mathbf{E} \cdot \mathbf{v}$.
+time component gives the [power](/glossary/) equation $dE/dt = q\mathbf{E} \cdot \mathbf{v}$.
 
 ### 7.4 Invariance of Maxwell's Equations
 
 All four Maxwell equations are contained in two covariant equations:
 
-**Inhomogeneous equations** (Gauss's law + Ampere-Maxwell law):
+**Inhomogeneous equations** ([Gauss's law](/glossary/) + Ampere-Maxwell law):
 
 $$
 \boxed{\partial_\mu F^{\mu\nu} = \mu_0 J^\nu}
@@ -217,7 +217,7 @@ These invariants classify electromagnetic fields:
 - If $E^2 \gt c^2 B^2$ in some frame, there exists a frame where $\mathbf{B} = \mathbf{0}$ (purely
   electric).
 - If $c^2 B^2 \gt E^2$ There exists a frame where $\mathbf{E} = \mathbf{0}$ (purely magnetic).
-- If $\mathbf{E} \cdot \mathbf{B} = 0$ and $E = cB$ The field is a null field (electromagnetic wave).
+- If $\mathbf{E} \cdot \mathbf{B} = 0$ and $E = cB$ The field is a null field ([electromagnetic wave](/glossary/)).
 
 ## Intuition
 

@@ -990,7 +990,7 @@ Behavior, but ideal for DTOs, value objects, method return types, and keys in co
 ### Sealed Classes
 
 Sealed classes (Java 17+) restrict which classes can extend or implement them, providing exhaustive
-Pattern matching:
+[Pattern matching](/glossary/):
 
 ```java
 public sealed interface Shape
@@ -1303,7 +1303,7 @@ configuration. The most important categories of flags are:
 Setting `-Xms` equal to `-Xmx` eliminates the overhead of heap resizing at runtime. The JVM will
 Never need to expand or contract the heap, which reduces GC pauses caused by allocation failures.
 
-**Garbage collection:**
+**[Garbage collection](/glossary/):**
 
 ```bash
 # G1GC (default in Java 9+, good general-purpose collector)
@@ -1337,7 +1337,7 @@ Unacceptable.
 
 ### JIT Compiler
 
-The JVM's Just-In-Time compiler translates frequently executed bytecode into native machine code.
+The JVM's Just-In-Time compiler translates frequently executed [bytecode](/glossary/) into native machine code.
 The two JIT compilers are C1 (client compiler, optimized for fast startup and low footprint) and C2
 (server compiler, optimized for peak throughput).
 

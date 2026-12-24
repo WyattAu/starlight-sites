@@ -20,7 +20,7 @@ description: "This document covers the IB History prescribed subject on Rights a
 
 ## Rights and Protest
 
-This document covers the IB History prescribed subject on Rights and Protest for Paper 2. It
+This document covers the IB [History](/glossary/) prescribed subject on Rights and Protest for Paper 2. It
 examines Two major case studies -- the civil rights movement in the United States (1954--1965) and
 apartheid South Africa -- alongside a brief comparative overview of Indigenous rights movements.
 Each case study is Analysed through the prescribed content areas: origins, methods of struggle, role
@@ -165,7 +165,7 @@ student Nonviolent Coordinating Committee (SNCC) in April 1960.
 
 #### Freedom Rides (1961)
 
-Organised by CORE and SNCC to test enforcement of Boynton v. Virginia (1960), which outlawed
+Organised by [CORE](/glossary/) and SNCC to test enforcement of Boynton v. Virginia (1960), which outlawed
 Segregation in interstate bus facilities. Riders were met with extreme violence in Alabama -- buses
 were firebombed, riders beaten. The Kennedy administration intervened, sending federal marshals. The
 interstate Commerce Commission issued regulations prohibiting segregation in interstate travel.
@@ -179,7 +179,7 @@ Children, broadcast on national television. Birmingham's business leaders agreed
 Facilities and hire African American workers.
 
 During the campaign, King wrote **"Letter from Birmingham Jail"** (16 April 1963), a foundational
-Text of the philosophy of nonviolent resistance responding to white clergy who criticised the
+Text of the [philosophy](/glossary/) of nonviolent resistance responding to white clergy who criticised the
 campaign as untimely.
 
 #### March on Washington (28 August 1963)

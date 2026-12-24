@@ -17,7 +17,7 @@ description: "The accounting equation stated as an invariant, double entry prove
 
 ### 1. The Invariant
 
-**Definition.** The **accounting equation** is
+**Definition.** The **[accounting equation](/glossary/)** is
 
 $$
 \text{Assets} = \text{Liabilities} + \text{Equity}.
@@ -25,7 +25,7 @@ $$
 
 It is not a formula to compute; it is a statement that must remain true after every recorded
 event. Assets are what the entity controls of value; liabilities are outsiders' claims on it;
-equity is the owners' residual claim; what remains for them after every outsider is paid. The
+[equity](/glossary/) is the owners' residual claim; what remains for them after every outsider is paid. The
 equation says the two ways of listing what the entity is worth (the things themselves; the claims
 against them) agree. That agreement is the invariant the whole subject preserves.
 
@@ -66,7 +66,7 @@ derivation.
 
 ### 4. The Trial Balance: The Invariant's Check
 
-**Definition.** The **trial balance** lists every account's balance with total debits and total
+**Definition.** The **[trial balance](/glossary/)** lists every account's balance with total debits and total
 credits.
 
 **Theorem 4.1.** If every entry had equal debits and credits, the trial balance's two totals are
@@ -107,10 +107,10 @@ Every line balances because every entry was double-entry; Theorem 2.1 executing 
 
 ### 6. What This Page Sets Up
 
-Revenue and expense accounts are temporary equity sub-accounts: they accumulate the period's
+Revenue and expense accounts are temporary equity sub-accounts: they accumulate the [period](/glossary/)'s
 changes to equity, then are closed into it. That is why Case 2 covers "revenue earned on credit": the credit to revenue is a credit to a future piece of equity. The
 [accounting cycle](/2-the-accounting-cycle/) runs this machinery across a full period, adding the
-accrual principle's adjustments; the equation remains the invariant throughout.
+[accrual principle](/glossary/)'s adjustments; the equation remains the invariant throughout.
 
 ### Self-test
 

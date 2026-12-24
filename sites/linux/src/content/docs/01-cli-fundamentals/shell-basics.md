@@ -17,8 +17,8 @@ description: "A shell is both an and a . When you open a terminal emulator, it s
 
 ## Shell Invocation
 
-A shell is both an **interactive command interpreter** and a **scripting language interpreter**.
-When you open a terminal emulator, it spawns a shell process, `bash`, `zsh` or `dash`. When you run a
+A [shell](/glossary/) is both an **interactive command interpreter** and a **scripting language interpreter**.
+When you open a [terminal](/glossary/) emulator, it spawns a shell [process](/glossary/), `bash`, `zsh` or `dash`. When you run a
 script with `./script.sh`. The shebang line determines which interpreter processes The file.
 
 ### Interactive vs Non-Interactive
@@ -36,7 +36,7 @@ script with `./script.sh`. The shebang line determines which interpreter process
 
 </div>
 
-The shell"s startup sequence differs depending on whether it is a **login shell** or a **non-login
+The shell"s startup sequence differs depending on whether it is a **[login shell](/glossary/)** or a **non-login
 Shell**:
 
 - **Login shell**: Sourced on first login (SSH, `su -`, `login`). Reads `/etc/profile`. Then
@@ -61,7 +61,7 @@ flowchart TD
 ```
 
 :::note
-Interactive shells load the same configuration. However, scripts executed by cron or systemd do not
+Interactive shells load the same configuration. However, scripts executed by [cron](/glossary/) or [systemd](/glossary/) do not
 Source `~/.bashrc`this is a frequent source of bugs.
 
 ### POSIX Shell vs Bash
@@ -112,7 +112,7 @@ The shell performs the following steps before executing a command:
 9. **Pathname expansion (globbing)**: Expand `*`, `?`, `[...]` patterns.
 10. **Quote removal**: Remove quoting characters that are not part of expansions.
 11. **Redirection**: Set up I/O redirections.
-12. **Command execution**: Execute the command using the resolved path.
+12. **Command execution**: Execute the command using the resolved [path](/glossary/).
 :::
 
 :::caution
@@ -257,7 +257,7 @@ exec 3>&- 4>&-
 ## Globbing Patterns
 
 The shell expands glob patterns into matching filenames before passing them to the command. This is
-Fundamentally different from regex, globbing operates on filenames in the filesystem, not on
+Fundamentally different from regex, globbing operates on filenames in the [filesystem](/glossary/), not on
 Arbitrary text.
 
 <div class="table-wrap">
@@ -357,8 +357,8 @@ command &
 
 ### Process Groups and Sessions
 
-Every job is a **process group** with a unique PGID. The terminal assigns one process group as the
-**foreground process group**, only this group receives terminal input (stdin) and signals (SIGINT,
+Every job is a **process [group](/glossary/)** with a unique PGID. The terminal assigns one process group as the
+**[foreground process](/glossary/) group**, only this group receives terminal input (stdin) and [signals](/glossary/) (SIGINT,
 SIGQUIT, SIGTSTP).
 
 ```bash
@@ -396,7 +396,7 @@ nohup ./build.sh &
 disown -h %1  # prevents SIGHUP on shell exit
 ```
 
-The difference: `nohup` modifies the signal handling of the child process itself, while `disown`
+The difference: `nohup` modifies the signal handling of the [child process](/glossary/) itself, while `disown`
 tells the shell not to send `SIGHUP` when it exits. If the shell crashes (SIGKILL),
 `nohup`-protected processes survive, but `disown`-ed processes may still receive `SIGHUP` depending
 on the terminal driver behavior.

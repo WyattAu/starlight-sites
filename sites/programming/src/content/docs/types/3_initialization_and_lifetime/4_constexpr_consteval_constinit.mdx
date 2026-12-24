@@ -12,11 +12,11 @@ categories:
 import { Tabs, TabItem } from '@astrojs/starlight/components';
 
 Compile-time computation is one of C++'s most distinctive capabilities. Unlike C macros or Java
-`static final`C++ constant expressions are type-checked, support full language features (loops,
-Conditionals, recursion), and can operate on user-defined types. The evolution from C++11
+`static final`C++ [constant](/glossary/) expressions are type-checked, support full language features (loops,
+Conditionals, [recursion](/glossary/)), and can operate on user-defined types. The evolution from C++11
 `constexpr` through C++20 `consteval` and `constinit` gives programmers fine-grained control over
 Exactly when an expression is evaluated. For systems programmers, this means moving error detection
-from runtime to compile time -- a zero-cost correctness guarantee.
+from [runtime](/glossary/) to compile time -- a zero-cost correctness guarantee.
 
 ## The Keyword Taxonomy
 
@@ -26,14 +26,14 @@ from runtime to compile time -- a zero-cost correctness guarantee.
 | :---------- | :------------------ | :----------------------- | :----------------------- | :--------------- |
 | `const`     | Any                 | Runtime or compile-time  | Either                   | No (after init)  |
 | `constexpr` | Any                 | **Must be** compile-time | **Must be** compile-time | No (after init)  |
-| `consteval` | N/A (function only) | N/A                      | **Must be** compile-time | N/A              |
-| `constinit` | Static/Thread       | **Must be** compile-time | Runtime value OK         | Yes (after init) |
+| `consteval` | N/A ([function](/glossary/) only) | N/A                      | **Must be** compile-time | N/A              |
+| `constinit` | Static/[Thread](/glossary/)       | **Must be** compile-time | Runtime value OK         | Yes (after init) |
 
 </div>
 
 ## `const`: Immutability, Not Compile-Time
 
-`const` promises that a variable will not be modified after initialization. It does **not**
+`const` promises that a [variable](/glossary/) will not be modified after initialization. It does **not**
 Guarantee compile-time evaluation.
 
 ```cpp
@@ -46,7 +46,7 @@ void example(int n) \{
 
 ### `const` at Namespace Scope
 
-A `const` variable at namespace scope has internal linkage by default (unlike `constexpr`):
+A `const` variable at [namespace](/glossary/) [scope](/glossary/) has internal linkage by default (unlike `constexpr`):
 
 ```cpp
 const int kMaxSize = 1024;    // internal linkage
@@ -115,7 +115,7 @@ Expressions and recursion).
 
 #### C++14: Relaxed `constexpr` Functions
 
-C++14 removed the single-return restriction. `constexpr` functions can now contain:
+C++14 removed the single-[return](/glossary/) restriction. `constexpr` functions can now contain:
 
 - Local variables
 - Loops (`for, while, do-while`)
@@ -155,7 +155,7 @@ int c = square(n);               // ERROR: n is not a constant expression
 
 ### `constexpr` Class Types
 
-A class can be used in constant expressions if it has a `constexpr` constructor:
+A [class](/glossary/) can be used in constant expressions if it has a `constexpr` constructor:
 
 ```cpp
 struct Point \{
@@ -303,7 +303,7 @@ g_logger.set_level(3);        // runtime modification is fine
 | Scenario                                                      | Use                                   |
 | :------------------------------------------------------------ | :------------------------------------ |
 | True constant (never changes)                                 | `constexpr`                           |
-| Global state initialized at compile time, modified at runtime | `constinit`                           |
+| Global [state](/glossary/) initialized at compile time, modified at runtime | `constinit`                           |
 | Avoid static initialization order fiasco                      | `constinit` + `constexpr` constructor |
 | Performance-critical startup (avoid dynamic init)             | `constinit`                           |
 
@@ -351,7 +351,7 @@ void print_all(const Args&... args) \{
 
 ## `static_assert`: Compile-Time Assertions
 
-`static_assert` verifies a condition at compile time. C++17 added an optional message parameter:
+`static_assert` verifies a condition at compile time. C++17 added an optional message [parameter](/glossary/):
 
 ```cpp
 static_assert(sizeof(void*) >= 4, "This platform must be at least 32-bit");
@@ -394,7 +394,7 @@ constexpr int ALIGNMENT = [] \{
 \}();
 ```
 
-The lambda syntax (C++17 constexpr lambdas) enables inline computation without polluting the
+The lambda [syntax](/glossary/) (C++17 constexpr lambdas) enables inline computation without polluting the
 Namespace with helper functions.
 
 ### `constexpr` Lambda (C++17)
@@ -448,7 +448,7 @@ constexpr int overflow() \{
 \}
 ```
 
-The compiler must detect UB in `constexpr` evaluation and emit a diagnostic.
+The [compiler](/glossary/) must detect UB in `constexpr` evaluation and emit a diagnostic.
 
 ## Complete Example: Compile-Time CRC32
 
@@ -553,7 +553,7 @@ struct S2 \{
 - **Module 9.3 (Aggregate Initialization)**: `constexpr` aggregates and compile-time struct
   construction
 - **Module 10 (Ownership and RAII)**: RAII and constexpr destructors
-- **Module 13 (Error Handling)**: `static_assert` as a compile-time error mechanism
+- **Module 13 (Error Handling)**: `static_assert` as a [compile-time error](/glossary/) mechanism
 
 ## Summary
 

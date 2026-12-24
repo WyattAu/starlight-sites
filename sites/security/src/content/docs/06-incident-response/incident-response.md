@@ -17,7 +17,7 @@ description: "NIST SP 800-61 Rev. 2 defines the incident response lifecycle as f
 
 ## The Incident Response Lifecycle
 
-NIST SP 800-61 Rev. 2 defines the incident response lifecycle as four phases: Preparation, Detection
+NIST SP 800-61 Rev. 2 defines the [incident response](/glossary/) lifecycle as four phases: Preparation, Detection
 and Analysis, Containment Eradication and Recovery, and Post-Incident Activity.
 
 ```mermaid
@@ -65,7 +65,7 @@ Incidents. It should be a living document that is reviewed and updated at least 
 | Evidence handling          | Chain of custody, forensic imaging, log preservation      |
 | Tool inventory             | What tools are available and how to use them              |
 | Contact lists              | IR team, management, legal, law enforcement, regulators   |
-| Legal and regulatory       | Data breach notification requirements, retention policies |
+| Legal and regulatory       | [Data breach](/glossary/) notification requirements, retention policies |
 
 </div>
 
@@ -79,8 +79,8 @@ Incidents. It should be a living document that is reviewed and updated at least 
 | Technical Lead     | Directs investigation, containment, and eradication  |
 | Forensic Analyst   | Evidence collection, preservation, and analysis      |
 | Communications     | Internal and external messaging, media relations     |
-| Legal Counsel      | Regulatory compliance, law enforcement liaison       |
-| Management Liaison | Executive communication, resource authorization      |
+| Legal Counsel      | Regulatory [compliance](/glossary/), law enforcement liaison       |
+| Management Liaison | Executive communication, resource [authorization](/glossary/)      |
 | IT Operations      | Infrastructure support, isolation, recovery          |
 
 </div>
@@ -97,13 +97,13 @@ Pressure and ensure consistent, repeatable responses.
 
 | Incident Type         | Key Playbook Actions                                                                                |
 | --------------------- | --------------------------------------------------------------------------------------------------- |
-| Ransomware            | Isolate affected systems, identify ransomware variant, assess data exposure, do not pay immediately |
+| [Ransomware](/glossary/)            | Isolate affected systems, identify ransomware variant, assess data exposure, do not pay immediately |
 | Data breach           | Identify scope, preserve evidence, notify affected parties, assess regulatory requirements          |
 | Credential compromise | Force password reset, revoke sessions, check for lateral movement                                   |
 | DDoS                  | Activate scrubbing, increase capacity, identify attack vector                                       |
-| Malware               | Isolate infected host, identify malware family, scan for propagation                                |
+| [Malware](/glossary/)               | Isolate infected host, identify malware family, scan for propagation                                |
 | Insider threat        | Preserve evidence (legal hold), revoke access, coordinate with HR/legal                             |
-| Supply chain attack   | Identify affected software, assess blast radius, patch/revert, verify integrity                     |
+| [Supply chain attack](/glossary/)   | Identify affected software, assess blast radius, patch/revert, verify integrity                     |
 
 </div>
 
@@ -118,7 +118,7 @@ Pressure and ensure consistent, repeatable responses.
 | Forensic imaging    | FTK Imager, dd, dc3dd, ewf                     |
 | Memory forensics    | Volatility, Rekall                             |
 | Log aggregation     | Fluentd, Logstash, Vector                      |
-| Threat intelligence | MITRE ATT&CK, VirusTotal, Shodan, CIRCL        |
+| [Threat intelligence](/glossary/) | MITRE ATT&CK, VirusTotal, Shodan, CIRCL        |
 | Communication       | Slack (dedicated channel), PagerDuty, Opsgenie |
 | Ticketing           | Jira, ServiceNow, RT                           |
 | Documentation       | Confluence, shared drive (access-controlled)   |
@@ -148,7 +148,7 @@ of a real incident.
 | T+0      | User reports files are encrypted and a ransom note is displayed       |
 | T+15min  | Second user reports the same. IT discovers network share is encrypted |
 | T+30min  | EDR alerts on lateral movement attempts from the first host           |
-| T+60min  | Legal asks: "Do we know what data was accessed before encryption?"    |
+| T+60min  | Legal asks: "Do we know what data was accessed before [encryption](/glossary/)?"    |
 | T+90min  | Media inquiry received. Board asks for status update                  |
 | T+120min | Threat intel: ransomware variant has known data exfiltration          |
 | T+180min | Executive demands: "Can we restore from backups?"                     |
@@ -166,9 +166,9 @@ of a real incident.
 | SIEM alerts         | Correlated events across sources                   | Requires tuning, high false positive rate |
 | EDR/XDR             | Endpoint behavior, process execution, file changes | Agent must be running and healthy         |
 | Network IDS/IPS     | Suspicious network traffic, known signatures       | Cannot inspect encrypted traffic          |
-| Log analysis        | Application errors, authentication failures        | Requires logging to be enabled            |
-| User reports        | Phishing, suspicious emails, slow systems          | Inconsistent, delayed                     |
-| Threat intelligence | Known IOCs, vulnerability announcements            | Reactive, not proactive                   |
+| [Log analysis](/glossary/)        | Application errors, [authentication](/glossary/) failures        | Requires logging to be enabled            |
+| User reports        | [Phishing](/glossary/), suspicious emails, slow systems          | Inconsistent, delayed                     |
+| Threat intelligence | Known IOCs, [vulnerability](/glossary/) announcements            | Reactive, not proactive                   |
 | File integrity      | Unauthorized changes to critical files             | Requires baseline                         |
 | Cloud audit logs    | Unusual API calls, privilege escalation            | Volume can be overwhelming                |
 
@@ -214,9 +214,9 @@ graph TD
 
 | IOC Type         | Example                                                      | Detection Method          |
 | ---------------- | ------------------------------------------------------------ | ------------------------- |
-| IP address       | `198.51.100.42` (known C2 server)                            | Firewall logs, IDS alerts |
+| IP address       | `198.51.100.42` (known C2 server)                            | [Firewall](/glossary/) logs, IDS alerts |
 | Domain           | `evil-update.example.com`                                    | DNS logs, proxy logs      |
-| File hash        | SHA-256: `abc123...` (known malware)                         | EDR, AV scans             |
+| File [hash](/glossary/)        | SHA-256: `abc123...` (known malware)                         | EDR, AV scans             |
 | URL              | `https://evil.com/payload.exe`                               | Proxy logs, URL filtering |
 | Email subject    | "Urgent: Verify your account"                                | Email gateway logs        |
 | Registry key     | `HKLM\Software\Microsoft\Windows\CurrentVersion\Run\malware` | EDR, system logs          |
@@ -464,7 +464,7 @@ Eradicated.
 
 ### Recovery Steps
 
-1. **Restore from clean backups**: Use backups from before the compromise. Verify backup integrity
+1. **Restore from clean backups**: Use backups from before the compromise. Verify [backup](/glossary/) integrity
    before restoration.
 2. **Rebuild from scratch**: If the extent of compromise is unclear, rebuild systems from known-good
    images.
@@ -664,7 +664,7 @@ mactime -b /tmp/body.txt > /tmp/timeline.csv
 | Containment   | Force password reset, revoke all sessions                                 |
 | Assessment    | Check for MFA bypass, password reuse, credential stuffing                 |
 | Investigation | Determine how credentials were obtained (phishing, breach, reuse)         |
-| Recovery      | Implement password policy changes, enable MFA, check for lateral movement |
+| Recovery      | Implement [password policy](/glossary/) changes, enable MFA, check for lateral movement |
 
 </div>
 
@@ -858,7 +858,7 @@ Handled according to forensic standards:
 | 2 - Managed    | Basic IR plan exists                             | Documented but untested, basic tools               |
 | 3 - Defined    | IR plan tested and maintained                    | Regular tabletop exercises, defined roles          |
 | 4 - Quantified | Metrics-driven improvement                       | MTTD/MTTR tracked, automated detection             |
-| 5 - Optimized  | Continuous improvement, proactive threat hunting | Threat intelligence integrated, red team exercises |
+| 5 - Optimized  | Continuous improvement, proactive threat hunting | Threat intelligence integrated, [red team](/glossary/) exercises |
 
 </div>
 
@@ -897,7 +897,7 @@ graph TD
 
 While tabletop exercises test the decision-making process, red team exercises test the technical
 Detection and response capabilities. A red team simulates a real adversary attempting to breach the
-Organization, while the blue team (defenders) attempts to detect and stop them.
+Organization, while the [blue team](/glossary/) (defenders) attempts to detect and stop them.
 
 <div class="table-wrap">
 
@@ -905,8 +905,8 @@ Organization, while the blue team (defenders) attempts to detect and stop them.
 | ------------------------ | ------------------------ | --------- | ------------- |
 | Tabletop                 | Discussion-based         | 2-4 hours | Quarterly     |
 | Red team / Blue team     | Technical simulation     | 1-4 weeks | Annually      |
-| Purple team              | Collaborative (red+blue) | 1-2 weeks | Semi-annually |
-| Vulnerability assessment | Targeted scanning        | 1-5 days  | Monthly       |
+| [Purple team](/glossary/)              | Collaborative (red+blue) | 1-2 weeks | Semi-annually |
+| [Vulnerability assessment](/glossary/) | Targeted scanning        | 1-5 days  | Monthly       |
 | Penetration test         | Scoped exploitation      | 1-3 weeks | Annually      |
 
 </div>
@@ -952,7 +952,7 @@ For more information: [contact details, FAQ link]
 800-86 (Guide to Integrating Forensic Techniques into Incident Response), NIST SP 800-83 (Guide to
 Malware Incident Prevention and Handling), RFC 3227 (Guidelines for Evidence Collection and
 Archiving), MITRE ATT&CK Framework, ISO/IEC 27035 (Information Security Incident Management), NIST
-Cybersecurity Framework (CSF), SANS Incident Handler's Handbook.
+[Cybersecurity](/glossary/) Framework (CSF), SANS Incident Handler's Handbook.
 
 ## Summary
 

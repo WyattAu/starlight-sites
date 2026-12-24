@@ -12,14 +12,14 @@ categories:
 
 ## Overview
 
-Right-of-way rules determine who goes first at intersections, crosswalks, and
+[Right-of-way](/glossary/) rules determine who goes first at intersections, crosswalks, and
 other traffic conflict points. Understanding these rules is critical for
 preventing accidents and passing the driving test. The rules vary by situation
 but follow consistent principles.
 
 ## Four-Way Stops
 
-At a four-way stop, the first vehicle to arrive has the right of way. If two
+At a [four-way stop](/glossary/), the first vehicle to arrive has the right of way. If two
 vehicles arrive simultaneously, the vehicle on the right goes first. If two
 vehicles arrive at the same time from opposite directions and one is turning
 left, the vehicle going straight has the right of way.
@@ -34,7 +34,7 @@ left, the vehicle going straight has the right of way.
 ## Roundabouts
 
 Roundabouts are circular intersections where traffic flows counter-clockwise.
-Drivers entering the roundabout must yield to traffic already in the circle.
+Drivers entering the [roundabout](/glossary/) must yield to traffic already in the circle.
 
 ### Entering a Roundabout
 
@@ -65,7 +65,7 @@ way to emergency vehicles.
 ### What to Do
 
 1. Pull over to the right edge of the road
-2. Stop and remain stopped until the emergency vehicle passes
+2. Stop and remain stopped until the [emergency vehicle](/glossary/) passes
 3. Do not block intersections
 4. Do not follow an emergency vehicle closer than 500 feet
 

@@ -5,7 +5,7 @@ description: "This section covers data analysis concepts, definitions, and appli
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. Work through Data Analysis alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+This section covers computational thinking, data structures, algorithms, and systems. Work through Data [Analysis](/glossary/) alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
 # Data Analysis
 
@@ -18,7 +18,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

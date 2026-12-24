@@ -20,11 +20,11 @@ categories:
 
 ## Why Indexes Matter
 
-Without an index, finding a specific row in a table of $N$ rows requires a full sequential scan,
-Which is $O(N)$. A B-tree index reduces this to $O(\log N)$ -- for a table of one billion rows, that
+Without an [index](/glossary/), finding a specific row in a table of $N$ rows requires a full sequential scan,
+Which is $O(N)$. A [B-tree index](/glossary/) reduces this to $O(\log N)$ -- for a table of one billion rows, that
 is the difference between examining one billion rows and approximately 30.
 
-Indexes are the single most impactful performance tool available to a database user. The query
+Indexes are the single most impactful performance tool available to a [database](/glossary/) user. The query
 Planner cannot use an index that does not exist, and adding the wrong index wastes storage and slows
 down writes. Understanding how indexes work internally is the difference between a query that runs
 in milliseconds and one that takes minutes.
@@ -136,7 +136,7 @@ Lookup for exact equality checks.
 ### Limitations
 
 - No range scans
-- No ORDER BY
+- No [ORDER BY](/glossary/)
 - No partial matches or LIKE
 - No partial indexes
 - In PostgreSQL prior to 10, hash indexes were not WAL-logged (not crash-safe)
@@ -148,7 +148,7 @@ CREATE INDEX idx_users_email_hash ON users USING hash (email);
 
 ## Covering Indexes
 
-A covering index (also called an index-only scan) contains all the columns needed by a query, so the
+A [covering index](/glossary/) (also called an index-only scan) contains all the columns needed by a query, so the
 Database never needs to access the table itself (the "heap" in PostgreSQL terminology).
 
 ```sql
@@ -167,13 +167,13 @@ The benefits are significant:
 
 In PostgreSQL, an index-only scan requires that the visibility map indicates all pages are
 all-visible. If any referenced page has dirty visibility information, the database falls back to a
-Regular index scan that checks the heap. This is why `VACUUM` matters for index-only scan
+Regular [index scan](/glossary/) that checks the heap. This is why `VACUUM` matters for index-only scan
 Performance.
 
 ## Composite Indexes
 
 A composite (multi-column) index is an index on two or more columns. The order of columns in a
-Composite index matters critically.
+[Composite index](/glossary/) matters critically.
 
 ### The Leftmost Prefix Rule
 
@@ -222,7 +222,7 @@ CREATE INDEX idx_emp_hire_dept ON employees (hire_date, department_id);
 
 ## Partial Indexes
 
-A partial index is an index built on a subset of rows defined by a WHERE clause. This reduces index
+A [partial index](/glossary/) is an index built on a subset of rows defined by a WHERE clause. This reduces index
 Size and maintenance overhead.
 
 ```sql
@@ -325,7 +325,7 @@ Matching rows, so it must still scan those pages.
 
 ## EXPLAIN and EXPLAIN ANALYZE
 
-`EXPLAIN` shows the query planner's execution plan. `EXPLAIN ANALYZE` actually executes the query
+`EXPLAIN` shows the query planner's [execution plan](/glossary/). `EXPLAIN ANALYZE` actually executes the query
 and shows actual timing and row counts alongside the planner's estimates.
 
 ### Reading an EXPLAIN Plan
@@ -434,7 +434,7 @@ A bitmap scan is a two-phase strategy:
 1. **Bitmap creation phase**: scan the index and build a bitmap of matching heap page numbers
 2. **Bitmap heap scan phase**: fetch matching pages in physical page order (sequential I/O)
 
-This avoids the random I/O of a plain index scan while still benefiting from index selectivity.
+This avoids the random I/O of a plain index scan while still benefiting from [index selectivity](/glossary/).
 
 ```text
 Index Scan (random I/O):
@@ -448,7 +448,7 @@ Bitmap Scan (sequential I/O):
 
 ### Join Strategies
 
-**Nested Loop Join:**
+**Nested Loop [Join](/glossary/):**
 
 - For each row in the outer table, look up matching rows in the inner table using an index
 - Cost: $O(N_{\mathrm{outer} \times \log N_{\mathrm{inner})}}$ with index on inner
@@ -567,7 +567,7 @@ pg_repack -d mydb -t employees
 ```
 
 `pg_repack` creates a new table, copies data, rebuilds indexes, and swaps the tables with a brief
-Lock window.
+[Lock](/glossary/) window.
 
 ## When NOT to Index
 
@@ -582,7 +582,7 @@ Guidelines for when to skip indexing:
 
 - **Small tables** (a few thousand rows): a sequential scan is already fast
 - **Write-heavy tables** with few reads: the write cost outweighs the read benefit
-- **Columns with low cardinality**: a boolean column with 99% TRUE values is not worth indexing (use
+- **Columns with low [cardinality](/glossary/)**: a boolean column with 99% TRUE values is not worth indexing (use
   a partial index instead)
 - **Bulk load operations**: drop indexes before loading, recreate after
 - **Temporary/staging tables**: data is ephemeral, no point in indexing
@@ -617,7 +617,7 @@ Pool modes:
 | Mode          | Behaviour                                                                                     |
 | ------------- | --------------------------------------------------------------------------------------------- |
 | `session`     | Server connection held for the entire client session                                          |
-| `transaction` | Server connection held only for the duration of a transaction (recommended)                   |
+| `transaction` | Server connection held only for the duration of a [transaction](/glossary/) (recommended)                   |
 | `statement`   | Server connection returned to pool after each statement (limited, breaks prepared statements) |
 
 </div>
@@ -689,7 +689,7 @@ Memory usage.
 
 ### Materialized Views
 
-A materialized view caches the result of a query and refreshes it periodically. This trades storage
+A [materialized view](/glossary/) caches the result of a query and refreshes it periodically. This trades storage
 for query latency on expensive aggregations and joins.
 
 ```sql
@@ -722,7 +722,7 @@ but does not block concurrent reads.
 
 ### Subquery Flattening
 
-The query planner often converts subqueries into joins automatically. However, some subquery
+The query planner often converts subqueries into joins automatically. However, some [subquery](/glossary/)
 Patterns prevent this optimisation:
 
 ```sql
@@ -799,7 +799,7 @@ And use `plan_cache_mode = force_custom_plan` if generic plans are consistently 
 ### Partition Pruning
 
 When querying a partitioned table, the planner can eliminate entire partitions based on the WHERE
-Clause. This is called partition pruning.
+Clause. This is called [partition](/glossary/) pruning.
 
 ```sql
 -- Without pruning: scans all 12 monthly partitions
@@ -919,7 +919,7 @@ ORDER BY pg_total_relation_size(relid) DESC;
 
 - [Query Optimization](/03-indexing-optimization/query-optimization/) - How the cost-based optimizer selects between different index strategies
 - [Transactions and Concurrency](/04-transactions/transactions/) - How MVCC visibility checks affect index-only scan performance
-- [Locking and Deadlocks](/04-transactions/locking-and-deadlocks/) - How index scans interact with row-level locks and deadlock prevention
+- [Locking and Deadlocks](/04-transactions/locking-and-deadlocks/) - How index scans interact with row-level locks and [deadlock](/glossary/) prevention
 - [Schema Migrations](/06-database-design/migrations/) - Safe strategies for adding and removing indexes without downtime
 
 ## Worked Examples

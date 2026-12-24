@@ -24,7 +24,7 @@ URL: https://java.wyattau.com/02-fundamentals/control-flow/
 ### if / else if / else
 
 The `if` statement is the most fundamental control flow construct. Java evaluates the condition as a
-`boolean` expression -- unlike C and C++, Java does not allow integer-to-boolean coercion.
+`boolean` expression -- unlike C and C++, Java does not allow integer-to-[boolean](/glossary/) coercion.
 
 ```java
 int value = 42;
@@ -44,7 +44,7 @@ if (value > 0) {
 
 The rationale for requiring explicit boolean conditions
 ([JLS §14.9](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.9)) is to
-Eliminate an entire class of bugs where a non-zero integer is mistakenly used as a truthy value. In
+Eliminate an entire [class](/glossary/) of bugs where a non-zero integer is mistakenly used as a truthy value. In
 C, `if (x = 5)` assigns 5 to `x` and evaluates to true; in Java, this is a compile-time error.
 
 ### Dangling else Problem
@@ -182,7 +182,7 @@ Exits the enclosing method, not just the switch arm.
 
 ### Pattern Matching in switch (Java 21+)
 
-Pattern matching in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
+[Pattern matching](/glossary/) in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
 Matching not just on constant values but on **types**, with automatic extraction of component
 Values. This eliminates verbose `instanceof` chains.
 
@@ -237,13 +237,13 @@ were not accidental -- they reflected fundamental limitations of a statement-ori
    branch independent.
 
 2. **Statements cannot produce values**. The traditional switch required assigning to a pre-declared
-   variable or using a separate return statement. This is verbose and makes the intent unclear.
+   variable or using a separate [return statement](/glossary/). This is verbose and makes the intent unclear.
    Switch expressions allow the switch to be a first-class value-producing expression, aligning with
    functional style and enabling use in contexts like lambda expressions and ternary operators.
 
 3. **Exhaustiveness checking was impossible**. With traditional switch, the compiler could not
-   verify that all enum constants or sealed subtypes were handled. Switch expressions, combined with
-   sealed classes, enable the compiler to prove exhaustiveness at compile time -- catching missing
+   verify that all [enum](/glossary/) constants or sealed subtypes were handled. Switch expressions, combined with
+   [sealed classes](/glossary/), enable the compiler to prove exhaustiveness at compile time -- catching missing
    cases before they become runtime bugs.
 
 4. **Scope rules were broken**. Variables declared in one `case` leaked into subsequent cases,
@@ -251,7 +251,7 @@ were not accidental -- they reflected fundamental limitations of a statement-ori
    class of errors entirely.
 
 The transition from statement to expression is part of a broader trend in Java's evolution: moving
-from imperative, statement-heavy code toward more declarative, expression-oriented code. Records,
+from imperative, statement-heavy code toward more declarative, expression-oriented code. [Records](/glossary/),
 Sealed classes, and pattern matching all follow the same philosophy.
 
 ## Loop Constructs
@@ -286,7 +286,7 @@ Infinite loop in Java.
 
 ### The Enhanced for Loop (for-each, Java 5+)
 
-The enhanced for loop
+The enhanced [for loop](/glossary/)
 ([JLS §14.14.2](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.14.2))
 Iterates over arrays and objects that implement `Iterable`. It is syntactic sugar -- the compiler
 Translates it into an `Iterator`-based loop (or indexed loop for arrays).
@@ -405,7 +405,7 @@ Loop and switch statements can be the target of `break`And only loops can be the
 
 ### The Exception Hierarchy
 
-Java's exception system is rooted at `java.lang.Throwable`. The hierarchy divides into two main
+Java's [exception](/glossary/) system is rooted at `java.lang.Throwable`. The hierarchy divides into two main
 Branches: `Error` and `Exception`. With the latter further subdivided into checked and unchecked
 Exceptions.
 
@@ -509,7 +509,7 @@ Rationale was:
 
 2. **Forces error handling at the right level**. Without checked exceptions, programmers routinely
    ignore error conditions. Checked exceptions force a decision at compile time: handle it here, or
-   propagate it up the call stack.
+   propagate it up the call [stack](/glossary/).
 
 3. **Enables separation of business logic and error recovery**. The compiler ensures that error
    paths exist, making it harder to forget error handling entirely.
@@ -537,7 +537,7 @@ try {
 }
 ```
 
-1. **Encapsulation violation**. A checked exception exposes an implementation detail. If
+1. **[Encapsulation](/glossary/) violation**. A [checked exception](/glossary/) exposes an implementation detail. If
    `UserService` initially uses file-based storage and declares `throws IOException`Switching to a
    database implementation requires changing the method signature, breaking all callers.
 
@@ -616,11 +616,11 @@ try {
 
 ### try-with-resources (AutoCloseable, Java 7+)
 
-The try-with-resources statement
+The [try-with-resources](/glossary/) statement
 ([JLS §14.20.3](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.20.3))
 Automatically closes resources that implement `AutoCloseable` when the `try` block exits, whether
 Normally or exceptionally. It was introduced in Java 7 and enhanced in Java 9 by
-[JEP 234](https://openjdk.org/jeps/234) to support effectively-final variables.
+[JEP 234](https://openjdk.org/jeps/234) to support effectively-[final](/glossary/) variables.
 
 ```java
 // Before Java 7 -- manual resource management (verbose, error-prone)
@@ -725,13 +725,13 @@ Design guidelines for custom exceptions:
    cannot be meaningfully handled at runtime (invalid arguments, illegal state, null references).
 3. **Always provide both constructors**: one that takes a message, and one that takes a message and
    a cause (for exception chaining).
-4. **Include diagnostic data** as fields, not just in the message string. This enables programmatic
+4. **Include diagnostic data** as fields, not just in the message [string](/glossary/). This enables programmatic
    inspection of the exception.
 
 ### Exception Chaining
 
 Exception chaining allows wrapping a lower-level exception in a higher-level one while preserving
-the original cause. This is essential for maintaining the full error trace across abstraction
+the original cause. This is essential for maintaining the full error trace across [abstraction](/glossary/)
 Boundaries.
 
 ```java
@@ -758,7 +758,7 @@ try {
 ```
 
 The `getCause()` method returns the wrapped exception. `printStackTrace()` prints the entire causal
-Chain. When creating a chained exception, always pass the cause to the constructor -- do not rely on
+Chain. When creating a chained exception, always pass the cause to the [constructor](/glossary/) -- do not rely on
 `initCause()`. Which can only be called once.
 
 ### The throws Clause
@@ -882,7 +882,7 @@ validation.
 
 ## Varargs (Variable Arity Parameters)
 
-Varargs ([JLS §8.4.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.4.1))
+[Varargs](/glossary/) ([JLS §8.4.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.4.1))
 Allow a method to accept a variable number of arguments. The syntax `Type... name` is syntactic
 Sugar for `Type[] name`. With the compiler handling array creation at the call site.
 
@@ -962,8 +962,8 @@ static <T> List<T> safeAsList(T... items) {
 
 ## Text Blocks (Java 13+)
 
-Text blocks ([JEP 378](https://openjdk.org/jeps/378), standardized in Java 15) provide a way to
-Write multi-line string literals with minimal escaping. They are delimited by triple double-quotes.
+[Text blocks](/glossary/) ([JEP 378](https://openjdk.org/jeps/378), standardized in Java 15) provide a way to
+Write multi-line string literals with minimal escaping. They are delimited by triple [double](/glossary/)-quotes.
 
 ```java
 // Traditional string concatenation -- hard to read, easy to make mistakes
@@ -1074,11 +1074,11 @@ convenience -- they do not introduce a new type.
 
 ## Intuition
 
-Control flow in Java is deliberately strict to prevent bugs. The if statement requires an explicit boolean condition, eliminating the C-style trap of using integers as truth values. Switch expressions replaced the traditional switch statement by eliminating fall-through bugs, enabling exhaustiveness checking with sealed classes, and producing values directly. The try-with-resources statement guarantees that resources are closed in reverse order even if an exception occurs, removing an entire class of resource leak bugs. Checked exceptions force you to handle recoverable errors at compile time, though this remains controversial because it creates boilerplate. Assertions verify internal invariants during development but are disabled in production.
+Control flow in Java is deliberately strict to prevent bugs. The if statement requires an explicit boolean condition, eliminating the C-style trap of using integers as truth values. Switch expressions replaced the traditional [switch statement](/glossary/) by eliminating fall-through bugs, enabling exhaustiveness checking with sealed classes, and producing values directly. The try-with-resources statement guarantees that resources are closed in reverse order even if an exception occurs, removing an entire class of resource leak bugs. Checked exceptions force you to handle recoverable errors at compile time, though this remains controversial because it creates boilerplate. Assertions verify internal invariants during development but are disabled in production.
 
 ## Cross-References
 
-- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and reference types
+- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and [reference types](/glossary/)
 - [Strings and Text Processing](/02-fundamentals/strings/) -- string manipulation
 - [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- modern switch patterns
 
@@ -1103,14 +1103,14 @@ URL: https://java.wyattau.com/02-fundamentals/strings/
 
 ## The `String` Class
 
-`String` is the most used class in the Java platform. It is `final`Implements `Serializable`
+`String` is the most used [class](/glossary/) in the Java platform. It is `final`Implements `Serializable`
 `Comparable<String>`And `CharSequence`And its instances are **immutable**. Every character in a
 `String` is stored internally as UTF-16 code units in a `byte[]` (since JDK 9, compact strings use
 `byte[]` with a coder flag for LATIN1 vs UTF-16).
 
 ### Immutability
 
-Once constructed, a `String` object cannot be modified. Every "mutating" operation, `substring`
+Once constructed, a `String` [object](/glossary/) cannot be modified. Every "mutating" operation, `substring`
 `concat`, `replace`, `toUpperCase`, `trim`returns a **new** `String` object. The original remains
 Unchanged. This is not a suggestion; the `String` class has no public mutating methods, and the
 Backing `byte[]` (the `value` field) is private.
@@ -1129,13 +1129,13 @@ Immutability is enforced by design:
 - No method on `String` modifies internal state.
 - The class is `final`you cannot subclass it to introduce mutability.
 
-**Why immutable?** Thread safety without synchronization, safe sharing across threads, secure use as
+**Why immutable?** [Thread](/glossary/) safety without synchronization, safe sharing across threads, secure use as
 `HashMap` keys and `HashSet` elements (hash code is cached at construction and never changes), and
-String literal interning.
+[String](/glossary/) literal interning.
 
 ### String Pool (Intern Pool)
 
-The JVM maintains a pool of unique `String` literals. When the bytecode contains a string literal,
+The JVM maintains a pool of unique `String` literals. When the [bytecode](/glossary/) contains a string literal,
 The JVM looks up the pool; if the literal already exists, it reuses the reference. This means two
 Variables assigned the same literal may be the **same object** at runtime:
 
@@ -1149,7 +1149,7 @@ System.out.println(a == c); // false, new object on the heap
 System.out.println(a.equals(c)); // true, same content
 ```
 
-The `new String(...)` constructor always creates a new object on the heap, bypassing the pool. This
+The `new String(...)` [constructor](/glossary/) always creates a new object on the heap, bypassing the pool. This
 is almost always the wrong thing to do.
 
 ### `intern()`
@@ -1197,7 +1197,7 @@ Encoding is used; it is determined automatically at construction time.
 | Operation          | `String`                       | `StringBuilder`                  | `StringBuffer`                |
 | ------------------ | ------------------------------ | -------------------------------- | ----------------------------- |
 | Mutability         | Immutable                      | Mutable                          | Mutable                       |
-| Thread safety      | N/A (immutable)                | Not thread-safe                  | Synchronized (thread-safe)    |
+| Thread safety      | N/A (immutable)                | Not thread-safe                  | [Synchronized](/glossary/) (thread-safe)    |
 | Append performance | O(n) per append (copies array) | Amortized O(1)                   | Amortized O(1) + sync cost    |
 | Memory overhead    | New object per operation       | Single buffer, resizes as needed | Single buffer + sync overhead |
 
@@ -1257,8 +1257,8 @@ concatenations involving non-string types.
 
 ## Text Blocks (JDK 15+)
 
-Text blocks, standardized in JDK 15 (JEP 378), provide a way to write multi-line strings without
-Escape sequences. They are delimited by triple double quotes:
+[Text blocks](/glossary/), standardized in JDK 15 (JEP 378), provide a way to write multi-line strings without
+Escape sequences. They are delimited by triple [double](/glossary/) quotes:
 
 ```java
 String html = """
@@ -1382,7 +1382,7 @@ String.format("%2$s is %1$d years old", age, name);
 
 ## The `Character` Class
 
-`Character` wraps a single `char` value. It provides static utility methods for classification and
+`Character` wraps a single `char` value. It provides [static](/glossary/) utility methods for classification and
 Conversion:
 
 ```java
@@ -1527,7 +1527,7 @@ public boolean isValidEmail(String input) {
 
 <div class="table-wrap">
 
-| Encoding   | Variable width | Bytes per char (typical) | Notes                        |
+| Encoding   | Variable width | Bytes per [char](/glossary/) (typical) | Notes                        |
 | ---------- | -------------- | ------------------------ | ---------------------------- |
 | UTF-8      | Yes            | 1-4                      | Dominant on the web, wire    |
 | UTF-16     | Yes            | 2-4                      | Java internal representation |
@@ -1602,7 +1602,7 @@ String s = String.format("Name: %s, Age: %d, Balance: $%,.2f", "Alice", 30, 1234
 | `%,d`     | Decimal with comma separator     | `1,234,567`             |
 | `%x`      | Hexadecimal                      | `ff`                    |
 | `%o`      | Octal                            | `377`                   |
-| `%b`      | Boolean                          | `true`                  |
+| `%b`      | [Boolean](/glossary/)                          | `true`                  |
 | `%c`      | Character                        | `A`                     |
 | `%n`      | Platform-specific line separator |                         |
 | `%%`      | Literal percent                  | `%`                     |
@@ -2148,18 +2148,18 @@ graph TB
 
 ### Stack vs Heap vs Metaspace
 
-**JVM Stack**, Each thread has its own stack, divided into frames. Each method invocation pushes a
-New frame containing local variables (including primitive values and object references) and an
+**JVM [Stack](/glossary/)**, Each [thread](/glossary/) has its own stack, divided into frames. Each method invocation pushes a
+New frame containing local variables (including primitive values and [object](/glossary/) references) and an
 Operand stack. Local variables of primitive type are stored directly on the stack; reference-type
 Locals store a pointer to the heap. Stack memory is automatically reclaimed when a method returns.
 
 **Heap**, All objects and arrays are allocated on the heap. This includes `String` objects, wrapper
-Instances (`Integer`, `Double`), and user-defined class instances. The heap is shared across all
+Instances (`Integer`, `Double`), and user-defined [class](/glossary/) instances. The heap is shared across all
 Threads and managed by the garbage collector. Heap allocations are relatively expensive compared to
 Stack allocations.
 
 **Metaspace** (replaced PermGen in Java 8), Stores class metadata (method bytecodes, field and
-Method definitions, constant pool entries), static fields, and runtime constant pool information.
+Method definitions, constant pool entries), [static](/glossary/) fields, and runtime constant pool information.
 Unlike PermGen, Metaspace uses native memory and can grow dynamically (bounded by
 `-XX:MaxMetaspaceSize`).
 
@@ -2188,7 +2188,7 @@ public class MemoryExample {
 
 ## Primitive Types
 
-Java defines eight primitive types. They are not objects, they hold raw bit patterns and live
+Java defines eight [primitive types](/glossary/). They are not objects, they hold raw bit patterns and live
 Directly on the stack or within object layouts on the heap. Primitives have no methods, no identity
 (only value equality), and cannot be `null`.
 
@@ -2287,7 +2287,7 @@ Field + padding) plus a heap pointer.
 
 The wrappers exist for two reasons:
 
-1. **Generics require reference types**. `List<int>` is illegal; you must write `List<Integer>`.
+1. **Generics require [reference types](/glossary/)**. `List<int>` is illegal; you must write `List<Integer>`.
    This is a consequence of Java's type system, generics are implemented via **type erasure**
    ([JLS §4.6](https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html#jls-4.6)), where type
    parameters are replaced by their bounds (or `Object`) at compile time. Primitives cannot be
@@ -2309,8 +2309,8 @@ String s = new String("hello");
 // the char[] backing the String is also on the heap
 ```
 
-Reference types include: classes, interfaces, arrays, enums, annotations, and (since Java 14
-Preview) records. All reference variables can be `null`. Meaning they point to no object.
+Reference types include: classes, interfaces, arrays, enums, [annotations](/glossary/), and (since Java 14
+Preview) [records](/glossary/). All reference variables can be `null`. Meaning they point to no object.
 
 ## Autoboxing and Unboxing
 
@@ -2427,7 +2427,7 @@ The `String` class is declared `final` and its internal `value` array is stored 
 
 ### Design Decision: Why String Is Immutable
 
-1. **Security**: String arguments are passed to `ClassLoader`, `FileInputStream`, `Runtime.exec()` JDBC
+1. **Security**: [String](/glossary/) arguments are passed to `ClassLoader`, `FileInputStream`, `Runtime.exec()` JDBC
    drivers, and many other sensitive APIs. Immutability prevents a caller from modifying the string
    after passing it, closing a class of security vulnerabilities.
 
@@ -2758,7 +2758,7 @@ final class Configuration {
 
 ### Effectively Final
 
-A variable is **effectively final** if it is never reassigned after initialization. The compiler
+A variable is **effectively [final](/glossary/)** if it is never reassigned after initialization. The compiler
 Treats effectively final variables the same as explicitly `final` variables for the purpose of
 Lambda capture and anonymous class access.
 
@@ -2773,7 +2773,7 @@ Runnable r = () -> System.out.println(captured);  // OK, lambda captures effecti
 
 ## `instanceof` Pattern Matching (Java 16+)
 
-Pattern matching for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
+[Pattern matching](/glossary/) for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
 Combines the type test, cast, and variable declaration into a single expression.
 
 ```java
@@ -2864,7 +2864,7 @@ Structural equality are desired. They are not a replacement for mutable domain o
 
 ## Sealed Classes (Java 17+)
 
-Sealed classes ([JEP 409](https://openjdk.org/jeps/409), standardized in Java 17) restrict which
+[Sealed classes](/glossary/) ([JEP 409](https://openjdk.org/jeps/409), standardized in Java 17) restrict which
 Classes can extend or implement a given type. This enables the compiler to perform exhaustive
 Pattern matching over a closed type hierarchy.
 
@@ -2924,13 +2924,13 @@ String describe(Shape shape) {
 The three subclass modifiers enforce a clear contract:
 
 - **`final`**: No further subclassing. The hierarchy terminates here.
-- **`sealed`**: Further subclassing is allowed but restricted to a new `permits` list.
-- **`non-sealed`**: The class reopens to unrestricted inheritance. The sealed hierarchy ends.
+- **`sealed`**: Further subclassing is allowed but restricted to a new `permits` [list](/glossary/).
+- **`non-sealed`**: The class reopens to unrestricted [inheritance](/glossary/). The sealed hierarchy ends.
 
 ## Value Types (Preview)
 
 Value types are a preview feature ([JEP 401](https://openjdk.org/jeps/401)) designed to combine the
-Performance characteristics of primitives with the abstraction capabilities of classes. They are
+Performance characteristics of primitives with the [abstraction](/glossary/) capabilities of classes. They are
 Part of the Valhalla project.
 
 ### The Problem Value Types Solve
@@ -2977,7 +2977,7 @@ ComplexNumber[] points = new ComplexNumber[1000];
 ```
 
 :::note
-Feature is available behind `--enable-preview`. The exact syntax and semantics may change in future
+Feature is available behind `--enable-preview`. The exact syntax and semantics may change in [future](/glossary/)
 Releases. The core idea remains: providing user-defined types with inline layout and value-based
 Equality, eliminating the performance penalty of object identity.
 
@@ -3030,7 +3030,7 @@ The Java type system reflects a series of deliberate tradeoffs:
 
 ## Common Pitfalls
 
-1. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+1. Misunderstanding the difference between a stack (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 2. Confusing an algorithm with a program. An algorithm is a step-by-step procedure, not its
@@ -3045,7 +3045,7 @@ The Java type system reflects a series of deliberate tradeoffs:
 
 ## Intuition
 
-Java's type system is built on two pillars: primitives for speed and objects for abstraction. Primitives are the raw bit patterns that live on the stack -- they are fast but cannot participate in generics or be null. Wrapper classes like Integer and Double bridge this gap by packaging primitives as heap objects, enabling them to work with collections and generics at the cost of allocation overhead. Autoboxing automates this conversion, but it hides the performance penalty and can cause subtle bugs like NPEs from unboxing nulls. The string pool deduplicates immutable strings, and the JVM's type erasure means generic type information exists only at compile time, not runtime.
+Java's type system is built on two pillars: primitives for speed and objects for abstraction. Primitives are the raw bit patterns that live on the stack -- they are fast but cannot participate in generics or be null. Wrapper classes like Integer and [Double](/glossary/) bridge this gap by packaging primitives as heap objects, enabling them to work with collections and generics at the cost of allocation overhead. Autoboxing automates this conversion, but it hides the performance penalty and can cause subtle bugs like NPEs from unboxing nulls. The string pool deduplicates immutable strings, and the JVM's type erasure means generic type information exists only at compile time, not runtime.
 
 ## Cross-References
 
@@ -3079,7 +3079,7 @@ import Citations from '@components/Citations.astro'
 
 ## Class Declaration
 
-A Java class is a template that defines the structure and behavior of objects. Every class
+A Java [class](/glossary/) is a template that defines the structure and behavior of objects. Every class
 Declaration in Java ultimately inherits from `java.lang.Object`Either explicitly or implicitly.
 
 ```java
@@ -3110,17 +3110,17 @@ public final class ImmutableList<E> extends AbstractList<E> implements List<E>, 
 
 :::note
 [JLS §8.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.1) defines class
-Declarations. The top-level class can be `public` or package-private (no modifier). Only one
+Declarations. The top-level class can be `public` or [package](/glossary/)-private (no modifier). Only one
 `public` class per compilation unit (.java file) is permitted.
 :::
 
-A class body can contain: field declarations, method declarations, constructors, static and instance
-Initializer blocks, nested class and interface declarations, and enum declarations.
+A class body can contain: field declarations, method declarations, constructors, [static](/glossary/) and instance
+Initializer blocks, nested class and [interface](/glossary/) declarations, and [enum](/glossary/) declarations.
 
 ## Constructors
 
-A constructor initializes a new instance of a class. Constructors are not methods -- they have no
-Return type, not even `void`And they are invoked only via the `new` keyword (or reflection).
+A [constructor](/glossary/) initializes a new instance of a class. Constructors are not methods -- they have no
+Return type, not even `void`And they are invoked only via the `new` keyword (or [reflection](/glossary/)).
 
 ### No-Arg Constructor
 
@@ -3315,7 +3315,7 @@ class SubclassDemo extends AccessDemo {
 :::caution
 Package can access a `protected` member only through `this` or a reference of the subclass's own
 Type. It cannot access the `protected` member through a reference of the superclass type, even if
-the actual object is an instance of the subclass.
+the actual [object](/glossary/) is an instance of the subclass.
 :::
 
 :::note
@@ -3454,7 +3454,7 @@ Subclasses). Methods on `final` classes are implicitly `final` as well.
 
 ## Abstract Classes
 
-An abstract class is a class that is designed to be subclassed. It may contain abstract methods
+An [abstract class](/glossary/) is a class that is designed to be subclassed. It may contain abstract methods
 (declared without a body) and concrete methods. Abstract classes **cannot be instantiated**
 Directly.
 
@@ -3575,7 +3575,7 @@ public interface Logger {
 
 ### Functional Interfaces
 
-A functional interface is an interface with exactly one abstract method (SAM -- Single Abstract
+A [functional interface](/glossary/) is an interface with exactly one abstract method (SAM -- Single Abstract
 Method). It serves as the target type for lambda expressions and method references.
 
 ```java
@@ -3634,7 +3634,7 @@ Interface evolution practically impossible for widely-used interfaces like `Coll
 Default methods solve this by providing a **default implementation** that existing classes inherit
 Automatically. The implementing class does not need to change. This is fundamentally an API
 Evolution mechanism, not a mixin or trait system -- Java chose to keep the solution minimal rather
-than introducing full multiple inheritance of behavior.
+than introducing full multiple [inheritance](/glossary/) of behavior.
 
 The diamond problem is resolved by explicit rules: if a class inherits the same default method from
 Two interfaces, it must override the method and resolve the conflict explicitly using
@@ -3750,7 +3750,7 @@ Writer w = new Writer() {
 };
 ```
 
-Anonymous classes can capture effectively final local variables from the enclosing scope. Each
+Anonymous classes can capture effectively [final](/glossary/) local variables from the enclosing scope. Each
 Anonymous class instance holds a reference to the enclosing instance (if defined in a non-static
 Context).
 
@@ -3813,7 +3813,7 @@ public Iterator<E> filteredIterator(final Predicate<? super E> predicate) {
 </div>
 
 :::caution
-Implicit reference to its enclosing instance, which can prevent garbage collection of the enclosing
+Implicit reference to its enclosing instance, which can prevent [garbage collection](/glossary/) of the enclosing
 Object and creates a coupling that makes testing harder. Use a member inner class only when it
 Genuinely needs to access the enclosing instance's state.
 :::
@@ -3847,7 +3847,7 @@ Which supports multiple inheritance. The reasons are:
    solved.
 
 4. **Interfaces provide multiple subtyping**: Java compensates for single inheritance by allowing a
-   class to implement any number of interfaces. This gives you the type polymorphism benefit of
+   class to implement any number of interfaces. This gives you the type [polymorphism](/glossary/) benefit of
    multiple inheritance without the implementation complexity.
 
 ```mermaid
@@ -4016,7 +4016,7 @@ Programs.
 
 ### toString()
 
-Returns a string representation of the object. The default implementation returns
+Returns a [string](/glossary/) representation of the object. The default implementation returns
 `getClass().getName() + "@" + Integer.toHexString(hashCode())`. Which is rarely useful.
 
 ```java
@@ -4373,7 +4373,7 @@ public static <T extends Number & Serializable & Cloneable> void process(T item)
 
 ### Wildcards
 
-Wildcards (`?`) represent an unknown type. They are used primarily in method signatures to increase
+[Wildcards](/glossary/) (`?`) represent an unknown type. They are used primarily in method signatures to increase
 API flexibility.
 
 **Upper-bounded wildcard** (`? extends T`): accepts `T` or any subtype of `T`. Used when you only
@@ -4416,7 +4416,7 @@ List<String> strings = new ArrayList<>();
 ```
 
 **Unbounded wildcard** (`?`): accepts any type. Used when you need a generic type but do not depend
-On the specific type parameter.
+On the specific [type parameter](/glossary/).
 
 ```java
 // Can accept List<String>, List<Integer>, List<Object>, etc.
@@ -4428,7 +4428,7 @@ public static int size(List<?> list) {
 // because you don't know what type ? represents
 ```
 
-**PECS mnemonic** (Producer Extends, Consumer Super): if a parameterized type is a **producer** (you
+**PECS mnemonic** (Producer Extends, [Consumer](/glossary/) Super): if a parameterized type is a **producer** (you
 Read from it), use `? extends T`. If it is a **consumer** (you write to it), use `? super T`.
 
 ```java
@@ -4517,7 +4517,7 @@ graph TD
    contract, `HashMap` and `HashSet` would silently fail -- equal objects could end up in different
    buckets. The contract is a correctness invariant, not a suggestion.
 
-4. **Access modifiers enforce encapsulation boundaries.** `private` ensures invariants cannot be
+4. **Access modifiers enforce [encapsulation](/glossary/) boundaries.** `private` ensures invariants cannot be
    violated from outside the class. `protected` provides extension points for subclasses.
    `package-private` enables cooperation within a package. `public` defines the API contract.
 
@@ -4548,7 +4548,7 @@ graph TD
 
 ## Intuition
 
-Classes are blueprints for creating objects. A class defines fields (state) and methods (behavior), and every class ultimately extends Object, inheriting equals, hashCode, and toString. Interfaces are contracts that specify what a class must do without defining how -- Java's implicit interface satisfaction means any type that implements the required methods automatically satisfies the interface. Abstract classes provide partial implementation for closely related types, while interfaces define capabilities that unrelated types can share. The equals/hashCode contract is critical because hash-based collections depend on it -- if two objects are equal, they must have the same hash code or HashMap will silently fail.
+Classes are blueprints for creating objects. A class defines fields (state) and methods (behavior), and every class ultimately extends Object, inheriting equals, hashCode, and toString. Interfaces are contracts that specify what a class must do without defining how -- Java's implicit interface satisfaction means any type that implements the required methods automatically satisfies the interface. Abstract classes provide partial implementation for closely related types, while interfaces define capabilities that unrelated types can share. The equals/hashCode contract is critical because hash-based collections depend on it -- if two objects are equal, they must have the same hash code or [HashMap](/glossary/) will silently fail.
 
 <Citations sources={[
   {title="Effective Java", author="Bloch", year="2018", type="book"},
@@ -4559,7 +4559,7 @@ Classes are blueprints for creating objects. A class defines fields (state) and 
 
 - [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- extending classes and overriding methods
 - [Collections Framework](/04-collections/collections-framework/) -- equals/hashCode in practice
-- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- records as data carriers
+- [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- [records](/glossary/) as data carriers
 :::
 
 ---
@@ -4578,7 +4578,7 @@ URL: https://java.wyattau.com/03-object-oriented/inheritance-polymorphism/
 
 ## Inheritance
 
-Inheritance allows a class (subclass) to extend another class (superclass), acquiring its fields and
+[Inheritance](/glossary/) allows a [class](/glossary/) (subclass) to extend another class (superclass), acquiring its fields and
 Methods. The `extends` keyword establishes an "is-a" relationship. Java supports **single class
 Inheritance**, a class can extend exactly one superclass, but can implement multiple interfaces.
 
@@ -4619,7 +4619,7 @@ public class Dog extends Animal {
 
 ### Method Overriding with `@Override`
 
-A subclass can override a non-final, non-static method of its superclass. The `@Override` annotation
+A subclass can override a non-[final](/glossary/), non-[static](/glossary/) method of its superclass. The `@Override` annotation
 Tells the compiler to verify that you are actually overriding a superclass method. If you misspell
 the method name or get the signature wrong, the compiler will report an error instead of silently
 Creating an overloaded method.
@@ -4639,7 +4639,7 @@ public class Dog extends Animal {
 
 **Rules for overriding:**
 
-- The method must have the same name, return type, and parameter list.
+- The method must have the same name, return type, and parameter [list](/glossary/).
 - The access level cannot be more restrictive (can widen, not narrow).
 - Cannot override `static`, `final` or `private` methods (static methods are hidden, not overridden).
 - Cannot throw checked exceptions that are broader than the superclass method"s exceptions (can
@@ -4647,7 +4647,7 @@ public class Dog extends Animal {
 
 ### The `super` Keyword
 
-`super` has two uses: calling a superclass constructor and accessing a superclass member (field or
+`super` has two uses: calling a superclass [constructor](/glossary/) and accessing a superclass member (field or
 Method).
 
 ```java
@@ -4696,7 +4696,7 @@ public class Derived extends Base {
 
 Constructor execution order: superclass constructor runs first, then subclass fields are
 Initialized, then subclass constructor body executes. This ensures that the superclass part of the
-Object is fully constructed before the subclass adds its own state.
+[Object](/glossary/) is fully constructed before the subclass adds its own state.
 
 ```java
 public class A {
@@ -4724,7 +4724,7 @@ new B();
 
 <div class="table-wrap">
 
-| Modifier          | Class | Package | Subclass | World |
+| Modifier          | Class | [Package](/glossary/) | Subclass | World |
 | ----------------- | ----- | ------- | -------- | ----- |
 | `public`          | Yes   | Yes     | Yes      | Yes   |
 | `protected`       | Yes   | Yes     | Yes      | No    |
@@ -4765,10 +4765,10 @@ public class Base {
 
 ### Compile-Time vs Runtime Polymorphism
 
-**Compile-time polymorphism** (method overloading), the compiler resolves which method to call
+**Compile-time [polymorphism](/glossary/)** ([method overloading](/glossary/)), the compiler resolves which method to call
 Based on the static types of the arguments at compile time.
 
-**Runtime polymorphism** (method overriding), the JVM resolves which method to call based on the
+**Runtime polymorphism** ([method overriding](/glossary/)), the JVM resolves which method to call based on the
 Actual type of the object at runtime. This is the polymorphism that matters for the "is-a"
 Relationship.
 
@@ -4838,7 +4838,7 @@ public class Point {
 
 ## Abstract Classes
 
-An abstract class is a class declared with the `abstract` keyword. It may contain abstract methods
+An [abstract class](/glossary/) is a class declared with the `abstract` keyword. It may contain abstract methods
 (declared without a body) and concrete methods. You cannot instantiate an abstract class directly.
 
 ```java
@@ -4901,7 +4901,7 @@ Semantics with no shared state (prior to Java 8).
 
 ## Interfaces
 
-An interface defines a contract that implementing classes must fulfill. Since Java 8, interfaces can
+An [interface](/glossary/) defines a contract that implementing classes must fulfill. Since Java 8, interfaces can
 have default methods, static methods, and (since Java 9) private methods.
 
 ### Interface Evolution
@@ -4933,7 +4933,7 @@ public interface Drawable {
 
 ### Functional Interfaces
 
-A functional interface has exactly one abstract method. It can be used as the target of a lambda
+A [functional interface](/glossary/) has exactly one abstract method. It can be used as the target of a lambda
 Expression. The `@FunctionalInterface` annotation is optional but recommended, the compiler will
 Verify the constraint.
 
@@ -4954,7 +4954,7 @@ Built-in functional interfaces in `java.util.function`:
 
 | Interface                 | Abstract Method   | Signature       |
 | ------------------------- | ----------------- | --------------- |
-| `Predicate&lt;T&gt;`      | `boolean test(T)` | T -&gt; boolean |
+| `Predicate&lt;T&gt;`      | `boolean test(T)` | T -&gt; [boolean](/glossary/) |
 | `Function&lt;T,R&gt;`     | `R apply(T)`      | T -&gt; R       |
 | `Consumer&lt;T&gt;`       | `void accept(T)`  | T -&gt; void    |
 | `Supplier&lt;T&gt;`       | `T get()`         | () -&gt; T      |
@@ -5188,7 +5188,7 @@ if (a instanceof Dog d) {
 
 ### Pattern Matching with `switch` (JDK 21)
 
-Java 21 finalized pattern matching for switch, allowing you to match on types directly:
+Java 21 finalized [pattern matching](/glossary/) for switch, allowing you to match on types directly:
 
 ```java
 public String describe(Object obj) {
@@ -5233,7 +5233,7 @@ public double area(Shape shape) {
 
 ## Sealed Classes for Restricted Hierarchies
 
-Sealed classes (JDK 17) restrict which classes can extend or implement them. This enables the
+[Sealed classes](/glossary/) (JDK 17) restrict which classes can extend or implement them. This enables the
 Compiler to verify exhaustive pattern matching.
 
 ```java
@@ -5262,7 +5262,7 @@ public non-sealed class Multiply extends Expr {
 
 **Permitted subclass rules:**
 
-- The permitted subclasses must be in the same module (if the sealed class is in a named module) or
+- The permitted subclasses must be in the same module (if the [sealed class](/glossary/) is in a named module) or
   the same package (if in the unnamed module).
 - Permitted subclasses must use one of: `final`, `sealed` or `non-sealed`.
 - The sealed class and its permitted subclasses must co-compile (or be in the same compilation
@@ -5270,7 +5270,7 @@ public non-sealed class Multiply extends Expr {
 
 ## Record Patterns
 
-Record patterns (JDK 21, JEP 440) destructure record instances directly in pattern matching:
+[Record](/glossary/) patterns (JDK 21, JEP 440) destructure record instances directly in pattern matching:
 
 ```java
 record Point(double x, double y) {}
@@ -5509,7 +5509,7 @@ Inheritance establishes an is-a relationship where a subclass inherits fields an
 
 - [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and access modifiers
 - [Streams API](/05-streams/streams-api/) -- functional interfaces and lambdas
-- [Concurrency](/06-concurrency/concurrency/) -- thread safety and synchronization
+- [Concurrency](/06-concurrency/concurrency/) -- [thread](/glossary/) safety and synchronization
 :::
 
 ## Collections
@@ -5587,7 +5587,7 @@ Parallel hierarchy for map entries.
 
 ## The Iterable Interface
 
-`Iterable<T>` is the root of the collection type hierarchy. Any object implementing `Iterable<T>`
+`Iterable<T>` is the root of the collection type hierarchy. Any [object](/glossary/) implementing `Iterable<T>`
 Can be used with the enhanced for-each loop.
 
 ```java
@@ -5628,7 +5628,7 @@ for (Iterator<String> it = list.iterator(); it.hasNext(); ) {
 ### ArrayList
 
 `ArrayList<E>` is a resizable array implementation of `List`. It is the default choice for
-List-based collections in most applications because it provides O(1) random access and has excellent
+[List](/glossary/)-based collections in most applications because it provides O(1) random access and has excellent
 Cache locality due to its contiguous memory layout.
 
 #### Internal Structure and Growth
@@ -5681,7 +5681,7 @@ private Object[] grow(int minCapacity) {
 ```
 
 The initial `new ArrayList<>()` does **not** allocate an array of size 10 immediately. It stores a
-Shared static empty array reference. The first call to `add()` triggers allocation of an array of
+Shared [static](/glossary/) empty array reference. The first call to `add()` triggers allocation of an array of
 Default capacity 10. This lazy allocation is a significant optimization for applications that create
 many empty lists that are never populated.
 
@@ -5790,7 +5790,7 @@ for the object header, plus three reference fields), so a `LinkedList` with N el
 Significantly more memory than an `ArrayList` with the same elements.
 :::
 
-`ArrayList` also implements the `RandomAccess` marker interface, which signals that it supports fast
+`ArrayList` also implements the `RandomAccess` marker [interface](/glossary/), which signals that it supports fast
 Random access. Generic algorithms in `Collections` check for this interface to choose between
 Iteration-based and index-based algorithms:
 
@@ -5844,7 +5844,7 @@ Degrades to O(n) in the worst case if all elements hash to the same bucket.
 
 ### LinkedHashSet
 
-`LinkedHashSet<E>` extends `HashSet` but overrides the constructor to create a `LinkedHashMap`
+`LinkedHashSet<E>` extends `HashSet` but overrides the [constructor](/glossary/) to create a `LinkedHashMap`
 Instead of a `HashMap`. It maintains a doubly-linked list running through all of its entries, which
 Defines the **insertion order**. Unlike `LinkedHashMap`, `LinkedHashSet` does not support Access-order
 mode, iteration order always matches insertion order. This is the primary reason to Choose
@@ -5898,7 +5898,7 @@ numbers.tailSet(30);     // [30, 40, 50]  -- elements greater than or equal to 3
 
 ### EnumSet
 
-`EnumSet<E extends Enum<E>>` is a specialized `Set` implementation for use with enum types.
+`EnumSet<E extends Enum<E>>` is a specialized `Set` implementation for use with [enum](/glossary/) types.
 Internally, it is represented as a bit vector, where each bit corresponds to an enum constant. This
 Makes all operations O(1) and extremely memory-efficient.
 
@@ -5925,9 +5925,9 @@ are implemented as bitwise AND, OR, and NOT operations on the bit vectors.
 
 <div class="table-wrap">
 
-| Feature                       | HashSet     | LinkedHashSet   | TreeSet                        | EnumSet                |
+| Feature                       | [HashSet](/glossary/)     | LinkedHashSet   | [TreeSet](/glossary/)                        | EnumSet                |
 | ----------------------------- | ----------- | --------------- | ------------------------------ | ---------------------- |
-| Backing structure             | HashMap     | LinkedHashMap   | TreeMap (red-black tree)       | Bit vector             |
+| Backing structure             | [HashMap](/glossary/)     | LinkedHashMap   | [TreeMap](/glossary/) (red-black tree)       | Bit vector             |
 | Ordering                      | None        | Insertion order | Sorted (natural or Comparator) | Enum declaration order |
 | Null elements                 | One allowed | One allowed     | Not allowed                    | Not allowed            |
 | `add` / `contains` / `remove` | O(1) avg    | O(1) avg        | O(log n)                       | O(1)                   |
@@ -5985,7 +5985,7 @@ graph TD
 
 #### Hash Function
 
-`HashMap` applies a secondary hash function (a "scrambling" function) to the object's `hashCode()`
+`HashMap` applies a secondary hash [function](/glossary/) (a "scrambling" function) to the object's `hashCode()`
 To spread higher bits into lower bits. This is critical because the bucket index depends only on the
 Lower bits (`hash & (n-1)` where n is a power of two). Without this secondary hash, keys that differ
 only in higher bits would all land in the same bucket.
@@ -6221,7 +6221,7 @@ Cache in a concurrent environment requires external synchronization or a wrapper
 
 ### ConcurrentHashMap
 
-`ConcurrentHashMap<K,V>` is a thread-safe Map designed for high concurrency. Unlike `Hashtable` or
+`ConcurrentHashMap<K,V>` is a [thread](/glossary/)-safe Map designed for high concurrency. Unlike `Hashtable` or
 `Collections.synchronizedMap()`. Which use a single lock for the entire map, `ConcurrentHashMap` Uses
 fine-grained locking to allow concurrent reads and writes.
 
@@ -6269,7 +6269,7 @@ means "the key is absent."
 | Null keys/values   | One null key, null values  | One null key, null values | Not allowed    | Not allowed                      |
 | `get` / `put`      | O(1) avg                   | O(1) avg                  | O(log n)       | O(1) avg                         |
 | Thread-safe        | No                         | No                        | No             | Yes                              |
-| Fail-fast iterator | Yes                        | Yes                       | Yes            | Weakly consistent                |
+| Fail-fast [iterator](/glossary/) | Yes                        | Yes                       | Yes            | Weakly consistent                |
 
 </div>
 
@@ -6367,7 +6367,7 @@ private class Itr implements Iterator<E> {
 ```
 
 :::caution
-Happens in the iterator, not via synchronization. The exception is thrown when the inconsistency is
+Happens in the iterator, not via synchronization. The [exception](/glossary/) is thrown when the inconsistency is
 Detected, not when it occurs. In a concurrent setting without external synchronization, a fail-fast
 Exception should be used to **detect bugs**, not as a correctness mechanism.
 :::
@@ -6392,7 +6392,7 @@ while (it.hasNext()) {
 ```
 
 The `Collections.synchronizedCollection()` wrapper returns a fail-fast iterator. If you need to
-Iterate over a synchronized collection and modify it during iteration, you must manually synchronize
+Iterate over a [synchronized](/glossary/) collection and modify it during iteration, you must manually synchronize
 on the collection:
 
 ```java
@@ -6410,7 +6410,7 @@ synchronized (sync) {  // must synchronize manually during iteration
 
 ### Comparable (Natural Ordering)
 
-`Comparable<T>` defines the natural ordering of a class. The comparison logic is embedded in the
+`Comparable<T>` defines the natural ordering of a [class](/glossary/). The comparison logic is embedded in the
 Object itself.
 
 ```java
@@ -6718,11 +6718,11 @@ System.out.println(nullSafeTree);  // [null, Alice]
 
 ## Summary of Design Principles
 
-1. **The interface-implementation separation enables polymorphism.** Code written against `List<E>`
-   works with `ArrayList`, `LinkedList`, `CopyOnWriteArrayList` or any future implementation without
+1. **The interface-implementation separation enables [polymorphism](/glossary/).** Code written against `List<E>`
+   works with `ArrayList`, `LinkedList`, `CopyOnWriteArrayList` or any [future](/glossary/) implementation without
    modification. Always declare variables with the interface type, not the implementation type.
 
-2. **ArrayList is almost always the right default choice.** Its O(1) random access, cache-friendly
+2. **[ArrayList](/glossary/) is almost always the right default choice.** Its O(1) random access, cache-friendly
    contiguous memory, and highly optimized `System.arraycopy()` for shifts make it faster than
    `LinkedList` for virtually all workloads. Use `LinkedList` only when you genuinely need frequent
    Deque operations or iterator-positioned insertions.
@@ -6759,7 +6759,7 @@ System.out.println(nullSafeTree);  // [null, Alice]
 
 ## Intuition
 
-The Collections Framework provides a hierarchy of interfaces (List, Set, Queue, Map) with concrete implementations optimized for different use cases. ArrayList is almost always the right default because its contiguous memory layout gives excellent cache performance, while LinkedList is rarely faster despite its theoretical advantages. HashMap uses a secondary hash function to spread bits evenly across buckets, and treeifies long chains to maintain O(log n) worst-case performance. The equals/hashCode contract is the foundation that makes hash-based collections work -- violating it causes silent data loss. Immutable collections from List.of() and Set.of() are compact and thread-safe by design.
+The Collections Framework provides a hierarchy of interfaces (List, Set, [Queue](/glossary/), Map) with concrete implementations optimized for different use cases. ArrayList is almost always the right default because its contiguous memory layout gives excellent cache performance, while [LinkedList](/glossary/) is rarely faster despite its theoretical advantages. HashMap uses a secondary hash function to spread bits evenly across buckets, and treeifies long chains to maintain O(log n) worst-case performance. The equals/hashCode contract is the foundation that makes hash-based collections work -- violating it causes silent data loss. Immutable collections from List.of() and Set.of() are compact and thread-safe by design.
 
 ## Cross-References
 
@@ -6784,7 +6784,7 @@ URL: https://java.wyattau.com/04-collections/maps-and-sets/
 ## The `Map` Interface
 
 `Map<K,V>` maps keys to values. It is not part of the `Collection` hierarchy, it models a
-Fundamentally different abstraction. Each key maps to at most one value, and each key can appear
+Fundamentally different [abstraction](/glossary/). Each key maps to at most one value, and each key can appear
 only once.
 
 ```java
@@ -6830,7 +6830,7 @@ int missing = scores.getOrDefault("Dave", 0); // 0
 ```
 
 **Internal structure (JDK 8+):** `HashMap` stores entries in a `Node<K,V>[] table`. The index is
-`hash(key) & (table.length - 1)`. Each bucket starts as a linked list. When a bucket exceeds
+`hash(key) & (table.length - 1)`. Each bucket starts as a linked [list](/glossary/). When a bucket exceeds
 `TREEIFY_THRESHOLD` (default 8) entries, the list is converted to a red-black tree. When the tree
 Shrinks below `UNTREEIFY_THRESHOLD` (default 6), it reverts to a linked list.
 
@@ -6934,7 +6934,7 @@ NavigableMap<String, Integer> subMap =
 
 ### `ConcurrentHashMap`
 
-Thread-safe map designed for high-concurrency access. Uses fine-grained locking (lock stripping on
+[Thread](/glossary/)-safe map designed for high-concurrency access. Uses fine-grained locking (lock stripping on
 Buckets) to allow concurrent reads and writes to different segments. JDK 8+ uses CAS operations for
 even better concurrency.
 
@@ -7010,7 +7010,7 @@ map.forEach((key, value) -&gt; System.out.println(key + "=" + value));
 ## The `Set` Interface
 
 `Set<E>` is a collection that cannot contain duplicate elements. It models the mathematical set
-Abstraction. The `Set` interface extends `Collection` and adds no new methods, it only constrains
+Abstraction. The `Set` [interface](/glossary/) extends `Collection` and adds no new methods, it only constrains
 Behavior: `add` returns `false` if the element already exists.
 
 ## Set Implementations
@@ -7066,8 +7066,8 @@ ordered.add("B");
 
 ### `EnumSet`
 
-A specialized `Set` implementation for enum types. Backed by a bit vector. Extremely fast (O(1) for
-all operations) and memory-efficient. The iterator traverses elements in their natural enum
+A specialized `Set` implementation for [enum](/glossary/) types. Backed by a bit vector. Extremely fast (O(1) for
+all operations) and memory-efficient. The [iterator](/glossary/) traverses elements in their natural enum
 Declaration order.
 
 ```java
@@ -7124,7 +7124,7 @@ contract (from `Object.hashCode()` Javadoc):
 
 1. If two objects are equal according to `equals`. They **must** have the same hash code.
 2. If two objects have the same hash code, they are **not required** to be equal.
-3. If `equals` is called multiple times on the same object, it must consistently return the same
+3. If `equals` is called multiple times on the same [object](/glossary/), it must consistently return the same
    result (unless the object is modified).
 4. `hashCode` must be consistent with `equals`.
 
@@ -7183,7 +7183,7 @@ public int hashCode() {
 
 ### `Comparable<T>`
 
-Defines the **natural ordering** of a class. Implemented by the class itself.
+Defines the **natural ordering** of a [class](/glossary/). Implemented by the class itself.
 
 ```java
 public record Employee(String name, int salary) implements Comparable<Employee> {
@@ -7288,7 +7288,7 @@ System.out.println(unmodifiable); // [A, B, C]
 
 ## The `Collections` Utility Class
 
-`Collections` provides static methods for operating on collections:
+`Collections` provides [static](/glossary/) methods for operating on collections:
 
 ```java
 // Singleton and empty collections
@@ -7535,7 +7535,7 @@ TreeMap<List<String>, String> treeMap2 = new TreeMap<>(
 
 ### Composite Key with Records
 
-When you need a compound key for a `HashMap`. Use a record (or a properly implemented class with
+When you need a compound key for a `HashMap`. Use a [record](/glossary/) (or a properly implemented class with
 `equals` and `hashCode`):
 
 ```java
@@ -7547,13 +7547,13 @@ orgChart.computeIfAbsent(new CompositeKey("Engineering", "Senior"),
     k -> new ArrayList<>()).add(alice);
 ```
 
-Records automatically generate correct `equals` and `hashCode` based on all components, making them
+[Records](/glossary/) automatically generate correct `equals` and `hashCode` based on all components, making them
 Ideal for use as map keys and set elements.
 
 ### `IdentityHashMap`
 
 `IdentityHashMap` uses `==` (reference equality) instead of `equals()` for key comparison. This is
-Useful for implementing object graphs, serialization frameworks, or proxy-based caching where you
+Useful for implementing object graphs, [serialization](/glossary/) frameworks, or proxy-based caching where you
 Want distinct objects to remain distinct even if they are logically equal.
 
 ```java
@@ -7761,12 +7761,12 @@ implementation, and key applications.
 
 ## Intuition
 
-Maps associate keys with values, and Sets enforce uniqueness -- both rely on equals and hashCode to function correctly. HashMap is the workhorse: it hashes keys to find buckets, handles collisions with linked lists (treeified at 8 entries), and resizes when load factor exceeds 0.75. TreeMap keeps keys sorted using a red-black tree, enabling efficient range queries. ConcurrentHashMap provides thread-safe operations without locking the entire map, using CAS on individual buckets. HashSet is just a HashMap with a dummy value, and TreeSet wraps TreeMap. The equals/hashCode contract is non-negotiable: overriding equals without hashCode causes objects to vanish from hash-based collections.
+Maps associate keys with values, and Sets enforce uniqueness -- both rely on equals and hashCode to [function](/glossary/) correctly. [HashMap](/glossary/) is the workhorse: it hashes keys to find buckets, handles collisions with linked lists (treeified at 8 entries), and resizes when load factor exceeds 0.75. [TreeMap](/glossary/) keeps keys sorted using a red-black tree, enabling efficient range queries. ConcurrentHashMap provides thread-safe operations without locking the entire map, using CAS on individual buckets. [HashSet](/glossary/) is just a HashMap with a dummy value, and [TreeSet](/glossary/) wraps TreeMap. The equals/hashCode contract is non-negotiable: overriding equals without hashCode causes objects to vanish from hash-based collections.
 
 ## Cross-References
 
-- [Collections Framework](/04-collections/collections-framework/) -- List, Queue, and collection hierarchy
-- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and concurrent collections
+- [Collections Framework](/04-collections/collections-framework/) -- List, [Queue](/glossary/), and collection hierarchy
+- [Concurrency](/06-concurrency/concurrency/) -- ConcurrentHashMap and [concurrent collections](/glossary/)
 - [Streams API](/05-streams/streams-api/) -- stream operations on maps and sets
 
 ## Streams
@@ -7945,7 +7945,7 @@ Stream<String> present = Stream.ofNullable("hello");      // Stream["hello"]
 ### Collection.stream / Collection.parallelStream
 
 Every `Collection` implementation provides `stream()` and `parallelStream()` methods via the
-`Collection` interface default method.
+`Collection` [interface](/glossary/) default method.
 
 ```java
 List<String> names = List.of("Alice", "Bob", "Charlie");
@@ -8061,7 +8061,7 @@ terminal operation is invoked on the pipeline.
 
 ### filter
 
-Returns a stream containing only elements that match the given predicate.
+Returns a stream containing only elements that match the given [predicate](/glossary/).
 
 ```java
 List<String> longNames = names.stream()
@@ -8072,7 +8072,7 @@ List<String> longNames = names.stream()
 
 ### map
 
-Applies a function to each element, producing a stream of the results. The output stream may have a
+Applies a [function](/glossary/) to each element, producing a stream of the results. The output stream may have a
 different type than the input stream.
 
 ```java
@@ -8383,8 +8383,8 @@ String[] typedArray = names.stream().toArray(String[]::new);
 
 ## Collectors
 
-The `Collectors` utility class provides factory methods for common reduction operations. A
-`Collector` encapsulates the supplier, accumulator, combiner, and finisher functions that define a
+The `Collectors` utility [class](/glossary/) provides factory methods for common reduction operations. A
+`Collector` encapsulates the [supplier](/glossary/), accumulator, combiner, and finisher functions that define a
 mutable reduction.
 
 ### toList / toUnmodifiableList
@@ -8513,7 +8513,7 @@ Map<Boolean, Long> counts = names.stream()
 
 :::note
 (true/false). Use `groupingBy` when the classifier produces more than two categories or is not a
-boolean predicate. `partitioningBy` always creates both map entries (true and false), even if one
+[boolean](/glossary/) predicate. `partitioningBy` always creates both map entries (true and false), even if one
 group is empty. `groupingBy` only creates entries for groups that have at least one element.
 :::
 
@@ -8597,7 +8597,7 @@ Map<Integer, List<String>> employeesByLength = departments.stream()
 ### Design Decision: Why Parallel Streams Use ForkJoinPool
 
 Parallel streams use the common `ForkJoinPool` (accessed via `ForkJoinPool.commonPool()`) rather
-than creating a new thread pool for each parallel stream operation. This design decision was made
+than creating a new [thread](/glossary/) pool for each parallel stream operation. This design decision was made
 for three reasons:
 
 1. **Resource efficiency.** Creating and destroying thread pools is expensive. A shared pool
@@ -8702,7 +8702,7 @@ List<String> fileContents = filePaths.parallelStream()
 
 ## Optional
 
-`Optional<T>` is a container object that may or may not contain a non-null value. It was introduced
+`Optional<T>` is a container [object](/glossary/) that may or may not contain a non-null value. It was introduced
 in Java 8 to provide a more explicit way to represent the absence of a value, replacing the
 pervasive use of `null` as a sentinel.
 
@@ -8722,8 +8722,8 @@ method parameters, or collections.
 | Usage              | Recommended? | Reason                                                           |
 | ------------------ | :----------: | ---------------------------------------------------------------- |
 | Method return type |     Yes      | Forces caller to handle absence                                  |
-| Method parameter   |      No      | Adds complexity without benefit; use method overloading instead  |
-| Field              |      No      | Increases memory overhead (wrapper object), breaks serialization |
+| Method parameter   |      No      | Adds complexity without benefit; use [method overloading](/glossary/) instead  |
+| Field              |      No      | Increases memory overhead (wrapper object), breaks [serialization](/glossary/) |
 | Collection element |      No      | Use empty collection; `Optional` in collections is a code smell  |
 | Stream element     |      No      | Use `filter` and `flatMap` instead                               |
 
@@ -8974,7 +8974,7 @@ Concurrency is not parallelism. Concurrency is about _dealing with_ many things 
 is about _doing_ many things at once. A single-core processor running an event loop is concurrent
 but not parallel. A GPU running thousands of identical matrix multiplications is parallel but may
 not be concurrent in any meaningful sense. Java has supported concurrency since JDK 1.0 via the
-`Thread` class, and the platform has accumulated nearly three decades of concurrency primitives,
+`Thread` [class](/glossary/), and the platform has accumulated nearly three decades of concurrency primitives,
 each added to address the failure modes of its predecessors.
 
 The fundamental difficulty of concurrent programming is that the number of possible interleavings of
@@ -8987,7 +8987,7 @@ The Java Memory Model (JMM), introduced in JSR-133 (JDK 5), exists precisely to 
 
 ### Why the Memory Model Matters
 
-On modern hardware, a write to a variable by one thread is not instantly visible to all other
+On modern hardware, a write to a variable by one [thread](/glossary/) is not instantly visible to all other
 threads. Each CPU core has its own cache (L1, L2, L3), and the store buffer may hold writes that
 have not yet been flushed to main memory. Worse, the compiler and CPU may reorder instructions for
 optimization purposes, so even a program whose source code appears to execute operations in a
@@ -9031,14 +9031,14 @@ The JMM defines the following happens-before relationships:
 | **Thread join**    | All actions in a thread happen-before a return from `Thread.join()` on that thread.                  |
 | **Transitivity**   | If A happens-before B, and B happens-before C, then A happens-before C.                              |
 | **Interruption**   | `Thread.interrupt()` happens-before any thread detects that it has been interrupted.                 |
-| **Finalizer**      | The end of a constructor happens-before the start of a finalizer.                                    |
-| **Initialization** | The static initializer of a class happens-before any use of that class.                              |
+| **Finalizer**      | The end of a [constructor](/glossary/) happens-before the start of a finalizer.                                    |
+| **Initialization** | The [static](/glossary/) initializer of a class happens-before any use of that class.                              |
 
 </div>
 
 ### Safe Publication
 
-An object is said to be _safely published_ when a reference to it is made visible to other threads
+An [object](/glossary/) is said to be _safely published_ when a reference to it is made visible to other threads
 in a way that guarantees all threads see the object in its fully constructed state. Without safe
 publication, other threads may see a partially constructed object (the notorious "partially
 constructed object" problem).
@@ -9047,7 +9047,7 @@ There are exactly four ways to safely publish an object in Java:
 
 1. **Initializing a reference from a static initializer** -- class loading guarantees visibility.
 2. **Storing a reference to a `volatile` field or `AtomicReference`.**
-3. **Storing a reference to a final field** of a properly constructed object.
+3. **Storing a reference to a [final](/glossary/) field** of a properly constructed object.
 4. **Storing a reference to a field guarded by a lock.**
 
 ```java
@@ -9194,7 +9194,7 @@ stateDiagram-v2
 :::note
 CPU core" and "ready to execute but waiting for CPU time." The JVM delegates scheduling to the
 operating system, and the OS distinguishes between these two conditions (running vs. Runnable in the
-OS run queue). From the JVM's perspective, both are `RUNNABLE`.
+OS run [queue](/glossary/)). From the JVM's perspective, both are `RUNNABLE`.
 :::
 
 ## Synchronized
@@ -9370,7 +9370,7 @@ both write `1`Losing one increment. For atomic compound operations, use `AtomicI
 
 ### The Double-Checked Locking Idiom
 
-Before `volatile` was properly specified in JSR-133 (JDK 5), the double-checked locking idiom was
+Before `volatile` was properly specified in JSR-133 (JDK 5), the [double](/glossary/)-checked locking idiom was
 broken. The fix requires `volatile`:
 
 ```java
@@ -9407,10 +9407,10 @@ making it explicit ensures correctness across all JVMs.
 ### Why Raw Threads Are Wrong
 
 Creating a `new Thread()` for every unit of work is wrong for three reasons: (1) thread creation is
-expensive (each OS thread allocates a ~1MB stack and requires a system call), (2) there is no bound
+expensive (each OS thread allocates a ~1MB [stack](/glossary/) and requires a system call), (2) there is no bound
 on the number of concurrent threads, so a spike in load can exhaust system resources
 (OutOfMemoryError), and (3) there is no reuse -- threads are created and destroyed rather than being
-recycled. The `ExecutorService` abstraction solves all three problems.
+recycled. The `ExecutorService` [abstraction](/glossary/) solves all three problems.
 
 ### The Executors Factory
 
@@ -9495,7 +9495,7 @@ ThreadPoolExecutor executor = new ThreadPoolExecutor(
 
 `Future` is a read-only promise: you can call `get()` to block until the result is ready, but you
 cannot attach callbacks, compose multiple futures, or handle errors declaratively.
-`CompletableFuture<T>`Introduced in JDK 8, implements the `CompletionStage<T>` interface and
+`CompletableFuture<T>`Introduced in JDK 8, implements the `CompletionStage<T>` [interface](/glossary/) and
 provides a fluent API for composing asynchronous computations. It is to `Future` what `Stream` is to
 `Collection`: a composable, chainable abstraction that eliminates boilerplate.
 
@@ -9643,7 +9643,7 @@ counts.forEach(2, (key, value) -> {
 ```
 
 :::note
-reflects the state of the map at some point during or since the creation of the iterator. It will
+reflects the state of the map at some point during or since the creation of the [iterator](/glossary/). It will
 never throw `ConcurrentModificationException` and is guaranteed to see each element at most once,
 but it may miss elements that were added after the iterator was created.
 :::
@@ -9670,7 +9670,7 @@ for (String listener : listeners) {
 ### BlockingQueue
 
 `BlockingQueue` is a queue that supports blocking on `put()` (when full) and `take()` (when empty).
-It is the foundation of the producer-consumer pattern.
+It is the foundation of the producer-[consumer](/glossary/) pattern.
 
 ```java
 BlockingQueue<String> queue = new LinkedBlockingQueue<>(100);
@@ -9728,7 +9728,7 @@ String peek = queue.peek();  // non-blocking inspect -- returns null if empty
 
 ## Atomic Classes
 
-The `java.util.concurrent.atomic` package provides lock-free, thread-safe variables that support
+The `java.util.concurrent.atomic` [package](/glossary/) provides lock-free, thread-safe variables that support
 atomic read-modify-write operations. They are built on top of CPU-level CAS (compare-and-swap)
 instructions.
 
@@ -10031,7 +10031,7 @@ server handling 10,000 concurrent requests with platform threads requires 10,000
 the number of threads, and the application spends more time context-switching than doing useful
 work.
 
-The fundamental insight behind **Project Loom** (delivered as virtual threads in JDK 21) is that
+The fundamental insight behind **Project Loom** (delivered as [virtual threads](/glossary/) in JDK 21) is that
 most server applications spend the vast majority of their time **blocked on I/O** -- waiting for a
 database query, an HTTP response, or a file read. During this blocked time, the thread holds an OS
 thread and a ~1MB stack hostage, doing nothing. Virtual threads solve this by decoupling the
@@ -10157,7 +10157,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 Structured concurrency prevents thread leaks (you cannot forget to wait for a spawned task),
 propagates exceptions reliably, and makes the lifetime of concurrent tasks visible in the code
-structure (the scope is lexically scoped via try-with-resources).
+structure (the scope is lexically scoped via [try-with-resources](/glossary/)).
 
 ## Summary: Choosing the Right Primitive
 
@@ -10198,7 +10198,7 @@ structure (the scope is lexically scoped via try-with-resources).
 
 ## Intuition
 
-Concurrency is about managing multiple tasks that may execute interleaved on a single core or truly in parallel on multiple cores. The Java Memory Model defines happens-before relationships that guarantee when writes by one thread become visible to another -- without these guarantees, CPU caches and instruction reordering can cause threads to see stale data. Synchronized blocks acquire intrinsic locks that provide mutual exclusion, but they lack fairness, timeout, and multiple condition variables. Volatile guarantees visibility and ordering but not atomicity of compound operations. CompletableFuture chains asynchronous computations with a fluent API, and virtual threads decouple Java threads from OS threads so blocking I/O is cheap.
+Concurrency is about managing multiple tasks that may execute interleaved on a single core or truly in parallel on multiple cores. The Java Memory Model defines happens-before relationships that guarantee when writes by one thread become visible to another -- without these guarantees, CPU caches and instruction reordering can cause threads to see stale data. [Synchronized](/glossary/) blocks acquire intrinsic locks that provide mutual exclusion, but they lack fairness, timeout, and multiple condition variables. Volatile guarantees visibility and ordering but not atomicity of compound operations. [CompletableFuture](/glossary/) chains asynchronous computations with a fluent API, and virtual threads decouple Java threads from OS threads so blocking I/O is cheap.
 
 ## Cross-References
 
@@ -10258,7 +10258,7 @@ public class Counter {
 
 **Fair vs Non-fair locking:**
 
-- **Non-fair (default):** Threads can barge, a newly arriving thread may acquire the lock before a
+- **Non-fair (default):** Threads can barge, a newly arriving [thread](/glossary/) may acquire the lock before a
   waiting thread. Higher throughput because threads do not need to be woken up and immediately put
   back to sleep.
 - **Fair:** Threads acquire the lock in the order they requested it. Lower throughput due to
@@ -10593,7 +10593,7 @@ Use `volatile` for:
 
 - **Flags and status indicators**, one thread writes, others read (shutdown flags, initialization
   flags).
-- **One-shot publication**, writing a reference to a fully constructed object exactly once.
+- **One-shot publication**, writing a reference to a fully constructed [object](/glossary/) exactly once.
 - **Read-heavy counters** where approximate accuracy is acceptable (use `AtomicInteger` instead if
   exactness is required).
 
@@ -10627,7 +10627,7 @@ public class SafeCounter {
 ### `ConcurrentHashMap`
 
 The workhorse concurrent map. JDK 8+ uses a lock-free CAS-based approach for most operations, with
-Synchronized blocks only on individual buckets during resize.
+[Synchronized](/glossary/) blocks only on individual buckets during resize.
 
 ```java
 ConcurrentHashMap<String, Long> wordCounts = new ConcurrentHashMap<>();
@@ -10663,8 +10663,8 @@ And `null` values. This is a deliberate design decision, `null` is ambiguous in 
 
 ### `ConcurrentLinkedQueue`
 
-An unbounded, thread-safe, FIFO queue based on a linked list. Uses lock-free CAS for all operations.
-`ConcurrentLinkedDeque` is the double-ended variant.
+An unbounded, thread-safe, FIFO [queue](/glossary/) based on a linked [list](/glossary/). Uses lock-free CAS for all operations.
+`ConcurrentLinkedDeque` is the [double](/glossary/)-ended variant.
 
 ```java
 ConcurrentLinkedQueue<Task> queue = new ConcurrentLinkedQueue<>();
@@ -10695,12 +10695,12 @@ listeners.add(newListener);
 ```
 
 :::caution
-Iterator operates on a snapshot and does not reflect modifications made during iteration.
+[Iterator](/glossary/) operates on a snapshot and does not reflect modifications made during iteration.
 :::
 
 ### Blocking Queues
 
-Blocking queues are designed for producer-consumer patterns. `put` blocks when full, `take` blocks
+Blocking queues are designed for producer-[consumer](/glossary/) patterns. `put` blocks when full, `take` blocks
 when empty.
 
 <div class="table-wrap">
@@ -10948,7 +10948,7 @@ if (deadlockedThreads != null) {
 
 ## Virtual Threads Integration
 
-Project Loom (JDK 21) introduces virtual threads, lightweight threads managed by the JVM, not the
+Project Loom (JDK 21) introduces [virtual threads](/glossary/), lightweight threads managed by the JVM, not the
 OS. Virtual threads make blocking operations cheap, reducing the need for complex asynchronous
 Programming.
 
@@ -11139,7 +11139,7 @@ Preferences; they carry semantic weight that the compiler, runtime, and human re
 
 ### Packages
 
-Package names are all lowercase, with components separated by dots. No underscores, no mixed case.
+[Package](/glossary/) names are all lowercase, with components separated by dots. No underscores, no mixed case.
 The reverse domain name convention (`com.example.project`) remains the standard, though many
 Open-source projects use shorter forms (`org.apache.commons`, `io.netty`).
 
@@ -11156,7 +11156,7 @@ Preferable because it describes the _domain_ of the types within.
 
 ### Classes and Interfaces
 
-Classes use **PascalCase** (also called UpperCamelCase). Interface names follow the same convention.
+Classes use **PascalCase** (also called UpperCamelCase). [Interface](/glossary/) names follow the same convention.
 There is no universal suffix convention for interfaces; some codebases use a trailing `I`
 (`IUserService`), but this is not standard Java practice and is actively discouraged by the Google
 Java Style Guide. Prefer descriptive names:
@@ -11168,8 +11168,8 @@ public abstract class AbstractShape { }
 public class RuntimeException extends Exception { }
 ```
 
-Abstract classes sometimes carry the `Abstract` prefix, and exception classes carry the `Exception`
-Suffix. Utility classes (classes with only static methods) should be named for what they _provide_,
+Abstract classes sometimes carry the `Abstract` prefix, and [exception](/glossary/) classes carry the `Exception`
+Suffix. Utility classes (classes with only [static](/glossary/) methods) should be named for what they _provide_,
 Not that they are utilities: `Collections`. Not `CollectionUtils`.
 
 ### Methods
@@ -11184,13 +11184,13 @@ public boolean isAuthenticated() { }
 public static <T> List<T> unmodifiableList(List<? extends T> list) { }
 ```
 
-Boolean-returning methods conventionally begin with `is`, `has`, `can`, `should` or `will`. Accessors for
+[Boolean](/glossary/)-returning methods conventionally begin with `is`, `has`, `can`, `should` or `will`. Accessors for
 non-boolean fields use the `get` prefix; mutators use `set`. These conventions are Required for
 JavaBeans property introspection and are relied upon by frameworks like Spring, Jackson, and JPA.
 
 ### Constants
 
-Constants are `static final` fields whose value is an immutable object or primitive. They use
+Constants are `static final` fields whose value is an immutable [object](/glossary/) or primitive. They use
 **SCREAMING_SNAKE_CASE** with words separated by underscores:
 
 ```java
@@ -11303,7 +11303,7 @@ Contexts. For small projects or libraries, layer-first packaging remains accepta
 
 ### Class Structure
 
-The conventional ordering of members within a class, as recommended by the Google Java Style Guide:
+The conventional ordering of members within a [class](/glossary/), as recommended by the Google Java Style Guide:
 
 1. Static fields
 2. Static initializer blocks
@@ -11498,7 +11498,7 @@ class UserServiceTest {
 }
 ```
 
-The lifecycle annotations `@BeforeEach`, `@AfterEach`, `@BeforeAll` and `@AfterAll` control setup And
+The lifecycle [annotations](/glossary/) `@BeforeEach`, `@AfterEach`, `@BeforeAll` and `@AfterAll` control setup And
 teardown. `@BeforeAll` methods must be `static` unless the test class is annotated with
 `@TestInstance(Lifecycle.PER_CLASS)`.
 
@@ -11643,7 +11643,7 @@ public class PaymentService {
 
 ### SLF4J + Logback
 
-SLF4J (Simple Logging Facade for Java) is a logging abstraction, not an implementation. Logback is a
+SLF4J (Simple Logging Facade for Java) is a logging [abstraction](/glossary/), not an implementation. Logback is a
 Logging implementation that natively implements SLF4J. This separation means your code depends on
 the SLF4J API (which is stable and minimal) while the actual logging backend can be swapped without
 Changing any application code.
@@ -11667,7 +11667,7 @@ public class PaymentService {
 }
 ```
 
-The `{}` parameterized formatting is the critical difference. SLF4J defers string concatenation to
+The `{}` parameterized formatting is the critical difference. SLF4J defers [string](/glossary/) concatenation to
 the logging framework, which first checks whether the log level is enabled. If `INFO` is disabled,
 The string concatenation never occurs. With JUL or `System.out.println`. The concatenation happens
 Unconditionally, wasting CPU cycles and allocating objects that are immediately discarded.
@@ -11700,8 +11700,8 @@ Production code; it cannot be filtered by log level, redirected to files, or for
 ### Singleton
 
 The Singleton pattern restricts instantiation of a class to a single instance. In modern Java, the
-Preferred approach is the **enum singleton**, which is immune to reflection-based attacks and
-Serialization breakage:
+Preferred approach is the **[enum](/glossary/) singleton**, which is immune to [reflection](/glossary/)-based attacks and
+[Serialization](/glossary/) breakage:
 
 ```java
 public enum DatabaseConnectionPool {
@@ -11724,12 +11724,12 @@ public enum DatabaseConnectionPool {
 
 The enum approach works because the JVM guarantees that enum constants are initialized exactly once,
 And the serialization mechanism handles enum instances specially (they are identified by name, not
-by serialized field data). A traditional class-based singleton with a private constructor can be
-Broken by reflection (`Constructor.setAccessible(true)`) and by deserialization (which creates a new
+by serialized field data). A traditional class-based singleton with a private [constructor](/glossary/) can be
+Broken by reflection (`Constructor.setAccessible(true)`) and by [deserialization](/glossary/) (which creates a new
 Instance unless `readResolve` is implemented).
 
 :::caution
-Expensive resources (connection pools, thread pools). They are inappropriate for stateful objects
+Expensive resources (connection pools, [thread](/glossary/) pools). They are inappropriate for stateful objects
 that represent business domain concepts, because a global mutable singleton is essentially a hidden
 Global variable that makes testing difficult and introduces hidden coupling between unrelated parts
 of the codebase.
@@ -11895,7 +11895,7 @@ public record HttpRequest(
 ### Strategy
 
 The Strategy pattern defines a family of algorithms, encapsulates each one, and makes them
-Interchangeable. The key insight is that it replaces conditional logic with polymorphism:
+Interchangeable. The key insight is that it replaces conditional logic with [polymorphism](/glossary/):
 
 ```java
 public interface PricingStrategy {
@@ -12081,7 +12081,7 @@ A non-obvious return type), spell out the type.
 
 ### Records
 
-Records (Java 16+) are immutable data carriers that eliminate boilerplate for classes that are
+[Records](/glossary/) (Java 16+) are immutable data carriers that eliminate boilerplate for classes that are
 Primarily data holders:
 
 ```java
@@ -12095,7 +12095,7 @@ public record User(Long id, String email, String name, Instant createdAt) {
 }
 ```
 
-A record automatically generates: a canonical constructor, accessor methods (`email()`. Not
+A [record](/glossary/) automatically generates: a canonical constructor, accessor methods (`email()`. Not
 `getEmail()`), `equals`, `hashCode` and `toString`. The compact constructor syntax
 (`public User { ... }`) allows validation without declaring fields or assigning parameters.
 
@@ -12105,8 +12105,8 @@ Behavior, but ideal for DTOs, value objects, method return types, and keys in co
 
 ### Sealed Classes
 
-Sealed classes (Java 17+) restrict which classes can extend or implement them, providing exhaustive
-Pattern matching:
+[Sealed classes](/glossary/) (Java 17+) restrict which classes can extend or implement them, providing exhaustive
+[Pattern matching](/glossary/):
 
 ```java
 public sealed interface Shape
@@ -12118,7 +12118,7 @@ public record Triangle(double base, double height) implements Shape { }
 ```
 
 The `permits` clause lists exactly which classes can implement the sealed interface. These permitted
-Subclasses must be in the same module (if the sealed class is in a named module) or the same package
+Subclasses must be in the same module (if the [sealed class](/glossary/) is in a named module) or the same package
 (if in the unnamed module). Each permitted subclass must be declared `final`, `sealed` or `non-sealed`.
 
 ### Pattern Matching for `instanceof`
@@ -12191,7 +12191,7 @@ double area = switch (shape) {
 
 ### Text Blocks
 
-Text blocks (Java 15+) provide a multiline string literal without escape sequences:
+[Text blocks](/glossary/) (Java 15+) provide a multiline string literal without escape sequences:
 
 ```java
 String json = """
@@ -12264,7 +12264,7 @@ by sealing), do not provide setters, and ensure that all mutable state reachable
 
 ### Favor Composition Over Inheritance
 
-Inheritance creates a tight coupling between the subclass and the superclass. A change in the
+[Inheritance](/glossary/) creates a tight coupling between the subclass and the superclass. A change in the
 Superclass's implementation can break subclasses that depend on its internal behavior, even if the
 Subclass never overrides the affected methods. This is known as the **fragile base class problem**.
 
@@ -12365,7 +12365,7 @@ Changed, renamed, or deleted without any impact on callers.
 ### Program to Interfaces
 
 "Program to an interface, not an implementation" means that the declared type of a variable,
-Parameter, or return value should be the most general interface or abstract class that provides the
+Parameter, or return value should be the most general interface or [abstract class](/glossary/) that provides the
 Required behavior:
 
 ```java
@@ -12419,7 +12419,7 @@ configuration. The most important categories of flags are:
 Setting `-Xms` equal to `-Xmx` eliminates the overhead of heap resizing at runtime. The JVM will
 Never need to expand or contract the heap, which reduces GC pauses caused by allocation failures.
 
-**Garbage collection:**
+**[Garbage collection](/glossary/):**
 
 ```bash
 # G1GC (default in Java 9+, good general-purpose collector)
@@ -12453,7 +12453,7 @@ Unacceptable.
 
 ### JIT Compiler
 
-The JVM's Just-In-Time compiler translates frequently executed bytecode into native machine code.
+The JVM's Just-In-Time compiler translates frequently executed [bytecode](/glossary/) into native machine code.
 The two JIT compilers are C1 (client compiler, optimized for fast startup and low footprint) and C2
 (server compiler, optimized for peak throughput).
 
@@ -12533,9 +12533,9 @@ URL: https://java.wyattau.com/08-modern-java/records-sealed-patterns/
 
 ## Records (JEP 395, Java 16)
 
-A record is a transparent carrier for immutable data. The compiler generates the constructor, field
+A [record](/glossary/) is a transparent carrier for immutable data. The compiler generates the [constructor](/glossary/), field
 Accessors, `equals`, `hashCode` and `toString` from a single declaration. This eliminates the Single
-largest source of boilerplate in Java: the dumb data class.
+largest source of boilerplate in Java: the dumb data [class](/glossary/).
 
 ### Syntax and Basic Usage
 
@@ -12598,7 +12598,7 @@ Implementation is consistent with `equals` by contract.
 ### Compact Constructors
 
 A compact constructor lets you validate or normalize components without repeating the parameter
-List:
+[List](/glossary/):
 
 ```java
 public record Age(int value) {
@@ -12647,7 +12647,7 @@ Directly. The accessor intercept is the only change.
 
 ### Additional Fields and Methods
 
-Records can have static fields, static methods, and instance methods. They cannot have instance
+[Records](/glossary/) can have [static](/glossary/) fields, static methods, and instance methods. They cannot have instance
 Fields beyond the record components:
 
 ```java
@@ -12670,8 +12670,8 @@ Immutable. Allowing mutable instance state would violate that contract.
 ### Serialization
 
 Records implement `java.io.Serializable` if they choose to (by declaring `implements Serializable`).
-The serialization mechanism is different from regular classes: the canonical constructor is used for
-Deserialization, which means validation in the compact constructor is enforced during
+The [serialization](/glossary/) mechanism is different from regular classes: the canonical constructor is used for
+[Deserialization](/glossary/), which means validation in the compact constructor is enforced during
 Deserialization. This closes a long-standing attack vector where malicious serialized data could
 Bypass constructor validation.
 
@@ -12698,7 +12698,7 @@ public record AuthToken(String token, long expiryEpochMs) implements Serializabl
 | Mutability              | Enforced immutable     | Enforced immutable               |
 | Extensibility           | Can extend `Record`    | Can extend any class             |
 | Compact constructors    | Yes                    | No (use `@Builder` etc.)         |
-| Deserialization safety  | Validates on read      | Uses reflection, can be bypassed |
+| Deserialization safety  | Validates on read      | Uses [reflection](/glossary/), can be bypassed |
 | IDE support             | Native                 | Requires plugin                  |
 | Framework compatibility | Full (standard Java)   | May need annotation processing   |
 
@@ -12743,8 +12743,8 @@ public record Result<T, E>(T value, E error) {
 
 ## Sealed Classes (JEP 409, Java 17)
 
-A sealed class restricts which other classes or interfaces can extend or implement it. This makes
-Class hierarchies explicit and enables the compiler to enforce exhaustiveness in pattern matching.
+A [sealed class](/glossary/) restricts which other classes or interfaces can extend or implement it. This makes
+Class hierarchies explicit and enables the compiler to enforce exhaustiveness in [pattern matching](/glossary/).
 
 ### Syntax
 
@@ -12767,7 +12767,7 @@ public final class Triangle extends Shape {
 ```
 
 Permitted subclasses must be in the same module (if the sealed class is in a named module) or the
-Same package (if in the unnamed module). Each permitted subclass must use exactly one of three
+Same [package](/glossary/) (if in the unnamed module). Each permitted subclass must use exactly one of three
 Modifiers:
 
 - **`final`** -- cannot be extended further
@@ -12836,8 +12836,8 @@ public final class JsonCodec implements Codec {
 
 ### Migration from Abstract Classes
 
-Before sealed classes, modeling a closed hierarchy required either abstract classes with
-Package-private constructors (fragile, not enforced by the compiler) or enum singletons (verbose for
+Before [sealed classes](/glossary/), modeling a closed hierarchy required either abstract classes with
+Package-private constructors (fragile, not enforced by the compiler) or [enum](/glossary/) singletons (verbose for
 Stateful types). Sealed classes give you the closed hierarchy guarantee of enums with the
 Flexibility of regular class hierarchies:
 
@@ -13062,8 +13062,8 @@ static void process(Shape shape) {
 
 ## Text Blocks (JEP 378, Java 15)
 
-Text blocks provide a way to write multi-line strings without escape sequences for newlines and
-Quotes. They use triple double quotes as delimiters.
+[Text blocks](/glossary/) provide a way to write multi-line strings without escape sequences for newlines and
+Quotes. They use triple [double](/glossary/) quotes as delimiters.
 
 ### Basic Syntax
 
@@ -13149,7 +13149,7 @@ String bad = """
 ### Records Are Not Always a Drop-In Replacement
 
 Records cannot extend other classes (they implicitly extend `java.lang.Record`). If you need
-Inheritance, use a regular class. Records also cannot have mutable state -- if your data carrier
+[Inheritance](/glossary/), use a regular class. Records also cannot have mutable state -- if your data carrier
 Needs to be mutated after construction, a record is the wrong tool.
 
 ```java
@@ -13169,7 +13169,7 @@ be at least package-private.
 
 ### Pattern Variables and Effectively Final
 
-Pattern variables introduced by `instanceof` are effectively final. You cannot reassign them:
+Pattern variables introduced by `instanceof` are effectively [final](/glossary/). You cannot reassign them:
 
 ```java
 if (obj instanceof String s) {
@@ -13209,7 +13209,7 @@ Always prefer arrow syntax unless you deliberately need fall-through.
 | 355 | Text Blocks (preview)            | 13           | Preview  |
 | 368 | Text Blocks (second preview)     | 14           | Preview  |
 | 378 | Text Blocks                      | 15           | Standard |
-| 305 | Pattern Matching for instanceof  | 14           | Preview  |
+| 305 | Pattern Matching for [instanceof](/glossary/)  | 14           | Preview  |
 | 375 | Pattern Matching for instanceof  | 15           | Preview  |
 | 394 | Pattern Matching for instanceof  | 16           | Standard |
 | 325 | Switch Expressions (preview)     | 12           | Preview  |
@@ -13241,11 +13241,11 @@ underlying theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), inheritance, [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
-- exception handling
-- the JVM and garbage collection
+- [exception](/glossary/) handling
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 
@@ -13255,7 +13255,7 @@ Records are concise data carriers where the compiler generates the constructor, 
 
 ## Cross-References
 
-- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and Object methods
+- [Classes and Inheritance](/03-object-oriented/classes/) -- class declarations and [Object](/glossary/) methods
 - [Inheritance and Polymorphism](/03-object-oriented/inheritance-polymorphism/) -- abstract classes and interfaces
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/) -- switch expressions and pattern matching
 
@@ -13277,8 +13277,8 @@ URL: https://java.wyattau.com/08-modern-java/virtual-threads-structured-concurre
 
 ### The Problem with Platform Threads
 
-A platform thread in Java maps 1:1 to an operating system thread. OS threads are expensive
-Resources: each consumes a stack (default 1 MB on 64-bit JVMs), kernel metadata, and scheduling
+A platform [thread](/glossary/) in Java maps 1:1 to an operating system thread. OS threads are expensive
+Resources: each consumes a [stack](/glossary/) (default 1 MB on 64-bit JVMs), kernel metadata, and scheduling
 Overhead. A machine with 8 GB of RAM can run roughly 8,000 threads before exhausting memory on stack
 Space alone. In practice, the scheduler overhead degrades performance long before that.
 
@@ -13288,13 +13288,13 @@ Stack sits in memory doing nothing. The traditional solution -- thread pools bou
 Reasonable size (200-500 threads) -- works but introduces complexity: every blocking operation must
 be non-blocking or async, and async code is hard to write, hard to read, and hard to debug.
 
-Virtual threads solve this by decoupling the Java-level thread from the OS thread.
+[Virtual threads](/glossary/) solve this by decoupling the Java-level thread from the OS thread.
 
 ### What Is a Virtual Thread
 
 A virtual thread is a lightweight thread managed by the JVM rather than the operating system. It has
 its own stack, its own thread-local variables, and its own interrupt state -- but the stack is
-Allocated on the heap as a linked list of stack frames (called "continuations"), not as a contiguous
+Allocated on the heap as a linked [list](/glossary/) of stack frames (called "continuations"), not as a contiguous
 Block of memory. When a virtual thread blocks on I/O, the JVM unmounts it from its carrier (the OS
 Thread) and mounts a different virtual thread. When the I/O completes, the JVM remounts the original
 Virtual thread, potentially on a different carrier.
@@ -13585,7 +13585,7 @@ public class OrderService {
 
 1. **Memory consumption**: Each virtual thread gets its own copy. With millions of virtual threads,
    this is unsustainable.
-2. **Inheritance**: `ThreadLocal` values are inherited by child threads, which is often undesirable.
+2. **[Inheritance](/glossary/)**: `ThreadLocal` values are inherited by child threads, which is often undesirable.
 3. **Mutation**: `ThreadLocal` values are mutable, making it easy to introduce subtle bugs.
 4. **Lifetime**: `ThreadLocal` values live as long as the thread. Virtual threads in a per-task
    executor are short-lived, so cleanup is frequent but not automatic.
@@ -13948,7 +13948,7 @@ Thread[#42,ForkJoinPool-1-worker-1] pinned at:
     com.example.Handler.process(Handler.java:45)
 ```
 
-This tells you exactly where to add `ReentrantLock` or restructure the synchronized block.
+This tells you exactly where to add `ReentrantLock` or restructure the [synchronized](/glossary/) block.
 
 ### Monitoring Virtual Thread Count
 
@@ -14104,7 +14104,7 @@ public UserData fetchUserData(String userId) throws Exception {
 - [Collections Framework](/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
 - [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/)
-  -- pattern matching used in structured concurrency
+  -- [pattern matching](/glossary/) used in structured concurrency
 - [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
@@ -14115,11 +14115,11 @@ underlying theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), inheritance, [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
-- exception handling
-- the JVM and garbage collection
+- [exception](/glossary/) handling
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 
@@ -14153,7 +14153,7 @@ URL: https://java.wyattau.com/09-jvm-internals/class-loading-memory/
 
 ### The Delegation Model
 
-The JVM uses a hierarchical class loading architecture with parent-delegation. When a class loader
+The JVM uses a hierarchical [class](/glossary/) loading architecture with parent-delegation. When a class loader
 Receives a request to load a class, it first delegates the request to its parent. Only if the parent
 cannot find the class does the child attempt to load it. This ensures that core JDK classes (like
 `java.lang.Object`) are always loaded by the bootstrap class loader, preventing a malicious class
@@ -14242,7 +14242,7 @@ public class EncryptedClassLoader extends ClassLoader {
 
 `Class.forName(String name)` loads and initializes a class. The two-argument form
 `Class.forName(String name, boolean initialize, ClassLoader loader)` loads the class but optionally
-Skips static initialization:
+Skips [static](/glossary/) initialization:
 
 ```java
 // Load and initialize (runs static initializers)
@@ -14259,16 +14259,16 @@ in most cases.
 ### Lazy Loading and Linking
 
 Classes are loaded lazily: the JVM does not load all classes at startup. A class is loaded when it
-is first actively used (instantiation, static field access, static method invocation, reflection).
+is first actively used (instantiation, static field access, static method invocation, [reflection](/glossary/)).
 The process has three phases:
 
-1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` object.
-2. **Linking**: Verify bytecode, prepare static fields (allocate memory, set to defaults), resolve
+1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` [object](/glossary/).
+2. **Linking**: Verify [bytecode](/glossary/), prepare static fields (allocate memory, set to defaults), resolve
    symbolic references.
 3. **Initialization**: Execute static initializers (`&lt;clinit&gt;` methods) and static field
    assignments.
 
-Verification catches malformed class files, stack overflow attacks, and type safety violations
+Verification catches malformed class files, [stack](/glossary/) overflow attacks, and type safety violations
 before any code executes. This is why the JVM is inherently safer than languages that load and
 Execute native code directly.
 
@@ -14318,7 +14318,7 @@ survivor spaces is controlled by `-XX:SurvivorRatio=8` (Eden is 8 parts, each su
 
 ### Stack
 
-Each thread has its own stack, which holds frames. Each frame contains local variables, operand
+Each [thread](/glossary/) has its own stack, which holds frames. Each frame contains local variables, operand
 Stack, and a reference to the constant pool of the method being executed. Stack memory is not
 Garbage collected -- it is allocated and freed as frames are pushed and popped.
 
@@ -14327,13 +14327,13 @@ java -Xss512k MyApp  # Thread stack size: 512 KB (default is ~1 MB on 64-bit)
 ```
 
 A `StackOverflowError` occurs when the stack cannot accommodate a new frame (deep recursion). Each
-Virtual thread has a heap-allocated stack that grows on demand, so virtual threads do not have this
+Virtual thread has a heap-allocated stack that grows on demand, so [virtual threads](/glossary/) do not have this
 Problem.
 
 ### Metaspace
 
 Metaspace (introduced in Java 8, replacing PermGen) stores class metadata: the `Class` object,
-Method bytecodes, constant pool, field and method definitions, and annotations. Metaspace is
+Method bytecodes, constant pool, field and method definitions, and [annotations](/glossary/). Metaspace is
 Allocated from native memory, not the Java heap, and it grows dynamically (unlike PermGen, which had
 A fixed maximum size).
 
@@ -14380,7 +14380,7 @@ Foundational assumption behind all modern JVM garbage collectors.
 
 ### GC Roots
 
-Garbage collection starts from GC roots -- objects that are always reachable. Anything not reachable
+[Garbage collection](/glossary/) starts from GC roots -- objects that are always reachable. Anything not reachable
 from a GC root is garbage. GC roots include:
 
 - Local variables on the stack of live threads
@@ -14492,7 +14492,7 @@ Do not use CMS in new code. Use G1, ZGC, or Shenandoah.
 ### Metaspace vs PermGen
 
 Before Java 8, class metadata was stored in PermGen, a fixed-size region of the heap. `String`
-Literals were also stored in PermGen (in the string pool). PermGen had a fixed maximum size
+Literals were also stored in PermGen (in the [string](/glossary/) pool). PermGen had a fixed maximum size
 (`-XX:MaxPermSize`), and `OutOfMemoryError: PermGen` was a common failure mode for applications with
 many classes.
 
@@ -14580,7 +14580,7 @@ jvisualvm  # Launch VisualVM
 ```
 
 **Java Mission Control / Flight Recorder**: Low-overhead production profiling. Flight Recorder
-Records events (GC pauses, method profiling, allocation, I/O) with less than 1% overhead.
+[Records](/glossary/) events (GC pauses, method profiling, allocation, I/O) with less than 1% overhead.
 
 ```bash
 # Start Flight Recording for 60 seconds
@@ -14779,7 +14779,7 @@ Shenandoah's algorithm phases:
 
 1. **Init Mark (STW)**: Scan roots to find initial set of live objects.
 2. **Concurrent Mark**: Trace the object graph concurrently.
-3. **Final Mark (STW)**: Process any SATB updates from the concurrent phase.
+3. **[Final](/glossary/) Mark (STW)**: Process any SATB updates from the concurrent phase.
 4. **Concurrent Evacuation**: Copy live objects from regions with low liveness to compact regions.
 5. **Init Update Refs (STW)**: Prepare for reference updates.
 6. **Concurrent Update Refs**: Update all references from old locations to new locations.
@@ -14859,7 +14859,7 @@ URL: https://java.wyattau.com/09-jvm-internals/garbage-collection/
 
 ### What Is Garbage?
 
-An object is garbage when it is no longer reachable from any live thread through any chain of
+An [object](/glossary/) is garbage when it is no longer reachable from any live [thread](/glossary/) through any chain of
 References. The JVM determines this through **reachability analysis**, starting from a set of root
 Objects and tracing all objects transitively reachable from those roots.
 
@@ -14868,9 +14868,9 @@ Objects and tracing all objects transitively reachable from those roots.
 GC roots are the starting points for reachability analysis. An object is reachable if there is a
 Path from at least one GC root. The primary categories of GC roots:
 
-1. **Stack-local variables and method parameters**. References on the call stack of each thread.
-2. **Static fields**. References stored in class metadata (loaded by any class loader).
-3. **JNI references**. References held by native code through the Java Native Interface.
+1. **[Stack](/glossary/)-local variables and method parameters**. References on the call stack of each thread.
+2. **[Static](/glossary/) fields**. References stored in [class](/glossary/) metadata (loaded by any class loader).
+3. **JNI references**. References held by native code through the Java Native [Interface](/glossary/).
 4. **JNI global references**. Explicitly created global references in native code.
 5. **Thread objects**. Every live thread is a GC root (its stack contains references).
 6. **`final` fields** in objects reachable from roots (finalizers also contribute).
@@ -15204,7 +15204,7 @@ Metrics to watch:
 4. **Internal caches without eviction**, `HashMap` used as a cache without size limits or eviction
    policy.
 5. **`ThreadLocal` in thread pools**. Values not cleaned up when tasks complete.
-6. **String interning**. Interning unbounded unique strings.
+6. **[String](/glossary/) interning**. Interning unbounded unique strings.
 
 ### Detection with Heap Dumps
 
@@ -15399,7 +15399,7 @@ and is transparent to the application.
 -XX:StringDeduplicationAgeThreshold=3  # deduplicate strings promoted at least 3 GC cycles ago
 ```
 
-Deduplication works by maintaining a queue of candidate `String` objects. During a GC pause, the JVM
+Deduplication works by maintaining a [queue](/glossary/) of candidate `String` objects. During a GC pause, the JVM
 Compares the backing `byte[]` of candidate strings. If a duplicate is found, the JVM replaces the
 Duplicate's reference to point to the canonical array. The old array becomes garbage and is
 Collected in a subsequent GC cycle.
@@ -15579,7 +15579,7 @@ Normally unused because no system has 2^48 bytes of addressable memory) to store
 | ----- | -------------------------------------------------- |
 | 0-41  | Object address (4 TB addressable)                  |
 | 42-43 | Metadata (Finalizable, Remapped, Marked1, Marked0) |
-| 44-62 | Unused (reserved for future use)                   |
+| 44-62 | Unused (reserved for [future](/glossary/) use)                   |
 | 63    | Unused                                             |
 
 </div>
@@ -15674,7 +15674,7 @@ java -XX:+UseZGC \
 
 ## Intuition
 
-Garbage collection is the JVM's automatic memory manager. It traces from GC roots (stack variables, static fields, JNI references) to find all reachable objects, then reclaims memory from unreachable ones. The generational hypothesis says most objects die young, so the heap is split into young and old generations. The young generation uses a copying collector for speed, while the old generation uses a mark-sweep-compact collector for space efficiency. The goal is to maximize throughput while keeping pause times short.
+[Garbage collection](/glossary/) is the JVM's automatic memory manager. It traces from GC roots (stack variables, static fields, JNI references) to find all reachable objects, then reclaims memory from unreachable ones. The generational hypothesis says most objects die young, so the heap is split into young and old generations. The young generation uses a copying collector for speed, while the old generation uses a mark-sweep-compact collector for space efficiency. The goal is to maximize throughput while keeping pause times short.
 
 ## Worked Examples
 
@@ -15706,7 +15706,7 @@ URL: https://java.wyattau.com/09-jvm-internals/jit-compilation/
 
 ## Interpreter vs JIT Compilation
 
-Java source code is compiled to bytecode (`.class` files) by `javac`. The JVM then has two ways to
+Java source code is compiled to [bytecode](/glossary/) (`.class` files) by `javac`. The JVM then has two ways to
 Execute that bytecode: interpretation and JIT (Just-In-Time) compilation.
 
 **Interpretation** reads each bytecode instruction, decodes it, and executes it. It is simple and
@@ -15714,7 +15714,7 @@ Portable but slow -- each instruction dispatch has overhead, and there is no opp
 Optimization across instruction boundaries.
 
 **JIT compilation** translates bytecode into native machine code at runtime. The compiled code runs
-At native speed, and the JIT can perform optimizations based on runtime profiling data that a static
+At native speed, and the JIT can perform optimizations based on runtime profiling data that a [static](/glossary/)
 Compiler (like `javac` or a C++ compiler) cannot see.
 
 The JVM starts by interpreting all methods. As a method is executed repeatedly, the JVM's profiling
@@ -15791,7 +15791,7 @@ might never be called enough times to cross the invocation threshold, but the lo
 Millions of times. The back-edge counter counts each iteration of a loop (each time control jumps
 Back to the loop header).
 
-When the back-edge counter crosses the threshold, the JVM performs **On-Stack Replacement (OSR)**:
+When the back-edge counter crosses the threshold, the JVM performs **On-[Stack](/glossary/) Replacement (OSR)**:
 It compiles the loop body while the loop is still executing and replaces the interpreted loop with
 the compiled version mid-execution. The stack frame is rewritten to continue execution in the
 Compiled code.
@@ -15853,11 +15853,11 @@ Hot methods with frequent calls are inlined even if they exceed the size limit (
 
 ### Escape Analysis
 
-Escape analysis determines whether an object is accessible outside the method that created it. If an
+Escape analysis determines whether an [object](/glossary/) is accessible outside the method that created it. If an
 Object does not escape (it is only used locally), the JIT can:
 
 1. **Eliminate the allocation entirely** (stack allocation or scalar replacement).
-2. **Remove synchronization** on objects that do not escape (because no other thread can access
+2. **Remove synchronization** on objects that do not escape (because no other [thread](/glossary/) can access
    them).
 3. **Eliminate field accesses** and replace them with local variables.
 
@@ -16008,7 +16008,7 @@ for (int i = 0; i &lt; data.length; i++) {
 ### When Compiled Code Is Invalidated
 
 The JIT makes assumptions based on profiling data: that a virtual call always targets the same
-Class, that a branch is always taken, that a type check always succeeds. If these assumptions become
+[Class](/glossary/), that a branch is always taken, that a type check always succeeds. If these assumptions become
 Invalid (due to class loading, field modification, or changes in runtime behavior), the compiled
 Code must be **deoptimized**: the JVM discards the compiled native code and reverts to interpreted
 Execution.
@@ -16019,7 +16019,7 @@ Common triggers:
   code is no longer correct.
 - **Abstract method implementation**: An abstract method was called on a concrete type, and a new
   implementation is loaded.
-- **Interface method dispatch**: A class implements a new interface, changing the dispatch target.
+- **[Interface](/glossary/) method dispatch**: A class implements a new interface, changing the dispatch target.
 - **Field type change**: A field that always contained `String` suddenly contains `Integer`.
 - **OSR entry/exit**: OSR-compiled code may be deoptimized when the loop exits and execution returns
   to the interpreter.
@@ -16080,7 +16080,7 @@ native-image -H:Name=myapp -cp myapp.jar com.example.Main
 - **No profile-guided optimization**: The AOT compiler does not have runtime profiling data. It
   cannot inline virtual calls that are monomorphic at runtime, cannot eliminate branches that are
   never taken, and cannot perform escape analysis based on actual allocation patterns.
-- **Closed-world assumption**: All classes must be known at build time. Reflection, dynamic proxies,
+- **Closed-world assumption**: All classes must be known at build time. [Reflection](/glossary/), dynamic proxies,
   and classpath scanning require explicit configuration (reflection configs, resource configs, proxy
   configs). This is a significant maintenance burden for frameworks that rely heavily on reflection
   (Spring, Hibernate, Jackson).
@@ -16203,14 +16203,14 @@ Bars represent methods that consume more CPU time.
 
 ### Java Flight Recorder (JFR)
 
-JFR is built into the JVM and provides production-safe profiling with sub-1% overhead. It records:
+JFR is built into the JVM and provides production-safe profiling with sub-1% overhead. It [records](/glossary/):
 
 - Method profiling (CPU time per method)
 - Allocation profiling (where objects are allocated)
 - GC events (pause times, heap occupancy)
 - I/O operations (file, network)
 - Thread events (blocks, waits, locks)
-- Exception throwing
+- [Exception](/glossary/) throwing
 - JIT compilation events
 
 ```bash
@@ -16264,7 +16264,7 @@ public void processAnimals(List&lt;Animal&gt; animals) {
 }
 ```
 
-Fix: use sealed interfaces with pattern matching (switch), which the JIT can optimize into a
+Fix: use sealed interfaces with [pattern matching](/glossary/) (switch), which the JIT can optimize into a
 Tableswitch:
 
 ```java
@@ -16318,7 +16318,7 @@ Compiled (use `-XX:+PrintCompilation`).
   loading and GC interact with JIT compilation
 - [Concurrency](/06-concurrency/concurrency/) -- JIT optimization of concurrent code
 - [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
-  -- JIT behavior with virtual threads
+  -- JIT behavior with [virtual threads](/glossary/)
 - [Style and Patterns](/07-best-practices/style-and-patterns/) -- writing JIT-friendly code
 
 ## Intuition
@@ -16350,7 +16350,7 @@ URL: https://java.wyattau.com/10-io-nio/io-nio/
 
 ## Classic I/O (java.io)
 
-The `java.io` package has been part of the platform since JDK 1.0. It is stream-oriented: open a
+The `java.io` [package](/glossary/) has been part of the platform since JDK 1.0. It is stream-oriented: open a
 Stream, read or write bytes or characters sequentially, and close it. Despite NIO (JDK 1.4) and
 NIO.2 (JDK 7), classic I/O remains the foundation for most Java programs.
 
@@ -16487,9 +16487,9 @@ returns a `Stream&lt;String&gt;`.
 
 ### File I/O Patterns with try-with-resources
 
-Try-with-resources (JDK 7) is the correct way to manage I/O resources. Every stream, reader, writer,
+[Try-with-resources](/glossary/) (JDK 7) is the correct way to manage I/O resources. Every stream, reader, writer,
 Channel, and `Scanner` implements `AutoCloseable`. Resources are closed in reverse declaration order
-even if an exception is thrown.
+even if an [exception](/glossary/) is thrown.
 
 ```java
 // Reading a text file line by line (the most common pattern)
@@ -16533,7 +16533,7 @@ Finalization is unreliable for cleanup.
 
 ### Serialization and Externalizable
 
-Java serialization (`java.io.Serializable`) converts an object graph into a byte stream and back. It
+Java [serialization](/glossary/) (`java.io.Serializable`) converts an [object](/glossary/) graph into a byte stream and back. It
 is deceptively easy to use and deceptively hard to use correctly.
 
 ```java
@@ -16553,15 +16553,15 @@ every key and value object.
 
 **Common Pitfalls with Serialization:**
 
-- **`serialVersionUID` mismatch.** Not declaring it means the compiler generates one from the class
-  structure. Any change breaks deserialization. Always declare it explicitly.
+- **`serialVersionUID` mismatch.** Not declaring it means the compiler generates one from the [class](/glossary/)
+  structure. Any change breaks [deserialization](/glossary/). Always declare it explicitly.
 - **Transient fields** are not automatically deserialized. Implement `readObject()` to restore them.
 - **Security risk.** Deserializing untrusted data is an RCE vector. Use `ObjectInputFilter` (JDK
   9+).
 - **Performance.** Slow compared to protobuf, Avro, or Jackson. Produces large byte streams.
 
 For finer control, implement `Externalizable` instead of `Serializable`. You must implement
-`writeExternal(ObjectOutput)` and `readExternal(ObjectInput)`And provide a zero-arg constructor:
+`writeExternal(ObjectOutput)` and `readExternal(ObjectInput)`And provide a zero-arg [constructor](/glossary/):
 
 ```java
 public class Config implements Externalizable {
@@ -16631,7 +16631,7 @@ NIO.2, introduced in JDK 7 (JSR 203), is a modern file API that addresses the de
 | Feature           | `java.io.File`                         | `java.nio.file.Path`                                  |
 | ----------------- | -------------------------------------- | ----------------------------------------------------- |
 | Mutability        | Mutable (state changes on each call)   | Immutable                                             |
-| Path operations   | Manual string manipulation             | `resolve()``normalize()``relativize()`                |
+| Path operations   | Manual [string](/glossary/) manipulation             | `resolve()``normalize()``relativize()`                |
 | Symbolic links    | `getCanonicalPath()` (throws on error) | `Files.readSymbolicLink()``LinkOption.NOFOLLOW_LINKS` |
 | Metadata          | `length()``lastModified()`             | `Files.getAttribute()``Files.readAttributes()`        |
 | File watching     | Not supported                          | `WatchService`                                        |
@@ -16698,7 +16698,7 @@ Relativize across roots, you must handle the logic manually.
 
 ### Files Utility Class
 
-The `Files` class (JDK 7) is a collection of static methods for file operations. It replaces most
+The `Files` class (JDK 7) is a collection of [static](/glossary/) methods for file operations. It replaces most
 `java.io.File` methods and adds many new ones.
 
 #### Reading and Writing
@@ -16779,7 +16779,7 @@ Files.walkFileTree(dir, new SimpleFileVisitor<>() {
 ### File Attributes and Permissions
 
 NIO.2 provides a rich attribute API through `Files.getAttribute()`, `Files.readAttributes()` and The
-`BasicFileAttributes` interface.
+`BasicFileAttributes` [interface](/glossary/).
 
 ```java
 // Read basic attributes in a single system call
@@ -16940,7 +16940,7 @@ Key channel types:
 | `DatagramChannel`     | Read/Write  | Both                  | UDP                        |
 | `SocketChannel`       | Read/Write  | Both                  | TCP client                 |
 | `ServerSocketChannel` | Accept only | Both                  | TCP server                 |
-| `Pipe.SourceChannel`  | Read only   | Blocking only         | Inter-thread communication |
+| `Pipe.SourceChannel`  | Read only   | Blocking only         | Inter-[thread](/glossary/) communication |
 | `Pipe.SinkChannel`    | Write only  | Blocking only         | Inter-thread communication |
 
 </div>
@@ -17373,7 +17373,7 @@ try (FileChannel ch = FileChannel.open(Path.of("data.db"),
 | Forgetting to `flip()` a buffer         | Reading stale or no data                | Always `flip()` before reading                   |
 | Not removing `SelectionKey` from set    | Infinite loop in selector               | Call `iterator.remove()`                         |
 | Relying on platform default charset     | Platform-dependent behavior             | Explicit charset on every Reader/Writer          |
-| Mixing Reader and Stream on same source | Data corruption from buffer consumption | Use only one abstraction per source              |
+| Mixing Reader and Stream on same source | Data corruption from buffer consumption | Use only one [abstraction](/glossary/) per source              |
 | Assuming `transferTo` transfers all     | Partial copy                            | Loop until all bytes transferred                 |
 | File locking on NFS                     | Lock not respected                      | Use a distributed lock service (Zookeeper, etcd) |
 | `WatchService` not resetting key        | No further events delivered             | Always call `key.reset()`                        |
@@ -17387,7 +17387,7 @@ Java I/O comes in two flavors: classic streams and NIO buffers. Streams are like
 
 ## Worked Examples
 
-**Example 1: Java ArrayList operations**
+**Example 1: Java [ArrayList](/glossary/) operations**
 
 Create an ArrayList, add elements, and iterate using a for-each loop.
 
@@ -17443,11 +17443,11 @@ Handling thousands of connections, file operations on large files, and memory-ma
 
 | Aspect          | Stream I/O (`java.io`)                    | NIO (`java.nio`)                            |
 | --------------- | ----------------------------------------- | ------------------------------------------- |
-| Data model      | Byte-by-byte or char-by-char              | Blocks of data (buffers)                    |
+| Data model      | Byte-by-byte or [char](/glossary/)-by-char              | Blocks of data (buffers)                    |
 | Direction       | Unidirectional (InputStream/OutputStream) | Bidirectional (channels)                    |
 | Blocking        | Always blocking                           | Blocking or non-blocking                    |
 | File operations | Sequential                                | Random access, memory-mapped                |
-| Threading model | One thread per connection                 | One thread for many connections (selectors) |
+| Threading model | One [thread](/glossary/) per connection                 | One thread for many connections (selectors) |
 
 </div>
 
@@ -17459,7 +17459,7 @@ for data of a specific primitive type. All buffers extend `Buffer`.
 ### `ByteBuffer`
 
 `ByteBuffer` is the most commonly used buffer. It holds bytes and provides methods for reading and
-Writing both primitive types and byte arrays.
+Writing both [primitive types](/glossary/) and byte arrays.
 
 ```java
 // Allocation
@@ -17647,7 +17647,7 @@ try (FileChannel src = FileChannel.open(Path.of("source.bin"), StandardOpenOptio
 ```
 
 :::note
-Number transferred). Loop until the return value is zero or an exception is thrown. On Linux with
+Number transferred). Loop until the return value is zero or an [exception](/glossary/) is thrown. On Linux with
 Ext4/xfs, the entire transfer completes in a single system call.
 :::
 
@@ -17740,7 +17740,7 @@ A `SelectionKey` represents the registration of a channel with a selector. It co
 - The selector it is registered with.
 - The set of operations of interest (`OP_ACCEPT`, `OP_CONNECT`, `OP_READ`, `OP_WRITE`).
 - The set of operations that are ready.
-- An attachment (arbitrary object).
+- An attachment (arbitrary [object](/glossary/)).
 
 ### Selector Event Loop
 
@@ -17869,7 +17869,7 @@ Always check the return value and manage the buffer position accordingly.
 ## `AsynchronousFileChannel`
 
 Introduced in JDK 7, `AsynchronousFileChannel` provides asynchronous file I/O operations. It
-Supports two usage patterns: Future-based and callback-based.
+Supports two usage patterns: [Future](/glossary/)-based and callback-based.
 
 ### Future-Based Async I/O
 
@@ -18046,7 +18046,7 @@ try (FileChannel channel = FileChannel.open(Path.of("data.bin"),
 
 ### Use Cases
 
-- **Structured binary file access**, reading/writing fixed-format records at known offsets.
+- **Structured binary file access**, reading/writing fixed-format [records](/glossary/) at known offsets.
 - **Shared memory between processes**, two JVM processes can map the same file and communicate
   through the mapped buffer.
 - **Large file processing**, process terabyte-scale files without loading them into JVM heap.
@@ -18457,7 +18457,7 @@ URL: https://java.wyattau.com/11-generics-reflection/annotations-reflection/
 ### @Override
 
 `@Override` (JDK 5) marks a method as intending to override a method from a superclass or implement
-A method from an interface. The compiler verifies the declaration actually overrides something:
+A method from an [interface](/glossary/). The compiler verifies the declaration actually overrides something:
 
 ```java
 public class Dog {
@@ -18512,7 +18512,7 @@ public class LegacyService {
 Parameters (all optional, added in JDK 9):
 
 - `since`: version since which the element has been deprecated
-- `forRemoval`: whether the element is intended for removal in a future version
+- `forRemoval`: whether the element is intended for removal in a [future](/glossary/) version
 
 `@SuppressWarnings("deprecation")` suppresses the warning at a usage site.
 
@@ -18529,7 +18529,7 @@ Parameters (all optional, added in JDK 9):
 | `"rawtypes"`    | Raw type usage (subset of unchecked)                 |
 | `"unused"`      | Unused variables, methods, parameters                |
 | `"serial"`      | Missing `serialVersionUID` in Serializable classes   |
-| `"varargs"`     | Heap pollution from varargs with non-reifiable types |
+| `"varargs"`     | Heap pollution from [varargs](/glossary/) with non-reifiable types |
 
 </div>
 
@@ -18547,7 +18547,7 @@ public class Config {
 
 ### @FunctionalInterface
 
-`@FunctionalInterface` (JDK 8) marks an interface as intended to be a functional interface (SAM type
+`@FunctionalInterface` (JDK 8) marks an interface as intended to be a [functional interface](/glossary/) (SAM type
 - single abstract method). The compiler enforces that the interface has exactly one abstract method:
 
 ```java
@@ -18583,7 +18583,7 @@ it makes intent explicit and catches accidental additions.
 ### Other Built-in Annotations
 
 - `@SafeVarargs` (JDK 7), suppresses heap pollution warnings on varargs methods/constructors. Must
-  be on `final`, `static` or `private` methods (or constructors). Applying it on non-final instance
+  be on `final`, `static` or `private` methods (or constructors). Applying it on non-[final](/glossary/) instance
   methods is a compile error (JDK 9+).
 - `@Native` (JDK 8), marks a `static final` field as a constant that may be referenced from native
   code. The field must be initialized to a compile-time constant.
@@ -18591,12 +18591,12 @@ it makes intent explicit and catches accidental additions.
 
 ## Meta-Annotations
 
-Meta-annotations are annotations that apply to other annotation declarations. They control how
+Meta-[annotations](/glossary/) are annotations that apply to other annotation declarations. They control how
 Custom annotations behave.
 
 ### @Retention
 
-`@Retention` (JDK 5) specifies how long an annotation is retained. Takes a `RetentionPolicy` enum
+`@Retention` (JDK 5) specifies how long an annotation is retained. Takes a `RetentionPolicy` [enum](/glossary/)
 Value:
 
 <div class="table-wrap">
@@ -18605,7 +18605,7 @@ Value:
 | --------- | -------------------------------------------------------------- |
 | `SOURCE`  | Discarded by the compiler (not in `.class` files)              |
 | `CLASS`   | Retained in `.class` files but not loaded at runtime (default) |
-| `RUNTIME` | Available at runtime via reflection                            |
+| `RUNTIME` | Available at runtime via [reflection](/glossary/)                            |
 
 </div>
 
@@ -18620,9 +18620,9 @@ public @interface Optimizable { } // not readable at runtime
 public @interface Column { String name(); } // readable via reflection
 ```
 
-If you need to read annotations at runtime (for framework processing, serialization config, etc.),
+If you need to read annotations at runtime (for framework processing, [serialization](/glossary/) config, etc.),
 Use `RUNTIME`. If annotations are purely for compile-time checking (lint rules, code generation),
-`SOURCE` is appropriate. `CLASS` is rarely used directly, it exists for tools that process class
+`SOURCE` is appropriate. `CLASS` is rarely used directly, it exists for tools that process [class](/glossary/)
 Files without loading them into the JVM.
 
 ### @Target
@@ -18634,18 +18634,18 @@ Files without loading them into the JVM.
 
 | ElementType                 | Applies to                                         |
 | --------------------------- | -------------------------------------------------- |
-| `TYPE`                      | Classes, interfaces, enums, records                |
+| `TYPE`                      | Classes, interfaces, enums, [records](/glossary/)                |
 | `FIELD`                     | Fields (including enum constants)                  |
 | `METHOD`                    | Methods                                            |
-| `PARAMETER`                 | Method/constructor parameters                      |
+| `PARAMETER`                 | Method/[constructor](/glossary/) parameters                      |
 | `CONSTRUCTOR`               | Constructors                                       |
 | `LOCAL_VARIABLE`            | Local variables                                    |
 | `ANNOTATION_TYPE`           | Annotation declarations                            |
-| `PACKAGE`                   | Package declarations (in `package-info.java`)      |
-| `TYPE_PARAMETER` (JDK 8)    | Type parameter declarations                        |
+| `PACKAGE`                   | [Package](/glossary/) declarations (in `package-info.java`)      |
+| `TYPE_PARAMETER` (JDK 8)    | [Type parameter](/glossary/) declarations                        |
 | `TYPE_USE` (JDK 8)          | Any type use (generics, casts, implements, throws) |
 | `MODULE` (JDK 9)            | Module declarations                                |
-| `RECORD_COMPONENT` (JDK 16) | Record components                                  |
+| `RECORD_COMPONENT` (JDK 16) | [Record](/glossary/) components                                  |
 
 </div>
 
@@ -18684,7 +18684,7 @@ public class UserService extends BaseService { }
 Limitations:
 
 - Only works for class-level annotations, not methods or fields.
-- Only applies to direct inheritance, interfaces implementing other interfaces do not inherit
+- Only applies to direct [inheritance](/glossary/), interfaces implementing other interfaces do not inherit
   annotations.
 - A subclass annotation overrides the inherited one.
 
@@ -19052,7 +19052,7 @@ Limitations:
   ByteBuddy.
 - `equals`, `hashCode` and `toString` are also dispatched to the handler (default implementations in
   `Proxy`).
-- The proxy object is an instance of `java.lang.reflect.Proxy` and all specified interfaces.
+- The proxy [object](/glossary/) is an instance of `java.lang.reflect.Proxy` and all specified interfaces.
 
 ### Common Proxy Use Cases
 
@@ -19213,8 +19213,8 @@ int val = (int) arrayVH.getVolatile(arr, 1); // volatile read
 
 ### Invokedynamic (JDK 7)
 
-`invokedynamic` is a JVM bytecode instruction that defers method linkage to runtime. Foundation for
-Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and string concatenation (JDK 9+).
+`invokedynamic` is a JVM [bytecode](/glossary/) instruction that defers method linkage to runtime. Foundation for
+Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and [string](/glossary/) concatenation (JDK 9+).
 You rarely use it directly unless building a language runtime, the JVM links the call site through
 A `CallSite` object and a bootstrap method.
 
@@ -19255,7 +19255,7 @@ Runtime. This is what Hibernate, Spring, and Mockito do for performance-critical
 
 The JIT compiler cannot optimize through reflection boundaries, a reflective call site is an opaque
 Barrier. The called method is not inlined, escape analysis doesn't work across it, and loop
-Optimizations cannot see through reflective dispatch. `MethodHandle.invokeExact` is an exception:
+Optimizations cannot see through reflective dispatch. `MethodHandle.invokeExact` is an [exception](/glossary/):
 The JIT can sometimes inline through it because the type is known at the call site.
 
 ## Common Pitfalls
@@ -19263,7 +19263,7 @@ The JIT can sometimes inline through it because the type is known at the call si
 ### Security Manager and Access Control
 
 `setAccessible(true)` bypasses Java's access control. In security-managed environments (JDK 16+ with
-Strong encapsulation), this throws `InaccessibleObjectException` for module-internal classes:
+Strong [encapsulation](/glossary/)), this throws `InaccessibleObjectException` for module-internal classes:
 
 ```
 java --add-opens java.base/java.lang=ALL-UNNAMED MyApp
@@ -19464,7 +19464,7 @@ The primary motivation was **correctness**: move type errors from runtime to com
 
 ### Generic Classes
 
-A generic class declares one or more type parameters after the class name. These parameters act as
+A [generic class](/glossary/) declares one or more type parameters after the [class](/glossary/) name. These parameters act as
 Type placeholders throughout the class body:
 
 ```java
@@ -19527,7 +19527,7 @@ public interface Comparable<T> {
 }
 ```
 
-A class can implement a generic interface with a concrete type or pass its own type parameter
+A class can implement a generic [interface](/glossary/) with a concrete type or pass its own [type parameter](/glossary/)
 through:
 
 ```java
@@ -19543,7 +19543,7 @@ public class InMemoryRepository<T, ID> implements Repository<T, ID> {
 
 ### Generic Methods
 
-A generic method declares its own type parameters before the return type. This allows the method to
+A [generic method](/glossary/) declares its own type parameters before the return type. This allows the method to
 be generic even if the enclosing class is not:
 
 ```java
@@ -19575,7 +19575,7 @@ String first = Util.getFirst(List.of("a", "b", "c"));
 // Util.<String, Integer>invert(someMap);
 ```
 
-Generic constructors follow the same pattern, type parameters go before the constructor name:
+Generic constructors follow the same pattern, type parameters go before the [constructor](/glossary/) name:
 
 ```java
 public class IdentityWrapper<T> {
@@ -19628,7 +19628,7 @@ least this capable).
 
 ### Lower Bounds (`super`)
 
-Lower bounds do not appear on type parameter declarations. They appear on **wildcards** (see next
+Lower bounds do not appear on type parameter declarations. They appear on **[wildcards](/glossary/)** (see next
 Section). A type parameter itself can only have upper bounds.
 
 This distinction is important:
@@ -19670,13 +19670,13 @@ When a type parameter has a bound, erasure replaces it with the **first bound**:
 ```
 
 The compiler is smart enough to let you call methods from any bound, it generates the appropriate
-Cast at the call site. But at the bytecode level, the erased type is only the first bound.
+Cast at the call site. But at the [bytecode](/glossary/) level, the erased type is only the first bound.
 
 ## Wildcards and the PECS Principle
 
 ### Unbounded Wildcard (`?`)
 
-`List<?>` means "a list of some unknown type." You can **read** from it (getting `Object`) but you
+`List<?>` means "a [list](/glossary/) of some unknown type." You can **read** from it (getting `Object`) but you
 cannot **write** to it (except `null`):
 
 ```java
@@ -19728,7 +19728,7 @@ Joshua Bloch's PECS principle (from _Effective Java_) is the canonical rule for 
 Directions:
 
 - **If the parameter is a producer** (you read from it, it gives you values) → use `? extends T`
-- **If the parameter is a consumer** (you write to it, it takes values) → use `? super T`
+- **If the parameter is a [consumer](/glossary/)** (you write to it, it takes values) → use `? super T`
 
 The `Collections.copy` method is the classic example:
 
@@ -19891,7 +19891,7 @@ public void setData(Object data) {
 ```
 
 Bridge methods are synthetic, marked with `ACC_BRIDGE` (0x0040) in the class file. They ensure
-Polymorphism works despite erasure. Verify with `javap -v`.
+[Polymorphism](/glossary/) works despite erasure. Verify with `javap -v`.
 
 ### Bridge Methods and Covariant Returns
 
@@ -19999,7 +19999,7 @@ public class ArrayList<E> {
 List<Class<T>> types = new ArrayList<>(); // instead of Class<T>[]
 ```
 
-**Varargs with generic types**, `@SafeVarargs` (JDK 7) suppresses the heap pollution warning for
+**[Varargs](/glossary/) with generic types**, `@SafeVarargs` (JDK 7) suppresses the heap pollution warning for
 Varargs methods where the caller does not modify the array:
 
 ```java
@@ -20025,7 +20025,7 @@ public <T> T[] toArray(T[] array) {
 
 A **reified** type is one that retains its full type information at runtime. In Java:
 
-- Primitive types are reified: `int.class`, `double.class` exist at runtime.
+- [Primitive types](/glossary/) are reified: `int.class`, `double.class` exist at runtime.
 - Regular class types are reified: `String.class`, `List.class` exist at runtime.
 - **Generic type parameters are NOT reified**: `List<String>.class` does not exist. At runtime,
   `List<String>` and `List<Integer>` are both just `List`.
@@ -20144,7 +20144,7 @@ Type type = token.getType(); // java.util.List<java.lang.String>
 ```
 
 This is how Jackson's `TypeReference<T>` and GSON's `TypeToken<T>` work. The anonymous inner class
-Carries the generic type argument in its class metadata, which reflection can read.
+Carries the generic type argument in its class metadata, which [reflection](/glossary/) can read.
 
 ### `Class<T>` as a Type Token
 
@@ -20190,7 +20190,7 @@ Parameter is gone at runtime.
 
 ### Heap Pollution
 
-Heap pollution occurs when a variable of a parameterized type refers to an object that is not of
+Heap pollution occurs when a variable of a parameterized type refers to an [object](/glossary/) that is not of
 that type. This happens through unchecked casts or mixing raw and generic types:
 
 ```java
@@ -20258,13 +20258,13 @@ if (obj instanceof List<String>) // compile error
 List<String> list = (List<String>) obj; // unchecked cast warning
 ```
 
-**Cannot throw or catch generic types**, the JVM needs the exception class at runtime:
+**Cannot throw or catch generic types**, the JVM needs the [exception](/glossary/) class at runtime:
 
 ```java
 try { } catch (T e) { } // compile error
 ```
 
-**Static fields cannot reference type parameters**, shared across all `Box<T>` instances:
+**[Static](/glossary/) fields cannot reference type parameters**, shared across all `Box<T>` instances:
 
 ```java
 public class Box<T> {
@@ -20341,11 +20341,11 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -20475,7 +20475,7 @@ try {
 }
 ```
 
-The order matters. Catch blocks are evaluated top-to-bottom; the first matching exception type wins.
+The order matters. Catch blocks are evaluated top-to-bottom; the first matching [exception](/glossary/) type wins.
 A subclass catch block placed after its superclass will never execute:
 
 ```java
@@ -20561,8 +20561,8 @@ public class DebugResource implements AutoCloseable {
 ### finally Block Semantics and Gotchas
 
 `finally` executes unless the JVM exits (via `System.exit()` or a fatal `Error` that terminates the
-Thread). An `OutOfMemoryError` does not prevent `finally` from running, but a truly fatal Error
-(e.g., `StackOverflowError` leaving no stack space, or `VirtualMachineError`) can. There are Also
+[Thread](/glossary/)). An `OutOfMemoryError` does not prevent `finally` from running, but a truly fatal Error
+(e.g., `StackOverflowError` leaving no [stack](/glossary/) space, or `VirtualMachineError`) can. There are Also
 subtle traps:
 
 **Gotcha: Return in finally silently discards the try/catch return value**
@@ -20579,7 +20579,7 @@ public static int dangerousReturn() {
 }
 ```
 
-This compiles without warnings. Static analysis tools like SpotBugs and SonarQube flag this pattern.
+This compiles without warnings. [Static](/glossary/) analysis tools like SpotBugs and SonarQube flag this pattern.
 Never return from a `finally` block.
 
 **Gotcha: Exception in finally masks the original exception**
@@ -20681,7 +20681,7 @@ try {
 
 ### Exception Chaining (cause)
 
-Always preserve the original cause when wrapping exceptions. The three-argument constructor of
+Always preserve the original cause when wrapping exceptions. The three-argument [constructor](/glossary/) of
 `RuntimeException` and `Exception` accepts a `Throwable cause`:
 
 ```java
@@ -20792,11 +20792,11 @@ Choose fail-safe only when partial results are meaningful and the cost of failur
 
 ### Arguments Against Checked Exceptions
 
-- **Signature pollution**: Adding a checked exception to a low-level method forces every caller up
+- **Signature pollution**: Adding a [checked exception](/glossary/) to a low-level method forces every caller up
   the chain to declare or handle it
 - **Encourages antipatterns**: Developers write `catch (Exception e) {}` or `throws Exception` to
   satisfy the compiler
-- **Versioning friction**: Adding a checked exception to an interface method breaks all
+- **Versioning friction**: Adding a checked exception to an [interface](/glossary/) method breaks all
   implementations
 - **Lambdas friction**: Checked exceptions are painful with functional interfaces
 
@@ -20881,7 +20881,7 @@ public class FileLoader {
 }
 ```
 
-`@SneakyThrows` works by generating bytecode that throws the checked exception without declaring it.
+`@SneakyThrows` works by generating [bytecode](/glossary/) that throws the checked exception without declaring it.
 The JVM does not enforce checked exceptions, only the compiler does. Use it when wrapping every
 Call in a try-catch would add noise without safety.
 
@@ -20966,7 +20966,7 @@ Code or `Optional`.
 
 ### Exception Table in Class File Format
 
-The Java class file format includes an exception table for each method. Each entry maps a range of
+The Java [class](/glossary/) file format includes an exception table for each method. Each entry maps a range of
 Bytecode instructions to a handler:
 
 ```
@@ -21001,7 +21001,7 @@ public void readFile() throws IOException;
            0    10    17   Class java/io/IOException
 ```
 
-The exception table is a list of `(start_pc, end_pc, handler_pc, catch_type)` tuples. When an
+The exception table is a [list](/glossary/) of `(start_pc, end_pc, handler_pc, catch_type)` tuples. When an
 Exception is thrown, the JVM scans the exception table of the current method for a matching entry
 where `start_pc &lt;= pc &lt; end_pc` and the thrown exception is assignable to `catch_type`. If no
 Handler is found, the method frame is popped and the search continues in the caller.
@@ -21021,7 +21021,7 @@ When an exception is thrown:
 ### Suppressed Exceptions
 
 `Throwable.addSuppressed()` allows attaching secondary exceptions that would otherwise be lost. The
-Primary use case is try-with-resources:
+Primary use case is [try-with-resources](/glossary/):
 
 ```java
 try (Reader r = new ThrowingReader();       // close() throws IOException
@@ -21294,11 +21294,11 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), [inheritance](/glossary/), [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 
@@ -21358,14 +21358,14 @@ my-project/
 - Production code goes in `src/main/java`.
 - Test code goes in `src/test/java`.
 - Resources go alongside the Java source in `src/main/resources` and `src/test/resources`.
-- The default package for production code is `com.yourcompany.project`.
+- The default [package](/glossary/) for production code is `com.yourcompany.project`.
 - The output directory is `target/` (Maven) or `build/` (Gradle).
 
 ## Maven
 
 ### POM Structure
 
-The Project Object Model (POM) is an XML file (`pom.xml`) that describes the project, its
+The Project [Object](/glossary/) Model (POM) is an XML file (`pom.xml`) that describes the project, its
 Dependencies, plugins, and build configuration.
 
 ```xml
@@ -21774,7 +21774,7 @@ sourceSets {
 | Incremental builds | Limited (re-runs phases)     | Up-to-date checks per task              |
 | Performance        | Slower for large projects    | Build cache, configuration avoidance    |
 | Learning curve     | Lower (conventions)          | Higher (more flexible)                  |
-| Multi-module       | Good (inheritance, profiles) | Excellent (composite builds)            |
+| Multi-module       | Good ([inheritance](/glossary/), profiles) | Excellent (composite builds)            |
 | Ecosystem          | Central (Maven Central)      | Central (can consume Maven repos)       |
 | Custom logic       | Plugins (Java/MXML)          | Any Groovy/Kotlin code in build script  |
 
@@ -22393,7 +22393,7 @@ import Citations from '@components/Citations.astro'
 JUnit 5 (Jupiter) is the standard testing framework for Java. It consists of three sub-projects:
 
 - **JUnit Platform**, the foundation for launching test frameworks on the JVM.
-- **JUnit Jupiter**, the programming model (annotations, assertions) and extension model.
+- **JUnit Jupiter**, the programming model ([annotations](/glossary/), assertions) and extension model.
 - **JUnit Vintage**, backward compatibility for running JUnit 3 and 4 tests.
 
 ### Core Annotations
@@ -22557,7 +22557,7 @@ class LifecycleTest {
 
 :::note
 Use `@TestInstance(Lifecycle.PER_CLASS)` to create a single instance shared across all test methods.
-This allows non-static `@BeforeAll`/`@AfterAll` methods, but tests share instance state, which can
+This allows non-[static](/glossary/) `@BeforeAll`/`@AfterAll` methods, but tests share instance state, which can
 Cause interference.
 :::
 
@@ -22988,7 +22988,7 @@ void shouldActivateUser() {
 
 ### JaCoCo
 
-JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments bytecode to track which
+JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments [bytecode](/glossary/) to track which
 Lines, branches, and methods are exercised by tests.
 
 **Gradle configuration:**
@@ -23079,7 +23079,7 @@ tasks.check {
 | **Line coverage**        | Percentage of source lines exercised by tests         |
 | **Branch coverage**      | Percentage of `if`/`else` branches taken              |
 | **Method coverage**      | Percentage of methods called                          |
-| **Class coverage**       | Percentage of classes with at least one method called |
+| **[Class](/glossary/) coverage**       | Percentage of classes with at least one method called |
 | **Instruction coverage** | Percentage of bytecode instructions executed          |
 
 </div>
@@ -23369,7 +23369,7 @@ Wyatt's Notes offers comprehensive study materials for Java programming. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Java and enterprise software development. Content follows a structured progression from language basics through design patterns to advanced concurrency.
 
-Materials emphasise the object-oriented principles and design patterns that define professional Java development. Every concept includes practical examples and explains the JVM-specific behaviour that distinguishes Java from other languages.
+Materials emphasise the [object](/glossary/)-oriented principles and design patterns that define professional Java development. Every concept includes practical examples and explains the JVM-specific behaviour that distinguishes Java from other languages.
 
 ### What You'll Find
 
@@ -23377,7 +23377,7 @@ Materials emphasise the object-oriented principles and design patterns that defi
 - **Object-oriented design** with classes, interfaces, and design patterns
 - **Collections framework** covering data structures and algorithms in Java
 - **Concurrency** with threads, executors, and concurrent data structures
-- **JVM internals** including memory management and garbage collection
+- **JVM internals** including memory management and [garbage collection](/glossary/)
 
 ### Credentials
 
@@ -23483,7 +23483,7 @@ import { flashcardData } from '@/data/flashcards/java/flashcards-java-basics-dat
 
 ## Intuition
 
-Java is "write once, run anywhere", code compiles to bytecode that runs on the Java Virtual Machine (JVM), abstracting away the underlying OS. The JVM handles memory management through garbage collection, so you don't manually allocate/free memory like in C. Java's type system is statically typed (types checked at compile time) with single inheritance of classes but multiple inheritance of interfaces, balancing safety with flexibility.
+Java is "write once, run anywhere", code compiles to [bytecode](/glossary/) that runs on the [Java Virtual Machine (JVM)](/glossary/), abstracting away the underlying OS. The JVM handles memory management through [garbage collection](/glossary/), so you don't manually allocate/free memory like in C. Java's type system is statically typed (types checked at compile time) with single [inheritance](/glossary/) of classes but multiple inheritance of interfaces, balancing safety with flexibility.
 
 ## How to Use These Flashcards
 
@@ -23496,18 +23496,18 @@ Java is "write once, run anywhere", code compiles to bytecode that runs on the J
 **Common Pitfalls**
 
 - **NullPointerException**: Java's most infamous runtime error, calling a method on a null reference crashes the program. Always use Optional or null checks.
-- **String immutability**: Strings in Java are immutable, concatenating strings in a loop creates many temporary objects. Use StringBuilder for performance-critical string operations.
+- **[String](/glossary/) immutability**: Strings in Java are immutable, concatenating strings in a loop creates many temporary objects. Use StringBuilder for performance-critical string operations.
 - **Integer caching**: Java caches Integer objects from -128 to 127, comparing cached integers with == works, but larger values require .equals(), leading to subtle bugs.
 - **Classpath issues**: Forgetting to include dependencies on the classpath causes `ClassNotFoundException` at runtime. Always verify classpath configuration before running.
-- **Thread safety with collections**: Using `ArrayList` or `HashMap` from multiple threads without synchronisation causes `ConcurrentModificationException`. Use `Collections.synchronizedList` or `ConcurrentHashMap` for thread-safe access.
+- **[Thread](/glossary/) safety with collections**: Using `ArrayList` or `HashMap` from multiple threads without synchronisation causes `ConcurrentModificationException`. Use `Collections.synchronizedList` or `ConcurrentHashMap` for thread-safe access.
 
 ## Study Tips
 
 - **Write small test programs:** For each concept (generics, streams, concurrency), write a minimal program that demonstrates it. Hands-on experimentation builds deeper understanding than reading alone.
 - **Use javap to inspect bytecode:** Running `javap -c ClassName` reveals what the compiler actually generates. This is invaluable for understanding generics erasure and lambda implementation.
-- **Read the Java Language Specification for edge cases:** The JLS defines exact behaviour for type inference, overload resolution, and exception handling. When in doubt, the JLS is authoritative.
+- **Read the Java Language Specification for edge cases:** The JLS defines exact behaviour for type inference, overload resolution, and [exception](/glossary/) handling. When in doubt, the JLS is authoritative.
 - **Practise with IntelliJ IDEA:** The IDE's debugger, type inference highlighting, and refactoring tools help you understand Java's type system visually.
-- **Study the Stream API:** The Stream API (filter, map, reduce, collect) is essential for modern Java. Write stream-based solutions to common problems to build fluency.
+- **Study the [Stream API](/glossary/):** The Stream API (filter, map, reduce, collect) is essential for modern Java. Write stream-based solutions to common problems to build fluency.
 
 ---
 
@@ -24198,7 +24198,7 @@ GraalVM is a high-performance JDK distribution that extends the standard HotSpot
 Advanced just-in-time compiler (Graal), a native image generator, and polyglot execution
 Capabilities. It compiles Java applications ahead-of-time into standalone native executables,
 Dramatically reducing startup time and memory footprint compared to the traditional JVM. The foreign
-Function and memory API (Project Panama) provides a modern, safe alternative to JNI for calling
+[Function](/glossary/) and memory API (Project Panama) provides a modern, safe alternative to JNI for calling
 Native code and managing off-heap memory.
 
 These technologies matter because they address the three persistent complaints about Java: slow
@@ -24237,7 +24237,7 @@ Compilation strategy starts with the interpreter, promotes hot methods through C
 Compiles with C2 for maximum throughput.
 
 Graal is a replacement for C2 written in Java. It is itself a Java program that compiles Java
-Bytecode to machine code. Being written in Java means Graal benefits from the same JVM optimizations
+[Bytecode](/glossary/) to machine code. Being written in Java means Graal benefits from the same JVM optimizations
 it produces, and its codebase is far more approachable for contributors than C2 (which is written in
 C++).
 
@@ -24289,7 +24289,7 @@ native-image -H:ConfigurationFileDirectories=META-INF/native-image \
              -jar app.jar
 ```
 
-The agent records which classes are instantiated, which methods are called, which reflection sites
+The agent [records](/glossary/) which classes are instantiated, which methods are called, which [reflection](/glossary/) sites
 are used, and which resources are loaded. This information feeds the closed-world analysis during
 Native image generation, producing a smaller and faster binary.
 
@@ -24297,7 +24297,7 @@ Native image generation, producing a smaller and faster binary.
 
 Graal outperforms C2 on workloads involving:
 
-- **Frequent object allocation and escape analysis**: Graal's partial escape analysis can
+- **Frequent [object](/glossary/) allocation and escape analysis**: Graal's partial escape analysis can
   scalar-replace objects that escape only on some paths, where C2 would give up entirely.
 - **Complex control flow**: Graal's IR represents control flow more precisely, enabling
   optimizations that C2 misses.
@@ -24310,22 +24310,22 @@ Graal outperforms C2 on workloads involving:
 ### How It Works
 
 **Definition.** Native Image performs ahead-of-time (AOT) compilation of a Java application into a
-Standalone native executable using closed-world static analysis. It operates on the SubstrateVM, a
+Standalone native executable using closed-world [static](/glossary/) analysis. It operates on the SubstrateVM, a
 Minimal JVM runtime that replaces HotSpot entirely.
 
 The closed-world analysis works as follows:
 
-1. **Reachability analysis**: Starting from entry points (main method, JNI methods), the analysis
+1. **Reachability analysis**: Starting from entry points ([main method](/glossary/), JNI methods), the analysis
    traces all reachable classes, methods, and fields. Anything not reachable is discarded.
 2. **Points-to analysis**: Determines which concrete types each reference may hold at each program
    point. This drives devirtualization -- turning virtual calls into direct calls.
 3. **Heap snapshot**: Objects allocated at build time are serialized into the image heap. This
-   includes static final fields, interned strings, and classes configured for build-time
+   includes static [final](/glossary/) fields, interned strings, and classes configured for build-time
    initialization.
 4. **Code compilation**: All reachable methods are compiled to native machine code. No bytecode is
    included in the output.
 
-The result is a native executable with no JVM dependency, no class loading at runtime, and no JIT
+The result is a native executable with no JVM dependency, no [class](/glossary/) loading at runtime, and no JIT
 Compilation overhead.
 
 ### Build Workflow
@@ -24444,7 +24444,7 @@ java -agentlib:native-image-agent=config-output-dir=src/main/resources/META-INF/
      -jar myapp.jar
 ```
 
-Run the application through all code paths (especially reflection-heavy paths like serialization,
+Run the application through all code paths (especially reflection-heavy paths like [serialization](/glossary/),
 Dependency injection, and ORM initialization). The agent writes the configuration files
 Automatically.
 
@@ -24461,7 +24461,7 @@ By default, most JDK classes are initialized at build time. Application classes 
 Runtime unless they are reachable from build-time-initialized classes.
 
 :::caution
-Static initializer opens a file, creates a thread, or accesses environment variables, these actions
+Static initializer opens a file, creates a [thread](/glossary/), or accesses environment variables, these actions
 Execute on the build machine, not the deployment target. Use `--initialize-at-build-time` and
 `--initialize-at-run-time` flags explicitly to control this:
 
@@ -24529,7 +24529,7 @@ Image heap. The total memory footprint is 30-50 MB for a typical Spring Boot app
 to 200-500 MB on HotSpot.
 
 The image heap is stored in the executable's data segment and mapped into memory at process start.
-Objects in the image heap are not subject to garbage collection (they are effectively immortal),
+Objects in the image heap are not subject to [garbage collection](/glossary/) (they are effectively immortal),
 Which reduces GC pressure at runtime.
 
 ### Peak Throughput Tradeoffs
@@ -25004,7 +25004,7 @@ public class OffHeapRingBuffer {
 ```
 
 :::caution
-Closed in the constructor, making the segment inaccessible. In practice, the arena must outlive the
+Closed in the [constructor](/glossary/), making the segment inaccessible. In practice, the arena must outlive the
 Data structure. Use a shared arena or hold a reference to the arena as a field.
 :::
 
@@ -25017,7 +25017,7 @@ Java. It allows developers to express data-parallel computations that the JVM ma
 Instructions (AVX2, AVX-512, NEON, SVE) without writing intrinsics or architecture-specific code.
 
 **Definition.** A `Vector&lt;E&gt;` represents a fixed number of values of a primitive type `E`
-(byte, short, int, long, float, double) packed into a single hardware register. A
+(byte, short, int, long, float, [double](/glossary/)) packed into a single hardware register. A
 `VectorSpecies&lt;E&gt;` defines the shape (lane count and bit width) of the vector.
 
 ### Basic SIMD Operations
@@ -25107,7 +25107,7 @@ Still in incubator status as of JDK 23. The API surface may change before final 
 
 ## Virtual Threads (Project Loom)
 
-Virtual threads are covered in depth in
+[Virtual threads](/glossary/) are covered in depth in
 [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/).
 This section provides a condensed reference.
 
@@ -25115,7 +25115,7 @@ This section provides a condensed reference.
 
 - **JEP 444, Java 21**: Virtual threads are a standard feature.
 - **M:N scheduling**: Many virtual threads multiplex onto a small pool of carrier (OS) threads.
-- **Heap-allocated stacks**: Virtual thread stacks are continuations on the heap, not 1 MB stack
+- **Heap-allocated stacks**: Virtual thread stacks are continuations on the heap, not 1 MB [stack](/glossary/)
   segments. A blocked virtual thread costs a few hundred bytes.
 - **Transparent blocking**: `Thread.sleep`Socket I/O, file I/O, and `Future.get` automatically
   unmount the virtual thread from its carrier.
@@ -25186,7 +25186,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 ## Record Patterns and Pattern Matching
 
-Record patterns and pattern matching for switch are covered in depth in
+[Record](/glossary/) patterns and [pattern matching](/glossary/) for switch are covered in depth in
 [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/).
 This section provides a condensed reference.
 
@@ -25245,7 +25245,7 @@ Before finalization. The examples below reflect the current preview state.
 | `==` operator       | Reference equality     | Structural equality          |
 | Synchronization     | Can use `synchronized` | Not allowed                  |
 | Supertype           | `Object`               | Implicit abstract superclass |
-| Generic type params | Reference types only   | Can be used as type argument |
+| Generic type params | [Reference types](/glossary/) only   | Can be used as type argument |
 
 </div>
 
@@ -25298,7 +25298,7 @@ Improvement is significant.
 
 ### Implications for Generics
 
-Value types solve a long-standing limitation of Java generics: primitive types cannot be used as
+Value types solve a long-standing limitation of Java generics: [primitive types](/glossary/) cannot be used as
 Type arguments. With value types, `List&lt;Point&gt;` can store `Point` instances inline (or at
 least more compactly) without boxing.
 
@@ -25502,7 +25502,7 @@ Linked.
 Resources registered in the resource configuration. Resources not listed are not included in the
 Binary.
 
-**Fix**: Use the agent to detect resource access, or list resources explicitly in
+**Fix**: Use the agent to detect resource access, or [list](/glossary/) resources explicitly in
 `resource-config.json`:
 
 ```json
@@ -25596,13 +25596,13 @@ Need additional configuration.
 | 441 | Pattern Matching for switch            | 21           | Standard  |
 | 443 | Unnamed Patterns and Variables         | 22           | Standard  |
 | 445 | Unnamed Classes and Instance Methods   | 22           | Standard  |
-| 459 | String Templates (preview)             | 21           | Preview   |
+| 459 | [String](/glossary/) Templates (preview)             | 21           | Preview   |
 | 477 | Implicitly Declared Classes/Instances  | 22           | Standard  |
 | 482 | Flexible Constructor Bodies (Valhalla) | 24           | Preview   |
 | 401 | Value Classes (Valhalla)               | TBD          | Preview   |
 | 412 | Foreign Function and Memory API (prev) | 19           | Preview   |
 | 395 | Records                                | 16           | Standard  |
-| 409 | Sealed Classes                         | 17           | Standard  |
+| 409 | [Sealed Classes](/glossary/)                         | 17           | Standard  |
 
 </div>
 
@@ -25762,7 +25762,7 @@ URL: https://java.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Java remains one of the most widely deployed programming languages in the world. It powers enterprise backends, Android applications, financial systems, and large-scale distributed systems. Its combination of strong typing, managed runtime, and mature ecosystem makes it a reliable choice for production software. But Java's verbosity and layers of abstraction can obscure what is actually happening under the hood.
+Java remains one of the most widely deployed programming languages in the world. It powers enterprise backends, Android applications, financial systems, and large-scale distributed systems. Its combination of strong typing, managed runtime, and mature ecosystem makes it a reliable choice for production software. But Java's verbosity and layers of [abstraction](/glossary/) can obscure what is actually happening under the hood.
 
 This hub page maps every resource on this site. The learning path takes you from core language features through advanced concurrency and the Spring ecosystem, building a thorough understanding of how Java works and how to write code that is idiomatic, maintainable, and performant. These notes cover modern Java (17+), the version of the language in active production use today.
 
@@ -25814,17 +25814,17 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ### Topic Notes
 
-- [Types and Variables](/02-fundamentals/types-and-variables/), primitive types, reference types, boxing, and type conversion
-- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and pattern matching
-- Methods and Scope, parameter passing, method overloading, and variable scope
-- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
-- [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, wildcards, and type erasure
+- [Types and Variables](/02-fundamentals/types-and-variables/), [primitive types](/glossary/), [reference types](/glossary/), boxing, and type conversion
+- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and [pattern matching](/glossary/)
+- Methods and Scope, parameter passing, [method overloading](/glossary/), and variable scope
+- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, [try-with-resources](/glossary/), and [exception](/glossary/) hierarchies
+- [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, [wildcards](/glossary/), and type erasure
 - [Generics and Type Erasure](/11-generics-reflection/generics/), generic classes and methods, wildcards, and how erasure works
 - [I/O, NIO, and the Path API](/10-io-nio/io-nio/), byte and character streams, channels, buffers, and file access with Path
 
 ### Key Concepts
 
-**Reference vs. primitive types** is the first distinction every Java developer must understand. Primitives (`int`, `double`, `boolean`) store values directly on the stack. Reference types store pointers to objects on the heap. Understanding this distinction explains why `==` compares references but `.equals()` compares content.
+**Reference vs. primitive types** is the first distinction every Java developer must understand. Primitives (`int`, `double`, `boolean`) store values directly on the [stack](/glossary/). Reference types store pointers to objects on the heap. Understanding this distinction explains why `==` compares references but `.equals()` compares content.
 
 **Generics** enable type-safe collections and methods without sacrificing type information at compile time. Type erasure means generic type parameters are removed at runtime, you cannot use `instanceof` with generic types or create generic arrays. Bounded wildcards (`? extends T`, `? super T`) enable flexible API design.
 
@@ -25834,23 +25834,23 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ## Object-Oriented Programming
 
-Java is fundamentally an object-oriented language. Understanding class design, inheritance, interfaces, and polymorphism is essential for writing maintainable Java code.
+Java is fundamentally an [object](/glossary/)-oriented language. Understanding [class](/glossary/) design, [inheritance](/glossary/), interfaces, and [polymorphism](/glossary/) is essential for writing maintainable Java code.
 
 ### Topic Notes
 
 - [Classes and Inheritance](/03-object-oriented/classes/), classes, objects, inheritance, and polymorphism
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, fields, methods, and the `this` reference
-- Inheritance and Polymorphism, extends, method overriding, super, and dynamic dispatch
-- [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), interface design, default methods, and the IS-A relationship
+- Inheritance and Polymorphism, extends, [method overriding](/glossary/), super, and dynamic dispatch
+- [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), [interface](/glossary/) design, default methods, and the IS-A relationship
 - [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
 - Design Principles, SOLID principles, composition over inheritance, and clean code practices
 - [Style and Patterns](/07-best-practices/style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
 
 ### Key Concepts
 
-**Records** (Java 14+) are immutable data classes that automatically generate constructors, accessors, `equals()`, `hashCode()`and `toString()`. They eliminate the boilerplate of traditional Java data classes and are ideal for value objects, DTOs, and data transfer.
+**[Records](/glossary/)** (Java 14+) are immutable data classes that automatically generate constructors, accessors, `equals()`, `hashCode()`and `toString()`. They eliminate the boilerplate of traditional Java data classes and are ideal for value objects, DTOs, and data transfer.
 
-**Sealed classes** restrict which classes can extend a base class, enabling exhaustive pattern matching in switch expressions. They provide a middle ground between enums (fixed set of constants) and open inheritance.
+**[Sealed classes](/glossary/)** restrict which classes can extend a base class, enabling exhaustive pattern matching in switch expressions. They provide a middle ground between enums (fixed set of constants) and open inheritance.
 
 **Default methods** in interfaces allow adding new methods to interfaces without breaking existing implementations. They are essential for the evolution of large API surfaces like the Java Collections Framework.
 
@@ -25863,9 +25863,9 @@ The Java Collections Framework provides the data structures and algorithms that 
 ### Topic Notes
 
 - [Collections Framework](/04-collections/collections-framework/), the framework's interfaces, implementations, and algorithms
-- [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, List, Set, Map, and their contracts
-- Implementations, ArrayList, LinkedList, HashMap, TreeMap, HashSet, and when to use each
-- Iterators and Streams, Iterator, ListIterator, the Stream API, and lazy evaluation
+- [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, [List](/glossary/), Set, Map, and their contracts
+- Implementations, [ArrayList](/glossary/), [LinkedList](/glossary/), [HashMap](/glossary/), [TreeMap](/glossary/), [HashSet](/glossary/), and when to use each
+- Iterators and Streams, [Iterator](/glossary/), ListIterator, the [Stream API](/glossary/), and lazy evaluation
 - [Streams API](/05-streams/streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
 - [Concurrency-Safe Collections](/06-concurrency/concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
 - [Sorting and Searching](https://tools.wyattau.com/algorithms/05-sorting/sorting/), Comparable, Comparator, Collections.sort, and Arrays.sort
@@ -25882,16 +25882,16 @@ The Java Collections Framework provides the data structures and algorithms that 
 
 ## Concurrency
 
-Java's concurrency model is one of its greatest strengths. The language provides built-in support for threads, locks, atomics, and high-level concurrency utilities. Modern Java (17+) adds virtual threads, making concurrent programming more accessible than ever.
+Java's concurrency model is one of its greatest strengths. The language provides built-in support for threads, locks, atomics, and high-level concurrency utilities. Modern Java (17+) adds [virtual threads](/glossary/), making concurrent programming more accessible than ever.
 
 ### Topic Notes
 
-- Thread Basics, Thread, Runnable, lifecycle states, and synchronization
-- Synchronized and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
+- [Thread](/glossary/) Basics, Thread, Runnable, lifecycle states, and synchronization
+- [Synchronized](/glossary/) and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
 - Atomics and Memory Model, volatile, AtomicReference, happens-before, and memory ordering
-- Executor Framework, thread pools, ScheduledExecutorService, and CompletableFuture
+- Executor Framework, thread pools, ScheduledExecutorService, and [CompletableFuture](/glossary/)
 - [Virtual Threads](/08-modern-java/virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
-- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and garbage collection
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and [garbage collection](/glossary/)
 
 ### Key Concepts
 
@@ -26016,7 +26016,7 @@ URL: https://java.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Java is a programming language with a rich type system and ecosystem. Work through the Java sections in order, starting with Best Practices and Build Tools and building toward Best Practices, Build Tools, Collections, Concurrency, Exceptions, Fundamentals, Generics Reflection, Io Nio, Jvm Internals, Modern Java, Object Oriented, Streams and Testing, then check yourself with the practice problems for each topic.
+Java is a programming language with a rich type system and ecosystem. Work through the Java sections in order, starting with Best Practices and Build Tools and building toward Best Practices, Build Tools, Collections, Concurrency, Exceptions, Fundamentals, Generics [Reflection](/glossary/), Io Nio, Jvm Internals, Modern Java, [Object](/glossary/) Oriented, Streams and Testing, then check yourself with the practice problems for each topic.
 
 ## Topics
 
@@ -26085,7 +26085,7 @@ Java is a programming language with a rich type system and ecosystem. Work throu
 
 ## Intuition
 
-**Java's ecosystem is its greatest strength:** Beyond the language itself, Java has Maven, Spring, JUnit, and thousands of libraries that make building enterprise applications practical. The JVM provides performance, portability, and garbage collection.
+**Java's ecosystem is its greatest strength:** Beyond the language itself, Java has Maven, Spring, JUnit, and thousands of libraries that make building enterprise applications practical. The JVM provides performance, portability, and [garbage collection](/glossary/).
 
 **Why it matters:** Java remains one of the most widely used languages in enterprise, Android development, and big data processing.
 
@@ -26093,11 +26093,11 @@ Java is a programming language with a rich type system and ecosystem. Work throu
 
 ## What You Will Find
 
-- **Fundamentals:** Types, control flow, exception handling, and the collections framework
-- **Object-Oriented:** Classes, interfaces, inheritance, and design patterns
+- **Fundamentals:** Types, control flow, [exception](/glossary/) handling, and the collections framework
+- **Object-Oriented:** Classes, interfaces, [inheritance](/glossary/), and design patterns
 - **Concurrency:** Threads, executors, locks, and concurrent data structures
-- **JVM Internals:** Class loading, garbage collection, and JIT compilation
-- **Modern Java:** Records, sealed classes, pattern matching, and virtual threads
+- **JVM Internals:** [Class](/glossary/) loading, garbage collection, and JIT compilation
+- **Modern Java:** [Records](/glossary/), [sealed classes](/glossary/), [pattern matching](/glossary/), and [virtual threads](/glossary/)
 
 ## Why This Matters
 
@@ -26107,9 +26107,9 @@ Java remains one of the most widely used languages in enterprise software, Andro
 
 **Assuming Java is slow because of the JVM:** Modern JVMs use JIT compilation, garbage collection optimisations, and intrinsic methods. Java performance is competitive with C++ for many workloads. The JVM overhead is often negligible compared to algorithmic efficiency.
 
-**Overusing static methods:** Static methods cannot be overridden or mocked efficiently, making testing harder. They also create tight coupling. Prefer instance methods and dependency injection for testable, maintainable code.
+**Overusing [static](/glossary/) methods:** Static methods cannot be overridden or mocked efficiently, making testing harder. They also create tight coupling. Prefer instance methods and dependency injection for testable, maintainable code.
 
-**Ignoring the Java Memory Model:** Concurrent programming in Java requires understanding the Java Memory Model. Without proper synchronization (volatile, synchronized, java.util.concurrent), thread interactions may not see each others writes due to caching and reordering.
+**Ignoring the Java Memory Model:** Concurrent programming in Java requires understanding the Java Memory Model. Without proper synchronization (volatile, [synchronized](/glossary/), java.util.concurrent), [thread](/glossary/) interactions may not see each others writes due to caching and reordering.
 
 ## Cross-References
 
@@ -26134,11 +26134,11 @@ URL: https://java.wyattau.com/intro/
 
 ## Intuition
 
-**Java's "write once, run anywhere" uses the JVM as abstraction:** Java compiles to bytecode that runs on the Java Virtual Machine, separating code from platform specifics. This portability, combined with strong typing and a massive ecosystem, made Java the backbone of enterprise computing.
+**Java's "write once, run anywhere" uses the JVM as [abstraction](/glossary/):** Java compiles to [bytecode](/glossary/) that runs on the Java Virtual Machine, separating code from platform specifics. This portability, combined with strong typing and a massive ecosystem, made Java the backbone of enterprise computing.
 
 **Why it matters:** Java powers millions of enterprise applications, Android apps, and big data platforms. Its tooling and libraries are unmatched in scope.
 
-**The key insight:** Java's garbage collector manages memory automatically, understanding object lifecycle is key to writing efficient, leak-free code.
+**The key insight:** Java's garbage collector manages memory automatically, understanding [object](/glossary/) lifecycle is key to writing efficient, leak-free code.
 
 ## Abstract
 
@@ -26149,12 +26149,12 @@ specific course, please refer to the IB Computer Science notes on this site for 
 
 ### Core Language
 
-- **Syntax and semantics**, primitive types, operators, control flow, arrays
-- **Object-oriented programming**, classes, objects, inheritance, polymorphism, interfaces,
+- **Syntax and semantics**, [primitive types](/glossary/), operators, control flow, arrays
+- **Object-oriented programming**, classes, objects, [inheritance](/glossary/), [polymorphism](/glossary/), interfaces,
   abstract classes
-- **Exception handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
+- **[Exception](/glossary/) handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
   exceptions
-- **Generics**, type parameters, bounded types, wildcards, type erasure
+- **Generics**, type parameters, bounded types, [wildcards](/glossary/), type erasure
 
 ### Standard Library
 
@@ -26257,7 +26257,7 @@ URL: https://java.wyattau.com/practice-concurrency/
 ## Exercise 1: Producer-Consumer
 
 **Problem:**
-Implement a producer-consumer pattern using a shared bounded buffer with threads.
+Implement a producer-[consumer](/glossary/) pattern using a shared bounded buffer with threads.
 
 **Hint:** Use `wait()` and `notifyAll()` or a `BlockingQueue` for synchronization.
 
@@ -26327,9 +26327,9 @@ class ProducerConsumerDemo \{
 ## Exercise 2: Thread-Safe Singleton
 
 **Problem:**
-Implement a thread-safe singleton using double-checked locking and a Bill Pugh holder pattern.
+Implement a [thread](/glossary/)-safe singleton using [double](/glossary/)-checked locking and a Bill Pugh holder pattern.
 
-**Hint:** Use `volatile` field with `synchronized` block, or a static inner class holder.
+**Hint:** Use `volatile` field with `synchronized` block, or a [static](/glossary/) inner [class](/glossary/) holder.
 
 ```java
 class DCLSingleton \{
@@ -26502,17 +26502,17 @@ class AsyncPatterns \{
 
 ## Intuition
 
-**Java concurrency is built into the language and standard library:** From synchronized blocks to ExecutorService to CompletableFuture, Java provides multiple levels of abstraction for concurrent programming. The JVM's memory model defines the rules for shared state access.
+**Java concurrency is built into the language and standard library:** From [synchronized](/glossary/) blocks to [ExecutorService](/glossary/) to [CompletableFuture](/glossary/), Java provides multiple levels of [abstraction](/glossary/) for concurrent programming. The JVM's memory model defines the rules for shared state access.
 
 **Why it matters:** Modern applications must handle thousands of concurrent users. Understanding Java concurrency is essential for building responsive, scalable server applications.
 
-**The key insight:** The java.util.concurrent package is almost always preferable to low-level synchronized blocks, it provides thread-safe collections, executors, and atomic operations that are easier to use correctly.
+**The key insight:** The java.util.concurrent [package](/glossary/) is almost always preferable to low-level synchronized blocks, it provides thread-safe collections, executors, and atomic operations that are easier to use correctly.
 
 ## Common Mistakes
 
 **Using `Thread.stop()` or `Thread.suspend()`:** These methods are deprecated because they leave shared data in inconsistent states. Use interruption and cooperative cancellation instead. Always design threads to check for interruption and exit gracefully.
 
-**Forgetting that `synchronized` is reentrant:** A thread can acquire the same monitor multiple times (reentrant locking). This is by design, it allows a synchronized method to call another synchronized method on the same object. But it means nested synchronized blocks dont cause deadlocks on the same monitor.
+**Forgetting that `synchronized` is reentrant:** A thread can acquire the same monitor multiple times (reentrant locking). This is by design, it allows a synchronized method to call another synchronized method on the same [object](/glossary/). But it means nested synchronized blocks dont cause deadlocks on the same monitor.
 
 **Assuming `volatile` is sufficient for compound operations:** `volatile` ensures visibility (reads/writes go to main memory) but not atomicity. `i++` is not atomic even with volatile (read-modify-write). Use `AtomicInteger` or `synchronized` for compound operations.
 
@@ -26750,7 +26750,7 @@ Task 5 completed
 Hello World
 ```
 
-**Key insight:** `ExecutorService` manages thread pools for concurrent task execution. `Future` represents a pending result. `CompletableFuture` enables chaining and composition of async operations.
+**Key insight:** `ExecutorService` manages [thread](/glossary/) pools for concurrent task execution. `Future` represents a pending result. `CompletableFuture` enables chaining and composition of async operations.
 
 ---
 
@@ -26774,7 +26774,7 @@ Hello World
 
 ### Streams
 
-<PracticeProblem client:only="solid-js" question={`Given \`List.of(2, 1, 3).stream().map(x -> x * x).filter(x -> x > 3).collect(Collectors.toList())\`, what is the result?`} options={['[1, 4, 9]','[4, 9]','[9]','[4]']} correctAnswer={1} explanation="The stream maps each element to its square: [4, 1, 9]. Then`filter(x -> x > 3)` keeps only 4 and 9, producing [4, 9]. Streams are lazy and process elements one at a time through the pipeline. The `collect` terminal operation triggers the entire pipeline and gathers results into a list." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`Given \`List.of(2, 1, 3).stream().map(x -> x * x).filter(x -> x > 3).collect(Collectors.toList())\`, what is the result?`} options={['[1, 4, 9]','[4, 9]','[9]','[4]']} correctAnswer={1} explanation="The stream maps each element to its square: [4, 1, 9]. Then`filter(x -> x > 3)` keeps only 4 and 9, producing [4, 9]. Streams are lazy and process elements one at a time through the pipeline. The `collect` terminal operation triggers the entire pipeline and gathers results into a [list](/glossary/)." difficulty="medium"  />
 
 <PracticeProblem client:only="solid-js" question={`Which of the following is a terminal operation?`} options={['filter','map','sorted','collect']} correctAnswer={3} explanation="Terminal operations produce a result and close the Stream pipeline. `collect`, `forEach`, `reduce`, `count`, `toArray`, `findFirst`and `anyMatch` are all terminal operations. `filter`, `map`, `sorted`, `distinct`and `flatMap` are intermediate operations that return a new Stream and are lazy -- they do not execute until a terminal operation is invoked." difficulty="medium"  />
 
@@ -26788,7 +26788,7 @@ Hello World
 
 ### Generics
 
-<PracticeProblem client:only="solid-js" question={`Why does the following code fail to compile?\n\`\`\`\nList<String> strings = new ArrayList<>();\nList<Object> objects = strings;\n\`\`\`, `} options={[ 'Generics are invariant -- List<String> is not a subtype of List<Object>', 'ArrayList<String> cannot be assigned to List<String>', 'The diamond operator is not allowed here', 'String is not a subtype of Object', ]} correctAnswer={0} explanation="Java generics are invariant:`List<String>` is not a subtype of `List<Object>`even though`String` is a subtype of `Object`. If this were allowed, you could add an`Integer` to a `List<String>` through the `List<Object>`reference, breaking type safety. Use wildcards (`List<? extends Object>`) for covariance or`List<? super String>` for contravariance." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`Why does the following code fail to compile?\n\`\`\`\nList<String> strings = new ArrayList<>();\nList<Object> objects = strings;\n\`\`\`, `} options={[ 'Generics are invariant -- List<String> is not a subtype of List<Object>', 'ArrayList<String> cannot be assigned to List<String>', 'The diamond operator is not allowed here', 'String is not a subtype of Object', ]} correctAnswer={0} explanation="Java generics are invariant:`List<String>` is not a subtype of `List<Object>`even though`String` is a subtype of `Object`. If this were allowed, you could add an`Integer` to a `List<String>` through the `List<Object>`reference, breaking type safety. Use [wildcards](/glossary/) (`List<? extends Object>`) for covariance or`List<? super String>` for contravariance." difficulty="medium"  />
 
 ---
 
@@ -26810,15 +26810,15 @@ Hello World
 
 ## Intuition
 
-**Java is a strongly typed, object-oriented language:** Every variable has a type, every object is an instance of a class, and the compiler catches type errors before runtime. This structure makes Java code explicit and maintainable.
+**Java is a strongly typed, [object](/glossary/)-oriented language:** Every variable has a type, every object is an instance of a [class](/glossary/), and the compiler catches type errors before runtime. This structure makes Java code explicit and maintainable.
 
-**Why it matters:** Java's principles (encapsulation, inheritance, polymorphism) are foundational to software engineering and transfer to many other languages.
+**Why it matters:** Java's principles ([encapsulation](/glossary/), [inheritance](/glossary/), [polymorphism](/glossary/)) are foundational to software engineering and transfer to many other languages.
 
 **The key insight:** Java's checked exceptions force you to handle error cases explicitly, this is controversial but leads to more robust code when done well.
 
 ## Common Mistakes
 
-**Confusing `==` with `.equals()`:** `==` compares object references (memory addresses). `.equals()` compares object content. For String comparison, always use `.equals()` or `Objects.equals()`. Using `==` for Strings gives wrong results because of string interning.
+**Confusing `==` with `.equals()`:** `==` compares object references (memory addresses). `.equals()` compares object content. For [String](/glossary/) comparison, always use `.equals()` or `Objects.equals()`. Using `==` for Strings gives wrong results because of string interning.
 
 **Forgetting that arrays are objects:** Java arrays are objects with a fixed length. `array.length` is a field, not a method (no parentheses). Confusing `length` (field) with `length()` (String method) causes compilation errors.
 
@@ -26843,7 +26843,7 @@ URL: https://java.wyattau.com/practice-oop/
 **Problem:**
 Implement the Observer pattern where subjects notify observers of state changes.
 
-**Hint:** Maintain a list of observers in the subject and call `update` on each when state changes.
+**Hint:** Maintain a [list](/glossary/) of observers in the subject and call `update` on each when state changes.
 
 ```java
 import java.util.ArrayList;
@@ -26898,7 +26898,7 @@ class NewsChannel implements Observer \{
 **Problem:**
 Implement a Factory pattern that creates different shapes based on input.
 
-**Hint:** Define a common interface, implement concrete classes, and a factory method to instantiate them.
+**Hint:** Define a common [interface](/glossary/), implement concrete classes, and a factory method to instantiate them.
 
 ```java
 interface Shape \{
@@ -26960,9 +26960,9 @@ class ShapeFactory \{
 ## Exercise 3: Inheritance Hierarchy
 
 **Problem:**
-Design an animal hierarchy where `Animal` is the base class, with `Dog` and `Cat` subclasses overriding behavior.
+Design an animal hierarchy where `Animal` is the base [class](/glossary/), with `Dog` and `Cat` subclasses overriding behavior.
 
-**Hint:** Use `extends` and `@Override` annotations.
+**Hint:** Use `extends` and `@Override` [annotations](/glossary/).
 
 ```java
 abstract class Animal \{
@@ -27122,7 +27122,7 @@ class Box<T> \{
 
 ## Intuition
 
-**Object-oriented programming models real-world entities as objects:** Objects combine data (fields) and behaviour (methods) into cohesive units. Encapsulation hides internal details, inheritance enables code reuse, and polymorphism allows flexible method dispatch.
+**[Object](/glossary/)-oriented programming models real-world entities as objects:** Objects combine data (fields) and behaviour (methods) into cohesive units. [Encapsulation](/glossary/) hides internal details, [inheritance](/glossary/) enables code reuse, and [polymorphism](/glossary/) allows flexible method dispatch.
 
 **Why it matters:** OOP is the dominant paradigm for large-scale software development, enabling teams to build complex systems by decomposing them into manageable objects.
 
@@ -27160,7 +27160,7 @@ URL: https://java.wyattau.com/practice-test-mega/
 
 ## Java Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across five major domains of Java programming: Object-Oriented Programming, Collections Framework, Concurrency, Streams API, and Exception Handling. Each problem tests code analysis, debugging, and understanding of Java semantics. Work through all problems before checking the answer key.
+This practice test covers 30 problems across five major domains of Java programming: [Object](/glossary/)-Oriented Programming, Collections Framework, Concurrency, Streams API, and [Exception](/glossary/) Handling. Each problem tests code analysis, debugging, and understanding of Java semantics. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -27262,7 +27262,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-When a class implements two interfaces with the same default method, the compiler requires the class to override the method and explicitly choose which interface's version to call. `Diplomat` overrides `greet()`calls `Greetable.super.greet()` (outputs "Hello "), then prints "colleague".
+When a [class](/glossary/) implements two interfaces with the same default method, the compiler requires the class to override the method and explicitly choose which [interface](/glossary/)'s version to call. `Diplomat` overrides `greet()`calls `Greetable.super.greet()` (outputs "Hello "), then prints "colleague".
 
 `medium`1 mark
 
@@ -27300,7 +27300,7 @@ public class Main {
 
 **Correct: B** (index 1)
 
-Records generate `equals()` based on component values, so `p1.equals(p2)` is `true`. However, `==` compares references, `p1` and `p2` are different objects, so `p1 == p2` is `false`. `p1.x()` returns 3, `p2.y()` returns 4, sum is 7.
+[Records](/glossary/) generate `equals()` based on component values, so `p1.equals(p2)` is `true`. However, `==` compares references, `p1` and `p2` are different objects, so `p1 == p2` is `false`. `p1.x()` returns 3, `p2.y()` returns 4, sum is 7.
 
 `easy`1 mark
 
@@ -27308,19 +27308,19 @@ Records generate `equals()` based on component values, so `p1.equals(p2)` is `tr
 
 ### P4, Sealed Classes
 
-Which statement about sealed classes in Java 17+ is correct?
+Which statement about [sealed classes](/glossary/) in Java 17+ is correct?
 
 | # | Option |
 | --- | --- |
-| A | Sealed classes can only be extended by classes in the same package |
-| B | Permitted subclasses must be final, sealed, or non-sealed |
+| A | Sealed classes can only be extended by classes in the same [package](/glossary/) |
+| B | Permitted subclasses must be [final](/glossary/), sealed, or non-sealed |
 | C | Sealed classes cannot implement interfaces |
 | D | Sealed classes replace abstract classes entirely |
 | E | Permitted subclasses can be in any module |
 
 **Correct: B** (index 1)
 
-A sealed class restricts which classes may extend it by listing `permits` in the class declaration. Each permitted subclass must be declared `final` (no further extension), `sealed` (further restricted), or `non-sealed` (opens the hierarchy back up). Permitted subclasses can be in different packages if they are in the same module.
+A [sealed class](/glossary/) restricts which classes may extend it by listing `permits` in the class declaration. Each permitted subclass must be declared `final` (no further extension), `sealed` (further restricted), or `non-sealed` (opens the hierarchy back up). Permitted subclasses can be in different packages if they are in the same module.
 
 `medium`1 mark
 
@@ -27328,7 +27328,7 @@ A sealed class restricts which classes may extend it by listing `permits` in the
 
 ### P5, Equals and HashCode Contract
 
-What happens when you use a custom class as a HashMap key without overriding `equals` and `hashCode`?
+What happens when you use a custom class as a [HashMap](/glossary/) key without overriding `equals` and `hashCode`?
 
 ```java
 class FileKey {
@@ -27478,7 +27478,7 @@ What is the time complexity of `HashMap.get()` in the worst case?
 
 **Correct: C** (index 2)
 
-In the worst case, all keys hash to the same bucket, forming a linked list (or red-black tree after Java 8's treeification threshold of 8). Traversing the bucket is O(n). With treeification, worst case becomes O(log n), but the theoretical worst case before treeification is O(n).
+In the worst case, all keys hash to the same bucket, forming a linked [list](/glossary/) (or red-black tree after Java 8's treeification threshold of 8). Traversing the bucket is O(n). With treeification, worst case becomes O(log n), but the theoretical worst case before treeification is O(n).
 
 `medium`1 mark
 
@@ -27534,7 +27534,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-Using `Iterator.remove()` is the safe way to remove elements during iteration. It updates the iterator's internal state, so no `ConcurrentModificationException` is thrown. The element "b" is removed, leaving `[a, c, d]`.
+Using `Iterator.remove()` is the safe way to remove elements during iteration. It updates the [iterator](/glossary/)'s internal state, so no `ConcurrentModificationException` is thrown. The element "b" is removed, leaving `[a, c, d]`.
 
 `easy`1 mark
 
@@ -27554,7 +27554,7 @@ Which statement about `ConcurrentHashMap` is true?
 
 **Correct: C** (index 2)
 
-`ConcurrentHashMap` uses a more fine-grained locking strategy (bucket-level or striping in Java 7, CAS + synchronized on individual buckets in Java 8+). This allows concurrent reads and writes without locking the entire map. It does not permit null keys or values. It is significantly faster than `synchronizedMap` under contention.
+`ConcurrentHashMap` uses a more fine-grained locking strategy (bucket-level or striping in Java 7, CAS + [synchronized](/glossary/) on individual buckets in Java 8+). This allows concurrent reads and writes without locking the entire map. It does not permit null keys or values. It is significantly faster than `synchronizedMap` under contention.
 
 `medium`1 mark
 
@@ -27674,7 +27674,7 @@ public class Counter {
 
 **Correct: A** (index 0)
 
-The `synchronized (this)` block ensures mutual exclusion, only one thread executes `count++` at a time. Both threads iterate 1000 times, so the result is always 2000. Without synchronization, the result would be nondeterministic (sometimes less than 2000 due to race conditions).
+The `synchronized (this)` block ensures mutual exclusion, only one [thread](/glossary/) executes `count++` at a time. Both threads iterate 1000 times, so the result is always 2000. Without synchronization, the result would be nondeterministic (sometimes less than 2000 due to race conditions).
 
 `medium`1 mark
 
@@ -27702,7 +27702,7 @@ Which statement about the `volatile` keyword is correct?
 
 ### P17, Virtual Threads Blocking
 
-What is a key characteristic of virtual threads in Java 21+?
+What is a key characteristic of [virtual threads](/glossary/) in Java 21+?
 
 | # | Option |
 | --- | --- |
@@ -27748,7 +27748,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-`thenCombine` combines the results of two futures once both complete. `f1` produces "Hello", `f2` produces " World". The combiner function concatenates them: "Hello" + " World" = "Hello World". `.get()` blocks until the result is available.
+`thenCombine` combines the results of two futures once both complete. `f1` produces "Hello", `f2` produces " World". The combiner [function](/glossary/) concatenates them: "Hello" + " World" = "Hello World". `.get()` blocks until the result is available.
 
 `easy`1 mark
 
@@ -28021,7 +28021,7 @@ public class Main {
 
 **Correct: A** (index 0)
 
-Try-with-resources acquires the resource first (prints "open "), executes the block (prints "use "), then automatically calls `close()` (prints "close ") even if an exception occurs. This ensures deterministic resource cleanup.
+[Try-with-resources](/glossary/) acquires the resource first (prints "open "), executes the block (prints "use "), then automatically calls `close()` (prints "close ") even if an exception occurs. This ensures deterministic resource cleanup.
 
 `easy`1 mark
 
@@ -28178,9 +28178,9 @@ The inner try throws an `IOException`. The catch block wraps it in an `AppExcept
 
 ## Cross-References
 
-- **[Object-Oriented Programming](https://java.wyattau.com/hub)**, Classes, inheritance, polymorphism, and design patterns
-- **[Collections Framework](https://java.wyattau.com/hub)**, Data structures, iterators, and concurrent collections
-- **[Concurrency](https://java.wyattau.com/hub)**, Threads, locks, virtual threads, and CompletableFuture
+- **[Object-Oriented Programming](https://java.wyattau.com/hub)**, Classes, [inheritance](/glossary/), [polymorphism](/glossary/), and design patterns
+- **[Collections Framework](https://java.wyattau.com/hub)**, Data structures, iterators, and [concurrent collections](/glossary/)
+- **[Concurrency](https://java.wyattau.com/hub)**, Threads, locks, virtual threads, and [CompletableFuture](/glossary/)
 - **[Streams API](https://java.wyattau.com/hub)**, Functional-style operations on collections
 - **[Exception Handling](https://java.wyattau.com/hub)**, Try-with-resources, custom exceptions, and error propagation
 - **[Computer Science](https://computer-science.wyattau.com/hub)**, Algorithms and data structures that underpin Java collections
@@ -28190,7 +28190,7 @@ The inner try throws an `IOException`. The catch block wraps it in an `AppExcept
 
 ## Tips for Using This Practice Test
 
-1. **Trace code by hand.** Follow each variable through the method call stack. Do not guess.
+1. **Trace code by hand.** Follow each variable through the method call [stack](/glossary/). Do not guess.
 2. **Know the Collections contracts.** Understanding `equals`/`hashCode`, `Comparable`and iterator semantics is essential.
 3. **Understand the "why".** Java design decisions (generics type erasure, checked exceptions, virtual threads) have clear rationale. Understanding the motivation makes the rules easier to remember.
 4. **Practise concurrency mentally.** Visualise thread interleavings to identify race conditions and deadlocks.

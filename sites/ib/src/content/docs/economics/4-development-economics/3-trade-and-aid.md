@@ -353,7 +353,7 @@ Acemoglu and Robinson (2012) argue that the key difference between rich and poor
 
 **Critical evaluation:**
 
-1. **Geography critique** (Jeffrey Sachs): tropical climate, disease burden, and landlocked
+1. **[Geography](/glossary/) critique** (Jeffrey Sachs): tropical climate, disease burden, and landlocked
    geography are the primary determinants of poverty, not institutions. Institutions are endogenous
    to geography. Acemoglu and Robinson respond by showing that colonies with similar geography but
    different coloniser strategies (extractive vs. Inclusive) have vastly different outcomes today
@@ -936,7 +936,7 @@ The SDG indicator framework includes 231 unique indicators. Challenges in measur
 
 1. **Data availability:** many developing countries lack the statistical capacity to measure all 231
    indicators. As of 2023, only 51% of indicators have sufficient data
-2. **Aggregation:** combining 231 indicators into a single "SDG progress score" requires weighting
+2. **Aggregation:** combining 231 indicators into a single "SDG progress score" requires [weighting](/glossary/)
    decisions that are inherently subjective
 3. **Quality vs. Quantity:** some indicators measure inputs (e.g., education spending) rather than
    outcomes (e.g., learning-adjusted years of schooling)

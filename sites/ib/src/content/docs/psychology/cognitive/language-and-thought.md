@@ -18,7 +18,7 @@ description: "The relationship between language and thought is one of the most f
 ## Introduction
 
 The relationship between language and thought is one of the most fundamental questions in cognitive
-Psychology and linguistics. The central question is whether language shapes thought (the linguistic
+[Psychology](/glossary/) and linguistics. The central question is whether language shapes thought (the linguistic
 Relativity hypothesis) or whether thought is independent of language (the universalist position).
 This debate has implications for understanding cultural differences in cognition, the nature of
 concepts, and the relationship between language and perception.

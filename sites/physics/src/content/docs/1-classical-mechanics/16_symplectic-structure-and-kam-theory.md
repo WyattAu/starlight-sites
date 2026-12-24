@@ -26,7 +26,7 @@ physics, and the questions it leaves open are still being worked on.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The symplectic form: Hamiltonian flows preserve not just the volume element but the pairing omega of infinitesimal displacement pairs. The squeeze changes the shape's symplectic area in each conjugate plane while keeping total volume, so preserving omega forbids it. This is why canonical transformations (not arbitrary volume-preserving maps) are the symmetries of mechanics: the symplectic structure is the invariant geometry.
+The symplectic form: Hamiltonian flows preserve not just the volume element but the pairing omega of infinitesimal [displacement](/glossary/) pairs. The squeeze changes the shape's symplectic area in each conjugate plane while keeping total volume, so preserving omega forbids it. This is why canonical transformations (not arbitrary volume-preserving maps) are the symmetries of mechanics: the symplectic structure is the invariant geometry.
 
 </div>
 </details>
@@ -270,7 +270,7 @@ the "KAM" initials.
   theory).
 - **Validity of KAM in solar system dynamics.** Whether the solar system is
   actually stable on Gyr timescales is a numerical and rigorous question;
-  Laskar's work shows chaotic diffusion of the planetary orbits.
+  Laskar's [work](/glossary/) shows chaotic diffusion of the planetary orbits.
 - **KAM for PDE.** Extending KAM to infinite-dimensional systems (nonlinear
   Schrödinger, water waves) has been a major theme since the 1990s.
 

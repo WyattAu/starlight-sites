@@ -20,7 +20,7 @@ categories:
 
 ## Overview
 
-The Domain Name System (DNS) is the Internet's hierarchical, distributed database that maps
+The Domain Name System (DNS) is the [Internet](/glossary/)'s hierarchical, distributed database that maps
 Human-readable names to IP addresses and other resource data. DNS is arguably the most critical
 Infrastructure service on the Internet -- virtually every application depends on name resolution to
 Function. When DNS fails, everything fails.
@@ -31,7 +31,7 @@ Distributed manually.
 
 ## DNS Hierarchy
 
-DNS is organized as a tree structure with the root at the top. Each node in the tree is called a
+DNS is organized as a tree structure with the root at the top. Each [node](/glossary/) in the tree is called a
 **domain** and can have zero or more **child domains**.
 
 ```mermaid
@@ -62,7 +62,7 @@ graph TD
 ### Domain Levels
 
 - **Root zone (`.`):** The top of the hierarchy. Managed by ICANN. Operated by 13 logical root
-  server networks (A through M), implemented as anycast clusters with over 1,700 server instances
+  [server](/glossary/) networks (A through M), implemented as anycast clusters with over 1,700 server instances
   worldwide.
 - **Top-Level Domains (TLDs):** Directly below the root. Includes generic TLDs (`.com`, `.org`
   `.net`, `.dev`) and country-code TLDs (`.uk`, `.de`, `.jp`, `.au`).
@@ -92,7 +92,7 @@ Server networks (A-M), each identified by a letter and an IP address:
 
 <div class="table-wrap">
 
-| Letter | Operator | IPv4          | IPv6                |
+| Letter | Operator | [IPv4](/glossary/)          | [IPv6](/glossary/)                |
 | ------ | -------- | ------------- | ------------------- |
 | A      | Verisign | 198.41.0.4    | 2001:503:ba3e::2:30 |
 | B      | USC/ISI  | 199.9.14.201  | 2001:478:65::53     |
@@ -224,7 +224,7 @@ Note the reversed octets -- IPv4 reverse DNS uses the `in-addr.arpa` domain with
 Order because DNS reads labels left-to-right but IP addresses are written
 most-significant-octet-first.
 
-**CAA (Certification Authority Authorization, RFC 6844):** Specifies which certificate authorities
+**CAA (Certification Authority [Authorization](/glossary/), RFC 6844):** Specifies which certificate authorities
 Are allowed to issue certificates for the domain.
 
 ```
@@ -374,7 +374,7 @@ Traffic separately from HTTPS.
 | Criterion           | DoH                            | DoT                          |
 | ------------------- | ------------------------------ | ---------------------------- |
 | Port                | 443                            | 853                          |
-| Protocol            | HTTPS (HTTP/2)                 | TLS over TCP                 |
+| [Protocol](/glossary/)            | HTTPS (HTTP/2)                 | TLS over TCP                 |
 | Identifiability     | Blends with HTTPS traffic      | Dedicated port, identifiable |
 | Privacy             | High (blends with web traffic) | High (encrypted)             |
 | Corporate filtering | Harder to filter               | Easier to filter             |
@@ -479,7 +479,7 @@ Reverse DNS is important for:
   (PTR = forward hostname).
 - **Logging and forensics:** Logs showing IP addresses are more useful with reverse DNS to identify
   the source.
-- **Trust verification:** SSH, TLS, and some authentication systems use reverse DNS verification.
+- **Trust verification:** SSH, TLS, and some [authentication](/glossary/) systems use reverse DNS verification.
 
 ## DNS Servers
 
@@ -568,7 +568,7 @@ Servers, configure them via `systemd-resolved` or NetworkManager.
    to signatures.
 
 6. **EDNS0 and DNSSEC response size.** EDNS0 advertises a larger UDP buffer size ( 4096 bytes). If a
-   middlebox (firewall, NAT) drops UDP packets larger than 512 bytes, DNSSEC validation fails
+   middlebox ([firewall](/glossary/), NAT) drops UDP packets larger than 512 bytes, DNSSEC validation fails
    silently. Test with `dig +dnssec example.com` and verify the response size.
 
 7. **Split-horizon DNS complexity.** Split-horizon (split-view) DNS returns different answers

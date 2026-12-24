@@ -37,7 +37,7 @@ Set of rows visible to the function.
 
 ### Framing Clauses
 
-The frame clause defines the subset of rows within the partition that the function sees. It is only
+The frame clause defines the subset of rows within the [partition](/glossary/) that the function sees. It is only
 Meaningful when `ORDER BY` is present (without `ORDER BY`. The default frame is the entire Partition).
 
 ```sql
@@ -132,7 +132,7 @@ SUM(amount) OVER (
 | EXCLUDE Option | What It Removes                                 |
 | -------------- | ----------------------------------------------- |
 | `CURRENT ROW`  | Only the current row                            |
-| `GROUP`        | Current row and all peers (same ORDER BY value) |
+| `GROUP`        | Current row and all peers (same [ORDER BY](/glossary/) value) |
 | `TIES`         | Only the peers, keeps the current row           |
 | `NO OTHERS`    | Nothing (default)                               |
 
@@ -346,7 +346,7 @@ Dedicated graph databases like Neo4j.
 
 ## LATERAL Joins
 
-`LATERAL` allows a subquery in a `FROM` or `JOIN` clause to reference columns from tables that
+`LATERAL` allows a [subquery](/glossary/) in a `FROM` or `JOIN` clause to reference columns from tables that
 Appear earlier in the `FROM` list. This enables correlated subqueries that return multiple rows and
 Columns.
 
@@ -471,7 +471,7 @@ WHERE search_vector @@ query
 ORDER BY normalized_rank DESC;
 ```
 
-The normalization flags for `ts_rank` and `ts_rank_cd`:
+The [normalization](/glossary/) flags for `ts_rank` and `ts_rank_cd`:
 
 <div class="table-wrap">
 
@@ -518,7 +518,7 @@ ORDER BY sim DESC;
 
 <div class="table-wrap">
 
-| Method           | Best For                  | Index Type  |
+| Method           | Best For                  | [Index](/glossary/) Type  |
 | ---------------- | ------------------------- | ----------- |
 | tsvector/tsquery | Full-word search, ranking | GIN         |
 | pg_trgm          | Substring, fuzzy, ILIKE   | GIN or GiST |
@@ -527,7 +527,7 @@ ORDER BY sim DESC;
 
 ## Materialized Views
 
-A materialized view caches the result of a query physically on disk, allowing fast reads at the cost
+A [materialized view](/glossary/) caches the result of a query physically on disk, allowing fast reads at the cost
 of stale data that must be refreshed.
 
 ### Creating and Refreshing
@@ -554,7 +554,7 @@ REFRESH MATERIALIZED VIEW CONCURRENTLY mv_daily_sales_summary;
 
 :::caution
 `UNIQUE` index. Without a unique index, only non-concurrent refresh is available, which acquires an
-`ACCESS EXCLUSIVE` lock for the duration of the refresh.
+`ACCESS EXCLUSIVE` [lock](/glossary/) for the duration of the refresh.
 
 ### Refresh Strategies
 
@@ -584,9 +584,9 @@ ON CONFLICT (order_date) DO UPDATE SET
 
 | Scenario                              | Recommendation                         |
 | ------------------------------------- | -------------------------------------- |
-| Dashboard aggregates (updated hourly) | Materialized view, scheduled refresh   |
+| Dashboard aggregates (updated hourly) | Materialized [view](/glossary/), scheduled refresh   |
 | Real-time analytics                   | Regular view or live aggregate         |
-| Pre-join denormalized read model      | Materialized view, concurrent refresh  |
+| Pre-[join](/glossary/) denormalized read model      | Materialized view, concurrent refresh  |
 | ETL staging                           | Temporary table, not materialized view |
 
 </div>
@@ -956,8 +956,8 @@ Key fields in `EXPLAIN ANALYZE` output:
 | Field              | Meaning                                          |
 | ------------------ | ------------------------------------------------ |
 | `Seq Scan`         | Full table scan                                  |
-| `Index Scan`       | B-tree index scan, fetches heap tuples           |
-| `Index Only Scan`  | B-tree index scan, does NOT fetch heap tuples    |
+| `Index Scan`       | [B-tree index](/glossary/) scan, fetches heap tuples           |
+| `Index Only Scan`  | B-tree [index scan](/glossary/), does NOT fetch heap tuples    |
 | `Bitmap Heap Scan` | Two-phase: bitmap from index, then heap fetch    |
 | `Hash Join`        | Build hash table on inner, probe with outer      |
 | `Merge Join`       | Both sides sorted, merge (good for large sorted) |
@@ -1180,9 +1180,9 @@ SELECT * FROM orders WHERE status >= 'shipped';
 :::
 
 :::caution
-`ALTER TYPE ... ADD VALUE`. Which cannot run inside a transaction in PostgreSQL 12+. Renaming or
+`ALTER TYPE ... ADD VALUE`. Which cannot run inside a [transaction](/glossary/) in PostgreSQL 12+. Renaming or
 Removing values is not straightforward. For rapidly changing sets of states, use a lookup table with
-A foreign key constraint instead.
+A [foreign key](/glossary/) constraint instead.
 
 ### Composite Types
 
@@ -1212,7 +1212,7 @@ WHERE (shipping_address).state = 'CA';
 
 ## Intuition
 
-Advanced SQL is like learning to speak a second language fluently. Basic SQL is like ordering coffee: you know the essentials. Advanced SQL is like having a philosophical conversation: you need complex sentence structures, nuanced expressions, and the ability to convey subtle meanings. Window functions, CTEs, and lateral joins are the advanced vocabulary that lets you express complex ideas.
+Advanced SQL is like learning to speak a second language fluently. Basic SQL is like ordering coffee: you know the essentials. Advanced SQL is like [having](/glossary/) a philosophical conversation: you need complex sentence structures, nuanced expressions, and the ability to convey subtle meanings. Window functions, CTEs, and lateral joins are the advanced vocabulary that lets you express complex ideas.
 
 Common table expressions are like creating temporary shortcuts. Instead of writing a long, complex query multiple times, you define it once and reference it by name. This is like creating a variable in programming: you do the work once and reuse the result whenever needed.
 
@@ -1260,7 +1260,7 @@ Concurrently.
 ### Partition Pruning Requires Literal Values
 
 Partition pruning only works when the partition key is compared against a literal or a stable
-Expression. If the partition key is compared against a parameter from a prepared statement, the
+Expression. If the partition key is compared against a parameter from a [prepared statement](/glossary/), the
 Planner may not be able to prune at plan time. Use `PREPARE` with parameters that allow generic
 Plans, or use `EXECUTE` with literal values.
 
@@ -1340,5 +1340,5 @@ $\blacksquare$
 - [Normalization](/01-relational-theory/normalization/) - How normal forms reduce redundancy and prevent update anomalies in relational schemas
 - [Indexing](/03-indexing-optimization/indexing/) - How indexes accelerate the queries built with advanced SQL techniques
 - [Query Optimization](/03-indexing-optimization/query-optimization/) - How the cost-based optimizer evaluates execution plans for complex SQL
-- [Transactions](/04-transactions/transactions/) - How transaction isolation levels affect concurrent SQL operations
+- [Transactions](/04-transactions/transactions/) - How transaction [isolation](/glossary/) levels affect concurrent SQL operations
 :::

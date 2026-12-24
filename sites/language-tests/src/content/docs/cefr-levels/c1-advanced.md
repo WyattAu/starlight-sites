@@ -81,7 +81,7 @@ The C1 level is the fifth level of CEFR. At this level, you can understand a wid
 
 ### Discourse Structure
 
-- Cohesion devices
+- [Cohesion](/glossary/) devices
 - Paragraph structure
 - Argumentation patterns
 
@@ -105,7 +105,7 @@ Write a formal letter of complaint or inquiry.
 2. **Listen to lectures** - Good for complex listening
 3. **Practice formal writing** - Essays and reports
 4. **Engage in debates** - Improves fluency
-5. **Use advanced grammar** - Shows range
+5. **Use advanced [grammar](/glossary/)** - Shows range
 
 ## See Also
 

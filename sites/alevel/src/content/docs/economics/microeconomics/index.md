@@ -52,7 +52,7 @@ the full A-Level microeconomics syllabus.
 
 ### The Economic Problem
 
-- **Scarcity, choice, and opportunity cost**, the fundamental economic problem
+- **Scarcity, choice, and [opportunity cost](/glossary/)**, the fundamental economic problem
 - **Production possibility frontiers (PPF)**, illustrating trade-offs, efficiency, and economic
   growth
 - **Economic systems**, free market, command economy, mixed economy
@@ -62,7 +62,7 @@ the full A-Level microeconomics syllabus.
 - **Demand**, the law of demand, demand curves, shifts vs. movements along the curve
 - **Supply**, the law of supply, supply curves, factors affecting supply
 - **Market equilibrium**, price determination, surplus and shortage, comparative statics
-- **Elasticity**, price elasticity of demand (PED), price elasticity of supply (PES), income
+- **[Elasticity](/glossary/)**, price elasticity of demand (PED), price elasticity of supply (PES), income
   elasticity (YED), cross elasticity (XED); formulas and interpretation
 - **Consumer and producer surplus**, welfare analysis using demand and supply diagrams
 

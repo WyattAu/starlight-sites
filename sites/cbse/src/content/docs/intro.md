@@ -29,7 +29,7 @@ in more than 20 countries.
 CBSE conducts two major board examinations:
 
 - **Class 10 -- All India Secondary School Examination (AISSE)**
-- **Class 12 -- All India Senior School Certificate Examination (AISSCE)**
+- **[Class 12](/glossary/) -- All India Senior School Certificate Examination (AISSCE)**
 
 The Class 10 result determines whether a student progresses to the senior secondary level (Classes
 11-12), while the Class 12 result is used for university admissions across India and is widely
@@ -73,8 +73,8 @@ These notes cover the following subjects across Classes 9-12:
 
 | Component             | Marks   | Details                                       |
 | --------------------- | ------- | --------------------------------------------- |
-| Internal Assessment   | 20      | Periodic tests, notebook submission, lab work |
-| Board Examination     | 80      | Written theory paper per subject              |
+| [Internal Assessment](/glossary/)   | 20      | Periodic tests, notebook submission, lab work |
+| [Board Examination](/glossary/)     | 80      | Written theory paper per subject              |
 | **Total per subject** | **100** |                                               |
 
 </div>
@@ -95,7 +95,7 @@ assessment components.
 
 </div>
 
-For Science stream subjects (Physics, Chemistry, Biology), the practical component includes
+For [Science stream](/glossary/) subjects (Physics, Chemistry, Biology), the practical component includes
 laboratory experiments and record books. For Computer Science, practicals include programming
 exercises and project demonstrations.
 
@@ -160,7 +160,7 @@ calculus, linear programming, and probability in Class 12. Key emphasis areas in
 
 - **Class 9-10:** Number systems, polynomials, coordinate geometry, trigonometry introduction,
   statistics, probability
-- **Class 11:** Sets, relations, functions, mathematical induction, complex numbers, sequences and
+- **[Class 11](/glossary/):** Sets, relations, functions, mathematical induction, complex numbers, sequences and
   series, straight lines, conic sections, limits and derivatives
 - **Class 12:** Relations and functions, inverse trigonometry, matrices and determinants, continuity
   and differentiability, applications of derivatives, integrals, differential equations, vectors,
@@ -201,7 +201,7 @@ and Vistas (Class 12) or First Flight and Footprints without Feet (Class 10).
    every chapter thoroughly, including in-text questions, exercises, and summaries.
 2. **Solve previous year papers** -- Practising the last 5-10 years" board exam papers is the single
    most effective preparation strategy. CBSE papers follow predictable patterns.
-3. **Use the marking scheme** -- CBSE's official marking schemes show exactly how marks are
+3. **Use the [marking scheme](/glossary/)** -- CBSE's official marking schemes show exactly how marks are
    allocated. Practise writing answers in the format expected by examiners.
 4. **Focus on concepts, not rote learning** -- While memorisation of formulas and definitions is
    necessary, CBSE increasingly tests conceptual understanding and application.

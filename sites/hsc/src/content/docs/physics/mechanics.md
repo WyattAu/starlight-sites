@@ -16,7 +16,7 @@ description: "Study notes for Mechanics with worked examples, practice problems,
 
 ## Mechanics
 
-HSC physics study notes - Mechanics
+HSC physics study notes - [Mechanics](/glossary/)
 
 ## Key Concepts
 
@@ -49,7 +49,7 @@ $$
 
 **Impulse:** $J = F\Delta t = \Delta p$
 
-**Conservation of momentum:** $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$ (when no external forces)
+**[Conservation of momentum](/glossary/):** $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$ (when no external forces)
 
 ### Energy
 
@@ -59,7 +59,7 @@ $$
 
 **Work done:** $W = Fs\cos\theta$
 
-**Work-energy theorem:** $W_{\text{net}} = \Delta E_k$
+**[Work-energy theorem](/glossary/):** $W_{\text{net}} = \Delta E_k$
 
 ## Worked Examples
 
@@ -120,10 +120,10 @@ $$
 
 ## Exam Tips
 
-1. Always draw a free-body diagram before applying Newton's laws
-2. For projectile motion, separate horizontal and vertical components
+1. Always draw a free-body diagram before applying [Newton's laws](/glossary/)
+2. For [projectile motion](/glossary/), separate horizontal and vertical components
 3. Momentum is conserved only when there are no external forces
-4. Check units and significant figures in your final answer
+4. Check [units](/glossary/) and significant figures in your final answer
 
 ## Practice Problems
 
@@ -287,7 +287,7 @@ $$
 
 **Answer:** The tension is approximately $178\,\text{N}$
 
-**Common mistake:** Using $v = \omega r$ incorrectly. For uniform circular motion, $v = \omega r$ and $T = mv^2/r = m\omega^2 r$.
+**Common mistake:** Using $v = \omega r$ incorrectly. For uniform [circular motion](/glossary/), $v = \omega r$ and $T = mv^2/r = m\omega^2 r$.
 
 ## Intuition
 

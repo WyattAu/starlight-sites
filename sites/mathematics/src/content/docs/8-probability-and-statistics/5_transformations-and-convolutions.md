@@ -73,10 +73,10 @@ MGF of $N(\mu_1 + \mu_2, \sigma_1^2 + \sigma_2^2)$. $\blacksquare$
 
 ## Common Pitfalls
 
-- **Confusing PDF and CDF.** PDF $f(x)$: probability density; CDF
+- **Confusing PDF and CDF.** PDF $f(x)$: [probability](/glossary/) density; CDF
   $F(x) = P(X \leq x) = \int_{-\infty}^x f(t)\, dt$. **Fix:** $F"(x) = f(x)$;
   $P(a < X < b) = F(b) - F(a)$.
-- **Wrong central limit theorem application.** The CLT applies to the sample mean, not individual
+- **Wrong central [limit](/glossary/) theorem application.** The CLT applies to the sample [mean](/glossary/), not individual
   observations, and requires sufficiently large $n$. **Fix:**
   $\bar{X}_n \xrightarrow{d} N(\mu, \sigma^2/n)$ as $n \to \infty$.
 - **Confusing type I and type II errors.** Type I: rejecting $H_0$ when it is true ($\alpha$). Type
@@ -117,7 +117,7 @@ flowchart TD
 ## Summary
 
 - Continuous distributions: PDF integrates to 1; CDF gives cumulative probability.
-- Normal distribution: $X \sim N(\mu, \sigma^2)$; standardise: $Z = (X - \mu)/\sigma$.
+- [Normal distribution](/glossary/): $X \sim N(\mu, \sigma^2)$; standardise: $Z = (X - \mu)/\sigma$.
 - Central limit theorem: sample mean is approximately normal for large $n$.
 - Hypothesis testing: state $H_0$ and $H_1$, choose significance level, compute test statistic,
   compare with critical value.
@@ -158,7 +158,7 @@ $f_Y(y) = \frac{1}{a}f\!\left(\frac{y - b}{a}\right)$.
 
 ### 5.4 Moment Generating Functions and Transformations
 
-The **moment generating function** (MGF) is $M_X(t) = E[e^{tX}]$.
+The **moment generating [function](/glossary/)** (MGF) is $M_X(t) = E[e^{tX}]$.
 
 **Key property:** If $M_X(t) = M_Y(t)$ for all $t$ in a neighbourhood of 0, then $X$ and $Y$ have
 the same distribution (MGFs uniquely determine distributions).
@@ -187,7 +187,7 @@ Thus $\text{Var}(X) = 1/3 - 1/4 = 1/12$, confirming the known result. $\blacksqu
 
 ## Intuition
 
-When you transform a random variable, its distribution changes according to how the transformation stretches or compresses the number line. The change-of-variables formula accounts for the Jacobian, the local stretching factor. When you add two independent random variables, their distributions convolve: the density of the sum at a point is the integral of one density times a shifted version of the other, like sliding two waveforms past each other. Moment generating functions turn this convolution into multiplication, making sums of independent variables easy to handle. The central limit theorem is the grand payoff: no matter what distribution you start with, the sum of many independent copies approaches a normal distribution because convolutions smooth out irregularities.
+When you transform a [random variable](/glossary/), its distribution changes according to how the transformation stretches or compresses the number line. The change-of-variables formula accounts for the Jacobian, the local stretching factor. When you add two independent random variables, their distributions convolve: the density of the sum at a point is the [integral](/glossary/) of one density times a shifted version of the other, like sliding two waveforms past each other. Moment generating functions turn this convolution into multiplication, making sums of independent variables easy to handle. The central limit theorem is the grand payoff: no matter what distribution you start with, the sum of many independent copies approaches a normal distribution because convolutions smooth out irregularities.
 
 ### 5.5 Key Relationships Summary
 

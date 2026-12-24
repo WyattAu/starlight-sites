@@ -39,14 +39,14 @@ claims in real time.
 
 The IOC is an oral examination in which the student receives a previously unseen extract from a work
 studied in Part 2 (Detailed Study) of the syllabus and delivers a 10-minute commentary on that
-extract. The commentary is delivered to the teacher (and may be recorded for external moderation).
+extract. The commentary is delivered to the teacher (and may be recorded for external [moderation](/glossary/)).
 
 <div class="table-wrap">
 
 | Component        | Detail                                                                                      |
 | ---------------- | ------------------------------------------------------------------------------------------- |
 | Duration         | 10 minutes commentary (+ 5 minutes teacher questions at HL, + 5 minutes at SL)              |
-| Weighting        | 15% of total IB English mark                                                                |
+| [Weighting](/glossary/)        | 15% of total IB English mark                                                                |
 | Preparation time | 20 minutes with the extract and clean, annotated copy of the full text                      |
 | Extract source   | One work from Part 2 (Detailed Study), selected by the teacher                              |
 | Extract length   | Approximately 40 lines for poetry or prose; a complete passage or scene for drama           |
@@ -310,7 +310,7 @@ literary device. Each point should follow this structure:
 1. **State the analytical point.** What does this feature do, and why does it matter?
 2. **Cite evidence.** Quote specific words, phrases, or lines from the extract. Keep quotations
    brief and grammatically integrated.
-3. **Analyse the mechanism.** Explain how the feature produces its effect. This is the core of the
+3. **Analyse the mechanism.** Explain how the feature produces its effect. This is the [core](/glossary/) of the
    commentary and must go beyond paraphrase.
 4. **Connect to the thesis.** Show how this point supports or complicates your overall argument.
 
@@ -738,7 +738,7 @@ accordingly.
 
 A generic commentary is one that could apply to any extract from any text. It relies on vague
 statements ("the author uses imagery to create a vivid picture," "the tone is serious and
-reflective") rather than specific, text-grounded analysis.
+[reflective](/glossary/)") rather than specific, text-grounded analysis.
 
 **The fix:** Every claim in your commentary must be anchored to a specific feature of the specific
 extract. Avoid statements that could be made about any passage.

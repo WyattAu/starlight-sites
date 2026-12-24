@@ -74,7 +74,7 @@ walk until you reach $a$": the difference $a \ominus b$ that may not
 exist as a counting number. Two pairs name the same would-be difference
 when the crossed sums agree: $(a, b)$ and $(c, d)$ are the same object
 exactly when $a + d = c + b$. Check it on the prompt: $(7, 3)$ and
-$(6, 2)$ satisfy $7 + 2 = 6 + 3$, so both mean four. The rule is not a
+$(6, 2)$ satisfy $7 + 2 = 6 + 3$, so both [mean](/glossary/) four. The rule is not a
 guess pulled from air: it is the smallest relation that makes the
 arithmetic come out right, and the well-definedness theorem below
 proves "right".
@@ -348,7 +348,7 @@ Slot 7: the manufactured number avoids every rational on the list -- digits in $
 **7.** $[(1 \times 3 + 1 \times 2, 2 \times 3)] = [(5, 6)]$; between $[(5, 6)]$ and $[(1, 1)]$ lies $[(11, 12)]$.
 **8.** $(0, 0) \sim (p, q)$ for every legal pair, since $0 \times q = p \times 0$ always: every class would collapse into one, and $\mathbb{Q}$ would be a single object instead of a number system.
 
-The trap is assuming that adjoining $\sqrt{2}$ to the rationals merely adds one number: it adds every polynomial expression in $\sqrt{2}$ -- the algebraic structure is the extension, not a single element.
+The trap is assuming that adjoining $\sqrt{2}$ to the rationals merely adds one number: it adds every [polynomial](/glossary/) expression in $\sqrt{2}$ -- the algebraic structure is the extension, not a single element.
 
 </div>
 </details>
@@ -478,7 +478,7 @@ common divisor divides.
 numbers with $b \neq 0$, and run the descent: set $r_0 := a$, $r_1 :=
 b$, and $r_{j + 2} := r_j \bmod r_{j + 1}$, the remainder of $r_j$ upon
 division by $r_{j + 1}$ (Stage B's remainder theorem, used with divisor
-$r_{j + 1}$). The sequence strictly decreases after the first step, so it
+$r_{j + 1}$). The [sequence](/glossary/) strictly decreases after the first step, so it
 stops at some $r_{n+1} = 0$; then $r_n$ is a greatest common divisor of
 $a$ and $b$, and there exist integers $u, v$ with $a \times u + b \times
 v = r_n$ (Bezout's identity, the coefficients read backwards off the
@@ -495,7 +495,7 @@ including $a$ and $b$: it is a common divisor. Greatest: any common
 divisor $d$ of $a$ and $b$ divides $r_2$, hence $r_3$, hence down to
 $r_n$, so $d \mid r_n$, meaning $r_n$ is greatest. Bezout: unwind the
 same recurrences backwards, substituting each remainder into the
-previous expression; each step keeps the form (integer combination of
+previous expression; each step keeps the form (integer [combination](/glossary/) of
 $a$ and $b$). $\blacksquare$
 
 **Theorem (Euclid's lemma).** If a prime $p$ divides $a \times b$, then
@@ -655,13 +655,13 @@ $a^p \equiv a \pmod p$. In particular, if $p \nmid a$, then $a^{p
 \ominus 1} \equiv 1 \pmod p$.
 
 *Proof.* Induction on $a$. Base: $0^p = 0 \equiv 0$. Step: assume
-$a^p \equiv a$. Then $(a + 1)^p = a^p + 1 + \sum$ of the middle binomial
+$a^p \equiv a$. Then $(a + 1)^p = a^p + 1 + \sum$ of the middle [binomial](/glossary/)
 terms $B(p, k)$ for $0 < k < p$ (the binomial law, Stage B). Each
 middle coefficient $B(p, k)$ is divisible by $p$. The count identity
 $k! \times B(p, k) = p \times (p \ominus 1) \times \dots \times (p
 \ominus k + 1)$ holds because both sides count the pairs (a
 $k$-element subset of $[p]$, an ordering of it): the left side orders
-each subset ($k!$ ways, Stage B's permutation count), and the right
+each subset ($k!$ ways, Stage B's [permutation](/glossary/) count), and the right
 side builds an injection $[k] \to [p]$ factor by factor, one fewer
 remaining choice per factor. Now $p$ divides the right side, being one
 of its factors; $p$ does not divide $k!$, since each of $1, \dots, k$
@@ -692,7 +692,7 @@ has cancellation but its order wraps into a cycle. Stage L's algebra
 stage is precisely the study of systems by their laws rather than their
 contents, and these two are the first pair of contrasting specimens.
 
-The trap is reading Fermat's theorem as a statement about exponents: the theorem constrains $a^{p-1}$ modulo $p$ -- the exponent arithmetic and the prime condition are both load-bearing.
+The trap is reading Fermat's theorem as a statement about exponents: the theorem constrains $a^{p-1}$ modulo $p$ -- the [exponent](/glossary/) arithmetic and the prime condition are both load-bearing.
 
 </div>
 </details>

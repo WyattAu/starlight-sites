@@ -22,7 +22,7 @@ categories:
 ## The Problem: Concurrency in a Single-Threaded Interpreter
 
 Python is, at its core, a sequential language. Statements execute one after another in a single
-Thread of control. Yet real programs must deal with I/O latency (network requests, file reads,
+[Thread](/glossary/) of control. Yet real programs must deal with I/O latency (network requests, file reads,
 Database queries), parallelizable computation, and responsive user interfaces. The question is not
 whether you need concurrency but **which concurrency model** fits your problem.
 
@@ -32,7 +32,7 @@ Python provides three distinct concurrency mechanisms, each with different trade
 2. **`threading`** -- OS-level threads managed by the operating system, subject to the GIL.
 3. **`multiprocessing`** -- separate OS processes with independent GILs and memory spaces.
 
-Choosing between them requires understanding the Global Interpreter Lock, the nature of your
+Choosing between them requires understanding the Global [Interpreter](/glossary/) Lock, the nature of your
 Workload (I/O-bound vs CPU-bound), and the cost model of each approach. The sections below build
 from the lowest level (the GIL) upward through threading, multiprocessing, and finally asyncio, so
 the design decisions behind each layer are clear.
@@ -74,7 +74,7 @@ producing a lost update.
 The GIL is not a design oversight. It is a deliberate trade-off that solves a specific problem:
 **CPython's memory management is not thread-safe**.
 
-CPython uses reference counting as its primary garbage collection strategy. Every object carries a
+CPython uses reference counting as its primary garbage collection strategy. Every [object](/glossary/) carries a
 `ob_refcnt` field. When you assign an object to a new name, the reference count is incremented. When
 A name goes out of scope, it is decremented. If the count hits zero, the object is deallocated
 Immediately.
@@ -83,7 +83,7 @@ This is fast and deterministic, but it means every operation on a Python object 
 its reference count. If two threads simultaneously manipulated the same object's reference count,
 The count could become inconsistent, leading to double-frees or use-after-free bugs.
 
-The GIL eliminates this class of bugs entirely by ensuring that only one thread executes Python
+The GIL eliminates this [class](/glossary/) of bugs entirely by ensuring that only one thread executes Python
 Bytecode at a time. Reference count mutations are serialized without any per-object locking
 Overhead.
 
@@ -142,7 +142,7 @@ Context switching.
 
 ### `threading.Thread`
 
-The `threading` module provides OS-level threads. Each `Thread` object wraps a POSIX thread
+The `threading` [module](/glossary/) provides OS-level threads. Each `Thread` object wraps a POSIX thread
 (Linux/macOS) or Windows thread. Threads share the same memory space, which is both powerful (shared
 Data structures, zero-copy communication) and dangerous (data races, deadlocks).
 
@@ -167,7 +167,7 @@ Because threads share memory, you need explicit synchronization to prevent data 
 
 A `Lock` is a mutual exclusion primitive. Only one thread can hold the lock at a time. `RLock`
 (reentrant lock) allows the **same thread** to acquire it multiple times without deadlocking, which
-is useful when a method calls another method that also needs the lock.
+is useful when a [method](/glossary/) calls another method that also needs the lock.
 
 ```python
 import threading
@@ -281,7 +281,7 @@ Contention may slow things down.
 ### `multiprocessing.Process`
 
 The `multiprocessing` module creates separate OS processes, each with its own Python interpreter and
-GIL. This gives true parallelism for CPU-bound work at the cost of inter-process communication
+GIL. This gives true parallelism for CPU-bound work at the cost of inter-[process](/glossary/) communication
 Overhead.
 
 ```python
@@ -439,7 +439,7 @@ for n, factors in results.items():
 - It manages the pool lifecycle (creation, reuse, cleanup).
 - It provides `Future` objects with `.result()`, `.exception()`, `.cancel()` and `.add_done_callback()`.
 - It integrates with `as_completed()` for processing results as they arrive.
-- The context manager (`with` statement) ensures clean shutdown.
+- The [context manager](/glossary/) (`with` statement) ensures clean shutdown.
 
 Use raw `threading` / `multiprocessing` only when you need fine-grained control over thread/process
 Lifecycle, custom synchronization patterns, or long-lived background workers.
@@ -464,7 +464,7 @@ Thread-based concurrency has inherent costs even when the GIL is not a problem:
 
 `asyncio` solves these problems by using **coroutines** -- functions that can suspend and resume
 Voluntarily. There is only one thread and one OS-level context. "Context switching" between
-Coroutines is a Python-level function call that costs ~100 nanoseconds, orders of magnitude cheaper
+Coroutines is a Python-level [function](/glossary/) call that costs ~100 nanoseconds, orders of magnitude cheaper
 than an OS thread switch.
 
 The trade-off: coroutines are **cooperative**, meaning they must explicitly yield control. A
@@ -473,7 +473,7 @@ for threading or multiprocessing; it is a specialized tool for I/O-bound concurr
 
 ### Coroutines: `async def` and `await`
 
-A coroutine is defined with `async def` and can use `await` to suspend execution until an awaitable
+A [coroutine](/glossary/) is defined with `async def` and can use `await` to suspend execution until an awaitable
 Completes:
 
 ```python
@@ -644,7 +644,7 @@ async def main():
 asyncio.run(main())
 ```
 
-The `return_when` parameter accepts three strategies:
+The `return_when` [parameter](/glossary/) accepts three strategies:
 
 - `asyncio.ALL_COMPLETED` (default): wait for all tasks.
 - `asyncio.FIRST_COMPLETED`: return when any task finishes.
@@ -653,7 +653,7 @@ The `return_when` parameter accepts three strategies:
 ### `asyncio.TaskGroup` (Python 3.11+)
 
 `TaskGroup` provides structured concurrency. All tasks created within the group are awaited when the
-Group exits. If any task raises an exception, all remaining tasks are cancelled:
+Group exits. If any task raises an [exception](/glossary/), all remaining tasks are cancelled:
 
 ```python
 import asyncio
@@ -680,7 +680,7 @@ asyncio.run(main())
 
 `TaskGroup` is preferable to `gather()` for new code because it enforces cancellation semantics: if
 one task fails, the others are not silently abandoned. With `gather()`Failed tasks are replaced by
-Exceptions in the result list, but other tasks continue running in the background.
+Exceptions in the result [list](/glossary/), but other tasks continue running in the background.
 
 ### Async Context Managers
 
@@ -710,7 +710,7 @@ async def main():
 asyncio.run(main())
 ```
 
-The `@asynccontextmanager` decorator from `contextlib` provides a generator-based alternative:
+The `@asynccontextmanager` [decorator](/glossary/) from `contextlib` provides a [generator](/glossary/)-based alternative:
 
 ```python
 from contextlib import asynccontextmanager
@@ -765,7 +765,7 @@ asyncio.run(main())
 ```
 
 The `@async_generator` pattern (using `async yield`) is available via `@async_generator` from the
-`async_generator` package, but native async generators are supported directly in Python 3.6+:
+`async_generator` [package](/glossary/), but native async generators are supported directly in Python 3.6+:
 
 ```python
 import asyncio
@@ -1037,7 +1037,7 @@ Trace the following operations on an empty stack: `push(5)`, `push(3)`, `pop()`,
 
 ## Intuition
 
-Async/await is Python's way of handling concurrency without threads. An async function (coroutine) can pause execution and yield control back to the event loop, which then runs other tasks. Think of it as a chef juggling multiple dishes: instead of waiting for one dish to cook, the chef prepares other dishes and comes back when the first one needs attention. `await` is the pause point: it tells the event loop "I am waiting for something, run other tasks while you wait." This is ideal for I/O-bound work like web servers and API clients.
+[Async/await](/glossary/) is Python's way of handling concurrency without threads. An async function (coroutine) can pause execution and yield control back to the event loop, which then runs other tasks. Think of it as a chef juggling multiple dishes: instead of waiting for one dish to cook, the chef prepares other dishes and comes back when the first one needs attention. `await` is the pause point: it tells the event loop "I am waiting for something, run other tasks while you wait." This is ideal for I/O-bound work like web servers and API clients.
 
 ## Cross-References
 

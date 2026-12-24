@@ -21,16 +21,16 @@ categories:
 
 ## Devirtualization and Final Specifiers
 
-**Devirtualization** is a compiler optimization that replaces a virtual function call with a direct
+**Devirtualization** is a [compiler](/glossary/) optimization that replaces a [virtual function](/glossary/) call with a direct
 Call or inlines it entirely, eliminating the vtable lookup overhead. This section covers the
 Conditions for devirtualization, the role of `final`Profile-guided optimization, and type-based
 Devirtualization.
 
 ## 3.1 What is Devirtualization?
 
-**Devirtualization** is a compiler optimization that replaces a virtual function call with a
+**Devirtualization** is a compiler optimization that replaces a virtual [function](/glossary/) call with a
 **direct call** (or inlines it), eliminating the vtable lookup overhead. This is possible when the
-Compiler can prove the dynamic type of the object at compile time.
+Compiler can prove the dynamic type of the [object](/glossary/) at compile time.
 
 The C++ Standard does not define devirtualization -- it is a pure optimization. However, the
 Standard's type system and specifiers provide the information compilers need to perform it.
@@ -48,10 +48,10 @@ Devirtualization is important because virtual dispatch prevents several critical
 
 A compiler may devirtualize when it can prove that the dynamic type equals the static type:
 
-1. **The object has a known final type.** If the class is marked `final` or the function is marked
+1. **The object has a known final type.** If the [class](/glossary/) is marked `final` or the function is marked
    `final`. The compiler knows there is no override.
-2. **The static type is exact.** When calling a virtual function on a local variable (not through a
-   pointer or reference), the compiler knows the exact type.
+2. **The static type is exact.** When calling a virtual function on a local [variable](/glossary/) (not through a
+   [pointer](/glossary/) or [reference](/glossary/)), the compiler knows the exact type.
 3. **Speculative devirtualization.** The compiler may emit a type check at runtime (using the vptr
    or type info) and branch to a direct call on the likely path, falling back to virtual dispatch on
    the unlikely path.
@@ -156,7 +156,7 @@ Can enable speculative devirtualization:
 2. The program is run on representative workloads to collect profiling data.
 3. The program is recompiled with the profile data (`-fprofile-use`).
 
-During the second compilation, the compiler knows the most likely dynamic type at each virtual call
+During the second [compilation](/glossary/), the compiler knows the most likely dynamic type at each virtual call
 Site and can emit a speculative direct call:
 
 ```cpp
@@ -241,7 +241,7 @@ Understanding these barriers helps you write code that is amenable to optimizati
 
 ### Barrier 1: Multiple Inheritance
 
-Multiple inheritance introduces vptr offsets and additional indirection. When a method is called
+Multiple [inheritance](/glossary/) introduces vptr offsets and additional indirection. When a method is called
 through a base class pointer that is not the primary base, the compiler must adjust the `this`
 Pointer before performing the vtable lookup. This adjustment can prevent devirtualization.
 
@@ -313,7 +313,7 @@ Visibility into the full type hierarchy. This is especially problematic when:
 
 - The derived class is defined in a different `.cpp` file.
 - The class hierarchy is defined in a shared library (`.so` / `.dll`).
-- The constructor of the derived class is not visible at the call site.
+- The [constructor](/glossary/) of the derived class is not visible at the call site.
 
 ```cpp
 // --- header.h ---

@@ -247,7 +247,7 @@ Depreciation (imported inflation), higher taxes.
    further
 3. **Wage rigidity**: nominal wages are sticky downward $\Rightarrow$ real wages rise $\Rightarrow$
    unemployment rises
-4. **Zero lower bound**: interest rates cannot fall below zero, limiting monetary policy response
+4. **Zero lower bound**: interest rates cannot fall below zero, limiting [monetary policy](/glossary/) response
 
 ### 2.5 Real-World Application: UK Inflation History (2021-2023)
 
@@ -318,7 +318,7 @@ Discouraged workers, homemakers).
 | Type           | Cause                                                       | Remedy                                                |
 | -------------- | ----------------------------------------------------------- | ----------------------------------------------------- |
 | **Cyclical**   | Insufficient aggregate demand ($Y \lt Y_{fe}$)              | Demand-side policy                                    |
-| **Structural** | Mismatch between skills/location of workers and jobs        | Retraining, geographical mobility, supply-side policy |
+| **Structural** | Mismatch between skills/location of workers and jobs        | Retraining, geographical mobility, [supply-side policy](/glossary/) |
 | **Frictional** | Time taken to match workers with jobs (search, transitions) | Improve job information, reduce search costs          |
 | **Seasonal**   | Regular seasonal patterns (agriculture, tourism)            | Limited scope for policy                              |
 | **Real-wage**  | Wages above equilibrium (minimum wage, union power)         | Reduce wage rigidity                                  |
@@ -633,7 +633,7 @@ the other hand... However... Therefore"** structure. Here is a worked example:
 
 **"To what extent can governments simultaneously achieve all four macroeconomic objectives?"**
 
-- **On the one hand**, in the short run there are significant trade-offs. Expansionary fiscal policy
+- **On the one hand**, in the short run there are significant trade-offs. Expansionary [fiscal policy](/glossary/)
   may boost growth and reduce unemployment, but it risks demand-pull inflation and a widening
   current account deficit (as higher incomes increase import demand). The short-run Phillips curve
   illustrates the inflation-unemployment trade-off.
@@ -1197,7 +1197,7 @@ B and C). This is why retired people (who are net savers with fixed incomes) are
 vulnerable to inflation. Young people with mortgages benefit from unexpected inflation (they
 borrowed at fixed nominal rates but repay in depreciated currency).
 
-**Shoe-leather costs:** At 8% inflation, the opportunity cost of holding cash is high. If Person A
+**Shoe-leather costs:** At 8% inflation, the [opportunity cost](/glossary/) of holding cash is high. If Person A
 reduces cash holdings from 10,000 to 5,000 and makes 2 extra trips to the bank per month, the time
 cost is approximately 1 hour/month. At GBP 15/hour, annual cost $= 180$. This is a deadweight loss
 of inflation.

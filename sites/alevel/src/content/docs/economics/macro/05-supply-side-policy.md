@@ -29,7 +29,7 @@ Capacity of the economy by shifting the long-run aggregate supply (LRAS) curve t
 
 \mathrm{LRAS shifts right: } Y^* \uparrow \Rightarrow P \downarrow, Y \uparrow
 
-Unlike demand-side policies (fiscal and monetary policy), which aim to manage AD to smooth the
+Unlike demand-side policies (fiscal and [monetary policy](/glossary/)), which aim to manage AD to smooth the
 business cycle, supply-side policies aim to raise the economy"s **potential output**, improving the
 trade-off between inflation and unemployment in the long run.
 
@@ -49,7 +49,7 @@ Where $K$ = capital, $L$ = labour, $A$ = total factor productivity (technology a
 
 :::note
 Supply-side policies and requires evaluation of both. AQA emphasises the effect of supply-side
-Policies on the Phillips curve. Edexcel links supply-side policy to productivity and
+Policies on the Phillips curve. Edexcel links [supply-side policy](/glossary/) to productivity and
 competitiveness.
 :::
 
@@ -68,7 +68,7 @@ non-labour income $V$).
 
 A cut in the income tax rate $t$ raises the after-tax wage $w(1-t)$:
 
-- **Substitution effect**: leisure becomes more expensive (higher opportunity cost) $\Rightarrow$
+- **Substitution effect**: leisure becomes more expensive (higher [opportunity cost](/glossary/)) $\Rightarrow$
   work more
 - **Income effect**: higher income allows more leisure $\Rightarrow$ work less
 
@@ -103,11 +103,11 @@ Suggest the UK may be closer to $t^*$ due to capital mobility.
 
 :::note
 than the Laffer Curve explicitly, though it can be used in evaluation. OCR includes the Laffer curve
-in the context Of fiscal policy.
+in the context Of [fiscal policy](/glossary/).
 :::
 
 **Evaluation of tax reform.** The effectiveness of tax cuts as a supply-side tool depends on several
-Factors. First, the **elasticity of the tax base** matters, if workers and firms are highly
+Factors. First, the **[elasticity](/glossary/) of the tax base** matters, if workers and firms are highly
 Responsive to tax rates (e.g., high-skilled workers who can emigrate), tax cuts will have a larger
 Supply-side effect. Second, there is a **fiscal trade-off**: tax cuts reduce government revenue,
 Potentially requiring spending cuts that may themselves harm supply-side capacity (e.g., cutting
@@ -391,7 +391,7 @@ rather than adhering to a rigid ideological position.
 :::note
 Of market-oriented and interventionist supply-side policies. Edexcel (A) Paper 3 may present a
 scenario requiring analysis of both. CIE (9708) Paper 4 essays frequently require a balanced
-Discussion. OCR (H460) emphasises the role of government in correcting market failure through
+Discussion. OCR (H460) emphasises the role of government in correcting [market failure](/glossary/) through
 supply-side policy. All boards reward nuanced answers that recognise context matters.
 :::
 

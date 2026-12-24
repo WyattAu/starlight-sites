@@ -30,7 +30,7 @@ Equivalently, for *every* integer $a$ (including multiples of $p$): $a^p \equiv 
 
 *Proof.* The products $a, 2a, \ldots, (p-1)a$ are all distinct modulo $p$ (if $ia \equiv ja$ then
 $p \mid (i-j)a$, and $p \nmid a$, so $p \mid i - j$ with $|i - j| < p$). They are therefore a
-permutation of $1, 2, \ldots, p-1$ modulo $p$. Multiplying the $p-1$ congruences
+[permutation](/glossary/) of $1, 2, \ldots, p-1$ modulo $p$. Multiplying the $p-1$ congruences
 $ia \equiv k_i$ together gives
 
 $$
@@ -39,7 +39,7 @@ $$
 
 and since $p \nmid (p-1)!$ we may cancel the factorial. $\blacksquare$
 
-**Uses.** Exponent reduction modulo a prime ($a^{100} \pmod 7$: reduce the exponent mod 6), and
+**Uses.** [Exponent](/glossary/) reduction modulo a prime ($a^{100} \pmod 7$: reduce the exponent mod 6), and
 the primality test $a^{n-1} \not\equiv 1 \pmod n$ certifies $n$ **composite** (the converse fails:
 Carmichael numbers satisfy Fermat for *every* base $a$ coprime to $n$; 561 is the smallest).
 

@@ -32,7 +32,7 @@ Separating gives $y = -1/(x + C)$ But misses the solution $y = 0$.
 :::
 
 :::caution
-Of continuity. At jump discontinuities, it converges to the midpoint of the jump. The Gibbs
+Of [continuity](/glossary/). At jump discontinuities, it converges to the midpoint of the jump. The Gibbs
 Phenomenon causes overshoots near jumps that do not vanish as more terms are added.
 :::
 
@@ -62,7 +62,7 @@ $\sin(\beta \ln x)$ Not $\cos(\beta x)$ and $\sin(\beta x)$.
 :::
 
 :::caution
-Necessarily mean the solutions are linearly dependent. For linear ODEs with continuous coefficients,
+Necessarily [mean](/glossary/) the solutions are linearly dependent. For linear ODEs with continuous coefficients,
 $W \equiv 0$ everywhere or $W \neq 0$ everywhere. Check Abel's identity.
 :::
 
@@ -74,9 +74,9 @@ $y' = x^3 - y$.
 <details>
 <summary>Solution</summary>
 
-_Solution._ Critical point: $-x - y^3 = 0$ and $x^3 - y = 0$ gives $x = 0, y = 0$.
+_Solution._ [Critical point](/glossary/): $-x - y^3 = 0$ and $x^3 - y = 0$ gives $x = 0, y = 0$.
 
-Choose the Lyapunov function $V(x, y) = \frac{x^2}{2} + \frac{y^2}{2}$. $V(0,0) = 0$ and $V > 0$ for
+Choose the Lyapunov [function](/glossary/) $V(x, y) = \frac{x^2}{2} + \frac{y^2}{2}$. $V(0,0) = 0$ and $V > 0$ for
 $(x, y) \neq (0, 0)$.
 
 $\dot{V} = \frac{\partial V}{\partial x}x' + \frac{\partial V}{\partial y}y' = x(-x - y^3) + y(x^3 - y)$
@@ -95,7 +95,7 @@ Lyapunov's theorem. $\blacksquare$
 ### 9.10 Worked Example: Van der Pol Oscillator
 
 **Problem.** Show that the Van der Pol equation $x'' + \mu(x^2 - 1)x' + x = 0$ with $\mu > 0$ Has a
-unique limit cycle.
+unique [limit](/glossary/) cycle.
 
 <details>
 <summary>Solution</summary>
@@ -132,7 +132,7 @@ boundary is chosen so that Trajectories point inward). $\blacksquare$
 | ODE Type                  | Recommended Method       | Watch out for                      |
 | ------------------------- | ------------------------ | ---------------------------------- |
 | Separable                 | Separation of variables   | Missing $h(y) = 0$ solutions       |
-| First-order linear        | Integrating factor       | Correct sign in exponent           |
+| First-order linear        | Integrating factor       | Correct sign in [exponent](/glossary/)           |
 | Constant-coeff linear     | Undetermined coefficients | Overlap with homogeneous solution  |
 | Cauchy-Euler              | $x^r$ ansatz             | $\ln x$ terms for repeated roots   |
 | Systems near critical pt  | Linearisation            | Non-hyperbolic points              |
@@ -142,8 +142,8 @@ boundary is chosen so that Trajectories point inward). $\blacksquare$
 
 ### Additional Pitfalls
 
-- **Assuming series solutions always converge everywhere.** Frobenius series converge only within
-  the radius of convergence determined by the nearest singularity. For $y'' + p(x)y' + q(x)y = 0$,
+- **Assuming [series](/glossary/) solutions always converge everywhere.** Frobenius series converge only within
+  the radius of [convergence](/glossary/) determined by the nearest singularity. For $y'' + p(x)y' + q(x)y = 0$,
   the series converges at least up to the nearest singularity of $p(x)$ or $q(x)$ in the complex
   plane, not necessarily for all $x$.
 
@@ -169,7 +169,7 @@ boundary is chosen so that Trajectories point inward). $\blacksquare$
 
 ## Intuition
 
-Differential equations are the language of change. Every pitfall in this file reflects a mismatch between the equation's structure and the method applied to it. The particular integral must complement, not duplicate, the complementary solution, just as a resonant driving force must be handled differently from a non-resonant one. Separable equations can miss equilibrium solutions because dividing by zero eliminates them. The deeper pattern is that ODE methods are not universal recipes: they work because the equation has specific structural properties, and ignoring those properties produces nonsense.
+Differential equations are the language of change. Every pitfall in this file reflects a mismatch between the equation's structure and the method applied to it. The particular [integral](/glossary/) must complement, not duplicate, the complementary solution, just as a resonant driving force must be handled differently from a non-resonant one. Separable equations can miss equilibrium solutions because dividing by zero eliminates them. The deeper pattern is that ODE methods are not universal recipes: they work because the equation has specific structural properties, and ignoring those properties produces nonsense.
 
 ## Cross-References
 

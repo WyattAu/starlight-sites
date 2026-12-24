@@ -66,11 +66,11 @@ mapped to the national curriculum and organised by topic for easy navigation.
 ## Topics Covered
 
 - **Atomic Structure**, atomic models over time, subatomic particles, electronic structure,
-  development of the periodic table, group and period trends
+  development of the [periodic table](/glossary/), group and period trends
 - **Bonding**, ionic, covalent, and metallic bonding, dot-and-cross diagrams, intermolecular
   forces, states of matter, nanoparticles
-- **Quantitative Chemistry**, relative atomic mass, moles, balancing equations, reacting masses,
-  yield, atom economy, concentration calculations
+- **Quantitative Chemistry**, relative atomic [mass](/glossary/), moles, balancing equations, reacting masses,
+  yield, [atom](/glossary/) economy, concentration calculations
 - **Chemical Changes**, reactivity series, extraction of metals, oxidation and reduction, acids and
   bases, neutralisation, electrolysis
 - **Organic Chemistry**, alkanes, alkenes, alcohols, carboxylic acids, esters, polymerisation,
@@ -81,7 +81,7 @@ mapped to the national curriculum and organised by topic for easy navigation.
 - Start with the topics you find most challenging and work through the notes systematically
 - Try to explain each concept back in your own words after reading a section
 - Use the topic links above to jump between related concepts when revising
-- Combine these notes with past paper practice for the best results
+- Combine these notes with past [paper](/glossary/) practice for the best results
 
 ## Study Tips
 

@@ -21,7 +21,7 @@ categories:
 
 ## Pattern Matching Overview
 
-Pattern matching in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
+[Pattern matching](/glossary/) in Dart 3 is a compile-time mechanism for decomposing and inspecting values. A
 Pattern is a syntactic construct that describes the **shape** of a value, its type, its structure,
 And the relationships between its parts. When a value is tested against a pattern, the compiler
 either matches (the value conforms) or refutes (the value does not conform).
@@ -271,7 +271,7 @@ Type test patterns when you want to conditionally handle a specific type.
 
 ## Null-Check and Null-Assert Patterns
 
-Dart's null safety is sound at compile time, but pattern matching provides runtime null
+Dart's [null safety](/glossary/) is sound at compile time, but pattern matching provides runtime null
 Discrimination within nullable contexts.
 
 ### Null-Check Pattern (`?`)

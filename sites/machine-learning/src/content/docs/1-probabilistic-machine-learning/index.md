@@ -16,13 +16,13 @@ description: "A fully rigorous course in probabilistic machine learning: measure
 }
 </script>
 
-Most machine learning books are informal about probability. They state the bias–
+Most machine learning books are informal about probability. They state the [bias](/glossary/)–
 variance decomposition without saying in which space the expectation is taken,
 they use the central limit theorem without saying which mode of convergence it
 delivers, and they prove nothing about the algorithms they recommend. This course
 is the opposite of that. It is built on measure-theoretic probability, every
 theorem is proved, every estimation procedure has its consistency or failure
-stated, and every algorithm is implemented; in Python and R for analysis, and
+stated, and every [algorithm](/glossary/) is implemented; in Python and R for analysis, and
 in C++ where the implementation *is* the lesson.
 
 The prerequisite is the measure theory in the
@@ -33,7 +33,7 @@ and "the posterior concentrates" is a theorem with hypotheses that can fail.
 
 ## Intuition
 
-Inference is the inverse of randomness. A probability model describes how data
+Inference is the inverse of randomness. A probability [model](/glossary/) describes how data
 is generated from parameters; inference runs it backwards. The reason this needs
 measure theory is that "running it backwards" is only well posed when the objects
 are measurable, the limits exist, and the approximations are quantified; and

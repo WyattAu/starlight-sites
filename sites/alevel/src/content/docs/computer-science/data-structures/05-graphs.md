@@ -704,7 +704,7 @@ For revision on algorithms, see
 
 ## Common Pitfalls
 
-1. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+1. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 2. Confusing the domain and range of functions, or not considering restrictions (e.g., denominator

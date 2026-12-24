@@ -25,7 +25,7 @@ categories:
 SSH is the primary remote administration protocol on Linux. Default configurations are permissive
 and must be hardened.
 
-**Key-based authentication:**
+**Key-based [authentication](/glossary/):**
 
 ```bash
 ssh-keygen -t ed25519 -C "admin@server" -f ~/.ssh/id_ed25519
@@ -70,7 +70,7 @@ Key directives:
 ### Fail2ban
 
 Fail2ban monitors log files for repeated authentication failures and temporarily bans the offending
-IP addresses using firewall rules (iptables, nftables, or firewalld).
+IP addresses using [firewall](/glossary/) rules (iptables, nftables, or firewalld).
 
 ```ini
 [sshd]
@@ -173,7 +173,7 @@ admin:x:1000:1000:Admin User:/home/admin:/bin/bash
 
 Fields: `username:x:UID:GID:comment:home_dir:shell`
 
-The `x` in the password field means the password hash is stored in `/etc/shadow`. If the password
+The `x` in the password field means the password [hash](/glossary/) is stored in `/etc/shadow`. If the password
 Field contains anything other than `x`. The account has a password stored directly in `/etc/passwd`
 Which is a security issue (passwd is world-readable).
 
@@ -449,7 +449,7 @@ Section covers common techniques and their defenses.
 
 ### SUID Binaries
 
-If a SUID root binary has a known vulnerability or can be manipulated, an unprivileged user can gain
+If a SUID root binary has a known [vulnerability](/glossary/) or can be manipulated, an unprivileged user can gain
 Root access.
 
 Enumeration:
@@ -761,7 +761,7 @@ Unattended-Upgrade::Automatic-Reboot "false";
 
 Tools that scan systems for known vulnerabilities:
 
-- **OpenSCAP:** SCAP-based compliance and vulnerability scanning.
+- **OpenSCAP:** SCAP-based [compliance](/glossary/) and vulnerability scanning.
 - **Vuls:** Agentless vulnerability scanner for Linux.
 - **Lynis:** Security auditing tool (not a vulnerability scanner per se, but detects
   misconfigurations).
@@ -803,7 +803,7 @@ Current database that is updated on each scan.
 
 ### OSSEC / Wazuh
 
-OSSEC (now maintained as Wazuh) provides file integrity monitoring alongside log analysis, rootkit
+OSSEC (now maintained as Wazuh) provides file integrity monitoring alongside [log analysis](/glossary/), [rootkit](/glossary/)
 Detection, and active response. It is more feature-rich than AIDE alone and includes a centralized
 Management architecture.
 
@@ -890,7 +890,7 @@ during the boot process. The firmware verifies the signature of each component b
 Keys:
 
 - **Platform Key (PK):** The top-level key. Replaces all other keys if changed.
-- **Key Exchange Keys (KEK):** Used to update the Signature Database and forbid list.
+- **[Key Exchange](/glossary/) Keys (KEK):** Used to update the Signature Database and forbid list.
 - **Signature Database (db):** Contains keys and hashes of trusted bootloaders and applications.
 - **Forbidden Database (dbx):** Contains keys and hashes of revoked bootloaders.
 
@@ -932,7 +932,7 @@ Group Policy (GPO) is the primary mechanism for managing Windows security settin
 
 Key security policies:
 
-- **Password policy:** Minimum length (14+ characters), complexity requirements, maximum age,
+- **[Password policy](/glossary/):** Minimum length (14+ characters), complexity requirements, maximum age,
   lockout threshold.
 - **Account lockout:** Lock accounts after 5 failed attempts for 15 minutes.
 - **User Rights Assignment:** Define who can log on locally, who can shut down the system, who can
@@ -942,7 +942,7 @@ Key security policies:
 
 ### BitLocker
 
-BitLocker provides full-disk encryption for Windows systems. It encrypts the entire volume and uses
+BitLocker provides full-disk [encryption](/glossary/) for Windows systems. It encrypts the entire volume and uses
 the TPM to protect the encryption key.
 
 - **TPM-only mode:** The key is released automatically if the boot measurements are correct.
@@ -952,12 +952,12 @@ the TPM to protect the encryption key.
 
 ### Windows Defender
 
-Windows Defender is the built-in antivirus and anti-malware solution. Key features:
+Windows Defender is the built-in antivirus and anti-[malware](/glossary/) solution. Key features:
 
 - **Real-time protection:** Monitors files, processes, and network activity for malware.
 - **Attack Surface Reduction (ASR):** Blocks behaviors commonly used by malware (executing from
   email client, creating processes from Office documents, etc.).
-- **Exploit Protection:** Mitigations against memory corruption vulnerabilities (DEP, ASLR, CFG).
+- **[Exploit](/glossary/) Protection:** Mitigations against memory corruption vulnerabilities (DEP, ASLR, CFG).
 - **Network protection:** Blocks outbound connections to known malicious domains.
 
 ### UAC (User Account Control)

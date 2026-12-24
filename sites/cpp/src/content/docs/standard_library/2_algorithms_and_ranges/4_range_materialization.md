@@ -155,7 +155,7 @@ Materialization, but you gain ownership and stability.
 ### Materialization with Different Containers
 
 `std::ranges::to` works with any container that satisfies the `ranges::to` constraints [N4950
-§26.5.8]. The target container must be constructible from an iterator-sentinel pair, or it must have
+§26.5.8]. The target container must be constructible from an [iterator](/glossary/)-sentinel pair, or it must have
 A suitable `reserve` + `insert` interface.
 
 ```cpp
@@ -331,14 +331,14 @@ Understanding the ownership model is critical for correct range usage:
 
 - **Non-owning ranges** (views): `std::string_view`, `std::span`, `std::ranges::ref_view`
   `std::ranges::filter_view`. These hold pointers or references into storage owned by another
-  object. They are lightweight ($O(1)$ copy) but must not outlive the underlying data.
+  [object](/glossary/). They are lightweight ($O(1)$ copy) but must not outlive the underlying data.
 
 - **Owning ranges** (containers): `std::vector`, `std::string`, `std::deque`, `std::list`. These own their
   element storage and manage its lifetime. Copying an owning range copies all elements ($O(n)$).
   Moving an owning range transfers ownership ($O(1)$).
 
 - **Hybrid ranges**: `std::ranges::owning_view` wraps a range by value, taking ownership. This is
-  useful when a function needs to accept either a view or a container and store it for later use.
+  useful when a [function](/glossary/) needs to accept either a view or a container and store it for later use.
 
 ```cpp
 #include <ranges>
@@ -368,7 +368,7 @@ int main() {
 
 ### The Dangling Iterator Problem
 
-When a function returns a range that borrows from a local variable, the returned range dangles. The
+When a function returns a range that borrows from a local [variable](/glossary/), the returned range dangles. The
 Standard library detects this at compile time for many cases using the `std::ranges::dangling`
 Sentinel type [N4950 §26.5.2]:
 
@@ -410,7 +410,7 @@ int main() {
 
 | View Type              | Borrowed? | Reason                                   |
 | ---------------------- | --------- | ---------------------------------------- |
-| `ref_view<T>`          | Yes       | Holds an lvalue reference explicitly     |
+| `ref_view<T>`          | Yes       | Holds an lvalue [reference](/glossary/) explicitly     |
 | `iota_view<W, B>`      | Yes       | Stateless or copyable state              |
 | `empty_view<T>`        | Yes       | No storage                               |
 | `single_view<T>`       | Yes       | Stores element inline                    |
@@ -670,7 +670,7 @@ Not a `borrowed_range` and `source` is a temporary (prvalue).
 4. After the source is destroyed, the view holds a dangling reference/iterator. Dereferencing it is
    undefined behavior per [N4950 §6.7.7.2].
 
-5. Exception: if the view is a `borrowed_range`. It copies the source data (or the source has no
+5. [Exception](/glossary/): if the view is a `borrowed_range`. It copies the source data (or the source has no
    backing storage), so it does not borrow. Examples: `string_view`, `span`, `iota_view`.
 
 QED. This is why `std::ranges::dangling` exists: the standard library detects this pattern at
@@ -681,7 +681,7 @@ Accidental use.
 
 Materialization occurs not only with `std::ranges::to` but also in several other contexts:
 
-1. **Container constructor from range:** `std::vector<int>(view.begin(), view.end())` --- iterates
+1. **Container [constructor](/glossary/) from range:** `std::vector<int>(view.begin(), view.end())` --- iterates
    the view and copies elements.
 
 2. **`std::ranges::copy` / `std::ranges::move`:** Copies or moves elements from the view to an
@@ -821,7 +821,7 @@ int main() {
 3. Forgetting that $O(n \log n)$ average-case for quicksort becomes $O(n^2)$ worst-case on already
    sorted input.
 
-4. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+4. Misunderstanding the difference between a [stack](/glossary/) (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 ## Summary

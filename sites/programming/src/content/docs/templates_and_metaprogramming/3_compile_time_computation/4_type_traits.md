@@ -23,8 +23,8 @@ categories:
 
 Type traits provide compile-time type introspection and transformation, forming the foundation of
 Generic programming in C++. Combined with techniques like SFINAE, tag dispatch, `if constexpr`And
-the upcoming C++26 static reflection, they enable type-safe compile-time polymorphism with zero
-Runtime overhead.
+the upcoming C++26 static reflection, they enable type-safe compile-time [polymorphism](/glossary/) with zero
+[Runtime](/glossary/) overhead.
 
 ## The `<type_traits>` Header
 
@@ -36,7 +36,7 @@ Introspection and transformation utilities. They fall into several categories:
 | Category                  | Examples                                                            |
 | ------------------------- | ------------------------------------------------------------------- |
 | Primary type categories   | `is_void``is_integral``is_floating_point``is_pointer``is_reference` |
-| Composite type categories | `is_arithmetic``is_compound``is_reference``is_fundamental`          |
+| [Composite](/glossary/) type categories | `is_arithmetic``is_compound``is_reference``is_fundamental`          |
 | Type properties           | `is_const``is_volatile``is_trivial``is_standard_layout``is_empty`   |
 | Type relationships        | `is_same``is_base_of``is_convertible``is_nothrow_convertible`       |
 | Type modifications        | `remove_cv``add_pointer``decay``enable_if``conditional`             |
@@ -78,7 +78,7 @@ int main() {
 ## `std::enable_if` and SFINAE
 
 **SFINAE** (Substitution Failure Is Not An Error) [N4950 §13.8.3] means that when substituting
-Deduced template arguments into the function type causes a failure, the function is removed From the
+Deduced template arguments into the [function](/glossary/) type causes a failure, the function is removed From the
 overload set rather than causing a compilation error.
 
 `std::enable_if<Condition, Type = void>` [N4950 §20.15.8] is the classic SFINAE tool: if `Condition`
@@ -139,7 +139,7 @@ int main() {
 :::caution
 Function signatures hard to read. In C++17 and later, prefer `if constexpr` for compile-time
 Branching inside function bodies. In C++20, prefer **concepts** and **constraints** [N4950 §13.7.7]
-For the clearest syntax.
+For the clearest [syntax](/glossary/).
 :::
 
 ## Tag Dispatch
@@ -433,7 +433,7 @@ Beyond the basic `std::is_*` traits, several advanced traits are essential for g
 | ----------------------------- | ------------------------------------------------------------------------------------ |
 | `std::conditional_t<B, T, F>` | `T` if `B` is true, `F` otherwise [§20.15.8]                                         |
 | `std::type_identity_t<T>`     | `T` --- used to prevent deduction [§20.15.8]                                         |
-| `std::decay_t<T>`             | Applies array-to-pointer, function-to-pointer, and cv-qualifier removal [§20.15.7.2] |
+| `std::decay_t<T>`             | Applies [array](/glossary/)-to-pointer, function-to-pointer, and cv-qualifier removal [§20.15.7.2] |
 
 </div>
 
@@ -472,7 +472,7 @@ int main() {
 
 `std::conditional_t` is the type-level analog of a ternary operator. `std::type_identity_t<T>`
 [N4950 §20.15.8] is deceptively simple --- it just returns `T` --- but it is critically useful for
-Preventing unwanted template argument deduction:
+Preventing unwanted template [argument](/glossary/) deduction:
 
 ```cpp
 #include <iostream>
@@ -521,7 +521,7 @@ int main() {
 
 ## `std::index_sequence` and `std::index_sequence_for`
 
-`std::index_sequence` [N4950 §20.15.9] is a compile-time sequence of integer indices represented as
+`std::index_sequence` [N4950 §20.15.9] is a compile-time sequence of [integer](/glossary/) indices represented as
 A type. It is the primary mechanism for "unrolling" variadic templates and tuples. The key utilities
 are:
 
@@ -535,7 +535,7 @@ are:
 
 </div>
 
-These work by mapping the count `N` to a parameter pack of integers, which can then be expanded with
+These work by mapping the count `N` to a [parameter](/glossary/) pack of integers, which can then be expanded with
 Parameter pack expansion:
 
 $$
@@ -612,7 +612,7 @@ transformed: [2] [5] [hello!]
 Expression** [N4950 §7.5.6] that expands the comma operator over the parameter pack `Is`. This is
 the idiomatic way to iterate over a tuple at compile time. Without `index_sequence`. There is no way
 to iterate over a tuple's elements in a generic function, because tuples do not have a
-Runtime-iterable interface.
+Runtime-iterable [interface](/glossary/).
 :::
 
 ## Unrolling a Tuple with `index_sequence`
@@ -781,7 +781,7 @@ Utility that unpacks a tuple as arguments to a callable. It is implemented using
 ### `std::meta::info` and `std::meta::value` (C++26)
 
 C++26 introduces **static reflection** through the `<meta>` header [P2996R9], which provides the
-Ability to inspect types, functions, and class members at compile time. The core types are:
+Ability to inspect types, functions, and [class](/glossary/) members at compile time. The core types are:
 
 <div class="table-wrap">
 
@@ -803,7 +803,7 @@ The key operations include:
 
 :::caution
 Finalized. The examples below follow the direction of P2996R9, which is the leading proposal.
-Compiler support may vary. Check the latest compiler documentation for current support.
+[Compiler](/glossary/) support may vary. Check the latest compiler documentation for current support.
 :::
 
 ### Code Example: Aggregate Introspection Pattern
@@ -943,7 +943,7 @@ Public members, no virtual functions, no base classes, no custom constructors). 
 Types with private members, virtual functions, or non-standard layout. If your types satisfy these
 Constraints, Boost.PFR is a practical, header-only solution that requires no code generation or
 Macro registration. For more complex types, wait for C++26 reflection or use a library like Magic
-Enum for enums.
+[Enum](/glossary/) for enums.
 :::
 
 ### Comparison: Current Approaches to Compile-Time Introspection
@@ -991,7 +991,7 @@ Introspected).
 2. Writing pseudocode that is too language-specific rather than using standard algorithmic
    constructs.
 
-3. Confusing an algorithm with a program. An algorithm is a step-by-step procedure, not its
+3. Confusing an [algorithm](/glossary/) with a program. An algorithm is a step-by-step procedure, not its
    implementation in code.
 
 4. Mixing up Big O, Big $\Omega$, and Big $\Theta$ notation. Big O is an upper bound, not

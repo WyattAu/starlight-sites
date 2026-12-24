@@ -231,7 +231,7 @@ is productively employed, which requires:
 
 ### Case Study: East Asia
 
-East Asia experienced the most dramatic demographic dividend in modern history. Between 1965 and
+East Asia experienced the most dramatic demographic dividend in modern [history](/glossary/). Between 1965 and
 1990, the working-age population in East Asia grew by approximately 2--3% per year while the
 dependent population grew more slowly, producing a decline in the dependency ratio from
 approximately 80% to approximately 55%. David Bloom and David Canning (2004) estimated that the

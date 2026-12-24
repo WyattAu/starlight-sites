@@ -17,7 +17,7 @@ Wyatt's Notes provides comparative study materials across programming languages.
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise across multiple programming languages and paradigms. Content provides objective comparisons grounded in language design theory and practical application.
 
-Materials emphasise the trade-offs between different approaches, static vs dynamic typing, imperative vs functional, compiled vs interpreted, helping developers make informed language choices. Every comparison includes practical examples and explains the contexts where each approach excels.
+Materials emphasise the trade-offs between different approaches, static vs [dynamic typing](/glossary/), imperative vs functional, compiled vs interpreted, helping developers make informed language choices. Every comparison includes practical examples and explains the contexts where each approach excels.
 
 ### What You'll Find
 

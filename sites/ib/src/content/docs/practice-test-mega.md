@@ -40,12 +40,12 @@ This practice test covers 5 questions from each of 10 IB Diploma Programme subje
 | Chemistry | Q6–Q10 | 5 |
 | Physics | Q11–Q15 | 5 |
 | Mathematics | Q16–Q20 | 5 |
-| Economics | Q21–Q25 | 5 |
-| Geography | Q26–Q30 | 5 |
-| History | Q31–Q35 | 5 |
+| [Economics](/glossary/) | Q21–Q25 | 5 |
+| [Geography](/glossary/) | Q26–Q30 | 5 |
+| [History](/glossary/) | Q31–Q35 | 5 |
 | English | Q36–Q40 | 5 |
-| Computer Science | Q41–Q45 | 5 |
-| Psychology | Q46–Q50 | 5 |
+| [Computer Science](/glossary/) | Q41–Q45 | 5 |
+| [Psychology](/glossary/) | Q46–Q50 | 5 |
 | **Total** | **50** | **50** |
 
 ---

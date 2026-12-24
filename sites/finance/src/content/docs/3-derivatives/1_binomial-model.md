@@ -23,8 +23,8 @@ or $d S_0$ (down), with $d < R < u$ where $R = 1 + r_f$ is the gross risk-free r
 costs 1 today and pays $R$. A call option pays $C_u = \max(uS_0 - K, 0)$ or
 $C_d = \max(dS_0 - K, 0)$ tomorrow.
 
-The condition $d < R < u$ is **no-arbitrage on the stock**: if $R \geq u$, borrowing to buy the
-stock dominates (stock cannot beat the bond even in its best state); if $R \leq d$, shorting the
+The condition $d < R < u$ is **no-[arbitrage](/glossary/) on the stock**: if $R \geq u$, borrowing to buy the
+stock dominates (stock cannot beat the bond even in its best [state](/glossary/)); if $R \leq d$, shorting the
 stock and lending dominates. Both are arbitrages, so both are ruled out; and the same inequality
 is exactly what makes the denominator in the construction below positive.
 
@@ -45,14 +45,14 @@ C_0 = \Delta S_0 + B = \frac{q\,C_u + (1 - q)\,C_d}{R}, \qquad
 q = \frac{R - d}{u - d}.
 $$
 
-**Proof.** Replication requires the portfolio to match the option state by state:
+**Proof.** [Replication](/glossary/) requires the portfolio to match the option state by state:
 
 $$
 \Delta\, u S_0 + R B = C_u, \qquad \Delta\, d S_0 + R B = C_d.
 $$
 
 Subtracting: $\Delta (u - d) S_0 = C_u - C_d$, giving $\Delta$. Substituting back: $B$ as stated.
-The replicating portfolio's cost is its price under the law of one price; any other price for
+The [replicating portfolio](/glossary/)'s cost is its price under the [law of one price](/glossary/); any other price for
 the call, and buying the cheap one and selling the expensive copy is an arbitrage (zero cost,
 zero net payoff tomorrow, cash today).
 

@@ -22,15 +22,15 @@ categories:
 
 ### The Actor Model
 
-Elixir's concurrency is built on the **actor model**, where concurrent computation is performed by
-lightweight, isolated processes that communicate through asynchronous message passing. Each process
+[Elixir](/glossary/)'s concurrency is built on the **actor model**, where concurrent computation is performed by
+lightweight, isolated processes that communicate through asynchronous [message passing](/glossary/). Each [process](/glossary/)
 has its own heap, stack, and mailbox. There is no shared memory and no locks.
 
 Key properties of Elixir processes:
 
 - **Lightweight**: Each process uses approximately 2KB of memory initially
 - **Fast**: Process creation and message passing are measured in microseconds
-- **Scalable**: A single BEAM node can run millions of concurrent processes
+- **Scalable**: A single [BEAM](/glossary/) node can run millions of concurrent processes
 - **Isolated**: Processes share no memory; communication is only via messages
 - **Preemptive**: The scheduler can preempt any process (no runaway processes can starve others)
 
@@ -109,7 +109,7 @@ end
 ```
 
 The `after` clause fires if no matching message arrives within the specified milliseconds. Use `0`
-for a non-blocking receive that checks for available messages without waiting:
+for a non-blocking [receive](/glossary/) that checks for available messages without waiting:
 
 ```elixir
 # Non-blocking receive
@@ -122,7 +122,7 @@ end
 
 ### The Process Module
 
-The `Process` module provides functions for inspecting and controlling processes:
+The `Process` [module](/glossary/) provides functions for inspecting and controlling processes:
 
 ```elixir
 # Current process
@@ -235,7 +235,7 @@ end
 
 ## GenServer
 
-GenServer (Generic Server) is the primary OTP abstraction for implementing stateful, concurrent
+[GenServer](/glossary/) (Generic Server) is the primary OTP abstraction for implementing stateful, concurrent
 processes. It provides a standard client/server API with synchronous (`call`) and asynchronous
 (`cast`) messaging.
 
@@ -443,8 +443,8 @@ Child spec fields:
 | `id`       | any                                      | Module name  | Unique identifier for the child |
 | `start`    | `{m, f, a}`                              | Required     | Function to start the child     |
 | `restart`  | `:permanent`, `:temporary`, `:transient` | `:permanent` | Restart policy                  |
-| `shutdown` | integer, `:brutal_kill`, `:infinity`     | 5000         | Shutdown timeout (ms)           |
-| `type`     | `:worker`, `:supervisor`                 | `:worker`    | Whether child is a supervisor   |
+| `shutdown` | [integer](/glossary/), `:brutal_kill`, `:infinity`     | 5000         | Shutdown timeout (ms)           |
+| `type`     | `:worker`, `:supervisor`                 | `:worker`    | Whether child is a [supervisor](/glossary/)   |
 | `modules`  | `[module]`, `:dynamic`                   | From start   | Modules for hot upgrades        |
 
 </div>
@@ -571,7 +571,7 @@ end
 
 ## Application Module
 
-Every OTP application has an application callback module that starts the supervision tree:
+Every OTP [application](/glossary/) has an application callback module that starts the [supervision tree](/glossary/):
 
 ```elixir
 defmodule MyApp.Application do
@@ -674,7 +674,7 @@ end, max_concurrency: 10, timeout: 30_000)
 
 ## Agent
 
-Agent is a simple abstraction for maintaining state that can be read and written by multiple
+[Agent](/glossary/) is a simple abstraction for maintaining state that can be read and written by multiple
 processes:
 
 ```elixir

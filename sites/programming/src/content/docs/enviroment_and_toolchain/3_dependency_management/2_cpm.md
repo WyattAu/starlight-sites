@@ -19,7 +19,7 @@ categories:
 }
 </script>
 
-**CPM.cmake** (CMake Package Manager) provides a lightweight abstraction over the standard CMake
+**CPM.cmake** (CMake Package Manager) provides a lightweight [abstraction](/glossary/) over the standard CMake
 `FetchContent` module. It bridges the gap between manual vendoring (git submodules) and full-scale
 Package managers (vcpkg/Conan).
 
@@ -39,7 +39,7 @@ CPM.cmake operates strictly on the **Source-Based Model**.
 2. **Retrieval:** It checks a local cache directory. If the requested version is missing, it
    downloads the source.
 3. **Integration:** It invokes `add_subdirectory()` on the downloaded source.
-4. **Graph Merger:** The dependency"s CMake targets are added directly to the main project's build
+4. **[Graph](/glossary/) Merger:** The dependency"s CMake targets are added directly to the main project's build
    graph.
 
 ### The ABI Guarantee
@@ -47,13 +47,13 @@ CPM.cmake operates strictly on the **Source-Based Model**.
 Because dependencies are compiled as sub-projects of the main build, they inherit the **exact global
 Build configuration**.
 
-- Same Compiler (Clang/GCC/MSVC).
+- Same [Compiler](/glossary/) (Clang/GCC/MSVC).
 - Same Standard Flags (`-std=c++23`).
 - Same Sanitizer Configuration (ASan/UBSan).
-- Same Runtime Library (UCRT/glibc).
+- Same [Runtime](/glossary/) Library (UCRT/glibc).
 
 This architecture creates a mathematical guarantee of ABI compatibility, eliminating the "Mismatch
-Linker Error" class of bugs.
+Linker Error" [class](/glossary/) of bugs.
 
 ### Proof of Reproducibility Guarantee
 
@@ -63,20 +63,20 @@ Cache, any two machines produce bit-for-bit identical build outputs.
 **Proof sketch:**
 
 1. Each `CPMAddPackage(NAME foo GIT_TAG abc123)` resolves to a deterministic Git commit. A Git
-   commit SHA uniquely identifies a tree of source files [Git internals].
+   commit SHA uniquely identifies a [tree](/glossary/) of source files [Git internals].
 2. CPM computes a cache key as `NAME + version/tag`. For a pinned tag, this key is invariant across
    machines.
 3. `FetchContent_Declare` downloads the archive for the pinned commit. The archive contents are
    deterministic (Git packs are content-addressed).
 4. `add_subdirectory` compiles the source with the global CMake configuration. If the global
    configuration is identical (same compiler, same flags, same toolchain), the compiler produces
-   identical object files.
+   identical [object](/glossary/) files.
 5. The linker combines these object files deterministically given the same input order.
 
 $\therefore$ The output is deterministic given the same pinned versions and build configuration.
 $\blacksquare$
 
-**Limitations:** This proof assumes pinned tags (immutable references). If a branch name is used as
+**Limitations:** This proof assumes pinned tags ([immutable](/glossary/) references). If a branch name is used as
 `GIT_TAG`. The resolved commit may differ between machines at different times, breaking
 Reproducibility. Always pin to tags or commit SHAs.
 
@@ -112,7 +112,7 @@ include(${CPM_DOWNLOAD_LOCATION})
 
 ## Adding Packages
 
-Dependencies are declared using `CPMAddPackage`. This function handles version checking, caching,
+Dependencies are declared using `CPMAddPackage`. This [function](/glossary/) handles version checking, caching,
 And target creation.
 
 ### Basic Syntax
@@ -134,7 +134,7 @@ target_link_libraries(MyApplication PRIVATE fmt::fmt)
 ### Analysis
 
 1. **NAME:** The logical name used for caching.
-2. **GITHUB_REPOSITORY:** Shorthand for `https://github.com/user/repo`.
+2. **GITHUB_[REPOSITORY](/glossary/):** Shorthand for `https://github.com/user/repo`.
 3. **GIT_TAG:** A specific commit hash or tag. **Best Practice:** Always pin to a specific tag or
    hash for reproducibility. Prevent using `master` or `HEAD`.
 4. **OPTIONS:** These are passed as CMake Cache Variables to the dependency. This is critical for
@@ -149,7 +149,7 @@ Significant drawbacks:
 1. **Redundant Downloads:** Deleting the `build` folder requires re-downloading all dependencies.
 2. **Disk Usage:** Multiple projects using `fmt` will duplicate the source code.
 
-To resolve this, configure the **CPM Source Cache**. This is an environment variable pointing to a
+To resolve this, configure the **CPM Source Cache**. This is an environment [variable](/glossary/) pointing to a
 Directory outside the build tree.
 
 ### Configuration
@@ -230,7 +230,7 @@ the network fetch.
 cmake -S . -B build -DCPM_spdlog_SOURCE=/home/user/workspace/spdlog-fork
 ```
 
-When this flag is detected, CPM ignores the `GITHUB_REPOSITORY` argument and calls
+When this flag is detected, CPM ignores the `GITHUB_REPOSITORY` [argument](/glossary/) and calls
 `add_subdirectory(/home/user/workspace/spdlog-fork)`.
 
 This mechanism is invaluable for debugging: you can modify the dependency's source code in-place,
@@ -255,13 +255,13 @@ CPM.cmake is a single-file CMake script (approximately 2000 lines) that wraps `F
    configuration.
 6. **Integrate:** Call `add_subdirectory()` on the fetched source, adding all targets to the main
    build graph.
-7. **Return target names:** Set `<name>_ADDED`, `<name>_SOURCE_DIR` and `<name>_BINARY_DIR` variables
+7. **[Return](/glossary/) target names:** Set `<name>_ADDED`, `<name>_SOURCE_DIR` and `<name>_BINARY_DIR` variables
    for the caller.
 
 ### Lock Mechanism
 
 CPM does not have a formal lockfile like vcpkg's `vcpkg.json` baseline or Conan's `conan.lock`.
-Instead, it relies on **pinned tags in the source code** as the lock mechanism. The `GIT_TAG` field
+Instead, it relies on **pinned tags in the source code** as the [lock](/glossary/) mechanism. The `GIT_TAG` field
 in each `CPMAddPackage` call serves as the de facto lock.
 
 This is weaker than a dedicated lockfile because:
@@ -353,7 +353,7 @@ FetchContent_MakeAvailable(fmt)
 ### Configure-Time Only
 
 Because CPM runs at configure time, it has no concept of "build time" package resolution. All
-Packages are resolved before the first compilation command. This means:
+Packages are resolved before the first compilation [command](/glossary/). This means:
 
 - Adding a new package requires re-running `cmake -S . -B build`.
 - Network failures at configure time block the entire build.
@@ -635,8 +635,8 @@ CPMAddPackage(
    CPM has no mechanism to guarantee that two machines resolve the same versions. Pin every
    dependency to a tag or SHA.
 5. **Dependency builds with wrong flags:** Because CPM uses `add_subdirectory`. The dependency's
-   `CMakeLists.txt` can modify global CMake state (e.g., `add_compile_options` without target
-   scope). This can inject unwanted flags into your build. Always review dependency CMakeLists for
+   `CMakeLists.txt` can modify global CMake [state](/glossary/) (e.g., `add_compile_options` without target
+   [scope](/glossary/)). This can inject unwanted flags into your build. Always review dependency CMakeLists for
    global state mutations.
 6. **Large monorepo clones:** CPM clones the entire Git repository history by default (shallow clone
    depth is 1, but some repos have large single commits). For large dependencies like Boost,

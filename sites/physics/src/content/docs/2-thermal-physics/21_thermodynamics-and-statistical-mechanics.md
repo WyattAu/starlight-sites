@@ -32,7 +32,7 @@ Attempt these from memory *before* reading.
 - State one Maxwell relation. What thermodynamic identity does it express?
 - What is the Boltzmann distribution, and what assumption does it make about
   the system?
-- Why does entropy *increase* in an isolated system? In terms of what?
+- Why does [entropy](/glossary/) *increase* in an isolated system? In terms of what?
 
 Check your answers against the text. The last prompt is the one the whole
 subject rests on, and the naive answer -- "because disorder increases" -- is
@@ -42,7 +42,7 @@ the one worth catching before you read, because the correct answer is sharper.
 
 The first law is bookkeeping: energy is conserved. Conservation laws of that
 kind are common, and on their own they are satisfied by a universe in which a
-cup of tea cools by spontaneously absorbing heat from the air, or a gas that
+cup of tea cools by spontaneously absorbing [heat](/glossary/) from the air, or a gas that
 mixes and then unmixes. Nothing in the first law forbids either.
 
 So thermodynamics needs a *direction*. The second law supplies one, and it is
@@ -60,7 +60,7 @@ statement that it exists.
 
 ### 1.1 Zeroth Law
 
-**Zeroth Law:** If system $A$ is in thermal equilibrium with system $B$ And $B$ is in thermal
+**Zeroth Law:** If system $A$ is in thermal [equilibrium](/glossary/) with system $B$ And $B$ is in thermal
 Equilibrium with system $C$ Then $A$ is in thermal equilibrium with $C$.
 
 This law establishes the existence of **temperature** as an equivalence relation. Two systems are in
@@ -68,8 +68,8 @@ Thermal equilibrium if and only if they are at the same temperature.
 
 ### 1.2 First Law
 
-**First Law (Conservation of Energy):** The change in internal energy of a system equals the heat
-Added to the system minus the work done by the system:
+**First Law ([Conservation of Energy](/glossary/)):** The change in internal energy of a system equals the heat
+Added to the system minus the [work](/glossary/) done by the system:
 
 $$
 dU = \delta Q - \delta W
@@ -160,7 +160,7 @@ $$
 \lim_{T \to 0} S(T) = 0
 $$
 
-This sets an absolute reference for entropy and implies that it is impossible to reach absolute zero
+This sets an absolute reference for entropy and implies that it is impossible to reach [absolute zero](/glossary/)
 in a finite number of steps.
 
 ### 1.6 Thermodynamic Response Functions
@@ -377,7 +377,7 @@ $$
 F = F_A + F_B = -N_A k_B T \ln\frac{e V_A}{N_A \lambda^3} - N_B k_B T \ln\frac{e V_B}{N_B \lambda^3}
 $$
 
-Where $\lambda = h/\sqrt{2\pi m k_B T}$ is the thermal de Broglie wavelength. At constant $T$
+Where $\lambda = h/\sqrt{2\pi m k_B T}$ is the thermal [de Broglie wavelength](/glossary/). At constant $T$
 $\lambda$ is constant, so minimising $F$ with respect to $V_A$ (with $V_B = V_{\mathrm{tot} -
 V_A}$):
 
@@ -497,7 +497,7 @@ $\blacksquare$
 ### 3.3 Applications of Maxwell Relations
 
 **Application: entropy change of an ideal gas.** Using
-$(\partial S/\partial V)_T = (\partial P/\partial T)_V$ And the ideal gas law $P = Nk_B T/V$:
+$(\partial S/\partial V)_T = (\partial P/\partial T)_V$ And the [ideal gas law](/glossary/) $P = Nk_B T/V$:
 
 $$
 \left(\frac{\partial S}{\partial V}\right)_T = \frac{Nk_B}{V}
@@ -560,7 +560,7 @@ Which is negative for $V_f \gt V_i$: the gas cools during free expansion.
 
 ### 4.1 The Carnot Cycle
 
-The Carnot cycle consists of four reversible stages operating between temperatures $T_h$ (hot) and
+The [Carnot cycle](/glossary/) consists of four reversible stages operating between temperatures $T_h$ (hot) and
 $T_c$ (cold):
 
 1. **Isothermal expansion** at $T_h$: absorb heat $Q_h$ from hot reservoir.
@@ -602,7 +602,7 @@ $$
 
 Where $r = V_{\mathrm{max}/V_{\mathrm{min}}}$ is the compression ratio and $\gamma = C_P/C_V$.
 
-**Diesel cycle:** one isobaric, two adiabatic, and one isochoric process:
+**Diesel cycle:** one isobaric, two adiabatic, and one [isochoric process](/glossary/):
 
 $$
 \eta_{\mathrm{Diesel} = 1 - \frac{1}{r^{\gamma - 1}} \cdot \frac{\alpha^\gamma - 1}{\gamma(\alpha - 1)}}
@@ -696,7 +696,7 @@ improvement was found by trial, because although the engineers could say
 *that* a ceiling existed, nobody could say *where* it lay.
 
 **Carnot turns the race into a science.** Sadi Carnot's 1824 memoir asked the
-general question the duty tables were asking empirically: is the motive power
+general question the duty tables were asking empirically: is the motive [power](/glossary/)
 of heat bounded, and is the bound independent of the working substance? His
 water-wheel analogy supplied the answer's shape. Work is produced as heat falls
 from a hot body to a cold one, as a wheel's work comes from water falling
@@ -778,7 +778,7 @@ about.
 **1.** $\eta_{\max} = 1 - 308/453 \approx 0.32$, about thirty-two percent. A real
 duty-era engine near five percent sits an order of magnitude below its ceiling,
 and the gap is irreversibility at every stage: heat crossing finite temperature
-differences, friction, and the cycling of the cylinder's own thermal mass
+differences, [friction](/glossary/), and the cycling of the cylinder's own thermal mass
 between hot and cold on every stroke.
 
 **2.** It keeps the heat input arriving at nearly the hot temperature instead of
@@ -1529,7 +1529,7 @@ $\blacksquare$
 
 ### 8.3 Rotational Partition Function
 
-For a rigid rotor (diatomic molecule) with moment of inertia $I$:
+For a rigid rotor (diatomic molecule) with moment of [inertia](/glossary/) $I$:
 
 $$
 z_{\mathrm{rot} = \sum_{J=0}^{\infty} (2J + 1) e^{-\beta \hbar^2 J(J+1)/(2I)}}
@@ -1630,7 +1630,7 @@ $$
 \langle q_i^2 \rangle = \frac{\int q_i^2 e^{-\beta a q_i^2}\,dq_i}{\int e^{-\beta a q_i^2}\,dq_i} = \frac{1}{2a\beta} = \frac{k_B T}{2a}
 $$
 
-So $\langle aq_i^2 \rangle = k_B T / 2$. Similarly for momentum terms. $\blacksquare$
+So $\langle aq_i^2 \rangle = k_B T / 2$. Similarly for [momentum](/glossary/) terms. $\blacksquare$
 
 This gives $U = \frac{f}{2}Nk_B T$ and $C_V = \frac{f}{2}Nk_B$ where $f$ is the number of quadratic
 Degrees of freedom.
@@ -1653,7 +1653,7 @@ Where $n = N/V$ is the number density.
 
 **Proof.** A molecule of diameter $d$ sweeps out a cylinder of cross-section $\sigma = \pi d^2$ (per
 collision cross-section for identical particles, the effective cross-section is
-$\pi(2d/2)^2 = \pi d^2$ But the relative velocity correction introduces the factor $\sqrt{2}$). In
+$\pi(2d/2)^2 = \pi d^2$ But the relative [velocity](/glossary/) correction introduces the factor $\sqrt{2}$). In
 time $\Delta t$ The molecule travels $v\,\Delta t$ and sweeps volume $\sigma v\,\Delta t$. The Number
 of collisions is $n\sigma v\,\Delta t$ So the mean free path is:
 
@@ -2015,7 +2015,7 @@ $$
 u(\omega) = \frac{\hbar \omega^3}{\pi^2 c^3} \cdot \frac{1}{e^{\beta\hbar\omega} - 1}
 $$
 
-**Derivation.** The density of photon states in a cavity of volume $V$ is
+**Derivation.** The density of [photon](/glossary/) states in a cavity of volume $V$ is
 $g(\omega) = V\omega^2/(\pi^2 c^3)$. Each photon has energy $\hbar\omega$ And the mean occupation
 Number is the Bose-Einstein distribution with $\mu = 0$:
 
@@ -2144,7 +2144,7 @@ $\blacksquare$
 
 ### 13.6 Wien's Displacement Law
 
-**Theorem 13.3 (Wien's displacement law).** The peak of $u(\lambda)$ occurs at:
+**Theorem 13.3 (Wien's [displacement](/glossary/) law).** The peak of $u(\lambda)$ occurs at:
 
 $$
 \lambda_{\mathrm{max} T = b = 2.898 \times 10^{-3}\ \mathrm{m} \cdot K}
@@ -3104,7 +3104,7 @@ Ensembles give the same thermodynamic results, but they differ in their fluctuat
 
 :::caution
 _quadratic_ degrees of freedom. Vibrational modes contribute $k_B T$ (not $k_B T/2$) because they
-have both kinetic and potential energy terms. Electronic and rotational degrees of freedom may be
+have both kinetic and [potential energy](/glossary/) terms. Electronic and rotational degrees of freedom may be
 "frozen out" at low temperatures when $k_B T$ is much less than the level spacing.
 :::
 
@@ -3669,7 +3669,7 @@ $\blacksquare$
 
 ## Intuition
 
-Thermodynamics is the universe's accounting system. The first law is a balance sheet: energy can change form but the total never changes. Temperature measures the average kinetic energy of particles, like a crowd's average excitement level. Entropy tracks how many microscopic arrangements correspond to the same macroscopic state, so it measures information disorder. The second law says the universe's entropy always increases because there are overwhelmingly more disordered states than ordered ones. Carnot efficiency is the theoretical maximum because it assumes no wasted motion, like a frictionless machine. Statistical mechanics bridges the microscopic and macroscopic by counting microstates.
+Thermodynamics is the universe's accounting system. The first law is a balance sheet: energy can change form but the total never changes. Temperature measures the average [kinetic energy](/glossary/) of particles, like a crowd's average excitement level. Entropy tracks how many microscopic arrangements correspond to the same macroscopic state, so it measures information disorder. The second law says the universe's entropy always increases because there are overwhelmingly more disordered states than ordered ones. Carnot efficiency is the theoretical maximum because it assumes no wasted motion, like a frictionless machine. Statistical mechanics bridges the microscopic and macroscopic by counting microstates.
 
 ## Common Pitfalls
 

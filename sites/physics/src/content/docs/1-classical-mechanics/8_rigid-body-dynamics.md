@@ -19,7 +19,7 @@ description: "A is a system of particles in which the distance between every pai
 
 **History.** Leonhard Euler's equations of rigid body motion appeared in his 1765 *Theoria motus corporum solidorum seu rigidorum*, completing the mechanics of rotating bodies his Basel predecessor had begun. The intermediate-axis instability's most famous demonstration came three centuries later: cosmonaut Vladimir Dzhanibekov, aboard the Salyut 7 station in 1985, repeatedly flipped a wing nut in weightlessness and watched it tumble 180 degrees every few seconds, exactly as Euler's equations predicted.
 
-**Ponder (attempt the generalisation).** For a point mass, rotational inertia is I = m r^2. Attempt to generalise to a rigid body of many masses: why does the answer depend on the rotation AXIS, and what mathematical object captures direction-dependence?
+**Ponder (attempt the generalisation).** For a point mass, rotational [inertia](/glossary/) is I = m r^2. Attempt to generalise to a rigid body of many masses: why does the answer depend on the rotation AXIS, and what mathematical object captures direction-dependence?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -27,7 +27,7 @@ description: "A is a system of particles in which the distance between every pai
 
 The naive shortcut (treating the rigid body as a point mass) misses the tensor's direction-dependence: the trap is confusing scalar mass with the moment-of-inertia tensor.
 
-Sum I = sum m r^2 with r measured perpendicular to the chosen axis: change the axis and the perpendicular distances all change, so the sum changes. The direction-dependence is exactly what a matrix encodes: the inertia TENSOR maps angular velocity to angular momentum, and its eigenvectors are the principal axes. A scalar cannot do this: spinning a book about different axes meets different resistance, and only a tensor tells the truth about all of them at once.
+Sum I = sum m r^2 with r measured perpendicular to the chosen axis: change the axis and the perpendicular distances all change, so the sum changes. The direction-dependence is exactly what a matrix encodes: the inertia TENSOR maps angular [velocity](/glossary/) to [angular momentum](/glossary/), and its eigenvectors are the principal axes. A scalar cannot do this: spinning a book about different axes meets different resistance, and only a tensor tells the truth about all of them at once.
 
 </div>
 </details>
@@ -117,7 +117,7 @@ Since $\mathbf{I}$ is a real symmetric matrix, the principal axes are always rea
 
 ### 8.5 Euler's Equations of Motion
 
-**Theorem 8.2 (Euler's Equations).** For torque-free rotation ($\boldsymbol{\tau} = \mathbf{0}$)
+**Theorem 8.2 (Euler's Equations).** For [torque](/glossary/)-free rotation ($\boldsymbol{\tau} = \mathbf{0}$)
 about the centre of mass, the equations of motion in the body frame are:
 
 $$
@@ -132,7 +132,7 @@ $$
 I_3\dot{\omega}_3 = (I_1 - I_2)\omega_1\omega_2
 $$
 
-_Proof._ In the body frame, the angular momentum is $\mathbf{L} = \mathbf{I}\,\boldsymbol{\omega}$.
+_Proof._ In the body frame, the angular [momentum](/glossary/) is $\mathbf{L} = \mathbf{I}\,\boldsymbol{\omega}$.
 The equation of motion is:
 
 $$
@@ -196,13 +196,13 @@ mass is $l$. Find the conditions for steady precession.
 Using Euler angles $(\phi, \theta, \psi)$ where $\theta$ is the tilt from vertical, $\phi$ is the
 precession angle, and $\psi$ is the spin angle.
 
-The kinetic energy is:
+The [kinetic energy](/glossary/) is:
 
 $$
 T = \frac{1}{2}I_1(\dot{\theta}^2 + \dot{\phi}^2\sin^2\theta) + \frac{1}{2}I_3(\dot{\psi} + \dot{\phi}\cos\theta)^2
 $$
 
-The potential energy is $V = Mgl\cos\theta$.
+The [potential energy](/glossary/) is $V = Mgl\cos\theta$.
 
 The Lagrangian is $L = T - V$. Since $\phi$ and $\psi$ are cyclic:
 
@@ -344,7 +344,7 @@ $$
 \left(\frac{d\mathbf{A}}{dt}\right)_{\mathrm{earth}} + \boldsymbol{\omega} \times \mathbf{A}
 $$
 
-Applying it twice to the bob's position and inserting Newton's second law gives the pendulum's
+Applying it twice to the bob's position and inserting [Newton's second law](/glossary/) gives the pendulum's
 equation in the Earth-fixed frame:
 
 $$
@@ -378,7 +378,7 @@ $$
 
 while the vertical piece $2\Omega\sin\lambda\,\dot{x}$ only modulates the tension, negligibly.
 
-**Solving by complex amplitude.** Combine the horizontal coordinates into the complex displacement
+**Solving by complex amplitude.** Combine the horizontal coordinates into the complex [displacement](/glossary/)
 $q = x + iy$; the two equations collapse to one:
 
 $$
@@ -419,7 +419,7 @@ plane turned at $\Omega\sin\phi \approx 5.5 \times 10^{-5}\,\mathrm{rad/s} \appr
 hour, clockwise: a full circuit takes about $31.8\,\mathrm{h}$, roughly $271^\circ$ per day. Per
 swing the shift is only about $0.05^\circ$ -- invisible from one pass to the next, which is why the
 effect escaped notice for centuries. A bob moving at $0.4\,\mathrm{m/s}$ through the bottom of its
-arc feels a Coriolis acceleration $2\Omega v \approx 6 \times 10^{-5}\,\mathrm{m/s^2}$, roughly six
+arc feels a Coriolis [acceleration](/glossary/) $2\Omega v \approx 6 \times 10^{-5}\,\mathrm{m/s^2}$, roughly six
 millionths of $g$: the interest lies not in any single kick but in the relentless accumulation.
 Foucault's design insight was to make that accumulation visible -- a long wire for a slow,
 persistent swing and a heavy $28\,\mathrm{kg}$ bob to ride through air damping. Air resistance, not

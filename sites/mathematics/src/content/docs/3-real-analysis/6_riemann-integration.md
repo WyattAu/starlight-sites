@@ -21,12 +21,12 @@ description: "Riemann integration: upper and lower sums, the integrability crite
 
 Attempt these from memory *before* reading.
 
-- Define the upper and lower sums of a bounded function with respect to a
+- Define the upper and lower sums of a bounded [function](/glossary/) with respect to a
   partition.
-- What does it mean for $f$ to be Riemann integrable?
+- What does it [mean](/glossary/) for $f$ to be Riemann integrable?
 - Is every continuous function on $[a,b]$ Riemann integrable?
 - Is Dirichlet's function Riemann integrable on $[0,1]$? Why not?
-- State the two parts of the fundamental theorem of calculus.
+- State the two parts of the [fundamental theorem of calculus](/glossary/).
 
 Check your answers against the text. The Dirichlet question is the one that
 motivates everything in [measure
@@ -34,8 +34,8 @@ theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 
 ## Motivation: what does "area" mean, precisely?
 
-Everyone knows the area of a rectangle. The Riemann integral is the attempt to
-extend that to curved regions by slicing into rectangles and taking a limit.
+Everyone knows the area of a rectangle. The Riemann [integral](/glossary/) is the attempt to
+extend that to curved regions by slicing into rectangles and taking a [limit](/glossary/).
 
 The definition has to be careful about *which* rectangles, and it is here that
 the subject makes its first real demand. There are two obvious approaches:
@@ -93,7 +93,7 @@ Given $\varepsilon > 0$ Choose $\delta > 0$ such that $|x - y| \lt \delta$ impli
 $|f(x) - f(y)| \lt \varepsilon/(b-a)$.
 
 Let $P$ be any partition with $\|P\| \lt \delta$. On each subinterval $[x_{i-1}, x_i]$ By the Extreme
-Value Theorem, $f$ attains its maximum $M_i$ and minimum $m_i$. By uniform continuity:
+Value Theorem, $f$ attains its maximum $M_i$ and minimum $m_i$. By uniform [continuity](/glossary/):
 $M_i - m_i \lt \varepsilon/(b-a)$. Therefore:
 
 $$
@@ -129,7 +129,7 @@ $$
 
 $\blacksquare$
 
-**Proposition 6.4a.** The set of Riemann integrable functions on $[a,b]$ forms a vector space, and
+**Proposition 6.4a.** The set of Riemann integrable functions on $[a,b]$ forms a [vector space](/glossary/), and
 If $f$ and $g$ are integrable, then so are $|f|$, $f^2$ And $\max(f, g)$.
 
 **Theorem 6.4b (Lebesgue's Criterion for Riemann Integrability).** A bounded function
@@ -159,7 +159,7 @@ $$
 **Theorem 6.6 (Monotonicity).** If $f(x) \leq g(x)$ for all $x \in [a,b]$ Then
 $\int_a^b f \leq \int_a^b g$.
 
-**Theorem 6.7 (Triangle Inequality).** $\left|\int_a^b f\right| \leq \int_a^b |f|$.
+**Theorem 6.7 (Triangle [Inequality](/glossary/)).** $\left|\int_a^b f\right| \leq \int_a^b |f|$.
 
 ### 6.4 The Fundamental Theorem of Calculus
 
@@ -171,7 +171,7 @@ $$
 
 Is differentiable on $(a,b)$ and $F'(x) = f(x)$.
 
-_Proof._ Let $h > 0$ (the case $h \lt 0$ is similar). By the Mean Value Theorem for Integrals (which
+_Proof._ Let $h > 0$ (the case $h \lt 0$ is similar). By the [Mean Value Theorem](/glossary/) for Integrals (which
 follows from the EVT), there exists $\xi \in [x, x+h]$ such that
 
 $$
@@ -196,7 +196,7 @@ $$
 F(b) - F(a) = \sum_{i=1}^{n} [F(x_i) - F(x_{i-1})] = \sum_{i=1}^{n} f(\xi_i) \Delta x_i
 $$
 
-The right-hand side is a Riemann sum for $\int_a^b f$. As $\|P\| \to 0$ This converges to the
+The right-hand side is a [Riemann sum](/glossary/) for $\int_a^b f$. As $\|P\| \to 0$ This converges to the
 Integral. Hence $F(b) - F(a) = \int_a^b f(x)\, dx$. $\blacksquare$
 
 ### 6.5 Worked Examples
@@ -238,8 +238,8 @@ Similarly $L(f, P_n) \to 2/3$ Confirming $\int_0^1 \sqrt{x}\, dx = 2/3$. $\black
 
 ### 6.6 Improper Integrals
 
-**Definition.** An **improper integral** is a Riemann integral where either the interval of
-integration Is unbounded or the integrand is unbounded.
+**Definition.** An **[improper integral](/glossary/)** is a Riemann integral where either the interval of
+[integration](/glossary/) Is unbounded or the integrand is unbounded.
 
 **Type I (Infinite Intervals).** If $f$ is Riemann integrable on $[a, b]$ for every $b > a$ Define:
 
@@ -262,7 +262,7 @@ $x \geq a$:
 - If $\int_a^{\infty} g$ converges, then $\int_a^{\infty} f$ converges.
 - If $\int_a^{\infty} f$ diverges, then $\int_a^{\infty} g$ diverges.
 
-**Theorem 6.11 (Absolute Convergence).** If $\int_a^{\infty} |f(x)|\, dx$ converges, then
+**Theorem 6.11 (Absolute [Convergence](/glossary/)).** If $\int_a^{\infty} |f(x)|\, dx$ converges, then
 $\int_a^{\infty} f(x)\, dx$ converges.
 
 **Theorem 6.12 ($p$-Test for Improper Integrals).**
@@ -282,7 +282,7 @@ $\int_1^{\infty} 1/x\, dx = \lim_{b \to \infty} \ln b = \infty$.
 For Type II: $\int_0^1 x^{-p}\, dx = \lim_{c \to 0^+} \frac{1 - c^{1-p}}{1-p}$. This converges when
 $1 - p > 0$ I.e., $p < 1$. $\blacksquare$
 
-_Remark._ The $p$-test for Type I integrals mirrors the $p$-series test: $\sum 1/n^p$ converges Iff
+_Remark._ The $p$-test for Type I integrals mirrors the $p$-[series](/glossary/) test: $\sum 1/n^p$ converges Iff
 $p > 1$. This is not a coincidence --- the integral test establishes the connection.
 
 <details>
@@ -417,7 +417,7 @@ and [Measure Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 4. (Measure theory.) Show Thomae's function and Dirichlet's function have the
    same set of discontinuities as each other's *complement*, and explain why one
    is integrable and the other is not.
-5. (Probability.) Let $X$ be uniform on $[0,1]$. Show that
+5. ([Probability](/glossary/).) Let $X$ be uniform on $[0,1]$. Show that
    $P(\text{Dirichlet}(X) = 1) = 0$, and explain why Dirichlet's function is
    Riemann integrable in the Lebesgue sense with integral $0$.
 
@@ -427,7 +427,7 @@ and [Measure Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 Every Riemann integrable function is Lebesgue integrable, but not vice versa. The Dirichlet function is not Riemann integrable but is Lebesgue integrable (with integral zero). The Riemann integral requires the set of discontinuities to have measure zero, while the Lebesgue integral handles a much broader class of functions.
 
 **Mistake 2: Interchanging limits and integrals without justification**
-Swapping $\lim$ and $\int$ requires a convergence theorem such as the dominated convergence theorem or the monotone convergence theorem. Pointwise convergence alone is insufficient: the sequence $f_n = n\chi_{(0, 1/n)}$ converges pointwise to $0$ on $[0, 1]$, yet $\int_0^1 f_n = 1$ for all $n$. Always verify the hypotheses of a convergence theorem before interchanging limits and integrals.
+Swapping $\lim$ and $\int$ requires a convergence theorem such as the dominated convergence theorem or the monotone convergence theorem. Pointwise convergence alone is insufficient: the [sequence](/glossary/) $f_n = n\chi_{(0, 1/n)}$ converges pointwise to $0$ on $[0, 1]$, yet $\int_0^1 f_n = 1$ for all $n$. Always verify the hypotheses of a convergence theorem before interchanging limits and integrals.
 
 **Mistake 3: Applying the Fundamental Theorem of Calculus to discontinuous integrands**
 The FTC Part 1 requires $f$ to be continuous. If $f$ has a jump discontinuity, the integral function $F(x) = \int_a^x f(t)\,dt$ is continuous but not differentiable at the discontinuity. The FTC Part 2 requires $F' = f$ everywhere on $[a, b]$, which fails if $f$ is discontinuous. Check continuity before applying the FTC.
@@ -436,7 +436,7 @@ The FTC Part 1 requires $f$ to be continuous. If $f$ has a jump discontinuity, t
 
 The Riemann integral answers the question: how do we add up infinitely many infinitely thin slices? Consider the area under a curve f(x) from a to b. The Riemann sum approximates this by dividing the interval into subintervals and summing f(x) times the width of each subinterval -- a collection of rectangles whose total area approaches the true area as the partition becomes finer. This is the same logic as computing distance by summing velocity over time, or charge by summing current over time: the integral accumulates a quantity that varies continuously.
 
-The Fundamental Theorem of Calculus reveals the deep connection between accumulation (integration) and rate of change (differentiation). If F(x) represents the accumulated area from a to x, then F'(x) = f(x): the rate at which area accumulates is exactly the height of the curve. Conversely, integrating a rate function recovers the total change. This duality is why the FTC is the most important theorem in calculus: it converts the hard problem of computing areas into the easy problem of finding antiderivatives. The improper integral extends this to infinite intervals or unbounded functions by taking limits, but the core intuition -- accumulation of slices -- remains the same.
+The Fundamental Theorem of Calculus reveals the deep connection between accumulation (integration) and rate of change ([differentiation](/glossary/)). If F(x) represents the accumulated area from a to x, then F'(x) = f(x): the rate at which area accumulates is exactly the height of the curve. Conversely, integrating a rate function recovers the total change. This duality is why the FTC is the most important theorem in calculus: it converts the hard problem of computing areas into the easy problem of finding antiderivatives. The improper integral extends this to infinite intervals or unbounded functions by taking limits, but the core intuition -- accumulation of slices -- remains the same.
 
 ---
 

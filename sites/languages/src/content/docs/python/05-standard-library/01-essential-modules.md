@@ -130,7 +130,7 @@ is useful for constructing or parsing paths for remote systems.
 ## `sys`: Interpreter State
 
 The `sys` module exposes the runtime environment: interpreter configuration, the module search path,
-Reference counting, and process-level control.
+[Reference counting](/glossary/), and process-level control.
 
 ### `sys.argv`: Command-Line Arguments
 
@@ -309,7 +309,7 @@ print(restored.left.value)  # 2
 
 ### Pattern Fundamentals
 
-Python's `re` module uses a backtracking NFA engine. Patterns are compiled into bytecode that the
+Python's `re` module uses a backtracking NFA engine. Patterns are compiled into [bytecode](/glossary/) that the
 Engine interprets. Compilation is the expensive step; matching is fast on the compiled pattern.
 
 ```python

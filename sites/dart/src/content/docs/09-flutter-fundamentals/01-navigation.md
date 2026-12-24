@@ -34,8 +34,8 @@ Navigation.
 ### Imperative Navigation
 
 Imperative navigation is the model inherited from many traditional UI frameworks. The developer
-Explicitly tells the framework to "go to this screen now" by calling a function that mutates the
-Navigation stack:
+Explicitly tells the framework to "go to this screen now" by calling a [function](/glossary/) that mutates the
+Navigation [stack](/glossary/):
 
 ```dart
 Navigator.of(context).push(
@@ -43,13 +43,13 @@ Navigator.of(context).push(
 );
 ```
 
-The push call directly modifies the navigator"s internal stack. This is analogous to calling
+The [push](/glossary/) call directly modifies the [navigator](/glossary/)"s internal stack. This is analogous to calling
 `startActivity` on Android or presenting a view controller on iOS. The control flow is linear and
 Explicit: every transition is triggered by a discrete function call.
 
 The problems with imperative navigation become apparent as an app grows:
 
-- **Global mutable state**: The navigator's route stack is global state that any widget can modify,
+- **Global mutable state**: The navigator's [route](/glossary/) stack is global state that any [widget](/glossary/) can modify,
   making it difficult to reason about which part of the app caused a navigation event.
 - **No single source of truth**: The current screen is determined by a sequence of push/pop calls
   scattered throughout the codebase. There is no central declaration of "what screens exist" and
@@ -63,7 +63,7 @@ The problems with imperative navigation become apparent as an app grows:
 
 Declarative navigation treats the navigation state as a function of application state. Instead of
 Imperatively pushing and popping routes, you declare a mapping from app state (or URL-like location)
-To the widget tree that should be displayed:
+To the [widget tree](/glossary/) that should be displayed:
 
 ```dart
 final _router = GoRouter(
@@ -92,7 +92,7 @@ Link, or a redirect), the router reacts and rebuilds the widget tree accordingly
 Benefits of the declarative approach:
 
 - **Centralized route table**: Every route and its parameters are declared in one place.
-- **Deep linking is first-class**: A URL directly maps to a route, no manual push choreography
+- **Deep linking is first-[class](/glossary/)**: A URL directly maps to a route, no manual push choreography
   required.
 - **Predictable back-button behavior**: The router manages the navigation stack based on the
   declarative structure, so the back button always behaves consistently.
@@ -165,12 +165,12 @@ class DetailPage extends StatelessWidget {
 ```
 
 `Navigator.push()` adds a new route to the top of the navigation stack. `Navigator.pop()` removes
-the topmost route. Under the hood, `Navigator` maintains an ordered list of `Route` objects, the
+the topmost route. Under the hood, `Navigator` maintains an ordered [list](/glossary/) of `Route` objects, the
 **navigation stack**, and only the topmost route is visible.
 
 ### Passing Data to a Route
 
-Data is passed to a pushed route through its constructor:
+Data is passed to a pushed route through its [constructor](/glossary/):
 
 ```dart
 Navigator.of(context).push(
@@ -224,7 +224,7 @@ Navigation uses `Navigator.pushNamed()`:
 Navigator.of(context).pushNamed('/detail');
 ```
 
-Passing arguments to named routes requires the `arguments` parameter:
+Passing arguments to [named routes](/glossary/) requires the `arguments` parameter:
 
 ```dart
 Navigator.of(context).pushNamed(
@@ -571,7 +571,7 @@ Call in your codebase.
 
 ## Path Parameters
 
-Path parameters are dynamic segments in a URL path, denoted with a colon prefix. They allow a single
+Path parameters are [dynamic](/glossary/) segments in a URL path, denoted with a colon prefix. They allow a single
 Route definition to match multiple URLs with different values.
 
 ### Defining Path Parameters
@@ -742,7 +742,7 @@ final limit = double.tryParse(state.uri.queryParameters['limit'] ?? '10') ?? 10.
 
 GoRouter preserves query parameters when you navigate within the same route hierarchy. However, when
 Navigating to a completely different route, query parameters from the previous route are not carried
-over. If you need to persist filter state, store it in app-level state (e.g., a Riverpod provider or
+over. If you need to persist filter state, store it in app-level state (e.g., a [Riverpod](/glossary/) [provider](/glossary/) or
 BLoC) rather than relying on query parameters.
 
 ---

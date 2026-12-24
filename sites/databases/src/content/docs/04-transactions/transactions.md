@@ -20,7 +20,7 @@ categories:
 
 ## ACID Properties
 
-ACID is the set of guarantees that a relational database transaction provides. Understanding what
+ACID is the set of guarantees that a [relational database](/glossary/) [transaction](/glossary/) provides. Understanding what
 each property actually guarantees -- and what it does not -- is critical for building correct
 Concurrent systems.
 
@@ -28,7 +28,7 @@ Concurrent systems.
 
 A transaction is an all-or-nothing unit of work. Either all operations in the transaction commit, or
 none of them do. If the transaction fails at any point (constraint violation, system crash, network
-Failure), the database rolls back to the state before the transaction began.
+Failure), the [database](/glossary/) rolls back to the state before the transaction began.
 
 Implementation: the database writes changes to a **write-ahead log (WAL)** before applying them to
 the data files. On recovery, the WAL is replayed (committed transactions) or undone (uncommitted
@@ -47,18 +47,18 @@ COMMIT;
 ### Consistency
 
 A transaction transforms the database from one valid state to another. All defined constraints (NOT
-NULL, UNIQUE, CHECK, FOREIGN KEY) must hold at transaction commit. This property is partially the
+NULL, UNIQUE, CHECK, [FOREIGN KEY](/glossary/)) must hold at transaction commit. This property is partially the
 Responsibility of the database (enforcing constraints) and partially the responsibility of the
 Application (writing correct transaction logic).
 
 :::note
-"the database satisfies all defined constraints." CAP consistency means "every read returns the most
+"the database satisfies all defined constraints." CAP [consistency](/glossary/) means "every read returns the most
 Recent write." They are different guarantees.
 
 ### Isolation
 
-Concurrent transactions should not interfere with each other. The isolation level determines the
-Degree to which this is enforced. Higher isolation levels provide stronger guarantees but reduce
+Concurrent transactions should not interfere with each other. The [isolation](/glossary/) level determines the
+Degree to which this is enforced. Higher [isolation levels](/glossary/) provide stronger guarantees but reduce
 Concurrency and performance.
 
 ### Durability
@@ -112,25 +112,25 @@ Standard defines three anomalies: dirty reads, non-repeatable reads, and phantom
 
 ### Anomaly Definitions
 
-**Dirty Read:** Transaction T1 reads a value written by T2 that has not yet committed. If T2 rolls
+**[Dirty Read](/glossary/):** Transaction T1 reads a value written by T2 that has not yet committed. If T2 rolls
 Back, T1 has read data that never existed.
 
-**Non-Repeatable Read:** Transaction T1 reads a row, then T2 updates or deletes that row and
+**[Non-Repeatable Read](/glossary/):** Transaction T1 reads a row, then T2 updates or deletes that row and
 Commits. When T1 re-reads the row, it sees different data.
 
-**Phantom Read:** Transaction T1 reads a set of rows matching a condition, then T2 inserts a new row
+**[Phantom Read](/glossary/):** Transaction T1 reads a set of rows matching a condition, then T2 inserts a new row
 Matching that condition and commits. When T1 re-executes the query, it sees a new (phantom) row.
 
 ### Isolation Level Comparison
 
 <div class="table-wrap">
 
-| Isolation Level  | Dirty Read | Non-Repeatable Read | Phantom Read | Lock-Based Implementation                     |
+| Isolation Level  | Dirty Read | Non-[Repeatable Read](/glossary/) | Phantom Read | [Lock](/glossary/)-Based Implementation                     |
 | ---------------- | ---------- | ------------------- | ------------ | --------------------------------------------- |
-| READ UNCOMMITTED | Possible   | Possible            | Possible     | None                                          |
-| READ COMMITTED   | Prevented  | Possible            | Possible     | Row-level shared locks (duration of read)     |
+| [READ UNCOMMITTED](/glossary/) | Possible   | Possible            | Possible     | None                                          |
+| [READ COMMITTED](/glossary/)   | Prevented  | Possible            | Possible     | Row-level shared locks (duration of read)     |
 | REPEATABLE READ  | Prevented  | Prevented           | Possible\*   | Row-level locks held until end of transaction |
-| SERIALIZABLE     | Prevented  | Prevented           | Prevented    | Range locks or snapshot isolation             |
+| [SERIALIZABLE](/glossary/)     | Prevented  | Prevented           | Prevented    | Range locks or snapshot isolation             |
 
 </div>
 
@@ -407,7 +407,7 @@ more locks. This protocol prevents cascading aborts and guarantees serializabili
 ### Deadlocks
 
 When two or more transactions hold locks that the other needs, and each is waiting for the other, a
-Deadlock occurs:
+[Deadlock](/glossary/) occurs:
 
 ```text
 T1: BEGIN;
@@ -496,7 +496,7 @@ Complex.
 
 ### Two-Phase Commit (2PC)
 
-2PC ensures atomicity across multiple participants by using a coordinator:
+2PC ensures [atomicity](/glossary/) across multiple participants by using a coordinator:
 
 ```mermaid
 sequenceDiagram
@@ -551,7 +551,7 @@ Systems prefer:
 
 1. **Saga pattern:** break a distributed transaction into a sequence of local transactions, each
    with a compensating action for rollback
-2. **Eventual consistency:** accept that the system may be temporarily inconsistent, and use
+2. **[Eventual consistency](/glossary/):** accept that the system may be temporarily inconsistent, and use
    background reconciliation
 3. **Outbox pattern:** write business data and outgoing events to the same local transaction; a
    background process publishes the events
@@ -618,7 +618,7 @@ COMMIT;
 
 ## Intuition
 
-Transactions are like signing a contract with a friend. Both of you agree that the deal is binding only if all conditions are met. If one party walks away before the ink is dry, the entire agreement is void. Atomicity guarantees this all-or-nothing property. Durability means that once both signatures are on the paper, the agreement survives even if the building burns down.
+Transactions are like signing a contract with a friend. Both of you agree that the deal is binding only if all conditions are met. If one party walks away before the ink is dry, the entire agreement is void. Atomicity guarantees this all-or-nothing property. [Durability](/glossary/) means that once both signatures are on the paper, the agreement survives even if the building burns down.
 
 MVCC is like a time machine for your database. Each transaction sees the world as it existed at a specific moment in time, regardless of what other transactions are doing simultaneously. This means readers never block writers and writers never block readers, because they are each looking at their own snapshot. The trade-off is that old versions of data linger until cleanup, much like archaeological layers of sediment that must be managed.
 
@@ -627,7 +627,7 @@ MVCC is like a time machine for your database. Each transaction sees the world a
 ### Long-Running Transactions
 
 A transaction that stays open for minutes or hours holds snapshots that prevent VACUUM from
-Reclaiming dead tuples. In PostgreSQL, this causes table and index bloat. Monitor long-running
+Reclaiming dead tuples. In PostgreSQL, this causes table and [index](/glossary/) bloat. Monitor long-running
 Transactions:
 
 ```sql
@@ -908,7 +908,7 @@ Queries never fail due to snapshot expiry, but the trade-off is table bloat and 
 
 - [Locking and Deadlocks](/04-transactions/locking-and-deadlocks/) - How PostgreSQL's lock types enforce transaction isolation at different granularities
 - [Indexing and Optimization](/03-indexing-optimization/indexing/) - How index scans and MVCC visibility interact during concurrent transactions
-- [Data Modeling Patterns](/06-database-design/data-modeling/) - Why ACID guarantees influence normalization and denormalization choices
+- [Data Modeling Patterns](/06-database-design/data-modeling/) - Why ACID guarantees influence [normalization](/glossary/) and [denormalization](/glossary/) choices
 - [NoSQL Databases](/05-nosql/nosql/) - How CAP and PACELC theorems contrast with traditional ACID guarantees
 
 ## Worked Examples

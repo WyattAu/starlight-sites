@@ -16,7 +16,7 @@ description: "Study notes for Colligative properties with worked examples, pract
 
 ## Colligative properties
 
-Study notes for CBSE Class 12 chemistry - Colligative properties.
+Study notes for CBSE [Class 12](/glossary/) chemistry - Colligative properties.
 
 ## Key Concepts
 

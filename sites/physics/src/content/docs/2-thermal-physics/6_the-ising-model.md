@@ -127,7 +127,7 @@ At $T = T_c$: $T_c = Jz/k_B$.
 
 ### 6.4 Critical Exponents
 
-Near the critical point, thermodynamic quantities follow power laws:
+Near the critical point, thermodynamic quantities follow [power](/glossary/) laws:
 
 $$
 m \sim (T_c - T)^{1/\beta}, \quad \chi \sim |T - T_c|^{-\gamma}, \quad C \sim |T - T_c|^{-\alpha}
@@ -247,7 +247,7 @@ The Ising model is the simplest system showing how local interactions create glo
 
 - **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: The Ising model partition function is computed using the same statistical mechanics framework as the canonical ensemble.
 - **[Phase Transitions](/2-thermal-physics/phase-transitions/)**: The Ising model exhibits a second-order phase transition with universal critical exponents described by Landau theory.
-- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The Ising model free energy minimisation at equilibrium follows from the second law of thermodynamics.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The Ising model free energy minimisation at [equilibrium](/glossary/) follows from the [second law of thermodynamics](/glossary/).
 
 ---
 

@@ -21,7 +21,7 @@ categories:
 
 ## AP Calculus
 
-Comprehensive revision notes for AP Calculus AB/BC, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Calculus AB/BC, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
 These notes cover the full AP Calculus curriculum, from limits and continuity through to series and
@@ -105,7 +105,7 @@ Each page in this section includes:
 
 - **Definitions**: Clear, precise explanations of key concepts
 - **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
+- **Practice Questions**: Examination-[style](/glossary/) questions with detailed solutions
 - **Common Pitfalls**: Errors to avoid and how to fix them
 - **Exam Tips**: Strategies for maximising marks
 
@@ -135,7 +135,7 @@ Each page in this section includes:
 
 ## Cross-References
 
-- **[AP Physics](https://ib.wyattau.com/physics/physics/):** Calculus is essential for Physics C, kinematics, work, and circuits all require derivatives and integrals.
+- **[AP Physics](https://ib.wyattau.com/physics/physics/):** Calculus is essential for Physics C, [kinematics](/glossary/), work, and circuits all require derivatives and integrals.
 - **[AP Statistics](https://alevel.wyattau.com/further-maths/flashcards-further-statistics/):** Probability and distributions in statistics use concepts from calculus.
-- **[AP Computer Science](https://ib.wyattau.com/computer-science/computer-science/):** Algorithm analysis uses limits and series to describe time complexity.
+- **[AP Computer Science](https://ib.wyattau.com/computer-science/computer-science/):** Algorithm [analysis](/glossary/) uses limits and series to describe time complexity.
 - **[Computer Science, Algorithms and Data Structures](https://computer-science.wyattau.com/algorithms-and-data-structures):** Asymptotic analysis of algorithms relies on the same limit and series concepts used in calculus, Big-O notation is formalised using limits.

@@ -43,17 +43,17 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 
 <div class="table-wrap">
 
-| Particle | Relative mass            | Relative charge | Location        |
+| Particle | Relative [mass](/glossary/)            | Relative charge | Location        |
 | -------- | ------------------------ | --------------- | --------------- |
-| Proton   | 1                        | +1              | Nucleus         |
+| Proton   | 1                        | +1              | [Nucleus](/glossary/)         |
 | Neutron  | 1                        | 0               | Nucleus         |
 | Electron | $\approx \frac{1}{1836}$ | $-1$            | Electron shells |
 
 </div>
 
-- **Atomic number ($Z$):** The number of protons in the nucleus. Defines the element.
+- **Atomic number ($Z$):** The number of protons in the nucleus. Defines the [element](/glossary/).
 - **Mass number ($A$):** The total number of protons and neutrons.
-- In a neutral atom: number of protons = number of electrons.
+- In a neutral [atom](/glossary/): number of protons = number of electrons.
 
 ### 1.2 Isotopes
 
@@ -67,7 +67,7 @@ Isotopes of an element have the same number of protons but different numbers of 
 Isotopes have identical chemical properties (same electron configuration) but different physical
 properties (different masses).
 
-**Relative atomic mass ($A_r$):** The weighted average mass of an atom of an element relative to
+**Relative atomic mass ($A_r$):** The weighted [average](/glossary/) mass of an atom of an element relative to
 1/12 the mass of a carbon-12 atom.
 
 $$
@@ -83,7 +83,7 @@ Electrons occupy shells (energy levels). Maximum per shell: 2, 8, 18, 32.
 Electrons in the outermost shell are called **valence electrons**. These determine the chemical
 properties of the element.
 
-Elements in the same group of the periodic table have the same number of valence electrons and
+Elements in the same group of the [periodic table](/glossary/) have the same number of valence electrons and
 similar chemical properties.
 
 ### 1.4 Development of the Atomic Model
@@ -133,7 +133,7 @@ $$
 **Properties of ionic compounds:**
 
 - High melting and boiling points (strong electrostatic attraction in a giant lattice).
-- Conduct electricity when molten or in solution (ions are free to move), but not when solid (ions
+- Conduct electricity when molten or in [solution](/glossary/) (ions are free to move), but not when solid (ions
   are fixed in lattice).
 - Brittle (shifting layers brings like charges together, causing repulsion).
 
@@ -335,7 +335,7 @@ $$
 
 ### 4.4 Reacting Masses
 
-Using the mole ratio from a balanced equation to calculate masses of reactants or products.
+Using the mole [ratio](/glossary/) from a balanced equation to calculate masses of reactants or products.
 
 **Example.** What mass of magnesium oxide is formed when 12 g of magnesium reacts with oxygen?
 
@@ -357,7 +357,7 @@ $$
 \text{Concentration (mol/dm}^3\text{)} = \frac{\text{moles}}{\text{volume (dm}^3\text{)}}
 $$
 
-**Titration calculations:** Use the balanced equation mole ratio and the concentration and volume of
+**Titration calculations:** Use the balanced equation mole ratio and the concentration and [volume](/glossary/) of
 the known solution to find the concentration or volume of the unknown.
 
 ### 4.6 Yield and Atom Economy
@@ -444,7 +444,7 @@ Alkenes are **unsaturated**, they contain at least one carbon-carbon double bond
 - Functional group: $-$ COOH (carboxyl group).
 - Weak acids, partially ionise in solution.
 - Ethanoic acid ($\text{CH}_3\text{COOH}$) is found in vinegar.
-- React with alcohols to form **esters** (condensation reaction).
+- React with alcohols to form **esters** ([condensation](/glossary/) reaction).
 
 ### 5.6 Polymers
 
@@ -487,9 +487,9 @@ landfill, incineration (produces $\text{CO}_2$), or recycling.
 
 ### 6.1 Pure Substances and Mixtures
 
-- A **pure substance** has a fixed melting and boiling point. A **mixture** melts and boils over a
+- A **pure substance** has a fixed melting and boiling point. A **[mixture](/glossary/)** melts and boils over a
   range of temperatures.
-- Paper chromatography separates substances in a mixture based on their different solubilities in a
+- [Paper](/glossary/) chromatography separates substances in a mixture based on their different solubilities in a
   solvent.
 
 ### 6.2 Chromatography
@@ -574,10 +574,10 @@ traditional chemical tests.
 
 | Factor               | Effect         | Reason                                                                                     |
 | -------------------- | -------------- | ------------------------------------------------------------------------------------------ |
-| **Temperature**      | Increases rate | Particles have more kinetic energy; more frequent and more energetic successful collisions |
+| **Temperature**      | Increases rate | Particles have more [kinetic energy](/glossary/); more frequent and more energetic successful collisions |
 | **Concentration**    | Increases rate | More particles per unit volume; more frequent collisions                                   |
 | **Pressure** (gases) | Increases rate | Same as increasing concentration                                                           |
-| **Surface area**     | Increases rate | More particles exposed; more frequent collisions                                           |
+| **Surface [area](/glossary/)**     | Increases rate | More particles exposed; more frequent collisions                                           |
 | **Catalyst**         | Increases rate | Provides an alternative pathway with lower activation energy; not used up                  |
 
 </div>
@@ -590,7 +590,7 @@ collisions have:
 1. **Sufficient energy** (at least the activation energy $E_a$).
 2. The **correct orientation**.
 
-Increasing the frequency of successful collisions increases the rate of reaction.
+Increasing the [frequency](/glossary/) of successful collisions increases the rate of reaction.
 
 **Activation energy ($E_a$):** The minimum energy that colliding particles must have for a reaction
 to occur. A catalyst lowers the activation energy without being consumed.

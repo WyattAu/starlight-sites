@@ -48,7 +48,7 @@ go test -short ./...   # skip long-running tests
 
 ### Subtests
 
-`t.Run` creates named subtests within a test function. Each subtest gets its own `t` and can be run
+`t.Run` creates named subtests within a test [function](/glossary/). Each subtest gets its own `t` and can be run
 independently with `-run`:
 
 ```go
@@ -86,7 +86,7 @@ func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/softw
 
 ### Table-Driven Tests
 
-The idiomatic Go testing pattern. Define a slice of test cases and iterate:
+The idiomatic Go testing pattern. Define a [slice](/glossary/) of test cases and iterate:
 
 ```go
 func TestIsPalindrome(t *testing.T) {
@@ -121,7 +121,7 @@ func TestIsPalindrome(t *testing.T) {
 - `t.Error` / `t.Errorf`: logs the failure and continues running the test.
 - `t.Fatal` / `t.Fatalf`: logs the failure and **stops** the current test immediately.
 
-Use `Fatal` when subsequent code would panic (e.g., a nil pointer). Use `Error` to collect all
+Use `Fatal` when subsequent code would panic (e.g., a nil [pointer](/glossary/)). Use `Error` to collect all
 failures in a single run.
 
 ### Custom Error Types
@@ -167,7 +167,7 @@ type Repository interface {
 
 ### Manual Mocks
 
-The simplest approach, implement the interface inline:
+The simplest approach, implement the [interface](/glossary/) inline:
 
 ```go
 type MockStore struct {
@@ -206,7 +206,7 @@ mockRepo.AssertExpectations(t)
 
 ## Benchmarking
 
-Benchmark functions have the signature `func BenchmarkXxx(b *testing.B)`:
+[Benchmark](/glossary/) functions have the signature `func BenchmarkXxx(b *testing.B)`:
 
 ```go
 func BenchmarkAdd(b *testing.B) {
@@ -279,7 +279,7 @@ go test -fuzz=FuzzReverse -fuzztime=30s
 ```
 
 When a crash is found, the failing input is saved to `testdata/fuzz/FuzzReverse/` and will be
-replayed on subsequent test runs. The corpus grows over time, providing better coverage.
+replayed on subsequent test runs. The corpus grows over time, providing better [coverage](/glossary/).
 
 Supported fuzz types: `string`, `[]byte`, `int`, `int8`, `int16`, `int32`, `int64`, `uint`,
 `float32`, `float64`, `bool`.
@@ -374,7 +374,7 @@ fi
 5. **Low coverage on error paths.** Test both happy path and error paths. Use
    `go test -coverprofile` to identify uncovered code.
 
-6. **Modifying global state in tests.** Tests that modify package-level variables can interfere with
+6. **Modifying global state in tests.** Tests that modify [package](/glossary/)-level variables can interfere with
    each other. Use `t.Parallel()` where possible and isolate state per test.
 
 7. **Over-mocking.** Over-reliance on mocks produces tests that pass but code that fails in
@@ -390,7 +390,7 @@ fi
 - Interface-based design enables manual mocks, `go.uber.org/mock`, and `testify/mock`.
 - `go test -bench=.` with `-benchmem` reveals allocation hotspots.
 - Built-in fuzzing (`go test -fuzz`) finds edge cases with coverage-guided input generation.
-- `httptest` enables handler tests without starting a real server.
+- `httptest` enables [handler](/glossary/) tests without starting a real server.
 - `go test -coverprofile` generates profiles for HTML reports and CI enforcement.
 
 ## Worked Examples

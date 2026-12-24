@@ -19,7 +19,7 @@ description: "Decidability: comprehensive educational content notes with precise
 
 ## Intuition
 
-Decidability asks: **can an algorithm give a definitive yes/no answer for every input?** Some problems are fundamentally undecidable, no amount of cleverness or computing power can solve them for all cases. The halting problem is the canonical example: you cannot write a program that determines whether an arbitrary program will halt or loop forever.
+Decidability asks: **can an [algorithm](/glossary/) give a definitive yes/no answer for every input?** Some problems are fundamentally undecidable, no amount of cleverness or computing power can solve them for all cases. The [halting problem](/glossary/) is the canonical example: you cannot write a program that determines whether an arbitrary program will halt or loop forever.
 
 **Why the halting problem is undecidable:** The proof is by diagonalisation, if such a program H existed, we could construct a program D that does the opposite of what H predicts, creating a paradox. This is similar to the liar's paradox ("this statement is false") but made rigorous through computation.
 
@@ -234,8 +234,8 @@ First.
 
 ### 5.6 Oracle Machines and the Arithmetical Hierarchy
 
-An **oracle machine** $M^O$ is a Turing machine with access to an **oracle** $O$ for a language
-$O \subseteq \Sigma^*$. In addition to its ordinary transitions, $M^O$ may enter a special "query state," write a string $q$ on a query tape, and enter an "answer state" where the tape Contains `1`
+An **oracle machine** $M^O$ is a [Turing machine](/glossary/) with access to an **oracle** $O$ for a language
+$O \subseteq \Sigma^*$. In addition to its ordinary transitions, $M^O$ may enter a special "[query](/glossary/) state," write a string $q$ on a query tape, and enter an "answer state" where the tape Contains `1`
 if $q \in O$ and `0` if $q \notin O$. The oracle answers in one step.
 
 **Definition.** $A^O = \{w : M^O \mathrm{ accepts}  w\}$ for a fixed oracle TM $M$ and oracle $O$.
@@ -271,8 +271,8 @@ about $B$.
 
 ## Cross-References
 
-- **[Turing Machines](/6-theory-of-computation/turing-machines/):** Turing machine formalism and computability.
-- **[Theory of Computation Flashcards](/6-theory-of-computation/flashcards-theory-of-computation/):** Interactive flashcards covering complexity classes.
+- **[Turing Machines](/6-theory-of-computation/turing-machines/):** Turing machine formalism and [computability](/glossary/).
+- **[Theory of Computation Flashcards](/6-theory-of-computation/flashcards-theory-of-computation/):** Interactive flashcards covering [complexity](/glossary/) classes.
 - **Algorithms:** Algorithm design and complexity theory.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
@@ -286,7 +286,7 @@ about $B$.
 
 3. **Confusing recognisability with decidability for co-RE languages.** A language $L$ is decidable iff both $L$ and its complement $\overline{L}$ are recognisable. The halting problem is recognisable but its complement is not, so it is not decidable. Knowing only that $L$ is recognisable tells you nothing about $\overline{L}$.
 
-4. **Using Rice's theorem incorrectly.** Rice's theorem applies to non-trivial properties of the _language_ recognised by a TM, not properties of the TM itself. "Does this TM have 5 states?" is not a property of the language and is therefore decidable. "Does this TM accept a regular language?" is a property of the language and is undecidable by Rice's theorem.
+4. **Using Rice's theorem incorrectly.** Rice's theorem applies to non-trivial properties of the _language_ recognised by a TM, not properties of the TM itself. "Does this TM have 5 states?" is not a property of the language and is therefore decidable. "Does this TM accept a [regular language](/glossary/)?" is a property of the language and is undecidable by Rice's theorem.
 
 5. **Assuming oracles resolve undecidability.** An oracle for the halting problem lets a TM decide the halting problem, but it cannot decide the halting problem _relative to itself_ (the Turing jump). Oracles create a strict hierarchy, each level of oracle makes some problems decidable but introduces new undecidable problems at a higher level.
 

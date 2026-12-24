@@ -21,13 +21,13 @@ categories:
 
 ## Intuition
 
-Gitea on TrueNAS provides a self-hosted Git solution that gives you full control over your code repositories without relying on third-party services. TrueNAS handles persistent storage and networking, while Gitea provides the Git hosting interface. WireGuard VPN secures remote access, and the backup strategy ensures data survives hardware failures. Understanding the separation between the storage layer (TrueNAS datasets) and the application layer (Gitea container) is key to maintaining a reliable self-hosted Git infrastructure.
+Gitea on TrueNAS provides a self-hosted Git solution that gives you full control over your code repositories without relying on third-party services. TrueNAS handles persistent storage and networking, while Gitea provides the Git hosting interface. WireGuard VPN secures [remote](/glossary/) access, and the backup strategy ensures data survives hardware failures. Understanding the separation between the storage layer (TrueNAS datasets) and the application layer (Gitea [container](/glossary/)) is key to maintaining a reliable self-hosted Git infrastructure.
 
 ## Procedure
 
 1. Since there is built in support for Gitea with TrueCharts, install Gitea using `Discover Apps`.
    Assign a dedicated dataset (eg, `mnt/pool/gitea`) for persistent storage.
-2. Set the service type to `ClusterIP` using Ingress for external access, and exposing HTTPS ports
+2. Set the [service](/glossary/) type to `ClusterIP` using [Ingress](/glossary/) for external access, and exposing HTTPS ports
 
 ## Setup Networking
 
@@ -37,10 +37,10 @@ WireGuard is recommended.
 
 ## Common Pitfalls
 
-1. Confusing `git reset` and `git revert`. Reset moves the branch pointer; revert creates a new
-   commit that undoes changes.
+1. Confusing `git reset` and `git revert`. Reset moves the [branch](/glossary/) pointer; revert creates a new
+   [commit](/glossary/) that undoes changes.
 
-2. Forgetting to pull before pushing when working collaboratively, leading to merge conflicts.
+2. Forgetting to [pull](/glossary/) before pushing when working collaboratively, leading to [merge](/glossary/) conflicts.
 
 3. Confusing authentication (who you are) with authorisation (what you can do) in security contexts.
 
@@ -72,7 +72,7 @@ WireGuard is recommended.
 
 1. Create an admin account on first login.
 2. Configure `app.ini` for email notifications: set SMTP host, port, user, and password.
-3. Create your first repository and push using SSH:
+3. Create your first repository and [push](/glossary/) using SSH:
 
    ```bash
    git remote add origin git@git.example.com:user/repo.git
@@ -154,4 +154,4 @@ incorrect redirect URLs, verify these headers are passed through correctly.
 
 - [Remote Operations](/git/04-remotes-and-workflows/remote-operations/) covers the standard Git remote commands used to interact with a self-hosted Gitea instance.
 - [Workflows](/git/04-remotes-and-workflows/workflows/) defines team collaboration patterns that a Gitea server enables for self-hosted teams.
-- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) describes the code review process that Gitea supports natively.
+- [Pull Requests](/git/04-remotes-and-workflows/pull-requests/) describes the [code review](/glossary/) process that Gitea supports natively.

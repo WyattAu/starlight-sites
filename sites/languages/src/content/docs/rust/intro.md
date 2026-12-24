@@ -17,13 +17,13 @@ description: "Rust Introduction to Rust notes covering key definitions, core con
 
 ## Intuition
 
-Rust combines C-level performance with memory safety guaranteed at compile time. The ownership system is like a library book checkout: only one person holds the book at a time, and it must be returned before anyone else can use it. Borrowing lets you read without taking possession. The compiler enforces these rules, catching bugs that would cause crashes or security vulnerabilities in other languages. Zero-cost abstractions mean high-level code compiles to efficient machine code, so safety does not come at a performance penalty.
+Rust combines C-level performance with memory safety guaranteed at compile time. The [ownership](/glossary/) system is like a library book checkout: only one person holds the book at a time, and it must be returned before anyone else can use it. [Borrowing](/glossary/) lets you read without taking possession. The compiler enforces these rules, catching bugs that would cause crashes or security vulnerabilities in other languages. Zero-cost abstractions mean high-level code compiles to efficient machine code, so safety does not come at a performance penalty.
 
 ## Why Rust
 
 Rust solves a problem that has plagued systems programming for decades: how to write fast,
 Memory-safe code without a garbage collector. C and C++ give you control and speed but let you shoot
-Yourself in the foot with use-after-free, buffer overflows, and data races. Java, Go, and C# give
+Yourself in the foot with use-after-free, buffer overflows, and [data races](/glossary/). Java, Go, and C# give
 you safety but impose GC pauses and runtime overhead. Rust occupies the intersection: compile-time
 Memory safety verification with zero runtime cost.
 
@@ -37,12 +37,12 @@ every large technology company that writes systems software.
 Three pillars define Rust:
 
 1. **Memory safety without a garbage collector.** Ownership and borrowing are checked at compile
-   time. There is no runtime GC, no reference counting overhead (unless you opt into it with
+   time. There is no runtime GC, no [reference counting](/glossary/) overhead (unless you opt into it with
    `Rc`/`Arc`), and no stop-the-world pauses. The borrow checker enforces that every reference is
    valid for its entire lifetime, eliminating use-after-free, double-free, and dangling pointer bugs
    at compile time.
 
-2. **Zero-cost abstractions.** High-level constructs (iterators, pattern matching, trait-based
+2. **Zero-cost abstractions.** High-level constructs (iterators, [pattern matching](/glossary/), trait-based
    dispatch) compile down to the same machine code you would write by hand in C. There is no vtable
    indirection unless you explicitly use dynamic dispatch via `dyn Trait`. Monomorphization means
    generic code is instantiated for each concrete type, giving you the performance of hand-written
@@ -55,7 +55,7 @@ Three pillars define Rust:
 
 ## Compilation Model
 
-Rust compiles to native machine code via LLVM. There is no VM, no interpreter, no JIT.
+Rust compiles to native machine code via [LLVM](/glossary/). There is no VM, no interpreter, no JIT.
 
 ```
 Source (.rs) → rustc → LLVM IR → LLVM → Native binary
@@ -64,7 +64,7 @@ Source (.rs) → rustc → LLVM IR → LLVM → Native binary
 The `rustc` compiler performs:
 
 - **Lexing and parsing** → AST
-- **HIR lowering** → High-level IR for macro expansion and early analysis
+- **HIR lowering** → High-level IR for [macro](/glossary/) expansion and early analysis
 - **MIR lowering** → Mid-level IR for borrow checking, drop elaboration, and optimizations
 - **LLVM IR generation** → Passed to LLVM for backend optimizations and code generation
 
@@ -86,8 +86,8 @@ Rust uses a unified toolchain managed by `rustup`:
 | --------------- | ---------------------------------------------------------- |
 | `rustup`        | Toolchain installer and version manager                    |
 | `rustc`         | The compiler                                               |
-| `cargo`         | Build system, package manager, test runner, doc generator  |
-| `rustfmt`       | Code formatter                                             |
+| `cargo`         | [Build system](/glossary/), [package manager](/glossary/), test runner, doc generator  |
+| `rustfmt`       | Code [formatter](/glossary/)                                             |
 | `clippy`        | Lint checker (catches common mistakes beyond the compiler) |
 | `rust-analyzer` | LSP implementation for IDE support                         |
 
@@ -167,7 +167,7 @@ Key changes in Rust 2024:
 
 ## Related Topics
 
-- [Resource Management in C++](https://programming.wyattau.com/resource-management/), C++ ownership and RAII compared to Rust's borrow checker.
+- [Resource Management in C++](https://programming.wyattau.com/resource-management/), C++ ownership and [RAII](/glossary/) compared to Rust's borrow checker.
 - [C++ Basics](https://programming.wyattau.com/1_enviroment_and_toolchain/1_cpp_basics/), Fundamentals of C++ for readers transitioning from systems programming.
 
 ## See Also

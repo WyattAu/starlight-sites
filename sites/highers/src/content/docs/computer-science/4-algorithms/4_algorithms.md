@@ -26,7 +26,7 @@ categories:
 
 ### Big O Notation
 
-Big O notation describes the upper bound of an algorithm"s time or space complexity as the input
+Big O notation describes the upper bound of an [algorithm](/glossary/)"s time or space complexity as the input
 Size grows.
 
 <div class="table-wrap">
@@ -77,7 +77,7 @@ Size grows.
 Repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the
 wrong order.
 
-**Pseudocode:**
+**[Pseudocode](/glossary/):**
 
 ```
 PROCEDURE bubble_sort(array)
@@ -313,7 +313,7 @@ and a reference to the next node.
 
 **Advantages over arrays:** Dynamic size, efficient insertion and deletion.
 
-**Disadvantages:** No random access, extra memory for pointers.
+**Disadvantages:** No random access, [extra](/glossary/) memory for pointers.
 
 **Python implementation:**
 
@@ -798,6 +798,6 @@ programming, and requires both theoretical knowledge and hands-on practice.
 ## Cross-References
 
 - **[Site Home](/):** Main landing page for Higher notes.
-- **[Biology](/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.

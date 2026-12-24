@@ -19,11 +19,11 @@ description: "The of a deterministic TM on input is the number of steps takes be
 
 ## Intuition
 
-Complexity theory classifies problems by **how much time or space they require** to solve. The key insight is that even among decidable problems, some are tractable (solvable efficiently, class P) and some are intractable (no known efficient solution, class NP). The boundary between these classes is the deepest open question in computer science.
+[Complexity](/glossary/) theory classifies problems by **how much time or space they require** to solve. The key insight is that even among decidable problems, some are tractable (solvable efficiently, [class](/glossary/) P) and some are intractable (no known efficient solution, class NP). The boundary between these classes is the deepest open question in computer science.
 
 **P vs NP intuition:** P contains problems solvable in polynomial time (e.g., sorting, shortest paths). NP contains problems whose solutions can be *verified* in polynomial time (e.g., SAT, travelling salesman). The question is whether being able to verify quickly implies being able to solve quickly. Almost everyone believes P ≠ NP, but no one has proven it.
 
-**NP-completeness intuition:** NP-complete problems are the hardest problems in NP. If any NP-complete problem has a polynomial-time algorithm, then P = NP (and every problem in NP becomes efficiently solvable). The Cook-Levin theorem proved SAT is NP-complete by directly encoding a TM's computation as a Boolean formula. Other NP-complete problems are proved by reducing from known NP-complete problems.
+**NP-completeness intuition:** [NP-complete](/glossary/) problems are the hardest problems in NP. If any NP-complete problem has a polynomial-time [algorithm](/glossary/), then P = NP (and every problem in NP becomes efficiently solvable). The Cook-Levin theorem proved SAT is NP-complete by directly encoding a TM's computation as a Boolean formula. Other NP-complete problems are proved by reducing from known NP-complete problems.
 
 ### 6.1 Time Complexity
 
@@ -221,7 +221,7 @@ $\leq k$?
 $G$:
 
 1. For each variable $x_i$ Create a **variable gadget**: two vertices $x_i$ and $\bar{x}_i$ connected
-   by an edge. Selecting $x_i$ into the cover corresponds to setting $x_i$ to true (removing
+   by an [edge](/glossary/). Selecting $x_i$ into the cover corresponds to setting $x_i$ to true (removing
    $\bar{x}_i$ from consideration).
 2. For each clause $C_j = (l_a \lor l_b \lor l_c)$ Create a **clause gadget**: a triangle of three
    vertices connected to the corresponding literal vertices in the variable gadgets.
@@ -460,7 +460,7 @@ $$
 - $\mathrm{P} \subseteq \mathrm{NP} \subseteq \mathrm{PSPACE} \subseteq \mathrm{EXPTIME}$.
 - $\mathrm{P} \neq \mathrm{EXPTIME}$ (time hierarchy theorem).
 - EXPTIME-complete problems: Generalised chess, Go (on sufficiently large boards), determining the
-  winner of a two-player game with exponential game tree.
+  winner of a two-player game with exponential game [tree](/glossary/).
 
 **Hierarchy summary:**
 
@@ -504,7 +504,7 @@ $\mathrm{NP}$ remains open.
 "Nondeterministic Polynomial Time," not "Not Polynomial time." Every problem in NP is verifiable in
 polynomial time; whether all Such problems are solvable in polynomial time is the P vs. NP question.
 A common error is confusing "NP-hard" with "NP-complete": NP-hard means at least as hard as all NP
-problems, but the problem Itself might not be in NP (e.g., the halting problem is NP-hard but
+problems, but the problem Itself might not be in NP (e.g., the [halting problem](/glossary/) is NP-hard but
 undecidable).
 :::
 
@@ -617,7 +617,7 @@ every error contaminates a constant fraction of the proof, so any inconsistent a
 corrupts enough positions that a constant-sample check catches it. Building such encodings is
 the entire difficulty of the theorem.
 
-**The engine: gap amplification.** Start from a constraint-satisfaction view of NP: SAT
+**The engine: gap amplification.** Start from a constraint-satisfaction [view](/glossary/) of NP: SAT
 compiles to a system of constant-size constraints where a satisfying assignment satisfies all
 of them. The PCP construction repeatedly applies a transformation that:
 
@@ -659,7 +659,7 @@ ratio equals random assignment" stopped being an embarrassment and became a theo
 fingerprint.
 
 **Connection to interactive proofs.** The PCP theorem is the compiled form of the
-**IP = PSPACE** result: an interactive proof protocol between a verifier and a (possibly
+**IP = PSPACE** result: an interactive proof [protocol](/glossary/) between a verifier and a (possibly
 untrusted) prover can be converted, by committing the prover to answers via Merkle-tree-style
 cryptographic hashing, into a non-interactive oracle proof inspectable in constant queries.
 This lineage – interactive proofs → probabilistically checkable proofs → delegation of
@@ -680,7 +680,7 @@ modern verifiable computation possible.
 
 ## Cross-References
 
-- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Complexity classes are defined in terms of Turing machine resources, connecting computational models to complexity.
+- [Turing Machines](/6-theory-of-computation/turing-machines/) -- Complexity classes are defined in terms of [Turing machine](/glossary/) resources, connecting computational models to complexity.
 - [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Complexity theory classifies the computational difficulty of problems that algorithms attempt to solve.
 - [Regular Languages](/6-theory-of-computation/regular-languages/) -- The Chomsky hierarchy places regular languages at the simplest level of the complexity hierarchy.
 

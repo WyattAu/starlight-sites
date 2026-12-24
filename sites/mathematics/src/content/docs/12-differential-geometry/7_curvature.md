@@ -77,7 +77,7 @@ constant, and $T_{\mu\nu}$ is the stress-energy tensor.
 
 ### 7.5 The Second Bianchi Identity and the Einstein Tensor
 
-**Theorem 7.1 (Second Bianchi Identity).** The covariant derivative of the Riemann tensor satisfies:
+**Theorem 7.1 (Second Bianchi Identity).** The covariant [derivative](/glossary/) of the Riemann tensor satisfies:
 
 $$
 \nabla_{[i} R_{jk]lm} = 0
@@ -90,7 +90,7 @@ $$
 $$
 
 This implies that the **Einstein tensor** $G_{\mu\nu} = R_{\mu\nu} - \frac{1}{2}R g_{\mu\nu}$ is
-divergence-free: $\nabla^\mu G_{\mu\nu} = 0$, which is consistent with the conservation of
+[divergence](/glossary/)-free: $\nabla^\mu G_{\mu\nu} = 0$, which is consistent with the conservation of
 energy-momentum.
 
 ### 7.6 The Weyl Tensor
@@ -167,7 +167,7 @@ of principal curvatures: $K = \kappa_1 \kappa_2$.
 
 The **holonomy group** of a connection measures how parallel transport around closed loops changes
 vectors. The Riemann curvature tensor is the infinitesimal holonomy: for an infinitesimal
-parallelogram spanned by $X, Y$, parallel transport around the loop rotates a vector $Z$ by
+parallelogram spanned by $X, Y$, parallel transport around the loop rotates a [vector](/glossary/) $Z$ by
 $R(X, Y)Z$.
 
 **Example.** On $S^2$, parallel transport around a spherical triangle rotates a vector by an angle
@@ -182,7 +182,7 @@ $$
 $$
 
 where $\chi(M)$ is the Euler characteristic. This deep result links local curvature to global
-topology.
+[topology](/glossary/).
 
 ### 7.13 Additional Practice Problems
 

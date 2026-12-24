@@ -71,7 +71,7 @@ $$
 
 <div class="table-wrap">
 
-| Hybridization | $s$ Character | C–C Bond Length (pm) | C–C Bond Energy (kJ/mol) |
+| Hybridization | $s$ Character | C–C Bond Length (pm) | C–C [Bond Energy](/glossary/) (kJ/mol) |
 | ------------- | ------------- | -------------------- | ------------------------ |
 | sp$^3$        | 25%           | 154                  | 347                      |
 | sp$^2$        | 33.3%         | 133                  | 614                      |
@@ -83,7 +83,7 @@ $$
 
 ### 2.1 Electron Pair Repulsion
 
-**Theorem 1 (VSEPR Theory):** Electron pairs around a central atom arrange to minimize repulsion:
+**Theorem 1 (VSEPR [Theory](/glossary/)):** Electron pairs around a central [atom](/glossary/) arrange to minimize repulsion:
 lone pair–lone pair > lone pair–bond pair > bond pair–bond pair.
 
 ### 2.2 Common Geometries
@@ -230,7 +230,7 @@ electron count but not $4n$).
 
 ### 6.1 Chirality
 
-**Definition 9 (Chirality):** A molecule is chiral if it is not superimposable on its mirror image.
+**Definition 9 ([Chirality](/glossary/)):** A molecule is chiral if it is not superimposable on its mirror image.
 A chiral center (stereocenter) is a carbon atom bonded to four different substituents.
 
 **Theorem 4 (Chirality):** A molecule with a single stereocenter exists as a pair of enantiomers
@@ -266,7 +266,7 @@ $$
 [\alpha] = \frac{\alpha_{\text{obs}}}{c \cdot l}
 $$
 
-where $\alpha_{\text{obs}}$ is the observed rotation (degrees), $c$ is concentration (g/mL), and $l$
+where $\alpha_{\text{obs}}$ is the observed rotation (degrees), $c$ is [concentration](/glossary/) (g/mL), and $l$
 is path length (dm).
 
 An enantiomeric mixture:
@@ -281,7 +281,7 @@ physical and chemical properties.
 - **Meso compounds:** Molecules with stereocenters that are achiral overall due to an internal plane
   of symmetry.
 
-**Example 2:** Tartaric acid has three stereoisomers: $(R,R)$, $(S,S)$ (enantiomers), and meso
+**Example 2:** Tartaric [acid](/glossary/) has three stereoisomers: $(R,R)$, $(S,S)$ (enantiomers), and meso
 (internally compensated, $[R,S]$ with a symmetry plane).
 
 $\blacksquare$
@@ -293,7 +293,7 @@ $\blacksquare$
 - Horizontal bonds projecting toward the viewer.
 - Vertical bonds projecting away from the viewer.
 
-To interchange two substituents: swap any two groups → invert stereochemistry.
+To interchange two substituents: swap any two groups → invert [stereochemistry](/glossary/).
 
 ## 7. Conformational Analysis
 
@@ -446,7 +446,7 @@ important for polar substituents near a reaction center.
 ### Example 1: Determining Molecular Geometry
 
 **Problem:** Predict the geometry and bond angle around the central carbon in CH3NO2 (nitromethane).
-**Solution:** The central carbon is sp3 hybridised (tetrahedral geometry for the C-H bonds,
+**[Solution](/glossary/):** The central carbon is sp3 hybridised (tetrahedral geometry for the C-H bonds,
 approximately 109.5 degrees). The nitrogen is sp2 hybridised with a formal positive charge. The two
 N-O bonds are equivalent due to resonance. The C-N bond length is shorter than a typical C-N single
 bond due to partial double bond character from resonance delocalisation.

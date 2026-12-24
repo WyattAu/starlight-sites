@@ -71,7 +71,7 @@ When the interpreter encounters an `import` statement, it performs the following
    responsible for creating the module object, executing the module's code, and setting the module's
    attributes.
 
-4. **Execute the module code.** The module's `.py` file is compiled to bytecode and executed in a
+4. **Execute the module code.** The module's `.py` file is compiled to [bytecode](/glossary/) and executed in a
    new namespace. The resulting namespace becomes the module's `__dict__`. All top-level
    assignments, function definitions, and class definitions in the module execute during this step.
 
@@ -836,7 +836,7 @@ Key behaviors:
 
 4. `reload()` is not recursive. It does not reload submodules.
 
-`reload()` is primarily useful during interactive development (in the REPL or Jupyter notebooks)
+`reload()` is primarily useful during interactive development (in the [REPL](/glossary/) or Jupyter notebooks)
 Where you want to pick up code changes without restarting the interpreter. It is not suitable for
 Production use because it is inherently racy (what if another thread is calling a function that gets
 Replaced mid-execution?) and because it cannot safely reload C extension modules.

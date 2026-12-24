@@ -22,11 +22,11 @@ sources:
 }
 </script>
 
-**History.** Louis Poinsot's 1834 geometric construction replaced Euler's algebraic treatment of free rotation with a rolling cone picture: the inertia ellipsoid rolls without slipping on a fixed plane, and the tumbling of the intermediate-axis rotation becomes visible as geometry. The gyrocompass, which finds true north from the Earth's rotation without a magnetic needle, was developed by Hermann Anschutz-Kaempfe around 1908 while attempting to navigate submarines under the polar ice, and was aboard nearly every large vessel by the 1940s.
+**History.** Louis Poinsot's 1834 geometric construction replaced Euler's algebraic treatment of free rotation with a rolling cone picture: the [inertia](/glossary/) ellipsoid rolls without slipping on a fixed plane, and the tumbling of the intermediate-axis rotation becomes visible as geometry. The gyrocompass, which finds true north from the Earth's rotation without a magnetic needle, was developed by Hermann Anschutz-Kaempfe around 1908 while attempting to navigate submarines under the polar ice, and was aboard nearly every large vessel by the 1940s.
 
 ### 9.1 Euler's Equations in the Body Frame
 
-For a rigid body rotating freely (no external torques), the angular momentum in the body frame
+For a rigid body rotating freely (no external torques), the [angular momentum](/glossary/) in the body frame
 satisfies:
 
 $$
@@ -42,10 +42,10 @@ I_3\dot{\omega}_3 - (I_1 - I_2)\omega_1\omega_2 = 0
 $$
 
 Where $I_1, I_2, I_3$ are the principal moments of inertia and $\omega_1, \omega_2, \omega_3$ are
-the angular velocity components in the body frame.
+the angular [velocity](/glossary/) components in the body frame.
 
-**First integral:** The kinetic energy
-$T = \frac{1}{2}(I_1\omega_1^2 + I_2\omega_2^2 + I_3\omega_3^2)$ and the angular momentum magnitude
+**First integral:** The [kinetic energy](/glossary/)
+$T = \frac{1}{2}(I_1\omega_1^2 + I_2\omega_2^2 + I_3\omega_3^2)$ and the angular [momentum](/glossary/) magnitude
 $L^2 = I_1^2\omega_1^2 + I_2^2\omega_2^2 + I_3^2\omega_3^2$ are both conserved.
 
 **Geometric interpretation.** The trajectory on the angular velocity ellipsoid
@@ -86,7 +86,7 @@ $\omega_1$ grows exponentially. The motion is unstable. $\blacksquare$
 2. **Satellite attitude:** Gravity-gradient stabilisation exploits the fact that rotation about
    the axis of minimum moment of inertia is stable in a gravitational field.
 
-**Ponder (attempt the rate).** A top spinning at rate omega3 about its symmetry axis precesses about the vertical at rate Omega. Attempt to derive Omega from the torque and the angular momentum geometry before reading the formula, for a top of mass m with centre of mass at distance l from the pivot.
+**Ponder (attempt the rate).** A top spinning at rate omega3 about its symmetry axis precesses about the vertical at rate Omega. Attempt to derive Omega from the [torque](/glossary/) and the angular momentum geometry before reading the formula, for a top of mass m with centre of mass at distance l from the pivot.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -163,7 +163,7 @@ $\mathbf{L}$ requires a torque proportional to $\omega_3$.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Each free bar in the plane has 3 degrees of freedom (position plus angle): 6 total. The hinge pins the two bars' shared end together: 2 constraints (the two coordinates coincide). The hinged pair has 4 degrees of freedom, and the hinge forces do no work on rotations about the pin, which is why the Lagrangian method handles hinged systems cleanly while Newtonian bookkeeping drowns in reaction forces.
+Each free bar in the plane has 3 degrees of freedom (position plus angle): 6 total. The hinge pins the two bars' shared end together: 2 constraints (the two coordinates coincide). The hinged pair has 4 degrees of freedom, and the hinge forces do no [work](/glossary/) on rotations about the pin, which is why the Lagrangian method handles hinged systems cleanly while Newtonian bookkeeping drowns in reaction forces.
 
 </div>
 </details>

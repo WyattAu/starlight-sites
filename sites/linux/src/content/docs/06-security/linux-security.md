@@ -17,7 +17,7 @@ description: "Linux security is fundamentally built on the user and group model.
 
 ## User and Group Model
 
-Linux security is fundamentally built on the user and group model. Every process runs under a
+Linux security is fundamentally built on the user and [group](/glossary/) model. Every [process](/glossary/) runs under a
 Specific UID (user ID) and GID (group ID), and every file and resource is owned by a UID/GID with
 Associated permissions.
 
@@ -27,7 +27,7 @@ Associated permissions.
 
 | File              | Purpose                                                         |
 | ----------------- | --------------------------------------------------------------- |
-| `/etc/passwd`     | User accounts (UID, home dir, shell, password in shadow)       |
+| `/etc/passwd`     | User accounts (UID, home dir, [shell](/glossary/), password in shadow)       |
 | `/etc/shadow`     | Password hashes and aging (readable by root only)               |
 | `/etc/group`      | Group definitions (GID, members)                                |
 | `/etc/gshadow`    | Group password hashes (readable by root only)                   |
@@ -82,7 +82,7 @@ Administration.
 | UID   | Name         | Description                                      |
 | ----- | ------------ | ------------------------------------------------ |
 | 0     | root         | Superuser, unrestricted access to all resources |
-| 1     | daemon       | System daemons                                   |
+| 1     | [daemon](/glossary/)       | System daemons                                   |
 | 65534 | nobody       | Unprivileged user (used for NFS, some services)  |
 | -1    | (4294967295) | `nobody` on some systems, overflow of 32-bit UID |
 
@@ -90,7 +90,7 @@ Administration.
 
 ### NSS, Name Service Switch
 
-The Name Service Switch (`/etc/nsswitch.conf`) determines the order of lookup for user/group/host
+The Name [Service](/glossary/) Switch (`/etc/nsswitch.conf`) determines the order of lookup for user/group/host
 Information:
 
 ```text
@@ -173,7 +173,7 @@ session required    pam_unix.so
 
 | Module                        | Purpose                                                 |
 | ----------------------------- | ------------------------------------------------------- |
-| `pam_unix.so`                 | Standard UNIX authentication (/etc/passwd, /etc/shadow) |
+| `pam_unix.so`                 | Standard UNIX authentication ([/etc](/glossary/)/passwd, [/etc/shadow](/glossary/)) |
 | `pam_pwquality.so`            | Password strength checking (replaces `pam_cracklib`)    |
 | `pam_faillock.so`             | Account locking after failed login attempts             |
 | `pam_limits.so`               | Apply resource limits from `/etc/security/limits.conf`  |
@@ -229,7 +229,7 @@ Granting a process full root access, you can grant only the specific capabilitie
 | Capability             | Description                                            |
 | ---------------------- | ------------------------------------------------------ |
 | `CAP_NET_BIND_SERVICE` | Bind to privileged ports (&lt; 1024)                   |
-| `CAP_NET_RAW`          | Use raw and packet sockets (ping, capture)             |
+| `CAP_NET_RAW`          | Use raw and packet sockets ([ping](/glossary/), capture)             |
 | `CAP_SYS_ADMIN`        | Broad administrative capability (avoid, too powerful) |
 | `CAP_SYS_PTRACE`       | Trace processes (ptrace, strace)                       |
 | `CAP_SYS_CHROOT`       | Use `chroot(2)`                                        |
@@ -237,7 +237,7 @@ Granting a process full root access, you can grant only the specific capabilitie
 | `CAP_SETGID`           | Change group ID                                        |
 | `CAP_DAC_OVERRIDE`     | Bypass file read/write/execute permission checks       |
 | `CAP_DAC_READ_SEARCH`  | Bypass file read permission and directory read/search  |
-| `CAP_KILL`             | Send signals to processes not owned by the caller      |
+| `CAP_KILL`             | Send [signals](/glossary/) to processes not owned by the caller      |
 | `CAP_CHOWN`            | Change file ownership                                  |
 | `CAP_FOWNER`           | Override permission checks on files you own            |
 | `CAP_FSETID`           | Set setuid/setgid bits                                 |
@@ -287,8 +287,8 @@ whenever possible.
 
 ## SELinux
 
-SELinux (Security-Enhanced Linux) is a mandatory access control (MAC) framework integrated into the
-Linux kernel. Unlike DAC (Discretionary Access Control, i.e., standard Unix permissions), MAC
+[SELinux (Security-Enhanced Linux)](/glossary/) is a mandatory access control (MAC) framework integrated into the
+Linux [kernel](/glossary/). Unlike DAC (Discretionary Access Control, i.e., standard Unix permissions), MAC
 Policies are enforced by the kernel and cannot be overridden by the file owner.
 
 ### SELinux Modes
@@ -423,7 +423,7 @@ sealert -l &lt;audit-event-id&gt;
 
 ## AppArmor
 
-AppArmor is an alternative MAC framework that uses path-based profiles (unlike SELinux's label-based
+[AppArmor](/glossary/) is an alternative MAC framework that uses [path](/glossary/)-based profiles (unlike SELinux's label-based
 Approach). It is the default on Ubuntu, SUSE, and some other distributions.
 
 ### AppArmor Profiles
@@ -501,7 +501,7 @@ apparmor_parser -r /etc/apparmor.d/*
 | **Complexity**  | Higher learning curve                    | Simpler to configure                  |
 | **Default on**  | RHEL, Fedora, CentOS, Debian             | Ubuntu, SUSE                          |
 | **Granularity** | Finer (type enforcement)                 | Coarser (path matching)               |
-| **File moves**  | Context preserved with inode             | Broken if file moves to new path      |
+| **File moves**  | Context preserved with [inode](/glossary/)             | Broken if file moves to new path      |
 
 </div>
 
@@ -763,7 +763,7 @@ restorecon -Rv /custom/path
 
 ### Pitfall: `CAP_SYS_ADMIN` Is Too Broad
 
-`CAP_SYS_ADMIN` covers many sub-operations (mount, pivot_root, IPC, etc.). Granting it is equivalent
+`CAP_SYS_ADMIN` covers many sub-operations ([mount](/glossary/), pivot_root, IPC, etc.). Granting it is equivalent
 to granting near-root access. Always use more specific capabilities:
 
 ```bash
@@ -821,7 +821,7 @@ chmod 600 ~/.ssh/authorized_keys
 
 ### Pitfall: Disabling SELinux vs Permissive Mode
 
-Setting `SELINUX=disabled` in `/etc/selinux/config` requires a reboot and relabels the filesystem
+Setting `SELINUX=disabled` in `/etc/selinux/config` requires a reboot and relabels the [filesystem](/glossary/)
 with no SELinux contexts, making it hard to re-enable. Instead, use `SELINUX=permissive` during
 Troubleshooting and switch back to `enforcing` when done:
 
@@ -861,7 +861,7 @@ implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Worked Examples
@@ -872,7 +872,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. [Systemd](/glossary/) manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

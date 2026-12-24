@@ -38,7 +38,7 @@ the reaction.
 ### 1.2 Symbol Equations
 
 A symbol equation uses chemical formulae. It must be **balanced** -- the same number of each type of
-atom must appear on both sides (conservation of mass).
+[atom](/glossary/) must appear on both sides (conservation of [mass](/glossary/)).
 
 The conservation of mass is a consequence of the fact that atoms are neither created nor destroyed
 in a chemical reaction. The atoms are rearranged into different molecules. This is one of the Most
@@ -81,7 +81,7 @@ $$
 \mathrm{Zn} + \mathrm{CuSO_4} \to \mathrm{ZnSO_4} + \mathrm{Cu}
 $$
 
-This equation is already balanced. One atom of each element appears on both sides.
+This equation is already balanced. One atom of each [element](/glossary/) appears on both sides.
 
 ### 1.3 State Symbols
 
@@ -181,10 +181,10 @@ Gas escaping), but the atoms are still conserved -- they have left the system.
 ### 2.1 Exothermic and Endothermic Reactions
 
 **Exothermic reactions** release energy to the surroundings (temperature increases). Examples:
-Combustion, neutralisation, respiration, oxidation.
+Combustion, neutralisation, [respiration](/glossary/), oxidation.
 
 **Endothermic reactions** absorb energy from the surroundings (temperature decreases). Examples:
-Thermal decomposition, photosynthesis.
+Thermal decomposition, [photosynthesis](/glossary/).
 
 **Activation energy:** The minimum energy that particles must have for a reaction to occur. All
 Reactions require activation energy, even exothermic ones. The activation energy is the energy
@@ -292,7 +292,7 @@ $$
 
 ### 2.4 Required Practical: Investigating Temperature Changes
 
-Measure the temperature change when a known mass of solid is added to a known volume of solution.
+Measure the temperature change when a known mass of solid is added to a known [volume](/glossary/) of [solution](/glossary/).
 
 The energy change can be calculated using:
 
@@ -327,7 +327,7 @@ The **rate of reaction** is the speed at which reactants are converted into prod
 measured by monitoring the change in concentration of a reactant or product over time.
 
 Collision theory provides a microscopic explanation for the macroscopic factors that affect rate.
-Any change that increases the frequency of successful collisions (those with sufficient energy and
+Any change that increases the [frequency](/glossary/) of successful collisions (those with sufficient energy and
 correct orientation) will increase the rate.
 
 ### 3.2 Factors Affecting Rate of Reaction
@@ -337,8 +337,8 @@ correct orientation) will increase the rate.
 | Factor                      | Effect on Rate | Reason                                                                       |
 | --------------------------- | -------------- | ---------------------------------------------------------------------------- |
 | Increasing concentration    | Increases      | More particles per unit volume, more frequent collisions                     |
-| Increasing temperature      | Increases      | Particles have more kinetic energy; more collisions exceed activation energy |
-| Increasing surface area     | Increases      | More particles exposed for collision                                         |
+| Increasing temperature      | Increases      | Particles have more [kinetic energy](/glossary/); more collisions exceed activation energy |
+| Increasing surface [area](/glossary/)     | Increases      | More particles exposed for collision                                         |
 | Adding a catalyst           | Increases      | Provides an alternative pathway with lower activation energy                 |
 | Increasing pressure (gases) | Increases      | More particles per unit volume                                               |
 
@@ -380,7 +380,7 @@ Change. It only provides a lower-energy pathway from reactants to products.
 - React marble chips (CaCO$_3$) with hydrochloric acid
 - Collect the CO$_2$ gas in a gas syringe
 - Measure the volume at regular time intervals
-- Plot a graph of volume against time
+- [Plot](/glossary/) a graph of volume against time
 
 **Method 2: Measuring mass loss**
 
@@ -401,7 +401,7 @@ A graph of amount of product against time:
 - Curves and levels off (rate decreases as reactants are used up)
 - Reaches a maximum when one reactant is fully consumed
 
-The **gradient** at any point gives the rate at that time. The steepest gradient is at the start
+The **[gradient](/glossary/)** at any point gives the rate at that time. The steepest gradient is at the start
 (initial rate).
 
 **Comparing rate graphs:** When comparing two experiments on the same graph, the curve with the
@@ -420,7 +420,7 @@ Where $\Delta y$ is the change in the quantity measured (volume, mass, concentra
 is the change in time.
 
 **Worked Example.** In an experiment, 20 cm$^3$ of gas is collected in the first 30 seconds.
-Calculate the mean rate of reaction.
+Calculate the [mean](/glossary/) rate of reaction.
 
 $$
 \mathrm{Rate} = \frac{20}{30} = 0.67 \mathrm{ cm^3/\mathrm{s}}
@@ -611,14 +611,14 @@ alkali.
 5. Record the volume of acid used (the titre)
 6. Repeat to obtain concordant results (within 0.10 cm$^3$)
 
-**Worked Example.** 25.0 cm$^3$ of 0.100 mol/dm$^3$ NaOH is neutralised by HCl. The average titre is
+**Worked Example.** 25.0 cm$^3$ of 0.100 mol/dm$^3$ NaOH is neutralised by HCl. The [average](/glossary/) titre is
 22.5 cm$^3$. Calculate the concentration of the HCl.
 
 $$
 n(\mathrm{NaOH)} = 0.100 \times 0.0250 = 0.00250 \mathrm{ mol}
 $$
 
-Mole ratio 1:1, so $n(\mathrm{HCl)} = 0.00250 \mathrm{ mol}$.
+Mole [ratio](/glossary/) 1:1, so $n(\mathrm{HCl)} = 0.00250 \mathrm{ mol}$.
 
 $$
 c(\mathrm{HCl)} = \frac{0.00250}{0.0225} = 0.111 \mathrm{ mol/dm^3}
@@ -633,7 +633,7 @@ $$
 | Hydrogen       | Lighted splint        | Squeaky pop                       |
 | Oxygen         | Glowing splint        | Relights                          |
 | Carbon dioxide | Limewater             | Turns cloudy/milky                |
-| Chlorine       | Damp litmus paper     | Bleaches the litmus (turns white) |
+| Chlorine       | Damp litmus [paper](/glossary/)     | Bleaches the litmus (turns white) |
 | Ammonia        | Damp red litmus paper | Turns blue                        |
 
 </div>

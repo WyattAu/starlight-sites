@@ -803,7 +803,7 @@ void dispose() {
 A common anti-pattern is wrapping every widget in a `StatefulWidget` "just in case." This adds
 Memory overhead (the `State` object and its `Element`) and makes the code harder to reason about.
 Start with `StatelessWidget`. Convert to `StatefulWidget` only when you have a concrete need for
-Mutable state, lifecycle hooks, or controller ownership.
+Mutable state, lifecycle hooks, or controller [ownership](/glossary/).
 
 A useful heuristic: if the widget's `build()` output changes only in response to parent rebuilds
 (i.e., the parent passes new constructor arguments), use `StatelessWidget`. If the widget's output

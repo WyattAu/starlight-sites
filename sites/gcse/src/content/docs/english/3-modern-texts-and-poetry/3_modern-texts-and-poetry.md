@@ -23,7 +23,7 @@ categories:
 ## Modern Texts and Poetry
 
 :::note
-(Poetry) | OCR Paper 2 | WJEC/Eduqas Paper 2
+(Poetry) | OCR [Paper](/glossary/) 2 | WJEC/Eduqas Paper 2
 
 ## 1. Modern Texts (Post-1914)
 
@@ -46,8 +46,8 @@ Identity and the possibility that he was not a real police officer). Priestley u
 conventional structure to deliver a radical political argument about collective responsibility and
 the interconnectedness of all members of society.
 
-**Key themes:** Social responsibility and collective guilt; class inequality and the abuse of power;
-Generational conflict (the younger Birlings learn; the older ones do not); gender and the
+**Key themes:** Social responsibility and collective guilt; class [inequality](/glossary/) and the abuse of power;
+Generational [conflict](/glossary/) (the younger Birlings learn; the older ones do not); gender and the
 exploitation of women; capitalism versus socialism; the tension between individualism and community.
 
 **Key dramatic devices:**
@@ -55,8 +55,8 @@ exploitation of women; capitalism versus socialism; the tension between individu
 - **The Inspector as a mouthpiece.** The Inspector articulates Priestley's socialist philosophy, but
   the play's ending complicates his authority: if he is not a real inspector, is his message still
   valid? The strongest responses will grapple with this ambiguity.
-- **Dramatic irony.** Birling's speeches about the future ("the Titanic... Absolutely unsinkable";
-  "there isn't a chance of war") create dramatic irony for the 1945 audience who know what happened
+- **[Dramatic irony](/glossary/).** Birling's speeches about the future ("the Titanic... Absolutely unsinkable";
+  "there isn't a chance of war") create dramatic [irony](/glossary/) for the 1945 audience who know what happened
   in 1912 and after.
 - **The structure of revelation.** Each family member is interrogated in turn, and each revelation
   deepens the audience's understanding of the Birlings' collective guilt. The structure is
@@ -82,7 +82,7 @@ social division.
 
 An allegorical novella in which the animals of Manor Farm overthrow their human owner and establish
 A collective society. The pigs, led by Napoleon, gradually assume control and become
-Indistinguishable from the humans they replaced. The novella is a sustained allegory of the Russian
+Indistinguishable from the humans they replaced. The novella is a sustained [allegory](/glossary/) of the Russian
 Revolution and the subsequent betrayal of its ideals under Stalin.
 
 **Key themes:** Power and corruption; propaganda and the manipulation of truth; class hierarchy; the
@@ -116,7 +116,7 @@ specific poems they are required to study.
 
 **Wilfred Owen (1893--1918)**
 
-The definitive poet of the First World War. Owen's poems are characterised by their graphic imagery,
+The definitive poet of the First World War. Owen's poems are characterised by their graphic [imagery](/glossary/),
 Their bitter irony, and their moral outrage at the waste and horror of industrialised warfare. Key
 Poems: "Dulce et Decorum Est," "Anthem for Doomed Youth," "Exposure," "The Send-Off."
 
@@ -150,7 +150,7 @@ Break," "Follower," "Death of a Naturalist."
 **Simon Armitage (b. 1963)**
 
 A contemporary British poet whose work is characterised by its accessibility, its engagement with
-everyday experience, and its formal inventiveness. Armitage frequently uses colloquial language and
+everyday experience, and its formal inventiveness. Armitage frequently uses [colloquial language](/glossary/) and
 contemporary settings. Key poems: "Remains," "The Manhunt," "Chainsaw Versus the Pampas Grass."
 
 **Imtiaz Dharker (b. 1954)**
@@ -168,7 +168,7 @@ Poems: "No Problem," "The British," "What Stephen Lawrence Has Taught Us."
 **Dennis Weir**
 
 A contemporary poet whose work appears on the AQA "Power and Conflict" cluster. Weir's "Poppies" is
-A dramatic monologue spoken by a mother addressing her son who has gone to war, exploring grief,
+A dramatic [monologue](/glossary/) spoken by a mother addressing her son who has gone to war, exploring grief,
 Memory, and the emotional cost of conflict.
 
 ### 2.2 Board-Specific Anthologies
@@ -176,8 +176,8 @@ Memory, and the emotional cost of conflict.
 **AQA:** "Love and Relationships" (15 poems) or "Power and Conflict" (15 poems). Students study one
 Cluster and answer one comparative question.
 
-**Edexcel:** An anthology of 16 poems organised under the themes of "Conflict" or "Comedy and
-Genre." Students study the full anthology and answer one essay question on a named poem, comparing
+**Edexcel:** An anthology of 16 poems organised under the themes of "Conflict" or "[Comedy](/glossary/) and
+[Genre](/glossary/)." Students study the full anthology and answer one essay question on a named poem, comparing
 it with at least one other from the anthology.
 
 **WJEC/Eduqas:** An anthology of 18 poems by Welsh and English-language poets, organised
@@ -197,7 +197,7 @@ choice that affects how the poem communicates its meaning.
   Shakespearean sonnet has the pattern ababcdcdefefgg, ending with a **rhyming couplet** that often
   delivers a conclusive or summarising statement. The Petrarchan sonnet has the pattern
   abbaabbacdecde, with a **volta** (turn) between the octave (first eight lines) and the sestet
-  (last six lines). The volta marks a shift in argument, tone, or perspective.
+  (last six lines). The volta marks a shift in argument, [tone](/glossary/), or perspective.
 - **Ode.** A formal, often ceremonious lyric poem that addresses and celebrates a person, object, or
   idea. Keats's "Ode to a Nightingale" and Shelley's "Ode to the West Wind" are canonical examples;
   Owen's "Anthem for Doomed Youth" adapts the form to an anti-war purpose.
@@ -207,8 +207,8 @@ choice that affects how the poem communicates its meaning.
 - **Dramatic monologue.** A poem spoken by a single character to a silent audience, revealing the
   speaker's personality and situation through their own words. Browning's "My Last Duchess" is the
   archetypal example; Weir's "Poppies" and Duffy's "War Photographer" are modern instances.
-- **Free verse.** Poetry without a regular metre or rhyme scheme. Free verse does not mean formless:
-  poets who write in free verse make deliberate choices about line length, stanza structure, rhythm,
+- **[Free verse](/glossary/).** Poetry without a regular metre or rhyme scheme. Free verse does not [mean](/glossary/) formless:
+  poets who write in free verse make deliberate choices about line length, [stanza](/glossary/) structure, rhythm,
   and repetition. The absence of conventional form is itself meaningful.
 - **Ballad.** A narrative poem, traditionally composed in quatrains with an abcb rhyme scheme and
   alternating iambic tetrameter and trimeter. Ballads tell stories, often of love, death, or the
@@ -224,7 +224,7 @@ lines and stanzas relate to each other, and how the poem develops from beginning
   a sense of order and control; irregular or disrupted stanzas create a sense of instability or
   unpredictability.
 - **Line breaks.** Where a poet chooses to end a line affects the rhythm, the emphasis, and the
-  meaning. A line break that comes in the middle of a syntactic unit creates **enjambment** (see
+  meaning. A line break that comes in the middle of a syntactic unit creates **[enjambment](/glossary/)** (see
   below), which speeds up the reading and creates a sense of continuity between lines. An
   end-stopped line, where a line ends with a complete syntactic unit and punctuation, creates a
   pause and a sense of finality.
@@ -234,20 +234,20 @@ lines and stanzas relate to each other, and how the poem develops from beginning
 
 ### 3.3 Imagery and Symbolism
 
-- **Simile.** A comparison using "like" or "as." Owen's description of the gas victim --
+- **[Simile](/glossary/).** A comparison using "like" or "as." Owen's description of the gas victim --
   "flound'ring like a man in fire or lime" -- creates a visceral image of suffering through
   comparison.
-- **Metaphor.** A comparison that states that one thing is another, without "like" or "as." Hughes's
+- **[Metaphor](/glossary/).** A comparison that states that one thing is another, without "like" or "as." Hughes's
   description of the hawk in "Hawk Roosting" -- "My feet are locked upon the rough bark" -- is
   metaphorical: the hawk's physical position becomes a symbol of power and permanence.
-- **Personification.** The attribution of human qualities to non-human entities. Owen's "Anthem for
+- **[Personification](/glossary/).** The attribution of human qualities to non-human entities. Owen's "Anthem for
   Doomed Youth" personifies the weapons of war: "the monstrous anger of the guns" and "the
   stuttering rifles' rapid rattle."
-- **Symbolism.** The use of an object, image, or action to represent a broader idea. In "Poppies" by
+- **[Symbolism](/glossary/).** The use of an object, image, or action to represent a broader idea. In "Poppies" by
   Weir, the poppies symbolise both remembrance and the mother's grief; the dove symbolises peace;
   the songbird symbolises the son's innocence.
-- **Pathetic fallacy.** The attribution of human emotion to natural phenomena. This is a specific
-  type of personification particularly common in 19th-century poetry and prose.
+- **[Pathetic fallacy](/glossary/).** The attribution of human emotion to natural phenomena. This is a specific
+  type of personification particularly common in 19th-century poetry and [prose](/glossary/).
 
 ### 3.4 Sound Devices
 
@@ -261,7 +261,7 @@ Sound devices create auditory effects that complement and reinforce the poem's m
 | **Assonance**    | Repetition of vowel sounds                  | "The m**oo**nlit l**oo**p of the road"            |
 | **Consonance**   | Repetition of consonant sounds within words | "The a**cc**i**d**e**nt** of war"                 |
 | **Sibilance**    | Repetition of 's' or 'sh' sounds            | "The **s**ilent **s**nake **s**lid **s**outhward" |
-| **Onomatopoeia** | Words that imitate the sound they describe  | "Crash," "bang," "whisper," "thud"                |
+| **[Onomatopoeia](/glossary/)** | Words that imitate the sound they describe  | "Crash," "bang," "whisper," "thud"                |
 
 </div>
 
@@ -349,7 +349,7 @@ Thoughts are becoming more focused and desperate.
 
 **Voice and Tone:** The poem is narrated in the third person but from a close perspective that
 Places the reader inside the soldier's consciousness. The tone is urgent, disorienting, and
-ultimately despairing. The rhetorical question in the final stanza -- "In what cold clockwork of the
+ultimately despairing. The [rhetorical question](/glossary/) in the final stanza -- "In what cold clockwork of the
 stars and the nations / Was he the hand pointing that second?" -- shifts the tone to philosophical
 Anguish, questioning the meaning of individual action in the vast machinery of war.
 
@@ -359,7 +359,7 @@ Phrase that undercuts the glorification of war). The extended metaphor of the so
 mechanical object -- "cold clockwork," "the hand pointing that second" -- strips him of his
 individuality and reduces him to a component of a larger, impersonal mechanism.
 
-**Theme and Ideas:** The poem explores the dehumanisation of the individual soldier in modern
+**[Theme](/glossary/) and Ideas:** The poem explores the dehumanisation of the individual soldier in modern
 Warfare. The soldier's physical action (the bayonet charge) is divorced from any sense of purpose or
 meaning; he is "bewildered" and "bewildering," caught between instinct and obligation. The poem
 Questions whether individual courage has any significance in the industrialised machinery of
@@ -400,7 +400,7 @@ A comparative paragraph structure might follow this pattern:
 1. **Topic sentence** identifying the point of comparison.
 2. **Analysis of Poem A** with quotation.
 3. **Comparison to Poem B** with quotation.
-4. **Evaluation** of the significance of the similarity or difference.
+4. **Evaluation** of the significance of the [similarity](/glossary/) or difference.
 5. **Link** back to the overall argument.
 
 ### 5.3 Comparative Connectors
@@ -608,7 +608,7 @@ including key terminology, approaches, and critical perspectives.
 - theories of language and meaning
 
 Developing a precise analytical vocabulary and practising close reading are essential for strong
-performance in this area.
+performance in this [area](/glossary/).
 :::
 
 ## Cross-References

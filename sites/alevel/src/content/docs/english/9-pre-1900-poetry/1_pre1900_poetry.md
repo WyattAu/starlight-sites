@@ -60,7 +60,7 @@ Shelley's "Ozymandias" is a compact exploration of the transience of political p
 
 ### Historical and Cultural Context
 
-Victorian poetry responds to the crisis of faith prompted by Darwinism, the expansion of empire, urbanisation, and the "Woman Question." The period is marked by formal experimentation within established forms and a pervasive tension between duty and desire.
+Victorian poetry responds to the crisis of faith prompted by Darwinism, the expansion of empire, [urbanisation](/glossary/), and the "Woman Question." The period is marked by formal experimentation within established forms and a pervasive tension between duty and desire.
 
 ### Alfred, Lord Tennyson (1809-1892)
 
@@ -88,7 +88,7 @@ The Metaphysical poets–John Donne, George Herbert, Andrew Marvell, and others�
 
 ### John Donne (1572-1631)
 
-Donne's "The Flea" uses a trivial premise–a flea that has bitten both speaker and beloved–as an elaborate conceit to argue for sexual union: "Mark but this flea, and mark in this, / How little that which thou deniest me is." The poem's wit depends on the disproportion between the vehicle (a flea) and the tenor (physical intimacy). For close reading, students should trace how the conceit is sustained, complicated, and finally subverted across three stanzas.
+Donne's "The Flea" uses a trivial premise–a flea that has bitten both speaker and beloved–as an elaborate conceit to argue for sexual union: "Mark but this flea, and mark in this, / How little that which thou deniest me is." The poem's wit depends on the disproportion between the vehicle (a flea) and the tenor (physical intimacy). For [close reading](/glossary/), students should trace how the conceit is sustained, complicated, and finally subverted across three stanzas.
 
 "The Sun Rising" similarly employs a metaphysical conceit to transform the external world into an extension of the lovers' bedchamber: "She is all states, and all princes, I." The poem's hyperbole enacts the speaker's claim that love transcends temporal and spatial boundaries.
 

@@ -117,7 +117,7 @@ Each topic page contains:
 
 ## DSE Exam Tips
 
-1. **Time management:** The DSE Economics paper is 2.5 hours. Allocate approximately 45 minutes for
+1. **Time management:** The DSE Economics [paper](/glossary/) is 2.5 hours. Allocate approximately 45 minutes for
    section A (multiple choice, 30 questions), 45 minutes for Section B (short answer, 3 questions),
    and 60 minutes for Section C (extended response, 1 question from a choice of 3).
 

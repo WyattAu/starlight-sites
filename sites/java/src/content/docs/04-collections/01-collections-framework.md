@@ -74,7 +74,7 @@ Parallel hierarchy for map entries.
 
 ## The Iterable Interface
 
-`Iterable<T>` is the root of the collection type hierarchy. Any object implementing `Iterable<T>`
+`Iterable<T>` is the root of the collection type hierarchy. Any [object](/glossary/) implementing `Iterable<T>`
 Can be used with the enhanced for-each loop.
 
 ```java
@@ -115,7 +115,7 @@ for (Iterator<String> it = list.iterator(); it.hasNext(); ) {
 ### ArrayList
 
 `ArrayList<E>` is a resizable array implementation of `List`. It is the default choice for
-List-based collections in most applications because it provides O(1) random access and has excellent
+[List](/glossary/)-based collections in most applications because it provides O(1) random access and has excellent
 Cache locality due to its contiguous memory layout.
 
 #### Internal Structure and Growth
@@ -168,7 +168,7 @@ private Object[] grow(int minCapacity) {
 ```
 
 The initial `new ArrayList<>()` does **not** allocate an array of size 10 immediately. It stores a
-Shared static empty array reference. The first call to `add()` triggers allocation of an array of
+Shared [static](/glossary/) empty array reference. The first call to `add()` triggers allocation of an array of
 Default capacity 10. This lazy allocation is a significant optimization for applications that create
 many empty lists that are never populated.
 
@@ -277,7 +277,7 @@ for the object header, plus three reference fields), so a `LinkedList` with N el
 Significantly more memory than an `ArrayList` with the same elements.
 :::
 
-`ArrayList` also implements the `RandomAccess` marker interface, which signals that it supports fast
+`ArrayList` also implements the `RandomAccess` marker [interface](/glossary/), which signals that it supports fast
 Random access. Generic algorithms in `Collections` check for this interface to choose between
 Iteration-based and index-based algorithms:
 
@@ -331,7 +331,7 @@ Degrades to O(n) in the worst case if all elements hash to the same bucket.
 
 ### LinkedHashSet
 
-`LinkedHashSet<E>` extends `HashSet` but overrides the constructor to create a `LinkedHashMap`
+`LinkedHashSet<E>` extends `HashSet` but overrides the [constructor](/glossary/) to create a `LinkedHashMap`
 Instead of a `HashMap`. It maintains a doubly-linked list running through all of its entries, which
 Defines the **insertion order**. Unlike `LinkedHashMap`, `LinkedHashSet` does not support Access-order
 mode, iteration order always matches insertion order. This is the primary reason to Choose
@@ -385,7 +385,7 @@ numbers.tailSet(30);     // [30, 40, 50]  -- elements greater than or equal to 3
 
 ### EnumSet
 
-`EnumSet<E extends Enum<E>>` is a specialized `Set` implementation for use with enum types.
+`EnumSet<E extends Enum<E>>` is a specialized `Set` implementation for use with [enum](/glossary/) types.
 Internally, it is represented as a bit vector, where each bit corresponds to an enum constant. This
 Makes all operations O(1) and extremely memory-efficient.
 
@@ -412,9 +412,9 @@ are implemented as bitwise AND, OR, and NOT operations on the bit vectors.
 
 <div class="table-wrap">
 
-| Feature                       | HashSet     | LinkedHashSet   | TreeSet                        | EnumSet                |
+| Feature                       | [HashSet](/glossary/)     | LinkedHashSet   | [TreeSet](/glossary/)                        | EnumSet                |
 | ----------------------------- | ----------- | --------------- | ------------------------------ | ---------------------- |
-| Backing structure             | HashMap     | LinkedHashMap   | TreeMap (red-black tree)       | Bit vector             |
+| Backing structure             | [HashMap](/glossary/)     | LinkedHashMap   | [TreeMap](/glossary/) (red-black tree)       | Bit vector             |
 | Ordering                      | None        | Insertion order | Sorted (natural or Comparator) | Enum declaration order |
 | Null elements                 | One allowed | One allowed     | Not allowed                    | Not allowed            |
 | `add` / `contains` / `remove` | O(1) avg    | O(1) avg        | O(log n)                       | O(1)                   |
@@ -472,7 +472,7 @@ graph TD
 
 #### Hash Function
 
-`HashMap` applies a secondary hash function (a "scrambling" function) to the object's `hashCode()`
+`HashMap` applies a secondary hash [function](/glossary/) (a "scrambling" function) to the object's `hashCode()`
 To spread higher bits into lower bits. This is critical because the bucket index depends only on the
 Lower bits (`hash & (n-1)` where n is a power of two). Without this secondary hash, keys that differ
 only in higher bits would all land in the same bucket.
@@ -708,7 +708,7 @@ Cache in a concurrent environment requires external synchronization or a wrapper
 
 ### ConcurrentHashMap
 
-`ConcurrentHashMap<K,V>` is a thread-safe Map designed for high concurrency. Unlike `Hashtable` or
+`ConcurrentHashMap<K,V>` is a [thread](/glossary/)-safe Map designed for high concurrency. Unlike `Hashtable` or
 `Collections.synchronizedMap()`. Which use a single lock for the entire map, `ConcurrentHashMap` Uses
 fine-grained locking to allow concurrent reads and writes.
 
@@ -756,7 +756,7 @@ means "the key is absent."
 | Null keys/values   | One null key, null values  | One null key, null values | Not allowed    | Not allowed                      |
 | `get` / `put`      | O(1) avg                   | O(1) avg                  | O(log n)       | O(1) avg                         |
 | Thread-safe        | No                         | No                        | No             | Yes                              |
-| Fail-fast iterator | Yes                        | Yes                       | Yes            | Weakly consistent                |
+| Fail-fast [iterator](/glossary/) | Yes                        | Yes                       | Yes            | Weakly consistent                |
 
 </div>
 
@@ -854,7 +854,7 @@ private class Itr implements Iterator<E> {
 ```
 
 :::caution
-Happens in the iterator, not via synchronization. The exception is thrown when the inconsistency is
+Happens in the iterator, not via synchronization. The [exception](/glossary/) is thrown when the inconsistency is
 Detected, not when it occurs. In a concurrent setting without external synchronization, a fail-fast
 Exception should be used to **detect bugs**, not as a correctness mechanism.
 :::
@@ -879,7 +879,7 @@ while (it.hasNext()) {
 ```
 
 The `Collections.synchronizedCollection()` wrapper returns a fail-fast iterator. If you need to
-Iterate over a synchronized collection and modify it during iteration, you must manually synchronize
+Iterate over a [synchronized](/glossary/) collection and modify it during iteration, you must manually synchronize
 on the collection:
 
 ```java
@@ -897,7 +897,7 @@ synchronized (sync) {  // must synchronize manually during iteration
 
 ### Comparable (Natural Ordering)
 
-`Comparable<T>` defines the natural ordering of a class. The comparison logic is embedded in the
+`Comparable<T>` defines the natural ordering of a [class](/glossary/). The comparison logic is embedded in the
 Object itself.
 
 ```java
@@ -1205,11 +1205,11 @@ System.out.println(nullSafeTree);  // [null, Alice]
 
 ## Summary of Design Principles
 
-1. **The interface-implementation separation enables polymorphism.** Code written against `List<E>`
-   works with `ArrayList`, `LinkedList`, `CopyOnWriteArrayList` or any future implementation without
+1. **The interface-implementation separation enables [polymorphism](/glossary/).** Code written against `List<E>`
+   works with `ArrayList`, `LinkedList`, `CopyOnWriteArrayList` or any [future](/glossary/) implementation without
    modification. Always declare variables with the interface type, not the implementation type.
 
-2. **ArrayList is almost always the right default choice.** Its O(1) random access, cache-friendly
+2. **[ArrayList](/glossary/) is almost always the right default choice.** Its O(1) random access, cache-friendly
    contiguous memory, and highly optimized `System.arraycopy()` for shifts make it faster than
    `LinkedList` for virtually all workloads. Use `LinkedList` only when you genuinely need frequent
    Deque operations or iterator-positioned insertions.
@@ -1246,7 +1246,7 @@ System.out.println(nullSafeTree);  // [null, Alice]
 
 ## Intuition
 
-The Collections Framework provides a hierarchy of interfaces (List, Set, Queue, Map) with concrete implementations optimized for different use cases. ArrayList is almost always the right default because its contiguous memory layout gives excellent cache performance, while LinkedList is rarely faster despite its theoretical advantages. HashMap uses a secondary hash function to spread bits evenly across buckets, and treeifies long chains to maintain O(log n) worst-case performance. The equals/hashCode contract is the foundation that makes hash-based collections work -- violating it causes silent data loss. Immutable collections from List.of() and Set.of() are compact and thread-safe by design.
+The Collections Framework provides a hierarchy of interfaces (List, Set, [Queue](/glossary/), Map) with concrete implementations optimized for different use cases. ArrayList is almost always the right default because its contiguous memory layout gives excellent cache performance, while [LinkedList](/glossary/) is rarely faster despite its theoretical advantages. HashMap uses a secondary hash function to spread bits evenly across buckets, and treeifies long chains to maintain O(log n) worst-case performance. The equals/hashCode contract is the foundation that makes hash-based collections work -- violating it causes silent data loss. Immutable collections from List.of() and Set.of() are compact and thread-safe by design.
 
 ## Cross-References
 

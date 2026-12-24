@@ -65,7 +65,7 @@ console.log(processValue(42));          // 42.00
 console.log(area(\{ kind: "circle", radius: 5 \}));  // 78.54
 ```
 
-**Key insight:** TypeScript narrows types using control flow analysis. Discriminated unions with a common `kind` property enable exhaustive pattern matching. The `never` type in the default case ensures all variants are handled.
+**Key insight:** [TypeScript](/glossary/) narrows types using control flow analysis. Discriminated unions with a common `kind` property enable exhaustive pattern matching. The `never` type in the default case ensures all variants are handled.
 
 ---
 
@@ -216,7 +216,7 @@ const params: PostParams = \{ userId: "123", postId: "456" \};
 console.log(params);  // \{ userId: "123", postId: "456" \}
 ```
 
-**Key insight:** Template literal types enable type-safe string manipulation. They distribute over unions, generating all combinations. Useful for API routes, CSS values, and event handlers.
+**Key insight:** [Template literal types](/glossary/) enable type-safe string manipulation. They distribute over unions, generating all combinations. Useful for API routes, CSS values, and [event handlers](/glossary/).
 
 ---
 
@@ -237,7 +237,7 @@ review the explanation.
 
 ### Generics
 
-<PracticeProblem client:only="solid-js" question={`What does \`type UnwrapPromise<T> = T extends Promise<infer U> ? U : T\` do?`} options={[ 'It extracts the inner type from a Promise if T is a Promise, otherwise returns T unchanged', 'It wraps any type T in a Promise', 'It checks if T is async', 'It returns`never` for all types', ]} correctAnswer={0} explanation="This conditional type checks if `T` extends `Promise<U>` for some `U` (inferred via `infer`). If so, it returns the inferred inner type`U`. If not, it returns`T` unchanged. For example, `UnwrapPromise<Promise<string>>` is `string`,`UnwrapPromise<number>` is `number`. This is the same pattern used by the built-in`Awaited<T>` utility type." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`What does \`type UnwrapPromise<T> = T extends Promise<infer U> ? U : T\` do?`} options={[ 'It extracts the inner type from a Promise if T is a Promise, otherwise returns T unchanged', 'It wraps any type T in a Promise', 'It checks if T is async', 'It returns`never` for all types', ]} correctAnswer={0} explanation="This [conditional type](/glossary/) checks if `T` [extends](/glossary/) `Promise<U>` for some `U` (inferred via `infer`). If so, it returns the inferred inner type`U`. If not, it returns`T` unchanged. For example, `UnwrapPromise<Promise<string>>` is `string`,`UnwrapPromise<number>` is `number`. This is the same pattern used by the built-in`Awaited<T>` utility type." difficulty="medium"  />
 
 <PracticeProblem client:only="solid-js" question={`What is the result of \`type ReadonlyUser = Readonly<{ name: string; age: number }>\`?`} options={[ '{ readonly name: string; readonly age: number }', '{ name: string; age: number }', '{ name?: string; age?: number }', 'Compilation error', ]} correctAnswer={0} explanation={"The`Readonly<T>` utility type makes all properties of `T` read-only by adding the `readonly` modifier to each property. This prevents reassignment of individual properties: `const u: ReadonlyUser = { name: &quot;a'', age: 1 }; u.name = &quot;b'` would be a compile error. The object itself can still be mutated through mutable methods, and the original non-readonly type remains unchanged."} difficulty="easy"  />
 
@@ -247,7 +247,7 @@ review the explanation.
 
 <PracticeProblem client:only="solid-js" question={`Given a discriminated union:\n\`\`\`\ntype Shape =\n  | { kind: "circle''; radius: number }\n  | { kind: "square'; size: number }; \`\`\`\nWhat is the type of \`s.radius\` after narrowing with \`if (s.kind === 'circle')\`?`} options={[ 'number', 'number | undefined', 'unknown', 'Compilation error --`radius` does not exist on `Shape`', ]} correctAnswer={0} explanation={"TypeScript uses the discriminant property`kind` to narrow the union. After the check `s.kind === 'circle'`, the compiler narrows`s` to `{ kind: &quot;circle''; radius: number }`, making`s.radius` accessible and typed as `number`. This is the core power of discriminated unions -- the common discriminant property enables type-safe narrowing without manual type assertions."} difficulty="easy"  />
 
-<PracticeProblem client:only="solid-js" question={`What does the type \`type EventName = "click\' | 'focus\' | 'blur'; type Handler = \`on\${Capitalize<EventName>}\`\` produce?`} options={[ '"onClick" | "onFocus" | "onBlur"', '"onclick" | "onfocus" | "onblur"', 'string', 'Compilation error', ]} correctAnswer={0} explanation="Template literal types interpolate union types, distributing the template across each member.`Capitalize<EventName>` capitalizes each string literal, producing `'Click\' | 'Focus\' | 'Blur'`. The template literal then prepends`'on'` to each, resulting in the union `'onClick\' | 'onFocus\' | 'onBlur'`. This is a powerful feature for generating type-safe string patterns." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`What does the type \`type EventName = "click\' | 'focus\' | 'blur'; type Handler = \`on\${Capitalize<EventName>}\`\` produce?`} options={[ '"onClick" | "onFocus" | "onBlur"', '"onclick" | "onfocus" | "onblur"', 'string', 'Compilation error', ]} correctAnswer={0} explanation="Template [literal types](/glossary/) interpolate union types, distributing the template across each member.`Capitalize<EventName>` capitalizes each string literal, producing `'Click\' | 'Focus\' | 'Blur'`. The template literal then prepends`'on'` to each, resulting in the union `'onClick\' | 'onFocus\' | 'onBlur'`. This is a powerful feature for generating type-safe string patterns." difficulty="medium"  />
 
 ---
 
@@ -283,7 +283,7 @@ review the explanation.
 
 ## Common Mistakes
 
-**Confusing `interface` with `type`:** Both define object shapes. Interfaces support declaration merging and are extendable. Types support unions, intersections, and computed types. For object shapes, prefer interfaces. For complex type algebra, use types.
+**Confusing `interface` with `type`:** Both define object shapes. Interfaces support [declaration merging](/glossary/) and are extendable. Types support unions, intersections, and computed types. For object shapes, prefer interfaces. For complex type algebra, use types.
 
 **Forgetting that TypeScript types are erased at runtime:** TypeScript types exist only at compile time. `typeof x === "string"` works because its a JavaScript runtime check. Types dont exist in the output JavaScript.
 

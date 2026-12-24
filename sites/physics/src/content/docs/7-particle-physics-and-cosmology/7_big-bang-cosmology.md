@@ -50,7 +50,7 @@ Dividing by $a^2$:
 
 H^2 = \frac{8\pi G}{3}\rho - \frac{kc^2}{a^2} + \frac{\Lambda c^2}{3} \quad \blacksquare
 
-The **acceleration equation:**
+The **[acceleration](/glossary/) equation:**
 
 \frac{\ddot{a}}{a} = -\frac{4\pi G}{3}\left(\rho + \frac{3P}{c^2}\right) + \frac{\Lambda c^2}{3}
 
@@ -149,14 +149,14 @@ $\lambda_{\mathrm{peak} \approx 1.9}$ mm (microwave).
 
 T(z) = T_0(1 + z)
 
-This follows from the adiabatic expansion of a photon gas: $\rho_\gamma \propto a^{-4}$ and
+This follows from the adiabatic expansion of a [photon](/glossary/) gas: $\rho_\gamma \propto a^{-4}$ and
 $\rho_\gamma \propto T^4$ So $T \propto a^{-1} \propto (1+z)$.
 
 ### 7.5 CMB Anisotropy
 
 The CMB is nearly isotropic but has small temperature fluctuations: $\Delta T / T \sim 10^{-5}$.
 
-The **angular power spectrum** $C_l$ of these fluctuations encodes cosmological parameters:
+The **angular [power](/glossary/) spectrum** $C_l$ of these fluctuations encodes cosmological parameters:
 
 - The first peak at $l \sim 200$ confirms the universe is spatially flat.
 - The relative heights of peaks determine the baryon density $\Omega_b$.
@@ -180,7 +180,7 @@ The peak wavelength of the CMB blackbody spectrum today is:
 
 \lambda_{\mathrm{peak} = \frac{b}{T_0} = \frac{2.898 \times 10^{-3}\;\mathrm{m}\cdot K}{2.725\;\mathrm{K} \approx 1.06\;\mathrm{mm}}}
 
-Where $b$ is Wien's displacement constant. At recombination:
+Where $b$ is Wien's [displacement](/glossary/) constant. At recombination:
 
 \lambda_{\mathrm{peak}^{\mathrm{rec} = \frac{b}{T_{\mathrm{rec}} = \frac{2.898 \times 10^{-3}}{3000} \approx 966\;\mathrm{nm}}}}
 
@@ -216,7 +216,7 @@ t + d \to {^4\mathrm{He} + \gamma, \quad {^3\mathrm{He} + d \to {^4\mathrm{He} +
 
 The process stops at $^4$ He because there are no stable nuclei with $A = 5$.
 
-At $T \gg 1$ MeV, weak interactions maintain $n/p$ in thermal equilibrium:
+At $T \gg 1$ MeV, weak interactions maintain $n/p$ in thermal [equilibrium](/glossary/):
 
 \frac{n}{p} = e^{-\Delta m c^2/(k_B T)}
 
@@ -305,7 +305,7 @@ $t \sim 380\,000$ yr) is one of the strongest tests of the Big Bang Model.
 **Evidence for dark matter:**
 
 1. **Galaxy rotation curves:** Stars orbit as if there is much more mass than is visible. The
-   velocity does not decrease with distance from the galactic centre (as expected from Keplerian
+   [velocity](/glossary/) does not decrease with distance from the galactic centre (as expected from Keplerian
    orbits), indicating a dark matter halo.
 2. **Galaxy clusters:** The virial theorem gives masses much larger than the luminous mass (Zwicky,
    1933).
@@ -540,7 +540,7 @@ involved.
 
 ## Intuition
 
-The Big Bang was not an explosion in space but the expansion of space itself. Every galaxy is receding because the fabric between them stretches, like dots on an inflating balloon moving apart. The Friedmann equation is Newton's second law applied to the universe's expansion: gravity decelerates expansion while dark energy accelerates it. The critical density is the tipping point between eternal expansion and eventual collapse. The Hubble parameter measures how fast space is stretching right now. The universe's geometry depends on whether its density exceeds, equals, or falls below the critical value.
+The Big Bang was not an explosion in space but the expansion of space itself. Every galaxy is receding because the fabric between them stretches, like dots on an inflating balloon moving apart. The Friedmann equation is [Newton's second law](/glossary/) applied to the universe's expansion: gravity decelerates expansion while dark energy accelerates it. The critical density is the tipping point between eternal expansion and eventual collapse. The Hubble parameter measures how fast space is stretching right now. The universe's geometry depends on whether its density exceeds, equals, or falls below the critical value.
 
 ### 7.12 Common Mistakes
 
@@ -551,7 +551,7 @@ The Big Bang was not an explosion from a central point into pre-existing space. 
 The Hubble parameter $H(t)$ is a function of time, while the Hubble constant $H_0$ is its present-day value. Do not assume that $H$ is constant; it changes with the expansion of the universe.
 
 **Mistake 3: Forgetting that the宇宙 is expanding faster than the speed of light.**
-The expansion of the universe can cause distant galaxies to recede faster than the speed of light. This does not violate special relativity because it is space itself that is expanding, not objects moving through space. Do not assume that the speed of light is an absolute speed limit for recession velocities.
+The expansion of the universe can cause distant galaxies to recede faster than the speed of light. This does not violate [special relativity](/glossary/) because it is space itself that is expanding, not objects moving through space. Do not assume that the speed of light is an absolute speed limit for recession velocities.
 
 **Mistake 4: Confusing the critical density with the actual density.**
 The critical density $\rho_c = 3H^2/(8\pi G)$ is the density at which the universe is flat. The actual density may be higher or lower than the critical density. Do not assume that the universe has the critical density; the density parameter $\Omega = \rho/\rho_c$ determines the geometry.

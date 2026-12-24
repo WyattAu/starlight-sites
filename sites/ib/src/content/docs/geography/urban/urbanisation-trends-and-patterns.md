@@ -170,8 +170,8 @@ second-largest city. A ratio exceeding 2:1 is generally considered to indicate p
 
 </div>
 
-**Causes of primacy.** Primate cities often result from colonial history (colonial powers
-Concentrated administration, trade, and infrastructure in a single port city), economic geography
+**Causes of primacy.** Primate cities often result from colonial [history](/glossary/) (colonial powers
+Concentrated administration, trade, and infrastructure in a single port city), economic [geography](/glossary/)
 (agglomeration economies attract further investment to the largest city), political centralisation
 (unitary states with concentrated decision-making tend to produce primate cities), and physical
 Geography (a single natural harbour or fertile plain may support one dominant urban centre).

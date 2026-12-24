@@ -21,7 +21,7 @@ URL: https://haskell.wyattau.com/00-intro/haskell-intro/
 
 ## What Is Haskell?
 
-Haskell is a **purely functional, statically typed, lazily evaluated** programming language. It was
+[Haskell](/glossary/) is a **purely functional, statically typed, lazily evaluated** programming language. It was
 designed by a committee of researchers in the late 1980s to serve as a common language for research
 in functional programming, and has evolved into a practical language used in industry for systems
 that demand correctness, concurrency, and abstraction.
@@ -34,7 +34,7 @@ outputs and have no side effects.
 Key characteristics of Haskell:
 
 - **Purely functional**: No mutable variables, no side effects within function bodies
-- **Statically typed**: Types are checked at compile time with powerful type inference
+- **Statically typed**: Types are checked at compile time with powerful [type inference](/glossary/)
 - **Lazily evaluated**: Expressions are evaluated only when their results are needed
 - **Type inference**: The compiler deduces most types automatically via the Hindley-Milner algorithm
 - **Strongly typed**: No implicit conversions; type safety is enforced at compile time
@@ -50,7 +50,7 @@ than a dozen such languages at the time, including Miranda, Lazy ML, Orwell, and
 aimed to create a single, open standard that could serve as a basis for research and education.
 
 The resulting language was named after Haskell Curry, the mathematician who made foundational
-contributions to mathematical logic and combinatory logic (and the inspiration behind "currying").
+contributions to mathematical logic and combinatory logic (and the inspiration behind "[currying](/glossary/)").
 The first version of the Haskell report was published in 1990.
 
 ### Haskell 98 (1998)
@@ -58,9 +58,9 @@ The first version of the Haskell report was published in 1990.
 Haskell 98 was the first standardized version of the language. It defined a stable, minimal set of
 features intended for teaching and as a base for future extensions. Key features of Haskell 98:
 
-- Standard libraries including Prelude, List, Char, IO, and Monad
+- Standard libraries including Prelude, [List](/glossary/), Char, IO, and [Monad](/glossary/)
 - Type classes with no extensions
-- Standard derivation for Eq, Ord, Enum, Bounded, Show, Read
+- Standard derivation for Eq, Ord, Enum, Bounded, [Show](/glossary/), [Read](/glossary/)
 - No multi-parameter type classes
 - No functional dependencies
 - No rank-N types
@@ -75,8 +75,8 @@ extensions that had become de facto standards. Key additions:
 
 - **Foreign Function Interface (FFI)**: Standardized way to call C functions
 - **Hierarchical module names**: Support for dotted module names like `Data.List`
-- **Pattern guards**: Guards that use pattern matching
-- **No C guards**: Removal of the C-specific guard extension
+- **Pattern guards**: Guards that use [pattern matching](/glossary/)
+- **No C guards**: Removal of the C-specific [guard](/glossary/) extension
 - **Generalized algebraic data type syntax improvements**: Minor syntactic cleanups
 
 ### Modern Haskell (GHC Extensions)
@@ -86,20 +86,20 @@ language"s evolution through extensions that are enabled via pragmas. Key GHC ex
 
 - **GADTs** (Generalized Algebraic Data Types): More expressive data type definitions
 - **TypeFamilies**: Type-level functions for advanced abstraction
-- **DataKinds**: Promoting data types to the kind level
+- **DataKinds**: Promoting data types to the [kind](/glossary/) level
 - **RankNTypes**: Polymorphic function arguments and results
 - **TemplateHaskell**: Metaprogramming via compile-time code generation
 - **OverloadedStrings**: Automatic conversion of string literals
-- **ViewPatterns**: Pattern matching with arbitrary view functions
+- **ViewPatterns**: Pattern matching with [arbitrary](/glossary/) view functions
 
 ## Pure Functional Programming
 
 ### What Does "Pure" Mean?
 
-A **pure function** has two essential properties:
+A **[pure function](/glossary/)** has two essential properties:
 
 1. **Referential transparency**: The result of a function depends only on its arguments. The
-   expression `f(x)` can always be replaced by its result without changing the program's behavior.
+   [expression](/glossary/) `f(x)` can always be replaced by its result without changing the program's behavior.
 2. **No side effects**: The function does not modify any external state, perform I/O, or interact
    with the outside world.
 
@@ -143,7 +143,7 @@ square 5 + square 5
 
 Haskell does not forbid side effects; it **separates** them from pure code. Side effects are
 represented as values in the `IO` monad, making them explicit in the type system. This means you can
-always tell from a function's type signature whether it performs I/O.
+always tell from a function's [type signature](/glossary/) whether it performs I/O.
 
 ```haskell
 -- Pure: no IO in the type
@@ -168,7 +168,7 @@ codebases.
 ### How Lazy Evaluation Works
 
 In Haskell, expressions are **not evaluated until their results are needed**. This is also called
-**call-by-need** evaluation or non-strict evaluation. Compare with strict (eager) evaluation used by
+**call-by-need** evaluation or non-[strict evaluation](/glossary/). Compare with strict (eager) evaluation used by
 most languages:
 
 ```haskell
@@ -181,8 +181,8 @@ if True then expensiveComputationA else expensiveComputationB
 ### Thunks and WHNF
 
 A **thunk** is a deferred computation -- an unevaluated expression waiting to be needed. When a
-thunk is demanded, it is evaluated to **Weak Head Normal Form (WHNF)**, which means the outermost
-constructor or function application is resolved.
+thunk is demanded, it is evaluated to **Weak [Head](/glossary/) Normal Form (WHNF)**, which means the outermost
+constructor or [function application](/glossary/) is resolved.
 
 ```haskell
 -- This creates a thunk for [1..1000000]
@@ -202,7 +202,7 @@ let total = sum xs
 
 ### Benefits of Laziness
 
-**Working with infinite data structures**: Lazy evaluation allows you to define and work with
+**Working with infinite data structures**: [Lazy evaluation](/glossary/) allows you to define and work with
 infinite lists logically:
 
 ```haskell
@@ -683,7 +683,7 @@ Commonly used extensions:
 - **RecordWildCards**: `let { name = n; age = a } in Person {..}`
 - **LambdaCase**: `\case` instead of `\x -> case x of`
 - **TupleSections**: `(1,)` is equivalent to `\y -> (1, y)`
-- **DerivingStrategies**: Fine-grained control over deriving
+- **DerivingStrategies**: Fine-grained control over [deriving](/glossary/)
 - **StrictData**: All fields in data types are strict by default
 
 Each extension addresses a specific limitation of Haskell 2010. Together, they form the "Modern
@@ -712,13 +712,13 @@ Pure functions in Haskell are like mathematical equations. The expression 2 + 3 
 ## Cross-References
 
 - [Types and Functions](/01-basics/1_types-and-functions/) - Foundational type system and pure function concepts that underpin Haskell's design
-- [Type Classes](/03-type-classes/1_type-classes/) - How Haskell achieves polymorphism through type class constraints
+- [Type Classes](/03-type-classes/1_type-classes/) - How Haskell achieves polymorphism through [type class](/glossary/) constraints
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - The abstraction hierarchy that structures side effects in pure functional code
 
 ## Common Mistakes
 
 - **Assuming Haskell is too difficult to learn productively:** Haskell has a learning curve, but basics like functions, pattern matching, and algebraic data types are straightforward. Start with simple programs and add concepts incrementally rather than trying to learn everything at once.
-- **Writing imperative-style code in Haskell:** Translating loops and mutable variables from other languages produces verbose, non-idiomatic Haskell. Think in terms of recursion, higher-order functions (`map`, `filter`, `fold`), and list comprehensions instead.
+- **Writing imperative-style code in Haskell:** Translating loops and mutable variables from other languages produces verbose, non-idiomatic Haskell. Think in terms of [recursion](/glossary/), higher-order functions (`map`, `filter`, `fold`), and list comprehensions instead.
 - **Ignoring compiler warnings:** GHC warnings often indicate real bugs or non-idiomatic code. Treat warnings as errors during development, they catch problems that type checking alone cannot.
 - **Using `head` and `tail` on empty lists:** These functions throw runtime exceptions on empty lists. Use pattern matching (`case xs of [] -> ...; y:ys -> ...`) or safe alternatives like `Data.List.headMay` to handle empty lists gracefully.
 
@@ -742,7 +742,7 @@ import Citations from '@components/Citations.astro'
 
 ## Basic Types
 
-Haskell has a relatively small set of built-in types, but they combine to express complex data
+[Haskell](/glossary/) has a relatively small set of built-in types, but they combine to express complex data
 structures. The `Prelude` module is automatically imported in every Haskell file and provides these
 foundational types.
 
@@ -808,7 +808,7 @@ greeting = "Hello"
 ```
 
 In practice, Haskell programs often use the `Text` type from the `text` package for efficient string
-operations, since `String` (linked list of `Char`) has $O(n)$ indexing and concatenation.
+operations, since `String` (linked [list](/glossary/) of `Char`) has $O(n)$ indexing and concatenation.
 
 ### Unit Type
 
@@ -959,7 +959,7 @@ printVolumes radiiAndHeights = do
   putStrLn ("Total volume: " ++ show total)
 ```
 
-The key difference: `let` bindings are scoped to the expression they precede, while `where` bindings
+The key difference: `let` bindings are scoped to the [expression](/glossary/) they precede, while `where` bindings
 are scoped to the entire function definition:
 
 ```haskell
@@ -1254,7 +1254,7 @@ add5 = add 5
 
 ### Partial Application in Practice
 
-Partial application is fundamental to Haskell programming style:
+[Partial application](/glossary/) is fundamental to Haskell programming style:
 
 ```haskell
 -- map takes a function and a list
@@ -1304,7 +1304,7 @@ divideBy = flip (/)
 
 ### Anonymous Functions
 
-Lambda expressions (anonymous functions) are written with a backslash:
+[Lambda](/glossary/) expressions (anonymous functions) are written with a backslash:
 
 ```haskell
 -- \arguments -> body
@@ -1336,7 +1336,7 @@ longComputation xs = map (\x ->
 
 ## Higher-Order Functions
 
-A **higher-order function** either takes a function as an argument, returns a function, or both.
+A **[higher-order function](/glossary/)** either takes a function as an argument, returns a function, or both.
 They are the backbone of functional programming.
 
 ### map
@@ -1582,15 +1582,15 @@ wordFrequenciesLet text =
 
 ## Intuition
 
-Type inference in Haskell is like a detective solving a case. The compiler looks at the clues (how you use variables and functions) and deduces what types they must be. You do not need to state the type of every variable because the compiler figures it out from context. This is like a detective who can identify suspects without being told their names.
+[Type inference](/glossary/) in Haskell is like a detective solving a case. The compiler looks at the clues (how you use variables and functions) and deduces what types they must be. You do not need to state the type of every variable because the compiler figures it out from context. This is like a detective who can identify suspects without being told their names.
 
-Currying in Haskell is like a assembly line. A function that takes two arguments is actually a function that takes one argument and returns a new function that takes the second argument. This is like a factory worker who performs one step and passes the result to the next worker. Currying makes partial application natural: you can specialize a function by giving it some arguments now and the rest later.
+[Currying](/glossary/) in Haskell is like a assembly line. A function that takes two arguments is actually a function that takes one argument and returns a new function that takes the second argument. This is like a factory worker who performs one step and passes the result to the next worker. Currying makes partial application natural: you can specialize a function by giving it some arguments now and the rest later.
 
 ## Common Mistakes
 
-**Confusing `==` with `eq` for type equality.** In Haskell, `==` is the equality operator defined in the `Eq` type class for comparing values. `Eq` is a type class, not a function. Students coming from other languages often write `eq a b` instead of `a == b`, which causes a compilation error because `eq` is not a function name.
+**Confusing `==` with `eq` for type equality.** In Haskell, `==` is the equality operator defined in the `Eq` [type class](/glossary/) for comparing values. `Eq` is a type class, not a function. Students coming from other languages often write `eq a b` instead of `a == b`, which causes a compilation error because `eq` is not a function name.
 
-**Forgetting that `head` and `tail` are partial functions.** Calling `head []` or `tail []` crashes at runtime with an "empty list" error. Always use pattern matching or `null` to check for empty lists before accessing elements. Safe alternatives like `safeHead` returning `Maybe a` prevent runtime crashes.
+**Forgetting that `head` and `tail` are partial functions.** Calling `head []` or `tail []` crashes at runtime with an "empty list" error. Always use [pattern matching](/glossary/) or `null` to check for empty lists before accessing elements. Safe alternatives like `safeHead` returning `Maybe a` prevent runtime crashes.
 
 **Misunderstanding currying and partial application.** In Haskell, `f x y` is actually `(f x) y` -- `f` takes one argument and returns a function that takes the next. Partial application means `map (+1)` works because `(+)` is partially applied. Students often misunderstand that all functions take exactly one argument.
 
@@ -1625,8 +1625,8 @@ import Citations from '@components/Citations.astro'
 
 ## What Is Pattern Matching?
 
-Pattern matching is a mechanism for checking data against a pattern and deconstructing data into its
-components. It is one of the most powerful features in Haskell, enabling concise and expressive code
+[Pattern matching](/glossary/) is a mechanism for checking data against a pattern and deconstructing data into its
+components. It is one of the most powerful features in [Haskell](/glossary/), enabling concise and expressive code
 that directly reflects the structure of data types.
 
 When you write a function definition with multiple equations, each equation has a **pattern** on the
@@ -1789,7 +1789,7 @@ pairs = [(x, y) | x <- [1..3], y <- [1..3], x /= y]
 
 ### List Constructors
 
-Lists are built from two constructors: `[]` (empty list) and `:` (cons -- prepend an element to a
+Lists are built from two constructors: `[]` (empty [list](/glossary/)) and `:` (cons -- prepend an element to a
 list). Pattern matching on lists uses these constructors:
 
 ```haskell
@@ -2058,7 +2058,7 @@ describe _  = "other"
 -- are buried among general ones
 ```
 
-With guards, order matters because the first `True` guard wins:
+With guards, order matters because the first `True` [guard](/glossary/) wins:
 
 ```haskell
 -- Order matters here
@@ -2182,7 +2182,7 @@ Key differences:
 | Runtime overhead | Yes (heap allocation) | No (erased)                               |
 | Strictness       | Lazy by default       | Lazy by default                           |
 | Matching         | Always matches        | Always matches                            |
-| deriving         | Full support          | Full support + GeneralizedNewtypeDeriving |
+| [deriving](/glossary/)         | Full support          | Full support + GeneralizedNewtypeDeriving |
 
 </div>
 
@@ -2291,7 +2291,7 @@ describe a b = case (a, b) of
 
 ## Pattern Matching and Recursion
 
-Pattern matching and recursion are deeply intertwined in Haskell:
+Pattern matching and [recursion](/glossary/) are deeply intertwined in Haskell:
 
 ```haskell
 -- Recursive pattern matching on lists
@@ -2328,7 +2328,7 @@ myReverse = go []
    warnings.
 4. **Prefer data constructors over guards when the structure is being matched**: Constructors make
    the structure explicit.
-5. **Use newtype for type wrappers**: No runtime overhead and clearer intent.
+5. **Use [newtype](/glossary/) for type wrappers**: No runtime overhead and clearer intent.
 6. **Use `case` when matching on computed values**: Function equations match only on arguments.
 7. **Consider `-Wincomplete-patterns`**: GHC flag that turns incomplete pattern warnings into
    errors.
@@ -2343,7 +2343,7 @@ Guards are like bouncers at a club. Even if the shape of the value matches the p
 
 ### Example 1: Expression Evaluator with Pattern Matching
 
-**Problem:** Build a simple arithmetic expression evaluator using algebraic data types and pattern matching.
+**Problem:** Build a simple arithmetic [expression](/glossary/) evaluator using algebraic data types and pattern matching.
 
 ```haskell
 data Expr
@@ -2435,7 +2435,7 @@ bst = fromList [5, 3, 7, 1, 4, 6, 8]
 -- height bst => 3
 ```
 
-**Explanation:** Pattern matching on `Empty` and `Node` distinguishes the base case from the recursive case. The guard-based comparison (`x < val`, `x > val`, `x == val`) determines the direction of recursion. Each function follows the same structural pattern: handle `Empty` first, then deconstruct the `Node`.
+**Explanation:** Pattern matching on `Empty` and `Node` distinguishes the [base case](/glossary/) from the recursive case. The guard-based comparison (`x < val`, `x > val`, `x == val`) determines the direction of recursion. Each function follows the same structural pattern: handle `Empty` first, then deconstruct the `Node`.
 
 ---
 
@@ -2523,7 +2523,7 @@ json = JObj
 ## Cross-References
 
 - [Types and Functions](/01-basics/1_types-and-functions/) - How algebraic data types define the patterns that can be matched
-- [Type Classes](/03-type-classes/1_type-classes/) - How type class instances interact with pattern matching dispatch
+- [Type Classes](/03-type-classes/1_type-classes/) - How [type class](/glossary/) instances interact with pattern matching dispatch
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - How pattern matching on monadic values enables do-notation desugaring
 
 ## Type-Classes
@@ -2544,9 +2544,9 @@ URL: https://haskell.wyattau.com/03-type-classes/type-classes/
 
 ## What Are Type Classes?
 
-Type classes are Haskell's mechanism for **ad hoc polymorphism** -- defining interfaces that types
+Type classes are [Haskell](/glossary/)'s mechanism for **ad hoc polymorphism** -- defining interfaces that types
 can implement. Unlike OOP interfaces, type classes are separate from data types and can be added
-after the type is defined (unlike in most OOP languages). A type class declares a set of functions
+after the type is defined (unlike in most OOP languages). A [type class](/glossary/) declares a set of functions
 (called **methods**) that implementing types must define.
 
 ```haskell
@@ -2931,7 +2931,7 @@ computeFail = do
 
 ### IO as a Monad
 
-The `IO` monad sequences I/O operations:
+The `IO` [monad](/glossary/) sequences I/O operations:
 
 ```haskell
 main :: IO ()
@@ -2958,7 +2958,7 @@ greetAndCount = do
 
 ## Do Notation
 
-Do notation is syntactic sugar for monadic bind (`>>=`) and `>>`:
+[Do notation](/glossary/) is syntactic sugar for monadic bind (`>>=`) and `>>`:
 
 ```haskell
 -- Do notation:
@@ -3134,7 +3134,7 @@ instance Num a => Semigroup (Sum a) where
 
 ### Monoid
 
-A monoid is a semigroup with an identity element:
+A [monoid](/glossary/) is a semigroup with an identity element:
 
 ```haskell
 class Semigroup a => Monoid a where
@@ -3220,7 +3220,7 @@ When designing your own type classes, consider:
 2. **Laws**: Document what laws instances must satisfy
 3. **Superclasses**: Use superclasses to share functionality (e.g., `Ord` requires `Eq`)
 4. **Avoid orphan instances**: Define instances in the same module as the type or the class
-5. **Consider newtype**: Use newtype wrappers instead of orphan instances when possible
+5. **Consider [newtype](/glossary/)**: Use newtype wrappers instead of orphan instances when possible
 
 ```haskell
 -- Good type class design
@@ -3233,15 +3233,15 @@ class Hashable a where
 
 ## Intuition
 
-Type classes are like interfaces in other languages, but more flexible. A type class defines a set of behaviors (like Show or Eq), and any type that implements those behaviors can participate. This is like a club membership: the club defines the rules, and any type that follows the rules can join.
+Type classes are like interfaces in other languages, but more flexible. A type class defines a set of behaviors (like [Show](/glossary/) or Eq), and any type that implements those behaviors can participate. This is like a club membership: the club defines the rules, and any type that follows the rules can join.
 
-The difference between type classes and interfaces is that type classes are separate from the types themselves. A type can gain new abilities by being made an instance of a type class after it is defined. This is like getting a new skill certification after you have already started your career: your abilities grow without changing who you are.
+The difference between type classes and interfaces is that type classes are separate from the types themselves. A type can gain new abilities by being made an [instance](/glossary/) of a type class after it is defined. This is like getting a new skill certification after you have already started your career: your abilities grow without changing who you are.
 
 ## Worked Examples
 
 ### Example 1: Custom Functor and Monad for a Parser
 
-**Problem:** Implement a simple parser type that is a Functor, Applicative, and Monad, then use it to parse simple expressions.
+**Problem:** Implement a simple parser type that is a [Functor](/glossary/), [Applicative](/glossary/), and Monad, then use it to parse simple expressions.
 
 ```haskell
 newtype Parser a = Parser { runParser :: String -> Maybe (a, String) }
@@ -3403,7 +3403,7 @@ getDebug :: Either String Bool
 getDebug = fromConfig config "debug"  -- Right True
 ```
 
-**Explanation:** The `FromConfig` type class defines how to extract a value of type `a` from a `Map String String`. Each instance implements the conversion for its type. `reads` is used for `Int` parsing (returns a list of successful parses). The `Either String a` return type provides explicit error messages.
+**Explanation:** The `FromConfig` type class defines how to extract a value of type `a` from a `Map String String`. Each instance implements the conversion for its type. `reads` is used for `Int` parsing (returns a [list](/glossary/) of successful parses). The `Either String a` return type provides explicit error messages.
 
 ## Common Mistakes
 
@@ -3415,7 +3415,7 @@ getDebug = fromConfig config "debug"  -- Right True
 
 ## Cross-References
 
-- [Types and Functions](/01-basics/1_types-and-functions/) - How parametric polymorphism works alongside type class constraints
+- [Types and Functions](/01-basics/1_types-and-functions/) - How [parametric polymorphism](/glossary/) works alongside type class constraints
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - How Functor, Applicative, and Monad form a type class hierarchy
 - [Advanced Types](/05-advanced/1_advanced-types/) - Higher-kinded types and type families that extend type class programming
 
@@ -3437,7 +3437,7 @@ URL: https://haskell.wyattau.com/04-monads/monads-and-functors/
 
 ## The Monad Concept
 
-A monad is a design pattern for structuring computations. In Haskell, a monad wraps a value in a
+A [monad](/glossary/) is a design pattern for structuring computations. In [Haskell](/glossary/), a monad wraps a value in a
 computational context that defines how operations chain together. Each monad provides its own rules
 for sequencing and combining computations.
 
@@ -3727,7 +3727,7 @@ runMoves = execState (mapM_ move) (0, 0)
 
 ## Reader Monad
 
-The `Reader` monad provides access to a shared read-only environment. It is useful for
+The `Reader` monad provides access to a shared [read](/glossary/)-only environment. It is useful for
 configuration, dependency injection, and computations that need access to a common context:
 
 ```haskell
@@ -3930,7 +3930,7 @@ main = do
 
 ### Alternative
 
-`Alternative` provides a choice operation for Applicative functors:
+`Alternative` provides a choice operation for [Applicative](/glossary/) functors:
 
 ```haskell
 class Applicative f => Alternative f where
@@ -3982,7 +3982,7 @@ findValue k = msum [lookup1 k map1, lookup2 k map2]
 
 ## Kleisli Composition
 
-Kleisli composition (`<=<` and `>=>`) composes monadic functions:
+Kleisli [composition](/glossary/) (`<=<` and `>=>`) composes monadic functions:
 
 ```haskell
 -- Kleisli arrow: a -> m b
@@ -4114,9 +4114,9 @@ runApp config state action =
 
 ## Intuition
 
-Monads are like containers with rules. A Maybe monad is a box that might be empty. An IO monad is a box that performs side effects. The rules say how to put values into the box (return) and how to chain operations on boxed values (>>=). Understanding monads is like understanding how to work with packages: you must follow the shipping rules to move items safely.
+Monads are like containers with rules. A [Maybe monad](/glossary/) is a box that might be empty. An [IO monad](/glossary/) is a box that performs side effects. The rules say how to put values into the box (return) and how to chain operations on boxed values (>>=). Understanding monads is like understanding how to work with packages: you must follow the shipping rules to move items safely.
 
-The do notation is like a recipe. Each line in a do block is a step, and the monad handles the plumbing between steps. Without do notation, you would chain operations manually with >>=. With do notation, it reads like a normal sequential program, even though the underlying operations might be doing something complex like handling failures or performing I/O.
+The [do notation](/glossary/) is like a recipe. Each line in a do block is a step, and the monad handles the plumbing between steps. Without do notation, you would chain operations manually with >>=. With do notation, it reads like a normal sequential program, even though the underlying operations might be doing something complex like handling failures or performing I/O.
 
 ## Worked Examples
 
@@ -4148,7 +4148,7 @@ computeSuccess = do
 -- computeSuccess => Just 7.25
 ```
 
-**Explanation:** The `do` notation chains `Maybe` computations. If any step returns `Nothing`, the entire chain short-circuits. The final `return` wraps the result in `Just`. This eliminates manual pattern matching at each step.
+**Explanation:** The `do` notation chains `Maybe` computations. If any step returns `Nothing`, the entire chain short-circuits. The final `return` wraps the result in `Just`. This eliminates manual [pattern matching](/glossary/) at each step.
 
 ---
 
@@ -4163,7 +4163,7 @@ computeSuccess = do
 
 ### Example 2: State Monad for a Counter
 
-**Problem:** Use the State monad to build a counter that increments and decrements, threading state through pure computations.
+**Problem:** Use the [State monad](/glossary/) to build a counter that increments and decrements, threading state through pure computations.
 
 ```haskell
 import Control.Monad.State
@@ -4213,7 +4213,7 @@ counterProgram = do
 
 ### Example 3: List Monad for Non-Deterministic Computing
 
-**Problem:** Use the list monad to generate all possible combinations of dice rolls.
+**Problem:** Use the [list](/glossary/) monad to generate all possible combinations of dice rolls.
 
 ```haskell
 import Control.Monad (guard)
@@ -4255,7 +4255,7 @@ pythagoreanTriples = do
 
 ### Example 4: Writer Monad for Logging
 
-**Problem:** Use the Writer monad to compute a value while accumulating log messages.
+**Problem:** Use the [Writer monad](/glossary/) to compute a value while accumulating log messages.
 
 ```haskell
 import Control.Monad.Writer
@@ -4288,7 +4288,7 @@ combined = do
 
 ## Common Mistakes
 
-**Confusing `fmap` with monadic bind `>>=`.** `fmap` applies a pure function inside a functor: `fmap f x` wraps `f` over the value. The bind operator `>>=` threads an effectful computation: `x >>= f` unwraps `x`, applies `f` (which produces a new monadic value), and combines the effects. Using `fmap` when you need `>>=` gives type errors.
+**Confusing `fmap` with monadic bind `>>=`.** `fmap` applies a [pure function](/glossary/) inside a [functor](/glossary/): `fmap f x` wraps `f` over the value. The bind operator `>>=` threads an effectful computation: `x >>= f` unwraps `x`, applies `f` (which produces a new monadic value), and combines the effects. Using `fmap` when you need `>>=` gives type errors.
 
 **Assuming all monads compose automatically.** Different monads do not automatically stack. To combine effects (like Maybe and IO), you need monad transformers like `MaybeT IO`. Writing a do-block that mixes `Maybe` and `IO` actions directly does not work because they are different monadic types.
 
@@ -4296,7 +4296,7 @@ combined = do
 
 ## Cross-References
 
-- [Type Classes](/03-type-classes/1_type-classes/) - How Functor, Applicative, and Monad form a type class hierarchy
+- [Type Classes](/03-type-classes/1_type-classes/) - How Functor, Applicative, and Monad form a [type class](/glossary/) hierarchy
 - [Pattern Matching](/02-pattern-matching/1_pattern-matching/) - How pattern matching on Maybe and Either enables monadic error handling
 - [Concurrency](https://ruby.wyattau.com/05-advanced/concurrency/) - How IO monad and STM provide composable concurrency primitives
 
@@ -4318,7 +4318,7 @@ URL: https://haskell.wyattau.com/05-advanced/advanced-types/
 
 ## Algebraic Data Types Revisited
 
-Algebraic data types (ADTs) in Haskell are the foundation of its type system. They combine **sum
+Algebraic data types (ADTs) in [Haskell](/glossary/) are the foundation of its type system. They combine **sum
 types** (multiple constructors, one is chosen) and **product types** (a constructor holds multiple
 fields):
 
@@ -4442,7 +4442,7 @@ getString _            = Nothing
 
 ## DataKinds
 
-The `DataKinds` extension promotes data types to the **kind** level, allowing types to be used as
+The `DataKinds` extension promotes data types to the **[kind](/glossary/)** level, allowing types to be used as
 type parameters:
 
 ```haskell
@@ -4732,7 +4732,7 @@ withFile :: FilePath -> (forall h. h -> IO a) -> IO a
 
 ## Associated Types
 
-Associated types (synonym families in type classes) link a type family to a type class:
+Associated types (synonym families in type classes) link a [type family](/glossary/) to a [type class](/glossary/):
 
 ```haskell
 {-# LANGUAGE TypeFamilies #-}
@@ -4950,7 +4950,7 @@ data Person = Person
 
 ## Type System Best Practices
 
-1. **Prefer newtype over data** when wrapping a single type: zero runtime overhead and clearer
+1. **Prefer [newtype](/glossary/) over data** when wrapping a single type: zero runtime overhead and clearer
    intent.
 2. **Use phantom types** to encode invariants in the type system without runtime cost.
 3. **Prefer GADTs** when constructors should produce different result types.
@@ -4958,11 +4958,11 @@ data Person = Person
 5. **Use functional dependencies** for simpler constraints on multi-parameter type classes.
 6. **Keep type-level programming simple**: complex type-level code is hard to debug and understand.
 7. **Document kind signatures** when working with DataKinds.
-8. **Use Template Haskell sparingly**: it can make code harder to read and debug.
+8. **Use Template Haskell sparingly**: it can make code harder to [read](/glossary/) and debug.
 
 ## Intuition
 
-Phantom types are like invisible labels. They add type information without adding runtime data. A phantom type parameter does not appear in the value, but the compiler uses it to enforce constraints at compile time. This is like having a secret code that only the compiler can read.
+Phantom types are like invisible labels. They add type information without adding runtime data. A [phantom type](/glossary/) parameter does not appear in the value, but the compiler uses it to enforce constraints at compile time. This is like having a secret code that only the compiler can read.
 
 GADTs are like typed constructors. Each constructor can return a different specific type, not just the generic type. This is like a factory where each machine produces a different product, and the type system knows exactly which product each machine makes.
 
@@ -4970,13 +4970,13 @@ GADTs are like typed constructors. Each constructor can return a different speci
 
 - [Type Classes](/03-type-classes/1_type-classes/) - How type families and GADTs extend the type class system
 - [Types and Functions](/01-basics/1_types-and-functions/) - How kind polymorphism and type-level programming build on basic type concepts
-- [Monads and Functors](/04-monads/1_monads-and-functors/) - How monad transformers and indexed types compose monadic effects
+- [Monads and Functors](/04-monads/1_monads-and-functors/) - How [monad](/glossary/) transformers and indexed types compose monadic effects
 
 ## Common Mistakes
 
 **Confusing type synonyms with new types.** A `type` declaration creates an alias (interchangeable with the original). A `newtype` declaration creates a distinct type at compile time with zero runtime overhead. Students often use `type` when they need compile-time type safety, which `newtype` provides.
 
-**Forgetting that GADT pattern matching refines types.** When you pattern match on a GADT constructor, the type variable is refined in that branch. This allows type-safe operations that would otherwise be impossible. Students sometimes ignore the type refinement, missing the whole point of GADTs.
+**Forgetting that GADT [pattern matching](/glossary/) refines types.** When you pattern match on a GADT constructor, the type variable is refined in that branch. This allows type-safe operations that would otherwise be impossible. Students sometimes ignore the type refinement, missing the whole point of GADTs.
 
 **Overusing type families when simpler type classes suffice.** Type families associate types with type constructors, enabling type-level computation. However, they add complexity. Students often reach for type families when a simple type class with associated types would solve the problem more evidently.
 
@@ -5000,7 +5000,7 @@ URL: https://haskell.wyattau.com/05-advanced/concurrency/
 independent tasks that may interleave execution. **Parallelism** means doing many things at once --
 executing tasks simultaneously on multiple CPU cores.
 
-Haskell excels at both because of its pure functional nature: pure functions have no shared mutable
+[Haskell](/glossary/) excels at both because of its pure functional nature: pure functions have no shared mutable
 state, so concurrent execution is inherently safe. The only shared mutable state in Haskell lives in
 monadic contexts (like `IORef` or `MVar`), and Haskell provides safe abstractions for managing it.
 
@@ -5224,7 +5224,7 @@ conditions, and livelocks that plague lock-based concurrency.
 
 ### TVar: Transactional Variables
 
-`TVar` is a variable that can be read and modified within an STM transaction:
+`TVar` is a variable that can be [read](/glossary/) and modified within an STM transaction:
 
 ```haskell
 import Control.Concurrent.STM
@@ -5351,7 +5351,7 @@ readTQueue (TQueue readEnd writeEnd) = do
 ### STM Guidelines
 
 1. **Keep transactions short**: Long transactions increase contention and retry overhead
-2. **Only use side effects outside STM**: The `STM` monad must be pure (no IO inside)
+2. **Only use side effects outside STM**: The `STM` [monad](/glossary/) must be pure (no IO inside)
 3. **Use `retry` instead of polling**: Let the runtime wake the transaction when data changes
 4. **Prefer `STM` over `MVar` for complex coordination**: STM composes better than locks
 5. **Avoid `unsafeIOToSTM`**: It breaks the guarantees that STM provides
@@ -5658,13 +5658,13 @@ ghc -O2 -threaded -rtsopts -with-rtsopts=-N MyProgram.hs
 
 ## Intuition
 
-Haskell concurrency is like a busy restaurant kitchen. Each chef (green thread) works independently, and the head chef (scheduler) coordinates them. Haskell's lightweight threads are like having many part-time chefs: they are cheap to create and can be assigned to different stations as needed.
+Haskell concurrency is like a busy restaurant kitchen. Each chef (green thread) works independently, and the [head](/glossary/) chef (scheduler) coordinates them. Haskell's lightweight threads are like having many part-time chefs: they are cheap to create and can be assigned to different stations as needed.
 
-STM (Software Transactional Memory) is like a bank transaction. You write your changes to a temporary log, and if everything looks good, you commit. If someone else made a conflicting change, you roll back and try again. This atomic approach prevents the kind of data corruption that happens when two people try to update the same record at the same time.
+STM (Software Transactional Memory) is like a bank transaction. You write your changes to a temporary log, and if everything looks good, you commit. If someone else made a conflicting change, you roll back and try again. This atomic approach prevents the [kind](/glossary/) of data corruption that happens when two people try to update the same record at the same time.
 
 ## Cross-References
 
-- [Monads and Functors](/04-monads/1_monads-and-functors/) - How IO monad and STM provide the foundation for composable concurrency
+- [Monads and Functors](/04-monads/1_monads-and-functors/) - How [IO monad](/glossary/) and STM provide the foundation for composable concurrency
 - [Types and Functions](/01-basics/1_types-and-functions/) - How pure functions and immutability simplify concurrent reasoning
 - [Advanced Types](/05-advanced/1_advanced-types/) - How type-level guarantees can enforce thread safety at compile time
 
@@ -5685,20 +5685,20 @@ URL: https://haskell.wyattau.com/about/
 
 ## About Wyatt's Notes, Haskell
 
-Wyatt's Notes provides thorough study materials for Haskell programming. These notes cover Haskell's type system, monads, type classes, and functional programming paradigms, building the skills needed for pure functional programming and academic computer science.
+Wyatt's Notes provides thorough study materials for [Haskell](/glossary/) programming. These notes cover Haskell's type system, monads, type classes, and functional programming paradigms, building the skills needed for pure functional programming and academic computer science.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Haskell and functional programming theory. Content follows a structured progression from basic syntax through monads to advanced type-level programming.
 
-Materials emphasise Haskell's purity, lazy evaluation, and the algebraic type system that makes Haskell uniquely expressive. Every concept includes practical examples and connects to the theoretical foundations from category theory and type theory.
+Materials emphasise Haskell's purity, [lazy evaluation](/glossary/), and the algebraic type system that makes Haskell uniquely expressive. Every concept includes practical examples and connects to the theoretical foundations from category theory and type theory.
 
 ### What You'll Find
 
-- **Language fundamentals** covering syntax, types, and pattern matching
-- **Type classes** with polymorphism, instances, and deriving
-- **Monads** covering IO, Maybe, List, and monad transformers
-- **Functional programming** with higher-order functions and composition
+- **Language fundamentals** covering syntax, types, and [pattern matching](/glossary/)
+- **Type classes** with polymorphism, instances, and [deriving](/glossary/)
+- **Monads** covering IO, Maybe, [List](/glossary/), and [monad](/glossary/) transformers
+- **Functional programming** with higher-order functions and [composition](/glossary/)
 - **Advanced types** including GADTs, type families, and dependent types
 
 ### Credentials
@@ -5802,9 +5802,9 @@ URL: https://haskell.wyattau.com/before-you-begin/
 }
 </script>
 
-Haskell is not a new syntax for the same programming. It is a different model of
+[Haskell](/glossary/) is not a new syntax for the same programming. It is a different model of
 what a program *is*: not a sequence of commands that mutate state, but a single
-expression whose value is computed by evaluating subexpressions. Every idea on
+[expression](/glossary/) whose value is computed by evaluating subexpressions. Every idea on
 this page exists because that model removes something imperative programming
 takes for granted; statements, mutation, loops, order of execution; and the
 removal is what makes Haskell code reasonable-about: if a function is pure, you
@@ -5817,7 +5817,7 @@ whether to skip.
 
 ## Intuition
 
-In an imperative language, a program is a list of instructions the machine
+In an imperative language, a program is a [list](/glossary/) of instructions the machine
 follows in order, and each instruction can change the world; reassign a
 variable, print, write a file. In Haskell, a program *is* a value: an expression
 evaluated by substituting definitions, the way mathematics evaluates
@@ -5825,7 +5825,7 @@ $f(2)$ by substituting $f(x) = x^2$. There is no "now" in the language; there is
 only what each expression equals.
 
 The consequences cascade. No reassignment means no loop counters; loops become
-*recursion*. No order of evaluation among independent parts means the compiler
+*[recursion](/glossary/)*. No order of evaluation among independent parts means the compiler
 may run anything lazily or in parallel; and cannot break your program by doing
 so. No mutation means a value, once computed, never changes; which is why
 concurrent Haskell programs do not corrupt shared state. Each removal is a gain
@@ -5856,7 +5856,7 @@ result = sum (map (* 10) (filter even [1, 2, 3, 4]))
 -- = sum (map (*10) [2,4]) = sum [20,40] = 60
 ```
 
-Read the pipeline right to left: filter the evens, multiply each by ten, sum.
+[Read](/glossary/) the pipeline right to left: filter the evens, multiply each by ten, sum.
 Every piece is a standard function, `map` and `filter` among them, and the
 definition composes them. There is no `result` variable being reassigned; the
 expression *equals* 60 the way $2 + 2$ equals 4.
@@ -5886,8 +5886,8 @@ add x y = x + y
 ```
 
 Read `->` as right-associative: `Integer -> (Integer -> Integer)`; `add` takes
-one integer and returns a *function* that takes another. This is **currying**,
-and it is why partial application is free:
+one integer and returns a *function* that takes another. This is **[currying](/glossary/)**,
+and it is why [partial application](/glossary/) is free:
 
 ```haskell
 inc :: Integer -> Integer
@@ -5905,7 +5905,7 @@ takes one argument at a time.
 $=$ of mathematics.
 
 **Definition.** **Recursion** is a function calling itself on a smaller input,
-with a base case that stops the recursion. Recursion replaces every loop.
+with a [base case](/glossary/) that stops the recursion. Recursion replaces every loop.
 
 ```haskell
 -- Sum a list. The base case is the empty list; the step peels one element.
@@ -5914,7 +5914,7 @@ sumList []     = 0
 sumList (x:xs) = x + sumList xs
 ```
 
-The `(x:xs)` pattern matches a non-empty list, binding `x` to the head and `xs`
+The `(x:xs)` pattern matches a non-empty list, binding `x` to the [head](/glossary/) and `xs`
 to the rest. Tracing `sumList [1,2,3]`:
 
 ```
@@ -5942,7 +5942,7 @@ tested in isolation.
 
 ## 4. Higher-order functions
 
-**Definition.** A **higher-order function** takes functions as arguments or
+**Definition.** A **[higher-order function](/glossary/)** takes functions as arguments or
 returns them as results. Since functions are values, they are passed like any
 other.
 
@@ -6006,7 +6006,7 @@ the [rest of this track](/) spends its time on pure functions and types, with
 `24`. (2) `Int -> Int -> Int`; or, read curried, `Int -> (Int -> Int)`.
 (3) `productList [] = 1; productList (x:xs) = x * productList xs`; base case 1
 because multiplication's identity is 1. (4) `map`'s arguments are the function
-`(\x -> x + 1)`; an anonymous function, a lambda; and the list `[1, 2, 3]`.
+`(\x -> x + 1)`; an anonymous function, a [lambda](/glossary/); and the list `[1, 2, 3]`.
 (5) Because a pure expression's value depends only on its subexpressions'
 values: with no effects to reorder, any evaluation order yields the same value,
 which is what referential transparency states. (6) `1 - (2 - (3 - 0))` =
@@ -6038,17 +6038,17 @@ import { flashcardData } from '@/data/flashcards/haskell/flashcards-haskell-adva
 
 ## Advanced Haskell Flashcards
 
-15 flashcards covering advanced Haskell concepts. Tap a card to reveal the answer.
+15 flashcards covering advanced [Haskell](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Advanced Haskell is about abstraction at the highest level. Functors, applicatives, and monads form a hierarchy of computational effects, each builds on the previous, adding power. Monad transformers stack effects (e.g., Reader + State + IO) to build complex programs from simple, composable parts. Lenses let you focus deep into nested data structures immutably, like a surgical tool for updating one part of a record without touching the rest.
+Advanced Haskell is about abstraction at the highest level. Functors, applicatives, and monads form a hierarchy of computational effects, each builds on the previous, adding power. [Monad](/glossary/) transformers stack effects (e.g., Reader + State + IO) to build complex programs from simple, composable parts. Lenses let you focus deep into nested data structures immutably, like a surgical tool for updating one part of a record without touching the rest.
 
 ## How to Use These Flashcards
 
-**First pass:** Go through all 15 cards without rating, just flip and read. Advanced concepts often require multiple passes before clicking.
+**First pass:** Go through all 15 cards without rating, just flip and [read](/glossary/). Advanced concepts often require multiple passes before clicking.
 
 **Type-driven development:** Haskell's type system encodes vast amounts of information. Practice reading type signatures and predicting what a function does before seeing the implementation.
 
@@ -6056,11 +6056,11 @@ Advanced Haskell is about abstraction at the highest level. Functors, applicativ
 
 **Common Pitfalls**
 
-- **Monad transformer order matters**: `StateT s (ReaderT r IO) a` behaves differently from `ReaderT r (StateT s IO) a`the outer transformer runs first, and mixing up the order changes which effects are visible where.
-- **Phantom types misuse**: A phantom type parameter (one not used in the type's definition) can enforce invariants at compile time, but forgetting to include it in data constructors leads to unsatisfiable constraints.
-- **Lens overuse**: Deep lens chains can be hard to read and debug, sometimes a plain pattern match or function composition is clearer.
+- **[Monad transformer](/glossary/) order matters**: `StateT s (ReaderT r IO) a` behaves differently from `ReaderT r (StateT s IO) a`the outer transformer runs first, and mixing up the order changes which effects are visible where.
+- **Phantom types misuse**: A [phantom type](/glossary/) parameter (one not used in the type's definition) can enforce invariants at compile time, but forgetting to include it in data constructors leads to unsatisfiable constraints.
+- **[Lens](/glossary/) overuse**: Deep lens chains can be hard to read and debug, sometimes a plain pattern match or function [composition](/glossary/) is clearer.
 - **Stack overflow from lazy IO:** Using lazy I/O (`readFile, hGetContents`) without forcing evaluation can cause the entire file to be held in memory as a thunk chain. Use strict I/O or `BangPatterns` for large files.
-- **Type family exhaustiveness:** Forgetting to add all cases to a closed type family leads to runtime errors when unexpected types are used. Always add a catch-all or document the complete set of cases.
+- **[Type family](/glossary/) exhaustiveness:** Forgetting to add all cases to a closed type family leads to runtime errors when unexpected types are used. Always add a catch-all or document the complete set of cases.
 
 ## Study Tips
 
@@ -6069,7 +6069,7 @@ Advanced Haskell is about abstraction at the highest level. Functors, applicativ
 - **Read the lens library source:** The lens package is a masterclass in Haskell abstraction. Studying how `makeLenses` generates code reveals advanced metaprogramming patterns.
 - **Implement a monad transformer from scratch:** Writing `StateT, ReaderT`or `WriterT` manually builds understanding of how transformers compose effects.
 - **Study the free monad pattern:** Free monads separate program description from interpretation. Understanding this pattern opens up DSL design and program analysis techniques.
-- **Practise with Foldable and Traversable:** These type classes generalise list operations to any structure. Understanding them unlocks powerful generic programming patterns.
+- **Practise with [Foldable](/glossary/) and [Traversable](/glossary/):** These type classes generalise [list](/glossary/) operations to any structure. Understanding them unlocks powerful generic programming patterns.
 
 ---
 
@@ -6105,29 +6105,29 @@ import { flashcardData } from '@/data/flashcards/haskell/flashcards-haskell-basi
 
 ## Haskell Basics Flashcards
 
-15 flashcards covering core Haskell concepts. Tap a card to reveal the answer.
+15 flashcards covering core [Haskell](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Haskell is the language where "if it compiles, it probably works." Pure functions guarantee that the same inputs always produce the same output, no hidden state, no surprises. Lazy evaluation means expressions are not computed until their results are actually needed, which enables elegant infinite lists but can cause space leaks if you're not careful. The type system is your compiler-verified documentation.
+Haskell is the language where "if it compiles, it probably works." Pure functions guarantee that the same inputs always produce the same output, no hidden state, no surprises. [Lazy evaluation](/glossary/) means expressions are not computed until their results are actually needed, which enables elegant infinite lists but can cause space leaks if you're not careful. The type system is your compiler-verified documentation.
 
 ## How to Use These Flashcards
 
-**First pass:** Go through all 15 cards without rating, just flip and read. This familiarises you with the content and identifies weak areas.
+**First pass:** Go through all 15 cards without rating, just flip and [read](/glossary/). This familiarises you with the content and identifies weak areas.
 
-**Active recall:** Before flipping, try to write the type signature or implementation from memory. Haskell's type system makes this especially effective, you can verify your mental model against the actual type.
+**Active recall:** Before flipping, try to write the [type signature](/glossary/) or implementation from memory. Haskell's type system makes this especially effective, you can verify your mental model against the actual type.
 
-**Code practice:** After reviewing a card, open GHCi and experiment with the concept. Type inference is your friend, let the compiler check your understanding.
+**Code practice:** After reviewing a card, open GHCi and experiment with the concept. [Type inference](/glossary/) is your friend, let the compiler check your understanding.
 
 ## Common Pitfalls
 
-- **Lazy evaluation traps**: Building a large thunk (unevaluated expression) by accumulating list operations without forcing evaluation, this causes stack overflow on large datasets. Use `foldl'` (strict) instead of `foldl` (lazy).
+- **Lazy evaluation traps**: Building a large thunk (unevaluated [expression](/glossary/)) by accumulating [list](/glossary/) operations without forcing evaluation, this causes stack overflow on large datasets. Use `foldl'` (strict) instead of `foldl` (lazy).
 - **Infinite types**: Writing a function that produces an infinite type (e.g., `f x = f (f x)`), the compiler rejects this because it cannot determine a finite type.
-- **Monad confusion**: Trying to use `do` notation without understanding that it's just syntactic sugar for `(>>=)` and `(>>)`the monad laws still apply.
+- **[Monad](/glossary/) confusion**: Trying to use `do` notation without understanding that it's just syntactic sugar for `(>>=)` and `(>>)`the monad laws still apply.
 - **Non-exhaustive patterns**: Forgetting to handle all cases in a pattern match, the compiler warns about this, but runtime crashes occur if the warning is ignored.
-- **Type class ambiguity**: Writing a function that uses a type class method without a concrete type signature, the compiler cannot determine which instance to use.
+- **[Type class](/glossary/) ambiguity**: Writing a function that uses a type class method without a concrete type signature, the compiler cannot determine which [instance](/glossary/) to use.
 
 ## Study Tips
 
@@ -6353,10 +6353,10 @@ URL: https://haskell.wyattau.com/hub/
 </script>
 
 :::note[New to functional programming? Start here]
-If your background is an imperative language -- Python, Java, C -- read
+If your background is an imperative language -- Python, Java, C -- [read](/glossary/)
 **[Before You Begin: The Ideas Haskell Assumes](/before-you-begin/)** first. It
 rebuilds expressions-versus-statements, types as contracts, immutability,
-recursion as the loop, and higher-order functions from the ground up, and ends
+[recursion](/glossary/) as the loop, and higher-order functions from the ground up, and ends
 with a self-test so confident readers can skip by assessment.
 :::
 
@@ -6380,7 +6380,7 @@ with a self-test so confident readers can skip by assessment.
 
 ## Why This Guide Exists
 
-Haskell is a purely functional programming language with a strong static type system. It enforces purity, functions have no side effects, and uses laziness by default. These constraints lead to code that is concise, composable, and provably correct. Haskell's type system, including type classes, algebraic data types, and higher-kinded types, enables powerful abstractions that other languages cannot express.
+[Haskell](/glossary/) is a purely functional programming language with a strong static type system. It enforces purity, functions have no side effects, and uses laziness by default. These constraints lead to code that is concise, composable, and provably correct. Haskell's type system, including type classes, algebraic data types, and higher-kinded types, enables powerful abstractions that other languages cannot express.
 
 This hub page maps every resource on this site. The learning path takes you from Haskell's core syntax through the type system, monads, and advanced functional patterns, building a thorough understanding of how to think in Haskell.
 
@@ -6422,23 +6422,23 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Functional Programming Fundamentals
 
-Haskell is the purest functional programming language in mainstream use. Functions are first-class citizens, higher-order functions are ubiquitous, and pattern matching replaces most control flow. Understanding Haskell's functional paradigm is the foundation for everything else.
+Haskell is the purest functional programming language in mainstream use. Functions are first-class citizens, higher-order functions are ubiquitous, and [pattern matching](/glossary/) replaces most control flow. Understanding Haskell's functional paradigm is the foundation for everything else.
 
 ### Topic Notes
 
 - [Introduction to Haskell](/00-intro/1_haskell-intro/), what Haskell is, purity, and the toolchain
 - Syntax Basics, function definitions, guards, and where clauses
-- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, fold, and function composition
-- Currying and Partial Application, all functions take one argument, function application
-- Laziness, lazy evaluation, infinite data structures, and thunks
-- Lists and Recursion, list comprehension, pattern matching, and recursive data structures
+- [Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, [fold](/glossary/), and function [composition](/glossary/)
+- [Currying](/glossary/) and [Partial Application](/glossary/), all functions take one argument, [function application](/glossary/)
+- Laziness, [lazy evaluation](/glossary/), infinite data structures, and thunks
+- Lists and Recursion, [list](/glossary/) comprehension, pattern matching, and recursive data structures
 - [Pattern Matching](/02-pattern-matching/1_pattern-matching/), the pattern matching track, case expressions, and destructuring
 
 ### Key Concepts
 
 **Currying**, Every Haskell function takes exactly one argument and returns one result. A function that appears to take two arguments actually takes one argument and returns a function that takes the second argument. This enables partial application: `map (+1)` applies `+1` to every element.
 
-**Laziness**, Haskell evaluates expressions only when their values are needed. This enables infinite data structures and eliminates unnecessary computation. `take 5 [1..]` produces the first five integers from an infinite list without computing the entire list.
+**Laziness**, Haskell evaluates expressions only when their values are needed. This enables infinite data structures and eliminates unnecessary computation. `take 5 [1..]` produces the first five integers from an [infinite list](/glossary/) without computing the entire list.
 
 **Pattern matching**, Destructure values and dispatch on their shape. `head (x:xs) = x` matches a non-empty list and binds the first element to `x`. Pattern matching replaces if/else chains with concise, declarative code.
 
@@ -6452,18 +6452,18 @@ Haskell's type system is one of its greatest strengths. Types are inferred, you 
 
 - [Types and Functions](/01-basics/1_types-and-functions/), the basics track, types and function signatures first
 - Basic Types, Int, Integer, Float, Double, Bool, Char, and String
-- Type Inference, how the compiler deduces types
+- [Type Inference](/glossary/), how the compiler deduces types
 - Type Annotations, explicit type signatures and why they matter
-- Parametric Polymorphism, type variables and generic functions
-- Higher-Kinded Types, kind inference and type constructors
+- [Parametric Polymorphism](/glossary/), type variables and generic functions
+- Higher-Kinded Types, [kind](/glossary/) inference and type constructors
 
 ### Key Concepts
 
-**Type inference**, Haskell deduces the most general type for every expression. You can write programs without type annotations, and the compiler will figure out the types. However, adding type signatures improves readability and error messages.
+**Type inference**, Haskell deduces the most general type for every [expression](/glossary/). You can write programs without type annotations, and the compiler will figure out the types. However, adding type signatures improves readability and error messages.
 
 **Parametric polymorphism**, A function with type variable `a` works for any type. `id :: a -> a` is the identity function, it works for integers, strings, lists, or any other type. The implementation cannot inspect the value because it knows nothing about the type.
 
-**Higher-kinded types**, Types can be parameterized by type constructors, not just types. `Functor f => (a -> b) -> f a -> f b` works for any type constructor `f` that implements Functor, lists, Maybe, IO, or custom types. This enables generic programming over type constructors.
+**Higher-kinded types**, Types can be parameterized by type constructors, not just types. `Functor f => (a -> b) -> f a -> f b` works for any type constructor `f` that implements [Functor](/glossary/), lists, Maybe, IO, or custom types. This enables generic programming over type constructors.
 
 ---
 
@@ -6473,10 +6473,10 @@ Type classes define interfaces for groups of types. They are similar to interfac
 
 ### Topic Notes
 
-- [Type Classes](/03-type-classes/1_type-classes/), the type classes track from Eq to Monad
-- Type Class Basics, defining type classes, deriving instances
-- [Standard Type Classes](https://java.wyattau.com/03-object-oriented/classes/), Eq, Ord, Show, Read, Num, Functor, Applicative, Monad
-- Instance Resolution, how the compiler finds the right instance
+- [Type Classes](/03-type-classes/1_type-classes/), the type classes track from Eq to [Monad](/glossary/)
+- [Type Class](/glossary/) Basics, defining type classes, [deriving](/glossary/) instances
+- [Standard Type Classes](https://java.wyattau.com/03-object-oriented/classes/), Eq, Ord, [Show](/glossary/), Read, Num, Functor, [Applicative](/glossary/), Monad
+- [Instance](/glossary/) Resolution, how the compiler finds the right instance
 - [Multi-Parameter Type Classes](https://java.wyattau.com/03-object-oriented/classes/) and functional dependencies
 
 ### Key Concepts
@@ -6497,7 +6497,7 @@ Algebraic data types (ADTs) model data by combining types. Sum types represent a
 
 - Sum Types, data declarations with multiple constructors
 - Product Types, records and positional constructors
-- Newtype, zero-cost type wrappers for safety and clarity
+- [Newtype](/glossary/), zero-cost type wrappers for safety and clarity
 - Recursive Types, lists, trees, and other recursive structures
 
 ### Key Concepts
@@ -6517,15 +6517,15 @@ Monads are the most discussed and least understood concept in Haskell. They are 
 ### Topic Notes
 
 - [Monads and Functors](/04-monads/1_monads-and-functors/), the monads track, Functor through Monad in one progression
-- Monad Basics, return, bind (>>=), and do notation
-- IO Monad, sequencing side effects in a pure language
+- Monad Basics, return, [bind (>>=)](/glossary/), and [do notation](/glossary/)
+- [IO Monad](/glossary/), sequencing side effects in a pure language
 - Maybe and Either, monadic error handling
-- State Monad, threading state through computations
+- [State Monad](/glossary/), threading state through computations
 - Monad Transformers, combining monadic effects
 
 ### Key Concepts
 
-**The Monad type class**, `class Monad m where return :: a -> m a; (>>=) :: m a -> (a -> m b) -> m b`. `return` wraps a value in a monadic context. `>>=` (bind) chains monadic computations. Do notation is syntactic sugar for bind chains.
+**The [Monad type class](/glossary/)**, `class Monad m where return :: a -> m a; (>>=) :: m a -> (a -> m b) -> m b`. `return` wraps a value in a monadic context. `>>=` (bind) chains monadic computations. Do notation is syntactic sugar for bind chains.
 
 **The IO monad**, IO is a type that represents side effects. A function of type `IO String` describes an action that produces a String but does not execute until the runtime runs it. This keeps Haskell pure, side effects are described, not executed.
 
@@ -6541,9 +6541,9 @@ These topics cover Haskell's deeper layers, applicatives, monoids, lenses, and p
 
 - [Advanced Types](/05-advanced/1_advanced-types/), the advanced track, GADTs and the algebra of types
 - Applicative Functors, pure, (<*>), and applicative style
-- Monoids and Folds, Monoid type class, foldMap, and monoidal aggregation
+- Monoids and Folds, [Monoid](/glossary/) type class, foldMap, and monoidal aggregation
 - Lenses, focusing on parts of nested data structures
-- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), QuickCheck, Arbitrary, and generative testing
+- [Property-Based Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), [QuickCheck](/glossary/), [Arbitrary](/glossary/), and generative testing
 
 ### Key Concepts
 
@@ -6642,7 +6642,7 @@ URL: https://haskell.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Haskell is a programming language with a rich type system and ecosystem. Work through the Haskell sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Intro, Monads, Pattern Matching and Type Classes, then check yourself with the practice problems for each topic.
+[Haskell](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Haskell sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Intro, Monads, [Pattern Matching](/glossary/) and Type Classes, then check yourself with the practice problems for each topic.
 
 ## Intuition
 
@@ -6654,7 +6654,7 @@ These notes are structured like a math textbook: each concept builds on the prev
 
 ### Mistake 1: Confusing `==` with `Eq` type class membership
 
-In Haskell, `==` is a method of the `Eq` type class and only works on types that implement `Eq`. Students sometimes try to use `==` on functions or other non-`Eq` types and get a compile error. Additionally, `==` compares structural equality, not reference equality. Two different lists with the same elements are equal: `[1,2,3] == [1,2,3]` is `True`.
+In Haskell, `==` is a method of the `Eq` [type class](/glossary/) and only works on types that implement `Eq`. Students sometimes try to use `==` on functions or other non-`Eq` types and get a compile error. Additionally, `==` compares structural equality, not reference equality. Two different lists with the same elements are equal: `[1,2,3] == [1,2,3]` is `True`.
 
 ### Mistake 2: Not handling all cases in pattern matching
 
@@ -6662,7 +6662,7 @@ Haskell requires exhaustive pattern matching. If you write a function that only 
 
 ### Mistake 3: Forgetting that Haskell is lazily evaluated
 
-Haskell evaluates expressions only when their values are needed (lazy evaluation). Students from strict languages sometimes expect expressions to be evaluated immediately. This means infinite lists are valid (`[1..]`), and `take 5 [1..]` works fine. However, it also means space leaks can occur when thunks accumulate. Use `seq` or strict data types (`Data.Vector`, `Data.ByteString`) when performance matters.
+Haskell evaluates expressions only when their values are needed ([lazy evaluation](/glossary/)). Students from strict languages sometimes expect expressions to be evaluated immediately. This means infinite lists are valid (`[1..]`), and `take 5 [1..]` works fine. However, it also means space leaks can occur when thunks accumulate. Use `seq` or strict data types (`Data.Vector`, `Data.ByteString`) when performance matters.
 
 ## Topics
 
@@ -6712,8 +6712,8 @@ Haskell evaluates expressions only when their values are needed (lazy evaluation
 ## Cross-References
 
 - [Haskell Introduction](00-intro/1_haskell-intro) - Language overview and functional programming foundations
-- [Types and Functions](01-basics/1_types-and-functions) - Type system basics and pure function definitions
-- [Monads and Functors](04-monads/1_monads-and-functors) - Applicative functors and monadic computation patterns
+- [Types and Functions](01-basics/1_types-and-functions) - Type system basics and [pure function](/glossary/) definitions
+- [Monads and Functors](04-monads/1_monads-and-functors) - [Applicative](/glossary/) functors and monadic computation patterns
 
 ---
 
@@ -6730,20 +6730,20 @@ URL: https://haskell.wyattau.com/intro/
 </script>
 
 :::note[New to functional programming? Start here]
-If your background is an imperative language -- Python, Java, C -- read
+If your background is an imperative language -- Python, Java, C -- [read](/glossary/)
 **[Before You Begin: The Ideas Haskell Assumes](/before-you-begin/)** first. It
 rebuilds expressions-versus-statements, types as contracts, immutability,
-recursion as the loop, and higher-order functions from the ground up, and ends
+[recursion](/glossary/) as the loop, and higher-order functions from the ground up, and ends
 with a self-test so confident readers can skip by assessment.
 :::
 
 ## Haskell
 
-Welcome to the Haskell notes. Haskell is a purely functional, lazily evaluated language with a strong static type system. Everything is an expression, side effects are managed through monads, and types are inferred unless you annotate them.
+Welcome to the [Haskell](/glossary/) notes. Haskell is a purely functional, lazily evaluated language with a strong static type system. Everything is an [expression](/glossary/), side effects are managed through monads, and types are inferred unless you annotate them.
 
 ## Why This Matters
 
-Haskell's approach to programming, purity, immutability, and referential transparency, forces you to think about program structure differently. Concepts learned in Haskell (monads, functors, type classes) directly transfer to other languages like Rust, Scala, and Kotlin. Understanding lazy evaluation helps you reason about performance and space leaks in any language.
+Haskell's approach to programming, purity, immutability, and referential transparency, forces you to think about program structure differently. Concepts learned in Haskell (monads, functors, type classes) directly transfer to other languages like Rust, Scala, and Kotlin. Understanding [lazy evaluation](/glossary/) helps you reason about performance and space leaks in any language.
 
 ## What You Will Learn
 
@@ -6755,15 +6755,15 @@ Haskell's approach to programming, purity, immutability, and referential transpa
 
 ## How to Get Started
 
-Install GHCup (<https://www.haskell.org/ghcup/>) to get GHC (the compiler), Cabal, and Stack. Start GHCi (`ghc`) and experiment with basic functions, pattern matching, and list comprehensions. The "Learn You a Haskell" tutorial (free online) is an excellent first resource. Work through exercises, reading Haskell without writing it does not build intuition.
+Install GHCup (<https://www.haskell.org/ghcup/>) to get GHC (the compiler), Cabal, and Stack. Start GHCi (`ghc`) and experiment with basic functions, [pattern matching](/glossary/), and [list](/glossary/) comprehensions. The "Learn You a Haskell" tutorial (free online) is an excellent first resource. Work through exercises, reading Haskell without writing it does not build intuition.
 
 ## Study Approach
 
-Start with the basics: pure functions, pattern matching, and list operations. Then move to type classes and algebraic data types. Monads come last, they are a consequence of understanding functors and applicatives, not a starting point. Use GHCi constantly to verify your mental model against the compiler's type inference.
+Start with the basics: pure functions, pattern matching, and list operations. Then move to type classes and algebraic data types. Monads come last, they are a consequence of understanding functors and applicatives, not a starting point. Use GHCi constantly to verify your mental model against the compiler's [type inference](/glossary/).
 
 ## Cross-References
 
-- **[Abstract Algebra](https://mathematics.wyattau.com/1-abstract-algebra/)**: Groups, rings, and fields, the algebraic structures that inspire Haskell's type class hierarchy.
+- **[Abstract Algebra](https://mathematics.wyattau.com/1-abstract-algebra/)**: Groups, rings, and fields, the algebraic structures that inspire Haskell's [type class](/glossary/) hierarchy.
 - **Category Theory**: Functors, natural transformations, and monads have their mathematical foundations here.
 
 Browse the content using the sidebar navigation on the left.
@@ -6814,9 +6814,9 @@ main = do
 
 **Confusing laziness with inefficiency:** Lazy evaluation delays computation until needed, which can save work (short-circuit evaluation, infinite data structures). But it can also cause space leaks when thunks accumulate. Strictness annotations (`BangPatterns`, `StrictData`) control this.
 
-**Assuming all Haskell code is pure:** The IO monad allows side effects (I/O, state, exceptions). Haskell is pure by default, but `IO` is a deliberate escape hatch. Understanding which code is pure and which is effectful is essential for reasoning about correctness.
+**Assuming all Haskell code is pure:** The [IO monad](/glossary/) allows side effects (I/O, state, exceptions). Haskell is pure by default, but `IO` is a deliberate escape hatch. Understanding which code is pure and which is effectful is essential for reasoning about correctness.
 
-**Overcomplicating simple problems:** Haskell beginners often reach for complex abstractions (monad transformers, free monads) when simpler solutions exist. Start with plain functions and basic types. Only add abstraction when you have a concrete need.
+**Overcomplicating simple problems:** Haskell beginners often reach for complex abstractions ([monad](/glossary/) transformers, free monads) when simpler solutions exist. Start with plain functions and basic types. Only add abstraction when you have a concrete need.
 
 ## Detailed Content
 
@@ -6852,7 +6852,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Haskell -- Interactive Practice
 
-10 auto-graded practice problems covering core Haskell concepts. Select an answer, submit, and
+10 auto-graded practice problems covering core [Haskell](/glossary/) concepts. Select an answer, submit, and
 review the explanation.
 
 ---
@@ -6895,19 +6895,19 @@ review the explanation.
 
 ## Intuition
 
-**Haskell's type system is your ally, not your enemy:** Strong static types catch errors before code runs. Pattern matching, algebraic data types, and type classes provide expressive power without sacrificing safety.
+**Haskell's type system is your ally, not your enemy:** Strong static types catch errors before code runs. [Pattern matching](/glossary/), algebraic data types, and type classes provide expressive power without sacrificing safety.
 
 **Why it matters:** Haskell's approach to types and pure functions leads to code that is easier to test, refactor, and reason about.
 
-**The key insight:** List comprehensions and higher-order functions (map, filter, fold) replace loops, thinking in transformations rather than iterations is the key to functional programming.
+**The key insight:** [List](/glossary/) comprehensions and higher-order functions (map, filter, [fold](/glossary/)) replace loops, thinking in transformations rather than iterations is the key to functional programming.
 
 ## Common Mistakes
 
 **Forgetting that Haskell uses 0-based indexing:** Lists and arrays in Haskell are indexed from 0. `xs !! 0` gives the first element. Using 1-based indexing from other languages causes off-by-one errors.
 
-**Confusing `=` (definition) with `==` (equality test):** `=` defines a name; `==` tests equality. Using `=` in a guard or comparison context is a syntax error. This is a common mistake for programmers from C-family languages.
+**Confusing `=` (definition) with `==` (equality test):** `=` defines a name; `==` tests equality. Using `=` in a [guard](/glossary/) or comparison context is a syntax error. This is a common mistake for programmers from C-family languages.
 
-**Ignoring the type checker:** Haskell has one of the most powerful type systems in mainstream use. When the type checker complains, it is almost always telling you something is wrong. Read the error message carefully, it in most cases points directly to the bug.
+**Ignoring the type checker:** Haskell has one of the most powerful type systems in mainstream use. When the type checker complains, it is almost always telling you something is wrong. [Read](/glossary/) the error message carefully, it in most cases points directly to the bug.
 
 ## See Also
 
@@ -6936,13 +6936,13 @@ URL: https://haskell.wyattau.com/practice-type-classes/
 
 ## Type Classes Practice
 
-5 exercises covering custom type classes, Functor/Applicative/Monad, monad transformers, type families, and GADTs.
+5 exercises covering custom type classes, [Functor](/glossary/)/[Applicative](/glossary/)/[Monad](/glossary/), monad transformers, type families, and GADTs.
 
 ---
 
 ### Exercise 1: Custom Type Classes
 
-**Problem:** Define a `Describable` type class with a `describe` method. Implement it for three types: `Color, Shape`and `Priority`. Then write a function that takes any `Describable` value and returns a formatted description string.
+**Problem:** Define a `Describable` [type class](/glossary/) with a `describe` method. Implement it for three types: `Color, Shape`and `Priority`. Then write a function that takes any `Describable` value and returns a formatted description string.
 
 ```haskell
 \{-# LANGUAGE DeriveGeneric #-\}
@@ -6983,7 +6983,7 @@ formatDescription x =
   "[" ++ category x ++ "] " ++ describe x
 ```
 
-**Solution:** The `Describable` class defines two methods: `describe` (required) and `category` (with a default implementation). Each instance provides type-specific behavior. `formatDescription` is polymorphic over any `Describable` type. The `Generic` derive is included for potential future use with serialization.
+**Solution:** The `Describable` class defines two methods: `describe` (required) and `category` (with a default implementation). Each [instance](/glossary/) provides type-specific behavior. `formatDescription` is polymorphic over any `Describable` type. The `Generic` derive is included for potential future use with serialization.
 
 ---
 
@@ -7112,13 +7112,13 @@ main = do
     Right d  -> putStrLn $ "Success: " ++ show d
 ```
 
-**Solution:** `ReaderT Config` provides read-only access to configuration. `ExceptT AppError` handles errors without exceptions. `IO` performs side effects. `liftIO` lifts IO actions into the transformer stack. `ask` reads the config. `throwError` signals an error. The `runApp` function runs the full stack. `when` conditionally executes based on the debug flag.
+**Solution:** `ReaderT Config` provides [read](/glossary/)-only access to configuration. `ExceptT AppError` handles errors without exceptions. `IO` performs side effects. `liftIO` lifts IO actions into the transformer stack. `ask` reads the config. `throwError` signals an error. The `runApp` function runs the full stack. `when` conditionally executes based on the debug flag.
 
 ---
 
 ### Exercise 4: Type Families
 
-**Problem:** Define a type family `Element` that maps a container type to its element type. Implement it for `List, Maybe`and a custom `Pair` type. Write a generic function that works with any container that has an `Element` type family instance.
+**Problem:** Define a [type family](/glossary/) `Element` that maps a container type to its element type. Implement it for `List, Maybe`and a custom `Pair` type. Write a generic function that works with any container that has an `Element` type family instance.
 
 ```haskell
 \{-# LANGUAGE TypeFamilies #-\}
@@ -7169,7 +7169,7 @@ filterContainer pred c =
 
 ### Exercise 5: GADTs
 
-**Problem:** Define a GADT `Expr a` that represents a simple expression language. Each constructor returns a different type, allowing the type checker to enforce that only valid operations are performed on expressions.
+**Problem:** Define a GADT `Expr a` that represents a simple [expression](/glossary/) language. Each constructor returns a different type, allowing the type checker to enforce that only valid operations are performed on expressions.
 
 ```haskell
 \{-# LANGUAGE GADTs #-\}
@@ -7221,7 +7221,7 @@ example3 = eval (If (Equal (LitInt 5) (LitInt 5)) (LitInt 10) (LitInt 20))
 
 **Type classes define interfaces that types can implement:** Unlike Java interfaces, type classes can be added to existing types without modifying them (ad-hoc polymorphism). This enables flexible, extensible code.
 
-**Why it matters:** Type classes are the mechanism behind Haskell's overloaded operators, formatting, and equality testing. Understanding them is essential for reading and writing Haskell code.
+**Why it matters:** Type classes are the mechanism behind [Haskell](/glossary/)'s overloaded operators, formatting, and equality testing. Understanding them is essential for reading and writing Haskell code.
 
 **The key insight:** Type classes enable "the expression problem", you can add new types to an existing interface or new interfaces to an existing type, without modifying existing code.
 

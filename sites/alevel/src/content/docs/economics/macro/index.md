@@ -72,12 +72,12 @@ manage economic performance. This section covers the full A-Level macroeconomics
 
 - **Role of financial markets**, intermediation, risk management, providing liquidity
 - **Commercial banks and central banks**, functions, balance sheets
-- **Monetary policy**, interest rates, quantitative easing, forward guidance
+- **[Monetary policy](/glossary/)**, interest rates, quantitative easing, forward guidance
 
 ### Fiscal Policy and Supply-Side Policy
 
-- **Fiscal policy**, taxation, government spending, budget deficits and national debt
-- **Supply-side policy**, education, infrastructure, deregulation, labour market reform
+- **[Fiscal policy](/glossary/)**, taxation, government spending, budget deficits and national debt
+- **[Supply-side policy](/glossary/)**, education, infrastructure, deregulation, labour market reform
 - **Policy evaluation**, effectiveness, time lags, crowding out, sustainability
 
 ### The International Economy
@@ -95,7 +95,7 @@ manage economic performance. This section covers the full A-Level macroeconomics
    higher cost of borrowing $\rightarrow$ reduced consumption and investment $\rightarrow$ leftward
    shift of AD $\rightarrow$ lower output and price level."
 3. **Evaluate every policy**. Strengths, weaknesses, time lags, distributional effects, and
-   opportunity cost. Evaluation marks distinguish A from A\*.
+   [opportunity cost](/glossary/). Evaluation marks distinguish A from A\*.
 4. **Use real-world data**. Reference specific countries, events, and statistics to support your
    arguments.
 5. **Know the key formulas**. Multiplier, GDP deflator, exchange rate calculations.

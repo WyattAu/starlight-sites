@@ -21,7 +21,7 @@ categories:
 
 ## Algebraic Error Handling
 
-`std::optional` and `std::variant` are stack-allocated, type-safe alternatives to exceptions for
+`std::optional` and `std::variant` are [stack](/glossary/)-allocated, type-safe alternatives to exceptions for
 Representing values that may be absent or that may hold one of several alternative types.
 
 ## 4.1 `std::optional<T>`
@@ -617,7 +617,7 @@ int main() {
 
 **Alternative return values:** std::optional is like a box that might be empty, it represents a value that might not exist. std::variant is like a tagged union, it holds exactly one of several types.
 
-**Why it matters:** These types make error handling explicit and type-safe, avoiding null pointer errors and union-related undefined behavior.
+**Why it matters:** These types make error handling explicit and type-safe, avoiding null [pointer](/glossary/) errors and union-related undefined behavior.
 
 **The key insight:** std::optional eliminates the need for sentinel values, instead of returning -1 for "not found," return an empty optional.
 
@@ -630,7 +630,7 @@ int main() {
   `std::optional<std::reference_wrapper<T>>`.
 - **`std::visit` with non-exhaustive visitor.** If the visitor does not handle all alternatives, the
   program will not compile. This is a feature, not a bug.
-- **Exception safety of `std::variant`.** If the constructor of the new alternative throws during
+- **[Exception](/glossary/) safety of `std::variant`.** If the [constructor](/glossary/) of the new alternative throws during
   assignment, the variant is left in a valid but unspecified state. The previous value is destroyed.
 - **Forgetting `std::monostate` for default-constructible variants.** If none of the alternatives is
   default-constructible, use `std::variant<std::monostate, T, U>` to make the variant itself

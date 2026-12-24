@@ -45,7 +45,7 @@ scattered off something else. Scattering theory is not one topic among many;
 it is the interface between theory and experiment at every scale.
 
 **The central object is the scattering amplitude $f(\theta)$.** Far from the
-target the wave function is a plane wave plus an outgoing spherical wave:
+target the [wave function](/glossary/) is a plane wave plus an outgoing spherical wave:
 
 $$
 \psi \sim e^{ikz} + f(\theta)\,\frac{e^{ikr}}{r},
@@ -57,7 +57,7 @@ up as rapid variation of its phase. Solving a scattering problem means finding
 one complex-valued function of one angle.
 
 **Why expand in partial waves.** A central potential is spherically symmetric,
-so angular momentum is conserved and each $l$ evolves independently. That
+so [angular momentum](/glossary/) is conserved and each $l$ evolves independently. That
 decomposes a problem in three dimensions into a stack of one-dimensional
 problems -- one radial equation per $l$ -- each with a single number to
 describe it, the phase shift $\delta_l$. The amplitude becomes
@@ -103,7 +103,7 @@ f(\theta, \phi) \approx -\frac{m}{2\pi\hbar^2}\int e^{-i\mathbf{k}"\cdot\mathbf{
 $$
 
 Where $\mathbf{k}'$ is the scattered wave vector and $\mathbf{q} = \mathbf{k}' - \mathbf{k}$ is the
-momentum transfer.
+[momentum](/glossary/) transfer.
 
 For the Yukawa potential $V(r) = (V_0/r)e^{-\mu r}$:
 
@@ -179,7 +179,7 @@ $$
 $$
 
 The Born approximation is valid when $|V_0| \ll \hbar^2/(ma^2)$ I.e., the potential is weak compared
-to the kinetic energy associated with the length scale $a$.
+to the [kinetic energy](/glossary/) associated with the length scale $a$.
 
 </details>
 
@@ -394,7 +394,7 @@ Equations](https://mathematics.wyattau.com/5-ordinary-differential-equations/int
    makes electron diffraction a way of *photographing* potentials.
 5. (Classical mechanics.) Derive the Rutherford cross-section classically from
    the Coulomb force, and show that quantum mechanics gives the same answer.
-   That agreement is unusual -- identify what makes it work.
+   That agreement is unusual -- identify what makes it [work](/glossary/).
 6. (Research.) State the Gel'fand-Levitan equation and explain in what sense it
    solves the inverse problem exactly. Why does the reconstruction need the
    *bound state* data as well as the scattering data?

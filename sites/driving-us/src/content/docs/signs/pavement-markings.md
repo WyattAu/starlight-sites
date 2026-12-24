@@ -64,7 +64,7 @@ question.
 - **Center turn lane** (solid-and-dashed yellow both sides): a shared
   left-turn pocket. Enter no more than ~200 feet before your turn,
   wait inside the lines, never use it for passing.
-- **Bike lanes**: solid white boundary; cars must yield when merging
+- **Bike lanes**: solid white boundary; cars must yield when [merging](/glossary/)
   across or turning through; broken sections mark merge zones.
 
 ## Crosswalks and Stop Lines
@@ -133,9 +133,9 @@ round yellow advance-warning sign.
 | Double solid yellow | No passing; left turns legal |
 | Broken white | Lane changes allowed |
 | Solid white | Stay in lane |
-| Double solid white | No lane change (tunnel/bridge) |
+| Double solid white | No [lane change](/glossary/) (tunnel/bridge) |
 | Yellow X in lane | Railroad approach |
-| White yield triangles | Yield line at roundabout |
+| White yield triangles | Yield line at [roundabout](/glossary/) |
 | Blue curb | Disabled permit parking only |
 
 </div>

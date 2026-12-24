@@ -51,14 +51,14 @@ The English test has three parts: speaking, reading, and writing. You must demon
 
 **Easy:**
 
-1. "Who was the first President of the United States?"
+1. "Who was the first [President](/glossary/) of the United States?"
 2. "What is the capital of the United States?"
 3. "When do we celebrate Independence Day?"
 
 **Medium:**
 
 1. "What are the three branches of government?"
-2. "What did the Declaration of Independence do?"
+2. "What did the [Declaration of Independence](/glossary/) do?"
 3. "Who lived in America before the Europeans arrived?"
 
 **Hard:**

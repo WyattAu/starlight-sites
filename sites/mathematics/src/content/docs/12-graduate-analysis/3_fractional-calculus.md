@@ -15,20 +15,20 @@ description: "Fractional calculus: the Riemann-Liouville fractional integral bui
 }
 </script>
 
-Differentiation is an integer-order operation: $\mathrm{d}^n/\mathrm{d}x^n$ makes
+[Differentiation](/glossary/) is an integer-order operation: $\mathrm{d}^n/\mathrm{d}x^n$ makes
 sense for $n = 1, 2, 3, \dots$ and for nothing else, because each application is
-defined by a limit of a difference quotient and there is no difference quotient
+defined by a [limit](/glossary/) of a difference quotient and there is no difference quotient
 with "$n$ in it". Fractional calculus asks what it would take for the *order* to
 become a continuous parameter, and answers by rebuilding the operator from
-integration rather than from limits. The reward is a calculus whose solutions
+[integration](/glossary/) rather than from limits. The reward is a calculus whose solutions
 remember their history, which is precisely what the applied world keeps asking
 for: viscoelastic materials whose stress depends on the whole strain past,
-diffusion in disordered media where particles linger and the mean square
+diffusion in disordered media where particles linger and the [mean](/glossary/) square
 displacement grows like a power rather than linearly, and control systems
 tuned to fractional feedback.
 
-The page builds the theory from one integral. The Riemann-Liouville fractional
-integral generalises repeated integration through the Gamma function; two
+The page builds the theory from one [integral](/glossary/). The Riemann-Liouville fractional
+integral generalises repeated integration through the Gamma [function](/glossary/); two
 competing fractional derivatives, Riemann-Liouville and Caputo, differ only in
 the order two operations are composed, and that order decides which initial
 conditions an initial value problem can carry. The Laplace transform turns the
@@ -53,7 +53,7 @@ I^{\alpha+\beta}$ preserved by the Beta-function identity.
 
 The memory story is in the kernel. Ordinary dynamics are Markovian: the ODE
 $u' = -\lambda u$ needs only the current state to continue, because the
-derivative looks at an infinitesimal neighbourhood of the present. The
+[derivative](/glossary/) looks at an infinitesimal neighbourhood of the present. The
 fractional equation replaces that local probe with a weighted average over the
 entire past, weighted by $(t-\tau)^{\alpha-1}$: recent times count most, but
 nothing is ever completely forgotten. A "fractional derivative" is then a
@@ -97,7 +97,7 @@ $B(\alpha, \beta+1) = \Gamma(\alpha)\,\Gamma(\beta+1)/\Gamma(\alpha+\beta+1)$
 cancels the prefactor and leaves the claim. $\blacksquare$
 
 Two consequences carry the page. Setting $\alpha = n$ integer recovers the
-$n$-fold antiderivative exactly, since $\Gamma(\beta+1)/\Gamma(\beta+n+1)
+$n$-fold [antiderivative](/glossary/) exactly, since $\Gamma(\beta+1)/\Gamma(\beta+n+1)
 = \beta!/(\beta+n)!$ on integers: the definition interpolates the classical
 one, it does not replace it. And applied to a constant, $I^\alpha 1 =
 t^\alpha/\Gamma(\alpha+1)$: fractional integration does not preserve
@@ -180,7 +180,7 @@ The Caputo transform needs exactly $f(0)$: the number a thermometer, a strain
 gauge, or a voltmeter reports at time zero. The Riemann-Liouville transform
 instead needs the fractional integral datum $\lim_{t \to 0^+} I^{1-\alpha}f$,
 a weighted average of the solution over its earliest behaviour, a functional
-of memory rather than a state variable; no experiment isolates it directly.
+of memory rather than a state [variable](/glossary/); no experiment isolates it directly.
 Combined with the constant proposition, the physics is unambiguous: in a
 Caputo model a constant state is an equilibrium, as every relaxation
 experiment demands, while a Riemann-Liouville model assigns a singular
@@ -250,7 +250,7 @@ integer order, $\mathcal{L}\{f'\} = sF(s) - f(0)$. Section 2's formulas show
 the same demotion for fractional orders, with $s^\alpha$ in place of $s$. So
 a linear fractional ODE becomes an algebraic equation in $s$-space, solved by
 rearrangement, and the entire difficulty concentrates in one inversion
-problem: what time-domain function has transform
+problem: what time-[domain](/glossary/) function has transform
 $s^{\alpha-1}/(s^\alpha + \lambda)$? Exponentials will not do; the answer is
 the subject's special function.
 
@@ -274,7 +274,7 @@ $$
 \mathcal{L}\big\{E_\alpha(-\lambda t^\alpha)\big\} = \frac{s^{\alpha-1}}{s^\alpha + \lambda}.
 $$
 
-*Proof.* Transform the series term by term. Since
+*Proof.* Transform the [series](/glossary/) term by term. Since
 $\mathcal{L}\{t^{\alpha k}\} = \Gamma(\alpha k + 1)/s^{\alpha k + 1}$, every
 Gamma denominator in the series cancels the Gamma delivered by the
 transform:
@@ -366,13 +366,13 @@ point mass.
   that integer-order designs reach only with additional compensators.
 - **Discretisation.** The Grunwald-Letnikov difference operator
   $\Delta^\alpha f(n) = \sum_k (-1)^k \binom{\alpha}{k} f(n-k)$, with
-  generalised binomial coefficients $\binom{\alpha}{k}$ from Gamma ratios, is
-  the difference face of the same theory and the basis of most numerical
+  generalised [binomial](/glossary/) coefficients $\binom{\alpha}{k}$ from Gamma ratios, is
+  the difference face of the same theory and the [basis](/glossary/) of most numerical
   schemes for the equations above.
 
 ## 6. The stochastic connection: fractional Brownian motion
 
-The same kernel closes the loop with probability. Mandelbrot and Van Ness
+The same kernel closes the loop with [probability](/glossary/). Mandelbrot and Van Ness
 (1968) define **fractional Brownian motion** with Hurst parameter $H \in
 (0,1)$ as a Gamma-weighted stochastic convolution,
 
@@ -404,7 +404,7 @@ exploits when it drives parabolic equations with rough noise.
 3. (M) Assemble the solution of $D_{\mathrm{C}}^{3/4} u = -u$, $u(0) = 5$, and evaluate both its initial value and the constant in its late-time $t^{-3/4}$ tail.
 4. (H) Show from the defining series that the relaxation solution starts by falling faster than $e^{-\lambda t}$, then prove its tail decays slower, and locate the crossover.
 5. (M) A polymer model replaces Hooke's law with $\sigma = \mu\, D_{\mathrm{C}}^\alpha \varepsilon$. Explain why $\alpha = 0$ is a spring, $\alpha = 1$ is a damper, and what $\alpha \approx 1/2$ buys the modeller.
-6. (E) For fractional Brownian motion, identify the Hurst parameter of ordinary Brownian motion and describe how increment correlation behaves when $H > 1/2$.
+6. (E) For fractional Brownian motion, identify the Hurst parameter of ordinary Brownian motion and describe how increment [correlation](/glossary/) behaves when $H > 1/2$.
 7. (M) Verify that at $H = 1/2$ the Mandelbrot-Van Ness kernel collapses to the indicator of $(0,t)$, and conclude that the construction returns Brownian motion itself.
 8. (H) Critique the claim: "fractional Brownian motion is just Brownian motion run on a different clock, since the increments are Gaussian in both cases."
 
@@ -412,7 +412,7 @@ exploits when it drives parabolic equations with rough noise.
 <summary>Nudges (slots 4 and 8)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: the series is a polynomial-like expansion at the origin; the tail is
+Slot 4: the series is a [polynomial](/glossary/)-like expansion at the origin; the tail is
 governed by a different expansion altogether, in inverse powers. Compare the
 first nontrivial term of each with the exponential's own series.
 
@@ -429,17 +429,17 @@ properties (independent increments, Markov property) each retains.
 
 **1.** With $\alpha = 1$ the denominators are $\Gamma(k+1) = k!$, so the series is $\sum z^k/k! = e^z$, and the pair becomes $s^{0}/(s + \lambda) = 1/(s+\lambda)$, exactly the classical exponential's transform. The whole family therefore hangs its consistency on the one case every analyst already owns.
 
-**2.** The Laplace transform of the $k$-th term is $(-\lambda)^k/\Gamma(\alpha k + 1)$ times $\Gamma(\alpha k + 1)/s^{\alpha k + 1}$: the Gamma in the series cancels the Gamma the transform delivers, leaving $(-\lambda/s^\alpha)^k/s$. The sum is geometric with ratio $-\lambda/s^\alpha$, and closing it gives $s^{\alpha-1}/(s^\alpha + \lambda)$ on the region of convergence.
+**2.** The Laplace transform of the $k$-th term is $(-\lambda)^k/\Gamma(\alpha k + 1)$ times $\Gamma(\alpha k + 1)/s^{\alpha k + 1}$: the Gamma in the series cancels the Gamma the transform delivers, leaving $(-\lambda/s^\alpha)^k/s$. The sum is geometric with ratio $-\lambda/s^\alpha$, and closing it gives $s^{\alpha-1}/(s^\alpha + \lambda)$ on the region of [convergence](/glossary/).
 
 **3.** The solution is $u(t) = 5\, E_{3/4}(-t^{3/4})$; at the origin $E_{3/4}(0) = 1$ regardless of order, so $u(0) = 5$ as required. The algebraic expansion gives $E_{3/4}(-x) \sim 1/(x\,\Gamma(1/4))$, hence $u(t) \sim 5/(\Gamma(1/4)\, t^{3/4})$: the tail constant is $5/\Gamma(1/4)$, and no timescale appears in it.
 
-**4.** The series gives $E_\alpha(-\lambda t^\alpha) = 1 - \lambda t^\alpha/\Gamma(\alpha+1) + O(t^{2\alpha})$, and since $t^\alpha \geq t$ near the origin for $\alpha \leq 1$ with strict inequality when $\alpha < 1$, the fractional curve initially sits below the exponential. At infinity the expansion in inverse powers yields $u(t) \sim u_0/(\lambda \Gamma(1-\alpha) t^\alpha)$, while $e^{-\lambda t}$ is smaller than any power: the tail crosses above it. The crossover happens where the two curves meet, at a time that depends on $\lambda$ and $\alpha$ jointly, and no single rate describes both regimes.
+**4.** The series gives $E_\alpha(-\lambda t^\alpha) = 1 - \lambda t^\alpha/\Gamma(\alpha+1) + O(t^{2\alpha})$, and since $t^\alpha \geq t$ near the origin for $\alpha \leq 1$ with strict [inequality](/glossary/) when $\alpha < 1$, the fractional curve initially sits below the exponential. At infinity the expansion in inverse powers yields $u(t) \sim u_0/(\lambda \Gamma(1-\alpha) t^\alpha)$, while $e^{-\lambda t}$ is smaller than any power: the tail crosses above it. The crossover happens where the two curves meet, at a time that depends on $\lambda$ and $\alpha$ jointly, and no single rate describes both regimes.
 
 **5.** At $\alpha = 0$ the derivative is the identity, so $\sigma = \mu\varepsilon$: force proportional to displacement, a spring. At $\alpha = 1$ it is $\sigma = \mu\,\mathrm{d}\varepsilon/\mathrm{d}t$: force proportional to strain rate, a Newtonian damper. Intermediate $\alpha$ gives a power-law loss spectrum between the flat and the $1/\omega$ extremes, which is what broadband polymer data show and what assemblies of springs and dashpots approximate only by infinite networks.
 
 **6.** Ordinary Brownian motion is the case $H = 1/2$, where increments over disjoint intervals are independent and everything is memoryless. For $H > 1/2$ the covariance of increments separated by $k$ steps decays like $k^{2H-2}$ with a positive sign: slow, persistent dependence whose correlation sum diverges for $H > 1/2$, the long-range-dependence regime.
 
-**7.** At $H = 1/2$ the exponent $H - 1/2$ is zero, so $(t-s)^0$ and $(-s)_+^0$ are both $1$ and cancel identically for $s < 0$, while for $0 < s < t$ the kernel is $1$: the filter is $\int_0^t \mathrm{d}B(s) = B(t) - B(0)$, ordinary Brownian motion by definition. The construction degrades to the classical object at the one parameter value where memory vanishes.
+**7.** At $H = 1/2$ the [exponent](/glossary/) $H - 1/2$ is zero, so $(t-s)^0$ and $(-s)_+^0$ are both $1$ and cancel identically for $s < 0$, while for $0 < s < t$ the kernel is $1$: the filter is $\int_0^t \mathrm{d}B(s) = B(t) - B(0)$, ordinary Brownian motion by definition. The construction degrades to the classical object at the one parameter value where memory vanishes.
 
 **8.** The claim is flawed at the joint level: matching one-dimensional Gaussian margins is trivial, since both processes are Gaussian, but fractional Brownian motion's increments are correlated for $H \neq 1/2$, so its finite-dimensional distributions differ from Brownian motion's, not merely its clock. The trap is forgetting what Gaussianity does not buy: no independent increments, no Markov property, no semimartingale structure. Instead of a time change, the Mandelbrot-Van Ness construction is a fractional integral of white noise, so the fractional calculus of this page is exactly the mechanism the naive reading erases.
 
@@ -459,7 +459,7 @@ properties (independent increments, Markov property) each retains.
   Caputo derivative kills constants; the Riemann-Liouville derivative answers
   with a singular $t^{-\alpha}$ profile. Mixing the two conventions inside
   one calculation silently changes both the equation and its data.
-- **Using the ordinary chain rule or Leibniz rule.** Neither survives: the
+- **Using the ordinary [chain rule](/glossary/) or Leibniz rule.** Neither survives: the
   product rule becomes an infinite series of fractional terms, and
   $D^\alpha f(g)$ has no closed form in general. Fractional calculus is not a
   notational reskin of ordinary calculus; its algebra is genuinely thinner.
@@ -483,4 +483,4 @@ properties (independent increments, Markov property) each retains.
 - **[Stochastic PDEs: Multiplicative Noise and Regularity Structures](/14-graduate-stochastic-analysis/stochastic-pdes-and-regularity-structures/)**; memory kernels and rough noise, the SPDE consumer of the same convolutions.
 - **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**; the integer-order transform method this page extends, with $s^\alpha$ for $s$.
 - **[Fubini and Tonelli Theorems](/10-measure-theory/fubini-and-tonelli-theorems/)**; the swap behind the semigroup proposition in Section 1.
-- **[Measures](/10-measure-theory/measures/)**; the integral structure, convolution kernels and absolute continuity the construction rests on.
+- **[Measures](/10-measure-theory/measures/)**; the integral structure, convolution kernels and absolute [continuity](/glossary/) the construction rests on.

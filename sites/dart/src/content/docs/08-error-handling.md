@@ -20,7 +20,7 @@ categories:
 
 ## Exception vs Error Hierarchy
 
-Dart draws a sharp line between two families of throwable objects: `Exception` and `Error`. This is
+[Dart](/glossary/) draws a sharp line between two families of throwable objects: `Exception` and `Error`. This is
 not a stylistic preference, it is a semantic contract. `Exception` means "something went wrong at
 Runtime that a caller might reasonably recover from." `Error` means "the program has entered a state
 that indicates a programming bug, and recovery is not safe."
@@ -56,7 +56,7 @@ Object
   encountered. A file does not exist. A network request timed out. JSON failed to parse. The caller
   can catch this, log it, show a user-facing message, retry, or fall back to a default value.
 - **`Error`**, The program is in a state that should never exist if the code were correct. A null
-  dereference where null safety should have prevented it. A stack overflow from infinite recursion.
+  dereference where null safety should have prevented it. A [stack](/glossary/) overflow from infinite recursion.
   An out-of-memory condition. Catching these is dangerous because the program"s internal state is
   unknown and possibly corrupted.
 
@@ -209,7 +209,7 @@ Failures (unrecoverable).
 
 ### Extending Exception
 
-`Exception` is an interface in Dart, any class can implement it. The canonical approach is to
+`Exception` is an [interface](/glossary/) in Dart, any [class](/glossary/) can implement it. The canonical approach is to
 Extend `Exception` (or a more specific base) and provide structured context.
 
 ```dart
@@ -438,7 +438,7 @@ A Dart stack trace frame has the format:
 
 ### Uncaught Async Errors
 
-In synchronous code, an uncaught exception crashes the isolate. In async code, the behavior depends
+In synchronous code, an uncaught exception crashes the [isolate](/glossary/). In async code, the behavior depends
 on whether the `Future` has an error handler attached:
 
 ```dart
@@ -460,7 +460,7 @@ void main() {
 
 ### Future.error()
 
-Creates a Future that completes with an error:
+Creates a [Future](/glossary/) that completes with an error:
 
 ```dart
 Future<int> failAfterParse(String input) {
@@ -544,7 +544,7 @@ is why you must either:
 
 ### Errors as Stream Events
 
-In the `Stream` contract, errors are **first-class events**, they are not exceptions. A stream can
+In the `Stream` contract, errors are **first-class events**, they are not exceptions. A [stream](/glossary/) can
 Deliver multiple errors interleaved with data events. An error event does not terminate a broadcast
 Stream (but it does terminate a single-subscription stream unless handled).
 
@@ -630,7 +630,7 @@ If a user enters an invalid email, that is not exceptional; it is an expected va
 Using exceptions for control flow has several problems:
 
 1. **Performance**. Throwing and catching involves stack trace capture, which is expensive.
-2. **Opacity**. You cannot tell from the return type that a function might fail. The caller must
+2. **Opacity**. You cannot tell from the return type that a [function](/glossary/) might fail. The caller must
    read documentation or source code.
 3. **Incomposability**. Exceptions bypass the return value, making it impossible to chain
    operations without `try/catch` blocks everywhere.
@@ -761,7 +761,7 @@ Alternative with similar capabilities.
 
 ### ErrorWidget
 
-Flutter replaces any widget that throws during `build()` with a default red error screen. You can
+Flutter replaces any [widget](/glossary/) that throws during `build()` with a default red error screen. You can
 Override this globally:
 
 ```dart

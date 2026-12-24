@@ -43,7 +43,7 @@ categories:
 
 ## Why This Guide Exists
 
-Java remains one of the most widely deployed programming languages in the world. It powers enterprise backends, Android applications, financial systems, and large-scale distributed systems. Its combination of strong typing, managed runtime, and mature ecosystem makes it a reliable choice for production software. But Java's verbosity and layers of abstraction can obscure what is actually happening under the hood.
+Java remains one of the most widely deployed programming languages in the world. It powers enterprise backends, Android applications, financial systems, and large-scale distributed systems. Its combination of strong typing, managed runtime, and mature ecosystem makes it a reliable choice for production software. But Java's verbosity and layers of [abstraction](/glossary/) can obscure what is actually happening under the hood.
 
 This hub page maps every resource on this site. The learning path takes you from core language features through advanced concurrency and the Spring ecosystem, building a thorough understanding of how Java works and how to write code that is idiomatic, maintainable, and performant. These notes cover modern Java (17+), the version of the language in active production use today.
 
@@ -95,17 +95,17 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ### Topic Notes
 
-- [Types and Variables](/02-fundamentals/types-and-variables/), primitive types, reference types, boxing, and type conversion
-- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and pattern matching
-- Methods and Scope, parameter passing, method overloading, and variable scope
-- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, try-with-resources, and exception hierarchies
-- [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, wildcards, and type erasure
+- [Types and Variables](/02-fundamentals/types-and-variables/), [primitive types](/glossary/), [reference types](/glossary/), boxing, and type conversion
+- [Control Flow](/02-fundamentals/control-flow/), if/else, switch expressions, for/while loops, and [pattern matching](/glossary/)
+- Methods and Scope, parameter passing, [method overloading](/glossary/), and variable scope
+- [Exceptions](/12-exceptions/exceptions/), checked vs unchecked exceptions, [try-with-resources](/glossary/), and [exception](/glossary/) hierarchies
+- [Generics](https://kotlin.wyattau.com/intermediate/generics/), type parameters, bounded types, [wildcards](/glossary/), and type erasure
 - [Generics and Type Erasure](/11-generics-reflection/generics/), generic classes and methods, wildcards, and how erasure works
 - [I/O, NIO, and the Path API](/10-io-nio/io-nio/), byte and character streams, channels, buffers, and file access with Path
 
 ### Key Concepts
 
-**Reference vs. primitive types** is the first distinction every Java developer must understand. Primitives (`int`, `double`, `boolean`) store values directly on the stack. Reference types store pointers to objects on the heap. Understanding this distinction explains why `==` compares references but `.equals()` compares content.
+**Reference vs. primitive types** is the first distinction every Java developer must understand. Primitives (`int`, `double`, `boolean`) store values directly on the [stack](/glossary/). Reference types store pointers to objects on the heap. Understanding this distinction explains why `==` compares references but `.equals()` compares content.
 
 **Generics** enable type-safe collections and methods without sacrificing type information at compile time. Type erasure means generic type parameters are removed at runtime, you cannot use `instanceof` with generic types or create generic arrays. Bounded wildcards (`? extends T`, `? super T`) enable flexible API design.
 
@@ -115,23 +115,23 @@ Core Java covers the language fundamentals that every Java developer must master
 
 ## Object-Oriented Programming
 
-Java is fundamentally an object-oriented language. Understanding class design, inheritance, interfaces, and polymorphism is essential for writing maintainable Java code.
+Java is fundamentally an [object](/glossary/)-oriented language. Understanding [class](/glossary/) design, [inheritance](/glossary/), interfaces, and [polymorphism](/glossary/) is essential for writing maintainable Java code.
 
 ### Topic Notes
 
 - [Classes and Inheritance](/03-object-oriented/classes/), classes, objects, inheritance, and polymorphism
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), constructors, fields, methods, and the `this` reference
-- Inheritance and Polymorphism, extends, method overriding, super, and dynamic dispatch
-- [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), interface design, default methods, and the IS-A relationship
+- Inheritance and Polymorphism, extends, [method overriding](/glossary/), super, and dynamic dispatch
+- [Interfaces and Abstract Classes](https://go.wyattau.com/intermediate/interfaces/), [interface](/glossary/) design, default methods, and the IS-A relationship
 - [Sealed Classes and Records](https://dart.wyattau.com/07-dart3-features/sealed-classes/), Java 17+ features for modeling closed hierarchies and immutable data
 - Design Principles, SOLID principles, composition over inheritance, and clean code practices
 - [Style and Patterns](/07-best-practices/style-and-patterns/), idiomatic Java style, common patterns, and maintainable code
 
 ### Key Concepts
 
-**Records** (Java 14+) are immutable data classes that automatically generate constructors, accessors, `equals()`, `hashCode()`and `toString()`. They eliminate the boilerplate of traditional Java data classes and are ideal for value objects, DTOs, and data transfer.
+**[Records](/glossary/)** (Java 14+) are immutable data classes that automatically generate constructors, accessors, `equals()`, `hashCode()`and `toString()`. They eliminate the boilerplate of traditional Java data classes and are ideal for value objects, DTOs, and data transfer.
 
-**Sealed classes** restrict which classes can extend a base class, enabling exhaustive pattern matching in switch expressions. They provide a middle ground between enums (fixed set of constants) and open inheritance.
+**[Sealed classes](/glossary/)** restrict which classes can extend a base class, enabling exhaustive pattern matching in switch expressions. They provide a middle ground between enums (fixed set of constants) and open inheritance.
 
 **Default methods** in interfaces allow adding new methods to interfaces without breaking existing implementations. They are essential for the evolution of large API surfaces like the Java Collections Framework.
 
@@ -144,9 +144,9 @@ The Java Collections Framework provides the data structures and algorithms that 
 ### Topic Notes
 
 - [Collections Framework](/04-collections/collections-framework/), the framework's interfaces, implementations, and algorithms
-- [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, List, Set, Map, and their contracts
-- Implementations, ArrayList, LinkedList, HashMap, TreeMap, HashSet, and when to use each
-- Iterators and Streams, Iterator, ListIterator, the Stream API, and lazy evaluation
+- [Collection Interfaces](https://go.wyattau.com/intermediate/interfaces/), Collection, [List](/glossary/), Set, Map, and their contracts
+- Implementations, [ArrayList](/glossary/), [LinkedList](/glossary/), [HashMap](/glossary/), [TreeMap](/glossary/), [HashSet](/glossary/), and when to use each
+- Iterators and Streams, [Iterator](/glossary/), ListIterator, the [Stream API](/glossary/), and lazy evaluation
 - [Streams API](/05-streams/streams-api/), intermediate and terminal operations, collectors, and lazy pipelines
 - [Concurrency-Safe Collections](/06-concurrency/concurrency/), ConcurrentHashMap, CopyOnWriteArrayList, and blocking queues
 - [Sorting and Searching](https://tools.wyattau.com/algorithms/05-sorting/sorting/), Comparable, Comparator, Collections.sort, and Arrays.sort
@@ -163,16 +163,16 @@ The Java Collections Framework provides the data structures and algorithms that 
 
 ## Concurrency
 
-Java's concurrency model is one of its greatest strengths. The language provides built-in support for threads, locks, atomics, and high-level concurrency utilities. Modern Java (17+) adds virtual threads, making concurrent programming more accessible than ever.
+Java's concurrency model is one of its greatest strengths. The language provides built-in support for threads, locks, atomics, and high-level concurrency utilities. Modern Java (17+) adds [virtual threads](/glossary/), making concurrent programming more accessible than ever.
 
 ### Topic Notes
 
-- Thread Basics, Thread, Runnable, lifecycle states, and synchronization
-- Synchronized and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
+- [Thread](/glossary/) Basics, Thread, Runnable, lifecycle states, and synchronization
+- [Synchronized](/glossary/) and Locks, intrinsic locks, ReentrantLock, ReadWriteLock, and deadlock prevention
 - Atomics and Memory Model, volatile, AtomicReference, happens-before, and memory ordering
-- Executor Framework, thread pools, ScheduledExecutorService, and CompletableFuture
+- Executor Framework, thread pools, ScheduledExecutorService, and [CompletableFuture](/glossary/)
 - [Virtual Threads](/08-modern-java/virtual-threads-structured-concurrency/), Project Loom, structured concurrency, and lightweight threading
-- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and garbage collection
+- [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/), class loaders, JVM memory areas, and [garbage collection](/glossary/)
 
 ### Key Concepts
 

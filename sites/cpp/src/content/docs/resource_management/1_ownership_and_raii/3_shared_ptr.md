@@ -21,14 +21,14 @@ categories:
 
 ## Shared Ownership (std::shared_ptr) and Control Block
 
-`std::shared_ptr` enables multiple owners to share a single heap-allocated object via a
-Reference-counted control block. While powerful, it carries significant overhead, atomic reference
+`std::shared_ptr` enables multiple owners to share a single heap-allocated [object](/glossary/) via a
+[Reference](/glossary/)-counted control block. While powerful, it carries significant overhead, atomic reference
 Counting, a separate heap allocation, and the risk of reference cycles, and should only be used
 when shared ownership is genuinely required.
 
 ## 3.1 Definition
 
-`std::shared_ptr<T>` is a smart pointer that allows multiple owners to share a single heap-allocated
+`std::shared_ptr<T>` is a [smart pointer](/glossary/) that allows multiple owners to share a single heap-allocated
 Object. The object is destroyed when the last `shared_ptr` pointing to it is destroyed or reset
 [N4950 S20.11.3].
 
@@ -67,7 +67,7 @@ A control block is created at the following points:
 4. Constructing from a `std::weak_ptr` via `weak_ptr::lock()`. Reuses existing control block
 
 :::caution
-Construction creates a new control block, leading to multiple destructions (double-free):
+Construction creates a new control block, leading to multiple destructions ([double](/glossary/)-free):
 
 ````cpp
 int* raw = new int(42);
@@ -316,7 +316,7 @@ Decrements with an atomic fetch-sub. On x86_64, these compile to `lock xadd` ins
 2. **Act as full memory barriers**. Prevent reordering of loads/stores across the atomic operation
 3. **Cost ~20-50 cycles** each on modern x86. Compared to ~1 cycle for a non-atomic increment
 
-In practice, passing `shared_ptr` by value through multiple function calls can create measurable
+In practice, passing `shared_ptr` by value through multiple [function](/glossary/) calls can create measurable
 Overhead in hot paths. Prefer passing by `const std::shared_ptr&lt;T&gt;&amp;` if you only need to
 Observe the object, or pass a raw `T*` if ownership is not needed.
 
@@ -327,9 +327,9 @@ Access to the managed object.
 
 **Argument from the standard [N4950 S20.11.3.5]:**
 
-1. The standard specifies that "multiple threads of execution can invoke non-const member functions
+1. The standard specifies that "multiple threads of execution can invoke non-[const](/glossary/) member functions
    on different instances of `shared_ptr`" without external synchronization. This guarantees that
-   the control block operations (copy constructor, destructor, `reset`) are internally synchronized.
+   the control block operations (copy [constructor](/glossary/), [destructor](/glossary/), `reset`) are internally synchronized.
 
 2. The standard does **not** specify any synchronization for access through `operator*` or
    `operator->`. These are defined as simple dereference operations with no atomic or locking
@@ -529,7 +529,7 @@ Reason.
 | libstdc++ (GCC)               | 16 bytes                      | Two raw pointers   |
 | libc++ (Clang)                | 16 bytes                      | Two raw pointers   |
 | MSVC STL                      | 16 bytes                      | Two raw pointers   |
-| `sizeof(unique_ptr&lt;T&gt;)` | 8 bytes                       | Single raw pointer |
+| `sizeof(unique_ptr&lt;T&gt;)` | 8 bytes                       | Single raw [pointer](/glossary/) |
 
 </div>
 
@@ -543,7 +543,7 @@ Matters in memory-constrained applications or when storing many pointers in cont
 1. **Size:** 16 bytes (two pointers) vs 8 bytes.
 2. **Allocation:** Always allocates a control block on the heap.
 3. **Reference counting:** Every copy and destruction involves an atomic increment/decrement. These
-   are **sequentially consistent** by default and act as memory barriers, inhibiting compiler and
+   are **sequentially consistent** by default and act as memory barriers, inhibiting [compiler](/glossary/) and
    CPU reordering.
 4. **Cache pressure:** The control block is a separate allocation, causing an additional cache miss
    on every `shared_ptr` copy or destruction.
@@ -639,7 +639,7 @@ int main() {
 ```
 
 :::caution
-Stack-allocated object or one owned by `unique_ptr`) is undefined behavior. The internal
+[Stack](/glossary/)-allocated object or one owned by `unique_ptr`) is undefined behavior. The internal
 `weak_this_` is uninitialized, and `lock()` on an empty `weak_ptr` returns a null `shared_ptr` Which
 when dereferenced causes undefined behavior. Some implementations throw `std::bad_weak_ptr` in Debug
 mode to catch this error early.
@@ -693,7 +693,7 @@ void aliasing_example() {
 ```
 
 **Critical safety invariant:** `ptr` must point to a subobject of the owned object or to an object
-Whose lifetime is bounded by the control block. If `ptr` points to a stack variable or a
+Whose lifetime is bounded by the control block. If `ptr` points to a stack [variable](/glossary/) or a
 Separately-allocated object, the resulting `shared_ptr` will eventually invoke its deleter on the
 Wrong object or dereference a dangling pointer.
 
@@ -701,7 +701,7 @@ Wrong object or dereference a dangling pointer.
 
 1. Returning pointers to members while expressing shared ownership of the container.
 2. Interoperability with C APIs that expect `T*` but where lifetime must be tracked.
-3. Pointing into the middle of an array managed by a `shared_ptr`.
+3. Pointing into the middle of an [array](/glossary/) managed by a `shared_ptr`.
 
 ## 3.12 Comparison: `shared_ptr` vs `unique_ptr`
 

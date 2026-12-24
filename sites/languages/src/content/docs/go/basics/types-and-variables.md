@@ -199,7 +199,7 @@ func main() {
 }
 ```
 
-`:=` cannot be used at package level. It is syntactic sugar for `var` with type inference.
+`:=` cannot be used at package level. It is syntactic sugar for `var` with [type inference](/glossary/).
 
 ### `new`
 

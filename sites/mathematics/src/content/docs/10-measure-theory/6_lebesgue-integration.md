@@ -19,7 +19,7 @@ description: "For a non-negative measurable simple function with and disjoint, d
 
 ### 6.1 Integral of Non-Negative Functions
 
-For a non-negative measurable simple function $s = \sum_{i=1}^n a_i \chi_{A_i}$ with $a_i \geq 0$
+For a non-negative measurable simple [function](/glossary/) $s = \sum_{i=1}^n a_i \chi_{A_i}$ with $a_i \geq 0$
 and ${A_i}$ disjoint, define:
 
 $$
@@ -32,13 +32,13 @@ $$
 \int_X f\, d\mu = \sup\left\{\int_X s\, d\mu : 0 \leq s \leq f,\ s \text{ simple}\right\}
 $$
 
-This definition is consistent with Theorem 5.4: by monotone convergence, we also have
+This definition is consistent with Theorem 5.4: by monotone [convergence](/glossary/), we also have
 
 $$
 \int_X f\, d\mu = \lim_{n \to \infty} \int_X s_n\, d\mu
 $$
 
-for any increasing sequence of simple functions $s_n \nearrow f$.
+for any increasing [sequence](/glossary/) of simple functions $s_n \nearrow f$.
 
 ### 6.2 Integral of General Functions
 
@@ -59,7 +59,7 @@ $af + bg \in L^1(\mu)$ and $\int(af + bg)\, d\mu = a\int f\, d\mu + b\int g\, d\
 
 **Proposition 6.2 (Monotonicity).** If $f \leq g$ a.e., then $\int f\, d\mu \leq \int g\, d\mu$.
 
-**Proposition 6.3 (Markov's Inequality).** If $f \geq 0$ is measurable, then for any $a > 0$:
+**Proposition 6.3 (Markov's [Inequality](/glossary/)).** If $f \geq 0$ is measurable, then for any $a > 0$:
 
 $$
 \mu({x : |f(x)| \geq a}) \leq \frac{1}{a}\int |f|\, d\mu
@@ -135,31 +135,31 @@ $\blacksquare$
 
 | Theorem            | Hypothesis                                      | Conclusion                                                     | Role                                |
 | ------------------ | ----------------------------------------------- | -------------------------------------------------------------- | ----------------------------------- |
-| MCT (Levi)         | $f_n \nearrow f$ pointwise, $f_n \geq 0$        | $\int f_n \to \int f$                                          | Foundation for all limit theorems   |
+| MCT (Levi)         | $f_n \nearrow f$ pointwise, $f_n \geq 0$        | $\int f_n \to \int f$                                          | Foundation for all [limit](/glossary/) theorems   |
 | Fatou's lemma      | $f_n \geq 0$ measurable                         | $\int \liminf f_n \leq \liminf \int f_n$                       | Works without convergence           |
 | DCT                | $f_n \to f$ a.e., $\|f_n\| \leq g \in L^1$       | $\int f_n \to \int f$                                          | Most widely used limit theorem      |
 | Markov's inequality| $f \geq 0$ meas., $a > 0$                       | $\mu({f \geq a}) \leq \frac{1}{a}\int f$                    | Bounds tail probabilities           |
 
 </div>
 
-The three convergence theorems are related: DCT follows from Fatou, and Fatou follows from MCT. Together they form the backbone of Lebesgue integration theory.
+The three convergence theorems are related: DCT follows from Fatou, and Fatou follows from MCT. Together they form the backbone of Lebesgue [integration](/glossary/) theory.
 
 ### 6.7 Common Pitfalls
 
-- **Applying DCT without a dominating function.** If $|f_n| \leq g$ fails for some $n$, the limit may not pass through the integral. **Fix:** Always verify existence of $g \in L^1$ dominating all $f_n$ almost everywhere.
+- **Applying DCT without a dominating function.** If $|f_n| \leq g$ fails for some $n$, the limit may not pass through the [integral](/glossary/). **Fix:** Always verify existence of $g \in L^1$ dominating all $f_n$ almost everywhere.
 - **Confusing pointwise and uniform convergence.** DCT only requires a.e. pointwise convergence, not uniform. **Fix:** The theorem is powerful precisely because it relaxes the uniform-convergence requirement of Riemann integration.
 - **Assuming monotone convergence needs boundedness.** MCT requires only monotonicity and non-negativity; the limit may be infinite. **Fix:** If $\int f_n$ diverges, the theorem correctly gives $\int f = \infty$.
 - **Forgetting the non-negativity in Fatou.** Without $f_n \geq 0$, the inequality $\int \liminf f_n \leq \liminf \int f_n$ can fail. **Fix:** Apply Fatou to $f_n + g$ with $g$ integrable, then subtract.
 
 ### 6.8 Intuition: What Is Lebesgue Integration?
 
-Lebesgue integration is a more flexible way to define the integral that overcomes limitations of the Riemann integral. The Riemann integral partitions the domain (the $x$-axis) into small intervals and sums the function values on each interval. The Lebesgue integral partitions the range (the $y$-axis) and measures how much of the domain maps to each range interval. This swap of perspective is what makes Lebesgue integration more powerful.
+Lebesgue integration is a more flexible way to define the integral that overcomes limitations of the Riemann integral. The Riemann integral partitions the [domain](/glossary/) (the $x$-axis) into small intervals and sums the function values on each interval. The Lebesgue integral partitions the range (the $y$-axis) and measures how much of the domain maps to each range interval. This swap of perspective is what makes Lebesgue integration more powerful.
 
-The key advantage is that the Lebesgue integral can handle functions with wild discontinuities. The Riemann integral of the Dirichlet function (1 on rationals, 0 on irrationals) does not exist, but its Lebesgue integral is 0 because the rationals have measure zero. The monotone convergence theorem and dominated convergence theorem allow limits and integrals to be interchanged under very general conditions, which is essential for analysis. These theorems fail for Riemann integration, which requires uniform convergence. Lebesgue integration also provides the natural setting for $L^p$ spaces, Fourier analysis, and probability theory.
+The key advantage is that the Lebesgue integral can handle functions with wild discontinuities. The Riemann integral of the Dirichlet function (1 on rationals, 0 on irrationals) does not exist, but its Lebesgue integral is 0 because the rationals have measure zero. The monotone convergence theorem and dominated convergence theorem allow limits and integrals to be interchanged under very general conditions, which is essential for analysis. These theorems fail for Riemann integration, which requires uniform convergence. Lebesgue integration also provides the natural setting for $L^p$ spaces, Fourier analysis, and [probability](/glossary/) theory.
 
 ### 6.9 Applications
 
-- **Fourier series:** DCT justifies term-by-term integration of Fourier series, allowing computation of coefficients by integrating the series.
+- **Fourier [series](/glossary/):** DCT justifies term-by-term integration of Fourier series, allowing computation of coefficients by integrating the series.
 - **Probability theory:** Markov's and Chebyshev's inequalities are essential for proving laws of large numbers and concentration bounds.
 - **$L^p$ spaces:** MCT and DCT are used to prove completeness of $L^p$ spaces and to exchange limits with norms.
 - **Fubini's theorem:** Tonelli's theorem (MCT for non-negative functions) and Fubini's theorem (DCT for integrable functions) justify swapping the order of integration.

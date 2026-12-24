@@ -179,7 +179,7 @@ $$
 Since $E_n \geq E_0$ for all $n$ And the inequality is strict unless $c_n = 0$ for all $n \geq 1$.
 $\blacksquare$
 
-**Procedure.** Choose a trial wave function $\phi(x; \alpha_1, \alpha_2, \ldots)$ depending on
+**Procedure.** Choose a trial [wave function](/glossary/) $\phi(x; \alpha_1, \alpha_2, \ldots)$ depending on
 variational Parameters $\alpha_i$. Compute
 $E(\alpha_i) = \langle\phi|\hat{H}|\phi\rangle / \langle\phi|\phi\rangle$ And minimise with respect
 to $\alpha_i$. The minimum provides an upper bound on $E_0$.
@@ -229,7 +229,7 @@ This agrees with second-order perturbation theory to first order in $\lambda$.
 ### 8.5 WKB Approximation
 
 The WKB (Wentzel-Kramers-Brillouin) method provides approximate solutions to the one-dimensional
-Schrodinger equation when the potential varies slowly compared to the de Broglie wavelength.
+Schrodinger equation when the potential varies slowly compared to the [de Broglie wavelength](/glossary/).
 
 **Ansatz.** Write $\psi(x) = A(x)\exp(iS(x)/\hbar)$ and substitute into the Schrodinger equation:
 
@@ -278,7 +278,7 @@ Formulas.
 
 **Validity.** The WKB approximation requires $|d\lambda/dx| \ll 1$ Where $\lambda = h/p(x)$ is the
 Local de Broglie wavelength. Equivalently, the change in potential over one wavelength must be small
-Compared to the kinetic energy: $|\hbar\,|V'(x)|/(2mp(x))| \ll 1$.
+Compared to the [kinetic energy](/glossary/): $|\hbar\,|V'(x)|/(2mp(x))| \ll 1$.
 
 **Example 8.2.** Apply the WKB quantization condition to the harmonic oscillator.
 
@@ -371,7 +371,7 @@ approximating.
 
 Mix these with [one-dimensional
 problems](/5-quantum-mechanics/one-dimensional-problems/), [angular
-momentum](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
+[momentum](/glossary/)](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/),
 [operators](/5-quantum-mechanics/operators-and-observables/), [Real
 Analysis](https://mathematics.wyattau.com/3-real-analysis/series/) and
 [Optimisation](https://mathematics.wyattau.com/9-optimisation/1_introduction-to-optimisation/).

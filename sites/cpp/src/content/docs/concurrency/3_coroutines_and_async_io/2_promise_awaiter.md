@@ -30,7 +30,7 @@ Communication.
 
 The C++ coroutine mechanism consists of three interacting components [N4950 §9.5.4]:
 
-1. **Coroutine handle** (`std::coroutine_handle<P>`): a non-owning reference to the coroutine frame
+1. **Coroutine handle** (`std::coroutine_handle<P>`): a non-owning [reference](/glossary/) to the coroutine frame
    [N4950 §21.4.4].
 2. **Promise type**: the communication channel between the coroutine author and the caller. Defined
    by the `promise_type` nested type inside the return type [N4950 §9.5.4.3].
@@ -45,8 +45,8 @@ $$
 
 ## `co_await` Expression Semantics [N4950 §9.5.4.3]
 
-The expression `co_await expr` is transformed by the compiler into a sequence of calls on an
-**awaiter** object. The awaiter is obtained by the following lookup chain [N4950 §9.5.4.3]:
+The expression `co_await expr` is transformed by the [compiler](/glossary/) into a sequence of calls on an
+**awaiter** [object](/glossary/). The awaiter is obtained by the following lookup chain [N4950 §9.5.4.3]:
 
 1. If `expr` has an `operator co_await` member or non-member overload, the result of
    `expr.operator co_await()` (or `operator co_await(expr)`) is the awaiter.

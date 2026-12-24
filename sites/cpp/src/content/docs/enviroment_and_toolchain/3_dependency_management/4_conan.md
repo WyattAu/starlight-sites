@@ -25,7 +25,7 @@ Operates on a **Binary-First** model.
 
 Compiling dependencies like Qt, Boost, or LLVM from source for every CI run or developer machine is
 Inefficient. Conan resolves this by caching pre-compiled binaries for specific configurations
-(Operating System, Compiler, Architecture, Build Type). If a matching binary exists on the remote
+(Operating System, [Compiler](/glossary/), Architecture, Build Type). If a matching binary exists on the remote
 Server, Conan downloads it; otherwise, it builds from source and caches the result.
 
 ## The Binary Compatibility Graph
@@ -59,13 +59,13 @@ $$
 $$
 
 Where `settings` is a sorted dictionary of `os`, `arch`, `compiler`, `compiler.version`
-`compiler.libcxx`, `build_type`. Etc. The `options` dictionary is package-specific. The `requires` List
+`compiler.libcxx`, `build_type`. Etc. The `options` dictionary is package-specific. The `requires` [List](/glossary/)
 captures transitive dependency versions.
 
 **Theorem:** Two machines with identical profiles and identical dependency version constraints will
 Compute the same Package ID.
 
-**Proof:** SHA-1 is a deterministic function: identical inputs always produce identical outputs. The
+**Proof:** SHA-1 is a deterministic [function](/glossary/): identical inputs always produce identical outputs. The
 Profile defines the `settings` dictionary. The `conanfile.txt` (or `conanfile.py`) defines the
 `options` and `requires`. If both are identical on two machines, the SHA-1 input is identical, and
 therefore the output is identical. $\blacksquare$
@@ -78,7 +78,7 @@ Pre-compiled binary. This is the foundation of Conan's binary caching.
 A **Conan Profile** is a text file that defines the "Settings" used to calculate the Package ID. It
 Represents the target platform's state.
 
-Conan 2.0 mandates a separation between two contexts to support cross-compilation:
+Conan 2.0 mandates a separation between two contexts to support cross-[compilation](/glossary/):
 
 1. **Build Profile:** The machine running the build (e.g., x86_64 Linux CI Agent).
 2. **Host Profile:** The machine that will run the artifacts (e.g., ARM64 Embedded Device).
@@ -112,7 +112,7 @@ ninja/1.11.1
 
 ### Profile Composition
 
-Profiles supports inheritance using the `include()` directive, allowing architectural layering.
+Profiles supports [inheritance](/glossary/) using the `include()` directive, allowing architectural layering.
 
 **base_linux:**
 
@@ -391,7 +391,7 @@ The `package_info()` method is critical: it defines what consumers see when they
 
 - **`self.cpp_info.libs`**: Library files to link (without prefix/suffix).
 - **`self.cpp_info.system_libs`**: System libraries (e.g., `pthread`, `dl`, `ws2_32`).
-- **`self.cpp_info.defines`**: Preprocessor definitions consumers should inherit.
+- **`self.cpp_info.defines`**: [Preprocessor](/glossary/) definitions consumers should inherit.
 - **`self.cpp_info.cxxflags`**: Compiler flags to propagate.
 - **`self.cpp_info.bindirs` / `includedirs`**: Search paths for binaries and headers.
 
@@ -426,7 +426,7 @@ before the project's `CMakeLists.txt` is processed. This file configures:
 
 <div class="table-wrap">
 
-| CMake Variable                            | Purpose                                       |
+| CMake [Variable](/glossary/)                            | Purpose                                       |
 | :---------------------------------------- | :-------------------------------------------- |
 | `CMAKE_C_COMPILER` / `CMAKE_CXX_COMPILER` | Compiler executable path (from build profile) |
 | `CMAKE_BUILD_TYPE`                        | Build type (Debug, Release, RelWithDebInfo)   |
@@ -608,7 +608,7 @@ Conan 2.x stores all data in `~/.conan2/`:
   remotes.json              # Remote registry configuration
 ```
 
-Each package is identified by its **reference** (`fmt/10.1.1`) and **package ID** (a SHA-1 hash of
+Each package is identified by its **[reference](/glossary/)** (`fmt/10.1.1`) and **package ID** (a SHA-1 hash of
 Settings/options). The cache deduplicates packages across projects: if two projects depend on
 `fmt/10.1.1` with the same compiler settings, they share the same cached binary.
 

@@ -228,7 +228,7 @@ public record Result<T, E>(T value, E error) {
 ## Sealed Classes (JEP 409, Java 17)
 
 A sealed class restricts which other classes or interfaces can extend or implement it. This makes
-Class hierarchies explicit and enables the compiler to enforce exhaustiveness in pattern matching.
+Class hierarchies explicit and enables the compiler to enforce exhaustiveness in [pattern matching](/glossary/).
 
 ### Syntax
 
@@ -737,6 +737,6 @@ underlying theory, practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples

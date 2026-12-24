@@ -47,8 +47,8 @@ which reduces to `string`.
 
 ### Inferred Return Types with Multiple `infer`
 
-When `infer` appears in both covariant and contravariant positions within the same conditional type,
-TypeScript resolves them to the intersection of covariant inferences and the union of contravariant
+When `infer` appears in both covariant and contravariant positions within the same [conditional type](/glossary/),
+[TypeScript](/glossary/) resolves them to the intersection of covariant inferences and the union of contravariant
 inferences:
 
 ```ts
@@ -67,7 +67,7 @@ type Arg = string | number;
 
 ### Conditional Type Inference in Function Signatures
 
-Conditional types can appear in function return types, and TypeScript infers the type parameter from
+Conditional types can appear in function return types, and TypeScript infers the [type parameter](/glossary/) from
 context:
 
 ```ts
@@ -131,7 +131,7 @@ type RequiredMutable = {
 
 ### Composing Key Remapping with Value Transformation
 
-Key remapping (`as`) and value transformation can be combined in a single mapped type. This enables
+Key remapping (`as`) and value transformation can be combined in a single [mapped type](/glossary/). This enables
 powerful restructuring operations:
 
 ```ts
@@ -188,13 +188,13 @@ type C = Capitalize<'hello'>;
 type D = Uncapitalize<'Hello'>;
 ```
 
-These work only on single string literal types, not on arbitrary unions or template expressions.
+These work only on single string [literal types](/glossary/), not on arbitrary unions or template expressions.
 They are defined in `lib.es5.d.ts` as intrinsic types (their implementations are built into the
 compiler).
 
 ### Type-Safe Route Parameter Extraction
 
-Template literal types enable extracting route parameters from URL patterns:
+[Template literal types](/glossary/) enable extracting route parameters from URL patterns:
 
 ```ts
 type ExtractParams<T extends string> = T extends `${string}:${infer Param}/${infer Rest}`
@@ -567,7 +567,7 @@ declare module "my-lib' {
 
 ### Ambient Types and `declare global`
 
-The `declare global` block extends the global scope from within a module:
+The `declare global` block [extends](/glossary/) the global scope from within a module:
 
 ```ts
 declare global {
@@ -813,7 +813,7 @@ Discriminated unions are like a switch on a machine. The discriminant field is t
 
 ### Example 1: Building a Type-Safe API Response Handler
 
-**Problem:** Create a type that extracts the success data type from a discriminated union of API
+**Problem:** Create a type that extracts the success data type from a [discriminated union](/glossary/) of API
 responses. **Solution:**
 
 ```ts
@@ -1042,10 +1042,10 @@ abstractions.
   literal types only; recursive template matching enables string case conversion.
 - Variadic tuple types: spread and rest in tuple positions enable type-safe `pipe`, `concat`, and
   `reverse`; `readonly` preservation propagates through tuple operations.
-- Recursive types: JSON type, deep `Omit`/`Pick`, and path-key extraction for type-safe deep access.
+- [Recursive types](/glossary/): JSON type, deep `Omit`/`Pick`, and path-key extraction for type-safe deep access.
 - Type-level programming: multiplication via repeated addition, Fibonacci sequences, and string
   length computation use tuple-length arithmetic.
-- Branded types: `UniqueSymbol` for singleton branding, branded newtypes with validation, and type
+- [Branded types](/glossary/): `UniqueSymbol` for singleton branding, branded newtypes with validation, and type
   guards for runtime safety.
 - Declaration files: `declare module`, `declare global`, module augmentation, and triple-slash
   directives.

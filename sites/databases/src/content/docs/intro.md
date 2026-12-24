@@ -27,24 +27,24 @@ and introduces normalisation -- the concepts the rest of this track assumes.
 
 ## Why Databases Matter
 
-Every non-trivial system you build, operate, or debug depends on a database. Authentication tokens,
+Every non-trivial system you build, operate, or debug depends on a [database](/glossary/). Authentication tokens,
 User profiles, financial transactions, inventory counts, sensor readings, audit logs -- all of it
 Lands in a database. When the database is slow, the entire application is slow. When the database
-Loses data, the business loses money. When the database schema cannot evolve, the development team
+Loses data, the business loses money. When the database [schema](/glossary/) cannot evolve, the development team
 Grinds to a halt.
 
 Understanding databases is not optional for a systems engineer. You need to know how queries are
-Executed, why indexes matter, what transaction isolation levels actually guarantee, and when a NoSQL
+Executed, why indexes matter, what [transaction](/glossary/) [isolation](/glossary/) levels actually guarantee, and when a NoSQL
 Store is the right tool versus a premature optimisation that will cause pain in production.
 
 ## The CAP Theorem at a Glance
 
-The CAP theorem (Brewer, 2000; proved by Gilbert and Lynch, 2002) states that a distributed data
+The [CAP theorem](/glossary/) (Brewer, 2000; proved by Gilbert and Lynch, 2002) states that a distributed data
 Store can provide at most two of the following three guarantees simultaneously:
 
-- **Consistency (C)** -- every read returns the most recent write or an error
+- **[Consistency](/glossary/) (C)** -- every read returns the most recent write or an error
 - **Availability (A)** -- every request receives a non-error response (no guarantees about latency)
-- **Partition tolerance (P)** -- the system continues to operate despite network partitions
+- **[Partition](/glossary/) tolerance (P)** -- the system continues to operate despite network partitions
 
 In practice, network partitions are inevitable in distributed systems, so the real choice is between
 **CP** (sacrifice availability during a partition) and **AP** (sacrifice consistency during a
@@ -101,9 +101,9 @@ Write throughput.
 | Relational Theory       | Codd's model, normalisation, functional dependencies, keys    |
 | SQL Fundamentals        | DDL, DML, joins, subqueries, window functions, CTEs           |
 | Indexing & Optimisation | B-trees, covering indexes, query plans, EXPLAIN               |
-| Transactions            | ACID, isolation levels, locking, MVCC, deadlocks              |
+| Transactions            | ACID, [isolation levels](/glossary/), locking, MVCC, deadlocks              |
 | NoSQL                   | Document stores, key-value, column families, graph, CAP       |
-| Database Design         | ER modelling, partitioning, sharding, replication, migrations |
+| Database Design         | ER modelling, partitioning, [sharding](/glossary/), [replication](/glossary/), migrations |
 
 </div>
 
@@ -111,7 +111,7 @@ Write throughput.
 
 1. **Data integrity is non-negotiable** -- a fast system that returns wrong answers is worse than a
    slow system that returns correct ones
-2. **Index design follows access patterns** -- do not index everything, index what you query
+2. **[Index](/glossary/) design follows access patterns** -- do not index everything, index what you query
 3. **Transactions are your safety net** -- understand their costs and guarantees before disabling or
    working around them
 4. **Schema evolution is a feature, not a bug** -- design for change from the start
@@ -121,7 +121,7 @@ Write throughput.
 
 Databases are like libraries. Tables are the shelves, rows are the books, and columns are the categories on the spine. Without an index (the library catalog), finding a specific book means walking every aisle. With an index, you go directly to the right shelf.
 
-SQL is like the librarian's language. You ask for books in a specific category (SELECT with WHERE), you arrange them by author (ORDER BY), and you count how many are in each section (GROUP BY). Learning SQL is like learning to communicate with the librarian in their language, and the librarian always knows exactly where the books are.
+SQL is like the librarian's language. You ask for books in a specific category (SELECT with WHERE), you arrange them by author ([ORDER BY](/glossary/)), and you count how many are in each section ([GROUP BY](/glossary/)). Learning SQL is like learning to communicate with the librarian in their language, and the librarian always knows exactly where the books are.
 
 ## Summary
 

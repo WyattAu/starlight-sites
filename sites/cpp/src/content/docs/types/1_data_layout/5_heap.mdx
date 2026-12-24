@@ -12,7 +12,7 @@ categories:
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 When a C++ program executes `new int` or `std::vector::push_back`. It requests "Dynamic Storage
-Duration." Unlike the stack, which is managed by a simple pointer increment/decrement instruction,
+Duration." Unlike the [stack](/glossary/), which is managed by a simple [pointer](/glossary/) increment/decrement instruction,
 The Heap requires complex interaction with the Operating System Kernel.
 
 ## 1. Virtual Memory Architecture
@@ -82,7 +82,7 @@ Granular control over the Reserve/Commit states.
 2. **`VirtualAlloc(MEM_COMMIT)`**: Backs specific pages within that range with RAM.
 
 This mechanism is essentially equivalent to `mmap`. But the explicit separation of Reserve/Commit
-Allows high-performance structures like "Vector implementation with separate capacity/size" to avoid
+Allows high-performance structures like "[Vector](/glossary/) implementation with separate capacity/size" to avoid
 Wasting RAM on unused capacity.
 
 ## 4. The User-Space Allocator (`malloc` / `new`)
@@ -95,7 +95,7 @@ The C++ runtime includes a **User-Space Allocator** (implementations include gli
 ### Architecture of an Allocator
 
 1. **Arenas:** To prevent thread contention, memory is divided into Arenas (one per core/thread).
-2. **Bins / Free Lists:** Memory chunks are categorized by size (e.g., a list of available 32-byte
+2. **Bins / Free Lists:** Memory chunks are categorized by size (e.g., a [list](/glossary/) of available 32-byte
    chunks, 64-byte chunks).
 3. **Metadata:** Each chunk has a header (hidden bytes before the pointer returned to you) storing
    the size and flags.
@@ -117,7 +117,7 @@ This logic makes `new` non-deterministic and significantly slower than stack all
 Glibc's `ptmalloc` (derived from dlmalloc) is the default allocator on most Linux systems. It
 Organizes free chunks into bins:
 
-**Fast Bins:** Small chunks (up to 128 bytes) stored in singly-linked lists per size class.
+**Fast Bins:** Small chunks (up to 128 bytes) stored in singly-linked lists per size [class](/glossary/).
 Allocation and deallocation are O(1) --- just pop/push from the list.
 
 **Unsorted Bin:** A catch-all bin for recently freed chunks. When a chunk is freed, it goes here
@@ -172,13 +172,13 @@ Understanding when to use stack vs heap allocation is critical for performance a
 | Lifetime       | Automatic (scope-based)       | Manual (delete/free or smart pointers)   |
 | Thread safety  | Each thread has its own stack | Shared heap --- requires synchronization |
 | Fragmentation  | None (LIFO deallocation)      | Both internal and external               |
-| Cache locality | Excellent (contiguous)        | Variable (depends on allocation pattern) |
+| Cache locality | Excellent (contiguous)        | [Variable](/glossary/) (depends on allocation pattern) |
 
 </div>
 
 **Rule of thumb:** Allocate on the stack by default. Use the heap only when:
 
-- The object is too large for the stack
+- The [object](/glossary/) is too large for the stack
 - The object must outlive the current scope
 - The size is not known at compile time
 
@@ -428,7 +428,7 @@ void tracking_demo() \{
 | Strategy      | Allocation Cost | Deallocation Cost | Fragmentation       | Use Case                           |
 | ------------- | --------------- | ----------------- | ------------------- | ---------------------------------- |
 | `malloc`      | ~50-500 ns      | ~30-200 ns        | External + Internal | General purpose                    |
-| Arena         | ~1-5 ns         | 0 (bulk free)     | None                | Parsing, compilation, game frames  |
+| Arena         | ~1-5 ns         | 0 (bulk free)     | None                | Parsing, [compilation](/glossary/), game frames  |
 | Pool          | ~5-20 ns        | ~5-20 ns          | None (per size)     | Fixed-size objects (nodes, events) |
 | Stack         | ~1 ns           | ~1 ns             | None                | Small, scope-bound objects         |
 | Slab          | ~5-10 ns        | ~5-10 ns          | Minimal             | Kernel objects, cache-line sized   |
@@ -447,8 +447,8 @@ void tracking_demo() \{
 | `malloc` (cached)    | ~50-100 ns                | Fast bin hit, no syscall         |
 | `malloc` (new)       | ~200-500 ns               | Syscall + page fault + zero-fill |
 | `free`               | ~30-50 ns                 | Fast bin push, possible coalesce |
-| `new` (with ctor)    | ~100-300 ns               | `malloc` + constructor call      |
-| `delete` (with dtor) | ~50-200 ns                | Destructor call + `free`         |
+| `new` (with ctor)    | ~100-300 ns               | `malloc` + [constructor](/glossary/) call      |
+| `delete` (with dtor) | ~50-200 ns                | [Destructor](/glossary/) call + `free`         |
 
 </div>
 
@@ -533,7 +533,7 @@ It is invaluable for finding:
 
 ## 13. AddressSanitizer for Heap Issues
 
-AddressSanitizer (ASan) is a compiler instrumentation tool that catches heap errors at runtime with
+AddressSanitizer (ASan) is a [compiler](/glossary/) instrumentation tool that catches heap errors at runtime with
 Minimal overhead (~2x slowdown):
 
 ```bash
@@ -548,7 +548,7 @@ g++ -fsanitize=address -g -O1 my_app.cpp -o my_app
 
 - **Heap buffer overflow:** Reading or writing past the allocated size
 - **Use-after-free:** Accessing memory after it has been freed
-- **Double free:** Calling `free` on the same pointer twice
+- **[Double](/glossary/) free:** Calling `free` on the same pointer twice
 - **Memory leaks:** Allocated memory not freed at program exit
 - **Stack buffer overflow:** Reading or writing past stack-allocated arrays
 
@@ -633,7 +633,7 @@ Resources (`std::pmr`)**.
    long-running workloads with many small allocations.
 
 4. **Not checking `new` failure.** By default, `new` throws `std::bad_alloc` on failure. Use
-   `new(std::nothrow)` to get `nullptr` instead, or catch the exception.
+   `new(std::nothrow)` to get `nullptr` instead, or catch the [exception](/glossary/).
 
 5. **Premature optimization with custom allocators.** The default allocator is highly optimized for
    general use. Only switch to a custom allocator after profiling shows it is a bottleneck.

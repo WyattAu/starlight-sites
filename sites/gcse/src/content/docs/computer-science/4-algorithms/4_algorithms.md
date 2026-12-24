@@ -24,13 +24,13 @@ categories:
 
 An algorithm is a **step-by-step procedure for solving a problem**. The key insight is that the same problem can be solved by many different algorithms, and choosing the right one depends on efficiency. For example, finding a name in a phone book can be done by checking every page (linear search, O(n)) or by always opening to the middle and eliminating half (binary search, O(log n)).
 
-**Why efficiency matters:** For small inputs, the difference between algorithms is negligible. But for large inputs (millions of items), an efficient algorithm can mean the difference between seconds and hours. Understanding Big-O notation lets you predict how algorithms scale without running them.
+**Why efficiency matters:** For small inputs, the difference between algorithms is negligible. But for large inputs (millions of items), an efficient algorithm can [mean](/glossary/) the difference between seconds and hours. Understanding Big-O notation lets you predict how algorithms scale without running them.
 
-**Decomposition intuition:** Complex problems are solved by breaking them into smaller, manageable sub-problems. This is the foundation of structured programming, each sub-problem is solved by a function or module, and the overall solution combines these modules. Decomposition makes code easier to understand, test, and debug.
+**Decomposition intuition:** Complex problems are solved by breaking them into smaller, manageable sub-problems. This is the foundation of structured programming, each sub-problem is solved by a function or module, and the overall [solution](/glossary/) combines these modules. Decomposition makes code easier to understand, test, and debug.
 
 ## Algorithms
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 2
 >
 ## 1. What Is an Algorithm?
 
@@ -84,7 +84,7 @@ exactly what Big-O notation captures.
 
 ### 2.1 Linear Search
 
-The **linear search** checks each element in a list one by one until the target is found or the end
+The **linear search** checks each [element](/glossary/) in a list one by one until the target is found or the end
 of the list is reached.
 
 **Pseudocode:**
@@ -104,7 +104,7 @@ FUNCTION linear_search(array, target):
 
 **Disadvantages:**
 
-- Slow for large lists (average case: $n/2$ comparisons)
+- Slow for large lists ([average](/glossary/) case: $n/2$ comparisons)
 - Worst case: $n$ comparisons (target is at the end or not present)
 
 **Time complexity:** $O(n)$
@@ -585,7 +585,7 @@ OUTPUT total / count
 
 Output: 12 / 3 = 4.
 
-**Worked Example (Higher Tier).** Trace the following algorithm for input [4, 2, 7, 1, 3]:
+**Worked Example ([Higher Tier](/glossary/)).** Trace the following algorithm for input [4, 2, 7, 1, 3]:
 
 ```
 FOR i = 0 TO 3:
@@ -650,7 +650,7 @@ Choosing the right algorithm matters for large datasets.
 
 ### 8.1 Finding the Mode
 
-The mode is the most frequently occurring value in a dataset.
+The [mode](/glossary/) is the most frequently occurring value in a dataset.
 
 ```python
 def find_mode(array):

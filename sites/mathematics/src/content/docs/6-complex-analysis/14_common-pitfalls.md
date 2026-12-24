@@ -24,12 +24,12 @@ but is not differentiable there.
 :::
 
 :::caution
-domain, the integral of an analytic function around a closed contour may be non-zero. The Classic
+[domain](/glossary/), the [integral](/glossary/) of an analytic [function](/glossary/) around a closed contour may be non-zero. The Classic
 example is $\oint_{|z|=1} dz/z = 2\pi i$.
 :::
 
 :::caution
-Differentiation. A common error is forgetting the $(m-1)!$ in the denominator or differentiating
+[Differentiation](/glossary/). A common error is forgetting the $(m-1)!$ in the denominator or differentiating
 $(z - z_0)^m f(z)$ the wrong number of times.
 :::
 
@@ -84,7 +84,7 @@ $1 < |z| < 2$, and $|z| > 2$. A common error is assuming only one expansion exis
 :::
 
 :::caution
-the domain. Two analytic functions that agree on a sequence with a limit point in the domain are
+the domain. Two analytic functions that agree on a [sequence](/glossary/) with a [limit](/glossary/) point in the domain are
 identical. However, they may agree on infinitely many isolated points without being identical if
 those points accumulate on the boundary.
 :::
@@ -149,7 +149,7 @@ singularity (which is actually removable).
 :::
 
 :::caution
-an antiderivative, but this does **not** mean the integral along any closed contour is zero.
+an [antiderivative](/glossary/), but this does **not** [mean](/glossary/) the integral along any closed contour is zero.
 The antiderivative must be single-valued. For $1/z$ on $\mathbb{C}\setminus{0}$, the
 "antiderivative" $\log z$ is multi-valued, so $\oint dz/z = 2\pi i$ despite $1/z$ being
 analytic on the punctured plane.
@@ -157,7 +157,7 @@ analytic on the punctured plane.
 
 ## Intuition
 
-The pitfalls in complex analysis stem from the deceptive similarity between real and complex differentiation. In the real world, differentiability is a mild condition; in the complex world, it is extraordinarily restrictive. A single complex derivative implies infinitely many real derivatives and forces the function to satisfy Laplace's equation. This rigidity means that seemingly innocent mistakes, like forgetting branch cuts or misidentifying residues, lead to fundamentally wrong answers. The complex logarithm is multi-valued, Laurent expansions depend on the annulus, and the residue at infinity requires a change of variable.
+The pitfalls in complex analysis stem from the deceptive similarity between real and complex differentiation. In the real world, differentiability is a mild condition; in the complex world, it is extraordinarily restrictive. A single complex [derivative](/glossary/) implies infinitely many real derivatives and forces the function to satisfy Laplace's equation. This rigidity means that seemingly innocent mistakes, like forgetting branch cuts or misidentifying residues, lead to fundamentally wrong answers. The complex [logarithm](/glossary/) is multi-valued, Laurent expansions depend on the annulus, and the residue at infinity requires a change of [variable](/glossary/).
 
 ## Cross-References
 

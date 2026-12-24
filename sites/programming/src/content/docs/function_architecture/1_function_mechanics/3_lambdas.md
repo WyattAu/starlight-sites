@@ -21,8 +21,8 @@ categories:
 
 ## Lambda Expressions: Capture Layouts and Closure Types
 
-A lambda expression produces a **closure object**, an unnamed object of an unnamed class type (the
-Closure type). This section covers lambda syntax, capture modes, generic lambdas, stateful lambda
+A lambda expression produces a **[closure](/glossary/) [object](/glossary/)**, an unnamed object of an unnamed [class](/glossary/) type (the
+Closure type). This section covers lambda [syntax](/glossary/), capture modes, generic lambdas, stateful lambda
 Lifetime issues, and the overhead of type erasure via `std::function`.
 
 ## 3.1 Syntax and Structure [N4950 §8.1.5]
@@ -239,13 +239,13 @@ int main() {
 ### Why `mutable` Exists
 
 The default `const` qualifier on `operator()` is a safety feature. It ensures that value captures
-are immutable by default, preventing accidental modification. The `mutable` keyword is an explicit
-Opt-in that signals "I intend to modify the captured state." This mirrors the philosophy of `const`
+are [immutable](/glossary/) by default, preventing accidental modification. The `mutable` keyword is an explicit
+Opt-in that signals "I intend to modify the captured [state](/glossary/)." This mirrors the philosophy of `const`
 Correctness throughout C++.
 
 ### Stateful Lambdas as Function Objects
 
-A `mutable` lambda with captured state is a full function object. It can maintain state across
+A `mutable` lambda with captured state is a full [function](/glossary/) object. It can maintain state across
 Invocations, making it useful for algorithms that need accumulation or filtering:
 
 ```cpp
@@ -278,7 +278,7 @@ Shared state across all copies, capture a `std::shared_ptr` or use a reference.
 
 ## 3.4 Generic Lambdas [N4950 §8.1.5.5]
 
-C++14 introduced generic lambdas with `auto` parameters. Each `auto` parameter generates a separate
+C++14 introduced generic lambdas with `auto` parameters. Each `auto` [parameter](/glossary/) generates a separate
 Template parameter of the closure type's `operator()`.
 
 ```cpp
@@ -471,12 +471,12 @@ This means lambdas cannot be stored in a heterogeneous container or returned as 
 without type erasure.
 
 `std::function<R(Args...)>` performs type erasure: it wraps any callable with a compatible signature
-behind a uniform interface. The cost of this flexibility is:
+behind a uniform [interface](/glossary/). The cost of this flexibility is:
 
 - **Indirection**: each invocation goes through a virtual dispatch or function pointer.
-- **Potential heap allocation**: large closures (exceeding the Small Buffer Optimization threshold)
+- **Potential [heap](/glossary/) allocation**: large closures (exceeding the Small Buffer Optimization threshold)
   are allocated on the heap.
-- **No inlining**: the call target is determined at runtime, preventing compiler optimization.
+- **No inlining**: the call target is determined at [runtime](/glossary/), preventing [compiler](/glossary/) optimization.
 
 ```cpp
 #include <functional>
@@ -614,7 +614,7 @@ int main() {
 
 **A lambda is like a portable mini-function with a backpack:** The lambda body is the function itself, and the captured variables are the backpack. When you capture by value (`[x]`), you're copying x into the backpack. When you capture by reference (`[&x]`), you're putting a pointer to x in the backpack. The closure type is the class that defines the backpack, it's unnamed, but it's a real type with `operator()` defined.
 
-**Why it matters:** Lambdas are everywhere in modern C++, algorithms, callbacks, thread functions, range adaptors. Understanding capture semantics is critical: capturing by reference to a local variable that goes out of scope is a dangling reference. Understanding the closure type helps you store lambdas in containers and pass them to templates.
+**Why it matters:** Lambdas are everywhere in modern C++, algorithms, callbacks, [thread](/glossary/) functions, range adaptors. Understanding capture [semantics](/glossary/) is critical: capturing by reference to a local [variable](/glossary/) that goes out of [scope](/glossary/) is a dangling reference. Understanding the closure type helps you store lambdas in containers and pass them to templates.
 
 **The key insight:** A lambda is syntactic sugar for a closure class, the capture list defines the class members, and `operator()` is the function body.
 
@@ -642,7 +642,7 @@ void async_bug() {
 
 ### Pitfall 2: Lambda Copy Semantics in STL Algorithms
 
-STL algorithms copy their callable arguments. If the lambda has mutable state, each copy has
+STL algorithms copy their callable arguments. If the lambda has [mutable](/glossary/) state, each copy has
 Independent state:
 
 ```cpp

@@ -27,7 +27,7 @@ date: 2025-09-08T09:17:16.135Z
 
 This program is a training system designed for casuals, it is expected to be executed three times
 per week on non-consecutive days (e.g., Monday, Wednesday, Friday). Its primary objective is to
-build a functional physique that provides postural support, specifically to alleviate associated
+[build](/glossary/) a functional physique that provides postural support, specifically to alleviate associated
 back pain.
 
 Basic principles:
@@ -47,7 +47,7 @@ Basic principles:
 | ----------------------------------- | :--: | :--------------------: | --------- |
 | Phase 1: Activation & Stability     |      |                        |           |
 | Side-Lying External Rotation        |  2   |       12-15/side       | 30 sec    |
-| Scapular Push-up                    |  2   |         12-15          | 30 sec    |
+| Scapular [Push](/glossary/)-up                    |  2   |         12-15          | 30 sec    |
 | Prone "Y" Raise                     |  2   |         12-15          | 30 sec    |
 | Dumbbell Glute Bridge               |  2   |         15-20          | 45 sec    |
 | Phase 2: Primary Strength           |      |                        |           |
@@ -201,7 +201,7 @@ deeply and do not stretch into pain.
 
 - Target Musculature: Hamstring group.
 - Setup: Lie on your back with one leg extended towards the ceiling.
-- Execution: Grasp the back of your thigh or calf. Gently pull the leg toward you until you feel a
+- Execution: Grasp the back of your thigh or calf. Gently [pull](/glossary/) the leg toward you until you feel a
   moderate stretch. Keep the leg as straight as possible and your lower back pressed into the floor.
 
 ## Progression Strategy

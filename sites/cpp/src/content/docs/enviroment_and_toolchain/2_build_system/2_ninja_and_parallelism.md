@@ -41,7 +41,7 @@ Ninja operates on a **Single Global Dependency Graph**.
    builds parse text files recursively, leading to significant I/O latency.
 2. **Global Parallelism:** Because Ninja sees the entire graph, it can parallelize build steps
    across unrelated directories. Make can only parallelize within the current directory context.
-3. **Dependency Handling:** Ninja understands compiler-emitted dependency information (header
+3. **Dependency Handling:** Ninja understands [compiler](/glossary/)-emitted dependency information (header
    includes) natively, updating the dependency graph dynamically without full re-evaluation.
 
 ## Installation
@@ -87,7 +87,7 @@ cmake -S . -B build -G Ninja
 
 ### Persistent Environment Configuration
 
-To avoid typing `-G Ninja` repeatedly, set the `CMAKE_GENERATOR` environment variable.
+To avoid typing `-G Ninja` repeatedly, set the `CMAKE_GENERATOR` environment [variable](/glossary/).
 
 **Linux/macOS (.bashrc / .zshrc):**
 
@@ -105,7 +105,7 @@ $env:CMAKE_GENERATOR = "Ninja"
 
 Ninja models the build as a Directed Acyclic Graph (DAG) where:
 
-- **Nodes** are files (source files, object files, executables, BMIs).
+- **Nodes** are files (source files, [object](/glossary/) files, executables, BMIs).
 - **Edges** represent build rules (compile, link, copy).
 - **Edge direction** represents the "produced-by" relationship: `main.o` --&gt; `main.cpp` means
   `main.o` is produced from `main.cpp`.
@@ -114,7 +114,7 @@ Ninja models the build as a Directed Acyclic Graph (DAG) where:
 
 A build system must satisfy two invariants for correctness:
 
-1. **Dependency completeness:** Every input of a build edge must be built (or be a source file)
+1. **Dependency completeness:** Every input of a build edge must be built (or be a [source file](/glossary/))
    before the edge executes.
 2. **No redundant work:** A target is rebuilt only if at least one of its inputs has changed.
 
@@ -132,7 +132,7 @@ Cycle, no topological ordering would exist, and Ninja would correctly report a c
 
 **Invariant 2 (No redundant work):** For each edge, Ninja compares the timestamps (or content
 Hashes) of all inputs against the timestamp of the output. If all inputs are older than the output
-and the command string has not changed, the edge is skipped. This is the standard "make" check,
+and the command [string](/glossary/) has not changed, the edge is skipped. This is the standard "make" check,
 Applied globally across the single dependency graph.
 
 The parallelism follows from the topological sort: if two edges have no ancestor-descendant
@@ -405,7 +405,7 @@ Dependencies. This produces the initial `build.ninja` with explicit header depen
 
 ### Phase 2: Compiler Scanning (Build Time)
 
-During compilation, the compiler emits a `.d` file (via `-MD -MF`) listing all headers included by
+During [compilation](/glossary/), the compiler emits a `.d` file (via `-MD -MF`) listing all headers included by
 the source file, including transitive includes. Ninja reads this `.d` file and integrates the
 Dependencies into `.ninja_deps`. On subsequent builds, Ninja uses this complete dependency
 Information for incremental rebuild correctness.
@@ -476,7 +476,7 @@ Despite Ninja's speed advantages, there are cases where GNU Make is more appropr
    (missing `-MMD` flag), dependencies will be missing, leading to incorrect incremental builds.
 
 2. **No implicit rules.** Every file must be listed explicitly. For hand-written build files, this
-   is tedious. In practice, CMake or Meson generates the file list, so this is rarely a problem.
+   is tedious. In practice, CMake or Meson generates the file [list](/glossary/), so this is rarely a problem.
 
 3. **No conditional logic.** Ninja cannot express `if/else` or platform detection. All platform
    logic must be handled by the build generator (CMake).
@@ -667,7 +667,7 @@ Generates custom rules for:
 - **Asset processing:** Image compression, shader compilation.
 - **Documentation generation:** Doxygen, Sphinx.
 
-These custom commands are first-class build edges in the Ninja graph. They participate in
+These custom commands are first-[class](/glossary/) build edges in the Ninja graph. They participate in
 Parallelism and incremental rebuilds like any other edge.
 
 ```cmake
@@ -731,7 +731,7 @@ build all: phony lib1/lib1.a lib2/lib2.a
 ```
 
 CMake uses `subninja` to integrate generated sub-projects into the main `build.ninja`. This allows
-each CMake target to have its own set of rules and variables without polluting the global namespace.
+each CMake target to have its own set of rules and variables without polluting the global [namespace](/glossary/).
 
 ## See Also
 

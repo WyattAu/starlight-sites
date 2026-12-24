@@ -77,7 +77,7 @@ rule):
 ### Lattice Enthalpy and Born-Haber Cycles
 
 The **lattice enthalpy** $\Delta H_\mathrm{lat}$ is the enthalpy change when one mole of an ionic
-compound is formed from its gaseous ions under standard conditions. It is always exothermic
+compound is formed from its gaseous ions under [standard conditions](/glossary/). It is always exothermic
 (negative).
 
 Born-Haber cycles apply Hess's Law to determine lattice enthalpies indirectly, since they cannot be

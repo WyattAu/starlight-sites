@@ -84,8 +84,8 @@ postulates to many-particle systems. Read in this order:
 3. [Wave Functions and the Schrodinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/) -- states as wavefunctions, and how they evolve in time.
 4. [Operators and Observables](/5-quantum-mechanics/operators-and-observables/) -- the algebra of measurement: commutators, eigenvalues, and the uncertainty principle.
 5. [One-Dimensional Problems](/5-quantum-mechanics/one-dimensional-problems/) -- the solvable canon: wells, oscillators, barriers, and tunnelling.
-6. [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/) -- the real three-dimensional problem, solved from the angular momentum algebra alone.
-7. [Spin](/5-quantum-mechanics/spin/) -- the angular momentum that is not motion, carried by the Pauli matrices.
+6. [Angular Momentum and the Hydrogen Atom](/5-quantum-mechanics/angular-momentum-and-the-hydrogen-atom/) -- the real three-dimensional problem, solved from the [angular momentum](/glossary/) algebra alone.
+7. [Spin](/5-quantum-mechanics/spin/) -- the angular [momentum](/glossary/) that is not motion, carried by the Pauli matrices.
 8. [Approximation Methods](/5-quantum-mechanics/approximation-methods/) -- perturbation theory: what to do when the problem is not one of the solvable ones.
 9. [Problem Set](/5-quantum-mechanics/problem-set/) -- the checkpoint: everything past it assumes the spine is yours.
 10. [Variational Methods](/5-quantum-mechanics/variational-methods/) -- guaranteed upper bounds from trial states: the workhorse of quantum chemistry.
@@ -145,7 +145,7 @@ Each section includes:
 ## Study Tips
 
 1. **Master the postulates**: Understand the physical meaning of each postulate. The postulates define the mathematical framework, states, observables, measurement, and time evolution.
-2. **Practise problems**: Work through many problems to build intuition. Quantum mechanics is counterintuitive; practice is essential for developing physical intuition.
+2. **Practise problems**: [Work](/glossary/) through many problems to build intuition. Quantum mechanics is counterintuitive; practice is essential for developing physical intuition.
 3. **Draw diagrams**: Visualise wave functions and probability distributions. Probability densities show where particles are likely to be found.
 4. **Learn symmetries**: Understand conservation laws and selection rules. Symmetries determine which transitions are allowed and which are forbidden.
 5. **Connect to applications**: Relate quantum mechanics to atomic, molecular, and particle physics. Quantum mechanics explains the periodic table, chemical bonding, and particle interactions.
@@ -175,4 +175,4 @@ Quantum mechanics is the theory of what happens when you look very closely at ve
 
 The mathematical framework is surprisingly clean once you accept its premises. States are vectors in an abstract Hilbert space. Observables are Hermitian operators on that space. Measurement gives eigenvalues with probabilities determined by the state. Time evolution follows the Schrödinger equation, which is deterministic, the wavefunction evolves smoothly and predictably. The weirdness enters only when you measure, and even that has precise rules. The uncertainty principle isn't about measurement limitations; it's a mathematical consequence of the fact that position and momentum operators don't commute. You can know both precisely in principle, but not simultaneously, because the wavefunctions that are sharply peaked in position are necessarily spread out in momentum.
 
-The power of quantum mechanics is that it unifies an enormous range of phenomena under one framework. The periodic table, chemical bonding, semiconductor behaviour, laser operation, nuclear structure, particle interactions, all are consequences of the same postulates. When you understand why the hydrogen atom has discrete energy levels, you understand the same physics that makes neon signs glow and fibre-optic cables carry data. The approximation methods, perturbation theory, variational methods, WKB, are what make quantum mechanics practical for real systems where exact solutions don't exist. Learning quantum mechanics isn't just learning a subject; it's learning the language in which nature writes at its most fundamental level.
+The [power](/glossary/) of quantum mechanics is that it unifies an enormous range of phenomena under one framework. The periodic table, chemical bonding, semiconductor behaviour, laser operation, nuclear structure, particle interactions, all are consequences of the same postulates. When you understand why the hydrogen atom has discrete energy levels, you understand the same physics that makes neon signs glow and fibre-optic cables carry data. The approximation methods, perturbation theory, variational methods, WKB, are what make quantum mechanics practical for real systems where exact solutions don't exist. Learning quantum mechanics isn't just learning a subject; it's learning the language in which nature writes at its most fundamental level.

@@ -59,7 +59,7 @@ A system absorbs 500 J of heat and does 200 J of work on its surroundings. What 
 
 **Correct: B** (index 1)
 
-By the first law of thermodynamics: $\Delta U = Q - W = 500 - 200 = +300$ J. The internal energy increases because the system absorbs more heat than it expends as work.
+By the first law of [thermodynamics](/glossary/): $\Delta U = Q - W = 500 - 200 = +300$ J. The internal energy increases because the system absorbs more heat than it expends as work.
 
 `easy`1 mark
 
@@ -167,7 +167,7 @@ For a rigid rotor, $\tilde{\nu} = 2B(J+1)$. For $J = 0 \to 1$: $\tilde{\nu} = 2B
 
 ### P7, Acid-Base Equilibria
 
-A 0.10 M solution of acetic acid ($K_a = 1.8 \times 10^{-5}$) has a pH of:
+A 0.10 M [solution](/glossary/) of acetic [acid](/glossary/) ($K_a = 1.8 \times 10^{-5}$) has a pH of:
 
 | # | Option |
 | --- | --- |
@@ -271,7 +271,7 @@ In an SN1 reaction, the rate-determining step involves:
 
 **Correct: B** (index 1)
 
-SN1 is a two-step mechanism. The rate-determining step is ionisation: the leaving group departs to form a carbocation intermediate. This is unimolecular, the rate depends only on the substrate concentration.
+SN1 is a two-step mechanism. The rate-determining step is ionisation: the leaving group departs to form a carbocation intermediate. This is unimolecular, the rate depends only on the substrate [concentration](/glossary/).
 
 `easy`1 mark
 
@@ -331,7 +331,7 @@ The product of a Grignard reaction between $\text{CH}_3\text{MgBr}$ and formalde
 
 **Correct: A** (index 0)
 
-Formaldehyde ($\text{HCHO}$) reacts with a Grignard reagent to give a primary alcohol. The methyl group adds to the carbonyl carbon: $\text{CH}_3\text{MgBr} + \text{HCHO} \to \text{CH}_3\text{CH}_2\text{OMgBr} \xrightarrow{H_3O^+} \text{CH}_3\text{CH}_2\text{OH}$ (ethanol).
+Formaldehyde ($\text{HCHO}$) reacts with a Grignard reagent to give a primary [alcohol](/glossary/). The methyl group adds to the carbonyl carbon: $\text{CH}_3\text{MgBr} + \text{HCHO} \to \text{CH}_3\text{CH}_2\text{OMgBr} \xrightarrow{H_3O^+} \text{CH}_3\text{CH}_2\text{OH}$ (ethanol).
 
 `medium`1 mark
 
@@ -371,7 +371,7 @@ In the ${}^1\text{H}$ NMR spectrum of ethyl acetate ($\text{CH}_3\text{COOCH}_2\
 
 **Correct: B** (index 1)
 
-There are three distinct proton environments: (1) $\text{CH}_3\text{CO}-$ (3H singlet), (2) $-\text{OCH}_2-$ (2H quartet), and (3) $-\text{CH}_3$ (3H triplet). The two methyl groups are in different chemical environments due to the ester linkage.
+There are three distinct proton environments: (1) $\text{CH}_3\text{CO}-$ (3H singlet), (2) $-\text{OCH}_2-$ (2H quartet), and (3) $-\text{CH}_3$ (3H triplet). The two methyl groups are in different chemical environments due to the [ester](/glossary/) linkage.
 
 `easy`1 mark
 
@@ -473,7 +473,7 @@ The IUPAC name for $[\text{Co(NH}_3)_4\text{Cl}_2]^+$ is:
 
 **Correct: B** (index 1)
 
-Cobalt is in the +3 oxidation state: Co(III). The complex has four ammine ligands and two chlorido ligands. Alphabetical order: tetraamminedichlorocobalt(III) ion.
+Cobalt is in the +3 [oxidation](/glossary/) state: Co(III). The complex has four ammine ligands and two chlorido ligands. Alphabetical order: tetraamminedichlorocobalt(III) ion.
 
 `easy`1 mark
 
@@ -541,7 +541,7 @@ Ferrocene is a sandwich compound where $\text{Fe}^{2+}$ is coordinated to two $\
 
 ### P25, Bioinorganic Chemistry
 
-The oxygen-carrying protein in blood is:
+The oxygen-carrying [protein](/glossary/) in blood is:
 
 | # | Option |
 | --- | --- |
@@ -601,7 +601,7 @@ Down group 16, bond strength decreases as atomic size increases ($\text{H–Te}$
 
 ### P28, Colour and Spectroscopy
 
-The intense colour of transition metal complexes arises primarily from:
+The intense colour of [transition metal](/glossary/) complexes arises primarily from:
 
 | # | Option |
 | --- | --- |
@@ -629,7 +629,7 @@ Wade's rules relate the number of skeletal electron pairs to:
 | B | The geometry of boron and carborane clusters |
 | C | The magnetic properties of transition metals |
 | D | The crystal field splitting |
-| E | The hybridisation of the central atom |
+| E | The hybridisation of the central [atom](/glossary/) |
 
 **Correct: B** (index 1)
 
@@ -693,9 +693,9 @@ In $\text{AlCl}_3$, aluminium has only 6 electrons in its valence shell (electro
 
 ## Cross-References
 
-- **[Physical Chemistry](/1-physical-chemistry/)**, Thermodynamics, kinetics, quantum chemistry, spectroscopy, and electrochemistry
-- **[Organic Chemistry](/2-organic-chemistry/)**, Reaction mechanisms, stereochemistry, carbonyl chemistry, and spectroscopy
-- **[Inorganic Chemistry](/3-inorganic-chemistry/)**, Coordination chemistry, crystal field theory, organometallics, and bioinorganic chemistry
+- **[Physical Chemistry](/1-physical-chemistry/)**, Thermodynamics, [kinetics](/glossary/), quantum chemistry, spectroscopy, and [electrochemistry](/glossary/)
+- **[Organic Chemistry](/2-organic-chemistry/)**, Reaction mechanisms, [stereochemistry](/glossary/), carbonyl chemistry, and spectroscopy
+- **[Inorganic Chemistry](/3-inorganic-chemistry/)**, Coordination chemistry, [crystal field theory](/glossary/), organometallics, and bioinorganic chemistry
 
 ---
 
@@ -703,7 +703,7 @@ In $\text{AlCl}_3$, aluminium has only 6 electrons in its valence shell (electro
 
 1. **Show your calculations.** For physical chemistry problems, write out every step - partial credit is awarded for correct method even when the arithmetic slips.
 2. **Draw mechanisms.** For organic chemistry, practise drawing full arrow-pushing mechanisms rather than memorising products.
-3. **Use the periodic table.** Many inorganic trends (size, charge, electronegativity) follow periodic patterns.
+3. **Use the [periodic table](/glossary/).** Many inorganic trends (size, charge, electronegativity) follow periodic patterns.
 4. **Check charge balance.** Always verify that the total charge is conserved in reactions and complexes.
 5. **Retake after one week.** Chemistry requires both understanding and memorisation. Spaced repetition builds lasting knowledge.
 

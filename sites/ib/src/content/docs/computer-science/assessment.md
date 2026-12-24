@@ -35,7 +35,7 @@ description: "Study notes for Assessment | IB - Wyatt's Notes with worked exampl
 | 2     | Application                                         | 13      | 7       | 8     | 28  |
 | 3     | Construction, analysis, evaluation, and formulation | 8       | 5       | 4     | 17  |
 | 4     | Skills usage                                        | n/a     | n/a     | 9     | 9   |
-| n/a   | Weighting                                           | $0.45$  | $0.25$  | $0.3$ | 1   |
+| n/a   | [Weighting](/glossary/)                                           | $0.45$  | $0.25$  | $0.3$ | 1   |
 
 </div>
 
@@ -44,7 +44,7 @@ description: "Study notes for Assessment | IB - Wyatt's Notes with worked exampl
 ## Paper 1, Written Response
 
 Paper 1 is a **2-hour** examination (SL) or **2 hours 15 minutes** (HL) that tests knowledge and
-understanding of the core syllabus.
+understanding of the [core](/glossary/) syllabus.
 
 ### Structure
 

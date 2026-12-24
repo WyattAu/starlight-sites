@@ -47,7 +47,7 @@ Parallel and vectorized execution [N4950 §25.5]. The three standard policies ar
 The standard defines execution policies via the `is_execution_policy` type trait [N4950 §25.5.1] and
 Specifies constraints on element access functions:
 
-- **`seq`**: The element access function is invoked sequentially in the calling thread. The
+- **`seq`**: The element access [function](/glossary/) is invoked sequentially in the calling thread. The
   invocation order is the same as the sequential overload. No concurrency, no vectorization.
 
 - **`par`**: The element access function may be invoked concurrently from multiple threads. The
@@ -179,7 +179,7 @@ int main() {
 Uses `std::execution::par`. The user-provided function objects may be called concurrently from
 Multiple threads. The standard imposes specific requirements [N4950 §25.5.1]:
 
-1. The function object must not modify elements of the input range (unless the algorithm is
+1. The function [object](/glossary/) must not modify elements of the input range (unless the [algorithm](/glossary/) is
    documented as modifying them, like `sort` or `transform`).
 2. If the function object modifies any other data, the caller is responsible for ensuring
    synchronization.
@@ -217,7 +217,7 @@ void good_example_reduce() {
 
 ```
 // std::reduce is designed for parallel use [N4950 §25.7.4]
-auto sum = std::reduce(
+[auto](/glossary/) sum = std::reduce(
 ```
         std::execution::par,
         v.begin(), v.end(),
@@ -531,8 +531,8 @@ int main() {
 | Locking in user function | Allowed            | Allowed                  | **Forbidden**               |
 | Thread-local storage     | Allowed            | Allowed                  | **Forbidden**               |
 | Blocking calls           | Allowed            | Allowed                  | **Forbidden**               |
-| SIMD auto-vectorization  | Compiler-dependent | Implementation-dependent | Guaranteed permitted        |
-| Best for                 | Small data, debug  | Large data, CPU-bound    | Array math, no side effects |
+| SIMD auto-vectorization  | [Compiler](/glossary/)-dependent | Implementation-dependent | Guaranteed permitted        |
+| Best for                 | Small data, debug  | Large data, CPU-bound    | [Array](/glossary/) math, no side effects |
 
 </div>
 
@@ -689,12 +689,12 @@ Function has side effects, the behavior is undefined.
 10x or more. Structure parallel outputs so that different threads write to different cache lines
 (e.g., pad each element to a cache-line size, or use thread-local accumulators).
 
-**4. Not all algorithms benefit from parallelism.** `std::find` on a small vector (e.g., 10
+**4. Not all algorithms benefit from parallelism.** `std::find` on a small [vector](/glossary/) (e.g., 10
 Elements) is faster with `seq` because thread creation overhead dominates. Parallelism helps when
 $O(n \log n)$ or $O(n)$ work is spread across multiple cores. Rule of thumb: do not parallelize for
 Fewer than ~10,000 elements.
 
-**5. Exception safety in parallel algorithms.** If the element access function throws, the
+**5. [Exception](/glossary/) safety in parallel algorithms.** If the element access function throws, the
 Implementation calls `std::terminate` [N4950 §25.5.1]. There is no mechanism to catch exceptions
 from individual elements and continue. If your function may throw, catch exceptions inside the
 Function and handle them gracefully.
@@ -776,7 +776,7 @@ int main() {
 
 :::note
 Execution policies: `std::stable_sort` (until C++20), `std::nth_element` (until C++20), and
-`std::inplace_merge`. Check the standard or your compiler's documentation for the full list of
+`std::inplace_merge`. Check the standard or your compiler's documentation for the full [list](/glossary/) of
 Parallel-capable algorithms.
 
 ## See Also

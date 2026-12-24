@@ -382,7 +382,7 @@ $$
 
 ## Intuition
 
-Mechanics is like understanding how things move and why. Forces are like pushes and pulls: gravity pulls you down, friction slows you down, and normal force pushes back when you stand on a surface. Newton's laws are the rules of the game: every push has an equal and opposite push back.
+Mechanics is like understanding how things move and why. Forces are like pushes and pulls: gravity pulls you down, friction slows you down, and normal force pushes back when you stand on a surface. [Newton's laws](/glossary/) are the rules of the game: every push has an equal and opposite push back.
 
 Motion is like a story with chapters. Velocity tells you how fast the story is moving, acceleration tells you how the pace is changing, and displacement tells you how far the story has progressed. Understanding these chapters lets you predict what happens next without watching the whole movie.
 
@@ -396,9 +396,9 @@ Motion is like a story with chapters. Velocity tells you how fast the story is m
 
 ## Cross-References
 
-- [Electricity](/physics/electricity/) - Electromagnetic forces and circuits that extend classical mechanics into electrical domains
+- [Electricity](/physics/electricity/) - Electromagnetic forces and [circuits](/glossary/) that extend classical mechanics into electrical domains
 - [Optics](/physics/optics/) - Wave optics and geometric optics that apply mechanical principles to light propagation
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical functions used to model motion, energy, and force relationships
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical [functions](/glossary/) used to model motion, energy, and force relationships
 
 ## Related in this track
 

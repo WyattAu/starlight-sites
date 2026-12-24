@@ -78,7 +78,7 @@ processes that ensure software meets its requirements reliably and maintainably.
 ### Development Practices
 
 - **Version control**, tracking changes, branching, merging
-- **Code review**, peer review for quality and knowledge sharing
+- **Code review**, [peer review](/glossary/) for quality and knowledge sharing
 - **Documentation**, user guides, technical documentation, maintenance manuals
 - **Maintenance types**, corrective, adaptive, perfective
 

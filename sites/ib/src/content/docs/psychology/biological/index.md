@@ -20,13 +20,13 @@ This section provides study materials and resources for biological. If Biologica
 
 ## Learning Objectives
 
-- Understand the core principles and definitions covered in this section
+- Understand the [core](/glossary/) principles and definitions covered in this section
 - Apply key concepts to solve problems and answer exam-style questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach
 
-The Psychology section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+The [Psychology](/glossary/) section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Overview

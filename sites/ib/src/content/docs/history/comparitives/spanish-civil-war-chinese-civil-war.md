@@ -308,7 +308,7 @@ When writing a comparative essay on these two civil wars, use the following stru
   in Spain, it was ideological (fascist vs. Communist), while in China, it was geopolitical (US vs.
   USSR in the emerging Cold War).
 - **Duration**: The Chinese Civil War was far longer (1927–1949, with interruptions) compared to the
-  Spanish Civil War (1936–1939), reflecting the vastly different scale and geography.
+  Spanish Civil War (1936–1939), reflecting the vastly different scale and [geography](/glossary/).
 - **Outcome**: The Nationalists won in Spain, establishing a long-lasting authoritarian regime. The
   Communists won in China, establishing the PRC, one of the defining events of the 20th century.
 

@@ -24,9 +24,9 @@ Machine learning is a subfield of artificial intelligence that enables systems t
 
 Machine learning algorithms identify patterns in data and use those patterns to make predictions or decisions. The three main paradigms are:
 
-- **Supervised learning:** Training on labeled data (input-output pairs) to learn a mapping function $f: X \rightarrow Y$
-- **Unsupervised learning:** Finding structure in unlabeled data (clustering, dimensionality reduction)
-- **Reinforcement learning:** Learning through trial and error by maximizing cumulative reward
+- **[Supervised learning](/glossary/):** Training on labeled data (input-output pairs) to learn a mapping function $f: X \rightarrow Y$
+- **[Unsupervised learning](/glossary/):** Finding structure in unlabeled data (clustering, dimensionality reduction)
+- **[Reinforcement learning](/glossary/):** Learning through trial and error by maximizing cumulative reward
 
 ### The Learning Problem
 
@@ -34,8 +34,8 @@ Given a dataset $\mathcal{D} = {(x_i, y_i)}_{i=1}^{n}$ where $x_i \in \mathbb{R}
 
 The fundamental trade-off is between:
 
-- **Bias:** error from overly simplistic assumptions (underfitting)
-- **Variance:** error from sensitivity to training data fluctuations (overfitting)
+- **[Bias](/glossary/):** error from overly simplistic assumptions (underfitting)
+- **Variance:** error from sensitivity to [training data](/glossary/) fluctuations (overfitting)
 
 $$
 \text{Expected Error} = \text{Bias}^2 + \text{Variance} + \text{Irreducible Noise}
@@ -43,13 +43,13 @@ $$
 
 ### Model Evaluation
 
-**Training set / validation set / test set split:** Never evaluate on training data. Use validation for hyperparameter tuning, test set only for final reporting.
+**Training set / validation set / test set split:** Never evaluate on training data. Use validation for [hyperparameter](/glossary/) tuning, test set only for final reporting.
 
-**Cross-validation:** k-fold CV partitions data into k subsets, training on k-1 and validating on the remaining fold. Reduces variance of performance estimates.
+**[Cross-validation](/glossary/):** k-fold CV partitions data into k subsets, training on k-1 and validating on the remaining fold. Reduces variance of performance estimates.
 
 **Metrics:**
 
-- Classification: accuracy, precision, recall, F1-score, AUC-ROC
+- Classification: [accuracy](/glossary/), [precision](/glossary/), recall, F1-score, AUC-ROC
 - Regression: MSE, MAE, $R^2$
 
 ## Supervised Learning Algorithms
@@ -78,7 +78,7 @@ $$
 
 ### Decision Trees
 
-Partitions feature space through recursive binary splits. Each internal node tests a feature, each leaf predicts a class (classification) or value (regression).
+Partitions [feature](/glossary/) space through recursive binary splits. Each internal node tests a feature, each leaf predicts a class (classification) or value (regression).
 
 **Advantages:** Interpretable, handles mixed data types, no feature scaling needed.
 **Disadvantages:** Prone to overfitting, unstable (small data changes alter tree structure).
@@ -97,9 +97,9 @@ Common kernels: polynomial, RBF (Gaussian), sigmoid.
 
 ### Ensemble Methods
 
-**Random Forest:** Bagging with decision trees. Trains multiple trees on bootstrap samples, aggregates predictions. Reduces variance.
+**[Random Forest](/glossary/):** Bagging with decision trees. Trains multiple trees on bootstrap samples, aggregates predictions. Reduces variance.
 
-**Gradient Boosting:** Sequentially trains weak learners, each correcting the previous ensemble's errors. XGBoost, LightGBM, and CatBoost are popular implementations.
+**[Gradient Boosting](/glossary/):** Sequentially trains weak learners, each correcting the previous ensemble's errors. XGBoost, LightGBM, and CatBoost are popular implementations.
 
 ## Unsupervised Learning
 
@@ -126,15 +126,15 @@ Soft clustering using $k$ Gaussian distributions. Each point has a probability o
 
 ### Perceptron and Multi-Layer Networks
 
-A single neuron computes $y = \sigma(w^T x + b)$. Multi-layer networks (MLPs) stack layers of neurons with non-linear activations to learn complex mappings.
+A single neuron computes $y = \sigma(w^T x + b)$. Multi-[layer](/glossary/) networks (MLPs) stack layers of neurons with non-linear activations to learn complex mappings.
 
-**Common activations:** ReLU, sigmoid, tanh, softmax (output layer for classification).
+**Common activations:** ReLU, sigmoid, tanh, softmax ([output layer](/glossary/) for classification).
 
 ### Training: Backpropagation
 
 Computes gradients of the loss with respect to all parameters using the chain rule. Gradients flow backward from output to input layers.
 
-**Optimization:** Stochastic Gradient Descent (SGD) with momentum, Adam, AdaGrad, RMSprop.
+**Optimization:** [Stochastic Gradient Descent (SGD)](/glossary/) with [momentum](/glossary/), Adam, AdaGrad, RMSprop.
 
 $$
 w_{t+1} = w_t - \eta \nabla_w \mathcal{L}(w_t)
@@ -152,13 +152,13 @@ Process sequential data by maintaining hidden states. LSTMs and GRUs address the
 
 ### Transformers
 
-Use self-attention to process sequences in parallel. The attention mechanism computes weighted sums of all positions:
+Use [self-attention](/glossary/) to process sequences in parallel. The attention mechanism computes weighted sums of all positions:
 
 $$
 \text{Attention}(Q, K, V) = \text{softmax}\left(\frac{QK^T}{\sqrt{d_k}}\right)V
 $$
 
-Transformers underpin modern language models (BERT, GPT, T5).
+Transformers underpin modern language models ([BERT](/glossary/), GPT, T5).
 
 ## Practical Considerations
 
@@ -166,7 +166,7 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 - Normalize/standardize features (z-score, min-max scaling)
 - Handle missing values (imputation, removal)
-- Encode categorical variables (one-hot, label encoding)
+- Encode categorical variables (one-hot, [label](/glossary/) encoding)
 - Feature selection: filter methods, wrapper methods, embedded methods
 
 ### Dealing with Imbalanced Data
@@ -178,15 +178,15 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 ### Hyperparameter Tuning
 
-- Grid search: exhaustive search over parameter grid
+- Grid search: exhaustive search over [parameter](/glossary/) grid
 - Random search: sample parameters from distributions
-- Bayesian optimization: model the objective function and choose next evaluation points
-- Early stopping: halt training when validation performance plateaus
+- Bayesian optimization: [model](/glossary/) the objective function and choose next evaluation points
+- [Early stopping](/glossary/): halt training when validation performance plateaus
 
 ## Common Pitfalls
 
 1. **Data leakage:** Using information from the test set during training or feature engineering
-2. **Overfitting:** Model memorizes training data but fails on new data. Mitigate with regularization, dropout, early stopping, more data
+2. **Overfitting:** Model memorizes training data but fails on new data. Mitigate with [regularization](/glossary/), [dropout](/glossary/), early stopping, more data
 3. **Ignoring class imbalance:** A model predicting majority class can achieve high accuracy but be useless
 4. **Not preprocessing data:** Neural networks and SVMs are sensitive to feature scales
 5. **Wrong evaluation metric:** Accuracy is misleading for imbalanced datasets
@@ -202,13 +202,13 @@ Transformers underpin modern language models (BERT, GPT, T5).
 
 ## Summary
 
-Machine learning spans a rich landscape of algorithms and techniques. The field requires understanding both the mathematical foundations (linear algebra, probability, optimization) and practical engineering (data preprocessing, evaluation, deployment). The accompanying pages cover advanced topics including attention mechanisms, generative models, reinforcement learning, and transfer learning.
+Machine learning spans a rich landscape of algorithms and techniques. The field requires understanding both the mathematical foundations (linear algebra, probability, optimization) and practical engineering (data preprocessing, evaluation, deployment). The accompanying pages cover advanced topics including attention mechanisms, generative models, reinforcement learning, and [transfer learning](/glossary/).
 
 ## Worked Examples
 
 ### Example 1: Gradient Descent for Linear Regression
 
-**Problem:** Given a dataset of house sizes (x) and prices (y), perform one step of gradient descent to update the weights of a linear model y = wx + b.
+**Problem:** Given a dataset of house sizes (x) and prices (y), perform one step of [gradient descent](/glossary/) to update the weights of a linear model y = wx + b.
 
 ```python
 ## Dataset: (size in m^2, price in $1000s)
@@ -247,7 +247,7 @@ print(f"New MSE: {new_mse:.4f}")
 
 **Solution:** Initial MSE is approximately 1.64. After one gradient descent step, w decreases toward a value that better fits the data, and b adjusts to reduce bias. The new MSE should be lower than the initial, confirming the update moved in the correct direction.
 
-**Explanation:** Gradient descent computes the partial derivatives of the loss function with respect to each parameter. The gradients point in the direction of steepest ascent, so subtracting them (scaled by the learning rate) moves the parameters toward the minimum. The learning rate controls step size -- too large causes divergence, too small causes slow convergence.
+**Explanation:** Gradient descent computes the partial derivatives of the [loss function](/glossary/) with respect to each parameter. The gradients point in the direction of steepest ascent, so subtracting them (scaled by the [learning rate](/glossary/)) moves the parameters toward the minimum. The learning rate controls step size -- too large causes divergence, too small causes slow convergence.
 
 ---
 
@@ -293,7 +293,7 @@ print(f"New centroids: {new_centroids}")
 - Cluster 0 (nearest to [1,2]): points [1,2], [1.5,1.8], [1,0.6] -> centroid becomes [1.17, 1.47]
 - Cluster 1 (nearest to [8,8]): points [5,8], [8,8], [9,11] -> centroid becomes [7.33, 9.0]
 
-**Explanation:** K-means alternates between two steps: (1) assign each point to the nearest centroid using Euclidean distance, and (2) recompute centroids as the mean of all points assigned to that cluster. After convergence, the algorithm minimises within-cluster sum of squares.
+**Explanation:** K-means alternates between two steps: (1) assign each point to the nearest centroid using Euclidean distance, and (2) recompute centroids as the mean of all points assigned to that cluster. After convergence, the [algorithm](/glossary/) minimises within-cluster sum of squares.
 
 ---
 
@@ -308,7 +308,7 @@ print(f"New centroids: {new_centroids}")
 
 ### Example 3: Precision, Recall, and F1 Score
 
-**Problem:** A binary classifier produces the following predictions on 10 samples. Compute accuracy, precision, recall, and F1 score.
+**Problem:** A binary classifier produces the following predictions on 10 samples. Compute accuracy, precision, recall, and [F1 score](/glossary/).
 
 ```python
 # Ground truth and predictions

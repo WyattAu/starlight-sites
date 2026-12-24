@@ -22,7 +22,7 @@ categories:
 
 ## Probability and Statistics
 
-Probability and statistics appear on both papers of the Leaving Certificate Mathematics examination.
+[Probability](/glossary/) and [statistics](/glossary/) appear on both papers of the [Leaving Certificate](/glossary/) Mathematics examination.
 This topic covers counting principles, probability rules, distributions, hypothesis testing, and
 statistical measures.
 

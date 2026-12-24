@@ -21,7 +21,7 @@ categories:
 
 ## Algebraic Data Types Revisited
 
-Algebraic data types (ADTs) in Haskell are the foundation of its type system. They combine **sum
+Algebraic data types (ADTs) in [Haskell](/glossary/) are the foundation of its type system. They combine **sum
 types** (multiple constructors, one is chosen) and **product types** (a constructor holds multiple
 fields):
 
@@ -145,7 +145,7 @@ getString _            = Nothing
 
 ## DataKinds
 
-The `DataKinds` extension promotes data types to the **kind** level, allowing types to be used as
+The `DataKinds` extension promotes data types to the **[kind](/glossary/)** level, allowing types to be used as
 type parameters:
 
 ```haskell
@@ -435,7 +435,7 @@ withFile :: FilePath -> (forall h. h -> IO a) -> IO a
 
 ## Associated Types
 
-Associated types (synonym families in type classes) link a type family to a type class:
+Associated types (synonym families in type classes) link a [type family](/glossary/) to a [type class](/glossary/):
 
 ```haskell
 {-# LANGUAGE TypeFamilies #-}
@@ -653,7 +653,7 @@ data Person = Person
 
 ## Type System Best Practices
 
-1. **Prefer newtype over data** when wrapping a single type: zero runtime overhead and clearer
+1. **Prefer [newtype](/glossary/) over data** when wrapping a single type: zero runtime overhead and clearer
    intent.
 2. **Use phantom types** to encode invariants in the type system without runtime cost.
 3. **Prefer GADTs** when constructors should produce different result types.
@@ -661,11 +661,11 @@ data Person = Person
 5. **Use functional dependencies** for simpler constraints on multi-parameter type classes.
 6. **Keep type-level programming simple**: complex type-level code is hard to debug and understand.
 7. **Document kind signatures** when working with DataKinds.
-8. **Use Template Haskell sparingly**: it can make code harder to read and debug.
+8. **Use Template Haskell sparingly**: it can make code harder to [read](/glossary/) and debug.
 
 ## Intuition
 
-Phantom types are like invisible labels. They add type information without adding runtime data. A phantom type parameter does not appear in the value, but the compiler uses it to enforce constraints at compile time. This is like having a secret code that only the compiler can read.
+Phantom types are like invisible labels. They add type information without adding runtime data. A [phantom type](/glossary/) parameter does not appear in the value, but the compiler uses it to enforce constraints at compile time. This is like having a secret code that only the compiler can read.
 
 GADTs are like typed constructors. Each constructor can return a different specific type, not just the generic type. This is like a factory where each machine produces a different product, and the type system knows exactly which product each machine makes.
 
@@ -673,12 +673,12 @@ GADTs are like typed constructors. Each constructor can return a different speci
 
 - [Type Classes](/03-type-classes/1_type-classes/) - How type families and GADTs extend the type class system
 - [Types and Functions](/01-basics/1_types-and-functions/) - How kind polymorphism and type-level programming build on basic type concepts
-- [Monads and Functors](/04-monads/1_monads-and-functors/) - How monad transformers and indexed types compose monadic effects
+- [Monads and Functors](/04-monads/1_monads-and-functors/) - How [monad](/glossary/) transformers and indexed types compose monadic effects
 
 ## Common Mistakes
 
 **Confusing type synonyms with new types.** A `type` declaration creates an alias (interchangeable with the original). A `newtype` declaration creates a distinct type at compile time with zero runtime overhead. Students often use `type` when they need compile-time type safety, which `newtype` provides.
 
-**Forgetting that GADT pattern matching refines types.** When you pattern match on a GADT constructor, the type variable is refined in that branch. This allows type-safe operations that would otherwise be impossible. Students sometimes ignore the type refinement, missing the whole point of GADTs.
+**Forgetting that GADT [pattern matching](/glossary/) refines types.** When you pattern match on a GADT constructor, the type variable is refined in that branch. This allows type-safe operations that would otherwise be impossible. Students sometimes ignore the type refinement, missing the whole point of GADTs.
 
 **Overusing type families when simpler type classes suffice.** Type families associate types with type constructors, enabling type-level computation. However, they add complexity. Students often reach for type families when a simple type class with associated types would solve the problem more evidently.

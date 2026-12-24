@@ -16,7 +16,7 @@ Language intelligence logic.
 
 **clangd** is a LSP implementation for C++. Built on top of the Clang C++ frontend, it provides code
 Completion, compile errors, go-to-definition, and refactoring tools with the exact same precision as
-the Clang compiler itself. Unlike heuristic-based engines (like legacy tag parsers), clangd parses
+the Clang [compiler](/glossary/) itself. Unlike heuristic-based engines (like legacy tag parsers), clangd parses
 the Abstract Syntax Tree (AST), ensuring that if the code compiles, the editor understands it
 Correctly.
 
@@ -48,7 +48,7 @@ Each feature (completion, hover, go-to-definition) is a separate request/respons
 
 | Feature          | Request                                         | Response Content              |
 | :--------------- | :---------------------------------------------- | :---------------------------- |
-| Completion       | `textDocument/completion`                       | List of completion items      |
+| Completion       | `textDocument/completion`                       | [List](/glossary/) of completion items      |
 | Hover            | `textDocument/hover`                            | Markdown documentation        |
 | Go to Definition | `textDocument/definition`                       | Location (file, line, column) |
 | Find References  | `textDocument/references`                       | List of locations             |
@@ -61,8 +61,8 @@ Each feature (completion, hover, go-to-definition) is a separate request/respons
 ### 1.4 Why Clangd Requires `compile_commands.json`
 
 Clangd is not a heuristic engine. It is the Clang compiler frontend repurposed as a language server.
-To parse a C++ file, Clang requires the same information it needs during compilation: include paths,
-Preprocessor definitions, language standard, and target triple. Without this information, Clang
+To parse a C++ file, Clang requires the same information it needs during [compilation](/glossary/): include paths,
+[Preprocessor](/glossary/) definitions, language standard, and target triple. Without this information, Clang
 cannot resolve `#include` directives, conditional compilation blocks, or template instantiations.
 
 **Proof that `compile_commands.json` is necessary:**
@@ -80,7 +80,7 @@ Including `-Ibuild/generated`And resolves `config.h` correctly.
 
 ## Architectural Requirement: The Compilation Database
 
-For clangd to understand a source file, it must know exactly how that file is compiled. It needs the
+For clangd to understand a [source file](/glossary/), it must know exactly how that file is compiled. It needs the
 Include paths, preprocessor definitions, and language standard flags.
 
 This information is aggregated in **`compile_commands.json`**, also known as the Compilation
@@ -311,7 +311,7 @@ Diagnostics:
 
 The IWYU mapping is built into Clang's header search logic:
 
-1. When a symbol is resolved, Clang records which header file defined it.
+1. When a symbol is resolved, Clang records which [header file](/glossary/) defined it.
 2. Clang has a hardcoded list of "public" headers for standard library symbols (e.g., `std::string`
    is defined in `<string>`. Not in the internal `<bits/basic_string.h>`).
 3. For project-specific symbols, clangd uses the header that declares the symbol in the project's
@@ -325,7 +325,7 @@ header.
 Clangd's code completion is AST-based, not text-based. When you type a partial identifier, clangd:
 
 1. Parses the current file up to the cursor position.
-2. Resolves the scope chain (namespaces, classes, function bodies).
+2. Resolves the scope chain (namespaces, classes, [function](/glossary/) bodies).
 3. Filters visible declarations that match the partial identifier.
 4. Ranks results by relevance (scope proximity, type compatibility, usage frequency).
 
@@ -337,14 +337,14 @@ Clangd supports the following completion kinds (per the LSP specification):
 
 | Kind            | Icon | Example                            |
 | :-------------- | :--- | :--------------------------------- |
-| Variable        | `v`  | `int x = 42;`                      |
+| [Variable](/glossary/)        | `v`  | `int x = 42;`                      |
 | Function        | `f`  | `void foo();`                      |
-| Class/Struct    | `c`  | `class Widget {};`                 |
+| [Class](/glossary/)/Struct    | `c`  | `class Widget {};`                 |
 | Enum            | `e`  | `enum Color { Red, Green, Blue };` |
 | Enum Constant   | `E`  | `Color::Red`                       |
-| Namespace       | `N`  | `namespace math {}`                |
+| [Namespace](/glossary/)       | `N`  | `namespace math {}`                |
 | Macro           | `m`  | `#define MAX_SIZE 1024`            |
-| Constructor     | `C`  | `Widget(int x);`                   |
+| [Constructor](/glossary/)     | `C`  | `Widget(int x);`                   |
 | Member Function | `m`  | `void foo() const;`                |
 | Type Parameter  | `t`  | `template&lt;typename T&gt;`       |
 
@@ -362,7 +362,7 @@ std::vector<int> v(|/*count*/|, |/*value*/|);
 
 ## 7. Go-to-Definition Implementation
 
-Go-to-definition requires clangd to resolve a symbol reference to its declaration. The algorithm:
+Go-to-definition requires clangd to resolve a symbol [reference](/glossary/) to its declaration. The [algorithm](/glossary/):
 
 1. Locate the AST node under the cursor (a `DeclRefExpr, MemberExpr, TypeLoc`. Etc.).
 2. Walk the AST to find the referenced `NamedDecl`.
@@ -417,7 +417,7 @@ Autocomplete lists. This ensures the analysis environment matches the build envi
 
 ## 10. Compilation Database Deep Dive
 
-The `compile_commands.json` file is an array of JSON objects, each describing how a single source
+The `compile_commands.json` file is an [array](/glossary/) of JSON objects, each describing how a single source
 File is compiled. Understanding its structure is essential for debugging LSP issues:
 
 ```json
@@ -446,7 +446,7 @@ File is compiled. Understanding its structure is essential for debugging LSP iss
 | `directory` | The working directory in which the compilation command was invoked  |
 | `command`   | The full compilation command (compiler path, flags, source, output) |
 | `file`      | The source file path (relative to `directory` or absolute)          |
-| `output`    | The output file (object file) path                                  |
+| `output`    | The output file ([object](/glossary/) file) path                                  |
 
 </div>
 
@@ -586,7 +586,7 @@ Rename is implemented as a combination of find-references and text replacement. 
 References and generates workspace edits. Limitations:
 
 - Macros are not renamed (the preprocessor is not fully modeled in the index).
-- String literals containing the symbol name are not renamed.
+- [String](/glossary/) literals containing the symbol name are not renamed.
 - Comments are not updated.
 
 ## 13. Cross-Compilation Configuration
@@ -806,7 +806,7 @@ CompileFlags:
 
 ### 4. Missing IWYU Pragmas
 
-When clangd auto-inserts headers via IWYU, it may suggest headers that are technically correct but
+When clangd [auto](/glossary/)-inserts headers via IWYU, it may suggest headers that are technically correct but
 not desired by your project's conventions. Use IWYU pragmas to control this:
 
 ```cpp

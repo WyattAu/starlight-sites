@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-Regular expressions are a mini-language for pattern matching in text. `std::regex_match` tests whether an entire string fits a pattern, while `std::regex_search` finds the first occurrence within a string. Capture groups let you extract parts of a match. The ECMAScript grammar is the default, familiar from JavaScript. Performance can be a concern with pathological patterns that trigger catastrophic backtracking, so for high-throughput applications consider compile-time regex libraries or hand-written parsers.
+Regular expressions are a mini-language for pattern matching in text. `std::regex_match` tests whether an entire [string](/glossary/) fits a pattern, while `std::regex_search` finds the first occurrence within a string. Capture groups let you extract parts of a match. The ECMAScript grammar is the default, familiar from JavaScript. Performance can be a concern with pathological patterns that trigger catastrophic backtracking, so for high-throughput applications consider compile-time regex libraries or hand-written parsers.
 
 ## Regular Expressions
 
@@ -39,7 +39,7 @@ The library provides three main operations:
 
 <div class="table-wrap">
 
-| Function                              | Behavior                                                  |
+| [Function](/glossary/)                              | Behavior                                                  |
 | :------------------------------------ | :-------------------------------------------------------- |
 | `std::regex_match(str, regex)`        | Returns `true` if the **entire** string matches the regex |
 | `std::regex_search(str, regex)`       | Returns `true` if **any part** of the string matches      |

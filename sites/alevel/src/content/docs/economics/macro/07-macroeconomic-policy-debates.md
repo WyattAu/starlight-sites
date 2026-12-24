@@ -32,7 +32,7 @@ Mechanism ensuring full employment.
 
 1. Prices and wages are **sticky downward**. They do not adjust quickly to clear markets
 2. The economy can be in **equilibrium with involuntary unemployment** (a persistent output gap)
-3. Active **fiscal policy** is needed to manage aggregate demand
+3. Active **[fiscal policy](/glossary/)** is needed to manage aggregate demand
 4. The **multiplier** amplifies the effects of spending changes
 5. **Liquidity preference** determines the interest rate: the demand for money is a stable function
    of income and the interest rate
@@ -41,7 +41,7 @@ IS-LM: \quad Y = C(Y - T) + I(r) + G, \quad \frac{M}{P} = L(Y, r)
 
 ### 1.2 The Monetarist Counter-Revolution
 
-Friedman (1968, _The Role of Monetary Policy_) and the monetarists argued:
+Friedman (1968, _The Role of [Monetary Policy](/glossary/)_) and the monetarists argued:
 
 1. **"Inflation is always and everywhere a monetary phenomenon"**: sustained inflation is caused by
    excessive growth of the money supply
@@ -502,7 +502,7 @@ following structure:
 | ----------------------------- | ------------------------------------------ | -------------------------------------------------------------------------- |
 | **Recession + low inflation** | Output gap, deflation risk                 | Expansionary fiscal + expansionary monetary (rates cut, QE)                |
 | **Overheating + inflation**   | Output above potential, demand-pull        | Contractionary fiscal + contractionary monetary (rates raised)             |
-| **Stagflation**               | High inflation + low growth (supply shock) | Supply-side policy + tight monetary + targeted fiscal (support vulnerable) |
+| **Stagflation**               | High inflation + low growth (supply shock) | [Supply-side policy](/glossary/) + tight monetary + targeted fiscal (support vulnerable) |
 | **BoP deficit + growth**      | Current account worsening                  | Depreciation + supply-side (improve competitiveness) + fiscal tightening   |
 | **ZLB recession**             | Deep recession, rates at zero              | Aggressive fiscal expansion + QE + forward guidance                        |
 | **Currency crisis**           | Capital flight, sharp depreciation         | Raise rates (defend currency) + IMF support + structural reform            |

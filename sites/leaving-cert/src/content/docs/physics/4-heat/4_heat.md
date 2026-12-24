@@ -22,16 +22,16 @@ categories:
 
 ## Heat and Thermodynamics
 
-This topic covers temperature, heat transfer, specific heat capacity, latent heat, gas laws, and the
+This topic covers temperature, [heat](/glossary/) transfer, specific heat capacity, latent heat, gas laws, and the
 laws of thermodynamics. These concepts connect the microscopic behaviour of particles (kinetic
 Theory) to the macroscopic properties we can measure (pressure, volume, temperature), bridging
-Classical mechanics and statistical physics.
+Classical [mechanics](/glossary/) and statistical physics.
 
 ## Temperature and Heat
 
 ### Temperature Scales (OL/HL)
 
-Temperature is a measure of the average kinetic energy of the particles in a substance. Three scales
+Temperature is a measure of the average kinetic [energy](/glossary/) of the particles in a substance. Three scales
 are commonly used:
 
 <div class="table-wrap">
@@ -82,7 +82,7 @@ has more energy to give.
 ### Thermal Equilibrium
 
 When two objects at different temperatures are placed in contact, heat flows from the hotter to the
-colder until they reach the same temperature. At this point they are in **thermal equilibrium**, and
+colder until they reach the same temperature. At this point they are in **thermal [equilibrium](/glossary/)**, and
 no net heat transfer occurs. The zeroth law of thermodynamics formalises this: if A is in thermal
 Equilibrium with B, and B with C, then A is in thermal equilibrium with C.
 
@@ -132,7 +132,7 @@ molar mass. This predicts about $25\mathrm{ J/(mol K)}$ for many solids at room 
 Water has $c = 4180\mathrm{ J/(kg K)}$ Which is exceptionally high. This is because:
 
 - Water molecules have three translational, three rotational, and vibrational degrees of freedom.
-- Hydrogen bonding between molecules absorbs additional energy as the bonds stretch and deform.
+- Hydrogen [bonding](/glossary/) between molecules absorbs additional energy as the bonds stretch and deform.
 - This high value has significant consequences for climate, biology, and engineering.
 
 **Example (OL):** How much energy is needed to raise the temperature of 2 kg of water from
@@ -444,7 +444,7 @@ $$
 Consider a gas in a cubical container of side $L$. A molecule of mass $m$ moving with velocity
 $\mathbf{v} = (v_x, v_y, v_z)$ bounces elastically off a wall perpendicular to the x-axis.
 
-The change in momentum per collision with this wall is:
+The change in [momentum](/glossary/) per collision with this wall is:
 
 $$
 \Delta p = mv_x - (-mv_x) = 2mv_x
@@ -963,5 +963,5 @@ and past paper questions, is essential for success in examinations.
 
 - **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
 - **[Electricity](/physics/3-electricity/electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
-- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
+- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers [nuclear physics](/glossary/) and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering heat, thermodynamics, and other physics topics.

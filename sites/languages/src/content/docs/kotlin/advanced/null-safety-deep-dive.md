@@ -333,7 +333,7 @@ prove it covers the null case.
 6. **Overusing !! in tests.** `!!` is common in test code but hides bugs. Prefer `requireNotNull`
    with a descriptive message or use test assertion libraries that give clear failure messages.
 
-7. **Forgetting that `lateinit` does not make a type nullable.** `lateinit var` bypasses null safety
+7. **Forgetting that `lateinit` does not make a type nullable.** `lateinit var` bypasses [null safety](/glossary/)
    for non-null initialization. Accessing it before assignment throws
    `UninitializedPropertyAccessException`, not NPE.
 
@@ -357,7 +357,7 @@ Kotlin's null safety is like a building's fire code -- it prevents disasters by 
 
 ## Cross-References
 
-- **[Types and Variables](/kotlin/basics/types-and-variables/):** Nullable type declarations and type inference fundamentals.
+- **[Types and Variables](/kotlin/basics/types-and-variables/):** Nullable type declarations and [type inference](/glossary/) fundamentals.
 - **[Control Flow](/kotlin/basics/control-flow/):** When expressions and null-safe branching patterns.
 - **[Metaprogramming](/kotlin/advanced/metaprogramming/):** Reflection-based null handling and contract annotations.
 

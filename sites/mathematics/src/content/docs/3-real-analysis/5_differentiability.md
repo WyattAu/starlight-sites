@@ -21,10 +21,10 @@ description: "Differentiability: the derivative as a linear approximation rather
 
 Attempt these from memory *before* reading.
 
-- Define the derivative as a limit. What kind of limit is it?
-- State the mean value theorem. What are its hypotheses, and which one is
+- Define the [derivative](/glossary/) as a [limit](/glossary/). What kind of limit is it?
+- State the [mean value theorem](/glossary/). What are its hypotheses, and which one is
   load-bearing?
-- Is every continuous function differentiable? Is every differentiable function
+- Is every continuous [function](/glossary/) differentiable? Is every differentiable function
   continuous?
 - Can a derivative be discontinuous?
 - State Taylor's theorem with the Lagrange form of the remainder.
@@ -34,7 +34,7 @@ wrongly, and Darboux's theorem is the reason the right answer is surprising.
 
 ## Motivation: the derivative is a linear map, not a slope
 
-"Slope of the tangent line" is how differentiation is introduced, and it is a
+"Slope of the tangent line" is how [differentiation](/glossary/) is introduced, and it is a
 useful lie. The honest definition is:
 
 > $f$ is differentiable at $a$ if there is a number $f'(a)$ with
@@ -48,9 +48,9 @@ Reading it this way does three things the slope picture cannot:
 
 - It generalises to $\mathbb{R}^n$, where the derivative is a *linear map*
   (the Jacobian) and there is no single slope.
-- It makes the mean value theorem obvious: if the function is affine on average,
+- It makes the [mean](/glossary/) value theorem obvious: if the function is affine on average,
   some point must have the affine slope.
-- It explains why differentiability is stronger than continuity. Continuity says
+- It explains why differentiability is stronger than [continuity](/glossary/). Continuity says
   $f(a+h) - f(a) \to 0$; differentiability says the difference is *linear* in
   $h$. Linear is much stronger.
 
@@ -82,7 +82,7 @@ The converse is false: $f(x) = |x|$ is continuous at $0$ but not differentiable 
 1. $(f + g)'(c) = f'(c) + g'(c)$
 2. $(fg)'(c) = f'(c)g(c) + f(c)g'(c)$
 3. $(f/g)'(c) = \frac{f'(c)g(c) - f(c)g'(c)}{g(c)^2}$ (if $g(c) \neq 0$)
-4. $(f \circ g)'(c) = f'(g(c)) \cdot g'(c)$ (Chain Rule)
+4. $(f \circ g)'(c) = f'(g(c)) \cdot g'(c)$ ([Chain Rule](/glossary/))
 
 ### 5.3 Mean Value Theorem
 
@@ -90,7 +90,7 @@ The converse is false: $f(x) = |x|$ is continuous at $0$ but not differentiable 
 $[a,b]$ Differentiable On $(a,b)$ And $f(a) = f(b)$ Then there exists $c \in (a,b)$ such that
 $f'(c) = 0$.
 
-_Proof._ By the Extreme Value Theorem, $f$ attains its maximum $M$ and minimum $m$ on $[a,b]$. If
+_Proof._ By the [Extreme Value Theorem](/glossary/), $f$ attains its maximum $M$ and minimum $m$ on $[a,b]$. If
 $M = m$ Then $f$ is constant and $f'(c) = 0$ for all $c \in (a,b)$. Otherwise, at least one Of $M$ or
 $m$ is attained at some $c \in (a,b)$ (since $f(a) = f(b)$). By Fermat's theorem, $f'(c) = 0$.
 $\blacksquare$
@@ -160,7 +160,7 @@ $$
 g'(t) = -\frac{f^{(n+1)}(t)}{n!}(x - t)^n
 $$
 
-Setting $g'(\xi) = 0$ yields the result after comparing $g(a) = R_n(x)$ with the integral form. A
+Setting $g'(\xi) = 0$ yields the result after comparing $g(a) = R_n(x)$ with the [integral](/glossary/) form. A
 Cleaner approach uses the standard MVT applied to $g$ on $[a, x]$. $\blacksquare$
 
 ### 5.5 L'Hôpital’s Rule
@@ -262,7 +262,7 @@ Highly discontinuous while retaining the intermediate value property. $\blacksqu
 
 ### 5.7 Worked Examples
 
-**Worked Example.** Compute the third-order Taylor polynomial of $f(x) = e^x$ about $a = 0$.
+**Worked Example.** Compute the third-order Taylor [polynomial](/glossary/) of $f(x) = e^x$ about $a = 0$.
 
 $f(0) = 1$, $f'(0) = 1$, $f''(0) = 1$, $f'''(0) = 1$. So
 
@@ -304,11 +304,11 @@ $$
 $$
 
 By the ratio test:
-$\lim_{k \to \infty} |a_{k+1}/a_k| = \lim_{k \to \infty} \frac{k}{k+1} |x| = |x|$. The series
+$\lim_{k \to \infty} |a_{k+1}/a_k| = \lim_{k \to \infty} \frac{k}{k+1} |x| = |x|$. The [series](/glossary/)
 converges for $|x| \lt 1$ and diverges for $|x| > 1$. At $x = 1$ we get the alternating Harmonic
 series (converges to $\ln 2$). At $x = -1$ we get the negative harmonic series (diverges).
 
-The radius of convergence is $R = 1$ and the interval of convergence is $(-1, 1]$. $\blacksquare$
+The radius of [convergence](/glossary/) is $R = 1$ and the interval of convergence is $(-1, 1]$. $\blacksquare$
 
 </details>
 
@@ -379,7 +379,7 @@ and [Riemann Integration](/3-real-analysis/riemann-integration/).
 2. (Continuity.) Show that if $f$ is differentiable on $[a,b]$ with
    $f'(a) = f'(b)$, there is a point where $f'(c) = 0$ -- this is Rolle's
    theorem, and the MVT is its generalisation.
-3. (Integration.) Use the MVT to show that if $f' \ge 0$ on $[a,b]$ then $f$ is
+3. ([Integration](/glossary/).) Use the MVT to show that if $f' \ge 0$ on $[a,b]$ then $f$ is
    increasing, and deduce that a function with $f' = 0$ everywhere is constant.
 4. (Taylor.) Show that $\sin x = x - x^3/6 + o(x^4)$ and use it to compute
    $\lim_{x \to 0} \frac{\sin x - x}{x^3}$.
@@ -429,7 +429,7 @@ $$
 
 since $|\cos(\xi)| \leq 1$ for all $\xi$.
 
-This inequality implies that $\sin x$ is Lipschitz continuous with constant 1, hence uniformly
+This [inequality](/glossary/) implies that $\sin x$ is Lipschitz continuous with constant 1, hence uniformly
 continuous on $\mathbb{R}$. The same argument works for $\cos x$.
 
 $\blacksquare$
@@ -463,7 +463,7 @@ $\blacksquare$
 ## Cross-References
 
 - **[Continuity](/3-real-analysis/continuity/)**: Differentiability implies continuity, and the mean value theorem connects local derivative behaviour to global function properties.
-- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: The fundamental theorem of calculus links differentiation and integration, with the Riemann integral defined via limits of Riemann sums.
+- **[Riemann Integration](/3-real-analysis/riemann-integration/)**: The [fundamental theorem of calculus](/glossary/) links differentiation and integration, with the Riemann integral defined via limits of Riemann sums.
 - **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: Lebesgue integration generalises the Riemann integral and handles a broader class of functions with discontinuities.
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)

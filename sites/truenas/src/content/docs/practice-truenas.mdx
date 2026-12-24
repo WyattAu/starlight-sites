@@ -12,7 +12,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## TrueNAS -- Practice Problems
 
-15 MCQ questions covering ZFS concepts, pool management, datasets, shares, snapshots, replication, and networking. Select an option to check your answer and view the explanation.
+15 MCQ questions covering ZFS concepts, pool management, datasets, shares, snapshots, [replication](/glossary/), and networking. Select an option to check your answer and view the explanation.
 
 ---
 
@@ -66,11 +66,11 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**TrueNAS management is about balancing performance, capacity, and reliability:** Storage configuration involves trade-offs between redundancy (RAID level), performance (stripe width), and capacity (usable space).
+**[TrueNAS](/glossary/) management is about balancing performance, capacity, and reliability:** Storage configuration involves trade-offs between redundancy (RAID level), performance (stripe width), and capacity (usable space).
 
 **Why it matters:** Proper storage configuration prevents data loss and ensures consistent performance for users and applications.
 
-**The key insight:** Regular monitoring and proactive maintenance, checking SMART data, verifying scrub results, and monitoring usage trends, prevents catastrophic failures.
+**The key insight:** Regular monitoring and proactive maintenance, checking SMART data, verifying [scrub](/glossary/) results, and monitoring usage trends, prevents catastrophic failures.
 
 ## Common Mistakes
 
@@ -78,7 +78,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Using TrueNAS for VM storage without understanding IOPS:** ZFS volumes for VMs need sufficient IOPS. Small random reads/writes perform differently than sequential transfers. Use SSDs for VM storage and configure appropriate record sizes.
 
-**Not configuring email alerts:** TrueNAS can email you about pool degradation, temperature warnings, and SMART alerts. Without email configuration, hardware failures may go unnoticed until its too late.
+**Not configuring [email alerts](/glossary/):** TrueNAS can email you about pool degradation, temperature warnings, and SMART alerts. Without email configuration, hardware failures may go unnoticed until its too late.
 
 ## Cross-References
 

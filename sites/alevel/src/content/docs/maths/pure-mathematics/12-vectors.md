@@ -228,7 +228,7 @@ Where $\mathbf{r}$ is the position vector of a general point on the line, and $t
 ### 5.2 Parametric form
 
 If $\mathbf{a} = \begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix}$ and
-$\mathbf{b} = \begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}$ The parametric equations are
+$\mathbf{b} = \begin{pmatrix}b_1\\b_2\\b_3\end{pmatrix}$ The [parametric equations](/glossary/) are
 
 $$
 x = a_1 + tb_1, \quad y = a_2 + tb_2, \quad z = a_3 + tb_3

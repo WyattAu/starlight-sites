@@ -8,7 +8,7 @@ sidebar_position: 50
 
 ## Linux Administration Practice
 
-15 practice questions covering file permissions, process management, networking, systemd, shell scripting, storage, and security.
+15 practice questions covering [file permissions](/glossary/), [process](/glossary/) management, networking, [systemd](/glossary/), [shell](/glossary/) scripting, storage, and security.
 
 ---
 
@@ -16,7 +16,7 @@ sidebar_position: 50
 
 **Question 1.** The command `chmod 754 file.txt` sets which permissions?
 
-(A) Owner: read-write-execute; Group: read-execute; Others: read
+(A) Owner: read-write-execute; [Group](/glossary/): read-execute; Others: read
 (B) Owner: read-write-execute; Group: read-write; Others: read-write
 (C) Owner: read-write; Group: read-execute; Others: read
 (D) Owner: read-write-execute; Group: read; Others: read-write
@@ -36,7 +36,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** The sticky bit (set via `chmod +t`) on a directory means that only the file owner, the directory owner, or root can delete or rename files within that directory. This is commonly used on shared directories like /tmp to prevent users from deleting each other's files.
+**Explanation:** The sticky bit (set via `chmod +t`) on a directory means that only the file owner, the directory owner, or root can delete or rename files within that directory. This is commonly used on shared directories like [/tmp](/glossary/) to prevent users from deleting each other's files.
 
 ---
 
@@ -51,7 +51,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** Signal 9 is SIGKILL, which instructs the kernel to immediately terminate the process without allowing it to clean up. The process cannot catch or ignore SIGKILL. SIGTERM (signal 15) is the default kill signal and allows graceful shutdown. SIGHUP (signal 1) traditionally means hangup or reload configuration.
+**Explanation:** Signal 9 is SIGKILL, which instructs the [kernel](/glossary/) to immediately terminate the process without allowing it to clean up. The process cannot catch or ignore SIGKILL. SIGTERM (signal 15) is the default [kill](/glossary/) signal and allows graceful shutdown. SIGHUP (signal 1) traditionally means hangup or reload configuration.
 
 ---
 
@@ -59,8 +59,8 @@ sidebar_position: 50
 
 (A) Only processes owned by the current user
 (B) All processes in the system with detailed format including CPU and memory usage
-(C) Only processes running on the current terminal
-(D) A tree view of parent-child process relationships
+(C) Only processes running on the current [terminal](/glossary/)
+(D) A tree view of parent-[child process](/glossary/) relationships
 
 **Correct Answer:** (B)
 
@@ -79,20 +79,20 @@ sidebar_position: 50
 
 **Correct Answer:** (A)
 
-**Explanation:** `netstat -tuln` shows TCP (-t) and UDP (-u) listening (-l) ports with numeric addresses (-n). The modern replacement `ss -tuln` provides the same information. `ip link show` displays network interfaces. `ping` tests connectivity. `traceroute` shows the path to a destination.
+**Explanation:** `netstat -tuln` shows TCP (-t) and UDP (-u) listening (-l) ports with numeric addresses (-n). The modern replacement `ss -tuln` provides the same information. `ip link show` displays network interfaces. `ping` tests connectivity. `traceroute` shows the [path](/glossary/) to a destination.
 
 ---
 
 **Question 6.** To permanently set a static IP address on a Linux system using systemd-networkd, you configure:
 
-(A) /etc/resolv.conf
+(A) [/etc](/glossary/)/resolv.conf
 (B) A .network file in /etc/systemd/network/
 (C) /etc/hosts
-(D) /etc/hostname
+(D) /etc/[hostname](/glossary/)
 
 **Correct Answer:** (B)
 
-**Explanation:** systemd-networkd uses .network files in /etc/systemd/network/ to configure network interfaces, including static IP addresses, gateways, and DNS servers. /etc/resolv.conf configures DNS resolution only. /etc/hosts maps hostnames to IP addresses locally. /etc/hostname sets the system hostname.
+**Explanation:** systemd-networkd uses .network files in /etc/systemd/network/ to configure network interfaces, including static IP addresses, gateways, and DNS servers. [/etc/resolv.conf](/glossary/) configures DNS resolution only. /etc/hosts maps hostnames to IP addresses locally. /etc/hostname sets the system hostname.
 
 ---
 
@@ -100,7 +100,7 @@ sidebar_position: 50
 
 **Question 7.** What does `systemctl enable <service>` do?
 
-(A) Starts the service immediately
+(A) Starts the [service](/glossary/) immediately
 (B) Configures the service to start automatically at boot
 (C) Restarts the service
 (D) Shows the status of the service

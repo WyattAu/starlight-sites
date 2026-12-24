@@ -70,7 +70,7 @@ Annotations (your code)
 
 ## build_runner
 
-`build_runner` is the canonical build system for Dart code generation. It orchestrates builders that
+`build_runner` is the canonical [build system](/glossary/) for Dart code generation. It orchestrates builders that
 Consume source code and emit generated files.
 
 ### Core Commands

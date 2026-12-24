@@ -24,14 +24,14 @@ categories:
 Every C++ expression has a **value category**, a property that determines which operations are
 Legal on it and how it interacts with overloaded functions. C++17 defines three primary categories
 (lvalue, xvalue, prvalue) and two composite categories (glvalue, rvalue). Understanding these
-Categories is essential to understanding move semantics, reference binding, and overload resolution.
+Categories is essential to understanding [move semantics](/glossary/), [reference](/glossary/) binding, and overload resolution.
 
 ## 1.1 The Three-Valued System (C++17)
 
 Since C++17, every expression belongs to exactly one of three **primary value categories** [N4950
 S7.2.1]:
 
-- **lvalue:** an expression that designates a function or an object. It has an identity (address)
+- **lvalue:** an expression that designates a [function](/glossary/) or an [object](/glossary/). It has an identity (address)
   and, conceptually, a location in memory.
 - **prvalue ("pure" rvalue):** an expression that initializes an object or computes a value. It has
   no identity, it is a transient value.
@@ -82,7 +82,7 @@ Identity but are about to expire." C++17 refined the model by making prvalues no
 are materialized, which enabled guaranteed copy elision [N4950 S8.4.4].
 
 :::note
-(via reference binding rules), whether a move constructor or copy constructor is invoked, and
+(via reference binding rules), whether a move [constructor](/glossary/) or copy constructor is invoked, and
 whether temporary lifetime extension applies. Understanding value categories is essential to
 Understanding why move semantics work.
 :::
@@ -120,7 +120,7 @@ int main() {
 
 An expression is a prvalue if it [N4950 S7.2.1]:
 
-- Is a literal (except string literals, which are lvalues).
+- Is a literal (except [string](/glossary/) literals, which are lvalues).
 - Is the return value of a function that returns by value (not by reference).
 - Is a temporary object, such as the result of a cast to a non-reference type.
 - Has no identity, you cannot take its address.
@@ -152,7 +152,7 @@ int main() {
 An expression is an xvalue if it [N4950 S7.2.1]:
 
 - Is the result of `std::move(x)` or `std::forward<T>(x)`.
-- Is a member of an object that has been cast to an rvalue reference (e.g.,
+- Is a member of an object that has been cast to an [rvalue reference](/glossary/) (e.g.,
   `std::move(obj).member`).
 - Designates an object nearing the end of its lifetime whose resources can be reused.
 
@@ -240,7 +240,7 @@ $$
 
 | Primary Category | Formal Definition                                                                                                                                                          |
 | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **lvalue**       | An expression that designates a function or an object [N4950 S7.2.1]. Example: a variable name, dereferenced pointer, array subscript, string literal.                     |
+| **lvalue**       | An expression that designates a function or an object [N4950 S7.2.1]. Example: a [variable](/glossary/) name, dereferenced [pointer](/glossary/), [array](/glossary/) subscript, string literal.                     |
 | **xvalue**       | An expression that designates an object whose resources can be reused ( near end of lifetime) [N4950 S7.2.1]. Example: result of `std::move(x)`Member of rvalue reference. |
 | **prvalue**      | An expression that initializes an object or computes a value, has no identity [N4950 S7.2.1]. Example: literal, arithmetic result, by-value function return.               |
 
@@ -270,7 +270,7 @@ to:
 
 **Key observations:**
 
-- Non-const lvalues are the only expressions that bind to non-const lvalue references (`T&`).
+- Non-[const](/glossary/) lvalues are the only expressions that bind to non-const lvalue references (`T&`).
 - All rvalues (xvalues and prvalues) bind to rvalue references (`T&&`).
 - All expressions bind to `const T&`. Which is why const lvalue references are the most permissive
   binding target.
@@ -860,7 +860,7 @@ S obj = make_s();  // C++17: prvalue is directly materialized into obj (zero cop
   copy constructors (not move constructors). The object cannot actually be moved from.
 
 - **Using `std::move` on a return value.** `return std::move(local);` prevents NRVO and forces a
-  move. Just write `return local;`the compiler applies NRVO or implicit move automatically.
+  move. Just write `return local;`the [compiler](/glossary/) applies NRVO or implicit move automatically.
 
 - **Using `std::forward` outside of forwarding references.** `std::forward<T>(x)` is only meaningful
   when `T` is a template parameter deduced from a forwarding reference (`T&&`). Otherwise, it
@@ -870,7 +870,7 @@ S obj = make_s();  // C++17: prvalue is directly materialized into obj (zero cop
 - **Confusing xvalue with prvalue.** Both are rvalues, but only xvalues have identity (an address).
   Prvalues do not exist as objects until materialized (C++17+).
 
-- **Assuming `auto&&` is always a forwarding reference.** In a range-for loop, `auto&&` is a
+- **Assuming `auto&&` is always a forwarding reference.** In a range-[for loop](/glossary/), `auto&&` is a
   forwarding reference. But in a simple declaration like `auto&& x = expr;`, `auto` may be deduced as
   a concrete type, making `auto&&` a plain rvalue reference. For example, `auto&& x = 42;` deduces
   `auto` as `int`. So `x` has type `int&&`.
@@ -898,7 +898,7 @@ S obj = make_s();  // C++17: prvalue is directly materialized into obj (zero cop
 When working with value taxonomy, follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

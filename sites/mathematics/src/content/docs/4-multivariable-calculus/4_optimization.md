@@ -19,12 +19,12 @@ description: "If has a local extremum at an interior point Comprehensive educati
 
 ### 4.1 Local Extrema
 
-**Theorem 4.1 (First Derivative Test).** If $f$ has a local extremum at an interior point
+**Theorem 4.1 (First [Derivative](/glossary/) Test).** If $f$ has a local extremum at an interior point
 $\mathbf{a}$ And $\nabla f(\mathbf{a})$ exists, then $\nabla f(\mathbf{a}) = \mathbf{0}$.
 
 Points where $\nabla f = \mathbf{0}$ are called **critical points** (or stationary points).
 
-_Remark._ Not all critical points are extrema. A critical point can be a local minimum, local
+_Remark._ Not all critical points are extrema. A [critical point](/glossary/) can be a [local minimum](/glossary/), local
 maximum, Or saddle point. The second derivative test (Section 4.2) distinguishes these cases.
 
 ### 4.2 Second Derivative Test
@@ -36,10 +36,10 @@ $$
 D = f_{xx}(a,b) f_{yy}(a,b) - [f_{xy}(a,b)]^2
 $$
 
-Be the **Hessian determinant**. Then:
+Be the **Hessian [determinant](/glossary/)**. Then:
 
 - If $D \gt 0$ and $f_{xx}(a,b) \gt 0$: local minimum.
-- If $D \gt 0$ and $f_{xx}(a,b) \lt 0$: local maximum.
+- If $D \gt 0$ and $f_{xx}(a,b) \lt 0$: [local maximum](/glossary/).
 - If $D \lt 0$: saddle point.
 - If $D = 0$: the test is inconclusive.
 
@@ -56,7 +56,7 @@ $$
 Q(h,k) = f_{xx} h^2 + 2f_{xy} hk + f_{yy} k^2 = \begin{pmatrix} h & k \end{pmatrix} H \begin{pmatrix} h \\ k \end{pmatrix}
 $$
 
-Where $H = \begin{pmatrix} f_{xx} & f_{xy} \\ f_{xy} & f_{yy} \end{pmatrix}$ is the Hessian matrix.
+Where $H = \begin{pmatrix} f_{xx} & f_{xy} \\ f_{xy} & f_{yy} \end{pmatrix}$ is the Hessian [matrix](/glossary/).
 
 By Sylvester's criterion for $2 \times 2$ symmetric matrices:
 
@@ -87,10 +87,10 @@ $$
 
 _Proof (single constraint, geometric justification)._ Let $M = {(x,y,z) : g(x,y,z) = 0}$ be the
 constraint surface. If $f$ has a local extremum on $M$ at $\mathbf{p}$ Then the directional
-derivative $D_{\mathbf{v}} f(\mathbf{p}) = 0$ for every tangent Vector $\mathbf{v}$ to $M$ at
+derivative $D_{\mathbf{v}} f(\mathbf{p}) = 0$ for every tangent [Vector](/glossary/) $\mathbf{v}$ to $M$ at
 $\mathbf{p}$. Since $\nabla f(\mathbf{p}) \cdot \mathbf{v} = 0$ for all Such $\mathbf{v}$ The
 gradient $\nabla f(\mathbf{p})$ must be orthogonal to the tangent space of $M$ At $\mathbf{p}$. But
-the tangent space of $M$ is orthogonal to $\nabla g(\mathbf{p})$ (by the implicit Function theorem).
+the tangent space of $M$ is orthogonal to $\nabla g(\mathbf{p})$ (by the implicit [Function](/glossary/) theorem).
 Therefore $\nabla f(\mathbf{p})$ must be parallel to $\nabla g(\mathbf{p})$ I.e.,
 $\nabla f(\mathbf{p}) = \lambda\, \nabla g(\mathbf{p})$ for some scalar $\lambda$. $\blacksquare$
 
@@ -251,7 +251,7 @@ symmetric case.
 Therefore the only critical point is $(1/3, 1/3, 1/3)$ Which gives $f = 1/27$.
 
 Since the constraint set is compact (intersection of a plane and a sphere in $\mathbb{R}^3$), the
-Extreme value theorem guarantees both a maximum and minimum exist. The maximum of $xyz$ is $1/27$ at
+[Extreme value theorem](/glossary/) guarantees both a maximum and minimum exist. The maximum of $xyz$ is $1/27$ at
 $(1/3, 1/3, 1/3)$. $\blacksquare$
 
 </details>
@@ -267,9 +267,9 @@ Optimization asks: what is the best I can do under constraints? In unconstrained
 :::caution
 - **Lagrange multipliers find candidates only.** The method produces candidates for constrained
   extrema but does not guarantee they are extrema. Always evaluate $f$ at all candidates and use
-  additional reasoning (e.g., compactness of the constraint set via the extreme value theorem) to
+  additional reasoning (e.g., [compactness](/glossary/) of the constraint set via the extreme value theorem) to
   determine which gives the max/min.
-- **Boundary vs. Interior.** For unconstrained problems on a closed, bounded domain, check both
+- **Boundary vs. Interior.** For unconstrained problems on a closed, bounded [domain](/glossary/), check both
   interior critical points and boundary points separately.
 - **Degenerate Hessian.** When the Hessian determinant $D = 0$ The second derivative test is
   inconclusive. Use higher-order Taylor expansions or direct analysis of the function near the
@@ -282,8 +282,8 @@ Optimization asks: what is the best I can do under constraints? In unconstrained
 
 - **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: The gradient and Hessian matrices used in optimisation are constructed from first and second partial derivatives.
 - **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: Lagrange multipliers use the geometric relationship between gradients and tangent spaces, which is formalised in the study of conservative fields.
-- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The extreme value theorem and convergence of iterative optimisation methods rely on completeness and compactness from real analysis.
-- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Computing volumes and moments over constraint surfaces uses the multiple integration techniques developed in this chapter.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The extreme value theorem and [convergence](/glossary/) of iterative optimisation methods rely on completeness and compactness from real analysis.
+- **[Multiple Integrals](/4-multivariable-calculus/multiple-integrals/)**: Computing volumes and moments over constraint surfaces uses the multiple [integration](/glossary/) techniques developed in this chapter.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)

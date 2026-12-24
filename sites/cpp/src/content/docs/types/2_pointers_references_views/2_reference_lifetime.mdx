@@ -13,17 +13,17 @@ export const godboltUrl = "<https://godbolt.org/e?readOnly=true&hideEditorToolba
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-A C++ Reference (`T&`) is an alias for an existing object. Unlike pointers, references are not
+A C++ [Reference](/glossary/) (`T&`) is an alias for an existing [object](/glossary/). Unlike pointers, references are not
 Objects themselves in the abstract machine; they imply a direct binding.
 
 However, hardware does not understand "aliases." It understands addresses. This module analyzes how
-the compiler maps high-level reference semantics to low-level machine code and details the specific
+the [compiler](/glossary/) maps high-level reference semantics to low-level machine code and details the specific
 Rules governing the lifespan of temporary objects bound to references.
 
 ## 1. Architectural Implementation
 
 While the C++ Standard defines a reference as an alias, the **Application Binary Interface (ABI)**
-Implements a reference almost identically to a constant pointer.
+Implements a reference almost identically to a constant [pointer](/glossary/).
 
 ### Assembly Inspection
 
@@ -55,7 +55,7 @@ Pointer. The caller passes the memory address of the object in the register `RDI
 
 ### Memory Layout (Class Members)
 
-If a class contains a reference member, it occupies storage.
+If a [class](/glossary/) contains a reference member, it occupies storage.
 
 ```cpp
 struct RefWrapper \{
@@ -148,7 +148,7 @@ Match the lifetime of the reference.
 
 **Constraints:**
 
-1. The reference must be `const T&` OR `T&&` (Rvalue Reference).
+1. The reference must be `const T&` OR `T&&` ([Rvalue Reference](/glossary/)).
 2. You cannot bind a temporary to a mutable lvalue reference (`T&`).
 
 ### Mechanism
@@ -173,7 +173,7 @@ void run() \{
 ```
 
 **Compiler Implementation:** The compiler treats the temporary bound to `ref` effectively as a
-Hidden local variable in the scope of `run()`.
+Hidden local [variable](/glossary/) in the scope of `run()`.
 
 ### Lifetime Extension with Rvalue References
 
@@ -286,7 +286,7 @@ int main() \{
 ```
 
 This works because the prvalue materialization happens at the call site, and the reference binding
-to the materialized temporary extends its lifetime. However, if the function returns a reference to
+to the materialized temporary extends its lifetime. However, if the [function](/glossary/) returns a reference to
 A **local variable** (not a temporary), it is always UB, no lifetime extension can save it.
 
 ## 4. `std::reference_wrapper`
@@ -424,7 +424,7 @@ an rvalue reference remains an rvalue reference.
 ## Verification
 
 To verify lifetime extension behavior, use clang's `-fsanitize=address` (ASan). ASan instruments
-Stack variables and detects Use-After-Scope errors.
+[Stack](/glossary/) variables and detects Use-After-Scope errors.
 
 **File:** `lifetime_test.cpp`
 
@@ -531,7 +531,7 @@ int main() \{
 
 ### Pitfall 3: Range-Based For and Temporary Containers
 
-A range-based for loop binds the range expression to a reference, which can extend the lifetime of
+A [range-based for loop](/glossary/) binds the range expression to a reference, which can extend the lifetime of
 Temporaries:
 
 ```cpp
@@ -558,7 +558,7 @@ int main() \{
 \}
 ```
 
-This works because the range-based for loop is specified to bind the range expression to a
+This works because the range-based [for loop](/glossary/) is specified to bind the range expression to a
 Reference, triggering lifetime extension [N4950 §8.7.1]. However, this only works for the direct
 Range expression, not for function calls that return references to temporaries.
 

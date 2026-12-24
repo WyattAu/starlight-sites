@@ -22,10 +22,10 @@ Materials emphasise the practical implications of licensing choices for develope
 
 ### What You'll Find
 
-- **Licence categories** covering permissive, copyleft, and proprietary models
+- **Licence categories** covering permissive, [copyleft](/glossary/), and proprietary models
 - **Key licences** including MIT, GPL, Apache, and BSD
 - **Compliance requirements** with attribution, source distribution, and modification notices
-- **Patent considerations** and patent grant implications
+- **Patent considerations** and [patent grant](/glossary/) implications
 - **Licence compatibility** and combining code under different licences
 
 ### Credentials
@@ -1231,7 +1231,7 @@ URL: https://licensing.wyattau.com/hub/
 
 Software licensing determines what you can do with code, who can use it, modify it, distribute it, and under what conditions. For developers, understanding licensing is not optional. Choosing the wrong license for your project can inadvertently prevent adoption. Using code under the wrong license can result in legal liability. Ignoring license obligations can lead to lawsuits and damaged reputations.
 
-This hub page maps every resource on this site. The guides cover the major open-source licenses (GPL, MIT, Apache, BSD), the philosophy and legal mechanics of copyleft versus permissive licensing, license compatibility and dual licensing, and practical compliance guidance. Whether you are choosing a license for your own project or ensuring compliance when using open-source dependencies, these resources provide the knowledge you need.
+This hub page maps every resource on this site. The guides cover the major open-source licenses (GPL, MIT, Apache, BSD), the philosophy and legal mechanics of [copyleft](/glossary/) versus permissive licensing, [license compatibility](/glossary/) and [dual licensing](/glossary/), and practical compliance guidance. Whether you are choosing a license for your own project or ensuring compliance when using open-source dependencies, these resources provide the knowledge you need.
 
 ## Table of Contents
 
@@ -1295,7 +1295,7 @@ Open-source licenses grant broad permissions to use, modify, and distribute soft
 
 ### MIT License
 
-The MIT License is the most permissive major open-source license. It grants nearly unrestricted rights to use, modify, and distribute the software.
+The [MIT License](/glossary/) is the most permissive major open-source license. It grants nearly unrestricted rights to use, modify, and distribute the software.
 
 **Key terms:**
 
@@ -1320,7 +1320,7 @@ The Apache License is permissive like MIT but includes additional provisions for
 
 - Grants patent rights from contributors
 - Requires notice of modifications
-- Includes a patent grant that protects users from patent claims
+- Includes a [patent grant](/glossary/) that protects users from patent claims
 - Must include copyright, patent, trademark, and attribution notices
 
 **When to use Apache 2.0:**
@@ -1334,7 +1334,7 @@ The Apache License is permissive like MIT but includes additional provisions for
 
 ### BSD Licenses
 
-The BSD licenses are permissive licenses similar to MIT. There are several variants:
+The [BSD licenses](/glossary/) are permissive licenses similar to MIT. There are several variants:
 
 **2-Clause BSD (Simplified):**
 
@@ -1414,13 +1414,13 @@ The AGPL is the strongest copyleft license. It extends GPL to cover software use
 
 ### Mozilla Public License (MPL)
 
-The MPL is a weak copyleft license that applies at the file level.
+The MPL is a [weak copyleft](/glossary/) license that applies at the file level.
 
 **Key terms:**
 
 - Modifications to MPL-licensed files must be released under MPL
 - Can be combined with code under other licenses
-- Each file has its own license header
+- Each file has its own [license header](/glossary/)
 
 **When to use MPL:**
 
@@ -1533,7 +1533,7 @@ Not all software is open source. Understanding other licensing models is essenti
 
 These licenses provide access to source code but do not meet the Open Source Definition:
 
-- **BSL (Business Source License)**, source available, converts to open source after a period
+- **[BSL (Business Source License)](/glossary/)**, source available, converts to open source after a period
 - **Elastic License 2.0**, source available but restricts SaaS and competitive use
 - **Server Side Public License (SSPL)**, MongoDB's license; requires SaaS providers to release their entire stack
 
@@ -1574,7 +1574,7 @@ Compliance means following the terms of every license that applies to your softw
 
 ### For Users of Open-Source Software
 
-- **Include copyright notices**, every permissive license requires this
+- **Include copyright notices**, every [permissive license](/glossary/) requires this
 - **Include license text**, distribute the full license text with your software
 - **Document modifications**, some licenses require you to note changes
 - **Disclose source code**, copyleft licenses require source availability
@@ -1612,7 +1612,7 @@ Check the project's LICENSE file. You must contribute under the same license or 
 
 ### Scenario 4: Using Code from Stack Overflow
 
-Code posted on Stack Overflow is licensed under CC BY-SA 4.0, which requires attribution and share-alike. This is different from most software licenses and can create compatibility issues.
+Code posted on Stack Overflow is licensed under [CC BY](/glossary/)-SA 4.0, which requires attribution and [share-alike](/glossary/). This is different from most software licenses and can create compatibility issues.
 
 ### Scenario 5: Enterprise Software Development
 
@@ -1730,7 +1730,7 @@ URL: https://licensing.wyattau.com/
 
 ## What This Site Covers
 
-Practical software licensing guidance: choosing between MIT, GPL, Apache, and other licenses; understanding copyleft vs permissive models; handling license compatibility when combining third-party code; and navigating compliance requirements for commercial and open-source projects.
+Practical software licensing guidance: choosing between MIT, GPL, Apache, and other licenses; understanding [copyleft](/glossary/) vs permissive models; handling [license compatibility](/glossary/) when combining third-party code; and navigating compliance requirements for commercial and open-source projects.
 
 ## Why This Matters
 
@@ -1772,7 +1772,7 @@ Every piece of software you use, modify, or distribute has a license that define
 
 ## Common Mistakes
 
-**Assuming "open source" means "no rules":** Open source licenses have specific requirements (attribution, share-alike, patent grants). Violating these requirements is license infringement. Open source is not the same as public domain.
+**Assuming "open source" means "no rules":** Open source licenses have specific requirements (attribution, [share-alike](/glossary/), patent grants). Violating these requirements is license infringement. Open source is not the same as public domain.
 
 **Choosing a license based on popularity rather than needs:** MIT is popular but provides no patent protection. Apache 2.0 includes patent grants but is more complex. GPL ensures copyleft but limits commercial use. Choose based on your goals, not what others use.
 
@@ -1821,8 +1821,8 @@ Every piece of software has a license, even if you did not choose one. Without a
 ## Key Concepts
 
 - **Copyright** is automatic and grants exclusive rights to the creator. It does not need to be registered.
-- **Licensing** is the act of granting specific permissions to others. An MIT license grants broad permissions; a GPL license grants permissions with conditions.
-- **Copyleft** (GPL, AGPL) requires derivative works to use the same license. Permissive licenses (MIT, BSD, Apache) allow proprietary derivatives.
+- **Licensing** is the act of granting specific permissions to others. An [MIT license](/glossary/) grants broad permissions; a GPL license grants permissions with conditions.
+- **[Copyleft](/glossary/)** (GPL, AGPL) requires derivative works to use the same license. Permissive licenses (MIT, BSD, Apache) allow proprietary derivatives.
 
 ## Common License Families
 
@@ -1832,16 +1832,16 @@ Every piece of software has a license, even if you did not choose one. Without a
 | --------- | ------ | ----------------- |
 | MIT | Permissive | Include copyright notice |
 | BSD 2-Clause | Permissive | Include copyright notice |
-| Apache 2.0 | Permissive | Include notice, state changes, patent grant |
+| Apache 2.0 | Permissive | Include notice, state changes, [patent grant](/glossary/) |
 | GPL v3 | Copyleft | Derivative works must be GPL |
-| AGPL v3 | Strong Copyleft | Network use triggers copyleft |
-| MPL 2.0 | Weak Copyleft | File-level copyleft |
+| AGPL v3 | [Strong Copyleft](/glossary/) | Network use triggers copyleft |
+| MPL 2.0 | [Weak Copyleft](/glossary/) | File-level copyleft |
 
 </div>
 
 ## Why This Matters
 
-Choosing the wrong license can have lasting consequences for your project. A GPL license in a commercial product may require you to release your source code. A permissive license without patent protection may leave you vulnerable to patent claims. Understanding the legal implications of each license family is not optional, it is a fundamental part of software development.
+Choosing the wrong license can have lasting consequences for your project. A GPL license in a commercial product may require you to release your source code. A [permissive license](/glossary/) without patent protection may leave you vulnerable to patent claims. Understanding the legal implications of each license family is not optional, it is a fundamental part of software development.
 
 ## Practical Guidance
 
@@ -1874,7 +1874,7 @@ Choosing the wrong license can have lasting consequences for your project. A GPL
 
 **Using GPL code in proprietary software:** GPL requires derivative works to also be GPL. If you incorporate GPL-licensed code into your project, your entire project must be GPL-compatible. Use MIT or Apache 2.0 for permissive licensing if you want proprietary compatibility.
 
-**Ignoring license compatibility:** Not all licenses can be combined. GPL and Apache 2.0 have compatibility issues. BSD and MIT are broadly compatible. Before combining code from different sources, verify their licenses allow the combination.
+**Ignoring [license compatibility](/glossary/):** Not all licenses can be combined. GPL and Apache 2.0 have compatibility issues. BSD and MIT are broadly compatible. Before combining code from different sources, verify their licenses allow the combination.
 
 ## Cross-References
 
@@ -2341,7 +2341,7 @@ URL: https://licensing.wyattau.com/osi-licenses/
 
 ## License Classification
 
-Open source licenses fall on a spectrum from permissive to copyleft. Permissive licenses place
+Open source licenses fall on a spectrum from permissive to [copyleft](/glossary/). Permissive licenses place
 minimal restrictions on how the code can be used, they require attribution but do not impose
 conditions on derivative works. Copyleft licenses require that derivative works carry the same
 license, ensuring that modifications remain open source.
@@ -2356,9 +2356,9 @@ and no restriction on other software distributed alongside the licensed code.
 | Category         | Mechanism                       | Examples                  |
 | ---------------- | ------------------------------- | ------------------------- |
 | Permissive       | Attribution only                | MIT, Apache 2.0, BSD, ISC |
-| Weak copyleft    | Same license for modified files | LGPL v3, MPL 2.0          |
-| Strong copyleft  | Same license for the whole work | GPL v3                    |
-| Network copyleft | Extends strong copyleft to SaaS | AGPL v3                   |
+| [Weak copyleft](/glossary/)    | Same license for modified files | LGPL v3, MPL 2.0          |
+| [Strong copyleft](/glossary/)  | Same license for the whole work | GPL v3                    |
+| [Network copyleft](/glossary/) | Extends strong copyleft to SaaS | AGPL v3                   |
 
 </div>
 
@@ -2368,7 +2368,7 @@ license can make a project unshippable or expose a company to legal risk.
 
 ## MIT License
 
-The MIT License is the most popular open source license. It is short, a single paragraph, and
+The [MIT License](/glossary/) is the most popular open source license. It is short, a single paragraph, and
 unambiguous. You can do almost anything with MIT-licensed code as long as you include the original
 copyright notice and license text.
 
@@ -2397,7 +2397,7 @@ tools, and frameworks that serve as infrastructure for other projects.
 
 ## Apache 2.0 License
 
-The Apache 2.0 License is a permissive license with explicit patent protections that MIT lacks. It
+The Apache 2.0 License is a [permissive license](/glossary/) with explicit patent protections that MIT lacks. It
 is the standard license for large organizations and projects where patent risk is a realistic
 concern.
 
@@ -2409,7 +2409,7 @@ licensee a non-exclusive, worldwide, royalty-free license to use that patent. Se
 includes a patent retaliation clause: if a licensee sues any contributor for patent infringement
 over the software, that licensee loses its patent license.
 
-This is significant. MIT and BSD do not address patents at all. Without an explicit patent grant, a
+This is significant. MIT and BSD do not address patents at all. Without an explicit [patent grant](/glossary/), a
 contributor could theoretically contribute code and later sue users for patent infringement on the
 same code. Apache 2.0 prevents this.
 
@@ -2508,7 +2508,7 @@ Key requirements of GPL v3:
 2. Modifications must be evidently marked
 3. The GPL license notice and copyright notices must be preserved
 4. No additional restrictions may be imposed beyond GPL v3
-5. Anti-Tivoization provision (Section 6): if the product includes installation information, you
+5. Anti-[Tivoization](/glossary/) provision (Section 6): if the product includes [installation information](/glossary/), you
    must provide that information to users so they can modify and reinstall the software
 
 ### Notable Projects
@@ -2596,7 +2596,7 @@ move on.
 
 ## License Compatibility Matrix
 
-License compatibility determines which licenses can be combined in a single project. When you
+[License compatibility](/glossary/) determines which licenses can be combined in a single project. When you
 include code under different licenses, the result must satisfy all license requirements
 simultaneously. Some combinations are impossible.
 
@@ -3431,7 +3431,7 @@ minimal restrictions.
 
 - **Permissions**: Use, copy, modify, merge, publish, distribute, sublicense, sell
 - **Conditions**: Include copyright notice, state changes, include licence
-- **Limitations**: No liability, no warranty, patent grant
+- **Limitations**: No liability, no warranty, [patent grant](/glossary/)
 - **Use case**: Enterprise software, large projects
 - **Popularity**: Second most popular, preferred by Google, Microsoft
 
@@ -3451,7 +3451,7 @@ minimal restrictions.
 
 ## Copyleft Licences
 
-Copyleft licences require derivative works to be distributed under the same
+[Copyleft](/glossary/) licences require derivative works to be distributed under the same
 licence terms, ensuring software remains free.
 
 ### GNU General Public Licence (GPL)
@@ -3460,7 +3460,7 @@ licence terms, ensuring software remains free.
 - **Conditions**: Include source code, same licence for derivatives
 - **Limitations**: No liability, no warranty
 - **Use case**: Operating systems (Linux), large projects
-- **Key feature**: Strong copyleft -- derivatives must be GPL
+- **Key feature**: [Strong copyleft](/glossary/) -- derivatives must be GPL
 
 ### GNU Lesser General Public Licence (LGPL)
 
@@ -3468,7 +3468,7 @@ licence terms, ensuring software remains free.
 - **Conditions**: Include source code, same licence for modifications
 - **Limitations**: No liability, no warranty
 - **Use case**: Libraries that want to allow proprietary use
-- **Key feature**: Weak copyleft -- only modifications to the library must be LGPL
+- **Key feature**: [Weak copyleft](/glossary/) -- only modifications to the library must be LGPL
 
 ### GNU Affero General Public Licence (AGPL)
 

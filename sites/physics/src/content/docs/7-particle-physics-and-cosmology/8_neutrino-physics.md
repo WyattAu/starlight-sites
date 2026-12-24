@@ -142,7 +142,7 @@ of approximately half the expected upward-going $\nu_\mu$ flux.
 ### 8.5 Applications
 
 - **Solar neutrino spectroscopy:** Precise measurement of solar neutrino fluxes (pp, $^7$ Be, $^8$ B) tests solar models and constrains the MSW effect transition between vacuum and matter-dominated oscillations.
-- **Reactor neutrino monitoring:** Antineutrino detectors at nuclear reactors (Daya Bay, Double Chooz) measure $\theta_{13}$ and can monitor reactor power and fuel composition for non-proliferation.
+- **Reactor neutrino monitoring:** Antineutrino detectors at nuclear reactors (Daya Bay, Double Chooz) measure $\theta_{13}$ and can monitor reactor [power](/glossary/) and fuel composition for non-proliferation.
 - **Supernova neutrinos:** Core-collapse supernovae release $\sim 99\%$ of their gravitational binding energy as neutrinos. Detecting these (SN 1987A, $\sim 20$ events) tests models of stellar death and neutron star formation.
 - **Neutrino telescopes:** IceCube and KM3NeT detect high-energy astrophysical neutrinos from blazars, gamma-ray bursts, and possibly dark matter annihilation.
 - **Cosmology:** The sum of neutrino masses $\sum m_\nu < 0.12$ eV (Planck + BAO) affects structure formation; future surveys (Euclid, DESI) will tighten constraints and potentially determine the mass hierarchy.

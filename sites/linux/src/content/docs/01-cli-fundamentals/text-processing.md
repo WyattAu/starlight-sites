@@ -398,7 +398,7 @@ grep -P '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}' access.log
 
 ### ripgrep (rg)
 
-`ripgrep` is a modern, Rust-based alternative that is faster than GNU grep for most use cases and
+`ripgrep` is a modern, Rust-based alternative that is faster than GNU [grep](/glossary/) for most use cases and
 Respects `.gitignore` by default.
 
 ```bash
@@ -1060,7 +1060,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Text processing in Linux is like having a team of specialised editors -- grep finds lines matching a pattern, sed makes find-and-replace changes, awk processes structured data, and sort/order/uniq organise the results. Regular expressions are the pattern language that these tools share: they let you describe what you are looking for with precision. The Unix philosophy of small, composable tools means you can chain them together like building blocks: cat file | grep error | sort | uniq -c finds all error lines, sorts them, and counts duplicates. This pipeline approach turns complex text transformations into simple, readable commands.
+Text processing in Linux is like having a team of specialised editors -- grep finds lines matching a pattern, sed makes [find](/glossary/)-and-replace changes, awk processes structured data, and sort/order/uniq organise the results. Regular expressions are the pattern language that these tools share: they let you describe what you are looking for with precision. The Unix philosophy of small, composable tools means you can chain them together like building blocks: cat file | grep error | sort | uniq -c finds all error lines, sorts them, and counts duplicates. This pipeline approach turns complex text transformations into simple, readable commands.
 
 ## Worked Examples
 

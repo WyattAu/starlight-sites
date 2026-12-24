@@ -22,9 +22,9 @@ import Citations from '@components/Citations.astro'
 
 ## Class Definition
 
-In Python, a class is created with the `class` keyword. A class is itself an object -- an instance
-of `type`. The body of a `class` statement executes at definition time (when the module is imported
-or the function containing it is called), and the resulting namespace dictionary becomes the class"s
+In Python, a [class](/glossary/) is created with the `class` keyword. A class is itself an [object](/glossary/) -- an instance
+of `type`. The body of a `class` statement executes at definition time (when the [module](/glossary/) is imported
+or the [function](/glossary/) containing it is called), and the resulting namespace [dictionary](/glossary/) becomes the class"s
 `__dict__`.
 
 ```python
@@ -57,13 +57,13 @@ class Tracer:
 ## Output when the module loads: "Class body is executing right now"
 ```
 
-This means class bodies are **not** inert declarations. They are executable code. This property is
+This means class bodies are **not** inert declarations. They are executable code. This [property](/glossary/) is
 the foundation of metaclasses, class decorators, and many advanced patterns.
 
 ## `__init__` and `self`
 
 `__init__` is the **initializer**, not the constructor. The actual constructor is `__new__`A class
-Method on `type` that allocates the instance. `__init__` receives the already-allocated instance and
+[Method](/glossary/) on `type` that allocates the instance. `__init__` receives the already-allocated instance and
 Populates it.
 
 ```python
@@ -80,16 +80,16 @@ class Demo:
 
 ### Why `self` Instead of Implicit `this`
 
-Python requires the instance to be passed explicitly as the first parameter of instance methods. The
+Python requires the instance to be passed explicitly as the first [parameter](/glossary/) of instance methods. The
 Parameter is conventionally named `self`Though the language does not enforce this name -- any Valid
 identifier works.
 
 This is a deliberate design choice with several consequences:
 
 1. **Explicit is better than implicit.** If `self` were implicit, a method's free variables would
-   include an implicitly-bound name that shadows any outer variable with the same name. By making
+   include an implicitly-bound name that shadows any outer [variable](/glossary/) with the same name. By making
    `self` an explicit parameter, the binding is always visible at the call site (even if the caller
-   does not write it -- the interpreter inserts it automatically when using dotted access).
+   does not write it -- the [interpreter](/glossary/) inserts it automatically when using dotted access).
 
 2. **Methods are just functions.** A method and a standalone function share the exact same calling
    convention. The only difference is that `obj.method(args)` is syntactic sugar for
@@ -99,8 +99,8 @@ This is a deliberate design choice with several consequences:
 
 3. **Uniformity with `cls`.** Class methods explicitly receive the class as their first parameter.
    Static methods receive nothing. All three cases follow the same rule: the first parameter is
-   whatever the descriptor protocol provides. An implicit `this` would require a special case for
-   every binding type.
+   whatever the [descriptor protocol](/glossary/) provides. An implicit `this` would require a special case for
+   every binding [type](/glossary/).
 
 ```python
 def standalone_func(self, x, y):
@@ -146,7 +146,7 @@ print(Dog.species)   # Canis familiaris (unchanged)
 ```
 
 :::danger
-A class variable through an instance, the mutation is visible to all instances.
+A [class variable](/glossary/) through an instance, the mutation is visible to all instances.
 
 ```python
 class BadDefault:
@@ -298,7 +298,7 @@ class Circle:
 
 ## Inheritance
 
-Python supports single and multiple inheritance. Every class implicitly inherits from `object` if no
+Python supports single and multiple [inheritance](/glossary/). Every class implicitly inherits from `object` if no
 Base classes are specified.
 
 ```python
@@ -363,7 +363,7 @@ Three constraints:
 
 The algorithm works as follows. Given a class C with direct bases B1, B2, ..., Bn:
 
-1. Start with the list L = [C] + merge(L(B1), L(B2), ..., L(Bn), [B1, B2, ..., Bn]).
+1. Start with the [list](/glossary/) L = [C] + merge(L(B1), L(B2), ..., L(Bn), [B1, B2, ..., Bn]).
 2. The `merge` operation selects the first head of each list that is not in the tail of any other
    list, appends it to the result, and removes it from all lists.
 3. If no valid head exists, the inheritance graph is inconsistent and Python refuses to create the
@@ -670,7 +670,7 @@ print(triple(5))  # 15
 ```
 
 `__call__` makes instances behave like functions. This pattern is used extensively:
-`functools.partial`, `threading.Thread` (which calls the target function), and many decorator
+`functools.partial`, `threading.Thread` (which calls the target function), and many [decorator](/glossary/)
 Implementations rely on `__call__`.
 
 ### Context Managers
@@ -697,8 +697,8 @@ with Timer("query"):
 # query: 0.1001s
 ```
 
-`__enter__` is called when the `with` block is entered. Its return value is bound to the variable
-after `as`. `__exit__` is called when the block exits, whether normally or via exception. If
+`__enter__` is called when the `with` block is entered. Its [return value](/glossary/) is bound to the variable
+after `as`. `__exit__` is called when the block exits, whether normally or via [exception](/glossary/). If
 `__exit__` returns `True`. The exception is suppressed. The `contextlib` module provides
 `@contextmanager` for simpler cases where a function-based approach is cleaner.
 
@@ -737,7 +737,7 @@ class Order:
 
 The `field()` function provides fine-grained control:
 
-- `default_factory`: a zero-argument callable that produces the default value. **Always** use this
+- `default_factory`: a zero-[argument](/glossary/) callable that produces the default value. **Always** use this
   for mutable defaults.
 - `repr=False`: exclude from the generated `__repr__`.
 - `compare=False`: exclude from `__eq__` and `__hash__`.
@@ -769,14 +769,14 @@ Python has three overlapping mechanisms for data-holding classes. Each exists fo
 | Mutable     | No           | Yes (configurable) | Yes (configurable)    |
 | Typing      | Optional     | Built-in           | Built-in              |
 | Inheritance | Limited      | Full               | Full                  |
-| Validation  | None         | Manual             | Built-in              |
+| Validation  | [None](/glossary/)         | Manual             | Built-in              |
 | Performance | Excellent    | Good               | Good                  |
 | Stdlib      | Yes          | Yes (3.7+)         | No                    |
 
 </div>
 
 - **`namedtuple`** is the right choice when you need a lightweight, immutable, memory-efficient
-  container with positional access. It is a tuple subclass, so it is compatible with APIs that
+  container with positional access. It is a [tuple](/glossary/) subclass, so it is compatible with APIs that
   expect tuples. Its limitation is that you cannot add methods meaningfully or use inheritance
   beyond the trivial case.
 - **`dataclass`** is the right choice for mutable or immutable data containers that need methods,
@@ -908,7 +908,7 @@ class Person:
         self.age = age
 ```
 
-`__set_name__` (Python 3.6+) is called by the metaclass when the class is created, giving the
+`__set_name__` (Python 3.6+) is called by the [metaclass](/glossary/) when the class is created, giving the
 Descriptor knowledge of the attribute name it was assigned to. This eliminates the need to pass the
 Name as a string argument.
 

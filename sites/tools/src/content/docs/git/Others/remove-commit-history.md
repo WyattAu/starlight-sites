@@ -21,21 +21,21 @@ categories:
 
 ## Intuition
 
-Removing commit history is a destructive operation that creates a fresh repository with a single commit containing the current state of all files. This is useful when sensitive data like passwords or API keys have been accidentally committed, or when a repository's history is too cluttered to be useful. The orphan branch technique creates a new branch with no parent, and force-pushing replaces the remote history entirely. The key insight is that Git stores content by hash, so rewriting history creates entirely new commit objects.
+Removing [commit](/glossary/) history is a destructive operation that creates a fresh repository with a single commit containing the current state of all files. This is useful when sensitive data like passwords or API keys have been accidentally committed, or when a repository's history is too cluttered to be useful. The orphan [branch](/glossary/) technique creates a new branch with no parent, and force-pushing replaces the [remote](/glossary/) history entirely. The key insight is that Git stores content by hash, so rewriting history creates entirely new commit objects.
 
 ## Proposed Solution
 
-- Clone Git repository
+- [Clone](/glossary/) Git repository
 - Create orphan branch
 - `git checkout --orphan temp`
-- Stage all changes
+- [Stage](/glossary/) all changes
 - `git add -A`
 - `git commit -m "init commit (cleaned history)"`
 - Delete old branch
 - `git branch -D main`
 - Rename current temp branch to main
 - `git branch -m main`
-- Force-push current branch to GitHub
+- Force-[push](/glossary/) current branch to GitHub
 - `git push -f origin main`
 - Delete all other branches and tags if needed
 
@@ -62,7 +62,7 @@ Removing commit history is a destructive operation that creates a fresh reposito
 
 - **Removing sensitive data**: passwords, API keys, or private keys accidentally committed to the
   repository history.
-- **Starting fresh**: when a repository"s history is cluttered with merge conflicts, broken commits,
+- **Starting fresh**: when a repository"s history is cluttered with [merge](/glossary/) conflicts, broken commits,
   or irrelevant experimental branches.
 - **Reducing repository size**: large binary files bloating the `.git` directory.
 
@@ -154,7 +154,7 @@ This avoids orphan branch bookkeeping and keeps the final diff intact in a singl
 Force-pushing to shared branches disrupts all collaborators. Before rewriting history:
 
 - Announce a maintenance window and coordinate with all contributors.
-- Ask collaborators to rebase their work onto the new history afterward.
+- Ask collaborators to [rebase](/glossary/) their work onto the new history afterward.
 - For truly sensitive data (credentials, tokens), consider rotating the leaked secrets entirely
   rather than relying solely on history removal, since forks and clones may retain the data.
 

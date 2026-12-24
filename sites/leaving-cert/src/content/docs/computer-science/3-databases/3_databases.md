@@ -36,7 +36,7 @@ Compatible with ASCII.
 
 **Example (OL):** The letter "A' in ASCII is $65_{10} = 01000001_2$.
 
-**Worked Example (OL).** What is stored in binary for the word "Cat"?
+**Worked Example (OL).** What is stored in [binary](/glossary/) for the word "Cat"?
 
 C = 67 = 01000011, a = 97 = 01100001, t = 116 = 01110100.
 
@@ -201,7 +201,7 @@ An ER diagram shows entities, attributes, and relationships.
 - **Many-to-many (M:N):** many records in one table relate to many in another (e.g., students and
   courses). Resolved using a junction table.
 
-**Worked Example (HL).** A school has Teachers and Subjects. Each teacher teaches one subject, but a
+**Worked Example (HL).** A school has Teachers and [Subjects](/glossary/). Each teacher teaches one subject, but a
 Subject can be taught by many teachers. What is the relationship?
 
 Teacher (1) to (M) Subject. The foreign key is SubjectCode in the Teacher table.
@@ -307,7 +307,7 @@ SELECT * FROM Students
 ORDER BY LastName ASC;
 ```
 
-**Aggregate functions:**
+**Aggregate [functions](/glossary/):**
 
 ```sql
 SELECT COUNT(*) FROM Students;
@@ -793,5 +793,5 @@ See the examples integrated throughout the sections above.
 ## Cross-References
 
 - [Programming](/computer-science/2-programming/programming/) covers the languages and techniques used to interact with and manipulate database systems.
-- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that databases rely on for persistent data management.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that [databases](/glossary/) rely on for persistent data management.
 - [Networks](/computer-science/4-networks/networks/) covers the distributed systems architecture that enables networked database access.

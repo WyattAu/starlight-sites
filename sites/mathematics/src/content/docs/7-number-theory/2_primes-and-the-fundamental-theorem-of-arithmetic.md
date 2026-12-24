@@ -97,7 +97,7 @@ $$
 \tau(n) = (e_1 + 1)(e_2 + 1) \cdots (e_k + 1),
 $$
 
-since a divisor chooses an exponent between 0 and $e_i$ independently for each prime. For example,
+since a divisor chooses an [exponent](/glossary/) between 0 and $e_i$ independently for each prime. For example,
 $720 = 2^4 \cdot 3^2 \cdot 5$ has $(5)(3)(2) = 30$ divisors.
 
 ### 2.6 The Sieve of Eratosthenes

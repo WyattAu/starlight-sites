@@ -5,7 +5,7 @@ description: "This section covers acids bases concepts, definitions, and applica
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). [Work](/glossary/) through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
 # Acids Bases
 

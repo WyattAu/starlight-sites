@@ -79,7 +79,7 @@ mapped to the national curriculum and organised by topic for easy navigation.
 - Start with the topics you find most challenging and work through the notes systematically
 - Try to explain each concept back in your own words after reading a section
 - Use the topic links above to jump between related concepts when revising
-- Combine these notes with past paper practice for the best results
+- Combine these notes with past [paper](/glossary/) practice for the best results
 
 ## Study Tips
 

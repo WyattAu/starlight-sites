@@ -64,12 +64,12 @@ Go is a programming language with a rich type system and ecosystem. Work through
 
 - **Fundamentals:** Types, functions, control flow, and error handling patterns
 - **Concurrency:** Goroutines, channels, sync primitives, and the CSP model
-- **Standard Library:** fmt, strings, io, net/http, encoding/json, and os packages
+- **Standard Library:** fmt, strings, io, [net/http](/glossary/), encoding/json, and os packages
 - **Best Practices:** Idiomatic Go patterns, project structure, and tooling
 
 ## Why This Matters
 
-Go was designed at Google for building large-scale network services and infrastructure. Its simplicity, fast compilation, and built-in concurrency make it ideal for microservices, CLI tools, and cloud-native applications. Understanding Go's design philosophy, explicit error handling, composition over inheritance, and the "less is more" approach, produces reliable, maintainable software.
+Go was designed at Google for building large-scale network services and infrastructure. Its simplicity, fast compilation, and built-in concurrency [make](/glossary/) it ideal for microservices, CLI tools, and cloud-native applications. Understanding Go's design philosophy, [explicit error handling](/glossary/), composition over inheritance, and the "less is more" approach, produces reliable, maintainable software.
 
 ## Intuition
 
@@ -81,11 +81,11 @@ Go was designed at Google for building large-scale network services and infrastr
 
 ## Common Mistakes
 
-**Assuming Go has classes:** Go uses structs and interfaces for object-oriented patterns, but there are no classes, inheritance, or constructors. Composition via struct embedding replaces inheritance. This is a deliberate design choice, not a limitation.
+**Assuming Go has classes:** Go uses structs and interfaces for object-oriented patterns, but there are no classes, inheritance, or constructors. Composition via [struct](/glossary/) embedding replaces inheritance. This is a deliberate design choice, not a limitation.
 
 **Not using `go vet` and `staticcheck`:** Go provides built-in static analysis tools. Running `go vet ./...` before committing catches common mistakes (printf format errors, unreachable code, incorrect struct tags). These tools are fast and should be part of your workflow.
 
-**Goroutine leaks:** Goroutines that block on channels or I/O without a way to exit will leak. Always provide a mechanism for goroutines to terminate (context cancellation, done channels, or timeout). Monitor goroutine counts in production.
+**[Goroutine](/glossary/) leaks:** Goroutines that block on channels or I/O without a way to exit will leak. Always provide a mechanism for goroutines to terminate ([context](/glossary/) cancellation, done channels, or timeout). Monitor goroutine counts in production.
 
 ## Cross-References
 

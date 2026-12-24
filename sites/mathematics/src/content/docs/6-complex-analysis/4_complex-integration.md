@@ -19,9 +19,9 @@ description: "A (or piecewise smooth path) in is a continuous function Comprehen
 
 ### 4.1 Contours
 
-A **contour** (or piecewise smooth path) in $\mathbb{C}$ is a continuous function
+A **contour** (or piecewise smooth path) in $\mathbb{C}$ is a continuous [function](/glossary/)
 $\gamma : [a, b] \to \mathbb{C}$ that is differentiable except at finitely many points, with a
-Continuous derivative everywhere it exists.
+Continuous [derivative](/glossary/) everywhere it exists.
 
 A **simple closed contour** is a contour with $\gamma(a) = \gamma(b)$ and no other
 Self-intersections.
@@ -36,7 +36,7 @@ $$
 
 ### 4.3 Basic Properties
 
-**Proposition 4.1.** The complex integral is linear:
+**Proposition 4.1.** The complex [integral](/glossary/) is linear:
 
 $$
 \int_\gamma (af + bg)\, dz = a\int_\gamma f\, dz + b\int_\gamma g\, dz
@@ -56,7 +56,7 @@ $$
 
 ### 4.4 ML Inequality
 
-**Proposition 4.4 (ML Inequality).** If $|f(z)| \leq M$ for all $z$ on a contour $\gamma$ of length
+**Proposition 4.4 (ML [Inequality](/glossary/)).** If $|f(z)| \leq M$ for all $z$ on a contour $\gamma$ of length
 $L$ Then
 
 $$
@@ -145,13 +145,13 @@ $\left|\int_\gamma \frac{dz}{z^2 + 4}\right| \leq \frac{1}{5} \cdot 6\pi = \frac
 
 ### 4.7 Antiderivative Method
 
-When $f$ is analytic on a connected domain and has a known antiderivative $F$ with $F' = f$:
+When $f$ is analytic on a connected [domain](/glossary/) and has a known [antiderivative](/glossary/) $F$ with $F' = f$:
 
 $$
 \int_\gamma f(z)\, dz = F(\gamma(b)) - F(\gamma(a))
 $$
 
-This follows from the fundamental theorem of calculus applied to $F(\gamma(t))$.
+This follows from the [fundamental theorem of calculus](/glossary/) applied to $F(\gamma(t))$.
 
 <details>
 <summary>Solution</summary>
@@ -176,7 +176,7 @@ $\int_\gamma e^{2z}\, dz = \frac{1}{2}(e^{2i} - e^{2})$.
 
 ### 4.7 Intuition: What Makes Complex Integration Special?
 
-Complex integration generalises the real line integral to paths in the complex plane. The integral $\int_\gamma f(z)\,dz$ sums the values of $f$ along a contour, weighted by the direction of the contour. For analytic functions (those that are complex-differentiable), the remarkable property is path-independence: if $f$ is analytic on a simply connected domain, the integral depends only on the endpoints, not on the path taken. This is the complex analogue of the fundamental theorem of calculus.
+Complex [integration](/glossary/) generalises the real line integral to paths in the complex plane. The integral $\int_\gamma f(z)\,dz$ sums the values of $f$ along a contour, weighted by the direction of the contour. For analytic functions (those that are complex-differentiable), the remarkable property is path-independence: if $f$ is analytic on a simply connected domain, the integral depends only on the endpoints, not on the path taken. This is the complex analogue of the fundamental theorem of calculus.
 
 The Cauchy integral formula is the cornerstone: it says that the value of an analytic function at any interior point of a contour is completely determined by its values on the boundary. This is far stronger than anything in real analysis, where a function's values on an interval tell you nothing about its values elsewhere. The residue theorem, which computes integrals by summing contributions from singularities inside the contour, is a consequence of the Cauchy integral formula. These tools make it possible to evaluate many real integrals that are difficult or impossible by real methods alone.
 

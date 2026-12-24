@@ -21,9 +21,9 @@ categories:
 
 ## Type-Safe Formatting (std::format, std::print)
 
-C++20 introduced `std::format`A type-safe formatting function that checks argument types at Compile
-time using a concise format specification syntax. C++23 added `std::print` and `std::println` for
-direct output to `FILE*` streams without intermediate string construction. This Section covers the
+C++20 introduced `std::format`A type-safe formatting [function](/glossary/) that checks [argument](/glossary/) types at Compile
+time using a concise format specification [syntax](/glossary/). C++23 added `std::print` and `std::println` for
+direct output to `FILE*` streams without intermediate [string](/glossary/) construction. This Section covers the
 format specification grammar, argument IDs, alignment, sign, width, precision, Type specifiers,
 `std::print`And custom type formatters.
 
@@ -45,14 +45,14 @@ int main() {
 }
 ```
 
-`std::format` is declared in `<format>` [N4950 §22.14.1] and is part of the `std` namespace. It
+`std::format` is declared in `<format>` [N4950 §22.14.1] and is part of the `std` [namespace](/glossary/). It
 Returns a `std::string` by value. The format string is checked at compile time for correctness --- a
-Mismatch between the format specification and the argument type is a compile-time error [N4950
+Mismatch between the format specification and the argument type is a [compile-time error](/glossary/) [N4950
 §22.14.6.2].
 
 :::note
-Enables the compiler to parse it and verify that every `{}` field has a corresponding argument of
-the correct type. Runtime-computed format strings are not supported by `std::format` (use
+Enables the [compiler](/glossary/) to parse it and verify that every `{}` field has a corresponding argument of
+the correct type. [Runtime](/glossary/)-computed format strings are not supported by `std::format` (use
 `std::vformat` for runtime format strings, at the cost of losing compile-time checking).
 :::
 
@@ -188,14 +188,14 @@ Width/precision, keep the argument ordering simple.
 
 | Type      | Meaning                          | Example                                      |
 | :-------- | :------------------------------- | :------------------------------------------- |
-| `d`       | Decimal integer                  | `{}` --- `42`                                |
+| `d`       | Decimal [integer](/glossary/)                  | `{}` --- `42`                                |
 | `x` / `X` | Hexadecimal                      | `{}` --- `2a` / `2A`                         |
 | `o`       | Octal                            | `{}` --- `52`                                |
 | `b` / `B` | Binary                           | `{}` --- `101010`                            |
 | `f`       | Fixed-point                      | `{}` --- `3.141593`                          |
 | `e` / `E` | Scientific notation              | `{}` --- `3.141593e+00`                      |
 | `g` / `G` | General (shortest of `f` or `e`) | `{}` --- `3.14159`                           |
-| `a` / `A` | Hex float                        | `{}` --- `0x1.921fb54411744p+1`              |
+| `a` / `A` | Hex [float](/glossary/)                        | `{}` --- `0x1.921fb54411744p+1`              |
 | `s`       | String                           | `{}` --- `hello`                             |
 | `c`       | Character                        | `{}` --- `A`                                 |
 | `p`       | Pointer                          | `{}` --- `0x7ffc1234`                        |
@@ -265,7 +265,7 @@ Compile time.
 **Proof.** The mechanism relies on C++20"s facility for compile-time string analysis via `consteval`
 Functions and NTTPs (non-type template parameters).
 
-1. `std::format` is declared as a variadic function template. Its format string parameter is a
+1. `std::format` is declared as a [variadic function](/glossary/) template. Its format string [parameter](/glossary/) is a
    `consteval`-checked NTTP of type `std::format_string<Args...>` [N4950 §22.14.6.2].
 
 2. The `std::format_string<Args...>` constructor is `consteval`. It parses the format string at
@@ -277,7 +277,7 @@ Functions and NTTPs (non-type template parameters).
    diagnostic.
 
 4. Because the constructor is `consteval`. Any failure produces a compile-time error, not a runtime
-   exception. This is a structural guarantee: no runtime path can bypass the check. QED.
+   [exception](/glossary/). This is a structural guarantee: no runtime path can bypass the check. QED.
 
 ```cpp
 #include <format>
@@ -296,7 +296,7 @@ int main() {
 ### `std::print` and `std::println` (C++23)
 
 `std::print` (C++23) writes formatted output directly to stdout (or a file) without constructing an
-Intermediate `std::string` [N4950 §22.14.6.4]. This avoids a heap allocation when the output is only
+Intermediate `std::string` [N4950 §22.14.6.4]. This avoids a [heap](/glossary/) allocation when the output is only
 Needed on the console.
 
 `std::println` appends a newline automatically.
@@ -333,7 +333,7 @@ Error messages (stderr is unbuffered) or protect stdout with a mutex.
 To make a user-defined type work with `std::format`. You must specialize `std::formatter&lt;T>` for
 your type [N4950 §22.14.6.3]. The specialization must be placed in the `std` namespace and provide:
 
-1. A `parse()` method that parses the format specification (everything after `:`).
+1. A `parse()` [method](/glossary/) that parses the format specification (everything after `:`).
 2. A `format()` method that produces the output.
 
 ```cpp
@@ -399,7 +399,7 @@ int main() {
 
 #### Supporting Standard Format Specifications
 
-For production-quality formatters, delegate standard spec parsing to the base class and only handle
+For production-quality formatters, delegate standard spec parsing to the base [class](/glossary/) and only handle
 Custom extensions:
 
 ```cpp
@@ -478,7 +478,7 @@ is a **template specialization** of a standard library template [N4950 §16.5.4.
 ### Runtime Format Strings with `std::vformat`
 
 When the format string must be computed at runtime (e.g., loaded from a configuration file or user
-Input), `std::format` cannot be used because it requires a compile-time constant format string. The
+Input), `std::format` cannot be used because it requires a compile-time [constant](/glossary/) format string. The
 Standard provides `std::vformat` for this scenario [N4950 §22.14.6.5]:
 
 ```cpp
@@ -499,7 +499,7 @@ int main() {
 }
 ```
 
-`std::vformat` accepts a runtime `std::string_view` and a `std::format_args` object, but it provides
+`std::vformat` accepts a runtime `std::string_view` and a `std::format_args` [object](/glossary/), but it provides
 no compile-time type checking. If the format string references an argument that does not exist, or
 if the type specifier is incompatible with the argument type, the result is a `std::format_error`
 Exception thrown at runtime. This is analogous to the safety difference between `std::variant`
@@ -712,7 +712,7 @@ int main() {
   list, which can create confusing off-by-one index errors. Explicitly index all arguments when
   using dynamic width.
 
-- **`std::print` thread safety:** `std::print(stdout, ...)` does not acquire a lock on the stdout
+- **`std::print` [thread](/glossary/) safety:** `std::print(stdout, ...)` does not acquire a [lock](/glossary/) on the stdout
   mutex. Concurrent `std::print` calls from multiple threads produce interleaved output. Either use
   `std::print(stderr, ...)` (stderr is unbuffered) or guard stdout with a `std::mutex`.
 

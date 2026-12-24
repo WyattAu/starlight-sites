@@ -38,11 +38,11 @@ categories:
 - Multiple related tables
 - Minimise redundancy through normalisation
 - Support concurrent access, security, integrity
-- Query using SQL (Structured Query Language)
+- Query using [SQL (Structured Query Language)](/glossary/)
 
 <div class="table-wrap">
 
-| Feature           | Flat File           | Relational Database         |
+| Feature           | Flat File           | Relational [Database](/glossary/)         |
 | ----------------- | ------------------- | --------------------------- |
 | Tables            | Single              | Multiple, related           |
 | Redundancy        | High                | Minimised by normalisation  |
@@ -58,7 +58,7 @@ categories:
 
 **Entity:** A thing of interest (e.g., Student, Course).
 
-**Attribute:** A property of an entity (e.g., student name, course code).
+**Attribute:** A property of an entity (e.g., student name, [course code](/glossary/)).
 
 **Relation (Table):** A set of tuples (rows) with the same attributes (columns).
 
@@ -507,7 +507,7 @@ BEGIN
 END;
 ```
 
-**Benefits:** Improved performance (pre-compiled), reduced network traffic, code reuse, security
+**Benefits:** Improved performance (pre-compiled), reduced [network](/glossary/) traffic, code reuse, security
 (controls data access).
 
 ### SQL Injection Prevention in Detail
@@ -805,7 +805,7 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/software/) covers the software engineering principles used to design and implement database systems.
+- [Software](/computer-science/2-software/software/) covers the [software](/glossary/) engineering principles used to design and implement database systems.
 - [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) explains the storage and processing architecture that determines database performance characteristics.
 - [Algorithms](/computer-science/4-algorithms/algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
 

@@ -28,13 +28,13 @@ This practice test covers 30 problems across four major domains of university ma
 
 ## Instructions
 
-- **Time limit:** 120 minutes (4 minutes per problem)
+- **Time [limit](/glossary/):** 120 minutes (4 minutes per problem)
 - **Format:** Problem-solving, show all working and proofs
 - **Marking:** 1 mark per problem, 30 marks total
 - **Conditions:** Attempt without notes. Write complete, rigorous proofs.
 - **After the test:** Check the solutions at the bottom. Study the proof techniques for any problems you got wrong.
 
-| Domain | Problems | Marks |
+| [Domain](/glossary/) | Problems | Marks |
 | --- | --- | --- |
 | Multivariable Calculus | P1–P8 | 8 |
 | Linear Algebra | P9–P16 | 8 |
@@ -48,7 +48,7 @@ This practice test covers 30 problems across four major domains of university ma
 
 ### P1, Multiple Integration
 
-Evaluate the double integral:
+Evaluate the double [integral](/glossary/):
 
 $$
 \iint_D e^{x^2} \, dA
@@ -58,7 +58,7 @@ where $D$ is the region bounded by $y = 0$, $y = x$, and $x = 1$.
 
 **Solution:**
 
-The region $D$ is described by $0 \leq x \leq 1$ and $0 \leq y \leq x$. Since $e^{x^2}$ has no elementary antiderivative with respect to $x$, we must integrate with respect to $y$ first:
+The region $D$ is described by $0 \leq x \leq 1$ and $0 \leq y \leq x$. Since $e^{x^2}$ has no elementary [antiderivative](/glossary/) with respect to $x$, we must integrate with respect to $y$ first:
 
 $$
 \int_0^1 \int_0^x e^{x^2} \, dy \, dx = \int_0^1 x \, e^{x^2} \, dx
@@ -76,7 +76,7 @@ $$
 
 ### P2, Gradient and Directional Derivatives
 
-Find the directional derivative of $f(x,y,z) = x^2 y + yz^3$ at the point $(1,2,-1)$ in the direction of the vector $\mathbf{v} = 2\mathbf{i} - \mathbf{j} + 2\mathbf{k}$.
+Find the directional [derivative](/glossary/) of $f(x,y,z) = x^2 y + yz^3$ at the point $(1,2,-1)$ in the direction of the [vector](/glossary/) $\mathbf{v} = 2\mathbf{i} - \mathbf{j} + 2\mathbf{k}$.
 
 **Solution:**
 
@@ -136,7 +136,7 @@ Find the flux of $\mathbf{F} = (x, y, z)$ across the portion of the sphere $x^2 
 
 **Solution:**
 
-Using the Divergence Theorem on the closed region bounded by the spherical cap and the disk $x^2 + y^2 \leq 3$ at $z = 1$:
+Using the [Divergence](/glossary/) Theorem on the closed region bounded by the spherical cap and the disk $x^2 + y^2 \leq 3$ at $z = 1$:
 
 $$
 \iiint_V (\nabla \cdot \mathbf{F}) \, dV = \iiint_V 3 \, dV = 3 \, \text{Vol}(V)
@@ -264,7 +264,7 @@ Minimum: $f = -\sqrt{14}$ at $(x,y,z) = -\frac{1}{\sqrt{14}}(1,2,3)$.
 
 ### P9, Eigenvalues and Eigenvectors
 
-Find the eigenvalues and eigenvectors of the matrix:
+Find the eigenvalues and eigenvectors of the [matrix](/glossary/):
 
 $$
 A = \begin{pmatrix} 3 & 1 & 0 \\ 0 & 2 & 0 \\ 0 & 0 & 5 \end{pmatrix}
@@ -272,7 +272,7 @@ $$
 
 **Solution:**
 
-The characteristic polynomial is:
+The characteristic [polynomial](/glossary/) is:
 
 $$
 \det(A - \lambda I) = (3-\lambda)(2-\lambda)(5-\lambda) = 0
@@ -296,9 +296,9 @@ Determine whether the matrix $A = \begin{pmatrix} 1 & 2 \\ 0 & 1 \end{pmatrix}$ 
 
 **Solution:**
 
-The characteristic polynomial is $(1-\lambda)^2 = 0$, giving a repeated eigenvalue $\lambda = 1$ with algebraic multiplicity 2.
+The characteristic polynomial is $(1-\lambda)^2 = 0$, giving a repeated [eigenvalue](/glossary/) $\lambda = 1$ with algebraic multiplicity 2.
 
-$(A - I) = \begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}$. The null space is spanned by $(1, 0)^T$, so the geometric multiplicity is 1.
+$(A - I) = \begin{pmatrix} 0 & 2 \\ 0 & 0 \end{pmatrix}$. The [null space](/glossary/) is spanned by $(1, 0)^T$, so the geometric multiplicity is 1.
 
 Since the geometric multiplicity (1) is less than the algebraic multiplicity (2), $A$ is **not diagonalisable**.
 
@@ -308,7 +308,7 @@ Since the geometric multiplicity (1) is less than the algebraic multiplicity (2)
 
 ### P11, Inner Product Spaces
 
-Let $V = P_2(\mathbb{R})$ with inner product $\langle f, g \rangle = \int_0^1 f(x)g(x) \, dx$. Apply the Gram-Schmidt process to the basis ${1, x, x^2}$.
+Let $V = P_2(\mathbb{R})$ with inner product $\langle f, g \rangle = \int_0^1 f(x)g(x) \, dx$. Apply the Gram-Schmidt process to the [basis](/glossary/) ${1, x, x^2}$.
 
 **Solution:**
 
@@ -332,7 +332,7 @@ The orthogonal basis is $\left\{1, \, x - \frac{1}{2}, \, x^2 - x + \frac{1}{6}\
 
 ### P12, Linear Transformations
 
-Let $T: \mathbb{R}^3 \to \mathbb{R}^3$ be defined by $T(x,y,z) = (x + y, y + z, z + x)$. Find the rank and nullity of $T$.
+Let $T: \mathbb{R}^3 \to \mathbb{R}^3$ be defined by $T(x,y,z) = (x + y, y + z, z + x)$. Find the [rank](/glossary/) and nullity of $T$.
 
 **Solution:**
 
@@ -386,7 +386,7 @@ Let $W = \{A \in M_{2 \times 2} : A^T = A\}$.
 
 2. **Closure under addition:** If $A^T = A$ and $B^T = B$, then $(A+B)^T = A^T + B^T = A + B$, so $A + B \in W$.
 
-3. **Closure under scalar multiplication:** $(cA)^T = cA^T = cA$, so $cA \in W$.
+3. **Closure under [scalar multiplication](/glossary/):** $(cA)^T = cA^T = cA$, so $cA \in W$.
 
 A general symmetric $2 \times 2$ matrix has the form $\begin{pmatrix} a & b \\ b & d \end{pmatrix}$, parameterised by $(a, b, d)$. The basis is:
 
@@ -410,7 +410,7 @@ State the Spectral Theorem for real symmetric matrices and sketch a proof outlin
 
 **Proof outline:**
 
-1. **Real eigenvalues:** The characteristic polynomial of $A$ has real coefficients, and since $A$ is symmetric, all eigenvalues are real (if $\lambda$ is complex with eigenvector $\mathbf{v}$, then $\bar{\lambda} = \lambda$ follows from $A = A^T$).
+1. **Real eigenvalues:** The characteristic polynomial of $A$ has real coefficients, and since $A$ is symmetric, all eigenvalues are real (if $\lambda$ is complex with [eigenvector](/glossary/) $\mathbf{v}$, then $\bar{\lambda} = \lambda$ follows from $A = A^T$).
 
 2. **Orthogonal eigenvectors:** If $\mathbf{v}_1$ and $\mathbf{v}_2$ are eigenvectors of $A$ with distinct eigenvalues $\lambda_1 \neq \lambda_2$, then $\mathbf{v}_1 \cdot \mathbf{v}_2 = 0$. This follows from $\lambda_1 \mathbf{v}_1 \cdot \mathbf{v}_2 = (A\mathbf{v}_1) \cdot \mathbf{v}_2 = \mathbf{v}_1 \cdot (A\mathbf{v}_2) = \lambda_2 \mathbf{v}_1 \cdot \mathbf{v}_2$.
 
@@ -430,7 +430,7 @@ $A$ already has the Jordan normal form $J = \begin{pmatrix} 2 & 1 & 0 \\ 0 & 2 &
 
 We write $A = 2I + N$ where $N = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$ is nilpotent ($N^3 = 0$).
 
-Using the binomial theorem (valid since $2I$ and $N$ commute):
+Using the [binomial](/glossary/) theorem (valid since $2I$ and $N$ commute):
 
 $$
 A^{10} = \sum_{k=0}^{2} \binom{10}{k} 2^{10-k} N^k = 2^{10}I + 10 \cdot 2^9 N + 45 \cdot 2^8 N^2
@@ -617,7 +617,7 @@ Since both Sylow subgroups are unique, they are normal. Let $P \cong \mathbb{Z}_
 
 ### P24, Sequences and Limits
 
-Prove that the sequence $a_n = \frac{n}{n+1}$ converges, and find its limit.
+Prove that the [sequence](/glossary/) $a_n = \frac{n}{n+1}$ converges, and find its limit.
 
 **Solution:**
 
@@ -647,7 +647,7 @@ $$
 \frac{a_{n+1}}{a_n} = \frac{(n+1)^2}{2^{n+1}} \cdot \frac{2^n}{n^2} = \frac{1}{2}\left(\frac{n+1}{n}\right)^2 \to \frac{1}{2} < 1
 $$
 
-Since the limit is less than 1, the series **converges** by the ratio test.
+Since the limit is less than 1, the [series](/glossary/) **converges** by the ratio test.
 
 `easy`1 mark
 
@@ -681,7 +681,7 @@ Show that $f_n(x) = \frac{x}{n}$ converges pointwise but not uniformly on $\math
 
 **Solution:**
 
-**Pointwise convergence:** For each fixed $x \in \mathbb{R}$:
+**Pointwise [convergence](/glossary/):** For each fixed $x \in \mathbb{R}$:
 
 $$
 \lim_{n \to \infty} f_n(x) = \lim_{n \to \infty} \frac{x}{n} = 0
@@ -705,7 +705,7 @@ for every $n$, so the convergence is not uniform on $\mathbb{R}$.
 
 ### P28, Differentiation
 
-State and prove the Mean Value Theorem.
+State and prove the [Mean Value Theorem](/glossary/).
 
 **Solution:**
 
@@ -755,7 +755,7 @@ Prove that a closed and bounded subset of $\mathbb{R}$ is compact (Heine-Borel t
 
 **Proof ($\Rightarrow$):** If $K$ is compact, consider the open cover $\{(-n, n) : n \in \mathbb{N}\}$. This has a finite subcover ${(-n_1, n_1), \ldots, (-n_k, n_k)}$, so $K \subseteq (-N, N)$ where $N = \max(n_i)$. Thus $K$ is bounded.
 
-To show $K$ is closed, suppose $x$ is a limit point of $K$ but $x \notin K$. For each $k \in \mathbb{N}$, the set $U_k = \mathbb{R} \setminus [x - 1/k, x + 1/k]$ is open. The family ${U_k}$ covers $K$ (since $x \notin K$, each point of $K$ is at positive distance from $x$). By compactness, $K \subseteq U_{k_1} \cup \cdots \cup U_{k_m} = \mathbb{R} \setminus [x - 1/N, x + 1/N]$ where $N = \max(k_i)$. But $x$ is a limit point, so $K \cap (x - 1/N, x + 1/N) \neq \emptyset$, contradiction.
+To show $K$ is closed, suppose $x$ is a limit point of $K$ but $x \notin K$. For each $k \in \mathbb{N}$, the set $U_k = \mathbb{R} \setminus [x - 1/k, x + 1/k]$ is open. The family ${U_k}$ covers $K$ (since $x \notin K$, each point of $K$ is at positive distance from $x$). By [compactness](/glossary/), $K \subseteq U_{k_1} \cup \cdots \cup U_{k_m} = \mathbb{R} \setminus [x - 1/N, x + 1/N]$ where $N = \max(k_i)$. But $x$ is a limit point, so $K \cap (x - 1/N, x + 1/N) \neq \emptyset$, contradiction.
 
 `hard`1 mark
 
@@ -832,10 +832,10 @@ To show $K$ is closed, suppose $x$ is a limit point of $K$ but $x \notin K$. For
 
 ## Cross-References
 
-- **[Multivariable Calculus](/4-multivariable-calculus/)**, Multiple integration, vector calculus, Green's/Stokes'/Divergence theorems
+- **[Multivariable Calculus](/4-multivariable-calculus/)**, Multiple [integration](/glossary/), vector calculus, Green's/Stokes'/Divergence theorems
 - **[Linear Algebra](/2-linear-algebra/)**, Eigenvalues, diagonalisation, inner products, quadratic forms
 - **[Abstract Algebra](/1-abstract-algebra/)**, Groups, rings, fields, homomorphisms, Sylow theory
-- **[Real Analysis](/3-real-analysis/)**, Sequences, series, continuity, differentiation, integration
+- **[Real Analysis](/3-real-analysis/)**, Sequences, series, [continuity](/glossary/), [differentiation](/glossary/), integration
 - **[Linear Algebra Practice](/practice-linear-algebra/)**, Additional linear algebra exercises
 
 ---

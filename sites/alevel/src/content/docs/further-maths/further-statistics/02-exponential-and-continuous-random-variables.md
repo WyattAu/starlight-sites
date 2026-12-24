@@ -160,7 +160,7 @@ E(X) &= \int_0^{\infty}x\cdot\lambda e^{-\lambda x}\,dx
 \end{aligned}
 $$
 
-Using integration by parts with $u = x$, $dv = \lambda e^{-\lambda x}\,dx$:
+Using [integration by parts](/glossary/) with $u = x$, $dv = \lambda e^{-\lambda x}\,dx$:
 
 $du = dx$, $v = -e^{-\lambda x}$.
 

@@ -25,7 +25,7 @@ categories:
 ## SHA-1: The Original Hash
 
 Since its creation, Git has used **SHA-1** (Secure Hash Algorithm 1) to identify all objects. Every
-Blob, tree, commit, and tag is named by the 40-character hexadecimal representation of its SHA-1
+Blob, tree, [commit](/glossary/), and tag is named by the 40-character hexadecimal representation of its SHA-1
 Hash, producing a $2^{160}$ address space.
 
 ### SHA-1 Properties
@@ -104,7 +104,7 @@ is because:
 3. **All packfiles must be regenerated**: The entire object store is invalidated.
 4. **Interoperability**: SHA-256 repositories cannot interoperate with SHA-1 tools or servers.
 
-The Git community is working on a migration path, but it is not yet production-ready. For new
+The Git community is working on a migration [path](/glossary/), but it is not yet production-ready. For new
 Repositories, enabling SHA-256 from the start is recommended.
 
 ## Hash Length Abbreviation

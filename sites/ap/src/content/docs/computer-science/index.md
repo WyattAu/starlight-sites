@@ -21,13 +21,13 @@ categories:
 
 ## AP Computer Science
 
-Comprehensive revision notes for AP Computer Science, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Computer Science, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
 These notes cover the full AP Computer Science curriculum, including computational thinking,
-computing systems, algorithms and programming, data analysis, and networking. Each topic page
+computing systems, algorithms and programming, data [analysis](/glossary/), and networking. Each topic page
 includes key definitions, worked examples, and practice questions to help you prepare for both the
-multiple-choice and free-response sections of the AP exam. The content follows the College Board's
+multiple-choice and free-response sections of the [AP exam](/glossary/). The content follows the College Board's
 course framework and big ideas.
 
 ## Topics
@@ -65,7 +65,7 @@ course framework and big ideas.
 - Learn the time complexity (Big-O) of common algorithms (linear search, binary search, bubble sort)
   as performance analysis is a recurring theme
 - Practise writing and debugging code in the language specified by your course; many concepts
-  translate but syntax matters
+  translate but [syntax](/glossary/) matters
 - Review cybersecurity and ethical scenarios, the exam tests your ability to evaluate real-world
   impacts of computing decisions
 - Build your own example programs for each concept, active coding reinforces understanding far more
@@ -98,7 +98,7 @@ Each page in this section includes:
 
 - **Definitions**: Clear, precise explanations of key concepts
 - **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
+- **Practice Questions**: Examination-[style](/glossary/) questions with detailed solutions
 - **Common Pitfalls**: Errors to avoid and how to fix them
 - **Exam Tips**: Strategies for maximising marks
 

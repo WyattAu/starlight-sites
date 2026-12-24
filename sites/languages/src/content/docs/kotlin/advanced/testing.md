@@ -154,7 +154,7 @@ class StackTest {
 ## MockK
 
 MockK is the primary mocking library for Kotlin. It handles `final` classes (Kotlin classes are
-Final by default), coroutines, object singletons, and companion objects -- all of which are
+Final by default), [coroutines](/glossary/), object singletons, and companion objects -- all of which are
 Problematic for Mockito.
 
 ### Basic Mocking
@@ -480,7 +480,7 @@ implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

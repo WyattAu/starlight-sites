@@ -18,7 +18,7 @@ description: "This section contains notes, comparative analyses, and study mater
 
 ## IB History -- Course Overview
 
-This section contains notes, comparative analyses, and study materials for the IB History course.
+This section contains notes, comparative analyses, and study materials for the IB [History](/glossary/) course.
 The course covers a range of twentieth-century topics spanning multiple regions and employs
 Comparative methodology as a central analytical tool.
 
@@ -39,7 +39,7 @@ The IB History assessment consists of the following components:
 
 <div class="table-wrap">
 
-| Component   | Description                                                                                                                                          | Weighting          |
+| Component   | Description                                                                                                                                          | [Weighting](/glossary/)          |
 | :---------- | :--------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------- |
 | **Paper 1** | Prescribed Subjects -- source-based analysis of a specific case study. Students answer four structured questions using provided source material.     | 20% (SL), 20% (HL) |
 | **Paper 2** | World History Topics -- essay-based examination covering two topics studied during the course. Students write two essays from a choice of questions. | 25% (SL), 20% (HL) |
@@ -61,7 +61,7 @@ The IB History assessment consists of the following components:
 
 ## Topics Studied
 
-The following comparative topics form the core of this course. Each topic is examined through a
+The following comparative topics form the [core](/glossary/) of this course. Each topic is examined through a
 comparative lens, analysing the causes, course, and consequences of major historical events.
 
 ### Mao's China and Hitler's Germany
@@ -262,7 +262,7 @@ Effective comparison involves:
 2. **Structured analysis:** Address each criterion systematically for both cases before drawing
    conclusions. This avoids superficial or anecdotal comparisons.
 3. **Explaining differences:** It is not enough to note that two regimes or conflicts differed; a
-   strong response will explain _why_ they differed, considering factors such as geography,
+   strong response will explain _why_ they differed, considering factors such as [geography](/glossary/),
    ideology, economic conditions, international context, and the personalities of key individuals.
 4. **Drawing conclusions:** The purpose of comparison is not merely to catalogue similarities and
    differences, but to reach a substantive conclusion about the nature of the phenomena under study.
@@ -313,7 +313,7 @@ Essays. The following principles apply across Papers 2 and 3:
 - Begin with the **comparative analyses** linked above for topic-specific content.
 - Use the **historical methodology** and **historiography** sections as references when writing
   essays or conducting source analysis.
-- When preparing for the IA, refer to the methodology concepts to structure your research question
+- When preparing for the IA, refer to the methodology concepts to structure your [research question](/glossary/)
   and evaluate your sources critically.
 - For Paper 1 practice, focus particularly on the sections covering source evaluation and
   corroboration.
@@ -517,7 +517,7 @@ research project of up to 2,200 words.
 | Identification and Evaluation of Sources | Up to 500 words   | State your research question. Analyse two sources in detail (origin, purpose, content, value, limitations). |
 | Investigation                            | 1,300-1,600 words | The body of your essay. Present a well-argued, evidence-based investigation of your research question.      |
 | Reflection                               | Up to 400 words   | Reflect on the methods used, challenges faced, and what you learned about the historical process.           |
-| Bibliography                             | Not counted       | List all sources used.                                                                                      |
+| [Bibliography](/glossary/)                             | Not counted       | List all sources used.                                                                                      |
 
 </div>
 

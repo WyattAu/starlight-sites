@@ -89,7 +89,7 @@ Coins, cowrie shells, salt). The money has intrinsic value.
 **Fiat money:** Money that has no intrinsic value but is declared legal tender by the government
 (e.g., modern banknotes and coins). Its value comes from government decree and public acceptance.
 
-**Representative money:** Paper money backed by a commodity (e.g., gold certificates that could be
+**Representative money:** [Paper](/glossary/) money backed by a commodity (e.g., gold certificates that could be
 Exchanged for gold). The US dollar was backed by gold until 1971.
 
 **Electronic money (digital money):** Money stored electronically and transferred through digital

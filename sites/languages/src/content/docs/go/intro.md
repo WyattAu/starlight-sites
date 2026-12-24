@@ -22,12 +22,12 @@ categories:
 
 Go was designed at Google by Rob Pike, Ken Thompson, and Robert Griesemer, first released in 2009.
 It targets the niche between systems languages (C, C++) and managed languages (Java, Python): fast
-Compilation, native performance, garbage collection, and built-in concurrency primitives.
+Compilation, native performance, [garbage collection](/glossary/), and built-in concurrency primitives.
 
 Core design goals:
 
 1. **Simplicity.** The language spec is ~50 pages. There are no exceptions, no inheritance, no
-   operator overloading, no macros. Features are additive, not combinatorial -- the number of
+   [operator overloading](/glossary/), no macros. Features are additive, not combinatorial -- the number of
    concepts you must hold in your head grows linearly with the language, not exponentially.
 
 2. **Fast compilation.** Dependency-aware compilation, minimal syntax, and no header files mean
@@ -36,7 +36,7 @@ Core design goals:
 3. **Concurrency as a first-class citizen.** Goroutines are multiplexed onto OS threads by the
    runtime scheduler. Channels provide safe communication between goroutines without locks.
 
-4. **Static typing with inference.** Types are checked at compile time, but the compiler infers
+4. **[Static typing](/glossary/) with inference.** Types are checked at compile time, but the compiler infers
    types where unambiguous. This catches bugs early without the verbosity of explicit annotations
    everywhere.
 
@@ -60,7 +60,7 @@ Garbage collector, and all dependencies. No external shared libraries are requir
 
 ## Installation
 
-Download from [go.dev/dl](https://go.dev/dl/) or use a package manager:
+Download from [go.dev/dl](https://go.dev/dl/) or use a [package manager](/glossary/):
 
 ```bash
 ## Linux (snap)

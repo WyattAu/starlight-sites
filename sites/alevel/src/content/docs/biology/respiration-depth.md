@@ -1258,7 +1258,7 @@ extended elevated breathing after the sprint to repay the lactacid debt.
 | Adaptation                                                                        | Effect                                                     |
 | --------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | Increased muscle glycogen stores                                                  | More substrate for glycolysis                              |
-| Increased creatine phosphate stores                                               | More rapid ATP regeneration at the start of exercise       |
+| Increased creatine phosphate stores                                               | More rapid ATP [regeneration](/glossary/) at the start of exercise       |
 | Increased glycolytic enzyme activity (phosphofructokinase, lactate dehydrogenase) | Faster glycolysis; more rapid lactate production           |
 | Increased lactate tolerance                                                       | Muscles can function at lower pH for longer before fatigue |
 | Increased fast-twitch muscle fibre size                                           | Greater force production per contraction                   |
@@ -2291,7 +2291,7 @@ $$
 
 | Feature                  | Value                                                                                                        |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| Energy released per mole | ~30.5 kJ/mol under standard conditions; may be higher in the cell                                            |
+| Energy released per mole | ~30.5 kJ/mol under [standard conditions](/glossary/); may be higher in the cell                                            |
 | Bond broken              | Phosphoanhydride bond between $\gamma$- and $\beta$-phosphates                                               |
 | Reversible               | ADP can be rephosphorylated to ATP (during photosynthesis, respiration, and substrate-level phosphorylation) |
 

@@ -24,7 +24,7 @@ categories:
 ### `if` / `elif` / `else`
 
 Python's conditional statements are the most basic form of control flow. Unlike many languages,
-Python uses **indentation** rather than braces or keywords to delimit blocks.
+Python uses **[indentation](/glossary/)** rather than braces or keywords to delimit blocks.
 
 ```python
 def classify_temperature(temp_celsius: float) -> str:
@@ -40,7 +40,7 @@ def classify_temperature(temp_celsius: float) -> str:
         return "hot"
 ```
 
-The condition expression can be any Python object. Python evaluates its truthiness using the
+The condition expression can be any Python [object](/glossary/). Python evaluates its truthiness using the
 `__bool__()` protocol described in the previous chapter. There is no requirement that the condition
 be a boolean -- this is consistent with Python's broader philosophy of duck typing.
 
@@ -62,10 +62,10 @@ This is one of Python's most controversial design decisions and the source of th
 Criticism from programmers coming from brace-delimited languages. The rationale is both
 Philosophical and practical:
 
-1. **Eliminates a class of bugs.** In C-style languages, mismatched braces are a persistent source
+1. **Eliminates a [class](/glossary/) of bugs.** In C-style languages, mismatched braces are a persistent source
    of errors. The compiler cannot detect whether the indentation reflects the programmer's intent
    because the braces define the actual structure. Python makes the indentation the structure --
-   what you see is what the interpreter sees.
+   what you see is what the [interpreter](/glossary/) sees.
 
 2. **Enforces a single canonical style.** Every Python program has consistent block structure. There
    is no debate over K&R versus Allman versus GNU indentation style because there is no choice. This
@@ -81,7 +81,7 @@ Philosophical and practical:
 
 The trade-off is sensitivity to whitespace. Mixing tabs and spaces, or inconsistent indentation,
 Causes `IndentationError`. Python 3 disallows mixing tabs and spaces entirely within the same file.
-PEP 8 mandates 4 spaces per indentation level.
+[PEP 8](/glossary/) mandates 4 spaces per indentation level.
 
 :::caution
 And spaces. Configure your editor to insert 4 spaces on Tab. Most linters and formatters (`ruff`
@@ -125,7 +125,7 @@ def sign(x: float) -> str:
 
 ## Structural Pattern Matching (`match` / `case`)
 
-Python 3.10 introduced structural pattern matching via PEP 634. This is not a C-style `switch`
+Python 3.10 introduced structural [pattern matching](/glossary/) via PEP 634. This is not a C-style `switch`
 Statement -- it is a fundamentally more powerful construct that performs **destructuring** of data
 Structures.
 
@@ -138,7 +138,7 @@ Sub-components.
 
 The design was driven by several considerations:
 
-1. **Python already has dictionary dispatch.** The use case for simple value-based switching is
+1. **Python already has [dictionary](/glossary/) dispatch.** The use case for simple value-based switching is
    already well-served by dictionary dispatch: `{"a": func_a, "b": func_b}[key]()`. Adding a C-style
    switch would be redundant.
 
@@ -220,7 +220,7 @@ def area(shape: Circle | Rectangle | Triangle) -> float:
             return 0.5 * b * h
 ```
 
-This destructuring works because the pattern matches the keyword arguments of the class constructor.
+This destructuring works because the pattern matches the [keyword arguments](/glossary/) of the class constructor.
 For plain classes (not dataclasses), you need to implement `__match_args__` or use positional
 Patterns:
 
@@ -279,7 +279,7 @@ the `match` block is skipped entirely -- it does not raise an error. This differ
 ### `for` Loops and the Iterator Protocol
 
 Python's `for` loop is fundamentally different from C's `for (init; condition; increment)` loop. It
-Operates on **iterables** -- objects that implement the iterator protocol.
+Operates on **iterables** -- objects that implement the [iterator protocol](/glossary/).
 
 ```python
 # The 'for' loop is syntactic sugar for this:
@@ -297,7 +297,7 @@ while True:
 ```
 
 This design means that Python's `for` loop can iterate over anything that produces values
-Sequentially -- lists, strings, files, database cursors, generator functions, infinite sequences.
+Sequentially -- lists, strings, files, database cursors, [generator](/glossary/) functions, infinite sequences.
 The iterator protocol is the universal interface for sequential access in Python.
 
 An object is iterable if it implements `__iter__()` (returning an iterator) or `__getitem__()` (for
@@ -381,7 +381,7 @@ print(list(zip_longest(names, scores, fillvalue="N/A")))
 
 ### `itertools`
 
-The `itertools` module provides a collection of fast, memory-efficient tools for working with
+The `itertools` [module](/glossary/) provides a collection of fast, memory-efficient tools for working with
 Iterators. These are building blocks for functional-style programming.
 
 ```python
@@ -516,7 +516,7 @@ flowchart TD
 
 ### List Comprehensions
 
-List comprehensions provide a concise syntax for creating lists from iterables. They are more
+[List](/glossary/) comprehensions provide a concise syntax for creating lists from iterables. They are more
 Readable and often faster than equivalent `for` loops with `append`.
 
 ```python
@@ -605,14 +605,14 @@ print(list(result))  # [1, 5, 9, 13, ...]
 :::
 
 :::tip
-`sum(x**2 for x in range(100))` is valid. The generator expression syntax
+`sum(x**2 for x in range(100))` is valid. The [generator expression](/glossary/) syntax
 `(x**2 for x in range(100))` is required in all other contexts.
 
 ### Comprehension Scope
 
 Comprehensions have their own local scope in Python 3. Variables assigned inside a comprehension do
 not leak into the enclosing scope (this was a change from Python 2, where list comprehensions leaked
-the loop variable).
+the loop [variable](/glossary/)).
 
 ```python
 # Python 3: comprehension has its own scope
@@ -665,8 +665,8 @@ Guiding principle: use it when it eliminates a clear redundancy, not just to sav
 
 ### `try` / `except` / `else` / `finally`
 
-Python's exception handling mechanism is the primary error-handling idiom. Unlike return codes or
-Error objects, exceptions decouple error detection from error handling -- the function that detects
+Python's [exception](/glossary/) handling mechanism is the primary error-handling idiom. Unlike return codes or
+Error objects, exceptions decouple error detection from error handling -- the [function](/glossary/) that detects
 the error does not need to know how to handle it.
 
 ```python
@@ -890,8 +890,8 @@ with lock:
 # lock.release() is called automatically here
 ```
 
-The `with` statement calls `__enter__()` on the context manager when entering the block and
-`__exit__(exc_type, exc_val, exc_tb)` when leaving. The `__exit__` method receives the exception
+The `with` statement calls `__enter__()` on the [context manager](/glossary/) when entering the block and
+`__exit__(exc_type, exc_val, exc_tb)` when leaving. The `__exit__` [method](/glossary/) receives the exception
 Information if an exception was raised, allowing it to suppress the exception by returning `True`.
 
 ```python
@@ -919,7 +919,7 @@ The `contextlib` module provides utilities for creating and composing context ma
 
 #### `contextmanager` Decorator
 
-The `@contextmanager` decorator turns a generator function into a context manager. The code before
+The `@contextmanager` [decorator](/glossary/) turns a generator function into a context manager. The code before
 `yield` runs on entry, the code after `yield` runs on exit.
 
 ```python

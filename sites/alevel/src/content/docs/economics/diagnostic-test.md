@@ -30,7 +30,7 @@ specific concept, requires 2–5 steps, and includes a revision redirect to the 
 ### Topic 1: The Economic Problem
 
 **Q1.** A student can spend 5 hours revising for Economics and Maths. Her expected marks are
-$E_E = 30\sqrt{h_E}$ and $E_M = 20\sqrt{h_M}$ where $h_E + h_M = 5$. What is the opportunity cost of
+$E_E = 30\sqrt{h_E}$ and $E_M = 20\sqrt{h_M}$ where $h_E + h_M = 5$. What is the [opportunity cost](/glossary/) of
 Spending the third hour on Economics (increasing $h_E$ from 2 to 3)?
 
 <details>
@@ -73,7 +73,7 @@ Price consumers pay and producers receive, and (c) the tax incidence on consumer
 <i>Revision: [Demand, Supply, and Equilibrium](/economics/microeconomics/demand-supply-and-equilibrium/)</i>
 </details>
 
-**Q5.** If the price elasticity of demand for bus travel is –0.4 and the bus company raises fares by
+**Q5.** If the price [elasticity](/glossary/) of demand for bus travel is –0.4 and the bus company raises fares by
 10%, what happens to (a) the quantity demanded, and (b) total revenue? Explain the implication for
 the bus company's pricing strategy.
 
@@ -309,7 +309,7 @@ inflation rate.
 </details>
 
 **Q24.** Distinguish between cyclical, structural, and frictional unemployment. Explain why the
-Existence of frictional unemployment does not imply market failure.
+Existence of frictional unemployment does not imply [market failure](/glossary/).
 
 <details>
 <summary>Answer</summary>
@@ -517,7 +517,7 @@ however: (1) **Demand also surged**, fiscal stimulus, pent-up demand, savings gl
 <i>Revision: [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) and [Aggregate Demand and Aggregate Supply](/economics/macro/aggregate-demand-and-supply/)</i>
 </details>
 
-**Q42.** Compare the effectiveness of fiscal policy and monetary policy in (a) a deep recession with
+**Q42.** Compare the effectiveness of [fiscal policy](/glossary/) and [monetary policy](/glossary/) in (a) a deep recession with
 The ZLB binding, and (b) an overheating economy with rising inflation.
 
 <details>
@@ -555,7 +555,7 @@ Implications for macroeconomic policy?
 </details>
 
 **Q45.** "The UK's decision to leave the EU has reduced its long-run economic growth rate." Evaluate
-Using the concepts of comparative advantage, trade creation/diversion, and supply-side policy.
+Using the concepts of comparative advantage, trade creation/diversion, and [supply-side policy](/glossary/).
 
 <details>
 <summary>Answer</summary>

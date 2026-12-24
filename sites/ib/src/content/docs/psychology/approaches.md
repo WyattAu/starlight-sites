@@ -5,7 +5,7 @@ description: "Overview of the six major approaches in IB Psychology: biological,
 
 ## Overview
 
-IB Psychology examines behaviour through six major approaches, each offering a distinct perspective on how and why humans think, feel, and act. Understanding these approaches is essential for the exam, where you must compare and evaluate them.
+IB [Psychology](/glossary/) examines behaviour through six major approaches, each offering a distinct perspective on how and why humans think, feel, and act. Understanding these approaches is essential for the exam, where you must compare and evaluate them.
 
 ## The Six Approaches
 

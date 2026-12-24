@@ -428,7 +428,7 @@ This gives $-4 \lt x^2 - 3x \lt 4$ I.e., two separate inequalities:
 
 $x^2 - 3x - 4 \lt 0 \implies (x-4)(x+1) \lt 0 \implies -1 \lt x \lt 4$.
 
-$x^2 - 3x + 4 \gt 0$: discriminant $\Delta = 9 - 16 = -7 \lt 0$ And the coefficient of $x^2$ is
+$x^2 - 3x + 4 \gt 0$: [discriminant](/glossary/) $\Delta = 9 - 16 = -7 \lt 0$ And the coefficient of $x^2$ is
 Positive, so this is always true.
 
 Solution: $-1 \lt x \lt 4$.

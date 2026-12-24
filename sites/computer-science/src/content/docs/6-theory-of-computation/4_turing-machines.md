@@ -19,11 +19,11 @@ description: "Turing Machines: comprehensive educational content notes with prec
 
 ## Intuition
 
-A Turing machine is the **simplest model of general-purpose computation**, it has a finite control (states and rules), an infinite tape (unbounded memory), and a read/write head. Despite its simplicity, it can compute anything that any reasonable computational device can compute (Church-Turing thesis). The power comes from the infinite tape, it can read and write anywhere, going back and forth as needed.
+A [Turing machine](/glossary/) is the **simplest model of general-purpose computation**, it has a finite control (states and rules), an infinite tape (unbounded memory), and a read/write head. Despite its simplicity, it can compute anything that any reasonable computational device can compute (Church-Turing thesis). The power comes from the infinite tape, it can read and write anywhere, going back and forth as needed.
 
 **Why TMs are universal:** A universal TM can simulate any other TM given its description as input. This is the theoretical basis for stored-program computers: the hardware (universal TM) is fixed; the software (encoded TM description) varies. Any programming language that can simulate a universal TM is Turing-complete.
 
-**Decidable vs recognisable intuition:** A decider halts on every input, it always says yes or no. A recogniser may loop forever on inputs it should reject. The halting problem is recognisable but not decidable: we can simulate a TM and accept if it accepts, but we can't detect if it will loop forever.
+**Decidable vs recognisable intuition:** A decider halts on every input, it always says yes or no. A recogniser may loop forever on inputs it should reject. The [halting problem](/glossary/) is recognisable but not decidable: we can simulate a TM and accept if it accepts, but we can't detect if it will loop forever.
 
 ### 4.1 Definition
 
@@ -68,10 +68,10 @@ $\delta : Q \times \Gamma \to \mathcal{P}(Q \times \Gamma \times {L, R})$. The T
 
 **Theorem 4.2.** Every nondeterministic TM has an equivalent deterministic TM.
 
-_Proof._ Simulate the NTM using breadth-first search on the computation tree. Each level of the tree
+_Proof._ Simulate the NTM using breadth-first search on the computation [tree](/glossary/). Each level of the tree
 has at most $b$ branches (where $b$ is the maximum number of choices). After $n$ steps, the tree has
 at most $b^n$ nodes. The simulation visits nodes in order, using a 3-tape DTM: tape 1 stores the
-Input, tape 2 simulates the current branch, tape 3 tracks the address of the current node in the
+Input, tape 2 simulates the current branch, tape 3 tracks the address of the current [node](/glossary/) in the
 Tree. The simulation runs in $O(b^n)$ times the NTM's time, which is exponential overhead.
 $\blacksquare$
 
@@ -106,14 +106,14 @@ to Turing Machines.
 1. **Robustness.** Every "reasonable" model of computation proposed since the 1930s has been shown
    to compute exactly the Turing-computable functions.
 2. **Invariance.** Adding resources (more tapes, nondeterminism, random access) does not increase
-   the class of computable functions.
+   the [class](/glossary/) of computable functions.
 3. **Empirical adequacy.** No physically realisable process has been shown to compute a
    non-Turing-computable function.
 4. **Universality.** The existence of universal Turing machines (Section 4.5) shows that a single
    fixed machine can simulate any other, reinforcing the notion of a canonical model.
 
-**Limitations.** The Church-Turing thesis concerns computability _in principle_ (unlimited time and
-Space). It does not address _feasibility_, which is the domain of complexity theory (Section 6).
+**Limitations.** The Church-Turing thesis concerns [computability](/glossary/) _in principle_ (unlimited time and
+Space). It does not address _feasibility_, which is the domain of [complexity](/glossary/) theory (Section 6).
 Quantum computers do not compute non-Turing-computable functions; they may offer speedups for
 Specific problems but remain within the Turing-computable class.
 
@@ -194,7 +194,7 @@ Design a TM that decides $L = {w\#w^R : w \in {0,1}^*}$.
 **Idea:** Repeatedly check the first and last non-$\#$ symbols, then cross them off. When only $\#$
 remains, accept.
 
-**Algorithm:**
+**[Algorithm](/glossary/):**
 
 1. Scan right to find the rightmost non-$\sqcup$ Non-$\mathrm{x}$ symbol (call it $a$). If we cross
    $\#$ on the way, note its position.

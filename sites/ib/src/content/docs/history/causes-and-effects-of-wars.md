@@ -20,7 +20,7 @@ description: "This document covers the IB History topic on the Causes and Effect
 
 ## Causes and Effects of Wars
 
-This document covers the IB History topic on the Causes and Effects of (20th Century) Wars for
+This document covers the IB [History](/glossary/) topic on the Causes and Effects of (20th Century) Wars for
 paper 2. It examines the two World Wars in depth, comparing their origins, courses, and
 consequences, and explores the major historiographical debates. The focus is on developing the
 analytical skills needed for high-scoring essay responses.

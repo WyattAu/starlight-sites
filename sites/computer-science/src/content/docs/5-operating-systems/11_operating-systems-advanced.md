@@ -77,7 +77,7 @@ How many "Hello" lines are printed?
 Each `fork()` doubles the number of processes. After 3 forks: $2^3 = 8$ processes. Each prints
 "Hello", so **8 lines** are printed.
 
-Process tree (P = parent, C = child):
+Process [tree](/glossary/) (P = parent, C = child):
 
 ```
 P0
@@ -272,7 +272,7 @@ spaces.
 
 | Field      | Bits (32-bit) | Purpose                   |
 | ---------- | ------------- | ------------------------- |
-| Outer (p1) | 10 bits       | Index into page directory |
+| Outer (p1) | 10 bits       | [Index](/glossary/) into page directory |
 | Inner (p2) | 10 bits       | Index into page table     |
 | Offset     | 12 bits       | Offset within page        |
 
@@ -381,10 +381,10 @@ kernel transition). In the contended case, they have similar overhead to kernel 
 **RCU** is a synchronisation mechanism optimised for read-mostly data structures. Readers access
 data without any locking; writers create copies and update pointers atomically.
 
-**RCU protocol:**
+**RCU [protocol](/glossary/):**
 
 1. **Reader:** dereference the pointer. No memory barriers or locks needed (on most architectures).
-2. **Writer:** Allocate a new copy of the data structure, modify the copy, atomically update the
+2. **Writer:** Allocate a new copy of the [data structure](/glossary/), modify the copy, atomically update the
    pointer to point to the new copy.
 3. **Reclamation:** After a grace period (all pre-existing readers have finished), free the old
    copy.
@@ -471,7 +471,7 @@ if (ptr == NULL) {           // First check (no lock)
 return ptr;
 ```
 
-This is broken on ARM/POWER because: (1) the compiler may reorder the write to `ptr` before
+This is broken on ARM/POWER because: (1) the [compiler](/glossary/) may reorder the write to `ptr` before
 `init(ptr)`And (2) the processor may reorder the store to `ptr` before stores inside `init(ptr)`. A
 reader on another CPU could see `ptr != NULL` but find the object not fully initialised.
 
@@ -513,18 +513,18 @@ to the main file system structures.
 | --------- | ------------------------------------------------- | ----------- | ------------------------------------------- |
 | Writeback | Metadata only                                     | Best        | Metadata consistent, data may be lost       |
 | Ordered   | Metadata + data written before metadata committed | Good        | Data written before metadata, no stale data |
-| Data      | Metadata + data                                   | Worst       | Full consistency guarantee                  |
+| Data      | Metadata + data                                   | Worst       | Full [consistency](/glossary/) guarantee                  |
 
 </div>
 
-**Journal structure.** A circular buffer on disk divided into blocks. Each transaction records:
+**Journal structure.** A circular buffer on disk divided into blocks. Each [transaction](/glossary/) records:
 
 1. **Transaction ID** (monotonically increasing).
 2. **Block descriptors:** (block number, old data, new data) or (block number, new data) for new
    blocks.
 3. **Commit block:** Marks the transaction as complete.
 
-**Recovery algorithm:**
+**Recovery [algorithm](/glossary/):**
 
 1. Find the last committed transaction in the journal.
 2. Replay all committed but not-yet-applied transactions.
@@ -560,7 +560,7 @@ $$
 Where $u(s)$ is the utilisation of segment $s$.
 
 **Theorem 4.2 (Rosenblum and Ousterhout).** With optimal segment cleaning, LFS write throughput
-approaches the raw disk bandwidth for high utilisation, and requires 1.5--2x the write bandwidth for
+approaches the raw disk [bandwidth](/glossary/) for high utilisation, and requires 1.5--2x the write bandwidth for
 90% utilisation.
 
 ### 4.3 Copy-on-Write File Systems
@@ -587,7 +587,7 @@ approaches the raw disk bandwidth for high utilisation, and requires 1.5--2x the
 ### 5.1 I/O Scheduling Algorithms
 
 The OS must decide the order in which to service I/O requests to minimise total seek time and
-rotational latency.
+rotational [latency](/glossary/).
 
 **SCAN (Elevator) variants:**
 
@@ -608,7 +608,7 @@ total head movement but may cause starvation. SCAN/C-SCAN guarantee bounded wait
 <details>
 <summary>Worked Example: Disk Scheduling Comparison</summary>
 
-Disk with 200 cylinders (0--199). Request queue: 98, 183, 37, 122, 14, 124, 65, 67. Head at 53,
+Disk with 200 cylinders (0--199). Request [queue](/glossary/): 98, 183, 37, 122, 14, 124, 65, 67. Head at 53,
 moving toward 0.
 
 **FCFS:** 53 -> 98 -> 183 -> 37 -> 122 -> 14 -> 124 -> 65 -> 67. Total =
@@ -696,7 +696,7 @@ vendor support).
 
 | Property          | Virtual Machines            | Containers               |
 | ----------------- | --------------------------- | ------------------------ |
-| Isolation         | Hardware-level              | OS-level (shared kernel) |
+| [Isolation](/glossary/)         | Hardware-level              | OS-level (shared kernel) |
 | Startup time      | Minutes                     | Seconds/milliseconds     |
 | Resource overhead | GBs (full OS)               | MBs (shared kernel)      |
 | Density           | 10s per host                | 100s--1000s per host     |
@@ -732,7 +732,7 @@ make.
 **Namespaces.** Linux namespaces provide isolation for:
 
 - **PID:** Separate process ID space.
-- **Network:** Separate network interfaces, routing tables, firewall rules.
+- **Network:** Separate network interfaces, routing tables, [firewall](/glossary/) rules.
 - **Mount:** Separate file system mount points.
 - **UTS:** Separate hostname.
 - **IPC:** Separate System V IPC and POSIX message queues.
@@ -913,7 +913,7 @@ The **Completely Fair Scheduler (CFS)** is the default process scheduler in Linu
 
 **Key ideas:**
 
-1. Each task maintains a **virtual runtime** (`vruntime`), which is the actual runtime scaled by the
+1. Each task maintains a **virtual [runtime](/glossary/)** (`vruntime`), which is the actual runtime scaled by the
    task's priority (niceness).
 2. CFS always picks the task with the smallest `vruntime`.
 3. The `vruntime` increment per tick is:
@@ -923,8 +923,8 @@ The **Completely Fair Scheduler (CFS)** is the default process scheduler in Linu
 **Target latency.** CFS aims to give each task a fair share of CPU time within a "sched period"
 (target latency, 6 ms). If there are $n$ tasks, each gets $6/n$ ms per period.
 
-**Red-black tree.** CFS stores all runnable tasks in a red-black tree keyed by `vruntime`. The
-leftmost node (minimum `vruntime`) is selected next. Insertion and extraction take $O(\log n)$.
+**[Red-black tree](/glossary/).** CFS stores all runnable tasks in a red-black tree keyed by `vruntime`. The
+leftmost [node](/glossary/) (minimum `vruntime`) is selected next. Insertion and extraction take $O(\log n)$.
 
 **Theorem 11.1.** CFS provides proportional fairness: the ratio of CPU time received by any two
 tasks approaches the ratio of their weights as time goes to infinity.
@@ -1111,7 +1111,7 @@ physical block, length). This reduces metadata overhead for large contiguous fil
 | Block group descriptors | After superblock  | Pointers to block bitmaps, inode bitmaps, inode tables |
 | Block bitmap            | Per block group   | Which blocks are free/used                             |
 | Inode bitmap            | Per block group   | Which inodes are free/used                             |
-| Inode table             | Per block group   | Array of inodes                                        |
+| Inode table             | Per block group   | [Array](/glossary/) of inodes                                        |
 | Data blocks             | Remaining         | File data                                              |
 
 </div>
@@ -1149,7 +1149,7 @@ number of blocks.
 ### 16.1 Resource-Allocation Graph
 
 A **resource-allocation graph** is a directed bipartite graph with vertices for processes (circles)
-and resources (squares). An edge $P \to R$ means process $P$ has requested resource $R$. An edge
+and resources (squares). An [edge](/glossary/) $P \to R$ means process $P$ has requested resource $R$. An edge
 $R \to P$ means resource $R$ is held by process $P$.
 
 **Theorem 16.1.** A deadlock exists in a resource-allocation graph if and only if the graph contains
@@ -1302,7 +1302,7 @@ Safe sequence: P1, P3, P4, P0, P2. Request granted.
 :::caution
 process in advance. In practice, processes often do not know (or cannot express) their maximum
 needs. This limits the practical applicability of the Banker's algorithm. Additionally, the
-algorithm has $O(m \times n^2)$ time complexity per resource request (where $m$ is the number of
+algorithm has $O(m \times n^2)$ time [complexity](/glossary/) per resource request (where $m$ is the number of
 resource types and $n$ is the number of processes), which may be prohibitive for large systems.
 
 ## 17. Problem Set
@@ -1341,7 +1341,7 @@ difficult to implement. Describe a solution.
 **Problem 8.** Implement a bounded buffer (size $N$) using futexes instead of POSIX mutexes and
 condition variables. Show the acquire and release code.
 
-**Problem 9.** Explain how RCU can be used to implement a lock-free linked list traversal while
+**Problem 9.** Explain how RCU can be used to implement a lock-free [linked list](/glossary/) traversal while
 another thread is modifying the list. What happens if a reader is preempted while traversing?
 
 **Problem 10.** The following code is intended to implement a spinlock on a weakly-ordered

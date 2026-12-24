@@ -626,7 +626,7 @@ if (a instanceof Dog d) {
 
 ### Pattern Matching with `switch` (JDK 21)
 
-Java 21 finalized pattern matching for switch, allowing you to match on types directly:
+Java 21 finalized [pattern matching](/glossary/) for switch, allowing you to match on types directly:
 
 ```java
 public String describe(Object obj) {
@@ -753,7 +753,7 @@ if (r instanceof Rectangle(
 ```
 
 :::note
-Record components. You can use `var` for type inference or specify the exact type. The number of
+Record components. You can use `var` for [type inference](/glossary/) or specify the exact type. The number of
 Pattern components must match the number of record components.
 :::
 

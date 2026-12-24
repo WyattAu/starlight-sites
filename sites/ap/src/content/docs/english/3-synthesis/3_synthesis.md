@@ -22,13 +22,13 @@ categories:
 
 ## What Is the Synthesis Essay?
 
-The synthesis essay requires you to **combine information from multiple provided sources** to
-construct a coherent, well-supported argument on a given topic. You are given 6-7 sources (text,
+The [synthesis](/glossary/) essay requires you to **combine information from multiple provided sources** to
+construct a coherent, well-supported [argument](/glossary/) on a given topic. You are given 6-7 sources (text,
 visual, data-based) and 15 minutes to read and analyse them, followed by 40 minutes to write the
 essay.
 
 The synthesis essay is not a summary of the sources. It is an argument that **synthesises**
-(combines and integrates) evidence from the sources into your own position.
+(combines and integrates) [evidence](/glossary/) from the sources into your own position.
 
 ## Reading and Analysing Sources
 
@@ -92,7 +92,7 @@ the reader evaluate the evidence.
 
 ### Embedding Evidence
 
-Avoid "dropped quotes" -- quotations inserted without context or analysis. Every quotation or
+Avoid "dropped quotes" -- quotations inserted without context or [analysis](/glossary/). Every quotation or
 paraphrase should be embedded in your own sentence structure.
 
 **Weak integration**: "Social media harms students. 'Students who use social media for more than
@@ -187,7 +187,7 @@ Use for:
 
 Use for:
 
-- Analysing rhetorical strategies and visual rhetoric
+- Analysing rhetorical strategies and visual [rhetoric](/glossary/)
 - Examining how issues are framed or represented in popular culture
 - Adding a different type of evidence to support your argument
 
@@ -214,7 +214,7 @@ of each body paragraph because it demonstrates your thinking.
 
 Synthesis is about **weaving multiple sources into a coherent argument**, not just summarising them side by side. The key skill is evaluating which sources support, complicate, or contradict your thesis, then selecting the strongest combination.
 
-**Source evaluation:** Not all sources are equal. A peer-reviewed study carries more weight than an anonymous blog post. Consider the author's credentials, the date of publication, the methodology, and potential bias. On the AP exam, sources are provided, but you still need to evaluate their relevance and strength.
+**Source evaluation:** Not all sources are equal. A peer-reviewed study carries more weight than an anonymous blog post. Consider the author's credentials, the date of publication, the methodology, and potential bias. On the [AP exam](/glossary/), sources are provided, but you still need to evaluate their relevance and strength.
 
 **Integration techniques:** You can quote directly (for precise language), paraphrase (for clarity), or summarise (for breadth). The best synthesis essays use all three, and always explain *why* each source matters, never drop a quote without context.
 

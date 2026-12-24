@@ -90,7 +90,7 @@ The standard provides convenient duration typedefs [N4950 §29.5.3.1]:
 
 </div>
 
-Duration arithmetic is type-safe and uses `std::common_type` to determine the result type:
+Duration arithmetic is type-safe and uses `std::common_type` to determine the [result type](/glossary/):
 
 ```cpp
 #include <chrono>
@@ -187,7 +187,7 @@ void timer_class_demo() {
 ```
 
 :::tip
-Correctly even when the scope is exited via an exception. This pattern is used in many C++
+Correctly even when the [scope](/glossary/) is exited via an [exception](/glossary/). This pattern is used in many C++
 Benchmarking and logging frameworks.
 :::
 
@@ -297,7 +297,7 @@ void format_time_demo() {
 ```
 
 :::note
-`/usr/share/zoneinfo/` on Linux). On systems without a system timezone database, the C++ runtime may
+`/usr/share/zoneinfo/` on Linux). On systems without a system timezone database, the C++ [runtime](/glossary/) may
 Provide a minimal built-in database. Call `std::chrono::reload_tzdb()` to reload the database after
 A system update.
 :::
@@ -540,7 +540,7 @@ Clamped to the last valid day of the resulting month. This behavior is defined i
 
 ### C++20 Time-of-Day: `hh_mm_ss`
 
-The `hh_mm_ss` class [N4950 §29.8.3] represents a time of day extracted from a duration:
+The `hh_mm_ss` [class](/glossary/) [N4950 §29.8.3] represents a time of day extracted from a duration:
 
 ```cpp
 #include <chrono>
@@ -601,13 +601,13 @@ Busy-waiting with `std::chrono::steady_clock` or OS-specific spin loops.
    For a duration of `-1500ms`, `duration_cast<seconds>(-1500ms)` yields `-1s`. Not `-2s`. Use
    `floor<seconds>(-1500ms)` for `-2s`.
 
-3. **Integer overflow in duration arithmetic:** Durations use the `Rep` type for storage. If `Rep`
+3. **[Integer](/glossary/) overflow in duration arithmetic:** Durations use the `Rep` type for storage. If `Rep`
    is `int32_t` and you compute `1000000s * 1000`. The result overflows. Use `int64_t` durations (the
    default for standard typedefs) or check bounds.
 
 4. **Timezone database not available:** On some minimal Linux containers or embedded systems, the
    IANA timezone database may not be installed. `locate_zone()` will throw `std::runtime_error`.
-   Always wrap timezone operations in try-catch.
+   Always wrap timezone operations in [try-catch](/glossary/).
 
 5. **`high_resolution_clock` may be `system_clock`:** The standard allows `high_resolution_clock` to
    alias either `system_clock` or `steady_clock`. If it aliases `system_clock`. It is not monotonic
@@ -631,7 +631,7 @@ Busy-waiting with `std::chrono::steady_clock` or OS-specific spin loops.
 
 ## Intuition
 
-**The chrono library is like a universal clock:** Instead of using raw integers for time (is it seconds? milliseconds? nanoseconds?), chrono uses types that encode the unit in the type system. It's like the difference between saying "wait 5" (5 what?) and "wait 5 seconds" (unambiguous). A `std::chrono::seconds` is always seconds, a `std::chrono::milliseconds` is always milliseconds, and the compiler prevents you from mixing them without explicit conversion.
+**The chrono library is like a universal clock:** Instead of using raw integers for time (is it seconds? milliseconds? nanoseconds?), chrono uses types that encode the unit in the type system. It's like the difference between saying "wait 5" (5 what?) and "wait 5 seconds" (unambiguous). A `std::chrono::seconds` is always seconds, a `std::chrono::milliseconds` is always milliseconds, and the [compiler](/glossary/) prevents you from mixing them without explicit conversion.
 
 **Why it matters:** The chrono library eliminates time unit bugs, one of the most common sources of subtle errors. Instead of `sleep(1000)` (is that 1 second or 1 millisecond?), you write `std::this_thread::sleep_for(std::chrono::seconds(1))`. The type system catches unit mismatches at compile time, and the library provides high-resolution clocks, time points, and durations for precise timing.
 

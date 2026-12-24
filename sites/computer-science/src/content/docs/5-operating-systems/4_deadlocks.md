@@ -55,7 +55,7 @@ Eliminate one of the four Coffman conditions:
 
 ### 4.3 Deadlock Avoidance: Banker's Algorithm
 
-The **Banker's algorithm** avoids deadlock by checking whether granting a request leads to a safe
+The **Banker's [algorithm](/glossary/)** avoids deadlock by checking whether granting a request leads to a safe
 State.
 
 **Definitions:**

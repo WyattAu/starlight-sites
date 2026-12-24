@@ -19,11 +19,11 @@ categories:
 }
 </script>
 
-The distinction between **Compiler Caching** (Module 2.4) and **Binary Package Caching** is
+The distinction between **[Compiler](/glossary/) Caching** (Module 2.4) and **Binary Package Caching** is
 Critical.
 
-- **Compiler Caching (ccache/sccache):** Accelerates the compilation of _your_ source code by
-  hashing translation units. It operates at the object file (`.o`) level.
+- **Compiler Caching (ccache/sccache):** Accelerates the [compilation](/glossary/) of _your_ source code by
+  hashing translation units. It operates at the [object](/glossary/) file (`.o`) level.
 - **Binary Package Caching (vcpkg/Conan):** Accelerates the acquisition of _dependencies_ by storing
   pre-compiled libraries. It operates at the package level (`.lib`, `.dll`Headers).
 
@@ -63,7 +63,7 @@ Directly into the project.
 ### Configuration (`VCPKG_BINARY_SOURCES`)
 
 Vcpkg does not use a config file for caching; it relies on the `VCPKG_BINARY_SOURCES` environment
-Variable. This follows the **Provider Model**.
+[Variable](/glossary/). This follows the **Provider Model**.
 
 #### Scenario A: Local Filesystem Cache (Developer Machine)
 
@@ -128,7 +128,7 @@ conan user -p <API_KEY> -r internal-repo <USERNAME>
 
 ### The Upload Strategy
 
-Unlike vcpkg (which auto-caches on build), Conan requires explicit upload steps. This prevents
+Unlike vcpkg (which [auto](/glossary/)-caches on build), Conan requires explicit upload steps. This prevents
 Broken or temporary builds from polluting the shared registry.
 
 **CI Pipeline Step:**
@@ -203,10 +203,10 @@ The hash is computed from:
 
 1. **The compiler executable** itself (hash of the binary, ensuring compiler upgrades invalidate the
    cache).
-2. **Source file content** (the `.cpp` file).
+2. **[Source file](/glossary/) content** (the `.cpp` file).
 3. **Compiler flags** (e.g., `-std=c++23 -O2 -DNDEBUG`).
 4. **Include file contents** (all `#include`D headers, recursively).
-5. **Preprocessor defines** (both from flags and `#define` directives in included headers).
+5. **[Preprocessor](/glossary/) defines** (both from flags and `#define` directives in included headers).
 6. **Command-line arguments** (output file name, etc.).
 
 If any of these inputs change, the cache misses and the compiler runs normally.

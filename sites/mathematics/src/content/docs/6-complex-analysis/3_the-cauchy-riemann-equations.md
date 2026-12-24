@@ -26,7 +26,7 @@ $$
 \frac{\partial u}{\partial x} = \frac{\partial v}{\partial y}, \quad \frac{\partial u}{\partial y} = -\frac{\partial v}{\partial x}
 $$
 
-_Proof._ Compute the limit along the real axis ($h \in \mathbb{R}$, $h \to 0$):
+_Proof._ Compute the [limit](/glossary/) along the real axis ($h \in \mathbb{R}$, $h \to 0$):
 
 $$
 f"(z) = \lim_{h \to 0} \frac{u(x+h, y) - u(x, y)}{h} + i\lim_{h \to 0} \frac{v(x+h, y) - v(x, y)}{h} = \frac{\partial u}{\partial x} + i\frac{\partial v}{\partial x}
@@ -72,7 +72,7 @@ $$
 
 ### 3.4 Harmonic Functions
 
-**Definition.** A real-valued function $\phi(x, y)$ is **harmonic** if $\phi_{xx} + \phi_{yy} = 0$
+**Definition.** A real-valued [function](/glossary/) $\phi(x, y)$ is **harmonic** if $\phi_{xx} + \phi_{yy} = 0$
 (Laplace's equation).
 
 **Proposition 3.3.** If $f = u + iv$ is analytic, then $u$ and $v$ are harmonic.
@@ -84,7 +84,7 @@ $u_{xx} + u_{yy} = v_{yx} - v_{xy} = 0$. Similarly for $v$. $\blacksquare$
 **Definition.** If $u$ and $v$ are harmonic on $U$ and satisfy the Cauchy-Riemann equations, then
 $v$ is the **harmonic conjugate** of $u$.
 
-**Proposition 3.4.** If $U$ is a connected domain and $u$ is harmonic on $U$ Then $u$ has A harmonic
+**Proposition 3.4.** If $U$ is a connected [domain](/glossary/) and $u$ is harmonic on $U$ Then $u$ has A harmonic
 conjugate on $U$ Unique up to an additive constant.
 
 _Proof._ Define $v(x, y) = \int_{(x_0, y_0)}^{(x, y)} (-u_y\, dx + u_x\, dy)$. The integrand is
@@ -117,7 +117,7 @@ However,
 $\oint_{|z|=1} (-u_y\, dx + u_x\, dy) = \oint_{|z|=1} \frac{-y\, dx + x\, dy}{x^2 + y^2}
 = \int_0^{2\pi} 1\, d\theta = 2\pi \neq 0$.
 
-Since $\mathbb{R}^2 \setminus {0}$ is not connected and this integral is non-zero, no Harmonic
+Since $\mathbb{R}^2 \setminus {0}$ is not connected and this [integral](/glossary/) is non-zero, no Harmonic
 conjugate exists on this domain.
 
 </details>
@@ -172,14 +172,14 @@ The Cauchy-Riemann equations are necessary but not sufficient for complex differ
 **Mistake 2: Forgetting the negative sign in the second Cauchy-Riemann equation.**
 The Cauchy-Riemann equations are $u_x = v_y$ and $u_y = -v_x$. The second equation has a negative sign. Forgetting this sign leads to incorrect conclusions about analyticity. Always check both equations carefully.
 
-**Mistake 3: Confusing the formula for the derivative.**
+**Mistake 3: Confusing the formula for the [derivative](/glossary/).**
 When the Cauchy-Riemann equations hold, the derivative is $f'(z) = u_x + iv_x = v_y - iu_y$. Do not use $f'(z) = u_x + iu_y$ or other incorrect combinations. The derivative must be expressible in terms of either $u_x$ and $v_x$ or $v_y$ and $u_y$.
 
 **Mistake 4: Assuming that a function satisfying the Cauchy-Riemann equations at a single point is analytic.**
 Analyticity requires differentiability in a neighborhood, not just at a point. A function can satisfy the Cauchy-Riemann equations at a single point without being analytic there. For example, $f(z) = |z|^2$ satisfies the Cauchy-Riemann equations only at $z = 0$, but it is not analytic anywhere.
 
 **Mistake 5: Forgetting to check that partial derivatives are continuous.**
-The sufficiency condition for the Cauchy-Riemann equations requires that the partial derivatives $u_x, u_y, v_x, v_y$ be continuous in a neighborhood. If the partial derivatives are not continuous, the function may not be differentiable even if the Cauchy-Riemann equations hold. Always verify continuity of partial derivatives.
+The sufficiency condition for the Cauchy-Riemann equations requires that the partial derivatives $u_x, u_y, v_x, v_y$ be continuous in a neighborhood. If the partial derivatives are not continuous, the function may not be differentiable even if the Cauchy-Riemann equations hold. Always verify [continuity](/glossary/) of partial derivatives.
 
 ## Intuition
 
@@ -189,7 +189,7 @@ The Cauchy-Riemann equations are the complex analogue of requiring a function to
 
 - **[Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/)**: Analytic functions satisfy the Cauchy-Riemann equations and are infinitely differentiable.
 - **[Complex Integration](/6-complex-analysis/complex-integration/)**: Cauchy's integral theorem relies on the Cauchy-Riemann equations for its proof.
-- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Analytic functions can be represented as power series, which follows from the Cauchy-Riemann equations.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Analytic functions can be represented as power [series](/glossary/), which follows from the Cauchy-Riemann equations.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)

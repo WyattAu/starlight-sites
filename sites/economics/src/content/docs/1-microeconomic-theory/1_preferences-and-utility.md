@@ -85,7 +85,7 @@ in lexicographic order forces uncountably many disjoint open intervals in $\math
 ### 4. Convexity's Work
 
 Convexity of preferences does not affect representation; it affects what *maximisation* returns.
-On the budget set (a simplex, hence convex), maximising a *quasiconcave* utility (weakly convex
+On the [budget set](/glossary/) (a simplex, hence convex), maximising a *quasiconcave* utility (weakly convex
 preferences) yields a convex set of optima; strict convexity collapses it to a single point:
 
 **Proposition 4.1.** With strictly convex preferences and a convex budget set $B$, the argmax

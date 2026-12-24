@@ -23,16 +23,16 @@ categories:
 
 **SFINAE** (Substitution Failure Is Not An Error) was the primary mechanism for constraining
 Templates from C++98 through C++17. C++20 concepts provide a cleaner, more expressive alternative
-with better error messages, built-in overload ordering via subsumption, and first-class syntax. This
+with better error messages, built-in overload ordering via subsumption, and first-[class](/glossary/) [syntax](/glossary/). This
 Section compares the two approaches and shows how to migrate from SFINAE to concepts.
 
 ## How SFINAE Works
 
 **SFINAE** (Substitution Failure Is Not An Error) is a C++98-era mechanism that allows template
-Argument deduction to discard overloads where substituting the deduced type would produce an invalid
+[Argument](/glossary/) deduction to discard overloads where substituting the deduced type would produce an invalid
 Type or expression [N4950 §13.10.3.6]. The key idea is:
 
-> If a type or expression used in the function type or template parameter declaration is invalid
+> If a type or expression used in the [function](/glossary/) type or template [parameter](/glossary/) declaration is invalid
 > after substitution, the program is not ill-formed --- instead, the overload is removed from the
 > candidate set.
 
@@ -43,7 +43,7 @@ Distinction is critical and is the source of many subtle bugs.
 
 The two primary SFINAE techniques are:
 
-1. **SFINAE via the return type:** using `std::enable_if` in the return type.
+1. **SFINAE via the [return](/glossary/) type:** using `std::enable_if` in the return type.
 2. **SFINAE via a dummy template parameter:** using `std::enable_if` as a default template argument.
 
 A third technique, the **`void_t` idiom** (C++17), uses a detection pattern to check for the
@@ -123,7 +123,7 @@ int main() {
 
 SFINAE has several significant problems that motivated the introduction of concepts:
 
-**1. Poor error messages.** When no overload is viable, the compiler reports the substitution
+**1. Poor error messages.** When no overload is viable, the [compiler](/glossary/) reports the substitution
 Failure in the `enable_if` machinery, not the actual semantic requirement that was violated.
 
 ```
@@ -150,7 +150,7 @@ Constrained [N4950 §13.10.3.2]. This forces the use of tag dispatch or other wo
 
 **4. Constraints are invisible in the function signature.** With `enable_if` in the return type or a
 Defaulted template parameter, the constraint is buried in the type system rather than being a
-First-class part of the interface.
+First-class part of the [interface](/glossary/).
 
 **5. Interaction with `auto` return types is problematic.** SFINAE via the return type does not work
 with `auto` return type deduction, requiring awkward workarounds. You must use the
@@ -191,7 +191,7 @@ With concepts, this problem disappears because subsumption provides a well-defin
 | Overload ordering     | No subsumption; ambiguous when multiple are viable | Partial ordering by subsumption selects the most constrained |
 | Syntax                | `enable_if<cond, T>::type`                         | `requires cond` or `concept T`                               |
 | Readability           | Constraint hidden in type manipulation             | Constraint is explicit in the signature                      |
-| Composability         | Boolean logic in template parameters               | Named concepts composed with `&&``\|\|`                      |
+| Composability         | [Boolean](/glossary/) logic in template parameters               | Named concepts composed with `&&``\|\|`                      |
 | Interacts with `auto` | Problematic                                        | Works                                                        |
 
 </div>
@@ -366,7 +366,7 @@ int main() {
 
 ## Requires-Expression Variations
 
-C++20 provides four forms of requires-clauses, each with different placement and semantics:
+C++20 provides four forms of requires-clauses, each with different placement and [semantics](/glossary/):
 
 ```cpp
 #include <concepts>

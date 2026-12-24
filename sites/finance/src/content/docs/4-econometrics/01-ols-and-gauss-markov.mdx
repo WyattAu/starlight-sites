@@ -26,7 +26,7 @@ coefficient and a standard error, and every one inherits the fine print of this
 chapter: which assumptions make the coefficient unbiased, which make it
 efficient, and which keep the standard error honest. The plan is to build the
 estimator, prove what the assumptions buy, catalog the failures, and then fix
-the most common one with the sandwich variance of Eicker, Huber, and White.
+the most common one with the sandwich [variance](/glossary/) of Eicker, Huber, and White.
 
 ### 1. From Population to Sample
 
@@ -43,7 +43,7 @@ $y$ moves when $x$ moves.
 
 Data arrive as a sample $(x_i, y_i)$, $i = 1, \ldots, n$, treated as an
 independent draw from that joint distribution. The econometric problem is to
-recover $\beta$ from the sample and to state how far the recovered vector can
+recover $\beta$ from the sample and to [state](/glossary/) how far the recovered vector can
 sit from the population value. Two distinct errors enter: sampling error (the
 particular draw) and specification error (the population line not describing
 the object the analyst cares about). Only the first is measurable from the
@@ -51,7 +51,7 @@ sample; this chapter's assumptions are aimed at keeping it the only error.
 
 Note what the definition does not say. Nothing here asserts causation and
 nothing asserts linearity in the raw variables: $x_i$ may be any fixed
-transformations of underlying data, and $\beta$ then measures the linear
+transformations of [underlying](/glossary/) data, and $\beta$ then measures the linear
 projection of $y$ on those transformed regressors. The linearity assumption is
 linearity *in the parameters*, and transformed regressors keep it.
 

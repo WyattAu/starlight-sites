@@ -17,7 +17,7 @@ description: "A trie is a tree data structure where each node represents a chara
 
 ## Trie (Prefix Tree)
 
-A trie is a tree data structure where each node represents a character of a string. The path from
+A trie is a tree data structure where each node represents a character of a string. The [path](/glossary/) from
 the root to any node spells out a prefix, and nodes marked as "end of word" represent complete
 Strings in the set.
 

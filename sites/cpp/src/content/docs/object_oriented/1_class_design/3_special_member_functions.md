@@ -21,17 +21,17 @@ categories:
 
 ## Special Member Function Generation Rules
 
-The compiler automatically generates special member functions (SMFs), destructor, copy/move
+The [compiler](/glossary/) automatically generates special member functions (SMFs), [destructor](/glossary/), copy/move
 Constructors, and copy/move assignment operators, according to well-defined rules. Understanding
 these rules is critical for writing classes that manage resources correctly.
 
 ## 3.1 The Rule of Five
 
-A class with user-defined resource management must define or delete each of the five **special
+A [class](/glossary/) with user-defined resource management must define or delete each of the five **special
 Member functions** (SMFs) [N4950 §11.4.5.3]:
 
 1. Destructor: `~T()`
-2. Copy constructor: `T(const T&)`
+2. Copy [constructor](/glossary/): `T(const T&)`
 3. Copy assignment operator: `T& operator=(const T&)`
 4. Move constructor: `T(T&&)` (since C++11)
 5. Move assignment operator: `T& operator=(T&&)` (since C++11)
@@ -51,7 +51,7 @@ Exact rules are [N4950 §11.4.5.3]:
 | -------------------- | ------------------------------------------------------------------- | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | **Destructor**       | No user-declared destructor                                         | Trivial (all bases/members have trivial destructors) | Any base or member has deleted/inaccessible destructor                                                                   |
 | **Copy constructor** | No user-declared move constructor or move assignment                | Trivial                                              | Any base/member has deleted copy ctor, or has move ctor, or volatile member                                              |
-| **Copy assignment**  | No user-declared move constructor or move assignment                | Trivial                                              | Any base/member has deleted copy assign, or has move assign, or reference member, or volatile member                     |
+| **Copy assignment**  | No user-declared move constructor or move assignment                | Trivial                                              | Any base/member has deleted copy assign, or has move assign, or [reference](/glossary/) member, or volatile member                     |
 | **Move constructor** | No user-declared copy ctor, copy assign, move assign, or destructor | Trivial                                              | Any base/member has deleted move ctor or inaccessible non-move ctor, or has copy-only semantics                          |
 | **Move assignment**  | No user-declared copy ctor, copy assign, move ctor, or destructor   | Trivial                                              | Any base/member has deleted move assign or inaccessible non-move assign, or has copy-only semantics, or reference member |
 
@@ -70,7 +70,7 @@ The `= default` specifier explicitly requests the compiler-generated default imp
 only generated if it is odr-used.
 
 The `= delete` specifier explicitly suppresses the SMF [N4950 §11.4.5.2]. Any use of a deleted
-Function is ill-formed.
+[Function](/glossary/) is ill-formed.
 
 ```cpp
 #include <cstdio>
@@ -251,7 +251,7 @@ Same SMF [N4950 §11.4.5.3]. Trivial SMFs have important implications:
 
 - **copyable types** can be copied with `memcpy`this is the foundation of
   `std::is_trivially_copyable` [N4950 §20.15.4.3].
-- **destructible types** do not require destructor calls during stack unwinding.
+- **destructible types** do not require destructor calls during [stack](/glossary/) unwinding.
 - **Trivial default constructors** allow zero-initialization and static storage duration objects to
   be placed in `.bss` (zero-initialized memory segment).
 
@@ -357,7 +357,7 @@ Use the Rule of Zero whenever possible. Only fall back to the Rule of Five when:
    allocator).
 2. You need to support copying of a type that contains a `unique_ptr` (by implementing a deep copy
    in the copy constructor).
-3. You need non-default move semantics (e.g., a type that caches computed data and wants to transfer
+3. You need non-default [move semantics](/glossary/) (e.g., a type that caches computed data and wants to transfer
    the cache).
 
 ## 3.8 The Destructor Destructor-Ordering Guarantee
@@ -406,9 +406,9 @@ int main() {
 
 ### Destructor Order and Exception Safety
 
-The reverse-destruction-order guarantee is critical for exception safety. If a member's destructor
+The reverse-destruction-order guarantee is critical for [exception](/glossary/) safety. If a member's destructor
 Throws, all previously-constructed members (constructed after it) have already been destroyed. No
-Double-destruction occurs:
+[Double](/glossary/)-destruction occurs:
 
 ```cpp
 #include <iostream>
@@ -592,7 +592,7 @@ struct Good {
 ### 2. Move Assignment Without Cleanup
 
 A move assignment operator that does not release the current resource before taking ownership of the
-Source's resource causes a memory leak:
+Source's resource causes a [memory leak](/glossary/):
 
 ```cpp
 #include <cstring>
@@ -642,7 +642,7 @@ int main() {
 
 ### 4. Implicit Move and Return Statements
 
-When a function returns by value and the return expression names a local variable, the compiler
+When a function returns by value and the return expression names a local [variable](/glossary/), the compiler
 First tries NRVO, then falls back to treating the return as an implicit move (if the move
 Constructor is available). If the move constructor is deleted or not declared, it falls back to
 Copy. Understanding this chain prevents the common mistake of writing `return std::move(local)`:

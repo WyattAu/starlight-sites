@@ -23,7 +23,7 @@ A major challenge in C++ systems engineering is **Build Reproducibility**. A dev
 Developer on Windows, and a CI/CD agent should all generate the build environment using the exact
 Same logic.
 
-Reliance on "magic" shell scripts (`build.sh`, `configure.bat`) or lengthy command-line arguments is
+Reliance on "magic" shell scripts (`build.sh`, `configure.bat`) or lengthy [command](/glossary/)-line arguments is
 an anti-pattern. Modern CMake resolves this through two architectural components:
 
 1. **Toolchain Files:** Define **WHAT** tools are used (Compilers, Sysroot, Target Architecture).
@@ -33,7 +33,7 @@ an anti-pattern. Modern CMake resolves this through two architectural components
 ## 1. Toolchain Files (`*.cmake`)
 
 As introduced in Module 1.4, the Toolchain File sets up the build environment _before_ the project
-Configuration runs. It is strict about **compiler selection**.
+Configuration runs. It is strict about **[compiler](/glossary/) selection**.
 
 While toolchain files are mandatory for cross-compilation, they are also Best Practice for enforcing
 Specific compiler versions on local machines (e.g., forcing Clang 17 over the system GCC).
@@ -71,7 +71,7 @@ Critical:
 1. CMake processes command-line arguments (`-D`).
 2. CMake processes the toolchain file.
 3. CMake processes the first `project()` call in `CMakeLists.txt`.
-4. The `CMAKE_SYSTEM_NAME` variable is checked. If it differs from the host, CMake enters
+4. The `CMAKE_SYSTEM_NAME` [variable](/glossary/) is checked. If it differs from the host, CMake enters
    cross-compilation mode and changes `CMAKE_FIND_ROOT_PATH` behavior.
 
 **Key implication:** Variables set in the toolchain file are available before `project()` is called.
@@ -106,7 +106,7 @@ Filesystem. The mode variables control this:
 ## 2. CMake Presets (`CMakePresets.json`)
 
 Introduced in CMake 3.19, `CMakePresets.json` is a standard JSON format that replaces command-line
-Arguments. It allows you to check your build configurations into version control.
+Arguments. It allows you to check your build configurations into [version control](/glossary/).
 
 Instead of typing:
 
@@ -122,7 +122,7 @@ cmake --preset debug
 
 ### The Architecture of a Preset File
 
-A `CMakePresets.json` file lives at the root of your repository. It contains three main sections:
+A `CMakePresets.json` file lives at the root of your [repository](/glossary/). It contains three main sections:
 
 1. **Configure Presets:** Arguments for the generation step (`cmake -S ...`).
 2. **Build Presets:** Arguments for the compilation step (`cmake --build ...`).
@@ -130,7 +130,7 @@ A `CMakePresets.json` file lives at the root of your repository. It contains thr
 
 ### Inheritance and DRY
 
-Presets support inheritance to keep configurations Don't-Repeat-Yourself (DRY).
+Presets support [inheritance](/glossary/) to keep configurations Don't-Repeat-Yourself (DRY).
 
 ```json
 {
@@ -199,7 +199,7 @@ Presets support inheritance to keep configurations Don't-Repeat-Yourself (DRY).
   separate folders for Debug and Release builds, preventing cache corruption.
 - **`toolchainFile`**: Links the Preset (Workflow) to the Toolchain (Compiler).
 - **`cacheVariables`**: These map directly to `-DVAR=VALUE`.
-- **`environment`**: Sets env vars (e.g., `PATH` or `CCACHE_DIR`) only for the scope of the build.
+- **`environment`**: Sets env vars (e.g., `PATH` or `CCACHE_DIR`) only for the [scope](/glossary/) of the build.
 
 ## 3. Workflow Integration
 
@@ -370,10 +370,10 @@ Different platforms by selectively enabling or disabling presets:
 
 | Type        | Description        | Example                    |
 | :---------- | :----------------- | :------------------------- |
-| `equals`    | String equality    | lhs equals rhs             |
+| `equals`    | [String](/glossary/) equality    | lhs equals rhs             |
 | `notEquals` | String inequality  | lhs not equal to rhs       |
 | `matches`   | Regex match        | lhs matches regex pattern  |
-| `inList`    | Member of list     | lhs is in rhs (JSON array) |
+| `inList`    | Member of list     | lhs is in rhs (JSON [array](/glossary/)) |
 | `notInList` | Not member of list | lhs is not in rhs          |
 | `allOf`     | Logical AND        | All nested conditions true |
 | `anyOf`     | Logical OR         | Any nested condition true  |
@@ -502,7 +502,7 @@ For large projects, presets can be split across multiple files using the `includ
 ```
 
 The included files must have `"version"` and `"configurePresets"` (or `"buildPresets"`. Etc.) at the
-Top level. Included presets are merged into the including file's namespace.
+Top level. Included presets are merged into the including file's [namespace](/glossary/).
 
 ## Architectural Best Practices
 
@@ -514,7 +514,7 @@ Top level. Included presets are merged into the including file's namespace.
 - _Bad CI:_ `run: cmake . -DCMAKE_BUILD_TYPE=Release`
 - _Good CI:_ `run: cmake --preset ci-release`
 
-1. **Sanitizers as Presets:** Create dedicated presets for Address Sanitizer (ASan) and Thread
+1. **Sanitizers as Presets:** Create dedicated presets for Address Sanitizer (ASan) and [Thread](/glossary/)
    Sanitizer (TSan). This makes running a sanitized build as easy as `cmake --preset asan`.
 
 ## Common Pitfalls

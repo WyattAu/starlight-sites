@@ -21,11 +21,11 @@ description: "Continuity in real analysis: the epsilon-delta definition and why 
 
 Attempt these from memory *before* reading.
 
-- Define continuity at a point, using quantifiers.
+- Define [continuity](/glossary/) at a point, using quantifiers.
 - What are the three types of discontinuity?
-- State the intermediate value theorem. What does "closed, bounded" buy?
+- State the [intermediate value theorem](/glossary/). What does "closed, bounded" buy?
 - What is the difference between continuity and uniform continuity?
-- Is there a function that is continuous everywhere but differentiable nowhere?
+- Is there a [function](/glossary/) that is continuous everywhere but differentiable nowhere?
 
 Check your answers against the text. The last prompt is the one most people
 answer wrongly -- and the answer is the most important result on this page.
@@ -72,14 +72,14 @@ $$
 $$
 
 _Remark._ A function is continuous on a set $E$ if it is continuous at every point of $E$. A
-function is **globally continuous** (or "continuous") if it is continuous on its entire domain.
+function is **globally continuous** (or "continuous") if it is continuous on its entire [domain](/glossary/).
 
 **Definition.** $f$ is **discontinuous at $a$** if it is not continuous at $a$. Discontinuities are
 Classified as:
 
 - **Removable:** $\lim_{x \to a} f(x)$ exists but does not equal $f(a)$ (or $f(a)$ is undefined).
 - **Jump:** $\lim_{x \to a^-} f(x)$ and $\lim_{x \to a^+} f(x)$ both exist but are unequal.
-- **Essential (or infinite/oscillatory):** At least one one-sided limit does not exist.
+- **Essential (or infinite/oscillatory):** At least one one-sided [limit](/glossary/) does not exist.
 
 **Proposition 4.3.** Polynomials are continuous on $\mathbb{R}$. Rational functions $p(x)/q(x)$ are
 Continuous wherever $q(x) \neq 0$. The functions $\sin x$, $\cos x$, $e^x$, $\ln x$ are continuous
@@ -97,7 +97,7 @@ The epsilon-delta definitions can be reformulated in terms of sequences, which i
 Convenient for .../1-number-and-algebra/3_proof-and-logics.
 
 **Proposition 4.2a (Sequential Criterion for Limits).** $\lim_{x \to c} f(x) = L$ if and only if For
-every sequence $(x_n)$ with $x_n \to c$ and $x_n \neq c$ for all $n$ We have $f(x_n) \to L$.
+every [sequence](/glossary/) $(x_n)$ with $x_n \to c$ and $x_n \neq c$ for all $n$ We have $f(x_n) \to L$.
 
 _Proof._ ($\Rightarrow$) Let $\varepsilon > 0$. Choose $\delta > 0$ from the $\varepsilon$-$\delta$
 definition. Since $x_n \to c$ There exists $N$ with $|x_n - c| \lt \delta$ for $n \geq N$. Then
@@ -299,8 +299,8 @@ continuous** On $\mathbb{R}$. The same argument works for $\cos x$. $\blacksquar
 <details>
 <summary>Worked Example: $\varepsilon$-$\delta$ .../1-number-and-algebra/3_proof-and-logic that $f(x) = e^x$ is continuous at every $a \in \mathbb{R}$</summary>
 
-_Solution._ We use the inequality $|e^u - e^v| \leq e^{\max(u,v)} |u - v|$ Which follows from the
-Mean Value Theorem applied to $e^t$: $e^u - e^v = e^\xi (u - v)$ for some $\xi$ between $u$ and $v$
+_Solution._ We use the [inequality](/glossary/) $|e^u - e^v| \leq e^{\max(u,v)} |u - v|$ Which follows from the
+[Mean Value Theorem](/glossary/) applied to $e^t$: $e^u - e^v = e^\xi (u - v)$ for some $\xi$ between $u$ and $v$
 so $|e^u - e^v| = e^\xi |u - v| \leq e^{\max(u,v)} |u - v|$.
 
 Let $\varepsilon > 0$ and $a \in \mathbb{R}$. Restrict to $|x - a| \lt 1$ So $x \lt a + 1$ and
@@ -313,7 +313,7 @@ $$
 
 $\blacksquare$
 
-_If you get this wrong, revise:_ Section 4.2 (Continuity), Section 5.3 (Mean Value Theorem).
+_If you get this wrong, revise:_ Section 4.2 (Continuity), Section 5.3 ([Mean](/glossary/) Value Theorem).
 
 </details>
 
@@ -321,7 +321,7 @@ _If you get this wrong, revise:_ Section 4.2 (Continuity), Section 5.3 (Mean Val
 
 The epsilon-delta definition of a limit is best understood as a challenge game between two players. Player A (the challenger) picks any tolerance epsilon -- no matter how small. Player B (the responder) must then find a delta such that all points within delta of the target produce function values within epsilon of the claimed limit. If Player B can always win regardless of how small epsilon is, the limit exists. This adversarial framing captures the logical structure of the universal quantifiers: "for every epsilon, there exists a delta."
 
-The squeeze theorem extends this intuition: if a function is trapped between two other functions that both converge to the same limit, it must converge there too. A physical analogy is a grape squeezed between two approaching walls -- the grape has nowhere to go but forward. Uniform continuity removes the dependence of delta on the point of evaluation: the same delta works everywhere on the domain simultaneously. This is a much stronger condition, and it fails on open intervals like (0,1) because functions like 1/x can change arbitrarily fast near the boundary. The Heine-Cantor theorem guarantees that continuity on a closed bounded interval automatically yields uniform continuity -- compactness eliminates the boundary trouble.
+The squeeze theorem extends this intuition: if a function is trapped between two other functions that both converge to the same limit, it must converge there too. A physical analogy is a grape squeezed between two approaching walls -- the grape has nowhere to go but forward. Uniform continuity removes the dependence of delta on the point of evaluation: the same delta works everywhere on the domain simultaneously. This is a much stronger condition, and it fails on open intervals like (0,1) because functions like 1/x can change arbitrarily fast near the boundary. The Heine-Cantor theorem guarantees that continuity on a closed bounded interval automatically yields uniform continuity -- [compactness](/glossary/) eliminates the boundary trouble.
 
 ### 4.8a Counterexamples and Their Lessons
 
@@ -339,7 +339,7 @@ The following table summarizes the key counterexamples in the theory of continui
 
 </div>
 
-**The pattern:** A continuous function on a bounded interval fails to be uniformly continuous if and only if it can oscillate arbitrarily fast near some point (in standard practice a boundary point where the function is not defined, or a point where the derivative is unbounded). On closed, bounded intervals, this cannot happen because the function is bounded and the interval is compact.
+**The pattern:** A continuous function on a bounded interval fails to be uniformly continuous if and only if it can oscillate arbitrarily fast near some point (in standard practice a boundary point where the function is not defined, or a point where the [derivative](/glossary/) is unbounded). On closed, bounded intervals, this cannot happen because the function is bounded and the interval is compact.
 
 **Three counterexamples that break the intuition.**
 
@@ -361,7 +361,7 @@ $x_0$ has either $t(x) = 0$ (irrational) or $t(x) = 1/q < \varepsilon$.
 
 That argument uses compactness twice, and it is the reason the function works on
 a bounded interval. It is also the reason Thomae's function is Riemann
-integrable with integral zero -- a fact that becomes the Lebesgue criterion in
+integrable with [integral](/glossary/) zero -- a fact that becomes the Lebesgue criterion in
 [measure theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/).
 
 Weierstrass' function is why "continuous" does not license "has a gradient" in
@@ -382,9 +382,9 @@ Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/) and
 3. (Measure theory.) Show Thomae's function is Riemann integrable on $[0,1]$
    with integral zero, using the fact that its discontinuities have measure
    zero.
-4. (Probability.) Let $X$ be uniform on $[0,1]$. Show
+4. ([Probability](/glossary/).) Let $X$ be uniform on $[0,1]$. Show
    $P(\lim_{n}\mathbf{1}_{X_n \in \mathbb{Q}} = D(X)) = 0$ is false for any
-   sequence -- connecting Dirichlet's function to almost-sure convergence.
+   sequence -- connecting Dirichlet's function to almost-sure [convergence](/glossary/).
 5. (Differentiability.) Show that if $f$ is differentiable at $x_0$ then $f$ is
    continuous at $x_0$, and explain why Weierstrass' function does not
    contradict this.

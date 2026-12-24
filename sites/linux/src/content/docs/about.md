@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Linux
 
-Wyatt's Notes offers comprehensive study materials for Linux administration. These notes cover system administration, shell scripting, networking, security, and server management, building the skills needed to manage Linux systems in production environments.
+Wyatt's Notes offers comprehensive study materials for Linux administration. These notes cover system administration, [shell](/glossary/) scripting, networking, security, and server management, building the skills needed to manage Linux systems in production environments.
 
 ### Why Trust These Resources?
 
@@ -21,11 +21,11 @@ Materials emphasise the command-line proficiency and system understanding that p
 
 ### What You'll Find
 
-- **System administration** covering users, permissions, and process management
+- **System administration** covering users, permissions, and [process](/glossary/) management
 - **Shell scripting** with Bash scripting and automation
 - **Networking** covering configuration, firewalls, and troubleshooting
 - **Security** with SELinux, auditing, and hardening
-- **Server management** including systemd, services, and monitoring
+- **Server management** including [systemd](/glossary/), services, and monitoring
 
 ### Credentials
 

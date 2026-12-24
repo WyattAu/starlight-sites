@@ -136,7 +136,7 @@ class Service {
 }
 ```
 
-`lateinit` bypasses null safety. Use it only when initialization is guaranteed to happen before
+`lateinit` bypasses [null safety](/glossary/). Use it only when initialization is guaranteed to happen before
 First access, in frameworks that call lifecycle methods after construction.
 
 ## Inheritance
@@ -393,7 +393,7 @@ val user = spawn(User)  // User(name=default)
 
 ## Intuition
 
-Classes are blueprints for creating objects with shared behavior and state. Kotlin's classes are final by default, encouraging composition over inheritance. Data classes reduce boilerplate for simple data holders, while sealed classes define restricted type hierarchies for exhaustive pattern matching. Companion objects provide a place for factory methods and class-level logic without Java's static keyword. Object declarations create singletons, and class delegation implements interfaces by forwarding to another object.
+Classes are blueprints for creating objects with shared behavior and state. Kotlin's classes are final by default, encouraging composition over inheritance. Data classes reduce boilerplate for simple data holders, while sealed classes define restricted type hierarchies for exhaustive [pattern matching](/glossary/). Companion objects provide a place for factory methods and class-level logic without Java's static keyword. Object declarations create singletons, and class delegation implements interfaces by forwarding to another object.
 
 ## Summary
 

@@ -17,8 +17,8 @@ description: "Python exceptions form a class hierarchy rooted at . Understanding
 
 ## Exception Hierarchy
 
-Python exceptions form a class hierarchy rooted at `BaseException`. Understanding this hierarchy is
-Essential for writing correct exception handlers.
+Python exceptions form a [class](/glossary/) hierarchy rooted at `BaseException`. Understanding this hierarchy is
+Essential for writing correct [exception](/glossary/) handlers.
 
 ```
 BaseException
@@ -206,7 +206,7 @@ print(get_value_lbyl({"a": 1}, "b"))   # None
 | ------------------------ | ---------------------------- | --------------------------------- |
 | File existence           | EAFP (`open` + `except`)     | TOCTOU race condition with LBYL   |
 | Dict key access          | EAFP (`try/except KeyError`) | Cleaner, idiomatic                |
-| Type checking            | LBYL (`isinstance`)          | Wrong types are programmer errors |
+| [Type](/glossary/) checking            | LBYL (`isinstance`)          | Wrong types are programmer errors |
 | External API calls       | EAFP + retry                 | Network conditions change         |
 | Configuration validation | LBYL at boundary             | Fail fast, clear error messages   |
 

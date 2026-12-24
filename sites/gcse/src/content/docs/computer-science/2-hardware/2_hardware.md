@@ -22,7 +22,7 @@ categories:
 
 ## Computer Systems
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 1
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR J277 Paper 1 | WJEC Unit 1
 >
 ## 1. CPU Architecture
 
@@ -201,7 +201,7 @@ operating system from disk into RAM. ROM is non-volatile so the computer can alw
 **Dynamic RAM (DRAM) vs Static RAM (SRAM):**
 
 - **DRAM:** Used for main memory. Stores each bit as a charge in a capacitor. Must be refreshed
-  thousands of times per second. Cheaper, higher density.
+  thousands of times per second. Cheaper, higher [density](/glossary/).
 - **SRAM:** Used for CPU cache. Stores each bit in a flip-flop (transistor circuit). No refreshing
   needed. Faster but more expensive and lower density.
 
@@ -241,7 +241,7 @@ into RAM, potentially moving a less-used page from RAM to the SSD.
 
 **Thrashing.** If too many programs are running and the system spends more time swapping pages than
 Executing instructions, the system becomes extremely slow. This condition is called thrashing. The
-solution is to close some programs or add more physical RAM.
+[solution](/glossary/) is to close some programs or add more physical RAM.
 
 ### 2.4 Cache Memory
 
@@ -266,7 +266,7 @@ Used instructions and data so the CPU does not have to wait for slower RAM acces
 
 **Why caching works:** Programs tend to access the same data repeatedly (temporal locality) and
 Access data near recently accessed data (spatial locality). Caching exploits these patterns to
-dramatically reduce average memory access time.
+dramatically reduce [average](/glossary/) memory access time.
 
 **Worked Example.** If a CPU has a 90% cache hit rate, L1 cache access time is 1 ns, and RAM access
 Time is 100 ns, what is the average memory access time?
@@ -334,7 +334,7 @@ $100 / 10.9 \approx 9.2\times$.
 
 - A photographer storing thousands of RAW images needs high capacity (HDD or cloud).
 - A video editor needs fast read/write speeds (SSD).
-- A student backing up coursework needs portability (USB flash drive).
+- A student backing up [coursework](/glossary/) needs portability (USB flash drive).
 - A business sharing files across offices needs cloud storage with collaboration features.
 
 ### 3.6 Cloud Storage (Higher Tier)
@@ -567,7 +567,7 @@ Store the result at address 12.
 Processed simultaneously. While one instruction is being executed, the next is being decoded, and
 the One after that is being fetched.
 
-**Analogy.** Like a factory assembly line: while one car is being painted, the next is being
+**[Analogy](/glossary/).** Like a factory assembly line: while one car is being painted, the next is being
 Assembled, and the next is having its frame built.
 
 **Benefits:** Increases instruction throughput. A 3-stage pipeline can theoretically complete one
@@ -647,7 +647,7 @@ Data in floating-gate transistors and can be electronically erased and rewritten
 
 **Advantages over HDD:** Faster, no moving parts, more durable, lower power consumption.
 
-**Limitation:** Each cell has a finite number of write cycles before it becomes unreliable (though
+**Limitation:** Each [cell](/glossary/) has a finite number of write cycles before it becomes unreliable (though
 This is tens of thousands of cycles, far exceeding normal use).
 
 ## 5. Embedded Systems
@@ -737,7 +737,7 @@ Stage and provides a record for future maintenance.
 Boundary value analysis, the test cases should include: -1, 0, 1, 99, 100, 101. The values 0 and 100
 are the boundaries where off-by-one errors are most likely.
 
-**Worked Example (Higher Tier).** For a search function that accepts a string of 1 to 50 characters,
+**Worked Example ([Higher Tier](/glossary/)).** For a search function that accepts a string of 1 to 50 characters,
 Identify the equivalence classes and boundary values.
 
 Equivalence classes: valid (1-50 characters), too short (0 characters), too long (51+ characters).

@@ -652,7 +652,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For ./4-statistics-and-probability/2_statistics problems in DSE Paper 1:
+For ./4-statistics-and-probability/2_statistics problems in DSE [Paper](/glossary/) 1:
 
 1. When computing the mean, show the sum divided by $n$ before giving the decimal.
 2. When computing variance, use the computational formula

@@ -21,7 +21,7 @@ categories:
 
 ## Shared Ownership (std::shared_ptr) and Control Block
 
-`std::shared_ptr` enables multiple owners to share a single heap-allocated object via a
+`std::shared_ptr` enables multiple owners to share a single [heap](/glossary/)-allocated [object](/glossary/) via a
 Reference-counted control block. While powerful, it carries significant overhead, atomic reference
 Counting, a separate heap allocation, and the risk of reference cycles, and should only be used
 when shared ownership is genuinely required.
@@ -235,7 +235,7 @@ Consider a managed object of size $N$ bytes on x86_64:
 
 <div class="table-wrap">
 
-| Strategy            | Heap Allocations | Total Bytes Allocated   | `malloc`/`free` Calls | `weak_ptr` Delay                      |
+| [Strategy](/glossary/)            | Heap Allocations | Total Bytes Allocated   | `malloc`/`free` Calls | `weak_ptr` Delay                      |
 | :------------------ | :--------------- | :---------------------- | :-------------------- | :------------------------------------ |
 | `make_shared`       | 1                | $32 + N$ (rounded up)   | 1 alloc, 1 free       | Yes: full block held                  |
 | `shared_ptr(new T)` | 2                | $16 + 8 + N$ (separate) | 2 allocs, 2 frees     | No: control block freed independently |
@@ -245,7 +245,7 @@ Consider a managed object of size $N$ bytes on x86_64:
 
 The "weak_ptr delay" column is the critical tradeoff. With `make_shared`. The object memory and the
 32-byte control block are in a single allocation. Even after `strong_count` reaches 0 and the object
-is destroyed, the allocator cannot return the memory to the OS until `weak_count` also reaches 0.
+is destroyed, the allocator cannot [return](/glossary/) the memory to the OS until `weak_count` also reaches 0.
 For a 1 MiB object with a single long-lived `weak_ptr`. This means 1 MiB + 32 bytes of memory is Held
 hostage.
 
@@ -258,7 +258,7 @@ Deleter for very large objects that may be observed by long-lived `weak_ptr` ins
 
 ## 3.4 Thread Safety Model
 
-`shared_ptr` provides a subtle and often misunderstood thread safety guarantee:
+`shared_ptr` provides a subtle and often misunderstood [thread](/glossary/) safety guarantee:
 
 <div class="table-wrap">
 
@@ -313,10 +313,10 @@ Every `shared_ptr` copy increments `strong_count` with an atomic fetch-add, and 
 Decrements with an atomic fetch-sub. On x86_64, these compile to `lock xadd` instructions, which:
 
 1. **Acquire exclusive cache line ownership**. Causes cache line bouncing on multi-core systems
-2. **Act as full memory barriers**. Prevent reordering of loads/stores across the atomic operation
+2. **Act as full memory barriers**. Prevent reordering of loads/stores across the [atomic operation](/glossary/)
 3. **Cost ~20-50 cycles** each on modern x86. Compared to ~1 cycle for a non-atomic increment
 
-In practice, passing `shared_ptr` by value through multiple function calls can create measurable
+In practice, passing `shared_ptr` by value through multiple [function](/glossary/) calls can create measurable
 Overhead in hot paths. Prefer passing by `const std::shared_ptr&lt;T&gt;&amp;` if you only need to
 Observe the object, or pass a raw `T*` if ownership is not needed.
 
@@ -325,7 +325,7 @@ Observe the object, or pass a raw `T*` if ownership is not needed.
 **Claim:** `std::shared_ptr` provides atomic reference count manipulation but does not synchronize
 Access to the managed object.
 
-**Argument from the standard [N4950 S20.11.3.5]:**
+**[Argument](/glossary/) from the standard [N4950 S20.11.3.5]:**
 
 1. The standard specifies that "multiple threads of execution can invoke non-const member functions
    on different instances of `shared_ptr`" without external synchronization. This guarantees that
@@ -333,7 +333,7 @@ Access to the managed object.
 
 2. The standard does **not** specify any synchronization for access through `operator*` or
    `operator->`. These are defined as simple dereference operations with no atomic or locking
-   semantics.
+   [semantics](/glossary/).
 
 3. Therefore, the thread safety guarantee covers only the _ownership bookkeeping_ (the control
    block), not the _resource access_ (the pointed-to object).
@@ -451,7 +451,7 @@ Alice created
 Bob created
 ```
 
-Neither destructor runs. The fix is to break the cycle using `weak_ptr` (see
+Neither destructor runs. The fix is to [break](/glossary/) the cycle using `weak_ptr` (see
 [Weak Pointers and Cyclic Reference Breaking](/resource_management/1_ownership_and_raii/weak_ptr/)).
 
 ## 3.7 Copy-on-Write Pattern
@@ -543,7 +543,7 @@ Matters in memory-constrained applications or when storing many pointers in cont
 1. **Size:** 16 bytes (two pointers) vs 8 bytes.
 2. **Allocation:** Always allocates a control block on the heap.
 3. **Reference counting:** Every copy and destruction involves an atomic increment/decrement. These
-   are **sequentially consistent** by default and act as memory barriers, inhibiting compiler and
+   are **sequentially consistent** by default and act as memory barriers, inhibiting [compiler](/glossary/) and
    CPU reordering.
 4. **Cache pressure:** The control block is a separate allocation, causing an additional cache miss
    on every `shared_ptr` copy or destruction.
@@ -639,7 +639,7 @@ int main() {
 ```
 
 :::caution
-Stack-allocated object or one owned by `unique_ptr`) is undefined behavior. The internal
+[Stack](/glossary/)-allocated object or one owned by `unique_ptr`) is undefined behavior. The internal
 `weak_this_` is uninitialized, and `lock()` on an empty `weak_ptr` returns a null `shared_ptr` Which
 when dereferenced causes undefined behavior. Some implementations throw `std::bad_weak_ptr` in Debug
 mode to catch this error early.
@@ -693,7 +693,7 @@ void aliasing_example() {
 ```
 
 **Critical safety invariant:** `ptr` must point to a subobject of the owned object or to an object
-Whose lifetime is bounded by the control block. If `ptr` points to a stack variable or a
+Whose lifetime is bounded by the control block. If `ptr` points to a stack [variable](/glossary/) or a
 Separately-allocated object, the resulting `shared_ptr` will eventually invoke its deleter on the
 Wrong object or dereference a dangling pointer.
 
@@ -701,7 +701,7 @@ Wrong object or dereference a dangling pointer.
 
 1. Returning pointers to members while expressing shared ownership of the container.
 2. Interoperability with C APIs that expect `T*` but where lifetime must be tracked.
-3. Pointing into the middle of an array managed by a `shared_ptr`.
+3. Pointing into the middle of an [array](/glossary/) managed by a `shared_ptr`.
 
 ## 3.12 Comparison: `shared_ptr` vs `unique_ptr`
 
@@ -714,16 +714,16 @@ Wrong object or dereference a dangling pointer.
 | Size (x86_64)                | 8 bytes (stateless deleter) or 8 + `sizeof(D)`  | Always 16 bytes                               |
 | Overhead                     | Zero (EBO for stateless D)                      | Control block allocation + atomic refcount    |
 | Thread-safe refcount         | N/A (single owner)                              | Yes (atomic)                                  |
-| Deleter in type              | Yes (`D` is a template parameter)               | No (type-erased in control block)             |
+| Deleter in type              | Yes (`D` is a template [parameter](/glossary/))               | No (type-erased in control block)             |
 | Cyclic reference safe        | Yes (no cycles possible)                        | No (requires `weak_ptr`)                      |
-| `make_*` factory             | `make_unique` (C++14)                           | `make_shared``allocate_shared`                |
-| Custom deleter compile check | Yes (type mismatch is compile error)            | No (type-erased, runtime mismatch)            |
+| `make_*` [factory](/glossary/)             | `make_unique` (C++14)                           | `make_shared``allocate_shared`                |
+| Custom deleter compile check | Yes (type mismatch is compile error)            | No (type-erased, [runtime](/glossary/) mismatch)            |
 | Array support                | `unique_ptr&lt;T[]&gt;` with correct `delete[]` | Requires explicit `default_delete&lt;T[]&gt;` |
 
 </div>
 
 **Decision rule:** Use `unique_ptr` as the default. Promote to `shared_ptr` only when the ownership
-Graph genuinely requires multiple owners with non-deterministic lifetime order. The performance and
+[Graph](/glossary/) genuinely requires multiple owners with non-deterministic lifetime order. The performance and
 Safety costs of `shared_ptr` are substantial enough that every use should be justified.
 
 ```cpp
@@ -792,7 +792,7 @@ int main() {
    is destroyed.
 
 9. **Using `weak_ptr::lock()` result without checking.** `lock()` can return an empty `shared_ptr`.
-   Always check the return value before dereferencing.
+   Always check the [return value](/glossary/) before dereferencing.
 
 ## See Also
 

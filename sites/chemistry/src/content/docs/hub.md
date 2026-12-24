@@ -22,10 +22,10 @@ Physical chemistry applies the principles of physics to chemical systems. It pro
 
 ### Thermodynamics
 
-Thermodynamics governs the energy changes in chemical processes. You will study the first, second, and third laws of thermodynamics, enthalpy, entropy, Gibbs free energy, and the relationship between thermodynamic quantities and chemical equilibrium. Key concepts include:
+[Thermodynamics](/glossary/) governs the energy changes in chemical processes. You will study the first, second, and third laws of thermodynamics, enthalpy, [entropy](/glossary/), [Gibbs free energy](/glossary/), and the relationship between thermodynamic quantities and chemical equilibrium. Key concepts include:
 
 - **State functions** and path-dependent quantities
-- **Hess's Law** for calculating reaction enthalpies
+- **[Hess's Law](/glossary/)** for calculating reaction enthalpies
 - **Gibbs free energy** as the criterion for spontaneity at constant temperature and pressure
 - **Chemical equilibrium** expressed through thermodynamic equilibrium constants
 - **Phase transitions** and the Clapeyron and Clausius-Clapeyron equations
@@ -34,19 +34,19 @@ Thermodynamics explains why some reactions are spontaneous while others require 
 
 ### Kinetics
 
-Chemical kinetics addresses the rates of reactions and the mechanisms by which they occur. Topics include rate laws, reaction orders, Arrhenius behaviour, activation energy, catalysis, and reaction mechanisms. You will study:
+Chemical [kinetics](/glossary/) addresses the rates of reactions and the mechanisms by which they occur. Topics include rate laws, reaction orders, Arrhenius behaviour, [activation energy](/glossary/), catalysis, and reaction mechanisms. You will study:
 
 - **Rate equations** and how to determine reaction orders from experimental data
 - **Integrated rate laws** for zero, first, and second-order reactions
-- **Collision theory** and transition state theory
-- **Enzyme kinetics** and the Michaelis-Menten model
-- **Temperature dependence** through the Arrhenius equation
+- **[Collision theory](/glossary/)** and transition state [theory](/glossary/)
+- **[Enzyme](/glossary/) kinetics** and the Michaelis-Menten model
+- **Temperature dependence** through the [Arrhenius equation](/glossary/)
 
 Kinetics complements thermodynamics: thermodynamics tells you whether a reaction can occur, while kinetics tells you how fast it will proceed. Understanding both is essential for controlling chemical processes.
 
 ### Quantum Chemistry
 
-Quantum chemistry applies quantum mechanics to chemical systems. You will encounter the Schrodinger equation, atomic orbitals, molecular orbital theory, electronic structure, and spectroscopy. Key topics include:
+Quantum chemistry applies quantum mechanics to chemical systems. You will encounter the Schrodinger equation, atomic orbitals, [molecular orbital theory](/glossary/), electronic structure, and spectroscopy. Key topics include:
 
 - **Wave functions** and probability densities
 - **Quantum numbers** and the electronic structure of atoms
@@ -62,7 +62,7 @@ Statistical mechanics bridges the microscopic world of atoms and molecules with 
 
 ### Electrochemistry
 
-Electrochemistry deals with the relationship between electrical energy and chemical change. Topics include galvanic cells, electrolysis, the Nernst equation, and electrochemical kinetics. You will learn to calculate cell potentials, predict the direction of electron flow, and understand the principles behind batteries and fuel cells.
+[Electrochemistry](/glossary/) deals with the relationship between electrical energy and chemical change. Topics include galvanic cells, electrolysis, the [Nernst equation](/glossary/), and electrochemical kinetics. You will learn to calculate cell potentials, predict the direction of electron flow, and understand the principles behind batteries and fuel cells.
 
 Read the full guide: [Physical Chemistry Study Guide](/1-physical-chemistry/).
 
@@ -74,10 +74,10 @@ Organic chemistry is the study of carbon-containing compounds and their reaction
 
 Organic molecules are defined by their carbon skeletons and functional groups. You will study hybridisation, bond angles, resonance, and the relationship between structure and reactivity. Key concepts include:
 
-- **Functional group identification** and nomenclature
+- **[Functional group](/glossary/) identification** and nomenclature
 - **Lewis structures** and formal charge
 - **Resonance structures** and their contribution to molecular stability
-- **Acid-base chemistry** including pKa values and predicting protonation states
+- **[Acid](/glossary/)-[base](/glossary/) chemistry** including pKa values and predicting protonation states
 
 ### Reaction Mechanisms
 
@@ -93,7 +93,7 @@ Understanding mechanisms allows you to predict products, explain selectivity, an
 
 ### Stereochemistry
 
-Stereochemistry examines the three-dimensional arrangement of atoms in molecules. You will study chirality, enantiomers, diastereomers, and stereochemical relationships. Topics include:
+[Stereochemistry](/glossary/) examines the three-dimensional arrangement of atoms in molecules. You will study [chirality](/glossary/), enantiomers, diastereomers, and stereochemical relationships. Topics include:
 
 - **R/S nomenclature** using Cahn-Ingold-Prelog priority rules
 - **Optical activity** and the relationship between structure and rotation
@@ -114,11 +114,11 @@ Inorganic chemistry covers all elements except carbon, including metals, mineral
 
 Coordination chemistry deals with metal complexes, metal centres surrounded by ligands. You will study:
 
-- **Ligand types** (monodentate, polydentate, chelating)
-- **Crystal field theory** and ligand field theory
+- **[Ligand](/glossary/) types** (monodentate, polydentate, chelating)
+- **[Crystal field theory](/glossary/)** and ligand field theory
 - **Spectrochemical series** and the prediction of magnetic properties
 - **Isomerism** in coordination compounds (geometric, optical, linkage)
-- **Stability constants** and the chelate effect
+- **Stability constants** and the [chelate](/glossary/) effect
 
 Coordination compounds are essential in catalysis, medicine (cisplatin), and biology (haemoglobin, chlorophyll).
 
@@ -148,7 +148,7 @@ Chemistry is an experimental science. Strong laboratory skills are essential for
 
 ### Common Procedures
 
-- **Titration** determines the concentration of an unknown solution. Practise performing acid-base, redox, and complexometric titrations with care and precision.
+- **Titration** determines the [concentration](/glossary/) of an unknown [solution](/glossary/). Practise performing acid-base, redox, and complexometric titrations with care and precision.
 - **Recrystallisation** purifies solid compounds. Learn to choose appropriate solvents and control crystallisation rates.
 - **Distillation** separates liquids based on boiling point differences. Understand simple and fractional distillation setups.
 - **Extraction** uses partitioning between immiscible solvents to separate compounds.
@@ -174,7 +174,7 @@ Modern chemistry relies on instrumental methods to identify and characterise com
 Chemistry problems require both conceptual understanding and mathematical fluency. Develop a systematic approach:
 
 1. **Identify the question.** Determine exactly what is being asked before attempting to solve.
-2. **List known quantities.** Write down all given information, paying attention to units and significant figures.
+2. **List known quantities.** Write down all given information, paying attention to units and [significant figures](/glossary/).
 3. **Select the appropriate principle or equation.** Match the problem type to the relevant concept: stoichiometry, equilibrium, thermodynamics, kinetics, or spectroscopy.
 4. **Set up the calculation.** Use dimensional analysis to ensure units are consistent.
 5. **Solve and check.** Perform the calculation and verify that the answer is reasonable in magnitude and sign.

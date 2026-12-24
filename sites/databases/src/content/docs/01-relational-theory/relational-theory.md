@@ -23,7 +23,7 @@ import Citations from '@components/Citations.astro'
 
 E.F. Codd introduced the relational model in his 1970 paper "A Relational Model of Data for Large
 Shared Data Banks." The model provides a mathematically rigorous foundation for data management
-Based on set theory and first-order predicate logic. Every SQL database is an approximation of this
+Based on set theory and first-order predicate logic. Every SQL [database](/glossary/) is an approximation of this
 Model -- and understanding where SQL deviates from the theory helps you write correct queries.
 
 ### Codd's 12 Rules (and Rule 0)
@@ -38,14 +38,14 @@ Benchmark:
 | ---- | ------------------------------- | --------------------------------------------------------------------------------- |
 | 0    | Foundation                      | A relational DBMS must manage databases through its relational capabilities alone |
 | 1    | Information                     | All information is represented as values in tables                                |
-| 2    | Guaranteed Access               | Every value is accessible by table name, primary key, and column name             |
+| 2    | Guaranteed Access               | Every value is accessible by table name, [primary key](/glossary/), and column name             |
 | 3    | Systematic Treatment of NULL    | NULL values are distinct from default values and represent missing information    |
 | 4    | Dynamic Online Catalog          | The database description (catalog) is represented as relational tables            |
 | 5    | Comprehensive Sublanguage       | Supports at least one relational language (SQL, QBE, etc.)                        |
-| 6    | View Updating                   | All views theoretically updatable must be updatable by the system                 |
+| 6    | [View](/glossary/) Updating                   | All views theoretically updatable must be updatable by the system                 |
 | 7    | High-level Insert/Update/Delete | Set-level operations, not row-by-row processing                                   |
 | 8    | Physical Data Independence      | Application logic unaffected by physical storage changes                          |
-| 9    | Logical Data Independence       | Application logic unaffected by logical schema changes (view changes)             |
+| 9    | Logical Data Independence       | Application logic unaffected by logical [schema](/glossary/) changes (view changes)             |
 | 10   | Integrity Independence          | Integrity constraints are part of the schema, not the application                 |
 | 11   | Distribution Independence       | Applications unaffected by data distribution                                      |
 | 12   | Nonsubversion                   | Low-level language cannot bypass integrity constraints                            |
@@ -65,10 +65,10 @@ The relational model uses precise terminology that SQL conflates:
 | --------------- | --------- | ------------------------------------- |
 | Relation        | Table     | A set of tuples (no duplicate tuples) |
 | Tuple           | Row       | An ordered list of values             |
-| Attribute       | Column    | A named position in a tuple           |
-| Domain          | Data type | A set of permissible values           |
+| [Attribute](/glossary/)       | Column    | A named position in a tuple           |
+| Domain          | [Data type](/glossary/) | A set of permissible values           |
 | Degree          | Arity     | Number of attributes in a relation    |
-| Cardinality     | Row count | Number of tuples in a relation        |
+| [Cardinality](/glossary/)     | Row count | Number of tuples in a relation        |
 
 </div>
 
@@ -119,7 +119,7 @@ Redundant attributes. For a relation `Employee(emp_id, ssn, name, dept)`:
 
 ### Candidate Key
 
-A candidate key is a **minimal** superkey -- removing any attribute destroys uniqueness. Every
+A [candidate key](/glossary/) is a **minimal** superkey -- removing any attribute destroys uniqueness. Every
 Relation has at least one candidate key (if it is a proper set).
 
 - `{emp_id}` -- candidate key
@@ -137,7 +137,7 @@ is a design choice, not a mathematical property. Convention:
 
 ### Foreign Key
 
-A foreign key is a set of attributes in one relation that references the primary key of another
+A [foreign key](/glossary/) is a set of attributes in one relation that references the primary key of another
 Relation. It enforces referential integrity: every value of the foreign key must exist as a value of
 the referenced primary key (or be NULL).
 
@@ -162,13 +162,13 @@ Referential actions:
 | `RESTRICT`    | Block the delete/update if child rows exist                         |
 | `SET NULL`    | Set the foreign key to NULL in child rows                           |
 | `SET DEFAULT` | Set the foreign key to its default value in child rows              |
-| `NO ACTION`   | Defer check to end of transaction (similar to RESTRICT in practice) |
+| `NO ACTION`   | Defer check to end of [transaction](/glossary/) (similar to RESTRICT in practice) |
 
 </div>
 
 ### Composite Key
 
-A composite key is a primary key consisting of two or more attributes. Common in association tables
+A [composite key](/glossary/) is a primary key consisting of two or more attributes. Common in association tables
 and many-to-many relationships:
 
 ```sql
@@ -216,7 +216,7 @@ SELECT * FROM Employee CROSS JOIN Department;
 :::
 
 :::caution
-With millions of rows, an accidental Cartesian product (missing JOIN condition) will produce
+With millions of rows, an accidental Cartesian product (missing [JOIN](/glossary/) condition) will produce
 Trillions of rows and exhaust memory.
 
 ### Join
@@ -228,7 +228,7 @@ Natural join, which matches on attributes with the same name.
 
 | Join Type   | Description                                                        |
 | ----------- | ------------------------------------------------------------------ |
-| Inner Join  | Returns tuples from both relations that satisfy the join condition |
+| [Inner Join](/glossary/)  | Returns tuples from both relations that satisfy the join condition |
 | Left Outer  | All tuples from left, matched tuples from right (NULL if no match) |
 | Right Outer | All tuples from right, matched tuples from left (NULL if no match) |
 | Full Outer  | All tuples from both relations (NULL where no match)               |
@@ -271,7 +271,7 @@ WHERE NOT EXISTS (
 
 ### Set Operations
 
-Relational algebra includes standard set operations (relations must be **union-compatible**: same
+Relational algebra includes standard set operations (relations must be **[union](/glossary/)-compatible**: same
 Degree and corresponding domains):
 
 - **Union** ($R \cup S$): all tuples from both relations, duplicates removed
@@ -305,7 +305,7 @@ JOIN Employee M ON E.manager_id = M.emp_id;
 
 ## Functional Dependencies
 
-A functional dependency (FD) is a constraint of the form $X \rightarrow Y$ Meaning "for any two
+A [functional dependency](/glossary/) (FD) is a constraint of the form $X \rightarrow Y$ Meaning "for any two
 Tuples, if they agree on all attributes in $X$ They must also agree on all attributes in $Y$." $X$ Is
 called the determinant.
 
@@ -515,7 +515,7 @@ A relation is in 5NF if it cannot be decomposed into smaller relations without l
 of dependency theory.
 
 In practice, 5NF violations are rare. They arise when a relation encodes a constraint that cannot be
-Expressed as a functional or multivalued dependency, such as a cyclic ternary relationship.
+Expressed as a functional or multivalued dependency, such as a cyclic ternary [relationship](/glossary/).
 
 ## Denormalisation
 
@@ -536,7 +536,7 @@ Workloads, strategic denormalisation trades write complexity for read performanc
    items inside the order document)
 3. **Copy fields:** duplicate a frequently-filtered field (e.g., `customer_name` in the `orders`
    table) to avoid joins
-4. **Materialised views:** precomputed query results that are refreshed on a schedule or trigger
+4. **Materialised views:** precomputed query results that are refreshed on a schedule or [trigger](/glossary/)
 
 ### Trade-offs
 
@@ -563,7 +563,7 @@ more expensive than the joins it eliminates.
 
 ## ER Diagrams
 
-Entity-Relationship (ER) diagrams are the standard notation for conceptual database design. They
+[Entity](/glossary/)-Relationship (ER) diagrams are the standard notation for conceptual database design. They
 Model entities (things), attributes (properties), and relationships (associations between entities).
 
 ### Notation
@@ -629,13 +629,13 @@ erDiagram
 
 Relational theory is like the rules of chess. The pieces (tables, rows, columns) have specific roles, and the rules (relational algebra) define how they can move. Understanding the theory does not mean memorizing formulas; it means understanding why the pieces move the way they do.
 
-Codd's rules are like the principles of good governance. They define what a relational database should guarantee: logical data independence, referential integrity, and consistent views. A database that follows these rules is like a government that follows its constitution: predictable, reliable, and trustworthy.
+Codd's rules are like the principles of good governance. They define what a [relational database](/glossary/) should guarantee: logical data independence, referential integrity, and consistent views. A database that follows these rules is like a government that follows its constitution: predictable, reliable, and trustworthy.
 
 ## Common Pitfalls
 
 ### Using Natural Keys When Surrogate Keys Are Appropriate
 
-A natural key like email address or national ID number may seem appealing, but it creates problems
+A [natural key](/glossary/) like email address or national ID number may seem appealing, but it creates problems
 when the value changes (requiring cascading updates across all referencing tables) or when the
 Domain is not truly unique (two people share an email during a migration). Surrogate keys
 (`BIGSERIAL`, `UUID`) are stable, never change, and simplify joins.

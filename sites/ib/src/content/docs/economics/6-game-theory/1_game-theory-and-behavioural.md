@@ -182,9 +182,9 @@ defect (risk-dominant). It illustrates the tension between safety and social coo
 
 ### Departures from Rationality
 
-Traditional (neoclassical) economics assumes that agents are **Homo economicus**: fully rational,
+Traditional (neoclassical) [economics](/glossary/) assumes that agents are **Homo economicus**: fully rational,
 Self-interested utility maximisers with perfect information, consistent preferences, and unlimited
-Cognitive capacity. Behavioural economics relaxes these assumptions, drawing on psychology and
+Cognitive capacity. Behavioural economics relaxes these assumptions, drawing on [psychology](/glossary/) and
 empirical evidence to model how people actually make decisions.
 
 ### Bounded Rationality
@@ -233,7 +233,7 @@ Potential losses and gains:
    `USD 100` is approximately twice the pleasure of gaining `USD 100`
 3. **Diminishing sensitivity**: the marginal impact of gains and losses decreases with distance from
    the reference point
-4. **Probability weighting**: people overweight small probabilities and underweight
+4. **Probability [weighting](/glossary/)**: people overweight small probabilities and underweight
    moderate-to-large probabilities (explaining both gambling behaviour and excessive insurance
    purchases)
 

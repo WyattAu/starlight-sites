@@ -21,7 +21,7 @@ import Citations from '@components/Citations.astro'
 JUnit 5 (Jupiter) is the standard testing framework for Java. It consists of three sub-projects:
 
 - **JUnit Platform**, the foundation for launching test frameworks on the JVM.
-- **JUnit Jupiter**, the programming model (annotations, assertions) and extension model.
+- **JUnit Jupiter**, the programming model ([annotations](/glossary/), assertions) and extension model.
 - **JUnit Vintage**, backward compatibility for running JUnit 3 and 4 tests.
 
 ### Core Annotations
@@ -185,7 +185,7 @@ class LifecycleTest {
 
 :::note
 Use `@TestInstance(Lifecycle.PER_CLASS)` to create a single instance shared across all test methods.
-This allows non-static `@BeforeAll`/`@AfterAll` methods, but tests share instance state, which can
+This allows non-[static](/glossary/) `@BeforeAll`/`@AfterAll` methods, but tests share instance state, which can
 Cause interference.
 :::
 
@@ -616,7 +616,7 @@ void shouldActivateUser() {
 
 ### JaCoCo
 
-JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments bytecode to track which
+JaCoCo (Java Code Coverage) is the standard coverage tool. It instruments [bytecode](/glossary/) to track which
 Lines, branches, and methods are exercised by tests.
 
 **Gradle configuration:**
@@ -707,7 +707,7 @@ tasks.check {
 | **Line coverage**        | Percentage of source lines exercised by tests         |
 | **Branch coverage**      | Percentage of `if`/`else` branches taken              |
 | **Method coverage**      | Percentage of methods called                          |
-| **Class coverage**       | Percentage of classes with at least one method called |
+| **[Class](/glossary/) coverage**       | Percentage of classes with at least one method called |
 | **Instruction coverage** | Percentage of bytecode instructions executed          |
 
 </div>

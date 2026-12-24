@@ -29,7 +29,7 @@ Sampling profilers, and explains the _why_ behind each tool"s design.
 
 ## pdb and breakpoint()
 
-The Python debugger (`pdb`) is a bytecode-level, line-oriented debugger implemented in pure Python.
+The Python debugger (`pdb`) is a [bytecode](/glossary/)-level, line-oriented debugger implemented in pure Python.
 It operates by manipulating the frame objects that CPython creates for each function call, setting
 `sys.settrace` callbacks that fire on every call, line, return, and exception event. Understanding
 this is critical: `pdb` is not a separate process observing your program. It is your program, with a
@@ -52,7 +52,7 @@ Does three things:
    event.
 
 Once the trace hook is active, execution halts at the next line and you are dropped into the pdb
-REPL.
+[REPL](/glossary/).
 
 Starting with Python 3.7, there is a cleaner built-in:
 
@@ -622,7 +622,7 @@ This produces a clean traceback with no mention of the original `ValueError`. Us
 the original exception is an implementation detail that would confuse the user or operator.
 
 The `__cause__` and `__context__` attributes are set by the interpreter. `__suppress_context__` is
-Set to `True` when you use `from e` or `from None`. Which tells the traceback formatter to prefer
+Set to `True` when you use `from e` or `from None`. Which tells the traceback [formatter](/glossary/) to prefer
 `__cause__` over `__context__`. You almost never need to manipulate these attributes directly, the
 `raise ... from` syntax handles everything.
 
@@ -762,7 +762,7 @@ with the least external interference from the OS scheduler, cache effects, and o
    allocator all have cold-start effects. `timeit` runs the setup once and then the statement
    multiple times. The first iteration of the statement may be slower due to cache coldness.
 
-4. **Garbage collection**: By default, `timeit` disables garbage collection during timing with
+4. **[Garbage collection](/glossary/)**: By default, `timeit` disables garbage collection during timing with
    `gc.disable()`. If your benchmark creates and discards many objects, this can produce
    misleadingly fast results. Use `timeit.timeit(..., setup="import gc; gc.enable()")` if GC is
    relevant to your measurement.
@@ -1193,7 +1193,7 @@ Tradeoffs:
 `breakpoint()` and `pdb.set_trace()` halt the process and wait for stdin. In a production service,
 This means the process hangs indefinitely, requests time out, and health checks fail. The fix is
 Simple: set `PYTHONBREAKPOINT=0` in your production environment. This makes all `breakpoint()` calls
-no-ops without requiring code changes. Better yet, use a linter rule that forbids `pdb` imports and
+no-ops without requiring code changes. Better yet, use a [linter](/glossary/) rule that forbids `pdb` imports and
 `breakpoint()` calls in production code paths.
 
 ### 2. Trusting cProfile for I/O-Bound Code
@@ -1296,8 +1296,8 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), [borrowing](/glossary/), and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async

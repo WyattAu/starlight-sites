@@ -49,7 +49,7 @@ Electrochemistry deals with the relationship between electrical energy and chemi
 - Standard electrode potential $E^\circ$ measures the tendency of a species to be reduced
 - Nernst equation relates cell potential to concentration: $E = E^\circ - \frac{RT}{nF} \ln Q$
 - Faraday's laws of electrolysis relate mass deposited to charge passed
-- Molar conductivity $\Lambda_m$ varies with concentration for weak electrolytes
+- [Molar conductivity](/glossary/) $\Lambda_m$ varies with concentration for weak electrolytes
 
 ## Worked Example 1, Galvanic Cell Potential
 

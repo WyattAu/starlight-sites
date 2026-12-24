@@ -20,7 +20,7 @@ description: "A-Level Geography Contemporary Urban Environments notes covering k
 
 ## Introduction
 
-Urbanisation is one of the defining processes of the modern era. For the first time in history, more
+[Urbanisation](/glossary/) is one of the defining processes of the modern era. For the first time in history, more
 people live in urban areas than in rural ones, approximately 56% of the global population in 2023,
 projected to reach 68% by 2050 (UN). This topic examines the patterns and processes of urbanisation,
 the physical and social character of urban environments, and the challenges and strategies
@@ -51,7 +51,7 @@ governed.
 | **Meta-city**                     | A city with a population exceeding 20 million (e.g., Tokyo-Yokohama, Greater Jakarta)                                              |
 | **Suburbanisation**               | The movement of people, employment, and facilities from the inner city to suburban areas                                           |
 | **Counter-urbanisation**          | The movement of people from urban areas to rural areas beyond the city"s commuter belt                                             |
-| **Re-urbanisation**               | The movement of people back into inner urban areas, often associated with regeneration and gentrification                          |
+| **Re-urbanisation**               | The movement of people back into inner urban areas, often associated with [regeneration](/glossary/) and gentrification                          |
 | **Social segregation**            | The separation of different social groups within a city, based on income, ethnicity, or other factors                              |
 | **Urban heat island (UHI)**       | The phenomenon where urban areas are significantly warmer than surrounding rural areas due to human activity and modified surfaces |
 | **Urban canyon**                  | A street flanked by tall buildings on both sides, affecting wind flow, temperature, and pollution dispersal                        |

@@ -18,7 +18,7 @@ import Citations from '@components/Citations.astro'
 
 ## OS Threads
 
-Rust's `std::thread` module provides a 1:1 mapping to OS threads. Each thread gets its own stack
+Rust's `std::thread` [module](/glossary/) provides a 1:1 mapping to OS threads. Each [thread](/glossary/) gets its own stack
 (default 8 MB on Linux, configurable) and is scheduled by the operating system.
 
 ### Spawning Threads
@@ -44,8 +44,8 @@ handle.join().unwrap();
 
 ### Moving Data into Threads
 
-The closure passed to `thread::spawn` must own all captured values or borrow them for `'static`. The
-`move` keyword transfers ownership into the thread's closure:
+The [closure](/glossary/) passed to `thread::spawn` must own all captured values or [borrow](/glossary/) them for `'static`. The
+`move` keyword transfers [ownership](/glossary/) into the thread's closure:
 
 ```rust
 use std::thread;
@@ -59,7 +59,7 @@ handle.join().unwrap();
 // s is no longer valid here, it was moved
 ```
 
-Without `move`. The closure would attempt to borrow `s`. But the borrow checker cannot guarantee That
+Without `move`. The closure would attempt to borrow `s`. But the [borrow checker](/glossary/) cannot guarantee That
 the spawned thread will not outlive `s` (the thread might run after `s` is dropped).
 
 ### Thread Return Values
@@ -111,7 +111,7 @@ assert_eq!(results, vec![3, 7, 5]);
 ```
 
 The key guarantee: all threads spawned within `scope` are joined before `scope` returns. This means
-Borrowed data is guaranteed to be valid for the lifetime of the scoped threads, eliminating the need
+Borrowed data is guaranteed to be valid for the [lifetime](/glossary/) of the scoped threads, eliminating the need
 for `'static` bounds.
 
 :::note
@@ -119,12 +119,12 @@ From the parent scope. They are safer (no `'static` requirement) and more ergono
 
 ## Message Passing
 
-Rust's channel implementation is based on the actor model, threads communicate by sending messages,
+Rust's [channel](/glossary/) implementation is based on the actor model, threads communicate by sending messages,
 Not by sharing memory.
 
 ### `mpsc` Channels
 
-`mpsc` stands for "multiple producer, single consumer." The standard library provides a bounded and
+`mpsc` stands for "multiple producer, single [consumer](/glossary/)." The standard library provides a bounded and
 Unbounded channel:
 
 ```rust
@@ -145,7 +145,7 @@ assert_eq!(received, "hello");
 
 ### Multiple Producers
 
-Clone the `Sender` to create multiple producers:
+[Clone](/glossary/) the `Sender` to create multiple producers:
 
 ```rust
 use std::sync::mpsc;
@@ -187,7 +187,7 @@ tx.send(1).unwrap();  // OK, buffer not full
 
 <div class="table-wrap">
 
-| Method                 | Behavior                                                         |
+| [Method](/glossary/)                 | Behavior                                                         |
 | ---------------------- | ---------------------------------------------------------------- |
 | `tx.send(val)`         | Blocks if bounded channel is full. Moves `val` into the channel. |
 | `rx.recv()`            | Blocks until a message is available or all senders are dropped.  |
@@ -200,7 +200,7 @@ tx.send(1).unwrap();  // OK, buffer not full
 
 ### `Mutex<T>`
 
-A mutual exclusion lock provides interior mutability, only one thread can access the data at a
+A mutual exclusion lock provides [interior mutability](/glossary/), only one thread can access the data at a
 Time:
 
 ```rust
@@ -227,7 +227,7 @@ assert_eq!(*counter.lock().unwrap(), 10);
 
 #### Mutex Poisoning
 
-If a thread panics while holding a `Mutex` lock, the mutex becomes **poisoned**. Subsequent calls to
+If a thread panics while holding a `Mutex` lock, the [mutex](/glossary/) becomes **poisoned**. Subsequent calls to
 `lock()` return `Err(PoisonError)`. This is a deliberate safety feature, it prevents you from
 Accessing potentially inconsistent state.
 
@@ -309,7 +309,7 @@ for handle in handles {
 
 `Arc` vs `Rc`:
 
-- `Arc` uses atomic operations for reference counting, thread-safe but slower.
+- `Arc` uses [atomic](/glossary/) operations for reference counting, thread-safe but slower.
 - `Rc` uses non-atomic reference counting, not thread-safe but faster.
 - `Rc` does not implement `Send` or `Sync`the compiler prevents cross-thread use.
 
@@ -378,7 +378,7 @@ fn reader() {
 
 :::caution
 Where one thread's write must be visible to another thread's read. Use `Release`/`Acquire` pairs for
-Correct visibility semantics. Use `SeqCst` when you are unsure, it is the safest but slowest
+Correct [visibility](/glossary/) semantics. Use `SeqCst` when you are unsure, it is the safest but slowest
 Option.
 
 ### Available Atomic Types
@@ -689,7 +689,7 @@ Coming from JavaScript's `Promise.race`.
 
 ### Data Races vs Race Conditions
 
-A **data race** is undefined behavior, two threads access the same memory location concurrently, at
+A **[data race](/glossary/)** is [undefined behavior](/glossary/), two threads access the same memory location concurrently, at
 least one of them writes, and there is no synchronization. Rust's type system prevents data races at
 Compile time (in safe code).
 
@@ -896,7 +896,7 @@ cannot see).
    suspended. Either use `tokio::sync::Mutex` or restructure the code to drop the lock before
    awaiting.
 
-3. **Deadlock with `Mutex` in async code.** Two tasks each lock one mutex and then try to lock the
+3. **[Deadlock](/glossary/) with `Mutex` in async code.** Two tasks each lock one mutex and then try to lock the
    other, classic deadlock. This is worse in async code because the executor cannot preempt the
    tasks. Always acquire locks in a consistent order, or use `try_lock` with backoff.
 

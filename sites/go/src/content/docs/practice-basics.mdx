@@ -52,7 +52,7 @@ Type of z: string, Value: hello
 a=int, b=float64, c=string
 ```
 
-**Key insight:** Go uses type inference to determine types from literals. `42` is an `int`, `3.14` is a `float64`, and `"hello"` is a `string`. You rarely need explicit type annotations.
+**Key insight:** Go uses [type inference](/glossary/) to determine types from literals. `42` is an `int`, `3.14` is a `float64`, and `"hello"` is a `string`. You rarely need explicit type annotations.
 
 ---
 
@@ -158,7 +158,7 @@ MyInt(42)
 Interface value: MyInt(42)
 ```
 
-**Key insight:** Go uses structural typing, any type that implements all methods of an interface automatically satisfies it. No explicit declaration needed.
+**Key insight:** Go uses structural typing, any type that implements all methods of an [interface](/glossary/) automatically satisfies it. No explicit declaration needed.
 
 ---
 
@@ -226,7 +226,7 @@ All workers finished
 
 ## Intuition
 
-**Go basics establish the foundation for all Go programming:** Types, functions, control flow, and error handling are the building blocks. Go's explicit error handling forces you to think about failure modes at every step.
+**Go basics establish the foundation for all Go programming:** Types, functions, control flow, and error handling are the building blocks. Go's [explicit error handling](/glossary/) forces you to think about failure modes at every step.
 
 **Why it matters:** Mastering Go basics enables you to write efficient, readable Go code that takes advantage of the language's simplicity and performance.
 
@@ -236,12 +236,12 @@ All workers finished
 
 **Ignoring error returns:** Go functions that can fail return error values. Forgetting to check `if err != nil` means silent failures that are hard to debug. Always handle errors explicitly, the linter will flag unchecked errors.
 
-**Confusing value receivers with pointer receivers:** Methods on value receivers operate on copies of the struct. Methods on pointer receivers modify the original. If your method needs to modify state, use a pointer receiver. Mixing receiver types inconsistently causes subtle bugs.
+**Confusing value receivers with [pointer](/glossary/) receivers:** Methods on value receivers operate on copies of the [struct](/glossary/). Methods on pointer receivers modify the original. If your [method](/glossary/) needs to modify state, use a pointer receiver. Mixing receiver types inconsistently causes subtle bugs.
 
-**Overusing `init()` functions:** Package-level `init()` runs automatically and implicitly. This makes control flow hard to follow and testing difficult. Prefer explicit initialization through constructors or dependency injection.
+**Overusing `init()` functions:** [Package](/glossary/)-level `init()` runs automatically and implicitly. This makes control flow hard to follow and testing difficult. Prefer explicit initialization through constructors or dependency injection.
 
 ## Cross-References
 
 - **[Types and Variables](/basics/types-and-variables/):** Detailed notes on Go types and variable declarations.
-- **[Functions](/basics/functions/):** Function definitions and method receivers.
+- **[Functions](/basics/functions/):** [Function](/glossary/) definitions and method receivers.
 - **[Control Flow](/basics/control-flow/):** Loops, conditionals, and switch statements.

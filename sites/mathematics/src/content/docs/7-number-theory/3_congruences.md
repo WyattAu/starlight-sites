@@ -41,7 +41,7 @@ $ac - bd = ac - bc + bc - bd = c(a-b) + b(c-d)$. $\blacksquare$
 
 Consequences: powers reduce freely; $a \equiv b \pmod n \Rightarrow a^k \equiv b^k$; and
 polynomials with integer coefficients preserve congruence. This is what makes "reduce as you go"
-legal in exponent calculations.
+legal in [exponent](/glossary/) calculations.
 
 **Warning (division).** Congruence does **not** respect division in general: from
 $ac \equiv bc \pmod n$ you can conclude $a \equiv b \pmod{n/\gcd(c,n)}$, and only $a \equiv b$
@@ -104,7 +104,7 @@ Squares mod 4 are 0 and 1, so a sum of two squares is $0, 1$ or $2 \pmod 4$; nev
 
 ### 3.x A Supply-and-Demand Check
 
-Residue classes are preserved by polynomial evaluation: if $a \equiv b \pmod n$ then $f(a) \equiv f(b) \pmod n$ for any integer polynomial $f$. Verify for $f(x) = x^2 + x + 1$ with $a = 2$, $b = 5$, $n = 3$ before using it in proofs.
+Residue classes are preserved by [polynomial](/glossary/) evaluation: if $a \equiv b \pmod n$ then $f(a) \equiv f(b) \pmod n$ for any integer polynomial $f$. Verify for $f(x) = x^2 + x + 1$ with $a = 2$, $b = 5$, $n = 3$ before using it in proofs.
 
 $$
 a \equiv b \pmod n, \quad c \equiv d \pmod n \Longrightarrow ac \equiv bd \pmod n

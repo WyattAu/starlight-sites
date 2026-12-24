@@ -25,7 +25,7 @@ Attempt these from memory *before* reading.
 - What are the allowed values of $l$ and $m$?
 - What is the magnitude of $\mathbf{L}$ in the state with quantum number $l$?
 - How many states have a given $n$ in hydrogen?
-- What does the Bohr model predict for the ground-state angular momentum, and
+- What does the [Bohr model](/glossary/) predict for the ground-state [angular momentum](/glossary/), and
   what is it actually?
 
 Check your answers against the text. Prompt 5 is the one that matters most,
@@ -33,7 +33,7 @@ because the two answers differ and the difference is measurable.
 
 ## Motivation: the algebra does all the work
 
-The striking thing about angular momentum in quantum mechanics is not that it
+The striking thing about angular [momentum](/glossary/) in quantum mechanics is not that it
 is quantised. It is that the quantisation follows from three commutation
 relations,
 
@@ -194,7 +194,7 @@ $m_{\min} = -l$ So $N = 2l$ Meaning $2l$ must be a non-negative integer. Therefo
 $l = 0, 1/2, 1, 3/2, \ldots$ and $m$ takes $2l+1$ values from $-l$ to $l$. $\blacksquare$
 
 For orbital angular momentum (defined as
-$\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$), The wave function must be
+$\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$), The [wave function](/glossary/) must be
 single-valued under a full rotation $\phi \to \phi + 2\pi$. This requires
 $e^{im\phi} = e^{im(\phi+2\pi)}$ So $m$ must be an integer, which restricts $l$ to integers.
 
@@ -365,7 +365,7 @@ $r = 0$ And $r = \infty$). The total number of nodes in the full wave function i
 with The general property that the $n$-th energy eigenstate has $n - 1$ nodes.
 
 **Fine structure.** The non-relativistic Schrodinger equation gives energy levels depending only on
-$n$. Relativistic corrections (spin-orbit coupling, Darwin term, kinetic energy correction) split
+$n$. Relativistic corrections (spin-orbit coupling, Darwin term, [kinetic energy](/glossary/) correction) split
 these Into fine structure multiplets, removing the $l$-degeneracy. The fine structure shift is of
 order $\alpha^2 E_n$ where $\alpha \approx 1/137$ is the fine structure constant.
 
@@ -408,7 +408,7 @@ hydrogen spectrum clean enough to be the standard first example.
   precision is still the standard test of bound-state QED.
 - **The proton radius puzzle.** Muonic hydrogen gives a proton radius about
   4% smaller than electronic hydrogen does, and resolving whether that is new
-  physics or a systematic took a decade of work.
+  physics or a systematic took a decade of [work](/glossary/).
 - **Rydberg atoms.** Large-$n$ hydrogen-like atoms have enormous dipoles and
   long lifetimes, and are now used as qubits and as electric-field sensors.
 - **Angular momentum coupling.** Real atoms have many electrons, and the
@@ -496,7 +496,7 @@ $$
 
 and since translating twice covers the same physics twice,
 $\hat{T}(a)$ is unitary. A unitary family satisfying that law must be the
-exponential of a Hermitian generator. For infinitesimal displacement,
+exponential of a Hermitian generator. For infinitesimal [displacement](/glossary/),
 
 $$
 \hat{T}(\delta a) = \hat{I} - \frac{i\,\delta a}{\hbar}\,\hat{P},
@@ -625,7 +625,7 @@ $$
 $$
 
 and for a free particle the second line says $\langle p\rangle$ never
-changes. Newton's first law is the classical shadow of translation symmetry,
+changes. [Newton's first law](/glossary/) is the classical shadow of translation symmetry,
 arrived at by the same commutator chain rather than by a new postulate. The
 shadow is faithful while the wave packet stays narrow and $V$ is nearly
 linear across it; a spread packet in a curved potential has
@@ -791,7 +791,7 @@ in the universe, and radio astronomy acquired its most reliable yardstick.
 
 **Why the line maps the galaxy.** Radio emission at 21 cm sails through the
 dust that extinguishes visible light, so it reports neutral hydrogen along
-the whole sight line. Each cloud's Doppler shift gives its radial velocity
+the whole sight line. Each cloud's Doppler shift gives its radial [velocity](/glossary/)
 via $v_r/c = \Delta\nu/\nu$, and assembling many sight lines reconstructs
 the galactic rotation curve. Those curves stay flat at large radius instead
 of decaying Keplerian, which means enclosed mass keeps growing far beyond

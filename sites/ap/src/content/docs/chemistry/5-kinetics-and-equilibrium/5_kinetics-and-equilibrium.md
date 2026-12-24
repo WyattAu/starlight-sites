@@ -216,7 +216,7 @@ The slowest step in the mechanism determines the overall rate law.
 
 1. The elementary steps must sum to the overall reaction.
 2. The rate law derived from the rate-determining step must agree with the experimental rate law.
-3. If a fast equilibrium precedes the slow step, use the equilibrium approximation to express
+3. If a fast [equilibrium](/glossary/) precedes the slow step, use the equilibrium approximation to express
    intermediates in terms of reactants.
 :::
 
@@ -702,7 +702,7 @@ Determine the rate law and rate constant.
    with $100 \mathrm{ mL}$ of $0.010 \mathrm{ M  \mathrm{NaCl}}$?
    $K_{sp}(\mathrm{AgCl)} = 1.8 \times 10^{-10}$.
 
-4. Explain how Le Chatelier's principle applies when the volume of the container is decreased for
+4. Explain how [Le Chatelier's principle](/glossary/) applies when the volume of the container is decreased for
    the reaction $\mathrm{N_2(g)} + 3\mathrm{H_2(g) \rightleftharpoons 2\mathrm{NH_3(g)}}$.
 
 5. For a reaction with $\Delta H = -92 \mathrm{ kJ/mol}$ What happens to $K$ when the temperature
@@ -999,7 +999,7 @@ $$
 
 ## Intuition
 
-Chemistry studies how atoms combine and react to form everything around us. The periodic table organises elements by their properties, chemical bonds hold molecules together, and reactions transform one substance into another. From the air we breathe to the food we eat, chemistry explains the material basis of life and the principles behind countless technologies.
+Chemistry studies how atoms combine and react to form everything around us. The [periodic table](/glossary/) organises elements by their properties, chemical bonds hold molecules together, and reactions transform one substance into another. From the air we breathe to the food we eat, chemistry explains the material basis of life and the principles behind countless technologies.
 
 ## Cross-References
 

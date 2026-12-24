@@ -1240,7 +1240,7 @@ $10\ \mathrm{g\ CO_2\ m^{-2}\ h^{-1}}$ and the greenhouse floor area is $200\ \m
 
 $\mathrm{CO_2}$ consumed per hour $= 10 \times 200 = 2000\ \mathrm{g\ h^{-1}}$.
 
-At standard conditions, 1 mole $\mathrm{CO_2} = 44\ \mathrm{g}$ And 1 mole of gas occupies
+At [standard conditions](/glossary/), 1 mole $\mathrm{CO_2} = 44\ \mathrm{g}$ And 1 mole of gas occupies
 approximately $24\ \mathrm{dm^3}$.
 
 Volume of $\mathrm{CO_2}$ consumed per hour
@@ -1756,7 +1756,7 @@ suppresses photorespiration:
    at a high concentration around Rubisco.
 4. **Calvin cycle**: the concentrated $\mathrm{CO_2}$ enters the Calvin cycle in the bundle sheath
    cells.
-5. **Regeneration**: the 3-carbon product (pyruvate) returns to the mesophyll cells and is converted
+5. **[Regeneration](/glossary/)**: the 3-carbon product (pyruvate) returns to the mesophyll cells and is converted
    back to PEP (using ATP).
 
 **Advantages of C4 photosynthesis:**

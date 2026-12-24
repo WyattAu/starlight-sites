@@ -21,7 +21,7 @@ categories:
 
 ## ExUnit Framework
 
-ExUnit is the built-in testing framework for Elixir. It ships with the language and provides
+[ExUnit](/glossary/) is the built-in testing framework for [Elixir](/glossary/). It ships with the language and provides
 everything needed for unit testing, integration testing, and doctests.
 
 ### Test File Structure
@@ -73,7 +73,7 @@ end
 
 ### assert and refute
 
-`assert` passes if the expression is truthy. `refute` passes if the expression is falsy:
+`assert` passes if the [expression](/glossary/) is truthy. `refute` passes if the expression is falsy:
 
 ```elixir
 test "assert examples" do
@@ -118,7 +118,7 @@ end
 
 ### assert_receive
 
-`assert_receive` verifies that a specific message arrives in the process mailbox:
+`assert_receive` verifies that a specific message arrives in the [process](/glossary/) mailbox:
 
 ```elixir
 test "process sends a message" do
@@ -616,7 +616,7 @@ MIX_ENV=prod mix release
 
 ### Creating a Release
 
-Releases package your application into a self-contained directory that includes the BEAM VM, your
+Releases package your [application](/glossary/) into a self-contained directory that includes the [BEAM](/glossary/) VM, your
 application, and all dependencies:
 
 ```elixir
@@ -727,7 +727,7 @@ During a hot upgrade:
 - Messages are serialized and deserialized if needed
 - The system never goes down
 
-The `code_change/3` callback in GenServer handles state transformation between versions:
+The `code_change/3` callback in [GenServer](/glossary/) handles state transformation between versions:
 
 ```elixir
 defmodule MyServer do
@@ -836,7 +836,7 @@ volumes:
 
 ### Multi-stage Builds
 
-Multi-stage builds keep the final image small by separating build dependencies from runtime:
+Multi-stage builds keep the final image small by separating build dependencies from [runtime](/glossary/):
 
 ```bash
 # Build
@@ -931,7 +931,7 @@ Trade-offs:
 Elixir provides a comprehensive testing and deployment story:
 
 - ExUnit provides `test`, `describe`, `assert`, `refute`, `assert_raise`, `assert_receive`
-- `setup` and `setup_all` provide per-test and per-module hooks
+- `setup` and `setup_all` provide per-test and per-[module](/glossary/) hooks
 - Doctests extract examples from `@doc` and run them as tests
 - Mox generates type-safe mocks from behaviours
 - StreamData enables property-based testing with automatic shrinking

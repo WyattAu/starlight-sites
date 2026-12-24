@@ -975,7 +975,7 @@ implementation, and key applications.
 
 - **[Classes and Inheritance](/dart/04-object-oriented/classes-and-inheritance/):** Foundational OOP concepts that class modifiers extend and restrict.
 - **[Error Handling](/dart/error-handling/):** Sealed class hierarchies for exhaustive exception handling patterns.
-- **[Variables](/dart/03-basics/variables/):** Type specifiers and null safety concepts underlying modifier design.
+- **[Variables](/dart/03-basics/variables/):** Type specifiers and [null safety](/glossary/) concepts underlying modifier design.
 - **[Best Practices](/dart/best-practices/):** API boundary best practices that motivate modifier usage.
 
 ## Related in this track

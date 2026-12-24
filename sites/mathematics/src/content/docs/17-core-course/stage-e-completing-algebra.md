@@ -21,7 +21,7 @@ permanent feature rather than a surprise). The naive conjectures: invent
 a root ad hoc whenever one is needed, or declare such equations
 meaningless. Both fail the same way: algebra wants *systems*, so you need
 not just one root of one equation but a closed arithmetic in which
-polynomial questions have polynomial answers. Stage E builds that
+[polynomial](/glossary/) questions have polynomial answers. Stage E builds that
 system in three moves: polynomials rebuilt as formal objects, a new
 number constructed as pairs with a forced multiplication rule, and the
 fundamental theorem of algebra *declared*: the course map's ledger
@@ -29,7 +29,7 @@ opens its longest debt, with Stage K named as the payee, roughly forty
 chapters later.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">A
-polynomial is its coefficient sequence, not its graph; a number is its
+polynomial is its coefficient [sequence](/glossary/), not its graph; a number is its
 arithmetic, not its size; and the fundamental theorem of algebra is the
 promise that the pair-built system you construct in this stage is the
 last system algebra will ever demand, a promise proved in Stage K and
@@ -49,7 +49,7 @@ proportionality test. The prose proofs stand alone.
 
 ## 1. Polynomials as Formal Objects
 
-**The naive conjecture.** A polynomial *is* its function: the object
+**The naive conjecture.** A polynomial *is* its [function](/glossary/): the object
 and the rule that evaluates it are the same thing. Stage C built
 $\mathbb{Z}/2$ (Section 5), and it refutes this in a two-element world:
 on ${[0], [1]}$, the polynomial $x \times x + x$ evaluates to $[0]$
@@ -100,7 +100,7 @@ coefficient of $x^k$ in a product is $\sum_{i + j = k} a_i \times b_j$
 : exactly what expanding $(a_0 + a_1 x + \dots)(b_0 + b_1 x + \dots)$
 and collecting powers of $x$ produces.
 
-**Theorem (degree of a product).** Over an integral domain (Stage C's
+**Theorem (degree of a product).** Over an [integral](/glossary/) [domain](/glossary/) (Stage C's
 $\mathbb{Z}$ qualifies: no zero divisors, Section 5's Problem 5), the
 degree of a product is the sum of the degrees.
 
@@ -294,7 +294,7 @@ the same shape.)
 polynomial splitting into linear factors:
 
 - **Eigenvalues always exist**: Stage F's characteristic polynomial of
-  any complex-linear operator has a root, so eigenvector chains never
+  any complex-linear operator has a root, so [eigenvector](/glossary/) chains never
   dead-end (Stage F's eigenvector chapter consumes this).
 - **Every polynomial of degree $n$ has exactly $n$ roots counted with
   multiplicity**: the factorization $f = c \times \prod (x - z_k)$
@@ -309,7 +309,7 @@ polynomial splitting into linear factors:
 
 **Ponder.** Before reading on: the declaration says Stage K will prove
 this using complex analysis, a theory of *differentiating* functions
-like $z \mapsto z^2 + 1$. Why would differentiation be the tool for a
+like $z \mapsto z^2 + 1$. Why would [differentiation](/glossary/) be the tool for a
 theorem about roots? Attempt a one-sentence guess before revealing.
 
 <details class="wn-spoiler">
@@ -409,7 +409,7 @@ b^2}\right)$; the product is $(1, 0)$ by direct expansion. **4.**
 Root form: every nonconstant complex polynomial has a complex root;
 factor form: complete splitting into linear factors. **5.** Stage K3
 pays it, with the rigidity of complex differentiation (Liouville's
-consequence); it licenses eigenvalue existence (Stage F) and the
+consequence); it licenses [eigenvalue](/glossary/) existence (Stage F) and the
 $n$-roots-with-multiplicity count, hence conjugate-pair real
 factorizations.
 

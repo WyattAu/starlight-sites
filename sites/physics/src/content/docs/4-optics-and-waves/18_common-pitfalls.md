@@ -34,7 +34,7 @@ description: "- Fraunhofer (far-field) patterns are Fourier transforms; Fresnel 
 - **Forgetting that the Airy pattern involves $J_1$ Not $J_0$.** The first zero of $J_1(x)$ is at
   $x = 3.832$ Not at $x = 2.405$ (which is the first zero of $J_0$).
 
-- **Confusing phase velocity and group velocity.** Phase velocity is $v_p = \omega/k$ while group
+- **Confusing phase [velocity](/glossary/) and group velocity.** Phase velocity is $v_p = \omega/k$ while group
   velocity is $v_g = d\omega/dk$. In a dispersive medium these differ. Information and energy
   travel at the group velocity, not the phase velocity.
 
@@ -59,7 +59,7 @@ description: "- Fraunhofer (far-field) patterns are Fourier transforms; Fresnel 
 - **Neglecting polarisation in reflection and transmission.** The Fresnel equations for
   $s$-polarised and $p$-polarised light give different reflection coefficients. At the
   Brewster angle, $R_p = 0$ while $R_s \neq 0$. Using the wrong polarisation in calculations
-  leads to incorrect power budgets.
+  leads to incorrect [power](/glossary/) budgets.
 
 - **Assuming all sources are coherent.** Most natural sources (thermal, LED) are incoherent or
   partially coherent. Interference fringes require coherence. The visibility of fringes is

@@ -93,7 +93,7 @@ cortisol release.
 
 ### Beck's Cognitive Triad (1967)
 
-Aaron Beck proposed that depression is caused by systematic negative patterns of thinking. The core
+Aaron Beck proposed that depression is caused by systematic negative patterns of thinking. The [core](/glossary/)
 of Beck's theory is the **cognitive triad**: three types of negative beliefs about the self, the
 world, and the future.
 
@@ -259,7 +259,7 @@ combination approaches showed the greatest improvement.
 
 </details>
 
-For an overview of abnormal psychology topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
+For an overview of abnormal [psychology](/glossary/) topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
 
 ## Common Pitfalls
 

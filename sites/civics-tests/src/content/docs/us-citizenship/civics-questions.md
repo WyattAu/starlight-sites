@@ -21,15 +21,15 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
    - The Constitution
 
 2. What do we call the first ten amendments to the Constitution?
-   - The Bill of Rights
+   - The [Bill of Rights](/glossary/)
 
-3. What is one right or freedom from the First Amendment?
+3. What is one right or freedom from the [First Amendment](/glossary/)?
    - Speech, religion, press, assembly, petition
 
 4. How many amendments does the Constitution have?
    - 27
 
-5. What did the Declaration of Independence do?
+5. What did the [Declaration of Independence](/glossary/) do?
    - Announced our independence from Great Britain
 
 ### System of Government
@@ -38,15 +38,15 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
    - Legislative, Executive, Judicial
 
 7. What part of the government makes the laws?
-   - Congress (Legislative)
+   - [Congress](/glossary/) (Legislative)
 
 8. What are the two parts of the U.S. Congress?
-   - Senate and House of Representatives
+   - [Senate](/glossary/) and [House of Representatives](/glossary/)
 
 9. How many U.S. Senators are there?
    - 100
 
-10. We elect a President for how many years?
+10. We elect a [President](/glossary/) for how many years?
     - Four years
 
 ### Rights and Responsibilities
@@ -75,10 +75,10 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 
 ### 1800s
 
-17. What was one important thing that Abraham Lincoln did?
-    - Freed the slaves, saved the Union, led the country during the Civil War
+17. What was one important thing that [Abraham Lincoln](/glossary/) did?
+    - Freed the slaves, saved the Union, led the country during the [Civil War](/glossary/)
 
-18. What did the Emancipation Proclamation do?
+18. What did the [Emancipation Proclamation](/glossary/) do?
     - Freed the slaves in the Confederacy
 
 19. What did Susan B. Anthony do?
@@ -87,7 +87,7 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 ### Recent History
 
 20. What movement tried to end racial discrimination?
-    - Civil rights movement
+    - [Civil rights](/glossary/) movement
 
 21. What did Martin Luther King Jr. do?
     - Fought for civil rights through nonviolent protest
@@ -112,12 +112,12 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
     - July 4
 
 27. Name two national U.S. holidays.
-    - New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas
+    - New Year's Day, Martin Luther King Jr. Day, Presidents' Day, [Memorial Day](/glossary/), Independence Day, Labor Day, Columbus Day, [Veterans Day](/glossary/), Thanksgiving, Christmas
 
 ### Symbols
 
 28. What is the name of the national anthem?
-    - The Star-Spangled Banner
+    - [The Star-Spangled Banner](/glossary/)
 
 29. Why does the flag have 50 stars?
     - Because there are 50 states
@@ -147,7 +147,7 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 
 ### Part 2: Written Answers
 
-1. What is one right from the First Amendment?
+1. What is one right from the First [Amendment](/glossary/)?
 2. What are the three branches of government?
 3. Who was President during World War II?
 

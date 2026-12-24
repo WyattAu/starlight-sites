@@ -17,8 +17,8 @@ description: "Rust' s borrowing rules state that a shared reference () is immuta
 
 ## The Shared Reference Contract
 
-Rust's borrowing rules state that a shared reference (`&T`) is immutable, you cannot modify the
-Data through it. This is a compile-time guarantee that prevents data races and enables safe
+Rust's [borrowing](/glossary/) rules state that a shared reference (`&T`) is immutable, you cannot modify the
+Data through it. This is a compile-time guarantee that prevents [data races](/glossary/) and enables safe
 Concurrency. However, there are legitimate cases where you need to mutate data through a shared
 Reference. Interior mutability types provide this capability while maintaining safety guarantees.
 
@@ -147,7 +147,7 @@ assert_eq!(cell.take(), "");  // String::default()
 
 ### `Cell` Use Cases
 
-**1. Reference Counting:**
+**1. [Reference Counting](/glossary/):**
 
 `Rc` uses `Cell` internally for the reference count:
 
@@ -254,7 +254,7 @@ assert_eq!(*borrow3, vec![1, 2, 3, 4]);
 
 ### `Ref` and `RefMut` Guards
 
-`Ref<T>` and `RefMut<T>` are RAII guards that track the borrow. When the guard is dropped, the
+`Ref<T>` and `RefMut<T>` are [RAII](/glossary/) guards that track the borrow. When the guard is dropped, the
 Borrow count is decremented:
 
 ```rust
@@ -683,7 +683,7 @@ Use `Mutex<T>` when:
 
 8. **Overusing interior mutability.** Interior mutability should be a deliberate design choice, not
    a default. If you find yourself wrapping everything in `RefCell`. Consider restructuring your
-   ownership model. Interior mutability hides mutation from the type system, making code harder to
+   [ownership](/glossary/) model. Interior mutability hides mutation from the type system, making code harder to
    reason about.
 
 9. **`LazyLock` initialization panics.** If the initialization closure panics, the `LazyLock` enters
@@ -971,7 +971,7 @@ implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async

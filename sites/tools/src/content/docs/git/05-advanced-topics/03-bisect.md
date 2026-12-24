@@ -24,7 +24,7 @@ categories:
 
 ## Binary Search for Bugs
 
-`git bisect` uses **binary search** to find the specific commit that introduced a bug. Given a
+`git bisect` uses **binary search** to find the specific [commit](/glossary/) that introduced a bug. Given a
 known-good commit and a known-bad commit, it checks out commits between them, narrowing the range by
 half each iteration until it identifies the exact culprit.
 

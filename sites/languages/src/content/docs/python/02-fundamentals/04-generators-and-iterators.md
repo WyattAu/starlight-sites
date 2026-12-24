@@ -74,7 +74,7 @@ while True:
 ```
 
 This is not an approximation or simplification -- it is the literal translation that CPython
-Performs. The bytecode for a `for` loop consists of `GET_ITER` (calls `__iter__`), followed by a
+Performs. The [bytecode](/glossary/) for a `for` loop consists of `GET_ITER` (calls `__iter__`), followed by a
 Loop of `FOR_ITER` (calls `__next__`) and `JUMP_BACK`. When `StopIteration` is raised, `FOR_ITER`
 Pops the iterator and jumps to the block after the loop.
 
@@ -319,7 +319,7 @@ The execution model is critical to understand. The generator function's body is 
 Frame object (a code execution frame, the same mechanism Python uses for function call stacks). When
 `next(gen)` is called, CPython resumes execution of the frame from where it last suspended, executes
 until it hits the next `yield`Saves the frame state (local variables, instruction pointer, stack),
-And returns the yielded value. This is not threading or coroutines in the async sense -- it is
+And returns the yielded value. This is not threading or [coroutines](/glossary/) in the async sense -- it is
 Cooperative multitasking within a single thread, controlled entirely by explicit `next()` calls.
 
 ### How Generators Differ from Regular Functions

@@ -23,7 +23,7 @@ categories:
 
 The C++ Standard does not prescribe a calling convention [N4950 §8.4.4]. On x86-64 Linux and macOS,
 The **System V AMD64 ABI** governs how functions pass arguments, return values, and manage the
-Stack. On x86-64 Windows, the **Microsoft x64 ABI** is used instead.
+[Stack](/glossary/). On x86-64 Windows, the **Microsoft x64 ABI** is used instead.
 
 ## 2.1 System V AMD64 ABI: Argument Passing
 
@@ -40,7 +40,7 @@ Determines which registers or stack slots receive each argument:
 
 </div>
 
-The first 6 INTEGER-class arguments go into RDI, RSI, RDX, RCX, R8, R9 (in order). The first 8
+The first 6 INTEGER-[class](/glossary/) arguments go into RDI, RSI, RDX, RCX, R8, R9 (in order). The first 8
 SSE-class (floating-point) arguments go into XMM0 through XMM7. If both integer and floating-point
 Registers are exhausted, remaining arguments are pushed onto the stack.
 
@@ -52,7 +52,7 @@ Each argument type is classified according to the System V ABI classification ru
 1. If the type is `__int128`. The eightbyte containing the lower 64 bits is INTEGER, and the eightbyte
    containing the upper 64 bits is INTEGER.
 2. If the type is `__m256` or `__m512`. All eightbytes are SSE.
-3. If the type is a structure or array, recursively classify each eightbyte (8-byte chunk).
+3. If the type is a structure or [array](/glossary/), recursively classify each eightbyte (8-byte chunk).
 4. If the type is smaller than 8 bytes and fits in a register, classify the whole type.
 5. If any eightbyte is classified differently from the others, or if the type exceeds 2 eightbytes
    (16 bytes), the entire argument is classified as MEMORY.
@@ -106,7 +106,7 @@ does not follow argument order in a single sequence, the two banks are tracked i
 | `bool``char``int``long``long long`Pointers      | RAX                                                        |
 | `float``double`                                 | XMM0                                                       |
 | Small structs (≤ 16 bytes, fitting 2 registers) | RAX + RDX                                                  |
-| Large structs (> 16 bytes)                      | Hidden first argument (pointer to caller-allocated memory) |
+| Large structs (> 16 bytes)                      | Hidden first argument ([pointer](/glossary/) to caller-allocated memory) |
 
 </div>
 
@@ -121,7 +121,7 @@ Not via hidden pointer.
 
 **Proof:**
 
-1. By the System V ABI classification algorithm, a 16-byte struct composed of two INTEGER eightbytes
+1. By the System V ABI classification [algorithm](/glossary/), a 16-byte struct composed of two INTEGER eightbytes
    has classification (INTEGER, INTEGER).
 2. The aggregate classification for two eightbytes is MEMORY only if they have different classes or
    the type exceeds 16 bytes. Since both are INTEGER and the total size is exactly 16 bytes, the
@@ -147,7 +147,7 @@ Register passing.
 
 ## 2.3 Stack Frame Layout
 
-At function entry, the x86-64 stack frame looks like:
+At [function](/glossary/) entry, the x86-64 stack frame looks like:
 
 ```
 High Addresses
@@ -234,7 +234,7 @@ Variables without modifying RSP, avoiding the overhead of stack pointer manipula
 ```
 
 :::caution
-Signal handlers and interrupt contexts may clobber the red zone. Compiler flags like `-mno-red-zone`
+Signal handlers and interrupt contexts may clobber the red zone. [Compiler](/glossary/) flags like `-mno-red-zone`
 (used in OS kernels and JIT compilers) disable this optimization.
 :::
 
@@ -280,7 +280,7 @@ other will crash or corrupt memory.
 | Shadow space              | Not required                                     | 32 bytes (caller-allocated, always present) |
 | Stack alignment at `CALL` | 16-byte aligned                                  | 16-byte aligned                             |
 | Return in RAX             | Integer/scalar                                   | Integer/scalar                              |
-| `va_list` implementation  | Register save area (array of GP + SSE registers) | Single pointer (char\*)                     |
+| `va_list` implementation  | Register save area (array of GP + SSE registers) | Single pointer ([char](/glossary/)\*)                     |
 | Callee-saved registers    | RBX, RBP, R12–R15                                | RBX, RBP, RDI, RSI, R12–R15                 |
 | Red zone                  | 128 bytes below RSP                              | None                                        |
 | Struct return (> 8B)      | Hidden pointer in RDI                            | Hidden pointer in RCX                       |
@@ -394,7 +394,7 @@ System APIs.
 
 | Attribute    | Argument Passing          | Stack Cleanup | Use Case                         |
 | :----------- | :------------------------ | :------------ | :------------------------------- |
-| `__cdecl`    | Stack (right to left)     | Caller        | C default; variable-argument fns |
+| `__cdecl`    | Stack (right to left)     | Caller        | C default; [variable](/glossary/)-argument fns |
 | `__stdcall`  | Stack (right to left)     | Callee        | Win32 API                        |
 | `__fastcall` | ECX, EDX, then stack      | Callee        | Performance-critical             |
 | `__thiscall` | ECX = `this`Rest on stack | Callee        | C++ member functions (MSVC)      |
@@ -536,7 +536,7 @@ extern "C" long takes_seven(long a, long b, long c, long d,
 **Proof:**
 
 1. By the Intel SDM, `movaps` requires a 16-byte aligned memory operand. If the effective address is
-   not divisible by 16, a `#GP` (General Protection) exception is generated.
+   not divisible by 16, a `#GP` (General Protection) [exception](/glossary/) is generated.
 2. After `CALL`, `RSP ≡ 8 (mod 16)`. If the callee stores a local variable at `[rsp]` and then loads
    it with `movaps`. The address is 8 mod 16, fault.
 3. The prologue must adjust RSP by at least 8 bytes to restore 16-byte alignment: `sub rsp, 8` (or
@@ -762,7 +762,7 @@ Register arguments must be written to memory before the callee can access them.
   MEMORY, forcing them onto the stack. The Microsoft x64 ABI does not support AVX-512 register
   passing at all.
 - **Variadic functions with non-POD types.** Passing objects with non-trivial destructors through
-  `...` is undefined behavior. Use `std::initializer_list` or variadic templates instead.
+  `...` is undefined behavior. Use `std::initializer_list` or [variadic templates](/glossary/) instead.
 - **Assuming callee-saved XMM registers on Linux.** Under System V, all XMM registers are
   caller-saved. If you need XMM values preserved across a call, you must save them yourself.
 - **Struct classification surprises.** A small struct with mixed INTEGER and SSE fields is passed on

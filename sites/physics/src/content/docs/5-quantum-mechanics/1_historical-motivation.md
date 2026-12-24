@@ -24,7 +24,7 @@ By the late 19th century, classical physics could not explain several phenomena:
 **Blackbody radiation.** The Rayleigh-Jeans law predicted infinite energy at short wavelengths (the
 "ultraviolet catastrophe"). Experiment showed a peak that shifts with temperature.
 
-**Photoelectric effect.** Classical theory predicted that the kinetic energy of emitted electrons
+**Photoelectric effect.** Classical theory predicted that the [kinetic energy](/glossary/) of emitted electrons
 Depends on the intensity of light. Experiment showed on the frequency.
 
 **Atomic spectra.** Atoms emit light at discrete frequencies, not the continuous spectrum predicted
@@ -36,11 +36,11 @@ Spiral into the nucleus.
 ### 1.2 Key Experiments
 
 **Planck's quantisation (1900).** Blackbody radiation is explained by assuming energy is emitted in
-Discrete quanta: $E = h\nu$ where $h = 6.626 \times 10^{-34}$ J$\cdot$S is Planck's constant.
+Discrete quanta: $E = h\nu$ where $h = 6.626 \times 10^{-34}$ J$\cdot$S is [Planck's constant](/glossary/).
 
-**Einstein's photon (1905).** Light consists of photons, each carrying energy $E = h\nu$ and
-momentum $p = h/\lambda = h\nu/c$. The photoelectric effect: $E_k = h\nu - \phi$ where $\phi$ is the
-work Function.
+**Einstein's [photon](/glossary/) (1905).** Light consists of photons, each carrying energy $E = h\nu$ and
+[momentum](/glossary/) $p = h/\lambda = h\nu/c$. The photoelectric effect: $E_k = h\nu - \phi$ where $\phi$ is the
+[work](/glossary/) Function.
 
 **Compton scattering (1923).** X-rays scattered off electrons show a wavelength shift:
 
@@ -227,7 +227,7 @@ $$
 p = \sqrt{2m_e eV}
 $$
 
-The de Broglie wavelength is:
+The [de Broglie wavelength](/glossary/) is:
 
 $$
 \lambda = \frac{h}{p} = \frac{h}{\sqrt{2m_e eV}}

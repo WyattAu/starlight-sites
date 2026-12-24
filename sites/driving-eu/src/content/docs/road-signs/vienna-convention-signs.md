@@ -13,7 +13,7 @@ categories:
 
 ## Overview
 
-The Vienna Convention on Road Signs and Signals (1968) establishes a standardised
+The [Vienna Convention on Road Signs and Signals](/glossary/) (1968) establishes a standardised
 system of road signs used across Europe and many other countries. Understanding
 these signs is essential for driving in any signatory country. The system uses
 consistent shapes, colours, and symbols.
@@ -57,7 +57,7 @@ While the Vienna Convention standardises signs, individual countries may have
 additional signs or slight variations:
 
 - **Germany**: Autobahn signs, strict priority rules
-- **France**: Priority road signs (diamond shape), autoroute signs
+- **France**: [Priority road](/glossary/) signs (diamond shape), autoroute signs
 - **Spain**: Mountain road warnings, toll road indicators
 - **Italy**: Autostrada signs, limited traffic zone (ZTL) signs
 - **Netherlands**: Fietspad (cycle path) signs, priority bicycle lanes
@@ -89,7 +89,7 @@ signatory country.
 
 You are driving in Germany and see a red circle with "120" in black text.
 
-**Identification**: This is a maximum speed limit sign. The red circle
+**Identification**: This is a maximum [speed limit sign](/glossary/). The red circle
 indicates a regulatory sign. The number 120 means 120 km/h maximum.
 
 **Conversion**: 120 km/h = approximately 75 mph.
@@ -98,7 +98,7 @@ indicates a regulatory sign. The number 120 means 120 km/h maximum.
 
 ### Example 2: Priority Road
 
-You approach an intersection with a yellow diamond sign (priority road sign).
+You approach an intersection with a yellow diamond sign ([priority road sign](/glossary/)).
 
 **Identification**: The yellow diamond indicates you have priority at the
 intersection. Vehicles on other roads must yield to you.

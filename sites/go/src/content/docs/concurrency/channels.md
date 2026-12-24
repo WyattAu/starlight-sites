@@ -30,7 +30,7 @@ buf := make(chan int, 10)    // sender can buffer up to 10
 
 ## Select
 
-`select` allows a goroutine to wait on multiple channel operations simultaneously. It blocks until
+`select` allows a [goroutine](/glossary/) to wait on multiple [channel](/glossary/) operations simultaneously. It blocks until
 one of its cases can proceed, then executes that case:
 
 ```go
@@ -256,7 +256,7 @@ func processItems(items []Item, maxConcurrency int) {
 
 ## The context Package
 
-The `context` package provides cancellation, deadlines, and request-scoped values across goroutine
+The `context` [package](/glossary/) provides cancellation, deadlines, and request-scoped values across goroutine
 Boundaries. It is the standard mechanism for propagating cancellation signals in Go.
 
 ### Context Types
@@ -265,9 +265,9 @@ Boundaries. It is the standard mechanism for propagating cancellation signals in
 
 | Type                   | Purpose                                           |
 | ---------------------- | ------------------------------------------------- |
-| `context.Background`   | Root context, never cancelled                     |
+| `context.Background`   | Root [context](/glossary/), never cancelled                     |
 | `context.TODO`         | Placeholder when context is not yet available     |
-| `context.WithCancel`   | Returns a cancelable context and cancel function  |
+| `context.WithCancel`   | Returns a cancelable context and cancel [function](/glossary/)  |
 | `context.WithTimeout`  | Returns a context that cancels after a deadline   |
 | `context.WithDeadline` | Returns a context that cancels at a specific time |
 | `context.WithValue`    | Returns a context carrying a key-value pair       |
@@ -359,7 +359,7 @@ Client disconnects, the context is cancelled, propagating to all goroutines hand
    function parameters for structured data. Reserve context values for cross-cutting concerns
    (request IDs, tracing, auth tokens).
 
-4. **Buffered channel deadlocks.** If all goroutines are blocked sending to a channel and no
+4. **[Buffered channel](/glossary/) deadlocks.** If all goroutines are blocked sending to a channel and no
    goroutine is receiving (or vice versa), the program deadlocks. Ensure there is always at least
    one receiver for each sender.
 

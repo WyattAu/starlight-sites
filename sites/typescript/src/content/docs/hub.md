@@ -43,7 +43,7 @@ categories:
 
 ## Why This Guide Exists
 
-TypeScript adds a static type system to JavaScript. It catches bugs at compile time, enables better tooling, and makes large codebases maintainable. TypeScript's type system is structural, types are compatible based on their shape, not their name. This makes TypeScript flexible while still providing safety. TypeScript is the dominant language for frontend development with React, Angular, and Vue, and is increasingly used for backend development with Node.js and Deno.
+[TypeScript](/glossary/) adds a static type system to JavaScript. It catches bugs at compile time, enables better tooling, and makes large codebases maintainable. TypeScript's type system is structural, types are compatible based on their shape, not their name. This makes TypeScript flexible while still providing safety. TypeScript is the dominant language for frontend development with React, Angular, and Vue, and is increasingly used for backend development with Node.js and Deno.
 
 This hub page maps every resource on this site. The learning path takes you from TypeScript's core type system through generics, utility types, and React patterns, building a thorough understanding of how to write type-safe, maintainable JavaScript code.
 
@@ -63,19 +63,19 @@ This hub page maps every resource on this site. The learning path takes you from
 
 ## Type System Basics
 
-TypeScript's type system is the foundation of everything else. Understanding primitive types, literal types, union types, and type narrowing is essential for writing type-safe code.
+TypeScript's type system is the foundation of everything else. Understanding [primitive types](/glossary/), [literal types](/glossary/), union types, and [type narrowing](/glossary/) is essential for writing type-safe code.
 
 ### Topic Notes
 
 - Primitive Types, string, number, boolean, null, undefined, symbol, and bigint
-- Literal Types, string literals, number literals, and template literal types
+- Literal Types, string literals, number literals, and [template literal types](/glossary/)
 - Union and Intersection, combining types with | and &
 - Type Narrowing, typeof, instanceof, in, and discriminated unions
 - Type Assertions, as, satisfies, and non-null assertion !
 
 ### Key Concepts
 
-**Literal types**, TypeScript can narrow a type to a specific value. A string literal type like `Direction` defined as a union of `"up" | "down" | "left" | "right"` enables precise type constraints and catches invalid values at compile time.
+**Literal types**, TypeScript can narrow a type to a specific value. A [string literal type](/glossary/) like `Direction` defined as a union of `"up" | "down" | "left" | "right"` enables precise type constraints and catches invalid values at compile time.
 
 **Discriminated unions**, A union of types that share a common discriminant field. A `Result` type with a `status` discriminant allows TypeScript to narrow the type based on the discriminant value, enabling exhaustive pattern matching.
 
@@ -85,7 +85,7 @@ TypeScript's type system is the foundation of everything else. Understanding pri
 
 ## Interfaces and Type Aliases
 
-Interfaces and type aliases define the shape of objects. Interfaces are extensible and support declaration merging. Type aliases are more flexible and can represent unions, intersections, and mapped types.
+Interfaces and type aliases define the shape of objects. Interfaces are extensible and support [declaration merging](/glossary/). Type aliases are more flexible and can represent unions, intersections, and mapped types.
 
 ### Topic Notes
 
@@ -111,9 +111,9 @@ Generics enable you to write code that works with any type while preserving type
 ### Topic Notes
 
 - Generic Functions, type parameters and type inference
-- Generic Constraints, extends keyword and keyof
+- Generic Constraints, [extends](/glossary/) keyword and keyof
 - Generic Classes and Interfaces, parameterized types and generic collections
-- Default Type Parameters, providing default types for generics
+- [Default Type Parameters](/glossary/), providing default types for generics
 
 ### Key Concepts
 
@@ -134,7 +134,7 @@ TypeScript provides built-in utility types that transform and manipulate types. 
 - Object Utility Types, Partial, Required, Readonly, Pick, Omit, and Record
 - Union Utility Types, Exclude, Extract, NonNullable, and ReturnType
 - Template Literal Types, string manipulation at the type level
-- Conditional Types, ternary operator for types and infer keyword
+- Conditional Types, ternary operator for types and [infer keyword](/glossary/)
 
 ### Key Concepts
 
@@ -153,9 +153,9 @@ These patterns enable sophisticated type-level programming. They are essential f
 ### Topic Notes
 
 - Mapped Types, iterating over object properties and transforming types
-- Template Literal Manipulation, Uppercase, Lowercase, and string transformations
+- [Template Literal Manipulation](/glossary/), Uppercase, Lowercase, and string transformations
 - Type Inference with infer, extracting types from complex structures
-- Branded Types, nominal typing in a structural type system
+- [Branded Types](/glossary/), nominal typing in a structural type system
 
 ### Key Concepts
 
@@ -169,11 +169,11 @@ These patterns enable sophisticated type-level programming. They are essential f
 
 ## React with TypeScript
 
-TypeScript and React are a powerful combination. TypeScript provides type safety for props, state, hooks, and event handlers. React's component model pairs naturally with TypeScript's interface system.
+TypeScript and React are a powerful combination. TypeScript provides type safety for props, state, hooks, and [event handlers](/glossary/). React's component model pairs naturally with TypeScript's [interface](/glossary/) system.
 
 ### Topic Notes
 
-- Component Props, typing props, default props, and children
+- [Component Props](/glossary/), typing props, default props, and children
 - Hooks, useState, useEffect, useRef, and custom hooks
 - Event Handlers, typing click, change, and form events
 - Context and Providers, typing React context and providers
@@ -183,7 +183,7 @@ TypeScript and React are a powerful combination. TypeScript provides type safety
 
 **Typing props**, Define an interface for component props: `interface ButtonProps { label: string; onClick: () => void; variant?: "primary" | "secondary" }`. Optional props use `?`. Destructure props in the component signature for clarity.
 
-**Typing hooks**, `useState<string>("")` types the state. `useState<number | null>(null)` types a nullable state. `useRef<HTMLInputElement>(null)` types the ref. Custom hooks return typed values.
+**[Typing hooks](/glossary/)**, `useState<string>("")` types the state. `useState<number | null>(null)` types a nullable state. `useRef<HTMLInputElement>(null)` types the ref. Custom hooks return typed values.
 
 **Event handlers**, `React.ChangeEvent<HTMLInputElement>` types input change events. `React.MouseEvent<HTMLButtonElement>` types button clicks. `React.FormEvent<HTMLFormElement>` types form submissions.
 

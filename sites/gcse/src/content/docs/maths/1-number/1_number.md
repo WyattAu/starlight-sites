@@ -166,7 +166,7 @@ $$
 
 **Verification:** $42 \times 420 = 17640 = 84 \times 210$. $\checkmark$
 
-**Worked Example (Higher Tier).** Find the HCF and LCM of $180$, $252$ And $396$.
+**Worked Example ([Higher Tier](/glossary/)).** Find the HCF and LCM of $180$, $252$ And $396$.
 
 $$
 180 = 2^2 \times 3^2 \times 5, \qquad 252 = 2^2 \times 3^2 \times 7, \qquad 396 = 2^2 \times 3^2 \times 11
@@ -226,7 +226,7 @@ $$
 ### 2.2 Recurring Decimals to Fractions
 
 A **recurring decimal** has digits that repeat infinitely. We can convert these to exact fractions
-Using algebra.
+Using [algebra](/glossary/).
 
 **Worked Example.** Convert $0.\dot{3}\dot{6}$ to a fraction.
 
@@ -350,7 +350,7 @@ $$
 A = P\left(1 - \frac{r}{100}\right)^n
 $$
 
-**Worked Example.** 2000 pounds is invested at 3.5% compound interest per year. Find the value after
+**Worked Example.** 2000 pounds is invested at 3.5% [compound interest](/glossary/) per year. Find the value after
 6 years, giving your answer to the nearest penny.
 
 $$
@@ -364,7 +364,7 @@ We need $18000 \times 0.88^n \lt 8000$ So $0.88^n \lt \frac{8000}{18000} = \frac
 
 Taking logarithms: $n \ln 0.88 \lt \ln\!\left(\frac{4}{9}\right)$.
 
-Since $\ln 0.88 \lt 0$ The inequality reverses:
+Since $\ln 0.88 \lt 0$ The [inequality](/glossary/) reverses:
 $n \gt \frac{\ln(4/9)}{\ln 0.88} = \frac{-0.811}{-0.128} \approx 6.33$.
 
 So after 7 years the value first falls below 8000 pounds.
@@ -483,7 +483,7 @@ $$
 \frac{4.5 \times 10^8}{3 \times 10^{-2}} = 1.5 \times 10^{8 - (-2)} = 1.5 \times 10^{10}
 $$
 
-**Worked Example.** The population of a city is $2.4 \times 10^6$. The average income is
+**Worked Example.** The population of a city is $2.4 \times 10^6$. The [average](/glossary/) income is
 $3.1 \times 10^4$ pounds per year. Find the total income, in standard form.
 
 $$
@@ -513,7 +513,7 @@ For $x$ rounded to $s$ significant figures, the bounds are
 $a \pm 0.5 \times 10^{\lfloor \log_{10} a \rfloor - s + 1}$.
 
 **Worked Example.** A rectangle has length $8.4$ cm and width $5.2$ cm, both measured to 1 decimal
-Place. Find the upper and lower bounds for the area.
+Place. Find the upper and lower bounds for the [area](/glossary/).
 
 Bounds for length: $8.35 \leq l \lt 8.45$
 
@@ -823,7 +823,7 @@ Since $k + 1$ is an integer, this is a multiple of 8. $\blacksquare$
 - **Incorrect bounds for subtraction and division.** For positive quantities, the upper bound of
   $a - b$ is upper$(a)$ - lower$(b)$Not upper$(a)$ - upper$(b)$.
 - **Forgetting that $a^0 = 1$ for any $a \neq 0$.** This is a definition, not a pattern.
-- **Mishandling negative indices.** $a^{-n} = \frac{1}{a^n}$ Not $-a^n$.
+- **Mishandling negative [indices](/glossary/).** $a^{-n} = \frac{1}{a^n}$ Not $-a^n$.
 - **Rationalising denominators incorrectly.** When the denominator is $a + \sqrt{b}$ Multiply by
   $a - \sqrt{b}$ Not by $\sqrt{a} - \sqrt{b}$.
 - **Assuming compound percentage changes cancel.** A 20% increase followed by a 20% decrease gives

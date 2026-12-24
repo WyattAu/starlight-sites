@@ -34,7 +34,7 @@ description: "- Weak, negative susceptibility (). Present in all materials. Aris
 Diamagnetism is the universal tendency of matter to weakly oppose an applied magnetic field.
 
 **Langevin diamagnetism.** For an atom with $Z$ electrons, each in a circular orbit of radius
-$\langle r^2 \rangle$ A field $B$ along $z$ modifies the angular velocity by
+$\langle r^2 \rangle$ A field $B$ along $z$ modifies the angular [velocity](/glossary/) by
 $\Delta\omega = eB/(2m_e)$. The induced magnetic moment per atom:
 
 $$
@@ -77,7 +77,7 @@ $$
 
 Giving the **Curie law** $\chi = C/T$ with $C = N\mu_0\mu^2/(3k_B)$.
 
-**Quantum treatment (Brillouin function).** For angular momentum $J$ with $g_J$ the Landé g-factor,
+**Quantum treatment (Brillouin function).** For [angular momentum](/glossary/) $J$ with $g_J$ the Landé g-factor,
 The magnetisation is:
 
 $$
@@ -218,7 +218,7 @@ In 3D, where $\zeta(3/2) \approx 2.612$ is the Riemann zeta function. The $T^{3/
 of a classical paramagnet.
 
 Magnons are bosons and obey Bose--Einstein .../4-statistics-and-probability/2*statistics. They
-contribute to the low-temperature Specific heat of ferromagnets: $C*{\mathrm{mag} \propto T^{3/2}}$.
+contribute to the low-temperature Specific [heat](/glossary/) of ferromagnets: $C*{\mathrm{mag} \propto T^{3/2}}$.
 
 ### 10.8 The de Haas--van Alphen Effect
 
@@ -241,7 +241,7 @@ This is the primary experimental technique for mapping Fermi surfaces.
 dipole interaction. The dipole energy between two spins is $\sim \mu_0\mu_B^2/a^3 \sim 10^{-4}$ eV,
 far too small to Explain Curie temperatures of $\sim 10^3$ K ($\sim 0.1$ eV). The exchange
 interaction is a Consequence of the Coulomb repulsion combined with the antisymmetry of the electron
-wave function (Pauli principle), and is $10$--$100$ meV.
+[wave function](/glossary/) (Pauli principle), and is $10$--$100$ meV.
 :::
 
 ## Intuition

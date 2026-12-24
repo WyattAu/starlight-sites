@@ -20,7 +20,7 @@ the group is allowed to be infinite; provided it is compact. For a finite group
 there are finitely many irreducible representations, they are indexed by
 conjugacy classes, and their characters are orthonormal in an averaging inner
 product. For a compact group there are still finitely many in each dimension,
-they are still orthogonal, and the averaging inner product becomes an integral
+they are still orthogonal, and the averaging inner product becomes an [integral](/glossary/)
 against Haar measure. Everything finite-group theory established survives, with
 sums replaced by integrals; and the theorem adds something the finite case
 cannot see: completeness, which is the statement that there is nothing else.
@@ -37,14 +37,14 @@ approximation makes the result concrete.
 
 Take the circle group $S^1$. Its irreducible representations are the characters
 $\chi_n(z) = z^n$ for $n \in \mathbb{Z}$, and the Peter–Weyl theorem says these
-are an orthonormal basis of $L^2(S^1)$; which is exactly Fourier theory, read
+are an orthonormal [basis](/glossary/) of $L^2(S^1)$; which is exactly Fourier theory, read
 as representation theory. The theorem is the statement that Fourier analysis is
 the representation theory of $S^1$, and that this is not a coincidence: every
 compact group has a "Fourier theory", its irreducible representations, and the
-expansion of a function in that basis is its Fourier series.
+expansion of a [function](/glossary/) in that basis is its Fourier [series](/glossary/).
 
 Now take $SU(2)$. Its irreducibles are indexed by a non-negative integer $n$, of
-dimension $n+1$, and Peter–Weyl says their matrix coefficients are an
+dimension $n+1$, and Peter–Weyl says their [matrix](/glossary/) coefficients are an
 orthonormal basis of $L^2(SU(2))$; so a function on the group decomposes into
 components of definite "spin", which is why angular momentum in quantum
 mechanics is the representation theory of $SU(2)$ read backwards. That is the
@@ -62,7 +62,7 @@ integrals in place of sums.
 Borel measure, invariant under left translation, with $\mu(G) = 1$. It exists
 and is unique.
 
-Compactness is the load-bearing hypothesis in three places, and it is worth
+[Compactness](/glossary/) is the load-bearing hypothesis in three places, and it is worth
 listing them before using them:
 
 1. $\mu(G) = 1$; the total mass is finite, so $L^2(G, \mu)$ is a Hilbert space
@@ -104,7 +104,7 @@ $$
 = \int_G \langle \rho(k)v, \rho(k)w\rangle_0\,d\mu(k) = \langle v, w\rangle
 $$
 
-after the change of variable $k = hg$. $\blacksquare$
+after the change of [variable](/glossary/) $k = hg$. $\blacksquare$
 
 The averaging trick is exactly the one from the finite case, with the sum
 replaced by an integral; and this is the first place compactness is used, since
@@ -123,7 +123,7 @@ $G$-invariant and neither $0$ nor $I$ unless $\varphi$ is scalar. $\blacksquare$
 
 Notice what changed and what did not. The finite-dimensional conclusion survives
 because of compactness, not because the group is finite; and the spectral
-projection replaces the eigenvalue argument, since a $G$-linear operator on an
+projection replaces the [eigenvalue](/glossary/) argument, since a $G$-linear operator on an
 infinite-dimensional space need have no eigenvalues at all.
 
 ## 3. Orthogonality of matrix coefficients
@@ -181,7 +181,7 @@ Weierstrass theorem makes $\mathcal{C}$ dense in $C(G \times G)$ on
 ${(x,y) : x = y}$, hence; by applying it to $f$'s_translate; dense in
 $C(G)$ in the uniform norm.
 
-Since $L^2$ convergence implies convergence in measure, $f$ orthogonal to a
+Since $L^2$ [convergence](/glossary/) implies convergence in measure, $f$ orthogonal to a
 uniformly dense subset of $C(G)$ forces $f = 0$ almost everywhere: for any
 continuous $h$ there is $c_n \in \mathcal{C}$ with $c_n \to h$ uniformly, so
 $\int f\overline{h} = \lim_n \int f \overline{c_n} = 0$, and continuous functions
@@ -223,7 +223,7 @@ representations with the same character are isomorphic, and a representation is
 determined by its character. For a finite group that followed from finiteness;
 here it is the Peter–Weyl theorem speaking.
 
-**Consequence: every compact group is an inverse limit of images in unitary
+**Consequence: every compact group is an inverse [limit](/glossary/) of images in unitary
 groups.** The separating family of representations embeds $G$ into a product of
 unitary groups, and the finite-dimensional quotients give
 $G \cong \varprojlim G/N$ over the normal subgroups $N$ with $G/N$ a Lie group.
@@ -240,8 +240,8 @@ limit arguments rather than by direct analogy.
   non-integrable.
 - **Reading $\widehat\oplus$ as an ordinary sum.** The direct sum is
   *Hilbert-space* completion of the algebraic direct sum: an
-  $L^2$ function is a square-summable *sequence of coefficients*, not a finite
-  combination. Fourier series converge in $L^2$, not pointwise in general.
+  $L^2$ function is a square-summable *[sequence](/glossary/) of coefficients*, not a finite
+  [combination](/glossary/). Fourier series converge in $L^2$, not pointwise in general.
 - **Using eigenvalues where spectral projections are needed.** On an
   infinite-dimensional irreducible, a $G$-linear operator need have no
   eigenvalues; Schur's lemma is proved with a spectral projection, and the

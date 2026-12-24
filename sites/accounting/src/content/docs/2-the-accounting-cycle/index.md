@@ -10,12 +10,12 @@ description: "Journalising, posting, adjusting entries justified by the accrual 
 </script>
 
 The cycle is the subject executed end to end: transactions to journal, journal to ledger, ledger
-to trial balance, adjustments justified by the accrual principle, adjusted trial balance, and the
-four statements built from it; with the interlocks shown (income to retained earnings to balance
+to [trial balance](/glossary/), adjustments justified by the [accrual principle](/glossary/), adjusted trial balance, and the
+four statements built from it; with the interlocks shown (income to [retained earnings](/glossary/) to balance
 sheet, still balancing).
 
-- **Journalising and posting**; the mechanics, worked on a running example company.
-- **Adjusting entries**; accruals, deferrals, and depreciation, each justified by the accrual
+- **Journalising and [posting](/glossary/)**; the mechanics, worked on a running example company.
+- **[Adjusting entries](/glossary/)**; accruals, deferrals, and depreciation, each justified by the accrual
   principle rather than asserted.
 - **Statement construction**; the four statements built from the adjusted trial balance, with
   every number traceable.
@@ -24,8 +24,8 @@ Opening pages landing next in this track.
 
 ## Prerequisites
 
-The [Foundations](/1-foundations/) track: the accounting equation, the entry rule, and the trial
-balance. The cycle is those facts executed on a running company, period after period.
+The [Foundations](/1-foundations/) track: the [accounting equation](/glossary/), the entry rule, and the trial
+balance. The cycle is those facts executed on a running company, [period](/glossary/) after period.
 
 ## What the track is for
 

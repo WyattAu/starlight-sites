@@ -148,7 +148,7 @@ try{ /*commands*/ }
 ## Object-Oriented Programming Principles
 
 OOP is a programming paradigm that organises code around objects, which are instances of classes.
-JETS is designed to demonstrate these core principles.
+JETS is designed to demonstrate these [core](/glossary/) principles.
 
 ### Encapsulation
 

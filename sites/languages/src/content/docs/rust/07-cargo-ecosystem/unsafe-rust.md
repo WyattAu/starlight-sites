@@ -332,7 +332,7 @@ Unsafe code is sound if it maintains the following invariants:
 2. **No dangling pointers**. Pointers reference valid memory
 3. **No aliasing violations**. No `&T` and `&mut T` to the same data simultaneously
 4. **No out-of-bounds access**. Pointer arithmetic stays within allocation bounds
-5. **No data races**. Concurrent access is properly synchronized
+5. **No [data races](/glossary/)**. Concurrent access is properly synchronized
 6. **No use-after-free**. Memory is not accessed after being deallocated
 
 ### Encapsulation Pattern
@@ -931,7 +931,7 @@ linked above.
 
 ## Intuition
 
-Unsafe Rust lets you bypass the borrow checker's guarantees when you can prove safety manually. Raw pointers, unsafe function calls, and trait implementations require unsafe blocks. FFI (Foreign Function Interface) uses unsafe to call C code. The key insight is that unsafe does not disable the type system; it adds five additional capabilities that the compiler cannot verify automatically. Properly encapsulated unsafe code behind safe abstractions maintains the overall safety guarantee.
+Unsafe Rust lets you bypass the borrow checker's guarantees when you can prove safety manually. Raw pointers, unsafe function calls, and trait implementations require unsafe blocks. [FFI (Foreign Function Interface)](/glossary/) uses unsafe to call C code. The key insight is that unsafe does not disable the type system; it adds five additional capabilities that the compiler cannot verify automatically. Properly encapsulated unsafe code behind safe abstractions maintains the overall safety guarantee.
 
 ## Cross-References
 

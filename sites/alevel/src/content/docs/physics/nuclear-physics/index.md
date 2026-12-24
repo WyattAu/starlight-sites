@@ -57,7 +57,7 @@ physics.
   photon, weakly ionising, reduced by lead)
 - **Decay equations**, $\alpha$ decay: ${}_Z^A X \to {}_{Z-2}^{A-4} Y + {}_2^4 \alpha$; $\beta^-$
   decay: ${}_Z^A X \to {}_{Z+1}^{A} Y + {}_{-1}^0 \beta + \bar{\nu}_e$
-- **Half-life**, $N = N_0 \left(\frac{1}{2}\right)^{t/t_{1/2}}$; activity $A = \lambda N$; decay
+- **[Half-life](/glossary/)**, $N = N_0 \left(\frac{1}{2}\right)^{t/t_{1/2}}$; activity $A = \lambda N$; decay
   constant $\lambda = \frac{\ln 2}{t_{1/2}}$
 - **Background radiation**, sources (radon gas, cosmic rays, rocks, medical); measuring and
   subtracting

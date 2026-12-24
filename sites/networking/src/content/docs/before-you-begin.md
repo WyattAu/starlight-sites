@@ -27,7 +27,7 @@ message to another", you have the background.
 
 ## Intuition
 
-Sending a message across the internet requires solving several unrelated
+Sending a message across the [internet](/glossary/) requires solving several unrelated
 problems at once: finding the destination machine, delivering the bits without
 error, splitting the message into transmittable chunks, and making the chunks
 mean something to the receiving application. Solving all four in one mechanism
@@ -37,9 +37,9 @@ own problem requires, and hands it down. The receiving machine unwraps in
 reverse.
 
 The envelopes are real. A web page's response travels inside a TCP segment,
-inside an IP packet, inside an Ethernet frame; three layers of header, each
+inside an IP [packet](/glossary/), inside an [Ethernet](/glossary/) frame; three layers of header, each
 read and removed by a different device on the path. The vocabulary of the whole
-subject; packet, segment, frame, encapsulation; is the vocabulary of those
+subject; packet, segment, frame, [encapsulation](/glossary/); is the vocabulary of those
 envelopes.
 
 ## 1. The four problems, and the four layers
@@ -48,7 +48,7 @@ For loading a web page, four problems must be solved, and the layers answer
 them top to bottom:
 
 1. **Application** (HTTP): *what does the message mean?* The browser asks for
-   `/index.html`; the server returns bytes that the browser renders.
+   `/index.html`; the [server](/glossary/) returns bytes that the browser renders.
 2. **Transport** (TCP or UDP): *did it arrive complete and in order?* TCP
    numbers every byte, retransmits losses, and throttles the sender when the
    network is congested. UDP sends once and hopes; used when speed matters
@@ -56,18 +56,18 @@ them top to bottom:
 3. **Internet** (IP): *which machine, and how do the bits cross the network to
    it?* IP addresses identify machines; routers forward packets hop by hop
    toward the destination.
-4. **Link** (Ethernet, Wi-Fi): *how do bits cross one physical cable or radio
+4. **Link** (Ethernet, Wi-Fi): *how do bits cross one physical [cable](/glossary/) or radio
    link?* Each hop on the path has its own link layer; a packet may traverse
    Ethernet, then fibre, then Wi-Fi, with the frame rewritten at every hop.
 
-**Definition.** **Encapsulation** is the wrapping of each layer's payload in
+**Definition.** **Encapsulation** is the wrapping of each layer's [payload](/glossary/) in
 the layer below's header. The received frame is unwrapped in reverse: link
 header removed, IP header read and removed, TCP header read and removed, the
 HTTP response delivered to the browser.
 
 **Why the envelopes matter.** Each header is *addressed to a different kind of
 reader*: the link header is read by the next device on the wire and then
-discarded; the IP header is read by every router on the path; the TCP header is
+discarded; the IP header is read by every [router](/glossary/) on the path; the TCP header is
 read only by the destination machine's operating system; the HTTP response is
 read only by the browser. Understanding a networking problem starts by asking
 which layer's header is the problem; and the answer determines which device
@@ -81,7 +81,7 @@ in *frames*. The words name the same bytes at different layers, and using the
 layer's word is how you show which layer's problem you are discussing.
 
 **Definition.** A **router** forwards packets between networks, reading the IP
-header and choosing the next hop. A **switch** forwards frames within one
+header and choosing the next hop. A **[switch](/glossary/)** forwards frames within one
 network, reading the link header; it never sees the IP header.
 
 **Definition.** **DNS** (Domain Name System) translates `wyattau.com` into an
@@ -106,7 +106,7 @@ at its job; which is how network problems are diagnosed: find the layer.
 
 **TCP** provides a *byte stream*: what the sender writes, in order, arrives at
 the receiver. It retransmits losses, reorders out-of-order arrivals, throttles
-the sender on congestion, and discards duplicates. The cost: latency on loss,
+the sender on congestion, and discards duplicates. The cost: [latency](/glossary/) on loss,
 head-of-line blocking (one lost segment delays every later one), and a
 connection setup handshake.
 
@@ -126,7 +126,7 @@ and every replacement serves the same interface to the application above.
 1. At which layer is a **router** reading, and at which layer a **switch**?
    (§2)
 2. Your browser resolves a name, then opens a connection, then sends a request.
-   Name the protocol and the transport used at each of the three steps. (§2)
+   Name the [protocol](/glossary/) and the transport used at each of the three steps. (§2)
 3. Why does a video call use UDP rather than TCP? State the trade in one
    sentence. (§3)
 4. What is the difference between a port and an IP address? (§2)

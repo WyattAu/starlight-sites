@@ -18,7 +18,7 @@ description: "The question of how much behaviour is determined by genes versus e
 ## Introduction
 
 The question of how much behaviour is determined by genes versus environment is one of the oldest
-and most contentious in psychology. Behaviour genetics is the scientific study of the relative
+and most contentious in [psychology](/glossary/). Behaviour genetics is the scientific study of the relative
 Contributions of genetic and environmental factors to individual differences in behaviour. Modern
 Behaviour genetics has moved beyond simple nature-versus-nurture debates to investigate how genes
 and environment interact to shape behaviour throughout the lifespan.
@@ -225,7 +225,7 @@ Responses.
   early life experiences shape long-term mental health outcomes.
 - Generalisability from rats to humans must be treated with caution. However, analogous findings
   have been reported in humans: McGowan et al. (2009) found increased methylation of the NR3C1 gene
-  promoter in the hippocampi of suicide victims with a history of childhood abuse, compared to
+  promoter in the hippocampi of suicide victims with a [history](/glossary/) of childhood abuse, compared to
   suicide victims without abuse histories and to controls.
 - Epigenetic changes are potentially reversible, offering hope for therapeutic interventions. Weaver
   et al. (2004) demonstrated that administering a histone deacetylase inhibitor to adult rats could

@@ -22,7 +22,7 @@ categories:
 ## The Coroutine Handle, Promise Type, and Awaiter
 
 This section covers the three interacting components of the C++ coroutine machinery, `co_await`
-Expression semantics, the promise type vs awaiter distinction, `get_return_object()`
+Expression [semantics](/glossary/), the promise type vs awaiter distinction, `get_return_object()`
 `await_transform` for custom suspension behavior, and `yield_value`/`return_value` for value
 Communication.
 
@@ -32,10 +32,10 @@ The C++ coroutine mechanism consists of three interacting components [N4950 §9.
 
 1. **Coroutine handle** (`std::coroutine_handle<P>`): a non-owning reference to the coroutine frame
    [N4950 §21.4.4].
-2. **Promise type**: the communication channel between the coroutine author and the caller. Defined
-   by the `promise_type` nested type inside the return type [N4950 §9.5.4.3].
+2. **Promise type**: the communication [channel](/glossary/) between the coroutine author and the caller. Defined
+   by the `promise_type` nested type inside the [return](/glossary/) type [N4950 §9.5.4.3].
 3. **Awaiter type**: the type that controls what happens at each `co_await` suspension point.
-   Discovered via the awaitable interface [N4950 §9.5.4.3].
+   Discovered via the awaitable [interface](/glossary/) [N4950 §9.5.4.3].
 
 The relationship between these three is:
 
@@ -45,8 +45,8 @@ $$
 
 ## `co_await` Expression Semantics [N4950 §9.5.4.3]
 
-The expression `co_await expr` is transformed by the compiler into a sequence of calls on an
-**awaiter** object. The awaiter is obtained by the following lookup chain [N4950 §9.5.4.3]:
+The expression `co_await expr` is transformed by the [compiler](/glossary/) into a sequence of calls on an
+**awaiter** [object](/glossary/). The awaiter is obtained by the following lookup chain [N4950 §9.5.4.3]:
 
 1. If `expr` has an `operator co_await` member or non-member overload, the result of
    `expr.operator co_await()` (or `operator co_await(expr)`) is the awaiter.
@@ -56,7 +56,7 @@ The expression `co_await expr` is transformed by the compiler into a sequence of
 
 ### Proof of `co_await` Transformation Steps
 
-**Claim:** The compiler transforms `co_await expr` into a well-defined sequence of awaiter method
+**Claim:** The compiler transforms `co_await expr` into a well-defined sequence of awaiter [method](/glossary/)
 Calls [N4950 §9.5.4.3].
 
 **Proof:**
@@ -133,7 +133,7 @@ The return type of `await_suspend` is critical [N4950 §9.5.4.3]:
 
 <div class="table-wrap">
 
-| Return Type           | Coroutine State After | What Happens                                                                                                          |
+| Return Type           | Coroutine [State](/glossary/) After | What Happens                                                                                                          |
 | :-------------------- | :-------------------- | :-------------------------------------------------------------------------------------------------------------------- |
 | `void`                | Suspended             | Control returns to the caller/resumer. The coroutine is suspended until something explicitly calls `resume()`.        |
 | `bool` (true)         | Suspended             | Same as `void`. Used when the decision to suspend is conditional.                                                     |
@@ -396,7 +396,7 @@ int main() {
 
 ## Coroutine Frame Lifetime and the `final_suspend` Decision
 
-The coroutine frame is heap-allocated (unless the compiler can prove it doesn"t escape) and its
+The coroutine frame is [heap](/glossary/)-allocated (unless the compiler can prove it doesn"t escape) and its
 Lifetime is managed by `std::coroutine_handle` [N4950 §9.5.4]. When a coroutine reaches the final
 Suspend point, the behavior of `final_suspend` determines whether the frame is automatically
 Destroyed or must be destroyed manually:
@@ -459,7 +459,7 @@ Behavior**. If `final_suspend` returns `std::suspend_always`. You **must** event
 ## Symmetric Transfer and `await_suspend` Returning a Handle
 
 When `await_suspend` returns a `coroutine_handle<Z>`. The calling coroutine is suspended and the
-Returned handle is resumed immediately, without unwinding the stack back to the caller. This is
+Returned handle is resumed immediately, without unwinding the [stack](/glossary/) back to the caller. This is
 **symmetric transfer** [N4950 §9.5.4.3]. It is the foundational mechanism for building coroutine
 Chains without stack overflow:
 
@@ -538,7 +538,7 @@ Deep chains. With symmetric transfer, the resumption is a tail call at the ABI l
 
 ## Exception Handling in Coroutines
 
-When an exception escapes the coroutine body (i.e., it is not caught by a `try`/`catch` within the
+When an [exception](/glossary/) escapes the coroutine body (i.e., it is not caught by a `try`/`catch` within the
 Coroutine), the promise's `unhandled_exception()` method is called [N4950 §9.5.4.3]. The standard
 Library provides no default implementation, the promise type must define this method.
 
@@ -642,7 +642,7 @@ int main() {
 
 When coroutine A `co_await`s coroutine B, and B throws, the exception propagates through B's
 `unhandled_exception()` to A's `await_resume()`. This is analogous to exception propagation through
-Regular function calls, but the mechanism is explicit: the promise captures the exception, and the
+Regular [function](/glossary/) calls, but the mechanism is explicit: the promise captures the exception, and the
 Awaiter rethrows it.
 
 The chain works as follows:
@@ -743,7 +743,7 @@ int main() {
 
 ## Intuition
 
-**The promise type is like a contract between the coroutine and its caller:** The promise defines what happens when the coroutine is created (initial_suspend), when it produces a value (yield_value), when it finishes (return_value/return_void), and what happens if it throws (unhandled_exception). The awaiter is like a traffic light, it decides whether the coroutine should stop (suspend) or keep going (resume) when it hits a `co_await`.
+**The promise type is like a contract between the coroutine and its caller:** The promise defines what happens when the coroutine is created (initial_suspend), when it produces a value (yield_value), when it finishes (return_value/return_[void](/glossary/)), and what happens if it throws (unhandled_exception). The awaiter is like a traffic light, it decides whether the coroutine should stop (suspend) or keep going (resume) when it hits a `co_await`.
 
 **Why it matters:** Understanding the distinction between promise and awaiter is crucial for writing custom coroutine types. The promise controls the coroutine's lifecycle, while the awaiter controls individual suspension points. Mix them up and you get unpredictable behavior, like a traffic light that controls the entire intersection instead of just one direction.
 
@@ -753,7 +753,7 @@ int main() {
 
 **1. Dangling coroutine handles:** The most common bug is forgetting to `destroy()` a coroutine
 Handle. If `final_suspend` returns `std::suspend_always` and the handle is never destroyed, the
-Frame leaks. Always pair handle creation with a destruction guarantee (RAII wrapper, scope guard, or
+Frame leaks. Always pair handle creation with a destruction guarantee (RAII wrapper, [scope](/glossary/) guard, or
 `.destroy()` in the destructor of the return type).
 
 **2. Accessing the promise after `final_suspend` with `suspend_never`:** If `final_suspend` returns

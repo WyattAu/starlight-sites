@@ -58,7 +58,7 @@ $\blacksquare$
 
 ### Example 2: Diffraction grating resolution
 
-**Problem.** A grating has $N = 5000$ lines illuminated. Find the resolving power in the second
+**Problem.** A grating has $N = 5000$ lines illuminated. Find the resolving [power](/glossary/) in the second
 order.
 
 **Solution.** $R = mN = 2 \times 5000 = 10\,000$. The minimum wavelength difference resolvable:
@@ -72,7 +72,7 @@ Computational imaging combines optical hardware with algorithmic processing to o
 
 ## Common Pitfalls
 
-- **Confusing group and phase velocity.** Phase velocity $v_p = \omega/k$; group velocity
+- **Confusing group and phase [velocity](/glossary/).** Phase velocity $v_p = \omega/k$; group velocity
   $v_g = d\omega/dk$. **Fix:** In a dispersive medium $v_p \neq v_g$; the group velocity is the
   speed at which the envelope (energy) travels.
 - **Wrong interference condition.** Constructive: path difference $= n\lambda$. Destructive: path
@@ -129,7 +129,7 @@ Computational imaging combines optical hardware with algorithmic processing to o
 ### 19.5 Applications
 
 - **Astronomical imaging:** Adaptive optics on 8-10 m telescopes (VLT, Keck, Gemini) enables diffraction-limited imaging in the near-infrared, resolving exoplanets and stellar surfaces.
-- **Microscopy:** Adaptive optics corrects for tissue aberrations in deep two-photon and confocal microscopy, recovering image contrast at depths $> 100\,\mu$m.
+- **Microscopy:** Adaptive optics corrects for tissue aberrations in deep two-[photon](/glossary/) and confocal microscopy, recovering image contrast at depths $> 100\,\mu$m.
 - **Medical imaging:** Compressed sensing accelerates MRI acquisition by undersampling $k$-space and reconstructing using total variation minimisation, reducing scan times by 2-4$\times$.
 - **Laser communications:** Atmospheric turbulence distorts free-space optical links; AO pre-compensation at the transmitter improves coupling efficiency into single-mode fibres.
 - **Terahertz imaging:** Compressed sensing with a single-pixel detector enables THz imaging with sparse detector arrays, useful for security screening and non-destructive testing.

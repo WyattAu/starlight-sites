@@ -5,7 +5,7 @@ description: "This section covers software concepts, definitions, and applicatio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. If Software feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, algorithms, and systems. If [Software](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Software
 

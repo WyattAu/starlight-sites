@@ -35,7 +35,7 @@ multiplicities).
 contour $\gamma$, and $|f(z)| \gt |g(z)|$ on $\gamma$, then $f$ and $f + g$ have the same number of
 zeros inside $\gamma$.
 
-_Proof._ On $\gamma$: $|g(z)/f(z)| \lt 1$. The function $h(z) = 1 + g(z)/f(z)$ satisfies
+_Proof._ On $\gamma$: $|g(z)/f(z)| \lt 1$. The [function](/glossary/) $h(z) = 1 + g(z)/f(z)$ satisfies
 $|h(z) - 1| \lt 1$ on $\gamma$, so $h(\gamma)$ does not wind around $0$. By the argument principle
 applied to $h$: $0 = N_h - P_h$, meaning $h$ has the same number of zeros and poles inside $\gamma$.
 But $h = (f + g)/f$, so zeros of $h$ are zeros of $f + g$ and poles of $h$ are zeros of $f$. Therefore
@@ -51,7 +51,7 @@ as $f(z) = 6z$, which has exactly one zero (at $z = 0$). $\blacksquare$
 
 ### 12.4 Further Applications of Rouché's Theorem
 
-**Application 1: Roots of $z^n + a$.** The polynomial $z^n + a$ with $|a| \lt 1$ has all $n$ roots
+**Application 1: Roots of $z^n + a$.** The [polynomial](/glossary/) $z^n + a$ with $|a| \lt 1$ has all $n$ roots
 inside $|z| = 1$. On $|z| = 1$, $|z^n| = 1 \gt |a|$, so by Rouché with $f(z) = z^n$ and
 $g(z) = a$, $z^n + a$ has $n$ zeros in $|z| \lt 1$.
 
@@ -80,7 +80,7 @@ are equal). By Rouché, $P(z)$ has $n$ zeros inside $|z| = 1$. $\blacksquare$
 
 ### 12.6 The Argument Principle and the Winding Number
 
-The integral $\frac{1}{2\pi i}\int_\gamma f'(z)/f(z)\, dz$ equals the winding number of the curve
+The [integral](/glossary/) $\frac{1}{2\pi i}\int_\gamma f'(z)/f(z)\, dz$ equals the winding number of the curve
 $f(\gamma)$ around the origin. This geometric interpretation is useful in proving the argument
 principle:
 
@@ -98,7 +98,7 @@ As a corollary of the argument principle, we have:
 **Theorem 12.4 (Open Mapping Theorem).** A non-constant analytic function maps open sets to open
 sets.
 
-_Proof._ For any $z_0$ in the domain, apply the argument principle to a small circle around $z_0$
+_Proof._ For any $z_0$ in the [domain](/glossary/), apply the argument principle to a small circle around $z_0$
 on which $f(z) \neq f(z_0)$. The winding number of $f(\gamma)$ around $f(z_0)$ is positive, so
 points near $f(z_0)$ are in the image. $\blacksquare$
 
@@ -127,7 +127,7 @@ On $|z| = 1$, $|z^5| = 1 \lt |z + 1| \geq |1 - 1| = 0$. We cannot directly apply
 Instead, check $|z^5 + 1| \geq |1 - |z|^5| = 0$ and $|z| = 1$ so $|z^5 + 1| \geq 0$ and
 $|z| = 1$ gives $|z| = 1 > |z^5 + 1|$? Let us check with $f(z) = z$ and $g(z) = z^5 + 1$.
 On $|z| = 1$, $|z| = 1$ and $|z^5 + 1| \leq |z|^5 + 1 = 2$. This does not give a strict
-inequality. Let us try $f(z) = z^5$ and $g(z) = z + 1$. On $|z| = 1$, $|z^5| = 1$ but
+[inequality](/glossary/). Let us try $f(z) = z^5$ and $g(z) = z + 1$. On $|z| = 1$, $|z^5| = 1$ but
 $|z + 1|$ can be 0 at $z = -1$. So Rouché fails. Numerical computation shows there is 1 root
 in $|z| < 1$ and 4 roots outside.
 

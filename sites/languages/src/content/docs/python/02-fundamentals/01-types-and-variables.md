@@ -24,7 +24,7 @@ categories:
 Python is **dynamically typed** and **strongly typed**. These two properties are frequently
 Confused, so it is worth being precise about what they mean.
 
-- **Dynamic typing:** Variables do not carry type annotations that the interpreter enforces at
+- **[Dynamic typing](/glossary/):** Variables do not carry type annotations that the interpreter enforces at
   assignment. A name is bound to an object, and that object has a type. The same name can be rebound
   to an object of a completely different type at any time. Type checking happens at runtime, not at
   compile time.
@@ -54,8 +54,8 @@ Rossum designed Python for scripting, prototyping, and teaching -- domains where
 Type declarations is a genuine barrier. Dynamic typing enables:
 
 - Rapid prototyping without ceremony
-- Highly polymorphic code (duck typing)
-- Metaprogramming and runtime introspection via `getattr`, `setattr`, `dir` and `type`
+- Highly polymorphic code ([duck typing](/glossary/))
+- [Metaprogramming](/glossary/) and runtime introspection via `getattr`, `setattr`, `dir` and `type`
 
 The trade-off is that errors a compiler would catch in statically-typed languages surface at
 Runtime. Python mitigates this with extensive testing culture and, since Python 3.5, optional static
@@ -429,7 +429,7 @@ now = datetime.now()
 print(f"{now:%Y-%m-%d %H:%M}")    # "2025-06-04 10:00"
 ```
 
-F-strings are faster than `%`-formatting or `str.format()` because the bytecode compiler parses the
+F-strings are faster than `%`-formatting or `str.format()` because the [bytecode](/glossary/) compiler parses the
 F-string into a sequence of `FORMAT_VALUE` opcodes at compile time, avoiding the overhead of parsing
 A format string at runtime.
 

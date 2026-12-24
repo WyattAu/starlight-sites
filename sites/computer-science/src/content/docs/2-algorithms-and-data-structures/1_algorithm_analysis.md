@@ -16,27 +16,27 @@ description: Methods for analyzing algorithm efficiency including asymptotic not
 
 ## Intuition
 
-Algorithm analysis determines efficiency without implementation. Asymptotic notation (O, Omega, Theta) describes growth rates. Amortized analysis averages cost over operations. Space-time trade-offs balance memory against speed. The Master theorem solves divide-and-conquer recurrences. These techniques let you compare algorithms objectively and predict performance at scale.
+[Algorithm](/glossary/) analysis determines efficiency without implementation. [Asymptotic notation](/glossary/) (O, Omega, Theta) describes growth rates. Amortized analysis averages cost over operations. Space-time trade-offs balance memory against speed. The Master theorem solves divide-and-conquer recurrences. These techniques let you compare algorithms objectively and predict performance at scale.
 
 ## Asymptotic Notation
 
 Big-O notation describes the upper bound of an algorithm's growth rate. It answers: "In the worst case, how fast does the running time grow as input size increases?"
 
-- **O(1)**, Constant time: array access, hash table lookup
-- **O(log n)**, Logarithmic: binary search
+- **O(1)**, Constant time: [array](/glossary/) access, [hash table](/glossary/) lookup
+- **O(log n)**, Logarithmic: [binary search](/glossary/)
 - **O(n)**, Linear: single loop through data
-- **O(n log n)**, Linearithmic: efficient sorting (merge sort, heap sort)
-- **O(n²)**, Quadratic: nested loops (bubble sort, selection sort)
+- **O(n log n)**, Linearithmic: efficient sorting ([merge sort](/glossary/), [heap](/glossary/) sort)
+- **O(n²)**, Quadratic: nested loops ([bubble sort](/glossary/), selection sort)
 - **O(2ⁿ)**, Exponential: brute-force subsets
 
-**Key insight:** Only the dominant term matters. O(3n² + 5n + 100) = O(n²). Constants are dropped because Big-O describes growth *rate*, not exact runtime.
+**Key insight:** Only the dominant term matters. O(3n² + 5n + 100) = O(n²). Constants are dropped because Big-O describes growth *rate*, not exact [runtime](/glossary/).
 
 ## Amortized Analysis
 
 Some operations are occasionally expensive but cheap on average. Amortized analysis averages the cost over a sequence of operations:
 
 - **Dynamic array resizing:** Appending is O(1) amortized, even though occasional resizing is O(n)
-- **Splay tree operations:** Any single operation can be O(n), but a sequence of m operations is O(m log n)
+- **Splay [tree](/glossary/) operations:** Any single operation can be O(n), but a sequence of m operations is O(m log n)
 - **Union-Find with path compression:** Nearly O(1) per operation after initialization
 
 ## Space-Time Trade-offs
@@ -51,9 +51,9 @@ Using more memory can make an algorithm faster, and vice versa:
 
 **Confusing Big-O with exact running time:** Big-O describes growth rate, not exact time. O(n²) could be 1000n² or 0.001n², both are O(n²). Don't assume O(n²) is always slower than O(n).
 
-**Forgetting that space complexity matters:** An algorithm with O(1) space may be preferred over O(n) space even if time complexity is similar. Memory is a finite resource.
+**Forgetting that space [complexity](/glossary/) matters:** An algorithm with O(1) space may be preferred over O(n) space even if time complexity is similar. Memory is a finite resource.
 
-**Assuming all sorting algorithms have the same complexity:** Bubble sort is O(n²). Merge sort is O(n log n). Quick sort is O(n log n) average but O(n²) worst case. Know the differences.
+**Assuming all sorting algorithms have the same complexity:** Bubble sort is O(n²). Merge sort is O(n log n). [Quick sort](/glossary/) is O(n log n) average but O(n²) worst case. Know the differences.
 
 **Confusing worst-case with average-case:** Big-O without qualification means worst case. An algorithm with O(n²) worst case may have O(n) average case for typical inputs. Always specify which case you mean.
 
@@ -61,7 +61,7 @@ Using more memory can make an algorithm faster, and vice versa:
 
 ## Cross-References
 
-- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Data structure operations and algorithm design techniques.
+- **[Algorithms and Data Structures](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** [Data structure](/glossary/) operations and algorithm design techniques.
 - **[Discrete Mathematics](/1-discrete-mathematics/flashcards-discrete-mathematics/):** Recurrence relations and combinatorics underpin algorithm analysis.
 - **[Theory of Computation](/3-theory/flashcards-theory/):** Complexity classes classify problems by their algorithmic difficulty.
 - **[Operating Systems](/5-operating-systems/flashcards-operating-systems/):** OS scheduling and resource management depend on algorithm efficiency.

@@ -21,8 +21,8 @@ categories:
 
 ## What Sealed Classes Are
 
-Sealed classes are a language-level constraint that restricts a class hierarchy to a known, finite
-Set of subtypes, all of which must be declared in the same library. They are Dart 3"s mechanism for
+Sealed classes are a language-level constraint that restricts a [class](/glossary/) hierarchy to a known, finite
+Set of subtypes, all of which must be declared in the same library. They are [Dart](/glossary/) 3"s mechanism for
 Implementing **algebraic data types (ADTs)**, specifically, sum types.
 
 ### The Systems Engineering Motivation
@@ -37,7 +37,7 @@ Before Dart 3, you had three options for modeling this:
 
 1. **Class hierarchies with `abstract class`**. No exhaustiveness checking, easy to forget a case.
 2. **Enums**. Exhaustive, but all variants share the same fields (no variant-specific data).
-3. **Ad-hoc tagged unions**. Use an enum field as a discriminator, with `switch` and `default`.
+3. **Ad-hoc tagged unions**. Use an [enum](/glossary/) field as a discriminator, with `switch` and `default`.
 
 All three are deficient. Sealed classes solve this by combining the expressiveness of class
 Hierarchies (each variant has its own fields) with the exhaustiveness of enums (the compiler knows
@@ -194,7 +194,7 @@ The difference between `extends` and `implements` for sealed subtypes:
 
 - `extends`: Inherits implementation (methods, fields). Is a subtype in both the type hierarchy and
   the sealed hierarchy.
-- `implements`: Does not inherit implementation. Only commits to the interface contract. Is still a
+- `implements`: Does not inherit implementation. Only commits to the [interface](/glossary/) contract. Is still a
   direct subtype of the sealed class for exhaustiveness.
 
 ### `enum` as Sealed Subtype
@@ -492,10 +492,10 @@ Use **sealed classes** when:
 - Each variant has a fundamentally different structure (Success has data, Error has message, Loading
   has nothing).
 - Each variant needs its own methods.
-- The type hierarchy is more complex than a flat list of values.
+- The type hierarchy is more complex than a flat [list](/glossary/) of values.
 
 **Enhanced enums in Dart 3 bridge the gap somewhat**, but they cannot have variant-specific fields.
-All enum values share the same constructor parameters.
+All enum values share the same [constructor](/glossary/) parameters.
 
 ## Real-World Patterns
 
@@ -546,7 +546,7 @@ void main() async {
 }
 ```
 
-**Why not use exceptions?** Exceptions are invisible in the type signature. A function
+**Why not use exceptions?** Exceptions are invisible in the type signature. A [function](/glossary/)
 `User fetchUser(int id)` does not tell you it can throw. A function
 `Result&lt;User&gt; fetchUser(int id)` makes the failure case explicit in the type. In systems
 Engineering, this is the difference between "trust the documentation" and "trust the compiler."
@@ -1021,7 +1021,7 @@ void render(Component c) => switch (c) {
 };
 ```
 
-The mixin application does not create a new sealed subtype, `Button` is the subtype, regardless of
+The [mixin](/glossary/) application does not create a new sealed subtype, `Button` is the subtype, regardless of
 Mixins.
 
 ### 8. Generic Sealed Classes with Covariance
@@ -1111,14 +1111,14 @@ implementation, and key applications.
 
 ## Intuition
 
-Sealed classes are like a locked menu at a restaurant -- you know exactly what dishes are available, and the waiter (compiler) will not let you order something that is not on the list. This is the power of exhaustive pattern matching: when you add a new dish (subtype), every waiter who handles the menu must update their notes (switch statements). The sealed class enforces this at compile time, not runtime, catching missing cases before they reach production. Think of it as the difference between a restaurant with a fixed menu (sealed) and a buffet where anything can appear (abstract class).
+Sealed classes are like a locked menu at a restaurant -- you know exactly what dishes are available, and the waiter (compiler) will not let you order something that is not on the list. This is the power of exhaustive pattern matching: when you add a new dish (subtype), every waiter who handles the menu must update their notes (switch statements). The sealed class enforces this at compile time, not runtime, catching missing cases before they reach production. Think of it as the difference between a restaurant with a fixed menu (sealed) and a buffet where anything can appear ([abstract class](/glossary/)).
 
 ## Worked Examples
 
 ## Cross-References
 
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- Sealed classes are designed to be used with pattern matching for exhaustive switch expressions.
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted inheritance for algebraic data types.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Sealed classes extend the class hierarchy with restricted [inheritance](/glossary/) for algebraic data types.
 - [Error Handling](/error-handling/) -- Sealed classes model error states as typed variants, improving on untyped exception handling.
 
 ## Related in this track

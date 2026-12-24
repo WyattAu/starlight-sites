@@ -19,10 +19,10 @@ description: "The no-arbitrage principle stated precisely, the law of one price 
 ### 1. States, Payoffs, Portfolios
 
 **Definition.** Fix a set of states of the world. A **claim** is anything with a payoff in each
-state: $X_\omega$ in state $\omega$. A **portfolio** is a bundle of claims; its payoff is the sum
+[state](/glossary/): $X_\omega$ in state $\omega$. A **portfolio** is a bundle of claims; its payoff is the sum
 of the parts, state by state.
 
-**Definition.** An **arbitrage** is a portfolio with zero cost today, nonnegative payoff in
+**Definition.** An **[arbitrage](/glossary/)** is a portfolio with zero cost today, nonnegative payoff in
 every state, and positive payoff in at least one state.
 
 The principle: **in a functioning market, arbitrage does not exist**; or more precisely,
@@ -31,7 +31,7 @@ only that market participants prefer more money to less and act on it at the mar
 
 ### 2. The Law of One Price
 
-**Theorem 2.1 (Law of One Price).** Two claims with identical payoffs in every state must have
+**Theorem 2.1 ([Law of One Price](/glossary/)).** Two claims with identical payoffs in every state must have
 identical prices.
 
 **Proof.** Suppose claims $A$ and $B$ pay the same in every state but $A$ costs more than $B$.
@@ -71,7 +71,7 @@ face, the claim pays at least $\underline{X}$, covering it; nonnegative everywhe
 wherever the claim beats its floor. Arbitrage. The upper bound is symmetric. $\blacksquare$
 
 This is the template for option bounds: an option's payoffs are bounded by portfolio payoffs
-constructed from the underlying and bonds, and the no-arbitrage prices of those portfolios bound
+constructed from the [underlying](/glossary/) and bonds, and the no-arbitrage prices of those portfolios bound
 the option's price; before any model of the underlying's dynamics is written down.
 
 ### 5. What No-Arbitrage Does Not Say

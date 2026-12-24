@@ -20,8 +20,8 @@ description: "The sociocultural level of analysis (SCLOA) investigates how the s
 The sociocultural level of analysis (SCLOA) investigates how the social environment and cultural
 context influence behaviour. It is based on the principle that human beings are social animals whose
 behaviour is shaped by the presence and actions of others, and that cultural norms and values shape
-behaviour. The SCLOA is one of three core levels of analysis assessed on Paper 1 and connects
-closely to topics in developmental psychology and abnormal psychology.
+behaviour. The SCLOA is one of three [core](/glossary/) levels of analysis assessed on Paper 1 and connects
+closely to topics in developmental [psychology](/glossary/) and abnormal psychology.
 
 The SCLOA completes the three-level framework by examining the external forces that contextualise
 biological and cognitive processes. While the BLOA might explain aggression through testosterone

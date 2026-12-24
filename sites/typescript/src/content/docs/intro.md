@@ -16,7 +16,7 @@ description: "Study notes for Typescript with worked examples, practice problems
 
 ## TypeScript
 
-Welcome to the TypeScript notes. TypeScript is a superset of JavaScript that adds static type checking, catching errors at compile time rather than runtime. It compiles to plain JavaScript, so it runs anywhere JavaScript runs.
+Welcome to the [TypeScript](/glossary/) notes. TypeScript is a superset of JavaScript that adds static type checking, catching errors at compile time rather than runtime. It compiles to plain JavaScript, so it runs anywhere JavaScript runs.
 
 ## Why This Matters
 
@@ -24,15 +24,15 @@ TypeScript's type system catches bugs that JavaScript would only reveal at runti
 
 ## What You Will Find
 
-- **Type system**: Primitive types, unions, intersections, type narrowing, and type guards
+- **Type system**: [Primitive types](/glossary/), unions, intersections, [type narrowing](/glossary/), and type guards
 - **Generics**: Write functions and classes that work with any type while preserving type safety
 - **Utility types**: Transform existing types, `Partial<T>`, `Pick<T,K>`, `Omit<T,K>`, `Record<K,V>`
-- **Advanced patterns**: Mapped types, conditional types, template literal types
+- **Advanced patterns**: Mapped types, conditional types, [template literal types](/glossary/)
 - **React integration**: Typing components, hooks, props, and state in React applications
 
 ## How to Get Started
 
-Install TypeScript with `npm install -g typescript` and compile your first `.ts` file with `tsc`. Start with strict mode enabled (`"strict": true` in tsconfig.json) from the beginning, it catches more bugs and teaches good habits. The TypeScript Handbook (typescriptlang.org/docs/handbook) is the definitive reference.
+Install TypeScript with `npm install -g typescript` and compile your first `.ts` file with `tsc`. Start with [strict mode](/glossary/) enabled (`"strict": true` in [tsconfig.json](/glossary/)) from the beginning, it catches more bugs and teaches good habits. The TypeScript Handbook (typescriptlang.org/docs/handbook) is the definitive reference.
 
 Browse the content using the sidebar navigation on the left.
 
@@ -56,11 +56,11 @@ Start with TypeScript fundamentals: type annotations, interfaces, and type narro
 
 ## Common Mistakes
 
-**Using `any` to silence the type checker:** `any` disables type checking for that variable. Its an escape hatch, not a solution. Use `unknown` instead and narrow the type with type guards.
+**Using `any` to silence the [type checker](/glossary/):** `any` disables type checking for that variable. Its an escape hatch, not a solution. Use `unknown` instead and narrow the type with type guards.
 
 **Ignoring strict mode:** tsconfig.json with strict: true enables null checks, strict function types, and other safety features. Without strict mode, TypeScript catches fewer bugs. Always enable strict mode for new projects.
 
-**Confusing type assertions with type guards:** `value as Type` tells the compiler to trust you, it does not runtime-check. `if (value instanceof Type)` is a runtime type guard that actually validates the type. Use type assertions sparingly.
+**Confusing type assertions with type guards:** `value as Type` tells the compiler to trust you, it does not runtime-check. `if (value instanceof Type)` is a runtime [type guard](/glossary/) that actually validates the type. Use type assertions sparingly.
 
 ## Summary
 

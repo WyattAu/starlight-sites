@@ -17,7 +17,7 @@ description: "General Open Source Contribution notes covering key definitions, c
 
 ## Intuition
 
-**Contributing to the commons:** Open source is like contributing to a public park, everyone benefits from the improvements you make, and you build a reputation as someone who gives back to the community that built the tools you use every day.
+**Contributing to the commons:** Open source is like contributing to a public park, everyone benefits from the improvements you make, and you [build](/glossary/) a reputation as someone who gives back to the community that built the tools you use every day.
 
 **Why it matters:** Contributing to open source builds real-world skills, creates a public portfolio, connects you with experienced developers, and can lead to job opportunities. It also makes the tools you depend on better for everyone.
 
@@ -32,12 +32,12 @@ Open source contribution benefits you as a systems engineer in several ways:
    tutorials alone.
 2. **Visibility:** Your contributions are public and permanent. They serve as a portfolio that
    demonstrates your skills to potential employers and collaborators.
-3. **Network:** You interact with developers from diverse backgrounds and organizations. These
+3. **[Network](/glossary/):** You interact with developers from diverse backgrounds and organizations. These
    connections can lead to job opportunities, collaborations, and mentorship.
 4. **Reputation:** Consistent, high-quality contributions build your reputation in the community.
    This opens doors to speaking opportunities, advisory roles, and consulting work.
-5. **Giving back:** You use open source software daily (Linux, Git, Docker, Kubernetes, your editor,
-   your terminal). Contributing back is professional reciprocity.
+5. **Giving back:** You use open source software daily (Linux, Git, [Docker](/glossary/), [Kubernetes](/glossary/), your editor,
+   your [terminal](/glossary/)). Contributing back is professional reciprocity.
 
 ---
 
@@ -74,7 +74,7 @@ Criteria for selecting a project to contribute to:
 
 1. **You use it.** The best projects to contribute to are ones you already use. You understand the
    domain, the pain points, and the user experience.
-2. **The project is active.** Check the commit frequency, issue response time, and release cadence.
+2. **The project is active.** Check the [commit](/glossary/) frequency, issue response time, and release cadence.
    A project with no activity in 6 months is likely unmaintained.
 3. **The project is welcoming.** Check the CONTRIBUTING.md file, response times on issues, and how
    maintainers interact with new contributors. Some projects are notoriously difficult to contribute
@@ -95,7 +95,7 @@ Criteria for selecting a project to contribute to:
 | First Timers Only | firsttimersonly.com | Structured beginner issues    |
 | Up For Grabs      | up-for-grabs.net    | Projects seeking contributors |
 | CodeTriage        | codetriage.com      | Projects needing issue triage |
-| 24 Pull Requests  | 24pullrequests.com  | Holiday contribution drive    |
+| 24 [Pull](/glossary/) Requests  | 24pullrequests.com  | Holiday contribution drive    |
 
 </div>
 
@@ -114,11 +114,11 @@ Criteria for selecting a project to contribute to:
 
 ### Where to Start
 
-1. **README.md**. Project overview, installation, usage, and architecture.
+1. **[README](/glossary/).md**. Project overview, installation, usage, and architecture.
 2. **CONTRIBUTING.md**. Contribution guidelines, development setup, code style.
 3. **Architecture documentation**. Some projects have `docs/architecture.md` or `docs/design/`.
 4. **Directory structure**. Skim the top-level directories to understand the project layout.
-5. **Entry points**. Find the `main()` function or equivalent. Trace the execution path from
+5. **Entry points**. Find the `main()` function or equivalent. Trace the execution [path](/glossary/) from
    startup to the feature you are interested in.
 
 ### Code Reading Strategy
@@ -232,7 +232,7 @@ Fixes #4521
 
 ### Squashing Commits Before PR
 
-If your branch has multiple intermediate commits, squash them into a single coherent commit before
+If your [branch](/glossary/) has multiple intermediate commits, squash them into a single coherent commit before
 Opening the PR:
 
 ```bash
@@ -296,7 +296,7 @@ Any caveats, follow-up work, or questions for reviewers
 4. **Include tests.** Every bug fix should include a test that reproduces the bug and verifies the
    fix. Every new feature should include tests.
 5. **Be responsive.** Address review feedback promptly. If a reviewer requests changes, make them
-   and push to the same branch (the PR updates automatically).
+   and [push](/glossary/) to the same branch (the PR updates automatically).
 
 ---
 
@@ -321,7 +321,7 @@ Any caveats, follow-up work, or questions for reviewers
 
 ### As a Contributor Being Reviewed
 
-- **Do not take feedback personally.** Code review is about the code, not you.
+- **Do not take feedback personally.** [Code review](/glossary/) is about the code, not you.
 - **Ask for clarification.** If you do not understand a review comment, ask.
 - **Push back respectfully.** If you disagree with a suggestion, explain your reasoning. Review is a
   dialogue, not a directive.
@@ -522,10 +522,10 @@ Before contributing, evaluate the project's health:
    commit frequency and release history.
 2. **Issue responsiveness:** Are issues triaged and responded to within a reasonable time? Check the
    oldest open issues.
-3. **PR merge rate:** Are pull requests reviewed and merged? Check the "Pull Requests" tab.
+3. **PR [merge](/glossary/) rate:** Are pull requests reviewed and merged? Check the "Pull Requests" tab.
 4. **Contributor diversity:** Does the project have multiple active contributors, or is it a
    one-person project?
-5. **Test coverage:** Does the project have automated tests? Check for CI/CD configuration.
+5. **[Test coverage](/glossary/):** Does the project have automated tests? Check for CI/CD configuration.
 6. **Documentation quality:** Is the documentation up-to-date and comprehensive?
 
 ### Evaluating Project Culture
@@ -672,7 +672,7 @@ Open questions, follow-up work, or known limitations.
 Before requesting review, verify:
 
 - [ ] Code compiles without errors
-- ] Linter passes with no warnings
+- ] [Linter](/glossary/) passes with no warnings
 - [ ] Tests pass (unit + integration)
 - [ ] New code has appropriate test coverage
 - ] Documentation is updated
@@ -756,7 +756,7 @@ Dependency management. Understanding the trade-offs helps you navigate different
 | Dependency management | Shared in-tree, always up to date        | Versioned separately, can drift        |
 | CI/CD                 | Complex (needs change detection)         | Simple per-repo pipelines              |
 | Code reuse            | Trivial (same repo)                      | Requires published packages            |
-| Onboarding            | Larger clone, but single source of truth | Smaller clones, but more repos to find |
+| Onboarding            | Larger [clone](/glossary/), but single source of truth | Smaller clones, but more repos to find |
 | Branching model       | Feature branches across all packages     | Independent per-package branches       |
 
 </div>
@@ -810,7 +810,7 @@ Providing confidence that changes do not break existing functionality.
 
 ### CI/CD Pipeline Configuration
 
-A typical open-source CI pipeline using GitHub Actions:
+A typical open-source CI [pipeline](/glossary/) using [GitHub Actions](/glossary/):
 
 ```yaml
 name: CI
@@ -862,7 +862,7 @@ jobs:
 
 | Test Type        | Scope                         | Tools                          | Examples                                  |
 | ---------------- | ----------------------------- | ------------------------------ | ----------------------------------------- |
-| Unit             | Single function/module        | pytest, jest, go test          | Testing a hash function                   |
+| Unit             | Single function/module        | [pytest](/glossary/), [jest](/glossary/), [go test](/glossary/)          | Testing a hash function                   |
 | Integration      | Multiple components           | docker-compose, testcontainers | API + database interaction                |
 | Contract         | API compatibility             | Pact, OpenAPI validation       | Ensuring API changes do not break clients |
 | Property-based   | Input space exploration       | QuickCheck, Hypothesis         | Verifying sort is idempotent              |
@@ -975,7 +975,7 @@ Culture, responsiveness, and newcomer friendliness.
 | Kubernetes (CNCF) | Go               | Formal, governance-heavy       | Good docs, steep learning curve               |
 | Rust              | Rust             | Welcoming, thorough review     | Excellent, many "good first issue"            |
 | Python            | Python           | Pragmatic, diverse             | Very welcoming, clear contribution guide      |
-| Arch Linux        | C, Shell         | Technical, opinionated         | Good wiki, IRC/Matrix support                 |
+| Arch Linux        | C, [Shell](/glossary/)         | Technical, opinionated         | Good wiki, IRC/Matrix support                 |
 | NixOS             | Nix              | Academic, thorough             | Growing, helpful Matrix community             |
 | Linux Kernel      | C                | Meritocratic, strict           | Challenging, requires patch submission        |
 | PostgreSQL        | C                | Professional, consensus-driven | Good contribution guide, mailing list culture |

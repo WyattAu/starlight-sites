@@ -23,8 +23,8 @@ categories:
 
 C++17 introduced **polymorphic memory resources** (PMR) in `&lt;memory_resource>`. Enabling Containers
 to use different allocation strategies without changing their type. PMR decouples the Allocation
-strategy from the container, supporting patterns like arena allocation, pool allocation, And
-dependency injection of memory resources. This section covers the `memory_resource` abstraction,
+[strategy](/glossary/) from the container, supporting patterns like arena allocation, pool allocation, And
+dependency injection of memory resources. This section covers the `memory_resource` [abstraction](/glossary/),
 `monotonic_buffer_resource`, `unsynchronized_pool_resource` and practical integration patterns.
 
 ### `std::pmr::memory_resource`: The Polymorphic Allocator Interface
@@ -33,7 +33,7 @@ C++17 introduced **polymorphic memory resources** (PMR) in `&lt;memory_resource>
 PMR decouples container allocation strategy from the container type itself, enabling containers to
 Use different allocation strategies without changing the container"s type.
 
-The central abstraction is `std::pmr::memory_resource` [N4950 §23.10.2], an abstract base class with
+The central abstraction is `std::pmr::memory_resource` [N4950 §23.10.2], an abstract base [class](/glossary/) with
 Three virtual functions:
 
 ```cpp
@@ -155,7 +155,7 @@ Calls are no-ops, allocation is extremely fast.
 Manages a set of pools, one for each commonly-used allocation size. It provides:
 
 - **Fast allocation**: faster than `new` for small objects
-- **Thread-unsafe**: must not be used from multiple threads simultaneously (use
+- **[Thread](/glossary/)-unsafe**: must not be used from multiple threads simultaneously (use
   `synchronized_pool_resource` for thread safety)
 - **Proper deallocation**: unlike `monotonic_buffer_resource`Individual deallocations work correctly
 
@@ -278,13 +278,13 @@ int main() {
 :::caution
 Create container A, then container B, and A still holds references to memory allocated from B's
 Objects, those references may dangle if B is destroyed and its memory is recycled. Arena allocation
-is safest when all allocations share the same lifetime scope.
+is safest when all allocations share the same lifetime [scope](/glossary/).
 :::
 
 ### Integration Pattern: Dependency Injection of Memory Resources
 
 A powerful PMR pattern is **dependency injection**: functions and classes accept a
-`memory_resource*` parameter, allowing callers to control the allocation strategy:
+`memory_resource*` [parameter](/glossary/), allowing callers to control the allocation strategy:
 
 ```cpp
 #include <memory_resource>
@@ -349,7 +349,7 @@ Modification, by injecting a different memory resource.
 
 ### Custom Memory Resources: Tracking Allocations
 
-The `memory_resource` interface makes it straightforward to write custom resources for debugging,
+The `memory_resource` [interface](/glossary/) makes it straightforward to write custom resources for debugging,
 Accounting, or enforcing allocation policies. The following implements a tracking allocator that
 Logs every allocation and detects leaks:
 
@@ -478,7 +478,7 @@ int main() {
 
 :::note
 Multi-threaded code comes from reduced contention: each thread allocates from its own Thread-local
-pool chunk, and the global heap lock is only contended when a new chunk is needed. For
+pool chunk, and the global [heap](/glossary/) [lock](/glossary/) is only contended when a new chunk is needed. For
 Single-threaded code, `unsynchronized_pool_resource` is strictly faster.
 :::
 
@@ -486,7 +486,7 @@ Single-threaded code, `unsynchronized_pool_resource` is strictly faster.
 
 **1. `monotonic_buffer_resource` and dangling references:** Since individual `deallocate` calls are
 no-ops, destroying a container that allocated from a monotonic buffer does not free memory. If
-another object still holds a reference or pointer to memory from that destroyed container, the
+another [object](/glossary/) still holds a reference or pointer to memory from that destroyed container, the
 Reference dangles. All objects using a `monotonic_buffer_resource` should share the same lifetime
 Scope as the resource itself.
 
@@ -502,7 +502,7 @@ Allocator type. Design APIs to accept `memory_resource*` and construct PMR conta
 
 **4. `null_memory_resource()` throws on every allocate:** This resource is useful for testing that
 Code does not perform unexpected allocations, but will terminate with `std::bad_alloc` on any
-Allocation attempt. Use it in unit tests to verify stack-only or no-heap-allocation code paths.
+Allocation attempt. Use it in unit tests to verify [stack](/glossary/)-only or no-heap-allocation code paths.
 
 ## See Also
 

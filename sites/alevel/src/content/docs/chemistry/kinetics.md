@@ -196,7 +196,7 @@ $$
 
 A plot of $\ln[\mathrm{A}]$ vs $t$ is linear with gradient $-k$.
 
-The **half-life** of a first-order reaction is:
+The **[half-life](/glossary/)** of a first-order reaction is:
 
 $$
 T_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}
@@ -355,7 +355,7 @@ denaturation above) and pH (each enzyme has an optimum pH).
 
 ## Mechanisms and the Rate-Determining Step
 
-The **rate-determining step** (RDS) is the slowest step in a reaction mechanism. It controls the
+The **[rate-determining step](/glossary/)** (RDS) is the slowest step in a reaction mechanism. It controls the
 overall rate. The rate equation reflects the molecularity of the RDS, not the overall stoichiometry.
 
 **Worked Example.** The reaction

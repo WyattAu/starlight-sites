@@ -880,7 +880,7 @@ int sum = largeList.parallelStream()
 
 :::danger
 **1. Thread safety of lambdas.** Lambda expressions used in parallel stream operations must be
-thread-safe. Mutable shared state will cause data races.
+thread-safe. Mutable shared state will cause [data races](/glossary/).
 
 ```java
 // BROKEN -- ArrayList is not thread-safe

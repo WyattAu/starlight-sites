@@ -17,7 +17,7 @@ description: "The cron daemon () is a time-based job scheduler that runs command
 
 ## cron Daemon
 
-The cron daemon (`crond`) is a time-based job scheduler that runs commands at specified times and
+The [cron](/glossary/) [daemon](/glossary/) (`crond`) is a time-based job scheduler that runs commands at specified times and
 Intervals. It wakes up every minute, checks all crontab files for matching time specifications, and
 Executes due commands.
 
@@ -318,7 +318,7 @@ ls -la /var/spool/anacron/
 
 ## systemd Timers
 
-Systemd timers provide an alternative to cron with tighter integration into the systemd ecosystem.
+[Systemd](/glossary/) timers provide an alternative to cron with tighter integration into the systemd ecosystem.
 
 ### Timer Unit Files
 
@@ -419,9 +419,9 @@ systemctl show backup.timer --property=NextElapseUSecRealtime
 | Feature             | cron                     | systemd timer            |
 | ------------------- | ------------------------ | ------------------------ |
 | Boot catch-up       | No (missed jobs skipped) | Yes (`Persistent=true`)  |
-| Logging             | Email or /var/log/syslog | journald                 |
-| Dependencies        | None                     | Full systemd dependency  |
-| Resource limits     | System defaults          | Per-service limits       |
+| Logging             | Email or [/var](/glossary/)/log/syslog | journald                 |
+| Dependencies        | None                     | Full systemd [dependency](/glossary/)  |
+| Resource limits     | System defaults          | Per-[service](/glossary/) limits       |
 | Randomized delay    | No                       | `RandomizedDelaySec`     |
 | Calendar syntax     | cron expression          | systemd calendar events  |
 | Per-user timers     | Yes                      | Yes (`--user`)           |
@@ -961,7 +961,7 @@ practical implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Intuition
@@ -972,7 +972,7 @@ Cron is like having a tireless personal assistant who checks your to-do list eve
 
 ## Cross-References
 
-- [Processes and Signals](/03-process-management/processes-and-signals/) -- Cron jobs create child processes; understanding process lifecycle helps with scheduling and monitoring.
+- [Processes and Signals](/03-process-management/processes-and-signals/) -- Cron jobs create child processes; understanding [process](/glossary/) lifecycle helps with scheduling and monitoring.
 - [Bash Scripting](/01-cli-fundamentals/bash-scripting/) -- Scheduled tasks are in standard practice bash scripts that automate system maintenance and backups.
 - [I/O Redirection and Pipes](/03-process-management/io-redirection/) -- Cron job output is often redirected to log files for monitoring and debugging.
 - [File Permissions](/02-file-systems/file-permissions/) -- Crontab files and scripts require appropriate permissions for execution.

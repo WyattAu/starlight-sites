@@ -13,7 +13,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 C++98 had three initialization syntaxes: `T(), T = x`And `T x`. Each had subtly different rules, And
 none could initialize containers or arrays uniformly. C++11 introduced brace initialization (`{}`)
-as a "uniform" syntax intended to work everywhere. The reality is more nuanced: brace Initialization
+as a "uniform" [syntax](/glossary/) intended to work everywhere. The reality is more nuanced: brace Initialization
 interacts with overload resolution, `std::initializer_list`And narrowing Conversions in ways that
 every systems programmer must understand.
 
@@ -71,8 +71,8 @@ In C++17, copy list initialization respects `explicit` [N4950 §9.4.5.3]. Before
 
 ## The Most Vexing Parse
 
-C++'s grammar is ambiguous when a declaration can be interpreted as either a variable definition or
-A function declaration. The compiler always chooses the function declaration interpretation [N4950
+C++'s grammar is ambiguous when a declaration can be interpreted as either a [variable](/glossary/) definition or
+A [function](/glossary/) declaration. The [compiler](/glossary/) always chooses the function declaration interpretation [N4950
 §9.4.1].
 
 ```cpp
@@ -105,13 +105,13 @@ Benefit.
 
 ## `std::initializer_list` and Its Pitfalls
 
-`std::initializer_list<T>` is a lightweight proxy object that refers to a temporary array of
+`std::initializer_list<T>` is a lightweight [proxy](/glossary/) [object](/glossary/) that refers to a temporary [array](/glossary/) of
 `const T` objects [N4950 §16.10]. When a constructor or function takes an `std::initializer_list`
 Brace initialization has special overload resolution behavior.
 
 ### Overload Resolution with `initializer_list`
 
-If a class has a constructor that takes `std::initializer_list`. It will be strongly preferred when
+If a [class](/glossary/) has a constructor that takes `std::initializer_list`. It will be strongly preferred when
 Braces are used:
 
 ```cpp
@@ -179,9 +179,9 @@ int g\{1.0\};         // ERROR: narrowing (double to int), even though value fit
 
 A narrowing conversion is any implicit conversion where [N4950 §9.4.5.3]:
 
-- A floating-point type is converted to an integer type
+- A floating-point type is converted to an [integer](/glossary/) type
 - A `long double` is converted to `double` or `float`Or `double` to `float`Unless the value is
-  constant and fits
+  [constant](/glossary/) and fits
 - An integer type is converted to a narrower integer type, unless the value is constant and fits
 - An integer type is converted to an unsigned type that cannot represent all values of the source
   type
@@ -295,7 +295,7 @@ public:
 
 ## Return Value Initialization
 
-The return statement also participates in initialization:
+The [return](/glossary/) statement also participates in initialization:
 
 ```cpp
 std::vector<int> make_vector() \{
@@ -307,7 +307,7 @@ std::pair<int, int> make_pair() \{
 \}
 ```
 
-C++17 guaranteed copy elision (NRVO/prvalue semantics) means the return value is constructed
+C++17 guaranteed copy elision (NRVO/prvalue [semantics](/glossary/)) means the [return value](/glossary/) is constructed
 Directly in the caller's storage, making `{1, 2, 3}` efficient without moves.
 
 ### Returning Braces from Functions
@@ -515,7 +515,7 @@ key principles and practical applications.
 
 ## Intuition
 
-Uniform initialization is C++'s attempt to make brace initialization the universal syntax for creating objects, replacing the patchwork of parentheses, equals signs, and braces that accumulated over decades. Braces say "initialize this thing" without ambiguity, the way a universal remote control replaces five different remotes. The narrowing conversion check in braces prevents silent data loss, catching mistakes at compile time that would otherwise slip through as subtle runtime bugs.
+Uniform initialization is C++'s attempt to make brace initialization the universal syntax for creating objects, replacing the patchwork of parentheses, equals signs, and braces that accumulated over decades. Braces say "initialize this thing" without ambiguity, the way a universal remote control replaces five different remotes. The narrowing conversion check in braces prevents silent data loss, catching mistakes at compile time that would otherwise slip through as subtle [runtime](/glossary/) bugs.
 
 ## Worked Examples
 

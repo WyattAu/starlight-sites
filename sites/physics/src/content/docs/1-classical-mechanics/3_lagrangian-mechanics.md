@@ -24,15 +24,15 @@ sources:
 
 Attempt these from memory before reading.
 
-- Write down the Euler-Lagrange equation. Which term is the "generalised momentum"?
+- Write down the Euler-Lagrange equation. Which term is the "generalised [momentum](/glossary/)"?
 - What does $L = T - V$ assume about the forces and the constraints?
 - State Hamilton's principle. Is the action minimised or only stationary?
 - What is a cyclic coordinate, and what is conserved when you have one?
-- For a bead on a rotating hoop, when does a new stable equilibrium appear?
+- For a bead on a rotating hoop, when does a new stable [equilibrium](/glossary/) appear?
 
 ## Motivation: why not just use $F = ma$
 
-Newton's second law is a vector equation. For a system of $N$ particles in
+[Newton's second law](/glossary/) is a vector equation. For a system of $N$ particles in
 three dimensions that is $3N$ coupled second-order equations, and the forces of
 constraint -- normal forces, tension, the normal reaction of a rail -- all
 appear in them. Most of the effort in a Newtonian solution goes into computing
@@ -63,7 +63,7 @@ $$
 L(q_1, \ldots, q_n, \dot{q}_1, \ldots, \dot{q}_n, t) = T - V
 $$
 
-Where $T$ is the kinetic energy and $V$ is the potential energy.
+Where $T$ is the [kinetic energy](/glossary/) and $V$ is the [potential energy](/glossary/).
 
 **Ponder (attempt the lemma).** The derivation needs the fundamental lemma of the calculus of variations: if the integral of h(t) times ANY smooth function vanishing at the endpoints is zero, then h is identically zero. Attempt the proof: suppose h(t_0) is nonzero at some interior point, and construct the function that breaks the claim.
 
@@ -91,7 +91,7 @@ $$
 \sum_i (\mathbf{F}_i^{(\mathrm{app})} - m_i\ddot{\mathbf{r}}_i) \cdot \delta\mathbf{r}_i = 0
 $$
 
-Express the virtual displacement in terms of generalised coordinates:
+Express the virtual [displacement](/glossary/) in terms of generalised coordinates:
 
 $$
 \delta\mathbf{r}_i = \sum_j \frac{\partial \mathbf{r}_i}{\partial q_j}\delta q_j
@@ -108,7 +108,7 @@ Defining the **generalised force**
 $Q_j = \sum_i \mathbf{F}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j}$ For conservative forces
 $Q_j = -\partial V/\partial q_j$.
 
-**Second term (inertia).** Using
+**Second term ([inertia](/glossary/)).** Using
 $\frac{\partial \dot{\mathbf{r}}_i}{\partial \dot{q}_j} = \frac{\partial \mathbf{r}_i}{\partial q_j}$
 (which holds when $\mathbf{r}_i = \mathbf{r}_i(q, t)$):
 
@@ -293,7 +293,7 @@ $\blacksquare$
 ### 3.6 Worked Example: Atwood Machine
 
 **Problem.** Two masses $m_1$ and $m_2$ ($m_1 > m_2$) are connected by a massless inextensible
-string over a frictionless pulley. Find the acceleration using the Lagrangian.
+string over a frictionless pulley. Find the [acceleration](/glossary/) using the Lagrangian.
 
 <details>
 <summary>Solution</summary>
@@ -333,8 +333,8 @@ $\blacksquare$
 
 ### 3.7 Worked Example: Bead on a Rotating Hoop
 
-**Problem.** A bead of mass $m$ slides without friction on a circular hoop of radius $R$. The hoop
-rotates about a vertical diameter with constant angular velocity $\omega$. Find the equilibrium
+**Problem.** A bead of mass $m$ slides without [friction](/glossary/) on a circular hoop of radius $R$. The hoop
+rotates about a vertical diameter with constant angular [velocity](/glossary/) $\omega$. Find the equilibrium
 positions and their stability.
 
 <details>
@@ -588,15 +588,15 @@ Euler-Lagrange equation gives $(m_1 + m_2)\ddot{x} = (m_1 - m_2)g$, so $a =
 $m_1 = m_2$ and approach $g$ as $m_2 \to 0$, and it does both.
 
 **2.** (E) $\frac{d}{dt}(m\dot{x}) - (-kx) = 0$ gives $m\ddot{x} = -kx$:
-simple harmonic motion with $\omega = \sqrt{k/m}$. The sign flip from the
+[simple harmonic motion](/glossary/) with $\omega = \sqrt{k/m}$. The sign flip from the
 potential's derivative is what makes the motion an oscillation rather than
 a runaway.
 
 **3.** (M) $\varphi$ is absent from $L$ (only $\dot{\varphi}$ enters through
 the vertical-axis kinetic term), so $p_\varphi = \partial L/\partial
 \dot{\varphi} = m l^2 \sin^2\theta \, \dot{\varphi}$ is conserved: the
-angular momentum about the vertical axis, the one axis gravity cannot
-torque.
+[angular momentum](/glossary/) about the vertical axis, the one axis gravity cannot
+[torque](/glossary/).
 
 **4.** (M) The equation of motion is $\ddot{\theta} = \sin\theta\,
 (\omega^2\cos\theta - g/R)$. Equilibria: $\theta = 0$ (bottom) and, when
@@ -659,7 +659,7 @@ low mode is the in-phase swing where the middle rod barely rotates.
 ### 3.11 Common Mistakes
 
 **Mistake 1: Including constraint forces in the Lagrangian**
-The Lagrangian formulation eliminates constraint forces (like normal forces or tension in a string) by choosing appropriate generalised coordinates. A common error is adding the constraint force back into the Euler-Lagrange equations. Constraint forces do no work in holonomic systems and should not appear in $L = T - V$.
+The Lagrangian formulation eliminates constraint forces (like normal forces or tension in a string) by choosing appropriate generalised coordinates. A common error is adding the constraint force back into the Euler-Lagrange equations. Constraint forces do no [work](/glossary/) in holonomic systems and should not appear in $L = T - V$.
 
 **Mistake 2: Assuming $L = T - V$ always gives the correct equations**
 The Lagrangian $L = T - V$ is valid when the potential $V$ is velocity-independent and the coordinate transformation is scleronomic (time-independent). For rheonomic constraints or velocity-dependent potentials, the correct Lagrangian may differ. Always verify the conditions under which $L = T - V$ applies.

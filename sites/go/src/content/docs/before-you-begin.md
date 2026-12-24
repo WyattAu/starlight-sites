@@ -17,7 +17,7 @@ description: "The transition into Go: goroutines and channels, the CSP model, in
 </script>
 
 Go is designed by subtraction. It has no inheritance, no exceptions, no
-implicit type conversions, no function overloading, no unused variables, no
+implicit type conversions, no [function](/glossary/) overloading, no unused variables, no
 unused imports. Each absence is a design decision: the feature was removed
 because it caused more problems than it solved in the languages that had it.
 The result is a language where every Go program in a large codebase looks the
@@ -31,7 +31,7 @@ the language exists.
 
 ## Intuition
 
-Most languages make concurrency hard. Threads share memory, so you need locks;
+Most languages [make](/glossary/) concurrency hard. Threads share memory, so you need locks;
 locks can deadlock; and the bugs are intermittent, unreproducible, and
 catastrophic. Go's concurrency model; **Communicating Sequential Processes**
 (CSP); avoids shared memory by design: goroutines communicate by sending
@@ -44,7 +44,7 @@ impossible by construction, not by discipline.
 
 ## 1. Goroutines
 
-**Definition.** A **goroutine** is a lightweight thread managed by the Go
+**Definition.** A **[goroutine](/glossary/)** is a lightweight thread managed by the Go
 runtime. Create one with the `go` keyword followed by a function call:
 
 ```go
@@ -72,13 +72,13 @@ func main() {
 **Goroutines are not OS threads.** The Go runtime multiplexes goroutines onto a
 smaller number of OS threads (the M:N model). A goroutine starts with a ~2KB
 stack that grows and shrinks as needed; an OS thread starts with ~1MB and has
-a context-switch cost of microseconds. You can run millions of goroutines on a
+a [context](/glossary/)-switch cost of microseconds. You can run millions of goroutines on a
 laptop.
 
 **The main goroutine.** When `main` returns, the program exits; all running
 goroutines are killed. The `time.Sleep` above prevents this, but Sleeping is
 not synchronisation: it is a hope. The correct synchronisation primitive is
-the channel.
+the [channel](/glossary/).
 
 ## 2. Channels
 
@@ -124,7 +124,7 @@ of accidentally sending on a receive-only channel.
 
 ## 3. Interfaces without inheritance
 
-**Definition.** An **interface** is a set of method signatures. A type
+**Definition.** An **[interface](/glossary/)** is a set of [method](/glossary/) signatures. A type
 implements an interface implicitly; no `implements` keyword, no inheritance
 hierarchy. If a type has the methods the interface requires, it satisfies the
 interface.
@@ -156,7 +156,7 @@ func totalArea(shapes []Shape) float64 {
 ```
 
 **Contrast with Java.** Java requires `class Circle implements Shape`; the
-relationship is declared by the class. Go's implicit satisfaction means a type
+relationship is declared by the class. Go's [implicit satisfaction](/glossary/) means a type
 written for one purpose can satisfy an interface written later, without
 modification. This is the reason Go codebases don't have the deep inheritance
 hierarchies that Java codebases accumulate: the interface is defined by the
@@ -206,7 +206,7 @@ is verbose but correct.
 3. Why does Go not need an `implements` keyword? (§3)
 4. What is the difference between `error` and `nil`, and why does the `(result,
    error)` pattern work? (§4)
-5. What is a buffered channel, and when would you use one? (§2)
+5. What is a [buffered channel](/glossary/), and when would you use one? (§2)
 
 **Answers.**
 (1) The program exits and all running goroutines are killed; the `main`
@@ -218,7 +218,7 @@ the `range` on a channel receives until the channel is closed.
 if it has the required methods, regardless of whether the relationship is
 declared. No `implements` keyword is needed because the compiler checks the
 method set.
-(4) `error` is an interface type; `nil` is the zero value meaning "no error."
+(4) `error` is an interface type; `nil` is the [zero value](/glossary/) meaning "no error."
 The `(result, error)` pattern works because the caller must unpack both values
 and check `err` before using `result`; the error path is visible in the
 function signature.
@@ -230,7 +230,7 @@ that processes them at a steady rate.
 ## Where to go next
 
 - [The Go Track](/); the language in full: modules, testing, generics, and the standard library.
-- [Concurrency](https://go.wyattau.com/concurrency/); the deeper treatment of goroutines, channels, the `sync` package, and the race detector.
+- [Concurrency](https://go.wyattau.com/concurrency/); the deeper treatment of goroutines, channels, the `sync` [package](/glossary/), and the race detector.
 - [Linux](https://linux.wyattau.com/); the operating system that Go programs run on and deploy to.
 - [Databases](https://databases.wyattau.com/); the storage layer that Go services connect to.
 - [Computer Science Track](https://computer-science.wyattau.com/1-discrete-mathematics/); the theoretical foundations of the concurrency model.

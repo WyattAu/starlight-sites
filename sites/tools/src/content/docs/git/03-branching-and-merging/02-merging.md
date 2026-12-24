@@ -22,13 +22,13 @@ categories:
 
 ## The Merge Operation
 
-Merging is the process of combining the changes from one branch into another. Git's merge algorithm
+Merging is the process of combining the changes from one [branch](/glossary/) into another. Git's [merge](/glossary/) algorithm
 is one of its most sophisticated features, it can automatically resolve many cases where both
 Branches have modified different files or different parts of the same file.
 
 ### What `git merge` Actually Does
 
-A merge takes two (or more) commit pointers, branch tips, and produces a new **merge Commit** that
+A merge takes two (or more) [commit](/glossary/) pointers, branch tips, and produces a new **merge Commit** that
 has both as parents:
 
 ```bash
@@ -85,7 +85,7 @@ The algorithm works **file by file, hunk by hunk**:
 | `x`  | `x`  | `x`    | `x`          | No change, keep as-is                                |
 | `x`  | `y`  | `x`    | `y`          | Only we changed, take ours                           |
 | `x`  | `x`  | `y`    | `y`          | Only they changed, take theirs                       |
-| `x`  | `y`  | `z`    | **Conflict** | Both changed differently, manual resolution required |
+| `x`  | `y`  | `z`    | **[Conflict](/glossary/)** | Both changed differently, manual resolution required |
 
 </div>
 
@@ -239,7 +239,7 @@ The markers are:
 ### Resolving Conflicts
 
 1. **Open the conflicted file** and edit it to contain the correct resolution.
-2. **Stage the resolved file** with `git add`.
+2. **[Stage](/glossary/) the resolved file** with `git add`.
 3. **Complete the merge** with `git commit` (or `git merge --continue` for ongoing merges).
 
 ```bash
@@ -305,7 +305,7 @@ Popular options: `meld` (Linux), `vscode` (cross-platform), `kdiff3` (cross-plat
 
 ## Merge vs Rebase
 
-The fundamental trade-off between merge and rebase is **history topology**:
+The fundamental trade-off between merge and [rebase](/glossary/) is **history topology**:
 
 ```mermaid
 gitGraph
@@ -368,7 +368,7 @@ Making the feature's scope visible in the history.
 
 ### 4. Test Before Merging
 
-Run your test suite before and after merging:
+Run your [test suite](/glossary/) before and after merging:
 
 ```bash
 git merge --no-commit feature-auth  # Stage the merge without committing

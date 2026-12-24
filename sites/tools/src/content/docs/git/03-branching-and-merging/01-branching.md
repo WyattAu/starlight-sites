@@ -32,7 +32,7 @@ copying the entire directory tree (CVS) or was mediated by a central server (ear
 
 ## Branch Internals
 
-A branch in Git is nothing more than a **40-byte text file** containing a SHA-1 hash. Creating a
+A [branch](/glossary/) in Git is nothing more than a **40-byte text file** containing a SHA-1 hash. Creating a
 branch does not copy any files or objects, it writes a single reference:
 
 ```bash
@@ -44,7 +44,7 @@ This means:
 
 - Creating 1,000 branches costs the same as creating 1 (a few microseconds).
 - Deleting a branch does not delete any commits, it only removes the reference.
-- A commit can be reachable from multiple branches simultaneously.
+- A [commit](/glossary/) can be reachable from multiple branches simultaneously.
 
 ```mermaid
 gitGraph
@@ -143,7 +143,7 @@ flowchart LR
     H --> I["Commit, stash,<br/>or discard changes first"]
 ```
 
-If you have uncommitted changes that **do not conflict** with the target branch, Git carries them
+If you have uncommitted changes that **do not [conflict](/glossary/)** with the target branch, Git carries them
 over. If they **do conflict**, Git refuses to switch:
 
 ```
@@ -197,7 +197,7 @@ Consistent branch naming is essential for project hygiene. Common conventions:
 | -------------------------------- | -------------------------------------------------- |
 | `main``master`                   | Production-ready code                              |
 | `staging`                        | Pre-production integration branch                  |
-| `develop`                        | Active development (Git Flow)                      |
+| `develop`                        | Active development ([Git Flow](/glossary/))                      |
 | `feature/<ticket>-<description>` | Feature development (e.g., `feature/PROJ-42-auth`) |
 | `bugfix/<ticket>-<description>`  | Bug fixes                                          |
 | `hotfix/<description>`           | Urgent production fixes                            |
@@ -208,12 +208,12 @@ Consistent branch naming is essential for project hygiene. Common conventions:
 :::
 
 :::tip
-branch to a remote branch with the same name. This prevents accidental pushes to the wrong branch.
+branch to a [remote](/glossary/) branch with the same name. This prevents accidental pushes to the wrong branch.
 
 ## Tracking Branches
 
 A **tracking branch** is a local branch that has a direct relationship with a remote branch. When
-you clone a repository, Git automatically creates a tracking branch for the default remote branch:
+you [clone](/glossary/) a repository, Git automatically creates a tracking branch for the default remote branch:
 
 ```bash
 # Set up tracking (automatically done by git clone)
@@ -319,7 +319,7 @@ $ git switch feature-auth
 # feature-auth is still based on commit C (3 commits behind)
 ```
 
-This leads to merge conflicts when you eventually merge. To rebase your feature on the latest main:
+This leads to [merge](/glossary/) conflicts when you eventually merge. To [rebase](/glossary/) your feature on the latest main:
 
 ```bash
 git rebase main
@@ -346,7 +346,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- Git fundamentals (add, commit, push, pull)
+- Git fundamentals (add, commit, [push](/glossary/), [pull](/glossary/))
 - branching and merging strategies
 - resolving merge conflicts
 - rebasing and cherry-picking

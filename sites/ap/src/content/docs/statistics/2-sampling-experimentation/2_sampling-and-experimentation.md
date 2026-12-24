@@ -174,7 +174,7 @@ receives.
 ## Statistically Significant Results
 
 An observed effect is **statistically significant** if it is unlikely to have occurred by chance
-alone. On the AP exam, "statistically significant" means that the observed difference
+alone. On the [AP exam](/glossary/), "statistically significant" means that the observed difference
 between groups is larger than what would be expected from random variation.
 
 ## Intuition

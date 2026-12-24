@@ -15,9 +15,9 @@ description: "The transition into Haskell and functional programming: expression
 }
 </script>
 
-Haskell is not a new syntax for the same programming. It is a different model of
+[Haskell](/glossary/) is not a new syntax for the same programming. It is a different model of
 what a program *is*: not a sequence of commands that mutate state, but a single
-expression whose value is computed by evaluating subexpressions. Every idea on
+[expression](/glossary/) whose value is computed by evaluating subexpressions. Every idea on
 this page exists because that model removes something imperative programming
 takes for granted; statements, mutation, loops, order of execution; and the
 removal is what makes Haskell code reasonable-about: if a function is pure, you
@@ -30,7 +30,7 @@ whether to skip.
 
 ## Intuition
 
-In an imperative language, a program is a list of instructions the machine
+In an imperative language, a program is a [list](/glossary/) of instructions the machine
 follows in order, and each instruction can change the world; reassign a
 variable, print, write a file. In Haskell, a program *is* a value: an expression
 evaluated by substituting definitions, the way mathematics evaluates
@@ -38,7 +38,7 @@ $f(2)$ by substituting $f(x) = x^2$. There is no "now" in the language; there is
 only what each expression equals.
 
 The consequences cascade. No reassignment means no loop counters; loops become
-*recursion*. No order of evaluation among independent parts means the compiler
+*[recursion](/glossary/)*. No order of evaluation among independent parts means the compiler
 may run anything lazily or in parallel; and cannot break your program by doing
 so. No mutation means a value, once computed, never changes; which is why
 concurrent Haskell programs do not corrupt shared state. Each removal is a gain
@@ -69,7 +69,7 @@ result = sum (map (* 10) (filter even [1, 2, 3, 4]))
 -- = sum (map (*10) [2,4]) = sum [20,40] = 60
 ```
 
-Read the pipeline right to left: filter the evens, multiply each by ten, sum.
+[Read](/glossary/) the pipeline right to left: filter the evens, multiply each by ten, sum.
 Every piece is a standard function, `map` and `filter` among them, and the
 definition composes them. There is no `result` variable being reassigned; the
 expression *equals* 60 the way $2 + 2$ equals 4.
@@ -99,8 +99,8 @@ add x y = x + y
 ```
 
 Read `->` as right-associative: `Integer -> (Integer -> Integer)`; `add` takes
-one integer and returns a *function* that takes another. This is **currying**,
-and it is why partial application is free:
+one integer and returns a *function* that takes another. This is **[currying](/glossary/)**,
+and it is why [partial application](/glossary/) is free:
 
 ```haskell
 inc :: Integer -> Integer
@@ -118,7 +118,7 @@ takes one argument at a time.
 $=$ of mathematics.
 
 **Definition.** **Recursion** is a function calling itself on a smaller input,
-with a base case that stops the recursion. Recursion replaces every loop.
+with a [base case](/glossary/) that stops the recursion. Recursion replaces every loop.
 
 ```haskell
 -- Sum a list. The base case is the empty list; the step peels one element.
@@ -127,7 +127,7 @@ sumList []     = 0
 sumList (x:xs) = x + sumList xs
 ```
 
-The `(x:xs)` pattern matches a non-empty list, binding `x` to the head and `xs`
+The `(x:xs)` pattern matches a non-empty list, binding `x` to the [head](/glossary/) and `xs`
 to the rest. Tracing `sumList [1,2,3]`:
 
 ```
@@ -155,7 +155,7 @@ tested in isolation.
 
 ## 4. Higher-order functions
 
-**Definition.** A **higher-order function** takes functions as arguments or
+**Definition.** A **[higher-order function](/glossary/)** takes functions as arguments or
 returns them as results. Since functions are values, they are passed like any
 other.
 
@@ -219,7 +219,7 @@ the [rest of this track](/) spends its time on pure functions and types, with
 `24`. (2) `Int -> Int -> Int`; or, read curried, `Int -> (Int -> Int)`.
 (3) `productList [] = 1; productList (x:xs) = x * productList xs`; base case 1
 because multiplication's identity is 1. (4) `map`'s arguments are the function
-`(\x -> x + 1)`; an anonymous function, a lambda; and the list `[1, 2, 3]`.
+`(\x -> x + 1)`; an anonymous function, a [lambda](/glossary/); and the list `[1, 2, 3]`.
 (5) Because a pure expression's value depends only on its subexpressions'
 values: with no effects to reorder, any evaluation order yields the same value,
 which is what referential transparency states. (6) `1 - (2 - (3 - 0))` =

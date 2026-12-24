@@ -24,7 +24,7 @@ categories:
 
 ## Intuition
 
-**Traffic rules for code:** Branching strategies are like traffic rules for a busy highway, they decide when lanes split, how they merge back, and who has right of way. Without rules, you get collisions (merge conflicts) and gridlock (delayed releases).
+**Traffic rules for code:** Branching strategies are like traffic rules for a busy highway, they decide when lanes split, how they [merge](/glossary/) back, and who has right of way. Without rules, you get collisions (merge conflicts) and gridlock (delayed releases).
 
 **Why it matters:** The right branching strategy determines how quickly your team can ship features, how easy it is to roll back bugs, and how much time you spend resolving conflicts instead of writing code.
 
@@ -32,7 +32,7 @@ categories:
 
 A branching strategy defines **when to create branches, how long they live, how they integrate, and
 Who can modify which branches**. There is no universal "best" strategy, the right choice depends on
-Team size, release cadence, deployment model, and risk tolerance.
+Team size, release cadence, [deployment](/glossary/) model, and risk tolerance.
 
 This guide covers the most widely-used strategies, their trade-offs, and when to use each.
 
@@ -40,7 +40,7 @@ This guide covers the most widely-used strategies, their trade-offs, and when to
 
 ### Concept
 
-All developers commit to a single shared branch ( `main`). Feature branches are extremely
+All developers [commit](/glossary/) to a single shared [branch](/glossary/) ( `main`). Feature branches are extremely
 Short-lived (hours, not days). Integration is continuous, every commit is potentially deployable.
 
 ```mermaid
@@ -57,7 +57,7 @@ gitGraph
 
 1. **No long-lived branches**. Feature branches exist for at most a few hours.
 2. **Continuous integration**. Every commit triggers automated tests.
-3. **Feature flags**. Incomplete features are hidden behind configuration toggles.
+3. **[Feature flags](/glossary/)**. Incomplete features are hidden behind configuration toggles.
 4. **Small batches**. Commits should be small and independently reviewable.
 5. **Pre-merge validation**. Automated tests must pass before merging.
 
@@ -101,8 +101,8 @@ Well with proper tooling (Bazel for builds, automated canary deployments).
 
 ### Concept
 
-A simplified version of trunk-based development with one long-lived branch (`main`) and short-lived
-Feature branches. Every change requires a pull request.
+A simplified version of [trunk-based development](/glossary/) with one long-lived branch (`main`) and short-lived
+Feature branches. Every change requires a [pull](/glossary/) request.
 
 ```mermaid
 gitGraph
@@ -124,7 +124,7 @@ gitGraph
 ### Workflow
 
 1. Create a branch from `main`: `git switch -c feature-auth`
-2. Make commits and push: `git push -u origin feature-auth`
+2. Make commits and [push](/glossary/): `git push -u origin feature-auth`
 3. Open a pull request
 4. Discuss, review, and iterate
 5. Merge into `main` (with `--no-ff`)
@@ -262,7 +262,7 @@ $ git branch -d hotfix/fix-crash
 :::
 
 :::caution
-Development is simpler and more effective. Only adopt Git Flow if you genuinely need release
+Development is simpler and more effective. Only adopt [Git Flow](/glossary/) if you genuinely need release
 Branches and hotfix workflows.
 
 ## Forking Workflow
@@ -302,7 +302,7 @@ flowchart LR
 
 <div class="table-wrap">
 
-| Criterion               | Trunk-Based   | GitHub Flow          | Git Flow                    |
+| Criterion               | Trunk-Based   | [GitHub Flow](/glossary/)          | Git Flow                    |
 | ----------------------- | ------------- | -------------------- | --------------------------- |
 | **Complexity**          | Low           | Low                  | High                        |
 | **Branch count**        | 1 + ephemeral | 1 + short-lived      | 2 + multiple types          |
@@ -340,7 +340,7 @@ Convention is **Conventional Commits**:
 | `refactor` | Code restructuring without behavior change |
 | `perf`     | Performance improvement                    |
 | `test`     | Adding or updating tests                   |
-| `chore`    | Build process, dependencies, tooling       |
+| `chore`    | [Build](/glossary/) process, dependencies, tooling       |
 | `ci`       | CI/CD configuration changes                |
 
 </div>

@@ -5,7 +5,7 @@ description: "Study notes for Cyclist Awareness with worked examples, practice p
 
 # Cyclist Awareness
 
-This section covers cyclist awareness concepts and provides practice questions for driving (uk) preparation.
+This section covers [cyclist](/glossary/) awareness concepts and provides practice questions for driving (uk) preparation.
 
 ## Key Concepts
 

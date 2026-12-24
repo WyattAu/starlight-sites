@@ -84,9 +84,9 @@ congruence.
 
 - **Calendar cycles** (Sunzi's original use), and the Zeller-type day-of-week congruences.
 - **Residue number systems**: represent a large integer by its residues modulo pairwise coprime
-  moduli; addition and multiplication act componentwise with no carries; the hardware basis of
+  moduli; addition and multiplication act componentwise with no carries; the hardware [basis](/glossary/) of
   RNS arithmetic.
-- **Exponent reduction on composite moduli**: to compute $7^{1000} \pmod{55}$, split into mod 5
+- **[Exponent](/glossary/) reduction on composite moduli**: to compute $7^{1000} \pmod{55}$, split into mod 5
   and mod 11 (Fermat on each prime factor), solve by CRT. This "split through the prime factors"
   workflow is the standard exam technique.
 

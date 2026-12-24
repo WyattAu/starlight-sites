@@ -19,13 +19,13 @@ This section covers microeconomic and macroeconomic theory, from market structur
 
 ## Learning Objectives
 
-- Understand the core principles and definitions covered in this section
+- Understand the [core](/glossary/) principles and definitions covered in this section
 - Apply key concepts to solve problems and answer exam-style questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach
 
-Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, Computer Science, Economics, English, Geography, History, I18n, Mathematics, Maths, Physics, Psychology and Zh, then check yourself with the practice problems for each topic.
+Work through the IB sections in order, starting with Biology and Chemistry and building toward Biology, Chemistry, [Computer Science](/glossary/), [Economics](/glossary/), English, [Geography](/glossary/), [History](/glossary/), I18n, Mathematics, Maths, Physics, [Psychology](/glossary/) and Zh, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Overview

@@ -17,12 +17,12 @@ In high-level languages (Java, Python), references are opaque handles. In C++, p
 Abstractions over virtual memory addresses with distinct arithmetic capabilities dependent on the
 **Type System**.
 
-This module analyzes how the compiler translates pointer operations into memory offsets, the legacy
-Mechanism of array decay, and the type-safe definition of nullability.
+This module analyzes how the [compiler](/glossary/) translates pointer operations into memory offsets, the legacy
+Mechanism of [array](/glossary/) decay, and the type-safe definition of nullability.
 
 ## 1. Pointer Arithmetic Mechanics
 
-Pointer arithmetic is not integer arithmetic. It is **Typed Offset Calculation**. Adding `1` to a
+Pointer arithmetic is not [integer](/glossary/) arithmetic. It is **Typed Offset Calculation**. Adding `1` to a
 Pointer does not increment the address by one byte; it increments the address by the **stride** of
 the underlying type.
 
@@ -39,7 +39,7 @@ $$
 1. **Instruction Generation:** The compiler compiles `ptr[i]` or `*(ptr + i)` into specific assembly
    instructions like `LEA` (Load Effective Address) on x86_64, utilizing hardware scaling factors
    (1, 2, 4, 8) if the type size matches.
-2. **Void Pointer Restriction:** Arithmetic on `void*` is **ill-formed** in ISO C++ because
+2. **[Void](/glossary/) Pointer Restriction:** Arithmetic on `void*` is **ill-formed** in ISO C++ because
    `sizeof(void)` is undefined.
 
 - _GCC/Clang Extension:_ These compilers treat `sizeof(void)` as 1 to allow arithmetic.
@@ -97,7 +97,7 @@ void byte_offset_examples() \{
 ### The Commutativity of Indexing
 
 Because `arr[i]` is defined as `*(arr + i)`And addition is commutative, C++ technically supports The
-syntax `i[arr]`.
+[syntax](/glossary/) `i[arr]`.
 
 - `arr + i` $\to$ Address of i-th element.
 - `i + arr` $\to$ Address of i-th element.
@@ -106,7 +106,7 @@ syntax `i[arr]`.
 
 ### Pointer Arithmetic Bounds [N4950 §7.6.6]
 
-Pointer arithmetic is only well-defined within an array object and one past the end. Going beyond
+Pointer arithmetic is only well-defined within an array [object](/glossary/) and one past the end. Going beyond
 one-past-the-end or before the beginning of the array is undefined behavior, even if the pointer is
 not dereferenced:
 
@@ -168,7 +168,7 @@ std::ptrdiff_t ok   = &a[3] - &a[1];  // OK: same array, result is 2
 
 ## 2. Pointer Categories
 
-C++ defines several distinct categories of pointers, each with different semantics and restrictions
+C++ defines several distinct categories of pointers, each with different [semantics](/glossary/) and restrictions
 [N4950 §7.3.6]:
 
 ### Object Pointers
@@ -200,7 +200,7 @@ int result = math_op(3, 4);  // 7
 ### Pointer-to-Member (Data and Function)
 
 Pointers to members are distinct from regular pointers. A pointer-to-member is an offset within a
-Class layout, not a memory address. It cannot be dereferenced without an object instance [N4950
+[Class](/glossary/) layout, not a memory address. It cannot be dereferenced without an object instance [N4950
 §7.6.5]:
 
 ```cpp
@@ -227,7 +227,7 @@ int val2 = ptr->*pm;   // val2 = 42
 #### Pointer-to-Member Implementation
 
 A pointer-to-data-member is implemented as a byte offset from the base of the object. For
-Single-inheritance layouts, this is a simple integer. For multiple inheritance, the offset may need
+Single-[inheritance](/glossary/) layouts, this is a simple integer. For multiple inheritance, the offset may need
 Adjustment when the object pointer is cast to a base class:
 
 ```cpp
@@ -247,7 +247,7 @@ int val = d.*pb;  // accesses d.b
 ```
 
 For virtual inheritance, the implementation is more complex, the offset may be stored as a pair
-(virtual base offset + member offset) and resolved at runtime.
+(virtual base offset + member offset) and resolved at [runtime](/glossary/).
 
 ### Void Pointers
 
@@ -287,7 +287,7 @@ void process(Forward* p);  // OK: parameter declaration does not require complet
 | `T*` (object pointer)   | Yes        | Yes         | Platform ptr | `void*, const void*`        |
 | `const T*`              | Yes        | Yes (r/o)   | Platform ptr | `void*, const void*`        |
 | `void*`                 | No         | No          | Platform ptr | (none)                      |
-| `T(*)()` (function ptr) | No         | Yes (call)  | Platform ptr | `void(*)()`                 |
+| `T(*)()` ([function](/glossary/) ptr) | No         | Yes (call)  | Platform ptr | `void(*)()`                 |
 | `T C::*` (member ptr)   | No         | With object | 2x ptr size  | (none, requires object)    |
 | `nullptr_t`             | No         | No          | Platform ptr | Any object/function pointer |
 
@@ -303,7 +303,7 @@ This is a legacy C behavior that causes the loss of bounds information (the valu
 
 ### The Mechanics of Decay
 
-Decay occurs whenever an array is passed by value to a function or assigned to a pointer variable.
+Decay occurs whenever an array is passed by value to a function or assigned to a pointer [variable](/glossary/).
 
 ```cpp
 void process_data(int* ptr) \{
@@ -448,14 +448,14 @@ func(nullptr); // Calls func(char*) unambiguously.
 
 </div>
 
-`nullptr` is the only null pointer constant that cannot be confused with an integer. Modern C++ code
+`nullptr` is the only null pointer [constant](/glossary/) that cannot be confused with an integer. Modern C++ code
 should always use `nullptr`.
 
 ### `nullptr` and Overload Resolution [N4950 §12.4.3.2.2]
 
 `nullptr` has type `std::nullptr_t`. In overload resolution, the conversion from `std::nullptr_t` to
 any pointer type ranks as an **exact match** (null pointer constant conversion), while the
-Conversion from `std::nullptr_t` to `int` would require a boolean conversion (rank: Conversion).
+Conversion from `std::nullptr_t` to `int` would require a [boolean](/glossary/) conversion (rank: Conversion).
 This ensures `nullptr` always prefers pointer overloads:
 
 ```cpp
@@ -493,7 +493,7 @@ void dangerous(int* ptr) \{
 
 In modern C++23 design, raw pointers (`T*`) should **only** be used for:
 
-1. **Nullable, Non-Owning Views:** Pointing to an object owned by `unique_ptr` or the stack, where
+1. **Nullable, Non-Owning Views:** Pointing to an object owned by `unique_ptr` or the [stack](/glossary/), where
    the relationship is optional.
 2. **Legacy Interfaces:** Interacting with C libraries.
 
@@ -559,7 +559,7 @@ void safety_hierarchy() \{
 
 Raw pointers remain essential in modern C++ for:
 
-1. **Non-owning observation.** When lifetime is guaranteed by design (parent-child, tree
+1. **Non-owning observation.** When lifetime is guaranteed by design (parent-child, [tree](/glossary/)
    structures).
 2. **C interoperability.** C APIs use raw pointers exclusively.
 3. **Performance-critical paths.** When atomic operations from smart pointers are unacceptable.
@@ -677,7 +677,7 @@ void simd_function() \{
 
 ### Dangling Pointers
 
-A dangling pointer points to memory that has been freed or gone out of scope:
+A dangling pointer points to memory that has been freed or gone out of [scope](/glossary/):
 
 ```cpp
 #include <iostream>

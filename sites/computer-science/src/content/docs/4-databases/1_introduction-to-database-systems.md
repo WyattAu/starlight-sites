@@ -22,8 +22,8 @@ description: 'A is an organised collection of structured data, managed by a . A 
 A **database** is an organised collection of structured data, managed by a **database management
 System (DBMS)**. A DBMS provides:
 
-- Data definition (schema creation and modification).
-- Data manipulation (query, insert, update, delete).
+- Data definition ([schema](/glossary/) creation and modification).
+- Data manipulation ([query](/glossary/), insert, update, delete).
 - Concurrency control (multiple users accessing data simultaneously).
 - Recovery (restoring data after failures).
 - Security and access control.
@@ -33,10 +33,10 @@ System (DBMS)**. A DBMS provides:
 **Three-schema architecture (ANSI-SPARC):**
 
 The ANSI-SPARC (American National Standards Institute, Standards Planning and Requirements
-Committee) Architecture defines three levels of abstraction:
+Committee) Architecture defines three levels of [abstraction](/glossary/):
 
-1. **External schema (view level):** How different users/applications see the data. Each user group
-   may have a different view. A view may hide or rename columns, join tables, or aggregate data.
+1. **External schema ([view](/glossary/) level):** How different users/applications see the data. Each user group
+   may have a different view. A view may hide or rename columns, [join](/glossary/) tables, or aggregate data.
 2. **Conceptual schema (logical level):** The logical structure of the entire database (tables,
    relationships, constraints). Describes entities, attributes, relationships, integrity
    constraints, and security information. This level is database-wide and is designed by the DBA.
@@ -53,7 +53,7 @@ Internal storage).
   Example: adding a new column to a table does not require modifying existing views that do not
   reference it.
 - **Physical data independence:** The internal schema can change without affecting the conceptual
-  schema. Example: changing from a B+ tree index to a hash index does not require modifying queries
+  schema. Example: changing from a B+ [tree](/glossary/) [index](/glossary/) to a hash index does not require modifying queries
   or table definitions.
 
 ### 1.3 Data Models
@@ -63,7 +63,7 @@ Internal storage).
 - **Entity-Relationship (ER) model:** Conceptual design tool using entities, relationships, and
   attributes.
 - **Object-relational model:** Extends the relational model with object-oriented features
-  (inheritance, complex types, methods). Example: PostgreSQL supports table inheritance and array
+  ([inheritance](/glossary/), complex types, methods). Example: PostgreSQL supports table inheritance and [array](/glossary/)
   types.
 - **NoSQL models:** Document, key-value, graph, column-family (covered in Section 8).
 
@@ -73,17 +73,17 @@ Internal storage).
 
 | Feature        | Relational                       | Object-Relational          | Document                 | Key-Value         | Graph                            | Column-Family                |
 | -------------- | -------------------------------- | -------------------------- | ------------------------ | ----------------- | -------------------------------- | ---------------------------- |
-| Data structure | Tables                           | Tables + objects           | JSON/BSON                | Key-value pairs   | Nodes + edges                    | Column families              |
+| [Data structure](/glossary/) | Tables                           | Tables + objects           | JSON/BSON                | Key-value pairs   | Nodes + edges                    | Column families              |
 | Schema         | Fixed                            | Fixed + extensible         | Flexible                 | Schemaless        | Flexible                         | Flexible per row             |
 | Query language | SQL                              | SQL + extensions           | Varies                   | Get/Set/Scan      | Cypher/Gremlin                   | CQL/SQL-like                 |
-| ACID support   | Full                             | Full                       | Limited                  | Limited           | Per-node                         | Tunable                      |
+| ACID support   | Full                             | Full                       | Limited                  | Limited           | Per-[node](/glossary/)                         | Tunable                      |
 | Scaling        | Vertical                         | Vertical                   | Horizontal               | Horizontal        | Horizontal                       | Horizontal                   |
 | Best for       | Structured data, complex queries | Complex types, inheritance | Content management, APIs | Caching, sessions | Social networks, recommendations | Time series, logs, analytics |
 
 </div>
 
 **Choosing a model.** Relational databases remain the default for structured data with complex
-Queries and strong consistency requirements. NoSQL databases excel when horizontal scalability or
+Queries and strong [consistency](/glossary/) requirements. NoSQL databases excel when horizontal scalability or
 Flexible schemas are paramount. The choice depends on the workload, not on a blanket preference.
 
 ### 1.5 Key Relationships
@@ -94,7 +94,7 @@ Flexible schemas are paramount. The choice depends on the workload, not on a bla
 | ---------------- | ----------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | Schema levels    | External $\to$ Conceptual $\to$ Internal (ANSI-SPARC)                         | Data independence at logical and physical levels              |
 | Data models      | ER $\to$ Relational $\to$ Object-Relational $\to$ NoSQL                       | Trade-off: structure vs. flexibility vs. scalability           |
-| ACID vs. BASE    | Atomicity, Consistency, Isolation, Durability vs. Basically Available, etc.   | Consistency guarantees vs. availability in distributed systems |
+| ACID vs. BASE    | [Atomicity](/glossary/), Consistency, [Isolation](/glossary/), Durability vs. Basically Available, etc.   | Consistency guarantees vs. availability in distributed systems |
 | Indexing         | B+ tree, hash, bitmap $\to$ query performance                                 | Faster reads at cost of write overhead and storage            |
 
 </div>

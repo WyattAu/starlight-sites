@@ -23,8 +23,8 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Revision works best in one direction here: read Plant Biology, attempt the practice problems cold, and only then check the worked solutions.
-Use the cross-references to link related concepts across subjects where applicable.
+Revision works best in one direction here: read [Plant Biology](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

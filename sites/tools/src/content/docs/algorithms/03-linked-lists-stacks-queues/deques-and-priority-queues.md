@@ -208,7 +208,7 @@ with the highest (or lowest) priority.
 | `decrease_key(x, k)` | Decrease priority of element x    | $O(\log n)$ | $O(\log n)$   | $O(1)$ amort.      |
 | `find_min()`         | Return minimum without removing   | $O(1)$      | $O(1)$        | $O(1)$             |
 | `delete(x)`          | Remove arbitrary element          | $O(\log n)$ | $O(\log n)$   | $O(\log n)$ amort. |
-| `merge(q1, q2)`      | Merge two priority queues         | $O(n)$      | $O(\log n)$   | $O(1)$ amort.      |
+| `merge(q1, q2)`      | [Merge](/glossary/) two priority queues         | $O(n)$      | $O(\log n)$   | $O(1)$ amort.      |
 
 </div>
 

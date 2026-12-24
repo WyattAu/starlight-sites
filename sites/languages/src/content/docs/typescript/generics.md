@@ -407,7 +407,7 @@ type Last<T extends any[]> = T extends [...any[], infer L] ? L : never;
 ```
 
 **Common Pitfall:** `infer` declarations in the same type parameter are subject to type-level
-Pattern matching. Multiple `infer` declarations in a single conditional type all infer the same type
+[Pattern matching](/glossary/). Multiple `infer` declarations in a single conditional type all infer the same type
 (the first match):
 
 ```ts

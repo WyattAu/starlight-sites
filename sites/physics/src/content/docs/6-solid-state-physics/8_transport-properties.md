@@ -22,7 +22,7 @@ description: "The treats conduction electrons as a classical gas scattering off 
 The **Drude model** treats conduction electrons as a classical gas scattering off ions with a mean
 Free time $\tau$.
 
-Under an electric field $\mathbf{E}$ The equation of motion:
+Under an [electric field](/glossary/) $\mathbf{E}$ The equation of motion:
 
 m_e\frac{d\mathbf{v}}{dt} = -e\mathbf{E} - \frac{m_e\mathbf{v}}{\tau}
 
@@ -36,7 +36,7 @@ The **Drude conductivity:**
 
 The **mean free path:** $\ell = v_F\tau$.
 
-**Successes:** Explains Ohm's law ($\mathbf{J} = \sigma\mathbf{E}$) and the Wiedemann--Franz law
+**Successes:** Explains [Ohm's law](/glossary/) ($\mathbf{J} = \sigma\mathbf{E}$) and the Wiedemann--Franz law
 ($\kappa/\sigma = LT$ with $L = \pi^2 k_B^2/(3e^2)$).
 
 **Failures:** Predicts the wrong temperature dependence ($\rho \propto T$ But experiments show
@@ -54,7 +54,7 @@ In the **relaxation time approximation:**
 
 \left(\frac{\partial f}{\partial t}\right)_{\mathrm{coll} = -\frac{f - f_0}{\tau}}
 
-Where $f_0$ is the equilibrium distribution.
+Where $f_0$ is the [equilibrium](/glossary/) distribution.
 
 **Solution for conductivity.** In a uniform electric field with $f = f_0 + f_1$:
 
@@ -91,7 +91,7 @@ The thermal conductivity of electrons:
 
 \kappa_e = \frac{1}{3}c_e v_F \ell_e
 
-Where $c_e = \frac{\pi^2}{2}nk_B(T/T_F)$ is the electronic specific heat. The phonon contribution:
+Where $c_e = \frac{\pi^2}{2}nk_B(T/T_F)$ is the electronic specific [heat](/glossary/). The phonon contribution:
 
 \kappa_{\mathrm{ph} = \frac{1}{3}C_V v_s \ell_{\mathrm{ph}}}
 
@@ -120,7 +120,7 @@ $(m^{-1})_{ij} = \frac{1}{\hbar^2}\frac{\partial^2 \varepsilon}{\partial k_i \pa
 Determines the response to external fields. For isotropic bands,
 $m^* = \hbar^2/(d^2\varepsilon/dk^2)$.
 
-A large effective mass means a flat band (small group velocity). A small effective mass means a
+A large effective mass means a flat band (small group [velocity](/glossary/)). A small effective mass means a
 Steep band (high mobility).
 
 ### 8.6 Matthiessen's Rule: Worked Example

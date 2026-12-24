@@ -66,10 +66,10 @@ When the sample size $L < L_\phi$ Quantum interference effects become observable
 
 ### 16.3 Thermoelectric Effects
 
-**Seebeck effect:** A temperature gradient $\nabla T$ produces an electric field
+**Seebeck effect:** A temperature gradient $\nabla T$ produces an [electric field](/glossary/)
 $\mathbf{E} = S\nabla T$ where $S$ is the Seebeck coefficient.
 
-**Peltier effect:** A current $I$ through a junction produces heat flow $\dot{Q} = \Pi I$ where
+**Peltier effect:** A current $I$ through a junction produces [heat](/glossary/) flow $\dot{Q} = \Pi I$ where
 $\Pi = ST$ (Kelvin relation).
 
 **Figure of merit:** $ZT = S^2\sigma T/\kappa$ where $\sigma$ is electrical conductivity and

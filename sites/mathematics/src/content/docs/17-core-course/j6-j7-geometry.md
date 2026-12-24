@@ -21,7 +21,7 @@ out a manifold. And once a surface sits in space, its curvature is
 something you can see with your eyes, yet the chart-based calculus
 of 3C never computed it. The naive conjecture: manifolds are given
 by nice equations, and curvature is a number you read off a picture.
-The repair: the implicit function theorem (Stage G's inverse
+The repair: the implicit [function](/glossary/) theorem (Stage G's inverse
 function theorem wearing its other hat) turns regular level sets
 into manifolds, and the moving-frame construction turns curvature
 into the failure of second derivatives to commute in a rotating
@@ -29,7 +29,7 @@ coordinate system.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">A
 regular level set of a smooth map is a manifold, with tangent space
-the kernel of the derivative (the implicit function theorem says
+the kernel of the [derivative](/glossary/) (the implicit function theorem says
 so); a geodesic is the path whose acceleration is purely normal,
 and curvature is the price of comparing directions along that path:
 Gauss's theorem says the price you compute from outside is really a
@@ -39,7 +39,7 @@ fact of the surface itself.</span>
 click it.*
 
 **Scope.** Consumes Stage G (the inverse and implicit function
-theorems, the chain rule), 3A-3D (charts, tangent spaces, forms,
+theorems, the [chain rule](/glossary/)), 3A-3D (charts, tangent spaces, forms,
 Stokes), and Stage F (linear maps, determinants). The connection and
 curvature constructions are given in the concrete moving-frame form
 on surfaces; the coordinate-freecovariant-derivative machinery is
@@ -136,9 +136,9 @@ branches meet. **4.** It flattens a regular level set into a
 coordinate plane by locally inverting an extended map. **5.** $Dg
 = (0, 0, 2)$ at the north pole; the kernel is $\{(v_1, v_2, 0)\}$:
 the horizontal plane.
-**6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit vector, never zero, so every level ${x_1 = c}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
+**6.** $g = xy$: $\nabla g = (y, x) = (1, 1)$ at $(1, 1)$, nonzero, so regular; the tangent line is $\ker (1, 1)$, the line through $(1, 1)$ in direction $(1, -1)$. **7.** $g := x_1$ has $\nabla g$ the first unit [vector](/glossary/), never zero, so every level ${x_1 = c}$ is regular of dimension $n - 1$: a hyperplane. **8.** $n = 3$, $m = 1$: dimension $2$; the tangent plane at $(a, b, c)$ is $\ker (a, b, c)$, the set of $(h_1, h_2, h_3)$ with $a h_1 + b h_2 + c h_3 = 0$.
 
-The trap is trusting a defining equation to make its level set a manifold everywhere: regularity is a rank condition on $dF$ that dies at self-crossings -- the figure eight's crossing carries two branch tangent lines and no single normal, so the derivative must be computed before any dimension is declared.
+The trap is trusting a defining equation to make its level set a manifold everywhere: regularity is a [rank](/glossary/) condition on $dF$ that dies at self-crossings -- the figure eight's crossing carries two branch tangent lines and no single normal, so the derivative must be computed before any dimension is declared.
 
 </div>
 </details>
@@ -199,8 +199,8 @@ point, so it is not a homeomorphism onto its image. **3.** $x
 \mapsto (x, f(x))$ from $\\{x\\}$-space into $\\{(x, y)\\}$-space:
 its derivative is injective and the map is a homeomorphism onto
 the graph. **4.** No nonzero tangent vector collapses: the image
-tangent spaces have the domain's dimension. **5.** The implicit function theorem, via its local graph form -- the image is locally a graph, hence a manifold.
-**6.** The derivative $(-\sin t, \cos t)$ is never zero, so an immersion; the map is injective as a point map and its inverse (angle reading) is continuous: an embedding onto the circle. **7.** The figure-eight parametrisation: the derivative is injective along the line, but two times map to the crossing point, so the point map is not injective and the image is not a submanifold. **8.** A continuous injection from a compact space to a Hausdorff space is a homeomorphism onto its image (2A): the immersion condition plus compactness closes the embedding definition.
+tangent spaces have the [domain](/glossary/)'s dimension. **5.** The implicit function theorem, via its local graph form -- the image is locally a graph, hence a manifold.
+**6.** The derivative $(-\sin t, \cos t)$ is never zero, so an immersion; the map is injective as a point map and its inverse (angle reading) is continuous: an embedding onto the circle. **7.** The figure-eight parametrisation: the derivative is injective along the line, but two times map to the crossing point, so the point map is not injective and the image is not a submanifold. **8.** A continuous injection from a compact space to a Hausdorff space is a homeomorphism onto its image (2A): the immersion condition plus [compactness](/glossary/) closes the embedding definition.
 
 The trap is treating injective immersion as embedding: the figure eight's self-intersection is an IMAGE problem, not a map problem -- injective immersions from non-compact domains can still fail to be embeddings.
 
@@ -241,7 +241,7 @@ $$
 \nabla_U V := (U V_{\text{ambient}})^{\text{tangent part}}.
 $$
 the **shape operator** $s(U) := -\nabla_U N$ measures how the normal
-tips as you slide along $U$; its determinant is the **Gaussian
+tips as you slide along $U$; its [determinant](/glossary/) is the **Gaussian
 curvature** $K$.
 
 **Theorem (geodesics).** A curve $\gamma$ on $S$ is a **geodesic**
@@ -252,7 +252,7 @@ are geodesics; on a flat plane, the straight lines.
 **Theorem (Gauss's theorema egregium, stated).** The Gaussian
 curvature $K$ is intrinsic: it can be computed from measurements
 made entirely within the surface, without reference to the ambient
-space. Proof engine: the Gaussian and mean curvatures come from the
+space. Proof engine: the Gaussian and [mean](/glossary/) curvatures come from the
 shape operator, and Gauss's computation shows $K$ survives the
 removal of the ambient data through the algebra of the second
 fundamental form; the course states the theorem and books the
@@ -281,7 +281,7 @@ never onto a sphere ($K = 1$ there), without stretching.
 <summary>Nudges (slots 3 and 7)</summary>
 <div class="wn-spoiler-body">
 
-Slot 3: the chain rule on manifolds IS the matrix product -- $D(g \circ f)_p = Dg_{f(p)} \circ Df_p$, checked in charts.
+Slot 3: the chain rule on manifolds IS the [matrix](/glossary/) product -- $D(g \circ f)_p = Dg_{f(p)} \circ Df_p$, checked in charts.
 
 Slot 7: the second fundamental form's determinant is the Gaussian curvature -- intrinsic by the theorema egregium.
 
@@ -342,7 +342,7 @@ connects the differential's rank to the geometry of preimages.
 5. (H) Show that a regular value's preimage inherits a smooth structure.
 6. (M) Explain why transversality is generic (measure-zero failures).
 7. (H) Use the preimage theorem to show that level sets of smooth functions are submanifolds.
-8. (H) Connect transversality to the topology of intersections.
+8. (H) Connect transversality to the [topology](/glossary/) of intersections.
 
 <details class="wn-spoiler">
 <summary>Nudges (slots 5 and 8)</summary>

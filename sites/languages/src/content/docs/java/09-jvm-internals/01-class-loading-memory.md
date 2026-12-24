@@ -129,7 +129,7 @@ is first actively used (instantiation, static field access, static method invoca
 The process has three phases:
 
 1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` object.
-2. **Linking**: Verify bytecode, prepare static fields (allocate memory, set to defaults), resolve
+2. **Linking**: Verify [bytecode](/glossary/), prepare static fields (allocate memory, set to defaults), resolve
    symbolic references.
 3. **Initialization**: Execute static initializers (`&lt;clinit&gt;` methods) and static field
    assignments.
@@ -246,7 +246,7 @@ Foundational assumption behind all modern JVM garbage collectors.
 
 ### GC Roots
 
-Garbage collection starts from GC roots -- objects that are always reachable. Anything not reachable
+[Garbage collection](/glossary/) starts from GC roots -- objects that are always reachable. Anything not reachable
 from a GC root is garbage. GC roots include:
 
 - Local variables on the stack of live threads

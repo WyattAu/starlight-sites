@@ -20,7 +20,7 @@ categories:
 
 ## Packages
 
-Every Go file belongs to a package, declared at the top of the file. A directory contains one
+Every Go file belongs to a [package](/glossary/), declared at the top of the file. A directory contains one
 Package. Executables use `package main`; libraries use any other name.
 
 ```
@@ -45,7 +45,7 @@ myproject/
 
 ### Import Paths
 
-The import path is the module path plus the directory path:
+The [import](/glossary/) path is the module path plus the directory path:
 
 ```go
 import (
@@ -97,7 +97,7 @@ Fields:
 
 ## Semantic Versioning
 
-Go modules use semantic versioning: `MAJOR.MINOR.PATCH`.
+[Go modules](/glossary/) use semantic versioning: `MAJOR.MINOR.PATCH`.
 
 - `v1.2.3`: MAJOR=1, MINOR=2, PATCH=3
 - `v0.x.y`: pre-release -- no compatibility guarantee

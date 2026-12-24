@@ -23,7 +23,7 @@ categories:
 
 The `<random>` header provides a modular random number generation system consisting of engines
 (stateful objects producing random number sequences), distributions (transforming engine output into
-Desired statistical distributions), and seed sequences (producing initial state from entropy
+Desired statistical distributions), and seed sequences (producing initial [state](/glossary/) from entropy
 Sources). This section covers the engine hierarchy, distribution types, seeding strategies, and
 Practical usage patterns.
 
@@ -173,7 +173,7 @@ void seeded_rng_demo() {
 
 :::tip
 Well-distributed initial state for the engine. This is important because the Mersenne Twister's
-Initialization algorithm has known weaknesses when given a single 32-bit seed, some bits of the
+Initialization [algorithm](/glossary/) has known weaknesses when given a single 32-bit seed, some bits of the
 Initial state may have low entropy. Using `seed_seq` with multiple entropy sources produces a better
 Initial state.
 :::
@@ -292,8 +292,8 @@ Expected stdd: 1
 ```
 
 :::note
-Uniform random numbers into normally distributed values [N4950 §29.6.4.4]. This method produces
-Values in pairs, so the distribution object may cache one value internally for efficiency.
+Uniform random numbers into normally distributed values [N4950 §29.6.4.4]. This [method](/glossary/) produces
+Values in pairs, so the distribution [object](/glossary/) may cache one value internally for efficiency.
 :::
 
 ## See Also
@@ -352,7 +352,7 @@ only the same implementation for save/restore.
 
 ### `std::random_device` Implementation Details
 
-`std::random_device` is the standard library's interface to OS-provided entropy [N4950 §29.6.5.3]:
+`std::random_device` is the standard library's [interface](/glossary/) to OS-provided entropy [N4950 §29.6.5.3]:
 
 <div class="table-wrap">
 
@@ -383,7 +383,7 @@ void random_device_props() {
 ```
 
 :::caution
-Is truly non-deterministic. A return of 0.0 means "entropy estimate not available," NOT "no
+Is truly non-deterministic. A [return](/glossary/) of 0.0 means "entropy estimate not available," NOT "no
 Entropy." Do not use this value to decide whether the device is secure.
 :::
 
@@ -426,13 +426,13 @@ void seed_seq_quality_demo() {
 }
 ```
 
-The `std::seed_seq::generate` algorithm uses a warm-up process based on the initialization algorithm
+The `std::seed_seq::generate` algorithm uses a warm-up [process](/glossary/) based on the initialization algorithm
 from the Mersenne Twister paper. It performs multiple mixing passes to ensure all bits of the
 Initial state have high entropy.
 
 ### `std::uniform_int_distribution` Modulo Bias
 
-A naive way to generate a random integer in `[0, n)` is `engine() % n`. This introduces **modulo
+A naive way to generate a random [integer](/glossary/) in `[0, n)` is `engine() % n`. This introduces **modulo
 Bias** when `n` does not evenly divide the engine's range [N4950 §29.6.4.1]:
 
 $$
@@ -597,11 +597,11 @@ PRNG.
    `std::random_device` backed by `/dev/urandom`Or a library like libsodium) for security-sensitive
    applications.
 
-3. **Creating distributions inside the loop:** `std::uniform_int_distribution` is lightweight, but
+3. **Creating distributions inside the [loop](/glossary/):** `std::uniform_int_distribution` is lightweight, but
    some distributions (like `std::discrete_distribution`) have expensive constructors. Create the
    distribution once and reuse it.
 
-4. **Ignoring thread safety:** None of the standard engine or distribution types are thread-safe.
+4. **Ignoring [thread](/glossary/) safety:** None of the standard engine or distribution types are thread-safe.
    Each thread should have its own engine, or access must be protected by a mutex.
 
 5. **Assuming `random_device` is always non-deterministic:** On some older MinGW implementations,

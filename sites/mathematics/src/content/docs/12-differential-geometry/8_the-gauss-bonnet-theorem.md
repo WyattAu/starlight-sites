@@ -29,7 +29,7 @@ $$
 where $K$ is the Gaussian curvature, $dA$ is the area form, and $\chi(M)$ is the Euler
 characteristic.
 
-**Corollary 8.2.** The total curvature of a compact surface depends only on its topology, not on the
+**Corollary 8.2.** The total curvature of a compact surface depends only on its [topology](/glossary/), not on the
 metric.
 
 **Examples.**
@@ -149,7 +149,7 @@ This follows directly from $2\pi|\chi| = |\int K| \leq C A$.
 **Problem 1.** Prove that there is no metric of strictly positive Gaussian curvature on a torus.
 
 *Solution.* The Gauss-Bonnet theorem gives $\int_{T^2} K\, dA = 2\pi \chi(T^2) = 0$. If $K > 0$
-everywhere, the integral would be strictly positive. Contradiction. $\blacksquare$
+everywhere, the [integral](/glossary/) would be strictly positive. Contradiction. $\blacksquare$
 
 **Problem 2.** A geodesic hexagon on a surface has six geodesic edges meeting at right angles.
 If the surface has constant curvature $K = -1$, find the area of the hexagon.

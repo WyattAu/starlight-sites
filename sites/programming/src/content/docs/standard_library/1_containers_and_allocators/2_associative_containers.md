@@ -22,15 +22,15 @@ categories:
 ## Associative and Unordered Containers (Maps, Sets)
 
 C++ provides two families of associative containers: **ordered** containers (`std::map`, `std::set`)
-Backed by balanced binary search trees with $O(\log n)$ operations, and **unordered** containers
+Backed by balanced [binary search](/glossary/) trees with $O(\log n)$ operations, and **unordered** containers
 (`std::unordered_map`, `std::unordered_set`) backed by hash tables with $O(1)$ average-case
-Operations. This section covers their internal structure, performance characteristics, hash function
+Operations. This section covers their internal structure, performance characteristics, hash [function](/glossary/)
 Requirements, and guidance on choosing between them.
 
 ### `std::map` and `std::set`: Red-Black Tree, O(log n) Operations
 
 `std::map` and `std::set` are associative containers that store elements sorted by key using a
-**red-black tree** [N4950 §22.4]. The standard does not mandate red-black trees specifically, but
+**red-black [tree](/glossary/)** [N4950 §22.4]. The standard does not mandate red-black trees specifically, but
 Requires:
 
 - $O(\log n)$ insertion, deletion, and lookup [N4950 §22.4.4.1 Table 83]
@@ -171,7 +171,7 @@ m.try_emplace("key1", "value1");   // Constructs Expensive
 
 `std::unordered_map` and `std::unordered_set` are **unordered associative containers** that use a
 Hash table for $O(1)$ average-case insertion, deletion, and lookup [N4950 §22.5]. The standard
-Specifies that each bucket holds a singly-linked list of elements that hash to the same value, and
+Specifies that each bucket holds a singly-[linked list](/glossary/) of elements that hash to the same value, and
 Rehashing occurs when the load factor exceeds `max_load_factor()` [N4950 §22.5.5].
 
 #### Hash Table Collision Resolution
@@ -192,7 +192,7 @@ $$
 
 With default `max_load_factor = 1.0`. The average chain length is kept below 1.0, meaning most Lookups
 require at most one equality comparison. When the load factor exceeds `max_load_factor`. The Container
-**rehashes**: allocates a new bucket array ( $2\times$ the old count), recomputes Bucket indices for
+**rehashes**: allocates a new bucket [array](/glossary/) ( $2\times$ the old count), recomputes Bucket indices for
 all elements, and deallocates the old array. This is $O(n)$ but occurs Infrequently.
 
 The **load factor** is defined as [N4950 §22.5.5.3]:
@@ -239,7 +239,7 @@ int main() {
 The hash function `H` used by `std::unordered_map` and `std::unordered_set` must satisfy [N4950
 §22.5.3.2]:
 
-1. `H` is a function object whose return type is `std::size_t`
+1. `H` is a function [object](/glossary/) whose [return](/glossary/) type is `std::size_t`
 2. If `h1(k1) == h2(k2)` and `k1 == k2`. Then `h1(k1) == h2(k2)` must hold for the same key
 3. If `k1 == k2`. Then `H(k1) == H(k2)` must hold
 4. `H` must not throw exceptions
@@ -437,10 +437,10 @@ int main() {
 }
 ```
 
-The mechanism works because `std::less&lt;void>` deduces the argument types and invokes
+The mechanism works because `std::less&lt;void>` deduces the [argument](/glossary/) types and invokes
 `operator&lt;` as `a &lt; b` where `a` and `b` may be different types, as long as the comparison is
 Well-formed [N4950 §22.14.3]. Without `std::less&lt;void>`Calling `m.find(sv)` would construct a
-Temporary `std::string` from the `std::string_view`Incurring a heap allocation. With heterogeneous
+Temporary `std::string` from the `std::string_view`Incurring a [heap](/glossary/) allocation. With heterogeneous
 Lookup, the comparison `sv &lt; "hello"` and `"hello" &lt; sv` are both valid via
 `std::string::operator&lt;` accepting `std::string_view` [N4950 §23.4.5.2.2].
 
@@ -608,13 +608,13 @@ The standard provides the following guarantees [N4950 §22.4.4.4]:
 - **`swap`**: Never throws (pointer swap only).
 - **`clear`**: Never throws.
 
-For `std::unordered_map`, `rehash` provides the basic guarantee: if an exception occurs during
-Rehashing (e.g., hash computation throws), the container is in a valid but unspecified state [N4950
+For `std::unordered_map`, `rehash` provides the basic guarantee: if an [exception](/glossary/) occurs during
+Rehashing (e.g., hash computation throws), the container is in a valid but unspecified [state](/glossary/) [N4950
 §22.5.5.3].
 
 ### Common Pitfalls
 
-**1. Mutable keys in `std::set` and `std::map`:** The keys of ordered associative containers must
+**1. [Mutable](/glossary/) keys in `std::set` and `std::map`:** The keys of ordered associative containers must
 Remain ordered at all times. The iterator types for `std::set` yield `const Key&`Preventing direct
 Mutation. However, `std::map` iterators yield `std::pair&lt;const Key, T>&`And the value type is
 `std::pair&lt;const Key, T>`the key is `const`. This is by design: mutating a key violates the
@@ -652,7 +652,7 @@ Exists.
 
 ### `std::map` and `std::set` with Custom Comparators
 
-When the default `std::less<Key>` is not suitable (e.g., case-insensitive string comparison),
+When the default `std::less<Key>` is not suitable (e.g., case-insensitive [string](/glossary/) comparison),
 Provide a custom comparator:
 
 ```cpp
@@ -737,9 +737,9 @@ For performance-critical code where ordered iteration is not needed, consider al
 
 - **`std::vector&lt;std::pair&lt;K,V>>>` + `std::sort` + `std::lower_bound`**: For small maps (fewer
   than ~100 elements), a sorted vector with binary search is faster than a hash table due to cache
-  locality. Lookup is $O(\log n)$ but with a very small constant.
+  locality. Lookup is $O(\log n)$ but with a very small [constant](/glossary/).
 
-- **`boost::flat_map`**: A sorted vector adapter that provides map semantics. Excellent cache
+- **`boost::flat_map`**: A sorted vector [adapter](/glossary/) that provides map [semantics](/glossary/). Excellent cache
   locality, but insertion is $O(n)$.
 
 - **`absl::flat_hash_map` / `absl::btree_map`**: Google's Abseil library provides highly optimized

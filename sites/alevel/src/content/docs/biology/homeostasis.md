@@ -28,7 +28,7 @@ categories:
 
 ### 1.1 Definition
 
-**Homeostasis** is the maintenance of a constant internal environment within narrow limits, despite
+**[Homeostasis](/glossary/)** is the maintenance of a constant internal environment within narrow limits, despite
 changes in the external environment. It is essential for the optimal functioning of enzymes and
 metabolic processes, which are sensitive to changes in temperature, pH, water potential, and the
 concentration of dissolved substances.
@@ -893,7 +893,7 @@ Chronic hyperglycaemia damages blood vessels through several mechanisms:
 2. **Activation of protein kinase C (PKC)**: high glucose activates PKC, which increases vascular
    permeability and promotes inflammation.
 3. **Polyol pathway**: excess glucose is converted to sorbitol by aldose reductase, depleting NADPH
-   and reducing antioxidant capacity (glutathione regeneration). Sorbitol accumulation damages
+   and reducing antioxidant capacity (glutathione [regeneration](/glossary/)). Sorbitol accumulation damages
    cells.
 
 **Microvascular complications:**

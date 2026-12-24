@@ -106,7 +106,7 @@ The complex is paramagnetic (has unpaired electrons).
 
 **Solution:**
 
-This complex shows **linkage isomerism**. The NO$_2^-$ ligand can bond through:
+This complex shows **linkage isomerism**. The NO$_2^-$ ligand can [bond](/glossary/) through:
 
 - N (nitro): $-\text{NO}_2$ (nitro complex, yellow)
 - O (nitrito): $-\text{ONO}$ (nitrito complex, red)

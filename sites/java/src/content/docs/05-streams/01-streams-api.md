@@ -175,7 +175,7 @@ Stream<String> present = Stream.ofNullable("hello");      // Stream["hello"]
 ### Collection.stream / Collection.parallelStream
 
 Every `Collection` implementation provides `stream()` and `parallelStream()` methods via the
-`Collection` interface default method.
+`Collection` [interface](/glossary/) default method.
 
 ```java
 List<String> names = List.of("Alice", "Bob", "Charlie");
@@ -291,7 +291,7 @@ terminal operation is invoked on the pipeline.
 
 ### filter
 
-Returns a stream containing only elements that match the given predicate.
+Returns a stream containing only elements that match the given [predicate](/glossary/).
 
 ```java
 List<String> longNames = names.stream()
@@ -302,7 +302,7 @@ List<String> longNames = names.stream()
 
 ### map
 
-Applies a function to each element, producing a stream of the results. The output stream may have a
+Applies a [function](/glossary/) to each element, producing a stream of the results. The output stream may have a
 different type than the input stream.
 
 ```java
@@ -613,8 +613,8 @@ String[] typedArray = names.stream().toArray(String[]::new);
 
 ## Collectors
 
-The `Collectors` utility class provides factory methods for common reduction operations. A
-`Collector` encapsulates the supplier, accumulator, combiner, and finisher functions that define a
+The `Collectors` utility [class](/glossary/) provides factory methods for common reduction operations. A
+`Collector` encapsulates the [supplier](/glossary/), accumulator, combiner, and finisher functions that define a
 mutable reduction.
 
 ### toList / toUnmodifiableList
@@ -743,7 +743,7 @@ Map<Boolean, Long> counts = names.stream()
 
 :::note
 (true/false). Use `groupingBy` when the classifier produces more than two categories or is not a
-boolean predicate. `partitioningBy` always creates both map entries (true and false), even if one
+[boolean](/glossary/) predicate. `partitioningBy` always creates both map entries (true and false), even if one
 group is empty. `groupingBy` only creates entries for groups that have at least one element.
 :::
 
@@ -827,7 +827,7 @@ Map<Integer, List<String>> employeesByLength = departments.stream()
 ### Design Decision: Why Parallel Streams Use ForkJoinPool
 
 Parallel streams use the common `ForkJoinPool` (accessed via `ForkJoinPool.commonPool()`) rather
-than creating a new thread pool for each parallel stream operation. This design decision was made
+than creating a new [thread](/glossary/) pool for each parallel stream operation. This design decision was made
 for three reasons:
 
 1. **Resource efficiency.** Creating and destroying thread pools is expensive. A shared pool
@@ -932,7 +932,7 @@ List<String> fileContents = filePaths.parallelStream()
 
 ## Optional
 
-`Optional<T>` is a container object that may or may not contain a non-null value. It was introduced
+`Optional<T>` is a container [object](/glossary/) that may or may not contain a non-null value. It was introduced
 in Java 8 to provide a more explicit way to represent the absence of a value, replacing the
 pervasive use of `null` as a sentinel.
 
@@ -952,8 +952,8 @@ method parameters, or collections.
 | Usage              | Recommended? | Reason                                                           |
 | ------------------ | :----------: | ---------------------------------------------------------------- |
 | Method return type |     Yes      | Forces caller to handle absence                                  |
-| Method parameter   |      No      | Adds complexity without benefit; use method overloading instead  |
-| Field              |      No      | Increases memory overhead (wrapper object), breaks serialization |
+| Method parameter   |      No      | Adds complexity without benefit; use [method overloading](/glossary/) instead  |
+| Field              |      No      | Increases memory overhead (wrapper object), breaks [serialization](/glossary/) |
 | Collection element |      No      | Use empty collection; `Optional` in collections is a code smell  |
 | Stream element     |      No      | Use `filter` and `flatMap` instead                               |
 

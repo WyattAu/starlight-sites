@@ -61,7 +61,7 @@ $dq \wedge dp = dQ \wedge dP$).
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The action J = (1/2) point-product of the orbit in phase space is the adiabatic invariant: changed slowly, it stays constant. For the pendulum, J is proportional to E / omega, and omega rises as the length falls, so E must rise proportionally: the amplitude grows as the pendulum shortens. The swing of a child on a swing pumped by standing and crouching is exactly this adiabatic invariant doing work.
+The action J = (1/2) point-product of the orbit in phase space is the adiabatic invariant: changed slowly, it stays constant. For the pendulum, J is proportional to E / omega, and omega rises as the length falls, so E must rise proportionally: the amplitude grows as the pendulum shortens. The swing of a child on a swing pumped by standing and crouching is exactly this adiabatic invariant doing [work](/glossary/).
 
 </div>
 </details>
@@ -83,7 +83,7 @@ The conjugate **angle variable** $\theta_i$ evolves linearly: $\theta_i(t) = \om
 - The transformation to action-angle variables is a canonical transformation.
 
 **Application: Kepler problem.** In the Kepler problem, the action variables are:
-$J_1 = L$ (angular momentum), $J_2 = L + L_z$ (related to eccentricity), $J_3 = -E/\omega$
+$J_1 = L$ ([angular momentum](/glossary/)), $J_2 = L + L_z$ (related to eccentricity), $J_3 = -E/\omega$
 (related to energy). The angle variables give the orbital elements.
 
 ### 10.3 Hamilton--Jacobi Equation
@@ -104,7 +104,7 @@ $$
 S(q, E, t) = \int \sqrt{2m(E - \frac{1}{2}m\omega^2 q^2)}\,dq - Et
 $$
 
-The new momentum $P_1 = \alpha_1 = E$ (constant), and the new coordinate $Q_1 = \partial S/\partial E$
+The new [momentum](/glossary/) $P_1 = \alpha_1 = E$ (constant), and the new coordinate $Q_1 = \partial S/\partial E$
 gives a linear function of time.
 
 **Maupertuis principle.** For energy-conserving systems, the Hamilton--Jacobi equation simplifies
@@ -129,7 +129,7 @@ $$
 
 This has important applications:
 
-- **Fermi acceleration:** Cosmic rays gaining energy from moving magnetic fields
+- **Fermi [acceleration](/glossary/):** Cosmic rays gaining energy from moving magnetic fields
 - **Magnetic mirrors:** Charged particles trapped between magnetic mirrors conserve
   $\mu = mv_\perp^2/(2B)$ (the magnetic moment)
 - **Planetary orbits:** The semi-major axis is an adiabatic invariant under slow mass loss from the

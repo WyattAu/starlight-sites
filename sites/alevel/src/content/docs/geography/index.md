@@ -64,9 +64,9 @@ specification. Content is organised into three core areas:
 
 | Topic                                                                                    | Description                                                        |
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| [Changing Places](/geography/2-human-geography/changing-places/)                                 | Sense of place, endogenous and exogenous factors, and regeneration |
+| [Changing Places](/geography/2-human-geography/changing-places/)                                 | Sense of place, endogenous and exogenous factors, and [regeneration](/glossary/) |
 | [Global Systems and Governance](/geography/2-human-geography/global-systems/)                    | Globalisation, trade, TNCs, global governance, and geopolitics     |
-| [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/) | Urbanisation, urban forms, segregation, and sustainable cities     |
+| [Contemporary Urban Environments](/geography/2-human-geography/contemporary-urban-environments/) | [Urbanisation](/glossary/), urban forms, segregation, and sustainable cities     |
 | [Population and the Environment](/geography/2-human-geography/population-and-environment/)       | Demographic transition, food security, energy, and health          |
 
 </div>
@@ -89,7 +89,7 @@ A-Level Geography is assessed through three written papers and a non-examined fi
   Systems or Glacial Systems or Hazards (two of three)
 - **Paper 2** (2 hours 30 minutes, 40%): Human Geography, Changing Places, Global Systems,
   Contemporary Urban Environments or Population and the Environment
-- **Paper 3** (2 hours, 20%): Geographical Debate, synoptic assessment drawing on content from both
+- **Paper 3** (2 hours, 20%): Geographical Debate, [synoptic assessment](/glossary/) drawing on content from both
   physical and human geography
 - **Non-examined Assessment**: Fieldwork write-up (3,000–4,000 words), internally marked and
   moderated
@@ -183,7 +183,7 @@ Each page in this section includes:
 
 ## Exam Preparation
 
-Focus on command word interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
+Focus on [command word](/glossary/) interpretation and mark scheme analysis. Practice timing yourself on questions to build speed and accuracy. Review examiner reports for this topic to understand common student errors.
 
 ## Intuition
 

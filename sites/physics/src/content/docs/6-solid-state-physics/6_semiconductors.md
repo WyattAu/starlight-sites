@@ -67,14 +67,14 @@ $$
 E_F \approx E_v + k_B T \ln\left(\frac{N_v}{N_A}\right)
 $$
 
-**Mass action law:** $np = n_i^2$ holds at thermal equilibrium regardless of doping.
+**Mass action law:** $np = n_i^2$ holds at thermal [equilibrium](/glossary/) regardless of doping.
 
 ### 6.3 The p-n Junction
 
 At the interface between p-type and n-type material:
 
 - **Depletion region:** Mobile carriers diffuse, leaving behind fixed ionised donors (n-side) and
-  acceptors (p-side), creating a built-in electric field.
+  acceptors (p-side), creating a built-in [electric field](/glossary/).
 - **Built-in potential:** $V_0 = \frac{k_B T}{e}\ln\left(\frac{N_A N_D}{n_i^2}\right)$.
 - **Depletion width:**
   $W = \sqrt{\frac{2\varepsilon_s V_0}{e}\left(\frac{1}{N_A} + \frac{1}{N_D}\right)}$ where
@@ -105,7 +105,7 @@ $$
 
 $\blacksquare$
 
-**Capacitance.** The depletion region acts as a parallel-plate capacitor:
+**[Capacitance](/glossary/).** The depletion region acts as a parallel-plate [capacitor](/glossary/):
 
 $$
 C = \frac{\varepsilon_s A}{W} = A\sqrt{\frac{e\varepsilon_s}{2}\frac{N_A N_D}{N_A + N_D}\frac{1}{V_0 - V}}
@@ -152,11 +152,11 @@ degeneracies (e.g., splitting the heavy-hole and light-hole bands).
 
 ### 6.6 Optical Properties of Semiconductors
 
-**Absorption.** A photon of energy $\hbar\omega$ can be absorbed if $\hbar\omega \geq E_g$ Promoting
+**Absorption.** A [photon](/glossary/) of energy $\hbar\omega$ can be absorbed if $\hbar\omega \geq E_g$ Promoting
 An electron from the valence band to the conduction band.
 
 - **Direct band gap** (e.g., GaAs, InP): The conduction band minimum and valence band maximum occur
-  at the same $\mathbf{k}$. Photon absorption requires only energy conservation (the photon momentum
+  at the same $\mathbf{k}$. Photon absorption requires only energy conservation (the photon [momentum](/glossary/)
   $\hbar\omega/c \approx 0$ is negligible). The absorption coefficient rises sharply above $E_g$:
 
   $$
@@ -220,14 +220,14 @@ the ultraviolet; InGaN alloys span the visible spectrum.
 
 **Solar cells.** A p-n junction under illumination generates electron--hole pairs. The built-in
 Field separates them, producing a photocurrent. The open-circuit voltage satisfies
-$V_{\mathrm{OC} \lt E_g/e}$ ( $V_{\mathrm{OC} \approx 0.7\,E_g/e}$). The power conversion Efficiency
+$V_{\mathrm{OC} \lt E_g/e}$ ( $V_{\mathrm{OC} \approx 0.7\,E_g/e}$). The [power](/glossary/) conversion Efficiency
 is limited by the **Shockley--Queisser limit** ($\sim 33\%$ for a single junction) Due to spectral
 mismatch, thermalisation, and radiative recombination losses.
 
 **Field-effect transistor (FET).** A voltage applied to a gate electrode modulates the conductivity
 Of a semiconductor channel. In a MOSFET (metal--oxide--semiconductor FET), the gate voltage creates
 an inversion layer at the oxide--semiconductor interface, forming a conductive channel. The
-Threshold voltage $V_T$ depends on the oxide thickness, doping, and work function difference.
+Threshold voltage $V_T$ depends on the oxide thickness, doping, and [work](/glossary/) function difference.
 
 **HEMTs and HBTs.** High-electron-mobility transistors (HEMTs) use heterojunctions (e.g.,
 AlGaAs/GaAs) to create a two-dimensional electron gas (2DEG) with very high mobility. Heterojunction
@@ -235,7 +235,7 @@ Bipolar transistors (HBTs) use a wide-gap emitter to improve injection efficienc
 
 ## Intuition
 
-Semiconductors are materials with a small band gap that allows their conductivity to be tuned by doping, temperature, or light. Pure silicon has all its electrons locked in bonds at absolute zero, but thermal energy or doping can promote electrons into the conduction band, leaving behind mobile holes. Doping with donor atoms adds extra electrons, while acceptor atoms create additional holes. The pn junction is the fundamental building block of electronics: at the junction, electrons and holes diffuse and recombine, creating a depletion region that acts as a one-way valve for current. This rectifying behavior enables diodes, transistors, and solar cells.
+Semiconductors are materials with a small band gap that allows their conductivity to be tuned by doping, temperature, or light. Pure silicon has all its electrons locked in bonds at [absolute zero](/glossary/), but thermal energy or doping can promote electrons into the conduction band, leaving behind mobile holes. Doping with donor atoms adds extra electrons, while acceptor atoms create additional holes. The pn junction is the fundamental building block of electronics: at the junction, electrons and holes diffuse and recombine, creating a depletion region that acts as a one-way valve for current. This rectifying behavior enables diodes, transistors, and solar cells.
 
 ### 6.8 Common Mistakes
 

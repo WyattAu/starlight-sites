@@ -20,7 +20,7 @@ categories: ['java']
 ### if / else if / else
 
 The `if` statement is the most fundamental control flow construct. Java evaluates the condition as a
-`boolean` expression -- unlike C and C++, Java does not allow integer-to-boolean coercion.
+`boolean` expression -- unlike C and C++, Java does not allow integer-to-[boolean](/glossary/) coercion.
 
 ```java
 int value = 42;
@@ -40,7 +40,7 @@ if (value > 0) {
 
 The rationale for requiring explicit boolean conditions
 ([JLS §14.9](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.9)) is to
-Eliminate an entire class of bugs where a non-zero integer is mistakenly used as a truthy value. In
+Eliminate an entire [class](/glossary/) of bugs where a non-zero integer is mistakenly used as a truthy value. In
 C, `if (x = 5)` assigns 5 to `x` and evaluates to true; in Java, this is a compile-time error.
 
 ### Dangling else Problem
@@ -178,7 +178,7 @@ Exits the enclosing method, not just the switch arm.
 
 ### Pattern Matching in switch (Java 21+)
 
-Pattern matching in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
+[Pattern matching](/glossary/) in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
 Matching not just on constant values but on **types**, with automatic extraction of component
 Values. This eliminates verbose `instanceof` chains.
 
@@ -233,13 +233,13 @@ were not accidental -- they reflected fundamental limitations of a statement-ori
    branch independent.
 
 2. **Statements cannot produce values**. The traditional switch required assigning to a pre-declared
-   variable or using a separate return statement. This is verbose and makes the intent unclear.
+   variable or using a separate [return statement](/glossary/). This is verbose and makes the intent unclear.
    Switch expressions allow the switch to be a first-class value-producing expression, aligning with
    functional style and enabling use in contexts like lambda expressions and ternary operators.
 
 3. **Exhaustiveness checking was impossible**. With traditional switch, the compiler could not
-   verify that all enum constants or sealed subtypes were handled. Switch expressions, combined with
-   sealed classes, enable the compiler to prove exhaustiveness at compile time -- catching missing
+   verify that all [enum](/glossary/) constants or sealed subtypes were handled. Switch expressions, combined with
+   [sealed classes](/glossary/), enable the compiler to prove exhaustiveness at compile time -- catching missing
    cases before they become runtime bugs.
 
 4. **Scope rules were broken**. Variables declared in one `case` leaked into subsequent cases,
@@ -247,7 +247,7 @@ were not accidental -- they reflected fundamental limitations of a statement-ori
    class of errors entirely.
 
 The transition from statement to expression is part of a broader trend in Java's evolution: moving
-from imperative, statement-heavy code toward more declarative, expression-oriented code. Records,
+from imperative, statement-heavy code toward more declarative, expression-oriented code. [Records](/glossary/),
 Sealed classes, and pattern matching all follow the same philosophy.
 
 ## Loop Constructs
@@ -282,7 +282,7 @@ Infinite loop in Java.
 
 ### The Enhanced for Loop (for-each, Java 5+)
 
-The enhanced for loop
+The enhanced [for loop](/glossary/)
 ([JLS §14.14.2](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.14.2))
 Iterates over arrays and objects that implement `Iterable`. It is syntactic sugar -- the compiler
 Translates it into an `Iterator`-based loop (or indexed loop for arrays).
@@ -401,7 +401,7 @@ Loop and switch statements can be the target of `break`And only loops can be the
 
 ### The Exception Hierarchy
 
-Java's exception system is rooted at `java.lang.Throwable`. The hierarchy divides into two main
+Java's [exception](/glossary/) system is rooted at `java.lang.Throwable`. The hierarchy divides into two main
 Branches: `Error` and `Exception`. With the latter further subdivided into checked and unchecked
 Exceptions.
 
@@ -505,7 +505,7 @@ Rationale was:
 
 2. **Forces error handling at the right level**. Without checked exceptions, programmers routinely
    ignore error conditions. Checked exceptions force a decision at compile time: handle it here, or
-   propagate it up the call stack.
+   propagate it up the call [stack](/glossary/).
 
 3. **Enables separation of business logic and error recovery**. The compiler ensures that error
    paths exist, making it harder to forget error handling entirely.
@@ -533,7 +533,7 @@ try {
 }
 ```
 
-1. **Encapsulation violation**. A checked exception exposes an implementation detail. If
+1. **[Encapsulation](/glossary/) violation**. A [checked exception](/glossary/) exposes an implementation detail. If
    `UserService` initially uses file-based storage and declares `throws IOException`Switching to a
    database implementation requires changing the method signature, breaking all callers.
 
@@ -612,11 +612,11 @@ try {
 
 ### try-with-resources (AutoCloseable, Java 7+)
 
-The try-with-resources statement
+The [try-with-resources](/glossary/) statement
 ([JLS §14.20.3](https://docs.oracle.com/javase/specs/jls/se21/html/jls-14.html#jls-14.20.3))
 Automatically closes resources that implement `AutoCloseable` when the `try` block exits, whether
 Normally or exceptionally. It was introduced in Java 7 and enhanced in Java 9 by
-[JEP 234](https://openjdk.org/jeps/234) to support effectively-final variables.
+[JEP 234](https://openjdk.org/jeps/234) to support effectively-[final](/glossary/) variables.
 
 ```java
 // Before Java 7 -- manual resource management (verbose, error-prone)
@@ -721,13 +721,13 @@ Design guidelines for custom exceptions:
    cannot be meaningfully handled at runtime (invalid arguments, illegal state, null references).
 3. **Always provide both constructors**: one that takes a message, and one that takes a message and
    a cause (for exception chaining).
-4. **Include diagnostic data** as fields, not just in the message string. This enables programmatic
+4. **Include diagnostic data** as fields, not just in the message [string](/glossary/). This enables programmatic
    inspection of the exception.
 
 ### Exception Chaining
 
 Exception chaining allows wrapping a lower-level exception in a higher-level one while preserving
-the original cause. This is essential for maintaining the full error trace across abstraction
+the original cause. This is essential for maintaining the full error trace across [abstraction](/glossary/)
 Boundaries.
 
 ```java
@@ -754,7 +754,7 @@ try {
 ```
 
 The `getCause()` method returns the wrapped exception. `printStackTrace()` prints the entire causal
-Chain. When creating a chained exception, always pass the cause to the constructor -- do not rely on
+Chain. When creating a chained exception, always pass the cause to the [constructor](/glossary/) -- do not rely on
 `initCause()`. Which can only be called once.
 
 ### The throws Clause
@@ -878,7 +878,7 @@ validation.
 
 ## Varargs (Variable Arity Parameters)
 
-Varargs ([JLS §8.4.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.4.1))
+[Varargs](/glossary/) ([JLS §8.4.1](https://docs.oracle.com/javase/specs/jls/se21/html/jls-8.html#jls-8.4.1))
 Allow a method to accept a variable number of arguments. The syntax `Type... name` is syntactic
 Sugar for `Type[] name`. With the compiler handling array creation at the call site.
 
@@ -958,8 +958,8 @@ static <T> List<T> safeAsList(T... items) {
 
 ## Text Blocks (Java 13+)
 
-Text blocks ([JEP 378](https://openjdk.org/jeps/378), standardized in Java 15) provide a way to
-Write multi-line string literals with minimal escaping. They are delimited by triple double-quotes.
+[Text blocks](/glossary/) ([JEP 378](https://openjdk.org/jeps/378), standardized in Java 15) provide a way to
+Write multi-line string literals with minimal escaping. They are delimited by triple [double](/glossary/)-quotes.
 
 ```java
 // Traditional string concatenation -- hard to read, easy to make mistakes
@@ -1070,11 +1070,11 @@ convenience -- they do not introduce a new type.
 
 ## Intuition
 
-Control flow in Java is deliberately strict to prevent bugs. The if statement requires an explicit boolean condition, eliminating the C-style trap of using integers as truth values. Switch expressions replaced the traditional switch statement by eliminating fall-through bugs, enabling exhaustiveness checking with sealed classes, and producing values directly. The try-with-resources statement guarantees that resources are closed in reverse order even if an exception occurs, removing an entire class of resource leak bugs. Checked exceptions force you to handle recoverable errors at compile time, though this remains controversial because it creates boilerplate. Assertions verify internal invariants during development but are disabled in production.
+Control flow in Java is deliberately strict to prevent bugs. The if statement requires an explicit boolean condition, eliminating the C-style trap of using integers as truth values. Switch expressions replaced the traditional [switch statement](/glossary/) by eliminating fall-through bugs, enabling exhaustiveness checking with sealed classes, and producing values directly. The try-with-resources statement guarantees that resources are closed in reverse order even if an exception occurs, removing an entire class of resource leak bugs. Checked exceptions force you to handle recoverable errors at compile time, though this remains controversial because it creates boilerplate. Assertions verify internal invariants during development but are disabled in production.
 
 ## Cross-References
 
-- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and reference types
+- [Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/) -- primitive and [reference types](/glossary/)
 - [Strings and Text Processing](/02-fundamentals/strings/) -- string manipulation
 - [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/) -- modern switch patterns
 

@@ -11,15 +11,15 @@ tags:
 
 ## Overview
 
-The UK theory test consists of 50 multiple choice questions. You need to score 43 out of 50 (86%) to pass.
+The UK [theory test](/glossary/) consists of 50 multiple choice questions. You need to score 43 out of 50 (86%) to pass.
 
 ## Question Types
 
 ### Road Signs
 
-- Regulatory signs (prohibitions, requirements)
-- Warning signs (hazards ahead)
-- Information signs (directions, services)
+- [Regulatory signs](/glossary/) (prohibitions, requirements)
+- [Warning signs](/glossary/) (hazards ahead)
+- [Information signs](/glossary/) (directions, services)
 
 ### Rules of the Road
 
@@ -49,7 +49,7 @@ The UK theory test consists of 50 multiple choice questions. You need to score 4
 a) Warning sign
 b) Regulatory sign
 c) Information sign
-d) Direction sign
+d) [Direction sign](/glossary/)
 
 **Correct Answer:** b) Regulatory sign
 
@@ -71,7 +71,7 @@ d) Direction sign
 
 ### Section 2: Speed Limits
 
-**Q4: What is the speed limit on a single carriageway road?**
+**Q4: What is the [speed limit](/glossary/) on a single carriageway road?**
 a) 30 mph
 b) 50 mph
 c) 60 mph
@@ -79,7 +79,7 @@ d) 70 mph
 
 **Correct Answer:** c) 60 mph
 
-**Q5: What is the speed limit on a dual carriageway?**
+**Q5: What is the speed limit on a [dual carriageway](/glossary/)?**
 a) 30 mph
 b) 50 mph
 c) 60 mph
@@ -97,7 +97,7 @@ d) 80 mph
 
 ### Section 3: Right of Way
 
-**Q7: Who has right of way at a roundabout?**
+**Q7: Who has right of way at a [roundabout](/glossary/)?**
 a) The vehicle on the left
 b) The vehicle on the right
 c) The vehicle entering the roundabout

@@ -18,7 +18,7 @@ description: "The transition from school to university mathematics: logic, sets,
 School mathematics is calibrated to an exam. Different boards examine different
 subsets, in different notation, at different depths; and every one of them
 leaves the same gaps, because a timed paper cannot test whether you *understand*
-what a limit is, only whether you can compute one. University mathematics is the
+what a [limit](/glossary/) is, only whether you can compute one. University mathematics is the
 opposite: it assumes you know what the objects are, and examines whether you can
 prove things about them.
 
@@ -105,7 +105,7 @@ converse has a different truth table from the original. $\blacksquare$
 **Why this matters.** Mixing up a statement with its converse is the most common
 logical error in mathematics. "If $x = 2$ then $x^2 = 4$" is true; its converse
 "if $x^2 = 4$ then $x = 2$" is false ($x = -2$). Convergent sequences have
-bounded terms; *bounded* terms do not give convergence.
+bounded terms; *bounded* terms do not give [convergence](/glossary/).
 
 **Quantifiers.** $\forall$ ("for all") and $\exists$ ("there exists").
 
@@ -118,7 +118,7 @@ $$
 and $\neg\exists x\,P(x) \equiv \forall x\,\neg P(x)$. Quantifiers negate in
 order, and $\forall$ becomes $\exists$.
 
-*Why this matters.* The negation of "the sequence converges" -
+*Why this matters.* The negation of "the [sequence](/glossary/) converges" -
 $\forall\varepsilon > 0\ \exists N\ \forall n \geq N : |a_n - L| < \varepsilon$ -
 is "the sequence does not converge":
 $\exists\varepsilon > 0\ \forall N\ \exists n \geq N : |a_n - L| \geq \varepsilon$.
@@ -148,7 +148,7 @@ $$
 *Proof.* $x \in (A\cup B)^c$ iff $x \notin A \cup B$ iff $x \notin A$ and
 $x \notin B$ iff $x \in A^c$ and $x \in B^c$. $\blacksquare$
 
-**Definition (function).** See Section 3; but note the notation for images and
+**Definition ([function](/glossary/)).** See Section 3; but note the notation for images and
 preimages: $f(A) = {f(a) : a \in A}$ and $f^{-1}(B) = {x : f(x) \in B}$.
 The preimage *always* exists for any $B$; the inverse function may not.
 
@@ -175,12 +175,12 @@ never produces a trailing $9$.) $\blacksquare$
 
 The theorem to internalise: *infinity has sizes*. The rationals are dense but
 countable; the reals are uncountable. Measure theory; the foundation of
-probability; is built on exactly this distinction.
+[probability](/glossary/); is built on exactly this distinction.
 
 ## 3. Functions
 
 **Definition.** A **function** $f : A \to B$ is a rule assigning to each
-$a \in A$ exactly one $f(a) \in B$. $A$ is the domain, $B$ the codomain, and
+$a \in A$ exactly one $f(a) \in B$. $A$ is the [domain](/glossary/), $B$ the codomain, and
 $f(A)$ the image.
 
 **Definition.** $f$ is **injective** ($f(a_1) = f(a_2) \Rightarrow a_1 = a_2$),
@@ -266,7 +266,7 @@ $$
 a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2).
 $$
 
-**The quadratic formula and completing the square.**
+**The [quadratic formula](/glossary/) and [completing the square](/glossary/).**
 
 $$
 ax^2 + bx + c = 0 \iff x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a},
@@ -285,7 +285,7 @@ $(a-b)^2 = 0$. $\blacksquare$
 
 **Inequalities you must be able to manipulate.**
 
-- $x < y$ and $c > 0 \Rightarrow cx < cy$; but for $c < 0$ the inequality
+- $x < y$ and $c > 0 \Rightarrow cx < cy$; but for $c < 0$ the [inequality](/glossary/)
   *reverses*. Dividing by a negative without flipping is the most common
   school-level error, and in analysis it proves false theorems.
 - Triangle inequality: $|x + y| \leq |x| + |y|$, with equality iff $x, y$ have
@@ -303,7 +303,7 @@ $(1+x)^{r+1} \geq (1+rx)(1+x) = 1 + (r+1)x + rx^2 \geq 1 + (r+1)x$.
 $\blacksquare$
 
 **Exponentials and logarithms.** $a^x$ and $\log_a x$ are inverse functions;
-$\log(xy) = \log x + \log y$; $\log(x^r) = r \log x$. The natural logarithm uses
+$\log(xy) = \log x + \log y$; $\log(x^r) = r \log x$. The natural [logarithm](/glossary/) uses
 $e = \lim_{n\to\infty}(1 + 1/n)^n$; a limit, justified rigorously in the
 real-analysis track. **$\log$ of a negative number is undefined over the
 reals.**
@@ -313,7 +313,7 @@ reals.**
 **Definition (radian).** An angle of $\theta$ radians subtends an arc of length
 $\theta$ on the unit circle. $\pi$ radians $= 180°$. **All calculus assumes
 radians**; $\frac{d}{dx}\sin x = \cos x$ is false in degrees, because the
-derivative of $\sin$ at $0$ is $\pi/180$-ish in degrees and exactly $1$ in
+[derivative](/glossary/) of $\sin$ at $0$ is $\pi/180$-ish in degrees and exactly $1$ in
 radians.
 
 <div class="table-wrap">
@@ -340,7 +340,7 @@ $$
 $$
 
 *Proof of the first.* Take points $P = (\cos\alpha, \sin\alpha)$ and apply the
-rotation through $\beta$, whose matrix is
+rotation through $\beta$, whose [matrix](/glossary/) is
 $\begin{pmatrix}\cos\beta & -\sin\beta\\ \sin\beta & \cos\beta\end{pmatrix}$;
 the rotated coordinates are exactly the two formulas, since rotation by $\beta$
 maps the unit circle to itself and sends the angle $\alpha$ to $\alpha + \beta$. $\blacksquare$
@@ -351,7 +351,7 @@ cosine is even, sine is odd; visible from the unit circle.
 *Double angle and the half-angle substitution.* Setting $\alpha = \beta$:
 $\sin 2\theta = 2\sin\theta\cos\theta$,
 $\cos 2\theta = \cos^2\theta - \sin^2\theta = 2\cos^2\theta - 1 = 1 - 2\sin^2\theta$. Rearranged: $\cos^2\theta = \frac{1 + \cos 2\theta}{2}$ -
-the identity every Fourier series computation uses.
+the identity every Fourier [series](/glossary/) computation uses.
 
 **Proposition (the fundamental limits).**
 $\lim_{x\to 0}\frac{\sin x}{x} = 1$ and $\lim_{x\to 0}\frac{1 - \cos x}{x^2} = \frac12$.
@@ -377,7 +377,7 @@ the line through $P, Q$ is $m = \frac{y_1 - y_2}{x_1 - x_2}$.
 **Proposition.** Lines $y = m_1x + c_1$ and $y = m_2x + c_2$ are perpendicular
 iff $m_1 m_2 = -1$.
 
-*Proof.* A line of gradient $m$ has direction vector $(1, m)$. Two direction
+*Proof.* A line of gradient $m$ has direction [vector](/glossary/) $(1, m)$. Two direction
 vectors are perpendicular iff their dot product vanishes:
 $(1, m_1)\cdot(1, m_2) = 1 + m_1 m_2 = 0$. $\blacksquare$
 
@@ -426,7 +426,7 @@ course uses radians. $\blacksquare$
 $\left(\frac{f}{g}\right)' = \frac{f'g - fg'}{g^2}$. Chain:
 $(g \circ f)'(x) = g'(f(x))\,f'(x)$.
 
-*Proof of the chain rule (with the hypothesis stated).* If $g$ is differentiable
+*Proof of the [chain rule](/glossary/) (with the hypothesis stated).* If $g$ is differentiable
 at $f(x)$ and $f$ at $x$, and the difference quotients of $f$ stay bounded away
 from zero where needed, then
 
@@ -442,18 +442,18 @@ $\psi(k) = \frac{g(f(x)+k) - g(f(x))}{k}$ for $k \neq 0$ and $\psi(0) = g'(f(x))
 making $\psi$ continuous. Then $g(f(x+h)) - g(f(x)) = \psi(f(x+h) - f(x))$ holds
 *even when the increment is zero*, and the limit factors. $\blacksquare$
 
-**Definition (integral).** $\int_a^b f(x)\,dx$ is the limit of Riemann sums
+**Definition ([integral](/glossary/)).** $\int_a^b f(x)\,dx$ is the limit of Riemann sums
 $\sum f(\xi_i)\,\Delta x_i$ as the mesh goes to zero.
 
-**The fundamental theorem of calculus.** If $f$ is continuous and
+**The [fundamental theorem of calculus](/glossary/).** If $f$ is continuous and
 $F(x) = \int_a^x f(t)\,dt$, then $F'(x) = f(x)$; and
-$\int_a^b f = F(b) - F(a)$ for any antiderivative $F$.
+$\int_a^b f = F(b) - F(a)$ for any [antiderivative](/glossary/) $F$.
 
 *Proof of the first part.* $\frac{F(x+h) - F(x)}{h} = \frac{1}{h}\int_x^{x+h}f$,
-and by continuity $f$ is within $\varepsilon$ of $f(x)$ on $[x, x+h]$ for small
+and by [continuity](/glossary/) $f$ is within $\varepsilon$ of $f(x)$ on $[x, x+h]$ for small
 $h$, so the average is within $\varepsilon$ of $f(x)$. $\blacksquare$
 
-**The school results recovered.** Integration by parts from the product rule -
+**The school results recovered.** [Integration](/glossary/) by parts from the product rule -
 $(fg)' = f'g + fg'$ integrates to $\int fg' = fg - \int f'g$. Substitution from
 the chain rule; $\frac{d}{dx}g(f(x)) = g'(f(x))f'(x)$ read backwards.
 Both are *theorems about antiderivatives*, and both fail without the

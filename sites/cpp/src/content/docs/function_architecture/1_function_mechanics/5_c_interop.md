@@ -21,9 +21,9 @@ categories:
 
 ## C-Interop and FFI
 
-C++ uses **name mangling** to encode type information into function symbols, enabling overloading. C
+C++ uses **name mangling** to encode type information into [function](/glossary/) symbols, enabling overloading. C
 does not mangle names, each function has a single symbol matching its source name. Interoperating
-between C and C++ requires careful management of linkage, data layouts, and exception boundaries.
+between C and C++ requires careful management of linkage, data layouts, and [exception](/glossary/) boundaries.
 
 ## 5.1 `extern "C"` Linkage [N4950 §9.9]
 
@@ -60,7 +60,7 @@ int subtract(int a, int b) {
 
 By [N4950 §9.9], the `extern "C"` linkage specification has three effects:
 
-1. **Name mangling is disabled.** The symbol name in the object file is the literal function name,
+1. **Name mangling is disabled.** The symbol name in the [object](/glossary/) file is the literal function name,
    not an encoded representation of the signature.
 2. **Language linkage is set to C.** This affects how the function is called (C calling convention)
    and how entities are looked up.
@@ -95,7 +95,7 @@ class Foo {
 
 ### `extern "C"` and Static Members
 
-Static member functions have C++ linkage even if declared in a class. If you need a C-callable
+Static member functions have C++ linkage even if declared in a [class](/glossary/). If you need a C-callable
 Static member function, you must provide a non-member wrapper:
 
 ```cpp
@@ -215,7 +215,7 @@ int main() {
 
 ### Memory Ownership Across the Boundary
 
-When a C function returns a heap-allocated pointer, the C++ caller must know how to free it. If the
+When a C function returns a heap-allocated [pointer](/glossary/), the C++ caller must know how to free it. If the
 C library uses `malloc`. The C++ code must use `free` (not `delete`):
 
 ```cpp
@@ -426,7 +426,7 @@ int main() {
 When passing data across a C/C++ boundary, ensure that:
 
 1. **Structs are POD** (Plain Old Data) or `standard-layout`: no virtual functions, no base classes
-   with virtual functions, no non-static data members of reference type, all non-static data members
+   with virtual functions, no non-static data members of [reference](/glossary/) type, all non-static data members
    have the same access control.
 2. **Fixed-width types are used** (`int32_t`. Not `int`).
 3. **No padding surprises**: use `static_assert` and `offsetof` to verify layout, or `#pragma pack`
@@ -461,9 +461,9 @@ The following C++ features break layout compatibility with C:
 | :------------------------------ | :---------------------------------------------- |
 | Virtual functions               | Adds vtable pointer ( 8 bytes at offset 0)      |
 | Virtual base classes            | Adds vtable pointer and virtual base offset     |
-| Multiple inheritance            | May add pointer adjustments for base-to-derived |
+| Multiple [inheritance](/glossary/)            | May add pointer adjustments for base-to-derived |
 | Non-standard-layout members     | Reference members, `std::string`Etc.            |
-| Different compiler flags        | `-fpack-struct``#pragma pack` changes padding   |
+| Different [compiler](/glossary/) flags        | `-fpack-struct``#pragma pack` changes padding   |
 | Different alignment (`alignas`) | Adds padding not present in the C struct        |
 
 </div>
@@ -703,7 +703,7 @@ This cast is safe. But it is technically undefined behavior by the Standard.
 
 ## 5.9 Common Pitfalls at Language Boundaries
 
-1. **Exceptions crossing the boundary**: A C++ exception that propagates through a C call stack is
+1. **Exceptions crossing the boundary**: A C++ exception that propagates through a C call [stack](/glossary/) is
    undefined behavior. Always wrap C++ entry points with `try`/`catch(...)`.
 
 2. **Differing `size_t` between 32-bit and 64-bit code**: If a 32-bit C library passes a
@@ -716,14 +716,14 @@ This cast is safe. But it is technically undefined behavior by the Standard.
    be initialized before a C `main()` calls them. Prefer the Construct On First Use idiom.
 
 5. **`new`/`delete` mismatch**: Memory allocated with `new` in C++ must be freed with `delete` (not
-   `free()`), and vice versa. If passing ownership of heap memory across the boundary, provide
+   `free()`), and vice versa. If passing ownership of [heap memory](/glossary/) across the boundary, provide
    explicit `create`/`destroy` functions in the C API.
 
 6. **`bool` vs `_Bool`**: C's `_Bool` and C++'s `bool` are distinct types. While they are compatible
    on most platforms, the Standard does not guarantee layout compatibility. Use `int` or a
    fixed-width type for flags passed across the boundary.
 
-7. **String ownership**: If a C++ function returns a `const char*` pointing to a `std::string`'s
+7. **[String](/glossary/) ownership**: If a C++ function returns a `const char*` pointing to a `std::string`'s
    internal buffer, the pointer is valid only as long as the `std::string` is alive. C code that
    stores this pointer will have a dangling reference once the `std::string` is destroyed. Return a
    copy or require the C code to copy immediately.
@@ -764,7 +764,7 @@ extern "C" const char* get_config_name() {
 }
 ```
 
-By [N4950 §6.7.7], a local `static` variable with block scope is initialized on first control flow
+By [N4950 §6.7.7], a local `static` [variable](/glossary/) with block scope is initialized on first control flow
 Passage through its declaration, which is guaranteed to be thread-safe since C++11. This avoids the
 Static initialization order problem entirely.
 

@@ -48,7 +48,7 @@ This practice test covers 30 problems across four major domains of computer scie
 
 ### P1, Time Complexity
 
-What is the time complexity of the following function?
+What is the time [complexity](/glossary/) of the following function?
 
 ```python
 def mystery(n):
@@ -71,7 +71,7 @@ def mystery(n):
 | D | $O(n^2)$ |
 | E | $O(\sqrt{n})$ |
 
-**Correct: B** (index 1)
+**Correct: B** ([index](/glossary/) 1)
 
 The outer loop runs $O(\log n)$ times (doubling $i$ each time). The inner loop runs $O(\log n)$ times (halving $j$ each time). Total: $O(\log n) \times O(\log n) = O(\log^2 n)$. Wait, the inner loop resets $j = n$ each time, so it runs $O(\log n)$ iterations. But $n$ is constant within the inner loop. So total iterations: $\sum_{k=0}^{\log n} \log n = O(\log^2 n)$.
 
@@ -81,7 +81,7 @@ The outer loop runs $O(\log n)$ times (doubling $i$ each time). The inner loop r
 
 ### P2, Divide and Conquer
 
-In a merge sort, what is the recurrence relation for the number of comparisons in the worst case?
+In a [merge sort](/glossary/), what is the recurrence relation for the number of comparisons in the worst case?
 
 | # | Option |
 | --- | --- |
@@ -93,7 +93,7 @@ In a merge sort, what is the recurrence relation for the number of comparisons i
 
 **Correct: A** (index 0)
 
-Merge sort divides the array into two halves ($2T(n/2)$) and merges them in $O(n)$ comparisons. The recurrence $T(n) = 2T(n/2) + n$ solves to $O(n \log n)$ by the Master Theorem.
+Merge sort divides the [array](/glossary/) into two halves ($2T(n/2)$) and merges them in $O(n)$ comparisons. The recurrence $T(n) = 2T(n/2) + n$ solves to $O(n \log n)$ by the Master Theorem.
 
 `easy`1 mark
 
@@ -101,7 +101,7 @@ Merge sort divides the array into two halves ($2T(n/2)$) and merges them in $O(n
 
 ### P3, Graph Algorithms
 
-Which algorithm finds the shortest path from a single source to all vertices in a graph with non-negative edge weights?
+Which [algorithm](/glossary/) finds the shortest path from a single source to all vertices in a graph with non-negative [edge](/glossary/) weights?
 
 | # | Option |
 | --- | --- |
@@ -113,7 +113,7 @@ Which algorithm finds the shortest path from a single source to all vertices in 
 
 **Correct: C** (index 2)
 
-Dijkstra's algorithm efficiently computes single-source shortest paths for non-negative weights in $O((V+E)\log V)$ using a priority queue. Bellman-Ford handles negative weights but is slower. Floyd-Warshall computes all-pairs shortest paths.
+Dijkstra's algorithm efficiently computes single-source shortest paths for non-negative weights in $O((V+E)\log V)$ using a priority [queue](/glossary/). Bellman-Ford handles negative weights but is slower. Floyd-Warshall computes all-pairs shortest paths.
 
 `easy`1 mark
 
@@ -121,7 +121,7 @@ Dijkstra's algorithm efficiently computes single-source shortest paths for non-n
 
 ### P4, Dynamic Programming
 
-The Fibonacci sequence can be computed in $O(n)$ time using dynamic programming. What is the space complexity if only the last two values are stored?
+The Fibonacci sequence can be computed in $O(n)$ time using [dynamic programming](/glossary/). What is the space complexity if only the last two values are stored?
 
 | # | Option |
 | --- | --- |
@@ -161,15 +161,15 @@ The greedy strategy of always choosing the next activity with the earliest finis
 
 ### P6, NP-Completeness
 
-Which of the following problems is NP-complete?
+Which of the following problems is [NP-complete](/glossary/)?
 
 | # | Option |
 | --- | --- |
 | A | Shortest path in a graph |
 | B | Sorting an array |
 | C | The travelling salesman problem (decision version) |
-| D | Finding the minimum spanning tree |
-| E | Binary search |
+| D | Finding the minimum spanning [tree](/glossary/) |
+| E | [Binary search](/glossary/) |
 
 **Correct: C** (index 2)
 
@@ -185,7 +185,7 @@ The Knuth-Morris-Pratt (KMP) algorithm achieves string matching in $O(n + m)$ ti
 
 | # | Option |
 | --- | --- |
-| A | Using a hash table to store pattern prefixes |
+| A | Using a [hash table](/glossary/) to store pattern prefixes |
 | B | Using a failure function to avoid redundant comparisons |
 | C | Building a suffix tree of the text |
 | D | Using dynamic programming to find the longest common substring |
@@ -243,7 +243,7 @@ A degenerate (skewed) BST can have height $n$, making search $O(n)$. Balanced BS
 
 ### P10, Hash Tables
 
-The expected time complexity of search in a hash table with chaining and a good hash function is:
+The expected time complexity of search in a hash table with chaining and a good [hash function](/glossary/) is:
 
 | # | Option |
 | --- | --- |
@@ -263,7 +263,7 @@ With a good hash function and load factor $\alpha = n/m$, expected search time i
 
 ### P11, Heaps
 
-In a min-heap with $n$ elements, what is the time complexity of extracting the minimum element?
+In a min-[heap](/glossary/) with $n$ elements, what is the time complexity of extracting the minimum element?
 
 | # | Option |
 | --- | --- |
@@ -303,7 +303,7 @@ An adjacency list uses $O(V + E)$ space, while an adjacency matrix uses $O(V^2)$
 
 ### P13, Balanced Trees
 
-An AVL tree maintains balance by ensuring that the height difference between left and right subtrees of any node is at most:
+An [AVL tree](/glossary/) maintains balance by ensuring that the height difference between left and right subtrees of any [node](/glossary/) is at most:
 
 | # | Option |
 | --- | --- |
@@ -323,7 +323,7 @@ The AVL balance condition requires that for every node, $|h(\text{left}) - h(\te
 
 ### P14, Bloom Filters
 
-A Bloom filter is a probabilistic data structure that:
+A Bloom filter is a probabilistic [data structure](/glossary/) that:
 
 | # | Option |
 | --- | --- |
@@ -397,7 +397,7 @@ Which of the following languages is NOT regular?
 
 **Correct: A** (index 0)
 
-${a^n b^n \mid n \geq 0}$ is the classic non-regular language, proved by the pumping lemma. A finite automaton cannot count arbitrarily many $a$s and then match them against $b$s. All other options describe regular languages.
+${a^n b^n \mid n \geq 0}$ is the classic non-[regular language](/glossary/), proved by the pumping lemma. A finite [automaton](/glossary/) cannot count arbitrarily many $a$s and then match them against $b$s. All other options describe regular languages.
 
 `easy`1 mark
 
@@ -429,15 +429,15 @@ The Church-Turing thesis states that:
 
 | # | Option |
 | --- | --- |
-| A | Every computable function can be computed by a Turing machine |
-| B | Turing machines can solve the halting problem |
+| A | Every computable function can be computed by a [Turing machine](/glossary/) |
+| B | Turing machines can solve the [halting problem](/glossary/) |
 | C | Every language is decidable |
 | D | Turing machines are equivalent to finite automata |
 | E | Quantum computers are more powerful than Turing machines |
 
 **Correct: A** (index 0)
 
-The Church-Turing thesis posits that any function that is "effectively computable" (by any intuitive means) is computable by a Turing machine. It is a thesis (not a theorem) because it equates an informal notion of computability with a formal one.
+The Church-Turing thesis posits that any function that is "effectively computable" (by any intuitive means) is computable by a Turing machine. It is a thesis (not a theorem) because it equates an informal notion of [computability](/glossary/) with a formal one.
 
 `medium`1 mark
 
@@ -452,7 +452,7 @@ Which of the following problems is decidable?
 | A | Does a given Turing machine halt on the empty input? |
 | B | Are two context-free grammars equivalent? |
 | C | Is a given string in a regular language? |
-| D | Does a given context-free grammar generate all strings? |
+| D | Does a given [context-free grammar](/glossary/) generate all strings? |
 | E | Is a given Turing machine deterministic? |
 
 **Correct: C** (index 2)
@@ -505,7 +505,7 @@ The remainders modulo 3 partition the set of binary strings into 3 equivalence c
 
 ### P23, Complexity Classes
 
-Which complexity class contains all problems solvable by a deterministic Turing machine in $O(2^n)$ time?
+Which [complexity class](/glossary/) contains all problems solvable by a deterministic Turing machine in $O(2^n)$ time?
 
 | # | Option |
 | --- | --- |
@@ -517,7 +517,7 @@ Which complexity class contains all problems solvable by a deterministic Turing 
 
 **Correct: C** (index 2)
 
-EXPTIME is the class of problems solvable in $O(2^{p(n)})$ time for some polynomial $p(n)$. The class R (recursive) is the class of all decidable languages, which is broader. P and PSPACE are subsets of EXPTIME.
+EXPTIME is the [class](/glossary/) of problems solvable in $O(2^{p(n)})$ time for some polynomial $p(n)$. The class R (recursive) is the class of all decidable languages, which is broader. P and PSPACE are subsets of EXPTIME.
 
 `medium`1 mark
 
@@ -552,7 +552,7 @@ A relation is in Third Normal Form (3NF) if:
 | # | Option |
 | --- | --- |
 | A | It is in 1NF and all attributes are atomic |
-| B | It is in 2NF and all non-key attributes are non-transitively dependent on the primary key |
+| B | It is in 2NF and all non-key attributes are non-transitively dependent on the [primary key](/glossary/) |
 | C | It is in BCNF and every functional dependency is trivial |
 | D | It has no multi-valued dependencies |
 | E | It is in 4NF |
@@ -567,7 +567,7 @@ A relation is in Third Normal Form (3NF) if:
 
 ### P26, SQL
 
-What is the result of the following SQL query?
+What is the result of the following SQL [query](/glossary/)?
 
 ```sql
 SELECT department, COUNT(*) as cnt
@@ -594,13 +594,13 @@ The `GROUP BY` groups rows by department. `COUNT(*)` counts employees per group.
 
 ### P27, ACID Properties
 
-Which ACID property ensures that a transaction is treated as a single, indivisible unit?
+Which ACID property ensures that a [transaction](/glossary/) is treated as a single, indivisible unit?
 
 | # | Option |
 | --- | --- |
-| A | Atomicity |
-| B | Consistency |
-| C | Isolation |
+| A | [Atomicity](/glossary/) |
+| B | [Consistency](/glossary/) |
+| C | [Isolation](/glossary/) |
 | D | Durability |
 | E | Availability |
 
@@ -654,7 +654,7 @@ A dirty read happens when Transaction A reads data modified by Transaction B, bu
 
 ### P30, Joins
 
-In a LEFT JOIN between tables A and B, which of the following is true?
+In a LEFT [JOIN](/glossary/) between tables A and B, which of the following is true?
 
 | # | Option |
 | --- | --- |

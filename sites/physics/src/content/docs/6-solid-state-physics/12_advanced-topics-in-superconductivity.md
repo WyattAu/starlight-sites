@@ -60,7 +60,7 @@ $$
 \lambda(T) = \sqrt{\frac{m^*}{\mu_0 e^{*2}|\psi_\infty|^2}} = \frac{\lambda_0}{\sqrt{1 - T/T_c}}
 $$
 
-Where $|\psi_\infty|^2 = |\alpha|/\beta$ is the bulk equilibrium value.
+Where $|\psi_\infty|^2 = |\alpha|/\beta$ is the bulk [equilibrium](/glossary/) value.
 
 The ratio of these length scales determines the superconductor type:
 
@@ -73,7 +73,7 @@ $$
 
 ### 12.3 Abrikosov Vortices
 
-In the mixed state of a Type II superconductor ($B_{c1} < B < B_{c2}$), magnetic flux penetrates in
+In the mixed state of a Type II superconductor ($B_{c1} < B < B_{c2}$), [magnetic flux](/glossary/) penetrates in
 quantised vortices, each carrying one flux quantum:
 
 $$
@@ -161,7 +161,7 @@ microscopic BCS theory (Bardeen, Cooper, Schrieffer, 1957) provides this explana
 - **Gap equation.** At $T = 0$, the gap relates to $T_c$ via $2\Delta(0) = 3.53\, k_B T_c$
   (weak-coupling limit). This ratio is approximately universal for conventional superconductors.
 - **Coherence length from BCS.** The BCS coherence length $\xi_0 = \hbar v_F / (\pi \Delta_0)$
-  where $v_F$ is the Fermi velocity. Typical values: $\xi_0 \sim 10$--$1000$ nm for conventional
+  where $v_F$ is the Fermi [velocity](/glossary/). Typical values: $\xi_0 \sim 10$--$1000$ nm for conventional
   superconductors.
 - **Penetration depth from BCS.** $\lambda_0 = \sqrt{m^*/(\mu_0 n_s e^{*2})}$ where $n_s$ is the
   superfluid density (all conduction electrons below $T_c$).
@@ -213,7 +213,7 @@ frequency-voltage relation is used to maintain the volt standard worldwide.
 | SQUID magnetometers | Flux quantisation in a superconducting loop with Josephson junctions | Sensitivity $\sim 10^{-15}$ T |
 | Josephson voltage standard | AC Josephson effect: $\nu = 2eV/h$ | Accuracy $\sim 10^{-10}$ |
 | Particle accelerator dipoles | Type II Nb$_3$Sn for high-field confinement | $B \approx 8$--$16$ T |
-| Quantum computing (transmons) | Josephson junction as non-linear inductor | $E_J/E_C \sim 50$--$100$ |
+| Quantum computing (transmons) | Josephson junction as non-linear [inductor](/glossary/) | $E_J/E_C \sim 50$--$100$ |
 
 </div>
 

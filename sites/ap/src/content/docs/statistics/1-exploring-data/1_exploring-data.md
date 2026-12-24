@@ -243,4 +243,4 @@ Exploring data is about **seeing the story before computing the statistics**. A 
 
 - **[Probability](/statistics/3-probability/probability/):** Probability distributions provide the theoretical foundation for understanding data patterns.
 - **Statistical Inference:** Descriptive statistics from exploring data feed into inferential procedures.
-- **[Regression](/statistics/5-regression/regression/):** Scatterplots and correlation from exploring data are the starting point for regression analysis.
+- **[Regression](/statistics/5-regression/regression/):** Scatterplots and correlation from exploring data are the starting point for regression [analysis](/glossary/).

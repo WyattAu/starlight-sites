@@ -101,7 +101,7 @@ The key distinction between views and containers [N4950 §26.5.2]:
 | Lifetime       | Tied to source      | Independent             |
 | Construction   | $O(1)$              | $O(n)$                  |
 | Destruction    | $O(1)$              | $O(n)$                  |
-| Composition    | Chainable with `\|` | Must materialize        |
+| [Composition](/glossary/)    | Chainable with `\|` | Must materialize        |
 | Element access | Lazy (on iteration) | Eager (on construction) |
 
 </div>
@@ -156,7 +156,7 @@ Materialization, but you gain ownership and stability.
 
 `std::ranges::to` works with any container that satisfies the `ranges::to` constraints [N4950
 §26.5.8]. The target container must be constructible from an iterator-sentinel pair, or it must have
-A suitable `reserve` + `insert` interface.
+A suitable `reserve` + `insert` [interface](/glossary/).
 
 ```cpp
 #include <iostream>
@@ -331,14 +331,14 @@ Understanding the ownership model is critical for correct range usage:
 
 - **Non-owning ranges** (views): `std::string_view`, `std::span`, `std::ranges::ref_view`
   `std::ranges::filter_view`. These hold pointers or references into storage owned by another
-  object. They are lightweight ($O(1)$ copy) but must not outlive the underlying data.
+  [object](/glossary/). They are lightweight ($O(1)$ copy) but must not outlive the underlying data.
 
 - **Owning ranges** (containers): `std::vector`, `std::string`, `std::deque`, `std::list`. These own their
   element storage and manage its lifetime. Copying an owning range copies all elements ($O(n)$).
   Moving an owning range transfers ownership ($O(1)$).
 
 - **Hybrid ranges**: `std::ranges::owning_view` wraps a range by value, taking ownership. This is
-  useful when a function needs to accept either a view or a container and store it for later use.
+  useful when a [function](/glossary/) needs to accept either a view or a container and store it for later use.
 
 ```cpp
 #include <ranges>
@@ -368,7 +368,7 @@ int main() {
 
 ### The Dangling Iterator Problem
 
-When a function returns a range that borrows from a local variable, the returned range dangles. The
+When a function returns a range that borrows from a local [variable](/glossary/), the returned range dangles. The
 Standard library detects this at compile time for many cases using the `std::ranges::dangling`
 Sentinel type [N4950 §26.5.2]:
 
@@ -411,7 +411,7 @@ int main() {
 | View Type              | Borrowed? | Reason                                   |
 | ---------------------- | --------- | ---------------------------------------- |
 | `ref_view<T>`          | Yes       | Holds an lvalue reference explicitly     |
-| `iota_view<W, B>`      | Yes       | Stateless or copyable state              |
+| `iota_view<W, B>`      | Yes       | Stateless or copyable [state](/glossary/)              |
 | `empty_view<T>`        | Yes       | No storage                               |
 | `single_view<T>`       | Yes       | Stores element inline                    |
 | `string_view`          | Yes       | Non-owning by design                     |
@@ -576,7 +576,7 @@ int main() {
 #### Materializing Single-Pass Views
 
 Some views (like `views::istream<T>`) are single-pass: once iterated, the elements are consumed and
-cannot be re-read. If you need to process the elements more than once, you must materialize on first
+cannot be re-read. If you need to [process](/glossary/) the elements more than once, you must materialize on first
 Use:
 
 ```cpp
@@ -670,7 +670,7 @@ Not a `borrowed_range` and `source` is a temporary (prvalue).
 4. After the source is destroyed, the view holds a dangling reference/iterator. Dereferencing it is
    undefined behavior per [N4950 §6.7.7.2].
 
-5. Exception: if the view is a `borrowed_range`. It copies the source data (or the source has no
+5. [Exception](/glossary/): if the view is a `borrowed_range`. It copies the source data (or the source has no
    backing storage), so it does not borrow. Examples: `string_view`, `span`, `iota_view`.
 
 QED. This is why `std::ranges::dangling` exists: the standard library detects this pattern at
@@ -687,7 +687,7 @@ Materialization occurs not only with `std::ranges::to` but also in several other
 2. **`std::ranges::copy` / `std::ranges::move`:** Copies or moves elements from the view to an
    output iterator.
 
-3. **Algorithms that modify:** `std::ranges::sort(view)` requires a random-access range with mutable
+3. **Algorithms that modify:** `std::ranges::sort(view)` requires a random-access range with [mutable](/glossary/)
    elements. If the view is a borrowed reference to a container, the sort modifies the container in
    place (no materialization). If the view is a temporary, it dangles.
 
@@ -758,19 +758,19 @@ The cost of materialization depends on the target container and the view pipelin
 
 <div class="table-wrap">
 
-| Target Container | Allocation Strategy                    | Typical Cost per Element         |
+| Target Container | Allocation [Strategy](/glossary/)                    | Typical Cost per Element         |
 | ---------------- | -------------------------------------- | -------------------------------- |
 | `std::vector`    | Single allocation (with `reserve`)     | 1 copy + 0-1 reallocations       |
 | `std::vector`    | Without `reserve` (amortized growth)   | 1 copy + amortized realloc       |
 | `std::deque`     | Block-by-block allocation              | 1 copy + occasional block alloc  |
 | `std::list`      | Per-node allocation                    | 1 copy + 1 alloc per element     |
-| `std::set`       | Per-node allocation + tree rebalancing | 1 copy + $O(\log n)$ per element |
+| `std::set`       | Per-node allocation + [tree](/glossary/) rebalancing | 1 copy + $O(\log n)$ per element |
 | `std::string`    | Single allocation                      | 1 copy                           |
 
 </div>
 
 For maximum throughput, materialize into `std::vector` (best cache locality, fewest allocations). If
-you need deduplication or sorting, materialize into `std::vector` first, then sort and unique-erase,
+you need deduplication or [sorting](/glossary/), materialize into `std::vector` first, then sort and unique-erase,
 Rather than materializing directly into `std::set`:
 
 ```cpp
@@ -834,7 +834,7 @@ int main() {
 3. Forgetting that $O(n \log n)$ average-case for quicksort becomes $O(n^2)$ worst-case on already
    sorted input.
 
-4. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+4. Misunderstanding the difference between a [stack](/glossary/) (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 ## Summary

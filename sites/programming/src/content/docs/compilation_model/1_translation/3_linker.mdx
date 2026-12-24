@@ -13,8 +13,8 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-The Linker (`ld, lld, link.exe`) is the final architect of the binary. While the compiler works In
-isolation on Translation Units (TUs), generating "relocatable object files," the linker is
+The Linker (`ld, lld, link.exe`) is the final architect of the binary. While the [compiler](/glossary/) works In
+isolation on Translation Units (TUs), generating "relocatable [object](/glossary/) files," the linker is
 Responsible for fusing these fragments into a coherent executable memory map.
 
 It performs three critical atomic operations:
@@ -36,7 +36,7 @@ The linker maintains three sets:
 - **U (Undefined):** References to symbols currently missing a definition.
 - **D (Defined):** Symbols defined in **E**.
 
-As the linker scans inputs (objects and libraries) from **left to right** on the command line:
+As the linker scans inputs (objects and libraries) from **left to right** on the [command](/glossary/) line:
 
 1. If input is an **Object File (`.o`)**: It adds the file to **E**. It adds new definitions to
    **D** and resolves matching entries in **U**. Any new undefined references in the object are
@@ -152,7 +152,7 @@ ld: fatal error: duplicate symbol
 
 Common causes include:
 
-- Accidentally defining a non-inline function in a header file included by multiple TUs.
+- Accidentally defining a non-inline [function](/glossary/) in a header file included by multiple TUs.
 - Forgetting `inline` on a function defined in a header.
 - Violating the ODR by defining a struct differently across TUs (detected at link time only if the
   mangled names differ).
@@ -204,7 +204,7 @@ Library on the command line to be linked in its entirety, bloating the binary.
 ## 2. Relocation
 
 Compilers generate object code assuming a start address of `0x0`. Instructions referring to data or
-other functions use placeholder values. **Relocation** is the process of patching these placeholders
+other functions use placeholder values. **Relocation** is the [process](/glossary/) of patching these placeholders
 with actual addresses once the final memory layout is determined.
 
 ### Relocation Entries
@@ -229,7 +229,7 @@ The compiler generates a `.rela.text` section containing instructions for the li
 
 ### The PLT and GOT (Dynamic Linking)
 
-When code references a symbol in a _Shared Library_ (`.so`), the address is unknown until runtime.
+When code references a symbol in a _Shared Library_ (`.so`), the address is unknown until [runtime](/glossary/).
 The linker cannot patch the code directly. Instead, it generates:
 
 - **Global Offset Table (GOT):** A data section (`.got`) acting as a directory of addresses.
@@ -238,7 +238,7 @@ The linker cannot patch the code directly. Instead, it generates:
 **Mechanism:**
 
 1. Code calls `printf` (in libc).
-2. The call jumps to `printf@plt` (stub).
+2. The call jumps to `printf@plt` ([stub](/glossary/)).
 3. The stub jumps to the address stored in `printf@got`.
 4. Lazy Binding: Initially, the GOT points back to the dynamic linker resolver. On the first call,
    the resolver finds the actual `printf` address, updates the GOT, and executes the function.
@@ -375,7 +375,7 @@ all obscure linker script features.
 
 ### Gold
 
-A faster linker written in C++, part of GNU Binutils. Introduced the plugin interface for LTO (Link
+A faster linker written in C++, part of GNU Binutils. Introduced the plugin [interface](/glossary/) for LTO (Link
 Time Optimization). Largely superseded by LLD.
 
 ### LLD (LLVM)
@@ -419,7 +419,7 @@ clang++ -fuse-ld=mold main.o -lA -lB
 
 ## 6. Linker Scripts
 
-A linker script (`ld` syntax) controls the layout of sections in the final binary. While most
+A linker script (`ld` [syntax](/glossary/)) controls the layout of sections in the final binary. While most
 Developers never write them, understanding them is essential for embedded systems and OS
 Development.
 
@@ -494,7 +494,7 @@ Compare type definitions across TUs. GCC's `-Wodr` and Clang's `-Wodr` flags ena
 
 ## 8. Name Demangling
 
-The linker operates on **Mangled Names** (decorated names that encode namespace, class, and argument
+The linker operates on **Mangled Names** (decorated names that encode [namespace](/glossary/), [class](/glossary/), and [argument](/glossary/)
 Types).
 
 - **Source:** `void foo::bar(int)`
@@ -573,7 +573,7 @@ nm -D libfoo.so | grep "missing_symbol"
 | nm Symbol Type | Meaning             | Typical Source                                  |
 | :------------- | :------------------ | :---------------------------------------------- |
 | `T` / `t`      | Text (code) section | Function definition                             |
-| `D` / `d`      | Data section        | Initialized global variable                     |
+| `D` / `d`      | Data section        | Initialized global [variable](/glossary/)                     |
 | `B` / `b`      | BSS section         | Uninitialized global variable                   |
 | `U`            | Undefined           | External reference (needs resolution)           |
 | `W` / `w`      | Weak symbol         | Tentative definition or `__attribute__((weak))` |
@@ -586,7 +586,7 @@ nm -D libfoo.so | grep "missing_symbol"
 
 - **Link order matters:** Object files before libraries, dependents before dependencies. This is the
   single most common source of linker errors on Linux.
-- **`--whole-archive` without `--no-whole-archive`:** Forgets to close the whole-archive scope,
+- **`--whole-archive` without `--no-whole-archive`:** Forgets to close the whole-archive [scope](/glossary/),
   causing massive binary bloat.
 - **Mismatched `extern "C"`:** Forgetting `extern "C"` when calling C code from C++ causes undefined
   reference to the mangled name.
@@ -663,7 +663,7 @@ Source-level `__attribute__((visibility("hidden")))` annotations.
 This error occurs when a class with virtual methods is declared but the compiler-generated virtual
 Table and typeinfo are not linked in. Common causes:
 
-1. **Virtual method declared but not defined:** If `Foo` has a virtual method declared in the header
+1. **Virtual [method](/glossary/) declared but not defined:** If `Foo` has a virtual method declared in the header
    but the definition is missing from all TUs, the compiler emits a reference to `vtable for Foo`
    but no definition. The linker reports the error.
 2. **First virtual method is defined out-of-line but not linked:** The compiler places the vtable in

@@ -21,20 +21,20 @@ sources:
 </script>
 
 :::note[Historical Context]
-Newton's three laws, published in the *Principia Mathematica* (1687), unified terrestrial and celestial mechanics for the first time. Before Newton, the motion of planets was described by Kepler's empirical laws, and falling objects by Galileo's experiments, but there was no single framework connecting them. Newton's second law ($\mathbf{F} = m\mathbf{a}$) provided that framework. Leibniz developed the calculus independently, providing the mathematical tools Newton needed for the derivations. Euler later reformulated mechanics in terms of energy and the Lagrangian, which became the foundation for modern theoretical physics. The Coriolis and centrifugal terms in non-inertial frames were worked out by Gaspard-Gustave de Coriolis (1835) and are essential for understanding rotating reference frames in engineering and meteorology.
+Newton's three laws, published in the *Principia Mathematica* (1687), unified terrestrial and celestial mechanics for the first time. Before Newton, the motion of planets was described by Kepler's empirical laws, and falling objects by Galileo's experiments, but there was no single framework connecting them. [Newton's second law](/glossary/) ($\mathbf{F} = m\mathbf{a}$) provided that framework. Leibniz developed the calculus independently, providing the mathematical tools Newton needed for the derivations. Euler later reformulated mechanics in terms of energy and the Lagrangian, which became the foundation for modern theoretical physics. The Coriolis and centrifugal terms in non-inertial frames were worked out by Gaspard-Gustave de Coriolis (1835) and are essential for understanding rotating reference frames in engineering and meteorology.
 :::
 
 ### Intuition: Kinematics
 
-Kinematics is the study of motion without asking why it happens. Position, velocity, and acceleration are three successive derivatives of time, but they tell three different stories about the same motion. Position answers "where is the object?" -- it is the raw record of location at each instant. Velocity answers "how is the position changing?" -- it is the rate and direction of that change. Acceleration answers "how is the velocity changing?" -- it captures the tendency of the motion itself to evolve.
+Kinematics is the study of motion without asking why it happens. Position, [velocity](/glossary/), and [acceleration](/glossary/) are three successive derivatives of time, but they tell three different stories about the same motion. Position answers "where is the object?" -- it is the raw record of location at each instant. Velocity answers "how is the position changing?" -- it is the rate and direction of that change. Acceleration answers "how is the velocity changing?" -- it captures the tendency of the motion itself to evolve.
 
-The physical metaphor is a car journey. The odometer reading at each moment is the position. The speedometer reading is the velocity -- how fast the position is changing. The accelerometer reading is the acceleration -- whether you are pressing the brake or the accelerator, and by how much. A car moving at constant velocity has zero acceleration: the story of its motion is complete and unchanging. A car in free fall has constant acceleration g: its velocity story changes at a steady rate, and its position story is a parabola. The key insight is that acceleration is the most fundamental of the three because it is directly caused by forces (Newton's second law), while velocity and position are consequences that follow by integration.
+The physical metaphor is a car journey. The odometer reading at each moment is the position. The speedometer reading is the velocity -- how fast the position is changing. The accelerometer reading is the acceleration -- whether you are pressing the brake or the accelerator, and by how much. A car moving at constant velocity has zero acceleration: the story of its motion is complete and unchanging. A car in [free fall](/glossary/) has constant acceleration g: its velocity story changes at a steady rate, and its position story is a parabola. The key insight is that acceleration is the most fundamental of the three because it is directly caused by forces (Newton's second law), while velocity and position are consequences that follow by integration.
 
 ### Intuition: Newton's Laws
 
-Newton's second law states that the net force on an object equals its mass times its acceleration: F = ma. More precisely, the net force equals the rate of change of momentum: F = dp/dt. Mass measures an object's resistance to acceleration -- a larger mass requires a larger force for the same result.
+Newton's second law states that the net force on an object equals its mass times its acceleration: F = ma. More precisely, the net force equals the rate of change of [momentum](/glossary/): F = dp/dt. Mass measures an object's resistance to acceleration -- a larger mass requires a larger force for the same result.
 
-The first law is the special case of zero net force: the object's state of motion does not change. The third law states that every force has an equal and opposite counterpart: when A pushes B, B pushes A with the same force in the opposite direction. The conservation laws -- of momentum, energy, and angular momentum -- follow from these principles applied to isolated systems. They are the reason we can predict the outcome of a collision without knowing every microscopic detail: the conserved quantities constrain the outcome regardless of complexity.
+The first law is the special case of zero net force: the object's state of motion does not change. The third law states that every force has an equal and opposite counterpart: when A pushes B, B pushes A with the same force in the opposite direction. The conservation laws -- of momentum, energy, and [angular momentum](/glossary/) -- follow from these principles applied to isolated systems. They are the reason we can predict the outcome of a collision without knowing every microscopic detail: the conserved quantities constrain the outcome regardless of complexity.
 
 **Ponder 1 (the two forms of the second law).** The law is stated twice above: $\mathbf{F} = m\mathbf{a}$ and $\mathbf{F} = \dot{\mathbf{p}}$. For constant mass they agree. Attempt to invent a physical situation where they disagree, and decide which form is the true law.
 
@@ -49,7 +49,7 @@ They disagree whenever mass changes: a rocket losing fuel, a raindrop accreting 
 
 ### 1.1 Newton's Laws
 
-1. **First Law (Inertia):** A body remains at rest or in uniform motion unless acted upon by a net
+1. **First Law ([Inertia](/glossary/)):** A body remains at rest or in uniform motion unless acted upon by a net
    force.
 2. **Second Law:** $\mathbf{F} = m\mathbf{a} = \dot{\mathbf{p}}$ where $\mathbf{p} = m\mathbf{v}$.
 3. **Third Law:** For every action, there is an equal and opposite reaction.
@@ -87,7 +87,7 @@ $$
 ### 1.3 Worked Example: Block on an Inclined Plane with Friction
 
 **Problem.** A block of mass $m$ slides down an inclined plane at angle $\alpha$ to the horizontal.
-The coefficient of kinetic friction is $\mu_k$. Find the acceleration.
+The coefficient of kinetic [friction](/glossary/) is $\mu_k$. Find the acceleration.
 
 _Solution._ Choose axes parallel and perpendicular to the incline. The normal force is
 $N = mg\cos\alpha$. The friction force is $f = \mu_k N = \mu_k mg\cos\alpha$ directed up the plane.
@@ -138,7 +138,7 @@ The period is $T = 2\pi/\omega = 2\pi\sqrt{l\cos\theta/g}$. $\blacksquare$
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Add the two equations: $\dot{\mathbf{p}}_1 + \dot{\mathbf{p}}_2 = \mathbf{F}_{12} + \mathbf{F}_{21} = 0$ by the third law ($\mathbf{F}_{21} = -\mathbf{F}_{12}$). The total momentum is constant. The single step is Newton's third law itself: conservation of momentum is the third law restated for a closed system, which is why it survives even when the forces are complicated or unknown.
+Add the two equations: $\dot{\mathbf{p}}_1 + \dot{\mathbf{p}}_2 = \mathbf{F}_{12} + \mathbf{F}_{21} = 0$ by the third law ($\mathbf{F}_{21} = -\mathbf{F}_{12}$). The total momentum is constant. The single step is [Newton's third law](/glossary/) itself: conservation of momentum is the third law restated for a closed system, which is why it survives even when the forces are complicated or unknown.
 
 </div>
 </details>
@@ -175,8 +175,8 @@ $M\ddot{\mathbf{R}} = \sum_i \mathbf{F}_i^{(\mathrm{ext})}$.
 
 ### 1.6 Conservation of Energy
 
-**Theorem 1.2 (Work-Energy Theorem).** The work done by the net force on a particle equals the
-change in its kinetic energy:
+**Theorem 1.2 ([Work](/glossary/)-Energy Theorem).** The work done by the net force on a particle equals the
+change in its [kinetic energy](/glossary/):
 
 $$
 W = \int_{\mathbf{r}_1}^{\mathbf{r}_2} \mathbf{F} \cdot d\mathbf{r} = \frac{1}{2}mv_2^2 - \frac{1}{2}mv_1^2
@@ -207,7 +207,7 @@ $\blacksquare$
 
 ### 1.7 Conservation of Angular Momentum
 
-**Theorem 1.4 (Conservation of Angular Momentum).** If the net external torque on a system vanishes,
+**Theorem 1.4 (Conservation of Angular Momentum).** If the net external [torque](/glossary/) on a system vanishes,
 the total angular momentum is conserved.
 
 _Proof._ The angular momentum of the $i$-th particle about the origin is
@@ -505,7 +505,7 @@ The action-reaction pair in Newton's third law always acts on different objects.
    collision elastic?
 7. (H) State the rocket equation, and what happens to $\Delta v$ as the
    fuel fraction shrinks toward zero?
-8. (H) In an elastic collision between identical masses where one
+8. (H) In an [elastic collision](/glossary/) between identical masses where one
    starts at rest, prove the final velocities are perpendicular.
 
 <details class="wn-spoiler">
@@ -547,7 +547,7 @@ $\mathbf{v}_1 \cdot \mathbf{v}_2 = 0$.
 
 ## Cross-References
 
-- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The first law of thermodynamics extends conservation of energy to include heat transfer, building on mechanical energy conservation.
+- **[The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/)**: The [first law of thermodynamics](/glossary/) extends [conservation of energy](/glossary/) to include [heat](/glossary/) transfer, building on mechanical energy conservation.
 - **[Statistical Mechanics](/2-thermal-physics/statistical-mechanics/)**: Statistical mechanics provides the microscopic foundation for thermodynamic laws by averaging over particle dynamics.
 - **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Electromagnetic forces between charged particles are described by Maxwell's equations, extending Newtonian mechanics to electrodynamics.
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)

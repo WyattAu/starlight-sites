@@ -32,7 +32,7 @@ Basic elements:
 **QED vertex:** $e^- + \gamma \to e^-$ (or $e^+ + \gamma \to e^+$). Coupling:
 $e = \sqrt{4\pi\alpha}$.
 
-**Electron-positron annihilation:** $e^+ + e^- \to \mu^+ + \mu^-$ proceeds via a virtual photon
+**Electron-positron annihilation:** $e^+ + e^- \to \mu^+ + \mu^-$ proceeds via a virtual [photon](/glossary/)
 ($s$-channel).
 
 **Electron-muon scattering:** $e^- + \mu^- \to e^- + \mu^-$ via virtual photon ($t$-channel).

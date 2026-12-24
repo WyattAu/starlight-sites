@@ -15,9 +15,9 @@ description: "Calculus rebuilt on the completed line: sequences by the shrinking
 
 **The Defect.** The line is complete (Stage D), algebra is classified
 (Stage F), and still nothing moves. School calculus said
-"derivative = slope" and "integral = area", taught as rules for
+"[derivative](/glossary/) = slope" and "[integral](/glossary/) = area", taught as rules for
 polynomials, and hid three holes the size of the subject. First:
-"slope at a point" presupposes a limit, and "limit" was never defined,
+"slope at a point" presupposes a [limit](/glossary/), and "limit" was never defined,
 only gestured at with arrows. Second: the school rules silently
 exchange limits with everything in sight, and some exchanges are
 false. Third: the elementary functions, $\exp$, $\sin$, $\cos$, were
@@ -30,7 +30,7 @@ and every school rule becomes a theorem with hypotheses.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">A
 limit is a contract (for every tolerance, eventually within it), a
-derivative is the unique affine map that approximates a function to
+derivative is the unique affine map that approximates a [function](/glossary/) to
 first order at a point, integrals are limits of sums that completeness
 guarantees exist, and the contraction principle iterates a
 self-improving guess into a fixed point, which is how differential
@@ -44,7 +44,7 @@ D2 spent), Stage F (linear maps, norms, determinants for the inverse
 function theorem), and Stage C (the rationals' density for
 approximation arguments). Two uses are flagged forward-honestly: the
 extreme and intermediate value theorems are *stated* here and *proved*
-at H2 (compactness), and the mean value theorem stands on the extreme
+at H2 ([compactness](/glossary/)), and the [mean value theorem](/glossary/) stands on the extreme
 value theorem. Formal witnesses pause for this page: the real number
 system itself is past core Lean's built-ins. No new axioms; no new
 debts.
@@ -52,7 +52,7 @@ debts.
 ## 1. Convergence of Sequences: the Contract
 
 **Ponder 1 (invent the definition).** Before reading the definition:
-"a sequence $a_1, a_2, a_3, \ldots$ converges to $L$" should mean the
+"a [sequence](/glossary/) $a_1, a_2, a_3, \ldots$ converges to $L$" should [mean](/glossary/) the
 terms approach $L$ and stay there. Invent this precisely. Your
 definition must survive this attack: "the terms get close to $L$" is
 satisfied by $0.9, 0.99, 0.999, \ldots$ relative to $1$, but also,
@@ -72,7 +72,7 @@ a contract: the challenger names any tolerance, however small, and
 the definition must answer with a threshold beyond which the sequence
 keeps the promise. If your definition quantified "there exists a
 tolerance" instead of "for every", the attack beats it: one lucky
-accuracy is not convergence.
+accuracy is not [convergence](/glossary/).
 
 </div>
 </details>
@@ -88,7 +88,7 @@ with no limit **diverges**.
 *Proof.* Suppose $a_k \to L$ and $a_k \to M$ with $L \neq M$; set
 $\varepsilon := |L - M|/2 > 0$. The contracts give $N_1, N_2$; past
 both, $|a_k - L| < \varepsilon$ and $|a_k - M| < \varepsilon$, so by
-the triangle inequality $|L - M| \leq |L - a_k| + |a_k - M| <
+the triangle [inequality](/glossary/) $|L - M| \leq |L - a_k| + |a_k - M| <
 2\varepsilon = |L - M|$: contradiction. $\blacksquare$
 
 **Theorem (limit laws).** If $a_k \to a$ and $b_k \to b$, then $a_k + b_k \to a + b$, $a_k b_k \to ab$, and, if $b \neq 0$, $a_k / b_k
@@ -104,7 +104,7 @@ both terms die. Quotients: subtract $a/b$ and divide, with $|b_k|$
 bounded away from $0$ past some index. $\blacksquare$
 
 **Theorem (completeness, spent).** A nondecreasing sequence bounded
-above converges; more generally every Cauchy sequence (one whose
+above converges; more generally every [Cauchy sequence](/glossary/) (one whose
 terms eventually all agree with each other: for every $\varepsilon >
 0$ there is $N$ with $|a_k - a_j| < \varepsilon$ for $k, j \geq N$)
 converges in $\mathbb{R}$.
@@ -156,7 +156,7 @@ every term by 1 while refusing to converge.
 
 **1.** Past an index $N$ chosen after $\varepsilon$, every remaining term
 sits within $\varepsilon$ of $L$: formally $|a_k - L| < \varepsilon$
-for all $k \geq N$. The tempting shortcut is upgrading pointwise convergence to uniformity for free; the error is that the epsilon depends on the point unless a hypothesis forces it, and continuity of the limit is exactly what is at stake. **2.** The contract
+for all $k \geq N$. The tempting shortcut is upgrading pointwise convergence to uniformity for free; the error is that the epsilon depends on the point unless a hypothesis forces it, and [continuity](/glossary/) of the limit is exactly what is at stake. **2.** The contract
 demands a *uniform threshold past which closeness never fails*;
 intermittent closeness satisfies no threshold. **3.** Given
 $\varepsilon$, take $N > 1/\varepsilon$: then $1/k < \varepsilon$
@@ -178,7 +178,7 @@ The tempting error is reading Cauchy's contract as convergence itself: completen
 
 ## 2. Series and the Exchange of Limits
 
-**Definition (series).** The series $\sum_{k=1}^{\infty} c_k$ is the
+**Definition ([series](/glossary/)).** The series $\sum_{k=1}^{\infty} c_k$ is the
 limit, if it exists, of its partial sums $s_n := c_1 + \dots + c_n$.
 The geometric series closes honestly now: $\sum x^k$ converges to
 $1/(1 - x)$ for $|x| < 1$ (Stage B's finite identity plus Section 1's
@@ -319,7 +319,7 @@ continuity.
    compute the limit along $y = 2x$ and compare with the diagonal.
 4. (M) Where does $g$'s coordinatewise continuity hold, and what does
    the example prove?
-5. (M) Explain how the multivariable limit laws extend the single-variable ones (sums, products, compositions
+5. (M) Explain how the multivariable limit laws extend the single-[variable](/glossary/) ones (sums, products, compositions
    with continuous functions).
 6. (M) Prove $f(x, y) = xy$ is continuous at the origin by the
    contract.
@@ -347,7 +347,7 @@ $\|x - p\| < \delta$ implies $\|f(x) - f(p)\| < \varepsilon$.
 **2.** Continuous at $p$ iff $x_k \to p$ implies $f(x_k) \to
 f(p)$. **3.** $g(t, 2t) = 2t^2/(5t^2) = 2/5$: a third value, after
 $0$ and $1/2$; the full limit cannot exist. **4.** Everywhere on
-its domain except the origin (fixed $x \neq 0$ gives a continuous
+its [domain](/glossary/) except the origin (fixed $x \neq 0$ gives a continuous
 rational function; the axes give $0$); it proves that separate
 coordinate continuity does not give joint continuity. **5.** Sums
 and products by the limit laws per coordinate; composition: if $f$
@@ -385,14 +385,14 @@ error); it is small *relative to the step size*: first-order
 accurate. "Best" means exactly this: any other linear candidate
 differs from $L$ by an error that is only first-order, so $L$ is
 unique once the first-order accuracy is demanded (Problem 1). The
-matrix of $L$ is the **Jacobian** of $f$ at $p$, written $Df(p)$.
+[matrix](/glossary/) of $L$ is the **Jacobian** of $f$ at $p$, written $Df(p)$.
 
 </div>
 </details>
 
 **Definition (differentiable).** $f$ is **differentiable at $p$**
 when such an $L$ exists; its matrix is $Df(p)$, whose $(i, j)$
-entry is the partial derivative $\partial f_i / \partial x_j (p)$
+entry is the [partial derivative](/glossary/) $\partial f_i / \partial x_j (p)$
 when the coordinates are standard (take $h$ along the $j$-th
 coordinate axis: the definition collapses to the one-variable
 derivative of $f_i$ in that direction).
@@ -449,7 +449,7 @@ sample axis directions only; differentiability demands first-order
 accuracy in *every* direction, and $g$'s diagonal behaviour refutes
 it. **5.** Continuity: $f(p + h) - f(p) = Lh + r(h) \to 0$ since
 $\|Lh\| \leq \|L\| \|h\|$ and $r$ is $o(\|h\|)$.
-**6.** $\partial f / \partial x = (2xy, 0)$, which is $(0, 0)$ at the origin; $\partial f / \partial y = (x^2, 3y^2)$, also $(0, 0)$: the Jacobian is the zero matrix. **7.** Both coordinate slices of $g$ vanish on the axes, so both partials are $0$ and differentiability would force the zero Jacobian, demanding $g(h)/\|h\| \to 0$; the diagonal divergence refutes it. **8.** Differentiable at $p$ implies continuous at $p$ (the linear and error terms both vanish); continuity implies nothing about whether partial derivatives exist.
+**6.** $\partial f / \partial x = (2xy, 0)$, which is $(0, 0)$ at the origin; $\partial f / \partial y = (x^2, 3y^2)$, also $(0, 0)$: the Jacobian is the zero matrix. **7.** Both coordinate slices of $g$ vanish on the axes, so both partials are $0$ and differentiability would force the zero Jacobian, demanding $g(h)/\|h\| \to 0$; the diagonal [divergence](/glossary/) refutes it. **8.** Differentiable at $p$ implies continuous at $p$ (the linear and error terms both vanish); continuity implies nothing about whether partial derivatives exist.
 
 The trap is treating the existence of partial derivatives as differentiability: partials probe the coordinate axes only, and the monster function is the standing counterexample.
 
@@ -460,7 +460,7 @@ The trap is treating the existence of partial derivatives as differentiability: 
 
 ## 5. The Chain Rule, Partials, and Clairaut
 
-**Theorem (chain rule).** If $f$ is differentiable at $p$ and $g$
+**Theorem ([chain rule](/glossary/)).** If $f$ is differentiable at $p$ and $g$
 is differentiable at $f(p)$, then $g \circ f$ is differentiable at
 $p$ with $D(g \circ f)(p) = Dg(f(p)) \circ Df(p)$: the Jacobians
 compose as linear maps.
@@ -494,7 +494,7 @@ makes small. The full write-up is Problem 4. $\blacksquare$
 theorem**: a function continuous on $[a, b]$ and differentiable on
 $(a, b)$ has some $c$ with $f(b) - f(a) = f'(c)(b - a)$. (Statement
 here; its proof via Rolle's theorem, which turns the conclusion into
-the extreme value theorem's work, is H2, where compactness is
+the [extreme value theorem](/glossary/)'s work, is H2, where compactness is
 built. Forward-honesty marker: this theorem is consumed below, not
 proved here.) And **Clairaut's theorem**: if both second partials
 of $f$ exist and are continuous near $p$, then
@@ -787,7 +787,7 @@ $D(f^{-1})(f(p)) = (Df(p))^{-1}$; the hypothesis needed is that
 $Df_p$ is invertible.
 **6.** $\det Df = 2x$: it is $2$ at $(1, 0)$, where the map is locally invertible, and $0$ at $(0, 0)$, the fold where two inputs share one output. **7.** $D(f^{-1})(q) = (Df(f^{-1}(q)))^{-1}$; in one variable, the inverse's derivative is the reciprocal of the derivative at the preimage. **8.** The contraction mapping principle (Section 9) for the local inverse's existence, and the chain rule for its Jacobian.
 
-The trap is reading local invertibility off $\det Df(p) \neq 0$ alone without the continuity hypothesis: the proof needs the determinant to stay nonzero nearby, which is exactly what $C^1$ provides.
+The trap is reading local invertibility off $\det Df(p) \neq 0$ alone without the continuity hypothesis: the proof needs the [determinant](/glossary/) to stay nonzero nearby, which is exactly what $C^1$ provides.
 
 </div>
 </details>
@@ -818,11 +818,11 @@ degree (Cauchy's product theorem, whose uniform-convergence proof
 is Problem 3): the coefficient of $x^n$ in the product is
 $\sum_{j=0}^{n} \frac{a^j}{j!} \frac{b^{n-j}}{(n-j)!} =
 \frac{1}{n!} \sum_j \binom{n}{j} a^j b^{n-j} = \frac{(a + b)^n}{n!}$
-by Stage B's binomial law. The series thus multiply exactly as the
+by Stage B's [binomial](/glossary/) law. The series thus multiply exactly as the
 school rule says. $\blacksquare$
 
 **Theorem (differential characterisation).** $\exp' = \exp$,
-$\cos' = -\sin$, $\sin' = \cos$ (term-by-term differentiation of
+$\cos' = -\sin$, $\sin' = \cos$ (term-by-term [differentiation](/glossary/) of
 power series, justified by uniform convergence of the derived series
 on bounded intervals); $\sin^2 + \cos^2 = 1$ (differentiate the left
 side: it is constant, and its value at $0$ is $1$).
@@ -915,7 +915,7 @@ common value is $\int_a^b f$.
 </div>
 </details>
 
-**Theorem (the fundamental theorem of calculus).** Let $f$ be
+**Theorem (the [fundamental theorem of calculus](/glossary/)).** Let $f$ be
 continuous on $[a, b]$. Define $F(x) := \int_a^x f$. Then $F$ is
 differentiable with $F' = f$. Conversely, if $G$ is any
 differentiable function on $[a, b]$ with $G' = f$ (continuous),
@@ -931,7 +931,7 @@ claim. $\blacksquare$
 
 *In words:* area accumulation and differentiation undo each other:
 the first part says the running area has instantaneous rate equal to
-the height; the second says any antiderivative differs from the
+the height; the second says any [antiderivative](/glossary/) differs from the
 running area by a constant, which is the school evaluation rule with
 its licence finally printed.
 
@@ -958,7 +958,7 @@ its licence finally printed.
 
 Slot 3: on each subinterval the inf and sup of $x^2$ differ by at most the mesh times the derivative bound -- sum the telescoping differences.
 
-Slot 4: the MVT turns a difference of values into a derivative times an interval length -- that is what collapses the Riemann sum.
+Slot 4: the MVT turns a difference of values into a derivative times an interval length -- that is what collapses the [Riemann sum](/glossary/).
 
 </div>
 </details>
@@ -1054,7 +1054,7 @@ the box into itself makes $\Phi$ a contraction. Section 9's
 principle delivers one fixed point: one solution, locally, and
 uniquely. $\blacksquare$
 
-*In words:* a differential equation restated as an integral equation
+*In words:* a [differential equation](/glossary/) restated as an integral equation
 is a self-improving-guess machine: each application of $\Phi$ is a
 better approximation, the contraction factor guarantees the guesses
 converge geometrically, and completeness of the function space
@@ -1156,7 +1156,7 @@ Slot 3: the implicit function theorem parametrises the constraint
 surface near a regular point -- the chain rule then gives the
 restricted derivative, which must vanish at an extremum.
 
-Slot 5: the proof uses the rank theorem to flatten the constraint
+Slot 5: the proof uses the [rank](/glossary/) theorem to flatten the constraint
 surface to a hyperplane, where the unconstrained optimality condition
 applies -- the multiplier is the rate of change along the normal
 direction.
@@ -1242,7 +1242,7 @@ The trap is applying Lagrange multipliers without checking that the constraint q
 ## 11. Taylor's Theorem in Several Variables
 
 Taylor's theorem approximates a $C^{k+1}$ function near a point by a
-polynomial of degree $k$, with an explicit remainder. In several
+[polynomial](/glossary/) of degree $k$, with an explicit remainder. In several
 variables, the polynomial involves the Hessian matrix of second
 partials and the multi-index notation for higher-order terms.
 
@@ -1266,7 +1266,7 @@ where $H_f$ is the Hessian matrix of second partials.
 4. (M) Show that the Hessian is symmetric when $f \in C^2$.
 5. (M) Prove Taylor's theorem in several variables using the
    one-dimensional theorem on $f(\mathbf{a} + t\mathbf{h})$.
-6. (M) Use Taylor expansion to classify the critical point of
+6. (M) Use Taylor expansion to classify the [critical point](/glossary/) of
    $f(x, y) = x^2 + xy + y^2$.
 7. (H) Explain why the Hessian's eigenvalues determine the critical
    point's type.
@@ -1324,8 +1324,8 @@ origin is a strict minimum.
 
 **7.** Sylvester's criterion: the Hessian is positive definite iff all
 leading principal minors are positive. If all eigenvalues are
-positive, the quadratic form is positive definite -- local minimum.
-If all negative -- local maximum. If mixed -- saddle.
+positive, the quadratic form is positive definite -- [local minimum](/glossary/).
+If all negative -- [local maximum](/glossary/). If mixed -- saddle.
 
 **8.** $e^{-(x^2+y^2)} \pprox 1 - (x^2 + y^2)$ to second order: the
 expansion of $e^{-u}$ is $1 - u + \rac{u^2}{2} - \cdots$ with $u =
@@ -1634,7 +1634,7 @@ value is $0$: the unique critical value. Its fibre is
 $y = \pm x$ -- four arms crossing where the gradient died, a
 graph over no axis there.
 
-**4.** A tangent vector $\mathbf{v}$ moves within the level set, so
+**4.** A tangent [vector](/glossary/) $\mathbf{v}$ moves within the level set, so
 to first order $Df \mathbf{v} = 0$, and
 $Df \mathbf{v} = \nabla f \cdot \mathbf{v}$: zero dot product with
 every tangent is perpendicularity -- the gradient points across
@@ -1949,7 +1949,7 @@ polynomial and a remainder estimate. Delete the second half and the first
 becomes decoration. First, the order bookkeeping is tight: $g(t) =
 t^{k+1}$ at the origin has degree-$k$ Taylor polynomial $0$, matching $g$
 to order $k$ with error $t^{k+1}$, and no polynomial of degree $k$ gets
-below order $k + 1$ -- the exponent is not slack. Second, and sharper:
+below order $k + 1$ -- the [exponent](/glossary/) is not slack. Second, and sharper:
 the flat function $g(t) = e^{-1/t^2}$ for $t \neq 0$, extended by
 $g(0) = 0$, is $C^\infty$ with every derivative at the origin equal to
 $0$, so its Taylor polynomial of every degree is identically zero -- it
@@ -1990,7 +1990,7 @@ two variables the bookkeeping compresses to one number,
 $D = \det H = f_{xx} f_{yy} - f_{xy}^2$, read with the trace
 $f_{xx} + f_{yy}$: the eigenvalues share a sign exactly when $D > 0$,
 with $f_{xx}$ reporting that sign; they oppose exactly when $D < 0$; and
-$D = 0$ means a zero eigenvalue, the silent case. So $D > 0$ with
+$D = 0$ means a zero [eigenvalue](/glossary/), the silent case. So $D > 0$ with
 $f_{xx} < 0$ is a maximum, $D > 0$ with $f_{xx} > 0$ a minimum,
 $D < 0$ a saddle, $D = 0$ nothing. The degenerate case is not a
 formality: $x^2 + y^4$, $x^2 - y^4$, and $x^2 + y^3$ all carry Hessian
@@ -2031,7 +2031,7 @@ the price list.
 3. (M) Show that an indefinite Hessian at a critical point produces
    values of $f(p + h) - f(p)$ of both signs in every neighbourhood.
 4. (M) Classify the origin for $f(x, y) = x^2 - y^2 + xy$ via the
-   discriminant $D$.
+   [discriminant](/glossary/) $D$.
 5. (E) Read off the verdict when $D > 0$ and $f_{xx} < 0$, and say what
    $D = 0$ licenses.
 6. (M) Exhibit three functions sharing the Hessian
@@ -2112,7 +2112,7 @@ transfer ignores them -- misclassifying constrained extrema.
 ## Stage Gate
 
 :::caution[Pass mark: four of five]
-Before Level 2 (Topology), answer these five without notes. A failed
+Before Level 2 ([Topology](/glossary/)), answer these five without notes. A failed
 gate names the section to reread (1: Section 1; 2: Sections 2 and 7;
 3: Sections 3 and 4; 4: Sections 5 and 6; 5: Sections 8 and 9).
 1. State the convergence contract with both quantifiers, and prove

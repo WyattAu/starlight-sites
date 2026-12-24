@@ -122,7 +122,7 @@ P_{rx} = P_{tx} + G_{tx} - \mathrm{FSPL} + G_{rx} = 20 + 6 - 80.05 + 0 = -54.05\
 $$
 
 This is a strong signal. Most Wi-Fi clients can operate down to approximately -75 dBm for basic
-Connectivity and -65 dBm for good throughput.
+Connectivity and -65 dBm for good [throughput](/glossary/).
 
 </details>
 
@@ -145,16 +145,16 @@ Because the decibel is logarithmic, attenuation along a path simply adds: a 40 k
 | Fibre, 1550 nm          | $\approx$ 0.2 dB/km              | Unrepeatered spans of 80--100+ km      |
 | Fibre, 1310 nm          | $\approx$ 0.35 dB/km             | Metropolitan links without amplifiers  |
 | RG-6 coax near 1 GHz    | order of 15 dB per 100 m         | Amplifier cascades every few hundred m |
-| Cat5e UTP at 100 MHz    | $\approx$ 22 dB per 100 m        | The 100 m Ethernet channel limit       |
+| Cat5e UTP at 100 MHz    | $\approx$ 22 dB per 100 m        | The 100 m [Ethernet](/glossary/) channel limit       |
 | Free space, 2.4 GHz     | FSPL $\approx$ 80 dB at 100 m    | Wi-Fi range of tens of metres indoors  |
 
 </div>
 
 **Copper (twisted pair and coax).** Conductor losses rise roughly with the square root of
-frequency as the skin effect crowds current toward the wire surface, so a cable that is nearly
+frequency as the skin effect crowds current toward the wire surface, so a [cable](/glossary/) that is nearly
 transparent at voice frequencies becomes a serious attenuator at 100 MHz. Cat5e is specified to
 lose about 22 dB over a 100 m channel at 100 MHz -- the familiar "100 metre" Ethernet rule is a
-link-budget decision, not an arbitrary convention. Coaxial cable keeps the signal inside a shield
+link-budget decision, not an arbitrary convention. [Coaxial cable](/glossary/) keeps the signal inside a shield
 and handles higher frequencies than twisted pair, but still needs periodic amplification in cable
 distribution plants.
 
@@ -162,7 +162,7 @@ distribution plants.
 0.35 dB/km at the 1310 nm window and about 0.2 dB/km at 1550 nm, limited by Rayleigh scattering
 and infrared absorption tails in the silica. A 100 km span at 0.2 dB/km loses 20 dB, leaving
 1% of launch power -- modest losses that let long-haul systems place optical amplifiers (EDFAs)
-every 80 km or so, compared with the dense repeater cascades copper demands.
+every 80 km or so, compared with the dense [repeater](/glossary/) cascades copper demands.
 
 **Free space.** Vacuum absorbs nothing, yet a radio link still weakens with distance because a
 fixed radiated power spreads over an ever-larger sphere: the inverse-square law. This geometric
@@ -207,8 +207,8 @@ devices:
   logic levels; a hub is simply a multiport repeater. Regeneration cleans the waveform but passes
   corrupt frames along -- no intelligence is applied.
 - Both extend collision domains rather than segmenting them, and neither reads addresses. Only a
-  Layer 2 device -- a bridge or switch -- terminates the physical segment, filters frames, and
-  starts a fresh electrical span. A Wi-Fi access point bridging radio to Ethernet is exactly such
+  Layer 2 device -- a [bridge](/glossary/) or [switch](/glossary/) -- terminates the physical segment, filters frames, and
+  starts a fresh electrical span. A Wi-Fi [access point](/glossary/) bridging radio to Ethernet is exactly such
   a Layer 2 device; mesh nodes that relay frames hop by hop add attenuation and delay on every
   wireless leg.
 
@@ -294,7 +294,7 @@ magnitude -- is the whole story.
 distance the FSPL term $20\log_{10}(f)$ grows with frequency, so moving 2.4 GHz to 5 GHz
 at 100 m costs an extra $20\log_{10}(5/2.4) \approx 6.4$ dB. Reusing the budget verbatim
 erases that margin -- roughly a factor of four in received power -- which is exactly why
-5 GHz radios trade range for bandwidth.
+5 GHz radios trade range for [bandwidth](/glossary/).
 
 The block-specific trap is treating free-space path loss as medium absorption: the flawed step of reasoning "vacuum absorbs nothing, so frequency is free" instead of accounting for geometric spreading errs by several dB whenever the band changes.
 
@@ -371,7 +371,7 @@ is significantly lower due to:
 - 802.11 overhead: interframe spacing, ACKs, headers
 - Half-duplex nature: only one station transmits at a time
 - MAC-layer contention: CSMA/CA backoff
-- Protocol overhead: TCP/IP headers, application framing
+- [Protocol](/glossary/) overhead: TCP/IP headers, application framing
 
 A rough rule of thumb: actual throughput is approximately 50-70% of the PHY rate for TCP traffic.
 
@@ -408,7 +408,7 @@ Shared, reducing per-client throughput proportionally.
 ### Infrastructure Mode vs Ad-Hoc Mode
 
 **Infrastructure mode:** Clients communicate through an AP. This is the standard mode for virtually
-All enterprise and home Wi-Fi deployments. The AP manages the BSS, handles authentication, and
+All enterprise and home Wi-Fi deployments. The AP manages the BSS, handles [authentication](/glossary/), and
 Bridges traffic between wireless clients and the wired network.
 
 **Ad-hoc mode (IBSS -- Independent BSS):** Clients communicate directly with each other without an
@@ -499,7 +499,7 @@ Control frames assist in the delivery of data frames. They do not carry upper-la
 
 </div>
 
-RTS/CTS is used to mitigate the hidden node problem. Before transmitting a data frame, the sender
+RTS/CTS is used to mitigate the hidden [node](/glossary/) problem. Before transmitting a data frame, the sender
 Broadcasts an RTS. The receiver responds with a CTS. All stations hearing the CTS defer transmission
 for the duration specified in the CTS, even if they did not hear the RTS.
 
@@ -531,7 +531,7 @@ Access categories: Voice, Video, Best Effort, and Background.
 WEP was the original 802.11 security standard. It is catastrophically broken and must never be used.
 
 - **Key length:** 40-bit or 104-bit (the "64-bit" and "128-bit" labels include the 24-bit IV)
-- **Encryption:** RC4 stream cipher
+- **[Encryption](/glossary/):** RC4 stream cipher
 - **Integrity:** CRC-32 (not a cryptographic MAC)
 
 Flaws:
@@ -549,7 +549,7 @@ Minute.
 
 WPA was an interim solution designed to address WEP's weaknesses before 802.11i was finalized.
 
-- **Encryption:** TKIP (Temporal Key Integrity Protocol) -- still uses RC4, but adds a per-packet
+- **Encryption:** TKIP (Temporal Key Integrity Protocol) -- still uses RC4, but adds a per-[packet](/glossary/)
   key mixing function, a 48-bit IV, and a cryptographic MIC (Michael).
 - **Authentication:** WPA-Personal (PSK) or WPA-Enterprise (802.1X/RADIUS)
 - **Key derivation:** PBKDF2 with 4096 iterations, HMAC-SHA1
@@ -570,7 +570,7 @@ WPA2 is the current minimum standard for Wi-Fi security.
   $$
   \mathrm{PMK} = \mathrm{PBKDF2}-HMAC-SHA1(\mathrm{passphrase, \mathrm{SSID, 4096, 256\mathrm{ bits)}}}
   $$
-- **WPA2-Enterprise (802.1X):** Uses a RADIUS server for per-user authentication. Supports EAP
+- **WPA2-Enterprise (802.1X):** Uses a RADIUS [server](/glossary/) for per-user authentication. Supports EAP
   methods like EAP-TLS (certificate-based), PEAP-MSCHAPv2, and EAP-TTLS.
 
 **4-way handshake:** WPA2 uses a 4-message handshake between the AP (authenticator) and the client
@@ -589,7 +589,7 @@ WPA3 addresses several weaknesses in WPA2:
 
 | Feature                   | WPA2                           | WPA3                                    |
 | ------------------------- | ------------------------------ | --------------------------------------- |
-| Offline dictionary attack | Possible on captured handshake | Prevented by SAE                        |
+| Offline [dictionary attack](/glossary/) | Possible on captured handshake | Prevented by SAE                        |
 | Forward secrecy           | No                             | Yes (PFS in WPA3-Enterprise)            |
 | Open network encryption   | None                           | OWE (Opportunistic Wireless Encryption) |
 | Key length                | 128-bit default                | 192-bit in WPA3-Enterprise              |

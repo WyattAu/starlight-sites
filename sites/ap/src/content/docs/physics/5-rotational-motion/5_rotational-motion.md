@@ -255,7 +255,7 @@ $$
 
 A hollow cylinder has $I = MR^2$ So its kinetic energy is split as
 $K = \frac{1}{2}Mv^2 +
-\frac{1}{2}(MR^2)(v/R)^2 = Mv^2$. Half the energy goes to translation and half
+\frac{1}{2}(MR^2)(v/R)^2 = Mv^2$. Half the energy goes to [translation](/glossary/) and half
 to rotation. A solid cylinder has $I = \frac{1}{2}MR^2$ So
 $K = \frac{1}{2}Mv^2 + \frac{1}{4}Mv^2 =
 \frac{3}{4}Mv^2$. More energy goes to translation, so the
@@ -266,7 +266,7 @@ solid cylinder moves faster.
 A solid sphere of mass $M$ and radius $R$ rolls without slipping from rest down an incline of height
 $h$ and angle $\theta$. Find its speed at the bottom.
 
-Using conservation of energy (starting from rest, ending at the bottom):
+Using [conservation of energy](/glossary/) (starting from rest, ending at the bottom):
 
 $$
 Mgh = \frac{1}{2}Mv^2 + \frac{1}{2}\!\left(\frac{2}{5}MR^2\right)\!\left(\frac{v}{R}\right)^2
@@ -352,7 +352,7 @@ The direction is determined by the right-hand rule.
 
 ## Static Equilibrium
 
-An object is in static equilibrium when:
+An object is in static [equilibrium](/glossary/) when:
 
 1. $\sum \vec{F} = 0$ (translational equilibrium)
 2. $\sum \vec{\tau} = 0$ (rotational equilibrium)
@@ -644,7 +644,7 @@ Since $f = 34.3 \mathrm{ N \lt 58.8 \mathrm{ N}} = f_{\max}$ The ladder does not
 | $p = mv$              | $L = I\omega$              | $L = r \times p$                                             |
 | $K = \frac{1}{2}mv^2$ | $K = \frac{1}{2}I\omega^2$ | $K_{\mathrm{total}} = \frac{1}{2}mv^2 + \frac{1}{2}I\omega^2$ |
 | $F = ma$              | $\tau = I\alpha$           | Newton's second law for rotation                             |
-| $W = Fd$              | $W = \tau\theta$           | Work-energy theorem for rotation                             |
+| $W = Fd$              | $W = \tau\theta$           | [Work-energy theorem](/glossary/) for rotation                             |
 
 </div>
 
@@ -1001,7 +1001,7 @@ Conservation: $L_f = L_i$$I_f\omega_f = 2.4$$\omega_f = 2.4/0.33 = 7.27 \mathrm{
 
 ## Cross-References
 
-- [Newton's Laws](/physics/2-newtons-laws/newtons-laws/) -- Rotational dynamics extends Newton's second law to torque and angular acceleration.
+- [Newton's Laws](/physics/2-newtons-laws/newtons-laws/) -- Rotational [dynamics](/glossary/) extends Newton's second law to torque and angular acceleration.
 - [Work, Energy, and Power](/physics/3-work-energy-power/work-energy-power/) -- Rotational kinetic energy and rotational work parallel the translational concepts.
 - [Momentum and Impulse](/physics/4-momentum-and-impulse/momentum-and-impulse/) -- Angular momentum conservation connects rotational motion to the conservation principles.
 - **[AP Calculus, Integrals](/maths/3-integrals/integrals/):** Moment of inertia and rotational work are computed via integrals over continuous mass distributions, applying integration to rotational systems.

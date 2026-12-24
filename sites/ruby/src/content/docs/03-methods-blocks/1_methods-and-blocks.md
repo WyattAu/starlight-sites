@@ -292,7 +292,7 @@ end
 
 ## Blocks
 
-Blocks are anonymous chunks of code that can be passed to methods. They are one of Ruby's most
+Blocks are anonymous chunks of code that can be passed to methods. They are one of [Ruby](/glossary/)'s most
 powerful features.
 
 ### Block Syntax
@@ -322,7 +322,7 @@ end
 
 ### yield
 
-The `yield` keyword calls the block passed to the method:
+The `yield` keyword calls the [block](/glossary/) passed to the [method](/glossary/):
 
 ```ruby
 # Method that yields to a block
@@ -472,7 +472,7 @@ c.call  # => 3
 
 ## Lambdas
 
-Lambdas are a special type of Proc with strict argument checking and return semantics:
+Lambdas are a special type of [Proc](/glossary/) with strict argument checking and return semantics:
 
 ```ruby
 # Creating a lambda
@@ -512,7 +512,7 @@ return_from_lambda  # => prints "This line DOES execute", returns nil from the m
 
 <div class="table-wrap">
 
-| Feature     | Proc                          | Lambda                        |
+| Feature     | Proc                          | [Lambda](/glossary/)                        |
 | ----------- | ----------------------------- | ----------------------------- |
 | Creation    | `Proc.new {}` or `proc {}`    | `-> {}` or `lambda {}`        |
 | Arity check | Lenient (fills with nil)      | Strict (raises ArgumentError) |
@@ -674,7 +674,7 @@ u.email   # => "a@b.com"
 
 ## method_missing
 
-When Ruby cannot find a method on an object, it calls `method_missing` before raising
+When Ruby cannot find a method on an [object](/glossary/), it calls `method_missing` before raising
 `NoMethodError`:
 
 ```ruby
@@ -991,7 +991,7 @@ result = retry_on(TimeoutError, SocketError, max_attempts: 3, delay: 1, &log_ret
 end
 ```
 
-**Explanation:** `*exceptions` splats multiple exception classes into an array. `&on_retry` captures an optional proc. The lambda `log_retry` receives the error and attempt count, enabling custom logging. The delay doubles each attempt (exponential backoff).
+**Explanation:** `*exceptions` splats multiple exception classes into an array. `&on_retry` captures an optional proc. The lambda `log_retry` receives the error and attempt count, enabling custom logging. The delay doubles [each](/glossary/) attempt (exponential backoff).
 
 ---
 
@@ -1050,13 +1050,13 @@ emitter.emit(:user_created, { name: "Alice", email: "alice@example.com" })
 ## Cross-References
 
 - [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How methods define the interface of Ruby objects and classes
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How define_method and method_missing dynamically create methods
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [define_method](/glossary/) and [method_missing](/glossary/) dynamically create methods
 - [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How closures capture variables from their enclosing scope
 
 ## Common Mistakes
 
 **Confusing blocks, procs, and lambdas.** Blocks are not objects and cannot be stored in variables. Procs are anonymous functions that are lenient about argument count. Lambdas are anonymous functions that enforce strict argument checking. Students often treat them as interchangeable, but they behave differently with `return` and argument validation.
 
-**Forgetting that blocks do not create a new scope for variables.** Variables defined inside a block are accessible in the enclosing scope (unlike methods which create a new scope). This can cause unexpected variable leakage. Use `define` inside a method to create a truly local variable.
+**Forgetting that blocks do not create a new scope for variables.** Variables defined inside a block are accessible in the enclosing scope (unlike methods which create a new scope). This can cause unexpected variable leakage. Use `define` inside a method to create a truly [local variable](/glossary/).
 
 **Not understanding when to use `yield` vs `&block`.** `yield` calls the block passed to the method. `&block` converts the block to a Proc object for storage or passing. Students often use `yield` when they need to pass the block to another method, or use `&block` when they just want to call it directly.

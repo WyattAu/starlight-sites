@@ -29,7 +29,7 @@ $|g^k| = n / \gcd(n, k)$.
 <summary>Solution</summary>
 
 _Solution._ Let $d = \gcd(n, k)$ and write $n = dn"$, $k = dk'$ with $\gcd(n', k') = 1$. We show
-$(g^k)^{n'} = e$ and that $n'$ is the smallest such positive exponent.
+$(g^k)^{n'} = e$ and that $n'$ is the smallest such positive [exponent](/glossary/).
 
 $(g^k)^{n'} = g^{kn'} = g^{dk'n'} = g^{n'k}$. Since $n = dn'$ We have
 $g^{kn'} = g^{dk'n'} = (g^{dn'})^{k'} = e^{k'} = e$. So $|g^k|$ divides $n' = n/d$.
@@ -288,8 +288,8 @@ _If you get this wrong, revise: Section 7.3, 7.7; Theorem 7.3._
 <details>
 <summary>Solution</summary>
 
-_Solution._ By Theorem 9.3, $(p)$ is prime in $\mathbb{Z}$ iff $\mathbb{Z}/(p)$ is an integral
-domain. $\mathbb{Z}/(2) \cong \mathbb{Z}/2\mathbb{Z}$ is a field, hence an integral domain, so $(2)$
+_Solution._ By Theorem 9.3, $(p)$ is prime in $\mathbb{Z}$ iff $\mathbb{Z}/(p)$ is an [integral](/glossary/)
+[domain](/glossary/). $\mathbb{Z}/(2) \cong \mathbb{Z}/2\mathbb{Z}$ is a field, hence an integral domain, so $(2)$
 is prime.
 
 $\mathbb{Z}/(4)$: we have $[2][2] = [4] = [0]$ but $[2] \neq [0]$. So $\mathbb{Z}/(4)$ has zero
@@ -347,7 +347,7 @@ _Solution._ **UFD:** By Gauss's lemma, since $\mathbb{Z}$ is a UFD, $\mathbb{Z}[
 
 **Not a PID:** The ideal $I = (2, x) = \{2f + xg : f, g \in \mathbb{Z}[x]\}$ is not principal.
 Suppose $I = (h)$ for some $h \in \mathbb{Z}[x]$. Then $h$ divides both $2$ and $x$. Since $h$
-divides $2 \in \mathbb{Z}$, $h$ is a constant polynomial, say $h = c \in \mathbb{Z}$. Then
+divides $2 \in \mathbb{Z}$, $h$ is a constant [polynomial](/glossary/), say $h = c \in \mathbb{Z}$. Then
 $(c) = (2, x)$ So $c$ divides $2$ and $c$ divides $x$ Hence $c = \pm 1$. But
 $(1) = \mathbb{Z}[x] \neq (2, x)$ since $1 \notin (2, x)$ (every element of $(2, x)$ has even
 constant term). Contradiction. Therefore $(2, x)$ is not principal, and $\mathbb{Z}[x]$ is not a
@@ -492,7 +492,7 @@ By the ring isomorphism theorem, $\mathbb{Z}[x]/(x^2 + 1) \cong \mathbb{Z}[i]$. 
 _If you get this wrong, revise: Section 9.2, Theorem 9.2; Section 8.6._
 
 **Problem 24.** Let $F$ be a field and let $f \in F[x]$ be irreducible of degree $n$. Show that the
-Quotient ring $F[x]/(f)$ is an $n$-dimensional vector space over $F$ with basis
+Quotient ring $F[x]/(f)$ is an $n$-dimensional [vector space](/glossary/) over $F$ with [basis](/glossary/)
 $\{1, \bar{x}, \bar{x}^2, \ldots, \bar{x}^{n-1}\}$.
 
 <details>

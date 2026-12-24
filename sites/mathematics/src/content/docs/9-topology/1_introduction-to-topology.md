@@ -18,14 +18,14 @@ description: "is the branch of mathematics that studies properties of spaces tha
 
 ### 1.1 What is Topology?
 
-**Topology** is the branch of mathematics that studies properties of spaces that are preserved under
+**[Topology](/glossary/)** is the branch of mathematics that studies properties of spaces that are preserved under
 continuous deformations. Two objects are considered topologically equivalent if one can be
 continuously deformed into the other without tearing or gluing.
 
 The classic informal example: a coffee mug is topologically equivalent to a donut (torus). Both have
 exactly one hole, and one can be smoothly deformed into the other.
 
-Formally, topology generalises the notions of **closeness**, **continuity**, and **convergence**
+Formally, topology generalises the notions of **closeness**, **[continuity](/glossary/)**, and **[convergence](/glossary/)**
 from analysis and geometry, stripping away the rigid structure of distance and angles.
 
 ### 1.2 Motivation
@@ -61,7 +61,7 @@ is open.
 sets as arbitrary unions of open intervals $(a, b)$. This gives the usual notion of continuity.
 
 **Example 1.2 (Discrete Topology).** On any set $X$, let every subset be open. This is the
-finest topology: it makes every function $f : X \to Y$ continuous.
+finest topology: it makes every [function](/glossary/) $f : X \to Y$ continuous.
 
 **Example 1.3 (Indiscrete Topology).** On any set $X$, let only $\varnothing$ and $X$ be open.
 This is the coarsest topology. Only constant functions are continuous from this space.
@@ -72,7 +72,7 @@ intersection property for open sets.
 
 ### 1.5 Basis for a Topology
 
-A **basis** $\mathcal{B}$ for a topology on $X$ is a collection of subsets of $X$ such that:
+A **[basis](/glossary/)** $\mathcal{B}$ for a topology on $X$ is a collection of subsets of $X$ such that:
 
 1. For each $x \in X$, there exists $B \in \mathcal{B}$ with $x \in B$.
 2. If $x \in B_1 \cap B_2$ for $B_1, B_2 \in \mathcal{B}$, then there exists $B_3 \in \mathcal{B}$
@@ -151,7 +151,7 @@ The usual metric on $\mathbb{R}^n$ induces the standard topology.
 ### 1.10 Worked Examples
 
 **Problem 1.** Show that the collection $\mathcal{B} = {[a, b) : a < b}$ forms a basis for a
-topology on $\mathbb{R}$ (the lower-limit topology, or Sorgenfrey line).
+topology on $\mathbb{R}$ (the lower-[limit](/glossary/) topology, or Sorgenfrey line).
 
 *Solution.* Every $x \in \mathbb{R}$ belongs to $[x, x+1) \in \mathcal{B}$. If $x \in [a, b) \cap [c, d)$,
 then $x$ is in $[\max(a, c), \min(b, d))$ which is in $\mathcal{B}$. $\blacksquare$
@@ -169,7 +169,7 @@ so $\overline{f^{-1}(C)} \subseteq f^{-1}(C)$, hence $f^{-1}(C)$ is closed. $\bl
 
 Topology is geometry without measurement. In geometry, you care about distances, angles, and areas. In topology, you care only about which points are "near" which other points, and whether a space has holes or is split into separate pieces. A coffee cup and a donut are topologically identical because one can be continuously deformed into the other without cutting or gluing, even though their geometric properties differ completely.
 
-The formal definition of a topology captures this by specifying which subsets are "open," which means they contain a neighbourhood around each of their points. The axioms for a topology are minimal: they guarantee that you can take arbitrary unions and finite intersections of open sets while staying within the collection. This abstraction allows topology to apply to spaces where the usual notions of distance make no sense, such as the set of all continuous functions or the space of solutions to a differential equation. The fundamental insight is that continuity, convergence, and connectedness are topological concepts, not metric ones.
+The formal definition of a topology captures this by specifying which subsets are "open," which means they contain a neighbourhood around each of their points. The axioms for a topology are minimal: they guarantee that you can take arbitrary unions and finite intersections of open sets while staying within the collection. This abstraction allows topology to apply to spaces where the usual notions of distance make no sense, such as the set of all continuous functions or the space of solutions to a [differential equation](/glossary/). The fundamental insight is that continuity, convergence, and connectedness are topological concepts, not metric ones.
 
 ### 1.12 Common Mistakes
 
@@ -191,7 +191,7 @@ Homeomorphism preserves topological properties but not geometric ones. A coffee 
 ### 1.12 Practice Problems
 
 1. Show that the standard topology on $\mathbb{R}$ is the same as the metric topology from $d(x, y) = |x-y|$.
-2. Prove that continuous functions preserve compactness: if $f$ is continuous and $K$ is compact,
+2. Prove that continuous functions preserve [compactness](/glossary/): if $f$ is continuous and $K$ is compact,
    then $f(K)$ is compact.
 3. Show that every closed subset of a compact space is compact.
 4. Find the closure, interior, and boundary of $\mathbb{Q} \subseteq \mathbb{R}$.

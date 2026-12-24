@@ -23,15 +23,15 @@ categories:
 
 Every C++ expression has a **value category**, a property that determines which operations are
 Legal on it and how it interacts with overloaded functions. C++17 defines three primary categories
-(lvalue, xvalue, prvalue) and two composite categories (glvalue, rvalue). Understanding these
-Categories is essential to understanding move semantics, reference binding, and overload resolution.
+(lvalue, xvalue, prvalue) and two [composite](/glossary/) categories (glvalue, rvalue). Understanding these
+Categories is essential to understanding move [semantics](/glossary/), reference binding, and overload resolution.
 
 ## 1.1 The Three-Valued System (C++17)
 
 Since C++17, every expression belongs to exactly one of three **primary value categories** [N4950
 S7.2.1]:
 
-- **lvalue:** an expression that designates a function or an object. It has an identity (address)
+- **lvalue:** an expression that designates a [function](/glossary/) or an [object](/glossary/). It has an identity (address)
   and, conceptually, a location in memory.
 - **prvalue ("pure" rvalue):** an expression that initializes an object or computes a value. It has
   no identity, it is a transient value.
@@ -120,9 +120,9 @@ int main() {
 
 An expression is a prvalue if it [N4950 S7.2.1]:
 
-- Is a literal (except string literals, which are lvalues).
-- Is the return value of a function that returns by value (not by reference).
-- Is a temporary object, such as the result of a cast to a non-reference type.
+- Is a literal (except [string](/glossary/) literals, which are lvalues).
+- Is the [return](/glossary/) value of a function that returns by value (not by reference).
+- Is a temporary object, such as the result of a cast to a non-[reference type](/glossary/).
 - Has no identity, you cannot take its address.
 
 ```cpp
@@ -216,7 +216,7 @@ Simultaneously.
 
 1. Does the expression designate an object or function with identity (an address)?
 
-- **Yes** $\to$ It is a **glvalue**. Continue to step 2.
+- **Yes** $\to$ It is a **glvalue**. [Continue](/glossary/) to step 2.
 - **No** $\to$ It is a **prvalue** (the expression is a pure value or initializer).
 
 1. Is the glvalue move-eligible (can its resources be reused)?
@@ -244,7 +244,7 @@ $$
 
 | Primary Category | Formal Definition                                                                                                                                                          |
 | :--------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **lvalue**       | An expression that designates a function or an object [N4950 S7.2.1]. Example: a variable name, dereferenced pointer, array subscript, string literal.                     |
+| **lvalue**       | An expression that designates a function or an object [N4950 S7.2.1]. Example: a [variable](/glossary/) name, dereferenced pointer, [array](/glossary/) subscript, string literal.                     |
 | **xvalue**       | An expression that designates an object whose resources can be reused ( near end of lifetime) [N4950 S7.2.1]. Example: result of `std::move(x)`Member of rvalue reference. |
 | **prvalue**      | An expression that initializes an object or computes a value, has no identity [N4950 S7.2.1]. Example: literal, arithmetic result, by-value function return.               |
 
@@ -281,7 +281,7 @@ to:
 
 ## 3.2 `decltype` Behavior for Each Category
 
-The `decltype` specifier behaves differently depending on the value category of its argument. This
+The `decltype` specifier behaves differently depending on the value category of its [argument](/glossary/). This
 is critical for understanding template metaprogramming and SFINAE constraints.
 
 <div class="table-wrap">
@@ -531,7 +531,7 @@ int main() {
 
 ## 3.6 Forwarding References vs Rvalue References
 
-Forwarding references and rvalue references have the same syntax (`T&&`) but fundamentally different
+Forwarding references and rvalue references have the same [syntax](/glossary/) (`T&&`) but fundamentally different
 Semantics. The distinction is one of the most subtle and commonly misunderstood aspects of C++.
 
 ### Rvalue References
@@ -547,7 +547,7 @@ Binds only to rvalues (xvalues and prvalues) of type `std::string`.
 
 ### Forwarding References
 
-A forwarding reference is declared with a **deduced template parameter**:
+A forwarding reference is declared with a **deduced template [parameter](/glossary/)**:
 
 ```cpp
 template<typename T>
@@ -860,15 +860,15 @@ S obj = make_s();  // C++17: prvalue is directly materialized into obj (zero cop
 
 ## Intuition
 
-Value categories are the bouncer at the door of memory management. An lvalue is something that has a name and a持久address, like a house you own. A prvalue is a temporary, like a taxi that exists only for the duration of your ride. An xvalue is a temporary that has been explicitly marked as "I am done with this", like handing your taxi keys to someone else. Move semantics is the process of stealing the taxi instead of copying it: you take the steering wheel, the engine, the seats, and leave the original owner with an empty frame. This is why `std::move` does not actually move anything, it just casts to an rvalue reference, signalling that the object can be plundered.
+Value categories are the bouncer at the door of memory management. An lvalue is something that has a name and a持久address, like a house you own. A prvalue is a temporary, like a taxi that exists only for the duration of your ride. An xvalue is a temporary that has been explicitly marked as "I am done with this", like handing your taxi keys to someone else. Move semantics is the [process](/glossary/) of stealing the taxi instead of copying it: you take the steering wheel, the engine, the seats, and leave the original owner with an empty frame. This is why `std::move` does not actually move anything, it just casts to an rvalue reference, signalling that the object can be plundered.
 
 ## Common Pitfalls
 
 - **Using `std::move` on a `const` object.** `std::move(const T&)` returns `const T&&`. Which binds to
   copy constructors (not move constructors). The object cannot actually be moved from.
 
-- **Using `std::move` on a return value.** `return std::move(local);` prevents NRVO and forces a
-  move. Just write `return local;`the compiler applies NRVO or implicit move automatically.
+- **Using `std::move` on a [return value](/glossary/).** `return std::move(local);` prevents NRVO and forces a
+  move. Just write `return local;`the [compiler](/glossary/) applies NRVO or implicit move automatically.
 
 - **Using `std::forward` outside of forwarding references.** `std::forward<T>(x)` is only meaningful
   when `T` is a template parameter deduced from a forwarding reference (`T&&`). Otherwise, it
@@ -878,7 +878,7 @@ Value categories are the bouncer at the door of memory management. An lvalue is 
 - **Confusing xvalue with prvalue.** Both are rvalues, but only xvalues have identity (an address).
   Prvalues do not exist as objects until materialized (C++17+).
 
-- **Assuming `auto&&` is always a forwarding reference.** In a range-for loop, `auto&&` is a
+- **Assuming `auto&&` is always a forwarding reference.** In a range-[for loop](/glossary/), `auto&&` is a
   forwarding reference. But in a simple declaration like `auto&& x = expr;`, `auto` may be deduced as
   a concrete type, making `auto&&` a plain rvalue reference. For example, `auto&& x = 42;` deduces
   `auto` as `int`. So `x` has type `int&&`.
@@ -906,7 +906,7 @@ Value categories are the bouncer at the door of memory management. An lvalue is 
 When working with value taxonomy, follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

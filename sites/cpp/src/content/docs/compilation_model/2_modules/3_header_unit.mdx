@@ -26,8 +26,8 @@ To bridge this gap, C++20/23 introduces two architectural mechanisms:
 
 In the traditional `#include` model, every translation unit that includes a header re-parses the
 Entire header text. For large headers like `&lt;vector&gt;` or `&lt;windows.h&gt;`. This can mean
-Parsing tens of thousands of lines for every TU. The preprocessor performs textual inclusion, macro
-Expansion, and conditional compilation independently for each TU.
+Parsing tens of thousands of lines for every TU. The [preprocessor](/glossary/) performs textual inclusion, macro
+Expansion, and conditional [compilation](/glossary/) independently for each TU.
 
 Header units address this redundancy by **compiling the header once** into a BMI, which is then
 Imported by all consumers. This is analogous to precompiled headers (PCH) but with semantic
@@ -40,7 +40,7 @@ Guarantees:
 ### Formal Basis
 
 The C++ Standard defines a header unit as a synthesized module unit whose module-name is the header
-File's textual representation [N4950 S15.2]. When the compiler encounters `import "foo.h";`. It
+File's textual representation [N4950 S15.2]. When the [compiler](/glossary/) encounters `import "foo.h";`. It
 Constructs a module unit conceptually equivalent to:
 
 ```cpp
@@ -146,7 +146,7 @@ Consider a header `platform.h` that defines `#define MAX_CONNECTIONS 100`. Two s
 
 **Scenario A -- `#include` in every TU:** Every TU that includes `platform.h` or any header that
 Transitively includes it acquires the `MAX_CONNECTIONS` macro. This macro can interfere with
-Unrelated code in any TU that happens to define a local variable named `MAX_CONNECTIONS`Causing
+Unrelated code in any TU that happens to define a local [variable](/glossary/) named `MAX_CONNECTIONS`Causing
 Silent redefinition.
 
 **Scenario B -- GMF in module `Network`:** The macro `MAX_CONNECTIONS` is visible inside
@@ -179,7 +179,7 @@ int main() \{
 | :----------------- | :------------------------- | :---------------------------------- |
 | **Parsing**        | Textual copy-paste.        | Semantic load (BMI).                |
 | **Speed**          | Slow (re-parsed every TU). | Fast (parsed once per build graph). |
-| **Macros**         | Leaks everywhere.          | **Leaks**. (Unique exception).      |
+| **Macros**         | Leaks everywhere.          | **Leaks**. (Unique [exception](/glossary/)).      |
 | **ODR**            | Fragile.                   | Strict.                             |
 | **Include guards** | Required for safety        | Not needed (no textual inclusion).  |
 | **Preprocessing**  | Full preprocessing applied | Single precompile pass.             |
@@ -289,7 +289,7 @@ cl.exe /std:c++23 /headerUnit:angle utils\helpers.h=utils\helpers.h.ifc main.cpp
 <Tabs>
  <TabItem label="Clang">
 
-Clang treats header units as a distinct BMI type. The `--precompile` flag with a header file
+Clang treats header units as a distinct BMI type. The `--precompile` flag with a [header file](/glossary/)
 Generates a header-unit BMI. Clang tracks whether a BMI is a named module or a header unit
 Internally.
 
@@ -416,7 +416,7 @@ Communicate exclusively through macros. Making them invisible would break the en
 Macros are not part of the C++ type system. They are preprocessing tokens [N4950 S6.10] that are
 Expanded before the compiler performs semantic analysis. The module system operates at the semantic
 Level -- it exports **declarations** (entities with names, types, and linkage). Macros have no type,
-No linkage, and no namespace qualification. Therefore, the module export mechanism [N4950 S15.5.2]
+No linkage, and no [namespace](/glossary/) qualification. Therefore, the module export mechanism [N4950 S15.5.2]
 Has no way to represent them.
 
 Header units are a special case because they are defined as a _synthesis_ of `#include` and module
@@ -529,7 +529,7 @@ Matters**.
 
 Unlike named modules, which are macro-free (macros from the GMF are not exported), header units must
 Preserve macro definitions. This means two header unit BMIs compiled with different `-D` flags are
-**not interchangeable**, even if the source file is identical. This is a fundamental difference from
+**not interchangeable**, even if the [source file](/glossary/) is identical. This is a fundamental difference from
 Named module BMIs and a primary reason why header units are harder to cache reliably.
 
 The build system must associate each header unit BMI with the exact set of preprocessor defines used
@@ -565,7 +565,7 @@ Header units.
 
 Error messages originating from header unit code are notoriously difficult to interpret. Because the
 Compiler operates on the serialized BMI rather than the original source text, error locations may
-Reference internal BMI offsets rather than source file line numbers. Clang has improved this
+[Reference](/glossary/) internal BMI offsets rather than source file line numbers. Clang has improved this
 Significantly in recent versions by embedding source location metadata in `.pcm` files, but GCC and
 MSVC still produce cryptic diagnostics for errors in imported header units.
 
@@ -698,7 +698,7 @@ When transitioning a single header from `#include` to a header unit import, foll
 In a project that uses both header unit imports and the `import std;` named module, the build system
 must handle the interaction between the two. Key considerations:
 
-1. **No double import:** If a header unit `import &lt;vector&gt;` and `import std;` are both used in
+1. **No [double](/glossary/) import:** If a header unit `import &lt;vector&gt;` and `import std;` are both used in
    the same TU, the build system must ensure that the declarations from `&lt;vector&gt;` are not
    defined twice (once from the header unit BMI, once from the `std` module BMI). Most compilers
    handle this deduplication internally, but some may report ambiguity errors.
@@ -728,7 +728,7 @@ As of 2025, the tooling ecosystem for header units is still maturing:
 
 </div>
 
-For projects that rely heavily on IDE features (go-to-definition, auto-complete), Clangd 18+ with
+For projects that rely heavily on IDE features (go-to-definition, [auto](/glossary/)-complete), Clangd 18+ with
 Clang 18+ provides the most reliable experience. MSVC's IntelliSense is also reliable. GCC's
 Experimental support means that header unit-based projects may encounter IDE issues.
 

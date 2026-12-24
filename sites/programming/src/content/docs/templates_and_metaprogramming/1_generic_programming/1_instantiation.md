@@ -21,14 +21,14 @@ categories:
 
 ## Template Instantiation, Monomorphization, and Code Bloat
 
-Templates are blueprints the compiler uses to generate type-specific code on demand. This process,
+Templates are blueprints the [compiler](/glossary/) uses to generate type-specific code on demand. This [process](/glossary/),
 Called **instantiation**, produces optimized, type-specific functions and classes through
 **monomorphization**, but can lead to significant code bloat if not managed carefully.
 
 ## Function Templates and Class Templates
 
-A **function template** is a blueprint the compiler uses to generate type-specific functions on
-Demand [N4950 S13.7]. A **class template** similarly generates type-specific classes [N4950
+A **[function](/glossary/) template** is a blueprint the compiler uses to generate type-specific functions on
+Demand [N4950 S13.7]. A **[class](/glossary/) template** similarly generates type-specific classes [N4950
 S13.7.3]. The process of generating concrete code from a template is called **instantiation**.
 
 ```cpp
@@ -72,7 +72,7 @@ int main() {
 The compiler performs **monomorphization**: for each unique set of template arguments used, it
 Generates a separate copy of the template code. If you call `max_of<int>`, `max_of<double>` and
 `max_of<std::string>`. The compiler produces three distinct functions. This is a form of Compile-time
-polymorphism --- there is no virtual dispatch, no vtable, and (when inlined) no call Overhead at
+[polymorphism](/glossary/) --- there is no virtual dispatch, no vtable, and (when inlined) no call Overhead at
 all.
 
 ## Two-Phase Name Lookup
@@ -80,7 +80,7 @@ all.
 The C++ standard specifies **two-phase name lookup** for templates [N4950 S13.8.3]:
 
 1. **Phase 1 (definition time):** Non-dependent names are looked up when the template is _defined_.
-   A name is **non-dependent** if its meaning does not depend on a template parameter.
+   A name is **non-dependent** if its meaning does not depend on a template [parameter](/glossary/).
 2. **Phase 2 (instantiation time):** Dependent names (those that _do_ depend on a template
    parameter) are looked up when the template is _instantiated_, using both the declaration context
    and the instantiation context.
@@ -140,7 +140,7 @@ Two requirements:
 Contradiction. Suppose a non-dependent call `g(42)` inside a template `f&lt;T&gt;` were not bound
 until instantiation. Then the meaning of `f&lt;int&gt;` and `f&lt;double&gt;` could differ based on
 Overloads of `g` declared between the two instantiation points. This would make the template's
-Semantics depend on the order of declarations in the instantiation context --- an undesirable
+[Semantics](/glossary/) depend on the order of declarations in the instantiation context --- an undesirable
 Property for a language that requires separate compilation. The standard therefore locks
 non-dependent names at definition time, ensuring that the template has a single, well-defined
 Meaning regardless of where it is instantiated.
@@ -180,9 +180,9 @@ Declarations are visible.
 | Simple unqualified name, no template param involvement     | `x``std::cout`                | No            | Phase 1      |
 | Qualified name where qualifier is non-dependent            | `std::vector&lt;int&gt;`      | No            | Phase 1      |
 | Qualified name where qualifier depends on a template param | `T::value``T::iterator`       | Yes           | Phase 2      |
-| Unqualified function call with a dependent argument        | `h(x)` where `x` has type `T` | Yes (via ADL) | Phase 2      |
+| Unqualified function call with a dependent [argument](/glossary/)        | `h(x)` where `x` has type `T` | Yes (via ADL) | Phase 2      |
 | Unqualified function call with all non-dependent args      | `g(42)`                       | No            | Phase 1      |
-| Member access through a dependent object or type           | `this->foo()``t.bar()`        | Yes           | Phase 2      |
+| Member access through a dependent [object](/glossary/) or type           | `this->foo()``t.bar()`        | Yes           | Phase 2      |
 | Type-dependent expression in `sizeof` / `decltype`         | `sizeof(T)``decltype(x)`      | Yes           | Phase 2      |
 | `throw` expression with dependent type                     | `throw T{}`                   | Yes           | Phase 2      |
 | `new` expression with dependent type                       | `new T()`                     | Yes           | Phase 2      |
@@ -203,7 +203,7 @@ Called, which specialization gets selected, and which type aliases are resolved.
 
 For a **function template specialization**, the POI is defined recursively [N4950 S13.8.2/2]:
 
-1. The POI of a function template specialization is the **nearest enclosing namespace scope**
+1. The POI of a function template specialization is the **nearest enclosing [namespace](/glossary/) [scope](/glossary/)**
    **after** the declaration that triggers the instantiation.
 2. If the instantiation is triggered from within another template, the POI is nested within the POI
    of the enclosing template.
@@ -667,13 +667,13 @@ int main() {
 ```
 
 Compile with `-O0 -S` to see the full template instantiation machinery, then with `-O2 -S` to see
-How it collapses to a tight loop. The difference can be 10-100x in generated code size for
+How it collapses to a tight [loop](/glossary/). The difference can be 10-100x in generated code size for
 Template-heavy codebases.
 
 ## Common Instantiation Errors and How to Read Them
 
 Template instantiation errors are notoriously verbose because the compiler prints the full
-Instantiation stack trace. The key is to read from the **bottom up** -- the innermost (deepest)
+Instantiation [stack](/glossary/) trace. The key is to read from the **bottom up** -- the innermost (deepest)
 Instantiation is where the actual error occurred.
 
 ```cpp
@@ -711,7 +711,7 @@ note: in instantiation of class 'Container<std::mutex>' requested here
       |     ^
 ```
 
-The reading strategy: start from the first error message, then check the `note: in instantiation of`
+The reading [strategy](/glossary/): start from the first error message, then check the `note: in instantiation of`
 Lines from bottom to top. The deepest `note` is where the template was first requested; the
 Shallowest is where the actual semantic error was detected.
 
@@ -840,7 +840,7 @@ with no conditional compilation affecting the template body.
 ### Implicit Instantiation of Unused Members
 
 Implicitly instantiating a class template instantiates **all member declarations** (but not
-Definitions of non-inline member functions). This can cause cascading errors if a member's return
+Definitions of non-inline member functions). This can cause cascading errors if a member's [return](/glossary/)
 Type depends on a type that does not satisfy a requirement:
 
 ```cpp

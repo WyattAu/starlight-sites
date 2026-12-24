@@ -21,23 +21,23 @@ categories:
 
 ## Defining Concepts and Requires Clauses
 
-C++20 introduced **concepts** --- named requirements for template parameters that allow the compiler
+C++20 introduced **concepts** --- named requirements for template parameters that allow the [compiler](/glossary/)
 to check, at the point of instantiation, whether a type satisfies a set of constraints. Concepts
 Make template requirements **explicit**, **named**, and **composable**, transforming template
-Metaprogramming from an implicit contract into a readable interface.
+Metaprogramming from an implicit contract into a readable [interface](/glossary/).
 
 ## The `concept` Keyword
 
 A **concept** is a named compile-time predicate that evaluates to `true` or `false` for a given set
-of template arguments [N4950 §18.4]. The syntax is defined in [N4950 §13.9.3]:
+of template arguments [N4950 §18.4]. The [syntax](/glossary/) is defined in [N4950 §13.9.3]:
 
 ```cpp
 template <template-parameter-list>
 concept concept-name = constraint-expression;
 ```
 
-A concept is declared with the `concept` keyword and must be defined at namespace scope. The
-Constraint-expression on the right-hand side is a **constant expression of type `bool`** [N4950
+A concept is declared with the `concept` keyword and must be defined at [namespace](/glossary/) [scope](/glossary/). The
+Constraint-expression on the right-hand side is a **[constant](/glossary/) expression of type `bool`** [N4950
 §13.5.3]. The concept evaluates to `true` if the constraint-expression is satisfied for the given
 Template arguments.
 
@@ -69,8 +69,8 @@ int main() {
 The `concept` keyword restricts what can appear on the right-hand side. Specifically [N4950
 §13.5.3]:
 
-- The constraint-expression must be a **constexpr boolean expression**.
-- It cannot introduce new template parameters (those go in the template-parameter-list).
+- The constraint-expression must be a **constexpr [boolean](/glossary/) expression**.
+- It cannot introduce new template parameters (those go in the template-[parameter](/glossary/)-list).
 - A concept itself is never instantiated --- it is only **evaluated** during constraint checking.
 
 ### Formal Semantics of the `concept` Keyword
@@ -96,12 +96,12 @@ Several constraints on this grammar are important:
 - A concept name with arguments
 
 1. A concept is implicitly `constexpr` --- the compiler evaluates it at compile time. You cannot
-   declare a concept that depends on runtime values.
+   declare a concept that depends on [runtime](/glossary/) values.
 
-2. A concept cannot be `virtual`, `explicit`, `friend` or have storage class specifiers. It is a purely
+2. A concept cannot be `virtual`, `explicit`, `friend` or have storage [class](/glossary/) specifiers. It is a purely
    compile-time entity.
 
-3. A concept is not a type. You cannot use it as a type argument, return type, or variable type. It
+3. A concept is not a type. You cannot use it as a type [argument](/glossary/), [return](/glossary/) type, or [variable](/glossary/) type. It
    can only appear in constrained contexts: template parameter lists, `requires` clauses, and
    `static_assert` declarations.
 
@@ -237,7 +237,7 @@ int main() {
 ### Substitution Failure Semantics in Requires-Expressions
 
 When the compiler evaluates a requires-expression, it performs template argument substitution for
-each requirement. If substitution causes a failure (e.g., the type does not have a member function,
+each requirement. If substitution causes a failure (e.g., the type does not have a member [function](/glossary/),
 Or an expression is ill-formed), that specific requirement is treated as unsatisfied rather than
 Causing a compilation error [N4950 §7.5.8/7]:
 
@@ -470,7 +470,7 @@ more expressive, and more composable alternative.
 | Aspect                  | SFINAE (`enable_if`)                                         | Concepts                                    |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------- |
 | **Syntax**              | Verbose, often nested in return types or default arguments   | Concise, declarative                        |
-| **Error messages**      | Cryptic (deep in the instantiation stack)                    | Clear (constraint not satisfied)            |
+| **Error messages**      | Cryptic (deep in the instantiation [stack](/glossary/))                    | Clear (constraint not satisfied)            |
 | **Readability**         | Low (logic buried in type traits)                            | High (named predicates)                     |
 | **Composability**       | Manual conjunction via `std::enable_if<... && ...>`          | Natural `&&` and `\|\|` operators           |
 | **Subsumption**         | Not supported (compiler cannot compare enable_if conditions) | Supported (partial ordering on constraints) |
@@ -608,7 +608,7 @@ mean(3.0, 7.0) = 10.0
 :::tip
 Necessary) and **specific** (exclude types that would cause undefined behavior). Avoid overly broad
 Concepts like `requires(T t) { t + t; }` --- this would accept `std::string` (which supports `+` for
-Concatenation) even if the algorithm is intended for arithmetic. Use the standard library concepts
+Concatenation) even if the [algorithm](/glossary/) is intended for arithmetic. Use the standard library concepts
 in `<concepts>` as building blocks whenever possible.
 
 ## Recursive Concept Constraints
@@ -910,7 +910,7 @@ concept Addable = requires(T a, T b) {
 
 **6. Concepts cannot be forward-declared:** Unlike classes and functions, a concept must be defined
 before it is used. There is no mechanism for forward-declaring a concept. This means concept
-Definitions must appear in headers, and mutual recursion between concepts (A requires B, B requires
+Definitions must appear in headers, and mutual [recursion](/glossary/) between concepts (A requires B, B requires
 A) is impossible without indirection through type traits.
 
 **7. `requires`-expression parameters are distinct from template parameters:** The parameters

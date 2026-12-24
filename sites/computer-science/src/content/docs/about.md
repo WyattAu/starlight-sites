@@ -18,20 +18,20 @@ graph TD
     B --> C[Solution]
 ```
 
-Wyatt's Notes provides comprehensive study materials for computer science theory. These notes cover algorithms, data structures, computational complexity, formal languages, and discrete mathematics, building the theoretical foundation essential for computer scientists.
+Wyatt's Notes provides comprehensive study materials for computer science theory. These notes cover algorithms, data structures, computational [complexity](/glossary/), formal languages, and discrete mathematics, building the theoretical foundation essential for computer scientists.
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with deep knowledge of computer science pedagogy. Content follows the standard undergraduate CS curriculum, emphasising formal reasoning, algorithm analysis, and the mathematical foundations of computation.
+These notes are developed by **Wyatt**, an educator and content creator with deep knowledge of computer science pedagogy. Content follows the standard undergraduate CS curriculum, emphasising formal reasoning, [algorithm](/glossary/) analysis, and the mathematical foundations of computation.
 
-Materials balance theoretical rigour with practical relevance. Every concept is connected to real-world computing applications, from compiler design to distributed systems, reflecting the applied nature of modern computer science.
+Materials balance theoretical rigour with practical relevance. Every concept is connected to real-world computing applications, from [compiler](/glossary/) design to distributed systems, reflecting the applied nature of modern computer science.
 
 ### What You'll Find
 
-- **Algorithms** covering sorting, searching, graph algorithms, and dynamic programming
+- **Algorithms** covering sorting, searching, graph algorithms, and [dynamic programming](/glossary/)
 - **Data structures** including trees, hash tables, heaps, and balanced trees
 - **Computational complexity** with P, NP, and reduction theory
-- **Formal languages** covering automata, grammars, and computability
+- **Formal languages** covering automata, grammars, and [computability](/glossary/)
 - **Discrete mathematics** for mathematical foundations of CS
 
 ### Credentials

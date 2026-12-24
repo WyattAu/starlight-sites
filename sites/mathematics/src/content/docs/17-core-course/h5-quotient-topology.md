@@ -15,14 +15,14 @@ description: "Gluing as a construction: the circle from a glued interval, the to
 
 **The Defect.** Quotients already exist in this course twice: Stage C
 built the integers as equivalence classes of pairs, and 1B built
-quotient vector spaces. Both were *algebraic* quotients: the
+quotient [vector](/glossary/) spaces. Both were *algebraic* quotients: the
 structure carried forward was arithmetic. The geometric question is
 younger and stranger. Take a strip of paper and glue its ends: you
 see a circle. Take a square and glue opposite sides: a torus, a
 cylinder, a Klein bottle depending on the twist. What is the
 *definition* of the glued object, and when does the glued space
 behave? The naive conjecture: gluing is harmless bookkeeping. The
-reality: the quotient topology is defined exactly so that maps *out*
+reality: the quotient [topology](/glossary/) is defined exactly so that maps *out*
 of it are continuous, and the price of that definition is that
 gluing can destroy the separation you took for granted. Hausdorff is
 not inherited.
@@ -31,14 +31,14 @@ not inherited.
 quotient topology is the finest topology on the glued set making the
 projection continuous, which says precisely: a map out of the glued
 space is continuous exactly when the glued-together map underneath is;
-compactness survives gluing, Hausdorff does not, and the line with
+[compactness](/glossary/) survives gluing, Hausdorff does not, and the line with
 two origins is the standing counterexample that keeps every later
 gluing honest.</span>
 
 *The blur is deliberate: form your own reading of the page first, then
 click it.*
 
-**Scope.** Consumes 2A (topologies, continuity, compactness,
+**Scope.** Consumes 2A (topologies, [continuity](/glossary/), compactness,
 Hausdorff), Stage A (equivalence relations and their quotient sets),
 and 2B (nothing beyond the metric analogy). One debt is paid forward:
 the universal property here is the pattern that Stage J's manifold
@@ -145,9 +145,9 @@ iff it respects the relation, $x \sim y \Rightarrow f(x) = f(y)$, for
 any quotient.
 
 **7.** The map descends iff $f(x + m, y + n) = f(x, y)$ for all
-integers $m, n$: period $1$ in each variable. Example: $f(x, y) =
+integers $m, n$: period $1$ in each [variable](/glossary/). Example: $f(x, y) =
 e^{2\pi i x}$ descends to the circle factor (period one in $x$,
-constant in $y$), the torus's coordinate function.
+constant in $y$), the torus's coordinate [function](/glossary/).
 
 **8.** Define $\phi([t]_{[0,1]}) = [t]_{\mathbb{R}/\mathbb{Z}}$. Well
 defined: if $t \sim t'$ in $[0,1]$ (so ${t, t'} = {0, 1}$), then
@@ -363,7 +363,7 @@ definition is needed, and every theorem about plane-periodic
 functions transfers.
 
 **The pattern, named once.** This is the third universal property in
-the course: the product (2A), the quotient vector space (1B), and
+the course: the product (2A), the quotient [vector space](/glossary/) (1B), and
 now the quotient topology all follow the same shape: the constructed
 object is defined by the maps *into* or *out of* it. Stage F1 named
 the shape; here it carries weight. Stage J's manifolds will be glued
@@ -502,7 +502,7 @@ results and require full written arguments.
 Stage H is complete: the canvas has its distances, its Baire engine,
 its function-space compactness, and its gluing calculus. **Stage I:
 Measure** now builds the machinery of size: sigma-algebras, the
-Lebesgue integral that integrates what Riemann refused, the
-convergence ladder, and the birth of probability.
+Lebesgue [integral](/glossary/) that integrates what Riemann refused, the
+[convergence](/glossary/) ladder, and the birth of [probability](/glossary/).
 
 **Next: [Stage I: Measure](/17-core-course/stage-i-measure/).**

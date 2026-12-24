@@ -15,7 +15,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-Static analysis reads your code without executing it, searching for patterns that indicate bugs or style violations. It operates at different levels of sophistication: simple pattern matching finds obvious issues, data flow analysis tracks values through the program, and abstract interpretation models runtime behaviour to find deep bugs. clang-tidy uses the same Clang compiler frontend that builds your code, so it understands templates, macros, and type deduction perfectly. Integrating static analysis into your build system catches issues before they reach production.
+Static analysis reads your code without executing it, searching for patterns that indicate bugs or style violations. It operates at different levels of sophistication: simple pattern matching finds obvious issues, data flow analysis tracks values through the program, and abstract interpretation models [runtime](/glossary/) behaviour to find deep bugs. clang-tidy uses the same Clang [compiler](/glossary/) frontend that builds your code, so it understands templates, macros, and type deduction perfectly. Integrating static analysis into your build system catches issues before they reach production.
 
 Static Analysis involves examining source code without executing it. Unlike the compiler, which
 Focuses on grammar and binary generation, static analyzers focus on correctness, readability.
@@ -27,7 +27,7 @@ Tools in the ecosystem: **clang-tidy**, **Cppcheck**, and enterprise-grade alter
 ## 1. Clang-Tidy (The AST Linter)
 
 **clang-tidy** is part of the LLVM project. Because it uses the Clang compiler frontend, it parses
-the code into a full Abstract Syntax Tree (AST). It understands templates, preprocessor macros, and
+the code into a full Abstract [Syntax](/glossary/) [Tree](/glossary/) (AST). It understands templates, preprocessor macros, and
 Type deductions with the exact same precision as the compiler.
 
 ### Capabilities
@@ -94,13 +94,13 @@ Cost characteristics:
 The simplest technique. The analyzer walks the AST and matches patterns against known bug or style
 Violations. This is fast (O(n) in AST size) but can only detect syntactic patterns, not semantic
 Bugs.
-**Examples:** `modernize-use-override` (detects virtual function overrides without `override`),
+**Examples:** `modernize-use-override` (detects virtual [function](/glossary/) overrides without `override`),
 `bugprone-sizeof-expression` (detects `sizeof(ptr)` instead of `sizeof(*ptr)`).
 
 ### 2.2 Data Flow Analysis
 
 Tracks how values flow through the program. At each program point, the analyzer maintains a set of
-Facts (e.g., "variable `x` is null," "buffer `buf` has been freed"). These facts propagate through
+Facts (e.g., "[variable](/glossary/) `x` is null," "buffer `buf` has been freed"). These facts propagate through
 Assignments, function calls, and control flow merges.
 **Example:** Detecting use of an uninitialized variable:
 
@@ -141,7 +141,7 @@ Abstract interpretation is a theoretical framework for static analysis. It compu
 **over-approximation** of all possible program behaviors using abstract domains (intervals, signs,
 Congruences). The analysis is sound: if the analysis does not report a bug, the bug does not exist
 (within the precision of the abstract domain).
-**Example:** Interval analysis for integer overflow:
+**Example:** Interval analysis for [integer](/glossary/) overflow:
 
 ```cpp
 int f(int x) \{
@@ -158,7 +158,7 @@ int f(int x) \{
 ### 2.5 Taint Analysis
 
 Taint analysis tracks how untrusted data (user input, network data, file content) flows through the
-Program. If tainted data reaches a security-sensitive operation (SQL query, shell command, memory
+Program. If tainted data reaches a security-sensitive operation (SQL query, shell [command](/glossary/), memory
 Allocation size), the analyzer reports a vulnerability.
 **Example:** SQL injection detection:
 
@@ -220,7 +220,7 @@ For project-wide suppression, use a `.cppcheck` file:
 ## 4. CMake Pipeline Integration
 
 The architectural standard is to run analysis **during compilation**. CMake provides native
-Properties to inject these tools into the build graph.
+Properties to inject these tools into the build [graph](/glossary/).
 
 ### Global Configuration Pattern
 
@@ -360,7 +360,7 @@ Catches common mistakes that compilers often miss. These are higher-priority che
 
 | Check                                 | What it detects                                        |
 | :------------------------------------ | :----------------------------------------------------- |
-| `bugprone-use-after-move`             | Using an object after it has been moved from           |
+| `bugprone-use-after-move`             | Using an [object](/glossary/) after it has been moved from           |
 | `bugprone-string-integer-assignment`  | Assigning integer to `std::string` (implicit `char`)   |
 | `bugprone-narrowing-conversions`      | Implicit narrowing (e.g., `double` to `int`)           |
 | `bugprone-redundant-branch-condition` | Same condition tested twice in an `if`/`else if` chain |
@@ -380,11 +380,11 @@ Conventions.
 | Check                                  | What it does                                        |
 | :------------------------------------- | :-------------------------------------------------- |
 | `readability-identifier-naming`        | Enforces naming conventions (camelCase, snake_case) |
-| `readability-const-return-type`        | Warns about unnecessary `const` on return types     |
+| `readability-const-return-type`        | Warns about unnecessary `const` on [return](/glossary/) types     |
 | `readability-braces-around-statements` | Requires braces on single-line `if`/`else` bodies   |
 | `readability-else-after-return`        | Flags `else` after `return` / `break` / `continue`  |
 | `readability-implicit-bool-conversion` | Flags implicit conversions to/from `bool`           |
-| `readability-simplify-boolean-expr`    | Simplifies redundant boolean expressions            |
+| `readability-simplify-boolean-expr`    | Simplifies redundant [boolean](/glossary/) expressions            |
 
 </div>
 
@@ -398,7 +398,7 @@ Identifies patterns that prevent the compiler from generating optimal code.
 | :-------------------------------------------- | :--------------------------------------------------------- |
 | `performance-unnecessary-value-param`         | Function parameters passed by value but only read          |
 | `performance-unnecessary-copy-initialization` | Unnecessary copies during initialization                   |
-| `performance-for-range-copy`                  | Range-for loop copies elements instead of using references |
+| `performance-for-range-copy`                  | Range-[for loop](/glossary/) copies elements instead of using references |
 | `performance-no-int-to-ptr`                   | Integer-to-pointer conversion without `reinterpret_cast`   |
 | `performance-move-const-arg`                  | Moving from a const value (copy, not move, occurs)         |
 
@@ -407,11 +407,11 @@ Identifies patterns that prevent the compiler from generating optimal code.
 ## 8. Incremental Adoption Strategy
 
 Enabling all checks at once on a large codebase generates thousands of warnings. Use an incremental
-Strategy to adopt clang-tidy without blocking development.
+[Strategy](/glossary/) to adopt clang-tidy without blocking development.
 
 ### Phase 1: Warnings-Only Mode
 
-Run clang-tidy in read-only mode to assess the current state. Do not fail the build.
+Run clang-tidy in read-only mode to assess the current [state](/glossary/). Do not fail the build.
 
 ```yaml
 # .clang-tidy, Phase 1: Audit only
@@ -476,7 +476,7 @@ Diagnostics:
 - clangd runs clang-tidy checks on the fly as you type. Enabling too many checks can cause latency.
 - For large projects, start with `bugprone-*` and `modernize-*` in clangd, and run the full check
   suite via `run-clang-tidy` in CI.
-- The `--header-filter` option in `.clang-tidy` reduces analysis scope and speeds up clangd.
+- The `--header-filter` option in `.clang-tidy` reduces analysis [scope](/glossary/) and speeds up clangd.
 
 ## 10. Cppcheck: Usage and Comparison
 
@@ -622,7 +622,7 @@ clang-format -i src/**/*.cpp src/**/*.hpp src/**/*.h
 <Aside type="caution">
 Always run clang-tidy fixes in a separate commit. Review the diff carefully before
 
-Merging. Some fixes (e.g., `modernize-use-auto`) can change semantics if the deduced type is not
+Merging. Some fixes (e.g., `modernize-use-auto`) can change [semantics](/glossary/) if the deduced type is not
 what you expected.
 
 ### Bulk Refactoring with `--fix`
@@ -676,7 +676,7 @@ Clang AST.
 
 ## 16. Static Analysis in Code Review
 
-Static analysis tools are most effective when integrated into the code review process:
+Static analysis tools are most effective when integrated into the code review [process](/glossary/):
 
 1. **Pre-commit hooks:** Run `clang-tidy --fix` and `clang-format` as a pre-commit hook to catch
    issues before they reach the review.

@@ -41,7 +41,7 @@ A **process** is an instance of a program in execution. The OS maintains a **pro
 | Memory limits   | Base/limit registers or page table pointer |
 | Open files      | List of open file descriptors              |
 | I/O status      | I/O devices allocated and their status     |
-| Scheduling info | Priority, scheduling queue, CPU usage      |
+| Scheduling info | Priority, scheduling [queue](/glossary/), CPU usage      |
 
 </div>
 
@@ -62,7 +62,7 @@ The scheduler dispatches processes from **ready** to **running**. A running proc
 
 A **thread** is the fundamental unit of CPU execution. Multiple threads within a process share the
 Same address space, open files, and other resources, but each has its own program counter,
-Registers, and stack.
+Registers, and [stack](/glossary/).
 
 **User-level threads.** Managed entirely by a user-space library (e.g., POSIX `pthread`). The OS is
 Unaware of them.
@@ -124,7 +124,7 @@ Risk of **starvation**; solved by **aging** (gradually increase priority of wait
 
 **Multilevel Feedback Queue (MLFQ).** Partition the ready queue into multiple priority levels.
 Processes that use too much CPU are demoted; processes that wait are promoted. The most general and
-Widely used approach. Linux CFS uses a variant with red-black trees keyed on virtual runtime.
+Widely used approach. Linux CFS uses a variant with red-black trees keyed on virtual [runtime](/glossary/).
 
 **Theorem 2.1.** SJF gives the minimum average waiting time for a given set of processes.
 

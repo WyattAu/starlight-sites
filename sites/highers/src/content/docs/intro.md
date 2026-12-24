@@ -23,7 +23,7 @@ categories:
 
 ## Scottish Highers and Advanced Highers
 
-Scottish Highers and Advanced Highers are the main qualifications taken by students in Scotland,
+[Scottish Highers](/glossary/) and Advanced Highers are the main qualifications taken by students in Scotland,
 between the ages of 16 and 18. They are administered by the **Scottish Qualifications Authority
 (SQA)** and are the standard entry requirements for Scottish universities, as well as Being widely
 recognised across the UK and internationally.
@@ -42,18 +42,18 @@ A-Levels in terms of difficulty and university entrance requirements, though the
 assessment differ.
 
 - Graded A, B, C, D (A being the highest)
-- Assessed by a combination of coursework (assignment) and a final SQA examination
+- Assessed by a combination of [coursework](/glossary/) (assignment) and a final SQA examination
 - Normally one academic year of study
 
 ### Advanced Higher
 
 studied in S6 (age 17-18). These are more specialised and go deeper into subject content Than
-highers. They are broadly comparable to first-year university level work.
+highers. They are broadly comparable to first-year university level [work](/glossary/).
 
 - Graded A, B, C, D
 - Significant coursework component (often a project or dissertation)
 - Excellent preparation for university study
-- Some universities offer direct entry into second year for students with strong Advanced Higher
+- Some universities offer direct entry into second year for students with strong [Advanced Higher](/glossary/)
   results
 
 ## Subjects Covered
@@ -64,11 +64,11 @@ These notes cover five key subjects at both Higher and Advanced Higher levels:
 
 | Subject          | Higher Focus                                         | Advanced Higher Focus                                      |
 | ---------------- | ---------------------------------------------------- | ---------------------------------------------------------- |
-| Mathematics      | Algebra, calculus, trigonometry, vectors             | Further calculus, differential equations, Maclaurin series |
+| Mathematics      | Algebra, [calculus](/glossary/), trigonometry, [vectors](/glossary/)             | Further calculus, differential equations, Maclaurin series |
 | Physics          | Mechanics, electricity, waves                        | Particles, quantum physics, fields                         |
-| Chemistry        | Bonding, organic chemistry, acids/bases              | Analytical methods, equilibrium, kinetics                  |
-| Biology          | Cell biology, multicellular organisms, life on Earth | Genetics, metabolism, biotechnology                        |
-| Computer Science | Software design, databases, web design               | Algorithms, data structures, functional programming        |
+| Chemistry        | Bonding, [organic chemistry](/glossary/), acids/bases              | Analytical methods, [equilibrium](/glossary/), [kinetics](/glossary/)                  |
+| Biology          | [Cell biology](/glossary/), [multicellular organisms](/glossary/), life on Earth | [Genetics](/glossary/), [metabolism](/glossary/), biotechnology                        |
+| Computer Science | [Software](/glossary/) design, databases, web design               | Algorithms, data structures, functional programming        |
 
 </div>
 
@@ -83,7 +83,7 @@ Advanced Higher subjects generally have:
 
 - A more substantial **project or dissertation** (often worth a significant proportion of the final
   mark)
-- An **external examination** with a greater emphasis on problem-solving and extended response
+- An **external examination** with a greater emphasis on problem-solving and [extended response](/glossary/)
 
 ## Using These Notes
 
@@ -141,8 +141,8 @@ This page includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Active Recall](/glossary/)**: Test yourself on the material rather than passively re-reading
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 

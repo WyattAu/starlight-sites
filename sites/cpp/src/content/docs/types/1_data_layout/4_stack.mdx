@@ -12,9 +12,9 @@ categories:
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 In C++, "Automatic Storage Duration" (variables declared locally) is implemented via the **Call
-Stack**. Unlike the Heap, which requires complex allocator logic to manage free blocks, the Stack is
+[Stack](/glossary/)**. Unlike the Heap, which requires complex allocator logic to manage free blocks, the Stack is
 A linear contiguous block of memory managed directly by the CPU via a single register: the Stack
-Pointer.
+[Pointer](/glossary/).
 
 ## 1. The Hardware Mechanism (x86_64)
 
@@ -41,7 +41,7 @@ Faster than heap allocation.
 
 ## 2. The Stack Frame Layout
 
-A **Stack Frame** is the memory region dedicated to a single function call. Its structure adheres to
+A **Stack Frame** is the memory region dedicated to a single [function](/glossary/) call. Its structure adheres to
 the platform's ABI (Application Binary Interface).
 
 ### The Sequence of a Function Call
@@ -78,7 +78,7 @@ Consider the layout in memory (High addresses at top, Low at bottom):
 | `0x7FFFF8`  | Saved RBP          | Link to the previous stack frame.                   |
 | `0x7FFFF0`  | `local_var_1`      | Local variables of current function.                |
 | `0x7FFF...` | ...                | ...                                                 |
-| `0x7FFFE0`  | `buffer[0]`        | Start of a local array.                             |
+| `0x7FFFE0`  | `buffer[0]`        | Start of a local [array](/glossary/).                             |
 
 </div>
 
@@ -116,7 +116,7 @@ Smashing.
 
 ### 4.1. Stack Canaries (Stack Smashing Protector)
 
-The compiler injects a secret value (the "Canary" or "Cookie") between the local variables and the
+The [compiler](/glossary/) injects a secret value (the "Canary" or "Cookie") between the local variables and the
 Control Data (RBP/Return Address).
 
 **Prologue:**
@@ -148,7 +148,7 @@ Newer CPUs (Intel Tiger Lake+, AMD Zen 3+) support **Control-flow Enforcement Te
 - The CPU maintains a second, hidden stack solely for Return Addresses.
 - On `call`. The return address is pushed to _both_ the main stack and shadow stack.
 - On `ret`. The CPU compares the two. If they differ (due to main stack corruption), a hardware
-  exception is raised.
+  [exception](/glossary/) is raised.
 
 ## 5. C++23 Safety Strategies
 
@@ -169,7 +169,7 @@ void process(int* ptr) \{
 
 ### Use `std::span` (C++20) and `std::array`
 
-`std::array` allocates on the stack but provides a class interface. `std::span` provides a
+`std::array` allocates on the stack but provides a [class](/glossary/) interface. `std::span` provides a
 non-owning view with size information.
 
 **Good:**
@@ -434,8 +434,8 @@ int main() \{
 The compiler cannot apply TCO if:
 
 - The recursive call is not in tail position (there is work after the call).
-- The function takes the address of a local variable and passes it to the callee (the callee might
-  reference the caller's stack frame, which would be overwritten).
+- The function takes the address of a local [variable](/glossary/) and passes it to the callee (the callee might
+  [reference](/glossary/) the caller's stack frame, which would be overwritten).
 - Debug builds (`-O0`) disable TCO for easier debugging.
 - `-fno-optimize-sibling-calls` explicitly disables TCO.
 
@@ -593,7 +593,7 @@ void* stack_size_example(void*) \{
 
 **Why it matters:** Stack allocation is fast and automatic, understanding it helps you write efficient code and avoid stack overflow.
 
-**The key insight:** Stack memory is automatically freed when functions return, this is why local variables don't need manual cleanup.
+**The key insight:** [Stack memory](/glossary/) is automatically freed when functions return, this is why local variables don't need manual cleanup.
 
 ## Common Pitfalls
 

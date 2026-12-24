@@ -151,7 +151,7 @@ Each body paragraph should follow a PEAL structure:
 - **Evidence:** Introduce and embed a specific quotation or reference from the passage. Quotations
   must be brief (a single line or phrase, not a full sentence unless necessary) and must be
   grammatically integrated into the sentence.
-- **Analysis:** Explain how the evidence produces the effect you have identified. This is the core
+- **Analysis:** Explain how the evidence produces the effect you have identified. This is the [core](/glossary/)
   of the paragraph and the most important part of the essay. Analysis must go beyond paraphrase; it
   must explain the mechanism by which the author's choice produces meaning.
 - **Link:** Connect the paragraph's point back to the thesis and, where relevant, to the guiding
@@ -381,7 +381,7 @@ Paragraph contributes to the thesis and that the essay maintains a consistent an
 
 ### 3.4 Supervisor Role
 
-The supervisor (the teacher) plays a specific and limited role in the HL Essay process:
+The [supervisor](/glossary/) (the teacher) plays a specific and limited role in the HL Essay process:
 
 - Provides guidance on topic selection, ensuring the topic is appropriate in scope and specificity
 - Offers up to one round of feedback on a draft, focusing on argumentative structure and analytical
@@ -395,7 +395,7 @@ Responsibility for the intellectual content of the essay.
 
 ### 3.5 Assessment Criteria
 
-The HL Essay is assessed against four criteria, each carrying equal weighting:
+The HL Essay is assessed against four criteria, each carrying equal [weighting](/glossary/):
 
 **Criterion A: Knowledge and Understanding (10 marks).**
 
@@ -769,7 +769,7 @@ showing how it connects to specific features of the text. The information floats
 Functioning as background rather than as evidence.
 
 **Why it is an error:** Context is valuable only insofar as it illuminates the text. A paragraph
-About Colombian history that does not connect to a specific passage, image, or structural feature of
+About Colombian [history](/glossary/) that does not connect to a specific passage, image, or structural feature of
 _Chronicle of a Death Foretold_ is not analysis; it is a Wikipedia entry embedded in an essay.
 
 **How to avoid it:** Every contextual claim must be anchored to a specific textual feature. The

@@ -13,15 +13,15 @@ description: "The tangent space built with no arrows in sight: derivations on th
 }
 </script>
 
-**The Defect.** The picture-book definition of a tangent vector is "an arrow
+**The Defect.** The picture-book definition of a tangent [vector](/glossary/) is "an arrow
 that touches the surface at a point". On an embedded surface in $\mathbb{R}^3$
 that picture works; on an abstract manifold there is no ambient space for the
 arrow to live in, and the definition collapses. The repair is one of the great
 relabellings of mathematics: a tangent vector is not an object that points, it
 is an *operator that differentiates*. This page builds that operator
 rigorously, proves it carries exactly the information the arrow carried, and
-harvests three payoffs: the change-of-basis law, the chain rule on manifolds,
-and the inverse function theorem on manifolds.
+harvests three payoffs: the change-of-[basis](/glossary/) law, the [chain rule](/glossary/) on manifolds,
+and the inverse [function](/glossary/) theorem on manifolds.
 
 **The One-Line Reveal.** A tangent vector at $p$ is a linear map that eats
 smooth functions and returns numbers, satisfying the Leibniz product rule at
@@ -30,11 +30,11 @@ that single definition under transport by charts.
 
 **Scope.** From [Level 3A](/17-core-course/3a-manifolds/): smooth manifolds,
 charts, admissible atlases, smooth maps and their chart representations,
-smoothness implies continuity (Proposition 5.1), compositions (Proposition
-5.3), the Euclidean derivative with its algebra (Propositions 1.1 and 1.2).
+smoothness implies [continuity](/glossary/) (Proposition 5.1), compositions (Proposition
+5.3), the Euclidean [derivative](/glossary/) with its algebra (Propositions 1.1 and 1.2).
 Two further inputs are declared, in addition to 3A's chain rule and inverse
-function theorem: the **fundamental theorem of calculus** and
-**differentiation under the integral sign** for one-variable integrals of
+function theorem: the **[fundamental theorem of calculus](/glossary/)** and
+**[differentiation](/glossary/) under the [integral](/glossary/) sign** for one-[variable](/glossary/) integrals of
 smooth functions (both proved in the [Real Analysis
 track](/3-real-analysis/)); both are used inside the proof of Hadamard's
 lemma, whose statement is given there in full. Everything else is proved
@@ -51,7 +51,7 @@ are standardly stated there.
 (arbitrary open) neighbourhoods of $a$ are **equivalent as germs** if they
 agree on some neighbourhood of $a$. A **germ at $a$** is an equivalence
 class; $[f]$ denotes the germ of $f$. Pointwise addition, multiplication, and
-scalar multiplication of representatives make the set of germs into a
+[scalar multiplication](/glossary/) of representatives make the set of germs into a
 commutative ring $C^\infty_a(\mathbb{R}^n)$: if $f_1$ agrees with $f_2$ and
 $g_1$ with $g_2$ near $a$, then $f_1 + g_1$ agrees with $f_2 + g_2$ and $f_1
 g_1$ with $f_2 g_2$ near $a$, so the operations do not depend on the chosen
@@ -128,7 +128,7 @@ differentiable, so the product's Jacobian entry is $\partial_i(fg)(a) =
 \partial_i f(a)\, g(a) + f(a)\, \partial_i g(a)$).
 *Now let $D$ be a derivation.* Put $v_i = D([x_i])$. Take a representative
 $f$ of a germ and restrict attention to a ball $B$ around $a$ inside its
-domain; Hadamard's lemma (Lemma 1.2) gives smooth $g_i$ on $B$ with $f =
+[domain](/glossary/); Hadamard's lemma (Lemma 1.2) gives smooth $g_i$ on $B$ with $f =
 f(a) + \sum_i (x_i - a_i) g_i$ on $B$, so as *germs*:
 
 $$
@@ -189,12 +189,12 @@ the derivation to $1 = 1 \cdot 1$ gives $D(1) = D(1) + D(1)$, so
 $D(1) = 0$, and constants are multiples of $1$, so all are killed.
 What a derivation killing constants *cannot do*: detect scale, every
 derivation annihilates exactly the functions' constant parts, which
-is why derivations on a polynomial algebra correspond to partial
+is why derivations on a [polynomial](/glossary/) algebra correspond to partial
 derivatives and nothing else.
 
 **4.** $f(x) = f(a) + (x - a)\,g(x)$ with $g(x) = \frac{f(x) -
 f(a)}{x - a}$ extended smoothly by $f'(a)$ at $a$: the smooth
-coefficient is $g_i = $ the $i$-th partial derivative at $a$, the
+coefficient is $g_i = $ the $i$-th [partial derivative](/glossary/) at $a$, the
 extension being smooth because $f$ is smooth. **5.** The fundamental
 theorem of calculus (constructing $g_i$ from the accumulated
 integral of $f'$) and differentiation under the integral sign
@@ -235,7 +235,7 @@ T_pM = \{ X: C^\infty_p(M) \to \mathbb{R} \mid X \text{ linear, } X([fg]) =
 X([f])\,[g](p) + [f](p)\,X([g]) \},
 $$
 
-the vector space of derivations at $p$, with pointwise operations: $(X +
+the [vector space](/glossary/) of derivations at $p$, with pointwise operations: $(X +
 Y)([f]) = X([f]) + Y([f])$ and $(\lambda X)([f]) = \lambda X([f])$. Each
 $X + Y$ and $\lambda X$ is again a derivation (the Leibniz rule is
 pointwise), so $T_pM$ is a vector space. Its elements are **tangent
@@ -378,7 +378,7 @@ Slot 4: the chain rule in coordinates -- the Jacobians of the transition maps co
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The derivations of the germ algebra at $p$: linear maps on germs satisfying the Leibniz rule. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian matrix of the transition map at $\varphi(p)$ -- the chain rule in coordinates.rem 2.2). **5.** n: the transport is a linear isomorphism.
+**1.** The derivations of the germ algebra at $p$: linear maps on germs satisfying the Leibniz rule. **2.** X maps to the list of X applied to the coordinate germs, an isomorphism onto R^n. **3.** A germ f maps to the i-th partial of f composed with phi inverse, at phi(p). **4.** By the Jacobian [matrix](/glossary/) of the transition map at $\varphi(p)$ -- the chain rule in coordinates.rem 2.2). **5.** n: the transport is a linear isomorphism.
 
 The trap is comparing tangent vectors from different charts componentwise: components are chart-relative, and the transition Jacobian of Theorem 2.2 must conjugate them -- skipping that change-of-basis law silently mixes vectors from incompatible bases, and the dimension claim then rests on notation rather than on the transport isomorphism.
 
@@ -628,7 +628,7 @@ transport of that shadow along charts.
 ### Where to go next
 
 - [Level 3C: Differential Forms](/17-core-course/3c-forms/) – forms as
-  determinant evaluators, the exterior derivative, and the coordinate
+  [determinant](/glossary/) evaluators, the exterior derivative, and the coordinate
   independence that makes them intrinsic, built on the differential of
   this page.
 - [Level 3A: Smooth Manifolds](/17-core-course/3a-manifolds/) – the charts,

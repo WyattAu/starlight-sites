@@ -9,11 +9,11 @@ description: "The accounting equation as an invariant, double-entry as the rule 
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "accounting", "url": "https://accounting.wyattau.com"}, {"name": "Foundations", "url": "https://accounting.wyattau.com/1-foundations"}]}
 </script>
 
-Foundations states the subject's structural facts and demonstrates each: the accounting equation
+Foundations states the subject's structural facts and demonstrates each: the [accounting equation](/glossary/)
 as an invariant, the debit-credit convention as the rule that preserves it transaction by
-transaction, and the trial balance as the check that the invariant survived posting.
+transaction, and the [trial balance](/glossary/) as the check that the invariant survived [posting](/glossary/).
 
-- **The accounting equation and double entry**; the invariant, the entry rule, worked
+- **The accounting equation and [double entry](/glossary/)**; the invariant, the entry rule, worked
   transactions showing each preservation.
 - **The trial balance**; striking it, reading it, and what it does and does not verify.
 
@@ -26,7 +26,7 @@ example before it is used anywhere else, so nothing must be taken on faith.
 
 ## What the track is for
 
-Every later mechanic; adjusting entries, closing entries, statement construction; is an
+Every later mechanic; [adjusting entries](/glossary/), [closing entries](/glossary/), statement construction; is an
 application of the structural facts this track establishes. The track is also where the subject's
 vocabulary is defined: debit and credit by their effect on the equation, not by rote; the trial
 balance as an invariant check rather than a ritual.

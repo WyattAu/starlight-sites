@@ -24,13 +24,13 @@ Reflects the shift toward cloud-native architectures and API-driven applications
 
 | #   | Category                                   | Root Cause                                            |
 | --- | ------------------------------------------ | ----------------------------------------------------- |
-| A01 | Broken Access Control                      | Missing authorization checks, IDOR                    |
-| A02 | Cryptographic Failures                     | Weak or missing encryption, exposed sensitive data    |
+| A01 | Broken Access Control                      | Missing [authorization](/glossary/) checks, IDOR                    |
+| A02 | Cryptographic Failures                     | Weak or missing [encryption](/glossary/), exposed sensitive data    |
 | A03 | Injection                                  | Unsanitized input in queries, commands, templates     |
 | A04 | Insecure Design                            | Missing threat modeling, abuse case analysis          |
 | A05 | Security Misconfiguration                  | Default configs, unnecessary features, verbose errors |
 | A06 | Vulnerable and Outdated Components         | Unaudited dependencies, known CVEs                    |
-| A07 | Identification and Authentication Failures | Weak passwords, broken session management             |
+| A07 | Identification and [Authentication](/glossary/) Failures | Weak passwords, broken session management             |
 | A08 | Software and Data Integrity Failures       | Insecure deserialization, unsigned updates            |
 | A09 | Security Logging and Monitoring Failures   | Insufficient logging, no alerting                     |
 | A10 | Server-Side Request Forgery (SSRF)         | Server coerced into making unauthorized requests      |
@@ -85,7 +85,7 @@ Compromised content, not just the user who clicks a crafted link.
 
 ### DOM-based XSS
 
-The vulnerability exists entirely in client-side JavaScript. The payload is manipulated in the DOM
+The [vulnerability](/glossary/) exists entirely in client-side JavaScript. The payload is manipulated in the DOM
 without being sent to the server.
 
 ```javascript
@@ -123,7 +123,7 @@ document.getElementById('output').textContent = userInput; // safe, no HTML pars
 document.getElementById('output').innerHTML = userInput; // UNSAFE
 ```
 
-**Content Security Policy (CSP)** is a secondary defense that mitigates the impact of XSS by
+**Content [Security Policy](/glossary/) (CSP)** is a secondary defense that mitigates the impact of XSS by
 Restricting which scripts can execute.
 
 ## Cross-Site Request Forgery (CSRF)
@@ -154,7 +154,7 @@ sequenceDiagram
 | Defense                    | Mechanism                                            | Effectiveness       |
 | -------------------------- | ---------------------------------------------------- | ------------------- |
 | SameSite cookie attribute  | Browser does not send cookies on cross-site requests | Strong (Lax/Strict) |
-| CSRF token                 | Hidden form field validated on submission            | Strong              |
+| CSRF [token](/glossary/)                 | Hidden form field validated on submission            | Strong              |
 | Custom request header      | JavaScript sets header, cross-origin cannot          | Strong (API-only)   |
 | Requiring user interaction | Re-authentication for sensitive actions              | Strong              |
 
@@ -198,7 +198,7 @@ Because the browser does not automatically attach custom headers to cross-origin
 
 ## SQL Injection
 
-SQL injection occurs when user input is concatenated into SQL queries without parameterization,
+[SQL injection](/glossary/) occurs when user input is concatenated into SQL queries without parameterization,
 Allowing an attacker to manipulate the query's logic.
 
 ### Types of SQL Injection
@@ -263,10 +263,10 @@ user = User.query.filter_by(username=username, password_hash=hash).first()
 
 **Additional defenses:**
 
-- **Least privilege**: Application database user should not have `DROP`, `ALTER` or `GRANT` permissions
+- **[Least privilege](/glossary/)**: Application database user should not have `DROP`, `ALTER` or `GRANT` permissions
 - **Allowlist input validation**: For known-format inputs (integers, UUIDs), validate format before
   querying
-- **WAF**: Web Application Firewall can block common injection patterns (but is not a substitute for
+- **WAF**: Web Application [Firewall](/glossary/) can block common injection patterns (but is not a substitute for
   parameterized queries)
 
 ## Cross-Origin Resource Sharing (CORS)
@@ -424,7 +424,7 @@ Content-Security-Policy: frame-ancestors 'self';
 ## Open Redirect
 
 Open redirect occurs when an application redirects to a user-supplied URL without validation.
-Attackers exploit this to phishing attacks, the redirect URL appears legitimate but sends the
+Attackers [exploit](/glossary/) this to [phishing](/glossary/) attacks, the redirect URL appears legitimate but sends the
 Victim to a malicious site.
 
 ```javascript
@@ -811,7 +811,7 @@ Tracing). The `DELETE` and `PUT` methods must require authentication and authori
 | Dynamic Application Security Testing     | DAST         | Running application | Exploitable vulnerabilities from outside            |
 | Interactive Application Security Testing | IAST         | During runtime      | Vulnerabilities with context (line number, request) |
 | Software Composition Analysis            | SCA          | During build        | Vulnerable dependencies (CVEs)                      |
-| Penetration Testing                      | Pentest      | Periodically        | Business-logic flaws, chained vulnerabilities       |
+| [Penetration Testing](/glossary/)                      | Pentest      | Periodically        | Business-logic flaws, chained vulnerabilities       |
 
 </div>
 
@@ -880,7 +880,7 @@ principles and practical applications.
 
 ## Intuition
 
-Web security is the practice of protecting web applications from attacks that exploit vulnerabilities in authentication, authorization, data handling, and configuration. The fundamental principle is defense in depth: no single control is sufficient, so security measures are layered. Input validation, output encoding, parameterized queries, and least privilege each address different attack vectors. Understanding how data flows through an application helps identify where trust boundaries are crossed.
+Web security is the practice of protecting web applications from attacks that exploit vulnerabilities in authentication, authorization, data handling, and configuration. The fundamental principle is [defense in depth](/glossary/): no single control is sufficient, so security measures are layered. Input validation, output encoding, parameterized queries, and least privilege each address different attack vectors. Understanding how data flows through an application helps identify where trust boundaries are crossed.
 
 ## Worked Examples
 

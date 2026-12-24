@@ -14,7 +14,7 @@ description: "Completeness lifted from the line to any space that wants it: Cauc
 </script>
 
 **The Defect.** Stage G spent completeness in its home territory, the
-line: Cauchy sequences converge, so Picard's iterates have a limit
+line: Cauchy sequences converge, so Picard's iterates have a [limit](/glossary/)
 and differential equations have solutions. But Picard's iterates were
 not numbers. They were *functions*, living in a space of continuous
 functions on an interval, and the proof quietly treated that space as
@@ -37,8 +37,8 @@ metrisability.</span>
 *The blur is deliberate: form your own reading of the page first, then
 click it.*
 
-**Scope.** Consumes Stage G (the Cauchy contract, uniform convergence)
-and 2A (open sets, continuity, compactness, connectedness). One
+**Scope.** Consumes Stage G (the Cauchy contract, uniform [convergence](/glossary/))
+and 2A (open sets, [continuity](/glossary/), [compactness](/glossary/), connectedness). One
 constructive centrepiece: the proof that $\mathcal{C}[0,1]$, the space
 of continuous functions under the sup-norm distance, is complete,
 which is exactly the licence Section 9 of Stage G borrowed. Baire's
@@ -70,14 +70,14 @@ $\varepsilon$. In the space of continuous functions on $[0, 1]$, the
 natural distance between functions $f, g$ is the sup-norm $d(f, g) :=
 \sup_{t} |f(t) - g(t)|$: the largest gap between their graphs. Your
 Cauchy contract then reads: functions whose pairwise gaps eventually
-stay under every tolerance. Whether they *converge* (to a function in
+stay under every tolerance. Whether they *converge* (to a [function](/glossary/) in
 the space, uniformly) is precisely the completeness question.
 
 </div>
 </details>
 
 **Definition (complete metric space).** A metric space $(X, d)$ is
-**complete** when every Cauchy sequence of points of $X$ converges to
+**complete** when every [Cauchy sequence](/glossary/) of points of $X$ converges to
 a point of $X$.
 
 **Theorem (instances).** $\mathbb{R}^n$ with its Euclidean distance is
@@ -85,10 +85,10 @@ complete; every closed subset of a complete space is complete in the
 inherited distance; and $\mathcal{C}[0, 1]$ with the sup-norm is
 complete.
 
-*Proof.* $\mathbb{R}^n$: a Cauchy sequence in $\mathbb{R}^n$ is
+*Proof.* $\mathbb{R}^n$: a Cauchy [sequence](/glossary/) in $\mathbb{R}^n$ is
 Cauchy coordinate by coordinate (each coordinate is dominated by the
 full distance), and each coordinate converges in $\mathbb{R}$ by
-Stage G; the limit vector is the limit. Closed subset: a Cauchy
+Stage G; the limit [vector](/glossary/) is the limit. Closed subset: a Cauchy
 sequence in the subset converges in the ambient space (completeness),
 and the limit lies in the subset because the subset is closed (2A:
 closed sets contain their limit points). $\mathcal{C}[0, 1]$: let
@@ -121,7 +121,7 @@ Cauchy sequences describe.
 The trap is assuming the naive reading suffices: the mistake is treating a surface-level answer as the mechanism. The naive reading is that completeness and closure are interchangeable; the mistake is forgetting that closedness localises the limit while completeness produces it.
 :::note[Quick check]
 
-1. (E) Verify that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies all three metric axioms, showing the triangle inequality step explicitly.
+1. (E) Verify that $d(x, y) = |x - y|$ on $\mathbb{R}$ satisfies all three metric axioms, showing the triangle [inequality](/glossary/) step explicitly.
 2. (E) Give the sup-distance on $\mathbb{R}^n$ and verify symmetry, naming the axiom that any norm-derived metric satisfies automatically.
 3. (M) Prove that a convergent sequence is Cauchy in any metric space, and explain why the converse needs completeness.
 4. (M) Prove that a closed subset of a complete space is complete, locating exactly where closedness enters the argument.
@@ -412,7 +412,7 @@ Each is Baire plus bookkeeping; none needs anything else.
 1. (E) Define nowhere dense, and give one set that is dense but meagre.
 2. (M) Formulate Baire's theorem, and say where completeness enters its proof.
 3. (H) Why must the escaping balls be chosen *closed*?
-4. (M) What does "second order" mean in the claim that Baire spends
+4. (M) What does "second order" [mean](/glossary/) in the claim that Baire spends
    completeness at second order?
 5. (E) Identify the three corollaries, and name their payees.
 6. (M) Prove that a closed ball in a complete space is complete.
@@ -460,7 +460,7 @@ The trap is proving Baire's theorem by intersecting two dense opens and generali
 ## 4. Metrisation: Which Topologies Come From a Distance
 
 2A defined continuity, compactness, and connectedness through open
-sets alone, with no distance anywhere. A topology that comes from a
+sets alone, with no distance anywhere. A [topology](/glossary/) that comes from a
 metric inherits everything Sections 1 to 3 proved, so the classifying
 question: which topologies arise from some metric?
 
@@ -471,7 +471,7 @@ the open $d$-balls are precisely $\tau$'s open sets.
 **The three counting/separation conditions.** A metrisable space must
 be: **Hausdorff** (distinct points sit in disjoint open sets: metric
 spaces separate points by ball radii); **first countable** (each
-point has a countable neighbourhood basis: the balls of radius
+point has a countable neighbourhood [basis](/glossary/): the balls of radius
 $1/k$); and, for the classical positive theorem, **regular** with a
 **countable base** (points and closed sets separate, and the whole
 topology is generated by countably many open sets).

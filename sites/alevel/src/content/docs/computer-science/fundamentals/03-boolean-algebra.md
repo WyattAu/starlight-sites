@@ -875,7 +875,7 @@ Covered. ✓
 3. Forgetting the $+c$ constant of integration in indefinite integrals, or misusing boundary
    conditions in definite integrals.
 
-4. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+4. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 ## Summary

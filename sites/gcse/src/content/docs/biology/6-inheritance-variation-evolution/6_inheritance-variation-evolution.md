@@ -22,14 +22,14 @@ categories:
 
 ## Inheritance, Variation, and Evolution
 
-> **Info:** Board Coverage AQA Paper 2 | Edexcel Paper 2 | OCR A Gateway B3 | WJEC B3
+> **Info:** Board Coverage AQA [Paper](/glossary/) 2 | Edexcel Paper 2 | OCR A Gateway B3 | WJEC B3
 >
 ## 1. DNA and Genetics
 
 ### 1.1 DNA Structure
 
 DNA (deoxyribonucleic acid) is a long molecule that carries the genetic code. It is found in the
-nucleus of cells and is organised into structures called **chromosomes**.
+[nucleus](/glossary/) of cells and is organised into structures called **chromosomes**.
 
 **Structure of DNA:**
 
@@ -59,7 +59,7 @@ from the backbone and pair with complementary bases on the opposite strand.
 
 ### 1.2 Genes and Chromosomes
 
-- A **gene** is a short section of DNA on a chromosome that codes for a specific protein (and
+- A **[gene](/glossary/)** is a short section of DNA on a [chromosome](/glossary/) that codes for a specific [protein](/glossary/) (and
   therefore a specific characteristic). The sequence of bases in a gene determines the sequence of
   amino acids in the protein, which determines the protein's shape and function.
 - Humans have 23 pairs of chromosomes (46 total). One of each pair comes from the mother and one
@@ -70,11 +70,11 @@ from the backbone and pair with complementary bases on the opposite strand.
 **Worked Example: Calculating the number of bases in DNA.**
 
 The human haploid genome contains approximately 3 billion base pairs. Since DNA is double-stranded,
-The total number of bases in one diploid cell is:
+The total number of bases in one diploid [cell](/glossary/) is:
 
 $3 \times 10^9 \times 2 = 6 \times 10^9$ bases (6 billion bases per diploid cell).
 
-If the average distance between bases is 0.34 nm, the total length of DNA in one cell is:
+If the [average](/glossary/) distance between bases is 0.34 nm, the total length of DNA in one cell is:
 
 $6 \times 10^9 \times 0.34 \times 10^{-9} \mathrm{ m} = 2.04 \mathrm{ m}$.
 
@@ -88,7 +88,7 @@ The genetic code in DNA is used to make proteins through a two-stage process:
 1. **Transcription:** The DNA code is copied into mRNA (messenger RNA) in the nucleus. RNA
    polymerase binds to the DNA and synthesises a complementary mRNA strand. The mRNA is a "working
    copy" of the gene that can leave the nucleus.
-2. **Translation:** The mRNA moves to a ribosome, where its code is read three bases at a time (each
+2. **[Translation](/glossary/):** The mRNA moves to a ribosome, where its code is read three bases at a time (each
    group of three bases is called a **codon**). Each codon specifies a particular amino acid.
    Transfer RNA (tRNA) molecules bring the correct amino acids, and they are joined together by
    peptide bonds to form a polypeptide chain. The chain folds into its functional protein shape.
@@ -191,7 +191,7 @@ Genetically identical offspring (clones).
 
 **Disadvantages:**
 
-- No genetic variation (vulnerable to disease and environmental change; if a disease kills one
+- No [genetic variation](/glossary/) (vulnerable to disease and environmental change; if a disease kills one
   individual, it can kill all of them)
 - Overcrowding and competition for resources
 
@@ -221,10 +221,10 @@ This shows how rapidly asexual reproduction can produce large numbers of organis
 - Salt: neutralises the negative charges on DNA, allowing it to clump together.
 - Detergent: breaks down the cell membranes and nuclear membranes, releasing the DNA.
 
-1. Filter the mixture to remove the pulp (cell debris, proteins, and other large molecules).
+1. Filter the [mixture](/glossary/) to remove the pulp (cell debris, proteins, and other large molecules).
 2. Add cold ethanol to the filtrate.
 
-- DNA is insoluble in cold ethanol, so it precipitates out of solution.
+- DNA is insoluble in cold ethanol, so it precipitates out of [solution](/glossary/).
 
 1. DNA precipitates out as a white, stringy substance that can be spooled onto a glass rod.
 
@@ -265,7 +265,7 @@ This shows how rapidly asexual reproduction can produce large numbers of organis
 
 ### 3.2 Genetic Crosses
 
-**Monohybrid crosses** investigate the inheritance of one characteristic.
+**Monohybrid crosses** investigate the [inheritance](/glossary/) of one characteristic.
 
 **Worked Example 1.** In pea plants, tall (T) is dominant over dwarf (t). Cross a heterozygous tall
 Plant with a dwarf plant.
@@ -283,11 +283,11 @@ Punnett square:
 
 </div>
 
-Genotypic ratio: 2 Tt : 2 tt (1:1)
+Genotypic [ratio](/glossary/): 2 Tt : 2 tt (1:1)
 
 Phenotypic ratio: 2 tall : 2 dwarf (1:1)
 
-Probability of tall offspring: 50%
+[Probability](/glossary/) of tall offspring: 50%
 
 **Worked Example 2.** Cystic fibrosis is caused by a recessive allele (f). Both parents are carriers
 (Ff).
@@ -456,7 +456,7 @@ from his mother, and there is a 50% chance she passes on the $X^h$ allele).
 
 - Diet (affecting height, weight, and health)
 - Climate (affecting skin colour through tanning)
-- Lifestyle (exercise affecting muscle mass, smoking affecting lung function)
+- Lifestyle (exercise affecting muscle [mass](/glossary/), smoking affecting lung function)
 - Accidents (scars, amputations)
 
 Most characteristics are determined by a combination of genetic and environmental factors (e.g.
@@ -472,20 +472,20 @@ Classify each characteristic as genetic (G), environmental (E), or both (B):
 - Scars: E (caused by injury)
 - Blood group: G (determined by genes)
 - Skin colour from tanning: E (caused by UV exposure)
-- Body mass: B (genes influence metabolism, diet and exercise affect actual mass)
+- Body mass: B (genes influence [metabolism](/glossary/), diet and exercise affect actual mass)
 - Hair colour: G (determined by genes, though it can change with age)
 - Accent: E (determined by environment)
 
 ### 4.2 Evolution by Natural Selection
 
-**Darwin's theory of natural selection:**
+**Darwin's theory of [natural selection](/glossary/):**
 
 1. Individuals within a species show variation (due to genetic differences).
 2. There is competition for limited resources (food, mates, territory).
 3. Individuals with characteristics better suited to the environment are more likely to survive and
    reproduce.
 4. They pass on their advantageous alleles to their offspring.
-5. Over many generations, the frequency of advantageous alleles increases in the population.
+5. Over many generations, the [frequency](/glossary/) of advantageous alleles increases in the population.
 6. The species evolves.
 
 **Key insight:** Natural selection does not act on genes directly; it acts on phenotypes (observable
@@ -673,7 +673,7 @@ Growth hormone, clotting factors).
   characteristics (e.g. Giraffes stretch their necks and pass this on) -- this is incorrect. Darwin
   proposed natural selection (giraffes with longer necks survive better and pass on the genes for
   longer necks).
-- **Forgetting that dominant does not mean more common.** A dominant allele is expressed when
+- **Forgetting that dominant does not [mean](/glossary/) more common.** A dominant allele is expressed when
   present, but it may be rare in the population (e.g., the allele for Huntington's disease is
   dominant but rare).
 - **Confusing the terms "gene" and "allele."** A gene is a section of DNA coding for a protein.
@@ -709,7 +709,7 @@ Growth hormone, clotting factors).
 
 10. Describe the binomial naming system and explain why it is useful for scientists worldwide.
 
-11. **(Higher Tier)** Explain why males are more likely to show sex-linked recessive conditions than
+11. **([Higher Tier](/glossary/))** Explain why males are more likely to show sex-linked recessive conditions than
     females, using a genetic cross to support your answer.
 
 12. **(Higher Tier)** Describe the process of selective breeding and explain two potential
@@ -966,7 +966,7 @@ ribosome.
 <details>
 <summary>Answer</summary>
 
-Transcription: The enzyme RNA polymerase binds to the DNA at the start of a gene. It unwinds the
+Transcription: The [enzyme](/glossary/) RNA polymerase binds to the DNA at the start of a gene. It unwinds the
 double helix and uses one strand as a template to build a complementary mRNA molecule. The base
 pairing rules are A-U (instead of A-T) and C-G. Once complete, the mRNA detaches and leaves the
 nucleus through a nuclear pore.

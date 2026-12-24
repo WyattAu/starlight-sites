@@ -221,7 +221,7 @@ $$
 ### 5.2 Cartesian form
 
 If $\mathbf{a} = \begin{pmatrix}a_1\\a_2\\a_3\end{pmatrix}$ and
-$\mathbf{d} = \begin{pmatrix}d_1\\d_2\\d_3\end{pmatrix}$ The parametric equations are:
+$\mathbf{d} = \begin{pmatrix}d_1\\d_2\\d_3\end{pmatrix}$ The [parametric equations](/glossary/) are:
 
 $$
 x = a_1 + \lambda d_1, \quad y = a_2 + \lambda d_2, \quad z = a_3 + \lambda d_3
@@ -1391,7 +1391,7 @@ The lines intersect at $\boxed{(1,0,0)}$.
 5. Forgetting the $+c$ constant of integration in indefinite integrals, or misusing boundary
    conditions in definite integrals.
 
-6. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+6. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 :::
 

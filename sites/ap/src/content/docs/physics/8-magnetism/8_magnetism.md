@@ -226,7 +226,7 @@ $$
 
 ## Faraday's Law
 
-Faraday's law states that a changing magnetic flux induces an EMF:
+[Faraday's law](/glossary/) states that a changing [magnetic flux](/glossary/) induces an EMF:
 
 $$
 \mathcal{E} = -\frac{d\Phi_B}{dt}
@@ -390,7 +390,7 @@ $$
 \frac{d^2Q}{dt^2} + \frac{1}{LC}Q = 0
 $$
 
-This is the equation for simple harmonic motion with angular frequency:
+This is the equation for [simple harmonic motion](/glossary/) with angular frequency:
 
 $$
 \omega = \frac{1}{\sqrt{LC}}, \qquad f = \frac{1}{2\pi\sqrt{LC}}
@@ -739,7 +739,7 @@ methods, and applications relevant to the specification.
 **Key concepts include:**
 
 - fundamental principles and equations
-- SI units and dimensional analysis
+- SI units and dimensional [analysis](/glossary/)
 - mathematical modelling of physical phenomena
 - experimental techniques and measurement
 - applications to real-world problems

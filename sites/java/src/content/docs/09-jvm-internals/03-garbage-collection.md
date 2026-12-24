@@ -19,7 +19,7 @@ description: "An object is garbage when it is no longer reachable from any live 
 
 ### What Is Garbage?
 
-An object is garbage when it is no longer reachable from any live thread through any chain of
+An [object](/glossary/) is garbage when it is no longer reachable from any live [thread](/glossary/) through any chain of
 References. The JVM determines this through **reachability analysis**, starting from a set of root
 Objects and tracing all objects transitively reachable from those roots.
 
@@ -28,9 +28,9 @@ Objects and tracing all objects transitively reachable from those roots.
 GC roots are the starting points for reachability analysis. An object is reachable if there is a
 Path from at least one GC root. The primary categories of GC roots:
 
-1. **Stack-local variables and method parameters**. References on the call stack of each thread.
-2. **Static fields**. References stored in class metadata (loaded by any class loader).
-3. **JNI references**. References held by native code through the Java Native Interface.
+1. **[Stack](/glossary/)-local variables and method parameters**. References on the call stack of each thread.
+2. **[Static](/glossary/) fields**. References stored in [class](/glossary/) metadata (loaded by any class loader).
+3. **JNI references**. References held by native code through the Java Native [Interface](/glossary/).
 4. **JNI global references**. Explicitly created global references in native code.
 5. **Thread objects**. Every live thread is a GC root (its stack contains references).
 6. **`final` fields** in objects reachable from roots (finalizers also contribute).
@@ -364,7 +364,7 @@ Metrics to watch:
 4. **Internal caches without eviction**, `HashMap` used as a cache without size limits or eviction
    policy.
 5. **`ThreadLocal` in thread pools**. Values not cleaned up when tasks complete.
-6. **String interning**. Interning unbounded unique strings.
+6. **[String](/glossary/) interning**. Interning unbounded unique strings.
 
 ### Detection with Heap Dumps
 
@@ -559,7 +559,7 @@ and is transparent to the application.
 -XX:StringDeduplicationAgeThreshold=3  # deduplicate strings promoted at least 3 GC cycles ago
 ```
 
-Deduplication works by maintaining a queue of candidate `String` objects. During a GC pause, the JVM
+Deduplication works by maintaining a [queue](/glossary/) of candidate `String` objects. During a GC pause, the JVM
 Compares the backing `byte[]` of candidate strings. If a duplicate is found, the JVM replaces the
 Duplicate's reference to point to the canonical array. The old array becomes garbage and is
 Collected in a subsequent GC cycle.
@@ -739,7 +739,7 @@ Normally unused because no system has 2^48 bytes of addressable memory) to store
 | ----- | -------------------------------------------------- |
 | 0-41  | Object address (4 TB addressable)                  |
 | 42-43 | Metadata (Finalizable, Remapped, Marked1, Marked0) |
-| 44-62 | Unused (reserved for future use)                   |
+| 44-62 | Unused (reserved for [future](/glossary/) use)                   |
 | 63    | Unused                                             |
 
 </div>
@@ -834,7 +834,7 @@ java -XX:+UseZGC \
 
 ## Intuition
 
-Garbage collection is the JVM's automatic memory manager. It traces from GC roots (stack variables, static fields, JNI references) to find all reachable objects, then reclaims memory from unreachable ones. The generational hypothesis says most objects die young, so the heap is split into young and old generations. The young generation uses a copying collector for speed, while the old generation uses a mark-sweep-compact collector for space efficiency. The goal is to maximize throughput while keeping pause times short.
+[Garbage collection](/glossary/) is the JVM's automatic memory manager. It traces from GC roots (stack variables, static fields, JNI references) to find all reachable objects, then reclaims memory from unreachable ones. The generational hypothesis says most objects die young, so the heap is split into young and old generations. The young generation uses a copying collector for speed, while the old generation uses a mark-sweep-compact collector for space efficiency. The goal is to maximize throughput while keeping pause times short.
 
 ## Worked Examples
 

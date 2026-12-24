@@ -16,7 +16,7 @@ description: "Study notes for Async Deep Dive with worked examples, practice pro
 
 ## The Future Trait
 
-The `Future` trait is the foundation of async programming in Rust. It represents a value that may
+The `Future` [trait](/glossary/) is the foundation of async programming in Rust. It represents a value that may
 Become available at some point in the future:
 
 ```rust
@@ -86,7 +86,7 @@ Executor                    Future                    Reactor
 ## How `async fn` Desugars
 
 An `async fn` compiles into a state machine. Each `.await` point becomes a state transition. The
-Compiler generates an anonymous enum type for the state machine:
+Compiler generates an anonymous [enum](/glossary/) type for the state machine:
 
 ```rust
 async fn fetch_data(url: &str) -> Result<String, Error> {
@@ -157,7 +157,7 @@ State is saved across yield points so execution can resume from where it left of
 ### Why Pin Exists
 
 The compiler-generated state machine for async blocks can contain self-referential data, a field
-that points to another field within the same struct. If the struct were moved, the pointer would
+that points to another field within the same [struct](/glossary/). If the struct were moved, the pointer would
 Become invalid. `Pin` prevents the wrapped value from being moved after it has been pinned.
 
 ```rust
@@ -185,7 +185,7 @@ impl SelfReferential {
 
 <div class="table-wrap">
 
-| Method         | Description                                            |
+| [Method](/glossary/)         | Description                                            |
 | -------------- | ------------------------------------------------------ |
 | `new(pointer)` | Creates a `Pin` from a pointer (requires `Unpin`)      |
 | `as_ref()`     | Returns `Pin<&T>`                                      |
@@ -214,7 +214,7 @@ let mut pinned = Box::pin(SelfReferential::new(String::from("hello")));
 
 ### Pin Projection
 
-`pin-project` is the standard crate for safely accessing fields of pinned structs:
+`pin-project` is the standard [crate](/glossary/) for safely accessing fields of pinned structs:
 
 ```toml
 [dependencies]
@@ -272,7 +272,7 @@ Tokio uses a multi-threaded work-stealing scheduler:
 └─────────────────────────────────────────┘
 ```
 
-Each worker thread has a local deque of tasks. When a worker exhausts its local queue, it steals
+Each worker [thread](/glossary/) has a local deque of tasks. When a worker exhausts its local queue, it steals
 Tasks from other workers' queues. This provides automatic load balancing.
 
 ### Task Scheduling
@@ -359,8 +359,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ### Drop-Based Cancellation
 
-In Rust, dropping a future cancels it. There is no explicit cancellation token, if you drop the
-`JoinHandle`. The task continues running but its result is ignored:
+In Rust, dropping a future cancels it. There is no explicit cancellation [token](/glossary/), if you drop the
+`JoinHandle`. The task continues running but its [result](/glossary/) is ignored:
 
 ```rust
 let handle = tokio::spawn(async {
@@ -406,7 +406,7 @@ handle.await?;
 Some async operations are cancellation-safe and some are not. An operation is cancellation-safe if
 Dropping it at any await point leaves the system in a consistent state:
 
-- **Cancellation-safe:** Reading from a channel, accepting a TCP connection
+- **Cancellation-safe:** Reading from a [channel](/glossary/), accepting a TCP connection
 - **Not cancellation-safe:** Writing to a channel (message may be partially sent), holding a lock
   across await points
 
@@ -662,8 +662,8 @@ Common non-`Send` types:
    critical section is short and synchronous.
 
 8. **Forgetting `move` in spawned tasks.** `tokio::spawn(async { ... })` captures variables by
-   reference by default. If the captured variable's lifetime is shorter than the task, you get a
-   compile error. Use `tokio::spawn(async move { ... })` to transfer ownership.
+   reference by default. If the captured variable's [lifetime](/glossary/) is shorter than the task, you get a
+   compile error. Use `tokio::spawn(async move { ... })` to transfer [ownership](/glossary/).
 
 9. **Task starvation.** A task that never yields (no `.await` in a loop) prevents other tasks on the
    same worker thread from running. Insert `.await` points in long-running loops using
@@ -851,7 +851,7 @@ async fn fetch_user(id: u64) -> Result<User, Error> {
 }
 ```
 
-The `#[instrument]` attribute creates a span that captures the function's arguments and measures
+The `#[instrument]` [attribute](/glossary/) creates a span that captures the function's arguments and measures
 Execution time.
 
 ### Inspecting Future State

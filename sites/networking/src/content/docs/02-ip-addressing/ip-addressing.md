@@ -22,8 +22,8 @@ categories:
 
 IP addressing is the mechanism by which hosts are identified and located on an IP network. Every
 Networked device must have an IP address to participate in IP communication. This section covers
-IPv4 and IPv6 addressing, subnetting, NAT, DHCP, and ARP -- the foundational addressing
-Infrastructure of the Internet.
+[IPv4](/glossary/) and [IPv6](/glossary/) addressing, subnetting, NAT, DHCP, and ARP -- the foundational addressing
+Infrastructure of the [Internet](/glossary/).
 
 ## IPv4 Address Structure
 
@@ -39,7 +39,7 @@ Bits:    [31    24][23    16][15     8][7      0]
 ```
 
 The total IPv4 address space is $2^{32} = 4,294,967,296$ addresses. This was considered sufficient
-in the 1970s but is grossly inadequate for today"s Internet, where every smartphone, server, VM, and
+in the 1970s but is grossly inadequate for today"s Internet, where every smartphone, [server](/glossary/), VM, and
 Container needs an address.
 
 ### Binary Representation
@@ -72,11 +72,11 @@ Quick reference for binary-to-decimal conversion:
 | --------------- | --------------------------------------------------------- |
 | 0.0.0.0         | Unspecified source (used in DHCP requests, default route) |
 | 127.0.0.1       | Loopback (localhost) -- packets never leave the host      |
-| 255.255.255.255 | Limited broadcast (all hosts on the local segment)        |
+| 255.255.255.255 | Limited [broadcast](/glossary/) (all hosts on the local segment)        |
 | 169.254.0.0/16  | Link-local (APIPA -- automatic when DHCP fails)           |
 | 224.0.0.0/4     | Multicast (224.0.0.0-239.255.255.255)                     |
 | 240.0.0.0/4     | Reserved (formerly Class E, 240.0.0.0-255.255.255.255)    |
-| 192.0.0.0/24    | IETF Protocol Assignments                                 |
+| 192.0.0.0/24    | IETF [Protocol](/glossary/) Assignments                                 |
 | 192.0.2.0/24    | Documentation (RFC 5737, TEST-NET-1)                      |
 | 198.51.100.0/24 | Documentation (RFC 5737, TEST-NET-2)                      |
 | 203.0.113.0/24  | Documentation (RFC 5737, TEST-NET-3)                      |
@@ -351,7 +351,7 @@ Maintaining a translation table to map return traffic.
 
 **SNAT (Source NAT):** Rewrites the source IP address of outgoing packets. This is the most common
 Form of NAT, used by home routers and corporate firewalls. The internal host 192.168.1.100 sends a
-Packet to 203.0.113.50; the NAT device rewrites the source to its public IP 203.0.113.1 and records
+[Packet](/glossary/) to 203.0.113.50; the NAT device rewrites the source to its public IP 203.0.113.1 and records
 the mapping.
 
 **DNAT (Destination NAT):** Rewrites the destination IP address of incoming packets. Used for port
@@ -364,7 +364,7 @@ IP, internal port) to (public IP, public port).
 **Static NAT:** A fixed, one-to-one mapping between a private IP and a public IP. Used for servers
 That need a consistent public IP address.
 
-**Double NAT:** NAT applied twice (e.g., ISP CGNAT + customer router NAT). Causes issues with
+**Double NAT:** NAT applied twice (e.g., ISP CGNAT + customer [router](/glossary/) NAT). Causes issues with
 Inbound connections, peer-to-peer protocols, and some games.
 
 ### NAT Translation Table Example
@@ -400,7 +400,7 @@ nft add rule nat prerouting iif eth0 tcp dport 80 dnat to 192.168.1.10:80
 
 1. **Breaks end-to-end connectivity.** Incoming connections cannot reach internal hosts unless
    explicitly forwarded. This breaks peer-to-peer protocols (BitTorrent, WebRTC, SIP).
-2. **Breaks protocols that embed IP addresses in the payload.** FTP active mode, SIP, and IPsec
+2. **Breaks protocols that embed IP addresses in the [payload](/glossary/).** FTP active mode, SIP, and IPsec
    (without NAT traversal) fail through NAT because the payload contains IP addresses that are not
    rewritten. ALGs (Application Layer Gateways) attempt to fix this but are often buggy.
 3. **Stateful.** NAT devices maintain per-connection state. High connection rates exhaust NAT
@@ -427,8 +427,8 @@ DHCP uses four messages to assign an address:
 
 1. **Discover (client to server, broadcast):** Client broadcasts DHCPDISCOVER to 255.255.255.255 on
    UDP port 67, seeking available DHCP servers. The source IP is 0.0.0.0 (unconfigured).
-2. **Offer (server to server, broadcast/unicast):** DHCP server responds with DHCPOFFER containing
-   an offered IP address, subnet mask, lease duration, and other options (gateway, DNS servers). The
+2. **Offer (server to server, broadcast/[unicast](/glossary/)):** DHCP server responds with DHCPOFFER containing
+   an offered IP address, subnet mask, lease duration, and other options ([gateway](/glossary/), DNS servers). The
    server may broadcast or unicast depending on the client's capabilities.
 3. **Request (client to server, broadcast):** Client broadcasts DHCPREQUEST to accept the offer. If
    multiple servers offered addresses, this implicitly declines the others.
@@ -527,7 +527,7 @@ apt install kea-dhcp4-server
 ## ARP (Address Resolution Protocol)
 
 ARP resolves IP addresses to MAC addresses on the local network segment. A host must know the
-Destination MAC address to construct an Ethernet frame. ARP is defined in RFC 826.
+Destination MAC address to construct an [Ethernet](/glossary/) frame. ARP is defined in RFC 826.
 
 ### ARP Operation
 
@@ -635,7 +635,7 @@ without a corresponding request. Some implementations ignore gratuitous ARPs as 
 
 ### ARP Spoofing
 
-ARP has no authentication. Any host on the local segment can send a forged ARP reply claiming to be
+ARP has no [authentication](/glossary/). Any host on the local segment can send a forged ARP reply claiming to be
 another IP address. This is called **ARP spoofing** or **ARP poisoning** and enables:
 
 - **Man-in-the-middle attacks:** The attacker claims to be the default gateway, intercepting all
@@ -653,7 +653,7 @@ Mitigations include:
 
 ## IPv6 Addressing
 
-IPv6 addresses are **128 bits**, represented as eight groups of four hexadecimal digits separated by
+IPv6 addresses are **128 bits**, represented as eight groups of four [hexadecimal](/glossary/) digits separated by
 Colons:
 
 ```
@@ -789,11 +789,11 @@ DNS64 synthesizes AAAA records for IPv4-only hosts by embedding the IPv4 address
    is not assignable to a host. The first usable host is 192.168.1.1.
 
 3. **NAT is not a security feature.** NAT provides accidental address obscurity but does not provide
-   security. A stateful firewall provides security. NAT without a firewall provides no meaningful
+   security. A stateful [firewall](/glossary/) provides security. NAT without a firewall provides no meaningful
    protection against determined attackers. NAT was invented to address IPv4 address scarcity, not
    for security.
 
-4. **Forgetting about ARP when troubleshooting connectivity.** If you can ping by IP but not by
+4. **Forgetting about ARP when troubleshooting connectivity.** If you can [ping](/glossary/) by IP but not by
    name, that is a DNS problem. If you cannot ping a host on the same subnet, check ARP. If ARP
    shows an incomplete entry, the host may be down or a firewall is blocking ARP.
 
@@ -809,7 +809,7 @@ DNS64 synthesizes AAAA records for IPv4-only hosts by embedding the IPv4 address
 
 7. **Ignoring link-local addressing.** Link-local addresses (`169.254.0.0/16` in IPv4, `fe80::/10`
    in IPv6) are used for critical protocols (ARP in IPv4, NDP in IPv6, mDNS, LLMNR). If link-local
-   communication is blocked by a firewall or switch configuration, these protocols fail silently.
+   communication is blocked by a firewall or [switch](/glossary/) configuration, these protocols fail silently.
 
 8. **Subnet overlap in multi-NIC hosts.** If a host has interfaces on overlapping subnets (e.g.,
    eth0: 192.168.1.0/24 and eth1: 192.168.1.0/24), the routing table may route traffic out the wrong

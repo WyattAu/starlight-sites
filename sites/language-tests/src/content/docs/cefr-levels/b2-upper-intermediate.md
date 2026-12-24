@@ -46,7 +46,7 @@ The B2 level is the fourth level of CEFR. At this level, you can interact with a
 
 - Abstract concepts
 - Technical terminology
-- Formal register
+- Formal [register](/glossary/)
 
 ### Professional Communication
 

@@ -26,7 +26,7 @@ Elixir is a **functional, concurrent, general-purpose** programming language tha
 fault-tolerant applications by combining the battle-tested Erlang runtime with a modern,
 developer-friendly syntax inspired by Ruby.
 
-Elixir programs are compiled to BEAM bytecode and run as lightweight processes that can number in
+Elixir programs are compiled to BEAM [bytecode](/glossary/) and run as lightweight processes that can number in
 the millions on a single machine. Each process is isolated, garbage-collected independently, and
 communicates through asynchronous message passing. This architecture makes Elixir suited
 for distributed systems, real-time applications, and high-availability services.
@@ -38,7 +38,7 @@ Key characteristics of Elixir:
 - **Fault-tolerant**: Supervision trees and the "let it crash" philosophy
 - **Immutable**: Data is never modified in place; transformations create new values
 - **Compiled**: Source is compiled to BEAM bytecode for fast execution
-- **Metaprogrammable**: Powerful macro system for compile-time code generation
+- **Metaprogrammable**: Powerful [macro](/glossary/) system for compile-time code generation
 
 ## History and Origins
 
@@ -58,7 +58,7 @@ language that would:
 1. **Preserve the Erlang VM's strengths**: Concurrency, distribution, fault tolerance, hot code
    swapping
 2. **Provide a modern syntax**: Inspired by Ruby, with minimal boilerplate and readability
-3. **Enable metaprogramming**: A Lisp-like macro system for extensibility
+3. **Enable [metaprogramming](/glossary/)**: A Lisp-like macro system for extensibility
 4. **Improve the developer experience**: Better tooling, documentation generation, testing
    frameworks
 
@@ -101,7 +101,7 @@ scheduler threads. Processes are scheduled across these threads using fair, pree
 with reductions-based time slicing. A "reduction" is a unit of work; each function call costs one
 reduction. When a process exhausts its reduction count, it is preempted.
 
-**Memory management**: Each process has its own heap and stack. Garbage collection is per-process --
+**Memory management**: Each process has its own heap and stack. [Garbage collection](/glossary/) is per-process --
 when a process terminates, its memory is immediately reclaimed. This eliminates stop-the-world GC
 pauses that plague JVM-based languages.
 
@@ -117,7 +117,7 @@ This enables zero-downtime deployments.
 
 ### Core Principles
 
-Elixir embraces functional programming with the following principles:
+Elixir embraces [functional programming](/glossary/) with the following principles:
 
 **Immutability**: All data in Elixir is immutable. When you "modify" a variable, you create a new
 binding pointing to a new value. The old value remains unchanged. This eliminates entire categories
@@ -130,11 +130,11 @@ new_list = [0 | list]
 # new_list is [0, 1, 2, 3]
 ```
 
-**First-class functions**: Functions are values that can be passed as arguments, returned from
+**[First-class functions](/glossary/)**: Functions are values that can be passed as arguments, returned from
 functions, and stored in data structures. Anonymous functions are created with `fn...end` or the `&`
 shorthand.
 
-**Pattern matching**: Instead of assignment, Elixir uses pattern matching with the `=` operator. The
+**[Pattern matching](/glossary/)**: Instead of assignment, Elixir uses pattern matching with the `=` operator. The
 left side is a pattern; the right side is a value. Elixir attempts to match the value against the
 pattern and binds any variables.
 
@@ -191,7 +191,7 @@ produce no side effects) are easier to test, reason about, and compose.
 
 ### Package Management: Hex
 
-**Hex** (hex.pm) is the package manager for the Erlang/Elixir ecosystem, analogous to npm for
+**Hex** (hex.pm) is the [package manager](/glossary/) for the Erlang/Elixir ecosystem, analogous to npm for
 Node.js or Cargo for Rust. It provides:
 
 - **Package repository**: Thousands of open-source packages hosted at hex.pm
@@ -340,7 +340,7 @@ xcode-select --install
 
 ## The IEx REPL
 
-IEx (Interactive Elixir) is the REPL that ships with Elixir. It is the primary tool for exploring
+IEx (Interactive Elixir) is the [REPL](/glossary/) that ships with Elixir. It is the primary tool for exploring
 the language, testing snippets, and debugging.
 
 ### Starting IEx
@@ -733,7 +733,7 @@ end
 
 ### Formatter
 
-Elixir ships with a built-in code formatter that enforces consistent style:
+Elixir ships with a built-in code [formatter](/glossary/) that enforces consistent style:
 
 ```elixir
 # mix format modifies files in place

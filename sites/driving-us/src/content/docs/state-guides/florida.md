@@ -58,7 +58,7 @@ From the official Florida Driver License Handbook:
   signs into distinct question banks, so study both.
 - Florida's insurance requirement: **PIP (Personal Injury Protection)**
   no-fault coverage, heavily tested.
-- Right-of-way at four-way stops, left turns, and pedestrians in
+- [Right-of-way](/glossary/) at four-way stops, left turns, and pedestrians in
   crosswalks.
 - Speed limits: 70 mph maximum on rural interstates, 30 mph business
   districts, 20 mph school zones.
@@ -97,7 +97,7 @@ From the official Florida Driver License Handbook:
 | TLSAE | Any | 4-hour course | First step for everyone |
 | Permit | 15 | 50-question test, 40 correct | Online option for teens |
 | Practice | 16 | 50 hours, 10 night | Parent-certified |
-| Intermediate | 16+ | Road test | 12-month hold |
+| Intermediate | 16+ | [Road test](/glossary/) | 12-month hold |
 | Curfew 16 | 16 | 6 a.m. - 11 p.m. | Work exceptions |
 | Curfew 17 | 17 | 5 a.m. - 1 a.m. | Work exceptions |
 | Full license | 18 | Time limits end | Clean record holds |
@@ -118,7 +118,7 @@ From the official Florida Driver License Handbook:
 | BAC adult | 0.08% |
 | BAC under 21 | 0.02% |
 | Rural interstate | 70 mph |
-| School zone | 20 mph |
+| [School zone](/glossary/) | 20 mph |
 | Insurance | PIP required (no-fault) |
 
 </div>

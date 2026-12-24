@@ -162,7 +162,7 @@ corruption, and political stagnation.
 - Falling crop prices and rising debt
 - High railroad shipping rates and monopolistic practices
 - Inadequate currency supply (favoured bimetallism -- adding silver to the money supply to create
-  inflation and ease debt burdens)
+  [inflation](/glossary/) and ease debt burdens)
 - Feeling of political powerlessness
 
 ### The Farmers' Alliance and the Populist Party
@@ -222,7 +222,7 @@ Period 6 (1865-1898) covers the **Gilded Age**, a period of massive economic gro
 
 **Immigration and nativism:** The wave of "new immigrants" from Southern and Eastern Europe (1880-1920) transformed American cities and culture, but also provoked nativist backlash. The tension between welcoming immigrants and restricting immigration is a recurring theme in American history.
 
-**The West as contested space:** Westward expansion after the Civil War involved the displacement of Native Americans, the enclosure of open range, and the establishment of new states. The "closing" of the frontier (1890) marked the end of one era and the beginning of another, America now had to look outward for expansion.
+**The West as contested space:** Westward expansion after the [Civil War](/glossary/) involved the displacement of Native Americans, the enclosure of open range, and the establishment of new states. The "closing" of the frontier (1890) marked the end of one era and the beginning of another, America now had to look outward for expansion.
 
 ## Common Pitfalls
 
@@ -235,6 +235,6 @@ Period 6 (1865-1898) covers the **Gilded Age**, a period of massive economic gro
 ## Cross-References
 
 - [Period 5 (1844-1877)](/history/3-period-5/period-5/): Shows the post-Civil War context that set the stage for industrialisation and westward expansion in the Gilded Age.
-- [Period 7 (1890-1945)](/history/5-period-7/period-7/): Explores the Progressive Era and world wars that emerged as responses to the problems of industrialisation.
+- [Period 7 (1890-1945)](/history/5-period-7/period-7/): Explores the [Progressive Era](/glossary/) and world wars that emerged as responses to the problems of industrialisation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of industrialisation and its consequences, identifying gaps in knowledge.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on Gilded Age politics, immigration, and economic growth.

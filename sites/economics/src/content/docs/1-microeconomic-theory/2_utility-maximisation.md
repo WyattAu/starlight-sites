@@ -18,14 +18,14 @@ description: "The consumer problem solved: Marshallian demand, indirect utility,
 
 ### 1. The Consumer Problem
 
-**Definition.** With wealth $w > 0$ and prices $p \gg 0$ (strictly positive), the budget set is
+**Definition.** With wealth $w > 0$ and prices $p \gg 0$ (strictly positive), the [budget set](/glossary/) is
 $B(p, w) = \{x \in \mathbb{R}^n_+ : p \cdot x \leq w\}$ and the consumer solves
 
 $$
 v(p, w) = \max_{x \in B(p,w)} u(x), \qquad x(p, w) \in \arg\max_{x \in B(p,w)} u(x).
 $$
 
-$v$ is the **indirect utility function**; $x(p, w)$ the **Marshallian** (uncompensated) demand.
+$v$ is the **[indirect utility](/glossary/) function**; $x(p, w)$ the **Marshallian** (uncompensated) demand.
 
 **Proposition 1.1 (Existence).** If $u$ is continuous and $p \gg 0$, $x(p,w)$ is nonempty.
 
@@ -39,7 +39,7 @@ infinite amounts of the free good.
 
 ### 2. The Expenditure Function and Shephard's Lemma
 
-**Definition.** The expenditure function solves the *dual* problem:
+**Definition.** The [expenditure function](/glossary/) solves the *dual* problem:
 
 $$
 e(p, u) = \min_{x} p \cdot x \quad \text{s.t.} \quad u(x) \geq u,
@@ -64,7 +64,7 @@ The second term vanishes: at the optimum, the bundle $h(p,u)$ reaches exactly ut
 (local nonsatiation means the constraint binds, $u(h(p,u)) = u$), so perturbing $h$ along
 $\partial h/\partial p_i$; which keeps utility *constant* to first order; cannot lower
 expenditure; the envelope condition gives $\sum_j p_j \, \partial h_j/\partial p_i = 0$.
-Formally this is the **envelope theorem**: the derivative of the value function with respect to a
+Formally this is the **[envelope theorem](/glossary/)**: the derivative of the value function with respect to a
 parameter equals the partial derivative of the objective, because the choice-adjustment term is
 orthogonal to the constraint at the optimum. $\blacksquare$
 

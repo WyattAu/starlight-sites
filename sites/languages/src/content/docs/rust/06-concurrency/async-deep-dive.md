@@ -663,7 +663,7 @@ Common non-`Send` types:
 
 8. **Forgetting `move` in spawned tasks.** `tokio::spawn(async { ... })` captures variables by
    reference by default. If the captured variable's lifetime is shorter than the task, you get a
-   compile error. Use `tokio::spawn(async move { ... })` to transfer ownership.
+   compile error. Use `tokio::spawn(async move { ... })` to transfer [ownership](/glossary/).
 
 9. **Task starvation.** A task that never yields (no `.await` in a loop) prevents other tasks on the
    same worker thread from running. Insert `.await` points in long-running loops using

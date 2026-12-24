@@ -32,7 +32,7 @@ Use the cross-references to link related concepts across subjects where applicab
 
 ## Overview
 
-This section provides comprehensive study materials and resources. Content is organised to build understanding progressively, from foundational concepts to advanced applications.
+This section provides comprehensive study materials and resources. Content is organised to [build](/glossary/) understanding progressively, from foundational concepts to advanced applications.
 
 ## Key Topics
 

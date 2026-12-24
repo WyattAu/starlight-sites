@@ -5,7 +5,7 @@ description: "This section covers kinematics concepts, definitions, and applicat
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers key physical principles, from classical mechanics to modern physics. Use the diagnostic tests to find out whether Kinematics needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers key physical principles, from classical mechanics to modern physics. Use the diagnostic tests to find out whether [Kinematics](/glossary/) needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Kinematics
 
@@ -18,7 +18,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

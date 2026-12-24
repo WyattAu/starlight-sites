@@ -43,7 +43,7 @@ categories:
 
 ## Why This Guide Exists
 
-Rust is a systems programming language that guarantees memory safety without garbage collection. Its ownership system, lifetimes, and borrow checker prevent entire classes of bugs, null pointer dereferences, dangling pointers, data races, and buffer overflows, at compile time. This safety comes with a steep learning curve, but the result is code that is both correct and fast.
+Rust is a systems programming language that guarantees memory safety without garbage collection. Its [ownership](/glossary/) system, lifetimes, and [borrow](/glossary/) checker prevent entire classes of bugs, null pointer dereferences, dangling pointers, data races, and buffer overflows, at compile time. This safety comes with a steep learning curve, but the [result](/glossary/) is code that is both correct and fast.
 
 This hub page maps every resource on this site. The learning path takes you from Rust's core ownership model through traits, async programming, and systems programming, building a thorough understanding of how Rust works and how to write idiomatic, safe code.
 
@@ -91,8 +91,8 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 
 ### Topic Notes
 
-- [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), move semantics, Copy trait, and Clone trait
-- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the borrow checker
+- [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), [move](/glossary/) semantics, [Copy](/glossary/) [trait](/glossary/), and [Clone](/glossary/) trait
+- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the [borrow checker](/glossary/)
 - [Ownership Transfer](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), function parameters, return values, and move vs copy
 - [Slice References](https://tools.wyattau.com/git/02-fundamentals/references/), string slices, array slices, and the &str type
 
@@ -108,14 +108,14 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 
 ## Lifetimes
 
-Lifetimes are Rust's way of tracking reference validity. Every reference has a lifetime, the scope for which it is valid. The compiler infers lifetimes in most cases, but sometimes you need to annotate them explicitly.
+Lifetimes are Rust's way of tracking reference validity. Every reference has a [lifetime](/glossary/), the scope for which it is valid. The compiler infers lifetimes in most cases, but sometimes you need to annotate them explicitly.
 
 ### Topic Notes
 
-- Lifetime Basics, lifetime elision rules, function signatures, and the 'static lifetime
+- Lifetime Basics, [lifetime elision](/glossary/) rules, function signatures, and the '[static lifetime](/glossary/)
 - [Struct Lifetimes](https://languages.wyattau.com/rust/02-ownership-borrowing/lifetimes/), storing references in structs and the need for lifetime annotations
 - [Lifetimes](/02-ownership-borrowing/lifetimes/), lifetime syntax, elision, and reference validity
-- Lifetime Bounds and Traits, where clauses, lifetime bounds, and the relationship between lifetimes and generics
+- [Lifetime Bounds](/glossary/) and Traits, where clauses, lifetime bounds, and the relationship between lifetimes and generics
 
 ### Key Concepts
 
@@ -129,14 +129,14 @@ Lifetimes are Rust's way of tracking reference validity. Every reference has a l
 
 ## Types and Data Structures
 
-Rust has a rich type system with structs, enums, tuples, arrays, vectors, and hash maps. Enums are algebraic data types, each variant can hold data, making them powerful for modeling state machines and recursive data structures.
+Rust has a rich type system with structs, enums, tuples, arrays, vectors, and hash maps. Enums are algebraic data types, each [variant](/glossary/) can hold data, making them powerful for modeling state machines and recursive data structures.
 
 ### Topic Notes
 
 - [Types and Variables](/01-fundamentals/types-and-variables/), scalar and compound types, variables, mutability, and shadowing
 - [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), field initialization, methods, associated functions, and tuple structs
-- [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and enum variants
-- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and destructuring
+- [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and [enum](/glossary/) variants
+- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and [destructuring](/glossary/)
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Vec, HashMap, HashSet, and BTreeMap
 - String Types, String vs &str, UTF-8, and string manipulation
 
@@ -144,7 +144,7 @@ Rust has a rich type system with structs, enums, tuples, arrays, vectors, and ha
 
 **Enums with data** are Rust's algebraic data types. An enum variant can hold values of different types: `enum Shape { Circle(f64), Rectangle(f64, f64), Triangle { base: f64, height: f64 } }`. This makes enums ideal for modeling domain states and recursive data structures like linked lists and trees.
 
-**Pattern matching** with `match` is exhaustive, the compiler ensures all variants are handled. Destructuring extracts data from enum variants and structs. Pattern matching is the primary way to handle conditional logic in Rust.
+**[Pattern matching](/glossary/)** with `match` is exhaustive, the compiler ensures all variants are handled. Destructuring extracts data from enum variants and structs. Pattern matching is the primary way to handle conditional logic in Rust.
 
 **String vs &str**, `String` is a heap-allocated, growable string that owns its data. `&str` is a string slice, a reference to a string stored elsewhere. Function parameters should take `&str` to accept both `String` and `&str` references.
 
@@ -156,20 +156,20 @@ Traits define shared behavior. A trait is a set of methods that a type can imple
 
 ### Topic Notes
 
-- [Traits and Generics](/05-traits-generics/traits-and-generics/), trait definitions, implementations, and generic type parameters
+- [Traits and Generics](/05-traits-generics/traits-and-generics/), trait definitions, implementations, and [generic](/glossary/) type parameters
 - Trait Basics, defining traits, implementing traits, and the trait bound syntax
-- Trait Objects, dynamic dispatch, the dyn keyword, and object safety
+- Trait Objects, [dynamic dispatch](/glossary/), the dyn keyword, and object safety
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/), generic functions, structs, enums, and monomorphization
 - Trait Features, default methods, associated types, and operator overloading
 - Common Traits, Display, Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash
 
 ### Key Concepts
 
-**Trait bounds** constrain generics to types that implement specific traits. `fn print_all<T: Display>(items: &[T])` requires `T` to implement `Display`. Multiple bounds use `+`: `T: Display + Clone`. The `where` clause provides an alternative syntax for complex bounds.
+**[Trait bounds](/glossary/)** constrain generics to types that implement specific traits. `fn print_all<T: Display>(items: &[T])` requires `T` to implement `Display`. Multiple bounds use `+`: `T: Display + Clone`. The `where` clause provides an alternative syntax for complex bounds.
 
 **Monomorphization**, Rust generates specialized code for each concrete type used with a generic function. This means generics have zero runtime cost, the compiler generates type-specific code at compile time. This is different from Java's type erasure.
 
-**Trait objects** (`dyn Trait`) enable dynamic dispatch, the method to call is determined at runtime using a vtable. Trait objects have a small runtime cost but enable heterogeneous collections: `Vec<Box<dyn Shape>>`. Not all traits are object-safe.
+**Trait objects** (`dyn Trait`) enable dynamic dispatch, the [method](/glossary/) to call is determined at runtime using a vtable. Trait objects have a small runtime cost but enable heterogeneous collections: `Vec<Box<dyn Shape>>`. Not all traits are object-safe.
 
 ---
 
@@ -179,7 +179,7 @@ Rust handles errors with `Result<T, E>` and `Option<T>`no exceptions. `Result` r
 
 ### Topic Notes
 
-- [Error Handling](/04-error-handling/error-handling/), panics versus recoverable errors, Result, and the ? operator
+- [Error Handling](/04-error-handling/error-handling/), panics versus recoverable errors, Result, and the [? operator](/glossary/)
 - Result and Option, creating, pattern matching, and unwrapping
 - The ? Operator, error propagation, the From trait, and ergonomic error handling
 - Custom Error Types, defining error types, the thiserror and anyhow crates
@@ -224,18 +224,18 @@ Rust is designed for systems programming, operating systems, device drivers, emb
 ### Topic Notes
 
 - [Unsafe Rust](https://languages.wyattau.com/rust/07-cargo-ecosystem/unsafe-rust/), unsafe blocks, raw pointers, and when to use unsafe
-- [Cargo and Ecosystem](/07-cargo-ecosystem/cargo-and-ecosystem/), the Cargo.toml manifest, dependency management, and crates.io
+- [Cargo and Ecosystem](/07-cargo-ecosystem/cargo-and-ecosystem/), the [Cargo](/glossary/).toml manifest, dependency management, and crates.io
 - FFI and Interop, extern "C", bindgen, and calling C from Rust
 - Memory Layout, repr, alignment, padding, and size
 - Embedded and No-std, no_std, embedded Rust, and bare-metal programming
 
 ### Key Concepts
 
-**Unsafe Rust** enables operations the borrow checker cannot verify: dereferencing raw pointers, calling unsafe functions, accessing mutable static variables, and implementing unsafe traits. Unsafe blocks do not disable the borrow checker, they add capabilities the compiler cannot verify.
+**[Unsafe Rust](/glossary/)** enables operations the borrow checker cannot verify: dereferencing raw pointers, calling unsafe functions, accessing mutable static variables, and implementing unsafe traits. Unsafe blocks do not disable the borrow checker, they add capabilities the compiler cannot verify.
 
 **FFI (Foreign Function Interface)** enables Rust to call C code and vice versa. `extern "C"` declares functions with C calling conventions. `bindgen` auto-generates Rust bindings from C headers. This enables gradual migration of C codebases to Rust.
 
-**No-std Rust** removes the standard library dependency, enabling Rust in environments without an OS: embedded systems, bootloaders, and kernel modules. The `core` crate provides fundamental types. The `alloc` crate adds heap allocation.
+**No-std Rust** removes the standard library dependency, enabling Rust in environments without an OS: embedded systems, bootloaders, and kernel modules. The `core` [crate](/glossary/) provides fundamental types. The `alloc` crate adds heap allocation.
 
 ---
 
@@ -285,7 +285,7 @@ Wyatt's Notes is a network of interconnected programming and study sites:
 
 ### How long does it take to learn Rust?
 
-Rust has the steepest learning curve of any mainstream language. Basic competence, writing programs that compile, takes 2–3 months. The ownership system requires a mental shift. Professional competence, writing idiomatic Rust with lifetimes, traits, and async, takes 6–12 months. The learning curve flattens significantly once ownership clicks.
+Rust has the steepest learning curve of any mainstream language. Basic competence, writing programs that compile, takes 2–3 months. The ownership system requires a mental shift. Professional competence, writing [idiomatic Rust](/glossary/) with lifetimes, traits, and async, takes 6–12 months. The learning curve flattens significantly once ownership clicks.
 
 ### What is the borrow checker?
 

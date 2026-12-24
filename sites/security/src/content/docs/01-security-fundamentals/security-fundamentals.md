@@ -17,13 +17,13 @@ description: "The CIA triad is the foundational model for information security. 
 
 ## The CIA Triad
 
-The CIA triad is the foundational model for information security. Every security control,
-Vulnerability, and threat maps to one or more of these three properties.
+The [CIA triad](/glossary/) is the foundational model for information security. Every security control,
+[Vulnerability](/glossary/), and threat maps to one or more of these three properties.
 
 ### Confidentiality
 
 Confidentiality ensures that data is accessible only to authorized parties. It is enforced through
-Encryption, access controls, and data classification.
+[Encryption](/glossary/), access controls, and [data classification](/glossary/).
 
 Mechanisms that enforce confidentiality:
 
@@ -31,17 +31,17 @@ Mechanisms that enforce confidentiality:
 
 | Mechanism             | Layer          | Example                           |
 | --------------------- | -------------- | --------------------------------- |
-| Encryption at rest    | Storage        | AES-256-GCM on disk, database TDE |
-| Encryption in transit | Network        | TLS 1.3, IPsec                    |
+| [Encryption at rest](/glossary/)    | Storage        | AES-256-GCM on disk, database TDE |
+| [Encryption in transit](/glossary/) | Network        | TLS 1.3, IPsec                    |
 | Access control lists  | Application    | File permissions, RBAC policies   |
-| Data masking          | Presentation   | Redacting PII in logs             |
+| [Data masking](/glossary/)          | Presentation   | Redacting PII in logs             |
 | Classification        | Organizational | Public, internal, confidential    |
 
 </div>
 
-Confidentiality is not binary. A system that encrypts data at rest but logs the plaintext to an
+Confidentiality is not binary. A system that encrypts data at rest but logs the [plaintext](/glossary/) to an
 Unsecured file has failed confidentiality. A system that uses AES-256 but stores the key alongside
-the ciphertext has failed confidentiality. The entire data lifecycle must be considered.
+the [ciphertext](/glossary/) has failed confidentiality. The entire data lifecycle must be considered.
 
 ### Integrity
 
@@ -61,8 +61,8 @@ Tampering and accidental corruption.
 </div>
 
 Integrity failures are often subtler than confidentiality failures. A single bit flip in a
-Configuration file can change a firewall rule. A modified dependency in a supply chain attack can
-Introduce a backdoor without changing any visible behavior. Integrity verification must be
+Configuration file can change a [firewall](/glossary/) rule. A modified dependency in a [supply chain attack](/glossary/) can
+Introduce a [backdoor](/glossary/) without changing any visible behavior. Integrity verification must be
 Continuous, not one-time.
 
 ### Availability
@@ -77,7 +77,7 @@ against both malicious attacks (DDoS) and operational failures (hardware faults,
 | DDoS flooding       | Rate limiting, anycast, scrubbing   | RFC 4732       |
 | Hardware failure    | Redundancy, failover, RAID          | N/A            |
 | Misconfiguration    | Infrastructure as code, peer review | N/A            |
-| Ransomware          | Backups, immutability, air-gapping  | NIST SP 800-34 |
+| [Ransomware](/glossary/)          | Backups, immutability, air-gapping  | NIST SP 800-34 |
 | Resource exhaustion | Quotas, auto-scaling, cgroups       | N/A            |
 
 </div>
@@ -97,12 +97,12 @@ Threats against a system into six classes, each mapping to a specific security v
 
 | Threat                      | STRIDE Category        | Security Impact | Example                                     |
 | --------------------------- | ---------------------- | --------------- | ------------------------------------------- |
-| Impersonating a user        | Spoofing               | Confidentiality | Stolen session token, forged certificate    |
-| Modifying data or code      | Tampering              | Integrity       | SQL injection, firmware modification        |
+| Impersonating a user        | Spoofing               | Confidentiality | Stolen session [token](/glossary/), forged certificate    |
+| Modifying data or code      | Tampering              | Integrity       | [SQL injection](/glossary/), firmware modification        |
 | Denying an action           | Repudiation            | Non-repudiation | Deleting audit logs, anonymous transactions |
 | Exposing information        | Information Disclosure | Confidentiality | Directory traversal, verbose errors         |
 | Denying service             | Denial of Service      | Availability    | SYN flood, resource exhaustion              |
-| Gaining unauthorized access | Elevation of Privilege | All three       | Kernel exploit, privilege escalation        |
+| Gaining unauthorized access | Elevation of Privilege | All three       | Kernel [exploit](/glossary/), privilege escalation        |
 
 </div>
 
@@ -180,7 +180,7 @@ it. Reducing the attack surface is one of the highest-leverage security activiti
 | ------------- | ---------------------------------------------- | -------------------------------------- |
 | Network       | Open ports, APIs, services                     | Close unused ports, firewall rules     |
 | Software      | Dependencies, libraries, frameworks            | Dependency auditing, minimal installs  |
-| User          | Employees, customers, third-party integrations | Principle of least privilege, training |
+| User          | Employees, customers, third-party integrations | Principle of [least privilege](/glossary/), training |
 | Physical      | Server room access, USB ports, printed docs    | Access controls, endpoint protection   |
 | Configuration | Default credentials, verbose errors, debug     | Hardening guides, config management    |
 
@@ -206,7 +206,7 @@ to a protected asset?** Each path represents a potential vulnerability.
 
 ## Risk Assessment
 
-Risk assessment is the process of identifying, analyzing, and prioritizing risks. It is the bridge
+[Risk assessment](/glossary/) is the process of identifying, analyzing, and prioritizing risks. It is the bridge
 between threat modeling and security investment.
 
 ### Risk Quantification
@@ -304,7 +304,7 @@ it to production. A database administrator should not be the sole reviewer of au
 
 ## Defense in Depth
 
-Defense in depth is the practice of layering multiple independent security controls so that no
+[Defense in depth](/glossary/) is the practice of layering multiple independent security controls so that no
 Single point of failure results in total compromise.
 
 ### The Onion Model
@@ -359,7 +359,7 @@ graph TD
 
 ## Zero Trust Architecture
 
-Zero trust is a security model that eliminates implicit trust based on network location. The
+[Zero trust](/glossary/) is a security model that eliminates implicit trust based on network location. The
 Traditional perimeter model assumes that everything inside the network is trustworthy and everything
 outside is not. Zero trust assumes that no network location, user, or device is inherently
 Trustworthy.
@@ -373,8 +373,8 @@ Trustworthy.
 4. **Access is determined by dynamic policy**: Based on identity, device posture, location, and data
    sensitivity.
 5. **The enterprise monitors and measures the integrity and security posture**: Continuous
-   verification, not one-time authentication.
-6. **All resource authentication and authorization are dynamic and strictly enforced**: Before and
+   verification, not one-time [authentication](/glossary/).
+6. **All resource authentication and [authorization](/glossary/) are dynamic and strictly enforced**: Before and
    during the session.
 7. **The enterprise collects as much information as possible about the current state**: Asset
    inventory, network traffic, user behavior.
@@ -411,7 +411,7 @@ encryption.
 
 ### Trust Boundaries
 
-A trust boundary is where the authority controlling the security policy changes. Trust boundaries
+A trust boundary is where the authority controlling the [security policy](/glossary/) changes. Trust boundaries
 Exist:
 
 - Between user and application (authentication)
@@ -471,7 +471,7 @@ And GCP each define shared responsibility models, but the general principle is:
 | Platform security | Hypervisor, host OS, managed services | Guest OS, application, data          |
 | Identity          | IAM service infrastructure            | User management, access policies     |
 | Data protection   | Encryption infrastructure             | Encryption keys, data classification |
-| Compliance        | SOC 2, ISO 27001 certification        | Customer-specific compliance         |
+| [Compliance](/glossary/)        | SOC 2, [ISO 27001](/glossary/) certification        | Customer-specific compliance         |
 
 </div>
 
@@ -503,7 +503,7 @@ Each of these is covered in detail in subsequent sections. See
 
 ### Common Vulnerabilities and Exposures (CVE)
 
-CVE is a dictionary of publicly known cybersecurity vulnerabilities. Each CVE entry is assigned a
+CVE is a dictionary of publicly known [cybersecurity](/glossary/) vulnerabilities. Each CVE entry is assigned a
 Unique identifier (e.g., CVE-2024-12345) and describes the vulnerability in standardized terms.
 
 CVE is maintained by MITRE Corporation under sponsorship of CISA. It is the industry-standard
@@ -592,7 +592,7 @@ Real security controls:
 
 ## Threat Intelligence
 
-Threat intelligence is information about threats and threat actors that helps organizations make
+[Threat intelligence](/glossary/) is information about threats and threat actors that helps organizations make
 Informed decisions about their security posture. It transforms raw indicators (IP addresses,
 Domains, file hashes) into actionable context (who is attacking, why, and how).
 
@@ -605,7 +605,7 @@ Domains, file hashes) into actionable context (who is attacking, why, and how).
 | Strategic   | High-level trends, motivations, TTPs of threat actors | Executives, board   | "State-sponsored actors targeting financial services" |
 | Operational | Specific campaigns, attacks, and imminent threats     | Security team       | "New campaign targeting VPN appliances"               |
 | Tactical    | TTPs (tactics, techniques, procedures)                | Security engineers  | MITRE ATT&CK mapping of recent breach                 |
-| Technical   | IOCs, signatures, YARA rules                          | Analysts, automated | Malware hashes, C2 domains, URLs                      |
+| Technical   | IOCs, signatures, YARA rules                          | Analysts, automated | [Malware](/glossary/) hashes, C2 domains, URLs                      |
 
 </div>
 
@@ -620,7 +620,7 @@ Domains, file hashes) into actionable context (who is attacking, why, and how).
 | AlienVault OTX                       | Technical           | Free      | Community-driven IOC sharing        |
 | Recorded Future                      | All types           | Paid      | Enterprise threat intelligence      |
 | Mandiant                             | Strategic, tactical | Paid      | APT tracking, incident analysis     |
-| VirusTotal                           | Technical           | Free/Paid | Malware analysis, hash lookup       |
+| VirusTotal                           | Technical           | Free/Paid | [Malware analysis](/glossary/), [hash](/glossary/) lookup       |
 | Shodan                               | Technical           | Free/Paid | Internet-facing exposure assessment |
 
 </div>
@@ -663,12 +663,12 @@ Leading indicators are more actionable because you can influence them before an 
 | --------------------------------------- | ------- | -------------------------------------------------- |
 | Mean Time to Patch (critical)           | Leading | Measures vulnerability management effectiveness    |
 | Percentage of systems with MFA          | Leading | Measures authentication posture                    |
-| Phishing simulation click rate          | Leading | Measures security awareness effectiveness          |
+| [Phishing](/glossary/) simulation click rate          | Leading | Measures security awareness effectiveness          |
 | Percentage of dependencies up to date   | Leading | Measures supply chain hygiene                      |
 | Mean Time to Detect (MTTD)              | Lagging | Measures detection capability                      |
 | Mean Time to Respond (MTTR)             | Lagging | Measures response effectiveness                    |
 | Number of high/critical vulnerabilities | Lagging | Measures exposure (trending downward is good)      |
-| Failed authentication attempts          | Leading | Indicates brute-force activity and password policy |
+| Failed authentication attempts          | Leading | Indicates brute-force activity and [password policy](/glossary/) |
 
 </div>
 
@@ -738,9 +738,9 @@ at the end:
 | Requirements    | Security requirements, threat model             | Security user stories            |
 | Design          | Architecture review, security patterns          | Secure design document           |
 | Implementation  | Secure coding standards, code review            | Reviewed, scanned code           |
-| Testing         | SAST, DAST, penetration testing                 | Test reports, vulnerability list |
+| Testing         | SAST, DAST, [penetration testing](/glossary/)                 | Test reports, vulnerability list |
 | Deployment      | Infrastructure hardening, secret management     | Hardened configuration           |
-| Operations      | Monitoring, incident response, patch management | Operational runbooks             |
+| Operations      | Monitoring, [incident response](/glossary/), [patch management](/glossary/) | Operational runbooks             |
 | Decommissioning | Secure data disposal, credential revocation     | Disposal certificate             |
 
 </div>
@@ -759,7 +759,7 @@ Guidelines (recommended practices), and procedures (step-by-step instructions).
 | ------------- | ------------------------------------------------ | --------------------------------------------------------------- |
 | Policy        | What must be done and why (management directive) | "All data classified as confidential must be encrypted at rest" |
 | Standard      | What must be done (technical requirement)        | "AES-256-GCM for data at rest encryption"                       |
-| Guideline     | What should be done (recommended best practice)  | "Use Argon2id for password hashing"                             |
+| Guideline     | What should be done (recommended best practice)  | "Use Argon2id for [password hashing](/glossary/)"                             |
 | Procedure     | How to do it (step-by-step instructions)         | "How to rotate database credentials"                            |
 
 </div>
@@ -876,7 +876,7 @@ Protect against:
 - Authorized users who misuse their access
 - SQL injection (the attacker is the application, which is authorized)
 - Client-side attacks (XSS steals data after decryption in the browser)
-- Key compromise (encryption is only as strong as key management)
+- Key compromise (encryption is only as strong as [key management](/glossary/))
 - Metadata exposure (who communicated, when, how much data)
 
 ### Pitfall 6: Ignoring the Human Factor
@@ -924,13 +924,13 @@ Security controls.
 ### Pitfall 12: Ignoring Physical Security
 
 Physical access trumps almost all technical controls. An attacker with physical access to a server
-can boot from a live USB, modify the bootloader, install a hardware keylogger, or steal the Drive.
+can boot from a live USB, modify the bootloader, install a hardware [keylogger](/glossary/), or steal the Drive.
 Server room access controls, visitor logging, and hardware security modules (HSMs) are not Optional.
 :::
 
 :::note
 Architecture), ISO/IEC 27001 (Information Security Management), OWASP Testing Guide v4, MITRE ATT&CK
-Framework, CISA Known Exploited Vulnerabilities Catalog, ISO/IEC 27005 (Risk Management).
+Framework, CISA Known Exploited Vulnerabilities Catalog, ISO/IEC 27005 ([Risk Management](/glossary/)).
 
 ## Summary
 
@@ -974,7 +974,7 @@ Security is fundamentally about managing risk in a world where attackers only ne
 
 The most important mental model in security is defence in depth: layering multiple independent controls so that no single failure leads to total compromise. A firewall without encryption is useless (an attacker who breaches the network sees everything). Encryption without access control is useless (anyone with the key can read the data). Access control without audit logging is useless (you can't detect misuse). Each layer catches what the previous layer missed. This is why the perimeter model ("everything inside the network is safe") failed, attackers who breach the perimeter have unrestricted access. Zero trust ("verify everything, trust nothing") is the modern response: authenticate and authorize at every access point, not just the front door.
 
-The human element is often the weakest link and the hardest to control. Technical controls are necessary but insufficient without a security-aware culture. The most common attack vectors, phishing, social engineering, misconfigurations, exploit human behaviour, not software vulnerabilities. This is why security awareness training, phishing simulations, and usable security design matter as much as firewalls and encryption. The goal is to make the secure choice the easy choice, so that users don't route around controls using personal devices, unapproved tools, or shared credentials. Security that is too difficult to use correctly will be used incorrectly.
+The human element is often the weakest link and the hardest to control. Technical controls are necessary but insufficient without a security-aware culture. The most common attack vectors, phishing, [social engineering](/glossary/), misconfigurations, exploit human behaviour, not software vulnerabilities. This is why security awareness training, phishing simulations, and usable security design matter as much as firewalls and encryption. The goal is to make the secure choice the easy choice, so that users don't route around controls using personal devices, unapproved tools, or shared credentials. Security that is too difficult to use correctly will be used incorrectly.
 
 ## Common Mistakes
 

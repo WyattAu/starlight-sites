@@ -80,7 +80,7 @@ The **central bank** (Bank of England, ECB, Federal Reserve) performs:
 
 2. **Banker to the government**: manages government accounts, conducts debt issuance
 
-3. **Monetary policy**: sets interest rates, conducts open market operations to control the money
+3. **[Monetary policy](/glossary/)**: sets interest rates, conducts open market operations to control the money
    supply and achieve the inflation target
 
 4. **Financial stability**: regulates and supervises banks, manages systemic risk (macroprudential
@@ -105,7 +105,7 @@ Markets to prevent fire sales), and lender of last resort (supporting commercial
 **Evaluation, independence vs accountability:** Central bank independence (adopted by the BoE
 In 1997) is argued to improve policy credibility and anchor inflation expectations. However, critics
 Argue that unelected officials setting interest rates is democratically illegitimate, and that QE
-Decisions (which redistribute wealth and affect government borrowing costs) are fiscal policy by
+Decisions (which redistribute wealth and affect government borrowing costs) are [fiscal policy](/glossary/) by
 another name. During the 2022 cost-of-living crisis, the BoE faced criticism for being slow to raise
 Rates despite inflation exceeding 10%, raising questions about whether independence truly delivers
 Better outcomes.
@@ -310,7 +310,7 @@ Understanding of each pathway:
 
 1. **Interest rate channel (cost of borrowing):** Higher policy rates increase commercial banks'
    funding costs, which are passed on to households (mortgages, personal loans, credit cards) and
-   firms (business loans, overdrafts). The effect depends on the _interest elasticity of investment_
+   firms (business loans, overdrafts). The effect depends on the _interest [elasticity](/glossary/) of investment_
 investment is more responsive to rate changes when firms are highly leveraged and when rates
    rise from a low base. In the UK, approximately 35% of mortgages are variable-rate, so rate
    changes transmit relatively quickly to household disposable income.

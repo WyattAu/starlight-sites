@@ -21,10 +21,10 @@ tags:
 
 Attempt these from memory *before* reading.
 
-- What does it mean for $X : \Omega \to \mathbb{R}$ to be a random variable?
+- What does it [mean](/glossary/) for $X : \Omega \to \mathbb{R}$ to be a [random variable](/glossary/)?
   Which part is the "random" part?
-- State three properties of a cumulative distribution function.
-- What is the difference between a discrete and a continuous random variable?
+- State three properties of a cumulative distribution [function](/glossary/).
+- What is the difference between a discrete and a continuous random [variable](/glossary/)?
 - Name a distribution that is neither.
 - What is a moment generating function, and what is it for?
 
@@ -34,7 +34,7 @@ answer wrongly -- the randomness is in $\Omega$ and $P$, not in $X$.
 ## Motivation: a random variable is not random
 
 The name is a historical accident, and it causes real confusion. A random
-variable is a **deterministic function** from the sample space to the real
+variable is a **deterministic function** from the [sample space](/glossary/) to the real
 numbers. Nothing about it is random.
 
 The randomness lives in the *outcome*: roll a die and you get a number, and the
@@ -45,7 +45,7 @@ known -- it is $\omega$ that was uncertain.
 
 **Why measurability is the definition.** Writing $P(X \le x)$ is shorthand for
 $P({\omega : X(\omega) \le x})$, and that set has to be in
-$\mathcal{F}$ or the probability is undefined. So $X$ must be *measurable*:
+$\mathcal{F}$ or the [probability](/glossary/) is undefined. So $X$ must be *measurable*:
 preimages of Borel sets must be events. That single requirement is the whole
 definition, and it is not technicality for its own sake -- it is what stops you
 asking probability questions about sets that cannot be measured (recall the
@@ -75,7 +75,7 @@ $$
 _Proof._ (1) If $a \leq b$ Then ${X \leq a} \subseteq {X \leq b}$ So
 $F(a) = P(X \leq a) \leq P(X \leq b) = F(b)$ by Proposition 1.1(3).
 
-(2) As $x \to -\infty$ The events ${X \leq x}$ decrease to $\emptyset$ So by continuity from above
+(2) As $x \to -\infty$ The events ${X \leq x}$ decrease to $\emptyset$ So by [continuity](/glossary/) from above
 of probability measures, $F(x) \to 0$. As $x \to +\infty$ The events increase to $\Omega$ So
 $F(x) \to 1$.
 
@@ -87,7 +87,7 @@ $\blacksquare$
 A random variable is **discrete** if its range is countable. The **probability mass function (PMF)**
 is $p_X(x) = P(X = x)$.
 
-**Definition (Expected Value).** For a discrete random variable:
+**Definition ([Expected Value](/glossary/)).** For a discrete random variable:
 
 $$
 E[X] = \sum_{x} x\, p_X(x)
@@ -95,7 +95,7 @@ $$
 
 Provided the sum converges absolutely.
 
-**Definition (Variance).** $\mathrm{Var}(X) = E[(X - \mu)^2] = E[X^2] - (E[X])^2$ where $\mu = E[X]$.
+**Definition ([Variance](/glossary/)).** $\mathrm{Var}(X) = E[(X - \mu)^2] = E[X^2] - (E[X])^2$ where $\mu = E[X]$.
 
 **Proposition 2.2 (Linearity of Expectation).** $E[aX + bY] = aE[X] + bE[Y]$ for any random
 variables $X$, $Y$ and constants $a$, $b$.
@@ -133,7 +133,7 @@ $$
 | Distribution       | PMF                             | $E[X]$    | $\mathrm{Var}(X)$ |
 | ------------------ | ------------------------------- | --------- | ---------------- |
 | Bernoulli$(p)$     | $p^x(1-p)^{1-x}$, $x \in {0,1}$ | $p$       | $p(1-p)$         |
-| Binomial$(n,p)$    | $\binom{n}{x}p^x(1-p)^{n-x}$    | $np$      | $np(1-p)$        |
+| [Binomial](/glossary/)$(n,p)$    | $\binom{n}{x}p^x(1-p)^{n-x}$    | $np$      | $np(1-p)$        |
 | Poisson$(\lambda)$ | $e^{-\lambda}\lambda^x / x!$    | $\lambda$ | $\lambda$        |
 | Geometric$(p)$     | $(1-p)^{x-1}p$, $x \geq 1$        | $1/p$     | $(1-p)/p^2$      |
 
@@ -173,7 +173,7 @@ $$
 
 _Proof._
 $M_X(t) = \int_{-\infty}^{\infty} e^{tx} \frac{1}{\sigma\sqrt{2\pi}} e^{-(x-\mu)^2/(2\sigma^2)}\, dx$.
-Completing the square in the exponent and evaluating the Gaussian integral gives the result.
+[Completing the square](/glossary/) in the [exponent](/glossary/) and evaluating the Gaussian [integral](/glossary/) gives the result.
 $\blacksquare$
 
 ### 2.6 Moment Generating Functions
@@ -188,7 +188,7 @@ Furthermore, $E[X^n] = M_X^{(n)}(0)$.
 
 A random variable is a function that converts uncertain outcomes into numbers, making it possible to compute averages, variances, and probabilities of numerical events. The cumulative distribution function $F_X(x) = P(X \leq x)$ tells you the probability that $X$ falls at or below a given value, and it completely determines the distribution of $X$. For discrete random variables, the probability mass function gives the probability at each point. For continuous random variables, the probability density function gives the "rate" at which probability accumulates, and probabilities are computed by integrating.
 
-Expected value is the long-run average: if you repeated an experiment infinitely many times and averaged the results, the expected value is what you would converge to. Variance measures spread around the mean. The normal distribution is special because the central limit theorem shows that sums of many independent random variables, regardless of their original distribution, tend toward a normal distribution. Moment generating functions encode all moments of a distribution into a single function, and they convert the hard operation of convolution (adding independent random variables) into the easy operation of multiplication.
+Expected value is the long-run average: if you repeated an experiment infinitely many times and averaged the results, the expected value is what you would converge to. Variance measures spread around the mean. The [normal distribution](/glossary/) is special because the central [limit](/glossary/) theorem shows that sums of many independent random variables, regardless of their original distribution, tend toward a normal distribution. Moment generating functions encode all moments of a distribution into a single function, and they convert the hard operation of convolution (adding independent random variables) into the easy operation of multiplication.
 
 ### 2.8 Worked Examples
 
@@ -253,12 +253,12 @@ heavy-tailed distribution in statistics.
 ## Common Mistakes
 
 **Mistake 1: Confusing $P(A|B)$ with $P(B|A)$.**
-The conditional probability $P(A|B) = P(A \cap B)/P(B)$ is not the same as $P(B|A) = P(A \cap B)/P(A)$. These are equal only when $P(A) = P(B)$. A common error is to assume that if $P(A|B)$ is high, then $P(B|A)$ is also high. This is the basis of the prosecutor's fallacy.
+The [conditional probability](/glossary/) $P(A|B) = P(A \cap B)/P(B)$ is not the same as $P(B|A) = P(A \cap B)/P(A)$. These are equal only when $P(A) = P(B)$. A common error is to assume that if $P(A|B)$ is high, then $P(B|A)$ is also high. This is the [basis](/glossary/) of the prosecutor's fallacy.
 
 **Mistake 2: Assuming that independence implies uncorrelatedness.**
 If two random variables $X$ and $Y$ are independent, then they are uncorrelated (their covariance is zero). However, the converse is not true: uncorrelated variables can be dependent. For example, let $X$ be uniform on ${-1, 0, 1}$ and $Y = X^2$. Then $X$ and $Y$ are uncorrelated but not independent.
 
-**Mistake 3: Forgetting Bayes' theorem.**
+**Mistake 3: Forgetting [Bayes' theorem](/glossary/).**
 Bayes' theorem states that $P(A|B) = P(B|A)P(A)/P(B)$. A common mistake is to ignore the prior $P(A)$ and the evidence $P(B)$, leading to incorrect updates of probabilities. Always use the full form of Bayes' theorem when updating beliefs based on new evidence.
 
 **Mistake 4: Confusing the expectation of a product with the product of expectations.**

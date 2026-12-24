@@ -43,7 +43,7 @@ light is a transverse wave.
 
 - Wavelength $\lambda$: distance between successive crests (m)
 - Frequency $f$: number of complete oscillations per second (Hz)
-- Amplitude $A$: maximum displacement from equilibrium (m)
+- Amplitude $A$: maximum displacement from [equilibrium](/glossary/) (m)
 - Period $T$: time for one complete oscillation (s)
 
 **Wave Equation:**
@@ -212,7 +212,7 @@ Sound is a longitudinal mechanical wave. It requires a medium.
 
 **Speed of sound:** Approximately $343 \mathrm{ m/s}$ in air at $20°C$.
 
-**Intensity:** $I = \dfrac{P}{A}$ (power per unit area).
+**Intensity:** $I = \dfrac{P}{A}$ ([power](/glossary/) per unit area).
 
 **Intensity level (decibels):**
 

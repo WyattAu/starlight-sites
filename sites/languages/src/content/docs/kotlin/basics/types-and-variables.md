@@ -97,7 +97,7 @@ val flag = true            // inferred: Boolean
 val items = listOf(1, 2)   // inferred: List<Int>
 ```
 
-Type inference does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
+[Type inference](/glossary/) does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
 Compile time.
 
 ```kotlin

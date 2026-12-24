@@ -27,7 +27,7 @@ overloaded in Git terminology, see [Git Objects](/git/02-fundamentals/git-object
 
 1. **The Working Directory** (also called the **working tree**). The actual files on disk.
 2. **The Index** (also called the **staging area** or **cache**). A binary file at `.git/index`
-   that encodes a snapshot of what the _next_ commit will contain.
+   that encodes a snapshot of what the _next_ [commit](/glossary/) will contain.
 3. **The Repository** (the `.git/` directory). The committed history, stored as a directed acyclic
    graph of objects.
 
@@ -65,7 +65,7 @@ to disk.
 
 ### Key Properties
 
-- **Mutable**: You can edit files freely. Git does not track changes until you explicitly stage
+- **Mutable**: You can edit files freely. Git does not track changes until you explicitly [stage](/glossary/)
   them.
 - **Possibly dirty**: The working directory can differ from both the index and the HEAD commit. The
   difference between the working directory and the index is what `git diff` shows by default.
@@ -109,7 +109,7 @@ contains:
 | ---------- | ----------------------------------------------------------- |
 | Header     | Signature (`DIRC`), version (2, 3, or 4), number of entries |
 | Entries    | Sorted list of `(pathname, stat info, SHA-1, stage)` tuples |
-| Extensions | Optional: tree cache, untracked cache, conflict markers     |
+| Extensions | Optional: tree cache, untracked cache, [conflict](/glossary/) markers     |
 | Checksum   | SHA-1 of all preceding content                              |
 
 </div>
@@ -120,7 +120,7 @@ Each entry contains:
 - **Stat information**: File mode (regular file, symlink, executable), size, mtime. Used by Git to
   skip `stat()` calls during `git status` (the "racy git" problem).
 - **SHA-1**: The hash of the blob object this entry points to.
-- **Stage**: Used during merge conflicts (stage 1 = base, stage 2 = ours, stage 3 = theirs).
+- **Stage**: Used during [merge](/glossary/) conflicts (stage 1 = base, stage 2 = ours, stage 3 = theirs).
 
 ### Why a Separate Staging Area?
 
@@ -162,7 +162,7 @@ is the most important reference in this guide:
 | Command                       | From → To                                     | Effect                                                                        |
 | ----------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------- |
 | `git init`                    |, → Repository + Working Directory            | Creates empty repository and working directory                                |
-| `git clone`                   | Remote → Repository → Working Directory       | Copies remote repository and checks out default branch                        |
+| `git clone`                   | [Remote](/glossary/) → Repository → Working Directory       | Copies remote repository and checks out default [branch](/glossary/)                        |
 | `git add <file>`              | Working Directory → Index                     | Computes blob hash, updates index entry                                       |
 | `git add -p <file>`           | Working Directory → Index (partial)           | Stages selected hunks only                                                    |
 | `git rm <file>`               | Working Directory + Index →,                 | Removes from index and working directory                                      |
@@ -179,7 +179,7 @@ is the most important reference in this guide:
 | `git reset --soft HEAD~1`     | HEAD → Repository (move)                      | Moves branch pointer back; index and working directory unchanged              |
 | `git reset --mixed HEAD~1`    | HEAD → Repository + Index                     | Moves branch pointer back and resets index                                    |
 | `git reset --hard HEAD~1`     | HEAD → Repository + Index + Working Directory | **Destructive**: moves branch back, resets index and discards working changes |
-| `git stash`                   | Working Directory + Index → Stash stack       | Temporarily saves changes; resets to HEAD                                     |
+| `git stash`                   | Working Directory + Index → [Stash](/glossary/) stack       | Temporarily saves changes; resets to HEAD                                     |
 | `git stash pop`               | Stash stack → Working Directory + Index       | Restores most recent stash                                                    |
 | `git merge <branch>`          | Repository + Working Directory + Index        | Three-way merge into current branch                                           |
 
@@ -257,7 +257,7 @@ flowchart LR
 Understanding these states is critical for using Git safely:
 
 - **Clean**: `git status` reports "nothing to commit, working tree clean." Safe to switch branches,
-  pull, or rebase.
+  [pull](/glossary/), or [rebase](/glossary/).
 - **D1 only**: You have edited files but not staged them. `git checkout` or `git restore` will
   discard changes. `git stash` will save them.
 - **D2 only**: You have staged files but the working directory matches the index. Safe to commit.

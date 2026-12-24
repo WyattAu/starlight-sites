@@ -21,8 +21,8 @@ categories:
 
 ## The `noexcept` Specifier
 
-Since C++17, `noexcept` is part of the **function type system** [N4950 §14.5.1]. This has
-Significant implications for overload resolution, optimization, and exception safety guarantees.
+Since C++17, `noexcept` is part of the **[function](/glossary/) type system** [N4950 §14.5.1]. This has
+Significant implications for overload resolution, optimization, and [exception](/glossary/) safety guarantees.
 
 ## 3.1 `noexcept` as Part of the Function Type
 
@@ -130,7 +130,7 @@ int main() {
 
 ## 3.3 `noexcept` and Optimization
 
-Marking a function `noexcept` gives the compiler permission to:
+Marking a function `noexcept` gives the [compiler](/glossary/) permission to:
 
 1. **Omit unwind tables** for that function on some platforms.
 2. **Assume non-throwing** when inlining. Enabling optimizations that would otherwise be invalid if
@@ -204,7 +204,7 @@ Safe to throw from a destructor during unwinding.
 
 ## 3.5 Conditional `noexcept`
 
-The `noexcept` specifier accepts a constant expression:
+The `noexcept` specifier accepts a [constant](/glossary/) expression:
 
 ```cpp
 #include <iostream>
@@ -239,7 +239,7 @@ int main() {
 
 The `noexcept` operator is a **compile-time** constant expression that evaluates to `true` if the
 given expression is guaranteed not to throw [N4950 §14.5.2]. It does not evaluate the expression at
-Runtime, it only examines the `noexcept` specifiers of the functions called within it:
+[Runtime](/glossary/), it only examines the `noexcept` specifiers of the functions called within it:
 
 ```cpp
 #include <iostream>
@@ -435,7 +435,7 @@ noexcept is a contract that says "this function will not throw." It is part of t
 
 ## Intuition
 
-**`noexcept` is like a safety certification:** When you mark a function `noexcept`you're telling the compiler and the runtime "I guarantee this function won't throw." The compiler can use this to generate faster code (no exception handling overhead), and the runtime can call `std::terminate` immediately if an exception does escape (instead of unwinding the stack). It's like signing a contract, if you break it (throw from a `noexcept` function), the consequences are severe (program termination).
+**`noexcept` is like a safety certification:** When you mark a function `noexcept`you're telling the compiler and the runtime "I guarantee this function won't throw." The compiler can use this to generate faster code (no exception handling overhead), and the runtime can call `std::terminate` immediately if an exception does escape (instead of unwinding the [stack](/glossary/)). It's like signing a contract, if you [break](/glossary/) it (throw from a `noexcept` function), the consequences are severe (program termination).
 
 **Why it matters:** `noexcept` is not just a performance optimization, it's a design tool. Move constructors should be `noexcept` because the standard library uses it to decide whether to move or copy during reallocation. `noexcept` on move operations can mean the difference between O(n) copies and O(1) moves.
 
@@ -465,7 +465,7 @@ void dangerous() noexcept {
 
 Move constructors and move assignment operators should almost always be `noexcept`. If they are not,
 `std::vector` and other containers will fall back to copying instead of moving during reallocation,
-Defeating the purpose of move semantics:
+Defeating the purpose of move [semantics](/glossary/):
 
 ```cpp
 #include <iostream>

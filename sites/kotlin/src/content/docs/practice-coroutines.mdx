@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## Coroutines Practice
 
-5 exercises covering structured concurrency, channel communication, flow operators, exception handling, and context switching.
+5 exercises covering [structured concurrency](/glossary/), channel communication, [flow](/glossary/) operators, exception handling, and context switching.
 
 ---
 
 ### Exercise 1: Structured Concurrency
 
-**Problem:** Write a function that launches three concurrent tasks using structured concurrency. Each task simulates work by delaying for a random duration. The function should wait for all three to complete and return their combined results.
+**Problem:** Write a [function](/glossary/) that launches three concurrent tasks using structured concurrency. Each task simulates work by delaying for a random duration. The function should wait for all three to complete and return their combined results.
 
 ```kotlin
 import kotlinx.coroutines.*
@@ -48,13 +48,13 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `coroutineScope` creates a structured concurrency boundary. All three `async` coroutines run concurrently, and `await()` retrieves each result. If any coroutine fails, the scope cancels all others.
+**Solution:** `coroutineScope` creates a structured concurrency boundary. All three `async` coroutines run concurrently, and `await()` retrieves each result. If any [coroutine](/glossary/) fails, the scope cancels all others.
 
 ---
 
 ### Exercise 2: Channel Communication
 
-**Problem:** Implement a producer-consumer pattern using Kotlin channels. The producer sends numbers 1 through 10 into a channel, and three consumers compete to receive items. Print each consumed item with its consumer ID.
+**Problem:** Implement a producer-consumer pattern using [Kotlin](/glossary/) channels. The producer sends numbers 1 through 10 into a channel, and three consumers compete to receive items. Print each consumed item with its consumer ID.
 
 ```kotlin
 import kotlinx.coroutines.*
@@ -103,7 +103,7 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `asFlow()` converts the range to a cold Flow. `filter` keeps even numbers (2, 4, 6, ...). `map` squares each (4, 16, 36, ...). `take(5)` limits to the first 5 emissions. `toList()` collects into a list: `[4, 16, 36, 64, 100]`.
+**Solution:** `asFlow()` converts the range to a cold Flow. `filter` keeps even numbers (2, 4, 6, ...). `map` squares each (4, 16, 36, ...). `take(5)` limits to the first 5 emissions. `toList()` collects into a [list](/glossary/): `[4, 16, 36, 64, 100]`.
 
 ---
 
@@ -188,7 +188,7 @@ suspend fun main() \{
 \}
 ```
 
-**Solution:** `withContext` switches the coroutine's dispatcher for a specific block while maintaining structured concurrency. The thread name changes between steps, demonstrating the context switch. The coroutine resumes on the original context after `withContext` completes.
+**Solution:** `withContext` switches the coroutine's [dispatcher](/glossary/) for a specific block while maintaining structured concurrency. The thread name changes between steps, demonstrating the context switch. The coroutine resumes on the original context after `withContext` completes.
 
 ## Intuition
 
@@ -200,11 +200,11 @@ suspend fun main() \{
 
 ## Common Mistakes
 
-**Launching coroutines without a scope:** Coroutines must be launched within a CoroutineScope. Using GlobalScope leaks coroutines that survive beyond their intended lifecycle. Always use structured concurrency with appropriate scopes.
+**Launching coroutines without a scope:** Coroutines must be launched within a [CoroutineScope](/glossary/). Using GlobalScope leaks coroutines that survive beyond their intended lifecycle. Always use structured concurrency with appropriate scopes.
 
 **Confusing `launch` with `async`:** `launch` returns a Job (no result). `async` returns a Deferred (awaitable result). Use `launch` for fire-and-forget work. Use `async` when you need the result. Mixing them up leads to either missing results or unnecessary waiting.
 
-**Forgetting to handle coroutine exceptions:** Uncaught exceptions in coroutines propagate to the CoroutineScope and cancel all sibling coroutines. Always use `CoroutineExceptionHandler` or try-catch inside the coroutine to handle errors gracefully.
+**Forgetting to handle coroutine exceptions:** Uncaught exceptions in coroutines propagate to the CoroutineScope and cancel all sibling coroutines. Always use `CoroutineExceptionHandler` or [try-catch](/glossary/) inside the coroutine to handle errors gracefully.
 
 ## Cross-References
 

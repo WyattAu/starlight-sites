@@ -934,7 +934,7 @@ The fourth and seventh columns are identical, confirming equivalence.
 
 ## Cross-References
 
-- [Boolean Logic](/computer-science/4-computational-thinking/boolean-logic/) applies logical reasoning to digital circuits and computer science contexts.
+- [Boolean Logic](/computer-science/4-computational-thinking/boolean-logic/) applies logical reasoning to digital circuits and [computer science](/glossary/) contexts.
 - [Proof and Logics](/maths/1-number-and-algebra/proof-and-logic/) provides the mathematical proof techniques that use logical arguments as their foundation.
 - [Algorithms and Data Structures](/computer-science/4-computational-thinking/algorithms-and-data-structures/) uses logical reasoning to design and analyse algorithmic solutions.
 

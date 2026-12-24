@@ -23,14 +23,14 @@ A **graph** $G = (V, E)$ consists of a set of vertices $V$ and a set of edges
 $E \subseteq V \times V$.
 
 - **Simple graph:** no loops, no multiple edges.
-- **Directed graph (digraph):** edges have direction.
+- **[Directed graph (digraph)](/glossary/):** edges have direction.
 - **Weighted graph:** edges have weights.
 
 The **degree** of a vertex $v$, $\deg(v)$ Is the number of edges incident to $v$.
 
 **Theorem 5.1 (Handshaking Lemma).** $\sum_{v \in V} \deg(v) = 2|E|$.
 
-_Proof._ Each edge contributes 1 to the degree of each of its two endpoints. $\blacksquare$
+_Proof._ Each [edge](/glossary/) contributes 1 to the degree of each of its two endpoints. $\blacksquare$
 
 **Corollary 5.2.** The number of vertices of odd degree is even.
 
@@ -46,7 +46,7 @@ component** Is a maximal connected subgraph.
 
 ### 5.3 Trees
 
-A **tree** is a connected acyclic graph. A **forest** is a disjoint union of trees.
+A **[tree](/glossary/)** is a connected acyclic graph. A **forest** is a disjoint union of trees.
 
 **Theorem 5.4.** For a graph $G$ with $n$ vertices, the following are equivalent:
 
@@ -260,7 +260,7 @@ One Euler path: $1 \to 2 \to 3 \to 4 \to 5 \to 3 \to 1 \to 5$. All 7 edges are u
 
 </details>
 
-**Algorithm (Hierholzer's).** To find an Euler circuit: start at any vertex, follow unused edges
+**[Algorithm](/glossary/) (Hierholzer's).** To find an Euler circuit: start at any vertex, follow unused edges
 Until returning to the start. If unused edges remain, find a vertex on the current circuit with
 Unused edges, find a subtour, and splice it in. Repeat until all edges are used.
 
@@ -373,7 +373,7 @@ Graph theory studies networks of vertices connected by edges. Paths, cycles, and
 
 ## Common Mistakes
 
-**Confusing Euler and Hamilton paths.** An Euler path visits every edge exactly once, while a Hamilton path visits every vertex exactly once. Euler paths have a simple degree-based characterisation (0 or 2 odd-degree vertices), but Hamilton path existence is NP-complete. Do not assume a graph with an Euler path also has a Hamilton path, or vice versa.
+**Confusing Euler and Hamilton paths.** An Euler path visits every edge exactly once, while a Hamilton path visits every vertex exactly once. Euler paths have a simple degree-based characterisation (0 or 2 odd-degree vertices), but Hamilton path existence is [NP-complete](/glossary/). Do not assume a graph with an Euler path also has a Hamilton path, or vice versa.
 
 **Misapplying Euler's formula for planarity.** Euler's formula $V - E + F = 2$ applies only to connected planar graphs. Students often apply it to disconnected graphs or forget that faces include the unbounded outer face. Also, satisfying Euler's formula is necessary but not sufficient for planarity; Kuratowski's theorem provides the complete characterisation.
 

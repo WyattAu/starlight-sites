@@ -19,9 +19,9 @@ description: "Server Message Block (SMB) is the primary file sharing protocol fo
 
 ### SMB Protocol Overview
 
-Server Message Block (SMB) is the primary file sharing protocol for Windows environments. TrueNAS
-Uses Samba to provide SMB sharing. Modern versions support SMB 3.1.1, which includes encryption,
-Compression, and continuous availability.
+Server Message Block (SMB) is the primary file sharing protocol for Windows environments. [TrueNAS](/glossary/)
+Uses Samba to provide SMB sharing. Modern versions support SMB 3.1.1, which includes [encryption](/glossary/),
+[Compression](/glossary/), and continuous availability.
 
 <div class="table-wrap">
 
@@ -49,9 +49,9 @@ On TrueNAS, the minimum SMB version is configured under **Sharing** → **Window
 
 **SMB Encryption:** Encrypts all SMB traffic, protecting data in transit from eavesdropping. The
 Overhead depends on CPU capability, AES-NI hardware acceleration reduces the cost to approximately
-3–5% throughput reduction. Enable per-share or globally.
+3–5% [throughput](/glossary/) reduction. Enable per-share or globally.
 
-**SMB Multichannel:** Allows multiple network connections between client and server, increasing
+**[SMB Multichannel](/glossary/):** Allows multiple network connections between client and server, increasing
 Throughput and providing failover. The client automatically detects and uses multiple paths.
 
 **Continuous Availability (CA):** Enables transparent failover for clustered file servers. When the
@@ -64,7 +64,7 @@ Throughput without CPU involvement.
 ### Setting Up SMB Sharing on TrueNAS
 
 1. Navigate to **Sharing** → **Windows (SMB) Shares** → **Add**.
-2. Select the dataset to share.
+2. Select the [dataset](/glossary/) to share.
 3. Configure the share name and path.
 4. Set the SMB protocol version (minimum SMB3).
 5. Configure access control (local users, Active Directory, or anonymous).
@@ -74,7 +74,7 @@ Throughput without CPU involvement.
 
 TrueNAS offers two approaches to SMB permissions:
 
-1. **SMB Dataset Permissions (simplified):** Set via the SMB share configuration. Options include:
+1. **SMB Dataset Permissions (simplified):** Set via the [SMB share](/glossary/) configuration. Options include:
 
 - `DEFAULT`. Use the dataset"s Unix permissions
 - `RESTRICTED`. Only the owner can access
@@ -220,7 +220,7 @@ smbstatus
 | Stateful           | No                          | Yes (leases, delegations)   |
 | Locking            | NLM (separate protocol)     | Integrated                  |
 | Security           | AUTH_SYS / AUTH_KRB5        | Mandatory security flavors  |
-| Firewall           | Uses random ports (rpcbind) | Single port (2049)          |
+| [Firewall](/glossary/)           | Uses random ports (rpcbind) | Single port (2049)          |
 | ACLs               | POSIX ACLs                  | NFSv4 ACLs (richer)         |
 | Caching            | Client-side caching limited | Delegations improve caching |
 | Character encoding | Not specified               | UTF-8 required              |
@@ -236,7 +236,7 @@ Provides better security, and supports more robust locking.
 NFSv4.1 added:
 
 - **pNFS (Parallel NFS):** Allows clients to access storage devices directly for data transfer,
-  bypassing the NFS server for data path. The metadata server still handles metadata operations.
+  bypassing the NFS server for data path. The [metadata](/glossary/) server still handles metadata operations.
 - **Session trunking:** Multiple connections between client and server for failover and load
   balancing.
 
@@ -245,7 +245,7 @@ NFSv4.2 added:
 - **Server-side copy:** COPY operation allows the server to copy data without sending it through the
   client.
 - **Labeled NFS:** Security labels (SELinux, AppArmor) on files.
-- **Space reservation:** Clients can reserve space before writing.
+- **Space [reservation](/glossary/):** Clients can reserve space before writing.
 - **Application I/O hints:** Clients can provide I/O size and alignment hints.
 
 ### NFS Exports on TrueNAS
@@ -393,7 +393,7 @@ nas:/mnt/pool/data  /mnt/data  nfs4  rw,hard,intr,_netdev,rsize=1048576,wsize=10
 
 ### iSCSI Architecture
 
-ISCSI (Internet Small Computer System Interface) encapsulates SCSI commands over IP networks,
+[ISCSI (Internet Small Computer System Interface)](/glossary/) encapsulates SCSI commands over IP networks,
 Allowing remote access to block devices. This is used for VM storage, database storage, and any
 Workload that requires raw block access rather than file-level access.
 
@@ -440,8 +440,8 @@ LUNs they can see. This provides access control at the iSCSI level:
 
 ### Zvols vs. Datasets for iSCSI
 
-ISCSI LUNs are backed by ZFS zvols (zfs volumes). A zvol is a raw block device managed by ZFS,
-Providing all the benefits of ZFS (checksumming, compression, snapshots, replication) at the block
+ISCSI LUNs are backed by ZFS zvols (zfs volumes). A [zvol](/glossary/) is a raw block device managed by ZFS,
+Providing all the benefits of ZFS (checksumming, compression, snapshots, [replication](/glossary/)) at the block
 Level.
 
 ```bash
@@ -469,7 +469,7 @@ Key zvol properties:
 - Zvols are pre-allocated at creation time (unlike datasets that grow dynamically). Choose the size
   carefully, resizing a zvol is possible but requires coordination with the client.
 - Over-provisioning zvols is safe with ZFS, the zvol size is a logical limit, not a physical
-  allocation. As long as the pool has free space, the zvol can be written to up to its logical size.
+  allocation. As long as the pool has [free space](/glossary/), the zvol can be written to up to its logical size.
 - Thin provisioning is the default on TrueNAS. The zvol only consumes pool space as data is written.
   Monitor pool capacity to prevent the zvol from consuming all available space.
 
@@ -522,7 +522,7 @@ blacklist {
 
 - **Use dedicated NICs** for iSCSI traffic. Sharing NICs with other traffic introduces latency and
   jitter.
-- **Enable jumbo frames** (MTU 9000) on both the TrueNAS and the initiator for better throughput.
+- **Enable [jumbo frames](/glossary/)** (MTU 9000) on both the TrueNAS and the initiator for better throughput.
 - **Use `sync=standard`** on the zvol for data integrity. Do not use `sync=disabled` for database
   workloads.
 - **Increase the iSCSI queue depth** on the initiator if the workload benefits from deeper queues.
@@ -638,7 +638,7 @@ By default, ACLs inherit from the parent directory. This means:
 
 ### TrueNAS User Management
 
-TrueNAS manages users and groups through its web interface:
+TrueNAS manages users and groups through its [web interface](/glossary/):
 
 1. Navigate to **Credentials** → **Local Users** (or **Directory Services** for AD/LDAP).
 2. Create users with appropriate UIDs and GIDs.
@@ -695,14 +695,14 @@ when accessing NFS or SMB shares.
 Shadow copies (previous versions) allow users to restore previous versions of files directly from
 Windows Explorer. On TrueNAS, shadow copies are backed by ZFS snapshots.
 
-1. Enable periodic snapshots on the dataset (under **Data Protection** → **Snapshot Tasks**).
+1. Enable periodic snapshots on the dataset (under **Data Protection** → **[Snapshot](/glossary/) Tasks**).
 2. In the SMB share configuration, enable "Shadow Copy."
 3. Windows clients can right-click a file or folder and select "Restore previous versions."
 
 ### Shadow Copy Behavior
 
 - Shadow copies are read-only. Users cannot modify or delete shadow copies.
-- The number of shadow copies depends on the snapshot retention policy.
+- The number of shadow copies depends on the [snapshot retention policy](/glossary/).
 - Shadow copies consume no additional space beyond the snapshots themselves.
 - Large numbers of shadow copies can slow directory listing on Windows clients.
 
@@ -743,7 +743,7 @@ For user home directories:
 
 | Mode              | Configuration          | Security | Use Case                 |
 | ----------------- | ---------------------- | -------- | ------------------------ |
-| Authenticated     | User accounts required | High     | Production environments  |
+| Authenticated     | [User accounts](/glossary/) required | High     | Production environments  |
 | Guest (anonymous) | No credentials needed  | Low      | Public file sharing only |
 
 </div>
@@ -819,7 +819,7 @@ depending on the cipher used) but eliminates the need for separate VPN tunnels f
 
 ### Enabling SMB3 Encryption Globally
 
-In TrueNAS SCALE, navigate to **Sharing > Windows Shares (SMB) > Settings** and set **SMB Protocol**
+In [TrueNAS SCALE](/glossary/), navigate to **Sharing > Windows Shares (SMB) > Settings** and set **SMB Protocol**
 To `SMB3`. Then enable **Host SMB3 Encryption** to require encryption for all connections.
 
 From the CLI:

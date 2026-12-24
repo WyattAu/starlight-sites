@@ -12,7 +12,7 @@ URL: https://typescript.wyattau.com/about/
 
 ## About Wyatt's Notes, TypeScript
 
-Wyatt's Notes delivers comprehensive study materials for TypeScript programming. These notes cover TypeScript's type system, generics, utility types, and integration with JavaScript frameworks, building the skills needed for scalable web application development.
+Wyatt's Notes delivers comprehensive study materials for [TypeScript](/glossary/) programming. These notes cover TypeScript's type system, generics, utility types, and integration with JavaScript frameworks, building the skills needed for scalable web application development.
 
 ### Why Trust These Resources?
 
@@ -134,7 +134,7 @@ URL: https://typescript.wyattau.com/advanced-patterns/
 
 ### Distributive Conditional Types
 
-When a conditional type"s checked type is a **naked type parameter** (a type parameter used
+When a [conditional type](/glossary/)"s checked type is a **naked [type parameter](/glossary/)** (a type parameter used
 Directly, not wrapped in another type), the conditional distributes over union members. This is the
 most important rule governing conditional types.
 
@@ -176,7 +176,7 @@ type Result = (string | number)[];
 
 ## Recursive Types
 
-TypeScript supports recursive type aliases, enabling type-level computations over arbitrarily nested
+[TypeScript](/glossary/) supports recursive type aliases, enabling type-level computations over arbitrarily nested
 Data structures.
 
 ### DeepPartial
@@ -272,7 +272,7 @@ Names with different types. The intersection of `{ a: string }` and `{ a: number
 
 ## Branded Types / Opaque Types
 
-Branded types (also called opaque types or nominal types) attach a unique "brand" to an underlying
+[Branded types](/glossary/) (also called opaque types or nominal types) attach a unique "brand" to an underlying
 Type, preventing assignment between types that share the same structure but have different
 Semantics.
 
@@ -436,7 +436,7 @@ const request = new RequestBuilder()
 
 ### Exhaustive Switch with `never`
 
-When all cases of a discriminated union are handled, the default case assigns the discriminant to
+When all cases of a [discriminated union](/glossary/) are handled, the default case assigns the discriminant to
 `never`. If a new variant is added later, the assignment to `never` produces a compile error:
 
 ```ts
@@ -898,13 +898,13 @@ type Methods = {
 
 Pattern matching with discriminated unions is like having a multi-tool. Each tool (case) has a specific shape, and the pattern matcher folds out the right tool for the job. This is more explicit than if/else chains because each case is self-contained and the compiler ensures all cases are handled.
 
-Type narrowing is like a funnel. As your code progresses, the type system narrows down what a value could be. After checking if a value is a string, the type system knows it is a string in the rest of that branch. This is like a detective eliminating suspects: each clue narrows the possibilities until only one remains.
+[Type narrowing](/glossary/) is like a funnel. As your code progresses, the type system narrows down what a value could be. After checking if a value is a string, the type system knows it is a string in the rest of that branch. This is like a detective eliminating suspects: each clue narrows the possibilities until only one remains.
 
 ## Common Pitfalls
 
 ### Pitfall 1: Excessive Recursion Depth
 
-Recursive types hit TypeScript's recursion limit ( around 50-100 levels). For deeply nested Types,
+[Recursive types](/glossary/) hit TypeScript's recursion limit ( around 50-100 levels). For deeply nested Types,
 consider iterative approaches or accept shallower recursion:
 
 ```ts
@@ -1040,7 +1040,7 @@ $\blacksquare$
   automatic for naked type parameters.
 - Mapped types: `{ [K in keyof T]: F<T[K]> }` transform all properties; `as` clauses filter and
   remap keys.
-- Template literal types: `` ``, ``${A}-${B}``, `` `` create string types from unions, enabling type-safe
+- [Template literal types](/glossary/): `` ``, ``${A}-${B}``, `` `` create string types from unions, enabling type-safe
   string manipulation.
 - Branded types encode semantic distinctions (e.g., `UserId` vs `OrderId`) without runtime cost.
 - Recursive type aliases (TypeScript 4.1+) enable deep utility types like `DeepReadonly`,
@@ -1102,8 +1102,8 @@ which reduces to `string`.
 
 ### Inferred Return Types with Multiple `infer`
 
-When `infer` appears in both covariant and contravariant positions within the same conditional type,
-TypeScript resolves them to the intersection of covariant inferences and the union of contravariant
+When `infer` appears in both covariant and contravariant positions within the same [conditional type](/glossary/),
+[TypeScript](/glossary/) resolves them to the intersection of covariant inferences and the union of contravariant
 inferences:
 
 ```ts
@@ -1122,7 +1122,7 @@ type Arg = string | number;
 
 ### Conditional Type Inference in Function Signatures
 
-Conditional types can appear in function return types, and TypeScript infers the type parameter from
+Conditional types can appear in function return types, and TypeScript infers the [type parameter](/glossary/) from
 context:
 
 ```ts
@@ -1186,7 +1186,7 @@ type RequiredMutable = {
 
 ### Composing Key Remapping with Value Transformation
 
-Key remapping (`as`) and value transformation can be combined in a single mapped type. This enables
+Key remapping (`as`) and value transformation can be combined in a single [mapped type](/glossary/). This enables
 powerful restructuring operations:
 
 ```ts
@@ -1243,13 +1243,13 @@ type C = Capitalize<'hello'>;
 type D = Uncapitalize<'Hello'>;
 ```
 
-These work only on single string literal types, not on arbitrary unions or template expressions.
+These work only on single string [literal types](/glossary/), not on arbitrary unions or template expressions.
 They are defined in `lib.es5.d.ts` as intrinsic types (their implementations are built into the
 compiler).
 
 ### Type-Safe Route Parameter Extraction
 
-Template literal types enable extracting route parameters from URL patterns:
+[Template literal types](/glossary/) enable extracting route parameters from URL patterns:
 
 ```ts
 type ExtractParams<T extends string> = T extends `${string}:${infer Param}/${infer Rest}`
@@ -1622,7 +1622,7 @@ declare module "my-lib' {
 
 ### Ambient Types and `declare global`
 
-The `declare global` block extends the global scope from within a module:
+The `declare global` block [extends](/glossary/) the global scope from within a module:
 
 ```ts
 declare global {
@@ -1868,7 +1868,7 @@ Discriminated unions are like a switch on a machine. The discriminant field is t
 
 ### Example 1: Building a Type-Safe API Response Handler
 
-**Problem:** Create a type that extracts the success data type from a discriminated union of API
+**Problem:** Create a type that extracts the success data type from a [discriminated union](/glossary/) of API
 responses. **Solution:**
 
 ```ts
@@ -2097,10 +2097,10 @@ abstractions.
   literal types only; recursive template matching enables string case conversion.
 - Variadic tuple types: spread and rest in tuple positions enable type-safe `pipe`, `concat`, and
   `reverse`; `readonly` preservation propagates through tuple operations.
-- Recursive types: JSON type, deep `Omit`/`Pick`, and path-key extraction for type-safe deep access.
+- [Recursive types](/glossary/): JSON type, deep `Omit`/`Pick`, and path-key extraction for type-safe deep access.
 - Type-level programming: multiplication via repeated addition, Fibonacci sequences, and string
   length computation use tuple-length arithmetic.
-- Branded types: `UniqueSymbol` for singleton branding, branded newtypes with validation, and type
+- [Branded types](/glossary/): `UniqueSymbol` for singleton branding, branded newtypes with validation, and type
   guards for runtime safety.
 - Declaration files: `declare module`, `declare global`, module augmentation, and triple-slash
   directives.
@@ -2138,7 +2138,7 @@ URL: https://typescript.wyattau.com/classes/
 
 ### Fields, Constructors, Methods
 
-A TypeScript class declares fields, a constructor, and methods. Unlike JavaScript, TypeScript
+A [TypeScript](/glossary/) class declares fields, a constructor, and methods. Unlike JavaScript, TypeScript
 Requires that all fields accessed in the class body be declared explicitly (under
 `strictPropertyInitialization`).
 
@@ -2419,7 +2419,7 @@ class UserFactory implements Deserializable<User> {
 
 <div class="table-wrap">
 
-| Feature                 | Interface                                       | Abstract Class                             |
+| Feature                 | [Interface](/glossary/)                                       | Abstract Class                             |
 | ----------------------- | ----------------------------------------------- | ------------------------------------------ |
 | Multiple implementation | A class can implement many interfaces           | A class can extend only one abstract class |
 | Instance fields         | Cannot have instance fields (only declarations) | Can have instance fields                   |
@@ -2777,7 +2777,7 @@ This compiles because `Vector2D` has the same public shape as `Point2D`.
 ### Simulating Nominal Typing with Branded Types
 
 When nominal typing is required (i.e., type compatibility based on the name rather than the shape),
-Use branded types:
+Use [branded types](/glossary/):
 
 ```ts
 type Brand<T, B extends string> = T & { __brand: B };
@@ -2893,7 +2893,7 @@ class Timer {
 new Timer().start();
 ```
 
-At runtime, `this` inside `tick` will be `undefined` (in strict mode) because the method was
+At runtime, `this` inside `tick` will be `undefined` (in [strict mode](/glossary/)) because the method was
 Extracted from its object. Use arrow functions or `bind`:
 
 ```ts
@@ -2953,8 +2953,8 @@ console.log(Direction.Up);
 console.log(Direction[0]);
 ```
 
-Numeric enums support **reverse mapping**: given a numeric value, the enum name can be retrieved.
-This is a runtime feature generated by the TypeScript compiler.
+Numeric enums support **reverse mapping**: given a numeric value, the [enum](/glossary/) name can be retrieved.
+This is a runtime feature generated by the [TypeScript](/glossary/) compiler.
 
 ### Explicit Values
 
@@ -3047,7 +3047,7 @@ Enums or `as const` objects instead.
 
 ### Const Enum Alternatives
 
-When `isolatedModules` prevents const enum usage, use an `as const` object:
+When `isolatedModules` prevents [const enum](/glossary/) usage, use an `as const` object:
 
 ```ts
 const Direction = \{
@@ -3123,7 +3123,7 @@ function area(shape: Shape): number \{
 ```
 
 The compiler verifies that the `switch` is exhaustive (all enum members are handled) because
-`shape.kind` is a union of the enum's literal types.
+`shape.kind` is a union of the enum's [literal types](/glossary/).
 
 ### Union of Literal Types (Without Enum)
 
@@ -3241,7 +3241,7 @@ import data from './data.json' assert { type: "json'' };
 
 ### Declaration Merging for Interfaces
 
-Multiple interface declarations with the same name are automatically merged:
+Multiple [interface](/glossary/) declarations with the same name are automatically merged:
 
 ```ts
 interface Window \{
@@ -3262,7 +3262,7 @@ const w: Window = \{
 
 ### Module Augmentation
 
-Module augmentation extends an existing module with new declarations:
+Module augmentation [extends](/glossary/) an existing module with new declarations:
 
 ```ts
 declare module 'express' \{
@@ -3373,7 +3373,7 @@ Resolves dependencies automatically through `tsconfig.json` and `node_modules`.
 | `classic`             | Original TypeScript resolution; relative to importing file                             |
 | `node`                | Mimics Node.js resolution; checks `node_modules, package.json` `types`/`typings` field |
 | `node16` / `nodenext` | Node.js ESM-aware resolution (TypeScript 4.7+)                                         |
-| `bundler`             | Resolution for bundlers that handle module resolution themselves (TypeScript 5.0+)     |
+| `bundler`             | Resolution for bundlers that handle [module resolution](/glossary/) themselves (TypeScript 5.0+)     |
 
 </div>
 
@@ -3622,13 +3622,13 @@ URL: https://typescript.wyattau.com/error-handling/
 
 ### Definition and Semantics
 
-The `never` type is the **bottom type** of the TypeScript type system. It has no inhabitants: no
+The `never` type is the **bottom type** of the [TypeScript](/glossary/) type system. It has no inhabitants: no
 Value of type `never` can exist at runtime. It is a subtype of every type, and no type is a subtype
 of `never` (except `never` itself).
 
 `never` appears in two principal contexts:
 
-1. **Unreachable code paths** -- functions that never return.
+1. **Unreachable code paths** -- functions that [never](/glossary/) return.
 2. **Exhaustive checking** -- the residual case after all union members are handled.
 
 ### Functions That Never Return
@@ -3659,7 +3659,7 @@ Function is inferred from the reachable code path.
 
 ### Exhaustive Switch Statements
 
-When a `switch` statement handles all members of a discriminated union, the `default` case receives
+When a `switch` statement handles all members of a [discriminated union](/glossary/), the `default` case receives
 A value of type `never`. Assigning this value to a variable of type `never` proves exhaustiveness:
 
 ```ts
@@ -3693,7 +3693,7 @@ assignable to `never`.
 
 <div class="table-wrap">
 
-| Type      | Assignable to everything? | Everything assignable to it?  | Type narrowing required? |
+| Type      | Assignable to everything? | Everything assignable to it?  | [Type narrowing](/glossary/) required? |
 | --------- | ------------------------- | ----------------------------- | ------------------------ |
 | `any`     | Yes                       | Yes                           | No                       |
 | `unknown` | Yes                       | No (only `any` and `unknown`) | Yes                      |
@@ -3998,7 +3998,7 @@ function App() {
 }
 ```
 
-**Common Pitfall:** Error boundaries do not catch errors in event handlers, asynchronous code, or
+**Common Pitfall:** Error boundaries do not catch errors in [event handlers](/glossary/), asynchronous code, or
 Server-side rendering. They only catch errors during React''s rendering lifecycle. Use `try`/`catch`
 For event handlers and async operations.
 
@@ -4421,7 +4421,7 @@ import { flashcardData } from '@/data/flashcards/typescript/flashcards-typescrip
 
 ## TypeScript -- Fundamentals Flashcards
 
-20 interactive flashcards covering core TypeScript concepts from the type system to React
+20 interactive flashcards covering core [TypeScript](/glossary/) concepts from the type system to React
 integration. Press Space to flip, rate 1-4.
 
 ---
@@ -4432,15 +4432,15 @@ TypeScript adds a compile-time type layer on top of JavaScript, the types exist 
 
 ## Common Pitfalls
 
-- **Type assertion vs type guard**: `as` assertions lie to the compiler ("trust me, this is a string"), type guards (`typeof, instanceof`custom predicates) actually check at runtime.
-- **Enum gotchas**: Numeric enums allow reverse mapping and can be assigned any number without a compile error, prefer string enums or union types for safety.
+- **[Type assertion](/glossary/) vs [type guard](/glossary/)**: `as` assertions lie to the compiler ("trust me, this is a string"), type guards (`typeof, instanceof`custom predicates) actually check at runtime.
+- **[Enum](/glossary/) gotchas**: Numeric enums allow reverse mapping and can be assigned any number without a compile error, prefer string enums or union types for safety.
 - **Generic constraints**: Forgetting to constrain generic types, `T` can be anything, so you can't call methods on it without a constraint like `T extends SomeInterface`.
 - **Structural typing surprises**: TypeScript uses structural typing, not nominal, two unrelated types with the same shape are compatible. This can mask design errors.
 - **Type erasure at runtime**: TypeScript types are erased during compilation, `instanceof T` does not work for generic type parameters at runtime. Use type guards or runtime validation libraries.
 
 ## Study Tips
 
-- **Enable strict mode from day one:** `"strict": true` in tsconfig.json enables null checks, strict function types, and other safety features. It catches more bugs than loose mode.
+- **Enable [strict mode](/glossary/) from day one:** `"strict": true` in [tsconfig.json](/glossary/) enables null checks, strict function types, and other safety features. It catches more bugs than loose mode.
 - **Write type-first code:** Define the types first, then implement the function. This reveals design issues before you write any logic.
 - **Use the TypeScript playground:** The official playground (typescriptlang.org/play) lets you experiment with types interactively and see the compiled JavaScript output.
 - **Practise generic constraints:** Write functions that work with any type but enforce specific capabilities (e.g., `T extends { length: number }`). This builds understanding of generic power.
@@ -4449,7 +4449,7 @@ TypeScript adds a compile-time type layer on top of JavaScript, the types exist 
 ## Advanced Topics
 
 - **Conditional types:** `T extends U ? X : Y` enables type-level programming. Used for extracting return types, parameter types, and building type-safe APIs.
-- **Template literal types:** ,  `${A}-$\{B\}` ,  creates string types from combinations. Useful for type-safe route parameters and SQL queries.
+- **[Template literal types](/glossary/):** ,  `${A}-$\{B\}` ,  creates string types from combinations. Useful for type-safe route parameters and SQL queries.
 - **Type inference with `infer`:** The `infer` keyword extracts types from complex structures. Used in utility types like `ReturnType<T>` and `Parameters<T>`.
 
 ---
@@ -4512,7 +4512,7 @@ The second call is a compile error because `42` is not assignable to `string`.
 
 ### Return Type Annotations
 
-Return type annotations specify the type of the value a function produces. When omitted, TypeScript
+Return type annotations specify the type of the value a function produces. When omitted, [TypeScript](/glossary/)
 Infers the return type from the function body. Explicit annotations are recommended for public API
 Surfaces because they serve as documented contracts.
 
@@ -4859,7 +4859,7 @@ button.addEventListener('click', (event) => this.handleClick(event));
 
 ## Type Narrowing in Function Bodies
 
-Type narrowing applies within function bodies just as it does in any other scope. Narrowing
+[Type narrowing](/glossary/) applies within function bodies just as it does in any other scope. Narrowing
 Information flows from parameters to the function body and from earlier statements to later ones.
 
 ### Control-Flow Narrowing
@@ -4901,7 +4901,7 @@ function firstElement<T>(arr: T[]): T {
 ```
 
 After the `if` block, TypeScript narrows control flow to the case where `arr.length > 0`Ensuring
-`arr[0]` is `T` (not `T | undefined` under strict mode).
+`arr[0]` is `T` (not `T | undefined` under [strict mode](/glossary/)).
 
 ## Conditional Types in Return Types
 
@@ -5142,7 +5142,7 @@ const b = identity(42);
 const c = identity(true);
 ```
 
-The type parameter `T` is inferred from the argument. The function works for any type while
+The [type parameter](/glossary/) `T` is inferred from the argument. The function works for any type while
 Preserving the relationship between the input and output types.
 
 Without generics, one would need either separate functions for each type or unsafe `any` usage:
@@ -5157,7 +5157,7 @@ This version loses all type information: the caller knows nothing about the retu
 
 ### Type Inference at Call Sites
 
-TypeScript infers generic type arguments from the types of the provided arguments:
+[TypeScript](/glossary/) infers generic type arguments from the types of the provided arguments:
 
 ```ts
 function first<T>(array: T[]): T | undefined {
@@ -5459,7 +5459,7 @@ type ServiceData = {
 
 ### Syntax
 
-A conditional type has the form `T extends U ? X : Y`. It selects between two types based on whether
+A [conditional type](/glossary/) has the form `T extends U ? X : Y`. It selects between two types based on whether
 `T` is assignable to `U`.
 
 ```ts
@@ -6092,7 +6092,7 @@ URL: https://typescript.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-TypeScript adds a static type system to JavaScript. It catches bugs at compile time, enables better tooling, and makes large codebases maintainable. TypeScript's type system is structural, types are compatible based on their shape, not their name. This makes TypeScript flexible while still providing safety. TypeScript is the dominant language for frontend development with React, Angular, and Vue, and is increasingly used for backend development with Node.js and Deno.
+[TypeScript](/glossary/) adds a static type system to JavaScript. It catches bugs at compile time, enables better tooling, and makes large codebases maintainable. TypeScript's type system is structural, types are compatible based on their shape, not their name. This makes TypeScript flexible while still providing safety. TypeScript is the dominant language for frontend development with React, Angular, and Vue, and is increasingly used for backend development with Node.js and Deno.
 
 This hub page maps every resource on this site. The learning path takes you from TypeScript's core type system through generics, utility types, and React patterns, building a thorough understanding of how to write type-safe, maintainable JavaScript code.
 
@@ -6112,19 +6112,19 @@ This hub page maps every resource on this site. The learning path takes you from
 
 ## Type System Basics
 
-TypeScript's type system is the foundation of everything else. Understanding primitive types, literal types, union types, and type narrowing is essential for writing type-safe code.
+TypeScript's type system is the foundation of everything else. Understanding [primitive types](/glossary/), [literal types](/glossary/), union types, and [type narrowing](/glossary/) is essential for writing type-safe code.
 
 ### Topic Notes
 
 - Primitive Types, string, number, boolean, null, undefined, symbol, and bigint
-- Literal Types, string literals, number literals, and template literal types
+- Literal Types, string literals, number literals, and [template literal types](/glossary/)
 - Union and Intersection, combining types with | and &
 - Type Narrowing, typeof, instanceof, in, and discriminated unions
 - Type Assertions, as, satisfies, and non-null assertion !
 
 ### Key Concepts
 
-**Literal types**, TypeScript can narrow a type to a specific value. A string literal type like `Direction` defined as a union of `"up" | "down" | "left" | "right"` enables precise type constraints and catches invalid values at compile time.
+**Literal types**, TypeScript can narrow a type to a specific value. A [string literal type](/glossary/) like `Direction` defined as a union of `"up" | "down" | "left" | "right"` enables precise type constraints and catches invalid values at compile time.
 
 **Discriminated unions**, A union of types that share a common discriminant field. A `Result` type with a `status` discriminant allows TypeScript to narrow the type based on the discriminant value, enabling exhaustive pattern matching.
 
@@ -6134,7 +6134,7 @@ TypeScript's type system is the foundation of everything else. Understanding pri
 
 ## Interfaces and Type Aliases
 
-Interfaces and type aliases define the shape of objects. Interfaces are extensible and support declaration merging. Type aliases are more flexible and can represent unions, intersections, and mapped types.
+Interfaces and type aliases define the shape of objects. Interfaces are extensible and support [declaration merging](/glossary/). Type aliases are more flexible and can represent unions, intersections, and mapped types.
 
 ### Topic Notes
 
@@ -6160,9 +6160,9 @@ Generics enable you to write code that works with any type while preserving type
 ### Topic Notes
 
 - Generic Functions, type parameters and type inference
-- Generic Constraints, extends keyword and keyof
+- Generic Constraints, [extends](/glossary/) keyword and keyof
 - Generic Classes and Interfaces, parameterized types and generic collections
-- Default Type Parameters, providing default types for generics
+- [Default Type Parameters](/glossary/), providing default types for generics
 
 ### Key Concepts
 
@@ -6183,7 +6183,7 @@ TypeScript provides built-in utility types that transform and manipulate types. 
 - Object Utility Types, Partial, Required, Readonly, Pick, Omit, and Record
 - Union Utility Types, Exclude, Extract, NonNullable, and ReturnType
 - Template Literal Types, string manipulation at the type level
-- Conditional Types, ternary operator for types and infer keyword
+- Conditional Types, ternary operator for types and [infer keyword](/glossary/)
 
 ### Key Concepts
 
@@ -6202,9 +6202,9 @@ These patterns enable sophisticated type-level programming. They are essential f
 ### Topic Notes
 
 - Mapped Types, iterating over object properties and transforming types
-- Template Literal Manipulation, Uppercase, Lowercase, and string transformations
+- [Template Literal Manipulation](/glossary/), Uppercase, Lowercase, and string transformations
 - Type Inference with infer, extracting types from complex structures
-- Branded Types, nominal typing in a structural type system
+- [Branded Types](/glossary/), nominal typing in a structural type system
 
 ### Key Concepts
 
@@ -6218,11 +6218,11 @@ These patterns enable sophisticated type-level programming. They are essential f
 
 ## React with TypeScript
 
-TypeScript and React are a powerful combination. TypeScript provides type safety for props, state, hooks, and event handlers. React's component model pairs naturally with TypeScript's interface system.
+TypeScript and React are a powerful combination. TypeScript provides type safety for props, state, hooks, and [event handlers](/glossary/). React's component model pairs naturally with TypeScript's [interface](/glossary/) system.
 
 ### Topic Notes
 
-- Component Props, typing props, default props, and children
+- [Component Props](/glossary/), typing props, default props, and children
 - Hooks, useState, useEffect, useRef, and custom hooks
 - Event Handlers, typing click, change, and form events
 - Context and Providers, typing React context and providers
@@ -6232,7 +6232,7 @@ TypeScript and React are a powerful combination. TypeScript provides type safety
 
 **Typing props**, Define an interface for component props: `interface ButtonProps { label: string; onClick: () => void; variant?: "primary" | "secondary" }`. Optional props use `?`. Destructure props in the component signature for clarity.
 
-**Typing hooks**, `useState<string>("")` types the state. `useState<number | null>(null)` types a nullable state. `useRef<HTMLInputElement>(null)` types the ref. Custom hooks return typed values.
+**[Typing hooks](/glossary/)**, `useState<string>("")` types the state. `useState<number | null>(null)` types a nullable state. `useRef<HTMLInputElement>(null)` types the ref. Custom hooks return typed values.
 
 **Event handlers**, `React.ChangeEvent<HTMLInputElement>` types input change events. `React.MouseEvent<HTMLButtonElement>` types button clicks. `React.FormEvent<HTMLFormElement>` types form submissions.
 
@@ -6326,7 +6326,7 @@ URL: https://typescript.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Typescript is a programming language with a rich type system and ecosystem. These notes cover the language from fundamentals to advanced topics, with worked examples, practice problems, and flashcards.
+[Typescript](/glossary/) is a programming language with a rich type system and ecosystem. These notes cover the language from fundamentals to advanced topics, with worked examples, practice problems, and flashcards.
 
 ## Topics
 
@@ -6429,7 +6429,7 @@ URL: https://typescript.wyattau.com/intro/
 
 ## TypeScript
 
-Welcome to the TypeScript notes. TypeScript is a superset of JavaScript that adds static type checking, catching errors at compile time rather than runtime. It compiles to plain JavaScript, so it runs anywhere JavaScript runs.
+Welcome to the [TypeScript](/glossary/) notes. TypeScript is a superset of JavaScript that adds static type checking, catching errors at compile time rather than runtime. It compiles to plain JavaScript, so it runs anywhere JavaScript runs.
 
 ## Why This Matters
 
@@ -6437,15 +6437,15 @@ TypeScript's type system catches bugs that JavaScript would only reveal at runti
 
 ## What You Will Find
 
-- **Type system**: Primitive types, unions, intersections, type narrowing, and type guards
+- **Type system**: [Primitive types](/glossary/), unions, intersections, [type narrowing](/glossary/), and type guards
 - **Generics**: Write functions and classes that work with any type while preserving type safety
 - **Utility types**: Transform existing types, `Partial<T>`, `Pick<T,K>`, `Omit<T,K>`, `Record<K,V>`
-- **Advanced patterns**: Mapped types, conditional types, template literal types
+- **Advanced patterns**: Mapped types, conditional types, [template literal types](/glossary/)
 - **React integration**: Typing components, hooks, props, and state in React applications
 
 ## How to Get Started
 
-Install TypeScript with `npm install -g typescript` and compile your first `.ts` file with `tsc`. Start with strict mode enabled (`"strict": true` in tsconfig.json) from the beginning, it catches more bugs and teaches good habits. The TypeScript Handbook (typescriptlang.org/docs/handbook) is the definitive reference.
+Install TypeScript with `npm install -g typescript` and compile your first `.ts` file with `tsc`. Start with [strict mode](/glossary/) enabled (`"strict": true` in [tsconfig.json](/glossary/)) from the beginning, it catches more bugs and teaches good habits. The TypeScript Handbook (typescriptlang.org/docs/handbook) is the definitive reference.
 
 Browse the content using the sidebar navigation on the left.
 
@@ -6469,11 +6469,11 @@ Start with TypeScript fundamentals: type annotations, interfaces, and type narro
 
 ## Common Mistakes
 
-**Using `any` to silence the type checker:** `any` disables type checking for that variable. Its an escape hatch, not a solution. Use `unknown` instead and narrow the type with type guards.
+**Using `any` to silence the [type checker](/glossary/):** `any` disables type checking for that variable. Its an escape hatch, not a solution. Use `unknown` instead and narrow the type with type guards.
 
 **Ignoring strict mode:** tsconfig.json with strict: true enables null checks, strict function types, and other safety features. Without strict mode, TypeScript catches fewer bugs. Always enable strict mode for new projects.
 
-**Confusing type assertions with type guards:** `value as Type` tells the compiler to trust you, it does not runtime-check. `if (value instanceof Type)` is a runtime type guard that actually validates the type. Use type assertions sparingly.
+**Confusing type assertions with type guards:** `value as Type` tells the compiler to trust you, it does not runtime-check. `if (value instanceof Type)` is a runtime [type guard](/glossary/) that actually validates the type. Use type assertions sparingly.
 
 ## Summary
 
@@ -6524,7 +6524,7 @@ URL: https://typescript.wyattau.com/practice-generics/
 **Problem:**
 Implement a generic `Stack<T>` class with `push`, `pop`, `peek`, and `isEmpty` methods.
 
-**Hint:** Use a type parameter `T` so the stack works with any type.
+**Hint:** Use a [type parameter](/glossary/) `T` so the stack works with any type.
 
 ```typescript
 class Stack<T> \{
@@ -6564,7 +6564,7 @@ strStack.push("hello");
 ## Exercise 2: Conditional Types
 
 **Problem:**
-Create a conditional type `IsString<T>` that resolves to `true` if `T` is a string, otherwise `false`.
+Create a [conditional type](/glossary/) `IsString<T>` that resolves to `true` if `T` is a string, otherwise `false`.
 
 **Hint:** Use `T extends string ? true : false`.
 
@@ -6590,7 +6590,7 @@ type Safe = NonNullable2<string | null | undefined>; // string
 **Problem:**
 Implement a `Readonly<T>` type manually and create a `DeepReadonly<T>` that works recursively.
 
-**Hint:** Use `{ readonly [K in keyof T]: T[K] }` for shallow and a conditional mapped type for deep.
+**Hint:** Use `{ readonly [K in keyof T]: T[K] }` for shallow and a conditional [mapped type](/glossary/) for deep.
 
 ```typescript
 type MyReadonly<T> = \{
@@ -6624,7 +6624,7 @@ type ReadonlyConfig = DeepReadonly<Config>;
 ## Exercise 4: Template Literal Types
 
 **Problem:**
-Create template literal types for CSS event names (`onClick`, `onFocus`) and route parameter extraction.
+Create [template literal types](/glossary/) for CSS event names (`onClick`, `onFocus`) and route parameter extraction.
 
 **Hint:** Use template literal patterns like ,  `on$\{Capitalize<E>\}` ,  and string inference.
 
@@ -6655,7 +6655,7 @@ type PostRoute = ExtractParams<"/users/:userId/posts/:postId">;
 **Problem:**
 Implement a type-safe event emitter where event names and payload types are constrained by a generic map.
 
-**Hint:** Use a generic constraint `Events extends Record<string, unknown[]>`.
+**Hint:** Use a [generic constraint](/glossary/) `Events extends Record<string, unknown[]>`.
 
 ```typescript
 type EventMap = Record<string, unknown[]>;
@@ -6712,19 +6712,19 @@ emitter.emit("purchase", 29.99, "item-7");
 
 **Why it matters:** Generics are essential for writing reusable, type-safe libraries and data structures.
 
-**The key insight:** Generic constraints (extends) let you require that type parameters have specific properties, this provides flexibility while maintaining type safety.
+**The key insight:** Generic constraints ([extends](/glossary/)) let you require that type parameters have specific properties, this provides flexibility while maintaining type safety.
 
 ## Common Mistakes
 
 **Using generics when union types suffice:** `function f<T>(x: T): T` is often overkill. If the function doesnt need to be generic, use a union type or overload instead. Generics add complexity, use them only when you need type-parameterised behavior.
 
-**Confusing generic constraints with inheritance:** `T extends Shape` means T must satisfy the Shape interface. It does not mean T inherits from Shape. Constraints narrow what types are acceptable.
+**Confusing generic constraints with inheritance:** `T extends Shape` means T must satisfy the Shape [interface](/glossary/). It does not mean T inherits from Shape. Constraints narrow what types are acceptable.
 
-**Not using default type parameters:** `interface Response<T = unknown>` lets you use Response without specifying T. Without defaults, every usage must provide all type parameters. Defaults make generic APIs easier to use.
+**Not using [default type parameters](/glossary/):** `interface Response<T = unknown>` lets you use Response without specifying T. Without defaults, every usage must provide all type parameters. Defaults make generic APIs easier to use.
 
 ## Cross-References
 
-- **[Site Home](../../):** Main landing page for typescript notes.
+- **[Site Home](../../):** Main landing page for [typescript](/glossary/) notes.
 - **Practice:** Practice problems for revision.
 
 ---
@@ -6737,7 +6737,7 @@ URL: https://typescript.wyattau.com/practice-patterns/
 ## Exercise 1: Singleton
 
 **Problem:**
-Implement a thread-safe singleton in TypeScript using a private constructor and static instance.
+Implement a thread-safe singleton in [TypeScript](/glossary/) using a private constructor and static instance.
 
 **Hint:** Use a static `getInstance` method and a private constructor.
 
@@ -6827,7 +6827,7 @@ unsub();
 **Problem:**
 Implement a Strategy pattern where sorting algorithms can be swapped at runtime.
 
-**Hint:** Define a strategy interface and inject the algorithm into the context.
+**Hint:** Define a strategy [interface](/glossary/) and inject the algorithm into the context.
 
 ```typescript
 interface SortStrategy<T> \{
@@ -6990,7 +6990,7 @@ class NotificationService \{
 
 ## Intuition
 
-**TypeScript patterns solve common design problems:** Discriminated unions, mapped types, conditional types, and template literal types provide powerful abstractions that express complex constraints in the type system.
+**TypeScript patterns solve common design problems:** Discriminated unions, mapped types, conditional types, and [template literal types](/glossary/) provide powerful abstractions that express complex constraints in the type system.
 
 **Why it matters:** These patterns enable type-safe code that would be impossible with JavaScript alone, catching bugs at compile time.
 
@@ -6998,7 +6998,7 @@ class NotificationService \{
 
 ## Common Mistakes
 
-**Using type assertions instead of type narrowing:** `const el = document.getElementById("app") as HTMLDivElement` assumes the element exists and is a div. If it doesnt exist, this crashes at runtime. Use instanceof or optional chaining instead.
+**Using type assertions instead of [type narrowing](/glossary/):** `const el = document.getElementById("app") as HTMLDivElement` assumes the element exists and is a div. If it doesnt exist, this crashes at runtime. Use instanceof or optional chaining instead.
 
 **Ignoring the difference between `unknown` and `any`:** `unknown` is type-safe, you must narrow before using. `any` is type-unsafe, it bypasses all checking. Prefer `unknown` for values whose type is uncertain.
 
@@ -7072,7 +7072,7 @@ console.log(processValue(42));          // 42.00
 console.log(area(\{ kind: "circle", radius: 5 \}));  // 78.54
 ```
 
-**Key insight:** TypeScript narrows types using control flow analysis. Discriminated unions with a common `kind` property enable exhaustive pattern matching. The `never` type in the default case ensures all variants are handled.
+**Key insight:** [TypeScript](/glossary/) narrows types using control flow analysis. Discriminated unions with a common `kind` property enable exhaustive pattern matching. The `never` type in the default case ensures all variants are handled.
 
 ---
 
@@ -7223,7 +7223,7 @@ const params: PostParams = \{ userId: "123", postId: "456" \};
 console.log(params);  // \{ userId: "123", postId: "456" \}
 ```
 
-**Key insight:** Template literal types enable type-safe string manipulation. They distribute over unions, generating all combinations. Useful for API routes, CSS values, and event handlers.
+**Key insight:** [Template literal types](/glossary/) enable type-safe string manipulation. They distribute over unions, generating all combinations. Useful for API routes, CSS values, and [event handlers](/glossary/).
 
 ---
 
@@ -7244,7 +7244,7 @@ review the explanation.
 
 ### Generics
 
-<PracticeProblem client:only="solid-js" question={`What does \`type UnwrapPromise<T> = T extends Promise<infer U> ? U : T\` do?`} options={[ 'It extracts the inner type from a Promise if T is a Promise, otherwise returns T unchanged', 'It wraps any type T in a Promise', 'It checks if T is async', 'It returns`never` for all types', ]} correctAnswer={0} explanation="This conditional type checks if `T` extends `Promise<U>` for some `U` (inferred via `infer`). If so, it returns the inferred inner type`U`. If not, it returns`T` unchanged. For example, `UnwrapPromise<Promise<string>>` is `string`,`UnwrapPromise<number>` is `number`. This is the same pattern used by the built-in`Awaited<T>` utility type." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`What does \`type UnwrapPromise<T> = T extends Promise<infer U> ? U : T\` do?`} options={[ 'It extracts the inner type from a Promise if T is a Promise, otherwise returns T unchanged', 'It wraps any type T in a Promise', 'It checks if T is async', 'It returns`never` for all types', ]} correctAnswer={0} explanation="This [conditional type](/glossary/) checks if `T` [extends](/glossary/) `Promise<U>` for some `U` (inferred via `infer`). If so, it returns the inferred inner type`U`. If not, it returns`T` unchanged. For example, `UnwrapPromise<Promise<string>>` is `string`,`UnwrapPromise<number>` is `number`. This is the same pattern used by the built-in`Awaited<T>` utility type." difficulty="medium"  />
 
 <PracticeProblem client:only="solid-js" question={`What is the result of \`type ReadonlyUser = Readonly<{ name: string; age: number }>\`?`} options={[ '{ readonly name: string; readonly age: number }', '{ name: string; age: number }', '{ name?: string; age?: number }', 'Compilation error', ]} correctAnswer={0} explanation={"The`Readonly<T>` utility type makes all properties of `T` read-only by adding the `readonly` modifier to each property. This prevents reassignment of individual properties: `const u: ReadonlyUser = { name: &quot;a'', age: 1 }; u.name = &quot;b'` would be a compile error. The object itself can still be mutated through mutable methods, and the original non-readonly type remains unchanged."} difficulty="easy"  />
 
@@ -7254,7 +7254,7 @@ review the explanation.
 
 <PracticeProblem client:only="solid-js" question={`Given a discriminated union:\n\`\`\`\ntype Shape =\n  | { kind: "circle''; radius: number }\n  | { kind: "square'; size: number }; \`\`\`\nWhat is the type of \`s.radius\` after narrowing with \`if (s.kind === 'circle')\`?`} options={[ 'number', 'number | undefined', 'unknown', 'Compilation error --`radius` does not exist on `Shape`', ]} correctAnswer={0} explanation={"TypeScript uses the discriminant property`kind` to narrow the union. After the check `s.kind === 'circle'`, the compiler narrows`s` to `{ kind: &quot;circle''; radius: number }`, making`s.radius` accessible and typed as `number`. This is the core power of discriminated unions -- the common discriminant property enables type-safe narrowing without manual type assertions."} difficulty="easy"  />
 
-<PracticeProblem client:only="solid-js" question={`What does the type \`type EventName = "click\' | 'focus\' | 'blur'; type Handler = \`on\${Capitalize<EventName>}\`\` produce?`} options={[ '"onClick" | "onFocus" | "onBlur"', '"onclick" | "onfocus" | "onblur"', 'string', 'Compilation error', ]} correctAnswer={0} explanation="Template literal types interpolate union types, distributing the template across each member.`Capitalize<EventName>` capitalizes each string literal, producing `'Click\' | 'Focus\' | 'Blur'`. The template literal then prepends`'on'` to each, resulting in the union `'onClick\' | 'onFocus\' | 'onBlur'`. This is a powerful feature for generating type-safe string patterns." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`What does the type \`type EventName = "click\' | 'focus\' | 'blur'; type Handler = \`on\${Capitalize<EventName>}\`\` produce?`} options={[ '"onClick" | "onFocus" | "onBlur"', '"onclick" | "onfocus" | "onblur"', 'string', 'Compilation error', ]} correctAnswer={0} explanation="Template [literal types](/glossary/) interpolate union types, distributing the template across each member.`Capitalize<EventName>` capitalizes each string literal, producing `'Click\' | 'Focus\' | 'Blur'`. The template literal then prepends`'on'` to each, resulting in the union `'onClick\' | 'onFocus\' | 'onBlur'`. This is a powerful feature for generating type-safe string patterns." difficulty="medium"  />
 
 ---
 
@@ -7290,7 +7290,7 @@ review the explanation.
 
 ## Common Mistakes
 
-**Confusing `interface` with `type`:** Both define object shapes. Interfaces support declaration merging and are extendable. Types support unions, intersections, and computed types. For object shapes, prefer interfaces. For complex type algebra, use types.
+**Confusing `interface` with `type`:** Both define object shapes. Interfaces support [declaration merging](/glossary/) and are extendable. Types support unions, intersections, and computed types. For object shapes, prefer interfaces. For complex type algebra, use types.
 
 **Forgetting that TypeScript types are erased at runtime:** TypeScript types exist only at compile time. `typeof x === "string"` works because its a JavaScript runtime check. Types dont exist in the output JavaScript.
 
@@ -7320,7 +7320,7 @@ URL: https://typescript.wyattau.com/tooling-and-configuration/
 
 ## tsconfig.json: Core Configuration
 
-Every TypeScript project is governed by a `tsconfig.json` file at the project root. This file
+Every [TypeScript](/glossary/) project is governed by a `tsconfig.json` file at the project root. This file
 Specifies compiler options, file inclusion/exclusion, and project references. A minimal
 Configuration:
 
@@ -7363,7 +7363,7 @@ Configuration:
 | Option              | Description                                       | Recommended               |
 | ------------------- | ------------------------------------------------- | ------------------------- |
 | `module`            | Module system for emitted code                    | `"ESNext"`                |
-| `moduleResolution`  | Module resolution strategy                        | `"bundler"` or `"node16"` |
+| `moduleResolution`  | [Module resolution](/glossary/) strategy                        | `"bundler"` or `"node16"` |
 | `baseUrl`           | Base directory for non-relative module resolution | `"."`                     |
 | `paths`             | Path aliases for module resolution                | `{"@/*": ["src/*"]}`      |
 | `rootDirs`          | Multiple root directories treated as one          | `["src", "generated"]`    |
@@ -7524,7 +7524,7 @@ When a library lacks type definitions, you can:
 
 1. Create a declaration file locally: `declarations/my-lib.d.ts`.
 2. Submit a pull request to [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped).
-3. Use `declare module "my-lib" {}` as a temporary ambient declaration.
+3. Use `declare module "my-lib" {}` as a temporary [ambient declaration](/glossary/).
 
 ## Type Checking Commands
 
@@ -7644,7 +7644,7 @@ npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslin
 
 **Common Pitfall:** The `@typescript-eslint/recommended-requiring-type-checking` config requires
 `parserOptions.project` to point to a valid `tsconfig.json`. This makes linting slower because it
-Runs the type checker. Use this config in CI, not in the editor.
+Runs the [type checker](/glossary/). Use this config in CI, not in the editor.
 
 ## Project References
 
@@ -7833,7 +7833,7 @@ const debug: boolean = config.debug;
 ```
 
 Without `satisfies`Assigning to `Record<string, string | number | boolean>` would widen the Property
-types. With `satisfies`. The literal types are preserved while still validating against the Broader
+types. With `satisfies`. The [literal types](/glossary/) are preserved while still validating against the Broader
 type.
 
 ### `satisfies` vs Type Annotation
@@ -7865,7 +7865,7 @@ function createRoute<const T extends string[]>(path: `/${string}`, params: T): v
 createRoute('/users/:id', ['id'] as const);
 ```
 
-Without `const` on the type parameter, `T` would be inferred as `string[]`. With `const`, `T` is
+Without `const` on the [type parameter](/glossary/), `T` would be inferred as `string[]`. With `const`, `T` is
 Inferred as `readonly ["id"]`.
 
 ### Decorator Metadata (TypeScript 5.2+)
@@ -7895,7 +7895,7 @@ an exception is thrown.
 
 ## Intuition
 
-TypeScript configuration is like setting the rules for a game. The tsconfig.json file defines what the compiler should check, how strict the rules are, and which files are in play. Strict mode is like playing with professional rules: more penalties for mistakes, but the game is played at a higher level.
+TypeScript configuration is like setting the rules for a game. The [tsconfig.json](/glossary/) file defines what the compiler should check, how strict the rules are, and which files are in play. [Strict mode](/glossary/) is like playing with professional rules: more penalties for mistakes, but the game is played at a higher level.
 
 Type checking modes are like different levels of inspection. A casual check catches obvious errors. A strict check catches subtle errors. The level of strictness you choose depends on how much confidence you need in the result.
 
@@ -7968,7 +7968,7 @@ URL: https://typescript.wyattau.com/types-and-annotations/
 
 ## Primitive Types
 
-TypeScript provides seven primitive types that correspond directly to JavaScript runtime values:
+[TypeScript](/glossary/) provides seven [primitive types](/glossary/) that correspond directly to JavaScript runtime values:
 
 <div class="table-wrap">
 
@@ -8023,7 +8023,7 @@ Genuinely not known at compile time.
 
 The `unknown` type is the type-safe counterpart to `any`. A value of type `unknown` is assignable to
 every type, but **no type is assignable to `unknown` except `any` and `unknown` itself**. Before an
-`unknown` value can be used, it must be narrowed through a type guard.
+`unknown` value can be used, it must be narrowed through a [type guard](/glossary/).
 
 ```ts
 function process(value: unknown): string {
@@ -8039,12 +8039,12 @@ Forces the programmer to prove type safety at the point of use.
 
 ### `never`
 
-The `never` type represents values that never occur. It is the bottom type of the type system -- the
+The `never` type represents values that [never](/glossary/) occur. It is the bottom type of the type system -- the
 Type that is a subtype of every type but which has no inhabitants. `never` appears in two principal
 Contexts:
 
 1. **Unreachable code paths** -- functions that never return (always throw or loop infinitely).
-2. **Exhaustive checking** -- the default case of a `switch` on a discriminated union when all cases
+2. **Exhaustive checking** -- the default case of a `switch` on a [discriminated union](/glossary/) when all cases
    are handled.
 
 ```ts
@@ -8113,7 +8113,7 @@ interface Point {
 }
 ```
 
-Interfaces support **declaration merging**: multiple interface declarations with the same name in
+Interfaces support **[declaration merging](/glossary/)**: multiple [interface](/glossary/) declarations with the same name in
 the same scope are automatically merged into a single interface.
 
 ```ts
@@ -8161,7 +8161,7 @@ type Readonly<T> = { readonly [K in keyof T]: T[K] };
 | Mapped types             | No            | Yes     |
 | Conditional types        | No            | Yes     |
 | Tuple types              | No            | Yes     |
-| Extends other interfaces | Yes           | N/A     |
+| [Extends](/glossary/) other interfaces | Yes           | N/A     |
 | Extends classes          | Yes           | No      |
 
 </div>
@@ -8233,7 +8233,7 @@ This type is `never` because no value can be both a `string` and a `number`.
 
 ## Type Narrowing
 
-Type narrowing is the process by which TypeScript reduces a broad type to a more specific type
+[Type narrowing](/glossary/) is the process by which TypeScript reduces a broad type to a more specific type
 within a control flow branch. Narrowing is essential for safely working with union types.
 
 ### `typeof` Narrowing
@@ -8325,7 +8325,7 @@ Falsy values (`null`, `undefined`, `""`, `0`, `NaN`, `false`) narrow the type to
 
 ## Literal Types
 
-TypeScript supports **literal types**: types that represent a single specific value.
+TypeScript supports **[literal types](/glossary/)**: types that represent a single specific value.
 
 ### String Literal Types
 
@@ -8361,7 +8361,7 @@ and conditional types.
 
 ### Template Literal Types
 
-Template literal types (introduced in TypeScript 4.1) allow types to be constructed from string
+[Template literal types](/glossary/) (introduced in TypeScript 4.1) allow types to be constructed from string
 Literals using interpolation:
 
 ```ts
@@ -8580,7 +8580,7 @@ const doubled = numbers.map((n) => n * 2);
 The type of `n` is inferred as `number` from the context (the `map` method of `number[]`), even
 though the callback has no explicit parameter annotation.
 
-Contextual typing also applies to event handlers, promise callbacks, and object literal assignments:
+Contextual typing also applies to [event handlers](/glossary/), promise callbacks, and object literal assignments:
 
 ```ts
 window.addEventListener('click', (event) => {
@@ -8734,7 +8734,7 @@ Union types are like a Swiss Army knife. A variable typed as string | number can
 
 ### Pitfall 1: Using `any` as a Escape Hatch
 
-`any` bypasses the type checker entirely. If a function accepts `any`. The caller receives no Guidance
+`any` bypasses the [type checker](/glossary/) entirely. If a function accepts `any`. The caller receives no Guidance
 on what to pass, and the callee receives no guarantees about what it receives. Prefer `unknown` with
 narrowing.
 
@@ -8879,13 +8879,13 @@ their own pace.
 
 | Feature               | Description                                                                                                                          |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
-| Type system           | Primitive types, object types, union/intersection types, generics, conditional types, mapped types, template literal types           |
+| Type system           | [Primitive types](/glossary/), object types, union/intersection types, generics, conditional types, mapped types, [template literal types](/glossary/)           |
 | Generics              | Parametric polymorphism with constraints, variance, and type-level inference                                                         |
-| Enums                 | Numeric enums, string enums, const enums, and union enum patterns                                                                    |
+| Enums                 | Numeric enums, string enums, const enums, and union [enum](/glossary/) patterns                                                                    |
 | Decorators            | Stage 3 proposal for class and member decoration (experimental in current TS releases)                                               |
-| Modules               | ES module import/export, declaration merging, ambient modules, namespaces                                                            |
+| Modules               | ES module import/export, [declaration merging](/glossary/), ambient modules, namespaces                                                            |
 | Utility types         | Built-in generic utilities: `Partial``Required``Readonly``Pick``Omit``Record``Exclude``Extract``ReturnType``Parameters``NonNullable` |
-| Type narrowing        | Discriminated unions, `typeof``instanceof``in` operator, user-defined type guards                                                    |
+| [Type narrowing](/glossary/)        | Discriminated unions, `typeof``instanceof``in` operator, user-defined type guards                                                    |
 | Toolchain integration | `tsconfig.json`Declaration files (`.d.ts`), `@types/` packages, project references                                                   |
 
 </div>
@@ -8931,7 +8931,7 @@ This course is organised into the following modules, each with its own dedicated
 3. **Generics** -- parametric polymorphism, utility types, conditional types, mapped types.
 4. **Classes** -- OOP with TypeScript, abstract classes, interfaces, decorators.
 5. **Enums and Modules** -- enum patterns, ES modules, namespaces, declaration merging.
-6. **Advanced Patterns** -- recursive types, branded types, builder patterns, variadic tuples.
+6. **Advanced Patterns** -- [recursive types](/glossary/), [branded types](/glossary/), builder patterns, variadic tuples.
 7. **Tooling and Configuration** -- `tsconfig.json`Project references, ESLint integration.
 8. **TypeScript with React** -- component typing, hooks, context, refs.
 9. **Error Handling** -- `never`, `unknown`Assert functions, Result types.
@@ -8944,18 +8944,18 @@ Interdependent.
 
 TypeScript types are like blueprints for a building. The blueprint describes what the building should look like: how many rooms, what goes in each room, and how they connect. JavaScript is the actual building; TypeScript is the blueprint that ensures the building is constructed correctly.
 
-The type checker in TypeScript is like a building inspector who reviews your blueprints before construction begins. If you try to put a bedroom where the blueprint says kitchen, the inspector catches the error before you pour any concrete. This catches bugs at design time rather than at runtime.
+The [type checker](/glossary/) in TypeScript is like a building inspector who reviews your blueprints before construction begins. If you try to put a bedroom where the blueprint says kitchen, the inspector catches the error before you pour any concrete. This catches bugs at design time rather than at runtime.
 
 ## Common Pitfalls
 
 1. Using `any` as a shortcut. It disables all type checking for a value and propagates unsoundness.
-   Prefer `unknown` when the type is genuinely unknown.
+   Prefer `unknown` when the type is genuinely [unknown](/glossary/).
 
 2. Relying on type assertions (`as`) instead of proper narrowing. Every `as` bypasses the
    compiler's verification and can introduce runtime errors that TypeScript was supposed to prevent.
 
 3. Forgetting that `interface` declarations merge while `type` aliases do not. Accidental merging
-   can cause subtle bugs in large codebases where the same interface name is used across files.
+   can cause subtle bugs in large codebases where the same [interface](/glossary/) name is used across files.
 
 4. Over-indexing arrays without `noUncheckedIndexedAccess`. By default, `arr[0]` has type `T`, not
    `T | undefined`, which hides potential undefined values at runtime.
@@ -8982,7 +8982,7 @@ The type checker in TypeScript is like a building inspector who reviews your blu
 ## Cross-References
 
 - [Types and Annotations](/types-and-annotations/) - How TypeScript's type system builds on JavaScript's dynamic typing
-- [Tooling and Configuration](/tooling-and-configuration/) - How the TypeScript compiler and tsconfig.json configure the development workflow
+- [Tooling and Configuration](/tooling-and-configuration/) - How the TypeScript compiler and [tsconfig.json](/glossary/) configure the development workflow
 - [Functions](/functions/) - How TypeScript adds type safety to JavaScript's function expressions and declarations
 
 ## Related in this track
@@ -9195,7 +9195,7 @@ function Counter() {
 }
 ```
 
-When the initial value is `null` or `undefined`Provide an explicit type parameter:
+When the initial value is `null` or `undefined`Provide an explicit [type parameter](/glossary/):
 
 ```tsx
 const [user, setUser] = useState<User | null>(null);
@@ -9505,7 +9505,7 @@ function useConfig() {
 }
 ```
 
-When a default value is provided, `useContext` never returns `null`. So the null-check in the hook Is
+When a default value is provided, `useContext` [never](/glossary/) returns `null`. So the null-check in the hook Is
 unnecessary. However, this approach is less type-safe because the default value may not match the
 Actual provider value.
 
@@ -9771,7 +9771,7 @@ function Example() {
 
 ## Intuition
 
-TypeScript with React is like having a co-pilot. When you write a component, TypeScript checks that you are passing the right props with the right types. This is like a navigator who calls out hazards before you hit them: wrong prop type? The compiler warns you before the component renders incorrectly.
+[TypeScript](/glossary/) with React is like having a co-pilot. When you write a component, TypeScript checks that you are passing the right props with the right types. This is like a navigator who calls out hazards before you hit them: wrong prop type? The compiler warns you before the component renders incorrectly.
 
 Typed hooks are like labeled containers. useState<number>(0) tells TypeScript that this state holds a number. This prevents you from accidentally putting a string in a number container, catching the bug before it causes a runtime error.
 
@@ -9849,9 +9849,9 @@ implementation, and key applications.
 
 ## Cross-References
 
-- [Types and Annotations](/types-and-annotations/) - How TypeScript's type system models React component props and state
-- [Generics](/generics/) - How generic components and hooks enable reusable typed UI patterns
-- [Functions](/functions/) - How typed event handlers and callbacks structure React component logic
+- [Types and Annotations](/types-and-annotations/) - How TypeScript's type system models React [component props](/glossary/) and state
+- [Generics](/generics/) - How [generic components](/glossary/) and hooks enable reusable typed UI patterns
+- [Functions](/functions/) - How typed [event handlers](/glossary/) and callbacks structure React component logic
 
 ## Related in this track
 

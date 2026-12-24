@@ -14,9 +14,9 @@ categories:
 ## Overview
 
 UK road signs are classified by shape and colour, making them instantly
-recognisable. The Highway Code defines three main categories: regulatory signs
-(red circles), warning signs (triangles), and information signs (rectangles).
-Understanding these signs is essential for passing the UK driving theory test.
+recognisable. The [Highway Code](/glossary/) defines three main categories: [regulatory signs](/glossary/)
+(red circles), [warning signs](/glossary/) (triangles), and [information signs](/glossary/) (rectangles).
+Understanding these signs is essential for passing the UK driving [theory test](/glossary/).
 
 ## Regulatory Signs (Red Circles)
 
@@ -30,7 +30,7 @@ enforceable and disobeying them is a motoring offence.
 - **No Left Turn**: Red circle with black left arrow crossed out in red
 - **No U-Turn**: Red circle with black U-turn arrow crossed out in red
 - **No Overtaking**: Red circle with two car silhouettes (red and black)
-- **Speed Limit**: Red circle with black number -- maximum speed in mph
+- **[Speed Limit](/glossary/)**: Red circle with black number -- maximum speed in mph
 
 ### Mandatory Signs
 
@@ -39,7 +39,7 @@ Blue circular signs indicate actions that must be taken.
 - **Turn Left**: Blue circle with white arrow pointing left
 - **Turn Right**: Blue circle with white arrow pointing right
 - **Ahead Only**: Blue circle with white arrow pointing up
-- **Roundabout**: Blue circle with three white arrows in circular pattern
+- **[Roundabout](/glossary/)**: Blue circle with three white arrows in circular pattern
 - **Cycle Route**: Blue circle with white bicycle symbol
 
 ## Warning Signs (Triangles)
@@ -49,7 +49,7 @@ Yellow or white triangular signs with red borders warn of hazards ahead.
 - **Curve Ahead**: Triangle with curved arrow indicating direction
 - **Road Narrowing**: Triangle with narrowing road symbol
 - **Traffic Signals**: Triangle with traffic light symbol
-- **Pedestrian Crossing**: Triangle with walking figure
+- **[Pedestrian](/glossary/) Crossing**: Triangle with walking figure
 - **School Crossing**: Triangle with two walking figures (children)
 - **Road Works**: Triangle with person digging symbol
 - **Slippery Road**: Triangle with car and wavy skid marks
@@ -100,7 +100,7 @@ test and safe driving.
 
 You see a red circle with "40" in black text.
 
-**Identification**: This is a mandatory maximum speed limit sign. The red
+**Identification**: This is a mandatory maximum [speed limit sign](/glossary/). The red
 circle indicates it is a regulatory sign that must be obeyed. The number 40
 means 40 mph maximum.
 
@@ -111,7 +111,7 @@ means 40 mph maximum.
 You are on the M25 approaching junction 15. You see a blue sign with "M4
 West 1/2 mile".
 
-**Identification**: This is a motorway direction sign. The blue background
+**Identification**: This is a motorway [direction sign](/glossary/). The blue background
 indicates motorway information. The "1/2 mile" tells you the distance to
 the junction.
 

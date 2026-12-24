@@ -4,7 +4,7 @@ description: Threads, memory models, and coroutines -- write code that uses ever
 date: 2026-12-22T00:00:00+00:00
 ---
 
-Modern CPUs offer many cores, and concurrency is how software uses them -- or squanders them. This track covers the three layers you must understand to write concurrent C++ that is correct, not just compiled: threads and synchronization primitives (jthread, mutexes, condition variables), the C++ memory model that defines what other threads are allowed to see (atomics, ordering, false sharing), and the cooperative world of coroutines and async I/O that scales beyond thread counts.
+Modern CPUs offer many cores, and concurrency is how software uses them -- or squanders them. This track covers the three layers you must understand to write concurrent C++ that is correct, not just compiled: threads and synchronization primitives (jthread, mutexes, condition variables), the C++ memory model that defines what other threads are allowed to see (atomics, ordering, false sharing), and the cooperative world of coroutines and async I/O that scales beyond [thread](/glossary/) counts.
 
 The emphasis is on failure modes: data races, deadlocks, lost wakeups, and the subtle bugs that only appear under load. Each chapter works through real code so the failure is visible before the fix.
 
@@ -27,4 +27,4 @@ C++ developers building services, runtimes, or anything that must stay responsiv
 
 ## Prerequisites
 
-Working C++ including classes and templates. The [Performance Engineering](../performance_engineering/) chapters on atomics and blocking vs non-blocking I/O are the hardware-level companion to this track; the [Object-Oriented](../object_oriented/) track covers the class mechanics used in awaiter design.
+Working C++ including classes and templates. The [Performance Engineering](../performance_engineering/) chapters on atomics and blocking vs non-blocking I/O are the hardware-level companion to this track; the [Object-Oriented](../object_oriented/) track covers the [class](/glossary/) mechanics used in awaiter design.

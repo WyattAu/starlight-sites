@@ -714,7 +714,7 @@ class AuthError extends AuthState {
 }
 ```
 
-Using `sealed` classes for events and states gives you exhaustive pattern matching and prevents
+Using `sealed` classes for events and states gives you exhaustive [pattern matching](/glossary/) and prevents
 Unhandled cases at compile time. `Equatable` provides value equality for events and states, which
 Prevents the BLoC from emitting duplicate consecutive states.
 

@@ -607,7 +607,7 @@ type family (&&) (a :: Bool) (b :: Bool) :: Bool where
 
 ## Template Haskell
 
-Template Haskell (TH) enables compile-time metaprogramming -- generating Haskell code
+Template Haskell (TH) enables compile-time [metaprogramming](/glossary/) -- generating Haskell code
 programmatically:
 
 ```haskell

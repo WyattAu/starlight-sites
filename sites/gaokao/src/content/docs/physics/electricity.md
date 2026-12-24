@@ -373,7 +373,7 @@ $$
 
 Electricity is like water flowing through pipes. Voltage is the water pressure: higher pressure pushes more water through. Current is the flow rate: how much water passes a point per second. Resistance is the pipe diameter: narrower pipes restrict flow. Ohm's law (V = IR) is like the rule that says flow rate equals pressure divided by restriction.
 
-Circuits are like road networks. Series circuits are single-lane roads where traffic must flow through every checkpoint. Parallel circuits are multiple lanes that split the traffic. Understanding the layout helps you predict where bottlenecks occur and how to reroute when something blocks the road.
+[Circuits](/glossary/) are like road networks. Series circuits are single-lane roads where traffic must flow through every checkpoint. Parallel circuits are multiple lanes that split the traffic. Understanding the layout helps you predict where bottlenecks occur and how to reroute when something blocks the road.
 
 ## Common Mistakes
 

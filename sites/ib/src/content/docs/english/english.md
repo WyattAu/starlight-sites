@@ -69,7 +69,7 @@ in argumentation, and the ability to respond to questions about a text's broader
 
 <div class="table-wrap">
 
-| Component                        | Weighting | Description                                                                                                |
+| Component                        | [Weighting](/glossary/) | Description                                                                                                |
 | -------------------------------- | --------- | ---------------------------------------------------------------------------------------------------------- |
 | Paper 1                          | 25%       | Guided textual analysis of one unseen non-literary or literary passage                                     |
 | Paper 2                          | 25%       | Comparative essay on at least two works studied in Part 3                                                  |
@@ -96,7 +96,7 @@ in argumentation, and the ability to respond to questions about a text's broader
 ### Extended Essay
 
 The Extended Essay in English A provides an opportunity for independent research on a literary topic
-of the student's choosing. It is a 4,000-word essay that requires a focused research question,
+of the student's choosing. It is a 4,000-word essay that requires a focused [research question](/glossary/),
 Sustained argument, and engagement with secondary critical material. While not formally part of the
 english A assessment, it is strongly recommended that students pursuing the Extended Essay in
 english draw on texts studied in class.
@@ -160,7 +160,7 @@ Williams' Pulitzer Prize-winning play dramatises the collision between the decay
 World of the Old South and the raw, industrial energy of post-war urban America. Through the figure
 of Blanche DuBois -- a woman unravelled by loss, desire, and delusion -- the play explores the
 construction and destruction of identity, the violence embedded in gender and class relations, and
-the thin line between sanity and madness. Williams' technique of "plastic theatre" integrates music,
+the thin line between sanity and madness. Williams' technique of "plastic [theatre](/glossary/)" integrates music,
 Lighting, and stagecraft into the dramatic language itself.
 
 > See the full analysis: [A Streetcar Named Desire](/english/a-street-car-named-desire/)
@@ -267,7 +267,7 @@ Judgment of Blanche shifts as information is revealed.
 
 New historicism, associated with Stephen Greenblatt and the work of the Berkeley school, insists on
 the reciprocal relationship between literary texts and their historical contexts. Unlike traditional
-Historicism, which treats history as a stable background against which literature is set, new
+Historicism, which treats [history](/glossary/) as a stable background against which literature is set, new
 Historicism argues that texts are both products of and participants in the ideological struggles of
 their time. Literary texts do not merely reflect history; they help to produce it.
 

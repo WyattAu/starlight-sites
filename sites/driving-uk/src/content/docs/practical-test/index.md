@@ -23,7 +23,7 @@ This section covers driving theory and practical knowledge required for the driv
 
 ## Study Approach
 
-Work through the Driving (UK) sections in order, starting with Highway Code and Practical Test and building toward Highway Code, Practical Test, Practice, Road Signs, Theory Test and Vehicle Safety, then check yourself with the practice problems for each topic.
+Work through the Driving (UK) sections in order, starting with [Highway Code](/glossary/) and Practical Test and building toward Highway Code, Practical Test, Practice, Road Signs, [Theory Test](/glossary/) and Vehicle Safety, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

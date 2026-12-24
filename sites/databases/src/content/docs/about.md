@@ -11,20 +11,20 @@ categories:
 
 ## About Wyatt's Notes, Databases
 
-Wyatt's Notes delivers comprehensive study materials for database design and SQL. These notes cover relational database theory, SQL queries, normalisation, indexing, and modern database systems, building the skills needed for effective data management.
+Wyatt's Notes delivers comprehensive study materials for [database](/glossary/) design and SQL. These notes cover [relational database](/glossary/) theory, SQL queries, normalisation, indexing, and modern database systems, building the skills needed for effective data management.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with expertise in database systems and data engineering. Content follows a structured progression from relational theory through query optimisation to practical database administration.
 
-Materials emphasise the theoretical foundations that underpin good database design, normalisation, relational algebra, and transaction semantics, alongside practical SQL skills. Every concept includes worked examples and explains the performance implications of different design choices.
+Materials emphasise the theoretical foundations that underpin good database design, normalisation, relational algebra, and [transaction](/glossary/) semantics, alongside practical SQL skills. Every concept includes worked examples and explains the performance implications of different design choices.
 
 ### What You'll Find
 
 - **Relational theory** covering normalisation, functional dependencies, and relational algebra
 - **SQL** with queries, joins, subqueries, and window functions
 - **Indexing and performance** covering B-trees, hash indexes, and query optimisation
-- **Transaction management** with ACID properties and concurrency control
+- **Transaction management** with [ACID properties](/glossary/) and concurrency control
 - **Modern databases** including NoSQL, NewSQL, and distributed systems
 
 ### Credentials

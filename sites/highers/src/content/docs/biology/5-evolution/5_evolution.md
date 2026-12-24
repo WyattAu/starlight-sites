@@ -43,7 +43,7 @@ Organisms are classified into a hierarchical system:
 | Kingdom     | Cell type   | Organisation           | Nutrition                    |
 | ----------- | ----------- | ---------------------- | ---------------------------- |
 | Animalia    | Eukaryotic  | Multicellular          | Heterotrophic                |
-| Plantae     | Eukaryotic  | Multicellular          | Autotrophic (photosynthesis) |
+| Plantae     | Eukaryotic  | Multicellular          | Autotrophic ([photosynthesis](/glossary/)) |
 | Fungi       | Eukaryotic  | Multicellular (mostly) | Heterotrophic (absorption)   |
 | Protoctista | Eukaryotic  | Mostly unicellular     | Both                         |
 | Prokaryotae | Prokaryotic | Unicellular            | Various                      |
@@ -133,7 +133,7 @@ Cover.
 
 ### Evolution
 
-**Darwin's Theory of Natural Selection:**
+**Darwin's Theory of [Natural Selection](/glossary/):**
 
 1. Variation exists within populations
 2. More offspring are produced than can survive (competition)
@@ -141,7 +141,7 @@ Cover.
 4. These advantageous alleles are passed on to the next generation
 5. Over many generations, the frequency of advantageous alleles increases
 
-**Evidence for Evolution:**
+**Evidence for [Evolution](/glossary/):**
 
 - **Fossil record:** Shows gradual changes in species over time and transitional forms
 - **Comparative anatomy:** Homologous structures (same origin, different function, e.g., pentadactyl
@@ -180,7 +180,7 @@ Interbreed to produce fertile offspring.
 Fish).
 
 **Example:** The camel is adapted to desert life with: a hump for fat storage (energy and water from
-Metabolism), concentrated urine, wide feet for walking on sand, and long eyelashes to protect
+[Metabolism](/glossary/)), concentrated urine, wide feet for walking on sand, and long eyelashes to protect
 against sand.
 
 ---
@@ -212,7 +212,7 @@ against sand.
 **Ecological efficiency:** Only about 10% of energy is transferred between trophic levels. The rest
 Is lost as:
 
-- Heat from respiration
+- Heat from [respiration](/glossary/)
 - Undigested material (faeces)
 - Excretion (urine)
 - Not all biomass is consumed
@@ -469,7 +469,7 @@ Mutations. Over time, they become so different that they can no longer interbree
 Offspring.
 
 **Sympatric speciation:** Speciation occurs without geographical separation. This can happen through
-Polyploidy (common in plants, where a mistake in meiosis produces offspring with extra sets of
+Polyploidy (common in plants, where a mistake in meiosis produces offspring with [extra](/glossary/) sets of
 chromosomes, making them reproductively isolated from the parent population).
 
 **Reproductive isolation mechanisms:**
@@ -800,7 +800,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms [work](/glossary/) the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

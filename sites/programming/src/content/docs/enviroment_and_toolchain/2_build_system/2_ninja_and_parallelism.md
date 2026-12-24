@@ -25,23 +25,23 @@ does not execute them.
 
 **Ninja** is a small build system with a specific focus on speed. It differs from the legacy **GNU
 Make** by lacking high-level language features (conditionals, loops). Instead, it relies on a build
-Generator (CMake) to produce a low-level dependency graph (the `build.ninja` file), which Ninja
+Generator (CMake) to produce a low-level dependency [graph](/glossary/) (the `build.ninja` file), which Ninja
 Executes with minimal overhead.
 
 ## Architectural Advantages over Make
 
 Legacy build systems like Make perform "Recursive Make," where a Makefile invokes other Makefiles in
 subdirectories. This creates fragmented dependency graphs, preventing the build system From seeing
-the global state of the build.
+the global [state](/glossary/) of the build.
 
 Ninja operates on a **Single Global Dependency Graph**.
 
 1. **Zero-Overhead Startup:** Ninja uses a custom binary format for its dependency database
    (`.ninja_deps`). It can load dependency graphs of 100,000+ nodes in sub-second time, whereas Make
    builds parse text files recursively, leading to significant I/O latency.
-2. **Global Parallelism:** Because Ninja sees the entire graph, it can parallelize build steps
+2. **Global [Parallelism](/glossary/):** Because Ninja sees the entire graph, it can parallelize build steps
    across unrelated directories. Make can only parallelize within the current directory context.
-3. **Dependency Handling:** Ninja understands compiler-emitted dependency information (header
+3. **Dependency Handling:** Ninja understands [compiler](/glossary/)-emitted dependency information (header
    includes) natively, updating the dependency graph dynamically without full re-evaluation.
 
 ## Installation
@@ -87,7 +87,7 @@ cmake -S . -B build -G Ninja
 
 ### Persistent Environment Configuration
 
-To avoid typing `-G Ninja` repeatedly, set the `CMAKE_GENERATOR` environment variable.
+To avoid typing `-G Ninja` repeatedly, set the `CMAKE_GENERATOR` environment [variable](/glossary/).
 
 **Linux/macOS (.bashrc / .zshrc):**
 
@@ -105,7 +105,7 @@ $env:CMAKE_GENERATOR = "Ninja"
 
 Ninja models the build as a Directed Acyclic Graph (DAG) where:
 
-- **Nodes** are files (source files, object files, executables, BMIs).
+- **Nodes** are files (source files, [object](/glossary/) files, executables, BMIs).
 - **Edges** represent build rules (compile, link, copy).
 - **Edge direction** represents the "produced-by" relationship: `main.o` --&gt; `main.cpp` means
   `main.o` is produced from `main.cpp`.
@@ -132,12 +132,12 @@ Cycle, no topological ordering would exist, and Ninja would correctly report a c
 
 **Invariant 2 (No redundant work):** For each edge, Ninja compares the timestamps (or content
 Hashes) of all inputs against the timestamp of the output. If all inputs are older than the output
-and the command string has not changed, the edge is skipped. This is the standard "make" check,
+and the [command](/glossary/) [string](/glossary/) has not changed, the edge is skipped. This is the standard "make" check,
 Applied globally across the single dependency graph.
 
 The parallelism follows from the topological sort: if two edges have no ancestor-descendant
 Relationship (they are incomparable in the partial order), they can execute concurrently. Ninja uses
-A work-stealing thread pool to maximize the number of concurrent edges at any point in the build.
+A work-stealing [thread](/glossary/) pool to maximize the number of concurrent edges at any point in the build.
 
 ### Implicit Dependencies
 
@@ -158,7 +158,7 @@ build CMakeFiles/App.dir/main.cpp.o: CXX_COMPILER ../main.cpp || CMakeFiles/App.
   IMPLICIT_DEPENDS = CXX_COMPILER#include_directories
 ```
 
-The `|| main.cpp.o.d` syntax tells Ninja to load additional dependencies from the `.d` file after
+The `|| main.cpp.o.d` [syntax](/glossary/) tells Ninja to load additional dependencies from the `.d` file after
 the build step. This is how header dependencies are discovered incrementally.
 
 ### Build Edge Analysis
@@ -182,7 +182,7 @@ exhaustion, particularly during the linking phase (LTO).
 
 ### 1. Manual Job Control (`-j`)
 
-Override the automatic concurrency level:
+Override the automatic [concurrency](/glossary/) level:
 
 ```bash
 # Limit to 4 concurrent jobs
@@ -396,7 +396,7 @@ build app: link main.o utils.o
 ## Dependency Scanning
 
 Ninja relies on the build generator (CMake) and the compiler to discover dependencies. This is a
-Two-phase process:
+Two-phase [process](/glossary/):
 
 ### Phase 1: CMake Scanning (Configuration Time)
 
@@ -667,7 +667,7 @@ Generates custom rules for:
 - **Asset processing:** Image compression, shader compilation.
 - **Documentation generation:** Doxygen, Sphinx.
 
-These custom commands are first-class build edges in the Ninja graph. They participate in
+These custom commands are first-[class](/glossary/) build edges in the Ninja graph. They participate in
 Parallelism and incremental rebuilds like any other edge.
 
 ```cmake
@@ -715,7 +715,7 @@ This shows which targets have the most transitive dependencies, indicating the c
 
 ## Ninja Subninja and Include
 
-Ninja supports two composition mechanisms for `build.ninja` files:
+Ninja supports two [composition](/glossary/) mechanisms for `build.ninja` files:
 
 - **`include`**: Textually includes another `.ninja` file (like C"s `#include`). Variables and rules
   from the included file are available in the includer.
@@ -731,7 +731,7 @@ build all: phony lib1/lib1.a lib2/lib2.a
 ```
 
 CMake uses `subninja` to integrate generated sub-projects into the main `build.ninja`. This allows
-each CMake target to have its own set of rules and variables without polluting the global namespace.
+each CMake target to have its own set of rules and variables without polluting the global [namespace](/glossary/).
 
 ## See Also
 

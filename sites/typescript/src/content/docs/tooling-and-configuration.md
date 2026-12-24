@@ -18,7 +18,7 @@ categories: [TypeScript]
 
 ## tsconfig.json: Core Configuration
 
-Every TypeScript project is governed by a `tsconfig.json` file at the project root. This file
+Every [TypeScript](/glossary/) project is governed by a `tsconfig.json` file at the project root. This file
 Specifies compiler options, file inclusion/exclusion, and project references. A minimal
 Configuration:
 
@@ -61,7 +61,7 @@ Configuration:
 | Option              | Description                                       | Recommended               |
 | ------------------- | ------------------------------------------------- | ------------------------- |
 | `module`            | Module system for emitted code                    | `"ESNext"`                |
-| `moduleResolution`  | Module resolution strategy                        | `"bundler"` or `"node16"` |
+| `moduleResolution`  | [Module resolution](/glossary/) strategy                        | `"bundler"` or `"node16"` |
 | `baseUrl`           | Base directory for non-relative module resolution | `"."`                     |
 | `paths`             | Path aliases for module resolution                | `{"@/*": ["src/*"]}`      |
 | `rootDirs`          | Multiple root directories treated as one          | `["src", "generated"]`    |
@@ -222,7 +222,7 @@ When a library lacks type definitions, you can:
 
 1. Create a declaration file locally: `declarations/my-lib.d.ts`.
 2. Submit a pull request to [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped).
-3. Use `declare module "my-lib" {}` as a temporary ambient declaration.
+3. Use `declare module "my-lib" {}` as a temporary [ambient declaration](/glossary/).
 
 ## Type Checking Commands
 
@@ -342,7 +342,7 @@ npm install --save-dev eslint @typescript-eslint/parser @typescript-eslint/eslin
 
 **Common Pitfall:** The `@typescript-eslint/recommended-requiring-type-checking` config requires
 `parserOptions.project` to point to a valid `tsconfig.json`. This makes linting slower because it
-Runs the type checker. Use this config in CI, not in the editor.
+Runs the [type checker](/glossary/). Use this config in CI, not in the editor.
 
 ## Project References
 
@@ -531,7 +531,7 @@ const debug: boolean = config.debug;
 ```
 
 Without `satisfies`Assigning to `Record<string, string | number | boolean>` would widen the Property
-types. With `satisfies`. The literal types are preserved while still validating against the Broader
+types. With `satisfies`. The [literal types](/glossary/) are preserved while still validating against the Broader
 type.
 
 ### `satisfies` vs Type Annotation
@@ -563,7 +563,7 @@ function createRoute<const T extends string[]>(path: `/${string}`, params: T): v
 createRoute('/users/:id', ['id'] as const);
 ```
 
-Without `const` on the type parameter, `T` would be inferred as `string[]`. With `const`, `T` is
+Without `const` on the [type parameter](/glossary/), `T` would be inferred as `string[]`. With `const`, `T` is
 Inferred as `readonly ["id"]`.
 
 ### Decorator Metadata (TypeScript 5.2+)
@@ -593,7 +593,7 @@ an exception is thrown.
 
 ## Intuition
 
-TypeScript configuration is like setting the rules for a game. The tsconfig.json file defines what the compiler should check, how strict the rules are, and which files are in play. Strict mode is like playing with professional rules: more penalties for mistakes, but the game is played at a higher level.
+TypeScript configuration is like setting the rules for a game. The [tsconfig.json](/glossary/) file defines what the compiler should check, how strict the rules are, and which files are in play. [Strict mode](/glossary/) is like playing with professional rules: more penalties for mistakes, but the game is played at a higher level.
 
 Type checking modes are like different levels of inspection. A casual check catches obvious errors. A strict check catches subtle errors. The level of strictness you choose depends on how much confidence you need in the result.
 

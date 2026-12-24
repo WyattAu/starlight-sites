@@ -70,7 +70,7 @@ ambiguous or unknown situations.
 - **Masculine cultures** (e.g., Japan, Italy, Mexico) emphasise achievement, assertiveness,
   competition, and material success. Gender roles are differentiated.
 - **Feminine cultures** (e.g., Sweden, Norway, the Netherlands) emphasise cooperation, modesty,
-  caring for others, and quality of life. Gender roles overlap.
+  [caring](/glossary/) for others, and quality of life. Gender roles overlap.
 
 **5. Long-Term versus Short-Term Orientation**
 

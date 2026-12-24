@@ -21,13 +21,13 @@ categories:
 
 ## What Is Ruby?
 
-Ruby is a **dynamic, open-source programming language** with a focus on simplicity and productivity.
+[Ruby](/glossary/) is a **dynamic, open-source programming language** with a focus on simplicity and productivity.
 It has an elegant syntax that is natural to read and easy to write. Ruby was created by Yukihiro
 Matsumoto ("Matz") in Japan in 1995 and has since grown into one of the most popular programming
-languages in the world, powering frameworks like Ruby on Rails, Sinatra, and a vast ecosystem of
+languages in the world, powering frameworks like [Ruby on Rails](/glossary/), Sinatra, and a vast ecosystem of
 gems.
 
-Ruby is a **pure object-oriented language** -- everything is an object, including numbers, booleans,
+Ruby is a **pure [object](/glossary/)-oriented language** -- [everything is an object](/glossary/), including numbers, booleans,
 and even `nil`. This consistent object model makes the language cohesive and predictable. Ruby
 blends ideas from Perl, Smalltalk, Eiffel, Ada, and Lisp to create a language that feels natural and
 expressive.
@@ -54,8 +54,8 @@ Key characteristics of Ruby:
 
 - Became the dominant Ruby version for nearly a decade
 - Ruby on Rails launched in 2004, driving massive global adoption
-- Introduction of `yield` blocks as first-class language constructs
-- String handling improved with multibyte character support
+- Introduction of `yield` blocks as first-[class](/glossary/) language constructs
+- [String](/glossary/) handling improved with multibyte character support
 - Performance limitations became apparent as Rails applications scaled
 
 ### Ruby 1.9 Series (2007--2013)
@@ -63,9 +63,9 @@ Key characteristics of Ruby:
 - **YARV (Yet Another Ruby VM)** replaced the old interpreter, providing significant performance
   gains
 - Encoding-aware strings with `Encoding` class -- strings are no longer just byte sequences
-- New hash literal syntax: `{ key: "value" }` (symbol keys)
-- New lambda syntax: `-> (x) { x * 2 }`
-- Block local variables introduced
+- New hash literal syntax: `{ key: "value" }` ([symbol](/glossary/) keys)
+- New [lambda](/glossary/) syntax: `-> (x) { x * 2 }`
+- [Block](/glossary/) local variables introduced
 - Fibers added for lightweight cooperative concurrency
 - `BasicObject` introduced as the root of the class hierarchy
 
@@ -73,7 +73,7 @@ Key characteristics of Ruby:
 
 - **Keyword arguments** with explicit syntax
 - `Refinements` introduced (later refined in 2.1+)
-- `Module#prepend` added for more flexible method overriding
+- `Module#prepend` added for more flexible [method](/glossary/) overriding
 - `Lazy` enumerators for chained lazy evaluation
 - `__dir__` method returning the directory of the current file
 - `to_h` convention for converting objects to hashes
@@ -199,12 +199,12 @@ puts "#{name} #{version} is awesome"
 Ruby on Rails (often just "Rails") is the most prominent Ruby framework. Released in 2004 by David
 Heinemeier Hansson, Rails popularised many concepts that are now standard in web development:
 
-- **MVC architecture**: Model-View-Controller separation of concerns
+- **MVC architecture**: Model-[View](/glossary/)-[Controller](/glossary/) separation of concerns
 - **Convention over Configuration**: sensible defaults eliminate boilerplate
-- **Active Record**: Object-relational mapping with a clean API
+- **[Active Record](/glossary/)**: Object-relational mapping with a clean API
 - **RESTful routing**: Resource-based URL mapping
 - **Generators**: Scaffold controllers, models, migrations, and tests
-- **Migration system**: Version-controlled database schema changes
+- **[Migration](/glossary/) system**: Version-controlled database schema changes
 
 ```ruby
 # A simple Rails model
@@ -249,7 +249,7 @@ end
 
 ### Notable Gems
 
-The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widely used include:
+The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widely used [include](/glossary/):
 
 <div class="table-wrap">
 
@@ -280,7 +280,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 
 ### Ruby Implementations
 
-Ruby has multiple implementations, each with different trade-offs:
+Ruby has multiple implementations, [each](/glossary/) with different trade-offs:
 
 **MRI (Matz's Ruby Interpreter)**: The reference implementation. Written in C. Includes YARV
 bytecode compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
@@ -326,7 +326,7 @@ ruby --version  # => ruby 3.3.0
 ```
 
 `rbenv` manages Ruby versions using shims -- lightweight executables that intercept `ruby` commands
-and delegate to the appropriate version. It does not manage gems; that is Bundler's job.
+and delegate to the appropriate version. It does not manage gems; that is [Bundler](/glossary/)'s job.
 
 #### RVM (Ruby Version Manager)
 
@@ -694,7 +694,7 @@ Flag explanations:
 
 | Flag | Meaning                               |
 | ---- | ------------------------------------- |
-| `-e` | Execute one line of script            |
+| `-e` | Execute one line of [script](/glossary/)            |
 | `-n` | Wrap script in `while gets; ...; end` |
 | `-p` | Same as `-n` but also prints `$_`     |
 | `-a` | Autosplit mode: splits `$_` into `$F` |
@@ -892,6 +892,6 @@ puts fetch_with_retry(99)
 
 **Confusing Ruby with Python:** Ruby uses `end` to close blocks, not indentation. Methods are defined with def/end, not def:. Ruby uses @ for instance variables. These syntactic differences cause confusion when switching between languages.
 
-**Not using Ruby blocks and procs correctly:** Ruby blocks are closures passed to methods. yield calls the block. Procs and Lambdas are first-class block objects. Confusing these three leads to incorrect control flow.
+**Not using Ruby blocks and procs correctly:** Ruby blocks are closures passed to methods. [yield](/glossary/) calls the block. Procs and Lambdas are first-class block objects. Confusing these three leads to incorrect control flow.
 
 **Ignoring Ruby conventions (RuboCop):** Ruby has strong community conventions (snake_case for methods, CamelCase for classes, 2-space indentation). RuboCop enforces these automatically. Running rubocop before committing ensures consistent, idiomatic code.

@@ -17,7 +17,7 @@ description: "Study notes for Special Relativity and Electromagnetism with worke
 
 </script>
 
-**History.** Minkowski's 1908 geometry gave Maxwell's theory its final classical form: the four equations became one vector equation and one geometric identity, and Minkowski opened his colloquium with the line that space and time by themselves were doomed to fade away. The field's momentum had a stranger afterlife: Feynman's disk, a charged disk above a solenoid, sits perfectly still while the current flows, then spins when the current shuts off, because the momentum was never in the machinery, it was in the fields. And the field angular momentum of a charge-monopole pair, Dirac found in 1931, is quantised in units of hbar over two, which would make every charge in the universe an integer multiple if a single monopole exists anywhere.
+**History.** Minkowski's 1908 geometry gave Maxwell's theory its final classical form: the four equations became one vector equation and one geometric identity, and Minkowski opened his colloquium with the line that space and time by themselves were doomed to fade away. The field's [momentum](/glossary/) had a stranger afterlife: Feynman's disk, a charged disk above a solenoid, sits perfectly still while the current flows, then spins when the current shuts off, because the momentum was never in the machinery, it was in the fields. And the field [angular momentum](/glossary/) of a charge-monopole pair, Dirac found in 1931, is quantised in units of hbar over two, which would make every charge in the universe an integer multiple if a single monopole exists anywhere.
 
 **Ponder (attempt the counting).** The tensor $F^{\mu\nu}$ is a 4 by 4 matrix, so 16 slots. Attempt the accounting: what does antisymmetry $F^{\mu\nu} = -F^{\nu\mu}$ delete from the count, what does the zero diagonal delete, and how do the survivors split between $\mathbf{E}$ and $\mathbf{B}$? Then attempt the reverse: why could no symmetric object of the same rank carry the fields?
 
@@ -25,7 +25,7 @@ description: "Study notes for Special Relativity and Electromagnetism with worke
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-Antisymmetry deletes the 6 pairs above the diagonal (each is the negative of its partner); the zero diagonal deletes 4 more (antisymmetry forces it anyway); survivors: $16 - 6 - 4 = 6$, splitting as 3 electric and 3 magnetic. The reverse: a symmetric tensor cannot mix the fields the way boosts demand, since the boost's minus sign, $\Lambda$'s off-diagonal $-\gamma\beta$, is exactly the antisymmetry at work. Six numbers, one object: the count is the unification made arithmetic.
+Antisymmetry deletes the 6 pairs above the diagonal (each is the negative of its partner); the zero diagonal deletes 4 more (antisymmetry forces it anyway); survivors: $16 - 6 - 4 = 6$, splitting as 3 electric and 3 magnetic. The reverse: a symmetric tensor cannot mix the fields the way boosts demand, since the boost's minus sign, $\Lambda$'s off-diagonal $-\gamma\beta$, is exactly the antisymmetry at [work](/glossary/). Six numbers, one object: the count is the unification made arithmetic.
 
 </div>
 </details>
@@ -51,7 +51,7 @@ $$
 The dual tensor: $\tilde{F}^{\mu\nu} = \frac{1}{2}\epsilon^{\mu\nu\rho\sigma}F_{\rho\sigma}$.
 
 The Lorentz force: $f^\mu = qF^{\mu\nu}u_\nu$ where $u^\nu = \gamma(c, \mathbf{v})$ is the
-four-velocity.
+four-[velocity](/glossary/).
 
 ### 12.2 Lorentz Transformation of Fields
 
@@ -70,7 +70,7 @@ E'_z = \gamma(E_z + vB_y), \quad B'_z = \gamma\!\left(B_z - \frac{v}{c^2}E_y\rig
 $$
 
 **Key insight:** $\mathbf{E}$ and $\mathbf{B}$ mix under Lorentz transformations. What appears as a
-pure electric field in one frame becomes a mixture of electric and magnetic fields in another. There
+pure [electric field](/glossary/) in one frame becomes a mixture of electric and magnetic fields in another. There
 is no frame-independent distinction between $\mathbf{E}$ and $\mathbf{B}$.
 
 **Invariants:** $E^2 - c^2B^2$ and $\mathbf{E}\cdot\mathbf{B}$ are Lorentz invariants. A pure
@@ -82,7 +82,7 @@ radiation field ($E = cB$, $\mathbf{E}\perp\mathbf{B}$) satisfies both invariant
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The decaying current induces an azimuthal $\mathbf{E}$ (Faraday), which exerts $q\mathbf{E}$ on the disk's charge: the disk spins up. Its angular momentum is exactly the field angular momentum $\int \mathbf{r} \times \mathbf{g}\, d^3r$ that evaporated with the fields: the books balance locally, no torque acted at a distance. The momentum was hiding in the static fields all along, which is the deepest answer to 'where is the momentum': in the fields, and only the field equations keep the ledger.
+The decaying current induces an azimuthal $\mathbf{E}$ (Faraday), which exerts $q\mathbf{E}$ on the disk's charge: the disk spins up. Its angular momentum is exactly the field angular momentum $\int \mathbf{r} \times \mathbf{g}\, d^3r$ that evaporated with the fields: the books balance locally, no [torque](/glossary/) acted at a distance. The momentum was hiding in the static fields all along, which is the deepest answer to 'where is the momentum': in the fields, and only the field equations keep the ledger.
 
 </div>
 </details>
@@ -120,7 +120,7 @@ charge quantisation condition $eg = n\hbar/2$.
 
 ## Intuition
 
-Special relativity and electromagnetism are inseparable: Maxwell's equations are already relativistically correct, and the electric and magnetic fields are merely different aspects of a single electromagnetic field tensor. What one observer calls a pure electric field, a moving observer sees as a mixture of electric and magnetic components. The field tensor $F^{\mu\nu}$ packages all six field components into a single mathematical object that transforms cleanly under Lorentz boosts. The Lorentz force law becomes a compact four-vector equation, and the conservation of energy-momentum extends to include field contributions. The key physical picture is that electricity and magnetism are not separate forces but different faces of the same relativistic coin, unified by the geometry of spacetime.
+[Special relativity](/glossary/) and electromagnetism are inseparable: Maxwell's equations are already relativistically correct, and the electric and magnetic fields are merely different aspects of a single electromagnetic field tensor. What one observer calls a pure electric field, a moving observer sees as a mixture of electric and magnetic components. The field tensor $F^{\mu\nu}$ packages all six field components into a single mathematical object that transforms cleanly under Lorentz boosts. The Lorentz force law becomes a compact four-vector equation, and the [conservation of energy](/glossary/)-momentum extends to include field contributions. The key physical picture is that electricity and magnetism are not separate forces but different faces of the same relativistic coin, unified by the geometry of spacetime.
 
 ### 12.5 Common Pitfalls
 

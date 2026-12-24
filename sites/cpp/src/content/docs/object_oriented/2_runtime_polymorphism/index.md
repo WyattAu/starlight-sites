@@ -5,7 +5,7 @@ description: "This section provides study materials and resources for 2_runtime_
 date: 2026-01-01T00:00:00Z
 ---
 
-This section provides study materials and resources for 2_runtime_polymorphism. Use the diagnostic tests to find out whether 2_runtime_polymorphism needs another pass before your exam, rather than revising topics you have already mastered.
+This section provides study materials and resources for 2_runtime_[polymorphism](/glossary/). Use the diagnostic tests to find out whether 2_runtime_polymorphism needs another pass before your exam, rather than revising topics you have already mastered.
 
 # 2_runtime_polymorphism
 
@@ -27,7 +27,7 @@ This section provides study materials and resources for 2_runtime_polymorphism. 
 
 ## Study Approach
 
-The Object Oriented section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+The [Object](/glossary/) Oriented section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Overview

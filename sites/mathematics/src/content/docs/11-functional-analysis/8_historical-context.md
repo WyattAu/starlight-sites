@@ -17,12 +17,12 @@ description: "Functional analysis emerged in the early twentieth century from th
 }
 </script>
 
-Functional analysis emerged in the early twentieth century from the study of integral equations and
+Functional analysis emerged in the early twentieth century from the study of [integral](/glossary/) equations and
 the need for abstract frameworks that could unify diverse areas of analysis.
 
 - **David Hilbert (1862--1943)** studied infinite-dimensional quadratic forms and integral equations
   in what we now call $\ell^2$, establishing the foundations of Hilbert space theory around
-  1904--1910. His work on spectral theory generalised the eigenvalue problem for matrices to
+  1904--1910. His work on spectral theory generalised the [eigenvalue](/glossary/) problem for matrices to
   operators on infinite-dimensional spaces.
 
 - **Maurice Frechet (1878--1973)** introduced metric spaces (1906) and normed spaces (with the
@@ -38,7 +38,7 @@ the need for abstract frameworks that could unify diverse areas of analysis.
 
 - **John von Neumann (1903--1957)** formalised the abstract Hilbert space, developed the spectral
   theorem for unbounded operators, and laid the mathematical foundations of quantum mechanics in a
-  series of papers beginning in 1929.
+  [series](/glossary/) of papers beginning in 1929.
 
 - **Alexander Grothendieck (1928--2014)** made fundamental contributions in the 1950s, including the
   theory of nuclear spaces, tensor products of Banach spaces, and the theory of distributions, which
@@ -49,7 +49,7 @@ the need for abstract frameworks that could unify diverse areas of analysis.
 The Lwow School of Mathematics, centered around Banach, Mazur, Orlicz, Steinhaus, and Ulam, created
 a thriving research environment in the 1920s--1930s. The "Scottish Cafe" meetings produced the
 Scottish Book, a collection of open problems that guided functional analysis for decades. Problems
-included the basis problem (solved by Enflo in 1972), the approximation problem, and the
+included the [basis](/glossary/) problem (solved by Enflo in 1972), the approximation problem, and the
 Banach-Mazur game.
 
 - **Witold Hurewicz (1904--1956)** contributed duality theorems and the Hurewicz theorem in
@@ -88,7 +88,7 @@ more abstract framework for quantum mechanics known as algebraic quantum theory.
 ### Development of Distribution Theory
 
 Sergei Sobolev (1936) introduced generalized solutions of PDEs, recognizing that many partial
-differential equations require function spaces broader than classical $C^k$ spaces. Laurent
+differential equations require [function](/glossary/) spaces broader than classical $C^k$ spaces. Laurent
 Schwartz (1945) formalized this into **distribution theory**, where distributions are continuous
 linear functionals on the space of test functions $\mathcal{D}(\mathbb{R}^n)$.
 
@@ -112,7 +112,7 @@ Distributions and their connection to functional analysis:
   approximation property. This resolved a long-standing question from Banach's book.
 
 - **1980s--1990s:** Development of operator space theory, non-commutative $L^p$ spaces, and free
-  probability theory (Voiculescu). Applications to mathematical physics and quantum information
+  [probability](/glossary/) theory (Voiculescu). Applications to mathematical physics and quantum information
   theory.
 
 - **2000s--present:** Functional analysis continues to interface with harmonic analysis,

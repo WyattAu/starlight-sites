@@ -40,7 +40,7 @@ fought in North America primarily for control of the Ohio River Valley.
 ### Imperial Crisis and the Road to Revolution
 
 British attempts to tax and regulate the colonies after 1763 generated increasing colonial
-resistance, rooted in the argument that taxation without representation in Parliament violated their
+resistance, rooted in the [argument](/glossary/) that taxation without representation in Parliament violated their
 rights as Englishmen.
 
 - **Sugar Act (1764)**: First tax specifically to raise revenue in the colonies; reduced duty on
@@ -106,7 +106,7 @@ The Articles of Confederation (1781-1789) created a weak national government wit
 branch, no power to tax, no national currency, and no regulation of commerce. Shays' Rebellion
 (1786-1787) exposed these weaknesses and spurred calls for a stronger central government.
 
-The Constitutional Convention (1787) produced the framework for the new government.
+The [Constitutional Convention](/glossary/) (1787) produced the framework for the new government.
 
 **Key Compromises**:
 
@@ -169,7 +169,7 @@ The Constitutional Convention (1787) produced the framework for the new governme
   market economy transformed American society
 - **Second Bank of the United States**: Chartered in 1816; became a political issue when Jackson
   vetoed its recharter (1832), leading to the rise of pet banks and the Specie Circular
-- **Jacksonian Democracy**: Expanded white male suffrage (property requirements eliminated in most
+- **Jacksonian Democracy**: Expanded white male [suffrage](/glossary/) (property requirements eliminated in most
   states by the 1820s), the rise of the common man in politics, rotation in office, opposition to
   elite privilege
 - **Nullification Crisis (1832-1833)**: South Carolina declared the federal tariffs of 1828 and 1832
@@ -190,7 +190,7 @@ War of 1812, Market Revolution, Trail of Tears, Nullification Crisis
 
 Periods 3-4 (1754-1848) cover the **creation of the American republic**, from the imperial crisis through the Revolution, the Constitution, and the early national period. The central question is: how do you create a stable democratic government from scratch?
 
-**The Revolution as conservative and radical:** The American Revolution was conservative in that it preserved existing social structures and property relations, but radical in its democratic ideals. The tension between these two aspects, egalitarian rhetoric and unequal reality, defines much of early American history.
+**The Revolution as conservative and radical:** The [American Revolution](/glossary/) was conservative in that it preserved existing social structures and property relations, but radical in its democratic ideals. The tension between these two aspects, egalitarian [rhetoric](/glossary/) and unequal reality, defines much of early American history.
 
 **The Constitution as a compromise:** The Constitution wasn't a perfect document, it was a series of compromises between large and small states (Great Compromise), between slave and free states (three-fifths clause), and between federal and state power (10th Amendment). Understanding these compromises explains many features of American government today.
 
@@ -207,6 +207,6 @@ Periods 3-4 (1754-1848) cover the **creation of the American republic**, from th
 ## Cross-References
 
 - Periods 1-2 (1491-1754): Provides the colonial background that led to the revolutionary movement and the creation of the United States.
-- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the Civil War.
+- [Period 5 (1844-1877)](/history/3-period-5/period-5/): Examines how the tensions between states' rights and federal authority, which began in this period, ultimately led to the [Civil War](/glossary/).
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your understanding of the American Revolution and early republic, identifying areas for improvement.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Offers practice questions on revolutionary era topics and early American governance.

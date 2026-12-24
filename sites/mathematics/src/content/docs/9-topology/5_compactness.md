@@ -29,7 +29,7 @@ $X$. A **finite subcover** has $|J| < \infty$.
 **Definition.** A topological space $X$ is **compact** if every open cover of $X$ has a finite
 subcover.
 
-**Theorem 5.1 (Heine–Borel).** A subset of $\mathbb{R}^n$ (with the standard topology) is compact if
+**Theorem 5.1 (Heine–Borel).** A subset of $\mathbb{R}^n$ (with the standard [topology](/glossary/)) is compact if
 and only if it is closed and bounded.
 
 **Example 5.1.** $[0, 1]$ is compact in $\mathbb{R}$. $(0, 1)$ is not compact: the open cover
@@ -64,17 +64,17 @@ axiom of choice. For arbitrary products, the full axiom of choice is required.
 
 ### 5.5 Sequential Compactness
 
-**Definition.** A space $X$ is **sequentially compact** if every sequence in $X$ has a convergent
+**Definition.** A space $X$ is **sequentially compact** if every [sequence](/glossary/) in $X$ has a convergent
 subsequence.
 
-**Theorem 5.4.** In metric spaces, compactness and sequential compactness are equivalent.
+**Theorem 5.4.** In metric spaces, [compactness](/glossary/) and sequential compactness are equivalent.
 
 **Proposition 5.3.** For $\mathbb{R}^n$: compact $\Leftrightarrow$ sequentially compact
 $\Leftrightarrow$ closed and bounded.
 
 ### 5.6 Compactness and Continuity
 
-**Theorem 5.5 (Extreme Value Theorem, generalised).** If $X$ is compact and $f : X \to \mathbb{R}$
+**Theorem 5.5 ([Extreme Value Theorem](/glossary/), generalised).** If $X$ is compact and $f : X \to \mathbb{R}$
 is continuous, then $f$ attains its maximum and minimum on $X$.
 
 **Proof.** Since $f$ is continuous, $f(X)$ is compact in $\mathbb{R}$, hence closed and bounded. A
@@ -109,7 +109,7 @@ In metric spaces, compactness admits several equivalent characterisations:
 <details>
 <summary>Solution</summary>
 
-Consider the sequence $f_n(x) = x^n$ on $[0, 1]$. Each $f_n$ satisfies $\|f_n\|_\infty \leq 1$, so $f_n \in F$. The pointwise limit is $f(x) = 0$ for $x < 1$ and $f(1) = 1$, which is discontinuous. No subsequence of ${f_n}$ converges uniformly to a continuous function, so $F$ is not sequentially compact. Since we are in a metric space, $F$ is not compact.
+Consider the sequence $f_n(x) = x^n$ on $[0, 1]$. Each $f_n$ satisfies $\|f_n\|_\infty \leq 1$, so $f_n \in F$. The pointwise [limit](/glossary/) is $f(x) = 0$ for $x < 1$ and $f(1) = 1$, which is discontinuous. No subsequence of ${f_n}$ converges uniformly to a continuous [function](/glossary/), so $F$ is not sequentially compact. Since we are in a metric space, $F$ is not compact.
 
 This illustrates that the closed unit ball in an infinite-dimensional normed space is never compact (Riesz's lemma). Compactness of the unit ball characterises finite-dimensional spaces.
 
@@ -159,7 +159,7 @@ $\blacksquare$
 
 Define closed sets $F_n = \{f \in B : f(1/k) = 0 \text{ for } k \geq n\}$. Each $F_n$ is nonempty (contains the zero function). Any finite intersection $\bigcap_{k=1}^m F_{n_k}$ is nonempty (contains at least continuous functions vanishing at specified points). So ${F_n}$ has the FIP.
 
-But $\bigcap_{n=1}^\infty F_n = \{f \in B : f(1/k) = 0 \text{ for all } k \in \mathbb{N}\}$. This contains only functions vanishing on ${1, 1/2, 1/3, \ldots}$, which by continuity must also vanish at $0$. The only function in $B$ with this property is $f \equiv 0$, which is indeed in the intersection. Wait, this seems to suggest compactness! The subtlety is that in an infinite-dimensional space, closed bounded sets need not be compact. By Riesz's lemma, the unit ball is not compact. The FIP argument fails because the closed sets $F_n$ must be checked for FIP in the subspace topology of $B$, and in an infinite-dimensional space, closed bounded sets need not be compact.
+But $\bigcap_{n=1}^\infty F_n = \{f \in B : f(1/k) = 0 \text{ for all } k \in \mathbb{N}\}$. This contains only functions vanishing on ${1, 1/2, 1/3, \ldots}$, which by [continuity](/glossary/) must also vanish at $0$. The only function in $B$ with this property is $f \equiv 0$, which is indeed in the intersection. Wait, this seems to suggest compactness! The subtlety is that in an infinite-dimensional space, closed bounded sets need not be compact. By Riesz's lemma, the unit ball is not compact. The FIP argument fails because the closed sets $F_n$ must be checked for FIP in the subspace topology of $B$, and in an infinite-dimensional space, closed bounded sets need not be compact.
 
 $\blacksquare$
 

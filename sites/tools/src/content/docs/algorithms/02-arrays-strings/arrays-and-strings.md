@@ -127,7 +127,7 @@ Key properties of UTF-8:
 - **Prefix-free**: no valid UTF-8 sequence is a prefix of another valid sequence
 
 This matters for algorithms: iterating over a UTF-8 string by code point is $O(n)$ in bytes, but
-Finding the $k$-th code point is $O(k)$ unless you build an index. In Python, strings are sequences
+Finding the $k$-th code point is $O(k)$ unless you [build](/glossary/) an index. In Python, strings are sequences
 of Unicode code points (so `len(s)` gives the number of code points), but the underlying storage is
 UTF-8 (in CPython 3.3+, PEP 393).
 
@@ -456,7 +456,7 @@ Swap them. This minimises the variance of probe lengths, giving more consistent 
 A good hash function should:
 
 1. **Be deterministic**. Same key always produces same hash
-2. **Be fast**. Hash computation is on the critical path
+2. **Be fast**. Hash computation is on the critical [path](/glossary/)
 3. **Distribute uniformly**. Avoid clustering
 4. **Be avalanche-like**. A small change in input produces a large change in output
 
@@ -911,7 +911,7 @@ implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
+- sorting algorithms (bubble, [merge](/glossary/), quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
 

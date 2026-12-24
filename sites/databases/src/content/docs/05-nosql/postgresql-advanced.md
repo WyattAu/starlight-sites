@@ -195,10 +195,10 @@ LIMIT 10;
 
 <div class="table-wrap">
 
-| Aspect           | Physical Replication                   | Logical Replication                        |
+| Aspect           | Physical [Replication](/glossary/)                   | Logical Replication                        |
 | ---------------- | -------------------------------------- | ------------------------------------------ |
 | What replicates  | Entire WAL (all databases, all tables) | Selected tables (per-publication)          |
-| Granularity      | Database level (entire cluster)        | Table level (per publication/subscription) |
+| Granularity      | [Database](/glossary/) level (entire cluster)        | Table level (per publication/subscription) |
 | Cross-version    | Same major version only                | Can replicate between major versions       |
 | Write on replica | No (read-only)                         | Yes (subscription tables are writable)     |
 | Use case         | High availability, disaster recovery   | Data sharing, partial replication, CDC     |
@@ -651,7 +651,7 @@ SHOW effective_cache_size;  -- e.g., 12GB
 | `shared_buffers`       | 25% of RAM                                 | Up to ~8GB on Linux with huge pages |
 | `effective_cache_size` | 75% of RAM                                 | Planner hint, not allocated         |
 | `work_mem`             | 4-64MB (per-operation)                     | Higher = fewer disk spills          |
-| `maintenance_work_mem` | 1-4GB                                      | For VACUUM, index creation          |
+| `maintenance_work_mem` | 1-4GB                                      | For VACUUM, [index](/glossary/) creation          |
 | `wal_buffers`          | 64MB (default -1 = 1/32 of shared_buffers) | WAL buffer size                     |
 | `huge_pages`           | `try`                                      | Reduces TLB misses                  |
 
@@ -762,7 +762,7 @@ Correctly.
 
 ### Backup Testing
 
-A backup that has not been tested is not a backup. Regularly restore backups to a test environment
+A [backup](/glossary/) that has not been tested is not a backup. Regularly restore backups to a test environment
 and run data integrity checks. Verify that PITR works to the expected recovery point.
 
 ## Background Workers and pg_cron
@@ -975,7 +975,7 @@ pg_dump -Fd -j 8 -f /backup/mydb_dir mydb
 
 ### Constraint Exclusion vs Partition Pruning
 
-PostgreSQL 10 used constraint exclusion for partition pruning, which was slow. PostgreSQL 11+ uses
+PostgreSQL 10 used constraint exclusion for [partition](/glossary/) pruning, which was slow. PostgreSQL 11+ uses
 Native partition pruning, which is much faster and happens at plan time:
 
 ```sql
@@ -1100,7 +1100,7 @@ $\blacksquare$
 - Full-text search: `tsvector` for documents, `tsquery` for queries, GIN index for performance.
 - `pg_trgm` enables trigram-based fuzzy matching with `%` operator and `similarity()` function.
 - JSONB operators (`->>`, `#>>`, `@>`, `?`) and GIN indexing enable semi-structured queries without
-  a fixed schema.
+  a fixed [schema](/glossary/).
 :::
 
 ## Related in this track

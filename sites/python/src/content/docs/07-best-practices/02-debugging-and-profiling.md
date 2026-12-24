@@ -22,7 +22,7 @@ categories:
 ## Debugging and Profiling
 
 Debugging and profiling are not afterthoughts bolted onto a codebase after the fact. They are
-First-class engineering disciplines. A systems engineer does not guess about correctness or
+First-[class](/glossary/) engineering disciplines. A systems engineer does not guess about correctness or
 Performance, they measure, instrument, and reason from evidence. This reference covers the full
 Debugging and profiling stack in CPython, from the interactive debugger down to kernel-level
 Sampling profilers, and explains the _why_ behind each tool"s design.
@@ -30,9 +30,9 @@ Sampling profilers, and explains the _why_ behind each tool"s design.
 ## pdb and breakpoint()
 
 The Python debugger (`pdb`) is a bytecode-level, line-oriented debugger implemented in pure Python.
-It operates by manipulating the frame objects that CPython creates for each function call, setting
-`sys.settrace` callbacks that fire on every call, line, return, and exception event. Understanding
-this is critical: `pdb` is not a separate process observing your program. It is your program, with a
+It operates by manipulating the frame objects that CPython creates for each [function](/glossary/) call, setting
+`sys.settrace` callbacks that fire on every call, line, return, and [exception](/glossary/) event. Understanding
+this is critical: `pdb` is not a separate [process](/glossary/) observing your program. It is your program, with a
 Trace hook inserted.
 
 ### Basic Entry Points
@@ -46,9 +46,9 @@ import pdb; pdb.set_trace()
 This one-liner is idiomatic in every Python codebase written before Python 3.7. `pdb.set_trace()`
 Does three things:
 
-1. Instantiates a `pdb.Pdb()` object (the debugger class).
+1. Instantiates a `pdb.Pdb()` [object](/glossary/) (the debugger class).
 2. Calls `self.set_trace()` on that instance, which invokes `sys.settrace(self.trace_dispatch)`.
-3. Returns control to the Python interpreter, which now calls `trace_dispatch` on every bytecode
+3. Returns control to the Python [interpreter](/glossary/), which now calls `trace_dispatch` on every bytecode
    event.
 
 Once the trace hook is active, execution halts at the next line and you are dropped into the pdb
@@ -76,7 +76,7 @@ You can also start pdb from the command line, instrumenting the entire program f
 python -m pdb script.py
 ```
 
-This runs the script under pdb control from module load, which means you can set breakpoints before
+This runs the [script](/glossary/) under pdb control from [module](/glossary/) load, which means you can set breakpoints before
 any user code runs. This is essential for debugging import-time side effects, which are invisible to
 Inline `breakpoint()` calls placed inside functions.
 
@@ -92,7 +92,7 @@ These commands form the irreducible set you need to operate effectively:
 | `s`       | Step         | Step into the next function call. Creates a new frame and stops at the first executable line inside it.                                        |
 | `c`       | Continue     | Resume execution until the next breakpoint or program termination.                                                                             |
 | `b`       | Breakpoint   | Set a breakpoint. `b` lists all breakpoints. `b 42` sets a breakpoint at line 42 of the current file. `b file.py:42` sets one in another file. |
-| `l`       | List         | Show source context around the current line. `l .` shows around the current line. `l 1,50` shows lines 1-50.                                   |
+| `l`       | [List](/glossary/)         | Show source context around the current line. `l .` shows around the current line. `l 1,50` shows lines 1-50.                                   |
 | `p expr`  | Print        | Evaluate `expr` in the current frame's namespace and print the result.                                                                         |
 | `pp expr` | Pretty-print | Same as `p` but uses `pprint.pformat` for structured output. Essential for nested dicts, long lists, complex objects.                          |
 | `w`       | Where        | Print a stack trace from the current frame to the outermost frame. Shows the full call chain that led to the current position.                 |
@@ -100,7 +100,7 @@ These commands form the irreducible set you need to operate effectively:
 | `d`       | Down         | Move one frame down the call stack (reverse of `u`).                                                                                           |
 | `q`       | Quit         | Terminate the program immediately. No cleanup, no finally blocks.                                                                              |
 | `r`       | Return       | Continue execution until the current function returns. Stops at the return statement.                                                          |
-| `args`    | Arguments    | Print the argument list and current values for the current function.                                                                           |
+| `args`    | Arguments    | Print the [argument](/glossary/) list and current values for the current function.                                                                           |
 
 </div>
 
@@ -121,7 +121,7 @@ Return, exception). In CPython, this means:
 
 - Every function call incurs the overhead of calling the trace function.
 - Every line execution incurs the overhead of the trace function.
-- The trace function itself must determine the event type and decide what to do.
+- The trace function itself must determine the event [type](/glossary/) and decide what to do.
 
 This overhead is 10-100x slowdown for CPU-bound code. For I/O-bound code, the overhead is Often
 negligible because the interpreter is already spending most of its time waiting for the Kernel.
@@ -138,7 +138,7 @@ Condition. Pdb supports conditional breakpoints:
 (Pdb) b 42, x > 100
 ```
 
-This sets a breakpoint at line 42 that only triggers when the local variable `x` is greater
+This sets a breakpoint at line 42 that only triggers when the local [variable](/glossary/) `x` is greater
 than 100. The condition is evaluated as a Python expression in the current frame's namespace every
 Time line 42 is reached. If the condition is false, execution continues without stopping.
 
@@ -244,7 +244,7 @@ You can also use `pdb.Pdb().interaction(None, sys.exc_info()[2])` for more fine-
 
 VS Code uses the Debug Adapter Protocol (DAP), a standardized protocol for communication between an
 IDE and a language-specific debug server. For Python, the adapter is implemented by the `debugpy`
-Package, which is maintained by Microsoft as part of the VS Code Python extension.
+[Package](/glossary/), which is maintained by Microsoft as part of the VS Code Python extension.
 
 Configuration lives in `.vscode/launch.json`:
 
@@ -274,7 +274,7 @@ Key fields and their semantics:
   debug console (no stdin support).
 - `justMyCode`: When `true`. The debugger skips library code. Under the hood, this sets
   `step_over_pylib` in the debug adapter, which filters frames based on whether they belong to
-  site-packages or the standard library. When `false`. You step into everything.
+  site-packages or the [standard library](/glossary/). When `false`. You step into everything.
 
 Watch expressions in VS Code are evaluated in the current frame's context on every pause. They are
 not free, each watch expression requires the debug adapter to serialize the result back to the IDE
@@ -292,10 +292,10 @@ to DAP). It works similarly to the VS Code debugger but is tightly integrated wi
 Analysis. PyCharm's debugger supports:
 
 - Evaluate expression on pause (same as VS Code watch expressions).
-- Force return from a function (construct an arbitrary return value and immediately return from the
+- Force return from a function (construct an arbitrary [return value](/glossary/) and immediately return from the
   current frame).
 - Exception breakpoints (break on any exception, or on specific exception types).
-- Method breakpoints (break on entry to any method of a class).
+- [Method](/glossary/) breakpoints (break on entry to any method of a class).
 
 The "force return" feature is particularly powerful. If you have reached a point in the code where
 you understand the bug and want to skip the remaining computation with a known-good value, you can
@@ -374,7 +374,7 @@ Minimal disruption.
 - No persistence. Output goes to stdout, which may be piped to `/dev/null`Captured by a process
   manager, or lost entirely.
 - No rotation. In a long-running process, print output grows without bound.
-- No thread/process identification. In concurrent systems, you cannot tell which thread emitted the
+- No [thread](/glossary/)/process identification. In concurrent systems, you cannot tell which thread emitted the
   message.
 
 In production systems, `print()` statements are not debugging, they are litter. They make
@@ -418,7 +418,7 @@ Key design decisions in this code:
    handlers yet, calling it after any `logging.getLogger()` has been configured is a no-op. This is
    the single most common mistake with logging configuration.
 
-3. The format string uses `%s` style formatting, not f-strings. This is intentional. The `logging`
+3. The format string uses `%s` style formatting, not [f-strings](/glossary/). This is intentional. The `logging`
    module uses lazy string formatting: the `%s` placeholder is only interpolated if the message
    actually gets emitted (i.e., if the log level is enabled). With f-strings, the string is always
    interpolated at the call site, even if the log level filters it out. In a hot loop with
@@ -510,7 +510,7 @@ logger.addHandler(handler)
 logger.error("Request failed", extra={"request_id": "abc123", "status_code": 500})
 ```
 
-The `extra` parameter on log calls is the mechanism for attaching structured metadata. These fields
+The `extra` [parameter](/glossary/) on log calls is the mechanism for attaching structured metadata. These fields
 are stored as attributes on the `LogRecord` object and can be accessed by custom formatters. This is
 How you attach request IDs, trace IDs, user IDs, and other operational metadata to log messages.
 
@@ -750,7 +750,7 @@ with the least external interference from the OS scheduler, cache effects, and o
 ### Common Gotchas
 
 1. **Measuring list creation including allocation**: `[x for x in range(1000)]` measures both the
-   iteration and the list allocation. If you want to benchmark the iteration, use a generator or
+   iteration and the list allocation. If you want to benchmark the iteration, use a [generator](/glossary/) or
    pre-allocate the list.
 
 2. **Measuring dict creation**: `{"a": 1, "b": 2}` includes the cost of hash computation for keys
@@ -785,7 +785,7 @@ Install it:
 pip install line_profiler
 ```
 
-Annotate the functions you want to profile with the `@profile` decorator:
+Annotate the functions you want to profile with the `@profile` [decorator](/glossary/):
 
 ```python
 @profile
@@ -1059,8 +1059,8 @@ total = sum([x * 2 for x in range(10000000)])
 total = sum(x * 2 for x in range(10000000))
 ```
 
-The list comprehension `[x * 2 for x in range(10000000)]` allocates a list with 10 million elements
-(approximately 80 MiB on 64-bit CPython). The generator expression
+The [list comprehension](/glossary/) `[x * 2 for x in range(10000000)]` allocates a list with 10 million elements
+(approximately 80 MiB on 64-bit CPython). The [generator expression](/glossary/)
 `(x * 2 for x in range(10000000))` produces one value at a time, using O(1) memory.
 
 This applies to any function that accepts an iterable: `any()`, `all()`, `max()`, `min()`
@@ -1090,7 +1090,7 @@ def compute(values):
 
 In CPython, local variable access uses the `LOAD_FAST` bytecode instruction, which indexes directly
 into the frame's `fastlocals` array. This is an array lookup, O(1) with very low constant factor.
-Global variable access uses `LOAD_GLOBAL`. Which performs a dictionary lookup in the module's
+Global variable access uses `LOAD_GLOBAL`. Which performs a [dictionary](/glossary/) lookup in the module's
 `__dict__`. Dictionary lookup involves hash computation, comparison, and potential collision
 Resolution. For a hot loop, the difference is measurable.
 
@@ -1183,7 +1183,7 @@ Tradeoffs:
 - You cannot add attributes not declared in `__slots__`. `obj.z = 42` raises `AttributeError`.
 - Instances with `__slots__` cannot be pickled by default unless you define `__getstate__` and
   `__setstate__`.
-- `__slots__` does not work well with multiple inheritance (both parent classes must have
+- `__slots__` does not work well with multiple [inheritance](/glossary/) (both parent classes must have
   `__slots__`And they must not overlap).
 
 ## Common Pitfalls
@@ -1297,7 +1297,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async

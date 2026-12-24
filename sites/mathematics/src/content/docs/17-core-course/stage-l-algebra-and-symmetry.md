@@ -14,7 +14,7 @@ description: "Symmetry as algebra: groups through the categorical lens with the 
 </script>
 
 **The Defect.** The course has used algebra piecemeal: Stage C built
-$\mathbb{Z}$ and $\mathbb{Z}/n$, Stage F built vector spaces and
+$\mathbb{Z}$ and $\mathbb{Z}/n$, Stage F built [vector](/glossary/) spaces and
 operators, Stage K built polynomials and their roots. What was never
 built is the *study of structure itself*: why the same arguments
 work for symmetries of a triangle, roots of unity, and invertible
@@ -23,11 +23,11 @@ rules. The repair: algebra is the study of *symmetry*, and a group
 is the shape of any set of reversible actions. The deepest
 application closes a two-thousand-year question: why no compass and
 straightedge can trisect the angle, measured precisely, by reading
-the symmetries of a polynomial's roots.
+the symmetries of a [polynomial](/glossary/)'s roots.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">A
 group is reversible symmetry, a ring is two operations distributing,
-a module is a vector space over a ring, Galois theory pairs
+a module is a [vector space](/glossary/) over a ring, Galois theory pairs
 subgroups with intermediate fields so that an equation's solvability
 is its symmetry's structure, Lie groups are symmetry that is also a
 manifold, and the fifth postulate's collapse shows that changing the
@@ -53,7 +53,7 @@ equilateral triangle that leave it occupying the same footprint.
 Then answer: when you perform two rotations in a row, is the result
 on your list? Is there a rotation that undoes each one? What does
 your list have in common with the invertible $2 \times 2$ matrices
-of Stage F, under matrix multiplication?
+of Stage F, under [matrix](/glossary/) multiplication?
 
 <details class="wn-spoiler">
 <summary>The inventory</summary>
@@ -250,7 +250,7 @@ Slot 7: $d\mathbb{Z}$ is closed under subtraction and under multiplication by an
 
 **1.** Addition forms a commutative group; multiplication is
 associative with identity; distributivity links them. **2.** An
-abelian group with $R$-scalar multiplication satisfying the
+abelian group with $R$-[scalar multiplication](/glossary/) satisfying the
 distributive and identity laws; $\mathbb{Z}^n$ with integer
 scalars. **3.** An additive subgroup closed under multiplication
 by arbitrary ring elements; kernels absorb representative
@@ -324,7 +324,7 @@ by halving degrees. $\blacksquare$
 
 1. (M) Define the Galois group of a polynomial.
 2. (H) Formulate the correspondence, and which way containment reverses.
-3. (M) What does solvable-by-radicals mean in group terms?
+3. (M) What does solvable-by-radicals [mean](/glossary/) in group terms?
 4. (M) Why must constructible lengths have power-of-two degree?
 5. (M) State the two classical impossibilities and the degree that
    kills each.
@@ -361,7 +361,7 @@ $8x^3 - 6x = 1$, degree three; doubling the cube needs $x^3 = 2$,
 degree three: neither three is a power of two.
 **6.** The nontrivial symmetry $\sqrt{3} \mapsto -\sqrt{3}$: the group is $\mathbb{Z}/2$. **7.** Choosing $r \mapsto i^j r$ forces $ir \mapsto i^{j+1} r$, and four choices wrap around: the four symmetries compose exactly as $\mathbb{Z}/4$ composes. **8.** Degrees multiply along towers: $[L : K] = [L : F][F : K]$ for $K \subseteq F \subseteq L$; this is the counting that powers the constructibility arithmetic.
 
-The trap is reading the Galois group as permutations of the POLYNOMIAL'S letters: the group permutes the ROOTS while fixing the base field -- not every root permutation is field-preserving.
+The trap is reading the Galois group as permutations of the POLYNOMIAL'S letters: the group permutes the ROOTS while fixing the base field -- not every root [permutation](/glossary/) is field-preserving.
 
 </div>
 </details>
@@ -479,13 +479,13 @@ of Euclid's axioms except the fifth hold, and the fifth fails: any
 inconsistency in hyperbolic geometry would be an inconsistency of
 Euclidean geometry itself.
 
-*Honest scope.* The Poincaré model's distance function and the
+*Honest scope.* The Poincaré model's distance [function](/glossary/) and the
 verification of the axioms are a chapter of Stage N; the course
 states the model and the relative-consistency conclusion here,
 because the *philosophical* payoff is the stage capstone: axioms
 are choices, and each choice's geometry has its own symmetry
 group, read by Stage L's own first section. The measurement
-bridge: Stage J's curvature and Stage I's integration give the
+bridge: Stage J's curvature and Stage I's [integration](/glossary/) give the
 hyperbolic plane its angle-of-parallelism formula, declared here
 and computed at Stage N.
 

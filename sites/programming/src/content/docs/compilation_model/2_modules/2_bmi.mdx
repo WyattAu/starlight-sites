@@ -13,14 +13,14 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-Binary Module Interfaces are the compiled form of module declarations, similar to how object files are compiled forms of source code. When a module is compiled, the BMI captures all exported types, templates, and declarations in a serialised format that downstream code can consume without re-parsing the source. This creates a directed acyclic graph of dependencies where each module must be compiled before its importers, replacing the flat textual inclusion model with a structured dependency tree. BMIs are compiler-specific and cannot be shared across different compiler implementations.
+Binary Module Interfaces are the compiled form of module declarations, similar to how [object](/glossary/) files are compiled forms of source code. When a module is compiled, the BMI captures all exported types, templates, and declarations in a serialised format that downstream code can consume without re-parsing the source. This creates a directed acyclic [graph](/glossary/) of dependencies where each module must be compiled before its importers, replacing the flat textual inclusion model with a structured dependency [tree](/glossary/). BMIs are [compiler](/glossary/)-specific and cannot be shared across different compiler implementations.
 
 The introduction of Modules alters the C++ compilation model. In the header-based model, source
 Files are compiled in parallel because `#include` is handled locally by the preprocessor.
 
 In the module-based model, compilation becomes a **Directed Acyclic Graph (DAG)**. If Module B
 Imports Module A, Module A must be compiled _first_ to generate a binary definition of its
-Interface. This creates a synchronization point in the build process.
+[Interface](/glossary/). This creates a synchronization point in the build [process](/glossary/).
 
 This module details the two critical components that enable this workflow: the **Binary Module
 Interface (BMI)** and the **Dependency Scanner**.
@@ -33,7 +33,7 @@ Outputs:
 1. **The Object File (`.o` / `.obj`):** Contains the compiled machine code for the module's
    functions and variables. This goes to the Linker.
 2. **The BMI (`.pcm` / `.ifc` / `.gcm`):** Contains a serialized representation of the Abstract
-   Syntax Tree (AST), types, and templates exported by the module. This is consumed by the Compiler
+   [Syntax](/glossary/) Tree (AST), types, and templates exported by the module. This is consumed by the Compiler
    when compiling downstream importers.
 
 ### What BMIs Are and Why They Matter
@@ -77,7 +77,7 @@ to version and configuration.
 <Tabs>
  <TabItem label="Clang">
 
-Clang generates BMIs (`.pcm` files) using the `--precompile` flag or as a side effect of compiling a
+Clang generates BMIs (`.pcm` files) using the `--precompile` flag or as a [side effect](/glossary/) of compiling a
 Module interface unit.
 
 ```bash
@@ -169,7 +169,7 @@ void internal_render_detail() \{ /* ... */ \}
 ### Proof: Modules Enforce the One Definition Rule
 
 The ODR [N4950 S6.3] requires that every program shall contain exactly one definition of every
-non-inline function or variable. In the header model, the ODR is enforced only informally: if two
+non-inline [function](/glossary/) or [variable](/glossary/). In the header model, the ODR is enforced only informally: if two
 TUs include headers that define the same entity differently, the linker _may_ detect this via
 Duplicate symbols, but often the violation is silent.
 
@@ -210,7 +210,7 @@ Hidden, and changes to it do not trigger recompilation of importers (because no 
 
 ### Export and Import Semantics
 
-The `export` keyword has precise semantics defined by the standard [N4950 S15.5]:
+The `export` keyword has precise [semantics](/glossary/) defined by the standard [N4950 S15.5]:
 
 - `export` makes a declaration part of the module's interface, visible to importers.
 - `export` can be applied to declarations, namespaces, and using-directives.
@@ -299,7 +299,7 @@ not a DAG, and compilation is impossible.
 
 Build system scanners detect this condition and report it as an error before any compilation begins.
 This is a significant improvement over the header model, where circular includes can cause infinite
-Recursion in the preprocessor (caught only by include guards) or subtle ODR violations.
+[Recursion](/glossary/) in the preprocessor (caught only by include guards) or subtle ODR violations.
 
 ### Architectural Constraints
 
@@ -308,7 +308,7 @@ Recursion in the preprocessor (caught only by include guards) or subtle ODR viol
 2. **Configuration Dependency:** A BMI is tied to the specific flags used to build it. Changing
    `-std=c++23, -DDEBUG`Or even `-O3` invalidates the BMI, requiring a rebuild of the entire module
    subgraph.
-3. **Two-Phase Compilation:** To maximize parallelism, build systems often split module compilation
+3. **Two-Phase Compilation:** To maximize [parallelism](/glossary/), build systems often split module compilation
    into two steps:
 
 - **Step 1:** Generate the BMI (Fast, Semantic info only).
@@ -356,7 +356,7 @@ Architecture.
 ### Ninja `dyndep`
 
 Standard Ninja requires a static graph. To support modules, Ninja introduced a mechanism where a
-Build step can generate a file that _adds new edges_ to the graph at runtime.
+Build step can generate a file that _adds new edges_ to the graph at [runtime](/glossary/).
 
 **The Sequence:**
 
@@ -428,7 +428,7 @@ To mitigate the serialization bottleneck:
 
 1. **Minimize Interface Surface:** Keep code in the PMIU (`.cppm`) minimal. Move logic to
    Implementation Units (`.cpp`).
-2. **Use Partitions:** Break large modules into partitions. Partitions can often be scanned and
+2. **Use Partitions:** [Break](/glossary/) large modules into partitions. Partitions can often be scanned and
    compiled in parallel, provided they don't depend on each other.
 3. **Avoid "God Modules":** A central module imported by everything acts as a synchronization
    barrier, stalling the entire build until it is finished.

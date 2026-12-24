@@ -20,7 +20,7 @@ categories:
 
 ## Function Declarations
 
-Kotlin uses the `fun` keyword. The return type follows the parameter list, separated by a colon.
+[Kotlin](/glossary/) uses the `fun` keyword. The return type follows the parameter [list](/glossary/), separated by a colon.
 
 ```kotlin
 fun add(a: Int, b: Int): Int {
@@ -53,7 +53,7 @@ fun connect(
 }
 ```
 
-Call with positional arguments or named arguments:
+Call with positional arguments or [named arguments](/glossary/):
 
 ```kotlin
 connect("example.com")                    // all defaults
@@ -90,7 +90,7 @@ Parameter names by default; use `-parameters` compiler flag to enable this).
 ## Extension Functions
 
 Extension functions add functions to existing classes without modifying their source code or using
-Inheritance. They are resolved statically -- they are not virtual.
+[Inheritance](/glossary/). They are resolved statically -- they are not virtual.
 
 ```kotlin
 fun String.isPalindrome(): Boolean {
@@ -105,7 +105,7 @@ println("racecar".isPalindrome())  // true
 println("hello".addExclamation())  // hello!
 ```
 
-The receiver type (`String` in this case) is the type being extended. Inside the function body,
+The [receiver type](/glossary/) (`String` in this case) is the type being extended. Inside the [function](/glossary/) body,
 `this` refers to the receiver instance.
 
 ### Nullable Receiver Extensions
@@ -151,7 +151,7 @@ import com.example.util.capitalizeWords
 println("hello world".capitalizeWords())
 ```
 
-If a member function and an extension function have the same signature, the **member always wins**.
+If a member function and an [extension function](/glossary/) have the same signature, the **member always wins**.
 
 ## Infix Functions
 
@@ -191,7 +191,7 @@ val noArgs: () -> Unit = { println("executed") }
 
 ### Trailing Lambda Syntax
 
-When a function"s last parameter is a function type, the lambda can be placed outside the
+When a function"s last parameter is a [function type](/glossary/), the lambda can be placed outside the
 Parentheses.
 
 ```kotlin

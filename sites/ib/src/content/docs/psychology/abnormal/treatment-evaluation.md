@@ -262,7 +262,7 @@ reliability and validity of psychiatric diagnoses have been questioned:
 
 </details>
 
-For an overview of abnormal psychology topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
+For an overview of abnormal [psychology](/glossary/) topics, see [Abnormal Psychology](/psychology/abnormal-psychology/).
 
 ## Common Pitfalls
 

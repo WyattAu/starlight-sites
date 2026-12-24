@@ -71,7 +71,7 @@ back to the start; two moves landing together) is not counting.
 
 **Definition (the counting numbers).** The following five declarations
 define a system consisting of a set $\mathbb{N}$ (the **counting
-numbers**), a distinguished element $0$, and a function $S: \mathbb{N}
+numbers**), a distinguished element $0$, and a [function](/glossary/) $S: \mathbb{N}
 \to \mathbb{N}$ (the **successor**, "the next counting number"):
 
 1. $0 \in \mathbb{N}$.
@@ -695,7 +695,7 @@ for one.
 Slot 5: $a^{S(b)}$ is defined by the recursion's step line; write it
 and read it.
 
-Slot 8: unwrap $b + c$'s successor on the left of the exponent, then
+Slot 8: unwrap $b + c$'s successor on the left of the [exponent](/glossary/), then
 use the multiplication step line twice.
 
 </div>
@@ -709,7 +709,7 @@ use the multiplication step line twice.
 
 **1.** $a \times 0 := 0$ and $a \times S(b) := a \times b + a$; the recursion walks the right argument. **2.** Associativity
 of addition and the multiplication step line -- distributivity reduces products of sums to those two facts. **3.** $a \leq b$
-when some $c$ satisfies $a + c = b$ -- the defining inequality in addition form. **4.** Witness $c := 1$: $a +
+when some $c$ satisfies $a + c = b$ -- the defining [inequality](/glossary/) in addition form. **4.** Witness $c := 1$: $a +
 1 = S(a)$ by Section 2, which is exactly the strict inequality. **5.** $a^{S(b)} = a^b \times a$: one extra factor per successor step. **6.**
 The left-zero theorem ($0 \times b = 0$ by induction on $b$) does
 the work. **7.** The tempting reading is that antisymmetry is obvious; the load-bearing step is Stage B cancellation: $a + c = b$ and $b + d = a$ give $a + (c + d) = a$,
@@ -898,7 +898,7 @@ image of $f$, then every value of $f$ lies in $[m]$ (values are $
 \to [m]$ with $k \geq S(m)$, contradicting the induction
 hypothesis. If $S(m)$ is in the image, say $f(c) = S(m)$ with $c <
 k$: restrict $f$ to $[k]$ with $c$ removed (injectivity survives
-restriction), and use the removal lemma twice: the punctured domain
+restriction), and use the removal lemma twice: the punctured [domain](/glossary/)
 is in bijection with $[k \ominus 1]$ and the punctured codomain
 $[S(m)]$ with $S(m)$ removed is in bijection with $[m]$ (removal
 with $c := S(m)$, $k := S(m)$'s own bound: the punctured $[S(m)]$
@@ -915,7 +915,7 @@ elements.
 is a bijection $[n] \to Y$ (composition of bijections, Section 4's
 Problem 3 chain). $\blacksquare$
 
-**Definition (permutations).** A **permutation** of $[n]$ is a
+**Definition (permutations).** A **[permutation](/glossary/)** of $[n]$ is a
 bijection $[n] \to [n]$.
 
 **Theorem (the permutation count).** The permutations of $[S(k)]$
@@ -941,7 +941,7 @@ permutations of $[0]$ defined as $1$ (there is exactly one bijection
 $\varnothing \to \varnothing$), the count of permutations of $[n]$
 satisfies the recursion the school calls $n!$.
 
-**Theorem (the binomial recurrence).** Let $B(n, k)$ denote the
+**Theorem (the [binomial](/glossary/) recurrence).** Let $B(n, k)$ denote the
 number of $k$-element subsets of $[n]$ (subsets in bijection with
 $[k]$). Then $B(n, 0) = B(n, n) = 1$, and for $0 < k < n$:
 $B(n, k) = B(n \ominus 1, k \ominus 1) + B(n \ominus 1, k)$.
@@ -1006,7 +1006,7 @@ turns the problem into the previous case. **3.** There exists a
 bijection from $[n]$ onto $X$ -- that bijection IS the enumeration the principle re-labels. **4.** $B(n, k) = B(n \ominus 1, k
 \ominus 1) + B(n \ominus 1, k)$, with $B(n, 0) = B(n, n) = 1$.
 **5.** Coefficient of $x^0$: $0$; of $x^1$: $1$; of $x^2$: $1$; of
-$x^3$: $1$; of $x^4$: $0$, the sequence $(0, 1, 1, 1, 0)$.
+$x^3$: $1$; of $x^4$: $0$, the [sequence](/glossary/) $(0, 1, 1, 1, 0)$.
 **6.** The base case has $k = 0$ with no function existing at all,
 so removal never arises. **7.** The removal lemma (which sets) and
 the strong induction that Stage B built (which climbs). **8.**

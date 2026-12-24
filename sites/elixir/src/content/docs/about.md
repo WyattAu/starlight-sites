@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Elixir
 
-Wyatt's Notes delivers comprehensive study materials for Elixir programming. These notes cover Elixir's concurrency model, Phoenix framework, OTP principles, and functional programming patterns, building the skills needed for scalable, fault-tolerant applications.
+Wyatt's Notes delivers comprehensive study materials for [Elixir](/glossary/) programming. These notes cover Elixir's concurrency model, [Phoenix](/glossary/) framework, OTP principles, and functional programming patterns, building the skills needed for scalable, fault-tolerant applications.
 
 ### Why Trust These Resources?
 
@@ -23,7 +23,7 @@ Materials emphasise Elixir's actor-based concurrency, fault tolerance through su
 
 - **Language fundamentals** covering syntax, pattern matching, and pipes
 - **Concurrency** with processes, GenServers, and OTP
-- **Phoenix framework** covering channels, live views, and Ecto
+- **Phoenix framework** covering channels, live views, and [Ecto](/glossary/)
 - **Fault tolerance** with supervisors and the let-it-crash philosophy
 - **Distribution** across nodes and clusters
 

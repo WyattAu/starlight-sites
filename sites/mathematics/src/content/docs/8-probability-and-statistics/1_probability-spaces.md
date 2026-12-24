@@ -22,8 +22,8 @@ categories:
 ## Probability Spaces
 
 **Tier: F (Foundation), with the U-level question of *why* the definition has
-this shape.** Everything in probability; random variables, expectation,
-convergence, martingales, the central limit theorem; is a sentence about a
+this shape.** Everything in [probability](/glossary/); random variables, expectation,
+[convergence](/glossary/), martingales, the central [limit](/glossary/) theorem; is a sentence about a
 probability space.
 
 ## Recall prompts
@@ -34,7 +34,7 @@ Attempt these from memory *before* reading.
 - State the three axioms of a sigma-algebra. Why *countable* unions rather than
   arbitrary unions?
 - State the three axioms of a probability measure.
-- State Bayes' theorem.
+- State [Bayes' theorem](/glossary/).
 - Give three events that are pairwise independent but not mutually independent.
 
 Check your answers against the text. The sigma-algebra axioms are the part most
@@ -42,7 +42,7 @@ people can recite but cannot motivate.
 
 ## Motivation: why is $\mathcal{F}$ not just the power set?
 
-The naive definition of a probability space is "a sample space $\Omega$ and a
+The naive definition of a probability space is "a [sample space](/glossary/) $\Omega$ and a
 probability for *every* subset". That is exactly what finite combinatorics does,
 and it works there. The reason measure theory insists on a sigma-algebra is that
 for uncountable $\Omega$ it is impossible.
@@ -130,7 +130,7 @@ countable unions by taking limits, which is the first half of Borel–Cantelli.
 
 ## Conditional probability and independence
 
-**Definition.** For $P(B) > 0$, the **conditional probability** of $A$ given
+**Definition.** For $P(B) > 0$, the **[conditional probability](/glossary/)** of $A$ given
 $B$ is
 
 $$
@@ -232,7 +232,7 @@ Theory](/10-measure-theory/sigma-algebras-and-measurable-spaces/) and
    countable intersections.
 2. Show that the collection of finite or cofinite subsets of $\mathbb{N}$ is an
    algebra but not a sigma-algebra.
-3. Show Boole's inequality extends to countable unions, and deduce the first
+3. Show Boole's [inequality](/glossary/) extends to countable unions, and deduce the first
    Borel–Cantelli lemma.
 4. A test has sensitivity $s$ and false-positive rate $f$. For which disease
    prevalence $p$ does a positive result give at least a 50% chance of disease?

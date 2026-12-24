@@ -22,7 +22,7 @@ categories:
 
 ## Networking and Security
 
-This topic covers computer networks, network models, protocols, security threats, and defensive
+This topic covers computer [networks](/glossary/), network models, protocols, security threats, and defensive
 Measures.
 
 ## Network Fundamentals (OL/HL)
@@ -162,7 +162,7 @@ Addresses.
 - $172.16.0.0$ -- $172.31.255.255$ (Class B)
 - $192.168.0.0$ -- $192.168.255.255$ (Class C)
 
-**Worked Example (OL).** Convert the IP address 192.168.1.1 to binary.
+**Worked Example (OL).** Convert the IP address 192.168.1.1 to [binary](/glossary/).
 
 $192 = 11000000$$168 = 10101000$$1 = 00000001$$1 = 00000001$.
 
@@ -683,7 +683,7 @@ CA, which signs the intermediate, which signs the server certificate.
 | Symptom                     | Possible Cause             | Diagnostic Tool      |
 | --------------------------- | -------------------------- | -------------------- |
 | No Internet access          | DNS failure, router issue  | ping, nslookup       |
-| Slow network                | Congestion, hardware issue | speed test, ping     |
+| Slow network                | Congestion, [hardware](/glossary/) issue | speed test, ping     |
 | Intermittent connectivity   | Loose cable, interference  | continuous ping      |
 | Cannot access specific site | DNS issue, firewall block  | nslookup, traceroute |
 
@@ -802,7 +802,7 @@ When 192.168.1.2 sends a request to a web server:
 ### Ordinary Level
 
 1. Describe the difference between a LAN and a WAN.
-2. Explain the functions of a router and a switch.
+2. Explain the [functions](/glossary/) of a router and a switch.
 3. Describe three types of malware and how they differ.
 4. Explain what phishing is and how to protect against it.
 
@@ -863,5 +863,5 @@ ORDER BY average_score DESC;
 ## Cross-References
 
 - [Hardware](/computer-science/1-hardware/hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
-- [Databases](/computer-science/3-databases/databases/) explains how databases can be distributed across networked systems using client-server architecture.
-- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.
+- [Databases](/computer-science/3-databases/databases/) explains how [databases](/glossary/) can be distributed across networked systems using client-server architecture.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph [algorithms](/glossary/) that underpin network path finding and optimisation.

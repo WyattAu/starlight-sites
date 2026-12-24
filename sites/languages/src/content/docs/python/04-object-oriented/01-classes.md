@@ -579,7 +579,7 @@ Typing of traditional inheritance.
 
 ## Dunder Methods
 
-Dunder (double underscore) methods are Python's protocol for operator overloading and integration
+Dunder (double underscore) methods are Python's protocol for [operator overloading](/glossary/) and integration
 with built-in functions. They are how user-defined classes participate in Python's data model.
 
 ### String Representation

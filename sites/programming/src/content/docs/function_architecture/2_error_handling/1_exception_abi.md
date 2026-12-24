@@ -21,20 +21,20 @@ categories:
 
 ## The Itanium Exception ABI
 
-The dominant exception model on all major platforms (GCC, Clang, MSVC on x64) is the **zero-cost
+The dominant [exception](/glossary/) model on all major platforms (GCC, Clang, MSVC on x64) is the **zero-cost
 Table-based** model specified informally by the Itanium C++ ABI and adopted as the de-facto standard
 Mechanism [N4950 §14.2].
 
 ## 1.1 Table-Based Unwinding Model
 
-When an exception is thrown, the runtime:
+When an exception is thrown, the [runtime](/glossary/):
 
-1. Allocates the exception object (on a dedicated heap or in a pre-allocated buffer).
+1. Allocates the exception [object](/glossary/) (on a dedicated [heap](/glossary/) or in a pre-allocated buffer).
 2. Copies or moves the thrown expression into that object. The runtime uses a dedicated allocation
    mechanism for exception objects.
-3. Walks the **call stack** using tables generated at compile time.
+3. Walks the **call [stack](/glossary/)** using tables generated at compile time.
 
-Each function that may participate in exception handling has two tables embedded in the binary ( in
+Each [function](/glossary/) that may participate in exception handling has two tables embedded in the binary ( in
 the `.eh_frame` / `.gcc_except_table` ELF sections on Linux):
 
 <div class="table-wrap">
@@ -68,18 +68,18 @@ The SJLJ model incurs cost on every `try` entry (saving registers via `setjmp`) 
 
 ## 1.2 Searching for Matching Catch Clauses
 
-The search algorithm [N4950 §14.2] proceeds as follows:
+The search [algorithm](/glossary/) [N4950 §14.2] proceeds as follows:
 
 1. The exception object is associated with a `std::type_info` structure describing its dynamic type.
 2. Starting from the throw site, the unwinder examines the LSDA of each frame on the call stack.
 3. For each `catch` clause, the runtime performs an **exception match**:
 
 - An exact type match.
-- A base-class match (standard derived-to-base conversion).
+- A base-[class](/glossary/) match (standard derived-to-base conversion).
 - A pointer or reference conversion to `const`.
 - An ellipsis (`catch (...)`) matches everything.
 
-1. The **first** matching clause in the innermost scope wins.
+1. The **first** matching clause in the innermost [scope](/glossary/) wins.
 2. If no frame contains a matching handler, `std::terminate()` is called [N4950 §14.7].
 
 The match is performed using `std::type_info::operator==` or the RTTI comparison function. On
@@ -250,7 +250,7 @@ Runtime overhead compared to equivalent code without exception handling.
 
 **Proof:**
 
-1. The compiler generates exception handling information (LSDA and unwind tables) as **static data**
+1. The [compiler](/glossary/) generates exception handling information (LSDA and unwind tables) as **static data**
    in read-only sections of the binary (`.eh_frame`, `.gcc_except_table`). These tables are not loaded
    into registers or cache during normal execution.
 2. The generated machine code for the normal path contains **no instructions** that reference the
@@ -344,7 +344,7 @@ Throwing; use exceptions for truly exceptional conditions.
 ## 1.6 Exception Object Lifetime and Storage
 
 The exception object is allocated by the C++ runtime, not by `new`. The Itanium ABI specifies that
-the runtime uses a dedicated allocator (often a thread-local buffer) for small exception objects,
+the runtime uses a dedicated allocator (often a [thread](/glossary/)-local buffer) for small exception objects,
 Falling back to `malloc` for large ones [N4950 §14.2]. The exception object is destroyed when the
 Last `catch` clause handling it exits [N4950 §14.2]:
 
@@ -487,7 +487,7 @@ On the Itanium ABI, it uses a compact bytecode format:
 | Field               | Description                                                            |
 | ------------------- | ---------------------------------------------------------------------- |
 | **LPStart**         | Base address for landing pad offsets ( the function entry point)       |
-| **CallSite Table**  | Array of (begin PC, end PC, landing pad, action) entries               |
+| **CallSite Table**  | [Array](/glossary/) of (begin PC, end PC, landing pad, action) entries               |
 | **Action Table**    | Array of type-filter and next-action offsets for catch clause matching |
 | **Type Info Table** | Array of `std::type_info*` pointers referenced by the action table     |
 
@@ -557,7 +557,7 @@ int main() {
 
 ### `noexcept(false)` and Conditional `noexcept`
 
-`noexcept` can be conditional on a compile-time boolean:
+`noexcept` can be conditional on a compile-time [boolean](/glossary/):
 
 ```cpp
 template<typename T>
@@ -581,7 +581,7 @@ The C++ community recognizes three exception safety guarantees [N4950 §14.5]:
 | Guarantee    | Description                                                                                                                      | Example                                   |
 | :----------- | :------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------- |
 | **No-throw** | The operation never throws. All resources are managed. Destructors, `swap`Move operations.                                       | `~T()``std::swap`                         |
-| **Strong**   | If the operation fails, the state is rolled back to the pre-operation state (commit-or-rollback).                                | `std::vector::push_back` (single element) |
+| **Strong**   | If the operation fails, the [state](/glossary/) is rolled back to the pre-operation state (commit-or-rollback).                                | `std::vector::push_back` (single element) |
 | **Basic**    | If the operation fails, the object is in a valid state (all invariants hold), but the state may have changed. No resource leaks. | `std::sort`                               |
 
 </div>
@@ -634,7 +634,7 @@ The Itanium Exception ABI is the hidden machinery that makes try/catch work. Whe
 
 ## Intuition
 
-**The exception ABI is like a postal service for errors:** When you `throw` an exception, the runtime copies the exception object into a hidden memory location (like putting a letter in a mailbox). When you `catch` it, the runtime retrieves it from the mailbox and delivers it to you. The stack unwinding process is like the postal service tracing back through the delivery route, it undoes each function call until it finds a handler. If no handler exists, the program terminates (the letter is returned to sender).
+**The exception ABI is like a postal service for errors:** When you `throw` an exception, the runtime copies the exception object into a hidden memory location (like putting a letter in a mailbox). When you `catch` it, the runtime retrieves it from the mailbox and delivers it to you. The stack unwinding [process](/glossary/) is like the postal service tracing back through the delivery route, it undoes each function call until it finds a handler. If no handler exists, the program terminates (the letter is returned to sender).
 
 **Why it matters:** Understanding the exception ABI is crucial for writing correct exception-safe code and for debugging crashes. The hidden exception object, the personality function, and the unwind tables are all part of a complex machinery that makes exceptions work across shared libraries and different compiler versions. Getting this wrong causes mysterious crashes or ABI incompatibilities.
 
@@ -695,7 +695,7 @@ int main() {
 
 The LSDA and unwind tables add 5-15% to binary size. In embedded environments with tight Flash
 budgets, this overhead can be significant. Compiling with `-fno-exceptions` eliminates these Tables
-entirely, but also disables all `try`/`catch`/`throw` semantics. On bare-metal targets, you May need
+entirely, but also disables all `try`/`catch`/`throw` [semantics](/glossary/). On bare-metal targets, you May need
 to provide a custom `__cxa_pure_virtual` and `__cxa_throw` implementation even when using
 `-fno-exceptions` if linked libraries reference these symbols.
 

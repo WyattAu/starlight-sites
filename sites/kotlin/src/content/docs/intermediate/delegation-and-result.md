@@ -41,11 +41,11 @@ class NameDelegate {
 }
 ```
 
-Kotlin provides several built-in delegates in `kotlin.properties.Delegates`.
+[Kotlin](/glossary/) provides several built-in delegates in `kotlin.properties.Delegates`.
 
 ## by lazy
 
-Lazy initialization defers property initialization until the first access.
+[Lazy](/glossary/) initialization defers property initialization until the first access.
 
 ```kotlin
 val database: Database by lazy {
@@ -97,7 +97,7 @@ class UserService(userDao: UserDao) {
 
 ## by Delegates.observable
 
-Observable delegates invoke a callback after the property value changes.
+[Observable](/glossary/) delegates invoke a callback after the property value changes.
 
 ```kotlin
 var score: Int by Delegates.observable(0) { property, oldValue, newValue ->
@@ -132,7 +132,7 @@ Use `Delegates.observable` when you need to react to changes but do not need to 
 
 ## by Delegates.vetoable
 
-Vetoable delegates invoke a callback before the property value changes. The callback returns a
+[Vetoable](/glossary/) delegates invoke a callback before the property value changes. The callback returns a
 boolean: `true` to accept the change, `false` to reject it.
 
 ```kotlin
@@ -190,8 +190,8 @@ obj2.greet()
 
 ## Class Delegation
 
-The `by` keyword can delegate interface implementations to another object. This provides composition
-without inheritance.
+The `by` keyword can delegate [interface](/glossary/) implementations to another object. This provides composition
+without [inheritance](/glossary/).
 
 ```kotlin
 interface Printer {
@@ -392,7 +392,7 @@ fun fetchUserProfile(userId: Long): Result<Profile> {
 
 **Delegation is composition in disguise:** Instead of inheriting behavior from a parent class, you hand off responsibilities to helper objects. The `by` keyword says "I'll just forward calls to this delegate." It's like having an assistant who handles specific tasks while you focus on the main work.
 
-**Why it matters:** Delegation reduces boilerplate code, makes responsibilities explicit, and enables flexible composition. The Result type brings functional error handling to Kotlin, making error paths explicit and composable instead of hidden in exception stacks.
+**Why it matters:** Delegation reduces boilerplate code, makes responsibilities explicit, and enables flexible composition. The [Result type](/glossary/) brings functional error handling to Kotlin, making error paths explicit and composable instead of hidden in exception stacks.
 
 **The key insight:** Result is for expected failures (user input validation, network timeouts), while exceptions are for unexpected bugs (null pointer, index out of bounds). Using the right mechanism makes code intent clear.
 
@@ -405,7 +405,7 @@ fun fetchUserProfile(userId: Long): Result<Profile> {
   `UninitializedPropertyAccessException`. Use `::propertyName.isInitialized` to check if a
   `lateinit` property has been set.
 - **Overusing `Delegates.observable` for complex state management.** For reactive UI state, consider
-  `StateFlow` or `LiveData` which integrate with the coroutine and lifecycle ecosystems.
+  `StateFlow` or `LiveData` which integrate with the [coroutine](/glossary/) and lifecycle ecosystems.
 - **Ignoring the `Result` exception.** `result.getOrNull()` silently discards the error. Always
   handle the failure case explicitly with `onFailure`, `fold`, or `getOrElse`.
 - **Nesting `runCatching` blocks without recovery.** Nested `runCatching` wraps exceptions multiple

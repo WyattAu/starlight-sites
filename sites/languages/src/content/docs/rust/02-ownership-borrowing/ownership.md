@@ -15,7 +15,7 @@ description: "Rust' s memory management rests on three rules enforced at compile
 </script>
 
 :::note[Historical Context]
-Rust's ownership system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
+Rust's [ownership](/glossary/) system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
 :::
 
 ## The Ownership Rules
@@ -182,7 +182,7 @@ r1.push_str(", world");
 println!("{}", r1);
 ```
 
-This is the core rule that prevents data races at compile time. The NLL (Non-Lexical Lifetimes)
+This is the core rule that prevents [data races](/glossary/) at compile time. The NLL (Non-Lexical Lifetimes)
 Borrow checker understands that `r1` is no longer in use after its last usage point, not just at the
 End of the lexical scope:
 
@@ -384,7 +384,7 @@ counter.set(counter.get() + 1);
 assert_eq!(counter.get(), 1);
 ```
 
-`Cell<T>` does not allow borrowing the inner value, you can only copy it out or replace it. This
+`Cell<T>` does not allow [borrowing](/glossary/) the inner value, you can only copy it out or replace it. This
 Means there is no risk of creating a dangling reference to the interior.
 
 ### `RefCell<T>`
@@ -472,7 +472,7 @@ Platform-specific memory barriers).
 
 ### `Rc<T>`Reference Counted
 
-`Rc<T>` enables multiple ownership of the same data via reference counting. It is single-threaded,
+`Rc<T>` enables multiple ownership of the same data via [reference counting](/glossary/). It is single-threaded,
 The compiler will prevent you from sending an `Rc` across thread boundaries.
 
 ```rust
@@ -988,7 +988,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
 - error handling (Result, Option)
 - concurrency with threads and async
@@ -1001,7 +1001,7 @@ linked above.
 
 ## Intuition
 
-Rust's ownership system enforces three rules at compile time: each value has exactly one owner, ownership transfers on assignment (move), and you can have either many immutable references or one mutable reference. The borrow checker operates on MIR with zero runtime cost. Move semantics transfer the pointer without copying heap data, while the Copy trait marks types that duplicate on assignment. This eliminates garbage collection overhead while preventing dangling pointers and data races.
+Rust's ownership system enforces three rules at compile time: each value has exactly one owner, ownership transfers on assignment (move), and you can have either many immutable references or one mutable reference. The borrow checker operates on MIR with zero runtime cost. Move semantics transfer the pointer without copying heap data, while the Copy trait marks types that duplicate on assignment. This eliminates [garbage collection](/glossary/) overhead while preventing dangling pointers and data races.
 
 ## Cross-References
 

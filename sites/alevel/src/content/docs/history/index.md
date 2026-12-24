@@ -55,7 +55,7 @@ covers the major themes, source analysis techniques, and coursework skills requi
 
 ### Historical Interpretation
 
-- **Historiography**, how and why interpretations of events have changed over time
+- **[Historiography](/glossary/)**, how and why interpretations of events have changed over time
 - **Competing narratives**, orthodox vs. revisionist interpretations (e.g., Cold War
   responsibility)
 - **Evaluating historians' arguments**, identifying evidence used, assumptions made, perspectives

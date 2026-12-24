@@ -10,7 +10,7 @@ tags:
 
 # UK Driving Test
 
-Complete UK driving test preparation covering theory test, hazard perception, and practical driving test.
+Complete UK driving test preparation covering [theory test](/glossary/), hazard perception, and practical driving test.
 
 ## Topics
 

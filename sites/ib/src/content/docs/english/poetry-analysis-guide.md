@@ -160,7 +160,7 @@ main types:
 
 - **Pindaric ode:** Three sections (strophe, antistrophe, epode) with complex metrical patterns.
   Named after the Greek poet Pindar, it is grand and ceremonial in tone.
-- **Horatian ode:** More intimate and reflective, with a regular stanza form. Named after the Roman
+- **Horatian ode:** More intimate and [reflective](/glossary/), with a regular stanza form. Named after the Roman
   poet Horace.
 
 Odes are characterised by elevated diction, apostrophe (direct address to the subject), and a tone
@@ -537,7 +537,7 @@ Grammatically. Example: "This effect is most pronounced in the third stanza, whe
 Describes her mother's garden: "the roses that she planted / year after year / without complaint /
 Until the soil gave out'' (lines 14--17)."
 
-**Analysis.** Explain how the evidence produces the effect identified in the point. This is the core
+**Analysis.** Explain how the evidence produces the effect identified in the point. This is the [core](/glossary/)
 Of the paragraph. Analysis must explain the mechanism: how does enjambment, in this specific
 Instance, create the sense of overflow? What is the relationship between the line breaks and the
 semantic content? Example: "The enjambment between "planted' and 'year after year' forces the reader

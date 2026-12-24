@@ -106,7 +106,7 @@ With 3 bonding pairs and 2 lone pairs, the lone pairs occupy equatorial position
 
 Molecular shape: **T-shaped** (see-saw arrangement of lone pairs gives T-shaped molecule).
 
-Bond angles: approximately $90°$ and $180°$ (slightly less due to lone pair repulsion).
+[Bond](/glossary/) angles: approximately $90°$ and $180°$ (slightly less due to lone pair repulsion).
 
 **Common mistake:** Assuming the shape is trigonal bipyramidal. The lone pairs reduce the molecular geometry to T-shaped.
 

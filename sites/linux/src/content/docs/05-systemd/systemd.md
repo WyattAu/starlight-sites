@@ -17,7 +17,7 @@ description: "Systemd is a system and service manager for Linux, serving as the 
 
 ## Systemd Architecture
 
-Systemd is a system and service manager for Linux, serving as the init system (PID 1) and providing
+[Systemd](/glossary/) is a system and [service](/glossary/) manager for Linux, serving as the init system (PID 1) and providing
 A suite of tools for managing services, devices, mounts, timers, and more. It replaced the
 Traditional SysV init system and is used by default on virtually every major Linux distribution.
 
@@ -59,17 +59,17 @@ Type that determines its behavior.
 
 | Unit Type     | File Extension | Description                                |
 | ------------- | -------------- | ------------------------------------------ |
-| **Service**   | `.service`     | A system service (daemon or one-shot)      |
+| **Service**   | `.service`     | A system service ([daemon](/glossary/) or one-shot)      |
 | **Target**    | `.target`      | A synchronization point for grouping units |
 | **Timer**     | `.timer`       | A timer for activating other units         |
 | **Socket**    | `.socket`      | A socket for socket activation             |
-| **Mount**     | `.mount`       | A file system mount point                  |
+| **[Mount](/glossary/)**     | `.mount`       | A [file system](/glossary/) [mount point](/glossary/)                  |
 | **Automount** | `.automount`   | An automount point (mount on access)       |
-| **Path**      | `.path`        | A path for path-based activation           |
+| **[Path](/glossary/)**      | `.path`        | A path for path-based activation           |
 | **Slice**     | `.slice`       | A cgroup slice for resource management     |
-| **Scope**     | `.scope`       | An externally created process group        |
-| **Swap**      | `.swap`        | A swap device                              |
-| **Device**    | `.device`      | A kernel device                            |
+| **Scope**     | `.scope`       | An externally created [process](/glossary/) [group](/glossary/)        |
+| **[Swap](/glossary/)**      | `.swap`        | A swap device                              |
+| **Device**    | `.device`      | A [kernel](/glossary/) device                            |
 
 </div>
 
@@ -174,7 +174,7 @@ WantedBy=multi-user.target
 | --------------- | ----------------------------------------------------------- |
 | `Description`   | Human-readable description                                  |
 | `Documentation` | URL to documentation                                        |
-| `After=`        | Start after the listed units (ordering, not dependency)     |
+| `After=`        | Start after the listed units (ordering, not [dependency](/glossary/))     |
 | `Before=`       | Start before the listed units                               |
 | `Requires=`     | Hard dependency, if the listed unit fails, this unit fails |
 | `Wants=`        | Soft dependency, start if available, continue if not       |
@@ -327,7 +327,7 @@ Targets are synchronization points that group units. They replace the SysV runle
 | 3             | `multi-user.target` | Multi-user, no GUI            |
 | 5             | `graphical.target`  | Multi-user with GUI           |
 | 6             | `reboot.target`     | Reboot                        |
-|,             | `emergency.target`  | Emergency shell               |
+|,             | `emergency.target`  | Emergency [shell](/glossary/)               |
 |,             | `default.target`    | Symlink to the default target |
 
 </div>
@@ -446,7 +446,7 @@ Does not exist, logs are stored in `/run/log/journal/` (volatile, lost on reboot
 
 ## Timers
 
-Systemd timers replace cron for scheduled tasks. They support one-shot and recurring timers with
+[Systemd timers](/glossary/) replace [cron](/glossary/) for scheduled tasks. They support one-shot and recurring timers with
 more precise scheduling than cron.
 
 ### Timer Unit File
@@ -597,12 +597,12 @@ the primary mechanism for securing systemd-managed services.
 
 | Directive              | Effect                                           |
 | ---------------------- | ------------------------------------------------ |
-| `ProtectSystem=strict` | Read-only filesystem (except specific paths)     |
-| `ProtectSystem=full`   | Read-only /usr and /boot                         |
+| `ProtectSystem=strict` | Read-only [filesystem](/glossary/) (except specific paths)     |
+| `ProtectSystem=full`   | Read-only [/usr](/glossary/) and /boot                         |
 | `ProtectHome=yes`      | No access to /home, /root, /run/user             |
 | `ProtectHome=tmpfs`    | Empty tmpfs mounted over /home, /root, /run/user |
-| `PrivateTmp=yes`       | Isolated /tmp and /var/tmp                       |
-| `PrivateDevices=yes`   | Isolated /dev (no physical devices)              |
+| `PrivateTmp=yes`       | Isolated [/tmp](/glossary/) and [/var](/glossary/)/tmp                       |
+| `PrivateDevices=yes`   | Isolated [/dev](/glossary/) (no physical devices)              |
 | `PrivateIPC=yes`       | Isolated System V IPC, POSIX message queues      |
 | `PrivateUsers=yes`     | No access to other users' processes              |
 | `ReadWritePaths=`      | Paths writable despite ProtectSystem             |
@@ -878,7 +878,7 @@ implementation, and key applications.
 - TCP/IP and the OSI model
 - network topologies
 - protocols (HTTP, FTP, SMTP)
-- encryption and security
+- [encryption](/glossary/) and security
 - client-server and peer-to-peer
 
 ## Worked Examples
@@ -889,7 +889,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

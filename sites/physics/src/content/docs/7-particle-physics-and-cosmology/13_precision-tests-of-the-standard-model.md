@@ -164,7 +164,7 @@ Precision tests of the Standard Model are like checking a clock against atomic t
 - **Confusing Feynman diagrams with physical trajectories.** Feynman diagrams are calculational
   tools, not pictures of particle paths. **Fix:** Each diagram represents a term in the perturbation
   series; internal lines are virtual particles.
-- **Wrong conservation law application.** In particle reactions, conserve energy, momentum, charge,
+- **Wrong conservation law application.** In particle reactions, conserve energy, [momentum](/glossary/), charge,
   lepton number, baryon number, and strangeness (for strong interactions). **Fix:** Weak
   interactions can change strangeness; strong and EM interactions conserve it.
 - **Confusing redshift types.** Cosmological redshift: due to expansion of space. Doppler redshift:

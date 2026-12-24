@@ -19,7 +19,7 @@ categories:
 }
 </script>
 
-Cross-compilation is the process of building executable code on one architecture (the **Build
+Cross-[compilation](/glossary/) is the process of building executable code on one architecture (the **Build
 Host**) that is intended to execute on a different architecture or operating system (the
 **Target**).
 
@@ -34,7 +34,7 @@ Specific target.
 
 ### 1. The Cross-Compiler
 
-A compiler binary capable of generating machine code for a different architecture. It is Named using
+A [compiler](/glossary/) binary capable of generating machine code for a different architecture. It is Named using
 a **Target Triple** to distinguish it from the native compiler.
 
 **The Target Triple Format:** `<arch>-<vendor>-<sys>-<abi>`
@@ -55,7 +55,7 @@ Root (`/`) of the Target system, containing:
 
 ### 3. The Binutils
 
-Support tools required for linking and object manipulation, also prefixed with the target triple:
+Support tools required for linking and [object](/glossary/) manipulation, also prefixed with the target triple:
 
 - `ld`: The Linker.
 - `as`: The Assembler.
@@ -72,7 +72,7 @@ The following table lists target triples commonly encountered in cross-compilati
 | :-------------------------- | :---------------------- | :------------------------------------------ |
 | Linux x86_64 (native)       | `x86_64-linux-gnu`      | Standard Linux desktop/server               |
 | Linux ARM64 (AArch64)       | `aarch64-linux-gnu`     | NVIDIA Jetson, AWS Graviton, Raspberry Pi 5 |
-| Linux ARM32 (Hard Float)    | `arm-linux-gnueabihf`   | Raspberry Pi 3/4 (32-bit mode)              |
+| Linux ARM32 (Hard [Float](/glossary/))    | `arm-linux-gnueabihf`   | Raspberry Pi 3/4 (32-bit mode)              |
 | Linux RISC-V 64             | `riscv64-linux-gnu`     | SiFive boards, RISC-V development           |
 | Windows x86_64 (MinGW)      | `x86_64-w64-mingw32`    | Cross-compiling Windows from Linux          |
 | Windows ARM64 (MinGW)       | `aarch64-w64-mingw32`   | Windows on ARM                              |
@@ -709,7 +709,7 @@ that run on the wrong architecture.
 
 8. **Missing `--gc-sections` for embedded:** Embedded targets have limited flash. Without
    `-ffunction-sections -fdata-sections` at compile time and `--gc-sections` at link time, the
-   linker includes every function and data object from every linked translation unit, wasting
+   linker includes every [function](/glossary/) and data object from every linked translation unit, wasting
    significant flash space.
 
 9. **Using `find_package` without `CMAKE_FIND_ROOT_PATH`:** When cross-compiling, `find_package`

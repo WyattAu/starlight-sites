@@ -23,9 +23,9 @@ $d : M \times M \to [0, \infty)$ satisfies, for all $x, y, z \in M$:
 
 1. **Non-negativity:** $d(x, y) \geq 0$, with equality iff $x = y$.
 2. **Symmetry:** $d(x, y) = d(y, x)$.
-3. **Triangle inequality:** $d(x, z) \leq d(x, y) + d(y, z)$.
+3. **Triangle [inequality](/glossary/):** $d(x, z) \leq d(x, y) + d(y, z)$.
 
-Every metric induces a topology: the open sets are unions of open balls
+Every metric induces a [topology](/glossary/): the open sets are unions of open balls
 $B_r(p) = {x : d(x, p) < r}$.
 
 ### 7.2 Standard Metrics
@@ -54,7 +54,7 @@ The discrete metric induces the discrete topology.
 
 ### 7.3 Convergence in Metric Spaces
 
-**Definition.** A sequence $(x_n)$ in $(M, d)$ **converges** to $x \in M$ (written $x_n \to x$) if
+**Definition.** A [sequence](/glossary/) $(x_n)$ in $(M, d)$ **converges** to $x \in M$ (written $x_n \to x$) if
 for every $\varepsilon > 0$ there exists $N$ such that $d(x_n, x) < \varepsilon$ for all $n \geq N$.
 
 **Proposition 7.1.** In a metric space, $x_n \to x$ if and only if for every open neighbourhood $U$
@@ -69,7 +69,7 @@ such that $d(x_m, x_n) < \varepsilon$ for all $m, n \geq N$.
 
 Every convergent sequence is Cauchy. The converse need not hold.
 
-**Definition.** A metric space $(M, d)$ is **complete** if every Cauchy sequence converges.
+**Definition.** A metric space $(M, d)$ is **complete** if every [Cauchy sequence](/glossary/) converges.
 
 **Example 7.4.** $\mathbb{R}^n$ with the Euclidean metric is complete.
 
@@ -78,7 +78,7 @@ $3, 3.1, 3.14, 3.141, 3.1415, \ldots$ does not converge in $\mathbb{Q}$.
 
 **Proposition 7.2.** A closed subset of a complete metric space is complete.
 
-**Definition.** A **Banach space** is a complete normed vector space.
+**Definition.** A **Banach space** is a complete normed [vector space](/glossary/).
 
 **Example 7.6.** $(C([a, b]), \|\cdot\|_\infty)$, the space of continuous functions on $[a, b]$
 with the sup norm, is a Banach space.
@@ -93,7 +93,7 @@ $f : M \to M$ is a contraction, then $f$ has a unique fixed point $x^*$, and for
 the iteration $x_{n+1} = f(x_n)$ converges to $x^*$.
 
 **Proof.** For any $x_0$, the sequence $x_n = f^n(x_0)$ is Cauchy (by repeated application of the
-contraction condition), hence converges to some $x^*$. By continuity of $f$, $x^* = f(x^*)$.
+contraction condition), hence converges to some $x^*$. By [continuity](/glossary/) of $f$, $x^* = f(x^*)$.
 Uniqueness follows from the contraction condition: if $x^* = f(x^*)$ and $y^* = f(y^*)$, then
 $d(x^*, y^*) = d(f(x^*), f(y^*)) \leq c \cdot d(x^*, y^*)$, so $d(x^*, y^*) = 0$. $\square$
 
@@ -103,7 +103,7 @@ $d(x^*, y^*) = d(f(x^*), f(y^*)) \leq c \cdot d(x^*, y^*)$, so $d(x^*, y^*) = 0$
 
 | Property         | Definition                                          | Example                        |
 | ---------------- | --------------------------------------------------- | ------------------------------ |
-| Metric space     | Set + distance function satisfying triangle ineq    | $\mathbb{R}^n$ with $d_2$      |
+| Metric space     | Set + distance [function](/glossary/) satisfying triangle ineq    | $\mathbb{R}^n$ with $d_2$      |
 | Complete metric  | Every Cauchy sequence converges                     | $\mathbb{R}^n$, $C([a,b])$     |
 | Compact metric   | Every open cover has finite subcover                | $[0,1]$ with Euclidean metric  |
 | Connected metric | Cannot be partitioned into two disjoint open sets   | $\mathbb{R}^n$, any interval   |
@@ -123,7 +123,7 @@ Compact $\Rightarrow$ complete and totally bounded. Complete + totally bounded $
 - **Thinking contractions require $d(f(x), f(y)) < d(x, y)$ for all $x \neq y$.** This is weaker and
   does not guarantee a fixed point. The strict inequality $d(f(x), f(y)) \leq c d(x, y)$ with
   $c < 1$ is essential.
-- **Forgetting that convergence of sequences is not enough in arbitrary topological spaces.** In metric spaces
+- **Forgetting that [convergence](/glossary/) of sequences is not enough in arbitrary topological spaces.** In metric spaces
   sequential convergence characterises the topology, but in non-metric spaces nets or
   filters are needed.
 
@@ -165,7 +165,7 @@ However, $[0,1]$ is complete (closed subset of complete $\mathbb{R}$). $\blacksq
 **Mistake 1: Confusing a metric with a topology**
 Every metric induces a topology (the metric topology), but not every topology comes from a metric. A topological space is metrizable if and only if it satisfies certain separation and countability axioms (Urysohn's metrization theorem). The cofinite topology on an infinite set is not metrizable because it is not Hausdorff.
 
-**Mistake 2: Assuming completeness implies compactness**
+**Mistake 2: Assuming completeness implies [compactness](/glossary/)**
 A complete metric space need not be compact; compactness requires both completeness and total boundedness. For example, $\mathbb{R}$ is complete but not compact (it is not totally bounded). Conversely, a compact metric space is always complete. The Bolzano-Weierstrass property (every bounded sequence has a convergent subsequence) holds in compact metric spaces but not in all complete metric spaces.
 
 **Mistake 3: Forgetting that contractions require a uniform contraction constant**

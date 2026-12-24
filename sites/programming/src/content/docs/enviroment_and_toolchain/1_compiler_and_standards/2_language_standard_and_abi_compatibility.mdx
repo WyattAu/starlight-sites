@@ -13,10 +13,10 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Installing a compiler is insufficient for C++23 development. By default, compilers often default to
+Installing a [compiler](/glossary/) is insufficient for C++23 development. By default, compilers often default to
 Older standards (C++14 or C++17) to maintain backward compatibility. This module details the
 Invocation flags required to enable C++23 features and analyzes the critical concept of Application
-Binary Interface (ABI) compatibility across different standard library implementations.
+Binary [Interface](/glossary/) (ABI) compatibility across different standard library implementations.
 
 ## Compiler Invocation Standards
 
@@ -42,19 +42,19 @@ The following table outlines the flags required to enable strict C++23 support.
 Compilers often provide two modes: strict ISO compliance and GNU/MSVC extensions.
 
 - **`-std=c++23`**: Strict ISO mode. Recommended for cross-platform portability.
-- **`-std=gnu++23`**: ISO C++23 plus GNU extensions (e.g., Statement Expressions, Variable Length
+- **`-std=gnu++23`**: ISO C++23 plus GNU extensions (e.g., Statement Expressions, [Variable](/glossary/) Length
   Arrays). This is the default behavior if `-std` is omitted in GCC, but targeting a lower standard
   version.
 - **`/Permissive-`** (MSVC): Disables non-standard behavior. This is implicitly enabled by
   `/std:c++20` and later, but explicitly adding it ensures strict conformance.
 
 **Best Practice:** Always explicitly define `-std=c++23` (or `/std:c++latest`) and disable
-Extensions to prevent vendor lock-in.
+Extensions to prevent vendor [lock](/glossary/)-in.
 
 ## Standard Library Implementations
 
-The C++ "compiler" consists of the frontend (syntax parsing) and the Standard Library implementation
-(headers and runtime binaries). These are distinct components and can be mixed in specific
+The C++ "compiler" consists of the frontend ([syntax](/glossary/) parsing) and the Standard Library implementation
+(headers and [runtime](/glossary/) binaries). These are distinct components and can be mixed in specific
 Configurations.
 
 ### The Three Major Implementations
@@ -105,19 +105,19 @@ Machine code. Unlike the API (Source Compatibility), which deals with code synta
 with:
 
 1. **Data Layout:** The size, alignment, and padding of classes (e.g., `sizeof(std::string)`).
-2. **Calling Convention:** How arguments are passed in registers/stack (e.g., x64 System V ABI vs.
+2. **Calling Convention:** How arguments are passed in registers/[stack](/glossary/) (e.g., x64 System V ABI vs.
    Microsoft x64 calling convention).
 3. **Name Mangling:** How C++ symbol names are encoded into unique strings for the linker (e.g.,
    `_ZNK3MapI...`).
 
 The Itanium C++ ABI [Itanium ABI] is the specification used by GCC and Clang on all non-Windows
-Platforms. It governs vtable layout, the order of base class subobjects, the construction and
-Destruction semantics of virtual bases, and the name mangling algorithm. Understanding this
+Platforms. It governs vtable layout, the order of base [class](/glossary/) subobjects, the construction and
+Destruction [semantics](/glossary/) of virtual bases, and the name mangling [algorithm](/glossary/). Understanding this
 Specification is necessary for diagnosing ABI breakage.
 
 ### The Linkage Rule
 
-**Rule:** All object files (`.o, .obj`) and static libraries (`.a, .lib`) linked into a single
+**Rule:** All [object](/glossary/) files (`.o, .obj`) and static libraries (`.a, .lib`) linked into a single
 Executable **must** be compiled with a compatible ABI.
 
 Violating this results in Linker Errors (best case) or runtime memory corruption (worst case).
@@ -125,7 +125,7 @@ Violating this results in Linker Errors (best case) or runtime memory corruption
 ### Proof of Binary Incompatibility
 
 Consider two translation units compiled with different ABIs. Unit A uses `libstdc++` and Unit B uses
-`libc++`. Both define a function that takes `std::string` by value:
+`libc++`. Both define a [function](/glossary/) that takes `std::string` by value:
 
 ```cpp
 // unit_a.cpp, compiled with -stdlib=libstdc++
@@ -201,7 +201,7 @@ Section.
 
 The root cause is that C++11 prohibited Copy-On-Write semantics for `std::basic_string` [N4950
 §23.4.5]. The legacy `libstdc++` implementation used COW, which means iterators could be invalidated
-by non-const operations on aliased strings. The new ABI uses Small String Optimization (SSO)
+by non-const operations on aliased strings. The new ABI uses Small [String](/glossary/) Optimization (SSO)
 Instead, eliminating this class of bugs at the cost of breaking binary compatibility.
 
 #### 2. MSVC vs. MinGW vs. Clang (Windows)
@@ -212,7 +212,7 @@ Windows has two distinct ecosystem ABIs:
 2. **Itanium/GNU ABI:** Used by MinGW-w64.
 
 **Hazard:** You cannot generally link a C++ static library built with MinGW (`libfoo.a`) into an
-MSVC project (`project.exe`). They use different name mangling and exception handling mechanisms
+MSVC project (`project.exe`). They use different name mangling and [exception](/glossary/) handling mechanisms
 (table-based vs. DWARF/SJLJ).
 
 **Clang on Windows Exception:** Clang on Windows can simulate either ABI depending on the driver:
@@ -299,7 +299,7 @@ Incremental improvements over C++11:
 
 - Generic lambdas (`auto` parameters), captured-by-move lambdas
 - `std::make_unique, std::exchange, std::integer_sequence`
-- Return type deduction (`auto f() { return 42; }`)
+- [Return](/glossary/) type deduction (`auto f() { return 42; }`)
 - Relaxed `constexpr` (allows loops, local variables)
 - `[[deprecated]]` attribute, variable templates
 
@@ -382,7 +382,7 @@ Minimum version for basic support, but some features require newer versions:
 
 ### What Changes Between ABI Versions
 
-An ABI break occurs when the binary interface of a compiled entity changes in a way that is
+An ABI [break](/glossary/) occurs when the binary interface of a compiled entity changes in a way that is
 Incompatible with previously compiled code. Common causes:
 
 1. **Name mangling changes.** GCC 5.1 changed the mangling of `std::string` and `std::list` (the
@@ -545,7 +545,7 @@ Evolution without breaking existing binaries.
 
 ### How Inline Namespaces Work
 
-An inline namespace [N4950 S9.8.2] is a nested namespace whose members are automatically accessible
+An inline [namespace](/glossary/) [N4950 S9.8.2] is a nested namespace whose members are automatically accessible
 from the enclosing namespace. However, the mangled symbol name includes the inline namespace name,
 Providing ABI versioning without API changes:
 
@@ -568,7 +568,7 @@ It resolves to the legacy `std::basic_string` with Copy-On-Write semantics.
 
 Libc++ uses `_LIBCPP_ABI_VERSION` for similar purposes. When libc++ changes the layout of a standard
 Type (e.g., `std::optional` grew a union member in a newer version), the ABI version is bumped, and
-the new layout is placed in a new inline namespace. Old binaries continue to link against the old
+the new layout is placed in a new inline namespace. Old binaries [continue](/glossary/) to link against the old
 Inline namespace symbols.
 
 ```bash
@@ -706,7 +706,7 @@ Types. The following table shows the `sizeof` differences for key types across i
 
 The `std::function` size difference is particularly notable: MSVC STL allocates 48 bytes for the
 Small buffer optimization (SBO), while libstdc++ and libc++ allocate 32 bytes. A `std::function`
-That captures more state than fits in the SBO buffer triggers heap allocation, so the threshold
+That captures more [state](/glossary/) than fits in the SBO buffer triggers [heap](/glossary/) allocation, so the threshold
 Differs between implementations.
 
 ## Cross-Platform ABI Checklist
@@ -736,7 +736,7 @@ When distributing a C++ library that must work across platforms, verify the foll
   name mangling, vtable layout, exception handling tables, and class layout rules. Understanding
   this specification is essential for debugging ABI breakage.
 - **[System V AMD64 ABI](https://gitlab.com/x86-psABIs/x86-64-ABI)** -- The calling convention
-  specification for x86-64 Linux systems. Defines register usage, stack frame layout, and argument
+  specification for x86-64 Linux systems. Defines register usage, stack frame layout, and [argument](/glossary/)
   passing rules.
 - **[N4950](https://wg21.link/N4950)** -- The C++23 working draft standard. The authoritative
   reference for language and library behavior.
@@ -751,9 +751,9 @@ underlying theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- command-line fundamentals
+- [command](/glossary/)-line fundamentals
 - file permissions and ownership
-- process management
+- [process](/glossary/) management
 - shell scripting with bash
 - package management
 

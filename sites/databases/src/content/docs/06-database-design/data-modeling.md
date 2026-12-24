@@ -19,7 +19,7 @@ description: "Normalization eliminates redundancy and update anomalies, but ther
 
 ### When to Stop Normalizing
 
-Normalization eliminates redundancy and update anomalies, but there is a point of diminishing
+[Normalization](/glossary/) eliminates redundancy and update anomalies, but there is a point of diminishing
 Returns. The decision of when to stop depends on your read/write ratio, performance requirements,
 And complexity tolerance.
 
@@ -32,7 +32,7 @@ And complexity tolerance.
 | 3NF         | Transitive dependencies (A → B → C)    | Most OLTP schemas stop here                |
 | BCNF        | All candidate keys fully determined    | Slight refinement over 3NF                 |
 | 4NF         | Multi-valued dependencies              | Rarely needed in practice                  |
-| 5NF         | Join dependencies                      | Theoretical; almost never practical        |
+| 5NF         | [Join](/glossary/) dependencies                      | Theoretical; almost never practical        |
 
 </div>
 
@@ -80,9 +80,9 @@ CREATE TABLE order_summary (
 | Scenario                                     | Recommendation                  |
 | -------------------------------------------- | ------------------------------- |
 | OLTP with frequent writes                    | Normalize (3NF)                 |
-| Read-heavy reporting dashboards              | Denormalize (materialized view) |
+| Read-heavy reporting dashboards              | Denormalize ([materialized view](/glossary/)) |
 | High-frequency reads with infrequent updates | Cached/precomputed column       |
-| Data warehousing / OLAP                      | Star/snowflake schema           |
+| Data warehousing / OLAP                      | Star/snowflake [schema](/glossary/)           |
 | Real-time aggregation requirements           | Precomputed aggregates          |
 
 </div>
@@ -174,7 +174,7 @@ CREATE TABLE employee_salary_history (
 
 ### Transaction-Time (System Time)
 
-Records when a fact was recorded in the database (append-only, never modified):
+Records when a fact was recorded in the [database](/glossary/) (append-only, never modified):
 
 ```sql
 CREATE TABLE employee_salary_tx (
@@ -510,7 +510,7 @@ DELETE FROM users WHERE user_id = 42;
 
 :::caution
 `alice@example.com`. You cannot create a new user with the same email unless you modify the unique
-Constraint. Solutions: use a partial unique index, append a suffix on deletion, or add `deleted_at`
+Constraint. Solutions: use a partial unique [index](/glossary/), append a suffix on deletion, or add `deleted_at`
 To the unique constraint.
 
 ## Audit Trails
@@ -740,7 +740,7 @@ stateDiagram-v2
 
 ## Intuition
 
-Data modeling is like organizing a kitchen. If you put every ingredient in its own labeled container on separate shelves, finding what you need takes longer. But if you group frequently-used items together and keep related spices in one drawer, your cooking becomes more efficient. Normalization is the principle of giving each ingredient its own home so you never update the same spice in five different jars. Denormalization is the decision to keep a few extra copies of salt on the counter because you reach for it constantly.
+Data modeling is like organizing a kitchen. If you put every ingredient in its own labeled container on separate shelves, finding what you need takes longer. But if you group frequently-used items together and keep related spices in one drawer, your cooking becomes more efficient. Normalization is the principle of giving each ingredient its own home so you never update the same spice in five different jars. [Denormalization](/glossary/) is the decision to keep a few extra copies of salt on the counter because you reach for it constantly.
 
 Hierarchical data is like a family tree. Adjacency lists store only the parent of each person, making it easy to add new members but requiring recursive queries to find all descendants. Nested sets assign each person a range of numbers that encompasses all their children, making ancestor queries instant but making family reunions expensive to update. The right choice depends on whether you read the tree more often than you change it.
 
@@ -754,7 +754,7 @@ have a specific reason to go further.
 
 ### Using JSONB for Everything
 
-JSONB is flexible, but it sacrifices type safety, referential integrity, and query optimization. Use
+JSONB is flexible, but it sacrifices type safety, referential integrity, and [query optimization](/glossary/). Use
 JSONB for truly schemaless data (settings, metadata, payloads). Use typed columns for structured
 Data that has defined semantics.
 
@@ -762,7 +762,7 @@ Data that has defined semantics.
 
 If you use a closure table, forgetting to update it when moving a subtree leaves the
 Ancestor-descendant relationships inconsistent. Always wrap the node move operation (delete old
-Paths, insert new paths) in a transaction.
+Paths, insert new paths) in a [transaction](/glossary/).
 
 ### Soft Delete with Unique Constraints
 

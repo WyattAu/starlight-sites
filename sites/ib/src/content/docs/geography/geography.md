@@ -19,7 +19,7 @@ description: "IB Geography is a two-year course that examines the relationships 
 
 ## Intuition
 
-**Geography is the study of connections, it links people to places, environments to economies, and local actions to global consequences:** Geography matters because location shapes everything, from climate and culture to economics and politics
+**[Geography](/glossary/) is the study of connections, it links people to places, environments to economies, and local actions to global consequences:** Geography matters because location shapes everything, from climate and culture to [economics](/glossary/) and politics
 
 **Why it matters:** Geographic understanding is essential for addressing global challenges from climate change to urbanization to inequality
 
@@ -30,8 +30,8 @@ description: "IB Geography is a two-year course that examines the relationships 
 IB Geography is a two-year course that examines the relationships between individuals, societies,
 and the physical environment at a range of scales, from local to global. The course integrates
 physical and human geography, requiring students to analyse spatial patterns, evaluate competing
-theories, and apply geographic methodologies to real-world problems. Both Standard Level (SL) and
-higher Level (HL) students study the same core themes, but HL students additionally complete the
+theories, and apply geographic methodologies to real-world problems. Both [Standard Level (SL)](/glossary/) and
+[higher Level (HL)](/glossary/) students study the same [core](/glossary/) themes, but HL students additionally complete the
 global Interactions extension and an extra examination paper.
 
 The course is distinctive in its emphasis on geographic skills, fieldwork, and the synthesis of

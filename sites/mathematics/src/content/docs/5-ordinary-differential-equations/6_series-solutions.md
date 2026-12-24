@@ -20,7 +20,7 @@ description: "For an ODE where and are analytic near Substitute the Power series
 ### 6.1 Power Series Method
 
 For an ODE $y"' + p(x)y' + q(x)y = 0$ where $p$ and $q$ are analytic near $x_0$ Substitute the Power
-series $y = \sum_{n=0}^{\infty} a_n (x - x_0)^n$ and solve for the coefficients.
+[series](/glossary/) $y = \sum_{n=0}^{\infty} a_n (x - x_0)^n$ and solve for the coefficients.
 
 ### 6.2 Ordinary and Regular Singular Points
 
@@ -44,7 +44,7 @@ x^2 y'' + xy' + (x^2 - \nu^2)y = 0
 $$
 
 For $\nu \notin \mathbb{Z}$ The solutions are $J_\nu(x)$ and $J_{-\nu}(x)$ (Bessel functions of the
-First kind). For $\nu = n \in \mathbb{N}$ The second solution is the Weber function $Y_n(x)$.
+First kind). For $\nu = n \in \mathbb{N}$ The second solution is the Weber [function](/glossary/) $Y_n(x)$.
 
 ### 6.4b Worked Example: Higher-Order ODE
 
@@ -167,7 +167,7 @@ $\blacksquare$
 
 ## Intuition
 
-When an ODE has no elementary closed-form solution, power series methods let you build a solution term by term. At an ordinary point, you can expand the solution as a Taylor series and substitute into the ODE to find recurrence relations for the coefficients. At a regular singular point, the solution may have a factor of $x^r$ multiplied by a power series, the Frobenius method. The indicial equation determines the possible exponents $r$. Bessel functions, Legendre polynomials, and other special functions all arise from this process. The radius of convergence is determined by the distance to the nearest singular point of the ODE, linking local analyticity to global solution behaviour.
+When an ODE has no elementary closed-form solution, power series methods let you build a solution term by term. At an ordinary point, you can expand the solution as a [Taylor series](/glossary/) and substitute into the ODE to find recurrence relations for the coefficients. At a regular singular point, the solution may have a factor of $x^r$ multiplied by a power series, the Frobenius method. The indicial equation determines the possible exponents $r$. Bessel functions, Legendre polynomials, and other special functions all arise from this process. The radius of [convergence](/glossary/) is determined by the distance to the nearest singular point of the ODE, linking local analyticity to global solution behaviour.
 
 ### 6.7 Common Mistakes
 
@@ -188,7 +188,7 @@ Bessel functions of the first kind $J_\nu(x)$ are analytic at $x = 0$, while Bes
 
 ## Cross-References
 
-- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The power series method extends the characteristic equation approach to variable-coefficient ODEs.
+- **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The power series method extends the characteristic equation approach to [variable](/glossary/)-coefficient ODEs.
 - **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Bessel functions arise logically when solving PDEs in cylindrical coordinates via separation of variables.
 - **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform provides an alternative to series methods for solving ODEs with initial conditions.
 - **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: The Frobenius method involves analysing singularities in the complex plane to determine convergence of series solutions.

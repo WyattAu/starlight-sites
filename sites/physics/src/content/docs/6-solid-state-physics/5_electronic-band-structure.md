@@ -150,7 +150,7 @@ the gap is $2\lvert V_{\mathbf{G}}\rvert$. $\blacksquare$
 The **Drude model** (1900) treats conduction electrons as a classical ideal gas scattering off
 Static ions with a mean free time $\tau$ (relaxation time).
 
-**Equation of motion.** Under an electric field $\mathbf{E}$:
+**Equation of motion.** Under an [electric field](/glossary/) $\mathbf{E}$:
 
 $$
 m_e\frac{d\mathbf{v}}{dt} = -e\mathbf{E} - \frac{m_e\mathbf{v}}{\tau}
@@ -190,7 +190,7 @@ $$
 
 This provides a direct measurement of the carrier density $n$.
 
-**Successes:** Ohm's law ($\mathbf{J} = \sigma\mathbf{E}$), Wiedemann--Franz law
+**Successes:** [Ohm's law](/glossary/) ($\mathbf{J} = \sigma\mathbf{E}$), Wiedemann--Franz law
 ($\kappa/\sigma T = \frac{\pi^2 k_B^2}{3e^2}$), Hall effect.
 
 **Failures:** Predicts $\chi \propto T^{-1}$ (Curie law) for magnetic susceptibility, but real
@@ -215,7 +215,7 @@ $$
 Since $\varepsilon_F/k_B \sim 10^4$ K for metals, the correction at room temperature is negligible:
 The chemical potential is essentially constant.
 
-**Electronic specific heat.** By the Sommerfeld expansion:
+**Electronic specific [heat](/glossary/).** By the Sommerfeld expansion:
 
 $$
 C_e = \frac{\pi^2}{3}k_B^2\,g(\varepsilon_F)\,T = \gamma T
@@ -370,7 +370,7 @@ $(m^{-1})_{ij} = \frac{1}{\hbar^2}\frac{\partial^2 \varepsilon}{\partial k_i \pa
 Determines the response to external fields. For isotropic bands,
 $m^* = \hbar^2/(d^2\varepsilon/dk^2)$.
 
-A large effective mass means a flat band (small group velocity). A small effective mass means a
+A large effective mass means a flat band (small group [velocity](/glossary/)). A small effective mass means a
 Steep band (high mobility).
 
 The effective mass can be **negative** near a band maximum (holes). Cyclotron resonance experiments
@@ -422,7 +422,7 @@ Frequencies within a few percent) but is less reliable for band gaps (LDA undere
 
 ## Intuition
 
-Band structure is like a highway system for electrons. In free space, electrons can have any energy, but a crystal lattice acts like a periodic toll booth that blocks certain energy ranges entirely. These forbidden zones are band gaps, and they are why some materials conduct while others insulate. The Brillouin zone is the set of unique momentum states an electron can occupy in the lattice, analogous to how a repeating wallpaper pattern has a single tile that encodes the whole design. Effective mass captures how strongly the lattice potential slows or accelerates an electron, allowing us to treat it as a free particle with modified inertia.
+Band structure is like a highway system for electrons. In free space, electrons can have any energy, but a crystal lattice acts like a periodic toll booth that blocks certain energy ranges entirely. These forbidden zones are band gaps, and they are why some materials conduct while others insulate. The Brillouin zone is the set of unique [momentum](/glossary/) states an electron can occupy in the lattice, analogous to how a repeating wallpaper pattern has a single tile that encodes the whole design. Effective mass captures how strongly the lattice potential slows or accelerates an electron, allowing us to treat it as a free particle with modified [inertia](/glossary/).
 
 ## Cross-References
 

@@ -280,7 +280,7 @@ URL: https://driving-eu.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Driving in Europe requires understanding a system that differs significantly from both the UK and US approaches. While each EU member state administers its own driving test and issues its own licence, the European Union has harmonised many aspects of driving law through directives and regulations. Road sign conventions follow the Vienna Convention on Road Signs and Signals, creating a recognisable system across most of Europe.
+Driving in Europe requires understanding a system that differs significantly from both the UK and US approaches. While each EU member state administers its own driving test and issues its own licence, the European Union has harmonised many aspects of driving law through directives and regulations. Road sign conventions follow the [Vienna Convention on Road Signs and Signals](/glossary/), creating a recognisable system across most of Europe.
 
 The EU driving licence is standardised across all member states, meaning a licence issued in France is valid in Germany, Spain, Italy, and every other EU country. However, the path to obtaining that licence varies by country: some require formal driving school attendance, others allow private instruction, and the theory test format ranges from multiple-choice to computer-based adaptive testing.
 
@@ -357,7 +357,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 - Mandatory Signs -- blue circular signs giving positive instructions
 - [Information and Direction Signs](https://physics.wyattau.com/2-thermal-physics/thermodynamics-of-information-processing/) -- rectangular signs for guidance and services
 - Country-Specific Signs -- signs unique to individual EU nations
-- [Motorway Signs](https://driving-uk.wyattau.com/highway-code/motorway-driving/) -- the blue or green motorway sign system and on-ramp markings
+- [Motorway Signs](https://driving-uk.wyattau.com/highway-code/motorway-driving/) -- the blue or green [motorway sign](/glossary/) system and on-ramp markings
 
 ### Practice and Review
 
@@ -366,7 +366,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 
 ### Key Test Focus
 
-The core European sign system is consistent: red-bordered triangles warn, red-bordered circles prohibit, blue circles command, and rectangles inform. The speed limit sign (a number in a red circle) is universal. However, some countries use additional signs: Germany's Autobahn signs, France's toll motorway indicators, and Italy's ZTL (limited traffic zone) signs. Know the signs that apply to the country where you are taking your test.
+The core European sign system is consistent: red-bordered triangles warn, red-bordered circles prohibit, blue circles command, and rectangles inform. The [speed limit sign](/glossary/) (a number in a red circle) is universal. However, some countries use additional signs: Germany's Autobahn signs, France's toll motorway indicators, and Italy's ZTL (limited traffic zone) signs. Know the signs that apply to the country where you are taking your test.
 
 ---
 
@@ -382,7 +382,7 @@ While the EU harmonises many regulations, the rules of the road vary between cou
 - Mandatory Equipment -- warning triangles, high-visibility vests, first-aid kits, and breathalysers
 - Winter Tyres and Chains -- when winter tyres are required and snow chain regulations
 - Headlight Rules -- daytime running lights, dipped beam requirements, and country variations
-- Toll Systems -- vignettes, electronic tolls, and pay-per-use systems across Europe
+- [Toll Systems](/glossary/) -- vignettes, electronic tolls, and pay-per-use systems across Europe
 
 ### Practice and Review
 
@@ -391,7 +391,7 @@ While the EU harmonises many regulations, the rules of the road vary between cou
 
 ### Key Test Focus
 
-Speed limits are the most commonly tested topic. Know the standard EU limits: 50 km/h in urban areas, 90 or 100 km/h on rural roads, and 120 or 130 km/h on motorways (these vary by country). Understand that Germany has no general speed limit on unrestricted Autobahn sections, though recommended speeds apply. Know the alcohol limits: 0.0% in the Czech Republic, Hungary, and Romania; 0.2% in some countries; 0.5% in most of Western Europe; and 0.8% only in the UK (pre-Brexit) and Malta.
+Speed limits are the most commonly tested topic. Know the standard EU limits: 50 km/h in urban areas, 90 or 100 km/h on rural roads, and 120 or 130 km/h on motorways (these vary by country). Understand that Germany has no general speed limit on unrestricted Autobahn sections, though recommended speeds apply. Know the [alcohol limits](/glossary/): 0.0% in the Czech Republic, Hungary, and Romania; 0.2% in some countries; 0.5% in most of Western Europe; and 0.8% only in the UK (pre-Brexit) and Malta.
 
 ---
 
@@ -422,7 +422,7 @@ Germany requires formal driving school attendance before you can take the test. 
 
 ## International Driving Permits
 
-An International Driving Permit (IDP) is a document that translates your driving licence into several languages. It is not a licence itself but accompanies your national licence when driving abroad.
+An [International Driving Permit (IDP)](/glossary/) is a document that translates your driving licence into several languages. It is not a licence itself but accompanies your national licence when driving abroad.
 
 ### Topic Notes
 
@@ -649,13 +649,13 @@ Standard EU speed limits (unless otherwise signed):
 
 ## Alcohol Limits
 
-EU countries have strict alcohol limits for drivers:
+EU countries have strict [alcohol limits](/glossary/) for drivers:
 
 - **Most EU countries**: 0.05% BAC (50mg/100ml)
 - **Germany**: 0.05% BAC (0.00% for new drivers)
 - **France**: 0.05% BAC (0.02% for new drivers)
 - **Sweden**: 0.02% BAC
-- **Czech Republic**: 0.00% BAC (zero tolerance)
+- **Czech Republic**: 0.00% BAC ([zero tolerance](/glossary/))
 
 ### Penalties
 
@@ -672,7 +672,7 @@ When driving in the EU, you must carry:
 - Vehicle registration document (V5C or equivalent)
 - Proof of insurance (Green Card or EU insurance card)
 - Passport or national ID card
-- European Health Insurance Card (EHIC)
+- [European Health Insurance Card (EHIC)](/glossary/)
 
 ## Child Safety
 
@@ -725,7 +725,7 @@ You are driving from the UK to France via the Channel Tunnel.
 - Green Card or EU insurance card
 - Passport
 - European Health Insurance Card (EHIC)
-- Warning triangle and reflective vests (required in France)
+- [Warning triangle](/glossary/) and reflective vests (required in France)
 
 ## Cross-References
 
@@ -741,7 +741,7 @@ URL: https://driving-eu.wyattau.com/road-signs/vienna-convention-signs/
 
 ## Overview
 
-The Vienna Convention on Road Signs and Signals (1968) establishes a standardised
+The [Vienna Convention on Road Signs and Signals](/glossary/) (1968) establishes a standardised
 system of road signs used across Europe and many other countries. Understanding
 these signs is essential for driving in any signatory country. The system uses
 consistent shapes, colours, and symbols.
@@ -785,7 +785,7 @@ While the Vienna Convention standardises signs, individual countries may have
 additional signs or slight variations:
 
 - **Germany**: Autobahn signs, strict priority rules
-- **France**: Priority road signs (diamond shape), autoroute signs
+- **France**: [Priority road](/glossary/) signs (diamond shape), autoroute signs
 - **Spain**: Mountain road warnings, toll road indicators
 - **Italy**: Autostrada signs, limited traffic zone (ZTL) signs
 - **Netherlands**: Fietspad (cycle path) signs, priority bicycle lanes
@@ -817,7 +817,7 @@ signatory country.
 
 You are driving in Germany and see a red circle with "120" in black text.
 
-**Identification**: This is a maximum speed limit sign. The red circle
+**Identification**: This is a maximum [speed limit sign](/glossary/). The red circle
 indicates a regulatory sign. The number 120 means 120 km/h maximum.
 
 **Conversion**: 120 km/h = approximately 75 mph.
@@ -826,7 +826,7 @@ indicates a regulatory sign. The number 120 means 120 km/h maximum.
 
 ### Example 2: Priority Road
 
-You approach an intersection with a yellow diamond sign (priority road sign).
+You approach an intersection with a yellow diamond sign ([priority road sign](/glossary/)).
 
 **Identification**: The yellow diamond indicates you have priority at the
 intersection. Vehicles on other roads must yield to you.
@@ -1028,7 +1028,7 @@ adverse conditions.
 2. **Know country-specific variations**: While signs are standardised, speed
    limits and rules may vary by country.
 
-3. **Review alcohol limits**: Know the BAC limits for each country you plan
+3. **Review [alcohol limits](/glossary/)**: Know the BAC limits for each country you plan
    to visit (0.05% is standard, but Sweden is 0.02%, Czech Republic is 0.00%).
 
 4. **Practice with official materials**: Many EU countries provide official
@@ -1117,7 +1117,7 @@ URL: https://driving-eu.wyattau.com/theory-test/traffic-signs/
 
 - **Péage**: Toll road signs
 - **Priorité à droite**: Priority to the right
-- **Zone 30**: 30 km/h zone
+- **[Zone 30](/glossary/)**: 30 km/h zone
 
 ### Spain
 

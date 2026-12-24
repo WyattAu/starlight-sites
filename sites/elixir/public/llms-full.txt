@@ -21,14 +21,14 @@ URL: https://elixir.wyattau.com/00-intro/elixir-intro/
 
 ## What Is Elixir?
 
-Elixir is a **functional, concurrent, general-purpose** programming language that runs on the
-**Erlang Virtual Machine (BEAM)**. It was designed to build scalable, maintainable, and
-fault-tolerant applications by combining the battle-tested Erlang runtime with a modern,
+[Elixir](/glossary/) is a **functional, concurrent, general-purpose** programming language that runs on the
+**Erlang Virtual Machine ([BEAM](/glossary/))**. It was designed to build scalable, maintainable, and
+fault-tolerant applications by combining the battle-tested Erlang [runtime](/glossary/) with a modern,
 developer-friendly syntax inspired by Ruby.
 
 Elixir programs are compiled to BEAM bytecode and run as lightweight processes that can number in
-the millions on a single machine. Each process is isolated, garbage-collected independently, and
-communicates through asynchronous message passing. This architecture makes Elixir logically suited
+the millions on a single machine. Each [process](/glossary/) is isolated, garbage-collected independently, and
+communicates through asynchronous [message passing](/glossary/). This architecture makes Elixir logically suited
 for distributed systems, real-time applications, and high-availability services.
 
 Key characteristics of Elixir:
@@ -38,7 +38,7 @@ Key characteristics of Elixir:
 - **Fault-tolerant**: Supervision trees and the "let it crash" philosophy
 - **Immutable**: Data is never modified in place; transformations create new values
 - **Compiled**: Source is compiled to BEAM bytecode for fast execution
-- **Metaprogrammable**: Powerful macro system for compile-time code generation
+- **Metaprogrammable**: Powerful macro system for [compile-time](/glossary/) code generation
 
 ## History and Origins
 
@@ -75,7 +75,7 @@ relationship has profound implications:
   overhead
 - **Shared runtime**: Both languages compile to BEAM bytecode and share the same scheduler, garbage
   collector, and distribution mechanisms
-- **Erlang ecosystem access**: All existing Erlang libraries (OTP, Cowboy, ETS, Mnesia) are
+- **Erlang ecosystem access**: All existing Erlang libraries (OTP, Cowboy, ETS, [Mnesia](/glossary/)) are
   available from Elixir with zero-cost interop
 - **Battle-tested foundation**: The BEAM VM has been in production use since 1986 and powers some of
   the largest real-time systems in the world
@@ -165,7 +165,7 @@ Immutability affects every aspect of Elixir programming:
 new data structures. Internally, the BEAM optimizes this through structural sharing -- new data
 structures share memory with old ones where possible.
 
-**Persistent data structures**: When you prepend to a list in Elixir, the new list head points to
+**Persistent data structures**: When you prepend to a [list](/glossary/) in Elixir, the new list head points to
 the existing tail. This is an $O(1)$ operation because no copying occurs. Similarly, map updates
 create a new map that shares unchanged subtrees with the original.
 
@@ -229,7 +229,7 @@ management, compilation, testing, and more. Key Mix commands:
 | `mix deps`                     | List dependencies                     |
 | `mix hex.outdated`             | Check for outdated dependencies       |
 | `mix release`                  | Create a deployable release           |
-| `mix ecto.create`              | Create database (with Ecto)           |
+| `mix ecto.create`              | Create database (with [Ecto](/glossary/))           |
 
 </div>
 
@@ -238,15 +238,15 @@ environment-specific files like `config/dev.exs`.
 
 ### Web Framework: Phoenix
 
-**Phoenix** is the most popular web framework for Elixir, created by Chris McCord. It provides:
+**[Phoenix](/glossary/)** is the most popular web framework for Elixir, created by Chris McCord. It provides:
 
 - **Performance**: Phoenix consistently ranks among the fastest web frameworks in benchmarks
   (TechEmpower)
 - **Channels**: Real-time WebSocket communication for live features
-- **LiveView**: Server-rendered interactive UIs without writing JavaScript
+- **[LiveView](/glossary/)**: Server-rendered interactive UIs without writing JavaScript
 - **Ecto integration**: Database access through a composable query DSL
-- **PubSub**: Built-in publish/subscribe for real-time features
-- **Presence**: Track connected users in real-time
+- **[PubSub](/glossary/)**: Built-in publish/subscribe for real-time features
+- **[Presence](/glossary/)**: Track connected users in real-time
 
 Phoenix LiveView has been particularly transformative, allowing developers to build rich,
 interactive web applications entirely in Elixir without the complexity of a separate frontend
@@ -407,11 +407,11 @@ import_file("path/to/script.exs")
 
 | Command         | Description                                        |
 | --------------- | -------------------------------------------------- |
-| `h/1`           | Show documentation for a function or module        |
+| `h/1`           | Show documentation for a function or [module](/glossary/)        |
 | `i/1`           | Show information about a value (type, description) |
 | `s/1`           | Show typespec for a function                       |
 | `t/1`           | Show all typespecs for a module                    |
-| `v/1`           | Retrieve the nth expression result                 |
+| `v/1`           | Retrieve the nth [expression](/glossary/) result                 |
 | `c/1`           | Compile a file or list of files                    |
 | `r/1`           | Recompile a module                                 |
 | `break!/2`      | Set a breakpoint                                   |
@@ -779,7 +779,7 @@ Benchee.run(%{
 | --------------- | ---------------------- | ------------------------ |
 | Syntax          | Ruby-like, minimal     | Prolog-like, verbose     |
 | Metaprogramming | Macros, quote/unquote  | Parse transforms         |
-| Documentation   | ExDoc, @doc/@moduledoc | EDoc, -doc               |
+| Documentation   | ExDoc, [@doc](/glossary/)/[@moduledoc](/glossary/) | EDoc, -doc               |
 | Strings         | UTF-8 by default       | Latin-1 / Unicode lists  |
 | Tooling         | Mix (built-in)         | Rebar / Make             |
 | Interop         | Full Erlang interop    | N/A                      |
@@ -833,9 +833,9 @@ structured to gracefully recover from them.
 
 ## Intuition
 
-Elixir processes are like actors on a stage. Each actor has their own script, their own costume, and their own spotlight. They never share props or costumes; instead, they communicate by passing notes to each other. If one actor forgets their lines and crashes, the director (supervisor) directly calls in an understudy to take their place with a fresh script. The show goes on.
+Elixir processes are like actors on a stage. Each actor has their own script, their own costume, and their own spotlight. They never share props or costumes; instead, they communicate by passing notes to each other. If one actor forgets their lines and crashes, the director ([supervisor](/glossary/)) directly calls in an understudy to take their place with a fresh script. The show goes on.
 
-The BEAM virtual machine is like a traffic controller at a busy intersection. Instead of letting every car drive through at once, it gives each car a small turn at the wheel. No car can hog the road because the controller preemptively stops it after a set number of steps. This fair scheduling means no single process can starve the others, even if one tries to do too much work.
+The BEAM virtual machine is like a traffic [controller](/glossary/) at a busy intersection. Instead of letting every car drive through at once, it gives each car a small turn at the wheel. No car can hog the road because the controller preemptively stops it after a set number of steps. This fair scheduling means no single process can starve the others, even if one tries to do too much work.
 
 ## Common Mistakes
 
@@ -876,12 +876,12 @@ import Citations from '@components/Citations.astro'
 
 ## Data Types
 
-Elixir has a rich set of built-in data types. Understanding these types and their properties is
+[Elixir](/glossary/) has a rich set of built-in data types. Understanding these types and their properties is
 fundamental to writing idiomatic Elixir code.
 
 ### Integers
 
-Integers in Elixir have arbitrary precision. There is no fixed-size integer type; the VM
+Integers in Elixir have arbitrary precision. There is no fixed-size [integer](/glossary/) type; the VM
 automatically allocates memory as needed for large values.
 
 ```elixir
@@ -941,7 +941,7 @@ iex> Float.parse("3.14abc")
 {3.14, "abc"}
 ```
 
-Elixir uses `trunc/1` and `round/1` for float-to-integer conversion, and `Float.round/2` for
+Elixir uses `trunc/1` and `round/1` for [float](/glossary/)-to-integer conversion, and `Float.round/2` for
 rounding within float precision.
 
 ### Atoms
@@ -995,7 +995,7 @@ true
 ### Strings
 
 Strings in Elixir are UTF-8 encoded binaries. They are not character arrays (unlike C or Erlang's
-string type, which is a list of integers).
+[string](/glossary/) type, which is a [list](/glossary/) of integers).
 
 ```elixir
 iex> "hello"
@@ -1203,7 +1203,7 @@ iex> Map.update(%{a: 1}, :a, 0, &(&1 + 10))
 
 ### Keyword Lists
 
-Keyword lists are lists of two-element tuples where the first element is an atom. They preserve
+Keyword lists are lists of two-element tuples where the first element is an [atom](/glossary/). They preserve
 ordering and allow duplicate keys. They are commonly used for options and function arguments.
 
 ```elixir
@@ -1269,7 +1269,7 @@ iex> Enum.to_list(10..1//-1)
 
 ### PIDs and References
 
-**PIDs** (Process Identifiers) are unique identifiers for BEAM processes. They are opaque values
+**PIDs** ([Process](/glossary/) Identifiers) are unique identifiers for [BEAM](/glossary/) processes. They are opaque values
 generated by the VM.
 
 ```elixir
@@ -1415,7 +1415,7 @@ side effects and guaranteed to terminate).
 - Type-check functions: `is_atom/1`, `is_binary/1`, `is_bitstring/1`, `is_boolean/1`, `is_float/1`,
   `is_function/1,2`, `is_integer/1`, `is_list/1`, `is_map/1`, `is_number/1`, `is_pid/1`,
   `is_reference/1`, `is_tuple/1`
-- Other guard-safe functions: `abs/1`, `binary_part/3`, `bit_size/1`, `byte_size/1`, `div/2`,
+- Other [guard](/glossary/)-safe functions: `abs/1`, `binary_part/3`, `bit_size/1`, `byte_size/1`, `div/2`,
   `elem/2`, `hd/1`, `length/1`, `map_size/1`, `node/0,1`, `rem/2`, `round/1`, `self/0`, `tl/1`,
   `trunc/1`, `tuple_size/1`
 
@@ -1447,7 +1447,7 @@ end
 
 ### case Expressions
 
-The `case` expression matches a value against multiple patterns:
+The `case` [expression](/glossary/) matches a value against multiple patterns:
 
 ```elixir
 result = {:ok, %{name: "Alice"}}
@@ -1857,7 +1857,7 @@ Understanding immutability's performance characteristics:
 | List append `list ++ [x]` | $O(n)$          | Copies entire list        |
 | Map access `map.key`      | $O(1)$          |                           |
 | Map update `%{m \| k: v}` | $O(1)$          | With structural sharing   |
-| Tuple access `elem(t, i)` | $O(1)$          |                           |
+| [Tuple](/glossary/) access `elem(t, i)` | $O(1)$          |                           |
 | Tuple update `put_elem`   | $O(n)$          | Must copy the tuple       |
 
 </div>
@@ -1906,7 +1906,7 @@ The pin operator is like pointing at a value instead of replacing it. Without th
 
 - [Functions and Modules](/02-functions-modules/functions-and-modules/) - How pattern matching integrates with multi-clause function definitions
 - [Introduction to Elixir](/00-intro/elixir-intro/) - The BEAM virtual machine that underlies Elixir's type system and process model
-- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How immutable data and pattern matching enable safe concurrent message passing
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How immutable data and pattern matching enable safe concurrent [message passing](/glossary/)
 
 ## Functions-Modules
 
@@ -1927,7 +1927,7 @@ URL: https://elixir.wyattau.com/02-functions-modules/functions-and-modules/
 ## Named Functions
 
 Named functions are defined inside modules using `def` and `defp`. They are compiled and can be
-called from other modules (for `def`) or only within the defining module (for `defp`).
+called from other modules (for `def`) or only within the defining [module](/glossary/) (for `defp`).
 
 ### def and defp
 
@@ -1956,7 +1956,7 @@ iex> Math.double(4)
 
 ### Default Arguments
 
-Functions can have default values for parameters. Default arguments are evaluated at compile time:
+Functions can have default values for parameters. [Default arguments](/glossary/) are evaluated at compile time:
 
 ```elixir
 defmodule Greeter do
@@ -1980,7 +1980,7 @@ iex> Greeter.connect("example.com", 443, "https")
 "https://example.com:443"
 ```
 
-When using default arguments, Elixir generates multiple clause heads. This means the function can be
+When using default arguments, [Elixir](/glossary/) generates multiple clause heads. This means the function can be
 called with different arities. Use `&Greeter.greet/2` (with 2 args) or `&Greeter.greet/1` (with 1
 arg).
 
@@ -2117,7 +2117,7 @@ map_double = &Enum.map(&1, fn x -> x * 2 end)
 
 ### Capturing Module Functions
 
-The `&Module.function/arity` syntax captures a named function as a function value:
+The `&Module.function/arity` syntax captures a [named function](/glossary/) as a function value:
 
 ```elixir
 # From Enum module
@@ -2206,7 +2206,7 @@ end
 
 ### Module Attributes
 
-Module attributes are compile-time constants stored in the module:
+Module attributes are [compile-time](/glossary/) constants stored in the module:
 
 ```elixir
 defmodule Config do
@@ -2242,14 +2242,14 @@ Common module attributes:
 | `@doc`            | Documentation for the next function   |
 | `@doc false`      | Hide function from documentation      |
 | `@spec`           | Typespec for a function               |
-| `@type`           | Type alias                            |
-| `@callback`       | Behaviour callback definition         |
+| `@type`           | Type [alias](/glossary/)                            |
+| `@callback`       | [Behaviour](/glossary/) callback definition         |
 | `@impl`           | Mark behaviour implementation         |
 | `@behaviour`      | Declare a behaviour                   |
 | `@before_compile` | Callback before module is compiled    |
 | `@on_definition`  | Callback on every function definition |
 | `@derive`         | Auto-implement protocol               |
-| `@enforce_keys`   | Enforce keys in struct                |
+| `@enforce_keys`   | Enforce keys in [struct](/glossary/)                |
 
 </div>
 
@@ -2495,7 +2495,7 @@ Elixir ships with several built-in protocols:
 
 | Protocol       | Purpose               | Key Functions                     |
 | -------------- | --------------------- | --------------------------------- |
-| `Inspect`      | String representation | `inspect/1`                       |
+| `Inspect`      | [String](/glossary/) representation | `inspect/1`                       |
 | `String.Chars` | String conversion     | `to_string/1`                     |
 | `Enumerable`   | Collection operations | `Enum.reduce/3`, `Enum.member?/2` |
 | `List.Chars`   | Charlist conversion   | `to_charlist/1`                   |
@@ -2790,7 +2790,7 @@ Functions and modules are the organizational backbone of Elixir:
 
 Elixir modules are like toolboxes. Each toolbox has a name, contains specific tools (functions), and some tools are private (defp) so only you can use them inside the box. You can have many toolboxes, and you can combine tools from different toolboxes to build things. The module system gives you namespacing, so you never confuse a hammer from one project with a hammer from another.
 
-Protocols are like electrical outlets. The protocol defines the shape of the outlet (what functions it must provide). Any device (data type) that fits that shape can be plugged in. A List, a Map, and a Tuple can all implement the same protocol, and the code using the protocol does not care which device is plugged in. This is polymorphism without inheritance.
+Protocols are like electrical outlets. The protocol defines the shape of the outlet (what functions it must provide). Any device (data type) that fits that shape can be plugged in. A [List](/glossary/), a Map, and a [Tuple](/glossary/) can all implement the same protocol, and the code using the protocol does not care which device is plugged in. This is polymorphism without inheritance.
 
 ## Common Mistakes
 
@@ -2803,7 +2803,7 @@ Protocols are like electrical outlets. The protocol defines the shape of the out
 ## Cross-References
 
 - [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
-- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How [GenServer](/glossary/) and supervisors use modules to structure concurrent processes
 - [Metaprogramming](/04-advanced/metaprogramming/) - How macros extend module functionality at compile time
 
 ## Concurrency
@@ -2826,15 +2826,15 @@ URL: https://elixir.wyattau.com/03-concurrency/concurrency-otp/
 
 ### The Actor Model
 
-Elixir's concurrency is built on the **actor model**, where concurrent computation is performed by
-lightweight, isolated processes that communicate through asynchronous message passing. Each process
+[Elixir](/glossary/)'s concurrency is built on the **actor model**, where concurrent computation is performed by
+lightweight, isolated processes that communicate through asynchronous [message passing](/glossary/). Each [process](/glossary/)
 has its own heap, stack, and mailbox. There is no shared memory and no locks.
 
 Key properties of Elixir processes:
 
 - **Lightweight**: Each process uses approximately 2KB of memory initially
 - **Fast**: Process creation and message passing are measured in microseconds
-- **Scalable**: A single BEAM node can run millions of concurrent processes
+- **Scalable**: A single [BEAM](/glossary/) node can run millions of concurrent processes
 - **Isolated**: Processes share no memory; communication is only via messages
 - **Preemptive**: The scheduler can preempt any process (no runaway processes can starve others)
 
@@ -2913,7 +2913,7 @@ end
 ```
 
 The `after` clause fires if no matching message arrives within the specified milliseconds. Use `0`
-for a non-blocking receive that checks for available messages without waiting:
+for a non-blocking [receive](/glossary/) that checks for available messages without waiting:
 
 ```elixir
 # Non-blocking receive
@@ -2926,7 +2926,7 @@ end
 
 ### The Process Module
 
-The `Process` module provides functions for inspecting and controlling processes:
+The `Process` [module](/glossary/) provides functions for inspecting and controlling processes:
 
 ```elixir
 # Current process
@@ -3039,7 +3039,7 @@ end
 
 ## GenServer
 
-GenServer (Generic Server) is the primary OTP abstraction for implementing stateful, concurrent
+[GenServer](/glossary/) (Generic Server) is the primary OTP abstraction for implementing stateful, concurrent
 processes. It provides a standard client/server API with synchronous (`call`) and asynchronous
 (`cast`) messaging.
 
@@ -3247,8 +3247,8 @@ Child spec fields:
 | `id`       | any                                      | Module name  | Unique identifier for the child |
 | `start`    | `{m, f, a}`                              | Required     | Function to start the child     |
 | `restart`  | `:permanent`, `:temporary`, `:transient` | `:permanent` | Restart policy                  |
-| `shutdown` | integer, `:brutal_kill`, `:infinity`     | 5000         | Shutdown timeout (ms)           |
-| `type`     | `:worker`, `:supervisor`                 | `:worker`    | Whether child is a supervisor   |
+| `shutdown` | [integer](/glossary/), `:brutal_kill`, `:infinity`     | 5000         | Shutdown timeout (ms)           |
+| `type`     | `:worker`, `:supervisor`                 | `:worker`    | Whether child is a [supervisor](/glossary/)   |
 | `modules`  | `[module]`, `:dynamic`                   | From start   | Modules for hot upgrades        |
 
 </div>
@@ -3375,7 +3375,7 @@ end
 
 ## Application Module
 
-Every OTP application has an application callback module that starts the supervision tree:
+Every OTP [application](/glossary/) has an application callback module that starts the [supervision tree](/glossary/):
 
 ```elixir
 defmodule MyApp.Application do
@@ -3478,7 +3478,7 @@ end, max_concurrency: 10, timeout: 30_000)
 
 ## Agent
 
-Agent is a simple abstraction for maintaining state that can be read and written by multiple
+[Agent](/glossary/) is a simple abstraction for maintaining state that can be read and written by multiple
 processes:
 
 ```elixir
@@ -3714,7 +3714,7 @@ URL: https://elixir.wyattau.com/04-advanced/metaprogramming/
 
 ## What Is Metaprogramming?
 
-Metaprogramming in Elixir is the ability to write code that generates or transforms code at compile
+Metaprogramming in [Elixir](/glossary/) is the ability to write code that generates or transforms code at compile
 time. The primary mechanism for this is the **macro** system, which allows you to manipulate the
 Abstract Syntax Tree (AST) of Elixir code before it is compiled.
 
@@ -3727,15 +3727,15 @@ Elixir's macro system is similar to Lisp's but with important differences:
 
 ## The AST
 
-Every piece of Elixir code is represented internally as an AST. The AST is a three-element tuple:
+Every piece of Elixir code is represented internally as an AST. The AST is a three-element [tuple](/glossary/):
 
 ```
 {atom, metadata, arguments}
 ```
 
-- **First element**: An atom representing the operation (e.g., `:+`, `:def`, `:if`)
-- **Second element**: A keyword list of metadata (line numbers, context, etc.)
-- **Third element**: A list of arguments (which may themselves be AST tuples)
+- **First element**: An [atom](/glossary/) representing the operation (e.g., `:+`, `:def`, `:if`)
+- **Second element**: A [keyword list](/glossary/) of metadata (line numbers, context, etc.)
+- **Third element**: A [list](/glossary/) of arguments (which may themselves be AST tuples)
 
 ### Basic AST Examples
 
@@ -3815,7 +3815,7 @@ iex> quote do: defmodule Foo do
 
 ### unquote
 
-`unquote` injects a runtime value into a quoted expression. It is the bridge between the macro's
+`unquote` injects a [runtime](/glossary/) value into a quoted [expression](/glossary/). It is the bridge between the macro's
 runtime context and the generated AST:
 
 ```elixir
@@ -3925,7 +3925,7 @@ end
 
 ### defmacrop
 
-`defmacrop` defines a private macro, callable only within the defining module:
+`defmacrop` defines a private macro, callable only within the defining [module](/glossary/):
 
 ```elixir
 defmodule Builder do
@@ -3950,7 +3950,7 @@ Use macros only when:
 1. You need to create new syntactic constructs (e.g., `if`, `unless`, `defrecord`)
 2. You need to inject code based on module attributes at compile time
 3. You are implementing a DSL (Domain Specific Language)
-4. You need to perform compile-time code analysis or generation
+4. You need to perform [compile-time](/glossary/) code analysis or generation
 
 Prefer regular functions when:
 
@@ -3979,7 +3979,7 @@ def add(a, b), do: a + b
 
 ## Macros vs Functions
 
-The key distinction: **functions evaluate their arguments at the call site, macros receive
+The key distinction: **functions evaluate their arguments at the call site, macros [receive](/glossary/)
 unevaluated AST as arguments**.
 
 ```elixir
@@ -4054,7 +4054,7 @@ iex> Macro.expand(quote(do: Logger.info("hi")), __ENV__)
 
 ### Macro.to_string/2
 
-Converts an AST back to source code string:
+Converts an AST back to source code [string](/glossary/):
 
 ```elixir
 iex> Macro.to_string(quote do: if(x, do: y, else: z))
@@ -4100,7 +4100,7 @@ Macros do NOT have access to:
 
 - Runtime values (user input, database results, etc.)
 - Functions defined in other modules at runtime
-- Process state
+- [Process](/glossary/) state
 
 ```elixir
 defmodule Example do
@@ -4452,8 +4452,8 @@ Hygiene is like having name tags at a party. When a macro creates a variable cal
 ## Cross-References
 
 - [Functions and Modules](/02-functions-modules/functions-and-modules/) - How the `use` macro and module attributes connect to metaprogramming
-- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in GenServer and supervisor definitions
-- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with ExUnit and property-based testing
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How metaprogramming reduces boilerplate in [GenServer](/glossary/) and [supervisor](/glossary/) definitions
+- [Testing and Deployment](/04-advanced/testing-and-deployment/) - How macros and DSLs are tested with [ExUnit](/glossary/) and property-based testing
 
 ---
 
@@ -4471,7 +4471,7 @@ URL: https://elixir.wyattau.com/04-advanced/testing-and-deployment/
 
 ## ExUnit Framework
 
-ExUnit is the built-in testing framework for Elixir. It ships with the language and provides
+[ExUnit](/glossary/) is the built-in testing framework for [Elixir](/glossary/). It ships with the language and provides
 everything needed for unit testing, integration testing, and doctests.
 
 ### Test File Structure
@@ -4523,7 +4523,7 @@ end
 
 ### assert and refute
 
-`assert` passes if the expression is truthy. `refute` passes if the expression is falsy:
+`assert` passes if the [expression](/glossary/) is truthy. `refute` passes if the expression is falsy:
 
 ```elixir
 test "assert examples" do
@@ -4568,7 +4568,7 @@ end
 
 ### assert_receive
 
-`assert_receive` verifies that a specific message arrives in the process mailbox:
+`assert_receive` verifies that a specific message arrives in the [process](/glossary/) mailbox:
 
 ```elixir
 test "process sends a message" do
@@ -5066,7 +5066,7 @@ MIX_ENV=prod mix release
 
 ### Creating a Release
 
-Releases package your application into a self-contained directory that includes the BEAM VM, your
+Releases package your [application](/glossary/) into a self-contained directory that includes the [BEAM](/glossary/) VM, your
 application, and all dependencies:
 
 ```elixir
@@ -5177,7 +5177,7 @@ During a hot upgrade:
 - Messages are serialized and deserialized if needed
 - The system never goes down
 
-The `code_change/3` callback in GenServer handles state transformation between versions:
+The `code_change/3` callback in [GenServer](/glossary/) handles state transformation between versions:
 
 ```elixir
 defmodule MyServer do
@@ -5286,7 +5286,7 @@ volumes:
 
 ### Multi-stage Builds
 
-Multi-stage builds keep the final image small by separating build dependencies from runtime:
+Multi-stage builds keep the final image small by separating build dependencies from [runtime](/glossary/):
 
 ```bash
 # Build
@@ -5381,7 +5381,7 @@ Trade-offs:
 Elixir provides a comprehensive testing and deployment story:
 
 - ExUnit provides `test`, `describe`, `assert`, `refute`, `assert_raise`, `assert_receive`
-- `setup` and `setup_all` provide per-test and per-module hooks
+- `setup` and `setup_all` provide per-test and per-[module](/glossary/) hooks
 - Doctests extract examples from `@doc` and run them as tests
 - Mox generates type-safe mocks from behaviours
 - StreamData enables property-based testing with automatic shrinking
@@ -5420,7 +5420,7 @@ URL: https://elixir.wyattau.com/about/
 
 ## About Wyatt's Notes, Elixir
 
-Wyatt's Notes delivers comprehensive study materials for Elixir programming. These notes cover Elixir's concurrency model, Phoenix framework, OTP principles, and functional programming patterns, building the skills needed for scalable, fault-tolerant applications.
+Wyatt's Notes delivers comprehensive study materials for [Elixir](/glossary/) programming. These notes cover Elixir's concurrency model, [Phoenix](/glossary/) framework, OTP principles, and functional programming patterns, building the skills needed for scalable, fault-tolerant applications.
 
 ### Why Trust These Resources?
 
@@ -5432,7 +5432,7 @@ Materials emphasise Elixir's actor-based concurrency, fault tolerance through su
 
 - **Language fundamentals** covering syntax, pattern matching, and pipes
 - **Concurrency** with processes, GenServers, and OTP
-- **Phoenix framework** covering channels, live views, and Ecto
+- **Phoenix framework** covering channels, live views, and [Ecto](/glossary/)
 - **Fault tolerance** with supervisors and the let-it-crash philosophy
 - **Distribution** across nodes and clusters
 
@@ -5531,21 +5531,21 @@ import { flashcardData } from '@/data/flashcards/elixir/flashcards-elixir-basics
 
 ## Elixir Basics -- Flashcards
 
-20 flashcards covering core Elixir concepts. Tap a card to reveal the answer.
+20 flashcards covering core [Elixir](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Elixir is a functional language built on the Erlang VM (BEAM), designed for concurrency and fault tolerance. Pattern matching is its Swiss army knife, you destructure data and control flow in one expression. Think of processes as lightweight actors: millions can run concurrently, communicating via message passing. OTP provides battle-tested patterns like GenServer for building resilient applications that can recover from crashes automatically.
+Elixir is a functional language built on the Erlang VM ([BEAM](/glossary/)), designed for concurrency and fault tolerance. Pattern matching is its Swiss army knife, you destructure data and control flow in one [expression](/glossary/). Think of processes as lightweight actors: millions can run concurrently, communicating via [message passing](/glossary/). OTP provides battle-tested patterns like [GenServer](/glossary/) for building resilient applications that can recover from crashes automatically.
 
 ## Common Pitfalls
 
 - **Mutable thinking**: Trying to update a variable in place, Elixir variables are immutable bindings; use `=` pattern matching to bind new values, not reassign.
 - **Ignoring return values**: Elixir functions always return the last expression, forgetting this leads to unexpected return values when refactoring.
-- **String vs charlist confusion**: `"hello"` is a binary (UTF-8 encoded), while `'hello'` is a charlist (Erlang-compatible list of codepoints), mixing them up causes unexpected behaviour with string functions.
-- **Blocking in process message loops**: Using `receive` without a timeout or catch-all clause can cause a process to hang indefinitely, always include a timeout or default handler in message loops.
-- **Supervision tree mistakes**: Placing a frequently crashing worker directly under the root supervisor instead of behind a `one_for_one` strategy, this can cascade failures to unrelated services.
+- **[String](/glossary/) vs charlist confusion**: `"hello"` is a [binary](/glossary/) (UTF-8 encoded), while `'hello'` is a charlist (Erlang-compatible [list](/glossary/) of codepoints), mixing them up causes unexpected [behaviour](/glossary/) with string functions.
+- **Blocking in [process](/glossary/) message loops**: Using `receive` without a timeout or catch-all clause can cause a process to hang indefinitely, always include a timeout or default handler in message loops.
+- **[Supervision tree](/glossary/) mistakes**: Placing a frequently crashing worker directly under the root [supervisor](/glossary/) instead of behind a `one_for_one` strategy, this can cascade failures to unrelated services.
 
 ## Study Tips
 
@@ -5553,7 +5553,7 @@ Elixir is a functional language built on the Erlang VM (BEAM), designed for conc
 - **Trace GenServer calls:** Use `:sys.trace/2` or `:observer` to inspect GenServer state and message flow during debugging. Understanding message passing is key to building fault-tolerant applications.
 - **Start with mix new:** Use `mix new` to scaffold projects with proper structure, test configuration, and dependency management from the beginning.
 - **Read the Elixir getting started guide:** The official guide (elixir-lang.org/getting-started) covers fundamentals through advanced topics with clear examples. Work through each section sequentially.
-- **Build a Phoenix project:** Phoenix is the standard Elixir web framework. Building a small Phoenix app demonstrates how Elixir's concurrency model, supervision trees, and functional patterns work in practice.
+- **Build a [Phoenix](/glossary/) project:** Phoenix is the standard Elixir web framework. Building a small Phoenix app demonstrates how Elixir's concurrency model, supervision trees, and functional patterns work in practice.
 - **Practise pattern matching extensively:** Pattern matching is Elixir's most powerful feature. Write functions that destructure tuples, lists, and maps in a single expression.
 - **Study OTP GenServer:** GenServer is the building block of concurrent Elixir applications. Understanding its callback model (init, handle_call, handle_cast, handle_info) is essential for building stateful services.
 - **Practise with the pipe operator:** The `|>` operator chains function calls left-to-right. Rewrite nested function calls using pipes to make code more readable.
@@ -5809,7 +5809,7 @@ URL: https://elixir.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Elixir is a functional language built on the Erlang VM (BEAM). It combines the simplicity of functional programming with the concurrency, fault tolerance, and distribution capabilities of Erlang. Elixir's process model makes concurrent programming straightforward, processes are lightweight, isolated, and communicate through message passing. The Phoenix framework provides a productive web development experience with real-time capabilities out of the box.
+[Elixir](/glossary/) is a functional language built on the Erlang VM ([BEAM](/glossary/)). It combines the simplicity of functional programming with the concurrency, fault tolerance, and distribution capabilities of Erlang. Elixir's [process](/glossary/) model makes concurrent programming straightforward, processes are lightweight, isolated, and communicate through [message passing](/glossary/). The [Phoenix](/glossary/) framework provides a productive web development experience with real-time capabilities out of the box.
 
 This hub page maps every resource on this site. The learning path takes you from Elixir's core language features through OTP, Phoenix, and distributed systems, building a thorough understanding of how to build resilient, concurrent applications.
 
@@ -5850,16 +5850,16 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Language Fundamentals
 
-Elixir's fundamentals build on functional programming principles. Everything is an expression, pattern matching is pervasive, and immutable data is the default. Understanding these concepts is the foundation for all Elixir programming.
+Elixir's fundamentals build on functional programming principles. Everything is an [expression](/glossary/), pattern matching is pervasive, and immutable data is the default. Understanding these concepts is the foundation for all Elixir programming.
 
 ### Topic Notes
 
 - [Introduction to Elixir](/00-intro/elixir-intro/), what Elixir is and how it runs on the BEAM
 - [Basics](https://dart.wyattau.com/flashcards-dart-basics/), variables, atoms, tuples, lists, and maps
-- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), the match operator, pin operator, and destructuring
+- [Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), the match operator, pin operator, and [destructuring](/glossary/)
 - [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/), the basics track with pattern matching throughout
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), named functions, anonymous functions, guards, and clauses
-- Modules and Attributes, module definitions, module attributes, and documentation
+- Modules and Attributes, [module](/glossary/) definitions, module attributes, and documentation
 - [Functions and Modules](/02-functions-modules/functions-and-modules/), the functions and modules track, code organisation end to end
 - [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), case, cond, with, and do blocks
 
@@ -5890,7 +5890,7 @@ Elixir is a functional language, functions are first-class citizens, data is imm
 
 **Enum module** provides powerful functions for working with collections. `Enum.map`, `Enum.filter`, `Enum.reduce`, `Enum.flat_map`and `Enum.group_by` cover most collection operations. The Stream module provides lazy evaluation for large datasets.
 
-**Protocols** enable polymorphism through protocol dispatch. A protocol defines a set of functions. Types implement the protocol by providing implementations. Protocols dispatch on the type of the first argument at runtime.
+**Protocols** enable polymorphism through protocol dispatch. A protocol defines a set of functions. Types implement the protocol by providing implementations. Protocols dispatch on the type of the first argument at [runtime](/glossary/).
 
 ---
 
@@ -5901,11 +5901,11 @@ Elixir's process model is its most distinctive feature. Processes are lightweigh
 ### Topic Notes
 
 - [Concurrency and OTP](/03-concurrency/concurrency-otp/), the concurrency track from processes through supervision
-- Process Basics, spawn, send, receive, and process IDs
-- GenServer, the generic server behaviour for stateful processes
-- Agent and Task, simple state management and concurrent tasks
+- Process Basics, [spawn](/glossary/), send, [receive](/glossary/), and process IDs
+- [GenServer](/glossary/), the generic server [behaviour](/glossary/) for stateful processes
+- [Agent](/glossary/) and [Task](/glossary/), simple state management and concurrent tasks
 - Supervisors, monitoring, restarting, and fault tolerance
-- Process Communication, message passing, selective receive, and timeouts
+- Process Communication, message passing, [selective receive](/glossary/), and timeouts
 
 ### Key Concepts
 
@@ -5913,20 +5913,20 @@ Elixir's process model is its most distinctive feature. Processes are lightweigh
 
 **GenServer** is the most commonly used OTP behaviour. It provides a synchronous request-response pattern with state. `handle_call` handles synchronous requests. `handle_cast` handles asynchronous messages. `handle_info` handles everything else.
 
-**Supervisors** monitor processes and restart them when they crash. A supervisor defines a strategy: `:one_for_one` restarts only the failed child, `:one_for_all` restarts all children. Supervisors form a tree that provides fault tolerance.
+**Supervisors** monitor processes and restart them when they crash. A [supervisor](/glossary/) defines a strategy: `:one_for_one` restarts only the failed child, `:one_for_all` restarts all children. Supervisors form a tree that provides fault tolerance.
 
 ---
 
 ## OTP
 
-OTP (Open Telecom Platform) is a set of libraries and behaviours for building fault-tolerant applications. OTP provides GenServer, Supervisor, Application, and other behaviours that standardize common patterns.
+[OTP (Open Telecom Platform)](/glossary/) is a set of libraries and behaviours for building fault-tolerant applications. OTP provides GenServer, Supervisor, [Application](/glossary/), and other behaviours that standardize common patterns.
 
 ### Topic Notes
 
 - OTP Overview, what OTP provides and why it matters
-- [Application](https://computer-science.wyattau.com/3-computer-networks/application-layer/), application lifecycle, configuration, and the supervision tree
+- [Application](https://computer-science.wyattau.com/3-computer-networks/application-layer/), application lifecycle, configuration, and the [supervision tree](/glossary/)
 - GenStateMachine, state machines with OTP
-- ETS and Mnesia, in-memory storage and distributed database
+- ETS and [Mnesia](/glossary/), in-memory storage and distributed database
 
 ### Key Concepts
 
@@ -5934,25 +5934,25 @@ OTP (Open Telecom Platform) is a set of libraries and behaviours for building fa
 
 **The supervision tree** is a hierarchy of supervisors and workers. If a worker crashes, its supervisor restarts it. If a supervisor crashes, its parent supervisor restarts it. This "let it crash" philosophy makes systems self-healing.
 
-**ETS (Erlang Term Storage)** is an in-memory key-value store. It is fast, supports concurrent access, and can be shared between processes. ETS is used for caching, configuration, and temporary data storage.
+**[ETS (Erlang Term Storage)](/glossary/)** is an in-memory key-value store. It is fast, supports concurrent access, and can be shared between processes. ETS is used for caching, configuration, and temporary data storage.
 
 ---
 
 ## Phoenix Framework
 
-Phoenix is Elixir's web framework. It follows the MVC pattern, provides real-time capabilities with Channels, and includes tools for database access (Ecto), testing, and deployment. Phoenix is designed for concurrency and fault tolerance.
+Phoenix is Elixir's web framework. It follows the MVC pattern, provides real-time capabilities with Channels, and includes tools for database access ([Ecto](/glossary/)), testing, and deployment. Phoenix is designed for concurrency and fault tolerance.
 
 ### Topic Notes
 
-- Phoenix Basics, router, controllers, views, and templates
+- Phoenix Basics, [router](/glossary/), controllers, views, and templates
 - Ecto and Changesets, database access, schemas, and data validation
-- [Channels](https://go.wyattau.com/concurrency/channels/), WebSocket connections, real-time updates, and presence
-- LiveView, server-rendered real-time UI without JavaScript
-- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), controller tests, channel tests, and LiveView tests
+- [Channels](https://go.wyattau.com/concurrency/channels/), WebSocket connections, real-time updates, and [presence](/glossary/)
+- [LiveView](/glossary/), server-rendered real-time UI without JavaScript
+- [Testing](https://alevel.wyattau.com/computer-science/software-engineering/testing/), [controller](/glossary/) tests, [channel](/glossary/) tests, and LiveView tests
 
 ### Key Concepts
 
-**Ecto** is Phoenix's database layer. Schemas map database tables to Elixir structs. Changesets validate and cast input data. Queries are composable and compile-time checked. Ecto supports PostgreSQL, MySQL, and other databases.
+**Ecto** is Phoenix's database layer. Schemas map database tables to Elixir structs. Changesets validate and cast input data. Queries are composable and [compile-time](/glossary/) checked. Ecto supports PostgreSQL, MySQL, and other databases.
 
 **Channels** provide real-time WebSocket communication. A channel handles events from connected clients. Topics group connections. Presence tracks who is online. Channels are lightweight and fault-tolerant.
 
@@ -5962,7 +5962,7 @@ Phoenix is Elixir's web framework. It follows the MVC pattern, provides real-tim
 
 ## Testing
 
-Elixir has excellent testing support built into the language. ExUnit is the standard test framework. It provides describe/it blocks, fixtures, async tests, and property-based testing with StreamData.
+Elixir has excellent testing support built into the language. [ExUnit](/glossary/) is the standard test framework. It provides describe/it blocks, fixtures, async tests, and property-based testing with StreamData.
 
 ### Topic Notes
 
@@ -6069,11 +6069,11 @@ URL: https://elixir.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Elixir is a programming language with a rich type system and ecosystem. Work through the Elixir sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Concurrency, Functions Modules and Intro, then check yourself with the practice problems for each topic.
+[Elixir](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Elixir sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Concurrency, Functions Modules and Intro, then check yourself with the practice problems for each topic.
 
 ## Intuition
 
-Elixir is like a team of skilled workers, each with their own workspace and tools. They communicate by passing notes rather than sharing a whiteboard. This isolation means one worker's mistake does not corrupt another's work, and the supervisor can replace a worker without disrupting the team.
+Elixir is like a team of skilled workers, each with their own workspace and tools. They communicate by passing notes rather than sharing a whiteboard. This isolation means one worker's mistake does not corrupt another's work, and the [supervisor](/glossary/) can replace a worker without disrupting the team.
 
 These notes guide you from the basics of the workshop (data types and pattern matching) to the advanced machinery (metaprogramming and OTP). Each section builds on the previous, like learning to use hand tools before power tools. Master the fundamentals, and the advanced topics become natural extensions of what you already know.
 
@@ -6081,7 +6081,7 @@ These notes guide you from the basics of the workshop (data types and pattern ma
 
 ### Mistake 1: Forgetting to use the pipe operator for function chaining
 
-Elixir developers often nest function calls deeply, making code hard to read. The pipe operator `|>` passes the result of the left-hand expression as the first argument to the right-hand function. Instead of `Enum.sum(Enum.filter(Enum.map(list, &(&1 * 2)), &(&1 > 10)))`, write `list |> Enum.map(&(&1 * 2)) |> Enum.filter(&(&1 > 10)) |> Enum.sum()`. The pipe operator is idiomatic Elixir and makes data transformation pipelines clear.
+Elixir developers often nest function calls deeply, making code hard to read. The pipe operator `|>` passes the result of the left-hand [expression](/glossary/) as the first argument to the right-hand function. Instead of `Enum.sum(Enum.filter(Enum.map(list, &(&1 * 2)), &(&1 > 10)))`, write `list |> Enum.map(&(&1 * 2)) |> Enum.filter(&(&1 > 10)) |> Enum.sum()`. The pipe operator is idiomatic Elixir and makes data transformation pipelines clear.
 
 ### Mistake 2: Not using pattern matching for function clauses
 
@@ -6089,7 +6089,7 @@ Students often use conditional statements (`if`/`case`) inside a single function
 
 ### Mistake 3: Ignoring process isolation in concurrent code
 
-Elixir processes are isolated by default -- they do not share memory. Students coming from shared-memory languages sometimes assume they can mutate shared state. Instead, use message passing (`send/2` and `receive`) or agents/ETS for shared state. Each process has its own heap and stack, so a crash in one process does not affect others unless you explicitly link them.
+Elixir processes are isolated by default -- they do not share memory. Students coming from shared-memory languages sometimes assume they can mutate shared state. Instead, use [message passing](/glossary/) (`send/2` and `receive`) or agents/ETS for shared state. Each [process](/glossary/) has its own heap and stack, so a crash in one process does not affect others unless you explicitly link them.
 
 ## Topics
 
@@ -6133,9 +6133,9 @@ Elixir processes are isolated by default -- they do not share memory. Students c
 
 ## Cross-References
 
-- [Elixir Introduction](00-intro/elixir-intro) - Language overview and BEAM VM fundamentals
+- [Elixir Introduction](00-intro/elixir-intro) - Language overview and [BEAM](/glossary/) VM fundamentals
 - [Basics and Pattern Matching](01-basics/basics-and-pattern-matching) - Core data types and pattern matching syntax
-- [Concurrency and OTP](03-concurrency/concurrency-otp) - Processes, GenServer, and supervision trees
+- [Concurrency and OTP](03-concurrency/concurrency-otp) - Processes, [GenServer](/glossary/), and supervision trees
 
 ---
 
@@ -6146,7 +6146,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Elixir -- Interactive Practice
 
-10 auto-graded practice problems covering core Elixir concepts. Select an answer, submit, and review
+10 auto-graded practice problems covering core [Elixir](/glossary/) concepts. Select an answer, submit, and review
 the explanation.
 
 ---
@@ -6215,7 +6215,7 @@ URL: https://elixir.wyattau.com/practice-phoenix/
 
 ## Phoenix Practice
 
-5 exercises covering LiveView patterns, PubSub broadcasting, context modules, changeset validation, and channel communication.
+5 exercises covering [LiveView](/glossary/) patterns, [PubSub](/glossary/) broadcasting, context modules, [changeset](/glossary/) validation, and [channel](/glossary/) communication.
 
 ---
 
@@ -6262,7 +6262,7 @@ defmodule MyAppWeb.CounterLive do
 end
 ```
 
-**Solution:** `mount/3` initializes the socket with `count: 0`. `render/1` returns HEEx template with `phx-click` bindings. Each `handle_event/3` clause pattern matches the event name and updates `socket.assigns`. The `~H` sigil enables compile-time template validation. `{:noreply, socket}` prevents sending a message back to the client.
+**Solution:** `mount/3` initializes the socket with `count: 0`. `render/1` returns HEEx [template](/glossary/) with `phx-click` bindings. Each `handle_event/3` clause pattern matches the event name and updates `socket.assigns`. The `~H` sigil enables [compile-time](/glossary/) template validation. `{:noreply, socket}` prevents sending a message back to the client.
 
 ---
 
@@ -6341,7 +6341,7 @@ end
 
 ### Exercise 3: Context Module
 
-**Problem:** Implement a context module for a blog that provides a clean API for articles, including listing, creating, updating, and publishing. The context should hide the underlying schema details.
+**Problem:** Implement a context [module](/glossary/) for a blog that provides a clean API for articles, including listing, creating, updating, and publishing. The context should hide the underlying schema details.
 
 ```elixir
 defmodule MyApp.Blog do
@@ -6513,7 +6513,7 @@ end
 
 ### Exercise 5: Channel Communication
 
-**Problem:** Implement a Phoenix Channel for real-time presence tracking. The channel should handle user joins, track online users, broadcast presence updates, and handle disconnections.
+**Problem:** Implement a [Phoenix](/glossary/) Channel for real-time [presence](/glossary/) tracking. The channel should handle user joins, track online users, broadcast presence updates, and handle disconnections.
 
 ```elixir
 defmodule MyAppWeb.PresenceChannel do
@@ -6592,7 +6592,7 @@ end
 
 ## Intuition
 
-**Phoenix is Elixir's web framework, optimised for real-time:** Phoenix uses channels and LiveView to build interactive web applications without writing JavaScript. The BEAM VM's concurrency model handles thousands of simultaneous connections efficiently.
+**Phoenix is [Elixir](/glossary/)'s web framework, optimised for real-time:** Phoenix uses channels and LiveView to build interactive web applications without writing JavaScript. The [BEAM](/glossary/) VM's concurrency model handles thousands of simultaneous connections efficiently.
 
 **Why it matters:** Phoenix enables building real-time features (live dashboards, collaborative editing, chat) that are difficult to achieve with traditional request-response frameworks.
 
@@ -6600,11 +6600,11 @@ end
 
 ## Common Mistakes
 
-**Confusing processes with OS threads:** Elixir/Erlang processes are lightweight (a few KB) and scheduled by the BEAM VM, not the OS. You can spawn millions of processes. Do not worry about thread pools or OS-level concurrency limits.
+**Confusing processes with OS threads:** Elixir/Erlang processes are lightweight (a few KB) and scheduled by the BEAM VM, not the OS. You can [spawn](/glossary/) millions of processes. Do not worry about thread pools or OS-level concurrency limits.
 
-**Blocking in GenServer handle_info:** `handle_info` callbacks run in the GenServer process. If you perform blocking I/O (HTTP calls, file reads), the entire GenServer blocks. Use Task.async or spawn separate processes for blocking work.
+**Blocking in [GenServer](/glossary/) handle_info:** `handle_info` callbacks run in the GenServer [process](/glossary/). If you perform blocking I/O (HTTP calls, file reads), the entire GenServer blocks. Use [Task](/glossary/).async or spawn separate processes for blocking work.
 
-**Ignoring OTP supervision tree design:** Supervisors restart failed processes. If your supervision strategy is `:one_for_one` but processes depend on each other, restarting one may leave others in an inconsistent state. Design supervision trees to match your applications dependency structure.
+**Ignoring OTP [supervision tree](/glossary/) design:** Supervisors restart failed processes. If your supervision strategy is `:one_for_one` but processes depend on each other, restarting one may leave others in an inconsistent state. Design supervision trees to match your applications dependency structure.
 
 ## Cross-References
 

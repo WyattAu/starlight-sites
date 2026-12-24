@@ -21,14 +21,14 @@ categories:
 
 ## Inheritance, Object Slicing, and Virtual Destructors
 
-Inheritance allows derived classes to extend base classes, but copying polymorphic objects by value
-Causes **object slicing** -- the derived portion is discarded. This section covers single and
+[Inheritance](/glossary/) allows derived classes to extend base classes, but copying polymorphic objects by value
+Causes **[object](/glossary/) slicing** -- the derived portion is discarded. This section covers single and
 Multiple inheritance, object slicing, virtual destructors, pure virtual functions, and interface
 Conventions.
 
 ## 2.1 Single and Multiple Inheritance
 
-A derived class inherits from one or more base classes [N4950 S11.7]. Each base class subobject is
+A derived [class](/glossary/) inherits from one or more base classes [N4950 S11.7]. Each base class subobject is
 Laid out in memory according to the inheritance graph.
 
 **Single inheritance:** The derived class extends the base by appending its own members after the
@@ -76,8 +76,8 @@ int main() {
 ```
 
 :::note
-`C` object -- they point to the respective base subobjects. The compiler generates **thunks** (small
-Adjustment stubs) to correct the `this` pointer when dispatching virtual calls through non-primary
+`C` object -- they point to the respective base subobjects. The [compiler](/glossary/) generates **thunks** (small
+Adjustment stubs) to correct the `this` [pointer](/glossary/) when dispatching virtual calls through non-primary
 Bases.
 :::
 
@@ -88,14 +88,14 @@ Base-class subobject is copied; the derived portion is discarded [N4950 S11.4.5.
 
 ### Formal Definition [N4950 S11.4.5.3]
 
-When an object of class type is copied, the copy operation is defined by the copy constructor or
+When an object of class type is copied, the copy operation is defined by the copy [constructor](/glossary/) or
 Copy assignment operator of the **static type** of the destination. If the static type is a base
 Class and the source object is of a derived type, only the base class subobject is copied. The
 Derived-class members are not copied, and the vptr is set to the base class"s vtable.
 
 ### Proof That Slicing Loses the Dynamic Type
 
-Let `B` be a base class with virtual function `f`And `D` be a derived class that overrides `f`. Let
+Let `B` be a base class with [virtual function](/glossary/) `f`And `D` be a derived class that overrides `f`. Let
 `d` be an object of type `D`. Consider the copy `B b = d;`.
 
 1. The copy constructor of `B` is called (the static type of `b` is `B`).
@@ -106,7 +106,7 @@ Let `B` be a base class with virtual function `f`And `D` be a derived class that
 4. Therefore, `b.f()` dispatches through `B::vtable` and calls `B::f`. Not `D::f`.
 
 This proves that object slicing discards both the derived data members and the overridden virtual
-Function dispatch. The dynamic type of `b` is `B`Regardless of the dynamic type of `d`.
+[Function](/glossary/) dispatch. The dynamic type of `b` is `B`Regardless of the dynamic type of `d`.
 
 ```cpp
 #include <iostream>
@@ -241,14 +241,14 @@ Rectangle: area=20
 | `std::vector&lt;std::unique_ptr&lt;Base&gt;&gt;`   | Heap allocation, unique ownership         | Yes       | Yes                   |
 | `std::vector&lt;std::shared_ptr&lt;Base&gt;&gt;`   | Heap allocation, shared ownership         | Yes       | Yes                   |
 | `std::vector&lt;Base*&gt;`                         | Raw pointers (manual lifetime)            | Manual    | Yes                   |
-| `std::vector&lt;std::variant&lt;A, B, C&gt;&gt;`   | Stack allocation, type-indexed            | Yes       | Yes (not polymorphic) |
+| `std::vector&lt;std::variant&lt;A, B, C&gt;&gt;`   | [Stack](/glossary/) allocation, type-indexed            | Yes       | Yes (not polymorphic) |
 | `std::vector&lt;polymorphic_value&lt;Base&gt;&gt;` | Proposed `std::polymorphic_value` (C++26) | Yes       | Yes                   |
 
 </div>
 
 ## 2.4 Virtual Destructors
 
-If a derived object is deleted through a base-class pointer and the base class's destructor is
+If a derived object is deleted through a base-class pointer and the base class's [destructor](/glossary/) is
 **not** `virtual`. The behavior is undefined [N4950 S11.4.7]:
 
 ### Proof: Why Virtual Destructors Are Necessary [N4950 S11.4.7]
@@ -260,7 +260,7 @@ Destructor selected is determined by the _dynamic type_ of the object.
 1. If `Base::~Base()` is non-virtual and `delete base_ptr` is called where `base_ptr` actually
    points to a `Derived` object, the static type is `Base*`. The compiler generates a direct call to
    `Base::~Base()`.
-2. `Derived::~Derived()` never runs. Resources held by `Derived` (file handles, heap memory, network
+2. `Derived::~Derived()` never runs. Resources held by `Derived` (file handles, [heap memory](/glossary/), network
    connections) are leaked.
 3. By [N4950 S11.4.7], if the static type of the operand of `delete` is different from its dynamic
    type and the static type's destructor is not virtual, the behavior is undefined.
@@ -328,8 +328,8 @@ Construction.
 
 ## 2.5 Pure Virtual Functions and Abstract Classes
 
-A **pure virtual function** is declared using the `= 0` syntax [N4950 S13.4.4]. A class with at
-least one pure virtual function is an **abstract class** -- it cannot be instantiated directly.
+A **[pure virtual function](/glossary/)** is declared using the `= 0` syntax [N4950 S13.4.4]. A class with at
+least one pure virtual function is an **[abstract class](/glossary/)** -- it cannot be instantiated directly.
 
 ```cpp
 #include <iostream>
@@ -618,7 +618,7 @@ int main() {
 ## 2.10 Slicing and Assignment Operators
 
 Object slicing also occurs through assignment. When you assign a `Derived` object to a `Base`
-Variable, the assignment operator of `Base` is invoked, copying only the base subobject:
+[Variable](/glossary/), the assignment operator of `Base` is invoked, copying only the base subobject:
 
 ```cpp
 #include <iostream>
@@ -656,8 +656,8 @@ the copy assignment operator. Both slice.
 
 ## 2.11 Slicing and Exception Objects
 
-When a derived exception type is caught by value as a base exception type, the exception is sliced.
-This is one of the reasons why exceptions should always be caught by reference:
+When a derived [exception](/glossary/) type is caught by value as a base exception type, the exception is sliced.
+This is one of the reasons why exceptions should always be caught by [reference](/glossary/):
 
 ```cpp
 #include <iostream>

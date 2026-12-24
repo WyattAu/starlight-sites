@@ -25,7 +25,7 @@ categories:
 independent tasks that may interleave execution. **Parallelism** means doing many things at once --
 executing tasks simultaneously on multiple CPU cores.
 
-Haskell excels at both because of its pure functional nature: pure functions have no shared mutable
+[Haskell](/glossary/) excels at both because of its pure functional nature: pure functions have no shared mutable
 state, so concurrent execution is inherently safe. The only shared mutable state in Haskell lives in
 monadic contexts (like `IORef` or `MVar`), and Haskell provides safe abstractions for managing it.
 
@@ -249,7 +249,7 @@ conditions, and livelocks that plague lock-based concurrency.
 
 ### TVar: Transactional Variables
 
-`TVar` is a variable that can be read and modified within an STM transaction:
+`TVar` is a variable that can be [read](/glossary/) and modified within an STM transaction:
 
 ```haskell
 import Control.Concurrent.STM
@@ -376,7 +376,7 @@ readTQueue (TQueue readEnd writeEnd) = do
 ### STM Guidelines
 
 1. **Keep transactions short**: Long transactions increase contention and retry overhead
-2. **Only use side effects outside STM**: The `STM` monad must be pure (no IO inside)
+2. **Only use side effects outside STM**: The `STM` [monad](/glossary/) must be pure (no IO inside)
 3. **Use `retry` instead of polling**: Let the runtime wake the transaction when data changes
 4. **Prefer `STM` over `MVar` for complex coordination**: STM composes better than locks
 5. **Avoid `unsafeIOToSTM`**: It breaks the guarantees that STM provides
@@ -683,13 +683,13 @@ ghc -O2 -threaded -rtsopts -with-rtsopts=-N MyProgram.hs
 
 ## Intuition
 
-Haskell concurrency is like a busy restaurant kitchen. Each chef (green thread) works independently, and the head chef (scheduler) coordinates them. Haskell's lightweight threads are like having many part-time chefs: they are cheap to create and can be assigned to different stations as needed.
+Haskell concurrency is like a busy restaurant kitchen. Each chef (green thread) works independently, and the [head](/glossary/) chef (scheduler) coordinates them. Haskell's lightweight threads are like having many part-time chefs: they are cheap to create and can be assigned to different stations as needed.
 
-STM (Software Transactional Memory) is like a bank transaction. You write your changes to a temporary log, and if everything looks good, you commit. If someone else made a conflicting change, you roll back and try again. This atomic approach prevents the kind of data corruption that happens when two people try to update the same record at the same time.
+STM (Software Transactional Memory) is like a bank transaction. You write your changes to a temporary log, and if everything looks good, you commit. If someone else made a conflicting change, you roll back and try again. This atomic approach prevents the [kind](/glossary/) of data corruption that happens when two people try to update the same record at the same time.
 
 ## Cross-References
 
-- [Monads and Functors](/04-monads/1_monads-and-functors/) - How IO monad and STM provide the foundation for composable concurrency
+- [Monads and Functors](/04-monads/1_monads-and-functors/) - How [IO monad](/glossary/) and STM provide the foundation for composable concurrency
 - [Types and Functions](/01-basics/1_types-and-functions/) - How pure functions and immutability simplify concurrent reasoning
 - [Advanced Types](/05-advanced/1_advanced-types/) - How type-level guarantees can enforce thread safety at compile time
 

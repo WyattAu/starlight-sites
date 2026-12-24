@@ -95,7 +95,7 @@ is undesirable because a crash in test #1 prevents running test #100.
 
 ## 2. Catch2 Integration (v3)
 
-Catch2 is favored for its modern syntax, requiring no compilation of test fixtures for simple cases.
+Catch2 is favored for its modern syntax, requiring no [compilation](/glossary/) of test fixtures for simple cases.
 Version 3 (v3) is a significant architectural shift from v2; it is no longer header-only and
 Requires compilation to improve build times.
 
@@ -258,7 +258,7 @@ TEST_F(VectorTest, CapacityPreserved) \{
 \}
 ```
 
-The `TEST_F` macro registers each test as a method of the `VectorTest` class. `SetUp()` runs before
+The `TEST_F` macro registers each test as a method of the `VectorTest` [class](/glossary/). `SetUp()` runs before
 each test, and `TearDown()` runs after each test. Each test gets a fresh instance of the fixture.
 
 ### Catch2 Fixtures

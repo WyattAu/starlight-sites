@@ -17,7 +17,7 @@ categories: ["java"]
 
 ## Interpreter vs JIT Compilation
 
-Java source code is compiled to bytecode (`.class` files) by `javac`. The JVM then has two ways to
+Java source code is compiled to [bytecode](/glossary/) (`.class` files) by `javac`. The JVM then has two ways to
 Execute that bytecode: interpretation and JIT (Just-In-Time) compilation.
 
 **Interpretation** reads each bytecode instruction, decodes it, and executes it. It is simple and
@@ -25,7 +25,7 @@ Portable but slow -- each instruction dispatch has overhead, and there is no opp
 Optimization across instruction boundaries.
 
 **JIT compilation** translates bytecode into native machine code at runtime. The compiled code runs
-At native speed, and the JIT can perform optimizations based on runtime profiling data that a static
+At native speed, and the JIT can perform optimizations based on runtime profiling data that a [static](/glossary/)
 Compiler (like `javac` or a C++ compiler) cannot see.
 
 The JVM starts by interpreting all methods. As a method is executed repeatedly, the JVM's profiling
@@ -102,7 +102,7 @@ might never be called enough times to cross the invocation threshold, but the lo
 Millions of times. The back-edge counter counts each iteration of a loop (each time control jumps
 Back to the loop header).
 
-When the back-edge counter crosses the threshold, the JVM performs **On-Stack Replacement (OSR)**:
+When the back-edge counter crosses the threshold, the JVM performs **On-[Stack](/glossary/) Replacement (OSR)**:
 It compiles the loop body while the loop is still executing and replaces the interpreted loop with
 the compiled version mid-execution. The stack frame is rewritten to continue execution in the
 Compiled code.
@@ -164,11 +164,11 @@ Hot methods with frequent calls are inlined even if they exceed the size limit (
 
 ### Escape Analysis
 
-Escape analysis determines whether an object is accessible outside the method that created it. If an
+Escape analysis determines whether an [object](/glossary/) is accessible outside the method that created it. If an
 Object does not escape (it is only used locally), the JIT can:
 
 1. **Eliminate the allocation entirely** (stack allocation or scalar replacement).
-2. **Remove synchronization** on objects that do not escape (because no other thread can access
+2. **Remove synchronization** on objects that do not escape (because no other [thread](/glossary/) can access
    them).
 3. **Eliminate field accesses** and replace them with local variables.
 
@@ -319,7 +319,7 @@ for (int i = 0; i &lt; data.length; i++) {
 ### When Compiled Code Is Invalidated
 
 The JIT makes assumptions based on profiling data: that a virtual call always targets the same
-Class, that a branch is always taken, that a type check always succeeds. If these assumptions become
+[Class](/glossary/), that a branch is always taken, that a type check always succeeds. If these assumptions become
 Invalid (due to class loading, field modification, or changes in runtime behavior), the compiled
 Code must be **deoptimized**: the JVM discards the compiled native code and reverts to interpreted
 Execution.
@@ -330,7 +330,7 @@ Common triggers:
   code is no longer correct.
 - **Abstract method implementation**: An abstract method was called on a concrete type, and a new
   implementation is loaded.
-- **Interface method dispatch**: A class implements a new interface, changing the dispatch target.
+- **[Interface](/glossary/) method dispatch**: A class implements a new interface, changing the dispatch target.
 - **Field type change**: A field that always contained `String` suddenly contains `Integer`.
 - **OSR entry/exit**: OSR-compiled code may be deoptimized when the loop exits and execution returns
   to the interpreter.
@@ -391,7 +391,7 @@ native-image -H:Name=myapp -cp myapp.jar com.example.Main
 - **No profile-guided optimization**: The AOT compiler does not have runtime profiling data. It
   cannot inline virtual calls that are monomorphic at runtime, cannot eliminate branches that are
   never taken, and cannot perform escape analysis based on actual allocation patterns.
-- **Closed-world assumption**: All classes must be known at build time. Reflection, dynamic proxies,
+- **Closed-world assumption**: All classes must be known at build time. [Reflection](/glossary/), dynamic proxies,
   and classpath scanning require explicit configuration (reflection configs, resource configs, proxy
   configs). This is a significant maintenance burden for frameworks that rely heavily on reflection
   (Spring, Hibernate, Jackson).
@@ -514,14 +514,14 @@ Bars represent methods that consume more CPU time.
 
 ### Java Flight Recorder (JFR)
 
-JFR is built into the JVM and provides production-safe profiling with sub-1% overhead. It records:
+JFR is built into the JVM and provides production-safe profiling with sub-1% overhead. It [records](/glossary/):
 
 - Method profiling (CPU time per method)
 - Allocation profiling (where objects are allocated)
 - GC events (pause times, heap occupancy)
 - I/O operations (file, network)
 - Thread events (blocks, waits, locks)
-- Exception throwing
+- [Exception](/glossary/) throwing
 - JIT compilation events
 
 ```bash
@@ -575,7 +575,7 @@ public void processAnimals(List&lt;Animal&gt; animals) {
 }
 ```
 
-Fix: use sealed interfaces with pattern matching (switch), which the JIT can optimize into a
+Fix: use sealed interfaces with [pattern matching](/glossary/) (switch), which the JIT can optimize into a
 Tableswitch:
 
 ```java
@@ -629,7 +629,7 @@ Compiled (use `-XX:+PrintCompilation`).
   loading and GC interact with JIT compilation
 - [Concurrency](/06-concurrency/concurrency/) -- JIT optimization of concurrent code
 - [Virtual Threads and Structured Concurrency](/08-modern-java/virtual-threads-structured-concurrency/)
-  -- JIT behavior with virtual threads
+  -- JIT behavior with [virtual threads](/glossary/)
 - [Style and Patterns](/07-best-practices/style-and-patterns/) -- writing JIT-friendly code
 
 ## Intuition

@@ -39,7 +39,7 @@ Science at university.
 | Pure: Further Algebra & Functions            | Paper 1 | FP1      | Paper 1 | P1         |
 | Pure: Further Calculus                       | Paper 1 | FP1, FP2 | Paper 1 | P1, P2     |
 | Pure: Polar Coordinates                      | Paper 1 | FP2      |,       | P2         |
-| Pure: Hyperbolic Functions                   | Paper 1 | FP2      | Paper 1 | P2         |
+| Pure: [Hyperbolic Functions](/glossary/)                   | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Differential Equations                 | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Maclaurin & Taylor Series              | Paper 1 | FP2      | Paper 1 | P2         |
 | Pure: Vectors in 3D                          | Paper 1 | FP1      | Paper 1 | P1         |
@@ -60,11 +60,11 @@ Science at university.
 The further pure core extends A Level mathematics into territory that is essential for university
 STEM courses:
 
-- **Complex numbers**, Argand diagrams, De Moivre's theorem, roots of unity, exponential form
+- **Complex numbers**, Argand diagrams, De Moivre's theorem, [roots of unity](/glossary/), exponential form
   $e^{i\theta}$
 - **Matrices**, determinants, inverses, transformations in 2D and 3D, eigenvalues (AQA)
 - **Further algebra**, roots of polynomial equations, partial fractions with irreducible quadratics
-- **Further calculus**, integration by parts (repeated), inverse trigonometric integration, volumes
+- **Further calculus**, [integration by parts](/glossary/) (repeated), inverse trigonometric integration, volumes
   of revolution, parametric differentiation
 - **Polar coordinates**, conversion, sketching curves, area enclosed by polar curves
 - **Hyperbolic functions**, definitions, identities, calculus with $\sinh$, $\cosh$, $\tanh$

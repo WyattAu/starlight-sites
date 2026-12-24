@@ -21,14 +21,14 @@ categories:
 
 ## Classes vs Structs
 
-Swift provides both **classes** (reference types) and **structs** (value types). The choice between
+[Swift](/glossary/) provides both **classes** (reference types) and **structs** (value types). The choice between
 them is a fundamental design decision.
 
 <div class="table-wrap">
 
-| Feature         | Struct                      | Class                           |
+| Feature         | [Struct](/glossary/)                      | [Class](/glossary/)                           |
 | --------------- | --------------------------- | ------------------------------- |
-| Type            | Value type                  | Reference type                  |
+| Type            | [Value type](/glossary/)                  | [Reference type](/glossary/)                  |
 | Assignment      | Copied                      | Shared reference                |
 | Inheritance     | No                          | Yes                             |
 | Deinitialiser   | No                          | Yes (`deinit`)                  |
@@ -371,7 +371,7 @@ class ColoredShape: Shape {
 ## Protocols
 
 Protocols define a **blueprint of methods, properties, and requirements** that conforming types must
-implement. They are central to Swift's protocol-oriented programming paradigm.
+implement. They are central to Swift's [protocol](/glossary/)-oriented programming paradigm.
 
 ### Defining Protocols
 
@@ -717,7 +717,7 @@ unit4B = nil
 
 ### weak vs unowned
 
-- **`weak`**: Optional, reference can become nil at any time. Use when the referenced object might
+- **`weak`**: [Optional](/glossary/), reference can become nil at any time. Use when the referenced object might
   be deallocated before the reference.
 - **`unowned`**: Non-optional, reference is assumed to never become nil during its lifetime. Use
   when the referenced object outlives the reference. Accessing a deallocated `unowned` reference
@@ -848,7 +848,7 @@ struct APIClient {
 
 ### Example 2: Value Type with Copy-on-Write
 
-**Problem:** Implement a custom collection type that demonstrates copy-on-write semantics.
+**Problem:** Implement a custom collection type that demonstrates [copy-on-write](/glossary/) semantics.
 
 ```swift
 struct UniqueCollection<Element: Equatable> {
@@ -885,7 +885,7 @@ print(a.count)  // 4
 print(b.count)  // 3 (unchanged)
 ```
 
-**Explanation:** `isKnownUniquelyReferenced` checks if the underlying array has only one reference. If so, mutation is done in-place. If shared, a copy is made first. This gives value type semantics with efficient sharing, similar to Swift's standard library collections.
+**Explanation:** `isKnownUniquelyReferenced` checks if the underlying [array](/glossary/) has only one reference. If so, mutation is done in-place. If shared, a copy is made first. This gives value type semantics with efficient sharing, similar to Swift's standard library collections.
 
 ---
 

@@ -41,8 +41,8 @@ JNI mechanism with a type-safe, allocation-tracking API that is practically usab
 | Component            | Purpose                                              | Status               |
 | -------------------- | ---------------------------------------------------- | -------------------- |
 | Graal JIT Compiler   | Replaces C2 as an advanced JIT compiler              | Production (JDK 17+) |
-| Native Image         | AOT compilation to standalone executables            | Production (JDK 22+) |
-| Polyglot Runtime     | Run JavaScript, Python, Ruby, R, LLVM alongside Java | Community Edition    |
+| Native Image         | [AOT compilation](/glossary/) to standalone executables            | Production (JDK 22+) |
+| Polyglot Runtime     | Run JavaScript, Python, Ruby, R, [LLVM](/glossary/) alongside Java | Community Edition    |
 | Truffle Framework    | API for building high-performance language runtimes  | Production           |
 | VisualVM Integration | Profiling and diagnostics for Graal-compiled code    | Production           |
 
@@ -64,7 +64,7 @@ Compilation strategy starts with the interpreter, promotes hot methods through C
 Compiles with C2 for maximum throughput.
 
 Graal is a replacement for C2 written in Java. It is itself a Java program that compiles Java
-Bytecode to machine code. Being written in Java means Graal benefits from the same JVM optimizations
+[Bytecode](/glossary/) to machine code. Being written in Java means Graal benefits from the same JVM optimizations
 it produces, and its codebase is far more approachable for contributors than C2 (which is written in
 C++).
 
@@ -356,7 +356,7 @@ Image heap. The total memory footprint is 30-50 MB for a typical Spring Boot app
 to 200-500 MB on HotSpot.
 
 The image heap is stored in the executable's data segment and mapped into memory at process start.
-Objects in the image heap are not subject to garbage collection (they are effectively immortal),
+Objects in the image heap are not subject to [garbage collection](/glossary/) (they are effectively immortal),
 Which reduces GC pressure at runtime.
 
 ### Peak Throughput Tradeoffs
@@ -1013,7 +1013,7 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 
 ## Record Patterns and Pattern Matching
 
-Record patterns and pattern matching for switch are covered in depth in
+Record patterns and [pattern matching](/glossary/) for switch are covered in depth in
 [Records, Sealed Classes, and Pattern Matching](/java/08-modern-java/records-sealed-patterns/).
 This section provides a condensed reference.
 

@@ -18,7 +18,7 @@ description: "REST APIs are stateless by design: each request must contain all i
 ## REST API Security Fundamentals
 
 REST APIs are stateless by design: each request must contain all information needed for
-Authentication and authorization. The server does not maintain session state between requests.
+[Authentication](/glossary/) and [authorization](/glossary/). The server does not maintain session state between requests.
 
 ### Stateless Authentication Per Request
 
@@ -52,7 +52,7 @@ def validate_api_key():
 ```
 
 :::caution
-User or rotated. Use them only for server-to-server communication where OAuth 2.0 is Impractical.
+User or rotated. Use them only for server-to-server communication where [OAuth](/glossary/) 2.0 is Impractical.
 Prefer OAuth 2.0 Bearer tokens for user-facing APIs.
 
 ### Bearer Tokens
@@ -139,7 +139,7 @@ server {
 | Method       | Security Level | Best For                          |
 | ------------ | -------------- | --------------------------------- |
 | API Key      | Low            | Internal services, prototyping    |
-| Bearer Token | High           | User-facing APIs, microservices   |
+| Bearer [Token](/glossary/) | High           | User-facing APIs, microservices   |
 | HMAC         | High           | API gateways, financial APIs      |
 | mTLS         | Very High      | Service mesh, zero-trust networks |
 
@@ -675,7 +675,7 @@ linked above.
 
 ## Intuition
 
-Network security operates like a medieval castle with multiple defensive layers. Firewalls act as the outer walls, filtering traffic based on rules. Encryption wraps data in protective armor during transit. The principle of defense-in-depth means that if one layer fails, others continue protecting. Understanding how packets travel through these layers helps you see where vulnerabilities exist and how to close them.
+Network security operates like a medieval castle with multiple defensive layers. Firewalls act as the outer walls, filtering traffic based on rules. [Encryption](/glossary/) wraps data in protective armor during transit. The principle of defense-in-depth means that if one layer fails, others continue protecting. Understanding how packets travel through these layers helps you see where vulnerabilities exist and how to close them.
 
 ## Cross-References
 

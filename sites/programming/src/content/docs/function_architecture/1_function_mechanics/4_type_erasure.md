@@ -21,13 +21,13 @@ categories:
 
 ## Type Erasure: Function Pointers, std::function, std::move_only_function
 
-Type erasure allows heterogeneous callables to be stored and invoked through a uniform interface.
-This section covers the progression from raw function pointers to `std::function` and the C++23
+Type erasure allows heterogeneous callables to be stored and invoked through a uniform [interface](/glossary/).
+This section covers the progression from raw [function](/glossary/) pointers to `std::function` and the C++23
 `std::move_only_function`.
 
 ## 4.1 Function Pointers
 
-A function pointer is the most primitive type-erased callable. It stores the address of a free
+A function pointer is the most [primitive type](/glossary/)-erased callable. It stores the address of a free
 Function or a `static` member function. It has zero overhead beyond the pointer indirection itself.
 
 ```cpp
@@ -56,9 +56,9 @@ int main() {
 }
 ```
 
-**Limitations**: Function pointers cannot capture state. They cannot point to non-static member
+**Limitations**: Function pointers cannot capture [state](/glossary/). They cannot point to non-static member
 Functions (those require a `this` pointer), and they cannot point to lambdas that capture anything
-(the closure type is not convertible to a function pointer unless the lambda is stateless).
+(the [closure](/glossary/) type is not convertible to a function pointer unless the lambda is stateless).
 
 ### Stateless Lambda to Function Pointer Conversion
 
@@ -83,7 +83,7 @@ int main() {
 ```
 
 This is the one case where a lambda and a function pointer intersect. The closure type for a
-Stateless lambda has no non-static data members, so its size is 1 byte (the minimum object size in
+Stateless lambda has no non-static data members, so its size is 1 byte (the minimum [object](/glossary/) size in
 C++), and it is convertible to a function pointer pointing to its `operator()`.
 
 ## 4.2 `std::function<R(Args...)>` [N4950 §22.10]
@@ -154,7 +154,7 @@ Default callable.
 ## 4.3 Small Buffer Optimization (SBO)
 
 `std::function` allocates a small internal buffer (implementation-defined, commonly 16–24 Bytes on
-x86-64). If the stored callable fits within this buffer, no heap allocation occurs. This is The
+x86-64). If the stored callable fits within this buffer, no [heap](/glossary/) allocation occurs. This is The
 **Small Buffer Optimization**.
 
 ```cpp
@@ -283,7 +283,7 @@ int main() {
 
 :::note
 Owns exclusive resources (file handles, network connections, GPU buffers). It enables zero-overhead
-Move semantics where `std::function` would force a costly shared_ptr wrapping.
+Move [semantics](/glossary/) where `std::function` would force a costly shared_ptr wrapping.
 :::
 
 ### `std::move_only_function` with `noexcept` Qualification
@@ -404,7 +404,7 @@ Uses the following representation:
 
 | Scenario                        | Size        | Contents                                           |
 | :------------------------------ | :---------- | :------------------------------------------------- |
-| Single inheritance, non-virtual | 8 bytes     | Function pointer only                              |
+| Single [inheritance](/glossary/), non-virtual | 8 bytes     | Function pointer only                              |
 | Multiple inheritance            | 16 bytes    | Function pointer + this-adjustment offset          |
 | Virtual inheritance             | 16-24 bytes | Function pointer + vtable offset + this-adjustment |
 
@@ -662,7 +662,7 @@ the `FunctionRef`.
 
 ## Intuition
 
-**Type erasure is like a universal remote control:** Your TV, DVD player, and sound system all have different interfaces, but a universal remote can control all of them through a single set of buttons. Type erasure does the same thing for callables, function pointers, lambdas, and functors all have different types, but `std::function` provides a single interface. The type information is "erased" at compile time, and a virtual dispatch (the remote's signal) handles the runtime selection.
+**Type erasure is like a universal remote control:** Your TV, DVD player, and sound system all have different interfaces, but a universal remote can control all of them through a single set of buttons. Type erasure does the same thing for callables, function pointers, lambdas, and functors all have different types, but `std::function` provides a single interface. The type information is "erased" at compile time, and a virtual dispatch (the remote's signal) handles the [runtime](/glossary/) selection.
 
 **Why it matters:** Type erasure lets you store heterogeneous callables in a single container and invoke them through a uniform interface. Without it, you'd need separate containers for each callable type or use raw function pointers (losing state). `std::function` is the most common type-erased callable, but `std::move_only_function` (C++23) is the modern replacement for move-only types.
 
@@ -700,8 +700,8 @@ int main() {
 ### 2. Indirect Call Prevents Inlining
 
 `std::function` always performs an indirect call through a function pointer (or vtable). The
-Compiler cannot inline the callable's body through `std::function`. If performance is critical and
-the callable type is known at the call site, pass the callable as a template parameter:
+[Compiler](/glossary/) cannot inline the callable's body through `std::function`. If performance is critical and
+the callable type is known at the call site, pass the callable as a template [parameter](/glossary/):
 
 ```cpp
 #include <cstdio>

@@ -1166,7 +1166,7 @@ The project is viable for discount rates up to approximately 14%. The IRR is app
 ### Distributional Weighting
 
 Standard CBA weights all costs and benefits equally regardless of who receives them.
-**Distributional Weighting** assigns higher weights to benefits accruing to disadvantaged groups:
+**Distributional [Weighting](/glossary/)** assigns higher weights to benefits accruing to disadvantaged groups:
 
 \text{Weighted NPV} = \sum_{t=0}^{T} \sum_{g=1}^{G} w_g \cdot \frac{B_{g,t} - C_{g,t}}{(1 + r)^t}
 

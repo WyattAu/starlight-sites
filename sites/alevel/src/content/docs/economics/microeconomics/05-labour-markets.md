@@ -77,7 +77,7 @@ $$
 
 1. **Substitutability**: more substitutes for labour $\Rightarrow$ more elastic
 2. **Proportion of labour costs**: higher share of labour in total costs $\Rightarrow$ more elastic
-3. **Price elasticity of demand for the product**: more elastic product demand $\Rightarrow$ more
+3. **Price [elasticity](/glossary/) of demand for the product**: more elastic product demand $\Rightarrow$ more
    elastic labour demand (derived demand)
 4. **Time period**: longer time horizon $\Rightarrow$ more elastic (firms can reorganise production)
 
@@ -94,7 +94,7 @@ $$
 
 Where $V$ is non-labour income.
 
-The **opportunity cost of leisure** is the wage rate $w$ (each hour of leisure costs $w$ in foregone
+The **[opportunity cost](/glossary/) of leisure** is the wage rate $w$ (each hour of leisure costs $w$ in foregone
 Earnings).
 
 ### 2.2 Income and Substitution Effects
@@ -1424,7 +1424,7 @@ may drive platforms underground or offshore, leaving workers with no protection 
 
 - [Macroeconomic Performance](/economics/macro/macroeconomic-performance/) -- Employment and unemployment statistics are key macroeconomic indicators derived from labour market data.
 - [Macroeconomic Policy Debates](/economics/macro/macroeconomic-policy-debates/) -- Keynesian and monetarist views on unemployment policy directly relate to labour market theory.
-- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Labour market reforms are a central supply-side policy for reducing structural unemployment.
+- [Supply-Side Policy](/economics/macro/supply-side-policy/) -- Labour market reforms are a central [supply-side policy](/glossary/) for reducing structural unemployment.
 - [Market Failure and Government Intervention](/economics/microeconomics/market-failure/) -- Minimum wages and trade unions represent government intervention in labour markets to address monopsony power.
 :::
 

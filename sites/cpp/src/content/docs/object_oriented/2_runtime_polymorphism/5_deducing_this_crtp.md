@@ -21,7 +21,7 @@ categories:
 
 ## Explicit Object Parameters (Deducing This) and CRTP Replacement
 
-C++23 introduces **explicit object parameters** (deducing this), which eliminates the need for the
+C++23 introduces **explicit [object](/glossary/) parameters** (deducing this), which eliminates the need for the
 Curiously Recurring Template Pattern (CRTP) in most cases. This section covers the CRTP pattern, the
 New `this` parameter syntax, value category preservation, and practical patterns for fluent APIs and
 Mixin classes.
@@ -29,12 +29,12 @@ Mixin classes.
 ## 5.1 The CRTP Pattern
 
 The **Curiously Recurring Template Pattern (CRTP)** is a compile-time technique where a derived
-Class passes itself as a template parameter to its base class. It enables static polymorphism -- the
+[Class](/glossary/) passes itself as a template parameter to its base class. It enables static [polymorphism](/glossary/) -- the
 Base class can call methods on the derived class without virtual dispatch [N4950 S13.3.3].
 
 ### Formal Definition
 
-CRTP is defined as follows: given a class template `Base&lt;Derived&gt;`A derived class `Derived`
+CRTP is defined as follows: given a [class template](/glossary/) `Base&lt;Derived&gt;`A derived class `Derived`
 Inherits from `Base&lt;Derived&gt;`. The base class template can
 `static_cast&lt;const Derived\&>(*this)` to access the derived class"s interface. Because `Derived`
 Is a template parameter, the cast is resolved at compile time, and the call to `Derived`'s method is
@@ -97,9 +97,9 @@ Let `Base&lt;Derived&gt;` be a CRTP base, and let `Derived` inherit from `Base&l
 
 1. `*this` has static type `Base&lt;Derived&gt;`. The `static_cast` to `const Derived\&` is valid
    because `Derived` inherits from `Base&lt;Derived&gt;` [N4950 S7.6.2.9].
-2. The call to `g()` on a reference of static type `const Derived\&` resolves to `Derived::g()` by
+2. The call to `g()` on a [reference](/glossary/) of static type `const Derived\&` resolves to `Derived::g()` by
    ordinary overload resolution. No virtual dispatch is involved because `g()` is not virtual.
-3. The compiler knows the exact type `Derived` at the point of instantiation, so it can inline
+3. The [compiler](/glossary/) knows the exact type `Derived` at the point of instantiation, so it can inline
    `Derived::g()` into `Base&lt;Derived&gt;::f()`.
 
 Therefore, CRTP achieves static dispatch with zero runtime overhead (no vtable lookup, no
@@ -117,8 +117,8 @@ Indirection). The cost is compile-time instantiation of the template for each de
 ## 5.2 C++23 Deducing This
 
 C++23 introduces **explicit object parameters** (also called "deducing this") [N4950 S11.4.8.3]. A
-Member function can declare its object parameter explicitly using the `this` keyword in the
-Parameter list:
+Member [function](/glossary/) can declare its object parameter explicitly using the `this` keyword in the
+Parameter [list](/glossary/):
 
 ```cpp
 #include <iostream>
@@ -204,11 +204,11 @@ Deducing `Self` as the type of `s` (with cv-qualifiers). The call `s.f(args)` is
 | **Boilerplate**              | High: each derived class repeats the template arg | Low: derived classes just inherit            |
 | **Compile-time poly**        | Yes                                               | Yes                                          |
 | **Requires template base**   | Yes                                               | No                                           |
-| **Value category**           | Can only bind to lvalues (const\&)                | Can preserve value category (`auto&&``auto`) |
+| **Value category**           | Can only bind to lvalues ([const](/glossary/)\&)                | Can preserve value category (`auto&&``auto`) |
 | **Standard**                 | C++98                                             | C++23                                        |
 | **Heterogeneous containers** | No (each `Base&lt;D&gt;` is a distinct type)      | No (each `Self` is a distinct type)          |
 | **Can be virtual**           | No (the base is a template)                       | No (template parameter deduction is static)  |
-| **`this` pointer access**    | Yes (standard member function)                    | No (use `self` parameter instead)            |
+| **`this` [pointer](/glossary/) access**    | Yes (standard member function)                    | No (use `self` parameter instead)            |
 
 </div>
 
@@ -246,7 +246,7 @@ int main() {
 The `Self&&` parameter deduces to:
 
 - `Counter&` when called on an lvalue (preserving the lvalue reference).
-- `Counter&&` when called on an rvalue (preserving the rvalue reference, enabling move semantics).
+- `Counter&&` when called on an rvalue (preserving the [rvalue reference](/glossary/), enabling [move semantics](/glossary/)).
 
 This is impossible with CRTP, which can only bind to `const Derived&` or `Derived&` -- it cannot
 Distinguish between lvalue and rvalue receivers.
@@ -422,7 +422,7 @@ Standards, or when explicit template instantiation control is needed.
 ## 5.7 CRTP Use Cases: Static Interface Pattern
 
 CRTP (and by extension deducing this) is commonly used to enforce a compile-time interface. Unlike
-Virtual functions, this pattern produces a compile-time error if a derived class does not provide
+Virtual functions, this pattern produces a [compile-time error](/glossary/) if a derived class does not provide
 the required methods:
 
 ```cpp
@@ -544,7 +544,7 @@ with the added ability to distinguish rvalue receivers.
 
 ## 5.10 Deducing This and Multiple Inheritance
 
-Deducing this interacts with multiple inheritance in a way that requires careful attention. Because
+Deducing this interacts with multiple [inheritance](/glossary/) in a way that requires careful attention. Because
 `Self` is deduced as the **most-derived type**, a deducing-this member function in a base class has
 Access to the complete object, including members of sibling bases:
 
@@ -582,7 +582,7 @@ knowledge of the derived class's inheritance chain.
 ## 5.11 Deducing This: ABI and Name Mangling
 
 Deducing this is a pure compile-time mechanism. It does not affect ABI or name mangling. A deducing-
-This member function is mangled as if it were a free function template. For example:
+This member function is mangled as if it were a free [function template](/glossary/). For example:
 
 ```cpp
 struct Foo {
@@ -596,7 +596,7 @@ Rather than a traditional member function `Foo::bar()`. This means:
 
 1. **Binary compatibility:** Code compiled with deducing this cannot be linked against code compiled
    without it (different mangling). However, this is only relevant if you are sharing object files
-   across compilation units compiled with different compiler versions or different language
+   across [compilation](/glossary/) units compiled with different compiler versions or different language
    standards.
 2. **vtable interaction:** Deducing-this functions are never virtual. They cannot be placed in a
    vtable because the `Self` type is resolved at the call site, not through dynamic dispatch. This
@@ -746,7 +746,7 @@ CRTP is a compile-time trick where a derived class passes itself as a template p
 When working with deducing this and crtp, follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

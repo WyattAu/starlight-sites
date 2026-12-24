@@ -25,7 +25,7 @@ C++ provides low-level character types for Unicode but minimal high-level text p
 
 ## Unicode Support
 
-C++ provides several character types for Unicode support and `u8` string literals for UTF-8 text.
+C++ provides several character types for Unicode support and `u8` [string](/glossary/) literals for UTF-8 text.
 However, the standard library provides minimal high-level Unicode text processing --- operations
 like case conversion, collation, normalization, and grapheme cluster segmentation require external
 Libraries. This section covers the character types, UTF-8 encoding, string literals, common
@@ -53,7 +53,7 @@ Distinct from both `unsigned char` and `char`Preventing accidental implicit conv
 
 ### UTF-8 Encoding
 
-UTF-8 is a variable-width encoding that represents every Unicode code point using 1 to 4 bytes
+UTF-8 is a [variable](/glossary/)-width encoding that represents every Unicode code point using 1 to 4 bytes
 [Unicode Standard, §3.9]:
 
 <div class="table-wrap">
@@ -169,7 +169,7 @@ Family emoji (U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466) is encoded a
 With zero-width joiners between them.
 
 :::caution
-Count, or grapheme cluster count. There is no standard library function to count code points or
+Count, or grapheme cluster count. There is no standard library [function](/glossary/) to count code points or
 Grapheme clusters. For production Unicode text processing, use a library like ICU, libunifex, or
 `std::text` (proposed for standardization).
 :::
@@ -457,7 +457,7 @@ Unicode defines four normalization forms [Unicode Standard, §3.11]:
 
 <div class="table-wrap">
 
-| Form | Algorithm                                     | Use Case                                             |
+| Form | [Algorithm](/glossary/)                                     | Use Case                                             |
 | :--- | :-------------------------------------------- | :--------------------------------------------------- |
 | NFC  | Canonical Decomposition, then Composition     | Web text, general interchange                        |
 | NFD  | Canonical Decomposition                       | Internal processing, comparison                      |

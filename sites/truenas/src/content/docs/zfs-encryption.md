@@ -23,9 +23,9 @@ categories:
 
 ## ZFS Encryption Overview
 
-**Definition.** ZFS native encryption is a dataset-level encryption mechanism integrated into the
+**Definition.** [ZFS native encryption](/glossary/) is a [dataset](/glossary/)-level [encryption](/glossary/) mechanism integrated into the
 ZFS storage stack, introduced in OpenZFS 0.8 (ZoL 0.8.0, FreeBSD 12.0). It encrypts data and
-Metadata at the block level before it is written to the pool, transparently decrypting on read.
+[Metadata](/glossary/) at the block level before it is written to the pool, transparently decrypting on read.
 Unlike dm-crypt/LUKS, which operates at the block device layer below ZFS, native ZFS encryption is
 Aware of ZFS data structures and operates within the DMU (Data Management Unit).
 
@@ -38,10 +38,10 @@ Aware of ZFS data structures and operates within the DMU (Data Management Unit).
 | Encryption granularity   | Per-dataset               | Per-block device         |
 | Key management scope     | Dataset hierarchy aware   | Volume-level only        |
 | Send/receive integration | Raw mode preserves crypto | Not integrated           |
-| Snapshot encryption      | Inherited automatically   | Full volume encrypted    |
-| Deduplication support    | Per-dataset keys          | Single key per volume    |
+| [Snapshot](/glossary/) encryption      | Inherited automatically   | Full volume encrypted    |
+| [Deduplication](/glossary/) support    | Per-dataset keys          | Single key per volume    |
 | Changing encryption      | Per-dataset rekey         | Requires full re-encrypt |
-| TrueNAS integration      | Full GUI support          | Manual setup             |
+| [TrueNAS](/glossary/) integration      | Full GUI support          | Manual setup             |
 | Boot from encrypted pool | Supported (with key load) | Supported                |
 | Multiple encryption keys | Different keys per child  | Single key per volume    |
 
@@ -67,8 +67,8 @@ graph TD
     F --> G[Write to Pool]
 ```
 
-The order matters. Compression is applied before encryption because encrypted data is effectively
-Random and cannot be compressed. The checksum is computed on the encrypted data (not the plaintext),
+The order matters. [Compression](/glossary/) is applied before encryption because encrypted data is effectively
+Random and cannot be compressed. The [checksum](/glossary/) is computed on the encrypted data (not the plaintext),
 Which means scrubbing verifies the integrity of the encrypted ciphertext.
 
 ### Encryption at Rest vs. Encryption in Transit
@@ -100,7 +100,7 @@ Encryption operates, what keys are used, and where keys are stored.
 | Property         | Values                                                                         | Default | Set At                | Description                                 |
 | ---------------- | ------------------------------------------------------------------------------ | ------- | --------------------- | ------------------------------------------- |
 | `encryption`     | on, off, aes-256-gcm, aes-128-gcm, aes-256-ccm, chacha20-poly1305, aes-256-xts | off     | Dataset creation only | Encryption algorithm or on/off toggle       |
-| `keyformat`      | none, passphrase, hex, raw                                                     | none    | Dataset creation only | Format of the encryption key                |
+| `keyformat`      | none, passphrase, hex, raw                                                     | none    | Dataset creation only | Format of the [encryption key](/glossary/)                |
 | `keylocation`    | prompt, file:///path, <https://server/path>                                      | prompt  | Dataset creation only | Where to read the encryption key from       |
 | `pbkdf2iters`    | Integer (iterations)                                                           | 350000  | Dataset creation only | PBKDF2 iterations for passphrase stretching |
 | `encryptionroot` | Read-only (dataset path)                                                       | -       | Inherited             | The root dataset that holds the master key  |
@@ -350,7 +350,7 @@ The `keylocation` property specifies where ZFS finds the encryption key:
 | `prompt`                    | Prompts on stdin at key load time         | Passphrase, interactive use  |
 | `file:///absolute/path`     | Reads key from a local file               | Automated key loading        |
 | `file:///path/to/directory` | For encryptionroot: reads child key files | Multi-dataset key management |
-| `https://server/path`       | Fetches key from an HTTPS URL             | Remote key server            |
+| `https://server/path`       | Fetches key from an [HTTPS](/glossary/) URL             | Remote key server            |
 
 </div>
 
@@ -874,7 +874,7 @@ This topic is covered in detail in the Send and Receive section below. Key point
 Scrubbing reads all data and verifies checksums. For encrypted datasets, the checksum is computed on
 the ciphertext (the encrypted block). This means:
 
-- Scrub verifies the integrity of the encrypted data, not the plaintext.
+- [Scrub](/glossary/) verifies the integrity of the encrypted data, not the plaintext.
 - Scrub does not need the encryption key loaded to verify checksums.
 - Scrub can detect and repair corrupted ciphertext blocks from redundancy.
 
@@ -1060,7 +1060,7 @@ ssh backup-server "zfs send -Rw backup/offsite@monthly-2026-04" | \
 
 When backing up encrypted datasets to cloud storage, you have two options:
 
-**Option 1: ZFS native encryption + raw send to a local backup pool, then cloud sync.**
+**Option 1: ZFS native encryption + raw send to a local backup pool, then [cloud sync](/glossary/).**
 
 The cloud sync uploads encrypted data. The cloud provider cannot read the data.
 
@@ -1210,7 +1210,7 @@ ZFS encryption has two internal key wrapping formats: `crypt` (legacy) and `cryp
 
 </div>
 
-The `crypt2` format (available since OpenZFS 2.1 / TrueNAS SCALE 22.02) supports both 128-bit and
+The `crypt2` format (available since OpenZFS 2.1 / [TrueNAS SCALE](/glossary/) 22.02) supports both 128-bit and
 256-bit key lengths and uses HKDF (HMAC-based Key Derivation Function) for key wrapping, which is
 more efficient and secure than PBKDF2 for this purpose. New encrypted datasets on TrueNAS SCALE use
 `crypt2` by default.

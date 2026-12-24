@@ -22,8 +22,8 @@ categories:
 
 ## Number Sets and Sequences
 
-This topic covers number systems, set theory, sequences, series, and financial mathematics. These
-concepts underpin much of the algebra and calculus in the Leaving Certificate course.
+This topic covers number systems, set theory, [sequences](/glossary/), [series](/glossary/), and [financial mathematics](/glossary/). These
+concepts underpin much of the [algebra](/glossary/) and [calculus](/glossary/) in the [Leaving Certificate](/glossary/) course.
 
 ## Number Systems
 
@@ -657,7 +657,7 @@ See the examples integrated throughout the sections above.
 2. **Sum to infinity** only converges when $|r| \lt 1$. If $|r| \ge 1$ The sum diverges.
 3. **Financial mathematics** -- ensure the rate and time period match (e.g., annual rate with annual
    compounding, or monthly rate with monthly compounding).
-4. **Limits** -- always divide by the highest power of $n$ in both numerator and denominator.
+4. **[Limits](/glossary/)** -- always divide by the highest power of $n$ in both numerator and denominator.
 5. **Sigma notation** -- be careful with the lower and upper limits. $\sum_{r=1}^{n} 1 = n$ Not $1$.
 6. **Set notation** -- do not confuse $\subset$ (subset) with $\in$ (element of).
 7. **Proof by contradiction** -- always state the assumption, derive a contradiction, and state what

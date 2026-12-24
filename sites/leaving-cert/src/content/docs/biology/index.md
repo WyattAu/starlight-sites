@@ -21,7 +21,7 @@ categories:
 
 ## Irish LC Biology
 
-Leaving Certificate Biology explores cells, ecology, genetics, plants, and human body systems. The
+[Leaving Certificate](/glossary/) Biology explores cells, [ecology](/glossary/), [genetics](/glossary/), plants, and [human body](/glossary/) systems. The
 course covers a wide range of biological concepts from molecular to ecosystem level, with
 significant emphasis on mandatory practical activities.
 
@@ -29,7 +29,7 @@ significant emphasis on mandatory practical activities.
 
 ### Cell Biology
 
-Cell structure, membrane transport, cell division, enzymes, and respiration.
+Cell structure, membrane transport, cell division, [enzymes](/glossary/), and [respiration](/glossary/).
 
 → **[Full notes](/biology/1-cell/cell/)**
 
@@ -47,7 +47,7 @@ Mendelian genetics, DNA, mutations, natural selection, and evidence for evolutio
 
 ### Plant Biology
 
-Plant structure, photosynthesis, transport, reproduction, and plant responses.
+Plant structure, [photosynthesis](/glossary/), transport, reproduction, and plant responses.
 
 → **[Full notes](/biology/4-plant-biology/plant-biology/)**
 
@@ -71,7 +71,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -177,7 +177,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by [energy](/glossary/) from food or sunlight. Understanding how structures relate to [functions](/glossary/), like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 

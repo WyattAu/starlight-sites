@@ -34,7 +34,7 @@ Twentieth-century literature is assessed across all major A-Level exam boards as
 
 ### Context
 
-Modernism emerged from the convergence of several forces: the trauma of the First World War, Freud's theories of the unconscious, Einstein's relativity, and the rapid urbanisation of European society. Modernist writers rejected Victorian realism in favour of formal experimentation, fragmentation, and subjective perception. The movement was significantly influenced by Imagism, the Vorticist movement, and the work of European writers such as Joyce and Kafka.
+Modernism emerged from the convergence of several forces: the trauma of the First World War, Freud's theories of the unconscious, Einstein's relativity, and the rapid [urbanisation](/glossary/) of European society. Modernist writers rejected Victorian realism in favour of formal experimentation, fragmentation, and subjective perception. The movement was significantly influenced by Imagism, the Vorticist movement, and the work of European writers such as Joyce and Kafka.
 
 ### Virginia Woolf (1882-1941)
 
@@ -120,12 +120,12 @@ Postcolonial literature examines the cultural, psychological, and political lega
 
 - **AO1**: Demonstrate knowledge of form, structure, and language across prose, poetry, and drama.
 - **AO2**: Focus on how techniques such as stream of consciousness, fragmentation, and unreliable narration shape meaning.
-- **AO3**: Contextualise within the specific historical moment: modernism's response to WWI, post-war fiction's engagement with totalitarianism and nuclear anxiety, contemporary writing's postcolonial concerns.
+- **AO3**: Contextualise within the specific historical moment: modernism's response to WWI, post-war fiction's engagement with [totalitarianism](/glossary/) and nuclear anxiety, contemporary writing's postcolonial concerns.
 - **AO4**: Draw connections between texts across the twentieth century and earlier periods.
 
 ## Common Mistakes
 
-**Confusing the narrator's perspective with the author's views:** The narrator is a construct within the text, not the author. An unreliable narrator (e.g., Stevens in _The Remains of the Day_) may express views that Fitzgerald, Ishiguro, or Atwood deliberately contradict through irony, structure, or other characters. Always distinguish between narrator and author.
+**Confusing the narrator's perspective with the author's views:** The narrator is a construct within the text, not the author. An [unreliable narrator](/glossary/) (e.g., Stevens in _The Remains of the Day_) may express views that Fitzgerald, Ishiguro, or Atwood deliberately contradict through irony, structure, or other characters. Always distinguish between narrator and author.
 
 **Using context as a list of facts rather than integrated analysis:** Dropping in historical dates or biographical details without connecting them to the text's language and form earns minimal marks. Context should illuminate your analysis of how meaning is created, not replace it. For example, mentioning post-war disillusionment is only useful if you show how it shapes specific word choices or structural decisions.
 

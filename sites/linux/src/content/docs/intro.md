@@ -16,7 +16,7 @@ description: "Study notes for Introduction to Linux with worked examples, practi
 
 ## What is Linux
 
-Linux is a **Unix-like operating system kernel** first released by Linus Torvalds in 1991. When
+Linux is a **Unix-like operating system [kernel](/glossary/)** first released by Linus Torvalds in 1991. When
 People say "Linux" in practice, they almost always mean a **Linux distribution**, the kernel
 Bundled with GNU userland, init systems, package managers, and thousands of user-space utilities.
 The kernel itself is just one component; the rest of the system is what makes it usable.
@@ -51,7 +51,7 @@ graph TD
 ## Kernel Architecture
 
 The Linux kernel is a **monolithic kernel** with loadable modules. Unlike microkernels (Mach, MINIX)
-Which move most services into user space, Linux runs device drivers, file system implementations,
+Which move most services into user space, Linux runs device drivers, [file system](/glossary/) implementations,
 And network protocols in kernel mode. This design trades fault isolation for performance, a buggy
 Driver can crash the kernel, but system call overhead is minimal because there is no user-kernel
 Context switch for kernel-internal operations.
@@ -62,13 +62,13 @@ Key subsystems:
 
 | Subsystem             | Responsibility                                         |
 | --------------------- | ------------------------------------------------------ |
-| **Process Scheduler** | CFS (Completely Fair Scheduler), real-time scheduling  |
+| **[Process](/glossary/) Scheduler** | CFS (Completely Fair Scheduler), real-time scheduling  |
 | **Memory Management** | Virtual memory, page tables, SLUB/SLAB allocators, OOM |
 | **VFS**               | Virtual File System, abstracts file system operations |
 | **Network Stack**     | TCP/IP, netfilter, routing, socket layer               |
 | **Device Model**      | `sysfs``udev`Driver model, `kobject` hierarchy         |
-| **IPC**               | Pipes, shared memory, signals, `epoll``eventfd`        |
-| **Security**          | SELinux, AppArmor, capabilities, seccomp, audit        |
+| **IPC**               | Pipes, shared memory, [signals](/glossary/), `epoll``eventfd`        |
+| **Security**          | SELinux, [AppArmor](/glossary/), capabilities, seccomp, audit        |
 
 </div>
 
@@ -97,12 +97,12 @@ graph LR
 
 <div class="table-wrap">
 
-| Family  | Package Format | Package Manager | Init System | Typical Use Case              |
+| Family  | Package Format | [Package Manager](/glossary/) | Init System | Typical Use Case              |
 | ------- | -------------- | --------------- | ----------- | ----------------------------- |
-| Debian  | `.deb`         | APT             | systemd     | Servers, desktops, containers |
+| Debian  | `.deb`         | APT             | [systemd](/glossary/)     | Servers, desktops, containers |
 | Red Hat | `.rpm`         | DNF             | systemd     | Enterprise servers            |
-| Arch    | `.pkg.tar.zst` | pacman          | systemd     | Power users, rolling release  |
-| Alpine  | `.apk`         | apk             | OpenRC      | Docker containers             |
+| Arch    | `.pkg.tar.zst` | [pacman](/glossary/)          | systemd     | Power users, rolling release  |
+| Alpine  | `.apk`         | apk             | OpenRC      | [Docker](/glossary/) containers             |
 | SUSE    | `.rpm`         | zypper          | systemd     | Enterprise, SAP workloads     |
 
 </div>
@@ -112,8 +112,8 @@ graph LR
 Linux is the dominant operating system in every infrastructure domain you will encounter:
 
 - **Cloud infrastructure**: AWS, GCP, and Azure run on custom Linux kernels (Xen, KVM, Firecracker).
-- **Container orchestration**: Docker, containerd, and Kubernetes are Linux-native technologies
-  built on cgroups, namespaces, and overlayfs.
+- **[Container](/glossary/) orchestration**: Docker, containerd, and Kubernetes are Linux-native technologies
+  built on cgroups, [namespaces](/glossary/), and overlayfs.
 - **Networking**: Linux routing, netfilter, and BPF power the majority of the world"s routers and
   firewalls.
 - **Embedded and IoT**: Android, OpenWrt, Yocto, all Linux underneath.
@@ -121,14 +121,14 @@ Linux is the dominant operating system in every infrastructure domain you will e
 
 Understanding Linux at the systems level, how processes are scheduled, how memory is managed, how
 the network stack processes packets, how file systems journal writes, is not academic. It is the
-Difference between "restarting the service fixed it" and understanding _why_ it failed and
+Difference between "restarting the [service](/glossary/) fixed it" and understanding _why_ it failed and
 Preventing recurrence.
 
 ## Scope of This Section
 
 This section covers the core Linux competencies expected of a systems engineer:
 
-1. **CLI Fundamentals**. Shell basics and core utilities
+1. **CLI Fundamentals**. [Shell](/glossary/) basics and core utilities
    ([shell-basics](/01-cli-fundamentals/shell-basics/),
    [core-utilities](/01-cli-fundamentals/core-utilities/))
 2. **File Systems**. VFS, ext4, XFS, Btrfs, mounting
@@ -141,7 +141,7 @@ This section covers the core Linux competencies expected of a systems engineer:
    ([systemd](/05-systemd/systemd/))
 6. **Security**. PAM, SELinux, capabilities, seccomp, audit
    ([linux-security](/06-security/linux-security/))
-7. **Package Management**. APT, DNF, Nix, dependency resolution
+7. **Package Management**. APT, DNF, Nix, [dependency](/glossary/) resolution
    ([package-management](/07-package-management/package-management/))
 
 Editing files). The focus is on depth, understanding _how_ things work, not just _what_ commands to

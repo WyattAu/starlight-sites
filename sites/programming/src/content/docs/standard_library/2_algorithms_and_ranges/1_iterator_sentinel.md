@@ -22,7 +22,7 @@ categories:
 ## The Iterator-Sentinel Model
 
 C++20 fundamentally restructured the standard library around **ranges and views**, introducing the
-Iterator-sentinel model as the primary abstraction for sequence traversal. A range is anything with
+Iterator-sentinel model as the primary [abstraction](/glossary/) for sequence traversal. A range is anything with
 `begin()` and `end()`And a sentinel is the endpoint of a range that is not necessarily an iterator
 Itself. This section covers the iterator-sentinel distinction, `std::ranges::begin`/`end`Standard
 Sentinel types, and custom sentinel implementations.
@@ -78,14 +78,14 @@ int main() {
 ### `std::ranges::begin` and `std::ranges::end`
 
 `std::ranges::begin(E)` and `std::ranges::end(E)` are customization point objects (CPOs) [N4950
-§25.3.6] that resolve to the appropriate `begin`/`end` function for an expression `E`. The lookup
+§25.3.6] that resolve to the appropriate `begin`/`end` [function](/glossary/) for an expression `E`. The lookup
 Follows this order [N4950 §25.3.6.2]:
 
-1. If `E` is an lvalue or rvalue of array type, returns `E + 0` and `E + N`.
+1. If `E` is an lvalue or rvalue of [array](/glossary/) type, returns `E + 0` and `E + N`.
 2. If `E` has a member `begin()` / `end()`Uses it (ADL-qualified).
 3. Otherwise, uses `std::begin(E)` / `std::end(E)`.
 
-This differs from `std::begin` / `std::end` in that it properly handles ranges that return different
+This differs from `std::begin` / `std::end` in that it properly handles ranges that [return](/glossary/) different
 Types from `begin()` and `end()` (i.e., iterator-sentinel pairs).
 
 ```cpp
@@ -123,7 +123,7 @@ End of a counted range. A `counted_iterator` pairs an underlying iterator with a
 Compares equal to `default_sentinel` when the count reaches zero.
 
 **`std::unreachable_sentinel`** [N4950 §25.5.4] is a sentinel type that never compares equal to any
-Iterator. It is used as a performance hint to the compiler and standard library algorithms,
+Iterator. It is used as a performance hint to the [compiler](/glossary/) and standard library algorithms,
 Indicating that a range theoretically extends to infinity (or at least beyond the actual data). This
 Enables optimizations in algorithms like `std::copy` that can eliminate bounds checks.
 
@@ -274,7 +274,7 @@ static_assert(std::semiregular<LimitSentinel>);
 
 ## Sentinel with State
 
-A sentinel can carry state that influences the comparison logic. This is where the type distinction
+A sentinel can carry [state](/glossary/) that influences the comparison logic. This is where the type distinction
 between iterators and sentinels provides real value, a sentinel that encodes termination criteria
 as state avoids computing an end iterator.
 
@@ -326,7 +326,7 @@ Iteration terminates as soon as the condition is met.
 
 ## Range-For Loop Desugaring
 
-The range-for loop in C++20 is desugared to use `std::ranges::begin` and `std::ranges::end`. Which
+The range-[for loop](/glossary/) in C++20 is desugared to use `std::ranges::begin` and `std::ranges::end`. Which
 Support iterator-sentinel pairs [N4950 §9.5.5].
 
 ### C++17 Desugaring (Iterator Pair)
@@ -365,7 +365,7 @@ for (auto elem : range) { /* ... */ }
 }
 ```
 
-The `!=` comparison between different types (`I` and `S`) is what enables sentinel semantics. This
+The `!=` comparison between different types (`I` and `S`) is what enables sentinel [semantics](/glossary/). This
 Means you can write custom range types where `begin()` and `end()` return different types and they
 will work correctly with range-for:
 
@@ -479,7 +479,7 @@ int main() {
 ```
 
 Under the hood, `views::counted` creates a `subrange` from a `counted_iterator` and
-`default_sentinel`. The range-for loop over this view performs zero additional computation, the
+`default_sentinel`. The range-for [loop](/glossary/) over this view performs zero additional computation, the
 Sentinel comparison decrements an internal counter.
 
 ## Performance Implications
@@ -488,7 +488,7 @@ The sentinel model is not just a semantic improvement, it has direct performance
 
 ### Eliminating `strlen` for C-String Iteration
 
-When iterating a null-terminated C string with a traditional iterator pair, you must call `strlen`
+When iterating a null-terminated C [string](/glossary/) with a traditional iterator pair, you must call `strlen`
 First to compute the end pointer:
 
 ```cpp
@@ -507,7 +507,7 @@ for (auto it = str; it != NullSentinel{}; ++it) {  // One pass
 
 ### Zero-Cost `counted_iterator` Comparison
 
-The comparison between `counted_iterator` and `default_sentinel` is a simple integer decrement and
+The comparison between `counted_iterator` and `default_sentinel` is a simple [integer](/glossary/) decrement and
 Comparison against zero. On x86_64, this compiles to:
 
 ```asm
@@ -519,7 +519,7 @@ This is identical in cost to a hand-written counted loop.
 
 ### Sentinel-Eligible Algorithm Optimizations
 
-The standard library algorithms are aware of sentinel types. When an algorithm receives
+The standard library algorithms are aware of sentinel types. When an [algorithm](/glossary/) receives
 `unreachable_sentinel`. It can eliminate bounds-checking branches in inner loops. When it receives a
 `default_sentinel`. It can use count-based loop termination instead of pointer comparison.
 
@@ -629,9 +629,9 @@ practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## See Also
 

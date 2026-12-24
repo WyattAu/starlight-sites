@@ -21,7 +21,7 @@ Materials emphasise the practical driving knowledge and road safety awareness th
 
 ### What You'll Find
 
-- **Road rules** covering speed limits, right-of-way, and traffic laws
+- **Road rules** covering speed limits, [right-of-way](/glossary/), and traffic laws
 - **Traffic signs** with identification and meaning for all US sign categories
 - **Written test preparation** with questions modelled on DMV exams
 - **Practice tests** simulating the actual written test experience

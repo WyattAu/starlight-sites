@@ -764,7 +764,7 @@ For $\mathrm{C_3\mathrm{H_6\mathrm{O}}}$ ($M_r = 58$):
 ### $^1\mathrm{H}$ NMR
 
 - Number of signals: different proton environments
-- Integration: relative number of protons
+- [Integration](/glossary/): relative number of protons
 - Splitting: $n + 1$ rule
 
 **Worked Example 19:** Predict the $^1\mathrm{H}$ NMR spectrum of propanone

@@ -23,7 +23,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Study Approach
 
-Work through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+[Work](/glossary/) through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

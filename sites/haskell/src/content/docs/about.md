@@ -11,20 +11,20 @@ categories:
 
 ## About Wyatt's Notes, Haskell
 
-Wyatt's Notes provides thorough study materials for Haskell programming. These notes cover Haskell's type system, monads, type classes, and functional programming paradigms, building the skills needed for pure functional programming and academic computer science.
+Wyatt's Notes provides thorough study materials for [Haskell](/glossary/) programming. These notes cover Haskell's type system, monads, type classes, and functional programming paradigms, building the skills needed for pure functional programming and academic computer science.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Haskell and functional programming theory. Content follows a structured progression from basic syntax through monads to advanced type-level programming.
 
-Materials emphasise Haskell's purity, lazy evaluation, and the algebraic type system that makes Haskell uniquely expressive. Every concept includes practical examples and connects to the theoretical foundations from category theory and type theory.
+Materials emphasise Haskell's purity, [lazy evaluation](/glossary/), and the algebraic type system that makes Haskell uniquely expressive. Every concept includes practical examples and connects to the theoretical foundations from category theory and type theory.
 
 ### What You'll Find
 
-- **Language fundamentals** covering syntax, types, and pattern matching
-- **Type classes** with polymorphism, instances, and deriving
-- **Monads** covering IO, Maybe, List, and monad transformers
-- **Functional programming** with higher-order functions and composition
+- **Language fundamentals** covering syntax, types, and [pattern matching](/glossary/)
+- **Type classes** with polymorphism, instances, and [deriving](/glossary/)
+- **Monads** covering IO, Maybe, [List](/glossary/), and [monad](/glossary/) transformers
+- **Functional programming** with higher-order functions and [composition](/glossary/)
 - **Advanced types** including GADTs, type families, and dependent types
 
 ### Credentials

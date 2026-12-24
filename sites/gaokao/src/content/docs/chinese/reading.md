@@ -403,7 +403,7 @@ D. 苏轼的母亲鼓励他学习范滂
 
 ## Intuition
 
-Reading comprehension on the Gaokao is like being a detective. Each passage is a crime scene full of clues, and you must piece together what the author is really saying. The surface meaning is the obvious evidence, but the deeper meaning is hidden in word choices, sentence structure, and what the author chose not to say. The best readers are the best observers.
+[Reading comprehension](/glossary/) on the Gaokao is like being a detective. Each passage is a crime scene full of clues, and you must piece together what the author is really saying. The surface meaning is the obvious evidence, but the deeper meaning is hidden in word choices, sentence structure, and what the author chose not to say. The best readers are the best observers.
 
 Understanding the author's intent is like reading between the lines of a letter. The words on the page are only half the story; the tone, the emphasis, and the structure reveal what the author truly means. Training yourself to notice these subtle cues is the difference between summarizing what was said and understanding what was meant.
 
@@ -415,7 +415,7 @@ In argumentative text reading questions, options containing words like "唯一" 
 
 ### Mistake 2: Providing translations that miss classical Chinese grammar structures
 
-Classical Chinese uses patterns that differ from modern Chinese, such as 使动用法 (causative usage), 意动用法 (considerative usage), and 宾语前置 (object fronting). Students often translate these as ordinary sentences without recognising the special grammar. For example, "固其根本" means "make its roots firm" (causative), not "its roots are firm." Identify grammatical structures before translating.
+[Classical Chinese](/glossary/) uses patterns that differ from modern Chinese, such as 使动用法 (causative usage), 意动用法 (considerative usage), and 宾语前置 (object fronting). Students often translate these as ordinary sentences without recognising the special grammar. For example, "固其根本" means "make its roots firm" (causative), not "its roots are firm." Identify grammatical structures before translating.
 
 ### Mistake 3: Analysing poetry without connecting technique to theme
 

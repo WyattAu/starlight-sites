@@ -17,7 +17,7 @@ description: "The 3-2-1 rule is the minimum standard for data protection: Compre
 
 ## The 3-2-1 Backup Rule
 
-The 3-2-1 rule is the minimum standard for data protection:
+The [3-2-1 rule](/glossary/) is the minimum standard for data protection:
 
 - **3** copies of your data
 - **2** different storage media (e.g., HDD and cloud)
@@ -26,10 +26,10 @@ The 3-2-1 rule is the minimum standard for data protection:
 ZFS makes this rule easy to implement:
 
 1. **Primary copy:** Your live ZFS pool.
-2. **Secondary copy:** A second ZFS pool (on the same NAS or a second NAS) via snapshot and
+2. **Secondary copy:** A second ZFS pool (on the same NAS or a second NAS) via [snapshot](/glossary/) and
    send/receive.
-3. **Tertiary copy (offsite):** Cloud storage via TrueNAS Cloud Sync or a remote NAS via ZFS
-   replication.
+3. **Tertiary copy (offsite):** Cloud storage via [TrueNAS](/glossary/) [Cloud Sync](/glossary/) or a remote NAS via ZFS
+   [replication](/glossary/).
 
 :::caution
 3-2-1-1-0: 3 copies, 2 media, 1 offsite, 1 air-gapped (disconnected), 0 errors (verified restores).
@@ -65,7 +65,7 @@ graph LR
 | Type             | Trigger            | Retention                   | Use Case                |
 | ---------------- | ------------------ | --------------------------- | ----------------------- |
 | Periodic         | Cron schedule      | Configured policy           | Day-to-day protection   |
-| Pre-dataset sync | Before replication | Until replication completes | Consistency             |
+| Pre-[dataset](/glossary/) sync | Before replication | Until replication completes | Consistency             |
 | Manual           | Administrator      | Manual                      | Before risky operations |
 | Boot environment | System update      | Until rollback needed       | System recovery         |
 
@@ -134,7 +134,7 @@ zfs list -t snapshot -o name -s creation | \
 
 ### Full and Incremental Replication
 
-ZFS send/receive is the native mechanism for creating exact copies of datasets. It works at the
+[ZFS send/receive](/glossary/) is the native mechanism for creating exact copies of datasets. It works at the
 Block level, transferring only the changed blocks.
 
 ```bash
@@ -161,8 +161,8 @@ zfs send -Rcv tank/data@snapshot2 | \
 | `-c` | Compress data during transfer               | Slow or metered network links  |
 | `-v` | Verbose output                              | Monitoring progress            |
 | `-i` | Incremental (from snapshot)                 | All subsequent replications    |
-| `-w` | Raw send (preserves encryption)             | Encrypted datasets             |
-| `-L` | Large block send (for recordsize &gt; 128K) | Large recordsize datasets      |
+| `-w` | Raw send (preserves [encryption](/glossary/))             | Encrypted datasets             |
+| `-L` | Large block send (for [recordsize](/glossary/) &gt; 128K) | Large recordsize datasets      |
 
 </div>
 
@@ -271,7 +271,7 @@ Set up monitoring and alerting to detect backup failures:
 2. **Replication failures:** Monitor the replication task status and ensure the lag time between
    source and destination is within your RPO target.
 3. **Cloud sync failures:** Cloud sync tasks can fail due to credential expiration, network issues,
-   or quota limits. Set up alerting for these failures.
+   or [quota](/glossary/) limits. Set up alerting for these failures.
 4. **Storage capacity:** Monitor both local and remote backup storage capacity. A full backup
    destination is as bad as no backup.
 
@@ -299,9 +299,9 @@ Strategy must ensure that no more than 1 hour of data can be lost.
 | ------------------ | ------------------------------------- | -------------------------------------------- |
 | 0 (zero data loss) | Synchronous replication               | Active-passive cluster with shared storage   |
 | 15 minutes         | Frequent snapshots + replication      | Snapshot every 15 min, replicate immediately |
-| 1 hour             | Hourly snapshots + replication        | Snapshot every hour, replicate hourly        |
-| 24 hours           | Daily snapshots + daily replication   | Snapshot daily, replicate daily              |
-| 1 week             | Weekly snapshots + weekly replication | Snapshot weekly, replicate weekly            |
+| 1 hour             | [Hourly snapshots](/glossary/) + replication        | Snapshot every hour, replicate hourly        |
+| 24 hours           | [Daily snapshots](/glossary/) + daily replication   | Snapshot daily, replicate daily              |
+| 1 week             | [Weekly snapshots](/glossary/) + weekly replication | Snapshot weekly, replicate weekly            |
 
 </div>
 
@@ -316,7 +316,7 @@ Able to restore service within 4 hours.
 | ------- | ----------------------------------------------------- |
 | Minutes | Active-passive cluster with automatic failover        |
 | Hours   | Standby hardware + ZFS replication + scripted restore |
-| Days    | New hardware + cloud backup restore                   |
+| Days    | New hardware + [cloud backup](/glossary/) restore                   |
 
 </div>
 
@@ -339,10 +339,10 @@ TrueNAS supports snapshot retention policies that prevent snapshot deletion with
 Window. This protects against ransomware that attempts to encrypt files and delete snapshots:
 
 1. Configure a snapshot task with a retention period that exceeds your recovery window.
-2. TrueNAS SCALE supports "protected" snapshots that cannot be deleted manually within the retention
+2. [TrueNAS SCALE](/glossary/) supports "protected" snapshots that cannot be deleted manually within the retention
    period.
 3. For maximum protection, replicate snapshots to a separate system where the replication
-   destination has its own snapshot retention policy.
+   destination has its own [snapshot retention policy](/glossary/).
 
 ### Defense in Depth
 
@@ -371,7 +371,7 @@ Window. This protects against ransomware that attempts to encrypt files and dele
 TrueNAS supports dataset-level encryption using AES-256-GCM:
 
 1. Create an encrypted dataset or pool.
-2. The encryption key is protected by a passphrase or a key file.
+2. The [encryption key](/glossary/) is protected by a passphrase or a key file.
 3. Without the key, the data is unreadable. Even if the drives are physically stolen.
 
 ```bash
@@ -430,7 +430,7 @@ $$
 Time = \frac{Data\_Size}{Bandwidth \times Efficiency}
 $$
 
-Where efficiency accounts for compression and deduplication ( 0.5–0.8 for compressed data).
+Where efficiency accounts for [compression](/glossary/) and [deduplication](/glossary/) ( 0.5–0.8 for compressed data).
 
 ### Forgetting to Rotate Encryption Keys
 
@@ -619,14 +619,14 @@ If the entire TrueNAS server is lost (fire, flood, theft):
    directly.
 4. **Configure services.** Restore SMB shares, NFS exports, users, and permissions from the
    configuration backup.
-5. **Verify data integrity.** Run a scrub on the imported pool.
+5. **Verify data integrity.** Run a [scrub](/glossary/) on the imported pool.
 6. **Restore any data not in the replication.** Use cloud sync or offline backups.
 
 ## Backup Encryption Details
 
 ### Dataset-Level Encryption
 
-TrueNAS SCALE supports ZFS native encryption:
+TrueNAS SCALE supports [ZFS native encryption](/glossary/):
 
 ```bash
 # Create an encrypted dataset

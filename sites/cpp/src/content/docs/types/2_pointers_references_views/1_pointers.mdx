@@ -13,11 +13,11 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-**Pointers are addresses, they tell you where data lives in memory:** Think of your computer's memory as a vast street of numbered houses. A pointer is like a house number, it doesn't contain the data itself, it tells you where to find it. This indirection is powerful: you can share, modify, and manage data without copying it.
+**Pointers are addresses, they tell you where data lives in memory:** Think of your computer's memory as a vast street of numbered houses. A [pointer](/glossary/) is like a house number, it doesn't contain the data itself, it tells you where to find it. This indirection is powerful: you can share, modify, and manage data without copying it.
 
-**Why it matters:** Pointers are the foundation of C++, they enable dynamic memory allocation, data structures (linked lists, trees), and efficient function calls. Understanding pointers is the difference between writing C++ and truly understanding it.
+**Why it matters:** Pointers are the foundation of C++, they enable dynamic memory allocation, data structures (linked lists, trees), and efficient [function](/glossary/) calls. Understanding pointers is the difference between writing C++ and truly understanding it.
 
-**The key insight:** Pointer arithmetic is typed, adding 1 to an `int*` advances by 4 bytes (sizeof(int)), not 1 byte. This is why `void*` arithmetic is illegal, the compiler doesn't know the stride size. This type-aware arithmetic is what makes C++ pointers both powerful and dangerous.
+**The key insight:** Pointer arithmetic is typed, adding 1 to an `int*` advances by 4 bytes (sizeof(int)), not 1 byte. This is why `void*` arithmetic is illegal, the [compiler](/glossary/) doesn't know the stride size. This type-aware arithmetic is what makes C++ pointers both powerful and dangerous.
 
 ## Pointer Arithmetic, Array Decay, and Nullability
 
@@ -26,7 +26,7 @@ Abstractions over virtual memory addresses with distinct arithmetic capabilities
 **Type System**.
 
 This module analyzes how the compiler translates pointer operations into memory offsets, the legacy
-Mechanism of array decay, and the type-safe definition of nullability.
+Mechanism of [array](/glossary/) decay, and the type-safe definition of nullability.
 
 ## 1. Pointer Arithmetic Mechanics
 
@@ -114,7 +114,7 @@ syntax `i[arr]`.
 
 ### Pointer Arithmetic Bounds [N4950 §7.6.6]
 
-Pointer arithmetic is only well-defined within an array object and one past the end. Going beyond
+Pointer arithmetic is only well-defined within an array [object](/glossary/) and one past the end. Going beyond
 one-past-the-end or before the beginning of the array is undefined behavior, even if the pointer is
 not dereferenced:
 
@@ -208,7 +208,7 @@ int result = math_op(3, 4);  // 7
 ### Pointer-to-Member (Data and Function)
 
 Pointers to members are distinct from regular pointers. A pointer-to-member is an offset within a
-Class layout, not a memory address. It cannot be dereferenced without an object instance [N4950
+[Class](/glossary/) layout, not a memory address. It cannot be dereferenced without an object instance [N4950
 §7.6.5]:
 
 ```cpp
@@ -235,7 +235,7 @@ int val2 = ptr->*pm;   // val2 = 42
 #### Pointer-to-Member Implementation
 
 A pointer-to-data-member is implemented as a byte offset from the base of the object. For
-Single-inheritance layouts, this is a simple integer. For multiple inheritance, the offset may need
+Single-[inheritance](/glossary/) layouts, this is a simple integer. For multiple inheritance, the offset may need
 Adjustment when the object pointer is cast to a base class:
 
 ```cpp
@@ -311,7 +311,7 @@ This is a legacy C behavior that causes the loss of bounds information (the valu
 
 ### The Mechanics of Decay
 
-Decay occurs whenever an array is passed by value to a function or assigned to a pointer variable.
+Decay occurs whenever an array is passed by value to a function or assigned to a pointer [variable](/glossary/).
 
 ```cpp
 void process_data(int* ptr) \{
@@ -332,7 +332,7 @@ Array decay does not occur in the following contexts [N4950 §7.3.3]:
 1. As the operand of `sizeof, sizeof(arr)` yields the total array size.
 2. As the operand of `decltype, decltype(arr)` yields the array type.
 3. As the operand of `alignof, alignof(arr)` yields the array alignment.
-4. When bound to a reference, `void f(int (&arr)[N])` preserves the array type.
+4. When bound to a [reference](/glossary/), `void f(int (&arr)[N])` preserves the array type.
 5. When initializing a reference, `int (&ref)[10] = arr`.
 
 ```cpp
@@ -501,7 +501,7 @@ void dangerous(int* ptr) \{
 
 In modern C++23 design, raw pointers (`T*`) should **only** be used for:
 
-1. **Nullable, Non-Owning Views:** Pointing to an object owned by `unique_ptr` or the stack, where
+1. **Nullable, Non-Owning Views:** Pointing to an object owned by `unique_ptr` or the [stack](/glossary/), where
    the relationship is optional.
 2. **Legacy Interfaces:** Interacting with C libraries.
 
@@ -572,7 +572,7 @@ Raw pointers remain essential in modern C++ for:
 2. **C interoperability.** C APIs use raw pointers exclusively.
 3. **Performance-critical paths.** When atomic operations from smart pointers are unacceptable.
 4. **Custom data structures.** Linked lists, trees, and graphs often use raw pointers internally
-   while exposing smart pointer interfaces.
+   while exposing [smart pointer](/glossary/) interfaces.
 
 ## 6. Strict Aliasing and Pointers [N4950 §6.8.4]
 

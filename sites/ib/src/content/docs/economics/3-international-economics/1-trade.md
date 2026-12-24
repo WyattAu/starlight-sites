@@ -324,7 +324,7 @@ Intra-African trade, which is currently low (approximately 15% of total African 
 ### Definition and Dimensions
 
 Globalisation is the process of increasing economic, social, and cultural interconnection between
-countries. In economics, it refers primarily to the liberalisation of trade and capital flows, the
+countries. In [economics](/glossary/), it refers primarily to the liberalisation of trade and capital flows, the
 growth of multinational corporations, and the integration of financial markets.
 
 **Dimensions:**
@@ -983,7 +983,7 @@ trading partners.
 - **EU -- Bananas**: a long-running dispute over EU preferential access for ACP (African, Caribbean,
   Pacific) banana exporters. The WTO ruled against the EU multiple times
 - **US -- Boeing vs. EU -- Airbus**: mutual complaints about subsidies to their respective aircraft
-  manufacturers. The largest dispute in WTO history
+  manufacturers. The largest dispute in WTO [history](/glossary/)
 - **US -- China (various)**: disputes over intellectual property, technology transfer, market
   access, and industrial subsidies
 

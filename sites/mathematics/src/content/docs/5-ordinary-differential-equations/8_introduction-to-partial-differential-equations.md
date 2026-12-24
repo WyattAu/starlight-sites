@@ -84,7 +84,7 @@ $$
 u(x, t) = \sum_{n=1}^{\infty} b_n \sin\frac{n\pi x}{L} e^{-\alpha^2 (n\pi/L)^2 t}
 $$
 
-Where $b_n = \frac{2}{L}\int_0^L f(x)\sin\frac{n\pi x}{L}\, dx$ (the sine series coefficients of
+Where $b_n = \frac{2}{L}\int_0^L f(x)\sin\frac{n\pi x}{L}\, dx$ (the sine [series](/glossary/) coefficients of
 $f$).
 
 ### 8.5 Worked Example: Heat Equation
@@ -163,9 +163,9 @@ $$
 u_{xx} + u_{yy} = 0
 $$
 
-On a domain $\Omega \subseteq \mathbb{R}^2$ With boundary conditions on $\partial\Omega$.
+On a [domain](/glossary/) $\Omega \subseteq \mathbb{R}^2$ With boundary conditions on $\partial\Omega$.
 
-**Theorem 8.1 (Maximum Principle).** A harmonic function $u$ (satisfying Laplace's equation) on a
+**Theorem 8.1 (Maximum Principle).** A harmonic [function](/glossary/) $u$ (satisfying Laplace's equation) on a
 Bounded domain attains its maximum and minimum on the boundary.
 
 **Theorem 8.2 (Uniqueness).** The Dirichlet problem for Laplace's equation has at most one solution.
@@ -234,7 +234,7 @@ On $[a, b]$ with homogeneous boundary conditions, where $p, w > 0$ and $p, p', q
 
 **Key properties:**
 
-1. The eigenvalues are real and form an infinite increasing sequence
+1. The eigenvalues are real and form an infinite increasing [sequence](/glossary/)
    $\lambda_1 \lt \lambda_2 \lt \cdots \to \infty$.
 2. Eigenfunctions corresponding to distinct eigenvalues are orthogonal with respect to the weight
    $w(x)$: $\int_a^b y_m(x) y_n(x) w(x)\, dx = 0$ for $m \neq n$.
@@ -246,7 +246,7 @@ $p = 1$, $q = 0$, $w = 1$.
 
 ### 8.14 Neumann Boundary Conditions
 
-When the boundary specifies the derivative (heat flux) rather than the value, we have **Neumann
+When the boundary specifies the [derivative](/glossary/) (heat flux) rather than the value, we have **Neumann
 Conditions**. For the heat equation:
 
 $$
@@ -308,7 +308,7 @@ This represents two Gaussian pulses traveling in opposite directions at speed 2.
 ### 8.12 Common Mistakes
 
 **Mistake 1: Confusing the classification of PDEs.**
-The discriminant $B^2 - 4AC$ determines whether a PDE is elliptic, parabolic, or hyperbolic. Each type has different properties and requires different solution methods. Do not assume that all PDEs can be solved by the same method.
+The [discriminant](/glossary/) $B^2 - 4AC$ determines whether a PDE is elliptic, parabolic, or hyperbolic. Each type has different properties and requires different solution methods. Do not assume that all PDEs can be solved by the same method.
 
 **Mistake 2: Forgetting boundary conditions in separation of variables.**
 Separation of variables requires both initial and boundary conditions to determine the solution uniquely. Forgetting boundary conditions leads to an incomplete solution. Always specify both types of conditions.
@@ -330,8 +330,8 @@ Partial differential equations extend ODEs to functions of multiple variables, d
 
 - **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Fourier series provide the eigenfunction expansions needed to solve PDEs by separation of variables.
 - **[Second-Order Linear ODEs](/5-ordinary-differential-equations/second-order-linear-odes/)**: The spatial ODEs arising from separation of variables are second-order linear equations with boundary conditions.
-- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform can solve the heat equation in the time variable, converting the PDE to an ODE.
-- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, divergence, and curl operators appearing in PDE formulations are central concepts in vector calculus.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform can solve the heat equation in the time [variable](/glossary/), converting the PDE to an ODE.
+- **[Vector Calculus](/4-multivariable-calculus/vector-calculus/)**: The gradient, [divergence](/glossary/), and curl operators appearing in PDE formulations are central concepts in [vector](/glossary/) calculus.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)

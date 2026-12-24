@@ -396,7 +396,7 @@ $$
 
 ## Intuition
 
-Organic chemistry is like a Lego set with a limited number of brick types but unlimited combinations. Carbon, hydrogen, oxygen, and nitrogen are your basic bricks, and the rules of bonding are your building instructions. Once you understand how these bricks connect, you can build millions of different molecules, just as you can build millions of different structures with Lego.
+[Organic chemistry](/glossary/) is like a Lego set with a limited number of brick types but unlimited combinations. Carbon, hydrogen, oxygen, and nitrogen are your basic bricks, and the rules of bonding are your building instructions. Once you understand how these bricks connect, you can build millions of different molecules, just as you can build millions of different structures with Lego.
 
 Functional groups are like personality traits. An alcohol group is like someone who loves to make hydrogen bonds. A carbonyl group is like someone who attracts electrons. When you see a molecule with these groups, you can predict how it will behave in a reaction because you understand its personality.
 
@@ -404,7 +404,7 @@ Functional groups are like personality traits. An alcohol group is like someone 
 
 - [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Inorganic reaction principles that provide context for organic reaction mechanisms
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Mathematical modeling of reaction rates and yield in organic synthesis
-- [English Reading](/chinese/reading/) - Reading comprehension strategies that help analyze complex chemistry problems
+- [English Reading](/chinese/reading/) - [Reading comprehension](/glossary/) strategies that help analyze complex chemistry problems
 
 ## Common Mistakes
 

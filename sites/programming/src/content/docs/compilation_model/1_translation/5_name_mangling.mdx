@@ -13,17 +13,17 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Linkers were originally designed for C and Fortran, languages where function names are unique
-Identifiers. C++, however, introduces features that break this assumption:
+Linkers were originally designed for C and Fortran, languages where [function](/glossary/) names are unique
+Identifiers. C++, however, introduces features that [break](/glossary/) this assumption:
 
 1. **Overloading:** `void print(int)` and `void print(float)` share the same name.
 2. **Namespaces:** `std::sort` and `boost::sort` share the same name.
-3. **Templates:** `vector<int>` and `vector<float>` generate distinct code for the same class
+3. **Templates:** `vector<int>` and `vector<float>` generate distinct code for the same [class](/glossary/)
    template.
 
 To enforce uniqueness in the global symbol table, C++ compilers perform **Name Mangling** (also
-Called Decoration). They encode the function signature (Scope, Name, Arguments) into a strict ASCII
-String.
+Called Decoration). They encode the function signature ([Scope](/glossary/), Name, Arguments) into a strict ASCII
+[String](/glossary/).
 
 Understanding mangling is required to decipher linker errors ("Undefined reference to
 `_ZN3foo3barEi`") and to design interoperability interfaces (FFI).
@@ -42,9 +42,9 @@ void process(double x);
 The linker operates on a flat symbol table where each entry is a (name, address) pair. Both
 Functions are named `process`. Without additional encoding, the linker cannot distinguish them.
 
-More formally, the C++ language permits function overloading [N4950 S8.4.1]: two functions in the
-Same scope may have the same name if their parameter-type-lists are different. Since the linker's
-Symbol table is a global flat map keyed by string (the symbol name), the compiler must encode the
+More formally, the C++ language permits [function overloading](/glossary/) [N4950 S8.4.1]: two functions in the
+Same scope may have the same name if their [parameter](/glossary/)-type-lists are different. Since the linker's
+Symbol table is a global flat map keyed by string (the symbol name), the [compiler](/glossary/) must encode the
 Parameter types into the name to produce unique keys.
 
 The encoding must be **deterministic** (the same function always produces the same mangled name) and
@@ -90,12 +90,12 @@ namespace net \{
 **Mangled Output:** `_ZN3net6Socket7connectEib`
 
 1. `_Z`: Prefix marking a mangled symbol.
-2. `N`: Start of nested scope (Namespace/Class).
+2. `N`: Start of nested scope ([Namespace](/glossary/)/Class).
 3. `3net`: Identifier "net" (3 characters).
 4. `6Socket`: Identifier "Socket" (6 characters).
 5. `7connect`: Identifier "connect" (7 characters).
 6. `E`: End of nested scope.
-7. `i`: First argument type `int`.
+7. `i`: First [argument](/glossary/) type `int`.
 8. `b`: Second argument type `bool`.
 
 ### Substitution Compression
@@ -156,7 +156,7 @@ Step by step through `_ZNSt6vectorIiSaIiEE9push_backERKi`:
 5. `IiSaIiEE` -- template args: `int, std::allocator&lt;int&gt;`
 6. `9push_back` -- "push_back" (9 chars)
 7. `E` -- end nested name
-8. `RKi` -- `int const&` (return type not encoded for non-template functions)
+8. `RKi` -- `int const&` ([return](/glossary/) type not encoded for non-template functions)
 
 Result: `std::vector&lt;int, std::allocator&lt;int&gt;&gt;::push_back(int const&)`
 
@@ -199,7 +199,7 @@ nm -C ./app | awk '\{ print length, $0 \}' | sort -rn | head -20
 <Aside type="note">
 Return Types The Itanium ABI generally does **not** encode the return type of a function, as
 
-C++ does not support overloading based solely on return type. Exception: Template functions and
+C++ does not support overloading based solely on return type. [Exception](/glossary/): Template functions and
 `auto` return type deduction may trigger return type encoding.
 </Aside>
 
@@ -270,7 +270,7 @@ Per [N4950 S10.5], an `extern "C"` linkage specification causes the entity to us
 Linkage. The practical effect on mangling:
 
 1. **Functions:** The function name is used without encoding parameter types. The symbol in the
-   object file is the function name (with a possible platform-specific prefix like `_` on Windows).
+   [object](/glossary/) file is the function name (with a possible platform-specific prefix like `_` on Windows).
 2. **Variables:** Similarly unmangled.
 3. **No overloading:** Since the mangled name does not encode types, two `extern "C"` functions with
    the same name but different parameters would produce the same symbol, which the linker would flag
@@ -278,7 +278,7 @@ Linkage. The practical effect on mangling:
 
 ### Architectural Best Practice: The API Boundary
 
-When designing a shared library (`.dll`/`.so`) for general consumption, wrap the interface in
+When designing a shared library (`.dll`/`.so`) for general consumption, wrap the [interface](/glossary/) in
 `extern "C"` block to provide a stable ABI.
 
 ```cpp
@@ -565,7 +565,7 @@ Components may have practical limits:
 
 - **Forgetting `extern "C"` for C callbacks:** C++ function pointers have different mangling than C
   function pointers. Passing a C++ function to a C API callback without `extern "C"` causes linker
-  errors or undefined behavior at runtime.
+  errors or undefined behavior at [runtime](/glossary/).
 - **Mismatched `const` in signatures:** `void foo(int)` and `void foo(const int)` produce different
   mangled names in some contexts (member functions), causing unexpected undefined references.
 - **Dual-ABI mismatch:** Mixing GCC 4.x and GCC 5+ object files causes `std::__cxx11` symbol
@@ -616,7 +616,7 @@ Uniquely using a counter based on the lexical scope:
 auto f = [](int x) \{ return x * 2; \};
 ```
 
-The closure type is mangled as something like `_ZZ1fvENK3$_0clEi` (lambda in function `f`0th Lambda,
+The [closure](/glossary/) type is mangled as something like `_ZZ1fvENK3$_0clEi` (lambda in function `f`0th Lambda,
 `operator()` taking `int`). The exact encoding is compiler-specific but follows the general Pattern
 of including the enclosing function name and a lambda index.
 
@@ -729,7 +729,7 @@ The following table provides a comprehensive reference for Itanium ABI type enco
 | `T const`            | `KT`    | K = const              |
 | `T volatile`         | `VT`    | V = volatile           |
 | `T const volatile`   | `VK`    |                        |
-| `T[]`                | `AT_`   | Array of unknown bound |
+| `T[]`                | `AT_`   | [Array](/glossary/) of unknown bound |
 | `T[N]`               | `AT_N`  | Array of N elements    |
 
 </div>

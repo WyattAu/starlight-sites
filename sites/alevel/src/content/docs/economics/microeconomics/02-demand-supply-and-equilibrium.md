@@ -221,7 +221,7 @@ Allocating resources without central direction. It performs three functions:
 
 ### 4.1 Price Elasticity of Demand (PED)
 
-We define the **price elasticity of demand** as:
+We define the **price [elasticity](/glossary/) of demand** as:
 
 $$
 \mathrm{PED} = \frac{\%\Delta Q_d}{\%\Delta P} = \frac{\Delta Q_d / Q_d}{\Delta P / P} = \frac{P}{Q_d} \cdot \frac{\Delta Q_d}{\Delta P}

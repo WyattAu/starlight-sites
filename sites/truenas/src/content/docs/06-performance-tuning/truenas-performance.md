@@ -30,7 +30,7 @@ Full, it evicts data from the list with lower hit rates.
 
 ### Default ARC Sizing
 
-On TrueNAS, the default ARC maximum is approximately 50% of physical RAM (5/8 of kernel addressable
+On [TrueNAS](/glossary/), the default ARC maximum is approximately 50% of physical RAM (5/8 of kernel addressable
 Memory, minus some overhead). For a dedicated NAS with 64 GB RAM, the ARC will use approximately 32
 GB.
 
@@ -63,20 +63,20 @@ echo 51539607552 | sudo tee /sys/module/zfs/parameters/zfs_arc_max
 | --------- | ----------------------------------------- |
 | &gt; 95%  | Excellent, working set fits in ARC       |
 | 85–95%    | Good, most reads are served from cache   |
-| 70–85%    | Acceptable, consider adding RAM or L2ARC |
+| 70–85%    | Acceptable, consider adding RAM or [L2ARC](/glossary/) |
 | &lt; 70%  | Poor, working set exceeds ARC, add RAM   |
 
 </div>
 
 ### primarycache and secondarycache
 
-These dataset properties control what data is cached:
+These [dataset](/glossary/) properties control what data is cached:
 
 <div class="table-wrap">
 
 | Property         | Values              | Effect                       |
 | ---------------- | ------------------- | ---------------------------- |
-| `primarycache`   | all, metadata, none | What to store in ARC (RAM)   |
+| `primarycache`   | all, [metadata](/glossary/), none | What to store in ARC (RAM)   |
 | `secondarycache` | all, metadata, none | What to store in L2ARC (SSD) |
 
 </div>
@@ -102,7 +102,7 @@ Directory listing performance.
 ### Understanding recordsize
 
 The `recordsize` property sets the maximum block size for files in a dataset. ZFS uses variable-size
-Blocks from 512 bytes up to the recordsize. The block size for a specific file is determined at
+Blocks from 512 bytes up to the [recordsize](/glossary/). The block size for a specific file is determined at
 Write time and cannot be changed afterward.
 
 ### Choosing the Right recordsize
@@ -111,7 +111,7 @@ Write time and cannot be changed afterward.
 
 | Workload                            | recordsize     | Rationale                                            |
 | ----------------------------------- | -------------- | ---------------------------------------------------- |
-| General file storage                | 128K (default) | Good balance for mixed workloads                     |
+| General [file storage](/glossary/)                | 128K (default) | Good balance for mixed workloads                     |
 | Media files (video, audio, ISO)     | 128K or 1M     | Large sequential reads benefit from large blocks     |
 | Virtual machine images (VDI, QCOW2) | 64K or 16K     | VMs do mixed I/O; 64K is a good compromise           |
 | Databases (MySQL, PostgreSQL)       | 16K or 8K      | Match database page size to avoid read amplification |
@@ -134,7 +134,7 @@ Incorrect recordsize causes read amplification:
 - **recordsize too large for small random reads:** ZFS must read the entire block (e.g., 128 KB) to
   serve a 4 KB read request, wasting bandwidth. This is devastating for database workloads.
 - **recordsize too small for large sequential reads:** ZFS issues many small reads instead of fewer
-  large reads, increasing per-I/O overhead and reducing throughput.
+  large reads, increasing per-I/O overhead and reducing [throughput](/glossary/).
 
 ---
 
@@ -156,9 +156,9 @@ Incorrect recordsize causes read amplification:
 | Algorithm            | Ratio                | CPU Cost | Speed     | Recommendation                         |
 | -------------------- | -------------------- | -------- | --------- | -------------------------------------- |
 | lz4                  | Good (1.3–1.5x)      | Very Low | Very Fast | Default for all workloads              |
-| zstd (default level) | Very Good (1.5–2.0x) | Moderate | Fast      | Best ratio/speed trade-off             |
+| [zstd](/glossary/) (default level) | Very Good (1.5–2.0x) | Moderate | Fast      | Best ratio/speed trade-off             |
 | zstd-fast            | Good                 | Low      | Very Fast | For CPU-constrained systems            |
-| gzip-1 to gzip-9     | Variable             | Moderate | Moderate  | Legacy; zstd is better                 |
+| [gzip](/glossary/)-1 to gzip-9     | Variable             | Moderate | Moderate  | Legacy; zstd is better                 |
 | lzjb                 | Poor                 | Low      | Fast      | Legacy; avoid                          |
 | zle                  | None                 | None     | Fast      | Incompressible data (encrypted, media) |
 
@@ -166,7 +166,7 @@ Incorrect recordsize causes read amplification:
 
 ### When to Use Compression
 
-Always enable compression unless you have a specific reason not to:
+Always enable [compression](/glossary/) unless you have a specific reason not to:
 
 1. **LZ4** is the default on TrueNAS and adds virtually no CPU overhead (it has a fast path that
    skips incompressible data in hardware).
@@ -208,7 +208,7 @@ instead of a new copy.
 
 ### Memory Cost
 
-The deduplication table (DDT) requires approximately 320 bytes per unique block in RAM:
+The [deduplication](/glossary/) table (DDT) requires approximately 320 bytes per unique block in RAM:
 
 $$
 DDT\_RAM = Unique\_Blocks \times 320 \mathrm{ bytes}
@@ -275,7 +275,7 @@ TrueNAS uses Samba's `smbd` daemon for SMB file sharing. Tuning options include:
 
 ### SMB Auxiliary Parameters
 
-Add these in the SMB share configuration under "Auxiliary Parameters":
+Add these in the [SMB share](/glossary/) configuration under "Auxiliary Parameters":
 
 ```text
 # Performance tuning
@@ -370,7 +370,7 @@ the client before the data is actually stable on disk.
 
 ### Jumbo Frames
 
-Jumbo frames increase the MTU from 1500 bytes to 9000 bytes, reducing per-packet overhead and
+[Jumbo frames](/glossary/) increase the MTU from 1500 bytes to 9000 bytes, reducing per-packet overhead and
 Increasing throughput for large transfers:
 
 ```bash
@@ -382,7 +382,7 @@ ifconfig igb0 | grep mtu
 ```
 
 :::caution
-Clients. A single device with MTU 1500 in the path will cause fragmentation, which is worse than
+Clients. A single device with MTU 1500 in the path will cause [fragmentation](/glossary/), which is worse than
 Standard frames. Only enable jumbo frames if you control the entire network path.
 :::
 
@@ -442,7 +442,7 @@ ECC (Error-Correcting Code) RAM detects and corrects single-bit errors and detec
 For ZFS:
 
 - ZFS stores data and checksums in RAM during operations. A bit flip in RAM can cause ZFS to write
-  corrupted data to disk, which the checksum will not catch (the checksum matches the corrupted
+  corrupted data to disk, which the [checksum](/glossary/) will not catch (the checksum matches the corrupted
   data).
 - ECC RAM is strongly recommended for any ZFS deployment, particularly for large pools where the
   probability of RAM errors is non-trivial.
@@ -457,7 +457,7 @@ A dedicated SLOG device accelerates synchronous writes:
 | ---------------------- | ------------- | --------- | ---------------------------- |
 | Intel Optane P5800X    | ~10 $\mu$ S    | Very High | Very High                    |
 | Enterprise NVMe (PLP)  | ~50 $\mu$ S    | High      | High                         |
-| Consumer NVMe (no PLP) | ~30 $\mu$ S    | Moderate  | Low (unsafe for sync writes) |
+| Consumer NVMe (no PLP) | ~30 $\mu$ S    | Moderate  | Low (unsafe for [sync writes](/glossary/)) |
 | SATA SSD               | ~100 $\mu$ S   | Moderate  | Low                          |
 
 </div>
@@ -467,7 +467,7 @@ A dedicated SLOG device accelerates synchronous writes:
 L2ARC extends the ARC to SSD storage:
 
 - L2ARC is most effective when the working set exceeds RAM but fits in RAM + L2ARC.
-- The optimal L2ARC size is 5–10x the ARC size. An L2ARC smaller than the ARC provides minimal
+- The optimal L2ARC size is 5–10x the [ARC size](/glossary/). An L2ARC smaller than the ARC provides minimal
   benefit because the ARC metadata to track L2ARC entries consumes significant RAM.
 - Use a dedicated SSD for L2ARC, not a partition of the pool's SSD vdev.
 
@@ -550,7 +550,7 @@ kstat -p zfs:0:arcstats:l2_misses
 | Slow sequential reads | Network bottleneck, fragmentation | Check network throughput, pool fragmentation           |
 | Slow SMB access       | SMB configuration, DNS            | Check SMB logs, verify DNS resolution                  |
 | Slow NFS access       | NFS mount options, network        | Check rsize/wsize, network MTU                         |
-| High CPU usage        | Compression, dedup, encryption    | Check compression algorithm, disable dedup             |
+| High CPU usage        | Compression, dedup, [encryption](/glossary/)    | Check compression algorithm, disable dedup             |
 | Low write throughput  | Insufficient vdevs, slow disks    | Add vdevs (striping across vdevs increases throughput) |
 
 </div>
@@ -570,7 +570,7 @@ kstat -p zfs:0:arcstats:l2_misses
 
 ### Adding a Single Disk to a RAIDZ Vdev
 
-You cannot add a single disk to an existing RAIDZ vdev. RAIDZ vdevs are fixed-size, you can only
+You cannot add a [single disk](/glossary/) to an existing RAIDZ vdev. RAIDZ vdevs are fixed-size, you can only
 Add entire new vdevs to the pool (which stripes data across all vdevs). To expand a RAIDZ pool, add
 A new RAIDZ vdev of the same type.
 
@@ -761,7 +761,7 @@ getwd cache = yes          # Cache getwd() results
 
 ### SMB Multichannel Configuration
 
-For SMB multichannel to work:
+For [SMB multichannel](/glossary/) to work:
 
 1. TrueNAS must have multiple network interfaces.
 2. The client must be configured for multichannel (Windows 8+ and macOS support it natively).
@@ -960,7 +960,7 @@ graph TD
 
 For databases (PostgreSQL, MySQL), mirror vdevs provide significantly higher random IOPS because
 each mirror pair can serve reads from both drives simultaneously. A pool of 8 drives configured as
-4x mirror vdevs delivers approximately 4x the IOPS of the same 8 drives in a single RAIDZ2 vdev.
+4x mirror vdevs delivers approximately 4x the IOPS of the same 8 drives in a single [RAIDZ2](/glossary/) vdev.
 
 ### Special Allocation Classes
 
@@ -1142,7 +1142,7 @@ including key principles and practical applications.
 
 ## Intuition
 
-TrueNAS performance tuning is the art of matching ZFS's configuration to your actual workload, because the defaults are designed for average use cases that may not match yours. The central concept is the ARC (Adaptive Replacement Cache), ZFS's intelligent read cache that lives in RAM. The ARC automatically adapts to your access patterns, caching frequently and recently used data. When your working set fits in RAM, reads are served at memory speed. When it doesn't, every cache miss means a round trip to disk, which is 100-1000x slower. Monitoring the ARC hit ratio tells you whether you need more RAM or an L2ARC SSD, a hit ratio below 70% means your working set exceeds your cache.
+TrueNAS performance tuning is the art of matching ZFS's configuration to your actual workload, because the defaults are designed for average use cases that may not match yours. The central concept is the [ARC (Adaptive Replacement Cache)](/glossary/), ZFS's intelligent read cache that lives in RAM. The ARC automatically adapts to your access patterns, caching frequently and recently used data. When your working set fits in RAM, reads are served at memory speed. When it doesn't, every cache miss means a round trip to disk, which is 100-1000x slower. Monitoring the ARC hit ratio tells you whether you need more RAM or an L2ARC SSD, a hit ratio below 70% means your working set exceeds your cache.
 
 Recordsize is the other critical tuning knob, and it's where most people get it wrong. ZFS stores data in variable-size blocks up to the recordsize, and the block size for a file is fixed at write time. If you set recordsize=128K for a database that reads in 8K pages, every 8K read pulls 128K from disk, 16x amplification. If you set recordsize=8K for a video file that streams sequentially, ZFS issues many tiny reads instead of fewer large ones, crushing throughput. The rule of thumb: match recordsize to your workload's dominant I/O size. Databases need 8K-16K, VMs need 16K-64K, media needs 128K-1M. This single setting can make a 10x difference in performance.
 

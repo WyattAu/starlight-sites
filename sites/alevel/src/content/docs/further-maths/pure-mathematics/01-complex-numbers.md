@@ -34,7 +34,7 @@ polynomial equations.
 | Board   | Paper   | Notes                                                       |
 | ------- | ------- | ----------------------------------------------------------- |
 | AQA     | Paper 1 | Full coverage including transformations $w = f(z)$          |
-| Edexcel | FP1/FP2 | De Moivre, roots of unity, loci in FP2                      |
+| Edexcel | FP1/FP2 | De Moivre, [roots of unity](/glossary/), loci in FP2                      |
 | OCR (A) | Paper 1 | De Moivre, exponential form, roots of unity                 |
 | CIE     | P1      | Loci required; exponential form and roots of unity in depth |
 

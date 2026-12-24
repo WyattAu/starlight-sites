@@ -79,7 +79,7 @@ $$
 $$
 
 :::note
-Conventionally understood. When someone says "merge sort is $O(n \log n)$" they mean it is
+Conventionally understood. When someone says "[merge](/glossary/) sort is $O(n \log n)$" they mean it is
 $\Theta(n \log n)$. Be aware of the distinction when reading academic papers.
 
 ### Little-o and Little-omega
@@ -299,7 +299,7 @@ And $O(n)$ in the worst case.
 In systems engineering, worst-case guarantees matter because:
 
 1. **Adversarial inputs exist**. Attackers can craft inputs that trigger worst-case behaviour (hash
-   collision denial-of-service, regex backtracking)
+   collision denial-of-[service](/glossary/), regex backtracking)
 2. **Tail latency is critical**. P99 latency is dominated by worst-case behaviour, not average
 3. **Real-time constraints**. A system that responds in 1ms but occasionally takes 10s is often
    worse than one that always responds in 5ms
@@ -460,7 +460,7 @@ Becomes "Is there a tour of length at most $k$?" (binary search on $k$).
 
 | Class           | Definition                                         | Example Problems                          |
 | --------------- | -------------------------------------------------- | ----------------------------------------- |
-| **P**           | Solvable in polynomial time                        | Sorting, shortest path, MST               |
+| **P**           | Solvable in polynomial time                        | Sorting, shortest [path](/glossary/), MST               |
 | **NP**          | Verifiable in polynomial time                      | SAT, travelling salesman, graph colouring |
 | **NP-Complete** | In NP, and every NP problem reduces to it          | SAT, 3-SAT, vertex cover                  |
 | **NP-Hard**     | At least as hard as NP-complete (may not be in NP) | Halting problem, TSP optimisation         |
@@ -501,7 +501,7 @@ Is proven NP-complete by reducing from a known NP-complete problem.
 | ------------------- | ------------------------------- | ---------------------------------------- | ------------------------------------ |
 | SAT                 | Boolean formula                 | Is there a satisfying assignment?        | Basis for all NP-completeness proofs |
 | 3-SAT               | 3-CNF formula                   | Is there a satisfying assignment?        | Circuit design, scheduling           |
-| Vertex Cover        | Graph $G$ Integer $k$            | Is there a vertex cover of size $\le k$? | Network monitoring                   |
+| Vertex Cover        | Graph $G$ Integer $k$            | Is there a vertex cover of size $\le k$? | [Network](/glossary/) monitoring                   |
 | Travelling Salesman | Graph with weights, integer $k$ | Is there a tour of length $\le k$?       | Logistics, routing                   |
 | Subset Sum          | Set of integers, target $t$     | Is there a subset summing to $t$?        | Knapsack variants                    |
 | Graph Colouring     | Graph $G$ Integer $k$            | Can $G$ be coloured with $k$ colours?    | Register allocation, scheduling      |
@@ -550,7 +550,7 @@ Constant of 1 for $n \lt 2^{1000}$. In practice, the constants matter enormously
 
 ### Branch Prediction
 
-Modern CPUs deeply pipeline instructions and speculate on branch outcomes. A branch that is
+Modern CPUs deeply [pipeline](/glossary/) instructions and speculate on [branch](/glossary/) outcomes. A branch that is
 Unpredictable can cost 15-20 cycles per misprediction. Algorithms with unpredictable branching
 Patterns (e.g., quicksort on adversarial data, binary search on random data) suffer significantly.
 

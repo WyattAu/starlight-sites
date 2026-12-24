@@ -21,14 +21,14 @@ categories:
 
 ## Reference Collapsing and Forwarding References
 
-Reference collapsing is the template mechanism that enables a single function template to accept
+Reference collapsing is the template mechanism that enables a single [function](/glossary/) template to accept
 both lvalues and rvalues while preserving their original value category. Combined with
 `std::forward`. This enables **perfect forwarding**, the foundation behind `std::make_unique`
-`std::make_shared`, `emplace_back` and virtually every factory function in the standard library.
+`std::make_shared`, `emplace_back` and virtually every [factory](/glossary/) function in the standard library.
 
 ## 3.1 The Rules
 
-Reference collapsing occurs when a reference to a reference is formed during **template argument
+Reference collapsing occurs when a reference to a reference is formed during **template [argument](/glossary/)
 Deduction** or **typedef/alias template substitution** [N4950 §13.3.2.3]. The language defines four
 Rules:
 
@@ -52,7 +52,7 @@ Reference.
 Reference collapsing does **not** occur in direct type declarations, you cannot declare `int& & x;`
 In C++. It occurs only in:
 
-1. **Template instantiation** where a template parameter is deduced to be a reference type.
+1. **Template instantiation** where a template [parameter](/glossary/) is deduced to be a [reference type](/glossary/).
 2. **typedef / alias template** substitution where the substituted type is a reference.
 3. **`decltype`** of an expression that is a reference.
 
@@ -102,7 +102,7 @@ Lvalue is passed, making perfect forwarding possible.
 
 ## 4.1 Distinguishing Forwarding References from Rvalue References
 
-The syntax `T&&` has two distinct meanings depending on context:
+The [syntax](/glossary/) `T&&` has two distinct meanings depending on context:
 
 1. **Rvalue reference:** `void f(int&& x)`, `T` is a concrete type, not deduced. This function
    accepts **only rvalues**.
@@ -293,7 +293,7 @@ Combinatorial explosion.
 
 ## Intuition
 
-**Reference collapsing is like a Russian nesting doll:** When you have a reference to a reference (`T& &`), the compiler collapses it into a single reference (`T&`). It's like a nesting doll, no matter how many layers you add, the outer shell is still just a doll. The rules are simple: `T& &` → `T&`, `T& &&` → `T&`, `T&& &` → `T&`, `T&& &&` → `T&&`. Only `T&& &&` preserves the rvalue reference, everything else collapses to an lvalue reference.
+**Reference collapsing is like a Russian nesting doll:** When you have a reference to a reference (`T& &`), the [compiler](/glossary/) collapses it into a single reference (`T&`). It's like a nesting doll, no matter how many layers you add, the outer shell is still just a doll. The rules are simple: `T& &` → `T&`, `T& &&` → `T&`, `T&& &` → `T&`, `T&& &&` → `T&&`. Only `T&& &&` preserves the rvalue reference, everything else collapses to an lvalue reference.
 
 **Why it matters:** Reference collapsing is the mechanism behind `std::forward` and perfect forwarding. When you write `template<typename T> void f(T&& x)`the `T&&` is a "forwarding reference", it preserves the value category of the argument. If you pass an lvalue, `T` is `T&` and `T&&` collapses to `T&`. If you pass an rvalue, `T` is `T` and `T&&` stays `T&&`. This is how a single template function can forward arguments correctly.
 
@@ -310,7 +310,7 @@ Combinatorial explosion.
 
 ## 5.1 Reference Collapsing Under the Hood
 
-Reference collapsing is not a runtime mechanism, it is purely a compile-time type substitution rule
+Reference collapsing is not a [runtime](/glossary/) mechanism, it is purely a compile-time type substitution rule
 Enforced by the C++ core language. When the compiler instantiates a template and deduces `T` to be a
 Reference type, any `T&&` or `T&` formed from that `T` undergoes collapsing according to the table
 above. This happens during **type alias substitution** [N4950 §13.3.2.3].
@@ -325,7 +325,7 @@ int y = 10;
 f(y);  // T deduced as int&
 ```
 
-The deduction process for forwarding references [N4950 §13.3.2.3]:
+The deduction [process](/glossary/) for forwarding references [N4950 §13.3.2.3]:
 
 1. The argument `y` is an lvalue of type `int`.
 2. Under forwarding reference rules, when the argument is an lvalue, `T` is deduced as `int&` (not
@@ -344,7 +344,7 @@ If the argument were an rvalue:
 
 ## 5.2 The `auto&&` Case
 
-`auto&&` in variable declarations follows the same reference collapsing rules as template argument
+`auto&&` in [variable](/glossary/) declarations follows the same reference collapsing rules as template argument
 Deduction. This is because `auto` is conceptually a template parameter:
 
 ```cpp
@@ -367,7 +367,7 @@ void auto_forwarding_ref() {
 }
 ```
 
-This is the mechanism behind **range-based for loops**. The standard specifies that the loop
+This is the mechanism behind **range-based for loops**. The standard specifies that the [loop](/glossary/)
 Variable in `for (auto&& elem : container)` uses a forwarding reference, which means it can bind to
 both lvalue and rvalue elements without copying:
 
@@ -403,8 +403,8 @@ void range_for_forwarding() {
 ```
 
 :::tip
-To write generic range-based for loops that work with both lvalue and rvalue ranges, and with proxy
-Iterators that return prvalues (like `std::vector<bool>`).
+To write generic range-based for loops that work with both lvalue and rvalue ranges, and with [proxy](/glossary/)
+Iterators that [return](/glossary/) prvalues (like `std::vector<bool>`).
 :::
 
 ## 5.3 `std::forward` Implementation Detail
@@ -445,7 +445,7 @@ Let us trace through the two cases:
 
 The key insight is that `std::forward` does **not** move anything. It is purely a **conditional
 Cast** that produces an lvalue reference or rvalue reference based on the deduced type `T`. The
-Actual move semantics come from the overload resolution of the receiving function (e.g., a move
+Actual move [semantics](/glossary/) come from the overload resolution of the receiving function (e.g., a move
 Constructor or move assignment operator that accepts `T&&`).
 
 ## 5.4 Forwarding References with `const` and CV-Qualifiers
@@ -570,7 +570,7 @@ the same lifetime concerns documented.
 
 ## 5.6 Forwarding in Class Templates
 
-Forwarding references work in class template constructors, but with a subtlety: the forwarding
+Forwarding references work in [class](/glossary/) template constructors, but with a subtlety: the forwarding
 Reference constructor can compete with copy/move constructors:
 
 ```cpp
@@ -608,7 +608,7 @@ void forwarding_constructor_pitfall() {
 ```
 
 The standard library's own containers use **SFINAE constraints** to prevent forwarding reference
-Constructors from shadowing copy/move constructors. The typical pattern in C++20 is:
+Constructors from [shadowing](/glossary/) copy/move constructors. The typical pattern in C++20 is:
 
 ```cpp
 #include <concepts>
@@ -635,7 +635,7 @@ struct SafeWidget {
 | Situation                         | Use                  | Reason                                     |
 | :-------------------------------- | :------------------- | :----------------------------------------- |
 | Forwarding a function parameter   | `std::forward<T>`    | Preserves original value category          |
-| Unconditionally casting to rvalue | `std::move(x)`       | Intentionally discarding the source object |
+| Unconditionally casting to rvalue | `std::move(x)`       | Intentionally discarding the source [object](/glossary/) |
 | Moving a local variable           | `std::move(x)`       | Local is about to be destroyed anyway      |
 | In a factory/emplacement function | `std::forward<Args>` | Each arg may be lvalue or rvalue           |
 
@@ -698,7 +698,7 @@ Reference collapsing is the rulebook for what happens when you layer references 
    }
    ```
 
-3. **Adding constraints that break forwarding reference deduction:** A `requires` clause that
+3. **Adding constraints that [break](/glossary/) forwarding reference deduction:** A `requires` clause that
    references `T` can cause the parameter to be treated as a plain rvalue reference rather than a
    forwarding reference. Use the `!std::same_as<std::decay_t<T>, ...>` pattern or C++20 concepts
    carefully.

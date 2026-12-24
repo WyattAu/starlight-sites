@@ -300,7 +300,7 @@ Mussolini's totalitarianism was, however, less systematic and less effective tha
 Italian state bureaucracy was never fully purged of non-Fascists; the monarchy, the army, and the
 church retained significant independent power; and the regime's ideological coherence was
 questionable -- Fascism was more a collection of slogans and rituals than a coherent political
-Philosophy.
+[Philosophy](/glossary/).
 
 ### Hitler and Nazism
 
@@ -374,7 +374,7 @@ Invasion in 1941.
 #### The Great Purge (1936--1938)
 
 The Great Purge, or `Yezhovshchina` (named after NKVD chief Nikolai Yezhov), was the most extensive
-Episode of political repression in Soviet history. Three Moscow Show Trials (1936--1938) provided
+Episode of political repression in Soviet [history](/glossary/). Three Moscow Show Trials (1936--1938) provided
 the public spectacle: Zinoviev and Kamenev were tried and executed in August 1936; a second trial of
 leading Bolsheviks, including Karl Radek, took place in January 1937; and the third trial, of
 Nikolai Bukharin, Alexei Rykov, and the Red Army commander Mikhail Tukhachevsky, occurred in

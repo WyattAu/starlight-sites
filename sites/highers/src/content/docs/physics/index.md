@@ -21,7 +21,7 @@ categories:
 
 ## Scottish Highers Physics
 
-Higher Physics covers mechanics, dynamics, electricity, waves, and radiation. The course emphasises
+Higher Physics covers mechanics, [dynamics](/glossary/), electricity, waves, and radiation. The course emphasises
 both theoretical understanding and practical applications, preparing students for engineering and
 science degrees.
 
@@ -29,13 +29,13 @@ science degrees.
 
 ### Mechanics
 
-Kinematics, forces, energy, power, projectiles, and Newton's laws of motion.
+[Kinematics](/glossary/), forces, energy, [power](/glossary/), projectiles, and [Newton's laws](/glossary/) of motion.
 
 → **[Full notes](https://leaving-cert.wyattau.com/physics/1-mechanics/mechanics/)**
 
 ### Dynamics & Space
 
-Momentum, impulse, collisions, gravitation, orbital mechanics, and space physics.
+[Momentum](/glossary/), impulse, collisions, gravitation, orbital mechanics, and space physics.
 
 → **[Full notes](/physics/2-dynamics-space/dynamics-space/)**
 
@@ -47,14 +47,14 @@ Circuit analysis, Ohm's law, power, internal resistance, AC circuits, and semico
 
 ### Particles & Waves
 
-Wave properties, refraction, diffraction, interference, the photoelectric effect, and particle
+[Wave properties](/glossary/), refraction, diffraction, interference, the photoelectric effect, and particle
 physics.
 
 → **[Full notes](/physics/4-particles-waves/particles-waves/)**
 
 ### Waves & Radiation
 
-Electromagnetic spectrum, nuclear radiation, half-life, nuclear reactions, and dosimetry.
+[Electromagnetic spectrum](/glossary/), nuclear radiation, half-life, nuclear reactions, and dosimetry.
 
 → **[Full notes](/physics/5-waves-radiation/waves-radiation/)**
 
@@ -65,19 +65,19 @@ Memorise key formulae and practise deriving them. Pay attention to unit conversi
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -122,7 +122,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -134,7 +134,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -175,7 +175,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 

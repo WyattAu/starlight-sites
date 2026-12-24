@@ -20,7 +20,7 @@ categories:
 
 ## Overview
 
-HTTP/2 (RFC 9113) and HTTP/3 (RFC 9114) are the modern versions of the Hypertext Transfer Protocol.
+HTTP/2 (RFC 9113) and HTTP/3 (RFC 9114) are the modern versions of the Hypertext Transfer [Protocol](/glossary/).
 HTTP/2 brought binary framing, multiplexing, and header compression to address the limitations of
 HTTP/1.1. HTTP/3 replaces TCP with QUIC (a UDP-based transport) to eliminate TCP-level head-of-line
 Blocking and enable features like connection migration.
@@ -52,7 +52,7 @@ over a single TCP connection, and all communication is split into smaller messag
 
 A stream is a bidirectional flow of frames within a single HTTP/2 connection. Multiple streams are
 Multiplexed over a single TCP connection. Each stream has a unique 31-bit identifier.
-Client-initiated streams use odd numbers; server-initiated streams use even numbers.
+Client-initiated streams use odd numbers; [server](/glossary/)-initiated streams use even numbers.
 
 ```
 Client                                          Server
@@ -149,7 +149,7 @@ Client                                          Server
 
 :::caution
 The rationale: caching is more effective (the client can predict what it needs based on the HTML),
-Push is hard to get right (pushing resources the client already has cached wastes bandwidth), and
+Push is hard to get right (pushing resources the client already has cached wastes [bandwidth](/glossary/)), and
 Push complicates the client's cache state. Use `&lt;link rel="preload"&gt;` instead.
 
 ### Stream Priority and Dependencies
@@ -199,7 +199,7 @@ The SETTINGS frame configures connection-level parameters:
 | ENABLE_PUSH            | 1         | Server push enabled (0 = disabled)           |
 | MAX_CONCURRENT_STREAMS | unlimited | Maximum concurrent streams per connection    |
 | INITIAL_WINDOW_SIZE    | 65535     | Initial flow control window for new streams  |
-| MAX_FRAME_SIZE         | 16384     | Maximum frame payload size (16384 to 2^24-1) |
+| MAX_FRAME_SIZE         | 16384     | Maximum frame [payload](/glossary/) size (16384 to 2^24-1) |
 | MAX_HEADER_LIST_SIZE   | unlimited | Maximum total header size                    |
 
 </div>
@@ -223,7 +223,7 @@ This is the fundamental limitation of HTTP/2. While HTTP/2 eliminates head-of-li
 Streams (a stalled stream does not block other streams), it does not eliminate head-of-line blocking
 at the TCP level.
 
-When a TCP packet is lost, all subsequent TCP segments cannot be delivered to the application until
+When a TCP [packet](/glossary/) is lost, all subsequent TCP segments cannot be delivered to the application until
 the lost packet is retransmitted and arrives in order. This means a single lost packet blocks ALL
 HTTP/2 streams on that connection, even if the lost packet belongs to only one stream.
 
@@ -241,7 +241,7 @@ After loss: ALL streams blocked until packet 3 is retransmitted
 (even though streams 3 and 5's data was received)
 ```
 
-This is especially problematic on lossy networks (mobile, satellite) where packet loss rates of 1-5%
+This is especially problematic on lossy networks (mobile, satellite) where [packet loss](/glossary/) rates of 1-5%
 are common. On a 1% loss network, HTTP/2 can perform worse than HTTP/1.1 with multiple connections
 because HTTP/1.1's multiple TCP connections provide independent loss recovery.
 
@@ -262,7 +262,7 @@ QUIC (RFC 9000) is a general-purpose transport protocol, not specific to HTTP/3.
 | Property                  | TCP + TLS                | QUIC                     |
 | ------------------------- | ------------------------ | ------------------------ |
 | Transport                 | TCP                      | UDP                      |
-| Encryption                | TLS (separate handshake) | Integrated (TLS 1.3)     |
+| [Encryption](/glossary/)                | TLS (separate handshake) | Integrated (TLS 1.3)     |
 | Handshake                 | 2-3 RTT                  | 1 RTT (0-RTT for repeat) |
 | Head-of-line blocking     | Yes (TCP level)          | No (per-stream recovery) |
 | Connection identification | 4-tuple (IP+port)        | Connection ID            |
@@ -449,7 +449,7 @@ All modern browsers support HTTP/3:
 
 ### Latency
 
-HTTP/3's 1-RTT handshake (vs HTTP/2's 2-3 RTT) provides a measurable latency improvement for first
+HTTP/3's 1-RTT handshake (vs HTTP/2's 2-3 RTT) provides a measurable [latency](/glossary/) improvement for first
 Connections. For repeat connections with 0-RTT, the improvement is even more significant.
 
 <div class="table-wrap">
@@ -464,7 +464,7 @@ Connections. For repeat connections with 0-RTT, the improvement is even more sig
 
 ### Throughput
 
-HTTP/3 and HTTP/2 have similar throughput on low-loss networks. HTTP/3 is significantly better on
+HTTP/3 and HTTP/2 have similar [throughput](/glossary/) on low-loss networks. HTTP/3 is significantly better on
 Lossy networks (mobile, satellite) due to the elimination of TCP-level HOL blocking.
 
 ### Connection Setup Time
@@ -645,7 +645,7 @@ Unsigned integer indicating the window increment.
 
 ### PING (0x6)
 
-A keepalive mechanism. The payload is 8 opaque bytes. The receiver must respond with a PING frame
+A keepalive mechanism. The payload is 8 opaque bytes. The receiver must respond with a [PING](/glossary/) frame
 Containing the same payload. PING frames can be sent by either side at any time.
 
 ### RST_STREAM (0x3)

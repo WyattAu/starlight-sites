@@ -22,7 +22,7 @@ categories:
 
 ## Manifest Destiny and Westward Expansion
 
-The idea of **Manifest Destiny** -- the belief that the United States was divinely ordained to
+The idea of **[Manifest Destiny](/glossary/)** -- the belief that the United States was divinely ordained to
 expand across the North American continent -- drove westward expansion in the 1840s and intensified
 sectional conflict over the expansion of slavery.
 
@@ -110,8 +110,8 @@ sectional conflict over the expansion of slavery.
   Lincoln called for 75,000 volunteers, prompting four more states to secede
 - **First Battle of Bull Run (Manassas) (July 1861)**: Confederate victory; showed the war would be
   long and difficult
-- **Emancipation Proclamation (January 1, 1863)**: Lincoln declared all enslaved people in
-  rebel-held territory to be free; transformed the war's purpose from merely preserving the Union to
+- **[Emancipation Proclamation](/glossary/) (January 1, 1863)**: Lincoln declared all enslaved people in
+  rebel-held territory to be free; transformed the war's [purpose](/glossary/) from merely preserving the Union to
   abolishing slavery; allowed Black soldiers to serve in the Union Army (over 180,000 served)
 - **Battle of Antietam (September 1862)**: Bloodiest single day in American military history; Lee's
   first invasion of the North was repulsed; gave Lincoln the opportunity to issue the Emancipation
@@ -130,7 +130,7 @@ sectional conflict over the expansion of slavery.
 
 - **North**: Industrial production increased dramatically; women entered the workforce in large
   numbers; draft riots (New York City Draft Riots, 1863); Lincoln suspended habeas corpus
-- **South**: Severe shortages of food, clothing, and medicine; inflation devastated the economy;
+- **South**: Severe shortages of food, clothing, and medicine; [inflation](/glossary/) devastated the economy;
   bread riots in Richmond (1863); enslaved people increasingly resisted and fled toward Union lines
 - **African Americans**: Served in the Union military (54th Massachusetts Regiment); laboured as
   contrabands and freedmen; pressed for emancipation and equal rights
@@ -150,8 +150,8 @@ sectional conflict over the expansion of slavery.
 ### Congressional (Radical) Reconstruction (1867-1877)
 
 - Republicans in Congress opposed Johnson's lenient approach
-- **Reconstruction Acts (1867)**: Divided the South into five military districts; required states to
-  draft new constitutions guaranteeing African American male suffrage; states had to ratify the 14th
+- **[Reconstruction](/glossary/) Acts (1867)**: Divided the South into five military districts; required states to
+  draft new constitutions guaranteeing African American male [suffrage](/glossary/); states had to ratify the 14th
   Amendment
 - **14th Amendment (1868)**: Granted citizenship to all persons born or naturalised in the US;
   guaranteed equal protection under the law and due process; prohibited states from depriving
@@ -191,9 +191,9 @@ Reconstruction
 
 ## Intuition
 
-Period 5 (1844-1877) is the **most transformative period in American history**, it encompasses the sectional crisis, the Civil War, and Reconstruction. The central question is: what kind of nation would America become?
+Period 5 (1844-1877) is the **most transformative period in American history**, it encompasses the sectional crisis, the [Civil War](/glossary/), and Reconstruction. The central question is: what kind of nation would America become?
 
-**Slavery as the central issue:** Every political debate in this period, westward expansion, states' rights, tariffs, popular sovereignty, ultimately came back to slavery. The Kansas-Nebraska Act, the Dred Scott decision, and John Brown's raid were all manifestations of the fundamental conflict between a slave South and a free North.
+**Slavery as the central issue:** Every political debate in this period, westward expansion, states' rights, tariffs, popular sovereignty, ultimately came back to slavery. The Kansas-Nebraska Act, the [Dred Scott decision](/glossary/), and John Brown's raid were all manifestations of the fundamental conflict between a slave South and a free North.
 
 **The Civil War as a revolution:** The war didn't just preserve the Union, it ended slavery, established federal supremacy over states, and transformed the Constitution through the 13th, 14th, and 15th Amendments. These amendments created a new definition of citizenship and equal protection that would be invoked for generations.
 
@@ -209,7 +209,7 @@ Period 5 (1844-1877) is the **most transformative period in American history**, 
 
 ## Cross-References
 
-- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Shows how westward expansion and the slavery debate intensified after the American Revolution and early republic.
+- [Periods 3-4 (1754-1848)](/history/2-periods-3-4/periods-3-4/): Shows how westward expansion and the slavery debate intensified after the [American Revolution](/glossary/) and early republic.
 - [Period 6 (1865-1898)](/history/4-period-6/period-6/): Explores the consequences of the Civil War and Reconstruction, including the rise of Jim Crow laws and economic transformation.
 - [AP US History Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Tests your knowledge of the Civil War and Reconstruction era, highlighting areas needing review.
 - [AP US History Practice](https://admissions.wyattau.com/practice-admissions/): Provides practice questions on slavery, the Civil War, and Reconstruction.

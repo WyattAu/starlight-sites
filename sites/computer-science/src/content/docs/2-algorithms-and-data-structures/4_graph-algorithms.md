@@ -19,7 +19,7 @@ description: "BFS explores the graph level by level from a source vertex. Compre
 
 ## Intuition
 
-Graph algorithms explore the structure of connections. BFS radiates outward like ripples in a pond, discovering vertices level by level and guaranteeing shortest paths in unweighted graphs. DFS plunges deep into branches before backtracking, useful for detecting cycles and exploring connectivity. Dijkstra's algorithm extends BFS to weighted graphs using a priority queue, always expanding the cheapest unvisited vertex. The Bellman-Ford algorithm handles negative weights by relaxing edges repeatedly, while minimum spanning tree algorithms find the cheapest way to connect all vertices.
+Graph algorithms explore the structure of connections. BFS radiates outward like ripples in a pond, discovering vertices level by level and guaranteeing shortest paths in unweighted graphs. DFS plunges deep into branches before backtracking, useful for detecting cycles and exploring connectivity. Dijkstra's [algorithm](/glossary/) extends BFS to weighted graphs using a priority [queue](/glossary/), always expanding the cheapest unvisited vertex. The Bellman-Ford algorithm handles negative weights by relaxing edges repeatedly, while minimum spanning [tree](/glossary/) algorithms find the cheapest way to connect all vertices.
 
 ### 4.1 Breadth-First Search (BFS)
 
@@ -44,7 +44,7 @@ BFS(G, s):
 **Theorem 4.1.** BFS runs in $O(V + E)$ time and discovers shortest paths (in terms of number of
 Edges) from the source to all reachable vertices.
 
-_Proof._ **Time:** Each vertex is enqueued at most once and dequeued at most once: $O(V)$. Each edge
+_Proof._ **Time:** Each vertex is enqueued at most once and dequeued at most once: $O(V)$. Each [edge](/glossary/)
 is examined at most twice (once from each endpoint): $O(E)$. Total: $O(V + E)$.
 
 **Correctness:** We prove by induction on the length of shortest paths. Let $v$ be a vertex
@@ -111,7 +111,7 @@ the following holds: (1) $d[u] \lt d[v] \lt f[v] \lt f[u]$ (interval nesting), (
 $d[v] \lt d[u] \lt f[u] \lt f[v]$ (interval nesting), or (3) the intervals $[d[u], f[u]]$ and
 $[d[v], f[v]]$ are disjoint.
 
-_Proof._ The DFS call stack forms a nesting of intervals. When we start visiting $v$ from $u$ We must
+_Proof._ The DFS call [stack](/glossary/) forms a nesting of intervals. When we start visiting $v$ from $u$ We must
 finish $v$ before finishing $u$ Giving nesting. If $u$ and $v$ are in different DFS trees, their
 intervals are disjoint. $\blacksquare$
 
@@ -207,7 +207,7 @@ are non-negative, $\delta(s, y) \leq \delta(s, u)$. But
 $d[y] \leq \delta(s, y) \leq \delta(s, u) \lt d[u]$ And $y$ is in $Q$ Contradicting that $u$ has the
 minimum $d$-value in $Q$. $\blacksquare$
 
-**Theorem 4.8.** Dijkstra's algorithm with a binary heap runs in $O((V + E)\log V)$ time. With a
+**Theorem 4.8.** Dijkstra's algorithm with a binary [heap](/glossary/) runs in $O((V + E)\log V)$ time. With a
 Fibonacci heap: $O(V \log V + E)$.
 
 _Proof._ Each vertex is extracted from the priority queue at most once: $O(V \log V)$. Each edge is
@@ -512,7 +512,7 @@ ${A, B, C, D, E}$. Cost: 14.
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Graph algorithm complexity is analysed using the same Big-O framework as other algorithms.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Graph algorithm [complexity](/glossary/) is analysed using the same Big-O framework as other algorithms.
 - [Data Structures](/2-algorithms-and-data-structures/fundamental-data-structures/) -- Adjacency lists and matrices are the data structures that represent graphs for algorithmic processing.
 - [Discrete Mathematics](/1-discrete-mathematics/graph-theory/) -- Graph theory provides the mathematical foundations for graph algorithms including connectivity and paths.
 

@@ -904,7 +904,7 @@ the potential benefits for human health.
 
 A pedigree shows a family with an autosomal recessive condition (cystic fibrosis, CF). Individual
 I-1 is unaffected, I-2 is unaffected. They have two children: II-1 (unaffected daughter) and II-2
-(affected son). II-1 marries an unrelated unaffected man (II-3) with no family history of CF. They
+(affected son). II-1 marries an unrelated unaffected man (II-3) with no family [history](/glossary/) of CF. They
 have one child, III-1 (unaffected). (a) Determine the genotypes of all individuals. (b) Calculate
 the probability that individual II-1 is a carrier. (c) If II-1 and II-3 have another Child, what is
 the probability it will have CF? (d) The population carrier frequency for CF is Approximately $1$ in

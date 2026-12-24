@@ -39,7 +39,7 @@ subgroup If and only if $H$ is closed under the group operation.
 
 **Example.** For any group $G$, ${e}$ and $G$ itself are subgroups (the **trivial subgroups**).
 
-**Example.** The set $SL_n(\mathbb{R})$ of $n \times n$ real matrices with determinant $1$ is a
+**Example.** The set $SL_n(\mathbb{R})$ of $n \times n$ real matrices with [determinant](/glossary/) $1$ is a
 subgroup of $GL_n(\mathbb{R})$.
 
 **Example.** The set $A_n$ of even permutations in $S_n$ is a subgroup called the **alternating
@@ -148,7 +148,7 @@ four-group).
 
 _Solution._ Let $\sigma = (1\ 2\ \ldots\ n)$ and $\tau = (1\ 2)$. For any $1 \leq i \lt n$
 $\sigma^{i-1}\tau\sigma^{-(i-1)} = (i\ i+1)$ (conjugation by $\sigma$ shifts the transposition).
-Since adjacent transpositions $(i\ i+1)$ generate $S_n$ (every permutation factors into adjacent
+Since adjacent transpositions $(i\ i+1)$ generate $S_n$ (every [permutation](/glossary/) factors into adjacent
 Transpositions), we have $S_n = \langle \sigma, \tau \rangle$. $\blacksquare$
 
 </details>

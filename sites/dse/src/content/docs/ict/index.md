@@ -102,7 +102,7 @@ applicable.
 
 1. **Practise past papers**. DSE ICT questions follow consistent formats. Familiarity with question
    types (multiple choice, structured, long response) is essential.
-2. **Know your paper structure**. Paper 1 (Core, 40%) covers theory; Paper 2 (Elective, 30%) covers
+2. **Know your [paper](/glossary/) structure**. [Paper 1](/glossary/) (Core, 40%) covers theory; [Paper 2](/glossary/) (Elective, 30%) covers
    your chosen option; Paper 3 (SPA, 30%) is the practical coursework component.
 3. **Learn SQL practically**. Set up a SQLite database and practise writing queries. The database
    questions require actual SQL, not just theory.

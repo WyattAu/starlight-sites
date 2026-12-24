@@ -48,7 +48,7 @@ One shows $m^*(E_k) \uparrow m^*(E \setminus A)$: the sets increase to $E \setmi
 tail is controlled by splitting the annuli
 $R_j = {x : 1/(j+1) \leq d(x, A) < 1/j}$ into even- and odd-indexed subfamilies; each
 subfamily is pairwise separated, so metric additivity makes the sum of its annulus measures at
-most $m^*(E) < \infty$, forcing both sub-series (hence their sum) to have vanishing tails. Letting
+most $m^*(E) < \infty$, forcing both sub-[series](/glossary/) (hence their sum) to have vanishing tails. Letting
 $k \to \infty$: $m^*(E) \geq m^*(E \cap A) + m^*(E \setminus A)$. So $A$ is measurable.
 
 Thus all closed sets are measurable; by the σ-algebra property of the measurable sets
@@ -127,7 +127,7 @@ $$
 m^*(E \cap B) + m^*(E \setminus B) \leq 0 + m^*(E) = m^*(E),
 $$
 
-and the reverse inequality is subadditivity. $\blacksquare$
+and the reverse [inequality](/glossary/) is subadditivity. $\blacksquare$
 
 ### 4.2 The Vitali Set
 
@@ -197,7 +197,7 @@ $B$ and its complement intersect every uncountable closed set. Bernstein sets ex
 Axiom of Choice. They are not Lebesgue measurable and, in fact, have inner measure zero and outer
 measure infinite.
 
-**Example 4.4 (Hamel Basis).** A **Hamel basis** of $\mathbb{R}$ over $\mathbb{Q}$ gives another
+**Example 4.4 (Hamel [Basis](/glossary/)).** A **Hamel basis** of $\mathbb{R}$ over $\mathbb{Q}$ gives another
 construction. If $H$ is a Hamel basis, then many linear combinations of $H$ yield non-measurable
 sets. In particular, the set of numbers whose first basis coefficient is positive is not measurable.
 
@@ -243,7 +243,7 @@ Lebesgue measure *the* notion of length, area, and volume; and it is exactly wha
 Vitali set to exist, since invariance plus countable additivity cannot both hold on all of
 $\mathcal{P}(\mathbb{R})$.
 
-**Proposition 4.11 (Continuity from Above/Below).** If ${A_k}$ is a sequence of measurable sets:
+**Proposition 4.11 ([Continuity](/glossary/) from Above/Below).** If ${A_k}$ is a [sequence](/glossary/) of measurable sets:
 
 - If $A_k \uparrow A$ (i.e., $A_1 \subseteq A_2 \subseteq \cdots$ and $\bigcup A_k = A$), then
   $m(A) = \lim_{k\to\infty} m(A_k)$.
@@ -305,7 +305,7 @@ $n$, $m(C) \leq \lim_{n\to\infty} (2/3)^n = 0$. $\blacksquare$
 ## Cross-References
 
 - **[Lebesgue Outer Measure and Caratheodory Extension](/10-measure-theory/lebesgue-outer-measure-and-caratheodory-extension/)**: Provides the construction of Lebesgue measure via outer measures and the Caratheodory criterion used throughout this file.
-- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines functions that are compatible with the measurable set structure, forming the basis for Lebesgue integration.
+- **[Measurable Functions](/10-measure-theory/measurable-functions/)**: Defines functions that are compatible with the measurable set structure, forming the basis for Lebesgue [integration](/glossary/).
 - **[Radon-Nikodym Derivative and Lebesgue Decomposition](/10-measure-theory/radon-nikodym-derivative-and-lebesgue-decomposition/)**: Uses the decomposition of measures into absolutely continuous and singular parts, concepts rooted in the measurability theory here.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

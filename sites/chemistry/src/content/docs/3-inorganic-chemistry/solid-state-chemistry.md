@@ -54,7 +54,7 @@ orthorhombic, 2 tetragonal, 1 rhombohedral, 1 hexagonal, 3 cubic.
 
 ### 1.3 Hexagonal Close-Packed (HCP)
 
-**Theorem 1 (HCP Structure):** ABAB stacking sequence. Each atom has CN = 12. Same packing
+**Theorem 1 (HCP Structure):** ABAB stacking sequence. Each [atom](/glossary/) has CN = 12. Same packing
 fraction as FCC (74.0%).
 
 Atoms per unit cell: 6 (in the conventional cell).
@@ -131,7 +131,7 @@ $\blacksquare$
 ### 3.1 Lattice Energy
 
 **Definition 2 (Lattice Energy, $\Delta U$):** The energy released when 1 mol of an ionic solid is
-formed from its gaseous ions. Always exothermic.
+formed from its gaseous ions. Always [exothermic](/glossary/).
 
 **Theorem 3 (Born-Haber Cycle):** Lattice energy can be calculated thermodynamically:
 
@@ -203,7 +203,7 @@ $$
 n_i = n_e = n_h = \sqrt{N_c N_v}\,e^{-E_g/2k_BT}
 $$
 
-where $n_e$ is the electron concentration, $n_h$ is the hole concentration, and $N_c$, $N_v$ are
+where $n_e$ is the electron [concentration](/glossary/), $n_h$ is the hole concentration, and $N_c$, $N_v$ are
 the effective density of states.
 
 **Extrinsic semiconductors:**
@@ -347,7 +347,7 @@ Examples:
 
 ### 7.2 Alloy Phase Diagrams
 
-**Solid solution:** Atoms of different elements share the same lattice.
+**Solid [solution](/glossary/):** Atoms of different elements share the same lattice.
 
 - **Substitutional:** Similar-sized atoms (e.g., Cu–Ni).
 - **Interstitial:** Small atoms in the voids of a metal lattice (e.g., C in Fe → steel).
@@ -389,7 +389,7 @@ As $R \to 0$, surface atoms become a larger fraction of total atoms, leading to:
 | Nanotubes         | 1D         | Carbon nanotubes, BN nanotubes |
 | Nanowires         | 1D         | Si nanowires, Ag nanowires  |
 | Nanosheets        | 2D         | Graphene, MoS$_2$           |
-| Nanocomposites    | 3D         | Nanoparticle-polymer blends |
+| Nanocomposites    | 3D         | Nanoparticle-[polymer](/glossary/) blends |
 
 </div>
 
@@ -424,7 +424,7 @@ Common zeolite structures: Linde Type A (LTA), Faujasite (FAU, includes X and Y 
 **Definition 11 (Superconductor):** A material with zero electrical resistance below a critical
 temperature $T_c$.
 
-**Theorem 9 (BCS Theory):** Below $T_c$, electrons form Cooper pairs via phonon-mediated attraction:
+**Theorem 9 (BCS [Theory](/glossary/)):** Below $T_c$, electrons form Cooper pairs via phonon-mediated attraction:
 
 $$
 2\Delta = 3.53\,k_B\,T_c
@@ -446,8 +446,8 @@ Cuprate superconductors (e.g., YBa$_2$Cu$_3$O$_7$, $T_c = 92$ K):
 
 ### 11.1 Wustite (Fe$_{1-x}$O)
 
-**Definition 12 (Non-Stoichiometry):** Many transition metal oxides have variable stoichiometry due
-to mixed oxidation states and defects.
+**Definition 12 (Non-Stoichiometry):** Many [transition metal](/glossary/) oxides have variable stoichiometry due
+to mixed [oxidation](/glossary/) states and defects.
 
 Fe$_{1-x}$O: Some Fe$^{2+}$ is oxidized to Fe$^{3+}$, with vacancies maintaining charge balance.
 
@@ -499,7 +499,7 @@ Examples:
 ### Example 1: Calculating Density from Unit Cell Parameters
 
 **Problem:** Sodium chloride crystallises in a face-centred cubic structure with a = 564 pm. Calculate the density of NaCl. (M_Na = 23.0, M_Cl = 35.5 g/mol, N_A = 6.022 x 10^23).
-**Solution:** NaCl unit cell contains 4 Na+ and 4 Cl- ions (FCC arrangement). Molar mass of NaCl = 58.5 g/mol. Mass of unit cell = (4 x 58.5) / (6.022 x 10^23) = 3.886 x 10^-22 g. Volume = a^3 = (564 x 10^-10 cm)^3 = 1.795 x 10^-22 cm^3. Density = 3.886 x 10^-22 / 1.795 x 10^-22 = 2.17 g/cm^3. Literature value: 2.16 g/cm^3.
+**Solution:** NaCl unit cell contains 4 Na+ and 4 Cl- ions (FCC arrangement). [Molar mass](/glossary/) of NaCl = 58.5 g/mol. Mass of unit cell = (4 x 58.5) / (6.022 x 10^23) = 3.886 x 10^-22 g. Volume = a^3 = (564 x 10^-10 cm)^3 = 1.795 x 10^-22 cm^3. Density = 3.886 x 10^-22 / 1.795 x 10^-22 = 2.17 g/cm^3. Literature value: 2.16 g/cm^3.
 
 ### Example 2: Predicting Stoichiometry from Radius Ratio
 

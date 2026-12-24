@@ -22,7 +22,7 @@ import Citations from '@components/Citations.astro'
 
 ## Variables in Ruby
 
-Ruby has several types of variables, each with distinct scope and purpose. Variables do not need
+[Ruby](/glossary/) has several types of variables, [each](/glossary/) with distinct scope and purpose. Variables do not need
 explicit type declarations -- Ruby is dynamically typed, meaning the interpreter determines types at
 runtime.
 
@@ -100,7 +100,7 @@ Ruby follows strict naming conventions that communicate intent and scope:
 | ------------------ | -------------------------------------------- | ------------------------------ |
 | `snake_case`       | Methods, local variables, instance variables | `user_name`, `calculate_total` |
 | `UPPER_SNAKE_CASE` | Constants                                    | `MAX_RETRIES`, `API_VERSION`   |
-| `CamelCase`        | Class and module names                       | `UserAccount`, `HttpClient`    |
+| `CamelCase`        | [Class](/glossary/) and [module](/glossary/) names                       | `UserAccount`, `HttpClient`    |
 | `@snake_case`      | Instance variables                           | `@first_name`, `@is_active`    |
 | `@@snake_case`     | Class variables                              | `@@instance_count`             |
 | `$snake_case`      | Global variables (avoid when possible)       | `$stdin`, `$LOAD_PATH`         |
@@ -152,7 +152,7 @@ end
 
 ## Data Types
 
-Ruby is a purely object-oriented language. Every value is an object with its own class and methods.
+Ruby is a purely [object](/glossary/)-oriented language. Every value is an object with its own class and methods.
 
 ### Numeric Types
 
@@ -546,7 +546,7 @@ arr[2...4]   # => [2, 3]
 
 ## Duck Typing
 
-Ruby uses duck typing -- "If it walks like a duck and quacks like a duck, then it must be a duck."
+Ruby uses [duck typing](/glossary/) -- "If it walks like a duck and quacks like a duck, then it must be a duck."
 Objects are classified by what they can do (their methods), not by their class hierarchy:
 
 ```ruby
@@ -627,7 +627,7 @@ sym.upcase!  # => NoMethodError (Symbol has no mutating methods)
 
 ### freeze
 
-The `freeze` method prevents further modification of an object:
+The `freeze` [method](/glossary/) prevents further modification of an object:
 
 ```ruby
 # Freezing strings
@@ -853,7 +853,7 @@ Integer("abc")     # => ArgumentError
 
 Ruby variables are like name tags. When you write x = 5, you are putting a name tag that says x on the number 5. You can take that name tag off and put it on something else (reassignment), but the number 5 does not change. It just does not have a name tag anymore.
 
-Symbols in Ruby are like permanent labels. Unlike strings, which can be modified and duplicated, symbols are unique and immutable. Using a symbol as a hash key is like using a metal nameplate instead of a sticky note: it does not wear out, it does not get confused with other labels, and it takes less memory.
+Symbols in Ruby are like permanent labels. Unlike strings, which can be modified and duplicated, symbols are unique and immutable. Using a [symbol](/glossary/) as a hash key is like using a metal nameplate instead of a sticky note: it does not wear out, it does not get confused with other labels, and it takes less memory.
 
 ## Summary Table of Core Types
 
@@ -865,14 +865,14 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 | Float    | `3.14`         | No      | IEEE 754 double                        |
 | Rational | `1/3r`         | No      | Exact fractions                        |
 | Complex  | `3+4i`         | No      | Complex arithmetic                     |
-| String   | `"hello"`      | Yes     | Use `freeze` for immutability          |
+| [String](/glossary/)   | `"hello"`      | Yes     | Use `freeze` for immutability          |
 | Symbol   | `:name`        | No      | Interned identifiers                   |
 | Array    | `[1, 2]`       | Yes     | Ordered, indexed                       |
 | Hash     | `{ a: 1 }`     | Yes     | Key-value, ordered                     |
 | Range    | `1..10`        | Yes/No  | Immutable endpoints, mutable iteration |
 | Regexp   | `/pattern/`    | No      | Regular expressions                    |
-| Proc     | `-> { }`       | Yes     | Closures                               |
-| Lambda   | `-> (x) { x }` | Yes     | Strict closures                        |
+| [Proc](/glossary/)     | `-> { }`       | Yes     | Closures                               |
+| [Lambda](/glossary/)   | `-> (x) { x }` | Yes     | Strict closures                        |
 | nil      | `nil`          | No      | Singleton NilClass                     |
 | true     | `true`         | No      | Singleton TrueClass                    |
 | false    | `false`        | No      | Singleton FalseClass                   |
@@ -885,7 +885,7 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 
 **Not using blocks for iteration.** Ruby emphasises iterator methods with blocks (`each`, `map`, `select`) over manual `for` loops. Blocks create proper variable scoping, while `for` loops leak the loop variable into the enclosing scope. Prefer `[1, 2, 3].each { |x| ... }` over `for x in [1, 2, 3]`.
 
-**Forgetting that only `nil` and `false` are falsy.** In Ruby, `0`, `""`, `[]`, and `{}` are all truthy. This differs from JavaScript and Python where `0` and empty collections are falsy. Writing `if value` where `value` is `0` will execute the block, which may not be the intended behaviour.
+**Forgetting that only `nil` and `false` are falsy.** In Ruby, `0`, `""`, `[]`, and `{}` are all truthy. This differs from JavaScript and Python where `0` and empty collections are falsy. Writing `if value` where `value` is `0` will execute the [block](/glossary/), which may not be the intended behaviour.
 
 <Citations sources={[
   {title="Programming Ruby", author="Thomas, Fowler and Hunt", year="2020", type="book"},

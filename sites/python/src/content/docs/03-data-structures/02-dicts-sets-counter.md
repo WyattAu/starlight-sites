@@ -31,7 +31,7 @@ Each dict maintains three structures internally:
 3. **`dk_size`**. The size of the hash table (always a power of 2).
 
 The hash table uses **open addressing** with pseudo-random probing. When a collision occurs, CPython
-does not follow a linked list (chaining) but instead probes subsequent slots using a perturbation
+does not follow a linked [list](/glossary/) (chaining) but instead probes subsequent slots using a perturbation
 Scheme.
 
 ```python
@@ -48,10 +48,10 @@ Python calls `hash(key)` on every key. The hash must be an integer. Built-in typ
 
 <div class="table-wrap">
 
-| Type        | Hash Strategy                                                                   |
+| [Type](/glossary/)        | Hash Strategy                                                                   |
 | ----------- | ------------------------------------------------------------------------------- |
 | `int`       | `hash(n) = n` (with `-1` mapped to `-2` to avoid collision with error sentinel) |
-| `str`       | SipHash-2-4 (a keyed hash function, randomized per interpreter)                 |
+| `str`       | SipHash-2-4 (a keyed hash [function](/glossary/), randomized per [interpreter](/glossary/))                 |
 | `tuple`     | XOR of element hashes with per-position perturbation                            |
 | `frozenset` | XOR of element hashes with perturbation                                         |
 | `bytes`     | Truncated SipHash                                                               |
@@ -469,7 +469,7 @@ Membership.
 
 ## Mapping Types: ABC
 
-The `collections.abc` module defines abstract base classes for container types:
+The `collections.abc` [module](/glossary/) defines abstract base classes for container types:
 
 ```python
 from collections.abc import Mapping, MutableMapping
@@ -577,7 +577,7 @@ print(p._asdict())    # {'x': 1, 'y': 2}
 print(p._replace(x=10))  # Point(x=10, y=2)
 ```
 
-`namedtuple` is memory-efficient (similar to a regular tuple) and immutable.
+`namedtuple` is memory-efficient (similar to a regular [tuple](/glossary/)) and immutable.
 
 ### dataclass
 
@@ -602,11 +602,11 @@ p.x = 10  # Mutable by default
 | Feature        | `namedtuple`               | `dataclass`            | `TypedDict`       |
 | -------------- | -------------------------- | ---------------------- | ----------------- |
 | Immutable      | Yes                        | Opt-in (`frozen=True`) | N/A               |
-| Type hints     | No                         | Yes                    | Yes               |
+| [Type hints](/glossary/)     | No                         | Yes                    | Yes               |
 | Default values | Yes (via `defaults`)       | Yes                    | Yes               |
-| Methods        | `_asdict``_replace``_make` | Custom methods         | None              |
-| Inheritance    | No                         | Yes                    | Yes               |
-| Memory         | Tuple-sized                | Class overhead         | Dict              |
+| Methods        | `_asdict``_replace``_make` | Custom methods         | [None](/glossary/)              |
+| [Inheritance](/glossary/)    | No                         | Yes                    | Yes               |
+| Memory         | Tuple-sized                | [Class](/glossary/) overhead         | Dict              |
 | Use case       | Lightweight records        | Rich objects           | Typed dict shapes |
 | `__slots__`    | Yes (built-in)             | Opt-in                 | N/A               |
 
@@ -902,7 +902,7 @@ theory, practical implementation, and key applications.
 
 - Python data structures (lists, dicts, sets)
 - list comprehensions and generators
-- object-oriented Python
+- [object](/glossary/)-oriented Python
 - decorators and context managers
 - error handling with try/except
 
@@ -910,7 +910,7 @@ theory, practical implementation, and key applications.
 
 ## Intuition
 
-Dicts are hash tables: they map keys to values with O(1) average lookup time. Think of a dict as a real dictionary: you look up a word (key) and find its definition (value). Sets are dict keys without values, optimised for membership testing. Counter is a dict subclass that counts hashable objects. The order-preserving nature of modern Python dicts (3.7+) means you can rely on insertion order, which was not guaranteed in earlier versions.
+Dicts are hash tables: they map keys to values with O(1) average lookup time. Think of a dict as a real [dictionary](/glossary/): you look up a word (key) and find its definition (value). Sets are dict keys without values, optimised for membership testing. Counter is a dict subclass that counts hashable objects. The order-preserving nature of modern Python dicts (3.7+) means you can rely on insertion order, which was not guaranteed in earlier versions.
 
 <Citations sources={[
   {title="Fluent Python", author="Ramalho", year="2022", type="book"},

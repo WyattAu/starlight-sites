@@ -24,7 +24,7 @@ cannot prove anything about it.
 This page rebuilds the four abstractions everything else assumes: functions as
 reusable units, boolean logic as the algebra of decisions, execution as a state
 machine you can trace by hand, and growth of cost as the first idea of
-complexity. Every term is defined before use, and every claim is checkable by
+[complexity](/glossary/). Every term is defined before use, and every claim is checkable by
 hand-tracing the code shown.
 
 ## Intuition
@@ -58,7 +58,7 @@ file, or modifies a global variable is **impure**.
 
 **Why purity matters.** Pure functions can be reasoned about by substitution:
 `square(4) + square(3)` can be replaced by `16 + 9`. Impure functions cannot -
-each call may do something different. Tests, refactoring and optimisation all
+each call may do something different. Tests, [refactoring](/glossary/) and optimisation all
 get easier as functions get purer, and the university course will assume you
 default to purity.
 
@@ -160,17 +160,17 @@ for i in 0 .. n-1:
 The comparison runs $n$ times; each iteration is a constant amount of work, so
 the total is $n$ operations; **linear** in $n$.
 
-Compare binary search on a sorted list: each step halves the remaining range, so
+Compare [binary search](/glossary/) on a sorted list: each step halves the remaining range, so
 after $k$ steps $n/2^k$ remains, and the loop ends when $n/2^k < 1$, i.e.
 $k > \log_2 n$; **logarithmic**.
 
-**Definition (asymptotic notation, informally).** A program is $O(f(n))$ if its
+**Definition ([asymptotic notation](/glossary/), informally).** A program is $O(f(n))$ if its
 running time is at most a constant times $f(n)$ for large $n$. Linear search is
 $O(n)$; binary search is $O(\log n)$; the nested-pair loop over $n$ items is
 $O(n^2)$.
 
 **Why it is the first idea of complexity.** Constants do not matter at scale: an
-$O(n \log n)$ algorithm beats an $O(n^2)$ one for large $n$ no matter how much
+$O(n \log n)$ [algorithm](/glossary/) beats an $O(n^2)$ one for large $n$ no matter how much
 slower its constant factor, because $n\log n / n^2 = \log n / n \to 0$. The
 difference between linear and quadratic search on a billion items is the
 difference between a step and a lifetime; roughly $10^9$ operations against
@@ -196,12 +196,12 @@ function of $n$ they are.
 (1) `x >= 1 and x <= 10`; negated by De Morgan:
 `x < 1 or x > 10`.
 (2) `total = 6`; the loop adds 1, then 2, then 3.
-(3) When `i == len(a)`, the index `a[i]` is out of range; with `i < len(a)`
+(3) When `i == len(a)`, the [index](/glossary/) `a[i]` is out of range; with `i < len(a)`
 first, short-circuiting prevents the second test from running. Reversed, the
 second test runs on an invalid index.
 (4) $O(n^2)$; the definition only requires *at most* a constant times $n^2$
 eventually, and $n^2/2 + 3n \leq n^2$ for $n \geq 6$. It is also $O(n^3)$:
-big-O is an upper bound, not a tight one. The tight class here is $\Theta(n^2)$.
+big-O is an upper bound, not a tight one. The tight [class](/glossary/) here is $\Theta(n^2)$.
 (5) $1 + 2 + \dots + n = \frac{n(n+1)}{2}$; the loop trace from §3, generalised.
 
 ## Where to go next

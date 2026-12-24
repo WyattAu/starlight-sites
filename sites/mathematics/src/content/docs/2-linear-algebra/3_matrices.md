@@ -24,8 +24,8 @@ Attempt these from memory *before* reading.
 - When is $AB$ defined, and what are its dimensions?
 - Is $AB = BA$? Give a counterexample or say when it holds.
 - What is $\det(AB)$ in terms of $\det(A)$ and $\det(B)$?
-- What does the determinant measure geometrically?
-- When is a matrix invertible, in three equivalent ways?
+- What does the [determinant](/glossary/) measure geometrically?
+- When is a [matrix](/glossary/) invertible, in three equivalent ways?
 
 Check your answers against the text. Prompt 2 is the one that distinguishes
 matrix algebra from the algebra you learned at school, and the failure is not
@@ -35,7 +35,7 @@ an anomaly -- it is what makes order matter.
 
 A matrix is presented as a rectangular array of numbers. That is the
 *notation*, not the *object*. A matrix is a linear map, written in a chosen
-basis, and every operation on matrices is the notation for an operation on
+[basis](/glossary/), and every operation on matrices is the notation for an operation on
 maps.
 
 Multiplication is the clearest example. If $A$ and $B$ are maps, then
@@ -71,7 +71,7 @@ rows and $n$ columns. The set of all such matrices is denoted $\mathcal{M}_{m \t
 
 **Addition.** For $A, B \in \mathcal{M}_{m \times n}(F)$, $(A + B)_{ij} = A_{ij} + B_{ij}$.
 
-**Scalar multiplication.** For $\alpha \in F$ and $A \in \mathcal{M}_{m \times n}(F)$
+**[Scalar multiplication](/glossary/).** For $\alpha \in F$ and $A \in \mathcal{M}_{m \times n}(F)$
 $(\alpha A)_{ij} = \alpha A_{ij}$.
 
 **Matrix multiplication.** For $A \in \mathcal{M}_{m \times n}(F)$ and
@@ -124,7 +124,7 @@ $$
 
 ### 3.4 Determinants
 
-The **determinant** is a function $\det : \mathcal{M}_{n \times n}(F) \to F$ defined recursively by
+The **determinant** is a [function](/glossary/) $\det : \mathcal{M}_{n \times n}(F) \to F$ defined recursively by
 **Laplace expansion** along the first row:
 
 $$
@@ -147,7 +147,7 @@ for any fixed row $i$.
 
 _Proof._ (1) This follows from the antisymmetry of the Leibniz formula
 $\det(A) = \sum_{\sigma \in S_n} \mathrm{sgn}(\sigma) \prod_{i=1}^n a_{i,\sigma(i)}$. Swapping two
-rows Changes the sign of every permutation, hence the sign of the sum.
+rows Changes the sign of every [permutation](/glossary/), hence the sign of the sum.
 
 (2) Multiplying row $i$ by $\alpha$ multiplies every term in the Leibniz expansion by $\alpha$ Hence
 $\det$ is multiplied by $\alpha$.
@@ -444,7 +444,7 @@ factor of 57. $\blacksquare$
 | Cofactor expansion is the standard way to compute a determinant | no | it is $O(n!)$; row reduction is $O(n^3)$ and is what software does |
 | $A^2 = A$ implies $A = 0$ or $A = I$ | no | projections satisfy $A^2 = A$ and are neither; they are diagonalisable with eigenvalues $0$ and $1$ |
 | An invertible matrix times a singular one is singular | no | the product of an invertible and a singular matrix *is* singular -- this row is true, and it is worth checking why |
-| $\operatorname{rank}(AB) \le \min(\operatorname{rank}A, \operatorname{rank}B)$ | yes | composition cannot increase rank, which is why multiplying cannot promote a singular matrix to invertible |
+| $\operatorname{rank}(AB) \le \min(\operatorname{rank}A, \operatorname{rank}B)$ | yes | composition cannot increase [rank](/glossary/), which is why multiplying cannot promote a singular matrix to invertible |
 
 </div>
 
@@ -480,7 +480,7 @@ cleanest refutation.
 Mix these with [Eigenvalues and
 Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), [Systems of
 Linear Equations](/2-linear-algebra/systems-of-linear-equations/), [Vectors
-and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/), [Singular
+and [Vector](/glossary/) Spaces](/2-linear-algebra/vectors-and-vector-spaces/), [Singular
 Value Decomposition](/2-linear-algebra/singular-value-decomposition/) and
 [Linear Independence, Span, Basis and
 Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/).
@@ -504,7 +504,7 @@ Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/).
 
 ## Cross-References
 
-- **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: Eigenvalues are the roots of the characteristic polynomial defined via determinants.
+- **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: Eigenvalues are the roots of the characteristic [polynomial](/glossary/) defined via determinants.
 - **[Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/)**: Gaussian elimination transforms matrices into row echelon form to solve linear systems.
 - **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD factorises any matrix using its singular values, generalising the eigendecomposition.
 :::

@@ -32,7 +32,7 @@ such $N$ exists. $\blacksquare$
 
 ### 15.2 Ring Theory Example
 
-**Problem.** Show that $\mathbb{Z}[\sqrt{2}]$ is a Euclidean domain.
+**Problem.** Show that $\mathbb{Z}[\sqrt{2}]$ is a Euclidean [domain](/glossary/).
 
 _Solution._ Define $\delta(a + b\sqrt{2}) = |a^2 - 2b^2|$. For $\alpha, \beta \neq 0$ in
 $\mathbb{Z}[\sqrt{2}]$ Compute $\alpha/\beta \in \mathbb{Q}(\sqrt{2})$. Choose
@@ -62,7 +62,7 @@ Group of order 8). $\blacksquare$
 
 ## Intuition
 
-Worked examples are where abstract theory meets concrete calculation. Showing that S4 has no normal subgroup of order 8 requires understanding how group actions on cosets create homomorphisms and why counting constraints make certain structures impossible. Determining whether a ring is a Euclidean domain tests whether division with remainder is possible. Computing Galois groups reveals the hidden symmetry of polynomial roots, connecting the algebraic structure of a field extension to the geometric arrangement of roots. These examples demonstrate that algebra is not about memorising definitions but about building intuition for how structures fit together.
+Worked examples are where abstract theory meets concrete calculation. Showing that S4 has no normal subgroup of order 8 requires understanding how group actions on cosets create homomorphisms and why counting constraints make certain structures impossible. Determining whether a ring is a Euclidean domain tests whether division with remainder is possible. Computing Galois groups reveals the hidden symmetry of [polynomial](/glossary/) roots, connecting the algebraic structure of a field extension to the geometric arrangement of roots. These examples demonstrate that algebra is not about memorising definitions but about building intuition for how structures fit together.
 
 ## Common Mistakes
 
@@ -70,7 +70,7 @@ Worked examples are where abstract theory meets concrete calculation. Showing th
 A group can have multiple normal subgroups of the same order, or none at all. Lagrange's theorem only constrains the possible orders of subgroups, not their existence or uniqueness. Always verify normality directly rather than assuming it from the order alone.
 
 **Mistake 2: Confusing the Galois group of a polynomial with the Galois group of its splitting field**
-The Galois group acts on the roots of the polynomial, but it is defined as the automorphism group of the splitting field. For reducible polynomials, the Galois group may be a proper subgroup of the permutation group on roots. Always identify the splitting field first before computing its automorphisms.
+The Galois group acts on the roots of the polynomial, but it is defined as the automorphism group of the splitting field. For reducible polynomials, the Galois group may be a proper subgroup of the [permutation](/glossary/) group on roots. Always identify the splitting field first before computing its automorphisms.
 
 **Mistake 3: Assuming irreducibility over Q implies irreducibility over Z**
 A polynomial with rational coefficients that is irreducible over Q may still factor over Z after clearing denominators. Gauss's lemma guarantees that if a polynomial factors over Q, it factors over Z with the same degree factors, but the converse requires checking primitivity of the coefficients.

@@ -152,7 +152,7 @@ For $N = 5$, $d = 3a$:
 - Missing orders: when $m$ is a multiple of $d/a = 3$ (i.e., 3rd, 6th, ... Orders are suppressed by
   the single-slit zero)
 
-The resolving power: $R = mN = m \times 5$.
+The resolving [power](/glossary/): $R = mN = m \times 5$.
 
 </details>
 

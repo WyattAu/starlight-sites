@@ -5,7 +5,7 @@ description: "This section covers human body concepts, definitions, and applicat
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Body alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through [Human Body](/glossary/) alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Human Body
 
@@ -24,7 +24,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Work through Human Body alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

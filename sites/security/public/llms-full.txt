@@ -10,7 +10,7 @@
 ## Index
 URL: https://security.wyattau.com/01-security-fundamentals/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Security Fundamentals
 
@@ -28,7 +28,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -82,13 +82,13 @@ URL: https://security.wyattau.com/01-security-fundamentals/security-fundamentals
 
 ## The CIA Triad
 
-The CIA triad is the foundational model for information security. Every security control,
-Vulnerability, and threat maps to one or more of these three properties.
+The [CIA triad](/glossary/) is the foundational model for information security. Every security control,
+[Vulnerability](/glossary/), and threat maps to one or more of these three properties.
 
 ### Confidentiality
 
 Confidentiality ensures that data is accessible only to authorized parties. It is enforced through
-Encryption, access controls, and data classification.
+[Encryption](/glossary/), access controls, and [data classification](/glossary/).
 
 Mechanisms that enforce confidentiality:
 
@@ -96,17 +96,17 @@ Mechanisms that enforce confidentiality:
 
 | Mechanism             | Layer          | Example                           |
 | --------------------- | -------------- | --------------------------------- |
-| Encryption at rest    | Storage        | AES-256-GCM on disk, database TDE |
-| Encryption in transit | Network        | TLS 1.3, IPsec                    |
+| [Encryption at rest](/glossary/)    | Storage        | AES-256-GCM on disk, database TDE |
+| [Encryption in transit](/glossary/) | Network        | TLS 1.3, IPsec                    |
 | Access control lists  | Application    | File permissions, RBAC policies   |
-| Data masking          | Presentation   | Redacting PII in logs             |
+| [Data masking](/glossary/)          | Presentation   | Redacting PII in logs             |
 | Classification        | Organizational | Public, internal, confidential    |
 
 </div>
 
-Confidentiality is not binary. A system that encrypts data at rest but logs the plaintext to an
+Confidentiality is not binary. A system that encrypts data at rest but logs the [plaintext](/glossary/) to an
 Unsecured file has failed confidentiality. A system that uses AES-256 but stores the key alongside
-the ciphertext has failed confidentiality. The entire data lifecycle must be considered.
+the [ciphertext](/glossary/) has failed confidentiality. The entire data lifecycle must be considered.
 
 ### Integrity
 
@@ -126,8 +126,8 @@ Tampering and accidental corruption.
 </div>
 
 Integrity failures are often subtler than confidentiality failures. A single bit flip in a
-Configuration file can change a firewall rule. A modified dependency in a supply chain attack can
-Introduce a backdoor without changing any visible behavior. Integrity verification must be
+Configuration file can change a [firewall](/glossary/) rule. A modified dependency in a [supply chain attack](/glossary/) can
+Introduce a [backdoor](/glossary/) without changing any visible behavior. Integrity verification must be
 Continuous, not one-time.
 
 ### Availability
@@ -142,7 +142,7 @@ against both malicious attacks (DDoS) and operational failures (hardware faults,
 | DDoS flooding       | Rate limiting, anycast, scrubbing   | RFC 4732       |
 | Hardware failure    | Redundancy, failover, RAID          | N/A            |
 | Misconfiguration    | Infrastructure as code, peer review | N/A            |
-| Ransomware          | Backups, immutability, air-gapping  | NIST SP 800-34 |
+| [Ransomware](/glossary/)          | Backups, immutability, air-gapping  | NIST SP 800-34 |
 | Resource exhaustion | Quotas, auto-scaling, cgroups       | N/A            |
 
 </div>
@@ -162,12 +162,12 @@ Threats against a system into six classes, each mapping to a specific security v
 
 | Threat                      | STRIDE Category        | Security Impact | Example                                     |
 | --------------------------- | ---------------------- | --------------- | ------------------------------------------- |
-| Impersonating a user        | Spoofing               | Confidentiality | Stolen session token, forged certificate    |
-| Modifying data or code      | Tampering              | Integrity       | SQL injection, firmware modification        |
+| Impersonating a user        | Spoofing               | Confidentiality | Stolen session [token](/glossary/), forged certificate    |
+| Modifying data or code      | Tampering              | Integrity       | [SQL injection](/glossary/), firmware modification        |
 | Denying an action           | Repudiation            | Non-repudiation | Deleting audit logs, anonymous transactions |
 | Exposing information        | Information Disclosure | Confidentiality | Directory traversal, verbose errors         |
 | Denying service             | Denial of Service      | Availability    | SYN flood, resource exhaustion              |
-| Gaining unauthorized access | Elevation of Privilege | All three       | Kernel exploit, privilege escalation        |
+| Gaining unauthorized access | Elevation of Privilege | All three       | Kernel [exploit](/glossary/), privilege escalation        |
 
 </div>
 
@@ -245,7 +245,7 @@ it. Reducing the attack surface is one of the highest-leverage security activiti
 | ------------- | ---------------------------------------------- | -------------------------------------- |
 | Network       | Open ports, APIs, services                     | Close unused ports, firewall rules     |
 | Software      | Dependencies, libraries, frameworks            | Dependency auditing, minimal installs  |
-| User          | Employees, customers, third-party integrations | Principle of least privilege, training |
+| User          | Employees, customers, third-party integrations | Principle of [least privilege](/glossary/), training |
 | Physical      | Server room access, USB ports, printed docs    | Access controls, endpoint protection   |
 | Configuration | Default credentials, verbose errors, debug     | Hardening guides, config management    |
 
@@ -271,7 +271,7 @@ to a protected asset?** Each path represents a potential vulnerability.
 
 ## Risk Assessment
 
-Risk assessment is the process of identifying, analyzing, and prioritizing risks. It is the bridge
+[Risk assessment](/glossary/) is the process of identifying, analyzing, and prioritizing risks. It is the bridge
 between threat modeling and security investment.
 
 ### Risk Quantification
@@ -369,7 +369,7 @@ it to production. A database administrator should not be the sole reviewer of au
 
 ## Defense in Depth
 
-Defense in depth is the practice of layering multiple independent security controls so that no
+[Defense in depth](/glossary/) is the practice of layering multiple independent security controls so that no
 Single point of failure results in total compromise.
 
 ### The Onion Model
@@ -424,7 +424,7 @@ graph TD
 
 ## Zero Trust Architecture
 
-Zero trust is a security model that eliminates implicit trust based on network location. The
+[Zero trust](/glossary/) is a security model that eliminates implicit trust based on network location. The
 Traditional perimeter model assumes that everything inside the network is trustworthy and everything
 outside is not. Zero trust assumes that no network location, user, or device is inherently
 Trustworthy.
@@ -438,8 +438,8 @@ Trustworthy.
 4. **Access is determined by dynamic policy**: Based on identity, device posture, location, and data
    sensitivity.
 5. **The enterprise monitors and measures the integrity and security posture**: Continuous
-   verification, not one-time authentication.
-6. **All resource authentication and authorization are dynamic and strictly enforced**: Before and
+   verification, not one-time [authentication](/glossary/).
+6. **All resource authentication and [authorization](/glossary/) are dynamic and strictly enforced**: Before and
    during the session.
 7. **The enterprise collects as much information as possible about the current state**: Asset
    inventory, network traffic, user behavior.
@@ -476,7 +476,7 @@ encryption.
 
 ### Trust Boundaries
 
-A trust boundary is where the authority controlling the security policy changes. Trust boundaries
+A trust boundary is where the authority controlling the [security policy](/glossary/) changes. Trust boundaries
 Exist:
 
 - Between user and application (authentication)
@@ -536,7 +536,7 @@ And GCP each define shared responsibility models, but the general principle is:
 | Platform security | Hypervisor, host OS, managed services | Guest OS, application, data          |
 | Identity          | IAM service infrastructure            | User management, access policies     |
 | Data protection   | Encryption infrastructure             | Encryption keys, data classification |
-| Compliance        | SOC 2, ISO 27001 certification        | Customer-specific compliance         |
+| [Compliance](/glossary/)        | SOC 2, [ISO 27001](/glossary/) certification        | Customer-specific compliance         |
 
 </div>
 
@@ -568,7 +568,7 @@ Each of these is covered in detail in subsequent sections. See
 
 ### Common Vulnerabilities and Exposures (CVE)
 
-CVE is a dictionary of publicly known cybersecurity vulnerabilities. Each CVE entry is assigned a
+CVE is a dictionary of publicly known [cybersecurity](/glossary/) vulnerabilities. Each CVE entry is assigned a
 Unique identifier (e.g., CVE-2024-12345) and describes the vulnerability in standardized terms.
 
 CVE is maintained by MITRE Corporation under sponsorship of CISA. It is the industry-standard
@@ -657,7 +657,7 @@ Real security controls:
 
 ## Threat Intelligence
 
-Threat intelligence is information about threats and threat actors that helps organizations make
+[Threat intelligence](/glossary/) is information about threats and threat actors that helps organizations make
 Informed decisions about their security posture. It transforms raw indicators (IP addresses,
 Domains, file hashes) into actionable context (who is attacking, why, and how).
 
@@ -670,7 +670,7 @@ Domains, file hashes) into actionable context (who is attacking, why, and how).
 | Strategic   | High-level trends, motivations, TTPs of threat actors | Executives, board   | "State-sponsored actors targeting financial services" |
 | Operational | Specific campaigns, attacks, and imminent threats     | Security team       | "New campaign targeting VPN appliances"               |
 | Tactical    | TTPs (tactics, techniques, procedures)                | Security engineers  | MITRE ATT&CK mapping of recent breach                 |
-| Technical   | IOCs, signatures, YARA rules                          | Analysts, automated | Malware hashes, C2 domains, URLs                      |
+| Technical   | IOCs, signatures, YARA rules                          | Analysts, automated | [Malware](/glossary/) hashes, C2 domains, URLs                      |
 
 </div>
 
@@ -685,7 +685,7 @@ Domains, file hashes) into actionable context (who is attacking, why, and how).
 | AlienVault OTX                       | Technical           | Free      | Community-driven IOC sharing        |
 | Recorded Future                      | All types           | Paid      | Enterprise threat intelligence      |
 | Mandiant                             | Strategic, tactical | Paid      | APT tracking, incident analysis     |
-| VirusTotal                           | Technical           | Free/Paid | Malware analysis, hash lookup       |
+| VirusTotal                           | Technical           | Free/Paid | [Malware analysis](/glossary/), [hash](/glossary/) lookup       |
 | Shodan                               | Technical           | Free/Paid | Internet-facing exposure assessment |
 
 </div>
@@ -728,12 +728,12 @@ Leading indicators are more actionable because you can influence them before an 
 | --------------------------------------- | ------- | -------------------------------------------------- |
 | Mean Time to Patch (critical)           | Leading | Measures vulnerability management effectiveness    |
 | Percentage of systems with MFA          | Leading | Measures authentication posture                    |
-| Phishing simulation click rate          | Leading | Measures security awareness effectiveness          |
+| [Phishing](/glossary/) simulation click rate          | Leading | Measures security awareness effectiveness          |
 | Percentage of dependencies up to date   | Leading | Measures supply chain hygiene                      |
 | Mean Time to Detect (MTTD)              | Lagging | Measures detection capability                      |
 | Mean Time to Respond (MTTR)             | Lagging | Measures response effectiveness                    |
 | Number of high/critical vulnerabilities | Lagging | Measures exposure (trending downward is good)      |
-| Failed authentication attempts          | Leading | Indicates brute-force activity and password policy |
+| Failed authentication attempts          | Leading | Indicates brute-force activity and [password policy](/glossary/) |
 
 </div>
 
@@ -803,9 +803,9 @@ at the end:
 | Requirements    | Security requirements, threat model             | Security user stories            |
 | Design          | Architecture review, security patterns          | Secure design document           |
 | Implementation  | Secure coding standards, code review            | Reviewed, scanned code           |
-| Testing         | SAST, DAST, penetration testing                 | Test reports, vulnerability list |
+| Testing         | SAST, DAST, [penetration testing](/glossary/)                 | Test reports, vulnerability list |
 | Deployment      | Infrastructure hardening, secret management     | Hardened configuration           |
-| Operations      | Monitoring, incident response, patch management | Operational runbooks             |
+| Operations      | Monitoring, [incident response](/glossary/), [patch management](/glossary/) | Operational runbooks             |
 | Decommissioning | Secure data disposal, credential revocation     | Disposal certificate             |
 
 </div>
@@ -824,7 +824,7 @@ Guidelines (recommended practices), and procedures (step-by-step instructions).
 | ------------- | ------------------------------------------------ | --------------------------------------------------------------- |
 | Policy        | What must be done and why (management directive) | "All data classified as confidential must be encrypted at rest" |
 | Standard      | What must be done (technical requirement)        | "AES-256-GCM for data at rest encryption"                       |
-| Guideline     | What should be done (recommended best practice)  | "Use Argon2id for password hashing"                             |
+| Guideline     | What should be done (recommended best practice)  | "Use Argon2id for [password hashing](/glossary/)"                             |
 | Procedure     | How to do it (step-by-step instructions)         | "How to rotate database credentials"                            |
 
 </div>
@@ -941,7 +941,7 @@ Protect against:
 - Authorized users who misuse their access
 - SQL injection (the attacker is the application, which is authorized)
 - Client-side attacks (XSS steals data after decryption in the browser)
-- Key compromise (encryption is only as strong as key management)
+- Key compromise (encryption is only as strong as [key management](/glossary/))
 - Metadata exposure (who communicated, when, how much data)
 
 ### Pitfall 6: Ignoring the Human Factor
@@ -989,13 +989,13 @@ Security controls.
 ### Pitfall 12: Ignoring Physical Security
 
 Physical access trumps almost all technical controls. An attacker with physical access to a server
-can boot from a live USB, modify the bootloader, install a hardware keylogger, or steal the Drive.
+can boot from a live USB, modify the bootloader, install a hardware [keylogger](/glossary/), or steal the Drive.
 Server room access controls, visitor logging, and hardware security modules (HSMs) are not Optional.
 :::
 
 :::note
 Architecture), ISO/IEC 27001 (Information Security Management), OWASP Testing Guide v4, MITRE ATT&CK
-Framework, CISA Known Exploited Vulnerabilities Catalog, ISO/IEC 27005 (Risk Management).
+Framework, CISA Known Exploited Vulnerabilities Catalog, ISO/IEC 27005 ([Risk Management](/glossary/)).
 
 ## Summary
 
@@ -1039,7 +1039,7 @@ Security is fundamentally about managing risk in a world where attackers only ne
 
 The most important mental model in security is defence in depth: layering multiple independent controls so that no single failure leads to total compromise. A firewall without encryption is useless (an attacker who breaches the network sees everything). Encryption without access control is useless (anyone with the key can read the data). Access control without audit logging is useless (you can't detect misuse). Each layer catches what the previous layer missed. This is why the perimeter model ("everything inside the network is safe") failed, attackers who breach the perimeter have unrestricted access. Zero trust ("verify everything, trust nothing") is the modern response: authenticate and authorize at every access point, not just the front door.
 
-The human element is often the weakest link and the hardest to control. Technical controls are necessary but insufficient without a security-aware culture. The most common attack vectors, phishing, social engineering, misconfigurations, exploit human behaviour, not software vulnerabilities. This is why security awareness training, phishing simulations, and usable security design matter as much as firewalls and encryption. The goal is to make the secure choice the easy choice, so that users don't route around controls using personal devices, unapproved tools, or shared credentials. Security that is too difficult to use correctly will be used incorrectly.
+The human element is often the weakest link and the hardest to control. Technical controls are necessary but insufficient without a security-aware culture. The most common attack vectors, phishing, [social engineering](/glossary/), misconfigurations, exploit human behaviour, not software vulnerabilities. This is why security awareness training, phishing simulations, and usable security design matter as much as firewalls and encryption. The goal is to make the secure choice the easy choice, so that users don't route around controls using personal devices, unapproved tools, or shared credentials. Security that is too difficult to use correctly will be used incorrectly.
 
 ## Common Mistakes
 
@@ -1068,7 +1068,7 @@ URL: https://security.wyattau.com/02-cryptography/cryptography/
 
 Cryptography is the mathematical science of securing communication and data. It is not a security
 Solution by itself, it is a tool that, when correctly applied within a secure system, provides
-Confidentiality, integrity, authentication, and non-repudiation.
+Confidentiality, integrity, [authentication](/glossary/), and non-repudiation.
 
 ### Cryptographic Primitives
 
@@ -1076,9 +1076,9 @@ Confidentiality, integrity, authentication, and non-repudiation.
 
 | Primitive                | Purpose                            | Examples               |
 | ------------------------ | ---------------------------------- | ---------------------- |
-| Symmetric encryption     | Confidentiality (high-speed)       | AES, ChaCha20          |
-| Asymmetric encryption    | Confidentiality (key exchange)     | RSA, ECIES             |
-| Hash functions           | Integrity, password storage        | SHA-256, SHA-3, bcrypt |
+| [Symmetric encryption](/glossary/)     | Confidentiality (high-speed)       | AES, ChaCha20          |
+| [Asymmetric encryption](/glossary/)    | Confidentiality ([key exchange](/glossary/))     | RSA, ECIES             |
+| [Hash](/glossary/) functions           | Integrity, password storage        | SHA-256, SHA-3, bcrypt |
 | Message authentication   | Integrity + authenticity           | HMAC, Poly1305         |
 | Digital signatures       | Non-repudiation, authenticity      | RSA-PSS, ECDSA, EdDSA  |
 | Key exchange             | Secure shared secret establishment | Diffie-Hellman, ECDH   |
@@ -1100,7 +1100,7 @@ Thousands of cryptanalysts. Your custom cipher has been studied by nobody.
 
 ## Symmetric Encryption
 
-Symmetric encryption uses the same key for encryption and decryption. It is fast (orders of
+Symmetric [encryption](/glossary/) uses the same key for encryption and decryption. It is fast (orders of
 Magnitude faster than asymmetric encryption) and is the standard for bulk data encryption.
 
 ### AES (Advanced Encryption Standard)
@@ -1129,7 +1129,7 @@ AES is a substitution-permutation network (SPN). Each round applies:
 ### Modes of Operation
 
 A block cipher operating on 128-bit blocks needs a mode of operation to handle messages longer than
-one block. The mode determines how blocks are chained together and how ciphertext is produced.
+one block. The mode determines how blocks are chained together and how [ciphertext](/glossary/) is produced.
 
 #### Electronic Codebook (ECB)
 
@@ -1141,7 +1141,7 @@ Block 2 + Key → Ciphertext Block 2
 Block 3 + Key → Ciphertext Block 3
 ```
 
-**Do not use ECB.** Identical plaintext blocks produce identical ciphertext blocks, revealing
+**Do not use ECB.** Identical [plaintext](/glossary/) blocks produce identical ciphertext blocks, revealing
 Patterns in the data. The classic demonstration is encrypting an image, ECB preserves visual
 Structure completely.
 
@@ -1162,7 +1162,7 @@ CBC requires:
 - **Padding** ( PKCS#7) to align plaintext to block boundaries.
 - Decryption is parallelizable; encryption is sequential.
 
-**Vulnerability**: CBC is vulnerable to padding oracle attacks if the system leaks information about
+**[Vulnerability](/glossary/)**: CBC is vulnerable to padding oracle attacks if the system leaks information about
 Whether padding is valid. The BEAST attack (2011) exploited CBC in TLS 1.0 where the IV was the last
 Ciphertext block of the previous record.
 
@@ -1232,7 +1232,7 @@ Devices).
 
 ### Key Management
 
-Symmetric encryption is only as secure as key management. The key must be:
+Symmetric encryption is only as secure as [key management](/glossary/). The key must be:
 
 1. **Generated with a CSPRNG** (never derived from passwords, timestamps, or process IDs)
 2. **Stored securely** (HSM, KMS, sealed secrets. Never in source code or environment variables)
@@ -1250,7 +1250,7 @@ dd if=/dev/urandom bs=32 count=1 2>/dev/null | base64
 ## Asymmetric Encryption
 
 Asymmetric (public-key) cryptography uses separate keys for encryption and decryption. The public
-Key encrypts, the private key decrypts. This eliminates the key distribution problem of symmetric
+Key encrypts, the [private key](/glossary/) decrypts. This eliminates the key distribution problem of symmetric
 Encryption at the cost of significantly slower performance.
 
 ### RSA
@@ -1326,7 +1326,7 @@ The most commonly used curves:
 :::
 
 :::note
-Generation that was not fully transparent (though no backdoor has been found), and
+Generation that was not fully transparent (though no [backdoor](/glossary/) has been found), and
 Curve25519/Ed25519 have simpler, faster implementations with fewer side-channel risks.
 
 ### Diffie-Hellman Key Exchange
@@ -1372,7 +1372,7 @@ Secure.
 
 ## Hash Functions
 
-A cryptographic hash function maps arbitrary-length input to a fixed-length output with the
+A [cryptographic hash function](/glossary/) maps arbitrary-length input to a fixed-length output with the
 Following properties:
 
 1. **Preimage resistance**: Given hash $h$ It is infeasible to find $m$ such that
@@ -1399,7 +1399,7 @@ Following properties:
 
 ### SHA-3 (Keccak)
 
-SHA-3 was selected by NIST in 2012 as a backup to SHA-2. It uses a different internal structure
+SHA-3 was selected by NIST in 2012 as a [backup](/glossary/) to SHA-2. It uses a different internal structure
 (sponge construction vs Merkle-Damgard in SHA-2), so an attack on SHA-2 would not necessarily affect
 SHA-3.
 
@@ -1408,7 +1408,7 @@ Implementations). Use SHA-3 when you want algorithmic diversity or are implement
 
 ### Password Hashing Functions
 
-Standard hash functions (SHA-256, SHA-3) are **not suitable for password hashing**. They are
+Standard hash functions (SHA-256, SHA-3) are **not suitable for [password hashing](/glossary/)**. They are
 Designed to be fast, which makes them vulnerable to brute-force and dictionary attacks with GPUs.
 
 Password hashing functions are designed to be slow and memory-hard, making brute-force attacks
@@ -1540,7 +1540,7 @@ tag and is designed for one-time use per key.
 ## Digital Signatures
 
 Digital signatures provide authentication, integrity, and non-repudiation. The signer uses their
-Private key to sign; anyone with the public key can verify.
+Private key to sign; anyone with the [public key](/glossary/) can verify.
 
 ### RSA-PSS
 
@@ -1559,7 +1559,7 @@ openssl dgst -sha256 -sigopt rsa_padding_mode:pss -sigopt rsa_pss_saltlen:32 \
 
 ### ECDSA
 
-ECDSA (Elliptic Curve Digital Signature Algorithm) provides equivalent security to RSA with much
+ECDSA (Elliptic Curve [Digital Signature](/glossary/) Algorithm) provides equivalent security to RSA with much
 Smaller keys. Used extensively in TLS, Bitcoin, and code signing.
 
 <div class="table-wrap">
@@ -1945,7 +1945,7 @@ linked above.
 
 ## Cross-References
 
-- [Authentication](/03-authentication/authentication/) applies cryptographic primitives to verify user identity through password hashing and token generation.
+- [Authentication](/03-authentication/authentication/) applies cryptographic primitives to verify user identity through password hashing and [token](/glossary/) generation.
 - [Security Fundamentals](/01-security-fundamentals/security-fundamentals/) defines the confidentiality and integrity goals that cryptographic algorithms are designed to achieve.
 - [Web Security](/04-web-security/web-security/) uses cryptography to protect web communications through TLS and encrypted data storage.
 
@@ -1954,7 +1954,7 @@ linked above.
 ## Index
 URL: https://security.wyattau.com/02-cryptography/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Cryptography
 
@@ -1973,7 +1973,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -2196,7 +2196,7 @@ flowchart LR
 
 | Event      | Description                                           |
 | ---------- | ----------------------------------------------------- |
-| Creation   | Private key generated, CSR created, submitted to CA   |
+| Creation   | [Private key](/glossary/) generated, CSR created, submitted to CA   |
 | Issuance   | CA validates domain, signs certificate, returns chain |
 | Deployment | Certificate and chain installed on server             |
 | Rotation   | Old certificate replaced with new one before expiry   |
@@ -2430,7 +2430,7 @@ add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; prelo
 ## Forward Secrecy
 
 Forward secrecy ensures that compromising the server's private key does not allow decryption of past
-Sessions. Each session uses a unique ephemeral key exchange.
+Sessions. Each session uses a unique ephemeral [key exchange](/glossary/).
 
 <div class="table-wrap">
 
@@ -2491,7 +2491,7 @@ ssl_early_data on;
 
 :::caution
 0-RTT for idempotent, safe-to-replay requests (e.g., GET requests, non-critical analytics). Never
-Use 0-RTT for authentication, payment, or state-changing requests.
+Use 0-RTT for [authentication](/glossary/), payment, or state-changing requests.
 
 ## Mutual TLS (mTLS)
 
@@ -2548,7 +2548,7 @@ curl -s "https://crt.sh/?q=example.com&amp;output=json" | python3 -m json.tool
 
 ### HPKP (Deprecated)
 
-HTTP Public Key Pinning (HPKP) was a mechanism to pin specific public keys for a domain. It has been
+HTTP [Public Key](/glossary/) Pinning (HPKP) was a mechanism to pin specific public keys for a domain. It has been
 **removed** from all major browsers due to the risk of misconfiguration (which could permanently
 Block access to a site):
 
@@ -2613,7 +2613,7 @@ curl "https://api.ssllabs.com/api/v3/analyze?host=example.com&amp;publish=off&am
 
 **Why it matters:** TLS protects every HTTPS connection, from online banking to email. Understanding certificate management, the ACME protocol, and common configuration mistakes is essential for securing web services.
 
-**The key insight:** Let's Encrypt made TLS free and automated, the ACME protocol handles domain verification, certificate issuance, and renewal without manual intervention, making encryption the default for the web.
+**The key insight:** Let's Encrypt made TLS free and automated, the ACME protocol handles domain verification, certificate issuance, and renewal without manual intervention, making [encryption](/glossary/) the default for the web.
 
 ## Common Pitfalls
 
@@ -2667,7 +2667,7 @@ openssl x509 -in cert.pem -noout -text | grep -A1 "Subject Alternative Name"
 ### Disabling TLS 1.0/1.1 Too Early
 
 While TLS 1.0 and 1.1 are deprecated (RFC 8996), some legacy clients still require them. Disable
-them only after auditing client requirements. PCI DSS 3.2.1 mandated disabling TLS 1.0 by June 2018
+them only after auditing client requirements. [PCI DSS](/glossary/) 3.2.1 mandated disabling TLS 1.0 by June 2018
 and TLS 1.1 by June 2019.
 
 ## Summary
@@ -2713,9 +2713,9 @@ URL: https://security.wyattau.com/03-authentication/authentication/
 
 ## Authentication vs Authorization
 
-**Authentication (AuthN)** answers "who are you?", it verifies identity.
+**[Authentication](/glossary/) (AuthN)** answers "who are you?", it verifies identity.
 
-**Authorization (AuthZ)** answers "what can you do?", it enforces permissions.
+**[Authorization](/glossary/) (AuthZ)** answers "what can you do?", it enforces permissions.
 
 These are distinct concerns that are often conflated. A user can be authenticated (their identity is
 Verified) but not authorized (they lack permission for a specific action). Conversely, a system
@@ -2730,7 +2730,7 @@ might authorize a request without authentication (anonymous access).
 | Failure mode | Authentication failed        | Access denied / Forbidden   |
 | HTTP status  | 401 Unauthorized             | 403 Forbidden               |
 | Frequency    | Once per session ()          | Every request               |
-| Revocation   | Invalidate session/token     | Update permissions/policies |
+| Revocation   | Invalidate session/[token](/glossary/)     | Update permissions/policies |
 
 </div>
 
@@ -2742,18 +2742,18 @@ might authorize a request without authentication (anonymous access).
 
 | Method               | Why It Fails                                     |
 | -------------------- | ------------------------------------------------ |
-| Plaintext            | Immediate compromise on any data breach          |
+| [Plaintext](/glossary/)            | Immediate compromise on any [data breach](/glossary/)          |
 | MD5                  | Fast, 128-bit output, no salt, broken            |
 | SHA-1                | Fast, 160-bit output, collision broken           |
 | SHA-256 without salt | Fast, no salt, vulnerable to rainbow tables      |
-| Base64 encoding      | Not hashing at all, encoding is not encryption  |
-| Custom encryption    | Key management problem shifts the attack surface |
+| Base64 encoding      | Not hashing at all, encoding is not [encryption](/glossary/)  |
+| Custom encryption    | [Key management](/glossary/) problem shifts the attack surface |
 
 </div>
 
 ### How to Store Passwords
 
-Use a dedicated password hashing function with a unique random salt per password:
+Use a dedicated [password hashing](/glossary/) function with a unique random salt per password:
 
 ```python
 ## Argon2id (recommended)
@@ -2772,7 +2772,7 @@ hash = hashlib.scrypt(b"user_password", salt=os.urandom(16), n=2**14, r=8, p=1, 
 
 ### Password Hash Format
 
-A password hash must contain:
+A password [hash](/glossary/) must contain:
 
 1. **Algorithm identifier**: Which function was used (allows migration)
 2. **Parameters**: Cost factor, memory, parallelism (allows increasing work factor)
@@ -2888,7 +2888,7 @@ Where $K$ is the shared secret and $T = \lfloor \mathrm{current\_time / 30 \rflo
 </div>
 
 **Limitations**: TOTP codes are phishable. An attacker can proxy the login page and forward the TOTP
-Code to the real service in real time. TOTP is not a replacement for phishing-resistant MFA.
+Code to the real service in real time. TOTP is not a replacement for [phishing](/glossary/)-resistant MFA.
 
 ### FIDO2 / WebAuthn
 
@@ -2913,9 +2913,9 @@ Key properties:
 
 - **Phishing-resistant**: The authenticator binds to the relying party (origin), so a phishing site
   cannot replay the credential.
-- **Public-key based**: The server stores a public key, not a shared secret. Compromising the server
+- **Public-key based**: The server stores a [public key](/glossary/), not a shared secret. Compromising the server
   does not allow impersonation.
-- **Hardware-bound**: Private key never leaves the authenticator (YubiKey, Touch ID, Windows Hello).
+- **Hardware-bound**: [Private key](/glossary/) never leaves the authenticator (YubiKey, Touch ID, Windows Hello).
 - **Multi-device**: Passkeys (synced WebAuthn credentials) allow cloud-synced FIDO2 credentials.
 
 ### Hardware Security Keys
@@ -2939,7 +2939,7 @@ Rate limiting, anomaly detection, and do not use it as the sole second factor.
 
 ## OAuth 2.0
 
-OAuth 2.0 (RFC 6749) is an authorization framework that allows applications to obtain limited access
+[OAuth](/glossary/) 2.0 (RFC 6749) is an authorization framework that allows applications to obtain limited access
 to user accounts on HTTP services. It is a delegation protocol, the user authorizes a third-party
 Application to access their resources without sharing their credentials.
 
@@ -3360,7 +3360,7 @@ Fine-grained decisions (attribute checks within a role).
 | ----------------- | -------------------------------------------- | -------------------------------- |
 | Server-side (web) | HttpOnly, Secure, SameSite cookie            | Lowest risk, JS cannot access   |
 | SPA (browser)     | In-memory only, or HttpOnly cookie           | XSS exfiltrates in-memory tokens |
-| Mobile (native)   | OS keychain (iOS Keychain, Android Keystore) | Malware, jailbroken devices      |
+| Mobile (native)   | OS keychain (iOS Keychain, Android Keystore) | [Malware](/glossary/), jailbroken devices      |
 | Desktop (native)  | OS credential store                          | Similar to mobile                |
 
 </div>
@@ -3397,7 +3397,7 @@ password checking instead.
 ### Pitfall 3: JWT in localStorage
 
 Storing JWTs in localStorage or sessionStorage makes them accessible to any JavaScript running on
-the page. A single XSS vulnerability exposes the token. Store access tokens in memory (with silent
+the page. A single XSS [vulnerability](/glossary/) exposes the token. Store access tokens in memory (with silent
 Refresh) or in HttpOnly cookies.
 
 ### Pitfall 4: Missing Token Revocation
@@ -3468,8 +3468,8 @@ graph TD
 **Advantages:**
 
 - Single source of truth for user identity
-- Centralized MFA and password policy enforcement
-- Single sign-on (SSO) across applications
+- Centralized MFA and [password policy](/glossary/) enforcement
+- [Single sign-on (SSO)](/glossary/) across applications
 - Centralized audit trail of authentication events
 
 **Disadvantages:**
@@ -3635,7 +3635,7 @@ linked above.
 ## Index
 URL: https://security.wyattau.com/03-authentication/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Authentication
 
@@ -3654,7 +3654,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -3704,9 +3704,9 @@ URL: https://security.wyattau.com/03-authentication/oauth-deep-dive/
 
 ## OAuth 2.0 Overview
 
-OAuth 2.0 is an **authorization** framework defined in RFC 6749. It allows a third-party application
+[OAuth](/glossary/) 2.0 is an **[authorization](/glossary/)** framework defined in RFC 6749. It allows a third-party application
 to obtain limited access to a user's resources on a resource server without sharing the user's
-Credentials. OAuth 2.0 is not an authentication protocol -- it delegates authorization.
+Credentials. OAuth 2.0 is not an [authentication](/glossary/) protocol -- it delegates authorization.
 
 ### Roles
 
@@ -3797,7 +3797,7 @@ function base64URLEncode(buffer) {
 | 1. Generate verifier | Client creates random `code_verifier`                  |
 | 2. Derive challenge  | Client hashes verifier with SHA-256 → `code_challenge` |
 | 3. Authorization     | Client sends `code_challenge` to auth server           |
-| 4. Token exchange    | Client sends `code_verifier` to auth server            |
+| 4. [Token](/glossary/) exchange    | Client sends `code_verifier` to auth server            |
 | 5. Verification      | Server verifies `SHA256(verifier) == challenge`        |
 
 </div>
@@ -4309,7 +4309,7 @@ OAuth 2.0 is a delegation protocol that lets users grant third-party application
 
 - [Authentication](/03-authentication/authentication/) covers the foundational authentication mechanisms that OAuth extends through delegated authorisation.
 - [Web Security](/04-web-security/web-security/) addresses the vulnerabilities that can arise when OAuth implementations are misconfigured.
-- [Cryptography](https://computer-science.wyattau.com/3-theory/cryptography/) provides the token signing and encryption methods that secure OAuth flows.
+- [Cryptography](https://computer-science.wyattau.com/3-theory/cryptography/) provides the token signing and [encryption](/glossary/) methods that secure OAuth flows.
 
 ## Web-Security
 
@@ -4330,7 +4330,7 @@ URL: https://security.wyattau.com/04-web-security/api-security/
 ## REST API Security Fundamentals
 
 REST APIs are stateless by design: each request must contain all information needed for
-Authentication and authorization. The server does not maintain session state between requests.
+[Authentication](/glossary/) and [authorization](/glossary/). The server does not maintain session state between requests.
 
 ### Stateless Authentication Per Request
 
@@ -4364,7 +4364,7 @@ def validate_api_key():
 ```
 
 :::caution
-User or rotated. Use them only for server-to-server communication where OAuth 2.0 is Impractical.
+User or rotated. Use them only for server-to-server communication where [OAuth](/glossary/) 2.0 is Impractical.
 Prefer OAuth 2.0 Bearer tokens for user-facing APIs.
 
 ### Bearer Tokens
@@ -4451,7 +4451,7 @@ server {
 | Method       | Security Level | Best For                          |
 | ------------ | -------------- | --------------------------------- |
 | API Key      | Low            | Internal services, prototyping    |
-| Bearer Token | High           | User-facing APIs, microservices   |
+| Bearer [Token](/glossary/) | High           | User-facing APIs, microservices   |
 | HMAC         | High           | API gateways, financial APIs      |
 | mTLS         | Very High      | Service mesh, zero-trust networks |
 
@@ -4987,7 +4987,7 @@ linked above.
 
 ## Intuition
 
-Network security operates like a medieval castle with multiple defensive layers. Firewalls act as the outer walls, filtering traffic based on rules. Encryption wraps data in protective armor during transit. The principle of defense-in-depth means that if one layer fails, others continue protecting. Understanding how packets travel through these layers helps you see where vulnerabilities exist and how to close them.
+Network security operates like a medieval castle with multiple defensive layers. Firewalls act as the outer walls, filtering traffic based on rules. [Encryption](/glossary/) wraps data in protective armor during transit. The principle of defense-in-depth means that if one layer fails, others continue protecting. Understanding how packets travel through these layers helps you see where vulnerabilities exist and how to close them.
 
 ## Cross-References
 
@@ -5004,7 +5004,7 @@ Network security operates like a medieval castle with multiple defensive layers.
 ## Index
 URL: https://security.wyattau.com/04-web-security/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Web Security
 
@@ -5024,7 +5024,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Overview
@@ -5143,13 +5143,13 @@ def download():
 | --------------------- | ------------------------------------ |
 | Automated scanning    | OWASP ZAP, Burp Suite Pro            |
 | Manual testing        | Modify IDs, roles, paths in requests |
-| Code review           | Check for missing authorization      |
+| Code review           | Check for missing [authorization](/glossary/)      |
 | Access control matrix | Document and test all routes         |
 
 </div>
 
 :::tip
-Authentication by default, with explicit opt-in for public routes. This prevents the most common
+[Authentication](/glossary/) by default, with explicit opt-in for public routes. This prevents the most common
 Access control bug: forgetting to add `@require_auth` to a new route.
 
 ## A02: Cryptographic Failures
@@ -5414,7 +5414,7 @@ def handle_error(e):
 | Configuration audit     | CIS benchmarks, SCAP             |
 | Directory/file scanning | DirBuster, gobuster, ffuf        |
 | Header scanning         | SecurityHeaders.com, Observatory |
-| Automated compliance    | InSpec, Open Policy Agent        |
+| Automated [compliance](/glossary/)    | InSpec, Open Policy Agent        |
 
 </div>
 
@@ -5724,12 +5724,12 @@ if parsed.scheme not in ('http', 'https'):
 ### Relying on WAFs as Primary Defense
 
 Web Application Firewalls are defense-in-depth, not a substitute for secure coding. Attackers bypass
-WAFs with encoding tricks, chunked requests, and protocol-level manipulation. Fix the vulnerability,
+WAFs with encoding tricks, chunked requests, and protocol-level manipulation. Fix the [vulnerability](/glossary/),
 Do not mask it.
 
 ### Not Testing for All OWASP Categories
 
-Many organizations test for SQL injection and XSS but ignore access control, insecure design, and
+Many organizations test for [SQL injection](/glossary/) and XSS but ignore access control, insecure design, and
 SSRF. Use a comprehensive testing methodology that covers all 10 categories.
 
 ### Ignoring Security Headers
@@ -5746,7 +5746,7 @@ Means you are flying blind. Integrate scanning into every pull request and deplo
 
 OWASP Top 10 is a awareness document, not a compliance checklist. It does not cover all
 Vulnerabilities. Supplement with ASVS (Application Security Verification Standard), threat modeling,
-And regular penetration testing.
+And regular [penetration testing](/glossary/).
 
 ## Summary
 
@@ -5816,13 +5816,13 @@ Reflects the shift toward cloud-native architectures and API-driven applications
 
 | #   | Category                                   | Root Cause                                            |
 | --- | ------------------------------------------ | ----------------------------------------------------- |
-| A01 | Broken Access Control                      | Missing authorization checks, IDOR                    |
-| A02 | Cryptographic Failures                     | Weak or missing encryption, exposed sensitive data    |
+| A01 | Broken Access Control                      | Missing [authorization](/glossary/) checks, IDOR                    |
+| A02 | Cryptographic Failures                     | Weak or missing [encryption](/glossary/), exposed sensitive data    |
 | A03 | Injection                                  | Unsanitized input in queries, commands, templates     |
 | A04 | Insecure Design                            | Missing threat modeling, abuse case analysis          |
 | A05 | Security Misconfiguration                  | Default configs, unnecessary features, verbose errors |
 | A06 | Vulnerable and Outdated Components         | Unaudited dependencies, known CVEs                    |
-| A07 | Identification and Authentication Failures | Weak passwords, broken session management             |
+| A07 | Identification and [Authentication](/glossary/) Failures | Weak passwords, broken session management             |
 | A08 | Software and Data Integrity Failures       | Insecure deserialization, unsigned updates            |
 | A09 | Security Logging and Monitoring Failures   | Insufficient logging, no alerting                     |
 | A10 | Server-Side Request Forgery (SSRF)         | Server coerced into making unauthorized requests      |
@@ -5877,7 +5877,7 @@ Compromised content, not just the user who clicks a crafted link.
 
 ### DOM-based XSS
 
-The vulnerability exists entirely in client-side JavaScript. The payload is manipulated in the DOM
+The [vulnerability](/glossary/) exists entirely in client-side JavaScript. The payload is manipulated in the DOM
 without being sent to the server.
 
 ```javascript
@@ -5915,7 +5915,7 @@ document.getElementById('output').textContent = userInput; // safe, no HTML pars
 document.getElementById('output').innerHTML = userInput; // UNSAFE
 ```
 
-**Content Security Policy (CSP)** is a secondary defense that mitigates the impact of XSS by
+**Content [Security Policy](/glossary/) (CSP)** is a secondary defense that mitigates the impact of XSS by
 Restricting which scripts can execute.
 
 ## Cross-Site Request Forgery (CSRF)
@@ -5946,7 +5946,7 @@ sequenceDiagram
 | Defense                    | Mechanism                                            | Effectiveness       |
 | -------------------------- | ---------------------------------------------------- | ------------------- |
 | SameSite cookie attribute  | Browser does not send cookies on cross-site requests | Strong (Lax/Strict) |
-| CSRF token                 | Hidden form field validated on submission            | Strong              |
+| CSRF [token](/glossary/)                 | Hidden form field validated on submission            | Strong              |
 | Custom request header      | JavaScript sets header, cross-origin cannot          | Strong (API-only)   |
 | Requiring user interaction | Re-authentication for sensitive actions              | Strong              |
 
@@ -5990,7 +5990,7 @@ Because the browser does not automatically attach custom headers to cross-origin
 
 ## SQL Injection
 
-SQL injection occurs when user input is concatenated into SQL queries without parameterization,
+[SQL injection](/glossary/) occurs when user input is concatenated into SQL queries without parameterization,
 Allowing an attacker to manipulate the query's logic.
 
 ### Types of SQL Injection
@@ -6055,10 +6055,10 @@ user = User.query.filter_by(username=username, password_hash=hash).first()
 
 **Additional defenses:**
 
-- **Least privilege**: Application database user should not have `DROP`, `ALTER` or `GRANT` permissions
+- **[Least privilege](/glossary/)**: Application database user should not have `DROP`, `ALTER` or `GRANT` permissions
 - **Allowlist input validation**: For known-format inputs (integers, UUIDs), validate format before
   querying
-- **WAF**: Web Application Firewall can block common injection patterns (but is not a substitute for
+- **WAF**: Web Application [Firewall](/glossary/) can block common injection patterns (but is not a substitute for
   parameterized queries)
 
 ## Cross-Origin Resource Sharing (CORS)
@@ -6216,7 +6216,7 @@ Content-Security-Policy: frame-ancestors 'self';
 ## Open Redirect
 
 Open redirect occurs when an application redirects to a user-supplied URL without validation.
-Attackers exploit this to phishing attacks, the redirect URL appears legitimate but sends the
+Attackers [exploit](/glossary/) this to [phishing](/glossary/) attacks, the redirect URL appears legitimate but sends the
 Victim to a malicious site.
 
 ```javascript
@@ -6603,7 +6603,7 @@ Tracing). The `DELETE` and `PUT` methods must require authentication and authori
 | Dynamic Application Security Testing     | DAST         | Running application | Exploitable vulnerabilities from outside            |
 | Interactive Application Security Testing | IAST         | During runtime      | Vulnerabilities with context (line number, request) |
 | Software Composition Analysis            | SCA          | During build        | Vulnerable dependencies (CVEs)                      |
-| Penetration Testing                      | Pentest      | Periodically        | Business-logic flaws, chained vulnerabilities       |
+| [Penetration Testing](/glossary/)                      | Pentest      | Periodically        | Business-logic flaws, chained vulnerabilities       |
 
 </div>
 
@@ -6672,7 +6672,7 @@ principles and practical applications.
 
 ## Intuition
 
-Web security is the practice of protecting web applications from attacks that exploit vulnerabilities in authentication, authorization, data handling, and configuration. The fundamental principle is defense in depth: no single control is sufficient, so security measures are layered. Input validation, output encoding, parameterized queries, and least privilege each address different attack vectors. Understanding how data flows through an application helps identify where trust boundaries are crossed.
+Web security is the practice of protecting web applications from attacks that exploit vulnerabilities in authentication, authorization, data handling, and configuration. The fundamental principle is [defense in depth](/glossary/): no single control is sufficient, so security measures are layered. Input validation, output encoding, parameterized queries, and least privilege each address different attack vectors. Understanding how data flows through an application helps identify where trust boundaries are crossed.
 
 ## Worked Examples
 
@@ -6709,7 +6709,7 @@ linked above.
 ## Index
 URL: https://security.wyattau.com/05-network-security/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Network Security
 
@@ -6728,7 +6728,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -6778,7 +6778,7 @@ URL: https://security.wyattau.com/05-network-security/network-security/
 
 ## Firewalls
 
-A firewall is a network security device or software that monitors and filters incoming and outgoing
+A [firewall](/glossary/) is a network security device or software that monitors and filters incoming and outgoing
 Network traffic based on an organization's security policies.
 
 ### Firewall Types
@@ -6836,7 +6836,7 @@ Validation).
 
 | Attack Type      | WAF Detection Pattern                       |
 | ---------------- | ------------------------------------------- |
-| SQL injection    | `' OR``UNION SELECT``--``; DROP`            |
+| [SQL injection](/glossary/)    | `' OR``UNION SELECT``--``; DROP`            |
 | XSS              | `<script``onerror=``javascript:`            |
 | Path traversal   | `../``%2e%2e%2f``..%2f`                     |
 | Remote code exec | `eval(``exec(``system(``cmd=`               |
@@ -6935,14 +6935,14 @@ graph LR
 #### Microsegmentation
 
 Microsegmentation applies security policies at the workload level (container, VM, process) rather
-than the network level. It is the network-level implementation of zero trust.
+than the network level. It is the network-level implementation of [zero trust](/glossary/).
 
 <div class="table-wrap">
 
 | Technology               | Environment    | Mechanism                     |
 | ------------------------ | -------------- | ----------------------------- |
 | Kubernetes NetworkPolicy | Kubernetes     | Pod-to-pod rules              |
-| Istio/Envoy              | Service mesh   | mTLS + authorization policies |
+| Istio/Envoy              | Service mesh   | mTLS + [authorization](/glossary/) policies |
 | Calico                   | Kubernetes     | eBPF-based network policy     |
 | VMware NSX               | Virtualization | VM-level microsegmentation    |
 | AWS Security Groups      | Cloud          | ENI-level rules               |
@@ -6981,7 +6981,7 @@ Remote hosts and a private network.
 
 <div class="table-wrap">
 
-| Protocol  | Encryption        | Speed     | Audit Status            | Key Feature                         |
+| Protocol  | [Encryption](/glossary/)        | Speed     | Audit Status            | Key Feature                         |
 | --------- | ----------------- | --------- | ----------------------- | ----------------------------------- |
 | WireGuard | ChaCha20-Poly1305 | Very fast | Small, audited codebase | Modern, minimal, kernel-integrated  |
 | IPsec     | AES-GCM, IKEv2    | Fast      | Mature, complex         | Suite of protocols, OS-native       |
@@ -7029,8 +7029,8 @@ PersistentKeepalive = 25
 IPsec operates at the network layer (L3) and provides site-to-site and remote access VPN. It
 Consists of two protocols:
 
-- **IKE (Internet Key Exchange)**: Manages key negotiation (IKEv2 is current)
-- **ESP (Encapsulating Security Payload)**: Provides encryption and authentication
+- **IKE (Internet [Key Exchange](/glossary/))**: Manages key negotiation (IKEv2 is current)
+- **ESP (Encapsulating Security Payload)**: Provides encryption and [authentication](/glossary/)
 
 ```bash
 # StrongSwan IPsec configuration (site-to-site)
@@ -7159,7 +7159,7 @@ graph TD
 | Policy Engine            | Evaluate access requests against policies | OPA, Cedar, custom               |
 | Policy Enforcement Point | Enforce decisions at the resource         | Envoy, service mesh, API gateway |
 | Access Proxy             | Per-application secure access             | BeyondCorp Enterprise, Tailscale |
-| Device Trust             | Evaluate device health and compliance     | MDM, certificates, posture       |
+| Device Trust             | Evaluate device health and [compliance](/glossary/)     | MDM, certificates, posture       |
 
 </div>
 
@@ -7170,7 +7170,7 @@ Tailscale is a WireGuard-based mesh VPN that implements zero trust principles:
 - **Identity-based**: Access is based on identity (SSO), not IP addresses
 - **No open ports**: Services are not exposed to the internet; access requires authentication
 - **ACL-based**: Fine-grained access control per resource
-- **Key management**: WireGuard keys are distributed via a control plane, not manually
+- **[Key management](/glossary/)**: WireGuard keys are distributed via a control plane, not manually
 
 ```jsonc
 // tailscale ACL (tailnet policy file)
@@ -7200,7 +7200,7 @@ Enabling DNS response authentication. It prevents DNS cache poisoning and spoofi
 
 | Record Type | Purpose                                                 |
 | ----------- | ------------------------------------------------------- |
-| DNSKEY      | Public key for the zone                                 |
+| DNSKEY      | [Public key](/glossary/) for the zone                                 |
 | RRSIG       | Signature over a record set (RRset)                     |
 | DS          | Delegation signer, links child zone to parent          |
 | NSEC/NSEC3  | Proves non-existence of a record (authenticated denial) |
@@ -7239,7 +7239,7 @@ Understand the privacy policy of any third-party resolver.
 
 ### SPF, DKIM, and DMARC
 
-These three standards work together to prevent email spoofing and phishing.
+These three standards work together to prevent email spoofing and [phishing](/glossary/).
 
 <div class="table-wrap">
 
@@ -7340,7 +7340,7 @@ Every security-relevant system should feed into the SIEM:
 | Firewalls              | Allowed/denied connections, NAT translations      |
 | DNS servers            | Queries, responses, NXDOMAIN records              |
 | Web servers            | Access logs, error logs, WAF logs                 |
-| Authentication systems | Login success/failure, MFA events, token issuance |
+| Authentication systems | Login success/failure, MFA events, [token](/glossary/) issuance |
 | Endpoint detection     | Process creation, file modification, registry     |
 | Cloud audit logs       | AWS CloudTrail, Azure Activity Log, GCP Audit     |
 | Network IDS/IPS        | Alerts, blocked connections                       |
@@ -7459,7 +7459,7 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW -m limit --limit
 
 ### Amplification Attacks
 
-Amplification attacks exploit services that return large responses to small requests. The attacker
+Amplification attacks [exploit](/glossary/) services that return large responses to small requests. The attacker
 Spoofs the victim's IP as the source, and the reflector sends a large response to the victim.
 
 <div class="table-wrap">
@@ -7617,7 +7617,7 @@ to the network.
 | Intermittent connection drops   | Firewall rate limiting, IDS alert        | `tcpdump -i eth0 -nn host target`    |
 | DNS resolution failures         | DNS hijacking, DNSSEC validation failure | `dig +dnssec example.com @8.8.8.8`   |
 | TLS handshake failures          | Certificate expired, cipher mismatch     | `openssl s_client -connect host:443` |
-| Unexpected outbound connections | Malware C2, compromised service          | `ss -tulpn``netstat -an`             |
+| Unexpected outbound connections | [Malware](/glossary/) C2, compromised service          | `ss -tulpn``netstat -an`             |
 | High latency on specific routes | BGP hijacking, route leaks               | `traceroute``mtr`BGP looking glass   |
 
 </div>
@@ -7743,11 +7743,11 @@ The three core functions are:
 ## WireGuard
 
 WireGuard is a modern, minimalist VPN protocol that uses the Noise protocol framework for key
-Exchange and ChaCha20 for encryption.
+Exchange and ChaCha20 for [encryption](/glossary/).
 
 ### Core Concepts
 
-WireGuard uses **cryptokey routing**: each peer has a public/private key pair, and each peer"s
+WireGuard uses **cryptokey routing**: each peer has a public/[private key](/glossary/) pair, and each peer"s
 Allowed IP addresses define which packets are routed through the tunnel.
 
 ```ini
@@ -7842,8 +7842,8 @@ wg-quick down wg0
 IPsec (Internet Protocol Security) operates at the network layer (L3) and is implemented in the
 Kernel. It consists of two protocols:
 
-- **IKE (Internet Key Exchange):** manages key exchange (IKEv1 is deprecated; use IKEv2)
-- **ESP (Encapsulating Security Payload):** provides encryption and authentication for IP packets
+- **IKE (Internet [Key Exchange](/glossary/)):** manages key exchange (IKEv1 is deprecated; use IKEv2)
+- **ESP (Encapsulating Security Payload):** provides encryption and [authentication](/glossary/) for IP packets
 
 ### IKEv2 Configuration (strongSwan)
 
@@ -8984,7 +8984,7 @@ Report. Undocumented analysis steps are not defensible in court.
 
 Volatile evidence (RAM, network state, running processes) is lost when the system is powered off. If
 you pull the plug before acquiring RAM, you lose one of the most valuable evidence sources
-(encryption keys, running malware, network connections).
+([encryption](/glossary/) keys, running [malware](/glossary/), network connections).
 
 ### Trusting System Clocks
 
@@ -9021,7 +9021,7 @@ Network security operates like a medieval castle with multiple defensive layers.
 ## Index
 URL: https://security.wyattau.com/06-incident-response/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Incident Response
 
@@ -9040,7 +9040,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -9090,7 +9090,7 @@ URL: https://security.wyattau.com/06-incident-response/incident-response/
 
 ## The Incident Response Lifecycle
 
-NIST SP 800-61 Rev. 2 defines the incident response lifecycle as four phases: Preparation, Detection
+NIST SP 800-61 Rev. 2 defines the [incident response](/glossary/) lifecycle as four phases: Preparation, Detection
 and Analysis, Containment Eradication and Recovery, and Post-Incident Activity.
 
 ```mermaid
@@ -9138,7 +9138,7 @@ Incidents. It should be a living document that is reviewed and updated at least 
 | Evidence handling          | Chain of custody, forensic imaging, log preservation      |
 | Tool inventory             | What tools are available and how to use them              |
 | Contact lists              | IR team, management, legal, law enforcement, regulators   |
-| Legal and regulatory       | Data breach notification requirements, retention policies |
+| Legal and regulatory       | [Data breach](/glossary/) notification requirements, retention policies |
 
 </div>
 
@@ -9152,8 +9152,8 @@ Incidents. It should be a living document that is reviewed and updated at least 
 | Technical Lead     | Directs investigation, containment, and eradication  |
 | Forensic Analyst   | Evidence collection, preservation, and analysis      |
 | Communications     | Internal and external messaging, media relations     |
-| Legal Counsel      | Regulatory compliance, law enforcement liaison       |
-| Management Liaison | Executive communication, resource authorization      |
+| Legal Counsel      | Regulatory [compliance](/glossary/), law enforcement liaison       |
+| Management Liaison | Executive communication, resource [authorization](/glossary/)      |
 | IT Operations      | Infrastructure support, isolation, recovery          |
 
 </div>
@@ -9170,13 +9170,13 @@ Pressure and ensure consistent, repeatable responses.
 
 | Incident Type         | Key Playbook Actions                                                                                |
 | --------------------- | --------------------------------------------------------------------------------------------------- |
-| Ransomware            | Isolate affected systems, identify ransomware variant, assess data exposure, do not pay immediately |
+| [Ransomware](/glossary/)            | Isolate affected systems, identify ransomware variant, assess data exposure, do not pay immediately |
 | Data breach           | Identify scope, preserve evidence, notify affected parties, assess regulatory requirements          |
 | Credential compromise | Force password reset, revoke sessions, check for lateral movement                                   |
 | DDoS                  | Activate scrubbing, increase capacity, identify attack vector                                       |
-| Malware               | Isolate infected host, identify malware family, scan for propagation                                |
+| [Malware](/glossary/)               | Isolate infected host, identify malware family, scan for propagation                                |
 | Insider threat        | Preserve evidence (legal hold), revoke access, coordinate with HR/legal                             |
-| Supply chain attack   | Identify affected software, assess blast radius, patch/revert, verify integrity                     |
+| [Supply chain attack](/glossary/)   | Identify affected software, assess blast radius, patch/revert, verify integrity                     |
 
 </div>
 
@@ -9191,7 +9191,7 @@ Pressure and ensure consistent, repeatable responses.
 | Forensic imaging    | FTK Imager, dd, dc3dd, ewf                     |
 | Memory forensics    | Volatility, Rekall                             |
 | Log aggregation     | Fluentd, Logstash, Vector                      |
-| Threat intelligence | MITRE ATT&CK, VirusTotal, Shodan, CIRCL        |
+| [Threat intelligence](/glossary/) | MITRE ATT&CK, VirusTotal, Shodan, CIRCL        |
 | Communication       | Slack (dedicated channel), PagerDuty, Opsgenie |
 | Ticketing           | Jira, ServiceNow, RT                           |
 | Documentation       | Confluence, shared drive (access-controlled)   |
@@ -9221,7 +9221,7 @@ of a real incident.
 | T+0      | User reports files are encrypted and a ransom note is displayed       |
 | T+15min  | Second user reports the same. IT discovers network share is encrypted |
 | T+30min  | EDR alerts on lateral movement attempts from the first host           |
-| T+60min  | Legal asks: "Do we know what data was accessed before encryption?"    |
+| T+60min  | Legal asks: "Do we know what data was accessed before [encryption](/glossary/)?"    |
 | T+90min  | Media inquiry received. Board asks for status update                  |
 | T+120min | Threat intel: ransomware variant has known data exfiltration          |
 | T+180min | Executive demands: "Can we restore from backups?"                     |
@@ -9239,9 +9239,9 @@ of a real incident.
 | SIEM alerts         | Correlated events across sources                   | Requires tuning, high false positive rate |
 | EDR/XDR             | Endpoint behavior, process execution, file changes | Agent must be running and healthy         |
 | Network IDS/IPS     | Suspicious network traffic, known signatures       | Cannot inspect encrypted traffic          |
-| Log analysis        | Application errors, authentication failures        | Requires logging to be enabled            |
-| User reports        | Phishing, suspicious emails, slow systems          | Inconsistent, delayed                     |
-| Threat intelligence | Known IOCs, vulnerability announcements            | Reactive, not proactive                   |
+| [Log analysis](/glossary/)        | Application errors, [authentication](/glossary/) failures        | Requires logging to be enabled            |
+| User reports        | [Phishing](/glossary/), suspicious emails, slow systems          | Inconsistent, delayed                     |
+| Threat intelligence | Known IOCs, [vulnerability](/glossary/) announcements            | Reactive, not proactive                   |
 | File integrity      | Unauthorized changes to critical files             | Requires baseline                         |
 | Cloud audit logs    | Unusual API calls, privilege escalation            | Volume can be overwhelming                |
 
@@ -9287,9 +9287,9 @@ graph TD
 
 | IOC Type         | Example                                                      | Detection Method          |
 | ---------------- | ------------------------------------------------------------ | ------------------------- |
-| IP address       | `198.51.100.42` (known C2 server)                            | Firewall logs, IDS alerts |
+| IP address       | `198.51.100.42` (known C2 server)                            | [Firewall](/glossary/) logs, IDS alerts |
 | Domain           | `evil-update.example.com`                                    | DNS logs, proxy logs      |
-| File hash        | SHA-256: `abc123...` (known malware)                         | EDR, AV scans             |
+| File [hash](/glossary/)        | SHA-256: `abc123...` (known malware)                         | EDR, AV scans             |
 | URL              | `https://evil.com/payload.exe`                               | Proxy logs, URL filtering |
 | Email subject    | "Urgent: Verify your account"                                | Email gateway logs        |
 | Registry key     | `HKLM\Software\Microsoft\Windows\CurrentVersion\Run\malware` | EDR, system logs          |
@@ -9537,7 +9537,7 @@ Eradicated.
 
 ### Recovery Steps
 
-1. **Restore from clean backups**: Use backups from before the compromise. Verify backup integrity
+1. **Restore from clean backups**: Use backups from before the compromise. Verify [backup](/glossary/) integrity
    before restoration.
 2. **Rebuild from scratch**: If the extent of compromise is unclear, rebuild systems from known-good
    images.
@@ -9737,7 +9737,7 @@ mactime -b /tmp/body.txt > /tmp/timeline.csv
 | Containment   | Force password reset, revoke all sessions                                 |
 | Assessment    | Check for MFA bypass, password reuse, credential stuffing                 |
 | Investigation | Determine how credentials were obtained (phishing, breach, reuse)         |
-| Recovery      | Implement password policy changes, enable MFA, check for lateral movement |
+| Recovery      | Implement [password policy](/glossary/) changes, enable MFA, check for lateral movement |
 
 </div>
 
@@ -9931,7 +9931,7 @@ Handled according to forensic standards:
 | 2 - Managed    | Basic IR plan exists                             | Documented but untested, basic tools               |
 | 3 - Defined    | IR plan tested and maintained                    | Regular tabletop exercises, defined roles          |
 | 4 - Quantified | Metrics-driven improvement                       | MTTD/MTTR tracked, automated detection             |
-| 5 - Optimized  | Continuous improvement, proactive threat hunting | Threat intelligence integrated, red team exercises |
+| 5 - Optimized  | Continuous improvement, proactive threat hunting | Threat intelligence integrated, [red team](/glossary/) exercises |
 
 </div>
 
@@ -9970,7 +9970,7 @@ graph TD
 
 While tabletop exercises test the decision-making process, red team exercises test the technical
 Detection and response capabilities. A red team simulates a real adversary attempting to breach the
-Organization, while the blue team (defenders) attempts to detect and stop them.
+Organization, while the [blue team](/glossary/) (defenders) attempts to detect and stop them.
 
 <div class="table-wrap">
 
@@ -9978,8 +9978,8 @@ Organization, while the blue team (defenders) attempts to detect and stop them.
 | ------------------------ | ------------------------ | --------- | ------------- |
 | Tabletop                 | Discussion-based         | 2-4 hours | Quarterly     |
 | Red team / Blue team     | Technical simulation     | 1-4 weeks | Annually      |
-| Purple team              | Collaborative (red+blue) | 1-2 weeks | Semi-annually |
-| Vulnerability assessment | Targeted scanning        | 1-5 days  | Monthly       |
+| [Purple team](/glossary/)              | Collaborative (red+blue) | 1-2 weeks | Semi-annually |
+| [Vulnerability assessment](/glossary/) | Targeted scanning        | 1-5 days  | Monthly       |
 | Penetration test         | Scoped exploitation      | 1-3 weeks | Annually      |
 
 </div>
@@ -10025,7 +10025,7 @@ For more information: [contact details, FAQ link]
 800-86 (Guide to Integrating Forensic Techniques into Incident Response), NIST SP 800-83 (Guide to
 Malware Incident Prevention and Handling), RFC 3227 (Guidelines for Evidence Collection and
 Archiving), MITRE ATT&CK Framework, ISO/IEC 27035 (Information Security Incident Management), NIST
-Cybersecurity Framework (CSF), SANS Incident Handler's Handbook.
+[Cybersecurity](/glossary/) Framework (CSF), SANS Incident Handler's Handbook.
 
 ## Summary
 
@@ -10094,7 +10094,7 @@ Groups, NACLs).
 | Operating system                           | No                                  | Yes             |
 | Network configuration (firewalls, routing) | No                                  | Yes             |
 | Application security                       | No                                  | Yes             |
-| Data encryption at rest and in transit     | Partial (infrastructure)            | Yes (your data) |
+| Data [encryption](/glossary/) at rest and in transit     | Partial (infrastructure)            | Yes (your data) |
 | Identity and access management             | No (they run IAM; you configure it) | Yes             |
 | Client-side encryption                     | No                                  | Yes             |
 
@@ -10127,9 +10127,9 @@ is responsible only for data and access.
 | Responsibility                                           | Provider | Customer |
 | -------------------------------------------------------- | -------- | -------- |
 | Physical, hardware, hypervisor, OS, runtime, application | Yes      | No       |
-| Data classification and governance                       | No       | Yes      |
+| [Data classification](/glossary/) and governance                       | No       | Yes      |
 | User access management                                   | Partial  | Yes      |
-| Compliance verification                                  | No       | Yes      |
+| [Compliance](/glossary/) verification                                  | No       | Yes      |
 
 </div>
 
@@ -10157,13 +10157,13 @@ which resources.
 - **Role:** An identity that can be assumed by a principal, a service, or an instance. Roles provide
   temporary credentials and are the primary mechanism for granting permissions to compute resources.
 - **Group:** A collection of users that share the same permissions. Simplifies administration.
-- **MFA (Multi-Factor Authentication):** Requires two or more verification factors. MFA should be
+- **MFA (Multi-Factor [Authentication](/glossary/)):** Requires two or more verification factors. MFA should be
   enforced on all human accounts, especially those with elevated privileges.
 
 ### Least Privilege
 
 Every principal should have only the permissions necessary to perform its intended function. This is
-the principle of least privilege. In practice, this means:
+the principle of [least privilege](/glossary/). In practice, this means:
 
 - Use read-only permissions for workloads that do not need to write.
 - Scope permissions to specific resources, not wildcards (`*`).
@@ -10260,12 +10260,12 @@ upon as the sole defense mechanism.
 
 ### KMS (Key Management Service)
 
-AWS KMS provides cryptographic key management. Key concepts:
+AWS KMS provides cryptographic [key management](/glossary/). Key concepts:
 
 - **Customer Master Key (CMK):** A logical key that is used to encrypt and decrypt data. The actual
   encryption is performed by the backing key material stored in HSMs (Hardware Security Modules).
 - **Envelope encryption:** KMS does not encrypt data directly. Instead, it generates a data key,
-  encrypts the data key with the CMK, and returns both the plaintext data key and the encrypted data
+  encrypts the data key with the CMK, and returns both the [plaintext](/glossary/) data key and the encrypted data
   key. The plaintext data key is used to encrypt the data and then discarded from memory. The
   encrypted data key is stored alongside the encrypted data.
 - **Key rotation:** CMKs can be configured for automatic annual rotation. Rotating a CMK does not
@@ -10285,7 +10285,7 @@ Integrate with CloudWatch Logs or an external SIEM for real-time alerting.
 
 ### GuardDuty
 
-GuardDuty is a threat detection service that uses ML and threat intelligence feeds to identify:
+GuardDuty is a threat detection service that uses ML and [threat intelligence](/glossary/) feeds to identify:
 
 - Unauthorized behavior (e.g., unusual API calls, deployments in unusual regions)
 - Compromised credentials (e.g., credential exfiltration, brute force)
@@ -10302,7 +10302,7 @@ Remediation actions when a resource drifts from its desired state.
 
 AWS WAF provides rule-based HTTP request filtering. It integrates with CloudFront, ALB, and API
 Gateway. Use managed rule groups (AWSManagedRulesCommonRuleSet, AWSManagedRulesSQLiRuleSet) and
-Custom rules to block common web attacks (SQL injection, XSS, LFI/RFI).
+Custom rules to block common web attacks ([SQL injection](/glossary/), XSS, LFI/RFI).
 
 ## Azure Security
 
@@ -10388,10 +10388,10 @@ Use cases:
 
 Security Command Center (SCC) provides a centralized view of your GCP security posture. It includes:
 
-- **Security Health Analytics:** Detects misconfigured resources (public buckets, open firewall
+- **Security Health Analytics:** Detects misconfigured resources (public buckets, open [firewall](/glossary/)
   rules, overly permissive IAM).
 - **Web Security Scanner:** Scans web applications for vulnerabilities (XSS, SQL injection, etc.).
-- **Event Threat Detection:** Identifies threats from audit logs (brute force, malware,
+- **Event Threat Detection:** Identifies threats from audit logs (brute force, [malware](/glossary/),
   cryptocurrency mining).
 
 ### GCP IAM Best Practices
@@ -10411,7 +10411,7 @@ GCP has specific patterns that differ from AWS and Azure:
 
 ### Misconfigured Storage
 
-The most common cloud data breach is a publicly accessible storage bucket or blob container.
+The most common cloud [data breach](/glossary/) is a publicly accessible storage bucket or blob container.
 
 Attack vectors:
 
@@ -10473,12 +10473,12 @@ Metadata service is accessible from within the instance.
 - **Azure:** `http://169.254.169.254/metadata/instance?api-version=2021-02-01`
 - **GCP:** `http://metadata.google.internal/computeMetadata/v1/`
 
-An attacker who can trigger an SSRF vulnerability in your application can query the metadata service
+An attacker who can trigger an SSRF [vulnerability](/glossary/) in your application can query the metadata service
 and steal IAM credentials.
 
 Prevention:
 
-- Use IMDSv2 (Instance Metadata Service v2) on AWS, which requires a session token obtained via a
+- Use IMDSv2 (Instance Metadata Service v2) on AWS, which requires a session [token](/glossary/) obtained via a
   PUT request
 - Restrict metadata service access with a hop count of 1 (prevents SSRF via proxies)
 - Use network policies to restrict outbound access from application tiers
@@ -10512,7 +10512,7 @@ Infrastructure:
   package to a public registry. Build systems that check public registries first will install the
   malicious version.
 - **Terraform/IaC module tampering.** Compromised Terraform modules or providers that inject
-  backdoor resources (e.g., a security group rule that allows SSH from any IP).
+  [backdoor](/glossary/) resources (e.g., a security group rule that allows SSH from any IP).
 
 Prevention:
 
@@ -10621,7 +10621,7 @@ CSPM tools continuously monitor cloud environments for misconfigurations and com
 - **Asset discovery:** Inventory all cloud resources across accounts and regions.
 - **Configuration assessment:** Evaluate resources against security benchmarks (CIS, NIST, vendor
   best practices).
-- **Compliance monitoring:** Track compliance with regulatory frameworks (SOC 2, PCI DSS, HIPAA,
+- **Compliance monitoring:** Track compliance with regulatory frameworks (SOC 2, [PCI DSS](/glossary/), HIPAA,
   FedRAMP).
 - **Alerting and remediation:** Alert on misconfigurations and optionally auto-remediate.
 
@@ -10656,7 +10656,7 @@ Deploying CSPM in phases provides the best results:
    Prevent misconfigured resources from being deployed in the first place. Use policy-as-code tools
    (Open Policy Agent, Checkov, tfsec) to validate IaC before apply.
 5. **Monitoring phase (ongoing):** Configure real-time alerts for new findings. Integrate CSPM
-   alerts with your SIEM and incident response workflow.
+   alerts with your SIEM and [incident response](/glossary/) workflow.
 
 ## Compliance in Cloud
 
@@ -10672,14 +10672,14 @@ SOC 2 defines criteria for managing customer data based on five Trust Services C
 
 ### ISO 27001
 
-ISO 27001 is an international standard for information security management systems (ISMS). It
+[ISO 27001](/glossary/) is an international standard for information security management systems (ISMS). It
 Provides a framework for establishing, implementing, maintaining, and continually improving an ISMS.
 Cloud providers (AWS, Azure, GCP) are ISO 27001 certified, but the customer's use of cloud services
 must also comply.
 
 ### FedRAMP
 
-The Federal Risk and Authorization Management Program (FedRAMP) is a US government program that
+The Federal Risk and [Authorization](/glossary/) Management Program (FedRAMP) is a US government program that
 Provides a standardized approach to security assessment for cloud products. Levels:
 
 - **Low Impact:** Basic security controls.
@@ -10750,7 +10750,7 @@ for securing the API endpoint?
 System, runtime, and execution environment. The customer does not have access to the OS and cannot
 Patch it.
 
-**API endpoint security:** The customer is responsible. This includes:
+**API [endpoint security](/glossary/):** The customer is responsible. This includes:
 
 - Authentication and authorization of API requests (e.g., using Amazon Cognito, API Gateway
   authorizers, or JWT validation)
@@ -10938,7 +10938,7 @@ Identify the security issues and provide a corrected policy.
 1. `"Principal": "*"` -- Allows any AWS account (and anonymous users, if the bucket does not block
    public access) to read all objects in the bucket. This is a data exposure risk.
 2. No deny for non-TLS access. Data can be accessed over HTTP, exposing it to interception.
-3. No condition to enforce encryption at rest.
+3. No condition to enforce [encryption at rest](/glossary/).
 4. No condition to restrict access to specific IP ranges or VPC endpoints.
 
 **Corrected policy:**
@@ -11005,7 +11005,7 @@ Network security operates like a medieval castle with multiple defensive layers.
 ## Index
 URL: https://security.wyattau.com/07-cloud-security/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Cloud Security
 
@@ -11023,7 +11023,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -11068,7 +11068,7 @@ Keep practising and reviewing to master this topic.
 ## Index
 URL: https://security.wyattau.com/08-os-security/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Os Security
 
@@ -11086,7 +11086,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -11145,7 +11145,7 @@ URL: https://security.wyattau.com/08-os-security/os-security/
 SSH is the primary remote administration protocol on Linux. Default configurations are permissive
 and must be hardened.
 
-**Key-based authentication:**
+**Key-based [authentication](/glossary/):**
 
 ```bash
 ssh-keygen -t ed25519 -C "admin@server" -f ~/.ssh/id_ed25519
@@ -11190,7 +11190,7 @@ Key directives:
 ### Fail2ban
 
 Fail2ban monitors log files for repeated authentication failures and temporarily bans the offending
-IP addresses using firewall rules (iptables, nftables, or firewalld).
+IP addresses using [firewall](/glossary/) rules (iptables, nftables, or firewalld).
 
 ```ini
 [sshd]
@@ -11293,7 +11293,7 @@ admin:x:1000:1000:Admin User:/home/admin:/bin/bash
 
 Fields: `username:x:UID:GID:comment:home_dir:shell`
 
-The `x` in the password field means the password hash is stored in `/etc/shadow`. If the password
+The `x` in the password field means the password [hash](/glossary/) is stored in `/etc/shadow`. If the password
 Field contains anything other than `x`. The account has a password stored directly in `/etc/passwd`
 Which is a security issue (passwd is world-readable).
 
@@ -11569,7 +11569,7 @@ Section covers common techniques and their defenses.
 
 ### SUID Binaries
 
-If a SUID root binary has a known vulnerability or can be manipulated, an unprivileged user can gain
+If a SUID root binary has a known [vulnerability](/glossary/) or can be manipulated, an unprivileged user can gain
 Root access.
 
 Enumeration:
@@ -11881,7 +11881,7 @@ Unattended-Upgrade::Automatic-Reboot "false";
 
 Tools that scan systems for known vulnerabilities:
 
-- **OpenSCAP:** SCAP-based compliance and vulnerability scanning.
+- **OpenSCAP:** SCAP-based [compliance](/glossary/) and vulnerability scanning.
 - **Vuls:** Agentless vulnerability scanner for Linux.
 - **Lynis:** Security auditing tool (not a vulnerability scanner per se, but detects
   misconfigurations).
@@ -11923,7 +11923,7 @@ Current database that is updated on each scan.
 
 ### OSSEC / Wazuh
 
-OSSEC (now maintained as Wazuh) provides file integrity monitoring alongside log analysis, rootkit
+OSSEC (now maintained as Wazuh) provides file integrity monitoring alongside [log analysis](/glossary/), [rootkit](/glossary/)
 Detection, and active response. It is more feature-rich than AIDE alone and includes a centralized
 Management architecture.
 
@@ -12010,7 +12010,7 @@ during the boot process. The firmware verifies the signature of each component b
 Keys:
 
 - **Platform Key (PK):** The top-level key. Replaces all other keys if changed.
-- **Key Exchange Keys (KEK):** Used to update the Signature Database and forbid list.
+- **[Key Exchange](/glossary/) Keys (KEK):** Used to update the Signature Database and forbid list.
 - **Signature Database (db):** Contains keys and hashes of trusted bootloaders and applications.
 - **Forbidden Database (dbx):** Contains keys and hashes of revoked bootloaders.
 
@@ -12052,7 +12052,7 @@ Group Policy (GPO) is the primary mechanism for managing Windows security settin
 
 Key security policies:
 
-- **Password policy:** Minimum length (14+ characters), complexity requirements, maximum age,
+- **[Password policy](/glossary/):** Minimum length (14+ characters), complexity requirements, maximum age,
   lockout threshold.
 - **Account lockout:** Lock accounts after 5 failed attempts for 15 minutes.
 - **User Rights Assignment:** Define who can log on locally, who can shut down the system, who can
@@ -12062,7 +12062,7 @@ Key security policies:
 
 ### BitLocker
 
-BitLocker provides full-disk encryption for Windows systems. It encrypts the entire volume and uses
+BitLocker provides full-disk [encryption](/glossary/) for Windows systems. It encrypts the entire volume and uses
 the TPM to protect the encryption key.
 
 - **TPM-only mode:** The key is released automatically if the boot measurements are correct.
@@ -12072,12 +12072,12 @@ the TPM to protect the encryption key.
 
 ### Windows Defender
 
-Windows Defender is the built-in antivirus and anti-malware solution. Key features:
+Windows Defender is the built-in antivirus and anti-[malware](/glossary/) solution. Key features:
 
 - **Real-time protection:** Monitors files, processes, and network activity for malware.
 - **Attack Surface Reduction (ASR):** Blocks behaviors commonly used by malware (executing from
   email client, creating processes from Office documents, etc.).
-- **Exploit Protection:** Mitigations against memory corruption vulnerabilities (DEP, ASLR, CFG).
+- **[Exploit](/glossary/) Protection:** Mitigations against memory corruption vulnerabilities (DEP, ASLR, CFG).
 - **Network protection:** Blocks outbound connections to known malicious domains.
 
 ### UAC (User Account Control)
@@ -12343,7 +12343,7 @@ Network security operates like a medieval castle with multiple defensive layers.
 ## Index
 URL: https://security.wyattau.com/09-malware-analysis/
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Malware Analysis
 
@@ -12361,7 +12361,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -12415,7 +12415,7 @@ URL: https://security.wyattau.com/09-malware-analysis/malware-analysis/
 
 ## Malware Taxonomy
 
-Malware classification is the foundational step in any analysis workflow. Understanding the category
+[Malware](/glossary/) classification is the foundational step in any analysis workflow. Understanding the category
 of a specimen determines the analyst's tooling, analysis strategy, and threat assessment posture.
 Modern malware frequently blends categories, but each type has distinct structural signatures and
 Behavioral profiles.
@@ -12436,7 +12436,7 @@ Bootstrap code, ensuring execution before any operating system loader. Modern UE
 this through Secure Boot, which verifies a cryptographic signature chain from the firmware through
 the bootloader.
 
-**Macro Viruses** exploit the programmability of document formats, primarily Microsoft Office's VBA
+**Macro Viruses** [exploit](/glossary/) the programmability of document formats, primarily Microsoft Office's VBA
 (Visual Basic for Applications) runtime. The malicious macro is stored within the OLE2 Compound
 Document structure in streams such as `Macros/VBA/ThisDocument`. Defense relies on disabling macros
 by default, which Group Policy enforces through the registry key
@@ -12449,7 +12449,7 @@ Encrypted payload remains identical across generations, but the decryption stub 
 Signature. Detection requires generic decryption engines that emulate the stub in a sandboxed
 Environment.
 
-**Metamorphic Viruses** go further by transforming their entire body, not just an encryption
+**Metamorphic Viruses** go further by transforming their entire body, not just an [encryption](/glossary/)
 Wrapper. Techniques include register renaming, instruction substitution (e.g., `xor eax, eax`
 Replaced by `sub eax, eax` or `mov eax, 0`), code permutation through nop insertion and basic-block
 Reordering, and control flow flattening where the logical sequence is encoded into a state machine
@@ -12492,7 +12492,7 @@ The **Stuxnet** worm (discovered 2010) represents the most sophisticated worm ev
 Targeted Siemens S7-300 and S7-400 PLCs controlling uranium enrichment centrifuges at Natanz, Iran.
 Stuxnet exploited four Windows zero-day vulnerabilities: CVE-2010-2568 (LNK shortcut parsing),
 CVE-2010-2729 (print spooler), CVE-2010-3337 (task scheduler), and a WinCC project file
-Vulnerability. Its propagation path was USB drives via the LNK vulnerability, which executed the
+[Vulnerability](/glossary/). Its propagation path was USB drives via the LNK vulnerability, which executed the
 Worm merely by displaying the file icon in Windows Explorer, without requiring the user to open the
 File. The payload injected malicious STEP 7 blocks into the PLC that caused centrifuge speed to
 Oscillate between 1,410 Hz and 2,106 Hz while reporting nominal 1,064 Hz operation, causing physical
@@ -12503,7 +12503,7 @@ Destruction.
 
 Stuxnet's architecture comprised several components. The initial dropper exploited the CVE-2010-2568
 LNK vulnerability to execute a payload from a hidden DLL named `~wTR4132.tmp` on the USB drive. This
-DLL loaded two encrypted drivers: `mrxnet.sys` (rootkit that hid the worm's files on the USB drive
+DLL loaded two encrypted drivers: `mrxnet.sys` ([rootkit](/glossary/) that hid the worm's files on the USB drive
 Using a filter driver on the file system stack) and `mrxcls.sys` (a rootkit that intercepted and
 Modified PLC communication). The main payload checked for specific Siemens STEP 7 software and
 S7-300/S7-400 PLC configurations. When the target environment was identified, it injected malicious
@@ -12521,7 +12521,7 @@ and worms, they do not self-replicate.
 
 **Backdoors** open a network listener that accepts commands from a remote attacker. Primitive
 Backdoors bind a shell (cmd.exe or /bin/sh) to a TCP port. Advanced implementations use covert
-Channels, such as ICMP tunneling or encoding data within DNS queries, to evade firewall egress
+Channels, such as ICMP tunneling or encoding data within DNS queries, to evade [firewall](/glossary/) egress
 Filtering.
 
 **Remote Access Trojans (RATs)** provide comprehensive system control: file system browsing, screen
@@ -12536,20 +12536,20 @@ Simple HTTP GET request or a more sophisticated protocol with encryption and int
 
 **Bankers** specialize in stealing financial credentials. They inject malicious code into the
 Browser process (via DLL injection or BHO extension) to capture login forms, modify transaction data
-in transit, and intercept two-factor authentication tokens. They target specific banking websites
+in transit, and intercept two-factor [authentication](/glossary/) tokens. They target specific banking websites
 Using configuration files that map URL patterns to webinject scripts, which are JavaScript snippets
 that modify the rendered page to capture additional fields or redirect transactions.
 
 ### Ransomware
 
-Ransomware encrypts the victim's files and demands payment for the decryption key. Modern ransomware
+[Ransomware](/glossary/) encrypts the victim's files and demands payment for the decryption key. Modern ransomware
 Operates as a service (Ransomware-as-a-Service or RaaS), where the ransomware authors lease their
 Infrastructure to affiliates.
 
 The encryption process follows this sequence: enumerate files on all mounted drives, Excluding
 critical system files to maintain system operability; generate a per-victim or per-file Encryption
 key using a cryptographically secure random number generator; encrypt file contents using A
-symmetric cipher (AES-256 in CBC or CTR mode); encrypt the symmetric key with an RSA public key
+symmetric cipher (AES-256 in CBC or CTR mode); encrypt the symmetric key with an RSA [public key](/glossary/)
 Embedded in the binary; delete the original files or overwrite them; and drop a ransom note with
 Payment instructions.
 
@@ -12559,7 +12559,7 @@ through ring signatures, stealth addresses, and confidential transactions.
 
 **WannaCry** (2017) exploited the EternalBlue SMB vulnerability (MS17-010) to propagate across
 Networks with an NSA-developed exploit leaked by the Shadow Brokers. It encrypted files using
-AES-128 in CBC mode with RSA-2048 key exchange. A kill-switch domain
+AES-128 in CBC mode with RSA-2048 [key exchange](/glossary/). A kill-switch domain
 (`iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com`) was hardcoded in the binary; if the domain
 Resolved, encryption was aborted. A security researcher registered this domain, inadvertently
 Halting the initial spread.
@@ -12578,7 +12578,7 @@ uses RSA-2048 and AES-256, and ransom demands range from hundreds of thousands t
 dollars.
 
 **LockBit** operates as RaaS and has been one of the most prolific ransomware families. LockBit 3.0
-Introduced a bug bounty program and implemented a self-propagation mechanism that automatically
+Introduced a [bug bounty](/glossary/) program and implemented a self-propagation mechanism that automatically
 Spreads across the network. It uses AES-256 and RSA-2048 for encryption and employs intermittent
 Encryption to speed up the process on large files.
 
@@ -12592,7 +12592,7 @@ Upon execution on a target system, it scheduled a task to run `rundll32.exe` wit
 Derived from a hardcoded seed, making the filesystem unrecoverable. The encryption was performed
 Using AES-128 in ECB mode with a key derived from the byte sequence
 `0x61, 0xC0, 0x19, 0x47, 0x2C, 0x9A, 0xA7, 0x08, 0x36, 0xB5, 0x1E, 0x58, 0xCF, 0xD6, 0x73, 0x0F`.
-Since ECB mode encrypts identical plaintext blocks to identical ciphertext blocks, and the key is
+Since ECB mode encrypts identical [plaintext](/glossary/) blocks to identical [ciphertext](/glossary/) blocks, and the key is
 Fixed, the encryption is deterministic and irreversible without the original MFT data. The MBR was
 Overwritten with a custom bootloader that displayed the ransom note. The total estimated damage
 Exceeded $10 billion globally.
@@ -12762,7 +12762,7 @@ most file integrity checking tools.
 
 ### Lateral Movement
 
-**Pass-the-Hash** attacks reuse the NTLM hash of a user's password to authenticate to remote systems
+**Pass-the-[Hash](/glossary/)** attacks reuse the NTLM hash of a user's password to authenticate to remote systems
 Without knowing the plaintext password. The attacker obtains the hash from memory (via Mimikatz or
 LSASS dump) or from the SAM database. The hash is then used with tools like `psexec`, `wmic` or the
 Impacket library's `smbexec` to authenticate to SMB services on remote machines. Kerberos
@@ -12863,7 +12863,7 @@ The first step in static analysis is establishing the specimen's identity and pr
 
 **Cryptographic Hashes** provide a unique fingerprint. MD5 produces a 128-bit digest, SHA-256
 Produces a 256-bit digest. While MD5 is cryptographically broken for collision resistance, it
-Remains useful for lookup against legacy threat intelligence databases. SSDeep generates
+Remains useful for lookup against legacy [threat intelligence](/glossary/) databases. SSDeep generates
 Context-triggered piecewise hashes (CTPH) that can identify similar malware variants through fuzzy
 Matching, as opposed to exact hash matching which fails when the binary is modified. IMPHash
 Computes a hash of the PE file's imported functions, providing a signature that is resilient to code
@@ -12912,7 +12912,7 @@ Provides a functional profile of the malware before any code is examined.
 | `RegSetValueEx`      | Registry             | Persistence or configuration                |
 | `CreateService`      | Services             | Service installation for persistence        |
 | `SetWindowsHookEx`   | Input capture        | Keyboard or mouse hooking                   |
-| `OpenProcessToken`   | Privilege            | Token manipulation for privilege escalation |
+| `OpenProcessToken`   | Privilege            | [Token](/glossary/) manipulation for privilege escalation |
 
 </div>
 
@@ -12958,7 +12958,7 @@ and scripts makes it a powerful alternative to IDA Pro.
 Disassembly, debugging, analysis, and scripting capabilities. Its command-line interface is
 Efficient for batch processing and pipeline integration. R2ghidra integrates Ghidra's decompiler
 into the radare2 workflow. Radare2 is particularly useful for automated analysis and integration
-into malware analysis pipelines.
+into [malware analysis](/glossary/) pipelines.
 
 **Binary Ninja** is a commercial reverse engineering platform with a modern API-driven architecture.
 Its intermediate language (BNIL) enables analysis plugins that operate independently of the target
@@ -13189,7 +13189,7 @@ and small code footprint.
 **RSA** implementations are identifiable by modular exponentiation routines using large integer
 Arithmetic (multi-precision multiplication and division). Key indicators include large constant
 Arrays (the public exponent, 65537 or 0x10001, and the modulus), Montgomery multiplication For
-efficient modular reduction, and the Chinese Remainder Theorem optimization for private key
+efficient modular reduction, and the Chinese Remainder Theorem optimization for [private key](/glossary/)
 Operations. RSA key sizes of 2048 or 4096 bits are standard in ransomware.
 
 **XOR-based encryption** is the simplest and most common in basic malware. Single-byte XOR uses a
@@ -13315,14 +13315,14 @@ Indicator-based) provide more durable detection coverage.
 
 ### Incident Response
 
-The incident response lifecycle follows the NIST SP 800-61 framework: preparation, detection and
+The [incident response](/glossary/) lifecycle follows the NIST SP 800-61 framework: preparation, detection and
 Analysis, containment, eradication, recovery, and post-incident activity (lessons learned).
 
 **Preparation** involves establishing the incident response team, defining roles and
 Responsibilities, deploying monitoring and detection tools, and developing playbooks for common
-Incident types (ransomware, data breach, business email compromise). The team must have access to
-Forensic tooling (disk imaging, memory acquisition, log analysis), communication channels (secure
-out-of-band communication for coordination during active incidents), and legal and compliance
+Incident types (ransomware, [data breach](/glossary/), business email compromise). The team must have access to
+Forensic tooling (disk imaging, memory acquisition, [log analysis](/glossary/)), communication channels (secure
+out-of-band communication for coordination during active incidents), and legal and [compliance](/glossary/)
 Guidance for evidence handling and breach notification requirements.
 
 **Detection and Analysis** begins with alert triage from security monitoring tools (SIEM, EDR, IDS).
@@ -13364,7 +13364,7 @@ Decision-making across the security organization.
 **Strategic intelligence** provides high-level context about the threat landscape: adversary
 Motivations, geopolitical factors driving cyber operations, emerging attack trends, and risk
 Assessments for the organization's industry and geographic exposure. Strategic intelligence is
-Consumed by executive leadership and informs security investment and risk management decisions.
+Consumed by executive leadership and informs security investment and [risk management](/glossary/) decisions.
 
 **Tactical intelligence** describes adversary tactics, techniques, and procedures (TTPs). It answers
 The question "how" rather than "what" and is mapped to frameworks such as MITRE ATT&CK. Tactical
@@ -13434,7 +13434,7 @@ Segmentation prevents lateral movement by ensuring that a compromised host in on
 Reach hosts in other segments except through controlled choke points where monitoring and inspection
 are applied.
 
-**Privilege Restriction** follows the principle of least privilege. User accounts should not have
+**Privilege Restriction** follows the principle of [least privilege](/glossary/). User accounts should not have
 Administrative rights for daily operations. Local Administrator Password Solution (LAPS) randomizes
 and rotates the local administrator password on each endpoint, preventing pass-the-hash lateral
 Movement using a common local admin credential. Just-In-Time (JIT) privileged access management
@@ -13447,7 +13447,7 @@ Sender's domain with the domain in the email's From header. Sender Policy Framew
 which mail servers are authorized to send email for a domain. DomainKeys Identified Mail (DKIM) adds
 A cryptographic signature to outbound email. Email filtering sandboxes analyze attachments and URLs
 in incoming messages, blocking malicious content before it reaches the user's inbox. Security
-Awareness training reduces the effectiveness of phishing attacks by teaching users to recognize
+Awareness training reduces the effectiveness of [phishing](/glossary/) attacks by teaching users to recognize
 Suspicious emails, verify sender identity, and report potential threats.
 
 ## Common Pitfalls
@@ -13484,25 +13484,25 @@ URL: https://security.wyattau.com/about/
 
 ## About Wyatt's Notes, Security
 
-Wyatt's Notes delivers thorough study materials for cybersecurity. These notes cover network security, cryptography, vulnerability analysis, and secure development practices, building the skills needed to protect systems and data.
+Wyatt's Notes delivers thorough study materials for [cybersecurity](/glossary/). These notes cover network security, cryptography, [vulnerability](/glossary/) analysis, and secure development practices, building the skills needed to protect systems and data.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in security engineering. Content follows a structured progression from security fundamentals through offensive and defensive techniques to secure architecture design.
 
-Materials emphasise the threat modelling and risk assessment thinking that security professionals need. Every concept includes practical examples and explains the attack vectors that security measures are designed to prevent.
+Materials emphasise the threat modelling and [risk assessment](/glossary/) thinking that security professionals need. Every concept includes practical examples and explains the attack vectors that security measures are designed to prevent.
 
 ### What You'll Find
 
-- **Security fundamentals** covering CIA triad, threat modelling, and risk assessment
-- **Cryptography** with symmetric, asymmetric, and hash functions
+- **Security fundamentals** covering [CIA triad](/glossary/), threat modelling, and risk assessment
+- **Cryptography** with symmetric, asymmetric, and [hash](/glossary/) functions
 - **Network security** covering firewalls, IDS/IPS, and VPNs
 - **Application security** with OWASP Top 10 and secure coding
-- **Incident response** and forensics basics
+- **[Incident response](/glossary/)** and forensics basics
 
 ### Credentials
 
-Wyatt develops resources across security, networking, and systems administration, providing the infrastructure perspective that enhances security materials. Content is informed by industry standards (NIST, ISO 27001), security research, and production security operations.
+Wyatt develops resources across security, networking, and systems administration, providing the infrastructure perspective that enhances security materials. Content is informed by industry standards (NIST, [ISO 27001](/glossary/)), security research, and production security operations.
 
 ## Related Sites
 
@@ -13845,9 +13845,9 @@ URL: https://security.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. As our world becomes increasingly connected, the demand for cybersecurity professionals continues to grow. But cybersecurity is not just a career, it is a mindset. Every developer, every system administrator, and every user benefits from understanding how systems can be attacked and how to defend them.
+[Cybersecurity](/glossary/) is the practice of protecting systems, networks, and data from digital attacks. As our world becomes increasingly connected, the demand for cybersecurity professionals continues to grow. But cybersecurity is not just a career, it is a mindset. Every developer, every system administrator, and every user benefits from understanding how systems can be attacked and how to defend them.
 
-This hub page maps every resource on this site. The learning path takes you from security fundamentals through cryptography, authentication, web security, network security, incident response, cloud security, OS security, malware analysis, and penetration testing. Each section includes practical examples, attack scenarios, and defensive strategies.
+This hub page maps every resource on this site. The learning path takes you from security fundamentals through cryptography, [authentication](/glossary/), web security, network security, [incident response](/glossary/), cloud security, OS security, [malware](/glossary/) analysis, and [penetration testing](/glossary/). Each section includes practical examples, attack scenarios, and defensive strategies.
 
 ## Table of Contents
 
@@ -13898,8 +13898,8 @@ Security fundamentals establish the principles and concepts that underpin all cy
 
 ### Topic Notes
 
-- [Security Fundamentals Overview](/01-security-fundamentals/), core principles, threat models, and risk management
-- [Security Fundamentals](/01-security-fundamentals/security-fundamentals/), CIA triad, least privilege, defence in depth, and threat modelling
+- [Security Fundamentals Overview](/01-security-fundamentals/), core principles, threat models, and [risk management](/glossary/)
+- [Security Fundamentals](/01-security-fundamentals/security-fundamentals/), [CIA triad](/glossary/), [least privilege](/glossary/), defence in depth, and threat modelling
 
 ### Key Concepts
 
@@ -13911,7 +13911,7 @@ The **CIA triad** defines the three pillars of information security:
 
 **Least privilege** dictates that users and systems should have only the minimum permissions necessary to perform their function. This limits the blast radius of compromised accounts or systems.
 
-**Defence in depth** means layering multiple security controls so that if one fails, others still protect the asset. A firewall alone is insufficient, combine it with authentication, encryption, monitoring, and access controls.
+**Defence in depth** means layering multiple security controls so that if one fails, others still protect the asset. A [firewall](/glossary/) alone is insufficient, combine it with authentication, [encryption](/glossary/), monitoring, and access controls.
 
 **Threat modelling** identifies what you are protecting, who might attack it, and how. STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) is a systematic threat classification framework.
 
@@ -13923,15 +13923,15 @@ Cryptography is the science of securing communication through encoding messages 
 
 ### Topic Notes
 
-- [Cryptography Overview](/02-cryptography/), symmetric and asymmetric encryption, hash functions, and digital signatures
-- [Cryptography](/02-cryptography/cryptography/), AES, RSA, ECC, SHA, and key exchange
+- [Cryptography Overview](/02-cryptography/), symmetric and [asymmetric encryption](/glossary/), [hash](/glossary/) functions, and digital signatures
+- [Cryptography](/02-cryptography/cryptography/), AES, RSA, ECC, SHA, and [key exchange](/glossary/)
 - [TLS in Practice](/02-cryptography/tls-in-practice/), how cryptography is applied in real-world protocols
 
 ### Key Concepts
 
-**Symmetric encryption** (AES, ChaCha20) uses the same key for encryption and decryption. It is fast and suitable for bulk data. The challenge is key distribution, how do you securely share the key?
+**[Symmetric encryption](/glossary/)** (AES, ChaCha20) uses the same key for encryption and decryption. It is fast and suitable for bulk data. The challenge is key distribution, how do you securely share the key?
 
-**Asymmetric encryption** (RSA, ECDSA, Ed25519) uses a public-private key pair. The public key encrypts; the private key decrypts. It solves the key distribution problem but is much slower than symmetric encryption.
+**Asymmetric encryption** (RSA, ECDSA, Ed25519) uses a public-[private key](/glossary/) pair. The [public key](/glossary/) encrypts; the private key decrypts. It solves the key distribution problem but is much slower than symmetric encryption.
 
 **Hash functions** (SHA-256, SHA-3, BLAKE3) produce a fixed-size digest from arbitrary input. They are one-way, you cannot reverse a hash to obtain the original data. They are used for password storage, data integrity verification, and digital signatures.
 
@@ -13948,14 +13948,14 @@ Authentication verifies the identity of users, devices, and systems. It is the g
 ### Topic Notes
 
 - [Authentication Overview](/03-authentication/), authentication factors, protocols, and best practices
-- [Authentication](/03-authentication/authentication/), passwords, MFA, biometrics, and token-based auth
-- [OAuth Deep Dive](/03-authentication/oauth-deep-dive/), OAuth 2.0, OpenID Connect, and token flows
+- [Authentication](/03-authentication/authentication/), passwords, MFA, biometrics, and [token](/glossary/)-based auth
+- [OAuth Deep Dive](/03-authentication/oauth-deep-dive/), [OAuth](/glossary/) 2.0, OpenID Connect, and token flows
 
 ### Key Concepts
 
-**Multi-factor authentication (MFA)** requires two or more independent factors: something you know (password), something you have (phone or hardware key), and something you are (biometrics). MFA dramatically reduces the risk of account compromise.
+**[Multi-factor authentication (MFA)](/glossary/)** requires two or more independent factors: something you know (password), something you have (phone or hardware key), and something you are (biometrics). MFA dramatically reduces the risk of account compromise.
 
-**Password security** starts with hashing. Never store passwords in plaintext, hash them with a slow, salted algorithm like bcrypt, scrypt, or Argon2. Fast hashes (SHA-256) are unsuitable for passwords because they enable brute-force attacks.
+**Password security** starts with hashing. Never store passwords in [plaintext](/glossary/), hash them with a slow, salted algorithm like bcrypt, scrypt, or Argon2. Fast hashes (SHA-256) are unsuitable for passwords because they enable brute-force attacks.
 
 **OAuth 2.0** is the standard for delegated authorisation. It allows a user to grant a third-party application limited access to their resources without sharing their credentials. OpenID Connect adds an identity layer on top of OAuth.
 
@@ -13965,7 +13965,7 @@ Authentication verifies the identity of users, devices, and systems. It is the g
 
 ## Web Security
 
-Web security protects web applications from attacks that exploit vulnerabilities in code, configuration, or architecture. Web applications are the most commonly attacked surface in modern systems.
+Web security protects web applications from attacks that [exploit](/glossary/) vulnerabilities in code, configuration, or architecture. Web applications are the most commonly attacked surface in modern systems.
 
 ### Topic Notes
 
@@ -13976,9 +13976,9 @@ Web security protects web applications from attacks that exploit vulnerabilities
 
 ### Key Concepts
 
-**Injection attacks** occur when untrusted data is sent to an interpreter as part of a command. SQL injection, NoSQL injection, and command injection are common variants. The defence is input validation and parameterised queries.
+**Injection attacks** occur when untrusted data is sent to an interpreter as part of a command. [SQL injection](/glossary/), NoSQL injection, and command injection are common variants. The defence is input validation and parameterised queries.
 
-**Cross-Site Scripting (XSS)** occurs when an attacker injects malicious scripts into web pages viewed by other users. Stored XSS, reflected XSS, and DOM-based XSS are the three types. The defence is output encoding and Content Security Policy (CSP) headers.
+**[Cross-Site Scripting (XSS)](/glossary/)** occurs when an attacker injects malicious scripts into web pages viewed by other users. Stored XSS, reflected XSS, and DOM-based XSS are the three types. The defence is output encoding and Content [Security Policy](/glossary/) (CSP) headers.
 
 **Cross-Site Request Forgery (CSRF)** tricks a user's browser into making unwanted requests to a site where they are authenticated. The defence is anti-CSRF tokens and SameSite cookies.
 
@@ -14041,7 +14041,7 @@ The **shared responsibility model** divides security duties. The cloud provider 
 
 **Identity and Access Management (IAM)** is the primary security control in the cloud. Follow least privilege, grant only the permissions needed. Use roles instead of long-lived access keys. Enable MFA everywhere.
 
-**Cloud configuration errors** are the leading cause of cloud security incidents. Public S3 buckets, overly permissive security groups, and unencrypted storage are common mistakes. Use infrastructure-as-code scanning and continuous compliance monitoring.
+**Cloud configuration errors** are the leading cause of cloud security incidents. Public S3 buckets, overly permissive security groups, and unencrypted storage are common mistakes. Use infrastructure-as-code scanning and continuous [compliance](/glossary/) monitoring.
 
 ---
 
@@ -14066,7 +14066,7 @@ Operating system security protects the system from unauthorised access, malware,
 
 ## Malware Analysis
 
-Malware analysis examines malicious software to understand its behaviour, capabilities, and indicators of compromise. It is essential for incident response and threat intelligence.
+[Malware analysis](/glossary/) examines malicious software to understand its behaviour, capabilities, and indicators of compromise. It is essential for incident response and [threat intelligence](/glossary/).
 
 ### Topic Notes
 
@@ -14096,7 +14096,7 @@ Penetration testing simulates real-world attacks to identify vulnerabilities bef
 
 The **penetration testing methodology** follows a structured process:
 
-1. **Reconnaissance**, gather information about the target (OSINT, DNS enumeration, social engineering)
+1. **Reconnaissance**, gather information about the target (OSINT, DNS enumeration, [social engineering](/glossary/))
 2. **Scanning**, identify live hosts, open ports, and running services
 3. **Exploitation**, use identified vulnerabilities to gain access
 4. **Post-exploitation**, escalate privileges, move laterally, and establish persistence
@@ -14168,7 +14168,7 @@ Build a home lab with virtual machines. Use intentionally vulnerable systems lik
 
 ### What is the difference between penetration testing and vulnerability scanning?
 
-Vulnerability scanning automatically identifies potential weaknesses using tools. Penetration testing manually exploits those weaknesses to demonstrate real-world impact. Scanning is broad and fast; testing is deep and slow.
+[Vulnerability](/glossary/) scanning automatically identifies potential weaknesses using tools. Penetration testing manually exploits those weaknesses to demonstrate real-world impact. Scanning is broad and fast; testing is deep and slow.
 
 ### Is cybersecurity a good career?
 
@@ -14194,13 +14194,13 @@ URL: https://security.wyattau.com/
 
 ## What This Site Covers
 
-Information security from principles to practice: threat modelling, secure coding, system hardening, network security, monitoring, and incident response. Covers both offensive (penetration testing) and defensive (blue team) perspectives.
+Information security from principles to practice: threat modelling, secure coding, system hardening, network security, monitoring, and [incident response](/glossary/). Covers both offensive ([penetration testing](/glossary/)) and defensive ([blue team](/glossary/)) perspectives.
 
 ## Key Topics
 
-- **Secure Development**, OWASP Top 10, input validation, authentication
-- **System Hardening**, SSH, firewall rules, minimal services
-- **Monitoring**, Log analysis, intrusion detection, SIEM
+- **Secure Development**, OWASP Top 10, input validation, [authentication](/glossary/)
+- **System Hardening**, SSH, [firewall](/glossary/) rules, minimal services
+- **Monitoring**, [Log analysis](/glossary/), intrusion detection, SIEM
 - **Incident Response**, Containment, eradication, recovery procedures
 
 ## Essential Security Checklist
@@ -14209,10 +14209,10 @@ Information security from principles to practice: threat modelling, secure codin
 
 | Area | Action | Priority |
 | ------ | -------- | ---------- |
-| Authentication | Use bcrypt/scrypt/Argon2 for password hashing | Critical |
+| Authentication | Use bcrypt/scrypt/Argon2 for [password hashing](/glossary/) | Critical |
 | Secrets | Never commit API keys or passwords to source control | Critical |
 | Updates | Apply security patches within 24-48 hours of release | High |
-| Access | Apply principle of least privilege to all accounts | High |
+| Access | Apply principle of [least privilege](/glossary/) to all accounts | High |
 | Network | Segment services and enable firewalls by default | High |
 | Logging | Centralise logs and monitor for anomalies | Medium |
 | Backups | Test restore procedures quarterly | Medium |
@@ -14225,7 +14225,7 @@ Information security from principles to practice: threat modelling, secure codin
 
 **Why it matters:** Every system connected to a network is a potential target. Security breaches can result in data loss, financial damage, and reputational harm.
 
-**The key insight:** Defense in depth, multiple layers of security controls, is more reliable than any single security measure. No single point of failure should compromise the entire system.
+**The key insight:** [Defense in depth](/glossary/), multiple layers of security controls, is more reliable than any single security measure. No single point of failure should compromise the entire system.
 
 ## Common Mistakes
 
@@ -14282,11 +14282,11 @@ Concern alongside reliability, performance, and correctness.
 
 The modern threat landscape is defined by scale and sophistication. Nation-state actors operate with
 Resources that rival the budgets of the organizations they target. Organized crime groups monetize
-Access through ransomware, data exfiltration, and credential resale. Insider threats, whether
+Access through [ransomware](/glossary/), data exfiltration, and credential resale. Insider threats, whether
 Malicious or negligent, account for a significant fraction of breaches. Supply chain attacks
 Compromise trusted software to reach thousands of downstream victims simultaneously.
 
-The cost of failure is material. The average data breach costs organizations millions of USD, and
+The cost of failure is material. The average [data breach](/glossary/) costs organizations millions of USD, and
 Regulatory penalties under GDPR, HIPAA, and PCI-DSS can dwarf the direct technical cost of an
 Incident.
 
@@ -14317,12 +14317,12 @@ Every security property ultimately reduces to one or more of:
 </div>
 
 Most real-world incidents violate multiple triad elements simultaneously. A ransomware attack
-Compromises confidentiality (data exfiltration before encryption), integrity (file encryption), and
+Compromises confidentiality (data exfiltration before [encryption](/glossary/)), integrity (file encryption), and
 Availability (system lockout) in a single operation.
 
 ## Defense in Depth
 
-No single security control is sufficient. Defense in depth layers multiple independent controls so
+No single security control is sufficient. [Defense in depth](/glossary/) layers multiple independent controls so
 that the failure of any one mechanism does not result in total compromise. A web application
 Protected by WAF, input validation, parameterized queries, and least-privilege database credentials
 is resilient in ways that an application relying on any single one of those controls is not.
@@ -14343,17 +14343,17 @@ this work?" but "what happens when this is used in ways I did not intend?"
 
 This section covers the core security competencies expected of a systems engineer:
 
-1. **Security Fundamentals**. CIA triad, threat modeling, risk assessment, least privilege
+1. **Security Fundamentals**. [CIA triad](/glossary/), threat modeling, [risk assessment](/glossary/), [least privilege](/glossary/)
    ([security-fundamentals](/01-security-fundamentals/security-fundamentals/))
-2. **Cryptography**. Symmetric/asymmetric encryption, hashing, PKI, TLS
+2. **Cryptography**. Symmetric/[asymmetric encryption](/glossary/), hashing, PKI, TLS
    ([cryptography](/02-cryptography/cryptography/))
-3. **Authentication and Authorization**. Passwords, MFA, OAuth 2.0, JWT, RBAC/ABAC
+3. **[Authentication](/glossary/) and [Authorization](/glossary/)**. Passwords, MFA, [OAuth](/glossary/) 2.0, JWT, RBAC/ABAC
    ([authentication](/03-authentication/authentication/))
 4. **Web Security**. XSS, CSRF, injection, CORS, CSP, OWASP Top 10
    ([web-security](/04-web-security/web-security/))
-5. **Network Security**. Firewalls, VPNs, zero trust, DNS security, SIEM
+5. **Network Security**. Firewalls, VPNs, [zero trust](/glossary/), DNS security, SIEM
    ([network-security](/05-network-security/network-security/))
-6. **Incident Response**. NIST IR lifecycle, forensics, containment, post-mortem
+6. **[Incident Response](/glossary/)**. NIST IR lifecycle, forensics, containment, post-mortem
    ([incident-response](/06-incident-response/incident-response/))
 
 :::tip
@@ -14366,7 +14366,7 @@ and why they fail when they do.
 
 ## Intuition
 
-Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. The CIA triad (Confidentiality, Integrity, Availability) forms the foundation: keep secrets secret, keep data accurate, and keep systems running. Security is not a product but a process that requires constant vigilance, regular updates, and a defense-in-depth approach where multiple controls protect against different attack vectors.
+[Cybersecurity](/glossary/) is the practice of protecting systems, networks, and data from digital attacks. The CIA triad (Confidentiality, Integrity, Availability) forms the foundation: keep secrets secret, keep data accurate, and keep systems running. Security is not a product but a process that requires constant vigilance, regular updates, and a defense-in-depth approach where multiple controls protect against different attack vectors.
 
 ## Common Pitfalls
 
@@ -14436,7 +14436,7 @@ This page includes:
 
 - [Security Fundamentals](/01-security-fundamentals/security-fundamentals/) provides the core concepts and principles that this introduction to cybersecurity builds upon.
 - [Cryptography](/02-cryptography/cryptography/) covers the mathematical foundations of the security mechanisms introduced here.
-- [Pentesting and Attacks](/pentesting-and-attacks/) extends this introduction into offensive security techniques and vulnerability assessment.
+- [Pentesting and Attacks](/pentesting-and-attacks/) extends this introduction into offensive security techniques and [vulnerability assessment](/glossary/).
 
 ## Related in this track
 
@@ -14452,13 +14452,13 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 ## Security Fundamentals Practice
 
-15 practice questions covering the CIA triad, encryption, authentication, network security, OWASP Top 10, and incident response.
+15 practice questions covering the [CIA triad](/glossary/), [encryption](/glossary/), [authentication](/glossary/), network security, OWASP Top 10, and [incident response](/glossary/).
 
 ---
 
 ### CIA Triad
 
-**Question 1.** Which of the following best describes the principle of least privilege?
+**Question 1.** Which of the following best describes the principle of [least privilege](/glossary/)?
 
 (A) Users should have the maximum permissions needed to perform any conceivable task
 (B) Users should be granted only the minimum permissions necessary to perform their job functions
@@ -14475,7 +14475,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 (A) Confidentiality, Integrity, Availability
 (B) Confidentiality, Identity, Authentication
-(C) Control, Integrity, Authorization
+(C) Control, Integrity, [Authorization](/glossary/)
 (D) Cryptography, Identification, Access
 
 **Correct Answer:** (A)
@@ -14486,20 +14486,20 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 ### Encryption
 
-**Question 3.** What is the fundamental difference between symmetric and asymmetric encryption?
+**Question 3.** What is the fundamental difference between symmetric and [asymmetric encryption](/glossary/)?
 
-(A) Symmetric encryption is faster; asymmetric encryption is slower and uses a single shared key
-(B) Symmetric encryption uses one shared key; asymmetric encryption uses a public-private key pair
+(A) [Symmetric encryption](/glossary/) is faster; asymmetric encryption is slower and uses a single shared key
+(B) Symmetric encryption uses one shared key; asymmetric encryption uses a public-[private key](/glossary/) pair
 (C) Symmetric encryption is used only for hashing; asymmetric encryption is used for encryption
 (D) There is no functional difference between them
 
 **Correct Answer:** (B)
 
-**Explanation:** Symmetric encryption uses a single shared secret key for both encryption and decryption (e.g., AES, ChaCha20). It is fast but requires secure key distribution. Asymmetric encryption uses a mathematically related key pair: a public key for encryption and a private key for decryption (e.g., RSA, ECC). It solves the key distribution problem but is computationally slower.
+**Explanation:** Symmetric encryption uses a single shared secret key for both encryption and decryption (e.g., AES, ChaCha20). It is fast but requires secure key distribution. Asymmetric encryption uses a mathematically related key pair: a [public key](/glossary/) for encryption and a private key for decryption (e.g., RSA, ECC). It solves the key distribution problem but is computationally slower.
 
 ---
 
-**Question 4.** A hash function used for password storage should have which property?
+**Question 4.** A [hash](/glossary/) function used for password storage should have which property?
 
 (A) Fast computation to minimize login delay
 (B) A salt should be applied to prevent rainbow table attacks
@@ -14508,13 +14508,13 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** Password hashes should use a salt (a random value per password) to ensure that identical passwords produce different hashes, defeating rainbow table and precomputation attacks. Modern password hashing functions (bcrypt, scrypt, Argon2) are intentionally slow to resist brute-force attacks. Passwords should never be stored reversibly. The salt should be stored alongside the hash.
+**Explanation:** Password hashes should use a salt (a random value per password) to ensure that identical passwords produce different hashes, defeating rainbow table and precomputation attacks. Modern [password hashing](/glossary/) functions (bcrypt, scrypt, Argon2) are intentionally slow to resist brute-force attacks. Passwords should never be stored reversibly. The salt should be stored alongside the hash.
 
 ---
 
 ### Authentication
 
-**Question 5.** Multi-factor authentication (MFA) requires:
+**Question 5.** [Multi-factor authentication (MFA)](/glossary/) requires:
 
 (A) Two or more passwords for the same account
 (B) Two or more independent factors from different categories (something you know, have, are)
@@ -14523,7 +14523,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** MFA requires credentials from at least two independent categories: something you know (password, PIN), something you have (security token, phone), and something you are (biometrics). Using two passwords from the same category (know) is not true MFA. MFA significantly reduces the risk of account compromise because an attacker must defeat multiple independent factors.
+**Explanation:** MFA requires credentials from at least two independent categories: something you know (password, PIN), something you have (security [token](/glossary/), phone), and something you are (biometrics). Using two passwords from the same category (know) is not true MFA. MFA significantly reduces the risk of account compromise because an attacker must defeat multiple independent factors.
 
 ---
 
@@ -14532,7 +14532,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 (A) Salted bcrypt with a high iteration count
 (B) NTLM (NT LAN Manager)
 (C) Kerberos with AES-256
-(D) OAuth 2.0 with PKCE
+(D) [OAuth](/glossary/) 2.0 with PKCE
 
 **Correct Answer:** (B)
 
@@ -14570,7 +14570,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 ### OWASP Top 10
 
-**Question 9.** SQL injection is classified under which OWASP category?
+**Question 9.** [SQL injection](/glossary/) is classified under which OWASP category?
 
 (A) Broken Access Control
 (B) Injection
@@ -14592,7 +14592,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** Broken Access Control encompasses vulnerabilities where users can perform actions beyond their authorized scope. This includes privilege escalation, IDOR (Insecure Direct Object References), forced browsing, and missing function-level access control. It is consistently one of the most prevalent vulnerability classes in web applications. Defenses include deny-by-default policies, server-side enforcement, and automated access control testing.
+**Explanation:** Broken Access Control encompasses vulnerabilities where users can perform actions beyond their authorized scope. This includes privilege escalation, IDOR (Insecure Direct Object References), forced browsing, and missing function-level access control. It is consistently one of the most prevalent [vulnerability](/glossary/) classes in web applications. Defenses include deny-by-default policies, server-side enforcement, and automated access control testing.
 
 ---
 
@@ -14659,7 +14659,7 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 **Correct Answer:** (B)
 
-**Explanation:** RTO is the maximum duration an organization can tolerate a system being offline after an incident before unacceptable business consequences occur. RPO (Recovery Point Objective) defines the maximum acceptable data loss measured in time (e.g., you can afford to lose at most 4 hours of data). RTO and RPO drive backup strategies and disaster recovery planning.
+**Explanation:** RTO is the maximum duration an organization can tolerate a system being offline after an incident before unacceptable business consequences occur. RPO (Recovery Point Objective) defines the maximum acceptable data loss measured in time (e.g., you can afford to lose at most 4 hours of data). RTO and RPO drive [backup](/glossary/) strategies and disaster recovery planning.
 
 ## Intuition
 
@@ -14667,13 +14667,13 @@ URL: https://security.wyattau.com/practice-security-fundamentals/
 
 **Why it matters:** Without understanding fundamentals, you cannot evaluate security products, design secure architectures, or respond to incidents effectively.
 
-**The key insight:** Security is a human problem as much as a technical one, social engineering exploits human psychology, not just software bugs.
+**The key insight:** Security is a human problem as much as a technical one, [social engineering](/glossary/) exploits human psychology, not just software bugs.
 
 ## Common Mistakes
 
 **Confusing authentication with authorisation:** Authentication verifies identity. Authorisation determines permissions. A user can be authenticated but unauthorised for specific actions. Implement both.
 
-**Using symmetric encryption for key exchange:** Symmetric encryption requires both parties to share the same key. Exchanging this key securely is the problem. Use asymmetric encryption for key exchange, then switch to symmetric for bulk data.
+**Using symmetric encryption for [key exchange](/glossary/):** Symmetric encryption requires both parties to share the same key. Exchanging this key securely is the problem. Use asymmetric encryption for key exchange, then switch to symmetric for bulk data.
 
 **Trusting client-side validation:** Client-side validation improves user experience but provides no security. Attackers can bypass it by modifying HTTP requests. Always validate on the server. Client-side checks are a convenience, not a security control.
 
@@ -14701,7 +14701,7 @@ URL: https://security.wyattau.com/practice-test-mega/
 
 ## Cybersecurity Practice Test, 30 Problems
 
-This practice test covers 30 problems across three major domains of cybersecurity: Network Security, Cryptography, and Compliance and Risk. Each problem tests conceptual understanding, threat analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
+This practice test covers 30 problems across three major domains of [cybersecurity](/glossary/): Network Security, Cryptography, and [Compliance](/glossary/) and Risk. Each problem tests conceptual understanding, threat analysis, and real-world scenario reasoning. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -14724,19 +14724,19 @@ This practice test covers 30 problems across three major domains of cybersecurit
 
 ### P1, CIA Triad
 
-A company's website is defaced by an attacker who modifies the homepage content. Which pillar of the CIA triad is primarily violated?
+A company's website is defaced by an attacker who modifies the homepage content. Which pillar of the [CIA triad](/glossary/) is primarily violated?
 
 | # | Option |
 | --- | --- |
 | A | Confidentiality |
 | B | Integrity |
 | C | Availability |
-| D | Authentication |
+| D | [Authentication](/glossary/) |
 | E | Non-repudiation |
 
 **Correct: B** (index 1)
 
-Integrity ensures data is accurate and unauthorised modification is prevented. Defacing a website modifies data without authorization, a direct integrity violation. Confidentiality is about unauthorised access; availability is about system uptime.
+Integrity ensures data is accurate and unauthorised modification is prevented. Defacing a website modifies data without [authorization](/glossary/), a direct integrity violation. Confidentiality is about unauthorised access; availability is about system uptime.
 
 `easy`1 mark
 
@@ -14750,7 +14750,7 @@ A database administrator needs to run queries but should not be able to modify d
 | --- | --- |
 | A | Defence in depth |
 | B | Separation of duties |
-| C | Least privilege |
+| C | [Least privilege](/glossary/) |
 | D | Need to know |
 | E | Risk transference |
 
@@ -14764,7 +14764,7 @@ Least privilege dictates that users should have only the minimum permissions nec
 
 ### P3, Firewall Rules
 
-A firewall rule blocks all inbound traffic on port 23 (Telnet). Which security objective does this primarily achieve?
+A [firewall](/glossary/) rule blocks all inbound traffic on port 23 (Telnet). Which security objective does this primarily achieve?
 
 | # | Option |
 | --- | --- |
@@ -14776,7 +14776,7 @@ A firewall rule blocks all inbound traffic on port 23 (Telnet). Which security o
 
 **Correct: B** (index 1)
 
-Telnet transmits data (including credentials) in plaintext. Blocking port 23 eliminates an insecure protocol from the network, reducing the attack surface. SSH (port 22) should be used instead for encrypted remote access. This is a hardening measure.
+Telnet transmits data (including credentials) in [plaintext](/glossary/). Blocking port 23 eliminates an insecure protocol from the network, reducing the attack surface. SSH (port 22) should be used instead for encrypted remote access. This is a hardening measure.
 
 `easy`1 mark
 
@@ -14790,7 +14790,7 @@ An IDS alerts on repeated failed login attempts from a single IP address targeti
 | --- | --- |
 | A | Denial of service |
 | B | Brute force / credential stuffing |
-| C | SQL injection |
+| C | [SQL injection](/glossary/) |
 | D | Cross-site scripting |
 | E | Man-in-the-middle |
 
@@ -14809,7 +14809,7 @@ Why should payment processing systems be on a separate network segment?
 | # | Option |
 | --- | --- |
 | A | To increase network speed |
-| B | To limit lateral movement in case of a breach and meet PCI DSS requirements |
+| B | To limit lateral movement in case of a breach and meet [PCI DSS](/glossary/) requirements |
 | C | To reduce DNS lookup time |
 | D | To simplify firewall rules |
 | E | To enable faster backups |
@@ -14829,7 +14829,7 @@ A company deploys a VPN for remote workers. Which threat does the VPN NOT protec
 | # | Option |
 | --- | --- |
 | A | Eavesdropping on public Wi-Fi |
-| B | Compromised endpoints with malware |
+| B | Compromised endpoints with [malware](/glossary/) |
 | C | Man-in-the-middle attacks on the VPN tunnel |
 | D | IP address spoofing on the local network |
 | E | Unencrypted traffic between VPN server and destination |
@@ -14856,7 +14856,7 @@ What is a key improvement of WPA3 over WPA2?
 
 **Correct: B** (index 1)
 
-WPA3 uses SAE (Dragonfly key exchange) instead of PSK, making it resistant to offline dictionary attacks. An attacker capturing the four-way handshake cannot brute-force the password offline. WPA3 also provides forward secrecy and stronger encryption (GCMP-256).
+WPA3 uses SAE (Dragonfly [key exchange](/glossary/)) instead of PSK, making it resistant to offline dictionary attacks. An attacker capturing the four-way handshake cannot brute-force the password offline. WPA3 also provides forward secrecy and stronger [encryption](/glossary/) (GCMP-256).
 
 `medium`1 mark
 
@@ -14884,7 +14884,7 @@ Volumetric DDoS floods the network bandwidth. Rate limiting at the edge (or upst
 
 ### P9, Zero Trust Architecture
 
-What is the core principle of Zero Trust?
+What is the core principle of [Zero Trust](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -14896,7 +14896,7 @@ What is the core principle of Zero Trust?
 
 **Correct: B** (index 1)
 
-Zero Trust assumes no implicit trust based on network location. Every access request is authenticated, authorised, and encrypted, whether it originates inside or outside the network. This eliminates the "trusted internal network" assumption that attackers routinely exploit.
+Zero Trust assumes no implicit trust based on network location. Every access request is authenticated, authorised, and encrypted, whether it originates inside or outside the network. This eliminates the "trusted internal network" assumption that attackers routinely [exploit](/glossary/).
 
 `medium`1 mark
 
@@ -14926,7 +14926,7 @@ A SIEM collects logs from across the infrastructure (firewalls, IDS, servers, en
 
 ### P11, Symmetric Encryption Keys
 
-How many keys does symmetric encryption use?
+How many keys does [symmetric encryption](/glossary/) use?
 
 | # | Option |
 | --- | --- |
@@ -14946,7 +14946,7 @@ Symmetric encryption uses a single shared key for both encryption and decryption
 
 ### P12, Asymmetric Encryption Use Case
 
-Which use case is asymmetric encryption best suited for?
+Which use case is [asymmetric encryption](/glossary/) best suited for?
 
 | # | Option |
 | --- | --- |
@@ -14966,7 +14966,7 @@ Asymmetric encryption (RSA, ECC) is slow for bulk data but solves key distributi
 
 ### P13, Hash Function Properties
 
-Which property makes a hash function suitable for password storage?
+Which property makes a [hash](/glossary/) function suitable for password storage?
 
 | # | Option |
 | --- | --- |
@@ -14978,7 +14978,7 @@ Which property makes a hash function suitable for password storage?
 
 **Correct: B** (index 1)
 
-Pre-image resistance means you cannot compute the original input from the hash output. For password storage, this means an attacker with the hash database cannot recover the original passwords. Fast computation is actually bad for password hashing, slow algorithms (bcrypt, Argon2) resist brute-force attacks.
+Pre-image resistance means you cannot compute the original input from the hash output. For password storage, this means an attacker with the hash database cannot recover the original passwords. Fast computation is actually bad for [password hashing](/glossary/), slow algorithms (bcrypt, Argon2) resist brute-force attacks.
 
 `medium`1 mark
 
@@ -14986,7 +14986,7 @@ Pre-image resistance means you cannot compute the original input from the hash o
 
 ### P14, Digital Signatures
 
-What does a digital signature provide?
+What does a [digital signature](/glossary/) provide?
 
 | # | Option |
 | --- | --- |
@@ -14998,7 +14998,7 @@ What does a digital signature provide?
 
 **Correct: B** (index 1)
 
-Digital signatures prove: (1) Authentication, the signer's identity is verified via their private key, (2) Integrity, the signed hash proves the message was not modified, (3) Non-repudiation, the signer cannot deny signing. They do not provide confidentiality.
+Digital signatures prove: (1) Authentication, the signer's identity is verified via their [private key](/glossary/), (2) Integrity, the signed hash proves the message was not modified, (3) Non-repudiation, the signer cannot deny signing. They do not provide confidentiality.
 
 `medium`1 mark
 
@@ -15026,7 +15026,7 @@ Diffie-Hellman allows two parties to compute a shared secret over an insecure ch
 
 ### P16, Certificate Authority Role
 
-What is the role of a Certificate Authority (CA)?
+What is the role of a [Certificate Authority (CA)](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -15038,7 +15038,7 @@ What is the role of a Certificate Authority (CA)?
 
 **Correct: B** (index 1)
 
-A CA issues digital certificates binding a public key to an identity. The CA signs certificates with its private key. Clients verify the signature using the CA's public key (in the trust store). CAs also maintain Certificate Revocation Lists (CRLs) and support OCSP for revocation checking.
+A CA issues digital certificates binding a [public key](/glossary/) to an identity. The CA signs certificates with its private key. Clients verify the signature using the CA's public key (in the trust store). CAs also maintain Certificate Revocation Lists (CRLs) and support OCSP for revocation checking.
 
 `easy`1 mark
 
@@ -15134,7 +15134,7 @@ Under GDPR, which right allows a user to request deletion of their personal data
 | --- | --- |
 | A | Right to access |
 | B | Right to rectification |
-| C | Right to erasure (right to be forgotten) |
+| C | Right to erasure ([right to be forgotten](/glossary/)) |
 | D | Right to data portability |
 | E | Right to object |
 
@@ -15154,7 +15154,7 @@ Which requirement is a key part of PCI DSS for organisations handling card payme
 | --- | --- |
 | A | Encrypt all email communications |
 | B | Encrypt transmission of cardholder data across open, public networks |
-| C | Use biometric authentication for all employees |
+| C | Use [biometric authentication](/glossary/) for all employees |
 | D | Store passwords in plaintext for customer support |
 | E | Allow unlimited login attempts |
 
@@ -15188,7 +15188,7 @@ SOC 2 Trust Services Criteria are: Security, Availability, Processing Integrity,
 
 ### P24, Incident Response Phases
 
-What is the correct order of the incident response lifecycle?
+What is the correct order of the [incident response](/glossary/) lifecycle?
 
 | # | Option |
 | --- | --- |
@@ -15208,11 +15208,11 @@ The NIST incident response lifecycle: (1) Preparation, plan and train, (2) Detec
 
 ### P25, Risk Assessment Matrix
 
-In a risk assessment, risk is calculated as:
+In a [risk assessment](/glossary/), risk is calculated as:
 
 | # | Option |
 | --- | --- |
-| A | Risk = Vulnerability + Threat |
+| A | Risk = [Vulnerability](/glossary/) + Threat |
 | B | Risk = Threat x Vulnerability x Impact |
 | C | Risk = Impact - Likelihood |
 | D | Risk = Asset x Threat |
@@ -15228,7 +15228,7 @@ Risk is the product of threat likelihood, vulnerability, and impact. A high-impa
 
 ### P26, Penetration Testing vs Vulnerability Scanning
 
-What is the key difference between penetration testing and vulnerability scanning?
+What is the key difference between [penetration testing](/glossary/) and vulnerability scanning?
 
 | # | Option |
 | --- | --- |
@@ -15252,8 +15252,8 @@ A company encrypts its database (at rest) and its HTTPS traffic (in transit). A 
 
 | # | Option |
 | --- | --- |
-| A | Encryption in transit |
-| B | Encryption at rest |
+| A | [Encryption in transit](/glossary/) |
+| B | [Encryption at rest](/glossary/) |
 | C | Both protected the data |
 | D | Neither, encryption does not help with stolen devices |
 | E | Only TLS protected the data |
@@ -15274,7 +15274,7 @@ In a cloud environment, which responsibility is ALWAYS the customer's under the 
 | --- | --- |
 | A | Physical data centre security |
 | B | Hypervisor patching |
-| C | Data classification and access control |
+| C | [Data classification](/glossary/) and access control |
 | D | Network infrastructure maintenance |
 | E | Hardware replacement |
 
@@ -15407,7 +15407,7 @@ URL: https://security.wyattau.com/pentesting-and-attacks/
 
 ## 1. Penetration Testing Overview
 
-**Definition.** Penetration testing is an authorized, simulated attack against a system, network, or
+**Definition.** [Penetration testing](/glossary/) is an authorized, simulated attack against a system, network, or
 Application to identify exploitable vulnerabilities before adversaries do. The goal is not just
 Finding bugs -- it is demonstrating impact and providing actionable remediation guidance.
 
@@ -15438,18 +15438,18 @@ Account) and partial documentation, striking a balance between realism and thoro
 | OWASP           | Open Web Application Security Project             | Web applications       | Risk-based, community-driven, widely adopted  |
 | PTES            | Penetration Testing Execution Standard            | Full-scope engagements | Detailed phases, technical depth              |
 | OSSTMM          | Open Source Security Testing Methodology          | Comprehensive security | Metrics-driven, measures operational security |
-| NIST SP 800-115 | Technical Guide to Information Security Testing   | Federal/compliance     | Process-oriented, aligned with FISMA          |
+| NIST SP 800-115 | Technical Guide to Information Security Testing   | Federal/[compliance](/glossary/)     | Process-oriented, aligned with FISMA          |
 | ISSAF           | Information Systems Security Assessment Framework | Broad IT security      | Detailed checklist approach                   |
 
 </div>
 
 **OWASP Testing Guide** is the de facto standard for web application testing. It organizes tests
-Into information gathering, configuration management, identity management, authentication,
-Authorization, session management, input validation, error handling, cryptography, and business
+Into information gathering, configuration management, identity management, [authentication](/glossary/),
+[Authorization](/glossary/), session management, input validation, error handling, cryptography, and business
 Logic.
 
 **PTES** defines seven phases: pre-engagement, intelligence gathering, threat modeling,
-Vulnerability analysis, exploitation, post-exploitation, and reporting. Each phase has specific
+[Vulnerability](/glossary/) analysis, exploitation, post-exploitation, and reporting. Each phase has specific
 Technical requirements that must be met before progressing.
 
 **OSSTMM** focuses on measuring the operational security of systems through a scientifically
@@ -15467,7 +15467,7 @@ Post-Exploitation <-- Exploitation <------------+
 ```
 
 **Scoping** defines what is in scope (IP ranges, applications, functionality, testing windows), what
-Is out of scope (production databases, third-party systems, social engineering), rules of engagement
+Is out of scope (production databases, third-party systems, [social engineering](/glossary/)), rules of engagement
 (can the tester cause denial of service, can they attempt privilege escalation), and communication
 Procedures (how to report critical findings immediately).
 
@@ -15479,7 +15479,7 @@ Details.
 **Vulnerability Analysis** correlates enumeration data with known vulnerabilities and identifies
 Potential attack vectors.
 
-**Exploitation** attempts to exploit identified vulnerabilities to demonstrate real-world impact.
+**Exploitation** attempts to [exploit](/glossary/) identified vulnerabilities to demonstrate real-world impact.
 
 **Post-Exploitation** explores what an attacker could do after gaining initial access --
 Persistence, lateral movement, data access.
@@ -15714,7 +15714,7 @@ nmap -sV -oN scan_normal.txt -oX scan_xml.xml -oA scan_all 10.0.0.1
 | FIN Scan     | `-sF` | Sends FIN packet only                             | High    |
 | NULL Scan    | `-sN` | Sends no flags                                    | High    |
 | XMAS Scan    | `-sX` | Sends FIN, URG, PSH flags                         | High    |
-| ACK Scan     | `-sA` | Sends ACK only (firewall testing)                 | Medium  |
+| ACK Scan     | `-sA` | Sends ACK only ([firewall](/glossary/) testing)                 | Medium  |
 | Ping Sweep   | `-sn` | Host discovery without port scanning              | High    |
 
 </div>
@@ -15787,7 +15787,7 @@ snmpwalk -v2c -c public 10.0.0.1 1.3.6.1.4.1.77.1.2.25
 
 :::note
 From "public" to something else, anyone who can capture network traffic can read it. Use SNMPv3 with
-Authentication and encryption if SNMP is required.
+Authentication and [encryption](/glossary/) if SNMP is required.
 
 ## 3. Vulnerability Assessment
 
@@ -15905,7 +15905,7 @@ False positive reduction strategies:
 
 #### SQL Injection
 
-SQL injection occurs when user input is incorporated into SQL queries without proper sanitization or
+[SQL injection](/glossary/) occurs when user input is incorporated into SQL queries without proper sanitization or
 Parameterization.
 
 ```text
@@ -15951,7 +15951,7 @@ sqlmap -r request.txt  # Read parameters from a captured request file
 
 | Type      | Context        | Storage    | Impact                         |
 | --------- | -------------- | ---------- | ------------------------------ |
-| Reflected | URL parameters | None       | Session hijacking, phishing    |
+| Reflected | URL parameters | None       | Session hijacking, [phishing](/glossary/)    |
 | Stored    | Database, file | Persistent | Mass compromise, defacement    |
 | DOM-based | Client-side JS | None       | Client-side logic manipulation |
 
@@ -15986,7 +15986,7 @@ are already authenticated.
 
 **Defenses:**
 
-- Synchronizer Token Pattern (CSRF tokens)
+- Synchronizer [Token](/glossary/) Pattern (CSRF tokens)
 - SameSite cookie attribute (`Strict` or `Lax`)
 - Referer/Origin header validation
 - Custom request headers (XHR/Fetch cannot set without CORS)
@@ -16115,7 +16115,7 @@ dnsspoof -i eth0 -f hosts.txt
 | Credential Stuffing | Use leaked username/password pairs               | Sentry MBA, Snipr             |
 | Password Spraying   | Try a few common passwords against many accounts | CrackMapExec, SprayingToolkit |
 | Dictionary Attack   | Try words from a wordlist                        | John the Ripper, Hashcat      |
-| Rainbow Tables      | Precomputed hash lookups                         | RainbowCrack, Ophcrack        |
+| Rainbow Tables      | Precomputed [hash](/glossary/) lookups                         | RainbowCrack, Ophcrack        |
 
 </div>
 
@@ -16582,7 +16582,7 @@ Cultures suppress reporting, which means real attacks go undetected longer.
 
 ## 7. Supply Chain Security
 
-**Definition.** A software supply chain attack targets the dependencies, build systems, or
+**Definition.** A software [supply chain attack](/glossary/) targets the dependencies, build systems, or
 Distribution channels of software rather than the software itself. The attacker compromises a
 Trusted component, and that compromise propagates to every downstream consumer.
 
@@ -16781,9 +16781,9 @@ grype myapp:latest
 | SolarWinds      | 2020 | Build system compromise, malicious update         | 18,000+ organizations, US government agencies  |
 | Codecov         | 2021 | CI/CD script tampering                            | Hundreds of customers' CI/CD secrets exposed   |
 | event-stream    | 2018 | Malicious maintainer addition                     | Bitcoin wallet stealing from Copay users       |
-| ua-parser-js    | 2021 | Maintainer account compromise                     | npm package with malware, 7M+ weekly downloads |
+| ua-parser-js    | 2021 | Maintainer account compromise                     | npm package with [malware](/glossary/), 7M+ weekly downloads |
 | colors.js/faker | 2022 | Protest/malicious update                          | Non-malicious but broke builds (protestware)   |
-| xz-utils        | 2024 | Long-term social engineering, backdoor in liblzma | Nearly compromised SSH on Linux systems        |
+| xz-utils        | 2024 | Long-term social engineering, [backdoor](/glossary/) in liblzma | Nearly compromised SSH on Linux systems        |
 
 </div>
 
@@ -17236,7 +17236,7 @@ Factors that affect timeline:
 
 ### Bug Bounty Programs
 
-Bug bounty programs provide a legal, structured framework for security researchers to report
+[Bug bounty](/glossary/) programs provide a legal, structured framework for security researchers to report
 Vulnerabilities in exchange for monetary rewards.
 
 <div class="table-wrap">

@@ -5,7 +5,7 @@ description: "This section covers close reading concepts, definitions, and appli
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers literary analysis, language techniques, and critical writing skills. If Close Reading feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers literary [analysis](/glossary/), language techniques, and critical writing skills. If Close Reading feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Close Reading
 
@@ -18,7 +18,7 @@ This section covers literary analysis, language techniques, and critical writing
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

@@ -25,7 +25,7 @@ specific course, please refer to the IB Computer Science notes on this site for 
 ### Core Language
 
 - **Syntax and semantics**, primitive types, operators, control flow, arrays
-- **Object-oriented programming**, classes, objects, inheritance, polymorphism, interfaces,
+- **[Object-oriented programming](/glossary/)**, classes, objects, inheritance, polymorphism, interfaces,
   abstract classes
 - **Exception handling**, checked vs. unchecked exceptions, `try`/`catch`/`finally`custom
   exceptions
@@ -111,7 +111,7 @@ This page includes:
 
 ## Intuition
 
-Java is the language of "write once, run anywhere." It compiles to bytecode that runs on the JVM, providing platform independence. Everything is an object (except primitives), and inheritance is the primary code reuse mechanism. The JVM handles memory management through garbage collection, so you do not free memory manually. Java's strength is its mature ecosystem: millions of libraries, frameworks (Spring, Hibernate), and tools. The language evolves steadily, adding records, sealed classes, and pattern matching while maintaining backward compatibility.
+Java is the language of "write once, run anywhere." It compiles to [bytecode](/glossary/) that runs on the JVM, providing platform independence. Everything is an object (except primitives), and inheritance is the primary code reuse mechanism. The JVM handles memory management through [garbage collection](/glossary/), so you do not free memory manually. Java's strength is its mature ecosystem: millions of libraries, frameworks (Spring, Hibernate), and tools. The language evolves steadily, adding records, sealed classes, and [pattern matching](/glossary/) while maintaining backward compatibility.
 
 ## Cross-References
 

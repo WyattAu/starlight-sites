@@ -98,8 +98,8 @@ ABI constraints.
 3. **Constraints (`version>=`):** These enforce a minimum version. If the baseline provides an older
    version, vcpkg upgrades.
 4. **Host Dependencies:** The `"host": true` flag indicates a tool required for the build process
-   itself (e.g., `protobuf` compiler) rather than a library to link against. This allows
-   cross-compilation where the build host (x64) runs tools to generate code for the target (ARM64).
+   itself (e.g., `protobuf` [compiler](/glossary/)) rather than a library to link against. This allows
+   cross-[compilation](/glossary/) where the build host (x64) runs tools to generate code for the target (ARM64).
 5. **Overrides:** These force a specific version, bypassing the baseline logic. This is commonly
    used to pin exact versions or temporarily revert a broken update.
 6. **Features:** Named groups of dependencies that can be optionally installed. Enable with
@@ -159,7 +159,7 @@ A vcpkg Registry is a Git repository containing:
 
 ### Resolution Logic
 
-1. Vcpkg parses the `packages` array of every defined registry.
+1. Vcpkg parses the `packages` [array](/glossary/) of every defined registry.
 2. If a dependency matches a package listed in a custom registry (e.g., `internal-logger`), vcpkg
    resolves it against that specific Git repository.
 3. All other packages fall back to the `default-registry`.
@@ -195,7 +195,7 @@ cmake -S . -B build \
 
 **CMake Presets (Recommended):**
 
-In `CMakePresets.json`Set the cache variable and the environment variable to toggle Manifest Mode.
+In `CMakePresets.json`Set the cache [variable](/glossary/) and the environment variable to toggle Manifest Mode.
 
 ```json
 {
@@ -285,7 +285,7 @@ vcpkg install  # reads vcpkg.json, installs to vcpkg_installed/
 
 ## 6. Triplets and Platform Targeting
 
-A **triplet** is a string that defines the target platform, architecture, and linkage model. Vcpkg
+A **triplet** is a [string](/glossary/) that defines the target platform, architecture, and linkage model. Vcpkg
 Uses triplets to control how every dependency is built.
 
 ### Common Triplets
@@ -607,7 +607,7 @@ In `vcpkg-configuration.json`:
 }
 ```
 
-When vcpkg encounters `internal-logger` in the dependency list, it fetches the port definition from
+When vcpkg encounters `internal-logger` in the dependency [list](/glossary/), it fetches the port definition from
 the private registry instead of the public Microsoft registry.
 
 ## 12. CI Integration with vcpkg

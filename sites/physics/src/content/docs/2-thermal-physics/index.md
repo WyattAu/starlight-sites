@@ -83,7 +83,7 @@ graph TD
 The numbering above is a catalogue, not a teaching order -- the ensemble
 foundations sit in its second half. Read in this order:
 
-1. [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, entropy, and the second law, before any statistics.
+1. [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/) -- the empirical core: temperature, energy, [entropy](/glossary/), and the second law, before any statistics.
 2. [Statistical Mechanics](/2-thermal-physics/statistical-mechanics/) -- the bridge: microstates, entropy as counting, and the partition function that encodes everything.
 3. [Microcanonical Ensemble](/2-thermal-physics/microcanonical-ensemble/) -- the ensemble hierarchy from first principles, worked in detail for isolated systems.
 4. [The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/) -- systems that exchange energy and particles: the most used ensemble in practice.
@@ -91,9 +91,9 @@ foundations sit in its second half. Read in this order:
 6. [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/) -- the first quantum application: electrons in metals and in stars.
 7. [Bose-Einstein Condensation](/2-thermal-physics/bose-einstein-condensation/) -- the bosonic counterpart: macroscopic occupation of a single state.
 8. [Quantum Statistics in Detail](/2-thermal-physics/quantum-statistics-in-detail/) -- the two quantum distributions compared carefully, with complete derivations.
-9. [The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/) -- the machinery applied: the heat capacity of real crystals.
+9. [The Debye Model of Solids](/2-thermal-physics/the-debye-model-of-solids/) -- the machinery applied: the [heat](/glossary/) capacity of real crystals.
 10. [Thermodynamic Response Functions](/2-thermal-physics/thermodynamic-response-functions/) -- how the susceptibilities you actually measure encode the state functions.
-11. [Problem Set](/2-thermal-physics/problem-set/) -- the checkpoint before the interacting and non-equilibrium material.
+11. [Problem Set](/2-thermal-physics/problem-set/) -- the checkpoint before the interacting and non-[equilibrium](/glossary/) material.
 12. [The Ising Model](/2-thermal-physics/the-ising-model/) -- the simplest interacting system, and the doorway to everything that follows it.
 13. [Ising Model and Mean-Field Theory](/2-thermal-physics/ising-model-and-mean-field-theory/) -- the mean-field approximation worked out on the model you just met.
 14. [Phase Transitions](/2-thermal-physics/phase-transitions/) -- the phenomenology: order parameters, critical points, and universality.
@@ -129,7 +129,7 @@ University-level thermal physics notes covering thermodynamics, statistical mech
 
 Track 1 through its Lagrangian chapters supplies the microscopic dynamics that statistical mechanics counts; multivariable calculus and basic probability cover the mathematical rest.
 
-- Classical mechanics (Newton's laws, energy, momentum)
+- Classical mechanics (Newton's laws, energy, [momentum](/glossary/))
 - Multivariable calculus (partial derivatives, integrals)
 - Basic quantum mechanics (helpful but not required)
 - Mathematical proofs and logic
@@ -152,8 +152,8 @@ Each section includes:
 
 ## Study Tips
 
-1. **Master the laws**: Understand the four laws of thermodynamics and their implications. Zeroth: thermal equilibrium is transitive. First: energy conservation. Second: entropy increases. Third: absolute zero is unattainable.
-2. **Practise problems**: Work through many problems to build intuition. Thermodynamics problems require careful identification of systems and processes.
+1. **Master the laws**: Understand the four laws of thermodynamics and their implications. Zeroth: thermal equilibrium is transitive. First: energy conservation. Second: entropy increases. Third: [absolute zero](/glossary/) is unattainable.
+2. **Practise problems**: [Work](/glossary/) through many problems to build intuition. Thermodynamics problems require careful identification of systems and processes.
 3. **Draw diagrams**: Visualise phase diagrams and thermodynamic processes. PV diagrams show work done; TS diagrams show entropy changes.
 4. **Learn ensembles**: Understand the microcanonical, canonical, and grand canonical ensembles. Each ensemble describes a different physical situation (isolated, thermal contact, particle exchange).
 5. **Connect to modern physics**: Relate thermal physics to condensed matter and cosmology. Bose-Einstein condensation, neutron stars, and the cosmic microwave background all require thermal physics.

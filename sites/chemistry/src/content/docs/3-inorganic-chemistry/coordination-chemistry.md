@@ -23,7 +23,7 @@ categories:
 
 ### 1.1 The Crystal Field Concept
 
-**Definition 1 (Crystal Field Theory):** A model in which ligands are treated as point charges (or
+**Definition 1 ([Crystal Field Theory](/glossary/)):** A model in which ligands are treated as point charges (or
 point dipoles) that interact electrostatically with the $d$ orbitals of the central metal ion.
 
 ### 1.2 Octahedral Complexes
@@ -102,7 +102,7 @@ $$
 \text{Mn}^{2+} < \text{Ni}^{2+} < \text{Co}^{2+} < \text{Fe}^{2+} < \text{Fe}^{3+} < \text{Cr}^{3+} < \text{Co}^{3+} < \text{Rh}^{3+} < \text{Ir}^{3+} < \text{Pt}^{4+}
 $$
 
-Higher oxidation states and heavier metals produce larger $\Delta$.
+Higher [oxidation](/glossary/) states and heavier metals produce larger $\Delta$.
 
 ### 2.2 Factors Affecting $\Delta$
 
@@ -110,7 +110,7 @@ $$
 \Delta \propto \frac{Z\,q}{r^5}
 $$
 
-where $Z$ is the metal charge, $q$ is the ligand charge, and $r$ is the metal-ligand distance.
+where $Z$ is the metal charge, $q$ is the [ligand](/glossary/) charge, and $r$ is the metal-ligand distance.
 
 - Higher metal oxidation state → larger $\Delta$.
 - Stronger ligand field → larger $\Delta$.
@@ -180,7 +180,7 @@ $\blacksquare$
 
 CFSE contributes to:
 
-- **Lattice energies** (hydrated transition metal ions).
+- **Lattice energies** (hydrated [transition metal](/glossary/) ions).
 - **Hydration enthalpies** (dip in the series at $d^3$, $d^8$ due to extra stabilization).
 - **Ligand substitution rates** (low-spin $d^6$ is inert; high-spin $d^5$ is labile).
 
@@ -188,7 +188,7 @@ CFSE contributes to:
 
 ### 5.1 Beyond Crystal Field Theory
 
-**Definition 4 (Ligand Field Theory):** An extension of CFT that includes covalent bonding (sigma
+**Definition 4 (Ligand Field [Theory](/glossary/)):** An extension of CFT that includes covalent bonding (sigma
 and pi interactions between metal and ligand orbitals) alongside electrostatic effects.
 
 ### 5.2 Sigma Bonding
@@ -291,7 +291,7 @@ $$
 
 ### 8.2 Chelate Effect
 
-**Theorem 6 (Chelate Effect):** Multidentate ligands form more stable complexes than equivalent
+**Theorem 6 ([Chelate](/glossary/) Effect):** Multidentate ligands form more stable complexes than equivalent
 monodentate ligands:
 
 $$
@@ -300,7 +300,7 @@ $$
 
 **Explanation:**
 
-- **Entropy:** One chelate replaces several monodentate ligands, increasing the number of free
+- **[Entropy](/glossary/):** One chelate replaces several monodentate ligands, increasing the number of free
   particles ($\Delta S > 0$).
 - **Ring size:** 5-membered chelate rings are most stable (en, acac). 3-membered rings are strained;
   7+ membered rings are floppy.
@@ -438,7 +438,7 @@ transitions ($\varepsilon \sim 1$–$100$).
 
 **Problem:** Calculate the crystal field stabilisation energy for [CoF6]^3- (high-spin, octahedral)
 and [Co(CN)6]^3- (low-spin, octahedral). Co^3+ has d^6 configuration. Delta_o for F- is 15,000 cm^-1
-and for CN- is 33,000 cm^-1. **Solution:** High-spin [CoF6]^3-: t2g^4 eg^2. CFSE = 4(-0.4 Delta_o) +
+and for CN- is 33,000 cm^-1. **[Solution](/glossary/):** High-spin [CoF6]^3-: t2g^4 eg^2. CFSE = 4(-0.4 Delta_o) +
 2(0.6 Delta_o) = -1.6 + 1.2 = -0.4 Delta_o = -0.4 x 15,000 = -6,000 cm^-1 = -71.8 kJ/mol. Low-spin
 [Co(CN)6]^3-: t2g^6 eg^0. CFSE = 6(-0.4 Delta_o) + 0 = -2.4 Delta_o = -2.4 x 33,000 = -79,200 cm^-1
 = -947.5 kJ/mol. The low-spin complex is much more stabilised.

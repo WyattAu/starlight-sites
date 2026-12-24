@@ -33,7 +33,7 @@ b := [3]int{1, 2, 3}
 c := [...]int{1, 2, 3} // compiler infers length
 ```
 
-Arrays are values. Assigning or passing an array copies the entire array:
+Arrays are values. Assigning or passing an [array](/glossary/) copies the entire array:
 
 ```go
 a := [3]int{1, 2, 3}
@@ -57,8 +57,8 @@ fmt.Println(len(a)) // 5
 
 ## Slices
 
-Slices are dynamically-sized, flexible views into arrays. A slice is a descriptor containing a
-Pointer to an underlying array, a length, and a capacity:
+Slices are dynamically-sized, flexible views into arrays. A [slice](/glossary/) is a descriptor containing a
+[Pointer](/glossary/) to an underlying array, a length, and a capacity:
 
 ```
 +-------------------+
@@ -191,7 +191,7 @@ The difference matters for JSON marshaling: `nil` marshals to `null`. While `[]i
 
 ## Maps
 
-Maps are hash tables mapping keys to values. The zero value is `nil`. A `nil` map is empty but
+Maps are hash tables mapping keys to values. The [zero value](/glossary/) is `nil`. A `nil` map is empty but
 cannot be written to.
 
 ```go
@@ -307,7 +307,7 @@ fmt.Println(d.ID)   // 1 -- promoted field
 fmt.Println(d.Name) // "test" -- promoted field
 ```
 
-Promoted fields are accessed directly on the embedding struct. This is syntactic sugar -- there is
+Promoted fields are accessed directly on the embedding [struct](/glossary/). This is syntactic sugar -- there is
 no inheritance hierarchy. The embedded struct"s methods are also promoted.
 
 ### Comparing Structs
@@ -344,7 +344,7 @@ Structs containing slices or maps are not comparable.
 5. **Concurrent map access.** Maps are not safe for concurrent use. Use `sync.RWMutex` or `sync.Map`
    for concurrent access.
 
-6. **Struct embedding is not inheritance.** There is no `super` call, no method overriding in the
+6. **Struct embedding is not inheritance.** There is no `super` call, no [method](/glossary/) overriding in the
    OOP sense. Embedding is composition with syntactic sugar for field/method promotion.
 
 ## Summary

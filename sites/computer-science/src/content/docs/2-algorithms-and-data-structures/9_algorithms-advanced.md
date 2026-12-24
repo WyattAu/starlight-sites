@@ -32,7 +32,7 @@ A **flow network** is a directed graph $G = (V, E)$ with:
 
 - A **source** $s \in V$ and a **sink** $t \in V$.
 - A **capacity function** $c : E \to \mathbb{R}_{\geq 0}$.
-- For every edge $(u, v) \in E$ The reverse edge $(v, u) \notin E$ (we can add reverse edges with
+- For every [edge](/glossary/) $(u, v) \in E$ The reverse edge $(v, u) \notin E$ (we can add reverse edges with
   capacity 0).
 
 A **flow** is a function $f : V \times V \to \mathbb{R}_{\geq 0}$ satisfying:
@@ -70,7 +70,7 @@ along them.
 **Residual capacity:** $c_f(u, v) = c(u, v) - f(u, v)$ (forward edge) or $c_f(u, v) = f(v, u)$
 (reverse edge).
 
-**Algorithm:**
+**[Algorithm](/glossary/):**
 
 ```
 Ford-Fulkerson(G, s, t, c):
@@ -173,7 +173,7 @@ So there is no augmenting path. The algorithm terminates.
 **Verify with min-cut:** The set $S = {s}$, $T = V \setminus S$. Cut capacity =
 $c(s,a) + c(s,b) = 10 + 8 = 18$. Since the flow equals the cut, it is maximum.
 
-But wait, let me verify the flow conservation at each node:
+But wait, let me verify the flow conservation at each [node](/glossary/):
 
 - Node $a$: inflow = $f(s,a) = 10$. Outflow = $f(a,b) + f(a,c) + f(a,t) = 2 + 0 + 8 = 10$. OK.
 - Node $b$: inflow = $f(s,b) + f(a,b) = 8 + 2 = 10$. Outflow = $f(b,c) + f(b,t) = 6 + 4 = 10$. OK.
@@ -276,7 +276,7 @@ Verify: inflow at $s$ = $3 + 1 = 4$ = outflow at $t$ = $1 + 3 = 4$. ✓ Node $a$
 maximum-weight subset of non-overlapping intervals.
 
 **DP formulation.** Sort intervals by finish time $f_1 \leq f_2 \leq \cdots \leq f_n$. Define $p(j)$
-= the largest index $i < j$ such that interval $i$ does not overlap interval $j$ (i.e.,
+= the largest [index](/glossary/) $i < j$ such that interval $i$ does not overlap interval $j$ (i.e.,
 $f_i \leq s_j$).
 
 $$
@@ -285,7 +285,7 @@ $$
 
 Base case: $OPT(0) = 0$.
 
-**Running time:** $O(n \log n)$ for sorting + computing $p(j)$ using binary search. $O(n)$ for the
+**Running time:** $O(n \log n)$ for sorting + computing $p(j)$ using [binary search](/glossary/). $O(n)$ for the
 DP itself. Total: $O(n \log n)$.
 
 **Theorem 2.1.** The weighted interval scheduling DP correctly computes the maximum weight of
@@ -451,7 +451,7 @@ point is monotone.
 
 When the recurrence is $dp[i] = \min_j {dp[j] + a[i] \cdot b[j] + c[j]}$ And the lines
 $y = b[j] \cdot x + (dp[j] + c[j])$ are added in order of slope, we can maintain a convex hull of
-lines and query in $O(\log n)$ per step.
+lines and [query](/glossary/) in $O(\log n)$ per step.
 
 **Total time:** $O(n \log n)$ instead of $O(n^2)$.
 
@@ -545,7 +545,7 @@ Pattern found at position 2.
 Rabin-Karp uses hashing to compare the pattern with substrings of the text in $O(1)$ average time
 per comparison.
 
-**Rolling hash.** Given a hash function
+**Rolling hash.** Given a [hash function](/glossary/)
 $h(s) = \left(\sum_{i=0}^{m-1} s[i] \cdot p^{m-1-i}\right) \bmod q$ The hash of the substring
 $T[i+1..i+m]$ can be computed from the hash of $T[i..i+m-1]$ in $O(1)$:
 
@@ -578,7 +578,7 @@ $O((n + k) \log n)$ time.
 
 **Sweep line approach.** Sweep a vertical line from left to right. Maintain two data structures:
 
-- **Event queue:** Priority queue of x-coordinates of segment endpoints and intersection points.
+- **Event [queue](/glossary/):** Priority queue of x-coordinates of segment endpoints and intersection points.
 - **Status structure:** Ordered set of segments currently intersected by the sweep line.
 
 At each event point:
@@ -595,7 +595,7 @@ containing $S$.
 
 1. Find the lowest point $p_0$ (leftmost if tie).
 2. Sort remaining points by polar angle with $p_0$.
-3. Process points in order, maintaining a stack. For each new point, pop from the stack while the
+3. Process points in order, maintaining a [stack](/glossary/). For each new point, pop from the stack while the
    last two points and the new point make a non-left turn.
 
 **Theorem 4.1.** Graham scan computes the convex hull of $n$ points in $O(n \log n)$ time.
@@ -649,7 +649,7 @@ $\mathrm{OPT} \geq |C|$. Therefore $|S| = 2|C| \leq 2 \cdot \mathrm{OPT}$. $\bla
 
 **Algorithm:**
 
-1. Compute a minimum spanning tree (MST) of the cities.
+1. Compute a minimum spanning [tree](/glossary/) (MST) of the cities.
 2. Double every edge in the MST (creating an Eulerian graph).
 3. Find an Eulerian tour of the doubled MST.
 4. Shortcut the Eulerian tour (skip already-visited cities) to get a Hamiltonian cycle.
@@ -785,7 +785,7 @@ $w(T') < w(T)$ Contradicting minimality. $\blacksquare$
 **Prim's algorithm** grows the MST one vertex at a time, always adding the minimum-weight edge
 connecting the current tree to a vertex not yet in the tree.
 
-**Theorem 7.3.** Prim's algorithm with a Fibonacci heap runs in $O(E + V \log V)$ time.
+**Theorem 7.3.** Prim's algorithm with a Fibonacci [heap](/glossary/) runs in $O(E + V \log V)$ time.
 
 _Proof._ The algorithm performs $V$ extract-min operations and at most $E$ decrease-key operations
 on the Fibonacci heap. Extract-min takes $O(\log V)$ amortised and decrease-key takes $O(1)$
@@ -950,14 +950,14 @@ from any vertex would eventually repeat, giving a cycle). $\blacksquare$
 
 ### 8.1 Suffix Automaton
 
-A **suffix automaton** (SAM) is the smallest DFA that recognises all suffixes of a string $S$ of
+A **suffix [automaton](/glossary/)** (SAM) is the smallest DFA that recognises all suffixes of a string $S$ of
 length $n$.
 
 **Properties:**
 
 - At most $2n - 1$ states and $3n - 4$ transitions.
 - Can be built online in $O(n)$ time.
-- Each state represents an equivalence class of end positions.
+- Each state represents an equivalence [class](/glossary/) of end positions.
 
 **Theorem 8.1.** The suffix automaton of a string of length $n$ has at most $2n - 1$ states.
 
@@ -967,7 +967,7 @@ the string by one character creates at most 2 new states. $\blacksquare$
 
 ### 8.2 Z-Algorithm
 
-The **Z-array** of a string $S$ of length $n$ is defined as $Z[i] =$ the length of the longest
+The **Z-[array](/glossary/)** of a string $S$ of length $n$ is defined as $Z[i] =$ the length of the longest
 substring starting at position $i$ that is also a prefix of $S$.
 
 **Algorithm:** $O(n)$ time, using the "Z-box" technique.
@@ -1033,14 +1033,14 @@ look for $Z$ values equal to $|P|$.
 
 ### 9.1 P, NP, and NP-Completeness
 
-**Class P.** Decision problems solvable by a deterministic Turing machine in polynomial time.
+**Class P.** Decision problems solvable by a deterministic [Turing machine](/glossary/) in polynomial time.
 
 **Class NP.** Decision problems whose YES instances can be verified by a deterministic Turing
 machine in polynomial time given a certificate.
 
 **Class NP-hard.** Problems to which every problem in NP can be reduced in polynomial time.
 
-**Class NP-complete.** Problems that are both in NP and NP-hard.
+**Class [NP-complete](/glossary/).** Problems that are both in NP and NP-hard.
 
 **Theorem 9.1.** If any NP-complete problem is in P, then P = NP.
 
@@ -1674,7 +1674,7 @@ If you get this wrong, revise: Section 5.4.
 
 ## Common Pitfalls
 
-- **Confusing average and worst-case complexity.** Quicksort: average $O(n \log n)$, worst case
+- **Confusing average and [worst-case complexity](/glossary/).** Quicksort: average $O(n \log n)$, worst case
   $O(n^2)$. **Fix:** Always state which case; worst case is the guaranteed upper bound.
 - **Wrong BST deletion.** Deleting a node with two children requires finding the in-order successor
   (or predecessor), not removing the node. **Fix:** Replace the node with its in-order successor,
@@ -1697,10 +1697,10 @@ $\blacksquare$
 
 ### Example 2: Hash table collision
 
-**Problem.** A hash table of size 7 uses linear probing. Insert keys 10, 22, 31, 4, 15, 28, 17 with
+**Problem.** A [hash table](/glossary/) of size 7 uses linear probing. Insert keys 10, 22, 31, 4, 15, 28, 17 with
 hash function $h(k) = k \bmod 7$.
 
-**Solution.** $h(10)=3$: slot 3. $h(22)=1$: slot 1. $h(31)=3$: collision, slot 4. $h(4)=4$:
+**Solution.** $h(10)=3$: slot 3. $h(22)=1$: slot 1. $h(31)=3$: [collision](/glossary/), slot 4. $h(4)=4$:
 collision, slot 5. $h(15)=1$: collision, slot 2. $h(28)=0$: slot 0. $h(17)=3$: collision, slots 4,
 5, 6.
 
@@ -1729,7 +1729,7 @@ flowchart TD
 
 ## Summary
 
-- Sorting: merge sort $O(n \log n)$ guaranteed; quicksort $O(n \log n)$ average; heap sort
+- Sorting: [merge sort](/glossary/) $O(n \log n)$ guaranteed; quicksort $O(n \log n)$ average; heap sort
   $O(n \log n)$ in-place.
 - Searching: linear $O(n)$, binary $O(\log n)$, hash $O(1)$ average.
 - Data structures: arrays, linked lists, stacks, queues, trees, hash tables, heaps, graphs.
@@ -1738,8 +1738,8 @@ flowchart TD
 
 ## Cross-References
 
-- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithms build on the complexity analysis foundations of Big-O notation and asymptotic analysis.
-- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to dynamic programming.
+- [Algorithm Analysis](/2-algorithms-and-data-structures/algorithm-analysis/) -- Advanced algorithms build on the [complexity](/glossary/) analysis foundations of Big-O notation and asymptotic analysis.
+- [Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/) -- Many advanced algorithms use memoisation or tabulation, connecting greedy and divide-and-conquer approaches to [dynamic programming](/glossary/).
 - [Graph Algorithms](/2-algorithms-and-data-structures/graph-algorithms/) -- Advanced topics include network flow and matching algorithms that extend classical graph traversal.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

@@ -21,9 +21,9 @@ categories:
 
 ## Parameter Packs and Variadic Templates
 
-A **variadic template** accepts a variable number of template arguments via a **parameter pack**
+A **variadic template** accepts a [variable](/glossary/) number of template arguments via a **[parameter](/glossary/) pack**
 [N4950 §13.7.3]. Parameter packs come in two forms: type parameter packs and non-type parameter
-Packs. Combined with **pack expansion** syntax and perfect forwarding, they enable type-safe
+Packs. Combined with **pack expansion** [syntax](/glossary/) and perfect forwarding, they enable type-safe
 Operations on arbitrary numbers of arguments.
 
 ## Variadic Function Templates and Parameter Packs
@@ -55,10 +55,10 @@ int main() {
 A **pack expansion** `pattern...` expands the pattern by substituting each element of the pack
 [N4950 §13.7.3]. The expansion can appear in various contexts:
 
-- Function argument lists: `f(args...)`
+- [Function](/glossary/) [argument](/glossary/) lists: `f(args...)`
 - Template argument lists: `Tuple<Types...>`
 - Initializer lists: `{args...}`
-- Base class lists: `class Derived : Bases...`
+- Base [class](/glossary/) lists: `class Derived : Bases...`
 
 ```cpp
 #include <iostream>
@@ -145,7 +145,7 @@ Important idioms in modern C++ template programming.
 ## Variadic Class Templates
 
 Parameter packs are not limited to function templates. A **variadic class template** accepts a pack
-of type parameters, enabling type-safe heterogeneous containers and mixin-style composition [N4950
+of type parameters, enabling type-safe heterogeneous containers and [mixin](/glossary/)-style [composition](/glossary/) [N4950
 §13.7.3].
 
 ```cpp
@@ -171,7 +171,7 @@ int main() {
 }
 ```
 
-**Variadic inheritance** uses pack expansion in the base class list [N4950 §13.7.3]:
+**Variadic [inheritance](/glossary/)** uses pack expansion in the base class list [N4950 §13.7.3]:
 
 ```cpp
 #include <iostream>
@@ -217,7 +217,7 @@ int main() {
 ## `sizeof...` Operator
 
 `sizeof...(pack)` returns the number of elements in a parameter pack as a `std::size_t` [N4950
-§8.3.3]. It is a constant expression usable in `if constexpr`, `static_assert` and template
+§8.3.3]. It is a [constant](/glossary/) expression usable in `if constexpr`, `static_assert` and template
 Metaprogramming. It works on both type packs and non-type packs.
 
 ```cpp
@@ -353,7 +353,7 @@ int main() {
 ## Recursive Template Patterns for Pack Processing
 
 Before C++17 fold expressions, pack processing required recursive template instantiation. The
-Pattern is: peel one element off the pack, process it, then recurse on the remainder [N4950
+Pattern is: peel one element off the pack, [process](/glossary/) it, then recurse on the remainder [N4950
 §13.7.3].
 
 ```cpp
@@ -456,7 +456,7 @@ int main() {
 
 **Why it matters:** Parameter packs enable variadic templates, functions and classes that accept any number of arguments. This is the foundation of `std::make_unique`, `std::tuple`, `std::variant`and many other modern C++ features. Without parameter packs, you'd need to write separate overloads for each number of arguments (like the old `printf` approach).
 
-**The key insight:** Parameter packs expand at compile time, the compiler generates separate code for each element in the pack, which is why variadic templates are zero-cost abstractions.
+**The key insight:** Parameter packs expand at compile time, the [compiler](/glossary/) generates separate code for each element in the pack, which is why variadic templates are zero-cost abstractions.
 
 ## Common Pitfalls
 
@@ -491,7 +491,7 @@ Overload resolution rules [N4950 §12.4.3], but it can be surprising.
 
 ### Ambiguous Overloads with Variadics
 
-A variadic template can shadow all other overloads in the same scope. The workaround is to constrain
+A variadic template can shadow all other overloads in the same [scope](/glossary/). The workaround is to constrain
 the variadic with `requires` or SFINAE:
 
 ```cpp

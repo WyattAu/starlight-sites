@@ -443,7 +443,7 @@ Secondary storage as an extension of RAM.
 
 Modern CPUs often contain multiple cores, each capable of independent processing:
 
-- **Dual-core**: 2 cores
+- **Dual-[core](/glossary/)**: 2 cores
 - **Quad-core**: 4 cores
 - **Octa-core**: 8 cores
 
@@ -696,7 +696,7 @@ When the CPU encounters a conditional branch (e.g., `JUMP IF EQUAL`), it does no
 the branch will be taken. Branch prediction attempts to guess the outcome:
 
 - **Static prediction:** Always predict "not taken" or always predict "taken."
-- **Dynamic prediction:** Uses history of previous branches to make more accurate predictions.
+- **Dynamic prediction:** Uses [history](/glossary/) of previous branches to make more accurate predictions.
   Modern CPUs achieve prediction accuracy above 95%.
 
 If the prediction is wrong, the pipeline must be flushed (partially completed instructions are

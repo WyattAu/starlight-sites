@@ -23,7 +23,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Study Approach
 
-If Dynamics Space feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+If [Dynamics](/glossary/) Space feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

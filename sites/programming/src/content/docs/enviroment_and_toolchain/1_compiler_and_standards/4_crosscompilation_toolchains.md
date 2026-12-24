@@ -19,7 +19,7 @@ categories:
 }
 </script>
 
-Cross-compilation is the process of building executable code on one architecture (the **Build
+Cross-compilation is the [process](/glossary/) of building executable code on one architecture (the **Build
 Host**) that is intended to execute on a different architecture or operating system (the
 **Target**).
 
@@ -34,7 +34,7 @@ Specific target.
 
 ### 1. The Cross-Compiler
 
-A compiler binary capable of generating machine code for a different architecture. It is Named using
+A [compiler](/glossary/) binary capable of generating machine code for a different architecture. It is Named using
 a **Target Triple** to distinguish it from the native compiler.
 
 **The Target Triple Format:** `<arch>-<vendor>-<sys>-<abi>`
@@ -55,7 +55,7 @@ Root (`/`) of the Target system, containing:
 
 ### 3. The Binutils
 
-Support tools required for linking and object manipulation, also prefixed with the target triple:
+Support tools required for linking and [object](/glossary/) manipulation, also prefixed with the target triple:
 
 - `ld`: The Linker.
 - `as`: The Assembler.
@@ -72,7 +72,7 @@ The following table lists target triples commonly encountered in cross-compilati
 | :-------------------------- | :---------------------- | :------------------------------------------ |
 | Linux x86_64 (native)       | `x86_64-linux-gnu`      | Standard Linux desktop/server               |
 | Linux ARM64 (AArch64)       | `aarch64-linux-gnu`     | NVIDIA Jetson, AWS Graviton, Raspberry Pi 5 |
-| Linux ARM32 (Hard Float)    | `arm-linux-gnueabihf`   | Raspberry Pi 3/4 (32-bit mode)              |
+| Linux ARM32 (Hard [Float](/glossary/))    | `arm-linux-gnueabihf`   | Raspberry Pi 3/4 (32-bit mode)              |
 | Linux RISC-V 64             | `riscv64-linux-gnu`     | SiFive boards, RISC-V development           |
 | Windows x86_64 (MinGW)      | `x86_64-w64-mingw32`    | Cross-compiling Windows from Linux          |
 | Windows ARM64 (MinGW)       | `aarch64-w64-mingw32`   | Windows on ARM                              |
@@ -107,7 +107,7 @@ because a single Clang installation can target any architecture.
 
 ## CMake Toolchain Files
 
-In modern C++, passing dozens of compiler flags (`--sysroot`, `-target`) via the command line is
+In modern C++, passing dozens of compiler flags (`--sysroot`, `-target`) via the [command](/glossary/) line is
 Fragile and unmaintainable. The industry standard is the **CMake Toolchain File**.
 
 A toolchain file is a CMake script ( ending in `.cmake`) that presets compilation variables Before
@@ -366,11 +366,11 @@ Directory instead of the host system's `/usr/include` and `/usr/lib`.
 
 ### Sysroot Best Practices
 
-1. **Keep the sysroot immutable.** Never modify the sysroot in-place. If you need to add libraries,
+1. **Keep the sysroot [immutable](/glossary/).** Never modify the sysroot in-place. If you need to add libraries,
    install them into a separate overlay directory and use `-L` flags to point the linker there.
 2. **Match the sysroot to the target OS version.** A sysroot from Ubuntu 22.04 links against
    `glibc 2.35`. If the target runs Ubuntu 20.04 (glibc 2.31), symbols like `statx` may be missing
-   at runtime.
+   at [runtime](/glossary/).
 3. **Verify the dynamic linker.** The `INTERP` segment in the ELF binary must point to a dynamic
    linker that exists on the target. Use `readelf -l build/app | grep INTERP` to verify.
 
@@ -426,7 +426,7 @@ cd build-arm && ctest --output-on-failure
   (`qemu-system-*`) is 50-100x slower.
 - **Syscall compatibility:** Some syscalls (e.g., advanced networking, specific `ioctl` calls) may
   not be fully emulated.
-- **Signal handling:** Signal semantics differ between emulated and native environments.
+- **Signal handling:** Signal [semantics](/glossary/) differ between emulated and native environments.
 - **Floating point:** NEON (ARM SIMD) instructions are emulated in software and may produce slightly
   different results than hardware.
 
@@ -619,7 +619,7 @@ tools.cmake.cmaketoolchain:generator=Ninja
 ```
 
 This approach is cleaner than manual toolchain files when dependencies are managed by Conan, because
-Conan resolves the dependency graph for the target architecture automatically.
+Conan resolves the dependency [graph](/glossary/) for the target architecture automatically.
 
 ## Cross-Compiling Static Libraries vs Shared Libraries
 
@@ -701,7 +701,7 @@ that run on the wrong architecture.
 
 8. **Missing `--gc-sections` for embedded:** Embedded targets have limited flash. Without
    `-ffunction-sections -fdata-sections` at compile time and `--gc-sections` at link time, the
-   linker includes every function and data object from every linked translation unit, wasting
+   linker includes every [function](/glossary/) and data object from every linked translation unit, wasting
    significant flash space.
 
 9. **Using `find_package` without `CMAKE_FIND_ROOT_PATH`:** When cross-compiling, `find_package`

@@ -43,9 +43,9 @@ categories:
 
 ## Why This Guide Exists
 
-Cybersecurity is the practice of protecting systems, networks, and data from digital attacks. As our world becomes increasingly connected, the demand for cybersecurity professionals continues to grow. But cybersecurity is not just a career, it is a mindset. Every developer, every system administrator, and every user benefits from understanding how systems can be attacked and how to defend them.
+[Cybersecurity](/glossary/) is the practice of protecting systems, networks, and data from digital attacks. As our world becomes increasingly connected, the demand for cybersecurity professionals continues to grow. But cybersecurity is not just a career, it is a mindset. Every developer, every system administrator, and every user benefits from understanding how systems can be attacked and how to defend them.
 
-This hub page maps every resource on this site. The learning path takes you from security fundamentals through cryptography, authentication, web security, network security, incident response, cloud security, OS security, malware analysis, and penetration testing. Each section includes practical examples, attack scenarios, and defensive strategies.
+This hub page maps every resource on this site. The learning path takes you from security fundamentals through cryptography, [authentication](/glossary/), web security, network security, [incident response](/glossary/), cloud security, OS security, [malware](/glossary/) analysis, and [penetration testing](/glossary/). Each section includes practical examples, attack scenarios, and defensive strategies.
 
 ## Table of Contents
 
@@ -96,8 +96,8 @@ Security fundamentals establish the principles and concepts that underpin all cy
 
 ### Topic Notes
 
-- [Security Fundamentals Overview](/01-security-fundamentals/), core principles, threat models, and risk management
-- [Security Fundamentals](/01-security-fundamentals/security-fundamentals/), CIA triad, least privilege, defence in depth, and threat modelling
+- [Security Fundamentals Overview](/01-security-fundamentals/), core principles, threat models, and [risk management](/glossary/)
+- [Security Fundamentals](/01-security-fundamentals/security-fundamentals/), [CIA triad](/glossary/), [least privilege](/glossary/), defence in depth, and threat modelling
 
 ### Key Concepts
 
@@ -109,7 +109,7 @@ The **CIA triad** defines the three pillars of information security:
 
 **Least privilege** dictates that users and systems should have only the minimum permissions necessary to perform their function. This limits the blast radius of compromised accounts or systems.
 
-**Defence in depth** means layering multiple security controls so that if one fails, others still protect the asset. A firewall alone is insufficient, combine it with authentication, encryption, monitoring, and access controls.
+**Defence in depth** means layering multiple security controls so that if one fails, others still protect the asset. A [firewall](/glossary/) alone is insufficient, combine it with authentication, [encryption](/glossary/), monitoring, and access controls.
 
 **Threat modelling** identifies what you are protecting, who might attack it, and how. STRIDE (Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service, Elevation of Privilege) is a systematic threat classification framework.
 
@@ -121,15 +121,15 @@ Cryptography is the science of securing communication through encoding messages 
 
 ### Topic Notes
 
-- [Cryptography Overview](/02-cryptography/), symmetric and asymmetric encryption, hash functions, and digital signatures
-- [Cryptography](/02-cryptography/cryptography/), AES, RSA, ECC, SHA, and key exchange
+- [Cryptography Overview](/02-cryptography/), symmetric and [asymmetric encryption](/glossary/), [hash](/glossary/) functions, and digital signatures
+- [Cryptography](/02-cryptography/cryptography/), AES, RSA, ECC, SHA, and [key exchange](/glossary/)
 - [TLS in Practice](/02-cryptography/tls-in-practice/), how cryptography is applied in real-world protocols
 
 ### Key Concepts
 
-**Symmetric encryption** (AES, ChaCha20) uses the same key for encryption and decryption. It is fast and suitable for bulk data. The challenge is key distribution, how do you securely share the key?
+**[Symmetric encryption](/glossary/)** (AES, ChaCha20) uses the same key for encryption and decryption. It is fast and suitable for bulk data. The challenge is key distribution, how do you securely share the key?
 
-**Asymmetric encryption** (RSA, ECDSA, Ed25519) uses a public-private key pair. The public key encrypts; the private key decrypts. It solves the key distribution problem but is much slower than symmetric encryption.
+**Asymmetric encryption** (RSA, ECDSA, Ed25519) uses a public-[private key](/glossary/) pair. The [public key](/glossary/) encrypts; the private key decrypts. It solves the key distribution problem but is much slower than symmetric encryption.
 
 **Hash functions** (SHA-256, SHA-3, BLAKE3) produce a fixed-size digest from arbitrary input. They are one-way, you cannot reverse a hash to obtain the original data. They are used for password storage, data integrity verification, and digital signatures.
 
@@ -146,14 +146,14 @@ Authentication verifies the identity of users, devices, and systems. It is the g
 ### Topic Notes
 
 - [Authentication Overview](/03-authentication/), authentication factors, protocols, and best practices
-- [Authentication](/03-authentication/authentication/), passwords, MFA, biometrics, and token-based auth
-- [OAuth Deep Dive](/03-authentication/oauth-deep-dive/), OAuth 2.0, OpenID Connect, and token flows
+- [Authentication](/03-authentication/authentication/), passwords, MFA, biometrics, and [token](/glossary/)-based auth
+- [OAuth Deep Dive](/03-authentication/oauth-deep-dive/), [OAuth](/glossary/) 2.0, OpenID Connect, and token flows
 
 ### Key Concepts
 
-**Multi-factor authentication (MFA)** requires two or more independent factors: something you know (password), something you have (phone or hardware key), and something you are (biometrics). MFA dramatically reduces the risk of account compromise.
+**[Multi-factor authentication (MFA)](/glossary/)** requires two or more independent factors: something you know (password), something you have (phone or hardware key), and something you are (biometrics). MFA dramatically reduces the risk of account compromise.
 
-**Password security** starts with hashing. Never store passwords in plaintext, hash them with a slow, salted algorithm like bcrypt, scrypt, or Argon2. Fast hashes (SHA-256) are unsuitable for passwords because they enable brute-force attacks.
+**Password security** starts with hashing. Never store passwords in [plaintext](/glossary/), hash them with a slow, salted algorithm like bcrypt, scrypt, or Argon2. Fast hashes (SHA-256) are unsuitable for passwords because they enable brute-force attacks.
 
 **OAuth 2.0** is the standard for delegated authorisation. It allows a user to grant a third-party application limited access to their resources without sharing their credentials. OpenID Connect adds an identity layer on top of OAuth.
 
@@ -163,7 +163,7 @@ Authentication verifies the identity of users, devices, and systems. It is the g
 
 ## Web Security
 
-Web security protects web applications from attacks that exploit vulnerabilities in code, configuration, or architecture. Web applications are the most commonly attacked surface in modern systems.
+Web security protects web applications from attacks that [exploit](/glossary/) vulnerabilities in code, configuration, or architecture. Web applications are the most commonly attacked surface in modern systems.
 
 ### Topic Notes
 
@@ -174,9 +174,9 @@ Web security protects web applications from attacks that exploit vulnerabilities
 
 ### Key Concepts
 
-**Injection attacks** occur when untrusted data is sent to an interpreter as part of a command. SQL injection, NoSQL injection, and command injection are common variants. The defence is input validation and parameterised queries.
+**Injection attacks** occur when untrusted data is sent to an interpreter as part of a command. [SQL injection](/glossary/), NoSQL injection, and command injection are common variants. The defence is input validation and parameterised queries.
 
-**Cross-Site Scripting (XSS)** occurs when an attacker injects malicious scripts into web pages viewed by other users. Stored XSS, reflected XSS, and DOM-based XSS are the three types. The defence is output encoding and Content Security Policy (CSP) headers.
+**[Cross-Site Scripting (XSS)](/glossary/)** occurs when an attacker injects malicious scripts into web pages viewed by other users. Stored XSS, reflected XSS, and DOM-based XSS are the three types. The defence is output encoding and Content [Security Policy](/glossary/) (CSP) headers.
 
 **Cross-Site Request Forgery (CSRF)** tricks a user's browser into making unwanted requests to a site where they are authenticated. The defence is anti-CSRF tokens and SameSite cookies.
 
@@ -239,7 +239,7 @@ The **shared responsibility model** divides security duties. The cloud provider 
 
 **Identity and Access Management (IAM)** is the primary security control in the cloud. Follow least privilege, grant only the permissions needed. Use roles instead of long-lived access keys. Enable MFA everywhere.
 
-**Cloud configuration errors** are the leading cause of cloud security incidents. Public S3 buckets, overly permissive security groups, and unencrypted storage are common mistakes. Use infrastructure-as-code scanning and continuous compliance monitoring.
+**Cloud configuration errors** are the leading cause of cloud security incidents. Public S3 buckets, overly permissive security groups, and unencrypted storage are common mistakes. Use infrastructure-as-code scanning and continuous [compliance](/glossary/) monitoring.
 
 ---
 
@@ -264,7 +264,7 @@ Operating system security protects the system from unauthorised access, malware,
 
 ## Malware Analysis
 
-Malware analysis examines malicious software to understand its behaviour, capabilities, and indicators of compromise. It is essential for incident response and threat intelligence.
+[Malware analysis](/glossary/) examines malicious software to understand its behaviour, capabilities, and indicators of compromise. It is essential for incident response and [threat intelligence](/glossary/).
 
 ### Topic Notes
 
@@ -294,7 +294,7 @@ Penetration testing simulates real-world attacks to identify vulnerabilities bef
 
 The **penetration testing methodology** follows a structured process:
 
-1. **Reconnaissance**, gather information about the target (OSINT, DNS enumeration, social engineering)
+1. **Reconnaissance**, gather information about the target (OSINT, DNS enumeration, [social engineering](/glossary/))
 2. **Scanning**, identify live hosts, open ports, and running services
 3. **Exploitation**, use identified vulnerabilities to gain access
 4. **Post-exploitation**, escalate privileges, move laterally, and establish persistence
@@ -366,7 +366,7 @@ Build a home lab with virtual machines. Use intentionally vulnerable systems lik
 
 ### What is the difference between penetration testing and vulnerability scanning?
 
-Vulnerability scanning automatically identifies potential weaknesses using tools. Penetration testing manually exploits those weaknesses to demonstrate real-world impact. Scanning is broad and fast; testing is deep and slow.
+[Vulnerability](/glossary/) scanning automatically identifies potential weaknesses using tools. Penetration testing manually exploits those weaknesses to demonstrate real-world impact. Scanning is broad and fast; testing is deep and slow.
 
 ### Is cybersecurity a good career?
 

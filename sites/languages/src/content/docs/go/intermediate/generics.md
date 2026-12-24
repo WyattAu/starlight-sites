@@ -247,7 +247,7 @@ func MapKeys[K comparable, V any](m map[K]V) []K {
 
 ## Type Inference
 
-Go uses type inference for generic functions. The compiler infers type arguments from function
+Go uses [type inference](/glossary/) for generic functions. The compiler infers type arguments from function
 Arguments. When inference is ambiguous, you must specify explicitly:
 
 ```go

@@ -752,7 +752,7 @@ $$
 | Fuel ($^{235}\mathrm{U}$)        | Undergoes fission, releasing energy      |
 | Moderator (water, graphite)      | Slows neutrons to thermal energies       |
 | Control rods (boron, cadmium)    | Absorb neutrons to control reaction rate |
-| Coolant (water, $\mathrm{CO}_2$) | Transfers heat from reactor core         |
+| Coolant (water, $\mathrm{CO}_2$) | Transfers heat from reactor [core](/glossary/)         |
 | Shielding (concrete, lead)       | Absorbs radiation for safety             |
 
 </div>

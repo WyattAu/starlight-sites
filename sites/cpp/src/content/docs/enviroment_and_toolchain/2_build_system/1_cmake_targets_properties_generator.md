@@ -20,12 +20,12 @@ categories:
 </script>
 
 Legacy CMake (versions pre-3.0) relied on global state variables and directory-scope commands (e.g.,
-`include_directories`, `add_definitions`). This approach prevents modularity and leaks compilation
+`include_directories`, `add_definitions`). This approach prevents modularity and leaks [compilation](/glossary/)
 Flags across unrelated parts of a project.
 
 **Modern CMake** (3.0+) is strictly **Target-Centric**. It models the build process as a directed
 Acyclic graph (DAG) where nodes are **Targets** (executables, libraries) and edges are
-**Properties** (compiler flags, include paths) that propagate according to strict rules.
+**Properties** ([compiler](/glossary/) flags, include paths) that propagate according to strict rules.
 
 ## The Target-Centric Model
 
@@ -57,7 +57,7 @@ You must specify the scope of the dependency.
 
 | Scope         | Definition                                                                                | Use Case                                                                         |
 | :------------ | :---------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
-| **PRIVATE**   | **Build Requirement.** Used internally to build the target, but not exposed to consumers. | Implementation details (e.g., a specific math algorithm used inside a function). |
+| **PRIVATE**   | **Build Requirement.** Used internally to build the target, but not exposed to consumers. | Implementation details (e.g., a specific math [algorithm](/glossary/) used inside a [function](/glossary/)). |
 | **INTERFACE** | **Usage Requirement.** Not used to build the target itself, but required by consumers.    | Header-only libraries, or headers defining template interfaces.                  |
 | **PUBLIC**    | **Both.** Used to build the target AND required by consumers.                             | Public headers included in the library"s public headers.                         |
 
@@ -264,8 +264,8 @@ This generates a visual representation of the DAG, allowing you to verify that `
 
 ## ALIAS Targets
 
-ALIAS targets provide an indirection layer. They allow consumers to reference a target by a stable
-Name regardless of how the underlying target was defined (static, shared, or object library).
+ALIAS targets provide an indirection layer. They allow consumers to [reference](/glossary/) a target by a stable
+Name regardless of how the underlying target was defined (static, shared, or [object](/glossary/) library).
 
 ```cmake
 # Define the real target
@@ -280,9 +280,9 @@ target_link_libraries(App PRIVATE MyCompany::MyLib)
 
 ### Why ALIAS Matters
 
-1. **Encapsulation:** Consumers never need to know whether `MyLib` is static or shared. The
+1. **[Encapsulation](/glossary/):** Consumers never need to know whether `MyLib` is static or shared. The
    `CMakeLists.txt` can change from `STATIC` to `SHARED` without modifying any consumer.
-2. **Namespace convention:** Using `Namespace::Target` follows the same convention as `find_package`
+2. **[Namespace](/glossary/) convention:** Using `Namespace::Target` follows the same convention as `find_package`
    exported targets (e.g., `fmt::fmt`, `Boost::system`), providing a uniform interface.
 3. **Subdirectory isolation:** If `MyLib` is defined in a subdirectory, targets outside that
    subdirectory cannot reference it directly (by name) unless an alias is created in the parent

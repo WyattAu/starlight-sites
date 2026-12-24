@@ -21,17 +21,17 @@ categories:
 
 ## RAII Patterns
 
-RAII (Resource Acquisition Is Initialization) is the foundational C++ idiom that binds resource
-Lifetime to object lifetime. By acquiring resources in constructors and releasing them in
+[RAII (Resource Acquisition Is Initialization)](/glossary/) is the foundational C++ idiom that binds resource
+Lifetime to [object](/glossary/) lifetime. By acquiring resources in constructors and releasing them in
 Destructors, RAII guarantees deterministic cleanup even when exceptions propagate through the call
-Stack.
+[Stack](/glossary/).
 
 ## 1.1 Formal Definition
 
-A class follows the RAII pattern when:
+A [class](/glossary/) follows the RAII pattern when:
 
-1. Its **constructor** acquires a resource (opens a file, locks a mutex, allocates memory).
-2. Its **destructor** releases that same resource (closes the file, unlocks the mutex, deallocates
+1. Its **[constructor](/glossary/)** acquires a resource (opens a file, locks a mutex, allocates memory).
+2. Its **[destructor](/glossary/)** releases that same resource (closes the file, unlocks the mutex, deallocates
    memory).
 3. The class maintains the **invariant**: if construction completes successfully, the resource is
    held; destruction always releases it.
@@ -42,7 +42,7 @@ and safe [N4950 §11.4.7].
 
 ## 1.2 Stack Unwinding Guarantee
 
-The critical property that makes RAII work is **stack unwinding**. When an exception propagates out
+The critical property that makes RAII work is **stack unwinding**. When an [exception](/glossary/) propagates out
 of a scope, the C++ runtime calls the destructors of all automatic-storage-duration objects in that
 Scope before transferring control to the handler [N4950 §8.4.4].
 
@@ -160,7 +160,7 @@ void safe_multiple_locks(std::mutex& m1, std::mutex& m2) {
 
 ### `std::unique_ptr` and `std::shared_ptr`
 
-Smart pointers are RAII wrappers for heap memory [N4950 §20.11]:
+Smart pointers are RAII wrappers for [heap memory](/glossary/) [N4950 §20.11]:
 
 ```cpp
 #include <memory>
@@ -320,7 +320,7 @@ private:
 ```
 
 The destructor automatically rolls back uncommitted transactions and disconnects. Even if an
-Exception propagates out of the function that created the connection, the database is left in a
+Exception propagates out of the [function](/glossary/) that created the connection, the database is left in a
 Consistent state.
 
 ## 1.7 The ScopeGuard Idiom
@@ -428,7 +428,7 @@ RAII and garbage collection (GC) solve related but different problems:
 | **Deterministic destruction** | Yes, destructor runs at scope exit | No, finalizer runs at GC's discretion                                     |
 | **Resource types**            | All (memory, files, sockets, locks) | Memory only (finalizers are unreliable for other resources)                |
 | **Performance**               | Zero overhead (compile-time)        | Runtime overhead (pause times, GC threads)                                 |
-| **Memory leaks**              | Impossible with correct RAII        | Possible (unreferenced but unreachable objects, reference counting cycles) |
+| **Memory leaks**              | Impossible with correct RAII        | Possible (unreferenced but unreachable objects, [reference](/glossary/) counting cycles) |
 | **Latency**                   | Bounded (destructor cost)           | Unbounded (GC pause times)                                                 |
 
 </div>
@@ -470,7 +470,7 @@ The standard library provides RAII wrappers for most common resources:
 
 **Forgetting to delete copy constructor and assignment operator.** RAII types that own a resource
 Must be non-copyable (or implement deep copy). If you allow copying, two objects will try to release
-the same resource, double-free or double-close. Always `= delete` the copy operations unless you
+the same resource, [double](/glossary/)-free or double-close. Always `= delete` the copy operations unless you
 have a deliberate deep-copy strategy:
 
 ```cpp
@@ -485,7 +485,7 @@ public:
 ```
 
 **Forgetting virtual destructors in polymorphic hierarchies.** If you delete a derived object
-Through a base pointer and the base class destructor is not `virtual`. Only the base destructor runs,
+Through a base [pointer](/glossary/) and the base class destructor is not `virtual`. Only the base destructor runs,
 the derived destructor is never called, and derived resources leak [N4950 §11.4.7]:
 
 ```cpp

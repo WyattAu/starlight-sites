@@ -67,14 +67,14 @@ analysis, and evaluation of the writer"s methods.
 
 | Technique                      | Definition                                   | Example                                        |
 | ------------------------------ | -------------------------------------------- | ---------------------------------------------- |
-| Simile                         | Comparison using "like" or "as"              | "The room was as cold as ice"                  |
-| Metaphor                       | Direct comparison without "like" or "as"     | "The classroom was a zoo"                      |
-| Personification                | Giving human qualities to non-human things   | "The wind whispered through the trees"         |
-| Pathetic fallacy               | Weather/environment reflects the mood        | "Dark clouds gathered as he received the news" |
-| Symbolism                      | Objects represent abstract ideas             | A red rose symbolising love                    |
-| Juxtaposition                  | Contrasting ideas placed together for effect | "The calm surface of the lake hid dark depths" |
-| Semantic field (lexical field) | A group of words related to a theme          | Words of violence: slashed, pierced, shattered |
-| Onomatopoeia                   | Words that imitate sounds                    | "Crash", "bang", "whisper"                     |
+| [Simile](/glossary/)                         | Comparison using "like" or "as"              | "The room was as cold as ice"                  |
+| [Metaphor](/glossary/)                       | Direct comparison without "like" or "as"     | "The classroom was a zoo"                      |
+| [Personification](/glossary/)                | Giving human qualities to non-human things   | "The wind whispered through the trees"         |
+| [Pathetic fallacy](/glossary/)               | Weather/environment reflects the mood        | "Dark clouds gathered as he received the news" |
+| [Symbolism](/glossary/)                      | Objects represent abstract ideas             | A red rose symbolising love                    |
+| [Juxtaposition](/glossary/)                  | Contrasting ideas placed together for effect | "The calm surface of the lake hid dark depths" |
+| Semantic field (lexical field) | A group of words related to a [theme](/glossary/)          | Words of violence: slashed, pierced, shattered |
+| [Onomatopoeia](/glossary/)                   | Words that imitate sounds                    | "Crash", "bang", "whisper"                     |
 | Sibilance                      | Repetition of "s" sounds                     | "The silver snake slithered silently"          |
 | Alliteration                   | Repetition of initial consonant sounds       | "The bold, brave boy bounded"                  |
 
@@ -89,7 +89,7 @@ analysis, and evaluation of the writer"s methods.
 - **Chronological order vs flashbacks**: non-linear structure creates mystery or reveals character
 - **Openings and endings**: how does the text begin and end? What effect does this have?
 - **Focusing and defocusing**: what does the writer zoom in on, and what is left vague?
-- **Shifts in perspective or tone**: changes in narrative voice, mood, or focus
+- **Shifts in perspective or [tone](/glossary/)**: changes in [narrative voice](/glossary/), mood, or focus
 
 ### 1.3 Creative Writing
 
@@ -104,17 +104,17 @@ You will be given a choice: write a descriptive piece based on an image, or writ
 - Use figurative language but avoid cliches; aim for original, precise images
 - Zoom in: start with a wide view and focus on specific details
 - Show, don't tell: instead of "he was angry", write "his fists clenched; his jaw tightened"
-- Create a specific atmosphere or mood through careful word choice
+- Create a specific [atmosphere](/glossary/) or mood through careful word choice
 - Use varied sentence structures: short for impact, long for flowing description
 
 **Narrative writing**:
 
 - Have a clear structure: opening (set the scene and introduce the character/situation), development
-  (build tension or complication), climax (turning point), resolution (conclusion)
+  (build tension or complication), [climax](/glossary/) (turning point), resolution (conclusion)
 - Develop character through action, speech, and description, not just telling the reader what the
   character is like
-- Use dialogue to advance the plot and reveal character
-- Create suspense, mystery, or conflict to engage the reader
+- Use dialogue to advance the [plot](/glossary/) and reveal character
+- Create suspense, mystery, or [conflict](/glossary/) to engage the reader
 - Endings do not need to be neat, but they should feel earned and relevant
 
 ### 1.4 Planning Techniques
@@ -123,7 +123,7 @@ You will be given a choice: write a descriptive piece based on an image, or writ
 - For descriptive writing: brainstorm sensory details, choose a specific viewpoint, decide on
   mood/atmosphere
 - For narrative writing: outline the plot arc, decide on characters, plan the climax and ending
-- Think about the genre: is it a thriller, a romance, a ghost story, a coming-of-age tale?
+- Think about the [genre](/glossary/): is it a thriller, a romance, a ghost story, a coming-of-age tale?
 - Consider your audience and purpose
 
 ### 1.5 Sentence Structures
@@ -215,7 +215,7 @@ speech, a review).
 - **Emotive language**: words that trigger an emotional response
 - **Anticipating counterarguments**: acknowledging the opposing view and rebutting it strengthens
   your argument
-- **Hyperbole**: exaggeration for persuasive effect (not suitable for all formats)
+- **[Hyperbole](/glossary/)**: exaggeration for persuasive effect (not suitable for all formats)
 - **Expert opinion / testimony**: quoting authority figures to support your argument
 
 ### 2.3 Argument Structure
@@ -261,7 +261,7 @@ speech, a review).
 
 | Feature                     | Definition                                                                     | Effect                                                   |
 | --------------------------- | ------------------------------------------------------------------------------ | -------------------------------------------------------- |
-| Dialect                     | Regional variety of language (grammar, vocabulary)                             | Indicates social and geographical identity               |
+| [Dialect](/glossary/)                     | Regional variety of language (grammar, vocabulary)                             | Indicates social and geographical identity               |
 | Accent                      | Regional pronunciation                                                         | Signals background and can influence perceptions         |
 | Slang                       | Informal, non-standard language                                                | Creates solidarity within a group; can exclude outsiders |
 | Standard English            | The formal, grammatically correct variety                                      | Associated with education and authority                  |
@@ -354,7 +354,7 @@ Use the PETAL method for analytical paragraphs:
 
 **Example**:
 
-> The writer creates a menacing atmosphere through the use of animal imagery. The metaphorical
+> The writer creates a menacing atmosphere through the use of animal [imagery](/glossary/). The metaphorical
 > description of the forest as a "jagged jawbone of stone" (Technique + Evidence) suggests danger
 > and predation, making the reader feel as though the landscape itself is threatening the
 > protagonist (Analysis). This reinforces the idea that nature is hostile and mirrors the internal
@@ -364,7 +364,7 @@ Use the PETAL method for analytical paragraphs:
 
 <div class="table-wrap">
 
-| Element           | What it does            | Example phrases                                                                  |
+| [Element](/glossary/)           | What it does            | Example phrases                                                                  |
 | ----------------- | ----------------------- | -------------------------------------------------------------------------------- |
 | **P** (Point)     | States the main idea    | "The writer uses... to show...", "One way the writer presents..."                |
 | **E** (Evidence)  | Provides a quotation    | "The verb 'shattered' implies...", "The phrase 'cold as death' suggests..."      |
@@ -432,7 +432,7 @@ Use the PETAL method for analytical paragraphs:
 5. **Writing a story instead of a descriptive piece**: if the question asks for a description, do
    not introduce characters and a plot. Description focuses on creating an image, mood, or
    atmosphere.
-6. **Failing to compare in Paper 2**: when asked to compare, you must address similarities and/or
+6. **Failing to compare in [Paper](/glossary/) 2**: when asked to compare, you must address similarities and/or
    differences between both texts. Discussing one text in isolation scores very few marks.
 7. **Poor time management**: spending too long on early questions and rushing the final,
    highest-mark questions. The last question is in most cases worth the most marks, allocate your
@@ -463,7 +463,7 @@ call to action. Use rule of three, rhetorical questions, and varied sentence str
 ### Example 3: Comparing Two Non-Fiction Texts
 
 **Question:** Compare how both writers present their views on technology. **Approach:** Identify a
-similarity (both use statistics to support their arguments) and a difference (Text A is positive and
+[similarity](/glossary/) (both use statistics to support their arguments) and a difference (Text A is positive and
 forward-looking; Text B is cautionary). For each point, provide evidence from both texts with short
 embedded quotations. Use comparative connectives (similarly, in contrast, whereas, on the other
 hand).

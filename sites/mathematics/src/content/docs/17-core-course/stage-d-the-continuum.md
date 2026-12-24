@@ -20,7 +20,7 @@ diagonal is a length, lengths form a line, and a line with no gaps
 between its points should contain every length on it. The naive
 conjecture is that this is a technicality: "just add the missing
 lengths". But what *is* a missing length? A symbol? An infinite decimal?
-A limit of approximations? None of those can be the definition, because
+A [limit](/glossary/) of approximations? None of those can be the definition, because
 each presupposes the line it is meant to create. The repair is Dedekind's
 move, and it is characteristically backwards: a real number is *nothing
 but* a cut in the rationals, a clean dividing of all rationals into left
@@ -53,7 +53,7 @@ decidable ground.
 
 **The naive conjecture.** A real number is an infinite decimal, or a
 limit of rationals, or "whatever the diagonal measures". Each candidate
-presupposes a notion of convergence or distance that belongs to the very
+presupposes a notion of [convergence](/glossary/) or distance that belongs to the very
 line being built. The repair uses only what already exists: the rationals
 and their order. A length is fully described by which rationals fall
 below it, so *be* that description.
@@ -232,7 +232,7 @@ union $\sigma$. $\blacksquare$
 
 This is the theorem the whole course has been climbing toward, and it is
 three paragraphs. The reason it is so short: Dedekind's definition made
-"least upper bound" mean "the union", and unions are easy.
+"least upper bound" [mean](/glossary/) "the union", and unions are easy.
 
 **Theorem (the crisis resolved).** There is a real number $\alpha$
 with $\alpha \times \alpha = 2$, that is, the diagonal of the unit
@@ -242,7 +242,7 @@ square has a measure.
 \times q < 2\}$. Then $\alpha$ is a cut (nonempty, proper, downward
 closed; no greatest element, because for $q > 0$ in $\alpha$ with $q
 \times q < 2$, some larger rational still has square below $2$, by
-density and the continuity of squaring on small rational steps.
+density and the [continuity](/glossary/) of squaring on small rational steps.
 Explicitly, if $q \times q < 2$ then $q < h$ for a rational $h$ with
 $h \times h < 2$, constructed by taking $h$ slightly larger than $q$;
 the explicit rational is $(q \times 2 + 2)/(q + 2)$, and checking $h
@@ -353,7 +353,7 @@ is just the claim that the tiers reassemble.
 </details>
 
 **Definition.** For a real $x$ and a counting number $k$, define the
-$k$-th digit function by $d_k(x) :=$ the units digit of
+$k$-th digit [function](/glossary/) by $d_k(x) :=$ the units digit of
 $\lfloor 10^k \times x \rfloor \bmod 10$, where $\lfloor \cdot \rfloor$
 on cuts is defined as the greatest integer below (a cut-versus-cut
 application of completeness to the set $\{z \in \mathbb{Z} : z \leq
@@ -371,7 +371,7 @@ $10^{-k}$, and $\sum 10^{-k} < 1$ by Stage B's geometric sum).
 $\lfloor 10^k x \rfloor / 10^k$ exactly (the digit definitions
 telescope), and the truncations are nondecreasing in $k$ (each added
 digit refines, never lowers, the value), each within $10^{-k}$ of $x$.
-The partial sums therefore form a bounded increasing sequence of
+The partial sums therefore form a bounded increasing [sequence](/glossary/) of
 rationals; by completeness their least upper bound $\ell$ exists, and
 $\ell \leq x \leq \ell + 10^{-k}$ for every $k$; since $10^{-k}$
 shrinks with no positive floor (Stage B's Archimedean property applied
@@ -386,7 +386,7 @@ $q$; remainders take values in a finite set (Stage B's remainder
 theorem bounds them below $q$), so by the pigeonhole principle some
 remainder recurs, and from that point the digits repeat with period at
 most $q$. Conversely, an eventually periodic expansion is a finite
-decimal plus a geometric series with rational ratio (Stage B's geometric
+decimal plus a geometric [series](/glossary/) with rational ratio (Stage B's geometric
 sum identity closes it in one line), hence rational.
 $\blacksquare$
 
@@ -776,7 +776,7 @@ function to pick, from each set in the family, its least member in
 that well-ordering (least exists: the set is nonempty and inherits the
 well-ordering). $\blacksquare$
 
-**The honest cost.** Choice purchases the basis theorem (Stage F), the
+**The honest cost.** Choice purchases the [basis](/glossary/) theorem (Stage F), the
 maximal ideal theorem (Stage L), and Tychonoff's theorem (Stage H),
 each of which the map shows spending it. It also purchases theorems
 that offend intuition, of which the Banach-Tarski decomposition is the

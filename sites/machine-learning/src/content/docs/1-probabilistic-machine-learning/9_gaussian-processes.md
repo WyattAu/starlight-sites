@@ -19,14 +19,14 @@ description: "Gaussian processes: from finite-dimensional Gaussians to distribut
 A Gaussian process is a probability distribution over *functions*: it assigns a
 joint Gaussian distribution to the function's values at any finite set of input
 points, consistently across all choices of that set. That is a nonparametric
-model; the function space is infinite-dimensional; and it comes with something
+[model](/glossary/); the function space is infinite-dimensional; and it comes with something
 point-estimate methods do not provide: at every prediction, an error bar that
 knows where the data is dense and where it is not.
 
 The prerequisite is linear algebra and the exponential families of page 2. The
 kernel is a covariance function, GP regression is Gaussian conditioning, and the
 "trick" in the kernel trick is a rotation of computation from an explicit
-high-dimensional feature space onto inner products computed directly.
+high-dimensional [feature](/glossary/) space onto inner products computed directly.
 
 ## Intuition
 
@@ -103,7 +103,7 @@ $k_{**} - k_*^{\!\top}(K + \sigma_n^2 I)^{-1}k_*$. $\blacksquare$
 The proof is Gaussian conditioning and nothing else. The formulas' structure is
 the lesson: the mean is a kernel-weighted combination of the training labels -
 weights from the solved linear system; and the variance is the prior variance
-$k_{**}$ minus what the training data explains, so it *decreases to zero at
+$k_{**}$ minus what the [training data](/glossary/) explains, so it *decreases to zero at
 training points* and grows in their absence. The error bars are not
 decoration; they are the prior minus the posterior.
 
@@ -228,7 +228,7 @@ inducing values; an assumption the data can then confirm or refute.
   defined.
 - **Scaling GPs past their boundary silently.** $O(n^3)$ at $n = 50{,}000$ is
   hours; sparse approximations change the model, and their inducing-point count
-  is a real hyperparameter that must be validated.
+  is a real [hyperparameter](/glossary/) that must be validated.
 
 ## Cross-References
 

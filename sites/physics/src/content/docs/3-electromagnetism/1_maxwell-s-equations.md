@@ -17,7 +17,7 @@ description: "Maxwell' s equations are the foundation of classical electromagnet
 }
 </script>
 
-**History.** James Clerk Maxwell published twenty component equations in *A Dynamical Theory of the Electromagnetic Field* (1865); Oliver Heaviside condensed them into the four vector form used here in 1884. The one term Maxwell added with no experimental prompt was the displacement current $\mu_0\varepsilon_0 \partial\mathbf{E}/\partial t$: he needed it to reconcile Ampere's law with charge conservation, and it promptly predicted waves travelling at $1/\sqrt{\mu_0\varepsilon_0}$, the measured speed of light. Heinrich Hertz's 1887 experiments produced and detected those waves, and Maxwell's theory became the first great unification in physics.
+**History.** James Clerk Maxwell published twenty component equations in *A Dynamical Theory of the Electromagnetic Field* (1865); Oliver Heaviside condensed them into the four vector form used here in 1884. The one term Maxwell added with no experimental prompt was the [displacement](/glossary/) current $\mu_0\varepsilon_0 \partial\mathbf{E}/\partial t$: he needed it to reconcile Ampere's law with charge conservation, and it promptly predicted waves travelling at $1/\sqrt{\mu_0\varepsilon_0}$, the measured speed of light. Heinrich Hertz's 1887 experiments produced and detected those waves, and Maxwell's theory became the first great unification in physics.
 
 ### 1.1 The Four Equations
 
@@ -64,7 +64,7 @@ permittivity Of free space, and $\mu_0$ is the permeability of free space.
 
 ### 1.2 Derivation from Integral to Differential Form
 
-**Gauss's Law.** Apply the divergence theorem to the integral form:
+**[Gauss's Law](/glossary/).** Apply the divergence theorem to the integral form:
 
 $$
 \oint_S \mathbf{E} \cdot d\mathbf{A} = \int_V (\nabla \cdot \mathbf{E})\, dV = \frac{1}{\varepsilon_0}\int_V \rho\, dV
@@ -98,7 +98,7 @@ $$
 Since $S$ is arbitrary:
 $\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0 \varepsilon_0\, \partial \mathbf{E}/\partial t$.
 
-**Ponder (attempt the contradiction).** A capacitor is being charged. Apply Ampere's original law $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ to two surfaces sharing one loop: a surface cut by the wire, and a surface passing between the plates. Attempt the two computations and confront the contradiction; then invent the repair.
+**Ponder (attempt the contradiction).** A [capacitor](/glossary/) is being charged. Apply Ampere's original law $\nabla \times \mathbf{B} = \mu_0 \mathbf{J}$ to two surfaces sharing one loop: a surface cut by the wire, and a surface passing between the plates. Attempt the two computations and confront the contradiction; then invent the repair.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -172,7 +172,7 @@ Where $\mathbf{K}_f$ is the free surface current density.
 
 ### Intuition
 
-The electric field is a force landscape: at every point in space, it assigns a vector representing the force that a positive test charge would experience at that location. Near a positive charge, the field points outward -- the "hill" slopes away from the source. Near a negative charge, the field points inward -- the "valley" slopes toward the source. The field lines are the contour lines of this landscape, and their density indicates the strength of the force.
+The [electric field](/glossary/) is a force landscape: at every point in space, it assigns a vector representing the force that a positive test charge would experience at that location. Near a positive charge, the field points outward -- the "hill" slopes away from the source. Near a negative charge, the field points inward -- the "valley" slopes toward the source. The field lines are the contour lines of this landscape, and their density indicates the strength of the force.
 
 Gauss's law says that the total "outflow" of the electric field through any closed surface equals the enclosed charge divided by the permittivity of free space. Physically, charge is a source (or sink) of field lines. Faraday's law says that a changing magnetic field creates a circulating electric field -- the force landscape twists and swirls when the magnetic environment changes. The beauty of Maxwell's equations is that they unify electricity and magnetism into a single field description: changing electric fields create magnetic fields (Ampere-Maxwell law) and changing magnetic fields create electric fields (Faraday's law), allowing electromagnetic waves to propagate through empty space as self-sustaining oscillations of the field landscape.
 
@@ -284,7 +284,7 @@ $\blacksquare$
 <details>
 <summary>Solution</summary>
 
-The magnetic flux through the loop is:
+The [magnetic flux](/glossary/) through the loop is:
 $$
 \Phi_B = B \cdot A = B_0 \sin(\omega t) \cdot \pi r^2
 $$

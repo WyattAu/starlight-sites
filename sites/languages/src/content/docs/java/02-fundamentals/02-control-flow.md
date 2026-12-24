@@ -178,7 +178,7 @@ Exits the enclosing method, not just the switch arm.
 
 ### Pattern Matching in switch (Java 21+)
 
-Pattern matching in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
+[Pattern matching](/glossary/) in switch ([JEP 441](https://openjdk.org/jeps/441), standardized in Java 21) allows
 Matching not just on constant values but on **types**, with automatic extraction of component
 Values. This eliminates verbose `instanceof` chains.
 

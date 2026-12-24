@@ -5,7 +5,7 @@ description: "This section covers argument concepts, definitions, and applicatio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers literary analysis, language techniques, and critical writing skills. Use the diagnostic tests to find out whether Argument needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers literary [analysis](/glossary/), language techniques, and critical writing skills. Use the diagnostic tests to find out whether [Argument](/glossary/) needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Argument
 
@@ -18,7 +18,7 @@ This section covers literary analysis, language techniques, and critical writing
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

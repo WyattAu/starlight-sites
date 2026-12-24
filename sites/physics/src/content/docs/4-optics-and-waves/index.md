@@ -98,7 +98,7 @@ chapters they deepen. Read in this order:
 8. [Coherence](/4-optics-and-waves/coherence/) -- when interference actually happens: what "in phase" means over finite bandwidth and finite time.
 9. [Lasers](/4-optics-and-waves/lasers/) -- gain, cavities, and threshold: the coherence ideas made into a device.
 10. [Fresnel Equations](/4-optics-and-waves/fresnel-equations/) -- exact reflection and transmission amplitudes at an interface: Brewster angles fall out for free.
-11. [Dispersion](/4-optics-and-waves/dispersion/) -- frequency-dependent speed: why prisms work and why pulses spread.
+11. [Dispersion](/4-optics-and-waves/dispersion/) -- frequency-dependent speed: why prisms [work](/glossary/) and why pulses spread.
 12. [Optical Fibres](/4-optics-and-waves/optical-fibres/) -- from total internal reflection to guided modes: dispersion made engineering-critical.
 13. [Problem Set](/4-optics-and-waves/problem-set/) -- the checkpoint before the specialised and second-treatment chapters.
 14. [Detailed Diffraction Theory](/4-optics-and-waves/detailed-diffraction-theory/) -- Fresnel and Fraunhofer regimes done rigorously.
@@ -125,7 +125,7 @@ University-level optics and wave physics notes covering interference, diffractio
 - **Wave Equation**: Derivation, solutions, superposition principle. The wave equation ∂²u/∂t² = v²∇²u describes all wave phenomena, sound, light, water waves.
 - **Interference**: Young's slits, thin films, Michelson interferometer. When waves overlap, they add constructively or destructively, producing interference patterns.
 - **Diffraction**: Single slit, grating, Fraunhofer and Fresnel regimes. Diffraction is the bending of waves around obstacles, limiting the resolution of optical systems.
-- **Polarisation**: Malus's law, birefringence, wave plates. Polarisation is the orientation of the electric field vector in electromagnetic waves.
+- **Polarisation**: Malus's law, birefringence, wave plates. Polarisation is the orientation of the [electric field](/glossary/) vector in electromagnetic waves.
 
 ## Prerequisites
 
@@ -162,7 +162,7 @@ Each section includes:
 
 ## Cross-References
 
-- **Electromagnetism:** Electromagnetic wave theory; light is an electromagnetic wave.
+- **Electromagnetism:** [Electromagnetic wave](/glossary/) theory; light is an electromagnetic wave.
 - **Quantum Mechanics:** Quantum optics and photonics; photons are quantum particles of light.
 - **Classical Mechanics:** Wave mechanics foundations; oscillations and vibrations are mechanical waves.
 - **Mathematics:** Fourier analysis and complex numbers are essential mathematical tools for optics.
@@ -174,7 +174,7 @@ Each section includes:
 
 ## Intuition
 
-Waves are one of the most pervasive phenomena in physics, sound, light, water ripples, seismic vibrations, and even quantum probability amplitudes all behave as waves. The unifying principle is superposition: when two waves meet, they add together. This single idea explains an enormous range of phenomena. Constructive interference (waves in phase) produces bright fringes and loud sounds; destructive interference (waves out of phase) produces dark fringes and silence. The wave equation ∂²u/∂t² = v²∇²u is the mathematical statement that the acceleration of any point is proportional to the curvature of the wave at that point, a physical requirement that leads to propagation at a fixed speed.
+Waves are one of the most pervasive phenomena in physics, sound, light, water ripples, seismic vibrations, and even quantum probability amplitudes all behave as waves. The unifying principle is superposition: when two waves meet, they add together. This single idea explains an enormous range of phenomena. Constructive interference (waves in phase) produces bright fringes and loud sounds; destructive interference (waves out of phase) produces dark fringes and silence. The wave equation ∂²u/∂t² = v²∇²u is the mathematical statement that the [acceleration](/glossary/) of any point is proportional to the curvature of the wave at that point, a physical requirement that leads to propagation at a fixed speed.
 
 Diffraction, the bending of waves around obstacles, is not a curiosity but a fundamental limitation. Any wave passing through an aperture of size comparable to its wavelength will spread out, which is why optical microscopes cannot resolve features smaller than about half the wavelength of light. This isn't a technological limitation; it's a physical law. The Fourier transform provides the mathematical bridge between the spatial pattern of an aperture and the far-field diffraction pattern: the diffraction pattern is the Fourier transform of the aperture function. This connection between spatial structure and frequency content is why Fourier optics is so powerful, it lets you analyse complex optical systems using the same tools used in signal processing.
 

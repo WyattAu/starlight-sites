@@ -53,7 +53,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The DSE (Diploma of Secondary Education) is the standardised examination taken by all Hong Kong students at the end of secondary school. It determines university admissions and shapes career pathways. This hub page links every resource on this site, organised by subject, with study plans and exam strategies to help you prepare efficiently.
+The [DSE (Diploma of Secondary Education)](/glossary/) is the standardised examination taken by all Hong Kong students at the end of secondary school. It determines university admissions and shapes career pathways. This hub page links every resource on this site, organised by subject, with study plans and exam strategies to help you prepare efficiently.
 
 Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes. Use this page as your starting point, then drill into the subjects and topics where you need the most work.
 

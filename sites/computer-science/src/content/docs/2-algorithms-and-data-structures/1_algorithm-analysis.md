@@ -19,7 +19,7 @@ description: "Algorithm Analysis: comprehensive educational content notes with p
 
 ## Intuition
 
-Algorithm analysis measures how an algorithm's resource requirements grow with input size, independent of hardware. Big-O notation provides an upper bound on growth rate, like saying a car's top speed is at most 120 mph regardless of road conditions. The limit rule gives a practical shortcut: compare growth rates by taking the ratio as the input grows. Asymptotic notation is transitive because bounding one function by another creates a chain of bounds. The key insight is that constants and lower-order terms become irrelevant for large inputs.
+[Algorithm](/glossary/) analysis measures how an algorithm's resource requirements grow with input size, independent of hardware. Big-O notation provides an upper bound on growth rate, like saying a car's top speed is at most 120 mph regardless of road conditions. The limit rule gives a practical shortcut: compare growth rates by taking the ratio as the input grows. [Asymptotic notation](/glossary/) is transitive because bounding one function by another creates a chain of bounds. The key insight is that constants and lower-order terms become irrelevant for large inputs.
 
 ### 1.1 Asymptotic Notation
 
@@ -152,13 +152,13 @@ Total iterations: $\sum_{i=1}^{n} \sum_{j=1}^{i} j = \sum_{i=1}^{n} \frac{i(i+1)
 
 <div class="table-wrap">
 
-| Class         | Name        | Example                          |
+| [Class](/glossary/)         | Name        | Example                          |
 | ------------- | ----------- | -------------------------------- |
-| $O(1)$        | Constant    | Array access by index            |
-| $O(\log n)$   | Logarithmic | Binary search                    |
+| $O(1)$        | Constant    | [Array](/glossary/) access by [index](/glossary/)            |
+| $O(\log n)$   | Logarithmic | [Binary search](/glossary/)                    |
 | $O(n)$        | Linear      | Linear search                    |
-| $O(n \log n)$ | Log-linear  | Merge sort, heap sort            |
-| $O(n^2)$      | Quadratic   | Bubble sort, insertion sort      |
+| $O(n \log n)$ | Log-linear  | [Merge sort](/glossary/), [heap](/glossary/) sort            |
+| $O(n^2)$      | Quadratic   | [Bubble sort](/glossary/), [insertion sort](/glossary/)      |
 | $O(n^3)$      | Cubic       | Naive matrix multiplication      |
 | $O(2^n)$      | Exponential | Naive Fibonacci, subset problems |
 | $O(n!)$       | Factorial   | Generating all permutations      |
@@ -192,7 +192,7 @@ Then:
    for some constant $q < 1$ and all sufficiently large $n$ (the _regularity condition_), then
    $T(n) = \Theta(f(n))$.
 
-_Proof (Case 1 sketch)._ The recursion tree has depth $\log_b n$. At level $i$ There are $a^i$ nodes,
+_Proof (Case 1 sketch)._ The recursion [tree](/glossary/) has depth $\log_b n$. At level $i$ There are $a^i$ nodes,
 each costing $f(n/b^i)$. Since $f(n) = O(n^{c - \varepsilon})$ The cost at level $i$ is
 $a^i \cdot (n/b^i)^{c - \varepsilon} = n^{c - \varepsilon} \cdot (a / b^{c - \varepsilon})^i$. The
 total cost is dominated by the leaves (level $\log_b n$), which contribute $a^{\log_b n} = n^c$. The
@@ -315,12 +315,12 @@ bounded by a constant.
 
 **Applying the Master Theorem to non-divide-and-conquer recurrences.** The Master Theorem applies only to recurrences of the form $T(n) = aT(n/b) + f(n)$. Recurrences like $T(n) = T(n-1) + n$ (from iterative algorithms) or $T(n) = T(n/2) + T(n/3) + n$ (uneven splits) require different techniques such as the recursion tree method or Akra-Bazzi.
 
-**Misunderstanding amortised analysis.** Amortised cost is an average over a sequence of operations, not a guarantee for any single operation. A single operation in an amortised $O(1)$ sequence can still cost $O(n)$. Amortised bounds are meaningful only when you care about the total cost of many operations, not individual latency.
+**Misunderstanding amortised analysis.** Amortised cost is an average over a sequence of operations, not a guarantee for any single operation. A single operation in an amortised $O(1)$ sequence can still cost $O(n)$. Amortised bounds are meaningful only when you care about the total cost of many operations, not individual [latency](/glossary/).
 :::
 
 ## Cross-References
 
-- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns that build on complexity analysis.
+- **[Dynamic Programming](/2-algorithms-and-data-structures/dynamic-programming/):** Memoisation and tabulation patterns that build on [complexity](/glossary/) analysis.
 - **[Algorithms Flashcards](/1-algorithms/flashcards-algorithms/):** Interactive flashcards covering algorithm complexity.
 - **Systems:** Hardware and software systems that impose real-world performance constraints.
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

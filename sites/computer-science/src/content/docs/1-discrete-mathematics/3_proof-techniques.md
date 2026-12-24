@@ -146,7 +146,7 @@ $\blacksquare$
 For recursively defined structures (lists, trees, formulas), prove a property by induction on the
 Structure:
 
-1. Base cases (empty list, leaf node, atomic formula).
+1. Base cases (empty list, leaf [node](/glossary/), atomic formula).
 2. Inductive cases (cons, node with children, compound formula).
 
 ### 3.6 The Well-Ordering Principle
@@ -190,7 +190,7 @@ $\blacksquare$
 
 ## Intuition
 
-Proof techniques establish mathematical truth. Direct proof assumes premises and derives conclusions. Proof by contradiction assumes the negation and finds a contradiction. Mathematical induction proves statements for all natural numbers by showing a base case and inductive step. These techniques are essential for verifying algorithm correctness, proving complexity bounds, and establishing security properties.
+Proof techniques establish mathematical truth. Direct proof assumes premises and derives conclusions. Proof by contradiction assumes the negation and finds a contradiction. Mathematical induction proves statements for all natural numbers by showing a base case and inductive step. These techniques are essential for verifying [algorithm](/glossary/) correctness, proving [complexity](/glossary/) bounds, and establishing security properties.
 
 ## Common Mistakes
 

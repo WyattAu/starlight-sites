@@ -177,7 +177,7 @@ unrealistic D) foreshadow a future conflict between the sisters over ownership
 > condition Section 230 protections on platforms demonstrating that their content moderation systems
 > are "viewpoint neutral." Critics counter that Webb's proposal would paradoxically force platforms
 > to over-moderate, removing legitimate speech to avoid lawsuits. Moreover, they argue, the sheer
-> volume of user-generated content makes true viewpoint neutrality practically impossible to verify.
+> [volume](/glossary/) of user-generated content makes true viewpoint neutrality practically impossible to verify.
 > The algorithmic curation that reformers cite as evidence of editorial intent is, according to
 > computer scientists, driven primarily by engagement metrics rather than ideological preferences.
 
@@ -226,7 +226,7 @@ A) disinterested B) unbiased C) colourless D) inactive
 
 | Choice | Analysis                                                                                                                                                                                                                                                 |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A      | More spending on moderators does not directly show over-moderation -- it could directly mean more thorough moderation.                                                                                                                                   |
+| A      | More spending on moderators does not directly show over-moderation -- it could directly [mean](/glossary/) more thorough moderation.                                                                                                                                   |
 | **B**  | This provides direct empirical evidence: platforms without liability shields remove significantly more content, suggesting that removing liability protection leads to over-moderation. This is exactly the critics' concern applied to Webb's proposal. |
 | C      | User support for moderation is irrelevant to whether Webb's proposal would cause over-moderation.                                                                                                                                                        |
 | D      | This supports neither side of the debate about over-moderation.                                                                                                                                                                                          |
@@ -302,7 +302,7 @@ A) disinterested B) unbiased C) colourless D) inactive
 >
 > The researchers hypothesised that lower pH would correlate with reduced coral growth. They noted
 > that the shallow zone experienced the greatest pH decrease (0.15) and also showed the largest
-> decline in growth rate (2.6 mm/yr). However, they also observed that water temperature in the
+> decline in growth [rate](/glossary/) (2.6 mm/yr). However, they also observed that water temperature in the
 > shallow zone had increased by 1.2°C over the study period, whereas the deep zone saw only a 0.3°C
 > increase. The biologists cautioned that the growth decline could therefore be driven by
 > temperature, pH, or an interaction between the two factors.
@@ -591,7 +591,7 @@ is moving, according to critics
 | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | A      | "Breakthroughs" is plural, but it is not the subject of "has enabled." The subject is the entire noun clause or the situation described -- more precisely, the singular antecedent of the sentence is the collective concept of breakthroughs as a single development. However, the most important point is that "breakthroughs...has" is grammatically defensible as a collective subject. On the SAT, this sentence could be rewritten, but "has enabled" treats the development as a singular unified event, which is acceptable. |
 | **B**  | "Has enabled" is correct. The verb refers to the overall development -- the breakthroughs collectively have enabled the systems. In SAT conventions, this collective treatment is acceptable.                                                                                                                                                                                                                                                                                                                                        |
-| C      | "Have been enabled" shifts to passive voice and changes the meaning (something enabled the breakthroughs, not the other way around).                                                                                                                                                                                                                                                                                                                                                                                                 |
+| C      | "Have been enabled" shifts to [passive voice](/glossary/) and changes the meaning (something enabled the breakthroughs, not the other way around).                                                                                                                                                                                                                                                                                                                                                                                                 |
 | D      | "Having" creates an awkward construction without a main clause.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 **Q25. Correct answer: C**
@@ -626,7 +626,7 @@ is moving, according to critics
 | Choice | Analysis                                                                                                                                                                                                                                                                         |
 | ------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | A      | Removing "society's ability to establish appropriate safeguards" changes the meaning.                                                                                                                                                                                            |
-| B      | This is barely shorter than the original and does not achieve meaningful conciseness.                                                                                                                                                                                            |
+| B      | This is barely shorter than the original and does not achieve meaningful [conciseness](/glossary/).                                                                                                                                                                                            |
 | **C**  | "Critics warn rapid AI development may outpace the creation of adequate safeguards" conveys the same meaning in fewer words by replacing wordy phrases ("outstrip society's ability to establish appropriate safeguards" becomes "outpace the creation of adequate safeguards"). |
 | D      | This is longer, more informal, and less precise than the original.                                                                                                                                                                                                               |
 
@@ -651,7 +651,7 @@ is moving, according to critics
 
 ## Summary
 
-These five passages cover the full range of question types on the digital SAT Reading & Writing
+These five passages cover the full [range](/glossary/) of question types on the digital SAT Reading & Writing
 section:
 
 - **Passage 1 (Literature):** Command of Evidence, Words in Context, Text Structure and Purpose,
@@ -660,7 +660,7 @@ section:
   Counterarguments
 - **Passage 3 (Science):** Quantitative Reasoning, Scientific Reasoning, Evaluating Hypotheses
 - **Passage 4 (Paired Passages):** Cross-text comparison, author perspective
-- **Passage 5 (Grammar/Editing):** Subject-verb agreement, pronoun ambiguity, transitions, sentence
+- **Passage 5 (Grammar/Editing):** [Subject-verb agreement](/glossary/), pronoun ambiguity, transitions, sentence
   placement, conciseness
 
 For each question, the key strategy remains the same: the correct answer is always grounded in the

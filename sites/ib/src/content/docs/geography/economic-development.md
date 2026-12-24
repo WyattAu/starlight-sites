@@ -16,7 +16,7 @@ description: "Study notes for Economic Development with worked examples, practic
 
 ## Economic Development
 
-This section covers the IB Geography optional theme on economic development. It examines the nature
+This section covers the IB [Geography](/glossary/) optional theme on economic development. It examines the nature
 of economic development at a variety of scales, the ways in which development can be measured, the
 theories that seek to explain disparities between countries, and the role of globalisation, trade,
 and aid in shaping development outcomes. Students must be able to evaluate development strategies
@@ -49,7 +49,7 @@ critically and use quantitative indicators alongside qualitative evidence.
   Widely criticised for its ethnocentric assumptions and failure to account for structural
   inequality.
 - **Dependency theory** -- the argument that development disparities result from the exploitative
-  relationship between core (developed) and peripheral (developing) countries. Resources flow from
+  relationship between [core](/glossary/) (developed) and peripheral (developing) countries. Resources flow from
   periphery to core, perpetuating underdevelopment.
 - **Sustainable development** -- development that meets the needs of the present without
   compromising the ability of future generations to meet their own needs (Brundtland Report, 1987).

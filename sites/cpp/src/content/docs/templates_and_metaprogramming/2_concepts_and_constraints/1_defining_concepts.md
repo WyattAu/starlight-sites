@@ -21,7 +21,7 @@ categories:
 
 ## Defining Concepts and Requires Clauses
 
-C++20 introduced **concepts** --- named requirements for template parameters that allow the compiler
+C++20 introduced **concepts** --- named requirements for template parameters that allow the [compiler](/glossary/)
 to check, at the point of instantiation, whether a type satisfies a set of constraints. Concepts
 Make template requirements **explicit**, **named**, and **composable**, transforming template
 Metaprogramming from an implicit contract into a readable interface.
@@ -36,7 +36,7 @@ template <template-parameter-list>
 concept concept-name = constraint-expression;
 ```
 
-A concept is declared with the `concept` keyword and must be defined at namespace scope. The
+A concept is declared with the `concept` keyword and must be defined at [namespace](/glossary/) scope. The
 Constraint-expression on the right-hand side is a **constant expression of type `bool`** [N4950
 §13.5.3]. The concept evaluates to `true` if the constraint-expression is satisfied for the given
 Template arguments.
@@ -69,8 +69,8 @@ int main() {
 The `concept` keyword restricts what can appear on the right-hand side. Specifically [N4950
 §13.5.3]:
 
-- The constraint-expression must be a **constexpr boolean expression**.
-- It cannot introduce new template parameters (those go in the template-parameter-list).
+- The constraint-expression must be a **[constexpr](/glossary/) boolean expression**.
+- It cannot introduce new template parameters (those go in the template-parameter-[list](/glossary/)).
 - A concept itself is never instantiated --- it is only **evaluated** during constraint checking.
 
 ### Formal Semantics of the `concept` Keyword
@@ -98,17 +98,17 @@ Several constraints on this grammar are important:
 1. A concept is implicitly `constexpr` --- the compiler evaluates it at compile time. You cannot
    declare a concept that depends on runtime values.
 
-2. A concept cannot be `virtual`, `explicit`, `friend` or have storage class specifiers. It is a purely
+2. A concept cannot be `virtual`, `explicit`, `friend` or have storage [class](/glossary/) specifiers. It is a purely
    compile-time entity.
 
-3. A concept is not a type. You cannot use it as a type argument, return type, or variable type. It
+3. A concept is not a type. You cannot use it as a type argument, return type, or [variable](/glossary/) type. It
    can only appear in constrained contexts: template parameter lists, `requires` clauses, and
    `static_assert` declarations.
 
 ## Proof: Concepts Are Compile-Time Boolean Predicates
 
 **Claim:** A concept `C<T>` is a compile-time predicate --- for any type `T`, `C<T>` evaluates to
-Either `true` or `false` during compilation, and the evaluation has no runtime side effects.
+Either `true` or `false` during [compilation](/glossary/), and the evaluation has no runtime side effects.
 
 **Proof:**
 
@@ -237,7 +237,7 @@ int main() {
 ### Substitution Failure Semantics in Requires-Expressions
 
 When the compiler evaluates a requires-expression, it performs template argument substitution for
-each requirement. If substitution causes a failure (e.g., the type does not have a member function,
+each requirement. If substitution causes a failure (e.g., the type does not have a member [function](/glossary/),
 Or an expression is ill-formed), that specific requirement is treated as unsatisfied rather than
 Causing a compilation error [N4950 §7.5.8/7]:
 
@@ -296,7 +296,7 @@ T absolute(T x) {
 ```
 
 Both forms are semantically equivalent. The trailing requires-clause is more flexible because it can
-Reference multiple template parameters or the function's own parameters [N4950 §13.9.2.1]:
+[Reference](/glossary/) multiple template parameters or the function's own parameters [N4950 §13.9.2.1]:
 
 ```cpp
 #include <concepts>
@@ -371,7 +371,7 @@ an alternative overload instead of negating a constraint.
 ## Standard Library Concepts Overview
 
 The C++20 standard library provides a comprehensive set of concepts in the `<concepts>` header
-[N4950 §18.4]. These concepts form a hierarchy that mirrors the type categories and iterator
+[N4950 §18.4]. These concepts form a hierarchy that mirrors the type categories and [iterator](/glossary/)
 Hierarchy of the standard library.
 
 ### Core Language Concepts
@@ -469,8 +469,8 @@ more expressive, and more composable alternative.
 
 | Aspect                  | SFINAE (`enable_if`)                                         | Concepts                                    |
 | ----------------------- | ------------------------------------------------------------ | ------------------------------------------- |
-| **Syntax**              | Verbose, often nested in return types or default arguments   | Concise, declarative                        |
-| **Error messages**      | Cryptic (deep in the instantiation stack)                    | Clear (constraint not satisfied)            |
+| **Syntax**              | Verbose, often nested in return types or [default arguments](/glossary/)   | Concise, declarative                        |
+| **Error messages**      | Cryptic (deep in the instantiation [stack](/glossary/))                    | Clear (constraint not satisfied)            |
 | **Readability**         | Low (logic buried in type traits)                            | High (named predicates)                     |
 | **Composability**       | Manual conjunction via `std::enable_if<... && ...>`          | Natural `&&` and `\|\|` operators           |
 | **Subsumption**         | Not supported (compiler cannot compare enable_if conditions) | Supported (partial ordering on constraints) |
@@ -608,7 +608,7 @@ mean(3.0, 7.0) = 10.0
 :::tip
 Necessary) and **specific** (exclude types that would cause undefined behavior). Avoid overly broad
 Concepts like `requires(T t) { t + t; }` --- this would accept `std::string` (which supports `+` for
-Concatenation) even if the algorithm is intended for arithmetic. Use the standard library concepts
+Concatenation) even if the [algorithm](/glossary/) is intended for arithmetic. Use the standard library concepts
 in `<concepts>` as building blocks whenever possible.
 
 ## Recursive Concept Constraints
@@ -782,7 +782,7 @@ int main() {
 ```
 
 This is equivalent to writing `template&lt;typename T> void print(T&& value)` but with less syntax.
-The parameter is deduced using the same rules as a function template. Constraints can be applied
+The parameter is deduced using the same rules as a [function template](/glossary/). Constraints can be applied
 Using a trailing requires-clause:
 
 ```cpp
@@ -885,7 +885,7 @@ void bar(T t) { t.foo(); }
 ```
 
 **3. Overly permissive concepts:** A concept like `requires(T t) { t + t; }` accepts `std::string`
-(concatenation), `std::string_view`And pointer types (pointer arithmetic). Always combine with
+(concatenation), `std::string_view`And [pointer](/glossary/) types (pointer arithmetic). Always combine with
 `std::same_as` or `std::convertible_to` on the return type to narrow the intent:
 
 ```cpp

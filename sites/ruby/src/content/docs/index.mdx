@@ -18,7 +18,7 @@ hero:
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Ruby is a programming language with a rich type system and ecosystem. Work through the Ruby sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Control Flow, Intro, Methods Blocks and Oop, then check yourself with the practice problems for each topic.
+[Ruby](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Ruby sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Control Flow, Intro, Methods Blocks and Oop, then check yourself with the practice problems for [each](/glossary/) topic.
 
 ## Intuition
 
@@ -34,11 +34,11 @@ In Ruby, `=` is the assignment operator and `==` is the equality comparison oper
 
 ### Mistake 2: Not using blocks and procs for iteration
 
-Ruby provides blocks, procs, and lambdas as first-class objects for iteration and callbacks. Students often write explicit `for` loops instead of using `each`, `map`, `select`, and `reduce`. For example, `for i in 0..10; puts i; end` should be `(0..10).each { |i| puts i }`. Blocks are more idiomatic, more readable, and integrate with Ruby's iterator pattern.
+Ruby provides blocks, procs, and lambdas as first-[class](/glossary/) objects for iteration and callbacks. Students often write explicit `for` loops instead of using `each`, `map`, `select`, and `reduce`. For example, `for i in 0..10; puts i; end` should be `(0..10).each { |i| puts i }`. Blocks are more idiomatic, more readable, and integrate with Ruby's iterator pattern.
 
 ### Mistake 3: Forgetting that `self` is the current object reference
 
-In Ruby, `self` refers to the current object -- the object that is receiving the method call. Students often forget to use `self` when calling setter methods inside constructors or when defining class-level accessors. For example, in `initialize(name)`, writing `name = name` assigns the parameter to a local variable, not the instance variable. You need `self.name = name` or `@name = name`.
+In Ruby, `self` refers to the current [object](/glossary/) -- the object that is receiving the [method](/glossary/) call. Students often forget to use `self` when calling setter methods inside constructors or when defining class-level accessors. For example, in `initialize(name)`, writing `name = name` assigns the parameter to a [local variable](/glossary/), not the [instance variable](/glossary/). You need `self.name = name` or `@name = name`.
 
 ## Topics
 
@@ -88,5 +88,5 @@ In Ruby, `self` refers to the current object -- the object that is receiving the
 ## Cross-References
 
 - [Ruby Introduction](https://languages.wyattau.com/ruby/00-intro/ruby-intro/) - Language overview and design philosophy
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - Block syntax, procs, and closures
-- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Classes, modules, and inheritance patterns
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - [Block](/glossary/) syntax, procs, and closures
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Classes, modules, and [inheritance](/glossary/) patterns

@@ -17,7 +17,7 @@ description: "Git hooks are scripts that Git executes automatically before or af
 
 ## Intuition
 
-Git hooks are automation points that fire at specific moments in the Git workflow, like pre-commit checks that run linters before allowing a commit, or pre-push hooks that run tests before allowing a push. Client-side hooks enforce local conventions and catch issues early, while server-side hooks enforce repository-wide policies that cannot be bypassed. The hook's exit code is the enforcement mechanism: zero means proceed, anything else means abort. Understanding hook lifecycle helps you build automated quality gates into your development process.
+Git hooks are automation points that fire at specific moments in the Git workflow, like pre-[commit](/glossary/) checks that run linters before allowing a commit, or pre-[push](/glossary/) hooks that run tests before allowing a push. Client-side hooks enforce local conventions and catch issues early, while server-side hooks enforce repository-wide policies that cannot be bypassed. The hook's exit code is the enforcement mechanism: zero means proceed, anything else means abort. Understanding hook lifecycle helps you [build](/glossary/) automated quality gates into your development process.
 
 ## Hook Lifecycle
 
@@ -40,14 +40,14 @@ Commands like `git commit`, `git push`, `git checkout` and `git rebase`. Client-
 enforced remotely, a user with filesystem access can always bypass them with `--no-verify`. Their
 purpose is **convenience and local policy**, not security.
 
-**Server-side hooks** run on the remote repository when it receives a push. They are triggered by
+**Server-side hooks** run on the [remote](/glossary/) repository when it receives a push. They are triggered by
 The `git-receive-pack` process. Server-side hooks are the only hooks that can be truly enforced,
 Because the remote administrator controls the filesystem. A malicious client cannot bypass a
 Server-side `pre-receive` hook.
 
 ### Hook Discovery
 
-Git discovers hooks through a well-defined search path:
+Git discovers hooks through a well-defined search [path](/glossary/):
 
 1. **`.git/hooks/`**. The default location. When you `git init` a repository, Git populates this
    directory with sample hook scripts (all suffixed with `.sample` so they do not execute). Git only
@@ -84,9 +84,9 @@ A hardcoded list. The naming is not configurable:
 | `prepare-commit-msg` | Client | Before commit message editor    |
 | `commit-msg`         | Client | After message written, pre-save |
 | `post-commit`        | Client | After commit completes          |
-| `pre-rebase`         | Client | Before rebase begins            |
+| `pre-rebase`         | Client | Before [rebase](/glossary/) begins            |
 | `post-checkout`      | Client | After checkout/switch           |
-| `post-merge`         | Client | After merge completes           |
+| `post-merge`         | Client | After [merge](/glossary/) completes           |
 | `pre-push`           | Client | Before push to remote           |
 | `pre-receive`        | Server | Before refs are updated         |
 | `update`             | Server | Once per ref being updated      |
@@ -120,10 +120,10 @@ warning but does **not** abort the operation, the commit or push has already suc
 | `prepare-commit-msg` | `$1`=msg file, `$2`=source (`message`/`template`/`merge`/`squash`/`commit`), `$3`=SHA (if amend) | None                                                                                 | No           | Template manipulation, ticket injection    |
 | `commit-msg`         | `$1`=path to commit message file                                                                 | None                                                                                 | Yes          | Message validation, conventional commits   |
 | `post-commit`        | None                                                                                             | None                                                                                 | No           | Notifications, CI trigger                  |
-| `pre-rebase`         | `$1`=upstream, `$2`=branch being rebased                                                         | None                                                                                 | Yes          | Prevent rebasing protected branches        |
+| `pre-rebase`         | `$1`=upstream, `$2`=[branch](/glossary/) being rebased                                                         | None                                                                                 | Yes          | Prevent rebasing protected branches        |
 | `post-checkout`      | `$1`=prev HEAD, `$2`=new HEAD, `$3`=flag (1=branch, 0=file checkout)                             | None                                                                                 | No           | Environment setup, submodule init          |
 | `post-merge`         | `$1`=flag (1=squash merge)                                                                       | None                                                                                 | No           | Submodule update, dependency install       |
-| `pre-push`           | None                                                                                             | Lines: `&lt;local ref&gt; &lt;local sha1&gt; &lt;remote ref&gt; &lt;remote sha1&gt;` | Yes          | Test suite, prevent force-push to main     |
+| `pre-push`           | None                                                                                             | Lines: `&lt;local ref&gt; &lt;local sha1&gt; &lt;remote ref&gt; &lt;remote sha1&gt;` | Yes          | [Test suite](/glossary/), prevent force-push to main     |
 | `pre-auto-gc`        | None                                                                                             | None                                                                                 | Yes          | Prevent automatic garbage collection       |
 
 </div>
@@ -435,7 +435,7 @@ fi
 ### post-receive
 
 The `post-receive` hook runs after all refs have been updated successfully. It reads the same stdin
-Format as `pre-receive`. This is the standard hook for deployment triggers:
+Format as `pre-receive`. This is the standard hook for [deployment](/glossary/) triggers:
 
 ```bash
 #!/usr/bin/env bash
@@ -467,7 +467,7 @@ echo "Running pre-commit checks..."
 exit 0
 ```
 
-The shebang line matters. If you write `#!/bin/bash`. The hook will fail on systems where bash is Not
+The shebang line matters. If you write `#!/bin/bash`. The hook will fail on systems where [bash](/glossary/) is Not
 at `/bin/bash` (Alpine Linux, for example). Use `#!/usr/bin/env bash` for portability.
 
 ### Python Scripts
@@ -559,7 +559,7 @@ Repository and the operation in progress:
 
 </div>
 
-**Important**: the `PATH` environment variable in hooks is often minimal. If your hook invokes tools
+**Important**: the `PATH` [environment variable](/glossary/) in hooks is often minimal. If your hook invokes tools
 Like `eslint`, `shellcheck` or custom binaries, they may not be found. Either use absolute paths or
 Explicitly set `PATH` at the top of your hook:
 
@@ -572,7 +572,7 @@ export PATH="/usr/local/bin:$HOME/.local/bin:$HOME/.nvm/versions/node/$(ls $HOME
 
 ### The Fundamental Problem
 
-Hooks in `.git/hooks/` are not tracked by Git. They are local to each clone. This means every
+Hooks in `.git/hooks/` are not tracked by Git. They are local to each [clone](/glossary/). This means every
 Developer on a team must manually install and maintain their own hooks. This is unmaintainable at
 Scale. The industry has converged on two solutions: store hooks in the repository and redirect Git
 to them, or use a framework.
@@ -707,7 +707,7 @@ The `pre-commit-hooks` repository provides widely-used, battle-tested hooks:
 | `end-of-file-fixer`                    | Ensures files end with a single newline          | Yes  |
 | `check-yaml`                           | Validates YAML syntax with `pyyaml`              | No   |
 | `check-json`                           | Validates JSON syntax                            | No   |
-| `check-merge-conflict`                 | Detects unresolved merge conflict markers        | No   |
+| `check-merge-conflict`                 | Detects unresolved merge [conflict](/glossary/) markers        | No   |
 | `detect-private-key`                   | Scans for files containing private key material  | No   |
 | `check-added-large-files`              | Rejects files over a configurable size limit     | No   |
 | `check-case-conflict`                  | Detects filename case conflicts (Linux vs macOS) | No   |
@@ -945,7 +945,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- Git fundamentals (add, commit, push, pull)
+- Git fundamentals (add, commit, push, [pull](/glossary/))
 - branching and merging strategies
 - resolving merge conflicts
 - rebasing and cherry-picking

@@ -122,8 +122,8 @@ The CPU is the brain of your system. Tuning it involves adjusting clock speeds, 
 Modern CPUs use dynamic frequency scaling, they automatically boost to higher clocks when thermal and power headroom allows. You can influence this behaviour through several mechanisms:
 
 - **Base clock (BCLK)**, the fundamental clock frequency; typically 100 MHz
-- **Multiplier**, BCLK × multiplier = core clock speed
-- **Voltage (Vcore)**, higher voltage allows higher clocks but increases heat and power
+- **[Multiplier](/glossary/)**, BCLK × multiplier = core clock speed
+- **Voltage ([Vcore](/glossary/))**, higher voltage allows higher clocks but increases heat and power
 - **Load-Line Calibration (LLC)**, compensates for voltage droop under load
 
 ### Intel CPU Tuning
@@ -132,7 +132,7 @@ Intel CPUs use Thermal Velocity Boost (TVB), Turbo Boost Max 3.0, and traditiona
 
 - **Intel XTU**, software-based tuning utility
 - **BIOS settings**, multiplier, voltage, power limits (PL1, PL2, Tau)
-- **Undervolting**, reducing voltage at stock clocks for lower temperatures
+- **[Undervolting](/glossary/)**, reducing voltage at stock clocks for lower temperatures
 
 ### AMD CPU Tuning
 
@@ -186,7 +186,7 @@ For AMD Ryzen, the "sweet spot" is typically DDR4-3600 with CL16 or DDR5-6000 wi
 
 ### Memory Overclocking
 
-Memory overclocking involves:
+Memory [overclocking](/glossary/) involves:
 
 1. Enable XMP/EXPO as a starting point
 2. Increase frequency in small increments (100 MHz for DDR4, 200 MHz for DDR5)
@@ -210,8 +210,8 @@ The GPU is the primary performance component for gaming, 3D rendering, and GPU-a
 
 - **Core clock offset**, increase in 15–25 MHz increments
 - **Memory clock offset**, increase in 50–100 MHz increments
-- **Power limit**, increase to maximum for more headroom
-- **Fan curve**, customise fan speed vs. temperature relationship
+- **[Power limit](/glossary/)**, increase to maximum for more headroom
+- **[Fan curve](/glossary/)**, customise fan speed vs. temperature relationship
 - **Voltage**, increase cautiously; most GPUs have voltage locks
 
 ### AMD GPU Tuning
@@ -316,7 +316,7 @@ Stress testing validates system stability under maximum load. Never consider a s
 
 ### CPU Stress Tests
 
-- **Prime95**, the gold standard for CPU stability testing; use Small FFTs for maximum heat
+- **Prime95**, the gold standard for CPU [stability testing](/glossary/); use Small FFTs for maximum heat
 - **AIDA64**, comprehensive system stress test
 - **Cinebench**, renders a scene; useful for both testing and benchmarking
 - **Intel Burn Test**, extremely demanding; validates absolute stability

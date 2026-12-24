@@ -64,7 +64,7 @@ molecules.
 
 **Net yield per glucose:** 2 ATP, 2 NADH, 2 pyruvate.
 
-**Regulation:** Phosphofructokinase (PFK) is the key regulatory enzyme. It is inhibited by ATP and
+**Regulation:** Phosphofructokinase (PFK) is the key regulatory [enzyme](/glossary/). It is inhibited by ATP and
 Citrate (high energy signals) and activated by AMP and fructose-2,6-bisphosphate.
 
 **Worked Example: ATP yield from glycolysis alone.**
@@ -150,7 +150,7 @@ $\approx 6$.
 **Chemiosmosis:**
 
 The proton gradient ($\mathrm{H^+}$ concentration and charge difference) stores potential energy
-(proton-motive force). $\mathrm{H^+}$ flows back through ATP synthase, driving the synthesis of ATP:
+(proton-motive force). $\mathrm{H^+}$ flows back through ATP synthase, driving the [synthesis](/glossary/) of ATP:
 
 $$
 \mathrm{ADP} + \mathrm{P_i} + n\mathrm{H^+_{\mathrm{out}}} \to \mathrm{ATP} + \mathrm{H_2\mathrm{O}} + n\mathrm{H^+_{\mathrm{in}}}
@@ -696,7 +696,7 @@ bundle-sheath cells); CAM plants use a temporal separation (fixing $\mathrm{CO_2
 
 | Process               | Cellular Respiration                   | Photosynthesis                 |
 | --------------------- | -------------------------------------- | ------------------------------ |
-| Purpose               | Harvest energy from glucose            | Build glucose from light       |
+| [Purpose](/glossary/)               | Harvest energy from glucose            | Build glucose from light       |
 | ETC location          | Inner mitochondrial membrane           | Thylakoid membrane             |
 | ETC final acceptor    | $\mathrm{O_2}$                          | $\mathrm{NADP^+}$               |
 | Proton gradient site  | Intermembrane space                    | Thylakoid lumen                |
@@ -912,7 +912,7 @@ Describe the roles of photosystems I and II in the light-dependent reactions of 
 
 ## Intuition
 
-Living organisms are remarkably organised systems. Cells function as factories with specialised departments, genetics stores the blueprint library, and ecology maps the web of interconnected relationships. Life maintains itself through intricate feedback mechanisms, from molecular pathways within cells to population dynamics across ecosystems. Understanding biology reveals how structure determines function at every level.
+Living organisms are remarkably organised systems. Cells function as factories with specialised departments, genetics stores the blueprint library, and ecology maps the web of interconnected relationships. Life maintains itself through intricate feedback mechanisms, from molecular pathways within cells to population [dynamics](/glossary/) across ecosystems. Understanding biology reveals how structure determines function at every level.
 
 ## Cross-References
 

@@ -41,10 +41,10 @@ The format of the binary dictates how the OS parses and maps the file into virtu
 
 - **Operating Systems:** Windows, EFI (UEFI Bootloaders).
 - **Architecture:**
-- **MS-DOS Stub:** A legacy header ensuring the program prints "This program cannot be run in DOS
+- **MS-DOS [Stub](/glossary/):** A legacy header ensuring the program prints "This program cannot be run in DOS
   mode" if executed on 16-bit DOS.
 - **PE Header:** Contains the "Optional Header" (which is actually mandatory) defining the entry
-  point, stack size, and subsystem (Console vs. GUI).
+  point, [stack](/glossary/) size, and subsystem (Console vs. GUI).
 - **Data Directories:** Pointers to tables like Imports, Exports, and Resources.
 
 ### 3. Mach-O (Mach Object)
@@ -111,12 +111,12 @@ Despite the differences in file headers, all three formats organize C++ content 
   ```
 
 - **Cost:** **Zero on disk.** The binary header states "Reserve 1024 bytes here." The OS Loader
-  allocates zeroed pages in RAM at runtime. Moving large arrays from `.data` to `.bss` is a common
+  allocates zeroed pages in RAM at [runtime](/glossary/). Moving large arrays from `.data` to `.bss` is a common
   optimization to reduce binary size.
 
 ### 4. `.rodata` (Read-Only Data)
 
-- **Content:** Immutable constants.
+- **Content:** [Immutable](/glossary/) constants.
 - **Permissions:** `R` (Read Only).
 - **Name Variations:** `.rdata` (PE), `__TEXT,__const` (Mach-O).
 - **C++ Mapping:**
@@ -178,7 +178,7 @@ _This shows `LOAD` segments, which map sections to memory pages._
  </TabItem>
  <TabItem label="Windows (PE)">
 
-**Tool:** `dumpbin` (Developer Command Prompt)
+**Tool:** `dumpbin` (Developer [Command](/glossary/) Prompt)
 
 1. **View Section Headers:**
 
@@ -227,7 +227,7 @@ Never both simultaneously.
 
 ### 2. Static Initialization Order Fiasco
 
-Code in `.init_array` executes before `main`. The order in which object files populate this array is
+Code in `.init_array` executes before `main`. The order in which [object](/glossary/) files populate this [array](/glossary/) is
 Generally undefined across translation units [N4950 S6.6.3.2].
 
 - **Risk:** If Global A depends on Global B, but A's constructor runs before B's, the program
@@ -250,7 +250,7 @@ non-zero values will bloat the file on disk.
 
 ELF is the dominant binary format on Linux and forms the basis for understanding how the OS
 Interacts with compiled C++ code. Every ELF file begins with an ELF header that identifies the file
-Class (32-bit or 64-bit), endianness, and file type (relocatable, executable, shared object, or core
+[Class](/glossary/) (32-bit or 64-bit), endianness, and file type (relocatable, executable, shared object, or core
 Dump).
 
 ### The ELF Header
@@ -281,11 +281,11 @@ Randomization (ASLR) for executables.
 
 These are two orthogonal views of the same binary data:
 
-- **Section Headers** are used by the **linker** and debugger. They describe logical groupings of
+- **Section Headers** are used by the **linker** and [debugger](/glossary/). They describe logical groupings of
   data (code, read-only data, debug info, symbol tables). Section headers are not loaded into memory
   at runtime and can be stripped without affecting execution.
 - **Program Headers** are used by the **OS loader**. They describe contiguous memory segments
-  (`PT_LOAD`) that must be mapped into the process address space. Each `PT_LOAD` entry specifies the
+  (`PT_LOAD`) that must be mapped into the [process](/glossary/) address space. Each `PT_LOAD` entry specifies the
   virtual address, file offset, size in the file, and size in memory (for `.bss`).
 
 ```bash
@@ -331,12 +331,12 @@ And `.bss` share a `PT_LOAD` segment mapped as Read+Write.
 
 ### The `.eh_frame` Section
 
-This section contains **exception handling frame information** -- the data required for C++ stack
+This section contains **[exception](/glossary/) handling frame information** -- the data required for C++ stack
 Unwinding during exception propagation and for debuggers to walk the call stack. It is present even
 in `-fno-exceptions` builds because it is used by `std::terminate` and signal handlers.
 
 - **Format:** DWARF Call Frame Information (CFI).
-- **Size impact:** Can be 5-15% of binary size. The `.eh_frame_hdr` section provides a binary search
+- **Size impact:** Can be 5-15% of binary size. The `.eh_frame_hdr` section provides a [binary search](/glossary/)
   index for faster unwinding.
 - **Stripping:** `strip` removes `.symtab` and `.debug_*` sections but preserves `.eh_frame` because
   the runtime needs it.
@@ -346,7 +346,7 @@ in `-fno-exceptions` builds because it is used by `std::terminate` and signal ha
 These sections implement **dynamic linking** at runtime:
 
 - **GOT (Global Offset Table):** An array of pointers, one per external symbol. Initially points to
-  the PLT stub. After resolution, points to the actual function/data.
+  the PLT stub. After resolution, points to the actual [function](/glossary/)/data.
 - **PLT (Procedure Linkage Table):** Code stubs that jump through the GOT. On first call, the stub
   invokes the dynamic loader to resolve the symbol and patch the GOT entry.
 
@@ -452,7 +452,7 @@ target_link_options(app PRIVATE /DELAYLOAD:myplugin.dll)
 
 ### Thread-Local Storage (TLS)
 
-Both ELF and PE have dedicated sections for thread-local variables declared with `thread_local` or
+Both ELF and PE have dedicated sections for [thread](/glossary/)-local variables declared with `thread_local` or
 `__declspec(thread)`:
 
 - **ELF:** `.tbss` (uninitialized TLS), `.tdata` (initialized TLS). Access via the `fs` or `gs`
@@ -466,7 +466,7 @@ The TLS model affects performance:
 | :----------------- | :------------------------------------------------------ | :------------------------------------ |
 | **Global Dynamic** | General case, works for shared libraries and `dlopen`   | Two memory accesses (GOT + TLS block) |
 | **Initial Exec**   | Faster, but the TLS block address is known at load time | One memory access                     |
-| **Local Exec**     | Fastest, TLS block address is a compile-time constant   | Direct offset from `fs/gs`            |
+| **Local Exec**     | Fastest, TLS block address is a compile-time [constant](/glossary/)   | Direct offset from `fs/gs`            |
 
 </div>
 
@@ -476,7 +476,7 @@ target_compile_options(app PRIVATE -ftls-model=initial-exec)
 ```
 
 Use `initial-exec` for performance-critical `thread_local` variables in executables. It breaks if
-the variable is accessed from a dynamically loaded shared library
+the [variable](/glossary/) is accessed from a dynamically loaded shared library
 ---
 
 ## Mach-O Structure in Depth
@@ -529,7 +529,7 @@ Execution.
 | `.debug_info`   | Core debug info (type descriptions, variable locations)                  |
 | `.debug_abbrev` | Abbreviation tables for `.debug_info`                                    |
 | `.debug_line`   | Source file/line number mappings                                         |
-| `.debug_str`    | String literals (file paths, variable names)                             |
+| `.debug_str`    | [String](/glossary/) literals (file paths, variable names)                             |
 | `.debug_frame`  | Call frame information for unwinding (`.eh_frame` is the runtime subset) |
 
 </div>

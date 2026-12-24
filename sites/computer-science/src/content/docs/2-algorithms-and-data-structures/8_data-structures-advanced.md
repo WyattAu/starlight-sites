@@ -22,22 +22,22 @@ categories:
 
 ## Intuition
 
-Advanced data structures solve fundamental problems with provable performance guarantees. Red-black trees maintain balance through colour invariants and rotations, guaranteeing logarithmic operations. AVL trees use height differences for stricter balancing. B-trees optimise for disk access by maximising branching factor. Skip lists achieve probabilistic balancing through layered linked lists. Hash tables provide constant-time average-case operations through careful hash function design and collision resolution strategies. Understanding the tradeoffs between these structures guides appropriate selection for specific use cases.
+Advanced data structures solve fundamental problems with provable performance guarantees. Red-black trees maintain balance through colour invariants and rotations, guaranteeing logarithmic operations. AVL trees use height differences for stricter balancing. B-trees optimise for disk access by maximising branching factor. Skip lists achieve probabilistic balancing through layered linked lists. Hash tables provide constant-time average-case operations through careful [hash function](/glossary/) design and [collision](/glossary/) resolution strategies. Understanding the tradeoffs between these structures guides appropriate selection for specific use cases.
 
 ## 1. Balanced Search Trees
 
 ### 1.1 Red-Black Trees
 
-A **red-black tree** is a self-balancing BST satisfying five invariants:
+A **[red-black tree](/glossary/)** is a self-balancing BST satisfying five invariants:
 
-1. Every node is either red or black.
+1. Every [node](/glossary/) is either red or black.
 2. The root is black.
 3. Every leaf (NIL sentinel) is black.
 4. If a node is red, both its children are black (no two consecutive reds on any path).
 5. For every node, all simple paths from the node to descendant leaves contain the same number of
    black nodes. This number is the **black-height** of the node.
 
-**Theorem 1.1.** A red-black tree with $n$ internal nodes has height $h \leq 2 \log_2(n + 1)$.
+**Theorem 1.1.** A red-black [tree](/glossary/) with $n$ internal nodes has height $h \leq 2 \log_2(n + 1)$.
 
 _Proof._ By invariant 4, on any path from root to leaf, at most half the nodes (rounded up) can be
 red. So the length of any root-to-leaf path is at most twice the black-height $bh$ of the root. We
@@ -183,7 +183,7 @@ consecutive reds. Root is black.
 Deletion is more complex than insertion. The key difficulty arises when removing a black node, which
 changes the black-height of paths.
 
-**Algorithm outline:**
+**[Algorithm](/glossary/) outline:**
 
 1. Perform standard BST deletion. If the removed node $y$ is black, let $x$ be the node that
    replaces $y$ in its position. The "extra black" is pushed onto $x$.
@@ -422,7 +422,7 @@ A **B+ tree** is a variant of the B-tree where:
 
 1. All data records (key-value pairs) are stored in leaf nodes only.
 2. Internal nodes store only keys for routing.
-3. Leaf nodes are linked together in a linked list (in sorted order).
+3. Leaf nodes are linked together in a [linked list](/glossary/) (in sorted order).
 
 **Advantages over B-trees:**
 
@@ -442,7 +442,7 @@ height $h \leq \lceil \log_d(n) \rceil + 1$.
 | Data storage          | All nodes                | Leaf nodes only              |
 | Internal node content | Keys + data              | Keys only                    |
 | Leaf linking          | No                       | Yes (linked list)            |
-| Range query           | Multiple tree traversals | Single traversal + leaf scan |
+| Range [query](/glossary/)           | Multiple tree traversals | Single traversal + leaf scan |
 | Fan-out               | Lower                    | Higher                       |
 | Height                | Higher                   | Lower                        |
 | Use case              | General-purpose          | Databases, file systems      |
@@ -457,12 +457,12 @@ verify which convention the question or textbook uses.
 
 ### 1.3 Tries and Prefix Trees
 
-A **trie** (from "retrieval") is a tree data structure for storing strings. Each node represents a
+A **trie** (from "retrieval") is a tree [data structure](/glossary/) for storing strings. Each node represents a
 prefix, and edges are labelled with characters.
 
 **Definition.** A trie for a set of strings over alphabet $\Sigma$ is a rooted tree where:
 
-1. Each edge is labelled with a character from $\Sigma$.
+1. Each [edge](/glossary/) is labelled with a character from $\Sigma$.
 2. Each node represents the string formed by the concatenation of edge labels from the root to that
    node.
 3. A node is marked as a "terminal" node if the string it represents is in the stored set.
@@ -471,7 +471,7 @@ prefix, and edges are labelled with characters.
 
 <div class="table-wrap">
 
-| Operation     | Time Complexity | Notes                         |
+| Operation     | Time [Complexity](/glossary/) | Notes                         |
 | ------------- | --------------- | ----------------------------- |
 | Insert        | $O(L)$          | $L$ = length of string        |
 | Search        | $O(L)$          | Exact match                   |
@@ -571,7 +571,7 @@ called **splaying**.
 $O\left(\sum_{i} \left(1 + \log \frac{W}{w_i}\right)\right)$ where $W = \sum_i w_i$ is the total
 access count and $w_i$ is the number of accesses of the $i$-th element.
 
-This means splay trees are asymptotically as fast as a static optimal binary search tree for any
+This means splay trees are asymptotically as fast as a static optimal [binary search](/glossary/) tree for any
 access sequence.
 
 **Theorem 1.9 (Static Finger).** The total access time is
@@ -850,7 +850,7 @@ sequence, but individual operations can be $O(n)$.
 
 ### 2.1 Binomial Heaps
 
-A **binomial heap** is a collection of binomial trees satisfying the heap property. It supports
+A **binomial [heap](/glossary/)** is a collection of binomial trees satisfying the heap property. It supports
 merge in $O(\log n)$ and insert, extract-min, and decrease-key in $O(\log n)$.
 
 **Binomial tree $B_k$.** Defined recursively: $B_0$ is a single node. $B_k$ is formed by linking two
@@ -940,7 +940,7 @@ cut a subtree from its parent and add it to the root list ("cascading cut").
 
 **Lazy merging.** Two heaps are merged by concatenating their root lists in $O(1)$ time.
 
-**Consolidation.** During extract-min, all roots are combined by degree using an array. Trees of the
+**Consolidation.** During extract-min, all roots are combined by degree using an [array](/glossary/). Trees of the
 same degree are linked.
 
 **Theorem 2.2.** The amortised cost of extract-min is $O(D(n))$ where $D(n)$ is the maximum degree
@@ -1025,7 +1025,7 @@ For massive graphs that do not fit in memory:
 
 - **CSR (Compressed Sparse Row):** Two arrays: `offsets` (size $|V|+1$) and `neighbours` (size
   $2|E|$). `offsets[i]` to `offsets[i+1]-1` gives the range of neighbours for vertex $i$. Space:
-  $O(V + E)$ Cache-friendly.
+  $O(V + E)$ [Cache](/glossary/)-friendly.
 - **WebGraph framework:** Compresses web graphs using gap encoding, reference chains, and interval
   encoding. Achieves 2--3 bits per edge for typical web graphs.
 
@@ -1135,7 +1135,7 @@ A **segment tree** stores an array $A[1..n]$ and supports:
 - Range query: compute $\mathrm{combine}(A[l], A[l+1], \ldots, A[r])$ for any associative operation
   (sum, min, max, gcd). $O(\log n)$.
 
-**Structure.** A binary tree where:
+**Structure.** A [binary tree](/glossary/) where:
 
 - The root represents the range $[1, n]$.
 - Each internal node represents a sub-range, split in half between its children.
@@ -1146,7 +1146,7 @@ A **segment tree** stores an array $A[1..n]$ and supports:
 **Theorem 5.2.** A segment tree on $n$ elements uses $O(n)$ space and supports point update and
 range query in $O(\log n)$ time each.
 
-_Proof._ The segment tree is a complete binary tree of height $\lceil \log_2 n \rceil$. The number
+_Proof._ The segment tree is a [complete binary tree](/glossary/) of height $\lceil \log_2 n \rceil$. The number
 of nodes is at most $2 \cdot 2^{\lceil \log_2 n \rceil + 1} \leq 4n$. Each update or query visits at
 most $2 \log_2 n$ nodes (one per level, on each side). $\blacksquare$
 
@@ -1196,7 +1196,7 @@ A **Fenwick tree** (BIT) is a space-efficient alternative to the segment tree fo
 and point updates.
 
 **Structure.** An array `BIT[1..n]` where `BIT[i]` stores the sum of a specific range ending at
-index $i$. The range is determined by the lowest set bit of $i$: if $\mathrm{lsb}(i) = 2^k$ Then
+[index](/glossary/) $i$. The range is determined by the lowest set bit of $i$: if $\mathrm{lsb}(i) = 2^k$ Then
 `BIT[i]` stores the sum of $A[i - 2^k + 1..i]$.
 
 **Operations:**
@@ -1355,7 +1355,7 @@ A good potential function satisfies:
 | -------------- | ------------------------------------------------------------------ |
 | Dynamic array  | $\Phi = 2 \cdot \mathrm{num} - \mathrm{size}$ (credit per element) |
 | Binary counter | $\Phi =$ number of 1-bits                                          |
-| Stack          | $\Phi =$ number of elements                                        |
+| [Stack](/glossary/)          | $\Phi =$ number of elements                                        |
 | Splay tree     | $\Phi = \sum_x \log(\mathrm{size}(x))$                             |
 | Union-Find     | $\Phi$ based on node levels                                        |
 
@@ -1677,7 +1677,7 @@ Query version 0, range [0,2]: $3 + 1 + 4 = 8$. Query version 1, range [0,2]: $3 
 
 ### 10.3 Functional Queues (Batched)
 
-A **functional queue** supports enqueue and dequeue in $O(1)$ amortised time using two stacks (a
+A **functional [queue](/glossary/)** supports enqueue and dequeue in $O(1)$ amortised time using two stacks (a
 technique due to Okasaki).
 
 **Structure:** Two lists: `front` (for dequeue) and `rear` (for enqueue).
@@ -1857,7 +1857,7 @@ If you get this wrong, revise: Section 6.3.
 
 ## Common Pitfalls
 
-- **Confusing average and worst-case complexity.** Quicksort: average $O(n \log n)$, worst case
+- **Confusing average and [worst-case complexity](/glossary/).** Quicksort: average $O(n \log n)$, worst case
   $O(n^2)$. **Fix:** Always state which case; worst case is the guaranteed upper bound.
 - **Wrong BST deletion.** Deleting a node with two children requires finding the in-order successor
   (or predecessor), not removing the node. **Fix:** Replace the node with its in-order successor,
@@ -1880,7 +1880,7 @@ $\blacksquare$
 
 ### Example 2: Hash table collision
 
-**Problem.** A hash table of size 7 uses linear probing. Insert keys 10, 22, 31, 4, 15, 28, 17 with
+**Problem.** A [hash table](/glossary/) of size 7 uses linear probing. Insert keys 10, 22, 31, 4, 15, 28, 17 with
 hash function $h(k) = k \bmod 7$.
 
 **Solution.** $h(10)=3$: slot 3. $h(22)=1$: slot 1. $h(31)=3$: collision, slot 4. $h(4)=4$:
@@ -1914,7 +1914,7 @@ flowchart TD
 
 ## Summary
 
-- Sorting: merge sort $O(n \log n)$ guaranteed; quicksort $O(n \log n)$ average; heap sort
+- Sorting: [merge sort](/glossary/) $O(n \log n)$ guaranteed; quicksort $O(n \log n)$ average; heap sort
   $O(n \log n)$ in-place.
 - Searching: linear $O(n)$, binary $O(\log n)$, hash $O(1)$ average.
 - Data structures: arrays, linked lists, stacks, queues, trees, hash tables, heaps, graphs.

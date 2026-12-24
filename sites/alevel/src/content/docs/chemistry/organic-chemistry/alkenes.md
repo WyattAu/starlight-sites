@@ -57,7 +57,7 @@ alkenes: **electrophilic addition**.
    bond between one alkene carbon and the electrophile. The other carbon becomes a carbocation.
 2. A nucleophile attacks the carbocation, forming the final product.
 
-The rate-determining step is step 1 (formation of the carbocation). The stability of the carbocation
+The [rate-determining step](/glossary/) is step 1 (formation of the carbocation). The stability of the carbocation
 Intermediate determines the regiochemistry of the reaction.
 
 ### Addition of Hydrogen Halides (HX)

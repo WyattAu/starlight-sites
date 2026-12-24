@@ -1465,7 +1465,7 @@ Gene expression can also be regulated after transcription:
 1. **Alternative splicing**: different exons are included or excluded from the mRNA, producing
    different protein isoforms from the same gene.
 2. **mRNA stability**: the 3' UTR (untranslated region) of mRNA contains sequences that affect its
-   half-life. AU-rich elements (AREs) in the 3' UTR promote rapid degradation.
+   [half-life](/glossary/). AU-rich elements (AREs) in the 3' UTR promote rapid degradation.
 3. **miRNA regulation**: microRNAs bind to complementary sequences in the 3' UTR of target mRNAs,
    either inhibiting translation or promoting mRNA degradation.
 4. **RNA editing**: enzymes (e.g., ADAR) change specific nucleotides in the mRNA after

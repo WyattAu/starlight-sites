@@ -468,7 +468,7 @@ implementation, and key applications.
 **Key concepts include:**
 
 - command-line fundamentals
-- file permissions and ownership
+- file permissions and [ownership](/glossary/)
 - process management
 - shell scripting with bash
 - package management

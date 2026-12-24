@@ -14,7 +14,7 @@ import { flashcardData } from '@/data/flashcards/rust/flashcards-rust-basics-dat
 
 ## Rust -- Fundamentals Flashcards
 
-30 interactive flashcards covering core Rust concepts from ownership and borrowing to macros and
+30 interactive flashcards covering core Rust concepts from [ownership](/glossary/) and [borrowing](/glossary/) to macros and
 unsafe. Press Space to flip, rate 1-4.
 
 ---
@@ -29,13 +29,13 @@ unsafe. Press Space to flip, rate 1-4.
 
 - **Traits**: define shared behaviour (like interfaces). `trait Animal { fn speak(&self); }`. Trait objects (`dyn Animal`) enable dynamic dispatch; static dispatch uses generics.
 
-- **Enums and Pattern Matching**: `enum Shape { Circle(f64), Rectangle(f64, f64) }`. `match` exhaustively handles all variants. Enums with data are sum types (algebraic data types).
+- **Enums and [Pattern Matching](/glossary/)**: `enum Shape { Circle(f64), Rectangle(f64, f64) }`. `match` exhaustively handles all variants. Enums with data are sum types (algebraic data types).
 
 - **Error Handling**: `Result<T, E>` for recoverable errors; `panic!` for unrecoverable. The `?` operator propagates errors up the call stack. No exceptions.
 
 ## Intuition
 
-Rust achieves memory safety without a garbage collector through its ownership system: every value has exactly one owner, and when that owner goes out of scope, the value is dropped. Borrowing lets you use a value without taking ownership, immutable borrows (`&T`) allow simultaneous read access, while mutable borrows (`&mut T`) grant exclusive write access. The compiler enforces these rules at compile time, catching data races, dangling pointers, and use-after-free before the code ever runs. Zero-cost abstractions mean you pay no runtime penalty for using high-level features.
+Rust achieves memory safety without a garbage collector through its ownership system: every value has exactly one owner, and when that owner goes out of scope, the value is dropped. Borrowing lets you use a value without taking ownership, immutable borrows (`&T`) allow simultaneous read access, while mutable borrows (`&mut T`) grant exclusive write access. The compiler enforces these rules at compile time, catching [data races](/glossary/), dangling pointers, and use-after-free before the code ever runs. Zero-cost abstractions mean you pay no runtime penalty for using high-level features.
 
 ## Common Pitfalls
 
@@ -54,4 +54,4 @@ Rust achieves memory safety without a garbage collector through its ownership sy
 - **[Rust Practice](/rust/practice-rust-basics/):** Auto-graded problems testing ownership, borrowing, and concurrency concepts.
 - **[Go Concurrency](https://go.wyattau.com/concurrency/channels/):** Channel-based concurrency patterns compared to Rust's ownership model.
 - **[Haskell Types](https://haskell.wyattau.com/01-basics/1_types-and-functions/):** Type system fundamentals that Rust's traits and generics build upon.
-- **[Swift Value Types](/swift/flashcards-swift-basics/):** Value semantics and memory safety without garbage collection.
+- **[Swift Value Types](/swift/flashcards-swift-basics/):** Value semantics and memory safety without [garbage collection](/glossary/).

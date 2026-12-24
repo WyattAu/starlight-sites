@@ -23,12 +23,12 @@ categories:
 
 ## AP Biology
 
-Comprehensive revision notes for AP Biology, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Biology, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
 These notes cover the full AP Biology curriculum, from the molecular level through to ecosystems and
 evolution. Each topic page includes key definitions, detailed explanations, and worked examples to
-help you prepare for both the multiple-choice and free-response sections of the AP exam. The content
+help you prepare for both the multiple-choice and free-response sections of the [AP exam](/glossary/). The content
 is structured around the College Board's four Big Ideas to help you build connections between
 topics.
 
@@ -43,14 +43,14 @@ topics.
 ## Topics Covered
 
 - **Chemistry of Life**, water properties, macromolecules (carbohydrates, lipids, proteins, nucleic
-  acids), enzyme structure and function
+  acids), [enzyme](/glossary/) structure and function
 - **Cell Structure and Function**, prokaryotic vs eukaryotic cells, organelles, cell membrane
   transport, cell communication
 - **Cellular Energetics**, photosynthesis, cellular respiration, ATP, coupled reactions, energy
   flow
-- **Heredity**, meiosis, Mendelian genetics, non-Mendelian inheritance, chromosomal inheritance,
+- **Heredity**, [meiosis](/glossary/), Mendelian genetics, non-Mendelian inheritance, chromosomal inheritance,
   genetic engineering
-- **Natural Selection**, evidence for evolution, Hardy-Weinberg equilibrium, phylogeny, speciation,
+- **[Natural Selection](/glossary/)**, [evidence](/glossary/) for evolution, Hardy-Weinberg [equilibrium](/glossary/), phylogeny, [speciation](/glossary/),
   adaptive radiation
 
 ## How to Use These Notes
@@ -71,7 +71,7 @@ topics.
 - Work through past free-response questions under timed conditions and compare your answers against
   the scoring guidelines
 - Review the required investigations and be prepared to describe experimental design, variables, and
-  data analysis techniques
+  data [analysis](/glossary/) techniques
 - Build a personal glossary of key terms with precise definitions; many multiple-choice questions
   test subtle distinctions between related concepts
 - Form study groups to discuss and teach concepts, teaching others is one of the most effective
@@ -100,7 +100,7 @@ Each page in this section includes:
 
 - **Definitions**: Clear, precise explanations of key concepts
 - **Worked Examples**: Step-by-step solutions with annotations
-- **Practice Questions**: Examination-style questions with detailed solutions
+- **Practice Questions**: Examination-[style](/glossary/) questions with detailed solutions
 - **Common Pitfalls**: Errors to avoid and how to fix them
 - **Exam Tips**: Strategies for maximising marks
 

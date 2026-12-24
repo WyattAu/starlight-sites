@@ -20,14 +20,14 @@ categories:
 
 ## Classes
 
-Classes in Kotlin are declared with the `class` keyword. They are final by default -- use `open` to
-Allow inheritance.
+Classes in [Kotlin](/glossary/) are declared with the `class` keyword. They are final by default -- use `open` to
+Allow [inheritance](/glossary/).
 
 ```kotlin
 class User(val name: String, var age: Int)
 ```
 
-This single line declares a class with a primary constructor, two properties (`name` is read-only,
+This single line declares a class with a [primary constructor](/glossary/), two properties (`name` is read-only,
 `age` is mutable), and no body.
 
 ### Primary Constructor
@@ -65,7 +65,7 @@ class Person(val name: String) {
 }
 ```
 
-Every secondary constructor must delegate to the primary constructor (or another secondary
+Every [secondary constructor](/glossary/) must delegate to the primary constructor (or another secondary
 Constructor that eventually delegates to the primary). This ensures properties are initialized
 Exactly once.
 
@@ -259,7 +259,7 @@ fun handle(result: Result<String>) {
 }
 ```
 
-In Kotlin 1.5+, sealed class subclasses can be defined in the same package but not necessarily the
+In Kotlin 1.5+, [sealed class](/glossary/) subclasses can be defined in the same package but not necessarily the
 Same file. In Kotlin 1.7+, sealed interfaces are supported.
 
 ## Enum Classes
@@ -330,11 +330,11 @@ val listener = object : MouseAdapter() {
 ```
 
 Anonymous objects used as local variables have an anonymous type. If you need to pass the object
-outside its declaration scope, declare the type explicitly or use an interface.
+outside its declaration scope, declare the type explicitly or use an [interface](/glossary/).
 
 ## Companion Objects
 
-A companion object is an object declaration tied to a class. Members declared in it are accessed via
+A [companion object](/glossary/) is an [object declaration](/glossary/) tied to a class. Members declared in it are accessed via
 the class name -- analogous to Java static members.
 
 ```kotlin
@@ -408,13 +408,13 @@ implementation, and key applications.
 
 ## Intuition
 
-Kotlin classes are blueprints for objects, final by default to prevent accidental inheritance. The primary constructor is declared in the class header and can declare properties directly. Data classes are auto-generators for data carriers -- the compiler produces equals, hashCode, toString, copy, and destructuring functions from the property list. Sealed classes restrict inheritance to a known set of subtypes, enabling exhaustive when expressions that the compiler checks at compile time. Object declarations create thread-safe singletons. Companion objects provide static-like members tied to a class, and they can implement interfaces just like any other object.
+Kotlin classes are blueprints for objects, final by default to prevent accidental inheritance. The primary constructor is declared in the class header and can declare properties directly. Data classes are auto-generators for data carriers -- the compiler produces equals, hashCode, toString, copy, and destructuring functions from the property [list](/glossary/). Sealed classes restrict inheritance to a known set of subtypes, enabling exhaustive when expressions that the compiler checks at compile time. Object declarations create thread-safe singletons. Companion objects provide static-like members tied to a class, and they can implement interfaces just like any other object.
 
 ## Cross-References
 
 - [Types and Variables](/basics/types-and-variables/) -- val vs var and nullable types
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
-- [Coroutines](/intermediate/coroutines/) -- object declarations as coroutine scopes
+- [Coroutines](/intermediate/coroutines/) -- object declarations as [coroutine](/glossary/) scopes
 
 ## Related in this track
 

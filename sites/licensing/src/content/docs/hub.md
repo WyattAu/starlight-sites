@@ -46,7 +46,7 @@ categories:
 
 Software licensing determines what you can do with code, who can use it, modify it, distribute it, and under what conditions. For developers, understanding licensing is not optional. Choosing the wrong license for your project can inadvertently prevent adoption. Using code under the wrong license can result in legal liability. Ignoring license obligations can lead to lawsuits and damaged reputations.
 
-This hub page maps every resource on this site. The guides cover the major open-source licenses (GPL, MIT, Apache, BSD), the philosophy and legal mechanics of copyleft versus permissive licensing, license compatibility and dual licensing, and practical compliance guidance. Whether you are choosing a license for your own project or ensuring compliance when using open-source dependencies, these resources provide the knowledge you need.
+This hub page maps every resource on this site. The guides cover the major open-source licenses (GPL, MIT, Apache, BSD), the philosophy and legal mechanics of [copyleft](/glossary/) versus permissive licensing, [license compatibility](/glossary/) and [dual licensing](/glossary/), and practical compliance guidance. Whether you are choosing a license for your own project or ensuring compliance when using open-source dependencies, these resources provide the knowledge you need.
 
 ## Table of Contents
 
@@ -110,7 +110,7 @@ Open-source licenses grant broad permissions to use, modify, and distribute soft
 
 ### MIT License
 
-The MIT License is the most permissive major open-source license. It grants nearly unrestricted rights to use, modify, and distribute the software.
+The [MIT License](/glossary/) is the most permissive major open-source license. It grants nearly unrestricted rights to use, modify, and distribute the software.
 
 **Key terms:**
 
@@ -135,7 +135,7 @@ The Apache License is permissive like MIT but includes additional provisions for
 
 - Grants patent rights from contributors
 - Requires notice of modifications
-- Includes a patent grant that protects users from patent claims
+- Includes a [patent grant](/glossary/) that protects users from patent claims
 - Must include copyright, patent, trademark, and attribution notices
 
 **When to use Apache 2.0:**
@@ -149,7 +149,7 @@ The Apache License is permissive like MIT but includes additional provisions for
 
 ### BSD Licenses
 
-The BSD licenses are permissive licenses similar to MIT. There are several variants:
+The [BSD licenses](/glossary/) are permissive licenses similar to MIT. There are several variants:
 
 **2-Clause BSD (Simplified):**
 
@@ -229,13 +229,13 @@ The AGPL is the strongest copyleft license. It extends GPL to cover software use
 
 ### Mozilla Public License (MPL)
 
-The MPL is a weak copyleft license that applies at the file level.
+The MPL is a [weak copyleft](/glossary/) license that applies at the file level.
 
 **Key terms:**
 
 - Modifications to MPL-licensed files must be released under MPL
 - Can be combined with code under other licenses
-- Each file has its own license header
+- Each file has its own [license header](/glossary/)
 
 **When to use MPL:**
 
@@ -348,7 +348,7 @@ Not all software is open source. Understanding other licensing models is essenti
 
 These licenses provide access to source code but do not meet the Open Source Definition:
 
-- **BSL (Business Source License)**, source available, converts to open source after a period
+- **[BSL (Business Source License)](/glossary/)**, source available, converts to open source after a period
 - **Elastic License 2.0**, source available but restricts SaaS and competitive use
 - **Server Side Public License (SSPL)**, MongoDB's license; requires SaaS providers to release their entire stack
 
@@ -389,7 +389,7 @@ Compliance means following the terms of every license that applies to your softw
 
 ### For Users of Open-Source Software
 
-- **Include copyright notices**, every permissive license requires this
+- **Include copyright notices**, every [permissive license](/glossary/) requires this
 - **Include license text**, distribute the full license text with your software
 - **Document modifications**, some licenses require you to note changes
 - **Disclose source code**, copyleft licenses require source availability
@@ -427,7 +427,7 @@ Check the project's LICENSE file. You must contribute under the same license or 
 
 ### Scenario 4: Using Code from Stack Overflow
 
-Code posted on Stack Overflow is licensed under CC BY-SA 4.0, which requires attribution and share-alike. This is different from most software licenses and can create compatibility issues.
+Code posted on Stack Overflow is licensed under [CC BY](/glossary/)-SA 4.0, which requires attribution and [share-alike](/glossary/). This is different from most software licenses and can create compatibility issues.
 
 ### Scenario 5: Enterprise Software Development
 

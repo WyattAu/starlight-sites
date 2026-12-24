@@ -23,7 +23,7 @@ categories:
 
 Specialization allows you to provide alternative implementations for specific sets of template
 Arguments. **Full specialization** replaces the primary template entirely for a specific type, while
-**partial specialization** provides a pattern-matched alternative that the compiler selects using
+**partial specialization** provides a pattern-matched alternative that the [compiler](/glossary/) selects using
 Partial ordering rules.
 
 ## Full Specialization
@@ -67,8 +67,8 @@ int main() {
 ```
 
 :::caution
-They must be declared in the same namespace as the primary template. If you fully specialize a
-Function template, you must specialize every overload that participates in overload resolution.
+They must be declared in the same [namespace](/glossary/) as the primary template. If you fully specialize a
+[Function](/glossary/) template, you must specialize every overload that participates in overload resolution.
 :::
 
 ### Full Specialization of Function Templates
@@ -230,13 +230,13 @@ int main() {
 
 ### Formal Partial Ordering Algorithm
 
-The partial ordering algorithm [N4950 S13.7.5.5/2] works by **synthetic substitution**:
+The partial ordering [algorithm](/glossary/) [N4950 S13.7.5.5/2] works by **synthetic substitution**:
 
 1. Given two partial specializations $A$ and $B$ that both match a given set of template arguments,
    the compiler attempts to determine which is "more specialized."
 
 2. To test whether $A$ is at least as specialized as $B$ The compiler replaces each template
-   parameter of $A$ with a **unique synthetic type** and checks whether the resulting pattern
+   [parameter](/glossary/) of $A$ with a **unique synthetic type** and checks whether the resulting pattern
    matches $B$. If it does, $A$ is at least as specialized as $B$.
 
 3. The compiler then performs the same test in the other direction: replace each template parameter
@@ -467,7 +467,7 @@ int main() {
 ### Template Template Parameter Matching (C++17)
 
 C++17 relaxed the rules for template template parameter matching [N4950 S13.3.3]. Previously, a
-Template template parameter had to match the exact parameter list of the template argument
+Template template parameter had to match the exact parameter list of the template [argument](/glossary/)
 (including default arguments). C++17 allows a template template parameter with fewer parameters than
 the template argument, as long as the parameters are deducible:
 
@@ -682,7 +682,7 @@ int main() {
 
 ## Specialization of Member Templates
 
-Member templates (template members of a class template) can be fully or partially specialized
+Member templates (template members of a [class](/glossary/) template) can be fully or partially specialized
 Independently of the enclosing class template. This is useful for providing type-specific
 Implementations of individual member functions:
 
@@ -822,14 +822,14 @@ int main() {
 
 **Template specialization is like a custom recipe for a specific ingredient:** The general template is the base recipe that works for most ingredients. A specialization is a custom version for a specific ingredient, like a special cake recipe for chocolate that uses cocoa powder instead of vanilla. Full specialization replaces the entire template for a specific type, while partial specialization narrows the template for a category of types (like "all pointers" or "all pairs").
 
-**Why it matters:** Specialization lets you optimize for specific types while keeping the general interface. `std::vector<bool>` is a specialization that packs bits instead of using individual bools. `std::hash` specializations let you use custom types as unordered map keys. Without specialization, you'd need separate classes for each type-specific behavior.
+**Why it matters:** Specialization lets you optimize for specific types while keeping the general [interface](/glossary/). `std::vector<bool>` is a specialization that packs bits instead of using individual bools. `std::hash` specializations let you use custom types as unordered map keys. Without specialization, you'd need separate classes for each type-specific behavior.
 
 **The key insight:** Full specialization replaces the entire template for a specific type; partial specialization narrows it for a category of types, both enable type-specific optimizations.
 
 ## Common Pitfalls
 
 1. **Partial specializations of function templates are not allowed.** You can only partially
-   specialize class templates and variable templates. For functions, use overloading instead. This
+   specialize class templates and [variable](/glossary/) templates. For functions, use overloading instead. This
    is a fundamental asymmetry in the language [N4950 S13.7.5/5].
 
 2. **Specialization must be visible at the point of use.** If you specialize a template in a
@@ -878,9 +878,9 @@ theory, practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## Worked Examples
 

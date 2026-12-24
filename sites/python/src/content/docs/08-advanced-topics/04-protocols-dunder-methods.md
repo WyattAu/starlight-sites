@@ -18,11 +18,11 @@ description: "Python' s data model defines a set of protocols that objects can i
 ## Data Model Protocols
 
 Python's data model defines a set of protocols that objects can implement to integrate with built-in
-Operations. These are invoked by the interpreter, not called directly.
+Operations. These are invoked by the [interpreter](/glossary/), not called directly.
 
 ### \_\_init\_\_ and \_\_new\_\_
 
-`__new__` creates the instance (controls object creation). `__init__` initializes it (controls
+`__new__` creates the instance (controls [object](/glossary/) creation). `__init__` initializes it (controls
 Object initialization):
 
 ```python
@@ -184,7 +184,7 @@ print(sorted([v2, v1]))  # [SemanticVersion(1, 2, 3), SemanticVersion(2, 0, 0)]
 ### Returning NotImplemented
 
 Always return `NotImplemented` (not raise `NotImplementedError`) when the other operand is an
-Unsupported type. This allows Python to try the reflected operation on the other operand:
+Unsupported [type](/glossary/). This allows Python to try the reflected operation on the other operand:
 
 ```python
 class Meter:
@@ -899,7 +899,7 @@ practical implementation, and key applications.
 
 ## Intuition
 
-Protocols are Python's structural subtyping system: if an object has the right methods, it satisfies the protocol, regardless of its class. Think of protocols as job descriptions: if your object can do the job, it qualifies. Dunder methods (double underscore methods like `__len__`, `__getitem__`, `__iter__`) let your objects work with Python's built-in syntax. `__repr__` defines how your object is printed, `__eq__` defines equality, and `__add__` enables the `+` operator. Together, protocols and dunders make Python's duck typing explicit and checkable.
+Protocols are Python's structural subtyping system: if an object has the right methods, it satisfies the protocol, regardless of its [class](/glossary/). Think of protocols as job descriptions: if your object can do the job, it qualifies. Dunder methods (double underscore methods like `__len__`, `__getitem__`, `__iter__`) let your objects work with Python's built-in syntax. `__repr__` defines how your object is printed, `__eq__` defines equality, and `__add__` enables the `+` operator. Together, protocols and dunders make Python's duck typing explicit and checkable.
 
 ## Cross-References
 

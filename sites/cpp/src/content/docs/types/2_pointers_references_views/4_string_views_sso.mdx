@@ -18,9 +18,9 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 Strings but creates unnecessary overhead when strings are passed between functions, sliced, or
 Inspected without modification.
 
-C++17 introduced `std::string_view` to solve this problem: a non-owning, lightweight reference to
+C++17 introduced `std::string_view` to solve this problem: a non-owning, lightweight [reference](/glossary/) to
 Contiguous character data. This module covers the ownership model of `std::string`. The mechanics of
-Small String Optimization (SSO), and the lifetime hazards inherent in using non-owning views.
+Small [String](/glossary/) Optimization (SSO), and the lifetime hazards inherent in using non-owning views.
 
 ## 1. `std::string` Ownership Model
 
@@ -52,7 +52,7 @@ A typical libstdc++ `std::string` contains three fields:
 
 | Field                   | Type     | Purpose                                    |
 | :---------------------- | :------- | :----------------------------------------- |
-| `_M_dataplus._M_p`      | `char*`  | Pointer to character data                  |
+| `_M_dataplus._M_p`      | `char*`  | [Pointer](/glossary/) to character data                  |
 | `_M_string_length`      | `size_t` | Current length (excluding null terminator) |
 | `_M_allocated_capacity` | `size_t` | Capacity of the heap buffer                |
 
@@ -63,7 +63,7 @@ Total metadata: 32 bytes on 64-bit systems (pointer + two `size_t`).
 ## 2. Small String Optimization (SSO)
 
 SSO eliminates the heap allocation for short strings by storing the character data **inside** the
-`std::string` object itself, using the space that would otherwise hold the pointer, length, and
+`std::string` [object](/glossary/) itself, using the space that would otherwise hold the pointer, length, and
 Capacity fields.
 
 ### How It Works
@@ -433,7 +433,7 @@ std::string_view truncate(std::string_view sv, size_t max_len) \{
 
 ### Accept-and-Store Pattern
 
-When a function needs to store a string for later use, accept `std::string_view` but convert to
+When a [function](/glossary/) needs to store a string for later use, accept `std::string_view` but convert to
 `std::string` at the boundary:
 
 ```cpp
@@ -548,14 +548,14 @@ int main() \{
 | `operator&lt;&lt;` to `ostream` | Yes                 | No                      |
 | Hash specialization             | Yes                 | No                      |
 | Null-termination assumption     | Sometimes           | Never                   |
-| Generalizes to other types      | No (char-only)      | Yes (any `T`)           |
+| Generalizes to other types      | No ([char](/glossary/)-only)      | Yes (any `T`)           |
 | Available since                 | C++17               | C++20                   |
 
 </div>
 
 `std::string_view` is the correct choice when working with text. `std::span<const char>` is
 Appropriate when treating character data as a generic byte buffer (e.g., binary data that happens to
-be in a `char` array).
+be in a `char` [array](/glossary/)).
 
 They are interoperable:
 

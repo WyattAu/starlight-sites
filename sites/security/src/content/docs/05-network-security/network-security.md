@@ -17,7 +17,7 @@ description: "A firewall is a network security device or software that monitors 
 
 ## Firewalls
 
-A firewall is a network security device or software that monitors and filters incoming and outgoing
+A [firewall](/glossary/) is a network security device or software that monitors and filters incoming and outgoing
 Network traffic based on an organization's security policies.
 
 ### Firewall Types
@@ -75,7 +75,7 @@ Validation).
 
 | Attack Type      | WAF Detection Pattern                       |
 | ---------------- | ------------------------------------------- |
-| SQL injection    | `' OR``UNION SELECT``--``; DROP`            |
+| [SQL injection](/glossary/)    | `' OR``UNION SELECT``--``; DROP`            |
 | XSS              | `<script``onerror=``javascript:`            |
 | Path traversal   | `../``%2e%2e%2f``..%2f`                     |
 | Remote code exec | `eval(``exec(``system(``cmd=`               |
@@ -174,14 +174,14 @@ graph LR
 #### Microsegmentation
 
 Microsegmentation applies security policies at the workload level (container, VM, process) rather
-than the network level. It is the network-level implementation of zero trust.
+than the network level. It is the network-level implementation of [zero trust](/glossary/).
 
 <div class="table-wrap">
 
 | Technology               | Environment    | Mechanism                     |
 | ------------------------ | -------------- | ----------------------------- |
 | Kubernetes NetworkPolicy | Kubernetes     | Pod-to-pod rules              |
-| Istio/Envoy              | Service mesh   | mTLS + authorization policies |
+| Istio/Envoy              | Service mesh   | mTLS + [authorization](/glossary/) policies |
 | Calico                   | Kubernetes     | eBPF-based network policy     |
 | VMware NSX               | Virtualization | VM-level microsegmentation    |
 | AWS Security Groups      | Cloud          | ENI-level rules               |
@@ -220,7 +220,7 @@ Remote hosts and a private network.
 
 <div class="table-wrap">
 
-| Protocol  | Encryption        | Speed     | Audit Status            | Key Feature                         |
+| Protocol  | [Encryption](/glossary/)        | Speed     | Audit Status            | Key Feature                         |
 | --------- | ----------------- | --------- | ----------------------- | ----------------------------------- |
 | WireGuard | ChaCha20-Poly1305 | Very fast | Small, audited codebase | Modern, minimal, kernel-integrated  |
 | IPsec     | AES-GCM, IKEv2    | Fast      | Mature, complex         | Suite of protocols, OS-native       |
@@ -268,8 +268,8 @@ PersistentKeepalive = 25
 IPsec operates at the network layer (L3) and provides site-to-site and remote access VPN. It
 Consists of two protocols:
 
-- **IKE (Internet Key Exchange)**: Manages key negotiation (IKEv2 is current)
-- **ESP (Encapsulating Security Payload)**: Provides encryption and authentication
+- **IKE (Internet [Key Exchange](/glossary/))**: Manages key negotiation (IKEv2 is current)
+- **ESP (Encapsulating Security Payload)**: Provides encryption and [authentication](/glossary/)
 
 ```bash
 # StrongSwan IPsec configuration (site-to-site)
@@ -398,7 +398,7 @@ graph TD
 | Policy Engine            | Evaluate access requests against policies | OPA, Cedar, custom               |
 | Policy Enforcement Point | Enforce decisions at the resource         | Envoy, service mesh, API gateway |
 | Access Proxy             | Per-application secure access             | BeyondCorp Enterprise, Tailscale |
-| Device Trust             | Evaluate device health and compliance     | MDM, certificates, posture       |
+| Device Trust             | Evaluate device health and [compliance](/glossary/)     | MDM, certificates, posture       |
 
 </div>
 
@@ -409,7 +409,7 @@ Tailscale is a WireGuard-based mesh VPN that implements zero trust principles:
 - **Identity-based**: Access is based on identity (SSO), not IP addresses
 - **No open ports**: Services are not exposed to the internet; access requires authentication
 - **ACL-based**: Fine-grained access control per resource
-- **Key management**: WireGuard keys are distributed via a control plane, not manually
+- **[Key management](/glossary/)**: WireGuard keys are distributed via a control plane, not manually
 
 ```jsonc
 // tailscale ACL (tailnet policy file)
@@ -439,7 +439,7 @@ Enabling DNS response authentication. It prevents DNS cache poisoning and spoofi
 
 | Record Type | Purpose                                                 |
 | ----------- | ------------------------------------------------------- |
-| DNSKEY      | Public key for the zone                                 |
+| DNSKEY      | [Public key](/glossary/) for the zone                                 |
 | RRSIG       | Signature over a record set (RRset)                     |
 | DS          | Delegation signer, links child zone to parent          |
 | NSEC/NSEC3  | Proves non-existence of a record (authenticated denial) |
@@ -478,7 +478,7 @@ Understand the privacy policy of any third-party resolver.
 
 ### SPF, DKIM, and DMARC
 
-These three standards work together to prevent email spoofing and phishing.
+These three standards work together to prevent email spoofing and [phishing](/glossary/).
 
 <div class="table-wrap">
 
@@ -579,7 +579,7 @@ Every security-relevant system should feed into the SIEM:
 | Firewalls              | Allowed/denied connections, NAT translations      |
 | DNS servers            | Queries, responses, NXDOMAIN records              |
 | Web servers            | Access logs, error logs, WAF logs                 |
-| Authentication systems | Login success/failure, MFA events, token issuance |
+| Authentication systems | Login success/failure, MFA events, [token](/glossary/) issuance |
 | Endpoint detection     | Process creation, file modification, registry     |
 | Cloud audit logs       | AWS CloudTrail, Azure Activity Log, GCP Audit     |
 | Network IDS/IPS        | Alerts, blocked connections                       |
@@ -698,7 +698,7 @@ iptables -A INPUT -p tcp --dport 443 -m conntrack --ctstate NEW -m limit --limit
 
 ### Amplification Attacks
 
-Amplification attacks exploit services that return large responses to small requests. The attacker
+Amplification attacks [exploit](/glossary/) services that return large responses to small requests. The attacker
 Spoofs the victim's IP as the source, and the reflector sends a large response to the victim.
 
 <div class="table-wrap">
@@ -856,7 +856,7 @@ to the network.
 | Intermittent connection drops   | Firewall rate limiting, IDS alert        | `tcpdump -i eth0 -nn host target`    |
 | DNS resolution failures         | DNS hijacking, DNSSEC validation failure | `dig +dnssec example.com @8.8.8.8`   |
 | TLS handshake failures          | Certificate expired, cipher mismatch     | `openssl s_client -connect host:443` |
-| Unexpected outbound connections | Malware C2, compromised service          | `ss -tulpn``netstat -an`             |
+| Unexpected outbound connections | [Malware](/glossary/) C2, compromised service          | `ss -tulpn``netstat -an`             |
 | High latency on specific routes | BGP hijacking, route leaks               | `traceroute``mtr`BGP looking glass   |
 
 </div>

@@ -95,16 +95,16 @@ Go's fundamentals are intentionally simple. The language has fewer keywords than
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, type inference, and constants
-- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and defer
-- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), multiple return values, variadic functions, and method receivers
-- Packages and Modules, package organization, imports, go modules, and visibility rules
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, [type inference](/glossary/), and [constants](/glossary/)
+- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and [defer](/glossary/)
+- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), [multiple return values](/glossary/), variadic functions, and [method](/glossary/) receivers
+- Packages and Modules, [package](/glossary/) organization, imports, [go modules](/glossary/), and visibility rules
 
 ### Key Concepts
 
 **Multiple return values** are a core Go idiom. Functions commonly return `(result, error)`the caller checks the error and handles it. This eliminates exceptions as a control flow mechanism and makes error handling explicit.
 
-**Defer** schedules a function call to run after the surrounding function returns. Defers are commonly used for resource cleanup, closing files, releasing locks, and disconnecting from databases. Defers execute in LIFO order, so multiple defers run in reverse order of declaration.
+**Defer** schedules a [function](/glossary/) call to run after the surrounding function returns. Defers are commonly used for resource cleanup, closing files, releasing locks, and disconnecting from databases. Defers execute in LIFO order, so multiple defers run in reverse order of declaration.
 
 **Short declaration (`:=`)** creates and initializes variables. The compiler infers the type from the right-hand side. Use `:=` for local variables and `var` when you need to declare without initialization or specify a type explicitly.
 
@@ -116,17 +116,17 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ### Topic Notes
 
-- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), struct literals, embedded fields, and struct tags
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), [struct](/glossary/) literals, embedded fields, and struct tags
 - [Slices](/basics/arrays-slices-maps/), underlying arrays, length vs capacity, append, and copy
 - [Maps](/basics/arrays-slices-maps/), creation, key types, zero values, and the comma-ok idiom
-- [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), pointer arithmetic (absent), taking addresses, and dereferencing
-- String and Byte Types, string immutability, rune type, and encoding
+- [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), [pointer](/glossary/) arithmetic (absent), taking addresses, and dereferencing
+- [String](/glossary/) and Byte Types, string immutability, [rune](/glossary/) type, and encoding
 
 ### Key Concepts
 
-**Slices** are references to contiguous segments of an underlying array. They have a length (elements visible) and capacity (elements available). The `append` function may allocate a new underlying array if capacity is exceeded. Understanding slice internals prevents subtle bugs and performance issues.
+**Slices** are references to contiguous segments of an underlying [array](/glossary/). They have a length (elements visible) and capacity (elements available). The `append` function may allocate a new underlying array if capacity is exceeded. Understanding [slice](/glossary/) internals prevents subtle bugs and performance issues.
 
-**Maps** are hash tables with a simple API. Accessing a missing key returns the zero value, use the comma-ok idiom (`value, ok := m[key]`) to distinguish between a zero value and a missing key. Maps are not safe for concurrent use without synchronization.
+**Maps** are hash tables with a simple API. Accessing a missing key returns the [zero value](/glossary/), use the comma-ok idiom (`value, ok := m[key]`) to distinguish between a zero value and a missing key. Maps are not safe for concurrent use without synchronization.
 
 **Struct tags** provide metadata for struct fields, commonly used for JSON encoding/decoding, database mapping, and validation. Tags are key-value pairs in backtick strings: `` ``, ``json:"name,omitempty"``, `` ``.
 
@@ -134,18 +134,18 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ## Interfaces and Polymorphism
 
-Go's interfaces are implicit, a type satisfies an interface by implementing its methods, without declaring the relationship. This implicit implementation enables flexible, decoupled designs and makes interfaces natural to define and use.
+Go's interfaces are implicit, a type satisfies an [interface](/glossary/) by implementing its methods, without declaring the relationship. This implicit implementation enables flexible, decoupled designs and makes interfaces natural to define and use.
 
 ### Topic Notes
 
 - [Standard Library I/O](/standard-library/io/), io.Reader, io.Writer, io.Closer, and composition patterns
 - Interface Basics, interface satisfaction, the empty interface, and type assertions
-- Interface Design, small interfaces, accept interfaces return structs, and the io.Reader/Writer pattern
+- Interface Design, [small interfaces](/glossary/), accept interfaces return structs, and the io.Reader/Writer pattern
 - Type Switches and Embedding, type switches, interface embedding, and composing interfaces
 
 ### Key Concepts
 
-**Implicit satisfaction** means a type implements an interface without saying so. If a struct has a `Read([]byte) (int, error)` method, it satisfies `io.Reader`no `implements` keyword required. This makes interfaces easy to define and types easy to test.
+**[Implicit satisfaction](/glossary/)** means a type implements an interface without saying so. If a struct has a `Read([]byte) (int, error)` method, it satisfies `io.Reader`no `implements` keyword required. This makes interfaces easy to define and types easy to test.
 
 **Small interfaces** are the Go convention. `io.Reader` has one method. `io.Writer` has one method. `fmt.Stringer` has one method. Small interfaces are easier to satisfy, compose, and mock in tests. Design interfaces around behavior, not data.
 
@@ -159,10 +159,10 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 ### Topic Notes
 
-- [Goroutines](/concurrency/goroutines/), launching goroutines, WaitGroup, and the sync package
-- [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the select statement
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
-- Sync Primitives, Mutex, RWMutex, Once, atomic operations, and sync.Map
+- [Goroutines](/concurrency/goroutines/), launching goroutines, [WaitGroup](/glossary/), and the sync package
+- [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the [select statement](/glossary/)
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, [context](/glossary/) cancellation, and the worker pool
+- Sync Primitives, [Mutex](/glossary/), RWMutex, Once, [atomic operations](/glossary/), and sync.Map
 - [Context](https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages/), cancellation, deadlines, and passing values across goroutines
 
 ### Key Concepts
@@ -171,27 +171,27 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 **Channels** are typed conduits for sending and receiving values. Unbuffered channels synchronize sender and receiver, a send blocks until a receive is ready. Buffered channels allow a fixed number of sends without a corresponding receive. Use channels to communicate; use mutexes to protect shared state.
 
-**Select** blocks on multiple channel operations. It chooses the first ready case and executes it. If no case is ready, it blocks. Select is used for multiplexing, timeouts, and non-blocking channel operations.
+**Select** blocks on multiple [channel](/glossary/) operations. It chooses the first ready case and executes it. If no case is ready, it blocks. Select is used for multiplexing, timeouts, and non-blocking channel operations.
 
 ---
 
 ## Web Services and HTTP
 
-Go's standard library provides everything needed to build production web services. The `net/http` package, the `chi` or `gin` router, and Go's goroutine-per-request model make it straightforward to build scalable HTTP servers.
+Go's standard library provides everything needed to build production web services. The `net/http` package, the `chi` or `gin` [router](/glossary/), and Go's [goroutine](/glossary/)-per-request model [make](/glossary/) it straightforward to build scalable HTTP servers.
 
 ### Topic Notes
 
 - [HTTP Basics](https://networking.wyattau.com/05-http-https/http/), http.ListenAndServe, handlers, and the ResponseWriter
-- [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and middleware
+- [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and [middleware](/glossary/)
 - [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/), encoding/json, struct tags, and custom marshalers
 - Database Access, database/sql, sqlx, and migrations
 - [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/testing/), httptest, middleware chains, and integration tests
 
 ### Key Concepts
 
-**Goroutine-per-request** is Go's concurrency model for web servers. Each incoming request is handled in its own goroutine. This eliminates the thread-pool complexity of Java servlet containers, you write synchronous-looking code that is actually concurrent.
+**[Goroutine-per-request](/glossary/)** is Go's concurrency model for web servers. Each incoming request is handled in its own goroutine. This eliminates the thread-pool complexity of Java servlet containers, you write synchronous-looking code that is actually concurrent.
 
-**Middleware** is a function that wraps an HTTP handler. Middleware handles cross-cutting concerns, logging, authentication, CORS, rate limiting, and delegates to the next handler. Middleware chains compose functions, making it easy to add and remove behavior.
+**Middleware** is a function that wraps an HTTP [handler](/glossary/). Middleware handles cross-cutting concerns, logging, authentication, CORS, rate limiting, and delegates to the next handler. Middleware chains compose functions, making it easy to add and remove behavior.
 
 **database/sql** is Go's standard database interface. It provides connection pooling, prepared statements, and transaction support. Use sqlx for convenience methods or sqlc for compile-time SQL query verification.
 
@@ -203,9 +203,9 @@ Go handles errors with return values, not exceptions. Every function that can fa
 
 ### Topic Notes
 
-- [Error Handling](/intermediate/error-handling/), the full chapter, from the error interface to wrapping and sentinel errors
+- [Error Handling](/intermediate/error-handling/), the full chapter, from the [error interface](/glossary/) to wrapping and [sentinel errors](/glossary/)
 - Error Basics, the error interface, errors.New, and fmt.Errorf
-- Error Wrapping, %w verb, errors.Is, errors.As, and error chains
+- [Error Wrapping](/glossary/), %w verb, errors.Is, errors.As, and error chains
 - Custom Error Types, defining error types, sentinel errors, and the errors package
 
 ### Key Concepts
@@ -286,7 +286,7 @@ Go uses Go Modules for dependency management. The `go.mod` file declares the mod
 
 ### Is Go good for large codebases?
 
-Yes. Go was designed for large codebases with many contributors. Its simplicity, explicit error handling, and strong tooling (`go fmt`, `go vet`, `go test`) make it easy to maintain consistency across large teams. The language enforces a single style, reducing code review friction.
+Yes. Go was designed for large codebases with many contributors. Its simplicity, [explicit error handling](/glossary/), and strong tooling (`go fmt`, `go vet`, `go test`) make it easy to maintain consistency across large teams. The language enforces a single style, reducing code review friction.
 
 ---
 

@@ -24,31 +24,31 @@ Resource, and when does that release occur?**
 
 In garbage-collected languages, the runtime answers this question for you. In C++, the programmer
 must establish explicit ownership contracts. When these contracts are violated, the result is a
-Resource leak, a double-free, or use-after-free, all of which are undefined behavior.
+Resource leak, a [double](/glossary/)-free, or use-after-free, all of which are undefined behavior.
 
 This part covers four tightly coupled topics:
 
 1. **Ownership and RAII (Module 10):** The idiomatic C++ mechanism that binds resource lifetime to
    scope. Covers `std::unique_ptr`, `std::shared_ptr`, `std::weak_ptr` and custom deleters.
 
-2. **Value Categories and Move Semantics (Module 11):** The type system machinery that enables
+2. **Value Categories and [Move Semantics](/glossary/) (Module 11):** The type system machinery that enables
    efficient transfer of resources between scopes without copying. Covers lvalues, rvalues, move
    constructors, RVO, and perfect forwarding.
 
-3. **Function Architecture (Module 12):** How ownership interacts with function boundaries. Parameter passing, return values, lambdas, and C FFI.
+3. **[Function](/glossary/) Architecture (Module 12):** How ownership interacts with function boundaries. Parameter passing, return values, lambdas, and C FFI.
 
-4. **Error Handling (Module 13):** Exception safety guarantees, `noexcept`And the modern algebraic
+4. **Error Handling (Module 13):** [Exception](/glossary/) safety guarantees, `noexcept`And the modern algebraic
    alternatives (`std::expected`, `std::variant`).
 
 :::note
-Allocation (Module 3.5), pointers (Module 3.6), and class basics (Module 9). Exception mechanics are
+Allocation (Module 3.5), pointers (Module 3.6), and [class](/glossary/) basics (Module 9). Exception mechanics are
 Covered in detail in Module 13.
 
 ## Intuition
 
 **RAII: Resource Acquisition Is Initialization:** RAII is like a library book system, when you check out a book (acquire resource), it's automatically returned when you leave the library (goes out of scope).
 
-**Why it matters:** RAII eliminates resource leaks by tying resource lifecycle to object lifetime, a fundamental C++ pattern.
+**Why it matters:** RAII eliminates resource leaks by tying resource lifecycle to [object](/glossary/) lifetime, a fundamental C++ pattern.
 
 **The key insight:** Constructors acquire resources, destructors release them, this ensures resources are always properly cleaned up.
 
@@ -71,7 +71,7 @@ garbage-collected languages. You will learn:
 
 - The RAII pattern: constructors acquire, destructors release
 - `std::unique_ptr`: exclusive ownership with zero overhead
-- `std::shared_ptr`: shared ownership via reference counting
+- `std::shared_ptr`: shared ownership via [reference](/glossary/) counting
 - `std::weak_ptr`: non-owning observer that breaks cycles
 - Custom deleters for non-memory resources (file handles, sockets, locks)
 
@@ -82,11 +82,11 @@ efficient transfer possible:
 - Move constructors and move assignment operators
 - Return value optimisation (RVO) and named RVO (NRVO)
 - Perfect forwarding with `std::forward`
-- When the compiler elides moves entirely
+- When the [compiler](/glossary/) elides moves entirely
 
 **Module 12, Function Architecture** addresses ownership at function boundaries:
 
-- Parameter passing guidelines: by value, by reference, by smart pointer
+- Parameter passing guidelines: by value, by reference, by [smart pointer](/glossary/)
 - Return value optimisation and returning large objects
 - Lambda captures and their interaction with ownership
 - C FFI and passing ownership across language boundaries
@@ -102,7 +102,7 @@ efficient transfer possible:
 
 Before starting this part, ensure you understand:
 
-1. Stack frames and the call stack (Module 3.4)
+1. [Stack](/glossary/) frames and the call stack (Module 3.4)
 2. Heap allocation and `new`/`delete` (Module 3.5)
 3. Pointers and references (Module 3.6)
 4. Class definitions, constructors, and destructors (Module 9)
@@ -110,14 +110,14 @@ Before starting this part, ensure you understand:
 ### Key Concepts
 
 **RAII (Resource Acquisition Is Initialisation)** is the central C++ idiom for resource management.
-Every resource, heap memory, file descriptors, mutex locks, database connections, should be
-wrapped in a class whose constructor acquires the resource and whose destructor releases it. When
+Every resource, [heap memory](/glossary/), file descriptors, mutex locks, database connections, should be
+wrapped in a class whose [constructor](/glossary/) acquires the resource and whose [destructor](/glossary/) releases it. When
 the object goes out of scope, the destructor is guaranteed to run, even if an exception is thrown.
 
 **Smart pointers** automate RAII for heap memory:
 
 - `std::unique_ptr<T>` represents exclusive ownership. It is non-copyable but movable. The deleter
-  runs when the `unique_ptr` is destroyed. Zero overhead compared to a raw pointer in release
+  runs when the `unique_ptr` is destroyed. Zero overhead compared to a raw [pointer](/glossary/) in release
   builds.
 - `std::shared_ptr<T>` represents shared ownership via an atomic reference count. The last
   `shared_ptr` to an object triggers deletion. Useful for graph structures, caches, and observer
@@ -127,7 +127,7 @@ the object goes out of scope, the destructor is guaranteed to run, even if an ex
 
 **Move semantics** (C++11) enable efficient transfer of resources:
 
-- An rvalue reference (`T&&`) binds to temporary objects that are about to expire.
+- An [rvalue reference](/glossary/) (`T&&`) binds to temporary objects that are about to expire.
 - The move constructor "steals" resources from the source rather than copying them.
 - `std::move` casts an lvalue to an rvalue reference, signalling that the object may be moved from.
 - The compiler often eliminates move operations entirely via copy/move elision (RVO).
@@ -164,7 +164,7 @@ handling completes the picture with robust failure modes.
 1. Is the type cheap to copy (e.g., `int`, `span`)? → Copy by value.
 2. Is ownership being transferred? → `std::move` into a `unique_ptr`.
 3. Is the argument only read? → Pass by `const&`.
-4. Is the argument stored? → Pass by value and move internally (`T param` then
+4. Is the argument stored? → [Pass by value](/glossary/) and move internally (`T param` then
    `member = std::move(param)`).
 
 ## Summary

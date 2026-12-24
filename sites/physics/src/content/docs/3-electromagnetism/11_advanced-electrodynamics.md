@@ -17,7 +17,7 @@ description: "The scalar potential of a localised charge distribution at large d
 
 </script>
 
-**History.** Adrien-Marie Legendre built the polynomials that order this expansion during Laplace's 1782-85 assault on celestial potential theory; the expansion's mathematics is older than the electrical physics it now describes. Maxwell's stress tensor arrived in the 1873 Treatise as a picture of field lines under tension, pressure across them, and forces transmitted locally through space, and Minkowski's 1908 geometry gave it the covariant form this section states. Maxwell's prediction that light presses on matter was measured by Nichols and Hull in 1901-03, matching the theory's number: the field had been proven to carry momentum.
+**History.** Adrien-Marie Legendre built the polynomials that order this expansion during Laplace's 1782-85 assault on celestial potential theory; the expansion's mathematics is older than the electrical physics it now describes. Maxwell's stress tensor arrived in the 1873 Treatise as a picture of field lines under tension, pressure across them, and forces transmitted locally through space, and Minkowski's 1908 geometry gave it the covariant form this section states. Maxwell's prediction that light presses on matter was measured by Nichols and Hull in 1901-03, matching the theory's number: the field had been proven to carry [momentum](/glossary/).
 
 **Ponder (attempt the hierarchy).** The expansion's terms die by powers of $1/r$: monopole, then dipole, then quadrupole. Attempt to argue the ordering from symmetry alone: why does a nonzero total charge silence every shape term, and what kind of charge arrangement must exist for the quadrupole to lead?
 
@@ -135,7 +135,7 @@ For a perfect reflector: $P = 9.07\,\mu\text{Pa}$.
 This is tiny compared to atmospheric pressure ($10^5$ Pa), but is significant for:
 
 - Solar sails: A 100 m $\times$ 100 m sail with 90% reflectivity experiences $F \approx 0.12$ N,
-  producing acceleration $a \approx 0.6$ mm/s$^2$ for a 100 kg sail.
+  producing [acceleration](/glossary/) $a \approx 0.6$ mm/s$^2$ for a 100 kg sail.
 - Asteroid deflection: Sustained radiation pressure can perturb asteroid orbits over years.
 - Atom optics: Laser cooling uses radiation pressure to slow atoms to microkelvin temperatures.
 
@@ -143,7 +143,7 @@ This is tiny compared to atmospheric pressure ($10^5$ Pa), but is significant fo
 
 ## Common Pitfalls (Additional)
 
-1. **$v_p > c$ does not violate relativity:** The phase velocity in a waveguide exceeds $c$ But no
+1. **$v_p > c$ does not violate relativity:** The phase [velocity](/glossary/) in a waveguide exceeds $c$ But no
    information or energy travels faster than $c$. The group velocity (signal velocity) is always
    $v_g < c$. Similarly, the refracted phase front in a prism can appear to move faster than $c$ But
    the actual signal does not.
@@ -166,8 +166,8 @@ This is tiny compared to atmospheric pressure ($10^5$ Pa), but is significant fo
 
 5. **Poynting vector is not unique:** The Poynting vector
    $\mathbf{S} = \mathbf{E} \times \mathbf{H}$ is gauge-dependent and can be nonzero even in static
-   situations (e.g., a charged capacitor in a constant magnetic field). Only the surface integral
-   $\oint \mathbf{S} \cdot d\mathbf{a}$ (total power flow) is physically meaningful.
+   situations (e.g., a charged [capacitor](/glossary/) in a constant magnetic field). Only the surface integral
+   $\oint \mathbf{S} \cdot d\mathbf{a}$ (total [power](/glossary/) flow) is physically meaningful.
 
 ## Problems (Additional)
 
@@ -204,7 +204,7 @@ $$
 B_z = B_0\cos\!\left(\frac{\pi x}{a}\right)e^{i(\beta z - \omega t)}
 $$
 
-(b) The electric field $E_y$ is purely vertical, with a $\sin(\pi x/a)$ profile: zero at the side
+(b) The [electric field](/glossary/) $E_y$ is purely vertical, with a $\sin(\pi x/a)$ profile: zero at the side
 walls ($x = 0, a$) and maximum at the centre ($x = a/2$). The magnetic field forms closed loops in
 the $xz$-plane.
 
@@ -338,7 +338,7 @@ dipole ($D = 1.5$).
 
 ## Intuition
 
-Antenna theory describes how oscillating currents generate electromagnetic radiation. A half-wave dipole has a current distribution shaped like a half-sine wave along its length, producing a radiation pattern that is doughnut-shaped with maximum intensity broadside to the antenna. The radiation resistance quantifies how efficiently the antenna converts input power into radiated power. The key physical picture is that the accelerating charges in the antenna create time-varying electric and magnetic fields that detach from the antenna and propagate outward as a self-sustaining electromagnetic wave. The impedance matching between the antenna and the transmission line determines how much power is reflected versus radiated.
+Antenna theory describes how oscillating currents generate electromagnetic radiation. A half-wave dipole has a current distribution shaped like a half-sine wave along its length, producing a radiation pattern that is doughnut-shaped with maximum intensity broadside to the antenna. The radiation resistance quantifies how efficiently the antenna converts input power into radiated power. The key physical picture is that the accelerating charges in the antenna create time-varying electric and magnetic fields that detach from the antenna and propagate outward as a self-sustaining [electromagnetic wave](/glossary/). The impedance matching between the antenna and the transmission line determines how much power is reflected versus radiated.
 
 </aside>
 

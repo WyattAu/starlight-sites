@@ -14,9 +14,9 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Type Punning and the Strict Aliasing Rule
 
-Type punning is the act of accessing the object representation of one type through a pointer or
+Type punning is the act of accessing the [object](/glossary/) representation of one type through a pointer or
 Reference of a different type. It is one of the most dangerous and misunderstood areas of C++
-Because the compiler's optimizer relies on the **Strict Aliasing Rule** to perform load/store
+Because the [compiler](/glossary/)'s optimizer relies on the **Strict Aliasing Rule** to perform load/store
 Elimination and reordering.
 
 This module covers the formal rules, the permitted escape hatches, and the real-world patterns where
@@ -30,7 +30,7 @@ Type `U`. Common motivations:
 1. **Network packet parsing:** Reinterpreting a byte buffer as a structured header.
 2. **Serialization/Deserialization:** Converting between wire format and in-memory representation.
 3. **Floating-point bit manipulation:** Accessing the IEEE 754 representation of a `float` via
-   integer operations.
+   [integer](/glossary/) operations.
 4. **Hardware register access:** Mapping memory-mapped I/O registers onto typed overlays.
 
 The naive approach uses `reinterpret_cast`:
@@ -57,7 +57,7 @@ C++17). Informally:
 > - an aggregate or union type that includes one of the aforementioned types among its elements or
 >   non-static data members (including, recursively, an element or non-static data member of a
 >   subaggregate or contained union),
-> - a type that is a (possibly cv-qualified) base class type of the dynamic type,
+> - a type that is a (possibly cv-qualified) base [class](/glossary/) type of the dynamic type,
 > - a `char, unsigned char`Or `std::byte` type.
 
 ### Formal Statement and Proof That `reinterpret_cast` Punning Is UB
@@ -117,7 +117,7 @@ Modern compilers (GCC, Clang, MSVC) use TBAA to:
    compiler reuses the stored value without reloading from memory.
 2. **Reorder loads and stores.** If `*pi` and `*pf` are known not to alias, the compiler can reorder
    their accesses for better instruction scheduling.
-3. **Hoist loads out of loops.** If a load through a `float*` is inside a loop and no `float*` store
+3. **Hoist loads out of loops.** If a load through a `float*` is inside a [loop](/glossary/) and no `float*` store
    occurs in the loop, the compiler moves the load before the loop.
 
 These optimizations are valid **only** because the Strict Aliasing Rule guarantees that a load
@@ -173,7 +173,7 @@ Just the type-punning sites.
 ### 3.1 `memcpy`. The Portable Baseline
 
 Since C++14, `memcpy` is the Standard-blessed mechanism for type punning. [N4950 S6.9]/2 states that
-Copying an object's representation via `memcpy` into an array of `unsigned char` (or `std::byte`)
+Copying an object's representation via `memcpy` into an [array](/glossary/) of `unsigned char` (or `std::byte`)
 And back preserves the original value. The reverse direction (copying bytes into a new object) also
 Constructs a valid object.
 
@@ -196,7 +196,7 @@ float bits_to_float(uint32_t bits) \{
 
 **Why this works:** `memcpy` operates on `void*` / `const void*`. Which are explicitly excluded from
 The aliasing restrictions. Furthermore, every major optimizer at `-O2` and above recognizes the
-`memcpy` pattern for small, known-size copies and emits a single register move, **zero runtime
+`memcpy` pattern for small, known-size copies and emits a single register move, **zero [runtime](/glossary/)
 Overhead**.
 
 ```cpp
@@ -207,7 +207,7 @@ Overhead**.
 
 ### Proof That `memcpy`-Based Punning Is the Only Portable Method
 
-**Claim:** `memcpy` is the only type-punning method that is (a) well-defined per the Standard, (b)
+**Claim:** `memcpy` is the only type-punning [method](/glossary/) that is (a) well-defined per the Standard, (b)
 Works on all platforms, and (c) produces zero-overhead code at `-O2`.
 
 **Proof:**
@@ -239,7 +239,7 @@ C++20 code, `std::bit_cast` is equally portable and adds `constexpr` support. QE
 ### 3.2 `std::bit_cast`. The C++20 Solution
 
 `std::bit_cast<T>(U)` in `<bit>` performs a bitwise copy from an object of type `U` to an object of
-Type `T`Returning the result by value. It is a `constexpr` function.
+Type `T`Returning the result by value. It is a `constexpr` [function](/glossary/).
 
 ```cpp
 #include <bit>
@@ -265,7 +265,7 @@ static_assert(float_to_bits(1.0f) == 0x3F800000);
 **Why `std::bit_cast` is preferred over `memcpy` in C++20:**
 
 1. `constexpr` support enables compile-time punning (e.g., in `static_assert`).
-2. The interface is cleaner. No manual buffer management.
+2. The [interface](/glossary/) is cleaner. No manual buffer management.
 3. The constraints are checked at compile time (size mismatch is a hard error).
 4. The intent is clearer. The function name communicates type punning.
 
@@ -299,7 +299,7 @@ an important caveat from [N4950 S11.5]/1:
 
 > the implicit lifetime of the non-active member does not begin
 
-This means you must use the member access syntax (not `memcpy`-style pointer casting from outside
+This means you must use the member access [syntax](/glossary/) (not `memcpy`-style pointer casting from outside
 the union) for the alias to be well-defined.
 
 ```cpp
@@ -744,7 +744,7 @@ union Bad \{
 ```
 
 This is well-formed but dangerous. Writing to `s` then reading from `i` is UB because `std::string`
-Is not copyable. The union-based punning exception only applies to copyable Types where the value
+Is not copyable. The union-based punning [exception](/glossary/) only applies to copyable Types where the value
 representations can be meaningfully reinterpreted.
 
 ### Pitfall 3: Assuming `char*` Aliasing Applies to `signed char*`

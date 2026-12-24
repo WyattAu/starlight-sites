@@ -19,7 +19,7 @@ description: "This section contains notes and study materials for IB Mathematics
 ## IB Mathematics -- Analysis and Approaches (AA) -- Course Overview
 
 This section contains notes and study materials for IB Mathematics: Analysis and Approaches,
-Available at both Standard Level (SL) and Higher Level (HL). The course emphasises mathematical
+Available at both [Standard Level (SL)](/glossary/) and [Higher Level (HL)](/glossary/). The course emphasises mathematical
 Rigour, formal proof, and the development of strong analytical and problem-solving skills.
 
 ---
@@ -391,7 +391,7 @@ algorithms.
 
 <div class="table-wrap">
 
-| Component   | Description                                                                                                                                           | Weighting          |
+| Component   | Description                                                                                                                                           | [Weighting](/glossary/)          |
 | :---------- | :---------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------- |
 | **Paper 1** | Non-calculator paper. Short-response and extended-response questions covering the full syllabus. Duration: 1.5h (SL), 2h (HL).                        | 40% (SL), 30% (HL) |
 | **Paper 2** | Graphical display calculator (GDC) required. Short-response and extended-response questions covering the full syllabus. Duration: 1.5h (SL), 2h (HL). | 40% (SL), 30% (HL) |
@@ -724,7 +724,7 @@ topic of personal interest in depth.
 2. **Background:** Define key terms and introduce relevant mathematical concepts.
 3. **Exploration:** Present calculations, derivations, and analysis. Show your working .
 4. **Conclusion:** Summarize findings, discuss limitations, and suggest extensions.
-5. **Bibliography:** Cite all sources.
+5. **[Bibliography](/glossary/):** Cite all sources.
 
 ### Scoring Criteria
 

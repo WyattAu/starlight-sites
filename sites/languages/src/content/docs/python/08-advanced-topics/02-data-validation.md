@@ -51,7 +51,7 @@ Different concerns, and conflating them leads to confusing error messages and mi
 Cases. A robust approach validates during parsing, failing early with precise error messages that
 Tell the caller exactly what is wrong and where.
 
-**Runtime type checking vs static typing** is another axis worth clarifying. Static type checkers
+**Runtime type checking vs [static typing](/glossary/)** is another axis worth clarifying. Static type checkers
 Like mypy analyze your source code at development time and catch type mismatches in function
 Signatures and variable assignments. They do not -- and cannot -- check data that arrives at runtime
 from external sources. A function annotated as `def process(user_id: int)` tells mypy that callers

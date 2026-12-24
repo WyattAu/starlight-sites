@@ -17,23 +17,23 @@ description: "Statistical decision theory: loss functions, risk, Bayes and minim
 </script>
 
 Every machine learning system is a decision procedure: it maps data to an
-action; a prediction, a class label, a price. Decision theory is the framework
+action; a prediction, a class [label](/glossary/), a price. Decision theory is the framework
 that says what "good" means, and the framework's honesty is its value: a loss
 function must be *chosen*, and the choice is a statement about consequences, not
-a property of the algorithm. Accuracy, squared error, cross-entropy; these are
+a property of the [algorithm](/glossary/). [Accuracy](/glossary/), squared error, cross-entropy; these are
 different losses, they rank different procedures differently, and no theorem
 declares one correct.
 
 This page sets up the framework and proves its first theorems. The prerequisite
 is [measure-theoretic probability](/1-probabilistic-machine-learning/measure-theoretic-probability/):
 expectation is a Lebesgue integral, and "risk" will be an integral against the
-joint law of data and parameter.
+joint law of data and [parameter](/glossary/).
 
 ## Intuition
 
 A doctor chooses a treatment from a test result. Two errors are possible -
 treat a healthy patient, withhold from a sick one; and they are not equally
-bad. Decision theory formalises this: a **loss function** prices each (truth,
+bad. Decision theory formalises this: a **[loss function](/glossary/)** prices each (truth,
 action) pair, the **risk** of a procedure is the expected loss, and the question
 "which procedure should I use" becomes "which has the smallest risk"; which is
 a well-posed question with a unique answer once the loss and the data-generating
@@ -371,7 +371,7 @@ and loses near the tails; no rule dominates, which is the non-comparability of
   admissible procedures can be arbitrarily bad; the theorem's use is to rule
   things *out*.
 - **Using $\mathbb{E}[XY] = \mathbb{E}X\mathbb{E}Y$ without independence**, and
-  equally, using independence without stating it in the model. Page 1's warning
+  equally, using independence without stating it in the [model](/glossary/). Page 1's warning
   is repeated because risk computations fail on it.
 - **Computing sufficiency from the likelihood's *value* rather than its
   *shape*.** Sufficiency is about how $\theta$ enters the density, not about

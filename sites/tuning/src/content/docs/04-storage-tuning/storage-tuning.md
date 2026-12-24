@@ -309,7 +309,7 @@ with battery-backed write cache (BBWC) or ZFS's copy-on-write transaction model 
 ZFS eliminates many traditional RAID problems:
 
 - No write hole (copy-on-write transactions are always consistent)
-- No RAID rebuild degradation (resilver prioritizes data, not block order)
+- No RAID rebuild [degradation](/glossary/) (resilver prioritizes data, not block order)
 - End-to-end checksumming detects silent corruption
 - Self-healing repairs corrupted data from parity/mirror copies
 - Scrubbing proactively verifies all data integrity

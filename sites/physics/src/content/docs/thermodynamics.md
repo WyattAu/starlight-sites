@@ -22,8 +22,8 @@ description: "is the branch of physics that deals with heat, work, temperature, 
 
 ### 1.1 Scope of Thermodynamics
 
-**Thermodynamics** is the branch of physics that deals with heat, work, temperature, and their
-relation to energy, entropy, and the physical properties of matter. It provides a macroscopic
+**Thermodynamics** is the branch of physics that deals with [heat](/glossary/), [work](/glossary/), temperature, and their
+relation to energy, [entropy](/glossary/), and the physical properties of matter. It provides a macroscopic
 description of systems without requiring detailed knowledge of microscopic constituents.
 
 Unlike classical mechanics, which describes individual particle trajectories, thermodynamics
@@ -65,14 +65,14 @@ A **thermodynamic process** is a change of state of a system. Key processes incl
 
 ### 2.1 The Zeroth Law and Temperature
 
-**Zeroth Law of Thermodynamics.** If system $A$ is in thermal equilibrium with system $B$, and
+**Zeroth Law of Thermodynamics.** If system $A$ is in thermal [equilibrium](/glossary/) with system $B$, and
 system $B$ is in thermal equilibrium with system $C$, then $A$ is in thermal equilibrium with $C$.
 
 This law establishes **temperature** as a well-defined property: all systems in mutual thermal
 equilibrium share the same temperature. It motivates the existence of temperature scales and
 thermometers.
 
-The **ideal gas temperature scale** is defined by the ideal gas law, which experiments show is
+The **ideal gas temperature scale** is defined by the [ideal gas law](/glossary/), which experiments show is
 approached by all real gases in the low-density limit:
 
 $$
@@ -84,7 +84,7 @@ Kelvin is defined such that the triple point of water is exactly $273.16\;\text{
 
 ### 2.2 The First Law and Internal Energy
 
-**First Law of Thermodynamics.** The change in internal energy of a system equals the heat added to
+**[First Law of Thermodynamics](/glossary/).** The change in internal energy of a system equals the heat added to
 the system minus the work done by the system:
 
 $$
@@ -180,7 +180,7 @@ Both statements are equivalent, a violation of one implies a violation of the ot
 
 ### 3.2 The Carnot Cycle
 
-The **Carnot cycle** is the most efficient heat engine operating between two temperatures. It
+The **[Carnot cycle](/glossary/)** is the most efficient heat engine operating between two temperatures. It
 consists of four reversible stages:
 
 1. **Isothermal expansion** at $T_H$: absorb heat $Q_H$ from the hot reservoir.
@@ -414,7 +414,7 @@ $$
 T_c = \frac{8a}{27bR}, \qquad p_c = \frac{a}{27b^2}, \qquad V_c = 3nb
 $$
 
-Near the critical point, thermodynamic quantities exhibit power-law behaviour characterised by
+Near the critical point, thermodynamic quantities exhibit [power](/glossary/)-law behaviour characterised by
 **critical exponents**. For example, the order parameter (e.g., density difference between liquid
 and gas) vanishes as $|T - T_c|^\beta$ where $\beta \approx 0.326$ (the 3D Ising universality
 class).
@@ -482,7 +482,7 @@ $$
 Z_1 = \frac{V}{\lambda^3} \quad \text{(single-particle partition function)}
 $$
 
-where $\lambda = h/\sqrt{2\pi m k_B T}$ is the **thermal de Broglie wavelength**.
+where $\lambda = h/\sqrt{2\pi m k_B T}$ is the **thermal [de Broglie wavelength](/glossary/)**.
 
 $$
 Z_N = \frac{Z_1^N}{N!} = \frac{1}{N!}\left(\frac{V}{\lambda^3}\right)^N
@@ -603,7 +603,7 @@ $$
 $$
 
 That is, 60.2% efficiency in the ideal Otto cycle. Real engines achieve roughly 25–35% due to
-friction, heat losses, incomplete combustion, and finite combustion speed.
+[friction](/glossary/), heat losses, incomplete combustion, and finite combustion speed.
 
 </details>
 
@@ -703,7 +703,7 @@ it increases the internal energy.
 
 ## Intuition
 
-Thermodynamics describes how energy flows and transforms without tracking individual atoms. Temperature is the average kinetic energy of particles, like the collective jostling of a crowd. Heat flows from hot to cold because there are exponentially more ways for energy to spread out than concentrate. Entropy measures this spreading, and the second law says it always increases because disorder is overwhelmingly more probable. The Carnot engine is the best possible heat engine because it reverses every step, wasting nothing. Internal energy is the total microscopic kinetic energy, while temperature only measures the average per particle.
+Thermodynamics describes how energy flows and transforms without tracking individual atoms. Temperature is the average [kinetic energy](/glossary/) of particles, like the collective jostling of a crowd. Heat flows from hot to cold because there are exponentially more ways for energy to spread out than concentrate. Entropy measures this spreading, and the second law says it always increases because disorder is overwhelmingly more probable. The Carnot engine is the best possible heat engine because it reverses every step, wasting nothing. Internal energy is the total microscopic kinetic energy, while temperature only measures the average per particle.
 
 ## Cross-References
 

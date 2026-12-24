@@ -21,8 +21,8 @@ categories:
 
 ## Weak Pointers and Cyclic Reference Breaking
 
-`std::weak_ptr` is a non-owning observer of a `shared_ptr`-managed object. Its primary use case is
-Breaking reference cycles in graph structures, the most common source of memory leaks in
+`std::weak_ptr` is a non-owning observer of a `shared_ptr`-managed [object](/glossary/). Its primary use case is
+Breaking [reference](/glossary/) cycles in graph structures, the most common source of memory leaks in
 `shared_ptr`-heavy codebases.
 
 ## 4.1 Definition
@@ -124,7 +124,7 @@ and the access. Always use `lock()` instead, which atomically checks and returns
 
 ### Formal Correctness: `expired()` vs `lock()` in Concurrent Code
 
-**Claim:** `expired()` followed by access through a previously obtained raw pointer is a TOCTOU
+**Claim:** `expired()` followed by access through a previously obtained raw [pointer](/glossary/) is a TOCTOU
 (time-of-check-time-of-use) race. `lock()` is the only race-free mechanism.
 
 **Proof by counterexample:**
@@ -157,8 +157,8 @@ This makes the check-and-access a single atomic operation. `expired()` only chec
 Incrementing, leaving a window for another thread to destroy the object.
 
 **Corollary:** In single-threaded code, `expired()` is safe if no code between the check and the
-Access can trigger a `shared_ptr` destruction (e.g., no function calls that might reset a
-`shared_ptr` on the stack). However, this is fragile and error-prone, always prefer `lock()`.
+Access can trigger a `shared_ptr` destruction (e.g., no [function](/glossary/) calls that might reset a
+`shared_ptr` on the [stack](/glossary/)). However, this is fragile and error-prone, always prefer `lock()`.
 
 ## 4.4 Control Block Reference Counting Details
 
@@ -319,7 +319,7 @@ struct Node {
 
 The problem: inside `add_child`. We need a `shared_ptr` to `this` to set `child->parent`. But `this`
 Is a raw pointer. Constructing a `shared_ptr` from `this` would create a **second** control block,
-Leading to double-free.
+Leading to [double](/glossary/)-free.
 
 The solution is `std::enable_shared_from_this`:
 
@@ -491,8 +491,8 @@ public:
 ```
 
 :::caution
-Attempts to subscribe or unsubscribe, it will deadlock. To avoid this, copy the observer list before
-Iterating, or use a recursive mutex. Alternatively, collect callbacks into a local vector under the
+Attempts to subscribe or unsubscribe, it will deadlock. To avoid this, copy the observer [list](/glossary/) before
+Iterating, or use a recursive mutex. Alternatively, collect callbacks into a local [vector](/glossary/) under the
 Lock, then invoke them after releasing the lock.
 :::
 
@@ -663,7 +663,7 @@ void bad_expired_check(std::weak_ptr<int> wp) {
 
 ## 4.11 `owner_before` and Associative Containers
 
-`weak_ptr` provides `owner_before()` and the `std::owner_less` functor for use as keys in ordered
+`weak_ptr` provides `owner_before()` and the `std::owner_less` [functor](/glossary/) for use as keys in ordered
 Associative containers. The comparison is based on the **identity of the control block**, not the
 Pointed-to value:
 
@@ -823,8 +823,8 @@ Game engines, and database connection pools.
 
 2. `weak_ptr` operations modify only `weak_count`. Never `strong_count`:
 
-- `weak_ptr` constructor from `shared_ptr`: increments `weak_count` only.
-- `weak_ptr` destructor: decrements `weak_count` only.
+- `weak_ptr` [constructor](/glossary/) from `shared_ptr`: increments `weak_count` only.
+- `weak_ptr` [destructor](/glossary/): decrements `weak_count` only.
 - `weak_ptr::lock()`: reads `strong_count` and conditionally increments it (returning a
   `shared_ptr`), but the `weak_ptr` itself does not increment `strong_count`.
 - `weak_ptr::reset()`: decrements `weak_count` only.
@@ -843,7 +843,7 @@ Controls whether the returned `shared_ptr` is kept alive.
 
 ## 4.14 `weak_ptr` and `enable_shared_from_this` Interaction
 
-When a class inherits from `std::enable_shared_from_this&lt;T&gt;`. The internal mechanism stores a
+When a [class](/glossary/) inherits from `std::enable_shared_from_this&lt;T&gt;`. The internal mechanism stores a
 `weak_ptr` in the base class. This has subtle implications:
 
 ```cpp
@@ -966,11 +966,11 @@ A `std::weak_ptr` is like a library card for a book that someone else owns. You 
 book on the shelf (call `lock()`), but you can't take it home unless the owner decides to lend it.
 If the owner returns the book to the publisher (the object is destroyed), your card becomes useless
 - `lock()` returns an empty `shared_ptr`. This is the fundamental difference from `shared_ptr`:
-a weak pointer observes an object without participating in its lifetime management.
+a [weak pointer](/glossary/) observes an object without participating in its lifetime management.
 
 The reason `weak_ptr` exists is to solve a specific problem: circular references. Imagine two
 objects that each hold a `shared_ptr` to the other. Neither will ever be destroyed because each
-keeps the other alive, a memory leak. The solution is to make one of the links a `weak_ptr`. Now
+keeps the other alive, a [memory leak](/glossary/). The solution is to make one of the links a `weak_ptr`. Now
 the reference count accurately reflects the actual ownership, and the objects can be properly
 destroyed when no strong references remain.
 

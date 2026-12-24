@@ -17,14 +17,14 @@ description: "Elliptic regularity: weak solutions are smooth. Weyl's lemma with 
 
 Elliptic regularity is the theorem that weak solutions are smooth. Stated
 backwards from practice: a PDE is solved in a weak sense because that is what
-the variational method gives; a function in a Sobolev space satisfying the
-equation after integration by parts; and the theorem says this weak object is
+the variational method gives; a [function](/glossary/) in a Sobolev space satisfying the
+equation after [integration](/glossary/) by parts; and the theorem says this weak object is
 automatically differentiable as many times as the equation's coefficients and
 data allow. The [Hodge theorem](/12-differential-geometry/hodge-theory/)
 used it as a black box; this page opens the box.
 
 The theorem is also why the word *elliptic* is a classification. Ellipticity is
-a condition on the equation's principal symbol; the coefficient matrix of the
+a condition on the equation's principal symbol; the coefficient [matrix](/glossary/) of the
 highest-order terms being definite; and it is the condition that makes the
 regularity true. The heat equation smooths in time but not backwards; the wave
 equation propagates singularities; the Laplace equation smooths *everywhere*.
@@ -70,7 +70,7 @@ $$
 
 so each $u_\delta$ is a smooth harmonic function on $\Omega_\delta$.
 
-*Harmonic functions are smooth, and satisfy the mean-value property.* For a
+*Harmonic functions are smooth, and satisfy the [mean](/glossary/)-value property.* For a
 smooth harmonic $v$, Green's identity applied to $v$ and the constant $1$ on a
 ball $B(x_0, r)$ gives
 
@@ -79,7 +79,7 @@ $$
 - 1\,\frac{\partial v}{\partial n}\right)dS = -\int_{\partial B}\frac{\partial v}{\partial n}\,dS,
 $$
 
-so the normal derivative integrates to zero on every sphere; differentiating the
+so the normal [derivative](/glossary/) integrates to zero on every sphere; differentiating the
 identity $\int_{\partial B(x_0,r)} v\,dS = v(x_0)\,|\partial B|$-style with
 respect to $r$; or applying Green's representation formula with the fundamental
 solution $\Gamma$; yields the **mean-value property**:
@@ -98,7 +98,7 @@ v(y)\,\psi_\alpha(y - x_0)\,dy,
 $$
 
 with $\psi_\alpha$ bounded and $c_\alpha$ explicit from differentiating the
-spherical integral; each derivative of $v$ is a bounded linear functional of
+spherical [integral](/glossary/); each derivative of $v$ is a bounded linear functional of
 $v$ on a slightly larger ball, so $\sup_{B(x_0,r)} |\partial^\alpha v| \leq C_{\alpha}\, r^{-|\alpha|} \sup_{B(x_0, 2r)}|v|$.
 
 Applying those bounds to the family $u_\delta$: on any compact
@@ -109,10 +109,10 @@ $$
 \sup_{K'} |u_\delta| \leq C_{\alpha}\, r^{-n-|\alpha|}\,\|u\|_{L^1(K')}
 $$
 
-*uniformly in $\delta$*, the last bound by the Young inequality for the
+*uniformly in $\delta$*, the last bound by the Young [inequality](/glossary/) for the
 convolution. So $(u_\delta)$ is a uniformly bounded, equicontinuous family with
 uniformly bounded derivatives of every order on $K$; Arzelà–Ascoli extracts a
-subsequence converging uniformly along with all derivatives, and the limit is
+subsequence converging uniformly along with all derivatives, and the [limit](/glossary/) is
 smooth on $K$. Covering $\Omega$ by an exhaustion of such $K$ and diagonalising
 gives a smooth $v$ on all of $\Omega$ with $u_\delta \to v$ in
 $L^1_{\mathrm{loc}}$; and since also $u_\delta \to u$ in $L^1_{\mathrm{loc}}$
@@ -164,7 +164,7 @@ using that difference quotients commute with $\Delta$ and that
 $|D_k^h v(x)| \leq \|\nabla v\|_{L^\infty}$ bounds the cutoff's derivative
 terms. Absorbing the common factor (small-$h$ control from the equation's
 coercivity) gives uniform $H^1$ bounds on the difference quotients, and the
-compactness argument of
+[compactness](/glossary/) argument of
 [Rellich–Kondrachov](/11-functional-analysis/sobolev-spaces/) extracts a
 limit in $H^1$; which is the weak second derivative. Interior because the
 cutoff $\psi$ vanishes at the boundary. $\blacksquare$

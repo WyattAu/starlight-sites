@@ -21,7 +21,7 @@ categories:
 
 ## What Is Pattern Matching?
 
-Pattern matching is a mechanism for checking data against a pattern and deconstructing data into its
+[Pattern matching](/glossary/) is a mechanism for checking data against a pattern and deconstructing data into its
 components. It is one of the most powerful features in Haskell, enabling concise and expressive code
 that directly reflects the structure of data types.
 

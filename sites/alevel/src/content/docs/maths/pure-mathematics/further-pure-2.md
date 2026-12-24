@@ -249,7 +249,7 @@ $a_1 = a_0$, $2a_2 = a_1$, $3a_3 = a_2$, and so $a_n = a_0/n!$, yielding $y = \s
 A **reduction formula** expresses an integral $I_n$ (depending on $n$) in terms of $I_{n-1}$ or
 $I_{n-2}$.
 
-**Method:** Use integration by parts, choosing $u$ and $dv$ so that the resulting integral involves
+**Method:** Use [integration by parts](/glossary/), choosing $u$ and $dv$ so that the resulting integral involves
 $n - 1$ or $n - 2$.
 
 **Example.** For $I_n = \int_0^{\pi/2} \sin^n x\,dx$:
@@ -521,7 +521,7 @@ isomorphism.
 
 ## Intuition
 
-Further Pure 2 deepens abstract algebra and geometric reasoning. Groups capture the essence of symmetry, where every element has an inverse and operations compose predictably. Euler's relation unifies exponentials and trigonometry into a single elegant expression, revealing that rotation in the complex plane is exponential growth in disguise. Taylor series approximate complicated functions as infinite polynomials, and reduction formulae break difficult integrals into simpler recursive steps. Conics unify circles, ellipses, parabolas, and hyperbolas under one eccentricity parameter.
+Further Pure 2 deepens abstract algebra and geometric reasoning. Groups capture the essence of symmetry, where every element has an inverse and operations compose predictably. Euler's relation unifies exponentials and trigonometry into a single elegant expression, revealing that rotation in the [complex plane](/glossary/) is exponential growth in disguise. Taylor series approximate complicated functions as infinite polynomials, and reduction formulae break difficult integrals into simpler recursive steps. Conics unify circles, ellipses, parabolas, and hyperbolas under one eccentricity parameter.
 
 ## Common Pitfalls
 
@@ -545,7 +545,7 @@ properties, parametric and Cartesian equations, tangents and normals).
 
 - [Further Pure Mathematics 1](/maths/pure-mathematics/further-pure-1/) -- FP2 builds on FP1 foundations in complex numbers, matrices, and further calculus techniques.
 - [Vectors](/maths/pure-mathematics/vectors/) -- The 3D vector geometry in FP2 extends the 2D vector work covered in the core syllabus.
-- [Trigonometry](/maths/pure-mathematics/trigonometry/) -- Euler's relation and parametric equations of conics rely heavily on trigonometric identities.
+- [Trigonometry](/maths/pure-mathematics/trigonometry/) -- Euler's relation and [parametric equations](/glossary/) of conics rely heavily on trigonometric identities.
 - [Integration](/maths/pure-mathematics/integration/) -- Reduction formulae and series solutions require advanced integration by parts and standard integral techniques.
 
 ## Related in this track

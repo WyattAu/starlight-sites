@@ -24,7 +24,7 @@ categories:
 Every non-trivial system receives data from sources it does not control: HTTP request bodies parsed
 from JSON, rows read from CSV files, configuration loaded from environment variables, messages
 Pulled from a message queue. At the moment data crosses a system boundary, all assumptions you hold
-about its shape, type, and semantic validity are void. The remote caller may send a string where you
+about its shape, [type](/glossary/), and semantic validity are void. The remote caller may send a string where you
 Expect an integer, omit a required field entirely, or supply a negative value for a quantity that
 must be positive. Without explicit validation at every boundary, corrupt data propagates inward,
 Corrupting internal state, triggering downstream errors that are difficult to trace back to their
@@ -51,15 +51,15 @@ Different concerns, and conflating them leads to confusing error messages and mi
 Cases. A robust approach validates during parsing, failing early with precise error messages that
 Tell the caller exactly what is wrong and where.
 
-**Runtime type checking vs static typing** is another axis worth clarifying. Static type checkers
-Like mypy analyze your source code at development time and catch type mismatches in function
-Signatures and variable assignments. They do not -- and cannot -- check data that arrives at runtime
+**Runtime [type checking](/glossary/) vs static typing** is another axis worth clarifying. Static type checkers
+Like mypy analyze your source code at development time and catch type mismatches in [function](/glossary/)
+Signatures and [variable](/glossary/) assignments. They do not -- and cannot -- check data that arrives at runtime
 from external sources. A function annotated as `def process(user_id: int)` tells mypy that callers
 should pass an int, but nothing prevents a JSON payload containing `"user_id": "not-a-number"` from
 Reaching that function at runtime. Static typing catches programmer errors; runtime validation
 Catches data errors. You need both, and they serve different purposes.
 
-Python's standard library provides only minimal validation primitives: `isinstance()` checks,
+Python's [standard library](/glossary/) provides only minimal validation primitives: `isinstance()` checks,
 `int()` and `float()` constructors that raise `ValueError`And manual if/else chains. These are
 Tedious to write, easy to get wrong, and produce poor error messages. The ecosystem has produced
 several libraries that address this gap, the most prominent being Pydantic, attrs, and marshmallow.
@@ -78,7 +78,7 @@ pip install pydantic
 
 ### BaseModel
 
-The central abstraction is `BaseModel`. You define a class that inherits from it, declare fields
+The central [abstraction](/glossary/) is `BaseModel`. You define a [class](/glossary/) that inherits from it, declare fields
 with type annotations, and Pydantic constructs a model that validates and coerces data on
 Instantiation.
 
@@ -182,7 +182,7 @@ except ValidationError as e:
 Each error in `e.errors()` is a dict with these keys:
 
 - `type` -- a machine-readable error code (e.g., `"int_parsing"`, `"string_too_short"`, `"missing"`)
-- `loc` -- a tuple indicating the path to the offending field (e.g., `('id',)`
+- `loc` -- a [tuple](/glossary/) indicating the path to the offending field (e.g., `('id',)`
   `('address', 'city')`)
 - `msg` -- a human-readable error message
 - `input` -- the actual value that failed validation
@@ -212,7 +212,7 @@ The constraint parameters for numeric types are:
 
 <div class="table-wrap">
 
-| Parameter     | Meaning                          |
+| [Parameter](/glossary/)     | Meaning                          |
 | ------------- | -------------------------------- |
 | `gt`          | strictly greater than            |
 | `ge`          | greater than or equal            |
@@ -245,7 +245,7 @@ The constraint parameters for `str` are:
 
 </div>
 
-Note: `pattern` uses Python's `re` module. The regex is matched against the entire string (anchored
+Note: `pattern` uses Python's `re` [module](/glossary/). The regex is matched against the entire string (anchored
 at both ends), so you do not need `^` and `$` anchors, though including them is harmless.
 
 ### Default Values and Factories
@@ -261,8 +261,8 @@ class Job(BaseModel):
 ```
 
 The distinction between `default` and `default_factory` is the same as in `dataclasses`: `default`
-Accepts an immutable value, while `default_factory` accepts a zero-argument callable that produces a
-New value each time. Using `default=[]` is a classic Python bug -- the same list object would be
+Accepts an immutable value, while `default_factory` accepts a zero-[argument](/glossary/) callable that produces a
+New value each time. Using `default=[]` is a classic Python bug -- the same [list](/glossary/) [object](/glossary/) would be
 Shared across all instances that don't provide their own value. `default_factory=list` creates a
 Fresh list every time.
 
@@ -297,7 +297,7 @@ Field validation, conditional logic, custom transformations -- you need validato
 
 ### Field Validators
 
-`@field_validator` decorates a method that validates a single field. The method receives the field's
+`@field_validator` decorates a [method](/glossary/) that validates a single field. The method receives the field's
 Value and returns the (possibly transformed) value, or raises `ValueError` or `ValidationError`.
 
 ```python
@@ -666,7 +666,7 @@ print(p.x)  # 1.0
 
 | Feature                               | `BaseModel`  | `@pydantic.dataclass`        |
 | ------------------------------------- | ------------ | ---------------------------- |
-| Inheritance from `BaseModel`          | Yes          | No (inherits from dataclass) |
+| [Inheritance](/glossary/) from `BaseModel`          | Yes          | No (inherits from [dataclass](/glossary/)) |
 | `model_dump()` / `model_dump_json()`  | Yes          | Yes                          |
 | `model_validate()`                    | Yes          | Yes                          |
 | `model_json_schema()`                 | Yes          | Yes                          |
@@ -780,7 +780,7 @@ class AppConfig(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env")
 ```
 
-`pip install pydantic-settings` is required -- this is a separate package from pydantic itself.
+`pip install pydantic-settings` is required -- this is a separate [package](/glossary/) from pydantic itself.
 
 `BaseSettings` reads values from environment variables first, then falls back to `.env` file values,
 Then falls back to field defaults. This layering is the standard 12-factor app approach to
@@ -871,7 +871,7 @@ class Server:
 ```
 
 `@attr.define` generates a class with `__init__`, `__repr__`, `__eq__` and `__hash__`. The
-`@attribute.validator` decorator attaches a validation function that runs when the attribute is set.
+`@attribute.validator` [decorator](/glossary/) attaches a validation function that runs when the attribute is set.
 
 ### Frozen Instances
 
@@ -893,7 +893,7 @@ Dataclasses.
 | Concern                | Pydantic                      | attrs                 |
 | ---------------------- | ----------------------------- | --------------------- |
 | Primary purpose        | Data validation and parsing   | Boilerplate reduction |
-| Type coercion          | Automatic                     | None                  |
+| Type coercion          | Automatic                     | [None](/glossary/)                  |
 | Validation errors      | Structured `ValidationError`  | Raw `ValueError`      |
 | JSON serialization     | Built-in                      | Requires `cattrs`     |
 | JSON Schema generation | Built-in                      | Not available         |
@@ -1175,7 +1175,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Data validation ensures that input data conforms to expected shapes and types. Pydantic uses type hints to validate data at runtime, converting and coercing values automatically. Think of it as a bouncer at a club: it checks IDs (types), rejects invalid entries (validation errors), and transforms acceptable variations (coercion). Dataclasses with `@dataclass` plus `__post_init__` provide lighter-weight validation. The key insight is that validation should happen at system boundaries, not deep in your logic.
+Data validation ensures that input data conforms to expected shapes and types. Pydantic uses [type hints](/glossary/) to validate data at runtime, converting and coercing values automatically. Think of it as a bouncer at a club: it checks IDs (types), rejects invalid entries (validation errors), and transforms acceptable variations (coercion). Dataclasses with `@dataclass` plus `__post_init__` provide lighter-weight validation. The key insight is that validation should happen at system boundaries, not deep in your logic.
 
 ## Cross-References
 

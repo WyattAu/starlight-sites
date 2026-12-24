@@ -35,7 +35,7 @@ const b = identity(42);
 const c = identity(true);
 ```
 
-The type parameter `T` is inferred from the argument. The function works for any type while
+The [type parameter](/glossary/) `T` is inferred from the argument. The function works for any type while
 Preserving the relationship between the input and output types.
 
 Without generics, one would need either separate functions for each type or unsafe `any` usage:
@@ -50,7 +50,7 @@ This version loses all type information: the caller knows nothing about the retu
 
 ### Type Inference at Call Sites
 
-TypeScript infers generic type arguments from the types of the provided arguments:
+[TypeScript](/glossary/) infers generic type arguments from the types of the provided arguments:
 
 ```ts
 function first<T>(array: T[]): T | undefined {
@@ -352,7 +352,7 @@ type ServiceData = {
 
 ### Syntax
 
-A conditional type has the form `T extends U ? X : Y`. It selects between two types based on whether
+A [conditional type](/glossary/) has the form `T extends U ? X : Y`. It selects between two types based on whether
 `T` is assignable to `U`.
 
 ```ts

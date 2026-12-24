@@ -14,9 +14,9 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Type Punning and the Strict Aliasing Rule
 
-Type punning is the act of accessing the object representation of one type through a pointer or
-Reference of a different type. It is one of the most dangerous and misunderstood areas of C++
-Because the compiler's optimizer relies on the **Strict Aliasing Rule** to perform load/store
+Type punning is the act of accessing the [object](/glossary/) representation of one type through a [pointer](/glossary/) or
+[Reference](/glossary/) of a different type. It is one of the most dangerous and misunderstood areas of C++
+Because the [compiler](/glossary/)'s optimizer relies on the **Strict Aliasing Rule** to perform load/store
 Elimination and reordering.
 
 This module covers the formal rules, the permitted escape hatches, and the real-world patterns where
@@ -57,12 +57,12 @@ C++17). Informally:
 > - an aggregate or union type that includes one of the aforementioned types among its elements or
 >   non-static data members (including, recursively, an element or non-static data member of a
 >   subaggregate or contained union),
-> - a type that is a (possibly cv-qualified) base class type of the dynamic type,
+> - a type that is a (possibly cv-qualified) base [class](/glossary/) type of the dynamic type,
 > - a `char, unsigned char`Or `std::byte` type.
 
 ### Formal Statement and Proof That `reinterpret_cast` Punning Is UB
 
-[N4950 S6.9.2.1]/11 provides an exhaustive list of types through which an object's stored value may
+[N4950 S6.9.2.1]/11 provides an exhaustive [list](/glossary/) of types through which an object's stored value may
 Be accessed. Any access through a glvalue of a type **not** in this list is undefined behavior.
 
 **Claim:** `*reinterpret_cast<U*>(&t)` (where `t` is an object of type `T` and `U` is not in the
@@ -173,7 +173,7 @@ Just the type-punning sites.
 ### 3.1 `memcpy`. The Portable Baseline
 
 Since C++14, `memcpy` is the Standard-blessed mechanism for type punning. [N4950 S6.9]/2 states that
-Copying an object's representation via `memcpy` into an array of `unsigned char` (or `std::byte`)
+Copying an object's representation via `memcpy` into an [array](/glossary/) of `unsigned char` (or `std::byte`)
 And back preserves the original value. The reverse direction (copying bytes into a new object) also
 Constructs a valid object.
 
@@ -239,7 +239,7 @@ C++20 code, `std::bit_cast` is equally portable and adds `constexpr` support. QE
 ### 3.2 `std::bit_cast`. The C++20 Solution
 
 `std::bit_cast<T>(U)` in `<bit>` performs a bitwise copy from an object of type `U` to an object of
-Type `T`Returning the result by value. It is a `constexpr` function.
+Type `T`Returning the result by value. It is a `constexpr` [function](/glossary/).
 
 ```cpp
 #include <bit>
@@ -315,7 +315,7 @@ uint32_t pun_via_union(float f) \{
 \}
 ```
 
-**Caveat:** The union approach is **not constexpr** in the read-from-non-active-member direction.
+**Caveat:** The union approach is **not [constexpr](/glossary/)** in the read-from-non-active-member direction.
 Use `std::bit_cast` for compile-time punning.
 
 ### Detailed Analysis of Union Punning Legality
@@ -744,7 +744,7 @@ union Bad \{
 ```
 
 This is well-formed but dangerous. Writing to `s` then reading from `i` is UB because `std::string`
-Is not copyable. The union-based punning exception only applies to copyable Types where the value
+Is not copyable. The union-based punning [exception](/glossary/) only applies to copyable Types where the value
 representations can be meaningfully reinterpreted.
 
 ### Pitfall 3: Assuming `char*` Aliasing Applies to `signed char*`

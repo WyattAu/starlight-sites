@@ -22,15 +22,15 @@ sources:
 }
 </script>
 
-**History.** The Klein-Gordon equation appeared in 1926 in five papers within months of each other (Schrödinger twice, Klein, Gordon, and Fock), each arriving at the relativistic wave equation from a different route; Schrodinger's non-relativistic limit became quantum mechanics' founding equation instead. The energy-momentum tensor's conservation law descends from Emmy Noether's 1918 theorem applied to spacetime translations, the same symmetry-conservation pairing Stage 5 proved for particle mechanics.
+**History.** The Klein-Gordon equation appeared in 1926 in five papers within months of each other (Schrödinger twice, Klein, Gordon, and Fock), each arriving at the relativistic wave equation from a different route; Schrodinger's non-relativistic limit became quantum mechanics' founding equation instead. The energy-[momentum](/glossary/) tensor's conservation law descends from Emmy Noether's 1918 theorem applied to spacetime translations, the same symmetry-conservation pairing Stage 5 proved for particle mechanics.
 
-**Ponder (attempt the promotion).** Mechanics' Lagrangian L(q, q-dot, t) becomes field theory's Lagrangian density L(phi, phi-dot, grad phi) integrated over space. Attempt the promotion for a vibrating string: what are the field, the velocity density, and the potential density that reproduce the wave equation's Lagrangian?
+**Ponder (attempt the promotion).** Mechanics' Lagrangian L(q, q-dot, t) becomes field theory's Lagrangian density L(phi, phi-dot, grad phi) integrated over space. Attempt the promotion for a vibrating string: what are the field, the [velocity](/glossary/) density, and the potential density that reproduce the wave equation's Lagrangian?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The field is the displacement phi(x, t); the kinetic density is (1/2)(phi-dot)^2, the potential density is (1/2)(phi_x)^2 (the string's stretching) plus maybe (1/2) omega^2 phi^2 (restoring force). The Euler-Lagrange equation for this density is phi-ddot = c^2 phi_xx, the wave equation: the promotion is mechanical once the densities are named.
+The field is the [displacement](/glossary/) phi(x, t); the kinetic density is (1/2)(phi-dot)^2, the potential density is (1/2)(phi_x)^2 (the string's stretching) plus maybe (1/2) omega^2 phi^2 (restoring force). The Euler-Lagrange equation for this density is phi-ddot = c^2 phi_xx, the wave equation: the promotion is mechanical once the densities are named.
 
 </div>
 </details>
@@ -74,7 +74,7 @@ $$
 | ------------------------------------------- | -------------------------------------------------------------------------- |
 | Time translation                            | Energy $E = \int\mathcal{H}\,d^3x$                                         |
 | Space translation                           | Momentum $\mathbf{P} = \int\boldsymbol{\pi}\,d^3x$                         |
-| Rotation                                    | Angular momentum $\mathbf{L} = \int\mathbf{r}\times\boldsymbol{\pi}\,d^3x$ |
+| Rotation                                    | [Angular momentum](/glossary/) $\mathbf{L} = \int\mathbf{r}\times\boldsymbol{\pi}\,d^3x$ |
 | Phase rotation ($\phi \to e^{i\alpha}\phi$) | Charge $Q$                                                                 |
 
 </div>

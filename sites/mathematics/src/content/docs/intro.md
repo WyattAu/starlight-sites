@@ -29,17 +29,17 @@ Welcome to the mathematics notes. These notes cover proof-based undergraduate ma
 
 ## Why This Matters
 
-Mathematics is the language of science and engineering. Abstract algebra provides the algebraic foundations (groups, rings, fields), real analysis builds rigorous calculus, linear algebra handles vector spaces and transformations, and topology generalises continuity and convergence. These subjects interconnect deeply, linear algebra appears in functional analysis, group theory underpins symmetry in physics, and measure theory extends integration beyond Riemann's limitations. Understanding these connections is what transforms computation into understanding.
+Mathematics is the language of science and engineering. Abstract algebra provides the algebraic foundations (groups, rings, fields), real analysis builds rigorous calculus, linear algebra handles [vector](/glossary/) spaces and transformations, and [topology](/glossary/) generalises [continuity](/glossary/) and [convergence](/glossary/). These subjects interconnect deeply, linear algebra appears in functional analysis, group theory underpins symmetry in physics, and measure theory extends [integration](/glossary/) beyond Riemann's limitations. Understanding these connections is what transforms computation into understanding.
 
 ## What You Will Find
 
 - **Abstract Algebra**: Groups, rings, fields, and their homomorphisms, the algebraic structures underlying symmetry and number theory. From the cyclic group ℤ/nℤ to the Monster group, abstract algebra reveals the architecture of mathematical objects.
-- **Real Analysis**: Rigorous treatment of limits, continuity, differentiation, and integration on the real line. The ε-δ framework provides the logical foundation for all of calculus.
+- **Real Analysis**: Rigorous treatment of limits, continuity, [differentiation](/glossary/), and integration on the real line. The ε-δ framework provides the logical foundation for all of calculus.
 - **Linear Algebra**: Vector spaces, linear maps, eigenvalues, and inner product spaces. Linear algebra is the most widely applied area of mathematics, from data science to quantum mechanics.
-- **Multivariable Calculus**: Partial derivatives, gradient, multiple integrals, and vector calculus theorems. Green's, Stokes', and Gauss' theorems unify differential and integral calculus.
+- **Multivariable Calculus**: Partial derivatives, gradient, multiple integrals, and vector calculus theorems. Green's, Stokes', and Gauss' theorems unify differential and [integral](/glossary/) calculus.
 - **Complex Analysis**: Analytic functions, contour integration, and the residue theorem. Complex analysis is the most elegant branch of analysis, differentiability once implies infinite differentiability.
 - **Differential Geometry**: Manifolds, curvature, and geometric structures on smooth spaces. Differential geometry connects calculus to geometry, enabling the study of curved spaces.
-- **Functional Analysis**: Infinite-dimensional vector spaces, bounded operators, and spectral theory. Functional analysis extends linear algebra to function spaces, underpinning quantum mechanics and PDE theory.
+- **Functional Analysis**: Infinite-dimensional vector spaces, bounded operators, and spectral theory. Functional analysis extends linear algebra to [function](/glossary/) spaces, underpinning quantum mechanics and PDE theory.
 
 ## Core Concepts
 
@@ -48,8 +48,8 @@ Mathematics is the language of science and engineering. Abstract algebra provide
 | Area | Central Object | Key Result | Application |
 | ------ | --------------- | ------------ | ------------- |
 | Abstract Algebra | Group $(G, \cdot)$ | Lagrange's Theorem | Symmetry, cryptography |
-| Real Analysis | $\varepsilon$-$\delta$ limit | Bolzano-Weierstrass | Rigorous calculus |
-| Linear Algebra | Vector space $V$ | Spectral Theorem | Data science, quantum |
+| Real Analysis | $\varepsilon$-$\delta$ [limit](/glossary/) | Bolzano-Weierstrass | Rigorous calculus |
+| Linear Algebra | [Vector space](/glossary/) $V$ | Spectral Theorem | Data science, quantum |
 | Complex Analysis | Analytic function $f: \mathbb{C} \to \mathbb{C}$ | Cauchy's Integral Theorem | Contour integration |
 | Differential Geometry | Smooth manifold $M$ | Gauss-Bonnet Theorem | General relativity |
 | Functional Analysis | Banach/Hilbert space | Hahn-Banach Theorem | PDE theory, quantum |
@@ -106,7 +106,7 @@ Mathematics is cumulative, each topic builds on previous ones. If you encounter 
 
 Mathematics is not about memorising formulas or computing answers, it's about building a network of ideas that connect to each other in logically airtight ways. The reason proof-based mathematics feels fundamentally different from computational mathematics is that it's asking a different question. Computational maths asks "what is the answer?" Proof-based maths asks "why must this be true, and what would have to change for it to be false?" This shift in perspective is what transforms a collection of facts into genuine understanding. When you prove a theorem, you're not just verifying a result, you're building a bridge between what you already know and something new, and that bridge must hold weight from every possible direction.
 
-The interconnectedness of mathematical subjects is not a coincidence, it reflects deep structural parallels. Groups describe symmetry, vector spaces describe linear structure, topological spaces describe continuity, and measure spaces describe size. These aren't separate topics; they're different lenses on the same fundamental questions about mathematical objects and their relationships. Understanding why the spectral theorem matters in linear algebra, why compactness matters in analysis, and why the isomorphism theorems matter in algebra, and how they all connect, is what transforms computation into mathematical maturity.
+The interconnectedness of mathematical subjects is not a coincidence, it reflects deep structural parallels. Groups describe symmetry, vector spaces describe linear structure, topological spaces describe continuity, and measure spaces describe size. These aren't separate topics; they're different lenses on the same fundamental questions about mathematical objects and their relationships. Understanding why the spectral theorem matters in linear algebra, why [compactness](/glossary/) matters in analysis, and why the isomorphism theorems matter in algebra, and how they all connect, is what transforms computation into mathematical maturity.
 
 The proof techniques themselves are not arbitrary logical exercises. Direct proof builds a chain from assumptions to conclusion. Proof by contradiction exploits the fact that if a statement isn't true, assuming it's true must create a logical impossibility. Induction captures the idea that if something holds for a base case and each step preserves it, it holds for all natural numbers. Each technique is a tool for attacking a different kind of problem, and learning to recognise which technique to reach for is the core skill of mathematical reasoning.
 

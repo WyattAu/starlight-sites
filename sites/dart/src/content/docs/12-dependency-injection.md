@@ -24,8 +24,8 @@ categories:
 ## What is Dependency Injection
 
 Dependency Injection (DI) is a design pattern that implements **Inversion of Control (IoC)**:
-Instead of a class creating its own dependencies, they are provided from the outside. This decouples
-Consumers from concrete implementations and is fundamental to writing testable, maintainable Dart
+Instead of a [class](/glossary/) creating its own dependencies, they are provided from the outside. This decouples
+Consumers from concrete implementations and is fundamental to writing testable, maintainable [Dart](/glossary/)
 and Flutter code.
 
 ### Core Principles
@@ -70,7 +70,7 @@ class UserService {
 
 Dart and Flutter primarily use two DI approaches:
 
-- **Constructor Injection**: pass dependencies as constructor parameters (preferred)
+- **[Constructor](/glossary/) Injection**: pass dependencies as constructor parameters (preferred)
 - **Service Locator**: central registry where consumers look up dependencies at runtime
 
 The choice between them has significant implications for compile-time safety, testability, and code
@@ -663,7 +663,7 @@ abstract class RegisterModule {
 
 ## Riverpod as DI
 
-Riverpod is both a state management solution and a dependency injection framework. Providers serve
+[Riverpod](/glossary/) is both a state management solution and a dependency injection framework. Providers serve
 as dependency containers with compile-time safety.
 
 ### Providers as Dependency Containers
@@ -1097,7 +1097,7 @@ class OrderFactory {
 | Compile-time safety   | Full, missing deps are compile errors      | None, errors at runtime               | Full, missing providers are compile errors       |
 | Testability           | Excellent, pass mocks directly             | Good, must configure locator per test | Excellent, override providers in ProviderScope   |
 | Boilerplate           | Moderate, thread deps through constructors | Low, register once, get anywhere      | Moderate, declare providers, use ref             |
-| Lazy initialization   | Manual                                      | Built-in (lazy singleton)              | Built-in (provider evaluated on first watch/read) |
+| Lazy initialization   | Manual                                      | Built-in (lazy singleton)              | Built-in ([provider](/glossary/) evaluated on first watch/read) |
 | Scoping               | Manual                                      | Manual                                 | Built-in (ProviderScope, nested scopes)           |
 | Dependency visibility | Explicit in constructor signature           | Hidden, read source to discover       | Visible in provider declaration                   |
 | Lifecycle management  | Manual                                      | Singleton/factory/lazy singleton       | Auto-disposed, keepAlive                          |
@@ -1249,7 +1249,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Dependency injection is like ordering food delivery instead of cooking -- you specify what you want (interface), the kitchen (provider) prepares it, and you do not need to know the recipe (implementation). Constructor injection is the transparent kitchen: you see exactly what ingredients go in. GetIt is the mystery box: you ask for a dish by name and trust the kitchen to deliver. Riverpod is the smart kitchen: it knows what ingredients you need, prepares them lazily, and cleans up when you are done eating. The key insight is that DI is not about frameworks -- it is about making dependencies explicit, visible, and replaceable.
+Dependency injection is like ordering food delivery instead of cooking -- you specify what you want ([interface](/glossary/)), the kitchen (provider) prepares it, and you do not need to know the recipe (implementation). Constructor injection is the transparent kitchen: you see exactly what ingredients go in. GetIt is the mystery box: you ask for a dish by name and trust the kitchen to deliver. Riverpod is the smart kitchen: it knows what ingredients you need, prepares them lazily, and cleans up when you are done eating. The key insight is that DI is not about frameworks -- it is about making dependencies explicit, visible, and replaceable.
 
 ## Worked Examples
 

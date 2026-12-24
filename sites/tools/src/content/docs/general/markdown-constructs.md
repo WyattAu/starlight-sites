@@ -58,7 +58,7 @@ _italic_ or _italic_ **bold** or **bold** **_bold italic_** ~~strikethrough~~
 ![alt text](image.png)
 ```
 
-For images stored in the same docs directory, use relative paths. Docusaurus resolves them at build
+For images stored in the same docs directory, use relative paths. Docusaurus resolves them at [build](/glossary/)
 Time and copies them to the static output.
 
 ### Blockquotes
@@ -377,7 +377,7 @@ Common `@theme` imports:
 
 | Component          | Purpose                               |
 | ------------------ | ------------------------------------- |
-| `CodeBlock`        | Render a code block from a file path  |
+| `CodeBlock`        | Render a code block from a file [path](/glossary/)  |
 | `Tabs` / `TabItem` | Tabbed content switching              |
 | `Details`          | Collapsible sections with React state |
 | `Admonition`       | Programmatic admonition rendering     |

@@ -13,7 +13,7 @@ categories:
 
 ## Stochastic Calculus: Itô Integration and the Itô Formula
 
-**Tier: R (Research).** Builds on probability spaces, measure theory, real
+**Tier: R (Research).** Builds on [probability](/glossary/) spaces, measure theory, real
 analysis and functional analysis. The subject is the mathematics of randomness
 that changes in time, and it is the language of mathematical finance, stochastic
 PDEs, and the modern theory of regularity for rough functions.
@@ -22,12 +22,12 @@ PDEs, and the modern theory of regularity for rough functions.
 
 Attempt these from memory *before* reading.
 
-- What is a filtration? What does it mean for a process to be adapted?
+- What is a filtration? What does it [mean](/glossary/) for a process to be adapted?
 - State the three properties that define Brownian motion.
-- What is the quadratic variation of a function, and what is it for a
+- What is the quadratic variation of a [function](/glossary/), and what is it for a
   differentiable function?
-- State the ordinary chain rule.
-- What does the Lebesgue integral of a function against a measure of unbounded
+- State the ordinary [chain rule](/glossary/).
+- What does the Lebesgue [integral](/glossary/) of a function against a measure of unbounded
   variation require?
 
 ## Motivation: the ordinary integral cannot be used
@@ -68,7 +68,7 @@ process with:
 | -------- | --------- | -------------- |
 | Almost sure nowhere differentiability | Paley–Wiener–Zygmund | there is no $dW/dt$ as a function |
 | Quadratic variation $[W]_t = t$ | almost surely | the source of the extra term in Itô's formula |
-| Scaling: $W_{ct} \sim \sqrt{c}\,W_t$ | in distribution | Brownian motion is its own coarse-grained limit |
+| Scaling: $W_{ct} \sim \sqrt{c}\,W_t$ | in distribution | Brownian motion is its own coarse-grained [limit](/glossary/) |
 
 </div>
 
@@ -192,7 +192,7 @@ by the same conditioning. Summing gives the isometry.
 Simple adapted processes are dense in $L^2(\Omega\times[0,t])$, and because the
 map is an isometry on them it is $L^2$-continuous, so it extends uniquely to the
 closure. That extension *is* the Itô integral: an $L^2$ object, defined by
-continuity rather than pathwise. The cross terms did not merely come out small --
+[continuity](/glossary/) rather than pathwise. The cross terms did not merely come out small --
 they vanished because of adaptedness, the same property that fixed the choice of
 left endpoint above. $\blacksquare$
 
@@ -204,7 +204,7 @@ $$
 $$
 
 *Proof.* Write $Q_n$ for the sum and $\Delta t_i = t_{i+1}-t_i$. Then
-$\mathbb{E}Q_n = \sum_i \Delta t_i = t$, so it is enough to show the variance
+$\mathbb{E}Q_n = \sum_i \Delta t_i = t$, so it is enough to show the [variance](/glossary/)
 vanishes. The increments are independent, and $\operatorname{Var}(\Delta W_i^2) = 2(\Delta t_i)^2$ for a Gaussian, so
 
 $$
@@ -243,7 +243,7 @@ f(W_t) - f(0) = \sum_i f'(W_{t_i})\Delta W_i
 $$
 
 Term by term. The first converges in $L^2$ to the Itô integral, by Theorem 1.
-The second is an ordinary Riemann sum, converging to $\tfrac12\int_0^t f''\,ds$.
+The second is an ordinary [Riemann sum](/glossary/), converging to $\tfrac12\int_0^t f''\,ds$.
 The third is the term Riemann-Stieltjes theory does not have, and it vanishes
 *because* of Theorem 2: by Cauchy-Schwarz in $L^2$,
 
@@ -310,7 +310,7 @@ and choosing the wrong one silently changes the drift.
 
 | Object | Looks like | Is actually |
 | ------ | ---------- | ----------- |
-| $dW/dt$ | a derivative | does not exist; white noise is a distribution |
+| $dW/dt$ | a [derivative](/glossary/) | does not exist; white noise is a distribution |
 | $[W]_t$ | converges to 0 like differentiable functions | converges to $t$ |
 | Itô integral for fixed $W$ | a pathwise Riemann integral | an $L^2$ limit over the probability space |
 | Stratonovich integral | the same as Itô | differs by half the cross quadratic variation |

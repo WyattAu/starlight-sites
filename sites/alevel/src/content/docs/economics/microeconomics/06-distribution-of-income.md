@@ -780,7 +780,7 @@ institutions), technology, and globalisation, not just the level of income.
 
 ### 16.3 Intergenerational Mobility and the Great Gatsby Curve
 
-**Intergenerational income elasticity (IGE)** measures the correlation between parents' and
+**Intergenerational income [elasticity](/glossary/) (IGE)** measures the correlation between parents' and
 children's incomes:
 
 $$
@@ -1406,7 +1406,7 @@ success in this subject.
 
 ## Cross-References
 
-- [Market Failure](/economics/microeconomics/market-failure/) explains how inequality itself can be a form of market failure and how government intervention addresses it.
+- [Market Failure](/economics/microeconomics/market-failure/) explains how inequality itself can be a form of [market failure](/glossary/) and how government intervention addresses it.
 - [Labour Markets](/economics/microeconomics/labour-markets/) analyses wage determination, the minimum wage, and monopsony power as drivers of income inequality.
 - [Development Economics](/economics/macro/development-economics/) examines how inequality interacts with growth, poverty traps, and institutional quality in developing countries.
 - [Fiscal Policy](/economics/macro/fiscal-policy/) details how progressive taxation and transfer payments are used to redistribute income.

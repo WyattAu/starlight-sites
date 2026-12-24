@@ -80,7 +80,7 @@ If $N \subseteq X^*$ is a subspace, then ${}^\perp N$ is a closed subspace of $X
 
 The page states fifteen results; the proofs below are the ones that carry the
 subject, chosen because their arguments; linearity converts boundedness to
-continuity at a point, completeness passes to operator spaces, Hölder
+[continuity](/glossary/) at a point, completeness passes to operator spaces, Hölder
 identifies duals; are the ones every later page reuses.
 
 **Proposition 3.1 (bounded iff continuous).** A linear operator $T$ between
@@ -100,14 +100,14 @@ points. $\blacksquare$
 **Theorem 3.3 ($\mathcal{B}(X,Y)$ is Banach).** If $Y$ is complete, then
 $\mathcal{B}(X, Y)$ with the operator norm is a Banach space.
 
-*Proof.* $\mathcal{B}(X,Y)$ is a vector space, and the operator norm is a norm:
-homogeneity and the triangle inequality come from the norm on $Y$, and
+*Proof.* $\mathcal{B}(X,Y)$ is a [vector space](/glossary/), and the operator norm is a norm:
+homogeneity and the triangle [inequality](/glossary/) come from the norm on $Y$, and
 $\|T\| = 0 \Rightarrow Tx = 0$ for all $\|x\| \leq 1 \Rightarrow T = 0$.
 
 For completeness, let $(T_n)$ be Cauchy in operator norm. Then for each $x$,
 $\|T_nx - T_mx\| \leq \|T_n - T_m\|\,\|x\|$ shows $(T_nx)$ is Cauchy in $Y$,
 which is complete, so $T_nx \to Sx$ for some $Sx$. Define $T$ by $Tx = Sx$;
-linearity passes to the limit. The Cauchy condition gives, for each $\epsilon$
+linearity passes to the [limit](/glossary/). The Cauchy condition gives, for each $\epsilon$
 an $N$ with $\|T_n - T_m\| < \epsilon$ for $n, m \geq N$; letting $m \to \infty$
 in $\|T_nx - T_mx\| \leq \epsilon\|x\|$; legitimate because $Y$'s norm is
 continuous; gives $\|(T_n - T)x\| \leq \epsilon\|x\|$ for all $x$ and
@@ -115,7 +115,7 @@ $n \geq N$. So $T - T_n \in \mathcal{B}(X,Y)$ with norm at most $\epsilon$:
 $T$ is bounded and $T_n \to T$ in operator norm. $\blacksquare$
 
 The proof is the completeness transfer pattern; pointwise Cauchy, identify the
-limit, then upgrade the convergence using the operator-norm structure; and it
+limit, then upgrade the [convergence](/glossary/) using the operator-norm structure; and it
 is the same argument that makes the space of bounded bilinear forms, and every
 $\mathcal{B}(X,Y)$ variant, complete. Note that completeness of $Y$ is
 essential: $\mathcal{B}(X, Y)$ inherits Cauchy limits pointwise, and without
@@ -126,11 +126,11 @@ $1/p + 1/q = 1$, every $\varphi \in (\ell^p)^*$ is
 $\varphi(x) = \sum_n x_n y_n$ for a unique $y \in \ell^q$, and the map
 $y \mapsto \varphi$ is an isometric isomorphism.
 
-*Proof.* Let $e_n$ be the standard basis. Set $y_n = \varphi(e_n)$. For
+*Proof.* Let $e_n$ be the standard [basis](/glossary/). Set $y_n = \varphi(e_n)$. For
 $x \in \ell^p$ define the truncations $x^{(N)} = (x_1, \dots, x_N, 0, \dots)$;
 by linearity $\varphi(x^{(N)}) = \sum_{n \leq N} x_n y_n$.
 
-*Bound on the tail coefficients.* For fixed $n$, consider the vector
+*Bound on the tail coefficients.* For fixed $n$, consider the [vector](/glossary/)
 $x(\alpha) = (\dots, 0, e^{i\alpha_n}|y_n|^{q-1}\operatorname{sgn}(y_n), 0, \dots)$
 with the phase chosen so $|y_n|^q = e^{-i\alpha_n}y_n|y_n|^{q-1}$, supported at
 $n$ and scaled to make $\|x(\alpha)\|_p = |y_n|^{q-1}$. Then
@@ -156,7 +156,7 @@ uniformly in $N$, so $y \in \ell^q$ with $\|y\|_q \leq \|\varphi\|$.
 *Representation and isometry.* Hölder's inequality says the map
 $y \mapsto \varphi_y$, $\varphi_y(x) = \sum x_ny_n$, is bounded with
 $\|\varphi_y\| \leq \|y\|_q$, and equality is attained by the phase-aligned
-sequence; so $\|\varphi_y\| = \|y\|_q$. The truncations $x^{(N)} \to x$ in
+[sequence](/glossary/); so $\|\varphi_y\| = \|y\|_q$. The truncations $x^{(N)} \to x$ in
 $\ell^p$ (dominated convergence, since $x \in \ell^p$), and $\varphi$ is
 continuous, so
 
@@ -261,7 +261,7 @@ $(1, 1, 1, \ldots)$), $J$ is not surjective, so $c_0$ is not reflexive.
 ### 3.7 Applications
 
 - **Quantum mechanics:** Observables are modelled as self-adjoint bounded operators on Hilbert spaces.
-- **Numerical analysis:** The spectral radius of an iteration matrix determines convergence of iterative methods.
+- **Numerical analysis:** The spectral radius of an iteration [matrix](/glossary/) determines convergence of iterative methods.
 - **Partial differential equations:** Bounded operators on Sobolev spaces encode weak formulations of PDEs.
 - **Signal processing:** Bounded linear operators on $L^2$ spaces represent filters and transforms.
 
@@ -277,7 +277,7 @@ $(1, 1, 1, \ldots)$), $J$ is not surjective, so $c_0$ is not reflexive.
 
 ## Cross-References
 
-- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Defines the domain and codomain spaces for bounded linear operators and establishes the dual space framework.
+- **[Normed Spaces and Banach Spaces](/11-functional-analysis/normed-spaces-and-banach-spaces/)**: Defines the [domain](/glossary/) and codomain spaces for bounded linear operators and establishes the dual space framework.
 - **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: Presents the Hahn-Banach, open mapping, and closed graph theorems that govern the behaviour of bounded operators between Banach spaces.
 - **[Compact Operators](/11-functional-analysis/compact-operators/)**: Studies a subclass of bounded operators with finite-dimensional-like properties, crucial for spectral theory.
 

@@ -27,9 +27,9 @@ Repository integrity, and multi-tree management.
 
 **Power tools for Git experts:** Advanced Git commands are like power tools in a workshop, you do not need them every day, but when you do, they save hours of manual work. Commands like `git bisect`, `git stash`and `git worktree` solve specific problems that basic Git cannot handle efficiently.
 
-**Why it matters:** These commands solve real-world problems, `git bisect` finds the exact commit that introduced a bug in minutes instead of hours, `git stash` lets you context-switch without losing work, and `git worktree` lets you work on multiple branches simultaneously.
+**Why it matters:** These commands solve real-world problems, `git bisect` finds the exact [commit](/glossary/) that introduced a bug in minutes instead of hours, `git stash` lets you context-switch without losing work, and `git worktree` lets you work on multiple branches simultaneously.
 
-**The key insight:** `git reflog` is your safety net, it records every movement of HEAD, so even if you accidentally reset or rebase, you can always recover your previous state.
+**The key insight:** `git reflog` is your safety net, it records every movement of HEAD, so even if you accidentally reset or [rebase](/glossary/), you can always recover your previous state.
 
 ## git replace
 
@@ -81,7 +81,7 @@ This means:
 
 - The original object still exists in the object store, unchanged.
 - The replacement object must already exist in the object store.
-- The replacement is local by default; it is not pushed unless you explicitly push `refs/replace/`.
+- The replacement is local by default; it is not pushed unless you explicitly [push](/glossary/) `refs/replace/`.
 
 ### Viewing Replacements
 
@@ -229,7 +229,7 @@ distributable.
 
 **Definition.** A Git note is a blob object associated with a specific commit, stored in a tree
 Under `refs/notes/commits`. The mapping from commit to note is maintained through a tree structure
-where each path component corresponds to characters of the commit hash.
+where each [path](/glossary/) component corresponds to characters of the commit hash.
 
 ### Basic Syntax
 
@@ -320,7 +320,7 @@ If no note exists for the commit, `append` behaves like `add`.
 
 ### Merging Notes
 
-When notes from different branches diverge, you can merge them:
+When notes from different branches diverge, you can [merge](/glossary/) them:
 
 ```bash
 # Merge notes from another notes ref
@@ -465,7 +465,7 @@ Metadata.
 ### Overview
 
 `git describe` produces a human-readable name for a commit based on the nearest annotated tag. It is
-Primarily used for generating version strings in build systems.
+Primarily used for generating version strings in [build](/glossary/) systems.
 
 **Definition.** `git describe` finds the most recent annotated tag that is an ancestor of the given
 Commit, then appends the number of additional commits and an abbreviated object name to uniquely
@@ -838,7 +838,7 @@ Available built-in merge strategies:
 | Driver         | Behavior                                 |
 | -------------- | ---------------------------------------- |
 | `merge=ours`   | Keep our version, ignore theirs entirely |
-| `merge=binary` | No merging; conflict on any modification |
+| `merge=binary` | No merging; [conflict](/glossary/) on any modification |
 
 </div>
 
@@ -1019,7 +1019,7 @@ git submodule foreach --recursive 'echo $path'
 
 ### Tracking Branches
 
-By default, submodules track a specific commit (detached HEAD). You can configure a tracking branch:
+By default, submodules track a specific commit (detached HEAD). You can configure a tracking [branch](/glossary/):
 
 ```bash
 # Add with a tracking branch
@@ -1071,9 +1071,9 @@ Repository. Always follow the full removal procedure.
 
 | Pitfall                                          | Solution                                                                              |
 | ------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| Submodule directory empty after clone            | Run `git submodule update --init --recursive`                                         |
+| Submodule directory empty after [clone](/glossary/)            | Run `git submodule update --init --recursive`                                         |
 | Submodule shows "modified" after `git pull`      | Submodules track commits, not branches; run `git submodule update --init --recursive` |
-| Forgot to commit `.gitmodules` changes           | Stage `.gitmodules` and the submodule path before committing                          |
+| Forgot to commit `.gitmodules` changes           | [Stage](/glossary/) `.gitmodules` and the submodule path before committing                          |
 | Stale submodule in `.git/modules/` after removal | Manually remove `.git/modules/<name>`                                                 |
 | Submodule at wrong commit                        | `cd libs/repo && git checkout <commit>` then `cd ../.. && git add libs/repo`          |
 
@@ -1096,7 +1096,7 @@ Repository. Always follow the full removal procedure.
 
 `git bundle` creates a single file that contains a packfile along with header information about the
 Refs it contains. Bundles can be transported via any medium (USB, email, HTTP) and then cloned or
-Fetched from as if they were a remote.
+Fetched from as if they were a [remote](/glossary/).
 
 **Definition.** A Git bundle is a self-contained binary file encoding a Git packfile and a ref
 Index. It represents a slice of repository history defined by a set of prerequisites (commits that
@@ -1201,7 +1201,7 @@ $ git clone /tmp/project.bundle project
 
 #### Air-Gapped Environments
 
-In security-sensitive environments where machines have no network access:
+In security-sensitive environments where machines have no [network](/glossary/) access:
 
 ```bash
 # On the build server (has internet access)
@@ -2413,7 +2413,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- Git fundamentals (add, commit, push, pull)
+- Git fundamentals (add, commit, push, [pull](/glossary/))
 - branching and merging strategies
 - resolving merge conflicts
 - rebasing and cherry-picking

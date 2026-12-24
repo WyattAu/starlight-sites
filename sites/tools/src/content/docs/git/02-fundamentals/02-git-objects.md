@@ -23,11 +23,11 @@ categories:
 
 ## Intuition
 
-**A library of immutable snapshots:** Git objects are like a library of sealed time capsules, each commit, file, and directory is stored as an immutable object identified by its content hash. Nothing is ever truly deleted; old versions remain accessible through the object graph.
+**A library of immutable snapshots:** Git objects are like a library of sealed time capsules, each [commit](/glossary/), file, and directory is stored as an immutable object identified by its content hash. Nothing is ever truly deleted; old versions remain accessible through the object graph.
 
 **Why it matters:** Understanding Git objects explains why `git checkout` is instant (it just moves a pointer), why `git rebase` rewrites history (it creates new objects), and why `.git` can grow large (old objects accumulate).
 
-**The key insight:** Git stores snapshots, not diffs, each commit points to a complete tree of files. Diffs are computed on demand, not stored. This makes operations like checkout and branch switching O(1) regardless of history size.
+**The key insight:** Git stores snapshots, not diffs, each commit points to a complete tree of files. Diffs are computed on demand, not stored. This makes operations like checkout and [branch](/glossary/) switching O(1) regardless of history size.
 
 ## The Content-Addressable Filesystem
 
@@ -206,7 +206,7 @@ A commit object is a **snapshot of the project at a point in time**, plus metada
 | Field         | Description                                                                                                          |
 | ------------- | -------------------------------------------------------------------------------------------------------------------- |
 | **tree**      | SHA-1 of the root tree object (the directory listing)                                                                |
-| **parent(s)** | SHA-1 of the parent commit(s). Zero parents = initial commit. Multiple parents = merge commit                        |
+| **parent(s)** | SHA-1 of the parent commit(s). Zero parents = initial commit. Multiple parents = [merge](/glossary/) commit                        |
 | **author**    | Name, email, timestamp of the person who wrote the changes                                                           |
 | **committer** | Name, email, timestamp of the person who created the commit (may differ from author during `git rebase` or `git am`) |
 | **message**   | Commit message (includes optional trailers like `Co-authored-by:`)                                                   |
@@ -274,8 +274,8 @@ fields.
 
 ### Reachability and the Object Graph
 
-An object is **reachable** if there exists a path from at least one reference (branch, tag, HEAD,
-stash, reflog entry) to that object. Unreachable objects are candidates for garbage collection (see
+An object is **reachable** if there exists a [path](/glossary/) from at least one reference (branch, tag, HEAD,
+[stash](/glossary/), reflog entry) to that object. Unreachable objects are candidates for garbage collection (see
 [Packing and Garbage Collection](/git/06-internals/packing-and-garbage-collection/)).
 
 ```bash
@@ -417,7 +417,7 @@ Use '--' to separate paths from revisions, like this:
 1. Confusing `git reset` and `git revert`. Reset moves the branch pointer; revert creates a new
    commit that undoes changes.
 
-2. Forgetting to pull before pushing when working collaboratively, leading to merge conflicts.
+2. Forgetting to [pull](/glossary/) before pushing when working collaboratively, leading to merge conflicts.
 
 3. Forgetting edge cases in algorithm design (e.g., empty input, single element, already sorted
    data).

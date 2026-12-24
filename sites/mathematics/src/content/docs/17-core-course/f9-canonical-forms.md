@@ -17,13 +17,13 @@ description: "The chapter where diagonalisation's fine print is honoured: the ro
 reveals itself as pure stretching along an eigenbasis. Then two
 operators walk in and break the promise. The ninety-degree rotation of
 the plane stretches nothing: no direction survives a quarter turn, so
-it has no eigenvector at all. The shift on triples, $(x, y, z) \mapsto
+it has no [eigenvector](/glossary/) at all. The shift on triples, $(x, y, z) \mapsto
 (0, x, y)$, has eigenvalue $0$ and nothing else, and a nonzero
-operator with only one eigenvalue cannot be diagonalised, since a
+operator with only one [eigenvalue](/glossary/) cannot be diagonalised, since a
 diagonal operator with one eigenvalue is i**3.** A diagonalisable operator with sole The naive reading conflates nilpotent with zero: the mistake is treating one eigenvalue as one operator.o. The naive conjecture: without an eigenbasis an
 operator is unclassifiable chaos. The repair is the exact opposite of
 chaos: over $\mathbb{C}$ every operator triangularises, every operator
-satisfies its own characteristic polynomial, and every operator is a
+satisfies its own characteristic [polynomial](/glossary/), and every operator is a
 direct sum of Jordan blocks, shapes as rigid as a barcode. The only
 input is the fundamental theorem of algebra, declared in Stage E, and
 this chapter is where the course finally spends it.
@@ -32,18 +32,18 @@ this chapter is where the course finally spends it.
 the eigenbasis fails, the fallbacks are rigid and finite: always
 triangularise over $\mathbb{C}$, always satisfy your own polynomial
 (Cayley-Hamilton), and decompose into Jordan blocks whose sizes are
-read off a basis-free kernel ladder; refusing $\mathbb{C}$ costs the
+read off a [basis](/glossary/)-free kernel ladder; refusing $\mathbb{C}$ costs the
 Jordan form and buys the rational canonical form, and nothing wilder
 ever appears.</span>
 
 *The blur is deliberate: form your own reading of the page first, then
 click it.*
 
-**Scope.** Consumes 1B through 1D (vector spaces, dimension, quotients,
+**Scope.** Consumes 1B through 1D ([vector](/glossary/) spaces, dimension, quotients,
 determinants as alternating forms, eigenstructure, the spectral
 theorem) and Stage E (the fundamental theorem of algebra, declared,
 whose spending is this chapter's engine). Formal witnesses pause for
-this page: matrix-scale machinery is past core Lean's built-ins, on
+this page: [matrix](/glossary/)-scale machinery is past core Lean's built-ins, on
 the same honest terms as Stages D and E. No new axioms; no new debts.
 One old debt is *partially paid*: Stage E's FTA declaration funds
 Sections 2 through 5, with the full discharge still booked to Stage K.
@@ -129,7 +129,7 @@ Slot 5: enlarging the field finds complex eigenvalues for R, but S's problem is 
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** $x^2 + 1$ (trace $0$, determinant $1$); its roots $\pm i$ are
+**1.** $x^2 + 1$ (trace $0$, [determinant](/glossary/) $1$); its roots $\pm i$ are
 nonreal, so no real eigenvalue. The tempting shortcut is diagonalising as far as possible and stopping; the error is that a defective matrix has no eigenbasis, and the Jordan chain length is data the characteristic polynomial does not reveal. **2.** $S^2(x, y, z) = S(0, x, y) =
 (0, 0, x)$, and $S^3(x, y, z) = (0, 0, 0)$: the triple feeds down one
 slot per application. **3.** A diagonalisable operator with sole
@@ -151,7 +151,7 @@ The trap is letting a sole eigenvalue stand in for the whole operator: the only 
 ## 2. Triangularisation over C: Always Possible
 
 **Theorem (triangularisation).** Let $T$ be an operator on a finite
-dimensional complex vector space $V$. Then $V$ has a basis in which
+dimensional complex [vector space](/glossary/) $V$. Then $V$ has a basis in which
 $T$'s matrix is upper triangular: the matrix of $T(v_j)$ has zeros
 below row $j$.
 
@@ -338,7 +338,7 @@ that can be read off without choosing anything.
 $\ker N^0 = \{0\} \subseteq \ker N \subseteq \ker N^2 \subseteq
 \dots$ Each inclusion holds ($N^k v = 0$ implies $N^{k+1} v = 0$),
 so the dimensions $\beta_k := \dim \ker N^k$ form a nondecreasing
-sequence of integers, bounded by $\dim V$: it stabilises.
+[sequence](/glossary/) of integers, bounded by $\dim V$: it stabilises.
 
 **Ponder (read the shift's ladder first).** For the shift $S$ on
 triples, compute $\beta_0, \beta_1, \beta_2, \beta_3$ before reading
@@ -486,7 +486,7 @@ an eigenvalue, and the characteristic polynomial splits completely
 (FTA). Consider $V_\lambda = \ker(T - \lambda I)^n$. The spaces
 $V_\lambda$ for distinct $\lambda$ intersect only in $0$ (a vector in
 two of them is killed by two coprime polynomials in $T$, whose
-Bezout combination, Stage C's identity transported to polynomials,
+Bezout [combination](/glossary/), Stage C's identity transported to polynomials,
 is the identity operator, so the vector is $0$), and the dimension
 count (Problem 4) shows the sum of the $\dim V_\lambda$ is $n$, so
 $V$ is their direct sum. On $V_\lambda$, the operator $N_\lambda :=
@@ -759,7 +759,7 @@ The algebra of finite dimensions is now closed: whatever an operator
 does, a finite table of rigid shapes describes it exactly. The course
 turns from structure to motion: Stage G (Euclidean analysis) builds
 the calculus of several variables, from convergent sequences through
-the derivative as best linear approximation to the existence theorem
+the [derivative](/glossary/) as best linear approximation to the existence theorem
 for differential equations, discharging the multivariable debts the
 later stages have been leaning on.
 

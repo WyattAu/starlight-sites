@@ -16,8 +16,8 @@ description: "First assessment 2025. The course is organized into five core them
 
 ## IB Computer Science Syllabus Overview
 
-First assessment 2025. The course is organized into five core themes studied at both Standard Level
-(SL) and Higher Level (HL), plus an HL Extension with three additional topics.
+First assessment 2025. The course is organized into five [core](/glossary/) themes studied at both Standard Level
+(SL) and [Higher Level (HL)](/glossary/), plus an HL Extension with three additional topics.
 
 ## Syllabus Content
 
@@ -266,7 +266,7 @@ Students answer additional questions on the HL Extension topics. Calculators are
 | ----------- | ------- | ------------------ |
 | Duration    | 2 hours | 2 hours 15 minutes |
 | Total marks | 80      | 100                |
-| Weighting   | 45%     | 45%                |
+| [Weighting](/glossary/)   | 45%     | 45%                |
 
 </div>
 
@@ -394,7 +394,7 @@ Work.
 
 ## Intuition
 
-The IB Computer Science syllabus is a roadmap of what you need to know. It's organised into five themes, each building on the previous one. System Design is about planning and building systems that work. Computational Thinking is about solving problems with algorithms. Data and Information is about storing and managing data efficiently. Networking and Cybersecurity is about connecting systems and keeping them safe. Programming is about implementing everything else in code.
+The IB [Computer Science](/glossary/) syllabus is a roadmap of what you need to know. It's organised into five themes, each building on the previous one. System Design is about planning and building systems that work. Computational Thinking is about solving problems with algorithms. Data and Information is about storing and managing data efficiently. Networking and Cybersecurity is about connecting systems and keeping them safe. Programming is about implementing everything else in code.
 
 The HL extension goes deeper into resource management (how CPUs and memory work), control (how programs flow), and modelling (how we represent real-world systems in code). Think of the syllabus as a hierarchy: you start with the basics (what is a computer, what is an algorithm), then build up to complex systems (networks, databases, OOP). Each topic connects to the others, you can't understand databases without understanding data structures, and you can't understand networking without understanding protocols.
 

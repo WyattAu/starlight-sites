@@ -67,7 +67,7 @@ $$
 So $\tan\theta_i = \tan\theta_B = n_2/n_1$. $\blacksquare$
 
 At Brewster's angle, the reflected and refracted beams are perpendicular. This is why polarising
-Filters work at specific angles for reflected glare.
+Filters [work](/glossary/) at specific angles for reflected glare.
 
 ### 10.3 Total Internal Reflection and the Evanescent Wave
 

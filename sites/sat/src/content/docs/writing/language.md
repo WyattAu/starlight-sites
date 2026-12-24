@@ -20,12 +20,12 @@ SAT writing study notes - Language
 
 ## Key Concepts
 
-- **Subject-Verb Agreement**: the verb must agree with the true subject. Ignore prepositional phrases between subject and verb.
+- **[Subject-Verb Agreement](/glossary/)**: the verb must agree with the true subject. Ignore prepositional phrases between subject and verb.
 - **Pronoun Clarity**: every pronoun must evidently refer to one antecedent. Avoid ambiguous references.
-- **Parallel Structure**: items in a list or comparison must have the same grammatical form, all gerunds, all infinitives, or all clauses.
-- **Conciseness**: eliminate redundant words and phrases. "Due to the fact that" → "because."
-- **Transition Words**: use appropriate transitions to show relationships, cause/effect, contrast, addition, sequence.
-- **Modifier Placement**: modifiers must be next to the word they modify. Dangling modifiers create confusion.
+- **[Parallel Structure](/glossary/)**: items in a list or comparison must have the same grammatical form, all gerunds, all infinitives, or all clauses.
+- **[Conciseness](/glossary/)**: eliminate redundant words and phrases. "Due to the fact that" → "because."
+- **[Transition Words](/glossary/)**: use appropriate transitions to show relationships, cause/effect, contrast, addition, sequence.
+- **[Modifier Placement](/glossary/)**: modifiers must be next to the word they modify. Dangling modifiers create confusion.
 - **Comma Rules**: use commas after introductory elements, between items in a list, and before coordinating conjunctions joining independent clauses.
 
 ## Key Rules
@@ -38,7 +38,7 @@ SAT writing study notes - Language
 | Parallel structure | "She likes **swimming, to run, and cycling**" | "She likes **swimming, running, and cycling**" |
 | Modifier placement | "**Walking to school**, the rain started" | "**Walking to school**, I noticed the rain started" |
 | Conciseness | "Due to the fact that" | "Because" |
-| Comma splice | "It was late**,** we went home" | "It was late**;** we went home" |
+| [Comma splice](/glossary/) | "It was late**,** we went home" | "It was late**;** we went home" |
 
 </div>
 
@@ -95,7 +95,7 @@ Step 1: "After reviewing the data" is a participial phrase
 Step 2: It must modify the subject of the main clause, but "the conclusion" did not review the data
 Step 3: Correct: "After reviewing the data, **the researchers found** the conclusion obvious"
 
-**Key insight:** A dangling modifier has no logical subject in the main clause. Add the missing subject.
+**Key insight:** A [dangling modifier](/glossary/) has no logical subject in the main clause. Add the missing subject.
 
 ---
 
@@ -114,9 +114,9 @@ Language conventions are the traffic rules of writing, they keep communication f
 
 ## Common Mistakes
 
-**Run-on sentences and fused sentences.** A run-on sentence occurs when two independent clauses are joined without proper punctuation or a conjunction. A fused sentence is two independent clauses with no punctuation at all. Fix these by adding a period, semicolon, or comma with a coordinating conjunction between the clauses.
+**Run-on sentences and fused sentences.** A [run-on sentence](/glossary/) occurs when two independent clauses are joined without proper punctuation or a conjunction. A fused sentence is two independent clauses with no punctuation at all. Fix these by adding a period, [semicolon](/glossary/), or comma with a coordinating conjunction between the clauses.
 
-**Incorrect pronoun-antecedent agreement.** Pronouns must agree with their antecedents in number and gender. When the antecedent is singular and gender-neutral, use "he or she" or restructure the sentence to avoid the pronoun. Do not use "they" as a singular pronoun on the SAT, and ensure pronoun references are unambiguous.
+**Incorrect [pronoun-antecedent agreement](/glossary/).** Pronouns must agree with their antecedents in number and gender. When the antecedent is singular and gender-neutral, use "he or she" or restructure the sentence to avoid the pronoun. Do not use "they" as a singular pronoun on the SAT, and ensure pronoun references are unambiguous.
 
 **Faulty parallel structure.** Items in a list or comparison must have the same grammatical form. For example, "She likes swimming, to run, and cycling" is not parallel; correct it to "She likes swimming, running, and cycling." Parallel structure applies to infinitives, gerunds, clauses, and any coordinated elements.
 

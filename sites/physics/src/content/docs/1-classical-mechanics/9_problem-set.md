@@ -31,7 +31,7 @@ $$
 mgR = mgR\cos\theta + \frac{1}{2}mR^2\dot{\theta}^2 \implies \dot{\theta}^2 = \frac{2g(1 - \cos\theta)}{R}
 $$
 
-Newton's second law in the radial direction:
+[Newton's second law](/glossary/) in the radial direction:
 
 $$
 mg\cos\theta - N = mR\dot{\theta}^2 = 2mg(1 - \cos\theta)
@@ -43,7 +43,7 @@ $$
 \cos\theta = 2(1 - \cos\theta) \implies 3\cos\theta = 2 \implies \theta = \arccos(2/3) \approx 48.2°
 $$
 
-**If you get this wrong, revise:** Section 1.6 (conservation of energy), Section 1.2 (polar
+**If you get this wrong, revise:** Section 1.6 ([conservation of energy](/glossary/)), Section 1.2 (polar
 coordinates).
 
 </details>
@@ -51,13 +51,13 @@ coordinates).
 ### Problem 2
 
 A block of mass $m_1 = 2\,\mathrm{kg}$ on a frictionless horizontal table is connected by a string
-over a pulley to a mass $m_2 = 1\,\mathrm{kg}$ hanging vertically. Find the acceleration using the
+over a pulley to a mass $m_2 = 1\,\mathrm{kg}$ hanging vertically. Find the [acceleration](/glossary/) using the
 Lagrangian.
 
 <details>
 <summary>Solution</summary>
 
-Let $x$ be the displacement of $m_1$ (positive to the right, so $m_2$ moves down).
+Let $x$ be the [displacement](/glossary/) of $m_1$ (positive to the right, so $m_2$ moves down).
 
 $$
 T = \frac{1}{2}(m_1 + m_2)\dot{x}^2, \quad V = -m_2 g x
@@ -246,7 +246,7 @@ $$
 T \propto \sqrt{m/V_0}\, a^\gamma A^\delta \quad \mathrm{with} \quad -1 - \gamma - \delta = 0
 $$
 
-Since $n$ is dimensionless, we need $\delta = n\gamma$ (to make $A/a$ appear with power $n$ in the
+Since $n$ is dimensionless, we need $\delta = n\gamma$ (to make $A/a$ appear with [power](/glossary/) $n$ in the
 energy). Then $-1 - \gamma(1 + n) = 0$ Giving $\gamma = -1/(1+n)$, $\delta = -n/(1+n)$.
 
 $$
@@ -263,7 +263,7 @@ energy scales as $\langle T \rangle \propto E \propto A^n$. The period scales as
 $T \propto \sqrt{\langle T \rangle} / A \propto A^{n/2 - 1} = A^{-(2-n)/2}$. Wait --- let me redo
 this more carefully.
 
-Using $E = V_0(A/a)^n$ and $\langle T \rangle = \frac{n}{n+2}E \propto A^n$. The RMS velocity scales
+Using $E = V_0(A/a)^n$ and $\langle T \rangle = \frac{n}{n+2}E \propto A^n$. The RMS [velocity](/glossary/) scales
 as $v_{\mathrm{rms} \propto A^{n/2}}$. The period is
 $T \propto A/v_{\mathrm{rms} \propto A^{1-n/2} = A^{-(n-2)/2} = A^{-n/(n+2)} \cdot A^{\cdot}}$.
 
@@ -288,7 +288,7 @@ $$
 L = \frac{1}{2}m\dot{\mathbf{r}}^2 + q\dot{\mathbf{r}} \cdot \mathbf{A} - q\phi
 $$
 
-The canonical momentum:
+The canonical [momentum](/glossary/):
 
 $$
 \mathbf{p} = \frac{\partial L}{\partial \dot{\mathbf{r}}} = m\dot{\mathbf{r}} + q\mathbf{A}
@@ -314,7 +314,7 @@ $$
 
 ### Problem 9
 
-Find the inertia tensor of a uniform solid cube of mass $M$ and side $a$ about one of its corners.
+Find the [inertia](/glossary/) tensor of a uniform solid cube of mass $M$ and side $a$ about one of its corners.
 Identify the principal moments of inertia.
 
 <details>
@@ -359,7 +359,7 @@ Principal moments: $I_1 = Ma^2/6$, $I_2 = I_3 = 11Ma^2/12$.
 
 ### Problem 10
 
-A satellite in a circular orbit of radius $r_0$ around Earth receives a brief tangential impulse
+A satellite in a circular orbit of radius $r_0$ around Earth receives a brief tangential [impulse](/glossary/)
 that increases its speed by $\Delta v$. Determine whether the new orbit is elliptical, parabolic, or
 hyperbolic as a function of $\Delta v$.
 
@@ -424,7 +424,7 @@ mass).
 ### Problem 12
 
 Show that the Poisson brackets ${L_x, L_y} = L_z$ and its cyclic permutations hold, where
-$\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the angular momentum.
+$\mathbf{L} = \mathbf{r} \times \mathbf{p}$ is the [angular momentum](/glossary/).
 
 <details>
 <summary>Solution</summary>
@@ -559,7 +559,7 @@ $\mathbf{L}$ and find the precession frequency.
 <details>
 <summary>Solution</summary>
 
-In the body frame, Euler's equations with $I_1 = I_2$ and no external torque:
+In the body frame, Euler's equations with $I_1 = I_2$ and no external [torque](/glossary/):
 
 $$
 I_1\dot{\omega}_1 = (I_1 - I_3)\omega_2\omega_3 = -I_1\omega_2\omega_3
@@ -622,7 +622,7 @@ $$
 m\ddot{x} + kx = -mA\omega^2\cos(\omega t) - mg + mA\omega^2\cos(\omega t) + mg = -mA\omega^2\cos(\omega t)
 $$
 
-Wait, let me redo this. Let $x$ be measured from the equilibrium position. The equation of motion
+Wait, let me redo this. Let $x$ be measured from the [equilibrium](/glossary/) position. The equation of motion
 for the displacement from equilibrium is:
 
 $$
@@ -718,7 +718,7 @@ be a rational multiple of $\pi$.
 
 **Step 3: Only two possibilities.** For the orbit to be closed (not just the apsidal angle to be
 rational, but the orbit to close for all initial conditions), a deeper analysis shows only $n = -1$
-($V \propto -1/r$ Kepler) and $n = 2$ ($V \propto r^2$ Harmonic oscillator) work. For $n = -1$:
+($V \propto -1/r$ Kepler) and $n = 2$ ($V \propto r^2$ Harmonic oscillator) [work](/glossary/). For $n = -1$:
 $\beta^2 = 4$, $\beta = 2$, $\Delta\phi = \pi/2$ (ellipse closes after 2 oscillations, 4 quadrants).
 For $n = 2$: $\beta^2 = 1$, $\beta = 1$, $\Delta\phi = \pi$ (ellipse closes after 1 oscillation, 2
 half-turns).
@@ -746,11 +746,11 @@ Classical mechanics is the foundation of physics: it describes how objects move 
 
 ## Common Mistakes
 
-**Forgetting that normal force does no work:** When a particle slides on a surface, the normal force is perpendicular to displacement and contributes zero work. Including it in energy calculations gives incorrect kinetic energy.
+**Forgetting that normal force does no work:** When a particle slides on a surface, the normal force is perpendicular to displacement and contributes zero work. Including it in energy calculations gives incorrect [kinetic energy](/glossary/).
 
-**Confusing centripetal and centrifugal forces:** Centripetal force is the real net force directed inward; centrifugal force is a fictitious force in the rotating frame. Using centrifugal in an inertial frame gives wrong equations of motion.
+**Confusing centripetal and centrifugal forces:** [Centripetal force](/glossary/) is the real net force directed inward; centrifugal force is a fictitious force in the rotating frame. Using centrifugal in an inertial frame gives wrong equations of motion.
 
-**Neglecting sign conventions in potential energy:** The gravitational potential V = mgh assumes a reference at h = 0. Choosing the wrong reference point or sign flips the energy conservation equation.
+**Neglecting sign conventions in [potential energy](/glossary/):** The gravitational potential V = mgh assumes a reference at h = 0. Choosing the wrong reference point or sign flips the energy conservation equation.
 
 ## Related in this track
 

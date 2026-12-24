@@ -121,7 +121,7 @@ drainage basin features, flood management) are also examined under the physical 
 ### Paper 1 (Compulsory Part)
 
 - **Duration:** 2 hours 30 minutes
-- **Structure:** The paper is divided into two sections. Section A consists of multiple-choice
+- **Structure:** The [paper](/glossary/) is divided into two sections. Section A consists of multiple-choice
   questions (approximately 30 questions). Section B contains data-response and structured questions
   based on provided resources (maps, photographs, graphs, fieldwork data). Questions may span both
   human and physical geography.
@@ -159,7 +159,7 @@ skills.
 
 3. **Fieldwork techniques:** Understand sampling methods (random, systematic, stratified), data
    collection instruments (questionnaires, measurements, observations), and presentation techniques
-   (graphs, maps, cross-sections). Fieldwork questions appear in both Paper 1 and SBA.
+   (graphs, maps, cross-sections). Fieldwork questions appear in both [Paper 1](/glossary/) and SBA.
 
 4. **Essay writing:** For extended-response questions, structure answers with clear paragraphs:
    introduction, point, evidence (case study), explanation, and evaluation. Use geographical

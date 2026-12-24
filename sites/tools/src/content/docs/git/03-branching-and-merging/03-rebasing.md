@@ -22,11 +22,11 @@ categories:
 
 ## Intuition
 
-**Rewriting history to keep it clean:** Rebasing is like rewriting a history book to remove digressions, instead of a messy merge commit that says "combined two timelines," you get a clean linear narrative. The end result is the same, but the history is easier to follow.
+**Rewriting history to keep it clean:** Rebasing is like rewriting a history book to remove digressions, instead of a messy [merge](/glossary/) [commit](/glossary/) that says "combined two timelines," you get a clean linear narrative. The end result is the same, but the history is easier to follow.
 
-**Why it matters:** Clean history makes debugging easier (you can `git bisect` effectively), code review simpler (changes are in logical order), and onboarding faster (new team members can follow the story).
+**Why it matters:** Clean history makes debugging easier (you can `git bisect` effectively), [code review](/glossary/) simpler (changes are in logical order), and onboarding faster (new team members can follow the story).
 
-**The key insight:** Never rebase commits that have been pushed to a shared repository, rewriting published history forces everyone else to reconcile conflicting versions. Rebase only your local, unpushed commits.
+**The key insight:** Never [rebase](/glossary/) commits that have been pushed to a shared repository, rewriting published history forces everyone else to reconcile conflicting versions. Rebase only your local, unpushed commits.
 
 ## What is Rebasing
 
@@ -73,7 +73,7 @@ gitGraph
 ```
 
 Note that `C'` and `E'` are **new commits** with different hashes than `C` and `E`. The original
-commits still exist in the object store (reachable via the reflog) but are no longer on any branch.
+commits still exist in the object store (reachable via the reflog) but are no longer on any [branch](/glossary/).
 
 ## How Rebase Works Internally
 
@@ -126,7 +126,7 @@ $ git rebase --abort
 
 ### Continue a Rebase
 
-After resolving a conflict:
+After resolving a [conflict](/glossary/):
 
 ```bash
 git add <resolved-file>
@@ -258,7 +258,7 @@ Removes the commit entirely. Its changes are discarded.
 
 #### `exec`Run a Shell Command
 
-Runs an arbitrary shell command at that point in the rebase. Useful for automated formatting or test
+Runs an arbitrary [shell](/glossary/) command at that point in the rebase. Useful for automated formatting or test
 validation:
 
 ```
@@ -317,7 +317,7 @@ This is one of the most contentious debates in the Git community. Here is a bala
 | **Clean history**    | Linear history is easier to read with `git log` and `git bisect` |
 | **No merge commits** | Eliminates noisy "Merge branch X into Y" commits                 |
 | **Easier bisect**    | `git bisect` works more reliably on linear history               |
-| **Smaller diff**     | Pull requests contain only feature changes, not merge noise      |
+| **Smaller diff**     | [Pull](/glossary/) requests contain only feature changes, not merge noise      |
 
 </div>
 

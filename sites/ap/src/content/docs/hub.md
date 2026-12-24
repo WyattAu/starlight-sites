@@ -23,21 +23,21 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Advanced Placement program, administered by the College Board, offers college-level coursework across a wide range of disciplines. Earning a high AP exam score can earn you college credit, strengthen your university application, and give you a head start on university-level study. This hub brings together every AP study resource on Wyatt's Notes into a single page, covering Biology, Chemistry, Computer Science A, Computer Science Principles, English Language and Composition, English Literature, History (US, European, and World), Mathematics (Calculus AB, Calculus BC, and Statistics), and Physics (1, 2, and C).
+The Advanced Placement program, administered by the [College Board](/glossary/), offers college-level coursework across a wide range of disciplines. Earning a high [AP exam](/glossary/) score can earn you college credit, strengthen your university application, and give you a head start on university-level study. This hub brings together every AP study resource on Wyatt's Notes into a single page, covering Biology, Chemistry, Computer Science A, Computer Science Principles, English Language and Composition, English Literature, History (US, European, and World), Mathematics (Calculus AB, Calculus BC, and Statistics), and Physics (1, 2, and C).
 
 Whether you are preparing for your first AP exam or refining your technique for a full slate of tests, the guides below give you the content mastery and strategic advantage you need.
 
 ## AP Biology
 
-AP Biology explores the living world at every scale, from molecular processes to ecosystem dynamics. The course is organised around four Big Ideas: evolution, energetics, information transfer, and systems interactions. You will study biochemistry, cell structure and function, genetics and gene expression, evolution and phylogeny, ecology, and animal physiology.
+AP Biology explores the living world at every scale, from molecular processes to [ecosystem](/glossary/) [dynamics](/glossary/). The course is organised around four Big Ideas: evolution, energetics, information transfer, and systems interactions. You will study biochemistry, cell structure and function, genetics and gene expression, evolution and phylogeny, ecology, and animal physiology.
 
-Key topics include the chemistry of life, enzyme kinetics, cellular respiration and photosynthesis, Mendelian and molecular genetics, population genetics, and biological systems. The exam tests both conceptual understanding and data analysis, so practise interpreting graphs, designing experiments, and applying the scientific method.
+Key topics include the chemistry of life, [enzyme](/glossary/) kinetics, cellular respiration and photosynthesis, Mendelian and molecular genetics, population genetics, and biological systems. The exam tests both conceptual understanding and data [analysis](/glossary/), so practise interpreting graphs, designing experiments, and applying the scientific method.
 
 Read the full guide: [AP Biology Study Guide](/biology/).
 
 ## AP Chemistry
 
-AP Chemistry gives you a deep understanding of matter and its interactions. The course covers atomic structure and periodicity, chemical bonding and molecular geometry, intermolecular forces, chemical reactions, stoichiometry, thermodynamics, kinetics, equilibrium, acids and bases, electrochemistry, and nuclear chemistry.
+AP Chemistry gives you a deep understanding of matter and its interactions. The course covers [atomic structure](/glossary/) and periodicity, chemical bonding and molecular geometry, [intermolecular forces](/glossary/), chemical reactions, [stoichiometry](/glossary/), thermodynamics, kinetics, [equilibrium](/glossary/), acids and bases, electrochemistry, and nuclear chemistry.
 
 You will work with Lewis structures, VSEPR theory, ideal gas laws, and equilibrium calculations. The exam rewards both conceptual clarity and quantitative problem-solving. Practise balancing half-reactions, constructing Born-Haber cycles, and interpreting titration curves.
 
@@ -61,7 +61,7 @@ Read the full guide: [AP Computer Science Principles Study Guide](/ap-computer-s
 
 ## AP English Language and Composition
 
-AP English Language and Composition focuses on rhetorical analysis, argumentation, and synthesis. You will analyse non-fiction texts, construct evidence-based arguments, and write persuasive essays. The course develops your ability to evaluate how authors use language to persuade and inform.
+AP English Language and Composition focuses on rhetorical analysis, argumentation, and [synthesis](/glossary/). You will analyse non-fiction texts, construct [evidence](/glossary/)-based arguments, and write persuasive essays. The course develops your ability to evaluate how authors use language to persuade and inform.
 
 The exam includes multiple-choice questions on prose passages and three free-response essays: synthesis, rhetorical analysis, and argumentation.
 
@@ -77,7 +77,7 @@ The AP History programme includes three distinct courses, each with its own them
 
 ### AP United States History
 
-AP US History covers American history from 1491 to the present. Topics include colonial societies, the American Revolution, the Constitution, westward expansion, the Civil War and Reconstruction, industrialisation, the Progressive Era, the World Wars, the Cold War, and contemporary America. You will practise document-based questions (DBQs), long essay questions, and short answer questions.
+AP US History covers American history from 1491 to the present. Topics include colonial societies, the [American Revolution](/glossary/), the Constitution, westward expansion, the [Civil War](/glossary/) and [Reconstruction](/glossary/), industrialisation, the [Progressive Era](/glossary/), the World Wars, the [Cold War](/glossary/), and contemporary America. You will practise document-based questions (DBQs), long essay questions, and short answer questions.
 
 Read the full guide: [AP History Study Guide](/history/).
 
@@ -107,7 +107,7 @@ Practice materials: [AP Calculus BC Practice](/practice-calculus/).
 
 ### AP Statistics
 
-AP Statistics introduces statistical reasoning and data analysis. Topics include exploratory data analysis, sampling and experimental design, probability distributions, sampling distributions, confidence intervals, hypothesis tests, and regression. You will practise interpreting real data sets, constructing statistical arguments, and using technology for calculations.
+AP Statistics introduces statistical [reasoning](/glossary/) and data analysis. Topics include exploratory data analysis, sampling and experimental design, probability distributions, sampling distributions, confidence intervals, hypothesis tests, and regression. You will practise interpreting real data sets, constructing statistical arguments, and using technology for calculations.
 
 Read the full guide: [AP Statistics Study Guide](/statistics/).
 
@@ -129,7 +129,7 @@ AP Physics 2 extends into fluid mechanics, thermodynamics, electricity and magne
 
 ### AP Physics C: Mechanics
 
-AP Physics C: Mechanics is a calculus-based course covering kinematics, Newton's laws, work and energy, systems of particles and linear momentum, rotation, oscillations, and gravitation. The course provides a rigorous treatment of classical mechanics.
+AP Physics C: Mechanics is a calculus-based course covering [kinematics](/glossary/), Newton's laws, work and energy, systems of particles and linear momentum, rotation, oscillations, and gravitation. The course provides a rigorous treatment of classical mechanics.
 
 ### AP Physics C: Electricity and Magnetism
 
@@ -181,7 +181,7 @@ There is no single right number. Focus on quality over quantity. Take AP courses
 
 ### What score do I need to earn college credit?
 
-Most universities award credit for scores of 4 or 5, though some accept scores of 3. Policies vary widely by institution and department. Check the specific university's AP credit policy before registering for exams. Elite universities may grant credit only for scores of 5 or may place you into advanced courses rather than awarding credit.
+Most universities award credit for scores of 4 or 5, though some accept scores of 3. Policies vary widely by institution and department. Check the specific university's [AP credit](/glossary/) policy before registering for exams. Elite universities may grant credit only for scores of 5 or may place you into advanced courses rather than awarding credit.
 
 ### When should I start preparing for AP exams?
 

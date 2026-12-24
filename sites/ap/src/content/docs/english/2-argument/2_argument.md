@@ -22,12 +22,12 @@ categories:
 
 ## What Is an Argument?
 
-An argument is a reasoned attempt to persuade an audience to accept a claim. A strong argument
+An [argument](/glossary/) is a reasoned attempt to persuade an [audience](/glossary/) to accept a claim. A strong argument
 consists of three essential components:
 
 1. **Claim**: A clear, debatable assertion that the writer supports
-2. **Evidence**: Specific support for the claim (facts, statistics, examples, expert testimony)
-3. **Reasoning**: The logical connection between the evidence and the claim (warrants, analysis,
+2. **[Evidence](/glossary/)**: Specific support for the claim (facts, statistics, examples, expert testimony)
+3. **[Reasoning](/glossary/)**: The logical connection between the evidence and the claim (warrants, [analysis](/glossary/),
    explanation)
 
 An argument without evidence is merely an opinion. An argument without reasoning is a list of facts
@@ -128,7 +128,7 @@ The Toulmin model provides a structured framework for constructing and analysing
 
 ## Logical Fallacies
 
-A logical fallacy is a flaw in reasoning that weakens an argument. Recognising fallacies is
+A logical [fallacy](/glossary/) is a flaw in reasoning that weakens an argument. Recognising fallacies is
 essential both for constructing strong arguments and for evaluating others" claims.
 
 ### Common Fallacies
@@ -229,7 +229,7 @@ democratic process."
 
 ## Intuition
 
-Literature is a window into human experience across time and culture. Analysing texts is detective work - examining language, structure, and context to uncover meaning and purpose. Great writing reveals universal truths about human nature while reflecting specific historical and cultural moments. Critical thinking and clear expression are essential tools for understanding and communicating ideas effectively.
+Literature is a window into human experience across time and culture. Analysing texts is detective work - examining language, structure, and context to uncover meaning and [purpose](/glossary/). Great writing reveals universal truths about human nature while reflecting specific historical and cultural moments. Critical thinking and clear expression are essential tools for understanding and communicating ideas effectively.
 
 ## Cross-References
 

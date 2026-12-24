@@ -48,11 +48,11 @@ sources:
 
 ## Multivariable Calculus
 
-Multivariable calculus extends the differential and integral calculus to
-functions of several real variables. The partial derivative generalises the
-ordinary derivative; the multiple integral generalises the definite integral;
-and the three integral theorems of vector calculus (Green, Stokes, and the
-Divergence Theorem) connect the local, differential behaviour of a field to its
+Multivariable calculus extends the differential and [integral](/glossary/) calculus to
+functions of several real variables. The [partial derivative](/glossary/) generalises the
+ordinary [derivative](/glossary/); the multiple integral generalises the definite integral;
+and the three integral theorems of [vector](/glossary/) calculus (Green, Stokes, and the
+[Divergence](/glossary/) Theorem) connect the local, differential behaviour of a field to its
 global, integral behaviour.
 
 The central objects are scalar and vector fields on subsets of Euclidean space,
@@ -77,16 +77,16 @@ University-level multivariable calculus notes covering partial derivatives, vect
 
 ## Topics Covered
 
-- **Partial Derivatives**: Chain rule, gradient, directional derivatives
+- **Partial Derivatives**: [Chain rule](/glossary/), gradient, directional derivatives
 - **Multiple Integrals**: Double and triple integrals, change of variables
 - **Vector Calculus**: Green's theorem, Stokes' theorem, divergence theorem
 - **Optimisation**: Local extrema, Lagrange multipliers, Hessian
 
 ## Prerequisites
 
-- Single-variable calculus (differentiation, integration)
+- Single-[variable](/glossary/) calculus ([differentiation](/glossary/), [integration](/glossary/))
 - Linear algebra (vectors, matrices)
-- Basic topology (open sets, continuity)
+- Basic [topology](/glossary/) (open sets, [continuity](/glossary/))
 - Mathematical proofs and logic
 
 ## How to Use These Notes
@@ -120,13 +120,13 @@ Multivariable calculus extends single-variable ideas to higher dimensions, where
 ### 4.1 Common Mistakes
 
 **Mistake 1: Confusing the gradient with the directional derivative**
-The gradient $\nabla f$ is a vector, while the directional derivative $D_{\mathbf{u}} f = \nabla f \cdot \mathbf{u}$ is a scalar. Students often write $\nabla f$ when they mean $D_{\mathbf{u}} f$ or vice versa. The gradient points in the direction of steepest ascent; the directional derivative gives the rate of change in a specific direction.
+The gradient $\nabla f$ is a vector, while the directional derivative $D_{\mathbf{u}} f = \nabla f \cdot \mathbf{u}$ is a scalar. Students often write $\nabla f$ when they [mean](/glossary/) $D_{\mathbf{u}} f$ or vice versa. The gradient points in the direction of steepest ascent; the directional derivative gives the rate of change in a specific direction.
 
 **Mistake 2: Applying the chain rule incorrectly for multivariable functions**
 When $z = f(x, y)$ with $x = g(t)$ and $y = h(t)$, the chain rule is $\frac{dz}{dt} = \frac{\partial f}{\partial x}\frac{dx}{dt} + \frac{\partial f}{\partial y}\frac{dy}{dt}$. A common error is omitting one of the partial derivative terms or treating partial derivatives like ordinary derivatives. Always account for every path through which the variable depends on $t$.
 
 **Mistake 3: Misidentifying critical points in multivariable optimisation**
-Setting $\nabla f = \mathbf{0}$ is necessary but not sufficient. The Hessian matrix must be checked: positive definite means local minimum, negative definite means local maximum, and indefinite means saddle point. A zero determinant of the Hessian means the test is inconclusive and further analysis is required.
+Setting $\nabla f = \mathbf{0}$ is necessary but not sufficient. The Hessian [matrix](/glossary/) must be checked: positive definite means [local minimum](/glossary/), negative definite means [local maximum](/glossary/), and indefinite means saddle point. A zero [determinant](/glossary/) of the Hessian means the test is inconclusive and further analysis is required.
 
 ## Cross-References
 

@@ -134,7 +134,7 @@ Achievements include:
 Lev Vygotsky (1978) proposed a fundamentally different account of cognitive development, emphasising
 the role of social interaction, language, and culture. Vygotsky argued that cognitive development is
 not an individual, internal process but is fundamentally shaped by the child's interactions with
-more knowledgeable members of the culture.
+more [knowledgeable](/glossary/) members of the culture.
 
 **Key concepts:**
 
@@ -277,7 +277,7 @@ Framework and focuses on the reasoning behind moral judgments rather than the ju
 - **Do not present Piaget and Vygotsky as if one is correct and the other is wrong.** Both theories
   offer valuable but incomplete accounts of cognitive development. Piaget emphasised the individual
   child's active construction of knowledge; Vygotsky emphasised the social and cultural context of
-  learning. Contemporary developmental psychology draws on both perspectives.
+  learning. Contemporary developmental [psychology](/glossary/) draws on both perspectives.
 - **Do not describe Piaget's stages as if all children reach them at the same age.** The age ranges
   are approximate averages. Individual children progress at different rates, and cultural and
   environmental factors influence the pace of development.

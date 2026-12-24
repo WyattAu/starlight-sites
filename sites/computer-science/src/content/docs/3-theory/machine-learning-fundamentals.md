@@ -133,13 +133,13 @@ $$
 \mathcal{L} = -\frac{1}{n} \sum_{i=1}^{n} \sum_{k=1}^{K} y_{ik} \log(\hat{y}_{ik})
 $$
 
-where $y_{ik} = 1$ if example $i$ belongs to class $k$, else $0$.
+where $y_{ik} = 1$ if example $i$ belongs to [class](/glossary/) $k$, else $0$.
 
 ## 3. Decision Trees
 
 ### 3.1 Structure
 
-A tree where:
+A [tree](/glossary/) where:
 
 - **Internal nodes** test a feature (e.g., "is $x_1 \leq 3$?").
 - **Leaves** assign a class label (or regression value).
@@ -204,7 +204,7 @@ BUILD_TREE(data, max_depth, min_samples):
 
 **Pre-pruning:** Stop growing early (max depth, min samples per leaf, min impurity decrease).
 
-**Post-pruning (cost-complexity pruning):**
+**Post-pruning (cost-[complexity](/glossary/) pruning):**
 
 Grow full tree, then prune branches:
 
@@ -703,9 +703,9 @@ Machine learning finds patterns in data without explicit programming. Supervised
 
 | Topic               | Link                                                        |
 | ------------------- | ----------------------------------------------------------- |
-| Algorithms Overview | View         |
+| Algorithms Overview | [View](/glossary/)         |
 | Complexity Theory   | [View](/1-algorithms/complexity-theory/) |
-| Algorithm Design    | [View](/1-algorithms/algorithm-design/)  |
+| [Algorithm](/glossary/) Design    | [View](/1-algorithms/algorithm-design/)  |
 
 </div>
 

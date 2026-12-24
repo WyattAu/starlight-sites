@@ -17,11 +17,11 @@ description: "GNU coreutils is the package that provides the fundamental file, s
 
 ## GNU Coreutils Overview
 
-GNU coreutils is the package that provides the fundamental file, shell, and text manipulation
+GNU coreutils is the package that provides the fundamental file, [shell](/glossary/), and text manipulation
 Utilities on virtually every Linux distribution. These utilities implement the POSIX specifications
 and extend them with GNU-specific options. The package contains roughly 105 programs, grouped into:
 
-- **File utilities**: ls, cp, mv, rm, ln, chmod, chown, touch, mkdir, rmdir stat, du, df, sync
+- **File utilities**: ls, cp, mv, rm, ln, [chmod](/glossary/), [chown](/glossary/), touch, mkdir, rmdir stat, du, df, sync
 - **Text utilities**: cat, head, tail, sort, uniq, tr, cut, paste, join, wc nl, fmt, fold, pr
 - **Shell utilities**: echo, printf, date, tee, basename, dirname, sleep, true
   false, test, expr, yes, timeout
@@ -34,7 +34,7 @@ Competency.
 
 ### grepPattern Matching
 
-grep searches input lines for patterns matching a regular expression and prints matching lines.
+[grep](/glossary/) searches input lines for patterns matching a regular expression and prints matching lines.
 Three main variants exist:
 
 <div class="table-wrap">
@@ -49,7 +49,7 @@ Three main variants exist:
 
 bash
 ## Basic pattern matching
-grep "error" /var/log/syslog
+grep "error" [/var](/glossary/)/log/syslog
 
 ## Case-insensitive
 grep -i "warning" /var/log/syslog
@@ -100,7 +100,7 @@ grep --color=always "pattern" file
 | Character class     | [abc]  | [abc] | [abc]                  |
 | Lookahead           | No       | No      | (?=...)                |
 | Lookbehind          | No       | No      | (?&lt;=...)            |
-| Non-capturing group | No       | No      | (?:...)                |
+| Non-capturing [group](/glossary/) | No       | No      | (?:...)                |
 | Named capture       | No       | No      | (?P&lt;name&gt;...)    |
 | Backreference       | \1     | \1    | \1 or \k&lt;name&gt; |
 | Unicode properties  | No       | No      | \p{L}                  |
@@ -171,7 +171,7 @@ sed -n 'H; ${x; s/\n/ /g; p; }' file.txt  # join all lines
 sed '/start/,/end/s/foo/bar/g' file.txt
 
 # Reference matched text in replacement
-sed 's/\(word1\) \(word2\)/\2 \1/' file.txt  # swap two words
+sed 's/\(word1\) \(word2\)/\2 \1/' file.txt  # [swap](/glossary/) two words
 
 # Extended regex mode (cleaner syntax)
 sed -E 's/(https?):\/\/([^/]+)(.*)/\2/' urls.txt
@@ -186,13 +186,13 @@ bash
 awk '{print $1, $3}' file.txt
 
 # Specify field separator
-awk -F: "{print $1, $7}'' /etc/passwd
+awk -F: "{print $1, $7}'' [/etc](/glossary/)/passwd
 
 # Pattern-action pairs
 awk "/error/ {count++} END {print count}' /var/log/syslog
 
 # BEGIN block (before processing) and END block (after processing)
-awk 'BEGIN {FS=":"; print "Username\tHome"} {print $1, $6} END {print NR " users"}' /etc/passwd
+awk 'BEGIN {FS=":"; print "Username\tHome"} {print $1, $6} END {print NR " users"}' [/etc/passwd](/glossary/)
 
 # Conditional logic
 awk '$3 > 100 {print $1, "high"} $3 &lt;= 100 {print $1, "normal"}' data.txt
@@ -302,13 +302,13 @@ bash
 tr -cs '[:alpha:]' '\n' &lt; document.txt | sort | uniq -c | sort -rn | head -10
 
 # Disk usage by file extension
-find /var/log -type f -name "*.gz" -exec du -b {} + | awk '{sum[$1]++} END {for (s in sum) print s, sum[s]}' | sort -rn
+[find](/glossary/) /var/log -type f -name "*.gz" -exec du -b {} + | awk '{sum[$1]++} END {for (s in sum) print s, sum[s]}' | sort -rn
 
 # Extract IPs from a log file, count occurrences, show top 20
 grep -oP '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}' access.log | sort | uniq -c | sort -rn | head -20
 
 # Find files larger than 100MB
-find / -type f -size +100M -exec ls -lh {} \; 2>/dev/null | awk '{print $5, $9}' | sort -rh
+find / -type f -size +100M -exec ls -lh {} \; 2>[/dev](/glossary/)/null | awk '{print $5, $9}' | sort -rh
 
 # Analyze HTTP response codes from access log
 awk '{print $9}' access.log | sort | uniq -c | sort -rn | head -10
@@ -332,7 +332,7 @@ find /etc -type l                           # symbolic links
 
 # By time
 find /var/log -mtime -7                     # modified in last 7 days
-find /tmp -atime +30                        # accessed more than 30 days ago
+find [/tmp](/glossary/) -atime +30                        # accessed more than 30 days ago
 find / -newer /var/log/syslog               # newer than reference file
 find / -ctime -1                            # status changed in last 24 hours
 
@@ -344,7 +344,7 @@ find / -size +100M -size -500M              # between 100 MiB and 500 MiB
 # By permissions
 find /etc -perm 644                         # exactly mode 644
 find /etc -perm -4000                       # setuid bit set
-find /usr -perm -02000                      # setgid bit set
+find [/usr](/glossary/) -perm -02000                      # setgid bit set
 find /tmp -perm /o+w                        # world-writable
 
 # By owner/group
@@ -357,7 +357,7 @@ find / -maxdepth 3 -name "*.log"            # max 3 levels deep
 find / -mindepth 2 -type d                  # skip the starting directory
 
 # Combine with -a (AND), -o (OR), ! (NOT)
-find /etc -name "*.conf" -a ! -path "*/private/*"
+find /etc -name "*.conf" -a ! -[path](/glossary/) "*/private/*"
 find / \( -name "*.c" -o -name "*.h" \) -type f
 
 # Actions
@@ -376,7 +376,7 @@ find . -name "*.log" -exec gzip {} \;
 find . -name "*.log" -exec gzip {} +
 
 # xargs, reads from stdin, builds command lines
-find . -name "*.log" -print0 | xargs -0 gzip
+find . -name "*.log" -print0 | [xargs](/glossary/) -0 gzip
 
 # xargs with parallel execution
 find . -name "*.log" -print0 | xargs -0 -P 4 gzip
@@ -483,7 +483,7 @@ stat -c '%i %U %G %a %s %y' /etc/passwd
 # %w  birth time (creation)
 
 # Compare two files
-stat -c '%i' file1 file2   # same inode = hard links
+stat -c '%i' file1 file2   # same [inode](/glossary/) = hard links
 
 ## Archiving and Compression
 
@@ -596,7 +596,7 @@ Created in the destination.
 
 ### Permission Model
 
-Linux file permissions are a 12-bit mode stored in the inode:
+Linux [file permissions](/glossary/) are a 12-bit mode stored in the inode:
 
 text
 Type   Owner    Group    Other
@@ -719,7 +719,7 @@ this model with per-user and per-group rules.
 
 bash
 # Check ACL support
-tune2fs -l /dev/sda1 | grep "Default mount options"
+tune2fs -l /dev/sda1 | grep "Default [mount](/glossary/) options"
 # or
 mount | grep acl
 
@@ -748,7 +748,7 @@ setfacl --restore=acl_backup
 
 ACL evaluation order:
 
-1. If the process is the file owner, use owner permissions.
+1. If the [process](/glossary/) is the file owner, use owner permissions.
 2. If there is a matching named user ACL entry, use it (subject to the mask).
 3. If the process is in the owning group or a named group ACL matches, use it (subject to the mask).
 4. Otherwise, use other permissions.

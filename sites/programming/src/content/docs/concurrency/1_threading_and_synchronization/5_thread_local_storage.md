@@ -22,12 +22,12 @@ categories:
 ## Thread-Local Storage (TLS)
 
 This section covers the `thread_local` keyword, TLS implementation mechanisms, performance
-Characteristics, initialization guarantees, TLS in thread pools, and practical patterns such as
+Characteristics, initialization guarantees, TLS in [thread](/glossary/) pools, and practical patterns such as
 Thread-local random number generators.
 
 ## `thread_local` Keyword and Storage Duration
 
-The `thread_local` keyword [N4950 §6.7.3] specifies that a variable has **thread storage duration**:
+The `thread_local` keyword [N4950 §6.7.3] specifies that a [variable](/glossary/) has **thread storage duration**:
 A new instance of the variable is created for each thread, and it is destroyed when the thread
 Exits. The variable is initialized before its first use in each thread.
 
@@ -35,7 +35,7 @@ $$
 \mathrm{thread\_local  T\, x \implies \forall\, t \in \mathrm{Threads: \exists!\, x_t}}
 $$
 
-Thread-local variables can be declared at namespace scope, at block scope, or as `static` class
+Thread-local variables can be declared at [namespace](/glossary/) [scope](/glossary/), at block scope, or as `static` [class](/glossary/)
 Members [N4950 §6.7.3]:
 
 ```cpp
@@ -78,7 +78,7 @@ C++ defines four storage durations [N4950 §6.7.3]:
 </div>
 
 Thread storage duration sits between static and dynamic: like static, the variable persists across
-Function calls; like dynamic, each thread gets its own independent instance. The standard does not
+[Function](/glossary/) calls; like dynamic, each thread gets its own independent instance. The standard does not
 Specify _when_ within a thread's lifetime the storage is allocated, only that it must be available
 before the variable's first odr-use [N4950 §6.7.3].
 
@@ -118,7 +118,7 @@ int main() {
 ## `std::this_thread::get_id()`
 
 `std::this_thread::get_id()` [N4950 §31.4.4.1.6] returns a unique identifier for the current thread.
-The return type is `std::thread::id`. Which is a lightweight, copyable, and comparable type [N4950
+The [return](/glossary/) type is `std::thread::id`. Which is a lightweight, copyable, and comparable type [N4950
 §31.4.4.1.5].
 
 ```cpp
@@ -159,7 +159,7 @@ Behavior.
 
 ### `__thread` Keyword (GCC/Clang Extension)
 
-The `__thread` keyword is a compiler extension that provides TLS with static initialization only. It
+The `__thread` keyword is a [compiler](/glossary/) extension that provides TLS with static initialization only. It
 cannot be used with types that require dynamic initialization (non-trivial constructors).
 
 ```cpp
@@ -236,7 +236,7 @@ The TLS access model determines how the TLS offset is resolved:
   at load time). Fast access, but the executable cannot be loaded via `dlopen` with new TLS
   variables. Used when the TLS variable is defined in the executable or a library loaded at startup.
 - **General Dynamic (GD):** The TLS offset is resolved via a function call (`__tls_get_addr`) at
-  runtime. Slower (function call + possible allocation), but works with dynamically loaded
+  [runtime](/glossary/). Slower (function call + possible allocation), but works with dynamically loaded
   libraries.
 
 The compiler selects the model based on whether the variable is in the executable, a startup
@@ -246,7 +246,7 @@ when you know the library will not be `dlopen`Ed.
 ### ELF TLS Sections
 
 On ELF platforms (Linux, BSD), `thread_local` variables are stored in special sections of the
-Executable or shared object:
+Executable or shared [object](/glossary/):
 
 <div class="table-wrap">
 
@@ -569,7 +569,7 @@ thread_local Logger logger;  // Logger constructor calls config_key()
 
 When `std::exit()` is called, thread-local variables in threads other than the calling thread are
 **not** destroyed [N4950 §6.9.3.4]. Only the calling thread's thread-local variables are destroyed
-during the `std::exit()` process. This is because `std::exit()` does not join or terminate other
+during the `std::exit()` [process](/glossary/). This is because `std::exit()` does not join or terminate other
 Threads, it terminates the process.
 
 ## Interaction with Dynamic Loading (`dlopen`)
@@ -589,7 +589,7 @@ the new module and running its initializers lazily.
 
 :::caution
 pointer obtained Before the unload), the behavior is undefined. The standard does not define safe
-unloading semantics For TLS [N4950 §6.7.3].
+unloading [semantics](/glossary/) For TLS [N4950 §6.7.3].
 :::
 
 ### TLS Slot Exhaustion
@@ -603,7 +603,7 @@ libraries that use the POSIX API directly can exhaust the limit.
 
 **Thread-local storage is like each worker having their own toolbox:** Instead of sharing one toolbox (which would require waiting for others to finish), each thread gets its own copy. No contention, no waiting, but also no sharing. It's like having separate toolboxes in a workshop: each worker can grab their own hammer without asking permission, but if Worker A borrows a tool from Worker B's toolbox, they need to coordinate.
 
-**Why it matters:** Thread-local storage eliminates contention for per-thread data like random number generators, caches, and accumulators. When every thread needs its own copy of something, TLS is the fastest option, no locks, no atomics, no cache-line bouncing. But it comes with subtle pitfalls around initialization order and thread pool reuse.
+**Why it matters:** Thread-local storage eliminates contention for per-thread data like random number generators, caches, and accumulators. When every thread needs its own copy of something, TLS is the fastest option, no locks, no atomics, no cache-line bouncing. But it comes with subtle pitfalls around initialization order and [thread pool](/glossary/) reuse.
 
 **The key insight:** `thread_local` variables are initialized per-thread on first use, not at program start, this lazy initialization is efficient but can surprise you with ordering.
 
@@ -655,7 +655,7 @@ Exits. If the process exits before detached threads complete, the destructors ma
 ### TLS and `fork()`
 
 After `fork()`. Only the calling thread survives. `thread_local` variables in other threads are not
-Copied to the child process. The child process has only the forking thread's TLS state. Accessing
+Copied to the child process. The child process has only the forking thread's TLS [state](/glossary/). Accessing
 TLS variables that were initialized by other threads (before `fork`) may lead to stale or
 Inconsistent state.
 
@@ -668,8 +668,8 @@ Runtime construct [N4950 §6.7.3].
 ### Performance Pitfall: Dynamic Initialization in Hot Paths
 
 If a `thread_local` variable with a non-trivial constructor is accessed for the first time inside a
-Tight loop, the initialization cost is paid on the first iteration. This is fine, but if the
-Constructor acquires a lock or performs I/O, the cost can be significant:
+Tight [loop](/glossary/), the initialization cost is paid on the first iteration. This is fine, but if the
+Constructor acquires a [lock](/glossary/) or performs I/O, the cost can be significant:
 
 ```cpp
 thread_local std::mt19937 rng{std::random_device{}()};
@@ -855,7 +855,7 @@ Deallocation of the entire pool.
 When working with thread-local storage (tls), follow these steps:
 
 1. Identify the problem requirements and constraints
-2. Select the appropriate algorithm, data structure, or technique
+2. Select the appropriate [algorithm](/glossary/), data structure, or technique
 3. Implement the solution step by step
 4. Test with edge cases and verify correctness
 :::

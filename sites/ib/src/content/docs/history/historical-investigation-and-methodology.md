@@ -19,7 +19,7 @@ description: "This document provides a comprehensive guide to the IB History Int
 
 ## Historical Investigation and Methodology
 
-This document provides a comprehensive guide to the IB History Internal Assessment (IA) and the
+This document provides a comprehensive guide to the IB [History](/glossary/) [Internal Assessment (IA)](/glossary/) and the
 methodological foundations underlying all historical inquiry. It covers the structure and
 requirements of the IA, source evaluation techniques (OPVL), research methods, historiographical
 Approaches, essay writing, and citation practices.
@@ -42,7 +42,7 @@ For an overview of the IA structure within the broader IB History course, see [H
 ### 1.1 Overview
 
 The Historical Investigation is an independent research project worth 20% of the IB History grade at
-both Standard Level (SL) and Higher Level (HL). It requires students to formulate a research
+both [Standard Level (SL)](/glossary/) and [Higher Level (HL)](/glossary/). It requires students to formulate a research
 Question, identify and evaluate sources, conduct a substantive investigation, and reflect on the
 process. The total word limit is 2,200 words, distributed across three sections.
 
@@ -52,10 +52,10 @@ process. The total word limit is 2,200 words, distributed across three sections.
 
 | Section                                  | Word Limit         | Content                                                                                              |
 | :--------------------------------------- | :----------------- | :--------------------------------------------------------------------------------------------------- |
-| Identification and Evaluation of Sources | Up to 500 words    | State the research question. Identify and evaluate two sources in detail using OPVL analysis.        |
+| Identification and Evaluation of Sources | Up to 500 words    | State the [research question](/glossary/). Identify and evaluate two sources in detail using OPVL analysis.        |
 | Investigation                            | 1,300--1,600 words | The body of the essay. Present a well-argued, evidence-based investigation of the research question. |
 | Reflection                               | Up to 400 words    | Reflect on the methods used, challenges faced, and what you learned about the historical process.    |
-| Bibliography                             | Not counted        | List all sources used, formatted consistently (Chicago or MLA style).                                |
+| [Bibliography](/glossary/)                             | Not counted        | List all sources used, formatted consistently (Chicago or MLA style).                                |
 
 </div>
 
@@ -137,7 +137,7 @@ The following question stems tend to produce strong research questions:
 
 **Bad:** "What were the causes of the Cold War?"
 
-This is far too broad. The causes of the Cold War encompass ideology, economics, geopolitics,
+This is far too broad. The causes of the Cold War encompass ideology, [economics](/glossary/), geopolitics,
 Personality, and institutional dynamics spanning multiple decades. It cannot be adequately addressed
 in 1,500 words.
 
@@ -215,7 +215,7 @@ Inaccurate, or deliberately manipulated. Soviet economic statistics from the Sta
 Routinely inflated to meet plan targets; Nazi statistics on the Jewish population were collected for
 Genocidal purposes.
 
-**Photographs and visual sources:** Photographs, film footage, posters, cartoons, maps, paintings.
+**Photographs and visual sources:** Photographs, [film](/glossary/) footage, posters, cartoons, maps, paintings.
 Visual sources provide direct evidence of the physical appearance of the past, but they are always
 Constructed representations, not objective records. Photographs are framed, composed, and selected;
 What is outside the frame may be as significant as what is inside it. Robert Capa's photographs of
@@ -448,7 +448,7 @@ of two or more cases along defined dimensions:
 - **Address each criterion systematically:** Discuss each criterion for all cases before drawing
   conclusions. This avoids superficial comparisons.
 - **Explain similarities and differences:** It is not enough to note that two cases were similar or
-  different; you must explain why. Consider factors such as geography, ideology, economic
+  different; you must explain why. Consider factors such as [geography](/glossary/), ideology, economic
   conditions, international context, and the personalities of key individuals.
 - **Reach a substantive conclusion:** The purpose of comparison is to reach a conclusion about the
   nature of the phenomena under study, not merely to catalogue similarities and differences.
@@ -515,7 +515,7 @@ Understanding historiography is essential for IB History for several reasons:
 | :-------------------------- | :---------------------------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------- |
 | Orthodox/Traditionalist     | Established narrative of events; often aligned with contemporary political positions                  | Arthur Schlesinger Jr. (Cold War); Alan Bullock (Hitler)                                      | Tends to reflect the biases of the dominant political culture at the time of writing                                     |
 | Revisionist                 | Challenges orthodox interpretation; often emerges when new evidence becomes available                 | AJP Taylor (WWII origins); William Appleman Williams (Cold War); Gar Alperovitz (atomic bomb) | Can overcorrect in challenging the orthodox view; may reflect the political concerns of its own era                      |
-| Post-Revisionist            | Seeks to synthesise orthodox and revisionist positions; emphasises complexity and multi-causation     | John Lewis Gaddis (Cold War); Ian Kershaw (Hitler); Richard Overy (WWII)                      | Can be criticised for excessive moderation -- a "middle way" that lacks the explanatory power of either extreme          |
+| Post-Revisionist            | Seeks to synthesise orthodox and revisionist positions; emphasises complexity and multi-causation     | John Lewis Gaddis (Cold War); Ian Kershaw (Hitler); Richard Overy (WWII)                      | Can be criticised for excessive [moderation](/glossary/) -- a "middle way" that lacks the explanatory power of either extreme          |
 | Marxist                     | Analyses history through the lens of class struggle, economic relations, and material conditions      | E.P. Thompson; Eric Hobsbawm; Christopher Hill                                                | Tends to reduce complex phenomena to economic determinism; undervalues the role of ideas, culture, and individual agency |
 | Intentionalist              | Historical outcomes result from the deliberate decisions and intentions of individuals                | Alan Bullock (Hitler); Hugh Trevor-Roper (Hitler)                                             | Can underestimate the role of structural forces and circumstantial factors                                               |
 | Structuralist/Functionalist | Historical outcomes result from broader structural forces -- institutional, economic, social          | Hans Mommsen; Martin Broszat (Nazi Germany); Timothy Mason                                    | Can underestimate the role of individual agency and ideological conviction                                               |

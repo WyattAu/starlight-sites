@@ -28,7 +28,7 @@ pedestrians lawfully in the intersection.
 |-----------|---------|------------------|
 | Solid red | Stop before stop line/crosswalk | Full stop; right-turn-on-red where legal and safe after stop |
 | Solid yellow | Signal is about to turn red | Stop if you can do so safely; proceed only if too close to stop |
-| Solid green | Go, after yielding to pedestrians and remaining traffic | Scan left-right-left before entering |
+| Solid green | Go, after [yielding](/glossary/) to pedestrians and remaining traffic | Scan left-right-left before entering |
 
 </div>
 
@@ -39,7 +39,7 @@ stop. If you are at the line or too close, continue through steadily
 
 ## Flashing Indications
 
-- **Flashing red** = stop sign. Full stop, yield, then go when clear.
+- **Flashing red** = [stop sign](/glossary/). Full stop, yield, then go when clear.
 - **Flashing yellow** = proceed with caution, the intersection is
   uncontrolled in effect, or the signal is in warning mode.
 - Dead signal (all dark) = treat as an **all-way stop** in most

@@ -41,20 +41,20 @@ graph TD
    snapshots. All writes are handled as atomic transactions. The DMU also manages the ARC (Adaptive
    Replacement Cache).
 3. **SPA (Storage Pool Allocator):** The lowest layer that manages physical storage. It handles vdev
-   topology, I/O scheduling, checksumming, compression, and self-healing.
+   topology, I/O scheduling, checksumming, [compression](/glossary/), and self-healing.
 
 ### Copy-on-Write Transaction Model
 
 ZFS never overwrites data in place. Every write creates a new copy of the data block, and only after
-the new block is written and its checksum verified does ZFS update the metadata to point to the new
+the new block is written and its [checksum](/glossary/) verified does ZFS update the [metadata](/glossary/) to point to the new
 Block. This has several consequences:
 
-- **Snapshots are instantaneous and free** (initially). A snapshot is a marker in the transaction
+- **Snapshots are instantaneous and free** (initially). A [snapshot](/glossary/) is a marker in the transaction
   history that prevents old blocks from being freed.
 - **No write hole.** Unlike hardware RAID, a power loss during a write cannot leave data and parity
   in an inconsistent state. Either the old data or the new data is referenced, never a partial
   update.
-- **Fragmentation is inevitable.** Over time, as blocks are updated and freed, the pool becomes
+- **[Fragmentation](/glossary/) is inevitable.** Over time, as blocks are updated and freed, the pool becomes
   fragmented. This is the primary trade-off of copy-on-write.
 
 ### Merkle Tree and Checksumming
@@ -107,7 +107,7 @@ Excellent collision resistance.
 
 ### vdev Types
 
-A ZFS pool (zpool) is constructed from one or more vdevs (virtual devices). The vdev is the
+A ZFS [pool (zpool)](/glossary/) is constructed from one or more vdevs (virtual devices). The vdev is the
 Fundamental unit of redundancy and performance. Data is striped across vdevs for performance.
 
 ```mermaid
@@ -128,9 +128,9 @@ graph TD
 | ------------- | ---------- | ---------------- | ------------------- | ----------------- | ---------------- |
 | stripe (none) | 1          | None             | 100%                | N ×               | N ×              |
 | mirror        | 2          | N-1 drives       | 1/N ×               | 1 × (per mirror)  | N ×              |
-| raidz1        | 3          | 1 drive          | (N-1)/N ×           | Moderate          | Good             |
-| raidz2        | 4          | 2 drives         | (N-2)/N ×           | Moderate          | Good             |
-| raidz3        | 5          | 3 drives         | (N-3)/N ×           | Moderate          | Good             |
+| [raidz1](/glossary/)        | 3          | 1 drive          | (N-1)/N ×           | Moderate          | Good             |
+| [raidz2](/glossary/)        | 4          | 2 drives         | (N-2)/N ×           | Moderate          | Good             |
+| [raidz3](/glossary/)        | 5          | 3 drives         | (N-3)/N ×           | Moderate          | Good             |
 | draid1        | 3          | 1 drive + spare  | Similar to raidz1   | Good              | Good             |
 | draid2        | 4          | 2 drives + spare | Similar to raidz2   | Good              | Good             |
 
@@ -148,7 +148,7 @@ Write:
 - Medium writes may leave some sectors unused (wasted space).
 
 This is why RAIDZ capacity is slightly less than the theoretical (N-P)/N formula, where P is the
-Parity count. The actual usable capacity depends on the recordsize and write patterns.
+Parity count. The actual usable capacity depends on the [recordsize](/glossary/) and write patterns.
 
 ### ashift (Sector Size)
 
@@ -157,7 +157,7 @@ Set at pool creation time and cannot be changed afterward.
 
 <div class="table-wrap">
 
-| ashift | Sector Size | When to Use                                 |
+| [ashift](/glossary/) | Sector Size | When to Use                                 |
 | ------ | ----------- | ------------------------------------------- |
 | 9      | 512 bytes   | Legacy drives only                          |
 | 12     | 4 KB        | Most modern HDDs and SSDs                   |
@@ -168,7 +168,7 @@ Set at pool creation time and cannot be changed afterward.
 
 :::caution
 With 4 KB physical sectors causes read-modify-write amplification, devastating performance. On
-TrueNAS, the default `ashift` is 12, which is correct for virtually all modern drives.
+[TrueNAS](/glossary/), the default `ashift` is 12, which is correct for virtually all modern drives.
 :::
 
 ### Pool Creation Examples
@@ -201,7 +201,7 @@ zpool create -o ashift=12 tank \
 
 ### Datasets and Properties
 
-A dataset (zfs filesystem) is a logical namespace within a pool. Each dataset has its own
+A [dataset](/glossary/) (zfs filesystem) is a logical namespace within a pool. Each dataset has its own
 Properties, mount point, and can have its own snapshots, quotas, and compression settings.
 
 ```bash
@@ -229,9 +229,9 @@ zfs get all tank/data
 | recordsize     | 128K                    | Maximum block size for a file      | 128K for media, 16K-64K for VMs, 8K for databases     |
 | dedup          | off                     | Deduplicate blocks                 | Generally off (high memory cost)                      |
 | sync           | standard                | Synchronous write behavior         | `standard` for NFS, `disabled` for scratch            |
-| logbias        | latency                 | Optimize for latency vs throughput | `latency` for databases, `throughput` for media       |
+| logbias        | latency                 | Optimize for latency vs [throughput](/glossary/) | `latency` for databases, `throughput` for media       |
 | primarycache   | all                     | What to store in ARC               | `all` for most workloads                              |
-| secondarycache | all                     | What to store in L2ARC             | `all` if L2ARC present                                |
+| secondarycache | all                     | What to store in [L2ARC](/glossary/)             | `all` if L2ARC present                                |
 
 </div>
 
@@ -247,7 +247,7 @@ Variable-size blocks up to this maximum. The optimal recordsize depends on the w
 | Media files (video, audio, images) | 128K (default)         | Large sequential reads benefit from large blocks |
 | Virtual machine images             | 64K or 16K             | VMs do mixed random/sequential I/O               |
 | Databases (MySQL, PostgreSQL)      | 8K or 16K              | Match the database page size                     |
-| General file storage               | 128K                   | Good balance for mixed workloads                 |
+| General [file storage](/glossary/)               | 128K                   | Good balance for mixed workloads                 |
 | NFS home directories               | 128K                   | Mixed workload, default is fine                  |
 
 </div>
@@ -411,7 +411,7 @@ Acceptable. Consumer NVMe SSDs without PLP should not be used as SLOG devices.
 
 ### Scrub
 
-A scrub reads all data in the pool and verifies checksums. If a checksum mismatch is detected (the
+A [scrub](/glossary/) reads all data in the pool and verifies checksums. If a checksum mismatch is detected (the
 Block is corrupted), ZFS automatically repairs it from a redundant copy (mirror or parity).
 
 ```bash
@@ -437,7 +437,7 @@ zpool status tank
 
 ### Resilver
 
-A resilver rebuilds the data on a replaced drive. Unlike traditional RAID rebuilds, ZFS resilvers
+A [resilver](/glossary/) rebuilds the data on a replaced drive. Unlike traditional RAID rebuilds, ZFS resilvers
 only copy the actual data (not the entire disk), and they prioritize data based on its metadata
 Importance.
 
@@ -469,7 +469,7 @@ Resilver progress and ensure the pool is healthy before and after.
 
 ### Incremental Replication
 
-ZFS send/receive is the native mechanism for replicating datasets between pools or systems. It works
+[ZFS send/receive](/glossary/) is the native mechanism for replicating datasets between pools or systems. It works
 at the block level, sending only the changed blocks between two snapshots.
 
 ```bash
@@ -495,7 +495,7 @@ zfs send -w tank/data@snapshot1 | zfs recv backup/data
 | Full periodic                         | High      | High    | Low        |
 | Incremental periodic                  | Low       | Medium  | Medium     |
 | Continuous (zfs-auto-snapshot + cron) | Low       | Medium  | Medium     |
-| TrueNAS replication task              | Low       | Medium  | Low (GUI)  |
+| TrueNAS [replication](/glossary/) task              | Low       | Medium  | Low (GUI)  |
 
 </div>
 
@@ -571,7 +571,7 @@ TB.
 
 ### Setting dedup=on Without Sufficient RAM
 
-Deduplication maintains an in-memory hash table of every unique block. This table requires
+[Deduplication](/glossary/) maintains an in-memory hash table of every unique block. This table requires
 Approximately 320 bytes per unique block. A 10 TB pool with 4 TB of unique data can require 100+ GB
 of RAM for the dedup table. If the system runs out of RAM and must swap, performance collapses. Only
 Enable dedup if your data is highly redundant (VM templates, ISO images) and you have sufficient
@@ -618,7 +618,7 @@ zpool create -o ashift=12 -O compression=lz4 -O atime=off tank \
 ```
 
 Mirror pools provide the best random I/O performance because every vdev can serve reads
-Independently. A 6-disk mirror pool (3 mirror vdevs) can serve 3× the random IOPS of a single disk.
+Independently. A 6-disk mirror pool (3 mirror vdevs) can serve 3× the random IOPS of a [single disk](/glossary/).
 
 ### RAIDZ2 Pool Design
 
@@ -680,7 +680,7 @@ HDD vdev, dramatically improving directory listing performance.
 
 <div class="table-wrap">
 
-| Data Type                         | lz4 Ratio | zstd-3 Ratio | Compressible |
+| Data Type                         | lz4 Ratio | [zstd](/glossary/)-3 Ratio | Compressible |
 | --------------------------------- | --------- | ------------ | ------------ |
 | Text files (source code, docs)    | 2.0–3.0x  | 2.5–4.0x     | Yes          |
 | JSON, XML, CSV                    | 3.0–5.0x  | 4.0–7.0x     | Yes          |
@@ -738,7 +738,7 @@ The replacement algorithm:
   not its content.
 - If a ghost entry is accessed again (cache miss → hit in ghost list), the data is fetched from disk
   and placed at the head of the appropriate active list.
-- The ARC size is bounded by `arc_max` (primary cache) and `arc_meta_limit` (metadata cache).
+- The [ARC size](/glossary/) is bounded by `arc_max` (primary cache) and `arc_meta_limit` (metadata cache).
 
 ### ARC Metadata Limit
 
@@ -766,7 +766,7 @@ kstat -p zfs:0:arcstats:arc_meta_max
 
 | Property      | Values                               | Default       | Description                  |
 | ------------- | ------------------------------------ | ------------- | ---------------------------- |
-| compression   | off, lz4, lzjb, zstd, gzip-1..9, zle | lz4 (TrueNAS) | Compress data before writing |
+| compression   | off, lz4, lzjb, zstd, [gzip](/glossary/)-1..9, zle | lz4 (TrueNAS) | Compress data before writing |
 | compressratio | Read-only                            | 1.00x         | Current compression ratio    |
 
 </div>
@@ -789,9 +789,9 @@ kstat -p zfs:0:arcstats:arc_meta_max
 
 | Property       | Values       | Default | Description                                   |
 | -------------- | ------------ | ------- | --------------------------------------------- |
-| quota          | Size or none | none    | Maximum space for dataset + children          |
+| [quota](/glossary/)          | Size or none | none    | Maximum space for dataset + children          |
 | refquota       | Size or none | none    | Maximum space for dataset only (not children) |
-| reservation    | Size or none | none    | Minimum space guaranteed for dataset          |
+| [reservation](/glossary/)    | Size or none | none    | Minimum space guaranteed for dataset          |
 | refreservation | Size or none | none    | Minimum space for dataset only                |
 
 </div>
@@ -941,7 +941,7 @@ Force export if necessary.
 | Two disk failures in RAIDZ2   | No data loss, no redundancy      | Replace both disks, resilver |
 | Two disk failures in RAIDZ1   | **Total data loss**              | Restore from backup          |
 | Cache device failure          | Performance degradation only     | Remove and replace cache     |
-| SLOG device failure           | Sync writes fall back to pool    | Remove and replace SLOG      |
+| SLOG device failure           | [Sync writes](/glossary/) fall back to pool    | Remove and replace SLOG      |
 
 </div>
 
@@ -955,7 +955,7 @@ ZFS batches writes into transaction groups for efficiency:
 2. The block is checksummed and added to the current TXG.
 3. When the TXG fills (every ~5 seconds) or is flushed, the entire group is written to disk
    atomically.
-4. The ZIL (ZFS Intent Log) ensures that synchronous writes survive power loss by writing the intent
+4. The [ZIL (ZFS Intent Log)](/glossary/) ensures that synchronous writes survive power loss by writing the intent
    to the log before the TXG is flushed.
 
 ### ZIL (ZFS Intent Log)
@@ -1183,7 +1183,7 @@ linked above.
 
 - [Sharing and Permissions](/02-sharing-and-permissions/sharing-and-permissions/) -- ZFS datasets are shared through protocols like SMB and NFS, connecting pool management to file access.
 - [Backup and Replication](/03-backup-and-replication/backup-and-replication/) -- ZFS snapshots are the foundation for replication-based backup strategies.
-- [ZFS Encryption](/zfs-encryption/) -- Encryption is configured at the dataset level, building on the ZFS pool and dataset architecture.
+- [ZFS Encryption](/zfs-encryption/) -- [Encryption](/glossary/) is configured at the dataset level, building on the ZFS pool and dataset architecture.
 
 ## Sharing-And-Permissions
 
@@ -1205,9 +1205,9 @@ URL: https://truenas.wyattau.com/02-sharing-and-permissions/sharing-and-permissi
 
 ### SMB Protocol Overview
 
-Server Message Block (SMB) is the primary file sharing protocol for Windows environments. TrueNAS
-Uses Samba to provide SMB sharing. Modern versions support SMB 3.1.1, which includes encryption,
-Compression, and continuous availability.
+Server Message Block (SMB) is the primary file sharing protocol for Windows environments. [TrueNAS](/glossary/)
+Uses Samba to provide SMB sharing. Modern versions support SMB 3.1.1, which includes [encryption](/glossary/),
+[Compression](/glossary/), and continuous availability.
 
 <div class="table-wrap">
 
@@ -1235,9 +1235,9 @@ On TrueNAS, the minimum SMB version is configured under **Sharing** → **Window
 
 **SMB Encryption:** Encrypts all SMB traffic, protecting data in transit from eavesdropping. The
 Overhead depends on CPU capability, AES-NI hardware acceleration reduces the cost to approximately
-3–5% throughput reduction. Enable per-share or globally.
+3–5% [throughput](/glossary/) reduction. Enable per-share or globally.
 
-**SMB Multichannel:** Allows multiple network connections between client and server, increasing
+**[SMB Multichannel](/glossary/):** Allows multiple network connections between client and server, increasing
 Throughput and providing failover. The client automatically detects and uses multiple paths.
 
 **Continuous Availability (CA):** Enables transparent failover for clustered file servers. When the
@@ -1250,7 +1250,7 @@ Throughput without CPU involvement.
 ### Setting Up SMB Sharing on TrueNAS
 
 1. Navigate to **Sharing** → **Windows (SMB) Shares** → **Add**.
-2. Select the dataset to share.
+2. Select the [dataset](/glossary/) to share.
 3. Configure the share name and path.
 4. Set the SMB protocol version (minimum SMB3).
 5. Configure access control (local users, Active Directory, or anonymous).
@@ -1260,7 +1260,7 @@ Throughput without CPU involvement.
 
 TrueNAS offers two approaches to SMB permissions:
 
-1. **SMB Dataset Permissions (simplified):** Set via the SMB share configuration. Options include:
+1. **SMB Dataset Permissions (simplified):** Set via the [SMB share](/glossary/) configuration. Options include:
 
 - `DEFAULT`. Use the dataset"s Unix permissions
 - `RESTRICTED`. Only the owner can access
@@ -1406,7 +1406,7 @@ smbstatus
 | Stateful           | No                          | Yes (leases, delegations)   |
 | Locking            | NLM (separate protocol)     | Integrated                  |
 | Security           | AUTH_SYS / AUTH_KRB5        | Mandatory security flavors  |
-| Firewall           | Uses random ports (rpcbind) | Single port (2049)          |
+| [Firewall](/glossary/)           | Uses random ports (rpcbind) | Single port (2049)          |
 | ACLs               | POSIX ACLs                  | NFSv4 ACLs (richer)         |
 | Caching            | Client-side caching limited | Delegations improve caching |
 | Character encoding | Not specified               | UTF-8 required              |
@@ -1422,7 +1422,7 @@ Provides better security, and supports more robust locking.
 NFSv4.1 added:
 
 - **pNFS (Parallel NFS):** Allows clients to access storage devices directly for data transfer,
-  bypassing the NFS server for data path. The metadata server still handles metadata operations.
+  bypassing the NFS server for data path. The [metadata](/glossary/) server still handles metadata operations.
 - **Session trunking:** Multiple connections between client and server for failover and load
   balancing.
 
@@ -1431,7 +1431,7 @@ NFSv4.2 added:
 - **Server-side copy:** COPY operation allows the server to copy data without sending it through the
   client.
 - **Labeled NFS:** Security labels (SELinux, AppArmor) on files.
-- **Space reservation:** Clients can reserve space before writing.
+- **Space [reservation](/glossary/):** Clients can reserve space before writing.
 - **Application I/O hints:** Clients can provide I/O size and alignment hints.
 
 ### NFS Exports on TrueNAS
@@ -1579,7 +1579,7 @@ nas:/mnt/pool/data  /mnt/data  nfs4  rw,hard,intr,_netdev,rsize=1048576,wsize=10
 
 ### iSCSI Architecture
 
-ISCSI (Internet Small Computer System Interface) encapsulates SCSI commands over IP networks,
+[ISCSI (Internet Small Computer System Interface)](/glossary/) encapsulates SCSI commands over IP networks,
 Allowing remote access to block devices. This is used for VM storage, database storage, and any
 Workload that requires raw block access rather than file-level access.
 
@@ -1626,8 +1626,8 @@ LUNs they can see. This provides access control at the iSCSI level:
 
 ### Zvols vs. Datasets for iSCSI
 
-ISCSI LUNs are backed by ZFS zvols (zfs volumes). A zvol is a raw block device managed by ZFS,
-Providing all the benefits of ZFS (checksumming, compression, snapshots, replication) at the block
+ISCSI LUNs are backed by ZFS zvols (zfs volumes). A [zvol](/glossary/) is a raw block device managed by ZFS,
+Providing all the benefits of ZFS (checksumming, compression, snapshots, [replication](/glossary/)) at the block
 Level.
 
 ```bash
@@ -1655,7 +1655,7 @@ Key zvol properties:
 - Zvols are pre-allocated at creation time (unlike datasets that grow dynamically). Choose the size
   carefully, resizing a zvol is possible but requires coordination with the client.
 - Over-provisioning zvols is safe with ZFS, the zvol size is a logical limit, not a physical
-  allocation. As long as the pool has free space, the zvol can be written to up to its logical size.
+  allocation. As long as the pool has [free space](/glossary/), the zvol can be written to up to its logical size.
 - Thin provisioning is the default on TrueNAS. The zvol only consumes pool space as data is written.
   Monitor pool capacity to prevent the zvol from consuming all available space.
 
@@ -1708,7 +1708,7 @@ blacklist {
 
 - **Use dedicated NICs** for iSCSI traffic. Sharing NICs with other traffic introduces latency and
   jitter.
-- **Enable jumbo frames** (MTU 9000) on both the TrueNAS and the initiator for better throughput.
+- **Enable [jumbo frames](/glossary/)** (MTU 9000) on both the TrueNAS and the initiator for better throughput.
 - **Use `sync=standard`** on the zvol for data integrity. Do not use `sync=disabled` for database
   workloads.
 - **Increase the iSCSI queue depth** on the initiator if the workload benefits from deeper queues.
@@ -1824,7 +1824,7 @@ By default, ACLs inherit from the parent directory. This means:
 
 ### TrueNAS User Management
 
-TrueNAS manages users and groups through its web interface:
+TrueNAS manages users and groups through its [web interface](/glossary/):
 
 1. Navigate to **Credentials** → **Local Users** (or **Directory Services** for AD/LDAP).
 2. Create users with appropriate UIDs and GIDs.
@@ -1881,14 +1881,14 @@ when accessing NFS or SMB shares.
 Shadow copies (previous versions) allow users to restore previous versions of files directly from
 Windows Explorer. On TrueNAS, shadow copies are backed by ZFS snapshots.
 
-1. Enable periodic snapshots on the dataset (under **Data Protection** → **Snapshot Tasks**).
+1. Enable periodic snapshots on the dataset (under **Data Protection** → **[Snapshot](/glossary/) Tasks**).
 2. In the SMB share configuration, enable "Shadow Copy."
 3. Windows clients can right-click a file or folder and select "Restore previous versions."
 
 ### Shadow Copy Behavior
 
 - Shadow copies are read-only. Users cannot modify or delete shadow copies.
-- The number of shadow copies depends on the snapshot retention policy.
+- The number of shadow copies depends on the [snapshot retention policy](/glossary/).
 - Shadow copies consume no additional space beyond the snapshots themselves.
 - Large numbers of shadow copies can slow directory listing on Windows clients.
 
@@ -1929,7 +1929,7 @@ For user home directories:
 
 | Mode              | Configuration          | Security | Use Case                 |
 | ----------------- | ---------------------- | -------- | ------------------------ |
-| Authenticated     | User accounts required | High     | Production environments  |
+| Authenticated     | [User accounts](/glossary/) required | High     | Production environments  |
 | Guest (anonymous) | No credentials needed  | Low      | Public file sharing only |
 
 </div>
@@ -2005,7 +2005,7 @@ depending on the cipher used) but eliminates the need for separate VPN tunnels f
 
 ### Enabling SMB3 Encryption Globally
 
-In TrueNAS SCALE, navigate to **Sharing > Windows Shares (SMB) > Settings** and set **SMB Protocol**
+In [TrueNAS SCALE](/glossary/), navigate to **Sharing > Windows Shares (SMB) > Settings** and set **SMB Protocol**
 To `SMB3`. Then enable **Host SMB3 Encryption** to require encryption for all connections.
 
 From the CLI:
@@ -2348,7 +2348,7 @@ URL: https://truenas.wyattau.com/03-backup-and-replication/backup-and-replicatio
 
 ## The 3-2-1 Backup Rule
 
-The 3-2-1 rule is the minimum standard for data protection:
+The [3-2-1 rule](/glossary/) is the minimum standard for data protection:
 
 - **3** copies of your data
 - **2** different storage media (e.g., HDD and cloud)
@@ -2357,10 +2357,10 @@ The 3-2-1 rule is the minimum standard for data protection:
 ZFS makes this rule easy to implement:
 
 1. **Primary copy:** Your live ZFS pool.
-2. **Secondary copy:** A second ZFS pool (on the same NAS or a second NAS) via snapshot and
+2. **Secondary copy:** A second ZFS pool (on the same NAS or a second NAS) via [snapshot](/glossary/) and
    send/receive.
-3. **Tertiary copy (offsite):** Cloud storage via TrueNAS Cloud Sync or a remote NAS via ZFS
-   replication.
+3. **Tertiary copy (offsite):** Cloud storage via [TrueNAS](/glossary/) [Cloud Sync](/glossary/) or a remote NAS via ZFS
+   [replication](/glossary/).
 
 :::caution
 3-2-1-1-0: 3 copies, 2 media, 1 offsite, 1 air-gapped (disconnected), 0 errors (verified restores).
@@ -2396,7 +2396,7 @@ graph LR
 | Type             | Trigger            | Retention                   | Use Case                |
 | ---------------- | ------------------ | --------------------------- | ----------------------- |
 | Periodic         | Cron schedule      | Configured policy           | Day-to-day protection   |
-| Pre-dataset sync | Before replication | Until replication completes | Consistency             |
+| Pre-[dataset](/glossary/) sync | Before replication | Until replication completes | Consistency             |
 | Manual           | Administrator      | Manual                      | Before risky operations |
 | Boot environment | System update      | Until rollback needed       | System recovery         |
 
@@ -2465,7 +2465,7 @@ zfs list -t snapshot -o name -s creation | \
 
 ### Full and Incremental Replication
 
-ZFS send/receive is the native mechanism for creating exact copies of datasets. It works at the
+[ZFS send/receive](/glossary/) is the native mechanism for creating exact copies of datasets. It works at the
 Block level, transferring only the changed blocks.
 
 ```bash
@@ -2492,8 +2492,8 @@ zfs send -Rcv tank/data@snapshot2 | \
 | `-c` | Compress data during transfer               | Slow or metered network links  |
 | `-v` | Verbose output                              | Monitoring progress            |
 | `-i` | Incremental (from snapshot)                 | All subsequent replications    |
-| `-w` | Raw send (preserves encryption)             | Encrypted datasets             |
-| `-L` | Large block send (for recordsize &gt; 128K) | Large recordsize datasets      |
+| `-w` | Raw send (preserves [encryption](/glossary/))             | Encrypted datasets             |
+| `-L` | Large block send (for [recordsize](/glossary/) &gt; 128K) | Large recordsize datasets      |
 
 </div>
 
@@ -2602,7 +2602,7 @@ Set up monitoring and alerting to detect backup failures:
 2. **Replication failures:** Monitor the replication task status and ensure the lag time between
    source and destination is within your RPO target.
 3. **Cloud sync failures:** Cloud sync tasks can fail due to credential expiration, network issues,
-   or quota limits. Set up alerting for these failures.
+   or [quota](/glossary/) limits. Set up alerting for these failures.
 4. **Storage capacity:** Monitor both local and remote backup storage capacity. A full backup
    destination is as bad as no backup.
 
@@ -2630,9 +2630,9 @@ Strategy must ensure that no more than 1 hour of data can be lost.
 | ------------------ | ------------------------------------- | -------------------------------------------- |
 | 0 (zero data loss) | Synchronous replication               | Active-passive cluster with shared storage   |
 | 15 minutes         | Frequent snapshots + replication      | Snapshot every 15 min, replicate immediately |
-| 1 hour             | Hourly snapshots + replication        | Snapshot every hour, replicate hourly        |
-| 24 hours           | Daily snapshots + daily replication   | Snapshot daily, replicate daily              |
-| 1 week             | Weekly snapshots + weekly replication | Snapshot weekly, replicate weekly            |
+| 1 hour             | [Hourly snapshots](/glossary/) + replication        | Snapshot every hour, replicate hourly        |
+| 24 hours           | [Daily snapshots](/glossary/) + daily replication   | Snapshot daily, replicate daily              |
+| 1 week             | [Weekly snapshots](/glossary/) + weekly replication | Snapshot weekly, replicate weekly            |
 
 </div>
 
@@ -2647,7 +2647,7 @@ Able to restore service within 4 hours.
 | ------- | ----------------------------------------------------- |
 | Minutes | Active-passive cluster with automatic failover        |
 | Hours   | Standby hardware + ZFS replication + scripted restore |
-| Days    | New hardware + cloud backup restore                   |
+| Days    | New hardware + [cloud backup](/glossary/) restore                   |
 
 </div>
 
@@ -2670,10 +2670,10 @@ TrueNAS supports snapshot retention policies that prevent snapshot deletion with
 Window. This protects against ransomware that attempts to encrypt files and delete snapshots:
 
 1. Configure a snapshot task with a retention period that exceeds your recovery window.
-2. TrueNAS SCALE supports "protected" snapshots that cannot be deleted manually within the retention
+2. [TrueNAS SCALE](/glossary/) supports "protected" snapshots that cannot be deleted manually within the retention
    period.
 3. For maximum protection, replicate snapshots to a separate system where the replication
-   destination has its own snapshot retention policy.
+   destination has its own [snapshot retention policy](/glossary/).
 
 ### Defense in Depth
 
@@ -2702,7 +2702,7 @@ Window. This protects against ransomware that attempts to encrypt files and dele
 TrueNAS supports dataset-level encryption using AES-256-GCM:
 
 1. Create an encrypted dataset or pool.
-2. The encryption key is protected by a passphrase or a key file.
+2. The [encryption key](/glossary/) is protected by a passphrase or a key file.
 3. Without the key, the data is unreadable. Even if the drives are physically stolen.
 
 ```bash
@@ -2761,7 +2761,7 @@ $$
 Time = \frac{Data\_Size}{Bandwidth \times Efficiency}
 $$
 
-Where efficiency accounts for compression and deduplication ( 0.5–0.8 for compressed data).
+Where efficiency accounts for [compression](/glossary/) and [deduplication](/glossary/) ( 0.5–0.8 for compressed data).
 
 ### Forgetting to Rotate Encryption Keys
 
@@ -2950,14 +2950,14 @@ If the entire TrueNAS server is lost (fire, flood, theft):
    directly.
 4. **Configure services.** Restore SMB shares, NFS exports, users, and permissions from the
    configuration backup.
-5. **Verify data integrity.** Run a scrub on the imported pool.
+5. **Verify data integrity.** Run a [scrub](/glossary/) on the imported pool.
 6. **Restore any data not in the replication.** Use cloud sync or offline backups.
 
 ## Backup Encryption Details
 
 ### Dataset-Level Encryption
 
-TrueNAS SCALE supports ZFS native encryption:
+TrueNAS SCALE supports [ZFS native encryption](/glossary/):
 
 ```bash
 # Create an encrypted dataset
@@ -3558,10 +3558,10 @@ URL: https://truenas.wyattau.com/04-apps-and-services/apps-and-services/
 
 ### Kubernetes-Based App Architecture
 
-TrueNAS SCALE uses a Kubernetes-based application framework. Apps run as Helm charts deployed into a
+[TrueNAS](/glossary/) SCALE uses a Kubernetes-based application framework. Apps run as Helm charts deployed into a
 Lightweight Kubernetes cluster managed by TrueNAS. This provides:
 
-- Container orchestration (restart policies, health checks)
+- [Container](/glossary/) orchestration (restart policies, health checks)
 - Service discovery and networking
 - Persistent storage via iX volumes (backed by ZFS datasets)
 - Resource limits (CPU, memory)
@@ -3569,7 +3569,7 @@ Lightweight Kubernetes cluster managed by TrueNAS. This provides:
 
 ### App Catalog
 
-TrueNAS SCALE provides two app catalogs:
+[TrueNAS SCALE](/glossary/) provides two app catalogs:
 
 <div class="table-wrap">
 
@@ -3634,8 +3634,8 @@ The open-source alternative.
 
 **TrueNAS configuration:**
 
-1. Install Plex or Jellyfin from the app catalog.
-2. Create a dataset for media: `tank/media/movies`, `tank/media/tv`, `tank/media/music`.
+1. Install Plex or Jellyfin from the [app catalog](/glossary/).
+2. Create a [dataset](/glossary/) for media: `tank/media/movies`, `tank/media/tv`, `tank/media/music`.
 3. Configure storage mounts in the app settings to point to the media datasets.
 4. Set the container's PUID/PGID to match the user that owns the media files.
 5. For hardware transcoding (Plex Pass), configure GPU passthrough.
@@ -3646,7 +3646,7 @@ The open-source alternative.
   Quadro/Tesla is recommended.
 - Direct play (no transcoding) requires no CPU/GPU and is preferred. Ensure your media is in a
   format compatible with your clients (H.264/H.265, AAC audio).
-- Metadata databases should be stored on SSD-backed datasets for fast library scanning.
+- [Metadata](/glossary/) databases should be stored on SSD-backed datasets for fast library scanning.
 
 ### Nextcloud
 
@@ -3658,7 +3658,7 @@ Nextcloud is a self-hosted file sync, collaboration, and communication platform.
 2. Create a dataset for Nextcloud data: `tank/apps/nextcloud/data`.
 3. Create a database (MariaDB/PostgreSQL). Either as a separate app or using the built-in SQLite.
 4. Configure the database connection in Nextcloud's environment variables.
-5. Set up a reverse proxy (Traefik or Nginx Proxy Manager) for HTTPS.
+5. Set up a reverse proxy (Traefik or Nginx Proxy Manager) for [HTTPS](/glossary/).
 
 **Key considerations:**
 
@@ -3724,7 +3724,7 @@ TrueNAS SCALE supports KVM-based virtual machines with full hardware virtualizat
 | ------------- | -------------- | ------------------------------------------------- |
 | CPU           | 2+ vCPUs       | Pin to specific cores for performance             |
 | Memory        | 4 GB+          | Use dynamic memory if workload varies             |
-| Disk          | ZVOL           | Use `volblocksize=64K` or `128K`                  |
+| Disk          | [ZVOL](/glossary/)           | Use `volblocksize=64K` or `128K`                  |
 | Network       | VirtIO         | VirtIO is fastest; use `e1000` only for legacy OS |
 | Boot firmware | UEFI           | Required for modern OS (Windows 11, Linux)        |
 | Graphics      | VNC or SPICE   | SPICE provides better performance                 |
@@ -3856,13 +3856,13 @@ Container.
 
 Host path volumes mount an existing ZFS dataset directly into the container. This provides:
 
-- Full control over the dataset properties (compression, snapshots, encryption)
+- Full control over the dataset properties ([compression](/glossary/), snapshots, [encryption](/glossary/))
 - Direct access to the data from the host system
-- Ability to use ZFS snapshots and replication for app data backup
+- Ability to use ZFS snapshots and [replication](/glossary/) for app data backup
 
 ### Storage Best Practices
 
-1. **Separate datasets per app:** This allows per-app snapshot policies and quota management.
+1. **Separate datasets per app:** This allows per-app [snapshot](/glossary/) policies and [quota](/glossary/) management.
 2. **Use SSD-backed datasets for databases and metadata:** SQLite, PostgreSQL, and metadata
    directories benefit from SSD latency.
 3. **Enable snapshots on app data datasets:** This allows point-in-time recovery of app data.
@@ -3889,7 +3889,7 @@ Host path volumes mount an existing ZFS dataset directly into the container. Thi
 | ------------------- | -------------------- | ----------------------------- |
 | Configuration files | Yes                  | Snapshot or file backup       |
 | Databases           | Yes                  | ZFS snapshot + replication    |
-| Media libraries     | Yes                  | Snapshot + cloud sync         |
+| Media libraries     | Yes                  | Snapshot + [cloud sync](/glossary/)         |
 | Application logs    | Optional             | Log rotation, short retention |
 | Cache/temp data     | No                   | Use ephemeral storage         |
 | Container images    | No                   | Re-downloaded on deploy       |
@@ -3929,7 +3929,7 @@ zfs rollback tank/apps/nextcloud/data@pre-update-20240101
 | Issue                         | Likely Cause                                       | Solution                          |
 | ----------------------------- | -------------------------------------------------- | --------------------------------- |
 | App won't start               | Port conflict, missing storage, image pull failure | Check logs, verify config         |
-| App starts but is unreachable | Network misconfiguration, firewall                 | Check port mapping, DNS           |
+| App starts but is unreachable | Network misconfiguration, [firewall](/glossary/)                 | Check port mapping, DNS           |
 | App crashes after update      | Data migration issue, config change                | Check logs, rollback snapshot     |
 | Slow performance              | Storage on HDD, insufficient resources             | Move to SSD, increase CPU/RAM     |
 | Cannot connect to database    | Database not ready, wrong credentials              | Wait for DB to initialize, verify |
@@ -3953,7 +3953,7 @@ midclt call chart.release.query
 
 1. Check the app's changelog for breaking changes before updating.
 2. Snapshot the app's data dataset.
-3. Update the app via the TrueNAS web interface.
+3. Update the app via the TrueNAS [web interface](/glossary/).
 4. Verify the app is functioning correctly after the update.
 5. If the update breaks the app, rollback using the snapshot.
 
@@ -4187,9 +4187,9 @@ scrape_configs:
 Key panels to include:
 
 - Pool capacity gauge per pool
-- Pool I/O throughput (read/write) time series
+- Pool I/O [throughput](/glossary/) (read/write) time series
 - ARC hit ratio and size time series
-- Disk temperature heatmap
+- [Disk temperature](/glossary/) heatmap
 - SMART health status table (error counts, wear level)
 - Network interface throughput
 - CPU and memory utilization
@@ -4659,7 +4659,7 @@ URL: https://truenas.wyattau.com/05-monitoring-and-alerting/monitoring-and-alert
 
 ### Dashboard
 
-The TrueNAS dashboard provides a real-time overview of system health:
+The [TrueNAS](/glossary/) dashboard provides a real-time overview of system health:
 
 <div class="table-wrap">
 
@@ -4668,7 +4668,7 @@ The TrueNAS dashboard provides a real-time overview of system health:
 | CPU Usage          | Per-core utilization percentage              |
 | Memory Usage       | Used, free, cached, and wired memory         |
 | Pool Usage         | Per-pool capacity, used, and available space |
-| Network            | Interface throughput (Rx/Tx)                 |
+| Network            | Interface [throughput](/glossary/) (Rx/Tx)                 |
 | Disk I/O           | Read/write throughput per pool or disk       |
 | System Temperature | CPU, disk, and enclosure temperatures        |
 | System Load        | 1, 5, and 15 minute load averages            |
@@ -4682,7 +4682,7 @@ Navigate to **System** → **Advanced** for detailed system information:
 - **System:** Hostname, uptime, kernel version, platform
 - **Hardware:** CPU model, RAM amount, PCI devices
 - **Network:** Interface configuration, IP addresses, MAC addresses
-- **Storage:** Pool status, disk information, SLOG/L2ARC status
+- **Storage:** [Pool status](/glossary/), disk information, SLOG/[L2ARC](/glossary/) status
 
 ---
 
@@ -4763,7 +4763,7 @@ Critical attributes to monitor:
 
 ### Scrub Configuration
 
-1. Navigate to **Data Protection** → **Scrub Tasks** → **Add**.
+1. Navigate to **Data Protection** → **[Scrub](/glossary/) Tasks** → **Add**.
 2. Select the pool to scrub.
 3. Set the schedule (Monthly is standard for HDD pools; Weekly for SSD pools).
 4. Set the threshold (minimum days between scrubs).
@@ -4813,7 +4813,7 @@ zpool status tank
 2. Configure the email settings:
 
 - SMTP server address and port
-- Encryption (TLS/SSL)
+- [Encryption](/glossary/) (TLS/SSL)
 - Authentication (username/password or app-specific password)
 - From address
 - To addresses (comma-separated)
@@ -4830,7 +4830,7 @@ TrueNAS classifies alerts into severity levels:
 | ----------- | ------------------------- | ------------------------------------- |
 | Critical    | Immediate action required | Pool degraded, disk failure           |
 | Warning     | Attention needed          | SMART predictive failure, temperature |
-| Information | Informational             | Scrub completed, snapshot created     |
+| Information | Informational             | Scrub completed, [snapshot](/glossary/) created     |
 
 </div>
 
@@ -4842,7 +4842,7 @@ Configure alert rules for:
 - **Temperature:** Disk or CPU temperature exceeding threshold
 - **Pool capacity:** Pool usage exceeding 80% or 90%
 - **Scrub errors:** Any errors found during scrub
-- **Replication lag:** Replication destination falling behind source
+- **[Replication](/glossary/) lag:** Replication destination falling behind source
 - **UPS events:** Power failure, battery low, on battery
 
 ---
@@ -4962,7 +4962,7 @@ Use the SNMP data with:
 
 TrueNAS can export metrics to Prometheus for visualization in Grafana:
 
-1. Deploy the Prometheus + Grafana stack from the TrueNAS app catalog.
+1. Deploy the Prometheus + Grafana stack from the TrueNAS [app catalog](/glossary/).
 2. Configure Prometheus to scrape TrueNAS metrics (via the node exporter or the TrueNAS API).
 3. Import pre-built Grafana dashboards for TrueNAS.
 
@@ -4974,7 +4974,7 @@ TrueNAS can export metrics to Prometheus for visualization in Grafana:
 | ------------------ | --------- | ------------------------------------- |
 | Pool capacity      | ZFS       | &gt; 80% warning, &gt; 90% critical   |
 | Pool health        | ZFS       | Any non-ONLINE state                  |
-| Disk temperature   | SMART     | &gt; 55 °C (HDD), &gt; 70 °C (SSD)    |
+| [Disk temperature](/glossary/)   | SMART     | &gt; 55 °C (HDD), &gt; 70 °C (SSD)    |
 | CPU utilization    | System    | &gt; 90% for 5+ minutes               |
 | Memory utilization | System    | &gt; 90% sustained                    |
 | ARC hit ratio      | ZFS       | &lt; 80% (consider more RAM or L2ARC) |
@@ -5128,7 +5128,7 @@ Alert fatigue occurs when too many low-priority alerts desensitize administrator
 
 ### Not Configuring Email Alerts
 
-A TrueNAS system without email alerts is a silent system. Disk failures, pool degradation, and other
+A TrueNAS system without [email alerts](/glossary/) is a silent system. Disk failures, pool degradation, and other
 Critical events will go unnoticed until data is lost. Always configure email alerts and verify they
 Work with a test email.
 
@@ -5142,7 +5142,7 @@ Failures early.
 
 A SMART predictive failure warning means the drive has a high probability of failing. Replace the
 Drive immediately, do not wait for it to fail completely. The longer you wait, the higher the risk
-of a second drive failing before the resilver completes.
+of a second drive failing before the [resilver](/glossary/) completes.
 
 ### Not Testing UPS Shutdown
 
@@ -5282,7 +5282,7 @@ watch -n 5 "smartctl -A /dev/sda | grep -i temperature'
 
 ### Scrub Mechanics
 
-During a scrub, ZFS reads every block in the pool and verifies its checksum:
+During a scrub, ZFS reads every block in the pool and verifies its [checksum](/glossary/):
 
 1. Read the block and its stored checksum.
 2. Compute the checksum of the read data.
@@ -5300,7 +5300,7 @@ During a scrub, ZFS reads every block in the pool and verifies its checksum:
 | All-SSD      | 500 MB/s – 2 GB/s | Low (SSDs handle concurrent scrub + workload)    |
 | All-HDD      | 50–150 MB/s       | High (scrub consumes significant read bandwidth) |
 | Mirror (SSD) | 1–2 GB/s          | Low                                              |
-| RAIDZ2 (HDD) | 50–100 MB/s       | High                                             |
+| [RAIDZ2](/glossary/) (HDD) | 50–100 MB/s       | High                                             |
 
 </div>
 
@@ -5403,12 +5403,12 @@ sudo cp node_exporter-1.7.0.linux-amd64/node_exporter /usr/local/bin/
 
 | Metric                           | Source                         | Description                   |
 | -------------------------------- | ------------------------------ | ----------------------------- |
-| `zfs_arc_stats`                  | `/proc/spl/kstat/zfs/arcstats` | ARC hit ratio, size, metadata |
+| `zfs_arc_stats`                  | `/proc/spl/kstat/zfs/arcstats` | ARC hit ratio, size, [metadata](/glossary/) |
 | `zfs_pool_stats`                 | `zpool list`                   | Pool capacity, health, I/O    |
 | `smartmon_device`                | `smartctl`                     | Disk temperatures, health     |
 | `node_cpu_seconds_total`         | `/proc/stat`                   | CPU utilization               |
 | `node_memory_MemAvailable_bytes` | `/proc/meminfo`                | Available memory              |
-| `node_filesystem_avail_bytes`    | `statvfs`                      | Filesystem free space         |
+| `node_filesystem_avail_bytes`    | `statvfs`                      | Filesystem [free space](/glossary/)         |
 
 </div>
 
@@ -5700,7 +5700,7 @@ tail -30 "$LOG" | awk -F',' '
 
 <div class="table-wrap">
 
-| Dataset      | Current Usage | Monthly Growth | Months to 80% | Action Date |
+| [Dataset](/glossary/)      | Current Usage | Monthly Growth | Months to 80% | Action Date |
 | ------------ | ------------- | -------------- | ------------- | ----------- |
 | tank/data    | 4.2 TB        | 50 GB          | 12            | 2026-04     |
 | tank/media   | 8.7 TB        | 100 GB         | 3             | 2025-07     |
@@ -5727,7 +5727,7 @@ tail -30 "$LOG" | awk -F',' '
 1. **Add vdevs:** Add new vdevs to the pool (increases both capacity and performance).
 2. **Replace with larger drives:** Replace drives one at a time with larger drives (increases
    capacity only).
-3. **Cloud sync archival:** Move cold data to cloud storage.
+3. **[Cloud sync](/glossary/) archival:** Move cold data to cloud storage.
 4. **Data pruning:** Delete unnecessary snapshots, old logs, and temporary files.
 
 ## Summary
@@ -5786,7 +5786,7 @@ Full, it evicts data from the list with lower hit rates.
 
 ### Default ARC Sizing
 
-On TrueNAS, the default ARC maximum is approximately 50% of physical RAM (5/8 of kernel addressable
+On [TrueNAS](/glossary/), the default ARC maximum is approximately 50% of physical RAM (5/8 of kernel addressable
 Memory, minus some overhead). For a dedicated NAS with 64 GB RAM, the ARC will use approximately 32
 GB.
 
@@ -5819,20 +5819,20 @@ echo 51539607552 | sudo tee /sys/module/zfs/parameters/zfs_arc_max
 | --------- | ----------------------------------------- |
 | &gt; 95%  | Excellent, working set fits in ARC       |
 | 85–95%    | Good, most reads are served from cache   |
-| 70–85%    | Acceptable, consider adding RAM or L2ARC |
+| 70–85%    | Acceptable, consider adding RAM or [L2ARC](/glossary/) |
 | &lt; 70%  | Poor, working set exceeds ARC, add RAM   |
 
 </div>
 
 ### primarycache and secondarycache
 
-These dataset properties control what data is cached:
+These [dataset](/glossary/) properties control what data is cached:
 
 <div class="table-wrap">
 
 | Property         | Values              | Effect                       |
 | ---------------- | ------------------- | ---------------------------- |
-| `primarycache`   | all, metadata, none | What to store in ARC (RAM)   |
+| `primarycache`   | all, [metadata](/glossary/), none | What to store in ARC (RAM)   |
 | `secondarycache` | all, metadata, none | What to store in L2ARC (SSD) |
 
 </div>
@@ -5858,7 +5858,7 @@ Directory listing performance.
 ### Understanding recordsize
 
 The `recordsize` property sets the maximum block size for files in a dataset. ZFS uses variable-size
-Blocks from 512 bytes up to the recordsize. The block size for a specific file is determined at
+Blocks from 512 bytes up to the [recordsize](/glossary/). The block size for a specific file is determined at
 Write time and cannot be changed afterward.
 
 ### Choosing the Right recordsize
@@ -5867,7 +5867,7 @@ Write time and cannot be changed afterward.
 
 | Workload                            | recordsize     | Rationale                                            |
 | ----------------------------------- | -------------- | ---------------------------------------------------- |
-| General file storage                | 128K (default) | Good balance for mixed workloads                     |
+| General [file storage](/glossary/)                | 128K (default) | Good balance for mixed workloads                     |
 | Media files (video, audio, ISO)     | 128K or 1M     | Large sequential reads benefit from large blocks     |
 | Virtual machine images (VDI, QCOW2) | 64K or 16K     | VMs do mixed I/O; 64K is a good compromise           |
 | Databases (MySQL, PostgreSQL)       | 16K or 8K      | Match database page size to avoid read amplification |
@@ -5890,7 +5890,7 @@ Incorrect recordsize causes read amplification:
 - **recordsize too large for small random reads:** ZFS must read the entire block (e.g., 128 KB) to
   serve a 4 KB read request, wasting bandwidth. This is devastating for database workloads.
 - **recordsize too small for large sequential reads:** ZFS issues many small reads instead of fewer
-  large reads, increasing per-I/O overhead and reducing throughput.
+  large reads, increasing per-I/O overhead and reducing [throughput](/glossary/).
 
 ---
 
@@ -5912,9 +5912,9 @@ Incorrect recordsize causes read amplification:
 | Algorithm            | Ratio                | CPU Cost | Speed     | Recommendation                         |
 | -------------------- | -------------------- | -------- | --------- | -------------------------------------- |
 | lz4                  | Good (1.3–1.5x)      | Very Low | Very Fast | Default for all workloads              |
-| zstd (default level) | Very Good (1.5–2.0x) | Moderate | Fast      | Best ratio/speed trade-off             |
+| [zstd](/glossary/) (default level) | Very Good (1.5–2.0x) | Moderate | Fast      | Best ratio/speed trade-off             |
 | zstd-fast            | Good                 | Low      | Very Fast | For CPU-constrained systems            |
-| gzip-1 to gzip-9     | Variable             | Moderate | Moderate  | Legacy; zstd is better                 |
+| [gzip](/glossary/)-1 to gzip-9     | Variable             | Moderate | Moderate  | Legacy; zstd is better                 |
 | lzjb                 | Poor                 | Low      | Fast      | Legacy; avoid                          |
 | zle                  | None                 | None     | Fast      | Incompressible data (encrypted, media) |
 
@@ -5922,7 +5922,7 @@ Incorrect recordsize causes read amplification:
 
 ### When to Use Compression
 
-Always enable compression unless you have a specific reason not to:
+Always enable [compression](/glossary/) unless you have a specific reason not to:
 
 1. **LZ4** is the default on TrueNAS and adds virtually no CPU overhead (it has a fast path that
    skips incompressible data in hardware).
@@ -5964,7 +5964,7 @@ instead of a new copy.
 
 ### Memory Cost
 
-The deduplication table (DDT) requires approximately 320 bytes per unique block in RAM:
+The [deduplication](/glossary/) table (DDT) requires approximately 320 bytes per unique block in RAM:
 
 $$
 DDT\_RAM = Unique\_Blocks \times 320 \mathrm{ bytes}
@@ -6031,7 +6031,7 @@ TrueNAS uses Samba's `smbd` daemon for SMB file sharing. Tuning options include:
 
 ### SMB Auxiliary Parameters
 
-Add these in the SMB share configuration under "Auxiliary Parameters":
+Add these in the [SMB share](/glossary/) configuration under "Auxiliary Parameters":
 
 ```text
 # Performance tuning
@@ -6126,7 +6126,7 @@ the client before the data is actually stable on disk.
 
 ### Jumbo Frames
 
-Jumbo frames increase the MTU from 1500 bytes to 9000 bytes, reducing per-packet overhead and
+[Jumbo frames](/glossary/) increase the MTU from 1500 bytes to 9000 bytes, reducing per-packet overhead and
 Increasing throughput for large transfers:
 
 ```bash
@@ -6138,7 +6138,7 @@ ifconfig igb0 | grep mtu
 ```
 
 :::caution
-Clients. A single device with MTU 1500 in the path will cause fragmentation, which is worse than
+Clients. A single device with MTU 1500 in the path will cause [fragmentation](/glossary/), which is worse than
 Standard frames. Only enable jumbo frames if you control the entire network path.
 :::
 
@@ -6198,7 +6198,7 @@ ECC (Error-Correcting Code) RAM detects and corrects single-bit errors and detec
 For ZFS:
 
 - ZFS stores data and checksums in RAM during operations. A bit flip in RAM can cause ZFS to write
-  corrupted data to disk, which the checksum will not catch (the checksum matches the corrupted
+  corrupted data to disk, which the [checksum](/glossary/) will not catch (the checksum matches the corrupted
   data).
 - ECC RAM is strongly recommended for any ZFS deployment, particularly for large pools where the
   probability of RAM errors is non-trivial.
@@ -6213,7 +6213,7 @@ A dedicated SLOG device accelerates synchronous writes:
 | ---------------------- | ------------- | --------- | ---------------------------- |
 | Intel Optane P5800X    | ~10 $\mu$ S    | Very High | Very High                    |
 | Enterprise NVMe (PLP)  | ~50 $\mu$ S    | High      | High                         |
-| Consumer NVMe (no PLP) | ~30 $\mu$ S    | Moderate  | Low (unsafe for sync writes) |
+| Consumer NVMe (no PLP) | ~30 $\mu$ S    | Moderate  | Low (unsafe for [sync writes](/glossary/)) |
 | SATA SSD               | ~100 $\mu$ S   | Moderate  | Low                          |
 
 </div>
@@ -6223,7 +6223,7 @@ A dedicated SLOG device accelerates synchronous writes:
 L2ARC extends the ARC to SSD storage:
 
 - L2ARC is most effective when the working set exceeds RAM but fits in RAM + L2ARC.
-- The optimal L2ARC size is 5–10x the ARC size. An L2ARC smaller than the ARC provides minimal
+- The optimal L2ARC size is 5–10x the [ARC size](/glossary/). An L2ARC smaller than the ARC provides minimal
   benefit because the ARC metadata to track L2ARC entries consumes significant RAM.
 - Use a dedicated SSD for L2ARC, not a partition of the pool's SSD vdev.
 
@@ -6306,7 +6306,7 @@ kstat -p zfs:0:arcstats:l2_misses
 | Slow sequential reads | Network bottleneck, fragmentation | Check network throughput, pool fragmentation           |
 | Slow SMB access       | SMB configuration, DNS            | Check SMB logs, verify DNS resolution                  |
 | Slow NFS access       | NFS mount options, network        | Check rsize/wsize, network MTU                         |
-| High CPU usage        | Compression, dedup, encryption    | Check compression algorithm, disable dedup             |
+| High CPU usage        | Compression, dedup, [encryption](/glossary/)    | Check compression algorithm, disable dedup             |
 | Low write throughput  | Insufficient vdevs, slow disks    | Add vdevs (striping across vdevs increases throughput) |
 
 </div>
@@ -6326,7 +6326,7 @@ kstat -p zfs:0:arcstats:l2_misses
 
 ### Adding a Single Disk to a RAIDZ Vdev
 
-You cannot add a single disk to an existing RAIDZ vdev. RAIDZ vdevs are fixed-size, you can only
+You cannot add a [single disk](/glossary/) to an existing RAIDZ vdev. RAIDZ vdevs are fixed-size, you can only
 Add entire new vdevs to the pool (which stripes data across all vdevs). To expand a RAIDZ pool, add
 A new RAIDZ vdev of the same type.
 
@@ -6517,7 +6517,7 @@ getwd cache = yes          # Cache getwd() results
 
 ### SMB Multichannel Configuration
 
-For SMB multichannel to work:
+For [SMB multichannel](/glossary/) to work:
 
 1. TrueNAS must have multiple network interfaces.
 2. The client must be configured for multichannel (Windows 8+ and macOS support it natively).
@@ -6716,7 +6716,7 @@ graph TD
 
 For databases (PostgreSQL, MySQL), mirror vdevs provide significantly higher random IOPS because
 each mirror pair can serve reads from both drives simultaneously. A pool of 8 drives configured as
-4x mirror vdevs delivers approximately 4x the IOPS of the same 8 drives in a single RAIDZ2 vdev.
+4x mirror vdevs delivers approximately 4x the IOPS of the same 8 drives in a single [RAIDZ2](/glossary/) vdev.
 
 ### Special Allocation Classes
 
@@ -6898,7 +6898,7 @@ including key principles and practical applications.
 
 ## Intuition
 
-TrueNAS performance tuning is the art of matching ZFS's configuration to your actual workload, because the defaults are designed for average use cases that may not match yours. The central concept is the ARC (Adaptive Replacement Cache), ZFS's intelligent read cache that lives in RAM. The ARC automatically adapts to your access patterns, caching frequently and recently used data. When your working set fits in RAM, reads are served at memory speed. When it doesn't, every cache miss means a round trip to disk, which is 100-1000x slower. Monitoring the ARC hit ratio tells you whether you need more RAM or an L2ARC SSD, a hit ratio below 70% means your working set exceeds your cache.
+TrueNAS performance tuning is the art of matching ZFS's configuration to your actual workload, because the defaults are designed for average use cases that may not match yours. The central concept is the [ARC (Adaptive Replacement Cache)](/glossary/), ZFS's intelligent read cache that lives in RAM. The ARC automatically adapts to your access patterns, caching frequently and recently used data. When your working set fits in RAM, reads are served at memory speed. When it doesn't, every cache miss means a round trip to disk, which is 100-1000x slower. Monitoring the ARC hit ratio tells you whether you need more RAM or an L2ARC SSD, a hit ratio below 70% means your working set exceeds your cache.
 
 Recordsize is the other critical tuning knob, and it's where most people get it wrong. ZFS stores data in variable-size blocks up to the recordsize, and the block size for a file is fixed at write time. If you set recordsize=128K for a database that reads in 8K pages, every 8K read pulls 128K from disk, 16x amplification. If you set recordsize=8K for a video file that streams sequentially, ZFS issues many tiny reads instead of fewer large ones, crushing throughput. The rule of thumb: match recordsize to your workload's dominant I/O size. Databases need 8K-16K, VMs need 16K-64K, media needs 128K-1M. This single setting can make a 10x difference in performance.
 
@@ -6913,7 +6913,7 @@ URL: https://truenas.wyattau.com/about/
 
 ## About Wyatt's Notes, TrueNAS
 
-Wyatt's Notes delivers thorough study materials for TrueNAS storage systems. These notes cover TrueNAS configuration, ZFS administration, storage pool management, and network-attached storage deployment, building the skills needed to manage enterprise and home storage solutions.
+Wyatt's Notes delivers thorough study materials for [TrueNAS](/glossary/) storage systems. These notes cover TrueNAS configuration, ZFS administration, storage pool management, and network-attached storage deployment, building the skills needed to manage enterprise and home storage solutions.
 
 ### Why Trust These Resources?
 
@@ -6924,10 +6924,10 @@ Materials emphasise the ZFS philosophy of data integrity and the practical admin
 ### What You'll Find
 
 - **Installation and setup** covering initial configuration and network setup
-- **ZFS concepts** with pools, datasets, snapshots, and replication
+- **ZFS concepts** with pools, datasets, snapshots, and [replication](/glossary/)
 - **Storage management** including RAID configurations and disk management
 - **Sharing protocols** covering SMB, NFS, and iSCSI
-- **Backup strategies** with replication, cloud sync, and local backups
+- **Backup strategies** with replication, [cloud sync](/glossary/), and local backups
 
 ### Credentials
 
@@ -7304,9 +7304,9 @@ URL: https://truenas.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-TrueNAS is the leading open-source storage operating system, powering everything from home media servers to enterprise-grade storage arrays. Built on ZFS, the most advanced filesystem available, TrueNAS provides data integrity, snapshotting, replication, and sharing capabilities that rival commercial storage solutions costing many times more.
+[TrueNAS](/glossary/) is the leading open-source storage operating system, powering everything from home media servers to enterprise-grade storage arrays. Built on ZFS, the most advanced filesystem available, TrueNAS provides data integrity, snapshotting, [replication](/glossary/), and sharing capabilities that rival commercial storage solutions costing many times more.
 
-Work through the TrueNAS sections in order, starting with Apps And Services and Backup And Replication and building toward Apps And Services, Backup And Replication, Diagnostics, Monitoring And Alerting, Performance Tuning, Setup, Sharing And Permissions and Zfs, then check yourself with the practice problems for each topic. Whether you are setting up your first NAS, migrating from another storage platform, or optimising an existing TrueNAS deployment, the guides below give you the knowledge to configure, maintain, and troubleshoot your system with confidence. The guides cover both TrueNAS CORE (FreeBSD-based) and TrueNAS SCALE (Linux-based), highlighting where the platforms differ.
+Work through the TrueNAS sections in order, starting with Apps And Services and Backup And Replication and building toward Apps And Services, Backup And Replication, Diagnostics, Monitoring And Alerting, Performance Tuning, Setup, Sharing And Permissions and Zfs, then check yourself with the practice problems for each topic. Whether you are setting up your first NAS, migrating from another storage platform, or optimising an existing TrueNAS deployment, the guides below give you the knowledge to configure, maintain, and troubleshoot your system with confidence. The guides cover both [TrueNAS CORE](/glossary/) (FreeBSD-based) and [TrueNAS SCALE](/glossary/) (Linux-based), highlighting where the platforms differ.
 
 ## Table of Contents
 
@@ -7387,17 +7387,17 @@ TrueNAS is available in two main variants:
 
 ## ZFS Storage
 
-ZFS (Zettabyte File System) is the foundation of TrueNAS. Understanding ZFS is essential for effective TrueNAS administration.
+[ZFS (Zettabyte File System)](/glossary/) is the foundation of TrueNAS. Understanding ZFS is essential for effective TrueNAS administration.
 
 ### ZFS Concepts
 
-- **Pool (zpool)**, the top-level storage container; made up of one or more virtual devices (vdevs)
-- **Dataset**, a logical division within a pool; similar to a partition but more flexible
-- **Zvol**, a block device exported from a pool; used for iSCSI and VM storage
-- **Snapshot**, a point-in-time, read-only copy of a dataset; nearly instant to create
-- **Scrub**, a data integrity check that reads all blocks and verifies checksums
-- **Resilver**, the process of rebuilding a degraded vdev after replacing a failed disk
-- **RAIDZ**, ZFS's RAID implementation; RAIDZ1, RAIDZ2, and RAIDZ3 provide 1, 2, or 3 disk redundancy
+- **[Pool (zpool)](/glossary/)**, the top-level storage [container](/glossary/); made up of one or more virtual devices (vdevs)
+- **[Dataset](/glossary/)**, a logical division within a pool; similar to a partition but more flexible
+- **[Zvol](/glossary/)**, a block device exported from a pool; used for iSCSI and VM storage
+- **[Snapshot](/glossary/)**, a point-in-time, read-only copy of a dataset; nearly instant to create
+- **[Scrub](/glossary/)**, a data integrity check that reads all blocks and verifies checksums
+- **[Resilver](/glossary/)**, the process of rebuilding a degraded vdev after replacing a failed disk
+- **RAIDZ**, ZFS's RAID implementation; [RAIDZ1](/glossary/), [RAIDZ2](/glossary/), and [RAIDZ3](/glossary/) provide 1, 2, or 3 disk redundancy
 
 ### Pool Layouts
 
@@ -7430,10 +7430,10 @@ Datasets are ZFS's most powerful feature for storage management. Each dataset ca
 
 - **Quotas**, limit disk usage per dataset
 - **Reservations**, guarantee minimum disk space
-- **Compression**, algorithm and level (lz4, zstd, gzip)
-- **Deduplication**, remove duplicate blocks (memory-intensive)
-- **Snapshot policy**, automatic snapshots at defined intervals
-- **Replication target**, where snapshots are sent
+- **[Compression](/glossary/)**, algorithm and level (lz4, [zstd](/glossary/), [gzip](/glossary/))
+- **[Deduplication](/glossary/)**, remove duplicate blocks (memory-intensive)
+- **[Snapshot policy](/glossary/)**, automatic snapshots at defined intervals
+- **[Replication target](/glossary/)**, where snapshots are sent
 
 ### Key ZFS Commands
 
@@ -7473,7 +7473,7 @@ Setting up TrueNAS correctly from the start prevents headaches later.
 2. Write to USB or flash drive using Etcher or `dd`
 3. Boot from the installer
 4. Follow the installation prompts
-5. Access the web interface via the IP shown on the console
+5. Access the [web interface](/glossary/) via the IP shown on the console
 6. Complete initial configuration through the web wizard
 
 ### Initial Configuration
@@ -7496,7 +7496,7 @@ TrueNAS supports multiple sharing protocols for different use cases.
 
 SMB is the most commonly used protocol for file sharing. TrueNAS provides two options:
 
-- **Unix shares**, simple SMB shares with POSIX permissions
+- **Unix shares**, simple SMB shares with [POSIX permissions](/glossary/)
 - **Windows ACL shares**, full Windows Access Control List support
 
 **Configuration steps:**
@@ -7505,7 +7505,7 @@ SMB is the most commonly used protocol for file sharing. TrueNAS provides two op
 2. Set permissions (owner, group, access mode)
 3. Enable SMB service
 4. Create a share in Sharing → SMB
-5. Create user accounts for access
+5. Create [user accounts](/glossary/) for access
 
 ### NFS (Network File System)
 
@@ -7519,7 +7519,7 @@ NFS is the standard for Linux and Unix file sharing.
 
 ### WebDAV
 
-WebDAV provides file access over HTTP/HTTPS, useful for remote access without VPN.
+[WebDAV](/glossary/) provides file access over HTTP/[HTTPS](/glossary/), useful for remote access without VPN.
 
 ### AFP (Apple Filing Protocol)
 
@@ -7552,21 +7552,21 @@ Snapshots are point-in-time, read-only copies of datasets. They are:
 **Best practices:**
 
 - Enable automatic snapshots with a retention policy
-- Keep hourly snapshots for 24 hours, daily for 7 days, weekly for 4 weeks
+- Keep [hourly snapshots](/glossary/) for 24 hours, daily for 7 days, weekly for 4 weeks
 - Verify snapshot integrity with periodic scrub operations
 
 ### Replication
 
 Replication sends snapshots to another TrueNAS system or remote location.
 
-**Local replication:**
+**[Local replication](/glossary/):**
 
 ```bash
 # Send a snapshot to another pool on the same system
 zfs send pool/dataset@snap | zfs receive backup/pool/dataset
 ```
 
-**Remote replication:**
+**[Remote replication](/glossary/):**
 
 1. Set up SSH between source and destination
 2. Create a replication task in Replication → Tasks
@@ -7575,7 +7575,7 @@ zfs send pool/dataset@snap | zfs receive backup/pool/dataset
 
 ### Cloud Backup
 
-TrueNAS supports cloud backup to:
+TrueNAS supports [cloud backup](/glossary/) to:
 
 - Amazon S3 and Glacier
 - Backblaze B2
@@ -7626,8 +7626,8 @@ CORE uses FreeBSD jails to isolate services.
 **Installing plugins:**
 
 1. Go to Plugins → Available
-2. Select a plugin
-3. Install into a new jail
+2. Select a [plugin](/glossary/)
+3. Install into a new [jail](/glossary/)
 4. Configure networking and storage
 
 ---
@@ -7653,7 +7653,7 @@ S.M.A.R.T. (Self-Monitoring, Analysis and Reporting Technology) provides early w
 
 1. Go to Services → S.M.A.R.T.
 2. Enable the service
-3. Configure email alerts for SMART errors
+3. Configure [email alerts](/glossary/) for SMART errors
 4. Run periodic short and long self-tests
 
 ### Alert Configuration
@@ -7664,7 +7664,7 @@ TrueNAS can send alerts via:
 - Slack
 - Discord
 - PagerDuty
-- Custom webhook
+- Custom [webhook](/glossary/)
 
 **Configure alerts:**
 
@@ -7676,8 +7676,8 @@ TrueNAS can send alerts via:
 
 For advanced monitoring, integrate with:
 
-- **Grafana + Prometheus**, visual dashboards and metrics
-- **Netdata**, real-time performance monitoring
+- **[Grafana + Prometheus](/glossary/)**, visual dashboards and metrics
+- **[Netdata](/glossary/)**, real-time performance monitoring
 - **Zabbix**, enterprise monitoring platform
 
 ---
@@ -7688,25 +7688,25 @@ Optimising TrueNAS performance involves tuning ZFS, network, and hardware settin
 
 ### ZFS Tuning
 
-- **Record size**, match to workload (128 KB default; 1 MB for large files, 4 KB for databases)
+- **[Record size](/glossary/)**, match to workload (128 KB default; 1 MB for large files, 4 KB for databases)
 - **Compression**, lz4 is fast with minimal CPU overhead; zstd offers better ratios
-- **ARC size**, ZFS uses RAM for caching; more RAM = better read performance
-- **Sync writes**, synchronous writes ensure data is on disk before acknowledging; use `sync=standard` or `sync=always` based on data criticality
+- **[ARC size](/glossary/)**, ZFS uses RAM for caching; more RAM = better read performance
+- **[Sync writes](/glossary/)**, synchronous writes ensure data is on disk before acknowledging; use `sync=standard` or `sync=always` based on data criticality
 - **Dataset record size**, tune per-dataset for specific workloads
 
 ### Network Tuning
 
-- Enable Jumbo Frames (9000 MTU) if your network supports it
-- Use Link Aggregation (LACP) for multiple network interfaces
-- Configure SMB multichannel for parallel transfers
+- Enable [Jumbo Frames](/glossary/) (9000 MTU) if your network supports it
+- Use [Link Aggregation (LACP)](/glossary/) for multiple network interfaces
+- Configure [SMB multichannel](/glossary/) for parallel transfers
 - Set appropriate send/receive buffer sizes
 
 ### Disk Tuning
 
-- Use SSDs for boot drives and metadata
+- Use SSDs for boot drives and [metadata](/glossary/)
 - Match drive RPM to workload (7200 RPM for performance, 5400 for capacity)
 - Use NAS-rated drives designed for 24/7 operation
-- Monitor disk temperature and vibration
+- Monitor [disk temperature](/glossary/) and vibration
 
 ---
 
@@ -7725,13 +7725,13 @@ Securing your TrueNAS system protects your data from unauthorised access and thr
 ### Network Security
 
 - Place TrueNAS on a dedicated VLAN if possible
-- Enable the firewall and restrict open ports
+- Enable the [firewall](/glossary/) and restrict open ports
 - Use HTTPS for the web interface (upload an SSL certificate)
 - Disable services you are not using (FTP, Telnet, etc.)
 
 ### Data Security
 
-- Enable disk encryption (GELI on CORE, native ZFS encryption on SCALE)
+- Enable disk [encryption](/glossary/) ([GELI](/glossary/) on CORE, native ZFS encryption on SCALE)
 - Store encryption keys securely (not on the NAS itself)
 - Regularly test backup restoration
 - Monitor access logs for unusual activity
@@ -7777,7 +7777,7 @@ Add another vdev to the pool. For mirrors, add another mirror pair. For RAIDZ, a
 
 ### Can I use TrueNAS as a Time Machine backup target?
 
-Yes. TrueNAS supports Apple Time Machine backups over SMB. Create a dataset, enable SMB sharing, and configure the share as a Time Machine target. Set a quota to prevent Time Machine from consuming all available space.
+Yes. TrueNAS supports Apple Time Machine backups over SMB. Create a dataset, enable SMB sharing, and configure the share as a Time Machine target. Set a [quota](/glossary/) to prevent Time Machine from consuming all available space.
 
 ### How do I recover data if my pool is degraded?
 
@@ -7803,7 +7803,7 @@ URL: https://truenas.wyattau.com/
 
 ## What This Site Covers
 
-TrueNAS configuration and administration: ZFS pool management, dataset and zvol creation, SMB/NFS sharing, snapshots and replication, cloud sync, user management, and performance tuning. Covers both TrueNAS CORE (FreeBSD-based) and TrueNAS SCALE (Linux-based).
+[TrueNAS](/glossary/) configuration and administration: ZFS pool management, [dataset](/glossary/) and [zvol](/glossary/) creation, SMB/NFS sharing, snapshots and [replication](/glossary/), [cloud sync](/glossary/), user management, and performance tuning. Covers both [TrueNAS CORE](/glossary/) (FreeBSD-based) and [TrueNAS SCALE](/glossary/) (Linux-based).
 
 ## Why This Matters
 
@@ -7811,7 +7811,7 @@ TrueNAS is a widely-used open-source storage platform for home labs, small busin
 
 ## Getting Started
 
-Start with ZFS fundamentals: pools, datasets, and zvols. Then learn sharing protocols (SMB for Windows, NFS for Linux/macOS). Move to snapshot management, replication, and cloud sync for data protection. Finally, explore performance tuning and monitoring.
+Start with ZFS fundamentals: pools, datasets, and zvols. Then learn sharing protocols (SMB for Windows, NFS for Linux/macOS). Move to [snapshot](/glossary/) management, replication, and cloud sync for data protection. Finally, explore performance tuning and monitoring.
 
 ## Practical Applications
 
@@ -7834,11 +7834,11 @@ Start with ZFS fundamentals: pools, datasets, and zvols. Then learn sharing prot
 
 ## Intuition
 
-**TrueNAS is a storage operating system built on open source:** Based on FreeBSD and OpenZFS, TrueNAS provides enterprise-grade storage features, snapshots, replication, encryption, and redundancy, through a web-based interface.
+**TrueNAS is a storage operating system built on open source:** Based on FreeBSD and OpenZFS, TrueNAS provides enterprise-grade storage features, snapshots, replication, [encryption](/glossary/), and redundancy, through a web-based interface.
 
 **Why it matters:** TrueNAS provides affordable, reliable network-attached storage for homes and businesses, with data protection features that prevent data loss.
 
-**The key insight:** ZFS is both a filesystem and a volume manager, it handles RAID, snapshots, compression, and checksums in a single integrated system.
+**The key insight:** ZFS is both a filesystem and a volume manager, it handles RAID, snapshots, [compression](/glossary/), and checksums in a single integrated system.
 
 ## Common Mistakes
 
@@ -7882,21 +7882,21 @@ URL: https://truenas.wyattau.com/intro/
 
 ## Abstract
 
-Reference for deploying and managing TrueNAS (CORE and SCALE), covering ZFS pool design, dataset
-Permissions, SMB/NFS sharing, snapshots, replication, encryption, and backup strategies.
+Reference for deploying and managing [TrueNAS](/glossary/) (CORE and SCALE), covering ZFS pool design, [dataset](/glossary/)
+Permissions, SMB/NFS sharing, snapshots, [replication](/glossary/), [encryption](/glossary/), and backup strategies.
 
 ## What is TrueNAS
 
 TrueNAS is open-source network-attached storage (NAS) software built on top of OpenZFS. It is
 Developed and maintained by iXsystems and comes in two editions:
 
-- **TrueNAS CORE** -- Based on FreeBSD. Mature, battle-tested, and widely deployed in production.
+- **[TrueNAS CORE](/glossary/)** -- Based on FreeBSD. Mature, battle-tested, and widely deployed in production.
   Uses the FreeBSD kernel and ZFS implementation.
-- **TrueNAS SCALE** -- Based on Debian Linux. Supports Docker containers and Kubernetes applications
+- **[TrueNAS SCALE](/glossary/)** -- Based on Debian Linux. Supports Docker containers and Kubernetes applications
   natively. Uses the OpenZFS on Linux (ZoL) implementation. This is the actively developed flagship
   edition.
 
-Both editions share the same web interface, REST API, and core storage management features. The
+Both editions share the same [web interface](/glossary/), REST API, and core storage management features. The
 Primary differences are the underlying OS (FreeBSD vs. Linux) and the application ecosystem.
 
 ## Why TrueNAS
@@ -7905,15 +7905,15 @@ TrueNAS combines enterprise-grade storage features with a manageable web interfa
 Proposition rests on three pillars:
 
 1. **OpenZFS at the core.** Every dataset is checksummed, every pool is self-healing, and every
-   snapshot is free. ZFS provides data integrity guarantees that traditional filesystems and RAID
+   [snapshot](/glossary/) is free. ZFS provides data integrity guarantees that traditional filesystems and RAID
    controllers cannot match. There is no write hole, no silent corruption, and no rebuild
    degradation -- the filesystem is the volume manager.
 
-2. **Built-in data protection.** Snapshots, replication (ZFS send/receive), cloud sync, and
+2. **Built-in data protection.** Snapshots, replication ([ZFS send/receive](/glossary/)), [cloud sync](/glossary/), and
    scrubbing are first-class features, not add-on products. TrueNAS makes the 3-2-1 backup rule
    achievable without third-party software.
 
-3. **Unified protocol support.** SMB, NFS, iSCSI, and S3-compatible object storage are all
+3. **Unified protocol support.** SMB, NFS, iSCSI, and S3-compatible [object storage](/glossary/) are all
    configurable from the same interface. A single TrueNAS system can serve Windows file shares,
    Linux NFS mounts, VMware iSCSI datastores, and S3 API clients simultaneously.
 
@@ -7927,12 +7927,12 @@ Sections:
 
 | Section                 | Content                                                        |
 | ----------------------- | -------------------------------------------------------------- |
-| ZFS Deep Dive           | Pool architecture, vdev types, datasets, snapshots, ARC, scrub |
+| ZFS Deep Dive           | Pool architecture, vdev types, datasets, snapshots, ARC, [scrub](/glossary/) |
 | Sharing and Permissions | SMB, NFS, iSCSI, ACLs, Kerberos, shadow copies                 |
 | Backup and Replication  | ZFS send/receive, cloud sync, ransomware protection, RPO/RTO   |
-| Apps and Services       | Container management, common application deployment            |
+| Apps and Services       | [Container](/glossary/) management, common application deployment            |
 | Monitoring and Alerting | Grafana, Prometheus, SMART monitoring, alert configuration     |
-| Performance Tuning      | ARC sizing, recordsize, compression, SMB/NFS tuning, hardware  |
+| Performance Tuning      | ARC sizing, [recordsize](/glossary/), [compression](/glossary/), SMB/NFS tuning, hardware  |
 | ZFS Encryption          | Native encryption, key management, raw send, security          |
 
 </div>
@@ -8036,7 +8036,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## TrueNAS -- Practice Problems
 
-15 MCQ questions covering ZFS concepts, pool management, datasets, shares, snapshots, replication, and networking. Select an option to check your answer and view the explanation.
+15 MCQ questions covering ZFS concepts, pool management, datasets, shares, snapshots, [replication](/glossary/), and networking. Select an option to check your answer and view the explanation.
 
 ---
 
@@ -8090,11 +8090,11 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**TrueNAS management is about balancing performance, capacity, and reliability:** Storage configuration involves trade-offs between redundancy (RAID level), performance (stripe width), and capacity (usable space).
+**[TrueNAS](/glossary/) management is about balancing performance, capacity, and reliability:** Storage configuration involves trade-offs between redundancy (RAID level), performance (stripe width), and capacity (usable space).
 
 **Why it matters:** Proper storage configuration prevents data loss and ensures consistent performance for users and applications.
 
-**The key insight:** Regular monitoring and proactive maintenance, checking SMART data, verifying scrub results, and monitoring usage trends, prevents catastrophic failures.
+**The key insight:** Regular monitoring and proactive maintenance, checking SMART data, verifying [scrub](/glossary/) results, and monitoring usage trends, prevents catastrophic failures.
 
 ## Common Mistakes
 
@@ -8102,7 +8102,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Using TrueNAS for VM storage without understanding IOPS:** ZFS volumes for VMs need sufficient IOPS. Small random reads/writes perform differently than sequential transfers. Use SSDs for VM storage and configure appropriate record sizes.
 
-**Not configuring email alerts:** TrueNAS can email you about pool degradation, temperature warnings, and SMART alerts. Without email configuration, hardware failures may go unnoticed until its too late.
+**Not configuring [email alerts](/glossary/):** TrueNAS can email you about pool degradation, temperature warnings, and SMART alerts. Without email configuration, hardware failures may go unnoticed until its too late.
 
 ## Cross-References
 
@@ -8139,9 +8139,9 @@ URL: https://truenas.wyattau.com/zfs-encryption/
 
 ## ZFS Encryption Overview
 
-**Definition.** ZFS native encryption is a dataset-level encryption mechanism integrated into the
+**Definition.** [ZFS native encryption](/glossary/) is a [dataset](/glossary/)-level [encryption](/glossary/) mechanism integrated into the
 ZFS storage stack, introduced in OpenZFS 0.8 (ZoL 0.8.0, FreeBSD 12.0). It encrypts data and
-Metadata at the block level before it is written to the pool, transparently decrypting on read.
+[Metadata](/glossary/) at the block level before it is written to the pool, transparently decrypting on read.
 Unlike dm-crypt/LUKS, which operates at the block device layer below ZFS, native ZFS encryption is
 Aware of ZFS data structures and operates within the DMU (Data Management Unit).
 
@@ -8154,10 +8154,10 @@ Aware of ZFS data structures and operates within the DMU (Data Management Unit).
 | Encryption granularity   | Per-dataset               | Per-block device         |
 | Key management scope     | Dataset hierarchy aware   | Volume-level only        |
 | Send/receive integration | Raw mode preserves crypto | Not integrated           |
-| Snapshot encryption      | Inherited automatically   | Full volume encrypted    |
-| Deduplication support    | Per-dataset keys          | Single key per volume    |
+| [Snapshot](/glossary/) encryption      | Inherited automatically   | Full volume encrypted    |
+| [Deduplication](/glossary/) support    | Per-dataset keys          | Single key per volume    |
 | Changing encryption      | Per-dataset rekey         | Requires full re-encrypt |
-| TrueNAS integration      | Full GUI support          | Manual setup             |
+| [TrueNAS](/glossary/) integration      | Full GUI support          | Manual setup             |
 | Boot from encrypted pool | Supported (with key load) | Supported                |
 | Multiple encryption keys | Different keys per child  | Single key per volume    |
 
@@ -8183,8 +8183,8 @@ graph TD
     F --> G[Write to Pool]
 ```
 
-The order matters. Compression is applied before encryption because encrypted data is effectively
-Random and cannot be compressed. The checksum is computed on the encrypted data (not the plaintext),
+The order matters. [Compression](/glossary/) is applied before encryption because encrypted data is effectively
+Random and cannot be compressed. The [checksum](/glossary/) is computed on the encrypted data (not the plaintext),
 Which means scrubbing verifies the integrity of the encrypted ciphertext.
 
 ### Encryption at Rest vs. Encryption in Transit
@@ -8216,7 +8216,7 @@ Encryption operates, what keys are used, and where keys are stored.
 | Property         | Values                                                                         | Default | Set At                | Description                                 |
 | ---------------- | ------------------------------------------------------------------------------ | ------- | --------------------- | ------------------------------------------- |
 | `encryption`     | on, off, aes-256-gcm, aes-128-gcm, aes-256-ccm, chacha20-poly1305, aes-256-xts | off     | Dataset creation only | Encryption algorithm or on/off toggle       |
-| `keyformat`      | none, passphrase, hex, raw                                                     | none    | Dataset creation only | Format of the encryption key                |
+| `keyformat`      | none, passphrase, hex, raw                                                     | none    | Dataset creation only | Format of the [encryption key](/glossary/)                |
 | `keylocation`    | prompt, file:///path, <https://server/path>                                      | prompt  | Dataset creation only | Where to read the encryption key from       |
 | `pbkdf2iters`    | Integer (iterations)                                                           | 350000  | Dataset creation only | PBKDF2 iterations for passphrase stretching |
 | `encryptionroot` | Read-only (dataset path)                                                       | -       | Inherited             | The root dataset that holds the master key  |
@@ -8466,7 +8466,7 @@ The `keylocation` property specifies where ZFS finds the encryption key:
 | `prompt`                    | Prompts on stdin at key load time         | Passphrase, interactive use  |
 | `file:///absolute/path`     | Reads key from a local file               | Automated key loading        |
 | `file:///path/to/directory` | For encryptionroot: reads child key files | Multi-dataset key management |
-| `https://server/path`       | Fetches key from an HTTPS URL             | Remote key server            |
+| `https://server/path`       | Fetches key from an [HTTPS](/glossary/) URL             | Remote key server            |
 
 </div>
 
@@ -8990,7 +8990,7 @@ This topic is covered in detail in the Send and Receive section below. Key point
 Scrubbing reads all data and verifies checksums. For encrypted datasets, the checksum is computed on
 the ciphertext (the encrypted block). This means:
 
-- Scrub verifies the integrity of the encrypted data, not the plaintext.
+- [Scrub](/glossary/) verifies the integrity of the encrypted data, not the plaintext.
 - Scrub does not need the encryption key loaded to verify checksums.
 - Scrub can detect and repair corrupted ciphertext blocks from redundancy.
 
@@ -9176,7 +9176,7 @@ ssh backup-server "zfs send -Rw backup/offsite@monthly-2026-04" | \
 
 When backing up encrypted datasets to cloud storage, you have two options:
 
-**Option 1: ZFS native encryption + raw send to a local backup pool, then cloud sync.**
+**Option 1: ZFS native encryption + raw send to a local backup pool, then [cloud sync](/glossary/).**
 
 The cloud sync uploads encrypted data. The cloud provider cannot read the data.
 
@@ -9326,7 +9326,7 @@ ZFS encryption has two internal key wrapping formats: `crypt` (legacy) and `cryp
 
 </div>
 
-The `crypt2` format (available since OpenZFS 2.1 / TrueNAS SCALE 22.02) supports both 128-bit and
+The `crypt2` format (available since OpenZFS 2.1 / [TrueNAS SCALE](/glossary/) 22.02) supports both 128-bit and
 256-bit key lengths and uses HKDF (HMAC-based Key Derivation Function) for key wrapping, which is
 more efficient and secure than PBKDF2 for this purpose. New encrypted datasets on TrueNAS SCALE use
 `crypt2` by default.
@@ -9987,7 +9987,7 @@ URL: https://truenas.wyattau.com/setup/home-server-setup/
 
 ### CPU
 
-For a homelab NAS running TrueNAS SCALE, CPU choice depends on the workload:
+For a homelab NAS running [TrueNAS](/glossary/) SCALE, CPU choice depends on the workload:
 
 - **Light NAS duties** (SMB/NFS, snapshots, periodic scrubbing): Intel Celeron J4125 or N5105, AMD
   Ryzen 3 3200GE. These draw 10-25W TDP and are more than sufficient.
@@ -10008,7 +10008,7 @@ Point, but in practice:
 - **Recommended**: 32 GB if you plan to run VMs, Docker workloads, or Plex transcoding
 - **Sweet spot**: 64 GB DDR4 ECC UDIMMs (two 32 GB sticks) on a Supermicro or ASRock Rack board
 
-Do not run ZFS with less than 8 GB. The ARC (Adaptive Replacement Cache) will starve and performance
+Do not run ZFS with less than 8 GB. The [ARC (Adaptive Replacement Cache)](/glossary/) will starve and performance
 will tank. ECC RAM is recommended but not mandatory, ZFS has its own checksumming at the block
 Level.
 
@@ -10023,7 +10023,7 @@ Aggressive head-parking and shorter warranties.
 | --------------- | ------------------------------------ | ------------------------------------ |
 | NAS             | WD Red Plus, Seagate IronWolf        | Primary storage pools                |
 | Enterprise      | WD Gold, HGST Ultrastar, Toshiba MG  | Heavy write workloads, critical data |
-| SSD (SATA/NVMe) | Samsung 870 EVO, WD Red SA500        | SLOG (ZIL), L2ARC, metadata vdev     |
+| SSD (SATA/NVMe) | Samsung 870 EVO, WD Red SA500        | SLOG (ZIL), [L2ARC](/glossary/), [metadata](/glossary/) vdev     |
 | Boot            | Any 32 GB+ SATA SSD or USB 3.0 flash | OS install only                      |
 
 </div>
@@ -10033,7 +10033,7 @@ Key considerations:
 - **CMR vs SMR**: Only use CMR (Conventional Magnetic Recording) drives. SMR (Shingled Magnetic
   Recording) drives cause catastrophic ZFS performance degradation during resilvering. WD Red
   **Plus** is CMR; regular WD Red may be SMR.
-- **Drive count**: Plan for at least a mirror (2 drives) or RAIDZ1 (3 drives). RAIDZ2 (4+ drives,
+- **Drive count**: Plan for at least a mirror (2 drives) or [RAIDZ1](/glossary/) (3 drives). [RAIDZ2](/glossary/) (4+ drives,
   double parity) is strongly recommended for any pool holding data you care about.
 - **Shuck externals**: WD EasyStore and Elements drives are often cheaper than their internal
   equivalents. Shucking is common practice in the homelab community.
@@ -10065,7 +10065,7 @@ A UPS is non-negotiable for a ZFS NAS. Power loss during a write can corrupt the
 ## Installation Procedure
 
 1. Plug in the USB drive (all content on it will be erased)
-2. Start Rufus and select the TrueNAS SCALE ISO
+2. Start Rufus and select the [TrueNAS SCALE](/glossary/) ISO
 3. Change the file system to FAT32 or exFAT
 4. Click Start and select DD mode when prompted
 5. Unplug the USB and plug it into the server
@@ -10090,7 +10090,7 @@ Set a static IP on the TrueNAS web UI:
 - DNS: `1.1.1.1, 9.9.9.9`
 
 1. Click **Save**
-2. If you have multiple NICs, consider bonding (LACP) for redundancy and throughput
+2. If you have multiple NICs, consider bonding (LACP) for redundancy and [throughput](/glossary/)
 
 Check connectivity from a terminal:
 
@@ -10127,7 +10127,7 @@ Important ZFS pool design rules:
 Datasets are ZFS filesystems within a pool. They are lightweight and you should create them
 Liberally.
 
-Navigate to **Storage > Pools**, click the three-dot menu on your pool, and **Add Dataset**.
+Navigate to **Storage > Pools**, click the three-dot menu on your pool, and **Add [Dataset](/glossary/)**.
 
 Recommended dataset structure:
 
@@ -10149,11 +10149,11 @@ Key dataset options:
 
 | Setting     | Recommended Value | Notes                                                                        |
 | ----------- | ----------------- | ---------------------------------------------------------------------------- |
-| Compression | zstd              | Excellent compression ratio, fast. Set on the pool or per-dataset.           |
+| [Compression](/glossary/) | [zstd](/glossary/)              | Excellent compression ratio, fast. Set on the pool or per-dataset.           |
 | Atime       | off               | Reduces unnecessary writes                                                   |
-| Sync        | standard          | Default. Set to `always` for NFS sync writes, `disabled` for disposable data |
-| Quota       | Set as needed     | Prevents a runaway process from filling the pool                             |
-| Recordsize  | 128K              | Default. Use 1M for large media files, 16K or 8K for databases               |
+| Sync        | standard          | Default. Set to `always` for NFS [sync writes](/glossary/), `disabled` for disposable data |
+| [Quota](/glossary/)       | Set as needed     | Prevents a runaway process from filling the pool                             |
+| [Recordsize](/glossary/)  | 128K              | Default. Use 1M for large media files, 16K or 8K for databases               |
 
 </div>
 
@@ -10206,7 +10206,7 @@ midclt call user.create '{
 - **Name**: The share name visible to Windows clients
 - **Purpose**: Default (multi-protocol) is fine for most cases
 - **SMB/CIFS Options**:
-- Enable **SMB Multichannel** if you have multiple NICs
+- Enable **[SMB Multichannel](/glossary/)** if you have multiple NICs
 - Set **AIO** (Asynchronous I/O) to enabled for better performance
 
 1. Under **ACL**, set permissions. For a simple homelab:
@@ -10262,7 +10262,7 @@ Sane backup strategy.
 
 ### Creating Snapshot Tasks
 
-1. Navigate to **Data Protection > Periodic Snapshot Tasks**
+1. Navigate to **Data Protection > Periodic [Snapshot](/glossary/) Tasks**
 2. Click **Add**
 3. Configure:
 
@@ -10310,11 +10310,11 @@ Snapshots on the same pool are **not** backups. If the pool dies, the snapshots 
 
 ### Replication (Same or Remote Network)
 
-1. Navigate to **Data Protection > Replication Tasks**
+1. Navigate to **Data Protection > [Replication](/glossary/) Tasks**
 2. Click **Add**
 3. Select source and destination datasets (can be on the same server or a remote TrueNAS)
 4. Configure schedule and retention
-5. Use SSH key authentication for remote replication
+5. Use SSH key authentication for [remote replication](/glossary/)
 
 ### Offsite Backup
 
@@ -10334,7 +10334,7 @@ rclone sync /mnt/tank/backup b2:my-bucket/truenas-backup \
 
 ### Cloud Sync (Built-in)
 
-TrueNAS SCALE has a **Cloud Sync** feature under **Data Protection** that supports S3, Backblaze B2,
+TrueNAS SCALE has a **[Cloud Sync](/glossary/)** feature under **Data Protection** that supports S3, Backblaze B2,
 Google Drive, and more. Set up a scheduled sync task from the web UI.
 
 ## Monitoring
@@ -10346,7 +10346,7 @@ Navigate to **System > Alerts**. Configure alert rules for:
 - Pool capacity &gt; 80%
 - Drive temperature &gt; 45°C
 - SMART test failures
-- Scrub errors
+- [Scrub](/glossary/) errors
 - UPS battery low
 
 ### Email Notifications
@@ -10449,7 +10449,7 @@ Community-maintained lists.
 <details>
 <summary>Permission problems with SMB</summary>
 
-ZFS ACLs and POSIX permissions can conflict. If Windows clients cannot write to a share:
+ZFS ACLs and [POSIX permissions](/glossary/) can conflict. If Windows clients cannot write to a share:
 
 1. Check the dataset ACL under **Storage > Pools > Dataset > Edit Permissions**
 2. Ensure the SMB user is the owner or has an explicit ACL entry
@@ -10460,7 +10460,7 @@ ZFS ACLs and POSIX permissions can conflict. If Windows clients cannot write to 
 <details>
 <summary>Docker/App storage filling up</summary>
 
-TrueNAS SCALE Apps (Kubernetes-based) store container images in a separate location. Monitor:
+TrueNAS SCALE Apps (Kubernetes-based) store [container](/glossary/) images in a separate location. Monitor:
 
 ```bash
 # Check app storage usage
@@ -10699,10 +10699,10 @@ Containerized environments. Key advantages over alternatives:
 
 | Feature                           | Traefik                            | Nginx Proxy Manager   | Caddy            |
 | --------------------------------- | ---------------------------------- | --------------------- | ---------------- |
-| Auto-discovery from Docker labels | Yes (native)                       | No (manual UI)        | Yes (via plugin) |
+| Auto-discovery from Docker labels | Yes (native)                       | No (manual UI)        | Yes (via [plugin](/glossary/)) |
 | TLS certificate management        | Built-in ACME                      | Built-in (UI)         | Built-in         |
 | Configuration method              | Labels, file, CLI                  | Web UI                | Caddyfile        |
-| Dynamic routing                   | Automatic on container start       | Manual per proxy host | Automatic        |
+| Dynamic routing                   | Automatic on [container](/glossary/) start       | Manual per proxy host | Automatic        |
 | Learning curve                    | Medium                             | Low                   | Low              |
 | Dashboard                         | Built-in                           | Built-in              | No               |
 | Docker Compose integration        | Excellent (labels on each service) | Separate container    | Good             |
@@ -10715,10 +10715,10 @@ Config file editing, no UI clicking.
 
 ## Prerequisites
 
-- TrueNAS SCALE with Apps/Docker support enabled
+- [TrueNAS](/glossary/) SCALE with Apps/Docker support enabled
 - A DDNS domain pointing to your public IP (Cloudflare, DuckDNS, No-IP, etc.)
 - ISP ports 80 and 443 forwarded to your TrueNAS server (or the machine running Traefik)
-- A Docker runtime (TrueNAS SCALE Apps, or Docker Compose via Portainer/Dockge)
+- A Docker runtime ([TrueNAS SCALE](/glossary/) Apps, or Docker Compose via Portainer/Dockge)
 
 ## Traefik Concepts
 
@@ -10726,15 +10726,15 @@ Before deploying, understand the core routing model:
 
 - **Routers**: Define how requests reach your services (host-based, path-based, etc.)
 - **Middlewares**: Modify requests before they reach services (authentication, headers, rate
-  limiting, compression)
+  limiting, [compression](/glossary/))
 - **Services**: Define the backend (container IP + port)
-- **EntryPoints**: Listening ports (80 for HTTP, 443 for HTTPS, 8080 for dashboard)
+- **EntryPoints**: Listening ports (80 for HTTP, 443 for [HTTPS](/glossary/), 8080 for dashboard)
 - **Providers**: Sources of configuration (Docker labels, file provider, etc.)
 - **TLS Stores/Certificates**: Managed by ACME (Let's Encrypt) with automatic renewal
 
 ## Docker Compose Deployment
 
-This is the recommended way to run Traefik on TrueNAS SCALE. Store this compose file in a dataset
+This is the recommended way to run Traefik on TrueNAS SCALE. Store this compose file in a [dataset](/glossary/)
 Accessible to your Docker runtime.
 
 Create the directory structure on your TrueNAS:
@@ -11036,7 +11036,7 @@ labels:
 
 ### Compression
 
-Enable gzip compression for responses:
+Enable [gzip](/glossary/) compression for responses:
 
 ```yaml
 labels:
@@ -11082,7 +11082,7 @@ Invaluable for debugging routing issues.
 Never expose the dashboard on port 8080 to the public internet without authentication. Options:
 
 1. **Authelia/Basic Auth**: Add an auth middleware to the dashboard router
-2. **Firewall**: Block port 8080 at the router level
+2. **[Firewall](/glossary/)**: Block port 8080 at the router level
 3. **IP allowlist**: Use Traefik's `ipwhitelist` middleware
 
 ```yaml

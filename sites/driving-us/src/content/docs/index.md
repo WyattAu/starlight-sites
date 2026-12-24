@@ -10,7 +10,7 @@ tags:
 
 # US Driving Test
 
-Complete US driving test preparation covering DMV written test, road test, and driving rules by state.
+Complete US driving test preparation covering DMV written test, [road test](/glossary/), and driving rules by state.
 
 ## Topics
 

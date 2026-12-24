@@ -19,11 +19,11 @@ description: "Memory divided into fixed-size partitions at boot. Internal fragme
 
 ## Intuition
 
-Memory management answers: **how do you give every process its own address space while sharing limited physical RAM?** The solution is virtual memory, each process sees a private, contiguous address space that maps to scattered physical pages. This provides isolation (one process can't corrupt another) and enables overcommitment (using more total memory than physically available).
+Memory management answers: **how do you give every process its own address space while sharing limited physical RAM?** The solution is virtual memory, each process sees a private, contiguous address space that maps to scattered physical pages. This provides [isolation](/glossary/) (one process can't corrupt another) and enables overcommitment (using more total memory than physically available).
 
 **Paging intuition:** Physical memory is divided into fixed-size frames; virtual memory into pages of the same size. A page table maps each virtual page to a physical frame. When a process accesses a page not currently in RAM, a page fault occurs and the OS loads it from disk. This is slow (milliseconds vs nanoseconds for RAM), so the OS tries to keep frequently-used pages in memory.
 
-**Replacement algorithm intuition:** When physical memory is full, the OS must evict a page. LRU (Least Recently Used) approximates the principle that recently-used pages will be used again. The working set model tracks which pages a process actively uses, if its working set doesn't fit in RAM, the process thrashes (spends more time paging than computing).
+**Replacement [algorithm](/glossary/) intuition:** When physical memory is full, the OS must evict a page. LRU (Least Recently Used) approximates the principle that recently-used pages will be used again. The working set model tracks which pages a process actively uses, if its working set doesn't fit in RAM, the process thrashes (spends more time paging than computing).
 
 ### 5.1 Contiguous Memory Allocation
 
@@ -86,7 +86,7 @@ Overhead but makes searching for a specific virtual page expensive; solved by ha
 
 ### 5.3 Segmentation
 
-Segments divide the address space into logical units (code, data, stack, heap). Each segment has a
+Segments divide the address space into logical units (code, data, [stack](/glossary/), [heap](/glossary/)). Each segment has a
 **base** and **limit**:
 
 $$
@@ -168,7 +168,7 @@ critical.
 
 ### 5.6 Translation Lookaside Buffer (TLB)
 
-A **TLB** is a hardware cache of recently used page table entries, avoiding an extra memory access
+A **TLB** is a hardware [cache](/glossary/) of recently used page table entries, avoiding an extra memory access
 per translation.
 
 $$
@@ -447,7 +447,7 @@ just that page.
 
 3. **Confusing thrashing with poor algorithm choice.** Thrashing occurs when the total working set of all processes exceeds physical memory, not because a page replacement algorithm is "bad." Adding more frames or reducing the number of concurrent processes is the correct fix, not switching algorithms.
 
-4. **Ignoring the cost of page faults.** A single page fault requires a disk access (milliseconds), which is orders of magnitude slower than a memory access (nanoseconds). Code that triggers frequent page faults, e.g., iterating over a large array with poor locality, will be dramatically slower than code with good spatial and temporal locality.
+4. **Ignoring the cost of page faults.** A single page fault requires a disk access (milliseconds), which is orders of magnitude slower than a memory access (nanoseconds). Code that triggers frequent page faults, e.g., iterating over a large [array](/glossary/) with poor locality, will be dramatically slower than code with good spatial and temporal locality.
 
 5. **Assuming `fork()` is expensive without COW.** Without copy-on-write, `fork()` would need to copy every page of the parent's address space, making it O(n) in the number of pages. With COW, only modified pages are copied, making `fork()` followed by `exec()` extremely cheap since the child's pages are never actually copied.
 

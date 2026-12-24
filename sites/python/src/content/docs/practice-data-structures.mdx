@@ -11,7 +11,7 @@ sidebar_position: 51
 ## Exercise 1: Linked List Reversal
 
 **Problem:**
-Implement a singly linked list and write a function to reverse it in place.
+Implement a singly linked [list](/glossary/) and write a [function](/glossary/) to reverse it in place.
 
 **Hint:** Use three pointers: previous, current, and next.
 
@@ -123,7 +123,7 @@ class HashMap:
 ## Exercise 4: Stack and Queue Implementation
 
 **Problem:**
-Implement both a stack and a queue using a single `Deque` class with `push, pop, enqueue`and `dequeue` operations.
+Implement both a stack and a queue using a single `Deque` [class](/glossary/) with `push, pop, enqueue`and `dequeue` operations.
 
 **Hint:** A doubly linked list or `collections.deque` can serve as the underlying structure.
 
@@ -178,7 +178,7 @@ class Queue:
 **Problem:**
 Implement a min-heap with `insert, extract_min`and `peek` operations.
 
-**Hint:** Use an array and maintain the heap property by bubbling up and down.
+**Hint:** Use an array and maintain the heap [property](/glossary/) by bubbling up and down.
 
 ```python
 class MinHeap:
@@ -236,7 +236,7 @@ class MinHeap:
 
 **Why it matters:** Data structure choice directly impacts program performance. Using a set for membership testing (O(1)) instead of a list (O(n)) can make the difference between a fast program and a slow one.
 
-**The key insight:** Python's dictionaries are implemented as hash tables, understanding this explains why dictionary lookup is O(1) and why unhashable types cannot be dictionary keys.
+**The key insight:** Python's dictionaries are implemented as hash tables, understanding this explains why [dictionary](/glossary/) lookup is O(1) and why unhashable types cannot be dictionary keys.
 
 ## Common Mistakes
 
@@ -244,7 +244,7 @@ class MinHeap:
 
 **Misunderstanding dictionary key requirements:** Dictionary keys must be hashable (immutable). Lists, sets, and other dictionaries cannot be keys. Tuples can be keys if all elements are hashable. Using unhashable types as keys raises TypeError.
 
-**Not using collections module:** Python provides deque, Counter, defaultdict, and namedtuple. These are often better than hand-rolled solutions. Check the collections module before implementing custom data structures.
+**Not using [collections module](/glossary/):** Python provides deque, Counter, defaultdict, and namedtuple. These are often better than hand-rolled solutions. Check the collections [module](/glossary/) before implementing custom data structures.
 
 ## Cross-References
 

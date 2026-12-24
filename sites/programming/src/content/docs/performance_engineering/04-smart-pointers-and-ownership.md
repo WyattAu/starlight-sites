@@ -19,7 +19,7 @@ leaks (nobody frees), double-frees (two owners free), and use-after-free
 they corrupt or crash. Smart pointers are not a convenience layer over this;
 they are a *contract language*: each pointer type encodes a different answer
 to "who owns this, how many care, and who may keep a non-owning look?" The
-performance question is what each contract costs at runtime, and the answer
+performance question is what each contract costs at [runtime](/glossary/), and the answer
 spans four orders of magnitude -- from literally zero to a contended atomic
 on every access.
 
@@ -28,23 +28,23 @@ unique for sole ownership, shared only when the count is real, weak for the
 edges that must not keep objects alive -- each step up the strength ladder
 buys flexibility with an atomic.
 
-**History.** C++98 shipped `auto_ptr`, whose copy-as-move semantics broke
+**History.** C++98 shipped `auto_ptr`, whose copy-as-move [semantics](/glossary/) broke
 containers; Boost introduced the modern trio in the early 2000s, and C++11
 standardised `unique_ptr`/`shared_ptr`/`weak_ptr` plus rvalue moves.
 Rust, descending from C++ via the mid-2000s research line (region and type
-state inference), made the same contracts *compile-time*: ownership, moves,
+[state](/glossary/) inference), made the same contracts *compile-time*: ownership, moves,
 and borrows are checked before the program exists to misbehave, with the
 reference-counted types kept as the explicit, opt-in shared form.
 
 ## 1. `unique_ptr`: sole ownership at zero cost
 
-`std::unique_ptr<T>` wraps a raw pointer and deletes the object in its
+`std::unique_ptr<T>` wraps a raw pointer and deletes the [object](/glossary/) in its
 destructor. Because it is move-only -- copying is deleted -- the invariant
 "exactly one owner" holds statically. The cost is nothing: with the default
 deleter the object is the size of a raw pointer, and the generated machine
 code is identical to correct manual `new`/`delete` (that identity is the
-whole point of "zero-overhead abstraction"). A custom deleter stored as a
-function pointer enlarges it to two words; store the deleter by value or as
+whole point of "zero-overhead [abstraction](/glossary/)"). A custom deleter stored as a
+[function](/glossary/) pointer enlarges it to two words; store the deleter by value or as
 a stateless functor to keep it one. Rust's analogue is not a library type
 but the language itself: a plain owned `Box<T>` or any by-value `T` carries
 the same contract, enforced by the move checker rather than by deleting a
@@ -58,12 +58,12 @@ and weak) plus type and deleter metadata -- allocated alongside (or with
 atomically; every destruction decrements it; when the strong count hits
 zero, the object dies, and when the weak count also drains, the control
 block dies. That atomicity is the cost: a copy is a contended read-modify-write
-on a shared cache line, and $N$ threads copying one `shared_ptr` in a loop
+on a shared cache line, and $N$ threads copying one `shared_ptr` in a [loop](/glossary/)
 serialize on that line exactly as two threads on one counter do -- chapter 1's
 false sharing, wearing a smart-pointer costume. `make_shared<T>()` is the
 default construction form: one allocation instead of two, and the control
 block sits on the same cache line as small objects. Destruction threading
-also constrains design: the last owner may be any thread, so `T`'s
+also constrains design: the last owner may be any [thread](/glossary/), so `T`'s
 destructor runs wherever that thread is -- a reason GUI and I/O objects
 often need explicit teardown instead.
 
@@ -77,7 +77,7 @@ answers it by atomically promoting the weak handle to a strong one *only if*
 the count is still positive, returning either a `shared_ptr` that pins the
 object or an empty one. One atomic transition, one linearization point, no
 window. Any structure with parent/child or back-pointers -- caches, graphs,
-observer lists -- wants owning pointers in one direction and weak in the
+[observer](/glossary/) lists -- wants owning pointers in one direction and weak in the
 other.
 
 ## 4. RAII and move semantics: the discipline underneath
@@ -116,7 +116,7 @@ compile time that every `&` borrow is dominated by an owner and that no
 requires the runtime to step in: `Rc<T>` is single-threaded only, `Arc<T>`
 is the atomic-counted version, and mutation through a shared handle needs
 interior mutability: `Cell`/`RefCell` (single-threaded, checked dynamically)
-or `Mutex`/`RwLock` (thread-safe, checked by the kernel-assisted lock). The
+or `Mutex`/`RwLock` (thread-safe, checked by the kernel-assisted [lock](/glossary/)). The
 compile-time form is faster where it applies; the runtime forms are where
 the performance traps live.
 
@@ -130,31 +130,31 @@ Rust server code, carries three cost centres: the count line, the lock
 word, and the payload access they guard. The traps:
 
 - **Contention.** One `Mutex` over a hot shared map turns $N$ cores into a
-  queue. The fixes are structural: `RwLock` when reads dominate (many
+  [queue](/glossary/). The fixes are structural: `RwLock` when reads dominate (many
   concurrent readers, exclusive writers), sharding the map so each core
   locks a partition, or replacing the lock with per-thread structures plus
   an atomic for the aggregate -- the atomics chapter's subject.
-- **Lock scope dragging.** The guard lives until end of scope, so an
+- **Lock [scope](/glossary/) dragging.** The guard lives until end of scope, so an
   innocent-looking `let g = m.lock().unwrap();` followed by I/O holds the
   lock across a disk or network round-trip -- microseconds of work
   protecting a lock hold of milliseconds. Tighten the scope: clone or copy
   what is needed, drop the guard, then do the I/O. Rust makes the bug
   *visible* (`_g` or explicit `drop(g)` marks it) without making it
   impossible.
-- **Deadlock by re-entry and ordering.** `std::mutex` is non-recursive:
-  locking it twice on one thread is undefined behaviour, so a method that
+- **[Deadlock](/glossary/) by re-entry and ordering.** `std::mutex` is non-recursive:
+  locking it twice on one thread is undefined behaviour, so a [method](/glossary/) that
   locks and then calls a helper that locks again hangs (in Rust,
   `parking_lot` or `std` sync re-entry deadlocks rather than corrupts).
   The other classic is inconsistent ordering: thread A takes lock 1 then
   lock 2 while B takes them reversed. The escape set is the same in both
-  languages: restructure so the helper takes the guard as a parameter, use
+  languages: restructure so the helper takes the guard as a [parameter](/glossary/), use
   a recursive mutex only with shame, or impose a global acquisition order.
 
 ## 7. The bugs this design prevents
 
 The point of paying for any of this is the bug list it deletes:
 use-after-free (a borrow cannot outlive its owner; a `weak_ptr::lock`
-cannot return a dangling strong pointer), double-free (counts and moves
+cannot [return](/glossary/) a dangling strong pointer), double-free (counts and moves
 make two owners unrepresentable), iterator invalidation (Rust forbids
 mutating a collection mid-iteration through another borrow), and data
 races (shared `&mut` is unrepresentable; `Send`/`Sync` bound the
@@ -188,8 +188,8 @@ discipline is worth its (usually zero) price.
 :::note[Quick check]
 
 1. (E) Pair each C++ pointer type with its Rust counterpart, and for the pair `shared_ptr`/`Arc` state precisely which operation carries the atomic.
-2. (E) Justify the zero-overhead claim for `unique_ptr` from the generated code: what does its destructor compile to for a stack object, and what makes the move a pointer copy?
-3. (M) A tree of nodes stores `shared_ptr` links from child to parent and parent to child. Walk the leak to its mechanism, place the one-pointer fix, and justify the placement by direction of dependence.
+2. (E) Justify the zero-overhead claim for `unique_ptr` from the generated code: what does its destructor compile to for a [stack](/glossary/) object, and what makes the move a pointer copy?
+3. (M) A [tree](/glossary/) of nodes stores `shared_ptr` links from child to parent and parent to child. Walk the leak to its mechanism, place the one-pointer fix, and justify the placement by direction of dependence.
 4. (M) Eight threads each clone one `Arc<T>` per loop iteration to call a method. Identify the line every clone touches, predict the scaling behaviour, and propose the restructure that removes the traffic.
 5. (M) A method takes a `Mutex` guard, then calls a helper on the same object that also locks. Diagnose the hang for both `std::mutex` and a recursive mutex, and rank the three standard escapes.
 6. (H) Between `w.expired()` returning false and dereferencing via a saved `shared_ptr`, another thread destroys the object -- show the interleaving that breaks test-then-use, and prove `lock()` closes the window in one step.
@@ -217,7 +217,7 @@ Slot 8: the readers/writers ratio and the key distribution decide it -- estimate
 **4.** Every clone and every drop touches the same strong-count word on one cache line, so eight cores take turns invalidating each other's copy of that line: throughput falls as core count rises, the signature of false sharing. The restructure is to stop sharing by value -- pass `&T`/borrowed access to the read the method performs, or hand each thread its own handle once, outside the loop.
 **5.** With `std::mutex` the second lock on the same thread is undefined behaviour that in practice hangs; with a recursive mutex it succeeds but hides that the invariant was unprotected between the two acquisitions. Ranked escapes: pass the already-held guard into the helper (best -- the lock scope stays explicit), split the helper into locked and unlocked halves (common in real codebases), recursive mutex (last resort -- it converts a design error into a latent one).
 **6.** Interleaving: A calls `expired()` (false), B (the last owner) drops its handle and destroys the object, A then uses its stale assumption -- a dangling reference with no diagnostics. `lock()` performs the existence check and the strong-count increment as one atomic transition: either it succeeds and the object is now pinned against destruction, or it fails and returns empty -- no intermediate state exists to observe.
-**7.** Hand each thread one borrowed view (`&T`/`&Arc<T>` passed by reference) or use `Arc::get_mut`-style ownership at setup: no count traffic occurs per call because no handle is created. The price is lifetime plumbing -- the owner must provably outlive every reader, so the borrow checker (or in C++, a dangling-pointer audit) now carries the safety argument, and spawning threads that outlive the owner becomes a design error rather than a runtime bug.
+**7.** Hand each thread one borrowed view (`&T`/`&Arc<T>` passed by reference) or use `Arc::get_mut`-style ownership at setup: no count traffic occurs per call because no handle is created. The price is lifetime plumbing -- the owner must provably outlive every reader, so the borrow checker (or in C++, a dangling-pointer audit) now carries the safety [argument](/glossary/), and spawning threads that outlive the owner becomes a design error rather than a runtime bug.
 **8.** The single mutex serialises every lookup at 32 cores: cheapest code, worst tails. `RwLock` lets the frequent readers overlap, but its own state word still bounces between cores, and a writer starves tails periodically. Shard-per-core (or shard-by-key-hash) removes shared words entirely: best tails and scaling, paid for in code risk -- cross-shard iteration and rebalancing are now real bugs to review. With rare writes and hot reads, sharding wins despite the complexity; with a small registry, the `RwLock` simplicity may be the honest choice.
 
 The trap is reaching for `Arc<Mutex<T>>` as the default sharing tool: the tempting move is to wrap every hot structure in one big lock and move on, when the lock's real cost appears only under contention -- and the structural fixes (borrow instead of clone, `RwLock` for read-heavy, shard for scale) are cheaper than any tuning of the lock itself.

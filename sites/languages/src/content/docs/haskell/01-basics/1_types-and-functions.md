@@ -616,7 +616,7 @@ longComputation xs = map (\x ->
 ## Higher-Order Functions
 
 A **higher-order function** either takes a function as an argument, returns a function, or both.
-They are the backbone of functional programming.
+They are the backbone of [functional programming](/glossary/).
 
 ### map
 

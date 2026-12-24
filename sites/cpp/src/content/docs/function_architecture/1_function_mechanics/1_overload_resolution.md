@@ -21,7 +21,7 @@ categories:
 
 ## Overload Resolution
 
-C++ function resolution is not a simple name match. The compiler performs a multi-phase search
+C++ [function](/glossary/) resolution is not a simple name match. The [compiler](/glossary/) performs a multi-phase search
 through namespaces, ranks candidate functions against a strict hierarchy of conversion ranks, and
 Selects a single best viable function, or rejects the call as ambiguous.
 
@@ -32,7 +32,7 @@ There are three forms of lookup:
 
 1. **Unqualified lookup**: Searches enclosing scopes from innermost to outermost, stopping at the
    first scope that contains a declaration of the name.
-2. **Qualified lookup**: When a name is prefixed with a namespace or class scope (e.g.,
+2. **Qualified lookup**: When a name is prefixed with a [namespace](/glossary/) or [class](/glossary/) scope (e.g.,
    `std::sort`), lookup searches only that scope and its inline namespaces.
 3. **Argument-dependent lookup (ADL)**: Also called Koenig lookup. For unqualified function calls,
    the namespaces and classes associated with each argument type are additionally searched.
@@ -70,7 +70,7 @@ For each argument in a function call, the following namespaces and classes are a
 Set:
 
 - The type of the argument (ignoring top-level cv-qualifiers and references).
-- The template type arguments (if the argument type is a class template specialization).
+- The template type arguments (if the argument type is a [class template](/glossary/) specialization).
 - The type of each base class.
 - The type of each member of the class.
 
@@ -101,7 +101,7 @@ int main() {
 ### ADL and Template Argument Deduction
 
 ADL interacts with template argument deduction in a subtle way. When an unqualified function call
-Involves a template, ADL adds function template candidates from associated namespaces in addition to
+Involves a template, ADL adds [function template](/glossary/) candidates from associated namespaces in addition to
 those found by ordinary unqualified lookup [N4950 §13.10.3.6]:
 
 ```cpp
@@ -215,7 +215,7 @@ Ranking within overload resolution:
 | Identity (no conversion)                        | Standard     | Exact Match  |
 | Lvalue-to-rvalue conversion                     | Standard     | Exact Match  |
 | Qualification conversion (`T` → `const T`)      | Standard     | Exact Match  |
-| Function-to-pointer conversion                  | Standard     | Exact Match  |
+| Function-to-[pointer](/glossary/) conversion                  | Standard     | Exact Match  |
 | Null pointer constant → `T*`                    | Standard     | Exact Match  |
 | Null pointer constant → `std::nullptr_t`        | Standard     | Exact Match  |
 | Integral promotion (`char` → `int`)             | Promotion    | Promotion    |
@@ -224,9 +224,9 @@ Ranking within overload resolution:
 | Floating-point conversion (`double` → `float`)  | Conversion   | Conversion   |
 | Floating-integral conversion (`int` → `double`) | Conversion   | Conversion   |
 | Pointer conversion (`Derived*` → `Base*`)       | Conversion   | Conversion   |
-| Pointer-to-bool conversion                      | Conversion   | Conversion   |
+| Pointer-to-[bool](/glossary/) conversion                      | Conversion   | Conversion   |
 | Boolean conversion (`int` → `bool`)             | Conversion   | Conversion   |
-| User-defined converting constructor             | User-Defined | User-Defined |
+| User-defined converting [constructor](/glossary/)             | User-Defined | User-Defined |
 | User-defined conversion operator                | User-Defined | User-Defined |
 | Ellipsis conversion                             | Ellipsis     | Ellipsis     |
 
@@ -239,7 +239,7 @@ When two ICSes both rank as Exact Match, the compiler applies sub-ranking tie-br
 
 1. **Identity conversion** beats a qualification conversion (no cv change is better than adding
    `const` or `volatile`).
-2. **Reference binding without conversion** beats reference binding with a derived-to-base or
+2. **[Reference](/glossary/) binding without conversion** beats reference binding with a derived-to-base or
    qualification conversion.
 3. **No function pointer conversion** beats function-to-pointer conversion.
 4. **No qualification conversion** beats a qualification conversion.
@@ -347,7 +347,7 @@ unless the template provides a more specialized match [N4950 §13.7.6.6.5].
 
 ### Ambiguity with Reference Binding
 
-A particularly insidious ambiguity arises when one overload accepts by value and another by const
+A particularly insidious ambiguity arises when one overload accepts by value and another by [const](/glossary/)
 Reference:
 
 ```cpp
@@ -454,7 +454,7 @@ Tie-breaking rules [N4950 §12.4.3.2.3]:
 1. **Rank the second standard conversion:** If both ICSes end with a standard conversion, the better
    second conversion wins.
 2. **Prefer non-templates to templates:** A non-template function is preferred over a function
-   template specialization providing the same conversion.
+   [template specialization](/glossary/) providing the same conversion.
 3. **Prefer more specialized templates:** When both are templates, partial ordering selects the more
    specialized one.
 4. **Prefer functions with fewer ellipsis parameters in the signature.**
@@ -479,7 +479,7 @@ int main() {
 
 Reference collapsing and binding rules interact with overload resolution in subtle ways:
 
-- An rvalue reference parameter (`T&&`) can bind to:
+- An [rvalue reference](/glossary/) parameter (`T&&`) can bind to:
 - An rvalue of type `T` (exact match).
 - An rvalue of a type convertible to `T` (standard conversion).
 - It **cannot** bind to an lvalue (unless `T` is a template parameter subject to reference
@@ -580,7 +580,7 @@ int main() {
 ### SFINAE and Overload Set Construction
 
 Substitution Failure Is Not An Error (SFINAE) [N4950 §13.10.3] affects overload resolution by
-Removing candidates from the viable set rather than causing compilation errors. When template
+Removing candidates from the viable set rather than causing [compilation](/glossary/) errors. When template
 Argument deduction or constraint checking fails for a particular candidate, that candidate is
 Silently removed from the overload set.
 
@@ -723,7 +723,7 @@ int main() {
 }
 ```
 
-The overload resolution rule for `const` member functions: if the object expression is a const
+The overload resolution rule for `const` member functions: if the [object](/glossary/) expression is a const
 Lvalue, only `const` member functions are viable. If the object expression is a non-const lvalue,
 Both `const` and non-`const` members are viable, but the non-`const` version is preferred (exact
 Match vs qualification conversion).
@@ -814,7 +814,7 @@ namespace lib {
 }
 ```
 
-By [N4950 §11.4.4], a friend function defined inside a class is visible in the class body and the
+By [N4950 §11.4.4], a [friend function](/glossary/) defined inside a class is visible in the class body and the
 Enclosing namespace, but only if the class is an associated entity of an argument. This means the
 Hidden friend is effectively invisible to ordinary unqualified lookup unless an argument of the
 Class type is present.

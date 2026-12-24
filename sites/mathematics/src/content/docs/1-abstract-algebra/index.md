@@ -78,13 +78,13 @@ University-level abstract algebra notes covering groups, rings, fields, and Galo
 
 - **Groups and Subgroups**: Definitions, examples, Lagrange's theorem. Groups capture symmetry; subgroups are subsets closed under the group operation.
 - **Homomorphisms**: Isomorphism theorems, group actions, Sylow theorems. Homomorphisms preserve structure; the isomorphism theorems describe quotient structures.
-- **Rings and Ideals**: Polynomial rings, Euclidean domains, PIDs, UFDs. Rings extend groups with a second operation; ideals enable quotient rings.
+- **Rings and Ideals**: [Polynomial](/glossary/) rings, Euclidean domains, PIDs, UFDs. Rings extend groups with a second operation; ideals enable quotient rings.
 - **Field Theory**: Extensions, splitting fields, Galois theory. Fields are the most structured algebraic objects; Galois theory connects field extensions to polynomial solvability.
 
 ## Prerequisites
 
 - Mathematical proofs and logic. Abstract algebra is proof-based, you will write many proofs about abstract structures.
-- Basic linear algebra (helpful but not required). Vector spaces are examples of modules; eigenvalues connect to group representations.
+- Basic linear algebra (helpful but not required). [Vector](/glossary/) spaces are examples of modules; eigenvalues connect to group representations.
 - Mathematical maturity. You should be comfortable with abstraction and working with definitions.
 
 ## How to Use These Notes
@@ -119,7 +119,7 @@ Abstract algebra distils the essence of arithmetic into algebraic structures. A 
 
 - **Linear Algebra:** Vector spaces and linear transformations; vector spaces are modules over fields.
 - **Number Theory:** Group theory in modular arithmetic; (Z/nZ)* is a group under multiplication.
-- **Topology:** Topological groups and algebraic topology; group theory underpins homology groups.
+- **[Topology](/glossary/):** Topological groups and algebraic topology; group theory underpins homology groups.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)

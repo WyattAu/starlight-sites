@@ -23,7 +23,7 @@ categories:
 ## The 19th-Century Novel
 
 :::note
-WJEC/Eduqas Paper 2 Section A
+WJEC/Eduqas [Paper](/glossary/) 2 Section A
 
 ## 1. The 19th-Century Novel as a Genre
 
@@ -36,18 +36,18 @@ Depth, Gothic horror, and imperial adventure.
 
 For GCSE purposes, the "19th-century novel" encompasses fiction published between approximately 1800
 and 1914, though the specific texts set by each board cluster in the mid-to-late Victorian period
-(1837--1901). The genre is unified not by a single formal characteristic but by its engagement with
+(1837--1901). The [genre](/glossary/) is unified not by a single formal characteristic but by its engagement with
 the social, political, and intellectual upheavals of the age.
 
 ### 1.1 Realism and Its Discontents
 
-The dominant mode of the Victorian novel is **realism**: the attempt to represent the world as it
+The dominant [mode](/glossary/) of the Victorian novel is **realism**: the attempt to represent the world as it
 is, with fidelity to the details of ordinary life. Realist novelists -- Dickens, Eliot, Gaskell,
 Bronte -- create densely imagined social worlds populated by characters whose motivations are
 psychologically plausible and whose circumstances reflect the conditions of contemporary society.
 
 Realism, however, is never pure. Even the most committed realist novelists incorporated elements of
-Gothic horror, romance, allegory, and symbolism. Stevenson's _Strange Case of Dr Jekyll and Mr Hyde_
+Gothic horror, romance, [allegory](/glossary/), and [symbolism](/glossary/). Stevenson's _Strange Case of Dr Jekyll and Mr Hyde_
 (1886) is a realist novella that draws on Gothic conventions. Dickens's _A Christmas Carol_ (1843)
 Is a realist social critique structured as a supernatural allegory. Shelley's _Frankenstein_ (1818)
 Combines realist epistolary narrative with Gothic and Romantic elements. The tension between realism
@@ -73,7 +73,7 @@ Break; most 19th-century novels contain elements of both.
 | **Focus**     | The individual, emotion, imagination        | Society, institutions, ordinary life      |
 | **Setting**   | Wild nature, the sublime, the exotic        | Specific places: cities, villages, houses |
 | **Character** | Exceptional, heroic, intense                | Plausible, psychologically complex        |
-| **Plot**      | Adventure, supernatural events, coincidence | Causal logic, social consequences         |
+| **[Plot](/glossary/)**      | Adventure, supernatural events, coincidence | Causal logic, social consequences         |
 | **Language**  | Elevated, lyrical, metaphorical             | Concrete, detailed, vernacular            |
 | **Purpose**   | To inspire, to move, to transcend           | To represent, to critique, to understand  |
 
@@ -124,7 +124,7 @@ The tension between individualism and social responsibility is a central preoccu
 fault of the individual or the system? These questions animate the fiction of Dickens, Gaskell, and
 Eliot, and they remain relevant to the study of Priestley's _An Inspector Calls_ (1945), which is
 set on the GCSE Edexcel specification as a 20th-century text but which engages directly with the
-Victorian legacy of class inequality.
+Victorian legacy of class [inequality](/glossary/).
 
 ### 2.4 Education
 
@@ -172,7 +172,7 @@ savagery.
 
 **A Christmas Carol** by Charles Dickens (1843)
 
-A short novel structured as a journey of moral transformation. The miserly Ebenezer Scrooge is
+A short novel structured as a journey of moral [transformation](/glossary/). The miserly Ebenezer Scrooge is
 visited by the Ghosts of Christmas Past, Present, and Yet to Come, and is transformed into a
 generous, compassionate figure. The novella combines realist social critique with supernatural
 Allegory.
@@ -201,7 +201,7 @@ Set in 1912, the play depicts the Birling family's complacent self-satisfaction 
 Exposure to the consequences of their social and moral irresponsibility through the interrogation of
 inspector Goole.
 
-**Key themes:** Social responsibility; class inequality; generational conflict; the abuse of power;
+**Key themes:** Social responsibility; class inequality; generational [conflict](/glossary/); the abuse of power;
 The consequences of selfishness; the tension between individualism and collective duty.
 
 **Jane Eyre** by Charlotte Bronte (1847)
@@ -209,7 +209,7 @@ The consequences of selfishness; the tension between individualism and collectiv
 A Bildungsroman (novel of development) tracing the life of Jane Eyre from her abusive childhood at
 Gateshead and Lowood School, through her position as governess at Thornfield Hall and her
 relationship with the brooding Mr Rochester, to her eventual marriage and independence. The novel is
-notable for its first-person narrative voice, its passionate intensity, and its exploration of
+notable for its first-person [narrative voice](/glossary/), its passionate intensity, and its exploration of
 gender, class, and autonomy.
 
 **Key themes:** Independence and self-respect; love versus autonomy; social class and constraint;
@@ -314,13 +314,13 @@ Even in novellas and short novels not published serially, chapter structure matt
   or a moment of crisis creates narrative momentum.
 - The balance between dialogue, description, and narration within chapters. A chapter dominated by
   dialogue creates pace and immediacy; one dominated by description slows the narrative and invites
-  reflection.
-- The juxtaposition of chapters. Stevenson's _Jekyll and Hyde_ creates dramatic tension by
+  [reflection](/glossary/).
+- The [juxtaposition](/glossary/) of chapters. Stevenson's _Jekyll and Hyde_ creates dramatic tension by
   juxtaposing Utterson's methodical investigation with Hyde's acts of violence.
 
 ### 4.3 Foreshadowing
 
-Foreshadowing is the technique of planting hints or clues early in a text that anticipate later
+[Foreshadowing](/glossary/) is the technique of planting hints or clues early in a text that anticipate later
 Events. It creates a sense of inevitability and rewards attentive reading. In _A Christmas Carol_,
 The appearance of Marley's ghost in Stave One foreshadows the visits of the three spirits. In _Great
 Expectations_, Pip's encounter with Magwitch in the churchyard in Chapter 1 foreshadows Magwitch's
@@ -328,14 +328,14 @@ Return as his secret benefactor.
 
 ### 4.4 Dramatic Irony
 
-Dramatic irony occurs when the reader or audience knows something that a character does not. In _An
+[Dramatic irony](/glossary/) occurs when the reader or audience knows something that a character does not. In _An
 inspector Calls_, the audience knows that the Titanic will sink and that there will be two world
-Wars, creating dramatic irony with Birling's complacent pronouncements about peace and prosperity.
+Wars, creating dramatic [irony](/glossary/) with Birling's complacent pronouncements about peace and prosperity.
 This irony exposes Birling's foolishness and underscores Priestley's political message.
 
 ### 4.5 Pathetic Fallacy
 
-The pathetic fallacy is the attribution of human emotions to natural phenomena -- when the weather
+The [pathetic fallacy](/glossary/) is the attribution of human emotions to natural phenomena -- when the weather
 or landscape reflects the mood of a scene or character. The term was coined by John Ruskin in
 _Modern Painters_ (1856). In _Frankenstein_, the Arctic landscape that frames the narrative reflects
 Victor's desolation and the Creature's isolation. In _Jekyll and Hyde_, the fog that pervades London
@@ -397,15 +397,15 @@ what the contrast reveals about both characters.
 ## 6. Setting as Character
 
 In 19th-century fiction, setting is never merely backdrop. It is a site of meaning, a reflection of
-theme, and often a force that shapes character and plot.
+[theme](/glossary/), and often a [force](/glossary/) that shapes character and plot.
 
 ### 6.1 Weather and Atmosphere
 
 The weather in a 19th-century novel is rarely neutral. Storms, fog, darkness, and extreme cold are
-deployed to create atmosphere, to reflect character states, and to signal thematic concerns. In
+deployed to create [atmosphere](/glossary/), to reflect character states, and to signal thematic concerns. In
 _Frankenstein_, the storm that accompanies Victor's creation of the Creature reflects the disruption
 of the natural order. In _Jekyll and Hyde_, the fog of London is both a literal description of the
-city's pollution and a metaphor for moral obscurity.
+city's pollution and a [metaphor](/glossary/) for moral obscurity.
 
 ### 6.2 Landscape
 
@@ -492,7 +492,7 @@ The PETAL structure is the most widely recommended paragraph framework for GCSE 
 
 <div class="table-wrap">
 
-| Element            | Function                                                           |
+| [Element](/glossary/)            | Function                                                           |
 | ------------------ | ------------------------------------------------------------------ |
 | **P** -- Point     | A clear topic sentence stating the argument of the paragraph       |
 | **E** -- Evidence  | A precisely chosen quotation or specific reference to the text     |
@@ -505,12 +505,12 @@ The PETAL structure is the most widely recommended paragraph framework for GCSE 
 <details>
 <summary>Example PETAL Paragraph: A Christmas Carol</summary>
 
-**P:** Dickens presents Scrooge's miserliness through the dehumanising imagery of cold and darkness.
+**P:** Dickens presents Scrooge's miserliness through the dehumanising [imagery](/glossary/) of cold and darkness.
 **E:** The narrator describes Scrooge as "a squeezing, wrenching, grasping, scraping, clutching,
 Covetous old sinner," and the imagery of cold pervades his world: "No warmth could warm, no wintry
 Weather chill him." **T:** Dickens uses a **list of participles** ("squeezing, wrenching, grasping,
 Scraping, clutching, covetous") to create a relentless, rhythmic accumulation of Scrooge's greedy
-Actions, and employs **hyperbole** in the paradox "No warmth could warm." **A:** The participial
+Actions, and employs **[hyperbole](/glossary/)** in the paradox "No warmth could warm." **A:** The participial
 List suggests that Scrooge's miserliness is not a single vice but a compulsion that defines every
 interaction, reducing him to a mechanical sequence of grasping actions. The hyperbolic claim that no
 warmth could warm him associates him with death -- he is beyond the reach of ordinary human
@@ -545,7 +545,7 @@ When comparing two texts (or two aspects of the same text), use one of the follo
 
 ## 9. Approaching Unseen 19th-Century Prose Extracts
 
-Some boards include an unseen prose component that may draw on 19th-century fiction. The following
+Some boards include an unseen [prose](/glossary/) component that may draw on 19th-century fiction. The following
 Step-by-step approach is designed for this task.
 
 **Step 1: Read the extract twice.** On the first reading, focus on comprehension: what is happening,
@@ -553,11 +553,11 @@ Who is involved, where and when does the scene take place? On the second reading
 and style: what techniques does the writer use, and what effects do they create?
 
 **Step 2: Identify the genre and register.** Is this a Gothic description? A realist social
-Observation? A romantic interior monologue? The genre will shape the reader's expectations and guide
+Observation? A romantic interior [monologue](/glossary/)? The genre will shape the reader's expectations and guide
 the analysis.
 
 **Step 3: Analyse the language.** Identify specific word choices (diction), sentence structures
-(syntax), figurative language (metaphor, simile, personification), and sound devices (alliteration,
+(syntax), figurative language (metaphor, [simile](/glossary/), [personification](/glossary/)), and sound devices (alliteration,
 Assonance, sibilance). Explain the effect of each choice.
 
 **Step 4: Consider narrative perspective.** Who is narrating? What is their relationship to the
@@ -629,7 +629,7 @@ including key terminology, approaches, and critical perspectives.
 - comparative and evaluative skills
 
 Developing a precise analytical vocabulary and practising close reading are essential for strong
-performance in this area.
+performance in this [area](/glossary/).
 :::
 
 ## See Also

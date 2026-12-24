@@ -20,11 +20,11 @@ proves the sphere is not the torus, that knots are knotted, or that
 the plane admits no metric of everywhere-positive curvature. The
 naive conjecture: such distinctions need ever finer point-set
 analysis. The repair is algebra: assign to every space an algebraic
-object (a group, a sequence of vector spaces) computable from
+object (a group, a [sequence](/glossary/) of [vector](/glossary/) spaces) computable from
 combinatorial data, so that a geometric question becomes an
 algebraic one the course can already answer. That translation
 machine: homology, cohomology, characteristic classes. It is the
-shared language of modern geometry, topology, and physics.
+shared language of modern geometry, [topology](/glossary/), and physics.
 
 **The One-Line Reveal.** <span class="wn-spoiler-inline" tabindex="0">Loops
 up to deformation form a group (the fundamental group), chains up
@@ -39,7 +39,7 @@ Euler characteristic.</span>
 click it.*
 
 **Scope.** Consumes Stage J (manifolds, forms, Stokes), Stage L
-(groups, rings, modules), Stage I (integration), and Stage K
+(groups, rings, modules), Stage I ([integration](/glossary/)), and Stage K
 (complex analysis for the characteristic-class constructions). The
 funnel: Sections 1 to 3 build the algebraic machines; Section 4
 proves de Rham's theorem in its outline and spends it; Sections 5
@@ -124,7 +124,7 @@ The trap is assuming the naive reading suffices: the mistake is treating a surfa
 <summary>Nudge</summary>
 <div class="wn-spoiler-body">
 
-Slot 1: topology's open sets are the primitive; every other notion (continuity, compactness, connectedness) is defined through them.
+Slot 1: topology's open sets are the primitive; every other notion ([continuity](/glossary/), [compactness](/glossary/), connectedness) is defined through them.
 
 </div>
 </details>
@@ -154,7 +154,7 @@ The trap is forgetting that the endpoints stay pinned: a homotopy of loops must 
 
 ## 2. Homological Algebra: Chain Complexes, Ext, Tor
 
-**Ponder 1 (invent the count).** You want to count the holes of a combinatorial object made of vertices, edges, and faces. Invent "cycle" and "boundary": what should each mean for edges of a graph, and why must the boundary of a boundary vanish for any hole-counting to work?
+**Ponder 1 (invent the count).** You want to count the holes of a combinatorial object made of vertices, edges, and faces. Invent "cycle" and "boundary": what should each [mean](/glossary/) for edges of a graph, and why must the boundary of a boundary vanish for any hole-counting to work?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -220,7 +220,7 @@ chain complex of nice (projective/injective) modules replacing a
 module so that functors can be applied and their deviation
 measured. **5.** Without $d \circ d = 0$, images need not sit in
 kernels, and the quotient has no meaning.
-**6.** 0-cycles are formal sums of vertices with total coefficient zero across each component; boundaries are differences along edges; one quotient dimension per component. **7.** $H_1$ counts independent cycles: loops of edges not filled by faces; the graph's cycle rank, edges minus vertices plus components. **8.** $\mathbb{Z}/2$ as a $\mathbb{Z}$-module: $2x = 0$ with $x \neq 0$; Tor detects it because tensoring the exact sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z}$ with it breaks exactness.
+**6.** 0-cycles are formal sums of vertices with total coefficient zero across each component; boundaries are differences along edges; one quotient dimension per component. **7.** $H_1$ counts independent cycles: loops of edges not filled by faces; the graph's cycle [rank](/glossary/), edges minus vertices plus components. **8.** $\mathbb{Z}/2$ as a $\mathbb{Z}$-module: $2x = 0$ with $x \neq 0$; Tor detects it because tensoring the exact sequence $0 \to \mathbb{Z} \xrightarrow{2} \mathbb{Z}$ with it breaks exactness.
 
 The trap is counting cycles without quotienting by boundaries: $H_n$ is cycles MODULO boundaries, and the quotient is only well-formed because $d \circ d = 0$ puts every boundary among the cycles -- a solver who skips that verification counts holes the boundaries would have cancelled.
 
@@ -245,7 +245,7 @@ The edge loop around a hollow triangle is a cycle that is not any face's boundar
 triangles (and their higher-dimensional cousins) along faces; its
 $k$-chains are formal sums of $k$-simplices, the boundary map
 takes the alternating sum of faces, and the resulting $H_k$ is a
-vector space (over $\mathbb{Z}/2$ for the simplest reading) whose
+[vector space](/glossary/) (over $\mathbb{Z}/2$ for the simplest reading) whose
 dimensions are the **Betti numbers**: $b_0$ counts components,
 $b_1$ counts independent loops, $b_2$ counts enclosed voids.
 
@@ -337,7 +337,7 @@ share a boundary with opposite orientations, the union
 $\Sigma_1 \cup (-\Sigma_2)$ is a closed $k$-chain $\Gamma$, and
 Stokes gives $\int_{\Sigma_1} \omega - \int_{\Sigma_2} \omega =
 \int_\Gamma \omega = \int_\Gamma d\eta$-style reasoning: the
-integrals agree whenever the difference chain bounds. The integral
+integrals agree whenever the difference chain bounds. The [integral](/glossary/)
 of a closed form depends only on the homology class of the chain
 it is integrated over: closed forms are *invariants of
 homology*. That is exactly the statement that the pairing
@@ -388,7 +388,7 @@ Section 3's homology promised.
 <summary>Nudges (slots 4 and 8)</summary>
 <div class="wn-spoiler-body">
 
-Slot 4: $d\theta$ on the circle is closed but NOT exact -- its integral over $S^1$ is the winding number, which no potential function can produce.
+Slot 4: $d\theta$ on the circle is closed but NOT exact -- its integral over $S^1$ is the winding number, which no potential [function](/glossary/) can produce.
 
 Slot 8: the pairing $\int_M \omega$ of a closed form against a cycle -- de Rham's theorem says homology and cohomology pair perfectly.
 
@@ -408,7 +408,7 @@ edge. **4.** The winding number is the pairing of $d\theta/2\pi$
 (closed, not exact on the circle) against the fundamental class.
 **5.** $\mathbb{R}$ in degrees $0$ and $n$, zero between: the
 radial contraction contracts all positive-degree closed forms.
-**6.** $\omega = d\eta$ implies $d\omega = d \circ d \eta = 0$: the exterior derivative's defining nilpotence. **7.** $H^0 = \mathbb{R}$ (constants) and $H^1 = \mathbb{R}$ (generated by $d\theta$); everything higher vanishes on the one-dimensional circle. **8.** The integrals of the closed form over the two edge loops give a linear map $\mathbb{R}^2 \to \mathbb{R}$, and the theorem says every such pairing arises from a unique cohomology class: pairings classify the forms.
+**6.** $\omega = d\eta$ implies $d\omega = d \circ d \eta = 0$: the exterior [derivative](/glossary/)'s defining nilpotence. **7.** $H^0 = \mathbb{R}$ (constants) and $H^1 = \mathbb{R}$ (generated by $d\theta$); everything higher vanishes on the one-dimensional circle. **8.** The integrals of the closed form over the two edge loops give a linear map $\mathbb{R}^2 \to \mathbb{R}$, and the theorem says every such pairing arises from a unique cohomology class: pairings classify the forms.
 
 The trap is assuming closed implies exact: on the circle, $d\theta$ is closed with no primitive -- the obstruction is exactly the cohomology class the theory measures.
 
@@ -524,7 +524,7 @@ each tangent space, varying smoothly; it creates lengths, geodesics
 manifold, completeness of the metric is equivalent to: all
 geodesics extend forever, and any two points are joined by a
 minimising geodesic. The proof spends Stage G's ODE theory
-(geodesic flows extend) and 2B's completeness (the limit point
+(geodesic flows extend) and 2B's completeness (the [limit](/glossary/) point
 exists). On a complete manifold, Stage G9's contraction and
 existence machinery runs globally.
 
@@ -587,7 +587,7 @@ The trap is reading Gauss-Bonnet as an analysis result: the curvature integral i
 
 ## 7. Representation Theory: Characters and Peter-Weyl
 
-**Ponder 1 (invent the tractable shadow).** A symmetry group may be wild, but matrices acting on a vector space are tractable. Invent the single number-valued function of a group element that survives conjugation (relabeling the basis) and is cheap to compute for a matrix.
+**Ponder 1 (invent the tractable shadow).** A symmetry group may be wild, but matrices acting on a vector space are tractable. Invent the single number-valued function of a group element that survives conjugation (relabeling the [basis](/glossary/)) and is cheap to compute for a [matrix](/glossary/).
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -653,10 +653,10 @@ Slot 7: $\rho(hgh^{-1})$ and $\rho(g)$ are similar matrices -- similar matrices 
 **2.** Average any inner product over the group: compactness makes
 the integral finite and the invariance exact. **3.** Distinct irreducibles have $L^2$-orthogonal characters -- the orthogonality relations are the representation-theoretic Fourier basis. **4.** Matrix
 coefficients of irreducibles are dense in continuous functions on
-$G$; the circle's Fourier series is the abelian case. **5.** Every
+$G$; the circle's Fourier [series](/glossary/) is the abelian case. **5.** Every
 compact group embeds into some $GL_n$: finite-dimensional symmetry
 suffices.
-**6.** A rotation by $\theta$ has trace $2\cos\theta$: the character of $SO(2)$'s standard representation. **7.** $\mathrm{tr}(\rho(hgh^{-1})) = \mathrm{tr}(\rho(h)\rho(g)\rho(h)^{-1}) = \mathrm{tr}(\rho(g))$: traces are invariant under cyclic permutation. **8.** The irreducible characters are $e^{int}$ for integers $n$, and their denseness in continuous functions on the circle is exactly Stage I's Fourier completeness.
+**6.** A rotation by $\theta$ has trace $2\cos\theta$: the character of $SO(2)$'s standard representation. **7.** $\mathrm{tr}(\rho(hgh^{-1})) = \mathrm{tr}(\rho(h)\rho(g)\rho(h)^{-1}) = \mathrm{tr}(\rho(g))$: traces are invariant under cyclic [permutation](/glossary/). **8.** The irreducible characters are $e^{int}$ for integers $n$, and their denseness in continuous functions on the circle is exactly Stage I's Fourier completeness.
 
 The trap is treating characters as arbitrary functions: they are CLASS FUNCTIONS (constant on conjugacy classes), and their orthogonality is what makes them the right basis for the theory.
 
@@ -689,7 +689,7 @@ number. **2.** Maps with $d \circ d = 0$, homology is cycles over
 boundaries; $b_0$ components, $b_1$ loops, $b_2$ voids. **3.**
 Closed forms over exact; de Rham: the pairing isomorphism
 $H^k_{dR} \to \mathrm{Hom}(H_k, \mathbb{R})$. **4.** Locally
-trivial fibre over a base; a fibre-comparing differentiation rule;
+trivial fibre over a base; a fibre-comparing [differentiation](/glossary/) rule;
 closed curvature forms whose classes are bundle invariants.
 **5.** Complete manifolds have extending geodesics and minimising
 paths; $\int K + \int k_g = 2\pi\chi$; irreducible characters are
@@ -742,7 +742,7 @@ results and require full written arguments.
 
 The research layer is open: the algebraic machines translate
 shape into computation, and the geometric stage carries them.
-**Stage O (Probability at research level)** is queued; its home is
+**Stage O ([Probability](/glossary/) at research level)** is queued; its home is
 the [Course Map](/17-core-course/): martingales, Brownian motion,
 the Itô calculus, stochastic differential equations, and the
 measure-change machinery, on the probability language Section 6 of

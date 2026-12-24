@@ -22,7 +22,7 @@ categories:
 ## The Iterator-Sentinel Model
 
 C++20 fundamentally restructured the standard library around **ranges and views**, introducing the
-Iterator-sentinel model as the primary abstraction for sequence traversal. A range is anything with
+[Iterator](/glossary/)-sentinel model as the primary [abstraction](/glossary/) for sequence traversal. A range is anything with
 `begin()` and `end()`And a sentinel is the endpoint of a range that is not necessarily an iterator
 Itself. This section covers the iterator-sentinel distinction, `std::ranges::begin`/`end`Standard
 Sentinel types, and custom sentinel implementations.
@@ -78,10 +78,10 @@ int main() {
 ### `std::ranges::begin` and `std::ranges::end`
 
 `std::ranges::begin(E)` and `std::ranges::end(E)` are customization point objects (CPOs) [N4950
-§25.3.6] that resolve to the appropriate `begin`/`end` function for an expression `E`. The lookup
+§25.3.6] that resolve to the appropriate `begin`/`end` [function](/glossary/) for an expression `E`. The lookup
 Follows this order [N4950 §25.3.6.2]:
 
-1. If `E` is an lvalue or rvalue of array type, returns `E + 0` and `E + N`.
+1. If `E` is an lvalue or rvalue of [array](/glossary/) type, returns `E + 0` and `E + N`.
 2. If `E` has a member `begin()` / `end()`Uses it (ADL-qualified).
 3. Otherwise, uses `std::begin(E)` / `std::end(E)`.
 
@@ -123,7 +123,7 @@ End of a counted range. A `counted_iterator` pairs an underlying iterator with a
 Compares equal to `default_sentinel` when the count reaches zero.
 
 **`std::unreachable_sentinel`** [N4950 §25.5.4] is a sentinel type that never compares equal to any
-Iterator. It is used as a performance hint to the compiler and standard library algorithms,
+Iterator. It is used as a performance hint to the [compiler](/glossary/) and standard library algorithms,
 Indicating that a range theoretically extends to infinity (or at least beyond the actual data). This
 Enables optimizations in algorithms like `std::copy` that can eliminate bounds checks.
 
@@ -210,7 +210,7 @@ int main() {
 
 :::note
 Sequences. For null-terminated strings, this avoids computing `strlen` before iteration. For counted
-Ranges, it avoids computing the end pointer from a base + count.
+Ranges, it avoids computing the end [pointer](/glossary/) from a base + count.
 :::
 
 ## Iterator Concepts Hierarchy
@@ -245,7 +245,7 @@ A sentinel type must model `std::semiregular` [N4950 §18.5]. This means it must
 - Assignable (copy and move)
 - Destructible
 
-This is a strict requirement. A sentinel that holds a reference or is non-copyable cannot model
+This is a strict requirement. A sentinel that holds a [reference](/glossary/) or is non-copyable cannot model
 `sentinel_for`:
 
 ```cpp
@@ -321,12 +321,12 @@ int main() {
 ```
 
 The key insight: `ThresholdSentinel` carries the termination condition as state, so we never need to
-Scan the entire vector to find the "end" position. The sentinel comparison is O(1) per element, and
+Scan the entire [vector](/glossary/) to find the "end" position. The sentinel comparison is O(1) per element, and
 Iteration terminates as soon as the condition is met.
 
 ## Range-For Loop Desugaring
 
-The range-for loop in C++20 is desugared to use `std::ranges::begin` and `std::ranges::end`. Which
+The range-[for loop](/glossary/) in C++20 is desugared to use `std::ranges::begin` and `std::ranges::end`. Which
 Support iterator-sentinel pairs [N4950 §9.5.5].
 
 ### C++17 Desugaring (Iterator Pair)
@@ -488,7 +488,7 @@ The sentinel model is not just a semantic improvement, it has direct performance
 
 ### Eliminating `strlen` for C-String Iteration
 
-When iterating a null-terminated C string with a traditional iterator pair, you must call `strlen`
+When iterating a null-terminated C [string](/glossary/) with a traditional iterator pair, you must call `strlen`
 First to compute the end pointer:
 
 ```cpp
@@ -519,7 +519,7 @@ This is identical in cost to a hand-written counted loop.
 
 ### Sentinel-Eligible Algorithm Optimizations
 
-The standard library algorithms are aware of sentinel types. When an algorithm receives
+The standard library algorithms are aware of sentinel types. When an [algorithm](/glossary/) receives
 `unreachable_sentinel`. It can eliminate bounds-checking branches in inner loops. When it receives a
 `default_sentinel`. It can use count-based loop termination instead of pointer comparison.
 

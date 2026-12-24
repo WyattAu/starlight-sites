@@ -45,7 +45,7 @@ sources:
 
 ## Algorithms
 
-The study of algorithms is central to computer science. An algorithm is a finite, well-defined sequence of instructions that solves a computational problem. The analysis of algorithms concerns their correctness and efficiency, measured in terms of time complexity (how the number of operations grows with input size) and space complexity (how memory usage grows).
+The study of algorithms is central to computer science. An [algorithm](/glossary/) is a finite, well-defined sequence of instructions that solves a computational problem. The analysis of algorithms concerns their correctness and efficiency, measured in terms of time [complexity](/glossary/) (how the number of operations grows with input size) and space complexity (how memory usage grows).
 
 ## Intuition
 
@@ -57,11 +57,11 @@ The study of algorithms is central to computer science. An algorithm is a finite
 
 ## Key Concepts
 
-Efficiency is expressed using asymptotic notation. Big-$O$ notation provides an upper bound on growth rate: for example, binary search runs in $O(\log n)$ time because it halves the search space at each step. Big-$\Omega$ provides a lower bound, and big-$\Theta$ provides a tight bound when both upper and lower bounds coincide.
+Efficiency is expressed using [asymptotic notation](/glossary/). Big-$O$ notation provides an upper bound on growth rate: for example, [binary search](/glossary/) runs in $O(\log n)$ time because it halves the search space at each step. Big-$\Omega$ provides a lower bound, and big-$\Theta$ provides a tight bound when both upper and lower bounds coincide.
 
 ## Worked Example: Analysing Merge Sort
 
-Merge sort divides an array of $n$ elements into two halves, recursively sorts each half, and merges the results. The recurrence relation is $T(n) = 2T(n/2) + O(n)$, which solves to $T(n) = O(n \log n)$. This makes merge sort significantly more efficient than naive sorting algorithms such as bubble sort, which runs in $O(n^2)$ time, for large input sizes.
+[Merge sort](/glossary/) divides an [array](/glossary/) of $n$ elements into two halves, recursively sorts each half, and merges the results. The recurrence relation is $T(n) = 2T(n/2) + O(n)$, which solves to $T(n) = O(n \log n)$. This makes merge sort significantly more efficient than naive sorting algorithms such as [bubble sort](/glossary/), which runs in $O(n^2)$ time, for large input sizes.
 
 ## Overview
 
@@ -70,7 +70,7 @@ University-level algorithm design and analysis notes covering complexity, paradi
 ## Topics Covered
 
 - **Complexity Analysis**: Big-O, recurrences, amortised analysis
-- **Divide and Conquer**: Merge sort, quicksort, dynamic programming
+- **Divide and Conquer**: Merge sort, quicksort, [dynamic programming](/glossary/)
 - **Graph Algorithms**: BFS, DFS, shortest paths, minimum spanning trees
 - **Advanced Topics**: NP-completeness, approximation algorithms, randomised algorithms
 
@@ -117,6 +117,6 @@ Each section includes:
 - **Confusing time complexity with space complexity:** An algorithm can be fast but use a lot of memory (e.g., storing all permutations) or slow but memory-efficient. Always analyse both dimensions and state which one you are optimising.
 - **Misapplying Big-O notation:** $O(n)$ describes an upper bound, not an exact growth rate. Saying "this algorithm is $O(n^2)$" does not mean it always takes quadratic time, it could be faster. Use $\Theta(n)$ when you mean tight bound.
 - **Assuming a greedy algorithm is optimal:** Greedy algorithms work for matroids and certain optimisation problems but fail for many others (e.g., knapsack, Huffman coding requires a proof of correctness). Always prove or cite why a greedy strategy works.
-- **Forgetting that recursion depth matters:** Recursive algorithms can cause stack overflow for deep recursions. Convert to iteration or use tail-call optimisation (where the language supports it) for problems with recursion depth exceeding a few thousand.
+- **Forgetting that recursion depth matters:** Recursive algorithms can cause [stack](/glossary/) overflow for deep recursions. Convert to iteration or use tail-call optimisation (where the language supports it) for problems with recursion depth exceeding a few thousand.
 
 Keep practising and reviewing to master this topic.

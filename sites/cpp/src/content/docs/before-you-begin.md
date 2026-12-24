@@ -29,7 +29,7 @@ assumed one, since the analysis courses use it. Nothing else is assumed.
 
 Python is interpreted: the runtime reads your code line by line at execution
 time, checks types as it goes, and manages memory for you. C++ is *compiled*:
-a separate program (the compiler) translates your code into machine
+a separate program (the [compiler](/glossary/)) translates your code into machine
 instructions before anything runs, and the translation is where types are
 checked, memory is assigned, and performance is decided.
 
@@ -43,7 +43,7 @@ are C++ claims, and reading them requires this model.
 
 ## 1. Compilation: the step Python does not have
 
-**Definition.** **Compilation** translates source code into machine code; the
+**Definition.** **[Compilation](/glossary/)** translates source code into machine code; the
 CPU's native instructions; producing an executable file.
 
 ```
@@ -62,7 +62,7 @@ selects the language standard. `-o antithetic` names the output executable.
 
 **Definition.** The **compiler** is the program that performs the translation;
 the errors it reports; "type mismatch", "undeclared identifier", "undefined
-reference"; are caught *before the program exists*. This is why static types
+[reference](/glossary/)"; are caught *before the program exists*. This is why static types
 are an error-detection win, not just a bookkeeping chore.
 
 **Definition.** The **standard library (STL)** ships with the compiler:
@@ -75,7 +75,7 @@ seeded generator.
 ## 2. Static types
 
 **Definition.** A **static type** is a type fixed at compile time: every
-variable, function argument, and return value declares or implies its type, and
+[variable](/glossary/), [function](/glossary/) argument, and return value declares or implies its type, and
 the compiler rejects anything that violates it.
 
 ```cpp
@@ -84,7 +84,7 @@ double area(double radius) {
 }
 ```
 
-`double` is the double-precision floating-point type; the C++ counterpart of
+`double` is the [double](/glossary/)-precision floating-point type; the C++ counterpart of
 Python's `float`, and the type every numerical computation in the courses uses.
 The function's signature states: takes one `double`, returns one `double`.
 
@@ -103,14 +103,14 @@ from the right-hand side; declare it explicitly when the type is the point.
 
 **Definition.** By default, C++ passes arguments **by value**: the function
 receives a *copy*. A **reference** (`double&` or `const double&`) passes the
-original object instead; no copy.
+original [object](/glossary/) instead; no copy.
 
 ```cpp
 double sum_by_value(std::vector<double> v);        // copies the vector
 double sum_by_ref(const std::vector<double>& v);   // reads the original
 ```
 
-For a vector of ten million elements, the by-value version copies every
+For a [vector](/glossary/) of ten million elements, the by-value version copies every
 element on every call; the copy alone can dominate the running time. The
 `const&` form reads the caller's vector directly: same semantics, no copy.
 
@@ -121,7 +121,7 @@ The ML listings use `const&` for anything larger than a couple of machine
 words, precisely so the reader can see at a glance that the input is not
 modified.
 
-**Definition.** A **pointer** (`double*`) holds the *address* of an object
+**Definition.** A **[pointer](/glossary/)** (`double*`) holds the *address* of an object
 rather than the object. References are pointers with better ergonomics and no
 null state; raw pointers appear in the listings only where the STL does not
 already own the memory.
@@ -151,7 +151,7 @@ int main() {
   standard errors in exactly this format.
 - `-O3` in the build line; because the comparisons being made are
   *performance* comparisons, and an unoptimised build would measure the
-  compiler's indifference rather than the algorithm.
+  compiler's indifference rather than the [algorithm](/glossary/).
 
 ## 5. Self-test
 
@@ -171,7 +171,7 @@ int main() {
 (1) Compiles `x.cpp` into the executable `x`, with aggressive optimisation
 (`-O3`) under the C++20 language standard (`-std=c++20`).
 (2) The compiler knows `area` takes a `double` and `"hello"` is a
-`const char*`/string; a compile-time type error. Python fails at runtime, and
+`const char*`/[string](/glossary/); a compile-time type error. Python fails at runtime, and
 only if that line runs.
 (3) All ten million elements, copied element by element. `const&` would read
 the caller's vector directly; same values, no copy, and a visible guarantee

@@ -23,7 +23,7 @@ categories:
 The `reflect` package provides runtime type introspection and manipulation. It allows programs to
 Examine types, inspect struct fields, call methods by name, and modify values dynamically.
 
-Reflection is powerful but slow and type-unsafe. Use it only when static typing is insufficient:
+Reflection is powerful but slow and type-unsafe. Use it only when [static typing](/glossary/) is insufficient:
 Serialization, ORMs, configuration parsing, testing frameworks.
 
 ## reflect.Type and reflect.Value

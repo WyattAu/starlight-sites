@@ -41,7 +41,7 @@ $T_F = \varepsilon_F/k_B = 5.20 \times 10^{-19}/1.381 \times 10^{-23} \approx 37
 
 ### Problem 2
 
-A 3D Bose gas of $N$ particles of mass $m$ is confined to volume $V$. Show that the heat capacity at
+A 3D Bose gas of $N$ particles of mass $m$ is confined to volume $V$. Show that the [heat](/glossary/) capacity at
 constant volume has a discontinuity at $T = T_c$ and find the jump.
 
 <details>
@@ -169,7 +169,7 @@ obeys a $1/T$ dependence at high temperatures. $\blacksquare$
 ### Problem 7
 
 Derive the Stefan-Boltzmann law for blackbody radiation from the Planck distribution. Compute the
-photon number density and the average energy per photon at temperature $T$.
+[photon](/glossary/) number density and the average energy per photon at temperature $T$.
 
 <details>
 <summary>Solution</summary>
@@ -257,7 +257,7 @@ thermal energy $k_B T$ is comparable to $\varepsilon$. $\blacksquare$
 
 ## Intuition
 
-Thermal physics connects the microscopic world of individual particles to the macroscopic world of temperature, pressure, and entropy. The partition function is the central object: it encodes all thermodynamic information about a system by summing Boltzmann weights over every possible state. From it, one can derive free energies, equations of state, and response functions. The key insight is that entropy counts the number of microstates consistent with a macrostate, and equilibrium corresponds to the macrostate with the most microstates.
+Thermal physics connects the microscopic world of individual particles to the macroscopic world of temperature, pressure, and [entropy](/glossary/). The partition function is the central object: it encodes all thermodynamic information about a system by summing Boltzmann weights over every possible state. From it, one can derive free energies, equations of state, and response functions. The key insight is that entropy counts the number of microstates consistent with a macrostate, and [equilibrium](/glossary/) corresponds to the macrostate with the most microstates.
 
 ## Cross-References
 

@@ -20,7 +20,7 @@ description: "The Arrow--Debreu model: Walras' law proved, the existence of comp
 
 The [consumer problem](/1-microeconomic-theory/utility-maximisation/) took prices as given;
 the [welfare theorems](/3_welfare-theorems/) evaluated the allocation those choices produce.
-General equilibrium closes the loop: *all* markets clear *simultaneously*, with prices doing the
+[General equilibrium](/glossary/) closes the loop: *all* markets clear *simultaneously*, with prices doing the
 coordinating. The question the theory answers: does a set of prices exist that clears every
 market at once? The answer is yes; under hypotheses the proof locates precisely; and the
 proof is the [game-theory track's](/4-game-theory/nash-equilibrium/) fixed-point argument
@@ -32,7 +32,7 @@ applied to prices instead of strategies.
 locally nonsatiated, convex preferences $\succsim_i$ on $\mathbb{R}^n_+$ and endowment
 $\omega_i \gg 0$. Aggregate endowment $\bar{\omega} = \sum_i \omega_i \gg 0$.
 
-**Definition.** A **competitive equilibrium** is $(p^*, (x_i^*))$ with $p^* \geq 0$,
+**Definition.** A **[competitive equilibrium](/glossary/)** is $(p^*, (x_i^*))$ with $p^* \geq 0$,
 $p^* \neq 0$, such that:
 
 1. Each $x_i^*$ maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i}$ (utility

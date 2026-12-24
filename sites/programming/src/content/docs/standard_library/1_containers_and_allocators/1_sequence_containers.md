@@ -30,7 +30,7 @@ covers their internal structure, growth strategies, and practical usage patterns
 
 `std::vector` is a sequence container that encapsulates dynamic-size arrays [N4950 §22.3.11].
 Elements are stored contiguously, meaning that a pointer to the first element can be used as a
-C-style array. This layout provides $O(1)$ random access via pointer arithmetic and excellent cache
+C-style [array](/glossary/). This layout provides $O(1)$ random access via pointer arithmetic and excellent cache
 Locality, making `std::vector` the default choice for most use cases.
 
 ```cpp
@@ -92,8 +92,8 @@ A `std::vector` is implemented as three pointers [N4950 §22.3.11.1]:
   (`capacity() = _M_end_of_storage - _M_start`).
 
 This three-pointer structure means `sizeof(std::vector<int>) == 24` on 64-bit systems, regardless of
-the number of elements. The vector itself is always on the stack (or as part of another object);
-Only the element storage is on the heap.
+the number of elements. The vector itself is always on the [stack](/glossary/) (or as part of another [object](/glossary/));
+Only the element storage is on the [heap](/glossary/).
 
 ```cpp
 #include <vector>
@@ -131,7 +131,7 @@ $$
 For $\alpha = 2$ This gives $C(n) \leq 2n$ So total copies are at most $2n$ for $n$ insertions,
 Yielding amortized cost of 2 element copies per insertion.
 
-For $\alpha = 1.5$ We get $C(n) \leq 3n$. Each insertion is still amortized $O(1)$ But the Constant is
+For $\alpha = 1.5$ We get $C(n) \leq 3n$. Each insertion is still amortized $O(1)$ But the [Constant](/glossary/) is
 slightly worse. QED.
 
 #### Why 1.5x Can Be Preferred Over 2x
@@ -253,7 +253,7 @@ Stable iterators.
 
 ### `std::deque`: Segment-Based Memory, No Reallocation
 
-`std::deque` (double-ended queue) is a sequence container that supports $O(1)$ insertion and
+`std::deque` (double-ended [queue](/glossary/)) is a sequence container that supports $O(1)$ insertion and
 Deletion at both the beginning and the end [N4950 §22.3.8]. Unlike `std::vector`, `std::deque` is Not
 guaranteed to store elements contiguously. Typical implementations use a **map of fixed-size
 Blocks** (segments):
@@ -342,7 +342,7 @@ Note: pointers and references to elements are **never invalidated** by insertion
 
 ### `std::list`: Doubly-Linked List, Stable Splice
 
-`std::list` is a doubly-linked list that supports bidirectional iteration and $O(1)$ insertion and
+`std::list` is a doubly-[linked list](/glossary/) that supports bidirectional iteration and $O(1)$ insertion and
 Deletion at any position, given an iterator [N4950 §22.3.9]. Each element is stored in a separate
 Node, with forward and backward pointers to adjacent nodes. This means:
 
@@ -406,7 +406,7 @@ Now refer to the same elements within the destination container [N4950 §22.3.9.
 ### `std::array`: Fixed-Size, Zero Overhead
 
 `std::array` is a fixed-size container that wraps a C-style array with the standard container
-Interface [N4950 §22.3.7]. It has no heap allocation, no dynamic growth, and zero overhead compared
+[Interface](/glossary/) [N4950 §22.3.7]. It has no heap allocation, no dynamic growth, and zero overhead compared
 to a raw array. Since C++17, all member functions of `std::array` are `constexpr`. Enabling
 Compile-time computation.
 
@@ -529,9 +529,9 @@ int main() {
 }
 ```
 
-The proxy reference (`std::vector&lt;bool>::reference`) is a library-defined class that overloads
+The [proxy](/glossary/) reference (`std::vector&lt;bool>::reference`) is a library-defined [class](/glossary/) that overloads
 `operator bool`, `operator=` and `operator~`. This causes problems with generic code that assumes `T&`
-semantics from `operator[]` [N4950 §22.3.11.2]. Specifically, `std::vector&lt;bool>` does not
+[semantics](/glossary/) from `operator[]` [N4950 §22.3.11.2]. Specifically, `std::vector&lt;bool>` does not
 Satisfy the container requirements in [N4950 §22.2] because its elements are not addressable.
 
 :::caution
@@ -541,9 +541,9 @@ Library if you need compact storage.
 
 ### `std::vector` Exception Safety: Strong Guarantee for `push_back`
 
-The C++ Standard provides a strong exception-safety guarantee for `std::vector::push_back` [N4950
+The C++ Standard provides a strong [exception](/glossary/)-safety guarantee for `std::vector::push_back` [N4950
 §22.3.11.5]: if `push_back` throws (either because the element's copy/move constructor throws or
-because memory allocation fails), the vector's state is rolled back to its prior state, no elements
+because memory allocation fails), the vector's [state](/glossary/) is rolled back to its prior state, no elements
 are lost and the vector remains valid.
 
 This guarantee is achieved by allocating the new buffer **before** moving elements into it. If any
@@ -603,7 +603,7 @@ Constructors are critical for performance-critical types stored in vectors.
 ### Small Buffer Optimization (SBO) and `std::string`
 
 While `std::vector` does not perform SBO (its elements are always on the heap once allocated),
-`std::string` implements **Small String Optimization**: short strings ( &lt; 15-23 Bytes depending
+`std::string` implements **Small [String](/glossary/) Optimization**: short strings ( &lt; 15-23 Bytes depending
 on implementation) are stored inline in the string object itself, avoiding heap Allocation [N4950
 §23.4.5]. This is an implementation detail, not mandated by the Standard:
 
@@ -634,7 +634,7 @@ Bytes, libc++ uses 22 bytes, and MSVC uses 15 bytes on 64-bit platforms.
 but never reduces capacity below `size()`. If you reserve a massive capacity and then discard most
 Elements, the memory is not returned until the vector is destroyed or `shrink_to_fit()` is called
 (and even then, the request is non-binding) [N4950 §22.3.11.3]. Conversely, not reserving at all
-before a known-size insertion loop causes $O(n \log n)$ total copies instead of $O(n)$.
+before a known-size insertion [loop](/glossary/) causes $O(n \log n)$ total copies instead of $O(n)$.
 
 **2. Erasing during range-for iteration.** Erasing an element invalidates the iterator to that
 Element and all subsequent iterators. The following is UB:

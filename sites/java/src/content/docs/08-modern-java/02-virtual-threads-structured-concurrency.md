@@ -19,8 +19,8 @@ categories: ["java"]
 
 ### The Problem with Platform Threads
 
-A platform thread in Java maps 1:1 to an operating system thread. OS threads are expensive
-Resources: each consumes a stack (default 1 MB on 64-bit JVMs), kernel metadata, and scheduling
+A platform [thread](/glossary/) in Java maps 1:1 to an operating system thread. OS threads are expensive
+Resources: each consumes a [stack](/glossary/) (default 1 MB on 64-bit JVMs), kernel metadata, and scheduling
 Overhead. A machine with 8 GB of RAM can run roughly 8,000 threads before exhausting memory on stack
 Space alone. In practice, the scheduler overhead degrades performance long before that.
 
@@ -30,13 +30,13 @@ Stack sits in memory doing nothing. The traditional solution -- thread pools bou
 Reasonable size (200-500 threads) -- works but introduces complexity: every blocking operation must
 be non-blocking or async, and async code is hard to write, hard to read, and hard to debug.
 
-Virtual threads solve this by decoupling the Java-level thread from the OS thread.
+[Virtual threads](/glossary/) solve this by decoupling the Java-level thread from the OS thread.
 
 ### What Is a Virtual Thread
 
 A virtual thread is a lightweight thread managed by the JVM rather than the operating system. It has
 its own stack, its own thread-local variables, and its own interrupt state -- but the stack is
-Allocated on the heap as a linked list of stack frames (called "continuations"), not as a contiguous
+Allocated on the heap as a linked [list](/glossary/) of stack frames (called "continuations"), not as a contiguous
 Block of memory. When a virtual thread blocks on I/O, the JVM unmounts it from its carrier (the OS
 Thread) and mounts a different virtual thread. When the I/O completes, the JVM remounts the original
 Virtual thread, potentially on a different carrier.
@@ -327,7 +327,7 @@ public class OrderService {
 
 1. **Memory consumption**: Each virtual thread gets its own copy. With millions of virtual threads,
    this is unsustainable.
-2. **Inheritance**: `ThreadLocal` values are inherited by child threads, which is often undesirable.
+2. **[Inheritance](/glossary/)**: `ThreadLocal` values are inherited by child threads, which is often undesirable.
 3. **Mutation**: `ThreadLocal` values are mutable, making it easy to introduce subtle bugs.
 4. **Lifetime**: `ThreadLocal` values live as long as the thread. Virtual threads in a per-task
    executor are short-lived, so cleanup is frequent but not automatic.
@@ -690,7 +690,7 @@ Thread[#42,ForkJoinPool-1-worker-1] pinned at:
     com.example.Handler.process(Handler.java:45)
 ```
 
-This tells you exactly where to add `ReentrantLock` or restructure the synchronized block.
+This tells you exactly where to add `ReentrantLock` or restructure the [synchronized](/glossary/) block.
 
 ### Monitoring Virtual Thread Count
 
@@ -846,7 +846,7 @@ public UserData fetchUserData(String userId) throws Exception {
 - [Collections Framework](/04-collections/collections-framework/) -- thread-safe collections
   for concurrent access
 - [Records, Sealed Classes, and Pattern Matching](/08-modern-java/records-sealed-patterns/)
-  -- pattern matching used in structured concurrency
+  -- [pattern matching](/glossary/) used in structured concurrency
 - [Class Loading and Memory Model](/09-jvm-internals/class-loading-memory/) -- how the JVM
   manages threads and memory
 
@@ -857,11 +857,11 @@ underlying theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), inheritance, [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
-- exception handling
-- the JVM and garbage collection
+- [exception](/glossary/) handling
+- the JVM and [garbage collection](/glossary/)
 
 ## Worked Examples
 

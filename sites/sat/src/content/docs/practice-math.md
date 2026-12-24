@@ -22,7 +22,7 @@ description: "This page contains 25 practice problems organised by the four cont
 
 This page contains 25 practice problems organised by the four content domains of the SAT Mathematics
 section. Each problem includes a step-by-step solution, the key concept tested, and common mistakes
-to avoid. These problems span the difficulty range you will encounter on the digital SAT, from
+to avoid. These problems span the difficulty [range](/glossary/) you will encounter on the digital SAT, from
 straightforward applications to multi-step problems requiring careful reasoning.
 
 ---
@@ -68,7 +68,7 @@ $$
 x = 10
 $$
 
-**Key concept:** Solving a linear equation by distributing, combining like terms, and isolating the
+**Key concept:** Solving a [linear equation](/glossary/) by distributing, combining like terms, and isolating the
 variable.
 
 **Common mistakes:**
@@ -150,7 +150,7 @@ The customer bought 6 notebooks.
 ### Problem 3: Linear Functions
 
 A line passes through the points $(-2, 5)$ and $(4, -7)$. What is the equation of this line in
-slope-intercept form?
+[slope](/glossary/)-intercept form?
 
 **Solution:**
 
@@ -196,7 +196,7 @@ The equation is $y = -2x + 1$.
 
 ### Problem 4: Inequalities
 
-Solve the inequality $-3(2x + 1) > 4x - 11$. Express the solution as an inequality.
+Solve the [inequality](/glossary/) $-3(2x + 1) > 4x - 11$. Express the solution as an inequality.
 
 **Solution:**
 
@@ -268,7 +268,7 @@ The integer solutions are $-2, -1, 0, 1, 2, 3, 4, 5$.
 
 Sum: $-2 + (-1) + 0 + 1 + 2 + 3 + 4 + 5 = 12$
 
-**Key concept:** Solving an absolute value inequality by rewriting as a compound inequality.
+**Key concept:** Solving an [absolute value](/glossary/) inequality by rewriting as a compound inequality.
 
 **Common mistakes:**
 
@@ -289,7 +289,7 @@ Sum: $-2 + (-1) + 0 + 1 + 2 + 3 + 4 + 5 = 12$
 
 ### Problem 6: Linear Word Problem
 
-A tank initially contains 200 litres of water. Water is added at a constant rate of 15 litres per
+A tank initially contains 200 litres of water. Water is added at a constant [rate](/glossary/) of 15 litres per
 minute. At the same time, water drains from a leak at a constant rate of 3 litres per minute. How
 many minutes will it take for the tank to contain 380 litres?
 
@@ -362,7 +362,7 @@ $$
 
 The solutions are $x = -\frac{1}{2}$ and $x = 3$.
 
-**Key concept:** Factoring a quadratic by splitting the middle term (AC method).
+**Key concept:** [Factoring](/glossary/) a quadratic by splitting the middle term (AC method).
 
 **Common mistakes:**
 
@@ -414,7 +414,7 @@ The remainder is 31.
 
 - Evaluating $f(-3)$ instead of $f(3)$ (the theorem applies to $x - c$, so $c = 3$, not $-3$)
 - Arithmetic errors in computing $3^3$ or $2 \times 9$
-- Attempting full polynomial long division (correct but slower and more error-prone)
+- Attempting full [polynomial](/glossary/) long division (correct but slower and more error-prone)
 
 ---
 
@@ -493,7 +493,7 @@ $$
 f(g(4)) = 27
 $$
 
-**Key concept:** Function composition -- evaluating the inner function first, then using its output
+**Key concept:** [Function](/glossary/) composition -- evaluating the inner function first, then using its output
 as the input to the outer function.
 
 **Common mistakes:**
@@ -539,7 +539,7 @@ $$
 xy = 12
 $$
 
-**Key concept:** Using the identity $(x + y)^2 = x^2 + 2xy + y^2$ to solve a system of equations
+**Key concept:** Using the identity $(x + y)^2 = x^2 + 2xy + y^2$ to solve a [system of equations](/glossary/)
 without finding $x$ and $y$ individually.
 
 **Common mistakes:**
@@ -629,7 +629,7 @@ $$
 h + k = 4 + (-13) = -9
 $$
 
-**Key concept:** Converting a quadratic from standard form to vertex form by completing the square.
+**Key concept:** Converting a quadratic from standard form to [vertex](/glossary/) form by completing the square.
 
 **Common mistakes:**
 
@@ -748,7 +748,7 @@ increases by approximately \$3,200 per additional year of experience.
 
 - Forgetting that $\hat{y}$ is in thousands (answering \$27.1 or \$271 instead of \$27,100)
 - Incorrect computation: $3.2 \times 8 = 25.6$, not $24.6$
-- Confusing the slope and y-intercept
+- Confusing the slope and [y-intercept](/glossary/)
 
 ---
 
@@ -764,7 +764,7 @@ increases by approximately \$3,200 per additional year of experience.
 ### Problem 17: Probability
 
 A bag contains 4 red marbles, 6 blue marbles, and 5 green marbles. Two marbles are drawn at random
-without replacement. What is the probability that both marbles are blue?
+without replacement. What is the [probability](/glossary/) that both marbles are blue?
 
 **Solution:**
 
@@ -803,7 +803,7 @@ probabilities.
 
 ### Problem 18: Statistics
 
-The five numbers $3, 7, a, 11, 15$ have a mean of 10. What is the value of $a$?
+The five numbers $3, 7, a, 11, 15$ have a [mean](/glossary/) of 10. What is the value of $a$?
 
 **Solution:**
 
@@ -830,7 +830,7 @@ missing value.
 
 - Addition errors in $3 + 7 + 11 + 15$ (it equals 36)
 - Multiplying $10 \times 5 = 50$ incorrectly
-- Placing $a$ in the wrong position when computing the median instead (the question asks for the
+- Placing $a$ in the wrong position when computing the [median](/glossary/) instead (the question asks for the
   mean)
 
 ---
@@ -894,7 +894,7 @@ $$
 \frac{40}{100} = \frac{2}{5}
 $$
 
-**Key concept:** Reading a two-way table and computing a conditional probability/fraction from a
+**Key concept:** Reading a two-way table and computing a [conditional probability](/glossary/)/fraction from a
 specific row.
 
 **Common mistakes:**
@@ -920,7 +920,7 @@ specific row.
 ### Problem 21: Area of Composite Shapes
 
 A rectangle has length 12 and width 8. A semicircle is constructed on one of the longer sides as its
-diameter. What is the total area of the composite shape? (Use $\pi \approx 3.14$.)
+diameter. What is the total [area](/glossary/) of the composite shape? (Use $\pi \approx 3.14$.)
 
 **Solution:**
 
@@ -953,7 +953,7 @@ Total area: $96 + 56.52 = 152.52$.
 
 ### Problem 22: Circle Theorems
 
-A circle has centre $O$. Points $A$, $B$, and $C$ lie on the circle such that angle $AOC = 140°$.
+A [circle](/glossary/) has centre $O$. Points $A$, $B$, and $C$ lie on the circle such that angle $AOC = 140°$.
 What is the measure of angle $ABC$?
 
 **Solution:**
@@ -1030,7 +1030,7 @@ $\sin(A)$?
 
 **Solution:**
 
-First find $AC$ using the Pythagorean theorem:
+First find $AC$ using the [Pythagorean theorem](/glossary/):
 
 $$
 AC^2 + BC^2 = AB^2
@@ -1081,7 +1081,7 @@ is the area of $DEF$?
 
 **Solution:**
 
-The ratio of areas of similar figures equals the square of the ratio of corresponding lengths.
+The [ratio](/glossary/) of areas of [similar figures](/glossary/) equals the square of the ratio of corresponding lengths.
 
 $$
 \frac{\text{Area of } ABC}{\text{Area of } DEF} = \left(\frac{2}{3}\right)^2 = \frac{4}{9}
@@ -1103,7 +1103,7 @@ The area of $DEF$ is 54 square units.
 
 - Using the length ratio directly ($24 \times \frac{3}{2} = 36$) instead of squaring it
 - Squaring the wrong ratio ($\frac{9}{4}$ vs. $\frac{4}{9}$)
-- Setting up the proportion inverted:
+- Setting up the [proportion](/glossary/) inverted:
   $\frac{\text{Area of } DEF}{\text{Area of } ABC} = \frac{4}{9}$
 
 ---
@@ -1138,7 +1138,7 @@ Total: $376.8 + 2(78.5) = 376.8 + 157 = 533.8$ cm².
 
 - Forgetting to include both circular bases (omitting the factor of 2 on $\pi r^2$)
 - Using the diameter (10) instead of the radius (5)
-- Computing volume ($\pi r^2 h$) instead of surface area
+- Computing [volume](/glossary/) ($\pi r^2 h$) instead of surface area
 
 ---
 
@@ -1319,7 +1319,7 @@ the square.
 
 ## Intuition
 
-**SAT math tests problem-solving, not just computation:** The math section emphasizes reasoning, pattern recognition, and applying concepts to unfamiliar situations. Understanding _why_ a method works is more valuable than memorising procedures.
+**SAT math tests problem-solving, not just computation:** The [math section](/glossary/) emphasizes reasoning, pattern recognition, and applying concepts to unfamiliar situations. Understanding _why_ a method works is more valuable than memorising procedures.
 
 **Why it matters:** SAT math scores significantly affect college admissions and scholarship eligibility.
 
@@ -1327,12 +1327,12 @@ the square.
 
 ## Summary
 
-| Domain                                | Problems | Key Topics                                                                                |
+| [Domain](/glossary/)                                | Problems | Key Topics                                                                                |
 | ------------------------------------- | -------- | ----------------------------------------------------------------------------------------- |
 | **Algebra**                           | 1-6      | Linear equations, systems, inequalities, absolute value                                   |
 | **Advanced Math**                     | 7-13     | Quadratics, polynomials, exponentials, function composition, rational equations           |
 | **Problem Solving and Data Analysis** | 14-20    | Percentages, unit conversions, regression, probability, statistics, two-way tables        |
-| **Geometry and Trigonometry**         | 21-30    | Composite areas, circle theorems, similar triangles, trigonometry, volume, polygon angles |
+| **[Geometry](/glossary/) and Trigonometry**         | 21-30    | Composite areas, circle theorems, similar triangles, trigonometry, volume, polygon angles |
 
 The most effective approach to these problems is:
 

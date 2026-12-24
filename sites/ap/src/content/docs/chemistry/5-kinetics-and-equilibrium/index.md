@@ -5,7 +5,7 @@ description: "This section covers kinetics and equilibrium concepts, definitions
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Kinetics And Equilibrium, attempt the practice problems cold, and only then check the worked solutions.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and bonding to reaction kinetics and [equilibrium](/glossary/). Revision works best in one direction here: read Kinetics And Equilibrium, attempt the practice problems cold, and only then check the worked solutions.
 
 # Kinetics And Equilibrium
 
@@ -18,7 +18,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Learning Objectives
 
 - Understand the core principles and definitions covered in this section
-- Apply key concepts to solve problems and answer exam-style questions
+- Apply key concepts to solve problems and answer exam-[style](/glossary/) questions
 - Connect this material to prerequisite topics and related sections
 
 ## Study Approach

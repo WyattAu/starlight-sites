@@ -83,7 +83,7 @@ This is proved using the squeeze theorem and the geometric inequality $\sin x \l
 $0 \lt x \lt \frac{\pi}{2}$ Which gives $\cos x \lt \frac{\sin x}{x} \lt 1$.
 
 As $x \to 0^+$, $\cos x \to 1$ So by the squeeze theorem, $\frac{\sin x}{x} \to 1$. A similar
-Argument applies from the left. $\blacksquare$
+[Argument](/glossary/) applies from the left. $\blacksquare$
 
 **Proof of the geometric inequality $\sin x \lt x \lt \tan x$ for $0 \lt x \lt \frac{\pi}{2}$.**
 Consider a unit circle sector with angle $x$. The area of triangle $OAP$ (with altitude $\sin x$) is
@@ -901,7 +901,7 @@ By the Squeeze Theorem: $\displaystyle\lim_{x \to 0} x^2 \sin\!\left(\frac{1}{x}
 hardest questions within the AP specification for this topic, each with a full worked solution.
 
 **Unit tests** probe edge cases and common misconceptions. **Integration tests** combine Limits and
-Continuity with other AP Calculus topics to test synthesis under exam conditions.
+Continuity with other AP Calculus topics to test [synthesis](/glossary/) under exam conditions.
 
 See for instructions
 on self-marking and building a personal test matrix.

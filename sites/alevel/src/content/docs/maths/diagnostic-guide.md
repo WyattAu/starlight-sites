@@ -139,7 +139,7 @@ Each row represents one topic. Each row contains:
 | Topic                       | Unit Test | Integration Test | Notes                                    | Date |
 | --------------------------- | --------- | ---------------- | ---------------------------------------- | ---- |
 | Algebraic Expressions       | PASS      | PASS             |                                          |      |
-| Quadratics                  | PASS      | PARTIAL          | Missed the case where discriminant = 0   |      |
+| Quadratics                  | PASS      | PARTIAL          | Missed the case where [discriminant](/glossary/) = 0   |      |
 | Equations and Inequalities  | PARTIAL   | FAIL             | Struggled with quadratic inequalities    |      |
 | Coordinates and Geometry    | PASS      | PASS             |                                          |      |
 | Functions                   | FAIL      | FAIL             | Domain/range confusion; need full review |      |
@@ -148,7 +148,7 @@ Each row represents one topic. Each row contains:
 | Trigonometry                | PASS      | PASS             |                                          |      |
 | Exponentials and Logarithms | PASS      | PARTIAL          | Lost a sign on the ln transformation     |      |
 | Differentiation             | PASS      | PASS             |                                          |      |
-| Integration                 | PARTIAL   | FAIL             | Integration by parts selection wrong     |      |
+| Integration                 | PARTIAL   | FAIL             | [Integration by parts](/glossary/) selection wrong     |      |
 | Vectors                     | FAIL      | FAIL             |                                          |      |
 | Proof                       | PASS      | PARTIAL          | Contradiction proof structure weak       |      |
 | Numerical Methods           | PASS      | PASS             |                                          |      |

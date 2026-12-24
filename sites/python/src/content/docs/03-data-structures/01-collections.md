@@ -22,7 +22,7 @@ categories:
 ## Lists
 
 Python lists are **ordered, mutable sequences** of arbitrary objects. They are the most frequently
-Used built-in container and serve as the default sequence type for most tasks.
+Used built-in container and serve as the default sequence [type](/glossary/) for most tasks.
 
 ### Internal Representation: Dynamic Arrays
 
@@ -51,13 +51,13 @@ graph LR
     items --> obj2
 ```
 
-Each `items[i]` slot is a pointer to a heap-allocated `PyObject`. The list itself does not store the
+Each `items[i]` slot is a pointer to a heap-allocated `PyObject`. The [list](/glossary/) itself does not store the
 Objects inline -- it stores references. This means:
 
 1. A list of three integers occupies three pointer slots (24 bytes on 64-bit) plus three separate
    heap allocations for the integer objects.
 2. Appending to a list never copies the contained objects. Only pointers are moved.
-3. A single object can appear in multiple lists simultaneously without duplication.
+3. A single [object](/glossary/) can appear in multiple lists simultaneously without duplication.
 
 ### Growth Strategy and Amortized O(1) Append
 
@@ -188,13 +188,13 @@ lst[1:1] = [10, 11]      # insert without replacing: [0, 10, 11, 1, 20, ...]
 del lst[2:4]              # delete slice
 ```
 
-Slicing has O(k) time complexity where k is the size of the slice. The step parameter is handled
+Slicing has O(k) time complexity where k is the size of the slice. The step [parameter](/glossary/) is handled
 Internally by a loop that strides through the source array, so `lst[::2]` is O(n/2) = O(n).
 
 ### List Comprehensions
 
 List comprehensions are both more concise and faster than equivalent `for` loops because they run at
-C speed inside the CPython interpreter loop.
+C speed inside the CPython [interpreter](/glossary/) loop.
 
 ```python
 # List comprehension
@@ -223,7 +223,7 @@ the source of their advantages.
 
 ### Immutability Mechanics
 
-"Immutable" in Python means that the tuple's container (the array of pointers) cannot be modified
+"Immutable" in Python means that the [tuple](/glossary/)'s container (the array of pointers) cannot be modified
 after creation. The pointers themselves cannot be added, removed, or reordered. However, if a
 Pointer refers to a mutable object (like a list), that inner object can still be mutated.
 
@@ -239,8 +239,8 @@ Container, not to the referenced objects.
 ### Why Tuples Exist
 
 1. **Hashability.** A tuple is hashable if all its elements are hashable. This makes tuples valid
-   dictionary keys and set members. Lists cannot serve this purpose.
-2. **Structural integrity.** When you pass a tuple to a function, the callee cannot modify its
+   [dictionary](/glossary/) keys and set members. Lists cannot serve this purpose.
+2. **Structural integrity.** When you pass a tuple to a [function](/glossary/), the callee cannot modify its
    length or reassign its slots. This is a lightweight form of defensive programming.
 3. **Performance.** Tuples have a smaller memory footprint than lists of the same length because
    they do not need to track over-allocation capacity. CPython also optimizes tuple creation for
@@ -285,7 +285,7 @@ class Point(NamedTuple):
 
 Tuples are the idiomatic Python representation for heterogeneous, fixed-length data -- records where
 the position carries meaning. This is structural typing: the "shape" of the tuple (what types appear
-at which positions) defines a type, without requiring a named class.
+at which positions) defines a type, without requiring a named [class](/glossary/).
 
 ```python
 # A common pattern: returning multiple values
@@ -354,7 +354,7 @@ Provides two major benefits:
 
 When you look up `d[key]`CPython performs these steps:
 
-1. Compute `hash(key)` -- calls the key's `__hash__` method.
+1. Compute `hash(key)` -- calls the key's `__hash__` [method](/glossary/).
 2. Map the hash to a table position: `i = hash & (dk_size - 1)` (bitwise AND because the table size
    is always a power of 2).
 3. Check `dk_indices[i]`. If it is `DKIX_EMPTY` (-1), the key is not in the dict. Done.
@@ -413,7 +413,7 @@ The hash table maintains two thresholds:
 
 The O(n) worst case occurs when all keys hash to the same slot, creating a single long probe chain.
 This is rare with a good hash function but can be deliberately triggered by an attacker feeding
-Crafted keys to a server (hash DoS attack). Python 3.4+ randomizes the hash seed per process to
+Crafted keys to a server (hash DoS attack). Python 3.4+ randomizes the hash seed per [process](/glossary/) to
 Mitigate this.
 
 ### Dict Views
@@ -584,7 +584,7 @@ unique_words = {word for word in text.split()}
 
 ## The `collections` Module
 
-The `collections` module provides specialized container datatypes that supplement the built-in
+The `collections` [module](/glossary/) provides specialized container datatypes that supplement the built-in
 Types.
 
 ### Counter
@@ -653,7 +653,7 @@ nested["user1"]["clicks"] = 7
 ```
 
 The default factory is called with **no arguments**, so `list`, `int`, `set` and `dict` all work
-Directly. For custom defaults, use a lambda or a named function.
+Directly. For custom defaults, use a [lambda](/glossary/) or a named function.
 :::
 
 :::caution
@@ -819,7 +819,7 @@ Grows with the number of elements.
 | `i`  | signed int     | int         |      4       |
 | `I`  | unsigned int   | int         |      4       |
 | `l`  | signed long    | int         |     4/8      |
-| `f`  | float          | float       |      4       |
+| `f`  | [float](/glossary/)          | float       |      4       |
 | `d`  | double         | float       |      8       |
 
 </div>

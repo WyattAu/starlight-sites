@@ -201,7 +201,7 @@ On 12 April 1927, Chiang launched a violent purge of CCP members in Shanghai, wi
 ### The Great Leap Forward (1958–1962)
 
 - Mao's campaign to rapidly industrialise China through collectivisation and backyard steel production.
-- The result was the Great Chinese Famine, with an estimated 15–55 million deaths, the deadliest famine in human history.
+- The result was the Great Chinese Famine, with an estimated 15–55 million deaths, the deadliest famine in human [history](/glossary/).
 - The campaign demonstrated the catastrophic consequences of ideological rigidity and the suppression of dissenting information.
 
 **Key Term:** *Commune system*, the reorganisation of agricultural production into large collective units (people's communes) where private property was abolished, meals were communal, and labour was directed by party cadres.

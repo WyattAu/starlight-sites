@@ -98,7 +98,7 @@ Two steps:
    is exothermic.
 
 The overall reaction is thermodynamically favourable because the aromatic system is regenerated. The
-rate-determining step is the initial electrophilic attack.
+[rate-determining step](/glossary/) is the initial electrophilic attack.
 
 ### Nitration
 

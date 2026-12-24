@@ -22,7 +22,7 @@ import Citations from '@components/Citations.astro'
 
 ## Basic Types
 
-Haskell has a relatively small set of built-in types, but they combine to express complex data
+[Haskell](/glossary/) has a relatively small set of built-in types, but they combine to express complex data
 structures. The `Prelude` module is automatically imported in every Haskell file and provides these
 foundational types.
 
@@ -88,7 +88,7 @@ greeting = "Hello"
 ```
 
 In practice, Haskell programs often use the `Text` type from the `text` package for efficient string
-operations, since `String` (linked list of `Char`) has $O(n)$ indexing and concatenation.
+operations, since `String` (linked [list](/glossary/) of `Char`) has $O(n)$ indexing and concatenation.
 
 ### Unit Type
 
@@ -239,7 +239,7 @@ printVolumes radiiAndHeights = do
   putStrLn ("Total volume: " ++ show total)
 ```
 
-The key difference: `let` bindings are scoped to the expression they precede, while `where` bindings
+The key difference: `let` bindings are scoped to the [expression](/glossary/) they precede, while `where` bindings
 are scoped to the entire function definition:
 
 ```haskell
@@ -534,7 +534,7 @@ add5 = add 5
 
 ### Partial Application in Practice
 
-Partial application is fundamental to Haskell programming style:
+[Partial application](/glossary/) is fundamental to Haskell programming style:
 
 ```haskell
 -- map takes a function and a list
@@ -584,7 +584,7 @@ divideBy = flip (/)
 
 ### Anonymous Functions
 
-Lambda expressions (anonymous functions) are written with a backslash:
+[Lambda](/glossary/) expressions (anonymous functions) are written with a backslash:
 
 ```haskell
 -- \arguments -> body
@@ -616,7 +616,7 @@ longComputation xs = map (\x ->
 
 ## Higher-Order Functions
 
-A **higher-order function** either takes a function as an argument, returns a function, or both.
+A **[higher-order function](/glossary/)** either takes a function as an argument, returns a function, or both.
 They are the backbone of functional programming.
 
 ### map
@@ -862,15 +862,15 @@ wordFrequenciesLet text =
 
 ## Intuition
 
-Type inference in Haskell is like a detective solving a case. The compiler looks at the clues (how you use variables and functions) and deduces what types they must be. You do not need to state the type of every variable because the compiler figures it out from context. This is like a detective who can identify suspects without being told their names.
+[Type inference](/glossary/) in Haskell is like a detective solving a case. The compiler looks at the clues (how you use variables and functions) and deduces what types they must be. You do not need to state the type of every variable because the compiler figures it out from context. This is like a detective who can identify suspects without being told their names.
 
-Currying in Haskell is like a assembly line. A function that takes two arguments is actually a function that takes one argument and returns a new function that takes the second argument. This is like a factory worker who performs one step and passes the result to the next worker. Currying makes partial application natural: you can specialize a function by giving it some arguments now and the rest later.
+[Currying](/glossary/) in Haskell is like a assembly line. A function that takes two arguments is actually a function that takes one argument and returns a new function that takes the second argument. This is like a factory worker who performs one step and passes the result to the next worker. Currying makes partial application natural: you can specialize a function by giving it some arguments now and the rest later.
 
 ## Common Mistakes
 
-**Confusing `==` with `eq` for type equality.** In Haskell, `==` is the equality operator defined in the `Eq` type class for comparing values. `Eq` is a type class, not a function. Students coming from other languages often write `eq a b` instead of `a == b`, which causes a compilation error because `eq` is not a function name.
+**Confusing `==` with `eq` for type equality.** In Haskell, `==` is the equality operator defined in the `Eq` [type class](/glossary/) for comparing values. `Eq` is a type class, not a function. Students coming from other languages often write `eq a b` instead of `a == b`, which causes a compilation error because `eq` is not a function name.
 
-**Forgetting that `head` and `tail` are partial functions.** Calling `head []` or `tail []` crashes at runtime with an "empty list" error. Always use pattern matching or `null` to check for empty lists before accessing elements. Safe alternatives like `safeHead` returning `Maybe a` prevent runtime crashes.
+**Forgetting that `head` and `tail` are partial functions.** Calling `head []` or `tail []` crashes at runtime with an "empty list" error. Always use [pattern matching](/glossary/) or `null` to check for empty lists before accessing elements. Safe alternatives like `safeHead` returning `Maybe a` prevent runtime crashes.
 
 **Misunderstanding currying and partial application.** In Haskell, `f x y` is actually `(f x) y` -- `f` takes one argument and returns a function that takes the next. Partial application means `map (+1)` works because `(+)` is partially applied. Students often misunderstand that all functions take exactly one argument.
 

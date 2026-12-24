@@ -51,7 +51,7 @@ Complete preparation for professional certification exams.
 
 - Project Management
 - Risk Management
-- Agile
+- [Agile](/glossary/)
 
 ## How to Use These Notes
 

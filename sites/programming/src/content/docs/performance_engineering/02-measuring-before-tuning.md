@@ -14,7 +14,7 @@ description: "perf counters, flamegraphs, and benchmark methodology -- the measu
 </script>
 
 **The Defect.** Performance work fails in a predictable way: a developer reads
-about a technique (a cache-friendly layout, a clever lock, a batched write),
+about a technique (a cache-friendly layout, a clever [lock](/glossary/), a batched write),
 applies it to the wrong place, measures nothing, and ships a change that is
 slower. Tuning without measurement is not optimisation -- it is superstition
 with a build system. This chapter is the measurement discipline that every
@@ -25,12 +25,12 @@ the bottleneck, change only that, and measure again -- the proof you skipped is
 the regression you shipped.
 
 **History.** The tools are older than most engineers realise: Rick Basher's
-`gprof` shipped with BSD in 1982, Brendan Gregg's flamegraph method (2011)
+`gprof` shipped with BSD in 1982, Brendan Gregg's flamegraph [method](/glossary/) (2011)
 turned profiling output into a picture that executives can read, and `perf`
 consolidated hardware-counter access into one tool with the Linux 2.6.31
-kernel (2009). What changed recently is scope: continuous profilers now run
+kernel (2009). What changed recently is [scope](/glossary/): continuous profilers now run
 in production at low overhead, so the measurement pyramid's top layer -- real
-traffic -- is finally observable everywhere.
+traffic -- is [finally](/glossary/) observable everywhere.
 
 ## 1. The measurement pyramid
 
@@ -39,7 +39,7 @@ Three layers, each answering a different question:
 1. **Production telemetry** -- is the system slow *right now*, for real users?
    Metrics, traces, and SLO burn rates answer "where does the time go" at the
    service level. They find the *endpoint* that is slow, not the line.
-2. **Profile-guided profiling** -- within that endpoint, which function eats
+2. **Profile-guided profiling** -- within that endpoint, which [function](/glossary/) eats
    the time? A profiler attached to a representative workload answers it.
 3. **Microbenchmarks** -- does the specific fix make that specific operation
    faster? The narrowest, most controlled, most misleading if used alone.
@@ -65,10 +65,10 @@ diagnosis. Five matter first:
 </div>
 
 The diagnostic logic: **high IPC** means the CPU is computing -- the cost is
-algorithmic, so optimise the algorithm. **Low IPC** means stalls -- and the
+algorithmic, so optimise the [algorithm](/glossary/). **Low IPC** means stalls -- and the
 miss counters say which kind. Branch-misses dominate in unpredictable-branch
 workloads (parsers, sort comparators); cache-misses dominate in memory-bound
-workloads (graph walks, pointer chasing). Chapter 1's hierarchy tells you what
+workloads ([graph](/glossary/) walks, pointer chasing). Chapter 1's hierarchy tells you what
 each kind of stall costs; the counters tell you which one you are paying.
 
 A concrete signature: 60% of theoretical IPC, branch-misses above ~1% of
@@ -77,7 +77,7 @@ a branchless form), not a data-layout change.
 
 ## 3. Flamegraphs: width is time
 
-A flamegraph is an aggregate stack trace: every sample lands in a frame,
+A flamegraph is an aggregate [stack](/glossary/) trace: every sample lands in a frame,
 frames stack, and **width is the proportion of samples**. Reading it has two
 rules. First, read bottom-up for call depth but judge by width -- a wide
 shallow frame is the hot function. Second, look for the towers: deep identical
@@ -92,11 +92,11 @@ why it belongs in the commit message of any perf-sensitive change.
 The microbenchmark is the most misused tool in the discipline. Its failure
 modes:
 
-- **Dead-code elimination**: the compiler deletes the work you are timing
+- **Dead-code elimination**: the [compiler](/glossary/) deletes the work you are timing
   because the result is unused. Consume every result (sum into a sink, print
   conditionally on a flag).
 - **Frequency scaling**: the CPU boosts on the first iterations and settles
-  later -- run enough iterations to reach steady state, and pin frequency when
+  later -- run enough iterations to reach steady [state](/glossary/), and pin frequency when
   comparing.
 - **Warmup**: caches, branch predictors, and allocators all train; discard the
   first runs.
@@ -113,7 +113,7 @@ variance-checked result.
 ## 5. The estate's measurement patterns
 
 - **clawdius** (`~/dev/src/github.com/WyattAu/clawdius/src/`) -- the evolution
-  loop runs candidate solutions through evaluator sandboxes and promotes only
+  [loop](/glossary/) runs candidate solutions through evaluator sandboxes and promotes only
   measured improvements: the microbenchmark discipline applied to code
   synthesis, with the evaluator as the single source of truth.
 - **metrics-kit** (`~/dev/src/github.com/WyattAu/metrics-kit/src/`) and
@@ -123,14 +123,14 @@ variance-checked result.
 - The **CI gates themselves** -- this site's build matrix and the coverage
   ratchet -- are the meta-example: the ratchet never lowers a threshold, which
   is the benchmarking rule "never regress the measured number" applied to
-  engineering process.
+  engineering [process](/glossary/).
 
 **Quick check.**
 :::note[Quick check]
 
 1. (E) Name the three layers of the measurement pyramid and the question each answers.
 2. (E) What does IPC measure, and what are the two diagnoses its value suggests?
-3. (M) A workload shows high IPC, elevated branch-misses, and low cache-misses. Which class of fix applies, and give two concrete examples.
+3. (M) A workload shows high IPC, elevated branch-misses, and low cache-misses. Which [class](/glossary/) of fix applies, and give two concrete examples.
 4. (M) Why does a flamegraph's width represent time rather than call depth, and what does a repeated deep tower indicate?
 5. (M) Give three microbenchmark pitfalls and the specific defence against each.
 6. (H) A service's p95 regressed 15% after a dependency upgrade, but the microbenchmark of the suspected function is unchanged. Design the investigation.

@@ -27,7 +27,7 @@ categories:
 
 ### 1.1 Writing and Simplifying Ratios
 
-A **ratio** compares quantities of the same kind. Ratios are written in their simplest form by
+A **[ratio](/glossary/)** compares quantities of the same kind. Ratios are written in their simplest form by
 dividing all parts by their highest common factor.
 
 **Worked Example.** Simplify the ratio $24 : 36 : 48$.
@@ -44,7 +44,7 @@ $$
 
 Multiply both by 10: $4 : 12 = 1 : 3$.
 
-**Worked Example (Higher Tier).** Express the ratio $2\frac{1}{2} : 3\frac{3}{4}$ as a ratio of
+**Worked Example ([Higher Tier](/glossary/)).** Express the ratio $2\frac{1}{2} : 3\frac{3}{4}$ as a ratio of
 Whole numbers.
 
 Convert to improper fractions: $\frac{5}{2} : \frac{15}{4}$.
@@ -138,7 +138,7 @@ $y$ is directly proportional to $x$ when $y = kx$ for a constant $k$.
 
 - As $x$ increases, $y$ increases
 - The ratio $\frac{y}{x}$ is constant
-- The graph is a straight line through the origin with gradient $k$
+- The graph is a straight line through the origin with [gradient](/glossary/) $k$
 
 **Worked Example.** The cost $C$ of petrol is directly proportional to the number of litres $L$. 12
 Litres costs 16.80 pounds. Find the cost of 20 litres.
@@ -171,7 +171,7 @@ $x = 5$.
 
 $$24 = 8k \implies k = 3$$ $$y = 3 \times 125 = 375$$
 
-**Worked Example (Higher Tier).** The kinetic energy $E$ of an object is directly proportional to
+**Worked Example (Higher Tier).** The [kinetic energy](/glossary/) $E$ of an object is directly proportional to
 The square of its velocity $v$. When $v = 10$ m/s, $E = 500$ J. Find $E$ when $v = 15$ m/s.
 
 $$
@@ -217,7 +217,7 @@ distance function if given.
 | Feature              | Meaning                          |
 | -------------------- | -------------------------------- |
 | Gradient             | Acceleration                     |
-| Area under the graph | Distance travelled               |
+| [Area](/glossary/) under the graph | Distance travelled               |
 | Below the time axis  | Moving in the opposite direction |
 
 </div>
@@ -256,7 +256,7 @@ $$
 
 This is the gradient of the graph of that quantity against time.
 
-**Worked Example.** The population of a town was 45000 in 2020 and 54000 in 2025. Find the average
+**Worked Example.** The population of a town was 45000 in 2020 and 54000 in 2025. Find the [average](/glossary/)
 Rate of change.
 
 $$
@@ -268,7 +268,7 @@ $$
 The **instantaneous rate of change** at a point is the gradient of the **tangent** to the curve at
 that point.
 
-**Worked Example.** The volume of water in a tank is given by $V = 2t^2 + 3t$ litres, where $t$ is
+**Worked Example.** The [volume](/glossary/) of water in a tank is given by $V = 2t^2 + 3t$ litres, where $t$ is
 In minutes. Find the rate at which the volume is increasing when $t = 4$.
 
 Draw the tangent at $t = 4$ (or differentiate):
@@ -308,7 +308,7 @@ $$
 t_{1/2} = \frac{\ln 2}{-\ln(1 - r)}
 $$
 
-**Worked Example.** A substance has a half-life of 6 hours. If the initial mass is 80 g, find the
+**Worked Example.** A substance has a half-life of 6 hours. If the initial [mass](/glossary/) is 80 g, find the
 Mass after 24 hours.
 
 $$
@@ -335,7 +335,7 @@ $$
 | Measure  | Formula                                                 | Units            |
 | -------- | ------------------------------------------------------- | ---------------- |
 | Speed    | $\mathrm{speed = \frac{\mathrm{distance}{\mathrm{time}$ | m/s, km/h        |
-| Density  | $\rho = \frac{\mathrm{mass}{\mathrm{volume}$            | kg/m$^3$G/cm$^3$ |
+| [Density](/glossary/)  | $\rho = \frac{\mathrm{mass}{\mathrm{volume}$            | kg/m$^3$G/cm$^3$ |
 | Pressure | $P = \frac{\mathrm{force}{\mathrm{area}$                | Pa (N/m$^2$)     |
 
 </div>
@@ -347,7 +347,7 @@ $$
 \rho = \frac{1800 \mathrm{ g}{200 \mathrm{ cm^3}}} = 9 \mathrm{ g/cm^3}
 $$
 
-**Worked Example.** A force of 600 N acts on an area of 0.75 m$^2$. Find the pressure.
+**Worked Example.** A [force](/glossary/) of 600 N acts on an area of 0.75 m$^2$. Find the pressure.
 
 $$
 P = \frac{600}{0.75} = 800 \mathrm{ Pa}
@@ -425,7 +425,7 @@ When interpreting real-life graphs:
 ### 6.2 Financial Graphs
 
 - **Straight line with positive gradient:** Simple interest or constant rate of saving
-- **Curve getting steeper:** Compound interest or accelerating growth
+- **Curve getting steeper:** [Compound interest](/glossary/) or accelerating growth
 - **Curve flattening out:** Diminishing returns
 
 ### 6.3 Conversion Graphs
@@ -464,13 +464,13 @@ Let red $= 3x$ and blue $= 5x$.
 
 $$\frac{3x + 8}{5x} = \frac{5}{6}$$ $$6(3x + 8) = 25x$$ $$18x + 48 = 25x$$ $$7x = 48$$
 
-Since $x$ must be an integer, there is no solution with whole counters. Let us re-check: $7x = 48$
+Since $x$ must be an integer, there is no [solution](/glossary/) with whole counters. Let us re-check: $7x = 48$
 Gives $x = 48/7$ Which is not an integer. This suggests the problem has no integer solution, which
 would need to be re-examined in context.
 
 ### 7.3 More Complex Ratio Problems (Higher Tier)
 
-**Worked Example.** The ratio of the angles in a triangle is $2 : 3 : 4$. Find the largest angle.
+**Worked Example.** The ratio of the angles in a triangle is $2 : 3 : 4$. Find the largest [angle](/glossary/).
 
 Total parts: $2 + 3 + 4 = 9$.
 

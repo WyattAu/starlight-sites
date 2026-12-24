@@ -238,7 +238,7 @@ Centre: $(3, -2)$ Radius: $5$.
 ### 4.1 The Tangent Condition
 
 **Theorem.** The line $y = mx + c$ is tangent to the circle $(x - a)^2 + (y - b)^2 = r^2$ if and
-Only if the discriminant of the resulting quadratic is zero.
+Only if the [discriminant](/glossary/) of the resulting quadratic is zero.
 
 _Proof._ Substituting $y = mx + c$ into the circle equation:
 
@@ -961,7 +961,7 @@ $|AC| = 4 = 2r$.
 
 <hr />
 
-**Problem 14.** A circle $C$ has parametric equations $x = 1 + 5\cos\theta$, $y = -2 + 5\sin\theta$.
+**Problem 14.** A circle $C$ has [parametric equations](/glossary/) $x = 1 + 5\cos\theta$, $y = -2 + 5\sin\theta$.
 
 (a) State the centre and radius of $C$.
 

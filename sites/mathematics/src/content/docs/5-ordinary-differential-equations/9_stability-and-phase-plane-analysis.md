@@ -19,7 +19,7 @@ description: "Stability and Phase Plane Analysis: comprehensive educational cont
 
 ### 9.1 Autonomous Systems
 
-For $\mathbf{x}" = \mathbf{f}(\mathbf{x})$ A **critical point** $\mathbf{x}^*$ satisfies
+For $\mathbf{x}" = \mathbf{f}(\mathbf{x})$ A **[critical point](/glossary/)** $\mathbf{x}^*$ satisfies
 $\mathbf{f}(\mathbf{x}^*) = \mathbf{0}$.
 
 ### 9.2 Linearization and Stability
@@ -49,7 +49,7 @@ $\|\mathbf{x}(t) - \mathbf{x}^*\| \lt \varepsilon$ for all $t > 0$.
 It is **asymptotically stable** if it is stable and $\mathbf{x}(t) \to \mathbf{x}^*$ as
 $t \to \infty$.
 
-**Theorem 9.1 (Lyapunov).** If there exists a continuously differentiable function $V$ (a **Lyapunov
+**Theorem 9.1 (Lyapunov).** If there exists a continuously differentiable [function](/glossary/) $V$ (a **Lyapunov
 Function**) such that $V(\mathbf{x}^*) = 0$, $V(\mathbf{x}) > 0$ for $\mathbf{x} \neq \mathbf{x}^*$
 and $\dot{V} \leq 0$ in a neighbourhood of $\mathbf{x}^*$ Then $\mathbf{x}^*$ is stable. If
 $\dot{V} \lt 0$ for $\mathbf{x} \neq \mathbf{x}^*$ Then $\mathbf{x}^*$ is asymptotically stable.
@@ -86,7 +86,7 @@ $\mathrm{tr}(J) = 1 - \sqrt{2} \lt 0$, $\det(J) = -\sqrt{2} + \sqrt{2} = 0$.
 
 Wait, $\det(J) = (1)(-\sqrt{2}) - (-1)(-\sqrt{2}) = -\sqrt{2} - \sqrt{2} = -2\sqrt{2} \lt 0$.
 
-Negative determinant: **saddle point** (unstable). $\blacksquare$
+Negative [determinant](/glossary/): **saddle point** (unstable). $\blacksquare$
 
 </details>
 
@@ -100,13 +100,13 @@ Imaginary axis), the nonlinear phase portrait is topologically equivalent to the
 
 1. Find all critical points by solving $\mathbf{f}(\mathbf{x}) = \mathbf{0}$.
 2. Compute the Jacobian $J$ at each critical point.
-3. Classify each critical point using the eigenvalue analysis from Section 4.9.
+3. Classify each critical point using the [eigenvalue](/glossary/) analysis from Section 4.9.
 4. Sketch the local behaviour near each critical point.
 5. Connect the local pictures using nullclines ($x' = 0$ and $y' = 0$ curves).
 
 ### 9.6 Limit Cycles and Poincaré-Bendixson
 
-A **limit cycle** is an isolated closed periodic orbit. Limit cycles are inherently nonlinear
+A **[limit](/glossary/) cycle** is an isolated closed periodic orbit. Limit cycles are inherently nonlinear
 Phenomena --- linear systems cannot have isolated closed orbits.
 
 **Theorem 9.2 (Poincaré-Bendixson).** If a trajectory of a $C^1$ planar system is confined to a
@@ -144,14 +144,14 @@ $\mathrm{tr}(J) = 0$. Eigenvalues $\pm i\sqrt{2}$: **center**.
 
 _Remark._ For the linearized system, the center is (marginally) stable. However, for the Nonlinear
 Lotka-Volterra system, the trajectories are actually closed orbits surrounding $(1, 2)$. This can be
-verified using the first integral $H = x - \ln x + 2\ln y - y$ Which is constant Along trajectories.
+verified using the first [integral](/glossary/) $H = x - \ln x + 2\ln y - y$ Which is constant Along trajectories.
 $\blacksquare$
 
 </details>
 
 ### 9.8 Intuition: What Do Phase Portraits Reveal?
 
-Phase portraits are flow maps for dynamical systems. Each point in the plane represents a state of the system, and the trajectory through that point shows how the state evolves over time. Critical points are states where nothing changes (the system is in equilibrium). The eigenvalues of the Jacobian at a critical point tell you what happens to nearby trajectories: negative real parts mean trajectories spiral or flow inward (stability), positive real parts mean they spiral or flow outward (instability), and purely imaginary eigenvalues mean they orbit the critical point (center).
+Phase portraits are flow maps for dynamical systems. Each point in the plane represents a state of the system, and the trajectory through that point shows how the state evolves over time. Critical points are states where nothing changes (the system is in equilibrium). The eigenvalues of the Jacobian at a critical point tell you what happens to nearby trajectories: negative real parts [mean](/glossary/) trajectories spiral or flow inward (stability), positive real parts mean they spiral or flow outward (instability), and purely imaginary eigenvalues mean they orbit the critical point (center).
 
 The Hartman-Grobman theorem guarantees that near a hyperbolic critical point (no eigenvalues on the imaginary axis), the nonlinear system looks qualitatively the same as its linearisation. This is why eigenvalue analysis is so powerful: it tells you the local geometry of the flow without solving the equations. Limit cycles, which are isolated periodic orbits, are inherently nonlinear phenomena. The Poincare-Bendixson theorem says that in two dimensions, a trajectory trapped in a bounded region with no critical points must approach a periodic orbit, which means two-dimensional systems cannot exhibit chaos. In three or more dimensions, chaos becomes possible because trajectories have more room to avoid intersecting themselves.
 
@@ -180,10 +180,10 @@ Linearization determines the local stability of hyperbolic critical points (wher
 A critical point is stable if nearby trajectories stay nearby, and asymptotically stable if they converge to the critical point. A center is stable but not asymptotically stable. Do not confuse the two concepts.
 
 **Mistake 3: Forgetting that the Jacobian must be evaluated at the critical point.**
-The Jacobian matrix $J\mathbf{f}(\mathbf{x}^*)$ must be evaluated at the critical point $\mathbf{x}^*$, not at an arbitrary point. Evaluating at the wrong point leads to incorrect eigenvalues and wrong stability conclusions.
+The Jacobian [matrix](/glossary/) $J\mathbf{f}(\mathbf{x}^*)$ must be evaluated at the critical point $\mathbf{x}^*$, not at an arbitrary point. Evaluating at the wrong point leads to incorrect eigenvalues and wrong stability conclusions.
 
 **Mistake 4: Assuming that all critical points are isolated.**
-Critical points can be isolated or form a continuum (e.g., a line of critical points). Do not assume that all critical points are isolated; check the structure of the vector field.
+Critical points can be isolated or form a continuum (e.g., a line of critical points). Do not assume that all critical points are isolated; check the structure of the [vector](/glossary/) field.
 
 **Mistake 5: Confusing the phase plane with the phase portrait.**
 The phase plane is the coordinate space $(x, y)$, while the phase portrait is the collection of trajectories in the phase plane. Do not confuse the two; the phase portrait includes the trajectories, not just the coordinate axes.

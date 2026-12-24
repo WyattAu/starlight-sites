@@ -28,7 +28,7 @@ V_T = V_{FB} + 2\phi_F + \frac{\sqrt{2\varepsilon_s q N_A(2\phi_F)}}{C_{ox}}
 $$
 
 Where $V_{FB}$ is the flat-band voltage, $\phi_F = (k_BT/q)\ln(N_A/n_i)$ is the bulk Fermi
-potential, and $C_{ox} = \varepsilon_{ox}/t_{ox}$ is the oxide capacitance.
+potential, and $C_{ox} = \varepsilon_{ox}/t_{ox}$ is the oxide [capacitance](/glossary/).
 
 **Drain current (long-channel, above threshold):**
 
@@ -253,7 +253,7 @@ $$
 
 (c) The Berry phase $\gamma = 2\pi\phi$ is directly proportional to the flux $\phi$ per unit cell.
 This is the **Aharonov--Bohm effect** in a lattice: the flux threading each plaquette shifts the
-band minimum and modifies the group velocity. For $\phi = \pi$ The band is inverted
+band minimum and modifies the group [velocity](/glossary/). For $\phi = \pi$ The band is inverted
 ($\varepsilon = 2t\cos k$), which is the basis for the Rice--Mele model of topological insulators.
 
 </details>
@@ -316,7 +316,7 @@ $$
 
 ## Intuition
 
-Advanced semiconductor physics goes beyond the simple pn junction to describe how devices actually work. The depletion region at a junction is like a stretched rubber band: the electric field stores energy and pushes carriers apart until the diffusion and drift forces balance. Breakdown occurs when the field becomes strong enough to ionize atoms, creating an avalanche of carriers. The Hall effect reveals the type and density of charge carriers by measuring a transverse voltage in a magnetic field. Heterostructures stack different semiconductors to create quantum wells that confine electrons in two dimensions, enabling high-mobility transistors and quantum devices. The quantum Hall effect shows that resistance can be quantized exactly, independent of material details.
+Advanced semiconductor physics goes beyond the simple pn junction to describe how devices actually [work](/glossary/). The depletion region at a junction is like a stretched rubber band: the [electric field](/glossary/) stores energy and pushes carriers apart until the diffusion and drift forces balance. Breakdown occurs when the field becomes strong enough to ionize atoms, creating an avalanche of carriers. The Hall effect reveals the type and density of charge carriers by measuring a transverse voltage in a magnetic field. Heterostructures stack different semiconductors to create quantum wells that confine electrons in two dimensions, enabling high-mobility transistors and quantum devices. The quantum Hall effect shows that resistance can be quantized exactly, independent of material details.
 
 </details>
 

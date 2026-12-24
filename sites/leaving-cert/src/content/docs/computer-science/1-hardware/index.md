@@ -5,7 +5,7 @@ description: "This section covers hardware concepts, definitions, and applicatio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. If Hardware feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. If [Hardware](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Hardware
 
@@ -24,7 +24,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 Use the diagnostic tests to find out whether Hardware needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

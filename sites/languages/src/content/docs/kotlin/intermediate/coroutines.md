@@ -20,7 +20,7 @@ categories:
 
 ## Core Concepts
 
-Coroutines are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
+[Coroutines](/glossary/) are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
 Suspends instead of blocking a thread, allowing a small number of OS threads to handle many
 Concurrent operations.
 

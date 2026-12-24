@@ -686,8 +686,8 @@ let handler: CompletionHandler = { result in
 
 ## Summary
 
-Swift's type system provides strong safety guarantees through explicit optionals, type inference,
-and comprehensive pattern matching. Collections (arrays, dictionaries, sets) are value types with
+Swift's type system provides strong safety guarantees through explicit optionals, [type inference](/glossary/),
+and comprehensive [pattern matching](/glossary/). Collections (arrays, dictionaries, sets) are value types with
 rich functional operations. Control flow with `guard`, `switch`, and pattern matching enables clean,
 safe code that is difficult to write incorrectly.
 

@@ -27,7 +27,7 @@ Identification, and practical patterns for type-based dispatch.
 
 ## 4.1 Run-Time Type Information (RTTI)
 
-RTTI is the mechanism by which the type of a polymorphic object can be queried at runtime [N4950
+RTTI is the mechanism by which the type of a polymorphic [object](/glossary/) can be queried at runtime [N4950
 S7.6]. It is enabled by default on most compilers and can be disabled with `-fno-rtti` (GCC/Clang)
 Or `/GR-` (MSVC).
 
@@ -42,8 +42,8 @@ RTTI provides two primary operators:
 
 </div>
 
-RTTI relies on the same vtable infrastructure used for virtual dispatch. Each polymorphic class"s
-Vtable contains a pointer to its `std::type_info` object.
+RTTI relies on the same vtable infrastructure used for virtual dispatch. Each polymorphic [class](/glossary/)"s
+Vtable contains a [pointer](/glossary/) to its `std::type_info` object.
 
 ### RTTI Implementation in the Itanium ABI
 
@@ -63,7 +63,7 @@ vtable for class C:
 The `type_info` object stores:
 
 - A pointer to a type_info name (mangled, implementation-defined).
-- A pointer to the base class type_info list (for `dynamic_cast` hierarchy traversal).
+- A pointer to the base class type_info [list](/glossary/) (for `dynamic_cast` hierarchy traversal).
 
 This structure enables `dynamic_cast` to walk the base class chain and compute pointer adjustments
 at runtime.
@@ -141,7 +141,7 @@ Document
 
 ### Proof: Cost of `dynamic_cast` [N4950 S7.6.1.7]
 
-The cost of `dynamic_cast<T*>(p)` depends on the inheritance relationship between the static type of
+The cost of `dynamic_cast<T*>(p)` depends on the [inheritance](/glossary/) relationship between the static type of
 `*p` and `T`:
 
 **Down-cast (single inheritance):** `T` is derived from the static type of `*p`. The implementation
@@ -161,7 +161,7 @@ Lookup.
 
 ## 4.3 `dynamic_cast<T&>(ref)` -- Reference Downcast
 
-When `dynamic_cast` is applied to a reference, a failed cast throws `std::bad_cast` (defined in
+When `dynamic_cast` is applied to a [reference](/glossary/), a failed cast throws `std::bad_cast` (defined in
 `<typeinfo>`) instead of returning `nullptr` [N4950 S7.6.1.7]:
 
 ```cpp
@@ -198,7 +198,7 @@ Cast failed: std::bad_cast
 ```
 
 :::note
-Exception is the only way to signal failure. This is why `dynamic_cast` on pointers is generally
+[Exception](/glossary/) is the only way to signal failure. This is why `dynamic_cast` on pointers is generally
 Preferred -- it allows the caller to check for failure without exception overhead.
 :::
 
@@ -264,7 +264,7 @@ Comparisons.
 
 ## 4.5 RTTI and `dynamic_cast` for the Visitor Pattern
 
-When a traditional double-dispatch visitor is overkill, `dynamic_cast` chains can serve as a simpler
+When a traditional [double](/glossary/)-dispatch visitor is overkill, `dynamic_cast` chains can serve as a simpler
 (if less extensible) alternative:
 
 ```cpp
@@ -759,13 +759,13 @@ only in tight inner loops processing millions of objects.
 
 ## Intuition
 
-RTTI is the runtime identification system -- like a metal detector that finds the type of an object buried in a base class pointer. dynamic_cast is the safe downcast: it checks at runtime whether the object actually is of the target type, returning nullptr if it is not, like a security guard who verifies your ID before letting you through. typeid gives you the type's name or identity card. The vtable stores the type info alongside the virtual function pointers, so the runtime can walk the inheritance chain to verify the cast. Disabling RTTI with -fno-rtti removes this capability but does not eliminate the vtable itself.
+RTTI is the runtime identification system -- like a metal detector that finds the type of an object buried in a base class pointer. dynamic_cast is the safe downcast: it checks at runtime whether the object actually is of the target type, returning nullptr if it is not, like a security guard who verifies your ID before letting you through. typeid gives you the type's name or identity card. The vtable stores the type info alongside the [virtual function](/glossary/) pointers, so the runtime can walk the inheritance chain to verify the cast. Disabling RTTI with -fno-rtti removes this capability but does not eliminate the vtable itself.
 
 ## Common Pitfalls
 
 **1. `dynamic_cast` on non-polymorphic types:** `dynamic_cast` requires the source type to be
-Polymorphic (have at least one virtual function). Attempting `dynamic_cast&lt;Derived*>(base_ptr)`
-Where `Base` has no virtual functions is a **compile-time error** [N4950 S7.6.1.7]. Use
+Polymorphic (have at least one virtual [function](/glossary/)). Attempting `dynamic_cast&lt;Derived*>(base_ptr)`
+Where `Base` has no virtual functions is a **[compile-time error](/glossary/)** [N4950 S7.6.1.7]. Use
 `static_cast` instead for downcasting non-polymorphic types (at your own risk -- no runtime check).
 
 **2. `dynamic_cast` and undefined behavior:** The Standard specifies that if the object pointed to
@@ -783,7 +783,7 @@ Visitor pattern instead.
 Defined in different shared libraries, `type_info` comparison may fail because the `type_info`
 Objects are not unified across library boundaries. This is implementation-specific and can cause
 `dynamic_cast` to return `nullptr` even when the cast is valid. Use the Visitor pattern or manual
-Type tags for cross-library polymorphism.
+Type tags for cross-library [polymorphism](/glossary/).
 
 **5. Using `typeid` for type comparison:** `typeid(a) == typeid(b)` compares `type_info` objects,
 Which is well-defined. However, `typeid(a).name() == typeid(b).name()` compares

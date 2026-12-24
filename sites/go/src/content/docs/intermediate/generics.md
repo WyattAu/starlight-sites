@@ -26,7 +26,7 @@ at compile time.
 
 ## Type Parameters
 
-A generic function declares type parameters in square brackets after the function name:
+A generic [function](/glossary/) declares type parameters in square brackets after the function name:
 
 ```go
 func Map[T, U any](s []T, f func(T) U) []U {
@@ -58,7 +58,7 @@ strs := Map(nums, func(n int) string {
 
 ## Constraints
 
-A constraint is an interface that restricts which types can be used as a type argument. The `any`
+A constraint is an [interface](/glossary/) that restricts which types can be used as a type argument. The `any`
 Constraint (alias for `interface{}`) allows any type:
 
 ```go
@@ -69,7 +69,7 @@ func Print[T any](v T) {
 
 ### Built-in Constraints
 
-The `cmp` package provides ordered type constraints:
+The `cmp` [package](/glossary/) provides ordered type constraints:
 
 ```go
 import "cmp"
@@ -134,7 +134,7 @@ func Describe[T Stringer](v T) {
 ```
 
 This constraint requires the type to have an underlying type of `string` or `[]byte` AND to have a
-`String() string` method.
+`String() string` [method](/glossary/).
 
 ### The `constraints` Package
 
@@ -247,7 +247,7 @@ func MapKeys[K comparable, V any](m map[K]V) []K {
 
 ## Type Inference
 
-Go uses type inference for generic functions. The compiler infers type arguments from function
+Go uses [type inference](/glossary/) for generic functions. The compiler infers type arguments from function
 Arguments. When inference is ambiguous, you must specify explicitly:
 
 ```go
@@ -325,7 +325,7 @@ Specialization of the generic function or type. There is no boxing or type erasu
 4. **Overusing generics.** Not every function needs to be generic. If a function only works with one
    or two concrete types, concrete implementations are clearer and often more efficient.
 
-5. **Generic type assertion ambiguity.** When type parameters appear in the same signature position
+5. **Generic [type assertion](/glossary/) ambiguity.** When type parameters appear in the same signature position
    as concrete types, inference may fail. Specify type arguments explicitly in such cases.
 
 ## Summary

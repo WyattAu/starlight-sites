@@ -441,7 +441,7 @@ poetry build
 | Lock file       | Manual (pip-tools)    | `poetry.lock`     | `Pipfile.lock` | `environment.yml` |
 | Resolution      | Basic                 | Full (resolvelib) | Full (pip)     | Full              |
 | Non-Python deps | No                    | No                | No             | Yes               |
-| Build system    | setuptools/hatch/flit | Built-in          | pip            | Built-in          |
+| [Build system](/glossary/)    | setuptools/hatch/flit | Built-in          | pip            | Built-in          |
 | Speed           | Fast                  | Medium            | Slow           | Slow              |
 | Ecosystem       | Largest               | Growing           | Declining      | Scientific        |
 

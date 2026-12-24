@@ -19,11 +19,11 @@ description: "Contiguous memory, access by index, insertion/deletion (shift requ
 
 ### 2.1 Arrays and Linked Lists
 
-**Array.** Contiguous memory, $O(1)$ access by index, $O(n)$ insertion/deletion (shift required).
+**[Array](/glossary/).** Contiguous memory, $O(1)$ access by [index](/glossary/), $O(n)$ insertion/deletion (shift required).
 
 <div class="table-wrap">
 
-| Operation          | Array  | Singly Linked List | Doubly Linked List |
+| Operation          | Array  | Singly [Linked List](/glossary/) | Doubly Linked List |
 | ------------------ | ------ | ------------------ | ------------------ |
 | Access by index    | $O(1)$ | $O(n)$             | $O(n)$             |
 | Search (by value)  | $O(n)$ | $O(n)$             | $O(n)$             |
@@ -36,7 +36,7 @@ description: "Contiguous memory, access by index, insertion/deletion (shift requ
 
 </div>
 
-\*Given a pointer to the node or its predecessor.
+\*Given a pointer to the [node](/glossary/) or its predecessor.
 
 **Linked List.** Each node stores data and a pointer to the next node. $O(1)$ insertion/deletion at
 Head (given pointer), $O(n)$ access by position.
@@ -67,9 +67,9 @@ nodes are reversed.
 
 ### 2.2 Stacks and Queues
 
-**Stack.** Last-in, first-out (LIFO). Operations: push, pop, peek, all $O(1)$.
+**[Stack](/glossary/).** Last-in, first-out (LIFO). Operations: push, pop, peek, all $O(1)$.
 
-**Queue.** First-in, first-out (FIFO). Operations: enqueue, dequeue, peek, all $O(1)$.
+**[Queue](/glossary/).** First-in, first-out (FIFO). Operations: enqueue, dequeue, peek, all $O(1)$.
 
 **Implementation.** Both can be implemented with arrays (with circular buffer) or linked lists.
 
@@ -90,9 +90,9 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
+A **[hash table](/glossary/)** maps keys to values using a [hash function](/glossary/) $h : K \to {0, 1, \ldots, m - 1}$.
 
-**Collision resolution:**
+**[Collision](/glossary/) resolution:**
 
 - **Chaining:** Each bucket is a linked list. Average case: $O(1 + \alpha)$ where $\alpha = n/m$ is
   the load factor.
@@ -135,7 +135,7 @@ Both avoid clustering better than simple modulo hashing when the input distribut
 
 ### 2.4 Trees
 
-**Binary Search Tree (BST).** For each node: left subtree values $\lt$ node value, right subtree
+**[Binary Search](/glossary/) [Tree](/glossary/) (BST).** For each node: left subtree values $\lt$ node value, right subtree
 values $\gt$ node value.
 
 - Search, insert, delete: $O(h)$ where $h$ is the height.
@@ -153,7 +153,7 @@ inequality. $\blacksquare$
 
 #### 2.4.1 AVL Trees
 
-**Definition.** An AVL tree is a BST where for every node, the heights of its left and right
+**Definition.** An [AVL tree](/glossary/) is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
 minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
@@ -194,7 +194,7 @@ $O(\log n)$. $\blacksquare$
 
 #### 2.4.2 Red-Black Trees
 
-**Definition.** A red-black tree is a BST satisfying:
+**Definition.** A [red-black tree](/glossary/) is a BST satisfying:
 
 1. Every node is either red or black.
 2. The root is black.
@@ -273,7 +273,7 @@ black, 22 red. Now 22(R) is right child of 18(B). Check left child of 18: 10(B).
 
 ### 2.5 Skip Lists
 
-A **skip list** is a probabilistic data structure that provides $O(\log n)$ expected-time search,
+A **skip list** is a probabilistic [data structure](/glossary/) that provides $O(\log n)$ expected-time search,
 insertion, and deletion. It consists of multiple levels of linked lists.
 
 **Structure:**
@@ -350,7 +350,7 @@ $h_1, \ldots, h_k$.
 **Operations:**
 
 - **Insert** $x$: set bits $h_1(x), h_2(x), \ldots, h_k(x)$ to 1.
-- **Query** $x$: return true if all $h_1(x), \ldots, h_k(x)$ are set to 1.
+- **[Query](/glossary/)** $x$: return true if all $h_1(x), \ldots, h_k(x)$ are set to 1.
 
 **Theorem 2.10.** After inserting $n$ elements into a Bloom filter of size $m$ with $k$ hash
 functions, the probability of a false positive is approximately $\left(1 - e^{-kn/m}\right)^k$.
@@ -407,7 +407,7 @@ Query 50: $h_1(50) = 0$ (not set). Result: **definitely not in set** (true negat
 
 ### 2.7 Heaps
 
-A **binary heap** is a complete binary tree satisfying the heap property:
+A **binary [heap](/glossary/)** is a [complete binary tree](/glossary/) satisfying the heap property:
 
 - **Max-heap:** parent $\geq$ children.
 - **Min-heap:** parent $\leq$ children.
@@ -526,7 +526,7 @@ Total time: $O(n + m \alpha(n)) \approx O(n + m)$.
 
 A graph $G = (V, E)$ can be represented by:
 
-- **Adjacency matrix:** $A_{ij} = 1$ if $(i,j) \in E$. Space: $O(V^2)$. Edge lookup: $O(1)$.
+- **Adjacency matrix:** $A_{ij} = 1$ if $(i,j) \in E$. Space: $O(V^2)$. [Edge](/glossary/) lookup: $O(1)$.
 - **Adjacency list:** For each vertex, store a list of neighbours. Space: $O(V + E)$. Iterating over
   neighbours: $O(\mathrm{deg}(v))$.
 
@@ -563,8 +563,8 @@ Fundamental data structures include arrays, linked lists, stacks, queues, hash t
 ## Cross-References
 
 - [[1-algorithms/data-structures]] - Advanced data structures
-- [[2-algorithms-and-data-structures/1_algorithm_analysis]] - Complexity analysis
-- [[1-algorithms/algorithm_design]] - Algorithm-structure pairing
+- [[2-algorithms-and-data-structures/1_algorithm_analysis]] - [Complexity](/glossary/) analysis
+- [[1-algorithms/algorithm_design]] - [Algorithm](/glossary/)-structure pairing
 - [[3-theory/automata-and-formal-languages]] - Formal structure models
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

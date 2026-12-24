@@ -21,7 +21,7 @@ categories:
 
 ## Constraint Subsumption and Overload Resolution
 
-When multiple constrained function templates are viable for a call, the compiler uses
+When multiple constrained [function](/glossary/) templates are viable for a call, the [compiler](/glossary/) uses
 **subsumption** --- a partial ordering on constraints --- to select the most constrained candidate.
 This mechanism eliminates the ambiguity problems that plagued SFINAE-based overload sets and enables
 Clean, readable overloading based on concept constraints.
@@ -115,7 +115,7 @@ $$
 Each disjunct $(a_1 \land a_2 \land \ldots)$ is a conjunction of atomic constraints. The DNF
 Representation is unique (up to reordering) for a given constraint expression.
 
-**Normalization algorithm:**
+**Normalization [algorithm](/glossary/):**
 
 1. Replace each concept-id `Concept<T, Args...>` with its definition's normalized constraint
    (recursively).
@@ -211,7 +211,7 @@ Incomparable for subsumption.
 
 ## How the Compiler Selects the Most Constrained Viable Function
 
-When resolving a call to a constrained function template, the compiler follows this process [N4950
+When resolving a call to a constrained [function template](/glossary/), the compiler follows this process [N4950
 §13.10.3]:
 
 1. **Name lookup** finds all candidate functions.
@@ -346,7 +346,7 @@ Correctly. For example [N4950 §18.4]:
 - `std::integral<T>` subsumes `std::integral<T>` (identity).
 - `std::signed_integral<T>` subsumes `std::integral<T>` (every signed integral is integral).
 - `std::integral<T>` does **not** subsume `std::signed_integral<T>` (not every integral is signed).
-- `std::forward_iterator<T>` subsumes `std::input_iterator<T>` (every forward iterator is an input
+- `std::forward_iterator<T>` subsumes `std::input_iterator<T>` (every forward [iterator](/glossary/) is an input
   iterator).
 
 This hierarchy enables natural overload sets:
@@ -559,7 +559,7 @@ Integral.
 ## Requires Clauses with Local Parameters
 
 The `requires` clause can introduce local template parameters using a
-**requirement-parameter-list**. This is a common source of confusion because local parameters do not
+**requirement-parameter-[list](/glossary/)**. This is a common source of confusion because local parameters do not
 Participate in the outer template parameter mapping during subsumption.
 
 ```cpp
@@ -625,7 +625,7 @@ int main() {
 
 ### Subsumption with Pack Expansion Constraints
 
-When comparing constrained variadic templates, subsumption is evaluated per-element in the pack.
+When comparing constrained [variadic templates](/glossary/), subsumption is evaluated per-element in the pack.
 However, packs of different sizes are inherently incomparable --- a constraint requiring "at least
 Two integral types" cannot structurally subsume one requiring "at least one integral type" using
 Standard concept syntax.
@@ -855,7 +855,7 @@ void f(T) { std::cout << "signed integral\n"; }
 
 ## Constraint Subsumption and Class Templates
 
-Concepts can also constrain class template partial specializations. Subsumption determines which
+Concepts can also constrain [class](/glossary/) template partial specializations. Subsumption determines which
 Specialization is selected:
 
 ```cpp
@@ -953,7 +953,7 @@ Constraint subsumption is the rulebook for overload resolution when multiple tem
   the local parameter names in requires-expressions are part of the structural form. Always use
   consistent parameter names when you need subsumption.
 
-- **Class template partial specializations with concepts.** Unlike function template overloads,
+- **[Class template](/glossary/) partial specializations with concepts.** Unlike function template overloads,
   class template partial specializations do not use constraint subsumption for ordering. They use
   partial specialization ordering rules [N4950 §13.7.6.1], which are based on the template argument
   pattern, not the constraint expression. Do not assume that concept subsumption will select the

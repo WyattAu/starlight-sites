@@ -610,7 +610,7 @@ The GIL is released during:
 The GIL is held during:
 
 - Pure Python computation
-- Reference counting operations
+- [Reference counting](/glossary/) operations
 - Attribute access on Python objects
 
 ## asyncio vs Threading vs Multiprocessing
@@ -947,7 +947,7 @@ linked above.
 ## Cross-References
 
 - [Serialization](/python/05-standard-library/serialization/): Shows how to serialize and deserialize data for inter-process communication in multiprocessing scenarios.
-- [Async/Await](https://dart.wyattau.com/05-async/async-and-futures/): Explores the asyncio event loop and coroutines as an alternative concurrency model to threads and processes.
+- [Async/Await](https://dart.wyattau.com/05-async/async-and-futures/): Explores the asyncio event loop and [coroutines](/glossary/) as an alternative concurrency model to threads and processes.
 - [File I/O](/python/05-standard-library/file-io/): Demonstrates thread-safe file operations and how concurrency primitives protect shared file resources.
 - [Error Handling](https://dart.wyattau.com/error-handling/): Explains how to handle exceptions in concurrent code, including thread-safe error logging and recovery.
 

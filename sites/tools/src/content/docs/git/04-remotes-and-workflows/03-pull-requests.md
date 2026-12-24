@@ -24,7 +24,7 @@ categories:
 
 ## Intuition
 
-**A formal code review process:** Pull requests are like submitting a proposal to a committee, you present your changes, colleagues review them, discuss improvements, and only then does the change get approved and merged. It turns solo coding into a team activity.
+**A formal [code review](/glossary/) process:** [Pull](/glossary/) requests are like submitting a proposal to a committee, you present your changes, colleagues review them, discuss improvements, and only then does the change get approved and merged. It turns solo coding into a team activity.
 
 **Why it matters:** PRs are the gatekeeper of code quality. They catch bugs before they reach production, spread knowledge across the team, and create a permanent record of why changes were made.
 
@@ -32,7 +32,7 @@ categories:
 
 ## What is a Pull Request
 
-A pull request (PR), called a **merge request** in GitLab, is a proposal to merge a branch into
+A [pull request (PR)](/glossary/), called a **[merge](/glossary/) request** in GitLab, is a proposal to merge a [branch](/glossary/) into
 another branch, accompanied by a code review discussion. While `git merge` is a local operation, a
 pull request is a **platform feature** (GitHub, GitLab, Gitea) that adds:
 
@@ -175,7 +175,7 @@ Configure GitHub to require certain checks before a PR can be merged:
 1. **Tests**: `npm test`, `cargo test`, `pytest`. Etc.
 2. **Linting**: `eslint`, `clang-tidy`, `flake8`. Etc.
 3. **Type checking**: `tsc --noEmit`, `mypy`. Etc.
-4. **Build**: `npm run build`, `cargo build`. Etc.
+4. **[Build](/glossary/)**: `npm run build`, `cargo build`. Etc.
 5. **Security**: `npm audit`, `snyk test`. Etc.
 
 ### Branch Protection Rules
@@ -191,8 +191,8 @@ For the `main` branch, configure:
 | Require status checks     | All CI checks must pass                            |
 | Require up-to-date branch | PR must be rebased on latest `main` before merging |
 | Require signed commits    | Commits must be GPG/SSH signed                     |
-| Require linear history    | No merge commits (force rebase)                    |
-| Restrict who can push     | Only authorized users can bypass PRs               |
+| Require linear history    | No merge commits (force [rebase](/glossary/))                    |
+| Restrict who can [push](/glossary/)     | Only authorized users can bypass PRs               |
 
 </div>
 
@@ -211,7 +211,7 @@ $ gh pr merge 42 --auto --squash
 
 | Strategy                  | Git Command                          | When to Use                                  |
 | ------------------------- | ------------------------------------ | -------------------------------------------- |
-| **Create a merge commit** | `git merge --no-ff`                  | Preserves full history; good for large teams |
+| **Create a merge [commit](/glossary/)** | `git merge --no-ff`                  | Preserves full history; good for large teams |
 | **Squash and merge**      | `git merge --squash`                 | Linear history; one commit per PR            |
 | **Rebase and merge**      | `git rebase` + `git merge --ff-only` | Linear history; preserves individual commits |
 

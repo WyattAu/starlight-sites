@@ -61,7 +61,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 </a>
 <a href="/types/practice-types-resources/" class="landing-card">
 <Card title="Practice Types Resources" icon="document">
-    12 practice problems covering fundamental C++ concepts: types, RAII, ownership, move semantics, s...
+    12 practice problems covering fundamental C++ concepts: types, RAII, ownership, move [semantics](/glossary/), s...
   </Card>
 </a>
 </CardGrid>
@@ -91,17 +91,17 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 <CardGrid>
 <a href="/object_oriented/1_class_design/object_layout_vptr/" class="landing-card">
 <Card title="1_class_design" icon="open-book">
-    Understanding how the compiler lays out objects in memory is fundamental to writing correct and E...
+    Understanding how the [compiler](/glossary/) lays out objects in memory is fundamental to writing correct and E...
   </Card>
 </a>
 <a href="/object_oriented/2_runtime_polymorphism/vtables/" class="landing-card">
 <Card title="2_runtime_polymorphism" icon="document">
-    Virtual functions are the foundation of runtime polymorphism in C++. When a member function is De...
+    Virtual functions are the foundation of [runtime](/glossary/) [polymorphism](/glossary/) in C++. When a member [function](/glossary/) is De...
   </Card>
 </a>
 <a href="/object_oriented/flashcards-oop/" class="landing-card">
 <Card title="Flashcards Oop" icon="document">
-    PROGRAMMING 6_object_oriented flashcards: C++ Flashcards: Object-Oriented Programming. Comprehens...
+    PROGRAMMING 6_[object](/glossary/)_oriented flashcards: C++ Flashcards: Object-Oriented Programming. Comprehens...
   </Card>
 </a>
 </CardGrid>
@@ -126,7 +126,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 </a>
 <a href="/standard_library/4_system_utilities/filesystem/" class="landing-card">
 <Card title="4_system_utilities" icon="document">
-    (C++17) provides a portable interface for manipulating paths, querying file Metadata, iterating d...
+    (C++17) provides a portable [interface](/glossary/) for manipulating paths, querying file Metadata, iterating d...
   </Card>
 </a>
 </CardGrid>
@@ -136,7 +136,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 <CardGrid>
 <a href="/concurrency/1_threading_and_synchronization/threads_jthread/" class="landing-card">
 <Card title="1_threading_and_synchronization" icon="document">
-    This section covers thread creation with and Hardware concurrency Detection, join/detach semantic...
+    This section covers [thread](/glossary/) creation with and Hardware [concurrency](/glossary/) Detection, join/detach semantic...
   </Card>
 </a>
 <a href="/concurrency/2_memory_model_and_atomics/instruction_reordering/" class="landing-card">
@@ -153,16 +153,16 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 ## How to Use These Notes
 
-1. **Start with the fundamentals** -- build a solid foundation before moving to advanced topics
+1. **Start with the fundamentals** -- build a [solid](/glossary/) foundation before moving to advanced topics
 2. **Work through examples** -- follow along with the worked examples to build intuition
 3. **Test yourself** -- use the practice problems and flashcards to check your understanding
 4. **Review regularly** -- spaced repetition helps retain what you have learned## Cross-References
 
 ## Common Mistakes
 
-**Forgetting rule of zero/three/five:** If your class manages a resource, define or delete the copy constructor, copy assignment, move constructor, and move assignment. If it does not, the compiler-generated defaults may silently cause double-free bugs or shallow copies of owned resources.
+**Forgetting rule of zero/three/five:** If your [class](/glossary/) manages a resource, define or delete the copy constructor, copy assignment, move constructor, and move assignment. If it does not, the compiler-generated defaults may silently cause double-free bugs or shallow copies of owned resources.
 
-**Using raw `new`/`delete` instead of RAII:** Manual memory management with `new` and `delete` is error-prone, exceptions, early returns, and forgotten cleanup cause leaks and dangling pointers. Use smart pointers and stack allocation to bind resource lifetime to scope.
+**Using raw `new`/`delete` instead of RAII:** Manual memory management with `new` and `delete` is error-prone, exceptions, early returns, and forgotten cleanup cause leaks and dangling pointers. Use smart pointers and [stack](/glossary/) allocation to bind resource lifetime to [scope](/glossary/).
 
 **Assuming `std::move` moves data:** `std::move` casts an lvalue to an rvalue reference, it does not itself move anything. The actual move happens in the move constructor or move assignment operator. Misusing `std::move` on objects after they have been moved-from leads to undefined or surprising behaviour.
 

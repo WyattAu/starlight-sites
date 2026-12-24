@@ -11,20 +11,20 @@ categories:
 
 ## About Wyatt's Notes, Kotlin
 
-Wyatt's Notes provides thorough study materials for Kotlin programming. These notes cover Kotlin's syntax, coroutines, null safety, and JVM interoperability, building the skills needed for Android development, server-side applications, and multiplatform projects.
+Wyatt's Notes provides thorough study materials for [Kotlin](/glossary/) programming. These notes cover Kotlin's syntax, coroutines, null safety, and JVM interoperability, building the skills needed for Android development, server-side applications, and multiplatform projects.
 
 ### Why Trust These Resources?
 
 These notes are created by **Wyatt**, an educator and content developer with expertise in Kotlin and JVM ecosystems. Content follows a structured progression from language fundamentals through advanced features to practical application development.
 
-Materials emphasise Kotlin's concise syntax, null safety guarantees, and coroutine-based concurrency. Every concept includes practical examples and explains how Kotlin improves upon Java's limitations while maintaining full JVM compatibility.
+Materials emphasise Kotlin's concise syntax, null safety guarantees, and [coroutine](/glossary/)-based concurrency. Every concept includes practical examples and explains how Kotlin improves upon Java's limitations while maintaining full JVM compatibility.
 
 ### What You'll Find
 
-- **Language fundamentals** covering types, functions, and control flow
+- **Language fundamentals** covering types, functions, and control [flow](/glossary/)
 - **Null safety** with the type system's nullable and non-nullable types
-- **Coroutines** covering structured concurrency and async programming
-- **Scope functions** including let, run, with, apply, and also
+- **Coroutines** covering [structured concurrency](/glossary/) and [async](/glossary/) programming
+- **[Scope functions](/glossary/)** including let, run, with, apply, and also
 - **Generics** with variance, type projections, and reified types
 - **JVM interoperability** and Android development patterns
 

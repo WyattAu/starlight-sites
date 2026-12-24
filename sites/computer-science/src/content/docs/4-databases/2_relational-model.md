@@ -34,13 +34,13 @@ $D_1 \times D_2 \times
 
 ### 2.2 Keys
 
-Let $R$ be a relation schema.
+Let $R$ be a relation [schema](/glossary/).
 
 - **Superkey:** A set of attributes $K \subseteq R$ such that no two distinct tuples agree on all
   attributes in $K$.
 - **Candidate key:** A minimal superkey (no proper subset is also a superkey).
-- **Primary key:** One of the candidate keys, chosen by the designer.
-- **Foreign key:** An attribute (or set) $FK$ in relation $R_1$ that references the primary key $PK$
+- **[Primary key](/glossary/):** One of the candidate keys, chosen by the designer.
+- **[Foreign key](/glossary/):** An attribute (or set) $FK$ in relation $R_1$ that references the primary key $PK$
   of relation $R_2$. Enforces referential integrity: every value of $FK$ must appear as a value of
   $PK$ in $R_2$ Or be `NULL`.
 
@@ -52,7 +52,7 @@ attributes).
 
 ### 2.3 Relational Algebra
 
-Relational algebra provides a formal query language based on operations on relations.
+Relational algebra provides a formal [query](/glossary/) language based on operations on relations.
 
 **Selection** $\sigma_{\theta}(R)$: Return tuples from $R$ satisfying condition $\theta$.
 
@@ -76,7 +76,7 @@ Attribute domains).
 
 **Rename** $\rho_{x}(R)$: Rename relation $R$ to $x$.
 
-**Natural join** $R \bowtie S$: Combine tuples from $R$ and $S$ that agree on all common attributes.
+**Natural [join](/glossary/)** $R \bowtie S$: Combine tuples from $R$ and $S$ that agree on all common attributes.
 
 $$
 R \bowtie S = \pi_{R \cup S}(\sigma_{R.\mathrm{common} = S.\mathrm{common}(R \times S))}
@@ -283,7 +283,7 @@ These rules form the foundation of heuristic query optimisation (see Section 7).
 
 ## Intuition
 
-The relational model organizes data into tables with rows and columns, like a spreadsheet where each sheet represents a different entity and the relationships between sheets represent how entities connect. Primary keys are the unique ID badges that distinguish every row, and foreign keys are the references that link tables together. The beauty of the relational model is that it separates the logical view of data from its physical storage, the way a restaurant menu separates the description of a dish from the kitchen's recipe.
+The relational model organizes data into tables with rows and columns, like a spreadsheet where each sheet represents a different entity and the relationships between sheets represent how entities connect. Primary keys are the unique ID badges that distinguish every row, and foreign keys are the references that link tables together. The beauty of the relational model is that it separates the logical [view](/glossary/) of data from its physical storage, the way a restaurant menu separates the description of a dish from the kitchen's recipe.
 
 ## Common Mistakes
 

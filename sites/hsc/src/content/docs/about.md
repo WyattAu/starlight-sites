@@ -11,13 +11,13 @@ categories:
 
 ## About Wyatt's Notes, HSC
 
-Wyatt's Notes provides comprehensive study materials for the Australian Higher School Certificate (HSC). The HSC is the qualification awarded to students completing secondary school in New South Wales, with ATAR (Australian Tertiary Admission Rank) scores determining university entry.
+Wyatt's Notes provides comprehensive study materials for the Australian Higher School Certificate (HSC). The HSC is the qualification awarded to students completing secondary school in New South Wales, with [ATAR (Australian Tertiary Admission Rank)](/glossary/) scores determining university entry.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with knowledge of the NSW Education Standards Authority (NESA) curriculum. Content is aligned to the current HSC syllabus documents, covering both the foundational and extension courses.
 
-Materials are structured to address the specific demands of HSC assessments, including the balance between trial exams and the final HSC examinations. Content emphasises the depth of understanding and application skills that Band 6 results require.
+Materials are structured to address the specific demands of HSC assessments, including the balance between trial exams and the final HSC examinations. Content emphasises the depth of understanding and application skills that [Band 6](/glossary/) results require.
 
 ### What You'll Find
 
@@ -28,7 +28,7 @@ Materials are structured to address the specific demands of HSC assessments, inc
 
 ### Credentials
 
-Wyatt develops resources across multiple qualification systems, providing a comparative perspective that enhances HSC content accuracy. Materials are informed by NESA syllabus documents, past papers, and curriculum updates.
+Wyatt develops resources across multiple qualification systems, providing a comparative perspective that enhances HSC content accuracy. Materials are informed by NESA syllabus documents, [past papers](/glossary/), and curriculum updates.
 
 ## Related Sites
 
@@ -60,7 +60,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, [spaced repetition](/glossary/) flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems

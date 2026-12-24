@@ -28,7 +28,7 @@ whether you need concurrency but **which concurrency model** fits your problem.
 
 Python provides three distinct concurrency mechanisms, each with different trade-offs:
 
-1. **`asyncio`** -- cooperative multitasking within a single thread via coroutines.
+1. **`asyncio`** -- cooperative multitasking within a single thread via [coroutines](/glossary/).
 2. **`threading`** -- OS-level threads managed by the operating system, subject to the GIL.
 3. **`multiprocessing`** -- separate OS processes with independent GILs and memory spaces.
 
@@ -42,7 +42,7 @@ the design decisions behind each layer are clear.
 ### What the GIL Is
 
 The GIL is a mutex that protects access to Python objects in CPython. Only the thread that holds the
-GIL is allowed to execute Python bytecode. This means that even on a multi-core machine, **only one
+GIL is allowed to execute Python [bytecode](/glossary/). This means that even on a multi-core machine, **only one
 Thread executes Python code at any given instant**.
 
 ```python
@@ -74,7 +74,7 @@ producing a lost update.
 The GIL is not a design oversight. It is a deliberate trade-off that solves a specific problem:
 **CPython's memory management is not thread-safe**.
 
-CPython uses reference counting as its primary garbage collection strategy. Every object carries a
+CPython uses [reference counting](/glossary/) as its primary [garbage collection](/glossary/) strategy. Every object carries a
 `ob_refcnt` field. When you assign an object to a new name, the reference count is incremented. When
 A name goes out of scope, it is decremented. If the count hits zero, the object is deallocated
 Immediately.
@@ -144,7 +144,7 @@ Context switching.
 
 The `threading` module provides OS-level threads. Each `Thread` object wraps a POSIX thread
 (Linux/macOS) or Windows thread. Threads share the same memory space, which is both powerful (shared
-Data structures, zero-copy communication) and dangerous (data races, deadlocks).
+Data structures, zero-copy communication) and dangerous ([data races](/glossary/), deadlocks).
 
 ```python
 import threading

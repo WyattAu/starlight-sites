@@ -26,7 +26,7 @@ HSC mathematics study notes - Calculus
 
 **Common Rules:**
 
-- Power rule: $\frac{d}{dx}[x^n] = nx^{n-1}$
+- [Power](/glossary/) rule: $\frac{d}{dx}[x^n] = nx^{n-1}$
 - Chain rule: $\frac{d}{dx}[f(g(x))] = f'(g(x)) \cdot g'(x)$
 - Product rule: $\frac{d}{dx}[fg] = f'g + fg'$
 - Quotient rule: $\frac{d}{dx}\left[\frac{f}{g}\right] = \frac{f'g - fg'}{g^2}$
@@ -112,7 +112,7 @@ $$
 A = \left[\frac{x^2}{2} - \frac{x^3}{3}\right]_0^1 = \left(\frac{1}{2} - \frac{1}{3}\right) - 0 = \frac{1}{6}
 $$
 
-**Answer:** Area $= \frac{1}{6}$ square units
+**Answer:** Area $= \frac{1}{6}$ square [units](/glossary/)
 
 ## Exam Tips
 

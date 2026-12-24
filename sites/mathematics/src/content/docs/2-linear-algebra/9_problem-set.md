@@ -28,7 +28,7 @@ $(x_1, y_1, z_1), (x_2, y_2, z_2) \in W$ Then $(x_1 - y_1 + z_1) + (x_2 - y_2 + 
 their sum is in $W$. Similarly, $\alpha(x - y + z) = 0$ for any scalar $\alpha$. Hence $W$ is a
 subspace.
 
-$W$ is defined by one linear equation, so $\dim(W) = 3 - 1 = 2$. A basis is
+$W$ is defined by one [linear equation](/glossary/), so $\dim(W) = 3 - 1 = 2$. A [basis](/glossary/) is
 ${(1, 1, 0), (-1, 0, 1)}$.
 
 _If you get this wrong, revise: Section 1.3 (Subspace Criterion)._
@@ -53,15 +53,15 @@ $\mathcal{P}_2(\mathbb{R})$.
 <details>
 <summary>Solution</summary>
 
-Suppose $a(1 - x) + b(1 + x) + cx^2 = 0$ as a polynomial. Then $(a + b) + (-a + b)x + cx^2 = 0$ So
+Suppose $a(1 - x) + b(1 + x) + cx^2 = 0$ as a [polynomial](/glossary/). Then $(a + b) + (-a + b)x + cx^2 = 0$ So
 $a + b = 0$, $-a + b = 0$, $c = 0$. From the first two equations: $2a = 0$ So $a = 0$ Then $b = 0$.
 Since $a = b = c = 0$ The set is linearly independent.
 
-_If you get this wrong, revise: Section 2.1 (Linear Independence)._
+_If you get this wrong, revise: Section 2.1 ([Linear Independence](/glossary/))._
 
 </details>
 
-**Problem 4.** Find a basis for the column space of
+**Problem 4.** Find a basis for the [column space](/glossary/) of
 
 $$
 A = \begin{pmatrix} 1 & 2 & 1 & 4 \\ 2 & 4 & 0 & 6 \\ 3 & 6 & 1 & 10 \end{pmatrix}
@@ -94,7 +94,7 @@ $\dim(U) + \dim(W) = 3 = \dim(\mathbb{R}^3)$ We have $U + W = \mathbb{R}^3$ So $
 the dimension formula: $\dim(U \cap W) = 2 + 1 - 3 = 0$ So $U \cap W = \{\mathbf{0}\}$.
 
 We can verify directly: if $a(1,0,1) + b(0,1,1) = c(1,1,0)$ Then $a = c$, $b = c$, $a + b = 0$ Giving
-$c = 0$ So only the zero vector is in the intersection.
+$c = 0$ So only the zero [vector](/glossary/) is in the intersection.
 
 _If you get this wrong, revise: Section 2.5 (Dimension Formula)._
 
@@ -270,8 +270,8 @@ Is $A$ diagonalisable?
 
 $\det(A - \lambda I) = (2 - \lambda)^3$ So $\lambda = 2$ with algebraic multiplicity 3.
 
-$A - 2I = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$ Which has rank 2. The
-null space is spanned by $(1, 0, 0)^T$. So the geometric multiplicity is 1.
+$A - 2I = \begin{pmatrix} 0 & 1 & 0 \\ 0 & 0 & 1 \\ 0 & 0 & 0 \end{pmatrix}$ Which has [rank](/glossary/) 2. The
+[null space](/glossary/) is spanned by $(1, 0, 0)^T$. So the geometric multiplicity is 1.
 
 Since the geometric multiplicity (1) does not equal the algebraic multiplicity (3), $A$ is **not**
 Diagonalisable. Its Jordan form is $J = A$ itself (a single $3 \times 3$ Jordan block).
@@ -280,7 +280,7 @@ _If you get this wrong, revise: Section 5.3 (Diagonalisation) and Section 5.5 (J
 
 </details>
 
-**Problem 14.** Diagonalise the matrix
+**Problem 14.** Diagonalise the [matrix](/glossary/)
 
 $$
 A = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 3 & -1 \\ 0 & -1 & 3 \end{pmatrix}
@@ -311,7 +311,7 @@ _If you get this wrong, revise: Section 5.3 (Diagonalisation)._
 
 </details>
 
-**Problem 15.** Use the Cayley--Hamilton theorem to express $A^3$ as a linear combination of $A^2$,
+**Problem 15.** Use the Cayley--Hamilton theorem to express $A^3$ as a [linear combination](/glossary/) of $A^2$,
 $A$ And $I$ Where $A = \begin{pmatrix} 1 & 2 \\ -1 & 3 \end{pmatrix}$.
 
 <details>
@@ -381,7 +381,7 @@ _If you get this wrong, revise: Section 7.5 (Orthogonal Projection)._
 
 </details>
 
-**Problem 18.** Prove the Cauchy--Schwarz inequality for $\mathbb{R}^n$ directly: for any nonzero
+**Problem 18.** Prove the Cauchy--Schwarz [inequality](/glossary/) for $\mathbb{R}^n$ directly: for any nonzero
 $\mathbf{x}, \mathbf{y} \in \mathbb{R}^n$ Show that
 $\lvert\mathbf{x} \cdot \mathbf{y}\rvert \leq \lVert \mathbf{x} \rVert \lVert \mathbf{y} \rVert$ And
 determine when equality holds.
@@ -389,11 +389,11 @@ determine when equality holds.
 <details>
 <summary>Solution</summary>
 
-Consider the function
+Consider the [function](/glossary/)
 $f(t) = \lVert \mathbf{x} + t\mathbf{y} \rVert^2 = \lVert \mathbf{x} \rVert^2 + 2t(\mathbf{x} \cdot \mathbf{y}) + t^2 \lVert \mathbf{y} \rVert^2$.
 
 Since $f(t) \geq 0$ for all $t \in \mathbb{R}$ This quadratic in $t$ has at most one real root, So
-its discriminant satisfies $\Delta \leq 0$:
+its [discriminant](/glossary/) satisfies $\Delta \leq 0$:
 
 $4(\mathbf{x} \cdot \mathbf{y})^2 - 4\lVert \mathbf{x} \rVert^2 \lVert \mathbf{y} \rVert^2 \leq 0$
 
@@ -436,7 +436,7 @@ _If you get this wrong, revise: Section 5.4 (Cayley--Hamilton Theorem)._
 </details>
 
 **Problem 20.** Let $T : \mathcal{P}_2(\mathbb{R}) \to \mathcal{P}_2(\mathbb{R})$ be defined by
-$T(p) = p"$ (the derivative). Find the matrix of $T$ with respect to the basis
+$T(p) = p"$ (the [derivative](/glossary/)). Find the matrix of $T$ with respect to the basis
 $\mathcal{B} = {1, x, x^2}$ And determine $\ker(T)$ and $\mathrm{im}(T)$.
 
 <details>
@@ -468,18 +468,18 @@ _If you get this wrong, revise: Section 6.2 (Matrix Representation) and Section 
 
 ## Intuition
 
-Linear algebra is the mathematics of linearity: systems where superposition holds. The key insight is that linear transformations are completely determined by what they do to a basis, and eigenvalues tell you the scaling factors along special directions. Determinants measure volume distortion: a zero determinant means the transformation squashes space into a lower dimension, making inversion impossible. The rank-nullity theorem captures a conservation law: the dimensions consumed by the kernel plus the dimensions remaining in the image always equal the total dimension of the input space.
+Linear algebra is the mathematics of linearity: systems where superposition holds. The key insight is that linear transformations are completely determined by what they do to a basis, and eigenvalues tell you the scaling factors along special directions. Determinants measure volume distortion: a zero [determinant](/glossary/) means the transformation squashes space into a lower dimension, making inversion impossible. The rank-nullity theorem captures a conservation law: the dimensions consumed by the kernel plus the dimensions remaining in the image always equal the total dimension of the input space.
 
 ## Common Pitfalls
 
 - **Confusing linear independence and span.** Linear independence means no non-trivial linear
-  combination equals zero; span is the set of all linear combinations. **Fix:**
+  [combination](/glossary/) equals zero; span is the set of all linear combinations. **Fix:**
   ${v_1, \ldots, v_n}$ is linearly independent iff the equation $\sum c_i v_i = 0$ implies all
   $c_i = 0$.
 - **Wrong determinant interpretation.** $\det(A) = 0$ means $A$ is singular (non-invertible);
   $\det(A) \neq 0$ means $A$ is invertible. **Fix:** A matrix is invertible iff its determinant is
   non-zero.
-- **Confusing eigenvalues and eigenvectors.** An eigenvalue $\lambda$ satisfies
+- **Confusing eigenvalues and eigenvectors.** An [eigenvalue](/glossary/) $\lambda$ satisfies
   $\det(A - \lambda I) = 0$; eigenvectors are the non-zero solutions of $(A - \lambda I)v = 0$.
   **Fix:** Find eigenvalues from the characteristic polynomial; then find eigenvectors by solving
   $(A - \lambda I)v = 0$.

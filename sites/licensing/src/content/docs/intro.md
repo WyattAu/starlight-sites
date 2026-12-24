@@ -25,8 +25,8 @@ Every piece of software has a license, even if you did not choose one. Without a
 ## Key Concepts
 
 - **Copyright** is automatic and grants exclusive rights to the creator. It does not need to be registered.
-- **Licensing** is the act of granting specific permissions to others. An MIT license grants broad permissions; a GPL license grants permissions with conditions.
-- **Copyleft** (GPL, AGPL) requires derivative works to use the same license. Permissive licenses (MIT, BSD, Apache) allow proprietary derivatives.
+- **Licensing** is the act of granting specific permissions to others. An [MIT license](/glossary/) grants broad permissions; a GPL license grants permissions with conditions.
+- **[Copyleft](/glossary/)** (GPL, AGPL) requires derivative works to use the same license. Permissive licenses (MIT, BSD, Apache) allow proprietary derivatives.
 
 ## Common License Families
 
@@ -36,16 +36,16 @@ Every piece of software has a license, even if you did not choose one. Without a
 | --------- | ------ | ----------------- |
 | MIT | Permissive | Include copyright notice |
 | BSD 2-Clause | Permissive | Include copyright notice |
-| Apache 2.0 | Permissive | Include notice, state changes, patent grant |
+| Apache 2.0 | Permissive | Include notice, state changes, [patent grant](/glossary/) |
 | GPL v3 | Copyleft | Derivative works must be GPL |
-| AGPL v3 | Strong Copyleft | Network use triggers copyleft |
-| MPL 2.0 | Weak Copyleft | File-level copyleft |
+| AGPL v3 | [Strong Copyleft](/glossary/) | Network use triggers copyleft |
+| MPL 2.0 | [Weak Copyleft](/glossary/) | File-level copyleft |
 
 </div>
 
 ## Why This Matters
 
-Choosing the wrong license can have lasting consequences for your project. A GPL license in a commercial product may require you to release your source code. A permissive license without patent protection may leave you vulnerable to patent claims. Understanding the legal implications of each license family is not optional, it is a fundamental part of software development.
+Choosing the wrong license can have lasting consequences for your project. A GPL license in a commercial product may require you to release your source code. A [permissive license](/glossary/) without patent protection may leave you vulnerable to patent claims. Understanding the legal implications of each license family is not optional, it is a fundamental part of software development.
 
 ## Practical Guidance
 
@@ -78,7 +78,7 @@ Choosing the wrong license can have lasting consequences for your project. A GPL
 
 **Using GPL code in proprietary software:** GPL requires derivative works to also be GPL. If you incorporate GPL-licensed code into your project, your entire project must be GPL-compatible. Use MIT or Apache 2.0 for permissive licensing if you want proprietary compatibility.
 
-**Ignoring license compatibility:** Not all licenses can be combined. GPL and Apache 2.0 have compatibility issues. BSD and MIT are broadly compatible. Before combining code from different sources, verify their licenses allow the combination.
+**Ignoring [license compatibility](/glossary/):** Not all licenses can be combined. GPL and Apache 2.0 have compatibility issues. BSD and MIT are broadly compatible. Before combining code from different sources, verify their licenses allow the combination.
 
 ## Cross-References
 

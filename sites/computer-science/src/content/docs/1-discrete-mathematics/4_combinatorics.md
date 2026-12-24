@@ -134,7 +134,7 @@ _Proof._ If every box contained at most $\lceil n/k \rceil - 1$ objects, the tot
 $k(\lceil n/k \rceil - 1) \lt k \cdot n/k = n$ Contradicting that there are $n$ objects.
 $\blacksquare$
 
-**Worked Example.** In a class of 400 students, at least how many were born in the same month?
+**Worked Example.** In a [class](/glossary/) of 400 students, at least how many were born in the same month?
 
 <details>
 <summary>Solution</summary>
@@ -228,7 +228,7 @@ The first few values: $C_0 = 1$, $C_1 = 1$, $C_2 = 2$, $C_3 = 5$, $C_4 = 14$, $C
 **Catalan numbers count:**
 
 - The number of valid (properly matched) sequences of $n$ pairs of parentheses.
-- The number of binary search trees with $n$ nodes.
+- The number of [binary search](/glossary/) trees with $n$ nodes.
 - The number of ways to triangulate a convex $(n+2)$-gon.
 - The number of lattice paths from $(0,0)$ to $(n,n)$ that never go above the diagonal.
 
@@ -301,7 +301,7 @@ few terms: $1 + x + 2x^2 + 2x^3 + 3x^4 + 4x^5 + \cdots$ So there are 4 ways to m
 
 ## Intuition
 
-Combinatorics counts and structures discrete objects. Permutations arrange objects in order. Combinations select objects without order. The pigeonhole principle guarantees duplicates when distributing more items than containers. These counting techniques appear in algorithm analysis (how many operations?), probability (what's the likelihood?), and cryptography (how many possible keys?). Generating functions encode counting sequences as algebraic expressions.
+Combinatorics counts and structures discrete objects. Permutations arrange objects in order. Combinations select objects without order. The pigeonhole principle guarantees duplicates when distributing more items than containers. These counting techniques appear in [algorithm](/glossary/) analysis (how many operations?), probability (what's the likelihood?), and cryptography (how many possible keys?). Generating functions encode counting sequences as algebraic expressions.
 
 ## Common Mistakes
 
@@ -315,7 +315,7 @@ Combinatorics counts and structures discrete objects. Permutations arrange objec
 
 - [[1-discrete-mathematics/5_graph-theory]] - Graph counting problems
 - [[1-discrete-mathematics/6_recurrence-relations]] - Recurrences in counting
-- [[1-algorithms/complexity-theory]] - Counting in complexity analysis
+- [[1-algorithms/complexity-theory]] - Counting in [complexity](/glossary/) analysis
 - [[3-theory/machine-learning-fundamentals]] - Probability distributions
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

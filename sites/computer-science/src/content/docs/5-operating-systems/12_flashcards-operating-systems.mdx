@@ -26,7 +26,7 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 - **Synchronisation Primitives**: mutex, semaphore, monitor, condition variable. Mutex provides mutual exclusion; semaphore counts available resources; monitor encapsulates shared data with methods.
 
-- **Deadlock**: four conditions (mutual exclusion, hold-and-wait, no preemption, circular wait). Prevention breaks one condition; avoidance uses Banker's algorithm; detection and recovery allows deadlocks but cleans them up.
+- **Deadlock**: four conditions (mutual exclusion, hold-and-wait, no preemption, circular wait). Prevention breaks one condition; avoidance uses Banker's [algorithm](/glossary/); detection and recovery allows deadlocks but cleans them up.
 
 - **File Systems**: inodes, directory structures, journaling. Inodes store metadata (permissions, timestamps, block pointers). Journaling prevents corruption after crashes by logging changes before applying them.
 
@@ -51,10 +51,10 @@ An operating system is **the layer between hardware and applications**, it manag
 | Concept | Why It Matters |
 | --------- | --------------- |
 | **Process scheduling** | Determines which process runs when; affects throughput and responsiveness |
-| **Virtual memory** | Provides process isolation and enables programs larger than physical memory |
+| **Virtual memory** | Provides process [isolation](/glossary/) and enables programs larger than physical memory |
 | **Page replacement** | LRU, FIFO, Optimal algorithms decide which pages to evict when memory is full |
 | **Deadlock prevention** | Break any of the four necessary conditions to prevent deadlock entirely |
-| **File system** | Organises storage hierarchically; journals ensure consistency after crashes |
+| **File system** | Organises storage hierarchically; journals ensure [consistency](/glossary/) after crashes |
 
 </div>
 
@@ -70,7 +70,7 @@ An operating system is **the layer between hardware and applications**, it manag
 
 **Confusing thrashing with normal paging.** Thrashing occurs when the system spends more time paging than executing useful work. It happens when the total working set exceeds physical memory. The cure is more memory or a better page replacement algorithm.
 
-**Forgetting that context switches are expensive.** A context switch involves saving and restoring CPU state, flushing TLBs, and potentially swapping cache contents. Frequent context switches degrade performance significantly.
+**Forgetting that context switches are expensive.** A context switch involves saving and restoring CPU state, flushing TLBs, and potentially swapping [cache](/glossary/) contents. Frequent context switches degrade performance significantly.
 
 ---
 
@@ -80,5 +80,5 @@ An operating system is **the layer between hardware and applications**, it manag
 
 - **Operating Systems Practice:** Process management, synchronisation, and memory management.
 - **Systems:** Computer architecture and hardware systems; OS implements the abstractions.
-- **Databases:** Transaction management and concurrency control; databases depend on OS primitives.
+- **Databases:** [Transaction](/glossary/) management and concurrency control; databases depend on OS primitives.
 - **[Algorithms](/2-algorithms-and-data-structures/flashcards-algorithms-and-data-structures/):** Scheduling and page replacement algorithms use algorithm design techniques.

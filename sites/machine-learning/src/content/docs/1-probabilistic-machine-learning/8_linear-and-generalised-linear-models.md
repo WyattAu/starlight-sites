@@ -18,7 +18,7 @@ description: "Linear and generalised linear models: least squares as orthogonal 
 
 Deep networks solve problems linear models cannot, but linear models remain the
 first thing to fit and often the last thing needed; because they are the one
-model class with closed-form fits, provable optimality, and error bars that need
+[model](/glossary/) class with closed-form fits, provable optimality, and error bars that need
 no computation beyond a matrix inverse. This page derives them from the two
 theories already built: least squares as an orthogonal projection in the
 Hilbert-space geometry of [the fundamental theorems](/11-functional-analysis/4_the-fundamental-theorems/),
@@ -30,7 +30,7 @@ linear; the decision theory and exponential families of page 2 doing the work.
 Fitting a line by least squares solves for the point in the column space of the
 design matrix closest to the observation vector; geometry, not algebra. That
 geometric picture explains everything at once: why the residuals are orthogonal
-to the fitted values, why adding a feature can never increase training error,
+to the fitted values, why adding a [feature](/glossary/) can never increase training error,
 why the fitted coefficients change when features are collinear, and why ridge
 regression's penalty is a constraint on which directions of the column space the
 model may use.
@@ -103,7 +103,7 @@ $$
 with equality iff $D = 0$, i.e. the estimator is OLS. $\blacksquare$
 
 The proof is completing the square in matrices; the same move as the
-bias–variance decomposition of page 3; and the theorem's honest limits matter:
+[bias](/glossary/)–variance decomposition of page 3; and the theorem's honest limits matter:
 "best linear unbiased" is a restricted class, and [page 2's James–Stein
 warning](/1-probabilistic-machine-learning/statistical-decision-theory/)
 already showed that biased estimators beat unbiased ones in three-plus
@@ -128,7 +128,7 @@ $\hat\beta_{\mathrm{lasso}} = \arg\min_\beta \lVert y - X\beta\rVert^2 + \lambda
 
 The two penalties are not two spellings of regularisation. Ridge shrinks
 coefficients toward zero smoothly and keeps all of them nonzero; it handles
-collinearity by spreading weight across correlated features. Lasso sets
+collinearity by spreading [weight](/glossary/) across correlated features. Lasso sets
 coefficients *exactly* to zero; because the $\ell_1$ ball has corners; and
 performs feature selection, at the cost of a non-differentiable objective and
 coefficients whose selection is unstable under resampling.
@@ -144,7 +144,7 @@ variance.
 **The bias–variance trade, computed.** For fixed $\lambda$,
 $\mathrm{bias}^2$ is increasing in $\lambda$ and variance decreasing; the MSE
 is their sum, and the optimal $\lambda$ is where their slopes cancel. Page 3's
-decomposition is the calculation, and cross-validation is the estimation of it.
+decomposition is the calculation, and [cross-validation](/glossary/) is the estimation of it.
 
 ## 3. Generalised linear models
 
@@ -163,7 +163,7 @@ a **link function** $g$ mapping the mean to the linear predictor. Logistic
 regression: Bernoulli family, $g = \log\frac{\mu}{1-\mu}$ (the logit). Poisson
 regression: Poisson family, $g = \log$.
 
-**Why the canonical link.** Setting $g$ equal to the natural parameter map makes
+**Why the canonical link.** Setting $g$ equal to the natural [parameter](/glossary/) map makes
 $\eta_i = x_i^{\!\top}\beta$ *the* natural parameter, at which point the
 log-likelihood is concave in $\beta$; no local maxima; and the sufficient
 statistics are $X^{\!\top}y$. Non-canonical links work but lose both.
@@ -181,8 +181,8 @@ $\tilde y$; so iterate: fix $(W, \tilde y)$ at the current $\beta$, solve the
 weighted normal equations exactly, repeat. It is Newton–Raphson on the concave
 log-likelihood, hence monotone-convergent for a canonical link. $\blacksquare$
 
-Logistic regression by IRLS, Newton's method, and Fisher scoring are the same
-algorithm named three ways; and the concavity from the canonical link is what
+[Logistic regression](/glossary/) by IRLS, Newton's method, and Fisher scoring are the same
+[algorithm](/glossary/) named three ways; and the concavity from the canonical link is what
 makes the "converges" claim safe.
 
 ## 4. The code
@@ -275,7 +275,7 @@ from any start.
   support is not a small error, it is a contradiction of the family.
 - **Expecting lasso's selected features to be stable.** Under correlated
   features the $\ell_1$ picks one arbitrarily, and resampling changes the pick.
-  Stability selection or elastic net is the repair, and the instability itself
+  Stability selection or [elastic net](/glossary/) is the repair, and the instability itself
   is information about the feature correlation.
 - **Reporting $R^2$ as goodness.** $R^2$ increases with any added feature; the
   projection corollary again. Adjusted $R^2$, cross-validated error, or a test

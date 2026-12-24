@@ -21,7 +21,7 @@ categories:
 
 ## Reference Collapsing and Forwarding References
 
-Reference collapsing is the template mechanism that enables a single function template to accept
+[Reference](/glossary/) collapsing is the template mechanism that enables a single [function](/glossary/) template to accept
 both lvalues and rvalues while preserving their original value category. Combined with
 `std::forward`. This enables **perfect forwarding**, the foundation behind `std::make_unique`
 `std::make_shared`, `emplace_back` and virtually every factory function in the standard library.
@@ -104,13 +104,13 @@ Lvalue is passed, making perfect forwarding possible.
 
 The syntax `T&&` has two distinct meanings depending on context:
 
-1. **Rvalue reference:** `void f(int&& x)`, `T` is a concrete type, not deduced. This function
+1. **[Rvalue reference](/glossary/):** `void f(int&& x)`, `T` is a concrete type, not deduced. This function
    accepts **only rvalues**.
 2. **Forwarding reference (universal reference):** `template<typename T> void f(T&& x)`, `T` is a
    deduced template parameter. This function accepts **both lvalues and rvalues**.
 
 The critical distinction is whether `T` is being **deduced** [N4950 §13.3.2.3]. If `T` appears in a
-`template<typename T>` parameter list and is used as `T&&`. It is a forwarding reference. Otherwise,
+`template<typename T>` parameter [list](/glossary/) and is used as `T&&`. It is a forwarding reference. Otherwise,
 It is a plain rvalue reference.
 
 ```cpp
@@ -300,7 +300,7 @@ Combinatorial explosion.
 ## 5.1 Reference Collapsing Under the Hood
 
 Reference collapsing is not a runtime mechanism, it is purely a compile-time type substitution rule
-Enforced by the C++ core language. When the compiler instantiates a template and deduces `T` to be a
+Enforced by the C++ core language. When the [compiler](/glossary/) instantiates a template and deduces `T` to be a
 Reference type, any `T&&` or `T&` formed from that `T` undergoes collapsing according to the table
 above. This happens during **type alias substitution** [N4950 §13.3.2.3].
 
@@ -333,7 +333,7 @@ If the argument were an rvalue:
 
 ## 5.2 The `auto&&` Case
 
-`auto&&` in variable declarations follows the same reference collapsing rules as template argument
+`auto&&` in [variable](/glossary/) declarations follows the same reference collapsing rules as template argument
 Deduction. This is because `auto` is conceptually a template parameter:
 
 ```cpp
@@ -434,8 +434,8 @@ Let us trace through the two cases:
 
 The key insight is that `std::forward` does **not** move anything. It is purely a **conditional
 Cast** that produces an lvalue reference or rvalue reference based on the deduced type `T`. The
-Actual move semantics come from the overload resolution of the receiving function (e.g., a move
-Constructor or move assignment operator that accepts `T&&`).
+Actual [move semantics](/glossary/) come from the overload resolution of the receiving function (e.g., a move
+[Constructor](/glossary/) or move assignment operator that accepts `T&&`).
 
 ## 5.4 Forwarding References with `const` and CV-Qualifiers
 
@@ -472,7 +472,7 @@ void cv_qualified_forwarding() {
 }
 ```
 
-This is critical for forwarding to APIs that have separate const and non-const overloads. If you
+This is critical for forwarding to APIs that have separate [const](/glossary/) and non-const overloads. If you
 Forward a `const` lvalue, the receiving function must see it as `const` to avoid accidentally
 Modifying it:
 
@@ -559,7 +559,7 @@ the same lifetime concerns documented.
 
 ## 5.6 Forwarding in Class Templates
 
-Forwarding references work in class template constructors, but with a subtlety: the forwarding
+Forwarding references work in [class](/glossary/) template constructors, but with a subtlety: the forwarding
 Reference constructor can compete with copy/move constructors:
 
 ```cpp
@@ -624,7 +624,7 @@ struct SafeWidget {
 | Situation                         | Use                  | Reason                                     |
 | :-------------------------------- | :------------------- | :----------------------------------------- |
 | Forwarding a function parameter   | `std::forward<T>`    | Preserves original value category          |
-| Unconditionally casting to rvalue | `std::move(x)`       | Intentionally discarding the source object |
+| Unconditionally casting to rvalue | `std::move(x)`       | Intentionally discarding the source [object](/glossary/) |
 | Moving a local variable           | `std::move(x)`       | Local is about to be destroyed anyway      |
 | In a factory/emplacement function | `std::forward<Args>` | Each arg may be lvalue or rvalue           |
 

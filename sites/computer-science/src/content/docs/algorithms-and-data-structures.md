@@ -60,7 +60,7 @@ $f(n) = O(g(n))$. If $0 < c < \infty$ Take $\varepsilon = c/2$; then
 $(c/2) \cdot g(n) \leq f(n) \leq (3c/2) \cdot g(n)$ for sufficiently large $n$ Giving $\Theta$. The
 $c = \infty$ case is symmetric. $\blacksquare$
 
-**Proposition 1.4.** Asymptotic notation is transitive: if $f = O(g)$ and $g = O(h)$ Then $f = O(h)$.
+**Proposition 1.4.** [Asymptotic notation](/glossary/) is transitive: if $f = O(g)$ and $g = O(h)$ Then $f = O(h)$.
 
 _Proof._ There exist $c_1, n_1$ with $f(n) \leq c_1 g(n)$ for $n \geq n_1$ And $c_2, n_2$ with
 $g(n) \leq c_2 h(n)$ for $n \geq n_2$. Then $f(n) \leq c_1 c_2 h(n)$ for $n \geq \max(n_1, n_2)$.
@@ -113,7 +113,7 @@ search on unbounded domains and the expected depth of elements in a random BST.
 <details>
 <summary>Worked Example: Analysing a Nested Loop Algorithm</summary>
 
-Consider the algorithm:
+Consider the [algorithm](/glossary/):
 
 ```
 for i = 1 to n:
@@ -154,13 +154,13 @@ Total iterations: $\sum_{i=1}^{n} \sum_{j=1}^{i} j = \sum_{i=1}^{n} \frac{i(i+1)
 
 <div class="table-wrap">
 
-| Class         | Name        | Example                          |
+| [Class](/glossary/)         | Name        | Example                          |
 | ------------- | ----------- | -------------------------------- |
-| $O(1)$        | Constant    | Array access by index            |
-| $O(\log n)$   | Logarithmic | Binary search                    |
+| $O(1)$        | Constant    | [Array](/glossary/) access by [index](/glossary/)            |
+| $O(\log n)$   | Logarithmic | [Binary search](/glossary/)                    |
 | $O(n)$        | Linear      | Linear search                    |
-| $O(n \log n)$ | Log-linear  | Merge sort, heap sort            |
-| $O(n^2)$      | Quadratic   | Bubble sort, insertion sort      |
+| $O(n \log n)$ | Log-linear  | [Merge sort](/glossary/), [heap](/glossary/) sort            |
+| $O(n^2)$      | Quadratic   | [Bubble sort](/glossary/), [insertion sort](/glossary/)      |
 | $O(n^3)$      | Cubic       | Naive matrix multiplication      |
 | $O(2^n)$      | Exponential | Naive Fibonacci, subset problems |
 | $O(n!)$       | Factorial   | Generating all permutations      |
@@ -194,7 +194,7 @@ Then:
    for some constant $q < 1$ and all sufficiently large $n$ (the _regularity condition_), then
    $T(n) = \Theta(f(n))$.
 
-_Proof (Case 1 sketch)._ The recursion tree has depth $\log_b n$. At level $i$ There are $a^i$ nodes,
+_Proof (Case 1 sketch)._ The recursion [tree](/glossary/) has depth $\log_b n$. At level $i$ There are $a^i$ nodes,
 each costing $f(n/b^i)$. Since $f(n) = O(n^{c - \varepsilon})$ The cost at level $i$ is
 $a^i \cdot (n/b^i)^{c - \varepsilon} = n^{c - \varepsilon} \cdot (a / b^{c - \varepsilon})^i$. The
 total cost is dominated by the leaves (level $\log_b n$), which contribute $a^{\log_b n} = n^c$. The
@@ -320,7 +320,7 @@ bounded by a constant.
 
 <div class="table-wrap">
 
-| Operation          | Array  | Singly Linked List | Doubly Linked List |
+| Operation          | Array  | Singly [Linked List](/glossary/) | Doubly Linked List |
 | ------------------ | ------ | ------------------ | ------------------ |
 | Access by index    | $O(1)$ | $O(n)$             | $O(n)$             |
 | Search (by value)  | $O(n)$ | $O(n)$             | $O(n)$             |
@@ -333,7 +333,7 @@ bounded by a constant.
 
 </div>
 
-\*Given a pointer to the node or its predecessor.
+\*Given a pointer to the [node](/glossary/) or its predecessor.
 
 **Linked List.** Each node stores data and a pointer to the next node. $O(1)$ insertion/deletion at
 Head (given pointer), $O(n)$ access by position.
@@ -364,9 +364,9 @@ nodes are reversed.
 
 ### 2.2 Stacks and Queues
 
-**Stack.** Last-in, first-out (LIFO). Operations: push, pop, peek, all $O(1)$.
+**[Stack](/glossary/).** Last-in, first-out (LIFO). Operations: push, pop, peek, all $O(1)$.
 
-**Queue.** First-in, first-out (FIFO). Operations: enqueue, dequeue, peek, all $O(1)$.
+**[Queue](/glossary/).** First-in, first-out (FIFO). Operations: enqueue, dequeue, peek, all $O(1)$.
 
 **Implementation.** Both can be implemented with arrays (with circular buffer) or linked lists.
 
@@ -387,9 +387,9 @@ $n$ Giving $O(1)$ amortised per dequeue.
 
 ### 2.3 Hash Tables
 
-A **hash table** maps keys to values using a hash function $h : K \to {0, 1, \ldots, m - 1}$.
+A **[hash table](/glossary/)** maps keys to values using a [hash function](/glossary/) $h : K \to {0, 1, \ldots, m - 1}$.
 
-**Collision resolution:**
+**[Collision](/glossary/) resolution:**
 
 - **Chaining:** Each bucket is a linked list. Average case: $O(1 + \alpha)$ where $\alpha = n/m$ is
   the load factor.
@@ -450,7 +450,7 @@ inequality. $\blacksquare$
 
 #### 2.4.1 AVL Trees
 
-**Definition.** An AVL tree is a BST where for every node, the heights of its left and right
+**Definition.** An [AVL tree](/glossary/) is a BST where for every node, the heights of its left and right
 subtrees differ by at most 1. The **balance factor** of a node is the height of its left subtree
 minus the height of its right subtree; valid balance factors are ${-1, 0, 1}$.
 
@@ -491,7 +491,7 @@ $O(\log n)$. $\blacksquare$
 
 #### 2.4.2 Red-Black Trees
 
-**Definition.** A red-black tree is a BST satisfying:
+**Definition.** A [red-black tree](/glossary/) is a BST satisfying:
 
 1. Every node is either red or black.
 2. The root is black.
@@ -570,7 +570,7 @@ black, 22 red. Now 22(R) is right child of 18(B). Check left child of 18: 10(B).
 
 ### 2.5 Skip Lists
 
-A **skip list** is a probabilistic data structure that provides $O(\log n)$ expected-time search,
+A **skip list** is a probabilistic [data structure](/glossary/) that provides $O(\log n)$ expected-time search,
 insertion, and deletion. It consists of multiple levels of linked lists.
 
 **Structure:**
@@ -647,7 +647,7 @@ $h_1, \ldots, h_k$.
 **Operations:**
 
 - **Insert** $x$: set bits $h_1(x), h_2(x), \ldots, h_k(x)$ to 1.
-- **Query** $x$: return true if all $h_1(x), \ldots, h_k(x)$ are set to 1.
+- **[Query](/glossary/)** $x$: return true if all $h_1(x), \ldots, h_k(x)$ are set to 1.
 
 **Theorem 2.10.** After inserting $n$ elements into a Bloom filter of size $m$ with $k$ hash
 functions, the probability of a false positive is approximately $\left(1 - e^{-kn/m}\right)^k$.
@@ -704,7 +704,7 @@ Query 50: $h_1(50) = 0$ (not set). Result: **definitely not in set** (true negat
 
 ### 2.7 Heaps
 
-A **binary heap** is a complete binary tree satisfying the heap property:
+A **binary heap** is a [complete binary tree](/glossary/) satisfying the heap property:
 
 - **Max-heap:** parent $\geq$ children.
 - **Min-heap:** parent $\leq$ children.
@@ -822,7 +822,7 @@ Total time: $O(n + m \alpha(n)) \approx O(n + m)$.
 
 A graph $G = (V, E)$ can be represented by:
 
-- **Adjacency matrix:** $A_{ij} = 1$ if $(i,j) \in E$. Space: $O(V^2)$. Edge lookup: $O(1)$.
+- **Adjacency matrix:** $A_{ij} = 1$ if $(i,j) \in E$. Space: $O(V^2)$. [Edge](/glossary/) lookup: $O(1)$.
 - **Adjacency list:** For each vertex, store a list of neighbours. Space: $O(V + E)$. Iterating over
   neighbours: $O(\mathrm{deg}(v))$.
 
@@ -979,7 +979,7 @@ $\blacksquare$
 the Worst case.
 
 _Proof._ A comparison-based sort can be modelled as a decision tree. The tree must have at least
-$n!$ Leaves (one for each permutation). A binary tree with $n!$ leaves has height at least
+$n!$ Leaves (one for each permutation). A [binary tree](/glossary/) with $n!$ leaves has height at least
 $\log_2(n!) \geq \log_2((n/2)^{n/2}) = (n/2)\log_2(n/2) = \Omega(n \log n)$.
 
 More precisely, using Stirling's approximation:
@@ -1584,7 +1584,7 @@ ${A, B, C, D, E}$. Cost: 14.
 
 ### 5.1 Principles
 
-Dynamic programming (DP) solves problems by:
+[Dynamic programming](/glossary/) (DP) solves problems by:
 
 1. **Overlapping subproblems:** The same subproblems are solved repeatedly.
 2. **Optimal substructure:** The optimal solution contains optimal solutions to subproblems.
@@ -1600,7 +1600,7 @@ Dynamic programming (DP) solves problems by:
 
 | Aspect      | Memoisation (Top-Down)          | Tabulation (Bottom-Up) |
 | ----------- | ------------------------------- | ---------------------- |
-| Approach    | Recursive with cache            | Iterative table fill   |
+| Approach    | Recursive with [cache](/glossary/)            | Iterative table fill   |
 | Order       | Natural recursion order         | Dependency order       |
 | Space       | $O(n)$ stack + $O(n)$ table     | $O(n)$ table only      |
 | Overhead    | Function call overhead          | Minimal                |
@@ -1614,7 +1614,7 @@ Dynamic programming (DP) solves problems by:
 - Use **memoisation** when the subproblem space is sparse (not all subproblems are needed).
 - Use **tabulation** when most subproblems are needed (avoids recursion overhead and stack
   overflow).
-- Both achieve the same asymptotic time complexity.
+- Both achieve the same asymptotic time [complexity](/glossary/).
 
 ### 5.3 Optimal Substructure Proof Technique
 
@@ -1857,7 +1857,7 @@ exists. The number of piles equals the LIS length.
 
 #### 6.1.1 P, NP, and NP-Completeness
 
-**P:** The class of decision problems solvable in polynomial time by a deterministic Turing machine.
+**P:** The class of decision problems solvable in polynomial time by a deterministic [Turing machine](/glossary/).
 
 **NP:** The class of decision problems solvable in polynomial time by a **non-deterministic** Turing
 Machine. Equivalently, problems whose "yes" instances have polynomial-time verifiable certificates.
@@ -1865,7 +1865,7 @@ Machine. Equivalently, problems whose "yes" instances have polynomial-time verif
 **NP-hard:** A problem $A$ is NP-hard if every problem in NP can be reduced to $A$ in polynomial
 Time.
 
-**NP-complete:** A problem is NP-complete if it is in NP and NP-hard.
+**[NP-complete](/glossary/):** A problem is NP-complete if it is in NP and NP-hard.
 
 **Theorem 6.1.** If any NP-complete problem is in P, then P = NP.
 
@@ -2352,7 +2352,7 @@ $\blacksquare$
 
 - Big-O notation classifies growth rates: $O(1)$ < $O(\log n)$ < $O(n)$ < $O(n\log n)$ < $O(n^2)$ <
   $O(2^n)$.
-- Sorting: merge sort and heap sort guarantee $O(n\log n)$; quick sort is $O(n^2)$ worst case but
+- Sorting: merge sort and heap sort guarantee $O(n\log n)$; [quick sort](/glossary/) is $O(n^2)$ worst case but
   $O(n\log n)$ average.
 - Fundamental data structures: arrays ($O(1)$ access), linked lists ($O(1)$ insert/delete), hash
   tables ($O(1)$ average lookup), BSTs ($O(\log n)$ balanced).

@@ -390,7 +390,7 @@ Where $k$ is the **stiffness** (or spring constant) in $\mathrm{N\,m^{-1}}$ and 
 in metres.
 
 Alternatively, $T = \dfrac{\lambda x}{l}$ where $\lambda$ is the **modulus of
-elasticity** and $l$ Is the natural length.
+[elasticity](/glossary/)** and $l$ Is the natural length.
 
 ### 7.2 Elastic potential energy
 

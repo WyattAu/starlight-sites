@@ -13,7 +13,7 @@ sidebar_position: 50
 **Problem:**
 Implement a worker pool that processes jobs concurrently with a fixed number of goroutines.
 
-**Hint:** Use a channel for jobs and a WaitGroup to wait for completion.
+**Hint:** Use a [channel](/glossary/) for jobs and a [WaitGroup](/glossary/) to wait for completion.
 
 ```go
 package main
@@ -54,7 +54,7 @@ func RunWorkerPool(numWorkers, numJobs int) \{
 **Problem:**
 Build a pipeline that generates numbers, squares them, and collects results using channels.
 
-**Hint:** Each stage is a goroutine that reads from an input channel and writes to an output channel.
+**Hint:** Each stage is a [goroutine](/glossary/) that reads from an input channel and writes to an output channel.
 
 ```go
 package main
@@ -97,7 +97,7 @@ func collect(in <-chan int) []int \{
 **Problem:**
 Implement fan-out (multiple workers reading from one channel) and fan-in (merging multiple channels into one).
 
-**Hint:** Use a merge function that spawns goroutines to forward from each input channel.
+**Hint:** Use a merge [function](/glossary/) that spawns goroutines to forward from each input channel.
 
 ```go
 package main
@@ -153,7 +153,7 @@ func fanIn(channels ...<-chan int) <-chan int \{
 **Problem:**
 Use `context.Context` to cancel a long-running goroutine gracefully.
 
-**Hint:** Pass context to goroutines and select on `ctx.Done()`.
+**Hint:** Pass [context](/glossary/) to goroutines and select on `ctx.Done()`.
 
 ```go
 package main

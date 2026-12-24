@@ -22,9 +22,9 @@ categories:
 ## Iterator Categories, Traversal, and Invalidation
 
 Iterators are the glue between containers and algorithms in the C++ standard library. Understanding
-Iterator categories is essential for knowing which algorithms can be used with which containers.
+[Iterator](/glossary/) categories is essential for knowing which algorithms can be used with which containers.
 This section covers the six legacy iterator categories, the C++20 sentinel model, per-container
-Invalidation rules, and algorithm compatibility constraints.
+Invalidation rules, and [algorithm](/glossary/) compatibility constraints.
 
 ### Legacy Iterator Categories
 
@@ -53,7 +53,7 @@ Each category adds capabilities:
 | **LegacyForwardIterator**       | Multi-pass, default-constructible, `it++` returns copy |
 | **LegacyBidirectionalIterator** | `--it`Multi-pass                                       |
 | **LegacyRandomAccessIterator**  | `it + n``it - n``it[n]``&lt;``&gt;``&lt;=``&gt;=`      |
-| **LegacyContiguousIterator**    | Points to contiguous elements (e.g., vector iterators) |
+| **LegacyContiguousIterator**    | Points to contiguous elements (e.g., [vector](/glossary/) iterators) |
 
 </div>
 
@@ -99,8 +99,8 @@ These traits allow algorithms to determine iterator properties at compile time:
 | ------------------- | -------------------------------------------------------- |
 | `difference_type`   | Signed integer type for distance between iterators       |
 | `value_type`        | Type of the element the iterator points to               |
-| `pointer`           | Pointer-to-element type                                  |
-| `reference`         | Reference-to-element type                                |
+| `pointer`           | [Pointer](/glossary/)-to-element type                                  |
+| `reference`         | [Reference](/glossary/)-to-element type                                |
 | `iterator_category` | Legacy category tag (e.g., `random_access_iterator_tag`) |
 
 </div>
@@ -309,7 +309,7 @@ int main() {
 
 ### Why Vector Invalidates All Iterators on Insert
 
-`std::vector` stores elements in a contiguous array. When the capacity is exceeded, the vector
+`std::vector` stores elements in a contiguous [array](/glossary/). When the capacity is exceeded, the vector
 Allocates a new, larger array, copies (or moves) all elements to the new array, and frees the old
 Array. All iterators, pointers, and references to elements in the old array are invalidated because
 the old memory is deallocated.
@@ -414,7 +414,7 @@ int main() {
 
 ### Proxy Iterators
 
-Some containers use **proxy iterators** where `*it` returns a proxy object instead of a reference to
+Some containers use **proxy iterators** where `*it` returns a proxy [object](/glossary/) instead of a reference to
 the actual element. The canonical example is `std::vector<bool>`. Which stores bits packed into Words.
 Dereferencing its iterator returns a temporary proxy object, not a `bool&`:
 
@@ -448,7 +448,7 @@ proxy type rather than requiring a true reference.
 ### Const Iterators vs Non-Const Iterators
 
 Every container provides both `iterator` and `const_iterator` types. The `begin()`/`end()` methods
-have const and non-const overloads:
+have [const](/glossary/) and non-const overloads:
 
 ```cpp
 #include <iostream>
@@ -594,7 +594,7 @@ underlying theory, practical implementation, and key applications.
 
 ## Intuition
 
-Iterators are the universal remote controls of the C++ standard library. Each container provides its own iterator type, but all iterators support the same basic operations: dereference, increment, and comparison. This abstraction lets you write one algorithm that works on any container, the way a universal remote can control any television. The five iterator categories (input, forward, bidirectional, random access, contiguous) describe what operations are available, like the difference between a tape player (forward only) and a CD player (random access).
+Iterators are the universal remote controls of the C++ standard library. Each container provides its own iterator type, but all iterators support the same basic operations: dereference, increment, and comparison. This [abstraction](/glossary/) lets you write one algorithm that works on any container, the way a universal remote can control any television. The five iterator categories (input, forward, bidirectional, random access, contiguous) describe what operations are available, like the difference between a tape player (forward only) and a CD player (random access).
 
 ## Worked Examples
 

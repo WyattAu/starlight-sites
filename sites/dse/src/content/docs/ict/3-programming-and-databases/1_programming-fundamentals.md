@@ -870,7 +870,7 @@ Every flowchart symbol maps directly to pseudocode:
 | -------------------- | -------------------------------------------------------------- |
 | **Trace tables**     | Manually trace through the algorithm recording variable values |
 | **Print statements** | Add OUTPUT statements at key points to inspect variable values |
-| **Dry run**          | Execute the algorithm on paper with sample data                |
+| **Dry run**          | Execute the algorithm on [paper](/glossary/) with sample data                |
 | **Breakpoints**      | Pause execution at specific lines (in an IDE)                  |
 | **Step-through**     | Execute one line at a time, inspecting variables               |
 | **Rubber ducking**   | Explain the code line by line to identify the error            |

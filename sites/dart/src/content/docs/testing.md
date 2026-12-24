@@ -22,7 +22,7 @@ description: "Unit tests validate individual functions, methods, and classes in 
 
 Unit tests validate individual functions, methods, and classes in isolation. They are the fastest
 tests to run, the cheapest to maintain, and the most valuable for catching logic errors early. The
-standard test framework in Dart is the `test` package, which provides a lightweight API inspired by
+standard test framework in [Dart](/glossary/) is the `test` package, which provides a lightweight API inspired by
 other xUnit frameworks.
 
 ### The test Package
@@ -92,7 +92,7 @@ void main() {
 
 ### Matchers
 
-The `expect` function pairs a value with a matcher. Matchers are composable, they can be nested,
+The `expect` [function](/glossary/) pairs a value with a matcher. Matchers are composable, they can be nested,
 combined with `allOf`, `anyOf`and negated with `isNot`.
 
 ```dart
@@ -130,7 +130,7 @@ dart test --reporter json  # JSON output for CI pipelines
 
 ## Mocking
 
-Mocking substitutes real dependencies with test doubles that record interactions and return
+Mocking substitutes real dependencies with test doubles that [record](/glossary/) interactions and return
 programmed responses. This isolates the unit under test from external state, databases, network
 calls, file systems, making tests deterministic and fast.
 
@@ -150,7 +150,7 @@ mockito uses code generation to create mock classes from abstract interfaces. Ge
 dart run build_runner build
 ```
 
-Annotate the class you want to mock:
+Annotate the [class](/glossary/) you want to mock:
 
 ```dart
 import 'package:mockito/annotations.dart';
@@ -183,7 +183,7 @@ void main() {
 ### Programming Responses
 
 `when` and `thenReturn` handle synchronous returns. `thenAnswer` provides access to invocation
-arguments for dynamic responses. `thenThrow` programs exceptions.
+arguments for [dynamic](/glossary/) responses. `thenThrow` programs exceptions.
 
 ```dart
 when(mockRepo.getById(any)).thenAnswer((invocation) async {
@@ -223,7 +223,7 @@ verify(mockRepo.save(argThat(isA<User>())));
 
 ## Widget Testing
 
-Widget tests (component tests in Flutter terminology) render a single widget in a test environment
+[Widget](/glossary/) tests (component tests in Flutter terminology) render a single widget in a test environment
 and verify its behavior, layout, interaction, state changes, without running the full application.
 They are slower than unit tests but orders of magnitude faster than integration tests.
 
@@ -237,7 +237,7 @@ dev_dependencies:
 
 ### WidgetTester and pumpWidget
 
-`WidgetTester` drives the widget lifecycle. `pumpWidget` builds and lays out the widget tree. `pump`
+`WidgetTester` drives the widget lifecycle. `pumpWidget` builds and lays out the [widget tree](/glossary/). `pump`
 advances the clock by one frame.
 
 ```dart
@@ -359,7 +359,7 @@ flutter test integration_test --coverage         # With coverage
 
 ### App-Level Testing Patterns
 
-Integration tests are not limited to UI flows. They can verify deep links, push notification
+Integration tests are not limited to UI flows. They can verify deep links, [push](/glossary/) notification
 handling, background execution, and platform channel communication.
 
 ```dart
@@ -387,7 +387,7 @@ testWidgets('deep link opens correct screen', (tester) async {
 
 Golden tests capture a rendered widget as an image and compare it against a reference image (the
 golden file). Any visual change, intentional or not, fails the test. This catches regressions that
-no amount of logic testing would detect: padding changes, color shifts, font substitutions, layout
+no amount of logic testing would detect: [padding](/glossary/) changes, color shifts, font substitutions, layout
 breaks on different screen sizes.
 
 ### GoldenFileComparator
@@ -444,7 +444,7 @@ and DPI scaling can cause false positives. Strategies to manage flakiness:
 
 - Run golden tests on a single consistent CI environment
 - Use `threshold` to allow a small percentage of pixel difference
-- Isolate goldens from data-dependent rendering (use mock data)
+- [Isolate](/glossary/) goldens from data-dependent rendering (use mock data)
 - Keep golden files in version control so changes are reviewed in diffs
 
 ## Asynchronous Testing
@@ -723,7 +723,7 @@ testWidgets('navigates to detail on tap', (tester) async {
 ## Common Pitfalls
 
 1. **Testing implementation instead of behavior.** If you refactor the internals and tests break,
-   the tests are coupled to implementation. Write tests against the public interface, inputs and
+   the tests are coupled to implementation. Write tests against the public [interface](/glossary/), inputs and
    outputs, not internal method calls. Verify behavior, not mechanics.
 
 2. **Over-mocking.** If every dependency is mocked, tests verify mocks interacting with mocks, not

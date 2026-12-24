@@ -5,7 +5,7 @@ description: "This section provides study materials and resources for 1_translat
 date: 2026-01-01T00:00:00Z
 ---
 
-This section provides study materials and resources for 1_translation. The Compilation Model section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section provides study materials and resources for 1_translation. The [Compilation](/glossary/) Model section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # 1_translation
 

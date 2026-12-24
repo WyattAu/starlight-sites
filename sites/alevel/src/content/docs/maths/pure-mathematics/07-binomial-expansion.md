@@ -1104,7 +1104,7 @@ building a personal test matrix.
 2. Forgetting to check that solutions satisfy the original equation (especially with squaring both
    sides or dividing by variables).
 
-3. Incorrectly applying integration by parts by choosing $u$ and $\frac{dv}{dx}$ the wrong way
+3. Incorrectly applying [integration by parts](/glossary/) by choosing $u$ and $\frac{dv}{dx}$ the wrong way
    around.
 
 4. Rounding too early in multi-step calculations. Carry full precision through and round only the

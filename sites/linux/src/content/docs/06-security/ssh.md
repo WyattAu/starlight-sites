@@ -16,7 +16,7 @@ description: "Study notes for SSH with worked examples, practice problems, and k
 
 ## SSH Protocol Overview
 
-SSH (Secure Shell) protocol version 2 provides encrypted remote login and command execution. The
+[SSH (Secure Shell)](/glossary/) protocol version 2 provides encrypted remote login and command execution. The
 Protocol operates in three layers:
 
 ```mermaid
@@ -30,7 +30,7 @@ flowchart TD
 - TCP connection (default port 22)
 - Server presents host key for verification
 - Key exchange (curve25519-sha256, ecdh-sha2-nistp256, diffie-hellman-group14-sha256)
-- Symmetric encryption (chacha20-poly1305, aes256-gcm)
+- Symmetric [encryption](/glossary/) (chacha20-poly1305, aes256-gcm)
 - MAC / AEAD for integrity
 - Session keys derived from shared secret
 
@@ -45,7 +45,7 @@ flowchart TD
 ### Connection Layer
 
 - Multiplexed channels over a single TCP connection
-- Session channels (shell, exec, subsystem)
+- Session channels ([shell](/glossary/), exec, subsystem)
 - Port forwarding channels
 - X11 forwarding
 - Agent forwarding
@@ -891,7 +891,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. [Systemd](/glossary/) manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding [process](/glossary/) states (running, sleeping, stopped, zombie) helps you diagnose why a [service](/glossary/) is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

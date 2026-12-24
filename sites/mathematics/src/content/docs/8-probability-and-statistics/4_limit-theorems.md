@@ -21,7 +21,7 @@ categories:
 
 ## Limit Theorems
 
-**Tier: F (Foundation), with the U-level proof of the central limit theorem.**
+**Tier: F (Foundation), with the U-level proof of the central [limit](/glossary/) theorem.**
 These two theorems are the reason statistics works. Everything downstream -
 confidence intervals, hypothesis tests, regression, the bootstrap; is an
 application of the law of large numbers or the central limit theorem.
@@ -32,8 +32,8 @@ Attempt these from memory *before* reading.
 
 - State the weak law of large numbers. What does its proof use?
 - How does the strong law differ from the weak law?
-- State the central limit theorem. What mode of convergence does it use?
-- Give a distribution with no mean, and say what that does to the LLN.
+- State the central limit theorem. What mode of [convergence](/glossary/) does it use?
+- Give a distribution with no [mean](/glossary/), and say what that does to the LLN.
 - State the Berry-Esseen bound. What does it give you that the CLT does not?
 
 Check your answers against the text. The distinction between the two
@@ -41,7 +41,7 @@ convergence modes in prompts 2 and 3 is the part most often confused.
 
 ## Motivation: why these two theorems carry the subject
 
-A probability model tells you the distribution of a *single* observation.
+A [probability](/glossary/) model tells you the distribution of a *single* observation.
 Statistics needs to say something about an *average* of many. The two limit
 theorems are the bridge, and they answer different questions:
 
@@ -65,14 +65,14 @@ $$
 $$
 
 *Proof.* Let $S_n = \frac{1}{n}\sum_i X_i$. Then $E[S_n] = \mu$ and
-$\mathrm{Var}(S_n) = \sigma^2/n$. By Chebyshev's inequality,
+$\mathrm{Var}(S_n) = \sigma^2/n$. By Chebyshev's [inequality](/glossary/),
 
 $$
 P(|S_n - \mu| \ge \varepsilon) \le \frac{\mathrm{Var}(S_n)}{\varepsilon^2} = \frac{\sigma^2}{n\varepsilon^2} \to 0.
 \qquad \blacksquare
 $$
 
-**The key idea.** Averaging shrinks the variance by $n$ while leaving the mean
+**The key idea.** Averaging shrinks the [variance](/glossary/) by $n$ while leaving the mean
 alone. That is the whole proof: one inequality, one limit. Chebyshev is doing
 the work, and Chebyshev needs only the second moment; which is why the weak
 law holds under very weak assumptions.
@@ -86,7 +86,7 @@ P\left(\lim_{n \to \infty} \frac{1}{n}\sum_{i=1}^{n} X_i = \mu\right) = 1.
 $$
 
 **In words.** The weak law says: for each fixed $n$, the probability of a bad
-sample is small. The strong law says: along the *single* infinite sequence you
+sample is small. The strong law says: along the *single* infinite [sequence](/glossary/) you
 actually observe, the sample mean eventually gets and stays close. The strong
 law is the statement about the experiment you run; the weak law is a statement
 about each finite stage of it.
@@ -107,7 +107,7 @@ $$
 where $S_n = \sum_i X_i$.
 
 *Proof (characteristic functions).* Let $\varphi_X(t) = E[e^{itX}]$. The
-characteristic function of the standardised sum is
+characteristic [function](/glossary/) of the standardised sum is
 
 $$
 \varphi_n(t) = \left[\varphi_X\left(\frac{t}{\sigma\sqrt{n}}\right)\right]^n
@@ -130,7 +130,7 @@ $$
 \cdot e^{-i\mu t/\sigma} = e^{-t^2/2},
 $$
 
-the characteristic function of $N(0,1)$. By Levy's continuity theorem the
+the characteristic function of $N(0,1)$. By Levy's [continuity](/glossary/) theorem the
 convergence in distribution follows. $\blacksquare$
 
 **The key idea.** The expansion is Taylor to second order. The first-order terms
@@ -213,7 +213,7 @@ within 1%. $\blacksquare$
 total is between 200 and 240.
 
 *Solution.* $E[X_i] = 3.5$, $\mathrm{Var}(X_i) = 35/12$, so $S_{60}$ has mean
-210 and standard deviation $\sqrt{60 \cdot 35/12} = 13.23$:
+210 and [standard deviation](/glossary/) $\sqrt{60 \cdot 35/12} = 13.23$:
 
 $$
 P(200 < S_{60} < 240) = P\left(\frac{-10}{13.23} < Z < \frac{30}{13.23}\right)
@@ -280,9 +280,9 @@ intact.
 ## Extensions
 
 - **Lindeberg-Feller CLT.** Generalises to independent but non-identical
-  variables, requiring the Lindeberg condition: no single variable dominates the
+  variables, requiring the Lindeberg condition: no single [variable](/glossary/) dominates the
   sum.
-- **CLT for proportions.** $\hat p \approx N(p, p(1-p)/n)$; the basis of
+- **CLT for proportions.** $\hat p \approx N(p, p(1-p)/n)$; the [basis](/glossary/) of
   confidence intervals for proportions.
 - **Delta method.** If $\sqrt n(\bar X - \mu) \xrightarrow{d} N(0, \sigma^2)$
   then $\sqrt n(g(\bar X) - g(\mu)) \xrightarrow{d} N(0, [g'(\mu)]^2\sigma^2)$,
@@ -304,7 +304,7 @@ Theory](/10-measure-theory/measures/).
    surely.
 3. (Measure theory.) Show that the Cauchy distribution has no mean, by computing
    $\int |x| \cdot \frac{1}{\pi(1+x^2)} dx$ and showing it diverges.
-4. (Series.) Show that $\sum_n P(|S_n - \mu| > \varepsilon) < \infty$ when
+4. ([Series](/glossary/).) Show that $\sum_n P(|S_n - \mu| > \varepsilon) < \infty$ when
    $\sigma^2 < \infty$, and use Borel-Cantelli to deduce the strong law from the
    weak law plus this.
 5. (Statistics.) The delta method with $g(x) = e^x$ applied to a Poisson mean:
@@ -317,7 +317,7 @@ Theory](/10-measure-theory/measures/).
   the axioms, and why countable additivity is needed for these theorems
 - [Random Variables](/8-probability-and-statistics/random-variables/) -
   characteristic functions and distributions
-- [Measure Theory](/10-measure-theory/measures/); the Lebesgue integral
+- [Measure Theory](/10-measure-theory/measures/); the Lebesgue [integral](/glossary/)
   behind expectation
 - [Posterior Asymptotics](/13-graduate-statistics/posterior-asymptotics-and-bernstein-von-mises/): where these ideas go at research level
 - [How to Use These Notes](/how-to-use/); the method

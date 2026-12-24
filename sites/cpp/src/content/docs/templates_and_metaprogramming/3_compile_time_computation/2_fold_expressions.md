@@ -531,7 +531,7 @@ Fold `(expr1, (expr2, (expr3, ...)))`. The expressions are evaluated in order $e
 from left to right (the innermost expression is evaluated first within each Pair, but the tree
 structure ensures left-to-right sequencing for the comma operator specifically).
 
-**Important caveat:** Do not confuse the comma operator fold with function argument lists. In
+**Important caveat:** Do not confuse the comma operator fold with [function](/glossary/) argument lists. In
 `func(args...)`. The `args...` is a pack expansion, not a fold expression. The comma in a function
 Call separates arguments; it is not the comma operator. The fold `(f(args), ...)` applies the comma
 Operator to evaluate `f(args)` for each `args` element.
@@ -633,7 +633,7 @@ int main() {
 ### Lambda-Based Accumulation Pattern
 
 When you need to accumulate a result across pack elements (beyond what simple operator folds
-Provide), use a lambda that captures a reference to an accumulator:
+Provide), use a lambda that captures a [reference](/glossary/) to an accumulator:
 
 ```cpp
 #include <iostream>
@@ -892,7 +892,7 @@ int main() {
    $a - (b - c)$ (alternating signs).
 
 3. **Comma fold discards values.** The comma operator evaluates for side effects only. If you need
-   to collect values, use a different approach (e.g., initializer list construction, or a lambda
+   to collect values, use a different approach (e.g., initializer [list](/glossary/) construction, or a lambda
    that captures a reference to a container).
 
 4. **Fold over `=` assignment operator.** While supported, assignment folds can be confusing. Prefer
@@ -906,7 +906,7 @@ int main() {
 
 6. **Fold expressions require a pack.** A fold expression must expand a parameter pack. You cannot
    use a fold expression to "fold" over a container's elements (e.g., `(vec[i] + ...)` is not
-   valid). Use `std::accumulate` or a range-based algorithm for runtime containers.
+   valid). Use `std::accumulate` or a range-based [algorithm](/glossary/) for runtime containers.
 
 7. **Operator precedence in complex fold expressions.** The fold expression has lower precedence
    than most operators. If the pack expansion involves operators, parenthesize carefully:
@@ -962,7 +962,7 @@ theory, practical implementation, and key applications.
 
 ## Intuition
 
-Fold expressions reduce a parameter pack using an operator, like folding a map to make it smaller. `(... + args)` sums all arguments by repeatedly applying the plus operator, the way you would add a list of numbers by starting with the first and adding each subsequent number. The beauty is that this happens at compile time, so the compiler generates the optimized code directly rather than running a loop at runtime. It is the compile-time equivalent of inlining every iteration.
+Fold expressions reduce a parameter pack using an operator, like folding a map to make it smaller. `(... + args)` sums all arguments by repeatedly applying the plus operator, the way you would add a list of numbers by starting with the first and adding each subsequent number. The beauty is that this happens at compile time, so the [compiler](/glossary/) generates the optimized code directly rather than running a loop at runtime. It is the compile-time equivalent of inlining every iteration.
 
 ## Worked Examples
 

@@ -587,7 +587,7 @@ Solution: $(-\infty, -2] \cup (-1, 1]$.
 
 ### Showing Working
 
-For inequality problems in DSE Paper 1:
+For inequality problems in DSE [Paper](/glossary/) 1:
 
 1. When solving quadratic inequalities, always find the roots and sketch the parabola or draw a sign
    chart.

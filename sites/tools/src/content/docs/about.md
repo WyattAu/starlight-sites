@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Tools
 
-Wyatt's Notes provides comprehensive study materials for development tools. These notes cover version control, build systems, containerisation, CI/CD pipelines, and developer productivity tools, building the skills needed for efficient software development workflows.
+Wyatt's Notes provides comprehensive study materials for development tools. These notes cover version control, [build](/glossary/) systems, containerisation, CI/CD pipelines, and developer productivity tools, building the skills needed for efficient software development workflows.
 
 ### Why Trust These Resources?
 
@@ -23,8 +23,8 @@ Materials emphasise the practical toolchain knowledge that distinguishes product
 
 - **Version control** with Git workflows and branching strategies
 - **Build tools** covering Make, CMake, Maven, and modern alternatives
-- **Containerisation** with Docker and Kubernetes
-- **CI/CD** covering GitHub Actions, Jenkins, and pipeline design
+- **Containerisation** with [Docker](/glossary/) and [Kubernetes](/glossary/)
+- **CI/CD** covering [GitHub Actions](/glossary/), [Jenkins](/glossary/), and [pipeline](/glossary/) design
 - **Developer tools** including linters, formatters, and debuggers
 
 ### Credentials
@@ -41,7 +41,7 @@ Wyatt develops resources across development tools, programming, and systems admi
 
 Start with Git to build essential version control skills. Each topic progresses from basic usage to advanced workflows. Use the practice problems to develop your toolchain proficiency through hands-on exercises.
 
-Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full network of study resources.
+Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full [network](/glossary/) of study resources.
 
 ## Content Coverage
 

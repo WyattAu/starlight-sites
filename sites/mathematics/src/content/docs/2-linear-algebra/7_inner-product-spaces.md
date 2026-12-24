@@ -26,16 +26,16 @@ Attempt these from memory *before* reading.
   $\langle u, v\rangle = \overline{\langle v, u\rangle}$ rather than plain
   symmetry?
 - Write the norm induced by an inner product.
-- State the Cauchy-Schwarz inequality. What does it let you define?
+- State the Cauchy-Schwarz [inequality](/glossary/). What does it let you define?
 - What is the orthogonal complement of a subspace?
 
 Check your answers against the text. Prompt 2 is the one that matters for
-quantum mechanics: without the conjugate, a complex vector space could not have
+quantum mechanics: without the conjugate, a complex [vector space](/glossary/) could not have
 $\langle v, v\rangle \ge 0$.
 
 ## Motivation: an inner product is the structure you have to *add*
 
-A vector space has no lengths and no angles. You cannot ask whether two vectors
+A [vector](/glossary/) space has no lengths and no angles. You cannot ask whether two vectors
 are perpendicular, because nothing in the eight axioms mentions geometry. That
 is not an oversight -- it is what makes the definition apply to so many things.
 
@@ -67,7 +67,7 @@ The entire theory of fitting data to a model is an orthogonal projection.
 ### 7.1 Definition of an Inner Product
 
 An **inner product** on a vector space $V$ over $F$ (where $F = \mathbb{R}$ or $\mathbb{C}$) is a
-Function $\langle \cdot, \cdot \rangle : V \times V \to F$ satisfying:
+[Function](/glossary/) $\langle \cdot, \cdot \rangle : V \times V \to F$ satisfying:
 
 1. **Conjugate symmetry**:
    $\langle \mathbf{u}, \mathbf{v} \rangle = \overline{\langle \mathbf{v}, \mathbf{u} \rangle}$
@@ -188,7 +188,7 @@ Since each $e_i$ is a scalar multiple of $\mathbf{u}_i$ The spans coincide. $\bl
 
 ### 7.5 Orthogonal Projection
 
-The **orthogonal projection** of $\mathbf{v}$ onto a subspace $W$ with orthonormal basis
+The **orthogonal projection** of $\mathbf{v}$ onto a subspace $W$ with orthonormal [basis](/glossary/)
 ${e_1, \ldots, e_k}$ is
 
 $$
@@ -300,7 +300,7 @@ $\mathbf{v} = 3(1, 0, 1) - (0, 1, 1) \in \mathrm{span}{(1,0,1), (0,1,1)}$. $\bla
 
 ### 7.9 Worked Example: $L^2$ Least Squares Approximation
 
-**Problem.** Find the constant function $c$ (i.e., the best approximation by a degree-0 polynomial)
+**Problem.** Find the constant function $c$ (i.e., the best approximation by a degree-0 [polynomial](/glossary/))
 That minimises $\int_0^1 (e^x - c)^2\,dx$.
 
 <details>
@@ -314,7 +314,7 @@ $\mathrm{proj_W}(f) = \langle f, 1 \rangle \cdot 1 = \left(\int_0^1 e^x\,dx\righ
 
 So the best constant approximation is $c = e - 1 \approx 1.718$.
 
-**Verification:** The error is $e^x - (e-1)$. Expanding $e^x$ as a Taylor series around $x = 1/2$:
+**Verification:** The error is $e^x - (e-1)$. Expanding $e^x$ as a [Taylor series](/glossary/) around $x = 1/2$:
 The constant term is $e^{1/2} \approx 1.649$ But our answer $e - 1 \approx 1.718$ is the
 $L^2$-optimal constant, not the Taylor approximation. The two optimisation criteria differ.
 $\blacksquare$
@@ -325,7 +325,7 @@ $\blacksquare$
 
 An inner product generalises the familiar dot product to abstract vector spaces, including function spaces. It gives you two crucial pieces of information: the length of a vector (via the induced norm) and the angle between vectors (via the inner product value). Without an inner product, you can measure linear structure but not geometric structure.
 
-The Cauchy-Schwarz inequality is the foundation: it says the "correlation" between two vectors is bounded by their lengths, just as the cosine of an angle is bounded between negative one and one. Orthogonal projection is the geometric operation of finding the closest point in a subspace, which generalises the idea of "shadow" from physical light to arbitrary dimensions. The Gram-Schmidt process is the systematic way to build an orthonormal basis, analogous to aligning coordinate axes with the principal directions of your data. In function spaces like $L^2$, the inner product measures how similar two functions are, which is the basis of Fourier analysis and signal processing.
+The Cauchy-Schwarz inequality is the foundation: it says the "[correlation](/glossary/)" between two vectors is bounded by their lengths, just as the cosine of an angle is bounded between negative one and one. Orthogonal projection is the geometric operation of finding the closest point in a subspace, which generalises the idea of "shadow" from physical light to arbitrary dimensions. The Gram-Schmidt process is the systematic way to build an orthonormal basis, analogous to aligning coordinate axes with the principal directions of your data. In function spaces like $L^2$, the inner product measures how similar two functions are, which is the basis of Fourier analysis and signal processing.
 
 ### 7.11 Common Pitfalls
 
@@ -377,7 +377,7 @@ $L^p$ for other $p$.
 ## Where the research frontier is
 
 - **Hilbert spaces.** Completing an inner product space gives a Hilbert space,
-  and everything finite-dimensional carries over except compactness of the unit
+  and everything finite-dimensional carries over except [compactness](/glossary/) of the unit
   ball. That is the boundary crossed on the [functional analysis
   track](/11-functional-analysis/normed-spaces-and-banach-spaces/).
 - **Numerical stability of Gram-Schmidt.** The classical algorithm is
@@ -413,7 +413,7 @@ Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/) and
    third vector changes when the first is rescaled.
 4. (Least squares.) Show that the least-squares solution of $Ax = b$ solves the
    normal equations $A^TAx = A^Tb$, by writing $b$ as its projection onto the
-   column space plus an orthogonal remainder.
+   [column space](/glossary/) plus an orthogonal remainder.
 5. (Quantum mechanics.) Show that the Born rule
    $P(a_n) = |\langle a_n|\psi\rangle|^2$ is a statement about orthogonal
    projection, and explain why probabilities must be projection norms rather
@@ -426,7 +426,7 @@ Spaces](/11-functional-analysis/inner-product-spaces-and-hilbert-spaces/) and
 
 - **[Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/)**: The spectral theorem for symmetric matrices guarantees an orthonormal eigenbasis, which is an inner product space concept.
 - **[Vectors and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/)**: Inner product spaces are vector spaces equipped with an inner product that generalises the dot product.
-- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD decomposes a matrix using orthonormal bases derived from inner products on $A^T A$ and $AA^T$.
+- **[Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/)**: The SVD decomposes a [matrix](/glossary/) using orthonormal bases derived from inner products on $A^T A$ and $AA^T$.
 :::
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

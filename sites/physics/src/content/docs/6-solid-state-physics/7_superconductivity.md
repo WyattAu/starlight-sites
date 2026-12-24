@@ -34,7 +34,7 @@ to persist for years without decay.
 
 The Meissner effect is stranger. Bring a magnet near a superconductor and the
 superconductor pushes back, levitating the magnet. That is not simply "zero
-resistance" doing its work: a perfect conductor would *freeze in* whatever field
+resistance" doing its [work](/glossary/): a perfect conductor would *freeze in* whatever field
 was present when it cooled, because with $\rho = 0$ the flux through a loop cannot
 change. A superconductor does the opposite -- it expels the field regardless of
 history. Expulsion is a thermodynamic statement about the ground state, and that
@@ -46,7 +46,7 @@ $\rho = 0$.
 Discovered by Onnes in 1911, in mercury at $T_c = 4.2\,\mathrm{K}$.
 
 1. **Zero resistance.** $\rho = 0$ for $T < T_c$.
-2. **Meissner effect.** Magnetic flux is expelled from the interior:
+2. **Meissner effect.** [Magnetic flux](/glossary/) is expelled from the interior:
    $\mathbf{B} = 0$ inside for $T < T_c$ and $B < B_c$.
 3. **Critical field.** Superconductivity is destroyed above
    $B_c(T) = B_c(0)\big[1 - (T/T_c)^2\big]$.
@@ -75,7 +75,7 @@ $$
 \nabla \times \mathbf{J}_s = -\frac{n_s e^2}{m_e}\,\mathbf{B}.
 $$
 
-The first is Newton's second law for carriers that never scatter:
+The first is [Newton's second law](/glossary/) for carriers that never scatter:
 $m_e\,\partial\mathbf{v}/\partial t = -e\mathbf{E}$ with $\mathbf{J}_s = -n_s e\mathbf{v}$.
 The second is the one that carries new physics, and it is *assumed*, not derived
 from $\rho = 0$. To see that the two are genuinely different, take the first

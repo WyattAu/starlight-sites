@@ -127,9 +127,9 @@ CompTIA (Computing Technology Industry Association) offers vendor-neutral certif
 
 ### Practice and Review
 
-- Flashcards: CompTIA A+
-- Flashcards: CompTIA Network+
-- Flashcards: CompTIA Security+
+- Flashcards: [CompTIA A+](/glossary/)
+- Flashcards: [CompTIA Network+](/glossary/)
+- Flashcards: [CompTIA Security+](/glossary/)
 - Practice Questions: A+
 - Practice Questions: Network+
 - Practice Questions: Security+
@@ -200,7 +200,7 @@ Beyond the major vendors, several other certifications are valuable in specific 
 ### Topic Notes
 
 - Google Cloud Certifications -- GCP Associate Cloud Engineer, Professional Cloud Architect
-- [Kubernetes (CKA/CKAD)](https://tools.wyattau.com/kubernetes-docker/) -- Certified Kubernetes Administrator and Application Developer
+- [Kubernetes (CKA/CKAD)](https://tools.wyattau.com/kubernetes-docker/) -- Certified [Kubernetes](/glossary/) Administrator and Application Developer
 - Terraform (HashiCorp) -- HashiCorp Certified Terraform Associate
 - ITIL -- IT service management certifications
 - Certified Information Systems Security Professional (CISSP) -- the premier cybersecurity certification
@@ -241,7 +241,7 @@ Choosing the right certification depends on your career goals, current skills, a
 
 - **Entry:** CompTIA Security+
 - **Intermediate:** CompTIA CySA+ or Cisco CCNP Security
-- **Advanced:** CISSP or CompTIA PenTest+
+- **Advanced:** CISSP or [CompTIA PenTest+](/glossary/)
 - **Expert:** CISSP, CISM, or CISA
 
 ### DevOps and Cloud Native Path

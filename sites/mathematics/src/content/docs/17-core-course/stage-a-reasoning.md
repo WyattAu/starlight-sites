@@ -15,7 +15,7 @@ description: "The course's foundation, built by guided rediscovery with no numbe
 
 **The Defect.** The books say "clearly" where you see no argument. The
 conclusion you draw is that proof is a talent you lack. It is not. A
-proof is a finite sequence of statements in which every line is declared
+proof is a finite [sequence](/glossary/) of statements in which every line is declared
 up front or licensed by earlier lines. This page does not hand you that
 definition. You will build it, alongside everything else on this page:
 each formal name arrives only *after* you have constructed the thing it
@@ -101,7 +101,7 @@ F, and a derivation of a contradiction from $\neg P$ licenses a proof
 of $P$. Adopted, not proved; recorded in the course map's axiom table;
 every later use is flagged.
 
-**Definition (quantifiers).** For a domain $D$ and proposition
+**Definition (quantifiers).** For a [domain](/glossary/) $D$ and proposition
 $P(x)$:
 
 - $\forall x \in D,\ P(x)$ := for every $x \in D$, $P(x)$ holds.
@@ -594,7 +594,7 @@ The trap is proving antisymmetry by obvious: without extensionality -- two sets 
 
 ## 4. Functions: Relations with Two Extra Laws
 
-**Definition.** $f \subseteq S \times T$ is a function $S \to T$
+**Definition.** $f \subseteq S \times T$ is a [function](/glossary/) $S \to T$
 when:
 
 - **total**: $\forall x \in S\ \exists y \in T,\ (x, y) \in f$;
@@ -742,7 +742,7 @@ The premise licenses a witness $y$ *for each $x$*, possibly
 different per $x$: write it $y = m(x)$, the mother of $x$. "Since
 $x$ was arbitrary" generalises over $x$ while $y = m(x)$ depends on
 it: the licence for universal introduction demands the witness be
-independent of the generalised variable. The rule:
+independent of the generalised [variable](/glossary/). The rule:
 $\forall x\ \exists y\ R(x, y)$ licenses $\forall x\ R(x, m(x))$,
 never $\exists y\ \forall x\ R(x, y)$.
 

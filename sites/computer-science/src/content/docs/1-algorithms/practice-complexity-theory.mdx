@@ -10,14 +10,14 @@ import PracticeProblem from '@components/PracticeProblem';
 
 ## Complexity Theory -- Practice Problems
 
-10 MCQ questions covering Big-O notation, complexity classes (P, NP, NP-complete), polynomial-time
+10 MCQ questions covering Big-O notation, [complexity](/glossary/) classes (P, NP, [NP-complete](/glossary/)), polynomial-time
 reductions, Cook's theorem, and approximation algorithms. Select an option to check your answer.
 
 ## Intuition
 
 **Sorting problems into difficulty bins:** Complexity classes are like sorting problems into difficulty bins, P problems are easy (solvable quickly), NP problems are easy to check (even if hard to solve), and NP-complete problems are the hardest in NP. NP-hard problems are at least as hard as NP-complete.
 
-**Why it matters:** Complexity theory tells you when to keep looking for a fast algorithm and when to accept that one probably doesn't exist. It guides real engineering decisions, from cryptography (we rely on factoring being hard) to AI planning (we use approximations for NP-hard problems).
+**Why it matters:** Complexity theory tells you when to keep looking for a fast [algorithm](/glossary/) and when to accept that one probably doesn't exist. It guides real engineering decisions, from cryptography (we rely on factoring being hard) to AI planning (we use approximations for NP-hard problems).
 
 **The key insight:** NP doesn't mean "hard to solve", it means "easy to verify." The million-dollar question is whether P = NP, which would mean every efficiently verifiable problem is also efficiently solvable.
 
@@ -33,7 +33,7 @@ reductions, Cook's theorem, and approximation algorithms. Select an option to ch
 
 ## Common Mistakes
 
-**Confusing decidability with complexity:** Decidable means a Turing machine halts on all inputs. Complexity classes (P, NP) describe how efficiently problems are solved. Don't confuse the two concepts.
+**Confusing decidability with complexity:** Decidable means a [Turing machine](/glossary/) halts on all inputs. Complexity classes (P, NP) describe how efficiently problems are solved. Don't confuse the two concepts.
 
 **Assuming NP-complete means unsolvable:** NP-complete problems can be solved, just not in polynomial time (unless P = NP). They're hard but not impossible.
 

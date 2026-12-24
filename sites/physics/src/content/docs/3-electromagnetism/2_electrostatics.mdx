@@ -14,13 +14,13 @@ import DesmosGraph from "@components/DesmosGraph";
 
 ### 2.1 Coulomb's Law and the Electric Field
 
-**Coulomb's Law:** The force between two point charges $q_1$ and $q_2$ separated by distance $r$:
+**[Coulomb's Law](/glossary/):** The force between two point charges $q_1$ and $q_2$ separated by distance $r$:
 
 $$
 \mathbf{F} = \frac{1}{4\pi\varepsilon_0} \frac{q_1 q_2}{r^2} \hat{\mathbf{r}}
 $$
 
-The **electric field** due to a point charge $q$ at position $\mathbf{r}$:
+The **[electric field](/glossary/)** due to a point charge $q$ at position $\mathbf{r}$:
 
 $$
 \mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0} \frac{q}{|\mathbf{r}|^2} \hat{\mathbf{r}}
@@ -37,7 +37,7 @@ individual Fields.
 **Example: Infinite plane of charge** with surface charge density $\sigma$.
 
 Choose a Gaussian "pillbox" of area $A$ straddling the plane. By symmetry, $\mathbf{E}$ is
-Perpendicular to the plane. Gauss's law:
+Perpendicular to the plane. [Gauss's law](/glossary/):
 
 $$
 2EA = \frac{\sigma A}{\varepsilon_0} \implies E = \frac{\sigma}{2\varepsilon_0}
@@ -321,7 +321,7 @@ $$
 \rho_b = -\nabla \cdot \mathbf{P}, \quad \sigma_b = \mathbf{P} \cdot \hat{\mathbf{n}}
 $$
 
-**The displacement field** $\mathbf{D}$ is defined as:
+**The [displacement](/glossary/) field** $\mathbf{D}$ is defined as:
 
 $$
 \mathbf{D} = \varepsilon_0 \mathbf{E} + \mathbf{P}
@@ -503,7 +503,7 @@ $$
 Two limits test it. Charge close to the surface, $a = R + s$ with $s \ll R$: the gap becomes
 roughly $2Rs$ and $F$ reduces to $-q^2/(4\pi\varepsilon_0(2s)^2)$, the plane result --
 locally, a sphere is a plane. Charge far away, $a \gg R$: $F$ falls to
-$-Rq^2/(4\pi\varepsilon_0 a^3)$, one power of $1/a$ beyond Coulomb -- the pull of the induced
+$-Rq^2/(4\pi\varepsilon_0 a^3)$, one [power](/glossary/) of $1/a$ beyond Coulomb -- the pull of the induced
 dipole on its source.
 
 Variants are bookkeeping once uniqueness is in hand. An **isolated neutral** sphere keeps the
@@ -517,7 +517,7 @@ boundary.
 
 **Where images fail.** The method is a search for a small set of charges that makes $V$
 constant on the entire boundary, and most boundaries admit no such set. Plane, sphere,
-infinite cylinder (with line-image charges), and a short list of wedge angles work; a point
+infinite cylinder (with line-image charges), and a short list of wedge angles [work](/glossary/); a point
 charge near a grounded cube does not, because no finite battery of images is constant on six
 perpendicular planes at once. Superposing whole image solutions also quietly assumes grounded
 boundaries: nonzero constant boundary values need the supplementary central charges above,
@@ -638,7 +638,7 @@ Griffiths closes his fourth chapter by making the two meet. What remains is the 
 physical object (the atom-scale unit of polarization) and the boundary-value program run
 with dielectrics on the boundary instead of conductors.
 
-**Torque and energy in a uniform field.** A dipole $\mathbf{p}$ in a uniform field
+**[Torque](/glossary/) and energy in a uniform field.** A dipole $\mathbf{p}$ in a uniform field
 $\mathbf{E}$ feels equal and opposite forces $q\mathbf{E}$ and $-q\mathbf{E}$ on its two
 charges: no net force, but a couple whose torque is
 
@@ -966,7 +966,7 @@ Electrostatics studies how stationary charges create electric fields and potenti
 **Mistake 1: Using Gauss's law when the symmetry is insufficient**
 Gauss's law is always true, but it is only useful for computing $\mathbf{E}$ when the charge distribution has sufficient symmetry (spherical, cylindrical, or planar) to pull $E$ out of the integral. Applying it to asymmetric distributions without the symmetry argument gives an integral equation that cannot be solved analytically.
 
-**Mistake 2: Confusing the potential of a point charge with the potential energy**
+**Mistake 2: Confusing the potential of a point charge with the [potential energy](/glossary/)**
 The electric potential $V = q/(4\pi\varepsilon_0 r)$ is the potential energy per unit charge, not the total energy. To find the energy of a system of charges, you must compute $U = \frac{1}{2}\sum_i q_i V_i$ or equivalently $U = \frac{1}{2}\int \rho V\, d^3\mathbf{r}$. The factor of $\frac{1}{2}$ avoids double-counting.
 
 **Mistake 3: Assuming the electric field is continuous across a charged surface**
@@ -976,7 +976,7 @@ The normal component of $\mathbf{E}$ is discontinuous across a surface charge de
 
 1. (E) A charge $q = 1\,\mu\text{C}$ sits $d = 5\,\text{cm}$ above a grounded conducting plane. Compute the force on the charge via the method of images, and state its direction.
 2. (M) Derive Poisson's equation $\nabla^2 V = -\rho/\varepsilon_0$ in two moves from $\mathbf{E} = -\nabla V$ and Gauss's law, and state what the equation becomes in charge-free regions.
-3. (M) A coaxial cable has inner radius $a$, outer radius $b$, charge $\lambda$ per length. Compute $E(r)$ by Gauss's law, integrate to get $V(a) - V(b)$, and derive the capacitance per length $C/L = 2\pi\varepsilon_0/\ln(b/a)$.
+3. (M) A coaxial cable has inner radius $a$, outer radius $b$, charge $\lambda$ per length. Compute $E(r)$ by Gauss's law, integrate to get $V(a) - V(b)$, and derive the [capacitance](/glossary/) per length $C/L = 2\pi\varepsilon_0/\ln(b/a)$.
 4. (M) Classify boundary-value problems: which data determine a unique solution (fixed $V$, fixed $\partial V/\partial n$, both)? When does the Neumann problem have a solution at all, and what freedom remains in it?
 5. (M) Trap: a student computes the field inside the metal of the grounded plane using the image charge. Decide what went wrong, and state where the image method is valid and what the physical charge distribution inside the conductor is.
 6. (H) Prove the Dirichlet uniqueness theorem in three lines with Green's first identity: assume two solutions, form $U = V_1 - V_2$, and conclude $U \equiv 0$.
@@ -1008,7 +1008,7 @@ value pins that constant at zero. **7.** Gauss for $\mathbf{D}$ with $\rho_f = 0
 
 - **[Maxwell's Equations](/3-electromagnetism/maxwell-s-equations/)**: Electrostatics provides the static electric field solutions that form two of Maxwell's four equations.
 - **[Potentials and Gauge Transformations](/3-electromagnetism/potentials-and-gauge-transformations/)**: The electric potential introduced here is the scalar potential used in the general gauge theory framework.
-- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: Electrostatics is the zero-velocity limit of the full electrodynamics theory developed in the next chapter.
+- **[Electrodynamics](/3-electromagnetism/electrodynamics/)**: Electrostatics is the zero-[velocity](/glossary/) limit of the full electrodynamics theory developed in the next chapter.
 
 ## References
 

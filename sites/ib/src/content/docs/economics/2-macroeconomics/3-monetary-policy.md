@@ -575,7 +575,7 @@ The deflation spiral was amplified by bank failures (over 9,000 US banks failed 
 1. **Quantitative easing (QE):** large-scale asset purchases by the central bank to lower long-term
    interest rates and increase the money supply, even when short-term rates are at the ZLB
 2. **Inflation targeting with overshoot:** committing to achieve an inflation target above zero
-   (e.g., 2%) to manage expectations and prevent deflationary psychology
+   (e.g., 2%) to manage expectations and prevent deflationary [psychology](/glossary/)
 3. **Fiscal expansion:** government spending increases aggregate demand directly, bypassing the
    monetary transmission mechanism
 4. **Negative interest rates:** charging banks for holding excess reserves, encouraging lending

@@ -16,7 +16,7 @@ description: "Estimation theory: bias and variance, the Cramer-Rao bound from Ca
 }
 </script>
 
-An estimator is a rule that turns data into a guess at a parameter. Decision
+An estimator is a rule that turns data into a guess at a [parameter](/glossary/). Decision
 theory asked what "good" means; this page asks what is *achievable*. Two
 questions organise it. How good can any unbiased estimator be?; answered by the
 Cramér–Rao bound, proved from Cauchy–Schwarz. And how good is the estimator
@@ -24,13 +24,13 @@ everyone uses?; answered for maximum likelihood by consistency and asymptotic
 normality, with the proof sketched through the same local-asymptotic machinery
 the Bernstein–von Mises theorem used.
 
-The page closes with the EM algorithm, the workhorse of latent-variable models,
+The page closes with the EM [algorithm](/glossary/), the workhorse of latent-variable models,
 with its monotonicity property proved; the guarantee that makes it safe to run
 and the reason it can stall.
 
 ## Intuition
 
-Estimation is target shooting. **Bias** is how far the shots' centre sits from
+Estimation is target shooting. **[Bias](/glossary/)** is how far the shots' centre sits from
 the bullseye; **variance** is how tightly they cluster. An unbiased estimator
 with huge variance loses to a slightly biased one with tiny variance; which is
 why regularised estimators (ridge, shrinkage, priors) beat "unbiased" ones, and
@@ -38,7 +38,7 @@ why the bias–variance decomposition is not a slogan but the definition of mean
 squared error rearranged.
 
 The Cramér–Rao bound then says the target has a floor: no unbiased estimator can
-be tighter than a quantity set by the model's Fisher information. If your
+be tighter than a quantity set by the [model](/glossary/)'s Fisher information. If your
 estimator attains the floor, stop optimising. If it does not, either the model
 hasn't enough information or the estimator is improvable.
 

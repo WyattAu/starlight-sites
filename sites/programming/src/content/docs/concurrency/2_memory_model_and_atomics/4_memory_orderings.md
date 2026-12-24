@@ -21,8 +21,8 @@ categories:
 
 ## Memory Orderings: Relaxed, Acquire/Release, Sequentially Consistent
 
-This section covers the `std::memory_order` enum values, relaxed ordering, acquire/release
-Semantics, sequentially consistent ordering, a producer-consumer example with acquire/release, a
+This section covers the `std::memory_order` [enum](/glossary/) values, relaxed ordering, acquire/release
+[Semantics](/glossary/), sequentially consistent ordering, a producer-consumer example with acquire/release, a
 Cross-architecture comparison table, and fence operations.
 
 ## `memory_order` Enum
@@ -31,7 +31,7 @@ The `std::memory_order` enum [N4950 §31.7.5] defines six values:
 
 <div class="table-wrap">
 
-| Value                  | Constant               | Ordering Guarantee                            |
+| Value                  | [Constant](/glossary/)               | Ordering Guarantee                            |
 | ---------------------- | ---------------------- | --------------------------------------------- |
 | `memory_order_relaxed` | $\emptyset$            | No ordering                                   |
 | `memory_order_consume` | dependency-ordered     | Data dependency on loaded value               |
@@ -100,7 +100,7 @@ and stores Use `stlr` (or `ldr`/`str` with `relaxed` semantics depending on the 
 
 ### When Relaxed Is Insufficient: The Message Passing Idiom
 
-Relaxed atomics are insufficient when one thread writes data and another thread reads it based on a
+Relaxed atomics are insufficient when one [thread](/glossary/) writes data and another thread reads it based on a
 Flag. Without ordering constraints, the reader may see the flag set but read stale data:
 
 ```cpp
@@ -126,7 +126,7 @@ void reader() {
 
 ## Acquire/Release Ordering
 
-**Acquire** semantics [N4950 §31.7.5] prevent memory operations **after** the atomic operation from
+**Acquire** semantics [N4950 §31.7.5] prevent memory operations **after** the [atomic operation](/glossary/) from
 Being reordered **before** it:
 
 $$
@@ -356,7 +356,7 @@ Multi-core systems.
 
 <div class="table-wrap">
 
-| Operation       | x86                  | ARMv8            | POWER8                    | Compiler Barrier Only |
+| Operation       | x86                  | ARMv8            | POWER8                    | [Compiler](/glossary/) Barrier Only |
 | --------------- | -------------------- | ---------------- | ------------------------- | --------------------- |
 | `relaxed` load  | `mov`                | `ldar`           | `ld`                      | No                    |
 | `relaxed` store | `mov`                | `stlr`           | `st`                      | No                    |
@@ -446,7 +446,7 @@ A release fence `F` synchronizes-with an acquire fence `G` if:
 
 1. There exists an atomic store `A` sequenced-before `F`.
 2. There exists an atomic load `B` sequenced-after `G`.
-3. `A` stores to the same atomic variable `X` that `B` loads from.
+3. `A` stores to the same atomic [variable](/glossary/) `X` that `B` loads from.
 4. `B` reads the value written by `A` or a value written after `A` in the modification order of `X`.
 
 This is more complex than direct acquire/release on atomic operations and is why fences are
@@ -535,7 +535,7 @@ be used on both the flag AND the data must be sequenced-before the release / aft
 
 ### Pitfall 3: seq_cst Does Not Prevent All Surprises
 
-`memory_order_seq_cst` prevents the store-buffering problem but does not prevent other concurrency
+`memory_order_seq_cst` prevents the store-buffering problem but does not prevent other [concurrency](/glossary/)
 Issues like lost updates. A `seq_cst` `fetch_add` is still needed for atomic increments; a plain
 `seq_cst` load-modify-store sequence is not atomic:
 

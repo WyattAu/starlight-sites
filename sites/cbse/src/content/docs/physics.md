@@ -22,10 +22,10 @@ categories:
 
 ## Overview
 
-This guide covers the **CBSE Class 11 and 12 Physics** syllabus (NCERT). It is organised by topic
+This guide covers the **CBSE [Class 11](/glossary/) and 12 Physics** syllabus (NCERT). It is organised by topic
 with key concepts, equations, and exam-focused advice.
 
-The CBSE Class 12 Physics board exam carries **70 marks** (theory) + **30 marks** (practical). The
+The CBSE [Class 12](/glossary/) Physics board exam carries **70 marks** (theory) + **30 marks** (practical). The
 theory paper includes MCQs, very-short-answer (1-mark), short-answer (2-3 marks), and long-answer
 (5-mark) questions. Numerical problems carry approximately 15--20 marks.
 
@@ -251,7 +251,7 @@ $$
 V = IR
 $$
 
-**Resistivity:** $R = \rho\frac{L}{A}$
+**[Resistivity](/glossary/):** $R = \rho\frac{L}{A}$
 
 **Temperature dependence:** $R_T = R_0[1 + \alpha(T - T_0)]$
 

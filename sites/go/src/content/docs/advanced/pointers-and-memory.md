@@ -20,7 +20,7 @@ categories:
 
 ## Pointer Basics
 
-Go has pointers, but no pointer arithmetic (except via `unsafe`). Pointers hold the memory address
+Go has pointers, but no [pointer](/glossary/) arithmetic (except via `unsafe`). Pointers hold the memory address
 of a value.
 
 ```go
@@ -33,7 +33,7 @@ fmt.Println(x)  // 100
 
 ### Zero Value
 
-The zero value of a pointer is `nil`. Dereferencing a nil pointer panics:
+The [zero value](/glossary/) of a pointer is `nil`. Dereferencing a nil pointer panics:
 
 ```go
 var p *int
@@ -73,7 +73,7 @@ Variable.
 
 ## Struct Pointers
 
-Pointer to a struct field:
+Pointer to a [struct](/glossary/) field:
 
 ```go
 type Person struct {
@@ -112,7 +112,7 @@ fmt.Println(alice.Age) // 31 -- changed
 ## Escape Analysis
 
 The Go compiler uses escape analysis to determine whether a variable can live on the stack or must
-be allocated on the heap. A variable "escapes" if it is reachable after the function returns.
+be allocated on the heap. A variable "escapes" if it is reachable after the [function](/glossary/) returns.
 
 ### What Causes Heap Allocation
 
@@ -120,10 +120,10 @@ A variable escapes to the heap when:
 
 1. Its address is returned from a function
 2. It is stored in a variable that outlives the function (e.g., a global, a pointer stored in a
-   struct field, a closure capture)
-3. It is passed to an interface value
+   struct field, a [closure](/glossary/) capture)
+3. It is passed to an [interface](/glossary/) value
 4. It is too large for the stack (implementation-defined, > a few MB)
-5. It is referenced by a goroutine that may outlive the function
+5. It is referenced by a [goroutine](/glossary/) that may outlive the function
 
 ```go
 func escapes() *int {
@@ -182,7 +182,7 @@ Extremely deep recursion (millions of frames) may exhaust memory.
 
 ## The unsafe Package
 
-The `unsafe` package provides operations that bypass Go's type safety. It should be used sparingly
+The `unsafe` [package](/glossary/) provides operations that bypass Go's type safety. It should be used sparingly
 and only when interfacing with C or implementing low-level data structures.
 
 ### Pointer Arithmetic
@@ -259,7 +259,7 @@ Pointers can also be compared to `nil`.
 1. **Dereferencing nil pointers.** Always check for nil before dereferencing, or ensure the pointer
    is initialized.
 
-2. **Returning slice that references stack-escaped data.** Slicing a local array and returning the
+2. **Returning [slice](/glossary/) that references stack-escaped data.** Slicing a local [array](/glossary/) and returning the
    slice escapes the array to the heap. This is handled correctly by the compiler but may surprise
    programmers expecting stack-only behavior.
 

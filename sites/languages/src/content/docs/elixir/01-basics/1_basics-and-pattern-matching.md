@@ -442,7 +442,7 @@ true
 
 ## Pattern Matching
 
-Pattern matching is one of the most powerful features in Elixir. The `=` operator is not assignment
+[Pattern matching](/glossary/) is one of the most powerful features in Elixir. The `=` operator is not assignment
 -- it is a match operator. The left side is a pattern; the right side is a value. If the pattern
 matches the value, any unbound variables in the pattern are bound.
 

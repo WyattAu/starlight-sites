@@ -23,12 +23,12 @@ and closes with a self-test.
 
 Everything in accounting follows from these:
 
-1. **The accounting equation**: Assets = Liabilities + Equity. What the entity controls equals
+1. **The [accounting equation](/glossary/)**: Assets = Liabilities + [Equity](/glossary/). What the entity controls equals
    the claims against it. An invariant; true after every properly recorded event, not just at
    the end.
-2. **Double entry**: every transaction posts equal debits and credits across at least two
+2. **[Double entry](/glossary/)**: every transaction posts equal debits and credits across at least two
    accounts. This is the *mechanism* that preserves the invariant transaction by transaction.
-3. **The accrual principle**: revenue when earned, expenses when incurred; cash timing is not
+3. **The [accrual principle](/glossary/)**: revenue when earned, expenses when incurred; cash timing is not
    recognition timing. This is why the books differ from the bank statement, and why adjusting
    entries exist.
 
@@ -71,7 +71,7 @@ When you can answer both for any number, you understand the entry.
    touch? (§1, facts 1–2; an asset up, equity up: both sides grow by 500.)
 3. A running balance shows 4,200 after a row whose In was 1,500 and Out was 2,300. What was the
    previous balance? (§2; 4,200 = previous + 1,500 − 2,300 → previous = 5,000.)
-4. Why is the trial balance not proof the books are right? (§2's checking has limits; it
+4. Why is the [trial balance](/glossary/) not proof the books are right? (§2's checking has limits; it
    verifies equal totals, not correct classification; a debit posted to the wrong account still
    balances.)
 
@@ -89,7 +89,7 @@ Three distinctions that prevent the first week's confusion: **receivable vs paya
 owed TO the entity vs owed BY it; receivables are assets, payables are liabilities);
 **expense vs expenditure** (the recognition of a cost when incurred vs the cash payment -
 they can happen in different periods); **profit vs cash** (net income is accrual-based and
-never equals the change in the bank balance; the cash flow statement exists precisely because
+never equals the change in the bank balance; the [cash flow statement](/glossary/) exists precisely because
 of this).
 
 The [Foundations track](/1-foundations/) defines each at its point of use; the

@@ -21,15 +21,15 @@ categories:
 
 ## Inheritance, Object Slicing, and Virtual Destructors
 
-Inheritance allows derived classes to extend base classes, but copying polymorphic objects by value
-Causes **object slicing** -- the derived portion is discarded. This section covers single and
-Multiple inheritance, object slicing, virtual destructors, pure virtual functions, and interface
+[Inheritance](/glossary/) allows derived classes to extend base classes, but copying polymorphic objects by value
+Causes **[object](/glossary/) slicing** -- the derived portion is discarded. This section covers single and
+Multiple inheritance, object slicing, virtual destructors, pure virtual functions, and [interface](/glossary/)
 Conventions.
 
 ## 2.1 Single and Multiple Inheritance
 
-A derived class inherits from one or more base classes [N4950 S11.7]. Each base class subobject is
-Laid out in memory according to the inheritance graph.
+A derived [class](/glossary/) inherits from one or more base classes [N4950 S11.7]. Each base class subobject is
+Laid out in memory according to the inheritance [graph](/glossary/).
 
 **Single inheritance:** The derived class extends the base by appending its own members after the
 Base subobject. Only one vptr is needed (shared with the base).
@@ -76,7 +76,7 @@ int main() {
 ```
 
 :::note
-`C` object -- they point to the respective base subobjects. The compiler generates **thunks** (small
+`C` object -- they point to the respective base subobjects. The [compiler](/glossary/) generates **thunks** (small
 Adjustment stubs) to correct the `this` pointer when dispatching virtual calls through non-primary
 Bases.
 :::
@@ -95,7 +95,7 @@ Derived-class members are not copied, and the vptr is set to the base class"s vt
 
 ### Proof That Slicing Loses the Dynamic Type
 
-Let `B` be a base class with virtual function `f`And `D` be a derived class that overrides `f`. Let
+Let `B` be a base class with virtual [function](/glossary/) `f`And `D` be a derived class that overrides `f`. Let
 `d` be an object of type `D`. Consider the copy `B b = d;`.
 
 1. The copy constructor of `B` is called (the static type of `b` is `B`).
@@ -236,12 +236,12 @@ Rectangle: area=20
 
 <div class="table-wrap">
 
-| Approach                                           | Syntax                                    | Ownership | Slicing Safe          |
+| Approach                                           | [Syntax](/glossary/)                                    | Ownership | Slicing Safe          |
 | -------------------------------------------------- | ----------------------------------------- | --------- | --------------------- |
-| `std::vector&lt;std::unique_ptr&lt;Base&gt;&gt;`   | Heap allocation, unique ownership         | Yes       | Yes                   |
+| `std::vector&lt;std::unique_ptr&lt;Base&gt;&gt;`   | [Heap](/glossary/) allocation, unique ownership         | Yes       | Yes                   |
 | `std::vector&lt;std::shared_ptr&lt;Base&gt;&gt;`   | Heap allocation, shared ownership         | Yes       | Yes                   |
 | `std::vector&lt;Base*&gt;`                         | Raw pointers (manual lifetime)            | Manual    | Yes                   |
-| `std::vector&lt;std::variant&lt;A, B, C&gt;&gt;`   | Stack allocation, type-indexed            | Yes       | Yes (not polymorphic) |
+| `std::vector&lt;std::variant&lt;A, B, C&gt;&gt;`   | [Stack](/glossary/) allocation, type-indexed            | Yes       | Yes (not polymorphic) |
 | `std::vector&lt;polymorphic_value&lt;Base&gt;&gt;` | Proposed `std::polymorphic_value` (C++26) | Yes       | Yes                   |
 
 </div>
@@ -329,7 +329,7 @@ Construction.
 ## 2.5 Pure Virtual Functions and Abstract Classes
 
 A **pure virtual function** is declared using the `= 0` syntax [N4950 S13.4.4]. A class with at
-least one pure virtual function is an **abstract class** -- it cannot be instantiated directly.
+least one pure virtual function is an **[abstract class](/glossary/)** -- it cannot be instantiated directly.
 
 ```cpp
 #include <iostream>
@@ -522,7 +522,7 @@ scanning
 With virtual inheritance, `Device` becomes a **virtual base**, and the most-derived class
 (`PrintScanner_Good`) is responsible for constructing it. The compiler generates a hidden vbase
 Pointer (stored in the vtable or as a separate vptr) to locate the shared `Device` subobject at
-Runtime. This adds one level of indirection to every access of a virtual base member [N4950
+[Runtime](/glossary/). This adds one level of indirection to every access of a virtual base member [N4950
 S11.7.1].
 
 :::caution
@@ -583,7 +583,7 @@ Overloads. The `override` keyword catches signature mismatches but does not prev
 ## 2.9 Slicing and Return Values
 
 Object slicing also occurs when returning by value. A function that returns `Base` will slice any
-`Derived` object stored in the return value:
+`Derived` object stored in the [return](/glossary/) value:
 
 ```cpp
 #include <iostream>
@@ -618,7 +618,7 @@ int main() {
 ## 2.10 Slicing and Assignment Operators
 
 Object slicing also occurs through assignment. When you assign a `Derived` object to a `Base`
-Variable, the assignment operator of `Base` is invoked, copying only the base subobject:
+[Variable](/glossary/), the assignment operator of `Base` is invoked, copying only the base subobject:
 
 ```cpp
 #include <iostream>
@@ -656,7 +656,7 @@ the copy assignment operator. Both slice.
 
 ## 2.11 Slicing and Exception Objects
 
-When a derived exception type is caught by value as a base exception type, the exception is sliced.
+When a derived [exception](/glossary/) type is caught by value as a base exception type, the exception is sliced.
 This is one of the reasons why exceptions should always be caught by reference:
 
 ```cpp
@@ -729,7 +729,7 @@ struct Derived : NonCopyableBase {
 ```
 
 This approach prevents slicing through copy-initialization and copy-assignment but still allows move
-Semantics and polymorphic use through pointers and references.
+[Semantics](/glossary/) and polymorphic use through pointers and references.
 
 ### Technique 2: Clang-Tidy Slicing Check
 
@@ -757,7 +757,7 @@ Pushing a `Derived` object slices it. Use `std::vector&lt;std::unique_ptr&lt;Bas
 
 **2. Copying polymorphic objects:** The compiler-generated copy constructor performs a memberwise
 Copy of the static type. To correctly copy a polymorphic object through a base pointer, you need a
-**virtual `clone()` method** (the Prototype pattern):
+**virtual `clone()` [method](/glossary/)** (the [Prototype](/glossary/) pattern):
 
 ```cpp
 struct Cloneable {

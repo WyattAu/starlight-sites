@@ -493,7 +493,7 @@ A) O(n)  B) O(log n)  C) O(n²)  D) O(1)
 ### Tips for Success
 
 1. **Practice coding daily** - Build muscle memory
-2. **Understand concepts, not just syntax** - Why things work
+2. **Understand concepts, not just [syntax](/glossary/)** - Why things work
 3. **Do past exams** - Familiarize with question format
 4. **Time management** - Don't spend too long on one question
 5. **Debug systematically** - Use print statements to trace

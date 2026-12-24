@@ -5,7 +5,7 @@ description: "This section covers genetics concepts, definitions, and applicatio
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Genetics alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through [Genetics](/glossary/) alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Genetics
 
@@ -24,7 +24,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Use the diagnostic tests to find out whether Genetics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

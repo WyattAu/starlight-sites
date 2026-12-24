@@ -25,7 +25,7 @@ description: "- Missing atom at a lattice site. - Extra atom between lattice sit
 - **Frenkel defect:** Vacancy-interstitial pair (atom moves to interstitial site).
 - **Schottky defect:** Vacancy pair (in ionic crystals, cation and anion vacancies).
 
-**Equilibrium concentration of vacancies:**
+**[Equilibrium](/glossary/) concentration of vacancies:**
 
 $$
 n_v = N\,e^{-E_v/(k_B T)}
@@ -64,7 +64,7 @@ Defects strongly affect electrical, mechanical, and thermal properties:
 
 - **Electrical:** Donor and acceptor levels in semiconductors are substitutional defects. Vacancies
   act as scattering centres, reducing conductivity.
-- **Mechanical:** Dislocations determine yield strength (Hall--Petch relation). Work hardening
+- **Mechanical:** Dislocations determine yield strength (Hall--Petch relation). [Work](/glossary/) hardening
   increases dislocation density.
 - **Thermal:** Point defects scatter phonons, reducing thermal conductivity.
 
@@ -147,7 +147,7 @@ KBr (blue).
 
 High-energy radiation (neutrons, electrons, gamma rays) creates defect cascades in crystals:
 
-- **Displacement damage:** Atoms knocked from lattice sites, creating Frenkel pairs.
+- **[Displacement](/glossary/) damage:** Atoms knocked from lattice sites, creating Frenkel pairs.
 - **Ionization damage:** Electron-hole pairs that can lead to chemical changes.
 - **Swelling:** Accumulation of voids causes dimensional changes, important in nuclear reactor
   materials.

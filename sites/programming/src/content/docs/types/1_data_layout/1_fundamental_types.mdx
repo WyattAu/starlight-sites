@@ -62,11 +62,11 @@ For binary layouts, network protocols, or file formats, **never** use fundamenta
 
 - `int32_t, uint32_t`: Exact 32-bit width (Two's complement).
 - `int64_t, uint64_t`: Exact 64-bit width.
-- `intptr_t`: An integer large enough to hold a pointer (matches `void*` width).
+- `intptr_t`: An [integer](/glossary/) large enough to hold a pointer (matches `void*` width).
 
 ## Special Systems Types
 
-C++ defines specific types for memory interaction that communicate intent to both the compiler and
+C++ defines specific types for memory interaction that communicate intent to both the [compiler](/glossary/) and
 the programmer.
 
 ### 1. `std::byte` (C++17)
@@ -81,9 +81,9 @@ Ambiguous (is it text or data?).
 
 ### 2. `size_t`
 
-- **Definition:** Unsigned integer capable of holding the size of the largest possible object.
+- **Definition:** Unsigned integer capable of holding the size of the largest possible [object](/glossary/).
 - **Hardware Mapping:** Matches the native bus width (32-bit or 64-bit).
-- **Usage:** Array indexing, loop counters, and memory sizes.
+- **Usage:** [Array](/glossary/) indexing, [loop](/glossary/) counters, and memory sizes.
 
 ### 3. `ptrdiff_t`
 
@@ -360,7 +360,7 @@ be a multiple of a specific power of two. On x86_64:
 
 </div>
 Misaligned access on x86 works but is slower (splits into multiple memory transactions). On ARM and
-RISC-V, misaligned access can cause a hardware exception (SIGBUS).
+RISC-V, misaligned access can cause a hardware [exception](/glossary/) (SIGBUS).
 
 ### Struct Padding
 
@@ -476,7 +476,7 @@ int main() \{
 \}
 ```
 
-**Brain Float 16 (bfloat16)** is particularly important for machine learning inference. It has the
+**Brain [Float](/glossary/) 16 (bfloat16)** is particularly important for machine learning inference. It has the
 Same exponent range as `float32` (8 bits) but only 7 bits of mantissa, providing 3 decimal digits of
 Precision. The reduced mantissa halves memory bandwidth compared to `float32` while maintaining the
 Same dynamic range, preventing overflow/underflow in deep learning workloads
@@ -545,7 +545,7 @@ Fundamental types are the alphabet of the machine, each one maps directly to a r
   protocols, file formats, and shared memory structures.
 - **Signed integer overflow UB.** The compiler assumes signed overflow never happens and optimizes
   based on this assumption. Use `-fsanitize=signed-integer-overflow` during testing to catch these
-  at runtime. For production code, use `std::cmp_less, std::cmp_greater`And `std::in_range<T>` from
+  at [runtime](/glossary/). For production code, use `std::cmp_less, std::cmp_greater`And `std::in_range<T>` from
   `<utility>` (C++20).
 - **Comparing floating-point values with `==`.** Due to rounding errors, two floating-point
   computations that should produce the same result may differ by tiny amounts. Use an epsilon

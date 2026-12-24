@@ -98,10 +98,10 @@ Python fundamentals cover the syntax, data types, control flow, and functions th
 
 ### Topic Notes
 
-- [Types and Variables](/02-fundamentals/01-types-and-variables/), dynamic typing, type hints, mutability, and variable scope
+- [Types and Variables](/02-fundamentals/01-types-and-variables/), [dynamic typing](/glossary/), [type](/glossary/) hints, mutability, and [variable](/glossary/) scope
 - [Control Flow](/02-fundamentals/02-control-flow/), if/elif/else, for/while loops, comprehensions, and match statements
 - [Functions](/02-fundamentals/03-functions/), parameters, return types, decorators, and closures
-- [Generators and Iterators](/02-fundamentals/04-generators-and-iterators/), yield, iterator protocol, and lazy evaluation
+- [Generators and Iterators](/02-fundamentals/04-generators-and-iterators/), yield, [iterator protocol](/glossary/), and lazy evaluation
 - [Python Internals](/02-fundamentals/05-python-internals/), the GIL, bytecode compilation, and the CPython runtime
 - [Modules and Packages](/02-fundamentals/06-modules-and-packages/), imports, packages, virtual environments, and dependency management
 
@@ -113,7 +113,7 @@ Python fundamentals cover the syntax, data types, control flow, and functions th
 
 ### Key Concepts
 
-**Dynamic typing** means Python determines types at runtime. This makes Python flexible and concise, but it also means type errors surface at runtime rather than compile time. Python 3.12+ supports type hints that allow static type checkers like mypy to catch type errors before execution.
+**Dynamic typing** means Python determines types at runtime. This makes Python flexible and concise, but it also means type errors surface at runtime rather than compile time. Python 3.12+ supports [type hints](/glossary/) that allow static type checkers like mypy to catch type errors before execution.
 
 **Generators** are functions that produce values lazily using the `yield` keyword. Instead of computing all values at once and storing them in memory, generators compute one value at a time as requested. This makes them ideal for processing large data sets, streaming data, and implementing pipelines.
 
@@ -123,7 +123,7 @@ Python fundamentals cover the syntax, data types, control flow, and functions th
 
 ## Data Structures
 
-Python's standard library provides powerful built-in data structures. Understanding their internal implementation and performance characteristics is essential for writing efficient code.
+Python's [standard library](/glossary/) provides powerful built-in data structures. Understanding their internal implementation and performance characteristics is essential for writing efficient code.
 
 ### Topic Notes
 
@@ -140,7 +140,7 @@ Python's standard library provides powerful built-in data structures. Understand
 
 **Dictionaries** are hash tables. They provide O(1) average-case lookup, insertion, and deletion by key. Since Python 3.7, dictionaries preserve insertion order. Use dictionaries for key-value mappings and for counting, grouping, and caching patterns.
 
-**Tuples** are immutable sequences. They are faster than lists and can be used as dictionary keys (because they are hashable if all elements are hashable). Use tuples for fixed collections of related values.
+**Tuples** are immutable sequences. They are faster than lists and can be used as [dictionary](/glossary/) keys (because they are hashable if all elements are hashable). Use tuples for fixed collections of related values.
 
 **Sets** are unordered collections of unique elements. They provide O(1) membership testing and support set operations (union, intersection, difference, symmetric difference). Use sets for deduplication and membership testing.
 
@@ -148,11 +148,11 @@ Python's standard library provides powerful built-in data structures. Understand
 
 ## Object-Oriented Programming
 
-Python supports object-oriented programming through classes, inheritance, and protocols. Python's OOP model differs from statically typed languages, it emphasises duck typing, protocols, and composition over deep inheritance hierarchies.
+Python supports [object](/glossary/)-oriented programming through classes, [inheritance](/glossary/), and protocols. Python's OOP model differs from statically typed languages, it emphasises duck typing, protocols, and composition over deep inheritance hierarchies.
 
 ### Topic Notes
 
-- [Classes](/04-object-oriented/01-classes/), class definition, **init**, **str**, **repr**, and special methods
+- [Classes](/04-object-oriented/01-classes/), [class](/glossary/) definition, **init**, **str**, **repr**, and special methods
 - [Metaclasses](/04-object-oriented/02-metaclasses/), type, class creation, and custom metaclasses
 - [Descriptors](/04-object-oriented/03-descriptors/), **get**, **set**, **delete**, and how attributes work under the hood
 
@@ -162,7 +162,7 @@ Python supports object-oriented programming through classes, inheritance, and pr
 
 **Special methods** (also called dunder methods) define how objects behave with Python's built-in operations. `__len__` defines the result of `len()`, `__getitem__` defines indexing with `[]`and `__eq__` defines equality with `==`. Implementing these methods makes your classes integrate naturally with Python's syntax.
 
-**Metaclasses** control how classes are created. They are rarely needed in application code but are essential for understanding frameworks like Django ORM, SQLAlchemy, and Pydantic. A metaclass intercepts class definition and can modify the class before it is created.
+**Metaclasses** control how classes are created. They are rarely needed in application code but are essential for understanding frameworks like Django ORM, SQLAlchemy, and Pydantic. A [metaclass](/glossary/) intercepts class definition and can modify the class before it is created.
 
 ---
 
@@ -184,13 +184,13 @@ Python's standard library is one of its greatest strengths. It provides modules 
 
 **`itertools`** provides iterator building blocks, `chain`, `groupby`, `product`, `combinations`, `permutations`and more. These functions enable elegant, memory-efficient data processing pipelines.
 
-**`functools`** provides higher-order functions, `lru_cache` for memoization, `partial` for partial function application, `reduce` for cumulative operations, and `total_ordering` for generating comparison methods.
+**`functools`** provides higher-order functions, `lru_cache` for memoization, `partial` for partial [function](/glossary/) application, `reduce` for cumulative operations, and `total_ordering` for generating comparison methods.
 
 ---
 
 ## Async Programming
 
-Python's async/await syntax enables cooperative multitasking for I/O-bound workloads. Async programming allows a single thread to handle thousands of concurrent connections without the overhead of threading.
+Python's [async/await](/glossary/) syntax enables cooperative multitasking for I/O-bound workloads. Async programming allows a single [thread](/glossary/) to handle thousands of concurrent connections without the overhead of threading.
 
 ### Topic Notes
 
@@ -200,7 +200,7 @@ Python's async/await syntax enables cooperative multitasking for I/O-bound workl
 
 **Coroutines** are functions defined with `async def` that can suspend execution and resume later. Unlike threads, coroutines are cooperative, they only suspend at explicit `await` points, which eliminates data races without locks.
 
-**The event loop** schedules coroutines and drives I/O operations. When a coroutine awaits an I/O operation, the event loop runs other coroutines while waiting. This enables high concurrency with low overhead.
+**The event loop** schedules coroutines and drives I/O operations. When a [coroutine](/glossary/) awaits an I/O operation, the event loop runs other coroutines while waiting. This enables high concurrency with low overhead.
 
 **When to use async**: use async for I/O-bound workloads, web servers, database queries, API calls, file downloads. Do not use async for CPU-bound work, use `multiprocessing` instead. The GIL prevents threads from running Python code in parallel, but coroutines release the GIL during I/O.
 
@@ -212,18 +212,18 @@ Writing correct Python code is not enough, you must write code that is readable,
 
 ### Topic Notes
 
-- [Style and Idioms](/07-best-practices/01-style-and-idioms/), PEP 8, Pythonic patterns, and idiomatic code
+- [Style and Idioms](/07-best-practices/01-style-and-idioms/), [PEP 8](/glossary/), Pythonic patterns, and idiomatic code
 - [Debugging and Profiling](/07-best-practices/02-debugging-and-profiling/), pdb, logging, cProfile, and performance analysis
 - [Error Handling Patterns](/07-best-practices/03-error-handling-patterns/), exceptions, custom errors, and graceful degradation
 - [Packaging and Distribution](/07-best-practices/04-packaging-distribution/), pyproject.toml, setuptools, and publishing packages
 
 ### Key Concepts
 
-**PEP 8** is Python's style guide. It covers naming conventions (snake_case for functions and variables, PascalCase for classes), indentation (4 spaces), line length (79 characters for code, 72 for docstrings), and import ordering. Follow it unless you have a compelling reason not to.
+**PEP 8** is Python's style guide. It covers naming conventions (snake_case for functions and variables, PascalCase for classes), [indentation](/glossary/) (4 spaces), line length (79 characters for code, 72 for docstrings), and import ordering. Follow it unless you have a compelling reason not to.
 
 **EAFP over LBYL**: Python prefers "Easier to Ask Forgiveness than Permission" (try/except) over "Look Before You Leap" (if checks). This is more Pythonic and often more efficient because it avoids redundant checks.
 
-**Virtual environments** isolate project dependencies. Always use a virtual environment (or conda environment) to avoid dependency conflicts between projects. Tools like `venv`, `poetry`and `uv` manage environments automatically.
+**Virtual environments** isolate project dependencies. Always use a [virtual environment](/glossary/) (or conda environment) to avoid dependency conflicts between projects. Tools like `venv`, `poetry`and `uv` manage environments automatically.
 
 ---
 
@@ -233,14 +233,14 @@ These topics cover Python's deeper layers, type systems, data validation, contex
 
 ### Topic Notes
 
-- [Advanced Typing](/08-advanced-topics/01-advanced-typing/), generics, protocols, TypeVar, and runtime type checking
+- [Advanced Typing](/08-advanced-topics/01-advanced-typing/), generics, protocols, TypeVar, and runtime [type checking](/glossary/)
 - [Data Validation](/08-advanced-topics/02-data-validation/), Pydantic, dataclasses, and schema validation
 - [Context Managers](/08-advanced-topics/03-context-managers/), with statement, **enter**/**exit**, and contextlib
 - [Protocols and Dunder Methods](/08-advanced-topics/04-protocols-dunder-methods/), structural subtyping and Python's data model
 
 ### Key Concepts
 
-**Context managers** ensure resources are properly acquired and released. The `with` statement calls `__enter__` on entry and `__exit__` on exit, even if an exception is raised. This is Python's equivalent of C++ RAII.
+**Context managers** ensure resources are properly acquired and released. The `with` statement calls `__enter__` on entry and `__exit__` on exit, even if an [exception](/glossary/) is raised. This is Python's equivalent of C++ RAII.
 
 **Pydantic** provides data validation using Python type hints. Define a model with types, and Pydantic validates and coerces input data at runtime. It is the standard for data validation in FastAPI, SQLModel, and many other frameworks.
 
@@ -256,7 +256,7 @@ Python is broad. Follow this progression to build competence systematically.
 
 - Learn types, variables, control flow, and functions
 - Understand lists, dictionaries, sets, and tuples
-- Write small programs that read input, process data, and produce output
+- Write small programs that read input, [process](/glossary/) data, and produce output
 
 ### Stage 2: Intermediate (Weeks 4–6)
 
@@ -274,7 +274,7 @@ Python is broad. Follow this progression to build competence systematically.
 
 - Study packaging and distribution (pyproject.toml, setuptools)
 - Learn debugging and profiling tools (pdb, cProfile, line_profiler)
-- Write and publish a small Python package
+- Write and publish a small Python [package](/glossary/)
 
 ---
 
@@ -302,7 +302,7 @@ Python is slower than compiled languages like C++ and Rust, but performance rare
 
 ### What is the GIL and does it matter?
 
-The Global Interpreter Lock (GIL) prevents multiple Python threads from executing Python bytecode simultaneously. It means Python threads cannot use multiple CPU cores for CPU-bound work. For CPU-bound work, use `multiprocessing`. For I/O-bound work, use `asyncio` or threads (the GIL is released during I/O).
+The Global [Interpreter](/glossary/) Lock (GIL) prevents multiple Python threads from executing Python bytecode simultaneously. It means Python threads cannot use multiple CPU cores for CPU-bound work. For CPU-bound work, use `multiprocessing`. For I/O-bound work, use `asyncio` or threads (the GIL is released during I/O).
 
 ### Should I use Python 2 or Python 3?
 

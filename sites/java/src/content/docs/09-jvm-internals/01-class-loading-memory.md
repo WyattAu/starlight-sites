@@ -19,7 +19,7 @@ categories: ["java"]
 
 ### The Delegation Model
 
-The JVM uses a hierarchical class loading architecture with parent-delegation. When a class loader
+The JVM uses a hierarchical [class](/glossary/) loading architecture with parent-delegation. When a class loader
 Receives a request to load a class, it first delegates the request to its parent. Only if the parent
 cannot find the class does the child attempt to load it. This ensures that core JDK classes (like
 `java.lang.Object`) are always loaded by the bootstrap class loader, preventing a malicious class
@@ -108,7 +108,7 @@ public class EncryptedClassLoader extends ClassLoader {
 
 `Class.forName(String name)` loads and initializes a class. The two-argument form
 `Class.forName(String name, boolean initialize, ClassLoader loader)` loads the class but optionally
-Skips static initialization:
+Skips [static](/glossary/) initialization:
 
 ```java
 // Load and initialize (runs static initializers)
@@ -125,16 +125,16 @@ in most cases.
 ### Lazy Loading and Linking
 
 Classes are loaded lazily: the JVM does not load all classes at startup. A class is loaded when it
-is first actively used (instantiation, static field access, static method invocation, reflection).
+is first actively used (instantiation, static field access, static method invocation, [reflection](/glossary/)).
 The process has three phases:
 
-1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` object.
-2. **Linking**: Verify bytecode, prepare static fields (allocate memory, set to defaults), resolve
+1. **Loading**: Read the `.class` file bytes and create a `java.lang.Class` [object](/glossary/).
+2. **Linking**: Verify [bytecode](/glossary/), prepare static fields (allocate memory, set to defaults), resolve
    symbolic references.
 3. **Initialization**: Execute static initializers (`&lt;clinit&gt;` methods) and static field
    assignments.
 
-Verification catches malformed class files, stack overflow attacks, and type safety violations
+Verification catches malformed class files, [stack](/glossary/) overflow attacks, and type safety violations
 before any code executes. This is why the JVM is inherently safer than languages that load and
 Execute native code directly.
 
@@ -184,7 +184,7 @@ survivor spaces is controlled by `-XX:SurvivorRatio=8` (Eden is 8 parts, each su
 
 ### Stack
 
-Each thread has its own stack, which holds frames. Each frame contains local variables, operand
+Each [thread](/glossary/) has its own stack, which holds frames. Each frame contains local variables, operand
 Stack, and a reference to the constant pool of the method being executed. Stack memory is not
 Garbage collected -- it is allocated and freed as frames are pushed and popped.
 
@@ -193,13 +193,13 @@ java -Xss512k MyApp  # Thread stack size: 512 KB (default is ~1 MB on 64-bit)
 ```
 
 A `StackOverflowError` occurs when the stack cannot accommodate a new frame (deep recursion). Each
-Virtual thread has a heap-allocated stack that grows on demand, so virtual threads do not have this
+Virtual thread has a heap-allocated stack that grows on demand, so [virtual threads](/glossary/) do not have this
 Problem.
 
 ### Metaspace
 
 Metaspace (introduced in Java 8, replacing PermGen) stores class metadata: the `Class` object,
-Method bytecodes, constant pool, field and method definitions, and annotations. Metaspace is
+Method bytecodes, constant pool, field and method definitions, and [annotations](/glossary/). Metaspace is
 Allocated from native memory, not the Java heap, and it grows dynamically (unlike PermGen, which had
 A fixed maximum size).
 
@@ -246,7 +246,7 @@ Foundational assumption behind all modern JVM garbage collectors.
 
 ### GC Roots
 
-Garbage collection starts from GC roots -- objects that are always reachable. Anything not reachable
+[Garbage collection](/glossary/) starts from GC roots -- objects that are always reachable. Anything not reachable
 from a GC root is garbage. GC roots include:
 
 - Local variables on the stack of live threads
@@ -358,7 +358,7 @@ Do not use CMS in new code. Use G1, ZGC, or Shenandoah.
 ### Metaspace vs PermGen
 
 Before Java 8, class metadata was stored in PermGen, a fixed-size region of the heap. `String`
-Literals were also stored in PermGen (in the string pool). PermGen had a fixed maximum size
+Literals were also stored in PermGen (in the [string](/glossary/) pool). PermGen had a fixed maximum size
 (`-XX:MaxPermSize`), and `OutOfMemoryError: PermGen` was a common failure mode for applications with
 many classes.
 
@@ -446,7 +446,7 @@ jvisualvm  # Launch VisualVM
 ```
 
 **Java Mission Control / Flight Recorder**: Low-overhead production profiling. Flight Recorder
-Records events (GC pauses, method profiling, allocation, I/O) with less than 1% overhead.
+[Records](/glossary/) events (GC pauses, method profiling, allocation, I/O) with less than 1% overhead.
 
 ```bash
 # Start Flight Recording for 60 seconds
@@ -645,7 +645,7 @@ Shenandoah's algorithm phases:
 
 1. **Init Mark (STW)**: Scan roots to find initial set of live objects.
 2. **Concurrent Mark**: Trace the object graph concurrently.
-3. **Final Mark (STW)**: Process any SATB updates from the concurrent phase.
+3. **[Final](/glossary/) Mark (STW)**: Process any SATB updates from the concurrent phase.
 4. **Concurrent Evacuation**: Copy live objects from regions with low liveness to compact regions.
 5. **Init Update Refs (STW)**: Prepare for reference updates.
 6. **Concurrent Update Refs**: Update all references from old locations to new locations.

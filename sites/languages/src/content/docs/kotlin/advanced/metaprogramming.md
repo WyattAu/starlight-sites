@@ -136,7 +136,7 @@ annotation class Deprecated(val message: String, val replaceWith: String = "")
 
 | Retention | Behavior                                          |
 | --------- | ------------------------------------------------- |
-| `SOURCE`  | Discarded by the compiler (not in bytecode)       |
+| `SOURCE`  | Discarded by the compiler (not in [bytecode](/glossary/))       |
 | `BINARY`  | Stored in bytecode but not visible via reflection |
 | `RUNTIME` | Stored in bytecode and accessible via reflection  |
 
@@ -392,14 +392,14 @@ val config = Config().invoke {
 
 ## Summary
 
-This topic covers the core concepts of metaprogramming, including underlying theory, practical
+This topic covers the core concepts of [metaprogramming](/glossary/), including underlying theory, practical
 implementation, and key applications.
 
 **Key concepts include:**
 
 - variables, data types, and control flow
 - functions and procedures
-- object-oriented programming
+- [object-oriented programming](/glossary/)
 - error handling and debugging
 - modular design
 

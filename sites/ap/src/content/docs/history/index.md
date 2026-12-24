@@ -21,13 +21,13 @@ categories:
 
 ## AP US History
 
-Comprehensive revision notes for AP United States History (APUSH), aligned with the College Board
+Comprehensive revision notes for AP United States History (APUSH), aligned with the [College Board](/glossary/)
 Course and Exam Description.
 
 These notes cover the full AP US History curriculum from pre-Columbian societies to the present,
 structured around the nine historical periods and seven course themes. Each topic includes key
 definitions, detailed explanations, and worked examples to help you prepare for both the
-multiple-choice and free-response sections of the AP exam.
+multiple-choice and free-response sections of the [AP exam](/glossary/).
 
 ## Topics
 
@@ -35,10 +35,10 @@ multiple-choice and free-response sections of the AP exam.
   settlement, transatlantic trade
 - **2. Periods 3-4 (1754-1800)** -- Revolution, Constitution, early Republic, Federalist vs
   Jeffersonian era
-- **3. Period 5 (1844-1877)** -- Manifest Destiny, Civil War, Reconstruction
+- **3. Period 5 (1844-1877)** -- [Manifest Destiny](/glossary/), [Civil War](/glossary/), [Reconstruction](/glossary/)
 - **4. Period 6 (1865-1898)** -- Industrialisation, urbanisation, Gilded Age politics, westward
   expansion
-- **5. Period 7 (1890-1945)** -- Progressivism, imperialism, WWI, Great Depression, New Deal, WWII
+- **5. Period 7 (1890-1945)** -- Progressivism, imperialism, WWI, Great Depression, [New Deal](/glossary/), WWII
 
 ## Topics Covered
 
@@ -48,7 +48,7 @@ multiple-choice and free-response sections of the AP exam.
   Spanish and Portuguese exploration
 - **Period 2 (1607-1754)** -- British colonial development, colonial society and culture,
   transatlantic slavery, mercantilism, colonial wars
-- **Period 3 (1754-1800)** -- French and Indian War, imperial crisis, American Revolution,
+- **Period 3 (1754-1800)** -- French and Indian War, imperial crisis, [American Revolution](/glossary/),
   Constitution and Bill of Rights, early national politics, Washington through Adams
 - **Period 4 (1800-1848)** -- Jeffersonian democracy, War of 1812, Market Revolution, Jacksonian
   democracy, Second Great Awakening, reform movements, westward expansion, Mexican-American War
@@ -57,9 +57,9 @@ multiple-choice and free-response sections of the AP exam.
   Congressional)
 - **Period 6 (1865-1898)** -- Industrial growth, rise of big business (Rockefeller, Carnegie),
   labour movements, urbanisation, immigration, Populism, Indian wars, Spanish-American War
-- **Period 7 (1890-1945)** -- Progressive Era reforms, US imperialism (Philippines, Puerto Rico),
+- **Period 7 (1890-1945)** -- [Progressive Era](/glossary/) reforms, US imperialism (Philippines, Puerto Rico),
   WWI, 1920s cultural conflicts, Great Depression, New Deal, WWII home front and diplomacy
-- **Period 8 (1945-1980)** -- Cold War origins, McCarthyism, civil rights movement, Vietnam War,
+- **Period 8 (1945-1980)** -- [Cold War](/glossary/) origins, McCarthyism, [civil rights movement](/glossary/), Vietnam War,
   Great Society, women"s movement, Watergate, economic transformations
 - **Period 9 (1980-Present)** -- Reagan Revolution, end of Cold War, globalisation, 9/11, political
   polarisation, demographic changes
@@ -94,14 +94,14 @@ multiple-choice and free-response sections of the AP exam.
 - Practise document-based questions (DBQs) under timed conditions; you have 60 minutes to read
   documents and write an essay
 - For the long essay, choose the question you can argue most effectively and develop a clear thesis
-  with specific evidence
+  with specific [evidence](/glossary/)
 - Build chronological anchors -- know key dates and events that help you place developments in
   context
 - Understand continuity and change over time (CCOT) as a recurring analytical skill
 - Practise contextualisation -- placing events within broader historical frameworks
 - Review the APUSH disciplinary practices: sourcing, contextualisation, corroboration, and
   complexity
-- Use the Historical Reasoning Skills (causation, comparison, continuity and change,
+- Use the Historical [Reasoning](/glossary/) Skills (causation, comparison, continuity and change,
   contextualisation, argumentation) as analytical frameworks for all exam questions
 
 ## Summary
@@ -111,7 +111,7 @@ the definitions, applying the analytical frameworks, and evaluating historical s
 
 ## Worked Examples
 
-Worked examples demonstrating historical analysis, document interpretation, and essay construction
+Worked examples demonstrating historical [analysis](/glossary/), document interpretation, and essay construction
 are covered in the detailed sub-pages linked above.
 
 ## Intuition
@@ -139,13 +139,13 @@ AP US History is not about memorising dates, it's about **understanding how and 
 - 1607 -- Jamestown founded (first permanent English settlement)
 - 1620 -- Pilgrims land at Plymouth; Mayflower Compact
 - 1776 -- Declaration of Independence adopted
-- 1787 -- Constitutional Convention in Philadelphia
+- 1787 -- [Constitutional Convention](/glossary/) in Philadelphia
 - 1789 -- Constitution ratified; George Washington inaugurated
 
 ### 19th Century
 
 - 1803 -- Louisiana Purchase
-- 1823 -- Monroe Doctrine
+- 1823 -- [Monroe Doctrine](/glossary/)
 - 1848 -- Mexican-American War ends; Treaty of Guadalupe Hidalgo
 - 1861-1865 -- American Civil War
 - 1865 -- 13th Amendment (abolishing slavery)
@@ -183,7 +183,7 @@ The AP US History exam consists of two sections:
 - **Comparison**: Comparing developments across or between societies, periods, or regions
 - **Continuity and Change**: Identifying patterns of change and continuity over time
 - **Contextualisation**: Placing events within broader historical circumstances
-- **Argumentation**: Developing and supporting an argument with evidence
+- **Argumentation**: Developing and supporting an [argument](/glossary/) with evidence
 
 ## Cross-References
 

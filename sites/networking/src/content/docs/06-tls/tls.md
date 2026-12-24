@@ -20,7 +20,7 @@ categories:
 
 ## Overview
 
-Transport Layer Security (TLS) provides encryption, authentication, and integrity for data
+Transport Layer Security (TLS) provides [encryption](/glossary/), [authentication](/glossary/), and integrity for data
 Transmitted over a network. TLS is the successor to Secure Sockets Layer (SSL), which was developed
 by Netscape in the mid-1990s. SSL 3.0 (1996) was the last SSL version; TLS 1.0 (1999, RFC 2246) was
 its successor. All SSL versions are now considered insecure and deprecated.
@@ -78,7 +78,7 @@ Client                              Server
 
 1. **ClientHello:** The client sends its supported TLS versions, cipher suites, compression methods,
    extensions (SNI, ALPN, EC point formats), and 32 bytes of random data.
-2. **ServerHello:** The server selects the TLS version and cipher suite (the highest mutually
+2. **ServerHello:** The [server](/glossary/) selects the TLS version and cipher suite (the highest mutually
    supported version and the server's preferred cipher suite). The server sends its own 32 bytes of
    random data.
 3. **Certificate:** The server sends its X.509 certificate chain. The chain includes the server's
@@ -90,7 +90,7 @@ Client                              Server
 6. **ClientKeyExchange:** For DHE/ECDHE, the client sends its DH public value. For RSA key exchange,
    the client encrypts a pre-master secret with the server's public key (RSA key exchange is now
    considered insecure and deprecated).
-7. **ChangeCipherSpec:** Both sides signal the switch to encrypted communication.
+7. **ChangeCipherSpec:** Both sides signal the [switch](/glossary/) to encrypted communication.
 8. **Finished:** Both sides send a hash of all handshake messages, encrypted with the negotiated
    keys. This verifies that the handshake was not tampered with.
 
@@ -129,7 +129,7 @@ Client                              Server
 ### Key Improvements in TLS 1.3
 
 1. **1-RTT handshake:** The server's response includes the certificate, key exchange, and finished
-   message in a single flight. This reduces handshake latency by one RTT compared to TLS 1.2.
+   message in a single flight. This reduces handshake [latency](/glossary/) by one RTT compared to TLS 1.2.
 
 2. **0-RTT resumption:** On repeat connections with a pre-shared key (PSK), the client can send
    application data with the first flight (0-RTT data). This eliminates handshake latency entirely
@@ -373,7 +373,7 @@ Forum, which sets baseline requirements for certificate issuance.
 
 ### ACME Protocol (RFC 8555)
 
-The Automated Certificate Management Environment (ACME) protocol automates certificate issuance.
+The Automated Certificate Management Environment (ACME) [protocol](/glossary/) automates certificate issuance.
 Let's Encrypt uses ACME to issue free certificates.
 
 **ACME challenge types:**
@@ -684,7 +684,7 @@ gnutls-cli -p 443 example.com
    `verify=False` in Python requests, or `-k`/`--insecure` in curl masks real certificate problems
    that will surface in production. Use locally-trusted certificates instead.
 
-5. **TLS termination at the wrong layer.** Terminating TLS at a load balancer and re-encrypting to
+5. **TLS termination at the wrong layer.** Terminating TLS at a [load balancer](/glossary/) and re-encrypting to
    the backend (TLS passthrough/bridging) adds latency and creates a trust boundary that must be
    secured. Terminating TLS at the application server means the load balancer cannot inspect traffic
    for WAF or DDoS protection. Choose based on your security requirements.
@@ -702,7 +702,7 @@ gnutls-cli -p 443 example.com
 
 ### Record Protocol
 
-TLS operates on records. Each TLS record has a 5-byte header followed by the encrypted payload:
+TLS operates on records. Each TLS record has a 5-byte header followed by the encrypted [payload](/glossary/):
 
 ```
 +---------------+
@@ -964,7 +964,7 @@ Operating systems and browsers maintain trust stores containing root CA certific
 - **Windows:** Certificate Store (Local Machine\Root). Managed by `certlm.msc`.
 - **Java:** `$JAVA_HOME/lib/security/cacerts`. Managed by `keytool`.
 - **Python:** Uses the system trust store (via `certifi` package or system certificates).
-- **Node.js:** Uses the system trust store (via OpenSSL).
+- **[Node](/glossary/).js:** Uses the system trust store (via OpenSSL).
 - **Go:** Uses the system trust store by default, or a custom CA pool.
 
 ## TLS Debugging Checklist
@@ -1004,7 +1004,7 @@ linked above.
 
 ## Intuition
 
-TLS is the security guard of the internet. When you connect to a website, the TLS handshake is like showing your ID at a secure building - the server proves its identity (certificate), you agree on a secret language (cipher suite), and then all your conversations are encrypted. The certificate chain is like a chain of trust - your browser trusts root CAs, which sign intermediate CAs, which sign the server's certificate. If any link breaks, trust fails. TLS 1.3 is like upgrading from a 3-step verification to a 2-step process - faster but equally secure. The key insight is that TLS protects against three threats: eavesdropping (encryption), tampering (MAC), and impersonation (certificates).
+TLS is the security guard of the [internet](/glossary/). When you connect to a website, the TLS handshake is like showing your ID at a secure building - the server proves its identity (certificate), you agree on a secret language (cipher suite), and then all your conversations are encrypted. The certificate chain is like a chain of trust - your browser trusts root CAs, which sign intermediate CAs, which sign the server's certificate. If any link breaks, trust fails. TLS 1.3 is like upgrading from a 3-step verification to a 2-step process - faster but equally secure. The key insight is that TLS protects against three threats: eavesdropping (encryption), tampering (MAC), and impersonation (certificates).
 
 ## Cross-References
 

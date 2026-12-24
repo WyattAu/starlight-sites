@@ -270,7 +270,7 @@ This is most evaluated using a calculator or statistical tables.
 
 ### Normal Distribution
 
-A continuous random variable $X$ has a normal distribution $X \sim N(\mu, \sigma^2)$ if its
+A continuous random variable $X$ has a [normal distribution](/glossary/) $X \sim N(\mu, \sigma^2)$ if its
 probability density function is:
 
 $$
@@ -571,7 +571,7 @@ $$
 - **Type I error:** Rejecting $H_0$ when it is true (false positive). Probability = $\alpha$.
 - **Type II error:** Failing to reject $H_0$ when it is false (false negative). Probability =
   $\beta$.
-- The **power** of a test is $1 - \beta$ The probability of correctly rejecting a false $H_0$.
+- The **[power](/glossary/)** of a test is $1 - \beta$ The probability of correctly rejecting a false $H_0$.
 
 **Trade-off between errors.** Decreasing $\alpha$ (making the test more conservative) increases
 $\beta$ (making it harder to detect a real effect). The only way to decrease both simultaneously is
@@ -826,5 +826,5 @@ including key theorems, methods, and problem-solving approaches.
 ## Cross-References
 
 - [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
-- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require integration to calculate probabilities.
+- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require [integration](/glossary/) to calculate probabilities.
 - [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.

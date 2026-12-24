@@ -591,7 +591,7 @@ def longest_increasing_subsequence(nums):
 
 State: $dp[i][j]$, optimal value for the subproblem ending at position $(i, j)$.
 
-Examples: unique paths, minimum path sum, edit distance, LCS.
+Examples: unique paths, minimum [path](/glossary/) sum, edit distance, LCS.
 
 ```python
 def unique_paths(m, n):

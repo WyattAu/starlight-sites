@@ -22,9 +22,9 @@ categories:
 ## Why Style Matters in Python
 
 Python's design philosophy famously states that "there should be one-- and preferably only one
---obvious way to do it." This is not merely aesthetic guidance. In a language where indentation is
-Syntactically significant, where dynamic typing defers error detection, and where the same
-Abstraction can be expressed through functions, classes, generators, or metaclasses, consistent
+--obvious way to do it." This is not merely aesthetic guidance. In a language where [indentation](/glossary/) is
+Syntactically significant, where [dynamic typing](/glossary/) defers error detection, and where the same
+[Abstraction](/glossary/) can be expressed through functions, classes, generators, or metaclasses, consistent
 Style is what makes large codebases maintainable. A Python project without enforced style
 Conventions will inevitably fracture into incompatible dialects as different contributors make
 Different implicit choices about naming, structure, and error handling.
@@ -37,7 +37,7 @@ rather than formatting.
 ## PEP 8 Essentials
 
 [PEP 8](https://peps.python.org/pep-0008/) is the foundational style guide for Python code. It is a
-Community standard, not a language mandate -- the Python interpreter does not enforce any of these
+Community standard, not a language mandate -- the Python [interpreter](/glossary/) does not enforce any of these
 Rules. This means enforcement depends entirely on tooling and team discipline.
 
 ### Naming Conventions
@@ -96,14 +96,14 @@ class Derived(Base):
 
 The distinction between `_private` and `__mangled` is worth understanding precisely. A single
 Leading underscore is a convention that signals "this is an implementation detail, don't use it from
-outside the class." It is not enforced by the interpreter -- any code can access `_private`
+outside the [class](/glossary/)." It is not enforced by the interpreter -- any code can access `_private`
 Attributes freely. A double leading underscore triggers name mangling: the interpreter rewrites
 `__name` to `_ClassName__name`. Which makes it harder (but not impossible) to accidentally access From
 subclasses.
 
 ### Line Length and Formatting
 
-PEP 8 recommends a maximum line length of 79 characters for code and 72 for docstrings. These limits
+[PEP 8](/glossary/) recommends a maximum line length of 79 characters for code and 72 for docstrings. These limits
 Originate from the era of 80-column terminals and side-by-side diff reviews. Many modern teams use
 88 or 100 characters instead (88 is the default in Black, chosen because it fits more code without
 Significantly reducing readability on modern displays).
@@ -199,9 +199,9 @@ from myapp.models import User
 
 ## Type Annotations
 
-Type annotations make contracts between code units explicit. In a dynamically-typed language, they
+[Type](/glossary/) annotations make contracts between code units explicit. In a dynamically-typed language, they
 are the most cost-effective tool for preventing a large class of bugs: passing the wrong type to a
-Function, returning an inconsistent type from a method, or misinterpreting the shape of a data
+[Function](/glossary/), returning an inconsistent type from a [method](/glossary/), or misinterpreting the shape of a data
 Structure.
 
 ### Basic Annotations
@@ -297,9 +297,9 @@ to `typeshed`.
 
 ## Virtual Environments
 
-A virtual environment is an isolated Python installation directory that contains its own interpreter
+A [virtual environment](/glossary/) is an isolated Python installation directory that contains its own interpreter
 Executable and its own `site-packages` directory. Without virtual environments, every project on a
-System shares the same global `site-packages`. Which means installing a package for one project can
+System shares the same global `site-packages`. Which means installing a [package](/glossary/) for one project can
 Break another project that depends on a different version of the same package.
 
 ```bash
@@ -561,10 +561,10 @@ myproject/
 
 ### Why pytest Over unittest
 
-The standard library `unittest` framework uses class-based test organization with verbose assertion
+The [standard library](/glossary/) `unittest` framework uses class-based test organization with verbose assertion
 Methods (`self.assertEqual`, `self.assertTrue`, `self.assertRaises`). `pytest` uses plain functions With
 native `assert` statements and provides powerful features like parametrized tests, fixtures, And
-plugin-based discovery -- all without requiring inheritance from a test base class.
+plugin-based discovery -- all without requiring [inheritance](/glossary/) from a test base class.
 
 ```python
 # unittest style -- verbose and rigid
@@ -637,9 +637,9 @@ Fixtures have scopes that control when they are created and torn down:
 | ---------- | ------------------- | --------------------------------------- |
 | `function` | test function       | Database sessions, mock objects         |
 | `class`    | test class          | Shared class-level setup                |
-| `module`   | test module         | Expensive resources (Docker containers) |
+| `module`   | test [module](/glossary/)         | Expensive resources (Docker containers) |
 | `package`  | test package        | Package-level state                     |
-| `session`  | test run            | Global services, process-level state    |
+| `session`  | test run            | Global services, [process](/glossary/)-level state    |
 
 </div>
 
@@ -741,7 +741,7 @@ markers = [
 | **pylint**       | Python            | Deep analysis, refactoring suggestions  | No                          | Very slow                  | Many false positives; highly configurable           |
 | **Black**        | Python            | Formatting only                         | Yes                         | Medium                     | Uncompromising formatting; no linting               |
 | **isort**        | Python            | Import sorting only                     | Yes                         | Medium                     | Replaced by ruff's import sorting                   |
-| **mypy**         | Python            | Static type checking                    | No                          | Medium                     | Reference type checker                              |
+| **mypy**         | Python            | Static [type checking](/glossary/)                    | No                          | Medium                     | Reference type checker                              |
 | **pyright**      | TypeScript/Python | Static type checking                    | No                          | Fast                       | Microsoft's type checker; stricter by default       |
 | **basedpyright** | TypeScript/Python | Static type checking                    | No                          | Fast                       | Fork of pyright with additional features            |
 
@@ -829,7 +829,7 @@ pyright src/
 Python uses exceptions for error handling, not return codes. This is a fundamental design choice:
 Exceptions propagate automatically through the call stack, while return codes require explicit
 Checking at every level. A function ten frames deep that encounters an error cannot communicate it
-to the caller through a return value without every intermediate function explicitly checking and
+to the caller through a [return value](/glossary/) without every intermediate function explicitly checking and
 Re-raising.
 
 ```python
@@ -919,7 +919,7 @@ def get_user(user_id: int) -> User:
         raise ValidationError(f"User {user_id} not found") from None
 ```
 
-Use `raise ... from None` to suppress the original exception's traceback when it is not useful
+Use `raise ... from None` to suppress the original [exception](/glossary/)'s traceback when it is not useful
 (e.g., when translating a low-level exception into a domain exception). Use
 `raise ... from original` when the chain of exceptions provides useful debugging context.
 
@@ -984,7 +984,7 @@ with database_transaction(session):
     # If anything raises here, the transaction is rolled back automatically
 ```
 
-For more complex cases, implement the context manager protocol directly:
+For more complex cases, implement the [context manager](/glossary/) protocol directly:
 
 ```python
 class ManagedConnection:
@@ -1032,7 +1032,7 @@ with closing(urllib.request.urlopen("https://example.com")) as response:
 ## Property-Based Testing with Hypothesis
 
 Unit tests verify that a function produces the correct output for specific, hand-picked inputs.
-Property-based testing verifies that a function satisfies a property for **arbitrary** inputs
+[Property](/glossary/)-based testing verifies that a function satisfies a property for **arbitrary** inputs
 Generated automatically. This finds edge cases that a human tester would never think to write.
 
 ```python
@@ -1367,7 +1367,7 @@ flowchart TD
 
 ## Intuition
 
-Pythonic code is code that looks and feels like Python. PEP 8 is the style guide: use `snake_case` for variables and functions, `PascalCase` for classes, and keep lines under 79 characters. Idioms like list comprehensions, `with` statements, and `enumerate()` make code concise and readable. The key principle is "readability counts": code is read far more often than it is written, so optimise for the reader, not the writer.
+Pythonic code is code that looks and feels like Python. PEP 8 is the style guide: use `snake_case` for variables and functions, `PascalCase` for classes, and keep lines under 79 characters. Idioms like [list](/glossary/) comprehensions, `with` statements, and `enumerate()` make code concise and readable. The key principle is "readability counts": code is read far more often than it is written, so optimise for the reader, not the writer.
 
 ## Cross-References
 

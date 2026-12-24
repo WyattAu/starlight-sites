@@ -406,7 +406,7 @@ $$
 
 ### Chain-Weighted Real GDP
 
-Modern national accounts use **chain-weighting** to avoid the substitution bias of fixed-weight
+Modern national accounts use **chain-[weighting](/glossary/)** to avoid the substitution bias of fixed-weight
 Indices. Chain-weighted GDP uses a moving base year, averaging Laspeyres and Paasche measures:
 
 $$

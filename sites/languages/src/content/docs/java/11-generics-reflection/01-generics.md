@@ -263,7 +263,7 @@ When a type parameter has a bound, erasure replaces it with the **first bound**:
 ```
 
 The compiler is smart enough to let you call methods from any bound, it generates the appropriate
-Cast at the call site. But at the bytecode level, the erased type is only the first bound.
+Cast at the call site. But at the [bytecode](/glossary/) level, the erased type is only the first bound.
 
 ## Wildcards and the PECS Principle
 
@@ -888,7 +888,7 @@ The one exception is `Class` literals: `List.class` (not `List<String>.class`).
 
 ### Type Inference Limitations
 
-Java's type inference has improved over releases but still has limits. Target type inference (JDK 8)
+Java's [type inference](/glossary/) has improved over releases but still has limits. Target type inference (JDK 8)
 Allows type parameters to be inferred from assignment context, but deeply nested generic types can
 Confuse the compiler.
 
@@ -916,7 +916,7 @@ practical implementation, and key applications.
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

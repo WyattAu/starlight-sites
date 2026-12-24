@@ -45,13 +45,13 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 
 | Organelle                 | Function                                                                    |
 | ------------------------- | --------------------------------------------------------------------------- |
-| Nucleus                   | Contains DNA; controls cell activities                                      |
+| [Nucleus](/glossary/)                   | Contains DNA; controls [cell](/glossary/) activities                                      |
 | Cell membrane             | Controls movement of substances in and out of the cell; partially permeable |
-| Mitochondria              | Site of aerobic respiration; produces ATP (energy)                          |
+| Mitochondria              | Site of aerobic [respiration](/glossary/); produces ATP (energy)                          |
 | Cytoplasm                 | Site of chemical reactions; contains enzymes                                |
-| Ribosomes                 | Site of protein synthesis                                                   |
+| Ribosomes                 | Site of [protein](/glossary/) synthesis                                                   |
 | Cell wall (plant)         | Made of cellulose; provides strength and support                            |
-| Chloroplast (plant)       | Site of photosynthesis; contains chlorophyll                                |
+| Chloroplast (plant)       | Site of [photosynthesis](/glossary/); contains chlorophyll                                |
 | Permanent vacuole (plant) | Contains cell sap; maintains turgor pressure                                |
 | Vacuole (animal)          | Small and temporary; involved in storage and transport                      |
 
@@ -61,7 +61,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 
 - Animal cells: nucleus, cell membrane, cytoplasm, mitochondria, ribosomes
 - Plant cells have all of the above plus: cell wall, chloroplasts, permanent vacuole
-- Bacterial cells differ: no nucleus (DNA is a circular chromosome in the cytoplasm), no
+- Bacterial cells differ: no nucleus (DNA is a circular [chromosome](/glossary/) in the cytoplasm), no
   mitochondria, sometimes plasmids and flagella
 
 ### 1.3 Cell Specialisation
@@ -72,7 +72,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 | ---------------- | ---------------------------------------------------------------------------- |
 | Sperm cell       | Long tail for swimming; lots of mitochondria; contains acrosome with enzymes |
 | Egg cell         | Large cytoplasm with nutrient stores; haploid nucleus                        |
-| Red blood cell   | Biconcave shape (large surface area); no nucleus; contains haemoglobin       |
+| Red blood cell   | Biconcave shape (large surface [area](/glossary/)); no nucleus; contains haemoglobin       |
 | White blood cell | Can change shape to engulf pathogens; produces antibodies                    |
 | Nerve cell       | Long axon for carrying electrical impulses; branched endings (dendrites)     |
 | Root hair cell   | Elongated projection for increased surface area to absorb water and minerals |
@@ -88,7 +88,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
   in detail
 - Magnification = image size / actual size
 - Resolution = the minimum distance between two objects that can still be distinguished as separate
-- To prepare a slide: add a drop of water, place the specimen, lower the coverslip at an angle to
+- To prepare a slide: add a drop of water, place the specimen, lower the coverslip at an [angle](/glossary/) to
   avoid air bubbles
 - Staining (e.g., iodine for plant cells, methylene blue for animal cells) improves contrast
 
@@ -116,7 +116,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
   2. Chromosomes pair up and exchange genetic material (crossing over)
   3. First division: the cell divides. Each daughter cell has one chromosome from each pair
   4. Second division: each daughter cell divides again, producing four haploid cells
-- Meiosis introduces genetic variation through crossing over and independent assortment
+- Meiosis introduces [genetic variation](/glossary/) through crossing over and independent assortment
 
 ### 1.6 Stem Cells
 
@@ -213,7 +213,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
   - Thin walls (one cell thick)
   - Moist surface (gases dissolve before diffusing)
   - Dense network of blood capillaries
-  - Good blood supply maintains the concentration gradient
+  - Good blood supply maintains the concentration [gradient](/glossary/)
 
 ### 2.4 Nervous System
 
@@ -331,7 +331,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 - Antibiotics kill bacteria but not viruses (they target bacterial cell processes like cell wall
   formation or protein synthesis)
 - Overuse and misuse of antibiotics has led to antibiotic resistance:
-  - Bacteria evolve resistance through natural selection
+  - Bacteria evolve resistance through [natural selection](/glossary/)
   - Resistant strains survive antibiotic treatment and reproduce
   - MRSA is an example of a resistant "superbug"
 - To slow resistance: complete full courses of antibiotics; do not use antibiotics for viral
@@ -374,7 +374,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 - The rate of photosynthesis can be measured by:
   - Counting the number of oxygen bubbles produced by pondweed (e.g., Elodea) at different light
     intensities
-  - Measuring the volume of oxygen produced
+  - Measuring the [volume](/glossary/) of oxygen produced
   - Using a light meter to measure light intensity; a lamp at different distances
 
 ### 4.2 Respiration
@@ -393,14 +393,14 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 
 ### 4.3 Metabolism
 
-- Metabolism: all the chemical reactions in the body
+- [Metabolism](/glossary/): all the chemical reactions in the body
 - Anabolism: building larger molecules from smaller ones (e.g., proteins from amino acids, glycogen
   from glucose)
 - Catabolism: breaking down larger molecules into smaller ones (e.g., respiration breaks down
   glucose)
 - Enzymes: biological catalysts that speed up reactions; they are specific to their substrate; have
   an active site with a complementary shape (lock and key model)
-- Factors affecting enzyme activity: temperature (optimum then denature), pH (each enzyme has an
+- Factors affecting [enzyme](/glossary/) activity: temperature (optimum then denature), pH (each enzyme has an
   optimum pH), substrate concentration (rate increases then plateaus)
 
 ---
@@ -424,7 +424,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 - **Too hot**:
   - Blood vessels near the skin dilate (vasodilation), more blood flows to the surface, increasing
     heat loss by radiation
-  - Sweat glands produce more sweat, evaporation of water absorbs heat energy
+  - Sweat glands produce more sweat, [evaporation](/glossary/) of water absorbs heat energy
   - Body hairs lie flat
 - **Too cold**:
   - Blood vessels near the skin constrict (vasoconstriction), less blood flows to the surface,
@@ -486,7 +486,7 @@ contains key concepts, definitions, and essential facts. Use this alongside the
 - DNA is a long polymer made of nucleotides; each nucleotide contains a sugar, a phosphate group,
   and one of four bases: A (adenine), T (thymine), C (cytosine), G (guanine)
 - Base pairing: A pairs with T; C pairs with G
-- A gene is a short section of DNA that codes for a specific protein
+- A [gene](/glossary/) is a short section of DNA that codes for a specific protein
 - Different versions of the same gene are called alleles
 - Chromosomes: human cells have 46 chromosomes (23 pairs); one of each pair is inherited from each
   parent; the 23rd pair determines sex (XX = female, XY = male)
@@ -516,7 +516,7 @@ Example cross: Bb x Bb (both heterozygous for brown eyes, B dominant, b recessiv
 
 </div>
 
-Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
+[Ratio](/glossary/): 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 
 **Dihybrid crosses**
 
@@ -558,7 +558,7 @@ Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 2. There is competition for limited resources (food, mates, territory)
 3. Individuals with advantageous characteristics are more likely to survive and reproduce
 4. These advantageous characteristics are passed on to offspring
-5. Over many generations, the frequency of the advantageous allele in the population increases
+5. Over many generations, the [frequency](/glossary/) of the advantageous allele in the population increases
 6. This can eventually lead to the evolution of new species
 
 **Selective breeding (artificial selection)**
@@ -594,16 +594,16 @@ Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 
 ### 7.1 Ecosystems
 
-- An ecosystem is all the organisms living in a particular area, plus the non-living (abiotic)
+- An [ecosystem](/glossary/) is all the organisms living in a particular area, plus the non-living (abiotic)
   components (temperature, water, light, soil, air)
 - Biotic factors: living factors that affect organisms (food availability, predation, disease,
   competition)
 - Abiotic factors: non-living factors (temperature, rainfall, pH, light intensity, mineral
   availability)
-- A habitat is the place where an organism lives; a niche is its role within the ecosystem
+- A [habitat](/glossary/) is the place where an organism lives; a niche is its role within the ecosystem
 - **Sampling techniques**:
   - Quadrats: placed randomly; count/estimate percentage cover of species within the quadrat; repeat
-    to calculate mean
+    to calculate [mean](/glossary/)
   - Transects: a line placed across an area; quadrats placed at regular intervals along the line
 
 ### 7.2 Food Chains and Webs
@@ -620,15 +620,15 @@ Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 - **Energy transfer**: approximately 90% of energy is lost at each trophic level (through
   respiration, movement, heat, waste); only about 10% is transferred to the next level
 - **Pyramids of biomass**: show the total biomass at each trophic level; always pyramid-shaped
-  (biomass decreases up the food chain)
+  (biomass decreases up the [food chain](/glossary/))
 - **Pyramids of numbers**: show the number of organisms at each trophic level; may not be
   pyramid-shaped (e.g., one oak tree supporting thousands of insects)
 
 ### 7.3 Nutrient Cycles
 
-**Carbon cycle**
+**[Carbon cycle](/glossary/)**
 
-- Carbon dioxide is removed from the atmosphere by photosynthesis
+- Carbon dioxide is removed from the [atmosphere](/glossary/) by photosynthesis
 - Carbon is passed along food chains when organisms eat each other
 - Carbon dioxide is returned to the atmosphere by respiration, combustion (burning fossil fuels),
   and decomposition
@@ -703,10 +703,10 @@ Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 | ---------------- | ------------------------------------------------------------------------------------------------------------------ |
 | Mitosis          | Cell division producing two identical diploid daughter cells                                                       |
 | Meiosis          | Cell division producing four genetically different haploid cells                                                   |
-| Osmosis          | The net movement of water molecules across a partially permeable membrane from a dilute to a concentrated solution |
-| Diffusion        | The net movement of particles from an area of higher concentration to an area of lower concentration               |
+| Osmosis          | The net movement of water molecules across a partially permeable membrane from a dilute to a concentrated [solution](/glossary/) |
+| [Diffusion](/glossary/)        | The net movement of particles from an area of higher concentration to an area of lower concentration               |
 | Active transport | The movement of particles against a concentration gradient, requiring energy                                       |
-| Homeostasis      | The maintenance of a constant internal environment                                                                 |
+| [Homeostasis](/glossary/)      | The maintenance of a constant internal environment                                                                 |
 | Niche            | The role of an organism within its ecosystem                                                                       |
 | Biodiversity     | The variety of living organisms in an area                                                                         |
 | Adaptation       | A feature that makes an organism better suited to its environment                                                  |
@@ -781,7 +781,7 @@ Ratio: 3 brown : 1 blue (phenotype) or 1 BB : 2 Bb : 1 bb (genotype)
 ### Example 1: Punnett Square for Cystic Fibrosis
 
 **Problem:** Both parents are carriers of cystic fibrosis (heterozygous, Cc). What is the
-probability their child will have cystic fibrosis? **Solution:** Cross Cc x Cc. Punnett square: C
+[probability](/glossary/) their child will have cystic fibrosis? **Solution:** Cross Cc x Cc. Punnett square: C
 from one parent along top, C and c from other down side. Results: CC (unaffected, 25%), Cc (carrier,
 50%), cc (affected, 25%). Probability of having cystic fibrosis = 25%.
 
@@ -804,7 +804,7 @@ GCSE Biology covers cell biology (structure, organelles, microscopy, mitosis, me
 organisation (digestive system, circulatory system, respiratory system, nervous and endocrine
 systems), infection and response (pathogens, immune response, vaccination, antibiotics),
 bioenergetics (photosynthesis, respiration, metabolism), homeostasis (temperature, blood glucose,
-kidney function), inheritance (DNA, Punnett squares, genetic disorders, natural selection, genetic
+kidney function), [inheritance](/glossary/) (DNA, Punnett squares, genetic disorders, natural selection, genetic
 engineering), and ecology (ecosystems, food chains, nutrient cycles, human impact). Key exam skills
 include precise scientific terminology, structured answers for extended-response questions, and the
 ability to interpret data from graphs and tables.

@@ -34,7 +34,7 @@ frequencies, and $\gamma_j$ are damping constants.
 
 ### 11.2 Group and Phase Velocity
 
-- **Phase velocity:** $v_p = \omega/k = c/n$.
+- **Phase [velocity](/glossary/):** $v_p = \omega/k = c/n$.
 - **Group velocity:** $v_g = d\omega/dk = c/(n + \omega\, dn/d\omega)$.
 
 For normal dispersion, $v_g \lt v_p$. In regions of anomalous dispersion, $v_g$ can exceed $c$ or
@@ -190,7 +190,7 @@ The group velocity $v_g = d\omega/dk$ is the velocity of the envelope of a wave 
 **Mistake 2: Confusing normal and anomalous dispersion regions**
 Normal dispersion ($dn/d\lambda < 0$) occurs away from resonances, while anomalous dispersion ($dn/d\lambda > 0$) occurs near absorption resonances. Students sometimes assume anomalous dispersion is the "usual" behaviour or confuse the sign convention. The Lorentz oscillator model evidently shows that $n$ decreases with wavelength away from resonances.
 
-**Mistake 3: Forgetting that the Abbe number characterises dispersive power**
+**Mistake 3: Forgetting that the Abbe number characterises dispersive [power](/glossary/)**
 The Abbe number $V_d = (n_d - 1)/(n_F - n_C)$ measures how much a material disperses. A high Abbe number means low dispersion. Students sometimes use the Abbe number formula backwards or confuse crown glass (high $V_d$, low dispersion) with flint glass (low $V_d$, high dispersion) when designing achromatic doublets.
 
 ## Cross-References

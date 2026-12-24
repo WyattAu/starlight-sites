@@ -33,7 +33,7 @@ and cultural context influence behaviour.
 The sociocultural level of analysis (SCLOA) investigates how the social environment and cultural
 context shape behaviour, cognition, and identity. Its guiding principle is that human behaviour
 cannot be fully understood in isolation from the social groups and cultural systems in which
-individuals are embedded. This level of analysis bridges psychology with sociology and anthropology,
+individuals are embedded. This level of analysis bridges [psychology](/glossary/) with sociology and anthropology,
 drawing on cross-cultural research, social psychology experiments, and ethnographic methods to
 demonstrate that many phenomena considered universal are in fact culturally variable.
 

@@ -35,12 +35,12 @@ built-in Desmos graphing calculator.
 
 <div class="table-wrap">
 
-| Domain                                | Approximate Weight | Question Count |
+| [Domain](/glossary/)                                | Approximate Weight | Question Count |
 | ------------------------------------- | ------------------ | -------------- |
 | **Algebra**                           | ~35%               | 13-15          |
 | **Advanced Math**                     | ~35%               | 13-15          |
 | **Problem Solving and Data Analysis** | ~15%               | 5-7            |
-| **Geometry and Trigonometry**         | ~15%               | 5-7            |
+| **[Geometry](/glossary/) and Trigonometry**         | ~15%               | 5-7            |
 
 </div>
 
@@ -92,7 +92,7 @@ Three solution methods:
 **Key concepts:**
 
 - A system has **one solution** if the lines intersect (different slopes).
-- A system has **no solution** if the lines are parallel (same slope, different intercepts).
+- A system has **no solution** if the lines are parallel (same [slope](/glossary/), different intercepts).
 - A system has **infinitely many solutions** if the lines are identical (same slope and intercept).
 
 ### Linear Functions and Graphs
@@ -100,9 +100,9 @@ Three solution methods:
 The equation of a line: $y = mx + b$
 
 - $m$ = slope $= \frac{\Delta y}{\Delta x} = \frac{y_2 - y_1}{x_2 - x_1}$
-- $b$ = y-intercept (value of $y$ when $x = 0$)
+- $b$ = [y-intercept](/glossary/) (value of $y$ when $x = 0$)
 
-**Forms of a linear equation:**
+**Forms of a [linear equation](/glossary/):**
 
 <div class="table-wrap">
 
@@ -121,7 +121,7 @@ negative reciprocals ($m_1 \cdot m_2 = -1$).
 
 **Standard form:** $f(x) = ax^2 + bx + c$
 
-**Vertex form:** $f(x) = a(x - h)^2 + k$, where $(h, k)$ is the vertex.
+**[Vertex](/glossary/) form:** $f(x) = a(x - h)^2 + k$, where $(h, k)$ is the vertex.
 
 **Factored form:** $f(x) = a(x - r_1)(x - r_2)$, where $r_1, r_2$ are the x-intercepts (roots).
 
@@ -135,7 +135,7 @@ $$
 
 The vertex is at $x = -\frac{b}{2a}$.
 
-**The discriminant** $D = b^2 - 4ac$ determines the nature of the roots:
+**The [discriminant](/glossary/)** $D = b^2 - 4ac$ determines the nature of the roots:
 
 <div class="table-wrap">
 
@@ -147,9 +147,9 @@ The vertex is at $x = -\frac{b}{2a}$.
 
 </div>
 
-**Factoring quadratics:** Look for integer factor pairs of $ac$ that sum to $b$.
+**[Factoring](/glossary/) quadratics:** Look for integer factor pairs of $ac$ that sum to $b$.
 
-**The quadratic formula:**
+**The [quadratic formula](/glossary/):**
 
 $$
 x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
@@ -181,15 +181,15 @@ $$
 (a + b)(a - b) = a^2 - b^2
 $$
 
-**Division:** Use polynomial long division or synthetic division. The Remainder Theorem states that
+**Division:** Use [polynomial](/glossary/) long division or synthetic division. The Remainder Theorem states that
 the remainder when $P(x)$ is divided by $(x - c)$ is $P(c)$. The Factor Theorem states that
 $(x - c)$ is a factor of $P(x)$ if and only if $P(c) = 0$.
 
 ### Functions and Their Graphs
 
-A function $f$ maps each input $x$ to exactly one output $f(x)$.
+A [function](/glossary/) $f$ maps each input $x$ to exactly one output $f(x)$.
 
-**Domain:** The set of all valid inputs. **Range:** The set of all possible outputs.
+**Domain:** The set of all valid inputs. **[Range](/glossary/):** The set of all possible outputs.
 
 **Key function families:**
 
@@ -197,10 +197,10 @@ A function $f$ maps each input $x$ to exactly one output $f(x)$.
 
 | Function       | Equation               | Graph Shape       | Key Feature              |
 | -------------- | ---------------------- | ----------------- | ------------------------ |
-| Linear         | $f(x) = mx + b$        | Straight line     | Constant rate of change  |
+| Linear         | $f(x) = mx + b$        | Straight line     | Constant [rate](/glossary/) of change  |
 | Quadratic      | $f(x) = ax^2 + bx + c$ | Parabola          | Vertex, axis of symmetry |
 | Exponential    | $f(x) = a \cdot b^x$   | Exponential curve | Horizontal asymptote     |
-| Absolute value | $f(x) = \|x\|$         | V-shape           | Vertex at origin         |
+| [Absolute value](/glossary/) | $f(x) = \|x\|$         | V-shape           | Vertex at origin         |
 | Square root    | $f(x) = \sqrt{x}$      | Half parabola     | Domain: $x \geq 0$       |
 
 </div>
@@ -217,7 +217,7 @@ A function $f$ maps each input $x$ to exactly one output $f(x)$.
 
 ### Inequalities
 
-**Linear inequalities:** Solve like equations, but reverse the inequality sign when multiplying or
+**Linear inequalities:** Solve like equations, but reverse the [inequality](/glossary/) sign when multiplying or
 dividing by a negative number.
 
 - $ax + b > 0 \implies x > -\frac{b}{a}$ (if $a > 0$)
@@ -323,7 +323,7 @@ $$
 \cos(2\theta) = \cos^2\theta - \sin^2\theta
 $$
 
-**Unit circle:** A circle of radius 1 centred at the origin. Key values at standard angles:
+**Unit [circle](/glossary/):** A circle of radius 1 centred at the origin. Key values at standard angles:
 
 <div class="table-wrap">
 
@@ -358,7 +358,7 @@ $$
 
 **Arc length:** $L = r\theta$ (where $\theta$ is in radians)
 
-**Arc area (sector):** $A = \frac{1}{2}r^2\theta$ (where $\theta$ is in radians)
+**Arc [area](/glossary/) (sector):** $A = \frac{1}{2}r^2\theta$ (where $\theta$ is in radians)
 
 ### Polynomial Equations
 
@@ -388,7 +388,7 @@ $$
 
 ### Ratios and Proportions
 
-A ratio $a:b$ expresses a relationship between two quantities. A proportion states that two ratios
+A [ratio](/glossary/) $a:b$ expresses a relationship between two quantities. A [proportion](/glossary/) states that two ratios
 are equal: $\frac{a}{b} = \frac{c}{d}$.
 
 **Strategy:** Set up a proportion and cross-multiply: $ad = bc$.
@@ -417,11 +417,11 @@ $$
 
 | Measure                | Definition                                                         |
 | ---------------------- | ------------------------------------------------------------------ |
-| **Mean**               | Sum of values divided by the count: $\bar{x} = \frac{\sum x_i}{n}$ |
-| **Median**             | Middle value when data is sorted                                   |
-| **Mode**               | Most frequently occurring value                                    |
+| **[Mean](/glossary/)**               | Sum of values divided by the count: $\bar{x} = \frac{\sum x_i}{n}$ |
+| **[Median](/glossary/)**             | Middle value when data is sorted                                   |
+| **[Mode](/glossary/)**               | Most frequently occurring value                                    |
 | **Range**              | Maximum minus minimum                                              |
-| **Standard deviation** | Average distance of each value from the mean                       |
+| **[Standard deviation](/glossary/)** | Average distance of each value from the mean                       |
 | **IQR**                | Third quartile minus first quartile ($Q_3 - Q_1$)                  |
 
 </div>
@@ -439,7 +439,7 @@ $$
 
 ### Probability
 
-**Basic probability:** $P(A) = \frac{\text{favourable outcomes}}{\text{total outcomes}}$
+**Basic [probability](/glossary/):** $P(A) = \frac{\text{favourable outcomes}}{\text{total outcomes}}$
 
 **Complement:** $P(A^c) = 1 - P(A)$
 
@@ -447,7 +447,7 @@ $$
 
 **Intersection (and):** $P(A \cap B) = P(A) \cdot P(B)$ if $A$ and $B$ are independent.
 
-**Conditional probability:** $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$
+**[Conditional probability](/glossary/):** $P(A \mid B) = \frac{P(A \cap B)}{P(B)}$
 
 Two events are independent if and only if $P(A \mid B) = P(A)$.
 
@@ -459,7 +459,7 @@ Two events are independent if and only if $P(A \mid B) = P(A)$.
 - $r = -1$: perfect negative linear relationship
 - $r = 0$: no linear relationship
 
-**Line of best fit (least squares regression):** $\hat{y} = mx + b$
+**[Line of best fit](/glossary/) (least squares regression):** $\hat{y} = mx + b$
 
 The coefficient of determination $r^2$ represents the proportion of variance in $y$ explained by the
 linear relationship with $x$.
@@ -487,7 +487,7 @@ $$
 | -------- | ------------------------------------------------------------------------ |
 | Length   | 1 foot = 12 inches; 1 yard = 3 feet; 1 mile = 5280 feet                  |
 | Weight   | 1 pound = 16 ounces; 1 ton = 2000 pounds                                 |
-| Volume   | 1 cup = 8 fl oz; 1 pint = 2 cups; 1 quart = 2 pints; 1 gallon = 4 quarts |
+| [Volume](/glossary/)   | 1 cup = 8 fl oz; 1 pint = 2 cups; 1 quart = 2 pints; 1 gallon = 4 quarts |
 | Metric   | 1 km = 1000 m; 1 m = 100 cm; 1 kg = 1000 g                               |
 
 </div>
@@ -621,8 +621,8 @@ functions, and applying formulas become automatic.
 
 - [Reading and Writing](/reading-and-writing/) -- Evidence-based reasoning and careful reading of word problems are essential for both SAT sections.
 - [Algebra](/mathematics/algebra/) -- Detailed coverage of linear equations, quadratics, and functions extends the algebra overview here.
-- [Geometry](/mathematics/geometry/) -- Circle equations, coordinate geometry, and trigonometry are covered in greater depth in this topic.
-- [Data Analysis](/mathematics/data-analysis/) -- Statistics, probability, and data interpretation build on the Problem Solving section here.
+- [Geometry](/mathematics/geometry/) -- Circle equations, [coordinate geometry](/glossary/), and trigonometry are covered in greater depth in this topic.
+- [Data Analysis](/mathematics/data-analysis/) -- Statistics, probability, and [data interpretation](/glossary/) build on the Problem Solving section here.
 
 ## Intuition
 

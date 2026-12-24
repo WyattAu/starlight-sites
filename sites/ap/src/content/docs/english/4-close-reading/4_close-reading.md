@@ -22,8 +22,8 @@ categories:
 
 ## What Is Close Reading?
 
-Close reading is the careful, detailed analysis of a text to understand how the author uses
-language, structure, and rhetorical choices to create meaning and achieve a purpose. It goes beyond
+Close reading is the careful, detailed [analysis](/glossary/) of a text to understand how the author uses
+language, structure, and rhetorical choices to create meaning and achieve a [purpose](/glossary/). It goes beyond
 summarising what a text says to examining how the text works.
 
 Close reading involves multiple readings of a passage, each focused on a different aspect of the
@@ -48,9 +48,9 @@ text. The goal is to move from surface-level comprehension to deep analytical un
 
 - Circle or underline significant words, phrases, and sentences
 - Note figurative language, imagery, and rhetorical devices
-- Identify patterns of diction (formal/informal, concrete/abstract, technical/accessible)
-- Mark syntax patterns (short/long sentences, parallel structure, repetition)
-- Note shifts in tone, perspective, or focus
+- Identify patterns of [diction](/glossary/) (formal/informal, concrete/abstract, technical/accessible)
+- Mark [syntax](/glossary/) patterns (short/long sentences, parallel structure, repetition)
+- Note shifts in [tone](/glossary/), perspective, or focus
 
 ### Annotation Symbols (Develop Your Own System)
 
@@ -83,8 +83,8 @@ Both words denote "thin," but their connotations produce entirely different effe
 
 ### Tone
 
-Tone is the **author's attitude** toward the subject and audience. It is revealed through diction,
-syntax, imagery, and figurative language. Identifying tone requires specific textual evidence.
+Tone is the **author's attitude** toward the subject and [audience](/glossary/). It is revealed through diction,
+syntax, imagery, and figurative language. Identifying tone requires specific textual [evidence](/glossary/).
 
 ### Mood
 
@@ -128,7 +128,7 @@ the audience and engaging them emotionally.
 
 The author's purpose drives every rhetorical choice:
 
-- A **persuasive** text uses strong claims, logical reasoning, emotional appeals, and call to action
+- A **persuasive** text uses strong claims, logical [reasoning](/glossary/), emotional appeals, and call to action
 - An **informative** text uses clear definitions, structured explanations, and objective language
 - An **entertaining** text uses vivid imagery, narrative techniques, and sensory detail
 
@@ -148,7 +148,7 @@ Creating vivid sensory impressions of people, places, objects, or experiences. D
 imagery (appeals to sight, sound, touch, taste, smell) to immerse the reader.
 
 **Analytical questions**: Which senses are invoked? What specific details are chosen, and what is
-their effect? How does the description advance the author's argument or purpose?
+their effect? How does the description advance the author's [argument](/glossary/) or purpose?
 
 ### Exposition
 
@@ -248,4 +248,4 @@ Close reading is about **what the text actually says and how it says it**, not w
 - [Rhetorical Analysis](/english/1-rhetorical-analysis/rhetorical-analysis/): Builds directly on close reading skills to analyze how authors use language to achieve specific purposes and effects.
 - [Argument Essay](/english/2-argument/argument/): Applies close reading techniques to evaluate the strength and effectiveness of arguments in written texts.
 - [Synthesis Essay](https://chemistry.wyattau.com/2-organic-chemistry/synthesis/): Uses close reading to evaluate and integrate multiple sources into a coherent argument.
-- [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your close reading abilities and provides practice with exam-style questions requiring careful textual analysis.
+- [AP English Diagnostic Test](https://gcse.wyattau.com/computer-science/diagnostic-test/): Assesses your close reading abilities and provides practice with exam-[style](/glossary/) questions requiring careful textual analysis.

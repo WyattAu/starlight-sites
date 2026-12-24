@@ -17,7 +17,7 @@ description: "1. A noiseless channel has bandwidth 8000 Hz. What is the maximum 
 }
 </script>
 
-1. **Nyquist theorem.** A noiseless channel has bandwidth 8000 Hz. What is the maximum data rate
+1. **Nyquist theorem.** A noiseless channel has [bandwidth](/glossary/) 8000 Hz. What is the maximum data rate
    with 16 signal levels? With 256 signal levels?
 
 2. **Shannon capacity.** A channel has bandwidth 4 MHz and SNR = 24 dB. Compute the maximum
@@ -43,7 +43,7 @@ description: "1. A noiseless channel has bandwidth 8000 Hz. What is the maximum 
    propagation speed $2 \times 10^8$ m/s. What is the minimum frame size? How does it compare to the
    standard Ethernet minimum of 64 bytes?
 
-9. **Switching latency.** A 1000-byte frame passes through 5 store-and-forward switches on 100 Mbps
+9. **Switching [latency](/glossary/).** A 1000-byte frame passes through 5 store-and-forward switches on 100 Mbps
    links (ignore propagation delay). Compute the total latency. Repeat for cut-through switching.
 
 10. **Subnetting.** Given the network `172.16.0.0/16`Create subnets to support 100 hosts, 50 hosts,
@@ -56,8 +56,8 @@ description: "1. A noiseless channel has bandwidth 8000 Hz. What is the maximum 
 12. **IPv6 addressing.** Expand the IPv6 address `2001:db8::1` to its full 128-bit form. How many
     /64 subnets does a /56 prefix provide? How many /128 addresses per /64?
 
-13. **Dijkstra's algorithm.** Given the network topology below, find the shortest path tree from
-    router S to all destinations:
+13. **Dijkstra's [algorithm](/glossary/).** Given the network topology below, find the shortest path [tree](/glossary/) from
+    [router](/glossary/) S to all destinations:
 
     ```
     S --2-- A --1-- B
@@ -83,9 +83,9 @@ description: "1. A noiseless channel has bandwidth 8000 Hz. What is the maximum 
     $\mathrm{RTT_s} = \mathrm{RTT_d} = 0$).
 
 17. **DNS resolution.** A client at `192.168.1.100` wants to resolve `www.example.com`. Describe the
-    complete resolution process, including: the recursive query to the local resolver, the iterative
+    complete resolution process, including: the recursive [query](/glossary/) to the local resolver, the iterative
     queries to root and TLD servers, and the role of caching. How many round trips are needed on a
-    cold cache?
+    cold [cache](/glossary/)?
 
 18. **HTTP performance.** A web page contains 1 HTML document (10 KB), 5 CSS files (20 KB total), 10
     images (500 KB total), and 2 JavaScript files (100 KB total). Compare the total time to load the
@@ -102,8 +102,8 @@ _Hint:_ Total data = 630 KB = 5.04 Mb. Transmission time = 5.04 / 10 = 0.504 s.
   504 ms = 1 $\times$ 50 + 16 $\times$ 50 + 504 = 1354 ms.
 - HTTP/2: 1 RTT for handshake, all requests multiplexed. 1 $\times$ 50 + 504 = 554 ms.
 
-1. **Firewall rules.** A company has a web server at `203.0.113.10`A mail server at
-    `203.0.113.20`And an internal network `10.0.0.0/24`. Write a set of packet filtering rules that:
+1. **[Firewall](/glossary/) rules.** A company has a web server at `203.0.113.10`A mail server at
+    `203.0.113.20`And an internal network `10.0.0.0/24`. Write a set of [packet](/glossary/) filtering rules that:
     (a) allows external HTTP/HTTPS to the web server, (b) allows external SMTP to the mail server,
     (c) allows internal users to access any external service, (d) blocks all other inbound traffic.
 
@@ -128,7 +128,7 @@ _Hint:_ Total data = 630 KB = 5.04 Mb. Transmission time = 5.04 / 10 = 0.504 s.
     with the physical layer data rate? What overhead factors contribute to the difference?
 
 6. **VPN tunnelling.** A company uses IPsec in tunnel mode between two gateways. An employee at
-    site A sends a packet to a server at site B. Describe the encapsulation steps: (a) original
+    site A sends a packet to a server at site B. Describe the [encapsulation](/glossary/) steps: (a) original
     packet format, (b) how the gateway adds the ESP header/trailer and new IP header, and (c) how
     the receiving gateway decapsulates. What fields in the new IP header differ from the original?
 
@@ -152,13 +152,13 @@ _Hint:_ Total data = 630 KB = 5.04 Mb. Transmission time = 5.04 / 10 = 0.504 s.
 
 ## Intuition
 
-Problem sets are where theory meets practice. Working through network problems trains you to think about data flow the way a postal system thinks about mail: addresses, routing, queuing, and delivery guarantees. Each problem is a scenario where you must choose the right protocol or configuration, like a logistics manager deciding whether to send a package by air or sea based on cost, speed, and reliability requirements.
+Problem sets are where theory meets practice. Working through network problems trains you to think about data flow the way a postal system thinks about mail: addresses, routing, queuing, and delivery guarantees. Each problem is a scenario where you must choose the right [protocol](/glossary/) or configuration, like a logistics manager deciding whether to send a package by air or sea based on cost, speed, and reliability requirements.
 
 ## Worked Examples
 
 ### Example 1: Subnetting
 
-**Problem.** An organisation has IP address 192.168.1.0/24. It needs 8 subnets. Design the
+**Problem.** An organisation has [IP address](/glossary/) 192.168.1.0/24. It needs 8 subnets. Design the
 subnetting.
 
 **Solution.** Borrow 3 bits ($2^3 = 8$ subnets). New mask: /27 (255.255.255.224). Subnets:

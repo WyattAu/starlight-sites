@@ -5,7 +5,7 @@ description: "This section covers electricity concepts, definitions, and applica
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Electricity, attempt the practice problems cold, and only then check the worked solutions.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). Revision works best in one direction here: read [Electricity](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
 
 # Electricity
 
@@ -24,7 +24,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 If Electricity feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

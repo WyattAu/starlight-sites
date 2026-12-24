@@ -17,7 +17,7 @@ description: "This resource is created as a aggregation of best practices in Dar
 
 ## Abstract
 
-This resource is created as a aggregation of best practices in Dart and Flutter listed as a
+This resource is created as a aggregation of best practices in [Dart](/glossary/) and Flutter listed as a
 Tutorial.
 
 :::note
@@ -37,7 +37,7 @@ Therefore when Dart code uses Flutter, compiler explorer cannot be used and Dart
 ## Dart Introduction
 
 Dart is an OOP focus programming language developed by Google, desgined for native support by
-Compiling to native machine code with AOT (Ahead-of-Time) compilation, and fast reiteration with JIT
+Compiling to native machine code with [AOT (Ahead-of-Time) compilation](/glossary/), and fast reiteration with JIT
 (Just-in-Time) compilation that enables hot-reload. Parallelism in Dart relies on isolates instead
 of threads appraoch, which are thread-like execution units that have separate memory, therefore no
 State sharing is possible and rely on messaging when communcation between isolates are needed.
@@ -47,7 +47,7 @@ Memory management in Dart relies on garbage collector, with no direct memory acc
 
 Flutter is a multi-platform (IOS, Android, Windows, macOS, Linux, web) UI Framework. Flutter rely
 Heavily on immutable widgets, with lifecycle, state, and layout handled by Impeller (Flutter 3.29+).
-Developing Flutter relies heavily on widget compositions and core primitives.
+Developing Flutter relies heavily on [widget](/glossary/) compositions and core primitives.
 
 ## Where Dart Runs
 
@@ -68,7 +68,7 @@ The dual JIT/AOT strategy is the defining architectural decision in Dart. During
 Uses JIT compilation with **hot reload**, the VM injects updated source into the running process
 without restarting. In release, the AOT compiler (`dart2native` / `flutter build`) produces a
 Standalone binary with no runtime dependency on the VM. This is not an interpreter trick; the AOT
-Compiler performs tree-shaking, type inference, and inlining to produce code competitive with C++ on
+Compiler performs tree-shaking, [type inference](/glossary/), and inlining to produce code competitive with C++ on
 Numeric benchmarks.
 
 ### Flutter
@@ -106,8 +106,8 @@ dynamic anything = 'flexible'; // no static type checking
 Object something = 'typed';    // static type is Object, runtime type is String
 ```
 
-Dart supports generics, mixins, extension methods, abstract classes, and **operator overloading**
-Via user-defined operators. It does not support multiple inheritance or raw pointers.
+Dart supports generics, mixins, [extension methods](/glossary/), abstract classes, and **operator overloading**
+Via user-defined operators. It does not support multiple [inheritance](/glossary/) or raw pointers.
 
 ## Dart vs Kotlin vs Swift
 
@@ -161,7 +161,7 @@ This is a complete Dart program. Let's dissect it:
 
 - **`void`**, The return type. `main()` returns nothing. Dart supports `void`, `int`, `double`
   `bool`, `String`, `Null` and user-defined types. `void` is a special type indicating no value.
-- **`main()`**, The entry point. The Dart VM looks for a top-level function named `main`. It can
+- **`main()`**, The entry point. The Dart VM looks for a top-level [function](/glossary/) named `main`. It can
   optionally accept `List<String> args` for command-line arguments.
 - **`print()`**, A top-level function from `dart:core` (implicitly imported). Writes to stdout with
   a newline.
@@ -191,7 +191,7 @@ Run it:
 dart run hello.dart --verbose
 ```
 
-This demonstrates imports, nullable-safe list access, string interpolation, and conditional
+This demonstrates imports, nullable-safe [list](/glossary/) access, string interpolation, and conditional
 Execution, all within a single file.
 
 ## Typical Toolchain Required
@@ -221,7 +221,7 @@ Mutexes, no shared mutable state.
 
 ### How Isolates Work
 
-Each isolate has its own memory heap, its own event loop, and its own garbage collector. Two
+Each [isolate](/glossary/) has its own memory heap, its own event loop, and its own garbage collector. Two
 Isolates cannot access the same memory location. Communication happens exclusively through message
 Passing via `SendPort` and `ReceivePort`.
 
@@ -412,7 +412,7 @@ Dart is a language designed for building user interfaces, particularly with Flut
 ## Cross-References
 
 - [Entry Point](/03-basics/entrypoint/) -- main() and basic types
-- [Async and Futures](/05-async/async-and-futures/) -- Future, Stream, and async/await
+- [Async and Futures](/05-async/async-and-futures/) -- [Future](/glossary/), [Stream](/glossary/), and [async/await](/glossary/)
 - [Pattern Matching](/07-dart3-features/pattern-matching/) -- Dart 3 pattern matching
 :::
 

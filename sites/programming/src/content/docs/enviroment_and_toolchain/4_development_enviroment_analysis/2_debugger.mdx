@@ -13,10 +13,10 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 ## Intuition
 
-Debugging is the process of stepping through compiled machine code and mapping it back to source-level concepts. Debug symbols are the Rosetta Stone that translates between binary addresses and variable names. DWARF on Linux and PDB on Windows serve this purpose in different formats. The debugger works by setting breakpoints that trap execution, inspecting memory and registers, and evaluating expressions using the compiler's own type information. Understanding the compilation pipeline helps you produce the right debug information for your needs.
+Debugging is the [process](/glossary/) of stepping through compiled machine code and mapping it back to source-level concepts. Debug symbols are the Rosetta Stone that translates between binary addresses and [variable](/glossary/) names. DWARF on Linux and PDB on Windows serve this purpose in different formats. The [debugger](/glossary/) works by setting breakpoints that trap execution, inspecting memory and registers, and evaluating expressions using the [compiler](/glossary/)'s own type information. Understanding the compilation pipeline helps you produce the right debug information for your needs.
 
 A compiled C++ binary consists of machine code instructions. To map an Instruction Pointer (IP)
-Address back to a specific line of C++ source code, variable name, or stack frame, the debugger
+Address back to a specific line of C++ source code, variable name, or [stack](/glossary/) frame, the debugger
 Requires **Debug Symbols**.
 
 This module analyzes the architecture of symbol formats, the mechanics of mapping source paths, and
@@ -58,7 +58,7 @@ Granularity of source-level mapping.
 | :---- | :------------------------------------------------------------------------------------------------------- | :----------------- |
 | `-g0` | No debug information (default for release).                                                              | None               |
 | `-g1` | Minimal: line numbers and source file names only. No local variable information.                         | Small              |
-| `-g2` | Standard (same as `-g`): Full debug info including local variables, function signatures, types.          | Moderate           |
+| `-g2` | Standard (same as `-g`): Full debug info including local variables, [function](/glossary/) signatures, types.          | Moderate           |
 | `-g3` | Maximum: Includes macro definitions and expanded macro locations. Useful for debugging macro-heavy code. | Large              |
 
 </div>
@@ -79,7 +79,7 @@ readelf -S app | grep debug
 | :---- | :------------------------------------------------------------------------------- |
 | `/Z7` | Old-style: Embeds debug info in each .obj file.                                  |
 | `/Zi` | Program Database: Generates a separate .pdb file.                                |
-| `/ZI` | Edit and Continue: PDB with additional metadata for hot-reload during debugging. |
+| `/ZI` | Edit and [Continue](/glossary/): PDB with additional metadata for hot-reload during debugging. |
 
 </div>
 
@@ -90,7 +90,7 @@ Produces slightly larger PDBs and may inhibit some optimizations.
 
 LLDB is the default debugger for macOS (Xcode) and the preferred modern debugger for Linux/Android
 when using Clang. It uses a Clang frontend for expression evaluation, allowing it to understand
-Modern C++ syntax perfectly.
+Modern C++ [syntax](/glossary/) perfectly.
 
 ### Compilation Requirements
 
@@ -296,7 +296,7 @@ srv*C:\Symbols*https://msdl.microsoft.com/download/symbols
 
 ### Loading Symbols
 
-In WinDbg (Command window):
+In WinDbg ([Command](/glossary/) window):
 
 1. **Set Path:**
    `.sympath srv*C:\Symbols*https://msdl.microsoft.com/download/symbols;C:\MyProject\Build\Debug`
@@ -305,7 +305,7 @@ In WinDbg (Command window):
 ### Time Travel Debugging (TTD)
 
 WinDbg Preview supports TTD, allowing you to record the execution of a process and then replay it
-Forwards and backwards. This is invaluable for non-deterministic concurrency bugs.
+Forwards and backwards. This is invaluable for non-deterministic [concurrency](/glossary/) bugs.
 
 1. Launch WinDbg Preview as Administrator.
 2. Select "Launch Executable (Advanced)".
@@ -405,7 +405,7 @@ Recommended for Windows MSVC builds.
 
 When a process crashes (e.g., segmentation fault), the OS can write the complete memory image of the
 Process to a file called a **core dump**. This file can be loaded into a debugger to inspect the
-State at the moment of the crash, without needing to reproduce the crash.
+[State](/glossary/) at the moment of the crash, without needing to reproduce the crash.
 
 ### Enabling Core Dumps on Linux
 
@@ -491,7 +491,7 @@ windbg -z crash.dmp
 ### Race Condition Detection
 
 For race conditions, debuggers alone are insufficient because the problem is timing-dependent. Use
-Thread Sanitizer (TSan) instead:
+[Thread](/glossary/) Sanitizer (TSan) instead:
 
 ```bash
 clang++ -g -O1 -fsanitize=thread main.cpp -o app_tsan
@@ -502,7 +502,7 @@ clang++ -g -O1 -fsanitize=thread main.cpp -o app_tsan
 ## Debug Info and Optimization Interaction
 
 Debugging optimized binaries (`-O2, -O3`) is fundamentally harder than debugging unoptimized
-Binaries (`-O0`) because the compiler transforms the code in ways that break the 1:1 mapping between
+Binaries (`-O0`) because the compiler transforms the code in ways that [break](/glossary/) the 1:1 mapping between
 Source lines and machine instructions.
 
 ### What Breaks at `-O2`
@@ -513,7 +513,7 @@ Source lines and machine instructions.
    source lines jumps non-sequentially.
 3. **Inlining:** Inlined functions do not appear in the call stack. The debugger may show the
    caller's frame where you expect the callee.
-4. **Loop Unrolling:** Loops are unrolled, making it appear as if the loop body executes only once
+4. **[Loop](/glossary/) Unrolling:** Loops are unrolled, making it appear as if the loop body executes only once
    when stepping.
 
 ### Best Practice: Release with Debug Info

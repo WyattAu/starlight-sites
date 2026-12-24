@@ -23,14 +23,14 @@ categories:
 
 The C++ standard library provides three primary sequence containers: `std::vector`, `std::deque` And
 `std::list`. Each uses a different memory model with distinct trade-offs in terms of random Access,
-insertion/deletion performance, cache locality, and iterator invalidation guarantees. This Section
+insertion/deletion performance, cache locality, and [iterator](/glossary/) invalidation guarantees. This Section
 covers their internal structure, growth strategies, and practical usage patterns.
 
 ### `std::vector`: Contiguous Memory, Capacity, and Reallocation
 
 `std::vector` is a sequence container that encapsulates dynamic-size arrays [N4950 §22.3.11].
-Elements are stored contiguously, meaning that a pointer to the first element can be used as a
-C-style array. This layout provides $O(1)$ random access via pointer arithmetic and excellent cache
+Elements are stored contiguously, meaning that a [pointer](/glossary/) to the first element can be used as a
+C-style [array](/glossary/). This layout provides $O(1)$ random access via pointer arithmetic and excellent cache
 Locality, making `std::vector` the default choice for most use cases.
 
 ```cpp
@@ -92,7 +92,7 @@ A `std::vector` is implemented as three pointers [N4950 §22.3.11.1]:
   (`capacity() = _M_end_of_storage - _M_start`).
 
 This three-pointer structure means `sizeof(std::vector<int>) == 24` on 64-bit systems, regardless of
-the number of elements. The vector itself is always on the stack (or as part of another object);
+the number of elements. The [vector](/glossary/) itself is always on the [stack](/glossary/) (or as part of another [object](/glossary/));
 Only the element storage is on the heap.
 
 ```cpp
@@ -189,7 +189,7 @@ The invalidation rules for `std::vector` [N4950 §22.3.11.5 Table 80]:
 
 <div class="table-wrap">
 
-| Operation                | Iterator                                | Pointer         | Reference       |
+| Operation                | Iterator                                | Pointer         | [Reference](/glossary/)       |
 | ------------------------ | --------------------------------------- | --------------- | --------------- |
 | `push_back` (no realloc) | valid                                   | valid           | valid           |
 | `push_back` (realloc)    | **invalidated**                         | **invalidated** | **invalidated** |
@@ -253,7 +253,7 @@ Stable iterators.
 
 ### `std::deque`: Segment-Based Memory, No Reallocation
 
-`std::deque` (double-ended queue) is a sequence container that supports $O(1)$ insertion and
+`std::deque` ([double](/glossary/)-ended [queue](/glossary/)) is a sequence container that supports $O(1)$ insertion and
 Deletion at both the beginning and the end [N4950 §22.3.8]. Unlike `std::vector`, `std::deque` is Not
 guaranteed to store elements contiguously. Typical implementations use a **map of fixed-size
 Blocks** (segments):
@@ -342,7 +342,7 @@ Note: pointers and references to elements are **never invalidated** by insertion
 
 ### `std::list`: Doubly-Linked List, Stable Splice
 
-`std::list` is a doubly-linked list that supports bidirectional iteration and $O(1)$ insertion and
+`std::list` is a doubly-linked [list](/glossary/) that supports bidirectional iteration and $O(1)$ insertion and
 Deletion at any position, given an iterator [N4950 §22.3.9]. Each element is stored in a separate
 Node, with forward and backward pointers to adjacent nodes. This means:
 
@@ -529,7 +529,7 @@ int main() {
 }
 ```
 
-The proxy reference (`std::vector&lt;bool>::reference`) is a library-defined class that overloads
+The proxy reference (`std::vector&lt;bool>::reference`) is a library-defined [class](/glossary/) that overloads
 `operator bool`, `operator=` and `operator~`. This causes problems with generic code that assumes `T&`
 semantics from `operator[]` [N4950 §22.3.11.2]. Specifically, `std::vector&lt;bool>` does not
 Satisfy the container requirements in [N4950 §22.2] because its elements are not addressable.
@@ -541,8 +541,8 @@ Library if you need compact storage.
 
 ### `std::vector` Exception Safety: Strong Guarantee for `push_back`
 
-The C++ Standard provides a strong exception-safety guarantee for `std::vector::push_back` [N4950
-§22.3.11.5]: if `push_back` throws (either because the element's copy/move constructor throws or
+The C++ Standard provides a strong [exception](/glossary/)-safety guarantee for `std::vector::push_back` [N4950
+§22.3.11.5]: if `push_back` throws (either because the element's copy/move [constructor](/glossary/) throws or
 because memory allocation fails), the vector's state is rolled back to its prior state, no elements
 are lost and the vector remains valid.
 
@@ -603,7 +603,7 @@ Constructors are critical for performance-critical types stored in vectors.
 ### Small Buffer Optimization (SBO) and `std::string`
 
 While `std::vector` does not perform SBO (its elements are always on the heap once allocated),
-`std::string` implements **Small String Optimization**: short strings ( &lt; 15-23 Bytes depending
+`std::string` implements **Small [String](/glossary/) Optimization**: short strings ( &lt; 15-23 Bytes depending
 on implementation) are stored inline in the string object itself, avoiding heap Allocation [N4950
 §23.4.5]. This is an implementation detail, not mandated by the Standard:
 

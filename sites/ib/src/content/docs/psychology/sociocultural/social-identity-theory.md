@@ -18,7 +18,7 @@ description: "Social identity theory (SIT), developed by Henri Tajfel and John T
 ## Introduction
 
 Social identity theory (SIT), developed by Henri Tajfel and John Turner in the 1970s, is one of the
-most influential theories in social psychology. It explains how individuals derive part of their
+most influential theories in social [psychology](/glossary/). It explains how individuals derive part of their
 self-concept from their membership in social groups, and how this social identity drives intergroup
 Behaviour, including prejudice, discrimination, and cooperation.
 
@@ -115,7 +115,7 @@ conflict of interest, prior acquaintance, or meaningful differences between the 
   to produce intergroup discrimination, supporting the cognitive basis of social identity theory.
 - The paradigm has been replicated across cultures, age groups, and experimental variations,
   demonstrating the robustness of the effect.
-- However, the paradigm uses artificial groups with no history, shared identity, or meaningful
+- However, the paradigm uses artificial groups with no [history](/glossary/), shared identity, or meaningful
   interaction. The magnitude of in-group favouritism in real-world groups (which have strong
   emotional attachments and real conflicts of interest) is likely to be much larger.
 - Ethical concerns: participants were deceived about the purpose of the study and the basis for
@@ -190,7 +190,7 @@ Oneself with a successful group to enhance one's own self-esteem.
 
 **Evaluation:**
 
-- The study demonstrates the self-esteem function of social identity, a core prediction of SIT.
+- The study demonstrates the self-esteem function of social identity, a [core](/glossary/) prediction of SIT.
 - The study was conducted in a naturalistic setting (observing students' clothing choices on
   campus), increasing ecological validity.
 - However, the behaviour observed (wearing clothing) is a relatively trivial form of social

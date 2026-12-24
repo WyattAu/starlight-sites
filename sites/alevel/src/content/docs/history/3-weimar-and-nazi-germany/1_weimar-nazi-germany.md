@@ -271,7 +271,7 @@ allowed Hitler to be appointed. Versailles was a necessary condition but not a s
 
 ### Example 2: Essay Plan, "Nazi Germany was a totalitarian state." How far do you agree?
 
-**Introduction**: The Nazi regime possessed many features of totalitarianism, a single party,
+**Introduction**: The Nazi regime possessed many features of [totalitarianism](/glossary/), a single party,
 terror apparatus, propaganda machine, and ideological mission, but significant limitations suggest
 "totalitarian" is an imperfect description.
 

@@ -71,8 +71,8 @@ a Superkey). $\blacksquare$
 
 A decomposition of $R$ into $R_1, R_2, \ldots, R_k$ must satisfy:
 
-1. **Lossless-join:** $R = R_1 \bowtie R_2 \bowtie \cdots \bowtie R_k$. No information is lost.
-2. **Dependency preservation:** Every FD in the original schema is implied by the FDs in the
+1. **Lossless-[join](/glossary/):** $R = R_1 \bowtie R_2 \bowtie \cdots \bowtie R_k$. No information is lost.
+2. **Dependency preservation:** Every FD in the original [schema](/glossary/) is implied by the FDs in the
    decomposed schemas.
 
 **Theorem 4.3 (Lossless-join test).** A decomposition of $R$ into $R_1, R_2$ is lossless if and Only
@@ -209,7 +209,7 @@ with The others.
 
 This illustrates a limitation of BCNF decomposition: it may produce a relation with no common
 Attributes, making lossless join impossible to verify with the pairwise test. In practice, the 3NF
-Synthesis algorithm avoids this issue.
+Synthesis [algorithm](/glossary/) avoids this issue.
 
 </details>
 
@@ -282,7 +282,7 @@ Both are in 4NF (the determining attribute `Course` is a candidate key in each).
 
 ## Intuition
 
-Normalization is the process of breaking a large, messy table into smaller, well-organized tables to eliminate redundancy and prevent update anomalies. Think of it as decluttering a closet: instead of stuffing everything into one drawer, you separate shirts, pants, and socks into their own compartments. Each normal form is a rule that says "if your data looks like this, split it further," the way a good filing system has categories within categories. The trade-off is that more tables mean more JOINs at query time, like having to visit multiple shelves to assemble an outfit.
+[Normalization](/glossary/) is the process of breaking a large, messy table into smaller, well-organized tables to eliminate redundancy and prevent update anomalies. Think of it as decluttering a closet: instead of stuffing everything into one drawer, you separate shirts, pants, and socks into their own compartments. Each normal form is a rule that says "if your data looks like this, split it further," the way a good filing system has categories within categories. The trade-off is that more tables mean more JOINs at [query](/glossary/) time, like having to visit multiple shelves to assemble an outfit.
 
 ## Common Mistakes
 
@@ -295,7 +295,7 @@ Normalization is the process of breaking a large, messy table into smaller, well
 ## Cross-References
 
 - **[Relational Model](/4-databases/relational-model/):** Relational model fundamentals.
-- **[Indexing](/4-databases/indexing/):** Index structures for normalised schemas.
+- **[Indexing](/4-databases/indexing/):** [Index](/glossary/) structures for normalised schemas.
 - **[Query Optimisation](/4-databases/query-optimisation/):** How normalisation affects query planning.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)

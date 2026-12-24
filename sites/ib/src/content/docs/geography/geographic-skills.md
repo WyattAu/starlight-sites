@@ -18,7 +18,7 @@ description: "Study notes for Geographic Skills with worked examples, practice p
 
 ## Intuition
 
-**Geographic skills are like a toolkit for understanding the world, maps, data analysis, and fieldwork are your essential tools:** Geography combines spatial thinking with real-world observation to understand patterns, processes, and connections
+**Geographic skills are like a toolkit for understanding the world, maps, data analysis, and fieldwork are your essential tools:** [Geography](/glossary/) combines spatial thinking with real-world observation to understand patterns, processes, and connections
 
 **Why it matters:** Geographic skills are essential for informed citizenship, environmental stewardship, and professional practice in many fields
 
@@ -108,7 +108,7 @@ Secondary data is data that has been collected by someone else for another purpo
 
 **Evaluation.** When using secondary data, consider its reliability (is the source credible? Has the
 data been peer-reviewed?), accuracy (are measurement methods described? Are confidence intervals
-reported?), relevance (does the data address the research question at the appropriate scale?), and
+reported?), relevance (does the data address the [research question](/glossary/) at the appropriate scale?), and
 currency (when was the data collected? Is it up to date?).
 
 ## Data Presentation
@@ -487,7 +487,7 @@ productivity, drought conditions, and deforestation.
 
 - **[Climate Change](/geography/climate-change/):** Climate change affects all geography
 - **[Population](/geography/population-distribution/):** Population distribution is studied
-- **[Economic Development](/geography/economic-development/):** Development is a core topic
+- **[Economic Development](/geography/economic-development/):** Development is a [core](/glossary/) topic
 
 ## Related in this track
 

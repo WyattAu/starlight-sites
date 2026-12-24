@@ -5,7 +5,7 @@ description: "This section covers structure bonding concepts, definitions, and a
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Use the diagnostic tests to find out whether Structure Bonding needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). Use the diagnostic tests to find out whether Structure Bonding needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Structure Bonding
 

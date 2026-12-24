@@ -15,9 +15,9 @@ description: "What a blocking read really costs, why threads stopped scaling, re
 
 **The Defect.** Programmers treat "read from a socket" as a single step. It is
 not. Between the call and the data there can sit a syscall transition, a
-scheduler decision, a thread park, a wakeup, and a second context switch --
+scheduler decision, a [thread](/glossary/) park, a wakeup, and a second context switch --
 microseconds of machinery per operation, none of it visible in source code.
-At low concurrency this machinery is free. At ten thousand connections it is
+At low [concurrency](/glossary/) this machinery is free. At ten thousand connections it is
 the whole cost model, and the difference between architectures that hold and
 architectures that melt. This chapter makes the waiting explicit: who waits,
 where, and what each model charges for it.
@@ -38,8 +38,8 @@ of operations per syscall -- or per zero syscalls, under SQPOLL.
 
 Call `read(2)` on a socket with no data queued. The costs, in order:
 
-1. **Syscall entry.** The argument marshalling, the mode switch to kernel,
-   the return. Roughly a few hundred nanoseconds to a microsecond even when
+1. **Syscall entry.** The [argument](/glossary/) marshalling, the mode switch to kernel,
+   the [return](/glossary/). Roughly a few hundred nanoseconds to a microsecond even when
    the data is already there -- chapter 2's `strace`-visible overhead.
 2. **The park.** The kernel finds the socket buffer empty, marks the task
    sleepable, and unschedules it. The thread costs nothing while parked --
@@ -60,7 +60,7 @@ operation that waits -- and at high concurrency, also the memory bill below.
 Thread-per-connection is the most natural architecture in the world, and at
 one hundred connections it is unbeatable. Scale it to ten thousand:
 
-- **Stack memory.** Linux defaults allow an 8 MiB stack per thread. Even
+- **[Stack](/glossary/) memory.** Linux defaults allow an 8 MiB stack per thread. Even
   touched-on-demand, ten thousand threads commit real memory:
   $10{,}000 \times 8 \text{ MiB} = 78$ GiB of *address space*, and the
   touched pages of it are physical. Idle connections are the killer: the
@@ -69,8 +69,8 @@ one hundred connections it is unbeatable. Scale it to ten thousand:
 - **Scheduling pressure.** Ten thousand runnable or sleeping threads mean
   the scheduler's wake-one path runs constantly. Context switches are not
   free, and the cache pollution each switch leaves behind taxes every
-  other thread (chapter 1's locality principle, applied to control state).
-- **Kernel object limits.** fd limits, thread limits, and per-thread kernel
+  other thread (chapter 1's locality principle, applied to control [state](/glossary/)).
+- **Kernel [object](/glossary/) limits.** fd limits, thread limits, and per-thread kernel
   structures all scale with the thread count, so the ceiling arrives from
   several directions at once.
 
@@ -106,8 +106,8 @@ length there.
 
 ## 4. async/await: compiler-managed state machines
 
-`async/await` syntax compiles each asynchronous function into a state
-machine. Every `.await` is a potential suspension point: the compiler
+`async/await` [syntax](/glossary/) compiles each asynchronous [function](/glossary/) into a state
+machine. Every `.await` is a potential suspension point: the [compiler](/glossary/)
 partitions the function's locals across the states, and the machine's
 stored state is exactly the locals live across the await. Three properties
 matter for performance:
@@ -119,9 +119,9 @@ matter for performance:
   pooled buffers (below) pair so well with async code.
 - **Zero-cost suspension.** Suspending is storing a state, not parking an
   OS thread: nanoseconds, no syscall, no scheduler. The executor polls a
-  ready queue of state machines with a small thread pool -- many logical
+  ready [queue](/glossary/) of state machines with a small [thread pool](/glossary/) -- many logical
   tasks, few physical threads. This is the C10K fix expressed in language
-  semantics.
+  [semantics](/glossary/).
 - **Blocking is betrayal.** The model works only if tasks yield. One
   blocking call in a task parks the whole worker thread and stalls every
   task sharing it -- the classic "one sync DNS lookup killed my latency"
@@ -151,7 +151,7 @@ comparison says so:
 
 The simplicity dividend is real and enormous: blocking code has no state
 machines to reason about, no executor, no cancellation semantics, and
-errors propagate by return value. Chapter 2's rule applies unchanged --
+errors propagate by [return value](/glossary/). Chapter 2's rule applies unchanged --
 measure the concurrency first. If the measured concurrency is one, the
 non-blocking machinery is pure overhead wearing a fashionable syntax.
 
@@ -180,8 +180,8 @@ Three further mechanisms change the calculus:
   and a slot stays owned by one in-flight operation until its completion.
 - **Chained operations.** `IOSQE_IO_LINK` sequences operations so the
   next runs when the prior completes -- read-then-write with no
-  re-submission and no userspace round trip between them. A proxy relay
-  becomes one chain, not a loop of events.
+  re-submission and no userspace round trip between them. A [proxy](/glossary/) relay
+  becomes one chain, not a [loop](/glossary/) of events.
 - **Multishot operations.** One submission yields completions repeatedly
   (a poll that fires on every readiness, an accept that yields every
   incoming connection) until cancelled or armed once per discipline you

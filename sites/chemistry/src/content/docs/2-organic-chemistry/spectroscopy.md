@@ -30,7 +30,7 @@ A = \varepsilon\,c\,l = \log_{10}\left(\frac{I_0}{I}\right)
 $$
 
 where $A$ is absorbance (unitless), $\varepsilon$ is the molar extinction coefficient (M$^{-1}$cm$^{-1}$),
-$c$ is concentration (M), and $l$ is path length (cm).
+$c$ is [concentration](/glossary/) (M), and $l$ is path length (cm).
 
 **Transmittance:** $T = I/I_0 = 10^{-A}$
 
@@ -82,8 +82,8 @@ $\blacksquare$
 ### 1.4 Applications
 
 - Determining concentration (via Beer-Lambert).
-- Monitoring reaction progress (kinetics).
-- Protein quantification ($\lambda = 280$ nm for aromatic amino acids).
+- Monitoring reaction progress ([kinetics](/glossary/)).
+- [Protein](/glossary/) quantification ($\lambda = 280$ nm for aromatic amino acids).
 - Color and dyes (conjugated systems absorbing visible light).
 
 ## 2. Infrared Spectroscopy
@@ -107,16 +107,16 @@ where $k$ is the force constant (N/m) and $\mu = \frac{m_1 m_2}{m_1 + m_2}$ is t
 
 | Bond Type          | Range (cm$^{-1}$) | Intensity |
 | ------------------ | ----------------- | --------- |
-| O–H (alcohol)      | 3200–3600         | Broad     |
+| O–H ([alcohol](/glossary/))      | 3200–3600         | Broad     |
 | N–H                | 3300–3500         | Medium    |
 | C–H (sp$^3$)      | 2850–3000         | Strong    |
 | C–H (sp$^2$)       | 3000–3100         | Medium    |
 | C–H (sp)           | 3300              | Strong    |
 | C≡N                | 2210–2260         | Strong    |
 | C≡C                | 2100–2260         | Variable  |
-| C=O (aldehyde)     | 1720–1740         | Strong    |
-| C=O (ketone)       | 1705–1725         | Strong    |
-| C=O (ester)        | 1735–1750         | Strong    |
+| C=O ([aldehyde](/glossary/))     | 1720–1740         | Strong    |
+| C=O ([ketone](/glossary/))       | 1705–1725         | Strong    |
+| C=O ([ester](/glossary/))        | 1735–1750         | Strong    |
 | C=O (amide)        | 1640–1690         | Strong    |
 | C=C                | 1620–1680         | Variable  |
 | C–O                | 1000–1300         | Strong    |
@@ -179,7 +179,7 @@ $$
 | Vinylic                        | 4.5–6.5         |
 | Aromatic                       | 6.5–8.0         |
 | Aldehyde                       | 9.0–10.0        |
-| Carboxylic acid                | 10.0–13.0       |
+| [Carboxylic acid](/glossary/)                | 10.0–13.0       |
 
 </div>
 
@@ -240,7 +240,7 @@ arise:
 | R$_3$CH          | 25–50          |
 | C–O (alcohol)    | 50–90          |
 | C–O (ether)      | 60–80          |
-| C=C (alkene)     | 100–150        |
+| C=C ([alkene](/glossary/))     | 100–150        |
 | Aromatic         | 110–160        |
 | C=O              | 160–220        |
 | C≡N              | 115–150        |
@@ -259,7 +259,7 @@ to the carbon it is directly bonded to.
 connecting fragments through quaternary carbons.
 
 **Definition 7 (NOESY/ROESY):** Nuclear Overhauser Effect spectroscopy; reveals spatial proximity
-($< 5$ Å) rather than through-bond coupling. Essential for stereochemistry.
+($< 5$ Å) rather than through-bond coupling. Essential for [stereochemistry](/glossary/).
 
 ## 4. Mass Spectrometry
 
@@ -305,7 +305,7 @@ $$
 
 <div class="table-wrap">
 
-| Functional Group  | Characteristic Fragmentation                    |
+| [Functional Group](/glossary/)  | Characteristic Fragmentation                    |
 | ----------------- | ---------------------------------------------- |
 | Alcohols          | M – 18 (loss of H$_2$O), $\alpha$-cleavage     |
 | Aldehydes         | M – 1, M – 29 (CHO), McLafferty                |
@@ -385,8 +385,8 @@ $\blacksquare$
 2. **Ignoring coupling constants for stereochemistry.** $J$ values distinguish cis ($\sim 6$–12 Hz) from
    trans ($\sim 12$–18 Hz) alkenes and axial-axial ($\sim 8$–12 Hz) from other couplings in
    cyclohexanes. **Fix:** Always extract $J$ values from spectra.
-3. **Misinterpreting IR broadness.** A broad O–H stretch indicates hydrogen bonding (alcohol or acid);
-   a sharp O–H indicates free OH (dilute solution). **Fix:** Run spectra at different concentrations
+3. **Misinterpreting IR broadness.** A broad O–H stretch indicates hydrogen bonding (alcohol or [acid](/glossary/));
+   a sharp O–H indicates free OH (dilute [solution](/glossary/)). **Fix:** Run spectra at different concentrations
    to distinguish.
 4. **Wrong molecular ion in EI-MS.** EI is a hard ionization; the molecular ion may be absent for
    fragile molecules. **Fix:** Use CI, ESI, or soft ionization to find M$^+$.

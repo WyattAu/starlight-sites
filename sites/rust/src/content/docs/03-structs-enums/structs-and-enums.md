@@ -18,7 +18,7 @@ description: "Structs are the primary mechanism for defining custom types in Rus
 ## Structs
 
 Structs are the primary mechanism for defining custom types in Rust. Unlike classes in C++ or Java,
-Structs in Rust do not support inheritance. Composition and trait-based polymorphism are the
+Structs in Rust do not support inheritance. Composition and [trait](/glossary/)-based polymorphism are the
 Idiomatic alternatives.
 
 ### Unit Structs
@@ -60,7 +60,7 @@ let p = Point(3.0, 4.0);
 assert_eq!(p.distance_from_origin(), 5.0);
 ```
 
-Tuple structs with a single field implement the **newtype pattern**, creating a distinct type from
+Tuple structs with a single field implement the **[newtype pattern](/glossary/)**, creating a distinct type from
 the wrapped type:
 
 ```rust
@@ -79,7 +79,7 @@ This is type-safe and zero-cost, the compiler eliminates the wrapper at optimiza
 
 ### Named-Field Structs
 
-The most common form of struct definition:
+The most common form of [struct](/glossary/) definition:
 
 ```rust
 struct Person {
@@ -119,13 +119,13 @@ let bob = Person {
 // bob.name == "Bob", bob.age == 30, bob.email == Some("alice@example.com")
 ```
 
-Struct update syntax moves the remaining fields. After `..alice`. The `alice` binding can no longer Be
+[Struct update syntax](/glossary/) moves the remaining fields. After `..alice`. The `alice` binding can no longer Be
 used in its entirety (it is partially moved), but individual `Copy` fields remain accessible.
 
 ### Struct Layout and `#[repr]`
 
 By default, the compiler is free to reorder fields and add padding for alignment. The `#[repr]`
-Attribute controls the memory layout:
+[Attribute](/glossary/) controls the memory layout:
 
 ```rust
 #[repr(C)]      // C-compatible layout, fields in declaration order, C alignment rules
@@ -156,7 +156,7 @@ Dereferences. Use `#[repr(packed(2))]` or similar to specify minimum alignment.
 
 ### Visibility
 
-By default, all struct fields are private (visible only within the module where the struct is
+By default, all struct fields are private (visible only within the [module](/glossary/) where the struct is
 Defined). Use `pub` to make fields public:
 
 ```rust
@@ -242,8 +242,8 @@ impl Rectangle {
 
 ### Method Dispatch
 
-Rust uses static dispatch by default, the compiler knows the exact type at the call site and
-Monomorphizes the code. Trait methods called through `dyn Trait` use dynamic dispatch via vtable
+Rust uses [static dispatch](/glossary/) by default, the compiler knows the exact type at the call site and
+Monomorphizes the code. Trait methods called through `dyn Trait` use [dynamic dispatch](/glossary/) via vtable
 Indirection.
 
 ```rust
@@ -267,7 +267,7 @@ let a = s.area();  // indirect call through vtable
 
 ## Enums
 
-Enums are algebraic data types (sum types). Each variant can optionally carry data. Rust enums are
+Enums are algebraic data types (sum types). Each [variant](/glossary/) can optionally carry data. Rust enums are
 Discriminated unions, the compiler stores a tag (discriminant) to identify which variant is active.
 
 ### Unit Variants
@@ -386,12 +386,12 @@ fn eval(expr: &Expr, env: &std::collections::HashMap<String, i64>) -> i64 {
 }
 ```
 
-Note the use of `Box<Expr>`without boxing, the enum would be infinitely sized because `Expr`
+Note the use of `Box<Expr>`without boxing, the [enum](/glossary/) would be infinitely sized because `Expr`
 Contains itself recursively.
 
 ## Pattern Matching
 
-Pattern matching is Rust's primary control flow mechanism for enums and is exhaustively checked by
+[Pattern matching](/glossary/) is Rust's primary control flow mechanism for enums and is exhaustively checked by
 the compiler.
 
 ### `match` Expressions
@@ -432,7 +432,7 @@ match r {
 
 ### Match Guards
 
-A match guard is an additional `if` condition on a match arm:
+A match guard is an additional `if` condition on a [match arm](/glossary/):
 
 ```rust
 let num = Some(4);
@@ -600,7 +600,7 @@ Ends.
 
 ### `matches!` Macro
 
-The `matches!` macro is a concise way to check whether a value matches a pattern:
+The `matches!` [macro](/glossary/) is a concise way to check whether a value matches a pattern:
 
 ```rust
 let x = Some(5);
@@ -663,7 +663,7 @@ struct User {
 | Trait        | What it generates                                              |
 | ------------ | -------------------------------------------------------------- |
 | `Debug`      | `fmt::Debug` for `{:?}` formatting                             |
-| `Clone`      | `clone()`deep copy (requires all fields to be `Clone`)      |
+| `Clone`      | `clone()`deep [copy](/glossary/) (requires all fields to be `Clone`)      |
 | `Copy`       | Implicit bitwise copy (requires `Clone`No `Drop`)              |
 | `PartialEq`  | `==` and `!=`structural equality                            |
 | `Eq`         | Marks type as having reflexive equality (requires `PartialEq`) |

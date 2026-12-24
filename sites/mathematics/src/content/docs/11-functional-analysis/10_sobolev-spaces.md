@@ -15,15 +15,15 @@ description: "Sobolev spaces: weak derivatives, completeness, the Poincare inequ
 }
 </script>
 
-The idea of a Sobolev space is to differentiate weakly. A function $u \in L^2$
-need not have a classical derivative, but there may be a $v \in L^2$ with
+The idea of a Sobolev space is to differentiate weakly. A [function](/glossary/) $u \in L^2$
+need not have a classical [derivative](/glossary/), but there may be a $v \in L^2$ with
 
 $$
 \int u\,\varphi' = -\int v\,\varphi \quad \text{for all } \varphi \in C_c^\infty,
 $$
 
 and if such $v$ exists it is the **weak derivative** of $u$, written
-$u' = v$. Integration by parts is the definition rather than a theorem. The
+$u' = v$. [Integration](/glossary/) by parts is the definition rather than a theorem. The
 Sobolev space $W^{k,p}$ collects the functions whose weak derivatives up to order
 $k$ are in $L^p$, and for $p = 2$ the space $H^k = W^{k,2}$ is a Hilbert space.
 
@@ -74,7 +74,7 @@ isometrically into the product $(L^p)^{N}$, $N$ the number of multi-indices.
 The product is Banach, so it suffices to show the image is closed. Let
 $u_n \to u$ in $W^{k,p}$; then $D^\alpha u_n \to v_\alpha$ in $L^p$ for each
 $\alpha$. For any test function $\varphi$, the definition of the weak derivative
-and $L^p$ convergence give
+and $L^p$ [convergence](/glossary/) give
 
 $$
 \int u\, D^\alpha\varphi = \lim_n \int u_n D^\alpha\varphi
@@ -86,7 +86,7 @@ so $v_\alpha$ is the weak derivative $D^\alpha u$, and $u \in W^{k,p}$ with
 $D^\alpha u = v_\alpha$. Hence the image is closed. $\blacksquare$
 
 The only analysis in the proof is that $L^p$ limits commute with integration
-against a fixed test function, which is Hölder's inequality. Completeness is
+against a fixed test function, which is Hölder's [inequality](/glossary/). Completeness is
 otherwise pure functional analysis, and it is what licenses using the Banach and
 Hilbert space theorems; the open mapping theorem, uniform boundedness,
 Lax–Milgram; on spaces of functions.
@@ -136,7 +136,7 @@ requires a weight or a spectral gap.
 
 Poincaré is the Poincaré inequality of
 [the spectral theory of the Laplacian](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/):
-applied to $-\Delta$ with Dirichlet conditions, it says the first eigenvalue
+applied to $-\Delta$ with Dirichlet conditions, it says the first [eigenvalue](/glossary/)
 $\lambda_1 \geq C_\Omega^{-2} > 0$, which is why the Laplacian's spectrum is
 discrete and why solutions of the heat equation decay.
 
@@ -163,7 +163,7 @@ $$
 \leq \sqrt{|x - y|}\;\|u'\|_{L^2},
 $$
 
-by Cauchy–Schwarz. So $u$ is Hölder continuous with exponent $1/2$ and constant
+by Cauchy–Schwarz. So $u$ is Hölder continuous with [exponent](/glossary/) $1/2$ and constant
 $\|u'\|_{L^2}$. For the sup norm, fix any $x_0$:
 
 $$
@@ -178,7 +178,7 @@ $$
 \leq C\,\|u\|_{H^1}.
 $$
 
-Density of $C^\infty$ in $H^1$ extends the inequality, and a uniform limit of
+Density of $C^\infty$ in $H^1$ extends the inequality, and a uniform [limit](/glossary/) of
 continuous functions is continuous, giving the embedding. $\blacksquare$
 
 The two-dimensional statement $\frac{1}{q} = \frac{1}{2} - \frac{1}{2} = 0$ is
@@ -212,7 +212,7 @@ theorem then gives a uniformly convergent subsequence of the mollified family,
 and letting $\delta \to 0$ along a diagonal subsequence extracts an $L^2$-
 convergent subsequence of the original. $\blacksquare$
 
-This is the only source of compactness in the theory, and it is what makes the
+This is the only source of [compactness](/glossary/) in the theory, and it is what makes the
 Dirichlet Laplacian have a discrete spectrum: an operator with compact resolvent
 has eigenvalues marching to infinity, and Rellich–Kondrachov is the compactness
 of the resolvent. The heat kernel's decay, the convergence of spectral
@@ -253,7 +253,7 @@ again, with $n$ the dimension.
   $\frac{1}{p} = \frac{k}{n}$ the embedding into $L^\infty$ fails; into every
   finite $q$ it holds. The failure is not a weakness of the method but the
   critical case, and it is where renormalisation appears.
-- **Assuming $C_c^\infty$ is dense in every Sobolev space on every domain.** For
+- **Assuming $C_c^\infty$ is dense in every Sobolev space on every [domain](/glossary/).** For
   $W^{k,p}$ with $p = \infty$ it is false, and for domains with bad boundaries
   the closure can be a strict subspace ($W_0^{1,p}$ rather than $W^{1,p}$),
   which is a boundary condition in disguise.

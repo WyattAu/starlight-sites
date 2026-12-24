@@ -85,7 +85,7 @@ equal-spacing rule. Given the masses $m_\Delta = 1232$ MeV, $m_{\Sigma^*} = 1385
 $m_{\Xi^*} = 1533$ MeV, predict $m_{\Omega^-}$. Compare with the measured value of $1672.5$ MeV and
 comment on the agreement.
 
-**Problem 19.** (Dark matter) The rotational velocity of stars in the Milky Way is observed to be
+**Problem 19.** (Dark matter) The rotational [velocity](/glossary/) of stars in the Milky Way is observed to be
 approximately constant at $v \approx 220$ km/s out to at least $r = 20$ kpc. Assuming a spherical
 dark matter halo with density profile $\rho(r) = \rho_0 / (1 + (r/r_s)^2)$, compute the enclosed mass
 $M(r)$ and show that $v(r)$ is approximately flat for $r \gg r_s$.
@@ -96,7 +96,7 @@ $\sin^2(2\theta_{23}) = 1.0$, calculate the oscillation probability
 $P(\nu_\mu \to \nu_\tau)$. Express $L$ and $E$ in natural units ($\hbar = c = 1$).
 
 **Problem 21.** (Cosmic microwave background) The CMB temperature today is $T_0 = 2.725$ K.
-(a) Compute the energy density of the CMB photon gas. (b) At what redshift $z$ did the CMB
+(a) Compute the energy density of the CMB [photon](/glossary/) gas. (b) At what redshift $z$ did the CMB
 temperature equal $T = 3000$ K (recombination epoch)? (c) Estimate the baryon-to-photon ratio
 $\eta$ given that the baryon density today is $\Omega_b h^2 = 0.022$.
 

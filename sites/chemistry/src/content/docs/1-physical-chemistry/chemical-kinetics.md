@@ -80,7 +80,7 @@ $$
 
 **Half-life:** $t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}$
 
-The half-life is **independent** of initial concentration.
+The half-life is **independent** of initial [concentration](/glossary/).
 
 **Example 1:** Radioactive decay of ${}^{14}\text{C}$ has $t_{1/2} = 5730$ years. What fraction
 remains after 10000 years?
@@ -153,13 +153,13 @@ Assume a reaction order, plot the corresponding linearized form:
 
 ### 4.1 Temperature Dependence of Rate Constants
 
-**Theorem 1 (Arrhenius Equation):**
+**Theorem 1 ([Arrhenius Equation](/glossary/)):**
 
 $$
 k = A\,e^{-E_a/RT}
 $$
 
-where $A$ is the pre-exponential (frequency) factor and $E_a$ is the activation energy.
+where $A$ is the pre-exponential (frequency) factor and $E_a$ is the [activation energy](/glossary/).
 
 Logarithmic form:
 
@@ -200,7 +200,7 @@ $$
 
 ### 5.1 Basic Collision Theory
 
-**Theorem 2 (Collision Theory Rate Constant):**
+**Theorem 2 ([Collision Theory](/glossary/) Rate Constant):**
 
 $$
 k = \sigma\,N_A\,\langle v_r \rangle\,e^{-E_a/RT}
@@ -209,7 +209,7 @@ $$
 where $\sigma = \pi(d_A + d_B)^2$ is the collision cross-section and $\langle v_r \rangle$ is the
 relative mean speed.
 
-The mean relative speed from kinetic theory:
+The mean relative speed from kinetic [theory](/glossary/):
 
 $$
 \langle v_r \rangle = \sqrt{\frac{8k_BT}{\pi\mu}}
@@ -246,7 +246,7 @@ $$
 
 where $k_B$ is Boltzmann's constant, $h$ is Planck’s constant, $\Delta^{\ddagger} G^\circ$,
 $\Delta^{\ddagger} H^\circ$, and $\Delta^{\ddagger} S^\circ$ are the standard Gibbs energy,
-enthalpy, and entropy of activation.
+enthalpy, and [entropy](/glossary/) of activation.
 
 ### 6.3 Relation to Arrhenius Parameters
 
@@ -268,7 +268,7 @@ state (typical for bimolecular reactions).
 
 ### 7.1 Elementary Steps and Mechanisms
 
-**Definition 4 (Mechanism):** A reaction mechanism is a sequence of elementary steps that accounts
+**Definition 4 (Mechanism):** A [reaction mechanism](/glossary/) is a sequence of elementary steps that accounts
 for the overall stoichiometry and the observed rate law.
 
 **Theorem 4 (Rate-Determining Step):** If one elementary step is much slower than all others, the
@@ -347,7 +347,7 @@ $$
 
 Chain-branching reactions can lead to explosions (e.g., $\text{H}_2 + \text{O}_2$):
 
-- **Thermal explosion:** Exothermic reaction heats the system, increasing the rate exponentially.
+- **Thermal explosion:** [Exothermic](/glossary/) reaction heats the system, increasing the rate exponentially.
 - **Chain-branching explosion:** Each propagation step produces more radicals than it consumes.
 
 ## 9. Enzyme Kinetics
@@ -413,10 +413,10 @@ $$
 
 ### 10.1 Types of Catalysis
 
-- **Homogeneous catalysis:** Catalyst and reactants in the same phase.
+- **Homogeneous catalysis:** [Catalyst](/glossary/) and reactants in the same phase.
 - **Heterogeneous catalysis:** Catalyst in a different phase (in most cases solid catalyst,
   gaseous/liquid reactants). Involves adsorption, surface reaction, and desorption.
-- **Autocatalysis:** Product catalyzes its own formation (S-shaped kinetics).
+- **Autocatalysis:** Product catalyzes its own formation (S-shaped [kinetics](/glossary/)).
 
 ### 10.2 Langmuir-Hinshelwood Mechanism
 
@@ -544,7 +544,7 @@ intermediates. Can measure rate constants up to $\sim 10^{12}$ s$^{-1}$.
 5. **Confusing $K_M$ with $K_d$ (dissociation constant).** $K_M = (k_{-1} + k_2)/k_1$, not
    $k_{-1}/k_1$. **Fix:** $K_M = K_d$ only when $k_2 \ll k_{-1}$.
 6. **Misapplying Michaelis-Menten.** The equation assumes steady-state $[ES]$, not equilibrium, and
-   $[E]_0 \ll [S]$. **Fix:** When $[S]$ is comparable to $[E]_0$, use the full quadratic solution.
+   $[E]_0 \ll [S]$. **Fix:** When $[S]$ is comparable to $[E]_0$, use the full quadratic [solution](/glossary/).
 7. **Forgetting that the Eyring equation uses $\Delta^{\ddagger} H^\circ$, not $E_a$.**
    $E_a = \Delta^{\ddagger} H^\circ + RT$. **Fix:** For reactions in solution,
    $E_a \approx \Delta^{\ddagger} H^\circ$, but in the gas phase the $RT$ term matters at high
@@ -557,13 +557,13 @@ intermediates. Can measure rate constants up to $\sim 10^{12}$ s$^{-1}$.
 - **Arrhenius equation:** $k = A e^{-E_a/RT}$; activation energy from slope of $\ln k$ vs $1/T$.
 - **Collision theory:** $k = P\sigma N_A\langle v_r\rangle e^{-E_a/RT}$.
 - **Eyring equation:** $k = (k_B T/h)e^{-\Delta^{\ddagger}G^\circ/RT}$; connects kinetics to
-  thermodynamics.
+  [thermodynamics](/glossary/).
 - **Steady-state approximation:** $d[\text{intermediate}]/dt \approx 0$; simplifies complex
   mechanisms.
 - **Michaelis-Menten:** $v = V_{\max}[S]/(K_M + [S])$; Lineweaver-Burk plot for parameter
   extraction.
 - **Chain reactions:** Initiation, propagation, termination; chain length $\nu$.
-- **Enzyme inhibition:** Competitive, uncompetitive, noncompetitive effects on $K_M$ and $V_{\max}$.
+- **[Enzyme](/glossary/) inhibition:** Competitive, uncompetitive, noncompetitive effects on $K_M$ and $V_{\max}$.
 
 ## Worked Examples
 

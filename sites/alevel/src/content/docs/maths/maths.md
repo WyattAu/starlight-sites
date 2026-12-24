@@ -97,7 +97,7 @@ The pure mathematics core is the backbone of the course. It develops:
 
 </div>
 
-> **Note:** CIE is a linear qualification. AQA, Edexcel, and OCR (A) are also linear (all exams at
+> **Note:** CIE is a [linear qualification](/glossary/). AQA, Edexcel, and OCR (A) are also linear (all exams at
 > end of Year 13), though AS stand-alone qualifications exist.
 
 ### How to Use These Notes
@@ -143,7 +143,7 @@ marks are consistently lost.
 | -------------------- | ------------------------------------------------------- |
 | Quadratic formula    | $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$             |
 | Chain rule           | $\frac{dy}{dx} = \frac{dy}{du} \cdot \frac{du}{dx}$ |
-| Integration by parts | $\int u\,dv = uv - \int v\,du$                      |
+| [Integration by parts](/glossary/) | $\int u\,dv = uv - \int v\,du$                      |
 
 </div>
 

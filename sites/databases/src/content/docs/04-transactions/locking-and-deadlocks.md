@@ -18,7 +18,7 @@ description: "PostgreSQL uses a multi-level locking system that operates at diff
 ## Lock Types Overview
 
 PostgreSQL uses a multi-level locking system that operates at different granularities. Understanding
-each lock type is essential for diagnosing performance issues and preventing deadlocks.
+each [lock](/glossary/) type is essential for diagnosing performance issues and preventing deadlocks.
 
 ### Lock Granularity
 
@@ -82,7 +82,7 @@ but allow concurrent access to other rows in the same table.
 ### Implicit Row Locks
 
 Every `UPDATE`, `DELETE` or `SELECT FOR UPDATE/SHARE` acquires a row-level lock. These are Implemented
-as transaction-level locks -- they are held until the transaction commits or rolls back.
+as [transaction](/glossary/)-level locks -- they are held until the transaction commits or rolls back.
 
 ```sql
 -- UPDATE implicitly locks the row
@@ -158,7 +158,7 @@ LOCK TABLE accounts IN ACCESS EXCLUSIVE MODE NOWAIT;
 
 ## Deadlocks
 
-A deadlock occurs when two or more transactions hold locks that the other needs, creating a circular
+A [deadlock](/glossary/) occurs when two or more transactions hold locks that the other needs, creating a circular
 Wait. PostgreSQL detects deadlocks automatically and aborts one of the transactions.
 
 ### Deadlock Example
@@ -615,7 +615,7 @@ WHERE account_id = 1 AND balance >= 100;
 
 ## Intuition
 
-Locking is like a traffic intersection. When two cars arrive at the same time, one must wait. If both cars wait for the other, neither moves and you have a deadlock. The solution is simple: always follow a consistent rule, such as the car on the right goes first. In databases, this means always accessing tables and rows in the same order, always holding locks for the shortest time possible, and always having a retry strategy when deadlocks occur.
+Locking is like a traffic intersection. When two cars arrive at the same time, one must wait. If both cars wait for the other, neither moves and you have a deadlock. The solution is simple: always follow a consistent rule, such as the car on the right goes first. In databases, this means always accessing tables and rows in the same order, always holding locks for the shortest time possible, and always [having](/glossary/) a retry strategy when deadlocks occur.
 
 Advisory locks are like reserving a table at a restaurant. They do not protect specific rows or tables; they protect the right to perform an operation. If one person reserves the table for a meeting, others must wait until the reservation is released. This is useful for preventing concurrent job execution, coordinating deployments, or ensuring that only one instance of a critical process runs at a time.
 
@@ -636,7 +636,7 @@ SET lock_timeout = '10s';
 
 In `REPEATABLE READ`, `SELECT ... FOR UPDATE` blocks if another transaction has modified the row (even
 if committed). In `READ COMMITTED`, `SELECT ... FOR UPDATE` re-evaluates the row after Acquiring the
-lock. Know your isolation level.
+lock. Know your [isolation](/glossary/) level.
 
 ### Advisory Lock Leaks
 
@@ -754,7 +754,7 @@ ORDER BY blocked_duration DESC;
 
 ### How SSI Tracks Predicate Locks
 
-Under SERIALIZABLE isolation, PostgreSQL's SSI (Serializable Snapshot Isolation) tracks **predicate
+Under [SERIALIZABLE](/glossary/) isolation, PostgreSQL's SSI (Serializable Snapshot Isolation) tracks **predicate
 Locks** (also called SIRead locks) to detect dangerous structures. A predicate lock represents the
 Set of rows that a transaction read, and it is used to detect when a concurrent transaction modifies
 Data that could affect a previous read.
@@ -831,7 +831,7 @@ hot_standby_feedback = on
 ```
 
 With `hot_standby_feedback = on`. The replica sends information about long-running queries back to The
-primary, which delays vacuum of rows that are still visible on the replica. This reduces Replication
+primary, which delays vacuum of rows that are still visible on the replica. This reduces [Replication](/glossary/)
 conflicts but may cause table bloat on the primary.
 
 ### Monitoring Replication Conflicts
@@ -984,8 +984,8 @@ COMMIT;
 
 ## Cross-References
 
-- [Transactions and Concurrency](/04-transactions/transactions/) - How isolation levels determine which lock behaviors are necessary
-- [Indexing and Optimization](/03-indexing-optimization/indexing/) - How index scans interact with row-level locks during concurrent updates
+- [Transactions and Concurrency](/04-transactions/transactions/) - How [isolation levels](/glossary/) determine which lock behaviors are necessary
+- [Indexing and Optimization](/03-indexing-optimization/indexing/) - How [index](/glossary/) scans interact with row-level locks during concurrent updates
 - [Query Optimization](/03-indexing-optimization/query-optimization/) - How the planner chooses between lock strategies for parallel queries
 - [Schema Migrations](/06-database-design/migrations/) - How DDL operations acquire locks that can block application queries
 

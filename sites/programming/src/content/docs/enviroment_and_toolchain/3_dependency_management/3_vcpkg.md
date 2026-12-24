@@ -23,9 +23,9 @@ categories:
 Imperative, global installation model ("Classic Mode"), modern C++ architecture relies on **Manifest
 Mode**.
 
-Manifest Mode shifts dependency management from a system-level state to a project-level state. It
-Utilizes a declarative JSON file (`vcpkg.json`) to define the dependency graph, ensuring that
-Checking out a repository at a specific commit guarantees the exact reproduction of the build
+Manifest Mode shifts dependency management from a system-level [state](/glossary/) to a project-level state. It
+Utilizes a declarative JSON file (`vcpkg.json`) to define the dependency [graph](/glossary/), ensuring that
+Checking out a [repository](/glossary/) at a specific commit guarantees the exact reproduction of the build
 Environment, including all third-party library versions.
 
 ## 1. The Manifest Architecture (`vcpkg.json`)
@@ -97,8 +97,8 @@ ABI constraints.
    the baseline.
 3. **Constraints (`version>=`):** These enforce a minimum version. If the baseline provides an older
    version, vcpkg upgrades.
-4. **Host Dependencies:** The `"host": true` flag indicates a tool required for the build process
-   itself (e.g., `protobuf` compiler) rather than a library to link against. This allows
+4. **Host Dependencies:** The `"host": true` flag indicates a tool required for the build [process](/glossary/)
+   itself (e.g., `protobuf` [compiler](/glossary/)) rather than a library to link against. This allows
    cross-compilation where the build host (x64) runs tools to generate code for the target (ARM64).
 5. **Overrides:** These force a specific version, bypassing the baseline logic. This is commonly
    used to pin exact versions or temporarily revert a broken update.
@@ -133,7 +133,7 @@ This is configured via `vcpkg-configuration.json`. Which sits alongside the mani
 A vcpkg Registry is a Git repository containing:
 
 1. **Ports:** Scripts (`portfile.cmake`) describing how to download and build a package.
-2. **Versions:** A database mapping version numbers to Git tree objects.
+2. **Versions:** A database mapping version numbers to Git [tree](/glossary/) objects.
 
 ### Configuring Federation
 
@@ -159,7 +159,7 @@ A vcpkg Registry is a Git repository containing:
 
 ### Resolution Logic
 
-1. Vcpkg parses the `packages` array of every defined registry.
+1. Vcpkg parses the `packages` [array](/glossary/) of every defined registry.
 2. If a dependency matches a package listed in a custom registry (e.g., `internal-logger`), vcpkg
    resolves it against that specific Git repository.
 3. All other packages fall back to the `default-registry`.
@@ -186,7 +186,7 @@ git submodule add https://github.com/microsoft/vcpkg.git external/vcpkg
 
 The integration occurs at the configuration step. You must define `CMAKE_TOOLCHAIN_FILE`.
 
-**Command Line:**
+**[Command](/glossary/) Line:**
 
 ```bash
 cmake -S . -B build \
@@ -195,7 +195,7 @@ cmake -S . -B build \
 
 **CMake Presets (Recommended):**
 
-In `CMakePresets.json`Set the cache variable and the environment variable to toggle Manifest Mode.
+In `CMakePresets.json`Set the cache [variable](/glossary/) and the environment variable to toggle Manifest Mode.
 
 ```json
 {
@@ -238,7 +238,7 @@ Modification.
 Unlike package managers that allow nested dependencies (Node.js), vcpkg enforces a flat dependency
 Graph. If `Lib A` needs `fmt 9.0` and `Lib B` needs `fmt 10.0`Vcpkg calculates a single version
 (10.0) for the entire graph and recompiles `Lib A` against it. This prevents **One Definition Rule
-(ODR)** violations and runtime ABI crashes.
+(ODR)** violations and [runtime](/glossary/) ABI crashes.
 
 ### 4.2 Triplet-Based ABI Control
 
@@ -285,7 +285,7 @@ vcpkg install  # reads vcpkg.json, installs to vcpkg_installed/
 
 ## 6. Triplets and Platform Targeting
 
-A **triplet** is a string that defines the target platform, architecture, and linkage model. Vcpkg
+A **triplet** is a [string](/glossary/) that defines the target platform, architecture, and linkage model. Vcpkg
 Uses triplets to control how every dependency is built.
 
 ### Common Triplets
@@ -467,7 +467,7 @@ as a registry port, the overlay version is used. This allows you to:
 
 1. Fork a library and use the fork instead of the upstream version.
 2. Apply patches to an existing port without modifying the vcpkg registry.
-3. Prototype a port before contributing it upstream.
+3. [Prototype](/glossary/) a port before contributing it upstream.
 
 ## 9. Binary Caching with NuGet
 
@@ -680,7 +680,7 @@ export VCPKG_ROOT=/opt/vcpkg
 | Private registries       | Git-based                            | Git-based or Conan Server               |
 | Cross-compilation        | Via triplets                         | Via profiles and settings               |
 | Language support         | C/C++ only                           | C/C++, plus some cross-language support |
-| Lock file                | `vcpkg.json` (implicit via baseline) | `conan.lock` (explicit)                 |
+| [Lock](/glossary/) file                | `vcpkg.json` (implicit via baseline) | `conan.lock` (explicit)                 |
 | Python API               | No (CMake-based portfiles)           | Yes (full Python API for portfiles)     |
 | Community packages       | ~2000+                               | ~1800+                                  |
 

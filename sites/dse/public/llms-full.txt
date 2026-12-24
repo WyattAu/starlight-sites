@@ -18,7 +18,7 @@ Wyatt's Notes provides comprehensive study materials for the Hong Kong Diploma o
 
 These notes are created by **Wyatt**, an educator and content developer with deep familiarity with the Hong Kong education system and assessment frameworks. Every topic is aligned to the HKEAA (Hong Kong Examinations and Assessment Authority) curriculum specifications, ensuring direct relevance to your exams.
 
-The materials are continuously refined based on past paper analysis, examiner reports, and feedback from students across Hong Kong. Content is structured to build understanding progressively, from core concepts to advanced application, matching the cognitive demands of DSE papers at Levels 4–5**.
+The materials are continuously refined based on past [paper](/glossary/) analysis, examiner reports, and feedback from students across Hong Kong. Content is structured to build understanding progressively, from core concepts to advanced application, matching the cognitive demands of DSE papers at Levels 4–5**.
 
 ### What You'll Find
 
@@ -364,7 +364,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The DSE (Diploma of Secondary Education) is the standardised examination taken by all Hong Kong students at the end of secondary school. It determines university admissions and shapes career pathways. This hub page links every resource on this site, organised by subject, with study plans and exam strategies to help you prepare efficiently.
+The [DSE (Diploma of Secondary Education)](/glossary/) is the standardised examination taken by all Hong Kong students at the end of secondary school. It determines university admissions and shapes career pathways. This hub page links every resource on this site, organised by subject, with study plans and exam strategies to help you prepare efficiently.
 
 Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes. Use this page as your starting point, then drill into the subjects and topics where you need the most work.
 
@@ -24035,7 +24035,7 @@ URL: https://dse.wyattau.com/biology/
 
 Comprehensive study notes for the Hong Kong DSE Biology examination. Biology is the study of living organisms, their structure, function, growth, evolution, distribution, and taxonomy. The DSE Biology syllabus is designed to help students understand the fundamental principles of life sciences and apply them to real-world contexts, including environmental issues, human health, and biotechnology.
 
-The subject demands both conceptual understanding and the ability to analyse experimental data. You should be comfortable interpreting graphs, evaluating experimental designs, and applying biological knowledge to unfamiliar scenarios. The DSE examination tests these skills through a combination of multiple-choice questions, structured questions, and extended-response questions across Paper 1 (Compulsory Part) and Paper 2 (Elective Part).
+The subject demands both conceptual understanding and the ability to analyse experimental data. You should be comfortable interpreting graphs, evaluating experimental designs, and applying biological knowledge to unfamiliar scenarios. The DSE examination tests these skills through a combination of multiple-choice questions, structured questions, and extended-response questions across [Paper](/glossary/) 1 (Compulsory Part) and [Paper 2](/glossary/) (Elective Part).
 
 ## Topics
 
@@ -24049,7 +24049,7 @@ The subject demands both conceptual understanding and the ability to analyse exp
 
 ## Overview of the DSE Biology Syllabus
 
-The DSE Biology curriculum is structured around seven major topics, each building on the previous ones. The compulsory part (Paper 1) covers the first four topics in depth, while the elective part (Paper 2) extends into more specialised areas. Understanding how these topics interconnect is essential for answering higher-order questions that require cross-topic reasoning.
+The DSE Biology curriculum is structured around seven major topics, each building on the previous ones. The compulsory part ([Paper 1](/glossary/)) covers the first four topics in depth, while the elective part (Paper 2) extends into more specialised areas. Understanding how these topics interconnect is essential for answering higher-order questions that require cross-topic reasoning.
 
 ### Paper 1: Compulsory Part
 
@@ -26086,7 +26086,7 @@ contamination of cultures and protect the operator from potentially pathogenic o
 | **Direct count** (microscopy)      | Counting bacteria in a known volume under a microscope using a haemocytometer (counting chamber)                                                   | Quick; does not require incubation                      | Cannot distinguish living from dead cells                                                   |
 | **Viable count** (colony counting) | Diluting a sample, spreading it on agar plates, incubating, and counting the colonies that grow (each colony originates from a single living cell) | Only counts living (viable) cells; widely used          | Requires incubation time (24-48 hours); colonies may not be visible if very small           |
 | **Turbidity** (optical density)    | Measuring the cloudiness (turbidity) of a liquid culture using a spectrophotometer -- more cells = more turbid                                     | Quick; non-destructive; can monitor growth continuously | Cannot distinguish living from dead cells; less accurate at very low or very high densities |
-| **Dry mass**                       | Filtering a known volume of culture, drying the filter paper and cells, and weighing                                                               | Direct measurement of biomass                           | Destructive; time-consuming; cannot monitor same culture continuously                       |
+| **Dry mass**                       | Filtering a known volume of culture, drying the filter [paper](/glossary/) and cells, and weighing                                                               | Direct measurement of biomass                           | Destructive; time-consuming; cannot monitor same culture continuously                       |
 
 </div>
 
@@ -41826,7 +41826,7 @@ The Hong Kong Diploma of Secondary Education (DSE) Chemistry examination assesse
 Knowledge and understanding of chemical principles, their ability to apply chemistry to Real-world
 situations, and their skills in chemical investigation and analysis.
 
-The course is divided into **compulsory topics** (Papers 1A and 1B) and **elective topics** (Paper
+The course is divided into **compulsory topics** (Papers 1A and 1B) and **elective topics** ([Paper](/glossary/)
 2). All candidates must study the compulsory topics and choose ONE elective.
 
 ---
@@ -41982,7 +41982,7 @@ detailed notes.
 
 </div>
 
-Paper 2 consists of structured questions based on the chosen elective. Each elective carries equal
+[Paper 2](/glossary/) consists of structured questions based on the chosen elective. Each elective carries equal
 Weighting (20% of the total mark).
 
 ---
@@ -59140,7 +59140,7 @@ Each topic page contains:
 
 ## DSE Exam Tips
 
-1. **Time management:** The DSE Economics paper is 2.5 hours. Allocate approximately 45 minutes for
+1. **Time management:** The DSE Economics [paper](/glossary/) is 2.5 hours. Allocate approximately 45 minutes for
    section A (multiple choice, 30 questions), 45 minutes for Section B (short answer, 3 questions),
    and 60 minutes for Section C (extended response, 1 question from a choice of 3).
 
@@ -64775,7 +64775,7 @@ Coins, cowrie shells, salt). The money has intrinsic value.
 **Fiat money:** Money that has no intrinsic value but is declared legal tender by the government
 (e.g., modern banknotes and coins). Its value comes from government decree and public acceptance.
 
-**Representative money:** Paper money backed by a commodity (e.g., gold certificates that could be
+**Representative money:** [Paper](/glossary/) money backed by a commodity (e.g., gold certificates that could be
 Exchanged for gold). The US dollar was backed by gold until 1971.
 
 **Electronic money (digital money):** Money stored electronically and transferred through digital
@@ -70305,7 +70305,7 @@ drainage basin features, flood management) are also examined under the physical 
 ### Paper 1 (Compulsory Part)
 
 - **Duration:** 2 hours 30 minutes
-- **Structure:** The paper is divided into two sections. Section A consists of multiple-choice
+- **Structure:** The [paper](/glossary/) is divided into two sections. Section A consists of multiple-choice
   questions (approximately 30 questions). Section B contains data-response and structured questions
   based on provided resources (maps, photographs, graphs, fieldwork data). Questions may span both
   human and physical geography.
@@ -70343,7 +70343,7 @@ skills.
 
 3. **Fieldwork techniques:** Understand sampling methods (random, systematic, stratified), data
    collection instruments (questionnaires, measurements, observations), and presentation techniques
-   (graphs, maps, cross-sections). Fieldwork questions appear in both Paper 1 and SBA.
+   (graphs, maps, cross-sections). Fieldwork questions appear in both [Paper 1](/glossary/) and SBA.
 
 4. **Essay writing:** For extended-response questions, structure answers with clear paragraphs:
    introduction, point, evidence (case study), explanation, and evaluation. Use geographical
@@ -73267,7 +73267,7 @@ SSDs are faster with no moving parts but more expensive per GB.
 | Device        | Output Type          | Common Use Case                                   |
 | ------------- | -------------------- | ------------------------------------------------- |
 | **Monitor**   | Visual display       | Primary output for desktops/laptops               |
-| **Printer**   | Hard copy (paper)    | Inkjet (photo quality), Laser (high volume, fast) |
+| **Printer**   | Hard copy ([paper](/glossary/))    | Inkjet (photo quality), Laser (high volume, fast) |
 | **Speaker**   | Audio output         | Music, alerts, multimedia                         |
 | **Projector** | Large visual display | Presentations, classrooms, cinemas                |
 
@@ -79286,7 +79286,7 @@ applicable.
 
 1. **Practise past papers**. DSE ICT questions follow consistent formats. Familiarity with question
    types (multiple choice, structured, long response) is essential.
-2. **Know your paper structure**. Paper 1 (Core, 40%) covers theory; Paper 2 (Elective, 30%) covers
+2. **Know your [paper](/glossary/) structure**. [Paper 1](/glossary/) (Core, 40%) covers theory; [Paper 2](/glossary/) (Elective, 30%) covers
    your chosen option; Paper 3 (SPA, 30%) is the practical coursework component.
 3. **Learn SQL practically**. Set up a SQLite database and practise writing queries. The database
    questions require actual SQL, not just theory.
@@ -86494,7 +86494,7 @@ Every flowchart symbol maps directly to pseudocode:
 | -------------------- | -------------------------------------------------------------- |
 | **Trace tables**     | Manually trace through the algorithm recording variable values |
 | **Print statements** | Add OUTPUT statements at key points to inspect variable values |
-| **Dry run**          | Execute the algorithm on paper with sample data                |
+| **Dry run**          | Execute the algorithm on [paper](/glossary/) with sample data                |
 | **Breakpoints**      | Pause execution at specific lines (in an IDE)                  |
 | **Step-through**     | Execute one line at a time, inspecting variables               |
 | **Rubber ducking**   | Explain the code line by line to identify the error            |
@@ -90122,7 +90122,7 @@ Geometry with other DSE mathematics topics to test synthesis under exam conditio
 
 ### Showing Working
 
-For coordinate geometry problems in DSE Paper 1:
+For coordinate geometry problems in DSE [Paper](/glossary/) 1:
 
 1. Write the formula before substituting (e.g., distance formula, midpoint formula, gradient
    formula).
@@ -101582,7 +101582,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For ./4-statistics-and-probability/2_statistics problems in DSE Paper 1:
+For ./4-statistics-and-probability/2_statistics problems in DSE [Paper](/glossary/) 1:
 
 1. When computing the mean, show the sum divided by $n$ before giving the decimal.
 2. When computing variance, use the computational formula
@@ -102878,7 +102878,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For function problems in DSE Paper 1:
+For function problems in DSE [Paper](/glossary/) 1:
 
 1. When determining the domain, explicitly state each restriction (division by zero, square root,
    logarithm).
@@ -106003,7 +106003,7 @@ Solution: $(-\infty, -2] \cup (-1, 1]$.
 
 ### Showing Working
 
-For inequality problems in DSE Paper 1:
+For inequality problems in DSE [Paper](/glossary/) 1:
 
 1. When solving quadratic inequalities, always find the roots and sketch the parabola or draw a sign
    chart.
@@ -107008,7 +107008,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For logarithm problems in DSE Paper 1:
+For logarithm problems in DSE [Paper](/glossary/) 1:
 
 1. Always state the domain restriction before solving (argument of logarithm must be positive).
 2. When using logarithm laws, write the law explicitly before applying it.
@@ -108878,7 +108878,7 @@ $$
 
 ### Showing Working
 
-In DSE Maths Paper 2 (MC) you select the answer; in Paper 1 you must show full working. For counting
+In DSE Maths [Paper](/glossary/) 2 (MC) you select the answer; in [Paper 1](/glossary/) you must show full working. For counting
 problems, examiners expect:
 
 1. State whether order matters (permutation vs combination).
@@ -110021,7 +110021,7 @@ with other DSE mathematics topics to test synthesis under exam conditions.
 
 ### Showing Working
 
-For polynomial problems in DSE Paper 1:
+For polynomial problems in DSE [Paper](/glossary/) 1:
 
 1. When using the remainder theorem, write "By the Remainder Theorem, the remainder is $f(c)$"
    before computing.
@@ -112303,7 +112303,7 @@ For the A-Level treatment of this topic, see
 
 ### Showing Working
 
-For quadratic problems in DSE Paper 1, examiners expect:
+For quadratic problems in DSE [Paper](/glossary/) 1, examiners expect:
 
 1. When using the quadratic formula, write out the full formula before substituting.
 2. When using the discriminant, state $\Delta = b^2 - 4ac$ and compute it.
@@ -114270,7 +114270,7 @@ For the A-Level treatment of this topic, see
 
 ### Showing Working
 
-For trigonometry problems in DSE Paper 1:
+For trigonometry problems in DSE [Paper](/glossary/) 1:
 
 1. When solving equations, always find the **principal value** first, then use the general solution
    formula.
@@ -114448,7 +114448,7 @@ Trigonometry with other DSE mathematics topics to test synthesis under exam cond
 ## Common Pitfalls
 
 - **Mixing up radians and degrees.** Always check which unit is required; DSE uses radians in
-  Paper 2.
+  [Paper 2](/glossary/).
 
 - **Wrong sign in CAST diagram.** Each quadrant has specific signs: All, Sine, Tangent, Cosine.
 
@@ -119526,7 +119526,7 @@ problems. The syllabus is designed to provide a balanced coverage of both classi
 physics.
 
 The course is structured into **compulsory topics** (Papers 1A and 1B) and **elective topics**
-(Paper 2). All candidates must study the compulsory topics; candidates then choose ONE elective
+([Paper](/glossary/) 2). All candidates must study the compulsory topics; candidates then choose ONE elective
 Topic from the four available options.
 
 ---
@@ -119669,7 +119669,7 @@ notes.
 
 </div>
 
-Paper 2 consists of structured questions based on the chosen elective. Each elective carries equal
+[Paper 2](/glossary/) consists of structured questions based on the chosen elective. Each elective carries equal
 Weighting (20% of the total mark).
 
 ---
@@ -120193,7 +120193,7 @@ measurement of $5.47 \mathrm{ mm}$ gives a corrected value of $5.47 - 0.03 = 5.4
 
 ### Structured Questions
 
-DSE Physics Paper 1 contains structured questions. Each question has 3-8 parts, progressing From
+DSE Physics [Paper 1](/glossary/) contains structured questions. Each question has 3-8 parts, progressing From
 basic recall to calculation and explanation.
 
 **Approach:**
@@ -133671,7 +133671,7 @@ There are three main types of radiation emitted by radioactive nuclei:
 | **Mass (u)**                | $4.0015$                                          | $0.00055$                                   | $0.00055$                                   | $0$                                         |
 | **Speed**                   | $\sim 5\%$ of $c$                                 | Up to $99\%$ of $c$                         | Up to $99\%$ of $c$                         | $c$ (speed of light)                        |
 | **Ionising power**          | Very high                                         | Moderate                                    | Moderate                                    | Low                                         |
-| **Penetrating power**       | Very low (stopped by paper or a few cm of air)    | Moderate (stopped by a few mm of aluminium) | Moderate (stopped by a few mm of aluminium) | Very high (requires thick lead/concrete)    |
+| **Penetrating power**       | Very low (stopped by [paper](/glossary/) or a few cm of air)    | Moderate (stopped by a few mm of aluminium) | Moderate (stopped by a few mm of aluminium) | Very high (requires thick lead/concrete)    |
 | **Range in air**            | $\sim 5 \mathrm{ cm}$                             | $\sim 1 \mathrm{ m}$                        | $\sim 1 \mathrm{ m}$                        | Infinite (intensity decreases with $1/r^2$) |
 | **Deflection in E/B field** | Deflected towards negative plate                  | Deflected towards positive plate            | Deflected towards negative plate            | Not deflected                               |
 | **Energy spectrum**         | Discrete (monoenergetic)                          | Continuous (shared with antineutrino)       | Continuous (shared with neutrino)           | Discrete (line spectrum)                    |
@@ -137002,7 +137002,7 @@ This is the prism formula. Rearranging allows determination of $n$ by measuring 
 
 ### Determining the Refractive Index of a Glass Block
 
-**Apparatus:** A rectangular glass block, four pins, a protractor, a ruler, and a sheet of paper.
+**Apparatus:** A rectangular glass block, four pins, a protractor, a ruler, and a sheet of [paper](/glossary/).
 
 **Procedure:**
 

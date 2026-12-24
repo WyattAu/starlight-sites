@@ -290,7 +290,7 @@ fmt.Println(IPAddr{127, 0, 0, 1}) // 127.0.0.1
    system. Prefer specific interfaces. Use generics (Go 1.18+) when you need to abstract over types
    while maintaining type safety.
 
-4. **Duck typing confusion.** Go interfaces are structural, not nominal. Two independently defined
+4. **[Duck typing](/glossary/) confusion.** Go interfaces are structural, not nominal. Two independently defined
    types with the same method set satisfy the same interface. This is a feature, but it means you
    can accidentally satisfy an interface you did not intend to.
 

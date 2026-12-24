@@ -21,13 +21,13 @@ URL: https://ruby.wyattau.com/00-intro/ruby-intro/
 
 ## What Is Ruby?
 
-Ruby is a **dynamic, open-source programming language** with a focus on simplicity and productivity.
+[Ruby](/glossary/) is a **dynamic, open-source programming language** with a focus on simplicity and productivity.
 It has an elegant syntax that is natural to read and easy to write. Ruby was created by Yukihiro
 Matsumoto ("Matz") in Japan in 1995 and has since grown into one of the most popular programming
-languages in the world, powering frameworks like Ruby on Rails, Sinatra, and a vast ecosystem of
+languages in the world, powering frameworks like [Ruby on Rails](/glossary/), Sinatra, and a vast ecosystem of
 gems.
 
-Ruby is a **pure object-oriented language** -- everything is an object, including numbers, booleans,
+Ruby is a **pure [object](/glossary/)-oriented language** -- [everything is an object](/glossary/), including numbers, booleans,
 and even `nil`. This consistent object model makes the language cohesive and predictable. Ruby
 blends ideas from Perl, Smalltalk, Eiffel, Ada, and Lisp to create a language that feels natural and
 expressive.
@@ -54,8 +54,8 @@ Key characteristics of Ruby:
 
 - Became the dominant Ruby version for nearly a decade
 - Ruby on Rails launched in 2004, driving massive global adoption
-- Introduction of `yield` blocks as first-class language constructs
-- String handling improved with multibyte character support
+- Introduction of `yield` blocks as first-[class](/glossary/) language constructs
+- [String](/glossary/) handling improved with multibyte character support
 - Performance limitations became apparent as Rails applications scaled
 
 ### Ruby 1.9 Series (2007--2013)
@@ -63,9 +63,9 @@ Key characteristics of Ruby:
 - **YARV (Yet Another Ruby VM)** replaced the old interpreter, providing significant performance
   gains
 - Encoding-aware strings with `Encoding` class -- strings are no longer just byte sequences
-- New hash literal syntax: `{ key: "value" }` (symbol keys)
-- New lambda syntax: `-> (x) { x * 2 }`
-- Block local variables introduced
+- New hash literal syntax: `{ key: "value" }` ([symbol](/glossary/) keys)
+- New [lambda](/glossary/) syntax: `-> (x) { x * 2 }`
+- [Block](/glossary/) local variables introduced
 - Fibers added for lightweight cooperative concurrency
 - `BasicObject` introduced as the root of the class hierarchy
 
@@ -73,7 +73,7 @@ Key characteristics of Ruby:
 
 - **Keyword arguments** with explicit syntax
 - `Refinements` introduced (later refined in 2.1+)
-- `Module#prepend` added for more flexible method overriding
+- `Module#prepend` added for more flexible [method](/glossary/) overriding
 - `Lazy` enumerators for chained lazy evaluation
 - `__dir__` method returning the directory of the current file
 - `to_h` convention for converting objects to hashes
@@ -199,12 +199,12 @@ puts "#{name} #{version} is awesome"
 Ruby on Rails (often just "Rails") is the most prominent Ruby framework. Released in 2004 by David
 Heinemeier Hansson, Rails popularised many concepts that are now standard in web development:
 
-- **MVC architecture**: Model-View-Controller separation of concerns
+- **MVC architecture**: Model-[View](/glossary/)-[Controller](/glossary/) separation of concerns
 - **Convention over Configuration**: sensible defaults eliminate boilerplate
-- **Active Record**: Object-relational mapping with a clean API
+- **[Active Record](/glossary/)**: Object-relational mapping with a clean API
 - **RESTful routing**: Resource-based URL mapping
 - **Generators**: Scaffold controllers, models, migrations, and tests
-- **Migration system**: Version-controlled database schema changes
+- **[Migration](/glossary/) system**: Version-controlled database schema changes
 
 ```ruby
 # A simple Rails model
@@ -249,7 +249,7 @@ end
 
 ### Notable Gems
 
-The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widely used include:
+The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widely used [include](/glossary/):
 
 <div class="table-wrap">
 
@@ -280,7 +280,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 
 ### Ruby Implementations
 
-Ruby has multiple implementations, each with different trade-offs:
+Ruby has multiple implementations, [each](/glossary/) with different trade-offs:
 
 **MRI (Matz's Ruby Interpreter)**: The reference implementation. Written in C. Includes YARV
 bytecode compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
@@ -326,7 +326,7 @@ ruby --version  # => ruby 3.3.0
 ```
 
 `rbenv` manages Ruby versions using shims -- lightweight executables that intercept `ruby` commands
-and delegate to the appropriate version. It does not manage gems; that is Bundler's job.
+and delegate to the appropriate version. It does not manage gems; that is [Bundler](/glossary/)'s job.
 
 #### RVM (Ruby Version Manager)
 
@@ -694,7 +694,7 @@ Flag explanations:
 
 | Flag | Meaning                               |
 | ---- | ------------------------------------- |
-| `-e` | Execute one line of script            |
+| `-e` | Execute one line of [script](/glossary/)            |
 | `-n` | Wrap script in `while gets; ...; end` |
 | `-p` | Same as `-n` but also prints `$_`     |
 | `-a` | Autosplit mode: splits `$_` into `$F` |
@@ -892,7 +892,7 @@ puts fetch_with_retry(99)
 
 **Confusing Ruby with Python:** Ruby uses `end` to close blocks, not indentation. Methods are defined with def/end, not def:. Ruby uses @ for instance variables. These syntactic differences cause confusion when switching between languages.
 
-**Not using Ruby blocks and procs correctly:** Ruby blocks are closures passed to methods. yield calls the block. Procs and Lambdas are first-class block objects. Confusing these three leads to incorrect control flow.
+**Not using Ruby blocks and procs correctly:** Ruby blocks are closures passed to methods. [yield](/glossary/) calls the block. Procs and Lambdas are first-class block objects. Confusing these three leads to incorrect control flow.
 
 **Ignoring Ruby conventions (RuboCop):** Ruby has strong community conventions (snake_case for methods, CamelCase for classes, 2-space indentation). RuboCop enforces these automatically. Running rubocop before committing ensures consistent, idiomatic code.
 
@@ -916,7 +916,7 @@ import Citations from '@components/Citations.astro'
 
 ## Variables in Ruby
 
-Ruby has several types of variables, each with distinct scope and purpose. Variables do not need
+[Ruby](/glossary/) has several types of variables, [each](/glossary/) with distinct scope and purpose. Variables do not need
 explicit type declarations -- Ruby is dynamically typed, meaning the interpreter determines types at
 runtime.
 
@@ -994,7 +994,7 @@ Ruby follows strict naming conventions that communicate intent and scope:
 | ------------------ | -------------------------------------------- | ------------------------------ |
 | `snake_case`       | Methods, local variables, instance variables | `user_name`, `calculate_total` |
 | `UPPER_SNAKE_CASE` | Constants                                    | `MAX_RETRIES`, `API_VERSION`   |
-| `CamelCase`        | Class and module names                       | `UserAccount`, `HttpClient`    |
+| `CamelCase`        | [Class](/glossary/) and [module](/glossary/) names                       | `UserAccount`, `HttpClient`    |
 | `@snake_case`      | Instance variables                           | `@first_name`, `@is_active`    |
 | `@@snake_case`     | Class variables                              | `@@instance_count`             |
 | `$snake_case`      | Global variables (avoid when possible)       | `$stdin`, `$LOAD_PATH`         |
@@ -1046,7 +1046,7 @@ end
 
 ## Data Types
 
-Ruby is a purely object-oriented language. Every value is an object with its own class and methods.
+Ruby is a purely [object](/glossary/)-oriented language. Every value is an object with its own class and methods.
 
 ### Numeric Types
 
@@ -1440,7 +1440,7 @@ arr[2...4]   # => [2, 3]
 
 ## Duck Typing
 
-Ruby uses duck typing -- "If it walks like a duck and quacks like a duck, then it must be a duck."
+Ruby uses [duck typing](/glossary/) -- "If it walks like a duck and quacks like a duck, then it must be a duck."
 Objects are classified by what they can do (their methods), not by their class hierarchy:
 
 ```ruby
@@ -1521,7 +1521,7 @@ sym.upcase!  # => NoMethodError (Symbol has no mutating methods)
 
 ### freeze
 
-The `freeze` method prevents further modification of an object:
+The `freeze` [method](/glossary/) prevents further modification of an object:
 
 ```ruby
 # Freezing strings
@@ -1747,7 +1747,7 @@ Integer("abc")     # => ArgumentError
 
 Ruby variables are like name tags. When you write x = 5, you are putting a name tag that says x on the number 5. You can take that name tag off and put it on something else (reassignment), but the number 5 does not change. It just does not have a name tag anymore.
 
-Symbols in Ruby are like permanent labels. Unlike strings, which can be modified and duplicated, symbols are unique and immutable. Using a symbol as a hash key is like using a metal nameplate instead of a sticky note: it does not wear out, it does not get confused with other labels, and it takes less memory.
+Symbols in Ruby are like permanent labels. Unlike strings, which can be modified and duplicated, symbols are unique and immutable. Using a [symbol](/glossary/) as a hash key is like using a metal nameplate instead of a sticky note: it does not wear out, it does not get confused with other labels, and it takes less memory.
 
 ## Summary Table of Core Types
 
@@ -1759,14 +1759,14 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 | Float    | `3.14`         | No      | IEEE 754 double                        |
 | Rational | `1/3r`         | No      | Exact fractions                        |
 | Complex  | `3+4i`         | No      | Complex arithmetic                     |
-| String   | `"hello"`      | Yes     | Use `freeze` for immutability          |
+| [String](/glossary/)   | `"hello"`      | Yes     | Use `freeze` for immutability          |
 | Symbol   | `:name`        | No      | Interned identifiers                   |
 | Array    | `[1, 2]`       | Yes     | Ordered, indexed                       |
 | Hash     | `{ a: 1 }`     | Yes     | Key-value, ordered                     |
 | Range    | `1..10`        | Yes/No  | Immutable endpoints, mutable iteration |
 | Regexp   | `/pattern/`    | No      | Regular expressions                    |
-| Proc     | `-> { }`       | Yes     | Closures                               |
-| Lambda   | `-> (x) { x }` | Yes     | Strict closures                        |
+| [Proc](/glossary/)     | `-> { }`       | Yes     | Closures                               |
+| [Lambda](/glossary/)   | `-> (x) { x }` | Yes     | Strict closures                        |
 | nil      | `nil`          | No      | Singleton NilClass                     |
 | true     | `true`         | No      | Singleton TrueClass                    |
 | false    | `false`        | No      | Singleton FalseClass                   |
@@ -1779,7 +1779,7 @@ Symbols in Ruby are like permanent labels. Unlike strings, which can be modified
 
 **Not using blocks for iteration.** Ruby emphasises iterator methods with blocks (`each`, `map`, `select`) over manual `for` loops. Blocks create proper variable scoping, while `for` loops leak the loop variable into the enclosing scope. Prefer `[1, 2, 3].each { |x| ... }` over `for x in [1, 2, 3]`.
 
-**Forgetting that only `nil` and `false` are falsy.** In Ruby, `0`, `""`, `[]`, and `{}` are all truthy. This differs from JavaScript and Python where `0` and empty collections are falsy. Writing `if value` where `value` is `0` will execute the block, which may not be the intended behaviour.
+**Forgetting that only `nil` and `false` are falsy.** In Ruby, `0`, `""`, `[]`, and `{}` are all truthy. This differs from JavaScript and Python where `0` and empty collections are falsy. Writing `if value` where `value` is `0` will execute the [block](/glossary/), which may not be the intended behaviour.
 
 <Citations sources={[
   {title="Programming Ruby", author="Thomas, Fowler and Hunt", year="2020", type="book"},
@@ -1911,7 +1911,7 @@ label = score >= 90 ? "A" : score >= 80 ? "B" : score >= 70 ? "C" : "F"
 
 ### case / when
 
-The `case` statement is Ruby's switch construct. It supports both value matching and condition
+The `case` statement is [Ruby](/glossary/)'s switch construct. It supports both value matching and condition
 matching:
 
 ```ruby
@@ -2112,7 +2112,7 @@ end
 
 ### loop
 
-The `loop` method creates an infinite loop, in standard practice combined with `break`:
+The `loop` [method](/glossary/) creates an infinite loop, in standard practice combined with `break`:
 
 ```ruby
 loop do
@@ -2138,11 +2138,11 @@ end
 
 ## Iterators
 
-Ruby emphasises iteration over manual loops. Iterators are methods that yield values to a block:
+Ruby emphasises iteration over manual loops. Iterators are methods that [yield](/glossary/) values to a [block](/glossary/):
 
 ### each
 
-The most fundamental iterator -- yields each element of a collection:
+The most fundamental iterator -- yields [each](/glossary/) element of a collection:
 
 ```ruby
 # Array each
@@ -2544,7 +2544,7 @@ end
 
 ### Exception Hierarchy
 
-Ruby exceptions form a class hierarchy. `Exception` is the root, but you should in standard practice only
+Ruby exceptions form a [class](/glossary/) hierarchy. `Exception` is the root, but you should in standard practice only
 rescue `StandardError` (or its subclasses) in application code:
 
 ```
@@ -2944,7 +2944,7 @@ debug &&= false  # debug is still false, no change
 
 ## Intuition
 
-Ruby's if/unless are like two sides of a coin. If is the standard choice: do something when a condition is true. Unless is the contrarian: do something when a condition is false. Using unless with a negative condition is like saying do not not do something, which is confusing. The golden rule: use unless only when it makes the code clearer, not just shorter.
+Ruby's [if/unless](/glossary/) are like two sides of a coin. If is the standard choice: do something when a condition is true. Unless is the contrarian: do something when a condition is false. Using unless with a negative condition is like saying do not not do something, which is confusing. The golden rule: use unless only when it makes the code clearer, not just shorter.
 
 Ruby's blocks are like instructions you hand to a method. You give the method a task, and it decides when and how many times to execute it. This is like handing a recipe to a chef: you describe what to make, but the chef handles the cooking. The method might call the block once, many times, or not at all.
 
@@ -2960,7 +2960,7 @@ Ruby's blocks are like instructions you hand to a method. You give the method a 
 
 - [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How Ruby's truthy/falsy values affect conditional evaluation
 - [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs enable functional-style control flow patterns
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and eval can create custom control structures
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [method_missing](/glossary/) and eval can create custom control structures
 
 ## Methods-Blocks
 
@@ -3251,7 +3251,7 @@ end
 
 ## Blocks
 
-Blocks are anonymous chunks of code that can be passed to methods. They are one of Ruby's most
+Blocks are anonymous chunks of code that can be passed to methods. They are one of [Ruby](/glossary/)'s most
 powerful features.
 
 ### Block Syntax
@@ -3281,7 +3281,7 @@ end
 
 ### yield
 
-The `yield` keyword calls the block passed to the method:
+The `yield` keyword calls the [block](/glossary/) passed to the [method](/glossary/):
 
 ```ruby
 # Method that yields to a block
@@ -3431,7 +3431,7 @@ c.call  # => 3
 
 ## Lambdas
 
-Lambdas are a special type of Proc with strict argument checking and return semantics:
+Lambdas are a special type of [Proc](/glossary/) with strict argument checking and return semantics:
 
 ```ruby
 # Creating a lambda
@@ -3471,7 +3471,7 @@ return_from_lambda  # => prints "This line DOES execute", returns nil from the m
 
 <div class="table-wrap">
 
-| Feature     | Proc                          | Lambda                        |
+| Feature     | Proc                          | [Lambda](/glossary/)                        |
 | ----------- | ----------------------------- | ----------------------------- |
 | Creation    | `Proc.new {}` or `proc {}`    | `-> {}` or `lambda {}`        |
 | Arity check | Lenient (fills with nil)      | Strict (raises ArgumentError) |
@@ -3633,7 +3633,7 @@ u.email   # => "a@b.com"
 
 ## method_missing
 
-When Ruby cannot find a method on an object, it calls `method_missing` before raising
+When Ruby cannot find a method on an [object](/glossary/), it calls `method_missing` before raising
 `NoMethodError`:
 
 ```ruby
@@ -3950,7 +3950,7 @@ result = retry_on(TimeoutError, SocketError, max_attempts: 3, delay: 1, &log_ret
 end
 ```
 
-**Explanation:** `*exceptions` splats multiple exception classes into an array. `&on_retry` captures an optional proc. The lambda `log_retry` receives the error and attempt count, enabling custom logging. The delay doubles each attempt (exponential backoff).
+**Explanation:** `*exceptions` splats multiple exception classes into an array. `&on_retry` captures an optional proc. The lambda `log_retry` receives the error and attempt count, enabling custom logging. The delay doubles [each](/glossary/) attempt (exponential backoff).
 
 ---
 
@@ -4009,14 +4009,14 @@ emitter.emit(:user_created, { name: "Alice", email: "alice@example.com" })
 ## Cross-References
 
 - [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How methods define the interface of Ruby objects and classes
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How define_method and method_missing dynamically create methods
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [define_method](/glossary/) and [method_missing](/glossary/) dynamically create methods
 - [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/) - How closures capture variables from their enclosing scope
 
 ## Common Mistakes
 
 **Confusing blocks, procs, and lambdas.** Blocks are not objects and cannot be stored in variables. Procs are anonymous functions that are lenient about argument count. Lambdas are anonymous functions that enforce strict argument checking. Students often treat them as interchangeable, but they behave differently with `return` and argument validation.
 
-**Forgetting that blocks do not create a new scope for variables.** Variables defined inside a block are accessible in the enclosing scope (unlike methods which create a new scope). This can cause unexpected variable leakage. Use `define` inside a method to create a truly local variable.
+**Forgetting that blocks do not create a new scope for variables.** Variables defined inside a block are accessible in the enclosing scope (unlike methods which create a new scope). This can cause unexpected variable leakage. Use `define` inside a method to create a truly [local variable](/glossary/).
 
 **Not understanding when to use `yield` vs `&block`.** `yield` calls the block passed to the method. `&block` converts the block to a Proc object for storage or passing. Students often use `yield` when they need to pass the block to another method, or use `&block` when they just want to call it directly.
 
@@ -4919,9 +4919,9 @@ Child.new.greet
 
 ## Intuition
 
-Ruby's OOP is like a hierarchy of roles in a theater. Classes are the scripts that define what a character can say and do. Objects are the actors who play those roles. Inheritance is like a understudy who learns from the lead actor: the understudy can do everything the lead can, plus their own special moves.
+[Ruby](/glossary/)'s OOP is like a hierarchy of roles in a theater. Classes are the scripts that define what a character can say and do. Objects are the actors who play those roles. [Inheritance](/glossary/) is like a understudy who learns from the lead actor: the understudy can do everything the lead can, plus their own special moves.
 
-Mixins through modules are like costume changes. A single actor (object) can wear different costumes (mix modules) to take on different roles. The same person might be a detective in one scene and a chef in another, gaining different abilities through each costume.
+Mixins through modules are like costume changes. A single actor ([object](/glossary/)) can wear different costumes (mix modules) to take on different roles. The same person might be a detective in one scene and a chef in another, gaining different abilities through [each](/glossary/) costume.
 
 ## Worked Examples
 
@@ -4974,7 +4974,7 @@ class Admin < ApplicationRecord
 end
 ```
 
-**Explanation:** `ActiveSupport::Concern` provides a clean way to organize mixins. The `included` block runs when the module is included, setting up associations and `has_secure_password`. `ClassMethods` extends the class with `authenticate`. Both `User` and `Admin` gain authentication without inheritance.
+**Explanation:** `ActiveSupport::Concern` provides a clean way to organize mixins. The `included` [block](/glossary/) runs when the [module](/glossary/) is included, setting up associations and `has_secure_password`. `ClassMethods` extends the [class](/glossary/) with `authenticate`. Both `User` and `Admin` gain authentication without inheritance.
 
 ---
 
@@ -5127,8 +5127,8 @@ end
 
 ## Cross-References
 
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules extend object behavior without inheritance
-- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How method_missing and included hooks enable dynamic class behavior
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How mixins via modules [extend](/glossary/) object behavior without inheritance
+- [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How [method](/glossary/)_missing and included hooks enable dynamic class behavior
 - [Concurrency](/05-advanced/concurrency/) - How Ruby's GIL affects object-oriented concurrent programming
 
 ## Common Mistakes
@@ -5137,7 +5137,7 @@ end
 
 **Forgetting that instance variables are private by default.** Ruby instance variables cannot be accessed directly from outside the object. You must define accessor methods (`attr_reader`, `attr_writer`, `attr_accessor`). Students sometimes try to access `@variable` from outside the class, causing `NoMethodError`.
 
-**Not using modules for mixins instead of multiple inheritance.** Ruby does not support multiple inheritance of classes, but modules provide a way to share behaviour. Students often create deep class hierarchies when a module mixin would be simpler and more flexible.
+**Not using modules for mixins instead of multiple inheritance.** Ruby does not support multiple inheritance of classes, but modules provide a way to share behaviour. Students often create deep class hierarchies when a module [mixin](/glossary/) would be simpler and more flexible.
 
 ## Advanced
 
@@ -5157,7 +5157,7 @@ URL: https://ruby.wyattau.com/05-advanced/concurrency/
 
 ## Concurrency in Ruby
 
-Ruby supports both concurrency (dealing with multiple tasks at once) and parallelism (executing
+[Ruby](/glossary/) supports both concurrency (dealing with multiple tasks at once) and parallelism (executing
 multiple tasks simultaneously). The concurrency model has evolved significantly across Ruby
 versions:
 
@@ -5599,7 +5599,7 @@ puts pipeline.results.sort.first(10)
 
 ## Ractor (Ruby 3.0+)
 
-Ractor enables true parallelism by isolating objects between Ractors. Each Ractor has its own memory
+Ractor enables true parallelism by isolating objects between Ractors. [Each](/glossary/) Ractor has its own memory
 space and can only communicate through message passing.
 
 ### Basic Ractor Usage
@@ -5723,7 +5723,7 @@ results = parallel_reduce(large_data, chunk_size: 100) { |chunk| chunk.map { |n|
 ## Fiber
 
 Fibers are lightweight cooperative concurrency primitives. Unlike threads, fibers are not preemptive
--- they explicitly yield control:
+-- they explicitly [yield](/glossary/) control:
 
 ### Basic Fiber Usage
 
@@ -6037,7 +6037,7 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How Ruby's object model and GIL constrain concurrent object access
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How Ruby's [object](/glossary/) model and GIL constrain concurrent object access
 - [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How thread safety considerations affect dynamically defined methods
 - [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs interact with Fiber and Thread scheduling
 
@@ -6045,7 +6045,7 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 
 **Assuming Ruby threads run in parallel.** Due to the Global Interpreter Lock (GIL), only one Ruby thread executes Ruby code at a time. Threads provide concurrency (interleaving), not parallelism (simultaneous execution). For CPU-bound parallelism, use processes (via `fork` or the `parallel` gem) instead of threads.
 
-**Forgetting that Fibers are cooperatively scheduled.** Fibers yield control explicitly with `Fiber.yield` and resume with `fiber.resume`. They do not preempt each other. If a fiber never yields, it blocks all other fibers. Students often expect fibers to automatically switch, which they do not.
+**Forgetting that Fibers are cooperatively scheduled.** Fibers yield control explicitly with `Fiber.yield` and resume with `fiber.resume`. They do not preempt each other. If a fiber never yields, it blocks all other fibers. Students often [expect](/glossary/) fibers to automatically switch, which they do not.
 
 **Not handling thread safety with Mutex.** Shared mutable state accessed by multiple threads requires a Mutex for synchronization. Without it, race conditions occur. Students sometimes modify shared hashes or arrays from multiple threads without locking, leading to corrupted data.
 
@@ -6065,12 +6065,12 @@ URL: https://ruby.wyattau.com/05-advanced/metaprogramming/
 
 ## What Is Metaprogramming?
 
-Metaprogramming is writing code that writes, modifies, or inspects code at runtime. Ruby is
+Metaprogramming is writing code that writes, modifies, or inspects code at runtime. [Ruby](/glossary/) is
 exceptionally well-suited for metaprogramming because:
 
 - Classes and modules are open -- they can be modified at any time
 - Methods can be defined, removed, and aliased dynamically
-- Every operation (including method calls and class definitions) is expressed as a message send
+- Every operation (including [method](/glossary/) calls and [class](/glossary/) definitions) is expressed as a message [send](/glossary/)
 - Ruby's reflective API provides deep introspection capabilities
 - Blocks, procs, and lambdas are first-class objects
 
@@ -6288,7 +6288,7 @@ conf.host     # => "example.com"
 
 ### eval
 
-`eval` executes a string as Ruby code:
+`eval` executes a [string](/glossary/) as Ruby code:
 
 ```ruby
 # Basic eval
@@ -6319,7 +6319,7 @@ eval(user_input)  # SECURITY RISK: arbitrary code execution!
 
 ### Binding Objects
 
-A `Binding` object captures the entire execution context at a point in time:
+A `Binding` [object](/glossary/) captures the entire execution context at a point in time:
 
 ```ruby
 def create_multiplier(factor)
@@ -6375,7 +6375,7 @@ end.join
 
 ## send and public_send
 
-`send` calls a method by name (as a symbol or string):
+`send` calls a method by name (as a [symbol](/glossary/) or string):
 
 ```ruby
 class User
@@ -6474,7 +6474,7 @@ process(42)                # raises error
 
 ### class_eval (Module#class_eval)
 
-Evaluates a block in the context of a class, defining class-level methods and constants:
+Evaluates a [block](/glossary/) in the context of a class, defining class-level methods and constants:
 
 ```ruby
 class Person
@@ -6728,7 +6728,7 @@ end
 
 ## Refinements
 
-Refinements provide scoped monkey patching -- modifications are only visible within a specific
+Refinements provide scoped [monkey patching](/glossary/) -- modifications are only visible within a specific
 scope:
 
 ```ruby
@@ -6981,7 +6981,7 @@ class DynamicModel
   def self.attribute(name, type: :string, validates: {})
     @schema[name] = { type: type, validates: validates }
 
-    define_method(name) { instance_variable_get(:"@#{name}") }
+    [define_method](/glossary/)(name) { instance_variable_get(:"@#{name}") }
     define_method(:"#{name}=") { |val| instance_variable_set(:"@#{name}", val) }
 
     if validates[:presence]
@@ -6992,12 +6992,12 @@ class DynamicModel
     end
   end
 
-  def initialize(attrs = {})
+  def [initialize](/glossary/)(attrs = {})
     @errors = []
-    attrs.each { |k, v| send(:"#{k}=", v) if respond_to?(:"#{k}=") }
+    attrs.[each](/glossary/) { |k, v| send(:"#{k}=", v) if respond_to?(:"#{k}=") }
   end
 
-  attr_reader :errors
+  [attr_reader](/glossary/) :errors
 
   def valid?
     @errors.clear
@@ -7007,7 +7007,7 @@ class DynamicModel
     @errors.empty?
   end
 
-  def method_missing(name, *args)
+  def [method_missing](/glossary/)(name, *args)
     if name.to_s.start_with?("validate_")
       # No validation defined for this attribute
       nil
@@ -7016,7 +7016,7 @@ class DynamicModel
     end
   end
 
-  def respond_to_missing?(name, include_private = false)
+  def [respond_to_missing?](/glossary/)(name, [include](/glossary/)_private = false)
     name.to_s.start_with?("validate_") || super
   end
 end
@@ -7056,7 +7056,7 @@ puts empty_user.errors    # => ["name is required", "email is required"]
 **Problem:** Create a timing decorator that can be applied to any method, measuring execution time without modifying the original method.
 
 ```ruby
-module Timed
+[module](/glossary/) Timed
   def timed(method_name)
     original = instance_method(method_name)
     timing_data = {}
@@ -7085,7 +7085,7 @@ class DataProcessor
   include Timed
 
   timed def process_batch(batch)
-    batch.map { |item| item * 2 }.select(&:even?)
+    batch.map { |item| item * 2 }.[select](/glossary/)(&:even?)
   end
 
   timed def slow_operation
@@ -7201,7 +7201,7 @@ emp.job_title  # => "Engineer"
 
 **Overusing `eval` and `class_eval` with string interpolation.** `eval("def #{name}")` executes arbitrary string code, which is slow and poses security risks. Prefer `define_method` for dynamic method creation, which is safer and faster. Use `class_eval` with blocks instead of strings when possible.
 
-**Forgetting that metaprogramming happens at compile time.** Macros and `define_method` execute when the class is loaded, not when methods are called. Students sometimes expect runtime values in metaprogrammed code, which only has access to compile-time information like module attributes.
+**Forgetting that metaprogramming happens at compile time.** Macros and `define_method` execute when the class is loaded, not when methods are called. Students sometimes [expect](/glossary/) runtime values in metaprogrammed code, which only has access to compile-time information like module attributes.
 
 ## Overview
 
@@ -7212,7 +7212,7 @@ URL: https://ruby.wyattau.com/about/
 
 ## About Wyatt's Notes, Ruby
 
-Wyatt's Notes offers comprehensive study materials for Ruby programming. These notes cover Ruby's object model, metaprogramming, Rails framework, and web application development, building the skills needed for rapid web development and scripting.
+Wyatt's Notes offers comprehensive study materials for [Ruby](/glossary/) programming. These notes cover Ruby's [object](/glossary/) model, metaprogramming, Rails framework, and web application development, building the skills needed for rapid web development and scripting.
 
 ### Why Trust These Resources?
 
@@ -7224,9 +7224,9 @@ Materials emphasise Ruby's object-oriented everything philosophy, blocks and ite
 
 - **Language fundamentals** covering types, blocks, and iterators
 - **Object model** with classes, modules, and mixins
-- **Metaprogramming** including method_missing, define_method, and eval
+- **Metaprogramming** including [method](/glossary/)_missing, [define_method](/glossary/), and eval
 - **Rails framework** covering MVC, ActiveRecord, and RESTful design
-- **Testing** with RSpec and Minitest
+- **Testing** with [RSpec](/glossary/) and Minitest
 
 ### Credentials
 
@@ -7240,7 +7240,7 @@ Wyatt develops resources across Ruby, web development, and programming, providin
 
 ## Explore the Site
 
-Start with the language fundamentals to build a solid Ruby foundation. Each topic progresses from syntax to metaprogramming techniques. Use the practice problems to develop your Ruby skills through hands-on coding.
+Start with the language fundamentals to build a solid Ruby foundation. [Each](/glossary/) topic progresses from syntax to metaprogramming techniques. Use the practice problems to develop your Ruby skills through hands-on coding.
 
 Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full network of study resources.
 
@@ -7324,13 +7324,13 @@ import { flashcardData } from '@/data/flashcards/ruby/flashcards-ruby-basics-dat
 
 ## Ruby Basics Flashcards
 
-15 flashcards covering core Ruby concepts. Tap a card to reveal the answer.
+15 flashcards covering core [Ruby](/glossary/) concepts. Tap a card to reveal the answer.
 
 ---
 
 ## Intuition
 
-Ruby is a language designed for developer happiness, everything is an object, and blocks/procs/lambdas make functional patterns feel natural alongside OOP. Metaprogramming is Ruby's superpower: you can define methods at runtime, open existing classes to add methods, and use `method_missing` to handle calls to undefined methods. Modules provide mixins for code reuse without multiple inheritance problems.
+Ruby is a language designed for developer happiness, [everything is an object](/glossary/), and blocks/procs/lambdas make functional patterns feel natural alongside OOP. Metaprogramming is Ruby's superpower: you can define methods at runtime, open existing classes to add methods, and use `method_missing` to handle calls to undefined methods. Modules provide mixins for code reuse without multiple [inheritance](/glossary/) problems.
 
 ## How to Use These Flashcards
 
@@ -7338,23 +7338,23 @@ Ruby is a language designed for developer happiness, everything is an object, an
 
 **IRB practice:** After reviewing a card, open IRB (Interactive Ruby) and experiment with the concept. Ruby's interactive nature makes it perfect for rapid experimentation.
 
-**Rails connection:** If you're learning Ruby for Rails, relate each concept to its Rails use case, blocks for route definitions, mixins for concerns, metaprogramming for ActiveRecord.
+**Rails connection:** If you're learning Ruby for Rails, relate [each](/glossary/) concept to its Rails use case, blocks for [route](/glossary/) definitions, mixins for concerns, metaprogramming for ActiveRecord.
 
 **Common Pitfalls**
 
-- **Monkey patching risks**: Reopening a class and changing method behaviour affects every instance globally, this can introduce hard-to-debug conflicts between libraries.
-- **Symbol vs string**: `:symbol` and `"string"` differ, symbols are immutable and interned (memory efficient), strings are mutable. Use symbols for hash keys and identifiers.
-- **Block vs proc vs lambda**: Blocks are not objects, Procs don't check argument count, and Lambdas do, mixing them up causes subtle argument-passing bugs.
+- **[Monkey patching](/glossary/) risks**: Reopening a [class](/glossary/) and changing [method](/glossary/) behaviour affects every instance globally, this can introduce hard-to-debug conflicts between libraries.
+- **[Symbol](/glossary/) vs [string](/glossary/)**: `:symbol` and `"string"` differ, symbols are immutable and interned (memory efficient), strings are mutable. Use symbols for hash keys and identifiers.
+- **[Block](/glossary/) vs [proc](/glossary/) vs [lambda](/glossary/)**: Blocks are not objects, Procs don't check argument count, and Lambdas do, mixing them up causes subtle argument-passing bugs.
 
 ## Study Tips
 
-- **Use IRB for rapid experimentation:** Ruby's interactive shell is perfect for testing metaprogramming techniques, exploring the object model, and verifying assumptions about method dispatch.
+- **Use IRB for rapid experimentation:** Ruby's interactive shell is perfect for testing metaprogramming techniques, exploring the [object](/glossary/) model, and verifying assumptions about method dispatch.
 - **Read the Ruby style guide:** The community style guide (rubystyle.guide) covers conventions that make Ruby code readable and maintainable. Follow it from the beginning.
 - **Study Rails source code:** Rails is a masterclass in Ruby metaprogramming. Reading how ActiveRecord defines dynamic finders or how ActiveRecord::Base uses `method_missing` reveals advanced techniques.
 - **Write your own metaprogramming examples:** Create a simple class that uses `method_missing` to delegate calls, or define methods dynamically with `define_method`. Hands-on experimentation builds understanding.
 - **Practise with blocks and procs:** Write functions that accept blocks using `yield`convert blocks to procs with `&block`and use lambdas for strict argument checking.
 - **Explore Ruby 3.x features:** Ractors for concurrency, endless methods for brevity, and pattern matching for data destructuring are modern additions worth learning.
-- **Study the Enumerable module:** Ruby's Enumerable mixin provides powerful iteration methods (map, select, reduce, sort_by). Understanding how to use and extend Enumerable is fundamental to idiomatic Ruby.
+- **Study the Enumerable [module](/glossary/):** Ruby's Enumerable [mixin](/glossary/) provides powerful iteration methods (map, [select](/glossary/), reduce, sort_by). Understanding how to use and [extend](/glossary/) Enumerable is fundamental to idiomatic Ruby.
 - **Practise with regular expressions:** Ruby's regex support is excellent. Write patterns for common validation tasks (email, phone, URL) and use `match?, scan`and `gsub` for string processing.
 
 ---
@@ -7611,7 +7611,7 @@ URL: https://ruby.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Ruby is a dynamic, object-oriented language designed for developer happiness. Its elegant syntax, powerful metaprogramming, and the Rails framework made it one of the most influential languages in web development. Ruby prioritizes readability and expressiveness, enabling developers to write code that reads like natural language.
+[Ruby](/glossary/) is a dynamic, [object](/glossary/)-oriented language designed for developer happiness. Its elegant syntax, powerful metaprogramming, and the Rails framework made it one of the most influential languages in web development. Ruby prioritizes readability and expressiveness, enabling developers to write code that reads like natural language.
 
 This hub page maps every resource on this site. The learning path takes you from Ruby's core language features through Rails, testing, and metaprogramming, building a thorough understanding of how Ruby works and how to write idiomatic, maintainable code.
 
@@ -7653,16 +7653,16 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Language Fundamentals
 
-Ruby's fundamentals are designed for simplicity and expressiveness. Everything is an object, including numbers, strings, and booleans. Understanding Ruby's syntax, data types, and control flow is the foundation for all Ruby programming.
+Ruby's fundamentals are designed for simplicity and expressiveness. [Everything is an object](/glossary/), including numbers, strings, and booleans. Understanding Ruby's syntax, data types, and control flow is the foundation for all Ruby programming.
 
 ### Topic Notes
 
 - [Introduction to Ruby](/00-intro/ruby-intro/), the language, its design philosophy, and getting started
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), local, instance, class, and global variables; symbols
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), local, instance, [class](/glossary/), and global variables; symbols
 - [Variables and Types](/01-basics/variables-and-types/), variable kinds, scoping rules, and core data types
-- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/unless, while/until, loops, and iterators
-- [Control Flow](/02-control-flow/control-flow/), conditionals, case/when, loops, and iterators
-- [Strings](https://java.wyattau.com/02-fundamentals/strings/), string interpolation, heredocs, and the String class
+- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), [if/unless](/glossary/), [while/until](/glossary/), loops, and iterators
+- [Control Flow](/02-control-flow/control-flow/), conditionals, [case/when](/glossary/), loops, and iterators
+- [Strings](https://java.wyattau.com/02-fundamentals/strings/), [string](/glossary/) interpolation, heredocs, and the String class
 - Numbers and Math, integers, floats, BigDecimal, and math operations
 - Arrays and Hashes, creation, access, iteration, and common methods
 
@@ -7670,7 +7670,7 @@ Ruby's fundamentals are designed for simplicity and expressiveness. Everything i
 
 **Everything is an object**, In Ruby, integers have methods, strings have methods, and even `nil` has methods. This makes the language consistent, you can call methods on anything. `5.times { puts "hello" }` is valid Ruby.
 
-**Symbols** are immutable, interned strings. They are frequently used as hash keys and method names because they are memory-efficient and fast to compare. Symbols are written with a colon prefix: `:name`, `:status`.
+**Symbols** are immutable, interned strings. They are frequently used as hash keys and [method](/glossary/) names because they are memory-efficient and fast to compare. Symbols are written with a colon prefix: `:name`, `:status`.
 
 **Iterators** replace traditional for loops. Ruby's `each`, `map`, `select`and `reject` methods are more expressive and less error-prone than index-based loops. Ruby encourages functional-style iteration over imperative loops.
 
@@ -7678,14 +7678,14 @@ Ruby's fundamentals are designed for simplicity and expressiveness. Everything i
 
 ## Object-Oriented Ruby
 
-Ruby is a pure object-oriented language. Every value is an object, and every operation is a method call. Understanding classes, modules, mixins, and inheritance is essential for writing idiomatic Ruby.
+Ruby is a pure object-oriented language. Every value is an object, and every operation is a method call. Understanding classes, modules, mixins, and [inheritance](/glossary/) is essential for writing idiomatic Ruby.
 
 ### Topic Notes
 
 - [Classes and Objects](https://kotlin.wyattau.com/basics/classes-and-objects/), instance variables, methods, constructors, and accessors
 - [Object-Oriented Programming](/04-oop/oop/), classes, objects, attribute access, and inheritance
-- [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing/), superclass, method lookup, and the super keyword
-- Modules and Mixins, including modules, namespacing, and duck typing
+- [Inheritance](https://programming.wyattau.com/object_oriented/2_runtime_polymorphism/inheritance_slicing/), [superclass](/glossary/), method lookup, and the super keyword
+- Modules and Mixins, including modules, namespacing, and [duck typing](/glossary/)
 - Access Control, public, private, and protected methods
 - Design Patterns, observer, strategy, and decorator patterns in Ruby
 
@@ -7705,11 +7705,11 @@ Blocks, Procs, and Lambdas are Ruby's tools for passing code as arguments. They 
 
 ### Topic Notes
 
-- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), do/end syntax, yield, and block variables
+- [Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/), do/end syntax, [yield](/glossary/), and [block](/glossary/) variables
 - [Methods and Blocks](/03-methods-blocks/methods-and-blocks/), method definitions, arguments, default values, and yield
-- Procs and Lambdas, Proc.new, lambda, and the differences
+- Procs and Lambdas, [Proc](/glossary/).new, [lambda](/glossary/), and the differences
 - Closures, variable capture, scope, and binding
-- Higher-Order Methods, map, select, reduce, and custom iterators
+- Higher-Order Methods, map, [select](/glossary/), reduce, and custom iterators
 
 ### Key Concepts
 
@@ -7723,13 +7723,13 @@ Blocks, Procs, and Lambdas are Ruby's tools for passing code as arguments. They 
 
 ## Testing
 
-Ruby has a strong testing culture. RSpec is the most popular testing framework, providing a DSL for expressive, readable tests. Testing is integral to Ruby development and Rails.
+Ruby has a strong testing culture. [RSpec](/glossary/) is the most popular testing framework, providing a DSL for expressive, readable tests. Testing is integral to Ruby development and Rails.
 
 ### Topic Notes
 
-- RSpec Basics, describe, it, expect, and matchers
+- RSpec Basics, describe, it, [expect](/glossary/), and matchers
 - Test doubles, mocks, stubs, and verifying interactions
-- FactoryBot, factories, sequences, and associations
+- [FactoryBot](/glossary/), factories, sequences, and associations
 - [Integration Testing](https://alevel.wyattau.com/maths/pure-mathematics/integration/), request specs, system specs, and Capybara
 
 ### Key Concepts
@@ -7744,13 +7744,13 @@ Ruby has a strong testing culture. RSpec is the most popular testing framework, 
 
 ## Rails
 
-Ruby on Rails is a full-stack web framework that emphasizes convention over configuration. Rails provides everything needed for web development: routing, controllers, views, database access, and deployment. Rails has shaped modern web frameworks across all languages.
+[Ruby on Rails](/glossary/) is a full-stack web framework that emphasizes convention over configuration. Rails provides everything needed for web development: routing, controllers, views, database access, and deployment. Rails has shaped modern web frameworks across all languages.
 
 ### Topic Notes
 
 - Rails Basics, MVC architecture, routing, controllers, and views
-- Active Record, models, associations, validations, and migrations
-- Action Mailer and Active Job, email sending and background jobs
+- [Active Record](/glossary/), models, associations, validations, and migrations
+- Action Mailer and [Active Job](/glossary/), email sending and background jobs
 - API Mode, building JSON APIs with Rails
 - [Deployment](https://elixir.wyattau.com/04-advanced/testing-and-deployment/), Puma, Capistrano, and production configuration
 
@@ -7758,9 +7758,9 @@ Ruby on Rails is a full-stack web framework that emphasizes convention over conf
 
 **Convention over configuration**, Rails makes assumptions about file names, database table names, and routing. A model named `Post` maps to the `posts` table. This eliminates configuration boilerplate and keeps code organized.
 
-**Active Record** is Rails' ORM (Object-Relational Mapper). Each model class maps to a database table. Associations (`has_many`, `belongs_to`, `has_and_belongs_to_many`) define relationships. Validations ensure data integrity at the model level.
+**Active Record** is Rails' ORM (Object-Relational Mapper). [Each](/glossary/) model class maps to a database table. Associations (`has_many`, `belongs_to`, `has_and_belongs_to_many`) define relationships. Validations ensure data integrity at the model level.
 
-**Migrations** are version-controlled database schema changes. `rails generate migration AddEmailToUsers email:string` creates a migration that adds an email column to the users table. Migrations are reversible and can be applied or rolled back.
+**Migrations** are version-controlled database schema changes. `rails generate migration AddEmailToUsers email:string` creates a [migration](/glossary/) that adds an email column to the users table. Migrations are reversible and can be applied or rolled back.
 
 ---
 
@@ -7770,10 +7770,10 @@ Ruby's metaprogramming capabilities allow you to write code that writes code. Me
 
 ### Topic Notes
 
-- Dynamic Methods, define_method, method_missing, and respond_to_missing?
-- [Open Classes](https://java.wyattau.com/03-object-oriented/classes/), monkey patching and the risks
+- Dynamic Methods, [define_method](/glossary/), [method_missing](/glossary/), and [respond_to_missing?](/glossary/)
+- [Open Classes](https://java.wyattau.com/03-object-oriented/classes/), [monkey patching](/glossary/) and the risks
 - DSLs, building domain-specific languages with Ruby
-- [Reflection](https://go.wyattau.com/advanced/reflection/), class, methods, instance_variables, and send
+- [Reflection](https://go.wyattau.com/advanced/reflection/), class, methods, instance_variables, and [send](/glossary/)
 - [Metaprogramming](/05-advanced/metaprogramming/), dynamic method definition, method_missing, and runtime introspection
 
 ### Key Concepts
@@ -7782,7 +7782,7 @@ Ruby's metaprogramming capabilities allow you to write code that writes code. Me
 
 **method_missing** intercepts calls to undefined methods. Override it to handle dynamic method names. Always implement `respond_to_missing?` alongside `method_missing` to ensure proper behavior with `respond_to?`.
 
-**Open classes** let you modify existing classes at any time. You can add methods, override behavior, and extend core classes. This is powerful but dangerous, monkey patching can cause subtle bugs. Modify classes only when you have a compelling reason.
+**[Open classes](/glossary/)** let you modify existing classes at any time. You can add methods, override behavior, and [extend](/glossary/) core classes. This is powerful but dangerous, monkey patching can cause subtle bugs. Modify classes only when you have a compelling reason.
 
 ---
 
@@ -7848,11 +7848,11 @@ No. Ruby is a general-purpose language useful for scripting, automation, command
 
 ### How do I manage Ruby versions and gems?
 
-Use rbenv or rvm for Ruby version management. Use Bundler for gem dependency management. The `Gemfile` declares dependencies, and `bundle install` installs them. Bundler creates a `Gemfile.lock` that locks exact versions for reproducible builds.
+Use rbenv or rvm for Ruby version management. Use [Bundler](/glossary/) for gem dependency management. The `Gemfile` declares dependencies, and `bundle install` installs them. Bundler creates a `Gemfile.lock` that locks exact versions for reproducible builds.
 
 ### What is the difference between include and extend in Ruby?
 
-`include` adds module methods as instance methods of the class. `extend` adds module methods as class methods of the class. Use `include` for shared instance behavior and `extend` for shared class behavior.
+`include` adds [module](/glossary/) methods as instance methods of the class. `extend` adds module methods as class methods of the class. Use `include` for shared instance behavior and `extend` for shared class behavior.
 
 ---
 
@@ -7873,7 +7873,7 @@ URL: https://ruby.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Ruby is a programming language with a rich type system and ecosystem. Work through the Ruby sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Control Flow, Intro, Methods Blocks and Oop, then check yourself with the practice problems for each topic.
+[Ruby](/glossary/) is a programming language with a rich type system and ecosystem. Work through the Ruby sections in order, starting with Advanced and Basics and building toward Advanced, Basics, Control Flow, Intro, Methods Blocks and Oop, then check yourself with the practice problems for [each](/glossary/) topic.
 
 ## Intuition
 
@@ -7889,11 +7889,11 @@ In Ruby, `=` is the assignment operator and `==` is the equality comparison oper
 
 ### Mistake 2: Not using blocks and procs for iteration
 
-Ruby provides blocks, procs, and lambdas as first-class objects for iteration and callbacks. Students often write explicit `for` loops instead of using `each`, `map`, `select`, and `reduce`. For example, `for i in 0..10; puts i; end` should be `(0..10).each { |i| puts i }`. Blocks are more idiomatic, more readable, and integrate with Ruby's iterator pattern.
+Ruby provides blocks, procs, and lambdas as first-[class](/glossary/) objects for iteration and callbacks. Students often write explicit `for` loops instead of using `each`, `map`, `select`, and `reduce`. For example, `for i in 0..10; puts i; end` should be `(0..10).each { |i| puts i }`. Blocks are more idiomatic, more readable, and integrate with Ruby's iterator pattern.
 
 ### Mistake 3: Forgetting that `self` is the current object reference
 
-In Ruby, `self` refers to the current object -- the object that is receiving the method call. Students often forget to use `self` when calling setter methods inside constructors or when defining class-level accessors. For example, in `initialize(name)`, writing `name = name` assigns the parameter to a local variable, not the instance variable. You need `self.name = name` or `@name = name`.
+In Ruby, `self` refers to the current [object](/glossary/) -- the object that is receiving the [method](/glossary/) call. Students often forget to use `self` when calling setter methods inside constructors or when defining class-level accessors. For example, in `initialize(name)`, writing `name = name` assigns the parameter to a [local variable](/glossary/), not the [instance variable](/glossary/). You need `self.name = name` or `@name = name`.
 
 ## Topics
 
@@ -7943,8 +7943,8 @@ In Ruby, `self` refers to the current object -- the object that is receiving the
 ## Cross-References
 
 - [Ruby Introduction](https://languages.wyattau.com/ruby/00-intro/ruby-intro/) - Language overview and design philosophy
-- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - Block syntax, procs, and closures
-- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Classes, modules, and inheritance patterns
+- [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - [Block](/glossary/) syntax, procs, and closures
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - Classes, modules, and [inheritance](/glossary/) patterns
 
 ---
 
@@ -7964,19 +7964,19 @@ import Citations from '@components/Citations.astro'
 
 ## Ruby
 
-Welcome to the Ruby notes. Ruby is a dynamic, interpreted language designed for programmer happiness, with a clean syntax, powerful metaprogramming capabilities, and an emphasis on convention over configuration.
+Welcome to the [Ruby](/glossary/) notes. Ruby is a dynamic, interpreted language designed for programmer happiness, with a clean syntax, powerful metaprogramming capabilities, and an emphasis on convention over configuration.
 
 ## Why This Matters
 
-Ruby's elegant syntax and powerful metaprogramming features make it ideal for rapid development. Understanding Ruby's object model (everything is an object, including numbers and booleans), its block and iterator patterns, and its metaprogramming capabilities (method_missing, eigenclasses, refinements) gives you insight into dynamic language design that transfers to Python, JavaScript, and other languages.
+Ruby's elegant syntax and powerful metaprogramming features make it ideal for rapid development. Understanding Ruby's [object](/glossary/) model ([everything is an object](/glossary/), including numbers and booleans), its [block](/glossary/) and iterator patterns, and its metaprogramming capabilities ([method](/glossary/)_missing, eigenclasses, refinements) gives you insight into dynamic language design that transfers to Python, JavaScript, and other languages.
 
 ## What You Will Find
 
-- **Object model**: Everything is an object, classes, methods, and blocks are all first-class citizens
+- **Object model**: Everything is an object, classes, methods, and blocks are all first-[class](/glossary/) citizens
 - **Blocks, Procs, and Lambdas**: Three levels of closures with different behaviours for argument handling
-- **Metaprogramming**: Define methods at runtime, open classes, and use method_missing to handle dynamic calls
-- **Mixins**: Code reuse through modules, avoiding the diamond inheritance problem
-- **Testing and conventions**: RSpec, Minitest, and Ruby community conventions
+- **Metaprogramming**: Define methods at runtime, [open classes](/glossary/), and use [method_missing](/glossary/) to handle dynamic calls
+- **Mixins**: Code reuse through modules, avoiding the diamond [inheritance](/glossary/) problem
+- **Testing and conventions**: [RSpec](/glossary/), Minitest, and Ruby community conventions
 
 ## How to Get Started
 
@@ -7990,7 +7990,7 @@ Browse the content using the sidebar navigation on the left.
 
 **Why it matters:** Ruby powers Rails, one of the most productive web frameworks. Ruby's emphasis on convention over configuration enabled rapid web application development.
 
-**The key insight:** Ruby's blocks and iterators provide a clean alternative to loops, iterating over collections with .each, .map, and .select is more readable than traditional for loops.
+**The key insight:** Ruby's blocks and iterators provide a clean alternative to loops, iterating over collections with .[each](/glossary/), .map, and .[select](/glossary/) is more readable than traditional for loops.
 
 ## Study Approach
 
@@ -8030,7 +8030,7 @@ end
 
 ## Common Mistakes
 
-**Confusing nil with empty string/array:** nil is the absence of a value. "" is an empty string. [] is an empty array. Using .nil? vs .empty? vs checking size gives different results. nil.to_s returns "", which can mask nil values.
+**Confusing nil with empty [string](/glossary/)/array:** nil is the absence of a value. "" is an empty string. [] is an empty array. Using .nil? vs .empty? vs checking size gives different results. nil.to_s returns "", which can mask nil values.
 
 **Using == for string comparison:** In Ruby, == compares string content (unlike Java). But equal? compares object identity. eql? compares content and type. Use == for most string comparisons, but be aware of the distinction.
 
@@ -8079,7 +8079,7 @@ URL: https://ruby.wyattau.com/practice-rails/
 
 ### Exercise 1: RESTful Controller
 
-**Problem:** Create a fully RESTful articles controller with all seven standard actions. Include strong parameters, before_action filters, and proper HTTP status codes for each response.
+**Problem:** Create a fully RESTful articles [controller](/glossary/) with all seven standard actions. [Include](/glossary/) strong parameters, before_action filters, and proper HTTP status codes for [each](/glossary/) response.
 
 ```ruby
 class ArticlesController < ApplicationController
@@ -8198,7 +8198,7 @@ end
 
 ### Exercise 3: Database Migration
 
-**Problem:** Write a migration that creates a `subscriptions` table with a polymorphic association to `subscribable` (articles or newsletters), adds an index for fast lookups, and includes a rollback-safe reversible migration.
+**Problem:** Write a [migration](/glossary/) that creates a `subscriptions` table with a polymorphic association to `subscribable` (articles or newsletters), adds an index for fast lookups, and includes a rollback-safe reversible migration.
 
 ```ruby
 class CreateSubscriptions < ActiveRecord::Migration[7.1]
@@ -8224,13 +8224,13 @@ class CreateSubscriptions < ActiveRecord::Migration[7.1]
 end
 ```
 
-**Solution:** `t.references` with `polymorphic: true` creates both `subscribable_type` (string) and `subscribable_id` (integer) columns with an index. The unique composite index prevents duplicate subscriptions. `null: false` with `default` enforces data constraints at the database level. The `down` method safely drops the table.
+**Solution:** `t.references` with `polymorphic: true` creates both `subscribable_type` ([string](/glossary/)) and `subscribable_id` (integer) columns with an index. The unique composite index prevents duplicate subscriptions. `null: false` with `default` enforces data constraints at the database level. The `down` [method](/glossary/) safely drops the table.
 
 ---
 
 ### Exercise 4: Service Object
 
-**Problem:** Implement a service object that handles the complete article publishing workflow: validating the article, updating its status, notifying subscribers, and logging the event. Include error handling with rollback semantics.
+**Problem:** Implement a service [object](/glossary/) that handles the complete article publishing workflow: validating the article, updating its status, notifying subscribers, and logging the event. Include error handling with rollback semantics.
 
 ```ruby
 class PublishArticle
@@ -8397,7 +8397,7 @@ end
 
 ## Cross-References
 
-- **[Site Home](../../):** Main landing page for ruby notes.
+- **[Site Home](../../):** Main landing page for [ruby](/glossary/) notes.
 - **Practice:** Practice problems for revision.
 
 ---
@@ -8409,7 +8409,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Ruby -- Interactive Practice
 
-10 auto-graded practice problems covering core Ruby concepts. Select an answer, submit, and review
+10 auto-graded practice problems covering core [Ruby](/glossary/) concepts. [Select](/glossary/) an answer, submit, and review
 the explanation.
 
 ---
@@ -8454,17 +8454,17 @@ the explanation.
 
 ## Intuition
 
-**Ruby is a dynamically typed, object-oriented language:** Everything in Ruby is an object, including numbers and strings. This uniformity means you can call methods on any value, making the language consistent and predictable.
+**Ruby is a dynamically typed, [object](/glossary/)-oriented language:** Everything in Ruby is an object, including numbers and strings. This uniformity means you can call methods on any value, making the language consistent and predictable.
 
 **Why it matters:** Ruby's elegance and productivity make it excellent for scripting, web development, and prototyping.
 
-**The key insight:** Ruby's symbol syntax (:name) creates immutable, reusable identifiers that are more efficient than strings for keys and method names.
+**The key insight:** Ruby's [symbol](/glossary/) syntax (:name) creates immutable, reusable identifiers that are more efficient than strings for keys and [method](/glossary/) names.
 
 ## Common Mistakes
 
 **Confusing `puts` with `print`:** `puts` adds a newline; `print` does not. Using `print` in a loop creates output without line breaks, which may be confusing. Use `puts` for line-by-line output.
 
-**Not using symbol keys for hashes:** `{:key => "value"}` works, but `key: "value"` is preferred. Symbol keys are immutable and faster than string keys. For new code, always use symbol syntax for hash keys.
+**Not using symbol keys for hashes:** `{:key => "value"}` works, but `key: "value"` is preferred. Symbol keys are immutable and faster than [string](/glossary/) keys. For new code, always use symbol syntax for hash keys.
 
 **Ignoring Ruby naming conventions:** Methods are snake_case. Classes and modules are CamelCase. Constants are SCREAMING_SNAKE_CASE. Instance variables start with @. Following conventions makes code readable to other Ruby developers.
 

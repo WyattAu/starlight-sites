@@ -780,7 +780,7 @@ int val = (int) arrayVH.getVolatile(arr, 1); // volatile read
 
 ### Invokedynamic (JDK 7)
 
-`invokedynamic` is a JVM bytecode instruction that defers method linkage to runtime. Foundation for
+`invokedynamic` is a JVM [bytecode](/glossary/) instruction that defers method linkage to runtime. Foundation for
 Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and string concatenation (JDK 9+).
 You rarely use it directly unless building a language runtime, the JVM links the call site through
 A `CallSite` object and a bootstrap method.

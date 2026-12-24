@@ -22,7 +22,7 @@ categories:
 
 ## AP Physics 1 Study Guide
 
-Comprehensive study guide for AP Physics 1 (Algebra-Based), aligned with the College Board Course
+Comprehensive study guide for AP Physics 1 (Algebra-Based), aligned with the [College Board](/glossary/) Course
 and Exam Description. Covers mechanics and rotational motion with emphasis on conceptual
 understanding and problem-solving.
 
@@ -247,7 +247,7 @@ $$
 U_s = \frac{1}{2}kx^2
 $$
 
-where $k$ is the spring constant and $x$ is the displacement from equilibrium.
+where $k$ is the spring constant and $x$ is the displacement from [equilibrium](/glossary/).
 
 ### Conservation of Energy
 
@@ -540,13 +540,13 @@ $$
 1. **Draw a free-body diagram for every problem.** It earns points, organises your thinking, and
    helps identify all forces. Never skip this step on the free-response section.
 2. **Check dimensions and units at every step.** If your answer has units of kg·m/s when you expect
-   joules, there is an error. Dimensional analysis catches many mistakes quickly.
+   joules, there is an error. Dimensional [analysis](/glossary/) catches many mistakes quickly.
 3. **Define your coordinate system.** State which direction is positive and where the origin is.
-   this prevents sign errors and makes your reasoning clear to the grader.
+   this prevents sign errors and makes your [reasoning](/glossary/) clear to the grader.
 4. **Distinguish between vector and scalar quantities.** Displacement is not distance; velocity is
-   not speed. The AP exam frequently tests this distinction.
+   not speed. The [AP exam](/glossary/) frequently tests this distinction.
 5. **Apply conservation laws first.** Before writing out Newton's second law for every object, check
-   whether conservation of energy or momentum solves the problem more efficiently.
+   whether [conservation of energy](/glossary/) or momentum solves the problem more efficiently.
 6. **Explain your reasoning in words.** The AP Physics 1 exam emphasises conceptual understanding.
    After writing equations, explain what each term represents and why the equation applies.
 7. **Use graphs to support your answers.** The exam often asks you to sketch or interpret graphs.
@@ -566,7 +566,7 @@ $$
    appears in a rotating reference frame. In an inertial frame, only the centripetal force (directed
    towards the centre) acts on the object.
 5. **Using the wrong collision formula.** Only use elastic collision equations when kinetic energy
-   is conserved. For perfectly inelastic collisions, use conservation of momentum alone and set
+   is conserved. For perfectly inelastic collisions, use [conservation of momentum](/glossary/) alone and set
    final velocities equal.
 6. **Incorrect rotational inertia.** Do not assume $I = MR^2$ for all objects. A solid disc has
    $I = \tfrac{1}{2}MR^2$; a solid sphere has $I = \tfrac{2}{5}MR^2$. Know the common values.
@@ -580,9 +580,9 @@ $$
 
 | Topic             | Key Ideas                                                                               |
 | ----------------- | --------------------------------------------------------------------------------------- |
-| Kinematics        | Displacement, velocity, acceleration, projectile motion, free fall, motion graphs       |
-| Dynamics          | Newton's three laws, free-body diagrams, friction, inclined planes, circular motion     |
-| Work and Energy   | Work, work-energy theorem, kinetic/potential energy, conservation of energy, power      |
+| [Kinematics](/glossary/)        | Displacement, velocity, acceleration, projectile motion, free fall, motion graphs       |
+| [Dynamics](/glossary/)          | Newton's three laws, free-body diagrams, friction, inclined planes, circular motion     |
+| Work and Energy   | Work, [work-energy theorem](/glossary/), kinetic/potential energy, conservation of energy, power      |
 | Momentum          | Impulse-momentum theorem, conservation of momentum, elastic and inelastic collisions    |
 | Rotational Motion | Torque, rotational inertia, angular momentum, conservation of angular momentum, rolling |
 | Oscillations      | SHM, mass-spring systems, pendulums, energy in oscillations                             |

@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-Data races are the silent killers of concurrent programs. When two threads access the same memory without synchronisation and at least one writes, the compiler and hardware can reorder, cache, or tear the operations in unpredictable ways. This is undefined behaviour, meaning anything can happen. The fix is to use atomic operations or mutexes to establish happens-before relationships. Critical sections are the guarded regions where shared state is accessed, and mutual exclusion ensures only one thread executes within them at a time.
+Data races are the silent killers of concurrent programs. When two threads access the same memory without synchronisation and at least one writes, the [compiler](/glossary/) and hardware can reorder, cache, or tear the operations in unpredictable ways. This is undefined behaviour, meaning anything can happen. The fix is to use atomic operations or mutexes to establish happens-before relationships. Critical sections are the guarded regions where shared state is accessed, and mutual exclusion ensures only one thread executes within them at a time.
 
 ## Data Races and Critical Sections
 
@@ -51,7 +51,7 @@ non-deterministic.
 
 The consequences of a data race include but are not limited to [N4950 §6.9.4.2]:
 
-1. **Torn reads/writes**: A read or write of a non-atomic variable may observe or produce a
+1. **Torn reads/writes**: A read or write of a non-atomic [variable](/glossary/) may observe or produce a
    partially updated value.
 2. **Reordering**: The compiler may reorder non-atomic accesses past synchronization points, since
    data-race-free programs are the only programs the standard guarantees behavior for.
@@ -109,7 +109,7 @@ int main() {
     constexpr int iterations = 100'000;
 
 ```
-std::vector<std::jthread> threads;
+std::[vector](/glossary/)<std::jthread> threads;
 for (int i = 0; i < num_threads; ++i) {
 ```
         threads.emplace_back(increment, iterations);
@@ -179,7 +179,7 @@ g++ -std=c++23 -fsanitize=thread -g -O1 data_race_demo.cpp -o data_race_demo
 ./data_race_demo
 ```
 
-TSan reports data races with precise source locations and stack traces:
+TSan reports data races with precise source locations and [stack](/glossary/) traces:
 
 ```
 ==================
@@ -366,7 +366,7 @@ int main() {
 **When `memory_order_relaxed` is NOT sufficient:**
 
 - Producer-consumer patterns where the consumer must see the data written before the flag is set.
-- Reference counting (must use `memory_order_acq_rel` to prevent use-after-free).
+- [Reference](/glossary/) counting (must use `memory_order_acq_rel` to prevent use-after-free).
 - Any pattern where one thread's write must be visible to another thread before a flag is checked.
 
 <div class="table-wrap">
@@ -472,7 +472,7 @@ public:
 };
 ```
 
-Since C++11, the initialization of function-local static variables is guaranteed to be thread-safe
+Since C++11, the initialization of [function](/glossary/)-local static variables is guaranteed to be thread-safe
 [N4950 §6.9.2.2]. The compiler emits guard variables and implicit synchronization to ensure that
 Exactly one thread performs the initialization, and all other threads wait until it completes. This
 is the preferred idiom in modern C++.
@@ -501,12 +501,12 @@ std::atomic<bool> ready{false};
 ```
 
 **Locking the wrong granularity.** A single global mutex for all shared state is correct but creates
-Unnecessary contention. A per-object mutex reduces contention but increases the risk of deadlock if
+Unnecessary contention. A per-[object](/glossary/) mutex reduces contention but increases the risk of deadlock if
 Locks are acquired in inconsistent order. Choose the granularity based on your access patterns and
 Measure.
 
 **Forgetting that `const` does not imply thread safety.** A `const` member function promises not to
-Modify the object's logically const state, but it does not provide synchronization. If a `const`
+Modify the object's logically [const](/glossary/) state, but it does not provide synchronization. If a `const`
 Member function reads shared mutable state (e.g., `mutable` members), it can still participate in a
 Data race:
 

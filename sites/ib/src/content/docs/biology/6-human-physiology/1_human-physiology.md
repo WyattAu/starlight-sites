@@ -422,7 +422,7 @@ Cells with specific receptors.
 ### Thermoregulation
 
 The **hypothalamus** acts as the body"s thermostat, receiving input from thermoreceptors in the skin
-and core.
+and [core](/glossary/).
 
 <div class="table-wrap">
 

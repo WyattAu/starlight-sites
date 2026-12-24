@@ -39,7 +39,7 @@ var text = "hello";
 var number = 22;
 ```
 
-Another way of implicit definition is declaring as `Object` class, since all types in Dart inherits
+Another way of implicit definition is declaring as `Object` [class](/glossary/), since all types in [Dart](/glossary/) inherits
 from the `Object` type, implicit definitions can be written as:
 
 ```dart
@@ -47,7 +47,7 @@ Object text = "hello";
 Object number = 22;
 ```
 
-One exception is that Flutter also allow dynamic typing, if a declarator `dynamic` is used, the
+One exception is that Flutter also allow [dynamic](/glossary/) typing, if a declarator `dynamic` is used, the
 Evaluation will happen at runtime:
 
 ```dart
@@ -64,7 +64,7 @@ dynamic number = 22;
 #### `final` specifier
 
 Variables with `final` specifier is instantiated once and will prevent mutation afterwards, The
-instantiation is performed when calling the constructor:
+instantiation is performed when calling the [constructor](/glossary/):
 
 ```dart
 class Foo extends StatelessWidget {
@@ -172,7 +172,7 @@ void main(){
 ```
 
 :::tip
-`var` with no nullability specifier >> `final late` >> `var?`. Also non const top-level variables
+`var` with no nullability specifier >> `final late` >> `var?`. Also non [const](/glossary/) top-level variables
 should be avoided.
 
 ## Data Types
@@ -247,7 +247,7 @@ Assignment. `1` and `0` are not allowed.
 
 Dart `enum` are non-inheritable classes that holds a fixed number of constant values. All `enum`
 Extends from the `Enum` class automatically when declared. Differ from enums in other languages like
-C++, Dart enums can hold fields, methods and const constructors. An example of enum:
+C++, Dart enums can hold fields, methods and const constructors. An example of [enum](/glossary/):
 
 <div className="godbolt-container">
  <iframe
@@ -295,7 +295,7 @@ var (lo, hi) = getBounds([3, 1, 4, 1, 5]);
 ```
 
 :::note
-Same fields are equal: `(1, "a') == (1, 'a')` is `true`. They are stack-allocated (when small) and
+Same fields are equal: `(1, "a') == (1, 'a')` is `true`. They are [stack](/glossary/)-allocated (when small) and
 cannot be extended.
 
 #### Functions

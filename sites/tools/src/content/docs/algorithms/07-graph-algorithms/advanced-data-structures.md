@@ -698,7 +698,7 @@ class LCAEulerTour:
 
 ## Heavy-Light Decomposition
 
-Heavy-light decomposition splits a tree into paths to support efficient path queries.
+Heavy-light decomposition splits a tree into paths to support efficient [path](/glossary/) queries.
 
 ```python
 class HLD:
@@ -780,7 +780,7 @@ class HLD:
 
 ## Merge Sort Tree
 
-A merge sort tree stores sorted subarrays at each segment tree node, enabling range queries with
+A [merge](/glossary/) sort tree stores sorted subarrays at each segment tree node, enabling range queries with
 Arbitrary functions (e.g., count elements less than $k$ in a range).
 
 ```python
@@ -959,7 +959,7 @@ A way that preserves locality better than block-based sorting.
 
 <div class="table-wrap">
 
-| Data Structure          | Build         | Query                   | Update         | Notes                                         |
+| Data Structure          | [Build](/glossary/)         | Query                   | Update         | Notes                                         |
 | ----------------------- | ------------- | ----------------------- | -------------- | --------------------------------------------- |
 | Segment tree            | $O(n)$        | $O(\log n)$             | $O(\log n)$    | Flexible, lazy propagation                    |
 | Fenwick tree            | $O(n)$        | $O(\log n)$             | $O(\log n)$    | Simpler, prefix sums only                     |
@@ -991,7 +991,7 @@ Internally. Forgetting this offset produces incorrect results. The `update` func
 
 ### 3. Lazy Propagation Not Pushed Down
 
-When querying a node in a lazy segment tree, you must push down any pending lazy values to its
+When querying a node in a lazy segment tree, you must [push](/glossary/) down any pending lazy values to its
 Children before recursing. Forgetting to push down results in stale values being used. The push-down
 Order matters: parent must be pushed before children are queried.
 

@@ -13,7 +13,7 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Static Analysis involves examining source code without executing it. Unlike the compiler, which
+Static Analysis involves examining source code without executing it. Unlike the [compiler](/glossary/), which
 Focuses on grammar and binary generation, static analyzers focus on correctness, readability.
 
 In a robust architecture, static analysis is not a manual task performed occasionally; it is a
@@ -23,13 +23,13 @@ Tools in the ecosystem: **clang-tidy**, **Cppcheck**, and enterprise-grade alter
 ## 1. Clang-Tidy (The AST Linter)
 
 **clang-tidy** is part of the LLVM project. Because it uses the Clang compiler frontend, it parses
-the code into a full Abstract Syntax Tree (AST). It understands templates, preprocessor macros, and
+the code into a full Abstract Syntax Tree (AST). It understands templates, [preprocessor](/glossary/) macros, and
 Type deductions with the exact same precision as the compiler.
 
 ### Capabilities
 
 1. **Linter:** Checks for style violations and legacy patterns (e.g., `modernize-use-std-print`).
-2. **Static Analyzer:** Performs path-sensitive analysis to find null pointer dereferences or
+2. **Static Analyzer:** Performs path-sensitive analysis to find null [pointer](/glossary/) dereferences or
    use-after-free (via the `clang-analyzer-*` module).
 3. **Refactoring Tool:** Can automatically apply fixes to the source code.
 
@@ -90,14 +90,14 @@ Cost characteristics:
 The simplest technique. The analyzer walks the AST and matches patterns against known bug or style
 Violations. This is fast (O(n) in AST size) but can only detect syntactic patterns, not semantic
 Bugs.
-**Examples:** `modernize-use-override` (detects virtual function overrides without `override`),
+**Examples:** `modernize-use-override` (detects [virtual function](/glossary/) overrides without `override`),
 `bugprone-sizeof-expression` (detects `sizeof(ptr)` instead of `sizeof(*ptr)`).
 
 ### 2.2 Data Flow Analysis
 
 Tracks how values flow through the program. At each program point, the analyzer maintains a set of
-Facts (e.g., "variable `x` is null," "buffer `buf` has been freed"). These facts propagate through
-Assignments, function calls, and control flow merges.
+Facts (e.g., "[variable](/glossary/) `x` is null," "buffer `buf` has been freed"). These facts propagate through
+Assignments, [function](/glossary/) calls, and control flow merges.
 **Example:** Detecting use of an uninitialized variable:
 
 ```cpp
@@ -215,7 +215,7 @@ For project-wide suppression, use a `.cppcheck` file:
 
 ## 4. CMake Pipeline Integration
 
-The architectural standard is to run analysis **during compilation**. CMake provides native
+The architectural standard is to run analysis **during [compilation](/glossary/)**. CMake provides native
 Properties to inject these tools into the build graph.
 
 ### Global Configuration Pattern
@@ -251,7 +251,7 @@ endif()
 
 1. **Configure:** `cmake -S . -B build -DENABLE_STATIC_ANALYSIS=ON`
 2. **Build:** `cmake --build build`
-**Behavior:** CMake will execute `clang-tidy` and `cppcheck` on every source file _as it is
+**Behavior:** CMake will execute `clang-tidy` and `cppcheck` on every [source file](/glossary/) _as it is
 Compiled_. If the analyzer reports an error (and `WarningsAsErrors` is set), the build fails
 Immediately.
 
@@ -356,7 +356,7 @@ Catches common mistakes that compilers often miss. These are higher-priority che
 
 | Check                                 | What it detects                                        |
 | :------------------------------------ | :----------------------------------------------------- |
-| `bugprone-use-after-move`             | Using an object after it has been moved from           |
+| `bugprone-use-after-move`             | Using an [object](/glossary/) after it has been moved from           |
 | `bugprone-string-integer-assignment`  | Assigning integer to `std::string` (implicit `char`)   |
 | `bugprone-narrowing-conversions`      | Implicit narrowing (e.g., `double` to `int`)           |
 | `bugprone-redundant-branch-condition` | Same condition tested twice in an `if`/`else if` chain |
@@ -394,9 +394,9 @@ Identifies patterns that prevent the compiler from generating optimal code.
 | :-------------------------------------------- | :--------------------------------------------------------- |
 | `performance-unnecessary-value-param`         | Function parameters passed by value but only read          |
 | `performance-unnecessary-copy-initialization` | Unnecessary copies during initialization                   |
-| `performance-for-range-copy`                  | Range-for loop copies elements instead of using references |
+| `performance-for-range-copy`                  | Range-[for loop](/glossary/) copies elements instead of using references |
 | `performance-no-int-to-ptr`                   | Integer-to-pointer conversion without `reinterpret_cast`   |
-| `performance-move-const-arg`                  | Moving from a const value (copy, not move, occurs)         |
+| `performance-move-const-arg`                  | Moving from a [const](/glossary/) value (copy, not move, occurs)         |
 
 </div>
 
@@ -523,11 +523,11 @@ Recommendations:
 
 | CERT Rule | clang-tidy Check | Vulnerability            |
 | :-------- | :--------------- | :----------------------- |
-| EXP50-CPP | `cert-err52-cpp` | Throwing in destructor   |
+| EXP50-CPP | `cert-err52-cpp` | Throwing in [destructor](/glossary/)   |
 | EXP63-CPP | `cert-dcl03-c`   | Implicit conversions     |
 | DCL50-CPP | `cert-dcl58-cpp` | Uninitialized const      |
 | INT30-C   | `cert-int30-c`   | Unsigned integer wrap    |
-| OOP57-CPP | `cert-oop57-cpp` | Copy constructor missing |
+| OOP57-CPP | `cert-oop57-cpp` | Copy [constructor](/glossary/) missing |
 | OOP58-CPP | `cert-oop58-cpp` | Move constructor missing |
 
 </div>

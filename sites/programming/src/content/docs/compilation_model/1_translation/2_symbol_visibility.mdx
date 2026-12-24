@@ -13,13 +13,13 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-While the compiler processes one Translation Unit (TU) at a time, the **Linker** fuses them
+While the [compiler](/glossary/) processes one Translation Unit (TU) at a time, the **Linker** fuses them
 Together. To do this, it must determine which names (symbols) in `A.cpp` refer to the same entities
 in `B.cpp`. This logic is governed by **Linkage**.
 
 Simultaneously, the C++ standard enforces strict rules on how many times an entity can be defined,
 Known as the **One Definition Rule (ODR)**. Violating these rules results in Linker Errors or, more
-Dangerously, runtime Undefined Behavior.
+Dangerously, [runtime](/glossary/) Undefined Behavior.
 
 ## The One Definition Rule (ODR)
 
@@ -27,7 +27,7 @@ The ODR is the fundamental law of physical C++ architecture. It has two distinct
 
 ### 1. ODR within a Translation Unit
 
-A specific entity (class, enum, function, variable) can be declared multiple times but defined only
+A specific entity ([class](/glossary/), [enum](/glossary/), [function](/glossary/), [variable](/glossary/)) can be declared multiple times but defined only
 once within a single `.cpp` file (after preprocessor expansion).
 
 - _Enforcement:_ Compiler Error ("Redefinition of 'x'").
@@ -52,7 +52,7 @@ Linkage describes how a name interacts across translation unit boundaries.
 
 ### 1. No Linkage
 
-The name can only be referred to from the scope it is in.
+The name can only be referred to from the [scope](/glossary/) it is in.
 
 - **Examples:** Local variables inside a function, parameters, classes defined inside functions.
 - **Impact:** Invisible to the linker.
@@ -62,7 +62,7 @@ The name can only be referred to from the scope it is in.
 The name is accessible from anywhere within the **current TU**, but it is invisible to other TUs.
 The linker sees the symbol but marks it as local.
 
-- **Syntax:**
+- **[Syntax](/glossary/):**
 - **Legacy C:** `static` keyword on globals/functions.
 - **Modern C++:** Anonymous Namespaces.
 
@@ -85,7 +85,7 @@ Inlining.
 ### 3. External Linkage
 
 The name is accessible from other TUs. The linker expects to resolve references to this symbol from
-other object files.
+other [object](/glossary/) files.
 
 - **Syntax:** Default for non-static global functions and variables.
 - **Declaration:** `extern int global_counter;` (in header).
@@ -93,7 +93,7 @@ other object files.
 
 ### 4. Module Linkage (C++20 Modules)
 
-Names declared in a module interface unit (`.cppm`) have module linkage unless exported. They are
+Names declared in a module [interface](/glossary/) unit (`.cppm`) have module linkage unless exported. They are
 Visible to the module's implementation units but not to importers of the module unless explicitly
 `export`Ed.
 
@@ -202,7 +202,7 @@ nm -C main.o
 
 ### Windows (`dumpbin`)
 
-Use the Visual Studio command prompt.
+Use the Visual Studio [command](/glossary/) prompt.
 
 ```cmd
 dumpbin /SYMBOLS main.obj
@@ -272,7 +272,7 @@ namespace \{
 \}
 ```
 
-The anonymous namespace is the preferred modern approach because:
+The anonymous [namespace](/glossary/) is the preferred modern approach because:
 
 - It works for class/struct/enum definitions (unlike `static`).
 - It is idiomatically C++ (rather than inherited C).
@@ -330,7 +330,7 @@ The ELF specification defines four visibility levels:
 
 <div class="table-wrap">
 
-| Visibility  | ELF Constant    | Behavior                                                      |
+| Visibility  | ELF [Constant](/glossary/)    | Behavior                                                      |
 | :---------- | :-------------- | :------------------------------------------------------------ |
 | `default`   | `STV_DEFAULT`   | Visible to all DSOs and the executable                        |
 | `hidden`    | `STV_HIDDEN`    | Not visible outside the defining DSO (prevents PLT/GOT entry) |

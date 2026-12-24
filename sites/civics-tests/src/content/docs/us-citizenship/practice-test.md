@@ -24,30 +24,30 @@ covers all 100 questions organised by category.
    The Constitution.
 
 2. **What do we call the first ten amendments to the Constitution?**
-   The Bill of Rights.
+   The [Bill of Rights](/glossary/).
 
-3. **What is one right or freedom from the First Amendment?**
+3. **What is one right or freedom from the [First Amendment](/glossary/)?**
    Speech, religion, press, assembly, or petition.
 
 4. **How many amendments does the Constitution have?**
    27.
 
-5. **What did the Declaration of Independence do?**
+5. **What did the [Declaration of Independence](/glossary/) do?**
    Announced our independence from Great Britain.
 
 6. **What are the three branches of government?**
    Legislative, Executive, Judicial.
 
 7. **What part of the government makes the laws?**
-   Congress (Legislative).
+   [Congress](/glossary/) (Legislative).
 
 8. **What are the two parts of the U.S. Congress?**
-   Senate and House of Representatives.
+   [Senate](/glossary/) and [House of Representatives](/glossary/).
 
 9. **How many U.S. Senators are there?**
    100.
 
-10. **We elect a President for how many years?**
+10. **We elect a [President](/glossary/) for how many years?**
     Four years.
 
 11. **What is one responsibility that is only for United States citizens?**
@@ -79,12 +79,12 @@ covers all 100 questions organised by category.
 19. **Who signs bills to become laws?**
     The President.
 
-20. **What does the Cabinet do?**
+20. **What does the [Cabinet](/glossary/) do?**
     Advises the President.
 
 ## Rights and Responsibilities
 
-21. **What is one right or freedom from the First Amendment?**
+21. **What is one right or freedom from the First [Amendment](/glossary/)?**
     Speech, religion, press, assembly, or petition.
 
 22. **What are the two parts of the U.S. Congress?**
@@ -104,17 +104,17 @@ covers all 100 questions organised by category.
 26. **What group of people was taken to America and sold as slaves?**
     Africans.
 
-27. **What was one important thing that Abraham Lincoln did?**
-    Freed the slaves, saved the Union, led the country during the Civil War.
+27. **What was one important thing that [Abraham Lincoln](/glossary/) did?**
+    Freed the slaves, saved the Union, led the country during the [Civil War](/glossary/).
 
-28. **What did the Emancipation Proclamation do?**
+28. **What did the [Emancipation Proclamation](/glossary/) do?**
     Freed the slaves in the Confederacy.
 
 29. **What did Susan B. Anthony do?**
     Fought for women's rights.
 
 30. **What movement tried to end racial discrimination?**
-    Civil rights movement.
+    [Civil rights](/glossary/) movement.
 
 ## Integration
 
@@ -123,11 +123,11 @@ covers all 100 questions organised by category.
 
 32. **Name two national U.S. holidays.**
     New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial
-    Day, Independence Day, Labor Day, Columbus Day, Veterans Day,
+    Day, Independence Day, Labor Day, Columbus Day, [Veterans Day](/glossary/),
     Thanksgiving, Christmas.
 
 33. **What is the name of the national anthem?**
-    The Star-Spangled Banner.
+    [The Star-Spangled Banner](/glossary/).
 
 34. **Why does the flag have 50 stars?**
     Because there are 50 states.

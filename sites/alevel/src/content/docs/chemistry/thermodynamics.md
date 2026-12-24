@@ -136,7 +136,7 @@ $$
 ### Standard Enthalpy of Formation ($\Delta H_f^\circ$)
 
 The enthalpy change when one mole of a compound is formed from its constituent elements in their
-standard states under standard conditions.
+standard states under [standard conditions](/glossary/).
 
 - $\Delta H_f^\circ$ of an element in its standard state is zero by definition.
 - Example: $\Delta H_f^\circ(\mathrm{H}_2\mathrm{O}(l)) = -286\,\mathrm{kJ/mol}$.

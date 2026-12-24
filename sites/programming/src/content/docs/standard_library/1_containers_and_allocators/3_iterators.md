@@ -24,7 +24,7 @@ categories:
 Iterators are the glue between containers and algorithms in the C++ standard library. Understanding
 Iterator categories is essential for knowing which algorithms can be used with which containers.
 This section covers the six legacy iterator categories, the C++20 sentinel model, per-container
-Invalidation rules, and algorithm compatibility constraints.
+Invalidation rules, and [algorithm](/glossary/) compatibility constraints.
 
 ### Legacy Iterator Categories
 
@@ -97,7 +97,7 @@ These traits allow algorithms to determine iterator properties at compile time:
 
 | Trait               | Description                                              |
 | ------------------- | -------------------------------------------------------- |
-| `difference_type`   | Signed integer type for distance between iterators       |
+| `difference_type`   | Signed [integer](/glossary/) type for distance between iterators       |
 | `value_type`        | Type of the element the iterator points to               |
 | `pointer`           | Pointer-to-element type                                  |
 | `reference`         | Reference-to-element type                                |
@@ -141,7 +141,7 @@ int main() {
 
 C++20 introduced the **sentinel** concept [N4950 §25.3.5]. A sentinel is a type that can be compared
 with an iterator to determine the end of a range, but is **not itself an iterator**. The key
-Interface is `std::sentinel_for&lt;S, I>`. Which requires that `S` and `I` be comparable with `==` And
+[Interface](/glossary/) is `std::sentinel_for&lt;S, I>`. Which requires that `S` and `I` be comparable with `==` And
 `!=` [N4950 §25.3.5.2].
 
 ```cpp
@@ -208,7 +208,7 @@ int main() {
 
 :::note
 And `std::unreachable_sentinel` (a sentinel that never compares equal to any iterator, used as a
-Hint to the optimizer that a loop will not reach it) [N4950 §25.5].
+Hint to the optimizer that a [loop](/glossary/) will not reach it) [N4950 §25.5].
 :::
 
 ### `std::counted_iterator` and `std::default_sentinel`
@@ -309,12 +309,12 @@ int main() {
 
 ### Why Vector Invalidates All Iterators on Insert
 
-`std::vector` stores elements in a contiguous array. When the capacity is exceeded, the vector
+`std::vector` stores elements in a contiguous [array](/glossary/). When the capacity is exceeded, the vector
 Allocates a new, larger array, copies (or moves) all elements to the new array, and frees the old
 Array. All iterators, pointers, and references to elements in the old array are invalidated because
 the old memory is deallocated.
 
-The reallocation strategy is geometric growth (capacity doubles), which amortizes the cost Of
+The reallocation [strategy](/glossary/) is geometric growth (capacity doubles), which amortizes the cost Of
 reallocation across insertions. The amortized cost of `push_back` is O(1), but any individual
 `push_back` may trigger a reallocation costing O(n).
 
@@ -414,7 +414,7 @@ int main() {
 
 ### Proxy Iterators
 
-Some containers use **proxy iterators** where `*it` returns a proxy object instead of a reference to
+Some containers use **[proxy](/glossary/) iterators** where `*it` returns a proxy [object](/glossary/) instead of a reference to
 the actual element. The canonical example is `std::vector<bool>`. Which stores bits packed into Words.
 Dereferencing its iterator returns a temporary proxy object, not a `bool&`:
 
@@ -475,7 +475,7 @@ int main() {
 
 ## Intuition
 
-**Iterators are like remote controls for containers:** A remote control lets you access TV channels (elements) without knowing how the TV works internally. An iterator does the same thing for containers, it provides a uniform interface (`++`, `*`, `->`) to access elements regardless of whether the container is a vector, list, or map. The iterator categories (input, forward, bidirectional, random access) are like remote control features, some let you go forward only, some let you go backward, and some let you jump to any channel instantly.
+**Iterators are like remote controls for containers:** A remote control lets you access TV channels (elements) without knowing how the TV works internally. An iterator does the same thing for containers, it provides a uniform interface (`++`, `*`, `->`) to access elements regardless of whether the container is a vector, list, or map. The iterator categories (input, forward, bidirectional, random access) are like remote control features, some let you go forward only, some let you go backward, and some let you jump to any [channel](/glossary/) instantly.
 
 **Why it matters:** Iterators are the bridge between algorithms and containers. Algorithms operate on iterator ranges, not containers directly. This means the same algorithm (`std::sort`, `std::find`) works with any container that provides the right iterator category. Understanding iterator categories is essential for writing generic code and for knowing which algorithms work with which containers.
 
@@ -510,8 +510,8 @@ int main() {
 
 ### Pitfall 2: Erasing in a Loop
 
-Erasing an element invalidates the iterator to that element. The `erase` method returns an iterator
-to the next element, which must be used to continue iteration:
+Erasing an element invalidates the iterator to that element. The `erase` [method](/glossary/) returns an iterator
+to the next element, which must be used to [continue](/glossary/) iteration:
 
 ```cpp
 #include <vector>
@@ -596,9 +596,9 @@ underlying theory, practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## See Also
 

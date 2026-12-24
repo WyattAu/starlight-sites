@@ -24,7 +24,7 @@ categories:
 ## What Are Submodules
 
 Git submodules allow you to embed one Git repository inside another. The parent repository records a
-**reference** to a specific commit of the submodule repository, not the files themselves. This
+**reference** to a specific [commit](/glossary/) of the submodule repository, not the files themselves. This
 enables you to:
 
 - Include external libraries or dependencies as source code.

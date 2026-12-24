@@ -37,7 +37,7 @@ spacing), meaning the Coulomb interaction is very short-ranged.
 
 ### 14.2 The Hubbard Model
 
-The Hubbard model captures the competition between kinetic energy (delocalisation) and on-site
+The Hubbard model captures the competition between [kinetic energy](/glossary/) (delocalisation) and on-site
 Coulomb repulsion (localisation):
 
 $$
@@ -77,7 +77,7 @@ near the Fermi surface are well-defined (long-lived).
 
 **Non-Fermi liquid** behaviour occurs in many correlated systems (cuprates near optimal doping,
 heavy fermion materials near quantum critical points) where $\rho \propto T$ (linear) or other
-anomalous power laws are observed.
+anomalous [power](/glossary/) laws are observed.
 
 ### 14.4 Kondo Effect
 
@@ -120,7 +120,7 @@ methods correctly give an insulator.
 <details>
 <summary>Worked Example 14.2: Effective Mass Enhancement</summary>
 
-In a heavy fermion material like CeCu$_2$Si$_2$The electronic specific heat coefficient is
+In a heavy fermion material like CeCu$_2$Si$_2$The electronic specific [heat](/glossary/) coefficient is
 $\gamma \approx 1$ J/(mol$\cdot$K$^2$), compared with the free electron value $\gamma_0 \approx 1$
 mJ/(mol$\cdot$K$^2$).
 

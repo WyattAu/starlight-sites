@@ -23,7 +23,7 @@ categories:
 
 Python's design philosophy famously states that "there should be one-- and preferably only one
 --obvious way to do it." This is not merely aesthetic guidance. In a language where indentation is
-Syntactically significant, where dynamic typing defers error detection, and where the same
+Syntactically significant, where [dynamic typing](/glossary/) defers error detection, and where the same
 Abstraction can be expressed through functions, classes, generators, or metaclasses, consistent
 Style is what makes large codebases maintainable. A Python project without enforced style
 Conventions will inevitably fracture into incompatible dialects as different contributors make
@@ -110,7 +110,7 @@ Significantly reducing readability on modern displays).
 
 The key insight is that the specific number matters less than having a consistent limit enforced by
 Tooling. Arguments over 79 vs 88 vs 120 are less productive than just picking one and running a
-Formatter.
+[Formatter](/glossary/).
 
 ```python
 # Implicit line continuation inside brackets -- the preferred way
@@ -325,7 +325,7 @@ deactivate
 
 ### Why Not Use the System Python
 
-The system Python is managed by the OS package manager (apt, brew, etc.). Installing packages into
+The system Python is managed by the OS [package manager](/glossary/) (apt, brew, etc.). Installing packages into
 it with `pip` can overwrite files that the OS depends on. More importantly, the system Python's
 Package versions are pinned to whatever the OS distributor chose, which may conflict with your
 Project's requirements. Virtual environments eliminate both problems.
@@ -365,7 +365,7 @@ pip freeze > requirements-lock.txt  # pin all transitive deps
 ```
 
 **Limitations:** `requirements.txt` does not distinguish between direct and transitive dependencies.
-It cannot specify metadata like entry points, optional dependency groups, or build system
+It cannot specify metadata like entry points, optional dependency groups, or [build system](/glossary/)
 Requirements. It provides no mechanism for managing development vs production dependency groups.
 
 ### pyproject.toml and Modern Tooling
@@ -770,7 +770,7 @@ And dozens of flake8 plugins) with a single Rust binary. The practical advantage
 
 5. **Autofix.** `ruff` can automatically fix many issues (`ruff check --fix`), including import
    sorting, unused imports, and simple refactoring suggestions. This reduces the cycle of "run
-   linter, see errors, manually fix, re-run linter."
+   [linter](/glossary/), see errors, manually fix, re-run linter."
 
 ```toml
 # pyproject.toml

@@ -19,7 +19,7 @@ description: "A greedy algorithm makes the locally optimal choice at each step, 
 
 A greedy algorithm makes the locally optimal choice at each step, hoping this leads to a globally
 Optimal solution. Unlike dynamic programming, greedy algorithms do not consider all possible
-Subproblems, they commit to a choice and never reconsider.
+Subproblems, they [commit](/glossary/) to a choice and never reconsider.
 
 ### When to Consider Greedy
 
@@ -31,7 +31,7 @@ Subproblems, they commit to a choice and never reconsider.
 | Activity/resource scheduling with ordering                     | Yes               |
 | Huffman-like optimal prefix coding                             | Yes               |
 | Fractional version of a knapsack problem                       | Yes               |
-| MST or shortest path on non-negative weights                   | Yes               |
+| MST or shortest [path](/glossary/) on non-negative weights                   | Yes               |
 | 0/1 knapsack, partition, edit distance                         | No (use DP)       |
 | TSP                                                            | No (NP-hard)      |
 | Problem requires "try all possibilities" to verify correctness | Probably No       |
@@ -100,7 +100,7 @@ It produces a binary tree where more frequent symbols have shorter codes.
 ### Algorithm
 
 1. Create a leaf node for each symbol with its frequency
-2. Repeatedly merge the two nodes with the smallest frequencies
+2. Repeatedly [merge](/glossary/) the two nodes with the smallest frequencies
 3. The merged node's frequency is the sum of its children's frequencies
 4. Continue until one tree remains
 

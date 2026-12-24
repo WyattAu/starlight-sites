@@ -17,7 +17,7 @@ description: "GitHub Actions is an event-driven continuous integration and conti
 
 ## Intuition
 
-**A robot that tests and deploys for you:** GitHub Actions is like hiring a diligent assistant who automatically runs your tests, builds your code, and deploys your app every time you push, catching mistakes before they reach users.
+**A robot that tests and deploys for you:** [GitHub Actions](/glossary/) is like hiring a diligent assistant who automatically runs your tests, builds your code, and deploys your app every time you [push](/glossary/), catching mistakes before they reach users.
 
 **Why it matters:** CI/CD automates the tedious parts of software development, testing, building, deploying, so you can focus on writing code. It also prevents the "works on my machine" problem by testing in a clean environment every time.
 
@@ -25,9 +25,9 @@ description: "GitHub Actions is an event-driven continuous integration and conti
 
 ## What is GitHub Actions
 
-GitHub Actions is an event-driven continuous integration and continuous deployment (CI/CD) platform
+GitHub Actions is an event-driven continuous integration and continuous [deployment](/glossary/) (CI/CD) platform
 Embedded directly into GitHub repositories. Workflows are defined as YAML files stored in
-`.github/workflows/` and are triggered by repository events such as pushes, pull requests, issue
+`.github/workflows/` and are triggered by repository events such as pushes, [pull](/glossary/) requests, issue
 Comments, scheduled cron expressions, and manual dispatches.
 
 ### Core Concepts
@@ -39,11 +39,11 @@ Comments, scheduled cron expressions, and manual dispatches.
 | **Workflow** | An automated process defined in a YAML file under `.github/workflows/`                                               |
 | **Event**    | A specific activity that triggers a workflow run (e.g., `push``pull_request``schedule`)                              |
 | **Job**      | A set of steps executed on the same runner; jobs run in parallel unless linked with `needs`                          |
-| **Step**     | An individual task within a job, either a `run` (shell command) or `uses` (action reference)                        |
+| **Step**     | An individual task within a job, either a `run` ([shell](/glossary/) command) or `uses` (action reference)                        |
 | **Action**   | A reusable unit of code packaged for use in workflows, sourced from the Marketplace or custom                        |
 | **Runner**   | The server that executes the workflow, GitHub-hosted (`ubuntu-latest``windows-latest``macos-latest`) or self-hosted |
-| **Artifact** | A file or collection of files produced during a workflow run, persisted after the run completes                      |
-| **Secret**   | An encrypted environment variable accessible only within the workflow context                                        |
+| **[Artifact](/glossary/)** | A file or collection of files produced during a workflow run, persisted after the run completes                      |
+| **[Secret](/glossary/)**   | An encrypted [environment variable](/glossary/) accessible only within the workflow context                                        |
 
 </div>
 
@@ -217,8 +217,8 @@ jobs:
 
 ## Trigger Patterns
 
-The `on` key defines what events activate the workflow. Triggers can be filtered by branch, tag,
-Path, file type, or event type.
+The `on` key defines what events activate the workflow. Triggers can be filtered by [branch](/glossary/), tag,
+[Path](/glossary/), file type, or event type.
 
 ### Push and Pull Request Triggers
 
@@ -258,7 +258,7 @@ on:
 ```
 
 Path filtering operates on the **full diff** against the base ref. On a pull request, the base is
-the target branch. On a push, the base is the previous commit on the same branch. For the first
+the target branch. On a push, the base is the previous [commit](/glossary/) on the same branch. For the first
 Commit on a new branch, all files are considered changed.
 
 ### Scheduled Triggers (Cron)
@@ -476,7 +476,7 @@ This ensures each PR gets its own concurrency slot, while pushes to the same bra
 
 ## Caching
 
-Caching intermediate build artifacts (dependencies, compiled objects) across workflow runs
+Caching intermediate [build](/glossary/) artifacts (dependencies, compiled objects) across workflow runs
 Dramatically reduces execution time. GitHub Actions provides the `actions/cache@v4` action for this
 Purpose.
 
@@ -699,10 +699,10 @@ jobs:
 
 ### Linting and Type Checking
 
-Linting should be a fast, early gate in the pipeline. Run linters and type checkers in parallel when
+Linting should be a fast, early gate in the [pipeline](/glossary/). Run linters and type checkers in parallel when
 Possible.
 
-**Python (ruff + mypy):**
+**Python ([ruff](/glossary/) + mypy):**
 
 ```yaml
 jobs:
@@ -719,7 +719,7 @@ jobs:
       - run: mypy src/
 ```
 
-**JavaScript/TypeScript (eslint):**
+**JavaScript/TypeScript ([eslint](/glossary/)):**
 
 ```yaml
 jobs:
@@ -792,7 +792,7 @@ jobs:
 
 ### Branch Protection Integration
 
-Branch protection rules can require specific workflow jobs to pass before allowing a merge. To use
+Branch protection rules can require specific workflow jobs to pass before allowing a [merge](/glossary/). To use
 this:
 
 1. Navigate to **Settings &gt; Branches &gt; Branch protection rules**
@@ -956,8 +956,8 @@ jobs:
 
 ### Blue-Green Deployment
 
-Blue-green deployment maintains two identical production environments. At any time, one is active
-("blue") and the other is idle ("green"). A new release deploys to the idle environment, and traffic
+[Blue-green deployment](/glossary/) maintains two identical production environments. At any time, one is active
+("blue") and the other is idle ("[green](/glossary/)"). A new release deploys to the idle environment, and traffic
 is switched atomically.
 
 ```yaml
@@ -999,7 +999,7 @@ jobs:
 
 ### Canary Deployment
 
-Canary deployment routes a small percentage of traffic to the new version, monitors for errors, and
+[Canary deployment](/glossary/) routes a small percentage of traffic to the new version, monitors for errors, and
 Gradually increases traffic if metrics are healthy.
 
 ```yaml
@@ -1238,7 +1238,7 @@ the workflow or job level:
 | `contents`      | Repository content (commits, releases) |
 | `pull-requests` | Pull request operations                |
 | `issues`        | Issue operations                       |
-| `packages`      | Container and package registry         |
+| `packages`      | [Container](/glossary/) and package registry         |
 | `id-token`      | OIDC token generation (for cloud auth) |
 | `actions`       | Workflow operations                    |
 | `pages`         | GitHub Pages deployment                |
@@ -1249,7 +1249,7 @@ the workflow or job level:
 
 Variables (`vars`) are non-secret, plain-text configuration values stored alongside secrets. They
 are appropriate for non-sensitive configuration such as deployment URLs, environment names, or
-Feature flags.
+[Feature flags](/glossary/).
 
 ```yaml
 env:
@@ -1480,7 +1480,7 @@ GitHub-hosted runners have finite resources:
 | CPU            | 2 cores               | Up to 64 cores         |
 | Memory         | 7 GB RAM              | Up to 512 GB RAM       |
 | Disk (SSD)     | 14 GB free            | Up to 32 TB            |
-| Network egress | ~250 Mbps             | Same                   |
+| [Network](/glossary/) egress | ~250 Mbps             | Same                   |
 
 </div>
 
@@ -1540,7 +1540,7 @@ jobs:
 ```
 
 This pattern should only be used when the build step does not execute user-supplied code (e.g.,
-Building a container image from a Dockerfile without running it).
+Building a container [image](/glossary/) from a [Dockerfile](/glossary/) without running it).
 
 ### Mutable Checkout Ref on pull_request_target
 
@@ -1555,7 +1555,7 @@ out the PR head:
 ```
 
 This is safe only when the subsequent steps do not execute arbitrary code from the PR (e.g., running
-A static analysis tool on the source code, not running the source code itself).
+A [static analysis](/glossary/) tool on the source code, not running the source code itself).
 
 ## Summary
 
@@ -1577,7 +1577,7 @@ practical implementation, and key applications.
 - [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Understanding Git basics is essential before configuring CI/CD workflows that trigger on commits and branches.
 - [Branching and Merging](/git/03-branching-and-merging/branching/) -- Branch protection rules in CI/CD depend on understanding branching strategies and merge workflows.
 - [Pre-commit Framework](/git/05-advanced-topics/pre-commit-framework/) -- Pre-commit hooks complement CI/CD by catching issues locally before they reach the pipeline.
-- Code Review Practices -- Pull request workflows and review processes integrate with CI checks in GitHub Actions.
+- [Code Review](/glossary/) Practices -- Pull request workflows and review processes integrate with CI checks in GitHub Actions.
 
 ## Related in this track
 

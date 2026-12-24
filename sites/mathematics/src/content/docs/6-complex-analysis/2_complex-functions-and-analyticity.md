@@ -19,7 +19,7 @@ description: "Complex Functions and Analyticity: comprehensive educational conte
 
 ### 2.1 Complex Functions
 
-A **complex function** is a function $f : D \subseteq \mathbb{C} \to \mathbb{C}$. We can write
+A **complex [function](/glossary/)** is a function $f : D \subseteq \mathbb{C} \to \mathbb{C}$. We can write
 $f(z) = u(x, y) + iv(x, y)$ where $z = x + iy$ and $u, v$ are real-valued functions.
 
 **Example.** $f(z) = z^2 = (x + iy)^2 = (x^2 - y^2) + i(2xy)$. Here $u = x^2 - y^2$ and $v = 2xy$.
@@ -30,7 +30,7 @@ $f(z) = u(x, y) + iv(x, y)$ where $z = x + iy$ and $u, v$ are real-valued functi
 
 ### 2.2 Limits and Continuity
 
-The limit $\lim_{z \to z_0} f(z) = L$ means: for every $\varepsilon \gt 0$ There exists
+The [limit](/glossary/) $\lim_{z \to z_0} f(z) = L$ means: for every $\varepsilon \gt 0$ There exists
 $\delta \gt 0$ Such that $0 \lt |z - z_0| \lt \delta$ implies $|f(z) - L| \lt \varepsilon$.
 
 Unlike the real case, $z$ can approach $z_0$ from any direction in $\mathbb{C}$. This makes limits
@@ -106,12 +106,12 @@ differentiable at $z = 0$ only, hence nowhere analytic.
 ### 2.5 Branch Cuts and Multi-Valued Functions
 
 Many important functions in complex analysis are inherently multi-valued. To work with them as
-Single-valued functions, we must restrict the domain.
+Single-valued functions, we must restrict the [domain](/glossary/).
 
 **Definition.** A **branch** of a multi-valued function $f$ is a single-valued analytic function $g$
 Defined on a domain $D$ such that $g(z) \in f(z)$ for all $z \in D$.
 
-**The Complex Logarithm.** We define $\log z = \ln|z| + i\arg(z)$ Which is multi-valued because
+**The Complex [Logarithm](/glossary/).** We define $\log z = \ln|z| + i\arg(z)$ Which is multi-valued because
 $\arg(z) = \mathrm{Arg}(z) + 2\pi k$ for $k \in \mathbb{Z}$. The **principal branch** is
 
 $$
@@ -186,7 +186,7 @@ A complex function maps the plane to the plane, but requiring differentiability 
 
 - **[Complex Numbers Review](/6-complex-analysis/complex-numbers-review/)**: Complex arithmetic and polar form provide the foundation for understanding complex functions.
 - **[Cauchy-Riemann Equations](/6-complex-analysis/the-cauchy-riemann-equations/)**: The Cauchy-Riemann equations are necessary and sufficient conditions for analyticity.
-- **[Complex Integration](/6-complex-analysis/complex-integration/)**: Integration of analytic functions leads to powerful results like Cauchy's integral theorem.
+- **[Complex Integration](/6-complex-analysis/complex-integration/)**: [Integration](/glossary/) of analytic functions leads to powerful results like Cauchy's [integral](/glossary/) theorem.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)
 - [Electromagnetism](https://physics.wyattau.com/3-electromagnetism/)

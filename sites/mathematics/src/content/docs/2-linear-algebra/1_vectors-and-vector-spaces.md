@@ -9,7 +9,7 @@ description: "Vectors and vector spaces: the axioms, subspaces, and why the defi
 ---
 
 :::note[Historical Context]
-The vector space was introduced by Giuseppe Peano (1888), building on Grassmann's Ausdehnungslehre (1844). The modern axiomatic approach was established by Banach (1920). Every vector space has a basis (proved via Zorn's Lemma, 1935). Vector spaces connect to representation theory, where groups act on vector spaces.
+The [vector space](/glossary/) was introduced by Giuseppe Peano (1888), building on Grassmann's Ausdehnungslehre (1844). The modern axiomatic approach was established by Banach (1920). Every [vector](/glossary/) space has a [basis](/glossary/) (proved via Zorn's Lemma, 1935). Vector spaces connect to representation theory, where groups act on vector spaces.
 :::
 
 ---
@@ -53,7 +53,7 @@ conditions under which the phrase you already wanted to write is well defined.
 
 **Why this is worth the abstraction.** The same eight axioms are satisfied by
 arrows in space, by polynomials, by continuous functions, by solutions of a
-differential equation, and by $n$-tuples of any field. Nothing in the theory
+[differential equation](/glossary/), and by $n$-tuples of any field. Nothing in the theory
 refers to what the vectors *are* -- only to what you can *do* with them. One
 proof covers all of them, which is the entire point of axiomatising.
 
@@ -61,7 +61,7 @@ proof covers all of them, which is the entire point of axiomatising.
 homogeneous linear differential equation is a vector space: adding two
 solutions gives a solution, and scaling one gives a solution. That single
 observation is why the solution space of a homogeneous ODE has a dimension,
-and why "general solution" means "linear combination of independent
+and why "general solution" means "[linear combination](/glossary/) of independent
 solutions". Without the vector space axioms, that sentence has no meaning.
 
 > **Exercise.** Check that the set of polynomials of degree at most 3 is a
@@ -74,7 +74,7 @@ A **vector space** over a field $F$ ( $\mathbb{R}$ or $\mathbb{C}$) is a set $V$
 operations:
 
 1. **Vector addition**: $+ : V \times V \to V$
-2. **Scalar multiplication**: $\cdot : F \times V \to V$
+2. **[Scalar multiplication](/glossary/)**: $\cdot : F \times V \to V$
 
 Satisfying the following axioms for all $\mathbf{u}, \mathbf{v}, \mathbf{w} \in V$ and all
 $\alpha, \beta \in F$:
@@ -103,7 +103,7 @@ Linear combinations to behave reasonably.
 space Over $\mathbb{R}$.
 
 **Example 2.** The set $\mathcal{P}_n$ of all polynomials of degree at most $n$ with real
-coefficients, With the usual polynomial addition and scalar multiplication, is a vector space over
+coefficients, With the usual [polynomial](/glossary/) addition and scalar multiplication, is a vector space over
 $\mathbb{R}$. Its dimension is $n + 1$ With standard basis ${1, x, x^2, \ldots, x^n}$.
 
 **Example 3.** The set $C[a,b]$ of all continuous real-valued functions on $[a,b]$ With point-wise
@@ -113,13 +113,13 @@ Infinite-dimensional.
 **Example 4.** The set $\mathcal{M}_{m \times n}(\mathbb{R})$ of all $m \times n$ real matrices is a
 Vector space over $\mathbb{R}$.
 
-**Example 5 (Function spaces).** The set $\mathcal{F}(\mathbb{R}, \mathbb{R})$ of all functions
+**Example 5 ([Function](/glossary/) spaces).** The set $\mathcal{F}(\mathbb{R}, \mathbb{R})$ of all functions
 $f : \mathbb{R} \to \mathbb{R}$ is a vector space over $\mathbb{R}$ under point-wise addition
 $(f + g)(x) = f(x) + g(x)$ and scalar multiplication $(\alpha f)(x) = \alpha \cdot f(x)$. The spaces
 $C^k(\mathbb{R})$ of $k$-times continuously differentiable functions and $L^2[a,b]$ of
 square-integrable functions are important subspaces of $\mathcal{F}(\mathbb{R}, \mathbb{R})$.
 
-**Example 6 (Sequence spaces).** The set $\ell^2$ of all real sequences $(a_1, a_2, a_3, \ldots)$
+**Example 6 ([Sequence](/glossary/) spaces).** The set $\ell^2$ of all real sequences $(a_1, a_2, a_3, \ldots)$
 With $\sum_{n=1}^{\infty} a_n^2 \lt \infty$ is a vector space over $\mathbb{R}$. This is the
 Infinite-dimensional analogue of $\mathbb{R}^n$ and is fundamental in functional analysis.
 
@@ -161,7 +161,7 @@ $\alpha_k \mathbf{v}_k \in W$ by closure under scalar multiplication. Their sum 
 under addition. $\blacksquare$
 
 **Example 7.** The set of all solutions to the homogeneous equation $A\mathbf{x} = \mathbf{0}$ forms
-a Subspace of $\mathbb{R}^n$ Called the **null space** of $A$.
+a Subspace of $\mathbb{R}^n$ Called the **[null space](/glossary/)** of $A$.
 
 ### 1.4 Worked Example: Verifying Subspace Criteria
 
@@ -231,7 +231,7 @@ $\blacksquare$
 ### 1.6 Intuition: What Does a Vector Space Capture Geometrically?
 
 The eight axioms of a vector space are not arbitrary rules; they encode exactly the algebraic
-structure needed for the notion of "linear combination" to be meaningful. When you write
+structure needed for the notion of "linear [combination](/glossary/)" to be meaningful. When you write
 $\alpha \mathbf{u} + \beta \mathbf{v}$, you are performing two geometric operations: stretching
 ($\alpha \mathbf{u}$) and then adding ($+ \beta \mathbf{v}$). The axioms guarantee that this
 operation behaves as your geometric intuition demands:
@@ -253,7 +253,7 @@ operation behaves as your geometric intuition demands:
 The power of the abstract definition is that it applies to objects that have no obvious geometric
 meaning as arrows. The set of $2 \times 2$ matrices, the set of polynomials of degree $\leq 3$, and
 the set of continuous functions on $[0,1]$ all satisfy the same axioms. This means that any theorem
-proved using only the vector space axioms (such as the dimension formula or the rank-nullity theorem)
+proved using only the vector space axioms (such as the dimension formula or the [rank](/glossary/)-nullity theorem)
 automatically applies to all these seemingly unrelated objects.
 
 **Connection to other areas.** Vector spaces are the stage on which linear algebra, functional
@@ -315,7 +315,7 @@ $$
 A basis is ${(-2, 1, 0)^T, (1, 0, 1)^T}$ and $\dim(\mathrm{null}(A)) = 2$.
 
 **Verification that null(A) is a subspace:** This follows from the general theorem that the null
-space of any matrix is a subspace. Geometrically, $\mathrm{null}(A)$ is the set of all vectors
+space of any [matrix](/glossary/) is a subspace. Geometrically, $\mathrm{null}(A)$ is the set of all vectors
 $\mathbf{x}$ such that $A\mathbf{x} = \mathbf{0}$, i.e., the vectors that $A$ "collapses" to the
 origin. Since $A$ is a linear map, the preimage of the origin is always a subspace. This is a
 consequence of the fact that linear maps send subspaces to subspaces, and the inverse image of a
@@ -393,7 +393,7 @@ Vector spaces are the foundation of quantum computing: qubits exist in a 2-dimen
 | Every vector space has a zero vector | yes, and it is unique | this follows from the axioms, and it is the reason the empty set fails |
 | The solution set of $Ax = b$ is a subspace | no | unless $b = 0$; it does not contain the zero vector |
 | A vector space needs an order on its vectors | no | the axioms never mention one; imposing one is an extra structure, not part of the space |
-| Functions form a vector space only if they are continuous | no | *all* functions from a set to a field form a vector space; continuity is extra structure |
+| Functions form a vector space only if they are continuous | no | *all* functions from a set to a field form a vector space; [continuity](/glossary/) is extra structure |
 
 </div>
 
@@ -418,7 +418,7 @@ structure with part of the definition is how people end up trying to take
   changes character when the field is not ordered.
 - **Modules.** Drop the requirement that the scalars form a field and keep a
   ring, and bases can stop existing entirely. The structure theorem for
-  finitely generated modules over a principal ideal domain is what survives,
+  finitely generated modules over a principal ideal [domain](/glossary/) is what survives,
   and it is what produces the Jordan form.
 - **Category theory.** Vector spaces and linear maps form a category, and the
   whole of linear algebra can be restated as the statement that this category
@@ -453,7 +453,7 @@ Analysis](/11-functional-analysis/normed-spaces-and-banach-spaces/).
 
 ## Cross-References
 
-- **[Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)**: Basis and dimension are defined in terms of linear independence and span of vector space elements.
+- **[Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/)**: Basis and dimension are defined in terms of [linear independence](/glossary/) and span of vector space elements.
 - **[Matrices](/2-linear-algebra/matrices/)**: Matrices represent linear transformations between finite-dimensional vector spaces.
 - **[Linear Transformations](/2-linear-algebra/linear-transformations/)**: Linear transformations are maps between vector spaces that preserve linear structure.
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

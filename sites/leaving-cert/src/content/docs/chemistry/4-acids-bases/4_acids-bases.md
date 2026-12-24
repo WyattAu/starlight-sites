@@ -22,7 +22,7 @@ categories:
 
 ## Acids, Bases and Salt Preparation
 
-This topic covers the properties of acids and bases, pH, strong and weak acids, buffers, and methods
+This topic covers the properties of [acids and bases](/glossary/), pH, strong and weak acids, buffers, and methods
 of salt preparation. It is essential for both Ordinary and Higher Level.
 
 ## Definitions of Acids and Bases (OL/HL)
@@ -685,7 +685,7 @@ pair (Lewis base). A dative covalent bond is formed.
 
 ### Method 1: Acid + Metal
 
-**Suitable for:** Salts of moderately reactive metals (above hydrogen in reactivity series).
+**Suitable for:** Salts of moderately reactive metals (above hydrogen in reactivity [series](/glossary/)).
 
 **Example:** Preparation of $\mathrm{ZnSO_4}$:
 
@@ -905,7 +905,7 @@ $$
 Although the blood pH of 7.4 is outside the optimal range ($pK_a \pm 1 = 5.37$ to $7.37$), the
 system works because:
 
-1. The body constantly removes $\mathrm{CO_2}$ through respiration
+1. The body constantly removes $\mathrm{CO_2}$ through [respiration](/glossary/)
 2. The kidneys regulate $\mathrm{HCO_3^-}$ levels
 3. Haemoglobin acts as an additional buffer
 
@@ -988,7 +988,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. [Bonding](/glossary/) is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 

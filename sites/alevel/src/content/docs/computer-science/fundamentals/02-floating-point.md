@@ -773,7 +773,7 @@ def quadratic(a, b, c):
 <details>
 <summary>Answer</summary>
 
-**Problem: Catastrophic cancellation.** When $4ac$ is small compared to $b^2$ The discriminant is
+**Problem: Catastrophic cancellation.** When $4ac$ is small compared to $b^2$ The [discriminant](/glossary/) is
 Close to $b^2$. Then $\sqrt{b^2 - 4ac} \approx |b|$ And one of the numerators becomes $-b + |b|$ or
 $-b - |b|$. If $b \gt 0$ Then $-b + \sqrt{b^2 - 4ac}$ subtracts nearly equal numbers, losing
 Precision.

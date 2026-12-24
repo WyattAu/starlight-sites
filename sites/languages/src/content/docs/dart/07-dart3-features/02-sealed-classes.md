@@ -50,7 +50,7 @@ Variants. This is fundamental in languages like Rust (`enum`), Haskell (`data`),
 (`enum`/`sealed trait`). The key properties:
 
 - **Closed**: No new variants can be added outside the defining module.
-- **Exhaustive**: Pattern matching must handle all variants (or the compiler errors).
+- **Exhaustive**: [Pattern matching](/glossary/) must handle all variants (or the compiler errors).
 - **Heterogeneous**: Each variant can have entirely different fields.
 
 Dart 3's `sealed class` provides exactly these properties.

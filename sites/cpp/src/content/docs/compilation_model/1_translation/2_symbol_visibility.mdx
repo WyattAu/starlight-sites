@@ -13,7 +13,7 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-While the compiler processes one Translation Unit (TU) at a time, the **Linker** fuses them
+While the [compiler](/glossary/) processes one Translation Unit (TU) at a time, the **Linker** fuses them
 Together. To do this, it must determine which names (symbols) in `A.cpp` refer to the same entities
 in `B.cpp`. This logic is governed by **Linkage**.
 
@@ -27,14 +27,14 @@ The ODR is the fundamental law of physical C++ architecture. It has two distinct
 
 ### 1. ODR within a Translation Unit
 
-A specific entity (class, enum, function, variable) can be declared multiple times but defined only
-once within a single `.cpp` file (after preprocessor expansion).
+A specific entity ([class](/glossary/), enum, [function](/glossary/), [variable](/glossary/)) can be declared multiple times but defined only
+once within a single `.cpp` file (after [preprocessor](/glossary/) expansion).
 
 - _Enforcement:_ Compiler Error ("Redefinition of 'x'").
 
 ### 2. ODR within a Program
 
-A non-inline function or variable with **External Linkage** defined in one TU must not be defined in
+A non-[inline function](/glossary/) or variable with **External Linkage** defined in one TU must not be defined in
 any other TU.
 
 - _Enforcement:_ Linker Error ("Multiple Definition" / "Symbol already defined").
@@ -85,7 +85,7 @@ Inlining.
 ### 3. External Linkage
 
 The name is accessible from other TUs. The linker expects to resolve references to this symbol from
-other object files.
+other [object](/glossary/) files.
 
 - **Syntax:** Default for non-static global functions and variables.
 - **Declaration:** `extern int global_counter;` (in header).
@@ -272,7 +272,7 @@ namespace \{
 \}
 ```
 
-The anonymous namespace is the preferred modern approach because:
+The anonymous [namespace](/glossary/) is the preferred modern approach because:
 
 - It works for class/struct/enum definitions (unlike `static`).
 - It is idiomatically C++ (rather than inherited C).
@@ -371,7 +371,7 @@ public:
 
 By default, `inline` functions defined in headers are **not** exported from DSOs, even with
 `default` visibility. They are compiled into each TU that includes the header. However, if a
-`-fvisibility=hidden` compilation is in effect, inlines in a shared library are still available to
+`-fvisibility=hidden` [compilation](/glossary/) is in effect, inlines in a shared library are still available to
 Consumers through the header, they are compiled into the consumer's TU.
 The CMake property `VISIBILITY_INLINES_HIDDEN YES` explicitly hides inline functions from the DSO's
 Export table, reducing symbol table size:

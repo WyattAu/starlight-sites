@@ -21,14 +21,14 @@ categories:
 
 ## What Is Elixir?
 
-Elixir is a **functional, concurrent, general-purpose** programming language that runs on the
-**Erlang Virtual Machine (BEAM)**. It was designed to build scalable, maintainable, and
-fault-tolerant applications by combining the battle-tested Erlang runtime with a modern,
+[Elixir](/glossary/) is a **functional, concurrent, general-purpose** programming language that runs on the
+**Erlang Virtual Machine ([BEAM](/glossary/))**. It was designed to build scalable, maintainable, and
+fault-tolerant applications by combining the battle-tested Erlang [runtime](/glossary/) with a modern,
 developer-friendly syntax inspired by Ruby.
 
 Elixir programs are compiled to BEAM bytecode and run as lightweight processes that can number in
-the millions on a single machine. Each process is isolated, garbage-collected independently, and
-communicates through asynchronous message passing. This architecture makes Elixir logically suited
+the millions on a single machine. Each [process](/glossary/) is isolated, garbage-collected independently, and
+communicates through asynchronous [message passing](/glossary/). This architecture makes Elixir logically suited
 for distributed systems, real-time applications, and high-availability services.
 
 Key characteristics of Elixir:
@@ -38,7 +38,7 @@ Key characteristics of Elixir:
 - **Fault-tolerant**: Supervision trees and the "let it crash" philosophy
 - **Immutable**: Data is never modified in place; transformations create new values
 - **Compiled**: Source is compiled to BEAM bytecode for fast execution
-- **Metaprogrammable**: Powerful macro system for compile-time code generation
+- **Metaprogrammable**: Powerful macro system for [compile-time](/glossary/) code generation
 
 ## History and Origins
 
@@ -75,7 +75,7 @@ relationship has profound implications:
   overhead
 - **Shared runtime**: Both languages compile to BEAM bytecode and share the same scheduler, garbage
   collector, and distribution mechanisms
-- **Erlang ecosystem access**: All existing Erlang libraries (OTP, Cowboy, ETS, Mnesia) are
+- **Erlang ecosystem access**: All existing Erlang libraries (OTP, Cowboy, ETS, [Mnesia](/glossary/)) are
   available from Elixir with zero-cost interop
 - **Battle-tested foundation**: The BEAM VM has been in production use since 1986 and powers some of
   the largest real-time systems in the world
@@ -165,7 +165,7 @@ Immutability affects every aspect of Elixir programming:
 new data structures. Internally, the BEAM optimizes this through structural sharing -- new data
 structures share memory with old ones where possible.
 
-**Persistent data structures**: When you prepend to a list in Elixir, the new list head points to
+**Persistent data structures**: When you prepend to a [list](/glossary/) in Elixir, the new list head points to
 the existing tail. This is an $O(1)$ operation because no copying occurs. Similarly, map updates
 create a new map that shares unchanged subtrees with the original.
 
@@ -229,7 +229,7 @@ management, compilation, testing, and more. Key Mix commands:
 | `mix deps`                     | List dependencies                     |
 | `mix hex.outdated`             | Check for outdated dependencies       |
 | `mix release`                  | Create a deployable release           |
-| `mix ecto.create`              | Create database (with Ecto)           |
+| `mix ecto.create`              | Create database (with [Ecto](/glossary/))           |
 
 </div>
 
@@ -238,15 +238,15 @@ environment-specific files like `config/dev.exs`.
 
 ### Web Framework: Phoenix
 
-**Phoenix** is the most popular web framework for Elixir, created by Chris McCord. It provides:
+**[Phoenix](/glossary/)** is the most popular web framework for Elixir, created by Chris McCord. It provides:
 
 - **Performance**: Phoenix consistently ranks among the fastest web frameworks in benchmarks
   (TechEmpower)
 - **Channels**: Real-time WebSocket communication for live features
-- **LiveView**: Server-rendered interactive UIs without writing JavaScript
+- **[LiveView](/glossary/)**: Server-rendered interactive UIs without writing JavaScript
 - **Ecto integration**: Database access through a composable query DSL
-- **PubSub**: Built-in publish/subscribe for real-time features
-- **Presence**: Track connected users in real-time
+- **[PubSub](/glossary/)**: Built-in publish/subscribe for real-time features
+- **[Presence](/glossary/)**: Track connected users in real-time
 
 Phoenix LiveView has been particularly transformative, allowing developers to build rich,
 interactive web applications entirely in Elixir without the complexity of a separate frontend
@@ -407,11 +407,11 @@ import_file("path/to/script.exs")
 
 | Command         | Description                                        |
 | --------------- | -------------------------------------------------- |
-| `h/1`           | Show documentation for a function or module        |
+| `h/1`           | Show documentation for a function or [module](/glossary/)        |
 | `i/1`           | Show information about a value (type, description) |
 | `s/1`           | Show typespec for a function                       |
 | `t/1`           | Show all typespecs for a module                    |
-| `v/1`           | Retrieve the nth expression result                 |
+| `v/1`           | Retrieve the nth [expression](/glossary/) result                 |
 | `c/1`           | Compile a file or list of files                    |
 | `r/1`           | Recompile a module                                 |
 | `break!/2`      | Set a breakpoint                                   |
@@ -779,7 +779,7 @@ Benchee.run(%{
 | --------------- | ---------------------- | ------------------------ |
 | Syntax          | Ruby-like, minimal     | Prolog-like, verbose     |
 | Metaprogramming | Macros, quote/unquote  | Parse transforms         |
-| Documentation   | ExDoc, @doc/@moduledoc | EDoc, -doc               |
+| Documentation   | ExDoc, [@doc](/glossary/)/[@moduledoc](/glossary/) | EDoc, -doc               |
 | Strings         | UTF-8 by default       | Latin-1 / Unicode lists  |
 | Tooling         | Mix (built-in)         | Rebar / Make             |
 | Interop         | Full Erlang interop    | N/A                      |
@@ -833,9 +833,9 @@ structured to gracefully recover from them.
 
 ## Intuition
 
-Elixir processes are like actors on a stage. Each actor has their own script, their own costume, and their own spotlight. They never share props or costumes; instead, they communicate by passing notes to each other. If one actor forgets their lines and crashes, the director (supervisor) directly calls in an understudy to take their place with a fresh script. The show goes on.
+Elixir processes are like actors on a stage. Each actor has their own script, their own costume, and their own spotlight. They never share props or costumes; instead, they communicate by passing notes to each other. If one actor forgets their lines and crashes, the director ([supervisor](/glossary/)) directly calls in an understudy to take their place with a fresh script. The show goes on.
 
-The BEAM virtual machine is like a traffic controller at a busy intersection. Instead of letting every car drive through at once, it gives each car a small turn at the wheel. No car can hog the road because the controller preemptively stops it after a set number of steps. This fair scheduling means no single process can starve the others, even if one tries to do too much work.
+The BEAM virtual machine is like a traffic [controller](/glossary/) at a busy intersection. Instead of letting every car drive through at once, it gives each car a small turn at the wheel. No car can hog the road because the controller preemptively stops it after a set number of steps. This fair scheduling means no single process can starve the others, even if one tries to do too much work.
 
 ## Common Mistakes
 

@@ -20,7 +20,7 @@ categories:
 
 ## if/else as Expression
 
-In Kotlin, `if` is an expression -- it returns a value. There is no ternary operator because
+In [Kotlin](/glossary/), `if` is an expression -- it returns a value. There is no ternary operator because
 `if/else` serves that role.
 
 ```kotlin
@@ -223,7 +223,7 @@ outer@ for (i in 1..3) {
 
 ### Labeled Returns in Lambdas
 
-A `return` inside a lambda returns from the enclosing function, not just the lambda. Use a label to
+A `return` inside a lambda returns from the enclosing [function](/glossary/), not just the lambda. Use a label to
 Return from the lambda itself.
 
 ```kotlin
@@ -308,7 +308,7 @@ val result: String = fail("unreachable")  // type-checks because Nothing is a su
 ## Common Pitfalls
 
 - \*\* Forgetting that `when` used as an expression must be exhaustive. If you add a new case to a
-  sealed class or enum, the compiler will flag all non-exhaustive `when` expressions.
+  [sealed class](/glossary/) or enum, the compiler will flag all non-exhaustive `when` expressions.
 - \*\* Using `return` inside a lambda expecting to return from the lambda. Use labeled returns or
   restructure with standard library functions.
 - \*\* Creating ranges with `..` that are accidentally empty. `10..1` is empty; use `10 downTo 1`.
@@ -316,7 +316,7 @@ val result: String = fail("unreachable")  // type-checks because Nothing is a su
 
 ## Summary
 
-This topic covers the core concepts of control flow, including underlying theory, practical
+This topic covers the core concepts of control [flow](/glossary/), including underlying theory, practical
 implementation, and key applications.
 
 **Key concepts include:**
@@ -331,7 +331,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even lambdas return values. The when expression replaces switch with pattern matching, type checking, and range containment in one construct. When used as an expression, when must be exhaustive -- the compiler ensures all cases are covered for sealed classes and enums, turning missing cases into compile-time errors. For loops iterate over anything with an iterator, including ranges, collections, and destructuring patterns. Labeled returns let you break out of nested lambdas, though in practice standard library functions like firstOrNull are preferred. Kotlin has no checked exceptions, so try/catch is optional and used only when you can meaningfully recover.
+Control flow in Kotlin is expression-oriented -- if, when, try/catch, and even lambdas return values. The [when expression](/glossary/) replaces switch with pattern matching, type checking, and range containment in one construct. When used as an expression, when must be exhaustive -- the compiler ensures all cases are covered for sealed classes and enums, turning missing cases into compile-time errors. For loops iterate over anything with an iterator, including ranges, collections, and destructuring patterns. Labeled returns let you break out of nested lambdas, though in practice standard library functions like firstOrNull are preferred. Kotlin has no checked exceptions, so try/catch is optional and used only when you can meaningfully recover.
 
 ## Cross-References
 

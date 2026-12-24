@@ -22,7 +22,7 @@ categories:
 
 ## What is Code Generation
 
-Code generation in Dart is the process of automatically producing Dart source code from annotations,
+Code generation in [Dart](/glossary/) is the process of automatically producing Dart source code from annotations,
 Builders, and configuration at build time. It reduces boilerplate, eliminates human error in
 Repetitive code (serialization, equality, copyWith), and ensures consistency between models and
 their derived code.
@@ -220,7 +220,7 @@ class User with _$User {
 
 After running `dart run build_runner build`Freezed generates:
 
-- `_$User`the private implementation class
+- `_$User`the private implementation [class](/glossary/)
 - `copyWith()`returns a new instance with selected fields changed
 - `==` and `hashCode`deep equality based on all fields
 - `toString()`includes all field values

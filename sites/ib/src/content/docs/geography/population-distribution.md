@@ -16,7 +16,7 @@ description: "Study notes for Population Distribution with worked examples, prac
 
 ## Population Distribution
 
-This section covers the IB Geography core extension on population distribution -- changing
+This section covers the IB [Geography](/glossary/) [core](/glossary/) extension on population distribution -- changing
 population. It examines the factors that influence where people live, the dynamics of population
 change, the models used to explain demographic transition, patterns and causes of migration, and the
 policies governments use to influence population trends. Population geography is central to the IB
@@ -24,7 +24,7 @@ course and connects closely to themes of development, resource management, and u
 
 ## Intuition
 
-**Population distribution is like a heat map of human settlement, people cluster where conditions are favorable and avoid hostile environments:** Population patterns reflect the interplay of physical geography, economics, history, and culture
+**Population distribution is like a heat map of human settlement, people cluster where conditions are favorable and avoid hostile environments:** Population patterns reflect the interplay of physical geography, [economics](/glossary/), [history](/glossary/), and culture
 
 **Why it matters:** Understanding population distribution is crucial for planning infrastructure, services, and sustainable development
 

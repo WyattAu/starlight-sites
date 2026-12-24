@@ -73,7 +73,7 @@ $\frac{\partial M}{\partial y} = \frac{\partial N}{\partial x}$.
 When exact, there exists $\Psi(x, y)$ such that $\frac{\partial \Psi}{\partial x} = M$ and
 $\frac{\partial \Psi}{\partial y} = N$ And the solution is $\Psi(x, y) = C$.
 
-**Theorem 2.2.** If $M$ and $N$ have continuous partial derivatives on a connected domain $D$ Then
+**Theorem 2.2.** If $M$ and $N$ have continuous partial derivatives on a connected [domain](/glossary/) $D$ Then
 $M\, dx + N\, dy = 0$ is exact if and only if $M_y = N_x$.
 
 _Proof._ If exact, $M = \Psi_x$ and $N = \Psi_y$ So $M_y = \Psi_{xy} = \Psi_{yx} = N_x$ by Clairaut.
@@ -113,7 +113,7 @@ $$
 \frac{dy}{dx} + P(x)y = Q(x)y^n
 $$
 
-Where $n \neq 0, 1$. The substitution $v = y^{1-n}$ transforms it into a linear equation:
+Where $n \neq 0, 1$. The substitution $v = y^{1-n}$ transforms it into a [linear equation](/glossary/):
 
 $$
 \frac{dv}{dx} + (1 - n)P(x)v = (1 - n)Q(x)
@@ -286,7 +286,7 @@ Solution: $x^3y + x^2y^2 = C$. $\blacksquare$
 Given a one-parameter family of curves $F(x, y, C) = 0$ The **orthogonal trajectories** are curves
 that intersect every member of the family at right angles. To find them:
 
-1. Find the differential equation $\frac{dy}{dx} = f(x, y)$ of the given family.
+1. Find the [differential equation](/glossary/) $\frac{dy}{dx} = f(x, y)$ of the given family.
 2. Replace $\frac{dy}{dx}$ with $-\frac{dx}{dy}$ (equivalently, negate the slope).
 3. Solve the new ODE.
 
@@ -323,7 +323,7 @@ term. The homogeneous part $y' + P(x)y = 0$ has solution $y = Ce^{-\int P\,dx}$,
 grows depending on the sign of $P$. The particular solution captures the effect of the forcing $Q$.
 
 **Exact equations** $M\,dx + N\,dy = 0$ with $M_y = N_x$ arise from conservative systems: there
-exists a potential function $\Psi(x, y)$ such that the ODE becomes $d\Psi = 0$, giving $\Psi =
+exists a potential [function](/glossary/) $\Psi(x, y)$ such that the ODE becomes $d\Psi = 0$, giving $\Psi =
 \text{const}$ as the solution. This is the same as saying the force field $(M, N)$ is the gradient
 of a potential.
 
@@ -382,7 +382,7 @@ Solving for $P$: $P = \frac{K}{1 + Be^{-rt}}$ where $B = K/P_0 - 1$ and $P_0 = P
 
 **Interpretation:** As $t \to \infty$, $P(t) \to K$ (the carrying capacity). The population starts
 with exponential growth, transitions to logistic growth as $P$ approaches $K$, and saturates at
-$K$. The inflection point occurs at $P = K/2$, where the growth rate is maximal. $\blacksquare$
+$K$. The [inflection point](/glossary/) occurs at $P = K/2$, where the growth rate is maximal. $\blacksquare$
 
 </details>
 

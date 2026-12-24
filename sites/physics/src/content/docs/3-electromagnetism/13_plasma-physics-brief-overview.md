@@ -17,7 +17,7 @@ description: "A plasma screens electric fields over the : Comprehensive educatio
 
 </script>
 
-**History.** Peter Debye and Erich Huckel introduced the shielding length in 1923, for electrolyte solutions, not plasmas: the mobile ions of a salt solution screen a dissolved charge exactly as mobile electrons screen an inserted one. Irving Langmuir gave the ionised gas its name, plasma, in 1928, after Tonks and Langmuir had found the collective oscillations now bearing Langmuir's name. Edward Appleton's 1924-26 ionosphere work tied the plasma frequency to radio propagation, and the AM-skips-FM-pierces behaviour this chapter shares with Chapter 5 became the first planetary-scale plasma experiment.
+**History.** Peter Debye and Erich Huckel introduced the shielding length in 1923, for electrolyte solutions, not plasmas: the mobile ions of a salt solution screen a dissolved charge exactly as mobile electrons screen an inserted one. Irving Langmuir gave the ionised gas its name, plasma, in 1928, after Tonks and Langmuir had found the collective oscillations now bearing Langmuir's name. Edward Appleton's 1924-26 ionosphere [work](/glossary/) tied the plasma frequency to radio propagation, and the AM-skips-FM-pierces behaviour this chapter shares with Chapter 5 became the first planetary-scale plasma experiment.
 
 **Ponder (attempt the shielding).** Insert a positive charge into an electron-ion plasma and attempt to compute how the electrons rearrange: their density follows the Boltzmann factor $n_e \propto \exp(e\phi/k_B T)$, and $\phi$ obeys Poisson. Linearise for weak fields and attempt the resulting equation for $\phi$: what shape must the potential take, and where does the Debye length come from?
 
@@ -55,7 +55,7 @@ with $\omega < \omega_p$ cannot propagate (evanescent).
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The displaced faces carry sheet charge $\sigma = n_0 e x$, so between them $E = n_0 e x/\varepsilon_0$, uniform: the slab feels $m_e \ddot{x} = -n_0 e^2 x/\varepsilon_0$, harmonic motion at $\omega_p = \sqrt{n_0 e^2/m_e \varepsilon_0}$. The frequency is $k$-independent because the restoring field is the same for a rigid displacement of any shape: the Coulomb force is long-ranged, so no wavelength is preferred. Sound needs collisions to exist; Langmuir waves do not.
+The displaced faces carry sheet charge $\sigma = n_0 e x$, so between them $E = n_0 e x/\varepsilon_0$, uniform: the slab feels $m_e \ddot{x} = -n_0 e^2 x/\varepsilon_0$, harmonic motion at $\omega_p = \sqrt{n_0 e^2/m_e \varepsilon_0}$. The frequency is $k$-independent because the restoring field is the same for a rigid [displacement](/glossary/) of any shape: the Coulomb force is long-ranged, so no wavelength is preferred. Sound needs collisions to exist; Langmuir waves do not.
 
 </div>
 </details>
@@ -96,7 +96,7 @@ $\blacksquare$
 
 ## Common Pitfalls
 
-- **Confusing Gauss's law applications.** Gauss’s law is most useful for systems with high symmetry
+- **Confusing [Gauss's law](/glossary/) applications.** Gauss’s law is most useful for systems with high symmetry
   (spherical, cylindrical, planar). **Fix:** Choose a Gaussian surface matching the symmetry; the
   flux through the surface equals the enclosed charge divided by $\varepsilon_0$.
 - **Wrong Maxwell equation sign.** Faraday's law has a negative sign:
@@ -125,7 +125,7 @@ A plasma is not directly an ionised gas; it is a gas where charged particles int
 3. (M) Compute $f_p$ for the ionosphere at $n_e = 10^{12}\,\text{m}^{-3}$, then decide AM (around 1 MHz) versus FM (around 100 MHz) propagation, connecting to the $n^2$ classification of Chapter 5.
 4. (M) Classify by collisionality: a fusion plasma, the ionosphere, the interstellar medium, the electron gas in copper. For each, decide whether shielding is quiescent or dynamic, and state the metal's plasma frequency's consequence for visible light.
 5. (M) Trap: 'Langmuir waves are just sound waves in the electron gas.' Decide what is wrong, using the $k \to 0$ limit and the need (or not) for collisions.
-6. (H) Derive the Debye potential's shape: linearise the electron Boltzmann factor about $\phi = 0$, keep ions fixed, solve the resulting radial equation, and show the screening is exponential, not power-law.
+6. (H) Derive the Debye potential's shape: linearise the electron Boltzmann factor about $\phi = 0$, keep ions fixed, solve the resulting radial equation, and show the screening is exponential, not [power](/glossary/)-law.
 7. (M) Decide the quasi-neutral condition: state what must hold between $\lambda_D$, the system size $L$, and the particle count in a Debye sphere for shielding to work, and classify the failure cases.
 8. (H) Synthesise: shielding, plasma frequency, and Chapter 5's $n^2$ criterion are one story. Decide how the three combine to explain a metal's mirror shine, and name the plasmas where the same physics runs at $10^8\,\text{K}$.
 
@@ -173,7 +173,7 @@ A plasma is not directly an ionised gas; it is a gas where charged particles int
 | Debye length          | $\lambda_D = \sqrt{\varepsilon_0 k_B T / n_e e^2}$ | Distance over which electric fields are screened         |
 | Plasma frequency      | $\omega_p = \sqrt{n_e e^2 / m_e \varepsilon_0}$   | Natural oscillation frequency of electron gas            |
 | Langmuir wave         | $\omega^2 = \omega_p^2 + 3k^2 v_{\rm th}^2$       | Electrostatic wave in unmagnetised plasma                |
-| Ion-acoustic wave     | $\omega^2 = k^2 c_s^2 / (1 + k^2\lambda_D^2)$     | Low-frequency wave with ion inertia and electron pressure |
+| Ion-acoustic wave     | $\omega^2 = k^2 c_s^2 / (1 + k^2\lambda_D^2)$     | Low-frequency wave with ion [inertia](/glossary/) and electron pressure |
 | Electron gyrofrequency| $\omega_{ce} = eB/m_e$                            | Cyclotron frequency in magnetised plasma                 |
 
 </div>

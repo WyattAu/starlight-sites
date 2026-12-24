@@ -21,7 +21,7 @@ categories:
 
 ## Overview
 
-The SAT, administered by the College Board, is a standardised test widely used for undergraduate
+The SAT, administered by the [College Board](/glossary/), is a standardised test widely used for undergraduate
 admissions in the United States. Since 2024 the SAT has been delivered exclusively in a digital
 format at test centres. The exam is scored on a **400-1600 scale**, combining two section scores:
 Reading & Writing and Mathematics.
@@ -52,7 +52,7 @@ The test also includes a short break between the Reading & Writing and Mathemati
 - Questions within each module are weighted equally -- there is no penalty for guessing (rights-only
   scoring).
 - The adaptive algorithm adjusts the difficulty of Module 2 based on Module 1 performance, which
-  determines the score range available in that section.
+  determines the score [range](/glossary/) available in that section.
 
 ### Adaptive Model
 
@@ -75,16 +75,16 @@ type. See [Reading & Writing](/reading-and-writing/) for full notes.
 
 ### Mathematics
 
-The Mathematics section covers algebra, advanced math, geometry, trigonometry, and data analysis. A
+The Mathematics section covers algebra, advanced math, [geometry](/glossary/), trigonometry, and data analysis. A
 calculator is permitted throughout the entire section. See [Mathematics](/mathematics/) for full
 notes.
 
 ## Registration
 
-- Registration is handled through the **College Board** website: <https://satsuite.collegeboard.org>
+- [Registration](/glossary/) is handled through the **College Board** website: <https://satsuite.collegeboard.org>
 - The SAT is in most cases offered **seven times per year** (March, May, June, August, October,
   November, December) in the US, and fewer dates internationally.
-- Registration in most cases opens about 4-5 weeks before the test date.
+- Registration in most cases opens about 4-5 weeks before the [test date](/glossary/).
 - Fee waivers are available for eligible students in the US.
 
 ## How to Use These Notes
@@ -137,7 +137,7 @@ understand.
   practise with it before exam day.
 - **Khan Academy** -- Free official SAT practice partnered with the College Board:
   <https://www.khanacademy.org/sat>
-- **Desmos Calculator** -- The built-in graphing calculator available during the Math section.
+- **Desmos Calculator** -- The built-in graphing calculator available during the [Math section](/glossary/).
   Practise with it at <https://www.desmos.com/calculator>
 
 ## Related in this track

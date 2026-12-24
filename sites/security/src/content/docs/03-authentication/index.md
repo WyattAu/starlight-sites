@@ -5,7 +5,7 @@ description: "This section covers authentication concepts, definitions, and appl
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers cybersecurity principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
+This section covers [cybersecurity](/glossary/) principles, network security, and defensive strategies. Understanding these topics is critical for protecting systems and data in modern computing environments.
 
 # Authentication
 
@@ -24,7 +24,7 @@ This section covers cybersecurity principles, network security, and defensive st
 
 ## Study Approach
 
-Work through the Security sections in order, starting with Authentication and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, Incident Response, Malware Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
+Work through the Security sections in order, starting with [Authentication](/glossary/) and Cloud Security and building toward Authentication, Cloud Security, Cryptography, Diagnostics, [Incident Response](/glossary/), [Malware](/glossary/) Analysis, Network Security, Os Security, Security Fundamentals and Web Security, then check yourself with the practice problems for each topic.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts

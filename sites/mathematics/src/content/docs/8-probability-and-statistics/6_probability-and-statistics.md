@@ -24,9 +24,9 @@ categories:
 
 ### 1.1 Sample Spaces and Events
 
-A **probability space** is a triple $(\Omega, \mathcal{F}, P)$ where:
+A **[probability](/glossary/) space** is a triple $(\Omega, \mathcal{F}, P)$ where:
 
-- $\Omega$ is the **sample space** (set of all possible outcomes).
+- $\Omega$ is the **[sample space](/glossary/)** (set of all possible outcomes).
 - $\mathcal{F}$ is a **sigma-algebra** (collection of events) on $\Omega$.
 - $P : \mathcal{F} \to [0,1]$ is a **probability measure**.
 
@@ -108,7 +108,7 @@ $$
 P\left(\bigcup_{i=1}^n A_i\right) = \sum_{i} P(A_i) - \sum_{i \lt j} P(A_i \cap A_j) + \sum_{i \lt j \lt k} P(A_i \cap A_j \cap A_k) - \cdots + (-1)^{n+1} P(A_1 \cap \cdots \cap A_n)
 $$
 
-**Proposition 1.6 (Boole's Inequality).** $P(A \cup B) \leq P(A) + P(B)$. More generally,
+**Proposition 1.6 (Boole's [Inequality](/glossary/)).** $P(A \cup B) \leq P(A) + P(B)$. More generally,
 
 $$
 P\left(\bigcup_{i=1}^n A_i\right) \leq \sum_{i=1}^n P(A_i)
@@ -116,7 +116,7 @@ $$
 
 ### 1.5 Conditional Probability
 
-**Definition.** The **conditional probability** of $A$ given $B$ (where $P(B) \gt 0$) is
+**Definition.** The **[conditional probability](/glossary/)** of $A$ given $B$ (where $P(B) \gt 0$) is
 
 $$
 P(A \mid B) = \frac{P(A \cap B)}{P(B)}
@@ -141,7 +141,7 @@ $$
 
 $\blacksquare$
 
-**Theorem 1.2 (Bayes' Theorem).** For events $A$ and $B$ with $P(B) \gt 0$:
+**Theorem 1.2 ([Bayes' Theorem](/glossary/)).** For events $A$ and $B$ with $P(B) \gt 0$:
 
 $$
 P(A \mid B) = \frac{P(B \mid A) P(A)}{P(B)}
@@ -247,11 +247,11 @@ rigorously.
 
 ### 2.1 Definition
 
-A **random variable** is a measurable function $X : \Omega \to \mathbb{R}$. Measurability means that
+A **[random variable](/glossary/)** is a measurable [function](/glossary/) $X : \Omega \to \mathbb{R}$. Measurability means that
 for every Borel Set $B \subseteq \mathbb{R}$,
 $\{X^{-1}(B) : \omega \in \Omega, X(\omega) \in B\} \in \mathcal{F}$.
 
-- **Discrete random variable**: takes values in a countable set.
+- **Discrete random [variable](/glossary/)**: takes values in a countable set.
 - **Continuous random variable**: has a probability density function (PDF).
 
 **Example 2.1 (Discrete).** Roll a fair die. Define $X(\omega) = \omega$. Then $X$ takes values in
@@ -286,7 +286,7 @@ $$
 6. $F$ has at most countably many points of discontinuity.
 
 _Proof._ (1) By monotonicity of $P$: $F(x) = P(X \leq x) \leq P(\Omega) = 1$ and as $x \to \infty$
-${X \leq x} \uparrow \Omega$ So by continuity from below, $F(x) \to 1$. Similarly as
+${X \leq x} \uparrow \Omega$ So by [continuity](/glossary/) from below, $F(x) \to 1$. Similarly as
 $x \to -\infty$ ${X \leq x} \downarrow \emptyset$ and $F(x) \to 0$.
 
 (2) If $a \lt b$ Then ${X \leq a} \subseteq {X \leq b}$ So by monotonicity of $P$
@@ -390,7 +390,7 @@ $$
 _Remark._ If $F$ is strictly increasing, then $F^{-1}(p)$ is the unique $x$ such that $F(x) = p$.
 For discrete Distributions, $F^{-1}$ is the generalised inverse.
 
-**Theorem 2.2 (Probability Integral Transform).** If $X$ has a continuous CDF $F$ Then
+**Theorem 2.2 (Probability [Integral](/glossary/) Transform).** If $X$ has a continuous CDF $F$ Then
 $F(X) \sim \mathrm{Uniform}(0, 1)$.
 
 _Proof._ For $u \in (0, 1)$: $P(F(X) \leq u) = P(X \leq F^{-1}(u)) = F(F^{-1}(u)) = u$.
@@ -421,7 +421,7 @@ $$
 
 Which gives the result after cancelling $dx$. $\blacksquare$
 
-**Problem 2.3.** Let $X_1, X_2, X_3$ be i.i.d. $\mathrm{Uniform}(0, 1)$. Find the PDF of the median
+**Problem 2.3.** Let $X_1, X_2, X_3$ be i.i.d. $\mathrm{Uniform}(0, 1)$. Find the PDF of the [median](/glossary/)
 $X_{(2)}$.
 
 <details>
@@ -454,7 +454,7 @@ $$
 _Proof of MGF:_ $M_X(t) = E[e^{tX}] = e^{t \cdot 0}(1 - p) + e^{t \cdot 1} \cdot p = 1 - p + pe^t$.
 $\blacksquare$
 
-**Binomial.** $X \sim \mathrm{Bin}(n, p)$: number of successes in $n$ independent Bernoulli trials.
+**[Binomial](/glossary/).** $X \sim \mathrm{Bin}(n, p)$: number of successes in $n$ independent Bernoulli trials.
 
 $$
 P(X = k) = \binom{n}{k} p^k (1-p)^{n-k}, \quad k = 0, 1, \ldots, n
@@ -649,7 +649,7 @@ $$
 
 $\blacksquare$
 
-_Remark._ The exponential distribution is the **only** continuous distribution with the memoryless
+_Remark._ The exponential distribution is the **only** [continuous distribution](/glossary/) with the memoryless
 property. This Makes it the natural model for waiting times between Poisson events.
 
 **Normal (Gaussian).** $X \sim N(\mu, \sigma^2)$:
@@ -689,7 +689,7 @@ _Verification that $E[X] = \mu$ for $Z \sim N(0, 1)$:_ The integrand $z \cdot \p
 function of $z$ So $\int_{-\infty}^{\infty} z\, \phi(z)\, dz = 0$. For $X = \mu + \sigma Z$:
 $E[X] = \mu + \sigma \cdot 0 = \mu$.
 
-_Verification that $\mathrm{Var}(Z) = 1$:_ Integration by parts with $u = z$,
+_Verification that $\mathrm{Var}(Z) = 1$:_ [Integration](/glossary/) by parts with $u = z$,
 $dv = z\, \phi(z)\, dz$:
 
 $$
@@ -702,7 +702,7 @@ $$
 M_Z(t) = \int_{-\infty}^{\infty} e^{tz} \frac{1}{\sqrt{2\pi}} e^{-z^2/2}\, dz = \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}} e^{-(z^2 - 2tz)/2}\, dz
 $$
 
-Completing the square: $z^2 - 2tz = (z - t)^2 - t^2$ So:
+[Completing the square](/glossary/): $z^2 - 2tz = (z - t)^2 - t^2$ So:
 
 $$
 M_Z(t) = e^{t^2/2} \int_{-\infty}^{\infty} \frac{1}{\sqrt{2\pi}} e^{-(z-t)^2/2}\, dz = e^{t^2/2} \cdot 1 = e^{t^2/2}
@@ -725,7 +725,7 @@ follows. $\blacksquare$
 
 ### 3.3 Relationships Between Distributions
 
-**Theorem 3.3 (Poisson Limit Theorem).** If $X_n \sim \mathrm{Bin}(n, p_n)$ where $np_n \to \lambda$
+**Theorem 3.3 (Poisson [Limit](/glossary/) Theorem).** If $X_n \sim \mathrm{Bin}(n, p_n)$ where $np_n \to \lambda$
 as $n \to \infty$ Then $X_n \xrightarrow{d} \mathrm{Poisson}(\lambda)$.
 
 _Proof._ Let $\lambda_n = np_n$ so that $p_n = \lambda_n / n$. Then:
@@ -755,8 +755,8 @@ $$
 P(a \leq X \leq b) \approx \Phi\left(\frac{b + 0.5 - np}{\sqrt{np(1-p)}}\right) - \Phi\left(\frac{a - 0.5 - np}{\sqrt{np(1-p)}}\right)
 $$
 
-_Intuition._ By the CLT, the sum of $n$ i.i.d. $\mathrm{Bernoulli}(p)$ variables (each with mean $p$
-and variance $p(1-p)$) is approximately normal.
+_Intuition._ By the CLT, the sum of $n$ i.i.d. $\mathrm{Bernoulli}(p)$ variables (each with [mean](/glossary/) $p$
+and [variance](/glossary/) $p(1-p)$) is approximately normal.
 
 ### 3.4 Worked Examples
 
@@ -805,7 +805,7 @@ $$
 
 ### 4.1 Expectation
 
-**Definition.** The **expected value** of $X$ is
+**Definition.** The **[expected value](/glossary/)** of $X$ is
 
 $$
 E[X] = \begin{cases} \sum_x x\, f_X(x) & \mathrm{(discrete)} \\ \int_{-\infty}^{\infty} x\, f_X(x)\, dx & \mathrm{(continuous)} \end{cases}
@@ -884,7 +884,7 @@ $$
 **Theorem 4.3.** If $M_X(t)$ exists in a neighbourhood of $0$ Then $E[X^n] = M_X^{(n)}(0)$.
 
 _Proof._ $M_X(t) = E[e^{tX}] = \sum_{n=0}^{\infty} \frac{t^n}{n!} E[X^n]$ (by expanding the Taylor
-series and exchanging Summation and expectation, justified by dominated convergence). The
+[series](/glossary/) and exchanging Summation and expectation, justified by dominated [convergence](/glossary/)). The
 coefficient of $t^n/n!$ is $E[X^n]$ So $E[X^n] = M_X^{(n)}(0)$. $\blacksquare$
 
 **Theorem 4.4 (Uniqueness).** If $M_X(t) = M_Y(t)$ for all $t$ in a neighbourhood of $0$ Then $X$ And
@@ -927,7 +927,7 @@ both sides: $E[\varphi(X)] \geq \varphi(\mu) + \varphi'(\mu) \cdot 0 = \varphi(E
 $\blacksquare$
 
 _Remark._ Important applications: $E[X^2] \geq (E[X])^2$ (variance is non-negative, since $x^2$ is
-convex); $E[\log X] \leq \log E[X]$ (logarithm is concave, this is used in proving the information
+convex); $E[\log X] \leq \log E[X]$ ([logarithm](/glossary/) is concave, this is used in proving the information
 inequality).
 
 ### 4.5 Cauchy-Schwarz Inequality for Random Variables
@@ -939,7 +939,7 @@ $$
 $$
 
 _Proof._ For any real $t$, $E[(X + tY)^2] = E[X^2] + 2t\, E[XY] + t^2\, E[Y^2] \geq 0$. This is a
-quadratic in $t$ That is always non-negative, so its discriminant must be non-positive:
+quadratic in $t$ That is always non-negative, so its [discriminant](/glossary/) must be non-positive:
 
 $$
 (2E[XY])^2 - 4\, E[Y^2]\, E[X^2] \leq 0 \implies (E[XY])^2 \leq E[X^2]\, E[Y^2]
@@ -1147,7 +1147,7 @@ $$
 \mathrm{Cov}(X, Y) = E[(X - E[X])(Y - E[Y])] = E[XY] - E[X]E[Y]
 $$
 
-The **correlation coefficient** is
+The **[correlation](/glossary/) coefficient** is
 
 $$
 \rho_{X,Y} = \frac{\mathrm{Cov}(X,Y)}{\sqrt{\mathrm{Var}(X)\mathrm{Var}(Y)}}
@@ -1189,7 +1189,7 @@ $$
 f_{U,V}(u,v) = f_{X,Y}(x(u,v), y(u,v)) \cdot |J|
 $$
 
-Where the **Jacobian determinant** is
+Where the **Jacobian [determinant](/glossary/)** is
 
 $$
 J = \det \begin{pmatrix} \frac{\partial x}{\partial u} & \frac{\partial x}{\partial v} \\ \frac{\partial y}{\partial u} & \frac{\partial y}{\partial v} \end{pmatrix}
@@ -1225,7 +1225,7 @@ independent. $\blacksquare$
 
 ### 5.7 Bivariate Normal Distribution
 
-**Definition.** $(X, Y)$ has a **bivariate normal distribution** with parameters
+**Definition.** $(X, Y)$ has a **bivariate [normal distribution](/glossary/)** with parameters
 $\mu_X, \mu_Y, \sigma_X^2, \sigma_Y^2, \rho$ If the joint PDF is
 
 $$
@@ -1237,7 +1237,7 @@ $$
 1. Both marginals are normal: $X \sim N(\mu_X, \sigma_X^2)$ and $Y \sim N(\mu_Y, \sigma_Y^2)$.
 2. $\rho = \mathrm{Corr}(X, Y)$.
 3. $X$ and $Y$ are independent if and only if $\rho = 0$.
-4. Every linear combination $aX + bY$ is normally distributed.
+4. Every [linear combination](/glossary/) $aX + bY$ is normally distributed.
 5. The conditional distribution $Y \mid X = x$ is normal with
    $E[Y \mid X = x] = \mu_Y + \rho \frac{\sigma_Y}{\sigma_X}(x - \mu_X)$ and
    $\mathrm{Var}(Y \mid X = x) = \sigma_Y^2(1 - \rho^2)$.
@@ -1409,7 +1409,7 @@ then:
 2. $Y_n X_n \xrightarrow{d} cX$.
 3. $X_n / Y_n \xrightarrow{d} X / c$ (provided $c \neq 0$).
 
-_Intuition._ Slutsky's theorem allows us to replace a convergent-in-probability sequence by its
+_Intuition._ Slutsky's theorem allows us to replace a convergent-in-probability [sequence](/glossary/) by its
 limit inside Expressions that converge in distribution. This is essential for deriving the
 asymptotic distribution of $t$-.../4-statistics-and-probability/2_statistics, for instance.
 
@@ -1466,7 +1466,7 @@ $$
 
 ### 6.5 Worked Examples
 
-**Problem 6.1.** A factory produces light bulbs with mean lifetime 1000 hours and standard deviation
+**Problem 6.1.** A factory produces light bulbs with mean lifetime 1000 hours and [standard deviation](/glossary/)
 200 Hours. What is the probability that the mean lifetime of 100 bulbs exceeds 1040 hours?
 
 <details>
@@ -1548,7 +1548,7 @@ $\hat{\theta}_{\mathrm{MLE} \xrightarrow{p} \theta_0}$ (the true parameter).
 
 _Proof sketch._ By the law of large numbers,
 $\frac{1}{n}\ell(\theta) \xrightarrow{p} E_{\theta_0}[\log f(X \mid \theta)]$ For each $\theta$. The
-Kullback-Leibler divergence
+Kullback-Leibler [divergence](/glossary/)
 $D(\theta_0 \| \theta) = -E_{\theta_0}[\log f(X \mid \theta)] + E_{\theta_0}[\log f(X \mid \theta_0)]$
 is minimised (at zero) when $\theta = \theta_0$ by the information inequality. Therefore the
 maximiser of $\ell(\theta)$ converges in probability to $\theta_0$.
@@ -1569,7 +1569,7 @@ $$
 I(\theta) = E\left[\left(\frac{\partial}{\partial \theta} \log f(X \mid \theta)\right)^2\right] = -E\left[\frac{\partial^2}{\partial \theta^2} \log f(X \mid \theta)\right]
 $$
 
-Provided the interchange of differentiation and integration is valid.
+Provided the interchange of [differentiation](/glossary/) and integration is valid.
 
 **Theorem 7.3 (Cramer-Rao Lower Bound).** For any **unbiased** estimator $T$ of $\theta$:
 
@@ -1827,7 +1827,7 @@ Under $H_0$, $\chi^2 \sim \chi^2_{n-1}$.
 
 ### 8.9 Chi-Squared Goodness-of-Fit Test
 
-To test whether observed data follow a specified discrete distribution, partition the sample space
+To test whether observed data follow a specified [discrete distribution](/glossary/), partition the sample space
 into $k$ cells With expected counts $e_i$ and observed counts $o_i$. The test statistic is
 
 $$
@@ -2558,7 +2558,7 @@ $P(A \cap B) = P(B \mid A)\, P(A)$.
 
 Substituting: $P(A \cap B \cap C) = P(A)\, P(B \mid A)\, P(C \mid A \cap B)$. $\blacksquare$
 
-This is the **chain rule of probability**, which generalises to $n$ events.
+This is the **[chain rule](/glossary/) of probability**, which generalises to $n$ events.
 
 </details>
 

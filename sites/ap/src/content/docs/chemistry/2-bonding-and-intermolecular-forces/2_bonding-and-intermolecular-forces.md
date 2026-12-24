@@ -26,7 +26,7 @@ categories:
 
 <div class="table-wrap">
 
-| Bond Type         | Description                             | Electronegativity Difference |
+| Bond Type         | Description                             | [Electronegativity](/glossary/) Difference |
 | ----------------- | --------------------------------------- | ---------------------------- |
 | Ionic             | Transfer of electrons; metal + nonmetal | $\gt 1.7$                    |
 | Polar Covalent    | Unequal sharing of electrons            | $0.4$ -- $1.7$               |
@@ -51,7 +51,7 @@ U \propto \frac{|z_+ \cdot z_-|}{r_+ + r_-}
 $$
 
 Higher charges and smaller ionic radii lead to larger (more negative) lattice energy. This is a
-direct consequence of Coulomb's law: the electrostatic attraction is proportional to the product of
+direct consequence of [Coulomb's law](/glossary/): the electrostatic attraction is proportional to the product of
 the charges and inversely proportional to the distance between them.
 
 **Example:** MgO has a much higher lattice energy than NaCl because Mg$^{2+}$ and O$^{2-}$ carry
@@ -651,7 +651,7 @@ types for similar molar masses.
 1. Draw the Lewis structure for $\mathrm{XeO_3}$ and determine its molecular geometry and polarity.
 
 2. Arrange in order of increasing boiling point: $\mathrm{F_2}$$\mathrm{Cl_2}$$\mathrm{Br_2}$
-   $\mathrm{I_2}$. Explain your reasoning.
+   $\mathrm{I_2}$. Explain your [reasoning](/glossary/).
 
 3. Explain why $\mathrm{NH_3}$ has a higher boiling point than $\mathrm{PH_3}$.
 
@@ -679,7 +679,7 @@ types for similar molar masses.
 12. Predict the molecular geometry of $\mathrm{I_3^-}$ and explain why the central iodine atom can
     have more than 8 electrons.
 
-13. Compare and contrast the types of intermolecular forces present in liquid
+13. Compare and contrast the types of [intermolecular forces](/glossary/) present in liquid
     $\mathrm{CH_3\mathrm{F}}$ and liquid $\mathrm{CH_3\mathrm{OH}}$.
 
 14. Draw the Lewis structure for $\mathrm{SF_6}$ Determine the formal charges, and explain why sulfur
@@ -917,7 +917,7 @@ $$
 
 ## Intuition
 
-Chemistry studies how atoms combine and react to form everything around us. The periodic table organises elements by their properties, chemical bonds hold molecules together, and reactions transform one substance into another. From the air we breathe to the food we eat, chemistry explains the material basis of life and the principles behind countless technologies.
+Chemistry studies how atoms combine and react to form everything around us. The [periodic table](/glossary/) organises elements by their properties, chemical bonds hold molecules together, and reactions transform one substance into another. From the air we breathe to the food we eat, chemistry explains the material basis of life and the principles behind countless technologies.
 
 ## Cross-References
 

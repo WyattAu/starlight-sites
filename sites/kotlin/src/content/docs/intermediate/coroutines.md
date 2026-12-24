@@ -20,7 +20,7 @@ categories:
 
 ## Core Concepts
 
-Coroutines are Kotlin's mechanism for asynchronous programming. They are lightweight -- a coroutine
+Coroutines are [Kotlin](/glossary/)'s mechanism for asynchronous programming. They are lightweight -- a [coroutine](/glossary/)
 Suspends instead of blocking a thread, allowing a small number of OS threads to handle many
 Concurrent operations.
 
@@ -42,7 +42,7 @@ dependencies {
 
 ## Suspend Functions
 
-A `suspend` function can suspend the execution of a coroutine without blocking the underlying
+A `suspend` [function](/glossary/) can suspend the execution of a coroutine without blocking the underlying
 Thread. Only coroutines (or other suspend functions) can call suspend functions.
 
 ```kotlin
@@ -116,7 +116,7 @@ fun main() = runBlocking {
 
 ### withContext
 
-Switches the coroutine to a different dispatcher and returns a result.
+Switches the coroutine to a different [dispatcher](/glossary/) and returns a result.
 
 ```kotlin
 suspend fun loadData(): String = withContext(Dispatchers.IO) {
@@ -157,7 +157,7 @@ withContext(Dispatchers.Main) {
 
 ## Structured Concurrency
 
-Coroutines follow structured concurrency: child coroutines are bound to a parent scope. When the
+Coroutines follow [structured concurrency](/glossary/): child coroutines are bound to a parent scope. When the
 Parent scope is cancelled, all children are cancelled. When all children complete, the parent
 Completes.
 
@@ -250,7 +250,7 @@ suspend fun main() {
 // Output: 16, 25
 ```
 
-Flow is cold -- nothing happens until `collect` is called. Each collector gets its own independent
+[Flow](/glossary/) is cold -- nothing happens until `collect` is called. Each collector gets its own independent
 Stream.
 
 ### Flow Operators
@@ -361,7 +361,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Coroutines are Kotlin's answer to asynchronous programming without the complexity of callbacks or reactive streams. A suspend function can pause execution without blocking its thread, and the compiler generates a state machine that saves and restores local variables at each suspension point. Structured concurrency ensures that child coroutines are bound to their parent scope -- when the parent is cancelled or fails, all children are cancelled too, preventing resource leaks. Dispatchers control which thread pool runs each coroutine: Default for CPU work, IO for blocking operations, Main for UI. Flow is a cold asynchronous stream that processes elements lazily, similar to RxJava's Observable but built entirely on coroutines.
+Coroutines are Kotlin's answer to asynchronous programming without the complexity of callbacks or reactive streams. A [suspend function](/glossary/) can pause execution without blocking its thread, and the compiler generates a state machine that saves and restores local variables at each suspension point. Structured concurrency ensures that child coroutines are bound to their parent scope -- when the parent is cancelled or fails, all children are cancelled too, preventing resource leaks. Dispatchers control which thread pool runs each coroutine: Default for CPU work, IO for blocking operations, Main for UI. Flow is a cold asynchronous stream that processes elements lazily, similar to RxJava's [Observable](/glossary/) but built entirely on coroutines.
 
 ## Cross-References
 

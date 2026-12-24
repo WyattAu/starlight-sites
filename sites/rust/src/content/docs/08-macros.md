@@ -23,16 +23,16 @@ import Citations from '@components/Citations.astro'
 ## Introduction
 
 Macros in Rust are a metaprogramming mechanism that operates on the abstract syntax tree (AST)
-Rather than on values. They expand at compile time, transforming token sequences into new token
+Rather than on values. They expand at compile time, transforming [token](/glossary/) sequences into new token
 Sequences that the compiler then processes as ordinary Rust code.
 
 ### Why Macros Exist
 
 Rust macros solve problems that the type system and generics cannot:
 
-- **Variadic functions**: `println!` accepts any number of arguments of any type. A generic function
+- **Variadic functions**: `println!` accepts any number of arguments of any type. A [generic](/glossary/) function
   cannot express "zero or more arguments, each implementing `Display`" with a single signature.
-- **Syntax extension**: Macros can introduce new syntactic forms (pattern matching on token trees)
+- **Syntax extension**: Macros can introduce new syntactic forms ([pattern matching](/glossary/) on token trees)
   that are not representable as function calls. `vec![1, 2, 3]` is syntactic sugar that would be
   impossible as a plain function.
 - **Code generation**: Macros eliminate boilerplate by generating repetitive code at compile time.
@@ -49,8 +49,8 @@ Rust macros solve problems that the type system and generics cannot:
 | ----------------- | --------------------- | ------------ | ----------------------------------------------- |
 | Function          | Values                | Runtime      | Logic on concrete values                        |
 | Generic function  | Types (monomorphized) | Compile time | Logic parameterized by type                     |
-| Trait             | Behavior contracts    | Compile time | Shared behavior across types                    |
-| Declarative macro | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
+| [Trait](/glossary/)             | Behavior contracts    | Compile time | Shared behavior across types                    |
+| Declarative [macro](/glossary/) | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
 | Proc macro        | AST / TokenStream     | Compile time | Code generation requiring full type information |
 
 </div>
@@ -64,8 +64,8 @@ Rust has two fundamentally different macro systems:
    cannot inspect types or perform complex AST manipulation.
 
 2. **Procedural macros**: Rust functions that take a `TokenStream` and return a `TokenStream`. They
-   have full access to the token stream and, via the `syn` crate, to the parsed AST. They come in
-   three flavors: derive, attribute-like, and function-like.
+   have full access to the [token stream](/glossary/) and, via the `syn` [crate](/glossary/), to the parsed AST. They come in
+   three flavors: derive, [attribute](/glossary/)-like, and function-like.
 
 ## Declarative Macros (`macro_rules!`)
 
@@ -111,15 +111,15 @@ my_func();
 | `ident`    | Identifier                                      | `foo``MyType``_tmp`         |
 | `ty`       | Type expression                                 | `i32``Vec<String>``&[u8]`   |
 | `expr`     | Expression                                      | `1 + 2``foo()``x * y`       |
-| `path`     | Path (module path or type path)                 | `std::collections::HashMap` |
+| `path`     | Path ([module](/glossary/) path or type path)                 | `std::collections::HashMap` |
 | `stmt`     | Statement (without trailing semicolon)          | `let x = 5`                 |
 | `block`    | Block (braced statements)                       | `{ let x = 1; x + 2 }`      |
 | `pat`      | Pattern                                         | `Some(x)``_``1..=100`       |
 | `literal`  | Literal (string, number, char, bool)            | `"hello"``42``true`         |
 | `meta`     | Meta attribute (inner content of `#[...]`)      | `derive(Debug, Clone)`      |
-| `item`     | Item (function, struct, impl, etc.)             | `fn foo() {}``struct S;`    |
-| `vis`      | Visibility modifier                             | `pub``pub(crate)`(none)     |
-| `lifetime` | Lifetime                                        | `"a``'static`               |
+| `item`     | Item (function, [struct](/glossary/), impl, etc.)             | `fn foo() {}``struct S;`    |
+| `vis`      | [Visibility](/glossary/) modifier                             | `pub``pub(crate)`(none)     |
+| `lifetime` | [Lifetime](/glossary/)                                        | `"a``'static`               |
 | `tt`       | Token tree (single token or matched delimiters) | `=>``(a, b)``[]`            |
 
 </div>
@@ -166,7 +166,7 @@ let v = vector![1, 2, 3];
 let v2 = vector![4, 5, 6,];
 ```
 
-The trailing `$(,)?` makes the trailing comma optional, which is idiomatic Rust style.
+The trailing `$(,)?` makes the trailing comma optional, which is [idiomatic Rust](/glossary/) style.
 
 ### Nested Repetition
 
@@ -215,7 +215,7 @@ assert_eq!(find_min!(3, 1, 4, 1, 5), 1);
 :::caution
 Will produce the error "recursion limit reached while expanding ...". Use
 `#![recursion_limit = "256"]` at the crate root to increase the limit if needed. For truly complex
-Processing, use a procedural macro instead.
+Processing, use a [procedural macro](/glossary/) instead.
 
 ### Token Pasting and `stringify!`
 
@@ -465,7 +465,7 @@ Means they can use arbitrary Rust code for parsing and generation.
 
 | Type           | Syntax               | Applied to                  |
 | -------------- | -------------------- | --------------------------- |
-| Derive         | `#[derive(MyTrait)]` | Struct, enum, union         |
+| Derive         | `#[derive(MyTrait)]` | Struct, [enum](/glossary/), union         |
 | Attribute-like | `#[my_attr(args)]`   | Any item (fn, struct, etc.) |
 | Function-like  | `my_macro!(tokens)`  | Arbitrary token sequences   |
 
@@ -490,10 +490,10 @@ quote = "1"
 proc-macro2 = "1"
 ```
 
-The `proc-macro = true` key tells Cargo this crate produces a proc-macro library. The crate cannot
+The `proc-macro = true` key tells [Cargo](/glossary/) this crate produces a proc-macro library. The crate cannot
 Export anything other than proc-macro entry points.
 
-The typical workspace layout separates the proc-macro crate from the consumer crate:
+The typical [workspace](/glossary/) layout separates the proc-macro crate from the [consumer](/glossary/) crate:
 
 ```
 my_project/
@@ -533,7 +533,7 @@ my_macros = { path = "../my_macros" }
 
 ### Definition
 
-**Definition.** A derive macro generates trait implementations for a struct, enum, or union. It is
+**Definition.** A [derive macro](/glossary/) generates trait implementations for a struct, enum, or union. It is
 Invoked with `#[derive(AttributeName)]` and the derive macro function receives the type definition
 as a `TokenStream`.
 
@@ -810,7 +810,7 @@ pub fn derive_tracked_clone(input: TokenStream) -> TokenStream {
 
 ### Definition
 
-**Definition.** An attribute-like macro is applied to an item (function, struct, impl block, etc.)
+**Definition.** An attribute-like macro is applied to an item (function, struct, [impl block](/glossary/), etc.)
 With the syntax `#[attr_name(args)]` and replaces or augments the item. Unlike derive macros, it can
 Modify the item arbitrarily.
 
@@ -1157,9 +1157,9 @@ Emits a compile error on parse failure.
 | `Visibility`   | `pub``pub(crate)`Or inherited                |
 | `Signature`    | A function signature                         |
 | `Fields`       | Named, unnamed, or unit fields of a struct   |
-| `Variant`      | An enum variant                              |
+| `Variant`      | An enum [variant](/glossary/)                              |
 | `GenericParam` | A generic type or lifetime parameter         |
-| `WhereClause`  | A where clause                               |
+| `WhereClause`  | A [where clause](/glossary/)                               |
 | `Path`         | A path like `std::collections::HashMap`      |
 
 </div>
@@ -1417,7 +1417,7 @@ macro_rules! debug_print {
 Derive macros are commonly used to generate builder patterns. The key decisions:
 
 - Should the builder use `Option<T>` for required fields or separate required/optional handling?
-- Should setters take ownership or borrow?
+- Should setters take [ownership](/glossary/) or [borrow](/glossary/)?
 - Should the builder be generic over error types?
 
 The most ergonomic pattern uses `Option<T>` for all fields and returns `Result<T, E>` from
@@ -1631,7 +1631,7 @@ Names that include parts of the input.
 | `line!`          | Current line number                                           |
 | `column!`        | Current column number                                         |
 | `module_path!`   | Current module path                                           |
-| `thread_local!`  | Declare a thread-local static                                 |
+| `thread_local!`  | Declare a [thread](/glossary/)-local static                                 |
 | `matches!`       | Match an expression against a pattern                         |
 
 </div>
@@ -1693,7 +1693,7 @@ linked above.
 
 ## Intuition
 
-Macros are Rust's compile-time code generators. Think of them as copy-paste with intelligence: you write a pattern once, and the compiler expands it into the full code wherever you use it. Declarative macros (macro_rules!) are like templates: they match token patterns and produce new tokens. Procedural macros are like mini-programs that run during compilation and can inspect types and generate arbitrary code. Macros solve the "variadic arguments" problem (println! takes any number of arguments) and eliminate boilerplate (derive macros generate trait implementations automatically).
+Macros are Rust's compile-time code generators. Think of them as [copy](/glossary/)-paste with intelligence: you write a pattern once, and the compiler expands it into the full code wherever you use it. Declarative macros (macro_rules!) are like templates: they match token patterns and produce new tokens. Procedural macros are like mini-programs that run during compilation and can inspect types and generate arbitrary code. Macros solve the "variadic arguments" problem (println! takes any number of arguments) and eliminate boilerplate (derive macros generate trait implementations automatically).
 
 import { Citation } from "@components/Citations.astro"
 

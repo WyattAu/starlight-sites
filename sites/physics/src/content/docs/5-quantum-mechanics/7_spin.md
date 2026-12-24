@@ -32,11 +32,11 @@ answered wrong, and it is not a formality: the sign change is measurable.
 
 ## Motivation: spin is where the algebra has to be enough
 
-The angular momentum page argued that the algebra, not the geometry, is the
+The [angular momentum](/glossary/) page argued that the algebra, not the geometry, is the
 physics. Spin is where that claim stops being a slogan, because the geometric
 route is unavailable.
 
-For orbital angular momentum there is an object to rotate:
+For orbital angular [momentum](/glossary/) there is an object to rotate:
 $\hat{\mathbf{L}} = \hat{\mathbf{r}} \times \hat{\mathbf{p}}$. For spin there is
 no such object -- an electron is not a spinning ball, and the naive picture
 fails twice over. Treating the electron as a sphere of radius

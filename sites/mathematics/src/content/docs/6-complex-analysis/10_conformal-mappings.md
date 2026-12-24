@@ -19,13 +19,13 @@ description: "An analytic function is at if . A conformal Mapping preserves angl
 
 ### 10.1 Definition
 
-**Definition.** An analytic function $f$ is **conformal** at $z_0$ if $f"(z_0) \neq 0$. A conformal
+**Definition.** An analytic [function](/glossary/) $f$ is **conformal** at $z_0$ if $f"(z_0) \neq 0$. A conformal
 Mapping preserves angles (both magnitude and orientation) between curves.
 
 ### 10.2 Geometric Interpretation
 
 If $f'(z_0) = re^{i\theta}$ Then near $z_0$ the mapping $f$ acts as a rotation by $\theta$ followed
-by a scaling by $r$. The Jacobian determinant is $|f'(z_0)|^2 \gt 0$ So orientation is preserved.
+by a scaling by $r$. The Jacobian [determinant](/glossary/) is $|f'(z_0)|^2 \gt 0$ So orientation is preserved.
 
 ### 10.3 Common Conformal Mappings
 
@@ -75,7 +75,7 @@ $$
 
 ## Proofs
 
-The subject's theorems divide into the ones proved by a derivative computation
+The subject's theorems divide into the ones proved by a [derivative](/glossary/) computation
 (conformality, Möbius maps circles to circles) and the ones proved by
 constructing an explicit map and invoking uniqueness (the cross-ratio results).
 Both techniques are shown.
@@ -84,8 +84,8 @@ Both techniques are shown.
 preserves angles and orientation at $z_0$.
 
 *Proof.* Write $f'(z_0) = re^{i\theta}$ with $r = |f'(z_0)| > 0$. A curve
-$\gamma(t)$ through $z_0$ with tangent vector $\gamma'(0) = v$ maps to the curve
-$f \circ \gamma$, whose derivative at $0$ is, by the chain rule,
+$\gamma(t)$ through $z_0$ with tangent [vector](/glossary/) $\gamma'(0) = v$ maps to the curve
+$f \circ \gamma$, whose derivative at $0$ is, by the [chain rule](/glossary/),
 
 $$
 (f \circ \gamma)'(0) = f'(z_0)\,\gamma'(0) = r e^{i\theta} v.
@@ -174,7 +174,7 @@ to $w$; the cross-ratio is the coordinate of $z$ in the canonical
 normalisation, and that is the computation every "find the Möbius map" exercise
 performs.
 
-**The Riemann mapping theorem**; every simply connected domain strictly
+**The Riemann mapping theorem**; every simply connected [domain](/glossary/) strictly
 smaller than $\mathbb{C}$ is conformally equivalent to the unit disc; is stated
 on this page and quoted: its proof is a genuinely deep existence argument
 (Normal families + the Dirichlet principle, or via Green's functions), carried

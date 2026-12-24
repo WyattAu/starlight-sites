@@ -28,7 +28,7 @@ Virtualization lets **one physical machine act as many** by sharing hardware res
 
 **Type 1 vs Type 2 intuition:** A Type 1 hypervisor runs directly on hardware (like a mini-OS managing VMs). A Type 2 hypervisor runs as an application on top of a host OS. Type 1 is faster (no OS layer in between) but less flexible. Type 2 is easier to install and manage but adds a full OS of overhead.
 
-**Container vs VM intuition:** VMs emulate entire hardware stacks, each VM runs its own OS kernel. Containers share the host OS kernel but isolate processes, files, and networking. Containers are lighter (start in milliseconds, use less memory) but offer weaker isolation (shared kernel = larger attack surface). Use VMs for strong isolation; use containers for lightweight deployment.
+**Container vs VM intuition:** VMs emulate entire hardware stacks, each VM runs its own OS kernel. Containers share the host OS kernel but isolate processes, files, and networking. Containers are lighter (start in milliseconds, use less memory) but offer weaker [isolation](/glossary/) (shared kernel = larger attack surface). Use VMs for strong isolation; use containers for lightweight deployment.
 
 ### 8.1 Hypervisor Types
 
@@ -91,7 +91,7 @@ clusters.
 
 <div class="table-wrap">
 
-| Technology   | Abstraction level | Isolation strength | Overhead | Use case                |
+| Technology   | [Abstraction](/glossary/) level | Isolation strength | Overhead | Use case                |
 | ------------ | ----------------- | ------------------ | -------- | ----------------------- |
 | Type 1 hyper | Hardware          | Strong (HW-level)  | Low      | Server virtualisation   |
 | Type 2 hyper | OS                | Moderate           | Higher   | Development/testing     |
@@ -110,7 +110,7 @@ clusters.
 - **Forgetting that CPU virtualization includes more than just instructions.** Timer interrupts,
   APIC virtualisation, and VMCS (VMX controls) must all be handled correctly for performance.
 - **Thinking nested virtualization is always supported.** Running a hypervisor inside a VM requires
-  nested VT-x/AMD-V support, which adds significant complexity and performance overhead.
+  nested VT-x/AMD-V support, which adds significant [complexity](/glossary/) and performance overhead.
 
 ### 8.7 Worked Examples
 
@@ -119,7 +119,7 @@ RAM and 16 physical cores. Estimate the memory overhead.
 
 **Solution.** Each VM reserves 4 GB (total 40 GB). The hypervisor itself uses ~1 GB. Additional
 overhead: shadow page tables (~200 MB per VM), device emulation state (~100 MB per VM). Total
-overhead: $40 + 1 + 10 \times 0.3 = 44$ GB. Remaining for host cache and I/O: 20 GB. With EPT
+overhead: $40 + 1 + 10 \times 0.3 = 44$ GB. Remaining for host [cache](/glossary/) and I/O: 20 GB. With EPT
 hardware support, the shadow page table overhead is eliminated. $\blacksquare$
 
 **Problem 2.** Design a container strategy for a microservice with 12 services. Each service needs
@@ -132,7 +132,7 @@ hardware support, the shadow page table overhead is eliminated. $\blacksquare$
 - **Cloud computing:** AWS Nitro uses custom hardware (Nitro cards) to offload virtualisation
   overhead, achieving bare-metal performance for VMs. Google Cloud uses KVM-based virtualisation
   with and without nested containers via gVisor.
-- **Edge computing:** Lightweight virtualisation (Firecracker by AWS) runs micro-VMs for serverless
+- **[Edge](/glossary/) computing:** Lightweight virtualisation (Firecracker by AWS) runs micro-VMs for serverless
   functions (Lambda, Fargate), combining VM isolation with container-like startup times.
 - **DevOps pipelines:** CI/CD systems (GitHub Actions, GitLab CI) use container executors for
   reproducible build environments. Each job runs in an isolated container with pinned dependencies.

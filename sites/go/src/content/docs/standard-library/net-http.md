@@ -20,7 +20,7 @@ description: "Go' s package provides everything needed to build HTTP servers and
 
 ## Introduction
 
-Go's `net/http` package provides everything needed to build HTTP servers and clients. It ships With
+Go's `net/http` [package](/glossary/) provides everything needed to build HTTP servers and clients. It ships With
 the standard library -- no frameworks, no external dependencies. For most services, `net/http` Is
 sufficient on its own or with minimal layering.
 
@@ -51,17 +51,17 @@ func main() {
 - The second argument to `ListenAndServe` is an `http.Handler`. When `nil`the default
   `http.DefaultServeMux` is used.
 - `ListenAndServe` blocks until an error occurs (e.g., port already in use).
-- The address string uses the form `host:port` (`":8080"` binds to all interfaces).
+- The address [string](/glossary/) uses the form `host:port` (`":8080"` binds to all interfaces).
 
 ### Handler Signature
 
-Every HTTP handler has the same signature:
+Every HTTP [handler](/glossary/) has the same signature:
 
 ```go
 func(w http.ResponseWriter, r *http.Request)
 ```
 
-- `http.ResponseWriter` is an interface for writing the response: status code, headers, and body.
+- `http.ResponseWriter` is an [interface](/glossary/) for writing the response: status code, headers, and body.
 - `*http.Request` contains all information about the incoming request.
 
 ### http.Handler Interface
@@ -82,7 +82,7 @@ func main() {
 }
 ```
 
-- `http.HandleFunc` registers a function -- `http.Handle` registers a value implementing
+- `http.HandleFunc` registers a [function](/glossary/) -- `http.Handle` registers a value implementing
   `http.Handler`.
 - `http.HandlerFunc` is an adapter that turns an ordinary function into an `http.Handler`.
 
@@ -257,7 +257,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 
 ### Default ServeMux
 
-`http.ServeMux` is Go's built-in router. It uses longest-prefix matching:
+`http.ServeMux` is Go's built-in [router](/glossary/). It uses longest-prefix matching:
 
 ```go
 func main() {
@@ -334,7 +334,7 @@ func main() {
 
 ## Middleware
 
-Middleware is a function that takes an `http.Handler` and returns an `http.Handler`. It wraps The
+[Middleware](/glossary/) is a function that takes an `http.Handler` and returns an `http.Handler`. It wraps The
 handler to add pre/post-processing logic.
 
 ### Middleware Pattern
@@ -536,12 +536,12 @@ Returns. The `context.WithTimeout` ensures shutdown does not hang indefinitely.
 
 </div>
 
-Without these timeouts, a slow client can hold a goroutine indefinitely, eventually exhausting
+Without these timeouts, a slow client can hold a [goroutine](/glossary/) indefinitely, eventually exhausting
 Server resources.
 
 ### Context Propagation
 
-Use `r.Context()` to get a request-scoped context for downstream operations:
+Use `r.Context()` to get a request-scoped [context](/glossary/) for downstream operations:
 
 ```go
 func handler(w http.ResponseWriter, r *http.Request) {
@@ -568,7 +568,7 @@ Downstream operations.
 
 **HTTP handlers are stateless functions:** Think of each HTTP request as a customer walking into a restaurant. The handler is the waiter, it takes the order (request), brings the food (response), and moves on to the next customer. The waiter doesn't remember previous customers (stateless), so each request must contain all the information needed to process it.
 
-**Why it matters:** Go's net/http is the foundation for web services, APIs, and microservices. Understanding handlers, middleware, routing, and context propagation is essential for building production-ready HTTP servers. The standard library is powerful enough that many teams don't need external frameworks.
+**Why it matters:** Go's [net/http](/glossary/) is the foundation for web services, APIs, and microservices. Understanding handlers, middleware, routing, and context propagation is essential for building production-ready HTTP servers. The standard library is powerful enough that many teams don't need external frameworks.
 
 **The key insight:** Middleware is just function composition, each middleware wraps the next handler, adding pre/post-processing. The request flows inward through the middleware chain, and the response flows back outward.
 

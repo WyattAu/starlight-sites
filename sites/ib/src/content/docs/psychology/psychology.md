@@ -17,18 +17,18 @@ description: "IB Psychology is a Group 3 subject (Individuals and Societies) tha
 
 ## What Is IB Psychology?
 
-IB Psychology is a Group 3 subject (Individuals and Societies) that examines how biological,
+IB [Psychology](/glossary/) is a Group 3 subject (Individuals and Societies) that examines how biological,
 cognitive, and sociocultural factors interact to shape human behaviour and mental processes. The
 course is grounded in empirical research and requires students to evaluate theories and studies
 using critical thinking, ethical reasoning, and an understanding of research methodology.
 
-The course is offered at both Standard Level (SL) and Higher Level (HL). HL students study
+The course is offered at both [Standard Level (SL)](/glossary/) and [Higher Level (HL)](/glossary/). HL students study
 additional content, including an extension unit and an additional assessment paper.
 
 ## The Levels of Analysis
 
 IB Psychology is organised around four levels of analysis (LOAs). Each LOA provides a distinct lens
-through which behaviour can be explained. A core principle of the course is that no single level
+through which behaviour can be explained. A [core](/glossary/) principle of the course is that no single level
 provides a complete explanation; behaviour is the product of interacting biological, cognitive, and
 sociocultural factors.
 

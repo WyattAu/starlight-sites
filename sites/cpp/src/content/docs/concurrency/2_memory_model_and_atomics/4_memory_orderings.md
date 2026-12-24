@@ -356,7 +356,7 @@ Multi-core systems.
 
 <div class="table-wrap">
 
-| Operation       | x86                  | ARMv8            | POWER8                    | Compiler Barrier Only |
+| Operation       | x86                  | ARMv8            | POWER8                    | [Compiler](/glossary/) Barrier Only |
 | --------------- | -------------------- | ---------------- | ------------------------- | --------------------- |
 | `relaxed` load  | `mov`                | `ldar`           | `ld`                      | No                    |
 | `relaxed` store | `mov`                | `stlr`           | `st`                      | No                    |
@@ -446,7 +446,7 @@ A release fence `F` synchronizes-with an acquire fence `G` if:
 
 1. There exists an atomic store `A` sequenced-before `F`.
 2. There exists an atomic load `B` sequenced-after `G`.
-3. `A` stores to the same atomic variable `X` that `B` loads from.
+3. `A` stores to the same atomic [variable](/glossary/) `X` that `B` loads from.
 4. `B` reads the value written by `A` or a value written after `A` in the modification order of `X`.
 
 This is more complex than direct acquire/release on atomic operations and is why fences are

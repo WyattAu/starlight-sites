@@ -5,7 +5,7 @@ description: "This section provides study materials and resources for 1_function
 date: 2026-01-01T00:00:00Z
 ---
 
-This section provides study materials and resources for 1_function_mechanics. If 1_function_mechanics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section provides study materials and resources for 1_[function](/glossary/)_mechanics. If 1_function_mechanics feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # 1_function_mechanics
 

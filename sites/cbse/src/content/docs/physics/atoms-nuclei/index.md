@@ -232,7 +232,7 @@ $$
 
 ## Intuition
 
-Atoms are tiny solar systems where electrons orbit the nucleus in quantized energy levels. When an electron jumps between levels, it emits or absorbs a photon with energy exactly equal to the gap -- this is why atoms produce discrete spectral lines rather than a continuous rainbow. The nucleus holds protons and neutrons together with the strong nuclear force, and the mass defect tells you how much energy is locked in that bond. Radioactive decay is random at the individual atom level but predictable in bulk: the half-life tells you how long it takes for half the atoms to decay, regardless of how many you start with.
+Atoms are tiny solar systems where electrons orbit the nucleus in quantized energy levels. When an electron jumps between levels, it emits or absorbs a photon with energy exactly equal to the gap -- this is why atoms produce discrete spectral lines rather than a continuous rainbow. The nucleus holds protons and neutrons together with the strong nuclear force, and the mass defect tells you how much energy is locked in that [bond](/glossary/). Radioactive decay is random at the individual atom level but predictable in bulk: the half-life tells you how long it takes for half the atoms to decay, regardless of how many you start with.
 
 ## Common Mistakes
 

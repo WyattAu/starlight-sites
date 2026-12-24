@@ -81,7 +81,7 @@ $$
 
 **Half-life:** $t_{1/2} = \frac{\ln 2}{k} = \frac{0.693}{k}$
 
-The half-life is **independent** of initial concentration.
+The half-life is **independent** of initial [concentration](/glossary/).
 
 **Example 1:** Radioactive decay of ${}^{14}\text{C}$ has $t_{1/2} = 5730$ years. What fraction
 remains after 10000 years?
@@ -154,13 +154,13 @@ Assume a reaction order, plot the corresponding linearized form:
 
 ### 4.1 Temperature Dependence of Rate Constants
 
-**Theorem 1 (Arrhenius Equation):**
+**Theorem 1 ([Arrhenius Equation](/glossary/)):**
 
 $$
 k = A\,e^{-E_a/RT}
 $$
 
-where $A$ is the pre-exponential (frequency) factor and $E_a$ is the activation energy.
+where $A$ is the pre-exponential (frequency) factor and $E_a$ is the [activation energy](/glossary/).
 
 Logarithmic form:
 
@@ -201,7 +201,7 @@ $$
 
 ### 5.1 Basic Collision Theory
 
-**Theorem 2 (Collision Theory Rate Constant):**
+**Theorem 2 ([Collision Theory](/glossary/) Rate Constant):**
 
 $$
 k = \sigma\,N_A\,\langle v_r \rangle\,e^{-E_a/RT}
@@ -210,7 +210,7 @@ $$
 where $\sigma = \pi(d_A + d_B)^2$ is the collision cross-section and $\langle v_r \rangle$ is the
 relative mean speed.
 
-The mean relative speed from kinetic theory:
+The mean relative speed from kinetic [theory](/glossary/):
 
 $$
 \langle v_r \rangle = \sqrt{\frac{8k_BT}{\pi\mu}}
@@ -247,7 +247,7 @@ $$
 
 where $k_B$ is Boltzmann's constant, $h$ is Planck’s constant, $\Delta^{\ddagger} G^\circ$,
 $\Delta^{\ddagger} H^\circ$, and $\Delta^{\ddagger} S^\circ$ are the standard Gibbs energy,
-enthalpy, and entropy of activation.
+enthalpy, and [entropy](/glossary/) of activation.
 
 ### 6.3 Relation to Arrhenius Parameters
 
@@ -269,7 +269,7 @@ state (typical for bimolecular reactions).
 
 ### 7.1 Elementary Steps and Mechanisms
 
-**Definition 4 (Mechanism):** A reaction mechanism is a sequence of elementary steps that accounts
+**Definition 4 (Mechanism):** A [reaction mechanism](/glossary/) is a sequence of elementary steps that accounts
 for the overall stoichiometry and the observed rate law.
 
 **Theorem 4 (Rate-Determining Step):** If one elementary step is much slower than all others, the
@@ -348,7 +348,7 @@ $$
 
 Chain-branching reactions can lead to explosions (e.g., $\text{H}_2 + \text{O}_2$):
 
-- **Thermal explosion:** Exothermic reaction heats the system, increasing the rate exponentially.
+- **Thermal explosion:** [Exothermic](/glossary/) reaction heats the system, increasing the rate exponentially.
 - **Chain-branching explosion:** Each propagation step produces more radicals than it consumes.
 
 ## 9. Enzyme Kinetics
@@ -414,10 +414,10 @@ $$
 
 ### 10.1 Types of Catalysis
 
-- **Homogeneous catalysis:** Catalyst and reactants in the same phase.
+- **Homogeneous catalysis:** [Catalyst](/glossary/) and reactants in the same phase.
 - **Heterogeneous catalysis:** Catalyst in a different phase (in most cases solid catalyst,
   gaseous/liquid reactants). Involves adsorption, surface reaction, and desorption.
-- **Autocatalysis:** Product catalyzes its own formation (S-shaped kinetics).
+- **Autocatalysis:** Product catalyzes its own formation (S-shaped [kinetics](/glossary/)).
 
 ### 10.2 Langmuir-Hinshelwood Mechanism
 
@@ -545,7 +545,7 @@ intermediates. Can measure rate constants up to $\sim 10^{12}$ s$^{-1}$.
 5. **Confusing $K_M$ with $K_d$ (dissociation constant).** $K_M = (k_{-1} + k_2)/k_1$, not
    $k_{-1}/k_1$. **Fix:** $K_M = K_d$ only when $k_2 \ll k_{-1}$.
 6. **Misapplying Michaelis-Menten.** The equation assumes steady-state $[ES]$, not equilibrium, and
-   $[E]_0 \ll [S]$. **Fix:** When $[S]$ is comparable to $[E]_0$, use the full quadratic solution.
+   $[E]_0 \ll [S]$. **Fix:** When $[S]$ is comparable to $[E]_0$, use the full quadratic [solution](/glossary/).
 7. **Forgetting that the Eyring equation uses $\Delta^{\ddagger} H^\circ$, not $E_a$.**
    $E_a = \Delta^{\ddagger} H^\circ + RT$. **Fix:** For reactions in solution,
    $E_a \approx \Delta^{\ddagger} H^\circ$, but in the gas phase the $RT$ term matters at high
@@ -558,13 +558,13 @@ intermediates. Can measure rate constants up to $\sim 10^{12}$ s$^{-1}$.
 - **Arrhenius equation:** $k = A e^{-E_a/RT}$; activation energy from slope of $\ln k$ vs $1/T$.
 - **Collision theory:** $k = P\sigma N_A\langle v_r\rangle e^{-E_a/RT}$.
 - **Eyring equation:** $k = (k_B T/h)e^{-\Delta^{\ddagger}G^\circ/RT}$; connects kinetics to
-  thermodynamics.
+  [thermodynamics](/glossary/).
 - **Steady-state approximation:** $d[\text{intermediate}]/dt \approx 0$; simplifies complex
   mechanisms.
 - **Michaelis-Menten:** $v = V_{\max}[S]/(K_M + [S])$; Lineweaver-Burk plot for parameter
   extraction.
 - **Chain reactions:** Initiation, propagation, termination; chain length $\nu$.
-- **Enzyme inhibition:** Competitive, uncompetitive, noncompetitive effects on $K_M$ and $V_{\max}$.
+- **[Enzyme](/glossary/) inhibition:** Competitive, uncompetitive, noncompetitive effects on $K_M$ and $V_{\max}$.
 
 ## Worked Examples
 
@@ -678,11 +678,11 @@ sources:
 
 ## Physical Chemistry
 
-Physical chemistry examines the physical principles underlying chemical systems. It draws on mathematics and physics to explain why reactions occur, how fast they proceed, and what determines the stability of molecular structures. Core topics include thermodynamics, chemical kinetics, quantum mechanics, and spectroscopy.
+Physical chemistry examines the physical principles underlying chemical systems. It draws on mathematics and physics to explain why reactions occur, how fast they proceed, and what determines the stability of molecular structures. Core topics include [thermodynamics](/glossary/), chemical [kinetics](/glossary/), quantum mechanics, and spectroscopy.
 
 ## Key Concepts
 
-Thermodynamics describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), entropy ($S$), and Gibbs free energy ($G$). The relationship $\Delta G = \Delta H - T \Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Chemical kinetics, by contrast, concerns the rate at which reactions occur and the mechanisms by which they proceed.
+Thermodynamics describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), [entropy](/glossary/) ($S$), and [Gibbs free energy](/glossary/) ($G$). The relationship $\Delta G = \Delta H - T \Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Chemical kinetics, by contrast, concerns the rate at which reactions occur and the mechanisms by which they proceed.
 
 ## Worked Example: Calculating Gibbs Free Energy
 
@@ -701,7 +701,7 @@ University-level physical chemistry notes covering thermodynamics, kinetics, qua
 ## Topics Covered
 
 - **Thermodynamics**: Enthalpy, entropy, Gibbs free energy, phase equilibria
-- **Kinetics**: Rate laws, reaction mechanisms, catalysis, Arrhenius equation
+- **Kinetics**: Rate laws, reaction mechanisms, catalysis, [Arrhenius equation](/glossary/)
 - **Quantum Chemistry**: Wave functions, Schrodinger equation, molecular orbitals
 - **Spectroscopy**: IR, UV-Vis, NMR, mass spectrometry
 
@@ -738,7 +738,7 @@ Physical chemistry applies physics to chemical systems, asking why reactions hap
 2. **Practice regularly**: Physical chemistry requires active practice, not just reading
 3. **Work through derivations**: Practice deriving equations from first principles
 4. **Use mathematical tools**: Familiarise yourself with calculus and linear algebra techniques
-5. **Connect theory to experiment**: Relate theoretical concepts to experimental observations
+5. **Connect [theory](/glossary/) to experiment**: Relate theoretical concepts to experimental observations
 
 ## Common Mistakes
 
@@ -746,7 +746,7 @@ Physical chemistry applies physics to chemical systems, asking why reactions hap
 $\Delta G$ is the Gibbs free energy change under arbitrary conditions, while $\Delta G^\circ$ is the standard free energy change at defined standard states. The relationship $\Delta G = \Delta G^\circ + RT\ln Q$ connects them through the reaction quotient $Q$. At equilibrium ($Q = K$), $\Delta G = 0$ and $\Delta G^\circ = -RT\ln K$, but this does not mean $\Delta G = \Delta G^\circ$.
 
 **Mistake 2: Assuming the Arrhenius equation applies to all reactions**
-The Arrhenius equation $k = Ae^{-E_a/RT}$ assumes a single-step reaction with a well-defined activation energy. For multi-step mechanisms, the observed activation energy is an effective value that may not correspond to any single elementary step. Reactions with negative activation energies or complex temperature dependences require the Eyring equation from transition state theory.
+The Arrhenius equation $k = Ae^{-E_a/RT}$ assumes a single-step reaction with a well-defined [activation energy](/glossary/). For multi-step mechanisms, the observed activation energy is an effective value that may not correspond to any single elementary step. Reactions with negative activation energies or complex temperature dependences require the Eyring equation from transition state theory.
 
 **Mistake 3: Treating entropy as disorder without quantitative reasoning**
 Entropy is a quantitative thermodynamic quantity measured in $\text{J K}^{-1}$, not a qualitative measure of disorder. The entropy change $\Delta S = q_{\text{rev}}/T$ must be calculated from reversible heat transfer, not estimated from visual inspection. Students often predict sign errors by confusing the system entropy with the total (system + surroundings) entropy.
@@ -802,9 +802,9 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ### Example 1: First-Order Kinetics, Drug Degradation
 
-**Problem:** A drug degrades via first-order kinetics with $k = 2.5 \times 10^{-4}$ min$^{-1}$ at 25°C. If the initial concentration is 100 mg/L, how long does it take for the concentration to drop to 90 mg/L?
+**Problem:** A drug degrades via first-order [kinetics](/glossary/) with $k = 2.5 \times 10^{-4}$ min$^{-1}$ at 25°C. If the initial [concentration](/glossary/) is 100 mg/L, how long does it take for the concentration to drop to 90 mg/L?
 
-**Solution:**
+**[Solution](/glossary/):**
 
 For first-order kinetics: $[A] = [A]_0 e^{-kt}$
 
@@ -918,15 +918,15 @@ $$
 
 ## Intuition
 
-**Physical chemistry is the mathematical backbone of all chemistry:** It connects abstract thermodynamic quantities (entropy, free energy) to measurable quantities (temperature, pressure, voltage). Think of it as the "physics of chemical systems", applying energy conservation and statistical reasoning to molecules.
+**Physical chemistry is the mathematical backbone of all chemistry:** It connects abstract thermodynamic quantities ([entropy](/glossary/), free energy) to measurable quantities (temperature, pressure, voltage). Think of it as the "physics of chemical systems", applying energy conservation and statistical reasoning to molecules.
 
-**Why it matters:** Physical chemistry principles underpin battery design, refrigeration, atmospheric chemistry, and pharmaceutical stability. Without understanding Gibbs free energy, you cannot predict whether a drug will degrade on the shelf.
+**Why it matters:** Physical chemistry principles underpin battery design, refrigeration, atmospheric chemistry, and pharmaceutical stability. Without understanding [Gibbs free energy](/glossary/), you cannot predict whether a drug will degrade on the shelf.
 
 **The key insight:** $\Delta G = \Delta H - T\Delta S$ is the single most important equation in chemistry, it determines spontaneity at constant temperature and pressure, unifying enthalpy and entropy into one decision rule.
 
 ## Cross-References
 
-- **[Quantum Chemistry](/1-physical-chemistry/quantum-chemistry/):** Detailed notes on quantum mechanics and molecular orbital theory.
+- **[Quantum Chemistry](/1-physical-chemistry/quantum-chemistry/):** Detailed notes on quantum mechanics and [molecular orbital theory](/glossary/).
 - **[Statistical Mechanics](/1-physical-chemistry/statistical-mechanics/):** Covers partition functions and thermodynamic properties from microscopic states.
 - **[Practice Chemical Kinetics](/1-physical-chemistry/practice-chemical-kinetics/):** Interactive practice problems covering rate laws and reaction mechanisms.
 
@@ -940,7 +940,7 @@ import PracticeProblem from "@components/PracticeProblem";
 ## Quantum Chemistry -- Practice Problems
 
 10 MCQ questions covering the Schrodinger equation, particle in a box, atomic orbitals, angular
-momentum, vibrational/rotational spectroscopy, and molecular orbital theory.
+momentum, vibrational/rotational spectroscopy, and [molecular orbital theory](/glossary/).
 
 ---
 
@@ -950,7 +950,7 @@ momentum, vibrational/rotational spectroscopy, and molecular orbital theory.
 
 **Problem:** For 1,3-butadiene (4 $\pi$ electrons), model the conjugated system as a particle in a box. The C-C bond length is 1.34 Å, and the box extends 0.5 Å beyond each end carbon. Calculate the wavelength of the HOMO→LUMO transition.
 
-**Solution:**
+**[Solution](/glossary/):**
 
 **Step 1:** Determine box length
 
@@ -1083,7 +1083,7 @@ $$
 
 **Why it matters:** Quantum chemistry explains why atoms bond, why metals conduct electricity, and why semiconductors have band gaps. Without it, modern electronics, solar cells, and LED technology would be impossible to design.
 
-**The key insight:** The Pauli exclusion principle, no two electrons can occupy the same quantum state, is why the periodic table has its structure and why matter takes up space.
+**The key insight:** The Pauli exclusion principle, no two electrons can occupy the same quantum state, is why the [periodic table](/glossary/) has its structure and why matter takes up space.
 
 ## Common Mistakes
 
@@ -1095,7 +1095,7 @@ $$
 
 ## Cross-References
 
-- **[Quantum Chemistry](/1-physical-chemistry/quantum-chemistry/):** Detailed notes on quantum mechanics, wave functions, and molecular orbital theory.
+- **[Quantum Chemistry](/1-physical-chemistry/quantum-chemistry/):** Detailed notes on quantum mechanics, wave functions, and molecular orbital [theory](/glossary/).
 - **[Statistical Mechanics](/1-physical-chemistry/statistical-mechanics/):** Covers partition functions and thermodynamic properties that connect to quantum energy levels.
 - **[Practice Physical Chemistry](/1-physical-chemistry/practice-physical-chemistry/):** Interactive practice problems covering quantum chemistry and statistical mechanics.
 
@@ -1146,7 +1146,7 @@ A. $U_{\text{vib}} \approx \frac{1}{2}N h\ u$ (essentially the zero-point energy
 - At $T \ll \Theta_{\text{vib}}$, most molecules are in the ground vibrational state ($v = 0$), so $U_{\text{vib}} \approx N\varepsilon_0 = N(h\ u/2)$. The classical equipartition prediction ($k_BT$ per vibrational mode) is not reached because the energy spacing $h\ u$ is much larger than $k_BT$. Only at $T \gg \Theta_{\text{vib}}$ does $U_{\text{vib}} \to Nk_BT$.
 *Difficulty: hard*
 
-**Q6. The Sackur-Tetrode equation gives the molar entropy of a monatomic ideal gas: $S_m = R\ln\left[\frac{e^{5/2} V}{N_A \Lambda^3}\right]$. What is the thermal de Broglie wavelength $\Lambda$?**
+**Q6. The Sackur-Tetrode equation gives the molar [entropy](/glossary/) of a monatomic ideal gas: $S_m = R\ln\left[\frac{e^{5/2} V}{N_A \Lambda^3}\right]$. What is the thermal de Broglie wavelength $\Lambda$?**
 
 A. $\Lambda = \frac{h}{\sqrt{2\pi m k_B T}}$
 
@@ -1185,7 +1185,7 @@ D. Maximum $S$ when $n = 1$ (single excitation)',
 
 **Q10. The equipartition theorem states that each quadratic degree of freedom contributes $\frac{1}{2}k_BT$ to the internal energy. For a diatomic gas at moderate temperatures (translational and rotational modes fully excited, vibrational modes frozen), what is $C_V$?**
 
-A. $C_V = \frac{5}{2}R$ per mole (3 translational + 2 rotational degrees of freedom)
+A. $C_V = \frac{5}{2}R$ per [mole](/glossary/) (3 translational + 2 rotational degrees of freedom)
 
 **Answer: A**
 - A diatomic molecule has 3 translational degrees of freedom (contributes $3/2 R$ to $C_V$), 2 rotational (linear molecule rotates about 2 axes, contributes $2 \times 1/2 R = R$), and 1 vibrational mode. At moderate temperatures ($T_{\text{rot}} \ll T \ll T_{\text{vib}}$), vibration is not excited. Total $C_V = 3/2 R + R = 5/2 R$. At very high $T$, vibration adds $R$ more (kinetic + potential), giving $7/2 R$.
@@ -1204,9 +1204,9 @@ D. e
 
 **Q4. The molar entropy of a perfect crystal at absolute zero is zero. This statement is:**
 
-A. the Third Law of Thermodynamics
+A. the Third Law of [Thermodynamics](/glossary/)
 B. the First Law of Thermodynamics
-C. Hess's Law
+C. [Hess's Law](/glossary/)
 D. Raoult's Law
 
 **Answer: A**
@@ -1400,7 +1400,7 @@ $$
 
 ### 4.1 The Schrödinger Equation in Spherical Coordinates
 
-For the hydrogen atom (reduced mass $\mu = m_e m_p/(m_e + m_p) \approx m_e$):
+For the hydrogen [atom](/glossary/) (reduced mass $\mu = m_e m_p/(m_e + m_p) \approx m_e$):
 
 $$
 \left[-\frac{\hbar^2}{2\mu}\nabla^2 - \frac{e^2}{4\pi\varepsilon_0 r}\right]\psi = E\psi
@@ -1668,7 +1668,7 @@ energy levels.
 ### 9.5 Polyatomic Molecular Orbitals
 
 **Definition 8 (Symmetry Adapted Linear Combinations):** For polyatomic molecules, symmetry-adapted
-linear combinations (SALCs) of atomic orbitals are constructed using group theory.
+linear combinations (SALCs) of atomic orbitals are constructed using group [theory](/glossary/).
 
 ## 10. Huckel Molecular Orbital Theory
 
@@ -1810,12 +1810,12 @@ where $E_0$ is the true ground state energy. This underpins the Hartree-Fock and
 ### Example 1: Calculating the Energy of a Hydrogen Atom
 
 **Problem:** Calculate the energy of the n=3 level of a hydrogen atom and the wavelength of the photon emitted in the transition n=3 to n=2.
-**Solution:** E_n = -13.6/n^2 eV. E_3 = -13.6/9 = -1.51 eV. E_2 = -13.6/4 = -3.40 eV. Delta E = E_3 - E_2 = -1.51 - (-3.40) = 1.89 eV. lambda = hc/Delta E = 1240 eV nm / 1.89 eV = 656 nm (in the visible range, H-alpha line).
+**[Solution](/glossary/):** E_n = -13.6/n^2 eV. E_3 = -13.6/9 = -1.51 eV. E_2 = -13.6/4 = -3.40 eV. Delta E = E_3 - E_2 = -1.51 - (-3.40) = 1.89 eV. lambda = hc/Delta E = 1240 eV nm / 1.89 eV = 656 nm (in the visible range, H-alpha line).
 
 ### Example 2: HOMO-LUMO Gap and MO Diagram
 
 **Problem:** For O2, the molecular orbital ordering has pi_2p below sigma_2p. What is the bond order, and is O2 paramagnetic?
-**Solution:** Electron configuration of O2 (12 electrons): sigma_2s^2 sigma_2s*^2 sigma_2p_z^2 pi_2p_x^2 pi_2p_y^2 pi_2p_x*^1 pi_2p_y*^1. Bond order = (1/2)(bonding - antibonding) = (1/2)(8 - 4) = 2. Since there are two unpaired electrons in the pi_2p* orbitals, O2 is paramagnetic.
+**Solution:** [Electron configuration](/glossary/) of O2 (12 electrons): sigma_2s^2 sigma_2s*^2 sigma_2p_z^2 pi_2p_x^2 pi_2p_y^2 pi_2p_x*^1 pi_2p_y*^1. Bond order = (1/2)(bonding - antibonding) = (1/2)(8 - 4) = 2. Since there are two unpaired electrons in the pi_2p* orbitals, O2 is paramagnetic.
 
 ### Example 3: Particle in a Box Energy Levels
 
@@ -1835,7 +1835,7 @@ $\blacksquare$
 
 ## Intuition
 
-Quantum chemistry reveals that electrons do not orbit nuclei like planets around a sun. Instead, they exist as probability clouds described by wavefunctions, regions of space where an electron is likely to be found. The particle-in-a-box model is the simplest illustration: confining a wave forces it to take specific shapes, just as a guitar string can only vibrate at certain frequencies. This quantization means electrons can only occupy specific energy levels, explaining why atoms emit light at discrete wavelengths rather than a continuous rainbow. The Schrodinger equation is the master equation that determines these allowed states. Molecular orbital theory extends this idea to molecules: when atoms combine, their atomic orbitals merge into molecular orbitals that span the entire molecule. Bonding orbitals lower the energy by concentrating electron density between nuclei, while antibonding orbitals raise it by placing a node between nuclei. The HOMO-LUMO gap determines how reactive a molecule is: a small gap means electrons are efficiently promoted, making the molecule more reactive and more likely to absorb visible light.
+Quantum chemistry reveals that electrons do not orbit nuclei like planets around a sun. Instead, they exist as probability clouds described by wavefunctions, regions of space where an electron is likely to be found. The particle-in-a-box model is the simplest illustration: confining a wave forces it to take specific shapes, just as a guitar string can only vibrate at certain frequencies. This quantization means electrons can only occupy specific energy levels, explaining why atoms emit light at discrete wavelengths rather than a continuous rainbow. The Schrodinger equation is the master equation that determines these allowed states. [Molecular orbital theory](/glossary/) extends this idea to molecules: when atoms combine, their atomic orbitals merge into molecular orbitals that span the entire molecule. Bonding orbitals lower the energy by concentrating electron density between nuclei, while antibonding orbitals raise it by placing a node between nuclei. The HOMO-LUMO gap determines how reactive a molecule is: a small gap means electrons are efficiently promoted, making the molecule more reactive and more likely to absorb visible light.
 
 ## Cross-References
 
@@ -1843,7 +1843,7 @@ Quantum chemistry reveals that electrons do not orbit nuclei like planets around
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Thermodynamics           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
+| [Thermodynamics](/glossary/)           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)             |
 | Spectroscopy (Organic)   | WyattsNotes | [View](/2-organic-chemistry/spectroscopy/)                       |
 | Quantum Mechanics        | WyattsNotes | [View](https://physics.wyattau.com/5-quantum-mechanics/flashcards-quantum-mechanics/)                    |
@@ -1887,7 +1887,7 @@ positions and momenta of all particles (or, in quantum mechanics, the quantum nu
 $E$, $T$, $P$).
 
 A single macrostate corresponds to a vast number of microstates. The number of microstates $W$ for a
-given macrostate is related to entropy:
+given macrostate is related to [entropy](/glossary/):
 
 $$
 S = k_B \ln W
@@ -2279,7 +2279,7 @@ to the average energy per particle.
 
 <div class="table-wrap">
 
-| Degree of Freedom           | Contribution to $U$ per mole |
+| Degree of Freedom           | Contribution to $U$ per [mole](/glossary/) |
 | --------------------------- | ----------------------------- |
 | Translation ($x, y, z$)    | $\frac{3}{2}RT$               |
 | Rotation (linear molecule) | $RT$                          |
@@ -2410,7 +2410,7 @@ leading to critical opalescence.
 ### Example 1: Calculating Entropy of an Ideal Gas
 
 **Problem:** Calculate the molar entropy of neon (Ne, monatomic, M = 20.18 g/mol) at 298 K and 1 atm using the Sackur-Tetrode equation.
-**Solution:** S = R[ln((2pi m k_B T/h^2)^(3/2) *(k_B T/P)* e^(5/2))]. With standard values, m = 20.18 x 10^-3 / 6.022e23 = 3.35 x 10^-26 kg. After substitution: S_m = 146.2 J K^-1 mol^-1 (literature value: 146.3 J K^-1 mol^-1).
+**[Solution](/glossary/):** S = R[ln((2pi m k_B T/h^2)^(3/2) *(k_B T/P)* e^(5/2))]. With standard values, m = 20.18 x 10^-3 / 6.022e23 = 3.35 x 10^-26 kg. After substitution: S_m = 146.2 J K^-1 mol^-1 (literature value: 146.3 J K^-1 mol^-1).
 
 ### Example 2: Boltzmann Distribution for a Two-Level System
 
@@ -2443,7 +2443,7 @@ Statistical mechanics bridges the gap between individual atoms and the bulk prop
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Thermodynamics           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
+| [Thermodynamics](/glossary/)           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
 | Quantum Chemistry        | WyattsNotes | [View](/1-physical-chemistry/quantum-chemistry/)                  |
 | Solid-State Chemistry    | WyattsNotes | [View](/3-inorganic-chemistry/solid-state-chemistry/)              |
 | Statistical Mechanics, MIT 8.044 | MIT OCW | [View](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/) |
@@ -2537,7 +2537,7 @@ $$
 $$
 
 Equality holds only for reversible processes. This implies the existence of a state function $S$
-(entropy) such that:
+([entropy](/glossary/)) such that:
 
 $$
 dS \geq \frac{\delta q}{T}
@@ -2591,7 +2591,7 @@ $$
 
 ### 2.4 The Third Law
 
-**Theorem 3 (Third Law of Thermodynamics):** The entropy of a perfect crystal at absolute zero is zero:
+**Theorem 3 (Third Law of [Thermodynamics](/glossary/)):** The entropy of a perfect crystal at absolute zero is zero:
 
 $$
 \lim_{T \to 0} S = 0
@@ -2613,7 +2613,7 @@ $$
 dA = -S\,dT - P\,dV
 $$
 
-**Definition 3 (Gibbs Free Energy):**
+**Definition 3 ([Gibbs Free Energy](/glossary/)):**
 
 $$
 G = H - TS = U + PV - TS
@@ -2832,10 +2832,10 @@ $$
 
 ### 8.3 Le Chatelier's Principle
 
-**Definition 6 (Le Chatelier's Principle):** If a system at equilibrium is subjected to a disturbance,
+**Definition 6 ([Le Chatelier's Principle](/glossary/)):** If a system at equilibrium is subjected to a disturbance,
 the system shifts to partially counteract the change.
 
-- Increasing $T$ favors the endothermic direction.
+- Increasing $T$ favors the [endothermic](/glossary/) direction.
 - Increasing $P$ favors the direction with fewer moles of gas.
 - Adding a reactant shifts equilibrium toward products.
 
@@ -2843,7 +2843,7 @@ the system shifts to partially counteract the change.
 
 ### 9.1 Hess's Law
 
-**Theorem 8 (Hess's Law):** The enthalpy change for a reaction is independent of the pathway; it equals
+**Theorem 8 ([Hess's Law](/glossary/)):** The enthalpy change for a reaction is independent of the pathway; it equals
 the sum of enthalpy changes for any series of steps into which the reaction can be divided.
 
 $$
@@ -2894,13 +2894,13 @@ For a binary mixture: $n_A\,d\mu_A + n_B\,d\mu_B = 0$.
 
 ### 10.3 Chemical Potential of Real Solutions
 
-For a real solution, the chemical potential is:
+For a real [solution](/glossary/), the chemical potential is:
 
 $$
 \mu_i = \mu_i^\circ + RT\ln a_i = \mu_i^\circ + RT\ln(\gamma_i\,x_i)
 $$
 
-where $\gamma_i$ is the activity coefficient and $x_i$ is the mole fraction. For ideal solutions
+where $\gamma_i$ is the activity coefficient and $x_i$ is the [mole](/glossary/) fraction. For ideal solutions
 ($\gamma_i = 1$):
 
 $$
@@ -2984,7 +2984,7 @@ $$
    Use $dU = \delta q + \delta w$, not $dU = T\,dS + \ldots$ for irreversible processes.
 2. **Using $\Delta G < 0$ as the sole spontaneity criterion.** This only applies at constant $T$ and $P$.
    **Fix:** Use $dA < 0$ at constant $T$, $V$, or $dS > 0$ for isolated systems.
-3. **Ignoring the standard state.** $\Delta G^\circ$ and $K$ are related, but $\Delta G = \Delta G^\circ + RT\ln Q$,
+3. **Ignoring the [standard state](/glossary/).** $\Delta G^\circ$ and $K$ are related, but $\Delta G = \Delta G^\circ + RT\ln Q$,
    where $Q$ is the reaction quotient. **Fix:** Only at equilibrium does $\Delta G = 0$ and $Q = K$.
 4. **Assuming $\Delta H$ and $\Delta S$ are temperature-independent.** This is an approximation valid
    only over small temperature ranges. **Fix:** Use Kirchhoff's law or integrate $C_p$ data when
@@ -2992,9 +2992,9 @@ $$
 5. **Confusing intensive and extensive properties.** $G$ is extensive; $\mu = G/n$ is intensive. **Fix:**
    Always use molar quantities when comparing substances with different amounts.
 6. **Wrong sign in the Clausius-Clapeyron equation.** The negative sign appears because $\ln(P)$
-   decreases as $1/T$ increases for exothermic vaporization. **Fix:** Write it as
+   decreases as $1/T$ increases for [exothermic](/glossary/) vaporization. **Fix:** Write it as
    $\ln(P_2/P_1) = -(\Delta H/R)(1/T_2 - 1/T_1)$ and check units.
-7. **Applying the ideal gas law to phase equilibrium without correction.** The integrated
+7. **Applying the [ideal gas law](/glossary/) to phase equilibrium without correction.** The integrated
    Clausius-Clapeyron equation assumes $V_g \gg V_l$ and ideal gas behavior. **Fix:** Use fugacity
    corrections for high-pressure systems.
 
@@ -3045,7 +3045,7 @@ Thermodynamics tells us which processes can happen and how much energy they invo
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Chemical Kinetics        | WyattsNotes | [View](/1-physical-chemistry/chemical-kinetics/)                  |
+| Chemical [Kinetics](/glossary/)        | WyattsNotes | [View](/1-physical-chemistry/chemical-kinetics/)                  |
 | Quantum Chemistry        | WyattsNotes | [View](/1-physical-chemistry/quantum-chemistry/)                  |
 | Statistical Mechanics    | WyattsNotes | [View](/1-physical-chemistry/statistical-mechanics/)               |
 | Thermodynamics, MIT 5.60| MIT OCW     | [View](https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/) |
@@ -3108,11 +3108,11 @@ sources:
 
 ## Organic Chemistry
 
-Organic chemistry is the study of carbon-containing compounds and their reactions. It encompasses the identification, synthesis, and mechanistic analysis of molecules that form the basis of pharmaceuticals, polymers, natural products, and biological systems. Understanding organic chemistry requires fluency in reaction mechanisms, stereochemistry, and functional group interconversions.
+Organic chemistry is the study of carbon-containing compounds and their reactions. It encompasses the identification, synthesis, and mechanistic analysis of molecules that form the basis of pharmaceuticals, polymers, natural products, and biological systems. Understanding organic chemistry requires fluency in reaction mechanisms, [stereochemistry](/glossary/), and [functional group](/glossary/) interconversions.
 
 ## Key Concepts
 
-Organic reactions proceed through well-defined mechanisms involving the movement of electron pairs, conventionally represented by curved arrows. The major reaction types include nucleophilic substitution ($S_N1$ and $S_N2$), electrophilic addition, elimination (E1 and E2), and nucleophilic acyl substitution. Each mechanism is governed by factors such as substrate structure, solvent polarity, and the nature of the nucleophile or base.
+Organic reactions proceed through well-defined mechanisms involving the movement of electron pairs, conventionally represented by curved arrows. The major reaction types include [nucleophilic substitution](/glossary/) ($S_N1$ and $S_N2$), electrophilic addition, elimination (E1 and E2), and nucleophilic acyl substitution. Each mechanism is governed by factors such as substrate structure, [solvent](/glossary/) polarity, and the nature of the nucleophile or [base](/glossary/).
 
 ## Worked Example: The $S_N2$ Mechanism
 
@@ -3132,13 +3132,13 @@ University-level organic chemistry notes covering reaction mechanisms, functiona
 
 - **Reaction Mechanisms**: Nucleophilic substitution, elimination, addition, rearrangement
 - **Functional Groups**: Alcohols, aldehydes, ketones, carboxylic acids, amines
-- **Stereochemistry**: Chirality, enantiomers, diastereomers, optical activity
+- **Stereochemistry**: [Chirality](/glossary/), enantiomers, diastereomers, optical activity
 - **Spectroscopy**: NMR, IR, mass spectrometry for structure determination
 
 ## Prerequisites
 
 - General chemistry (first-year university level)
-- Physical chemistry (thermodynamics, kinetics)
+- Physical chemistry ([thermodynamics](/glossary/), [kinetics](/glossary/))
 - Basic spectroscopy principles
 
 ## How to Use These Notes
@@ -3167,7 +3167,7 @@ Organic chemistry is the chemistry of carbon compounds, which dominate because c
 2. **Practice regularly**: Organic chemistry requires active practice, not just reading
 3. **Draw mechanisms**: Practice drawing reaction mechanisms by hand
 4. **Use models**: Physical models help understand molecular geometry
-5. **Connect theory to practice**: Relate theoretical concepts to real-world applications
+5. **Connect [theory](/glossary/) to practice**: Relate theoretical concepts to real-world applications
 
 ## Common Mistakes
 
@@ -3178,7 +3178,7 @@ $S_N2$ reactions require a strong nucleophile, a primary or methyl substrate, an
 E2 elimination competes with $S_N2$ substitution, especially with strong, bulky bases like potassium tert-butoxide. Increasing the temperature or using a bulky base favours elimination over substitution. Students often assume that adding a nucleophile always gives substitution, ignoring the elimination pathway.
 
 **Mistake 3: Misidentifying the leaving group in acyl substitution**
-In nucleophilic acyl substitution, the leaving group is the group that departs from the tetrahedral intermediate. For acid chlorides, $\text{Cl}^-$ is the leaving group. For esters, the alkoxide $\text{RO}^-$ is the leaving group. Confusing which group leaves leads to incorrect product predictions in multi-step syntheses.
+In nucleophilic acyl substitution, the leaving group is the group that departs from the tetrahedral intermediate. For [acid](/glossary/) chlorides, $\text{Cl}^-$ is the leaving group. For esters, the alkoxide $\text{RO}^-$ is the leaving group. Confusing which group leaves leads to incorrect product predictions in multi-step syntheses.
 
 ## Cross-References
 
@@ -3217,9 +3217,9 @@ import PracticeProblem from "@components/PracticeProblem";
 (a) $(R)$-2-bromobutane + $\text{NaOCH}_3$ in $\text{CH}_3\text{OH}$
 (b) $(R)$-3-bromo-3-methylhexane + $\text{CH}_3\text{OH}$
 
-**Solution:**
+**[Solution](/glossary/):**
 
-**(a)** Substrate: secondary alkyl halide. Nucleophile: methoxide (strong). Solvent: methanol (polar protic).
+**(a)** Substrate: secondary alkyl halide. Nucleophile: methoxide (strong). [Solvent](/glossary/): methanol (polar protic).
 
 **Analysis:** Strong nucleophile + secondary substrate → **SN2 favored**
 
@@ -3238,7 +3238,7 @@ import PracticeProblem from "@components/PracticeProblem";
 | Substrate | $3^\circ > 2^\circ$ | $1^\circ > 2^\circ$ |
 | Nucleophile | Weak (H₂O, ROH) | Strong (⁻OH, ⁻OR) |
 | Solvent | Polar protic | Polar aprotic |
-| Stereochemistry | Racemization | Inversion |
+| [Stereochemistry](/glossary/) | Racemization | Inversion |
 
 ---
 
@@ -3248,7 +3248,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Solution:**
 
-**Target:** 2-methyl-2-pentanol (tertiary alcohol)
+**Target:** 2-methyl-2-pentanol (tertiary [alcohol](/glossary/))
 
 **Retrosynthesis:**
 $$
@@ -3278,22 +3278,22 @@ $$
 
 ### Example 3: IR Spectrum Interpretation
 
-**Problem:** A compound has the following IR absorptions: 3300 cm⁻¹ (broad), 2950 cm⁻¹, 1710 cm⁻¹ (strong), 1220 cm⁻¹. Identify the functional group.
+**Problem:** A compound has the following IR absorptions: 3300 cm⁻¹ (broad), 2950 cm⁻¹, 1710 cm⁻¹ (strong), 1220 cm⁻¹. Identify the [functional group](/glossary/).
 
 **Solution:**
 
 | Absorption (cm⁻¹) | Assignment |
 | ------------------- | ------------ |
-| 3300 (broad) | O-H stretch (carboxylic acid) |
+| 3300 (broad) | O-H stretch ([carboxylic acid](/glossary/)) |
 | 2950 | C-H stretch (sp³) |
 | 1710 (strong) | C=O stretch |
 | 1220 | C-O stretch |
 
-**Diagnostic pattern:** Broad O-H (2500-3300) + C=O (~1710) = **carboxylic acid**
+**Diagnostic pattern:** Broad O-H (2500-3300) + C=O (~1710) = **carboxylic [acid](/glossary/)**
 
 **Confirmation:** The broad O-H absorption spanning 2500-3300 cm⁻¹ is unique to carboxylic acids. Alcohols show O-H at 3200-3600 cm⁻¹ but lack the C=O. Ketones show C=O but lack the broad O-H.
 
-**Key insight:** IR spectroscopy identifies functional groups by their characteristic vibrations. Always look for diagnostic pairs: O-H + C=O (acid), N-H + C=O (amide), C=O alone (ketone/aldehyde/ester).
+**Key insight:** IR spectroscopy identifies functional groups by their characteristic vibrations. Always look for diagnostic pairs: O-H + C=O (acid), N-H + C=O (amide), C=O alone ([ketone](/glossary/)/[aldehyde](/glossary/)/[ester](/glossary/)).
 
 ---
 
@@ -3353,9 +3353,9 @@ chemistry. Select an option to check your answer and view the explanation.
 (b) 2-bromo-2-methylpropane + H₂O
 (c) (R)-2-bromopentane + NaCN in DMSO
 
-**Solution:**
+**[Solution](/glossary/):**
 
-**(a)** Primary substrate + strong nucleophile + polar protic solvent → **SN2**
+**(a)** Primary substrate + strong nucleophile + polar protic [solvent](/glossary/) → **SN2**
 
 Product: 1-ethoxybutane (inversion at primary carbon, but primary carbons are not stereogenic)
 
@@ -3374,8 +3374,8 @@ Product: (S)-2-cyanopentane (inversion of configuration from R to S)
 | Substrate | $1^\circ > 2^\circ \gg 3^\circ$ | $3^\circ > 2^\circ \gg 1^\circ$ |
 | Nucleophile | Strong (⁻OH, ⁻CN, ⁻OR) | Weak (H₂O, ROH) |
 | Solvent | Polar aprotic (DMSO, DMF) | Polar protic (H₂O, ROH) |
-| Stereochemistry | Inversion | Racemization |
-| Kinetics | Second-order: $k[\text{R-LG}][\text{Nu}^-]$ | First-order: $k[\text{R-LG}]$ |
+| [Stereochemistry](/glossary/) | Inversion | Racemization |
+| [Kinetics](/glossary/) | Second-order: $k[\text{R-LG}][\text{Nu}^-]$ | First-order: $k[\text{R-LG}]$ |
 
 ---
 
@@ -3387,10 +3387,10 @@ Product: (S)-2-cyanopentane (inversion of configuration from R to S)
 
 The substrate has two types of β-hydrogens:
 
-- C1 hydrogens (3 H's) → less substituted alkene (Hofmann)
+- C1 hydrogens (3 H's) → less substituted [alkene](/glossary/) (Hofmann)
 - C3 hydrogens (2 H's) → more substituted alkene (Zaitsev)
 
-**(a) NaOEt (small base):** Favors Zaitsev product (more substituted, more stable)
+**(a) NaOEt (small [base](/glossary/)):** Favors Zaitsev product (more substituted, more stable)
 
 Major product: **2-methyl-2-butene** (trisubstituted alkene)
 
@@ -3479,7 +3479,7 @@ $$
 ## Cross-References
 
 - **[Reaction Mechanisms](/2-organic-chemistry/reaction-mechanisms/):** Detailed notes on $S_N1$, $S_N2$, E1, and E2 mechanisms.
-- **[Structure and Bonding](/2-organic-chemistry/structure-and-bonding/):** Covers molecular orbital theory and stereochemistry concepts.
+- **[Structure and Bonding](/2-organic-chemistry/structure-and-bonding/):** Covers [molecular orbital theory](/glossary/) and stereochemistry concepts.
 - **[Practice Spectroscopy and Synthesis](/2-organic-chemistry/practice-spectroscopy-synthesis/):** Interactive practice problems covering NMR, IR, and multi-step synthesis.
 
 ---
@@ -3534,7 +3534,7 @@ retrosynthetic analysis. Select an option to check your answer and view the expl
 
 **Misidentifying IR absorption bands:** The O-H stretch (broad, 2500-3300 cm$^{-1}$) and N-H stretch (sharp, 3300-3500 cm$^{-1}$) can overlap. The C=O stretch (strong, 1700 cm$^{-1}$) is one of the most reliable bands. Do not confuse C-H stretches (just below 3000 cm$^{-1}$) with O-H stretches, the shape (broad vs sharp) is the key distinguishing feature.
 
-**Forgetting protecting group compatibility in multi-step synthesis:** Each protecting group has specific conditions for installation and removal. A THP ether is stable to base but labile to acid, if your next step requires acid, the protecting group will be removed prematurely. Always check that protecting group conditions are compatible with all reaction steps.
+**Forgetting protecting group compatibility in multi-step synthesis:** Each protecting group has specific conditions for installation and removal. A THP ether is stable to [base](/glossary/) but labile to [acid](/glossary/), if your next step requires acid, the protecting group will be removed prematurely. Always check that protecting group conditions are compatible with all reaction steps.
 
 ## Cross-References
 
@@ -3551,7 +3551,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Structure and Bonding -- Practice Problems
 
-10 MCQ questions covering hybridization, resonance, stereochemistry (R/S, E/Z), conformational
+10 MCQ questions covering hybridization, resonance, [stereochemistry](/glossary/) (R/S, E/Z), conformational
 analysis, and aromaticity. Select an option to check your answer and view the explanation.
 
 ---
@@ -3586,15 +3586,15 @@ analysis, and aromaticity. Select an option to check your answer and view the ex
 
 **Why it matters:** Drug companies must synthesise the correct enantiomer (mirror-image form) because the wrong one can cause birth defects (as happened with thalidomide). Stereochemistry is not academic, it has life-or-death consequences.
 
-**The key insight:** Chirality (handedness) matters because biological systems are chiral, enzymes and receptors distinguish between left-handed and right-handed molecules just as your left hand fits only the left glove.
+**The key insight:** [Chirality](/glossary/) (handedness) matters because biological systems are chiral, enzymes and receptors distinguish between left-handed and right-handed molecules just as your left hand fits only the left glove.
 
 ## Common Mistakes
 
 **Confusing E/Z with cis/trans nomenclature:** Cis/trans describes the relative position of identical groups on a double bond. E/Z uses Cahn-Ingold-Prelog priority rules and works for all cases, including when all four substituents are different. Always use E/Z when there are four different substituents, cis/trans becomes ambiguous.
 
-**Misapplying Markovnikov's rule:** Markovnikov's rule states that in HX addition to alkenes, H adds to the carbon with more H atoms. However, this fails for hydroboration-oxidation (anti-Markovnikov) and for additions involving carbocation rearrangements. Always consider whether rearrangements are possible before predicting the product.
+**Misapplying Markovnikov's rule:** Markovnikov's rule states that in HX addition to alkenes, H adds to the carbon with more H atoms. However, this fails for hydroboration-[oxidation](/glossary/) (anti-Markovnikov) and for additions involving carbocation rearrangements. Always consider whether rearrangements are possible before predicting the product.
 
-**Confusing resonance with tautomeric equilibrium:** Resonance structures differ only in electron placement, the nuclei stay in the same positions. Tautomers are structural isomers that differ in the position of a hydrogen atom and a double bond (keto-enol tautomerism). They are different molecules in equilibrium, not resonance contributors.
+**Confusing resonance with tautomeric equilibrium:** Resonance structures differ only in electron placement, the nuclei stay in the same positions. Tautomers are structural isomers that differ in the position of a hydrogen [atom](/glossary/) and a double bond (keto-enol tautomerism). They are different molecules in equilibrium, not resonance contributors.
 
 ## See Also
 
@@ -3620,7 +3620,7 @@ URL: https://chemistry.wyattau.com/2-organic-chemistry/reaction-mechanisms/
 
 ### 1.1 SN2 Mechanism
 
-**Definition 1 (S$\_\text{N}$2):** Bimolecular nucleophilic substitution, a single concerted step
+**Definition 1 (S$\_\text{N}$2):** Bimolecular [nucleophilic substitution](/glossary/), a single concerted step
 with backside attack.
 
 \text{Nu}^- + \text{R–LG} \to [\text{Nu}\cdots\text{R}\cdots\text{LG}]^{\ddagger} \to \text{Nu–R} + \text{LG}^-
@@ -3631,8 +3631,8 @@ v = k[\text{Nu}^-][\text{R–LG}]
 
 **Features:**
 
-- Second-order kinetics (depends on both nucleophile and substrate).
-- **Walden inversion** (complete inversion of stereochemistry).
+- Second-order [kinetics](/glossary/) (depends on both nucleophile and substrate).
+- **Walden inversion** (complete inversion of [stereochemistry](/glossary/)).
 - Rate: $\text{CH}_3 > \text{1°} > \text{2°} \gg \text{3°}$ (3° essentially inert to
   S$\_\text{N}$2).
 - Transition state: trigonal bipyramidal; the nucleophile and leaving group are at 180°.
@@ -3651,7 +3651,7 @@ v = k[\text{R–LG}]
 
 **Features:**
 
-- First-order kinetics (rate independent of nucleophile concentration).
+- First-order kinetics (rate independent of nucleophile [concentration](/glossary/)).
 - **Racemization** (with possible slight inversion due to ion pairing).
 - Rate: $\text{3°} > \text{2°} \gg \text{1°} > \text{CH}_3$.
 - Favored by polar protic solvents and good leaving groups.
@@ -3675,9 +3675,9 @@ Stabilized by:
 (to form a new bond). Measured by S$\_\text{N}$2 rate constants.
 
 **Definition 4 (Basicity):** The thermodynamic tendency to accept a proton. Measured by pK$_a$ of
-the conjugate acid.
+the conjugate [acid](/glossary/).
 
-**Theorem 4:** For the same atom, nucleophilicity roughly parallels basicity. Exceptions:
+**Theorem 4:** For the same [atom](/glossary/), nucleophilicity roughly parallels basicity. Exceptions:
 
 - $\text{I}^-$ is a better nucleophile than $\text{F}^-$ (polarizability outweighs basicity in
   protic solvents).
@@ -3686,7 +3686,7 @@ the conjugate acid.
 
 ### 1.5 Leaving Groups
 
-**Theorem 5 (Leaving Group Ability):** The weaker the base, the better the leaving group:
+**Theorem 5 (Leaving Group Ability):** The weaker the [base](/glossary/), the better the leaving group:
 
 \text{I}^- > \text{Br}^- > \text{Cl}^- > \text{F}^- > \text{OH}^- \gg \text{NH}_2^-
 
@@ -3715,7 +3715,7 @@ it $\text{H}_2\text{O}$.
 - Anti-periplanar geometry required (H and LG at 180° dihedral).
 - Rate: $v = k[\text{base}][\text{substrate}]$.
 - Strong bases favor E2; bulky bases (e.g., $t$-BuOK) favor E2 over S$\_\text{N}$2.
-- **Zaitsev's rule:** The more substituted alkene is the major product.
+- **Zaitsev's rule:** The more substituted [alkene](/glossary/) is the major product.
 
 ### 2.2 E1 Mechanism
 
@@ -3747,7 +3747,7 @@ Favored when the leaving group is poor but the $\alpha$-H is acidic (e.g., carbo
 | ---------------- | ------------------ | ------------------- | ---------------- | ------------- |
 | Substrate        | 1°, CH$_3$         | 3°, 2° (bulky base) | 3°, 2°           | 3°, 2°        |
 | Base/Nucleophile | Strong nucleophile | Strong, bulky base  | Weak nucleophile | Weak base     |
-| Solvent          | Polar aprotic      | Both                | Polar protic     | Polar protic  |
+| [Solvent](/glossary/)          | Polar aprotic      | Both                | Polar protic     | Polar protic  |
 | Stereochemistry  | Inversion          | Anti-periplanar     | Racemization     | Often Zaitsev |
 
 </div>
@@ -4003,7 +4003,7 @@ No regioselectivity; products are in most cases mixtures.
 ### Example 1: Predicting SN1 vs SN2 Outcome
 
 **Problem:** Predict the mechanism and product when (1-bromo-1-methylpropyl)benzene reacts with NaCN
-in ethanol. The substrate is a tertiary benzylic halide. **Solution:** The tertiary benzylic carbon
+in ethanol. The substrate is a tertiary benzylic halide. **[Solution](/glossary/):** The tertiary benzylic carbon
 stabilises the carbocation through resonance with the benzene ring. SN1 is strongly favoured over
 SN2 (steric hindrance from the benzene ring and three alkyl groups). The carbocation is stabilised,
 leading to a racemic product (if the nucleophile attacks from both faces). Product:
@@ -4012,9 +4012,9 @@ leading to a racemic product (if the nucleophile attacks from both faces). Produ
 ### Example 2: Diels-Alder Regioselectivity
 
 **Problem:** Predict the product of the Diels-Alder reaction between 1,3-butadiene and methyl vinyl
-ketone (MVK). Include regiochemistry. **Solution:** MVK is an electron-deficient dienophile. The
+[ketone](/glossary/) (MVK). Include regiochemistry. **Solution:** MVK is an electron-deficient dienophile. The
 diene (butadiene) is electron-rich. The endo transition state is favoured (Alder endo rule).
-Regiochemistry: the carbonyl group ends up ortho to the newly formed double bond in the cyclohexene
+Regiochemistry: the [carbonyl group](/glossary/) ends up ortho to the newly formed double bond in the cyclohexene
 product. Product: 4-acetylcyclohexene (endo). The reaction proceeds thermally [4+2] suprafacially.
 
 ### Example 3: Predicting E2 vs SN2 Competition
@@ -4078,7 +4078,7 @@ A = \varepsilon\,c\,l = \log_{10}\left(\frac{I_0}{I}\right)
 $$
 
 where $A$ is absorbance (unitless), $\varepsilon$ is the molar extinction coefficient (M$^{-1}$cm$^{-1}$),
-$c$ is concentration (M), and $l$ is path length (cm).
+$c$ is [concentration](/glossary/) (M), and $l$ is path length (cm).
 
 **Transmittance:** $T = I/I_0 = 10^{-A}$
 
@@ -4130,8 +4130,8 @@ $\blacksquare$
 ### 1.4 Applications
 
 - Determining concentration (via Beer-Lambert).
-- Monitoring reaction progress (kinetics).
-- Protein quantification ($\lambda = 280$ nm for aromatic amino acids).
+- Monitoring reaction progress ([kinetics](/glossary/)).
+- [Protein](/glossary/) quantification ($\lambda = 280$ nm for aromatic amino acids).
 - Color and dyes (conjugated systems absorbing visible light).
 
 ## 2. Infrared Spectroscopy
@@ -4155,16 +4155,16 @@ where $k$ is the force constant (N/m) and $\mu = \frac{m_1 m_2}{m_1 + m_2}$ is t
 
 | Bond Type          | Range (cm$^{-1}$) | Intensity |
 | ------------------ | ----------------- | --------- |
-| O–H (alcohol)      | 3200–3600         | Broad     |
+| O–H ([alcohol](/glossary/))      | 3200–3600         | Broad     |
 | N–H                | 3300–3500         | Medium    |
 | C–H (sp$^3$)      | 2850–3000         | Strong    |
 | C–H (sp$^2$)       | 3000–3100         | Medium    |
 | C–H (sp)           | 3300              | Strong    |
 | C≡N                | 2210–2260         | Strong    |
 | C≡C                | 2100–2260         | Variable  |
-| C=O (aldehyde)     | 1720–1740         | Strong    |
-| C=O (ketone)       | 1705–1725         | Strong    |
-| C=O (ester)        | 1735–1750         | Strong    |
+| C=O ([aldehyde](/glossary/))     | 1720–1740         | Strong    |
+| C=O ([ketone](/glossary/))       | 1705–1725         | Strong    |
+| C=O ([ester](/glossary/))        | 1735–1750         | Strong    |
 | C=O (amide)        | 1640–1690         | Strong    |
 | C=C                | 1620–1680         | Variable  |
 | C–O                | 1000–1300         | Strong    |
@@ -4227,7 +4227,7 @@ $$
 | Vinylic                        | 4.5–6.5         |
 | Aromatic                       | 6.5–8.0         |
 | Aldehyde                       | 9.0–10.0        |
-| Carboxylic acid                | 10.0–13.0       |
+| [Carboxylic acid](/glossary/)                | 10.0–13.0       |
 
 </div>
 
@@ -4288,7 +4288,7 @@ arise:
 | R$_3$CH          | 25–50          |
 | C–O (alcohol)    | 50–90          |
 | C–O (ether)      | 60–80          |
-| C=C (alkene)     | 100–150        |
+| C=C ([alkene](/glossary/))     | 100–150        |
 | Aromatic         | 110–160        |
 | C=O              | 160–220        |
 | C≡N              | 115–150        |
@@ -4307,7 +4307,7 @@ to the carbon it is directly bonded to.
 connecting fragments through quaternary carbons.
 
 **Definition 7 (NOESY/ROESY):** Nuclear Overhauser Effect spectroscopy; reveals spatial proximity
-($< 5$ Å) rather than through-bond coupling. Essential for stereochemistry.
+($< 5$ Å) rather than through-bond coupling. Essential for [stereochemistry](/glossary/).
 
 ## 4. Mass Spectrometry
 
@@ -4353,7 +4353,7 @@ $$
 
 <div class="table-wrap">
 
-| Functional Group  | Characteristic Fragmentation                    |
+| [Functional Group](/glossary/)  | Characteristic Fragmentation                    |
 | ----------------- | ---------------------------------------------- |
 | Alcohols          | M – 18 (loss of H$_2$O), $\alpha$-cleavage     |
 | Aldehydes         | M – 1, M – 29 (CHO), McLafferty                |
@@ -4433,8 +4433,8 @@ $\blacksquare$
 2. **Ignoring coupling constants for stereochemistry.** $J$ values distinguish cis ($\sim 6$–12 Hz) from
    trans ($\sim 12$–18 Hz) alkenes and axial-axial ($\sim 8$–12 Hz) from other couplings in
    cyclohexanes. **Fix:** Always extract $J$ values from spectra.
-3. **Misinterpreting IR broadness.** A broad O–H stretch indicates hydrogen bonding (alcohol or acid);
-   a sharp O–H indicates free OH (dilute solution). **Fix:** Run spectra at different concentrations
+3. **Misinterpreting IR broadness.** A broad O–H stretch indicates hydrogen bonding (alcohol or [acid](/glossary/));
+   a sharp O–H indicates free OH (dilute [solution](/glossary/)). **Fix:** Run spectra at different concentrations
    to distinguish.
 4. **Wrong molecular ion in EI-MS.** EI is a hard ionization; the molecular ion may be absent for
    fragile molecules. **Fix:** Use CI, ESI, or soft ionization to find M$^+$.
@@ -4574,7 +4574,7 @@ $$
 
 <div class="table-wrap">
 
-| Hybridization | $s$ Character | C–C Bond Length (pm) | C–C Bond Energy (kJ/mol) |
+| Hybridization | $s$ Character | C–C Bond Length (pm) | C–C [Bond Energy](/glossary/) (kJ/mol) |
 | ------------- | ------------- | -------------------- | ------------------------ |
 | sp$^3$        | 25%           | 154                  | 347                      |
 | sp$^2$        | 33.3%         | 133                  | 614                      |
@@ -4586,7 +4586,7 @@ $$
 
 ### 2.1 Electron Pair Repulsion
 
-**Theorem 1 (VSEPR Theory):** Electron pairs around a central atom arrange to minimize repulsion:
+**Theorem 1 (VSEPR [Theory](/glossary/)):** Electron pairs around a central [atom](/glossary/) arrange to minimize repulsion:
 lone pair–lone pair > lone pair–bond pair > bond pair–bond pair.
 
 ### 2.2 Common Geometries
@@ -4733,7 +4733,7 @@ electron count but not $4n$).
 
 ### 6.1 Chirality
 
-**Definition 9 (Chirality):** A molecule is chiral if it is not superimposable on its mirror image.
+**Definition 9 ([Chirality](/glossary/)):** A molecule is chiral if it is not superimposable on its mirror image.
 A chiral center (stereocenter) is a carbon atom bonded to four different substituents.
 
 **Theorem 4 (Chirality):** A molecule with a single stereocenter exists as a pair of enantiomers
@@ -4769,7 +4769,7 @@ $$
 [\alpha] = \frac{\alpha_{\text{obs}}}{c \cdot l}
 $$
 
-where $\alpha_{\text{obs}}$ is the observed rotation (degrees), $c$ is concentration (g/mL), and $l$
+where $\alpha_{\text{obs}}$ is the observed rotation (degrees), $c$ is [concentration](/glossary/) (g/mL), and $l$
 is path length (dm).
 
 An enantiomeric mixture:
@@ -4784,7 +4784,7 @@ physical and chemical properties.
 - **Meso compounds:** Molecules with stereocenters that are achiral overall due to an internal plane
   of symmetry.
 
-**Example 2:** Tartaric acid has three stereoisomers: $(R,R)$, $(S,S)$ (enantiomers), and meso
+**Example 2:** Tartaric [acid](/glossary/) has three stereoisomers: $(R,R)$, $(S,S)$ (enantiomers), and meso
 (internally compensated, $[R,S]$ with a symmetry plane).
 
 $\blacksquare$
@@ -4796,7 +4796,7 @@ $\blacksquare$
 - Horizontal bonds projecting toward the viewer.
 - Vertical bonds projecting away from the viewer.
 
-To interchange two substituents: swap any two groups → invert stereochemistry.
+To interchange two substituents: swap any two groups → invert [stereochemistry](/glossary/).
 
 ## 7. Conformational Analysis
 
@@ -4949,7 +4949,7 @@ important for polar substituents near a reaction center.
 ### Example 1: Determining Molecular Geometry
 
 **Problem:** Predict the geometry and bond angle around the central carbon in CH3NO2 (nitromethane).
-**Solution:** The central carbon is sp3 hybridised (tetrahedral geometry for the C-H bonds,
+**[Solution](/glossary/):** The central carbon is sp3 hybridised (tetrahedral geometry for the C-H bonds,
 approximately 109.5 degrees). The nitrogen is sp2 hybridised with a formal positive charge. The two
 N-O bonds are equivalent due to resonance. The C-N bond length is shorter than a typical C-N single
 bond due to partial double bond character from resonance delocalisation.
@@ -5039,7 +5039,7 @@ reacting species. A synthon may or may not correspond to a real reagent.
 
 **Definition 4 (Synthetic Equivalent):** The actual reagent used to represent a synthon.
 
-**Example 1:** Disconnection of a secondary alcohol:
+**Example 1:** Disconnection of a secondary [alcohol](/glossary/):
 
 $$
 \text{R}–\text{CH(OH)}–\text{R}" \xRightarrow{\text{disconnect C–OH}} \text{RCHO} + \text{R}'\text{MgBr}
@@ -5073,10 +5073,10 @@ $\blacksquare$
 | -------- | ------------ | ------------------------------ |
 | R$^-$    | Nucleophile  | Grignard (RMgBr), organolithium |
 | R$^+$    | Electrophile | Alkyl halide (R–X)             |
-| $^-$ CH(OH)R | Nucleophile | Aldehyde (RCHO)               |
+| $^-$ CH(OH)R | Nucleophile | [Aldehyde](/glossary/) (RCHO)               |
 | $^+$ CHO  | Electrophile | Formyl cation equiv. (DMF, etc.) |
-| Ac$^-$   | Nucleophile  | Malonate ester, acetylide       |
-| Ac$^+$   | Electrophile | Acid chloride, acyl anhydride   |
+| Ac$^-$   | Nucleophile  | Malonate [ester](/glossary/), acetylide       |
+| Ac$^+$   | Electrophile | [Acid](/glossary/) chloride, acyl anhydride   |
 
 </div>
 
@@ -5084,7 +5084,7 @@ $\blacksquare$
 
 ### 2.1 Common Interconversions
 
-**Theorem 2 (FGI Map):** The major functional group interconversions:
+**Theorem 2 (FGI Map):** The major [functional group](/glossary/) interconversions:
 
 $$
 \text{Alkane} \xrightarrow{\text{X}_2/h\nu} \text{Alkyl halide} \xrightarrow{\text{NaOH}} \text{Alcohol} \xrightarrow{[\text{O}]} \text{Aldehyde} \xrightarrow{[\text{O}]} \text{Carboxylic acid}
@@ -5129,12 +5129,12 @@ $$
 | Transformation           | Reagent                    | Notes                    |
 | ------------------------ | -------------------------- | ------------------------ |
 | Primary alcohol → aldehyde | PCC, PDC, Swern            | Stops at aldehyde        |
-| Primary alcohol → acid    | Jones (CrO$_3$/H$_2$SO$_4$) | Full oxidation           |
-| Secondary alcohol → ketone | PCC, PDC, Jones           |                         |
-| Alkene → epoxide         | mCPBA                      | Stereospecific           |
+| Primary alcohol → acid    | Jones (CrO$_3$/H$_2$SO$_4$) | Full [oxidation](/glossary/)           |
+| Secondary alcohol → [ketone](/glossary/) | PCC, PDC, Jones           |                         |
+| [Alkene](/glossary/) → epoxide         | mCPBA                      | Stereospecific           |
 | Alkene → diol             | OsO$_4$/NMO or KMnO$_4$(cold) | cis-Diol               |
-| Alkyne → trans-alkene     | Na/NH$_3$(l)               | Birch-type reduction     |
-| Alkyne → cis-alkene       | H$_2$/Lindlar's catalyst   | Z-alkene                 |
+| [Alkyne](/glossary/) → trans-alkene     | Na/NH$_3$(l)               | Birch-type [reduction](/glossary/)     |
+| Alkyne → cis-alkene       | H$_2$/Lindlar's [catalyst](/glossary/)   | Z-alkene                 |
 
 </div>
 
@@ -5162,7 +5162,7 @@ its participation in a reaction, removable under conditions that do not affect o
 | TBDMS (TMS) ether   | TBDMSCl, imidazole  | TBAF or acid        |
 | THP ether           | DHP, acid           | Acid                |
 | Benzyl (Bn) ether   | BnBr, NaH           | H$_2$/Pd-C          |
-| MOM ether           | MOMCl, base         | Acid                |
+| MOM ether           | MOMCl, [base](/glossary/)         | Acid                |
 | Acetate             | Ac$_2$O, pyridine   | Base (K$_2$CO$_3$)  |
 
 </div>
@@ -5223,7 +5223,7 @@ $$
 | Aldehyde           | Secondary alcohol  |
 | Ketone             | Tertiary alcohol   |
 | Ester              | Tertiary alcohol   |
-| CO$_2$             | Carboxylic acid    |
+| CO$_2$             | [Carboxylic acid](/glossary/)    |
 
 </div>
 
@@ -5369,7 +5369,7 @@ For $n$ steps at 90% yield: linear gives $0.9^n$; convergent gives higher overal
 2. **Use symmetry:** If the TM is symmetric, disconnect at the symmetry plane.
 3. **Functional group interconversions** should be minimized and placed at the end.
 4. **Protect only when necessary.**
-5. **Consider atom economy** (minimize waste).
+5. **Consider [atom](/glossary/) economy** (minimize waste).
 
 ### 5.3 Example: Synthesis of 4-Methoxyacetophenone
 
@@ -5415,14 +5415,14 @@ $\blacksquare$
 
 ### 6.3 Chiral Catalysts
 
-**Definition 10 (Asymmetric Catalysis):** A chiral catalyst (often a transition metal complex with
+**Definition 10 (Asymmetric Catalysis):** A chiral catalyst (often a [transition metal](/glossary/) complex with
 chiral ligands) induces enantioselectivity in a reaction.
 
 **Key asymmetric catalysts:**
 
 <div class="table-wrap">
 
-| Catalyst / Ligand         | Reaction Type                |
+| Catalyst / [Ligand](/glossary/)         | Reaction Type                |
 | ------------------------ | ---------------------------- |
 | BINAP-Ru (Noyori)        | Asymmetric hydrogenation    |
 | Sharpless epoxidation     | Allylic alcohol epoxidation  |
@@ -5458,7 +5458,7 @@ Enzymes provide extremely high enantioselectivity under mild conditions:
    protecting groups.
 3. **Wrong oxidation state in FGIs.** NaBH$_4$ reduces aldehydes and ketones but not esters or acids;
    LiAlH$_4$ reduces all. **Fix:** Choose the correct reagent for the desired transformation.
-4. **Ignoring stereochemistry in Diels-Alder retrosynthesis.** The Diels-Alder is stereospecific:
+4. **Ignoring [stereochemistry](/glossary/) in Diels-Alder retrosynthesis.** The Diels-Alder is stereospecific:
    the stereochemistry of the product reflects the dienophile geometry. **Fix:** Draw the transition
    state and consider endo/exo selectivity.
 5. **Wrong base for enolate formation.** LDA forms the kinetic enolate; weaker bases (alkoxide)
@@ -5490,7 +5490,7 @@ Enzymes provide extremely high enantioselectivity under mild conditions:
 ### Example 1: Retrosynthetic Analysis of an Alcohol
 
 **Problem:** Propose a synthesis of 2-pentanol (CH3CH2CH2CH(OH)CH3) from starting materials of three or fewer carbons.
-**Solution:** Retrosynthesis: 2-pentanol -> Grignard addition to butanal: CH3CH2CH2CHO + CH3MgBr -> 2-pentanol. Butanal can be made from oxidation of 1-butanol or from a Wittig reaction. The Grignard reagent CH3MgBr is made from methyl bromide and Mg. Route: CH3CH2CH2CH2OH (oxidise with PCC) -> CH3CH2CH2CHO + CH3MgBr (dry ether) -> 2-pentanol. All starting materials are within 4 carbons; butanal can alternatively be prepared via hydroboration-oxidation of 1-butene.
+**[Solution](/glossary/):** Retrosynthesis: 2-pentanol -> Grignard addition to butanal: CH3CH2CH2CHO + CH3MgBr -> 2-pentanol. Butanal can be made from oxidation of 1-butanol or from a Wittig reaction. The Grignard reagent CH3MgBr is made from methyl bromide and Mg. Route: CH3CH2CH2CH2OH (oxidise with PCC) -> CH3CH2CH2CHO + CH3MgBr (dry ether) -> 2-pentanol. All starting materials are within 4 carbons; butanal can alternatively be prepared via hydroboration-oxidation of 1-butene.
 
 ### Example 2: Protecting Group Strategy
 
@@ -5600,7 +5600,7 @@ For the hydrogen 1s orbital, the maximum occurs at $r = a_0 = 52.9$ pm (the Bohr
 **Definition 2 (Penetration):** The ability of an electron to get close to the nucleus, bypassing
 shielding by other electrons. Penetration follows $s > p > d > f$.
 
-**Definition 3 (Shielding):** The reduction in effective nuclear charge experienced by an electron
+**Definition 3 (Shielding):** The [reduction](/glossary/) in effective nuclear charge experienced by an electron
 due to repulsion by other electrons.
 
 ## 2. Effective Nuclear Charge
@@ -5618,7 +5618,7 @@ where $Z$ is the atomic number and $S$ is the shielding constant.
 
 **Calculation of $S$:**
 
-1. Write the electron configuration in groups: $(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)\ldots$
+1. Write the [electron configuration](/glossary/) in groups: $(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)\ldots$
 2. Electrons in groups **to the right** contribute nothing to $S$.
 3. **Same group** ($ns$, $np$): Each other electron contributes $0.35$ (except $1s$: $0.30$).
 4. **$n - 1$ shell:** Each electron contributes $0.85$.
@@ -5651,7 +5651,7 @@ electronegativity.
 ### 3.1 Atomic Radius
 
 **Definition 4 (Atomic Radius):** Half the distance between nuclei of two bonded atoms of the same
-element (covalent radius) or nearest neighbors in a metallic crystal (metallic radius).
+[element](/glossary/) (covalent radius) or nearest neighbors in a metallic crystal (metallic radius).
 
 **Trends:**
 
@@ -5671,7 +5671,7 @@ $\blacksquare$
 ### 3.2 Ionization Energy
 
 **Definition 5 (First Ionization Energy):** The energy required to remove the outermost electron
-from a gaseous atom:
+from a gaseous [atom](/glossary/):
 
 $$
 \text{X}(g) \to \text{X}^+(g) + e^- \quad \Delta H = \text{IE}_1
@@ -5710,7 +5710,7 @@ $$
 
 **Notable exceptions:**
 
-- Noble gases: Positive EA (endothermic).
+- Noble gases: Positive EA ([endothermic](/glossary/)).
 - Group 2 (Be, Mg): Filled s-subshell $\implies$ small EA.
 - Group 15 (N): Half-filled p-subshell $\implies$ small EA.
 
@@ -5719,7 +5719,7 @@ $$
 **Definition 7 (Electronegativity):** The ability of an atom in a molecule to attract electrons
 toward itself.
 
-**Pauling scale:** Based on bond energy differences:
+**Pauling scale:** Based on [bond energy](/glossary/) differences:
 
 $$
 \chi_A - \chi_B = 0.102\sqrt{D_{AB} - \frac{D_{AA} + D_{BB}}{2}}
@@ -5754,7 +5754,7 @@ at speeds approaching $c$. This causes:
 
 ### 4.2 Diagonal Relationships
 
-**Definition 9 (Diagonal Relationship):** Elements diagonal to each other in the periodic table show
+**Definition 9 (Diagonal Relationship):** Elements diagonal to each other in the [periodic table](/glossary/) show
 similar properties due to similar $Z_{\text{eff}}$/radius ratios:
 
 - **Li and Mg:** Both form nitrides, oxides with some covalent character.
@@ -5780,7 +5780,7 @@ $$
 ### 4.4 Inert Pair Effect
 
 **Definition 10 (Inert Pair Effect):** For heavier p-block elements (particularly Group 13–15), the
-$ns^2$ electron pair is reluctant to participate in bonding, favoring lower oxidation states:
+$ns^2$ electron pair is reluctant to participate in bonding, favoring lower [oxidation](/glossary/) states:
 
 $$
 \text{Tl}^+ > \text{Tl}^{3+}, \quad \text{Pb}^{2+} > \text{Pb}^{4+}, \quad \text{Bi}^{3+} > \text{Bi}^{5+}
@@ -5796,7 +5796,7 @@ $$
   due to lanthanide contraction.
 - **Melting points:** Peak around Group 6 (Cr, Mo, W) due to maximum d-bonding.
 - **Oxidation states:** Range from +1 to +7; common oxidation states depend on electronic
-  configuration and ligand field stabilization.
+  configuration and [ligand](/glossary/) field stabilization.
 
 ## 5. Electronic Configuration Anomalies
 
@@ -5874,7 +5874,7 @@ Trend: Basicity increases down a group; acidity increases across a period.
 3. **Wrong ionization energy trend exceptions.** Be > B and N > O are due to subshell stability, not
    errors. **Fix:** Remember that filled and half-filled subshells are more stable.
 4. **Assuming the 4s orbital fills before 3d and empties before 3d.** 4s fills before 3d, but loses
-   electrons before 3d when ionized. **Fix:** In transition metal ions, always remove $ns$ first.
+   electrons before 3d when ionized. **Fix:** In [transition metal](/glossary/) ions, always remove $ns$ first.
 5. **Ignoring relativistic effects for heavy elements.** Properties of 5d elements (Hf–Au) differ
    significantly from what non-relativistic predictions would suggest. **Fix:** Account for
    lanthanide contraction and relativistic stabilization of $s$ orbitals.
@@ -5902,7 +5902,7 @@ Trend: Basicity increases down a group; acidity increases across a period.
 ### Example 1: Predicting Ionisation Energy Trends
 
 **Problem:** Explain why the first ionisation energy of aluminium (578 kJ/mol) is lower than that of
-magnesium (738 kJ/mol), despite aluminium being to the right of magnesium in period 3. **Solution:**
+magnesium (738 kJ/mol), despite aluminium being to the right of magnesium in period 3. **[Solution](/glossary/):**
 Magnesium has the electron configuration [Ne]3s^2. Removing one electron requires breaking a filled
 s-subshell (stable configuration). Aluminium has [Ne]3s^2 3p^1. The 3p electron is higher in energy
 and more effectively shielded than the 3s electrons, so it is removed more readily. This is a
@@ -5975,7 +5975,7 @@ URL: https://chemistry.wyattau.com/3-inorganic-chemistry/coordination-chemistry/
 
 ### 1.1 The Crystal Field Concept
 
-**Definition 1 (Crystal Field Theory):** A model in which ligands are treated as point charges (or
+**Definition 1 ([Crystal Field Theory](/glossary/)):** A model in which ligands are treated as point charges (or
 point dipoles) that interact electrostatically with the $d$ orbitals of the central metal ion.
 
 ### 1.2 Octahedral Complexes
@@ -6054,7 +6054,7 @@ $$
 \text{Mn}^{2+} < \text{Ni}^{2+} < \text{Co}^{2+} < \text{Fe}^{2+} < \text{Fe}^{3+} < \text{Cr}^{3+} < \text{Co}^{3+} < \text{Rh}^{3+} < \text{Ir}^{3+} < \text{Pt}^{4+}
 $$
 
-Higher oxidation states and heavier metals produce larger $\Delta$.
+Higher [oxidation](/glossary/) states and heavier metals produce larger $\Delta$.
 
 ### 2.2 Factors Affecting $\Delta$
 
@@ -6062,7 +6062,7 @@ $$
 \Delta \propto \frac{Z\,q}{r^5}
 $$
 
-where $Z$ is the metal charge, $q$ is the ligand charge, and $r$ is the metal-ligand distance.
+where $Z$ is the metal charge, $q$ is the [ligand](/glossary/) charge, and $r$ is the metal-ligand distance.
 
 - Higher metal oxidation state → larger $\Delta$.
 - Stronger ligand field → larger $\Delta$.
@@ -6132,7 +6132,7 @@ $\blacksquare$
 
 CFSE contributes to:
 
-- **Lattice energies** (hydrated transition metal ions).
+- **Lattice energies** (hydrated [transition metal](/glossary/) ions).
 - **Hydration enthalpies** (dip in the series at $d^3$, $d^8$ due to extra stabilization).
 - **Ligand substitution rates** (low-spin $d^6$ is inert; high-spin $d^5$ is labile).
 
@@ -6140,7 +6140,7 @@ CFSE contributes to:
 
 ### 5.1 Beyond Crystal Field Theory
 
-**Definition 4 (Ligand Field Theory):** An extension of CFT that includes covalent bonding (sigma
+**Definition 4 (Ligand Field [Theory](/glossary/)):** An extension of CFT that includes covalent bonding (sigma
 and pi interactions between metal and ligand orbitals) alongside electrostatic effects.
 
 ### 5.2 Sigma Bonding
@@ -6243,7 +6243,7 @@ $$
 
 ### 8.2 Chelate Effect
 
-**Theorem 6 (Chelate Effect):** Multidentate ligands form more stable complexes than equivalent
+**Theorem 6 ([Chelate](/glossary/) Effect):** Multidentate ligands form more stable complexes than equivalent
 monodentate ligands:
 
 $$
@@ -6252,7 +6252,7 @@ $$
 
 **Explanation:**
 
-- **Entropy:** One chelate replaces several monodentate ligands, increasing the number of free
+- **[Entropy](/glossary/):** One chelate replaces several monodentate ligands, increasing the number of free
   particles ($\Delta S > 0$).
 - **Ring size:** 5-membered chelate rings are most stable (en, acac). 3-membered rings are strained;
   7+ membered rings are floppy.
@@ -6390,7 +6390,7 @@ transitions ($\varepsilon \sim 1$–$100$).
 
 **Problem:** Calculate the crystal field stabilisation energy for [CoF6]^3- (high-spin, octahedral)
 and [Co(CN)6]^3- (low-spin, octahedral). Co^3+ has d^6 configuration. Delta_o for F- is 15,000 cm^-1
-and for CN- is 33,000 cm^-1. **Solution:** High-spin [CoF6]^3-: t2g^4 eg^2. CFSE = 4(-0.4 Delta_o) +
+and for CN- is 33,000 cm^-1. **[Solution](/glossary/):** High-spin [CoF6]^3-: t2g^4 eg^2. CFSE = 4(-0.4 Delta_o) +
 2(0.6 Delta_o) = -1.6 + 1.2 = -0.4 Delta_o = -0.4 x 15,000 = -6,000 cm^-1 = -71.8 kJ/mol. Low-spin
 [Co(CN)6]^3-: t2g^6 eg^0. CFSE = 6(-0.4 Delta_o) + 0 = -2.4 Delta_o = -2.4 x 33,000 = -79,200 cm^-1
 = -947.5 kJ/mol. The low-spin complex is much more stabilised.
@@ -6489,7 +6489,7 @@ Inorganic chemistry covers the chemistry of all elements except carbon in its pr
 
 ## Key Concepts
 
-Transition metal chemistry is characterised by the formation of coordination compounds, in which a central metal ion is surrounded by ligands donating electron pairs. Crystal field theory explains the colour and magnetic properties of these compounds by considering how ligand electric fields split the $d$-orbital energy levels. The magnitude of this splitting ($\Delta$) determines whether a complex is high-spin or low-spin.
+[Transition metal](/glossary/) chemistry is characterised by the formation of coordination compounds, in which a central metal ion is surrounded by ligands donating electron pairs. [Crystal field theory](/glossary/) explains the colour and magnetic properties of these compounds by considering how [ligand](/glossary/) electric fields split the $d$-orbital energy levels. The magnitude of this splitting ($\Delta$) determines whether a complex is high-spin or low-spin.
 
 ## Worked Example: Coordination Number and Geometry
 
@@ -6501,7 +6501,7 @@ University-level inorganic chemistry notes covering coordination chemistry, orga
 
 ## Topics Covered
 
-- **Coordination Chemistry**: Ligands, geometry, crystal field theory, spectrochemical series
+- **Coordination Chemistry**: Ligands, geometry, crystal field [theory](/glossary/), spectrochemical series
 - **Organometallic Chemistry**: Metal-carbon bonds, catalysis, carbonyl complexes
 - **Materials Science**: Solid-state structures, semiconductors, superconductors
 - **Bioinorganic Chemistry**: Metalloenzymes, metal-based drugs
@@ -6509,7 +6509,7 @@ University-level inorganic chemistry notes covering coordination chemistry, orga
 ## Prerequisites
 
 - General chemistry (first-year university level)
-- Physical chemistry (thermodynamics, quantum mechanics)
+- Physical chemistry ([thermodynamics](/glossary/), quantum mechanics)
 - Basic spectroscopy principles
 
 ## How to Use These Notes
@@ -6530,7 +6530,7 @@ Each section includes:
 
 ## Intuition
 
-Inorganic chemistry covers the vast majority of the periodic table beyond carbon compounds. Coordination chemistry studies metal complexes where ligands donate electron pairs to a central metal ion, creating geometric arrangements that determine color, magnetism, and reactivity. Crystal field theory explains how the splitting of d-orbital energies in a ligand field produces characteristic colors and magnetic properties. Bioinorganic chemistry explores how metal centers in enzymes catalyze reactions, from oxygen transport by iron in hemoglobin to electron transfer by copper in cytochrome c oxidase. Inorganic materials include semiconductors, superconductors, and catalysts.
+Inorganic chemistry covers the vast majority of the [periodic table](/glossary/) beyond carbon compounds. Coordination chemistry studies metal complexes where ligands donate electron pairs to a central metal ion, creating geometric arrangements that determine color, magnetism, and reactivity. Crystal field theory explains how the splitting of d-orbital energies in a ligand field produces characteristic colors and magnetic properties. Bioinorganic chemistry explores how metal centers in enzymes catalyze reactions, from oxygen transport by iron in hemoglobin to electron transfer by copper in cytochrome c oxidase. Inorganic materials include semiconductors, superconductors, and catalysts.
 
 ## Study Tips
 
@@ -6553,7 +6553,7 @@ The trans effect governs the rate of ligand substitution in square planar comple
 
 ## Cross-References
 
-- **[Physical Chemistry](../1-physical-chemistry/):** Covers thermodynamics, kinetics, and quantum chemistry that underpin inorganic chemistry concepts.
+- **[Physical Chemistry](../1-physical-chemistry/):** Covers thermodynamics, [kinetics](/glossary/), and quantum chemistry that underpin inorganic chemistry concepts.
 - **[Organic Chemistry](../2-organic-chemistry/):** Covers reaction mechanisms and synthesis that complement inorganic coordination chemistry.
 - **[Coordination Chemistry](/3-inorganic-chemistry/coordination-chemistry/):** Detailed notes on transition metal complexes and ligand field theory.
 
@@ -6664,7 +6664,7 @@ $$
 \text{B}_2\text{H}_6 \text{ structure: } \text{Two BH}_2 \text{ units bridged by two H atoms}
 $$
 
-**Boric acid:** $\text{B(OH)}_3$ is a Lewis acid (not a Bronsted acid in the conventional sense):
+**Boric [acid](/glossary/):** $\text{B(OH)}_3$ is a Lewis acid (not a Bronsted acid in the conventional sense):
 
 $$
 \text{B(OH)}_3 + \text{H}_2\text{O} \rightleftharpoons \text{B(OH)}_4^- + \text{H}^+
@@ -6686,11 +6686,11 @@ $$
 2\text{Al} + 2\text{NaOH} + 6\text{H}_2\text{O} \to 2\text{Na}[\text{Al(OH)}_4] + 3\text{H}_2
 $$
 
-- $\text{AlCl}_3$: Lewis acid catalyst (Friedel-Crafts); exists as $\text{Al}_2\text{Cl}_6$ dimer.
+- $\text{AlCl}_3$: Lewis acid [catalyst](/glossary/) (Friedel-Crafts); exists as $\text{Al}_2\text{Cl}_6$ dimer.
 
 ### 3.3 Group 13 Trend: Inert Pair Effect
 
-**Theorem 3 (Inert Pair Effect in Group 13):** $+1$ oxidation state becomes more stable down the group:
+**Theorem 3 (Inert Pair Effect in Group 13):** $+1$ [oxidation](/glossary/) state becomes more stable down the group:
 
 $$
 \text{Tl}^+ \text{ is more stable than } \text{Tl}^{3+}
@@ -6709,7 +6709,7 @@ $$
 **Oxides:**
 
 - $\text{CO}_2$: Linear, nonpolar, greenhouses gas.
-- $\text{CO}$: Toxic, strong ligand ($\sigma$ donor + $\pi$ acceptor).
+- $\text{CO}$: Toxic, strong [ligand](/glossary/) ($\sigma$ donor + $\pi$ acceptor).
 
 **Carbonates:** $\text{H}_2\text{CO}_3$ (carbonic acid), bicarbonate $\text{HCO}_3^-$, carbonate $\text{CO}_3^{2-}$.
 
@@ -6774,7 +6774,7 @@ Haber-Bosch process: High $T$, high $P$, Fe catalyst.
 
 ### 6.1 Oxygen
 
-**Theorem 6:** Most electronegative element after fluorine. Key compounds:
+**Theorem 6:** Most electronegative [element](/glossary/) after fluorine. Key compounds:
 
 - $\text{H}_2\text{O}$: Anomalous (high boiling point, hydrogen bonding).
 - $\text{H}_2\text{O}_2$: Peroxide; oxidizing and reducing agent.
@@ -6820,7 +6820,7 @@ $$
 - Diatomic molecules (F$_2$, Cl$_2$, Br$_2$, I$_2$).
 - State: gas (F$_2$, Cl$_2$) → liquid (Br$_2$) → solid (I$_2$).
 - Electronegativity: F (3.98) > Cl (3.16) > Br (2.96) > I (2.66).
-- Bond energy: $\text{F}_2 < \text{Cl}_2 > \text{Br}_2 > \text{I}_2$ (F$_2$ anomalously low due to
+- [Bond energy](/glossary/): $\text{F}_2 < \text{Cl}_2 > \text{Br}_2 > \text{I}_2$ (F$_2$ anomalously low due to
   lone pair repulsion).
 - Reactivity decreases down the group: $\text{F}_2 > \text{Cl}_2 > \text{Br}_2 > \text{I}_2$.
 
@@ -6828,7 +6828,7 @@ $$
 
 - All are gases; HX bond strength decreases down the group.
 - Acidity increases: HF (weak, pK$_a$ = 3.2) < HCl < HBr < HI (strong).
-- HF is a weak acid despite high electronegativity (strong H–F bond and hydrogen bonding in solution).
+- HF is a weak acid despite high electronegativity (strong H–F bond and hydrogen bonding in [solution](/glossary/)).
 
 ### 7.3 Interhalogen Compounds
 
@@ -6836,7 +6836,7 @@ $$
 
 Examples: ClF, BrF$_3$, IF$_5$, IF$_7$.
 
-The central atom is always the less electronegative halogen with the higher oxidation state.
+The central [atom](/glossary/) is always the less electronegative halogen with the higher oxidation state.
 
 ### 7.4 Halogen Oxides and Oxoacids
 
@@ -6993,15 +6993,15 @@ S (S$_8$/polymeric), Se (gray/red/black).
 
 **Problem:** Sodium reacts vigorously with cold water to produce NaOH and H2. Predict and explain the trend in reactivity for the other alkali metals (Li, K, Rb, Cs) with water.
 
-**Solution:** Reactivity with water increases down the group: Li < Na < K < Rb < Cs. The reaction is M(s) + H2O(l) -> MOH(aq) + 1/2 H2(g). The driving force is the ionization energy: as IE decreases down the group, it becomes easier to remove the valence electron and transfer it to water. Li reacts slowly (IE = 520 kJ/mol), Na reacts vigorously, K reacts violently (may ignite the hydrogen), Rb and Cs react explosively. The trend correlates directly with decreasing ionization energy and increasing atomic radius: larger atoms hold their outer electron less tightly, making them more reactive. The Standard Reduction Potential becomes more negative down the group (Li: -3.04 V, Cs: -2.92 V), confirming the trend.
+**Solution:** Reactivity with water increases down the group: Li < Na < K < Rb < Cs. The reaction is M(s) + H2O(l) -> MOH(aq) + 1/2 H2(g). The driving force is the ionization energy: as IE decreases down the group, it becomes easier to remove the valence electron and transfer it to water. Li reacts slowly (IE = 520 kJ/mol), Na reacts vigorously, K reacts violently (may ignite the hydrogen), Rb and Cs react explosively. The trend correlates directly with decreasing ionization energy and increasing atomic radius: larger atoms hold their outer electron less tightly, making them more reactive. The Standard [Reduction](/glossary/) Potential becomes more negative down the group (Li: -3.04 V, Cs: -2.92 V), confirming the trend.
 
-**Common mistake:** Assuming that lithium is the most reactive alkali metal because it has the most negative reduction potential. While Li has the most negative E degree (-3.04 V), its high ionization energy and small atomic radius make it react more slowly with water than sodium. Reduction potentials account for sublimation energy, ionization energy, and hydration enthalpy, not just reactivity kinetics.
+**Common mistake:** Assuming that lithium is the most reactive alkali metal because it has the most negative reduction potential. While Li has the most negative E degree (-3.04 V), its high ionization energy and small atomic radius make it react more slowly with water than sodium. Reduction potentials account for sublimation energy, ionization energy, and hydration enthalpy, not just reactivity [kinetics](/glossary/).
 
 $\blacksquare$
 
 ## Intuition
 
-Main-group chemistry encompasses the s-block and p-block elements, which together make up about 80% of the periodic table. The key insight is that trends repeat in predictable patterns. Down a group, atoms get larger and hold their electrons more loosely, making them more reactive (for metals) or less reactive (for nonmetals). Across a period, increasing nuclear charge pulls electrons closer, making atoms smaller and more electronegative. The inert pair effect is a relativistic phenomenon where heavy p-block elements prefer lower oxidation states because the ns^2 electrons are stabilized by relativistic contraction. Carbon is unique because it can form four strong covalent bonds and stable chains, giving rise to the entire field of organic chemistry. Silicon, its neighbor, cannot form stable double bonds because its larger 3p orbitals have poor overlap with oxygen's 2p orbitals, leading to the formation of network solids like SiO2 instead of discrete molecules. The diagonal relationships (Li-Mg, Be-Al, B-Si) arise because elements diagonally adjacent have similar charge-to-radius ratios, producing similar polarizing power and chemical behavior.
+Main-group chemistry encompasses the s-block and p-block elements, which together make up about 80% of the [periodic table](/glossary/). The key insight is that trends repeat in predictable patterns. Down a group, atoms get larger and hold their electrons more loosely, making them more reactive (for metals) or less reactive (for nonmetals). Across a period, increasing nuclear charge pulls electrons closer, making atoms smaller and more electronegative. The inert pair effect is a relativistic phenomenon where heavy p-block elements prefer lower oxidation states because the ns^2 electrons are stabilized by relativistic contraction. Carbon is unique because it can form four strong covalent bonds and stable chains, giving rise to the entire field of organic chemistry. Silicon, its neighbor, cannot form stable double bonds because its larger 3p orbitals have poor overlap with oxygen's 2p orbitals, leading to the formation of network solids like SiO2 instead of discrete molecules. The diagonal relationships (Li-Mg, Be-Al, B-Si) arise because elements diagonally adjacent have similar charge-to-radius ratios, producing similar polarizing power and chemical behavior.
 
 ## Cross-References
 
@@ -7061,7 +7061,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Coordination Chemistry -- Practice Problems
 
-10 MCQ questions covering crystal field theory, octahedral/tetrahedral complexes, spectrochemical
+10 MCQ questions covering [crystal field theory](/glossary/), octahedral/tetrahedral complexes, spectrochemical
 series, isomerism, and magnetic properties. Select an option to check your answer.
 
 ---
@@ -7072,7 +7072,7 @@ series, isomerism, and magnetic properties. Select an option to check your answe
 
 **Problem:** $[\text{Ti}(\text{H}_2\text{O})_6]^{3+}$ absorbs at 493 nm. Calculate $\Delta_o$ in cm⁻¹ and kJ/mol.
 
-**Solution:**
+**[Solution](/glossary/):**
 
 $$
 \tilde{\nu} = \frac{1}{\lambda} = \frac{1}{493 \times 10^{-7} \text{ cm}} = 20,284 \text{ cm}^{-1}
@@ -7100,7 +7100,7 @@ $$
 
 $\text{Mn}^{2+}$: $[\text{Ar}] 3d^5$
 
-$\text{H}_2\text{O}$ is a weak-field ligand → high-spin
+$\text{H}_2\text{O}$ is a weak-field [ligand](/glossary/) → high-spin
 
 Configuration: $t_{2g}^3 e_g^2$ → 5 unpaired electrons
 
@@ -7136,7 +7136,7 @@ Octahedral complex with two bidentate ethylenediamine (en) ligands and two chlor
 
 **Total isomers:** 3 (cis-Δ, cis-Λ, trans)
 
-**Key insight:** The cis isomer of $[\text{Co}(\text{en})_2\text{Cl}_2]^+$ was one of the first coordination compounds resolved into enantiomers by Alfred Werner, proving the octahedral geometry of coordination compounds.
+**Key insight:** The cis [isomer](/glossary/) of $[\text{Co}(\text{en})_2\text{Cl}_2]^+$ was one of the first coordination compounds resolved into enantiomers by Alfred Werner, proving the octahedral geometry of coordination compounds.
 
 ---
 
@@ -7168,15 +7168,15 @@ Octahedral complex with two bidentate ethylenediamine (en) ligands and two chlor
 
 **Coordination compounds are metal atoms surrounded by ligands:** Transition metals form complexes where ligands (molecules or ions) donate electron pairs to the metal centre. The geometry (octahedral, tetrahedral, square planar) determines the compound's colour, magnetism, and reactivity.
 
-**Why it matters:** Coordination chemistry underpins catalysis (Wilkinson's catalyst), medicine (cisplatin anticancer drug), biology (hemoglobin carries oxygen via an iron complex), and materials science (ruby colour comes from Cr³⁺ in Al₂O₃).
+**Why it matters:** Coordination chemistry underpins catalysis (Wilkinson's [catalyst](/glossary/)), medicine (cisplatin anticancer drug), biology (hemoglobin carries oxygen via an iron complex), and materials science (ruby colour comes from Cr³⁺ in Al₂O₃).
 
-**The key insight:** Crystal field theory explains why transition metal complexes are coloured, the d-orbital splitting caused by ligands absorbs specific wavelengths of visible light.
+**The key insight:** Crystal field [theory](/glossary/) explains why [transition metal](/glossary/) complexes are coloured, the d-orbital splitting caused by ligands absorbs specific wavelengths of visible light.
 
 ## Common Mistakes
 
 **Confusing crystal field theory with ligand field theory:** Crystal field theory treats ligands as point charges and explains d-orbital splitting purely electrostatically. Ligand field theory adds molecular orbital concepts (sigma donation, pi back-bonding) and explains phenomena like the spectrochemical series. Using crystal field theory for pi-bonding effects gives incorrect predictions.
 
-**Misidentifying the oxidation state of a metal in a complex:** The oxidation state is calculated by assuming all ligands donate their full charge to the metal. For [Fe(CN)₆]³⁻, each CN⁻ is −1, so Fe is +3. A common error is forgetting to account for the overall charge of the complex when calculating the metal's oxidation state.
+**Misidentifying the [oxidation](/glossary/) state of a metal in a complex:** The oxidation state is calculated by assuming all ligands donate their full charge to the metal. For [Fe(CN)₆]³⁻, each CN⁻ is −1, so Fe is +3. A common error is forgetting to account for the overall charge of the complex when calculating the metal's oxidation state.
 
 **Confusing high-spin and low-spin complexes:** Strong-field ligands (CN⁻, CO) cause large Δ and favour low-spin (paired electrons). Weak-field ligands (F⁻, H₂O) cause small Δ and favour high-spin (unpaired electrons). Tetrahedral complexes are almost always high-spin because Δ_tet ≈ 4/9 Δ_oct. Do not assume all octahedral complexes are high-spin.
 
@@ -7197,11 +7197,11 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**Inorganic chemistry covers the rest of the periodic table:** While organic chemistry focuses on carbon, inorganic chemistry encompasses metals, minerals, and coordination compounds. It explains why transition metals form coloured compounds, why catalysts work, and how solid-state materials conduct electricity.
+**Inorganic chemistry covers the rest of the [periodic table](/glossary/):** While organic chemistry focuses on carbon, inorganic chemistry encompasses metals, minerals, and coordination compounds. It explains why transition metals form coloured compounds, why catalysts work, and how solid-state materials conduct electricity.
 
 **Why it matters:** Inorganic chemistry underpins catalysis, materials science, medicine (metal-based drugs), and biological systems (metalloenzymes).
 
-**The key insight:** The d-block elements are special because their partially filled d-orbitals enable variable oxidation states, coloured compounds, and catalytic activity that main-group elements cannot match.
+**The key insight:** The d-block elements are special because their partially filled d-orbitals enable variable [oxidation](/glossary/) states, coloured compounds, and catalytic activity that main-group elements cannot match.
 
 ## Worked Examples
 
@@ -7209,7 +7209,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Problem:** $[\text{Ti}(\text{H}_2\text{O})_6]^{3+}$ absorbs light at 493 nm. Calculate the crystal field splitting energy $\Delta_o$ and predict the colour of the complex.
 
-**Solution:**
+**[Solution](/glossary/):**
 
 **Step 1:** Calculate the energy of absorbed light
 
@@ -7227,7 +7227,7 @@ $$
 
 The complex absorbs yellow-green light (493 nm). The complementary colour (what we see) is **purple/violet**.
 
-**Key insight:** The colour of transition metal complexes arises from d-d transitions. The wavelength of absorbed light equals the crystal field splitting energy. Strong-field ligands (like CN⁻) produce large $\Delta_o$ → absorb high-energy (blue) light → appear yellow/orange. Weak-field ligands (like H₂O) produce small $\Delta_o$ → absorb low-energy (red) light → appear blue/green.
+**Key insight:** The colour of [transition metal](/glossary/) complexes arises from d-d transitions. The wavelength of absorbed light equals the crystal field splitting energy. Strong-field ligands (like CN⁻) produce large $\Delta_o$ → absorb high-energy (blue) light → appear yellow/orange. Weak-field ligands (like H₂O) produce small $\Delta_o$ → absorb low-energy (red) light → appear blue/green.
 
 ---
 
@@ -7283,13 +7283,13 @@ $$
 \text{Fe} + 6(-1) = -4 \implies \text{Fe} = +2
 $$
 
-**Step 2:** Electron configuration
+**Step 2:** [Electron configuration](/glossary/)
 
 $\text{Fe}^{2+}$: $[\text{Ar}] 3d^6$
 
 **Step 3:** Determine high-spin vs low-spin
 
-$\text{CN}^-$ is a strong-field ligand (high in spectrochemical series). Large $\Delta_o$ → **low-spin**
+$\text{CN}^-$ is a strong-field [ligand](/glossary/) (high in spectrochemical series). Large $\Delta_o$ → **low-spin**
 
 $$
 t_{2g}^6 \, e_g^0
@@ -7353,7 +7353,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Main-Group and Solid-State Chemistry -- Practice Problems
 
-10 MCQ questions covering main-group element trends, Bravais lattices, crystal structures, defects,
+10 MCQ questions covering main-group [element](/glossary/) trends, Bravais lattices, crystal structures, defects,
 and electronic properties of solids. Select an option to check your answer.
 
 ---
@@ -7384,7 +7384,7 @@ and electronic properties of solids. Select an option to check your answer.
 
 ## Intuition
 
-**Main group chemistry follows predictable periodic trends:** Elements in groups 1-2 and 13-18 behave in systematic ways based on their valence electrons. Solid-state chemistry extends this to crystal structures, band theory, and the properties of materials like semiconductors and superconductors.
+**Main group chemistry follows predictable periodic trends:** Elements in groups 1-2 and 13-18 behave in systematic ways based on their valence electrons. Solid-state chemistry extends this to crystal structures, band [theory](/glossary/), and the properties of materials like semiconductors and superconductors.
 
 **Why it matters:** Solid-state chemistry drives modern technology, silicon chips, LED displays, lithium-ion batteries, and solar cells all depend on understanding how atoms pack into crystals and how electrons move through solids.
 
@@ -7396,7 +7396,7 @@ and electronic properties of solids. Select an option to check your answer.
 
 **Assuming all ionic compounds are soluble:** Solubility depends on lattice energy vs hydration energy. Many ionic compounds are insoluble (e.g., BaSO₄, AgCl). The solubility rules (like "nitrates are soluble") are useful guidelines but not absolute, always check specific data rather than relying solely on general rules.
 
-**Confusing coordination number with oxidation state:** Coordination number is the number of ligand donor atoms directly bonded to the metal (e.g., 6 in [Co(NH₃)₆]³⁺). Oxidation state is the charge on the metal after assigning ligand charges. A metal can have coordination number 6 with oxidation state +2 or +3 or other values. These are independent properties.
+**Confusing coordination number with [oxidation](/glossary/) state:** Coordination number is the number of [ligand](/glossary/) donor atoms directly bonded to the metal (e.g., 6 in [Co(NH₃)₆]³⁺). Oxidation state is the charge on the metal after assigning ligand charges. A metal can have coordination number 6 with oxidation state +2 or +3 or other values. These are independent properties.
 
 ## See Also
 
@@ -7453,7 +7453,7 @@ orthorhombic, 2 tetragonal, 1 rhombohedral, 1 hexagonal, 3 cubic.
 
 ### 1.3 Hexagonal Close-Packed (HCP)
 
-**Theorem 1 (HCP Structure):** ABAB stacking sequence. Each atom has CN = 12. Same packing
+**Theorem 1 (HCP Structure):** ABAB stacking sequence. Each [atom](/glossary/) has CN = 12. Same packing
 fraction as FCC (74.0%).
 
 Atoms per unit cell: 6 (in the conventional cell).
@@ -7530,7 +7530,7 @@ $\blacksquare$
 ### 3.1 Lattice Energy
 
 **Definition 2 (Lattice Energy, $\Delta U$):** The energy released when 1 mol of an ionic solid is
-formed from its gaseous ions. Always exothermic.
+formed from its gaseous ions. Always [exothermic](/glossary/).
 
 **Theorem 3 (Born-Haber Cycle):** Lattice energy can be calculated thermodynamically:
 
@@ -7602,7 +7602,7 @@ $$
 n_i = n_e = n_h = \sqrt{N_c N_v}\,e^{-E_g/2k_BT}
 $$
 
-where $n_e$ is the electron concentration, $n_h$ is the hole concentration, and $N_c$, $N_v$ are
+where $n_e$ is the electron [concentration](/glossary/), $n_h$ is the hole concentration, and $N_c$, $N_v$ are
 the effective density of states.
 
 **Extrinsic semiconductors:**
@@ -7746,7 +7746,7 @@ Examples:
 
 ### 7.2 Alloy Phase Diagrams
 
-**Solid solution:** Atoms of different elements share the same lattice.
+**Solid [solution](/glossary/):** Atoms of different elements share the same lattice.
 
 - **Substitutional:** Similar-sized atoms (e.g., Cu–Ni).
 - **Interstitial:** Small atoms in the voids of a metal lattice (e.g., C in Fe → steel).
@@ -7788,7 +7788,7 @@ As $R \to 0$, surface atoms become a larger fraction of total atoms, leading to:
 | Nanotubes         | 1D         | Carbon nanotubes, BN nanotubes |
 | Nanowires         | 1D         | Si nanowires, Ag nanowires  |
 | Nanosheets        | 2D         | Graphene, MoS$_2$           |
-| Nanocomposites    | 3D         | Nanoparticle-polymer blends |
+| Nanocomposites    | 3D         | Nanoparticle-[polymer](/glossary/) blends |
 
 </div>
 
@@ -7823,7 +7823,7 @@ Common zeolite structures: Linde Type A (LTA), Faujasite (FAU, includes X and Y 
 **Definition 11 (Superconductor):** A material with zero electrical resistance below a critical
 temperature $T_c$.
 
-**Theorem 9 (BCS Theory):** Below $T_c$, electrons form Cooper pairs via phonon-mediated attraction:
+**Theorem 9 (BCS [Theory](/glossary/)):** Below $T_c$, electrons form Cooper pairs via phonon-mediated attraction:
 
 $$
 2\Delta = 3.53\,k_B\,T_c
@@ -7845,8 +7845,8 @@ Cuprate superconductors (e.g., YBa$_2$Cu$_3$O$_7$, $T_c = 92$ K):
 
 ### 11.1 Wustite (Fe$_{1-x}$O)
 
-**Definition 12 (Non-Stoichiometry):** Many transition metal oxides have variable stoichiometry due
-to mixed oxidation states and defects.
+**Definition 12 (Non-Stoichiometry):** Many [transition metal](/glossary/) oxides have variable stoichiometry due
+to mixed [oxidation](/glossary/) states and defects.
 
 Fe$_{1-x}$O: Some Fe$^{2+}$ is oxidized to Fe$^{3+}$, with vacancies maintaining charge balance.
 
@@ -7898,7 +7898,7 @@ Examples:
 ### Example 1: Calculating Density from Unit Cell Parameters
 
 **Problem:** Sodium chloride crystallises in a face-centred cubic structure with a = 564 pm. Calculate the density of NaCl. (M_Na = 23.0, M_Cl = 35.5 g/mol, N_A = 6.022 x 10^23).
-**Solution:** NaCl unit cell contains 4 Na+ and 4 Cl- ions (FCC arrangement). Molar mass of NaCl = 58.5 g/mol. Mass of unit cell = (4 x 58.5) / (6.022 x 10^23) = 3.886 x 10^-22 g. Volume = a^3 = (564 x 10^-10 cm)^3 = 1.795 x 10^-22 cm^3. Density = 3.886 x 10^-22 / 1.795 x 10^-22 = 2.17 g/cm^3. Literature value: 2.16 g/cm^3.
+**Solution:** NaCl unit cell contains 4 Na+ and 4 Cl- ions (FCC arrangement). [Molar mass](/glossary/) of NaCl = 58.5 g/mol. Mass of unit cell = (4 x 58.5) / (6.022 x 10^23) = 3.886 x 10^-22 g. Volume = a^3 = (564 x 10^-10 cm)^3 = 1.795 x 10^-22 cm^3. Density = 3.886 x 10^-22 / 1.795 x 10^-22 = 2.17 g/cm^3. Literature value: 2.16 g/cm^3.
 
 ### Example 2: Predicting Stoichiometry from Radius Ratio
 
@@ -7967,8 +7967,8 @@ Materials emphasise the connection between molecular-level understanding and mac
 
 ### What You'll Find
 
-- **Physical chemistry** covering thermodynamics, kinetics, and quantum chemistry
-- **Organic chemistry** with reaction mechanisms, synthesis, and stereochemistry
+- **Physical chemistry** covering [thermodynamics](/glossary/), [kinetics](/glossary/), and quantum chemistry
+- **Organic chemistry** with reaction mechanisms, synthesis, and [stereochemistry](/glossary/)
 - **Inorganic chemistry** including coordination compounds and solid-state chemistry
 - **Analytical chemistry** covering spectroscopy and chromatography
 
@@ -8026,7 +8026,7 @@ high school chemistry, basic calculus
 
 - **[Mathematics](https://mathematics.wyattau.com)**, University-level mathematics
 - **[Physics](https://physics.wyattau.com)**, University-level physics
-- **[Computer Science](https://computer-science.wyattau.com)**, Algorithms, data structures, and theory
+- **[Computer Science](https://computer-science.wyattau.com)**, Algorithms, data structures, and [theory](/glossary/)
 - **[Programming](https://programming.wyattau.com)**, Programming fundamentals and practice
 
 ## Contact
@@ -8077,7 +8077,7 @@ URL: https://chemistry.wyattau.com/before-you-begin/
 School chemistry teaches models as if they were facts. Lewis structures, VSEPR
 shapes, and the octet rule are *useful approximations* with domains of validity -
 and university chemistry begins by saying which approximation fails where and
-why. The transition needs three things: the arithmetic of the mole done without
+why. The transition needs three things: the arithmetic of the [mole](/glossary/) done without
 formula-sheet panic, enough quantum language to know what an orbital *is*, and
 the algebra of equilibria, which is logarithms and simultaneous equations.
 
@@ -8089,7 +8089,7 @@ that can be proved. Take the self-test in §5; study what surprises you.
 Chemistry is counting and energy. Counting: reactions happen in whole numbers of
 particles, and the mole is the exchange rate between the counting world and the
 weighing world. Energy: every reaction, phase change and bond is an energy
-ledger, and equilibrium is where the ledger's bookkeeping; entropy, not order -
+ledger, and equilibrium is where the ledger's bookkeeping; [entropy](/glossary/), not order -
 balances. School chemistry states the ledger's conclusions; university chemistry
 derives them, which requires the logarithm and the exponential to be friends of
 yours rather than buttons on a calculator.
@@ -8099,8 +8099,8 @@ yours rather than buttons on a calculator.
 **Definition.** A **mole** of entities is $N_A = 6.02214076 \times 10^{23}$
 entities; a fixed count, exactly as a "dozen" is twelve.
 
-**Definition.** The **molar mass** $M$ of a substance is the mass of one mole of
-its entities, in $\mathrm{g\,mol^{-1}}$. For an element, $M$ equals its relative
+**Definition.** The **[molar mass](/glossary/)** $M$ of a substance is the mass of one mole of
+its entities, in $\mathrm{g\,mol^{-1}}$. For an [element](/glossary/), $M$ equals its relative
 atomic mass numerically.
 
 **Why the mole works.** Atoms combine in small whole-number ratios because
@@ -8120,9 +8120,9 @@ balanced equation in the middle.
 carbon? $n(\mathrm{C}) = 24.0/12.0 = 2.00\,\mathrm{mol}$; the ratio C : CO₂ is
 $1 : 1$, so $n(\mathrm{CO_2}) = 2.00\,\mathrm{mol}$; mass $= 2.00 \times 44.0 = 88.0\,\mathrm{g}$.
 
-**Concentration.** $c = n/V$ in $\mathrm{mol\,dm^{-3}}$ (school: "molarity").
+**[Concentration](/glossary/).** $c = n/V$ in $\mathrm{mol\,dm^{-3}}$ (school: "molarity").
 Dilution conserves moles: $c_1V_1 = c_2V_2$; proved because $n = cV$ is the
-same $n$ before and after adding solvent.
+same $n$ before and after adding [solvent](/glossary/).
 
 ## 2. Electrons, orbitals, and what a model is
 
@@ -8159,7 +8159,7 @@ with $[\,]$ denoting equilibrium concentration. Only temperature changes $K_c$.
 **The algebra you need.** Every equilibrium problem ends in a quadratic or a
 logarithm. Two examples of the entire technique:
 
-*Weak acid.* For $\mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}$
+*Weak [acid](/glossary/).* For $\mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}$
 with $K_a$ and initial concentration $C$: the ICE table gives
 $K_a = \frac{x^2}{C - x}$. When $K_a \ll C^2$... more precisely when
 $x \ll C$, the approximation $C - x \approx C$ gives
@@ -8172,7 +8172,7 @@ $\mathrm{pH} = \tfrac12(\mathrm{p}K_a - \log C)$, obtained by taking $-\log$ of
 $x = \sqrt{K_aC}$. Logs convert the multiplication in $K_a$ into the addition in
 pH, which is why every equilibrium graph in the subject is drawn on log axes.
 
-**Hess's law and energies.** Enthalpy is a state function, so any route between
+**[Hess's law](/glossary/) and energies.** Enthalpy is a state function, so any route between
 the same states gives the same $\Delta H$; that is *why* Hess cycles work, and
 it is proved by the definition of a state function rather than by experiment.
 
@@ -8180,7 +8180,7 @@ it is proved by the definition of a state function rather than by experiment.
 
 - Units multiply and cancel like algebra. $\mathrm{mol\,dm^{-3}} \times \mathrm{dm^3} = \mathrm{mol}$. Writing units at every line is how errors are
   caught.
-- Significant figures: a computed answer carries no more than the least precise
+- [Significant figures](/glossary/): a computed answer carries no more than the least precise
   input. Reporting $0.0666667\,\mathrm{M}$ from data good to two figures is a
   claim the data does not support.
 - Ions carry charge as superscripts; states as subscripts
@@ -8195,7 +8195,7 @@ it is proved by the definition of a state function rather than by experiment.
    $20.0\,\mathrm{cm^3}$ of HCl. Find $c(\mathrm{HCl})$. (§1, §3)
 3. Why is the Lewis model of bonding wrong for benzene, and what replaces it?
    (§2)
-4. A $0.10\,\mathrm{M}$ solution of a weak acid has $\mathrm{pH} = 2.87$. Find
+4. A $0.10\,\mathrm{M}$ [solution](/glossary/) of a weak acid has $\mathrm{pH} = 2.87$. Find
    $K_a$, stating the approximation you made. (§3)
 5. Why does $\mathrm{pH} = -\log_{10}[\mathrm{H^+}]$ turn a product into a sum?
    (§3)
@@ -8450,10 +8450,10 @@ Physical chemistry applies the principles of physics to chemical systems. It pro
 
 ### Thermodynamics
 
-Thermodynamics governs the energy changes in chemical processes. You will study the first, second, and third laws of thermodynamics, enthalpy, entropy, Gibbs free energy, and the relationship between thermodynamic quantities and chemical equilibrium. Key concepts include:
+[Thermodynamics](/glossary/) governs the energy changes in chemical processes. You will study the first, second, and third laws of thermodynamics, enthalpy, [entropy](/glossary/), [Gibbs free energy](/glossary/), and the relationship between thermodynamic quantities and chemical equilibrium. Key concepts include:
 
 - **State functions** and path-dependent quantities
-- **Hess's Law** for calculating reaction enthalpies
+- **[Hess's Law](/glossary/)** for calculating reaction enthalpies
 - **Gibbs free energy** as the criterion for spontaneity at constant temperature and pressure
 - **Chemical equilibrium** expressed through thermodynamic equilibrium constants
 - **Phase transitions** and the Clapeyron and Clausius-Clapeyron equations
@@ -8462,19 +8462,19 @@ Thermodynamics explains why some reactions are spontaneous while others require 
 
 ### Kinetics
 
-Chemical kinetics addresses the rates of reactions and the mechanisms by which they occur. Topics include rate laws, reaction orders, Arrhenius behaviour, activation energy, catalysis, and reaction mechanisms. You will study:
+Chemical [kinetics](/glossary/) addresses the rates of reactions and the mechanisms by which they occur. Topics include rate laws, reaction orders, Arrhenius behaviour, [activation energy](/glossary/), catalysis, and reaction mechanisms. You will study:
 
 - **Rate equations** and how to determine reaction orders from experimental data
 - **Integrated rate laws** for zero, first, and second-order reactions
-- **Collision theory** and transition state theory
-- **Enzyme kinetics** and the Michaelis-Menten model
-- **Temperature dependence** through the Arrhenius equation
+- **[Collision theory](/glossary/)** and transition state [theory](/glossary/)
+- **[Enzyme](/glossary/) kinetics** and the Michaelis-Menten model
+- **Temperature dependence** through the [Arrhenius equation](/glossary/)
 
 Kinetics complements thermodynamics: thermodynamics tells you whether a reaction can occur, while kinetics tells you how fast it will proceed. Understanding both is essential for controlling chemical processes.
 
 ### Quantum Chemistry
 
-Quantum chemistry applies quantum mechanics to chemical systems. You will encounter the Schrodinger equation, atomic orbitals, molecular orbital theory, electronic structure, and spectroscopy. Key topics include:
+Quantum chemistry applies quantum mechanics to chemical systems. You will encounter the Schrodinger equation, atomic orbitals, [molecular orbital theory](/glossary/), electronic structure, and spectroscopy. Key topics include:
 
 - **Wave functions** and probability densities
 - **Quantum numbers** and the electronic structure of atoms
@@ -8490,7 +8490,7 @@ Statistical mechanics bridges the microscopic world of atoms and molecules with 
 
 ### Electrochemistry
 
-Electrochemistry deals with the relationship between electrical energy and chemical change. Topics include galvanic cells, electrolysis, the Nernst equation, and electrochemical kinetics. You will learn to calculate cell potentials, predict the direction of electron flow, and understand the principles behind batteries and fuel cells.
+[Electrochemistry](/glossary/) deals with the relationship between electrical energy and chemical change. Topics include galvanic cells, electrolysis, the [Nernst equation](/glossary/), and electrochemical kinetics. You will learn to calculate cell potentials, predict the direction of electron flow, and understand the principles behind batteries and fuel cells.
 
 Read the full guide: [Physical Chemistry Study Guide](/1-physical-chemistry/).
 
@@ -8502,10 +8502,10 @@ Organic chemistry is the study of carbon-containing compounds and their reaction
 
 Organic molecules are defined by their carbon skeletons and functional groups. You will study hybridisation, bond angles, resonance, and the relationship between structure and reactivity. Key concepts include:
 
-- **Functional group identification** and nomenclature
+- **[Functional group](/glossary/) identification** and nomenclature
 - **Lewis structures** and formal charge
 - **Resonance structures** and their contribution to molecular stability
-- **Acid-base chemistry** including pKa values and predicting protonation states
+- **[Acid](/glossary/)-[base](/glossary/) chemistry** including pKa values and predicting protonation states
 
 ### Reaction Mechanisms
 
@@ -8521,7 +8521,7 @@ Understanding mechanisms allows you to predict products, explain selectivity, an
 
 ### Stereochemistry
 
-Stereochemistry examines the three-dimensional arrangement of atoms in molecules. You will study chirality, enantiomers, diastereomers, and stereochemical relationships. Topics include:
+[Stereochemistry](/glossary/) examines the three-dimensional arrangement of atoms in molecules. You will study [chirality](/glossary/), enantiomers, diastereomers, and stereochemical relationships. Topics include:
 
 - **R/S nomenclature** using Cahn-Ingold-Prelog priority rules
 - **Optical activity** and the relationship between structure and rotation
@@ -8542,11 +8542,11 @@ Inorganic chemistry covers all elements except carbon, including metals, mineral
 
 Coordination chemistry deals with metal complexes, metal centres surrounded by ligands. You will study:
 
-- **Ligand types** (monodentate, polydentate, chelating)
-- **Crystal field theory** and ligand field theory
+- **[Ligand](/glossary/) types** (monodentate, polydentate, chelating)
+- **[Crystal field theory](/glossary/)** and ligand field theory
 - **Spectrochemical series** and the prediction of magnetic properties
 - **Isomerism** in coordination compounds (geometric, optical, linkage)
-- **Stability constants** and the chelate effect
+- **Stability constants** and the [chelate](/glossary/) effect
 
 Coordination compounds are essential in catalysis, medicine (cisplatin), and biology (haemoglobin, chlorophyll).
 
@@ -8576,7 +8576,7 @@ Chemistry is an experimental science. Strong laboratory skills are essential for
 
 ### Common Procedures
 
-- **Titration** determines the concentration of an unknown solution. Practise performing acid-base, redox, and complexometric titrations with care and precision.
+- **Titration** determines the [concentration](/glossary/) of an unknown [solution](/glossary/). Practise performing acid-base, redox, and complexometric titrations with care and precision.
 - **Recrystallisation** purifies solid compounds. Learn to choose appropriate solvents and control crystallisation rates.
 - **Distillation** separates liquids based on boiling point differences. Understand simple and fractional distillation setups.
 - **Extraction** uses partitioning between immiscible solvents to separate compounds.
@@ -8602,7 +8602,7 @@ Modern chemistry relies on instrumental methods to identify and characterise com
 Chemistry problems require both conceptual understanding and mathematical fluency. Develop a systematic approach:
 
 1. **Identify the question.** Determine exactly what is being asked before attempting to solve.
-2. **List known quantities.** Write down all given information, paying attention to units and significant figures.
+2. **List known quantities.** Write down all given information, paying attention to units and [significant figures](/glossary/).
 3. **Select the appropriate principle or equation.** Match the problem type to the relevant concept: stoichiometry, equilibrium, thermodynamics, kinetics, or spectroscopy.
 4. **Set up the calculation.** Use dimensional analysis to ensure units are consistent.
 5. **Solve and check.** Perform the calculation and verify that the answer is reasonable in magnitude and sign.
@@ -8683,7 +8683,7 @@ URL: https://chemistry.wyattau.com/
 
 ## What This Site Covers
 
-Comprehensive undergraduate chemistry across three major branches: physical chemistry (thermodynamics, kinetics, quantum mechanics, spectroscopy), organic chemistry (reaction mechanisms, synthesis, stereochemistry), and inorganic chemistry (coordination compounds, organometallics, solid-state structures). Each topic includes clear explanations, worked examples, and common exam pitfalls.
+Comprehensive undergraduate chemistry across three major branches: physical chemistry ([thermodynamics](/glossary/), [kinetics](/glossary/), quantum mechanics, spectroscopy), organic chemistry (reaction mechanisms, synthesis, [stereochemistry](/glossary/)), and inorganic chemistry (coordination compounds, organometallics, solid-state structures). Each topic includes clear explanations, worked examples, and common exam pitfalls.
 
 Chemistry is often called the **central science** because it bridges physics (through energy and forces), biology (through molecular mechanisms of life), geology (through mineral formation and geochemistry), and engineering (through materials science and chemical engineering). Whether you are studying how enzymes catalyse reactions in your body, how semiconductors power your phone, or how new drugs are designed, you are fundamentally doing chemistry.
 
@@ -8699,11 +8699,11 @@ This site is designed to support undergraduate chemistry students through all th
 
 Physical chemistry applies mathematical and physical principles to chemical systems. It asks: *why* do reactions occur, *how fast* do they proceed, and *what determines* the structure of molecules?
 
-**Thermodynamics** describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), entropy ($S$), and Gibbs free energy ($G$). The fundamental equation $\Delta G = \Delta H - T\Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Understanding thermodynamics requires comfort with partial derivatives, state functions, and the concept of reversibility.
+**Thermodynamics** describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), [entropy](/glossary/) ($S$), and [Gibbs free energy](/glossary/) ($G$). The fundamental equation $\Delta G = \Delta H - T\Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Understanding thermodynamics requires comfort with partial derivatives, state functions, and the concept of reversibility.
 
-**Chemical kinetics** concerns the rate at which reactions occur and the mechanisms by which they proceed. Key concepts include rate laws, activation energy, the Arrhenius equation ($k = Ae^{-E_a/RT}$), and catalysis. Kinetics is experimentally driven, you must be comfortable interpreting concentration-time graphs and determining rate laws from initial rate data.
+**Chemical kinetics** concerns the rate at which reactions occur and the mechanisms by which they proceed. Key concepts include rate laws, [activation energy](/glossary/), the [Arrhenius equation](/glossary/) ($k = Ae^{-E_a/RT}$), and catalysis. Kinetics is experimentally driven, you must be comfortable interpreting [concentration](/glossary/)-time graphs and determining rate laws from initial rate data.
 
-**Quantum chemistry** applies quantum mechanics to chemical systems. The Schrodinger equation describes the behaviour of electrons in atoms and molecules. Key results include orbital theory, molecular orbital theory, and the electronic structure of atoms. While the mathematics is demanding, the conceptual results, such as the aufbau principle, Hund's rule, and the Pauli exclusion principle, are essential for understanding bonding and reactivity.
+**Quantum chemistry** applies quantum mechanics to chemical systems. The Schrodinger equation describes the behaviour of electrons in atoms and molecules. Key results include orbital [theory](/glossary/), [molecular orbital theory](/glossary/), and the electronic structure of atoms. While the mathematics is demanding, the conceptual results, such as the aufbau principle, Hund's rule, and the Pauli exclusion principle, are essential for understanding bonding and reactivity.
 
 **Spectroscopy** uses the interaction of electromagnetic radiation with matter to determine molecular structure. Each spectroscopic technique probes a different aspect of molecular structure: IR spectroscopy reveals functional groups, NMR spectroscopy reveals connectivity and environment, UV-Vis spectroscopy reveals electronic transitions, and mass spectrometry reveals molecular mass and fragmentation patterns.
 
@@ -8713,20 +8713,20 @@ Organic chemistry is the study of carbon-containing compounds and their reaction
 
 **Reaction mechanisms** are the heart of organic chemistry. Rather than memorising individual reactions, understanding mechanisms allows you to predict products of reactions you have never seen before. Key mechanistic concepts include:
 
-- **Nucleophilic substitution**, $S_N1$ (two-step, carbocation intermediate) vs $S_N2$ (one-step, backside attack). The choice between them depends on substrate structure, nucleophile strength, solvent polarity, and leaving group ability.
+- **[Nucleophilic substitution](/glossary/)**, $S_N1$ (two-step, carbocation intermediate) vs $S_N2$ (one-step, backside attack). The choice between them depends on substrate structure, nucleophile strength, [solvent](/glossary/) polarity, and leaving group ability.
 - **Elimination**, E1 (two-step, carbocation) vs E2 (one-step, anti-periplanar geometry). Competition with substitution is a central theme.
 - **Electrophilic addition**, Reactions of alkenes with electrophiles (HBr, $Br_2$, $H_2O/H^+$). Markovnikov's rule and its mechanistic basis.
 - **Aromatic substitution**, Electrophilic aromatic substitution (EAS) in benzene. The role of substituents in directing incoming groups (ortho/para vs meta directors).
 
-**Stereochemistry** concerns the three-dimensional arrangement of atoms in molecules. Chirality, enantiomers, diastereomers, and meso compounds all have profound effects on biological activity and chemical reactivity. Understanding stereochemistry is essential for pharmaceutical chemistry, where the two enantiomers of a drug may have very different effects.
+**Stereochemistry** concerns the three-dimensional arrangement of atoms in molecules. [Chirality](/glossary/), enantiomers, diastereomers, and meso compounds all have profound effects on biological activity and chemical reactivity. Understanding stereochemistry is essential for pharmaceutical chemistry, where the two enantiomers of a drug may have very different effects.
 
 **Spectroscopic identification** combines IR, NMR, $^{13}$ C NMR, and mass spectrometry to determine the structure of unknown organic compounds. This is a skill that develops with practice, working through interpretation problems is essential.
 
 ### Inorganic Chemistry: Beyond Carbon
 
-Inorganic chemistry covers the rest of the periodic table and includes some of the most diverse and fascinating chemistry in the discipline.
+Inorganic chemistry covers the rest of the [periodic table](/glossary/) and includes some of the most diverse and fascinating chemistry in the discipline.
 
-**Coordination chemistry** studies transition metal complexes, metal ions surrounded by ligands. Key concepts include coordination number, geometry (octahedral, tetrahedral, square planar), crystal field theory, and colour. The colour of transition metal complexes arises from d-d transitions, and understanding the spectrochemical series allows you to predict whether a complex will be high-spin or low-spin.
+**Coordination chemistry** studies [transition metal](/glossary/) complexes, metal ions surrounded by ligands. Key concepts include coordination number, geometry (octahedral, tetrahedral, square planar), [crystal field theory](/glossary/), and colour. The colour of transition metal complexes arises from d-d transitions, and understanding the spectrochemical series allows you to predict whether a complex will be high-spin or low-spin.
 
 **Organometallic chemistry** studies compounds containing metal-carbon bonds. These compounds are central to catalysis, many industrial processes (e.g. the Monsanto process, hydroformylation, cross-coupling reactions) rely on organometallic catalysts.
 
@@ -8751,7 +8751,7 @@ Inorganic chemistry covers the rest of the periodic table and includes some of t
 
 1. **Identify the reaction type**, Is this a substitution, elimination, addition, or rearrangement?
 2. **Identify the nucleophile and electrophile**, Who has the electron pair? Who is accepting it?
-3. **Draw the arrow pushing**, Always start from the electron source (nucleophile or bond) and draw towards the electron sink (electrophile or atom)
+3. **Draw the arrow pushing**, Always start from the electron source (nucleophile or bond) and draw towards the electron sink (electrophile or [atom](/glossary/))
 4. **Show all intermediates**, Do not skip steps. Each intermediate earns marks.
 5. **Check your product**, Is it reasonable? Does it have the correct number of atoms? Is the charge balanced?
 
@@ -8761,7 +8761,7 @@ Inorganic chemistry covers the rest of the periodic table and includes some of t
 2. **List the known values**, Write down what you are given
 3. **Rearrange if necessary**, Solve algebraically before substituting numbers
 4. **Substitute and calculate**, Plug in values with units
-5. **Check units and significant figures**, Your answer should have the same number of significant figures as your least precise input
+5. **Check units and [significant figures](/glossary/)**, Your answer should have the same number of significant figures as your least precise input
 
 ## Study Path
 
@@ -8814,7 +8814,7 @@ Chemical intuition is the ability to predict properties and behaviour of molecul
 ### Connections to Other Sciences
 
 - **Physics:** Thermodynamics, quantum mechanics, and spectroscopy are rooted in physics. Understanding the physical principles underlying chemistry deepens your appreciation of both subjects.
-- **Biology:** Biochemistry applies organic chemistry to biological molecules (proteins, nucleic acids, lipids, carbohydrates). Enzyme kinetics is chemical kinetics applied to biological catalysts.
+- **Biology:** Biochemistry applies organic chemistry to biological molecules (proteins, nucleic acids, lipids, carbohydrates). [Enzyme](/glossary/) kinetics is chemical kinetics applied to biological catalysts.
 - **Materials Science:** Solid-state chemistry and coordination chemistry underpin the design of new materials, semiconductors, superconductors, catalysts, and polymers.
 - **Environmental Science:** Understanding atmospheric chemistry, water chemistry, and pollution requires knowledge of chemical reactions and equilibria.
 
@@ -8850,7 +8850,7 @@ URL: https://chemistry.wyattau.com/intro/
 </script>
 
 :::note[New to the subject, or from a different exam board?]
-Read **[Before You Begin: The Chemistry Your School Course Skipped](/before-you-begin/)** first. It rebuilds what the tracks assume -- moles and stoichiometry, electron configuration, bonding models, and the algebra of equilibrium expressions --
+Read **[Before You Begin: The Chemistry Your School Course Skipped](/before-you-begin/)** first. It rebuilds what the tracks assume -- moles and stoichiometry, [electron configuration](/glossary/), bonding models, and the algebra of equilibrium expressions --
 from first principles, defines every term before it is used, and ends with a
 self-test so confident readers can skip by assessment rather than by trust.
 :::
@@ -8867,7 +8867,7 @@ graph TD
     R -->|catalyst| P
 ```
 
-Chemistry is a cumulative subject, each concept builds on previous knowledge. Work through physical chemistry first (thermodynamics, kinetics, quantum mechanics), then organic chemistry (mechanisms, synthesis), then inorganic chemistry (coordination compounds, solid-state).
+Chemistry is a cumulative subject, each concept builds on previous knowledge. Work through physical chemistry first ([thermodynamics](/glossary/), [kinetics](/glossary/), quantum mechanics), then organic chemistry (mechanisms, synthesis), then inorganic chemistry (coordination compounds, solid-state).
 
 **Problem-solving approach:** Chemistry problems require both conceptual understanding and numerical skill. For mechanism questions, always draw electron-pushing arrows. For calculation questions, track units through every step and verify your answer makes physical sense.
 
@@ -8876,7 +8876,7 @@ Chemistry is a cumulative subject, each concept builds on previous knowledge. Wo
 ## Study Path
 
 1. **Physical Chemistry**, Start here: thermodynamics, kinetics, quantum mechanics, spectroscopy
-2. **Organic Chemistry**, Reaction mechanisms, synthesis, stereochemistry
+2. **Organic Chemistry**, Reaction mechanisms, synthesis, [stereochemistry](/glossary/)
 3. **Inorganic Chemistry**, Coordination compounds, organometallics, solid-state
 
 ## Core Concepts
@@ -8889,7 +8889,7 @@ Chemistry is a cumulative subject, each concept builds on previous knowledge. Wo
 | Kinetics | Reaction rates and mechanisms | $k = A e^{-E_a/RT}$ (Arrhenius) | Confusing rate with equilibrium constant |
 | Quantum Chemistry | Wave-particle duality and orbitals | $\hat{H}\psi = E\psi$ | Treating electrons as particles in orbitals |
 | Organic Mechanisms | Electron flow from nucleophile to electrophile | Arrow pushing: $\text{Nu}^- \rightarrow \text{E}^+$ | Memorising mechanisms without understanding electron sources/sinks |
-| Coordination Chemistry | Metal-ligand bonding and geometry | $\Delta = \frac{10\,Dq}{...}$ (crystal field) | Assuming all octahedral complexes are low-spin |
+| Coordination Chemistry | Metal-[ligand](/glossary/) bonding and geometry | $\Delta = \frac{10\,Dq}{...}$ (crystal field) | Assuming all octahedral complexes are low-spin |
 
 </div>
 
@@ -8923,11 +8923,11 @@ Chemistry is a cumulative subject, each concept builds on previous knowledge. Wo
 
 ## Intuition
 
-Chemistry is the science of matter and its transformations, what things are made of, how they change, and why. At its heart, chemistry is about electrons: how they're arranged in atoms, how they're shared or transferred between atoms in chemical bonds, and how they flow during chemical reactions. The periodic table isn't just a chart to memorise, it's a map of electron configurations that predicts chemical behaviour. Elements in the same group have similar properties because they have the same number of valence electrons. Understanding this connection between electron structure and chemical properties is what transforms chemistry from rote memorisation into a logical, predictive science.
+Chemistry is the science of matter and its transformations, what things are made of, how they change, and why. At its heart, chemistry is about electrons: how they're arranged in atoms, how they're shared or transferred between atoms in chemical bonds, and how they flow during chemical reactions. The [periodic table](/glossary/) isn't just a chart to memorise, it's a map of electron configurations that predicts chemical behaviour. Elements in the same group have similar properties because they have the same number of valence electrons. Understanding this connection between electron structure and chemical properties is what transforms chemistry from rote memorisation into a logical, predictive science.
 
-The three branches of chemistry, physical, organic, and inorganic, are different perspectives on the same fundamental question: why do substances behave the way they do? Physical chemistry provides the thermodynamic and quantum mechanical framework: thermodynamics tells you whether a reaction will happen (ΔG < 0 means spontaneous), kinetics tells you how fast it will happen (activation energy determines the rate), and quantum mechanics explains why bonds form and why molecules have specific shapes. Organic chemistry applies these principles to carbon-based molecules, where the versatility of carbon's four bonds creates an enormous diversity of structures and reactions. Inorganic chemistry covers coordination compounds and solid-state structures where metal-ligand bonding and crystal field theory explain colour, magnetism, and reactivity.
+The three branches of chemistry, physical, organic, and inorganic, are different perspectives on the same fundamental question: why do substances behave the way they do? Physical chemistry provides the thermodynamic and quantum mechanical framework: thermodynamics tells you whether a reaction will happen (ΔG < 0 means spontaneous), kinetics tells you how fast it will happen ([activation energy](/glossary/) determines the rate), and quantum mechanics explains why bonds form and why molecules have specific shapes. Organic chemistry applies these principles to carbon-based molecules, where the versatility of carbon's four bonds creates an enormous diversity of structures and reactions. Inorganic chemistry covers coordination compounds and solid-state structures where metal-ligand bonding and [crystal field theory](/glossary/) explain colour, magnetism, and reactivity.
 
-The practical power of chemistry lies in prediction. If you understand that nucleophiles attack electrophiles, you can predict the products of reactions you've never seen before. If you understand that ΔG = ΔH - TΔS, you can predict whether a reaction becomes more or less spontaneous as temperature changes. If you understand molecular orbital theory, you can explain why O₂ is paramagnetic and why benzene is unusually stable. Chemistry is not about memorising thousands of reactions, it's about understanding a small number of principles that generate all the rest.
+The practical power of chemistry lies in prediction. If you understand that nucleophiles attack electrophiles, you can predict the products of reactions you've never seen before. If you understand that ΔG = ΔH - TΔS, you can predict whether a reaction becomes more or less spontaneous as temperature changes. If you understand [molecular orbital theory](/glossary/), you can explain why O₂ is paramagnetic and why benzene is unusually stable. Chemistry is not about memorising thousands of reactions, it's about understanding a small number of principles that generate all the rest.
 
 ## Detailed Content
 
@@ -9003,7 +9003,7 @@ A system absorbs 500 J of heat and does 200 J of work on its surroundings. What 
 
 **Correct: B** (index 1)
 
-By the first law of thermodynamics: $\Delta U = Q - W = 500 - 200 = +300$ J. The internal energy increases because the system absorbs more heat than it expends as work.
+By the first law of [thermodynamics](/glossary/): $\Delta U = Q - W = 500 - 200 = +300$ J. The internal energy increases because the system absorbs more heat than it expends as work.
 
 `easy`1 mark
 
@@ -9111,7 +9111,7 @@ For a rigid rotor, $\tilde{\nu} = 2B(J+1)$. For $J = 0 \to 1$: $\tilde{\nu} = 2B
 
 ### P7, Acid-Base Equilibria
 
-A 0.10 M solution of acetic acid ($K_a = 1.8 \times 10^{-5}$) has a pH of:
+A 0.10 M [solution](/glossary/) of acetic [acid](/glossary/) ($K_a = 1.8 \times 10^{-5}$) has a pH of:
 
 | # | Option |
 | --- | --- |
@@ -9215,7 +9215,7 @@ In an SN1 reaction, the rate-determining step involves:
 
 **Correct: B** (index 1)
 
-SN1 is a two-step mechanism. The rate-determining step is ionisation: the leaving group departs to form a carbocation intermediate. This is unimolecular, the rate depends only on the substrate concentration.
+SN1 is a two-step mechanism. The rate-determining step is ionisation: the leaving group departs to form a carbocation intermediate. This is unimolecular, the rate depends only on the substrate [concentration](/glossary/).
 
 `easy`1 mark
 
@@ -9275,7 +9275,7 @@ The product of a Grignard reaction between $\text{CH}_3\text{MgBr}$ and formalde
 
 **Correct: A** (index 0)
 
-Formaldehyde ($\text{HCHO}$) reacts with a Grignard reagent to give a primary alcohol. The methyl group adds to the carbonyl carbon: $\text{CH}_3\text{MgBr} + \text{HCHO} \to \text{CH}_3\text{CH}_2\text{OMgBr} \xrightarrow{H_3O^+} \text{CH}_3\text{CH}_2\text{OH}$ (ethanol).
+Formaldehyde ($\text{HCHO}$) reacts with a Grignard reagent to give a primary [alcohol](/glossary/). The methyl group adds to the carbonyl carbon: $\text{CH}_3\text{MgBr} + \text{HCHO} \to \text{CH}_3\text{CH}_2\text{OMgBr} \xrightarrow{H_3O^+} \text{CH}_3\text{CH}_2\text{OH}$ (ethanol).
 
 `medium`1 mark
 
@@ -9315,7 +9315,7 @@ In the ${}^1\text{H}$ NMR spectrum of ethyl acetate ($\text{CH}_3\text{COOCH}_2\
 
 **Correct: B** (index 1)
 
-There are three distinct proton environments: (1) $\text{CH}_3\text{CO}-$ (3H singlet), (2) $-\text{OCH}_2-$ (2H quartet), and (3) $-\text{CH}_3$ (3H triplet). The two methyl groups are in different chemical environments due to the ester linkage.
+There are three distinct proton environments: (1) $\text{CH}_3\text{CO}-$ (3H singlet), (2) $-\text{OCH}_2-$ (2H quartet), and (3) $-\text{CH}_3$ (3H triplet). The two methyl groups are in different chemical environments due to the [ester](/glossary/) linkage.
 
 `easy`1 mark
 
@@ -9417,7 +9417,7 @@ The IUPAC name for $[\text{Co(NH}_3)_4\text{Cl}_2]^+$ is:
 
 **Correct: B** (index 1)
 
-Cobalt is in the +3 oxidation state: Co(III). The complex has four ammine ligands and two chlorido ligands. Alphabetical order: tetraamminedichlorocobalt(III) ion.
+Cobalt is in the +3 [oxidation](/glossary/) state: Co(III). The complex has four ammine ligands and two chlorido ligands. Alphabetical order: tetraamminedichlorocobalt(III) ion.
 
 `easy`1 mark
 
@@ -9485,7 +9485,7 @@ Ferrocene is a sandwich compound where $\text{Fe}^{2+}$ is coordinated to two $\
 
 ### P25, Bioinorganic Chemistry
 
-The oxygen-carrying protein in blood is:
+The oxygen-carrying [protein](/glossary/) in blood is:
 
 | # | Option |
 | --- | --- |
@@ -9545,7 +9545,7 @@ Down group 16, bond strength decreases as atomic size increases ($\text{H–Te}$
 
 ### P28, Colour and Spectroscopy
 
-The intense colour of transition metal complexes arises primarily from:
+The intense colour of [transition metal](/glossary/) complexes arises primarily from:
 
 | # | Option |
 | --- | --- |
@@ -9573,7 +9573,7 @@ Wade's rules relate the number of skeletal electron pairs to:
 | B | The geometry of boron and carborane clusters |
 | C | The magnetic properties of transition metals |
 | D | The crystal field splitting |
-| E | The hybridisation of the central atom |
+| E | The hybridisation of the central [atom](/glossary/) |
 
 **Correct: B** (index 1)
 
@@ -9637,9 +9637,9 @@ In $\text{AlCl}_3$, aluminium has only 6 electrons in its valence shell (electro
 
 ## Cross-References
 
-- **[Physical Chemistry](/1-physical-chemistry/)**, Thermodynamics, kinetics, quantum chemistry, spectroscopy, and electrochemistry
-- **[Organic Chemistry](/2-organic-chemistry/)**, Reaction mechanisms, stereochemistry, carbonyl chemistry, and spectroscopy
-- **[Inorganic Chemistry](/3-inorganic-chemistry/)**, Coordination chemistry, crystal field theory, organometallics, and bioinorganic chemistry
+- **[Physical Chemistry](/1-physical-chemistry/)**, Thermodynamics, [kinetics](/glossary/), quantum chemistry, spectroscopy, and [electrochemistry](/glossary/)
+- **[Organic Chemistry](/2-organic-chemistry/)**, Reaction mechanisms, [stereochemistry](/glossary/), carbonyl chemistry, and spectroscopy
+- **[Inorganic Chemistry](/3-inorganic-chemistry/)**, Coordination chemistry, [crystal field theory](/glossary/), organometallics, and bioinorganic chemistry
 
 ---
 
@@ -9647,7 +9647,7 @@ In $\text{AlCl}_3$, aluminium has only 6 electrons in its valence shell (electro
 
 1. **Show your calculations.** For physical chemistry problems, write out every step - partial credit is awarded for correct method even when the arithmetic slips.
 2. **Draw mechanisms.** For organic chemistry, practise drawing full arrow-pushing mechanisms rather than memorising products.
-3. **Use the periodic table.** Many inorganic trends (size, charge, electronegativity) follow periodic patterns.
+3. **Use the [periodic table](/glossary/).** Many inorganic trends (size, charge, electronegativity) follow periodic patterns.
 4. **Check charge balance.** Always verify that the total charge is conserved in reactions and complexes.
 5. **Retake after one week.** Chemistry requires both understanding and memorisation. Spaced repetition builds lasting knowledge.
 

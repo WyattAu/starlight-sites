@@ -17,7 +17,7 @@ description: "is a Python-based framework for managing and executing Git hooks i
 
 ## Intuition
 
-The pre-commit framework solves the problem of managing Git hooks across a team. Instead of each developer manually installing and maintaining hook scripts, the framework provides a declarative configuration file that defines which hooks run and when. Each hook runs in an isolated environment so dependencies do not conflict, and a caching layer skips unchanged files for fast incremental commits. The framework itself installs as the pre-commit hook and orchestrates all configured hooks from there, making it a single point of control for code quality enforcement.
+The pre-[commit](/glossary/) framework solves the problem of managing Git hooks across a team. Instead of each developer manually installing and maintaining hook scripts, the framework provides a declarative configuration file that defines which hooks run and when. Each hook runs in an isolated environment so dependencies do not [conflict](/glossary/), and a caching layer skips unchanged files for fast incremental commits. The framework itself installs as the [pre-commit hook](/glossary/) and orchestrates all configured hooks from there, making it a single point of control for code quality enforcement.
 
 ## What pre-commit Is
 
@@ -30,12 +30,12 @@ The framework provides:
 - **A declarative configuration file** (`.pre-commit-config.yaml`) that defines which hooks run,
   when they run, and what files they target. This file is committed to the repository and shared
   with all contributors.
-- **Isolated execution environments**, each hook runs in its own virtual environment or container,
+- **Isolated execution environments**, each hook runs in its own virtual environment or [container](/glossary/),
   so hook dependencies never conflict with project dependencies or with each other.
 - **A caching layer**, hooks skip files that have not changed since the last successful run, making
   incremental commits fast.
-- **Language-agnostic hook support**, hooks can be written in any language: Python, Bash, Node.js,
-  Go, Rust, or run inside Docker containers. The framework does not care what the hook is, only that
+- **Language-agnostic hook support**, hooks can be written in any language: Python, [Bash](/glossary/), Node.js,
+  Go, Rust, or run inside [Docker](/glossary/) containers. The framework does not care what the hook is, only that
   it follows the contract (exit code 0 = pass, non-zero = fail).
 
 The `pre-commit` framework is not the same as the `pre-commit` Git hook. The framework installs
@@ -100,7 +100,7 @@ $ pre-commit uninstall --hook-type commit-msg
 ### Bootstrap Script for New Contributors
 
 Since `pre-commit install` is a local operation (it modifies `.git/hooks/`), new contributors must
-Run it after cloning. Document this in the README and optionally automate it:
+Run it after cloning. Document this in the [README](/glossary/) and optionally automate it:
 
 ```bash
 # In your Makefile or Justfile
@@ -165,8 +165,8 @@ The framework clones these repos (at the pinned `rev`) and reads their hook meta
 
 | Field   | Required | Description                                      |
 | ------- | -------- | ------------------------------------------------ |
-| `repo`  | Yes      | URL of the hook repository (HTTPS or local path) |
-| `rev`   | Yes      | Git ref to checkout (tag, branch, or SHA)        |
+| `repo`  | Yes      | URL of the hook repository (HTTPS or local [path](/glossary/)) |
+| `rev`   | Yes      | Git ref to checkout (tag, [branch](/glossary/), or SHA)        |
 | `hooks` | Yes      | Array of hook definitions from this repo         |
 
 </div>
@@ -179,7 +179,7 @@ The framework clones these repos (at the pinned `rev`) and reads their hook meta
 | ---------------- | -------- | ---------------------------------------------------------------------------- |
 | `id`             | Yes      | Hook identifier (must match an entry in the repo"s `.pre-commit-hooks.yaml`) |
 | `name`           | No       | Human-readable name (defaults to `id`)                                       |
-| `entry`          | No       | Command to run (for local hooks; remote hooks define this in their metadata) |
+| `entry`          | No       | Command to run (for local hooks; [remote](/glossary/) hooks define this in their metadata) |
 | `language`       | No       | Execution environment (`system``python``node``docker`Etc.)                   |
 | `files`          | No       | Regex pattern: only run on files matching this pattern                       |
 | `exclude`        | No       | Regex pattern: skip files matching this pattern                              |
@@ -236,7 +236,7 @@ hooks:
     stages: [commit-msg]
 ```
 
-The `commit-msg` stage receives the commit message file path as its argument instead of filenames.
+The `commit-msg` [stage](/glossary/) receives the commit message file path as its argument instead of filenames.
 This is how conventional commit validators work.
 
 ### Local Hooks
@@ -310,7 +310,7 @@ repos:
 | `destroyed-symlinks`                   | Symlinks that point to nothing                                | No        |                                             |
 | `fix-byte-order-marker`                | Removes BOM from UTF-8 files                                  | Yes       |                                             |
 | `fix-encoding-pragma`                  | Adds `# -*- coding: utf-8 -*-` to Python files if needed      | Yes       |                                             |
-| `name-tests-test`                      | Python test files follow naming convention                    | No        | `--pytest` to only match pytest-style names |
+| `name-tests-test`                      | Python test files follow naming convention                    | No        | `--pytest` to only match [pytest](/glossary/)-style names |
 
 </div>
 
@@ -389,7 +389,7 @@ repos:
       - id: pylint
 ```
 
-**Ruff vs Black**: Ruff can replace both flake8 and black (via `ruff check --fix` and
+**[Ruff](/glossary/) vs [Black](/glossary/)**: Ruff can replace both flake8 and black (via `ruff check --fix` and
 `ruff format`). If you use Ruff, you do not need black or flake8 as separate hooks. Ruff is 10-100x
 Faster than both because it is written in Rust.
 
@@ -412,7 +412,7 @@ repos:
 ```
 
 **Note**: The `mirrors-*` repositories are maintained by the pre-commit team and provide pre-built
-Hooks for tools that do not natively support the pre-commit framework. For ESLint, you may also use
+Hooks for tools that do not natively support the pre-commit framework. For [ESLint](/glossary/), you may also use
 the npm-based approach with `language: node` and `additional_dependencies`.
 
 ### Shell Scripts
@@ -788,7 +788,7 @@ Automatically when the configuration changes.
 
 ### Pre-Commit.ci
 
-[pre-commit.ci](https://pre-commit.ci) is a hosted service that runs pre-commit hooks on pull
+[pre-commit.ci](https://pre-commit.ci) is a hosted [service](/glossary/) that runs pre-commit hooks on [pull](/glossary/)
 Requests. It is free for open-source repositories and handles caching, environment setup, and
 Automatic fixing. When a hook makes fixes (like `trailing-whitespace` or `black`), the service
 Creates a commit on the PR branch with those fixes.
@@ -932,7 +932,7 @@ your project's environment, use `language: system` and manage dependencies yours
 ### First Run Is Slow
 
 The first `pre-commit run` downloads and installs all hook environments. Subsequent runs use the
-Cache and are fast. In CI, use caching to avoid re-downloading on every build.
+Cache and are fast. In CI, use caching to avoid re-downloading on every [build](/glossary/).
 
 ### Hooks Are Bypassable with `--no-verify`
 
@@ -1011,7 +1011,7 @@ practical implementation, and key applications.
 - [GitHub Actions CI/CD](/git/04-remotes-and-workflows/github-actions-ci-cd-patterns/) -- Pre-commit hooks run locally while CI/CD runs remotely; together they provide a complete quality gate.
 - [Branching and Merging](/git/03-branching-and-merging/branching/) -- Pre-commit hooks run automatically on each commit, complementing branch protection rules.
 - [Git Fundamentals](/git/02-fundamentals/the-three-trees/) -- Git hooks are a core Git feature; pre-commit provides a declarative wrapper around them.
-- Code Review -- Automated linting via pre-commit reduces review burden by catching style issues before submission.
+- [Code Review](/glossary/) -- Automated linting via pre-commit reduces review burden by catching style issues before submission.
 
 ## Related in this track
 

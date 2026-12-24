@@ -17,7 +17,7 @@ description: "applies the introduced by a specific commit onto the current branc
 
 ## Intuition
 
-Cherry-pick is a surgical tool for transplanting individual commits between branches. Unlike merge or rebase which operate on entire branch histories, cherry-pick extracts the diff from a specific commit and applies it as a new commit on the current branch. This is invaluable for backporting bug fixes to release branches or applying specific features without merging entire development lines. The new commit has a different SHA because it has a different parent, even though the code change is identical.
+Cherry-pick is a surgical tool for transplanting individual commits between branches. Unlike [merge](/glossary/) or [rebase](/glossary/) which operate on entire [branch](/glossary/) histories, cherry-pick extracts the diff from a specific [commit](/glossary/) and applies it as a new commit on the current branch. This is invaluable for backporting bug fixes to release branches or applying specific features without merging entire development lines. The new commit has a different SHA because it has a different parent, even though the code change is identical.
 
 ## What Cherry-Pick Does
 
@@ -156,7 +156,7 @@ $ git revert a3f2b1c
 
 ## Conflict Handling
 
-When the target branch has changes that conflict with the patch being applied, cherry-pick halts and
+When the target branch has changes that [conflict](/glossary/) with the patch being applied, cherry-pick halts and
 Requires manual resolution. The mechanics are identical to merge conflict resolution, but the state
 File is different.
 
@@ -371,7 +371,7 @@ $ git merge feature/login
 
 This is particularly insidious because the duplicate changes may not cause an immediate conflict,
 Git applies them cleanly since the second application is a no-op for most files. But the history now
-Contains two commits making the same change, which confuses code review, bisect, and blame.
+Contains two commits making the same change, which confuses [code review](/glossary/), bisect, and blame.
 
 ### Commit Graph Divergence
 
@@ -698,7 +698,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- Git fundamentals (add, commit, push, pull)
+- Git fundamentals (add, commit, [push](/glossary/), [pull](/glossary/))
 - branching and merging strategies
 - resolving merge conflicts
 - rebasing and cherry-picking

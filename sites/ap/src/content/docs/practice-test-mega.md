@@ -23,7 +23,7 @@ categories:
 
 ## AP Practice Test, 50 Questions Across All Subjects
 
-This practice test covers 10 questions from each of Biology, Chemistry, Physics (Mechanics), Calculus, and Statistics, the five most popular AP STEM subjects. The questions follow AP exam style, testing both conceptual understanding and problem-solving. Work through all 50 questions under timed conditions before checking the answer key.
+This practice test covers 10 questions from each of Biology, Chemistry, Physics (Mechanics), Calculus, and Statistics, the five most popular AP STEM subjects. The questions follow [AP exam](/glossary/) [style](/glossary/), testing both conceptual understanding and problem-solving. Work through all 50 questions under timed conditions before checking the answer key.
 
 ## Instructions
 
@@ -52,10 +52,10 @@ Which of the following best describes the function of the rough endoplasmic reti
 
 | # | Option |
 | --- | --- |
-| A | Lipid synthesis |
+| A | Lipid [synthesis](/glossary/) |
 | B | Protein synthesis and modification |
 | C | ATP production |
-| D | DNA replication |
+| D | [DNA replication](/glossary/) |
 | E | Detoxification of drugs |
 
 **Correct: B** (index 1)
@@ -88,7 +88,7 @@ In oxidative phosphorylation, electrons are passed along the electron transport 
 
 ### Q3, Genetics and Gene Expression
 
-In eukaryotic gene regulation, which of the following is most directly responsible for activating transcription of a specific gene?
+In eukaryotic gene regulation, which of the following is most directly responsible for activating [transcription](/glossary/) of a specific gene?
 
 | # | Option |
 | --- | --- |
@@ -108,7 +108,7 @@ Transcription factors bind to the promoter region and recruit RNA polymerase, di
 
 ### Q4, Evolution
 
-Which of the following provides the strongest evidence for evolution?
+Which of the following provides the strongest [evidence](/glossary/) for evolution?
 
 | # | Option |
 | --- | --- |
@@ -116,7 +116,7 @@ Which of the following provides the strongest evidence for evolution?
 | B | The fossil record showing transitional forms |
 | C | DNA sequence similarities across species |
 | D | All of the above |
-| E | The theory of natural selection |
+| E | The theory of [natural selection](/glossary/) |
 
 **Correct: D** (index 3)
 
@@ -128,7 +128,7 @@ All of these provide evidence for evolution. Artificial selection demonstrates t
 
 ### Q5, Ecology
 
-In an ecosystem, the concept of a "trophic cascade" refers to:
+In an [ecosystem](/glossary/), the concept of a "trophic cascade" refers to:
 
 | # | Option |
 | --- | --- |
@@ -154,7 +154,7 @@ The renin-angiotensin-aldosterone system (RAAS) regulates:
 | --- | --- |
 | A | Blood glucose levels |
 | B | Blood pressure and fluid balance |
-| C | Calcium homeostasis |
+| C | Calcium [homeostasis](/glossary/) |
 | D | Thyroid hormone levels |
 | E | Immune response |
 
@@ -228,7 +228,7 @@ Immunological memory is unique to the adaptive immune system. After an initial e
 
 ### Q10, Biochemistry
 
-Which of the following is a characteristic of competitive enzyme inhibitors?
+Which of the following is a characteristic of competitive [enzyme](/glossary/) inhibitors?
 
 | # | Option |
 | --- | --- |
@@ -250,7 +250,7 @@ Competitive inhibitors compete with substrate for the active site, increasing th
 
 ### Q11, Atomic Structure
 
-Which of the following elements has the highest electronegativity?
+Which of the following elements has the highest [electronegativity](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -350,7 +350,7 @@ A catalyst provides an alternative reaction pathway with a lower activation ener
 
 ### Q16, Equilibrium
 
-For the equilibrium 2SO2(g) + O2(g) <=> 2SO3(g), increasing the pressure will:
+For the [equilibrium](/glossary/) 2SO2(g) + O2(g) <=> 2SO3(g), increasing the pressure will:
 
 | # | Option |
 | --- | --- |
@@ -504,7 +504,7 @@ A 2 kg block slides down a frictionless ramp from a height of 5 m. What is its s
 
 **Correct: B** (index 1)
 
-By conservation of energy: mgh = (1/2)mv^2, so v = sqrt(2gh) = sqrt(2 x 10 x 5) = sqrt(100) = 10 m/s.
+By [conservation of energy](/glossary/): mgh = (1/2)mv^2, so v = sqrt(2gh) = sqrt(2 x 10 x 5) = sqrt(100) = 10 m/s.
 
 `easy`1 mark
 
@@ -524,7 +524,7 @@ A 3 kg object moving at 4 m/s collides with a stationary 1 kg object. After the 
 
 **Correct: B** (index 1)
 
-By conservation of momentum: m1*v1 + m2*v2 = (m1 + m2)*v_final. (3)(4) + (1)(0) = (4)*v_final, so 12 = 4*v_final, giving v_final = 3 m/s.
+By [conservation of momentum](/glossary/): m1*v1 + m2*v2 = (m1 + m2)*v_final. (3)(4) + (1)(0) = (4)*v_final, so 12 = 4*v_final, giving v_final = 3 m/s.
 
 `easy`1 mark
 
@@ -1096,7 +1096,7 @@ A Type I error is rejecting a true null hypothesis (false positive). A Type II e
 ## Cross-References
 
 - **[AP Biology](/biology/)**, Cell biology, genetics, evolution, ecology, and physiology
-- **[AP Chemistry](/chemistry/)**, Atomic structure, bonding, stoichiometry, thermodynamics, and organic chemistry
+- **[AP Chemistry](/chemistry/)**, [Atomic structure](/glossary/), bonding, [stoichiometry](/glossary/), thermodynamics, and organic chemistry
 - **[AP Physics](/physics-1/)**, Mechanics, energy, momentum, rotation, and oscillations
 - **[AP Calculus AB](/calculus-ab/)**, Limits, derivatives, integrals, and applications
 - **[AP Statistics](/statistics/)**, Descriptive statistics, probability, distributions, and hypothesis testing

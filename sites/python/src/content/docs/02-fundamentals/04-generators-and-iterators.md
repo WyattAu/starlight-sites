@@ -23,10 +23,10 @@ categories:
 
 ### The Two Methods
 
-Python's iteration mechanism is built on a two-method protocol defined by the data model. Any object
+Python's iteration mechanism is built on a two-[method](/glossary/) protocol defined by the data model. Any [object](/glossary/)
 that implements `__iter__` and `__next__` is an iterator. The CPython implementation checks for
-these methods via `PyIter_Check()` and `tp_iternext` slots -- the interpreter itself does not care
-whether the object is a built-in type or a user-defined class, only that it satisfies the protocol.
+these methods via `PyIter_Check()` and `tp_iternext` slots -- the [interpreter](/glossary/) itself does not care
+whether the object is a built-in [type](/glossary/) or a user-defined [class](/glossary/), only that it satisfies the protocol.
 
 ```python
 class CountUp:
@@ -49,12 +49,12 @@ class CountUp:
 
 `__iter__` must return the iterator object itself. `__next__` must return the next value or raise
 `StopIteration` to signal exhaustion. There is no other sentinel value, no null convention, no
-Optional return. The exception is the signal -- this is a deliberate design choice that avoids
+Optional return. The [exception](/glossary/) is the signal -- this is a deliberate design choice that avoids
 Ambiguity between "the next value is `None`" and "there are no more values."
 
 ### How `for` Loops Consume the Protocol
 
-A `for` loop is syntactic sugar over the iterator protocol. The statement:
+A `for` loop is syntactic sugar over the [iterator protocol](/glossary/). The statement:
 
 ```python
 for item in iterable:
@@ -110,8 +110,8 @@ import random
 die_rolls = iter(lambda: random.randint(1, 6), 1)  # stops when a 1 is rolled
 ```
 
-The two-argument form is less well-known but genuinely useful for reading from file descriptors,
-Polling APIs, or any situation where you have a function that produces values until some condition
+The two-[argument](/glossary/) form is less well-known but genuinely useful for reading from file descriptors,
+Polling APIs, or any situation where you have a [function](/glossary/) that produces values until some condition
 is met. The callable must take zero arguments.
 
 ```python
@@ -187,7 +187,7 @@ Nothing because the first loop already consumed it.
 
 **Rule of thumb:** if your class maintains iteration state (index, cursor, counter), split it into
 An iterable (the factory) and an iterator (the stateful cursor). If you need a one-shot iterator, a
-Generator function is almost always simpler.
+[Generator](/glossary/) function is almost always simpler.
 
 ## Implementing Custom Iterators
 
@@ -267,7 +267,7 @@ next(it)   # raises StopIteration
 
 There is no `reset()` method on iterators. This is by design -- iterators model a single pass over a
 Sequence. If you need to iterate multiple times, either: (a) re-create the iterable (call `__iter__`
-Again on the factory), (b) materialize the values into a list/tuple, or (c) use `itertools.tee()` to
+Again on the factory), (b) materialize the values into a [list](/glossary/)/[tuple](/glossary/), or (c) use `itertools.tee()` to
 Create independent copies (at the cost of memory proportional to the distance between the slowest
 and fastest consumer).
 
@@ -320,13 +320,13 @@ Frame object (a code execution frame, the same mechanism Python uses for functio
 `next(gen)` is called, CPython resumes execution of the frame from where it last suspended, executes
 until it hits the next `yield`Saves the frame state (local variables, instruction pointer, stack),
 And returns the yielded value. This is not threading or coroutines in the async sense -- it is
-Cooperative multitasking within a single thread, controlled entirely by explicit `next()` calls.
+Cooperative multitasking within a single [thread](/glossary/), controlled entirely by explicit `next()` calls.
 
 ### How Generators Differ from Regular Functions
 
 <div class="table-wrap">
 
-| Property                   | Regular Function        | Generator Function           |
+| [Property](/glossary/)                   | Regular Function        | Generator Function           |
 | -------------------------- | ----------------------- | ---------------------------- |
 | Returns                    | A value (or `None`)     | A generator object           |
 | Body execution             | Runs to completion      | Runs lazily, paused at yield |
@@ -344,7 +344,7 @@ Function, not the number of values it will eventually produce.
 
 A generator function can contain a `return` statement. Unlike regular functions, `return` in a
 Generator cannot return a value to the caller (in the usual sense). Instead, it causes
-`StopIteration` to be raised, and the return value is stored as the `.value` attribute of the
+`StopIteration` to be raised, and the [return value](/glossary/) is stored as the `.value` attribute of the
 `StopIteration` exception:
 
 ```python
@@ -373,7 +373,7 @@ Return value becomes the value of the `yield from` expression in the delegating 
 
 ### Syntax and Semantics
 
-A generator expression has the same syntax as a list comprehension, but uses parentheses instead of
+A [generator expression](/glossary/) has the same syntax as a [list comprehension](/glossary/), but uses parentheses instead of
 Square brackets:
 
 ```python
@@ -582,7 +582,7 @@ print(list(flatten(data)))  # [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ### Coroutine Heritage
 
 Generators in Python predate `async`/`await` by over a decade. Before PEP 492 (Python 3.5),
-Generators were the only mechanism for coroutine-like behavior. The `send()`, `throw()` and `close()`
+Generators were the only mechanism for [coroutine](/glossary/)-like behavior. The `send()`, `throw()` and `close()`
 methods on generator objects exist because generators were originally designed to serve as
 Coroutines.
 
@@ -698,7 +698,7 @@ Resource management in generators.
 
 ### The `@generator` Decorator Pattern
 
-To avoid the priming boilerplate (calling `next()` before `send()`), a common pattern is a decorator
+To avoid the priming boilerplate (calling `next()` before `send()`), a common pattern is a [decorator](/glossary/)
 that auto-primes the generator:
 
 ```python
@@ -779,7 +779,7 @@ print(list(islice(primes(), 10)))            # [2, 3, 5, 7, 11, 13, 17, 19, 23, 
 ```
 
 The prime sieve above is an incremental version of the Sieve of Eratosthenes, sometimes called the
-"incremental sieve" or "O'Neill sieve." It maintains a dictionary of known composite numbers and
+"incremental sieve" or "O'Neill sieve." It maintains a [dictionary](/glossary/) of known composite numbers and
 their generating primes, avoiding the memory cost of a full boolean sieve array. Its time complexity
 is approximately $O(n \log \log n)$ for generating all primes up to $n$ Matching the classical Sieve,
 but its constant factor is higher due to dictionary overhead.
@@ -838,7 +838,7 @@ Benefit of lazy evaluation: **composition without materialization**.
 ### When Laziness Matters
 
 - **Large files.** A 100 GB CSV file cannot be read into memory. A generator that reads one row at a
-  time can process it on a machine with 8 GB of RAM.
+  time can [process](/glossary/) it on a machine with 8 GB of RAM.
 - **Network streams.** Data arriving over a socket or HTTP connection is inherently streaming.
   Generators model this .
 - **Combinatorial explosion.** The set of all subsets of a 30-element set has $2^{30} \approx 10^9$
@@ -991,7 +991,7 @@ of the parsing process.
 
 ## itertools Consumption Patterns
 
-For a full reference to the `itertools` module, see
+For a full reference to the `itertools` [module](/glossary/), see
 [Essential Modules](/05-standard-library/01-essential-modules/).
 
 ### Built-in Consumers
@@ -1271,7 +1271,7 @@ The `send("hello")` value is received by the `yield` expression inside `inner()`
 
 ### Generator Expression Variable Scope
 
-In Python 2, the loop variable in a list comprehension or generator expression leaked into the
+In Python 2, the loop [variable](/glossary/) in a list comprehension or generator expression leaked into the
 Enclosing scope. This was fixed in Python 3, where both list comprehensions and generator
 Expressions have their own scope:
 
@@ -1298,7 +1298,7 @@ print([f() for f in funcs])  # [0, 1, 2, 3, 4]
 ```
 
 This is not specific to generator expressions -- it affects list comprehensions too. The issue is
-that closures capture variables by reference, not by value. The lambda closes over `x`And by the
+that closures capture variables by reference, not by value. The [lambda](/glossary/) closes over `x`And by the
 Time any lambda is called, the loop has finished and `x` is 4.
 
 ### Uncaught Exceptions and Generator Cleanup

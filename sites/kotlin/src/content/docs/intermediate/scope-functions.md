@@ -20,8 +20,8 @@ description: "Scope functions execute a block of code within the context of an o
 
 ## Introduction
 
-Scope functions execute a block of code within the context of an object. Kotlin provides five
-built-in scope functions (`let`, `apply`, `run`, `also`, `with`) and one coroutine-specific function
+[Scope functions](/glossary/) execute a block of code within the context of an object. [Kotlin](/glossary/) provides five
+built-in scope functions (`let`, `apply`, `run`, `also`, `with`) and one [coroutine](/glossary/)-specific [function](/glossary/)
 (`withContext`). They differ in two dimensions: whether the block receives the object as `this`
 (receiver) or as `it` (argument), and what the block returns (the object itself or the block"s
 result).
@@ -195,7 +195,7 @@ val result = data
 
 ## with
 
-`with` is not an extension function. It takes the object as its first argument and a lambda as its
+`with` is not an [extension function](/glossary/). It takes the object as its first argument and a lambda as its
 second. Inside the block, the object is `this`. It returns the block result.
 
 ```kotlin
@@ -265,7 +265,7 @@ suspend fun processWithTimeout() = withContext(TimeoutCoroutineScope(5000)) {
 }
 ```
 
-`withContext` is a suspend function that can only be called from a coroutine or another suspend
+`withContext` is a [suspend function](/glossary/) that can only be called from a coroutine or another suspend
 function. Unlike the other scope functions, it involves coroutine context switching and should be
 used only when thread or context changes are needed.
 

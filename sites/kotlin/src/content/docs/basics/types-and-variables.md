@@ -43,7 +43,7 @@ Prefer `val` everywhere. Use `var` only when the variable genuinely must be reas
 
 ## Basic Types
 
-Kotlin represents all types as objects at the language level. The compiler maps them to JVM
+[Kotlin](/glossary/) represents all types as objects at the language level. The compiler maps them to JVM
 Primitives when possible (no boxing overhead).
 
 <div class="table-wrap">
@@ -98,7 +98,7 @@ val flag = true            // inferred: Boolean
 val items = listOf(1, 2)   // inferred: List<Int>
 ```
 
-Type inference does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
+[Type inference](/glossary/) does not make Kotlin dynamically typed. The inferred type is concrete and enforced at
 Compile time.
 
 ```kotlin
@@ -116,7 +116,7 @@ val response: Result<Data> = fetchFromNetwork()
 
 ## Strings
 
-Strings are immutable. Kotlin supports string templates and multiline strings.
+Strings are immutable. Kotlin supports [string templates](/glossary/) and multiline strings.
 
 ```kotlin
 val name = "World"
@@ -279,7 +279,7 @@ Type aliases are useful for domain modeling and reducing verbosity in complex ge
 - \*\* Using `!!` liberally. Each `!!` is a potential runtime crash. Prefer safe calls, Elvis
   operator, or early returns.
 - \*\* Forgetting that `val` does not imply immutability of the referenced object.
-  `val list = mutableListOf(1, 2)` is a mutable list behind a read-only reference.
+  `val list = mutableListOf(1, 2)` is a mutable [list](/glossary/) behind a read-only reference.
 - \*\* Confusing nullable collections with collections of nullable elements. `List<Int>?` vs
   `List<Int?>` are fundamentally different types.
 - \*\* Using `lateinit` for properties that can be initialized in the constructor. If the value is
@@ -311,7 +311,7 @@ Kotlin's type system is built on three pillars: immutability by default (val ove
 
 ## Cross-References
 
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and function types
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and [function](/glossary/) types
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Null Safety Deep Dive](/advanced/null-safety-deep-dive/) -- advanced null handling patterns
 

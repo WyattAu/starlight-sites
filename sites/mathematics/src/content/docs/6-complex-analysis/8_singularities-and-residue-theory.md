@@ -22,7 +22,7 @@ description: "Let be an isolated singularity of (i.e., is analytic in a puncture
 Let $z_0$ be an isolated singularity of $f$ (i.e., $f$ is analytic in a punctured neighbourhood of
 $z_0$).
 
-**Classification by Laurent series:**
+**Classification by Laurent [series](/glossary/):**
 
 1. **Removable singularity**: $a_n = 0$ for all $n \lt 0$. Can be removed by redefining
    $f(z_0) = a_0$.
@@ -47,7 +47,7 @@ Values arbitrarily close to any complex number in every neighbourhood of $z_0$.
 **Problem.** Classify the singularities of $f(z) = \frac{\sin z}{z}$.
 
 $z = 0$: $\sin z = z - z^3/6 + \cdots$ So $f(z) = 1 - z^2/6 + \cdots$. No negative powers, so $z = 0$
-is a removable singularity. $f(0) = 1$ by continuity.
+is a removable singularity. $f(0) = 1$ by [continuity](/glossary/).
 
 **Problem.** Classify the singularities of $f(z) = \frac{e^z - 1}{z^2}$.
 
@@ -172,7 +172,7 @@ $\int_\gamma \frac{dz}{z^4 + 1} = 2\pi i \cdot 0 = 0$. $\blacksquare$
 
 ## Intuition
 
-Singularities are points where a holomorphic function misbehaves, it either blows up, has a limit, or oscillates infinitely. The Laurent series decomposes a function near a singularity into a regular part (non-negative powers) and a principal part (negative powers). The residue is the coefficient of $1/(z - z_0)$, and it captures the "amount of singularity" in a precise sense. The residue theorem says that the integral around a closed curve equals $2\pi i$ times the sum of residues inside, integrating around a singularity picks up a topological quantity that depends only on what is inside, not on the exact path. This converts hard integration problems into bookkeeping.
+Singularities are points where a holomorphic [function](/glossary/) misbehaves, it either blows up, has a [limit](/glossary/), or oscillates infinitely. The Laurent series decomposes a function near a singularity into a regular part (non-negative powers) and a principal part (negative powers). The residue is the coefficient of $1/(z - z_0)$, and it captures the "amount of singularity" in a precise sense. The residue theorem says that the [integral](/glossary/) around a closed curve equals $2\pi i$ times the sum of residues inside, integrating around a singularity picks up a topological quantity that depends only on what is inside, not on the exact path. This converts hard [integration](/glossary/) problems into bookkeeping.
 
 ### 8.8 Common Mistakes
 

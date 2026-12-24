@@ -179,7 +179,7 @@ Time = $(2 \times 10^9 \times 3) / (2.5 \times 10^9) = 2.4$ seconds.
 ### Von Neumann Bottleneck (HL)
 
 Because instructions and data share a single bus, the CPU cannot fetch an instruction and read/write
-Data simultaneously. This limits throughput.
+Data simultaneously. This [limits](/glossary/) throughput.
 
 **Mitigation techniques:**
 
@@ -226,7 +226,7 @@ RAM because RAM is much faster. When you save your work, it is copied from RAM t
 so it persists after power off.
 
 **ROM (Read Only Memory):** Contains the BIOS/UEFI, which is the first code the CPU executes when
-The computer is powered on. The BIOS initialises hardware and loads the operating system from disk
+The computer is powered on. The BIOS initialises [hardware](/glossary/) and loads the operating system from disk
 into RAM. ROM is non-volatile so the computer can always start up.
 
 **DRAM vs SRAM (HL):**
@@ -391,7 +391,7 @@ Uses digits 0 and 1. Each digit is a **bit**. 8 bits = 1 **byte**.
 
 ### Conversions (OL/HL)
 
-**Binary to decimal:** multiply each bit by its position value ($2^n$) and sum.
+**[Binary](/glossary/) to decimal:** multiply each bit by its position value ($2^n$) and sum.
 
 **Example (OL):** Convert $1101_2$ to decimal.
 
@@ -696,7 +696,7 @@ Result: $01001 = 9$. Check: $6 + 3 = 9$. Correct.
 
 </div>
 
-**Process scheduling algorithms:**
+**Process scheduling [algorithms](/glossary/):**
 
 <div class="table-wrap">
 
@@ -896,7 +896,7 @@ original 8 bytes).
 
 ## Intuition
 
-Computer hardware follows the Von Neumann architecture like a factory follows an assembly line: instructions and data flow through the same channels, processed sequentially by the CPU. The memory hierarchy is a series of trade-offs: registers are fast but tiny, cache is faster than RAM but smaller, and secondary storage is vast but slow. The fetch-decode-execute cycle is the factory's heartbeat, and understanding it explains why some operations are fast (in cache) and others are slow (requiring disk access). The key is to think of hardware not as a black box but as a system of constrained resources competing for speed, space, and power.
+Computer hardware follows the Von Neumann architecture like a factory follows an assembly line: instructions and data flow through the same channels, processed sequentially by the CPU. The memory hierarchy is a [series](/glossary/) of trade-offs: registers are fast but tiny, cache is faster than RAM but smaller, and secondary storage is vast but slow. The fetch-decode-execute cycle is the factory's heartbeat, and understanding it explains why some operations are fast (in cache) and others are slow (requiring disk access). The key is to think of hardware not as a black box but as a system of constrained resources competing for speed, space, and power.
 
 ## Worked Examples
 
@@ -922,7 +922,7 @@ See the examples integrated throughout the sections above.
 
 ### Ordinary Level
 
-1. Describe the components of the CPU and their functions.
+1. Describe the components of the CPU and their [functions](/glossary/).
 2. Explain the fetch-decode-execute cycle.
 3. Convert $11010_2$ to decimal and $42_{10}$ to binary.
 4. Draw a truth table for an OR gate.

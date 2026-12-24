@@ -20,13 +20,13 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ### Additional Flashcard Topics
 
-- **Sorting Algorithms**: bubble sort O(n²), merge sort O(n log n), quicksort O(n log n) average, heapsort O(n log n). Stable sorts preserve relative order of equal elements. In-place sorts use O(1) extra space.
+- **Sorting Algorithms**: [bubble sort](/glossary/) O(n²), [merge sort](/glossary/) O(n log n), quicksort O(n log n) average, heapsort O(n log n). Stable sorts preserve relative order of equal elements. In-place sorts use O(1) extra space.
 
-- **Search Algorithms**: linear search O(n), binary search O(log n) on sorted arrays, hash table O(1) average. Binary search requires sorted data; hash tables require good hash functions.
+- **Search Algorithms**: linear search O(n), [binary search](/glossary/) O(log n) on sorted arrays, [hash table](/glossary/) O(1) average. Binary search requires sorted data; hash tables require good hash functions.
 
-- **Graph Algorithms**: BFS (level-by-level), DFS (depth-first), Dijkstra's (shortest path), Kruskal's/Prim's (MST). BFS uses a queue; DFS uses a stack (or recursion).
+- **Graph Algorithms**: BFS (level-by-level), DFS (depth-first), Dijkstra's (shortest path), Kruskal's/Prim's (MST). BFS uses a [queue](/glossary/); DFS uses a [stack](/glossary/) (or recursion).
 
-- **Dynamic Programming**: solve subproblems once and store results. Optimal substructure + overlapping subproblems = DP candidate. Bottom-up (tabulation) vs top-down (memoisation).
+- **[Dynamic Programming](/glossary/)**: solve subproblems once and store results. Optimal substructure + overlapping subproblems = DP candidate. Bottom-up (tabulation) vs top-down (memoisation).
 
 - **Greedy Algorithms**: make locally optimal choices hoping for global optimum. Greedy works when the problem has matroid structure (e.g., activity selection, Huffman coding).
 
@@ -34,13 +34,13 @@ import { flashcards1, flashcards2, flashcards3, flashcards4 } from '@/data/flash
 
 ## Intuition
 
-Data structures are **organised ways to store and access data**. The choice of data structure determines the efficiency of operations, a linked list is great for insertion but poor for random access; an array is the opposite.
+Data structures are **organised ways to store and access data**. The choice of [data structure](/glossary/) determines the efficiency of operations, a [linked list](/glossary/) is great for insertion but poor for random access; an [array](/glossary/) is the opposite.
 
 **Array vs linked list intuition:** Arrays give O(1) random access but O(n) insertion (shifting elements). Linked lists give O(1) insertion at a known position but O(n) access (traversal). Use arrays when you need fast lookups; use linked lists when you need frequent insertions/deletions.
 
-**Tree intuition:** Binary search trees maintain sorted order while allowing O(log n) search, insert, and delete, if the tree is balanced. An unbalanced BST degenerates into a linked list with O(n) operations. Self-balancing trees (AVL, Red-Black) guarantee O(log n) by restructuring after each modification.
+**[Tree](/glossary/) intuition:** Binary search trees maintain sorted order while allowing O(log n) search, insert, and delete, if the tree is balanced. An unbalanced BST degenerates into a linked list with O(n) operations. Self-balancing trees (AVL, Red-Black) guarantee O(log n) by restructuring after each modification.
 
-**Hash table intuition:** Hash tables map keys to array indices using a hash function. Average-case O(1) operations depend on a good hash function that distributes keys uniformly. Collisions (two keys mapping to the same index) degrade performance, chaining and open addressing are two resolution strategies.
+**Hash table intuition:** Hash tables map keys to array indices using a [hash function](/glossary/). Average-case O(1) operations depend on a good hash function that distributes keys uniformly. Collisions (two keys mapping to the same [index](/glossary/)) degrade performance, chaining and open addressing are two resolution strategies.
 
 ---
 
@@ -50,10 +50,10 @@ Data structures are **organised ways to store and access data**. The choice of d
 
 | Concept | Why It Matters |
 | --------- | --------------- |
-| **Asymptotic analysis** | Describes how runtime scales with input size; the basis for algorithm comparison |
+| **Asymptotic analysis** | Describes how [runtime](/glossary/) scales with input size; the basis for [algorithm](/glossary/) comparison |
 | **Amortised analysis** | Averages cost over a sequence; explains why dynamic array append is O(1) on average |
 | **Balanced trees** | Guarantee O(log n) by maintaining height invariants through rotations |
-| **Hash tables** | Average O(1) lookup; trade space for time; collision strategy matters |
+| **Hash tables** | Average O(1) lookup; trade space for time; [collision](/glossary/) strategy matters |
 | **Priority queues** | Enables efficient access to min/max element; heaps implement this in O(log n) |
 
 </div>
@@ -62,9 +62,9 @@ Data structures are **organised ways to store and access data**. The choice of d
 
 ## Common Pitfalls
 
-**Assuming average-case complexity.** Big-O without qualification means worst case. An algorithm with O(n) worst case may have O(n²) average case if the input distribution is adversarial.
+**Assuming average-case [complexity](/glossary/).** Big-O without qualification means worst case. An algorithm with O(n) worst case may have O(n²) average case if the input distribution is adversarial.
 
-**Ignoring cache performance.** A theoretically optimal algorithm may perform worse than a simpler one on real hardware if it has poor cache locality. Accessing elements scattered across memory causes cache misses that dominate runtime.
+**Ignoring [cache](/glossary/) performance.** A theoretically optimal algorithm may perform worse than a simpler one on real hardware if it has poor cache locality. Accessing elements scattered across memory causes cache misses that dominate runtime.
 
 **Confusing stability with correctness.** A stable sort preserves the relative order of equal elements. Stability matters when sorting by multiple criteria but does not affect correctness of a single sort.
 

@@ -17,9 +17,9 @@ description: "Study notes for Fermi Gas at Finite Temperature with worked exampl
 }
 </script>
 
-**History.** Arnold Sommerfeld's 1927 expansion applied the year-old Fermi-Dirac distribution to metals and resolved a puzzle that had defeated classical theory: the electron gas seemed to carry no heat capacity at all. Classical statistics predicted electrons should contribute a full 3R/2 per mole of metal, observed was percent-level, and Sommerfeld's expansion explained the discrepancy as the Pauli principle's freeze on all but a thin shell of electrons near the Fermi surface.
+**History.** Arnold Sommerfeld's 1927 expansion applied the year-old Fermi-Dirac distribution to metals and resolved a puzzle that had defeated classical theory: the electron gas seemed to carry no [heat](/glossary/) capacity at all. Classical statistics predicted electrons should contribute a full 3R/2 per mole of metal, observed was percent-level, and Sommerfeld's expansion explained the discrepancy as the Pauli principle's freeze on all but a thin shell of electrons near the Fermi surface.
 
-**Ponder (attempt the dissection).** Classical equipartition predicts each copper conduction electron carries (3/2) kT of kinetic energy, adding roughly 3R/2 per mole of heat capacity at room temperature. Observation: the electronic contribution is about one hundredth of that. Attempt the dissection using the Fermi distribution's shape: which electrons can absorb thermal energy of order kT, and what fraction of the gas is that?
+**Ponder (attempt the dissection).** Classical equipartition predicts each copper conduction electron carries (3/2) kT of [kinetic energy](/glossary/), adding roughly 3R/2 per mole of heat capacity at room temperature. Observation: the electronic contribution is about one hundredth of that. Attempt the dissection using the Fermi distribution's shape: which electrons can absorb thermal energy of order kT, and what fraction of the gas is that?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -313,7 +313,7 @@ $\blacksquare$
 
 ## Intuition
 
-A Fermi gas at finite temperature is like a theatre filling up with picky patrons. At absolute zero, every seat up to the Fermi energy is occupied, and the Fermi sea is perfectly flat. As temperature rises, only those electrons near the Fermi surface can be thermally excited, because the Pauli exclusion principle blocks transitions to already-occupied states. This is why the electronic specific heat is linear in temperature rather than following the classical equipartition theorem. The Sommerfeld expansion captures this by showing that thermal effects are confined to a narrow window of width kT around the Fermi energy. At ordinary temperatures in metals, only about one in a thousand conduction electrons participates in thermal physics.
+A Fermi gas at finite temperature is like a theatre filling up with picky patrons. At [absolute zero](/glossary/), every seat up to the Fermi energy is occupied, and the Fermi sea is perfectly flat. As temperature rises, only those electrons near the Fermi surface can be thermally excited, because the Pauli exclusion principle blocks transitions to already-occupied states. This is why the electronic specific heat is linear in temperature rather than following the classical equipartition theorem. The Sommerfeld expansion captures this by showing that thermal effects are confined to a narrow window of width kT around the Fermi energy. At ordinary temperatures in metals, only about one in a thousand conduction electrons participates in thermal physics.
 
 ### 4.9 Summary Table
 

@@ -24,20 +24,20 @@ description: "Study notes for Summary | Mathematics - Wyatt's Notes with worked 
 | Topological space             | Set + open sets satisfying the three axioms                                                          |
 | Closed sets                   | Complements of open sets; finite unions, arbitrary intersections                                     |
 | Closure / interior / boundary | $\overline{A}$, $\operatorname{int}(A)$, $\partial A = \overline{A} \setminus \operatorname{int}(A)$ |
-| Continuity                    | $f^{-1}(\text{open})$ is open                                                                        |
+| [Continuity](/glossary/)                    | $f^{-1}(\text{open})$ is open                                                                        |
 | Homeomorphism                 | Bijective continuous map with continuous inverse                                                     |
-| Compactness                   | Every open cover has a finite subcover                                                               |
+| [Compactness](/glossary/)                   | Every open cover has a finite subcover                                                               |
 | Heine–Borel                   | In $\mathbb{R}^n$: compact $\Leftrightarrow$ closed and bounded                                      |
 | Connectedness                 | No separation into two disjoint nonempty open sets                                                   |
 | Path-connectedness            | Any two points joined by a continuous path                                                           |
-| Metric space                  | Set + distance function satisfying the three axioms                                                  |
-| Completeness                  | Every Cauchy sequence converges                                                                      |
+| Metric space                  | Set + distance [function](/glossary/) satisfying the three axioms                                                  |
+| Completeness                  | Every [Cauchy sequence](/glossary/) converges                                                                      |
 | Banach fixed point            | Contractions on complete metric spaces have unique fixed points                                      |
 | $T_0$–$T_4$                   | Increasingly strong separation axioms                                                                |
 | Fundamental group $\pi_1$     | Homotopy classes of loops; a topological invariant                                                   |
 | Euler characteristic $\chi$   | $V - E + F$; classifies compact surfaces                                                     |
-| Subspace topology             | $\tau_Y = {U \cap Y : U \in \tau_X}$ on $Y \subseteq X$ |
-| Product topology              | Basis of $\prod U_i$ where each $U_i$ is open and $U_i = X_i$ for all but finitely many $i$ |
+| Subspace [topology](/glossary/)             | $\tau_Y = {U \cap Y : U \in \tau_X}$ on $Y \subseteq X$ |
+| Product topology              | [Basis](/glossary/) of $\prod U_i$ where each $U_i$ is open and $U_i = X_i$ for all but finitely many $i$ |
 | Quotient topology             | $U \subseteq X/{\sim}$ is open iff $q^{-1}(U)$ is open in $X$ |
 
 </div>
@@ -88,7 +88,7 @@ bijective with inverse $f^{-1}(y) = y/(1+y)$, also continuous. Hence $(0, 1) \co
 
 **Problem:** Is the set ${1/n : n \in \mathbb{N}} \cup {0}$ compact in $\mathbb{R}$?
 
-**Solution:** Yes. The set is closed (its only limit point is $0$, which is included) and bounded
+**Solution:** Yes. The set is closed (its only [limit](/glossary/) point is $0$, which is included) and bounded
 (contained in $[0, 1]$). By Heine-Borel, it is compact. Alternatively, any open cover contains a
 neighbourhood of $0$ that covers all but finitely many points.
 

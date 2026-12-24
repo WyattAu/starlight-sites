@@ -19,13 +19,13 @@ description: "Vector Calculus: comprehensive educational content notes with prec
 
 ### 3.1 Vector Fields
 
-A **vector field** on $\mathbb{R}^n$ is a function
+A **[vector](/glossary/) field** on $\mathbb{R}^n$ is a [function](/glossary/)
 $\mathbf{F} : D \subseteq \mathbb{R}^n \to \mathbb{R}^n$.
 
 A vector field $\mathbf{F} = (P, Q, R)$ on $\mathbb{R}^3$ is **conservative** if there exists a
 scalar Potential $\phi$ such that $\mathbf{F} = \nabla \phi$.
 
-**Theorem 3.1.** $\mathbf{F}$ is conservative (on a connected domain) if and only if
+**Theorem 3.1.** $\mathbf{F}$ is conservative (on a connected [domain](/glossary/)) if and only if
 $\nabla \times \mathbf{F} = \mathbf{0}$.
 
 _Proof._ ($\Rightarrow$) If $\mathbf{F} = \nabla \phi$ with $\phi \in C^2$ Then by Clairaut's theorem
@@ -40,7 +40,7 @@ path), And one verifies that $\nabla \phi = \mathbf{F}$. $\blacksquare$
 
 ### 3.2 Line Integrals
 
-**Definition.** The **line integral** of a vector field $\mathbf{F}$ along a curve $C$ parameterised
+**Definition.** The **line [integral](/glossary/)** of a vector field $\mathbf{F}$ along a curve $C$ parameterised
 by $\mathbf{r}(t)$ for $a \leq t \leq b$ is
 
 $$
@@ -61,7 +61,7 @@ $$
 \int_C \mathbf{F} \cdot d\mathbf{r} = \int_a^b \nabla \phi(\mathbf{r}(t)) \cdot \mathbf{r}'(t)\, dt = \int_a^b \frac{d}{dt}\left[\phi(\mathbf{r}(t))\right]\, dt = \phi(\mathbf{r}(b)) - \phi(\mathbf{r}(a)) = \phi(B) - \phi(A)
 $$
 
-By the chain rule. $\blacksquare$
+By the [chain rule](/glossary/). $\blacksquare$
 
 **Corollary 3.3.** The line integral of a conservative field around any closed curve is zero.
 
@@ -183,7 +183,7 @@ $$
 \nabla \times \mathbf{F} = \left(\frac{\partial R}{\partial y} - \frac{\partial Q}{\partial z},\, \frac{\partial P}{\partial z} - \frac{\partial R}{\partial x},\, \frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right)
 $$
 
-The **divergence** of $\mathbf{F}$ is
+The **[divergence](/glossary/)** of $\mathbf{F}$ is
 
 $$
 \nabla \cdot \mathbf{F} = \frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z}
@@ -497,9 +497,9 @@ Therefore $\phi(x,y,z) = x^2 y + xz^2 + y^2 z + C$. $\blacksquare$
 
 Divergence measures how much a vector field "flows out" of a point. If the divergence is positive, the point is a source; if negative, it is a sink. The divergence theorem says that the total flow out of a volume equals the total flux through its boundary, which is a conservation law: what flows in must flow out.
 
-Curl measures the local rotation or "swirl" of a vector field. If the curl is non-zero, the field has a tendency to circulate around that point. Stokes' theorem says that the circulation of a field around a closed curve equals the total curl through any surface bounded by that curve, which generalises the fundamental theorem of calculus to surfaces.
+Curl measures the local rotation or "swirl" of a vector field. If the curl is non-zero, the field has a tendency to circulate around that point. Stokes' theorem says that the circulation of a field around a closed curve equals the total curl through any surface bounded by that curve, which generalises the [fundamental theorem of calculus](/glossary/) to surfaces.
 
-The general pattern connecting all these theorems is: the integral of a derivative over a region equals the integral of the original function over the boundary. This is the multivariable fundamental theorem of calculus. Green's theorem (planar circulation), Stokes' theorem (surface circulation), and the divergence theorem (volume flux) are all instances of the same abstract principle applied to different dimensions. A conservative field, one that is the gradient of a potential, has zero curl and zero circulation around closed loops, which is why line integrals become path-independent.
+The general pattern connecting all these theorems is: the integral of a [derivative](/glossary/) over a region equals the integral of the original function over the boundary. This is the multivariable fundamental theorem of calculus. Green's theorem (planar circulation), Stokes' theorem (surface circulation), and the divergence theorem (volume flux) are all instances of the same abstract principle applied to different dimensions. A conservative field, one that is the gradient of a potential, has zero curl and zero circulation around closed loops, which is why line integrals become path-independent.
 
 ### 3.10 Relationships Among the Fundamental Theorems
 

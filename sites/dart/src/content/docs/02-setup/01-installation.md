@@ -21,7 +21,7 @@ categories:
 
 ## IDE choice
 
-My recommended IDE for Dart is modifying the text editor VSCode with Dart and Flutter extensions:
+My recommended IDE for [Dart](/glossary/) is modifying the text editor VSCode with Dart and Flutter extensions:
 
 - `dart-code.dart-code`
 - `dart-code.flutter`
@@ -177,7 +177,7 @@ Install VS Code, then add these extensions:
 | Extension        | ID                          | Purpose                                    |
 | ---------------- | --------------------------- | ------------------------------------------ |
 | Dart             | `dart-code.dart-code`       | Syntax, analysis, debugging, pub support   |
-| Flutter          | `dart-code.flutter`         | Widget editing, DevTools, emulator control |
+| Flutter          | `dart-code.flutter`         | [Widget](/glossary/) editing, DevTools, emulator control |
 | Flutter Snippets | `alexisvt.flutter-snippets` | Boilerplate code generation                |
 
 </div>

@@ -23,7 +23,7 @@ URL: https://economics.wyattau.com/1-microeconomic-theory/general-equilibrium/
 
 The [consumer problem](/1-microeconomic-theory/utility-maximisation/) took prices as given;
 the [welfare theorems](/3_welfare-theorems/) evaluated the allocation those choices produce.
-General equilibrium closes the loop: *all* markets clear *simultaneously*, with prices doing the
+[General equilibrium](/glossary/) closes the loop: *all* markets clear *simultaneously*, with prices doing the
 coordinating. The question the theory answers: does a set of prices exist that clears every
 market at once? The answer is yes; under hypotheses the proof locates precisely; and the
 proof is the [game-theory track's](/4-game-theory/nash-equilibrium/) fixed-point argument
@@ -35,7 +35,7 @@ applied to prices instead of strategies.
 locally nonsatiated, convex preferences $\succsim_i$ on $\mathbb{R}^n_+$ and endowment
 $\omega_i \gg 0$. Aggregate endowment $\bar{\omega} = \sum_i \omega_i \gg 0$.
 
-**Definition.** A **competitive equilibrium** is $(p^*, (x_i^*))$ with $p^* \geq 0$,
+**Definition.** A **[competitive equilibrium](/glossary/)** is $(p^*, (x_i^*))$ with $p^* \geq 0$,
 $p^* \neq 0$, such that:
 
 1. Each $x_i^*$ maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i}$ (utility
@@ -206,12 +206,12 @@ are exactly what applied work leans on.
 ## The dependency chain
 
 1. [Preferences and Utility](/1-microeconomic-theory/preferences-and-utility/); the axioms,
-   and the theorem that continuous preferences admit a continuous utility representation.
+   and the theorem that continuous preferences admit a continuous [utility representation](/glossary/).
 2. [Utility Maximisation](/1-microeconomic-theory/utility-maximisation/); the consumer problem,
-   Marshallian demand, indirect utility, expenditure function, Shephard's lemma, and the Slutsky
+   Marshallian demand, [indirect utility](/glossary/), [expenditure function](/glossary/), Shephard's lemma, and the Slutsky
    decomposition; with proofs.
 3. [Production, Cost, and the Firm](/1-microeconomic-theory/production-and-firm/); cost minimisation by Lagrangian, Shephard's lemma proved, Hotelling's lemma, and the duality between production and cost.
-4. General equilibrium and the welfare theorems (coming).
+4. [General equilibrium](/glossary/) and the welfare theorems (coming).
 
 ## Prerequisites
 
@@ -315,7 +315,7 @@ in lexicographic order forces uncountably many disjoint open intervals in $\math
 ### 4. Convexity's Work
 
 Convexity of preferences does not affect representation; it affects what *maximisation* returns.
-On the budget set (a simplex, hence convex), maximising a *quasiconcave* utility (weakly convex
+On the [budget set](/glossary/) (a simplex, hence convex), maximising a *quasiconcave* utility (weakly convex
 preferences) yields a convex set of optima; strict convexity collapses it to a single point:
 
 **Proposition 4.1.** With strictly convex preferences and a convex budget set $B$, the argmax
@@ -414,7 +414,7 @@ optimum). $\blacksquare$
 
 The economic reading of $\lambda$: the **marginal cost of output**; the rate at which cost
 rises when the output target rises by one unit. This is not a definition but a *result*:
-$\lambda = \partial c / \partial y$ by the envelope theorem, proved in §4.
+$\lambda = \partial c / \partial y$ by the [envelope theorem](/glossary/), proved in §4.
 
 ### 3. Shephard's Lemma
 
@@ -427,7 +427,7 @@ $$
 - the partial derivative of the cost function with respect to input price $j$ is the
 conditional demand for input $j$.
 
-**Proof.** The proof mirrors Shephard's lemma for the expenditure function on the consumer
+**Proof.** The proof mirrors Shephard's lemma for the [expenditure function](/glossary/) on the consumer
 side: differentiate the identity $c(w, y) = w \cdot x(w, y)$ with respect to $w_j$:
 
 $$
@@ -496,7 +496,7 @@ feasible plans is concave; the same "infimum of linears is concave" argument as 
 function's convexity, with the min/max roles swapped). The recovery formula is the
 **indirect-direct duality**: the cost function encodes the technology's shape, and fixing any
 reference $w$ recovers the output level achievable from a given input bundle by inverting the
-cost function; the same duality as the consumer's indirect utility and Marshallian demand.
+cost function; the same duality as the consumer's [indirect utility](/glossary/) and Marshallian demand.
 $\blacksquare$
 
 ### 6. What the Duality Buys in Practice
@@ -558,14 +558,14 @@ URL: https://economics.wyattau.com/1-microeconomic-theory/utility-maximisation/
 
 ### 1. The Consumer Problem
 
-**Definition.** With wealth $w > 0$ and prices $p \gg 0$ (strictly positive), the budget set is
+**Definition.** With wealth $w > 0$ and prices $p \gg 0$ (strictly positive), the [budget set](/glossary/) is
 $B(p, w) = \{x \in \mathbb{R}^n_+ : p \cdot x \leq w\}$ and the consumer solves
 
 $$
 v(p, w) = \max_{x \in B(p,w)} u(x), \qquad x(p, w) \in \arg\max_{x \in B(p,w)} u(x).
 $$
 
-$v$ is the **indirect utility function**; $x(p, w)$ the **Marshallian** (uncompensated) demand.
+$v$ is the **[indirect utility](/glossary/) function**; $x(p, w)$ the **Marshallian** (uncompensated) demand.
 
 **Proposition 1.1 (Existence).** If $u$ is continuous and $p \gg 0$, $x(p,w)$ is nonempty.
 
@@ -579,7 +579,7 @@ infinite amounts of the free good.
 
 ### 2. The Expenditure Function and Shephard's Lemma
 
-**Definition.** The expenditure function solves the *dual* problem:
+**Definition.** The [expenditure function](/glossary/) solves the *dual* problem:
 
 $$
 e(p, u) = \min_{x} p \cdot x \quad \text{s.t.} \quad u(x) \geq u,
@@ -604,7 +604,7 @@ The second term vanishes: at the optimum, the bundle $h(p,u)$ reaches exactly ut
 (local nonsatiation means the constraint binds, $u(h(p,u)) = u$), so perturbing $h$ along
 $\partial h/\partial p_i$; which keeps utility *constant* to first order; cannot lower
 expenditure; the envelope condition gives $\sum_j p_j \, \partial h_j/\partial p_i = 0$.
-Formally this is the **envelope theorem**: the derivative of the value function with respect to a
+Formally this is the **[envelope theorem](/glossary/)**: the derivative of the value function with respect to a
 parameter equals the partial derivative of the objective, because the choice-adjustment term is
 orthogonal to the constraint at the optimum. $\blacksquare$
 
@@ -728,8 +728,8 @@ $(x_1, \dots, x_m)$ with $\sum_i x_i = \bar{\omega}$ (feasibility).
 allocation $(x_i')$ with $x_i' \succsim_i x_i^*$ for every $i$ and $x_i' \succ_i x_i^*$ for
 some $i$.
 
-**Definition.** A **competitive equilibrium** is a price vector $p \in \mathbb{R}^n_+$ and an
-allocation $(x_i^*)$ such that each $x_i^*$ maximises $u_i$ on the budget set
+**Definition.** A **[competitive equilibrium](/glossary/)** is a price vector $p \in \mathbb{R}^n_+$ and an
+allocation $(x_i^*)$ such that each $x_i^*$ maximises $u_i$ on the [budget set](/glossary/)
 ${x : p \cdot x \leq p \cdot \omega_i}$ and markets clear.
 
 ### 2. The First Welfare Theorem
@@ -774,7 +774,7 @@ maximises $u_i$ on ${x : p^* \cdot x \leq p^* \cdot \omega_i + T_i}$.
 $A = \{\sum_i y_i : y_i \succ_i x_i^*, \sum_i y_i \leq \bar{\omega}\}$ of allocations that make
 someone strictly better off (with others at least as well off) is, by convexity of preferences,
 a **convex** set; the feasible set $\{\bar{\omega}\}$ is a single point (convex); and; by
-Pareto efficiency; they do not intersect. By the **separating hyperplane theorem** for convex
+[Pareto efficiency](/glossary/); they do not intersect. By the **separating hyperplane theorem** for convex
 sets, there is a nonzero price vector $p^*$ and scalar $c$ with
 
 $$
@@ -829,7 +829,7 @@ hyperplane need not exist, and efficient allocations can be unreachable by any p
 
 - [The OLS estimator](/3-econometrics/ols-estimator/); the empirical machinery for testing
   which theorem's hypotheses a real market violates.
-- Production and general equilibrium (next in track); the firm's profit maximisation joins the
+- Production and [general equilibrium](/glossary/) (next in track); the firm's profit maximisation joins the
   consumer's, and the fixed-point machinery from the game-theory track returns for existence.
 
 ## Related in this track
@@ -1166,7 +1166,7 @@ steady state, giving $\dot{k} \approx -(1 - \alpha)(n + g + \delta)(k - k^*)$. T
 speed is $\lambda = (1 - \alpha)(n + g + \delta)$; the coefficient the convergence regressions
 estimate. $\blacksquare$
 
-**Comparative static.** Raising $s$: $h(k)$ shifts up, the crossing moves right; higher $k^*$,
+**[Comparative static](/glossary/).** Raising $s$: $h(k)$ shifts up, the crossing moves right; higher $k^*$,
 higher steady-state income, but **no permanent growth effect**: once $k^*$ is reached, growth per
 effective worker is $g$ (from technology) regardless of $s$. This is the model's central
 discipline on policy: saving changes the *level*, only technology changes the *rate*. Explaining
@@ -1211,7 +1211,7 @@ URL: https://economics.wyattau.com/3-econometrics/consistency-and-failure-modes/
 ### 1. Why Consistency Is the Practical Guarantee
 
 Unbiasedness is a finite-sample statement: it holds at every $n$ but requires $X$ fixed and
-strict exogeneity. Real data has random regressors, and the questions economists ask usually have
+[strict exogeneity](/glossary/). Real data has random regressors, and the questions economists ask usually have
 no perfect controls. The property that survives is **consistency**:
 
 $$
@@ -1377,9 +1377,9 @@ URL: https://economics.wyattau.com/3-econometrics/gauss-markov/
 
 ### 1. The Claim
 
-**Theorem (Gauss--Markov).** Under the linear model with strict exogeneity
-$E[u \mid X] = 0$ and spherical errors $\operatorname{Var}(u \mid X) = \sigma^2 I_n$, the OLS
-estimator $\hat{\beta} = (X'X)^{-1}X'y$ is the **best linear unbiased estimator** (BLUE): among
+**Theorem (Gauss--Markov).** Under the linear model with [strict exogeneity](/glossary/)
+$E[u \mid X] = 0$ and [spherical errors](/glossary/) $\operatorname{Var}(u \mid X) = \sigma^2 I_n$, the OLS
+estimator $\hat{\beta} = (X'X)^{-1}X'y$ is the **best linear unbiased estimator** ([BLUE](/glossary/)): among
 all estimators of the form $\tilde{\beta} = Cy$ with $C$ any fixed $k \times n$ matrix that is
 unbiased, $\hat{\beta}$ has the smallest variance -
 $\operatorname{Var}(\tilde{\beta} \mid X) - \operatorname{Var}(\hat{\beta} \mid X)$ is positive
@@ -1519,7 +1519,7 @@ hypothesis is doing the work is only visible inside the proof.
 ## The dependency chain
 
 1. [The OLS Estimator](/3-econometrics/ols-estimator/); the linear model, the orthogonality
-   condition, algebraic properties, and unbiasedness under strict exogeneity. Everything else
+   condition, algebraic properties, and unbiasedness under [strict exogeneity](/glossary/). Everything else
    builds on the decomposition proved here.
 2. [Gauss--Markov](/3-econometrics/gauss-markov/); the theorem that OLS is the **best linear
    unbiased estimator**, proved by completing the square. The proof shows exactly which
@@ -1572,7 +1572,7 @@ $$
 
 with $s^2 = \hat{u}'\hat{u}/(n-k)$ the unbiased variance estimate (proved on the OLS page).
 
-**Theorem 2.1.** Under strict exogeneity, spherical errors, **and normality**
+**Theorem 2.1.** Under [strict exogeneity](/glossary/), [spherical errors](/glossary/), **and normality**
 ($u_i \overset{iid}{\sim} N(0, \sigma^2)$), $t_j$ follows the $t$ distribution with $n - k$
 degrees of freedom.
 
@@ -1837,7 +1837,7 @@ $k < n$, $\beta$ is $k \times 1$, and $u$ is $n \times 1$ unobserved.
 
 ### 2. Least Squares as Orthogonality
 
-**Definition.** The OLS estimator $\hat{\beta}$ minimises the residual sum of squares
+**Definition.** The [OLS estimator](/glossary/) $\hat{\beta}$ minimises the residual sum of squares
 $S(\beta) = (y - X\beta)'(y - X\beta)$.
 
 **Proposition 2.1.** $\hat{\beta}$ exists, is unique, and equals $(X'X)^{-1}X'y$.
@@ -1892,7 +1892,7 @@ $$
 
 Two hypotheses convert this identity into guarantees, and it is worth naming which buys which:
 
-- **Strict exogeneity**: $E[u \mid X] = 0$. This buys *unbiasedness*.
+- **[Strict exogeneity](/glossary/)**: $E[u \mid X] = 0$. This buys *unbiasedness*.
 - **Homoskedasticity + no serial correlation**: $\operatorname{Var}(u \mid X) = \sigma^2 I_n$.
   This buys the *variance formula* and, with the next page's construction, *efficiency*.
 
@@ -1911,7 +1911,7 @@ matter how large the sample*; bias is a finite-sample disease that more data doe
 
 ### 6. The Variance
 
-**Theorem 6.1.** Under strict exogeneity and spherical errors
+**Theorem 6.1.** Under strict exogeneity and [spherical errors](/glossary/)
 ($\operatorname{Var}(u \mid X) = \sigma^2 I_n$):
 
 $$
@@ -1988,8 +1988,8 @@ the proof's hypotheses; compact convex strategy spaces, nonempty convex values, 
 are exactly the assumptions whose failure defines the interesting research areas.
 
 - **[Nash Equilibrium](/4-game-theory/nash-equilibrium/)**; dominance and iterated
-  elimination (with the statewise argument for why strict dominance survives and weak dominance
-  does not), best responses, the mixed extension, the Cournot worked example, and the Nash
+  elimination (with the statewise argument for why [strict dominance](/glossary/) survives and weak dominance
+  does not), best responses, the [mixed extension](/glossary/), the Cournot worked example, and the Nash
   existence theorem proved via Kakutani.
 
 ## Prerequisites
@@ -2055,11 +2055,11 @@ every $s_{-i}$.
 **Proposition 2.1.** A strictly dominated strategy is played with probability zero in every Nash
 equilibrium.
 
-**Proof.** Let $s_i^*$ be strictly dominated by $s_i'$ and suppose $\sigma$ is a Nash equilibrium
+**Proof.** Let $s_i^*$ be strictly dominated by $s_i'$ and suppose $\sigma$ is a [Nash equilibrium](/glossary/)
 in which $\sigma_i(s_i^*) > 0$. Consider the mixed strategy $\tilde{\sigma}_i$ that shifts all of
 $\sigma_i$'s mass on $s_i^*$ to $s_i'$, holding the rest fixed. Player $i$'s payoff changes by
 exactly $\sigma_i(s_i^*)\bigl[u_i(s_i', s_{-i}^{\sigma}) - u_i(s_i^*, s_{-i}^{\sigma})\bigr] > 0$
-for *every* realisation $s_{-i}^{\sigma}$ of the opponents' play (strict dominance holds
+for *every* realisation $s_{-i}^{\sigma}$ of the opponents' play ([strict dominance](/glossary/) holds
 statewise), hence in expectation; contradicting the equilibrium no-profitable-deviation
 condition. $\blacksquare$
 
@@ -2087,7 +2087,7 @@ solution of best responses *is* the definition of Nash equilibrium. $\blacksquar
 
 Pure equilibria can fail to exist (matching pennies). The fix: randomise.
 
-**Definition.** The **mixed extension** allows $\sigma_i \in \Delta(S_i)$ (probability
+**Definition.** The **[mixed extension](/glossary/)** allows $\sigma_i \in \Delta(S_i)$ (probability
 distributions), with payoffs $u_i(\sigma) = \sum_s \bigl(\prod_j \sigma_j(s_j)\bigr) u_i(s)$. Write
 $\sigma = (\sigma_i, \sigma_{-i})$.
 
@@ -2106,7 +2106,7 @@ fixed-point theorem:
    function ($u_i$ is a polynomial; multilinear; in the mixed strategies) over the compact set
    $\Delta(S_i)$; Weierstrass delivers the maximum.
 3. $BR_i(\sigma_{-i})$ is convex: $u_i(\cdot, \sigma_{-i})$ is *linear* in $\sigma_i$, so mixing
-   two best responses with any weights is again a best response (the expected payoff of a mixture
+   two best responses with any weights is again a [best response](/glossary/) (the expected payoff of a mixture
    of maximisers is the mixture of the maxima).
 4. $BR_i$ has a closed graph: take $\sigma_{-i}^k \to \sigma_{-i}$ and $s_i^k \in
    BR_i(\sigma_{-i}^k)$ with $s_i^k \to s_i$; for any $s_i'$, $u_i(s_i^k, \sigma_{-i}^k) \geq
@@ -2120,7 +2120,7 @@ $\blacksquare$
 The proof is worth memorising *structurally*, because almost every existence theorem in economics
 is this proof with different objects: a compact convex strategy space, a correspondence with
 nonempty convex values and closed graph, a fixed-point theorem. What changes across applications
-is which fixed-point theorem the hypotheses support; Kakutani for games and general equilibrium,
+is which fixed-point theorem the hypotheses support; Kakutani for games and [general equilibrium](/glossary/),
 Brouwer when the correspondence is a function, Tarski when it is monotone (supermodular games).
 
 ### 5. Finding Equilibria in Practice
@@ -2354,7 +2354,7 @@ covers all four. Nothing more exotic until the central limit theorem, proved the
 ### 6. Self-test
 
 1. Demand shifts from $Q = 100 - 2P$ to $Q = 120 - 2P$. What happens to $P^*$ and why, in one
-   sentence with the comparative static? (§2; $P^*$ rises by $\frac{20}{b+d}$-equivalent:
+   sentence with the [comparative static](/glossary/)? (§2; $P^*$ rises by $\frac{20}{b+d}$-equivalent:
    $\frac{\partial P^*}{\partial a} = \frac{1}{b+d}$.)
 2. A point elasticity is $-1.5$ at the current price. Price rises 2%. What happens to quantity,
    approximately? (§1; falls by about 3%.)
@@ -2517,7 +2517,7 @@ unbiasedness, which buys efficiency, which makes an equilibrium exist.
 
 ## The tracks
 
-- **[Microeconomic Theory](/1-microeconomic-theory/)**; preferences, the utility representation
+- **[Microeconomic Theory](/1-microeconomic-theory/)**; preferences, the [utility representation](/glossary/)
   theorem, the consumer problem, expenditure duality with Shephard's lemma proved, the Slutsky
   decomposition derived exactly, and the welfare theorems. Start here: the consumer's problem is
   the load-bearing model for everything downstream, and the duality machinery is reused by every
@@ -2526,7 +2526,7 @@ unbiasedness, which buys efficiency, which makes an equilibrium exist.
   are derived rather than described: the Solow steady state proved to exist and be stable, the
   Ramsey Euler equation derived from the household problem, and the multiplier read off the
   Keynesian cross before IS--LM is laid over it.
-- **[Econometrics](/3-econometrics/)**; the OLS estimator from the orthogonality condition up,
+- **[Econometrics](/3-econometrics/)**; the [OLS estimator](/glossary/) from the orthogonality condition up,
   unbiasedness with the exact location of the exogeneity input located inside the proof, and
   Gauss--Markov in full by completing the square; including the table of which hypothesis buys
   which part of the conclusion, because that table is what applied work consults when a result
@@ -2558,7 +2558,7 @@ proof standard is the bar this site holds itself to.
 A-Level and IB economics teach institutions, diagrams, and evaluation technique; this site
 teaches the machinery underneath. Supply and demand is the exam-board treatment of what the
 micro track proves as constrained optimisation meeting market clearing; elasticity is a
-comparative static; game theory at IB level is the informal version of the equilibrium existence
+[comparative static](/glossary/); game theory at IB level is the informal version of the equilibrium existence
 result proved here. The two levels reinforce each other, and the cross-references between them
 are deliberate.
 
@@ -2607,7 +2607,7 @@ occurs.
 
 ## Where the site is going
 
-The macro track's growth pages land next, then general equilibrium with the welfare theorems
+The macro track's growth pages land next, then [general equilibrium](/glossary/) with the welfare theorems
 proved, then the econometrics track's asymptotics and inference pages. The game-theory track
 continues into sequential games and subgame perfection. Each addition follows the site standard:
 proved, hypotheses named, defined before use.
@@ -2662,10 +2662,10 @@ what applied failures reveal.
 
 | Track | What it proves |
 | --- | --- |
-| [Microeconomic Theory](/1-microeconomic-theory/) | Representation of preferences, demand existence, Shephard's lemma, the Slutsky decomposition |
+| [Microeconomic Theory](/1-microeconomic-theory/) | Representation of preferences, demand existence, Shephard's lemma, the [Slutsky decomposition](/glossary/) |
 | [Macroeconomics](/2-macroeconomics/) | The Solow model's mechanics, the Ramsey Euler equation, the multiplier |
 | [Econometrics](/3-econometrics/) | OLS unbiasedness, the variance formula, Gauss--Markov in full |
-| [Game Theory](/4-game-theory/) | Strict dominance survival, Nash existence for finite games via Kakutani |
+| [Game Theory](/4-game-theory/) | [Strict dominance](/glossary/) survival, Nash existence for finite games via Kakutani |
 
 </div>
 

@@ -22,9 +22,9 @@ categories:
 
 ## Algebra
 
-Algebra is a fundamental area of the Leaving Certificate Mathematics syllabus, appearing in both
-paper 1 and Paper 2. This topic covers algebraic expressions, equations, inequalities, complex
-Numbers, matrices, and sequences.
+[Algebra](/glossary/) is a fundamental area of the [Leaving Certificate](/glossary/) Mathematics syllabus, appearing in both
+[paper 1](/glossary/) and [Paper 2](/glossary/). This topic covers algebraic expressions, equations, inequalities, complex
+Numbers, matrices, and [sequences](/glossary/).
 
 ## Algebraic Expressions
 

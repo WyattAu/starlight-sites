@@ -91,7 +91,7 @@ Braced block.
 
 ## `match` Expressions
 
-`match` is Rust's most powerful control flow construct. It performs exhaustive pattern matching
+`match` is Rust's most powerful control flow construct. It performs exhaustive [pattern matching](/glossary/)
 against a value and executes the first matching arm.
 
 ```rust
@@ -117,7 +117,7 @@ fn value_in_cents(coin: &Coin) -> u8 {
 
 ### Exhaustiveness
 
-The compiler verifies that every possible value is covered. Adding a new variant to an enum causes
+The compiler verifies that every possible value is covered. Adding a new [variant](/glossary/) to an [enum](/glossary/) causes
 every `match` on that enum to produce a compile error until updated:
 
 ```rust
@@ -138,7 +138,7 @@ does not bind the value.
 
 ### Match Guards
 
-Add an `if` condition to a match arm for additional filtering:
+Add an `if` condition to a [match arm](/glossary/) for additional filtering:
 
 ```rust
 let num = Some(4);
@@ -186,7 +186,7 @@ match r {
 
 ### Match as a Destructuring Tool
 
-`match` is the primary mechanism for destructuring tuples, structs, and enums:
+`match` is the primary mechanism for [destructuring](/glossary/) tuples, structs, and enums:
 
 ```rust
 struct Point { x: f64, y: f64 }
@@ -275,7 +275,7 @@ The body never executes.
 ### `for`Iterator-Based Looping
 
 `for` loops iterate over any type implementing `IntoIterator`. This includes arrays, vectors,
-Ranges, strings, hash maps, and any custom iterator:
+Ranges, strings, hash maps, and any [custom iterator](/glossary/):
 
 ```rust
 // Array
@@ -494,7 +494,7 @@ while let Some(top) = stack.pop() {
 // Prints: 3, 2, 1
 ```
 
-`while let` is less common than `for` but useful when consuming values from an iterator with a
+`while let` is less common than `for` but useful when consuming values from an [iterator](/glossary/) with a
 Specific pattern.
 
 ## `match` Ergonomics in Depth
@@ -527,7 +527,7 @@ match msg {
 
 ### Ignoring Values with `..`
 
-Use `..` to ignore remaining fields in a struct or tuple:
+Use `..` to ignore remaining fields in a [struct](/glossary/) or tuple:
 
 ```rust
 struct Point3D { x: f64, y: f64, z: f64 }
@@ -546,7 +546,7 @@ match origin {
 
 ### Binding with `ref` and `ref mut`
 
-When destructuring, values are moved by default. Use `ref` to borrow and `ref mut` to borrow
+When destructuring, values are moved by default. Use `ref` to [borrow](/glossary/) and `ref mut` to borrow
 Mutably:
 
 ```rust
@@ -869,7 +869,7 @@ assert!(result.is_err());
 
 ### Guard Clauses
 
-Move validation and early exits to the top of the function for readability:
+[Move](/glossary/) validation and early exits to the top of the function for readability:
 
 ```rust
 fn process_user(id: u64, db: &Database) -> Result<User, AppError> {
@@ -961,7 +961,7 @@ fn add_verbose(a: i32, b: i32) -> i32 {
 
 ## `panic!` and Unrecoverable Errors
 
-`panic!` terminates the current thread (unwinding by default) and is for unrecoverable bugs:
+`panic!` terminates the current [thread](/glossary/) (unwinding by default) and is for unrecoverable bugs:
 
 ```rust
 fn divide(a: f64, b: f64) -> f64 {
@@ -1069,10 +1069,10 @@ theory, practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
+- [ownership](/glossary/), borrowing, and lifetimes
 - structs, enums, and pattern matching
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -1253,7 +1253,7 @@ assert_eq!(std::mem::size_of::<char>(), 4);
 :::note
 (like "é" which may be one code point U+00E9 or two code points U+0065 + U+0301) may require
 Multiple `char` values. For text processing, work with `&str` slices and the `unicode-segmentation`
-Crate.
+[Crate](/glossary/).
 :::
 
 ### `char` vs `u8`
@@ -1298,8 +1298,8 @@ fn do_nothing() {}
 fn explicit_unit() -> () {}
 ```
 
-The zero-sized type (ZST) property of `()` is important for generic programming. In `Result<T, ()>`
-The error variant carries no payload overhead since `()` is a ZST. Additionally, if `T` has a niche
+The zero-sized type (ZST) property of `()` is important for [generic](/glossary/) programming. In `Result<T, ()>`
+The error [variant](/glossary/) carries no payload overhead since `()` is a ZST. Additionally, if `T` has a niche
 (e.g., `Option<T>` where `None` is represented by a sentinel value), the compiler can eliminate the
 Discriminant entirely through niche optimization.
 
@@ -1364,7 +1364,7 @@ assert_eq!(sum(&arr), 6);
 
 ### Const Generics and Arrays
 
-Since Rust 1.51, arrays support const generics for the length parameter:
+Since Rust 1.51, arrays support [const generics](/glossary/) for the length parameter:
 
 ```rust
 fn first<T, const N: usize>(arr: &[T; N]) -> Option<&T> {
@@ -1436,7 +1436,7 @@ v.retain(|&x| x > 3);
 // v == [4, 5]
 ```
 
-`drain` removes a range of elements and returns an iterator that yields ownership of them. `retain`
+`drain` removes a range of elements and returns an [iterator](/glossary/) that yields [ownership](/glossary/) of them. `retain`
 Removes elements that do not satisfy the predicate in-place.
 
 ## String vs `&str`
@@ -1621,8 +1621,8 @@ y = 6;     // OK
 
 ### Interior Mutability vs Variable Mutability
 
-Variable mutability (`let mut`) controls whether you can reassign the binding. Interior mutability
-(Cell, RefCell, Mutex) controls whether you can modify the value through a shared reference. These
+Variable mutability (`let mut`) controls whether you can reassign the binding. [Interior mutability](/glossary/)
+(Cell, RefCell, [Mutex](/glossary/)) controls whether you can modify the value through a shared reference. These
 are orthogonal concepts.
 
 ```rust
@@ -1667,7 +1667,7 @@ const BUFFER: [u8; 3] = [0xAA, 0xBB, 0xCC];
 - Inlined at every use site (no address, no memory location)
 - Must be evaluatable at compile time (const context)
 - Can be of any type that supports const construction
-- No fixed memory address, each use may be a separate copy
+- No fixed memory address, each use may be a separate [copy](/glossary/)
 
 ### `static`
 
@@ -1677,7 +1677,7 @@ static GREETING: &str = "hello";
 ```
 
 - Has a single memory address for the entire program
-- Lives for `'static` lifetime
+- Lives for `'static` [lifetime](/glossary/)
 - Must be `Sync` (accessible from multiple threads)
 - Can be mutated with interior mutability (`AtomicUsize`, `Mutex`, `OnceLock`)
 
@@ -1708,7 +1708,7 @@ let distance: Kilometers = 42;
 let x: i32 = distance;  // OK, Kilometers IS i32
 ```
 
-For creating a newtype (a distinct type with the same representation), use a tuple struct:
+For creating a newtype (a distinct type with the same representation), use a [tuple struct](/glossary/):
 
 ```rust
 struct Kilometers(i32);
@@ -1762,7 +1762,7 @@ let x: i32 = match some_condition() {
 
 ## Destructuring
 
-Rust supports destructuring for tuples, arrays, structs, and enums:
+Rust supports [destructuring](/glossary/) for tuples, arrays, structs, and enums:
 
 ```rust
 // Tuple destructuring
@@ -1805,7 +1805,7 @@ fn swap((mut x, mut y): (i32, i32)) -> (i32, i32) {
 
 ### Destructuring with `ref` and `ref mut`
 
-By default, destructuring moves values. Use `ref` to borrow and `ref mut` to borrow mutably:
+By default, destructuring moves values. Use `ref` to [borrow](/glossary/) and `ref mut` to borrow mutably:
 
 ```rust
 struct Point { x: i32, y: i32 }
@@ -1916,7 +1916,7 @@ List): `Option`, `Result`, `Vec`, `String`, `Box`, `Drop`, `Clone`, `Copy`, `Der
    `LazyLock`).
 
 7. **Shadowing vs mutation.** Shadowing creates a new binding; it does not modify the old one. If
-   you need to observe the change through a reference or a closure, use `let mut` instead.
+   you need to observe the change through a reference or a [closure](/glossary/), use `let mut` instead.
 
 8. **`as` casts silently truncating.** `300i32 as u8` becomes 44 without any warning. Use
    `TryInto::try_into()` for fallible conversions that propagate errors.
@@ -1969,7 +1969,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Rust's type system is like a strict inventory manager. Every value has a precise type that determines what you can do with it. Fixed-size integers like i32 are like labelled boxes: the compiler knows exactly how much space they take and what operations are valid. Floating-point numbers follow IEEE 754, so you get the same behaviour across platforms. The borrow checker enforces that each piece of data has one owner, preventing the chaos of multiple pointers to the same memory. Mutability is explicit: you declare `mut` when you intend to change a value, making state changes visible at a glance.
+Rust's type system is like a strict inventory manager. Every value has a precise type that determines what you can do with it. Fixed-size integers like i32 are like labelled boxes: the compiler knows exactly how much space they take and what operations are valid. Floating-point numbers follow IEEE 754, so you get the same behaviour across platforms. The [borrow checker](/glossary/) enforces that each piece of data has one owner, preventing the chaos of multiple pointers to the same memory. Mutability is explicit: you declare `mut` when you intend to change a value, making state changes visible at a glance.
 
 ## Cross-References
 
@@ -1998,7 +1998,7 @@ URL: https://rust.wyattau.com/02-ownership-borrowing/interior-mutability/
 Rust's borrowing rules state that a shared reference (`&T`) is immutable, you cannot modify the
 Data through it. This is a compile-time guarantee that prevents data races and enables safe
 Concurrency. However, there are legitimate cases where you need to mutate data through a shared
-Reference. Interior mutability types provide this capability while maintaining safety guarantees.
+Reference. [Interior mutability](/glossary/) types provide this capability while maintaining safety guarantees.
 
 The core tension: `&T` promises the caller that the data will not change, but sometimes the data
 Needs to change in response to operations that only have a shared reference available. Interior
@@ -2040,7 +2040,7 @@ impl Counter {
 
 :::danger
 Creating two mutable references to the same data simultaneously. You are responsible for maintaining
-the aliasing invariant. Violating this is undefined behavior.
+the aliasing invariant. Violating this is [undefined behavior](/glossary/).
 
 ### Why `UnsafeCell` Exists
 
@@ -2051,7 +2051,7 @@ to implement `Cell`, `RefCell`, `Mutex` or any other interior mutability type.
 ### `UnsafeCell` and `Sync`
 
 Types containing `UnsafeCell` are not `Sync` by default. If you want to make a type containing
-`UnsafeCell` thread-safe, you must implement `Sync` manually with `unsafe impl Sync`:
+`UnsafeCell` [thread](/glossary/)-safe, you must implement `Sync` manually with `unsafe impl Sync`:
 
 ```rust
 use std::cell::UnsafeCell;
@@ -2095,10 +2095,10 @@ assert_eq!(counter.get(), 43);
 
 <div class="table-wrap">
 
-| Method           | Description                                        |
+| [Method](/glossary/)           | Description                                        |
 | ---------------- | -------------------------------------------------- |
 | `new(value)`     | Creates a new `Cell` containing `value`            |
-| `get()`          | Returns a copy of the value (requires `T: Copy`)   |
+| `get()`          | Returns a [copy](/glossary/) of the value (requires `T: Copy`)   |
 | `set(value)`     | Replaces the interior value                        |
 | `replace(value)` | Replaces and returns the old value (any `T`)       |
 | `take()`         | Replaces with `Default::default()` and returns old |
@@ -2189,7 +2189,7 @@ assert_eq!(f(), 3);
 ### `Cell` Performance
 
 `Cell` has zero overhead beyond the inline storage. There is no reference counting, no runtime
-Borrow checking, and no heap allocation. The compiler inlines all `Cell` operations.
+[Borrow](/glossary/) checking, and no heap allocation. The compiler inlines all `Cell` operations.
 
 ## `RefCell<T>`Reference-Based Interior Mutability
 
@@ -2430,7 +2430,7 @@ impl Config {
 
 ### `LazyLock<T>` (Stable since Rust 1.80)
 
-`LazyLock` initializes the value on first access using a closure:
+`LazyLock` initializes the value on first access using a [closure](/glossary/):
 
 ```rust
 use std::sync::LazyLock;
@@ -2596,7 +2596,7 @@ assert_eq!(std::mem::size_of::<RefCell<u64>>(), 16);  // 8 bytes value + overhea
 ### `Mutex` Overhead
 
 `Mutex` has a system-level overhead: on Linux, it uses `pthread_mutex_t` (40 bytes). Locking is a
-System call on contention and a single atomic operation when uncontended. `Mutex` always allocates
+System call on contention and a single [atomic](/glossary/) operation when uncontended. `Mutex` always allocates
 the value on the heap (it uses `alloc::sys::Exclusive::new` internally ).
 
 ```rust
@@ -2640,11 +2640,11 @@ Use `Mutex<T>` when:
    `RwLock` for multi-threaded interior mutability.
 
 3. **Holding `Ref` guards too long.** A `Ref` or `RefMut` guard keeps the borrow active until it is
-   dropped. If you store the guard in a struct or return it from a function, the borrow persists,
+   dropped. If you store the guard in a [struct](/glossary/) or return it from a function, the borrow persists,
    potentially causing later `borrow_mut()` calls to panic. Drop guards as soon as possible.
 
 4. **`Mutex` poisoning causing cascading failures.** If one thread panics while holding a `Mutex`
-   the mutex becomes poisoned. Subsequent `lock()` calls return `Err`. Use
+   the [mutex](/glossary/) becomes poisoned. Subsequent `lock()` calls return `Err`. Use
    `lock().unwrap_or_else(|e| e.into_inner())` if you want to recover from poisoning, but be aware
    that the data may be in an inconsistent state.
 
@@ -2656,12 +2656,12 @@ Use `Mutex<T>` when:
    use `borrow()` on a `RefCell` or `replace()`/`take()` on a `Cell`.
 
 7. **Forgetting that `UnsafeCell` requires `unsafe`.** Direct access to `UnsafeCell::get()` returns
-   a raw pointer. Dereferencing it requires `unsafe` and you must maintain the aliasing invariant
+   a [raw pointer](/glossary/). Dereferencing it requires `unsafe` and you must maintain the aliasing invariant
    manually. Prefer `Cell` or `RefCell` unless you are building a custom synchronization primitive.
 
 8. **Overusing interior mutability.** Interior mutability should be a deliberate design choice, not
    a default. If you find yourself wrapping everything in `RefCell`. Consider restructuring your
-   ownership model. Interior mutability hides mutation from the type system, making code harder to
+   [ownership](/glossary/) model. Interior mutability hides mutation from the type system, making code harder to
    reason about.
 
 9. **`LazyLock` initialization panics.** If the initialization closure panics, the `LazyLock` enters
@@ -2822,11 +2822,11 @@ URL: https://rust.wyattau.com/02-ownership-borrowing/lifetimes/
 
 ## Why Lifetimes Exist
 
-Rust's borrow checker must ensure that every reference is valid for its entire use. Without lifetime
+Rust's [borrow](/glossary/) checker must ensure that every reference is valid for its entire use. Without [lifetime](/glossary/)
 Annotations, the compiler cannot prove that a reference outlives the scope in which it is used. This
 Prevents dangling references, references to memory that has been freed or invalidated.
 
-Consider the canonical dangling reference attempt:
+Consider the canonical [dangling reference](/glossary/) attempt:
 
 ```rust
 fn dangle() -> &String {
@@ -2943,7 +2943,7 @@ URL: https://rust.wyattau.com/02-ownership-borrowing/ownership/
 </script>
 
 :::note[Historical Context]
-Rust's ownership system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for lifetime tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
+Rust's [ownership](/glossary/) system was designed by Graydon Hoare at Mozilla Research (announced 2010, 1.0 in 2015). The key insight, memory safety enforced at compile time without a garbage collector, drew on Cyclone (1998) for region-based memory, MLton for [lifetime](/glossary/) tracking in functional languages, and Mozilla's own experience with C++ security vulnerabilities. The same affine-type mechanism for resource tracking appears in linear logic (Girard, 1987) and session types (Honda, 1993), connecting Rust's practical design to deep theoretical foundations.
 :::
 
 ## The Ownership Rules
@@ -2955,8 +2955,8 @@ Rust's memory management rests on three rules enforced at compile time:
 3. There can be **zero or more immutable references** (`&T`) OR **exactly one mutable reference**
    (`&mut T`) to a value at any point in its lifetime.
 
-These rules are checked by the borrow checker, which operates on MIR (Mid-level Intermediate
-Representation). The borrow checker does not exist at runtime, there is zero overhead for ownership
+These rules are checked by the [borrow](/glossary/) checker, which operates on MIR (Mid-level Intermediate
+Representation). The [borrow checker](/glossary/) does not exist at runtime, there is zero overhead for ownership
 Tracking in the compiled binary.
 
 ```rust
@@ -2968,7 +2968,7 @@ fn main() {
 }
 ```
 
-The move is a compile-time transfer of ownership. No memory is copied, only the pointer, length,
+The [move](/glossary/) is a compile-time transfer of ownership. No memory is copied, only the pointer, length,
 And capacity (24 bytes for `String` on 64-bit) are copied. The original binding is invalidated.
 
 ## Move Semantics
@@ -2987,7 +2987,7 @@ Types are divided into two categories based on whether assignment copies or move
 </div>
 
 A type implements `Copy` if and only if every bit pattern of its memory representation is a valid
-Value. This is why types containing heap pointers (like `String`) cannot be `Copy`a bitwise copy
+Value. This is why types containing heap pointers (like `String`) cannot be `Copy`a bitwise [copy](/glossary/)
 would create two owners of the same heap allocation.
 
 ### The `Copy` Trait
@@ -3004,7 +3004,7 @@ let p2 = p1;  // p1 is COPIED, both p1 and p2 are valid
 println!("{} {}", p1.x, p2.y);  // OK
 ```
 
-`Copy` requires `Clone` and is a marker trait with no methods. The compiler automatically implements
+`Copy` requires `Clone` and is a marker [trait](/glossary/) with no methods. The compiler automatically implements
 `Copy` for types where all fields are `Copy`.
 
 Types that cannot be `Copy`:
@@ -3033,7 +3033,7 @@ let name = person.name;  // name is moved out of person
 println!("{}", person.age);   // OK, age is Copy, was never moved
 ```
 
-After a partial move, the struct itself is no longer usable as a whole, but its `Copy` fields remain
+After a partial move, the [struct](/glossary/) itself is no longer usable as a whole, but its `Copy` fields remain
 Accessible.
 
 ### Moves in Function Calls
@@ -3162,7 +3162,7 @@ At any given lifetime scope for a value:
 ## Lifetimes
 
 Lifetimes are Rust's way of tracking how long a reference is valid. Every reference has a lifetime,
-But in most cases the compiler can infer it (lifetime elision rules). Explicit lifetime annotations
+But in most cases the compiler can infer it ([lifetime elision](/glossary/) rules). Explicit lifetime annotations
 are needed when the compiler cannot determine the relationship between input and output lifetimes.
 
 ### Lifetime Annotation Syntax
@@ -3283,7 +3283,7 @@ Lifetimes are covariant in their position. Given `'a: "b` (a outlives b), `&''a 
 `&"b T`. This means a longer-lived reference can be used where a shorter-lived one is expected.
 
 For `&mut T`Lifetimes are **invariant**, you cannot substitute a `&'a mut T` where a `&'b mut T` Is
-expected, even if `'a: "b`. This prevents soundness issues with mutable aliasing.
+expected, even if `'a: "b`. This prevents [soundness](/glossary/) issues with mutable aliasing.
 
 ```rust
 fn mutate<''a>(r: &"a mut i32) {
@@ -3297,7 +3297,7 @@ let r: &'static mut i32 = &mut x;  // ERROR: expected 'static, got shorter lifet
 ## Interior Mutability
 
 The borrow checker's rule "either many immutable or one mutable" is strict. Sometimes you need to
-Mutate data through a shared reference. Interior mutability types provide this capability safely.
+Mutate data through a shared reference. [Interior mutability](/glossary/) types provide this capability safely.
 
 ### `Cell<T>`
 
@@ -3313,7 +3313,7 @@ assert_eq!(counter.get(), 1);
 ```
 
 `Cell<T>` does not allow borrowing the inner value, you can only copy it out or replace it. This
-Means there is no risk of creating a dangling reference to the interior.
+Means there is no risk of creating a [dangling reference](/glossary/) to the interior.
 
 ### `RefCell<T>`
 
@@ -3401,7 +3401,7 @@ Platform-specific memory barriers).
 ### `Rc<T>`Reference Counted
 
 `Rc<T>` enables multiple ownership of the same data via reference counting. It is single-threaded,
-The compiler will prevent you from sending an `Rc` across thread boundaries.
+The compiler will prevent you from sending an `Rc` across [thread](/glossary/) boundaries.
 
 ```rust
 use std::rc::Rc;
@@ -3434,7 +3434,7 @@ assert_eq!(data2.borrow().len(), 4);
 
 ### `Arc<T>`Atomic Reference Counted
 
-`Arc<T>` is the thread-safe equivalent of `Rc<T>`. It uses atomic operations for reference counting,
+`Arc<T>` is the thread-safe equivalent of `Rc<T>`. It uses [atomic](/glossary/) operations for reference counting,
 Making it `Send` and `Sync`. `Arc` is the foundation of shared ownership in concurrent Rust.
 
 ```rust
@@ -3664,7 +3664,7 @@ fn filter_map(vec: &mut Vec<i32>) {
 
 1. **Fighting the borrow checker with `clone()`.** While `clone()` works, it often indicates a
    design problem. Before cloning, consider: can you restructure ownership? Can you use indices
-   instead of references? Can you borrow for a shorter lifetime? Clone is correct when you genuinely
+   instead of references? Can you borrow for a shorter lifetime? [Clone](/glossary/) is correct when you genuinely
    need a second independent copy of the data.
 
 2. **Self-referential structs.** Rust cannot express structs that hold references to their own
@@ -3686,15 +3686,15 @@ fn filter_map(vec: &mut Vec<i32>) {
 
 6. **Ignoring lifetime variance.** Lifetimes are covariant in output position and invariant in
    mutable reference position. Misunderstanding this leads to subtle soundness bugs when writing
-   generic code over lifetimes. The compiler errors in these cases are often confusing.
+   [generic](/glossary/) code over lifetimes. The compiler errors in these cases are often confusing.
 
 7. **Using `unsafe` to bypass the borrow checker.** `unsafe` lets you create raw pointers and
    convert them to references, but you are now responsible for maintaining all borrow checker
    invariants manually. A single violation (e.g., creating two mutable references to the same data)
-   is undefined behavior, even if it appears to work.
+   is [undefined behavior](/glossary/), even if it appears to work.
 
 8. **Over-borrowing in closures.** Closures capture variables by the least-permissive mode needed.
-   `&x` for immutable access, `&mut x` for mutable access, `x` for ownership. A closure that
+   `&x` for immutable access, `&mut x` for mutable access, `x` for ownership. A [closure](/glossary/) that
    modifies a captured variable will capture it by `&mut`Preventing any other borrow of the same
    variable while the closure exists. Use `move` closures to transfer ownership into the closure and
    avoid borrow conflicts.
@@ -3761,7 +3761,7 @@ where
 
 ## Higher-Rank Trait Bounds (HRTBs)
 
-Higher-rank trait bounds express constraints on lifetimes that are universally quantified (forall).
+Higher-rank [trait bounds](/glossary/) express constraints on lifetimes that are universally quantified (forall).
 The most common use is with `Fn` traits:
 
 ```rust
@@ -3904,8 +3904,8 @@ struct Context<'a> {
 // This is automatic, you do not need to write anything special
 ```
 
-The drop checker can be overly conservative. If your struct contains a raw pointer that does not
-Actually reference the lifetime parameter, you can use the `#[may_dangle]` attribute (unsafe) to
+The drop checker can be overly conservative. If your struct contains a [raw pointer](/glossary/) that does not
+Actually reference the lifetime parameter, you can use the `#[may_dangle]` [attribute](/glossary/) (unsafe) to
 Relax the drop check. This is advanced and should be used only when you can prove safety manually.
 
 ## Summary
@@ -3916,9 +3916,9 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -3965,7 +3965,7 @@ URL: https://rust.wyattau.com/03-structs-enums/advanced-patterns/
 
 ## Newtype Pattern
 
-The newtype pattern wraps an existing type in a tuple struct, creating a distinct type with the same
+The [newtype pattern](/glossary/) wraps an existing type in a [tuple struct](/glossary/), creating a distinct type with the same
 Memory representation. This provides type safety without runtime overhead, the compiler eliminates
 the wrapper after optimization.
 
@@ -4009,7 +4009,7 @@ assert_eq!(std::mem::align_of::<Millimeters>(), 4);
 
 ### `impl Deref` for Transparent Access
 
-Implementing `Deref` and `DerefMut` allows the newtype to behave like the wrapped type for method
+Implementing `Deref` and `DerefMut` allows the newtype to behave like the wrapped type for [method](/glossary/)
 Calls and deref coercion:
 
 ```rust
@@ -4276,7 +4276,7 @@ let client = Client::new();
 
 ## Enum Dispatch
 
-Enum dispatch uses enums to implement polymorphism without trait objects, providing static dispatch
+[Enum](/glossary/) dispatch uses enums to implement polymorphism without [trait](/glossary/) objects, providing [static dispatch](/glossary/)
 and better performance:
 
 ```rust
@@ -4304,7 +4304,7 @@ impl Shape {
 | Property           | Enum Dispatch               | Trait Objects (`dyn Trait`)  |
 | ------------------ | --------------------------- | ---------------------------- |
 | Dispatch mechanism | Static (branch table)       | Dynamic (vtable indirection) |
-| Binary size        | One copy per variant        | Shared vtable                |
+| Binary size        | One [copy](/glossary/) per [variant](/glossary/)        | Shared vtable                |
 | Extensibility      | Closed (all variants known) | Open (any implementor)       |
 | Performance        | Predictable, inlinable      | Indirect call, not inlinable |
 | Type information   | Full at compile time        | Erased at runtime            |
@@ -4342,7 +4342,7 @@ assert_eq!(std::mem::size_of::<Benchmark>(), 0);
 
 ### PhantomData
 
-`PhantomData<T>` is a zero-sized type that makes the compiler behave as if the struct contains a
+`PhantomData<T>` is a zero-sized type that makes the compiler behave as if the [struct](/glossary/) contains a
 `T`. Even though it does not. This is useful for variance and drop check annotations:
 
 ```rust
@@ -4365,7 +4365,7 @@ in `T`.
 
 ### ZST in Generics
 
-ZSTs enable powerful generic programming patterns. A `Vec<()>` has zero per-element storage cost:
+ZSTs enable powerful [generic](/glossary/) programming patterns. A `Vec<()>` has zero per-element storage cost:
 
 ```rust
 let v: Vec<()> = vec![(); 1_000_000];
@@ -4401,7 +4401,7 @@ let p2 = Point { y: 5.0, ..p1 };
 // p2.x == 1.0, p2.y == 5.0, p2.z == 3.0
 ```
 
-Struct update syntax moves the remaining fields. After `..p1`, `p1` is partially moved:
+[Struct update syntax](/glossary/) moves the remaining fields. After `..p1`, `p1` is partially moved:
 
 ```rust
 let p1 = Point { x: 1.0, y: 2.0, z: 3.0 };
@@ -4431,7 +4431,7 @@ URL: https://rust.wyattau.com/03-structs-enums/structs-and-enums/
 ## Structs
 
 Structs are the primary mechanism for defining custom types in Rust. Unlike classes in C++ or Java,
-Structs in Rust do not support inheritance. Composition and trait-based polymorphism are the
+Structs in Rust do not support inheritance. Composition and [trait](/glossary/)-based polymorphism are the
 Idiomatic alternatives.
 
 ### Unit Structs
@@ -4473,7 +4473,7 @@ let p = Point(3.0, 4.0);
 assert_eq!(p.distance_from_origin(), 5.0);
 ```
 
-Tuple structs with a single field implement the **newtype pattern**, creating a distinct type from
+Tuple structs with a single field implement the **[newtype pattern](/glossary/)**, creating a distinct type from
 the wrapped type:
 
 ```rust
@@ -4492,7 +4492,7 @@ This is type-safe and zero-cost, the compiler eliminates the wrapper at optimiza
 
 ### Named-Field Structs
 
-The most common form of struct definition:
+The most common form of [struct](/glossary/) definition:
 
 ```rust
 struct Person {
@@ -4532,13 +4532,13 @@ let bob = Person {
 // bob.name == "Bob", bob.age == 30, bob.email == Some("alice@example.com")
 ```
 
-Struct update syntax moves the remaining fields. After `..alice`. The `alice` binding can no longer Be
+[Struct update syntax](/glossary/) moves the remaining fields. After `..alice`. The `alice` binding can no longer Be
 used in its entirety (it is partially moved), but individual `Copy` fields remain accessible.
 
 ### Struct Layout and `#[repr]`
 
 By default, the compiler is free to reorder fields and add padding for alignment. The `#[repr]`
-Attribute controls the memory layout:
+[Attribute](/glossary/) controls the memory layout:
 
 ```rust
 #[repr(C)]      // C-compatible layout, fields in declaration order, C alignment rules
@@ -4569,7 +4569,7 @@ Dereferences. Use `#[repr(packed(2))]` or similar to specify minimum alignment.
 
 ### Visibility
 
-By default, all struct fields are private (visible only within the module where the struct is
+By default, all struct fields are private (visible only within the [module](/glossary/) where the struct is
 Defined). Use `pub` to make fields public:
 
 ```rust
@@ -4655,8 +4655,8 @@ impl Rectangle {
 
 ### Method Dispatch
 
-Rust uses static dispatch by default, the compiler knows the exact type at the call site and
-Monomorphizes the code. Trait methods called through `dyn Trait` use dynamic dispatch via vtable
+Rust uses [static dispatch](/glossary/) by default, the compiler knows the exact type at the call site and
+Monomorphizes the code. Trait methods called through `dyn Trait` use [dynamic dispatch](/glossary/) via vtable
 Indirection.
 
 ```rust
@@ -4680,7 +4680,7 @@ let a = s.area();  // indirect call through vtable
 
 ## Enums
 
-Enums are algebraic data types (sum types). Each variant can optionally carry data. Rust enums are
+Enums are algebraic data types (sum types). Each [variant](/glossary/) can optionally carry data. Rust enums are
 Discriminated unions, the compiler stores a tag (discriminant) to identify which variant is active.
 
 ### Unit Variants
@@ -4799,12 +4799,12 @@ fn eval(expr: &Expr, env: &std::collections::HashMap<String, i64>) -> i64 {
 }
 ```
 
-Note the use of `Box<Expr>`without boxing, the enum would be infinitely sized because `Expr`
+Note the use of `Box<Expr>`without boxing, the [enum](/glossary/) would be infinitely sized because `Expr`
 Contains itself recursively.
 
 ## Pattern Matching
 
-Pattern matching is Rust's primary control flow mechanism for enums and is exhaustively checked by
+[Pattern matching](/glossary/) is Rust's primary control flow mechanism for enums and is exhaustively checked by
 the compiler.
 
 ### `match` Expressions
@@ -4845,7 +4845,7 @@ match r {
 
 ### Match Guards
 
-A match guard is an additional `if` condition on a match arm:
+A match guard is an additional `if` condition on a [match arm](/glossary/):
 
 ```rust
 let num = Some(4);
@@ -5013,7 +5013,7 @@ Ends.
 
 ### `matches!` Macro
 
-The `matches!` macro is a concise way to check whether a value matches a pattern:
+The `matches!` [macro](/glossary/) is a concise way to check whether a value matches a pattern:
 
 ```rust
 let x = Some(5);
@@ -5076,7 +5076,7 @@ struct User {
 | Trait        | What it generates                                              |
 | ------------ | -------------------------------------------------------------- |
 | `Debug`      | `fmt::Debug` for `{:?}` formatting                             |
-| `Clone`      | `clone()`deep copy (requires all fields to be `Clone`)      |
+| `Clone`      | `clone()`deep [copy](/glossary/) (requires all fields to be `Clone`)      |
 | `Copy`       | Implicit bitwise copy (requires `Clone`No `Drop`)              |
 | `PartialEq`  | `==` and `!=`structural equality                            |
 | `Eq`         | Marks type as having reflexive equality (requires `PartialEq`) |
@@ -5118,7 +5118,7 @@ Failures).
 
 Panics are for unrecoverable programming errors, the kind of bugs where the program cannot continue
 Correctly. When a panic occurs, the runtime unwinds the stack (by default), calling destructors for
-all live values, and then aborts the thread (or the process in `panic = "abort"` mode).
+all live values, and then aborts the [thread](/glossary/) (or the process in `panic = "abort"` mode).
 
 ```rust
 fn main() {
@@ -5170,7 +5170,7 @@ assert!(result.is_err());
 ```
 
 :::caution
-Across FFI boundaries (panics through C callbacks are undefined behavior). It is also not a
+Across FFI boundaries (panics through C callbacks are [undefined behavior](/glossary/)). It is also not a
 Substitute for proper error handling, use it sparingly, for plugin systems or process Isolation.
 
 ## `unwrap` and `expect`
@@ -5234,7 +5234,7 @@ x.unwrap_or_else(|| {
 });
 ```
 
-Use `unwrap_or_else` when the default value is expensive to compute. The closure is called lazily
+Use `unwrap_or_else` when the default value is expensive to compute. The [closure](/glossary/) is called lazily
 only when the `Option` is `None`.
 
 ### `ok_or` and `ok_or_else`
@@ -5409,7 +5409,7 @@ fn first_even(nums: &[i32]) -> Option<i32> {
 
 ### `?` and `From` Trait Conversion
 
-The `?` operator automatically converts errors using the `From` trait. If the function returns
+The `?` operator automatically converts errors using the `From` [trait](/glossary/). If the function returns
 `Result<T, E>`. Then `?` on a `Result<T2, E2>` will call `E2::from(e)` to convert the error, Provided
 `impl From<E2> for E` exists:
 
@@ -5511,7 +5511,7 @@ Error type.
 
 ### `thiserror`Derive Macro for Errors
 
-The `thiserror` crate eliminates the boilerplate:
+The `thiserror` [crate](/glossary/) eliminates the boilerplate:
 
 ```toml
 [dependencies]
@@ -5538,7 +5538,7 @@ enum AppError {
 ```
 
 `#[from]` automatically generates the `From` implementation, enabling `?` propagation. The
-`#[error]` attribute defines the `Display` message, with `{0}` for the first field, `{field}` for
+`#[error]` [attribute](/glossary/) defines the `Display` message, with `{0}` for the first field, `{field}` for
 Named fields.
 
 ### `thiserror` with Source Chains
@@ -5758,7 +5758,7 @@ But implementing `Error` enables `source()` chaining and compatibility with `any
 
 ### Error Chains and `std::error::Error::source()`
 
-The `source()` method enables error chain walking, which is used by error reporting libraries:
+The `source()` [method](/glossary/) enables error chain walking, which is used by error reporting libraries:
 
 ```rust
 use std::error::Error;
@@ -5977,10 +5977,10 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), borrowing, and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -5991,7 +5991,7 @@ linked above.
 
 ## Intuition
 
-Rust splits errors into two bins: bugs (panics) and expected failures (Results). Panics are for things that should never happen, like indexing out of bounds. Results are for things that might fail, like reading a file. The `?` operator is the magic wand: it either unwraps the success value or propagates the error upward. Think of Result as a postal package that is either delivered (Ok) or returned to sender (Err). The type system forces you to acknowledge every possible failure, so forgotten error handling is impossible.
+Rust splits errors into two bins: bugs (panics) and expected failures (Results). Panics are for things that should never happen, like indexing out of bounds. Results are for things that might fail, like reading a file. The `?` operator is the magic wand: it either unwraps the success value or propagates the error upward. Think of Result as a postal [package](/glossary/) that is either delivered (Ok) or returned to sender (Err). The type system forces you to acknowledge every possible failure, so forgotten error handling is impossible.
 
 <Citations sources={[
   {title="The Rust Programming Language", author="Klabnik and Nichols", year="2024", type="book", url="https://doc.rust-lang.org/book/"},
@@ -6049,7 +6049,7 @@ fn validate_config(config: &Config) -> Result<(), ValidationError> { ... }
 
 ### Enum-Based Error Types
 
-The most common approach is an enum with a variant for each error category:
+The most common approach is an [enum](/glossary/) with a [variant](/glossary/) for each error category:
 
 ```rust
 use std::fmt;
@@ -6127,7 +6127,7 @@ fn load_config(path: &str) -> Result<Config, AppError> {
 
 ### `std::error::Error::source()`
 
-The `source()` method enables walking an error chain. Each error can optionally return a reference
+The `source()` [method](/glossary/) enables walking an error chain. Each error can optionally return a reference
 to the underlying error that caused it:
 
 ```rust
@@ -6680,7 +6680,7 @@ fn handle_request(request: Request) -> Response {
    error. Use `if let Err(e) = result { log::error!("operation failed: {}", e); }`.
 
 4. **Error types that are not `Send + Sync`.** If your error type contains `Rc` or other
-   non-thread-safe types, it cannot be used with `?` in async contexts. Ensure all error fields are
+   non-[thread](/glossary/)-safe types, it cannot be used with `?` in async contexts. Ensure all error fields are
    `Send + Sync`.
 
 5. **Not adding context to errors.** A bare `io::Error` tells you what went wrong but not where or
@@ -6912,7 +6912,7 @@ impl std::error::Error for MultiError {
 
 ### Error Conversion at Module Boundaries
 
-Convert errors at module boundaries to maintain a clean internal API while providing rich errors at
+Convert errors at [module](/glossary/) boundaries to maintain a clean internal API while providing rich errors at
 the external boundary:
 
 ```rust
@@ -7000,10 +7000,10 @@ practical implementation, and key applications.
 
 **Key concepts include:**
 
-- ownership, borrowing, and lifetimes
-- structs, enums, and pattern matching
+- [ownership](/glossary/), borrowing, and lifetimes
+- structs, enums, and [pattern matching](/glossary/)
 - traits and generics
-- error handling (Result, Option)
+- error handling ([Result](/glossary/), Option)
 - concurrency with threads and async
 
 ## Worked Examples
@@ -7014,7 +7014,7 @@ linked above.
 
 ## Intuition
 
-Error handling patterns in Rust are about designing APIs that make failure modes impossible to ignore. The `thiserror` crate turns error enums into proper Display implementations, while `anyhow` gives you a catch-all error type for applications. The `?` operator chains errors like a conveyor belt: each step either passes the value forward or sends the error to the caller. Think of it as a factory quality line: defective parts are routed to the reject bin automatically. The key insight is that error handling is not boilerplate; it is documentation of what can go wrong.
+Error handling patterns in Rust are about designing APIs that make failure modes impossible to ignore. The `thiserror` [crate](/glossary/) turns error enums into proper Display implementations, while `anyhow` gives you a catch-all error type for applications. The `?` operator chains errors like a conveyor belt: each step either passes the value forward or sends the error to the caller. Think of it as a factory quality line: defective parts are routed to the reject bin automatically. The key insight is that error handling is not boilerplate; it is documentation of what can go wrong.
 
 ## Cross-References
 
@@ -7064,8 +7064,8 @@ trait Summary {
 }
 ```
 
-`summarize` is a **required method**, every type implementing `Summary` must provide it. `preview`
-Is a **default method**, types can override it, but if they do not, the default implementation is
+`summarize` is a **required [method](/glossary/)**, every type implementing `Summary` must provide it. `preview`
+Is a **[default method](/glossary/)**, types can override it, but if they do not, the default implementation is
 Used.
 
 ### Implementing a Trait
@@ -7096,14 +7096,14 @@ impl Summary for Tweet {
 
 ### Orphan Rule
 
-You can only implement a trait for a type if either the trait or the type is defined in your crate.
+You can only implement a [trait](/glossary/) for a type if either the trait or the type is defined in your [crate](/glossary/).
 You cannot implement `Display` for `Vec<T>` (both are from the standard library) in your own crate.
 This prevents coherence issues, two crates could implement the same trait for the same type with
 Different behavior.
 
 Workarounds:
 
-- The **newtype pattern**: wrap `Vec<T>` in your own struct and implement the trait on the wrapper
+- The **[newtype pattern](/glossary/)**: wrap `Vec<T>` in your own [struct](/glossary/) and implement the trait on the wrapper
 - Local traits: define your own trait and implement it for `Vec<T>`
 
 ```rust
@@ -7161,7 +7161,7 @@ trait Container {
 
 ## Trait Bounds
 
-Trait bounds constrain generic types to those that implement specific traits.
+[Trait bounds](/glossary/) constrain [generic](/glossary/) types to those that implement specific traits.
 
 ### Function Bounds
 
@@ -7310,7 +7310,7 @@ impl<T: Clone> Maybe<T> {
 
 ## Monomorphization
 
-Rust performs **monomorphization**, the compiler generates a separate copy of each generic function
+Rust performs **monomorphization**, the compiler generates a separate [copy](/glossary/) of each generic function
 for every concrete type used. This happens at compile time and produces optimized, specialized code
 with no runtime overhead.
 
@@ -7327,7 +7327,7 @@ fn main() {
 The downside: monomorphization increases binary size (code bloat) because each type specialization
 Produces a separate copy of the function. In practice, this is rarely a problem because LLVM can
 Merge identical machine code after optimization. When code bloat is a concern (e.g., in embedded
-Systems), use dynamic dispatch via `dyn Trait` to share a single implementation.
+Systems), use [dynamic dispatch](/glossary/) via `dyn Trait` to share a single implementation.
 
 ### Comparing Static vs Dynamic Dispatch
 
@@ -7345,7 +7345,7 @@ fn process_dyn(item: &dyn Display) {
 
 <div class="table-wrap">
 
-| Property       | Static Dispatch        | Dynamic Dispatch       |
+| Property       | [Static Dispatch](/glossary/)        | Dynamic Dispatch       |
 | -------------- | ---------------------- | ---------------------- |
 | Overhead       | None (after inlining)  | Vtable lookup per call |
 | Binary size    | Larger (per type copy) | Smaller (single copy)  |
@@ -7359,7 +7359,7 @@ fn process_dyn(item: &dyn Display) {
 
 ### `dyn Trait`
 
-A trait object `&dyn Trait` or `Box<dyn Trait>` is a fat pointer: a pointer to the data plus a
+A [trait object](/glossary/) `&dyn Trait` or `Box<dyn Trait>` is a fat pointer: a pointer to the data plus a
 Pointer to the vtable. The vtable contains function pointers for each method in the trait.
 
 ```
@@ -7464,7 +7464,7 @@ let base: Box<dyn Base> = derived;  // upcast
 
 ## Blanket Implementations
 
-A blanket implementation implements a trait for all types that satisfy certain bounds. This is one
+A [blanket implementation](/glossary/) implements a trait for all types that satisfy certain bounds. This is one
 of Rust's most powerful patterns:
 
 ```rust
@@ -7515,14 +7515,14 @@ Marker traits have no methods, they exist purely as compile-time markers of capa
 
 ### `Send`
 
-A type is `Send` if it is safe to transfer ownership to another thread. Most types are `Send` by
-Default. Types containing raw pointers, `Rc`Or non-thread-safe interior mutability are not `Send`.
+A type is `Send` if it is safe to transfer [ownership](/glossary/) to another [thread](/glossary/). Most types are `Send` by
+Default. Types containing raw pointers, `Rc`Or non-thread-safe [interior mutability](/glossary/) are not `Send`.
 
 ### `Sync`
 
 A type is `Sync` if it is safe to share references to it between threads (i.e., `&T` is `Send`).
 Most types are `Sync` by default. `Rc<T>` is not `Sync` because cloning an `Rc` from multiple
-Threads would create a data race on the reference count.
+Threads would create a [data race](/glossary/) on the reference count.
 
 ### `Copy`
 
@@ -7556,7 +7556,7 @@ are dynamically sized).
 ## Supertraits
 
 Supertraits define a dependency relationship between traits. A trait that requires another trait as
-A supertrait can only be implemented for types that also implement the supertrait:
+A [supertrait](/glossary/) can only be implemented for types that also implement the supertrait:
 
 ```rust
 trait Animal {
@@ -7629,7 +7629,7 @@ impl Iterator for Counter {
 
 ### Associated Types vs Generic Parameters
 
-When should you use an associated type vs a generic parameter?
+When should you use an [associated type](/glossary/) vs a generic parameter?
 
 Use an **associated type** when:
 
@@ -7685,7 +7685,7 @@ fn configure<T: BaudRate>() -> u32 {
 
 ## Const Generics
 
-Const generics allow you to use constant values as generic parameters. This is particularly useful
+[Const generics](/glossary/) allow you to use constant values as generic parameters. This is particularly useful
 for arrays and type-level programming:
 
 ```rust
@@ -7763,12 +7763,12 @@ fn process<I: StringIterator>(iter: I) {
 ```
 
 As of Rust 1.85, trait aliases are not yet stable. The workaround is to define a new trait with the
-Same bounds and a blanket implementation, or to use a type alias on generic parameters.
+Same bounds and a blanket implementation, or to use a [type alias](/glossary/) on generic parameters.
 
 ## Newtype Pattern with Traits
 
 The newtype pattern combined with traits is a powerful way to extend functionality without violating
-the orphan rule:
+the [orphan rule](/glossary/):
 
 ```rust
 struct Wrapper<T>(Vec<T>);
@@ -7848,7 +7848,7 @@ impl MyTrait for MyType {
 }
 ```
 
-Since `private::Sealed` is in a private module, external crates cannot implement it, and therefore
+Since `private::Sealed` is in a private [module](/glossary/), external crates cannot implement it, and therefore
 cannot implement `MyTrait`. This is the standard pattern for "private trait, public methods" in
 Library design.
 
@@ -7923,11 +7923,11 @@ Wizard::fly(&person);              // Wizard::fly
 ## Common Pitfalls
 
 1. **Implementing `Clone` without considering `Copy`.** If all fields are `Copy`. You should also
-   derive `Copy`. Forgetting `Copy` on a type that could be `Copy` forces callers to clone
+   derive `Copy`. Forgetting `Copy` on a type that could be `Copy` forces callers to [clone](/glossary/)
    explicitly, which is unnecessary overhead and a code smell.
 
 2. **Generic bounds that are too loose.** `fn foo<T>(x: T)` where `T` has no bounds means the
-   function cannot do anything with `x` except move it. Always add the minimal set of bounds needed
+   function cannot do anything with `x` except [move](/glossary/) it. Always add the minimal set of bounds needed
    for the function's operations.
 
 3. **Using `dyn Trait` when generics suffice.** Trait objects have runtime overhead (vtable lookup,
@@ -8010,7 +8010,7 @@ URL: https://rust.wyattau.com/06-concurrency/async-deep-dive/
 
 ## The Future Trait
 
-The `Future` trait is the foundation of async programming in Rust. It represents a value that may
+The `Future` [trait](/glossary/) is the foundation of async programming in Rust. It represents a value that may
 Become available at some point in the future:
 
 ```rust
@@ -8080,7 +8080,7 @@ Executor                    Future                    Reactor
 ## How `async fn` Desugars
 
 An `async fn` compiles into a state machine. Each `.await` point becomes a state transition. The
-Compiler generates an anonymous enum type for the state machine:
+Compiler generates an anonymous [enum](/glossary/) type for the state machine:
 
 ```rust
 async fn fetch_data(url: &str) -> Result<String, Error> {
@@ -8151,7 +8151,7 @@ State is saved across yield points so execution can resume from where it left of
 ### Why Pin Exists
 
 The compiler-generated state machine for async blocks can contain self-referential data, a field
-that points to another field within the same struct. If the struct were moved, the pointer would
+that points to another field within the same [struct](/glossary/). If the struct were moved, the pointer would
 Become invalid. `Pin` prevents the wrapped value from being moved after it has been pinned.
 
 ```rust
@@ -8179,7 +8179,7 @@ impl SelfReferential {
 
 <div class="table-wrap">
 
-| Method         | Description                                            |
+| [Method](/glossary/)         | Description                                            |
 | -------------- | ------------------------------------------------------ |
 | `new(pointer)` | Creates a `Pin` from a pointer (requires `Unpin`)      |
 | `as_ref()`     | Returns `Pin<&T>`                                      |
@@ -8208,7 +8208,7 @@ let mut pinned = Box::pin(SelfReferential::new(String::from("hello")));
 
 ### Pin Projection
 
-`pin-project` is the standard crate for safely accessing fields of pinned structs:
+`pin-project` is the standard [crate](/glossary/) for safely accessing fields of pinned structs:
 
 ```toml
 [dependencies]
@@ -8266,7 +8266,7 @@ Tokio uses a multi-threaded work-stealing scheduler:
 └─────────────────────────────────────────┘
 ```
 
-Each worker thread has a local deque of tasks. When a worker exhausts its local queue, it steals
+Each worker [thread](/glossary/) has a local deque of tasks. When a worker exhausts its local queue, it steals
 Tasks from other workers' queues. This provides automatic load balancing.
 
 ### Task Scheduling
@@ -8353,8 +8353,8 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ### Drop-Based Cancellation
 
-In Rust, dropping a future cancels it. There is no explicit cancellation token, if you drop the
-`JoinHandle`. The task continues running but its result is ignored:
+In Rust, dropping a future cancels it. There is no explicit cancellation [token](/glossary/), if you drop the
+`JoinHandle`. The task continues running but its [result](/glossary/) is ignored:
 
 ```rust
 let handle = tokio::spawn(async {
@@ -8400,7 +8400,7 @@ handle.await?;
 Some async operations are cancellation-safe and some are not. An operation is cancellation-safe if
 Dropping it at any await point leaves the system in a consistent state:
 
-- **Cancellation-safe:** Reading from a channel, accepting a TCP connection
+- **Cancellation-safe:** Reading from a [channel](/glossary/), accepting a TCP connection
 - **Not cancellation-safe:** Writing to a channel (message may be partially sent), holding a lock
   across await points
 
@@ -8656,8 +8656,8 @@ Common non-`Send` types:
    critical section is short and synchronous.
 
 8. **Forgetting `move` in spawned tasks.** `tokio::spawn(async { ... })` captures variables by
-   reference by default. If the captured variable's lifetime is shorter than the task, you get a
-   compile error. Use `tokio::spawn(async move { ... })` to transfer ownership.
+   reference by default. If the captured variable's [lifetime](/glossary/) is shorter than the task, you get a
+   compile error. Use `tokio::spawn(async move { ... })` to transfer [ownership](/glossary/).
 
 9. **Task starvation.** A task that never yields (no `.await` in a loop) prevents other tasks on the
    same worker thread from running. Insert `.await` points in long-running loops using
@@ -8845,7 +8845,7 @@ async fn fetch_user(id: u64) -> Result<User, Error> {
 }
 ```
 
-The `#[instrument]` attribute creates a span that captures the function's arguments and measures
+The `#[instrument]` [attribute](/glossary/) creates a span that captures the function's arguments and measures
 Execution time.
 
 ### Inspecting Future State
@@ -8971,9 +8971,9 @@ URL: https://rust.wyattau.com/06-concurrency/channels-and-message-passing/
 ## Channel Fundamentals
 
 Channels implement the actor model, concurrent tasks communicate by sending messages rather than
-Sharing memory. Rust provides several channel types, each optimized for different communication
+Sharing memory. Rust provides several [channel](/glossary/) types, each optimized for different communication
 Patterns. The sender and receiver are separate endpoints; messages are moved from sender to
-Receiver, transferring ownership.
+Receiver, transferring [ownership](/glossary/).
 
 ### Channel Categories
 
@@ -9013,7 +9013,7 @@ assert_eq!(received, "hello");
 
 ### Multiple Producers
 
-Clone the sender to create multiple producers:
+[Clone](/glossary/) the sender to create multiple producers:
 
 ```rust
 use std::sync::mpsc;
@@ -9037,7 +9037,7 @@ for received in rx {
 }
 ```
 
-When all senders are dropped, `recv()` returns `Err` and the iterator terminates.
+When all senders are dropped, `recv()` returns `Err` and the [iterator](/glossary/) terminates.
 
 ### Bounded vs Unbounded
 
@@ -9052,7 +9052,7 @@ let (tx, rx) = mpsc::sync_channel(10);   // bounded, capacity 10
 
 <div class="table-wrap">
 
-| Method                 | Blocking?                        | Returns                       |
+| [Method](/glossary/)                 | Blocking?                        | Returns                       |
 | ---------------------- | -------------------------------- | ----------------------------- |
 | `tx.send(val)`         | Yes (if bounded and full)        | `Result<(), SendError<T>>`    |
 | `rx.recv()`            | Yes (if empty and senders exist) | `Result<T, RecvError>`        |
@@ -9119,7 +9119,7 @@ Unsent value.
 
 ## Oneshot Channels
 
-Oneshot channels send a single value from producer to consumer:
+Oneshot channels send a single value from producer to [consumer](/glossary/):
 
 ```rust
 use tokio::sync::oneshot;
@@ -9599,7 +9599,7 @@ let (tx2, mut rx2) = mpsc::channel(1);
 2. **Unbounded channels causing OOM.** Unbounded channels grow without limit if producers outpace
    consumers. Use bounded channels with appropriate buffer sizes.
 
-3. **Blocking send in async code.** `std::sync::mpsc::Sender::send()` blocks the thread. Use
+3. **Blocking send in async code.** `std::sync::mpsc::Sender::send()` blocks the [thread](/glossary/). Use
    `tokio::sync::mpsc::Sender::send().await` in async contexts.
 
 4. **Broadcast receivers lagging.** If a broadcast receiver is too slow, messages are dropped and it
@@ -9619,7 +9619,7 @@ let (tx2, mut rx2) = mpsc::channel(1);
 8. **Ignoring `SendError`.** `tx.send()` returns `Result`. If the receiver is dropped, the send
    fails. Ignoring this error silently loses messages.
 
-9. **Using channels for fine-grained communication.** Channels have overhead (allocation, atomic
+9. **Using channels for fine-grained communication.** Channels have overhead (allocation, [atomic](/glossary/)
    operations, context switches). For very frequent communication between tasks, consider shared
    state with `Arc<Mutex<T>>` or atomics.
 
@@ -9875,7 +9875,7 @@ impl<T> ReconnectableSender<T> {
 
 ### Graceful Channel Shutdown
 
-Use a dedicated shutdown signal to coordinate channel closure:
+Use a dedicated shutdown signal to coordinate channel [closure](/glossary/):
 
 ```rust
 use tokio::sync::{mpsc, broadcast};
@@ -10000,7 +10000,7 @@ import Citations from '@components/Citations.astro'
 
 ## OS Threads
 
-Rust's `std::thread` module provides a 1:1 mapping to OS threads. Each thread gets its own stack
+Rust's `std::thread` [module](/glossary/) provides a 1:1 mapping to OS threads. Each [thread](/glossary/) gets its own stack
 (default 8 MB on Linux, configurable) and is scheduled by the operating system.
 
 ### Spawning Threads
@@ -10026,8 +10026,8 @@ handle.join().unwrap();
 
 ### Moving Data into Threads
 
-The closure passed to `thread::spawn` must own all captured values or borrow them for `'static`. The
-`move` keyword transfers ownership into the thread's closure:
+The [closure](/glossary/) passed to `thread::spawn` must own all captured values or [borrow](/glossary/) them for `'static`. The
+`move` keyword transfers [ownership](/glossary/) into the thread's closure:
 
 ```rust
 use std::thread;
@@ -10041,7 +10041,7 @@ handle.join().unwrap();
 // s is no longer valid here, it was moved
 ```
 
-Without `move`. The closure would attempt to borrow `s`. But the borrow checker cannot guarantee That
+Without `move`. The closure would attempt to borrow `s`. But the [borrow checker](/glossary/) cannot guarantee That
 the spawned thread will not outlive `s` (the thread might run after `s` is dropped).
 
 ### Thread Return Values
@@ -10093,7 +10093,7 @@ assert_eq!(results, vec![3, 7, 5]);
 ```
 
 The key guarantee: all threads spawned within `scope` are joined before `scope` returns. This means
-Borrowed data is guaranteed to be valid for the lifetime of the scoped threads, eliminating the need
+Borrowed data is guaranteed to be valid for the [lifetime](/glossary/) of the scoped threads, eliminating the need
 for `'static` bounds.
 
 :::note
@@ -10101,12 +10101,12 @@ From the parent scope. They are safer (no `'static` requirement) and more ergono
 
 ## Message Passing
 
-Rust's channel implementation is based on the actor model, threads communicate by sending messages,
+Rust's [channel](/glossary/) implementation is based on the actor model, threads communicate by sending messages,
 Not by sharing memory.
 
 ### `mpsc` Channels
 
-`mpsc` stands for "multiple producer, single consumer." The standard library provides a bounded and
+`mpsc` stands for "multiple producer, single [consumer](/glossary/)." The standard library provides a bounded and
 Unbounded channel:
 
 ```rust
@@ -10127,7 +10127,7 @@ assert_eq!(received, "hello");
 
 ### Multiple Producers
 
-Clone the `Sender` to create multiple producers:
+[Clone](/glossary/) the `Sender` to create multiple producers:
 
 ```rust
 use std::sync::mpsc;
@@ -10169,7 +10169,7 @@ tx.send(1).unwrap();  // OK, buffer not full
 
 <div class="table-wrap">
 
-| Method                 | Behavior                                                         |
+| [Method](/glossary/)                 | Behavior                                                         |
 | ---------------------- | ---------------------------------------------------------------- |
 | `tx.send(val)`         | Blocks if bounded channel is full. Moves `val` into the channel. |
 | `rx.recv()`            | Blocks until a message is available or all senders are dropped.  |
@@ -10182,7 +10182,7 @@ tx.send(1).unwrap();  // OK, buffer not full
 
 ### `Mutex<T>`
 
-A mutual exclusion lock provides interior mutability, only one thread can access the data at a
+A mutual exclusion lock provides [interior mutability](/glossary/), only one thread can access the data at a
 Time:
 
 ```rust
@@ -10209,7 +10209,7 @@ assert_eq!(*counter.lock().unwrap(), 10);
 
 #### Mutex Poisoning
 
-If a thread panics while holding a `Mutex` lock, the mutex becomes **poisoned**. Subsequent calls to
+If a thread panics while holding a `Mutex` lock, the [mutex](/glossary/) becomes **poisoned**. Subsequent calls to
 `lock()` return `Err(PoisonError)`. This is a deliberate safety feature, it prevents you from
 Accessing potentially inconsistent state.
 
@@ -10291,7 +10291,7 @@ for handle in handles {
 
 `Arc` vs `Rc`:
 
-- `Arc` uses atomic operations for reference counting, thread-safe but slower.
+- `Arc` uses [atomic](/glossary/) operations for reference counting, thread-safe but slower.
 - `Rc` uses non-atomic reference counting, not thread-safe but faster.
 - `Rc` does not implement `Send` or `Sync`the compiler prevents cross-thread use.
 
@@ -10360,7 +10360,7 @@ fn reader() {
 
 :::caution
 Where one thread's write must be visible to another thread's read. Use `Release`/`Acquire` pairs for
-Correct visibility semantics. Use `SeqCst` when you are unsure, it is the safest but slowest
+Correct [visibility](/glossary/) semantics. Use `SeqCst` when you are unsure, it is the safest but slowest
 Option.
 
 ### Available Atomic Types
@@ -10671,7 +10671,7 @@ Coming from JavaScript's `Promise.race`.
 
 ### Data Races vs Race Conditions
 
-A **data race** is undefined behavior, two threads access the same memory location concurrently, at
+A **[data race](/glossary/)** is [undefined behavior](/glossary/), two threads access the same memory location concurrently, at
 least one of them writes, and there is no synchronization. Rust's type system prevents data races at
 Compile time (in safe code).
 
@@ -10878,7 +10878,7 @@ cannot see).
    suspended. Either use `tokio::sync::Mutex` or restructure the code to drop the lock before
    awaiting.
 
-3. **Deadlock with `Mutex` in async code.** Two tasks each lock one mutex and then try to lock the
+3. **[Deadlock](/glossary/) with `Mutex` in async code.** Two tasks each lock one mutex and then try to lock the
    other, classic deadlock. This is worse in async code because the executor cannot preempt the
    tasks. Always acquire locks in a consistent order, or use `try_lock` with backoff.
 
@@ -11035,7 +11035,7 @@ debug = true
 
 | Field          | Purpose                                              |
 | -------------- | ---------------------------------------------------- |
-| `name`         | Crate name (must match `^[a-zA-Z0-9_-]+$`)           |
+| `name`         | [Crate](/glossary/) name (must match `^[a-zA-Z0-9_-]+$`)           |
 | `version`      | SemVer version (e.g., `0.1.0``1.2.3-beta.1`)         |
 | `edition`      | Rust edition (`2015``2018``2021``2024`)              |
 | `rust-version` | Minimum supported Rust version (MSRV)                |
@@ -11096,7 +11096,7 @@ expect_used = "warn"
 
 ### Inheriting Workspace Values
 
-Each member crate inherits from the workspace:
+Each member crate inherits from the [workspace](/glossary/):
 
 ```toml
 ## crates/core/Cargo.toml
@@ -11166,7 +11166,7 @@ pub struct Data {
 
 ### Feature Unification
 
-When two crates in the same dependency graph enable different features of a shared dependency, Cargo
+When two crates in the same dependency graph enable different features of a shared dependency, [Cargo](/glossary/)
 Unifies them, all enabled features are active for all dependents. This can cause unexpected
 Behavior:
 
@@ -11364,7 +11364,7 @@ cargo publish --allow-dirty # publish with uncommitted changes (not recommended)
 
 ### Unit Tests
 
-Unit tests live in the same file as the code they test, inside a `#[cfg(test)]` module:
+Unit tests live in the same file as the code they test, inside a `#[cfg(test)]` [module](/glossary/):
 
 ```rust
 fn add(a: i32, b: i32) -> i32 {
@@ -11401,7 +11401,7 @@ mod tests {
 
 ### Integration Tests
 
-Integration tests live in the `tests/` directory and test the crate as an external consumer would:
+Integration tests live in the `tests/` directory and test the crate as an external [consumer](/glossary/) would:
 
 ```
 my-crate/
@@ -11660,7 +11660,7 @@ async fn process_request(id: u64) {
 }
 ```
 
-The `#[instrument]` attribute automatically creates a span that logs function entry, exit, and
+The `#[instrument]` [attribute](/glossary/) automatically creates a span that logs function entry, exit, and
 Elapsed time. It captures all function arguments by default (use `skip` and `fields` to control what
 is captured).
 
@@ -11716,7 +11716,7 @@ Key features to enable:
 - `io-util`: Async I/O utilities
 - `fs`: Async file system operations
 - `time`: Timers and delays
-- `sync`: Async mutex, channels, watch, notify
+- `sync`: Async [mutex](/glossary/), channels, watch, notify
 
 ### `clap`CLI Argument Parsing
 
@@ -11906,7 +11906,7 @@ Chain attacks, and licensing issues. Minimize your dependency tree. Audit regula
 
 4. **Not writing integration tests.** Unit tests verify internal logic but do not test the public
    API. Integration tests exercise the crate as a consumer would, catching issues with module
-   visibility, feature gating, and API ergonomics.
+   [visibility](/glossary/), feature gating, and API ergonomics.
 
 5. **Unoptimized release builds.** The default `Cargo.toml` has minimal release profile settings.
    Add `lto = "thin"` and `codegen-units = 1` for significant performance improvements in
@@ -11974,7 +11974,7 @@ The `unsafe` keyword grants access to five capabilities that the compiler cannot
 4. **Implement unsafe traits**, `unsafe impl Send for T {}`
 5. **Access union fields**. Unions require unsafe for field access
 
-`unsafe` does not disable the borrow checker. It does not bypass Rust's safety guarantees, it
+`unsafe` does not disable the [borrow](/glossary/) checker. It does not bypass Rust's safety guarantees, it
 Allows you to do things that the compiler cannot prove are safe. You are responsible for maintaining
 all invariants manually.
 
@@ -12056,7 +12056,7 @@ let reference: Option<&i32> = unsafe { null.as_ref() };
 assert_eq!(reference, None);
 ```
 
-`as_ref()` returns `None` for null pointers, preventing undefined behavior from null dereferences.
+`as_ref()` returns `None` for null pointers, preventing [undefined behavior](/glossary/) from null dereferences.
 
 ### Pointer Arithmetic
 
@@ -12150,7 +12150,7 @@ The caller of `push` does not need `unsafe`the safety invariant is maintained in
 ### `Send` and `Sync`
 
 The `Send` and `Sync` traits are auto-implemented by the compiler. Manually implementing them is
-`unsafe` because you are asserting thread safety that the compiler cannot verify:
+`unsafe` because you are asserting [thread](/glossary/) safety that the compiler cannot verify:
 
 ```rust
 struct MyType {
@@ -12163,8 +12163,8 @@ unsafe impl Sync for MyType {}
 :::
 
 :::danger
-Only do this when you can rigorously prove thread safety. This requires that the raw Pointer is only
-accessed through a synchronization mechanism (mutex, atomic, etc.) that the compiler Cannot see.
+Only do this when you can rigorously prove thread safety. This requires that the [raw Pointer](/glossary/) is only
+accessed through a synchronization mechanism ([mutex](/glossary/), [atomic](/glossary/), etc.) that the compiler Cannot see.
 
 ### Global Allocator
 
@@ -12266,7 +12266,7 @@ cbindgen --config cbindgen.toml --crate my_lib --output my_lib.h
 
 1. Rust `extern "C"` functions must not panic across the FFI boundary
 2. C strings are null-terminated; Rust strings are not. Use `CString`/`CStr`
-3. C does not have Move semantics. Rust values passed to C must be `Copy` or leaked
+3. C does not have [Move](/glossary/) semantics. Rust values passed to C must be `Copy` or leaked
 4. C does not have destructors. Resources allocated by Rust and passed to C must be freed manually
    or through a callback
 5. The ABI must match, `"C"` is the most portable, but platform-specific ABIs exist
@@ -12342,7 +12342,7 @@ Understanding how `Vec` works internally is essential for writing unsafe code co
 
 Arena allocation allocates from a contiguous memory region. All allocations are freed at once when
 the arena is dropped. This eliminates per-allocation deallocation overhead and ensures all
-References have the same lifetime:
+References have the same [lifetime](/glossary/):
 
 ```rust
 struct Arena {
@@ -12447,7 +12447,7 @@ cargo +nightly miri run
 - Invalid memory alignment
 - Data races
 - Null pointer dereferences
-- Invalid enum discriminants
+- Invalid [enum](/glossary/) discriminants
 
 ## Testing Unsafe Code
 
@@ -12517,8 +12517,8 @@ Exercises edge cases that hand-written tests may miss.
 
 ### Anti-Patterns
 
-1. **Bypassing the borrow checker**. If the borrow checker rejects your code, redesign the data
-   flow. `unsafe` to bypass borrow checking almost always introduces soundness bugs.
+1. **Bypassing the [borrow checker](/glossary/)**. If the borrow checker rejects your code, redesign the data
+   flow. `unsafe` to bypass borrow checking almost always introduces [soundness](/glossary/) bugs.
 2. **Premature optimization**. Benchmark first, use `unsafe` only when profiling shows it is
    necessary.
 3. **Raw pointers for convenience**. Use references and smart pointers unless you have a specific
@@ -12549,7 +12549,7 @@ Exercises edge cases that hand-written tests may miss.
    contain exactly the operations that require `unsafe`. With clear comments explaining why they are
    safe.
 
-8. **Assuming layout.** Unless `#[repr(C)]` is specified, the compiler may reorder struct fields and
+8. **Assuming layout.** Unless `#[repr(C)]` is specified, the compiler may reorder [struct](/glossary/) fields and
    add padding. Do not rely on field order or offset calculations without explicit `repr`.
 
 9. **Thread safety assertions without proof.** Manually implementing `Send` or `Sync` without a
@@ -12802,7 +12802,7 @@ is a subset of UTF-8), so the conversion is safe.
 
 ### `cxx` Crate
 
-The `cxx` crate provides safe C++ interoperability:
+The `cxx` [crate](/glossary/) provides safe C++ interoperability:
 
 ```toml
 [dependencies]
@@ -12880,7 +12880,7 @@ linked above.
 
 ## Intuition
 
-Unsafe Rust is the escape hatch from the borrow checker's safety guarantees. Think of it as signing a contract: the compiler says "I cannot verify this is safe, so you are responsible for保证ing it." You get five superpowers: dereferencing raw pointers, calling unsafe functions, accessing mutable statics, implementing unsafe traits, and accessing union fields. The key insight is that unsafe does not disable the borrow checker; it directly lets you do things the checker cannot prove are safe. Most Rust code is safe; unsafe is reserved for FFI, low-level optimisations, and building safe abstractions.
+[Unsafe Rust](/glossary/) is the escape hatch from the borrow checker's safety guarantees. Think of it as signing a contract: the compiler says "I cannot verify this is safe, so you are responsible for保证ing it." You get five superpowers: dereferencing raw pointers, calling unsafe functions, accessing mutable statics, implementing unsafe traits, and accessing union fields. The key insight is that unsafe does not disable the borrow checker; it directly lets you do things the checker cannot prove are safe. Most Rust code is safe; unsafe is reserved for FFI, low-level optimisations, and building safe abstractions.
 
 ## Cross-References
 
@@ -12900,7 +12900,7 @@ URL: https://rust.wyattau.com/about/
 
 ## About Wyatt's Notes, Rust
 
-Wyatt's Notes provides thorough study materials for Rust programming. These notes cover ownership and borrowing, the type system, async programming, and systems-level development, building the skills needed for memory-safe, high-performance software.
+Wyatt's Notes provides thorough study materials for Rust programming. These notes cover [ownership](/glossary/) and borrowing, the type system, async programming, and systems-level development, building the skills needed for memory-safe, high-performance software.
 
 ### Why Trust These Resources?
 
@@ -12912,9 +12912,9 @@ Materials emphasise the ownership system, lifetimes, and the zero-cost abstracti
 
 - **Ownership and borrowing** covering Rust's core memory safety model
 - **Type system** with traits, generics, and associated types
-- **Concurrency** with ownership-based thread safety
+- **Concurrency** with ownership-based [thread](/glossary/) safety
 - **Async programming** with futures, async/await, and runtimes
-- **Systems programming** including unsafe Rust and FFI
+- **Systems programming** including [unsafe Rust](/glossary/) and FFI
 
 ### Credentials
 
@@ -13014,7 +13014,7 @@ import { flashcardData } from '@/data/flashcards/rust/flashcards-rust-basics-dat
 
 ## Rust -- Fundamentals Flashcards
 
-20 interactive flashcards covering core Rust concepts from ownership and borrowing to macros and
+20 interactive flashcards covering core Rust concepts from [ownership](/glossary/) and borrowing to macros and
 unsafe. Press Space to flip, rate 1-4.
 
 ---
@@ -13025,20 +13025,20 @@ Rust achieves memory safety without a garbage collector through its ownership sy
 
 ## Common Pitfalls
 
-- **Borrow checker fights**: Trying to mutate data while an immutable borrow is still in scope, the compiler rejects this to prevent data races. Restructure your code to limit borrow lifetimes.
-- **Clone overuse**: Calling `.clone()` to satisfy the borrow checker avoids the real issue, understand when to use owned vs borrowed data, and consider `Rc<T>` or `Arc<T>` for shared ownership.
+- **[Borrow](/glossary/) checker fights**: Trying to mutate data while an immutable borrow is still in scope, the compiler rejects this to prevent data races. Restructure your code to limit borrow lifetimes.
+- **[Clone](/glossary/) overuse**: Calling `.clone()` to satisfy the [borrow checker](/glossary/) avoids the real issue, understand when to use owned vs borrowed data, and consider `Rc<T>` or `Arc<T>` for shared ownership.
 - **Unwrap panics**: Using `.unwrap()` on a `Result::Err` or `Option::None` panics at runtime, handle errors with `?, match`or `if let` instead.
-- **Lifetime annotation confusion**: Forgetting that struct fields containing references need lifetime parameters, the compiler requires explicit lifetimes to prove references are valid.
-- **Iterator laziness**: Many iterator methods are lazy, calling `.map()` or `.filter()` without consuming the iterator (with `.collect(), .sum()`etc.) does nothing. Always ensure you consume the iterator.
+- **[Lifetime](/glossary/) annotation confusion**: Forgetting that [struct](/glossary/) fields containing references need lifetime parameters, the compiler requires explicit lifetimes to prove references are valid.
+- **[Iterator](/glossary/) laziness**: Many iterator methods are lazy, calling `.map()` or `.filter()` without consuming the iterator (with `.collect(), .sum()`etc.) does nothing. Always ensure you consume the iterator.
 
 ## Study Tips
 
 - **Read compiler errors carefully:** Rust compiler errors are among the best in any language. They explain what went wrong, why, and often suggest fixes. Read the full error message before searching online.
 - **Start with ownership exercises:** Write programs that transfer ownership, borrow, and return values. This builds intuition for the borrow checker.
 - **Use `cargo clippy`:** Clippy catches common Rust mistakes and suggests idiomatic alternatives. Run it regularly to improve your Rust code quality.
-- **Implement a linked list:** The classic "implement a linked list in Rust" exercise teaches ownership, lifetimes, and enum patterns in depth.
+- **Implement a linked list:** The classic "implement a linked list in Rust" exercise teaches ownership, lifetimes, and [enum](/glossary/) patterns in depth.
 - **Study the error handling chapter:** Rust's `Result` and `Option` types with the `?` operator provide elegant error handling. Master this pattern before moving to async code.
-- **Practise with trait objects:** Understand the difference between static dispatch (generics) and dynamic dispatch (trait objects). Know when to use `Box<dyn Trait>` vs `impl Trait`.
+- **Practise with [trait](/glossary/) objects:** Understand the difference between [static dispatch](/glossary/) (generics) and [dynamic dispatch](/glossary/) (trait objects). Know when to use `Box<dyn Trait>` vs `impl Trait`.
 - **Study async Rust:** Async/await in Rust requires understanding Futures, Pin, and the executor model. Start with simple async programs before building complex concurrent systems.
 
 ---
@@ -13807,7 +13807,7 @@ URL: https://rust.wyattau.com/hub/
 
 ## Why This Guide Exists
 
-Rust is a systems programming language that guarantees memory safety without garbage collection. Its ownership system, lifetimes, and borrow checker prevent entire classes of bugs, null pointer dereferences, dangling pointers, data races, and buffer overflows, at compile time. This safety comes with a steep learning curve, but the result is code that is both correct and fast.
+Rust is a systems programming language that guarantees memory safety without garbage collection. Its [ownership](/glossary/) system, lifetimes, and [borrow](/glossary/) checker prevent entire classes of bugs, null pointer dereferences, dangling pointers, data races, and buffer overflows, at compile time. This safety comes with a steep learning curve, but the [result](/glossary/) is code that is both correct and fast.
 
 This hub page maps every resource on this site. The learning path takes you from Rust's core ownership model through traits, async programming, and systems programming, building a thorough understanding of how Rust works and how to write idiomatic, safe code.
 
@@ -13855,8 +13855,8 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 
 ### Topic Notes
 
-- [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), move semantics, Copy trait, and Clone trait
-- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the borrow checker
+- [Ownership Basics](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), [move](/glossary/) semantics, [Copy](/glossary/) [trait](/glossary/), and [Clone](/glossary/) trait
+- [References and Borrowing](https://tools.wyattau.com/git/02-fundamentals/references/), shared references, mutable references, and the [borrow checker](/glossary/)
 - [Ownership Transfer](https://languages.wyattau.com/rust/02-ownership-borrowing/ownership/), function parameters, return values, and move vs copy
 - [Slice References](https://tools.wyattau.com/git/02-fundamentals/references/), string slices, array slices, and the &str type
 
@@ -13872,14 +13872,14 @@ Ownership is Rust's most distinctive feature. Every value has exactly one owner.
 
 ## Lifetimes
 
-Lifetimes are Rust's way of tracking reference validity. Every reference has a lifetime, the scope for which it is valid. The compiler infers lifetimes in most cases, but sometimes you need to annotate them explicitly.
+Lifetimes are Rust's way of tracking reference validity. Every reference has a [lifetime](/glossary/), the scope for which it is valid. The compiler infers lifetimes in most cases, but sometimes you need to annotate them explicitly.
 
 ### Topic Notes
 
-- Lifetime Basics, lifetime elision rules, function signatures, and the 'static lifetime
+- Lifetime Basics, [lifetime elision](/glossary/) rules, function signatures, and the '[static lifetime](/glossary/)
 - [Struct Lifetimes](https://languages.wyattau.com/rust/02-ownership-borrowing/lifetimes/), storing references in structs and the need for lifetime annotations
 - [Lifetimes](/02-ownership-borrowing/lifetimes/), lifetime syntax, elision, and reference validity
-- Lifetime Bounds and Traits, where clauses, lifetime bounds, and the relationship between lifetimes and generics
+- [Lifetime Bounds](/glossary/) and Traits, where clauses, lifetime bounds, and the relationship between lifetimes and generics
 
 ### Key Concepts
 
@@ -13893,14 +13893,14 @@ Lifetimes are Rust's way of tracking reference validity. Every reference has a l
 
 ## Types and Data Structures
 
-Rust has a rich type system with structs, enums, tuples, arrays, vectors, and hash maps. Enums are algebraic data types, each variant can hold data, making them powerful for modeling state machines and recursive data structures.
+Rust has a rich type system with structs, enums, tuples, arrays, vectors, and hash maps. Enums are algebraic data types, each [variant](/glossary/) can hold data, making them powerful for modeling state machines and recursive data structures.
 
 ### Topic Notes
 
 - [Types and Variables](/01-fundamentals/types-and-variables/), scalar and compound types, variables, mutability, and shadowing
 - [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), field initialization, methods, associated functions, and tuple structs
-- [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and enum variants
-- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and destructuring
+- [Structs and Enums](/03-structs-enums/structs-and-enums/), defining custom types with structs and [enum](/glossary/) variants
+- [Enums and Pattern Matching](https://dart.wyattau.com/07-dart3-features/pattern-matching/), enum variants, match expressions, and [destructuring](/glossary/)
 - [Collections](https://kotlin.wyattau.com/intermediate/collections/), Vec, HashMap, HashSet, and BTreeMap
 - String Types, String vs &str, UTF-8, and string manipulation
 
@@ -13908,7 +13908,7 @@ Rust has a rich type system with structs, enums, tuples, arrays, vectors, and ha
 
 **Enums with data** are Rust's algebraic data types. An enum variant can hold values of different types: `enum Shape { Circle(f64), Rectangle(f64, f64), Triangle { base: f64, height: f64 } }`. This makes enums ideal for modeling domain states and recursive data structures like linked lists and trees.
 
-**Pattern matching** with `match` is exhaustive, the compiler ensures all variants are handled. Destructuring extracts data from enum variants and structs. Pattern matching is the primary way to handle conditional logic in Rust.
+**[Pattern matching](/glossary/)** with `match` is exhaustive, the compiler ensures all variants are handled. Destructuring extracts data from enum variants and structs. Pattern matching is the primary way to handle conditional logic in Rust.
 
 **String vs &str**, `String` is a heap-allocated, growable string that owns its data. `&str` is a string slice, a reference to a string stored elsewhere. Function parameters should take `&str` to accept both `String` and `&str` references.
 
@@ -13920,20 +13920,20 @@ Traits define shared behavior. A trait is a set of methods that a type can imple
 
 ### Topic Notes
 
-- [Traits and Generics](/05-traits-generics/traits-and-generics/), trait definitions, implementations, and generic type parameters
+- [Traits and Generics](/05-traits-generics/traits-and-generics/), trait definitions, implementations, and [generic](/glossary/) type parameters
 - Trait Basics, defining traits, implementing traits, and the trait bound syntax
-- Trait Objects, dynamic dispatch, the dyn keyword, and object safety
+- Trait Objects, [dynamic dispatch](/glossary/), the dyn keyword, and object safety
 - [Generics](https://kotlin.wyattau.com/intermediate/generics/), generic functions, structs, enums, and monomorphization
 - Trait Features, default methods, associated types, and operator overloading
 - Common Traits, Display, Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash
 
 ### Key Concepts
 
-**Trait bounds** constrain generics to types that implement specific traits. `fn print_all<T: Display>(items: &[T])` requires `T` to implement `Display`. Multiple bounds use `+`: `T: Display + Clone`. The `where` clause provides an alternative syntax for complex bounds.
+**[Trait bounds](/glossary/)** constrain generics to types that implement specific traits. `fn print_all<T: Display>(items: &[T])` requires `T` to implement `Display`. Multiple bounds use `+`: `T: Display + Clone`. The `where` clause provides an alternative syntax for complex bounds.
 
 **Monomorphization**, Rust generates specialized code for each concrete type used with a generic function. This means generics have zero runtime cost, the compiler generates type-specific code at compile time. This is different from Java's type erasure.
 
-**Trait objects** (`dyn Trait`) enable dynamic dispatch, the method to call is determined at runtime using a vtable. Trait objects have a small runtime cost but enable heterogeneous collections: `Vec<Box<dyn Shape>>`. Not all traits are object-safe.
+**Trait objects** (`dyn Trait`) enable dynamic dispatch, the [method](/glossary/) to call is determined at runtime using a vtable. Trait objects have a small runtime cost but enable heterogeneous collections: `Vec<Box<dyn Shape>>`. Not all traits are object-safe.
 
 ---
 
@@ -13943,7 +13943,7 @@ Rust handles errors with `Result<T, E>` and `Option<T>`no exceptions. `Result` r
 
 ### Topic Notes
 
-- [Error Handling](/04-error-handling/error-handling/), panics versus recoverable errors, Result, and the ? operator
+- [Error Handling](/04-error-handling/error-handling/), panics versus recoverable errors, Result, and the [? operator](/glossary/)
 - Result and Option, creating, pattern matching, and unwrapping
 - The ? Operator, error propagation, the From trait, and ergonomic error handling
 - Custom Error Types, defining error types, the thiserror and anyhow crates
@@ -13988,18 +13988,18 @@ Rust is designed for systems programming, operating systems, device drivers, emb
 ### Topic Notes
 
 - [Unsafe Rust](https://languages.wyattau.com/rust/07-cargo-ecosystem/unsafe-rust/), unsafe blocks, raw pointers, and when to use unsafe
-- [Cargo and Ecosystem](/07-cargo-ecosystem/cargo-and-ecosystem/), the Cargo.toml manifest, dependency management, and crates.io
+- [Cargo and Ecosystem](/07-cargo-ecosystem/cargo-and-ecosystem/), the [Cargo](/glossary/).toml manifest, dependency management, and crates.io
 - FFI and Interop, extern "C", bindgen, and calling C from Rust
 - Memory Layout, repr, alignment, padding, and size
 - Embedded and No-std, no_std, embedded Rust, and bare-metal programming
 
 ### Key Concepts
 
-**Unsafe Rust** enables operations the borrow checker cannot verify: dereferencing raw pointers, calling unsafe functions, accessing mutable static variables, and implementing unsafe traits. Unsafe blocks do not disable the borrow checker, they add capabilities the compiler cannot verify.
+**[Unsafe Rust](/glossary/)** enables operations the borrow checker cannot verify: dereferencing raw pointers, calling unsafe functions, accessing mutable static variables, and implementing unsafe traits. Unsafe blocks do not disable the borrow checker, they add capabilities the compiler cannot verify.
 
 **FFI (Foreign Function Interface)** enables Rust to call C code and vice versa. `extern "C"` declares functions with C calling conventions. `bindgen` auto-generates Rust bindings from C headers. This enables gradual migration of C codebases to Rust.
 
-**No-std Rust** removes the standard library dependency, enabling Rust in environments without an OS: embedded systems, bootloaders, and kernel modules. The `core` crate provides fundamental types. The `alloc` crate adds heap allocation.
+**No-std Rust** removes the standard library dependency, enabling Rust in environments without an OS: embedded systems, bootloaders, and kernel modules. The `core` [crate](/glossary/) provides fundamental types. The `alloc` crate adds heap allocation.
 
 ---
 
@@ -14049,7 +14049,7 @@ Wyatt's Notes is a network of interconnected programming and study sites:
 
 ### How long does it take to learn Rust?
 
-Rust has the steepest learning curve of any mainstream language. Basic competence, writing programs that compile, takes 2–3 months. The ownership system requires a mental shift. Professional competence, writing idiomatic Rust with lifetimes, traits, and async, takes 6–12 months. The learning curve flattens significantly once ownership clicks.
+Rust has the steepest learning curve of any mainstream language. Basic competence, writing programs that compile, takes 2–3 months. The ownership system requires a mental shift. Professional competence, writing [idiomatic Rust](/glossary/) with lifetimes, traits, and async, takes 6–12 months. The learning curve flattens significantly once ownership clicks.
 
 ### What is the borrow checker?
 
@@ -14091,7 +14091,7 @@ URL: https://rust.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Rust is a programming language with a rich type system and ecosystem. Work through the Rust sections in order, starting with Cargo Ecosystem and Concurrency and building toward Cargo Ecosystem, Concurrency, Error Handling, Fundamentals, Ownership Borrowing, Structs Enums and Traits Generics, then check yourself with the practice problems for each topic.
+Rust is a programming language with a rich type system and ecosystem. Work through the Rust sections in order, starting with [Cargo](/glossary/) Ecosystem and Concurrency and building toward Cargo Ecosystem, Concurrency, Error Handling, Fundamentals, [Ownership](/glossary/) Borrowing, Structs Enums and Traits Generics, then check yourself with the practice problems for each topic.
 
 ## Topics
 
@@ -14155,29 +14155,29 @@ Rust is a programming language with a rich type system and ecosystem. Work throu
 
 ## Intuition
 
-**Rust provides safety without sacrifice:** The borrow checker, ownership system, and type system catch errors at compile time that would be runtime bugs in other languages. This safety comes without garbage collection overhead.
+**Rust provides safety without sacrifice:** The [borrow](/glossary/) checker, ownership system, and type system catch errors at compile time that would be runtime bugs in other languages. This safety comes without garbage collection overhead.
 
 **Why it matters:** Rust is used in operating systems, web browsers, game engines, and cloud infrastructure where performance and reliability are critical.
 
-**The key insight:** Rust's learning curve is steep but the payoff is significant, once the borrow checker "clicks," you write correct code more logically.
+**The key insight:** Rust's learning curve is steep but the payoff is significant, once the [borrow checker](/glossary/) "clicks," you write correct code more logically.
 
 ## What You Will Find
 
-- **Fundamentals:** Ownership, borrowing, lifetimes, and pattern matching
+- **Fundamentals:** Ownership, borrowing, lifetimes, and [pattern matching](/glossary/)
 - **Type System:** Traits, generics, enums, and associated types
-- **Error Handling:** Result, Option, the `?` operator, and custom error types
+- **Error Handling:** [Result](/glossary/), Option, the `?` operator, and custom error types
 - **Concurrency:** Threads, async/await, Send/Sync, and lock-free data structures
 - **Ecosystem:** Cargo, crates.io, and the Rust standard library
 
 ## Why This Matters
 
-Rust eliminates memory bugs (null pointer dereferences, use-after-free, data races) at compile time without a garbage collector. This makes it ideal for systems programming, embedded development, and performance-critical applications where memory safety and speed are both essential. Understanding Rust's ownership model, lifetime system, and trait-based polymorphism produces code that is both safe and fast.
+Rust eliminates memory bugs (null pointer dereferences, use-after-free, data races) at compile time without a garbage collector. This makes it ideal for systems programming, embedded development, and performance-critical applications where memory safety and speed are both essential. Understanding Rust's ownership model, [lifetime](/glossary/) system, and [trait](/glossary/)-based polymorphism produces code that is both safe and fast.
 
 ## Common Mistakes
 
 **Assuming Rust is hard because of the borrow checker:** The borrow checker enforces memory safety at compile time. Once you understand ownership and lifetimes, you write fewer bugs. The learning curve is steep, but the payoff is significant.
 
-**Using `unsafe` to bypass the compiler:** unsafe code disables certain safety checks. It should be a last resort, not a shortcut. Before reaching for unsafe, ask if the problem can be solved with safe abstractions (Rc, Arc, RefCell, Mutex).
+**Using `unsafe` to bypass the compiler:** unsafe code disables certain safety checks. It should be a last resort, not a shortcut. Before reaching for unsafe, ask if the problem can be solved with safe abstractions (Rc, Arc, RefCell, [Mutex](/glossary/)).
 
 **Ignoring the standard library:** Rusts standard library provides HashMap, Vec, String, Option, Result, iterators, and more. Check the standard library before implementing custom data structures.
 
@@ -14217,16 +14217,16 @@ every large technology company that writes systems software.
 
 Three pillars define Rust:
 
-1. **Memory safety without a garbage collector.** Ownership and borrowing are checked at compile
+1. **Memory safety without a garbage collector.** [Ownership](/glossary/) and borrowing are checked at compile
    time. There is no runtime GC, no reference counting overhead (unless you opt into it with
-   `Rc`/`Arc`), and no stop-the-world pauses. The borrow checker enforces that every reference is
-   valid for its entire lifetime, eliminating use-after-free, double-free, and dangling pointer bugs
+   `Rc`/`Arc`), and no stop-the-world pauses. The [borrow](/glossary/) checker enforces that every reference is
+   valid for its entire [lifetime](/glossary/), eliminating use-after-free, double-free, and dangling pointer bugs
    at compile time.
 
-2. **Zero-cost abstractions.** High-level constructs (iterators, pattern matching, trait-based
+2. **Zero-cost abstractions.** High-level constructs (iterators, [pattern matching](/glossary/), [trait](/glossary/)-based
    dispatch) compile down to the same machine code you would write by hand in C. There is no vtable
-   indirection unless you explicitly use dynamic dispatch via `dyn Trait`. Monomorphization means
-   generic code is instantiated for each concrete type, giving you the performance of hand-written
+   indirection unless you explicitly use [dynamic dispatch](/glossary/) via `dyn Trait`. Monomorphization means
+   [generic](/glossary/) code is instantiated for each concrete type, giving you the performance of hand-written
    specialized code.
 
 3. **Fearless concurrency.** The type system prevents data races at compile time. `Send` and `Sync`
@@ -14245,12 +14245,12 @@ Source (.rs) → rustc → LLVM IR → LLVM → Native binary
 The `rustc` compiler performs:
 
 - **Lexing and parsing** → AST
-- **HIR lowering** → High-level IR for macro expansion and early analysis
+- **HIR lowering** → High-level IR for [macro](/glossary/) expansion and early analysis
 - **MIR lowering** → Mid-level IR for borrow checking, drop elaboration, and optimizations
 - **LLVM IR generation** → Passed to LLVM for backend optimizations and code generation
 
 MIR (Mid-level IR) is the key innovation. It is a control-flow-graph-based representation where the
-Borrow checker operates. MIR is also used for:
+[Borrow checker](/glossary/) operates. MIR is also used for:
 
 - Const evaluation
 - Drop elaboration (determining when to call `Drop::drop`)
@@ -14267,7 +14267,7 @@ Rust uses a unified toolchain managed by `rustup`:
 | --------------- | ---------------------------------------------------------- |
 | `rustup`        | Toolchain installer and version manager                    |
 | `rustc`         | The compiler                                               |
-| `cargo`         | Build system, package manager, test runner, doc generator  |
+| `cargo`         | Build system, [package](/glossary/) manager, test runner, doc generator  |
 | `rustfmt`       | Code formatter                                             |
 | `clippy`        | Lint checker (catches common mistakes beyond the compiler) |
 | `rust-analyzer` | LSP implementation for IDE support                         |
@@ -14291,7 +14291,7 @@ rustup target add x86_64-unknown-linux-musl   # cross-compile target
 
 ## Cargo
 
-Cargo is the single entry point for all development workflows:
+[Cargo](/glossary/) is the single entry point for all development workflows:
 
 ```bash
 cargo new my_project          # create new project
@@ -14310,7 +14310,7 @@ A `Cargo.toml` file is the manifest that defines dependencies, features, profile
 ## Rust 2024 Edition
 
 Rust uses an edition system to make breaking language changes without breaking existing code. Each
-Crate specifies its edition in `Cargo.toml`. Editions are not version gates, a Rust 2024 crate can
+[Crate](/glossary/) specifies its edition in `Cargo.toml`. Editions are not version gates, a Rust 2024 crate can
 Depend on a Rust 2018 crate and vice versa. The compiler supports all editions simultaneously.
 
 Key changes in Rust 2024:
@@ -14339,7 +14339,7 @@ Key changes in Rust 2024:
 
 - **Fighting the borrow checker.** New Rustaceans often try to write C-style code with aliasing
   mutable references. The solution is almost always to restructure your data ownership, not to add
-  `clone()`. Interior mutability types (`Cell`, `RefCell`, `Mutex`) exist precisely for cases where you
+  `clone()`. [Interior mutability](/glossary/) types (`Cell`, `RefCell`, `Mutex`) exist precisely for cases where you
   need shared mutation.
 - **Ignoring clippy warnings.** Clippy catches real bugs. Run `cargo clippy -- -W clippy::all` and
   fix every warning before shipping.
@@ -14387,16 +14387,16 @@ import Citations from '@components/Citations.astro'
 ## Introduction
 
 Macros in Rust are a metaprogramming mechanism that operates on the abstract syntax tree (AST)
-Rather than on values. They expand at compile time, transforming token sequences into new token
+Rather than on values. They expand at compile time, transforming [token](/glossary/) sequences into new token
 Sequences that the compiler then processes as ordinary Rust code.
 
 ### Why Macros Exist
 
 Rust macros solve problems that the type system and generics cannot:
 
-- **Variadic functions**: `println!` accepts any number of arguments of any type. A generic function
+- **Variadic functions**: `println!` accepts any number of arguments of any type. A [generic](/glossary/) function
   cannot express "zero or more arguments, each implementing `Display`" with a single signature.
-- **Syntax extension**: Macros can introduce new syntactic forms (pattern matching on token trees)
+- **Syntax extension**: Macros can introduce new syntactic forms ([pattern matching](/glossary/) on token trees)
   that are not representable as function calls. `vec![1, 2, 3]` is syntactic sugar that would be
   impossible as a plain function.
 - **Code generation**: Macros eliminate boilerplate by generating repetitive code at compile time.
@@ -14413,8 +14413,8 @@ Rust macros solve problems that the type system and generics cannot:
 | ----------------- | --------------------- | ------------ | ----------------------------------------------- |
 | Function          | Values                | Runtime      | Logic on concrete values                        |
 | Generic function  | Types (monomorphized) | Compile time | Logic parameterized by type                     |
-| Trait             | Behavior contracts    | Compile time | Shared behavior across types                    |
-| Declarative macro | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
+| [Trait](/glossary/)             | Behavior contracts    | Compile time | Shared behavior across types                    |
+| Declarative [macro](/glossary/) | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
 | Proc macro        | AST / TokenStream     | Compile time | Code generation requiring full type information |
 
 </div>
@@ -14428,8 +14428,8 @@ Rust has two fundamentally different macro systems:
    cannot inspect types or perform complex AST manipulation.
 
 2. **Procedural macros**: Rust functions that take a `TokenStream` and return a `TokenStream`. They
-   have full access to the token stream and, via the `syn` crate, to the parsed AST. They come in
-   three flavors: derive, attribute-like, and function-like.
+   have full access to the [token stream](/glossary/) and, via the `syn` [crate](/glossary/), to the parsed AST. They come in
+   three flavors: derive, [attribute](/glossary/)-like, and function-like.
 
 ## Declarative Macros (`macro_rules!`)
 
@@ -14475,15 +14475,15 @@ my_func();
 | `ident`    | Identifier                                      | `foo``MyType``_tmp`         |
 | `ty`       | Type expression                                 | `i32``Vec<String>``&[u8]`   |
 | `expr`     | Expression                                      | `1 + 2``foo()``x * y`       |
-| `path`     | Path (module path or type path)                 | `std::collections::HashMap` |
+| `path`     | Path ([module](/glossary/) path or type path)                 | `std::collections::HashMap` |
 | `stmt`     | Statement (without trailing semicolon)          | `let x = 5`                 |
 | `block`    | Block (braced statements)                       | `{ let x = 1; x + 2 }`      |
 | `pat`      | Pattern                                         | `Some(x)``_``1..=100`       |
 | `literal`  | Literal (string, number, char, bool)            | `"hello"``42``true`         |
 | `meta`     | Meta attribute (inner content of `#[...]`)      | `derive(Debug, Clone)`      |
-| `item`     | Item (function, struct, impl, etc.)             | `fn foo() {}``struct S;`    |
-| `vis`      | Visibility modifier                             | `pub``pub(crate)`(none)     |
-| `lifetime` | Lifetime                                        | `"a``'static`               |
+| `item`     | Item (function, [struct](/glossary/), impl, etc.)             | `fn foo() {}``struct S;`    |
+| `vis`      | [Visibility](/glossary/) modifier                             | `pub``pub(crate)`(none)     |
+| `lifetime` | [Lifetime](/glossary/)                                        | `"a``'static`               |
 | `tt`       | Token tree (single token or matched delimiters) | `=>``(a, b)``[]`            |
 
 </div>
@@ -14530,7 +14530,7 @@ let v = vector![1, 2, 3];
 let v2 = vector![4, 5, 6,];
 ```
 
-The trailing `$(,)?` makes the trailing comma optional, which is idiomatic Rust style.
+The trailing `$(,)?` makes the trailing comma optional, which is [idiomatic Rust](/glossary/) style.
 
 ### Nested Repetition
 
@@ -14579,7 +14579,7 @@ assert_eq!(find_min!(3, 1, 4, 1, 5), 1);
 :::caution
 Will produce the error "recursion limit reached while expanding ...". Use
 `#![recursion_limit = "256"]` at the crate root to increase the limit if needed. For truly complex
-Processing, use a procedural macro instead.
+Processing, use a [procedural macro](/glossary/) instead.
 
 ### Token Pasting and `stringify!`
 
@@ -14829,7 +14829,7 @@ Means they can use arbitrary Rust code for parsing and generation.
 
 | Type           | Syntax               | Applied to                  |
 | -------------- | -------------------- | --------------------------- |
-| Derive         | `#[derive(MyTrait)]` | Struct, enum, union         |
+| Derive         | `#[derive(MyTrait)]` | Struct, [enum](/glossary/), union         |
 | Attribute-like | `#[my_attr(args)]`   | Any item (fn, struct, etc.) |
 | Function-like  | `my_macro!(tokens)`  | Arbitrary token sequences   |
 
@@ -14854,10 +14854,10 @@ quote = "1"
 proc-macro2 = "1"
 ```
 
-The `proc-macro = true` key tells Cargo this crate produces a proc-macro library. The crate cannot
+The `proc-macro = true` key tells [Cargo](/glossary/) this crate produces a proc-macro library. The crate cannot
 Export anything other than proc-macro entry points.
 
-The typical workspace layout separates the proc-macro crate from the consumer crate:
+The typical [workspace](/glossary/) layout separates the proc-macro crate from the [consumer](/glossary/) crate:
 
 ```
 my_project/
@@ -14897,7 +14897,7 @@ my_macros = { path = "../my_macros" }
 
 ### Definition
 
-**Definition.** A derive macro generates trait implementations for a struct, enum, or union. It is
+**Definition.** A [derive macro](/glossary/) generates trait implementations for a struct, enum, or union. It is
 Invoked with `#[derive(AttributeName)]` and the derive macro function receives the type definition
 as a `TokenStream`.
 
@@ -15174,7 +15174,7 @@ pub fn derive_tracked_clone(input: TokenStream) -> TokenStream {
 
 ### Definition
 
-**Definition.** An attribute-like macro is applied to an item (function, struct, impl block, etc.)
+**Definition.** An attribute-like macro is applied to an item (function, struct, [impl block](/glossary/), etc.)
 With the syntax `#[attr_name(args)]` and replaces or augments the item. Unlike derive macros, it can
 Modify the item arbitrarily.
 
@@ -15521,9 +15521,9 @@ Emits a compile error on parse failure.
 | `Visibility`   | `pub``pub(crate)`Or inherited                |
 | `Signature`    | A function signature                         |
 | `Fields`       | Named, unnamed, or unit fields of a struct   |
-| `Variant`      | An enum variant                              |
+| `Variant`      | An enum [variant](/glossary/)                              |
 | `GenericParam` | A generic type or lifetime parameter         |
-| `WhereClause`  | A where clause                               |
+| `WhereClause`  | A [where clause](/glossary/)                               |
 | `Path`         | A path like `std::collections::HashMap`      |
 
 </div>
@@ -15781,7 +15781,7 @@ macro_rules! debug_print {
 Derive macros are commonly used to generate builder patterns. The key decisions:
 
 - Should the builder use `Option<T>` for required fields or separate required/optional handling?
-- Should setters take ownership or borrow?
+- Should setters take [ownership](/glossary/) or [borrow](/glossary/)?
 - Should the builder be generic over error types?
 
 The most ergonomic pattern uses `Option<T>` for all fields and returns `Result<T, E>` from
@@ -15995,7 +15995,7 @@ Names that include parts of the input.
 | `line!`          | Current line number                                           |
 | `column!`        | Current column number                                         |
 | `module_path!`   | Current module path                                           |
-| `thread_local!`  | Declare a thread-local static                                 |
+| `thread_local!`  | Declare a [thread](/glossary/)-local static                                 |
 | `matches!`       | Match an expression against a pattern                         |
 
 </div>
@@ -16057,7 +16057,7 @@ linked above.
 
 ## Intuition
 
-Macros are Rust's compile-time code generators. Think of them as copy-paste with intelligence: you write a pattern once, and the compiler expands it into the full code wherever you use it. Declarative macros (macro_rules!) are like templates: they match token patterns and produce new tokens. Procedural macros are like mini-programs that run during compilation and can inspect types and generate arbitrary code. Macros solve the "variadic arguments" problem (println! takes any number of arguments) and eliminate boilerplate (derive macros generate trait implementations automatically).
+Macros are Rust's compile-time code generators. Think of them as [copy](/glossary/)-paste with intelligence: you write a pattern once, and the compiler expands it into the full code wherever you use it. Declarative macros (macro_rules!) are like templates: they match token patterns and produce new tokens. Procedural macros are like mini-programs that run during compilation and can inspect types and generate arbitrary code. Macros solve the "variadic arguments" problem (println! takes any number of arguments) and eliminate boilerplate (derive macros generate trait implementations automatically).
 
 import { Citation } from "@components/Citations.astro"
 
@@ -16089,9 +16089,9 @@ URL: https://rust.wyattau.com/practice-async/
 ## Exercise 1: Async Trait Methods
 
 **Problem:**
-Define a trait with async methods using the `async-trait` crate and implement it for concrete types.
+Define a [trait](/glossary/) with async methods using the `async-trait` [crate](/glossary/) and implement it for concrete types.
 
-**Hint:** Use the `#[async_trait]` attribute macro on both the trait and its implementations.
+**Hint:** Use the `#[async_trait]` [attribute](/glossary/) [macro](/glossary/) on both the trait and its implementations.
 
 ```rust
 use async_trait::async_trait;
@@ -16178,7 +16178,7 @@ async fn process_stream() -> Vec<i32> \{
 **Problem:**
 Implement a message-passing system using `tokio::sync::mpsc` and `tokio::sync::broadcast`.
 
-**Hint:** `mpsc` is multi-producer single-consumer; `broadcast` is multi-producer multi-consumer.
+**Hint:** `mpsc` is multi-producer single-[consumer](/glossary/); `broadcast` is multi-producer multi-consumer.
 
 ```rust
 use tokio::sync::\{mpsc, broadcast\};
@@ -16270,7 +16270,7 @@ async fn race_tasks() -> String \{
 **Problem:**
 Implement proper error handling in async code using `tokio::try_join!` and custom error types.
 
-**Hint:** Define an error enum implementing `From` for each source error type.
+**Hint:** Define an error [enum](/glossary/) implementing `From` for each source error type.
 
 ```rust
 use std::fmt;
@@ -16333,7 +16333,7 @@ async fn combined_operation() -> Result<(String, i32), AppError> \{
 
 ## Common Mistakes
 
-**Spawning too many tasks:** Tokio tasks are lightweight but not free. Each task has overhead. For CPU-bound work, use a thread pool (spawn_blocking) rather than thousands of async tasks.
+**Spawning too many tasks:** Tokio tasks are lightweight but not free. Each task has overhead. For CPU-bound work, use a [thread](/glossary/) pool (spawn_blocking) rather than thousands of async tasks.
 
 **Blocking inside async functions:** Calling .await on a blocking operation blocks the async runtime thread. Use spawn_blocking for CPU-bound work and tokio::fs for async file I/O. Blocking the runtime starves other tasks.
 
@@ -16354,7 +16354,7 @@ URL: https://rust.wyattau.com/practice-ownership/
 ## Exercise 1: Reference Counting
 
 **Problem:**
-Use `Rc<T>` to share ownership of a value across multiple structures.
+Use `Rc<T>` to share [ownership](/glossary/) of a value across multiple structures.
 
 **Hint:** `Rc::clone` increments the reference count; the value is dropped when the last `Rc` is dropped.
 
@@ -16389,7 +16389,7 @@ fn count_references(node: &Rc<Node>) -> usize \{
 ## Exercise 2: Lifetime Annotations
 
 **Problem:**
-Write a function that returns the longer of two string slices, using explicit lifetime annotations.
+Write a function that returns the longer of two string slices, using explicit [lifetime](/glossary/) annotations.
 
 **Hint:** The returned slice borrows from one of the inputs; the lifetime must outlive both.
 
@@ -16480,9 +16480,9 @@ fn create_shapes() -> Vec<Box<dyn Shape>> \{
 ## Exercise 4: Self-Referential Structs
 
 **Problem:**
-Use the `ouroboros` crate or manual unsafe code to build a self-referential struct.
+Use the `ouroboros` [crate](/glossary/) or manual unsafe code to build a self-referential [struct](/glossary/).
 
-**Hint:** The `ouroboros` crate provides a safe macro for self-referential types.
+**Hint:** The `ouroboros` crate provides a safe [macro](/glossary/) for self-referential types.
 
 ```rust
 use ouroboros::self_referencing;
@@ -16573,15 +16573,15 @@ impl<T, const N: usize> Drop for SafeArray<T, N> \{
 
 **Why it matters:** Ownership eliminates memory leaks, dangling pointers, and data races at compile time, bugs that plague C and C++ programs.
 
-**The key insight:** The borrow checker is not fighting you, it is preventing bugs that would otherwise require runtime detection or cause subtle memory corruption.
+**The key insight:** The [borrow](/glossary/) checker is not fighting you, it is preventing bugs that would otherwise require runtime detection or cause subtle memory corruption.
 
 ## Common Mistakes
 
-**Cloning to avoid borrow checker issues:** .clone() copies data, which is expensive for large structures. Its a valid workaround but often indicates a design problem. Restructure code to use references or interior mutability patterns instead.
+**Cloning to avoid [borrow checker](/glossary/) issues:** .[clone](/glossary/)() copies data, which is expensive for large structures. Its a valid workaround but often indicates a design problem. Restructure code to use references or [interior mutability](/glossary/) patterns instead.
 
-**Confusing `Copy` and `Clone`:** Copy is implicit bitwise copying (stack-only types like i32, bool). Clone is explicit deep copying (can be expensive). Types that implement Copy are automatically cloned when moved. Dont assume all types can be Copy.
+**Confusing `Copy` and `Clone`:** [Copy](/glossary/) is implicit bitwise copying (stack-only types like i32, bool). Clone is explicit deep copying (can be expensive). Types that implement Copy are automatically cloned when moved. Dont assume all types can be Copy.
 
-**Ignoring lifetime annotations:** Lifetimes tell the compiler how long references are valid. When a function returns a reference, the lifetime annotation indicates which input the output is tied to. Omitting annotations when required causes compilation errors.
+**Ignoring lifetime annotations:** Lifetimes tell the compiler how long references are valid. When a function returns a reference, the [lifetime annotation](/glossary/) indicates which input the output is tied to. Omitting annotations when required causes compilation errors.
 
 ## Cross-References
 
@@ -16597,7 +16597,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Rust -- Interactive Practice
 
-10 auto-graded practice problems covering core Rust concepts from ownership to concurrency. Select
+10 auto-graded practice problems covering core Rust concepts from [ownership](/glossary/) to concurrency. Select
 an answer, submit, and review the explanation.
 
 ## Worked Examples
@@ -16682,7 +16682,7 @@ r1=hello world, r2=hello world
 Final: hello world!
 ```
 
-**Key insight:** Rust's borrow checker ensures you can have either many immutable references OR one mutable reference, never both simultaneously. This prevents data races at compile time.
+**Key insight:** Rust's [borrow](/glossary/) checker ensures you can have either many immutable references OR one mutable reference, never both simultaneously. This prevents data races at compile time.
 
 ---
 
@@ -16742,7 +16742,7 @@ Hello, Alice!
 First char: A
 ```
 
-**Key insight:** `Option<T>` replaces null with a type-safe enum. Use `match`, `if let`, `map`, `and_then`, and `?` to handle optional values without panicking.
+**Key insight:** `Option<T>` replaces null with a type-safe [enum](/glossary/). Use `match`, `if let`, `map`, `and_then`, and `?` to handle optional values without panicking.
 
 ---
 
@@ -16804,7 +16804,7 @@ Breaking news: Rust Ownership: Ownership prevents memory leaks...
 Preview: Rust Ownership: Owner...
 ```
 
-**Key insight:** Traits define shared behavior. Generic functions with trait bounds (`impl Trait` or `T: Trait`) work with any type that implements the required traits, enabling zero-cost polymorphism.
+**Key insight:** Traits define shared behavior. [Generic](/glossary/) functions with [trait](/glossary/) bounds (`impl Trait` or `T: Trait`) work with any type that implements the required traits, enabling zero-cost polymorphism.
 
 ---
 
@@ -16820,7 +16820,7 @@ Preview: Rust Ownership: Owner...
 
 ### Lifetimes and Trait Bounds
 
-<PracticeProblem client:only="solid-js" question={`Why does this function compile without explicit lifetime annotations?\n\`fn first_word(s: &str) -> &str { ... }\`, `} options={[ 'Lifetime elision rule 2 applies: with one input lifetime, it is assigned to all output references', 'Lifetimes are optional for all functions in Rust', 'The compiler infers a static lifetime for the return value', 'It would not compile -- explicit annotations are always required', ]} correctAnswer={0} explanation="Rust has three lifetime elision rules for function signatures. Rule 2 states: if there is exactly one input lifetime parameter, that lifetime is assigned to all output lifetime parameters. Since first_word has one reference parameter (s: &str), the output &str automatically gets the same lifetime. The function is equivalent to fn first_word<'a>(s: &'a str) -> &'a str." difficulty="medium"  />
+<PracticeProblem client:only="solid-js" question={`Why does this function compile without explicit lifetime annotations?\n\`fn first_word(s: &str) -> &str { ... }\`, `} options={[ 'Lifetime elision rule 2 applies: with one input lifetime, it is assigned to all output references', 'Lifetimes are optional for all functions in Rust', 'The compiler infers a static lifetime for the return value', 'It would not compile -- explicit annotations are always required', ]} correctAnswer={0} explanation="Rust has three [lifetime](/glossary/) elision rules for function signatures. Rule 2 states: if there is exactly one input lifetime parameter, that lifetime is assigned to all output lifetime parameters. Since first_word has one reference parameter (s: &str), the output &str automatically gets the same lifetime. The function is equivalent to fn first_word<'a>(s: &'a str) -> &'a str." difficulty="medium"  />
 
 <PracticeProblem client:only="solid-js" question={`What constraint does the trait bound \`T: Clone + std::fmt::Display\` impose on a generic type T?`} options={[ 'T must implement both Clone and Display traits, enabling .clone() calls and formatting with {}', 'T must be either Clone or Display, but not necessarily both', 'T must inherit from Clone and Display as base classes', 'T must be a primitive type that can be printed and copied', ]} correctAnswer={0} explanation="The + syntax in trait bounds means T must implement all listed traits simultaneously. T: Clone + Display means T must have both clone() (from Clone) and fmt::Display (enabling {} formatting). This allows the generic function to call .clone() and use {} format syntax on any T passed to it. Multiple bounds use + to combine them, and where clauses can express more complex constraints." difficulty="medium"  />
 
@@ -16844,7 +16844,7 @@ Preview: Rust Ownership: Owner...
 
 ## Intuition
 
-**Rust combines low-level control with high-level ergonomics:** Pattern matching, algebraic data types (Option, Result), and traits provide expressive abstractions without runtime overhead. Zero-cost abstractions mean you do not pay for features you do not use.
+**Rust combines low-level control with high-level ergonomics:** [Pattern matching](/glossary/), algebraic data types (Option, [Result](/glossary/)), and traits provide expressive abstractions without runtime overhead. Zero-cost abstractions mean you do not pay for features you do not use.
 
 **Why it matters:** Rust's memory safety guarantees make it ideal for systems programming, embedded devices, and performance-critical applications.
 
@@ -16856,7 +16856,7 @@ Preview: Rust Ownership: Owner...
 
 **Forgetting that match must be exhaustive:** Rust requires match to handle all possible cases. A missing arm causes a compilation error. Use _ as a catch-all when you dont need to handle all cases explicitly.
 
-**Not using `Result` for error handling:** Rust prefers `Result<T, E>` over panics for recoverable errors. Functions that can fail return `Result`, and callers must handle the error with match, ?, or .unwrap(). Panicking should be reserved for truly unrecoverable situations.
+**Not using `Result` for error handling:** Rust prefers `Result<T, E>` over panics for recoverable errors. Functions that can fail return `Result`, and callers must handle the error with match, ?, or .[unwrap()](/glossary/). Panicking should be reserved for truly unrecoverable situations.
 
 ## Cross-References
 
@@ -16885,7 +16885,7 @@ URL: https://rust.wyattau.com/practice-test-mega/
 
 ## Rust Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across five major domains of Rust programming: Ownership and Borrowing, Lifetimes, Traits and Generics, Async Programming, and Error Handling. Each problem tests code analysis, debugging, and understanding of Rust's safety guarantees. Work through all problems before checking the answer key.
+This practice test covers 30 problems across five major domains of Rust programming: [Ownership](/glossary/) and Borrowing, Lifetimes, Traits and Generics, Async Programming, and Error Handling. Each problem tests code analysis, debugging, and understanding of Rust's safety guarantees. Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -16923,14 +16923,14 @@ fn main() {
 | # | Option |
 | --- | --- |
 | A | `hello hello` |
-| B | Compiler error, value used after move |
+| B | Compiler error, value used after [move](/glossary/) |
 | C | Runtime error |
 | D | `hello` |
 | E | Undefined behaviour |
 
 **Correct: B** (index 1)
 
-`let s2 = s1` moves the `String` from `s1` to `s2`. After the move, `s1` is no longer valid. The `println!` tries to use `s1`, which has been moved. Rust's borrow checker catches this at compile time: "value used here after move".
+`let s2 = s1` moves the `String` from `s1` to `s2`. After the move, `s1` is no longer valid. The `println!` tries to use `s1`, which has been moved. Rust's [borrow](/glossary/) checker catches this at compile time: "value used here after move".
 
 `easy`1 mark
 
@@ -17023,7 +17023,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-The immutable references `r1` and `r2` are used in the first `println!` and then go out of scope (NLL, non-lexical lifetimes). After that, `r3` can take a mutable borrow. The first print outputs "hello hello", the second outputs "hello world". The borrow checker is satisfied because `r1` and `r2` are no longer used when `r3` is created.
+The immutable references `r1` and `r2` are used in the first `println!` and then go out of scope (NLL, non-lexical lifetimes). After that, `r3` can take a mutable borrow. The first print outputs "hello hello", the second outputs "hello world". The [borrow checker](/glossary/) is satisfied because `r1` and `r2` are no longer used when `r3` is created.
 
 `medium`1 mark
 
@@ -17069,7 +17069,7 @@ fn main() {
 
 ### P6, Self-referential Structs
 
-Why can you not store a reference to a field within the same struct?
+Why can you not store a reference to a field within the same [struct](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -17110,7 +17110,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-`clone()` creates a deep copy, `s2` gets its own independent `String`. However, `let s3 = s1` still moves `s1`. After the move, `s1` is invalid. The `println!` fails because `s1` has been moved into `s3`.
+`clone()` creates a deep [copy](/glossary/), `s2` gets its own independent `String`. However, `let s3 = s1` still moves `s1`. After the move, `s1` is invalid. The `println!` fails because `s1` has been moved into `s3`.
 
 `medium`1 mark
 
@@ -17120,7 +17120,7 @@ fn main() {
 
 ### P8, Lifetime Elision
 
-What is the lifetime of the return value in this function?
+What is the [lifetime](/glossary/) of the return value in this function?
 
 ```rust
 fn first_char(s: &str) -> &str {
@@ -17138,7 +17138,7 @@ fn first_char(s: &str) -> &str {
 
 **Correct: B** (index 1)
 
-Lifetime elision rules apply: when there is exactly one input reference, its lifetime is assigned to all output references. The compiler treats this as `fn first_char<'a>(s: &'a str) -> &'a str`. The return value lives as long as the input.
+[Lifetime elision](/glossary/) rules apply: when there is exactly one input reference, its lifetime is assigned to all output references. The compiler treats this as `fn first_char<'a>(s: &'a str) -> &'a str`. The return value lives as long as the input.
 
 `medium`1 mark
 
@@ -17194,7 +17194,7 @@ Which statement about `'static` is correct?
 
 **Correct: A** (index 0)
 
-`'static` means the reference is valid for the entire program duration. String literals (`"hello"`) have `'static` lifetimes because they are embedded in the binary. Trait objects can have `'static` bounds. Do not use `'static` to silence lifetime errors, it indicates the data truly lives forever.
+`'static` means the reference is valid for the entire program duration. String literals (`"hello"`) have `'static` lifetimes because they are embedded in the binary. [Trait](/glossary/) objects can have `'static` bounds. Do not use `'static` to silence lifetime errors, it indicates the data truly lives forever.
 
 `easy`1 mark
 
@@ -17250,7 +17250,7 @@ What does `for<'a> Fn(&'a str) -> &'a str` mean?
 
 **Correct: B** (index 1)
 
-Higher-ranked trait bounds (`for<'a>`) mean the function must work for all possible lifetimes, not just one specific one. This is used when passing closures that borrow references, the closure must be valid regardless of the input reference's lifetime. It is Rust's way of expressing "for any lifetime you give me, I can handle it."
+Higher-ranked [trait bounds](/glossary/) (`for<'a>`) mean the function must work for all possible lifetimes, not just one specific one. This is used when passing closures that borrow references, the [closure](/glossary/) must be valid regardless of the input reference's lifetime. It is Rust's way of expressing "for any lifetime you give me, I can handle it."
 
 `hard`1 mark
 
@@ -17286,7 +17286,7 @@ fn main() {
 
 **Correct: A** (index 0)
 
-The generic function `print_it` accepts any type `T` that implements `Display`. `i32`, `&str`, and `f64` all implement `Display`. The compiler generates specialised code for each concrete type. All three calls print their argument.
+The [generic](/glossary/) function `print_it` accepts any type `T` that implements `Display`. `i32`, `&str`, and `f64` all implement `Display`. The compiler generates specialised code for each concrete type. All three calls print their argument.
 
 `easy`1 mark
 
@@ -17327,7 +17327,7 @@ fn main() {
 
 **Correct: B** (index 1)
 
-`Greet` provides a default `greet` method returning "Hello!". `User` overrides it to return a personalised greeting. The `impl Greet for User` block provides a custom implementation, so calling `u.greet()` uses the override, not the default.
+`Greet` provides a default `greet` [method](/glossary/) returning "Hello!". `User` overrides it to return a personalised greeting. The `impl Greet for User` block provides a custom implementation, so calling `u.greet()` uses the override, not the default.
 
 `easy`1 mark
 
@@ -17340,7 +17340,7 @@ What is the key difference between `dyn Trait` and generic `T: Trait`?
 | # | Option |
 | --- | --- |
 | A | `dyn Trait` is faster at runtime |
-| B | Generics use dynamic dispatch; trait objects use static dispatch |
+| B | Generics use [dynamic dispatch](/glossary/); trait objects use [static dispatch](/glossary/) |
 | C | `dyn Trait` uses dynamic dispatch; generics use static dispatch (monomorphization) |
 | D | There is no difference |
 | E | `dyn Trait` cannot be used in collections |
@@ -17388,7 +17388,7 @@ fn main() {
 
 **Correct: A** (index 0)
 
-Associated types define a type relationship: `Container` has an `Item` type. `Wrapper` specifies `Item = i32`. The `get` method returns `&i32`, which is `&self.0` = `&42`. The macro `println!("{}", ...)` dereferences and prints `42`.
+Associated types define a type relationship: `Container` has an `Item` type. `Wrapper` specifies `Item = i32`. The `get` method returns `&i32`, which is `&self.0` = `&42`. The [macro](/glossary/) `println!("{}", ...)` dereferences and prints `42`.
 
 `easy`1 mark
 
@@ -17400,15 +17400,15 @@ Which statement about blanket implementations is correct?
 
 | # | Option |
 | --- | --- |
-| A | They can only be defined in the same crate as the trait |
-| B | They apply a trait implementation to all types satisfying a bound |
+| A | They can only be defined in the same [crate](/glossary/) as the trait |
+| B | They apply a [trait implementation](/glossary/) to all types satisfying a bound |
 | C | They override existing trait implementations |
 | D | They are only allowed for `Copy` types |
 | E | They require `unsafe` blocks |
 
 **Correct: B** (index 1)
 
-A blanket implementation provides a trait for all types that meet certain criteria: `impl<T: Display> ToString for T { ... }`. This gives every `Display` type a `to_string()` method. Blanket implementations cannot be overridden, they apply globally.
+A [blanket implementation](/glossary/) provides a trait for all types that meet certain criteria: `impl<T: Display> ToString for T { ... }`. This gives every `Display` type a `to_string()` method. Blanket implementations cannot be overridden, they apply globally.
 
 `medium`1 mark
 
@@ -17416,7 +17416,7 @@ A blanket implementation provides a trait for all types that meet certain criter
 
 ### P18, Orphan Rule
 
-Why does Rust enforce the orphan rule?
+Why does Rust enforce the [orphan rule](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -17442,7 +17442,7 @@ What is `PhantomData` used for?
 | --- | --- |
 | A | To allocate memory for unused fields |
 | B | To indicate that a type parameter is used for type-level reasoning without runtime cost |
-| C | To make a struct thread-safe |
+| C | To make a struct [thread](/glossary/)-safe |
 | D | To prevent the struct from being instantiated |
 | E | To implement `Default` automatically |
 
@@ -17548,7 +17548,7 @@ async fn main() {
 
 **Correct: A** (index 0)
 
-`tokio::spawn` launches an async task on the runtime. `handle.await` waits for the task to complete and returns its result. The task sleeps 10ms, then returns "task done". `unwrap()` extracts the value from the `Result`. The output is "task done".
+`tokio::spawn` launches an async task on the runtime. `handle.await` waits for the task to complete and returns its [result](/glossary/). The task sleeps 10ms, then returns "task done". `unwrap()` extracts the value from the `Result`. The output is "task done".
 
 `easy`1 mark
 
@@ -17693,14 +17693,14 @@ What is the idiomatic way to create a custom error type in Rust?
 | # | Option |
 | --- | --- |
 | A | Use `panic!` for all errors |
-| B | Define an enum implementing `std::error::Error` (or use `thiserror`) |
+| B | Define an [enum](/glossary/) implementing `std::error::Error` (or use `thiserror`) |
 | C | Use `String` as the error type everywhere |
 | D | Return `()` on error |
 | E | Use `unsafe` blocks to bypass error handling |
 
 **Correct: B** (index 1)
 
-Idiomatic Rust uses enums for error types. Each variant represents a different failure mode. The `thiserror` crate derives `std::error::Error`, `Display`, and `From` automatically. For application-level errors, `anyhow` provides a dynamic error type. Never use `panic!` for recoverable errors.
+[Idiomatic Rust](/glossary/) uses enums for error types. Each [variant](/glossary/) represents a different failure mode. The `thiserror` crate derives `std::error::Error`, `Display`, and `From` automatically. For application-level errors, `anyhow` provides a dynamic error type. Never use `panic!` for recoverable errors.
 
 `medium`1 mark
 
@@ -17812,7 +17812,7 @@ fn main() {
 - **[Traits and Generics](https://rust.wyattau.com/hub)**, Trait bounds, monomorphization, and trait objects
 - **[Error Handling](https://rust.wyattau.com/hub)**, Result, Option, and the `?` operator
 - **[Async Programming](https://rust.wyattau.com/hub)**, Futures, Tokio, and async patterns
-- **[Systems Programming](https://rust.wyattau.com/hub)**, Unsafe Rust, FFI, and memory layout
+- **[Systems Programming](https://rust.wyattau.com/hub)**, [Unsafe Rust](/glossary/), FFI, and memory layout
 - **[Computer Science](https://computer-science.wyattau.com/hub)**, Algorithms and data structures that apply to Rust
 
 ---

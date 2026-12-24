@@ -81,7 +81,7 @@ class UserServiceTest {
 
 ### Assertion Libraries
 
-Kotlin provides its own assertion functions via `kotlin-test`. Which work with any test framework.
+[Kotlin](/glossary/) provides its own assertion functions via `kotlin-test`. Which work with any test framework.
 
 ```kotlin
 import kotlin.test.assertEquals
@@ -188,7 +188,7 @@ class OrderServiceTest {
 
 ### Relaxed Mocks
 
-A relaxed mock returns default values for all function calls without explicit stubbing. Useful when
+A relaxed mock returns default values for all [function](/glossary/) calls without explicit stubbing. Useful when
 you only care about verifying specific interactions.
 
 ```kotlin
@@ -380,7 +380,7 @@ class StringProperties {
 ### Shrinking
 
 When jqwik finds a failing case, it automatically shrinks the input to the smallest failing example.
-For example, if a list of 100 elements triggers a failure, jqwik will try smaller lists to find the
+For example, if a [list](/glossary/) of 100 elements triggers a failure, jqwik will try smaller lists to find the
 Minimal failing input.
 
 ## Test Fixtures
@@ -458,7 +458,7 @@ fun `timeout fires after delay`() = runTest {
 
 - \*\* Using Mockito with Kotlin classes. Mockito cannot mock final classes or `object` declarations
   without the `mockito-inline` extension. Use MockK instead.
-- \*\* Forgetting `runTest` for coroutine tests. Calling suspend functions from a regular `@Test`
+- \*\* Forgetting `runTest` for [coroutine](/glossary/) tests. Calling suspend functions from a regular `@Test`
   function requires a coroutine scope.
 - \*\* Not cleaning up mocks in `@AfterEach` or `@AfterAll`. Use `unmockkAll()` or `unmockkObject()`
   to prevent mock state from leaking between tests.
@@ -476,7 +476,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles (encapsulation, [inheritance](/glossary/), polymorphism)
 - collections framework
 - streams and lambda expressions
 - exception handling

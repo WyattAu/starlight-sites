@@ -17,7 +17,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 Memory alignment is a consequence of how hardware accesses memory. In the 1970s-80s, processors like the Motorola 68000 required aligned access and raised hardware exceptions (bus errors) for misaligned reads. Modern x86 processors handle misaligned access transparently (with a performance penalty), but ARM processors, which power every smartphone, still raise SIGBUS for misaligned access on some configurations. The C language was designed in 1972 when alignment was a hardware constraint, so C's struct layout rules encode alignment directly. C++ inherited these rules. Understanding alignment is critical for systems programming because: (1) padding wastes memory, (2) false sharing on cache lines degrades multi-threaded performance, and (3) network protocols require specific alignment for zero-copy I/O.
 </Aside>
 
-In C++, `sizeof(T)` is rarely equal to the sum of the sizes of its members. The compiler inserts
+In C++, `sizeof(T)` is rarely equal to the sum of the sizes of its members. The [compiler](/glossary/) inserts
 Invisible bytes known as **Padding** between members to satisfy **Alignment Requirements**.
 
 Understanding alignment is critical for systems programming for three reasons:
@@ -43,7 +43,7 @@ results. To prevent this inefficiency, types have a **Natural Alignment**.
 - `double` (8 bytes): Alignment 8.
 
 1. **Structures:** The alignment of a `struct` is equal to the alignment of its strictest member.
-2. **Arrays:** An array `T[N]` has the same alignment as `T`.
+2. **Arrays:** An [array](/glossary/) `T[N]` has the same alignment as `T`.
 
 ### Inspection Tools
 
@@ -128,7 +128,7 @@ struct GoodLayout \{
 
 Empty classes in C++ normally take up 1 byte (to ensure unique addresses). When used as members,
 This forces padding. The C++20 attribute `[[no_unique_address]]` allows the compiler to overlap the
-Empty class with the padding of other members.
+Empty [class](/glossary/) with the padding of other members.
 
 ```cpp
 struct Empty \{\}; // Size 1

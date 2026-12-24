@@ -813,10 +813,10 @@ done
 
 | Signal  | Number | Description             | Default Action |
 | ------- | ------ | ----------------------- | -------------- |
-| SIGHUP  | 1      | Terminal hangup         | Terminate      |
+| SIGHUP  | 1      | [Terminal](/glossary/) hangup         | Terminate      |
 | SIGINT  | 2      | Interrupt (Ctrl+C)      | Terminate      |
 | SIGQUIT | 3      | Quit (Ctrl+\)           | Core dump      |
-| SIGKILL | 9      | Kill (cannot be caught) | Terminate      |
+| SIGKILL | 9      | [Kill](/glossary/) (cannot be caught) | Terminate      |
 | SIGTERM | 15     | Termination signal      | Terminate      |
 | SIGUSR1 | 10     | User-defined signal 1   | Terminate      |
 | SIGUSR2 | 12     | User-defined signal 2   | Terminate      |
@@ -1194,9 +1194,9 @@ implementation, and key applications.
 **Key concepts include:**
 
 - command-line fundamentals
-- file permissions and ownership
-- process management
-- shell scripting with bash
+- [file permissions](/glossary/) and ownership
+- [process](/glossary/) management
+- [shell](/glossary/) scripting with bash
 - package management
 
 ## Intuition

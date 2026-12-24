@@ -44,7 +44,7 @@ The full sequence when Python encounters `class Foo(Base, metaclass=Meta):` is:
 6. The class object is bound to the class name (`Foo`) in the enclosing scope.
 
 The critical insight is step 4: the class body is arbitrary Python code. It can contain `if`
-Statements, `for` loops, imports, and function calls. This is not syntax sugar -- it is the
+Statements, `for` loops, imports, and function calls. This is not [syntax sugar](/glossary/) -- it is the
 Fundamental mechanism that makes decorators, descriptors, and metaclasses possible.
 
 ```python

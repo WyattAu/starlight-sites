@@ -21,11 +21,11 @@ categories:
 
 ## Intuition
 
-Macros are Rust's compile-time code generation mechanism. Declarative macros are like sophisticated find-and-replace operating on token trees, enabling variadic functions and syntax sugar that the type system cannot express. Procedural macros are Rust programs that transform code, with full access to the abstract syntax tree. They power derive macros that automatically generate trait implementations, eliminating boilerplate while maintaining type safety. Macros trade readability for expressiveness, and should be used when functions and generics are insufficient.
+Macros are Rust's compile-time code generation mechanism. Declarative macros are like sophisticated find-and-replace operating on token trees, enabling variadic functions and [syntax sugar](/glossary/) that the type system cannot express. Procedural macros are Rust programs that transform code, with full access to the abstract syntax tree. They power derive macros that automatically generate trait implementations, eliminating boilerplate while maintaining type safety. Macros trade readability for expressiveness, and should be used when functions and generics are insufficient.
 
 ## Introduction
 
-Macros in Rust are a metaprogramming mechanism that operates on the abstract syntax tree (AST)
+Macros in Rust are a [metaprogramming](/glossary/) mechanism that operates on the abstract syntax tree (AST)
 Rather than on values. They expand at compile time, transforming token sequences into new token
 Sequences that the compiler then processes as ordinary Rust code.
 
@@ -35,7 +35,7 @@ Rust macros solve problems that the type system and generics cannot:
 
 - **Variadic functions**: `println!` accepts any number of arguments of any type. A generic function
   cannot express "zero or more arguments, each implementing `Display`" with a single signature.
-- **Syntax extension**: Macros can introduce new syntactic forms (pattern matching on token trees)
+- **Syntax extension**: Macros can introduce new syntactic forms ([pattern matching](/glossary/) on token trees)
   that are not representable as function calls. `vec![1, 2, 3]` is syntactic sugar that would be
   impossible as a plain function.
 - **Code generation**: Macros eliminate boilerplate by generating repetitive code at compile time.
@@ -53,7 +53,7 @@ Rust macros solve problems that the type system and generics cannot:
 | Function          | Values                | Runtime      | Logic on concrete values                        |
 | Generic function  | Types (monomorphized) | Compile time | Logic parameterized by type                     |
 | Trait             | Behavior contracts    | Compile time | Shared behavior across types                    |
-| Declarative macro | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
+| Declarative [macro](/glossary/) | Token trees           | Compile time | Pattern-matching on syntax, variable-arity      |
 | Proc macro        | AST / TokenStream     | Compile time | Code generation requiring full type information |
 
 </div>
@@ -342,7 +342,7 @@ macro_rules! assert_eq {
 }
 ```
 
-Note the use of `&$left` and `&$right` inside a `match`. Borrowing the arguments ensures they are
+Note the use of `&$left` and `&$right` inside a `match`. [Borrowing](/glossary/) the arguments ensures they are
 only evaluated once, which matters when the expressions have side effects. This is a critical
 Pattern for any macro that inspects its arguments.
 
@@ -1420,7 +1420,7 @@ macro_rules! debug_print {
 Derive macros are commonly used to generate builder patterns. The key decisions:
 
 - Should the builder use `Option<T>` for required fields or separate required/optional handling?
-- Should setters take ownership or borrow?
+- Should setters take [ownership](/glossary/) or borrow?
 - Should the builder be generic over error types?
 
 The most ergonomic pattern uses `Option<T>` for all fields and returns `Result<T, E>` from

@@ -20,7 +20,7 @@ description: 'The package provides basic constants and mathematical functions fo
 
 ## The math Package
 
-The `math` package provides basic constants and mathematical functions for floating-point
+The `math` [package](/glossary/) provides basic [constants](/glossary/) and mathematical functions for floating-point
 arithmetic.
 
 ### Constants
@@ -134,7 +134,7 @@ The `sort` package provides primitives for sorting slices and user-defined colle
 
 ### sort.Slice
 
-Sort a slice in place using a comparator function:
+Sort a [slice](/glossary/) in place using a comparator [function](/glossary/):
 
 ```go
 nums := []int{5, 2, 8, 1, 9}
@@ -282,7 +282,7 @@ slog.Error("connection failed", "err", err)
 
 <div class="table-wrap">
 
-| Level | Method       | Typical Use              |
+| Level | [Method](/glossary/)       | Typical Use              |
 | ----- | ------------ | ------------------------ |
 | DEBUG | `slog.Debug` | Verbose development info |
 | INFO  | `slog.Info`  | Normal operations        |
@@ -367,7 +367,7 @@ func (r Request) LogValue() slog.Value {
 
 ### Context-Aware Logging
 
-Attach values to a context and log them:
+Attach values to a [context](/glossary/) and log them:
 
 ```go
 ctx := slog.NewContext(context.Background(), slog.Default().With("trace_id", "abc123"))
@@ -388,7 +388,7 @@ handler(ctx)
 | ------------- | ----------------- | ------------------------------ |
 | Structured    | No (text only)    | Yes (key-value pairs)          |
 | Levels        | Manual flags      | Built-in Debug/Info/Warn/Error |
-| Output        | Stderr by default | Configurable handler           |
+| Output        | Stderr by default | Configurable [handler](/glossary/)           |
 | Go version    | All               | Go 1.21+                       |
 | Machine-parse | No                | JSON handler                   |
 

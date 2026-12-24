@@ -20,11 +20,11 @@ SAT reading study notes - Grammar
 
 ## Key Concepts
 
-- **Subject-Verb Agreement**: the verb must agree with the true subject, not the nearest noun. "The group of students IS ready" (group is the subject).
-- **Pronoun-Antecedent Agreement**: pronouns must agree with their antecedents in number and gender. Use "he or she" for singular gender-neutral antecedents.
+- **[Subject-Verb Agreement](/glossary/)**: the verb must agree with the true subject, not the nearest noun. "The group of students IS ready" (group is the subject).
+- **[Pronoun-Antecedent Agreement](/glossary/)**: pronouns must agree with their antecedents in number and gender. Use "he or she" for singular gender-neutral antecedents.
 - **Comma Usage**: commas separate items in a series, set off introductory clauses, and join independent clauses with a conjunction. Never use a comma alone to join two independent clauses.
 - **Semicolons**: join two independent clauses without a conjunction. "It was late; we went home." Also separate items in complex lists.
-- **Modifier Placement**: modifiers should be placed next to the word they modify. Misplaced modifiers create ambiguity.
+- **[Modifier Placement](/glossary/)**: modifiers should be placed next to the word they modify. Misplaced modifiers create ambiguity.
 - **Apostrophes**: possessives use apostrophes ("the dog's bone"); contractions use apostrophes ("it's" = "it is"). Never use apostrophes for plurals.
 
 ## Quick Reference: Punctuation Rules
@@ -36,9 +36,9 @@ SAT reading study notes - Grammar
 | Comma | List items | "apples, bananas, and cherries" |
 | Comma | Introductory clause | "After the meeting, we left" |
 | Comma + conjunction | Join independent clauses | "It was late, so we left" |
-| Semicolon | Join independent clauses (no conjunction) | "It was late; we left" |
-| Colon | Introduce a list or explanation | "You need three things: time, money, and effort" |
-| Apostrophe | Possession | "the teacher's desk" |
+| [Semicolon](/glossary/) | Join independent clauses (no conjunction) | "It was late; we left" |
+| [Colon](/glossary/) | Introduce a list or explanation | "You need three things: time, money, and effort" |
+| [Apostrophe](/glossary/) | Possession | "the teacher's desk" |
 | Apostrophe | Contraction | "don't" = "do not" |
 
 </div>
@@ -72,7 +72,7 @@ Step 3: Correct: "Running quickly, the runner reached the finish line"
 **Solution:**
 Step 1: "The experiment failed" is an independent clause
 Step 2: "the team decided to start over" is an independent clause
-Step 3: Two independent clauses joined by only a comma = comma splice
+Step 3: Two independent clauses joined by only a comma = [comma splice](/glossary/)
 Step 4: Fix: "The experiment failed**;** the team decided to start over" (semicolon)
    OR: "The experiment failed**, so** the team decided to start over" (comma + conjunction)
 

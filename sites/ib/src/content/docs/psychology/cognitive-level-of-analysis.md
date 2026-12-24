@@ -20,7 +20,7 @@ description: "The cognitive level of analysis (CLOA) focuses on mental processes
 The cognitive level of analysis (CLOA) focuses on mental processes such as perception, memory,
 language, and decision making. It operates on the principle that the mind can be studied
 scientifically by inferring internal mental states from observable behaviour, and that cognitive
-processes are influenced by social and cultural factors. The CLOA is one of three core levels of
+processes are influenced by social and cultural factors. The CLOA is one of three [core](/glossary/) levels of
 analysis assessed on Paper 1 and provides essential background for understanding cognitive
 explanations of abnormality.
 
@@ -75,7 +75,7 @@ Paper 1 questions on the CLOA in most cases require:
   behaviour, using empirical evidence.
 - Discussing the reliability of one cognitive model or theory (e.g., strengths and limitations of
   the multi-store model or working memory model).
-- Applying CLOA concepts to an abnormal psychology context (e.g., cognitive explanations of
+- Applying CLOA concepts to an abnormal [psychology](/glossary/) context (e.g., cognitive explanations of
   depression, Beck's cognitive triad).
 
 ## Worked Examples
@@ -94,7 +94,7 @@ stored.
 ### Example 2: Explaining Reconstructive Memory
 
 **Problem:** Explain how Loftus and Palmer's (1974) study demonstrates reconstructive memory.
-**Solution:** Loftus and Palmer showed participants film clips of car accidents and asked them to
+**Solution:** Loftus and Palmer showed participants [film](/glossary/) clips of car accidents and asked them to
 estimate speed using different verbs ("smashed" vs "contacted"). Participants in the "smashed"
 condition gave significantly higher speed estimates. In a second experiment, those asked the leading
 question were more likely to report broken glass (which was not present). This demonstrates that

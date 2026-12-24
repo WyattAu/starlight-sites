@@ -149,7 +149,7 @@ $\blacksquare$
 
 - **Rayleigh criterion:** Two point sources are just resolved when the centre of the Airy disc of one coincides with the first dark ring of the other, giving the minimum resolvable angle $\theta_{\min} = 1.22\lambda/d$.
 - **Fourier scaling property:** If $t(x,y)$ is scaled by $a$, i.e., $t(x/a, y/a)$, then $\tilde{t}(u,v)$ scales as $|a|^2\tilde{t}(au, av)$. A larger aperture produces a narrower diffraction pattern.
-- **Parseval's theorem:** $\iint |t(x,y)|^2\,dx\,dy = \iint |\tilde{t}(u,v)|^2\,du\,dv$. The total power in the aperture equals the total power in the diffraction pattern.
+- **Parseval's theorem:** $\iint |t(x,y)|^2\,dx\,dy = \iint |\tilde{t}(u,v)|^2\,du\,dv$. The total [power](/glossary/) in the aperture equals the total power in the diffraction pattern.
 - **Uncertainty principle analogy:** A narrow aperture (small $\Delta x$) produces a wide diffraction pattern (large $\Delta u$), and vice versa. Quantitatively, $\Delta x \cdot \Delta u \gtrsim 1$.
 
 ### 10.6 Common Pitfalls

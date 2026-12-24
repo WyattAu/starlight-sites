@@ -23,7 +23,7 @@ categories:
 
 The `<concepts>` header [N4950 §18.4] provides a comprehensive set of predefined concepts that serve
 as building blocks for user-defined constraints. These concepts cover core language relationships,
-Comparisons, object properties, callable requirements, type categories, and iterator hierarchies.
+Comparisons, [object](/glossary/) properties, callable requirements, type categories, and [iterator](/glossary/) hierarchies.
 Using standard library concepts instead of ad-hoc constraints ensures interoperability and correct
 Subsumption ordering.
 
@@ -38,7 +38,7 @@ Subsumption ordering.
 | `std::same_as<T, U>`               | `T` and `U` are the same type [§18.4.2]             |
 | `std::derived_from<D, B>`          | `D` is derived from `B` [§18.4.2]                   |
 | `std::convertible_to<From, To>`    | `From` is implicitly convertible to `To` [§18.4.2]  |
-| `std::common_reference_with<T, U>` | `T` and `U` share a common reference type [§18.4.2] |
+| `std::common_reference_with<T, U>` | `T` and `U` share a common [reference](/glossary/) type [§18.4.2] |
 | `std::common_with<T, U>`           | `T` and `U` share a common type [§18.4.2]           |
 
 </div>
@@ -134,10 +134,10 @@ int main() {
 
 The `std::derived_from` concept requires:
 
-1. `B` is a base class of `D` (or `B` and `D` are the same type).
+1. `B` is a base [class](/glossary/) of `D` (or `B` and `D` are the same type).
 2. `D` is implicitly convertible to `const B&`.
 
-This means private inheritance is correctly rejected by `std::derived_from` but accepted by
+This means private [inheritance](/glossary/) is correctly rejected by `std::derived_from` but accepted by
 `std::is_base_of`.
 
 ## Understanding `std::convertible_to` vs `std::is_convertible`
@@ -310,7 +310,7 @@ true
 ```
 
 The default `operator<=>` performs lexicographic comparison on the data members in declaration order
-[N4950 §7.6.8]. Because `int` already supports `<=>`. The compiler generates the full comparison
+[N4950 §7.6.8]. Because `int` already supports `<=>`. The [compiler](/glossary/) generates the full comparison
 Operator suite for `Version`Satisfying `std::totally_ordered`.
 
 ### Three-Way Comparison Categories
@@ -322,8 +322,8 @@ The `<=>` operator returns one of three comparison category types [N4950 §18.4.
 | Category                | Properties                                          | Example                 |
 | ----------------------- | --------------------------------------------------- | ----------------------- |
 | `std::strong_ordering`  | Substitutable (a == b implies f(a) == f(b))         | `int``std::string`      |
-| `std::weak_ordering`    | Equivalence but not substitutable                   | Case-insensitive string |
-| `std::partial_ordering` | Incomparable values possible (e.g., NaN with float) | `double`                |
+| `std::weak_ordering`    | Equivalence but not substitutable                   | Case-insensitive [string](/glossary/) |
+| `std::partial_ordering` | Incomparable values possible (e.g., NaN with [float](/glossary/)) | `double`                |
 
 </div>
 
@@ -472,7 +472,7 @@ int main() {
 
 `std::invocable<F, Args...>` checks that `F(Args...)` is a valid expression.
 `std::regular_invocable` adds the requirement that the invocation is equality-preserving, calling
-the same function with the same arguments produces the same result. This distinction matters for
+the same [function](/glossary/) with the same arguments produces the same result. This distinction matters for
 Pure functions vs functions with side effects:
 
 ```cpp

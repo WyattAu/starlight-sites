@@ -20,7 +20,7 @@ categories: [TypeScript]
 
 ### Distributive Conditional Types
 
-When a conditional type"s checked type is a **naked type parameter** (a type parameter used
+When a [conditional type](/glossary/)"s checked type is a **naked [type parameter](/glossary/)** (a type parameter used
 Directly, not wrapped in another type), the conditional distributes over union members. This is the
 most important rule governing conditional types.
 
@@ -62,7 +62,7 @@ type Result = (string | number)[];
 
 ## Recursive Types
 
-TypeScript supports recursive type aliases, enabling type-level computations over arbitrarily nested
+[TypeScript](/glossary/) supports recursive type aliases, enabling type-level computations over arbitrarily nested
 Data structures.
 
 ### DeepPartial
@@ -158,7 +158,7 @@ Names with different types. The intersection of `{ a: string }` and `{ a: number
 
 ## Branded Types / Opaque Types
 
-Branded types (also called opaque types or nominal types) attach a unique "brand" to an underlying
+[Branded types](/glossary/) (also called opaque types or nominal types) attach a unique "brand" to an underlying
 Type, preventing assignment between types that share the same structure but have different
 Semantics.
 
@@ -322,7 +322,7 @@ const request = new RequestBuilder()
 
 ### Exhaustive Switch with `never`
 
-When all cases of a discriminated union are handled, the default case assigns the discriminant to
+When all cases of a [discriminated union](/glossary/) are handled, the default case assigns the discriminant to
 `never`. If a new variant is added later, the assignment to `never` produces a compile error:
 
 ```ts
@@ -784,13 +784,13 @@ type Methods = {
 
 Pattern matching with discriminated unions is like having a multi-tool. Each tool (case) has a specific shape, and the pattern matcher folds out the right tool for the job. This is more explicit than if/else chains because each case is self-contained and the compiler ensures all cases are handled.
 
-Type narrowing is like a funnel. As your code progresses, the type system narrows down what a value could be. After checking if a value is a string, the type system knows it is a string in the rest of that branch. This is like a detective eliminating suspects: each clue narrows the possibilities until only one remains.
+[Type narrowing](/glossary/) is like a funnel. As your code progresses, the type system narrows down what a value could be. After checking if a value is a string, the type system knows it is a string in the rest of that branch. This is like a detective eliminating suspects: each clue narrows the possibilities until only one remains.
 
 ## Common Pitfalls
 
 ### Pitfall 1: Excessive Recursion Depth
 
-Recursive types hit TypeScript's recursion limit ( around 50-100 levels). For deeply nested Types,
+[Recursive types](/glossary/) hit TypeScript's recursion limit ( around 50-100 levels). For deeply nested Types,
 consider iterative approaches or accept shallower recursion:
 
 ```ts
@@ -926,7 +926,7 @@ $\blacksquare$
   automatic for naked type parameters.
 - Mapped types: `{ [K in keyof T]: F<T[K]> }` transform all properties; `as` clauses filter and
   remap keys.
-- Template literal types: `` ``, ``${A}-${B}``, `` `` create string types from unions, enabling type-safe
+- [Template literal types](/glossary/): `` ``, ``${A}-${B}``, `` `` create string types from unions, enabling type-safe
   string manipulation.
 - Branded types encode semantic distinctions (e.g., `UserId` vs `OrderId`) without runtime cost.
 - Recursive type aliases (TypeScript 4.1+) enable deep utility types like `DeepReadonly`,

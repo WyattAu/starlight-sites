@@ -199,7 +199,7 @@ Skills and required skills:
 | 2. Assess current skills    | Evaluate existing competency levels                  | A survey reveals 60% of staff rate their spreadsheet skills as basic; 10% have used an ERP system before |
 | 3. Identify the gap         | Compare required skills against current skills       | Most staff need training on dashboard navigation, report generation, and data entry workflows            |
 | 4. Design training          | Plan training methods, duration, and materials       | Three-day instructor-led workshop, followed by online refresher modules and a help desk                  |
-| 5. Evaluate training        | Measure whether the training achieved its objectives | Post-training assessment shows 85% of staff can independently perform core tasks                         |
+| 5. Evaluate training        | Measure whether the training achieved its objectives | Post-training assessment shows 85% of staff can independently perform [core](/glossary/) tasks                         |
 
 </div>
 
@@ -916,7 +916,7 @@ problematic feature while keeping the rest of the system operational.
 
 ### Question 6
 
-A logistics company stores all shipment data on a single server in its main office. The IT manager
+A logistics company stores all shipment data on a single server in its main office. The IT [manager](/glossary/)
 has been asked to improve data loss prevention.
 
 (a) Explain the 3-2-1 backup rule and describe how it could be applied in this logistics company. [5

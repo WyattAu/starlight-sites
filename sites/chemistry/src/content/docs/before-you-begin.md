@@ -18,7 +18,7 @@ description: "The transition into university chemistry: moles and stoichiometry 
 School chemistry teaches models as if they were facts. Lewis structures, VSEPR
 shapes, and the octet rule are *useful approximations* with domains of validity -
 and university chemistry begins by saying which approximation fails where and
-why. The transition needs three things: the arithmetic of the mole done without
+why. The transition needs three things: the arithmetic of the [mole](/glossary/) done without
 formula-sheet panic, enough quantum language to know what an orbital *is*, and
 the algebra of equilibria, which is logarithms and simultaneous equations.
 
@@ -30,7 +30,7 @@ that can be proved. Take the self-test in §5; study what surprises you.
 Chemistry is counting and energy. Counting: reactions happen in whole numbers of
 particles, and the mole is the exchange rate between the counting world and the
 weighing world. Energy: every reaction, phase change and bond is an energy
-ledger, and equilibrium is where the ledger's bookkeeping; entropy, not order -
+ledger, and equilibrium is where the ledger's bookkeeping; [entropy](/glossary/), not order -
 balances. School chemistry states the ledger's conclusions; university chemistry
 derives them, which requires the logarithm and the exponential to be friends of
 yours rather than buttons on a calculator.
@@ -40,8 +40,8 @@ yours rather than buttons on a calculator.
 **Definition.** A **mole** of entities is $N_A = 6.02214076 \times 10^{23}$
 entities; a fixed count, exactly as a "dozen" is twelve.
 
-**Definition.** The **molar mass** $M$ of a substance is the mass of one mole of
-its entities, in $\mathrm{g\,mol^{-1}}$. For an element, $M$ equals its relative
+**Definition.** The **[molar mass](/glossary/)** $M$ of a substance is the mass of one mole of
+its entities, in $\mathrm{g\,mol^{-1}}$. For an [element](/glossary/), $M$ equals its relative
 atomic mass numerically.
 
 **Why the mole works.** Atoms combine in small whole-number ratios because
@@ -61,9 +61,9 @@ balanced equation in the middle.
 carbon? $n(\mathrm{C}) = 24.0/12.0 = 2.00\,\mathrm{mol}$; the ratio C : CO₂ is
 $1 : 1$, so $n(\mathrm{CO_2}) = 2.00\,\mathrm{mol}$; mass $= 2.00 \times 44.0 = 88.0\,\mathrm{g}$.
 
-**Concentration.** $c = n/V$ in $\mathrm{mol\,dm^{-3}}$ (school: "molarity").
+**[Concentration](/glossary/).** $c = n/V$ in $\mathrm{mol\,dm^{-3}}$ (school: "molarity").
 Dilution conserves moles: $c_1V_1 = c_2V_2$; proved because $n = cV$ is the
-same $n$ before and after adding solvent.
+same $n$ before and after adding [solvent](/glossary/).
 
 ## 2. Electrons, orbitals, and what a model is
 
@@ -100,7 +100,7 @@ with $[\,]$ denoting equilibrium concentration. Only temperature changes $K_c$.
 **The algebra you need.** Every equilibrium problem ends in a quadratic or a
 logarithm. Two examples of the entire technique:
 
-*Weak acid.* For $\mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}$
+*Weak [acid](/glossary/).* For $\mathrm{HA} \rightleftharpoons \mathrm{H^+} + \mathrm{A^-}$
 with $K_a$ and initial concentration $C$: the ICE table gives
 $K_a = \frac{x^2}{C - x}$. When $K_a \ll C^2$... more precisely when
 $x \ll C$, the approximation $C - x \approx C$ gives
@@ -113,7 +113,7 @@ $\mathrm{pH} = \tfrac12(\mathrm{p}K_a - \log C)$, obtained by taking $-\log$ of
 $x = \sqrt{K_aC}$. Logs convert the multiplication in $K_a$ into the addition in
 pH, which is why every equilibrium graph in the subject is drawn on log axes.
 
-**Hess's law and energies.** Enthalpy is a state function, so any route between
+**[Hess's law](/glossary/) and energies.** Enthalpy is a state function, so any route between
 the same states gives the same $\Delta H$; that is *why* Hess cycles work, and
 it is proved by the definition of a state function rather than by experiment.
 
@@ -121,7 +121,7 @@ it is proved by the definition of a state function rather than by experiment.
 
 - Units multiply and cancel like algebra. $\mathrm{mol\,dm^{-3}} \times \mathrm{dm^3} = \mathrm{mol}$. Writing units at every line is how errors are
   caught.
-- Significant figures: a computed answer carries no more than the least precise
+- [Significant figures](/glossary/): a computed answer carries no more than the least precise
   input. Reporting $0.0666667\,\mathrm{M}$ from data good to two figures is a
   claim the data does not support.
 - Ions carry charge as superscripts; states as subscripts
@@ -136,7 +136,7 @@ it is proved by the definition of a state function rather than by experiment.
    $20.0\,\mathrm{cm^3}$ of HCl. Find $c(\mathrm{HCl})$. (§1, §3)
 3. Why is the Lewis model of bonding wrong for benzene, and what replaces it?
    (§2)
-4. A $0.10\,\mathrm{M}$ solution of a weak acid has $\mathrm{pH} = 2.87$. Find
+4. A $0.10\,\mathrm{M}$ [solution](/glossary/) of a weak acid has $\mathrm{pH} = 2.87$. Find
    $K_a$, stating the approximation you made. (§3)
 5. Why does $\mathrm{pH} = -\log_{10}[\mathrm{H^+}]$ turn a product into a sum?
    (§3)

@@ -19,7 +19,7 @@ description: "Consider atoms of mass connected by springs of constant with equil
 
 ### 4.1 The One-Dimensional Monatomic Chain
 
-Consider $N$ atoms of mass $m$ connected by springs of constant $K$ with equilibrium spacing $a$.
+Consider $N$ atoms of mass $m$ connected by springs of constant $K$ with [equilibrium](/glossary/) spacing $a$.
 
 The equation of motion for the $n$-th atom:
 
@@ -44,7 +44,7 @@ $\blacksquare$
 - The Brillouin zone is $-\pi/a \leq q \leq \pi/a$.
 - Linear for small $q$: $\omega \approx v_s \lvert q\rvert$ where $v_s = a\sqrt{K/m}$ is the speed
   of sound.
-- Group velocity: $v_g = d\omega/dq = a\sqrt{K/m}\cos(qa/2)$.
+- Group [velocity](/glossary/): $v_g = d\omega/dq = a\sqrt{K/m}\cos(qa/2)$.
 - Maximum frequency: $\omega_{\mathrm{max} = 2\sqrt{K/m}}$.
 - Phase velocity: $v_p = \omega/q$ Which exceeds $v_s$ and diverges as $q \to 0$.
 
@@ -109,7 +109,7 @@ Since there are $3N$ total modes, the cutoff is determined by
 $\int_0^{\omega_D} g(\omega)\,d\omega = 3N$ Giving $g(\omega) = \frac{3V\omega^2}{2\pi^2 v_s^3}$ For
 $0 \leq \omega \leq \omega_D$. $\blacksquare$
 
-**Lattice heat capacity:**
+**Lattice [heat](/glossary/) capacity:**
 
 $$
 C_V = 9Nk_B\left(\frac{T}{\Theta_D}\right)^3 \int_0^{\Theta_D/T} \frac{x^4 e^x}{(e^x - 1)^2}\,dx
@@ -152,7 +152,7 @@ Where $\ell_{\mathrm{ph}}$ is the phonon mean free path.
 **Scattering mechanisms** that limit $\ell_{\mathrm{ph}}$:
 
 1. **Phonon--phonon scattering:** At high $T$, $\ell_{\mathrm{ph} \propto 1/T}$ (Umklapp processes
-   dominate, where the total phonon momentum is not conserved). At low $T$ Only normal processes
+   dominate, where the total phonon [momentum](/glossary/) is not conserved). At low $T$ Only normal processes
    ($N$-processes, conserving momentum) contribute, and $\ell_{\mathrm{ph}}$ grows exponentially.
 2. **Boundary scattering:** At very low $T$, $\ell_{\mathrm{ph}}$ is limited by the sample size $L$.
 3. **Defect scattering:** Point defects, dislocations, and grain boundaries scatter phonons,
@@ -263,7 +263,7 @@ Dominates at room temperature. At 10 K, the mean free path would be limited by s
 
 ### 4.8 Neutron Scattering
 
-Neutrons are an ideal probe of phonons because their de Broglie wavelength ($\sim 1$ Å) matches
+Neutrons are an ideal probe of phonons because their [de Broglie wavelength](/glossary/) ($\sim 1$ Å) matches
 Lattice spacings, and their energy ($\sim 10$--$100$ meV) matches phonon energies. In an **inelastic
 Neutron scattering** experiment, the energy and momentum transfer are measured:
 

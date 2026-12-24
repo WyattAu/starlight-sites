@@ -19,7 +19,7 @@ description: "Study notes for Interference with worked examples, practice proble
 
 ### 3.1 Superposition Principle
 
-When two or more waves overlap, the resultant displacement is the sum of the individual
+When two or more waves overlap, the resultant [displacement](/glossary/) is the sum of the individual
 displacements. For two coherent waves with amplitudes $E_1$ and $E_2$:
 
 $$
@@ -237,7 +237,7 @@ $$
 \Delta\nu_{\mathrm{FSR} = \frac{c}{2nd}}
 $$
 
-**Resolving power:**
+**Resolving [power](/glossary/):**
 
 $$
 \mathcal{R} = \frac{\lambda}{\delta\lambda} = m\mathcal{F}

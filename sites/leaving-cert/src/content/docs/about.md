@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Irish Leaving Certificate
 
-Wyatt's Notes offers comprehensive study materials for the Irish Leaving Certificate. The Leaving Cert is the final examination of the Irish secondary school system, taken at age 17-18 and serving as the primary entry qualification for Irish and international universities.
+Wyatt's Notes offers comprehensive study materials for the Irish [Leaving Certificate](/glossary/). The Leaving Cert is the final examination of the Irish secondary school system, taken at age 17-18 and serving as the primary entry qualification for Irish and international universities.
 
 ### Why Trust These Resources?
 
@@ -21,7 +21,7 @@ Materials are structured to address the specific demands of Leaving Cert exams, 
 
 ### What You'll Find
 
-- **Subject notes** covering core Leaving Cert subjects
+- **Subject notes** covering core Leaving Cert [subjects](/glossary/)
 - **Level-specific content** for Ordinary and Higher levels
 - **Exam technique** aligned to SEC marking schemes
 - **Revision guides** organised for efficient pre-exam study

@@ -114,7 +114,7 @@ $$
 Generate Pell solutions by repeated multiplication in $\mathbb{Z}[\sqrt{D}]$: for $D = 2$,
 $(3 + 2\sqrt2)^2 = 17 + 12\sqrt2$, so the next solution is $(17, 12)$. Quote Brahmagupta's
 identity as the reason powers of one solution are again solutions.
-Check every Pell solution by substitution before quoting it: $x^2 - Dy^2$ must equal exactly 1, and one arithmetic slip in a large multiplication invalidates the whole sequence.
+Check every Pell solution by substitution before quoting it: $x^2 - Dy^2$ must equal exactly 1, and one arithmetic slip in a large multiplication invalidates the whole [sequence](/glossary/).
 
 ### 9.x A Second Pell Cascade
 

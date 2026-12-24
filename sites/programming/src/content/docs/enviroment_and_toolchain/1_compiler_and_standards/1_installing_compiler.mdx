@@ -20,15 +20,15 @@ The reference environment for this course is **Clang 16+** and **CMake 3.25+**.
 
 ## Technical Glossary
 
-- **Clang/LLVM:** A compiler front-end built on the LLVM infrastructure. It is preferred for this
+- **Clang/LLVM:** A [compiler](/glossary/) front-end built on the LLVM infrastructure. It is preferred for this
   course due to its modular architecture, superior static analysis, and meaningful error messages.
 - **MSYS2:** A software distribution and building platform for Windows. It provides a Unix-like
   environment to manage native Windows software.
-- **UCRT64 (Universal C Runtime):** The modern Windows C runtime library. Unlike legacy MinGW (which
+- **UCRT64 (Universal C [Runtime](/glossary/)):** The modern Windows C runtime library. Unlike legacy MinGW (which
   linked against `msvcrt.dll`), UCRT links `ucrtbase.dll` and ensures strict standard compliance,
   proper UTF-8 locale support, and binary compatibility with modern Windows system libraries.
 - **Ninja:** A small build system with a focus on speed, designed to replace Make.
-- **Target Triple:** A string of the form `<arch>-<vendor>-<os>-<env>` that uniquely identifies a
+- **Target Triple:** A [string](/glossary/) of the form `<arch>-<vendor>-<os>-<env>` that uniquely identifies a
   compilation target (e.g., `x86_64-pc-linux-gnu, aarch64-apple-darwin22`). The compiler driver uses
   this to select the correct code generator and default library paths [N4950 §6.7.1].
 
@@ -42,7 +42,7 @@ Select your operating system to view specific installation instructions.
 ### Windows: MSYS2 UCRT64 Environment
 
 On Windows, we utilize **MSYS2** to provide a native Clang toolchain that links against the
-Universal C Runtime (UCRT). This avoids the legacy `msvcrt.dll` issues and provides a command-line
+Universal C Runtime (UCRT). This avoids the legacy `msvcrt.dll` issues and provides a [command](/glossary/)-line
 Experience consistent with Linux and macOS.
 
 #### Step 1: Install MSYS2
@@ -358,14 +358,14 @@ Production systems engineering.
 | **AST dump / tooling**      | `-Xclang -ast-dump`Libclang, libTooling     | No equivalent AST dump                     | No equivalent                           |
 | **Cross-compilation**       | `-target` flag, flexible                    | Requires separate cross-toolchain packages | Requires Windows SDK + cross-comp setup |
 | **Debug info**              | DWARF 5, CodeView (Windows)                 | DWARF 5                                    | PDB (Program Database)                  |
-| **Incremental compilation** | No (requires full recompile)                | No                                         | Edit and Continue (with `link.exe`)     |
+| **Incremental compilation** | No (requires full recompile)                | No                                         | Edit and [Continue](/glossary/) (with `link.exe`)     |
 
 </div>
 
 ### Optimization Comparison
 
 The three compilers employ different optimization strategies. GCC's `-O2` and `-O3` tend to produce
-Marginally faster binaries for numerical workloads due to aggressive loop vectorization with
+Marginally faster binaries for numerical workloads due to aggressive [loop](/glossary/) vectorization with
 Graphite. Clang excels at build-time performance (faster compilation at `-O2`) and produces
 Competitive binaries via its Polly loop optimizer. MSVC's LTCG is competitive but only within the
 Windows ecosystem.
@@ -447,7 +447,7 @@ Controlled by different flags. The following table maps common flags across the 
 | :----------------- | :------------------------------- | :----------------------------- |
 | Address sanitizer  | `-fsanitize=address`             | `/fsanitize=address` (partial) |
 | Undefined behavior | `-fsanitize=undefined`           | N/A                            |
-| Thread sanitizer   | `-fsanitize=thread`              | N/A                            |
+| [Thread](/glossary/) sanitizer   | `-fsanitize=thread`              | N/A                            |
 | Memory sanitizer   | `-fsanitize=memory` (Clang only) | N/A                            |
 
 </div>
@@ -542,7 +542,7 @@ The choice of compiler has direct implications for binary compatibility. Key con
 ### The Itanium C++ ABI
 
 GCC and Clang on Linux share the **Itanium C++ ABI** [Itanium ABI], which defines name mangling,
-Vtable layout, exception handling, and class layout. This means an object file compiled with GCC can
+Vtable layout, [exception](/glossary/) handling, and [class](/glossary/) layout. This means an [object](/glossary/) file compiled with GCC can
 be linked with one compiled by Clang, provided both use the same standard library Implementation and
 version.
 

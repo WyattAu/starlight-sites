@@ -13,19 +13,19 @@ import { Aside } from '@astrojs/starlight/components';
 
 import { Tabs, TabItem } from "@astrojs/starlight/components";
 
-Linkers were originally designed for C and Fortran, languages where function names are unique
+Linkers were originally designed for C and Fortran, languages where [function](/glossary/) names are unique
 Identifiers. C++, however, introduces features that break this assumption:
 
 1. **Overloading:** `void print(int)` and `void print(float)` share the same name.
 2. **Namespaces:** `std::sort` and `boost::sort` share the same name.
-3. **Templates:** `vector<int>` and `vector<float>` generate distinct code for the same class
+3. **Templates:** `vector<int>` and `vector<float>` generate distinct code for the same [class](/glossary/)
    template.
 
 To enforce uniqueness in the global symbol table, C++ compilers perform **Name Mangling** (also
 Called Decoration). They encode the function signature (Scope, Name, Arguments) into a strict ASCII
-String.
+[String](/glossary/).
 
-Understanding mangling is required to decipher linker errors ("Undefined reference to
+Understanding mangling is required to decipher linker errors ("Undefined [reference](/glossary/) to
 `_ZN3foo3barEi`") and to design interoperability interfaces (FFI).
 
 ## 1. Why Name Mangling Is Necessary
@@ -42,9 +42,9 @@ void process(double x);
 The linker operates on a flat symbol table where each entry is a (name, address) pair. Both
 Functions are named `process`. Without additional encoding, the linker cannot distinguish them.
 
-More formally, the C++ language permits function overloading [N4950 S8.4.1]: two functions in the
+More formally, the C++ language permits [function overloading](/glossary/) [N4950 S8.4.1]: two functions in the
 Same scope may have the same name if their parameter-type-lists are different. Since the linker's
-Symbol table is a global flat map keyed by string (the symbol name), the compiler must encode the
+Symbol table is a global flat map keyed by string (the symbol name), the [compiler](/glossary/) must encode the
 Parameter types into the name to produce unique keys.
 
 The encoding must be **deterministic** (the same function always produces the same mangled name) and
@@ -90,7 +90,7 @@ namespace net \{
 **Mangled Output:** `_ZN3net6Socket7connectEib`
 
 1. `_Z`: Prefix marking a mangled symbol.
-2. `N`: Start of nested scope (Namespace/Class).
+2. `N`: Start of nested scope ([Namespace](/glossary/)/Class).
 3. `3net`: Identifier "net" (3 characters).
 4. `6Socket`: Identifier "Socket" (6 characters).
 5. `7connect`: Identifier "connect" (7 characters).
@@ -135,10 +135,10 @@ The Itanium ABI defines a complete grammar for mangled names. Key type encodings
 | `long long`             | `x`                                           |                                    |
 | `float`                 | `f`                                           |                                    |
 | `double`                | `d`                                           |                                    |
-| `char const*`           | `PKc`                                         | `P` = pointer, `K` = const         |
+| `char const*`           | `PKc`                                         | `P` = [pointer](/glossary/), `K` = [const](/glossary/)         |
 | `std::string`           | `NSt6basic_stringIcSt11char_traitsIcESaIcEEE` | Full qualified name                |
 | `int&`                  | `Ri`                                          | `R` = lvalue reference             |
-| `int&&`                 | `Oi`                                          | `O` = rvalue reference             |
+| `int&&`                 | `Oi`                                          | `O` = [rvalue reference](/glossary/)             |
 | `int const&`            | `RKi`                                         |                                    |
 | `...` (variadic)        | `z`                                           |                                    |
 | `template&lt;int N&gt;` | `IiE`                                         | `I` starts template args, `E` ends |
@@ -152,7 +152,7 @@ Step by step through `_ZNSt6vectorIiSaIiEE9push_backERKi`:
 1. `_Z` -- mangled symbol prefix
 2. `N` -- begin nested name
 3. `St` -- `std::` namespace (special encoding)
-4. `6vector` -- "vector" (6 chars)
+4. `6vector` -- "[vector](/glossary/)" (6 chars)
 5. `IiSaIiEE` -- template args: `int, std::allocator&lt;int&gt;`
 6. `9push_back` -- "push_back" (9 chars)
 7. `E` -- end nested name
@@ -199,7 +199,7 @@ nm -C ./app | awk '\{ print length, $0 \}' | sort -rn | head -20
 <Aside type="note">
 Return Types The Itanium ABI generally does **not** encode the return type of a function, as
 
-C++ does not support overloading based solely on return type. Exception: Template functions and
+C++ does not support overloading based solely on return type. [Exception](/glossary/): Template functions and
 `auto` return type deduction may trigger return type encoding.
 </Aside>
 
@@ -229,7 +229,7 @@ namespace net \{
 2. `connect`: Function name.
 3. `@`: Delimiter.
 4. `Socket@net`: Scope (reversed order: Class, then Namespace).
-5. `@@`: End of scope list.
+5. `@@`: End of scope [list](/glossary/).
 6. `QEAA`: Access qualifiers (public/private) and calling convention (e.g., `__cdecl, __stdcall`).
 7. `X`: Return type (`void`). **Note: MSVC encodes return types.**
 8. `H`: First argument `int`.
@@ -270,7 +270,7 @@ Per [N4950 S10.5], an `extern "C"` linkage specification causes the entity to us
 Linkage. The practical effect on mangling:
 
 1. **Functions:** The function name is used without encoding parameter types. The symbol in the
-   object file is the function name (with a possible platform-specific prefix like `_` on Windows).
+   [object](/glossary/) file is the function name (with a possible platform-specific prefix like `_` on Windows).
 2. **Variables:** Similarly unmangled.
 3. **No overloading:** Since the mangled name does not encode types, two `extern "C"` functions with
    the same name but different parameters would produce the same symbol, which the linker would flag
@@ -582,7 +582,7 @@ Components may have practical limits:
   for portable, human-readable type names.
 - **Assuming ABI compatibility between Itanium and MSVC:** Object files compiled with different ABI
   schemes cannot be linked. Use `extern "C"` for cross-compiler interop.
-- **Inline functions in headers without `inline`:** Defining a non-inline function in a header
+- **Inline functions in headers without `inline`:** Defining a non-[inline function](/glossary/) in a header
   included by multiple TUs causes duplicate symbol errors because each TU produces a mangled symbol
   with the same name (but in different COMDAT groups if the linker supports it).
 
@@ -737,7 +737,7 @@ The following table provides a comprehensive reference for Itanium ABI type enco
 | `T const`            | `KT`    | K = const              |
 | `T volatile`         | `VT`    | V = volatile           |
 | `T const volatile`   | `VK`    |                        |
-| `T[]`                | `AT_`   | Array of unknown bound |
+| `T[]`                | `AT_`   | [Array](/glossary/) of unknown bound |
 | `T[N]`               | `AT_N`  | Array of N elements    |
 
 </div>
@@ -748,7 +748,7 @@ Document, section 5.1.5.
 ## 15. Mangling and Structured Bindings (C++17)
 
 Structured bindings [N4950 S9.7] do not introduce new mangled names. The compiler decomposes the
-Structured binding into individual references to the underlying object's members or tuple elements.
+[Structured binding](/glossary/) into individual references to the underlying object's members or tuple elements.
 These references are local to the scope and do not appear in the symbol table.
 
 ## 16. Mangling and Coroutines (C++20)

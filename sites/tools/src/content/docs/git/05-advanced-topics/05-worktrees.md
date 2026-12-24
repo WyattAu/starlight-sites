@@ -24,7 +24,7 @@ categories:
 ## What are Worktrees
 
 `git worktree` allows you to have **multiple working directories** from the same repository, each
-checked out to a different branch. Unlike `git stash` (which temporarily shelves changes) or
+checked out to a different [branch](/glossary/). Unlike `git stash` (which temporarily shelves changes) or
 switching branches (which requires a clean working directory), worktrees let you work on multiple
 branches simultaneously.
 
@@ -247,7 +247,7 @@ $ git submodule update --init --recursive
 
 <div class="table-wrap">
 
-| Feature           | Worktree               | Stash                | Branch            |
+| Feature           | Worktree               | [Stash](/glossary/)                | Branch            |
 | ----------------- | ---------------------- | -------------------- | ----------------- |
 | Parallel work     | Yes                    | No                   | No (must switch)  |
 | Persistent        | Yes (until removed)    | Until popped/dropped | Yes               |

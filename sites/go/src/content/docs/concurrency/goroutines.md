@@ -20,7 +20,7 @@ categories:
 
 ## Goroutines
 
-A goroutine is a lightweight thread managed by the Go runtime. Goroutines are multiplexed onto a
+A [goroutine](/glossary/) is a lightweight thread managed by the Go runtime. Goroutines are multiplexed onto a
 Small number of OS threads (default: GOMAXPROCS, equal to the number of CPU cores). The Initial
 stack size is small (2-8 KB) and grows/shrinks as needed.
 
@@ -52,7 +52,7 @@ Key components:
 
 - **G** (goroutine): the user-level thread
 - **M** (machine): the OS thread
-- **P** (processor): the context for scheduling, holds the run queue
+- **P** (processor): the [context](/glossary/) for scheduling, holds the run queue
 
 GOMAXPROCS controls the number of Ps (and thus the maximum parallelism):
 
@@ -183,7 +183,7 @@ single field read, `Mutex` may be faster.
 
 ## sync.Once
 
-`sync.Once` ensures a function is executed exactly once, regardless of how many goroutines call it:
+`sync.Once` ensures a [function](/glossary/) is executed exactly once, regardless of how many goroutines call it:
 
 ```go
 var instance *Singleton
@@ -226,7 +226,7 @@ Provide a safe communication mechanism without explicit locks.
 
 ### Unbuffered Channels
 
-An unbuffered channel blocks the sender until a receiver is ready:
+An unbuffered [channel](/glossary/) blocks the sender until a receiver is ready:
 
 ```go
 ch := make(chan int)
@@ -241,7 +241,7 @@ fmt.Println(v) // 42
 
 ### Buffered Channels
 
-A buffered channel does not block the sender until the buffer is full:
+A [buffered channel](/glossary/) does not block the sender until the buffer is full:
 
 ```go
 ch := make(chan int, 3)
@@ -257,7 +257,7 @@ v := <-ch // 1
 ### Closing Channels
 
 Only the sender should close a channel. Closing a closed channel panics. Receiving from a closed
-Channel returns the zero value and `false`:
+Channel returns the [zero value](/glossary/) and `false`:
 
 ```go
 ch := make(chan int, 2)
@@ -290,7 +290,7 @@ func receiver(ch <-chan int) {
 }
 ```
 
-Use directional channels in function signatures to make the intended usage explicit.
+Use directional channels in function signatures to [make](/glossary/) the intended usage explicit.
 
 ## Common Pitfalls
 
@@ -306,7 +306,7 @@ Use directional channels in function signatures to make the intended usage expli
 4. **Blocking on unbuffered channel with no receiver.** An unbuffered send blocks until a receiver
    is ready. If no receiver exists, the goroutine blocks forever.
 
-5. **Copying a Mutex after use.** `sync.Mutex` must not be copied after first use. The same applies
+5. **Copying a [Mutex](/glossary/) after use.** `sync.Mutex` must not be copied after first use. The same applies
    to `sync.RWMutex`, `sync.WaitGroup`, `sync.Cond` and `sync.Pool`. Use pointers.
 
 6. **Using goroutines without synchronization.** Starting a goroutine and not waiting for it or

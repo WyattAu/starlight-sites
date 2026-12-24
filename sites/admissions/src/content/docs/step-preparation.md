@@ -728,7 +728,7 @@ When working with step preparation, follow a structured approach:
 
 ## Summary
 
-- STEP (Sixth Term Examination Paper) consists of STEP 2 and STEP 3, each a 3-hour paper with 12
+- [STEP (Sixth Term Examination Paper)](/glossary/) consists of STEP 2 and STEP 3, each a 3-hour paper with 12
   questions (answer 6); used by Cambridge for maths offers.
 - STEP 2 covers A-Level Maths and Further Maths (AS content); STEP 3 covers full A-Level Further
   Maths.

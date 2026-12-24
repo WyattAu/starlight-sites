@@ -13,9 +13,9 @@ categories:
 
 ## Overview
 
-The Highway Code sets out the rules of the road in the UK. These rules are
+The [Highway Code](/glossary/) sets out the rules of the road in the UK. These rules are
 not just guidelines -- many are legally enforceable. The code covers
-everything from speed limits and junctions to pedestrian crossings and
+everything from speed limits and junctions to [pedestrian](/glossary/) crossings and
 motorway driving.
 
 ## Speed Limits
@@ -32,7 +32,7 @@ signs.
 ### National Speed Limit
 
 - **60 mph**: Single carriageway roads (one lane each direction)
-- **70 mph**: Dual carriageway and motorways
+- **70 mph**: [Dual carriageway](/glossary/) and motorways
 
 ### Variable Limits
 
@@ -46,7 +46,7 @@ signs.
 
 UK roundabouts follow a strict priority system:
 
-1. Give way to traffic already on the roundabout (from your right)
+1. Give way to traffic already on the [roundabout](/glossary/) (from your right)
 2. Signal your exit as you leave
 3. Use the correct lane for your exit:
    - Left lane: 1st exit (left) or straight ahead
@@ -115,7 +115,7 @@ The UK Highway Code covers speed limits (30 mph built-up, 60 mph single
 carriageway, 70 mph dual/motorway), junction priority (give way to traffic
 from the right at roundabouts), pedestrian crossings (zebra, pelican, puffin),
 and lane discipline (drive on the left, overtake on the right). Many rules
-are legally enforceable, not just guidelines. The theory test assesses
+are legally enforceable, not just guidelines. The [theory test](/glossary/) assesses
 knowledge of these rules.
 
 ## Worked Examples
@@ -133,7 +133,7 @@ taking the next exit.
 
 ### Example 2: Pelican Crossing
 
-You approach a pelican crossing and the red light is showing.
+You approach a [pelican crossing](/glossary/) and the red light is showing.
 
 **Action**: Stop behind the line. Wait for the green signal. Do not proceed
 until the green man appears and the road is clear of pedestrians.

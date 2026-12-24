@@ -17,9 +17,9 @@ description: "If system is in thermal equilibrium with system And is in thermal 
 }
 </script>
 
-**History.** Sadi Carnot founded the subject in 1824 with *Reflexions sur la puissance motrice du feu*, published before anyone knew heat was energy: he worked with the caloric fluid theory, and his results survived the theory's death. James Prescott Joule's 1845 paddle-wheel experiment measured the mechanical equivalent of heat, killing caloric. Rudolf Clausius named entropy in 1865, choosing the Greek for transformation, and Walther Nernst added the third law in 1906. The zeroth law was named last, in the twentieth century, because the rise of temperature as an operational quantity had been taken for granted.
+**History.** Sadi Carnot founded the subject in 1824 with *Reflexions sur la puissance motrice du feu*, published before anyone knew [heat](/glossary/) was energy: he worked with the caloric fluid theory, and his results survived the theory's death. James Prescott Joule's 1845 paddle-wheel experiment measured the mechanical equivalent of heat, killing caloric. Rudolf Clausius named [entropy](/glossary/) in 1865, choosing the Greek for transformation, and Walther Nernst added the third law in 1906. The zeroth law was named last, in the twentieth century, because the rise of temperature as an operational quantity had been taken for granted.
 
-**Ponder (attempt the forbidden machine).** Attempt to invent a machine that produces work from a single heat bath, cycling forever. Nothing in the first law forbids it. What does the second law forbid about it, and what everyday observation is the evidence?
+**Ponder (attempt the forbidden machine).** Attempt to invent a machine that produces [work](/glossary/) from a single heat bath, cycling forever. Nothing in the first law forbids it. What does the second law forbid about it, and what everyday observation is the evidence?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -32,7 +32,7 @@ The first law (energy conservation) permits a boat extracting heat from the ocea
 
 ### 1.1 Zeroth Law and Temperature
 
-**Zeroth Law:** If system $A$ is in thermal equilibrium with system $B$ And $B$ is in thermal
+**Zeroth Law:** If system $A$ is in thermal [equilibrium](/glossary/) with system $B$ And $B$ is in thermal
 equilibrium with system $C$ Then $A$ is in thermal equilibrium with $C$.
 
 This establishes **temperature** as a transitive equivalence relation: two systems are in thermal
@@ -62,7 +62,7 @@ $$
 dU = \delta Q - P\,dV
 $$
 
-**Proposition 1.1.** For an adiabatic process ($\delta Q = 0$): $dU = -P\,dV$. For an isochoric
+**Proposition 1.1.** For an [adiabatic process](/glossary/) ($\delta Q = 0$): $dU = -P\,dV$. For an isochoric
 process ($dV = 0$): $dU = \delta Q$.
 
 **Definition.** The **heat capacity at constant volume** and **heat capacity at constant pressure**
@@ -125,7 +125,7 @@ $$
 
 **Consequences:**
 
-1. It is impossible to reach absolute zero in a finite number of steps.
+1. It is impossible to reach [absolute zero](/glossary/) in a finite number of steps.
 2. The heat capacities $C_V$ and $C_P$ approach zero as $T \to 0$.
 
 ### 1.5 Thermodynamic Potentials

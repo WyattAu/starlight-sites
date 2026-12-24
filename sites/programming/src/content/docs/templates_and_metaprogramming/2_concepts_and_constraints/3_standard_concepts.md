@@ -23,7 +23,7 @@ categories:
 
 The `<concepts>` header [N4950 §18.4] provides a comprehensive set of predefined concepts that serve
 as building blocks for user-defined constraints. These concepts cover core language relationships,
-Comparisons, object properties, callable requirements, type categories, and iterator hierarchies.
+Comparisons, [object](/glossary/) properties, callable requirements, type categories, and iterator hierarchies.
 Using standard library concepts instead of ad-hoc constraints ensures interoperability and correct
 Subsumption ordering.
 
@@ -38,7 +38,7 @@ Subsumption ordering.
 | `std::same_as<T, U>`               | `T` and `U` are the same type [§18.4.2]             |
 | `std::derived_from<D, B>`          | `D` is derived from `B` [§18.4.2]                   |
 | `std::convertible_to<From, To>`    | `From` is implicitly convertible to `To` [§18.4.2]  |
-| `std::common_reference_with<T, U>` | `T` and `U` share a common reference type [§18.4.2] |
+| `std::common_reference_with<T, U>` | `T` and `U` share a common [reference type](/glossary/) [§18.4.2] |
 | `std::common_with<T, U>`           | `T` and `U` share a common type [§18.4.2]           |
 
 </div>
@@ -134,10 +134,10 @@ int main() {
 
 The `std::derived_from` concept requires:
 
-1. `B` is a base class of `D` (or `B` and `D` are the same type).
+1. `B` is a base [class](/glossary/) of `D` (or `B` and `D` are the same type).
 2. `D` is implicitly convertible to `const B&`.
 
-This means private inheritance is correctly rejected by `std::derived_from` but accepted by
+This means private [inheritance](/glossary/) is correctly rejected by `std::derived_from` but accepted by
 `std::is_base_of`.
 
 ## Understanding `std::convertible_to` vs `std::is_convertible`
@@ -197,7 +197,7 @@ $$
 | `std::input_iterator`         | Can be dereferenced, pre/post-incremented, and compared to a sentinel [§18.4.4]  |
 | `std::forward_iterator`       | Input iterator + multi-pass guarantee (equality-preserving increment) [§18.4.4]  |
 | `std::bidirectional_iterator` | Forward iterator + decrementable [§18.4.4]                                       |
-| `std::random_access_iterator` | Bidirectional iterator + constant-time advancement with `+``-``+=``-=` [§18.4.4] |
+| `std::random_access_iterator` | Bidirectional iterator + [constant](/glossary/)-time advancement with `+``-``+=``-=` [§18.4.4] |
 | `std::contiguous_iterator`    | Random access iterator + elements are stored contiguously in memory [§18.4.4]    |
 
 </div>
@@ -310,7 +310,7 @@ true
 ```
 
 The default `operator<=>` performs lexicographic comparison on the data members in declaration order
-[N4950 §7.6.8]. Because `int` already supports `<=>`. The compiler generates the full comparison
+[N4950 §7.6.8]. Because `int` already supports `<=>`. The [compiler](/glossary/) generates the full comparison
 Operator suite for `Version`Satisfying `std::totally_ordered`.
 
 ### Three-Way Comparison Categories
@@ -322,8 +322,8 @@ The `<=>` operator returns one of three comparison category types [N4950 §18.4.
 | Category                | Properties                                          | Example                 |
 | ----------------------- | --------------------------------------------------- | ----------------------- |
 | `std::strong_ordering`  | Substitutable (a == b implies f(a) == f(b))         | `int``std::string`      |
-| `std::weak_ordering`    | Equivalence but not substitutable                   | Case-insensitive string |
-| `std::partial_ordering` | Incomparable values possible (e.g., NaN with float) | `double`                |
+| `std::weak_ordering`    | Equivalence but not substitutable                   | Case-insensitive [string](/glossary/) |
+| `std::partial_ordering` | Incomparable values possible (e.g., NaN with [float](/glossary/)) | `double`                |
 
 </div>
 
@@ -416,7 +416,7 @@ product = 362880
 
 :::tip
 Prefer `std::ranges::range` over manually checking `begin()`/`end()`. Prefer
-`std::ranges::range_value_t<R>` over `typename R::value_type` (it works with proxy iterators). Range
+`std::ranges::range_value_t<R>` over `typename R::value_type` (it works with [proxy](/glossary/) iterators). Range
 Concepts are defined in `<ranges>` [N4950 §26.2] and compose with the concepts in `<concepts>`.
 :::
 
@@ -472,7 +472,7 @@ int main() {
 
 `std::invocable<F, Args...>` checks that `F(Args...)` is a valid expression.
 `std::regular_invocable` adds the requirement that the invocation is equality-preserving, calling
-the same function with the same arguments produces the same result. This distinction matters for
+the same [function](/glossary/) with the same arguments produces the same result. This distinction matters for
 Pure functions vs functions with side effects:
 
 ```cpp
@@ -503,7 +503,7 @@ int main() {
 
 ## Intuition
 
-**Standard concepts are like a vocabulary of requirements:** Instead of inventing your own constraints, you use a standard vocabulary that other C++ programmers understand. `std::integral` means "any integer type," `std::floating_point` means "any floating-point type," `std::copyable` means "can be copied safely." It's like a shared language, when you write `template<std::integral T>`every C++ programmer knows exactly what that means.
+**Standard concepts are like a vocabulary of requirements:** Instead of inventing your own constraints, you use a standard vocabulary that other C++ programmers understand. `std::integral` means "any [integer](/glossary/) type," `std::floating_point` means "any floating-point type," `std::copyable` means "can be copied safely." It's like a shared language, when you write `template<std::integral T>`every C++ programmer knows exactly what that means.
 
 **Why it matters:** Standard concepts provide a common vocabulary for constraining templates. Instead of writing custom SFINAE or `enable_if` for common patterns, you use the standard concepts. This makes your code more readable, more maintainable, and more likely to interoperate with other libraries. The standard concepts are also optimized for compiler error messages, they give clear, concise error messages when constraints are not satisfied.
 
@@ -514,7 +514,7 @@ int main() {
 ### Pitfall 1: `std::integral` Excludes `bool`
 
 `std::integral<T>` does not include `bool` in C++20. This was a design decision because `bool` has
-Different semantics (only two values, implicit conversion rules). Use `std::integral<T>` for
+Different [semantics](/glossary/) (only two values, implicit conversion rules). Use `std::integral<T>` for
 Arithmetic types and check for `bool` separately if needed:
 
 ```cpp
@@ -611,9 +611,9 @@ practical implementation, and key applications.
 
 - Big O notation and complexity analysis
 - searching algorithms (binary, linear)
-- sorting algorithms (bubble, merge, quick)
-- graph algorithms (Dijkstra, BFS, DFS)
-- dynamic programming
+- [sorting](/glossary/) algorithms (bubble, merge, quick)
+- [graph](/glossary/) algorithms (Dijkstra, BFS, DFS)
+- [dynamic programming](/glossary/)
 
 ## See Also
 

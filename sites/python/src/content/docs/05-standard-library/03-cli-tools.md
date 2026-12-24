@@ -21,13 +21,13 @@ categories:
 
 ## CLI Tools
 
-Building command-line interfaces in Python is not a "pick one and go" decision. The standard library
+Building command-line interfaces in Python is not a "pick one and go" decision. The [standard library](/glossary/)
 Gives you `sys.argv` (bare metal) and `argparse` (batteries-included), while third-party libraries
 like `click` and `typer` offer increasingly ergonomic abstractions. Each layer trades control for
 Convenience. Understanding what happens beneath the abstractions,how arguments are parsed, how types
 are coerced, how errors are surfaced,matters when your tool runs in production, in CI pipelines, on
 Windows terminals with broken encodings, or under `set -e` where non-zero exits kill the entire
-Script.
+[Script](/glossary/).
 
 This file covers the full spectrum: from raw `sys.argv` access through `argparse`, `click`, `typer`
 Entry point configuration, layered config, and rich output. Every section explains not just _how_,
@@ -35,7 +35,7 @@ But _why_ the mechanism exists and where it breaks.
 
 ## sys.argv Basics
 
-`sys.argv` is a list of strings passed to the Python interpreter. It is the lowest-level argument
+`sys.argv` is a [list](/glossary/) of strings passed to the Python [interpreter](/glossary/). It is the lowest-level [argument](/glossary/)
 Interface available,no parsing, no validation, no help text. You get exactly what the shell gave
 you, split on whitespace according to the shell"s own rules.
 
@@ -57,7 +57,7 @@ if __name__ == "__main__":
 **Index 0 is always the script name.** This is the path as the OS resolved it,not necessarily how
 The user invoked it. If the user runs `python ./scripts/build.py`, `sys.argv[0]` is
 `./scripts/build.py`. If they run `python -m mypackage`, `sys.argv[0]` is the path to the resolved
-Module file. If the interpreter is invoked with `-c`, `sys.argv[0]` is `'-c'`.
+[Module](/glossary/) file. If the interpreter is invoked with `-c`, `sys.argv[0]` is `'-c'`.
 
 **Why `sys.argv` still matters even when you use argparse/click/typer:** Every higher-level parser
 Consumes `sys.argv[1:]` (or a slice you provide). Understanding the raw list is essential for
@@ -66,11 +66,11 @@ Expansion, or a wrapper script that injects extra positional arguments.
 
 **Limitations:**
 
-- No type coercion. Everything is a string. `sys.argv[1]` is `"42"`. Not `42`.
+- No [type](/glossary/) coercion. Everything is a string. `sys.argv[1]` is `"42"`. Not `42`.
 - No help generation. You write it yourself or your users read source.
 - No flag handling. `-v` and `--verbose` are just positional strings you must manually detect.
 - No validation. Bounds checking, enum membership, file existence,all manual.
-- No shell completion. You get none.
+- No shell completion. You get [none](/glossary/).
 
 For throwaway scripts and one-liners, `sys.argv` is fine. For anything a human or CI pipeline will
 Use repeatedly, use a real parser.
@@ -108,7 +108,7 @@ Key constructor parameters:
   shared argument sets across subcommands.
 - `argument_default`: sets a global default for all arguments that don't specify their own.
 - `exit_on_error`: (3.9+) if `False`, `parse_args()` raises `ArgumentError` instead of calling
-  `sys.exit()`. Essential for library code that parses args without terminating the process.
+  `sys.exit()`. Essential for library code that parses args without terminating the [process](/glossary/).
 - `fromfile_prefix_chars`: e.g. `@` allows `@args.txt` to read arguments from a file. Useful for
   circumventing shell argument length limits.
 
@@ -133,7 +133,7 @@ parser.add_argument("--format", choices=["json", "text", "csv"], default="text")
 `add_argument` determines whether an argument is optional based on whether it starts with `-` or
 `--`. This is a naming convention, not a separate API.
 
-**`action` parameter controls what happens when the flag is encountered:**
+**`action` [parameter](/glossary/) controls what happens when the flag is encountered:**
 
 - `store_true` / `store_false`: sets a boolean. No value consumed from the command line.
 - `store_const`: stores a constant value specified by `const=`. Used for `--flag` that should set a
@@ -154,7 +154,7 @@ parser.add_argument("--log-level", choices=["DEBUG", "INFO", "WARNING", "ERROR"]
 ```
 
 `type` accepts any callable that takes a string and returns a value. This means you can pass
-`pathlib.Path`, `int`A custom enum constructor, or a validation function:
+`pathlib.Path`, `int`A custom enum constructor, or a validation [function](/glossary/):
 
 ```python
 def positive_int(value: str) -> int:
@@ -244,7 +244,7 @@ Consistent.
 ## click
 
 `click` is a third-party library (`pip install click`) that replaces argparse's imperative API with
-A declarative decorator-based one. The core idea: a CLI command is a function, arguments and options
+A declarative [decorator](/glossary/)-based one. The core idea: a CLI command is a function, arguments and options
 are decorators on that function's parameters.
 
 ### Basic Command
@@ -296,7 +296,7 @@ Layer:
 `click.Path()` validates file system properties _before_ your function runs. `exists=True` checks at
 Parse time, not when you open the file later. This fails fast with a clear error message.
 
-`click.File()` opens the file and passes a file object to your function. The file is opened at parse
+`click.File()` opens the file and passes a [file object](/glossary/) to your function. The file is opened at parse
 Time and closed when the context exits. This means a typo in a required input file path prevents
 your function from ever running.
 
@@ -378,7 +378,7 @@ Critical for CI pipelines where ANSI escape codes corrupt log files.
 
 1. **No boilerplate.** The function signature IS the CLI spec. In argparse, you define the parser,
    add arguments, parse, then manually unpack `args.x`, `args.y`, `args.z` into local variables or pass
-   the namespace object around.
+   the namespace [object](/glossary/) around.
 2. **Composable.** Groups and commands are separate functions that can be defined in different
    modules and registered at import time. Argparse subparsers require all definitions in one place
    (or manual registration).
@@ -537,7 +537,7 @@ def status():
    what types `count` and `name` are.
 2. **Less code.** Typer infers option names, types, and defaults from annotations. Click requires
    explicit `@click.option("--name", type=str, default="...")` for each parameter.
-3. **Editor support.** IDEs provide autocomplete and type checking on the annotated function. The
+3. **Editor support.** IDEs provide autocomplete and [type checking](/glossary/) on the annotated function. The
    click equivalent requires reading decorator documentation.
 4. **Same runtime.** Typer compiles to click commands. The runtime behavior, error handling, and
    testing story are identical to click. You are not giving up click's maturity,you are getting a
@@ -550,7 +550,7 @@ Codebases on older Python versions, use click directly.
 
 ### The `python -m` Invocation
 
-Placing a `__main__.py` file in a package allows the package to be run as a module:
+Placing a `__main__.py` file in a [package](/glossary/) allows the package to be run as a module:
 
 ```
 mypackage/
@@ -603,7 +603,7 @@ Console scripts let users invoke your tool by name without knowing its module pa
 mytool = "mypackage.cli:main"
 ```
 
-This generates a wrapper script (`mytool`) in the virtual environment's `bin/` (or `Scripts/` on
+This generates a wrapper script (`mytool`) in the [virtual environment](/glossary/)'s `bin/` (or `Scripts/` on
 Windows) that calls `mypackage.cli:main`. The wrapper handles the Python interpreter path, so the
 User does not need to know where Python is installed.
 
@@ -714,7 +714,7 @@ with open("config.json") as f:
 timeout = config.get("timeout", 30)
 ```
 
-JSON is universal and has first-class support in every language. Its limitations for config files:
+JSON is universal and has first-[class](/glossary/) support in every language. Its limitations for config files:
 No comments (you cannot annotate config values), no trailing commas (makes version-controlled diffs
 Harder), and no multi-line strings.
 
@@ -1031,7 +1031,7 @@ def main():
 ```
 
 Also ensure that file handles, network connections, and locks are cleaned up. Use `try/finally` or
-Context managers (`with` statements) within `do_work()`. The `KeyboardInterrupt` exception
+Context managers (`with` statements) within `do_work()`. The `KeyboardInterrupt` [exception](/glossary/)
 Propagates through `finally` blocks, so cleanup code will still run.
 
 ### Encoding Issues on Windows
@@ -1049,7 +1049,7 @@ if sys.stderr.encoding != "utf-8":
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 ```
 
-`PYTHONUTF8=1` environment variable (Python 3.7+, default in 3.15+) forces UTF-8 mode globally. For
+`PYTHONUTF8=1` environment [variable](/glossary/) (Python 3.7+, default in 3.15+) forces UTF-8 mode globally. For
 Library code, use `PYTHONUTF8=1` in your CI configuration and document it in your README.
 
 ### Path Arguments with Spaces
@@ -1208,7 +1208,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Building command-line tools in Python is straightforward with `argparse` for argument parsing, `pathlib` for file operations, and `logging` for output. Think of a CLI as a function with a user interface: arguments are parameters, and the exit code is the return value. `click` and `typer` are popular third-party libraries that use decorators to define commands, making CLIs even more declarative. Always provide `--help` and handle errors gracefully with informative messages.
+Building command-line tools in Python is straightforward with `argparse` for argument parsing, `pathlib` for file operations, and `logging` for output. Think of a CLI as a function with a user interface: arguments are parameters, and the exit code is the [return value](/glossary/). `click` and `typer` are popular third-party libraries that use decorators to define commands, making CLIs even more declarative. Always provide `--help` and handle errors gracefully with informative messages.
 
 ## Cross-References
 

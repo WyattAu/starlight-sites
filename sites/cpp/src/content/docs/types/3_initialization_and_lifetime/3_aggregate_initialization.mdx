@@ -24,7 +24,7 @@ The definition of aggregate has evolved across C++ standards:
 
 ### C++11/14: The Original Definition [N4950 §11.6.1]
 
-An aggregate is a class with:
+An aggregate is a [class](/glossary/) with:
 
 - No user-declared constructors (not even defaulted ones)
 - No private or protected non-static data members
@@ -56,7 +56,7 @@ Derived d\{\{1\}, 2\};  // base members initialized first, then derived
 C++20 allowed:
 
 - **Allowed**: Public base classes with non-trivial default constructors (if derived has no
-  user-provided constructor)
+  user-provided [constructor](/glossary/))
 - **Allowed**: Parenthesized initialization of base class aggregates in derived aggregates
 
 ```cpp
@@ -219,9 +219,9 @@ void func() \{
 
 When does default-initialization apply?
 
-- Declaring a variable without an initializer: `int x;`
+- Declaring a [variable](/glossary/) without an initializer: `int x;`
 - Dynamic allocation without initializer: `new int;`
-- Base class and member default initialization when not in the member initializer list
+- Base class and member default initialization when not in the member initializer [list](/glossary/)
 
 ### Value-Initialization
 
@@ -287,7 +287,7 @@ Buffer b3 = \{"hello"\}; // data = "hello\0\0...\0", length = 0 (!)
                         // length is zero because the second initializer is missing
 ```
 
-The `b3` case is especially dangerous: the string fills `data`. But `length` is zero-initialized
+The `b3` case is especially dangerous: the [string](/glossary/) fills `data`. But `length` is zero-initialized
 because no initializer was provided for it. This is not what you'd expect from a C-style struct
 Initialization.
 
@@ -590,7 +590,7 @@ S global_s3\{1, 2\};  // zero-initialized, then aggregate init to \{1, 2\}
 ## See Also
 
 - **Module 7 (Data Layout)**: Fundamental types, struct layout, padding, and alignment
-- **Module 8 (Pointers, References, Views)**: Pointer lifetime and reference binding
+- **Module 8 (Pointers, References, Views)**: [Pointer](/glossary/) lifetime and [reference](/glossary/) binding
 - **Module 9.2 (Uniform Initialization)**: Brace init, `initializer_list`And narrowing conversions
 - **Module 9.4 (Constant Expressions)**: `constexpr` aggregates and compile-time initialization
 - **Module 10 (Ownership and RAII)**: RAII and why aggregates with non-trivial members need care

@@ -152,7 +152,7 @@ SSDs are faster with no moving parts but more expensive per GB.
 | Device        | Output Type          | Common Use Case                                   |
 | ------------- | -------------------- | ------------------------------------------------- |
 | **Monitor**   | Visual display       | Primary output for desktops/laptops               |
-| **Printer**   | Hard copy (paper)    | Inkjet (photo quality), Laser (high volume, fast) |
+| **Printer**   | Hard copy ([paper](/glossary/))    | Inkjet (photo quality), Laser (high volume, fast) |
 | **Speaker**   | Audio output         | Music, alerts, multimedia                         |
 | **Projector** | Large visual display | Presentations, classrooms, cinemas                |
 

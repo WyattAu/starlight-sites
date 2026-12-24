@@ -100,7 +100,7 @@ caused by external stimuli. Fibre Bragg gratings measure strain and temperature 
 structural health monitoring of bridges, dams, and pipelines.
 
 **Medical applications** include endoscopy (imaging via fibre bundles) and laser
-surgery, where high-power laser light is delivered through thin fibres.
+surgery, where high-[power](/glossary/) laser light is delivered through thin fibres.
 
 ### Worked Example 12.1
 

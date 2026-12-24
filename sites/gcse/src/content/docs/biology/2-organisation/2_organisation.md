@@ -22,7 +22,7 @@ categories:
 
 ## Organisation
 
-> **Info:** Board Coverage AQA Paper 1 & 2 | Edexcel Paper 1 & 2 | OCR A Gateway B2 | WJEC B2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 & 2 | Edexcel Paper 1 & 2 | OCR A Gateway B2 | WJEC B2
 >
 ## 1. The Digestive System
 
@@ -43,7 +43,7 @@ not pass through them directly; instead, they produce substances (bile, enzymes)
 to the digestive tract via ducts.
 
 **Why digestion is necessary.** The food you eat contains macromolecules (starch, proteins, lipids)
-That are too large and insoluble to cross cell membranes. Even if they could cross, your body cannot
+That are too large and insoluble to cross [cell](/glossary/) membranes. Even if they could cross, your body cannot
 Use them directly -- it needs the subunits: glucose from starch, amino acids from proteins, fatty
 Acids and glycerol from lipids. Digestion is the process of breaking these large molecules down into
 their absorbable subunits.
@@ -51,7 +51,7 @@ their absorbable subunits.
 ### 1.2 Enzymes
 
 **Enzymes** are biological catalysts -- they speed up chemical reactions without being used up. They
-Are proteins, and each enzyme catalyses a specific reaction. The specificity of enzymes arises from
+Are proteins, and each [enzyme](/glossary/) catalyses a specific reaction. The specificity of enzymes arises from
 the unique three-dimensional shape of their active site, which is complementary to the shape of
 their substrate.
 
@@ -103,7 +103,7 @@ A student investigates the effect of temperature on amylase activity. The result
 **Step-by-step analysis:**
 
 1. From 10$^{\circ}$C to 37$^{\circ}$C, the rate increases. This is because increasing temperature
-   increases the kinetic energy of the enzyme and substrate molecules, so they collide more
+   increases the [kinetic energy](/glossary/) of the enzyme and substrate molecules, so they collide more
    frequently with the active site.
 2. The maximum rate occurs at 37$^{\circ}$C (the optimum temperature). At this temperature, the
    enzyme is working at its maximum rate.
@@ -125,7 +125,7 @@ A student investigates the effect of temperature on amylase activity. The result
 </div>
 
 **Why different enzymes work at different pH.** The stomach produces hydrochloric acid, creating a
-PH of approximately 2. This is optimal for pepsin (a protease), which begins protein digestion. The
+PH of approximately 2. This is optimal for pepsin (a protease), which begins [protein](/glossary/) digestion. The
 small intestine has an alkaline pH (approximately 8) because bile neutralises the acid arriving from
 the stomach. This alkaline environment is optimal for pancreatic enzymes (amylase, trypsin, lipase).
 This compartmentalisation means that each enzyme works in the conditions best suited to it,
@@ -151,7 +151,7 @@ Intestine through the bile duct.
 
 **Functions of bile:**
 
-- **Emulsifies fats:** Breaks large fat droplets into smaller droplets, increasing surface area for
+- **Emulsifies fats:** Breaks large fat droplets into smaller droplets, increasing surface [area](/glossary/) for
   lipase action. Bile does not chemically digest fats; it is a physical process. Think of it like
   washing-up liquid: it does not dissolve grease, but it breaks it into smaller droplets that are
   easier to clean.
@@ -169,8 +169,8 @@ The **small intestine** is adapted for absorption:
 
 - **Villi:** Finger-like projections that increase surface area. Each villus is covered in even
   smaller projections called **microvilli**, further increasing surface area.
-- **Thin walls:** One cell thick, short diffusion distance.
-- **Dense capillary network:** Maintains steep concentration gradient by carrying absorbed nutrients
+- **Thin walls:** One cell thick, short [diffusion](/glossary/) distance.
+- **Dense capillary network:** Maintains steep concentration [gradient](/glossary/) by carrying absorbed nutrients
   away from the intestine.
 - **Lacteal:** A small lymph vessel in the centre of each villus that absorbs fatty acids and
   glycerol (products of fat digestion).
@@ -194,26 +194,26 @@ at absorbing digested food.
 
 **Method:**
 
-1. Place a drop of iodine solution into each well of a spotting tile.
+1. Place a drop of iodine [solution](/glossary/) into each well of a spotting tile.
 2. Add amylase solution to starch solution in a test tube.
 3. At regular intervals (e.g. Every 30 seconds), remove a sample and add it to the iodine.
 4. Record the time taken for the iodine to stop turning blue-black (starch is fully digested).
 5. Repeat at different temperatures or pH values.
-6. Plot a graph of rate (1/time) against temperature or pH.
+6. [Plot](/glossary/) a graph of rate (1/time) against temperature or pH.
 
 **Controls:** Use a control tube containing starch solution without amylase to confirm that the
 Colour change is due to enzyme activity, not spontaneous breakdown.
 
 **Variables:**
 
-- **Independent variable:** temperature or pH
-- **Dependent variable:** time taken for starch to be digested (rate = 1/time)
-- **Control variables:** volume and concentration of amylase and starch solutions, volume of iodine
+- **[Independent variable](/glossary/):** temperature or pH
+- **Dependent [variable](/glossary/):** time taken for starch to be digested (rate = 1/time)
+- **Control variables:** [volume](/glossary/) and concentration of amylase and starch solutions, volume of iodine
 
 **Ensuring reliability and validity:**
 
 - **Reliability:** Repeat the experiment at least three times at each temperature/pH and calculate a
-  mean rate. If the repeats are consistent, the results are reliable.
+  [mean](/glossary/) rate. If the repeats are consistent, the results are reliable.
 - **Validity:** Ensure that only the independent variable changes. Use the same volume and
   concentration of amylase and starch each time. Use a water bath to control temperature accurately.
   Use a buffer solution to control pH.
@@ -328,10 +328,10 @@ is the basis of the immune response.
 
 Red blood cells are highly specialised for oxygen transport. Their adaptations include:
 
-1. **Biconcave disc shape:** Increases the surface area to volume ratio, allowing more oxygen to
+1. **Biconcave disc shape:** Increases the surface area to volume [ratio](/glossary/), allowing more oxygen to
    diffuse across the cell membrane in a given time. It also makes the cell flexible, allowing it to
    squeeze through narrow capillaries.
-2. **No nucleus:** This creates more space inside the cell for haemoglobin molecules, increasing the
+2. **No [nucleus](/glossary/):** This creates more space inside the cell for haemoglobin molecules, increasing the
    cell's oxygen-carrying capacity.
 3. **Contains haemoglobin:** A red pigment that binds reversibly to oxygen, forming oxyhaemoglobin
    in the lungs and releasing oxygen in the tissues.
@@ -434,7 +434,7 @@ $P_1 V_1 = P_2 V_2$.
 
 During inhalation, the volume of the thorax increases (from about 3 litres to about 5 litres in an
 adult at rest). This increase in volume causes the pressure inside the lungs to decrease below
-atmospheric pressure (about 101 kPa). Air flows from the higher-pressure atmosphere into the
+atmospheric pressure (about 101 kPa). Air flows from the higher-pressure [atmosphere](/glossary/) into the
 Lower-pressure lungs.
 
 During exhalation, the volume of the thorax decreases, causing the pressure inside the lungs to
@@ -632,7 +632,7 @@ So that it reaches the target cells intact and can bind to its receptors.
 
 ### 6.1 Negative Feedback
 
-Homeostasis is the maintenance of a constant internal environment. Negative feedback is the
+[Homeostasis](/glossary/) is the maintenance of a constant internal environment. Negative feedback is the
 mechanism by which the body restores conditions to their optimum level when they deviate.
 
 **General pattern:**
@@ -670,7 +670,7 @@ Vasodilation). When the temperature returns to normal, the response stops.
 - **Blood vessels in the skin:** Vasoconstriction occurs. Blood vessels narrow, reducing blood flow
   near the skin surface to reduce heat loss.
 - **Muscles:** Shivering occurs. Rapid, involuntary muscle contractions generate heat as a
-  by-product of respiration.
+  by-product of [respiration](/glossary/).
 - **Body hairs:** Erector pili muscles contract, causing body hairs to stand up. This traps a layer
   of insulating air next to the skin (more effective in furry animals than in humans).
 
@@ -756,7 +756,7 @@ Is for slower, longer-lasting, widespread responses.
 10. Explain the effect of increasing temperature on enzyme activity, using a graph to illustrate
     your answer.
 
-11. **(Higher Tier)** Explain the mechanism of negative feedback in thermoregulation.
+11. **([Higher Tier](/glossary/))** Explain the mechanism of negative feedback in thermoregulation.
 
 12. **(Higher Tier)** Compare the nervous system and the endocrine system.
 

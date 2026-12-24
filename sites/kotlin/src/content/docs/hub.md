@@ -26,7 +26,7 @@ categories:
 :::note[Coming from Java or another language? Start here]
 Read **[Before You Begin: What Kotlin Assumes You Know](/before-you-begin/)**
 first. It covers null safety, data classes, sealed classes, coroutines, and
-extension functions -- the concepts that make Kotlin different from Java, each
+extension functions -- the concepts that make [Kotlin](/glossary/) different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
 
@@ -93,9 +93,9 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, type inference, primitive types, and string templates
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), val vs var, [type inference](/glossary/), primitive types, and [string templates](/glossary/)
 - [Control Flow](/basics/control-flow/), if/when as expressions, for/while loops, and ranges
-- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), default arguments, named arguments, single-expression functions, and infix notation
+- [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), [default arguments](/glossary/), [named arguments](/glossary/), single-expression functions, and infix notation
 - [Classes and Objects](/basics/classes-and-objects/), primary/secondary constructors, init blocks, companion objects
 - [Data Classes and Sealed Classes](https://dart.wyattau.com/07-dart3-features/sealed-classes/), copy, destructuring, and exhaustive when expressions
 
@@ -103,7 +103,7 @@ Kotlin's fundamentals build on Java's foundations while adding modern language f
 
 **val vs var**, Kotlin distinguishes between immutable (`val`) and mutable (`var`) variables. Prefer `val` whenever possible, it communicates intent, prevents accidental modification, and enables the compiler to optimize. Immutable code is easier to reason about and test.
 
-**Extension functions** let you add methods to existing classes without inheriting from them. They are resolved statically, the compiler determines which extension function to call based on the declared type, not the runtime type. Extension functions are the primary way Kotlin extends existing APIs.
+**Extension functions** let you add methods to existing classes without inheriting from them. They are resolved statically, the compiler determines which [extension function](/glossary/) to call based on the declared type, not the runtime type. Extension functions are the primary way Kotlin extends existing APIs.
 
 **When expressions** replace switch statements with exhaustive, expression-based branching. When used with sealed classes, the compiler ensures all cases are handled, eliminating the need for a default branch.
 
@@ -119,7 +119,7 @@ Kotlin's null safety system is one of its defining features. By distinguishing b
 - Safe Casts and Let, as?, let blocks, and the Elvis operator
 - Platform Types, Java interop, nullability annotations, and platform type inference
 - [Java Interoperability](/advanced/interoperability/), calling Java from Kotlin, exposing Kotlin APIs to Java, and interop annotations
-- [Nullable Collections](/intermediate/collections/), List?, List<String?>, and List<String>?
+- [Nullable Collections](/intermediate/collections/), [List](/glossary/)?, List<String?>, and List<String>?
 
 ### Key Concepts
 
@@ -137,16 +137,16 @@ Kotlin treats functions as first-class citizens. You can pass functions as argum
 
 ### Topic Notes
 
-- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, it keyword, and function types
+- [Lambdas and Higher-Order Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), lambda syntax, [it keyword](/glossary/), and [function](/glossary/) types
 - [Standard Library Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), map, filter, reduce, fold, and let/run/apply/also
-- Sequences and Lazy Evaluation, sequence builder, intermediate vs terminal operations
-- Delegated Properties, lazy, observable, vetoable, and custom delegates
+- Sequences and [Lazy](/glossary/) Evaluation, sequence builder, intermediate vs terminal operations
+- [Delegated Properties](/glossary/), lazy, [observable](/glossary/), [vetoable](/glossary/), and custom delegates
 
 ### Key Concepts
 
 **Higher-order functions** accept functions as parameters or return functions. They are the foundation of Kotlin's functional style, `list.map { it.toUpperCase() }` transforms each element using a lambda.
 
-**Scope functions** (`let`, `run`, `apply`, `also`, `with`) provide concise ways to work with objects. Each returns a different value and binds `this` or `it` differently. Use `apply` for object configuration, `let` for null checks and transformations, and `also` for side effects.
+**[Scope functions](/glossary/)** (`let`, `run`, `apply`, `also`, `with`) provide concise ways to work with objects. Each returns a different value and binds `this` or `it` differently. Use `apply` for object configuration, `let` for null checks and transformations, and `also` for side effects.
 
 **Sequences** enable lazy evaluation for collections. Instead of creating intermediate lists for each transformation, sequences process elements one at a time. This reduces memory allocation and improves performance for large data sets.
 
@@ -158,19 +158,19 @@ Coroutines are Kotlin's solution to asynchronous and concurrent programming. The
 
 ### Topic Notes
 
-- Coroutine Basics, launch, async, runBlocking, and structured concurrency
+- [Coroutine](/glossary/) Basics, [launch](/glossary/), [async](/glossary/), [runBlocking](/glossary/), and [structured concurrency](/glossary/)
 - [Suspend Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/), suspension points, continuation, and the suspend modifier
-- Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and CoroutineScope
+- Coroutine Context and Dispatchers, Dispatchers.Main, Dispatchers.IO, and [CoroutineScope](/glossary/)
 - [Flow](/basics/control-flow/), cold streams, operators, and collecting values
 - [Error Handling](https://dart.wyattau.com/error-handling/), try/catch in coroutines, SupervisorJob, and CoroutineExceptionHandler
 
 ### Key Concepts
 
-**Suspend functions** are functions that can be paused and resumed. They are the building blocks of coroutines. A suspend function can call other suspend functions without blocking the thread. The compiler transforms suspend functions into state machines using continuations.
+**Suspend functions** are functions that can be paused and resumed. They are the building blocks of coroutines. A [suspend function](/glossary/) can call other suspend functions without blocking the thread. The compiler transforms suspend functions into state machines using continuations.
 
 **Structured concurrency** ensures that coroutines launched in a scope are completed before the scope is cancelled. This prevents leaked coroutines and simplifies lifecycle management. Use `viewModelScope` in Android and `CoroutineScope` in backend applications.
 
-**Flow** is Kotlin's cold asynchronous stream. It produces values on demand and supports backpressure. Operators like `map`, `filter`, `transform`and `combine` enable composable data pipelines.
+**[Flow](/glossary/)** is Kotlin's cold asynchronous stream. It produces values on demand and supports backpressure. Operators like `map`, `filter`, `transform`and `combine` enable composable data pipelines.
 
 ---
 
@@ -282,7 +282,7 @@ Absolutely. Kotlin with Spring Boot is a popular combination for backend develop
 
 ### How do I manage Kotlin dependencies?
 
-Use Gradle with Kotlin DSL. It is the recommended build system for Kotlin projects. Define dependencies in `build.gradle.kts` using the `implementation`, `testImplementation`and `kapt`/`ksp` configurations. The Kotlin Multiplatform plugin handles shared code across platforms.
+Use Gradle with Kotlin DSL. It is the recommended build system for Kotlin projects. Define dependencies in `build.gradle.kts` using the `implementation`, `testImplementation`and `kapt`/`ksp` configurations. The [Kotlin Multiplatform](/glossary/) plugin handles shared code across platforms.
 
 ---
 

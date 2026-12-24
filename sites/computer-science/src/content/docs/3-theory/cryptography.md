@@ -243,7 +243,7 @@ Uses the algebraic structure of elliptic curves over finite fields instead of mo
 - $P + Q$: Draw a line through $P$ and $Q$; the third intersection with the curve is $-(P+Q)$; reflect over x-axis.
 - $P + P$ (doubling): Use the tangent line.
 
-**ECDSA (Elliptic Curve Digital Signature Algorithm):**
+**ECDSA (Elliptic Curve Digital Signature [Algorithm](/glossary/)):**
 
 ```
 ECDSA_SIGN(msg, private_key d):
@@ -281,11 +281,11 @@ ECDSA_VERIFY(msg, sig (r,s), public_key Q):
 
 ### 4.1 Properties
 
-A cryptographic hash function $H: {0,1}^* \to {0,1}^n$ should have:
+A cryptographic [hash function](/glossary/) $H: {0,1}^* \to {0,1}^n$ should have:
 
 1. **Preimage resistance:** Given $h$, hard to find $m$ such that $H(m) = h$.
 2. **Second preimage resistance:** Given $m_1$, hard to find $m_2 \neq m_1$ with $H(m_1) = H(m_2)$.
-3. **Collision resistance:** Hard to find any $m_1, m_2$ with $H(m_1) = H(m_2)$.
+3. **[Collision](/glossary/) resistance:** Hard to find any $m_1, m_2$ with $H(m_1) = H(m_2)$.
 
 **Birthday paradox:** A collision can be found in $O(2^{n/2})$ hash evaluations (not $O(2^n)$).
 
@@ -412,7 +412,7 @@ If long-term keys are compromised, past session keys remain secure. Achieved by 
 - **RA (Registration Authority):** Verifies identity before CA issuance.
 - **Certificate:** Binds a public key to an identity, signed by a CA.
 - **CRL (Certificate Revocation List):** List of revoked certificates.
-- **OCSP (Online Certificate Status Protocol):** Real-time certificate validation.
+- **OCSP (Online Certificate Status [Protocol](/glossary/)):** Real-time certificate validation.
 
 ### 7.2 X.509 Certificate Structure
 
@@ -519,13 +519,13 @@ VERIFIER:
 
 | Algorithm   | Type                    | Use                    |
 | ----------- | ----------------------- | ---------------------- |
-| **ML-KEM**  | Lattice-based (KEM)     | Key encapsulation (replaces DH) |
+| **ML-KEM**  | Lattice-based (KEM)     | Key [encapsulation](/glossary/) (replaces DH) |
 | **ML-DSA**  | Lattice-based (signature) | Digital signatures (replaces RSA/ECDSA) |
 | **SLH-DSA** | Hash-based (signature) | Stateful hash signatures |
 
 </div>
 
-**ML-KEM (Module-Lattice Key Encapsulation Mechanism):** Based on the hardness of the Module Learning With Errors (MLWE) problem.
+**ML-KEM ([Module](/glossary/)-Lattice Key Encapsulation Mechanism):** Based on the hardness of the Module Learning With Errors (MLWE) problem.
 
 ```
 ML-KEM_KEYGEN():
@@ -611,7 +611,7 @@ Cryptography is the science of keeping secrets. Symmetric encryption (AES) is li
 
 | Topic | Link |
 | ------- | ------ |
-| Algorithms Overview | View |
+| Algorithms Overview | [View](/glossary/) |
 | Network Security | [View](/2-systems/networking/) |
 | Distributed Systems | [View](/2-systems/distributed-systems/) |
 

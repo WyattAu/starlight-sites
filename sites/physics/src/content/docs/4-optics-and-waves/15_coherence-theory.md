@@ -120,7 +120,7 @@ For equal intensities $I_1 = I_2$, the visibility equals $|\gamma_{12}(\tau)|$.
 
 ### 11.6 The Wiener-Khinchin Theorem
 
-The Wiener-Khinchin theorem relates the power spectral density to the autocorrelation function:
+The Wiener-Khinchin theorem relates the [power](/glossary/) spectral density to the autocorrelation function:
 
 $$
 S(\nu) = \int_{-\infty}^{\infty} \Gamma_{11}(\tau)\, e^{2\pi i\nu\tau}\, d\tau
@@ -196,7 +196,7 @@ At $\lambda = 500$ nm, this requires $d_{\mathrm{max}} \approx 1.22 \times 500 \
 
 In quantum optics, coherence is described by the **first-order correlation function** $g^{(1)}(\tau)$
 and **second-order correlation function** $g^{(2)}(\tau)$. For thermal light, $g^{(2)}(0) = 2$
-(bunching). For coherent laser light, $g^{(2)}(\tau) = 1$. For non-classical light (photon
+(bunching). For coherent laser light, $g^{(2)}(\tau) = 1$. For non-classical light ([photon](/glossary/)
 antibunching), $g^{(2)}(0) < 1$.
 
 **Problem 5.** Two slits separated by 0.5 mm are illuminated by a star of angular diameter

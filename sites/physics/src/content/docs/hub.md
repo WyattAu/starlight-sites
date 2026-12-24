@@ -122,7 +122,7 @@ reference notes you can read today.
 - [Rotational kinematics and angular momentum](/course/b6-rotational-kinematics/) *(written)*
 - [Rotational dynamics, moment of inertia, and rolling](/course/b7-rotational-dynamics/) *(written)*
 
-**Stage C: Momentum and Energy** (5 chapters, momentum and energy: the first great conservation laws)
+**Stage C: [Momentum](/glossary/) and Energy** (5 chapters, momentum and energy: the first great conservation laws)
 
 - [Momentum and its conservation, from collisions](/course/c1-momentum/) *(written)*
 - [Work, energy, and the first great conserved quantity](/course/c2-work-and-energy/) *(written)*
@@ -148,7 +148,7 @@ reference notes you can read today.
 - [Fluids in motion: Bernoulli and flow](/course/e7-fluids-in-motion/) *(written)*
 - [The Doppler effect](/course/e8-the-doppler-effect/) *(written)*
 
-**Stage F: Heat and Thermodynamics** (6 chapters, temperature, heat, entropy: the laws that forbid shortcuts)
+**Stage F: [Heat](/glossary/) and Thermodynamics** (6 chapters, temperature, heat, [entropy](/glossary/): the laws that forbid shortcuts)
 
 - [Temperature, heat, and the zeroth laws](/course/f1-temperature-and-heat/) *(written)*
 - [The ideal gas: from experiments to a model](/course/f2-the-ideal-gas/) *(written)*
@@ -157,7 +157,7 @@ reference notes you can read today.
 - [The second law: entropy and the arrow of time](/course/f5-the-second-law/) *(written)*
 - [Heat engines and Carnot's bound](/course/f6-heat-engines/) *(written)*
 
-**Stage G: Electrostatics** (5 chapters, charge, field, potential: Gauss's law and the electrostatic machine)
+**Stage G: Electrostatics** (5 chapters, charge, field, potential: [Gauss's law](/glossary/) and the electrostatic machine)
 
 - [Charge: the experimentally invented quantity](/course/g1-charge/) *(written)*
 - [Coulomb's law and the electric field](/course/g2-coulombs-law/) *(written)*
@@ -183,7 +183,7 @@ reference notes you can read today.
 - [Polarisation: the transverse clue](/course/i4-polarisation-the-transverse-clue/) *(written)*
 - [Lenses, mirrors, and image formation](/course/i5-lenses-and-mirrors/) *(written)*
 
-**Stage J: Special Relativity** (4 chapters, the two postulates: time dilation, length contraction, one invariant speed)
+**Stage J: [Special Relativity](/glossary/)** (4 chapters, the two postulates: [time dilation](/glossary/), [length contraction](/glossary/), one invariant speed)
 
 - [The two postulates and what they cost](/course/j1-the-two-postulates/) *(written)*
 - [Time dilation and length contraction](/course/j2-time-dilation-and-length-contraction/) *(written)*
@@ -300,7 +300,7 @@ Classical mechanics is the foundation of all physics. It begins with Newton's la
 - [Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/), phase space, canonical transformations, and Hamilton's equations
 - [Noether's Theorem and Conservation Laws](/1-classical-mechanics/noether-s-theorem-and-conservation-laws/), symmetry and conservation: the deepest result in classical physics
 - [Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/), coupled oscillators and normal mode decomposition
-- [Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/), moments of inertia, Euler equations, and gyroscopic motion
+- [Rigid Body Dynamics](/1-classical-mechanics/rigid-body-dynamics/), moments of [inertia](/glossary/), Euler equations, and gyroscopic motion
 
 ### Advanced Topics
 
@@ -321,7 +321,7 @@ Thermal physics bridges the macroscopic laws of thermodynamics with the microsco
 
 ### Core Topics
 
-- [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/), zeroth through third laws, work, heat, and entropy
+- [The Laws of Thermodynamics](/2-thermal-physics/the-laws-of-thermodynamics/), zeroth through third laws, [work](/glossary/), heat, and entropy
 - Statistical Mechanics, microstates, macrostates, and the Boltzmann distribution
 - [The Grand Canonical Ensemble](/2-thermal-physics/the-grand-canonical-ensemble/), variable particle number and chemical potential
 - [Fermi Gas at Finite Temperature](/2-thermal-physics/fermi-gas-at-finite-temperature/), Fermi-Dirac statistics and electron gases
@@ -397,7 +397,7 @@ Optics describes how light propagates, interferes, diffracts, and polarises. The
 ### Advanced Topics
 
 - [Fresnel Equations](/4-optics-and-waves/fresnel-equations/), reflection and transmission at interfaces
-- [Dispersion](/4-optics-and-waves/dispersion/), group velocity, phase velocity, and pulse broadening
+- [Dispersion](/4-optics-and-waves/dispersion/), group [velocity](/glossary/), phase velocity, and pulse broadening
 - [Optical Fibres](/4-optics-and-waves/optical-fibres/), total internal reflection and mode propagation
 - [Detailed Diffraction Theory](/4-optics-and-waves/detailed-diffraction-theory/)
 - [Coherence Theory](/4-optics-and-waves/coherence-theory/)
@@ -418,7 +418,7 @@ Quantum mechanics replaces the deterministic world of classical physics with pro
 
 ### Core Topics
 
-- [Historical Motivation](/5-quantum-mechanics/historical-motivation/), blackbody radiation, photoelectric effect, and the Bohr model
+- [Historical Motivation](/5-quantum-mechanics/historical-motivation/), blackbody radiation, photoelectric effect, and the [Bohr model](/glossary/)
 - [Postulates of Quantum Mechanics](/5-quantum-mechanics/postulates-of-quantum-mechanics/), state vectors, observables, and measurement
 - [Wave Functions and the Schrödinger Equation](/5-quantum-mechanics/wave-functions-and-the-schrodinger-equation/), time-dependent and time-independent forms
 - [Operators and Observables](/5-quantum-mechanics/operators-and-observables/), Hermitian operators, eigenvalues, and the uncertainty principle
@@ -551,7 +551,7 @@ University physics problems require a systematic approach. Here is a framework t
 
 ### 1. Identify the Physics
 
-Before writing equations, determine which physical principles apply. Is this a conservation of energy problem? Does it involve forces? Is it a boundary value problem? Classification before calculation prevents wasted effort.
+Before writing equations, determine which physical principles apply. Is this a [conservation of energy](/glossary/) problem? Does it involve forces? Is it a boundary value problem? Classification before calculation prevents wasted effort.
 
 ### 2. Draw the Diagram
 
@@ -559,7 +559,7 @@ Sketch the system. Label all quantities with symbols. Define your coordinate sys
 
 ### 3. Write the Equations
 
-Start with general principles: Newton's second law, Maxwell's equations, the Schrödinger equation, or conservation laws. Substitute known values and identify what you need to find.
+Start with general principles: [Newton's second law](/glossary/), Maxwell's equations, the Schrödinger equation, or conservation laws. Substitute known values and identify what you need to find.
 
 ### 4. Solve Symbolically
 

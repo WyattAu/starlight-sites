@@ -5,7 +5,7 @@ description: "This section covers atomic structure concepts, definitions, and ap
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Atomic Structure feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). If Atomic Structure feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Atomic Structure
 
@@ -24,7 +24,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 Work through Atomic Structure alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

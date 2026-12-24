@@ -374,7 +374,7 @@ $$
 M = \frac{n}{V} = \frac{\mathrm{moles of solute}{\mathrm{liters of solution}
 $$
 
-Molarity is the most commonly used unit of concentration. Note that the volume is of the solution,
+[Molarity](/glossary/) is the most commonly used unit of concentration. Note that the volume is of the solution,
 Not the solvent. When a solute is dissolved, the total volume may differ from the volume of solvent
 Alone.
 
@@ -719,7 +719,7 @@ Net ionic: $\mathrm{Pb^{2+}(aq)} + 2\mathrm{I^-(aq)} \to \mathrm{PbI_2(s)}$
    $0.0500 \mathrm{ M}$ $\mathrm{Na_2\mathrm{CrO_4}}$. Calculate the mass of
    $\mathrm{Ag_2\mathrm{CrO_4}}$ precipitate formed.
 
-10. In a combustion analysis, $0.250 \mathrm{ g}$ of an unknown compound produces $0.366 \mathrm{ g}$
+10. In a combustion [analysis](/glossary/), $0.250 \mathrm{ g}$ of an unknown compound produces $0.366 \mathrm{ g}$
     of $\mathrm{CO_2}$ and $0.150 \mathrm{ g}$ of $\mathrm{H_2\mathrm{O}}$. Find the empirical formula.
 
 11. $2.00 \mathrm{ g}$ of $\mathrm{KClO_3}$ is heated until it decomposes. The oxygen gas produced is
@@ -822,7 +822,7 @@ Percent yield: $(12.5 / 37.6) \times 100 = 33.2\%$.
 
 $5.00 \mathrm{ g}$ of $\mathrm{KClO_3}$ decomposes according to:
 $2\mathrm{KClO_3(s)} \to 2\mathrm{KCl(s)} + 3\mathrm{O_2(g)}$. The oxygen gas is collected over Water
-at $25^\circ\mathrm{C}$ and $1.00 \mathrm{ atm}$ total pressure. The vapor pressure of water At
+at $25^\circ\mathrm{C}$ and $1.00 \mathrm{ atm}$ total pressure. The [vapor pressure](/glossary/) of water At
 $25^\circ\mathrm{C}$ is $23.8 \mathrm{ mmHg}$. Calculate the volume of dry $\mathrm{O_2}$ gas
 Collected.
 

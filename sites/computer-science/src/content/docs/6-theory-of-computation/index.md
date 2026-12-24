@@ -54,13 +54,13 @@ The theory of computation addresses the fundamental question of what can be comp
 
 **Drawing lines in the sand:** Theory of computation draws boundaries, it separates what any computer can solve from what no computer can solve, and what's easy from what's hard. It's like discovering that some puzzles are solvable, some are impossible, and most are somewhere in between.
 
-**Why it matters:** Complexity theory tells you whether to keep searching for a fast algorithm or accept that exponential time is the best you'll get. This guides real engineering decisions, from cryptography (we rely on factoring being hard) to AI planning (we accept approximations for NP-hard problems).
+**Why it matters:** [Complexity](/glossary/) theory tells you whether to keep searching for a fast [algorithm](/glossary/) or accept that exponential time is the best you'll get. This guides real engineering decisions, from cryptography (we rely on factoring being hard) to AI planning (we accept approximations for NP-hard problems).
 
 **The key insight:** Not all problems are created equal, there are provable hierarchies of difficulty, and knowing where a problem sits tells you what approaches are worth pursuing.
 
 ## Key Concepts
 
-The Chomsky hierarchy classifies formal languages by the type of automaton that recognises them: regular languages (finite automata), context-free languages (pushdown automata), context-sensitive languages (linear-bounded automata), and recursively enumerable languages (Turing machines). Decidability theory identifies problems for which no algorithm can always produce a correct answer, while complexity theory partitions decidable problems into classes such as $\text{P}$, $\text{NP}$, and $\text{PSPACE}$ based on resource bounds.
+The Chomsky hierarchy classifies formal languages by the type of [automaton](/glossary/) that recognises them: regular languages (finite automata), context-free languages (pushdown automata), context-sensitive languages (linear-bounded automata), and recursively enumerable languages (Turing machines). Decidability theory identifies problems for which no algorithm can always produce a correct answer, while complexity theory partitions decidable problems into classes such as $\text{P}$, $\text{NP}$, and $\text{PSPACE}$ based on resource bounds.
 
 ## Contents
 
@@ -80,7 +80,7 @@ University-level theory of computation notes covering automata, languages, and c
 
 - **Automata Theory**: Finite automata, pushdown automata, Turing machines
 - **Formal Languages**: Regular expressions, context-free grammars, Chomsky hierarchy
-- **Computability**: Decidability, reductions, the Halting Problem
+- **[Computability](/glossary/)**: Decidability, reductions, the [Halting Problem](/glossary/)
 - **Complexity Theory**: P, NP, NP-completeness, space complexity
 
 ## Prerequisites
@@ -123,11 +123,11 @@ Each section includes:
 
 ## Common Mistakes
 
-1. **Confusing recognisability with decidability.** A language is decidable if a Turing machine halts on every input (accepting or rejecting). A language is merely recognisable if the TM halts on accepted inputs but may loop forever on rejected inputs. The halting problem is recognisable but not decidable, this distinction is fundamental.
+1. **Confusing recognisability with decidability.** A language is decidable if a [Turing machine](/glossary/) halts on every input (accepting or rejecting). A language is merely recognisable if the TM halts on accepted inputs but may loop forever on rejected inputs. The halting problem is recognisable but not decidable, this distinction is fundamental.
 
 2. **Applying pumping lemmas in the wrong direction.** The pumping lemma says "if a language is regular, then it has property X." To prove a language is not regular, you show it lacks property X (proof by contradiction). Using the pumping lemma to prove a language *is* regular is invalid, closure properties are the correct tool for that.
 
-3. **Assuming P ≠ NP is proven.** Despite widespread belief, P vs. NP remains one of the most important open problems in computer science. You cannot use "it's NP-complete" as a justification for why something cannot be solved efficiently unless you assume P ≠ NP, which is unproven.
+3. **Assuming P ≠ NP is proven.** Despite widespread belief, P vs. NP remains one of the most important open problems in computer science. You cannot use "it's [NP-complete](/glossary/)" as a justification for why something cannot be solved efficiently unless you assume P ≠ NP, which is unproven.
 
 4. **Treating all undecidable problems as equally hard.** Undecidable problems have degrees of unsolvability under Turing reductions. The halting problem is strictly easier than the Halting Problem relative to an oracle for the halting problem (the Turing jump). Not all undecidable problems are reducible to each other via many-one reductions.
 

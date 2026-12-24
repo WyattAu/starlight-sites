@@ -127,8 +127,8 @@ hash. The index is a sorted binary table:
 
 ### 3. Unreachable and Pruned Objects
 
-An object is **unreachable** if no reference (branch, tag, HEAD, reflog, stash) points to it,
-directly or transitively (through a tree or commit chain).
+An object is **unreachable** if no reference ([branch](/glossary/), tag, HEAD, reflog, [stash](/glossary/)) points to it,
+directly or transitively (through a tree or [commit](/glossary/) chain).
 
 ```bash
 # Find unreachable objects

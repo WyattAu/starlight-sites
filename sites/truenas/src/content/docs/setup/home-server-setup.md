@@ -23,7 +23,7 @@ categories:
 
 ### CPU
 
-For a homelab NAS running TrueNAS SCALE, CPU choice depends on the workload:
+For a homelab NAS running [TrueNAS](/glossary/) SCALE, CPU choice depends on the workload:
 
 - **Light NAS duties** (SMB/NFS, snapshots, periodic scrubbing): Intel Celeron J4125 or N5105, AMD
   Ryzen 3 3200GE. These draw 10-25W TDP and are more than sufficient.
@@ -44,7 +44,7 @@ Point, but in practice:
 - **Recommended**: 32 GB if you plan to run VMs, Docker workloads, or Plex transcoding
 - **Sweet spot**: 64 GB DDR4 ECC UDIMMs (two 32 GB sticks) on a Supermicro or ASRock Rack board
 
-Do not run ZFS with less than 8 GB. The ARC (Adaptive Replacement Cache) will starve and performance
+Do not run ZFS with less than 8 GB. The [ARC (Adaptive Replacement Cache)](/glossary/) will starve and performance
 will tank. ECC RAM is recommended but not mandatory, ZFS has its own checksumming at the block
 Level.
 
@@ -59,7 +59,7 @@ Aggressive head-parking and shorter warranties.
 | --------------- | ------------------------------------ | ------------------------------------ |
 | NAS             | WD Red Plus, Seagate IronWolf        | Primary storage pools                |
 | Enterprise      | WD Gold, HGST Ultrastar, Toshiba MG  | Heavy write workloads, critical data |
-| SSD (SATA/NVMe) | Samsung 870 EVO, WD Red SA500        | SLOG (ZIL), L2ARC, metadata vdev     |
+| SSD (SATA/NVMe) | Samsung 870 EVO, WD Red SA500        | SLOG (ZIL), [L2ARC](/glossary/), [metadata](/glossary/) vdev     |
 | Boot            | Any 32 GB+ SATA SSD or USB 3.0 flash | OS install only                      |
 
 </div>
@@ -69,7 +69,7 @@ Key considerations:
 - **CMR vs SMR**: Only use CMR (Conventional Magnetic Recording) drives. SMR (Shingled Magnetic
   Recording) drives cause catastrophic ZFS performance degradation during resilvering. WD Red
   **Plus** is CMR; regular WD Red may be SMR.
-- **Drive count**: Plan for at least a mirror (2 drives) or RAIDZ1 (3 drives). RAIDZ2 (4+ drives,
+- **Drive count**: Plan for at least a mirror (2 drives) or [RAIDZ1](/glossary/) (3 drives). [RAIDZ2](/glossary/) (4+ drives,
   double parity) is strongly recommended for any pool holding data you care about.
 - **Shuck externals**: WD EasyStore and Elements drives are often cheaper than their internal
   equivalents. Shucking is common practice in the homelab community.
@@ -101,7 +101,7 @@ A UPS is non-negotiable for a ZFS NAS. Power loss during a write can corrupt the
 ## Installation Procedure
 
 1. Plug in the USB drive (all content on it will be erased)
-2. Start Rufus and select the TrueNAS SCALE ISO
+2. Start Rufus and select the [TrueNAS SCALE](/glossary/) ISO
 3. Change the file system to FAT32 or exFAT
 4. Click Start and select DD mode when prompted
 5. Unplug the USB and plug it into the server
@@ -126,7 +126,7 @@ Set a static IP on the TrueNAS web UI:
 - DNS: `1.1.1.1, 9.9.9.9`
 
 1. Click **Save**
-2. If you have multiple NICs, consider bonding (LACP) for redundancy and throughput
+2. If you have multiple NICs, consider bonding (LACP) for redundancy and [throughput](/glossary/)
 
 Check connectivity from a terminal:
 
@@ -163,7 +163,7 @@ Important ZFS pool design rules:
 Datasets are ZFS filesystems within a pool. They are lightweight and you should create them
 Liberally.
 
-Navigate to **Storage > Pools**, click the three-dot menu on your pool, and **Add Dataset**.
+Navigate to **Storage > Pools**, click the three-dot menu on your pool, and **Add [Dataset](/glossary/)**.
 
 Recommended dataset structure:
 
@@ -185,11 +185,11 @@ Key dataset options:
 
 | Setting     | Recommended Value | Notes                                                                        |
 | ----------- | ----------------- | ---------------------------------------------------------------------------- |
-| Compression | zstd              | Excellent compression ratio, fast. Set on the pool or per-dataset.           |
+| [Compression](/glossary/) | [zstd](/glossary/)              | Excellent compression ratio, fast. Set on the pool or per-dataset.           |
 | Atime       | off               | Reduces unnecessary writes                                                   |
-| Sync        | standard          | Default. Set to `always` for NFS sync writes, `disabled` for disposable data |
-| Quota       | Set as needed     | Prevents a runaway process from filling the pool                             |
-| Recordsize  | 128K              | Default. Use 1M for large media files, 16K or 8K for databases               |
+| Sync        | standard          | Default. Set to `always` for NFS [sync writes](/glossary/), `disabled` for disposable data |
+| [Quota](/glossary/)       | Set as needed     | Prevents a runaway process from filling the pool                             |
+| [Recordsize](/glossary/)  | 128K              | Default. Use 1M for large media files, 16K or 8K for databases               |
 
 </div>
 
@@ -242,7 +242,7 @@ midclt call user.create '{
 - **Name**: The share name visible to Windows clients
 - **Purpose**: Default (multi-protocol) is fine for most cases
 - **SMB/CIFS Options**:
-- Enable **SMB Multichannel** if you have multiple NICs
+- Enable **[SMB Multichannel](/glossary/)** if you have multiple NICs
 - Set **AIO** (Asynchronous I/O) to enabled for better performance
 
 1. Under **ACL**, set permissions. For a simple homelab:
@@ -298,7 +298,7 @@ Sane backup strategy.
 
 ### Creating Snapshot Tasks
 
-1. Navigate to **Data Protection > Periodic Snapshot Tasks**
+1. Navigate to **Data Protection > Periodic [Snapshot](/glossary/) Tasks**
 2. Click **Add**
 3. Configure:
 
@@ -346,11 +346,11 @@ Snapshots on the same pool are **not** backups. If the pool dies, the snapshots 
 
 ### Replication (Same or Remote Network)
 
-1. Navigate to **Data Protection > Replication Tasks**
+1. Navigate to **Data Protection > [Replication](/glossary/) Tasks**
 2. Click **Add**
 3. Select source and destination datasets (can be on the same server or a remote TrueNAS)
 4. Configure schedule and retention
-5. Use SSH key authentication for remote replication
+5. Use SSH key authentication for [remote replication](/glossary/)
 
 ### Offsite Backup
 
@@ -370,7 +370,7 @@ rclone sync /mnt/tank/backup b2:my-bucket/truenas-backup \
 
 ### Cloud Sync (Built-in)
 
-TrueNAS SCALE has a **Cloud Sync** feature under **Data Protection** that supports S3, Backblaze B2,
+TrueNAS SCALE has a **[Cloud Sync](/glossary/)** feature under **Data Protection** that supports S3, Backblaze B2,
 Google Drive, and more. Set up a scheduled sync task from the web UI.
 
 ## Monitoring
@@ -382,7 +382,7 @@ Navigate to **System > Alerts**. Configure alert rules for:
 - Pool capacity &gt; 80%
 - Drive temperature &gt; 45°C
 - SMART test failures
-- Scrub errors
+- [Scrub](/glossary/) errors
 - UPS battery low
 
 ### Email Notifications
@@ -485,7 +485,7 @@ Community-maintained lists.
 <details>
 <summary>Permission problems with SMB</summary>
 
-ZFS ACLs and POSIX permissions can conflict. If Windows clients cannot write to a share:
+ZFS ACLs and [POSIX permissions](/glossary/) can conflict. If Windows clients cannot write to a share:
 
 1. Check the dataset ACL under **Storage > Pools > Dataset > Edit Permissions**
 2. Ensure the SMB user is the owner or has an explicit ACL entry
@@ -496,7 +496,7 @@ ZFS ACLs and POSIX permissions can conflict. If Windows clients cannot write to 
 <details>
 <summary>Docker/App storage filling up</summary>
 
-TrueNAS SCALE Apps (Kubernetes-based) store container images in a separate location. Monitor:
+TrueNAS SCALE Apps (Kubernetes-based) store [container](/glossary/) images in a separate location. Monitor:
 
 ```bash
 # Check app storage usage

@@ -28,7 +28,7 @@ categories: [ib-economics]
 
 ### The Fundamental Economic Problem
 
-Scarcity is the central problem of economics: human wants are infinite, but the resources available
+Scarcity is the central problem of [economics](/glossary/): human wants are infinite, but the resources available
 to Satisfy those wants are finite. Because resources are scarce, individuals, firms, and governments
 must Make choices about how to allocate them. Every choice involves a trade-off: choosing one
 alternative Means forgoing another.

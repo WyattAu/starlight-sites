@@ -15,20 +15,20 @@ description: "The eigenstructure of a linear endomorphism: the characteristic po
 
 **The Defect.** Taught first as a recipe, "find the eigenvalues" is a ritual of
 characteristic polynomials and row games. What the ritual computes, why the
-polynomial is the same in every basis, when the ritual fails (most square
+[polynomial](/glossary/) is the same in every [basis](/glossary/), when the ritual fails (most square
 matrices are *not* diagonalisable over the reals, and plenty are not
 diagonalisable at all), and what Cayley–Hamilton actually says, are all left as
 fog. This page rebuilds the ritual from [Level
-1B](/17-core-course/1b-linear-algebra/)'s determinant and quotient machinery,
+1B](/17-core-course/1b-linear-algebra/)'s [determinant](/glossary/) and quotient machinery,
 proves every claim, and isolates the one analytic input it needs.
 
-**The One-Line Reveal.** An eigenvector is a one-dimensional invariant
+**The One-Line Reveal.** An [eigenvector](/glossary/) is a one-dimensional invariant
 subspace; every theorem of this page is the study of how an endomorphism's
 invariant subspaces fit together, measured by the determinant.
 
 **Scope.** From [Level 1B](/17-core-course/1b-linear-algebra/): determinants
 and multiplicativity (Section 4), quotients and their universal property
-(Section 3), the exchange lemma, rank–nullity. One input is declared: the
+(Section 3), the exchange lemma, [rank](/glossary/)–nullity. One input is declared: the
 **fundamental theorem of algebra** (every nonconstant polynomial over
 $\mathbb{C}$ has a complex root; proved in any algebra course, used here only
 to guarantee that complex characteristic polynomials split). Everything else
@@ -40,8 +40,8 @@ inner-product spaces is Level 1D's business.
 ## 1. Eigenvalues, Eigenvectors, Eigenspaces
 
 **Definition.** Let $T: V \to V$ be a linear map (an **endomorphism**: from
-now on the domain and codomain coincide, so matrices are square). A scalar
-$\lambda \in k$ is an **eigenvalue** of $T$ if there exists $v \neq 0$
+now on the [domain](/glossary/) and codomain coincide, so matrices are square). A scalar
+$\lambda \in k$ is an **[eigenvalue](/glossary/)** of $T$ if there exists $v \neq 0$
 with $T v = \lambda v$; such a $v$ is an **eigenvector** for $\lambda$.
 The **eigenspace** of $\lambda$ is $E_\lambda := \ker(T - \lambda
 \operatorname{id})$.
@@ -64,7 +64,7 @@ $\blacksquare$
 
 ## 2. The Characteristic Polynomial
 
-**Definition.** Let $B$ be the matrix of $T$ in a basis. The
+**Definition.** Let $B$ be the [matrix](/glossary/) of $T$ in a basis. The
 **characteristic polynomial** of $T$ is
 
 $$
@@ -108,7 +108,7 @@ roots are eigenvalues by Proposition 2.2. $\blacksquare$
 ## 3. Triangularisation
 
 **Theorem 3.1 (complex triangularisation).** Let $T: V \to V$ be an
-endomorphism of a finite-dimensional complex vector space. Then $V$ has a
+endomorphism of a finite-dimensional complex [vector space](/glossary/). Then $V$ has a
 basis $e_1, \dots, e_n$ with
 
 $$
@@ -155,7 +155,7 @@ matrix whose diagonal has $k$ nonzero entries has rank at least $k$.
 entries, and let $M$ be the $k \times k$ submatrix on those rows and
 columns. $M$ is triangular with nonzero diagonal, so $\det M \neq 0$ (1B,
 Problem 7). A nonzero $k \times k$ minor certifies $k$ independent columns:
-a vanishing combination of those columns restricted to those rows would be a
+a vanishing [combination](/glossary/) of those columns restricted to those rows would be a
 vanishing combination of the triangular matrix $M$'s columns, which are
 independent by $\det M \neq 0$ and Lemma 1.3's logic. So the rank is at
 least $k$. $\blacksquare$
@@ -252,7 +252,7 @@ $$
 $$
 
 because $L$ is $T$-invariant with $T|_L = \lambda_1 \operatorname{id}$.
-So $\chi_T(T) = 0$. For real vector spaces, complexify or note that the
+So $\chi_T(T) = 0$. For real [vector](/glossary/) spaces, complexify or note that the
 course's determinant machinery is unchanged over any field with $\chi_T$
 splitting; the theorem holds over any field for which $\chi_T$ splits into
 linear factors, which covers $\mathbb{C}$ completely and $\mathbb{R}$ for
@@ -336,7 +336,7 @@ nudge (rule 9).
    square matrices $S, T$. (Provenance: a classical exercise, after
    Lang's linear algebra. Route: $\det(tI - ST) = \det\big(S(tI - TS)S^{-1}
    \big) = \det(tI - TS)$, using multiplicativity and $S S^{-1} = I$ when
-   $S$ is invertible; handle general $S$ by a density or continuity argument,
+   $S$ is invertible; handle general $S$ by a density or [continuity](/glossary/) argument,
    or restrict to invertible $S$ as the classical statement assumes.)
 4. (M) Prove that an idempotent endomorphism ($T^2 = T$) is diagonalisable with
    eigenvalues contained in ${0, 1}$. (Route: every $v$ splits as $T v +

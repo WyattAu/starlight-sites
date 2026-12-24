@@ -118,7 +118,7 @@ try {
 }
 ```
 
-The order matters. Catch blocks are evaluated top-to-bottom; the first matching exception type wins.
+The order matters. Catch blocks are evaluated top-to-bottom; the first matching [exception](/glossary/) type wins.
 A subclass catch block placed after its superclass will never execute:
 
 ```java
@@ -204,8 +204,8 @@ public class DebugResource implements AutoCloseable {
 ### finally Block Semantics and Gotchas
 
 `finally` executes unless the JVM exits (via `System.exit()` or a fatal `Error` that terminates the
-Thread). An `OutOfMemoryError` does not prevent `finally` from running, but a truly fatal Error
-(e.g., `StackOverflowError` leaving no stack space, or `VirtualMachineError`) can. There are Also
+[Thread](/glossary/)). An `OutOfMemoryError` does not prevent `finally` from running, but a truly fatal Error
+(e.g., `StackOverflowError` leaving no [stack](/glossary/) space, or `VirtualMachineError`) can. There are Also
 subtle traps:
 
 **Gotcha: Return in finally silently discards the try/catch return value**
@@ -222,7 +222,7 @@ public static int dangerousReturn() {
 }
 ```
 
-This compiles without warnings. Static analysis tools like SpotBugs and SonarQube flag this pattern.
+This compiles without warnings. [Static](/glossary/) analysis tools like SpotBugs and SonarQube flag this pattern.
 Never return from a `finally` block.
 
 **Gotcha: Exception in finally masks the original exception**
@@ -324,7 +324,7 @@ try {
 
 ### Exception Chaining (cause)
 
-Always preserve the original cause when wrapping exceptions. The three-argument constructor of
+Always preserve the original cause when wrapping exceptions. The three-argument [constructor](/glossary/) of
 `RuntimeException` and `Exception` accepts a `Throwable cause`:
 
 ```java
@@ -435,11 +435,11 @@ Choose fail-safe only when partial results are meaningful and the cost of failur
 
 ### Arguments Against Checked Exceptions
 
-- **Signature pollution**: Adding a checked exception to a low-level method forces every caller up
+- **Signature pollution**: Adding a [checked exception](/glossary/) to a low-level method forces every caller up
   the chain to declare or handle it
 - **Encourages antipatterns**: Developers write `catch (Exception e) {}` or `throws Exception` to
   satisfy the compiler
-- **Versioning friction**: Adding a checked exception to an interface method breaks all
+- **Versioning friction**: Adding a checked exception to an [interface](/glossary/) method breaks all
   implementations
 - **Lambdas friction**: Checked exceptions are painful with functional interfaces
 
@@ -524,7 +524,7 @@ public class FileLoader {
 }
 ```
 
-`@SneakyThrows` works by generating bytecode that throws the checked exception without declaring it.
+`@SneakyThrows` works by generating [bytecode](/glossary/) that throws the checked exception without declaring it.
 The JVM does not enforce checked exceptions, only the compiler does. Use it when wrapping every
 Call in a try-catch would add noise without safety.
 
@@ -609,7 +609,7 @@ Code or `Optional`.
 
 ### Exception Table in Class File Format
 
-The Java class file format includes an exception table for each method. Each entry maps a range of
+The Java [class](/glossary/) file format includes an exception table for each method. Each entry maps a range of
 Bytecode instructions to a handler:
 
 ```
@@ -644,7 +644,7 @@ public void readFile() throws IOException;
            0    10    17   Class java/io/IOException
 ```
 
-The exception table is a list of `(start_pc, end_pc, handler_pc, catch_type)` tuples. When an
+The exception table is a [list](/glossary/) of `(start_pc, end_pc, handler_pc, catch_type)` tuples. When an
 Exception is thrown, the JVM scans the exception table of the current method for a matching entry
 where `start_pc &lt;= pc &lt; end_pc` and the thrown exception is assignable to `catch_type`. If no
 Handler is found, the method frame is popped and the search continues in the caller.
@@ -664,7 +664,7 @@ When an exception is thrown:
 ### Suppressed Exceptions
 
 `Throwable.addSuppressed()` allows attaching secondary exceptions that would otherwise be lost. The
-Primary use case is try-with-resources:
+Primary use case is [try-with-resources](/glossary/):
 
 ```java
 try (Reader r = new ThrowingReader();       // close() throws IOException
@@ -937,11 +937,11 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- OOP principles (encapsulation, inheritance, polymorphism)
+- OOP principles ([encapsulation](/glossary/), [inheritance](/glossary/), [polymorphism](/glossary/))
 - collections framework
 - streams and lambda expressions
 - exception handling
-- the JVM and garbage collection
+- the JVM and [garbage collection](/glossary/)
 
 ## Intuition
 

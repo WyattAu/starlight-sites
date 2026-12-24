@@ -22,9 +22,9 @@ categories:
 ## Range Adaptors, Views, and Composition Pipelines
 
 Range adaptors are lazy, composable transformations applied to ranges via the pipe operator `|`.
-Each adaptor returns a **view** --- a lightweight object that refers to underlying elements without
-Owning them. This section covers the standard adaptors, lazy evaluation semantics, pipe-based
-Composition, and practical data processing pipelines.
+Each adaptor returns a **view** --- a lightweight [object](/glossary/) that refers to underlying elements without
+Owning them. This section covers the standard adaptors, lazy evaluation [semantics](/glossary/), pipe-based
+[Composition](/glossary/), and practical data processing pipelines.
 
 ### Range Adaptors Overview
 
@@ -40,7 +40,7 @@ The standard library provides these range adaptors [N4950 §26.5.2 Table 96]:
 | Adaptor                                      | Description                                |
 | -------------------------------------------- | ------------------------------------------ |
 | `views::filter(pred)`                        | Elements satisfying predicate              |
-| `views::transform(f)`                        | Apply function to each element             |
+| `views::transform(f)`                        | Apply [function](/glossary/) to each element             |
 | `views::take(n)`                             | First `n` elements                         |
 | `views::drop(n)`                             | Skip first `n` elements                    |
 | `views::reverse`                             | Reverse order                              |
@@ -71,7 +71,7 @@ pipeline construction time; all computation is deferred to iteration.
 
 **Proof.** We reason about the implementation model mandated by the standard [N4950 §26.5.2].
 
-1. Each adaptor is a class template whose constructor stores references (or copies) to the source
+1. Each adaptor is a [class](/glossary/) template whose constructor stores references (or copies) to the source
    range and the callable. No iteration of the source occurs in the constructor. By [N4950 §26.5.2],
    `std::ranges::view` requires $O(1)$ construction, which precludes iterating the source.
 
@@ -117,13 +117,13 @@ int main() {
 ```
 
 :::tip
-stack. The entire pipeline in the example above likely compiles to a tight loop with no heap
+[stack](/glossary/). The entire pipeline in the example above likely compiles to a tight [loop](/glossary/) with no [heap](/glossary/)
 Allocations.
 
 ### View Composition with the Pipe Operator
 
 The pipe operator `|` is the standard way to compose range adaptors [N4950 §26.5.2]. Each adaptor is
-A **callable object** that returns a closure type when called with arguments. The pipe operator is
+A **callable object** that returns a [closure](/glossary/) type when called with arguments. The pipe operator is
 Defined via `std::ranges::views::adaptor` internally.
 
 ```cpp
@@ -288,7 +288,7 @@ class filter_view : public std::ranges::view_interface<filter_view<V, Pred>> {
 Key observations:
 
 - The `filter_view` stores the source range and predicate by value. Construction is $O(1)$.
-- The `iterator::satisfy()` method is where the predicate is invoked. It runs only when the iterator
+- The `iterator::satisfy()` [method](/glossary/) is where the predicate is invoked. It runs only when the iterator
   is advanced, not at construction.
 - Each `operator++` may advance the underlying iterator multiple times (for consecutive elements
   that fail the predicate), but this is $O(1)$ amortized per yielded element.
@@ -447,7 +447,7 @@ Ranges created inline are dangerous because their lifetime ends at the semicolon
 
 Some views can safely outlive their source range. A range models `std::ranges::borrowed_range` if
 Iteration does not require ownership of the range [N4950 §26.5.2]. This concept is critical for
-Composability: functions that return views can return views over borrowed ranges safely.
+Composability: functions that [return](/glossary/) views can return views over borrowed ranges safely.
 
 A range `R` models `borrowed_range` if and only if:
 
@@ -563,7 +563,7 @@ Pipelines.
 
 `views::reverse` requires the underlying range to satisfy `std::ranges::bidirectional_range` because
 it needs to start from `end()` and move backwards. Applying `views::reverse` to a single-pass range
-(e.g., `views::istream<int>`) is a compile-time error.
+(e.g., `views::istream<int>`) is a [compile-time error](/glossary/).
 
 ```cpp
 #include <ranges>
@@ -623,14 +623,14 @@ Views long-term --- they are meant for immediate consumption.
 
 **3. Views on temporaries:** `auto v = std::vector{1,2,3} | std::views::take(2);` --- the vector
 Temporary is destroyed at the end of the full-expression, but `v` still references it. Bind the
-Source to a named variable first.
+Source to a named [variable](/glossary/) first.
 
 **4. Composing views on move-only types:** `views::transform` with a lambda that captures by move
 Works, but the resulting view may be move-only itself. If you need to store the view, ensure the
 Source and all closure objects remain valid.
 
 **5. Infinite views in algorithms:** `views::iota(0)` produces an infinite range. Passing it to an
-Algorithm without a bound (e.g., `std::ranges::for_each`) hangs forever. Always compose with
+[Algorithm](/glossary/) without a bound (e.g., `std::ranges::for_each`) hangs forever. Always compose with
 `views::take(n)` or `views::take_while(pred)` before consuming.
 
 **6. Dangling from `views::filter` + temporary container:** This subtle case creates a dangling view
@@ -650,7 +650,7 @@ auto safe = data | std::views::filter([](int x) { return x > 3; });
 
 ### Range Adaptor Closure Objects
 
-Range adaptors are **closure objects** --- unnamed class types generated by the compiler with an
+Range adaptors are **closure objects** --- unnamed class types generated by the [compiler](/glossary/) with an
 `operator()` that captures the adaptor's arguments [N4950 §26.5.2]. The pipe operator `|` overloaded
 for ranges invokes the closure:
 

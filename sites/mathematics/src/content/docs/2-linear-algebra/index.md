@@ -62,14 +62,14 @@ sources:
 
 ## Overview
 
-University-level linear algebra notes covering vector spaces, matrices, and decompositions.
+University-level linear algebra notes covering [vector](/glossary/) spaces, matrices, and decompositions.
 
 ## Topics Covered
 
 - **Vector Spaces and Subspaces**: Definitions, examples, bases, dimension
-- **Matrices and Systems**: Matrix operations, determinants, linear systems
+- **Matrices and Systems**: [Matrix](/glossary/) operations, determinants, linear systems
 - **Eigenvalues and Eigenvectors**: Diagonalisation, characteristic polynomials
-- **Linear Transformations**: Kernel, image, rank-nullity theorem
+- **Linear Transformations**: Kernel, image, [rank](/glossary/)-nullity theorem
 
 ## Prerequisites
 
@@ -103,7 +103,7 @@ Each section includes:
 
 ## Intuition
 
-Linear algebra is the study of straight-line transformations. Vectors represent quantities with magnitude and direction; linear transformations stretch, rotate, and shear these vectors while preserving the operations of addition and scalar multiplication. Matrices are the numerical embodiment of these transformations. Eigenvalues reveal the natural stretching directions of a transformation, and diagonalisation exposes its simplest form. The singular value decomposition decomposes any matrix into rotation, scaling, and rotation, providing the best low-rank approximation to data. Linear algebra underpins everything from solving systems of equations to principal component analysis in statistics and quantum mechanics in physics.
+Linear algebra is the study of straight-line transformations. Vectors represent quantities with magnitude and direction; linear transformations stretch, rotate, and shear these vectors while preserving the operations of addition and [scalar multiplication](/glossary/). Matrices are the numerical embodiment of these transformations. Eigenvalues reveal the natural stretching directions of a transformation, and diagonalisation exposes its simplest form. The singular value decomposition decomposes any matrix into rotation, scaling, and rotation, providing the best low-rank approximation to data. Linear algebra underpins everything from solving systems of equations to principal component analysis in statistics and quantum mechanics in physics.
 
 ### 2.1 Common Mistakes
 
@@ -111,15 +111,15 @@ Linear algebra is the study of straight-line transformations. Vectors represent 
 Matrix multiplication is not commutative. Even when both $AB$ and $BA$ are defined and have the same dimensions, they are generally not equal. For example, with $A = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$ and $B = \begin{pmatrix} 1 & 0 \\ 0 & 0 \end{pmatrix}$, we get $AB \neq BA$. Always check the order of multiplication carefully.
 
 **Mistake 2: Assuming eigenvectors of a symmetric matrix are orthogonal only for distinct eigenvalues**
-Eigenvectors corresponding to distinct eigenvalues of a symmetric (Hermitian) matrix are always orthogonal, but eigenvectors within the same eigenspace are not automatically orthogonal. When an eigenvalue has multiplicity greater than one, you must apply the Gram-Schmidt process to obtain an orthonormal basis for that eigenspace.
+Eigenvectors corresponding to distinct eigenvalues of a symmetric (Hermitian) matrix are always orthogonal, but eigenvectors within the same eigenspace are not automatically orthogonal. When an [eigenvalue](/glossary/) has multiplicity greater than one, you must apply the Gram-Schmidt process to obtain an orthonormal [basis](/glossary/) for that eigenspace.
 
-**Mistake 3: Confusing the column space with the null space**
-The column space of $A$ consists of all vectors $A\mathbf{x}$, while the null space consists of all $\mathbf{x}$ such that $A\mathbf{x} = \mathbf{0}$. These are subspaces of different spaces as a rule (column space in the codomain, null space in the domain). The rank-nullity theorem relates their dimensions, but they are not the same object.
+**Mistake 3: Confusing the [column space](/glossary/) with the [null space](/glossary/)**
+The column space of $A$ consists of all vectors $A\mathbf{x}$, while the null space consists of all $\mathbf{x}$ such that $A\mathbf{x} = \mathbf{0}$. These are subspaces of different spaces as a rule (column space in the codomain, null space in the [domain](/glossary/)). The rank-nullity theorem relates their dimensions, but they are not the same object.
 
 ## Cross-References
 
 - **Abstract Algebra:** Groups, rings, and modules.
-- **Real Analysis:** Metric spaces and convergence.
+- **Real Analysis:** Metric spaces and [convergence](/glossary/).
 - **Multivariable Calculus:** Applications of linear algebra in calculus.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

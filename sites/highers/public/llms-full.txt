@@ -12,13 +12,13 @@ URL: https://highers.wyattau.com/about/
 
 ## About Wyatt's Notes, Scottish Highers
 
-Wyatt's Notes delivers comprehensive study materials for the Scottish Highers qualification. Highers are Scotland's primary academic qualifications, typically taken in S5 (age 16-17) and forming the main entry requirement for Scottish universities. They are the Scottish equivalent of A-Levels.
+Wyatt's Notes delivers comprehensive study materials for the [Scottish Highers](/glossary/) qualification. Highers are Scotland's primary academic qualifications, typically taken in S5 (age 16-17) and forming the main entry requirement for Scottish universities. They are the Scottish equivalent of A-Levels.
 
 ### Why Trust These Resources?
 
 These notes are developed by **Wyatt**, an educator and content creator with knowledge of the Scottish Qualifications Authority (SQA) curriculum. Content is aligned to the current SQA specifications, covering the units and assessment criteria that define each subject.
 
-Materials are structured to address the specific demands of Higher assessments, including the balance between course work and the final examination. Content reflects the Scottish Credit and Qualifications Framework (SCQF) standards at Level 6.
+Materials are structured to address the specific demands of Higher assessments, including the balance between course [work](/glossary/) and the final examination. Content reflects the Scottish Credit and Qualifications Framework (SCQF) standards at Level 6.
 
 ### What You'll Find
 
@@ -29,7 +29,7 @@ Materials are structured to address the specific demands of Higher assessments, 
 
 ### Credentials
 
-Wyatt develops resources across multiple UK and international qualification systems, providing a comparative perspective that strengthens content accuracy. Scottish Highers materials are informed by SQA specifications, past papers, and curriculum updates.
+Wyatt develops resources across multiple UK and international qualification systems, providing a comparative perspective that strengthens content accuracy. Scottish Highers materials are informed by SQA specifications, [past papers](/glossary/), and curriculum updates.
 
 ## Related Sites
 
@@ -41,7 +41,7 @@ Wyatt develops resources across multiple UK and international qualification syst
 
 Select your subject to find unit-by-topic breakdowns. Each section builds from core concepts to exam-level understanding. Use the practice materials to consolidate your knowledge before the exam.
 
-Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full network of study resources.
+Visit [wyattsnotes.wyattau.com](https://wyattsnotes.wyattau.com) for the full [network](/glossary/) of study resources.
 
 ## Content Coverage
 
@@ -61,7 +61,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, [spaced repetition](/glossary/) flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems
@@ -72,7 +72,7 @@ These notes are informed by standard university textbooks including SQA Higher t
 
 ## Prerequisites
 
-National 5 equivalents
+[National 5](/glossary/) equivalents
 
 ## About Wyatt's Notes
 
@@ -123,26 +123,26 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Scottish Highers -- Biology Flashcards
 
-20 interactive flashcards for Scottish Highers Biology. Press Space to flip, rate 1-4.
+20 interactive [flashcards](/glossary/) for [Scottish Highers](/glossary/) Biology. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Biology is the study of life at every scale, from molecular interactions inside cells to ecosystems spanning entire continents. Cell biology is the foundation: cells are the basic unit of life, and understanding their structure (membrane, organelles, DNA) explains how organisms grow, reproduce, and respond to their environment. Metabolism connects the chemical reactions inside cells to the energy that powers all living processes.
+Biology is the study of life at every scale, from molecular interactions inside cells to ecosystems spanning entire continents. [Cell biology](/glossary/) is the foundation: cells are the basic unit of life, and understanding their structure (membrane, organelles, DNA) explains how organisms grow, reproduce, and respond to their environment. [Metabolism](/glossary/) connects the chemical reactions inside cells to the energy that powers all living processes.
 
 ## Common Pitfalls
 
 - **Mitosis vs meiosis confusion**: Mitosis produces two identical diploid cells for growth/repair, while meiosis produces four genetically unique haploid cells for reproduction, mixing up the outcomes is a common exam error.
-- **Photosynthesis equation balance**: Forgetting that 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ requires light energy, the equation is not spontaneous.
+- **[Photosynthesis](/glossary/) equation balance**: Forgetting that 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂ requires light energy, the equation is not spontaneous.
 - **DNA vs RNA**: DNA has deoxyribose sugar and is double-stranded; RNA has ribose sugar and is single-stranded, confusing the two leads to wrong answers about transcription and translation.
 - **Active vs passive transport confusion**: Active transport requires ATP and moves against the concentration gradient; passive transport (diffusion, osmosis) requires no energy and moves down the gradient.
-- **Enzyme specificity**: Forgetting that enzymes are specific to substrates, the lock-and-key model explains why, and changing pH or temperature denatures the enzyme, destroying specificity.
+- **Enzyme specificity**: Forgetting that [enzymes](/glossary/) are specific to substrates, the lock-and-key model explains why, and changing pH or temperature denatures the enzyme, destroying specificity.
 
 ## Study Tips
 
 - **Draw cell diagrams from memory:** Label the nucleus, mitochondria, ribosomes, and cell membrane. Visual recall of cell structures is essential for essay questions.
-- **Practise genetic cross diagrams:** For genetics questions, draw Punnett squares systematically. Track dominant and recessive alleles carefully to avoid ratio errors.
+- **Practise genetic cross diagrams:** For [genetics](/glossary/) questions, draw Punnett squares systematically. Track dominant and recessive alleles carefully to avoid ratio errors.
 - **Use past paper mark schemes:** SQA mark schemes reveal the exact wording examiners expect. Match your answers to mark scheme language for maximum marks.
 - **Create comparison tables:** For topics like mitosis vs meiosis, DNA vs RNA, or mitosis vs meiosis, create side-by-side comparison tables. Visual organisation aids recall.
 - **Link theory to practical applications:** Understanding why photosynthesis requires light energy (it powers the light-dependent reactions) is more useful than memorising the equation alone.
@@ -157,7 +157,7 @@ Biology is the study of life at every scale, from molecular interactions inside 
 
 - **[Site Home](../../):** Main landing page for Higher notes.
 - **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## Detailed Content
@@ -184,13 +184,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Scottish Highers -- Chemistry Flashcards
 
-20 interactive flashcards for Scottish Highers Chemistry. Press Space to flip, rate 1-4.
+20 interactive [flashcards](/glossary/) for [Scottish Highers](/glossary/) Chemistry. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Chemistry explains how atoms bond to form everything around you, the water in your glass, the steel in a bridge, the DNA in your cells. Atomic structure determines bonding: metals donate electrons (ionic bonding), non-metals share them (covalent bonding), and the resulting structures dictate properties like melting point, conductivity, and solubility. Enthalpy tells you whether a reaction releases energy (exothermic, like combustion) or absorbs it (endothermic, like photosynthesis).
+Chemistry explains how atoms bond to form everything around you, the water in your glass, the steel in a bridge, the DNA in your cells. Atomic structure determines bonding: metals donate electrons ([ionic bonding](/glossary/)), non-metals share them ([covalent bonding](/glossary/)), and the resulting structures dictate properties like melting point, conductivity, and solubility. [Enthalpy](/glossary/) tells you whether a reaction releases energy (exothermic, like combustion) or absorbs it (endothermic, like [photosynthesis](/glossary/)).
 
 ## Common Pitfalls
 
@@ -203,8 +203,8 @@ Chemistry explains how atoms bond to form everything around you, the water in yo
 ## Study Tips
 
 - **Write electron configurations systematically:** Start from 1s, fill each subshell before moving to the next, and mark the valence electrons separately. This prevents errors with transition metals.
-- **Practise titration calculations:** Work through acid-base and redox titration problems step by step. Write out the balanced equation first, then use mole ratios.
-- **Use molecular model kits:** For organic chemistry and bonding, physical models help visualise 3D structures that are hard to represent on paper.
+- **Practise titration calculations:** [Work](/glossary/) through acid-base and redox titration problems step by step. Write out the balanced equation first, then use mole ratios.
+- **Use molecular model kits:** For [organic chemistry](/glossary/) and bonding, physical models help visualise 3D structures that are hard to represent on paper.
 - **Practise IUPAC naming:** Write out the naming rules and apply them to unfamiliar organic molecules. Speed with nomenclature comes from pattern recognition.
 - **Review thermochemistry cycle diagrams:** For enthalpy questions, draw Hess cycles and apply the principle of conservation of energy. This systematic approach prevents sign errors.
 - **Practise practical questions:** SQA Chemistry includes practical assessments. Familiarise yourself with common实验 techniques (titration, colorimetry, chromatography) and their error sources.
@@ -218,8 +218,8 @@ Chemistry explains how atoms bond to form everything around you, the water in yo
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## Detailed Content
@@ -246,13 +246,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Scottish Highers -- Computer Science Flashcards
 
-20 interactive flashcards for Scottish Highers Computer Science. Press Space to flip, rate 1-4.
+20 interactive [flashcards](/glossary/) for [Scottish Highers](/glossary/) Computer Science. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Computer science is about solving problems systematically, breaking complex tasks into algorithms that machines can execute. Hardware provides the physical foundation (CPU, memory, storage), while software provides the instructions. Databases organise data efficiently, networks connect systems together, and algorithms determine how quickly problems get solved. Understanding time complexity (Big O notation) tells you whether your solution scales or collapses under load.
+Computer science is about solving problems systematically, breaking complex tasks into algorithms that machines can execute. [Hardware](/glossary/) provides the physical foundation (CPU, memory, storage), while [software](/glossary/) provides the instructions. Databases organise data efficiently, networks connect systems together, and algorithms determine how quickly problems get solved. Understanding time complexity (Big O notation) tells you whether your solution scales or collapses under load.
 
 ## Common Pitfalls
 
@@ -260,7 +260,7 @@ Computer science is about solving problems systematically, breaking complex task
 - **Stack vs heap confusion**: The stack stores local variables and function calls (fast, limited size), while the heap stores dynamically allocated memory (slower, larger), confusing the two leads to memory leaks or stack overflow.
 - **SQL injection**: Building SQL queries by concatenating user input directly, always use parameterised queries to prevent attackers from injecting malicious SQL commands.
 - **Big O notation errors**: Confusing O(n) with O(n²), a nested loop is O(n²), not O(2n). Count the number of operations relative to input size.
-- **Network layer confusion**: Mixing up MAC addresses (Data Link layer, hardware) with IP addresses (Network layer, logical), they operate at different OSI layers and serve different purposes.
+- **[Network](/glossary/) layer confusion**: Mixing up MAC addresses (Data Link layer, hardware) with IP addresses (Network layer, logical), they operate at different OSI layers and serve different purposes.
 
 ## Study Tips
 
@@ -279,8 +279,8 @@ Computer science is about solving problems systematically, breaking complex task
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## Detailed Content
@@ -313,13 +313,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## SQA Higher Maths -- Flashcard Deck
 
-20 flashcards with spaced repetition. Press Space to flip, then rate your recall (1--4).
+20 [flashcards](/glossary/) with [spaced repetition](/glossary/). Press Space to flip, then rate your recall (1--4).
 
 ---
 
 ## Intuition
 
-Higher Mathematics builds on algebra and introduces the language of change (calculus) and the mathematics of shape (trigonometry, vectors). Logarithms are the inverse of exponentiation, they answer the question "what power must I raise this base to in order to get this number?" Calculus splits into two: differentiation finds rates of change (the slope of a curve), while integration accumulates quantities (the area under a curve). The Fundamental Theorem of Calculus connects these two operations as inverses.
+Higher Mathematics builds on algebra and introduces the language of change ([calculus](/glossary/)) and the mathematics of shape (trigonometry, [vectors](/glossary/)). Logarithms are the inverse of exponentiation, they answer the question "what [power](/glossary/) must I raise this base to in order to get this number?" Calculus splits into two: [differentiation](/glossary/) finds rates of change (the slope of a curve), while [integration](/glossary/) accumulates quantities (the area under a curve). The Fundamental Theorem of Calculus connects these two operations as inverses.
 
 ## Common Pitfalls
 
@@ -333,7 +333,7 @@ Higher Mathematics builds on algebra and introduces the language of change (calc
 
 - **Practise logarithm simplification:** Write out the log rules on a reference card and apply them to complex expressions. Speed with logarithm manipulation comes from pattern recognition.
 - **Verify calculus answers graphically:** After differentiating or integrating, sketch the original and result to check they make geometric sense.
-- **Use past papers extensively:** SQA Higher Maths papers follow consistent patterns. Practising under timed conditions builds familiarity with the question style and time management.
+- **Use [past papers](/glossary/) extensively:** SQA Higher Maths papers follow consistent patterns. Practising under timed conditions builds familiarity with the question style and time management.
 - **Master the binomial expansion:** Practise expanding (a+b)^n for various values of n, including negative and fractional indices. This technique appears across many topics.
 - **Practise vector operations:** Dot product, cross product, and vector equations of lines are fundamental. Sketch diagrams to visualise 3D vector problems.
 - **Review trigonometric identities:** Know the compound angle formulae, double angle formulae, and harmonic form identities by heart. These appear frequently in exam questions.
@@ -374,13 +374,13 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Scottish Highers -- Physics Flashcards
 
-20 interactive flashcards for Scottish Highers Physics. Press Space to flip, rate 1-4.
+20 interactive [flashcards](/glossary/) for [Scottish Highers](/glossary/) Physics. Press Space to flip, rate 1-4.
 
 ---
 
 ## Intuition
 
-Physics describes how the universe works through mathematical laws. Mechanics tells you how objects move under forces (F = ma), while dynamics extends this to rotating and oscillating systems. Electricity flows through circuits governed by Ohm's law (V = IR), and waves transfer energy without transferring matter, from sound to light. Particles at the subatomic level behave nothing like everyday objects, introducing quantum behaviour and nuclear physics.
+Physics describes how the universe works through mathematical laws. Mechanics tells you how objects move under forces (F = ma), while [dynamics](/glossary/) extends this to rotating and oscillating systems. Electricity flows through circuits governed by Ohm's law (V = IR), and waves transfer energy without transferring matter, from sound to light. Particles at the subatomic level behave nothing like everyday objects, introducing quantum behaviour and nuclear physics.
 
 ## Common Pitfalls
 
@@ -397,8 +397,8 @@ Physics describes how the universe works through mathematical laws. Mechanics te
 - **Use the SQA data sheet:** Familiarise yourself with the formulae and constants provided in the exam. Knowing what is available saves time and prevents memorisation errors.
 - **Practise wave diagrams:** For wave questions, draw displacement-distance and displacement-time graphs. Understanding the relationship between wavelength, frequency, and speed is essential.
 - **Review circuit diagrams systematically:** For circuit problems, label all known values, identify series/parallel combinations, and apply Ohm's law step by step.
-- **Practise working with vectors:** Resolve vectors into components, calculate magnitude and direction, and apply vector addition. This is essential for mechanics and waves.
-- **Review energy conservation principles:** Understand the work-energy theorem, conservation of mechanical energy, and energy dissipation. Apply these to mechanics problems systematically.
+- **Practise working with [vectors](/glossary/):** Resolve vectors into components, calculate magnitude and direction, and apply vector addition. This is essential for mechanics and waves.
+- **Review energy conservation principles:** Understand the [work](/glossary/)-energy theorem, conservation of mechanical energy, and energy dissipation. Apply these to mechanics problems systematically.
 
 ---
 
@@ -407,8 +407,8 @@ Physics describes how the universe works through mathematical laws. Mechanics te
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## Detailed Content
@@ -693,7 +693,7 @@ URL: https://highers.wyattau.com/hub/
 :::note[Heading to university next?]
 These notes are calibrated to your exam. University mathematics and physics are
 not: they assume you can read a proof, define a limit from the epsilon-delta
-definition, and work with vectors and set notation. The destination sites have
+definition, and [work](/glossary/) with [vectors](/glossary/) and set notation. The destination sites have
 free transition pages written exactly for that step -- start with
 **[Before You Begin: From School to University Mathematics](https://mathematics.wyattau.com/before-you-begin/)**
 and continue to
@@ -701,9 +701,9 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Scottish Highers are the qualifications taken by students in Scotland, typically in S5 (the fifth year of secondary school). They are the Scottish equivalent of A-levels and are used for university admissions across the UK and internationally. Highers are structured differently from other UK qualifications, you typically sit 5 Highers in S5 and may take Advanced Highers in S6 for more advanced study.
+The [Scottish Highers](/glossary/) are the qualifications taken by students in Scotland, typically in S5 (the fifth year of secondary school). They are the Scottish equivalent of A-levels and are used for university admissions across the UK and internationally. Highers are structured differently from other UK qualifications, you typically sit 5 Highers in S5 and may take Advanced Highers in S6 for more advanced study.
 
-This hub page links every resource on this site, organised by subject, with study plans and exam strategies tailored to the SQA assessment approach. Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes.
+This hub page links every resource on this site, organised by subject, with study plans and exam strategies tailored to the SQA assessment approach. Every topic below links to detailed notes, practice questions, [flashcards](/glossary/), and diagnostic quizzes.
 
 ## Table of Contents
 
@@ -741,15 +741,15 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Biology
 
-Higher Biology covers cell biology, metabolism, multicellular organisms, genetics and adaptation, and evolution. The SQA exam tests both factual recall and the ability to apply biological knowledge to unfamiliar scenarios.
+Higher Biology covers [cell biology](/glossary/), [metabolism](/glossary/), [multicellular organisms](/glossary/), [genetics](/glossary/) and adaptation, and [evolution](/glossary/). The [SQA exam](/glossary/) tests both factual recall and the ability to apply biological knowledge to unfamiliar scenarios.
 
 ### Topic Notes
 
 - [Biology Overview](/biology/), course structure and assessment format
 - [Cell Biology](/biology/1-cell-biology/), cell structure, organelles, and membrane transport
-- [Metabolism](/biology/2-metabolism/), enzymes, respiration, and photosynthesis
-- [Multicellular Organisms](/biology/3-multicellular/), tissues, organ systems, and homeostasis
-- [Genetics and Adaptation](/biology/4-genetics-adaptation/), inheritance, DNA, and natural selection
+- [Metabolism](/biology/2-metabolism/), [enzymes](/glossary/), [respiration](/glossary/), and [photosynthesis](/glossary/)
+- [Multicellular Organisms](/biology/3-multicellular/), tissues, organ systems, and [homeostasis](/glossary/)
+- [Genetics and Adaptation](/biology/4-genetics-adaptation/), inheritance, DNA, and [natural selection](/glossary/)
 - [Evolution](/biology/5-evolution/), evidence for evolution, speciation, and classification
 
 ### Practice and Review
@@ -760,19 +760,19 @@ Higher Biology covers cell biology, metabolism, multicellular organisms, genetic
 
 ### Key Exam Focus
 
-Higher Biology requires you to describe, explain, and evaluate biological processes. The exam includes structured questions, data analysis, and extended-response questions. Diagrams and labelled drawings are frequently tested, practise drawing and annotating cell structures, enzyme action, and genetic crosses.
+Higher Biology requires you to describe, explain, and evaluate biological processes. The exam includes [structured questions](/glossary/), [data analysis](/glossary/), and extended-response questions. Diagrams and labelled drawings are frequently tested, practise drawing and annotating cell structures, enzyme action, and genetic crosses.
 
 ---
 
 ## Chemistry
 
-Higher Chemistry covers structure and bonding, heat and matter, acids and bases, organic chemistry, and analytical techniques. The subject requires fluency with calculations and a strong grasp of molecular-level reasoning.
+Higher Chemistry covers [structure and bonding](/glossary/), heat and matter, acids and bases, [organic chemistry](/glossary/), and [analytical techniques](/glossary/). The subject requires fluency with calculations and a strong grasp of molecular-level reasoning.
 
 ### Topic Notes
 
 - [Chemistry Overview](/chemistry/), course structure and assessment format
-- [Structure and Bonding](/chemistry/1-structure-bonding/), ionic, covalent, and metallic bonding, and intermolecular forces
-- [Heat and Matter](/chemistry/2-heat-matter/), energetics, kinetics, and equilibrium
+- [Structure and Bonding](/chemistry/1-structure-bonding/), ionic, covalent, and [metallic bonding](/glossary/), and [intermolecular forces](/glossary/)
+- [Heat and Matter](/chemistry/2-heat-matter/), energetics, [kinetics](/glossary/), and [equilibrium](/glossary/)
 - [Acids and Bases](/chemistry/3-acids-bases/), pH, titrations, and neutralisation reactions
 - [Organic Chemistry](/chemistry/4-organic/), hydrocarbons, alcohols, carboxylic acids, and functional groups
 - [Analytical Techniques](/chemistry/5-analytical/), chromatography, spectroscopy, and mass spectrometry
@@ -785,13 +785,13 @@ Higher Chemistry covers structure and bonding, heat and matter, acids and bases,
 
 ### Key Exam Focus
 
-Higher Chemistry emphasises calculation questions, enthalpy changes, equilibrium constants, and titration calculations. Practise working through numerical problems step by step, showing all working. The exam also tests your ability to interpret experimental data and draw conclusions from results.
+Higher Chemistry emphasises calculation questions, [enthalpy](/glossary/) changes, equilibrium constants, and titration calculations. Practise working through numerical problems step by step, showing all working. The exam also tests your ability to interpret experimental data and draw conclusions from results.
 
 ---
 
 ## Computer Science
 
-Higher Computer Science covers hardware, software, databases, algorithms, and networks. The course balances theoretical understanding with practical programming skills.
+Higher Computer Science covers [hardware](/glossary/), [software](/glossary/), databases, algorithms, and networks. The course balances theoretical understanding with practical programming skills.
 
 ### Topic Notes
 
@@ -799,8 +799,8 @@ Higher Computer Science covers hardware, software, databases, algorithms, and ne
 - [Hardware](/computer-science/1-hardware/), computer architecture, processors, and memory
 - [Software](/computer-science/2-software/), operating systems, utilities, and application software
 - [Databases](/computer-science/3-databases/), relational databases, SQL, and data modelling
-- [Algorithms](/computer-science/4-algorithms/), searching, sorting, complexity, and pseudocode
-- [Networks](/computer-science/5-networks/), network types, protocols, and security
+- [Algorithms](/computer-science/4-algorithms/), searching, sorting, complexity, and [pseudocode](/glossary/)
+- [Networks](/computer-science/5-networks/), [network](/glossary/) types, protocols, and security
 
 ### Practice and Review
 
@@ -810,22 +810,22 @@ Higher Computer Science covers hardware, software, databases, algorithms, and ne
 
 ### Key Exam Focus
 
-Higher Computer Science tests your ability to trace algorithms, write pseudocode, and design database schemas. The exam includes short-answer questions on theory and extended questions requiring you to design solutions to computational problems. Practise writing clear, structured pseudocode and drawing ER diagrams.
+Higher Computer Science tests your ability to trace algorithms, write pseudocode, and design [database](/glossary/) schemas. The exam includes short-answer questions on theory and extended questions requiring you to design solutions to computational problems. Practise writing clear, structured pseudocode and drawing ER diagrams.
 
 ---
 
 ## Mathematics
 
-Higher Mathematics covers algebra, trigonometry, calculus, vectors, and statistics. The course builds on National 5 Mathematics and introduces more abstract and analytical thinking.
+Higher Mathematics covers algebra, trigonometry, [calculus](/glossary/), vectors, and statistics. The course builds on [National 5](/glossary/) Mathematics and introduces more abstract and analytical thinking.
 
 ### Topic Notes
 
 - [Mathematics Overview](/maths/), course structure and assessment format
 - Algebra and Functions, polynomials, surds, indices, and functions
 - Trigonometry, trigonometric identities, equations, and the sine/cosine rules
-- Calculus, differentiation, integration, and applications
-- Vectors, vector operations, scalar product, and equations of lines
-- Statistics, data analysis, probability, and normal distribution
+- Calculus, [differentiation](/glossary/), [integration](/glossary/), and applications
+- Vectors, vector operations, [scalar product](/glossary/), and equations of lines
+- Statistics, data analysis, probability, and [normal distribution](/glossary/)
 
 ### Practice and Review
 
@@ -841,16 +841,16 @@ Higher Mathematics requires fluent algebraic manipulation and the ability to app
 
 ## Physics
 
-Higher Physics covers mechanics, dynamics and space, electricity, particles and waves, and waves and radiation. The subject combines conceptual understanding with mathematical application.
+Higher Physics covers mechanics, [dynamics](/glossary/) and space, electricity, particles and waves, and waves and radiation. The subject combines conceptual understanding with mathematical application.
 
 ### Topic Notes
 
 - [Physics Overview](/physics/), course structure and assessment format
 - [Mechanics](/physics/1-mechanics/), motion, forces, and energy
-- [Dynamics and Space](/physics/2-dynamics-space/), Newton's laws, gravitation, and orbital motion
+- [Dynamics and Space](/physics/2-dynamics-space/), [Newton's laws](/glossary/), gravitation, and orbital motion
 - [Electricity](/physics/3-electricity/), circuits, voltage, current, and resistance
-- [Particles and Waves](/physics/4-particles-waves/), quantum phenomena, wave properties, and diffraction
-- [Waves and Radiation](/physics/5-waves-radiation/), electromagnetic spectrum, nuclear physics, and radioactivity
+- [Particles and Waves](/physics/4-particles-waves/), [quantum phenomena](/glossary/), [wave properties](/glossary/), and diffraction
+- [Waves and Radiation](/physics/5-waves-radiation/), [electromagnetic spectrum](/glossary/), nuclear physics, and [radioactivity](/glossary/)
 
 ### Practice and Review
 
@@ -871,8 +871,8 @@ Preparing for Scottish Highers requires sustained effort across multiple subject
 ### Phase 1: Foundation (Months 1–4)
 
 - Study all topic notes for each subject, marking areas of uncertainty
-- Complete flashcards daily for active recall
-- Aim for one diagnostic quiz per subject per week
+- Complete flashcards daily for [active recall](/glossary/)
+- Aim for one [diagnostic quiz](/glossary/) per subject per week
 - Focus on understanding rather than memorisation
 
 ### Phase 2: Consolidation (Months 5–8)
@@ -884,8 +884,8 @@ Preparing for Scottish Highers requires sustained effort across multiple subject
 
 ### Phase 3: Exam Readiness (Months 9–12)
 
-- Focus almost entirely on practice questions and past papers
-- Analyse SQA marking instructions to understand what markers look for
+- Focus almost entirely on practice questions and [past papers](/glossary/)
+- Analyse SQA [marking instructions](/glossary/) to understand what markers look for
 - Do full-length timed papers under real conditions
 - Use flashcards to maintain recall on topics you already know well
 - Reserve the last two weeks for light revision and rest
@@ -933,11 +933,11 @@ The practice questions are modelled on SQA-style problems. They test the same co
 
 ### How often should I use the flashcards?
 
-Daily. Flashcards use spaced repetition, each time you get a card right, it appears less frequently. This is the most efficient way to retain factual knowledge. Spend 15–20 minutes each morning.
+Daily. Flashcards use [spaced repetition](/glossary/), each time you get a card right, it appears less frequently. This is the most efficient way to retain factual knowledge. Spend 15–20 minutes each morning.
 
 ### What is the difference between Higher and Advanced Higher?
 
-Higher is typically taken in S5 and is the standard qualification for university entry. Advanced Higher is taken in S6 and covers university-level content in more depth. Advanced Higher is closer to first-year university material and is valued by competitive university courses.
+Higher is typically taken in S5 and is the standard qualification for university entry. [Advanced Higher](/glossary/) is taken in S6 and covers university-level content in more depth. Advanced Higher is closer to first-year university material and is valued by competitive university courses.
 
 ### How do Highers compare to A-levels?
 
@@ -962,11 +962,11 @@ URL: https://highers.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Highers revision notes covering core subjects with detailed explanations, worked examples, practice problems, and flashcards.
+Highers [revision notes](/glossary/) covering core subjects with detailed explanations, worked examples, practice problems, and [flashcards](/glossary/).
 
 ## What This Site Covers
 
-Comprehensive Scottish Highers revision notes covering Biology, Chemistry, Physics, Mathematics, and Computer Science. Aligned with the SQA curriculum with detailed explanations, worked examples, and practice problems. Designed for efficient revision and exam preparation.
+Comprehensive [Scottish Highers](/glossary/) revision notes covering Biology, Chemistry, Physics, Mathematics, and Computer Science. Aligned with the SQA curriculum with detailed explanations, worked examples, and practice problems. Designed for efficient revision and exam preparation.
 
 ## Why This Matters
 
@@ -1012,17 +1012,17 @@ Scottish Highers are the primary qualifications for university entry in Scotland
 
 ## Common Mistakes
 
-**Ignoring the Scottish Qualifications Authority marking instructions:** Higher exams are marked against specific SQA instructions. Answering correctly but not in the expected format loses marks. Study past paper marking instructions to understand what examiners reward.
+**Ignoring the Scottish Qualifications Authority [marking instructions](/glossary/):** Higher exams are marked against specific SQA instructions. Answering correctly but not in the expected format loses marks. Study past paper marking instructions to understand what examiners reward.
 
 **Not using standard notation:** Scottish exams require standard mathematical and scientific notation. Inventing your own notation or using non-standard abbreviations may confuse examiners. Follow the notation used in your course materials.
 
-**Confusing Higher with Advanced Higher:** Higher and Advanced Higher have different content depth and assessment styles. Advanced Higher requires more independent study and deeper analysis. Do not assume preparation for one automatically prepares you for the other.
+**Confusing Higher with [Advanced Higher](/glossary/):** Higher and Advanced Higher have different content depth and assessment styles. Advanced Higher requires more independent study and deeper analysis. Do not assume preparation for one automatically prepares you for the other.
 
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ---
@@ -1041,7 +1041,7 @@ URL: https://highers.wyattau.com/intro/
 
 ## Scottish Highers and Advanced Highers
 
-Scottish Highers and Advanced Highers are the main qualifications taken by students in Scotland,
+[Scottish Highers](/glossary/) and Advanced Highers are the main qualifications taken by students in Scotland,
 between the ages of 16 and 18. They are administered by the **Scottish Qualifications Authority
 (SQA)** and are the standard entry requirements for Scottish universities, as well as Being widely
 recognised across the UK and internationally.
@@ -1060,18 +1060,18 @@ A-Levels in terms of difficulty and university entrance requirements, though the
 assessment differ.
 
 - Graded A, B, C, D (A being the highest)
-- Assessed by a combination of coursework (assignment) and a final SQA examination
+- Assessed by a combination of [coursework](/glossary/) (assignment) and a final SQA examination
 - Normally one academic year of study
 
 ### Advanced Higher
 
 studied in S6 (age 17-18). These are more specialised and go deeper into subject content Than
-highers. They are broadly comparable to first-year university level work.
+highers. They are broadly comparable to first-year university level [work](/glossary/).
 
 - Graded A, B, C, D
 - Significant coursework component (often a project or dissertation)
 - Excellent preparation for university study
-- Some universities offer direct entry into second year for students with strong Advanced Higher
+- Some universities offer direct entry into second year for students with strong [Advanced Higher](/glossary/)
   results
 
 ## Subjects Covered
@@ -1082,11 +1082,11 @@ These notes cover five key subjects at both Higher and Advanced Higher levels:
 
 | Subject          | Higher Focus                                         | Advanced Higher Focus                                      |
 | ---------------- | ---------------------------------------------------- | ---------------------------------------------------------- |
-| Mathematics      | Algebra, calculus, trigonometry, vectors             | Further calculus, differential equations, Maclaurin series |
+| Mathematics      | Algebra, [calculus](/glossary/), trigonometry, [vectors](/glossary/)             | Further calculus, differential equations, Maclaurin series |
 | Physics          | Mechanics, electricity, waves                        | Particles, quantum physics, fields                         |
-| Chemistry        | Bonding, organic chemistry, acids/bases              | Analytical methods, equilibrium, kinetics                  |
-| Biology          | Cell biology, multicellular organisms, life on Earth | Genetics, metabolism, biotechnology                        |
-| Computer Science | Software design, databases, web design               | Algorithms, data structures, functional programming        |
+| Chemistry        | Bonding, [organic chemistry](/glossary/), acids/bases              | Analytical methods, [equilibrium](/glossary/), [kinetics](/glossary/)                  |
+| Biology          | [Cell biology](/glossary/), [multicellular organisms](/glossary/), life on Earth | [Genetics](/glossary/), [metabolism](/glossary/), biotechnology                        |
+| Computer Science | [Software](/glossary/) design, databases, web design               | Algorithms, data structures, functional programming        |
 
 </div>
 
@@ -1101,7 +1101,7 @@ Advanced Higher subjects generally have:
 
 - A more substantial **project or dissertation** (often worth a significant proportion of the final
   mark)
-- An **external examination** with a greater emphasis on problem-solving and extended response
+- An **external examination** with a greater emphasis on problem-solving and [extended response](/glossary/)
 
 ## Using These Notes
 
@@ -1159,8 +1159,8 @@ This page includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Active Recall](/glossary/)**: Test yourself on the material rather than passively re-reading
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 
@@ -1253,7 +1253,7 @@ archaea, which have pseudopeptidoglycan or other cell wall compositions).
 **Nucleus:** Contains DNA, controls cell activities via gene expression. Surrounded by a double
 Membrane (nuclear envelope) with nuclear pores.
 
-**Mitochondria:** Site of aerobic respiration (Krebs cycle and oxidative phosphorylation). Has a
+**Mitochondria:** Site of aerobic [respiration](/glossary/) (Krebs cycle and oxidative phosphorylation). Has a
 Double membrane; inner membrane folded into cristae to increase surface area. Contains its own DNA
 (supports endosymbiotic theory).
 
@@ -1268,7 +1268,7 @@ ER and sends them to their destination.
 **Ribosomes:** Site of protein synthesis (translation). Can be free in the cytoplasm or bound to
 Rough ER.
 
-**Lysosomes:** Contain digestive enzymes for breaking down waste materials and cellular debris.
+**Lysosomes:** Contain digestive [enzymes](/glossary/) for breaking down waste materials and cellular debris.
 
 **Cell Membrane (Plasma Membrane):** Phospholipid bilayer with embedded proteins. Controls the
 Movement of substances in and out of the cell.
@@ -1392,7 +1392,7 @@ parent cell. It is used for growth, repair, and asexual reproduction.
 
 **Significance of mitosis:**
 
-- Growth of multicellular organisms
+- Growth of [multicellular organisms](/glossary/)
 - Repair of damaged tissue
 - Asexual reproduction
 - Maintains chromosome number (diploid)
@@ -1699,7 +1699,7 @@ The fluidity of the cell membrane is essential for its function:
 
 ## Review: The Cytoskeleton in Detail
 
-The cytoskeleton is a network of protein fibres that provides structural support, facilitates
+The cytoskeleton is a [network](/glossary/) of protein fibres that provides structural support, facilitates
 Intracellular transport, and enables cell movement and division.
 
 **Microtubules (25 nm):** Hollow tubes made of tubulin. They radiate from the centrosome and form
@@ -1758,7 +1758,7 @@ It maintains turgor pressure, stores water and dissolved substances, stores pigm
 Defensive compounds (toxins that deter herbivores). The vacuole is surrounded by a membrane called
 the tonoplast.
 
-**Chloroplasts:** The site of photosynthesis. They have a double membrane, internal thylakoid
+**Chloroplasts:** The site of [photosynthesis](/glossary/). They have a double membrane, internal thylakoid
 Membranes (stacked into grana), and stroma. Chloroplasts have their own DNA and ribosomes (70S),
 Supporting the endosymbiotic theory.
 
@@ -1835,7 +1835,7 @@ activation of thousands of glycogen phosphorylase molecules through the cascade.
 
 ## Review: The Endomembrane System
 
-The endomembrane system is a network of membranes and organelles that work together to modify,
+The endomembrane system is a network of membranes and organelles that [work](/glossary/) together to modify,
 Package, and transport lipids and proteins. It includes the nuclear envelope, endoplasmic reticulum,
 Golgi apparatus, vesicles, lysosomes, and the plasma membrane.
 
@@ -1888,7 +1888,7 @@ Provides structural support, regulates cell behaviour, and facilitates cell adhe
 
 **Integrins:** Transmembrane receptors that connect the ECM to the cytoskeleton inside the cell.
 They transmit mechanical signals and also participate in cell signalling, affecting cell growth,
-Migration, and differentiation.
+Migration, and [differentiation](/glossary/).
 
 **Worked Example: The role of the ECM in wound healing.**
 
@@ -1940,7 +1940,7 @@ Proteins because they have no nucleus.
 ## Review: Apoptosis -- Programmed Cell Death
 
 Apoptosis is a highly regulated process of programmed cell death that occurs as a normal part of
-development and tissue homeostasis. Unlike necrosis (accidental cell death), apoptosis is an orderly
+development and tissue [homeostasis](/glossary/). Unlike necrosis (accidental cell death), apoptosis is an orderly
 Process that does not cause inflammation.
 
 **Process of apoptosis:**
@@ -2430,7 +2430,7 @@ Organisms are classified into a hierarchical system:
 | Kingdom     | Cell type   | Organisation           | Nutrition                    |
 | ----------- | ----------- | ---------------------- | ---------------------------- |
 | Animalia    | Eukaryotic  | Multicellular          | Heterotrophic                |
-| Plantae     | Eukaryotic  | Multicellular          | Autotrophic (photosynthesis) |
+| Plantae     | Eukaryotic  | Multicellular          | Autotrophic ([photosynthesis](/glossary/)) |
 | Fungi       | Eukaryotic  | Multicellular (mostly) | Heterotrophic (absorption)   |
 | Protoctista | Eukaryotic  | Mostly unicellular     | Both                         |
 | Prokaryotae | Prokaryotic | Unicellular            | Various                      |
@@ -2520,7 +2520,7 @@ Cover.
 
 ### Evolution
 
-**Darwin's Theory of Natural Selection:**
+**Darwin's Theory of [Natural Selection](/glossary/):**
 
 1. Variation exists within populations
 2. More offspring are produced than can survive (competition)
@@ -2528,7 +2528,7 @@ Cover.
 4. These advantageous alleles are passed on to the next generation
 5. Over many generations, the frequency of advantageous alleles increases
 
-**Evidence for Evolution:**
+**Evidence for [Evolution](/glossary/):**
 
 - **Fossil record:** Shows gradual changes in species over time and transitional forms
 - **Comparative anatomy:** Homologous structures (same origin, different function, e.g., pentadactyl
@@ -2567,7 +2567,7 @@ Interbreed to produce fertile offspring.
 Fish).
 
 **Example:** The camel is adapted to desert life with: a hump for fat storage (energy and water from
-Metabolism), concentrated urine, wide feet for walking on sand, and long eyelashes to protect
+[Metabolism](/glossary/)), concentrated urine, wide feet for walking on sand, and long eyelashes to protect
 against sand.
 
 ---
@@ -2599,7 +2599,7 @@ against sand.
 **Ecological efficiency:** Only about 10% of energy is transferred between trophic levels. The rest
 Is lost as:
 
-- Heat from respiration
+- Heat from [respiration](/glossary/)
 - Undigested material (faeces)
 - Excretion (urine)
 - Not all biomass is consumed
@@ -2856,7 +2856,7 @@ Mutations. Over time, they become so different that they can no longer interbree
 Offspring.
 
 **Sympatric speciation:** Speciation occurs without geographical separation. This can happen through
-Polyploidy (common in plants, where a mistake in meiosis produces offspring with extra sets of
+Polyploidy (common in plants, where a mistake in meiosis produces offspring with [extra](/glossary/) sets of
 chromosomes, making them reproductively isolated from the parent population).
 
 **Reproductive isolation mechanisms:**
@@ -3187,7 +3187,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms [work](/glossary/) the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 
@@ -3290,7 +3290,7 @@ Semi-conservative replication.
 
 **Operon model (Jacob and Monod, 1961):**
 
-The **lac operon** in E. Coli controls the metabolism of lactose:
+The **lac operon** in E. Coli controls the [metabolism](/glossary/) of lactose:
 
 - **Structural genes:** lacZ (beta-galactosidase), lacY (permease), lacA (transacetylase)
 - **Promoter:** Where RNA polymerase binds
@@ -3307,7 +3307,7 @@ The **lac operon** in E. Coli controls the metabolism of lactose:
 - Lactose (allolactose) binds to the repressor, changing its shape
 - Repressor cannot bind to the operator
 - RNA polymerase transcribes the structural genes
-- Enzymes for lactose metabolism are produced
+- [Enzymes](/glossary/) for lactose metabolism are produced
 
 **Eukaryotic gene regulation:**
 
@@ -3477,7 +3477,7 @@ The null hypothesis is rejected.
 
 **Frameshift mutations:**
 
-- **Insertion:** Extra base added
+- **Insertion:** [Extra](/glossary/) base added
 - **Deletion:** Base removed
 - These shift the reading frame and have severe effects
 
@@ -3559,7 +3559,7 @@ Protein structures).
 
 **Hardy-Weinberg Principle:**
 
-For a population in equilibrium (no evolution):
+For a population in [equilibrium](/glossary/) (no [evolution](/glossary/)):
 
 $$
 p^2 + 2pq + q^2 = 1
@@ -3573,7 +3573,7 @@ Where $p$ = frequency of dominant allele, $q$ = frequency of recessive allele.
 - No mutations
 - No migration (no gene flow)
 - Random mating
-- No natural selection
+- No [natural selection](/glossary/)
 
 **Example:** In a population, 16% of individuals show the recessive phenotype. Find the allele
 Frequencies.
@@ -3715,7 +3715,7 @@ See the examples integrated throughout the sections above.
 
 ## Review: DNA Replication in Detail
 
-DNA replication is a complex process involving multiple enzymes that work together with high
+DNA replication is a complex process involving multiple enzymes that [work](/glossary/) together with high
 Fidelity.
 
 **Enzymes involved:**
@@ -4034,7 +4034,7 @@ A severe genetic disorder.
 
 ## Summary
 
-This topic covers the biological principles of genetics and adaptation, including key concepts,
+This topic covers the biological principles of [genetics](/glossary/) and adaptation, including key concepts,
 experimental evidence, and real-world applications.
 
 **Key concepts include:**
@@ -4065,7 +4065,7 @@ Biology is the study of living systems at every scale, from molecules to ecosyst
 ## Index
 URL: https://highers.wyattau.com/biology/1-cell-biology/
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Cell Biology feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If [Cell Biology](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Cell Biology
 
@@ -4120,7 +4120,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/biology/2-metabolism/
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read Metabolism, attempt the practice problems cold, and only then check the worked solutions.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Revision works best in one direction here: read [Metabolism](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
 
 # Metabolism
 
@@ -4230,7 +4230,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/biology/4-genetics-adaptation/
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Genetics Adaptation feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If [Genetics](/glossary/) Adaptation feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Genetics Adaptation
 
@@ -4248,7 +4248,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Work through Genetics Adaptation alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+[Work](/glossary/) through Genetics Adaptation alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -4303,7 +4303,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Use the diagnostic tests to find out whether Evolution needs another pass before your exam, rather than revising topics you have already mastered.
+Use the diagnostic tests to find out whether [Evolution](/glossary/) needs another pass before your exam, rather than revising topics you have already mastered.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -4406,8 +4406,8 @@ URL: https://highers.wyattau.com/biology/
 
 ## Scottish Highers Biology
 
-Higher Biology explores cell biology, metabolism, multicellular organisms, genetics, and evolution.
-The course emphasises scientific inquiry, data analysis, and understanding of biological systems at
+Higher Biology explores [cell biology](/glossary/), [metabolism](/glossary/), [multicellular organisms](/glossary/), [genetics](/glossary/), and [evolution](/glossary/).
+The course emphasises scientific inquiry, [data analysis](/glossary/), and understanding of biological systems at
 multiple scales.
 
 ## Topics
@@ -4420,7 +4420,7 @@ Cell structure, membrane transport, cell division, DNA replication, and protein 
 
 ### Metabolism & Survival
 
-Enzymes, respiration, metabolic pathways, homeostasis, and cellular energy.
+[Enzymes](/glossary/), [respiration](/glossary/), metabolic pathways, [homeostasis](/glossary/), and cellular energy.
 
 → **[Full notes](/biology/2-metabolism/metabolism/)**
 
@@ -4432,7 +4432,7 @@ Tissue organisation, plant and animal physiology, transport systems, and reprodu
 
 ### Genetics & Adaptation
 
-Mendelian genetics, mutations, natural selection, adaptation, and population genetics.
+Mendelian genetics, mutations, [natural selection](/glossary/), adaptation, and population genetics.
 
 → **[Full notes](/biology/4-genetics-adaptation/genetics-adaptation/)**
 
@@ -4450,19 +4450,19 @@ questions.
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -4499,7 +4499,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -4511,7 +4511,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -4552,7 +4552,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 
@@ -4593,7 +4593,7 @@ URL: https://highers.wyattau.com/biology/2-metabolism/metabolism/
 
 ### Enzymes
 
-**Enzymes** are biological catalysts that speed up biochemical reactions by lowering the activation
+**[Enzymes](/glossary/)** are biological catalysts that speed up biochemical reactions by lowering the activation
 Energy. They are globular proteins with a specific active site complementary in shape to the
 substrate.
 
@@ -4781,7 +4781,7 @@ $$
 
 ### Homeostasis
 
-**Homeostasis** is the maintenance of a constant internal environment despite changes in the
+**[Homeostasis](/glossary/)** is the maintenance of a constant internal environment despite changes in the
 External environment.
 
 **Key principles:**
@@ -4804,7 +4804,7 @@ External environment.
 - Vasoconstriction: Blood vessels near the skin constrict, reducing heat loss
 - Shivering: Muscle contractions generate heat
 - Piloerection: Fur stands up to trap air (insulation)
-- Brown fat metabolism: Non-shivering thermogenesis
+- Brown fat [metabolism](/glossary/): Non-shivering thermogenesis
 
 **The thermoregulatory centre** is in the hypothalamus. It receives input from thermoreceptors in
 The skin and in the hypothalamus itself.
@@ -4932,7 +4932,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
    glucose, showing the contribution from each stage.
 
 3. Explain how the structure of the mitochondrion is adapted for its function in aerobic
-   respiration.
+   [respiration](/glossary/).
 
 4. Describe the role of ADH in osmoregulation and explain what happens when a person drinks a large
    volume of water.
@@ -4943,7 +4943,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 6. Explain the principle of negative feedback using thermoregulation as an example.
 
 7. Draw and label a Lineweaver-Burk plot showing the effect of a competitive inhibitor on enzyme
-   kinetics.
+   [kinetics](/glossary/).
 
 8. Explain the role of the loop of Henle in producing concentrated urine in desert animals.
 
@@ -4971,7 +4971,7 @@ A person drinks 2 litres of water. What happens to their blood osmolarity and AD
 17. Explain how the countercurrent multiplier in the loop of Henle creates a concentration gradient
     in the kidney medulla.
 
-18. Compare and contrast the light-dependent and light-independent reactions of photosynthesis.
+18. Compare and contrast the light-dependent and light-independent reactions of [photosynthesis](/glossary/).
 
 19. Describe the role of cytokines in the immune response and explain how they coordinate the
     activities of different immune cells.
@@ -5084,7 +5084,7 @@ sufficient ATP.
 
 ## Review: The Immune Response -- Vaccination
 
-**How vaccines work:**
+**How vaccines [work](/glossary/):**
 
 A vaccine introduces an antigen (or a weakened/inactivated pathogen) into the body without causing
 Disease. This triggers the primary immune response, producing memory B cells and memory T cells.
@@ -5399,7 +5399,7 @@ Types.
 
 </div>
 
-**Cell differentiation:** The process by which cells become specialised. All body cells have the
+**Cell [differentiation](/glossary/):** The process by which cells become specialised. All body cells have the
 Same genes, but different genes are switched on (expressed) or off in different cell types.
 
 **Transcription factors** and **epigenetic modifications** (e.g., DNA methylation, histone
@@ -5504,7 +5504,7 @@ A **synapse** is the junction between two neurones or between a neurone and an e
 4. Neurotransmitter is released into the synaptic cleft
 5. Neurotransmitter binds to receptors on the postsynaptic membrane
 6. Ion channels open, causing depolarisation (excitatory) or hyperpolarisation (inhibitory)
-7. Neurotransmitter is broken down by enzymes or reabsorbed (recycled)
+7. Neurotransmitter is broken down by [enzymes](/glossary/) or reabsorbed (recycled)
 
 **Example:** Acetylcholine is a common excitatory neurotransmitter. It is broken down by
 Acetylcholinesterase in the synaptic cleft.
@@ -5545,7 +5545,7 @@ bloodstream.
 | Adrenaline | Adrenal medulla        | Fight or flight response      |
 | Insulin    | Pancreas (beta cells)  | Lowers blood glucose          |
 | Glucagon   | Pancreas (alpha cells) | Raises blood glucose          |
-| Thyroxine  | Thyroid                | Regulates metabolism          |
+| Thyroxine  | Thyroid                | Regulates [metabolism](/glossary/)          |
 | ADH        | Posterior pituitary    | Water reabsorption in kidneys |
 | FSH/LH     | Anterior pituitary     | Reproductive cycle            |
 
@@ -5563,7 +5563,7 @@ bloodstream.
 
 - Glycogenesis (glucose to glycogen in liver and muscle)
 - Increased glucose uptake by cells
-- Increased respiration
+- Increased [respiration](/glossary/)
 
 1. Blood glucose falls to normal
 
@@ -5632,7 +5632,7 @@ $$
 
 - Large surface area (millions of alveoli)
 - Thin walls (one cell thick)
-- Dense capillary network
+- Dense capillary [network](/glossary/)
 - Moist surface for gas dissolution
 - Maintained concentration gradient by blood flow and ventilation
 
@@ -5718,7 +5718,7 @@ lacteal (for fatty acids and glycerol).
 4. A person has a stroke volume of $80 \mathrm{ mL}$ and a heart rate of $65 \mathrm{ bpm}$. Calculate
    the cardiac output.
 
-5. Describe how insulin and glucagon work together to maintain blood glucose homeostasis.
+5. Describe how insulin and glucagon [work](/glossary/) together to maintain blood glucose [homeostasis](/glossary/).
 
 6. Explain how alveoli are adapted for efficient gas exchange, referring to Fick's Law.
 
@@ -6100,7 +6100,7 @@ shortening the sarcomere. The process:
 3. Calcium ions are released from the sarcoplasmic reticulum.
 4. Calcium binds to troponin, which moves tropomyosin away from the myosin-binding sites on actin.
 5. Myosin heads bind to actin, forming cross-bridges.
-6. The myosin heads undergo a power stroke, pulling the actin filaments towards the centre of the
+6. The myosin heads undergo a [power](/glossary/) stroke, pulling the actin filaments towards the centre of the
    sarcomere.
 7. ATP binds to the myosin heads, causing them to detach from actin.
 8. ATP is hydrolysed, re-cocking the myosin heads for another cycle.
@@ -6226,13 +6226,13 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Mixing up dominant and recessive alleles:** Dominant alleles are expressed in heterozygotes (Aa). Recessive alleles are expressed only in homozygotes (aa). A common error is assuming dominant = common and recessive = rare, dominance is about expression, not frequency.
 
-**Forgetting to include units in biological calculations:** Rate of reaction, magnification, and population genetics calculations all require units. Omitting units (e.g., "magnification is 400" instead of "400x") loses marks even if the number is correct.
+**Forgetting to include units in biological calculations:** Rate of reaction, magnification, and population [genetics](/glossary/) calculations all require units. Omitting units (e.g., "magnification is 400" instead of "400x") loses marks even if the number is correct.
 
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## See also
@@ -6323,7 +6323,7 @@ $\mathrm{H_3\mathrm{PO_4}}$.
 | Property              | Strong acid     | Weak acid                             |
 | --------------------- | --------------- | ------------------------------------- |
 | Dissociation          | Complete        | Partial                               |
-| Equilibrium           | Not established | Dynamic equilibrium                   |
+| [Equilibrium](/glossary/)           | Not established | Dynamic equilibrium                   |
 | pH at 0.1 M           | 1.0             | Approximately 2.9                     |
 | Conductivity          | High            | Lower                                 |
 | Reaction rate with Mg | Faster          | Slower (same at same $[\mathrm{H^+]}$) |
@@ -7447,7 +7447,7 @@ Proton NMR provides information about the hydrogen environments in a molecule.
 **Key features of an NMR spectrum:**
 
 1. **Number of signals:** Equals the number of different proton environments
-2. **Integration (area under peak):** Proportional to the number of protons in that environment
+2. **[Integration](/glossary/) (area under peak):** Proportional to the number of protons in that environment
 3. **Splitting (multiplicity):** Given by the $n + 1$ rule (a signal is split into $n + 1$ peaks by
    $n$ neighbouring protons)
 
@@ -7532,7 +7532,7 @@ of concentration $c$ and path length $l$ contains $c \times l$ moles per unit ar
 $c$ or $l$ doubles the number of absorbers and hence the absorbance. The proportionality constant is
 the molar absorptivity $\varepsilon$ Which depends on the substance and wavelength.
 
-**Applications:** Determining concentrations, following reaction kinetics, identifying conjugated
+**Applications:** Determining concentrations, following reaction [kinetics](/glossary/), identifying conjugated
 Systems.
 
 **Worked Example 7:** A solution of a compound with
@@ -8603,7 +8603,7 @@ URL: https://highers.wyattau.com/chemistry/2-heat-matter/heat-matter/
 
 ### Enthalpy Changes
 
-**Enthalpy ($H$):** The heat content of a system at constant pressure.
+**[Enthalpy](/glossary/) ($H$):** The heat content of a system at constant pressure.
 
 **Standard enthalpy change of reaction ($\Delta H_r^\circ$):** The enthalpy change when molar
 Quantities of reactants as stated in the equation react under standard conditions (298 K, 100 kPa).
@@ -8771,7 +8771,7 @@ $$
 ### Dynamic Equilibrium
 
 In a **reversible reaction**, when the rate of the forward reaction equals the rate of the reverse
-Reaction, the system is at **dynamic equilibrium**.
+Reaction, the system is at **dynamic [equilibrium](/glossary/)**.
 
 $$
 aA + bB \rightleftharpoons cC + dD
@@ -9465,7 +9465,7 @@ rate order cannot be predicted from the stoichiometry.
 
 <div class="table-wrap">
 
-| Aspect             | Thermodynamics (Equilibrium)           | Kinetics (Rate)                       |
+| Aspect             | Thermodynamics (Equilibrium)           | [Kinetics](/glossary/) (Rate)                       |
 | ------------------ | -------------------------------------- | ------------------------------------- |
 | What it predicts   | Whether a reaction CAN occur           | How FAST a reaction occurs            |
 | Key equation       | $\Delta G^\circ = -RT\ln K$            | $\mathrm{Rate} = k[A]^m[B]^n$          |
@@ -9631,7 +9631,7 @@ Chemistry explains how atoms combine to form the substances that make up everyth
 ## Index
 URL: https://highers.wyattau.com/chemistry/1-structure-bonding/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Use the diagnostic tests to find out whether Structure Bonding needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). Use the diagnostic tests to find out whether Structure Bonding needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Structure Bonding
 
@@ -9686,7 +9686,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/chemistry/2-heat-matter/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Heat Matter
 
@@ -9741,7 +9741,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/chemistry/3-acids-bases/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). [Work](/glossary/) through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
 # Acids Bases
 
@@ -9796,7 +9796,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/chemistry/4-organic/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
 
 # Organic
 
@@ -9851,7 +9851,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/chemistry/5-analytical/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Analytical, attempt the practice problems cold, and only then check the worked solutions.
+This section covers fundamental chemical principles, from atomic [structure and bonding](/glossary/) to reaction [kinetics](/glossary/) and [equilibrium](/glossary/). Revision works best in one direction here: read Analytical, attempt the practice problems cold, and only then check the worked solutions.
 
 # Analytical
 
@@ -9973,14 +9973,14 @@ URL: https://highers.wyattau.com/chemistry/
 ## Scottish Highers Chemistry
 
 Higher Chemistry covers chemical reactions, bonding, energy changes, acids and bases, organic
-chemistry, and analytical techniques. The course builds on National 5 knowledge with greater depth
+chemistry, and [analytical techniques](/glossary/). The course builds on [National 5](/glossary/) knowledge with greater depth
 and mathematical content.
 
 ## Topics
 
 ### Chemical Reactions & Bonding
 
-Chemical bonding, intermolecular forces, reaction rates, equilibrium, and enthalpy changes.
+Chemical bonding, [intermolecular forces](/glossary/), reaction rates, [equilibrium](/glossary/), and [enthalpy](/glossary/) changes.
 
 → **[Full notes](/chemistry/1-structure-bonding/structure-bonding/)**
 
@@ -10011,24 +10011,24 @@ Chromatography, spectroscopy, volumetric analysis, and instrumental methods.
 ## Study Tips
 
 Practise balancing equations and calculating molar quantities until they are second nature. For
-organic chemistry, learn the functional group reactions systematically. SQA often tests real-world
+[organic chemistry](/glossary/), learn the functional group reactions systematically. SQA often tests real-world
 applications.
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -10065,7 +10065,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -10077,7 +10077,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -10118,7 +10118,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 
@@ -10896,7 +10896,7 @@ For $\mathrm{C_3\mathrm{H_6\mathrm{O}}}$ ($M_r = 58$):
 ### $^1\mathrm{H}$ NMR
 
 - Number of signals: different proton environments
-- Integration: relative number of protons
+- [Integration](/glossary/): relative number of protons
 - Splitting: $n + 1$ rule
 
 **Worked Example 19:** Predict the $^1\mathrm{H}$ NMR spectrum of propanone
@@ -11125,7 +11125,7 @@ D. 1s2 2s2 2p6 3s2 3p5 4s2; Period 4, Group 17.',
 A. First ionisation energy generally increases across the period; the slight decrease between Mg and Al occurs because the outermost electron in Al is in the 3p subshell which is higher in energy and more shielded than the 3s electron in Mg.
 B. First ionisation energy generally decreases across the period; the slight decrease between Mg and Al occurs because Al has a smaller nuclear charge than Mg.
 C. First ionisation energy remains constant across the period; the slight decrease between Mg and Al is due to random nuclear variations in the p-block elements.
-D. First ionisation energy generally increases across the period; the slight decrease between Mg and Al occurs because Mg has additional d-electrons that provide extra shielding.',
+D. First ionisation energy generally increases across the period; the slight decrease between Mg and Al occurs because Mg has additional d-electrons that provide [extra](/glossary/) shielding.',
 
 <details>
 <summary>Show answer, A</summary>
@@ -11166,7 +11166,7 @@ D. NH3 is linear with two N-H bonds on opposite sides of the nitrogen atom, and 
 
 ### Chemical Reactions and Enthalpy
 
-**Q5. Using Hess's law, the enthalpy change of a reaction can be determined indirectly. Which statement correctly describes Hess's law and how it is applied?**
+**Q5. Using Hess's law, the [enthalpy](/glossary/) change of a reaction can be determined indirectly. Which statement correctly describes Hess's law and how it is applied?**
 
 A. The total enthalpy change of a reaction is independent of the route taken from reactants to products; by manipulating known enthalpy changes of related reactions (reversing signs and multiplying), the unknown enthalpy can be calculated.
 B. The enthalpy change of a reaction depends on the number of steps taken; more steps result in a larger enthalpy change that must be divided equally among all steps.', &quot;Hess's law only applies to reactions involving gases; enthalpy changes for reactions in solution cannot be determined using this method.&quot;, 'The enthalpy change of a forward reaction is exactly double the enthalpy change of the reverse reaction at all temperatures and pressures.',
@@ -11262,7 +11262,7 @@ D. An absorption at 2500-3000 cm-1 indicates an O-H bond; hydrogen bonding shift
 
 ## Common Mistakes
 
-**Confusing exothermic and endothermic ΔH signs:** Exothermic reactions release heat (ΔH < 0, negative sign). Endothermic reactions absorb heat (ΔH > 0, positive sign). Mixing up the signs leads to wrong predictions about temperature changes and equilibrium shifts.
+**Confusing exothermic and endothermic ΔH signs:** Exothermic reactions release heat (ΔH < 0, negative sign). Endothermic reactions absorb heat (ΔH > 0, positive sign). Mixing up the signs leads to wrong predictions about temperature changes and [equilibrium](/glossary/) shifts.
 
 **Using the wrong electrode conventions in electrochemistry:** At the cathode, reduction occurs (gains electrons). At the anode, oxidation occurs (loses electrons). The convention is the same for both galvanic and electrolytic cells, the electrode names are fixed by the reaction type, not the cell type.
 
@@ -11334,7 +11334,7 @@ URL: https://highers.wyattau.com/chemistry/1-structure-bonding/structure-bonding
 
 ### Types of Bonding
 
-**Ionic Bonding:**
+**[Ionic Bonding](/glossary/):**
 
 The electrostatic attraction between oppositely charged ions formed by electron transfer. Occurs
 between metals (Groups 1, 2) and non-metals (Groups 6, 7).
@@ -11363,7 +11363,7 @@ Transferred from calcium (crosses) to one electron each accepted by two fluorine
 resulting $\mathrm{Ca^{2+}}$ and two $\mathrm{F^-}$ ions are held together by electrostatic attraction
 in a giant ionic lattice.
 
-**Covalent Bonding:**
+**[Covalent Bonding](/glossary/):**
 
 A shared pair of electrons between two atoms. Covalent bonds can be single, double, or triple.
 
@@ -11381,7 +11381,7 @@ Shell. Each hydrogen ($Z = 1$) contributes one electron. Two single covalent bon
 consisting of one shared pair. The shape predicted by VSEPR is bent (two bonding pairs and two lone
 Pairs on sulfur).
 
-**Metallic Bonding:**
+**[Metallic Bonding](/glossary/):**
 
 Positive metal ions in a "sea" of delocalised electrons.
 
@@ -11538,7 +11538,7 @@ has Stronger London forces due to more electrons, hydrogen bonding in water domi
 
 ### Bond Enthalpy
 
-**Bond enthalpy** is the energy required to break one mole of a particular bond in the gaseous state
+**Bond [enthalpy](/glossary/)** is the energy required to break one mole of a particular bond in the gaseous state
 (endothermic).
 
 **Average bond enthalpies** are used because bond enthalpies vary slightly depending on the
@@ -11905,7 +11905,7 @@ $$
 
 ### Polarising Power and Covalent Character
 
-Small, highly charged cations have high polarising power. Large, highly charged anions are
+Small, highly charged cations have high polarising [power](/glossary/). Large, highly charged anions are
 polarised. When polarisation is significant, the ionic bond acquires covalent character.
 
 **Fajans' Rules:**
@@ -12054,7 +12054,7 @@ polar.
 ### Diamond
 
 Each carbon atom in diamond is covalently bonded to four other carbon atoms in a tetrahedral
-Arrangement, forming a rigid three-dimensional network. Every C-C bond is a strong sigma bond.
+Arrangement, forming a rigid three-dimensional [network](/glossary/). Every C-C bond is a strong sigma bond.
 
 **Properties explained:**
 
@@ -12298,7 +12298,7 @@ URL: https://highers.wyattau.com/computer-science/4-algorithms/algorithms/
 
 ### Big O Notation
 
-Big O notation describes the upper bound of an algorithm"s time or space complexity as the input
+Big O notation describes the upper bound of an [algorithm](/glossary/)"s time or space complexity as the input
 Size grows.
 
 <div class="table-wrap">
@@ -12349,7 +12349,7 @@ Size grows.
 Repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the
 wrong order.
 
-**Pseudocode:**
+**[Pseudocode](/glossary/):**
 
 ```
 PROCEDURE bubble_sort(array)
@@ -12585,7 +12585,7 @@ and a reference to the next node.
 
 **Advantages over arrays:** Dynamic size, efficient insertion and deletion.
 
-**Disadvantages:** No random access, extra memory for pointers.
+**Disadvantages:** No random access, [extra](/glossary/) memory for pointers.
 
 **Python implementation:**
 
@@ -13070,8 +13070,8 @@ programming, and requires both theoretical knowledge and hands-on practice.
 ## Cross-References
 
 - **[Site Home](/):** Main landing page for Higher notes.
-- **[Biology](/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ---
@@ -13106,11 +13106,11 @@ URL: https://highers.wyattau.com/computer-science/3-databases/databases/
 - Multiple related tables
 - Minimise redundancy through normalisation
 - Support concurrent access, security, integrity
-- Query using SQL (Structured Query Language)
+- Query using [SQL (Structured Query Language)](/glossary/)
 
 <div class="table-wrap">
 
-| Feature           | Flat File           | Relational Database         |
+| Feature           | Flat File           | Relational [Database](/glossary/)         |
 | ----------------- | ------------------- | --------------------------- |
 | Tables            | Single              | Multiple, related           |
 | Redundancy        | High                | Minimised by normalisation  |
@@ -13126,7 +13126,7 @@ URL: https://highers.wyattau.com/computer-science/3-databases/databases/
 
 **Entity:** A thing of interest (e.g., Student, Course).
 
-**Attribute:** A property of an entity (e.g., student name, course code).
+**Attribute:** A property of an entity (e.g., student name, [course code](/glossary/)).
 
 **Relation (Table):** A set of tuples (rows) with the same attributes (columns).
 
@@ -13575,7 +13575,7 @@ BEGIN
 END;
 ```
 
-**Benefits:** Improved performance (pre-compiled), reduced network traffic, code reuse, security
+**Benefits:** Improved performance (pre-compiled), reduced [network](/glossary/) traffic, code reuse, security
 (controls data access).
 
 ### SQL Injection Prevention in Detail
@@ -13873,7 +13873,7 @@ See the examples integrated throughout the sections above.
 
 ## Cross-References
 
-- [Software](/computer-science/2-software/software/) covers the software engineering principles used to design and implement database systems.
+- [Software](/computer-science/2-software/software/) covers the [software](/glossary/) engineering principles used to design and implement database systems.
 - [Hardware](https://leaving-cert.wyattau.com/computer-science/1-hardware/hardware/) explains the storage and processing architecture that determines database performance characteristics.
 - [Algorithms](/computer-science/4-algorithms/algorithms/) provides the sorting, searching, and graph algorithms used in database query optimisation.
 
@@ -14612,7 +14612,7 @@ because the human eye cannot perceive small differences in colour or detail.
 
 **Components:**
 
-- **CPU (Central Processing Unit):** ALU, Control Unit, Registers
+- **[CPU (Central Processing Unit)](/glossary/):** ALU, Control Unit, Registers
 - **Memory (RAM):** Stores data and instructions
 - **Input devices:** Send data to the computer
 - **Output devices:** Receive data from the computer
@@ -14629,7 +14629,7 @@ Sequentially by the CPU.
 | ----------- | --------------------------------- | --------------------------------------------- |
 | Memory      | Shared for data and instructions  | Separate data and instruction memory          |
 | Bus         | Single bus                        | Separate buses                                |
-| Simplicity  | Simpler hardware                  | More complex hardware                         |
+| Simplicity  | Simpler [hardware](/glossary/)                  | More complex hardware                         |
 | Performance | Bottleneck when fetching and data | Can fetch instruction and data simultaneously |
 | Use         | Most general-purpose computers    | DSP, some microcontrollers                    |
 
@@ -14793,7 +14793,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 
 ### Operating Systems
 
-**Functions of an operating system:**
+**Functions of an [operating system](/glossary/):**
 
 - **Process management:** Allocates CPU time, schedules processes
 - **Memory management:** Allocates memory to processes, virtual memory
@@ -14810,7 +14810,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 | --------- | ----------------------------- | --------------------- |
 | Desktop   | Personal use, multitasking    | Windows, macOS, Linux |
 | Mobile    | Touch-optimized, app-based    | iOS, Android          |
-| Server    | Network services, high uptime | Windows Server, Linux |
+| Server    | [Network](/glossary/) services, high uptime | Windows Server, Linux |
 | Real-time | Guaranteed response times     | VxWorks, FreeRTOS     |
 | Embedded  | Limited resources, dedicated  | Car ECU, smart TV     |
 
@@ -14834,7 +14834,7 @@ $2 \times 10^9 \times 4 = 8 \times 10^9$ bytes/second = 8 GB/s.
 
 <div class="table-wrap">
 
-| Algorithm                | Description                                            | Fairness |
+| [Algorithm](/glossary/)                | Description                                            | Fairness |
 | ------------------------ | ------------------------------------------------------ | -------- |
 | Round-robin              | Each process gets a fixed time slice in turn           | High     |
 | Priority-based           | Higher-priority processes get CPU time first           | Low      |
@@ -14870,9 +14870,9 @@ system Spends more time swapping pages than executing instructions.
 
 </div>
 
-**RAM (Random Access Memory):** When you open a program, it is loaded from secondary storage into
-RAM because RAM is much faster. When you save your work, it is copied from RAM to secondary storage
-so it persists after power off.
+**[RAM (Random Access Memory)](/glossary/):** When you open a program, it is loaded from secondary storage into
+RAM because RAM is much faster. When you save your [work](/glossary/), it is copied from RAM to secondary storage
+so it persists after [power](/glossary/) off.
 
 **ROM (Read Only Memory):** Contains the BIOS/UEFI, which is the first code the CPU executes when
 The computer is powered on. The BIOS initialises hardware and loads the operating system from disk
@@ -14916,7 +14916,7 @@ into RAM.
 
 - A photographer storing thousands of RAW images needs high capacity (HDD or cloud).
 - A video editor needs fast read/write speeds (SSD).
-- A student backing up coursework needs portability (USB flash drive).
+- A student backing up [coursework](/glossary/) needs portability (USB flash drive).
 - A business sharing files across offices needs cloud storage with collaboration features.
 
 **HDD vs SSD in detail:**
@@ -14957,7 +14957,7 @@ Pacemakers, smart thermostats.
 | Feature                | Embedded System       | General-Purpose Computer  |
 | ---------------------- | --------------------- | ------------------------- |
 | Purpose                | Single, specific task | Multiple tasks            |
-| Software               | Fixed (in ROM/flash)  | Changeable (install apps) |
+| [Software](/glossary/)               | Fixed (in ROM/flash)  | Changeable (install apps) |
 | User interface         | Minimal or none       | Full GUI                  |
 | Processing power       | Limited               | High                      |
 | Real-time requirements | Often required        | Not required              |
@@ -15150,7 +15150,7 @@ implementation, and key applications.
 ## Index
 URL: https://highers.wyattau.com/computer-science/1-hardware/
 
-This section covers computational thinking, data structures, algorithms, and systems. If Hardware feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, algorithms, and systems. If [Hardware](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Hardware
 
@@ -15205,7 +15205,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/computer-science/2-software/
 
-This section covers computational thinking, data structures, algorithms, and systems. If Software feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, algorithms, and systems. If [Software](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Software
 
@@ -15315,7 +15315,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/computer-science/4-algorithms/
 
-This section covers computational thinking, data structures, algorithms, and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+This section covers computational thinking, data structures, algorithms, and systems. [Work](/glossary/) through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
 # Algorithms
 
@@ -15388,7 +15388,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Study Approach
 
-Work through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+[Work](/glossary/) through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -15491,7 +15491,7 @@ URL: https://highers.wyattau.com/computer-science/
 
 ## Scottish Highers Computer Science
 
-Higher Computer Science covers hardware, software development, databases, algorithms, and web
+Higher Computer Science covers [hardware](/glossary/), [software](/glossary/) development, databases, algorithms, and web
 technologies. The course combines theoretical understanding with practical programming and system
 design skills.
 
@@ -15517,7 +15517,7 @@ Relational databases, SQL, normalisation, entity-relationship modelling, and dat
 
 ### Algorithms & Data Structures
 
-Searching, sorting, complexity analysis, abstract data types, and algorithm design.
+Searching, sorting, complexity analysis, abstract data types, and [algorithm](/glossary/) design.
 
 → **[Full notes](/computer-science/4-algorithms/algorithms/)**
 
@@ -15529,24 +15529,24 @@ HTML, CSS, JavaScript, web architecture, HTTP, and client-server model.
 
 ## Study Tips
 
-Practise writing pseudocode and tracing algorithms by hand. For the assignment, start early and
+Practise writing [pseudocode](/glossary/) and tracing algorithms by hand. For the assignment, start early and
 document your development process thoroughly. Understand both the how and why of each concept.
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -15559,7 +15559,7 @@ most recent SQA documentation for definitive syllabus and assessment requirement
 
 ## Intuition
 
-Computer science at Higher level is like learning both the theory and practice of engineering -- you must understand the principles (algorithms, data structures, networking) and apply them (programming, system design). The course spans the full stack: from the physics of silicon (hardware) to the logic of code (software) to the architecture of distributed systems (networks). The key to success is not memorising facts but understanding relationships: how does the choice of data structure affect algorithm performance? How does the network topology affect security? Everything is connected.
+Computer science at Higher level is like learning both the theory and practice of engineering -- you must understand the principles (algorithms, data structures, networking) and apply them (programming, system design). The course spans the full stack: from the physics of silicon (hardware) to the logic of code (software) to the architecture of distributed systems (networks). The key to success is not memorising facts but understanding relationships: how does the choice of data structure affect algorithm performance? How does the [network](/glossary/) topology affect security? Everything is connected.
 
 ## Worked Examples
 
@@ -15587,7 +15587,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -15599,7 +15599,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -15640,7 +15640,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 
@@ -15686,7 +15686,7 @@ URL: https://highers.wyattau.com/computer-science/5-networks/networks/
 **DNS resolution steps:**
 
 1. Browser checks its own cache
-2. Operating system checks its DNS cache
+2. [Operating system](/glossary/) checks its DNS cache
 3. Query sent to the recursive DNS resolver (ISP)
 4. Root name server returns TLD server (e.g., .com)
 5. TLD server returns authoritative name server
@@ -16488,7 +16488,7 @@ D. 3.2 billion cycles per second; one cycle takes approximately 3.125 nanosecond
 
 ### Software: Operating Systems and Utilities
 
-**Q3. Which function of an operating system manages the allocation of CPU time to different processes and ensures that each process receives a fair share of processing time?**
+**Q3. Which function of an [operating system](/glossary/) manages the allocation of CPU time to different processes and ensures that each process receives a fair share of processing time?**
 
 A. Process scheduling, which uses algorithms such as round-robin or priority-based scheduling to allocate CPU time slices to processes in the ready queue.
 B. Memory management, which assigns RAM addresses to running programs and handles virtual memory allocation.
@@ -16502,9 +16502,9 @@ D. Device management, which controls communication between the CPU and periphera
 
 </details>
 
-**Q4. What is the primary difference between system software and application software, and which of the following correctly classifies a disk defragmenter?**
+**Q4. What is the primary difference between system [software](/glossary/) and application software, and which of the following correctly classifies a disk defragmenter?**
 
-A. System software manages hardware and provides a platform for other software; application software performs tasks for the user. A disk defragmenter is a system utility, which is a type of system software.
+A. System software manages [hardware](/glossary/) and provides a platform for other software; application software performs tasks for the user. A disk defragmenter is a system utility, which is a type of system software.
 B. System software performs user-facing tasks; application software manages hardware. A disk defragmenter is application software.
 C. System software is written in high-level languages; application software is written in machine code. A disk defragmenter is application software.
 D. System software can only run on one type of computer; application software is portable across all platforms. A disk defragmenter is neither system nor application software.
@@ -16512,7 +16512,7 @@ D. System software can only run on one type of computer; application software is
 <details>
 <summary>Show answer, A</summary>
 
-**Answer: A**, System software manages and controls the hardware components of a computer and provides a platform upon which application software can run. Examples include operating systems, compilers, interpreters, and system utilities. Application software is designed to perform specific tasks for end users, such as word processors, web browsers, and games. A disk defragmenter is a system utility -- it reorganises fragmented data on a hard disk to improve read/write performance. System utilities are a subset of system software, so the disk defragmenter is classified as system software. Understanding this distinction is important for organising software categories in the Scottish Highers curriculum."
+**Answer: A**, System software manages and controls the hardware components of a computer and provides a platform upon which application software can run. Examples include operating systems, compilers, interpreters, and system utilities. Application software is designed to perform specific tasks for end users, such as word processors, web browsers, and games. A disk defragmenter is a system utility -- it reorganises fragmented data on a hard disk to improve read/write performance. System utilities are a subset of system software, so the disk defragmenter is classified as system software. Understanding this distinction is important for organising software categories in the [Scottish Highers](/glossary/) curriculum."
 
 </details>
 
@@ -16548,7 +16548,7 @@ D. SHOW firstName FROM students WHERE subject EQUALS 'Mathematics' AND score GRE
 
 ### Algorithms: Big O Notation, Searching, and Sorting
 
-**Q7. What is the time complexity of binary search on a sorted array of n elements, and what precondition must be met for binary search to work correctly?**
+**Q7. What is the time complexity of binary search on a sorted array of n elements, and what precondition must be met for binary search to [work](/glossary/) correctly?**
 
 A. Time complexity is O(log n), and the array must be sorted before binary search can be applied.
 B. Time complexity is O(n), and the array must be sorted before binary search can be applied.
@@ -16562,7 +16562,7 @@ D. Time complexity is O(n log n), and the array must be sorted before binary sea
 
 </details>
 
-**Q8. Which sorting algorithm has an average time complexity of O(n log n) but can degrade to O(n squared) in the worst case, and what causes this worst-case performance?**
+**Q8. Which sorting [algorithm](/glossary/) has an average time complexity of O(n log n) but can degrade to O(n squared) in the worst case, and what causes this worst-case performance?**
 
 A. Quick sort; worst case occurs when the pivot selection consistently results in the most unbalanced partitions, such as when the array is already sorted and the first element is always chosen as pivot.
 B. Merge sort; worst case occurs when the array contains duplicate elements that cannot be properly compared during the merge phase.
@@ -16582,7 +16582,7 @@ D. Insertion sort; worst case occurs when the array is already sorted and the al
 
 A. The Internet layer, where the IP (Internet Protocol) handles logical addressing and routing of packets between source and destination across multiple networks.
 B. The Transport layer, where TCP handles routing of packets between different networks using port numbers.
-C. The Network Access layer, where Ethernet handles logical addressing and inter-network routing using MAC addresses.
+C. The [Network](/glossary/) Access layer, where Ethernet handles logical addressing and inter-network routing using MAC addresses.
 D. The Application layer, where HTTP handles routing of packets between networks using domain names.
 
 <details>
@@ -16691,7 +16691,7 @@ URL: https://highers.wyattau.com/computer-science/2-software/software/
 **Waterfall Model:** A linear sequential approach where each phase must be completed before the next
 Begins.
 
-1. **Requirements analysis:** Gather and document what the software must do
+1. **Requirements analysis:** Gather and document what the [software](/glossary/) must do
 2. **Design:** Plan the software architecture, data structures, and algorithms
 3. **Implementation:** Write the code
 4. **Testing:** Verify the software meets requirements
@@ -16704,7 +16704,7 @@ Begins.
 Product Owner, Scrum Master, Development Team.
 
 **Extreme Programming (XP):** Emphasises pair programming, test-driven development, continuous
-Integration, and frequent small releases.
+[Integration](/glossary/), and frequent small releases.
 
 **Waterfall vs Agile comparison:**
 
@@ -16766,7 +16766,7 @@ Show entities (tables), attributes, and relationships between them.
 - One-to-many (1:M)
 - Many-to-many (M:N) -- requires a junction table
 
-**Example:** A school database with Students, Courses, and Enrolments.
+**Example:** A school [database](/glossary/) with Students, Courses, and Enrolments.
 
 - Student (1) -- (M) Enrolment (M) -- (1) Course
 
@@ -16814,7 +16814,7 @@ Bars, and messages.
 
 ### Algorithms and Pseudocode
 
-**Standard pseudocode conventions:**
+**Standard [pseudocode](/glossary/) conventions:**
 
 ```
 BEGIN
@@ -17086,7 +17086,7 @@ finally:
 **Test strategies:**
 
 - **Unit testing:** Testing individual components in isolation
-- **Integration testing:** Testing how components work together
+- **Integration testing:** Testing how components [work](/glossary/) together
 - **System testing:** Testing the complete system
 - **Acceptance testing:** User verifies the system meets requirements
 
@@ -17461,7 +17461,7 @@ See the examples integrated throughout the sections above.
 7. Draw a use case diagram for an online shopping system with at least three actors and five use
    cases.
 
-8. Write pseudocode for a binary search algorithm and explain its time complexity.
+8. Write pseudocode for a binary search [algorithm](/glossary/) and explain its time complexity.
 
 9. Explain the difference between functional and imperative programming paradigms. Give an example
    where each would be more appropriate.
@@ -17796,7 +17796,7 @@ $$
 
 ### Polynomials
 
-A polynomial of degree $n$ has the form:
+A [polynomial](/glossary/) of degree $n$ has the form:
 
 $$
 P(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0
@@ -17913,7 +17913,7 @@ $$
 
 </div>
 
-**Differentiation Rules:**
+**[Differentiation](/glossary/) Rules:**
 
 Sum/Difference: $(f \pm g)' = f' \pm g'$
 
@@ -18107,7 +18107,7 @@ $\frac{d^2S}{dr^2} = 4\pi + \frac{2000}{r^3} > 0$ Confirming a minimum.
 
 ### Integration
 
-Integration is the reverse of differentiation.
+[Integration](/glossary/) is the reverse of differentiation.
 
 $$
 \int x^n \, dx = \frac{x^{n+1}}{n+1} + C \quad (n \neq -1)
@@ -18123,7 +18123,7 @@ $$
 \int_a^b f(x) \, dx = \left[F(x)\right]_a^b = F(b) - F(a)
 $$
 
-**The Fundamental Theorem of Calculus.** If $F'(x) = f(x)$ on $[a, b]$ Then
+**The Fundamental Theorem of [Calculus](/glossary/).** If $F'(x) = f(x)$ on $[a, b]$ Then
 $\int_a^b f(x)\,dx = F(b) - F(a)$. This theorem connects the two branches of calculus:
 Differentiation and integration are inverse operations.
 
@@ -18352,7 +18352,7 @@ including key theorems, methods, and problem-solving approaches.
 
 ## Cross-References
 
-- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- Trigonometric functions extend the function concept and are used in solving equations and modelling periodic phenomena.
+- [Trigonometry](/maths/2-trigonometry/trigonometry/) -- [Trigonometric functions](/glossary/) extend the function concept and are used in solving equations and modelling periodic phenomena.
 - [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of functions are core techniques that build on algebraic manipulation.
 - [Vectors](/maths/4-vectors/vectors/) -- Vector algebra uses function concepts to describe displacement, velocity, and force in multiple dimensions.
 
@@ -18601,7 +18601,7 @@ $$
 = x^2 \sin x - \int 2x \sin x \, dx
 $$
 
-Apply integration by parts again for $\int x \sin x \, dx$:
+Apply [integration](/glossary/) by parts again for $\int x \sin x \, dx$:
 
 Let $u = x$$dv = \sin x \, dx$. Then $du = dx$$v = -\cos x$.
 
@@ -19120,16 +19120,16 @@ See the examples integrated throughout the sections above.
 
 ## Summary
 
-This topic covers the mathematical techniques and concepts related to further calculus, including
+This topic covers the mathematical techniques and concepts related to further [calculus](/glossary/), including
 key theorems, methods, and problem-solving approaches.
 
 **Key concepts include:**
 
-- differentiation from first principles
+- [differentiation](/glossary/) from first principles
 - product, quotient, and chain rules
 - integration techniques (by parts, substitution)
 - differential equations
-- applications to kinematics
+- applications to [kinematics](/glossary/)
 
 Regular practice with a variety of question types is essential to build fluency and confidence in
 applying these mathematical techniques.
@@ -19548,11 +19548,11 @@ URL: https://highers.wyattau.com/maths/
 
 ## Scottish Highers Mathematics
 
-Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after National 5
-Mathematics, typically in S5. It develops algebraic, trigonometric, and calculus skills essential
+Higher Mathematics is the SQA level 6 course (SCQF) taken by Scottish students after [National 5](/glossary/)
+Mathematics, typically in S5. It develops algebraic, trigonometric, and [calculus](/glossary/) skills essential
 for STEM subjects and university entry.
 
-**Quick facts (Higher Mathematics, course code C847 76):**
+**Quick facts (Higher Mathematics, [course code](/glossary/) C847 76):**
 
 <div class="table-wrap">
 
@@ -19560,7 +19560,7 @@ for STEM subjects and university entry.
 | --- | --- |
 | Course code | C847 76 (assessment: X847 76) |
 | SCQF level | 6 (24 credit points, 160 notional hours) |
-| Assessment | Two question papers, 120 marks total, no coursework |
+| Assessment | Two question papers, 120 marks total, no [coursework](/glossary/) |
 | Paper 1 | 55 marks, 1 hour 15 minutes, calculator NOT allowed |
 | Paper 2 | 65 marks, 1 hour 30 minutes, calculator allowed |
 | Grading | A to D, based on total marks across both papers |
@@ -19570,8 +19570,8 @@ for STEM subjects and university entry.
 
 Both papers contain short-answer and extended-response questions and sample the whole course:
 numerical, algebraic, geometric, trigonometric, calculus, and reasoning skills. Roughly two thirds
-of the available marks target grade C performance, and about 65 percent of marks assess operational
-skills with the rest combining operational and reasoning skills. Grade boundaries are set each year
+of the available marks target [grade C](/glossary/) performance, and about 65 percent of marks assess operational
+skills with the rest combining operational and reasoning skills. [Grade boundaries](/glossary/) are set each year
 after marking, so there is no fixed pass mark.
 
 ## Topics
@@ -19579,14 +19579,14 @@ after marking, so there is no fixed pass mark.
 ### Algebra & Functions
 
 Functions, notation, domain/range, quadratic functions, composite and inverse functions, graph
-transformations, and polynomial algebra. Algebra carries the largest mark share in the exam
+transformations, and [polynomial](/glossary/) algebra. Algebra carries the largest mark share in the exam
 (30 to 45 percent across the papers).
 
 → **[Full notes](/maths/1-algebra-functions/algebra-functions/)**
 
 ### Trigonometry & Geometry
 
-Trigonometric functions, identities, equations, addition formulae, wave functions, and geometric
+[Trigonometric functions](/glossary/), identities, equations, addition formulae, wave functions, and geometric
 applications. Geometry contributes roughly 15 to 35 percent of marks, trigonometry 10 to 25
 percent.
 
@@ -19594,7 +19594,7 @@ percent.
 
 ### Calculus
 
-Differentiation and integration of polynomial, trigonometric, and exponential functions,
+[Differentiation](/glossary/) and [integration](/glossary/) of polynomial, trigonometric, and exponential functions,
 applications to rates of change and areas. Calculus contributes roughly 15 to 40 percent of marks
 and is usually the discriminator between grades.
 
@@ -19602,7 +19602,7 @@ and is usually the discriminator between grades.
 
 ### Vectors & Matrices
 
-Vector components, scalar product, angle between vectors, vector geometry, and matrix operations.
+Vector components, [scalar product](/glossary/), angle between [vectors](/glossary/), vector geometry, and matrix operations.
 
 → **[Full notes](/maths/4-vectors/vectors/)**
 
@@ -19616,10 +19616,10 @@ Probability distributions, statistical analysis, data interpretation, and hypoth
 
 No. Mechanics is not part of Higher Mathematics. It appears in the separate SQA course **Advanced
 Higher Mathematics of Mechanics**, which is a progression route after Higher Maths alongside
-Advanced Higher Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
+[Advanced Higher](/glossary/) Mathematics and Advanced Higher Statistics. If you are searching for "Scottish
 Highers mechanics" content, you are most likely looking for that Advanced Higher course; the
 Higher Maths papers themselves test algebra, geometry, trigonometry, calculus, and reasoning only.
-The applied-physics side of mechanics (kinematics, forces, momentum) belongs to Higher Physics.
+The applied-physics side of mechanics ([kinematics](/glossary/), forces, [momentum](/glossary/)) belongs to Higher Physics.
 
 ## Entry requirements and progression
 
@@ -19636,7 +19636,7 @@ single questions.
 
 ## How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -19655,7 +19655,7 @@ Qualifications Scotland transition on 1 February 2026.
 - Leaving calculator practice to Paper 2 only: Paper 1 requires fluent non-calculator arithmetic
   and algebraic manipulation, which needs its own practice.
 - Ignoring command words: "show", "prove", "determine", and "calculate" carry different
-  expectations for working and justification in the marking instructions.
+  expectations for working and justification in the [marking instructions](/glossary/).
 
 ## Cross-References
 
@@ -19711,7 +19711,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**Mathematics is about pattern recognition and logical reasoning:** Every mathematical concept, from algebra to calculus, is ultimately about identifying patterns and using them to make predictions. The power of mathematics lies in its generality: the same equation can describe a falling apple and a orbiting planet.
+**Mathematics is about pattern recognition and logical reasoning:** Every mathematical concept, from algebra to [calculus](/glossary/), is ultimately about identifying patterns and using them to make predictions. The [power](/glossary/) of mathematics lies in its generality: the same equation can describe a falling apple and a orbiting planet.
 
 **Why it matters:** Mathematical skills are essential for science, engineering, economics, and everyday problem-solving. They develop logical thinking that transfers to all domains.
 
@@ -19728,8 +19728,8 @@ import PracticeProblem from "@components/PracticeProblem";
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## See also
@@ -20002,7 +20002,7 @@ This is most evaluated using a calculator or statistical tables.
 
 ### Normal Distribution
 
-A continuous random variable $X$ has a normal distribution $X \sim N(\mu, \sigma^2)$ if its
+A continuous random variable $X$ has a [normal distribution](/glossary/) $X \sim N(\mu, \sigma^2)$ if its
 probability density function is:
 
 $$
@@ -20303,7 +20303,7 @@ $$
 - **Type I error:** Rejecting $H_0$ when it is true (false positive). Probability = $\alpha$.
 - **Type II error:** Failing to reject $H_0$ when it is false (false negative). Probability =
   $\beta$.
-- The **power** of a test is $1 - \beta$ The probability of correctly rejecting a false $H_0$.
+- The **[power](/glossary/)** of a test is $1 - \beta$ The probability of correctly rejecting a false $H_0$.
 
 **Trade-off between errors.** Decreasing $\alpha$ (making the test more conservative) increases
 $\beta$ (making it harder to detect a real effect). The only way to decrease both simultaneously is
@@ -20558,7 +20558,7 @@ including key theorems, methods, and problem-solving approaches.
 ## Cross-References
 
 - [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Statistical distributions are defined using algebraic functions, connecting probability to function theory.
-- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require integration to calculate probabilities.
+- [Calculus](/maths/3-calculus/calculus/) -- Continuous probability distributions require [integration](/glossary/) to calculate probabilities.
 - [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Statistical methods are used to analyse experimental data in physics investigations.
 
 ---
@@ -20581,7 +20581,7 @@ URL: https://highers.wyattau.com/maths/2-trigonometry/trigonometry/
 
 ### Trigonometric Functions
 
-The three primary trigonometric functions for an angle $\theta$ in a right-angled triangle are:
+The three primary [trigonometric functions](/glossary/) for an angle $\theta$ in a right-angled triangle are:
 
 $$
 \sin\theta = \frac{\mathrm{opposite}{\mathrm{hypotenuse}, \quad \cos\theta = \frac{\mathrm{adjacent}{\mathrm{hypotenuse}, \quad \tan\theta = \frac{\mathrm{opposite}{\mathrm{adjacent}
@@ -20621,8 +20621,8 @@ $$
 \pi \mathrm{ radians} = 180°
 $$
 
-**Why radians?** In calculus, the derivative formula $\frac{d}{dx}[\sin x] = \cos x$ holds only when
-$x$ is in radians. If $x$ is in degrees, you get an extra factor of $\frac{\pi}{180}$. Radians arise
+**Why radians?** In [calculus](/glossary/), the derivative formula $\frac{d}{dx}[\sin x] = \cos x$ holds only when
+$x$ is in radians. If $x$ is in degrees, you get an [extra](/glossary/) factor of $\frac{\pi}{180}$. Radians arise
 because the arc length subtended by angle $\theta$ on a unit circle is exactly $\theta$.
 
 **Arc Length:**
@@ -21205,7 +21205,7 @@ Parametrically: $x = 1 + 3t$$y = 2 - t$$z = -1 + 4t$.
 
 Two lines in 3D can be:
 
-- **Parallel**: direction vectors are scalar multiples
+- **Parallel**: direction [vectors](/glossary/) are scalar multiples
 - **Intersecting**: there exists a common point (same values of $s$ and $t$ satisfy all three
   coordinate equations simultaneously)
 - **Skew**: neither parallel nor intersecting
@@ -21420,7 +21420,7 @@ applying these mathematical techniques.
 ## Cross-References
 
 - [Algebra and Functions](/maths/1-algebra-functions/algebra-functions/) -- Trigonometric functions are transcendental functions that extend the concept of function beyond polynomials.
-- [Calculus](/maths/3-calculus/calculus/) -- Differentiation and integration of trigonometric functions are essential techniques in calculus.
+- [Calculus](/maths/3-calculus/calculus/) -- [Differentiation](/glossary/) and [integration](/glossary/) of trigonometric functions are essential techniques in calculus.
 - [Vectors](/maths/4-vectors/vectors/) -- Trigonometry is used to resolve vectors into components and find angles between vectors.
 
 ---
@@ -21462,7 +21462,7 @@ $$
 \hat{\mathbf{a}} = \frac{\mathbf{a}}{|\mathbf{a}|}
 $$
 
-A unit vector has magnitude 1. The standard unit vectors are
+A unit vector has magnitude 1. The standard unit [vectors](/glossary/) are
 $\mathbf{i} = \begin{pmatrix} 1 \\ 0 \\ 0 \end{pmatrix}$
 $\mathbf{j} = \begin{pmatrix} 0 \\ 1 \\ 0 \end{pmatrix}$
 $\mathbf{k} = \begin{pmatrix} 0 \\ 0 \\ 1 \end{pmatrix}$.
@@ -21499,7 +21499,7 @@ $$
 Scalar multiplication distributes over vector addition:
 $k(\mathbf{a} + \mathbf{b}) = k\mathbf{a} + k\mathbf{b}$.
 
-**Scalar Product (Dot Product):**
+**[Scalar Product](/glossary/) (Dot Product):**
 
 $$
 \mathbf{a} \cdot \mathbf{b} = a_1 b_1 + a_2 b_2 + a_3 b_3 = |\mathbf{a}||\mathbf{b}|\cos\theta
@@ -22087,7 +22087,7 @@ as columns.
 **Applications:**
 
 - Computing $A^k = PD^kP^{-1}$ is efficient because $D^k$ is trivial (just raise diagonal entries to
-  power $k$).
+  [power](/glossary/) $k$).
 - Solving systems of differential equations.
 
 ---
@@ -22671,7 +22671,7 @@ Total: $25 + 100 + 16.67 = 141.67 \mathrm{ m}$
 
 The gradient of a tangent to a curved displacement-time graph gives the instantaneous velocity at
 that point. The area under a velocity-time graph (even a curved one) gives the total displacement.
-For non-constant acceleration, count squares or use integration.
+For non-constant acceleration, count squares or use [integration](/glossary/).
 
 ## Circular Motion
 
@@ -22793,7 +22793,7 @@ Supplied to move masses apart.
 ### Why Gravitational PE Is Negative
 
 The convention $U = 0$ at $r = \infty$ is natural because the gravitational force decreases to zero
-at infinity. As two masses are brought together from infinity, gravity does positive work and the
+at infinity. As two masses are brought together from infinity, gravity does positive [work](/glossary/) and the
 Potential energy decreases below zero. A bound orbit (like a planet around a star) has negative
 Total energy.
 
@@ -22817,14 +22817,14 @@ $$
 
 Stars are born from clouds of gas and dust (nebulae) that collapse under gravity.
 
-**Main Sequence:** A star is in equilibrium when the outward radiation pressure balances
+**Main Sequence:** A star is in [equilibrium](/glossary/) when the outward radiation pressure balances
 Gravitational collapse. Hydrogen fuses to form helium in the core.
 
 $$
 4^1_1\mathrm{H} \to ^4_2\mathrm{He} + 2^0_{+1}\mathrm{e} + 2\nu_e + \mathrm{energy}
 $$
 
-**Evolution depends on mass:**
+**[Evolution](/glossary/) depends on mass:**
 
 - **Low-mass stars** (like the Sun): Main sequence $\to$ Red giant $\to$ Planetary nebula $\to$
   White dwarf
@@ -23552,9 +23552,9 @@ The potential difference: $\Delta V = (-5.97 + 6.25) \times 10^7 = 2.8 \times 10
 
 ## Cross-References
 
-- [Mechanics](/physics/1-mechanics/mechanics/) -- Dynamics extends kinematics by introducing forces that cause the motion described in mechanics.
+- [Mechanics](/physics/1-mechanics/mechanics/) -- [Dynamics](/glossary/) extends [kinematics](/glossary/) by introducing forces that cause the motion described in mechanics.
 - [Electricity](/physics/3-electricity/electricity/) -- Gravitational and electric fields share mathematical similarities, connecting dynamics to electrostatics.
-- [Particles and Waves](/physics/4-particles-waves/particles-waves/) -- Momentum conservation in particle physics applies the same dynamic principles at the quantum scale.
+- [Particles and Waves](/physics/4-particles-waves/particles-waves/) -- [Momentum](/glossary/) conservation in particle physics applies the same dynamic principles at the quantum scale.
 
 ## Intuition
 
@@ -23769,7 +23769,7 @@ $$
 
 ### Maximum Power Transfer Theorem
 
-The maximum power is delivered to the external load when the load resistance equals the internal
+The maximum [power](/glossary/) is delivered to the external load when the load resistance equals the internal
 Resistance: $R = r$.
 
 Proof: $P = VI = \frac{\varepsilon^2 R}{(R+r)^2}$. Setting $\frac{dP}{dR} = 0$ gives $R = r$.
@@ -23830,7 +23830,7 @@ $$
 E = \frac{1}{2}QV = \frac{1}{2}CV^2 = \frac{Q^2}{2C}
 $$
 
-**Derivation of energy:** The work done to charge a capacitor from 0 to $Q$ is:
+**Derivation of energy:** The [work](/glossary/) done to charge a capacitor from 0 to $Q$ is:
 
 $$
 E = \int_0^Q V\, dq = \int_0^Q \frac{q}{C}\, dq = \frac{Q^2}{2C} = \frac{1}{2}CV^2
@@ -24047,7 +24047,7 @@ because the voltage increases linearly as charge builds up: at the start, $V = 0
 $V = V_0$. The average voltage during charging is $V_0/2$ And
 $E = Q \times V_{\mathrm{avg}} = QV_0/2$.
 
-Using calculus:
+Using [calculus](/glossary/):
 $E = \int_0^{Q_0} V\, dq = \int_0^{Q_0} \frac{q}{C}\, dq = \frac{Q_0^2}{2C} = \frac{1}{2}CV_0^2$.
 
 ### Capacitors in Series and Parallel: Worked Example
@@ -24536,7 +24536,7 @@ the speed of light.
 
 - [Mechanics](/physics/1-mechanics/mechanics/) -- Electric circuits involve energy transfer, connecting electrical power to mechanical work and energy conservation.
 - [Waves and Radiation](/physics/5-waves-radiation/waves-radiation/) -- Electromagnetic waves are produced by accelerating charges, linking electricity to wave phenomena.
-- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Electric and magnetic fields affect the motion of charged particles, connecting electricity to dynamics.
+- [Dynamics and Space](/physics/2-dynamics-space/dynamics-space/) -- Electric and magnetic fields affect the motion of charged particles, connecting electricity to [dynamics](/glossary/).
 
 ## Intuition
 
@@ -24624,7 +24624,7 @@ This section covers key physical principles, from classical mechanics to modern 
 
 ## Study Approach
 
-If Dynamics Space feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+If [Dynamics](/glossary/) Space feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 Use the cross-references to link related concepts across subjects where applicable.
 
 ## Key Concepts
@@ -24716,7 +24716,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://highers.wyattau.com/physics/4-particles-waves/
 
-This section covers key physical principles, from classical mechanics to modern physics. Work through Particles Waves alongside the practice problems for Physics, then let the diagnostic tests tell you whether it stuck.
+This section covers key physical principles, from classical mechanics to modern physics. [Work](/glossary/) through Particles Waves alongside the practice problems for Physics, then let the diagnostic tests tell you whether it stuck.
 
 # Particles Waves
 
@@ -24892,7 +24892,7 @@ URL: https://highers.wyattau.com/physics/
 
 ## Scottish Highers Physics
 
-Higher Physics covers mechanics, dynamics, electricity, waves, and radiation. The course emphasises
+Higher Physics covers mechanics, [dynamics](/glossary/), electricity, waves, and radiation. The course emphasises
 both theoretical understanding and practical applications, preparing students for engineering and
 science degrees.
 
@@ -24900,13 +24900,13 @@ science degrees.
 
 ### Mechanics
 
-Kinematics, forces, energy, power, projectiles, and Newton's laws of motion.
+[Kinematics](/glossary/), forces, energy, [power](/glossary/), projectiles, and [Newton's laws](/glossary/) of motion.
 
 → **[Full notes](https://leaving-cert.wyattau.com/physics/1-mechanics/mechanics/)**
 
 ### Dynamics & Space
 
-Momentum, impulse, collisions, gravitation, orbital mechanics, and space physics.
+[Momentum](/glossary/), impulse, collisions, gravitation, orbital mechanics, and space physics.
 
 → **[Full notes](/physics/2-dynamics-space/dynamics-space/)**
 
@@ -24918,14 +24918,14 @@ Circuit analysis, Ohm's law, power, internal resistance, AC circuits, and semico
 
 ### Particles & Waves
 
-Wave properties, refraction, diffraction, interference, the photoelectric effect, and particle
+[Wave properties](/glossary/), refraction, diffraction, interference, the photoelectric effect, and particle
 physics.
 
 → **[Full notes](/physics/4-particles-waves/particles-waves/)**
 
 ### Waves & Radiation
 
-Electromagnetic spectrum, nuclear radiation, half-life, nuclear reactions, and dosimetry.
+[Electromagnetic spectrum](/glossary/), nuclear radiation, half-life, nuclear reactions, and dosimetry.
 
 → **[Full notes](/physics/5-waves-radiation/waves-radiation/)**
 
@@ -24936,19 +24936,19 @@ Memorise key formulae and practise deriving them. Pay attention to unit conversi
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -24993,7 +24993,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -25005,7 +25005,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -25046,7 +25046,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 
@@ -25070,7 +25070,7 @@ import PhetSimulation from "@components/PhetSimulation";
 
 ### Scalars and Vectors
 
-Physical quantities are either **scalars** (magnitude only) or **vectors** (magnitude and
+Physical quantities are either **scalars** (magnitude only) or **[vectors](/glossary/)** (magnitude and
 Direction).
 
 <div class="table-wrap">
@@ -25180,7 +25180,7 @@ $$
 
 These equations assume _constant_ acceleration. If the acceleration changes (a rocket losing mass, a
 Spring-mass system, a pendulum), these equations do not apply. For variable acceleration, use
-Calculus: $v = u + \int_0^t a(t')\, dt'$ and $s = \int_0^t v(t')\, dt'$.
+[Calculus](/glossary/): $v = u + \int_0^t a(t')\, dt'$ and $s = \int_0^t v(t')\, dt'$.
 
 ## Projectile Motion
 
@@ -25248,7 +25248,7 @@ A.
 ### Why Newton's Third Law Pairs Act on Different Objects
 
 The normal force and weight on a book resting on a table are _not_ a third law pair. They act on the
-_same_ object and balance because the book is in equilibrium. The correct third law pairs are: Earth
+_same_ object and balance because the book is in [equilibrium](/glossary/). The correct third law pairs are: Earth
 Pulls book down / book pulls Earth up, and table pushes book up / book pushes table down. The fact
 that the pairs act on different objects is why they cannot cancel.
 
@@ -25315,7 +25315,7 @@ The negative sign indicates deceleration.
 
 ## Work, Energy, and Power
 
-**Work Done:** $W = Fs\cos\theta$ Where $\theta$ is the angle between the force and displacement.
+**[Work](/glossary/) Done:** $W = Fs\cos\theta$ Where $\theta$ is the angle between the force and displacement.
 
 For force in the direction of motion: $W = Fs$.
 
@@ -25335,7 +25335,7 @@ $$
 E_k + E_p = \mathrm{constant}
 $$
 
-**Power:** $P = \dfrac{W}{t} = Fv$
+**[Power](/glossary/):** $P = \dfrac{W}{t} = Fv$
 
 ### Why the Work-Energy Theorem Is Powerful
 
@@ -25385,7 +25385,7 @@ $$
 
 ## Momentum and Impulse
 
-**Momentum:** $p = mv$
+**[Momentum](/glossary/):** $p = mv$
 
 **Newton's Second Law (momentum form):** $F = \dfrac{dp}{dt} = \dfrac{\Delta p}{\Delta t}$
 
@@ -25682,7 +25682,7 @@ the ball to just complete the circle, we need $v_t = \sqrt{gL} = \sqrt{11.76} = 
 
 | Topic             | Formula                    | Variables               | Conditions              |
 | ----------------- | -------------------------- | ----------------------- | ----------------------- |
-| Kinematics        | $v = u + at$               | $u$, $v$, $a$, $t$      | Constant acceleration   |
+| [Kinematics](/glossary/)        | $v = u + at$               | $u$, $v$, $a$, $t$      | Constant acceleration   |
 | Kinematics        | $v^2 = u^2 + 2as$          | $u$, $v$, $a$, $s$      | Constant acceleration   |
 | Projectile range  | $R = u^2\sin 2\theta / g$  | $u$$\theta$$g$          | Launch = landing height |
 | Newton's 2nd law  | $F = ma$                   | $F$$m$$a$               | Vector equation         |
@@ -25746,7 +25746,7 @@ A force $F(x) = 3x^2 - 2x$ (in N) acts on a $2 \mathrm{ kg}$ object moving along
 Calculate The work done by this force as the object moves from $x = 0$ to $x = 3 \mathrm{ m}$ And find
 the Speed at $x = 3 \mathrm{ m}$ if the object starts from rest.
 
-**Step 1: Calculate the work done by integration**
+**Step 1: Calculate the work done by [integration](/glossary/)**
 
 $$
 W = \int_0^3 F(x) \, dx = \int_0^3 (3x^2 - 2x) \, dx = \left[ x^3 - x^2 \right]_0^3 = (27 - 9) - 0 = 18 \mathrm{ J}
@@ -25994,7 +25994,7 @@ $$
 E_k = hf - \phi
 $$
 
-Where $\phi = hf_0$ is the work function of the metal.
+Where $\phi = hf_0$ is the [work](/glossary/) function of the metal.
 
 **Example:** The work function of sodium is $2.28 \mathrm{ eV}$. Find the threshold frequency and the
 Maximum kinetic energy of photoelectrons when illuminated by light of frequency
@@ -26012,7 +26012,7 @@ $$
 
 ### De Broglie Wavelength
 
-All matter has wave-like properties. The de Broglie wavelength of a particle with momentum $p$ is:
+All matter has wave-like properties. The de Broglie wavelength of a particle with [momentum](/glossary/) $p$ is:
 
 $$
 \lambda = \frac{h}{p} = \frac{h}{mv}
@@ -26412,7 +26412,7 @@ Since $2.90 \mathrm{ eV \gt 2.0 \mathrm{ eV}}$ Photoelectrons are emitted.
 
 **Maximum KE:** $E_k = 2.90 - 2.0 = 0.90 \mathrm{ eV}$
 
-**Photon flux:** Power per unit area divided by energy per photon:
+**Photon flux:** [Power](/glossary/) per unit area divided by energy per photon:
 
 $$
 \mathrm{flux} = \frac{5}{4.64 \times 10^{-19}} = 1.078 \times 10^{19} \mathrm{ photons/m^2\mathrm{/s}}
@@ -26687,7 +26687,7 @@ C. The acceleration is 2 m/s squared, calculated using only the horizontal compo
 
 ### Dynamics and Space: Gravitation, Circular Motion, and Impulse
 
-**Q4. A satellite orbits the Earth at an altitude where the gravitational field strength is 4.5 N/kg. If the satellite has a mass of 800 kg and orbits at a radius of 8.0 x 10 to the power of 6 metres from the Earth's centre, what is the centripetal force acting on the satellite?**
+**Q4. A satellite orbits the Earth at an altitude where the gravitational field strength is 4.5 N/kg. If the satellite has a mass of 800 kg and orbits at a radius of 8.0 x 10 to the [power](/glossary/) of 6 metres from the Earth's centre, what is the centripetal force acting on the satellite?**
 
 A. The centripetal force is 3600 N, provided by the gravitational attraction: F = mg = 800 x 4.5 = 3600 N.
 B. The centripetal force is 800 N, calculated using F = ma where a = g/5.
@@ -26703,7 +26703,7 @@ D. The centripetal force is 7200 N, calculated using F = 2mg to account for orbi
 
 **Q5. A 0.15 kg cricket ball travelling at 30 m/s is hit by a bat and returns in the opposite direction at 20 m/s. If the contact time between bat and ball is 0.05 seconds, what is the average force exerted on the ball by the bat?**
 
-A. &quot;The average force is 150 N in the direction of the ball's return travel, calculated using impulse = change in momentum.&quot;, 'The average force is 50 N, calculated by dividing the average speed by the contact time.
+A. &quot;The average force is 150 N in the direction of the ball's return travel, calculated using impulse = change in [momentum](/glossary/).&quot;, 'The average force is 50 N, calculated by dividing the average speed by the contact time.
 B. The average force is 75 N, calculated using the change in speed divided by the contact time and mass.
 C. The average force is 300 N, calculated by multiplying the total distance by the mass.',
 
@@ -26760,7 +26760,7 @@ D. The peak voltage is 460 V and one complete cycle takes 0.04 seconds (40 milli
 
 ### Particles and Waves: Photoelectric Effect and Interference
 
-**Q9. In the photoelectric effect, light of frequency 8.0 x 10 to the power of 14 Hz is incident on a metal surface with a work function of 4.0 x 10 to the power of minus 19 joules. The maximum kinetic energy of the emitted photoelectrons is approximately 1.30 x 10 to the power of minus 19 J. Which statement best explains this result?**
+**Q9. In the photoelectric effect, light of frequency 8.0 x 10 to the power of 14 Hz is incident on a metal surface with a [work](/glossary/) function of 4.0 x 10 to the power of minus 19 joules. The maximum kinetic energy of the emitted photoelectrons is approximately 1.30 x 10 to the power of minus 19 J. Which statement best explains this result?**
 
 A. The photon energy (5.30 x 10 to the power of minus 19 J) exceeds the work function, so the excess energy becomes the maximum kinetic energy of the photoelectron: E_k(max) = hf - phi.
 B. The photon energy is less than the work function, so no photoelectrons are emitted regardless of intensity.
@@ -26796,7 +26796,7 @@ B. The slit separation is 6.0 x 10 to the power of minus 4 metres (0.60 mm), cal
 
 ## Common Mistakes
 
-**Confusing scalar and vector quantities:** Speed is scalar; velocity is vector. Force, acceleration, and momentum are vectors. Using scalar addition for vector quantities (e.g., adding speeds instead of velocities) gives wrong answers in multi-directional problems.
+**Confusing scalar and vector quantities:** Speed is scalar; velocity is vector. Force, acceleration, and momentum are [vectors](/glossary/). Using scalar addition for vector quantities (e.g., adding speeds instead of velocities) gives wrong answers in multi-directional problems.
 
 **Forgetting unit conversions:** Physics problems mix SI and non-SI units. Converting km/h to m/s requires dividing by 3.6, not multiplying. Getting the conversion direction wrong doubles the error. Always convert to SI base units at the start.
 
@@ -26805,8 +26805,8 @@ B. The slit separation is 6.0 x 10 to the power of minus 4 metres (0.60 mm), cal
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Higher notes.
-- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering cell biology and ecology.
-- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic structure and bonding.
+- **[Biology](https://gcse.wyattau.com/biology/):** Biology notes covering [cell biology](/glossary/) and ecology.
+- **[Chemistry](https://alevel.wyattau.com/chemistry/chemistry/):** Chemistry notes covering atomic [structure and bonding](/glossary/).
 - **Practice:** Practice problems for revision.
 
 ## Advanced Content
@@ -26886,7 +26886,7 @@ light is a transverse wave.
 
 - Wavelength $\lambda$: distance between successive crests (m)
 - Frequency $f$: number of complete oscillations per second (Hz)
-- Amplitude $A$: maximum displacement from equilibrium (m)
+- Amplitude $A$: maximum displacement from [equilibrium](/glossary/) (m)
 - Period $T$: time for one complete oscillation (s)
 
 **Wave Equation:**
@@ -27055,7 +27055,7 @@ Sound is a longitudinal mechanical wave. It requires a medium.
 
 **Speed of sound:** Approximately $343 \mathrm{ m/s}$ in air at $20°C$.
 
-**Intensity:** $I = \dfrac{P}{A}$ (power per unit area).
+**Intensity:** $I = \dfrac{P}{A}$ ([power](/glossary/) per unit area).
 
 **Intensity level (decibels):**
 

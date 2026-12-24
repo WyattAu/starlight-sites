@@ -42,7 +42,7 @@ AQA requires students to produce a **3000-word essay** on two texts of their cho
 
 ### Edexcel
 
-Edexcel requires a **2500-word comparative essay** on two texts. The essay should demonstrate understanding of how the texts are shaped by their contexts and how they connect to each other. A **critical commentary** (500 words) must accompany the essay, evaluating the student's own analytical process.
+Edexcel requires a **2500-word [comparative essay](/glossary/)** on two texts. The essay should demonstrate understanding of how the texts are shaped by their contexts and how they connect to each other. A **critical commentary** (500 words) must accompany the essay, evaluating the student's own analytical process.
 
 - **Texts**: One text from a prescribed period, one text of the student's choice.
 - **Comparative focus**: The essay must address similarities and differences in theme, form, or technique.
@@ -92,7 +92,7 @@ These pairings are illustrative; you are not limited to them. The key is that yo
 A strong coursework essay follows the same principles as an examination essay but with greater depth and nuance:
 
 1. **Introduction**: State your argument, introduce both texts, and indicate the critical perspectives you will engage with.
-2. **Body paragraphs**: Develop your argument across 4-6 paragraphs, each focusing on a specific analytical point. Integrate close reading, context, and critical interpretation.
+2. **Body paragraphs**: Develop your argument across 4-6 paragraphs, each focusing on a specific analytical point. Integrate [close reading](/glossary/), context, and critical interpretation.
 3. **Conclusion**: Synthesise your argument, reflecting on what your comparison reveals about the texts' shared concerns.
 
 ### Critical Engagement

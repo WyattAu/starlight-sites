@@ -53,7 +53,7 @@ Computer systems encompasses the hardware and software infrastructure that enabl
 
 **Why it matters:** Every application runs on a system. Understanding how memory is managed, how processes share resources, and how networks transmit data is essential for building reliable, efficient software.
 
-**The key insight:** Systems are built on layers of abstraction, each layer hides complexity from the one above, enabling you to reason about high-level problems without drowning in hardware details.
+**The key insight:** Systems are built on layers of [abstraction](/glossary/), each layer hides [complexity](/glossary/) from the one above, enabling you to reason about high-level problems without drowning in hardware details.
 
 ## Key Concepts
 
@@ -61,7 +61,7 @@ A central theme in systems is the abstraction of hardware complexity through lay
 
 ## Worked Example: Process Scheduling
 
-Consider a set of processes with burst times: $P_1 = 6$, $P_2 = 8$, $P_3 = 4$, $P_4 = 2$. Using the Shortest Job First (SJF) scheduling algorithm, processes are executed in order of increasing burst time: $P_4 \rightarrow P_3 \rightarrow P_1 \rightarrow P_2$. The average waiting time is calculated as $(0 + 2 + 6 + 12) / 4 = 5$ time units, which is optimal for this set of processes under non-preemptive scheduling.
+Consider a set of processes with burst times: $P_1 = 6$, $P_2 = 8$, $P_3 = 4$, $P_4 = 2$. Using the Shortest Job First (SJF) scheduling [algorithm](/glossary/), processes are executed in order of increasing burst time: $P_4 \rightarrow P_3 \rightarrow P_1 \rightarrow P_2$. The average waiting time is calculated as $(0 + 2 + 6 + 12) / 4 = 5$ time units, which is optimal for this set of processes under non-preemptive scheduling.
 
 ## Overview
 
@@ -70,7 +70,7 @@ University-level computer systems notes covering operating systems, architecture
 ## Topics Covered
 
 - **Operating Systems**: Process management, memory management, file systems
-- **Computer Architecture**: Pipelining, cache design, instruction sets
+- **Computer Architecture**: Pipelining, [cache](/glossary/) design, instruction sets
 - **Concurrency**: Threads, synchronisation, deadlock prevention
 - **Networking**: Protocols, routing, distributed systems
 
@@ -107,15 +107,15 @@ Each section includes:
 ## Cross-References
 
 - **Operating Systems:** Deep dive into process management, memory, and synchronisation.
-- **Databases:** Transaction management and concurrency control.
-- **Computer Networks:** Network architecture and protocol design.
+- **Databases:** [Transaction](/glossary/) management and concurrency control.
+- **Computer Networks:** Network architecture and [protocol](/glossary/) design.
 
 - [Discrete Mathematics](https://mathematics.wyattau.com/docs/discrete-mathematics)
 - [Algorithm Implementation](https://programming.wyattau.com/docs/algorithms)
 
 ## Common Mistakes
 
-- **Confusing processes with threads:** A process has its own address space; threads share the address space within a process. Forgetting this distinction leads to incorrect assumptions about memory isolation and the cost of context switching.
+- **Confusing processes with threads:** A process has its own address space; threads share the address space within a process. Forgetting this distinction leads to incorrect assumptions about memory [isolation](/glossary/) and the cost of context switching.
 - **Ignoring deadlock conditions:** Deadlock requires all four conditions (mutual exclusion, hold-and-wait, no preemption, circular wait). Students often focus on mutual exclusion while ignoring the other three, leading to incomplete deadlock prevention strategies.
 - **Assuming virtual memory eliminates performance concerns:** Virtual memory provides abstraction but not free performance. Page faults are expensive (100x slower than cache hits), and thrashing occurs when the working set exceeds physical memory. Memory locality still matters.
 - **Confusing caching with buffering:** Caching stores frequently accessed data for faster retrieval; buffering accumulates data before batch processing. Using a cache where a buffer is needed (or vice versa) leads to incorrect performance analysis.

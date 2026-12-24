@@ -29,17 +29,17 @@ categories:
 - **Homologous chromosomes:** Pair of chromosomes (one maternal, one paternal) with the same genes
   at the same loci.
 - **Sister chromatids:** Two identical copies of a chromosome joined at the centromere (produced by
-  DNA replication).
+  [DNA replication](/glossary/)).
 - **Karyotype:** Organized display of an individual"s chromosomes.
 
 ### Meiosis Overview
 
-Meiosis reduces the chromosome number by half, producing four genetically distinct haploid cells
+[Meiosis](/glossary/) reduces the chromosome number by half, producing four genetically distinct haploid cells
 from one diploid cell.
 
 <div class="table-wrap">
 
-| Feature           | Mitosis        | Meiosis           |
+| Feature           | [Mitosis](/glossary/)        | Meiosis           |
 | ----------------- | -------------- | ----------------- |
 | Divisions         | 1              | 2                 |
 | Daughter cells    | 2              | 4                 |
@@ -102,7 +102,7 @@ Gametes is effectively infinite.
 **Worked Example: The role of crossing over in producing new allele combinations.**
 
 Consider two genes on the same chromosome: gene A (alleles A and a) and gene B (alleles B and b). A
-parent has the genotype AB/ab (A and B on one chromosome, a and b on the homologous chromosome).
+parent has the [genotype](/glossary/) AB/ab (A and B on one chromosome, a and b on the homologous chromosome).
 
 Without crossing over, this parent can only produce two types of gametes: AB and ab (parental
 Types).
@@ -130,7 +130,7 @@ Cross between individuals differing in one trait.
 
 <div class="table-wrap">
 
-| Genotype | Phenotype |
+| Genotype | [Phenotype](/glossary/) |
 | -------- | --------- |
 | AA       | Dominant  |
 | Aa       | Dominant  |
@@ -571,7 +571,7 @@ Sequence. Epigenetic modifications can be influenced by environmental factors an
 passed to offspring.
 
 **DNA methylation:** Methyl groups ($-\mathrm{CH_3}$) are added to cytosine bases, in CpG Islands
-near gene promoters. Methylation generally silences gene expression by preventing Transcription
+near gene promoters. Methylation generally silences gene expression by preventing [Transcription](/glossary/)
 factors from binding.
 
 **Histone modification:** Histone proteins can be acetylated, methylated, or phosphorylated.
@@ -731,7 +731,7 @@ other.
 Strand, so telomeres shorten with each cell division. After approximately 50-70 cell divisions,
 Telomeres become critically short, triggering cellular senescence (the Hayflick limit).
 
-**Telomerase** is an enzyme that adds telomeric repeats to chromosome ends. It is active in germ
+**Telomerase** is an [enzyme](/glossary/) that adds telomeric repeats to chromosome ends. It is active in germ
 Cells, stem cells, and most cancer cells, but is inactive in most somatic cells. The reactivation of
 Telomerase in cancer cells allows them to divide indefinitely, making telomerase a target for cancer
 Therapy.

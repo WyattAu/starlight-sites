@@ -33,7 +33,7 @@ description: "Study notes for I/O Systems | Computer Science with worked example
 ### 7.2 Device Drivers
 
 A **device driver** is kernel-mode software that translates OS I/O requests into device-specific
-Operations. It provides a uniform interface to the OS while hiding hardware details.
+Operations. It provides a uniform [interface](/glossary/) to the OS while hiding hardware details.
 
 **Driver architecture (layered):**
 
@@ -51,13 +51,13 @@ User application
 
 **Types:**
 
-- **Block device drivers:** Manage fixed-size block access (disks, SSDs). Use a buffer cache to
+- **Block device drivers:** Manage fixed-size block access (disks, SSDs). Use a buffer [cache](/glossary/) to
   reduce physical I/O. The OS can reorder and merge block requests for performance.
 - **Character device drivers:** Manage byte-stream access (terminals, serial ports). No buffering or
   reordering by the OS.
 
 **Driver loading.** Most modern OSes support loadable kernel modules (LKMs): drivers loaded at
-Runtime without rebooting. On Linux: `insmod`, `modprobe`. This allows third-party hardware support
+[Runtime](/glossary/) without rebooting. On Linux: `insmod`, `modprobe`. This allows third-party hardware support
 without kernel recompilation.
 
 ### 7.3 I/O Scheduling
@@ -74,7 +74,7 @@ I/O schedulers reorder and merge requests to improve performance:
 **Theorem 7.1.** C-SCAN provides more uniform wait times than SCAN.
 
 _Proof._ SCAN services requests in both directions, so requests at the extremes of the disk wait
-Longer. C-SCAN treats the disk as a circular queue, ensuring every request is serviced within one
+Longer. C-SCAN treats the disk as a circular [queue](/glossary/), ensuring every request is serviced within one
 Full sweep. $\blacksquare$
 
 <details>
@@ -101,7 +101,7 @@ $12 + 2 + 31 + 24 + 2 + 59 + 146 + 23 = 299$ cylinders.
 
 <div class="table-wrap">
 
-| Algorithm | Total Seek | Max Wait | Fairness |
+| [Algorithm](/glossary/) | Total Seek | Max Wait | Fairness |
 | --------- | ---------- | -------- | -------- |
 | FCFS      | 640        | 335      | Fair     |
 | SSTF      | 236        | 130      | Starves  |

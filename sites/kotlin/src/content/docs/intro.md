@@ -22,7 +22,7 @@ import Citations from '@components/Citations.astro'
 :::note[Coming from Java or another language? Start here]
 Read **[Before You Begin: What Kotlin Assumes You Know](/before-you-begin/)**
 first. It covers null safety, data classes, sealed classes, coroutines, and
-extension functions -- the concepts that make Kotlin different from Java, each
+extension functions -- the concepts that make [Kotlin](/glossary/) different from Java, each
 defined from the ground up with the Java intuition named and upgraded.
 :::
 
@@ -36,11 +36,11 @@ Key design goals:
 
 - **Null safety at the type level** -- nullable and non-nullable types are distinct;
   `NullPointerException` is largely eliminated at compile time.
-- **Concise syntax** -- type inference, data classes, default parameters, extension functions reduce
+- **Concise syntax** -- [type inference](/glossary/), data classes, default parameters, extension functions reduce
   boilerplate significantly versus Java.
 - **Full Java interoperability** -- Kotlin compiles to JVM bytecode and can call any Java library
   without wrappers or adapters.
-- **Coroutines for async** -- first-class language support for suspending functions replaces
+- **Coroutines for [async](/glossary/)** -- first-class language support for suspending functions replaces
   callback hell and reactive boilerplate.
 
 ## JVM vs Kotlin/Native vs Kotlin/JS
@@ -81,7 +81,7 @@ actual fun platformName(): String = "Kotlin/Native"
   libraries. Android uses the JVM target (with ART/Dalvik as the runtime).
 - **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses reference counting with
   an automated cycle collector. Interop with C/Objective-C/Swift via cinterop.
-- **Kotlin/JS**: Use Kotlin Multiplatform with Compose Multiplatform or when sharing logic between
+- **Kotlin/JS**: Use [Kotlin Multiplatform](/glossary/) with Compose Multiplatform or when sharing logic between
   backend and browser. IR compiler produces optimizable JavaScript.
 
 ## Installation

@@ -228,7 +228,7 @@ The most dangerous moment of the Cold War:
 ### The "Unipolar Moment"
 
 - The US emerged as the sole superpower, with unrivalled military and economic power.
-- The "end of history" thesis (Francis Fukuyama, 1989) argued that liberal democracy had triumphed as the final form of government.
+- The "end of [history](/glossary/)" thesis (Francis Fukuyama, 1989) argued that liberal democracy had triumphed as the final form of government.
 - This interpretation was challenged by subsequent events: the Rwandan genocide, the Balkan wars, the rise of China, and the emergence of non-state actors.
 
 ### NATO Expansion

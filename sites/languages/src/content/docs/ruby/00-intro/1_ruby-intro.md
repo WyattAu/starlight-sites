@@ -46,7 +46,7 @@ Key characteristics of Ruby:
 
 - First public release by Yukihiro Matsumoto
 - Featured a Perl-like syntax with Smalltalk-like object model
-- Included basic features: classes, modules, iterators, closures, exceptions, garbage collection
+- Included basic features: classes, modules, iterators, closures, exceptions, [garbage collection](/glossary/)
 - Built-in regular expression support inspired by Perl
 - Early adoption in Japan through community mailing lists
 
@@ -84,7 +84,7 @@ Key characteristics of Ruby:
 - Required keyword arguments and keyword argument separation (2.7)
 - Frozen string literals pragma: `# frozen_string_literal: true`
 - `Enumerable#compact`, `Array#select!`, `Hash#transform_keys`
-- Pattern matching introduced experimentally in 2.7
+- [Pattern matching](/glossary/) introduced experimentally in 2.7
 - `begin/end` blocks can omit `begin` in method bodies
 - Numbered parameters: `_1`, `_2`, `_3` (2.7)
 
@@ -273,7 +273,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 | `pg`            | PostgreSQL adapter                         |
 | `redis`         | Redis client                               |
 | `oj`            | Fast JSON parser and serializer            |
-| `rubocop`       | Static code analyser and formatter         |
+| `rubocop`       | Static code analyser and [formatter](/glossary/)         |
 | `sorbet`        | Static type checker by Stripe              |
 
 </div>
@@ -283,7 +283,7 @@ The Ruby ecosystem has over 200,000 gems on RubyGems.org. Some of the most widel
 Ruby has multiple implementations, each with different trade-offs:
 
 **MRI (Matz's Ruby Interpreter)**: The reference implementation. Written in C. Includes YARV
-bytecode compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
+[bytecode](/glossary/) compiler and YJIT since Ruby 3.2. Most gems are tested against MRI first.
 
 **JRuby**: Ruby running on the JVM. Provides access to Java libraries and true parallel threads via
 the JVM. Used when Java ecosystem integration is needed.
@@ -391,7 +391,7 @@ sudo dnf install ruby ruby-devel
 
 ### IRB (Interactive Ruby)
 
-IRB is Ruby's interactive REPL (Read-Eval-Print Loop) for experimenting with code:
+IRB is Ruby's interactive [REPL](/glossary/) (Read-Eval-Print Loop) for experimenting with code:
 
 ```bash
 # Start IRB
@@ -497,7 +497,7 @@ end
 
 ### RubyGems
 
-RubyGems is Ruby's package manager. It comes bundled with Ruby and manages gem distribution:
+RubyGems is Ruby's [package manager](/glossary/). It comes bundled with Ruby and manages gem distribution:
 
 ```bash
 # Search for gems
@@ -760,7 +760,7 @@ Ruby was designed to make programmers happy, which is unusual for a programming 
 
 ## Cross-References
 
-- [Variables and Types](/ruby/01-basics/variables-and-types/) introduces Ruby's dynamic typing and variable conventions covered in this overview.
+- [Variables and Types](/ruby/01-basics/variables-and-types/) introduces Ruby's [dynamic typing](/glossary/) and variable conventions covered in this overview.
 - [Control Flow](/ruby/02-control-flow/control-flow/) implements the conditional logic and iteration described in this introduction.
 - [Object-Oriented Programming](/ruby/04-oop/oop/) extends Ruby's basic concepts into full object-oriented design.
 

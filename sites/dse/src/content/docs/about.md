@@ -17,7 +17,7 @@ Wyatt's Notes provides comprehensive study materials for the Hong Kong Diploma o
 
 These notes are created by **Wyatt**, an educator and content developer with deep familiarity with the Hong Kong education system and assessment frameworks. Every topic is aligned to the HKEAA (Hong Kong Examinations and Assessment Authority) curriculum specifications, ensuring direct relevance to your exams.
 
-The materials are continuously refined based on past paper analysis, examiner reports, and feedback from students across Hong Kong. Content is structured to build understanding progressively, from core concepts to advanced application, matching the cognitive demands of DSE papers at Levels 4–5**.
+The materials are continuously refined based on past [paper](/glossary/) analysis, examiner reports, and feedback from students across Hong Kong. Content is structured to build understanding progressively, from core concepts to advanced application, matching the cognitive demands of DSE papers at Levels 4–5**.
 
 ### What You'll Find
 

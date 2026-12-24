@@ -22,7 +22,7 @@ description: "Applications: comprehensive educational content notes with precise
 **Example (Spectral Theory and ODEs).** Consider the Sturm-Liouville problem
 $-u"' + q(x)u = \lambda u$ on $[a, b]$ with boundary conditions $u(a) = u(b) = 0$. The inverse
 operator $T = (-d^2/dx^2 + q)^{-1}$ is a compact self-adjoint operator on $L^2[a, b]$. By the
-spectral theorem, the eigenfunctions form an orthonormal basis, and the eigenvalues
+spectral theorem, the eigenfunctions form an orthonormal [basis](/glossary/), and the eigenvalues
 $\lambda_n \to \infty$.
 
 ### 7.2 Quantum Mechanics
@@ -46,8 +46,8 @@ canonical commutation relation $[X, P] = i\hbar I$ is fundamental to quantum mec
 Classical solutions of PDEs require pointwise differentiability, which is too restrictive for many
 problems. Functional analysis provides the framework for **weak (distributional) solutions**.
 
-Consider the Poisson equation $-\Delta u = f$ on a bounded domain $\Omega \subset \mathbb{R}^n$ with
-$u|_{\partial\Omega} = 0$. Multiply both sides by a smooth test function $\varphi$ with
+Consider the Poisson equation $-\Delta u = f$ on a bounded [domain](/glossary/) $\Omega \subset \mathbb{R}^n$ with
+$u|_{\partial\Omega} = 0$. Multiply both sides by a smooth test [function](/glossary/) $\varphi$ with
 $\varphi|_{\partial\Omega} = 0$ and integrate by parts:
 
 $$
@@ -113,7 +113,7 @@ The optimality condition is precisely the weak formulation of the Poisson equati
 
 ### 7.7 Worked Example: Compact Operators and Integral Equations
 
-**Problem.** Solve the Fredholm integral equation $u(x) - \lambda \int_a^b K(x, y) u(y) dy = f(x)$ where $K$ is a continuous kernel on $[a, b]^2$.
+**Problem.** Solve the Fredholm [integral](/glossary/) equation $u(x) - \lambda \int_a^b K(x, y) u(y) dy = f(x)$ where $K$ is a continuous kernel on $[a, b]^2$.
 
 <details>
 <summary>Solution</summary>
@@ -139,7 +139,7 @@ $\blacksquare$
 <details>
 <summary>Solution</summary>
 
-Since $\|T\| < 1$, the Neumann series $(I - T)^{-1} = \sum_{n=0}^\infty T^n$ converges in operator norm. The solution is:
+Since $\|T\| < 1$, the Neumann [series](/glossary/) $(I - T)^{-1} = \sum_{n=0}^\infty T^n$ converges in operator norm. The solution is:
 
 $$
 u = \sum_{n=0}^\infty T^n f
@@ -171,13 +171,13 @@ The existence and uniqueness of a positive definite solution $P$ follows from sp
 
 A **reproducing kernel Hilbert space (RKHS)** $H$ is a Hilbert space of functions on $X$ such that the evaluation functional $\delta_x(f) = f(x)$ is bounded for all $x \in X$. By the Riesz representation theorem, there exists $k_x \in H$ with $f(x) = \langle f, k_x \rangle$.
 
-The **kernel** $k(x, y) = \langle k_x, k_y \rangle$ is a positive definite function. The Moore-Aronszajn theorem states that every positive definite kernel corresponds to a unique RKHS. RKHS theory underpins kernel methods in machine learning, including support vector machines and Gaussian processes.
+The **kernel** $k(x, y) = \langle k_x, k_y \rangle$ is a positive definite function. The Moore-Aronszajn theorem states that every positive definite kernel corresponds to a unique RKHS. RKHS theory underpins kernel methods in machine learning, including support [vector](/glossary/) machines and Gaussian processes.
 
 ## Cross-References
 
 - **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: Provides the Lax-Milgram theorem and Hahn-Banach extension used to establish existence and uniqueness of weak solutions.
 - **[Compact Operators](/11-functional-analysis/compact-operators/)**: The Fredholm alternative for compact operators is applied to solve integral equations arising in physics.
-- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Weak compactness is essential for extracting convergent subsequences in the calculus of variations and PDE theory.
+- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Weak [compactness](/glossary/) is essential for extracting convergent subsequences in the calculus of variations and PDE theory.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -199,7 +199,7 @@ The Lax-Milgram theorem applies to any coercive bounded bilinear form on a Hilbe
 A weak solution satisfies the PDE in a distributional sense, while a strong solution satisfies it pointwise with enough regularity. Students sometimes assume that existence of a weak solution immediately gives a classical solution. Additional regularity theory (elliptic regularity, Sobolev embedding) is needed to upgrade weak solutions to strong ones.
 
 **Mistake 3: Forgetting that compactness is essential for extracting convergent subsequences**
-In the direct method of calculus of variations, one needs a minimizing sequence, weak lower semicontinuity of the functional, and weak compactness of the domain. Students frequently try to extract a strongly convergent subsequence from a bounded sequence, which fails in infinite dimensions. Weak compactness (via reflexivity) and then using the compactness of certain operators is the correct approach.
+In the direct method of calculus of variations, one needs a minimizing [sequence](/glossary/), weak lower semicontinuity of the functional, and weak compactness of the domain. Students frequently try to extract a strongly convergent subsequence from a bounded sequence, which fails in infinite dimensions. Weak compactness (via reflexivity) and then using the compactness of certain operators is the correct approach.
 
 ## Related in this track
 

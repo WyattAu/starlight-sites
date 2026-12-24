@@ -11,13 +11,13 @@ categories:
 
 ## About Wyatt's Notes, AP
 
-Wyatt's Notes provides thorough study materials for the US Advanced Placement (AP) programme. AP courses are college-level classes taken during high school, with standardised exams that can earn university credit and demonstrate academic readiness to admissions committees.
+Wyatt's Notes provides thorough study materials for the US [Advanced Placement (AP)](/glossary/) programme. AP courses are college-level classes taken during high school, with standardised exams that can earn university credit and demonstrate academic readiness to admissions committees.
 
 ### Why Trust These Resources?
 
-These notes are created by **Wyatt**, an educator and content developer with expertise in AP curriculum frameworks. Content is aligned to the College Board's course descriptions, covering the knowledge and skills tested on each AP exam.
+These notes are created by **Wyatt**, an educator and content developer with expertise in AP curriculum frameworks. Content is aligned to the [College Board](/glossary/)'s course descriptions, covering the knowledge and skills tested on each [AP exam](/glossary/).
 
-Materials emphasise the analytical reasoning and document-based analysis that AP exams demand. Practice problems mirror the format and difficulty of actual AP questions, building familiarity with the exam's structure and timing requirements.
+Materials emphasise the analytical [reasoning](/glossary/) and document-based [analysis](/glossary/) that AP exams demand. Practice problems mirror the format and difficulty of actual AP questions, building familiarity with the exam's structure and timing requirements.
 
 ### What You'll Find
 

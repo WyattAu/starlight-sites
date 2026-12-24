@@ -19,13 +19,13 @@ categories:
 }
 </script>
 
-Legacy CMake (versions pre-3.0) relied on global state variables and directory-scope commands (e.g.,
+Legacy CMake (versions pre-3.0) relied on global [state](/glossary/) variables and directory-[scope](/glossary/) commands (e.g.,
 `include_directories`, `add_definitions`). This approach prevents modularity and leaks compilation
 Flags across unrelated parts of a project.
 
-**Modern CMake** (3.0+) is strictly **Target-Centric**. It models the build process as a directed
-Acyclic graph (DAG) where nodes are **Targets** (executables, libraries) and edges are
-**Properties** (compiler flags, include paths) that propagate according to strict rules.
+**Modern CMake** (3.0+) is strictly **Target-Centric**. It models the build [process](/glossary/) as a directed
+Acyclic [graph](/glossary/) (DAG) where nodes are **Targets** (executables, libraries) and edges are
+**Properties** ([compiler](/glossary/) flags, include paths) that propagate according to strict rules.
 
 ## The Target-Centric Model
 
@@ -57,8 +57,8 @@ You must specify the scope of the dependency.
 
 | Scope         | Definition                                                                                | Use Case                                                                         |
 | :------------ | :---------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------- |
-| **PRIVATE**   | **Build Requirement.** Used internally to build the target, but not exposed to consumers. | Implementation details (e.g., a specific math algorithm used inside a function). |
-| **INTERFACE** | **Usage Requirement.** Not used to build the target itself, but required by consumers.    | Header-only libraries, or headers defining template interfaces.                  |
+| **PRIVATE**   | **Build Requirement.** Used internally to build the target, but not exposed to consumers. | Implementation details (e.g., a specific math [algorithm](/glossary/) used inside a [function](/glossary/)). |
+| **[INTERFACE](/glossary/)** | **Usage Requirement.** Not used to build the target itself, but required by consumers.    | Header-only libraries, or headers defining template interfaces.                  |
 | **PUBLIC**    | **Both.** Used to build the target AND required by consumers.                             | Public headers included in the library"s public headers.                         |
 
 </div>
@@ -151,7 +151,7 @@ Generator Expressions are a DSL (Domain Specific Language) evaluated **during bu
 Generation**, not during CMake configuration. They allow logic based on the build configuration
 (Debug/Release), target platform, or compiler ID.
 
-Syntax: `$<CONDITION:VALUE>`
+[Syntax](/glossary/): `$<CONDITION:VALUE>`
 
 ### Common Use Cases
 
@@ -265,7 +265,7 @@ This generates a visual representation of the DAG, allowing you to verify that `
 ## ALIAS Targets
 
 ALIAS targets provide an indirection layer. They allow consumers to reference a target by a stable
-Name regardless of how the underlying target was defined (static, shared, or object library).
+Name regardless of how the underlying target was defined (static, shared, or [object](/glossary/) library).
 
 ```cmake
 # Define the real target
@@ -280,9 +280,9 @@ target_link_libraries(App PRIVATE MyCompany::MyLib)
 
 ### Why ALIAS Matters
 
-1. **Encapsulation:** Consumers never need to know whether `MyLib` is static or shared. The
+1. **[Encapsulation](/glossary/):** Consumers never need to know whether `MyLib` is static or shared. The
    `CMakeLists.txt` can change from `STATIC` to `SHARED` without modifying any consumer.
-2. **Namespace convention:** Using `Namespace::Target` follows the same convention as `find_package`
+2. **[Namespace](/glossary/) convention:** Using `Namespace::Target` follows the same convention as `find_package`
    exported targets (e.g., `fmt::fmt`, `Boost::system`), providing a uniform interface.
 3. **Subdirectory isolation:** If `MyLib` is defined in a subdirectory, targets outside that
    subdirectory cannot reference it directly (by name) unless an alias is created in the parent
@@ -374,7 +374,7 @@ Specific targets and integrates cleanly with the transitive dependency system.
 
 ### Boolean and Logical Operators
 
-Generator expressions support boolean logic for complex conditions:
+Generator expressions support [boolean](/glossary/) logic for complex conditions:
 
 ```cmake
 # Logical NOT
@@ -536,7 +536,7 @@ target_sources(Engine
 )
 ```
 
-File sets integrate with the install command to automatically install the correct headers:
+File sets integrate with the install [command](/glossary/) to automatically install the correct headers:
 
 ```cmake
 install(TARGETS Engine
@@ -647,7 +647,7 @@ CMake generates build files from a declarative configuration. Targets represent 
 
 ## Cross-References
 
-- [[enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism]] - Build execution and parallelism
+- [[enviroment_and_toolchain/2_build_system/2_ninja_and_parallelism]] - Build execution and [parallelism](/glossary/)
 - [[enviroment_and_toolchain/2_build_system/3_cmake_presets_and_toolchain_files]] - Presets and toolchain files
 - [[enviroment_and_toolchain/3_dependency_management/1_dependency_architectures_models]] - Fetching dependencies
 - [[enviroment_and_toolchain/2_build_system/5_unit_tests]] - Test target configuration

@@ -18,9 +18,9 @@ description: "Channels implement the actor model, concurrent tasks communicate b
 ## Channel Fundamentals
 
 Channels implement the actor model, concurrent tasks communicate by sending messages rather than
-Sharing memory. Rust provides several channel types, each optimized for different communication
+Sharing memory. Rust provides several [channel](/glossary/) types, each optimized for different communication
 Patterns. The sender and receiver are separate endpoints; messages are moved from sender to
-Receiver, transferring ownership.
+Receiver, transferring [ownership](/glossary/).
 
 ### Channel Categories
 
@@ -60,7 +60,7 @@ assert_eq!(received, "hello");
 
 ### Multiple Producers
 
-Clone the sender to create multiple producers:
+[Clone](/glossary/) the sender to create multiple producers:
 
 ```rust
 use std::sync::mpsc;
@@ -84,7 +84,7 @@ for received in rx {
 }
 ```
 
-When all senders are dropped, `recv()` returns `Err` and the iterator terminates.
+When all senders are dropped, `recv()` returns `Err` and the [iterator](/glossary/) terminates.
 
 ### Bounded vs Unbounded
 
@@ -99,7 +99,7 @@ let (tx, rx) = mpsc::sync_channel(10);   // bounded, capacity 10
 
 <div class="table-wrap">
 
-| Method                 | Blocking?                        | Returns                       |
+| [Method](/glossary/)                 | Blocking?                        | Returns                       |
 | ---------------------- | -------------------------------- | ----------------------------- |
 | `tx.send(val)`         | Yes (if bounded and full)        | `Result<(), SendError<T>>`    |
 | `rx.recv()`            | Yes (if empty and senders exist) | `Result<T, RecvError>`        |
@@ -166,7 +166,7 @@ Unsent value.
 
 ## Oneshot Channels
 
-Oneshot channels send a single value from producer to consumer:
+Oneshot channels send a single value from producer to [consumer](/glossary/):
 
 ```rust
 use tokio::sync::oneshot;
@@ -646,7 +646,7 @@ let (tx2, mut rx2) = mpsc::channel(1);
 2. **Unbounded channels causing OOM.** Unbounded channels grow without limit if producers outpace
    consumers. Use bounded channels with appropriate buffer sizes.
 
-3. **Blocking send in async code.** `std::sync::mpsc::Sender::send()` blocks the thread. Use
+3. **Blocking send in async code.** `std::sync::mpsc::Sender::send()` blocks the [thread](/glossary/). Use
    `tokio::sync::mpsc::Sender::send().await` in async contexts.
 
 4. **Broadcast receivers lagging.** If a broadcast receiver is too slow, messages are dropped and it
@@ -666,7 +666,7 @@ let (tx2, mut rx2) = mpsc::channel(1);
 8. **Ignoring `SendError`.** `tx.send()` returns `Result`. If the receiver is dropped, the send
    fails. Ignoring this error silently loses messages.
 
-9. **Using channels for fine-grained communication.** Channels have overhead (allocation, atomic
+9. **Using channels for fine-grained communication.** Channels have overhead (allocation, [atomic](/glossary/)
    operations, context switches). For very frequent communication between tasks, consider shared
    state with `Arc<Mutex<T>>` or atomics.
 
@@ -922,7 +922,7 @@ impl<T> ReconnectableSender<T> {
 
 ### Graceful Channel Shutdown
 
-Use a dedicated shutdown signal to coordinate channel closure:
+Use a dedicated shutdown signal to coordinate channel [closure](/glossary/):
 
 ```rust
 use tokio::sync::{mpsc, broadcast};

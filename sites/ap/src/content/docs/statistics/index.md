@@ -21,12 +21,12 @@ categories:
 
 ## AP Statistics
 
-Comprehensive revision notes for AP Statistics, aligned with the College Board Course and Exam
+Comprehensive revision notes for AP Statistics, aligned with the [College Board](/glossary/) Course and Exam
 Description.
 
 These notes cover the full AP Statistics curriculum, from data exploration through probability to
 statistical inference. Each topic includes key definitions, detailed explanations, and worked
-examples to help you prepare for both the multiple-choice and free-response sections of the AP exam.
+examples to help you prepare for both the multiple-choice and free-response sections of the [AP exam](/glossary/).
 The content is structured around the four major themes of the course.
 
 ## Topics
@@ -35,7 +35,7 @@ The content is structured around the four major themes of the course.
 - **2. Sampling and Experimentation**
 - **3. Probability and Simulation**
 - **4. Statistical Inference**
-- **5. Regression Analysis**
+- **5. Regression [Analysis](/glossary/)**
 
 ## Topics Covered
 
@@ -76,7 +76,7 @@ The content is structured around the four major themes of the course.
 - Memorise key conditions and assumptions for every inference procedure -- these are tested
   repeatedly and losing marks for omitted conditions is a common pitfall
 - Practise writing clear, concise explanations in complete sentences -- the AP exam rewards
-  communication skills and partial credit is available for showing correct reasoning even with
+  communication skills and partial credit is available for showing correct [reasoning](/glossary/) even with
   arithmetic errors
 - Work through released free-response questions under timed conditions; Section II (FRQ) allows 90
   minutes for 6 questions, approximately 12-15 minutes each

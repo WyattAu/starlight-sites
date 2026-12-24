@@ -22,7 +22,7 @@ categories:
 
 ## Human Body Systems
 
-This topic covers the major organ systems of the human body: the circulatory, respiratory,
+This topic covers the major organ systems of the [human body](/glossary/): the circulatory, respiratory,
 Digestive, nervous, endocrine, immune, and excretory systems.
 
 ## The Circulatory System
@@ -78,7 +78,7 @@ Valve closes, and the semilunar valve in the aorta opens. Blood flows to the bod
 - **Plasma:** liquid component (water, dissolved substances, proteins).
 - **Red blood cells (erythrocytes):** transport oxygen (contain haemoglobin). No nucleus. Biconcave
   disc shape.
-- **White blood cells (leucocytes):** part of the immune system (phagocytes, lymphocytes).
+- **White blood cells (leucocytes):** part of the [immune system](/glossary/) (phagocytes, lymphocytes).
 - **Platelets (thrombocytes):** blood clotting.
 
 **Worked Example: Adaptations of red blood cells.**
@@ -169,7 +169,7 @@ Accessory organs: liver, pancreas, gall bladder.
 
 **Mechanical digestion:** chewing (mouth), churning (stomach), peristalsis.
 
-**Chemical digestion:** breakdown by enzymes.
+**Chemical digestion:** breakdown by [enzymes](/glossary/).
 
 <div class="table-wrap">
 
@@ -194,7 +194,7 @@ Accessory organs: liver, pancreas, gall bladder.
 
 ### The Liver (OL/HL)
 
-Functions:
+[Functions](/glossary/):
 
 - Produces bile (emulsifies fats).
 - Detoxification (breaks down alcohol, drugs).
@@ -237,7 +237,7 @@ Pathway: receptor $\to$ sensory neuron $\to$ relay neuron $\to$ motor neuron $\t
 
 **Example:** touching a hot object:
 
-1. Heat receptors detect the stimulus.
+1. [Heat](/glossary/) receptors detect the stimulus.
 2. Sensory neuron transmits impulse to spinal cord.
 3. Relay neuron connects to motor neuron.
 4. Motor neuron stimulates effector (arm muscle to withdraw hand).
@@ -518,7 +518,7 @@ Many drugs work by affecting synaptic transmission:
 
 </div>
 
-**Negative feedback:** The mechanism by which the body maintains homeostasis. When a condition
+**Negative feedback:** The mechanism by which the body maintains [homeostasis](/glossary/). When a condition
 Deviates from its set point, the body initiates a corrective response that brings the condition back
 to normal, then the corrective response is switched off.
 
@@ -546,7 +546,7 @@ hypothalamus, which acts as the body's thermostat.
 - **Piloerection:** Hair erector muscles contract, causing body hair to stand up and trap a layer of
   insulating air next to the skin.
 - **Shivering:** Rapid involuntary contractions of skeletal muscles generate heat as a by-product of
-  respiration.
+  [respiration](/glossary/).
 - **Increased metabolic rate:** The thyroid gland secretes more thyroxine, which increases the basal
   metabolic rate, generating more heat.
 - **Behavioural responses:** Curling up, putting on clothes, seeking shelter.
@@ -557,7 +557,7 @@ hypothalamus, which acts as the body's thermostat.
   maximising heat loss by radiation.
 - **Sweating:** Sweat glands secrete sweat onto the skin surface. The evaporation of sweat absorbs
   latent heat from the skin, cooling the body. Each gram of water that evaporates absorbs
-  approximately 2.4 kJ of heat energy.
+  approximately 2.4 kJ of heat [energy](/glossary/).
 - **Decreased metabolic rate:** Less thyroxine is secreted, reducing heat production.
 - **Behavioural responses:** Removing clothing, seeking shade, drinking cold fluids.
 
@@ -588,7 +588,7 @@ negative feedback in action.
 
 **Osmoregulation:**
 
-The body must maintain the water potential of the blood within narrow limits. The kidneys are the
+The body must maintain the water potential of the blood within narrow [limits](/glossary/). The kidneys are the
 main organs of osmoregulation.
 
 **How the kidneys regulate water balance:**

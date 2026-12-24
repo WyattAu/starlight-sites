@@ -429,7 +429,7 @@ $$
 
 Electrostatics is about **how stationary charges create fields and exert forces**. The key idea is that charges don't act at a distance, they create an electric field that fills space, and other charges respond to that field.
 
-**Coulomb's law intuition:** The force between two charges follows an inverse-square law, just like gravity. But unlike gravity, electric charges come in two signs (positive and negative), so the force can be attractive or repulsive. The $1/r^2$ dependence means doubling the distance quarters the force.
+**[Coulomb's law](/glossary/) intuition:** The force between two charges follows an inverse-square law, just like gravity. But unlike gravity, electric charges come in two signs (positive and negative), so the force can be attractive or repulsive. The $1/r^2$ dependence means doubling the distance quarters the force.
 
 **Gauss's law intuition:** Gauss's law says the total electric flux through any closed surface equals the enclosed charge divided by $\epsilon_0$. It's always true, but only *useful* when symmetry lets you pull $E$ out of the integral. For a sphere, use a sphere. For a line, use a cylinder. For a plane, use a flat-ended cylinder. The right Gaussian surface turns a hard integral into simple algebra.
 
@@ -451,7 +451,7 @@ Electrostatics is about **how stationary charges create fields and exert forces*
 5. **Using the wrong Gaussian surface.** Choose the surface that matches the symmetry of the charge
    distribution. For a point charge or sphere, use a sphere. For a line or cylinder, use a cylinder.
    For a plane, use a cylinder with flat ends parallel to the plane.
-6. **Ignoring conductor behavior in electrostatics.** Inside a conductor in equilibrium,
+6. **Ignoring conductor behavior in electrostatics.** Inside a conductor in [equilibrium](/glossary/),
    $\vec{E} = 0$ and all excess charge resides on the surface. The surface is an equipotential.
 7. **Incorrectly handling series and parallel capacitors.** In series, the charge on each capacitor
    is the same. In parallel, the voltage across each capacitor is the same.
@@ -578,7 +578,7 @@ experimental methods, and applications relevant to the specification.
 **Key concepts include:**
 
 - fundamental principles and equations
-- SI units and dimensional analysis
+- SI units and dimensional [analysis](/glossary/)
 - mathematical modelling of physical phenomena
 - experimental techniques and measurement
 - applications to real-world problems

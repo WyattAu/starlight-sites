@@ -16,7 +16,7 @@ description: "Study notes for Functions with worked examples, practice problems,
 
 ## Functions
 
-高考 mathematics 学习笔记 - Functions
+高考 mathematics 学习笔记 - [Functions](/glossary/)
 
 ## 核心概念
 

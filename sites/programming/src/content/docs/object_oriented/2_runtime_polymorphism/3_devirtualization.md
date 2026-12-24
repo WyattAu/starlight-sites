@@ -21,7 +21,7 @@ categories:
 
 ## Devirtualization and Final Specifiers
 
-**Devirtualization** is a compiler optimization that replaces a virtual function call with a direct
+**Devirtualization** is a [compiler](/glossary/) optimization that replaces a virtual [function](/glossary/) call with a direct
 Call or inlines it entirely, eliminating the vtable lookup overhead. This section covers the
 Conditions for devirtualization, the role of `final`Profile-guided optimization, and type-based
 Devirtualization.
@@ -30,17 +30,17 @@ Devirtualization.
 
 **Devirtualization** is a compiler optimization that replaces a virtual function call with a
 **direct call** (or inlines it), eliminating the vtable lookup overhead. This is possible when the
-Compiler can prove the dynamic type of the object at compile time.
+Compiler can prove the dynamic type of the [object](/glossary/) at compile time.
 
 The C++ Standard does not define devirtualization -- it is a pure optimization. However, the
 Standard's type system and specifiers provide the information compilers need to perform it.
 
 Devirtualization is important because virtual dispatch prevents several critical optimizations:
 
-- **Inlining.** The compiler cannot inline a call whose target is determined at runtime.
-- **Constant propagation.** The return value of a virtual call cannot be propagated as a constant if
+- **Inlining.** The compiler cannot inline a call whose target is determined at [runtime](/glossary/).
+- **[Constant](/glossary/) propagation.** The [return](/glossary/) value of a virtual call cannot be propagated as a constant if
   the target is unknown.
-- **Loop unrolling.** Virtual calls inside loops prevent the loop body from being unrolled.
+- **[Loop](/glossary/) unrolling.** Virtual calls inside loops prevent the loop body from being unrolled.
 - **Dead code elimination.** If the virtual call has known side effects only in one target, the
   compiler cannot eliminate dead code without knowing the target.
 
@@ -48,9 +48,9 @@ Devirtualization is important because virtual dispatch prevents several critical
 
 A compiler may devirtualize when it can prove that the dynamic type equals the static type:
 
-1. **The object has a known final type.** If the class is marked `final` or the function is marked
+1. **The object has a known final type.** If the [class](/glossary/) is marked `final` or the function is marked
    `final`. The compiler knows there is no override.
-2. **The static type is exact.** When calling a virtual function on a local variable (not through a
+2. **The static type is exact.** When calling a virtual function on a local [variable](/glossary/) (not through a
    pointer or reference), the compiler knows the exact type.
 3. **Speculative devirtualization.** The compiler may emit a type check at runtime (using the vptr
    or type info) and branch to a direct call on the likely path, falling back to virtual dispatch on
@@ -229,7 +229,7 @@ int main() {
 
 :::tip
 - Mark leaf classes and leaf overrides as `final`.
-- Prefer local objects over heap-allocated objects where possible.
+- Prefer local objects over [heap](/glossary/)-allocated objects where possible.
 - Use PGO for hot code paths where the dynamic type distribution is predictable.
 - Compile with `-O2` or `-O3` (required for most devirtualization passes).
 :::
@@ -241,7 +241,7 @@ Understanding these barriers helps you write code that is amenable to optimizati
 
 ### Barrier 1: Multiple Inheritance
 
-Multiple inheritance introduces vptr offsets and additional indirection. When a method is called
+Multiple [inheritance](/glossary/) introduces vptr offsets and additional indirection. When a [method](/glossary/) is called
 through a base class pointer that is not the primary base, the compiler must adjust the `this`
 Pointer before performing the vtable lookup. This adjustment can prevent devirtualization.
 
@@ -583,7 +583,7 @@ int main() {
 }
 ```
 
-If the virtual call is on the hot path, consider replacing `std::function` with a template parameter
+If the virtual call is on the hot path, consider replacing `std::function` with a template [parameter](/glossary/)
 or a manually specialized callable to allow devirtualization.
 
 ## 3.12 Devirtualization of Returned Virtual Calls

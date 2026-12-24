@@ -22,7 +22,7 @@ categories:
 ## Compile-Time Branching and Constexpr Functions
 
 C++ provides multiple mechanisms for compile-time computation: `if constexpr` for type-based
-Dispatch within function bodies, `constexpr` functions that may be evaluated at compile time, and
+Dispatch within [function](/glossary/) bodies, `constexpr` functions that may be evaluated at compile time, and
 `consteval`/`constinit` specifiers that guarantee compile-time evaluation or initialization.
 Together, these tools enable zero-overhead computation that is resolved before the program runs.
 
@@ -138,7 +138,7 @@ But a taken branch with a side effect does execute at runtime.
 
 ## Type-Safe `to_string` with `if constexpr`
 
-Before `if constexpr`Writing a type-safe string conversion function required either specialization
+Before `if constexpr`Writing a type-safe [string](/glossary/) conversion function required either specialization
 or SFINAE. With `if constexpr`. The implementation is straightforward:
 
 ```cpp
@@ -284,7 +284,7 @@ Output:
 ```
 
 :::tip
-Full/partial template specialization for dispatching based on type properties because it keeps all
+Full/partial [template specialization](/glossary/) for dispatching based on type properties because it keeps all
 Logic in a single function body, avoids code duplication, and is easier to maintain. Specialization
 is still necessary when different types require fundamentally different function signatures or
 Return types.
@@ -293,7 +293,7 @@ Return types.
 ## `constexpr` Functions
 
 A `constexpr` function [N4950 §7.7] is a function that **may** be evaluated at compile time. If all
-of its arguments are constant expressions, the compiler is required to attempt compile-time
+of its arguments are constant expressions, the [compiler](/glossary/) is required to attempt compile-time
 Evaluation. If evaluation fails (e.g., because a runtime-dependent value is encountered), the
 Function is evaluated at runtime instead.
 
@@ -348,7 +348,7 @@ int main() {
 | -------- | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------- |
 | C++11    | Body must be a single `return` statement (with conditionals, loops allowed in the returned expression) | `constexpr int f(int x) { return x * x; }`                             |
 | C++14    | Body can contain loops, local variables, multiple statements                                           | `constexpr int fact(int n) { int r = 1; for (...) r *= i; return r; }` |
-| C++17    | `if constexpr`Inline variables, lambdas in constexpr contexts                                          | `constexpr auto f = [](int x) { return x * x; };`                      |
+| C++17    | `if constexpr`Inline variables, lambdas in [constexpr](/glossary/) contexts                                          | `constexpr auto f = [](int x) { return x * x; };`                      |
 | C++20    | Dynamic allocation (`new`/`delete` in constexpr), `std::vector``std::string``union``try`/`catch`       | `constexpr std::vector<int> v{1, 2, 3};`                               |
 | C++23    | `if constexpr` in more contexts, relaxed constexpr evaluation rules                                    | More non-trivial constexpr functions                                   |
 
@@ -418,7 +418,7 @@ Requirement).
 
 ## `constinit` --- Compile-Time Initialization (C++20)
 
-The `constinit` specifier [N4950 §6.6.3] guarantees that a variable with static or thread storage
+The `constinit` specifier [N4950 §6.6.3] guarantees that a [variable](/glossary/) with static or thread storage
 Duration is **zero-initialized at compile time**. It does not make the variable `const` --- the
 Variable can be modified at runtime. `constinit` prevents the **static initialization order fiasco**
 [N4950 §6.6.3.2]:
@@ -555,7 +555,7 @@ HELLO CONSTEXPR WORLD
 Allocations must be **transient** --- they must be deallocated before the end of the constant
 Evaluation. The result of a `constexpr` function must not contain heap allocations
 (pointers/references to the heap). This is why `constexpr std::vector<int> v{1, 2, 3};` is valid as
-A local variable in a constexpr context, but you cannot return a heap-allocated vector and use it as
+A local variable in a constexpr context, but you cannot return a heap-allocated [vector](/glossary/) and use it as
 A template argument. C++23 relaxes this further for non-transient allocations in some contexts.
 :::
 
@@ -637,7 +637,7 @@ key: "key'', value: "value'
 
 ## Intuition
 
-`if constexpr` is a compile-time if statement that tells the compiler to discard the branch that does not apply, the way a choose-your-own-adventure book skips entire chapters based on your choice. At compile time, only the true branch is instantiated, preventing compilation errors in code that would never execute. This replaces the messy template specialization patterns that were previously needed, like having to write separate booklets for each adventure instead of one book with conditional pages.
+`if constexpr` is a compile-time [if statement](/glossary/) that tells the compiler to discard the branch that does not apply, the way a choose-your-own-adventure book skips entire chapters based on your choice. At compile time, only the true branch is instantiated, preventing [compilation](/glossary/) errors in code that would never execute. This replaces the messy template specialization patterns that were previously needed, like having to write separate booklets for each adventure instead of one book with conditional pages.
 
 ## Worked Examples
 

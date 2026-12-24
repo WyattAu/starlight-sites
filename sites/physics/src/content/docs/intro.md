@@ -26,11 +26,11 @@ Welcome to the physics notes. These notes cover undergraduate physics, from clas
 
 ## Intuition
 
-**Understanding the rules of the universe:** Physics is the most fundamental science, it describes the rules that govern everything from subatomic particles to galaxies. It is the science of "how things work" at the deepest level.
+**Understanding the rules of the universe:** Physics is the most fundamental science, it describes the rules that govern everything from subatomic particles to galaxies. It is the science of "how things [work](/glossary/)" at the deepest level.
 
 **Why it matters:** Physics underpins all technology, from the semiconductors in your phone to the GPS satellites that guide your navigation. Understanding physics gives you the tools to model, predict, and engineer the physical world.
 
-**The key insight:** Physics progresses by finding unifications, electricity and magnetism became electromagnetism, thermodynamics and mechanics became statistical mechanics, and general relativity and quantum mechanics are still waiting to be unified.
+**The key insight:** Physics progresses by finding unifications, electricity and magnetism became electromagnetism, thermodynamics and mechanics became statistical mechanics, and [general relativity](/glossary/) and quantum mechanics are still waiting to be unified.
 
 ## Why This Matters
 
@@ -38,10 +38,10 @@ Physics describes the fundamental laws governing the universe, from the motion o
 
 ## What You Will Find
 
-- **Classical Mechanics**: Newtonian, Lagrangian, and Hamiltonian formulations for describing motion and dynamics. From projectile motion to orbital mechanics, classical mechanics provides the tools to analyse any macroscopic system. Conservation laws (energy, momentum, angular momentum) simplify complex problems.
+- **Classical Mechanics**: Newtonian, Lagrangian, and Hamiltonian formulations for describing motion and dynamics. From projectile motion to orbital mechanics, classical mechanics provides the tools to analyse any macroscopic system. Conservation laws (energy, [momentum](/glossary/), [angular momentum](/glossary/)) simplify complex problems.
 - **Electromagnetism**: Maxwell's equations, electromagnetic waves, and the interaction of fields with matter. Electromagnetism is the force behind electronics, light, and chemistry. Maxwell's equations are the foundation of all electrical engineering.
 - **Quantum Mechanics**: Wave functions, operators, and the probabilistic description of physical systems. Quantum mechanics governs atoms, molecules, and subatomic particles. It explains the periodic table, chemical bonding, and the behaviour of semiconductors.
-- **Thermal Physics**: Thermodynamics, statistical mechanics, and the connection between microscopic and macroscopic properties. Thermal physics explains heat, entropy, and phase transitions. Statistical mechanics bridges the gap between individual particles and bulk properties.
+- **Thermal Physics**: Thermodynamics, statistical mechanics, and the connection between microscopic and macroscopic properties. Thermal physics explains [heat](/glossary/), [entropy](/glossary/), and phase transitions. Statistical mechanics bridges the gap between individual particles and bulk properties.
 - **Optics**: Wave optics, interference, diffraction, and polarisation. Optics describes how light propagates, interferes, and diffracts. Applications include lasers, holography, and optical fibres.
 - **Solid State Physics**: Crystal structures, band theory, superconductivity. Solid state physics explains the properties of materials from their atomic structure. Semiconductors, superconductors, and magnets are all solid state phenomena.
 - **Particle Physics and Cosmology**: The Standard Model, Big Bang, dark matter. Particle physics identifies the fundamental building blocks of matter and the forces between them. Cosmology traces the history of the universe from the Big Bang to the present.
@@ -63,7 +63,7 @@ Physics describes the fundamental laws governing the universe, from the motion o
 
 | Domain | Core Principle | Key Equations | Connection to Other Branches |
 | -------- | --------------- | --------------- | ------------------------------ |
-| Classical Mechanics | Force causes acceleration | $\mathbf{F} = m\mathbf{a}$, $L = T - V$ | Foundation for all other domains |
+| Classical Mechanics | Force causes [acceleration](/glossary/) | $\mathbf{F} = m\mathbf{a}$, $L = T - V$ | Foundation for all other domains |
 | Electromagnetism | Changing fields produce each other | $\nabla \times \mathbf{E} = -\frac{\partial \mathbf{B}}{\partial t}$ | Explains light, chemistry, electronics |
 | Quantum Mechanics | Measurements yield discrete values | $\hat{H}\psi = E\psi$ | Governs atoms, molecules, semiconductors |
 | Thermodynamics | Entropy of isolated systems never decreases | $dS \geq \frac{\delta Q}{T}$ | Limits efficiency of all engines |

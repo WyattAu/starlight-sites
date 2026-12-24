@@ -23,7 +23,7 @@ categories:
 ## Shakespeare
 
 :::note
-(with Pre-1900 Poetry) | WJEC/Eduqas Paper 1 Section A
+(with Pre-1900 Poetry) | WJEC/Eduqas [Paper](/glossary/) 1 Section A
 
 ## 1. Why Shakespeare Is Compulsory
 
@@ -44,7 +44,7 @@ Who can write well about Shakespeare can write well about almost anything on the
 ### 2.1 Elizabethan and Jacobean England
 
 Shakespeare's career spanned the reigns of Elizabeth I (1558--1603) and James I (1603--1625). The
-transition from the Elizabethan to the Jacobean period coincides with a shift in the tone and
+transition from the Elizabethan to the Jacobean period coincides with a shift in the [tone](/glossary/) and
 subject matter of the plays. The comedies of the 1590s tend toward romance and festive resolution;
 The tragedies of the early 1600s are darker, more psychologically complex, and more preoccupied with
 political instability.
@@ -59,7 +59,7 @@ Key contextual factors for GCSE study include:
   angels to kings to peasants to animals -- occupied a divinely ordained position. Disruption of
   this order, as in _Macbeth_, was believed to cause cosmic disorder reflected in unnatural events.
 - **Religious tension.** England was a Protestant nation after the Reformation, but Catholicism
-  persisted as an underground faith. The threat of Catholic conspiracy, the Gunpowder Plot of 1605,
+  persisted as an underground faith. The threat of Catholic conspiracy, the Gunpowder [Plot](/glossary/) of 1605,
   and the anxieties surrounding religious identity permeate the plays of this period.
 - **Gender hierarchy.** Women were legally and economically subordinate to men. Marriage was
   primarily an economic transaction. Female characters who defy gender norms -- Lady Macbeth,
@@ -85,14 +85,14 @@ as drama.
   stage direction rather than actual stage darkness.
 - **An all-male cast.** Female roles were played by boy actors. This has implications for the
   analysis of gender: when Viola disguises herself as a man in _Twelfth Night_, the audience is
-  watching a boy actor playing a woman playing a man, creating layers of theatrical irony.
+  watching a boy actor playing a woman playing a man, creating layers of theatrical [irony](/glossary/).
 
 ### 2.3 Acting Companies
 
 Shakespeare was a shareholder in the Lord Chamberlain's Men (later the King's Men), one of two
 leading playing companies in London. The company system shaped the plays in several ways:
 
-- **Fixed repertoire.** A company might have thirty or more plays in active rotation. This meant
+- **Fixed repertoire.** A company might have thirty or more plays in active [rotation](/glossary/). This meant
   that plays had to be memorable and immediately engaging -- there was no expectation that the
   audience had seen or would see the play more than once.
 - **Type-casting.** Actors specialised in particular roles. Richard Burbage, Shakespeare's leading
@@ -120,7 +120,7 @@ signals emotional disturbance, urgency, or significance.
 
 **Blank verse** is unrhymed iambic pentameter. It is the default medium of Shakespeare's serious
 Drama. Characters of high status -- kings, nobles, tragic heroes -- speak in blank verse. The shift
-from verse to prose (see below) is therefore a significant marker of tone, status, or State of mind.
+from verse to [prose](/glossary/) (see below) is therefore a significant marker of tone, status, or State of mind.
 
 ### 3.3 Prose
 
@@ -153,7 +153,7 @@ English than to Middle English (Chaucer) but retains features that can cause dif
 ### 3.5 Wordplay, Puns, and Double Meanings
 
 Shakespeare is extraordinarily fond of wordplay. His puns range from crude bawdy humour to
-sophisticated intellectual irony. In _Macbeth_, the Porter's scene (2.3) is a tour de force of
+sophisticated intellectual irony. In _Macbeth_, the Porter's scene (2.3) is a tour de [force](/glossary/) of
 Equivocation -- the pun on "lie" (to recline, to tell a falsehood, to have sexual intercourse)
 Simultaneously provides comic relief and deepens the play's thematic preoccupation with deception.
 In _Richard III_, Gloucester's opening line -- "Now is the winter of our discontent / Made glorious
@@ -163,12 +163,12 @@ Yorkist faction.
 ### 3.6 Metaphors, Similes, and Imagery
 
 Shakespeare's figurative language is his most powerful analytical tool. Extended metaphors (or
-**conceits**) structure whole passages or scenes. The "taper" (candle) metaphor in _Macbeth_ 5.5 --
+**conceits**) structure whole passages or scenes. The "taper" (candle) [metaphor](/glossary/) in _Macbeth_ 5.5 --
 "She should have died hereafter; / There would have been a time for such a word" -- develops into
 the image of life as a "poor player / That struts and frets his hour upon the stage," linking the
 themes of mortality, performance, and meaninglessness.
 
-Imagery clusters are crucial for GCSE analysis. In _Macbeth_, the recurring imagery of blood,
+[Imagery](/glossary/) clusters are crucial for GCSE analysis. In _Macbeth_, the recurring imagery of blood,
 Darkness, and disorder reinforces the play's central concerns with guilt and the corruption of the
 natural order. In _Romeo and Juliet_, the opposition between light and dark imagery structures the
 presentation of the lovers' relationship. Students should trace imagery patterns across a play
@@ -176,9 +176,9 @@ rather than treating individual images in isolation.
 
 ## 4. Key Plays by Category
 
-Shakespeare's plays are traditionally divided into three genres: tragedy, comedy, and history. (The
+Shakespeare's plays are traditionally divided into three genres: [tragedy](/glossary/), [comedy](/glossary/), and history. (The
 first Folio of 1623 adds a fourth category -- "tragi-comedy" -- for _Cymbeline_, _The Winter's
-Tale_, and _The Tempest_.) The genre conventions of each category provide an analytical framework:
+Tale_, and _The Tempest_.) The [genre](/glossary/) conventions of each category provide an analytical framework:
 Tragedy follows the fall of a great figure through fatal error; comedy moves toward social
 Reconciliation and marriage; history dramatises the English monarchy.
 
@@ -206,7 +206,7 @@ psychological disintegration; appearance versus reality.
 - Act 2, Scene 2: The murder of Duncan and its immediate aftermath. Lady Macbeth's claim that "a
   little water clears us of this deed" becomes deeply ironic in retrospect.
 - Act 3, Scene 4: The banquet scene. Banquo's ghost is visible to Macbeth but not to the other
-  guests, creating dramatic irony and signalling Macbeth's isolation.
+  guests, creating [dramatic irony](/glossary/) and signalling Macbeth's isolation.
 - Act 5, Scene 1: Lady Macbeth's sleepwalking scene. Her compulsive hand-washing ("Out, damned
   spot!") reveals the psychological consequences of the murder she has suppressed.
 - Act 5, Scene 5: Macbeth's "tomorrow, and tomorrow, and tomorrow" soliloquy. One of the most
@@ -228,8 +228,8 @@ Versus age; the individual versus society; passion and reason.
 - Act 1, Scene 5: The ballroom scene. Romeo and Juliet's first exchange is a **sonnet** -- a
   fourteen-line poem with a specific rhyme scheme (ababcdcdefefgg) -- which they compose together,
   signalling their instant and total connection.
-- Act 2, Scene 2: The balcony scene. Juliet's monologue ("O Romeo, Romeo! wherefore art thou
-  Romeo?") is one of the most famous in the canon. Note the use of oxymoron ("beautiful tyrant,
+- Act 2, Scene 2: The balcony scene. Juliet's [monologue](/glossary/) ("O Romeo, Romeo! wherefore art thou
+  Romeo?") is one of the most famous in the canon. Note the use of [oxymoron](/glossary/) ("beautiful tyrant,
   fiend angelical") to express the paradox of loving an enemy.
 - Act 3, Scene 1: The death of Mercutio. This scene marks the structural pivot from comedy to
   tragedy. Mercutio's curse -- "A plague o' both your houses!" -- resonates through the rest of the
@@ -242,7 +242,7 @@ Versus age; the individual versus society; passion and reason.
 
 - **Othello (c. 1603):** The tragedy of jealousy. Iago's manipulation of Othello into believing that
   Desdemona has been unfaithful explores themes of racial prejudice, military honour, and the
-  destructive power of insinuation. The "handkerchief" motif is a masterclass in how a physical
+  destructive power of insinuation. The "handkerchief" [motif](/glossary/) is a masterclass in how a physical
   object can carry symbolic weight.
 - **King Lear (c. 1605--06):** The tragedy of suffering and redemption. Lear's division of his
   kingdom between his daughters Goneril and Regan, and his banishment of the honest Cordelia, leads
@@ -360,7 +360,7 @@ Speaks their thoughts aloud. Soliloquies serve several dramatic functions:
   characters do not.
 - They allow the playwright to explore philosophical, moral, or existential questions through the
   voice of a specific character.
-- They provide structural punctuation, marking moments of decision, reflection, or crisis.
+- They provide structural punctuation, marking moments of decision, [reflection](/glossary/), or crisis.
 
 ### 5.2 How to Analyse a Soliloquy
 
@@ -377,7 +377,7 @@ When analysing a soliloquy, address the following elements:
 5. **Verse form.** Is the speech in iambic pentameter? Are there departures from the pattern? If so,
    where and why?
 6. **Dramatic function.** What does this soliloquy achieve in the play? How does it advance the
-   plot, develop character, or explore theme?
+   plot, develop character, or explore [theme](/glossary/)?
 
 ## 6. Shakespearean Criticism
 
@@ -404,7 +404,7 @@ they were novels rather than drama.
 
 In _Shakespeare Our Contemporary_, Kott argued that Shakespeare's plays spoke directly to the
 anxieties of the twentieth century: totalitarianism, existential absurdity, and political violence.
-His reading of _Macbeth_ as a study of political terror and _King Lear_ as an existential allegory
+His reading of _Macbeth_ as a study of political terror and _King Lear_ as an existential [allegory](/glossary/)
 Opened new avenues for performance and interpretation.
 
 ### 6.4 Stephen Greenblatt and New Historicism (1980s onward)
@@ -438,9 +438,9 @@ Five-act structure follows this pattern:
 
 | Act                  | Function                                                                             |
 | -------------------- | ------------------------------------------------------------------------------------ |
-| Act 1                | **Exposition.** Introduction of characters, setting, and the central conflict.       |
+| Act 1                | **Exposition.** Introduction of characters, setting, and the central [conflict](/glossary/).       |
 | Act 2                | **Rising action.** Development of the conflict; complications and obstacles.         |
-| Act 3 | **Climax.** The turning point of the play. In tragedy, this is often the point of no return. |
+| Act 3 | **[Climax](/glossary/).** The turning point of the play. In tragedy, this is often the point of no return. |
 | Act 4 | **Falling action.** The consequences of the climax unfold. In tragedy, the hero's decline accelerates. |
 | Act 5 | **Resolution.** The conclusion: in tragedy, death; in comedy, marriage and reconciliation. |
 
@@ -460,7 +460,7 @@ Shakespeare develops character through:
   what they say.
 - **What others say about them.** Other characters' descriptions provide an external perspective
   that may confirm, complicate, or contradict a character's self-presentation.
-- **Dramatic juxtaposition.** Shakespeare frequently pairs contrasting characters (Macbeth and
+- **Dramatic [juxtaposition](/glossary/).** Shakespeare frequently pairs contrasting characters (Macbeth and
   Banquo, Romeo and Mercutio, Beatrice and Hero) so that each illuminates the other.
 
 ### 7.3 Language
@@ -555,7 +555,7 @@ WJEC/Eduqas requires the study of one Shakespeare play from:
 - _The Tempest_
 - _Henry V_
 
-The WJEC specification additionally requires the study of Welsh poetry in translation. The Eduqas
+The WJEC specification additionally requires the study of Welsh poetry in [translation](/glossary/). The Eduqas
 Specification follows the English pattern. Both are open-book for Shakespeare. The examination
 Question requires an extract-based response linked to the whole play.
 
@@ -617,7 +617,7 @@ terminology, approaches, and critical perspectives.
 - theories of language and meaning
 
 Developing a precise analytical vocabulary and practising close reading are essential for strong
-performance in this area.
+performance in this [area](/glossary/).
 :::
 
 ## Cross-References

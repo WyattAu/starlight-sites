@@ -21,9 +21,9 @@ categories:
 
 ## Compare-and-Swap (CAS) Loops
 
-This section covers the CAS loop pattern, the difference between `compare_exchange_weak` and
+This section covers the CAS [loop](/glossary/) pattern, the difference between `compare_exchange_weak` and
 `compare_exchange_strong`. When weak CAS is preferable, linearizability of CAS-based data Structures,
-a lock-free reference counting implementation, and common CAS loop idioms.
+a [lock](/glossary/)-free reference counting implementation, and common CAS loop idioms.
 
 ## CAS Loop Pattern
 
@@ -66,7 +66,7 @@ bool compare_exchange_strong(T& expected, T desired,
     memory_order success, memory_order failure);
 ```
 
-On failure, `expected` is updated to the current value of the atomic variable, allowing the caller
+On failure, `expected` is updated to the current value of the atomic [variable](/glossary/), allowing the caller
 to recompute `desired` and retry.
 
 :::tip
@@ -78,7 +78,7 @@ spurious Failure).
 
 On some architectures (notably ARMv8 using LL/SC, Load-Linked/Store-Conditional),
 `compare_exchange_weak` maps directly to the hardware instruction and can be implemented without a
-Retry loop in the runtime library. `compare_exchange_strong` may require the implementation to
+Retry loop in the [runtime](/glossary/) library. `compare_exchange_strong` may require the implementation to
 Insert a retry loop, making it slightly more expensive.
 
 For CAS loops that already retry on failure, `compare_exchange_weak` avoids double-retrying:
@@ -200,9 +200,9 @@ int main() {
 ```
 
 :::note
-Operation. The acquire semantics ensure that all accesses to the object (sequenced-before the
-Release) are visible to the thread that performs the destruction. The release semantics ensure that
-the destruction itself is visible to other threads. The `fetch_sub` return value is checked against
+Operation. The acquire [semantics](/glossary/) ensure that all accesses to the [object](/glossary/) (sequenced-before the
+Release) are visible to the [thread](/glossary/) that performs the destruction. The release semantics ensure that
+the destruction itself is visible to other threads. The `fetch_sub` [return](/glossary/) value is checked against
 1 (not 0) because `fetch_sub` returns the **old** value [N4950 §31.7.2].
 :::
 
@@ -213,14 +213,14 @@ the destruction itself is visible to other threads. The `fetch_sub` return value
 | Pattern                    | Description                            | Use Case                       |
 | -------------------------- | -------------------------------------- | ------------------------------ |
 | **Read-modify-write**      | Load, compute, CAS                     | Counter increment, flag toggle |
-| **Insert into list**       | Load head, set new->next, CAS head     | Lock-free stack push           |
+| **Insert into list**       | Load head, set new->next, CAS head     | Lock-free [stack](/glossary/) push           |
 | **Remove from list**       | Load head, read next, CAS head to next | Lock-free stack pop            |
-| **Update with validation** | Load, validate invariants, CAS         | Lock-free queue (ABA-safe)     |
+| **Update with validation** | Load, validate invariants, CAS         | Lock-free [queue](/glossary/) (ABA-safe)     |
 
 </div>
 
 :::tip
-Failed CAS. The `compare_exchange_weak` function automatically updates `expected` to the current
+Failed CAS. The `compare_exchange_weak` [function](/glossary/) automatically updates `expected` to the current
 Value on failure, so you can use it directly in the next iteration"s computation.
 :::
 
@@ -540,7 +540,7 @@ bool was_set = flag.test_and_set(std::memory_order_acquire);
 flag.clear(std::memory_order_release);
 ```
 
-Use `std::atomic_flag` when you need a guaranteed lock-free boolean flag and cannot rely on
+Use `std::atomic_flag` when you need a guaranteed lock-free [boolean](/glossary/) flag and cannot rely on
 `std::atomic<bool>` being lock-free (which it isn't on some exotic architectures).
 
 ---
@@ -719,7 +719,7 @@ the head swings, so it can never be recycled and re-inserted. The tail pointer m
 - **Using `compare_exchange_strong` inside tight CAS loops.** Strong CAS may retry internally on
   architectures with LL/SC (like ARM), causing double-retrying. Always use `compare_exchange_weak`
   in loops and only use strong CAS for single-attempt operations (e.g., initializing a lazy
-  singleton).
+  [singleton](/glossary/)).
 - **Wrong memory order on CAS failure.** The failure order must not be `release` or `acq_rel`. A
   common mistake is passing `memory_order_acq_rel` for both success and failure. The failure case
   does not perform a store, so `release` semantics are meaningless. Use `memory_order_acquire` or

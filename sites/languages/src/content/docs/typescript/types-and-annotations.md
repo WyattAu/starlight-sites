@@ -867,7 +867,7 @@ implementation, and key applications.
 
 ## Intuition
 
-TypeScript's type system is your compile-time documentation. Primitives like string and number map directly to JavaScript values. The key insight is understanding any versus unknown: any disables type checking entirely while unknown forces you to narrow before use. Union types create value sets where only shared members are accessible, and discriminated unions enable exhaustive pattern matching. Type narrowing through control flow analysis lets the compiler track exactly which type a variable holds at each point in your code.
+TypeScript's type system is your compile-time documentation. Primitives like string and number map directly to JavaScript values. The key insight is understanding any versus unknown: any disables type checking entirely while unknown forces you to narrow before use. Union types create value sets where only shared members are accessible, and discriminated unions enable exhaustive [pattern matching](/glossary/). Type narrowing through control flow analysis lets the compiler track exactly which type a variable holds at each point in your code.
 
 ## Cross-References
 

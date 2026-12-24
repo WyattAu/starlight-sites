@@ -19,7 +19,7 @@ description: "Starting from Maxwell' s equations in differential form, derive th
 
 **Problem 1.** Starting from Maxwell's equations in differential form, derive the continuity
 Equation $\nabla \cdot \mathbf{J} + \partial\rho/\partial t = 0$. Explain why this result Requires
-the displacement current term.
+the [displacement](/glossary/) current term.
 
 <details>
 <summary>Solution</summary>
@@ -42,7 +42,7 @@ $$
 $$
 
 Without the displacement current term, we would obtain $\nabla \cdot \mathbf{J} = 0$ Which Violates
-charge conservation whenever $\partial\rho/\partial t \neq 0$ (e.g., inside a Charging capacitor).
+charge conservation whenever $\partial\rho/\partial t \neq 0$ (e.g., inside a Charging [capacitor](/glossary/)).
 
 _Cross-reference:_ Section 1.3, Section 4.5.
 
@@ -55,7 +55,7 @@ the bound surface charge density.
 <details>
 <summary>Solution</summary>
 
-By spherical symmetry, $\mathbf{D}$ is radial. Use Gauss's law for $\mathbf{D}$ with a Spherical
+By spherical symmetry, $\mathbf{D}$ is radial. Use [Gauss's law](/glossary/) for $\mathbf{D}$ with a Spherical
 Gaussian surface of radius $r$:
 
 For $r \lt R$: $D \cdot 4\pi r^2 = q \implies \mathbf{D} = \frac{q}{4\pi r^2}\,\hat{\mathbf{r}}$.
@@ -82,7 +82,7 @@ _Cross-reference:_ Section 2.10.
 </details>
 
 **Problem 3.** An infinitely long cylindrical shell of radius $R$ carries a uniform surface Charge
-density $\sigma$. Find the electric field everywhere.
+density $\sigma$. Find the [electric field](/glossary/) everywhere.
 
 <details>
 <summary>Solution</summary>
@@ -140,7 +140,7 @@ $$
 V_a = \frac{Q}{4\pi\varepsilon_0}\!\left(\frac{1}{a} - \frac{1}{b}\right)
 $$
 
-This is the capacitance of the spherical capacitor: $C = Q/V_a = 4\pi\varepsilon_0 ab/(b-a)$.
+This is the [capacitance](/glossary/) of the spherical capacitor: $C = Q/V_a = 4\pi\varepsilon_0 ab/(b-a)$.
 
 _Cross-reference:_ Section 2.3, Section 2.4.
 
@@ -492,7 +492,7 @@ _Cross-reference:_ Section 3.7, Section 3.8.
 
 **Problem 15.** A rectangular conducting loop of width $w = 0.1$ m and length $\ell = 0.2$ m Has
 resistance $R = 5\ \Omega$. One end enters a region of uniform magnetic field $B = 0.5$ T
-(perpendicular to the loop) at velocity $v = 2$ m/s. Find the induced EMF and Current.
+(perpendicular to the loop) at [velocity](/glossary/) $v = 2$ m/s. Find the induced EMF and Current.
 
 <details>
 <summary>Solution</summary>
@@ -523,7 +523,7 @@ _Cross-reference:_ Section 4.1, Section 4.4.
 
 </details>
 
-**Problem 16.** A plane electromagnetic wave in vacuum has
+**Problem 16.** A plane [electromagnetic wave](/glossary/) in vacuum has
 $\mathbf{E} = 100\cos(kz - \omega t)\,\hat{\mathbf{x}}$ V/m. Find $B_0$ The time-averaged intensity,
 and the radiation pressure on a perfectly absorbing Surface.
 
@@ -640,7 +640,7 @@ _Cross-reference:_ Section 7.4, Section 1.1.
 
 ## Intuition
 
-Maxwell's equations are the four laws that govern all classical electromagnetic phenomena. Gauss's law says electric charges create field lines that spread outward; the magnetostatic version says magnetic field lines always close on themselves. Faraday's law and the Ampere-Maxwell law describe how changing fields create each other: a changing magnetic field produces an electric field and vice versa. This mutual regeneration is what allows electromagnetic waves to propagate through empty space, carrying energy and momentum without any medium.
+Maxwell's equations are the four laws that govern all classical electromagnetic phenomena. Gauss's law says electric charges create field lines that spread outward; the magnetostatic version says magnetic field lines always close on themselves. Faraday's law and the Ampere-Maxwell law describe how changing fields create each other: a changing magnetic field produces an electric field and vice versa. This mutual regeneration is what allows electromagnetic waves to propagate through empty space, carrying energy and [momentum](/glossary/) without any medium.
 
 ## Cross-References
 

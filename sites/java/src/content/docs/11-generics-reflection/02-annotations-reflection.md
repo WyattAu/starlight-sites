@@ -24,7 +24,7 @@ categories:
 ### @Override
 
 `@Override` (JDK 5) marks a method as intending to override a method from a superclass or implement
-A method from an interface. The compiler verifies the declaration actually overrides something:
+A method from an [interface](/glossary/). The compiler verifies the declaration actually overrides something:
 
 ```java
 public class Dog {
@@ -79,7 +79,7 @@ public class LegacyService {
 Parameters (all optional, added in JDK 9):
 
 - `since`: version since which the element has been deprecated
-- `forRemoval`: whether the element is intended for removal in a future version
+- `forRemoval`: whether the element is intended for removal in a [future](/glossary/) version
 
 `@SuppressWarnings("deprecation")` suppresses the warning at a usage site.
 
@@ -96,7 +96,7 @@ Parameters (all optional, added in JDK 9):
 | `"rawtypes"`    | Raw type usage (subset of unchecked)                 |
 | `"unused"`      | Unused variables, methods, parameters                |
 | `"serial"`      | Missing `serialVersionUID` in Serializable classes   |
-| `"varargs"`     | Heap pollution from varargs with non-reifiable types |
+| `"varargs"`     | Heap pollution from [varargs](/glossary/) with non-reifiable types |
 
 </div>
 
@@ -114,7 +114,7 @@ public class Config {
 
 ### @FunctionalInterface
 
-`@FunctionalInterface` (JDK 8) marks an interface as intended to be a functional interface (SAM type
+`@FunctionalInterface` (JDK 8) marks an interface as intended to be a [functional interface](/glossary/) (SAM type
 - single abstract method). The compiler enforces that the interface has exactly one abstract method:
 
 ```java
@@ -150,7 +150,7 @@ it makes intent explicit and catches accidental additions.
 ### Other Built-in Annotations
 
 - `@SafeVarargs` (JDK 7), suppresses heap pollution warnings on varargs methods/constructors. Must
-  be on `final`, `static` or `private` methods (or constructors). Applying it on non-final instance
+  be on `final`, `static` or `private` methods (or constructors). Applying it on non-[final](/glossary/) instance
   methods is a compile error (JDK 9+).
 - `@Native` (JDK 8), marks a `static final` field as a constant that may be referenced from native
   code. The field must be initialized to a compile-time constant.
@@ -158,12 +158,12 @@ it makes intent explicit and catches accidental additions.
 
 ## Meta-Annotations
 
-Meta-annotations are annotations that apply to other annotation declarations. They control how
+Meta-[annotations](/glossary/) are annotations that apply to other annotation declarations. They control how
 Custom annotations behave.
 
 ### @Retention
 
-`@Retention` (JDK 5) specifies how long an annotation is retained. Takes a `RetentionPolicy` enum
+`@Retention` (JDK 5) specifies how long an annotation is retained. Takes a `RetentionPolicy` [enum](/glossary/)
 Value:
 
 <div class="table-wrap">
@@ -172,7 +172,7 @@ Value:
 | --------- | -------------------------------------------------------------- |
 | `SOURCE`  | Discarded by the compiler (not in `.class` files)              |
 | `CLASS`   | Retained in `.class` files but not loaded at runtime (default) |
-| `RUNTIME` | Available at runtime via reflection                            |
+| `RUNTIME` | Available at runtime via [reflection](/glossary/)                            |
 
 </div>
 
@@ -187,9 +187,9 @@ public @interface Optimizable { } // not readable at runtime
 public @interface Column { String name(); } // readable via reflection
 ```
 
-If you need to read annotations at runtime (for framework processing, serialization config, etc.),
+If you need to read annotations at runtime (for framework processing, [serialization](/glossary/) config, etc.),
 Use `RUNTIME`. If annotations are purely for compile-time checking (lint rules, code generation),
-`SOURCE` is appropriate. `CLASS` is rarely used directly, it exists for tools that process class
+`SOURCE` is appropriate. `CLASS` is rarely used directly, it exists for tools that process [class](/glossary/)
 Files without loading them into the JVM.
 
 ### @Target
@@ -201,18 +201,18 @@ Files without loading them into the JVM.
 
 | ElementType                 | Applies to                                         |
 | --------------------------- | -------------------------------------------------- |
-| `TYPE`                      | Classes, interfaces, enums, records                |
+| `TYPE`                      | Classes, interfaces, enums, [records](/glossary/)                |
 | `FIELD`                     | Fields (including enum constants)                  |
 | `METHOD`                    | Methods                                            |
-| `PARAMETER`                 | Method/constructor parameters                      |
+| `PARAMETER`                 | Method/[constructor](/glossary/) parameters                      |
 | `CONSTRUCTOR`               | Constructors                                       |
 | `LOCAL_VARIABLE`            | Local variables                                    |
 | `ANNOTATION_TYPE`           | Annotation declarations                            |
-| `PACKAGE`                   | Package declarations (in `package-info.java`)      |
-| `TYPE_PARAMETER` (JDK 8)    | Type parameter declarations                        |
+| `PACKAGE`                   | [Package](/glossary/) declarations (in `package-info.java`)      |
+| `TYPE_PARAMETER` (JDK 8)    | [Type parameter](/glossary/) declarations                        |
 | `TYPE_USE` (JDK 8)          | Any type use (generics, casts, implements, throws) |
 | `MODULE` (JDK 9)            | Module declarations                                |
-| `RECORD_COMPONENT` (JDK 16) | Record components                                  |
+| `RECORD_COMPONENT` (JDK 16) | [Record](/glossary/) components                                  |
 
 </div>
 
@@ -251,7 +251,7 @@ public class UserService extends BaseService { }
 Limitations:
 
 - Only works for class-level annotations, not methods or fields.
-- Only applies to direct inheritance, interfaces implementing other interfaces do not inherit
+- Only applies to direct [inheritance](/glossary/), interfaces implementing other interfaces do not inherit
   annotations.
 - A subclass annotation overrides the inherited one.
 
@@ -619,7 +619,7 @@ Limitations:
   ByteBuddy.
 - `equals`, `hashCode` and `toString` are also dispatched to the handler (default implementations in
   `Proxy`).
-- The proxy object is an instance of `java.lang.reflect.Proxy` and all specified interfaces.
+- The proxy [object](/glossary/) is an instance of `java.lang.reflect.Proxy` and all specified interfaces.
 
 ### Common Proxy Use Cases
 
@@ -780,8 +780,8 @@ int val = (int) arrayVH.getVolatile(arr, 1); // volatile read
 
 ### Invokedynamic (JDK 7)
 
-`invokedynamic` is a JVM bytecode instruction that defers method linkage to runtime. Foundation for
-Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and string concatenation (JDK 9+).
+`invokedynamic` is a JVM [bytecode](/glossary/) instruction that defers method linkage to runtime. Foundation for
+Lambda expressions (JDK 8), dynamic languages (Groovy, JRuby), and [string](/glossary/) concatenation (JDK 9+).
 You rarely use it directly unless building a language runtime, the JVM links the call site through
 A `CallSite` object and a bootstrap method.
 
@@ -822,7 +822,7 @@ Runtime. This is what Hibernate, Spring, and Mockito do for performance-critical
 
 The JIT compiler cannot optimize through reflection boundaries, a reflective call site is an opaque
 Barrier. The called method is not inlined, escape analysis doesn't work across it, and loop
-Optimizations cannot see through reflective dispatch. `MethodHandle.invokeExact` is an exception:
+Optimizations cannot see through reflective dispatch. `MethodHandle.invokeExact` is an [exception](/glossary/):
 The JIT can sometimes inline through it because the type is known at the call site.
 
 ## Common Pitfalls
@@ -830,7 +830,7 @@ The JIT can sometimes inline through it because the type is known at the call si
 ### Security Manager and Access Control
 
 `setAccessible(true)` bypasses Java's access control. In security-managed environments (JDK 16+ with
-Strong encapsulation), this throws `InaccessibleObjectException` for module-internal classes:
+Strong [encapsulation](/glossary/)), this throws `InaccessibleObjectException` for module-internal classes:
 
 ```
 java --add-opens java.base/java.lang=ALL-UNNAMED MyApp

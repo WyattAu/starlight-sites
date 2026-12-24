@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, Swift
 
-Wyatt's Notes offers comprehensive study materials for Swift programming. These notes cover Swift's type system, protocol-oriented design, SwiftUI, and iOS development patterns, building the skills needed for Apple platform applications.
+Wyatt's Notes offers comprehensive study materials for [Swift](/glossary/) programming. These notes cover Swift's type system, [protocol](/glossary/)-oriented design, [SwiftUI](/glossary/), and iOS development patterns, building the skills needed for Apple platform applications.
 
 ### Why Trust These Resources?
 
@@ -24,8 +24,8 @@ Materials emphasise Swift's safety features, value semantics, and protocol-orien
 - **Language fundamentals** covering types, optionals, and control flow
 - **Protocol-oriented design** with protocols, extensions, and generics
 - **SwiftUI** covering views, state management, and declarative UI
-- **Value semantics** with structs, copy-on-write, and immutability
-- **Concurrency** with async/await and structured concurrency
+- **Value semantics** with structs, [copy-on-write](/glossary/), and immutability
+- **Concurrency** with [async/await](/glossary/) and [structured concurrency](/glossary/)
 
 ### Credentials
 

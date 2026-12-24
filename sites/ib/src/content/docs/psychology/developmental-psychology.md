@@ -17,8 +17,8 @@ description: "Developmental psychology examines how behaviour and mental process
 
 ## Developmental Psychology
 
-Developmental psychology examines how behaviour and mental processes change across the lifespan. In
-the IB Psychology course, this is an applied option assessed on Paper 2. It focuses on three core
+Developmental [psychology](/glossary/) examines how behaviour and mental processes change across the lifespan. In
+the IB Psychology course, this is an applied option assessed on Paper 2. It focuses on three [core](/glossary/)
 areas: attachment, cognitive development, and adolescent development. Students must be able to
 explain and evaluate developmental theories using relevant research evidence and consider cultural
 variations in developmental processes.
@@ -60,7 +60,7 @@ acknowledging the contributions of the others.
   neglecting cultural influences.
 - **Vygotsky's sociocultural theory** -- cognitive development occurs through social interaction
   within the zone of proximal development (ZPD), the gap between what a learner can do alone and
-  with guidance. Scaffolding by more knowledgeable others is central to learning.
+  with guidance. Scaffolding by more [knowledgeable](/glossary/) others is central to learning.
 - **Identity formation** -- Erikson's theory of psychosocial development proposes that adolescence
   is characterised by an identity crisis (identity vs. role confusion). Marcia expanded on this with
   four identity statuses: diffusion, foreclosure, moratorium, and achievement.

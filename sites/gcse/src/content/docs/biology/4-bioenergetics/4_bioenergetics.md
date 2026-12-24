@@ -22,13 +22,13 @@ categories:
 
 ## Bioenergetics
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR A Gateway B2 & B3 | WJEC B2
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR A Gateway B2 & B3 | WJEC B2
 >
 ## 1. Photosynthesis
 
 ### 1.1 The Equation
 
-Photosynthesis is the process by which plants use light energy to convert carbon dioxide and water
+[Photosynthesis](/glossary/) is the process by which plants use light energy to convert carbon dioxide and water
 into glucose and oxygen.
 
 $$
@@ -37,10 +37,10 @@ $$
 
 Photosynthesis is an **endothermic** reaction -- it absorbs energy from the environment (in the form
 of light). This energy is stored in the chemical bonds of glucose, which can later be released
-through respiration.
+through [respiration](/glossary/).
 
 **Why this reaction matters.** Photosynthesis is the primary source of energy for nearly all life on
-Earth. It produces the oxygen in the atmosphere (essential for aerobic respiration) and fixes carbon
+Earth. It produces the oxygen in the [atmosphere](/glossary/) (essential for aerobic respiration) and fixes carbon
 from $\mathrm{CO_2}$ into organic molecules that form the base of all food chains. Without
 photosynthesis, there would be no food, no oxygen, and no complex life.
 
@@ -48,7 +48,7 @@ photosynthesis, there would be no food, no oxygen, and no complex life.
 
 <div class="table-wrap">
 
-| Atom         | Left side  | Right side |
+| [Atom](/glossary/)         | Left side  | Right side |
 | ------------ | ---------- | ---------- |
 | Carbon (C)   | 6          | 6          |
 | Hydrogen (H) | 12         | 12         |
@@ -70,13 +70,13 @@ Plants appear green).
 
 | Adaptation                          | Function                                                 |
 | ----------------------------------- | -------------------------------------------------------- |
-| Large surface area                  | Maximises light absorption                               |
-| Thin                                | Short diffusion distance for gases                       |
+| Large surface [area](/glossary/)                  | Maximises light absorption                               |
+| Thin                                | Short [diffusion](/glossary/) distance for gases                       |
 | Chlorophyll in chloroplasts         | Absorbs light energy                                     |
 | Stomata (pores on the underside)    | Allow $\mathrm{CO_2}$ to enter and $\mathrm{O_2}$ to leave |
 | Palisade mesophyll (near the top)   | Packed with chloroplasts for maximum light absorption    |
 | Spongy mesophyll (near the bottom)  | Air spaces allow gas circulation                         |
-| Waxy cuticle                        | Reduces water loss by evaporation                        |
+| Waxy cuticle                        | Reduces water loss by [evaporation](/glossary/)                        |
 | Network of veins (xylem and phloem) | Xylem brings water; phloem removes products              |
 
 </div>
@@ -138,10 +138,10 @@ Step-by-step interpretation:
 2. Ensure the pondweed is submerged and the cut end is facing upwards (so oxygen bubbles rise
    straight up and can be counted).
 3. Leave the apparatus for 5 minutes to acclimatise.
-4. Count the number of oxygen bubbles produced per minute (or measure the volume of oxygen collected
+4. Count the number of oxygen bubbles produced per minute (or measure the [volume](/glossary/) of oxygen collected
    using a gas syringe or inverted measuring cylinder).
 5. Repeat at different distances from the lamp (different light intensities).
-6. Plot a graph of rate of photosynthesis against light intensity.
+6. [Plot](/glossary/) a graph of rate of photosynthesis against light intensity.
 
 **Expected graph:**
 
@@ -151,16 +151,16 @@ Step-by-step interpretation:
 
 **Controls:**
 
-- Use sodium hydrogencarbonate solution to ensure a constant $\mathrm{CO_2}$ concentration (it
+- Use sodium hydrogencarbonate [solution](/glossary/) to ensure a constant $\mathrm{CO_2}$ concentration (it
   provides dissolved $\mathrm{CO_2}$).
 - Keep temperature constant (use a water bath if necessary).
 - Use the same piece of pondweed and the same volume of water throughout.
 
 **Variables:**
 
-- **Independent variable:** light intensity (distance from lamp, or use a light meter to measure
+- **[Independent variable](/glossary/):** light intensity (distance from lamp, or use a light meter to measure
   lux).
-- **Dependent variable:** rate of oxygen production (bubbles per minute or volume per minute).
+- **Dependent [variable](/glossary/):** rate of oxygen production (bubbles per minute or volume per minute).
 - **Control variables:** temperature, $\mathrm{CO_2}$ concentration, volume of water, piece of
   pondweed.
 
@@ -185,7 +185,7 @@ Plants use the glucose produced by photosynthesis for:
 | Use                | Description                                                     |
 | ------------------ | --------------------------------------------------------------- |
 | Respiration        | Releases energy for cellular processes                          |
-| Making cellulose   | For cell walls (strengthens plant structure)                    |
+| Making cellulose   | For [cell](/glossary/) walls (strengthens plant structure)                    |
 | Making amino acids | Combined with nitrate ions from the soil; used to make proteins |
 | Stored as starch   | Insoluble storage carbohydrate; does not affect water potential |
 | Stored as lipids   | In seeds; for energy storage (oils in seeds are energy-dense)   |
@@ -295,9 +295,9 @@ $\mathrm{CO_2}$ produced, but it is not respiration itself.
 **Energy released is used for:**
 
 - Muscle contraction (including heartbeat)
-- Protein synthesis (building new proteins from amino acids)
+- [Protein](/glossary/) synthesis (building new proteins from amino acids)
 - Cell division (DNA replication, mitosis)
-- Active transport (moving substances against the concentration gradient)
+- Active transport (moving substances against the concentration [gradient](/glossary/))
 - Maintaining body temperature (in mammals and birds)
 - Transmitting nerve impulses
 - Building large molecules (e.g., cellulose, DNA)
@@ -314,7 +314,7 @@ $$
 $$
 
 Glucose is broken down into **lactic acid**. This builds up in muscles during vigorous exercise,
-Causing fatigue and cramp. The lactic acid lowers the pH in the muscle cells, which inhibits enzyme
+Causing fatigue and cramp. The lactic acid lowers the pH in the muscle cells, which inhibits [enzyme](/glossary/)
 Activity and contributes to the feeling of muscle fatigue.
 
 **Oxygen debt:** After exercise, extra oxygen is needed to break down the lactic acid. This is why
@@ -365,7 +365,7 @@ $$
 2\mathrm{C_3\mathrm{H_6\mathrm{O_3}}} + 6\mathrm{O_2} \to 6\mathrm{CO_2} + 6\mathrm{H_2\mathrm{O}}
 $$
 
-The molar mass of lactic acid is 90 g/mol. So 120 mg = 0.12 g = $0.12/90 = 0.00133$ mol.
+The molar [mass](/glossary/) of lactic acid is 90 g/mol. So 120 mg = 0.12 g = $0.12/90 = 0.00133$ mol.
 
 From the equation, 2 moles of lactic acid require 6 moles of $\mathrm{O_2}$.
 
@@ -380,7 +380,7 @@ to take in this extra oxygen to fully oxidise the accumulated lactic acid.
 
 ### 2.4 Metabolism
 
-**Metabolism** is the sum of all the chemical reactions in the body. It includes:
+**[Metabolism](/glossary/)** is the sum of all the chemical reactions in the body. It includes:
 
 - Building larger molecules from smaller ones (anabolism): e.g. Proteins from amino acids, cellulose
   from glucose, lipids from fatty acids and glycerol.
@@ -495,7 +495,7 @@ Acid or ethanol.
 
 **Expected graph:**
 
-- Rate increases from 10$^{\circ}$C to approximately 40$^{\circ}$C (increased kinetic energy, more
+- Rate increases from 10$^{\circ}$C to approximately 40$^{\circ}$C (increased [kinetic energy](/glossary/), more
   enzyme-substrate collisions).
 - Rate peaks at approximately 40$^{\circ}$C (the optimum temperature for the enzymes involved).
 - Rate decreases sharply above 40$^{\circ}$C (enzymes denature).
@@ -580,7 +580,7 @@ photosynthesis exactly equals the rate of respiration, so there is no net gas ex
 
 10. Explain why a sprinter breathes heavily for several minutes after completing a 100 m race.
 
-11. **(Higher Tier)** Explain the concept of a limiting factor in photosynthesis and describe how a
+11. **([Higher Tier](/glossary/))** Explain the concept of a limiting factor in photosynthesis and describe how a
     farmer could use this knowledge to increase crop yield in a greenhouse.
 
 12. **(Higher Tier)** Explain why the rate of respiration increases with temperature up to an
@@ -632,7 +632,7 @@ Suspended in a hydrogen carbonate indicator solution.
 
 **Method:**
 
-1. Mix algae with sodium alginate solution and drop the mixture into calcium chloride solution to
+1. Mix algae with sodium alginate solution and drop the [mixture](/glossary/) into calcium chloride solution to
    form small, spherical algal balls (each ball contains many algal cells).
 2. Place a known number of algal balls into a test tube containing hydrogen carbonate indicator
    (which changes colour depending on the pH, which changes with $\mathrm{CO_2}$ concentration).
@@ -754,7 +754,7 @@ yeast at higher concentrations. Stronger alcoholic drinks require distillation.
 Produce bioethanol, which can be used as a renewable fuel. The advantage of bioethanol is that it is
 carbon-neutral in principle: the $\mathrm{CO_2}$ released when it is burned was originally absorbed
 by The plants during photosynthesis. However, growing biofuel crops requires land that could
-otherwise Be used for food production, creating a conflict between energy and food security.
+otherwise Be used for food production, creating a [conflict](/glossary/) between energy and food security.
 
 ## 11. Higher Tier: Investigating the Effect of Carbon Dioxide Concentration on Photosynthesis
 
@@ -802,7 +802,7 @@ Faster than it can be removed. Above this threshold, the athlete is relying incr
 anaerobic respiration.
 
 **Training effects:** Endurance training increases the lactate threshold by improving the body's
-Ability to deliver oxygen to muscles (increased capillary density, increased myoglobin content) and
+Ability to deliver oxygen to muscles (increased capillary [density](/glossary/), increased myoglobin content) and
 by increasing the number and size of mitochondria in muscle cells. This allows trained athletes to
 sustain higher exercise intensities before reaching their lactate threshold.
 

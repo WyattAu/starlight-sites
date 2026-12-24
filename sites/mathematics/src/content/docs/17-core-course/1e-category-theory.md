@@ -18,13 +18,13 @@ handed you the vocabulary – objects, arrows, functors, natural transformations
 but not yet the *theorems*. With vocabulary alone you can name the product of
 two groups; you cannot say what makes it "the" product, you cannot predict when
 a construction like the free group exists, and you cannot explain how the local
-data of a topology (a function on each patch, agreeing on overlaps) becomes a
+data of a [topology](/glossary/) (a [function](/glossary/) on each patch, agreeing on overlaps) becomes a
 global object. Element-wise definitions cannot cross these bridges, because
-elements mean something different in each category. What is needed is a theory
+elements [mean](/glossary/) something different in each category. What is needed is a theory
 of constructions judged purely by the arrows in and out of them.
 
 **The One-Line Reveal.** Every construction in this chapter is an object that is
-first or last in some competition: a limit is *last* (terminal) among cones, a
+first or last in some competition: a [limit](/glossary/) is *last* (terminal) among cones, a
 colimit is *first* (initial) among cocones, a left adjoint exists exactly when
 a certain comma category has a first object, and a sheaf is a presheaf on which
 every cover's matching families assemble uniquely – four competitions, one
@@ -136,7 +136,7 @@ square; then ask what terminality permits as a self-map before counting any
 elements.
 
 Slot 8: compare which arrows the product receives from each factor against
-which arrows the coproduct must send out; the size of a vector's support is
+which arrows the coproduct must send out; the size of a [vector](/glossary/)'s support is
 the hinge.
 
 </div>
@@ -194,7 +194,7 @@ product does.
 **8.** For a finite family, inclusion into coordinates and reading off
 coordinates are both available on the direct sum: the first makes it a
 coproduct, the second a product, so one object serves both roles. In infinite
-families the roles split: $\prod_n k$ holds every sequence, while $\bigoplus_n
+families the roles split: $\prod_n k$ holds every [sequence](/glossary/), while $\bigoplus_n
 k$ holds only those with finite support, and the natural comparison is
 injective but misses sequences like $(1, 1, 1, \dots)$.
 
@@ -251,7 +251,7 @@ and $\mathbf{Cat}$ are complete and cocomplete: Section 1 exhibited the
 pieces, and the assembly theorem glues them. A counterexample: $\mathbf{Field}$
 (fields with homomorphisms preserving $1$) is not complete, because a field
 homomorphism is injective (its kernel is an ideal and $1 \neq 0$ in the
-domain), so a terminal field would receive injections from $\mathbb{F}_2$ and
+[domain](/glossary/)), so a terminal field would receive injections from $\mathbb{F}_2$ and
 from $\mathbb{F}_3$, forcing its characteristic to be both $2$ and $3$.
 
 A preview of Section 3: any functor that is a *right adjoint* automatically
@@ -443,7 +443,7 @@ coproduct on the right.
 3. (M) Recover the unit: starting only from the hom-set bijection of the free-group adjunction, derive $\eta_X: X \to U F X$ by transporting identity morphisms, and identify it on a two-letter alphabet.
 4. (H) Prove the small step: transport $\mathrm{id}_{G F X}$ right-to-left to get $\varepsilon_{F X}$, then use compatibility of transposition with composition to verify $\varepsilon_{F X} \circ F \eta_X = \mathrm{id}_{F X}$.
 5. (M) Count the currying bijection: with $|X| = 2$, $|A| = 3$, $|Y| = 2$, compute both sides of $\mathbf{Set}(X \times A, Y) \cong \mathbf{Set}(X, Y^A)$ numerically, and say what transposing does to the table of $(x, a) \mapsto y$.
-6. (H) Diagnose the flawed objection that a Galois connection between posets is vacuous because thin hom-sets have at most one element: recover the two inequality laws it encodes and derive monotonicity of both maps from them.
+6. (H) Diagnose the flawed objection that a Galois connection between posets is vacuous because thin hom-sets have at most one element: recover the two [inequality](/glossary/) laws it encodes and derive monotonicity of both maps from them.
 7. (M) Show why a right adjoint preserves limits: transport an arbitrary cone over $G D$ across the bijection, and conclude the factorisation on the $G$-side from the one on the other side.
 8. (H) Synthesise uniqueness: given $G$ and $G'$ both right adjoint to the same $F$, build canonical comparisons in both directions from the two bijections and certify the round trips are identities.
 
@@ -497,7 +497,7 @@ arrow, so the composite is the identity. The twin law is the dual argument.
 **5.** Left side: six inputs ($2$ choices of $x$, $3$ of $a$) each mapped to
 one of two outputs, so $2^6 = 64$ functions. Right side: $2^3 = 8$ functions
 $A \to Y$, selected independently at each of the two $x$'s, again $8^2 =
-64$. Transposition repackages one two-variable table as a family of
+64$. Transposition repackages one two-[variable](/glossary/) table as a family of
 one-variable tables, one per $x$: same information, new shape.
 
 **6.** Thinness collapses the bijection into an equivalence of propositions:
@@ -797,7 +797,7 @@ sheafification is the **constant sheaf** $\underline{S}$: sections over $U$
 are locally constant functions $U \to S$ ($S$ discrete). A sheaf locally
 isomorphic to $\underline{S}$ but not globally constant carries monodromy:
 the sheaf of sections of the double cover $z \mapsto z^2$ of $S^1$ is
-locally constant of rank two, yet has no global section (a continuous square
+locally constant of [rank](/glossary/) two, yet has no global section (a continuous square
 root of the identity would give a map $S^1 \to S^1$ whose square has degree
 $1$, impossible since degrees double under composition). Locally constant
 sheaves = local systems; the orientation sheaf of Stage 2A's manifolds is

@@ -23,10 +23,10 @@ what applied failures reveal.
 
 | Track | What it proves |
 | --- | --- |
-| [Microeconomic Theory](/1-microeconomic-theory/) | Representation of preferences, demand existence, Shephard's lemma, the Slutsky decomposition |
+| [Microeconomic Theory](/1-microeconomic-theory/) | Representation of preferences, demand existence, Shephard's lemma, the [Slutsky decomposition](/glossary/) |
 | [Macroeconomics](/2-macroeconomics/) | The Solow model's mechanics, the Ramsey Euler equation, the multiplier |
 | [Econometrics](/3-econometrics/) | OLS unbiasedness, the variance formula, Gauss--Markov in full |
-| [Game Theory](/4-game-theory/) | Strict dominance survival, Nash existence for finite games via Kakutani |
+| [Game Theory](/4-game-theory/) | [Strict dominance](/glossary/) survival, Nash existence for finite games via Kakutani |
 
 </div>
 

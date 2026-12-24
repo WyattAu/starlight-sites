@@ -43,7 +43,7 @@ essay in response.
 
 <div class="table-wrap">
 
-| Level | Duration    | Texts           | Weighting |
+| Level | Duration    | Texts           | [Weighting](/glossary/) |
 | ----- | ----------- | --------------- | --------- |
 | SL    | 75 minutes  | 1               | 25%       |
 | HL    | 135 minutes | 2 (comparative) | 25%       |
@@ -130,7 +130,7 @@ Each body paragraph should follow the PEAL framework:
 
 - **Point:** State the analytical sub-claim that supports the thesis
 - **Evidence:** Introduce a brief, grammatically integrated quotation from the passage
-- **Analysis:** Explain how the evidence produces the identified effect -- this is the core of the
+- **Analysis:** Explain how the evidence produces the identified effect -- this is the [core](/glossary/) of the
   paragraph
 - **Link:** Connect the paragraph"s point back to the thesis and the guiding question
 

@@ -1399,7 +1399,7 @@ highly conserved protein; humans and Chimpanzees have identical cytochrome c seq
 and yeast differ by approximately $45\%$ Of amino acids. Molecular clocks (based on neutral mutation
 rates) allow estimation of divergence times That are consistent with the fossil record. Pseudogenes
 (non-functional copies of genes that have Accumulated mutations) provide a record of gene
-duplications and losses in evolutionary history.
+duplications and losses in evolutionary [history](/glossary/).
 
 (d) **Biogeographical evidence**: The geographic distribution of species reflects evolutionary
 history. Species on oceanic islands are more similar to species on the nearest mainland than to

@@ -76,9 +76,9 @@ collective states. Read it straight through, knowing why each stop exists:
 1. [Crystal Structures](/6-solid-state-physics/crystal-structures/) -- the periodic stage on which everything else happens: lattices and unit cells.
 2. [Reciprocal Lattice](/6-solid-state-physics/reciprocal-lattice/) -- the Fourier twin of the lattice: where diffraction peaks and band structure live.
 3. [Diffraction](/6-solid-state-physics/diffraction/) -- how crystals are actually seen: Bragg's law falling out of the reciprocal lattice.
-4. [Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/) -- quantised sound: dispersion relations and the heat-capacity story.
+4. [Lattice Vibrations and Phonons](/6-solid-state-physics/lattice-vibrations-and-phonons/) -- quantised sound: dispersion relations and the [heat](/glossary/)-capacity story.
 5. [Electronic Band Structure](/6-solid-state-physics/electronic-band-structure/) -- Bloch's theorem and bands: the metal-insulator distinction explained.
-6. [Semiconductors](/6-solid-state-physics/semiconductors/) -- doped silicon: the small gap made to work.
+6. [Semiconductors](/6-solid-state-physics/semiconductors/) -- doped silicon: the small gap made to [work](/glossary/).
 7. [Superconductivity](/6-solid-state-physics/superconductivity/) -- the zero-resistance state: BCS pairing and the Meissner effect.
 8. [Transport Properties](/6-solid-state-physics/transport-properties/) -- how electrons and phonons carry charge and heat, and how scattering limits them.
 9. [Defects in Crystals](/6-solid-state-physics/defects-in-crystals/) -- real crystals are imperfect, and the imperfections do the interesting work.

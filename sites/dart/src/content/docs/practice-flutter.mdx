@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## Flutter Practice
 
-5 exercises covering widget composition, state management, async data loading, custom animations, and navigation.
+5 exercises covering [widget](/glossary/) composition, state management, async data loading, custom animations, and navigation.
 
 ---
 
 ### Exercise 1: Widget Composition
 
-**Problem:** Build a product card widget that composes an image, title, price, and an add-to-cart button. The card should be reusable and accept all data as constructor parameters.
+**Problem:** Build a product card widget that composes an image, title, price, and an add-to-cart button. The card should be reusable and accept all data as [constructor](/glossary/) parameters.
 
 ```dart
 import 'package:flutter/material.dart';
@@ -79,7 +79,7 @@ class ProductCard extends StatelessWidget \{
 }
 ```
 
-**Solution:** The widget uses `const` constructor with `required` named parameters for all external data. `Column` and `Expanded` create a flex layout. `ClipRRect` rounds the image corners. `FilledButton` triggers the callback. The widget is stateless and purely declarative.
+**Solution:** The widget uses `const` constructor with `required` [named parameters](/glossary/) for all external data. `Column` and `Expanded` create a [flex](/glossary/) layout. `ClipRRect` rounds the image corners. `FilledButton` triggers the callback. The widget is stateless and purely declarative.
 
 ---
 
@@ -411,7 +411,7 @@ class AnimationDemoPage extends StatelessWidget \{
 
 ### Exercise 5: Navigation with Named Routes
 
-**Problem:** Implement a multi-screen app with named routes. The home screen has a list of items. Tapping an item navigates to a detail screen. The detail screen has a button that pushes a settings screen as a modal.
+**Problem:** Implement a multi-screen app with [named routes](/glossary/). The home screen has a [list](/glossary/) of items. Tapping an item navigates to a detail screen. The detail screen has a button that pushes a settings screen as a modal.
 
 ```dart
 import 'package:flutter/material.dart';
@@ -522,11 +522,11 @@ class SettingsPage extends StatelessWidget \{
 \}
 ```
 
-**Solution:** `MaterialApp.routes` defines named routes as a `Map<String, WidgetBuilder>`. `Navigator.pushNamed` navigates by route name. `arguments` passes data to the destination. `ModalRoute.of(context)!.settings.arguments` retrieves the passed data. This pattern decouples navigation from direct widget references.
+**Solution:** `MaterialApp.routes` defines named routes as a `Map<String, WidgetBuilder>`. `Navigator.pushNamed` navigates by [route](/glossary/) name. `arguments` passes data to the destination. `ModalRoute.of(context)!.settings.arguments` retrieves the passed data. This pattern decouples navigation from direct widget references.
 
 ## Intuition
 
-**Flutter builds UIs by composing widgets in a tree structure:** The widget tree describes what the UI should look like, and Flutter efficiently renders it using its own drawing engine. State management determines how data flows through this tree.
+**Flutter builds UIs by composing widgets in a tree structure:** The [widget tree](/glossary/) describes what the UI should look like, and Flutter efficiently renders it using its own drawing engine. State management determines how data flows through this tree.
 
 **Why it matters:** Flutter's widget-based architecture enables rapid UI development with consistent rendering across platforms.
 

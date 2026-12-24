@@ -211,7 +211,7 @@ Values to other contexts is questionable.
 
 ### Happy Planet Index (HPI)
 
-The Happy Planet Index, developed by the New Economics Foundation, combines three indicators:
+The Happy Planet Index, developed by the New [Economics](/glossary/) Foundation, combines three indicators:
 
 $$
 \mathrm{HPI} = \frac{\mathrm{Experienced well-being} \times \mathrm{Life expectancy}}{\mathrm{Ecological footprint}}

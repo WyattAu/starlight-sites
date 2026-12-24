@@ -162,7 +162,7 @@ assert_eq!(std::mem::size_of::<char>(), 4);
 :::note
 (like "é" which may be one code point U+00E9 or two code points U+0065 + U+0301) may require
 Multiple `char` values. For text processing, work with `&str` slices and the `unicode-segmentation`
-Crate.
+[Crate](/glossary/).
 :::
 
 ### `char` vs `u8`
@@ -207,8 +207,8 @@ fn do_nothing() {}
 fn explicit_unit() -> () {}
 ```
 
-The zero-sized type (ZST) property of `()` is important for generic programming. In `Result<T, ()>`
-The error variant carries no payload overhead since `()` is a ZST. Additionally, if `T` has a niche
+The zero-sized type (ZST) property of `()` is important for [generic](/glossary/) programming. In `Result<T, ()>`
+The error [variant](/glossary/) carries no payload overhead since `()` is a ZST. Additionally, if `T` has a niche
 (e.g., `Option<T>` where `None` is represented by a sentinel value), the compiler can eliminate the
 Discriminant entirely through niche optimization.
 
@@ -273,7 +273,7 @@ assert_eq!(sum(&arr), 6);
 
 ### Const Generics and Arrays
 
-Since Rust 1.51, arrays support const generics for the length parameter:
+Since Rust 1.51, arrays support [const generics](/glossary/) for the length parameter:
 
 ```rust
 fn first<T, const N: usize>(arr: &[T; N]) -> Option<&T> {
@@ -345,7 +345,7 @@ v.retain(|&x| x > 3);
 // v == [4, 5]
 ```
 
-`drain` removes a range of elements and returns an iterator that yields ownership of them. `retain`
+`drain` removes a range of elements and returns an [iterator](/glossary/) that yields [ownership](/glossary/) of them. `retain`
 Removes elements that do not satisfy the predicate in-place.
 
 ## String vs `&str`
@@ -530,8 +530,8 @@ y = 6;     // OK
 
 ### Interior Mutability vs Variable Mutability
 
-Variable mutability (`let mut`) controls whether you can reassign the binding. Interior mutability
-(Cell, RefCell, Mutex) controls whether you can modify the value through a shared reference. These
+Variable mutability (`let mut`) controls whether you can reassign the binding. [Interior mutability](/glossary/)
+(Cell, RefCell, [Mutex](/glossary/)) controls whether you can modify the value through a shared reference. These
 are orthogonal concepts.
 
 ```rust
@@ -576,7 +576,7 @@ const BUFFER: [u8; 3] = [0xAA, 0xBB, 0xCC];
 - Inlined at every use site (no address, no memory location)
 - Must be evaluatable at compile time (const context)
 - Can be of any type that supports const construction
-- No fixed memory address, each use may be a separate copy
+- No fixed memory address, each use may be a separate [copy](/glossary/)
 
 ### `static`
 
@@ -586,7 +586,7 @@ static GREETING: &str = "hello";
 ```
 
 - Has a single memory address for the entire program
-- Lives for `'static` lifetime
+- Lives for `'static` [lifetime](/glossary/)
 - Must be `Sync` (accessible from multiple threads)
 - Can be mutated with interior mutability (`AtomicUsize`, `Mutex`, `OnceLock`)
 
@@ -617,7 +617,7 @@ let distance: Kilometers = 42;
 let x: i32 = distance;  // OK, Kilometers IS i32
 ```
 
-For creating a newtype (a distinct type with the same representation), use a tuple struct:
+For creating a newtype (a distinct type with the same representation), use a [tuple struct](/glossary/):
 
 ```rust
 struct Kilometers(i32);
@@ -671,7 +671,7 @@ let x: i32 = match some_condition() {
 
 ## Destructuring
 
-Rust supports destructuring for tuples, arrays, structs, and enums:
+Rust supports [destructuring](/glossary/) for tuples, arrays, structs, and enums:
 
 ```rust
 // Tuple destructuring
@@ -714,7 +714,7 @@ fn swap((mut x, mut y): (i32, i32)) -> (i32, i32) {
 
 ### Destructuring with `ref` and `ref mut`
 
-By default, destructuring moves values. Use `ref` to borrow and `ref mut` to borrow mutably:
+By default, destructuring moves values. Use `ref` to [borrow](/glossary/) and `ref mut` to borrow mutably:
 
 ```rust
 struct Point { x: i32, y: i32 }
@@ -825,7 +825,7 @@ List): `Option`, `Result`, `Vec`, `String`, `Box`, `Drop`, `Clone`, `Copy`, `Der
    `LazyLock`).
 
 7. **Shadowing vs mutation.** Shadowing creates a new binding; it does not modify the old one. If
-   you need to observe the change through a reference or a closure, use `let mut` instead.
+   you need to observe the change through a reference or a [closure](/glossary/), use `let mut` instead.
 
 8. **`as` casts silently truncating.** `300i32 as u8` becomes 44 without any warning. Use
    `TryInto::try_into()` for fallible conversions that propagate errors.
@@ -878,7 +878,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Rust's type system is like a strict inventory manager. Every value has a precise type that determines what you can do with it. Fixed-size integers like i32 are like labelled boxes: the compiler knows exactly how much space they take and what operations are valid. Floating-point numbers follow IEEE 754, so you get the same behaviour across platforms. The borrow checker enforces that each piece of data has one owner, preventing the chaos of multiple pointers to the same memory. Mutability is explicit: you declare `mut` when you intend to change a value, making state changes visible at a glance.
+Rust's type system is like a strict inventory manager. Every value has a precise type that determines what you can do with it. Fixed-size integers like i32 are like labelled boxes: the compiler knows exactly how much space they take and what operations are valid. Floating-point numbers follow IEEE 754, so you get the same behaviour across platforms. The [borrow checker](/glossary/) enforces that each piece of data has one owner, preventing the chaos of multiple pointers to the same memory. Mutability is explicit: you declare `mut` when you intend to change a value, making state changes visible at a glance.
 
 ## Cross-References
 

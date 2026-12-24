@@ -348,7 +348,7 @@ $$\begin{array}{lccc}
 
 ## Intuition
 
-Inorganic chemistry is like learning the periodic table as a map of neighborhoods. Each element lives in a specific neighborhood with specific properties, and elements in the same neighborhood behave similarly. Sodium and potassium are neighbors who both react vigorously with water; fluorine and chlorine are neighbors who both love to steal electrons. Understanding these neighborhood patterns lets you predict behavior without memorizing every individual reaction.
+[Inorganic chemistry](/glossary/) is like learning the periodic table as a map of neighborhoods. Each element lives in a specific neighborhood with specific properties, and elements in the same neighborhood behave similarly. Sodium and potassium are neighbors who both react vigorously with water; fluorine and chlorine are neighbors who both love to steal electrons. Understanding these neighborhood patterns lets you predict behavior without memorizing every individual reaction.
 
 Chemical reactions are like conversations between elements. Some elements are shy and prefer to share electrons gently (covalent bonding), while others are aggressive and demand electrons outright (ionic bonding). Knowing which elements are introverts and which are extroverts helps you predict how they will interact when they meet.
 
@@ -370,4 +370,4 @@ In a galvanic cell, oxidation occurs at the anode and reduction at the cathode. 
 
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Organic reaction types and functional group conversions that complement inorganic principles
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - How equilibrium constants and rate equations use function concepts
-- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic manipulation skills needed for stoichiometry and concentration calculations
+- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Algebraic manipulation skills needed for [stoichiometry](/glossary/) and concentration calculations

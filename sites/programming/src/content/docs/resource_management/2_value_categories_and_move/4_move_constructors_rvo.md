@@ -21,9 +21,9 @@ categories:
 
 ## Move Constructors, Assignment, Swap Idiom
 
-Move semantics allow resources to be transferred between objects without copying. The move
-Constructor steals resources from a source object, leaving it in a valid but unspecified state. The
-Swap idiom generalizes this pattern and serves as a building block for exception-safe assignment and
+Move [semantics](/glossary/) allow resources to be transferred between objects without copying. The move
+Constructor steals resources from a source [object](/glossary/), leaving it in a valid but unspecified [state](/glossary/). The
+Swap idiom generalizes this pattern and serves as a building block for [exception](/glossary/)-safe assignment and
 Efficient algorithms.
 
 ## 6.1 Move Constructor: `T(T&& other)`
@@ -98,10 +98,10 @@ We can prove this requirement from first principles by examining what the Standa
 **Proof:**
 
 1. [N4950 S11.4.5.3]/4 states that after a move, the object is in a "valid but unspecified state."
-   "Valid" means the object satisfies all class invariants and can be used in any operation that
+   "Valid" means the object satisfies all [class](/glossary/) invariants and can be used in any operation that
    does not require a _specific_ value.
 2. [N4950 S11.4.7]/4 requires that every object with automatic storage duration is destroyed at the
-   end of its scope. Since the Standard mandates destruction of all objects regardless of their
+   end of its [scope](/glossary/). Since the Standard mandates destruction of all objects regardless of their
    value state, the destructor must handle the moved-from state without error.
 3. Assignment to a moved-from object must work because the Standard requires that the object is
    "valid", meaning it can participate in any operation defined for its type, including assignment.
@@ -152,7 +152,7 @@ Empty or default-constructed.
 
 ### Implicit vs. Explicit Move Constructors
 
-The compiler implicitly declares a move constructor for a class if [N4950 S11.4.5.3]:
+The [compiler](/glossary/) implicitly declares a move constructor for a class if [N4950 S11.4.5.3]:
 
 1. The class does not declare any user-declared copy constructor.
 2. The class does not declare any user-declared copy assignment operator.
@@ -345,7 +345,7 @@ The object is left in an inconsistent state. The solution is either:
    construction).
 
 For resource-owning types, move assignment should always be `noexcept` because moving Involves only
-pointer swaps and integer assignments, none of which can throw.
+pointer swaps and [integer](/glossary/) assignments, none of which can throw.
 
 ## 6.3 `noexcept` on Move Operations
 
@@ -399,7 +399,7 @@ copied in containers, which can be a severe performance regression.
 
 ### How `std::vector` Uses `noexcept` Move
 
-The `std::vector` reallocation strategy is defined in [N4950 S16.4.5.2.6]. If the move constructor
+The `std::vector` reallocation [strategy](/glossary/) is defined in [N4950 S16.4.5.2.6]. If the move constructor
 of `T` is `noexcept`Or if `T` is copyable, `vector` uses move operations during reallocation. If The
 move constructor is potentially throwing and a copy constructor is available, `vector` falls Back to
 copying.
@@ -407,11 +407,11 @@ copying.
 ## 6.4 The Rule of Five in Detail
 
 The Rule of Five codifies the observation that resource management in C++ is all-or-nothing. If your
-Class manages a resource (dynamic memory, file handle, socket, lock), then the compiler's default
+Class manages a resource (dynamic memory, file handle, socket, [lock](/glossary/)), then the compiler's default
 Special member functions will be wrong.
 
 [N4950 S11.4.5.3] defines the conditions under which the compiler implicitly declares each special
-Member function. The interaction between these rules produces the "Rule of Five" behavior:
+Member [function](/glossary/). The interaction between these rules produces the "Rule of Five" behavior:
 
 <div class="table-wrap">
 
@@ -592,7 +592,7 @@ public:
 | Type                              | Move-Only? | Reason                        |
 | :-------------------------------- | :--------- | :---------------------------- |
 | `std::unique_ptr<T>`              | Yes        | Exclusive ownership model     |
-| `std::thread`                     | Yes        | OS thread handle is unique    |
+| `std::thread`                     | Yes        | OS [thread](/glossary/) handle is unique    |
 | `std::jthread`                    | Yes        | Same as `std::thread`         |
 | `std::mutex`                      | Yes        | OS synchronization primitive  |
 | `std::atomic<T>`                  | Yes        | Cannot be atomically moved    |
@@ -676,7 +676,7 @@ int main() {
 ```
 
 **Warning:** Overloading a forwarding constructor with a move constructor can lead to surprising
-Behavior. The forwarding constructor is a better match for many argument types than the move
+Behavior. The forwarding constructor is a better match for many [argument](/glossary/) types than the move
 Constructor, because it accepts any `Args&&...`. Use `std::enable_if` or C++20 concepts to constrain
 the forwarding constructor:
 
@@ -819,7 +819,7 @@ falling back to `std::swap` for types that do not.
   destruction at scope end (the copy-and-swap idiom).
 - **Exception-safe assignment:** The copy-and-swap idiom provides the strong exception guarantee by
   constructing a copy first, then swapping.
-- **Sorting algorithms:** `std::sort` uses `swap` internally. Efficient `swap` makes sorting of
+- **[Sorting](/glossary/) algorithms:** `std::sort` uses `swap` internally. Efficient `swap` makes sorting of
   large objects cheap.
 
 ```cpp
@@ -921,7 +921,7 @@ and why is critical for writing correct generic code:
 </div>
 
 When writing generic code that must accept any callable, prefer `std::move_only_function` (C++23)
-Over `std::function` if copyability is not required. This avoids the internal heap allocation that
+Over `std::function` if copyability is not required. This avoids the internal [heap](/glossary/) allocation that
 `std::function` performs for type erasure and enables capturing move-only types in the callable.
 
 ## Common Pitfalls
@@ -945,7 +945,7 @@ Over `std::function` if copyability is not required. This avoids the internal he
 - **Self-move assignment without a guard:** `a = std::move(a)` with a naive move assignment operator
   that does not check `this != &other` leads to use-after-free. Always include the guard or use the
   copy-and-swap idiom.
-- **Using `std::move` in a return statement for a local variable:** `return std::move(local);`
+- **Using `std::move` in a [return](/glossary/) statement for a local [variable](/glossary/):** `return std::move(local);`
   prevents NRVO from applying and forces a move. Just write `return local;`.
 
 ## See Also

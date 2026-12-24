@@ -182,10 +182,10 @@ $$
 $$
 
 with $F$ determined by $\alpha$. Existence is a fully nonlinear PDE theorem and
-is not proved here; the continuity method gives a priori estimates in $C^0$
+is not proved here; the [continuity](/glossary/) method gives a priori estimates in $C^0$
 and $C^2$ from the maximum principle and the comparison of volumes, and the
 $C^{2,\alpha}$ and smooth estimates close the loop. What makes the equation
-tractable is precisely the Kähler condition: the determinant on the left is the
+tractable is precisely the Kähler condition: the [determinant](/glossary/) on the left is the
 Jacobian of a map on forms in a fixed cohomology class, so the equation is a
 prescribed-volume-form problem, and Yau's a priori estimates are uniform in the
 continuity parameter. Uniqueness follows from the maximum principle applied to

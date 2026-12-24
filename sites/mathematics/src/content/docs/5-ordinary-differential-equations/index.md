@@ -75,8 +75,8 @@ University-level differential equations notes covering ODEs, Laplace transforms,
 
 ## Prerequisites
 
-- Single-variable calculus (differentiation, integration). You must be comfortable with techniques of integration, including substitution and partial fractions.
-- Linear algebra (eigenvalues, matrices). Systems of ODEs require eigenvalue methods; matrix exponentials solve linear systems.
+- Single-[variable](/glossary/) calculus ([differentiation](/glossary/), [integration](/glossary/)). You must be comfortable with techniques of integration, including substitution and partial fractions.
+- Linear algebra (eigenvalues, matrices). Systems of ODEs require [eigenvalue](/glossary/) methods; [matrix](/glossary/) exponentials solve linear systems.
 - Mathematical proofs and logic. Existence and uniqueness theorems require rigorous argumentation.
 
 ## How to Use These Notes
@@ -97,7 +97,7 @@ Each section includes:
 
 ## Intuition
 
-Differential equations describe how systems evolve, from planetary orbits to population dynamics. The core insight is that knowing the current state and the laws of motion determines the future: an ODE encodes rates of change as relationships between a function and its derivatives. First-order equations model exponential growth and decay, while second-order equations capture oscillations and resonance. Laplace transforms convert differential equations into algebraic ones, trading calculus for algebra. Stability analysis asks whether equilibria attract or repel nearby trajectories, visualised through phase portraits that reveal the qualitative behaviour of solutions without solving explicitly.
+Differential equations describe how systems evolve, from planetary orbits to population dynamics. The core insight is that knowing the current state and the laws of motion determines the future: an ODE encodes rates of change as relationships between a [function](/glossary/) and its derivatives. First-order equations model exponential growth and decay, while second-order equations capture oscillations and resonance. Laplace transforms convert differential equations into algebraic ones, trading calculus for algebra. Stability analysis asks whether equilibria attract or repel nearby trajectories, visualised through phase portraits that reveal the qualitative behaviour of solutions without solving explicitly.
 
 ## Study Tips
 
@@ -109,7 +109,7 @@ Differential equations describe how systems evolve, from planetary orbits to pop
 
 ## Cross-References
 
-- **Multivariable Calculus:** Vector calculus and partial derivatives; systems of ODEs use multivariable calculus.
+- **Multivariable Calculus:** [Vector](/glossary/) calculus and partial derivatives; systems of ODEs use multivariable calculus.
 - **Linear Algebra:** Systems of linear ODEs using eigenvalues; matrix exponentials solve linear systems.
 - **Complex Analysis:** Contour integration for solving ODEs; the Laplace transform uses complex analysis.
 

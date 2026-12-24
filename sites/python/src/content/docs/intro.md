@@ -28,7 +28,7 @@ the plot-as-evidence pattern -- and ends with a self-test.
 ## Abstract
 
 This resource is created as an aggregation of best practices in Python. It covers idiomatic Python
-patterns, the standard library, and common patterns used in data science, web development, and
+patterns, the [standard library](/glossary/), and common patterns used in data science, web development, and
 systems programming.
 
 ## Topics Covered
@@ -38,12 +38,12 @@ systems programming.
 - **Data types and structures**, `int`, `float`, `str`, `bool`, `list`, `tuple`, `dict`, `set`;
   mutability and immutability
 - **Control flow**, `if`/`elif`/`else`, `for` loops (iterable-based), `while`, `break`/`continue`
-  comprehensions (list, dict, set, generator)
-- **Functions**, positional and keyword arguments, `*args`/`**kwargs`default arguments, lambdas,
+  comprehensions ([list](/glossary/), dict, set, [generator](/glossary/))
+- **Functions**, positional and [keyword arguments](/glossary/), `*args`/`**kwargs`[default arguments](/glossary/), lambdas,
   decorators, closures
-- **Classes and OOP**, classes, instances, `__init__`methods, class methods, static methods,
-  inheritance, `super()`, dunder methods, dataclasses
-- **Modules and packages**, `import`, `from ... import`, `__name__ == "__main__"`package
+- **Classes and OOP**, classes, instances, `__init__`methods, [class](/glossary/) methods, static methods,
+  [inheritance](/glossary/), `super()`, dunder methods, dataclasses
+- **Modules and packages**, `import`, `from ... import`, `__name__ == "__main__"`[package](/glossary/)
   structure, `pyproject.toml`
 
 ### Standard Library
@@ -51,14 +51,14 @@ systems programming.
 - **`collections`**, `defaultdict`, `Counter`, `OrderedDict`, `namedtuple`, `deque`
 - **`itertools`**, `chain`, `product`, `permutations`, `combinations`, `groupby`
 - **`pathlib`**, modern path handling; prefer over `os.path`
-- **`typing`**, type hints, `Optional`, `Union`, `Generic`, `Protocol`, `Callable`
+- **`typing`**, [type](/glossary/) hints, `Optional`, `Union`, `Generic`, `Protocol`, `Callable`
 - **`dataclasses`**, `@dataclass` for boilerplate-free class definitions
-- **`asyncio`**, async/await, coroutines, event loops, `asyncio.gather`
+- **`asyncio`**, [async/await](/glossary/), coroutines, event loops, `asyncio.gather`
 
 ### Best Practices
 
-- **PEP 8**, style guide; use `ruff` or `black` for formatting
-- **Type hints**, annotate all public functions; use `mypy` for static checking
+- **[PEP 8](/glossary/)**, style guide; use `ruff` or `black` for formatting
+- **[Type hints](/glossary/)**, annotate all public functions; use `mypy` for static checking
 - **Error handling**, prefer specific exceptions; use `try`/`except`/`else`/`finally`; avoid bare
   `except`
 - **Testing**, `pytest` fixtures, parametrised tests, mocking with `unittest.mock`
@@ -128,7 +128,7 @@ This page includes:
 
 ## Intuition
 
-Python is the language of readability: code that looks like English pseudocode actually runs. Lists are dynamic arrays that grow as you add items, dicts are hash tables that let you look up values by key in constant time, and generators are lazy iterators that produce values one at a time instead of building entire lists in memory. The Zen of Python summarises the philosophy: explicit is better than implicit, simple is better than complex. Python's "batteries included" standard library means you rarely need external packages for common tasks.
+Python is the language of readability: code that looks like English pseudocode actually runs. Lists are dynamic arrays that grow as you add items, dicts are hash tables that let you look up values by key in constant time, and generators are lazy iterators that produce values one at a time instead of building entire lists in memory. The [Zen of Python](/glossary/) summarises the philosophy: explicit is better than implicit, simple is better than complex. Python's "batteries included" standard library means you rarely need external packages for common tasks.
 
 ## Cross-References
 

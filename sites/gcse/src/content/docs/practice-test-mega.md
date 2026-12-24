@@ -48,14 +48,14 @@ This practice test covers 10 questions from each of Biology, Chemistry, Physics,
 
 ### Q1, Cell Structure
 
-Which organelle is responsible for aerobic respiration in cells?
+Which organelle is responsible for aerobic [respiration](/glossary/) in cells?
 
 | # | Option | Mark |
 | --- | --- | --- |
-| A | Nucleus | |
+| A | [Nucleus](/glossary/) | |
 | B | Mitochondria | |
 | C | Ribosome | |
-| D | Cell membrane | |
+| D | [Cell](/glossary/) membrane | |
 
 **Correct: B** (index 1)
 
@@ -78,7 +78,7 @@ At very high temperatures, enzymes stop working because:
 
 **Correct: B** (index 1)
 
-High temperatures break the hydrogen bonds that maintain the enzyme's three-dimensional shape. The active site changes and can no longer bind the substrate. This denaturation is permanent, the enzyme cannot regain its shape when cooled.
+High temperatures break the hydrogen bonds that maintain the [enzyme](/glossary/)'s three-dimensional shape. The active site changes and can no longer bind the substrate. This denaturation is permanent, the enzyme cannot regain its shape when cooled.
 
 `easy`1 mark
 
@@ -86,7 +86,7 @@ High temperatures break the hydrogen bonds that maintain the enzyme's three-dime
 
 ### Q3, Photosynthesis
 
-The word equation for photosynthesis is:
+The word equation for [photosynthesis](/glossary/) is:
 
 | # | Option |
 | - | ------ |
@@ -105,7 +105,7 @@ Photosynthesis uses carbon dioxide and water, powered by light energy, to produc
 
 ### Q4, Genetics
 
-A person with the genotype $RR$ for a gene will:
+A person with the genotype $RR$ for a [gene](/glossary/) will:
 
 | # | Option |
 | - | ------ |
@@ -124,7 +124,7 @@ $RR$ means the individual has two copies of the dominant allele. They will show 
 
 ### Q5, Ecology
 
-Which of the following is a producer in a food chain?
+Which of the following is a producer in a [food chain](/glossary/)?
 
 | # | Option |
 | - | ------ |
@@ -162,7 +162,7 @@ Red blood cells contain haemoglobin, which binds to oxygen in the lungs and rele
 
 ### Q7, Homeostasis
 
-The kidney plays a key role in homeostasis by:
+The kidney plays a key role in [homeostasis](/glossary/) by:
 
 | # | Option |
 | - | ------ |
@@ -181,7 +181,7 @@ The kidneys filter the blood to remove urea and excess water, producing urine. T
 
 ### Q8, Evolution
 
-Darwin's theory of natural selection explains how:
+Darwin's theory of [natural selection](/glossary/) explains how:
 
 | # | Option |
 | - | ------ |
@@ -240,7 +240,7 @@ Non-communicable diseases cannot be spread from person to person. Type 2 diabete
 
 ### Q11, Atomic Structure
 
-The atomic number of an element represents the number of:
+The atomic number of an [element](/glossary/) represents the number of:
 
 | # | Option |
 | - | ------ |
@@ -251,7 +251,7 @@ The atomic number of an element represents the number of:
 
 **Correct: B** (index 1)
 
-The atomic number is the number of protons in the nucleus. The mass number is the total number of protons and neutrons. The number of electrons equals the number of protons in a neutral atom.
+The atomic number is the number of protons in the nucleus. The [mass](/glossary/) number is the total number of protons and neutrons. The number of electrons equals the number of protons in a neutral [atom](/glossary/).
 
 `easy`1 mark
 
@@ -259,7 +259,7 @@ The atomic number is the number of protons in the nucleus. The mass number is th
 
 ### Q12, Periodic Table
 
-Elements in the same group of the periodic table have:
+Elements in the same group of the [periodic table](/glossary/) have:
 
 | # | Option |
 | - | ------ |
@@ -354,7 +354,7 @@ Le Chatelier's principle states that a system at equilibrium will adjust to part
 
 ### Q17, Acids and Bases
 
-A solution with a pH of 1 is:
+A [solution](/glossary/) with a pH of 1 is:
 
 | # | Option |
 | - | ------ |
@@ -411,7 +411,7 @@ At the cathode (negative electrode), hydrogen ions are reduced to form hydrogen 
 
 ### Q20, Earth and Atmosphere
 
-Which gas makes up the largest percentage of Earth's atmosphere?
+Which gas makes up the largest percentage of Earth's [atmosphere](/glossary/)?
 
 | # | Option |
 | - | ------ |
@@ -432,7 +432,7 @@ Earth's atmosphere is approximately 78% nitrogen, 21% oxygen, 0.9% argon, and 0.
 
 ### Q21, Forces
 
-A car travels at a constant velocity on a straight road. The resultant force on the car is:
+A car travels at a constant velocity on a straight road. The resultant [force](/glossary/) on the car is:
 
 | # | Option |
 | - | ------ |
@@ -525,7 +525,7 @@ Which of the following will NOT increase the strength of an electromagnet?
 
 **Correct: D** (index 3)
 
-Steel retains its magnetism when the current is switched off, making it unsuitable for electromagnets that need to be switched on and off. Soft iron is used because it is easily magnetised and demagnetised. Increasing current and adding turns both increase the magnetic field.
+Steel retains its magnetism when the current is switched off, making it unsuitable for electromagnets that need to be switched on and off. Soft iron is used because it is easily magnetised and demagnetised. Increasing current and adding turns both increase the [magnetic field](/glossary/).
 
 `medium`1 mark
 
@@ -609,7 +609,7 @@ $E = mc\Delta T = 2 \times 4200 \times 10 = 84{,}000 \text{ J}$.
 
 ### Q30, Light
 
-A ray of light passes from air into glass. The angle of refraction is:
+A ray of light passes from air into glass. The [angle](/glossary/) of refraction is:
 
 | # | Option |
 | - | ------ |
@@ -649,7 +649,7 @@ $15\% \text{ of } 200 = 0.15 \times 200 = 30$.
 
 ### Q32, Ratio
 
-A recipe uses flour, sugar, and butter in the ratio 3:1:2. If 600 g of flour is used, what is the total mass of all three ingredients?
+A recipe uses flour, sugar, and butter in the [ratio](/glossary/) 3:1:2. If 600 g of flour is used, what is the total mass of all three ingredients?
 
 | # | Option |
 | - | ------ |
@@ -693,7 +693,7 @@ $5x - 2x = 9 + 3 \Rightarrow 3x = 12 \Rightarrow x = 4$.
 
 ### Q34, Geometry
 
-What is the area of a circle with radius 7 cm? (Take $\pi = \frac{22}{7}$)
+What is the [area](/glossary/) of a circle with radius 7 cm? (Take $\pi = \frac{22}{7}$)
 
 | # | Option |
 | - | ------ |
@@ -712,7 +712,7 @@ $A = \pi r^2 = \frac{22}{7} \times 7^2 = \frac{22}{7} \times 49 = 22 \times 7 = 
 
 ### Q35, Probability
 
-Two fair six-sided dice are rolled. What is the probability that the total is 7?
+Two fair six-sided dice are rolled. What is the [probability](/glossary/) that the total is 7?
 
 | # | Option |
 | - | ------ |
@@ -750,7 +750,7 @@ If the sale price is 80% of the original: $0.8x = 80$, so $x = 80 \div 0.8 = £1
 
 ### Q37, Statistics
 
-The median of the data set ${3, 7, 1, 9, 5}$ is:
+The [median](/glossary/) of the data set ${3, 7, 1, 9, 5}$ is:
 
 | # | Option |
 | - | ------ |
@@ -828,7 +828,7 @@ $\sqrt{50} = \sqrt{25 \times 2} = \sqrt{25} \times \sqrt{2} = 5\sqrt{2}$.
 
 ### Q41, Reading Comprehension
 
-In a literary text, what is a "metaphor"?
+In a literary text, what is a "[metaphor](/glossary/)"?
 
 | # | Option |
 | - | ------ |
@@ -839,7 +839,7 @@ In a literary text, what is a "metaphor"?
 
 **Correct: B** (index 1)
 
-A metaphor states that one thing IS another thing (e.g., "the world is a stage"). A simile uses "like" or "as" (A). Hyperbole is exaggeration (C). Onomatopoeia imitates sounds (D).
+A metaphor states that one thing IS another thing (e.g., "the world is a stage"). A [simile](/glossary/) uses "like" or "as" (A). [Hyperbole](/glossary/) is exaggeration (C). [Onomatopoeia](/glossary/) imitates sounds (D).
 
 `easy`1 mark
 
@@ -851,7 +851,7 @@ What is the purpose of using short, simple sentences in a narrative?
 
 | # | Option |
 | - | ------ |
-| A | To create a formal tone |
+| A | To create a formal [tone](/glossary/) |
 | B | To build tension or create urgency |
 | C | To provide detailed descriptions |
 | D | To slow the pace of the narrative |
@@ -866,7 +866,7 @@ Short, simple sentences create a sense of urgency and tension. They force the re
 
 ### Q43, Poetry
 
-In poetry, what is a "stanza"?
+In poetry, what is a "[stanza](/glossary/)"?
 
 | # | Option |
 | - | ------ |
@@ -877,7 +877,7 @@ In poetry, what is a "stanza"?
 
 **Correct: B** (index 1)
 
-A stanza is a group of lines forming a unit within a poem, similar to a paragraph in prose. Common stanza forms include quatrains (4 lines), couplets (2 lines), and tercets (3 lines).
+A stanza is a group of lines forming a unit within a poem, similar to a paragraph in [prose](/glossary/). Common stanza forms include quatrains (4 lines), couplets (2 lines), and tercets (3 lines).
 
 `easy`1 mark
 
@@ -947,7 +947,7 @@ What is a "narrative arc"?
 | # | Option |
 | - | ------ |
 | A | The physical shape of the story on a page |
-| B | The structure of a story from beginning through rising action, climax, and resolution |
+| B | The structure of a story from beginning through rising action, [climax](/glossary/), and resolution |
 | C | A decorative element in book design |
 | D | The chronological order of events |
 
@@ -980,7 +980,7 @@ A counter-argument acknowledges the opposing viewpoint before refuting it. This 
 
 ### Q49, Language Analysis
 
-What does it mean to analyse the "tone" of a text?
+What does it [mean](/glossary/) to analyse the "tone" of a text?
 
 | # | Option |
 | - | ------ |
@@ -1060,7 +1060,7 @@ Which sentence uses the apostrophe correctly?
 - **[Biology](/biology/)**, Cell biology, genetics, ecology, human biology, and plant biology
 - **[Chemistry](/chemistry/)**, Atomic structure, bonding, reactions, energetics, and organic chemistry
 - **[Physics](/physics/)**, Forces, energy, waves, electricity, magnetism, and nuclear physics
-- **[Mathematics](/maths/)**, Number, algebra, geometry, statistics, and probability
+- **[Mathematics](/maths/)**, Number, [algebra](/glossary/), geometry, statistics, and probability
 - **[English](/english/)**, Reading comprehension, writing techniques, poetry, and grammar
 - **[Maths Question Bank](/maths-question-bank/)**, 20 additional maths questions organised by topic
 

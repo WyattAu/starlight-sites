@@ -5,7 +5,7 @@ description: "This section provides study materials and resources for 1_class_de
 date: 2026-01-01T00:00:00Z
 ---
 
-This section provides study materials and resources for 1_class_design. Revision works best in one direction here: read 1_class_design, attempt the practice problems cold, and only then check the worked solutions.
+This section provides study materials and resources for 1_[class](/glossary/)_design. Revision works best in one direction here: read 1_class_design, attempt the practice problems cold, and only then check the worked solutions.
 
 # 1_class_design
 

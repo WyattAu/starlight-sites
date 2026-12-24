@@ -30,9 +30,9 @@ services (34%), and billing and pricing (12%).
 
 ### Cloud Computing Models
 
-- **IaaS (Infrastructure as a Service)**: Virtual machines, storage, networks
-- **PaaS (Platform as a Service)**: Managed platforms for applications
-- **SaaS (Software as a Service)**: Ready-to-use applications
+- **[IaaS (Infrastructure as a Service)](/glossary/)**: Virtual machines, storage, networks
+- **[PaaS (Platform as a Service)](/glossary/)**: Managed platforms for applications
+- **[SaaS (Software as a Service)](/glossary/)**: Ready-to-use applications
 
 ### Deployment Models
 
@@ -45,7 +45,7 @@ services (34%), and billing and pricing (12%).
 ### Shared Responsibility Model
 
 - **AWS responsibility**: Security OF the cloud (hardware, software, networking)
-- **Customer responsibility**: Security IN the cloud (data, IAM, encryption)
+- **Customer responsibility**: Security IN the cloud (data, IAM, [encryption](/glossary/))
 
 ### IAM (Identity and Access Management)
 

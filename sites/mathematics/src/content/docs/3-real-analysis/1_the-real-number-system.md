@@ -24,7 +24,7 @@ Attempt these from memory *before* reading.
 - State the completeness axiom (least upper bound property).
 - What is a supremum? How does it differ from a maximum?
 - State the Archimedean property.
-- Give a Cauchy sequence in $\mathbb{Q}$ that does not converge in
+- Give a [Cauchy sequence](/glossary/) in $\mathbb{Q}$ that does not converge in
   $\mathbb{Q}$.
 - Name three statements equivalent to completeness.
 
@@ -38,8 +38,8 @@ The rationals are a field. They are ordered. They are dense: between any two
 rationals there is another. And yet calculus does not work on them.
 
 The reason is a single missing property, and it is visible in one construction.
-Let $a_n = (1 + 1/n)^n$. This sequence is increasing and bounded above by 3, so
-it *ought* to converge. Its limit is $e \approx 2.71828$, which is irrational.
+Let $a_n = (1 + 1/n)^n$. This [sequence](/glossary/) is increasing and bounded above by 3, so
+it *ought* to converge. Its [limit](/glossary/) is $e \approx 2.71828$, which is irrational.
 Working entirely inside $\mathbb{Q}$, the sequence is increasing, bounded, and
 converges to nothing.
 
@@ -47,8 +47,8 @@ converges to nothing.
 $\mathbb{R}$: every non-empty set bounded above has a least upper bound. That
 single axiom is what separates $\mathbb{R}$ from $\mathbb{Q}$, and it is the
 engine behind every existence theorem on this site -- the intermediate value
-theorem, the extreme value theorem, the monotone convergence theorem, the
-convergence of Newton's method, and the Riemann integral.
+theorem, the [extreme value theorem](/glossary/), the monotone [convergence](/glossary/) theorem, the
+convergence of Newton's method, and the Riemann [integral](/glossary/).
 
 This page states the axiom, derives the properties that follow, and constructs
 $\mathbb{R}$ from $\mathbb{Q}$ by Dedekind cuts so that the axiom is not
@@ -67,8 +67,8 @@ This chapter assumes the reader is comfortable with:
 
 - **Proof techniques**: direct proof, proof by contradiction, mathematical induction.
 - **Basic set theory**: sets, subsets, unions, intersections, the power set.
-- **Functions**: domain, range, injectivity, surjectivity, composition.
-- **Informal calculus**: limits, continuity, differentiation, and integration as studied at A-Level or IB Mathematics.
+- **Functions**: [domain](/glossary/), range, injectivity, surjectivity, composition.
+- **Informal calculus**: limits, [continuity](/glossary/), [differentiation](/glossary/), and [integration](/glossary/) as studied at A-Level or IB Mathematics.
 
 The axioms stated below are taken as given; the purpose of this chapter is to derive their consequences, not to justify the axioms themselves. Readers without a proof-writing background should consult an introductory discrete mathematics text first.
 
@@ -153,7 +153,7 @@ _Proof._ For all $a \in A$ and $b \in B$: $a \leq \sup(A)$ and $b \leq \sup(B)$ 
 $a + b \leq \sup(A) + \sup(B)$. Thus $\sup(A) + \sup(B)$ is an upper bound for $A + B$ So
 $\sup(A + B) \leq \sup(A) + \sup(B)$.
 
-For the reverse inequality, let $\varepsilon > 0$. By the approximation property, there exist
+For the reverse [inequality](/glossary/), let $\varepsilon > 0$. By the approximation property, there exist
 $a \in A$ And $b \in B$ with $a > \sup(A) - \varepsilon/2$ and $b > \sup(B) - \varepsilon/2$. Then
 $a + b > \sup(A) + \sup(B) - \varepsilon$ So $\sup(A + B) \geq \sup(A) + \sup(B) - \varepsilon$.
 Since $\varepsilon > 0$ is arbitrary, $\sup(A + B) \geq \sup(A) + \sup(B)$. $\blacksquare$
@@ -240,7 +240,7 @@ Extended to $\mathbb{R}$ for analysis.
 
 The completeness axiom is the single property that separates $\mathbb{R}$ from $\mathbb{Q}$ and
 makes calculus possible. Without completeness, limits of Cauchy sequences might not exist, the
-intermediate value theorem fails, and the Bolzano-Weierstrass theorem is false.
+[intermediate value theorem](/glossary/) fails, and the Bolzano-Weierstrass theorem is false.
 
 **A concrete failure in $\mathbb{Q}$.** Consider the sequence $(x_n)$ in $\mathbb{Q}$ defined by
 $x_1 = 1$ and $x_{n+1} = \frac{x_n}{2} + \frac{1}{x_n}$. This is Newton's method for solving
@@ -255,10 +255,10 @@ irrational numbers are missing. The completeness axiom fills these gaps by requi
 smallest complete ordered field containing $\mathbb{Q}$.
 
 **Connection to physics.** Physical measurements are inherently finite, but the mathematical models
-we use to describe nature (differential equations, probability theory, quantum mechanics) assume
+we use to describe nature (differential equations, [probability](/glossary/) theory, quantum mechanics) assume
 the continuum. The completeness of $\mathbb{R}$ is what makes these models well-defined: it
 guarantees that the solutions to differential equations exist, that probabilities sum to 1, and that
-infinite processes (like series and integrals) converge when they "should."
+infinite processes (like [series](/glossary/) and integrals) converge when they "should."
 
 ### 1.9 Worked Example: Supremum of a Set Defined by a Condition
 
@@ -321,7 +321,7 @@ be stated in terms of suprema rather than density.
 **The equivalences of completeness.** The following are equivalent in an
 ordered field: (a) every non-empty bounded set has a supremum; (b) every
 Cauchy sequence converges; (c) every bounded monotone sequence converges;
-(d) the intermediate value theorem holds for every continuous function. Proving
+(d) the intermediate value theorem holds for every continuous [function](/glossary/). Proving
 the equivalences is the cleanest way to see that completeness is one idea with
 four faces, and [Sequences and
 Limits](/3-real-analysis/sequences-and-limits/) uses (a) and (b) while
@@ -348,7 +348,7 @@ and [Continuity](/3-real-analysis/continuity/).
 ## Cross-References
 
 - **[Site Home](../../):** Main landing page for Mathematics notes.
-- **[Linear Algebra](/2-linear-algebra/):** Vector spaces, matrices, and linear transformations.
+- **[Linear Algebra](/2-linear-algebra/):** [Vector](/glossary/) spaces, matrices, and linear transformations.
 - **[Real Analysis](/3-real-analysis/):** Rigorous treatment of real numbers and calculus.
 - **Practice:** Practice problems for revision.
 

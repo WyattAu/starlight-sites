@@ -28,7 +28,7 @@ categories:
 
 | Layer | Name         | Function                          | Examples                   |
 | ----- | ------------ | --------------------------------- | -------------------------- |
-| 7     | Application  | User interface, application logic | HTTP, DNS, SMTP, FTP       |
+| 7     | Application  | User [interface](/glossary/), application logic | HTTP, DNS, SMTP, FTP       |
 | 6     | Presentation | Data formatting, encryption       | TLS/SSL, JPEG, ASCII       |
 | 5     | Session      | Dialog control, synchronization   | NetBIOS, RPC               |
 | 4     | Transport    | End-to-end reliability            | TCP, UDP                   |
@@ -92,7 +92,7 @@ $$
 C = 2B \log_2 V
 $$
 
-where $B$ = bandwidth (Hz), $V$ = signal levels.
+where $B$ = [bandwidth](/glossary/) (Hz), $V$ = signal levels.
 
 **Shannon's theorem** (noisy channel):
 
@@ -197,7 +197,7 @@ For $m$ data bits, use $r$ parity bits where $2^r \geq m + r + 1$.
 
 ### 3.4 MAC Protocols
 
-**ALOHA:** Transmit anytime. If collision, wait random time and retransmit. Throughput:
+**ALOHA:** Transmit anytime. If [collision](/glossary/), wait random time and retransmit. Throughput:
 $\sim 18.4\%$.
 
 **Slotted ALOHA:** Time divided into slots. Transmit only at slot boundaries. Throughput:
@@ -243,7 +243,7 @@ CSMA_CA(sender, receiver):
 
 <div class="table-wrap">
 
-| Class | Range                       | Default Subnet | Max Hosts    |
+| [Class](/glossary/) | Range                       | Default Subnet | Max Hosts    |
 | ----- | --------------------------- | -------------- | ------------ |
 | A     | 0.0.0.0 – 127.255.255.255   | /8             | $2^{24} - 2$ |
 | B     | 128.0.0.0 – 191.255.255.255 | /16            | $2^{16} - 2$ |
@@ -257,7 +257,7 @@ CSMA_CA(sender, receiver):
 
 **CIDR (Classless Inter-Domain Routing):** Notation $a.b.c.d/n$ where $n$ = number of network bits.
 
-**Subnet mask:** $n$ 1-bits followed by $32-n$ 0-bits.
+**[Subnet mask](/glossary/):** $n$ 1-bits followed by $32-n$ 0-bits.
 
 **Number of subnets:** $2^{\text{subnet bits}}$
 
@@ -265,7 +265,7 @@ CSMA_CA(sender, receiver):
 
 **Example:** 192.168.1.0/26 → 64 addresses, 62 usable hosts, 4 subnets.
 
-**Subnetting algorithm:**
+**Subnetting [algorithm](/glossary/):**
 
 ```
 SUBNET(network, prefix_length, num_subnets):
@@ -279,7 +279,7 @@ SUBNET(network, prefix_length, num_subnets):
 
 ### 4.3 NAT (Network Address Translation)
 
-Translates private IP addresses to a public IP address for Internet access:
+Translates private IP addresses to a public [IP address](/glossary/) for Internet access:
 
 $$
 \text{Private: } (10.0.0.0/8, \ 172.16.0.0/12, \ 192.168.0.0/16)
@@ -293,7 +293,7 @@ $$
 
 ### 4.4 Routing Protocols
 
-**RIP (Routing Information Protocol):**
+**RIP (Routing Information [Protocol](/glossary/)):**
 
 - Distance-vector protocol. Uses **Bellman-Ford** algorithm.
 - Metric: **hop count** (max 15 hops).
@@ -316,7 +316,7 @@ RIP_UPDATE(router):
 **OSPF (Open Shortest Path First):**
 
 - Link-state protocol. Uses **Dijkstra's** algorithm.
-- Each router has a complete map of the network topology.
+- Each [router](/glossary/) has a complete map of the network topology.
 - Floods LSA (Link State Advertisements) on topology changes.
 - Fast convergence. Supports areas for scalability.
 
@@ -556,7 +556,7 @@ QUIT                // Close
 ## 7. Common Pitfalls
 
 1. **Confusing TCP and UDP use cases.** TCP adds overhead for reliability, flow control, and
-   congestion control. Use UDP for low-latency applications where occasional packet loss is
+   congestion control. Use UDP for low-[latency](/glossary/) applications where occasional [packet](/glossary/) loss is
    acceptable (gaming, streaming, DNS).
 
 2. **Forgetting the TCP three-way handshake cost.** Every TCP connection requires a full round trip
@@ -564,7 +564,7 @@ QUIT                // Close
    connection pooling.
 
 3. **Underestimating the importance of MTU.** If a packet exceeds the Maximum Transmission Unit, it
-   gets fragmented. Fragmentation increases overhead and reassembly complexity. Path MTU discovery
+   gets fragmented. Fragmentation increases overhead and reassembly [complexity](/glossary/). Path MTU discovery
    helps avoid this.
 
 4. **Ignoring subnet mask errors.** An incorrect subnet mask causes packets to be sent to the wrong
@@ -578,7 +578,7 @@ QUIT                // Close
    the same TCP connection. This is solved by HTTP/2 multiplexing or opening multiple connections.
 
 7. **DNS caching issues.** Long TTL values improve performance but delay propagation of changes.
-   Short TTL values increase DNS query volume. Choose based on how often records change.
+   Short TTL values increase DNS [query](/glossary/) volume. Choose based on how often records change.
 
 ## Worked Examples
 
@@ -603,7 +603,7 @@ sequence numbers and the connection is established for full-duplex data transfer
 ## Summary
 
 - **OSI model** (7 layers) and **TCP/IP model** (4 layers) organize network functionality into
-  abstraction layers with encapsulation.
+  [abstraction](/glossary/) layers with [encapsulation](/glossary/).
 - **Physical layer** handles signal encoding, bandwidth (Nyquist/Shannon), and multiplexing (FDM,
   TDM, WDM).
 - **Data link layer** manages framing, error detection (CRC), error correction (Hamming codes), and
@@ -615,7 +615,7 @@ sequence numbers and the connection is established for full-duplex data transfer
 
 ## Intuition
 
-Networking connects computers through layered protocols. TCP provides reliable, ordered delivery through handshakes and acknowledgments. UDP trades reliability for speed, suitable for real-time applications. DNS translates domain names to IP addresses. HTTP builds on TCP for web communication. Understanding the protocol stack helps you diagnose issues: physical problems at layer 1, addressing at layer 3, reliability at layer 4, and application logic at layer 7.
+Networking connects computers through layered protocols. TCP provides reliable, ordered delivery through handshakes and acknowledgments. UDP trades reliability for speed, suitable for real-time applications. DNS translates domain names to IP addresses. HTTP builds on TCP for web communication. Understanding the protocol [stack](/glossary/) helps you diagnose issues: physical problems at layer 1, addressing at layer 3, reliability at layer 4, and application logic at layer 7.
 
 ## Cross-References
 

@@ -21,14 +21,14 @@ categories:
 
 ## Template Instantiation, Monomorphization, and Code Bloat
 
-Templates are blueprints the compiler uses to generate type-specific code on demand. This process,
+Templates are blueprints the [compiler](/glossary/) uses to generate type-specific code on demand. This process,
 Called **instantiation**, produces optimized, type-specific functions and classes through
 **monomorphization**, but can lead to significant code bloat if not managed carefully.
 
 ## Function Templates and Class Templates
 
-A **function template** is a blueprint the compiler uses to generate type-specific functions on
-Demand [N4950 S13.7]. A **class template** similarly generates type-specific classes [N4950
+A **[function](/glossary/) template** is a blueprint the compiler uses to generate type-specific functions on
+Demand [N4950 S13.7]. A **[class](/glossary/) template** similarly generates type-specific classes [N4950
 S13.7.3]. The process of generating concrete code from a template is called **instantiation**.
 
 ```cpp
@@ -72,7 +72,7 @@ int main() {
 The compiler performs **monomorphization**: for each unique set of template arguments used, it
 Generates a separate copy of the template code. If you call `max_of<int>`, `max_of<double>` and
 `max_of<std::string>`. The compiler produces three distinct functions. This is a form of Compile-time
-polymorphism --- there is no virtual dispatch, no vtable, and (when inlined) no call Overhead at
+[polymorphism](/glossary/) --- there is no virtual dispatch, no vtable, and (when inlined) no call Overhead at
 all.
 
 ## Two-Phase Name Lookup
@@ -134,14 +134,14 @@ Two requirements:
    definition time. The expression `T::value` has no meaning until `T` is known, and `h(x)` where
    `x` has dependent type `T` may resolve to different overloads depending on what `T` is. Per
    [N4950 S13.8.3/6]: "If a name is dependent, the lookup is postponed until the template-parameter
-   list is known."
+   [list](/glossary/) is known."
 
 **Proof that non-dependent names are locked at phase 1.** Consider the following reasoning by
 Contradiction. Suppose a non-dependent call `g(42)` inside a template `f&lt;T&gt;` were not bound
 until instantiation. Then the meaning of `f&lt;int&gt;` and `f&lt;double&gt;` could differ based on
 Overloads of `g` declared between the two instantiation points. This would make the template's
 Semantics depend on the order of declarations in the instantiation context --- an undesirable
-Property for a language that requires separate compilation. The standard therefore locks
+Property for a language that requires separate [compilation](/glossary/). The standard therefore locks
 non-dependent names at definition time, ensuring that the template has a single, well-defined
 Meaning regardless of where it is instantiated.
 
@@ -182,7 +182,7 @@ Declarations are visible.
 | Qualified name where qualifier depends on a template param | `T::value``T::iterator`       | Yes           | Phase 2      |
 | Unqualified function call with a dependent argument        | `h(x)` where `x` has type `T` | Yes (via ADL) | Phase 2      |
 | Unqualified function call with all non-dependent args      | `g(42)`                       | No            | Phase 1      |
-| Member access through a dependent object or type           | `this->foo()``t.bar()`        | Yes           | Phase 2      |
+| Member access through a dependent [object](/glossary/) or type           | `this->foo()``t.bar()`        | Yes           | Phase 2      |
 | Type-dependent expression in `sizeof` / `decltype`         | `sizeof(T)``decltype(x)`      | Yes           | Phase 2      |
 | `throw` expression with dependent type                     | `throw T{}`                   | Yes           | Phase 2      |
 | `new` expression with dependent type                       | `new T()`                     | Yes           | Phase 2      |
@@ -201,14 +201,14 @@ Compiler logically performs instantiation. Understanding the POI is critical bec
 which declarations are visible during instantiation and therefore which overload of a function gets
 Called, which specialization gets selected, and which type aliases are resolved.
 
-For a **function template specialization**, the POI is defined recursively [N4950 S13.8.2/2]:
+For a **[function template](/glossary/) specialization**, the POI is defined recursively [N4950 S13.8.2/2]:
 
-1. The POI of a function template specialization is the **nearest enclosing namespace scope**
+1. The POI of a function [template specialization](/glossary/) is the **nearest enclosing [namespace](/glossary/) scope**
    **after** the declaration that triggers the instantiation.
 2. If the instantiation is triggered from within another template, the POI is nested within the POI
    of the enclosing template.
 
-For a **class template specialization**, the POI is the first point at which the class is referenced
+For a **[class template](/glossary/) specialization**, the POI is the first point at which the class is referenced
 in a way that requires a complete type [N4950 S13.8.2/4].
 
 ```cpp
@@ -498,7 +498,7 @@ Of this technique.
 | ----------------------- | ------------------------------------ | -------------------------------- | -------------------------------------- |
 | When it occurs          | At first use in each TU              | At the declaration site          | Suppressed; provided externally        |
 | Compilation cost per TU | Full cost in each TU                 | Full cost in one TU only         | Zero cost in this TU                   |
-| Symbol linkage          | Weak (COMDAT)                        | Strong (global)                  | External reference                     |
+| Symbol linkage          | Weak (COMDAT)                        | Strong (global)                  | External [reference](/glossary/)                     |
 | ODR safety              | Risk: different macro/include states | Safe: one canonical definition   | Safe: one canonical definition         |
 | Flexibility             | Any type, anywhere                   | Must enumerate types upfront     | Must enumerate types upfront           |
 | Build time impact       | High (scales with TU count)          | Low (one TU does the work)       | Low (one TU does the work)             |
@@ -673,7 +673,7 @@ Template-heavy codebases.
 ## Common Instantiation Errors and How to Read Them
 
 Template instantiation errors are notoriously verbose because the compiler prints the full
-Instantiation stack trace. The key is to read from the **bottom up** -- the innermost (deepest)
+Instantiation [stack](/glossary/) trace. The key is to read from the **bottom up** -- the innermost (deepest)
 Instantiation is where the actual error occurred.
 
 ```cpp
@@ -966,7 +966,7 @@ linked above.
 
 ## Intuition
 
-Template instantiation is the compiler generating code for each concrete type used with a template. When you write `std::vector<int>`, the compiler creates a specialised version of vector for int. Think of it as a stamp: the template is the mould, and each type produces a different stamp. Monomorphisation means the generated code is as fast as hand-written specialised code, but it can increase binary size. Two-phase name lookup in templates means dependent and non-dependent names are resolved differently.
+Template instantiation is the compiler generating code for each concrete type used with a template. When you write `std::vector<int>`, the compiler creates a specialised version of [vector](/glossary/) for int. Think of it as a stamp: the template is the mould, and each type produces a different stamp. Monomorphisation means the generated code is as fast as hand-written specialised code, but it can increase binary size. Two-phase name lookup in templates means dependent and non-dependent names are resolved differently.
 
 ## Cross-References
 

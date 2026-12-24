@@ -17,7 +17,7 @@ description: "Psychology is a science because it uses empirical methods to inves
 
 ## The Scientific Method in Psychology
 
-Psychology is a science because it uses empirical methods to investigate questions about behaviour
+[Psychology](/glossary/) is a science because it uses empirical methods to investigate questions about behaviour
 and mental processes. The scientific method in psychology involves a systematic cycle of
 observation, theory development, hypothesis formulation, data collection, analysis, and theory
 Revision.
@@ -370,7 +370,7 @@ The choice of statistical test depends on three factors:
 
 <div class="table-wrap">
 
-| Research Question                             | Data Type      | Design               | Parametric Test                          | Non-Parametric Test               |
+| [Research Question](/glossary/)                             | Data Type      | Design               | Parametric Test                          | Non-Parametric Test               |
 | --------------------------------------------- | -------------- | -------------------- | ---------------------------------------- | --------------------------------- |
 | Difference between two groups                 | Interval/ratio | Independent measures | Independent samples t-test               | Mann-Whitney U test               |
 | Difference between two groups                 | Interval/ratio | Repeated measures    | Paired samples t-test                    | Wilcoxon signed-ranks test        |

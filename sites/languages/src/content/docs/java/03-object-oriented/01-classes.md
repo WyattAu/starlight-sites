@@ -751,7 +751,7 @@ public Iterator<E> filteredIterator(final Predicate<? super E> predicate) {
 </div>
 
 :::caution
-Implicit reference to its enclosing instance, which can prevent garbage collection of the enclosing
+Implicit reference to its enclosing instance, which can prevent [garbage collection](/glossary/) of the enclosing
 Object and creates a coupling that makes testing harder. Use a member inner class only when it
 Genuinely needs to access the enclosing instance's state.
 :::
@@ -1497,5 +1497,5 @@ graph TD
 - [Java Interfaces](https://go.wyattau.com/intermediate/interfaces/) -- Interfaces define contracts that classes must implement, complementing class inheritance.
 - [Java Generics](https://kotlin.wyattau.com/intermediate/generics/) -- Generic type parameters enable reusable class designs that work with multiple types.
 - [Java Concurrency](https://java.wyattau.com/06-concurrency/concurrency/) -- Thread safety and synchronization are essential considerations for mutable class state.
-- [GraalVM and Modern JVM](/java/graalvm-and-modern-jvm/) -- AOT compilation and native images affect how classes are loaded and instantiated.
+- [GraalVM and Modern JVM](/java/graalvm-and-modern-jvm/) -- [AOT compilation](/glossary/) and native images affect how classes are loaded and instantiated.
 :::

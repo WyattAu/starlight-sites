@@ -21,18 +21,18 @@ categories:
 ## Overview
 
 Kotlin is a statically typed language targeting the JVM, Android, JavaScript, and native platforms
-via LLVM. Developed by JetBrains, it was designed to address Java's verbosity, null safety issues,
+via [LLVM](/glossary/). Developed by JetBrains, it was designed to address Java's verbosity, [null safety](/glossary/) issues,
 And lack of modern language features while maintaining full interoperability.
 
 Key design goals:
 
 - **Null safety at the type level** -- nullable and non-nullable types are distinct;
   `NullPointerException` is largely eliminated at compile time.
-- **Concise syntax** -- type inference, data classes, default parameters, extension functions reduce
+- **Concise syntax** -- [type inference](/glossary/), data classes, default parameters, extension functions reduce
   boilerplate significantly versus Java.
-- **Full Java interoperability** -- Kotlin compiles to JVM bytecode and can call any Java library
+- **Full Java interoperability** -- Kotlin compiles to JVM [bytecode](/glossary/) and can call any Java library
   without wrappers or adapters.
-- **Coroutines for async** -- first-class language support for suspending functions replaces
+- **[Coroutines](/glossary/) for async** -- first-class language support for suspending functions replaces
   callback hell and reactive boilerplate.
 
 ## JVM vs Kotlin/Native vs Kotlin/JS
@@ -71,7 +71,7 @@ actual fun platformName(): String = "Kotlin/Native"
 
 - **JVM**: Default choice. Leverages the mature JVM ecosystem, garbage collector, and existing Java
   libraries. Android uses the JVM target (with ART/Dalvik as the runtime).
-- **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses reference counting with
+- **Kotlin/Native**: Required for iOS targets. No garbage collector -- uses [reference counting](/glossary/) with
   an automated cycle collector. Interop with C/Objective-C/Swift via cinterop.
 - **Kotlin/JS**: Use Kotlin Multiplatform with Compose Multiplatform or when sharing logic between
   backend and browser. IR compiler produces optimizable JavaScript.

@@ -60,14 +60,14 @@ Understand.
 
 - **[English Literature](/english/)** -- Shakespeare, the 19th-century novel, modern texts and poetry,
   and essay writing
-- **[Mathematics](/maths/1-number/number/)** -- Number, algebra, geometry, statistics, and ratio,
+- **[Mathematics](/maths/1-number/number/)** -- Number, [algebra](/glossary/), geometry, statistics, and [ratio](/glossary/),
   proportion, and rates of change
 - **[Physics](/physics/1-energy/energy/)** -- Energy, forces, waves, electricity, and magnetism and
   electromagnetism
 - **[Chemistry](/chemistry/1-atomic-structure/atomic-structure/)** -- Atomic structure, bonding,
   chemical reactions, quantitative chemistry, and organic chemistry
-- **[Biology](/biology/1-cell-biology/cell-biology/)** -- Cell biology, organisation, bioenergetics,
-  inheritance, variation and evolution, and ecology
+- **[Biology](/biology/1-cell-biology/cell-biology/)** -- [Cell](/glossary/) biology, organisation, bioenergetics,
+  [inheritance](/glossary/), variation and evolution, and ecology
 - **[Computer Science](/computer-science/4-algorithms/algorithms/)** -- Algorithms, programming,
   data representation, computer systems, and networks
 
@@ -134,8 +134,8 @@ This introduction provides comprehensive coverage of Gcse content for the Qualif
 
 ## Common Mistakes
 
-- **Re-reading notes passively instead of testing yourself:** Passive re-reading gives the illusion of understanding without actual retention. Use active recall (flashcards, practice questions, self-quizzing) to force your brain to retrieve information, which strengthens long-term memory.
-- **Leaving revision until the last few weeks:** GCSE content accumulates over two years. Cramming in the final weeks produces surface-level recognition, not deep understanding. Start spaced revision early and increase frequency closer to exams.
+- **Re-reading notes passively instead of testing yourself:** Passive re-reading gives the illusion of understanding without actual retention. Use active recall (flashcards, practice questions, self-quizzing) to [force](/glossary/) your brain to retrieve information, which strengthens long-term memory.
+- **Leaving revision until the last few weeks:** GCSE content accumulates over two years. Cramming in the final weeks produces surface-level recognition, not deep understanding. Start spaced revision early and increase [frequency](/glossary/) closer to exams.
 - **Ignoring examiner reports and mark schemes:** Examiner reports reveal exactly where students lose marks. Reading them tells you what examiners consider a "good" answer, which is often different from what students assume. Always check how marks are allocated.
 - **Practising only easy questions:** Students tend to revisit topics they already understand and avoid difficult ones. Focus on your weak areas, that is where the marks are gained. Use diagnostic tests to identify gaps rather than guessing.
 

@@ -201,7 +201,7 @@ Therefore $T(n) = \Theta(n^2)$.
 
 </details>
 
-**Proof sketch of the Master Theorem.** Expand the recurrence tree. At level $j$ (root is level 0),
+**Proof sketch of the Master Theorem.** Expand the recurrence [tree](/glossary/). At level $j$ (root is level 0),
 There are $a^j$ subproblems, each of size $n/b^j$ Each contributing $f(n/b^j)$ work. The tree has
 $\log_b n$ levels, with $a^{\log_b n} = n^{c_{\mathrm{crit{}}}}$ leaves. The total work is
 
@@ -223,7 +223,7 @@ $$
 
 ## Intuition
 
-Recurrence relations define sequences where each term depends on previous terms. They logically arise in divide-and-conquer algorithms (binary search: T(n) = T(n/2) + O(1)). Solving recurrences via substitution, recursion trees, or the Master theorem determines algorithm time complexity. Linear recurrences with constant coefficients have closed-form solutions using characteristic equations, connecting discrete math to continuous analysis.
+Recurrence relations define sequences where each term depends on previous terms. They logically arise in divide-and-conquer algorithms ([binary search](/glossary/): T(n) = T(n/2) + O(1)). Solving recurrences via substitution, recursion trees, or the Master theorem determines [algorithm](/glossary/) time [complexity](/glossary/). Linear recurrences with constant coefficients have closed-form solutions using characteristic equations, connecting discrete math to continuous analysis.
 
 ## Common Mistakes
 

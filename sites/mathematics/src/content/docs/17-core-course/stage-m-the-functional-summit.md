@@ -40,7 +40,7 @@ skeleton.</span>
 click it.*
 
 **Scope.** Consumes 2B (completeness, Baire), Stage I ($L^p$,
-integration), Stage H4 (equicontinuity, compactness), Stage G (the
+[integration](/glossary/)), Stage H4 (equicontinuity, [compactness](/glossary/)), Stage G (the
 exponential, ODEs), and Stage K (Liouville, spent in the Gelfand
 spectrum). The four pillars: uniform boundedness is *proved* from
 Baire (2B's engine spent at last); Hahn-Banach is proved by the
@@ -56,7 +56,7 @@ research literature's front door.
 
 **Definition (Banach space).** A normed space (Stage I's $\|\cdot\|_p$
 pattern: a norm satisfying positivity, homogeneity, the triangle
-inequality) that is complete in the distance $d(x, y) :=
+[inequality](/glossary/)) that is complete in the distance $d(x, y) :=
 \|x - y\|$: a **Banach space**.
 
 **Ponder 1 (attempt the operator maximum).** On the space
@@ -114,7 +114,7 @@ gives $f(m_1) + f(m_2) \leq \|f\| \|m_1 + m_2\| \leq \|f\|
 (\|m_1 - x_0\| + \|m_2 + x_0\|)$, which rearranges to every lower
 value $\leq$ every upper value. So the one-dimension extension
 always exists with the norm preserved. For separable $X$, iterate
-over a dense sequence and close by boundedness (the limit
+over a dense [sequence](/glossary/) and close by boundedness (the [limit](/glossary/)
 extends the functional to the closure); for general $X$, run the
 same step through a maximal-extension ordering (Stage L's Zorn
 ladder), with the ordering argument declared.
@@ -159,7 +159,7 @@ open mapping theorem read along the graph.
 3. (M) Identify the sets $C_n$ in the uniform boundedness proof, and name the theorem that says one has interior.
 4. (M) State Hahn-Banach, and name the extension technique.
 5. (M) Explain what the open mapping theorem hands you for solving $Tx = y$, and decide why that stability matters for numerical methods.
-6. (H) Trap: "the derivative operator $d/dt$ is unbounded, so differentiation is impossible." Identify the broken hypothesis, and locate the domain on which the operator is actually continuous.
+6. (H) Trap: "the [derivative](/glossary/) operator $d/dt$ is unbounded, so [differentiation](/glossary/) is impossible." Identify the broken hypothesis, and locate the [domain](/glossary/) on which the operator is actually continuous.
 7. (M) Prove: bounded linear maps send Cauchy sequences to Cauchy sequences, and conclude what about their kernels.
 8. (H) Translate the closed graph theorem's contrapositive into the practical warning for an unverified linear map: exhibit the sequence $x_k \to 0$ with $Tx_k \to y \neq 0$ and state what it certifies.
 
@@ -191,7 +191,7 @@ says closed sets covering a complete space cannot all have empty
 interior. **4.** Norm-preserving extension of linear functionals
 from subspaces; extend one dimension at a time, then take a maximal
 extension. **5.** A continuous inverse: $Tx = y$ has the solution
-map $T^{-1}$ bounded, so small errors in $y$ mean small errors in
+map $T^{-1}$ bounded, so small errors in $y$ [mean](/glossary/) small errors in
 the solution: the stability every numerical method needs.
 **6.** The trap is the domain: $d/dt$ is defined on
 $\mathcal{C}^1[0, 1] \subset \mathcal{C}[0, 1]$, a subspace with
@@ -273,7 +273,7 @@ Slot 7: $\mathbf{1}_{[0,1/2]}$ and $\mathbf{1}_{[1/2,1]}$ differ on a set of mea
 **1.** Inner product: linear in one argument, conjugate-symmetric,
 positive definite; Hilbert: complete under its induced norm.
 **2.** $\int_0^{1/2} \mathbf{1}_{[0,1/2]} \, dx = 1/2$: half the interval's length enters the inner product. **3.** Every continuous linear
-functional is inner product with a unique vector. **4.** The
+functional is inner product with a unique [vector](/glossary/). **4.** The
 closest point exists because the distance-minimising sequence is
 Cauchy (parallelogram law) and completeness hands over the limit.
 **5.** Perpendicularity of vectors in $\mathbb{R}^n$, Stage F's
@@ -290,7 +290,7 @@ orthogonal complement and Stage 1D's inner products.
 it maps bounded sequences to sequences with convergent
 subsequences (H4's Arzelà-Ascoli in operator clothing).
 
-**The standing instance.** Integral operators $Kf(t) := \int k(t,
+**The standing instance.** [Integral](/glossary/) operators $Kf(t) := \int k(t,
 s) f(s) ds$ with continuous kernel $k$: boundedness of the image
 family is H4's equicontinuity, and Arzelà-Ascoli extracts the
 subsequence. Compactness is the infinite-dimensional successor of
@@ -300,18 +300,18 @@ operators behave as if they were.
 **Theorem (spectral theorem for compact self-adjoint operators;
 proved shape).** Let $T$ be compact and self-adjoint ($\langle Tx,
 y\rangle = \langle x, Ty\rangle$). Then $H$ has an orthonormal
-basis of eigenvectors of $T$; the nonzero eigenvalues are real,
+[basis](/glossary/) of eigenvectors of $T$; the nonzero eigenvalues are real,
 have finite multiplicity, and can accumulate only at $0$.
 
 *Proof shape.* Self-adjointness gives real eigenvalues (the
 $\langle Tx, x\rangle$ computation) and perpendicular eigenvectors
 for distinct eigenvalues (Stage 1D's chase). Existence of a
-maximising eigenvector: the quadratic form $\langle Tx, x\rangle$
+maximising [eigenvector](/glossary/): the quadratic form $\langle Tx, x\rangle$
 on the unit sphere attains its supremum when $T$ is compact
 (Section 1's failure was *non*-compactness; compactness repairs
 exactly that), and the maximiser is an eigenvector by the
 variational one-line computation. Orthogonal complement and
-invariance let the construction iterate, with eigenvalue
+invariance let the construction iterate, with [eigenvalue](/glossary/)
 accumulation only at $0$ forced by compactness. $\blacksquare$
 
 *In words:* Stage F's diagonalisation survives infinity in exactly
@@ -356,7 +356,7 @@ $\lambda \langle x, x\rangle = \langle Tx, x\rangle = \langle x,
 Tx\rangle$ is real when $x$ is an eigenvector. **3.** Orthonormal
 eigenbasis; real nonzero eigenvalues of finite multiplicity;
 accumulation only at $0$. **4.** Arzelà-Ascoli, for the
-subsequence convergence making the integral operator compact.
+subsequence [convergence](/glossary/) making the integral operator compact.
 **5.** Compactness makes the quadratic form's supremum on the unit
 sphere attained, and the maximiser is the eigenvector.
 **6.** Eigenvalues $2$ and $3$ with the coordinate axes as eigenvectors; not compact: the bounded sequence of unit vectors along the $3$-eigenvector direction has no convergent subsequence (all images have norm $3$ and point in different directions). **7.** The image of the unit vectors is the whole unit ball's worth; H4's spike construction gives a bounded sequence with no convergent subsequence. **8.** If $|\lambda| \geq c > 0$ for infinitely many orthonormal eigenvectors $e_k$, their images $\lambda_k e_k$ would have pairwise distance $\geq c \sqrt{2}$: no convergent subsequence, contradicting compactness.
@@ -378,7 +378,7 @@ $\ell$.
 \sin(2\pi k t)$ converge weakly to $0$: Riemann-Lebesgue-style
 integration against any $L^2$ test dies. Strongly they stay apart
 ($\|e_k - e_j\| = \sqrt{1}$ for $k \neq j$ by orthogonality): the
-weak topology is strictly coarser, and the unit ball of an
+weak [topology](/glossary/) is strictly coarser, and the unit ball of an
 infinite-dimensional space is weak-compact only in this coarser
 sense (the Banach-Alaoglu theorem, stated, its proof booked to the
 research literature).
@@ -387,7 +387,7 @@ research literature).
 linear functional on $\mathcal{C}^{\infty}_c$, the smooth compactly
 supported test functions, under the test topology. The
 **distributional derivative** is defined by moving the derivative
-onto the test function: $\langle D T, \varphi\rangle := -\langle
+onto the test [function](/glossary/): $\langle D T, \varphi\rangle := -\langle
 T, \varphi'\rangle$ (Stage G's integration by parts, spent, with
 the boundary terms dying because $\varphi$ vanishes at the
 boundary).
@@ -604,7 +604,7 @@ The trap is expecting a unique solution without checking the kernel: constants s
 operator $D := d/dt$ on $L^2[0, 1]$ is not bounded: the functions
 $f_k(t) := \sin(2\pi k t)$ have $\|f_k\| = 1$ but $\|D f_k\| =
 2\pi k \to \infty$. Stage F's world required boundedness for
-continuity; the derivative is the most important operator in
+[continuity](/glossary/); the derivative is the most important operator in
 analysis and it is not continuous. The repair: unbounded operators
 come with **domains** (the subspace where they are defined), and
 their theory is the geometry of these domains: symmetry
@@ -670,7 +670,7 @@ the operator is defined, which is proper. **3.** Symmetry on the
 common domain plus the domains of $D$ and $D^*$ coinciding.
 **4.** Continuous unitary groups are exactly $e^{itA}$ with $A$
 self-adjoint; quantum time evolution. **5.** The exponential:
-Stage G's power series promoted to operators on the domain.
+Stage G's power [series](/glossary/) promoted to operators on the domain.
 **6.** Exactly the absolutely continuous functions with derivative in $L^2$: the domain is a proper dense subspace, not all of $L^2$. **7.** Symmetry asks $\langle Dx, y \rangle = \langle x, Dy \rangle$ where both sides are defined; self-adjointness additionally demands the domains of $D$ and $D^*$ coincide: the operator cannot be extended further. **8.** The generator is $d/dt$ with its natural domain: $U_s = e^{isD}$, and Stone's theorem certifies $D$ self-adjoint because the shifts are unitary for every real $s$.
 
 The trap is treating $d/dt$ as defined everywhere: its domain is the absolutely continuous functions with $L^2$ derivative -- changing the domain changes the operator, even when the formula is identical.

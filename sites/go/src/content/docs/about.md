@@ -17,13 +17,13 @@ Wyatt's Notes delivers comprehensive study materials for Go programming. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Go and distributed systems. Content follows a structured progression from language basics through concurrency patterns to production-ready service design.
 
-Materials emphasise Go's simplicity philosophy while teaching the concurrency patterns (goroutines, channels, select) that make Go unique. Every concept includes practical examples and highlights the idioms that experienced Go developers rely on.
+Materials emphasise Go's simplicity philosophy while teaching the concurrency patterns (goroutines, channels, select) that [make](/glossary/) Go unique. Every concept includes practical examples and highlights the idioms that experienced Go developers rely on.
 
 ### What You'll Find
 
 - **Language basics** covering types, functions, and control flow
-- **Interfaces and structs** with Go's implicit interface satisfaction
-- **Concurrency** with goroutines, channels, and the select statement
+- **Interfaces and structs** with Go's implicit [interface](/glossary/) satisfaction
+- **Concurrency** with goroutines, channels, and the [select statement](/glossary/)
 - **Standard library** covering HTTP, JSON, io, and testing
 - **Error handling** patterns and best practices
 

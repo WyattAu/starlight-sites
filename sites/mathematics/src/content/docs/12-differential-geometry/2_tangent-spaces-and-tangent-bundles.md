@@ -21,7 +21,7 @@ description: "There are several equivalent definitions of the tangent space at :
 
 There are several equivalent definitions of the tangent space $T_p M$ at $p \in M$:
 
-**Definition (Directional Derivatives).** A tangent vector at $p$ is a derivation at $p$: a linear
+**Definition (Directional Derivatives).** A tangent [vector](/glossary/) at $p$ is a derivation at $p$: a linear
 map $v : C^\infty(M) \to \mathbb{R}$ satisfying the Leibniz rule:
 
 $$
@@ -33,7 +33,7 @@ curves $\gamma : (-\varepsilon, \varepsilon) \to M$ with $\gamma(0) = p$, where
 $\gamma_1 \sim \gamma_2$ if $(\varphi \circ \gamma_1)'(0) = (\varphi \circ \gamma_2)'(0)$ in some
 (hence every) chart.
 
-**Proposition 2.1.** $T_p M$ is a vector space of dimension $n = \dim M$.
+**Proposition 2.1.** $T_p M$ is a [vector space](/glossary/) of dimension $n = \dim M$.
 
 ### 2.2 The Tangent Bundle
 
@@ -58,21 +58,21 @@ df_p : T_p M \to T_{f(p)} N, \quad df_p(v)(g) = v(g \circ f)
 $$
 
 for $v \in T_p M$ and $g \in C^\infty(N)$. In local coordinates, $df_p$ is represented by the
-Jacobian matrix $D(f \circ \varphi^{-1}))$.
+Jacobian [matrix](/glossary/) $D(f \circ \varphi^{-1}))$.
 
-**Proposition 2.2 (Chain Rule).** $d(g \circ f)_p = dg_{f(p)} \circ df_p$.
+**Proposition 2.2 ([Chain Rule](/glossary/)).** $d(g \circ f)_p = dg_{f(p)} \circ df_p$.
 
 ### 2.4 Coordinate Representation
 
 In local coordinates $(x^1, \ldots, x^n)$ around $p$, the **coordinate vectors**
-$\partial/\partial x^i|_p$ form a basis of $T_p M$. Any tangent vector $v \in T_p M$ can be
+$\partial/\partial x^i|_p$ form a [basis](/glossary/) of $T_p M$. Any tangent vector $v \in T_p M$ can be
 expressed as:
 
 $$
 v = v^i \frac{\partial}{\partial x^i}\bigg|_p
 $$
 
-For a smooth function $f : M \to \mathbb{R}$, the action of $v$ on $f$ is:
+For a smooth [function](/glossary/) $f : M \to \mathbb{R}$, the action of $v$ on $f$ is:
 
 $$
 v(f) = v^i \frac{\partial f}{\partial x^i}(p)
@@ -134,7 +134,7 @@ The tangent bundle $TM$ is a special case of a **vector bundle**: a smooth manif
 surjective submersion $\pi : E \to M$ such that each fiber $\pi^{-1}(p)$ is a vector space, and
 local trivializations exist.
 
-**Definition.** A **vector bundle** of rank $k$ over $M$ is a smooth manifold $E$ with a smooth map
+**Definition.** A **vector bundle** of [rank](/glossary/) $k$ over $M$ is a smooth manifold $E$ with a smooth map
 $\pi : E \to M$ such that for every $p \in M$ there exists a neighborhood $U$ and a diffeomorphism
 $\Phi : \pi^{-1}(U) \to U \times \mathbb{R}^k$ with $\pi = \mathrm{pr}_1 \circ \Phi$ and each fiber
 $\pi^{-1}(p)$ maps linearly to ${p} \times \mathbb{R}^k$.
@@ -166,7 +166,7 @@ $p$-$v$-plane. Thus $T_p S^2 \cong p^\perp$. $\blacksquare$
 ## Cross-References
 
 - **[Curvature](/12-differential-geometry/curvature/)**: Uses the tangent bundle and connections to define the Riemann curvature tensor, measuring how parallel transport rotates vectors.
-- **[The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**: Relates the integral of Gaussian curvature over a surface to its Euler characteristic, a topological invariant of the tangent bundle.
+- **[The Gauss-Bonnet Theorem](/12-differential-geometry/the-gauss-bonnet-theorem/)**: Relates the [integral](/glossary/) of Gaussian curvature over a surface to its Euler characteristic, a topological invariant of the tangent bundle.
 - **[Applications](/12-differential-geometry/applications/)**: Uses tangent spaces and vector fields to model geodesics as a rule relativity and configuration spaces in robotics.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
@@ -187,7 +187,7 @@ Under a coordinate change $y = y(x)$, the components of a tangent vector transfo
 
 ## Intuition
 
-The tangent space at a point on a manifold is the collection of all possible velocities of curves passing through that point, it is the "flat approximation" to the curved space at that point. On a sphere, the tangent space at the north pole is the horizontal plane touching the sphere there. The tangent bundle glues together all tangent spaces into a single space, giving a manifold a way to talk about directions and velocities globally. A differential form is a machine that takes a tangent vector and returns a number, consistently across all points. The exterior derivative of a form measures how the form changes, it is the infinitesimal version of Stokes' theorem.
+The tangent space at a point on a manifold is the collection of all possible velocities of curves passing through that point, it is the "flat approximation" to the curved space at that point. On a sphere, the tangent space at the north pole is the horizontal plane touching the sphere there. The tangent bundle glues together all tangent spaces into a single space, giving a manifold a way to talk about directions and velocities globally. A differential form is a machine that takes a tangent vector and returns a number, consistently across all points. The exterior [derivative](/glossary/) of a form measures how the form changes, it is the infinitesimal version of Stokes' theorem.
 
 ### 2.9 Practice Problems
 

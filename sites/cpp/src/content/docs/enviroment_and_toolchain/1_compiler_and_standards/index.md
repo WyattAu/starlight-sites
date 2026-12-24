@@ -5,7 +5,7 @@ description: "This section provides study materials and resources for 1_compiler
 date: 2026-01-01T00:00:00Z
 ---
 
-This section provides study materials and resources for 1_compiler_and_standards. Use the diagnostic tests to find out whether 1_compiler_and_standards needs another pass before your exam, rather than revising topics you have already mastered.
+This section provides study materials and resources for 1_[compiler](/glossary/)_and_standards. Use the diagnostic tests to find out whether 1_compiler_and_standards needs another pass before your exam, rather than revising topics you have already mastered.
 
 # 1_compiler_and_standards
 

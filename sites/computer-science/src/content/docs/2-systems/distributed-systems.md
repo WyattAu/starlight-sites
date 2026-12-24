@@ -29,7 +29,7 @@ A distributed system can guarantee at most **two** of the following three proper
 
 | Property                | Definition                                  |
 | ----------------------- | ------------------------------------------- |
-| **Consistency**         | Every read receives the most recent write   |
+| **[Consistency](/glossary/)**         | Every read receives the most recent write   |
 | **Availability**        | Every request receives a non-error response |
 | **Partition tolerance** | System operates despite network partitions  |
 
@@ -69,7 +69,7 @@ $$
 \text{If } o_1 \text{ completes before } o_2 \text{ starts, then } o_1 \text{ appears before } o_2
 $$
 
-**Cost:** Requires coordination on every write → higher latency.
+**Cost:** Requires coordination on every write → higher [latency](/glossary/).
 
 ### 2.2 Sequential Consistency
 
@@ -221,7 +221,7 @@ FOLLOWER:
         send ACK
 ```
 
-**Safety:** A leader must have the most up-to-date log entry for each index.
+**Safety:** A leader must have the most up-to-date log entry for each [index](/glossary/).
 
 **Election timeout:** Randomized (in most cases 150-300ms) to prevent split votes.
 
@@ -266,7 +266,7 @@ Multiple nodes accept writes. Conflicts resolved by conflict resolution.
 
 ### 4.3 Leaderless Replication
 
-No designated leader. Any node accepts writes. Clients write to multiple nodes and read from
+No designated leader. Any [node](/glossary/) accepts writes. Clients write to multiple nodes and read from
 multiple, using quorum.
 
 **Quorum reads and writes:**
@@ -343,7 +343,7 @@ CONSISTENT_HASH(key, nodes):
 
 - **Skewed distribution:** Some partitions receive more data/traffic.
 - **Cross-partition queries:** Joins across partitions are expensive.
-- **Rebalancing:** Moving data when nodes join/leave.
+- **Rebalancing:** Moving data when nodes [join](/glossary/)/leave.
 
 ## 6. Fault Tolerance
 
@@ -441,7 +441,7 @@ Adds a **pre-commit** phase to eliminate blocking:
 
 ### 7.3 Saga Pattern
 
-Break a transaction into a sequence of **local transactions** with **compensating actions**.
+Break a [transaction](/glossary/) into a sequence of **local transactions** with **compensating actions**.
 
 ```
 SAGA(order):
@@ -467,7 +467,7 @@ intermediate state).
 
 <div class="table-wrap">
 
-| Method | Atomicity | Blocking | Consistency | Complexity |
+| Method | [Atomicity](/glossary/) | Blocking | Consistency | [Complexity](/glossary/) |
 | ------ | --------- | -------- | ----------- | ---------- |
 | 2PC    | Strong    | Yes      | Strong      | Medium     |
 | 3PC    | Strong    | No\*     | Strong      | High       |
@@ -485,7 +485,7 @@ intermediate state).
 
 **Clock drift:** Rate at which clocks diverge (typical: 1 part in $10^5$ to $10^6$).
 
-**NTP (Network Time Protocol):** Synchronizes clocks within ~1ms on LANs, ~10-100ms on WANs.
+**NTP (Network Time [Protocol](/glossary/)):** Synchronizes clocks within ~1ms on LANs, ~10-100ms on WANs.
 
 **GPS clocks:** Provide high accuracy (~100ns) with external receivers.
 
@@ -578,7 +578,7 @@ $$
    crashes). Design for them: use circuit breakers, timeouts, and graceful degradation.
 
 5. **Choosing wrong partition key.** A poor partition key creates hotspots (uneven load). Use a key
-   with uniform distribution and align with query patterns.
+   with uniform distribution and align with [query](/glossary/) patterns.
 
 6. **Forgetting compensating actions in sagas.** Every step in a saga must have a corresponding
    compensating action that can be safely retried. Idempotency is essential for reliability.
@@ -625,7 +625,7 @@ V_old. Once a majority accepts, V_old is chosen.
 
 ## Intuition
 
-Distributed systems face fundamental challenges: the CAP theorem states you can only guarantee two of consistency, availability, and partition tolerance. Consensus algorithms coordinate agreement across nodes. Replication provides fault tolerance but introduces consistency concerns. Vector clocks track causality in distributed events. These trade-offs appear in every distributed database, message queue, and microservice architecture.
+Distributed systems face fundamental challenges: the CAP theorem states you can only guarantee two of consistency, availability, and partition tolerance. Consensus algorithms coordinate agreement across nodes. Replication provides fault tolerance but introduces consistency concerns. Vector clocks track causality in distributed events. These trade-offs appear in every distributed database, message [queue](/glossary/), and microservice architecture.
 
 ## Cross-References
 

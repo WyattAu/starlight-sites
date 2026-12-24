@@ -35,14 +35,14 @@ There are three primary implementations of the C++ Standard Library currently in
 - Historically prioritizes extreme ABI stability.
 - Tightly coupled with GCC but usable by Clang.
 - Implements a "Dual ABI" system to support legacy C++ standards alongside modern ones.
-- **License:** GPL v3 with runtime exception.
+- **License:** GPL v3 with runtime [exception](/glossary/).
 
 ### 2. Libc++ ( The LLVM C++ Standard Library)
 
 - **Maintainer:** The LLVM Project.
 - **Architecture:**
 - Designed from scratch for C++11 and later (no legacy C++98 baggage).
-- Prioritizes compilation speed, minimal memory footprint, and correctness.
+- Prioritizes [compilation](/glossary/) speed, minimal memory footprint, and correctness.
 - Uses "Inline Namespaces" for symbol versioning to prevent accidental linking of incompatible
   binaries.
 - **Usage on Linux:** Can be installed alongside libstdc++ and targeted via Clang.
@@ -52,7 +52,7 @@ There are three primary implementations of the C++ Standard Library currently in
 
 - **Maintainer:** Microsoft.
 - **Architecture:**
-- Open-source (GitHub) but specifically targeted for Windows and the MSVC compiler.
+- Open-source (GitHub) but specifically targeted for Windows and the MSVC [compiler](/glossary/).
 - Focuses on ABI compatibility within major Visual Studio versions (VS 2015-2022 are binary
   compatible).
 - Heavily utilizes Windows-specific debugging hooks.
@@ -98,18 +98,18 @@ There are three primary implementations of the C++ Standard Library currently in
 
 When a C++ program is compiled, high-level types like `std::vector<int>` are mangled into unique
 Symbol names in the binary. The strategy for this mangling differs by implementation, which enforces
-the rule that **all linked object files must share the same standard library implementation.**
+the rule that **all linked [object](/glossary/) files must share the same standard library implementation.**
 
 ### libstdc++: The Dual ABI Mechanism
 
 In C++11, the standard forbade Copy-On-Write (COW) implementations for `std::string` [N4950
-S23.4.5]. `libstdc++` historically used COW. To update to a Small-String-Optimization (SSO)
+S23.4.5]. `libstdc++` historically used COW. To update to a Small-[String](/glossary/)-Optimization (SSO)
 Compliant string without breaking binaries compiled 10 years ago, GCC introduced the Dual ABI.
 
 - **`std::string` (Legacy):** Mangled as `std::string`. Uses COW.
-- **`std::__cxx11::string` (Modern):** Mangled with an internal namespace tag. Uses SSO.
+- **`std::__cxx11::string` (Modern):** Mangled with an internal [namespace](/glossary/) tag. Uses SSO.
 
-This behavior is controlled by the preprocessor macro `_GLIBCXX_USE_CXX11_ABI`.
+This behavior is controlled by the [preprocessor](/glossary/) macro `_GLIBCXX_USE_CXX11_ABI`.
 
 - `1` (Default on modern systems): Uses modern types.
 - `0`: Reverts to legacy types.
@@ -138,7 +138,7 @@ namespace std {
 ```
 
 :::danger
-`B.exe` is compiled with `_GLIBCXX_USE_CXX11_ABI=1`. The linker will fail with "Undefined Reference To
+`B.exe` is compiled with `_GLIBCXX_USE_CXX11_ABI=1`. The linker will fail with "Undefined [Reference](/glossary/) To
 `std::string`" because the application is looking for `std::__cxx11::string`. But the library Provides
 `std::string`.
 :::
@@ -146,12 +146,12 @@ namespace std {
 ### The `std::list` ABI Change
 
 The C++11 standard required `std::list::size()` to be $O(1)$ [N4950 S23.4.5.5]. The legacy
-`libstdc++` `std::list` implemented `size()` by walking the list (O(n)), using a singly-linked node
+`libstdc++` `std::list` implemented `size()` by walking the [list](/glossary/) (O(n)), using a singly-linked node
 Structure. To satisfy the $O(1)$ requirement, the new ABI added a `size` counter member to the list
 Node allocator, changing the layout of `std::list` and `std::list::iterator`.
 
 This change is also governed by `_GLIBCXX_USE_CXX11_ABI`. Code compiled with the old ABI that passes
-`std::list` across a library boundary to code compiled with the new ABI will corrupt the iterator
+`std::list` across a library boundary to code compiled with the new ABI will corrupt the [iterator](/glossary/)
 State.
 
 ### libc++: Inline Namespace Versioning
@@ -264,7 +264,7 @@ The hardening modes are:
 
 MSVC's checked iterators work by adding a `_Container_proxy` object to each container. This proxy
 Maintains a list of all iterators created from the container. When the container is modified, the
-Proxy invalidates all iterators. Accessing an invalidated iterator triggers an assertion failure
+Proxy invalidates all iterators. Accessing an invalidated iterator triggers an [assertion](/glossary/) failure
 with a detailed diagnostic.
 
 ### Checked Iterators Comparison

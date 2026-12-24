@@ -55,7 +55,7 @@ sub-topic engages with the Sapir-Whorf hypothesis, where Boroditsky (2001) and W
 provide contemporary evidence for linguistic relativity while refuting linguistic determinism.
 
 CLOA connects to the broader course through its methodological tools. Experimental paradigms
-developed within cognitive psychology (dual-task interference, levels of processing, leading
+developed within cognitive [psychology](/glossary/) (dual-task interference, levels of processing, leading
 questions) are used across all three levels of analysis. The reconstructive nature of memory has
 direct implications for the reliability of eyewitness testimony studied in sociocultural and
 abnormal contexts. Cognitive biases (confirmation bias, stereotyping) underpin the intergroup

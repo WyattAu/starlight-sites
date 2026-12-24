@@ -19,7 +19,7 @@ categories:
 
 ## Undervolting
 
-Undervolting is the process of reducing the operating voltage (Vcore for CPUs and Vddc for GPUs)
+[Undervolting](/glossary/) is the process of reducing the operating voltage ([Vcore](/glossary/) for CPUs and Vddc for GPUs)
 Supplied below the voltage level defined by the manufacturer at a given clock speeds.
 
 ### Purpose
@@ -33,7 +33,7 @@ Voltage supplied, and hence reducing cooling required.
 
 1. Update BIOS/UEFI to latest stable version
 2. Backup BIOS profile
-3. Install monitoring tool (HWiNFO64) and stress testers (Cinebench R23, y-cruncher, MemTest86 and
+3. Install monitoring tool (HWiNFO64) and stress testers (Cinebench R23, [y-cruncher](/glossary/), MemTest86 and
    Prime95)
 4. Press `Del` on boot when the logo can be seen to enter BIOS
 5. Enter advance mode, this can be different depending on the manufacture
@@ -45,11 +45,11 @@ Voltage supplied, and hence reducing cooling required.
 11. If the system successfully boot, run the following test, any failure, change the voltage offset
     by $0.010 V$
 12. Smoke test with cinebench R23 multicore
-13. Run HWiNFO with option sensor only, and click logging start then follow the instructions.
+13. Run [HWiNFO](/glossary/) with option sensor only, and click logging start then follow the instructions.
 14. Run y-chruncher with VST for 15 minuites
 15. Run Prime95 for 60 minutes, setting `Test=FFT,MinFFT=4,MaxFFT=4096,RunFFT=1,Memory=90,Time=60`
 16. (Optional) Test the idel stability by `Start-Sleep -Seconds 7200` in powershell for 2 hours.
-17. Check HWiNFO logs for WHEA errors, if any increase voltage.
+17. Check HWiNFO logs for [WHEA errors](/glossary/), if any increase voltage.
 18. If no problem arrises, increase the core voltage offset by $0.010V$ again for stability
 
 #### GPU
@@ -77,7 +77,7 @@ Voltage supplied, and hence reducing cooling required.
 ## Voltage Basics
 
 Understanding voltage is foundational to all tuning. This section covers the key concepts that apply
-to both undervolting and overclocking.
+to both undervolting and [overclocking](/glossary/).
 
 ### Vcore and VID
 
@@ -85,8 +85,8 @@ to both undervolting and overclocking.
 CPU requests from the Integrated Voltage Regulator (IVR). These two values are not always the same:
 
 - At idle: Vcore may be close to or slightly below VID due to power-saving states (C-states).
-- Under load: Vcore is below VID due to Vdroop.
-- The delta between VID and Vcore is affected by LLC (Load-Line Calibration) settings.
+- Under load: Vcore is below VID due to [Vdroop](/glossary/).
+- The delta between VID and Vcore is affected by [LLC (Load-Line Calibration)](/glossary/) settings.
 
 When you set a voltage offset of -75 mV, you are telling the VRM to deliver 75 mV less than the VID
 the CPU requests. The actual Vcore will be even lower due to Vdroop.
@@ -125,7 +125,7 @@ Level 4 or 5 provides a good balance.
 
 ### Safe Voltage Limits
 
-Exceeding these limits can cause electromigration and permanent silicon degradation:
+Exceeding these limits can cause electromigration and permanent silicon [degradation](/glossary/):
 
 <div class="table-wrap">
 
@@ -134,7 +134,7 @@ Exceeding these limits can cause electromigration and permanent silicon degradat
 | Intel 12th Gen (Alder Lake)          | 1.40 V             | Long-term degradation above 1.35 V                   |
 | Intel 13th Gen (Raptor Lake)         | 1.40 V             | Known Vmin Shift Instability issue; keep &lt; 1.35 V |
 | Intel 14th Gen (Raptor Lake Refresh) | 1.40 V             | Same Vmin Shift concern                              |
-| AMD Zen 3 (Ryzen 5000)               | 1.35 V             | Curve Optimizer recommended over fixed offset        |
+| AMD Zen 3 (Ryzen 5000)               | 1.35 V             | [Curve Optimizer](/glossary/) recommended over fixed offset        |
 | AMD Zen 4 (Ryzen 7000)               | 1.30 V             | DDR5 memory controller is voltage-sensitive          |
 | AMD Zen 5 (Ryzen 9000)               | 1.30 V             | Similar to Zen 4                                     |
 
@@ -308,7 +308,7 @@ The recommended approach is to undervolt first, then enable PBO.
 ## CPU Overclocking
 
 CPU overclocking increases the clock speed beyond the manufacturer's rated specifications. This can
-be done by adjusting the base clock (BCLK), multiplier, or both.
+be done by adjusting the base clock (BCLK), [multiplier](/glossary/), or both.
 
 ### Base Clock (BCLK) vs. Multiplier
 
@@ -316,7 +316,7 @@ Modern CPUs have two ways to increase frequency:
 
 - **Multiplier:** The CPU's internal clock multiplier. On unlocked CPUs (Intel K-series, AMD Black
   Edition / Ryzen), this is freely adjustable. Changing the multiplier only affects CPU frequency.
-- **BCLK (Base Clock):** The reference clock that drives the CPU, memory, PCIe, and DMI/UPI
+- **[BCLK (Base Clock)](/glossary/):** The reference clock that drives the CPU, memory, PCIe, and DMI/UPI
   interconnects. Increasing BCLK overclocks everything simultaneously. This is more complex and
   risky because it can destabilize PCIe devices, storage controllers, and memory.
 
@@ -458,7 +458,7 @@ Performance:
   manually.
 - **tFAW** (Four Activate Window): Minimum time between four activate commands. Important for
   four-DIMM configurations.
-- **tRFC** (Refresh Cycle Time): Time to complete a DRAM refresh cycle. Very long on DDR5; can often
+- **[tRFC](/glossary/)** (Refresh Cycle Time): Time to complete a DRAM refresh cycle. Very long on DDR5; can often
   be tightened significantly.
 - **tREFI** (Refresh Interval): Time between refresh cycles. Increasing this improves performance
   but may cause data errors if set too high.
@@ -515,7 +515,7 @@ Follow this order after any tuning change:
 
 ### Prime95 Configuration
 
-For CPU stability testing, use these settings:
+For CPU [stability testing](/glossary/), use these settings:
 
 ```
 Test=FFT, MinFFT=4, MaxFFT=4096, RunFFT=1, Memory=90, Time=60
@@ -546,7 +546,7 @@ OCCT is particularly good at catching instability that Prime95 misses:
 | ------------------------------------- | ---------------------------------------- | ----------------------------------------- |
 | Immediate crash or BSOD on test start | Voltage too low or settings incompatible | Increase voltage or revert changes        |
 | Crash after 5–30 minutes              | Marginal stability, near the edge        | Increase voltage by 10–20 mV              |
-| Crash after 1–4 hours                 | Thermal throttling or VRM issues         | Check temperatures, improve cooling       |
+| Crash after 1–4 hours                 | [Thermal throttling](/glossary/) or VRM issues         | Check temperatures, improve cooling       |
 | WHEA errors with no crash             | Silent instability, data corruption risk | Increase voltage by 10 mV, retest         |
 | Crash only when idle                  | C-state instability                      | Increase offset voltage, disable C-states |
 
@@ -718,7 +718,7 @@ AMD GPUs can be tuned with MSI Afterburner or AMD's own Adrenalin software:
 
 - **Adrenalin Undervolting:** Use the "Tuning" tab → "Automatic Undervolting" or set a manual curve.
   The interface is less flexible than MSI Afterburner.
-- **Power Limit:** AMD GPUs have a power limit slider that can be increased by 10–15%. Combined with
+- **[Power Limit](/glossary/):** AMD GPUs have a power limit slider that can be increased by 10–15%. Combined with
   undervolting, this can yield higher sustained clocks at lower temperatures.
 
 ---

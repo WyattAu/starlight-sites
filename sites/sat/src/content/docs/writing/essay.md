@@ -25,8 +25,8 @@ SAT writing study notes - Essay
 - **Analysis**: explaining how evidence supports the thesis. Don't just list evidence, explain its significance.
 - **Organisation**: clear introduction, body paragraphs with topic sentences, and conclusion. Each body paragraph focuses on one supporting point.
 - **Transitions**: words and phrases that connect ideas between sentences and paragraphs, "however," "for example," "in contrast."
-- **Counterargument**: acknowledging and refuting opposing views strengthens your argument.
-- **Style**: varied sentence structure, precise vocabulary, and appropriate tone for the audience.
+- **[Counterargument](/glossary/)**: acknowledging and refuting opposing views strengthens your argument.
+- **Style**: varied sentence structure, precise vocabulary, and appropriate [tone](/glossary/) for the audience.
 
 ## Essay Template
 
@@ -125,4 +125,4 @@ The SAT essay is an argument about an argument, you are analysing how the author
 
 - [Language](/writing/language/) -- Essay writing applies the same rhetorical analysis skills tested in the writing and language section.
 - [Reading Comprehension](/reading/comprehension/) -- Analysing evidence in reading passages provides practice for constructing evidence-based arguments in essays.
-- [Data Analysis](/mathematics/data-analysis/) -- Using data and statistics as evidence in essays requires understanding of data interpretation.
+- [Data Analysis](/mathematics/data-analysis/) -- Using data and statistics as evidence in essays requires understanding of [data interpretation](/glossary/).

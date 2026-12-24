@@ -21,12 +21,12 @@ description: "Linear independence, span, basis and dimension: the Steinitz excha
 
 Attempt these from memory *before* reading.
 
-- Define linear independence.
-- What is a basis, and what two things does it have to do?
-- State the dimension formula and the rank-nullity theorem. How are they
+- Define [linear independence](/glossary/).
+- What is a [basis](/glossary/), and what two things does it have to do?
+- State the dimension formula and the [rank](/glossary/)-nullity theorem. How are they
   related?
 - Does $\mathbb{R}^3$ have a basis of two vectors? Of four?
-- What is the rank of a matrix, in terms of its rows and its columns?
+- What is the rank of a [matrix](/glossary/), in terms of its rows and its columns?
 
 Check your answers against the text. Prompt 4 is the one that makes dimension
 a *theorem* rather than a definition: that you cannot have both is the
@@ -62,7 +62,7 @@ $$
 $$
 
 It reads like arithmetic and it is a theorem about how maps behave, and it is
-the reason a system of equations is either inconsistent, underdetermined, or
+the reason a [system of equations](/glossary/) is either inconsistent, underdetermined, or
 has a unique solution -- with no fourth option.
 
 ### 2.1 Linear Independence
@@ -80,7 +80,7 @@ Implies $\alpha_1 = \alpha_2 = \cdots = \alpha_k = 0$. Otherwise the set is **li
 $\mathbf{v}_1, \ldots, \mathbf{v}_k \in V$:
 
 1. $\{\mathbf{v}_1, \ldots, \mathbf{v}_k\}$ is linearly independent.
-2. No $\mathbf{v}_j$ can be written as a linear combination of the remaining vectors.
+2. No $\mathbf{v}_j$ can be written as a [linear combination](/glossary/) of the remaining vectors.
 3. If $\sum_{i=1}^k \alpha_i \mathbf{v}_i = \sum_{i=1}^k \beta_i \mathbf{v}_i$ Then
    $\alpha_i = \beta_i$ for all $i$.
 
@@ -108,7 +108,7 @@ The smallest subspace containing $S$: if $W$ is any subspace with $S \subseteq W
 $\mathrm{span}(S) \subseteq W$.
 
 _Proof._ $\mathrm{span}(S)$ is non-empty since $\mathbf{0} = 0 \cdot \mathbf{v}$ for any
-$\mathbf{v} \in S$. Closure under addition and scalar multiplication follows directly from the
+$\mathbf{v} \in S$. Closure under addition and [scalar multiplication](/glossary/) follows directly from the
 Definition of linear combinations. For minimality, any subspace $W$ containing $S$ must contain all
 Finite linear combinations of elements of $S$ by Proposition 1.2, so $\mathrm{span}(S) \subseteq W$.
 $\blacksquare$
@@ -120,7 +120,7 @@ A set $B \subseteq V$ is a **basis** for $V$ if:
 1. $B$ is linearly independent, and
 2. $\mathrm{span}(B) = V$.
 
-**Theorem 2.1.** Every vector space has a basis. All bases of a finite-dimensional vector space have
+**Theorem 2.1.** Every [vector space](/glossary/) has a basis. All bases of a finite-dimensional [vector](/glossary/) space have
 The same number of elements.
 
 The **dimension** of $V$ Denoted $\dim(V)$ Is the cardinality of any basis for $V$.
@@ -207,7 +207,7 @@ Since $A\mathbf{v}_i = \mathbf{0}$ for $i \leq k$.
 _Linear independence:_ If $\sum_{i=k+1}^n \alpha_i A\mathbf{v}_i = \mathbf{0}$ Then
 $A\left(\sum_{i=k+1}^n \alpha_i \mathbf{v}_i\right) = \mathbf{0}$ So
 $\sum_{i=k+1}^n \alpha_i \mathbf{v}_i \in \mathrm{null}(A)$. Since
-$\{\mathbf{v}_1, \ldots, \mathbf{v}_k\}$ Is a basis for the null space,
+$\{\mathbf{v}_1, \ldots, \mathbf{v}_k\}$ Is a basis for the [null space](/glossary/),
 $\sum_{i=k+1}^n \alpha_i \mathbf{v}_i = \sum_{i=1}^k \beta_i \mathbf{v}_i$ For some $\beta_i$ Giving
 $\sum_{i=1}^n (-\beta_i)\mathbf{v}_i + \sum_{i=k+1}^n \alpha_i \mathbf{v}_i = \mathbf{0}$. By linear
 independence of the full basis, $\alpha_i = 0$ for all $i \geq k + 1$.
@@ -252,7 +252,7 @@ $$
 \begin{pmatrix} 1 & 2 & 1 & -1 \\ 2 & 4 & 0 & 1 \\ 0 & 0 & 1 & 3 \end{pmatrix} \xrightarrow{R_2 - 2R_1} \begin{pmatrix} 1 & 2 & 1 & -1 \\ 0 & 0 & -2 & 3 \\ 0 & 0 & 1 & 3 \end{pmatrix} \xrightarrow{R_3 + R_2/2} \begin{pmatrix} 1 & 2 & 1 & -1 \\ 0 & 0 & -2 & 3 \\ 0 & 0 & 0 & 9/2 \end{pmatrix}
 $$
 
-This has pivots in columns 1, 3, and 4. The free variable is $x_2$. Setting $x_2 = t$ and
+This has pivots in columns 1, 3, and 4. The free [variable](/glossary/) is $x_2$. Setting $x_2 = t$ and
 Back-substituting: $x_4 = 0$, $x_3 = 0$, $x_1 = -2t$. The null space is
 $\{t(-2, 1, 0, 0) : t \in \mathbb{R}\}$ With basis ${(-2, 1, 0, 0)}$ and dimension 1.
 $\blacksquare$
@@ -266,7 +266,7 @@ $\mathbf{v}_3 = (7, 8, 9)$ form a basis For $\mathbb{R}^3$.
 <summary>Solution</summary>
 
 Form the matrix $A = [\mathbf{v}_1 \mid \mathbf{v}_2 \mid \mathbf{v}_3]$ and compute Its
-determinant:
+[determinant](/glossary/):
 
 $$
 \det(A) = 1(45 - 48) - 2(36 - 42) + 3(32 - 35) = -3 + 12 - 9 = 0
@@ -330,7 +330,7 @@ can systematically replace redundant spanning directions with your independent o
 
 ### 2.9 Worked Example: Basis for the Row Space
 
-**Problem.** Find a basis for the row space of
+**Problem.** Find a basis for the [row space](/glossary/) of
 $A = \begin{pmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \\ 7 & 8 & 9 \end{pmatrix}$ and determine its
 dimension.
 
@@ -369,7 +369,7 @@ $\blacksquare$
   $\mathbb{R}^n$ must span $\mathbb{R}^n$.
 - **The empty set spans $\{\mathbf{0}\}$.** The span of the empty set is the trivial subspace, and
   the empty set is a basis for $\{\mathbf{0}\}$. The dimension of the zero space is 0.
-- **Row space and column space have the same dimension (rank), but are different subspaces.** The
+- **Row space and [column space](/glossary/) have the same dimension (rank), but are different subspaces.** The
   row space is a subspace of $\mathbb{R}^n$ (rows of $A$), while the column space is a subspace of
   $\mathbb{R}^m$ (columns of $A$). For non-square matrices, they live in different ambient spaces.
 - **A basis is not unique.** Any set of $n$ linearly independent vectors in $\mathbb{R}^n$ is a
@@ -398,7 +398,7 @@ $\blacksquare$
 | A subset of a basis is a basis | no | it is independent but does not span |
 | Adding a vector to a basis gives a basis | no | if it is already in the span the set becomes dependent |
 | Rank equals the number of non-zero rows | no | that is the number of *non-zero rows in row echelon form*; before elimination non-zero rows can be dependent |
-| Rank-nullity applies to any function | no | it needs linearity; a general function has neither a kernel that is a subspace nor an image that is one |
+| Rank-nullity applies to any [function](/glossary/) | no | it needs linearity; a general function has neither a kernel that is a subspace nor an image that is one |
 | An infinite-dimensional space can have a finite basis | no | the existence of a finite basis is the definition of finite-dimensional |
 | Two subspaces of dimensions $p$ and $q$ span a space of dimension $p+q$ | no | they may overlap; $\dim(U+W) = \dim U + \dim V - \dim(U\cap V)$ |
 

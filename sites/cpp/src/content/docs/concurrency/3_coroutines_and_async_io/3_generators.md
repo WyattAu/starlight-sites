@@ -27,7 +27,7 @@ Composable pipeline operations.
 ## `std::generator<T>` (C++23)
 
 C++23 introduced `std::generator<T>` [N4950 §25.4.4], a standard library type that wraps a coroutine
-Producing a sequence of values via `co_yield`. It is an input iterator whose `operator++` resumes
+Producing a sequence of values via `co_yield`. It is an input [iterator](/glossary/) whose `operator++` resumes
 the coroutine and whose `operator*` returns the yielded value.
 
 The declaration (simplified) [N4950 §25.4.4]:
@@ -62,7 +62,7 @@ Sequences, large data pipelines, or expensive computations where only a prefix o
 Needed.
 
 The memory usage of a generator is $\mathcal{O}(d)$ where $d$ is the depth of the coroutine's local
-Variable state that crosses a suspend point, constant and independent of the number of Values
+[Variable](/glossary/) state that crosses a suspend point, constant and independent of the number of Values
 produced.
 
 ## Comparison with Python Generators
@@ -76,7 +76,7 @@ produced.
 | Type safety                 | Dynamically typed                         | Statically typed (templates)                   |
 | Lazy evaluation             | Yes                                       | Yes                                            |
 | Composable via `yield from` | Yes (`yield from gen`)                    | Via nested coroutine calls or range adapters   |
-| Exception propagation       | `throw` inside generator caught by caller | Same, exceptions propagate through `co_await` |
+| [Exception](/glossary/) propagation       | `throw` inside generator caught by caller | Same, exceptions propagate through `co_await` |
 | Standard library support    | Built-in since Python 2.2                 | C++23 (`<generator>`)                          |
 
 </div>
@@ -188,7 +188,7 @@ Understanding this mechanism helps when writing custom generators or debugging g
 When `co_yield expr` is executed, the coroutine:
 
 1. Evaluates `expr` and passes it to `promise.yield_value(expr)`.
-2. The promise stores the value (by reference, copy, or move depending on the signature).
+2. The promise stores the value (by [reference](/glossary/), copy, or move depending on the signature).
 3. `yield_value` returns a suspend-awaiter ( `std::suspend_always`), suspending the coroutine.
 4. The caller advances the generator's iterator via `++it`. Which resumes the coroutine.
 5. Execution continues after the `co_yield` until the next `co_yield`, `co_return` or end of scope.
@@ -280,7 +280,7 @@ int main() {
 | Suspend/resume     | Not supported                                           | Built-in (`co_yield` / `co_await`)        |
 | Complexity         | Boilerplate-heavy (`begin``end``operator++``operator*`) | Minimal, just write the body             |
 | Infinite sequences | Difficult (need sentinel tricks)                        | Natural (`while(true) { co_yield ...; }`) |
-| Exception safety   | Manual                                                  | Stack unwinding on unhandled exception    |
+| Exception safety   | Manual                                                  | [Stack](/glossary/) unwinding on unhandled exception    |
 | Composability      | Limited                                                 | Nest coroutines, use range adaptors       |
 | Memory overhead    | `sizeof(iterator)`                                      | Coroutine frame ( ~100-300 bytes)         |
 
@@ -433,7 +433,7 @@ int main() {
 | :------------------------- | :----------------------------------------------- |
 | Coroutine frame allocation | 1 heap allocation per `std::generator` creation  |
 | Frame size                 | ~100–300 bytes (depends on local variables)      |
-| Resume/suspend overhead    | ~10–50ns (comparable to a virtual function call) |
+| Resume/suspend overhead    | ~10–50ns (comparable to a [virtual function](/glossary/) call) |
 | Memory usage (per element) | $\mathcal{O}(1)$, no accumulation               |
 | Cache behavior             | Poor if frame is large and accessed infrequently |
 
@@ -518,7 +518,7 @@ int main() {
 
 - **Dangling references in generators.** If `co_yield` yields a reference to a local variable that
   is modified before the caller reads it, the caller sees the modified value. Always yield by value
-  or ensure the referenced object is stable.
+  or ensure the referenced [object](/glossary/) is stable.
 - **Forgetting to advance.** A generator's values are only computed when the iterator is advanced.
   If you create a generator but never iterate it, the coroutine body never executes.
 - **Exception propagation.** If an exception is thrown inside a generator coroutine and not caught,

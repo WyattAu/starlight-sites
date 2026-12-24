@@ -50,7 +50,7 @@ ${v \in T_p M : \|v\| < \varepsilon}$ onto an open neighborhood of $p$.
 **Proof.** Compute the differential at the origin: for $w \in T_pM$,
 $d(\exp_p)_0(w) = \left.\frac{d}{ds}\right|_{s=0} \exp_p(sw) = \left.\frac{d}{ds}\right|_{s=0} \gamma_w(s) = \dot{\gamma}_w(0) = w$,
 by the very definition of $\gamma_w$. So $d(\exp_p)_0 = \operatorname{id}_{T_pM}$, a linear
-isomorphism. The inverse function theorem gives the result. $\blacksquare$
+isomorphism. The inverse [function](/glossary/) theorem gives the result. $\blacksquare$
 
 ### 6.3 Completeness
 
@@ -65,8 +65,8 @@ all time (i.e., on $\mathbb{R}$).
 4. There exists $p \in M$ such that $\exp_p$ is defined on all of $T_p M$.
 
 **Proof.** *$(3) \Rightarrow (2)$.* In a metric space where some closed ball around each point is
-compact, the space is complete: a Cauchy sequence eventually lies in one closed ball, which is
-sequentially compact, so the sequence has a convergent subsequence; and a Cauchy sequence with a
+compact, the space is complete: a [Cauchy sequence](/glossary/) eventually lies in one closed ball, which is
+sequentially compact, so the [sequence](/glossary/) has a convergent subsequence; and a Cauchy sequence with a
 convergent subsequence converges.
 
 *$(3) \Rightarrow (1)$.* Let $\gamma : [0, T) \to M$ be a maximal geodesic and suppose $T < \infty$.
@@ -74,8 +74,8 @@ For $t < T$, $\|\dot{\gamma}(t)\| = \|\dot{\gamma}(0)\|$ (unit-speed after repar
 $\gamma([0, T))$ has diameter at most $T\|\dot{\gamma}(0)\|$: it is bounded, and its closure is
 closed and bounded; compact by (3). So $\gamma(t)$ has a convergent subsequence as $t \uparrow T$,
 say to $q \in M$. Local existence of geodesics at $q$ with the limiting velocity
-(the ODE continuation criterion: $\gamma$ extends past $T$ iff $\dot{\gamma}(t)$ has a limit in
-$T_qM$, which compactness supplies) extends $\gamma$ past $T$, contradicting maximality. So
+(the ODE continuation criterion: $\gamma$ extends past $T$ iff $\dot{\gamma}(t)$ has a [limit](/glossary/) in
+$T_qM$, which [compactness](/glossary/) supplies) extends $\gamma$ past $T$, contradicting maximality. So
 $T = \infty$.
 
 *$(1) \Rightarrow (4)$.* Trivial: geodesic completeness says exactly that the geodesic $\gamma_v$
@@ -92,12 +92,12 @@ $S = \{s \in [0, r'] : \text{points at distance } s \text{ from } p \text{ are j
 Then $0 \in S$ (trivially) and $S$ is closed: if $s_j \uparrow s$ with minimising geodesics
 $\gamma_j$ to points $q_j$ at distance $s_j$, the initial velocities $v_j = \dot{\gamma}_j(0)$ have
 $\|v_j\| = 1$ and lie in the finite-dimensional compact sphere of $T_pM$; a subsequence converges,
-$v_j \to v$, and $\exp_p(sv)$ is a minimising geodesic to a point at distance $s$; the continuity
+$v_j \to v$, and $\exp_p(sv)$ is a minimising geodesic to a point at distance $s$; the [continuity](/glossary/)
 of the distance and of $\exp_p$ (defined on $\overline{B}(0, s)$) close the argument. And $S$ is
 open in $[0, r']$: if $q$ is joined to $p$ by a minimising geodesic $\gamma$ with
 $d(p, q) = s < r$, extend $\gamma$ past $q$ (possible since $s < r$) and use the
 *break-point observation*: for $q'$ just past $q$ on the extension, $d(p, q') \geq d(p, q) + d(q, q')$
-by the triangle inequality, while a curve from $p$ to $q'$ nearly achieving $d(p, q')$ must pass
+by the triangle [inequality](/glossary/), while a curve from $p$ to $q'$ nearly achieving $d(p, q')$ must pass
 near $q$; the limit as the curve's passage point approaches $q$ gives
 $d(p, q') \leq d(p, q) + d(q, q')$, so equality holds and the extended geodesic is minimising to
 $q'$; putting a neighbourhood of $s$ in $S$. Since $[0, r']$ is connected, $S = [0, r']$; in
@@ -125,7 +125,7 @@ property (3) holds, so (1) follows. $\blacksquare$
 
 ### 6.4 Jacobi Fields
 
-A **Jacobi field** $J(t)$ along a geodesic $\gamma$ is a vector field that satisfies the **Jacobi
+A **Jacobi field** $J(t)$ along a geodesic $\gamma$ is a [vector](/glossary/) field that satisfies the **Jacobi
 equation**:
 
 $$
@@ -169,9 +169,9 @@ $$
 \frac{DK}{dt}(0) = D_t \partial_s \gamma_s(0) = D_s \partial_t \gamma_s(0)\big|_{s=0} = D_s w(s)\big|_{s=0} = \frac{DJ}{dt}(0),
 $$
 
-since $\partial_t \gamma_s(0) = w(s)$ and $w$ was built to have covariant derivative $\frac{DJ}{dt}(0)$
+since $\partial_t \gamma_s(0) = w(s)$ and $w$ was built to have covariant [derivative](/glossary/) $\frac{DJ}{dt}(0)$
 along $c$. The Jacobi equation is linear second-order with smooth coefficients, so its solution
-space is a $2\dim M$-dimensional vector space and the initial-value problem has a unique solution:
+space is a $2\dim M$-dimensional [vector space](/glossary/) and the initial-value problem has a unique solution:
 $K = J$. $\blacksquare$
 
 ### 6.5 Conjugate Points
@@ -203,7 +203,7 @@ where the bracket vanishes (endpoint vanishing) and the integrand vanishes by th
 
 Now suppose $q$ is conjugate to $p$ along $\gamma$ at parameter $t_0 < 1$, with Jacobi field $J$
 vanishing at $0$ and $t_0$. The theory of the index form (Morse index lemma; the finite-dimensional
-reduction along a basis of Jacobi fields) shows: $I(W, W) \geq 0$ for all $W$ on the subinterval
+reduction along a [basis](/glossary/) of Jacobi fields) shows: $I(W, W) \geq 0$ for all $W$ on the subinterval
 $[0, t_0]$, with $I$ degenerate exactly on the Jacobi fields; but on the full interval $[0, 1]$
 one can construct a field $W$ vanishing at both ends with $I(W, W) < 0$; take $W$ equal to $J$ on
 $[0, t_0]$ scaled against a second field supported on $[t_0, 1]$, and use the matching condition at
@@ -364,7 +364,7 @@ form $I$ is negative definite; equals the number of conjugate points to $p$ alon
 $(0, 1)$, counted with multiplicity (each conjugate point contributing as many directions as there
 are independent Jacobi fields vanishing there).
 
-This theorem connects the calculus of variations to the topology of the loop space of a manifold.
+This theorem connects the calculus of variations to the [topology](/glossary/) of the loop space of a manifold.
 
 _Proof sketch._ The index form $I$ is a symmetric bilinear form on the infinite-dimensional space
 of endpoint-vanishing fields. Expand each such field in a basis of Jacobi fields
@@ -392,7 +392,7 @@ Geodesics are locally length-minimizing, but globally they may not be the shorte
 The exponential map $\exp_p$ is only a local diffeomorphism near the origin. Beyond the injectivity radius, it may fail to be one-to-one. Students often assume $\exp_p$ gives a global coordinate system, which is only true for spaces like Euclidean space or hyperbolic space.
 
 **Mistake 3: Forgetting that the geodesic equation is second-order**
-The equation $\ddot\gamma^k + \Gamma^k_{ij}\dot\gamma^i\dot\gamma^j = 0$ requires both an initial point $p$ and an initial velocity $v$ to determine a unique geodesic. Specifying only the starting point leaves infinitely many geodesics. Students sometimes treat geodesics like integral curves of vector fields, which are first-order and need only an initial point.
+The equation $\ddot\gamma^k + \Gamma^k_{ij}\dot\gamma^i\dot\gamma^j = 0$ requires both an initial point $p$ and an initial velocity $v$ to determine a unique geodesic. Specifying only the starting point leaves infinitely many geodesics. Students sometimes treat geodesics like [integral](/glossary/) curves of vector fields, which are first-order and need only an initial point.
 
 ### 6.14 Geodesic Triangles under Constant Curvature
 

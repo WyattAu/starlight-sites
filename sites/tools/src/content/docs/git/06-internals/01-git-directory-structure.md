@@ -77,7 +77,7 @@ $ cat .git/HEAD
 ref: refs/heads/main
 ```
 
-A symbolic reference pointing to the current branch. When in detached HEAD state, it contains a raw
+A symbolic reference pointing to the current [branch](/glossary/). When in detached HEAD state, it contains a raw
 SHA-1 hash.
 
 ### config
@@ -170,7 +170,7 @@ packfile under `.git/objects/pack/`:
 
 The pack format stores objects more efficiently than loose objects by:
 
-1. **Delta compression**: Storing objects as deltas against similar objects (e.g., commit N+1 as a
+1. **Delta compression**: Storing objects as deltas against similar objects (e.g., [commit](/glossary/) N+1 as a
    delta of commit N).
 2. **Single file**: All objects in one file, reducing filesystem overhead.
 3. **Index file**: A binary index (.idx) enables $O(1)$ object lookup by SHA-1.
@@ -191,11 +191,11 @@ in `.git/hooks/` and must be executable.
 | `pre-commit`         | Before commit is created       | Linting, formatting, running tests |
 | `commit-msg`         | After message is written       | Validate commit message format     |
 | `post-commit`        | After commit is created        | Notifications                      |
-| `pre-push`           | Before pushing                 | Run full test suite, security scan |
-| `post-receive`       | On remote after receiving push | Deploy, send notifications         |
-| `pre-rebase`         | Before rebase starts           | Prevent rebasing published commits |
+| `pre-push`           | Before pushing                 | Run full [test suite](/glossary/), security scan |
+| `post-receive`       | On [remote](/glossary/) after receiving [push](/glossary/) | Deploy, send notifications         |
+| `pre-rebase`         | Before [rebase](/glossary/) starts           | Prevent rebasing published commits |
 | `post-checkout`      | After checkout                 | Rebuild generated files            |
-| `post-merge`         | After merge                    | Rebuild generated files            |
+| `post-merge`         | After [merge](/glossary/)                    | Rebuild generated files            |
 | `prepare-commit-msg` | Before message editor opens    | Template commit messages           |
 
 </div>

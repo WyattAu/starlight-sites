@@ -22,7 +22,7 @@ import Citations from '@components/Citations.astro'
 
 ## Variables and Constants
 
-Swift distinguishes between **variables** (mutable) and **constants** (immutable). Prefer `let` over
+[Swift](/glossary/) distinguishes between **variables** (mutable) and **constants** (immutable). Prefer `let` over
 `var` whenever the value does not need to change.
 
 ```swift
@@ -35,7 +35,7 @@ currentAttempt += 1             // OK
 
 ### Naming Conventions
 
-- Use **camelCase** for variables, functions, and enum cases
+- Use **camelCase** for variables, functions, and [enum](/glossary/) cases
 - Use **PascalCase** for types (classes, structs, enums, protocols)
 - Use descriptive names; avoid single-letter names except for loop indices
 - Prefer `is`, `has`, `should` prefixes for boolean properties
@@ -74,7 +74,7 @@ let largeNumber = 1_000_000        // Underscores for readability
 
 <div class="table-wrap">
 
-| Type     | Size (bits) | Range                                        |
+| Type     | Size (bits) | [Range](/glossary/)                                        |
 | -------- | ----------- | -------------------------------------------- |
 | `Int8`   | 8           | -128 to 127                                  |
 | `Int16`  | 16          | -32,768 to 32,767                            |
@@ -687,7 +687,7 @@ let handler: CompletionHandler = { result in
 
 ## Intuition
 
-Swift's type inference is like a smart assistant who figures out what you mean without you having to explain everything. When you write let x = 5, Swift knows x is an Int without you saying so. This is like a friend who understands your shorthand: you say grab the thing, and they know exactly which thing you mean.
+Swift's [type inference](/glossary/) is like a smart assistant who figures out what you mean without you having to explain everything. When you write let x = 5, Swift knows x is an Int without you saying so. This is like a friend who understands your shorthand: you say grab the thing, and they know exactly which thing you mean.
 
 Constants with let are like promises. Once you set a constant, you are promising not to change it. This is not just a suggestion; the compiler enforces it. Using let when you do not need to change a value is like writing a contract that prevents future accidents.
 
@@ -695,7 +695,7 @@ Constants with let are like promises. Once you set a constant, you are promising
 
 ### Example 1: Safe Optional Chain with Result
 
-**Problem:** Write a function that safely extracts a nested value from a dictionary of type `[String: Any]`, returning a `Result` type.
+**Problem:** Write a function that safely extracts a nested value from a [dictionary](/glossary/) of type `[String: Any]`, returning a `Result` type.
 
 ```swift
 func extractString(from dict: [String: Any], keyPath: String) -> Result<String, ExtractionError> {
@@ -737,7 +737,7 @@ case .failure(let error): print("Error: \(error)")
 // Name: Alice
 ```
 
-**Explanation:** The function splits the key path by "." and traverses nested dictionaries. Each cast to `[String: Any]` is guarded with optional binding. The `Result` type makes error handling explicit without exceptions.
+**Explanation:** The function splits the key path by "." and traverses nested dictionaries. Each cast to `[String: Any]` is guarded with [optional](/glossary/) binding. The `Result` type makes error handling explicit without exceptions.
 
 ---
 
@@ -787,7 +787,7 @@ print(onlyInFirst(listA, listB))     // [1, 2] (order may vary)
 
 ### Example 3: Enum-Driven UI State
 
-**Problem:** Model a view's loading state using an enum with associated values, then use pattern matching in SwiftUI.
+**Problem:** Model a view's loading state using an enum with associated values, then use pattern matching in [SwiftUI](/glossary/).
 
 ```swift
 enum LoadState<T> {
@@ -829,7 +829,7 @@ struct DataView: View {
 
 **Confusing `==` with `===`.** The `==` operator checks value equality (are the contents the same?), while `===` checks reference identity (are they the same object in memory?). For structs, `==` compares all stored properties. For classes, `==` compares values only if `Equatable` is conformed; `===` checks if two references point to the same instance.
 
-**Forgetting that Swift arrays are value types.** When you assign an array to a new variable, it is copied. Modifying the copy does not affect the original. This is different from Objective-C's `NSArray` which uses reference semantics. If you need shared mutable state, use a class or a reference wrapper.
+**Forgetting that Swift arrays are value types.** When you assign an [array](/glossary/) to a new variable, it is copied. Modifying the copy does not affect the original. This is different from Objective-C's `NSArray` which uses reference semantics. If you need shared mutable state, use a [class](/glossary/) or a reference wrapper.
 
 <Citations sources={[
   {title="The Swift Programming Language", author="Apple", year="2024", type="book", url="https://docs.swift.org/swift-book/"},
@@ -839,5 +839,5 @@ struct DataView: View {
 ## Cross-References
 
 - [Functions](/02-functions-closures/functions/) - How optionals integrate with function return types and error handling
-- [Error Handling](/04-advanced/error-handling/) - How try/try?/try! interact with optional types
+- [Error Handling](/04-advanced/error-handling/) - How try/[try?](/glossary/)/[try!](/glossary/) interact with optional types
 - [Classes and Structs](/03-oop/classes-and-structs/) - How value types and reference types affect variable semantics

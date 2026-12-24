@@ -15,7 +15,7 @@ description: "What VMs and containers actually cost, the paravirt escape hatches
 
 **The Defect.** Performance advice is written for bare metal, but almost nothing
 runs on bare metal any more. The code you profile executes inside a container on
-a guest OS on a hypervisor on firmware, and every layer between your process and
+a guest OS on a hypervisor on firmware, and every layer between your [process](/glossary/) and
 the silicon can add latency, reorder your memory, or quietly split one "16-core
 machine" into two islands with a slow strait between them. None of that is
 visible in source code, and most of it is invisible in naive benchmarks. This
@@ -53,9 +53,9 @@ Before hardware assist, that maintenance was brutally expensive: VMware's
 binary translation rewrote guest code on the fly, and paravirtualized guests
 were patched to call the hypervisor directly instead of executing instructions
 that would trap. With VT-x and AMD-V, the hardware saves the guest's register
-state, switches to the host, and returns on a `VMEXIT` -- roughly one to two
+[state](/glossary/), switches to the host, and returns on a `VMEXIT` -- roughly one to two
 thousand cycles per exit. The tax is therefore not a flat percentage but a
-function of **exit rate**: a CPU-bound numeric loop makes almost no privileged
+[function](/glossary/) of **exit rate**: a CPU-bound numeric [loop](/glossary/) makes almost no privileged
 calls and pays nearly nothing, while a syscall-heavy or interrupt-heavy
 workload pays per event.
 
@@ -92,7 +92,7 @@ device register, trap, decode, copy". The same philosophy extends upward:
 - **PV TLB shootdowns and PV IPIs** turn expensive cross-vCPU interrupts into
   cheap shared-memory notes.
 - **Guest huge pages** (backed by EPT/NPT on the host) shrink the second-level
-  address translation's depth -- chapter 7's TLB argument, iterated once more
+  address translation's depth -- chapter 7's TLB [argument](/glossary/), iterated once more
   through the hypervisor's page tables.
 
 The pattern generalizes: every escape hatch replaces *emulation* with
@@ -102,8 +102,8 @@ That ordering -- measure, then cooperate -- is the whole discipline.
 ## 3. Containers: a process with good manners
 
 A container does not virtualize the machine at all. It is an ordinary process
-whose view of the world is narrowed by **namespaces** (its own PID tree,
-network stack, mount table, hostname) and whose resource consumption is capped
+whose view of the world is narrowed by **namespaces** (its own PID [tree](/glossary/),
+network [stack](/glossary/), mount table, hostname) and whose resource consumption is capped
 by **cgroups**. There is no second kernel, no instruction translation, and no
 trap at privilege boundaries: a `read()` syscall from inside a container
 executes the same host code path, at the same speed, as the same call from any
@@ -112,7 +112,7 @@ other process.
 That is why container overhead is conventionally quoted as **approximately
 zero**: the kernel path is unchanged, and the measurable costs are bookkeeping
 -- a few percent on syscall-dense microbenchmarks, overlay filesystem copies on
-write, a small fixed cost per network namespace crossing, and the CPU and
+write, a small fixed cost per network [namespace](/glossary/) crossing, and the CPU and
 memory charged by cgroup accounting itself. Containers are the fleet's default
 for exactly this reason: the isolation you buy (dependency hygiene, resource
 ceilings, a clean crash blast radius) arrives without the instruction-level
@@ -120,7 +120,7 @@ fiction.
 
 The honest container costs are operational rather than architectural. A
 container needs a real PID 1 that reaps orphans and forwards signals -- the
-classic bug class is a Zombiehorde of unreaped grandchildren slowly exhausting
+classic bug [class](/glossary/) is a Zombiehorde of unreaped grandchildren slowly exhausting
 the PID space. That is an init-system problem, not a performance tax, but it is
 the one place a "zero overhead" layer can still leak.
 
@@ -135,13 +135,13 @@ $60\text{-}100$ ns DRAM figure) and another node's memory through the link at a
 $1.3\text{-}2\times$ penalty, with the penalty growing with hop count.
 
 Two consequences matter even below the socket boundary. A dual-CCD Ryzen
-desktop is a two-node machine in miniature: a thread migrating between CCDs
+desktop is a two-node machine in miniature: a [thread](/glossary/) migrating between CCDs
 changes its memory's proximity by half the L3. And an EPYC configured with
 NUMA-per-socket (NPS1) presents eight "nodes" that are really one -- the BIOS
 answer to a workload that was measured to hate remote access less than it
 hates node-crossing bandwidth.
 
-The inspection tools are one command each: `numactl --hardware` prints the
+The inspection tools are one [command](/glossary/) each: `numactl --hardware` prints the
 node map, distances, and per-node memory; `numastat` reports whether a running
 process's pages actually sit on the node its threads run on. The second half of
 that sentence is where the bugs live.
@@ -152,7 +152,7 @@ Linux allocates a page **on the NUMA node of the thread that first writes it**.
 The rule is cheap and local, and it is also a trap: placement is decided by
 whoever touched memory first, not by whoever will use it most.
 
-The classic pathology: a master thread allocates an array and fills it with
+The classic pathology: a master thread allocates an [array](/glossary/) and fills it with
 zeros; seven worker threads then consume it in parallel. Every page sits on the
 master's node, and six workers stream every byte across the inter-socket link
 for the program's entire lifetime. Nothing in the code looks wrong -- the
@@ -178,7 +178,7 @@ when it does not.
 
 The estate's infrastructure repo (SimpleInfrastructureStack) documents the
 whole boundary in one diagram: one TrueNAS SCALE appliance at the centre of the
-network, running roughly **42 containers** across proxy, identity, CI, and
+network, running roughly **42 containers** across [proxy](/glossary/), identity, CI, and
 monitoring layers; a CachyOS host running four Forgejo CI runners; and a
 96 TB ZFS pool underneath both. The boundary choices are worth reading
 architecturally:
@@ -192,7 +192,7 @@ architecturally:
   snapshots, and per-stack datasets provide the isolation VM disks would have
   provided; compute and storage share one machine, so the estate's real
   contention surface is disk and network I/O, not instruction emulation.
-- **The containers needed real init semantics anyway.** The estate's shim
+- **The containers needed real init [semantics](/glossary/) anyway.** The estate's shim
   (EIR) gives every container a PID 1 that runs a health server, reaps
   orphaned grandchildren via `pidfd_open`, and restarts fast-failing children
   once -- the operational leak of section 3, solved at its source.
@@ -209,7 +209,7 @@ The failure mode this chapter exists to prevent is **paying complexity to
 avoid a tax you never measured**. Teams split a monolith across two NUMA
 nodes, pin every service with `taskset`, and reserve isolated cores -- and
 discover the workload was network-bound and the pinning moved the bottleneck
-into the NIC queue. The defence is the same three-layer ladder as chapter 2,
+into the NIC [queue](/glossary/). The defence is the same three-layer ladder as chapter 2,
 translated to infrastructure:
 
 1. **Establish the bare-metal reference** for the workload's shape: one clean
@@ -260,7 +260,7 @@ hypervisor flag fixes chapter 1's layout mistakes.
 3. (M) A master thread allocates and zeroes an array; seven workers on other nodes then consume it for the program's lifetime. Describe the resulting pathology and the allocation rule that produced it.
 4. (M) A VM shows roughly 2% overhead on a numeric benchmark but 12% on a packet-forwarding benchmark. Where does the tax concentrate, and which mechanism is the standard fix?
 5. (M) Write the `numactl` invocation that binds a workload's threads and memory to node 1, and explain what goes wrong when only the threads are bound.
-6. (H) Design the experiment ladder that substantiates or refutes a "near-zero overhead" claim for a hypervisor, naming the variable each run must hold constant.
+6. (H) Design the experiment ladder that substantiates or refutes a "near-zero overhead" claim for a hypervisor, naming the [variable](/glossary/) each run must hold [constant](/glossary/).
 7. (H) Explain why enabling guest huge pages tends to help a paravirtualized VM more than it helps the identical workload on bare metal.
 8. (H) Argue for or against adding explicit NUMA pinning to a 42-container appliance estate whose measured contention sits on disk and network queues, citing the decision procedure rather than taste.
 

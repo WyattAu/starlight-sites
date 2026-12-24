@@ -97,8 +97,8 @@ Base and boost clocks.
 NVIDIA's GPU Boost (version 3.0 and later on Maxwell+) is an autonomous frequency scaling algorithm
 that continuously adjusts the GPU clock speed based on:
 
-1. **Power consumption**. Current draw vs. The configured power limit
-2. **Temperature**. Current temperature vs. The thermal throttling threshold
+1. **Power consumption**. Current draw vs. The configured [power limit](/glossary/)
+2. **Temperature**. Current temperature vs. The [thermal throttling](/glossary/) threshold
 3. **Voltage**. Current voltage vs. The maximum allowed voltage
 4. **Software limits**. Any application-specific clock limits
 
@@ -123,7 +123,7 @@ NVIDIA GPUs operate along a voltage/frequency (V/F) curve. Each frequency point 
 Voltage required for stability. The GPU Boost algorithm selects the highest frequency point where
 the current conditions (temperature, power, voltage) allow operation.
 
-The V/F curve is non-linear, higher frequencies require disproportionately more voltage. This is
+The [V/F curve](/glossary/) is non-linear, higher frequencies require disproportionately more voltage. This is
 because:
 
 $$
@@ -131,7 +131,7 @@ P \propto V^2 \times F
 $$
 
 A small frequency increase at the top of the curve requires a larger voltage increase, which causes
-A quadratic increase in power consumption. This is the fundamental reason why undervolting works:
+A quadratic increase in power consumption. This is the fundamental reason why [undervolting](/glossary/) works:
 You sacrifice a small amount of peak frequency for a large reduction in power consumption, which
 Allows the GPU to sustain higher average frequencies under thermal constraints.
 
@@ -376,7 +376,7 @@ than the edge temperature. AMD GPUs report only the junction (hotspot) temperatu
 
 ### Fan Curves
 
-A well-configured fan curve keeps temperatures low while minimizing noise:
+A well-configured [fan curve](/glossary/) keeps temperatures low while minimizing noise:
 
 1. **0–40 °C:** Fans off or at minimum speed (30%). Modern GPUs are designed to run at zero RPM at
    low loads.
@@ -426,7 +426,7 @@ Recommended pastes for GPUs:
 
 | Tool                     | Function                                                        |
 | ------------------------ | --------------------------------------------------------------- |
-| MSI Afterburner          | Universal GPU overclocking/undervolting, fan curves, monitoring |
+| MSI Afterburner          | Universal GPU [overclocking](/glossary/)/undervolting, fan curves, monitoring |
 | HWiNFO64                 | Comprehensive hardware monitoring, per-sensor logging           |
 | NVIDIA Profile Inspector | Deep NVIDIA driver settings, power management modes             |
 | GPU-Z                    | GPU information, sensor monitoring, BIOS dump/flash             |
@@ -513,7 +513,7 @@ Different benchmarks stress different aspects of the GPU:
 | ----------------------- | ---------------------------------- | --------- | ------------------------------ |
 | 3DMark Time Spy         | Direct3D 12 gaming performance     | 2–3 min   | Quick gaming performance check |
 | 3DMark Speed Way        | Direct3D 12 Ultimate (ray tracing) | 3–4 min   | Modern gaming workload         |
-| Unigine Superposition   | OpenGL/Vulkan, visual quality      | 3–5 min   | Visual stability testing       |
+| Unigine Superposition   | OpenGL/Vulkan, visual quality      | 3–5 min   | Visual [stability testing](/glossary/)       |
 | FurMark                 | Maximum power draw (power virus)   | 10–30 min | Thermal limit verification     |
 | CUDA memtest            | VRAM integrity                     | 10–30 min | Memory overclocking stability  |
 | Blender BMW / Classroom | GPU rendering                      | 5–10 min  | Compute performance            |
@@ -586,7 +586,7 @@ Vice versa. Use FurMark only to verify thermal behavior, not as a general stabil
 
 ### Overvolting Without Monitoring
 
-Increasing voltage without monitoring VRM (Voltage Regulator Module) temperatures can damage the
+Increasing voltage without monitoring [VRM (Voltage Regulator Module)](/glossary/) temperatures can damage the
 GPU's power delivery components. VRM temperatures above 105 °C (for most MOSFETs) will cause
 Premature failure. Always monitor VRM temps with HWiNFO64 when increasing voltage.
 
@@ -627,7 +627,7 @@ The GA100/102/104/106 chips introduced significant architectural changes:
 - **2nd Gen RT Cores:** Dedicated hardware for ray-triangle intersection testing and BVH traversal.
   Capable of processing up to 84 RT-TI ops per SM per clock.
 - **3rd Gen Tensor Cores:** Support for FP64, TF32, BF16, INT8, INT4, and FP8 data types. The TF32
-  mode provides accelerated matrix multiply-accumulate for AI training without code changes.
+  mode provides accelerated matrix multiply-accumulate for AI [training](/glossary/) without code changes.
 - **MIG (Multi-Instance GPU):** Available on A100 only. Partitions a single GPU into up to 7
   isolated instances, each with its own SMs, L2 cache, and memory bandwidth.
 
@@ -708,7 +708,7 @@ graph LR
 
 ### Per-Card Undervolting Profiles
 
-The optimal undervolt varies by card because of silicon lottery and board partner power delivery.
+The optimal undervolt varies by card because of [silicon lottery](/glossary/) and board partner power delivery.
 Here are starting points for common cards:
 
 **RTX 4070:**

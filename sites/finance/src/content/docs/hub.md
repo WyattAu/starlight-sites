@@ -13,21 +13,21 @@ description: "University-level finance: no-arbitrage, portfolio theory, asset pr
 }
 </script>
 
-Finance on this site is built the way it is taught at strong universities: from the no-arbitrage
-principle outward. Nearly every headline result; the law of one price, put-call parity, the
+Finance on this site is built the way it is taught at strong universities: from the no-[arbitrage](/glossary/)
+principle outward. Nearly every headline result; the [law of one price](/glossary/), [put-call parity](/glossary/), the
 CAPM, risk-neutral pricing; is either a direct consequence of no-arbitrage or a theorem proved
 from it, and the proofs are short enough to actually learn rather than memorise.
 
 ## The tracks
 
-- **[Principles of Finance](/1-principles/)**; present value, the law of one price, and
+- **[Principles of Finance](/1-principles/)**; [present value](/glossary/), the law of one price, and
   no-arbitrage bounds proved; the time value of money done properly, with the discounting
   algebra derived rather than asserted.
-- **[Portfolio Theory](/2-portfolio-theory/)**; mean--variance optimisation solved by
-  Lagrangian, the two-fund separation theorem proved, and the CAPM derived from market clearing
-  plus everyone holding the tangency portfolio.
+- **[Portfolio Theory](/2-portfolio-theory/)**; mean--[variance](/glossary/) optimisation solved by
+  Lagrangian, the [two-fund separation](/glossary/) theorem proved, and the CAPM derived from market clearing
+  plus everyone holding the [tangency portfolio](/glossary/).
 - **[Derivatives](/3-derivatives/)**; the binomial model as the cleanest laboratory: the
-  replication argument proved, risk-neutral probabilities constructed, put-call parity from
+  [replication](/glossary/) argument proved, risk-neutral probabilities constructed, put-call parity from
   no-arbitrage, and the road toward the continuous-time limit.
 - **[Econometrics](/4-econometrics/)**; the empirical continuation: regression and time series
   with estimators derived and assumptions stated, so factor models are tested against data
@@ -66,7 +66,7 @@ omission is the error.
 
 ## The exam-board connection
 
-School-level business and economics syllabi touch present value and diversification informally;
+School-level business and economics syllabi touch present value and [diversification](/glossary/) informally;
 the exam-board sites carry those treatments. This site is the layer underneath; the arguments
 the informal versions gesture at; and the cross-references are maintained by tooling.
 

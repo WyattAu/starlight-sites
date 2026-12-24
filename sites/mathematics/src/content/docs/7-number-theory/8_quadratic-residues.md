@@ -86,7 +86,7 @@ Euler: $(-1)^{(p-1)/2} = 1$ iff $p \equiv 1 \pmod 4$.
 
 - Euler's criterion works **only for odd prime** $p$.
 - $\left(\frac{a}{p}\right) = 1$ gives two solutions, not one: remember $\pm x$.
-- Reciprocity sign bookkeeping: the exponent is $\frac{p-1}{2}\cdot\frac{q-1}{2}$; an odd product
+- Reciprocity sign bookkeeping: the [exponent](/glossary/) is $\frac{p-1}{2}\cdot\frac{q-1}{2}$; an odd product
   flips the symbol, an even one does not.
 - Composite moduli need the Jacobi symbol $(a/n)$, which is **multiplicative but does not decide**
   solvability when $n$ is composite: $\left(\frac{a}{n}\right) = 1$ does not imply $x^2 \equiv a$

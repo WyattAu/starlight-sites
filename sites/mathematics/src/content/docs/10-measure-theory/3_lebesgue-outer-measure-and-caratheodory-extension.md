@@ -19,7 +19,7 @@ description: "Study notes for Lebesgue Outer Measure and Caratheodory Extension 
 
 ### 3.1 Outer Measures
 
-An **outer measure** on $X$ is a function $\mu^* : \mathcal{P}(X) \to [0, \infty]$ satisfying:
+An **outer measure** on $X$ is a [function](/glossary/) $\mu^* : \mathcal{P}(X) \to [0, \infty]$ satisfying:
 
 1. $\mu^*(\varnothing) = 0$.
 2. **Monotonicity**: $A \subseteq B$ implies $\mu^*(A) \leq \mu^*(B)$.
@@ -51,7 +51,7 @@ where the infimum is taken over all countable coverings of $A$ by open intervals
 *Proof.* Cover $I$ by the single open interval $(a - \varepsilon, b + \varepsilon)$ to
 get $m^*(I) \leq b - a + 2\varepsilon$, so $m^*(I) \leq b - a$.
 
-For the reverse inequality, suppose for contradiction that some countable cover
+For the reverse [inequality](/glossary/), suppose for contradiction that some countable cover
 ${(a_n, b_n)}$ of $[a,b]$ satisfies $S = \sum_n (b_n - a_n) < b - a$. Write
 $S_N = \sum_{n \leq N}(b_n - a_n)$ and choose $N$ with $S - S_N < (b-a)/3$, so
 $S_N < 2(b-a)/3$.
@@ -70,7 +70,7 @@ a contradiction. Hence every cover has total length at least $b - a$, and
 $m^*([a,b]) \geq b - a$. $\square$
 
 The finite-subcover route does not work here, and it is worth seeing why, because
-this proof is usually where the first wrong turn is made. Compactness does give a
+this proof is usually where the first wrong turn is made. [Compactness](/glossary/) does give a
 *finite* subcover of $[a,b]$; but the length of that finite subcover is bounded
 by the length of the original cover, which is exactly the quantity under dispute.
 Compactness alone yields no lower bound on the cover's length, because the
@@ -145,7 +145,7 @@ Not every subset of $\mathbb{R}$ is Lebesgue measurable.
 
 **Theorem 3.9.** Lebesgue measure on $\mathbb{R}^n$ is both outer and inner regular.
 
-*Proof sketch.* Outer regularity follows from the definition of $m^*$ as an infimum over open coverings. Inner regularity follows from the fact that any measurable set can be approximated from within by compact sets (using the continuity of measure from above). $\square$
+*Proof sketch.* Outer regularity follows from the definition of $m^*$ as an infimum over open coverings. Inner regularity follows from the fact that any measurable set can be approximated from within by compact sets (using the [continuity](/glossary/) of measure from above). $\square$
 
 ### 3.7 Lebesgue Density Theorem
 
@@ -157,7 +157,7 @@ $$
 
 exists and equals $1$ for almost every $x \in A$ and $0$ for almost every $x \notin A$.
 
-**Intuition.** Most points of $A$ are "density points" where $A$ locally fills up most of the ball. This theorem is fundamental in geometric measure theory and has applications to differentiation of integrals.
+**Intuition.** Most points of $A$ are "density points" where $A$ locally fills up most of the ball. This theorem is fundamental in geometric measure theory and has applications to [differentiation](/glossary/) of integrals.
 
 ### Common Pitfalls
 
@@ -230,15 +230,15 @@ tends to $0$, and the definition of $m^*$ is an infimum over covers.
 
 ### Connections to Integration
 
-The Caratheodory extension theorem is the foundation for Lebesgue integration theory:
+The Caratheodory extension theorem is the foundation for Lebesgue [integration](/glossary/) theory:
 
 1. **Measurable functions:** A function $f: \mathbb{R} \to \mathbb{R}$ is Lebesgue measurable if $f^{-1}((a, \infty)) \in \mathcal{M}$ for all $a \in \mathbb{R}$.
 
 2. **Simple functions:** Approximate measurable functions by step functions $\phi = \sum_{i=1}^{n} a_i \chi_{A_i}$ where $A_i \in \mathcal{M}$.
 
-3. **Lebesgue integral:** $\int f \, dm = \sup\{\int \phi \, dm : 0 \leq \phi \leq f, \phi \text{ simple}\}$.
+3. **Lebesgue [integral](/glossary/):** $\int f \, dm = \sup\{\int \phi \, dm : 0 \leq \phi \leq f, \phi \text{ simple}\}$.
 
-4. **Monotone convergence theorem:** If $0 \leq f_n \uparrow f$ pointwise, then $\int f_n \, dm \uparrow \int f \, dm$.
+4. **Monotone [convergence](/glossary/) theorem:** If $0 \leq f_n \uparrow f$ pointwise, then $\int f_n \, dm \uparrow \int f \, dm$.
 
 5. **Dominated convergence theorem:** If $f_n \to f$ pointwise and $|f_n| \leq g$ with $\int g \, dm < \infty$, then $\int f_n \, dm \to \int f \, dm$.
 
@@ -248,7 +248,7 @@ The Caratheodory construction can be applied to any outer measure on any set:
 
 1. **Abstract measure theory:** Given an outer measure $\mu^*$ on $(X, \mathcal{P}(X))$, the Caratheodory measurable sets form a $\sigma$-algebra $\mathcal{M}$, and $\mu^*|_{\mathcal{M}}$ is a complete measure.
 
-2. **Hausdorff measures:** On $\mathbb{R}^n$, the $s$-dimensional Hausdorff measure $\mathcal{H}^s$ is defined using coverings by sets of diameter at most $\delta$, taking the limit as $\delta \to 0$. For $s = n$, this recovers Lebesgue measure.
+2. **Hausdorff measures:** On $\mathbb{R}^n$, the $s$-dimensional Hausdorff measure $\mathcal{H}^s$ is defined using coverings by sets of diameter at most $\delta$, taking the [limit](/glossary/) as $\delta \to 0$. For $s = n$, this recovers Lebesgue measure.
 
 3. **Haar measures:** On locally compact groups, the Haar measure is a translation-invariant measure (unique up to scalar multiples). The Caratheodory construction is used in its construction.
 
@@ -260,7 +260,7 @@ The Caratheodory construction can be applied to any outer measure on any set:
 
 *Proof.* Any covering of $B$ is also a covering of $A$, so the infimum over coverings of $A$ is at most the infimum over coverings of $B$.
 
-**Lemma 3.16.** For any sequence ${A_n}$ of sets, $m^*\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} m^*(A_n)$.
+**Lemma 3.16.** For any [sequence](/glossary/) ${A_n}$ of sets, $m^*\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} m^*(A_n)$.
 
 *Proof.* For each $n$ and each $\varepsilon > 0$, choose a covering $\{(a_{n,k}, b_{n,k})\}_{k=1}^{\infty}$ of $A_n$ with $\sum_{k}(b_{n,k} - a_{n,k}) < m^*(A_n) + \varepsilon/2^n$. Then $\{(a_{n,k}, b_{n,k})\}_{n,k}$ is a covering of $\bigcup A_n$ with total length less than $\sum m^*(A_n) + \varepsilon$. Since $\varepsilon$ is arbitrary, the result follows.
 
@@ -298,7 +298,7 @@ been merged into it.)
 
 ### Applications
 
-1. **Measure-theoretic probability:** Lebesgue measure on $[0, 1]$ is the uniform probability measure. The Caratheodory construction underpins the construction of probability measures from cumulative distribution functions.
+1. **Measure-theoretic [probability](/glossary/):** Lebesgue measure on $[0, 1]$ is the uniform probability measure. The Caratheodory construction underpins the construction of probability measures from cumulative distribution functions.
 
 2. **Geometric measure theory:** Hausdorff measures (generalisations of Lebesgue measure to fractional dimensions) are constructed using the same Caratheodory method. They measure the "size" of fractals and lower-dimensional objects.
 

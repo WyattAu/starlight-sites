@@ -38,18 +38,18 @@ graph TB
 
 ### Stack vs Heap vs Metaspace
 
-**JVM Stack**, Each thread has its own stack, divided into frames. Each method invocation pushes a
-New frame containing local variables (including primitive values and object references) and an
+**JVM [Stack](/glossary/)**, Each [thread](/glossary/) has its own stack, divided into frames. Each method invocation pushes a
+New frame containing local variables (including primitive values and [object](/glossary/) references) and an
 Operand stack. Local variables of primitive type are stored directly on the stack; reference-type
 Locals store a pointer to the heap. Stack memory is automatically reclaimed when a method returns.
 
 **Heap**, All objects and arrays are allocated on the heap. This includes `String` objects, wrapper
-Instances (`Integer`, `Double`), and user-defined class instances. The heap is shared across all
+Instances (`Integer`, `Double`), and user-defined [class](/glossary/) instances. The heap is shared across all
 Threads and managed by the garbage collector. Heap allocations are relatively expensive compared to
 Stack allocations.
 
 **Metaspace** (replaced PermGen in Java 8), Stores class metadata (method bytecodes, field and
-Method definitions, constant pool entries), static fields, and runtime constant pool information.
+Method definitions, constant pool entries), [static](/glossary/) fields, and runtime constant pool information.
 Unlike PermGen, Metaspace uses native memory and can grow dynamically (bounded by
 `-XX:MaxMetaspaceSize`).
 
@@ -78,7 +78,7 @@ public class MemoryExample {
 
 ## Primitive Types
 
-Java defines eight primitive types. They are not objects, they hold raw bit patterns and live
+Java defines eight [primitive types](/glossary/). They are not objects, they hold raw bit patterns and live
 Directly on the stack or within object layouts on the heap. Primitives have no methods, no identity
 (only value equality), and cannot be `null`.
 
@@ -177,7 +177,7 @@ Field + padding) plus a heap pointer.
 
 The wrappers exist for two reasons:
 
-1. **Generics require reference types**. `List<int>` is illegal; you must write `List<Integer>`.
+1. **Generics require [reference types](/glossary/)**. `List<int>` is illegal; you must write `List<Integer>`.
    This is a consequence of Java's type system, generics are implemented via **type erasure**
    ([JLS §4.6](https://docs.oracle.com/javase/specs/jls/se21/html/jls-4.html#jls-4.6)), where type
    parameters are replaced by their bounds (or `Object`) at compile time. Primitives cannot be
@@ -199,8 +199,8 @@ String s = new String("hello");
 // the char[] backing the String is also on the heap
 ```
 
-Reference types include: classes, interfaces, arrays, enums, annotations, and (since Java 14
-Preview) records. All reference variables can be `null`. Meaning they point to no object.
+Reference types include: classes, interfaces, arrays, enums, [annotations](/glossary/), and (since Java 14
+Preview) [records](/glossary/). All reference variables can be `null`. Meaning they point to no object.
 
 ## Autoboxing and Unboxing
 
@@ -317,7 +317,7 @@ The `String` class is declared `final` and its internal `value` array is stored 
 
 ### Design Decision: Why String Is Immutable
 
-1. **Security**: String arguments are passed to `ClassLoader`, `FileInputStream`, `Runtime.exec()` JDBC
+1. **Security**: [String](/glossary/) arguments are passed to `ClassLoader`, `FileInputStream`, `Runtime.exec()` JDBC
    drivers, and many other sensitive APIs. Immutability prevents a caller from modifying the string
    after passing it, closing a class of security vulnerabilities.
 
@@ -648,7 +648,7 @@ final class Configuration {
 
 ### Effectively Final
 
-A variable is **effectively final** if it is never reassigned after initialization. The compiler
+A variable is **effectively [final](/glossary/)** if it is never reassigned after initialization. The compiler
 Treats effectively final variables the same as explicitly `final` variables for the purpose of
 Lambda capture and anonymous class access.
 
@@ -663,7 +663,7 @@ Runnable r = () -> System.out.println(captured);  // OK, lambda captures effecti
 
 ## `instanceof` Pattern Matching (Java 16+)
 
-Pattern matching for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
+[Pattern matching](/glossary/) for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
 Combines the type test, cast, and variable declaration into a single expression.
 
 ```java
@@ -754,7 +754,7 @@ Structural equality are desired. They are not a replacement for mutable domain o
 
 ## Sealed Classes (Java 17+)
 
-Sealed classes ([JEP 409](https://openjdk.org/jeps/409), standardized in Java 17) restrict which
+[Sealed classes](/glossary/) ([JEP 409](https://openjdk.org/jeps/409), standardized in Java 17) restrict which
 Classes can extend or implement a given type. This enables the compiler to perform exhaustive
 Pattern matching over a closed type hierarchy.
 
@@ -814,13 +814,13 @@ String describe(Shape shape) {
 The three subclass modifiers enforce a clear contract:
 
 - **`final`**: No further subclassing. The hierarchy terminates here.
-- **`sealed`**: Further subclassing is allowed but restricted to a new `permits` list.
-- **`non-sealed`**: The class reopens to unrestricted inheritance. The sealed hierarchy ends.
+- **`sealed`**: Further subclassing is allowed but restricted to a new `permits` [list](/glossary/).
+- **`non-sealed`**: The class reopens to unrestricted [inheritance](/glossary/). The sealed hierarchy ends.
 
 ## Value Types (Preview)
 
 Value types are a preview feature ([JEP 401](https://openjdk.org/jeps/401)) designed to combine the
-Performance characteristics of primitives with the abstraction capabilities of classes. They are
+Performance characteristics of primitives with the [abstraction](/glossary/) capabilities of classes. They are
 Part of the Valhalla project.
 
 ### The Problem Value Types Solve
@@ -867,7 +867,7 @@ ComplexNumber[] points = new ComplexNumber[1000];
 ```
 
 :::note
-Feature is available behind `--enable-preview`. The exact syntax and semantics may change in future
+Feature is available behind `--enable-preview`. The exact syntax and semantics may change in [future](/glossary/)
 Releases. The core idea remains: providing user-defined types with inline layout and value-based
 Equality, eliminating the performance penalty of object identity.
 
@@ -920,7 +920,7 @@ The Java type system reflects a series of deliberate tradeoffs:
 
 ## Common Pitfalls
 
-1. Misunderstanding the difference between a stack (LIFO) and a queue (FIFO) in data structure
+1. Misunderstanding the difference between a stack (LIFO) and a [queue](/glossary/) (FIFO) in data structure
    applications.
 
 2. Confusing an algorithm with a program. An algorithm is a step-by-step procedure, not its
@@ -935,7 +935,7 @@ The Java type system reflects a series of deliberate tradeoffs:
 
 ## Intuition
 
-Java's type system is built on two pillars: primitives for speed and objects for abstraction. Primitives are the raw bit patterns that live on the stack -- they are fast but cannot participate in generics or be null. Wrapper classes like Integer and Double bridge this gap by packaging primitives as heap objects, enabling them to work with collections and generics at the cost of allocation overhead. Autoboxing automates this conversion, but it hides the performance penalty and can cause subtle bugs like NPEs from unboxing nulls. The string pool deduplicates immutable strings, and the JVM's type erasure means generic type information exists only at compile time, not runtime.
+Java's type system is built on two pillars: primitives for speed and objects for abstraction. Primitives are the raw bit patterns that live on the stack -- they are fast but cannot participate in generics or be null. Wrapper classes like Integer and [Double](/glossary/) bridge this gap by packaging primitives as heap objects, enabling them to work with collections and generics at the cost of allocation overhead. Autoboxing automates this conversion, but it hides the performance penalty and can cause subtle bugs like NPEs from unboxing nulls. The string pool deduplicates immutable strings, and the JVM's type erasure means generic type information exists only at compile time, not runtime.
 
 ## Cross-References
 

@@ -19,7 +19,7 @@ description: "At a stable equilibrium, has a local minimum. Expanding around equ
 
 **History.** The first observation of coupled-oscillator synchronisation was Christiaan Huygens' in 1665: two pendulum clocks mounted on the same beam drifted into opposite-phase sympathy within half an hour, and he reported the odd sympathy to his father in a letter. The normal-mode formalism used here descends from Lord Rayleigh's *Theory of Sound* (1877), which systematised small oscillations across acoustics and mechanics.
 
-**Ponder (attempt the linearisation).** At a stable equilibrium the forces vanish. Attempt to invent the universal approximation: for ANY potential with a minimum at the equilibrium, what does the potential look like to second order in a small displacement, and what motion does that approximate potential produce?
+**Ponder (attempt the linearisation).** At a stable [equilibrium](/glossary/) the forces vanish. Attempt to invent the universal approximation: for ANY potential with a minimum at the equilibrium, what does the potential look like to second order in a small [displacement](/glossary/), and what motion does that approximate potential produce?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -45,7 +45,7 @@ Where $T_{jk} = \frac{\partial^2 T}{\partial \dot{q}_j \partial \dot{q}_k}\bigg|
 (constant) Mass matrix and $V_{jk} = \frac{\partial^2 V}{\partial q_j \partial q_k}\bigg|_0$ is the
 (constant) Stiffness matrix.
 
-Both $T_{jk}$ and $V_{jk}$ are symmetric matrices. $T$ is positive definite (kinetic energy is
+Both $T_{jk}$ and $V_{jk}$ are symmetric matrices. $T$ is positive definite ([kinetic energy](/glossary/) is
 always positive), and $V$ is positive definite at a stable equilibrium.
 
 ### 7.2 Matrix Formulation
@@ -62,7 +62,7 @@ $$
 \mathbf{T}\, \ddot{\boldsymbol{\eta}} + \mathbf{V}\, \boldsymbol{\eta} = \mathbf{0}
 $$
 
-**Ponder (attempt the decoupling).** Two coupled pendulums write their equations in coupled coordinates: each acceleration depends on both angles. Attempt to invent new coordinates (combinations of the two) in which the equations separate, and predict what the combinations are for two identical pendulums.
+**Ponder (attempt the decoupling).** Two coupled pendulums write their equations in coupled coordinates: each [acceleration](/glossary/) depends on both angles. Attempt to invent new coordinates (combinations of the two) in which the equations separate, and predict what the combinations are for two identical pendulums.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -121,7 +121,7 @@ constant $k$ connecting the bobs. Find the normal modes and frequencies.
 <summary>Solution</summary>
 
 Let $\theta_1$ and $\theta_2$ be the small angles from vertical. The separation between bobs (to
-first order) is approximately $l(\theta_2 - \theta_1)$ So the spring potential energy is
+first order) is approximately $l(\theta_2 - \theta_1)$ So the spring [potential energy](/glossary/) is
 $\frac{1}{2}k l^2(\theta_2 - \theta_1)^2$.
 
 Kinetic energy:

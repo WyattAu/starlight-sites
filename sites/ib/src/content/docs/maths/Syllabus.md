@@ -386,8 +386,8 @@ rotated $360$ degrees about the $x$-axis.
 #### Standard Level (SL)
 
 The SL course covers Topics 1-5 at a foundational level. Students are expected to understand and
-apply core concepts in number and algebra, functions, geometry and trigonometry, statistics and
-probability, and calculus. Internal assessment (IA) counts for 20% of the final grade, and the
+apply [core](/glossary/) concepts in number and algebra, functions, geometry and trigonometry, statistics and
+probability, and calculus. [Internal assessment (IA)](/glossary/) counts for 20% of the final grade, and the
 remaining 80% is assessed through two written examination papers (Paper 1: non-calculator, Paper 2:
 Calculator).
 

@@ -13,10 +13,10 @@ Everything static in finance descends from one principle: portfolios with identi
 have identical prices. This track states the principle precisely, proves its immediate
 corollaries, and builds the present-value machinery on it.
 
-- **No-arbitrage and the law of one price**; definitions, the proof that arbitrage-free prices
+- **No-[arbitrage](/glossary/) and the [law of one price](/glossary/)**; definitions, the proof that arbitrage-free prices
   satisfy the law of one price, and the bound arguments for instruments without perfect
   replicas.
-- **Present value and the term structure**; discounting derived from the one-period price of
+- **[Present value](/glossary/) and the term structure**; discounting derived from the one-period price of
   riskless claims; forward rates from the law of one price applied across horizons.
 
 Opening pages landing next in this track.

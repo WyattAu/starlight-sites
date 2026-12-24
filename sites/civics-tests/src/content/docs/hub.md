@@ -100,21 +100,21 @@ The USCIS civics test is an oral examination conducted during your naturalisatio
 
 ### Key Test Focus
 
-The officer selects questions randomly from the full list of 100. You cannot predict which questions will be asked. Study all 100 questions, not just a subset. The questions are simple and factual, but some have multiple acceptable answers. For example, "What is the supreme law of the land?" can be answered with "the Constitution" or "the US Constitution" or "Constitution of the United States."
+The officer selects questions randomly from the full list of 100. You cannot predict which questions will be asked. Study all 100 questions, not just a subset. The questions are simple and factual, but some have multiple acceptable answers. For example, "What is the supreme law of the land?" can be answered with "the Constitution" or "the [US Constitution](/glossary/)" or "Constitution of the United States."
 
 ---
 
 ## American Government
 
-The largest category of civics questions covers the structure and function of US government. These questions test your understanding of the Constitution, the three branches of government, and the system of checks and balances.
+The largest category of civics questions covers the structure and function of US government. These questions test your understanding of the Constitution, the three branches of government, and the system of [checks and balances](/glossary/).
 
 ### Topic Notes
 
-- [The Constitution](/constitution-history/) -- the supreme law, the Bill of Rights, and amendments
-- The Legislative Branch -- Congress, the Senate, the House of Representatives, and lawmaking
-- The Executive Branch -- the President, the Cabinet, and federal agencies
-- The Judicial Branch -- the Supreme Court, federal courts, and judicial review
-- Federalism -- the division of power between federal and state governments
+- [The Constitution](/constitution-history/) -- the supreme law, the [Bill of Rights](/glossary/), and amendments
+- The Legislative Branch -- [Congress](/glossary/), the [Senate](/glossary/), the [House of Representatives](/glossary/), and lawmaking
+- The Executive Branch -- the [President](/glossary/), the [Cabinet](/glossary/), and federal agencies
+- The Judicial Branch -- the [Supreme Court](/glossary/), federal courts, and [judicial review](/glossary/)
+- [Federalism](/glossary/) -- the division of power between federal and state governments
 - Political Parties -- the two major parties, the election process, and the Electoral College
 
 ### Practice and Review
@@ -124,7 +124,7 @@ The largest category of civics questions covers the structure and function of US
 
 ### Key Test Focus
 
-Know the structure of government by heart: three branches (legislative, executive, judicial), the names of current leaders (President, Vice President, Speaker of the House, Chief Justice), and the number of Senators and Representatives. Understand the Bill of Rights and the first 10 amendments. Know the requirements for becoming President (natural-born citizen, at least 35 years old, resident in the US for at least 14 years).
+Know the structure of government by heart: three branches (legislative, executive, judicial), the names of current leaders (President, [Vice President](/glossary/), [Speaker of the House](/glossary/), [Chief Justice](/glossary/)), and the number of Senators and Representatives. Understand the Bill of Rights and the first 10 amendments. Know the requirements for becoming President (natural-born citizen, at least 35 years old, resident in the US for at least 14 years).
 
 ---
 
@@ -134,11 +134,11 @@ The civics test covers major periods and events in American history, from the co
 
 ### Topic Notes
 
-- Colonial Period and Independence -- the 13 colonies, the Declaration of Independence, and the Revolutionary War
+- Colonial Period and Independence -- the 13 colonies, the [Declaration of Independence](/glossary/), and the Revolutionary War
 - The Early Republic -- the Constitution, the Bill of Rights, and the first presidents
-- [The Civil War and Reconstruction](https://ib.wyattau.com/history/comparitives/spanish-civil-war-chinese-civil-war/) -- slavery, the Civil War, and the 13th, 14th, and 15th amendments
+- [The Civil War and Reconstruction](https://ib.wyattau.com/history/comparitives/spanish-civil-war-chinese-civil-war/) -- slavery, the [Civil War](/glossary/), and the 13th, 14th, and 15th amendments
 - [Industrialisation and the Progressive Era](https://alevel.wyattau.com/history/7-industrial-revolution/industrial_revolution/) -- immigration, the World Wars, and economic change
-- The Civil Rights Movement -- desegregation, the Voting Rights Act, and key leaders
+- The [Civil Rights](/glossary/) Movement -- desegregation, the [Voting Rights](/glossary/) Act, and key leaders
 - Recent History -- the Cold War, the end of the 20th century, and the 21st century
 
 ### Practice and Review
@@ -148,7 +148,7 @@ The civics test covers major periods and events in American history, from the co
 
 ### Key Test Focus
 
-Know the key documents and dates: the Declaration of Independence (1776), the Constitution (1787), the Bill of Rights (1791), and the Emancipation Proclamation (1863). Understand the causes and outcomes of the Civil War, the significance of the Civil Rights Movement, and the roles of key historical figures including George Washington, Abraham Lincoln, and Martin Luther King Jr.
+Know the key documents and dates: the Declaration of Independence (1776), the Constitution (1787), the Bill of Rights (1791), and the [Emancipation Proclamation](/glossary/) (1863). Understand the causes and outcomes of the Civil War, the significance of the Civil Rights Movement, and the roles of key historical figures including [George Washington](/glossary/), [Abraham Lincoln](/glossary/), and Martin Luther King Jr.
 
 ---
 
@@ -159,7 +159,7 @@ The integrated civics section covers US geography, national symbols, and the mea
 ### Topic Notes
 
 - [US Geography](https://ib.wyattau.com/geography/geography/) -- states, borders, rivers, mountains, and the capital
-- National Symbols -- the flag, the eagle, the Statue of Liberty, and the national anthem
+- National Symbols -- the flag, the eagle, the [Statue of Liberty](/glossary/), and the national anthem
 - The Capital and States -- Washington, D.C., the 50 states, and their locations
 
 ### Practice and Review
@@ -169,7 +169,7 @@ The integrated civics section covers US geography, national symbols, and the mea
 
 ### Key Test Focus
 
-Know the capital of the United States (Washington, D.C.), the number of states (50), and the name of the national anthem ("The Star-Spangled Banner"). Know the ocean that borders the US to the west (Pacific) and east (Atlantic). Understand the significance of the Statue of Liberty as a symbol of freedom and immigration.
+Know the capital of the United States (Washington, D.C.), the number of states (50), and the name of the national anthem ("[The Star-Spangled Banner](/glossary/)"). Know the ocean that borders the US to the west (Pacific) and east (Atlantic). Understand the significance of the Statue of Liberty as a symbol of freedom and immigration.
 
 ---
 
@@ -201,10 +201,10 @@ The civics test covers the rights guaranteed by the Constitution and the respons
 ### Topic Notes
 
 - [The Bill of Rights](/bill-of-rights/) -- the first 10 amendments and the freedoms they protect
-- Freedom of Speech and Religion -- the First Amendment and its scope
+- [Freedom of Speech](/glossary/) and Religion -- the [First Amendment](/glossary/) and its scope
 - The Right to Vote -- who can vote, how voting works, and voter protections
 - [Responsibilities of Citizenship](/rights-and-responsibilities/) -- jury duty, voting, and civic participation
-- Equal Protection -- the 14th Amendment and anti-discrimination principles
+- [Equal Protection](/glossary/) -- the 14th [Amendment](/glossary/) and anti-discrimination principles
 
 ### Practice and Review
 

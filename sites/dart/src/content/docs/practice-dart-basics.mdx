@@ -12,7 +12,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Dart -- Interactive Practice
 
-10 auto-graded practice problems covering core Dart concepts. Select an answer, submit, and review
+10 auto-graded practice problems covering core [Dart](/glossary/) concepts. Select an answer, submit, and review
 the explanation.
 
 ---
@@ -32,7 +32,7 @@ D. It compiles successfully',
 
 **Q2. What is the type of `List&lt;int&gt;? numbers = [1, 2, 3];`?**
 
-A. The variable is of type `List&lt;int&gt;?` and currently holds a non-null `List&lt;int&gt;
+A. The variable is of type `List&lt;int&gt;?` and currently holds a non-null `[List](/glossary/)&lt;int&gt;
 B. It is of type`List&lt;int&gt;` (the ? is ignored)
 C. Compilation error: cannot assign List&lt;int&gt; to List&lt;int&gt;?
 D. It is of type `dynamic`',
@@ -46,7 +46,7 @@ D. It is of type `dynamic`',
 A. List
 B. Set
 C. Map
-D. Queue
+D. [Queue](/glossary/)
 
 **Answer: B**
 - A `Set` is an unordered collection of unique elements backed by a hash table. Adding a duplicate element is silently ignored: `{'a', 'b', 'a'}` becomes `{'a', 'b'}`. Use `Set` for fast O(1) membership checks (`contains`), deduplication (`Set.from(list).toList()`), and mathematical set operations (`union`, `intersection`, `difference`).
@@ -64,18 +64,18 @@ C. 6
 D. Compilation error
 
 **Answer: A**
-- `Stream.fromIterable` creates a single-subscription stream that emits each element of the iterable as a separate event. The listener multiplies each value by 2: 1*2=2, 2*2=4, 3*2=6. Events are delivered asynchronously but in order for synchronous iterables. After emitting all three, the stream completes.
+- `Stream.fromIterable` creates a single-subscription [stream](/glossary/) that emits each element of the [iterable](/glossary/) as a separate event. The listener multiplies each value by 2: 1*2=2, 2*2=4, 3*2=6. Events are delivered asynchronously but in order for synchronous iterables. After emitting all three, the stream completes.
 *Difficulty: medium*
 
 **Q5. Given `Future&lt;String&gt; fetchName() async \{ await Future.delayed(Duration(seconds: 1)); return 'Alice'; \}`, what is the type of `var result = fetchName();`?**
 
 A. String
-B. dynamic
-C. Future&lt;String&gt;
+B. [dynamic](/glossary/)
+C. [Future](/glossary/)&lt;String&gt;
 D. void
 
 **Answer: C**
-- Calling an async function without `await` returns the Future immediately without waiting for it to complete. `var result = fetchName();` gives `result` the type `Future&lt;String&gt;`, not `String`. To get the String value, you must `await` it: `var result = await fetchName();` which yields type `String`.
+- Calling an async [function](/glossary/) without `await` returns the Future immediately without waiting for it to complete. `var result = fetchName();` gives `result` the type `Future&lt;String&gt;`, not `String`. To get the String value, you must `await` it: `var result = await fetchName();` which yields type `String`.
 *Difficulty: medium*
 
 ---
@@ -95,7 +95,7 @@ D. switch (r) \{ case Result(): ... \}',
 
 **Q7. In Dart 3 records, how do you access the first positional field of `var record = ('Alice', 30);`?**
 
-A. record[0]
+A. [record](/glossary/)[0]
 B. record.first
 C. record.0
 D. record.$1
@@ -114,10 +114,10 @@ A. "Prints 'walking' -- Walker's method is mixed into Person
 B. Calls Animal's walk method instead", 'Compilation error: Walker cannot be used with Person',
 
 **Answer: A**
-- Mixins inject their method implementations into the class that uses them. `Person` gains the `walk()` method from `Walker`. If `Person` also defines `walk()`, its own method takes precedence (override). If `Animal` defines `walk()` and `Walker` also defines it, the mixin's linearization order determines which wins -- mixins applied later have higher priority.
+- Mixins inject their method implementations into the [class](/glossary/) that uses them. `Person` gains the `walk()` method from `Walker`. If `Person` also defines `walk()`, its own method takes precedence (override). If `Animal` defines `walk()` and `Walker` also defines it, the [mixin](/glossary/)'s linearization order determines which wins -- mixins applied later have higher priority.
 *Difficulty: medium*
 
-&lt;PracticeProblem client:only="solid-js" question=\{`Given \`extension on String \{ String get reversed => split('').reversed.join(); \}\`, what does \`"hello".reversed\` return?`\} options=\{['"olleh"', '"hello"', 'Compilation error: String already has reversed', 'null']\} correctAnswer=\{0\} explanation="Extension methods add members to existing types. This extension adds a`reversed` getter to `String`.`split('')` creates `['h','e','l','l','o']`,`.reversed` produces `['o','l','l','e','h']`, and`.join()` yields `'olleh'`. Extensions are resolved at compile time -- if`String` later adds a `reversed` member, the real member takes priority." difficulty="medium"  />
+&lt;PracticeProblem client:only="solid-js" question=\{`Given \`extension on String \{ String get reversed => split('').reversed.join(); \}\`, what does \`"hello".reversed\` return?`\} options=\{['"olleh"', '"hello"', 'Compilation error: String already has reversed', 'null']\} correctAnswer=\{0\} explanation="[Extension methods](/glossary/) add members to existing types. This extension adds a`reversed` getter to `String`.`split('')` creates `['h','e','l','l','o']`,`.reversed` produces `['o','l','l','e','h']`, and`.join()` yields `'olleh'`. Extensions are resolved at compile time -- if`String` later adds a `reversed` member, the real member takes priority." difficulty="medium"  />
 
 ---
 
@@ -134,9 +134,9 @@ D. Rewrite the project from scratch with null safety from day one',
 - The recommended migration flow: 1) Enable null safety incrementally with `// @dart=2.12` or per-package. 2) Run the migration tool (`dart fix --apply`). 3) Review: add `?` where nulls are intentional, replace `!` with proper null checks, use `late` for fields initialized in `initState` or constructors. 4) Run analysis (`dart analyze`) to find remaining issues. 5) Remove `!` operators one by one -- each removed operator is a safety improvement.
 *Difficulty: hard*
 
-**Q10. In a Flutter StatefulWidget, which lifecycle method should you use to initialize data that depends on `BuildContext` or to subscribe to a stream?**
+**Q10. In a Flutter [StatefulWidget](/glossary/), which lifecycle method should you use to initialize data that depends on `BuildContext` or to subscribe to a stream?**
 
-A. the constructor
+A. the [constructor](/glossary/)
 B. initState
 C. didChangeDependencies
 D. build
@@ -151,11 +151,11 @@ D. build
 
 **Why it matters:** Dart is the language behind Flutter, one of the fastest-growing cross-platform app frameworks. Learning Dart opens doors to mobile, web, and desktop development.
 
-**The key insight:** Dart's async/await model simplifies asynchronous programming, instead of callback hell, you write asynchronous code that looks synchronous.
+**The key insight:** Dart's [async/await](/glossary/) model simplifies asynchronous programming, instead of callback hell, you write asynchronous code that looks synchronous.
 
 ## Common Mistakes
 
-**Forgetting that Dart is single-threaded with async/await:** Dart uses an event loop, not threads. `async` does not create a new thread, it schedules work on the event loop. CPU-intensive work on the main isolate blocks the UI. Use `Isolate.spawn` for compute-bound tasks.
+**Forgetting that Dart is single-threaded with async/await:** Dart uses an event loop, not threads. `async` does not create a new thread, it schedules work on the event loop. CPU-intensive work on the main [isolate](/glossary/) blocks the UI. Use `Isolate.spawn` for compute-bound tasks.
 
 **Confusing `late` with non-nullable types:** A `late` variable can hold null until initialized, but accessing it before initialization throws a `LateInitializationError`. Use `late` only when you can guarantee initialization before first access, prefer non-nullable types with immediate initialization when possible.
 

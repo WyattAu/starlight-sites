@@ -22,7 +22,7 @@ categories:
 ## Email and Application Protocols
 
 Electronic mail and application-layer protocols form the backbone of human communication over the
-Internet. This document examines the architecture, protocols, and security mechanisms that enable
+[Internet](/glossary/). This document examines the architecture, protocols, and security mechanisms that enable
 Reliable message delivery, file transfer, directory services, and time synchronization across
 Distributed systems.
 
@@ -45,9 +45,9 @@ message rendering, attachment handling, and the application of local filtering r
 **MTA, Mail Transfer Agent**
 
 The MTA is responsible for routing and relaying messages between mail systems. MTAs implement the
-SMTP protocol (RFC 5321) and communicate with each other on port 25. Well-known MTAs include
+SMTP [protocol](/glossary/) (RFC 5321) and communicate with each other on port 25. Well-known MTAs include
 Postfix, Exim, Sendmail, and Microsoft Exchange. An MTA performs DNS MX record lookups to determine
-the destination mail server for a given domain, manages message queues for retry on transient
+the destination mail [server](/glossary/) for a given domain, manages message queues for retry on transient
 Failures, and applies routing policies. The MTA-to-MTA path may involve multiple relay hops before
 the message reaches its final destination MTA.
 
@@ -164,7 +164,7 @@ The complete lifecycle of an email message involves five stages:
    MUA assigns a `Message-ID`Sets the `Date` header, and performs MIME encoding as needed.
 
 2. **Submit**: The MUA connects to the submission MTA ( on port 587) and sends the message using
-   SMTP with authentication (RFC 4954) and TLS (STARTTLS, RFC 3207). The submission MTA validates
+   SMTP with [authentication](/glossary/) (RFC 4954) and TLS (STARTTLS, RFC 3207). The submission MTA validates
    the sender's credentials and accepts or rejects the message.
 
 3. **Relay**: The submission MTA resolves the destination domain's MX records via DNS, establishes
@@ -290,7 +290,7 @@ SMTP extensions are advertised in the `EHLO` response and are defined in various
 
 The `STARTTLS` command upgrades the plaintext TCP connection to TLS. The client sends `STARTTLS` The
 server responds with `220`And a standard TLS handshake follows. All subsequent commands are
-Transmitted over the encrypted channel. STARTTLS provides opportunistic encryption on port 25 and
+Transmitted over the encrypted channel. STARTTLS provides opportunistic [encryption](/glossary/) on port 25 and
 should be mandatory on port 587 (submission). After the TLS handshake, the client must re-issue
 `EHLO` to discover extensions available under encryption.
 
@@ -312,7 +312,7 @@ Message after receiving the entire body due to size limits.
 **PIPELINING (RFC 2920)**
 
 `PIPELINING` allows the client to send multiple commands without waiting for each response. This
-Reduces round-trip latency, especially over high-latency links. A pipelining client might send
+Reduces round-trip [latency](/glossary/), especially over high-latency links. A pipelining client might send
 `MAIL FROM`, `RCPT TO` (for all recipients), and `DATA` in rapid succession, then read all Responses.
 The client must be prepared to handle errors from any command and roll back accordingly. For
 example, if the first `RCPT TO` is rejected but the second is accepted, the client should not Send
@@ -434,7 +434,7 @@ each device sees the same server-side state.
 | Folder operations    | Create, rename, delete, subscribe | Not supported                  |
 | Concurrent access    | Yes, multiple clients             | No, locks mailbox on access    |
 | Offline mode         | Limited, designed for online use  | Full, designed for offline use |
-| Bandwidth efficiency | High (fetch what is needed)       | Low (downloads everything)     |
+| [Bandwidth](/glossary/) efficiency | High (fetch what is needed)       | Low (downloads everything)     |
 | Quota support        | Yes (RFC 2087)                    | No                             |
 | Push notifications   | Yes (IDLE, RFC 2177)              | No                             |
 
@@ -624,7 +624,7 @@ S: A006 OK IDLE terminated
 
 POP3 is defined in RFC 1939 and operates on port 110 for plaintext and port 995 for implicit TLS
 (POP3S). POP3 is a simple protocol designed for downloading messages from a server to a local
-Client. It has three phases: authorization, transaction, and update.
+Client. It has three phases: [authorization](/glossary/), transaction, and update.
 
 POP3 is stateless between sessions. It does not support server-side folder management, partial
 Message retrieval beyond `TOP`Or concurrent access by multiple clients. Its simplicity makes it
@@ -752,12 +752,12 @@ FTP operates in two data transfer modes:
 
 _Active mode_: The client opens a random port and communicates it to the server via the `PORT`
 Command. The server initiates the data connection from port 20 to the client's specified port. This
-Mode fails when the client is behind a NAT or firewall because the server-initiated Connection is
+Mode fails when the client is behind a NAT or [firewall](/glossary/) because the server-initiated Connection is
 blocked.
 
 _Passive mode_: The client sends the `PASV` command. The server opens a random port and returns its
 IP and port number. The client initiates the data connection to the server. Extended Passive Mode
-(`EPSV`RFC 2428) supports IPv6 by returning only a port number without an IP. Passive mode is the
+(`EPSV`RFC 2428) supports [IPv6](/glossary/) by returning only a port number without an IP. Passive mode is the
 Default in modern clients because it works through NAT and firewalls.
 
 **FTPS (FTP over TLS/SSL)**, RFC 4217
@@ -829,7 +829,7 @@ Algorithm.
 NTP organizes time sources into a stratum hierarchy. Stratum 1 servers are directly synchronized to
 A reference clock (GPS receiver, atomic clock, or radio clock such as WWVB). Stratum 2 servers
 Synchronize to stratum 1 servers, stratum 3 to stratum 2, and so on. The maximum recommended stratum
-is 15; stratum 16 indicates an unsynchronized clock (the `INSYNC` bits are clear in the NTP packet's
+is 15; stratum 16 indicates an unsynchronized clock (the `INSYNC` bits are clear in the NTP [packet](/glossary/)'s
 `LI` field). Each server reports its stratum level, allowing clients to select the best available
 Source.
 
@@ -849,7 +849,7 @@ monotonic time progression.
 
 Unauthenticated NTP is vulnerable to man-in-the-middle attacks where an attacker can shift the
 Target clock arbitrarily. NTP Authentication (RFC 5905 Appendix C) provides message integrity using
-Symmetric key cryptography (MD5 or SHA1-based MAC, though SHA1 is deprecated). Network Time Security
+Symmetric key [cryptography](/glossary/) (MD5 or SHA1-based MAC, though SHA1 is deprecated). Network Time Security
 (NTS, RFC 8915) adds TLS-based key exchange and authenticated encryption to NTP, providing both
 Integrity and authentication without pre-shared symmetric keys. NTS uses a separate TLS handshake
 (on port 443) to establish key material, then uses AEAD (AES-SIV-CMAC-256 or ChaCha20-Poly1305) to
@@ -1018,7 +1018,7 @@ example.com. IN TXT "v=spf1 ip4:192.0.2.0/24 include:_spf.google.com ~all"
 | `include:domain` | Includes the SPF policy of the specified domain recursively.                  |
 | `a`              | Matches if the sender's IP matches an A record of the domain.                 |
 | `mx`             | Matches if the sender's IP matches an MX record of the domain.                |
-| `ip4:cidr`       | Matches if the sender's IP is within the specified IPv4 CIDR range.           |
+| `ip4:cidr`       | Matches if the sender's IP is within the specified [IPv4](/glossary/) CIDR range.           |
 | `ip6:cidr`       | Matches if the sender's IP is within the specified IPv6 CIDR range.           |
 | `ptr`            | Matches if the reverse DNS of the sender resolves to the domain (deprecated). |
 | `exists:domain`  | Matches if the specified domain resolves to any address.                      |

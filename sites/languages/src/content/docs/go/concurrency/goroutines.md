@@ -305,7 +305,7 @@ Use directional channels in function signatures to make the intended usage expli
 1. **Forgetting to close channels.** If the sender does not close the channel, receivers waiting
    with `range` will block forever. Use `defer close(ch)` or close explicitly when done.
 
-2. **Closing a channel twice.** Closing an already-closed channel panics. Track ownership: only the
+2. **Closing a channel twice.** Closing an already-closed channel panics. Track [ownership](/glossary/): only the
    goroutine responsible for sending should close the channel.
 
 3. **Sending on a closed channel.** Sending a value to a closed channel panics. This is a
@@ -318,7 +318,7 @@ Use directional channels in function signatures to make the intended usage expli
    to `sync.RWMutex`, `sync.WaitGroup`, `sync.Cond` and `sync.Pool`. Use pointers.
 
 6. **Using goroutines without synchronization.** Starting a goroutine and not waiting for it or
-   communicating with it via a channel leads to data races. Use `sync.WaitGroup` or channels to
+   communicating with it via a channel leads to [data races](/glossary/). Use `sync.WaitGroup` or channels to
    coordinate.
 
 7. **Deadlock with RWMutex.** A goroutine holding `RLock` cannot upgrade to `Lock` -- it must

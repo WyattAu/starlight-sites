@@ -17,7 +17,7 @@ description: "A rectangular waveguide with dimensions (width) and (height) suppo
 }
 </script>
 
-**History.** Lord Rayleigh derived the modes of hollow conducting cylinders in 1897, forty years before anyone built hardware that needed them: the mathematics waited for the microwave era. The hardware arrived in 1936, when George Southworth's team at Bell Labs and Wilmer Barrow's group at MIT demonstrated practical waveguides independently, with a patent fight to match. Radar in the Second World War turned the theory into an industry almost overnight, and the cavity magnetron of 1940, a resonant-cavity device, gave Allied radar a power density that Axis designs spent the war chasing.
+**History.** Lord Rayleigh derived the modes of hollow conducting cylinders in 1897, forty years before anyone built hardware that needed them: the mathematics waited for the microwave era. The hardware arrived in 1936, when George Southworth's team at Bell Labs and Wilmer Barrow's group at MIT demonstrated practical waveguides independently, with a patent fight to match. Radar in the Second World War turned the theory into an industry almost overnight, and the cavity magnetron of 1940, a resonant-cavity device, gave Allied radar a [power](/glossary/) density that Axis designs spent the war chasing.
 
 **Ponder (attempt the cutoff).** A hollow copper pipe cannot carry DC, and it refuses long wavelengths too. Attempt to find why, from the boundary condition alone: with $E_\text{tangential} = 0$ at every wall, attempt to fit a transverse field pattern across a guide of width $a$, and identify the largest wavelength that can stand.
 
@@ -30,7 +30,7 @@ The tangential condition forces standing transverse structure: a half-sine acros
 </div>
 </details>
 
-**Ponder (attempt the paradox).** The guide's phase velocity exceeds $c$: the field pattern sweeps along the walls faster than light. Attempt to reconcile this before deciding anything is broken: model TE10 as two plane waves bouncing between the walls, and compute what the zigzag does to the two velocities.
+**Ponder (attempt the paradox).** The guide's phase [velocity](/glossary/) exceeds $c$: the field pattern sweeps along the walls faster than light. Attempt to reconcile this before deciding anything is broken: model TE10 as two plane waves bouncing between the walls, and compute what the zigzag does to the two velocities.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -98,7 +98,7 @@ $$
 \langle P \rangle = \frac{ab}{4}E_0^2\frac{\beta}{\omega\mu_0} = \frac{ab}{4Z_{\text{TE}}E_0^2}
 $$
 
-Where $\beta = k$ is the propagation constant and $E_0$ is the peak electric field.
+Where $\beta = k$ is the propagation constant and $E_0$ is the peak [electric field](/glossary/).
 
 ### 9.3 Resonant Cavities
 
@@ -236,7 +236,7 @@ TE$_{101}$ at 9.01 GHz is closest to 10 GHz. Fine-tuning the dimensions or inser
 ## Cross-References
 
 - [Electromagnetic Waves](/3-electromagnetism/electromagnetic-waves/) -- The wave equation and dispersion relation for free-space propagation provide the starting point for waveguide mode analysis.
-- [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- The phase velocity exceeding $c$ in waveguides is consistent with special relativity because only the group velocity carries information.
+- [Special Relativity and Electromagnetism](/3-electromagnetism/special-relativity-and-electromagnetism/) -- The phase velocity exceeding $c$ in waveguides is consistent with [special relativity](/glossary/) because only the group velocity carries information.
 - [Lasers](/4-optics-and-waves/lasers/) -- Laser cavities are optical resonators governed by the same standing-wave and quality-factor principles as microwave cavities.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
@@ -255,7 +255,7 @@ TE$_{101}$ at 9.01 GHz is closest to 10 GHz. Fine-tuning the dimensions or inser
 
 - **Microwave communication:** Rectangular waveguides (e.g., WR-90 for X-band) carry radar signals with low loss, as the confined mode avoids radiation losses.
 - **Particle accelerators:** Resonant cavities (e.g., RF cavities in synchrotrons) accelerate charged particles by sustaining strong oscillating electric fields at precise frequencies.
-- **Microwave ovens:** The magnetron generates microwaves at 2.45 GHz that propagate into the oven cavity, where standing waves heat food.
+- **Microwave ovens:** The magnetron generates microwaves at 2.45 GHz that propagate into the oven cavity, where standing waves [heat](/glossary/) food.
 - **Fibre optics:** Although optical fibres are dielectric waveguides rather than metallic, the same concepts of modes, cutoff, and dispersion apply.
 - **Radar systems:** Waveguide components (bends, twists, directional couplers) route microwave signals between the transmitter, antenna, and receiver with minimal loss.
 

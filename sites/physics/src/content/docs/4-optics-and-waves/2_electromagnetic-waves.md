@@ -28,7 +28,7 @@ From Maxwell's equations, the following properties hold for plane EM waves:
 4. **Dispersion relation:** $\omega = ck$ in vacuum.
 
 **Proof of transversality.** For a plane wave
-$\mathbf{E} = \mathbf{E}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ Gauss's law gives
+$\mathbf{E} = \mathbf{E}_0 e^{i(\mathbf{k}\cdot\mathbf{r} - \omega t)}$ [Gauss's law](/glossary/) gives
 $i\mathbf{k}\cdot\mathbf{E}_0 = 0$ So $\mathbf{k} \perp \mathbf{E}_0$. Similarly From
 $\nabla \cdot \mathbf{B} = 0$: $\mathbf{k} \perp \mathbf{B}_0$. $\blacksquare$
 
@@ -139,10 +139,10 @@ at the front surface.
 
 (c) At normal incidence:
 $R = [(n_1 - n_2)/(n_1 + n_2)]^2 = [(1 - 1.5)/(1 + 1.5)]^2 = (0.5/2.5)^2 = 0.04$. Transmittance:
-$T = 1 - R = 0.96$. The intensity inside the glass is $I_{\mathrm{inside} = 0.96\,I_0}$ But the power
+$T = 1 - R = 0.96$. The intensity inside the glass is $I_{\mathrm{inside} = 0.96\,I_0}$ But the [power](/glossary/)
 per unit area Referenced to the vacuum intensity is
 $I_{\mathrm{inside} = (n_2/n_1)\,T\,I_0 = 1.5 \times 0.96 \times I_0 = 1.44\,I_0}$ If we compare the
-electric field amplitudes squared times the respective impedances.
+[electric field](/glossary/) amplitudes squared times the respective impedances.
 
 </details>
 
@@ -304,7 +304,7 @@ m$^{-1}$.
 
 - **[Diffraction](/4-optics-and-waves/diffraction/)**: Applies the wave nature of electromagnetic radiation to explain bending through apertures, building on the plane wave solutions derived here.
 - **[Polarization](/4-optics-and-waves/polarization/)**: Explores the vector nature of the electric field, including linear, circular, and elliptical polarisation states.
-- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Takes the high-frequency limit of electromagnetic wave propagation, reducing wave equations to ray tracing.
+- **[Geometric Optics](/4-optics-and-waves/geometric-optics/)**: Takes the high-frequency limit of [electromagnetic wave](/glossary/) propagation, reducing wave equations to ray tracing.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)

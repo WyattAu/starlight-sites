@@ -435,7 +435,7 @@ Key differences:
 | Directive | Effect                             | Common Use         |
 | --------- | ---------------------------------- | ------------------ |
 | `require` | Makes macros available             | `require Logger`   |
-| `use`     | Calls `__using__/1` macro          | `use GenServer`    |
+| `use`     | Calls `__using__/1` [macro](/glossary/)          | `use GenServer`    |
 | `import`  | Brings functions/macros into scope | `import Enum`      |
 | `alias`   | Creates short name                 | `alias MyApp.User` |
 
@@ -518,7 +518,7 @@ true
 | Default values                  | Yes                            | No              |
 | Required keys (`@enforce_keys`) | Yes                            | No              |
 | Type check (`%ModuleName{}`)    | Yes                            | No              |
-| Pattern matching specificity    | Yes (specific struct type)     | No              |
+| [Pattern matching](/glossary/) specificity    | Yes (specific struct type)     | No              |
 | Compile-time dispatch           | Yes (protocols)                | No              |
 | Performance                     | Slightly faster for known keys | General purpose |
 

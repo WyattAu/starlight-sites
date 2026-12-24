@@ -52,7 +52,7 @@ public class Counter {
 
 **Fair vs Non-fair locking:**
 
-- **Non-fair (default):** Threads can barge, a newly arriving thread may acquire the lock before a
+- **Non-fair (default):** Threads can barge, a newly arriving [thread](/glossary/) may acquire the lock before a
   waiting thread. Higher throughput because threads do not need to be woken up and immediately put
   back to sleep.
 - **Fair:** Threads acquire the lock in the order they requested it. Lower throughput due to
@@ -387,7 +387,7 @@ Use `volatile` for:
 
 - **Flags and status indicators**, one thread writes, others read (shutdown flags, initialization
   flags).
-- **One-shot publication**, writing a reference to a fully constructed object exactly once.
+- **One-shot publication**, writing a reference to a fully constructed [object](/glossary/) exactly once.
 - **Read-heavy counters** where approximate accuracy is acceptable (use `AtomicInteger` instead if
   exactness is required).
 
@@ -421,7 +421,7 @@ public class SafeCounter {
 ### `ConcurrentHashMap`
 
 The workhorse concurrent map. JDK 8+ uses a lock-free CAS-based approach for most operations, with
-Synchronized blocks only on individual buckets during resize.
+[Synchronized](/glossary/) blocks only on individual buckets during resize.
 
 ```java
 ConcurrentHashMap<String, Long> wordCounts = new ConcurrentHashMap<>();
@@ -457,8 +457,8 @@ And `null` values. This is a deliberate design decision, `null` is ambiguous in 
 
 ### `ConcurrentLinkedQueue`
 
-An unbounded, thread-safe, FIFO queue based on a linked list. Uses lock-free CAS for all operations.
-`ConcurrentLinkedDeque` is the double-ended variant.
+An unbounded, thread-safe, FIFO [queue](/glossary/) based on a linked [list](/glossary/). Uses lock-free CAS for all operations.
+`ConcurrentLinkedDeque` is the [double](/glossary/)-ended variant.
 
 ```java
 ConcurrentLinkedQueue<Task> queue = new ConcurrentLinkedQueue<>();
@@ -489,12 +489,12 @@ listeners.add(newListener);
 ```
 
 :::caution
-Iterator operates on a snapshot and does not reflect modifications made during iteration.
+[Iterator](/glossary/) operates on a snapshot and does not reflect modifications made during iteration.
 :::
 
 ### Blocking Queues
 
-Blocking queues are designed for producer-consumer patterns. `put` blocks when full, `take` blocks
+Blocking queues are designed for producer-[consumer](/glossary/) patterns. `put` blocks when full, `take` blocks
 when empty.
 
 <div class="table-wrap">
@@ -742,7 +742,7 @@ if (deadlockedThreads != null) {
 
 ## Virtual Threads Integration
 
-Project Loom (JDK 21) introduces virtual threads, lightweight threads managed by the JVM, not the
+Project Loom (JDK 21) introduces [virtual threads](/glossary/), lightweight threads managed by the JVM, not the
 OS. Virtual threads make blocking operations cheap, reducing the need for complex asynchronous
 Programming.
 

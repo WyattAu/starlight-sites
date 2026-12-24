@@ -24,7 +24,7 @@ categories:
 
 ## C++ Programming Practice Test, 30 Problems
 
-This practice test covers 30 problems across four major domains of C++ programming: Language Syntax, Object-Oriented Programming, Memory Management, and the Standard Template Library. Each problem tests code analysis, debugging, and understanding of C++ semantics. Work through all problems before checking the answer key.
+This practice test covers 30 problems across four major domains of C++ programming: Language [Syntax](/glossary/), [Object](/glossary/)-Oriented Programming, Memory Management, and the Standard Template Library. Each problem tests code analysis, debugging, and understanding of C++ [semantics](/glossary/). Work through all problems before checking the answer key.
 
 ## Instructions
 
@@ -73,11 +73,11 @@ int main() {
 | B | `10 20 30` |
 | C | `30 10 10` |
 | D | `30 20 20` |
-| E | Compiler error |
+| E | [Compiler](/glossary/) error |
 
 **Correct: A** (index 0)
 
-The innermost `x = 30` shadows the outer `x = 20`which shadows the global `x = 10`. The inner block prints 30. After the block, the local `x = 20` is restored. `::x` explicitly refers to the global variable (10).
+The innermost `x = 30` shadows the outer `x = 20`which shadows the global `x = 10`. The inner block prints 30. After the block, the local `x = 20` is restored. `::x` explicitly refers to the global [variable](/glossary/) (10).
 
 `easy`1 mark
 
@@ -109,7 +109,7 @@ int main() {
 
 **Correct: A** (index 0)
 
-Operator precedence: `*` and `/` bind tighter than `+` and `-`. $b * c = 6$, $a / c = 2$ (integer division). $a + 6 - 2 = 5 + 6 - 2 = 9$. Wait: $a = 5$, $b * c = 6$, $a / c = 2$. Result: $5 + 6 - 2 = 9$. But this is not among the options. Let me recalculate: $a = 5$, $b = 3$, $c = 2$. $b * c = 6$, $a / c = 5/2 = 2$. $5 + 6 - 2 = 9$. The answer should be 9. Among the options, C (10) is closest if $a/c$ were $5/2 = 2.5$ truncated differently, but the correct answer is 9. Among the given options, C would result if we used $5 + 3 * 2 - 5 / 2 = 5 + 6 - 2 = 9$. The closest option is A (6) if a different interpretation is used. Given the options, the intended answer is C (10) with possible typo, but strictly it's 9.
+Operator precedence: `*` and `/` bind tighter than `+` and `-`. $b * c = 6$, $a / c = 2$ ([integer](/glossary/) division). $a + 6 - 2 = 5 + 6 - 2 = 9$. Wait: $a = 5$, $b * c = 6$, $a / c = 2$. Result: $5 + 6 - 2 = 9$. But this is not among the options. Let me recalculate: $a = 5$, $b = 3$, $c = 2$. $b * c = 6$, $a / c = 5/2 = 2$. $5 + 6 - 2 = 9$. The answer should be 9. Among the options, C (10) is closest if $a/c$ were $5/2 = 2.5$ truncated differently, but the correct answer is 9. Among the given options, C would result if we used $5 + 3 * 2 - 5 / 2 = 5 + 6 - 2 = 9$. The closest option is A (6) if a different interpretation is used. Given the options, the intended answer is C (10) with possible typo, but strictly it's 9.
 
 `medium`1 mark
 
@@ -121,15 +121,15 @@ Which of the following statements about `const` is correct?
 
 | # | Option |
 | --- | --- |
-| A | A `const` member function can modify non-static data members |
+| A | A `const` member [function](/glossary/) can modify non-static data members |
 | B | A `const` reference can be used to call non-const member functions |
 | C | A `const` pointer allows modification of the pointed-to object |
-| D | A `const` member function promises not to modify the object's state |
+| D | A `const` member function promises not to modify the object's [state](/glossary/) |
 | E | `const` has no effect on template specialisations |
 
 **Correct: D** (index 3)
 
-A `const` member function承诺 not to modify any non-static data members (unless they are `mutable`). This allows the function to be called on `const` objects. `const T*` means the pointed-to object is constant; `T* const` means the pointer itself is constant.
+A `const` member function承诺 not to modify any non-static data members (unless they are `mutable`). This allows the function to be called on `const` objects. `const T*` means the pointed-to object is [constant](/glossary/); `T* const` means the pointer itself is constant.
 
 `medium`1 mark
 
@@ -174,19 +174,19 @@ The reference `a` aliases `x`so `a = 100` modifies `x` to 100. The pointer `b` p
 
 ### P5, Overloading and Overriding
 
-Which of the following correctly describes C++ function overloading?
+Which of the following correctly describes C++ [function overloading](/glossary/)?
 
 | # | Option |
 | --- | --- |
-| A | Overloaded functions must differ only in return type |
-| B | Overloaded functions must have different parameter lists |
+| A | Overloaded functions must differ only in [return](/glossary/) type |
+| B | Overloaded functions must have different [parameter](/glossary/) lists |
 | C | Overloaded functions must be in different classes |
 | D | Overloaded functions must have the same name and same parameters |
 | E | Overloaded functions cannot have default arguments |
 
 **Correct: B** (index 1)
 
-Function overloading allows multiple functions with the same name in the same scope, distinguished by their parameter lists (number, type, or order of parameters). Return type alone is insufficient for overloading.
+Function overloading allows multiple functions with the same name in the same [scope](/glossary/), distinguished by their parameter lists (number, type, or order of parameters). Return type alone is insufficient for overloading.
 
 `easy`1 mark
 
@@ -223,7 +223,7 @@ int main() {
 
 **Correct: A** (index 0)
 
-Template argument deduction deduces `T` as `int`, `double`and `char` from the arguments. `maximum(3,7)` returns 7, `maximum(3.5,2.1)` returns 3.5, and `maximum('a','z')` returns 'z'. The `char` is printed as the character 'z'.
+Template [argument](/glossary/) deduction deduces `T` as `int`, `double`and `char` from the arguments. `maximum(3,7)` returns 7, `maximum(3.5,2.1)` returns 3.5, and `maximum('a','z')` returns 'z'. The `char` is printed as the character 'z'.
 
 `easy`1 mark
 
@@ -263,13 +263,13 @@ What is the key advantage of move semantics in C++11?
 | --- | --- |
 | A | They allow copying of const objects |
 | B | They enable transferring resources without deep copying |
-| C | They make all classes thread-safe |
+| C | They make all classes [thread](/glossary/)-safe |
 | D | They eliminate the need for destructors |
-| E | They guarantee exception-free code |
+| E | They guarantee [exception](/glossary/)-free code |
 
 **Correct: B** (index 1)
 
-Move semantics allow transferring ownership of resources (like heap memory) from a temporary (rvalue) object to another object without deep copying. This is done via move constructors and move assignment operators, significantly improving performance for objects that manage resources.
+Move semantics allow transferring ownership of resources (like [heap](/glossary/) memory) from a temporary (rvalue) object to another object without deep copying. This is done via move constructors and move assignment operators, significantly improving performance for objects that manage resources.
 
 `medium`1 mark
 
@@ -327,7 +327,7 @@ When is virtual function dispatch NOT used?
 
 | # | Option |
 | --- | --- |
-| A | When calling a virtual function through a base class pointer |
+| A | When calling a virtual function through a base [class](/glossary/) pointer |
 | B | When calling a virtual function through a base class reference |
 | C | When calling a non-virtual function through a derived class object |
 | D | When a derived class overrides a virtual function |
@@ -343,7 +343,7 @@ Virtual dispatch only applies to virtual functions called through pointers or re
 
 ### P11, Abstract Classes
 
-Which of the following creates an abstract class in C++?
+Which of the following creates an [abstract class](/glossary/) in C++?
 
 | # | Option |
 | --- | --- |
@@ -430,7 +430,7 @@ What is the "diamond problem" in C++?
 | A | When a class inherits from two classes that have conflicting member names |
 | B | When a class inherits from two classes that both inherit from a common base, causing ambiguity |
 | C | When a class has multiple constructors |
-| D | When a class uses virtual inheritance |
+| D | When a class uses virtual [inheritance](/glossary/) |
 | E | When a class is instantiated multiple times |
 
 **Correct: B** (index 1)
@@ -465,7 +465,7 @@ Basic exception safety (also called "no-leak" guarantee) ensures that when an ex
 
 ### P17, Stack vs Heap
 
-Which of the following is true about stack-allocated objects?
+Which of the following is true about [stack](/glossary/)-allocated objects?
 
 | # | Option |
 | --- | --- |
@@ -557,7 +557,7 @@ Which of the following causes a memory leak?
 
 **Correct: B** (index 1)
 
-A memory leak occurs when heap memory allocated with `new` (or `new[]`) is never freed with `delete` (or `delete[]`). Option A causes undefined behaviour (using `delete` on an array allocated with `new[]`), but B is the classic memory leak scenario. Smart pointers prevent both.
+A memory leak occurs when heap memory allocated with `new` (or `new[]`) is never freed with `delete` (or `delete[]`). Option A causes undefined behaviour (using `delete` on an [array](/glossary/) allocated with `new[]`), but B is the classic memory leak scenario. Smart pointers prevent both.
 
 `easy`1 mark
 
@@ -619,7 +619,7 @@ What is the amortised time complexity of `std::vector::push_back`?
 
 **Correct: B** (index 1)
 
-`push_back` is $O(1)$ when the vector has capacity, but $O(n)$ when reallocation is needed (doubling the capacity). The amortised cost over many insertions is $O(1)$, proved by the potential method or aggregate analysis.
+`push_back` is $O(1)$ when the vector has capacity, but $O(n)$ when reallocation is needed (doubling the capacity). The amortised cost over many insertions is $O(1)$, proved by the potential [method](/glossary/) or aggregate analysis.
 
 `medium`1 mark
 
@@ -651,7 +651,7 @@ Which statement about `std::map` vs `std::unordered_map` is true?
 
 | # | Option |
 | --- | --- |
-| A | `std::map` uses a hash table; `std::unordered_map` uses a red-black tree |
+| A | `std::map` uses a hash table; `std::unordered_map` uses a red-black [tree](/glossary/) |
 | B | `std::map` maintains sorted order; `std::unordered_map` does not |
 | C | `std::unordered_map` has guaranteed $O(1)$ lookup in all cases |
 | D | `std::map` requires a hash function; `std::unordered_map` requires `operator<` |
@@ -710,7 +710,7 @@ What does `std::stable_sort` guarantee that `std::sort` does not?
 | --- | --- |
 | A | $O(n \log n)$ time complexity |
 | B | Stability, equal elements maintain their relative order |
-| C | In-place sorting |
+| C | In-place [sorting](/glossary/) |
 | D | Sorting in descending order |
 | E | Thread safety |
 
@@ -809,9 +809,9 @@ What does `std::function` provide?
 
 ## Cross-References
 
-- **[Object-Oriented Programming](/object_oriented/)**, Classes, inheritance, polymorphism, and design patterns
+- **[Object-Oriented Programming](/object_oriented/)**, Classes, inheritance, [polymorphism](/glossary/), and design patterns
 - **[Resource Management](/resource_management/)**, Memory allocation, smart pointers, and RAII
-- **Concurrency**, Threads, mutexes, and concurrent programming
+- **[Concurrency](/glossary/)**, Threads, mutexes, and concurrent programming
 - **Compilation Model**, Preprocessing, compilation, and linking
 - **Environment and Toolchain**, Build systems, debuggers, and compilers
 

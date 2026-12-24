@@ -20,9 +20,9 @@ description: "The biological level of analysis (BLOA) examines the physiological
 The biological level of analysis (BLOA) examines the physiological bases of behaviour, including the
 role of the brain, neurotransmitters, hormones, and genetics. It is rooted in the principle that
 behaviour can be explained in terms of biological structures and processes, and that animal research
-can provide insight into human behaviour. The BLOA is one of three core levels of analysis assessed
+can provide insight into human behaviour. The BLOA is one of three [core](/glossary/) levels of analysis assessed
 on Paper 1 and provides the foundation for understanding biomedical approaches to treatment in
-abnormal psychology.
+abnormal [psychology](/glossary/).
 
 Within the IB Psychology framework, the three levels of analysis -- biological, cognitive, and
 sociocultural -- are designed to be complementary rather than competing. The BLOA explains the

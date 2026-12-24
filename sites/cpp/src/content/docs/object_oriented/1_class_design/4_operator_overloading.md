@@ -23,7 +23,7 @@ categories:
 
 C++ allows user-defined types to overload most operators, enabling natural syntax for custom types.
 This section covers the rules for overloading, member vs non-member design, and patterns for common
-Operators including subscript, function call, and increment/decrement.
+Operators including subscript, [function](/glossary/) call, and increment/decrement.
 
 ## 4.1 Rules for Operator Overloading [N4950 S14.5]
 
@@ -33,7 +33,7 @@ by the operator symbol. The following constraints apply [N4950 S14.5.1]:
 - You cannot invent new operators (`operator**` is ill-formed).
 - You cannot change the arity, precedence, or associativity of an operator.
 - The operators `.`, `.*`, `::`, `?:` and `sizeof` cannot be overloaded.
-- At least one operand must be of class or enumeration type [N4950 S14.5.1].
+- At least one operand must be of [class](/glossary/) or enumeration type [N4950 S14.5.1].
 - `operator()`, `operator[]`, `operator->` and `operator->*` must be non-static member functions [N4950
   S14.5.4].
 
@@ -64,7 +64,7 @@ The following operators may be overloaded [N4950 S14.5]:
 The following operators cannot be overloaded under any circumstances [N4950 S14.5.1]:
 
 - `.` (member access)
-- `.*` (member pointer access) -- note: `operator->*` **is** overloadable
+- `.*` (member [pointer](/glossary/) access) -- note: `operator->*` **is** overloadable
 - `::` (scope resolution)
 - `?:` (ternary conditional)
 - `sizeof` / `sizeof...` (size of type/pack)
@@ -75,13 +75,13 @@ The following operators cannot be overloaded under any circumstances [N4950 S14.
 
 For **binary operators**, the choice between member and non-member affects implicit conversions:
 
-- **Member function**: The left operand must be of the class type (or a reference to it). Implicit
+- **Member function**: The left operand must be of the class type (or a [reference](/glossary/) to it). Implicit
   conversions are only applied to the right operand.
 - **Non-member function**: Both operands participate in implicit conversions.
 
 ### Proof: Why Symmetric Operators Should Be Non-Member
 
-Consider a class `Int` with an `explicit` constructor and a member `operator+`:
+Consider a class `Int` with an `explicit` [constructor](/glossary/) and a member `operator+`:
 
 $$
 \mathrm{For  \texttt{a + b} \mathrm{ where the left operand is not of class type:}}
@@ -135,7 +135,7 @@ int main() {
 | Operator                                    | Recommended Form  | Reason                                             |
 | ------------------------------------------- | ----------------- | -------------------------------------------------- |
 | Binary arithmetic (`+``-``*``/`)            | Non-member friend | Symmetric implicit conversions on both operands    |
-| Compound assignment (`+=``-=`Etc.)          | Member            | Modifies `*this`; left operand must be the object  |
+| Compound assignment (`+=``-=`Etc.)          | Member            | Modifies `*this`; left operand must be the [object](/glossary/)  |
 | Comparison (`==``!=``\&lt;`Etc.)            | Non-member friend | Symmetric; both operands may need conversion       |
 | `operator\&lt;\&lt;` / `operator\&gt;\&gt;` | Non-member        | Left operand is `std::ostream`/`std::istream`      |
 | `operator[]`                                | Member            | Must be non-static member [N4950 S14.5.4]          |
@@ -261,7 +261,7 @@ int main() {
 ## 4.4 Subscript Operator: Const and Non-Const Overloads
 
 The subscript operator should be overloaded in two versions -- a `const` version returning by value
-or const reference, and a non-const version returning a non-const reference -- so that the operator
+or [const](/glossary/) reference, and a non-const version returning a non-const reference -- so that the operator
 Works correctly on both const and non-const objects.
 
 ```cpp
@@ -315,7 +315,7 @@ int main() {
 
 The function call operator `operator()` allows an object to be invoked like a function. Such objects
 are called **function objects** or **functors**. Lambda closures are the most common example: the
-Compiler generates an unnamed class type with an `operator()` [N4950 S7.5.5].
+[Compiler](/glossary/) generates an unnamed class type with an `operator()` [N4950 S7.5.5].
 
 ```cpp
 #include <algorithm>
@@ -624,7 +624,7 @@ are deeply intertwined with operator overloading [N4950 S11.4.7]:
 
 If you define **any** of the following, you should define **all five**:
 
-1. Destructor
+1. [Destructor](/glossary/)
 2. Copy constructor
 3. Copy assignment operator
 4. Move constructor
@@ -763,7 +763,7 @@ and an implicit conversion operator, overload resolution can become ambiguous. M
 `explicit` to resolve the ambiguity.
 
 **5. Forgetting to return `*this` from compound assignment:** `operator+=`, `operator-=`. Etc. Must
-Return `*this` by reference. Forgetting the return statement causes the operators to return `void`
+Return `*this` by reference. Forgetting the [return statement](/glossary/) causes the operators to return `void`
 Breaking chaining (`a += b += c` fails).
 
 **6. Overloading comma operator:** While technically possible, overloading `operator,` changes the

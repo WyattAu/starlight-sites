@@ -5,7 +5,7 @@ description: "This section covers resource management concepts, definitions, and
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers computational thinking, data structures, algorithms, and systems. The [Computer Science](/glossary/) section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Resource Management
 
@@ -17,7 +17,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Learning Objectives
 
-- Understand the core principles and definitions covered in this section
+- Understand the [core](/glossary/) principles and definitions covered in this section
 - Apply key concepts to solve problems and answer exam-style questions
 - Connect this material to prerequisite topics and related sections
 

@@ -23,7 +23,7 @@ categories:
 
 Type traits provide compile-time type introspection and transformation, forming the foundation of
 Generic programming in C++. Combined with techniques like SFINAE, tag dispatch, `if constexpr`And
-the upcoming C++26 static reflection, they enable type-safe compile-time polymorphism with zero
+the upcoming C++26 static reflection, they enable type-safe compile-time [polymorphism](/glossary/) with zero
 Runtime overhead.
 
 ## The `<type_traits>` Header
@@ -78,8 +78,8 @@ int main() {
 ## `std::enable_if` and SFINAE
 
 **SFINAE** (Substitution Failure Is Not An Error) [N4950 §13.8.3] means that when substituting
-Deduced template arguments into the function type causes a failure, the function is removed From the
-overload set rather than causing a compilation error.
+Deduced template arguments into the [function](/glossary/) type causes a failure, the function is removed From the
+overload set rather than causing a [compilation](/glossary/) error.
 
 `std::enable_if<Condition, Type = void>` [N4950 §20.15.8] is the classic SFINAE tool: if `Condition`
 Is true, it provides the nested type `type` (defaults to `void`); otherwise, no `type` member
@@ -433,7 +433,7 @@ Beyond the basic `std::is_*` traits, several advanced traits are essential for g
 | ----------------------------- | ------------------------------------------------------------------------------------ |
 | `std::conditional_t<B, T, F>` | `T` if `B` is true, `F` otherwise [§20.15.8]                                         |
 | `std::type_identity_t<T>`     | `T` --- used to prevent deduction [§20.15.8]                                         |
-| `std::decay_t<T>`             | Applies array-to-pointer, function-to-pointer, and cv-qualifier removal [§20.15.7.2] |
+| `std::decay_t<T>`             | Applies [array](/glossary/)-to-[pointer](/glossary/), function-to-pointer, and cv-qualifier removal [§20.15.7.2] |
 
 </div>
 
@@ -522,7 +522,7 @@ int main() {
 ## `std::index_sequence` and `std::index_sequence_for`
 
 `std::index_sequence` [N4950 §20.15.9] is a compile-time sequence of integer indices represented as
-A type. It is the primary mechanism for "unrolling" variadic templates and tuples. The key utilities
+A type. It is the primary mechanism for "unrolling" [variadic templates](/glossary/) and tuples. The key utilities
 are:
 
 <div class="table-wrap">
@@ -781,7 +781,7 @@ Utility that unpacks a tuple as arguments to a callable. It is implemented using
 ### `std::meta::info` and `std::meta::value` (C++26)
 
 C++26 introduces **static reflection** through the `<meta>` header [P2996R9], which provides the
-Ability to inspect types, functions, and class members at compile time. The core types are:
+Ability to inspect types, functions, and [class](/glossary/) members at compile time. The core types are:
 
 <div class="table-wrap">
 
@@ -803,7 +803,7 @@ The key operations include:
 
 :::caution
 Finalized. The examples below follow the direction of P2996R9, which is the leading proposal.
-Compiler support may vary. Check the latest compiler documentation for current support.
+[Compiler](/glossary/) support may vary. Check the latest compiler documentation for current support.
 :::
 
 ### Code Example: Aggregate Introspection Pattern
@@ -974,7 +974,7 @@ Introspected).
 
 ## Intuition
 
-Type traits are the eyes of the compiler, they let the template machinery ask questions about types at compile time. `std::is_same` checks if two types are identical, like asking "are these twins?" `std::is_base_of` checks inheritance relationships, like asking "is this person a descendant of that one?" Conditional types are compile-time if-else statements that select different types based on traits. SFINAE is the compiler's way of gracefully saying "I cannot do this" without halting compilation, like a restaurant that silently removes dishes from the menu when ingredients run out, rather than refusing to serve you entirely. Concepts are the modern, readable version of SFINAE constraints.
+Type traits are the eyes of the compiler, they let the template machinery ask questions about types at compile time. `std::is_same` checks if two types are identical, like asking "are these twins?" `std::is_base_of` checks [inheritance](/glossary/) relationships, like asking "is this person a descendant of that one?" Conditional types are compile-time if-else statements that select different types based on traits. SFINAE is the compiler's way of gracefully saying "I cannot do this" without halting compilation, like a restaurant that silently removes dishes from the menu when ingredients run out, rather than refusing to serve you entirely. Concepts are the modern, readable version of SFINAE constraints.
 
 ## Common Pitfalls
 
@@ -983,7 +983,7 @@ Type traits are the eyes of the compiler, they let the template machinery ask qu
 2. Writing pseudocode that is too language-specific rather than using standard algorithmic
    constructs.
 
-3. Confusing an algorithm with a program. An algorithm is a step-by-step procedure, not its
+3. Confusing an [algorithm](/glossary/) with a program. An algorithm is a step-by-step procedure, not its
    implementation in code.
 
 4. Mixing up Big O, Big $\Omega$, and Big $\Theta$ notation. Big O is an upper bound, not

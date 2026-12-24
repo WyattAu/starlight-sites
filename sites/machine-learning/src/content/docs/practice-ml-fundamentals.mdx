@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## ML Fundamentals Practice
 
-15 practice questions covering supervised and unsupervised learning, bias-variance tradeoff, cross-validation, gradient descent, overfitting, and feature engineering.
+15 practice questions covering supervised and [unsupervised learning](/glossary/), [bias](/glossary/)-variance tradeoff, [cross-validation](/glossary/), [gradient descent](/glossary/), overfitting, and [feature](/glossary/) engineering.
 
 ---
 
 ### Supervised vs. Unsupervised Learning
 
-**Question 1.** Which of the following is an example of a supervised learning task?
+**Question 1.** Which of the following is an example of a [supervised learning](/glossary/) task?
 
 (A) Clustering customer segments from purchase data
 (B) Predicting house prices from features such as square footage and location
@@ -23,26 +23,26 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** Supervised learning requires labeled training data where both inputs and target outputs are provided. Predicting house prices uses historical data with known prices (labels) to learn a mapping from features to values. Clustering, PCA, and association rule mining are unsupervised methods that discover structure without labeled targets.
+**Explanation:** Supervised learning requires labeled [training data](/glossary/) where both inputs and target outputs are provided. Predicting house prices uses historical data with known prices (labels) to learn a mapping from features to values. Clustering, PCA, and association rule mining are unsupervised methods that discover structure without labeled targets.
 
 ---
 
-**Question 2.** K-means clustering is an example of:
+**Question 2.** [K-means clustering](/glossary/) is an example of:
 
 (A) Supervised classification
 (B) Unsupervised learning
-(C) Semi-supervised learning
-(D) Reinforcement learning
+(C) [Semi-supervised learning](/glossary/)
+(D) [Reinforcement learning](/glossary/)
 
 **Correct Answer:** (B)
 
-**Explanation:** K-means partitions data into k clusters by minimizing within-cluster variance. It operates on unlabeled data and discovers natural groupings based on feature similarity. No target labels are provided or used during training. This makes it a fundamental unsupervised learning algorithm.
+**Explanation:** K-means partitions data into k clusters by minimizing within-cluster variance. It operates on unlabeled data and discovers natural groupings based on feature similarity. No target labels are provided or used during training. This makes it a fundamental unsupervised learning [algorithm](/glossary/).
 
 ---
 
 ### Bias-Variance Tradeoff
 
-**Question 3.** A model that performs well on training data but poorly on unseen test data most likely suffers from:
+**Question 3.** A [model](/glossary/) that performs well on training data but poorly on unseen [test data](/glossary/) most likely suffers from:
 
 (A) High bias and high variance
 (B) High bias and low variance
@@ -87,7 +87,7 @@ sidebar_position: 50
 
 (A) The dataset is very large
 (B) The dataset has a severe class imbalance
-(C) The model requires hyperparameter tuning
+(C) The model requires [hyperparameter](/glossary/) tuning
 (D) The features are highly correlated
 
 **Correct Answer:** (B)
@@ -98,12 +98,12 @@ sidebar_position: 50
 
 ### Gradient Descent
 
-**Question 7.** In gradient descent, the learning rate determines:
+**Question 7.** In gradient descent, the [learning rate](/glossary/) determines:
 
 (A) The number of training iterations
 (B) The step size for updating model parameters in the direction of the negative gradient
-(C) The batch size used for each parameter update
-(D) The regularization strength applied to the loss function
+(C) The [batch](/glossary/) size used for each [parameter](/glossary/) update
+(D) The [regularization](/glossary/) strength applied to the [loss function](/glossary/)
 
 **Correct Answer:** (B)
 
@@ -135,16 +135,16 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** L2 regularization adds a penalty term proportional to the sum of squared weights to the loss function, penalizing large weight values. This encourages the model to use smaller, more distributed weights, reducing the tendency to overfit to noise. Unlike L1 regularization, L2 does not produce sparse solutions.
+**Explanation:** L2 regularization adds a penalty term proportional to the sum of squared weights to the loss function, penalizing large [weight](/glossary/) values. This encourages the model to use smaller, more distributed weights, reducing the tendency to overfit to noise. Unlike L1 regularization, L2 does not produce sparse solutions.
 
 ---
 
-**Question 10.** Early stopping prevents overfitting by:
+**Question 10.** [Early stopping](/glossary/) prevents overfitting by:
 
 (A) Limiting the number of input features
 (B) Terminating training when validation performance stops improving
-(C) Reducing the learning rate to zero after each epoch
-(D) Removing the last layer of a neural network
+(C) Reducing the learning rate to zero after each [epoch](/glossary/)
+(D) Removing the last [layer](/glossary/) of a [neural network](/glossary/)
 
 **Correct Answer:** (B)
 
@@ -158,7 +158,7 @@ sidebar_position: 50
 
 (A) Decision trees and random forests
 (B) Gradient descent-based algorithms and distance-based models
-(C) Naive Bayes classifiers
+(C) [Naive Bayes](/glossary/) classifiers
 (D) Rule-based systems
 
 **Correct Answer:** (B)
@@ -184,14 +184,14 @@ sidebar_position: 50
 
 **Question 13.** For a binary classification problem with 95 percent negative and 5 percent positive examples, which metric is most informative?
 
-(A) Accuracy
-(B) F1 score
-(C) Area under the ROC curve (AUC-ROC)
+(A) [Accuracy](/glossary/)
+(B) [F1 score](/glossary/)
+(C) Area under the [ROC curve](/glossary/) (AUC-ROC)
 (D) Mean squared error
 
 **Correct Answer:** (B)
 
-**Explanation:** With severe class imbalance, accuracy is misleading because a model that predicts all negatives achieves 95 percent accuracy. The F1 score, the harmonic mean of precision and recall, captures both false positives and false negatives and is more informative for imbalanced problems. AUC-ROC is also useful but can be overly optimistic with extreme imbalance. Mean squared error is a regression metric, not applicable to classification.
+**Explanation:** With severe class imbalance, accuracy is misleading because a model that predicts all negatives achieves 95 percent accuracy. The F1 score, the harmonic mean of [precision](/glossary/) and recall, captures both false positives and false negatives and is more informative for imbalanced problems. AUC-ROC is also useful but can be overly optimistic with extreme imbalance. Mean squared error is a regression metric, not applicable to classification.
 
 ---
 
@@ -204,7 +204,7 @@ sidebar_position: 50
 
 **Correct Answer:** (A)
 
-**Explanation:** Precision equals true positives divided by (true positives plus false positives). It answers: of all instances the model labeled positive, how many were actually positive? High precision means few false positives. Recall (sensitivity) equals true positives divided by (true positives plus false negatives) and answers: of all actual positives, how many did the model find? The F1 score balances both.
+**Explanation:** Precision equals true positives divided by (true positives plus false positives). It answers: of all instances the model labeled positive, how many were actually positive? High precision means few false positives. [Recall (sensitivity)](/glossary/) equals true positives divided by (true positives plus false negatives) and answers: of all actual positives, how many did the model find? The F1 score balances both.
 
 ---
 
@@ -221,7 +221,7 @@ sidebar_position: 50
 
 ## Intuition
 
-**ML fundamentals connect theory to practice:** Understanding linear regression, decision trees, and neural networks from first principles enables you to choose the right model for the right problem and diagnose when things go wrong.
+**ML fundamentals connect theory to practice:** Understanding [linear regression](/glossary/), decision trees, and neural networks from first principles enables you to choose the right model for the right problem and diagnose when things go wrong.
 
 **Why it matters:** ML skills are increasingly required across all technical disciplines, from biology to finance to engineering.
 

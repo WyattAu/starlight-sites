@@ -195,7 +195,7 @@ To assess how useful a source is for a specific enquiry:
    how it answers the question. Always link evidence back to the argument.
 2. **Taking sources at face value**. Accepting a source's claims without considering provenance,
    purpose, or context. Every source has a perspective; your job is to identify and evaluate it.
-3. **Ignoring historiography**. Presenting a single narrative as fact without acknowledging that
+3. **Ignoring [historiography](/glossary/)**. Presenting a single narrative as fact without acknowledging that
    historians disagree. Examiners reward engagement with different interpretations.
 
 ## Worked Examples

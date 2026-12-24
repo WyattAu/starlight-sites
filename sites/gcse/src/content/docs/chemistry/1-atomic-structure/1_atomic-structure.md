@@ -22,15 +22,15 @@ categories:
 
 ## Intuition
 
-Chemistry starts with atoms, **the smallest units of an element that retain its properties**. Everything around you (air, water, your body) is made of atoms bonded together. The key insight is that an atom's behaviour is determined almost entirely by its electrons, especially the outermost (valence) electrons. Elements in the same group of the periodic table share the same number of valence electrons, which is why they react in similar ways.
+Chemistry starts with atoms, **the smallest units of an [element](/glossary/) that retain its properties**. Everything around you (air, water, your body) is made of atoms bonded together. The key insight is that an [atom](/glossary/)'s behaviour is determined almost entirely by its electrons, especially the outermost (valence) electrons. Elements in the same group of the [periodic table](/glossary/) share the same number of valence electrons, which is why they react in similar ways.
 
 **Why electron configuration matters:** The arrangement of electrons in energy levels (shells) determines how an atom bonds, what reactions it undergoes, and what properties the element has. A full outer shell (noble gases) means the atom is stable and unreactive. An almost-full or almost-empty outer shell means the atom is highly reactive, it wants to gain or lose electrons to reach stability.
 
-**Isotopes intuition:** Isotopes are atoms of the same element with different numbers of neutrons. Since neutrons don't affect chemical behaviour, isotopes of an element have identical chemical properties. The difference shows up in nuclear stability (some isotopes are radioactive) and in mass (heavier isotopes are used in nuclear power and medical imaging).
+**Isotopes intuition:** Isotopes are atoms of the same element with different numbers of neutrons. Since neutrons don't affect chemical behaviour, isotopes of an element have identical chemical properties. The difference shows up in nuclear stability (some isotopes are radioactive) and in [mass](/glossary/) (heavier isotopes are used in nuclear power and medical imaging).
 
 ## Atomic Structure
 
-> **Info:** Board Coverage AQA Paper 1 | Edexcel Paper 1 | OCR A Gateway C1 | WJEC C1
+> **Info:** Board Coverage AQA [Paper](/glossary/) 1 | Edexcel Paper 1 | OCR A Gateway C1 | WJEC C1
 >
 ## 1. The Atom
 
@@ -43,14 +43,14 @@ Consists of three subatomic particles:
 
 | Particle | Relative Mass            | Relative Charge | Location        |
 | -------- | ------------------------ | --------------- | --------------- |
-| Proton   | 1                        | +1              | Nucleus         |
+| Proton   | 1                        | +1              | [Nucleus](/glossary/)         |
 | Neutron  | 1                        | 0               | Nucleus         |
 | Electron | $\approx \frac{1}{1836}$ | -1              | Electron shells |
 
 </div>
 
 The mass of an atom is concentrated almost entirely in the nucleus. The nucleus occupies a tiny
-Fraction of the atomic volume -- roughly one part in $10^{12}$ to $10^{15}$ of the total volume.
+Fraction of the atomic [volume](/glossary/) -- roughly one part in $10^{12}$ to $10^{15}$ of the total volume.
 This means that atoms are overwhelmingly empty space, a fact with profound consequences for how we
 understand scattering experiments and the behaviour of matter.
 
@@ -133,10 +133,10 @@ Implies a concentrated, massive, positively charged core -- the nucleus.
 <details>
 <summary>Quantitative intuition for the Rutherford experiment</summary>
 
-The fraction of alpha particles scattered through an angle greater than $\theta$ is proportional to
+The fraction of alpha particles scattered through an [angle](/glossary/) greater than $\theta$ is proportional to
 $\left(\frac{Z_1 Z_2 e^2}{4 E}\right)^2 \cot^2\!\left(\frac{\theta}{2}\right)$ Where $Z_1$ and $Z_2$
 are the atomic numbers of the alpha particle and gold nucleus, $e$ is the elementary charge, And $E$
-is the kinetic energy of the alpha particle. This shows that large-angle scattering is Extremely
+is the [kinetic energy](/glossary/) of the alpha particle. This shows that large-angle scattering is Extremely
 rare -- consistent with a tiny nucleus.
 
 </details>
@@ -169,7 +169,7 @@ Electrons, and all three isotopes have the same electron configuration ($2, 4$).
 Isotopes of the same element have:
 
 - The **same** chemical properties (same electron configuration)
-- **Different** physical properties (different mass, different density)
+- **Different** physical properties (different mass, different [density](/glossary/))
 
 **Radioactive isotopes** have unstable nuclei and decay over time, emitting radiation. Radioactive
 Decay is a nuclear process, not a chemical one, so it is unaffected by temperature, pressure, or
@@ -393,14 +393,14 @@ And group 7 non-metals readily gain one electron (high electron affinity, high r
 
 ### 4.1 Definition
 
-The **relative atomic mass** ($A_r$) of an element is the weighted mean mass of an atom of the
+The **relative atomic mass** ($A_r$) of an element is the weighted [mean](/glossary/) mass of an atom of the
 element relative to 1/12 the mass of a carbon-12 atom.
 
 $$
 A_r = \frac{\sum (\mathrm{isotope mass \times \mathrm{abundance)}{\sum \mathrm{abundance}
 $$
 
-The word "weighted" is crucial. Relative atomic mass is not a simple average; it accounts for the
+The word "weighted" is crucial. Relative atomic mass is not a simple [average](/glossary/); it accounts for the
 fact that some isotopes are much more abundant than others. A rare but heavy isotope contributes
 less to the average than a common but lighter one.
 
@@ -496,7 +496,7 @@ $A_r
 
 Groups 1 and 2 are the s-block. Groups 13--18 are the p-block. The transition metals (the central
 Block) are the d-block. At GCSE, you need not use this terminology, but recognising the pattern
-Helps to explain why transition metals have variable oxidation states.
+Helps to explain why transition metals have [variable](/glossary/) oxidation states.
 
 ### 5.3 Group 1: The Alkali Metals
 
@@ -576,7 +576,7 @@ $$
 \mathrm{Cl_2} + 2\mathrm{KBr} \to 2\mathrm{KCl} + \mathrm{Br_2}
 $$
 
-Chlorine displaces bromine from potassium bromide solution (chlorine is more reactive).
+Chlorine displaces bromine from potassium bromide [solution](/glossary/) (chlorine is more reactive).
 
 Bromine cannot displace chlorine: $\mathrm{Br_2} + 2\mathrm{KCl \to}$ no reaction.
 
@@ -605,7 +605,7 @@ chlorine cannot displace fluorine: $\mathrm{Cl_2} + 2\mathrm{KF \to}$ no reactio
 - Boiling point increases down the group
 
 Uses: helium in balloons, neon in advertising signs, argon in light bulbs (provides an inert
-Atmosphere).
+[Atmosphere](/glossary/)).
 
 The increasing boiling point down Group 0 is explained by increasing London dispersion forces as the
 number of electrons increases. Helium ($A_r = 4$) has very weak intermolecular forces and boils at

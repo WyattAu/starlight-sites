@@ -23,7 +23,7 @@ categories:
 
 This section covers the CAS loop pattern, the difference between `compare_exchange_weak` and
 `compare_exchange_strong`. When weak CAS is preferable, linearizability of CAS-based data Structures,
-a lock-free reference counting implementation, and common CAS loop idioms.
+a lock-free [reference](/glossary/) counting implementation, and common CAS loop idioms.
 
 ## CAS Loop Pattern
 
@@ -66,7 +66,7 @@ bool compare_exchange_strong(T& expected, T desired,
     memory_order success, memory_order failure);
 ```
 
-On failure, `expected` is updated to the current value of the atomic variable, allowing the caller
+On failure, `expected` is updated to the current value of the atomic [variable](/glossary/), allowing the caller
 to recompute `desired` and retry.
 
 :::tip
@@ -81,7 +81,7 @@ On some architectures (notably ARMv8 using LL/SC, Load-Linked/Store-Conditional)
 Retry loop in the runtime library. `compare_exchange_strong` may require the implementation to
 Insert a retry loop, making it slightly more expensive.
 
-For CAS loops that already retry on failure, `compare_exchange_weak` avoids double-retrying:
+For CAS loops that already retry on failure, `compare_exchange_weak` avoids [double](/glossary/)-retrying:
 
 ```cpp
 // Prefer this with weak CAS:
@@ -200,7 +200,7 @@ int main() {
 ```
 
 :::note
-Operation. The acquire semantics ensure that all accesses to the object (sequenced-before the
+Operation. The acquire semantics ensure that all accesses to the [object](/glossary/) (sequenced-before the
 Release) are visible to the thread that performs the destruction. The release semantics ensure that
 the destruction itself is visible to other threads. The `fetch_sub` return value is checked against
 1 (not 0) because `fetch_sub` returns the **old** value [N4950 §31.7.2].
@@ -213,14 +213,14 @@ the destruction itself is visible to other threads. The `fetch_sub` return value
 | Pattern                    | Description                            | Use Case                       |
 | -------------------------- | -------------------------------------- | ------------------------------ |
 | **Read-modify-write**      | Load, compute, CAS                     | Counter increment, flag toggle |
-| **Insert into list**       | Load head, set new->next, CAS head     | Lock-free stack push           |
+| **Insert into [list](/glossary/)**       | Load head, set new->next, CAS head     | Lock-free [stack](/glossary/) push           |
 | **Remove from list**       | Load head, read next, CAS head to next | Lock-free stack pop            |
-| **Update with validation** | Load, validate invariants, CAS         | Lock-free queue (ABA-safe)     |
+| **Update with validation** | Load, validate invariants, CAS         | Lock-free [queue](/glossary/) (ABA-safe)     |
 
 </div>
 
 :::tip
-Failed CAS. The `compare_exchange_weak` function automatically updates `expected` to the current
+Failed CAS. The `compare_exchange_weak` [function](/glossary/) automatically updates `expected` to the current
 Value on failure, so you can use it directly in the next iteration"s computation.
 :::
 
@@ -344,7 +344,7 @@ In a garbage-collected language, ABA is prevented because the GC doesn't recycle
 must prevent it explicitly using:
 
 1. **Hazard pointers:** Threads publish pointers they are reading. Before reclaiming memory, the
-   reclaimer checks that no thread has a hazard pointer to it.
+   reclaimer checks that no thread has a hazard [pointer](/glossary/) to it.
 2. **Epoch-based reclamation:** Threads operate in epochs. Memory is only reclaimed after all
    threads have advanced past the epoch in which the memory was retired.
 3. **Tagged pointers:** Append a monotonically increasing counter to each pointer. The CAS checks
@@ -421,7 +421,7 @@ cannot be `release` or `acq_rel` [N4950 §31.7.2].
 | Success Order          | Failure Order          | Use Case                                                         |
 | :--------------------- | :--------------------- | :--------------------------------------------------------------- |
 | `memory_order_relaxed` | `memory_order_relaxed` | Simple counters, statistics (no synchronization needed)          |
-| `memory_order_acquire` | `memory_order_relaxed` | Reading a shared pointer (acquire visibility of pointed-to data) |
+| `memory_order_acquire` | `memory_order_relaxed` | Reading a [shared pointer](/glossary/) (acquire visibility of pointed-to data) |
 | `memory_order_release` | `memory_order_relaxed` | Publishing a shared pointer (make writes visible)                |
 | `memory_order_acq_rel` | `memory_order_acquire` | Read-modify-write on a synchronization variable                  |
 | `memory_order_seq_cst` | `memory_order_seq_cst` | Default; total order (strongest guarantee, most expensive)       |

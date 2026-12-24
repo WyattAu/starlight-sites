@@ -93,7 +93,7 @@ Heatsink is useless if the thermal interface has high thermal resistance.
 | TIM Type                                    | Thermal Conductivity   | Longevity                | Ease of Application | Best For                     |
 | ------------------------------------------- | ---------------------- | ------------------------ | ------------------- | ---------------------------- |
 | Standard paste (NT-H2, MX-4)                | 4–8 W/m·K              | 3–5 years                | Easy                | Most users                   |
-| Premium paste (Kryonaut)                    | 12–13 W/m·K            | 1–3 years                | Moderate            | Overclocking                 |
+| Premium paste (Kryonaut)                    | 12–13 W/m·K            | 1–3 years                | Moderate            | [Overclocking](/glossary/)                 |
 | Liquid metal (Thermal Grizzly Conductonaut) | 73 W/m·K               | 2–5 years (with coating) | Difficult, risky    | Extreme overclocking         |
 | Phase-change pad (PTM7950)                  | 6–8 W/m·K              | 5+ years                 | Very easy           | Low maintenance              |
 | Graphite pad                                | 15–25 W/m·K (in-plane) | Indefinite               | Easy                | Laptops (single application) |
@@ -411,7 +411,7 @@ Compared to mesh panels. For high-TDP GPUs (300+ W), a mesh front panel is stron
 
 ### Building a Fan Curve
 
-A well-tuned fan curve keeps temperatures acceptable while minimizing noise:
+A well-tuned [fan curve](/glossary/) keeps temperatures acceptable while minimizing noise:
 
 <div class="table-wrap">
 
@@ -482,7 +482,7 @@ sudo turbostat --show Core,CPU,Busy%,Bzy_MHz,PKG%,PkgTmp -i 5
 
 <div class="table-wrap">
 
-| Component              | Maximum Sustained | Thermal Throttling | Danger Zone            |
+| Component              | Maximum Sustained | [Thermal Throttling](/glossary/) | Danger Zone            |
 | ---------------------- | ----------------- | ------------------ | ---------------------- |
 | Intel CPU (12th+ Gen)  | 85 °C             | 100 °C             | &gt; 100 °C            |
 | AMD CPU (Zen 4)        | 80 °C             | 95 °C              | &gt; 95 °C             |
@@ -979,7 +979,7 @@ Sensitive (200–4000 Hz), making tonal noise particularly noticeable.
 2. **Enable fan curves.** Never run all fans at 100%. Match fan speed to actual cooling demand.
 3. **Decouple fans from the case.** Use rubber mounts or silicone grommets to prevent vibration
    transmission.
-4. **Use undervolting on CPU and GPU.** Lower voltage = lower heat = lower fan speed = lower noise.
+4. **Use [undervolting](/glossary/) on CPU and GPU.** Lower voltage = lower heat = lower fan speed = lower noise.
 5. **Cable management.** Cables that obstruct airflow force fans to work harder, increasing noise.
 6. **Anti-vibration pads.** Place the case on anti-vibration pads if it is on a hard surface (desk,
    floor).

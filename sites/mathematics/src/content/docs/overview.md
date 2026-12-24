@@ -53,13 +53,13 @@ subject begins with its axioms and builds upward, so that no result is invoked
 before it has been established.
 
 The material spans the core analytical and algebraic strands. Real analysis
-reconstructs the calculus from the topology of the real line; linear algebra
-treats vector spaces and linear maps in full generality; multivariable calculus
-extends differentiation and integration to functions of several variables.
+reconstructs the calculus from the [topology](/glossary/) of the real line; linear algebra
+treats [vector](/glossary/) spaces and linear maps in full generality; multivariable calculus
+extends [differentiation](/glossary/) and [integration](/glossary/) to functions of several variables.
 Where a result admits multiple proofs, the most instructive is given; where a
 computation is required, every step is shown.
 
-Readers should be comfortable with single-variable calculus and with reading
+Readers should be comfortable with single-[variable](/glossary/) calculus and with reading
 and constructing proofs. Cross-references link related results across subjects.
 
 ## Overview
@@ -70,7 +70,7 @@ University-level mathematics notes covering analysis, algebra, and geometry.
 
 - **Analysis**: Real analysis, complex analysis, measure theory, functional analysis
 - **Algebra**: Linear algebra, abstract algebra, number theory
-- **Applied Mathematics**: Differential equations, probability, statistics
+- **Applied Mathematics**: Differential equations, [probability](/glossary/), statistics
 - **Geometry and Topology**: Differential geometry, topology, algebraic topology
 
 ## Prerequisites
@@ -106,7 +106,7 @@ Each section includes:
 
 ## Intuition
 
-Mathematics is the art of precise abstraction. Each subject in this collection strips away the inessential to reveal underlying structure: analysis formalises limits and continuity, algebra captures symmetry and arithmetic, and geometry studies shape and curvature. The power of mathematics lies in its cumulative nature: theorems proven once are true forever, and each result becomes a tool for the next. Learning mathematics is less about memorising formulas and more about internalising ways of thinking: decomposing problems, identifying invariants, and translating between different representations of the same structure.
+Mathematics is the art of precise abstraction. Each subject in this collection strips away the inessential to reveal underlying structure: analysis formalises limits and [continuity](/glossary/), algebra captures symmetry and arithmetic, and geometry studies shape and curvature. The power of mathematics lies in its cumulative nature: theorems proven once are true forever, and each result becomes a tool for the next. Learning mathematics is less about memorising formulas and more about internalising ways of thinking: decomposing problems, identifying invariants, and translating between different representations of the same structure.
 
 ## See Also
 

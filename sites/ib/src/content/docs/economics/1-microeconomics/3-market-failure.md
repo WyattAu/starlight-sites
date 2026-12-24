@@ -416,7 +416,7 @@ loss-averse.
    approximately twice the pleasure of gaining USD 100
 3. **Diminishing sensitivity:** the marginal impact of gains or losses decreases with distance from
    the reference point
-4. **Probability weighting:** individuals overweight small probabilities and underweight large
+4. **Probability [weighting](/glossary/):** individuals overweight small probabilities and underweight large
    probabilities
 
 **The value function:**

@@ -46,7 +46,7 @@ date: 2026-05-21
 These pages teach the exam: diagrams, evaluation structure, and the
 institutions each board expects. **[economics.wyattau.com](https://economics.wyattau.com)**
 is the university layer underneath; micro theory, econometrics, and game theory
-with the core theorems (Slutsky, Gauss--Markov, Nash existence) proved in full,
+with the [core](/glossary/) theorems (Slutsky, Gauss--Markov, Nash existence) proved in full,
 and the proofs are where the assumptions behind the exam diagrams become
 visible. Skippable by design: the exam content stands on its own.
 :::
@@ -102,7 +102,7 @@ visible. Skippable by design: the exam content stands on its own.
 - [Descriptive Statistics](/economics/5-quantitative-economics/descriptive-statistics/), real vs nominal,
   compound interest, CBA, Lorenz curve, Gini, poverty, HDI, multiplier, IS-LM
 - [Index Numbers](/economics/5-quantitative-economics/index-numbers/), index number construction,
-  weighting, chaining, splicing, Laspeyres and Paasche indices
+  [weighting](/glossary/), chaining, splicing, Laspeyres and Paasche indices
 
 ## 6. Game Theory
 

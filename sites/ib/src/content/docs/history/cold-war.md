@@ -20,7 +20,7 @@ description: "This document covers the IB History Cold War topic for Paper 2. It
 
 ## The Cold War (1945--1991)
 
-This document covers the IB History Cold War topic for Paper 2. It traces the development,
+This document covers the IB [History](/glossary/) Cold War topic for Paper 2. It traces the development,
 escalation, and resolution of superpower rivalry between the United States and the Soviet Union,
 examining the major crises, periods of detente, and the eventual collapse of the Soviet bloc.
 Historiographical perspectives are integrated throughout to support high-scoring essay responses.

@@ -21,7 +21,7 @@ categories:
 
 ## What State Management Is
 
-Flutter renders UI by calling `build()` on widgets. The `build()` method returns a widget tree based
+Flutter renders UI by calling `build()` on widgets. The `build()` method returns a [widget](/glossary/) tree based
 on the current state. When state changes, `build()` must be called again to produce an updated tree.
 The problem is: where does the state live, how does it change, and how does the framework know to
 Rebuild?
@@ -87,7 +87,7 @@ The problems:
 ### How setState Works
 
 When you call `setState()`Flutter marks the `State` object's element as dirty. On the next frame,
-The framework calls `build()` on that element and reconciles the new widget tree with the old one.
+The framework calls `build()` on that element and reconciles the new [widget tree](/glossary/) with the old one.
 Only widgets whose configuration changes are updated in the render tree.
 
 ```dart
@@ -254,8 +254,8 @@ dependencies:
 
 ### ChangeNotifier and ChangeNotifierProvider
 
-`ChangeNotifier` is Dart's built-in observable class from `package:flutter/foundation.dart`. It
-Maintains a list of listeners and notifies them when `notifyListeners()` is called:
+`ChangeNotifier` is [Dart](/glossary/)'s built-in observable [class](/glossary/) from `package:flutter/foundation.dart`. It
+Maintains a [list](/glossary/) of listeners and notifies them when `notifyListeners()` is called:
 
 ```dart
 import 'package:flutter/foundation.dart';
@@ -283,7 +283,7 @@ class Counter extends ChangeNotifier {
 ```
 
 `ChangeNotifierProvider` creates the `ChangeNotifier`Makes it available to the subtree, and
-Automatically calls `dispose()` when the provider is removed from the tree:
+Automatically calls `dispose()` when the [provider](/glossary/) is removed from the tree:
 
 ```dart
 void main() {
@@ -399,16 +399,16 @@ MultiProvider(
    boilerplate.
 3. **Mutable state**, `ChangeNotifier` is mutable by default. Any code with a reference can mutate
    the state directly, bypassing any validation logic.
-4. **No dependency injection for non-ChangeNotifier types**, `Provider` works best with
+4. **No dependency injection for non-[ChangeNotifier](/glossary/) types**, `Provider` works best with
    `ChangeNotifier`. For plain objects, services, or repositories, you need separate provider types
    (`Provider`, `FutureProvider`, `StreamProvider`).
 5. **BuildContext dependency**, `context.read()` and `context.watch()` require `BuildContext` which
    means state access is tied to the widget tree. You cannot access state outside of widgets (e.g.,
-   in a domain service or route guard).
+   in a domain service or [route](/glossary/) guard).
 
 ## Riverpod
 
-Riverpod was created by the same author as Provider (Remi Rousselet) to address its fundamental
+[Riverpod](/glossary/) was created by the same author as Provider (Remi Rousselet) to address its fundamental
 Limitations. It removes the dependency on `BuildContext`Introduces immutable providers, supports
 Async out of the box, and provides code generation for less boilerplate.
 
@@ -532,7 +532,7 @@ final myWidgetProvider = Provider<void>((ref) {
 ### autoDispose
 
 Providers annotated with `autoDispose` are automatically disposed when no widget is watching them.
-This prevents memory leaks for providers that hold large resources (stream subscriptions, cached
+This prevents memory leaks for providers that hold large resources ([stream](/glossary/) subscriptions, cached
 Data):
 
 ```dart
@@ -633,9 +633,9 @@ test('fetches user', () async {
 
 ## BLoC
 
-The BLoC (Business Logic Component) pattern enforces a strict separation between the UI and business
+The [BLoC (Business Logic Component)](/glossary/) pattern enforces a strict separation between the UI and business
 Logic by using a unidirectional data flow: Events go in, States come out. The BLoC itself is a pure
-Function from event streams to state streams.
+[Function](/glossary/) from event streams to state streams.
 
 ```yaml
 dependencies:
@@ -986,7 +986,7 @@ Simple features, this overhead is not justified.
 
 <div class="table-wrap">
 
-| Factor              | setState         | InheritedWidget | Provider   | Riverpod            | BLoC              |
+| Factor              | setState         | [InheritedWidget](/glossary/) | Provider   | Riverpod            | BLoC              |
 | ------------------- | ---------------- | --------------- | ---------- | ------------------- | ----------------- |
 | Complexity          | Trivial          | Low             | Low        | Medium              | High              |
 | Learning curve      | None             | Low             | Low        | Medium              | High              |
@@ -1326,6 +1326,6 @@ State management is like the nervous system of a Flutter app -- it senses change
 
 ## Cross-References
 
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and inheritance to encapsulate and expose application state.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- State management patterns use classes and [inheritance](/glossary/) to encapsulate and expose application state.
 - [Async and Futures](/05-async/async-and-futures/) -- State changes often trigger asynchronous operations that update the UI through streams and futures.
 - [Widgets and Lifecycle](/09-flutter-fundamentals/widgets-and-lifecycle/) -- Stateful widgets have lifecycle methods that manage state creation, update, and disposal.

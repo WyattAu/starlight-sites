@@ -150,7 +150,7 @@ TypeScript is like giving JavaScript a safety net. Think of types as labels that
 - [[typescript/types-and-annotations]] - Deep dive into TypeScript's type system
 - [[typescript/generics]] - Parametric polymorphism and type-level programming
 - [[typescript/functions]] - Function typing and overload resolution
-- [[typescript/classes]] - Object-oriented programming with TypeScript
+- [[typescript/classes]] - [Object-oriented programming](/glossary/) with TypeScript
 
 ## See Also
 

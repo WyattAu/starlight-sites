@@ -23,7 +23,7 @@ categories:
 
 **SFINAE** (Substitution Failure Is Not An Error) was the primary mechanism for constraining
 Templates from C++98 through C++17. C++20 concepts provide a cleaner, more expressive alternative
-with better error messages, built-in overload ordering via subsumption, and first-class syntax. This
+with better error messages, built-in overload ordering via subsumption, and first-[class](/glossary/) syntax. This
 Section compares the two approaches and shows how to migrate from SFINAE to concepts.
 
 ## How SFINAE Works
@@ -32,7 +32,7 @@ Section compares the two approaches and shows how to migrate from SFINAE to conc
 Argument deduction to discard overloads where substituting the deduced type would produce an invalid
 Type or expression [N4950 §13.10.3.6]. The key idea is:
 
-> If a type or expression used in the function type or template parameter declaration is invalid
+> If a type or expression used in the [function](/glossary/) type or template parameter declaration is invalid
 > after substitution, the program is not ill-formed --- instead, the overload is removed from the
 > candidate set.
 
@@ -95,7 +95,7 @@ int main() {
 ### Immediate Context: The Hard Error Boundary
 
 SFINAE only protects the **immediate context** of substitution. If the substitution failure occurs
-inside the body of the function, it is a hard compilation error:
+inside the body of the function, it is a hard [compilation](/glossary/) error:
 
 ```cpp
 #include <type_traits>
@@ -123,7 +123,7 @@ int main() {
 
 SFINAE has several significant problems that motivated the introduction of concepts:
 
-**1. Poor error messages.** When no overload is viable, the compiler reports the substitution
+**1. Poor error messages.** When no overload is viable, the [compiler](/glossary/) reports the substitution
 Failure in the `enable_if` machinery, not the actual semantic requirement that was violated.
 
 ```
@@ -502,7 +502,7 @@ concept BadCheck = requires(T t) {
 
 ### 3. `std::enable_if` in Class Template Partial Specialization
 
-SFINAE via `std::enable_if` works differently in class template partial specializations. The
+SFINAE via `std::enable_if` works differently in [class template](/glossary/) partial specializations. The
 Condition must appear as a non-type template parameter, not a type parameter, because the
 Specialization is selected based on the template arguments:
 

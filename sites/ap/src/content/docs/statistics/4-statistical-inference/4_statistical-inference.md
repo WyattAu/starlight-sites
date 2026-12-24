@@ -39,7 +39,7 @@ $$
 
 ### Confidence Level
 
-The confidence level (90%, 95%, or 99% on the AP exam) is the long-run proportion of intervals that would
+The confidence level (90%, 95%, or 99% on the [AP exam](/glossary/)) is the long-run proportion of intervals that would
 capture the true parameter if the sampling process were repeated many times. It does not mean there
 is a 95% probability that the specific interval contains the parameter.
 
@@ -82,7 +82,7 @@ Where $t^*$ is the critical value from the $t$-distribution with $n-1$ degrees o
 
 ## Hypothesis Testing
 
-A hypothesis test evaluates whether the observed sample data provides evidence for or against a
+A hypothesis test evaluates whether the observed sample data provides [evidence](/glossary/) for or against a
 claim about a population parameter.
 
 ### Structure of a Hypothesis Test

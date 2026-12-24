@@ -22,19 +22,19 @@ returns a signed $k$-dimensional volume, and every formal rule becomes a
 theorem. This page builds the algebra; the next integrates it and proves
 Stokes.
 
-**The One-Line Reveal.** A differential form is a determinant evaluator: $dx^I$
+**The One-Line Reveal.** A differential form is a [determinant](/glossary/) evaluator: $dx^I$
 applied to $k$ vectors returns the determinant of their $I$-coordinates, and
-everything (wedge products, the exterior derivative, $d^2 = 0$, coordinate
+everything (wedge products, the exterior [derivative](/glossary/), $d^2 = 0$, coordinate
 independence) follows from properties of determinants.
 
 **Scope.** From [Level 1B](/17-core-course/1b-linear-algebra/): determinants
 as alternating forms (Section 4), exterior powers and their dimension
-(Theorem 5.4), the dual basis (Section 2). From [Level
+(Theorem 5.4), the dual [basis](/glossary/) (Section 2). From [Level
 3A](/17-core-course/3a-manifolds/): smooth manifolds, charts, smooth maps,
 the algebra of derivatives. From [Level
-3B](/17-core-course/3b-tangent-space/): the chain rule in chart form.
+3B](/17-core-course/3b-tangent-space/): the [chain rule](/glossary/) in chart form.
 One input is declared: **Clairaut's theorem** (if the second partial
-derivatives of a smooth function are continuous, they are equal; proved in
+derivatives of a smooth [function](/glossary/) are continuous, they are equal; proved in
 the [Real Analysis track](/3-real-analysis/)). It is used in exactly two
 places, both flagged. Everything else is proved.
 
@@ -49,7 +49,7 @@ For $k = 0$ this is a scalar. A **$k$-form field** on an open set $U \subseteq
 \mathbb{R}^n$ is an assignment $a \mapsto \omega(a)$ of an alternating
 $k$-form at each $a$, smooth in $a$ in the sense made precise below.
 
-**Definition (the basis forms).** For an index sequence $I = (i_1, \dots,
+**Definition (the basis forms).** For an index [sequence](/glossary/) $I = (i_1, \dots,
 i_k)$ with entries in $\{1, \dots, n\}$, define the alternating $k$-form
 $dx^I$ by the determinant formula (1B, Section 4):
 
@@ -57,7 +57,7 @@ $$
 dx^I(v_1, \dots, v_k) = \det\big(x^{i_p}(v_q)\big)_{p, q = 1}^{k},
 $$
 
-the determinant of the matrix whose $(p, q)$ entry is the $i_p$-th
+the determinant of the [matrix](/glossary/) whose $(p, q)$ entry is the $i_p$-th
 coordinate of $v_q$. The entries $x^i$ are the coordinate functionals, the
 dual basis of the standard basis (1B, Theorem 2.1). Since matrices with two
 equal rows have determinant zero and transposing rows negates the
@@ -74,7 +74,7 @@ $$
 
 where $I \oplus j$ is the increasing rearrangement of the sequence $(j,
 i_1, \dots, i_k)$ and $\operatorname{sgn}(\sigma_I^j)$ is the sign of the
-permutation that performs that rearrangement (Proposition 4.3 of 1B makes
+[permutation](/glossary/) that performs that rearrangement (Proposition 4.3 of 1B makes
 the sign well defined).
 
 **Proof.** The wedge is defined first on the basis symbols: for sequences $I$
@@ -123,7 +123,7 @@ is zero).
 
 *Spanning.* Expand each argument $v_q = \sum_i v_{i,q}\, e_i$ inside
 $\omega(v_1, \dots, v_k)$ by multilinearity. Terms with a repeated basis
-vector vanish by alternation. Terms with distinct indices sort into
+[vector](/glossary/) vanish by alternation. Terms with distinct indices sort into
 increasing order by transpositions of arguments, each transposition
 negating the value: $0 = \omega(\dots, v{+}w, \dots, v{+}w, \dots)$ expands
 to $\omega(v, w) + \omega(w, v)$ (the argument of 1B's Lemma 4.4), so
@@ -183,7 +183,7 @@ forms agree. $\blacksquare$
 a_I\, dx^I$ on $U$ is **smooth** if the coefficient functions $a_I$ are
 smooth, and this does not depend on the choice of basis expansion (the
 coefficients are unique at every point, so there is nothing to check). Write
-$\Omega^k(U)$ for the vector space of smooth $k$-form fields on $U$, and
+$\Omega^k(U)$ for the [vector space](/glossary/) of smooth $k$-form fields on $U$, and
 $\Omega^0(U) = C^\infty(U)$.
 
 **Quick check.**
@@ -355,7 +355,7 @@ and summing gives $(-1)^k\, \omega \wedge d\eta$. $\blacksquare$
 
 Slot 3: the degree of $dx^I$ moves the sign -- $\alpha \wedge \beta = (-1)^{pq} \beta \wedge \alpha$ for degrees $p, q$, and the Leibniz rule carries that sign.
 
-Slot 5: differentiate the coefficient, then wedge the differential -- each partial derivative brings its own $dx^j$.
+Slot 5: differentiate the coefficient, then wedge the differential -- each [partial derivative](/glossary/) brings its own $dx^j$.
 
 </div>
 </details>
@@ -445,7 +445,7 @@ $$
 by Theorem 3.1. So the $d$ of the $\psi$-representation equals the pullback
 of the $d$ of the $\varphi$-representation, which is precisely the
 compatibility condition for the family ${d(\omega_\varphi)}$ to be a
-$(k{+}1)$-form field on $M$. *Existence:* on a chart domain, set
+$(k{+}1)$-form field on $M$. *Existence:* on a chart [domain](/glossary/), set
 $(d_M\omega)_\varphi := d(\omega_\varphi)$; the computation just shown says
 the pieces agree on overlaps, so they assemble into a globally defined
 field. *Uniqueness:* any operator agreeing with the Euclidean $d$ on every
@@ -512,7 +512,7 @@ domains -- and states the period criterion that organizes the phenomenon.
 $U$ is **closed** if $d\omega = 0$, and **exact** if $\omega = d\eta$ for
 some $(k{-}1)$-form $\eta$ on the same domain $U$; by Theorem 2.2 every
 exact form is closed. For a smooth curve $\gamma: [a, b] \to U$ and a
-1-form $\omega = \sum_i a_i\, dx^i$, the **line integral** is
+1-form $\omega = \sum_i a_i\, dx^i$, the **line [integral](/glossary/)** is
 
 $$
 \int_\gamma \omega \;:=\; \int_a^b \sum_i a_i(\gamma(t))\; \gamma_i'(t)\; dt,
@@ -535,7 +535,7 @@ In particular the period of an exact 1-form over every loop is $0$.
 **Proof.** The chain rule computes the $t$-derivative of the composite:
 $\frac{d}{dt} f(\gamma(t)) = \sum_i \partial_i f(\gamma(t))\, \gamma_i'(t)$,
 which is exactly the integrand defining $\int_\gamma df$. The single
-variable fundamental theorem finishes:
+[variable](/glossary/) fundamental theorem finishes:
 $\int_a^b \frac{d}{dt} f(\gamma(t))\, dt = f(\gamma(b)) - f(\gamma(a))$.
 For a loop the two endpoint values coincide. $\blacksquare$
 
@@ -623,7 +623,7 @@ d\eta = \big( \partial_1 A_1 + \partial_2 A_2 + \partial_3 A_3 \big)\,
 dx \wedge dy \wedge dz,
 $$
 
-the divergence of the radial field. The quotient rule gives $\partial_1 A_1
+the [divergence](/glossary/) of the radial field. The quotient rule gives $\partial_1 A_1
 = \rho^{-3} - 3x^2 \rho^{-5}$ and its two coordinate siblings, so the sum
 is $3\rho^{-3} - 3\rho^2 \rho^{-5} = 0$ on $V$: the $1/\rho^3$ decay is
 exactly what balances the spreading of the flux. (Compare Theorem 4.2:
@@ -748,12 +748,12 @@ $$
 ds \;\longrightarrow\; \omega_i(a),
 $$
 
-by the one-variable fundamental theorem and continuity of the coefficient.
+by the one-variable fundamental theorem and [continuity](/glossary/) of the coefficient.
 All partials of $f$ exist, are continuous, and equal the coefficients:
 $df = \omega$. $\blacksquare$
 
 **Theorem 4.6 (periods classify closed forms: de Rham's theorem, named not
-proved).** For $k > 1$ the same criterion holds once integration over
+proved).** For $k > 1$ the same criterion holds once [integration](/glossary/) over
 chains exists (next page): a closed $k$-form on an open set is exact if and
 only if its integral over every closed $k$-chain vanishes. Behind the
 criterion stands the classification: fixing one representative cycle per

@@ -68,7 +68,7 @@ Garbage collector, and all dependencies. No external shared libraries are requir
 
 ## Installation
 
-Download from [go.dev/dl](https://go.dev/dl/) or use a package manager:
+Download from [go.dev/dl](https://go.dev/dl/) or use a [package](/glossary/) manager:
 
 ```bash
 ## Linux (snap)
@@ -258,7 +258,7 @@ Version control and never edited manually.
 
 **Go is simplicity by design:** Created at Google to solve real engineering problems, Go deliberately omits features found in other languages (generics were added later, no inheritance, no exceptions). This simplicity means faster compilation, easier maintenance, and less cognitive overhead.
 
-**Why it matters:** Go excels at concurrent servers, command-line tools, and cloud infrastructure. Its fast compilation and static binaries make it ideal for containerised deployments.
+**Why it matters:** Go excels at concurrent servers, command-line tools, and cloud infrastructure. Its fast compilation and static binaries [make](/glossary/) it ideal for containerised deployments.
 
 **The key insight:** Go's goroutines and channels make concurrent programming accessible, instead of complex thread management, you communicate between lightweight processes using channels.
 

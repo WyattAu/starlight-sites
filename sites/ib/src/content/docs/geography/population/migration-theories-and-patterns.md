@@ -100,8 +100,8 @@ the global capitalist system, in driving migration:
 - **World systems theory (Wallerstein, 1974; Portes and Walton, 1981):** migration is a consequence
   of the penetration of capitalist economic relations into peripheral regions through colonialism,
   trade, and investment. This penetration disrupts traditional livelihoods, displaces people from
-  the land, and creates migration flows from periphery to core.
-- **New economics of labour migration (Stark and Bloom, 1985):** migration is a household strategy
+  the land, and creates migration flows from periphery to [core](/glossary/).
+- **New [economics](/glossary/) of labour migration (Stark and Bloom, 1985):** migration is a household strategy
   to diversify income sources and manage risk, rather than an individual maximising earnings.
   Households send members to migrate as a form of insurance against local economic shocks (crop
   failure, unemployment).

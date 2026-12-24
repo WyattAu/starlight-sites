@@ -22,7 +22,7 @@ categories:
 
 Classical ciphers share one key: anyone who can encrypt can decrypt. **Public-key cryptography**
 splits the key: a **public key** (published, used to encrypt or verify) and a **private key**
-(secret, used to decrypt or sign). The trick is a **one-way function with a trapdoor**: easy to
+(secret, used to decrypt or sign). The trick is a **one-way [function](/glossary/) with a trapdoor**: easy to
 compute in one direction, computationally infeasible to invert without secret knowledge.
 
 Number theory supplies both halves:
@@ -34,7 +34,7 @@ Number theory supplies both halves:
 
 **Setup.** Choose two large distinct primes $p, q$ (each hundreds of digits). Let $n = pq$ and
 $\varphi(n) = (p-1)(q-1)$. Choose $e$ with $\gcd(e, \varphi(n)) = 1$; compute the private
-exponent $d$ with $ed \equiv 1 \pmod{\varphi(n)}$ (extended Euclid). Public key: $(n, e)$.
+[exponent](/glossary/) $d$ with $ed \equiv 1 \pmod{\varphi(n)}$ (extended Euclid). Public key: $(n, e)$.
 Private key: $d$.
 
 **Encryption** of a message $m$ ($0 \leq m < n$): $c \equiv m^e \pmod n$.
@@ -70,7 +70,7 @@ Public: a large prime $p$ and a primitive root $g$ modulo $p$.
 3. Shared secret: Alice computes $K = B^a \equiv g^{ab}$; Bob computes $K = A^b \equiv g^{ab}$
    (both reduced mod $p$).
 
-An eavesdropper sees $p, g, g^a, g^b$ but must solve the **discrete logarithm problem** to get $a$
+An eavesdropper sees $p, g, g^a, g^b$ but must solve the **discrete [logarithm](/glossary/) problem** to get $a$
 or $b$; infeasible for 2048-bit $p$.
 
 *Worked example.* $p = 23$, $g = 5$ (primitive root mod 23). Alice: $a = 6$, $A = 5^6 = 15625

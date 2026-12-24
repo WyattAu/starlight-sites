@@ -1145,21 +1145,21 @@ The USCIS civics test is an oral examination conducted during your naturalisatio
 
 ### Key Test Focus
 
-The officer selects questions randomly from the full list of 100. You cannot predict which questions will be asked. Study all 100 questions, not just a subset. The questions are simple and factual, but some have multiple acceptable answers. For example, "What is the supreme law of the land?" can be answered with "the Constitution" or "the US Constitution" or "Constitution of the United States."
+The officer selects questions randomly from the full list of 100. You cannot predict which questions will be asked. Study all 100 questions, not just a subset. The questions are simple and factual, but some have multiple acceptable answers. For example, "What is the supreme law of the land?" can be answered with "the Constitution" or "the [US Constitution](/glossary/)" or "Constitution of the United States."
 
 ---
 
 ## American Government
 
-The largest category of civics questions covers the structure and function of US government. These questions test your understanding of the Constitution, the three branches of government, and the system of checks and balances.
+The largest category of civics questions covers the structure and function of US government. These questions test your understanding of the Constitution, the three branches of government, and the system of [checks and balances](/glossary/).
 
 ### Topic Notes
 
-- [The Constitution](/constitution-history/) -- the supreme law, the Bill of Rights, and amendments
-- The Legislative Branch -- Congress, the Senate, the House of Representatives, and lawmaking
-- The Executive Branch -- the President, the Cabinet, and federal agencies
-- The Judicial Branch -- the Supreme Court, federal courts, and judicial review
-- Federalism -- the division of power between federal and state governments
+- [The Constitution](/constitution-history/) -- the supreme law, the [Bill of Rights](/glossary/), and amendments
+- The Legislative Branch -- [Congress](/glossary/), the [Senate](/glossary/), the [House of Representatives](/glossary/), and lawmaking
+- The Executive Branch -- the [President](/glossary/), the [Cabinet](/glossary/), and federal agencies
+- The Judicial Branch -- the [Supreme Court](/glossary/), federal courts, and [judicial review](/glossary/)
+- [Federalism](/glossary/) -- the division of power between federal and state governments
 - Political Parties -- the two major parties, the election process, and the Electoral College
 
 ### Practice and Review
@@ -1169,7 +1169,7 @@ The largest category of civics questions covers the structure and function of US
 
 ### Key Test Focus
 
-Know the structure of government by heart: three branches (legislative, executive, judicial), the names of current leaders (President, Vice President, Speaker of the House, Chief Justice), and the number of Senators and Representatives. Understand the Bill of Rights and the first 10 amendments. Know the requirements for becoming President (natural-born citizen, at least 35 years old, resident in the US for at least 14 years).
+Know the structure of government by heart: three branches (legislative, executive, judicial), the names of current leaders (President, [Vice President](/glossary/), [Speaker of the House](/glossary/), [Chief Justice](/glossary/)), and the number of Senators and Representatives. Understand the Bill of Rights and the first 10 amendments. Know the requirements for becoming President (natural-born citizen, at least 35 years old, resident in the US for at least 14 years).
 
 ---
 
@@ -1179,11 +1179,11 @@ The civics test covers major periods and events in American history, from the co
 
 ### Topic Notes
 
-- Colonial Period and Independence -- the 13 colonies, the Declaration of Independence, and the Revolutionary War
+- Colonial Period and Independence -- the 13 colonies, the [Declaration of Independence](/glossary/), and the Revolutionary War
 - The Early Republic -- the Constitution, the Bill of Rights, and the first presidents
-- [The Civil War and Reconstruction](https://ib.wyattau.com/history/comparitives/spanish-civil-war-chinese-civil-war/) -- slavery, the Civil War, and the 13th, 14th, and 15th amendments
+- [The Civil War and Reconstruction](https://ib.wyattau.com/history/comparitives/spanish-civil-war-chinese-civil-war/) -- slavery, the [Civil War](/glossary/), and the 13th, 14th, and 15th amendments
 - [Industrialisation and the Progressive Era](https://alevel.wyattau.com/history/7-industrial-revolution/industrial_revolution/) -- immigration, the World Wars, and economic change
-- The Civil Rights Movement -- desegregation, the Voting Rights Act, and key leaders
+- The [Civil Rights](/glossary/) Movement -- desegregation, the [Voting Rights](/glossary/) Act, and key leaders
 - Recent History -- the Cold War, the end of the 20th century, and the 21st century
 
 ### Practice and Review
@@ -1193,7 +1193,7 @@ The civics test covers major periods and events in American history, from the co
 
 ### Key Test Focus
 
-Know the key documents and dates: the Declaration of Independence (1776), the Constitution (1787), the Bill of Rights (1791), and the Emancipation Proclamation (1863). Understand the causes and outcomes of the Civil War, the significance of the Civil Rights Movement, and the roles of key historical figures including George Washington, Abraham Lincoln, and Martin Luther King Jr.
+Know the key documents and dates: the Declaration of Independence (1776), the Constitution (1787), the Bill of Rights (1791), and the [Emancipation Proclamation](/glossary/) (1863). Understand the causes and outcomes of the Civil War, the significance of the Civil Rights Movement, and the roles of key historical figures including [George Washington](/glossary/), [Abraham Lincoln](/glossary/), and Martin Luther King Jr.
 
 ---
 
@@ -1204,7 +1204,7 @@ The integrated civics section covers US geography, national symbols, and the mea
 ### Topic Notes
 
 - [US Geography](https://ib.wyattau.com/geography/geography/) -- states, borders, rivers, mountains, and the capital
-- National Symbols -- the flag, the eagle, the Statue of Liberty, and the national anthem
+- National Symbols -- the flag, the eagle, the [Statue of Liberty](/glossary/), and the national anthem
 - The Capital and States -- Washington, D.C., the 50 states, and their locations
 
 ### Practice and Review
@@ -1214,7 +1214,7 @@ The integrated civics section covers US geography, national symbols, and the mea
 
 ### Key Test Focus
 
-Know the capital of the United States (Washington, D.C.), the number of states (50), and the name of the national anthem ("The Star-Spangled Banner"). Know the ocean that borders the US to the west (Pacific) and east (Atlantic). Understand the significance of the Statue of Liberty as a symbol of freedom and immigration.
+Know the capital of the United States (Washington, D.C.), the number of states (50), and the name of the national anthem ("[The Star-Spangled Banner](/glossary/)"). Know the ocean that borders the US to the west (Pacific) and east (Atlantic). Understand the significance of the Statue of Liberty as a symbol of freedom and immigration.
 
 ---
 
@@ -1246,10 +1246,10 @@ The civics test covers the rights guaranteed by the Constitution and the respons
 ### Topic Notes
 
 - [The Bill of Rights](/bill-of-rights/) -- the first 10 amendments and the freedoms they protect
-- Freedom of Speech and Religion -- the First Amendment and its scope
+- [Freedom of Speech](/glossary/) and Religion -- the [First Amendment](/glossary/) and its scope
 - The Right to Vote -- who can vote, how voting works, and voter protections
 - [Responsibilities of Citizenship](/rights-and-responsibilities/) -- jury duty, voting, and civic participation
-- Equal Protection -- the 14th Amendment and anti-discrimination principles
+- [Equal Protection](/glossary/) -- the 14th [Amendment](/glossary/) and anti-discrimination principles
 
 ### Practice and Review
 
@@ -2452,15 +2452,15 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
    - The Constitution
 
 2. What do we call the first ten amendments to the Constitution?
-   - The Bill of Rights
+   - The [Bill of Rights](/glossary/)
 
-3. What is one right or freedom from the First Amendment?
+3. What is one right or freedom from the [First Amendment](/glossary/)?
    - Speech, religion, press, assembly, petition
 
 4. How many amendments does the Constitution have?
    - 27
 
-5. What did the Declaration of Independence do?
+5. What did the [Declaration of Independence](/glossary/) do?
    - Announced our independence from Great Britain
 
 ### System of Government
@@ -2469,15 +2469,15 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
    - Legislative, Executive, Judicial
 
 7. What part of the government makes the laws?
-   - Congress (Legislative)
+   - [Congress](/glossary/) (Legislative)
 
 8. What are the two parts of the U.S. Congress?
-   - Senate and House of Representatives
+   - [Senate](/glossary/) and [House of Representatives](/glossary/)
 
 9. How many U.S. Senators are there?
    - 100
 
-10. We elect a President for how many years?
+10. We elect a [President](/glossary/) for how many years?
     - Four years
 
 ### Rights and Responsibilities
@@ -2506,10 +2506,10 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 
 ### 1800s
 
-17. What was one important thing that Abraham Lincoln did?
-    - Freed the slaves, saved the Union, led the country during the Civil War
+17. What was one important thing that [Abraham Lincoln](/glossary/) did?
+    - Freed the slaves, saved the Union, led the country during the [Civil War](/glossary/)
 
-18. What did the Emancipation Proclamation do?
+18. What did the [Emancipation Proclamation](/glossary/) do?
     - Freed the slaves in the Confederacy
 
 19. What did Susan B. Anthony do?
@@ -2518,7 +2518,7 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 ### Recent History
 
 20. What movement tried to end racial discrimination?
-    - Civil rights movement
+    - [Civil rights](/glossary/) movement
 
 21. What did Martin Luther King Jr. do?
     - Fought for civil rights through nonviolent protest
@@ -2543,12 +2543,12 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
     - July 4
 
 27. Name two national U.S. holidays.
-    - New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, Christmas
+    - New Year's Day, Martin Luther King Jr. Day, Presidents' Day, [Memorial Day](/glossary/), Independence Day, Labor Day, Columbus Day, [Veterans Day](/glossary/), Thanksgiving, Christmas
 
 ### Symbols
 
 28. What is the name of the national anthem?
-    - The Star-Spangled Banner
+    - [The Star-Spangled Banner](/glossary/)
 
 29. Why does the flag have 50 stars?
     - Because there are 50 states
@@ -2578,7 +2578,7 @@ The US citizenship test includes 100 civics questions. You must answer 6 out of 
 
 ### Part 2: Written Answers
 
-1. What is one right from the First Amendment?
+1. What is one right from the First [Amendment](/glossary/)?
 2. What are the three branches of government?
 3. Who was President during World War II?
 
@@ -2651,14 +2651,14 @@ The English test has three parts: speaking, reading, and writing. You must demon
 
 **Easy:**
 
-1. "Who was the first President of the United States?"
+1. "Who was the first [President](/glossary/) of the United States?"
 2. "What is the capital of the United States?"
 3. "When do we celebrate Independence Day?"
 
 **Medium:**
 
 1. "What are the three branches of government?"
-2. "What did the Declaration of Independence do?"
+2. "What did the [Declaration of Independence](/glossary/) do?"
 3. "Who lived in America before the Europeans arrived?"
 
 **Hard:**
@@ -2762,30 +2762,30 @@ covers all 100 questions organised by category.
    The Constitution.
 
 2. **What do we call the first ten amendments to the Constitution?**
-   The Bill of Rights.
+   The [Bill of Rights](/glossary/).
 
-3. **What is one right or freedom from the First Amendment?**
+3. **What is one right or freedom from the [First Amendment](/glossary/)?**
    Speech, religion, press, assembly, or petition.
 
 4. **How many amendments does the Constitution have?**
    27.
 
-5. **What did the Declaration of Independence do?**
+5. **What did the [Declaration of Independence](/glossary/) do?**
    Announced our independence from Great Britain.
 
 6. **What are the three branches of government?**
    Legislative, Executive, Judicial.
 
 7. **What part of the government makes the laws?**
-   Congress (Legislative).
+   [Congress](/glossary/) (Legislative).
 
 8. **What are the two parts of the U.S. Congress?**
-   Senate and House of Representatives.
+   [Senate](/glossary/) and [House of Representatives](/glossary/).
 
 9. **How many U.S. Senators are there?**
    100.
 
-10. **We elect a President for how many years?**
+10. **We elect a [President](/glossary/) for how many years?**
     Four years.
 
 11. **What is one responsibility that is only for United States citizens?**
@@ -2817,12 +2817,12 @@ covers all 100 questions organised by category.
 19. **Who signs bills to become laws?**
     The President.
 
-20. **What does the Cabinet do?**
+20. **What does the [Cabinet](/glossary/) do?**
     Advises the President.
 
 ## Rights and Responsibilities
 
-21. **What is one right or freedom from the First Amendment?**
+21. **What is one right or freedom from the First [Amendment](/glossary/)?**
     Speech, religion, press, assembly, or petition.
 
 22. **What are the two parts of the U.S. Congress?**
@@ -2842,17 +2842,17 @@ covers all 100 questions organised by category.
 26. **What group of people was taken to America and sold as slaves?**
     Africans.
 
-27. **What was one important thing that Abraham Lincoln did?**
-    Freed the slaves, saved the Union, led the country during the Civil War.
+27. **What was one important thing that [Abraham Lincoln](/glossary/) did?**
+    Freed the slaves, saved the Union, led the country during the [Civil War](/glossary/).
 
-28. **What did the Emancipation Proclamation do?**
+28. **What did the [Emancipation Proclamation](/glossary/) do?**
     Freed the slaves in the Confederacy.
 
 29. **What did Susan B. Anthony do?**
     Fought for women's rights.
 
 30. **What movement tried to end racial discrimination?**
-    Civil rights movement.
+    [Civil rights](/glossary/) movement.
 
 ## Integration
 
@@ -2861,11 +2861,11 @@ covers all 100 questions organised by category.
 
 32. **Name two national U.S. holidays.**
     New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial
-    Day, Independence Day, Labor Day, Columbus Day, Veterans Day,
+    Day, Independence Day, Labor Day, Columbus Day, [Veterans Day](/glossary/),
     Thanksgiving, Christmas.
 
 33. **What is the name of the national anthem?**
-    The Star-Spangled Banner.
+    [The Star-Spangled Banner](/glossary/).
 
 34. **Why does the flag have 50 stars?**
     Because there are 50 states.
@@ -3005,11 +3005,11 @@ categories rather than as one long list.
 ### The three categories
 
 1. **American Government** (57 questions): the Constitution, the
-   branches of government, checks and balances, and how officials are
+   branches of government, [checks and balances](/glossary/), and how officials are
    elected. The highest-yield category -- the early questions usually
    come from here.
 2. **American History** (30 questions): the colonial period,
-   Independence, the Civil War and its amendments, and
+   Independence, the [Civil War](/glossary/) and its amendments, and
    twentieth-century movements.
 3. **Integrated Civics** (13 questions): geography, symbols, and
    holidays -- the smallest bank and the easiest marks.

@@ -18,9 +18,9 @@ description: "Portfolio choice solved by Lagrangian: the minimum-variance fronti
 
 ### 1. The Investor's Problem
 
-**Definition.** With $n$ risky assets, expected returns $\mu \in \mathbb{R}^n$, and covariance
+**Definition.** With $n$ risky assets, expected returns $\mu \in \mathbb{R}^n$, and [covariance](/glossary/)
 matrix $\Sigma$ (symmetric, positive definite), a portfolio is a weight vector $w$ with
-$\mathbf{1}'w = 1$. Its mean is $w'\mu$ and its variance is $w'\Sigma w$. The investor picks $w$
+$\mathbf{1}'w = 1$. Its mean is $w'\mu$ and its [variance](/glossary/) is $w'\Sigma w$. The investor picks $w$
 to minimise variance for a target mean $\mu_p$:
 
 $$
@@ -28,11 +28,11 @@ $$
 $$
 
 Positive definiteness of $\Sigma$ is the assumption doing the work: without it, some direction
-reduces variance indefinitely (an arbitrage in disguise), and the minimiser is not unique.
+reduces variance indefinitely (an [arbitrage](/glossary/) in disguise), and the minimiser is not unique.
 
 ### 2. The Frontier Is Two Funds
 
-**Theorem 2.1 (Two-fund separation, risky case).** Every minimum-variance portfolio is a
+**Theorem 2.1 ([Two-fund separation](/glossary/), risky case).** Every minimum-variance portfolio is a
 combination of two fixed portfolios.
 
 **Proof.** The Lagrangian is
@@ -66,7 +66,7 @@ portfolios, regardless of how many assets exist.
 
 ### 3. Adding a Risk-Free Asset: The Tangency Portfolio
 
-**Definition.** With a risk-free asset returning $r_f < \min_i \mu_i$, weights extend to
+**Definition.** With a [risk-free asset](/glossary/) returning $r_f < \min_i \mu_i$, weights extend to
 $w \in \mathbb{R}^n$ with the remainder $1 - \mathbf{1}'w$ in the risk-free asset. The problem
 loses the budget constraint:
 
@@ -75,7 +75,7 @@ $$
 $$
 
 **Theorem 3.1.** Every efficient portfolio holds the risk-free asset and one fixed risky
-portfolio, the **tangency portfolio**:
+portfolio, the **[tangency portfolio](/glossary/)**:
 
 $$
 w_t = \frac{\Sigma^{-1}(\mu - r_f \mathbf{1})}{\mathbf{1}'\Sigma^{-1}(\mu - r_f \mathbf{1})}.
@@ -95,7 +95,7 @@ Normalising the risky weights to sum to one gives $w_t$. Every efficient portfol
 $(1 - \alpha) R_f + \alpha\, w_t$: cash plus the tangency. $\blacksquare$
 
 Geometrically: in mean--standard-deviation space, efficient combinations trace the line from
-$(0, r_f)$ tangent to the risky frontier; the line with the maximum Sharpe ratio. The tangency
+$(0, r_f)$ tangent to the risky frontier; the line with the maximum [Sharpe ratio](/glossary/). The tangency
 point is $w_t$; its slope is $\max$ Sharpe.
 
 ### 4. Market Clearing Makes the Tangency the Market
@@ -109,7 +109,7 @@ $$
 $$
 
 **Proof.** Summing every investor's risky holdings: aggregate risky demand is proportional to
-$w_t$ (each investor holds $w_t$ scaled by her wealth and risk appetite). Market clearing says
+$w_t$ (each investor holds $w_t$ scaled by her [wealth](/glossary/) and risk appetite). Market clearing says
 aggregate demand equals the aggregate supply of risky assets; the value-weighted **market
 portfolio** $M$. So $M = w_t$: the tangency *is* the market.
 
@@ -128,7 +128,7 @@ $$
 - **Only one risk is priced.** The CAPM prices covariance with the market; an asset's own
   variance appears nowhere. Idiosyncratic risk goes unpaid *because* it diversifies away; the
   arithmetic of Theorem 2.1's covariance structure, not a claim about investor psychology.
-- **Beta is a ratio of covariances.** Estimating it is the econometrics track's regression
+- **[Beta](/glossary/) is a ratio of covariances.** Estimating it is the econometrics track's regression
   problem; the theory here says what the population value means.
 - **The assumptions are the content.** Everyone holds the tangency requires same beliefs
   (common $\mu, \Sigma$), a single horizon, frictionless borrowing at $r_f$, and no taxes.

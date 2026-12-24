@@ -54,7 +54,7 @@ ordering.
 
 1. $|z| \geq 0$ with equality iff $z = 0$
 2. $|zw| = |z||w|$
-3. $|z + w| \leq |z| + |w|$ (triangle inequality)
+3. $|z + w| \leq |z| + |w|$ (triangle [inequality](/glossary/))
 4. $\bigl||z| - |w|\bigr| \leq |z - w|$ (reverse triangle inequality)
 
 _Proof of (3)._
@@ -147,7 +147,7 @@ $(1 + i)^{20} = (\sqrt{2})^{20}\, e^{20\pi i/4} = 2^{10}\, e^{5\pi i} = 1024\,e^
 
 By de Moivre: $\cos(5\theta) + i\sin(5\theta) = (\cos\theta + i\sin\theta)^5$.
 
-Expanding the right side by the binomial theorem and equating real parts:
+Expanding the right side by the [binomial](/glossary/) theorem and equating real parts:
 
 $\cos(5\theta) = \cos^5\theta - 10\cos^3\theta\sin^2\theta + 5\cos\theta\sin^4\theta$.
 
@@ -162,7 +162,7 @@ $\sum_{k=0}^{n-1} \cos(k\theta) = \frac{\sin(n\theta/2)}{\sin(\theta/2)}\cos\!\l
 for $\theta \notin 2\pi\mathbb{Z}$.
 
 Consider $S = \sum_{k=0}^{n-1} e^{ik\theta} = \frac{1 - e^{in\theta}}{1 - e^{i\theta}}$ (geometric
-series with $r = e^{i\theta} \neq 1$).
+[series](/glossary/) with $r = e^{i\theta} \neq 1$).
 
 $S = \frac{e^{in\theta/2}(e^{-in\theta/2} - e^{in\theta/2})}{e^{i\theta/2}(e^{-i\theta/2} - e^{i\theta/2})}
 = e^{i(n-1)\theta/2} \cdot \frac{\sin(n\theta/2)}{\sin(\theta/2)}$.
@@ -233,7 +233,7 @@ $z_0 = 2\,e^{i\pi/8}$, $z_1 = 2\,e^{i5\pi/8}$, $z_2 = 2\,e^{i9\pi/8}$, $z_3 = 2\
 
 The roots are
 $z_k = \rho^{1/n}\, e^{i(\phi + 2\pi k)/n} = z_0 \cdot \left(e^{2\pi i/n}\right)^k = z_0 \cdot \omega^k$
-where $\omega = e^{2\pi i/n}$ is a primitive $n$-th root of unity. This is a geometric sequence With
+where $\omega = e^{2\pi i/n}$ is a primitive $n$-th root of unity. This is a geometric [sequence](/glossary/) With
 ratio $\omega$.
 
 </details>
@@ -242,7 +242,7 @@ ratio $\omega$.
 
 ## Intuition
 
-Complex numbers solve the problem that $x^2 = -1$ has no real solution: we directly declare that $i$ exists and build the algebra on top of it. The key insight is that complex numbers are two-dimensional, each one is a point in the plane, not a point on a line. Addition is vector addition; multiplication combines scaling and rotation. The modulus measures distance from the origin, and the argument measures angle. Polar form $re^{i\theta}$ makes multiplication natural: multiply the magnitudes and add the angles. Euler's formula $e^{i\theta} = \cos\theta + i\sin\theta$ bridges exponential and trigonometric functions, revealing that complex exponentials trace circles.
+Complex numbers solve the problem that $x^2 = -1$ has no real solution: we directly declare that $i$ exists and build the algebra on top of it. The key insight is that complex numbers are two-dimensional, each one is a point in the plane, not a point on a line. Addition is [vector](/glossary/) addition; multiplication combines scaling and rotation. The modulus measures distance from the origin, and the argument measures angle. Polar form $re^{i\theta}$ makes multiplication natural: multiply the magnitudes and add the angles. Euler's formula $e^{i\theta} = \cos\theta + i\sin\theta$ bridges exponential and trigonometric functions, revealing that complex exponentials trace circles.
 
 ### 1.10 Common Mistakes
 
@@ -263,10 +263,10 @@ The argument $\arg(z)$ is multi-valued: if $\theta$ is an argument, then so is $
 
 ## Cross-References
 
-- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The epsilon-delta definition of limits extends logically to complex sequences and the topology of the complex plane.
+- **[Sequences and Limits](/3-real-analysis/sequences-and-limits/)**: The epsilon-delta definition of limits extends logically to complex sequences and the [topology](/glossary/) of the complex plane.
 - **[Partial Derivatives](/4-multivariable-calculus/partial-derivatives/)**: Complex differentiability relates to the Cauchy-Riemann equations, which involve partial derivatives of real and imaginary parts.
 - **[Fourier Series](/5-ordinary-differential-equations/fourier-series/)**: Euler's formula connects complex exponentials to trigonometric functions used in Fourier analysis.
-- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform extends to complex analysis through the Bromwich integral and residue calculus.
+- **[Laplace Transforms](/5-ordinary-differential-equations/laplace-transforms/)**: The Laplace transform extends to complex analysis through the Bromwich [integral](/glossary/) and residue calculus.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)

@@ -21,7 +21,7 @@ categories:
 
 ## Classic I/O (java.io)
 
-The `java.io` package has been part of the platform since JDK 1.0. It is stream-oriented: open a
+The `java.io` [package](/glossary/) has been part of the platform since JDK 1.0. It is stream-oriented: open a
 Stream, read or write bytes or characters sequentially, and close it. Despite NIO (JDK 1.4) and
 NIO.2 (JDK 7), classic I/O remains the foundation for most Java programs.
 
@@ -158,9 +158,9 @@ returns a `Stream&lt;String&gt;`.
 
 ### File I/O Patterns with try-with-resources
 
-Try-with-resources (JDK 7) is the correct way to manage I/O resources. Every stream, reader, writer,
+[Try-with-resources](/glossary/) (JDK 7) is the correct way to manage I/O resources. Every stream, reader, writer,
 Channel, and `Scanner` implements `AutoCloseable`. Resources are closed in reverse declaration order
-even if an exception is thrown.
+even if an [exception](/glossary/) is thrown.
 
 ```java
 // Reading a text file line by line (the most common pattern)
@@ -204,7 +204,7 @@ Finalization is unreliable for cleanup.
 
 ### Serialization and Externalizable
 
-Java serialization (`java.io.Serializable`) converts an object graph into a byte stream and back. It
+Java [serialization](/glossary/) (`java.io.Serializable`) converts an [object](/glossary/) graph into a byte stream and back. It
 is deceptively easy to use and deceptively hard to use correctly.
 
 ```java
@@ -224,15 +224,15 @@ every key and value object.
 
 **Common Pitfalls with Serialization:**
 
-- **`serialVersionUID` mismatch.** Not declaring it means the compiler generates one from the class
-  structure. Any change breaks deserialization. Always declare it explicitly.
+- **`serialVersionUID` mismatch.** Not declaring it means the compiler generates one from the [class](/glossary/)
+  structure. Any change breaks [deserialization](/glossary/). Always declare it explicitly.
 - **Transient fields** are not automatically deserialized. Implement `readObject()` to restore them.
 - **Security risk.** Deserializing untrusted data is an RCE vector. Use `ObjectInputFilter` (JDK
   9+).
 - **Performance.** Slow compared to protobuf, Avro, or Jackson. Produces large byte streams.
 
 For finer control, implement `Externalizable` instead of `Serializable`. You must implement
-`writeExternal(ObjectOutput)` and `readExternal(ObjectInput)`And provide a zero-arg constructor:
+`writeExternal(ObjectOutput)` and `readExternal(ObjectInput)`And provide a zero-arg [constructor](/glossary/):
 
 ```java
 public class Config implements Externalizable {
@@ -302,7 +302,7 @@ NIO.2, introduced in JDK 7 (JSR 203), is a modern file API that addresses the de
 | Feature           | `java.io.File`                         | `java.nio.file.Path`                                  |
 | ----------------- | -------------------------------------- | ----------------------------------------------------- |
 | Mutability        | Mutable (state changes on each call)   | Immutable                                             |
-| Path operations   | Manual string manipulation             | `resolve()``normalize()``relativize()`                |
+| Path operations   | Manual [string](/glossary/) manipulation             | `resolve()``normalize()``relativize()`                |
 | Symbolic links    | `getCanonicalPath()` (throws on error) | `Files.readSymbolicLink()``LinkOption.NOFOLLOW_LINKS` |
 | Metadata          | `length()``lastModified()`             | `Files.getAttribute()``Files.readAttributes()`        |
 | File watching     | Not supported                          | `WatchService`                                        |
@@ -369,7 +369,7 @@ Relativize across roots, you must handle the logic manually.
 
 ### Files Utility Class
 
-The `Files` class (JDK 7) is a collection of static methods for file operations. It replaces most
+The `Files` class (JDK 7) is a collection of [static](/glossary/) methods for file operations. It replaces most
 `java.io.File` methods and adds many new ones.
 
 #### Reading and Writing
@@ -450,7 +450,7 @@ Files.walkFileTree(dir, new SimpleFileVisitor<>() {
 ### File Attributes and Permissions
 
 NIO.2 provides a rich attribute API through `Files.getAttribute()`, `Files.readAttributes()` and The
-`BasicFileAttributes` interface.
+`BasicFileAttributes` [interface](/glossary/).
 
 ```java
 // Read basic attributes in a single system call
@@ -611,7 +611,7 @@ Key channel types:
 | `DatagramChannel`     | Read/Write  | Both                  | UDP                        |
 | `SocketChannel`       | Read/Write  | Both                  | TCP client                 |
 | `ServerSocketChannel` | Accept only | Both                  | TCP server                 |
-| `Pipe.SourceChannel`  | Read only   | Blocking only         | Inter-thread communication |
+| `Pipe.SourceChannel`  | Read only   | Blocking only         | Inter-[thread](/glossary/) communication |
 | `Pipe.SinkChannel`    | Write only  | Blocking only         | Inter-thread communication |
 
 </div>
@@ -1044,7 +1044,7 @@ try (FileChannel ch = FileChannel.open(Path.of("data.db"),
 | Forgetting to `flip()` a buffer         | Reading stale or no data                | Always `flip()` before reading                   |
 | Not removing `SelectionKey` from set    | Infinite loop in selector               | Call `iterator.remove()`                         |
 | Relying on platform default charset     | Platform-dependent behavior             | Explicit charset on every Reader/Writer          |
-| Mixing Reader and Stream on same source | Data corruption from buffer consumption | Use only one abstraction per source              |
+| Mixing Reader and Stream on same source | Data corruption from buffer consumption | Use only one [abstraction](/glossary/) per source              |
 | Assuming `transferTo` transfers all     | Partial copy                            | Loop until all bytes transferred                 |
 | File locking on NFS                     | Lock not respected                      | Use a distributed lock service (Zookeeper, etcd) |
 | `WatchService` not resetting key        | No further events delivered             | Always call `key.reset()`                        |
@@ -1058,7 +1058,7 @@ Java I/O comes in two flavors: classic streams and NIO buffers. Streams are like
 
 ## Worked Examples
 
-**Example 1: Java ArrayList operations**
+**Example 1: Java [ArrayList](/glossary/) operations**
 
 Create an ArrayList, add elements, and iterate using a for-each loop.
 

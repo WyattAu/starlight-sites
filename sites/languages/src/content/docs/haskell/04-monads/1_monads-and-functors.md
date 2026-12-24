@@ -707,7 +707,7 @@ runApp config state action =
 ## Cross-References
 
 - **[Types and Functions](/haskell/01-basics/types-and-functions/):** Type classes and function composition underlying functor and monad operations.
-- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** Pattern matching on Maybe, Either, and list constructors in monadic code.
+- **[Pattern Matching](/haskell/02-pattern-matching/pattern-matching/):** [Pattern matching](/glossary/) on Maybe, Either, and list constructors in monadic code.
 - **[Advanced Types](/haskell/05-advanced/advanced-types/):** Type families and GADTs used to implement custom monad transformers.
 
 ## Common Mistakes

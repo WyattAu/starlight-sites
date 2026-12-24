@@ -15,12 +15,12 @@ description: "Fundamental groups, van Kampen, singular and simplicial homology, 
 }
 </script>
 
-Algebraic topology works by attaching an algebraic invariant to a space and then
+Algebraic [topology](/glossary/) works by attaching an algebraic invariant to a space and then
 computing that invariant. The fundamental group measures one-dimensional holes.
 Homology measures holes of every dimension, and it does so in a form where the
 two halves of the story -- "chains" and "cycles" -- are actual algebraic objects
 you can manipulate. The entire subject is the observation that the pieces fit:
-the fundamental group is $H_1$ with extra structure, and the long exact sequence
+the fundamental group is $H_1$ with extra structure, and the long exact [sequence](/glossary/)
 of a pair is what makes the two fit together.
 
 The progression below is deliberate. Sections 9.1 to 9.5 build the fundamental
@@ -346,7 +346,7 @@ $$
 $$
 
 The first map is injective, so $H_1(\Sigma_2) = \operatorname{coker}\,(1,-1) = \mathbb{Z}^4 / \langle (1,-1) \rangle \cong \mathbb{Z}^3$, since $(1,-1)$ is
-primitive and the quotient of $\mathbb{Z}^2$ by a primitive rank-one submodule
+primitive and the quotient of $\mathbb{Z}^2$ by a primitive [rank](/glossary/)-one submodule
 is $\mathbb{Z}$. And the last map is injective, so nothing further is contributed.
 Hence
 
@@ -500,7 +500,7 @@ of surfaces is indexed by a single integer.
 ## Cross-References
 
 - **[Metric Spaces](/9-topology/metric-spaces/)** -- the metric structure
-  underpins the continuity and convergence used throughout.
+  underpins the [continuity](/glossary/) and [convergence](/glossary/) used throughout.
 - **[Closed Sets, Closure, Interior, and Boundary](/9-topology/closed-sets-closure-interior-and-boundary/)** -- open and closed sets are what make covering spaces and CW-complexes well defined.
 - **[Compactness](/9-topology/compactness/)** -- every finite CW-complex is compact, which is what makes the Euler characteristic a homotopy invariant.
 - **[Separation Axioms](/9-topology/separation-axioms/)** -- the hypotheses of the lifting theorem and van Kampen.

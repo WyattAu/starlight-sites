@@ -14,12 +14,12 @@ categories:
 ## What is the Reflog
 
 The **reflog** (reference log) is Git's built-in safety net. It records every change to the HEAD
-reference and to each branch reference, creating a chronological audit trail of all movements in the
+reference and to each [branch](/glossary/) reference, creating a chronological audit trail of all movements in the
 repository. Even after operations that appear destructive,
 `git reset --hard`, `git rebase`, `git commit --amend`the reflog retains a record of where the
 references were before.
 
-Think of the reflog as Git's **undo history**. While `git log` shows the commit history (the DAG),
+Think of the reflog as Git's **undo history**. While `git log` shows the [commit](/glossary/) history (the DAG),
 the reflog shows the **reference movement history**.
 
 ## How the Reflog Works
@@ -183,7 +183,7 @@ Reflog entries do not persist forever. By default:
 
 An object is only deleted when:
 
-1. It is **unreachable** (not referenced by any branch, tag, stash, or reflog entry).
+1. It is **unreachable** (not referenced by any branch, tag, [stash](/glossary/), or reflog entry).
 2. `git gc --prune` has been run (or `git gc` runs automatically).
 3. The reflog entries pointing to it have expired.
 

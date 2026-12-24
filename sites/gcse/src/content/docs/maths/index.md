@@ -50,8 +50,8 @@ categories:
 Comprehensive revision notes for GCSE Maths, covering all major exam boards (AQA, Edexcel, OCR,
 WJEC).
 
-These notes cover the full GCSE Mathematics specification, from number and algebra through to
-geometry, ratio, and statistics. Each topic page includes key methods, worked examples, and
+These notes cover the full GCSE Mathematics specification, from number and [algebra](/glossary/) through to
+geometry, [ratio](/glossary/), and statistics. Each topic page includes key methods, worked examples, and
 exam-style questions to test your understanding. The content is mapped to the national curriculum
 and organised by topic for easy navigation.
 
@@ -65,24 +65,24 @@ and organised by topic for easy navigation.
 
 ## Topics Covered
 
-- **Number**, arithmetic, fractions, decimals, percentages, indices and roots, standard form,
+- **Number**, arithmetic, fractions, decimals, percentages, [indices](/glossary/) and roots, standard form,
   surds, financial maths, bounds and accuracy
 - **Algebra**, expressions and formulae, solving equations, inequalities, sequences, graphs of
   linear and quadratic functions, simultaneous equations, rearranging formulae
 - **Ratio, Proportion & Rates of Change**, ratio, direct and inverse proportion, compound units
-  (speed, density, pressure), growth and decay, compound interest
-- **Geometry**, angles, triangles and polygons, circles (circumference, area, arcs, sectors), 3D
-  shapes, transformations, congruence and similarity, Pythagoras" theorem, trigonometry, vectors
+  (speed, [density](/glossary/), pressure), growth and decay, [compound interest](/glossary/)
+- **Geometry**, angles, triangles and polygons, circles (circumference, [area](/glossary/), arcs, sectors), 3D
+  shapes, transformations, [congruence](/glossary/) and [similarity](/glossary/), Pythagoras" theorem, [trigonometry](/glossary/), vectors
 - **Statistics**, data collection and sampling, representing data (charts, tables, histograms,
-  cumulative frequency), measures of central tendency and spread, scatter graphs and correlation,
-  probability
+  cumulative [frequency](/glossary/)), measures of central tendency and spread, scatter graphs and correlation,
+  [probability](/glossary/)
 
 ## How to Use These Notes
 
 - Start with the topics you find most challenging and work through the notes systematically
 - Try to explain each concept back in your own words after reading a section
 - Use the topic links above to jump between related concepts when revising
-- Combine these notes with past paper practice for the best results
+- Combine these notes with past [paper](/glossary/) practice for the best results
 
 ## Study Tips
 

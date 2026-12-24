@@ -22,14 +22,14 @@ categories:
 ## Scottish Highers Chemistry
 
 Higher Chemistry covers chemical reactions, bonding, energy changes, acids and bases, organic
-chemistry, and analytical techniques. The course builds on National 5 knowledge with greater depth
+chemistry, and [analytical techniques](/glossary/). The course builds on [National 5](/glossary/) knowledge with greater depth
 and mathematical content.
 
 ## Topics
 
 ### Chemical Reactions & Bonding
 
-Chemical bonding, intermolecular forces, reaction rates, equilibrium, and enthalpy changes.
+Chemical bonding, [intermolecular forces](/glossary/), reaction rates, [equilibrium](/glossary/), and [enthalpy](/glossary/) changes.
 
 → **[Full notes](/chemistry/1-structure-bonding/structure-bonding/)**
 
@@ -60,24 +60,24 @@ Chromatography, spectroscopy, volumetric analysis, and instrumental methods.
 ## Study Tips
 
 Practise balancing equations and calculating molar quantities until they are second nature. For
-organic chemistry, learn the functional group reactions systematically. SQA often tests real-world
+[organic chemistry](/glossary/), learn the functional group reactions systematically. SQA often tests real-world
 applications.
 
 ## Exam Information
 
-These notes are aligned with the official SQA syllabus and cover Higher and Advanced Higher
+These notes are aligned with the official SQA syllabus and cover Higher and [Advanced Higher](/glossary/)
 material. Each topic includes worked examples, common pitfalls, and practice problems to reinforce
 understanding.
 
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or project components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
 
-1. Start with the topic you find most challenging and work through systematically
+1. Start with the topic you find most challenging and [work](/glossary/) through systematically
 2. Complete all worked examples before moving on. They reinforce key concepts
 3. Review the Common Pitfalls section in each topic to avoid frequent mistakes
 4. Use the Summary section as a quick reference for last-minute revision
@@ -114,7 +114,7 @@ Each page in this section includes:
 1. Read the introductory page to understand the topic overview
 2. Work through each sub-topic in order
 3. Attempt the practice questions before checking solutions
-4. Use the flashcards to revise key terminology
+4. Use the [flashcards](/glossary/) to revise key terminology
 5. Complete the diagnostic test to identify remaining gaps
 
 ## Key Topics
@@ -126,7 +126,7 @@ Each page in this section includes:
 
 ## Revision Strategies
 
-- **Active Recall**: Test yourself regularly rather than re-reading notes
+- **[Active Recall](/glossary/)**: Test yourself regularly rather than re-reading notes
 - **Spaced Practice**: Revisit this topic at increasing intervals
 - **Interleaving**: Mix with other topics during revision sessions
 - **Elaboration**: Explain concepts in your own words
@@ -167,7 +167,7 @@ This page includes:
 ## Revision Strategies
 
 - **Active Recall**: Test yourself on the material rather than passively re-reading
-- **Spaced Repetition**: Review this content at increasing intervals
+- **[Spaced Repetition](/glossary/)**: Review this content at increasing intervals
 - **Interleaving**: Mix this topic with others during study sessions
 - **Elaborative Interrogation**: Ask yourself why each concept works
 

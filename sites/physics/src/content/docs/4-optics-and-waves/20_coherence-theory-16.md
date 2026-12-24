@@ -112,7 +112,7 @@ $$
 - **Optical coherence tomography (OCT):** Uses low-coherence interferometry to image subsurface
   tissue structure. The short coherence length of broadband light provides micron-scale axial
   resolution.
-- **LIDAR:** Coherent LIDAR uses temporal coherence for Doppler velocity measurement of remote
+- **LIDAR:** Coherent LIDAR uses temporal coherence for Doppler [velocity](/glossary/) measurement of remote
   targets. The coherence length determines the maximum range.
 - **Radio astronomy:** Very Long Baseline Interferometry (VLBI) uses spatial coherence across
   telescope arrays separated by thousands of kilometres to achieve angular resolution of

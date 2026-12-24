@@ -17,7 +17,7 @@ description: "For bosons, the average occupation of a single-particle state of e
 }
 </script>
 
-**History.** Satyendra Nath Bose derived Planck's law in 1924 by counting photon states with a new statistics, and sent the paper to Einstein asking for translation; Einstein recognised the method, translated it himself, and extended the counting to massive particles in 1925, predicting the condensation now carrying both names. The condensate was first realised in Eric Cornell and Carl Wieman's 1995 rubidium experiment, seventy years after the prediction, work recognised by the 2001 Nobel Prize.
+**History.** Satyendra Nath Bose derived Planck's law in 1924 by counting [photon](/glossary/) states with a new statistics, and sent the paper to Einstein asking for translation; Einstein recognised the method, translated it himself, and extended the counting to massive particles in 1925, predicting the condensation now carrying both names. The condensate was first realised in Eric Cornell and Carl Wieman's 1995 rubidium experiment, seventy years after the prediction, [work](/glossary/) recognised by the 2001 Nobel Prize.
 
 **Ponder (attempt the overflow).** Attempt to compute how many particles the excited states of a Bose gas can hold at temperature T, using the density of states and the Bose distribution. What happens to the surplus when the total exceeds that number, and what is the condensed fraction at zero temperature?
 
@@ -99,7 +99,7 @@ $$
 = \frac{3}{2}\,Nk_BT_c\,\zeta\!\left(\frac{5}{2}\right)\Big/\zeta\!\left(\frac{3}{2}\right)\,\left(\frac{T}{T_c}\right)^{5/2}
 $$
 
-The heat capacity:
+The [heat](/glossary/) capacity:
 
 $$
 C_V = \frac{15}{4}\,Nk_B\,\zeta\!\left(\frac{5}{2}\right)\Big/\zeta\!\left(\frac{3}{2}\right)\,\left(\frac{T}{T_c}\right)^{3/2} \propto T^{3/2}
@@ -162,7 +162,7 @@ who achieved BEC at temperatures of a few hundred nanokelvin. $\blacksquare$
 | Condensate fraction | $\frac{N_0}{N} = 1 - (T/T_c)^{3/2}$ | Order parameter below $T_c$ |
 | Energy below $T_c$ | $U \propto Nk_B T_c (T/T_c)^{5/2}$ | Deviates from equipartition |
 | Heat capacity | $C_V \propto T^{3/2}$ below $T_c$ | Signature of BEC phase |
-| de Broglie wavelength | $\lambda_{\text{th}} = h/\sqrt{2\pi m k_B T}$ | BEC occurs when $n\lambda_{\text{th}}^3 \approx 2.612$ |
+| [de Broglie wavelength](/glossary/) | $\lambda_{\text{th}} = h/\sqrt{2\pi m k_B T}$ | BEC occurs when $n\lambda_{\text{th}}^3 \approx 2.612$ |
 
 </div>
 
@@ -176,7 +176,7 @@ who achieved BEC at temperatures of a few hundred nanokelvin. $\blacksquare$
 ### Applications
 
 - **Atom lasers:** A BEC releases coherent matter waves, analogous to an optical laser. Coherence lengths exceeding 1 mm have been demonstrated.
-- **Precision measurement:** BEC interferometry measures gravitational acceleration, rotations, and fundamental constants with extreme sensitivity.
+- **Precision measurement:** BEC interferometry measures gravitational [acceleration](/glossary/), rotations, and fundamental constants with extreme sensitivity.
 - **Superfluid helium:** Liquid $^4$ He below 2.17 K exhibits superfluidity, with approximately 10% of atoms in the condensate (strongly interacting, unlike the ideal gas model).
 - **Quantum simulation:** Optical lattices loaded with BEC simulate the Hubbard model, enabling studies of quantum phase transitions.
 - **Slow light:** Electromagnetically induced transparency in BEC reduces light speed to metres per second.

@@ -19,7 +19,7 @@ description: "Contour integration is a powerful tool for evaluating definite int
 
 ### 9.1 Evaluation of Real Integrals
 
-Contour integration is a powerful tool for evaluating definite integrals.
+Contour [integration](/glossary/) is a powerful tool for evaluating definite integrals.
 
 ### 9.2 Integrals of Rational Functions over the Real Line
 
@@ -33,7 +33,7 @@ $$
 Where the sum is over poles in the upper half-plane.
 
 _Proof._ Integrate $f(z)$ over the semicircular contour $\gamma_R$ consisting of $[-R, R]$ on the
-Real axis and the semicircle $|z| = R$ in the upper half-plane. As $R \to \infty$ The integral over
+Real axis and the semicircle $|z| = R$ in the upper half-plane. As $R \to \infty$ The [integral](/glossary/) over
 the semicircle vanishes (since $|f(z)| \leq M/R^2$ and the length is $\pi R$). $\blacksquare$
 
 ### 9.3 Worked Example
@@ -54,7 +54,7 @@ For integrals of the form $\int_0^{2\pi} R(\cos\theta, \sin\theta)\, d\theta$ Su
 $z = e^{i\theta}$ So $dz = iz\, d\theta$, $\cos\theta = \frac{z + z^{-1}}{2}$
 $\sin\theta = \frac{z - z^{-1}}{2i}$.
 
-The integral becomes $\int_{|z|=1} f(z)\, dz$ where $f(z)$ is a rational function.
+The integral becomes $\int_{|z|=1} f(z)\, dz$ where $f(z)$ is a rational [function](/glossary/).
 
 ### 9.5 Worked Example
 
@@ -180,7 +180,7 @@ When a simple pole lies on the real axis, the principal value integral includes 
 When substituting $z = e^{i\theta}$, the integral $\int_0^{2\pi} R(\cos\theta, \sin\theta)\, d\theta$ becomes $\int_{|z|=1} f(z)\, dz$ where $f(z)$ is a rational function. Forgetting to replace $d\theta$ with $dz/(iz)$ or making errors in the substitution leads to incorrect results.
 
 **Mistake 5: Assuming that the integral over the semicircular arc vanishes.**
-The integral over the semicircular arc vanishes only if the integrand decays sufficiently fast. For rational functions, the condition $\deg(Q) \geq \deg(P) + 2$ ensures this. For other integrands, check the decay explicitly using the ML inequality or Jordan's lemma.
+The integral over the semicircular arc vanishes only if the integrand decays sufficiently fast. For rational functions, the condition $\deg(Q) \geq \deg(P) + 2$ ensures this. For other integrands, check the decay explicitly using the ML [inequality](/glossary/) or Jordan's lemma.
 
 ## Intuition
 

@@ -233,13 +233,13 @@ struct ModifierDemo: View \{
 \}
 ```
 
-**Solution:** `CardModifier` encapsulates the card styling logic in a reusable `ViewModifier`. The `extension View` method provides a fluent API. Different configurations are achieved by passing parameters to the convenience method, keeping the modifier flexible and composable.
+**Solution:** `CardModifier` encapsulates the card styling logic in a reusable `ViewModifier`. The `extension View` method provides a fluent API. Different configurations are achieved by passing parameters to the convenience method, keeping the [modifier](/glossary/) flexible and composable.
 
 ---
 
 ### Exercise 5: Navigation with NavigationStack
 
-**Problem:** Build a list-detail navigation pattern using `NavigationStack`. The list shows items, and tapping navigates to a detail view. Include a search bar and a toolbar button that presents a sheet.
+**Problem:** Build a [list](/glossary/)-detail navigation pattern using `NavigationStack`. The list shows items, and tapping navigates to a detail view. Include a search bar and a toolbar button that presents a sheet.
 
 ```swift
 import SwiftUI
@@ -324,19 +324,19 @@ struct InfoSheet: View \{
 
 ## Intuition
 
-**SwiftUI is a declarative UI framework:** Instead of imperatively modifying UI elements, you describe what the UI should look like for a given state, and SwiftUI handles the updates. This eliminates many categories of UI bugs.
+**[SwiftUI](/glossary/) is a declarative UI framework:** Instead of imperatively modifying UI elements, you describe what the UI should look like for a given state, and SwiftUI handles the updates. This eliminates many categories of UI bugs.
 
 **Why it matters:** SwiftUI dramatically reduces the amount of code needed to build reactive, animated user interfaces for Apple platforms.
 
-**The key insight:** SwiftUI's @State and @Binding properties create a unidirectional data flow, state flows down, events flow up, making UI behaviour predictable and testable.
+**The key insight:** SwiftUI's [@State](/glossary/) and [@Binding](/glossary/) properties create a unidirectional data flow, state flows down, events flow up, making UI behaviour predictable and testable.
 
 ## Common Mistakes
 
-**Mutating state in init instead of using @State:** SwiftUI views are structs. If you modify properties in init, those changes are not reflected in the UI. Use @State for mutable view state. @State properties are stored separately from the view struct.
+**Mutating state in init instead of using @State:** SwiftUI views are structs. If you modify properties in init, those changes are not reflected in the UI. Use @State for mutable view state. @State properties are stored separately from the view [struct](/glossary/).
 
 **Confusing @State with @Binding:** @State owns the data (declared in the parent view). @Binding references data owned by a parent. Using @State when you need @Binding creates separate state instances that dont sync.
 
-**Ignoring view identity:** SwiftUI identifies views by their position in the view tree. Using ForEach without stable, unique identifiers causes rendering bugs. Always provide id: or use Identifiable conformance for collections.
+**Ignoring view identity:** SwiftUI identifies views by their position in the view tree. Using [ForEach](/glossary/) without stable, unique identifiers causes rendering bugs. Always provide id: or use Identifiable [conformance](/glossary/) for collections.
 
 ## See Also
 

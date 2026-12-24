@@ -325,7 +325,7 @@ struct per_thread_stats {
 };
 ```
 
-For class members that are accessed by different threads, pad each member:
+For [class](/glossary/) members that are accessed by different threads, pad each member:
 
 ```cpp
 class concurrent_metrics {
@@ -396,7 +396,7 @@ int main() {
 
 Designing data structures for cache efficiency can yield 10-100x performance improvements:
 
-1. **Array of structures (AoS) vs. Structure of arrays (SoA):**
+1. **[Array](/glossary/) of structures (AoS) vs. Structure of arrays (SoA):**
 
 ```cpp
 // AoS: Good for accessing all fields of one entity
@@ -421,7 +421,7 @@ all fields of individual entities (e.g., collision detection).
 1. **Compact data types:** Use `float` instead of `double` when precision allows. Use `int32_t`
    instead of `int64_t`. Smaller types mean more elements per cache line.
 
-2. **Avoid pointer chasing:** Linked lists, trees with heap-allocated nodes, and `std::map` cause
+2. **Avoid [pointer](/glossary/) chasing:** Linked lists, trees with heap-allocated nodes, and `std::map` cause
    cache misses on every traversal. Prefer contiguous containers (`std::vector`, `std::deque`) and
    flat data structures.
 
@@ -479,7 +479,7 @@ Value. The write is visible only when:
 The C++ memory model abstracts this into memory ordering constraints:
 
 - `memory_order_release` ensures that prior stores are visible to cores that subsequently perform
-  `memory_order_acquire` on the same atomic variable.
+  `memory_order_acquire` on the same atomic [variable](/glossary/).
 - `memory_order_seq_cst` ensures a single total order over all seq_cst operations.
 
 ### Cache Coherence vs. Memory Model
@@ -496,7 +496,7 @@ The distinction matters because:
 
 - Cache coherence does not prevent **store-to-load reordering** (the store buffer allows a load to
   bypass a pending store to a different address).
-- Cache coherence does not prevent **compiler reordering** (the compiler may reorder independent
+- Cache coherence does not prevent **[compiler](/glossary/) reordering** (the compiler may reorder independent
   memory operations).
 - The memory model adds ordering constraints on top of cache coherence.
 

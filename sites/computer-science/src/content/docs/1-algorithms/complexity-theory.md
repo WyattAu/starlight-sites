@@ -60,14 +60,14 @@ $f(n) = \omega(g(n))$: $\lim_{n \to \infty} \frac{f(n)}{g(n)} = \infty$.
 
 <div class="table-wrap">
 
-| Class          | Name              | Example                      |
+| [Class](/glossary/)          | Name              | Example                      |
 | -------------- | ----------------- | ---------------------------- |
-| $O(1)$         | Constant          | Hash table access            |
-| $O(\log n)$    | Logarithmic       | Binary search                |
+| $O(1)$         | Constant          | [Hash table](/glossary/) access            |
+| $O(\log n)$    | Logarithmic       | [Binary search](/glossary/)                |
 | $O(\sqrt{n})$  | Square root       | Trial division factorization |
-| $O(n)$         | Linear            | Array scan                   |
-| $O(n \log n)$  | Linearithmic      | Merge sort, heap sort        |
-| $O(n^2)$       | Quadratic         | Bubble sort, insertion sort  |
+| $O(n)$         | Linear            | [Array](/glossary/) scan                   |
+| $O(n \log n)$  | Linearithmic      | [Merge sort](/glossary/), [heap](/glossary/) sort        |
+| $O(n^2)$       | Quadratic         | [Bubble sort](/glossary/), [insertion sort](/glossary/)  |
 | $O(n^3)$       | Cubic             | Matrix multiplication        |
 | $O(2^n)$       | Exponential       | Subset enumeration           |
 | $O(n!)$        | Factorial         | Permutation generation       |
@@ -123,7 +123,7 @@ NP-hard problems are **at least as hard as every problem in NP**. They may or ma
 
 ### 2.5 NP-Complete
 
-A problem is **NP-complete** if it is both in NP and NP-hard:
+A problem is **[NP-complete](/glossary/)** if it is both in NP and NP-hard:
 
 $$
 \text{NP-complete} = \text{NP} \cap \text{NP-hard}
@@ -156,7 +156,7 @@ The class of problems whose complement can be verified in polynomial time.
 | ------ | -------------------------------------------------------------------- |
 | PSPACE | Solvable in polynomial space                                        |
 | EXP    | Solvable in exponential time $O(2^{n^k})$                            |
-| BPP    | Solvable by randomized algorithm with error $\leq 1/3$ (polynomial) |
+| BPP    | Solvable by randomized [algorithm](/glossary/) with error $\leq 1/3$ (polynomial) |
 
 </div>
 
@@ -218,7 +218,7 @@ SAT where each clause has **exactly 3 literals**.
 
 **Instance:** Graph $G = (V, E)$, integer $k$.
 
-**Question:** Is there a set $S \subseteq V$ with $|S| \leq k$ such that every edge has at least one endpoint in $S$?
+**Question:** Is there a set $S \subseteq V$ with $|S| \leq k$ such that every [edge](/glossary/) has at least one endpoint in $S$?
 
 ### 4.4 Clique
 
@@ -393,7 +393,7 @@ Some problems cannot be approximated within any constant factor unless P = NP.
 
 1. **Confusing NP with "not polynomial."** NP means verifiable in polynomial time, not "hard." P $\subseteq$ NP, so every problem in P is also in NP.
 
-2. **Confusing NP-hard with NP-complete.** NP-hard includes problems not in NP (e.g., the halting problem). NP-complete requires the problem to be both NP-hard and in NP.
+2. **Confusing NP-hard with NP-complete.** NP-hard includes problems not in NP (e.g., the [halting problem](/glossary/)). NP-complete requires the problem to be both NP-hard and in NP.
 
 3. **Incorrect reduction direction.** To prove $L$ is NP-hard, reduce a **known NP-hard problem** to $L$ (not the other way). The reduction goes from hard to unknown.
 
@@ -419,7 +419,7 @@ Some problems cannot be approximated within any constant factor unless P = NP.
 
 ## Summary
 
-- **Asymptotic notation** ($O$, $\Omega$, $\Theta$, $o$, $\omega$) describes growth rates of functions.
+- **[Asymptotic notation](/glossary/)** ($O$, $\Omega$, $\Theta$, $o$, $\omega$) describes growth rates of functions.
 - **P** = solvable in polynomial time; **NP** = verifiable in polynomial time.
 - **NP-complete** = NP $\cap$ NP-hard; the "hardest" problems in NP.
 - **Cook's theorem** establishes SAT as the first NP-complete problem.
@@ -429,7 +429,7 @@ Some problems cannot be approximated within any constant factor unless P = NP.
 
 ## Intuition
 
-Complexity theory classifies problems by their inherent difficulty. P contains problems solvable in polynomial time. NP contains problems verifiable in polynomial time. NP-complete problems are the hardest in NP, and solving any one in polynomial time would solve all. The P versus NP question asks whether every problem whose solution can be quickly verified can also be quickly solved, remaining one of mathematics' great open problems.
+[Complexity](/glossary/) theory classifies problems by their inherent difficulty. P contains problems solvable in polynomial time. NP contains problems verifiable in polynomial time. NP-complete problems are the hardest in NP, and solving any one in polynomial time would solve all. The P versus NP question asks whether every problem whose solution can be quickly verified can also be quickly solved, remaining one of mathematics' great open problems.
 
 ## Cross-References
 

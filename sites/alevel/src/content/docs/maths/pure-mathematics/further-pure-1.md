@@ -86,7 +86,7 @@ Equivalently: $(e^{i\theta})^n = e^{in\theta}$.
 
 ### 1.4 Roots of Unity
 
-The $n$th roots of unity are the solutions to $z^n = 1$:
+The $n$th [roots of unity](/glossary/) are the solutions to $z^n = 1$:
 
 $$
 z_k = e^{2\pi i k / n} = \cos\frac{2\pi k}{n} + i\sin\frac{2\pi k}{n}, \quad k = 0, 1, 2, \ldots, n-1
@@ -228,7 +228,7 @@ $$
 **Choosing $u$ and $dv$:** Use the LIATE priority: **L**ogarithmic, **I**nverse trig, **A**lgebraic,
 **T**rigonometric, **E**xponential. Choose $u$ from higher priority.
 
-**Repeated integration by parts** is needed when the integrand includes products like $x^n e^{ax}$,
+**Repeated [integration by parts](/glossary/)** is needed when the integrand includes products like $x^n e^{ax}$,
 $x^n \sin ax$, or $x^n \cos ax$.
 
 ### 3.2 Standard Integrals
@@ -506,7 +506,7 @@ $$
 
 ## Intuition
 
-Further Pure 1 extends familiar algebra into the complex plane and beyond. Complex numbers are like二维 coordinates but with multiplication that rotates and scales simultaneously. Matrices encode linear transformations, where multiplication composes actions and determinants measure area scaling. Integration by parts is a controlled exchange of complexity between two factors, and the integrating factor method transforms a difficult differential equation into a recognisable product rule. Polar coordinates replace the Cartesian grid with a compass and ruler, logically describing rotation and radial symmetry.
+Further Pure 1 extends familiar algebra into the [complex plane](/glossary/) and beyond. Complex numbers are like二维 coordinates but with multiplication that rotates and scales simultaneously. Matrices encode linear transformations, where multiplication composes actions and determinants measure area scaling. Integration by parts is a controlled exchange of complexity between two factors, and the integrating factor method transforms a difficult differential equation into a recognisable product rule. Polar coordinates replace the Cartesian grid with a compass and ruler, logically describing rotation and radial symmetry.
 
 ## Common Pitfalls
 
@@ -521,7 +521,7 @@ Further Pure 1 extends familiar algebra into the complex plane and beyond. Compl
 
 Further Pure 1 covers complex numbers (modulus-argument form, de Moivre, roots of unity, loci),
 matrices (operations, determinants, transformations, invariants), further calculus (integration by
-parts, standard integrals, first and second order ODEs), polar coordinates, hyperbolic functions,
+parts, standard integrals, first and second order ODEs), polar coordinates, [hyperbolic functions](/glossary/),
 and proof techniques (induction, contradiction, counterexamples). Mastery of these topics is
 essential before progressing to Further Pure 2.
 :::

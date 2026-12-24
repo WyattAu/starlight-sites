@@ -119,7 +119,7 @@ The play's title, drawn from the names of two actual New Orleans streetcar lines
 thematic axis. Blanche's journey from Desire to Cemeteries to Elysian Fields maps the trajectory
 from longing to mortality to a kind of underworld -- a progression that defines her character arc.
 Desire in the play is never simple or fulfilling; it is compulsive, destructive, and inextricable
-from death. Blanche's sexual history, her grief for her dead husband (who committed suicide after
+from death. Blanche's sexual [history](/glossary/), her grief for her dead husband (who committed suicide after
 she discovered his homosexuality), and her attraction to young men all point to a pattern in which
 desire serves as both a refuge from death and a means of courting it. Williams presents desire not
 as liberation but as a compulsion that consumes the self.
@@ -313,7 +313,7 @@ Tradition, in which external reality is subordinated to inner experience.
 
 ### Plastic Theatre
 
-Williams coined the term "plastic theatre" to describe his method of integrating all stage elements
+Williams coined the term "plastic [theatre](/glossary/)" to describe his method of integrating all stage elements
 -- scenery, lighting, costume, music, and sound -- into the dramatic language of the play. In
 Plastic theatre, these elements are not decorative but expressive: they carry meaning in the same
 way that dialogue and action do. The paper lantern, the coloured glass, the jungle-like growth on
@@ -352,7 +352,7 @@ Orleans setting.
 
 ### 2. "I don't want realism. I want magic! Yes, yes, magic! I try to give that to people. I misrepresent things to them. I don't tell truth, I tell what ought to be truth."
 
-This is Blanche's most explicit statement of her philosophy. It occurs in Scene 9, during her
+This is Blanche's most explicit statement of her [philosophy](/glossary/). It occurs in Scene 9, during her
 confrontation with Mitch, and it articulates the play's central paradox: that illusion, though
 False, may be more humane than truth. Blanche does not claim that her lies are harmless; she
 acknowledges that she "misrepresents" and "doesn't tell truth." But she insists that her
@@ -461,7 +461,7 @@ Success, running for 855 performances and winning the Pulitzer Prize for Drama. 
 as Stanley -- raw, magnetic, and physically commanding -- revolutionised American acting and
 established the method acting style as a dominant force in the theatre and cinema.
 
-The play has been adapted for film (1951, directed by Elia Kazan), opera (1998, by Andre Previn),
+The play has been adapted for [film](/glossary/) (1951, directed by Elia Kazan), opera (1998, by Andre Previn),
 And numerous stage revivals. Its influence on subsequent drama, particularly in its integration of
 psychological realism with expressionist technique, is difficult to overstate. Williams' plastic
 Theatre -- the idea that every element of the theatrical experience communicates meaning --

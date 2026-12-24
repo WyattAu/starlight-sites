@@ -18,7 +18,7 @@ description: "Every file and directory on a Linux system carries a set of permis
 ## Unix Permission Model
 
 Every file and directory on a Linux system carries a set of permission bits that control which users
-can read, write, or execute it. The kernel enforces these permissions during every file system
+can read, write, or execute it. The [kernel](/glossary/) enforces these permissions during every [file system](/glossary/)
 Operation.
 
 ### Permission Bits
@@ -30,7 +30,7 @@ Each file has three categories of permissions, each with three bits:
 | Category      | Read (r)                                    | Write (w)                                     | Execute (x)                |
 | ------------- | ------------------------------------------- | --------------------------------------------- | -------------------------- |
 | **Owner (u)** | Read file contents / List directory entries | Modify file / Create/delete directory entries | Run file / Enter directory |
-| **Group (g)** | Same as owner for group members             | Same                                          | Same                       |
+| **[Group](/glossary/) (g)** | Same as owner for group members             | Same                                          | Same                       |
 | **Other (o)** | Same for everyone else                      | Same                                          | Same                       |
 
 </div>
@@ -87,7 +87,7 @@ stat /etc/passwd
 
 ### Directory Permissions
 
-Directory permissions have different semantics than file permissions:
+Directory permissions have different semantics than [file permissions](/glossary/):
 
 <div class="table-wrap">
 
@@ -95,7 +95,7 @@ Directory permissions have different semantics than file permissions:
 | ---------- | -------------------- | ---------------------------------------------- |
 | r          | Read file contents   | List filenames (requires x)                    |
 | w          | Modify file contents | Create/delete/rename files (requires x)        |
-| x          | Execute as a program | Enter directory (cd), access inode information |
+| x          | Execute as a program | Enter directory (cd), access [inode](/glossary/) information |
 
 </div>
 
@@ -235,7 +235,7 @@ Never adds execute permission to files, which is why `touch newfile` creates fil
 
 ### setuid (SUID), Octal 4000
 
-When the setuid bit is set on an executable, the process runs with the **effective UID of the file
+When the setuid bit is set on an executable, the [process](/glossary/) runs with the **effective UID of the file
 Owner**, not the calling user. This allows non-root users to perform operations that require
 Elevated privileges.
 
@@ -332,7 +332,7 @@ chmod u-s /path/to/binary
 :::
 
 :::danger
-Itself would need setuid. Instead, use a compiled wrapper or sudo. A setuid shell script is a
+Itself would need setuid. Instead, use a compiled wrapper or sudo. A setuid [shell](/glossary/) script is a
 Privilege escalation vulnerability.
 
 ## Access Control Lists (ACLs)
@@ -467,14 +467,14 @@ Assignment without full root access.
 | ---------------------- | ------------------------------------------------ |
 | `CAP_NET_BIND_SERVICE` | Bind to privileged ports (&lt;1024)              |
 | `CAP_NET_RAW`          | Use raw and packet sockets                       |
-| `CAP_SYS_ADMIN`        | Mount, swapon, various admin operations          |
+| `CAP_SYS_ADMIN`        | [Mount](/glossary/), swapon, various admin operations          |
 | `CAP_SYS_PTRACE`       | Trace processes with ptrace                      |
 | `CAP_DAC_OVERRIDE`     | Bypass file read/write/execute permission checks |
 | `CAP_DAC_READ_SEARCH`  | Bypass file read permission and directory search |
 | `CAP_CHOWN`            | Change file ownership                            |
 | `CAP_SETUID`           | Set user ID                                      |
 | `CAP_SETGID`           | Set group ID                                     |
-| `CAP_KILL`             | Send signals to any process                      |
+| `CAP_KILL`             | Send [signals](/glossary/) to any process                      |
 | `CAP_SYSLOG`           | Use privileged syslog                            |
 
 </div>
@@ -537,7 +537,7 @@ capsh --drop="cap_net_raw" -- -c "ping -c 1 localhost"
 ## File Attributes
 
 File attributes (managed by `chattr`/`lsattr`) are separate from permissions. They are enforced by
-the ext4 filesystem (and others that support them) and cannot be overridden by root or capabilities.
+the ext4 [filesystem](/glossary/) (and others that support them) and cannot be overridden by root or capabilities.
 
 ### Common Attributes
 
@@ -626,7 +626,7 @@ tar --xattrs -cf archive.tar /data/
 rsync -aX /src/ /dest/
 ```
 
-Common extended attribute namespaces:
+Common extended attribute [namespaces](/glossary/):
 
 <div class="table-wrap">
 
@@ -850,7 +850,7 @@ practical implementation, and key applications.
 
 ## Intuition
 
-File permissions are like the security system of a building -- the owner has the master key (full access), the group has a shared keycard (limited access), and everyone else gets whatever the building manager allows. The permission bits (rwx for owner, group, others) are like three sets of switches: read lets you look, write lets you change, and execute lets you use. chmod is the tool that flips these switches, and chown changes who holds the master key. The principle of least privilege means giving each user only the permissions they need -- like giving the janitor access to the maintenance closet but not the CEO's office.
+File permissions are like the security system of a building -- the owner has the master key (full access), the group has a shared keycard (limited access), and everyone else gets whatever the building manager allows. The permission bits (rwx for owner, group, others) are like three sets of switches: read lets you look, write lets you change, and execute lets you use. [chmod](/glossary/) is the tool that flips these switches, and [chown](/glossary/) changes who holds the master key. The [principle of least privilege](/glossary/) means giving each user only the permissions they need -- like giving the janitor access to the maintenance closet but not the CEO's office.
 
 ## Worked Examples
 

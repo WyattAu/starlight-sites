@@ -22,7 +22,7 @@ import { practiceQuestions } from '@/data/flashcards/networking/practice-network
 
 ### Example 1: Subnetting, CIDR Calculation
 
-**Problem:** Given the IP block 192.168.1.0/24, divide it into 4 equal subnets. List each subnet's address range, broadcast address, and number of usable hosts.
+**Problem:** Given the IP block 192.168.1.0/24, divide it into 4 equal subnets. List each subnet's address range, [broadcast](/glossary/) address, and number of usable hosts.
 
 **Solution:**
 
@@ -48,7 +48,7 @@ New prefix: /26 (64 addresses per subnet)
 
 ### Example 2: TCP Three-Way Handshake
 
-**Problem:** Trace the TCP connection establishment between a client (10.0.0.1:5000) and server (10.0.0.2:80). What flags are set in each step?
+**Problem:** Trace the TCP connection establishment between a client (10.0.0.1:5000) and [server](/glossary/) (10.0.0.2:80). What flags are set in each step?
 
 **Solution:**
 
@@ -144,7 +144,7 @@ Acknowledgment: 5001
 
 ## Intuition
 
-**Networking is about connecting systems and communicating data:** From Ethernet cables to the Internet, networking protocols define how data travels between devices. Understanding the protocol stack (TCP/IP model) is essential for troubleshooting and design.
+**Networking is about connecting systems and communicating data:** From [Ethernet](/glossary/) cables to the [Internet](/glossary/), networking protocols define how data travels between devices. Understanding the [protocol](/glossary/) stack (TCP/IP model) is essential for troubleshooting and design.
 
 **Why it matters:** Every internet-connected application depends on networking. Understanding protocols, addressing, and routing is essential for IT professionals and developers.
 
@@ -152,7 +152,7 @@ Acknowledgment: 5001
 
 ## Common Mistakes
 
-**Confusing OSI layers and their responsibilities:** The 7 OSI layers (Physical, Data Link, Network, Transport, Session, Presentation, Application) each have distinct roles. A common error is placing encryption at the Transport layer (it belongs at Presentation or Application), or assuming IP handles reliability (that is TCP's job at Transport).
+**Confusing OSI layers and their responsibilities:** The 7 OSI layers (Physical, Data Link, Network, Transport, Session, Presentation, Application) each have distinct roles. A common error is placing [encryption](/glossary/) at the Transport layer (it belongs at Presentation or Application), or assuming IP handles reliability (that is TCP's job at Transport).
 
 **Using classful subnetting when CIDR is standard:** Classful addressing (Class A/B/C with fixed masks) is obsolete. Modern networks use CIDR (Classless Inter-Domain Routing) with variable-length subnet masks. Confusing /24 with a Class C network leads to incorrect subnet calculations. Always work with CIDR notation.
 

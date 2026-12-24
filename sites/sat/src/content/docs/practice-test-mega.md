@@ -65,7 +65,7 @@ $3x + 7 = 22 \implies 3x = 15 \implies x = 5$. Then $6x + 14 = 30 + 14 = 44$. Al
 
 ### Q2, Linear Equations
 
-A line passes through the points $(2, 5)$ and $(6, 13)$. What is the slope of the line?
+A line passes through the points $(2, 5)$ and $(6, 13)$. What is the [slope](/glossary/) of the line?
 
 | # | Option |
 | --- | --- |
@@ -114,7 +114,7 @@ What are the solutions to $x^2 - 5x + 6 = 0$?
 
 **Correct: B** (index 1)
 
-Factoring: $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
+[Factoring](/glossary/): $(x - 2)(x - 3) = 0$, so $x = 2$ or $x = 3$.
 
 `easy`1 mark
 
@@ -141,7 +141,7 @@ $32 = 2^5$, so $x = 5$.
 
 ### Q6, Ratios
 
-The ratio of boys to girls in a class is 3:5. If there are 24 students total, how many are girls?
+The [ratio](/glossary/) of boys to girls in a class is 3:5. If there are 24 students total, how many are girls?
 
 | # | Option |
 | --- | --- |
@@ -211,7 +211,7 @@ A rectangle has a length of 12 and a width of 5. What is the length of the diago
 
 **Correct: A** (index 0)
 
-By the Pythagorean theorem: $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169} = 13$.
+By the [Pythagorean theorem](/glossary/): $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169} = 13$.
 
 `easy`1 mark
 
@@ -219,7 +219,7 @@ By the Pythagorean theorem: $d = \sqrt{12^2 + 5^2} = \sqrt{144 + 25} = \sqrt{169
 
 ### Q10, Circle Geometry
 
-What is the area of a circle with radius 7? (Use $\pi \approx \frac{22}{7}$)
+What is the [area](/glossary/) of a [circle](/glossary/) with radius 7? (Use $\pi \approx \frac{22}{7}$)
 
 | # | Option |
 | --- | --- |
@@ -238,7 +238,7 @@ Area $= \pi r^2 = \frac{22}{7} \times 49 = 22 \times 7 = 154$.
 
 ### Q11, Probability
 
-A bag contains 3 red, 5 blue, and 2 green marbles. What is the probability of randomly selecting a blue marble?
+A bag contains 3 red, 5 blue, and 2 green marbles. What is the [probability](/glossary/) of randomly selecting a blue marble?
 
 | # | Option |
 | --- | --- |
@@ -257,7 +257,7 @@ Total = 10. Blue = 5. $P(\text{blue}) = \frac{5}{10} = \frac{1}{2}$.
 
 ### Q12, Statistics
 
-The mean of five numbers is 20. If four of the numbers are 15, 18, 22, and 25, what is the fifth number?
+The [mean](/glossary/) of five numbers is 20. If four of the numbers are 15, 18, 22, and 25, what is the fifth number?
 
 | # | Option |
 | --- | --- |
@@ -537,7 +537,7 @@ How does the passage transition from the Fleming story to the broader argument?
 
 | # | Option |
 | --- | --- |
-| A | By presenting a counterargument |
+| A | By presenting a [counterargument](/glossary/) |
 | B | By using the penicillin story as a specific example of a general principle |
 | C | By changing the subject entirely |
 | D | By quoting expert opinions |
@@ -575,7 +575,7 @@ Both passages emphasise the importance of collaboration, Passage A argues for co
 
 > In 1961, the economist William Nordhaus noted that the price of artificial light had fallen by a factor of more than a thousand over the preceding century. He used this observation to construct an index of economic wellbeing, the Nordhaus light index, arguing that the cost of basic goods is a better measure of living standards than GDP alone. The light index tells a story of extraordinary progress: what once required a day's wages now costs mere minutes of labour.
 >
-> But the light index also reveals something troubling. Despite the dramatic reduction in the cost of light, the average person today spends roughly the same proportion of their income on illumination as they did two centuries ago. This paradox, known as the Jevons paradox, occurs when efficiency gains are offset by increased consumption. We don't just buy cheaper light; we buy more of it: larger homes, brighter screens, illuminated billboards, 24-hour cities. The savings from efficiency are consumed by expansion.
+> But the light index also reveals something troubling. Despite the dramatic reduction in the cost of light, the average person today spends roughly the same [proportion](/glossary/) of their income on illumination as they did two centuries ago. This paradox, known as the Jevons paradox, occurs when efficiency gains are offset by increased consumption. We don't just buy cheaper light; we buy more of it: larger homes, brighter screens, illuminated billboards, 24-hour cities. The savings from efficiency are consumed by expansion.
 >
 > The Jevons paradox has implications beyond light. As cars became more fuel-efficient, people drove more. As computing became cheaper, we created exponentially more data. As communication became instant and free, we produced more messages than we could ever read. Efficiency, it seems, does not guarantee sustainability.
 
@@ -619,7 +619,7 @@ The passage states: "We don't just buy cheaper light; we buy more of it: larger 
 
 ### Q30, Tone and Purpose
 
-The author's tone in the final paragraph is best described as:
+The author's [tone](/glossary/) in the final paragraph is best described as:
 
 | # | Option |
 | --- | --- |
@@ -813,7 +813,7 @@ Which transition best completes the sentence?
 
 ### Q40, Parallel Structure
 
-Which sentence maintains parallel structure?
+Which sentence maintains [parallel structure](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -881,7 +881,7 @@ Which sentence uses apostrophes correctly?
 
 **Correct: B** (index 1)
 
-"It's" (with apostrophe) means "it is," not possessive. "Children's" correctly shows possession. "Teachers meeting" needs an apostrophe: "teachers' meeting." "Cat's" is singular possessive, but "ate all their food" suggests multiple cats (should be "cats' ate" or "cats ate").
+"It's" (with [apostrophe](/glossary/)) means "it is," not possessive. "Children's" correctly shows possession. "Teachers meeting" needs an apostrophe: "teachers' meeting." "Cat's" is singular possessive, but "ate all their food" suggests multiple cats (should be "cats' ate" or "cats ate").
 
 `medium`1 mark
 
@@ -889,7 +889,7 @@ Which sentence uses apostrophes correctly?
 
 ### Q44, Active vs Passive Voice
 
-Which sentence uses active voice?
+Which sentence uses [active voice](/glossary/)?
 
 | # | Option |
 | --- | --- |
@@ -900,7 +900,7 @@ Which sentence uses active voice?
 
 **Correct: C** (index 2)
 
-Active voice has the subject performing the action: "The chef (subject) baked (verb) the cake (object)." Passive voice has the subject receiving the action.
+Active voice has the subject performing the action: "The chef (subject) baked (verb) the cake (object)." [Passive voice](/glossary/) has the subject receiving the action.
 
 `easy`1 mark
 
@@ -908,7 +908,7 @@ Active voice has the subject performing the action: "The chef (subject) baked (v
 
 ### Q45, Dangling Modifiers
 
-Which sentence contains a dangling modifier?
+Which sentence contains a [dangling modifier](/glossary/)?
 
 | # | Option |
 | --- | --- |

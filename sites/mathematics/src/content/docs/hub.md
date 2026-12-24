@@ -53,7 +53,7 @@ only study the sections whose answers surprise you.
 
 University mathematics is fundamentally different from computational mathematics. It asks not "what is the answer?" but "why must this be true, and what would have to change for it to be false?" This shift, from computation to proof, is what transforms a collection of facts into genuine mathematical understanding.
 
-Work through the Mathematics sections in order, starting with Abstract Algebra and Complex Analysis and building toward Abstract Algebra, Complex Analysis, Demos, Diagnostics, Differential Geometry, Functional Analysis, Linear Algebra, Measure Theory, Multivariable Calculus, Number Theory, Ordinary Differential Equations, Probability And Statistics, Real Analysis, Topology and Zh, then check yourself with the practice problems for each topic. The prerequisite map shows you exactly how the subjects connect, so you can study in the right order and build understanding that compounds. Each section includes definitions, theorems, worked examples, common pitfalls, and practice problems.
+Work through the Mathematics sections in order, starting with Abstract Algebra and Complex Analysis and building toward Abstract Algebra, Complex Analysis, Demos, Diagnostics, Differential Geometry, Functional Analysis, Linear Algebra, Measure Theory, Multivariable Calculus, Number Theory, Ordinary Differential Equations, [Probability](/glossary/) And Statistics, Real Analysis, [Topology](/glossary/) and Zh, then check yourself with the practice problems for each topic. The prerequisite map shows you exactly how the subjects connect, so you can study in the right order and build understanding that compounds. Each section includes definitions, theorems, worked examples, common pitfalls, and practice problems.
 
 ## Table of Contents
 
@@ -208,15 +208,15 @@ Abstract algebra studies algebraic structures, groups, rings, fields, and their 
 
 ## Linear Algebra
 
-Linear algebra is the most widely applied area of mathematics. It handles vector spaces, linear maps, eigenvalues, and inner product spaces, tools used in data science, quantum mechanics, computer graphics, and virtually every branch of applied mathematics.
+Linear algebra is the most widely applied area of mathematics. It handles [vector](/glossary/) spaces, linear maps, eigenvalues, and inner product spaces, tools used in data science, quantum mechanics, computer graphics, and virtually every branch of applied mathematics.
 
 ### Core Topics
 
 - [Vectors and Vector Spaces](/2-linear-algebra/vectors-and-vector-spaces/), axioms, examples, and subspaces
 - [Linear Independence, Span, Basis, and Dimension](/2-linear-algebra/linear-independence-span-basis-and-dimension/), the fundamental structural concepts
-- [Matrices](/2-linear-algebra/matrices/), matrix operations, inverse, and rank
+- [Matrices](/2-linear-algebra/matrices/), [matrix](/glossary/) operations, inverse, and [rank](/glossary/)
 - [Systems of Linear Equations](/2-linear-algebra/systems-of-linear-equations/), Gaussian elimination and row echelon form
-- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), diagonalisation and the characteristic polynomial
+- [Eigenvalues and Eigenvectors](/2-linear-algebra/eigenvalues-and-eigenvectors/), diagonalisation and the characteristic [polynomial](/glossary/)
 - [Inner Product Spaces](/2-linear-algebra/inner-product-spaces/), orthogonality, Gram-Schmidt, and projections
 - [Singular Value Decomposition](/2-linear-algebra/singular-value-decomposition/), the most important factorisation in applied mathematics
 
@@ -228,17 +228,17 @@ Linear algebra is the most widely applied area of mathematics. It handles vector
 
 ## Real Analysis
 
-Real analysis provides the rigorous foundation for calculus. The ε-δ framework formalises limits, continuity, differentiation, and integration on the real line. This is where you learn to prove the theorems that calculus takes for granted.
+Real analysis provides the rigorous foundation for calculus. The ε-δ framework formalises limits, [continuity](/glossary/), [differentiation](/glossary/), and [integration](/glossary/) on the real line. This is where you learn to prove the theorems that calculus takes for granted.
 
 ### Core Topics
 
 - [The Real Number System](/3-real-analysis/the-real-number-system/), completeness, Archimedean property, and density of rationals
-- [Sequences and Limits](/3-real-analysis/sequences-and-limits/), convergence, bounded sequences, and monotone convergence
+- [Sequences and Limits](/3-real-analysis/sequences-and-limits/), [convergence](/glossary/), bounded sequences, and monotone convergence
 - [Series](/3-real-analysis/series/), convergence tests, absolute vs conditional convergence, and rearrangements
-- [Continuity](/3-real-analysis/continuity/), ε-δ definition, uniform continuity, and the intermediate value theorem
-- [Differentiability](/3-real-analysis/differentiability/), the derivative as a limit, mean value theorem, and L'Hôpital's rule
+- [Continuity](/3-real-analysis/continuity/), ε-δ definition, uniform continuity, and the [intermediate value theorem](/glossary/)
+- [Differentiability](/3-real-analysis/differentiability/), the [derivative](/glossary/) as a [limit](/glossary/), [mean value theorem](/glossary/), and [L'Hôpital's rule](/glossary/)
 - [Riemann Integration](/3-real-analysis/riemann-integration/), Riemann sums, integrability conditions, and the fundamental theorem
-- [Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/), pointwise vs uniform convergence, power series, and Weierstrass M-test
+- [Sequences and Series of Functions](/3-real-analysis/sequences-and-series-of-functions/), pointwise vs uniform convergence, power [series](/glossary/), and Weierstrass M-test
 
 ### Problem Set
 
@@ -248,13 +248,13 @@ Real analysis provides the rigorous foundation for calculus. The ε-δ framework
 
 ## Multivariable Calculus
 
-Multivariable calculus extends single-variable calculus to functions of several variables. Partial derivatives, multiple integrals, and vector calculus theorems (Green's, Stokes', and Gauss') provide the mathematical tools for physics and engineering.
+Multivariable calculus extends single-[variable](/glossary/) calculus to functions of several variables. Partial derivatives, multiple integrals, and vector calculus theorems (Green's, Stokes', and Gauss') provide the mathematical tools for physics and engineering.
 
 ### Core Topics
 
-- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/), gradients, directional derivatives, and the chain rule
+- [Partial Derivatives](/4-multivariable-calculus/partial-derivatives/), gradients, directional derivatives, and the [chain rule](/glossary/)
 - [Multiple Integrals](/4-multivariable-calculus/multiple-integrals/), double and triple integrals, change of variables, and Jacobians
-- [Vector Calculus](/4-multivariable-calculus/vector-calculus/), gradient, divergence, curl, and their identities
+- [Vector Calculus](/4-multivariable-calculus/vector-calculus/), gradient, [divergence](/glossary/), curl, and their identities
 - [Optimisation](/4-multivariable-calculus/optimization/), critical points, Hessian matrix, and Lagrange multipliers
 - [Curves and Surfaces](/4-multivariable-calculus/curves-and-surfaces/), parameterised curves, tangent spaces, and surface integrals
 
@@ -291,7 +291,7 @@ Complex analysis studies functions of a complex variable. The central result, di
 - [Complex Functions and Analyticity](/6-complex-analysis/complex-functions-and-analyticity/), the Cauchy-Riemann equations and analytic functions
 - [The Cauchy-Riemann Equations](/6-complex-analysis/the-cauchy-riemann-equations/), necessary and sufficient conditions for analyticity
 - [Complex Integration](/6-complex-analysis/complex-integration/), contour integrals and path independence
-- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/), the central result: the integral of an analytic function over a closed contour is zero
+- [Cauchy's Theorem](/6-complex-analysis/cauchy-s-theorem/), the central result: the [integral](/glossary/) of an analytic [function](/glossary/) over a closed contour is zero
 - [Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/), recovering function values from boundary integrals
 - [Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/), series expansions of analytic functions
 - [Singularities and Residue Theory](/6-complex-analysis/singularities-and-residue-theory/), classifying singularities and computing residues
@@ -354,7 +354,7 @@ Probability theory provides the mathematical framework for uncertainty. Starting
 
 - [Probability Spaces](/8-probability-and-statistics/probability-spaces/), sample spaces, events, and the axioms of probability
 - [Random Variables](/8-probability-and-statistics/random-variables/), discrete and continuous random variables, PMFs, PDFs, and CDFs
-- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/), marginal and conditional distributions, covariance, and correlation
+- [Joint Distributions and Independence](/8-probability-and-statistics/joint-distributions-and-independence/), marginal and conditional distributions, covariance, and [correlation](/glossary/)
 - [Limit Theorems](/8-probability-and-statistics/limit-theorems/), law of large numbers and central limit theorem
 - [Transformations and Convolutions](/8-probability-and-statistics/transformations-and-convolutions/), changing variables and adding random variables
 - [Probability and Statistics](/8-probability-and-statistics/probability-and-statistics/), the combined probability and statistics reference
@@ -364,7 +364,7 @@ Probability theory provides the mathematical framework for uncertainty. Starting
 
 ## Topology
 
-Topology generalises continuity and convergence beyond metric spaces. It studies the properties of spaces that are preserved under continuous deformations, connectivity, compactness, and the fundamental group. Topology is the language of modern geometry and analysis.
+Topology generalises continuity and convergence beyond metric spaces. It studies the properties of spaces that are preserved under continuous deformations, connectivity, [compactness](/glossary/), and the fundamental group. Topology is the language of modern geometry and analysis.
 
 ### Core Topics
 

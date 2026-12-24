@@ -22,7 +22,7 @@ description: 'A linear operator is if the image of the closed unit ball, is rela
 A linear operator $T : X \to Y$ is **compact** if the image of the closed unit ball, $T(B_X)$, is
 relatively compact (its closure is compact) in $Y$.
 
-**Proposition 5.1.** Every compact operator is bounded. Every finite-rank operator is compact.
+**Proposition 5.1.** Every compact operator is bounded. Every finite-[rank](/glossary/) operator is compact.
 
 **Proposition 5.2.** If $T$ is compact and $S$ is bounded, then $TS$ and $ST$ are compact.
 
@@ -35,7 +35,7 @@ self-adjoint operator on a Hilbert space $H$. Then:
 
 1. All eigenvalues of $T$ are real.
 2. Eigenvectors corresponding to distinct eigenvalues are orthogonal.
-3. There exists an orthonormal basis of $H$ consisting of eigenvectors of $T$.
+3. There exists an orthonormal [basis](/glossary/) of $H$ consisting of eigenvectors of $T$.
 4. If ${\lambda_n}$ are the nonzero eigenvalues with orthonormal eigenvectors ${e_n}$, then
    $Tx = \sum_n \lambda_n \langle x, e_n\rangle e_n$.
 
@@ -49,7 +49,7 @@ it is the bridge between two theories the network has already built: the
 spectral theorem for self-adjoint operators on
 [the graduate analysis page](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/)
 built a projection-valued measure by hand, and
-[the Sobolev page](/11-functional-analysis/sobolev-spaces/) built compactness
+[the Sobolev page](/11-functional-analysis/sobolev-spaces/) built [compactness](/glossary/)
 from Rellich–Kondrachov. The compact spectral theorem is what the two give when
 combined; and its proof via the Rayleigh quotient is the template for every
 existence-of-eigenfunctions argument in the subject, from the Sturm–Liouville
@@ -66,7 +66,7 @@ dimensional range), so $T(B_X)$ is a bounded subset of a finite-dimensional
 space, hence relatively compact by the Heine–Borel theorem. $\blacksquare$
 
 **Theorem 5.4 (spectral theorem for compact self-adjoint $T \neq 0$).** $T$ has
-an eigenvalue $\lambda$ with $|\lambda| = \|T\|$; eigenvectors for distinct
+an [eigenvalue](/glossary/) $\lambda$ with $|\lambda| = \|T\|$; eigenvectors for distinct
 eigenvalues are orthogonal; the nonzero spectrum consists of eigenvalues, each
 of finite multiplicity, with $0$ the only possible accumulation point; and
 there is an orthonormal basis of $\overline{\operatorname{ran}}(T)$ of
@@ -96,9 +96,9 @@ So $(T - \mu)x_n \to 0$ in norm with $\|x_n\| = 1$ throughout.
 
 *Compactness finishes.* $Tx_n$ has a norm-convergent subsequence
 $Tx_{n_k} \to y$ -- the defining property of the compact operator applied to
-the bounded sequence $(x_n)$. Since $Tx_{n_k} - \mu x_{n_k} \to 0$, we get
+the bounded [sequence](/glossary/) $(x_n)$. Since $Tx_{n_k} - \mu x_{n_k} \to 0$, we get
 $\mu x_{n_k} \to y$, so $x_{n_k} \to y/\mu$ with $\|y/\mu\| = 1$. By
-continuity of $T$, $T(y/\mu) = y$, i.e. $Ty = \mu y$: **$y$ is an eigenvector
+[continuity](/glossary/) of $T$, $T(y/\mu) = y$, i.e. $Ty = \mu y$: **$y$ is an [eigenvector](/glossary/)
 with eigenvalue $\mu$, and $|\mu| = \|T\|$**. $\blacksquare$
 
 The proof's three ingredients are worth separating, because each fails in a
@@ -106,7 +106,7 @@ context where the theorem fails. Self-adjointness makes the Rayleigh quotient
 real and equal to the norm -- a non-self-adjoint operator has no such quotient.
 Attainment of the supremum by a *sequence* needs the unit ball's weak
 compactness machinery, which for reflexive spaces comes from Kakutani. And
-compactness is what turns the weak limit of the images into a norm limit -- the
+compactness is what turns the weak [limit](/glossary/) of the images into a norm limit -- the
 step that manufactures the eigenvector. A bounded non-compact self-adjoint
 operator can fail at any of the three, and the multiplication operator on
 $L^2[0,1]$ fails at all of them: its Rayleigh quotients fill an interval and no
@@ -120,7 +120,7 @@ $(\lambda - \mu)\langle x, y\rangle = 0$ forces orthogonality. $\blacksquare$
 *Step 3: the nonzero spectrum consists of eigenvalues of finite multiplicity,
 accumulating only at zero.* If $|\lambda| \geq \epsilon > 0$ for infinitely many
 orthonormal eigenpairs $(\lambda_n, e_n)$, then $e_n \rightharpoonup 0$
-(Bessel's inequality: every $y$ has $\sum|\langle y, e_n\rangle|^2 < \infty$),
+(Bessel's [inequality](/glossary/): every $y$ has $\sum|\langle y, e_n\rangle|^2 < \infty$),
 so compactness gives $\lambda_n e_n = Te_n \to$ norm-limit $0$; but
 $\|\lambda_n e_n\| = |\lambda_n| \geq \epsilon$, contradiction. So only
 finitely many eigenvalues exceed any $\epsilon$, hence the nonzero eigenvalues
@@ -175,7 +175,7 @@ $$
 T = \int_{\sigma(T)} \lambda\, dE(\lambda)
 $$
 
-This integral representation implies: if $f$ is a bounded Borel function on $\sigma(T)$, then
+This [integral](/glossary/) representation implies: if $f$ is a bounded Borel [function](/glossary/) on $\sigma(T)$, then
 $f(T) = \int f(\lambda)\, dE(\lambda)$ defines a bounded normal operator satisfying the functional
 calculus relations.
 
@@ -195,7 +195,7 @@ $\lambda \neq 0$. Then exactly one of the following holds:
 | ------------------- | --------------------------------- | --------------------------------- | ------------------------- |
 | Bounded             | $\|Tx\| \leq C\|x\|$              | Any compact set in $\mathbb{C}$  | Identity on $H$          |
 | Compact             | $T(B_X)$ is relatively compact    | ${0} \cup {\lambda_n}$, $\lambda_n \to 0$ | Integral operator |
-| Finite-rank         | $\dim T(H) < \infty$             | Finite set                        | Matrix                    |
+| Finite-rank         | $\dim T(H) < \infty$             | Finite set                        | [Matrix](/glossary/)                    |
 | Self-adjoint        | $T^* = T$                         | Real                              | Schrodinger operator     |
 | Normal              | $T^*T = TT^*$                     | Any compact set                   | Unitary, self-adjoint    |
 
@@ -205,7 +205,7 @@ $\lambda \neq 0$. Then exactly one of the following holds:
 
 - **[Bounded Linear Operators](/11-functional-analysis/bounded-linear-operators/)**: Provides the framework of bounded linear maps between Banach spaces within which compact operators are defined.
 - **[The Fundamental Theorems](/11-functional-analysis/the-fundamental-theorems/)**: The bounded inverse theorem and closed graph theorem are used in the Fredholm alternative for compact operators.
-- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, linking these two modes of convergence.
+- **[Weak and Weak* Convergence](/11-functional-analysis/weak-and-weak-convergence/)**: Compact operators map weakly convergent sequences to strongly convergent sequences, linking these two modes of [convergence](/glossary/).
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)
 - [Graph Theory](https://computer-science.wyattau.com/docs/graph-theory)
@@ -216,7 +216,7 @@ $\lambda \neq 0$. Then exactly one of the following holds:
 
 ## Intuition
 
-Compact operators are the infinite-dimensional analogue of finite matrices. In finite dimensions, the unit ball is compact and every bounded operator maps it to a relatively compact set. In infinite dimensions this fails, and compact operators are precisely those that restore this finite-dimensional behaviour: they squeeze the unit ball into a nearly finite-dimensional image. The spectral theorem for compact self-adjoint operators decomposes them as weighted sums of rank-one projections, with eigenvalues decaying to zero. The Fredholm alternative then says that for compact operators, solving a linear equation reduces to a finite-dimensional problem: either the homogeneous equation has only the trivial solution, or it has a finite-dimensional space of solutions.
+Compact operators are the infinite-dimensional analogue of finite matrices. In finite dimensions, the unit ball is compact and every bounded operator maps it to a relatively compact set. In infinite dimensions this fails, and compact operators are precisely those that restore this finite-dimensional behaviour: they squeeze the unit ball into a nearly finite-dimensional image. The spectral theorem for compact self-adjoint operators decomposes them as weighted sums of rank-one projections, with eigenvalues decaying to zero. The Fredholm alternative then says that for compact operators, solving a [linear equation](/glossary/) reduces to a finite-dimensional problem: either the homogeneous equation has only the trivial solution, or it has a finite-dimensional space of solutions.
 
 ### 5.6 Common Pitfalls
 
@@ -239,7 +239,7 @@ Compact operators are the infinite-dimensional analogue of finite matrices. In f
 **Problem 1.** Show that the Volterra operator $(Vf)(x) = \int_0^x f(t)\,dt$ on $C([0,1])$ is compact.
 
 **Solution.** $V$ is bounded: $|(Vf)(x)| \leq \int_0^1 |f(t)|\,dt \leq \|f\|_\infty$. The image
-$V(B_{C([0,1])})$ is equicontinuous (by the fundamental theorem of calculus, derivatives are
+$V(B_{C([0,1])})$ is equicontinuous (by the [fundamental theorem of calculus](/glossary/), derivatives are
 bounded by $\|f\|_\infty$), and uniformly bounded. By the Arzela-Ascoli theorem, it is relatively
 compact in $C([0,1])$. Therefore $V$ is compact. $\blacksquare$
 
@@ -260,7 +260,7 @@ $\max_n |\lambda_n| = \|T\|$ by the spectral radius formula for self-adjoint ope
   $(H - z)^{-1}$ are often compact. The spectral theorem for compact operators underlies the
   solution of the Schrodinger equation for bound states.
 - **Differential equations:** The inverse of a differential operator with compact resolvent (e.g.,
-  $-\Delta + V$ on a bounded domain) is compact, ensuring discrete spectrum, the basis for
+  $-\Delta + V$ on a bounded [domain](/glossary/)) is compact, ensuring discrete spectrum, the basis for
   Sturm-Liouville theory.
 - **Signal processing:** The Karhunen-Loeve transform uses the spectral decomposition of compact
   covariance operators to find optimal bases for signal representation and compression (PCA).

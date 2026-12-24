@@ -24,7 +24,7 @@ categories:
 
 ### 1.1 Definition
 
-We define **fiscal policy** as the use of government spending ($G$) and taxation ($T$) to influence
+We define **[fiscal policy](/glossary/)** as the use of government spending ($G$) and taxation ($T$) to influence
 the level of aggregate demand, economic activity, and the allocation of resources in the economy.
 
 $$
@@ -32,7 +32,7 @@ $$
 $$
 
 Fiscal policy is conducted by the government (Chancellor of the Exchequer in the UK, Secretary of
-the Treasury in the US) alongside the central bank"s monetary policy.
+the Treasury in the US) alongside the central bank"s [monetary policy](/glossary/).
 
 ### 1.2 The Government Budget
 
@@ -377,7 +377,7 @@ prices, reducing private sector profitability.
 | ------------------------------- | ------------------------------ | ----------------------------------------- |
 | State of the economy            | At full employment             | In deep recession (idle resources)        |
 | Central bank response           | Keeps money supply constant    | Accommodates (increases money supply)     |
-| Elasticity of investment demand | Investment is interest-elastic | Investment is interest-inelastic          |
+| [Elasticity](/glossary/) of investment demand | Investment is interest-elastic | Investment is interest-inelastic          |
 | Source of financing             | Domestic borrowing             | Foreign borrowing / monetary financing    |
 | Type of spending                | Current spending (consumption) | Capital spending (productivity-enhancing) |
 
@@ -793,7 +793,7 @@ investing in infrastructure." Evaluate this statement.
   potential output and tax revenue in the long run.
 - Low borrowing costs: despite the debt level, UK gilt yields remain relatively low by historical
   standards, suggesting the market does not view UK debt as unsustainable.
-- The opportunity cost of underinvestment: the UK has a well-documented productivity puzzle.
+- The [opportunity cost](/glossary/) of underinvestment: the UK has a well-documented productivity puzzle.
   Infrastructure investment addresses the supply-side constraints that have held back growth
   since 2008.
 - Counter-cyclical: if the economy is below potential, deficit-financed infrastructure is

@@ -18,13 +18,13 @@ Wyatt's Notes delivers comprehensive study materials for Go programming. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Go and distributed systems. Content follows a structured progression from language basics through concurrency patterns to production-ready service design.
 
-Materials emphasise Go's simplicity philosophy while teaching the concurrency patterns (goroutines, channels, select) that make Go unique. Every concept includes practical examples and highlights the idioms that experienced Go developers rely on.
+Materials emphasise Go's simplicity philosophy while teaching the concurrency patterns (goroutines, channels, select) that [make](/glossary/) Go unique. Every concept includes practical examples and highlights the idioms that experienced Go developers rely on.
 
 ### What You'll Find
 
 - **Language basics** covering types, functions, and control flow
-- **Interfaces and structs** with Go's implicit interface satisfaction
-- **Concurrency** with goroutines, channels, and the select statement
+- **Interfaces and structs** with Go's implicit [interface](/glossary/) satisfaction
+- **Concurrency** with goroutines, channels, and the [select statement](/glossary/)
 - **Standard library** covering HTTP, JSON, io, and testing
 - **Error handling** patterns and best practices
 
@@ -131,7 +131,7 @@ URL: https://go.wyattau.com/before-you-begin/
 </script>
 
 Go is designed by subtraction. It has no inheritance, no exceptions, no
-implicit type conversions, no function overloading, no unused variables, no
+implicit type conversions, no [function](/glossary/) overloading, no unused variables, no
 unused imports. Each absence is a design decision: the feature was removed
 because it caused more problems than it solved in the languages that had it.
 The result is a language where every Go program in a large codebase looks the
@@ -145,7 +145,7 @@ the language exists.
 
 ## Intuition
 
-Most languages make concurrency hard. Threads share memory, so you need locks;
+Most languages [make](/glossary/) concurrency hard. Threads share memory, so you need locks;
 locks can deadlock; and the bugs are intermittent, unreproducible, and
 catastrophic. Go's concurrency model; **Communicating Sequential Processes**
 (CSP); avoids shared memory by design: goroutines communicate by sending
@@ -158,7 +158,7 @@ impossible by construction, not by discipline.
 
 ## 1. Goroutines
 
-**Definition.** A **goroutine** is a lightweight thread managed by the Go
+**Definition.** A **[goroutine](/glossary/)** is a lightweight thread managed by the Go
 runtime. Create one with the `go` keyword followed by a function call:
 
 ```go
@@ -186,13 +186,13 @@ func main() {
 **Goroutines are not OS threads.** The Go runtime multiplexes goroutines onto a
 smaller number of OS threads (the M:N model). A goroutine starts with a ~2KB
 stack that grows and shrinks as needed; an OS thread starts with ~1MB and has
-a context-switch cost of microseconds. You can run millions of goroutines on a
+a [context](/glossary/)-switch cost of microseconds. You can run millions of goroutines on a
 laptop.
 
 **The main goroutine.** When `main` returns, the program exits; all running
 goroutines are killed. The `time.Sleep` above prevents this, but Sleeping is
 not synchronisation: it is a hope. The correct synchronisation primitive is
-the channel.
+the [channel](/glossary/).
 
 ## 2. Channels
 
@@ -238,7 +238,7 @@ of accidentally sending on a receive-only channel.
 
 ## 3. Interfaces without inheritance
 
-**Definition.** An **interface** is a set of method signatures. A type
+**Definition.** An **[interface](/glossary/)** is a set of [method](/glossary/) signatures. A type
 implements an interface implicitly; no `implements` keyword, no inheritance
 hierarchy. If a type has the methods the interface requires, it satisfies the
 interface.
@@ -270,7 +270,7 @@ func totalArea(shapes []Shape) float64 {
 ```
 
 **Contrast with Java.** Java requires `class Circle implements Shape`; the
-relationship is declared by the class. Go's implicit satisfaction means a type
+relationship is declared by the class. Go's [implicit satisfaction](/glossary/) means a type
 written for one purpose can satisfy an interface written later, without
 modification. This is the reason Go codebases don't have the deep inheritance
 hierarchies that Java codebases accumulate: the interface is defined by the
@@ -320,7 +320,7 @@ is verbose but correct.
 3. Why does Go not need an `implements` keyword? (§3)
 4. What is the difference between `error` and `nil`, and why does the `(result,
    error)` pattern work? (§4)
-5. What is a buffered channel, and when would you use one? (§2)
+5. What is a [buffered channel](/glossary/), and when would you use one? (§2)
 
 **Answers.**
 (1) The program exits and all running goroutines are killed; the `main`
@@ -332,7 +332,7 @@ the `range` on a channel receives until the channel is closed.
 if it has the required methods, regardless of whether the relationship is
 declared. No `implements` keyword is needed because the compiler checks the
 method set.
-(4) `error` is an interface type; `nil` is the zero value meaning "no error."
+(4) `error` is an interface type; `nil` is the [zero value](/glossary/) meaning "no error."
 The `(result, error)` pattern works because the caller must unpack both values
 and check `err` before using `result`; the error path is visible in the
 function signature.
@@ -344,7 +344,7 @@ that processes them at a steady rate.
 ## Where to go next
 
 - [The Go Track](/); the language in full: modules, testing, generics, and the standard library.
-- [Concurrency](https://go.wyattau.com/concurrency/); the deeper treatment of goroutines, channels, the `sync` package, and the race detector.
+- [Concurrency](https://go.wyattau.com/concurrency/); the deeper treatment of goroutines, channels, the `sync` [package](/glossary/), and the race detector.
 - [Linux](https://linux.wyattau.com/); the operating system that Go programs run on and deploy to.
 - [Databases](https://databases.wyattau.com/); the storage layer that Go services connect to.
 - [Computer Science Track](https://computer-science.wyattau.com/1-discrete-mathematics/); the theoretical foundations of the concurrency model.
@@ -366,22 +366,22 @@ import { flashcardData } from '@/data/flashcards/go/flashcards-standard-library-
 
 ## Go Standard Library Flashcards
 
-15 flashcards covering key packages in the Go standard library, fmt, strings, io, net/http,
+15 flashcards covering key packages in the Go standard library, fmt, strings, io, [net/http](/glossary/),
 encoding/json, and os.
 
 ---
 
 ## Intuition
 
-Go's standard library is deliberately comprehensive, the language philosophy batteries included. `fmt` is formatted I/O (like C's printf), `strings` handles text manipulation, `io` defines the fundamental interfaces (`Reader, Writer`) that compose like pipelines, and `net/http` provides a production-ready HTTP server and client. The key insight is that Go interfaces are satisfied implicitly: any type with the right methods automatically implements the interface, no `implements` keyword needed.
+Go's standard library is deliberately comprehensive, the language philosophy batteries included. `fmt` is formatted I/O (like C's printf), `strings` handles text manipulation, `io` defines the fundamental interfaces (`Reader, Writer`) that compose like pipelines, and `net/http` provides a production-ready HTTP server and client. The key insight is that Go interfaces are satisfied implicitly: any type with the right methods automatically implements the [interface](/glossary/), no `implements` keyword needed.
 
 ## Common Pitfalls
 
 - **Ignoring errors**: Go returns `(value, error)` tuples, discarding the error with `_` hides failures that will bite you later. Always check `err != nil`.
-- **String indexing**: `s[i]` returns a `byte`not a rune, iterating over a string by index breaks for multi-byte UTF-8 characters. Use `for _, r := range s` instead.
-- **Deferred function arguments**: Arguments to `defer` are evaluated immediately when the statement executes, not when the function returns, this catches many developers off guard.
+- **[String](/glossary/) indexing**: `s[i]` returns a `byte`not a [rune](/glossary/), iterating over a string by index breaks for multi-byte UTF-8 characters. Use `for _, r := range s` instead.
+- **Deferred [function](/glossary/) arguments**: Arguments to `defer` are evaluated immediately when the statement executes, not when the function returns, this catches many developers off guard.
 - **HTTP client timeouts**: The default `http.Client` has no timeout, requests can hang forever. Always set `Timeout` on production HTTP clients.
-- **JSON struct tags**: Forgetting `json:"name"` tags means Go uses the field name as-is (capitalised), which may not match the expected API field name. Always add explicit tags.
+- **JSON [struct](/glossary/) tags**: Forgetting `json:"name"` tags means Go uses the field name as-is (capitalised), which may not match the expected API field name. Always add explicit tags.
 
 ## Study Tips
 
@@ -389,9 +389,9 @@ Go's standard library is deliberately comprehensive, the language philosophy bat
 - **Use `go doc` and `godoc`:** Run `go doc fmt.Println` or `godoc -http=:6060` to browse documentation offline. The standard library docs are comprehensive.
 - **Practice error handling patterns:** Write functions that return `(T, error)` and handle each error explicitly. This builds the discipline that prevents silent failures in production.
 - **Write HTTP servers with net/http:** Build a simple REST API using only the standard library. This demonstrates Go's approach to web development without external dependencies.
-- **Explore the testing package:** Use `testing.T` and table-driven tests to verify your code. Go's testing framework is built into the language and encourages thorough coverage.
+- **Explore the [testing package](/glossary/):** Use `testing.T` and table-driven tests to verify your code. Go's testing framework is built into the language and encourages thorough [coverage](/glossary/).
 - **Practise with io.Reader and io.Writer interfaces:** These interfaces are the foundation of Go's I/O model. Write programs that read from files, write to network connections, and pipe data through multiple transformations.
-- **Study the context package:** Context controls cancellation, timeouts, and request-scoped values in Go programs. Understanding context is essential for writing production-grade Go services.
+- **Study the [context](/glossary/) [package](/glossary/):** Context controls cancellation, timeouts, and request-scoped values in Go programs. Understanding context is essential for writing production-grade Go services.
 
 ---
 
@@ -717,16 +717,16 @@ Go's fundamentals are intentionally simple. The language has fewer keywords than
 
 ### Topic Notes
 
-- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, type inference, and constants
-- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and defer
-- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), multiple return values, variadic functions, and method receivers
-- Packages and Modules, package organization, imports, go modules, and visibility rules
+- [Variables and Types](https://languages.wyattau.com/ruby/01-basics/variables-and-types/), short declaration, zero values, [type inference](/glossary/), and [constants](/glossary/)
+- [Control Flow](https://kotlin.wyattau.com/basics/control-flow/), if/else, for loops, switch, and [defer](/glossary/)
+- [Functions and Methods](https://alevel.wyattau.com/maths/pure-mathematics/functions/), [multiple return values](/glossary/), variadic functions, and [method](/glossary/) receivers
+- Packages and Modules, [package](/glossary/) organization, imports, [go modules](/glossary/), and visibility rules
 
 ### Key Concepts
 
 **Multiple return values** are a core Go idiom. Functions commonly return `(result, error)`the caller checks the error and handles it. This eliminates exceptions as a control flow mechanism and makes error handling explicit.
 
-**Defer** schedules a function call to run after the surrounding function returns. Defers are commonly used for resource cleanup, closing files, releasing locks, and disconnecting from databases. Defers execute in LIFO order, so multiple defers run in reverse order of declaration.
+**Defer** schedules a [function](/glossary/) call to run after the surrounding function returns. Defers are commonly used for resource cleanup, closing files, releasing locks, and disconnecting from databases. Defers execute in LIFO order, so multiple defers run in reverse order of declaration.
 
 **Short declaration (`:=`)** creates and initializes variables. The compiler infers the type from the right-hand side. Use `:=` for local variables and `var` when you need to declare without initialization or specify a type explicitly.
 
@@ -738,17 +738,17 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ### Topic Notes
 
-- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), struct literals, embedded fields, and struct tags
+- [Structs](https://alevel.wyattau.com/computer-science/programming/programming-constructs/), [struct](/glossary/) literals, embedded fields, and struct tags
 - [Slices](/basics/arrays-slices-maps/), underlying arrays, length vs capacity, append, and copy
 - [Maps](/basics/arrays-slices-maps/), creation, key types, zero values, and the comma-ok idiom
-- [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), pointer arithmetic (absent), taking addresses, and dereferencing
-- String and Byte Types, string immutability, rune type, and encoding
+- [Pointers](https://programming.wyattau.com/types/2_pointers_references_views/pointers/), [pointer](/glossary/) arithmetic (absent), taking addresses, and dereferencing
+- [String](/glossary/) and Byte Types, string immutability, [rune](/glossary/) type, and encoding
 
 ### Key Concepts
 
-**Slices** are references to contiguous segments of an underlying array. They have a length (elements visible) and capacity (elements available). The `append` function may allocate a new underlying array if capacity is exceeded. Understanding slice internals prevents subtle bugs and performance issues.
+**Slices** are references to contiguous segments of an underlying [array](/glossary/). They have a length (elements visible) and capacity (elements available). The `append` function may allocate a new underlying array if capacity is exceeded. Understanding [slice](/glossary/) internals prevents subtle bugs and performance issues.
 
-**Maps** are hash tables with a simple API. Accessing a missing key returns the zero value, use the comma-ok idiom (`value, ok := m[key]`) to distinguish between a zero value and a missing key. Maps are not safe for concurrent use without synchronization.
+**Maps** are hash tables with a simple API. Accessing a missing key returns the [zero value](/glossary/), use the comma-ok idiom (`value, ok := m[key]`) to distinguish between a zero value and a missing key. Maps are not safe for concurrent use without synchronization.
 
 **Struct tags** provide metadata for struct fields, commonly used for JSON encoding/decoding, database mapping, and validation. Tags are key-value pairs in backtick strings: `` ``, ``json:"name,omitempty"``, `` ``.
 
@@ -756,18 +756,18 @@ Go has a focused set of types: primitives, arrays, slices, maps, and structs. Th
 
 ## Interfaces and Polymorphism
 
-Go's interfaces are implicit, a type satisfies an interface by implementing its methods, without declaring the relationship. This implicit implementation enables flexible, decoupled designs and makes interfaces natural to define and use.
+Go's interfaces are implicit, a type satisfies an [interface](/glossary/) by implementing its methods, without declaring the relationship. This implicit implementation enables flexible, decoupled designs and makes interfaces natural to define and use.
 
 ### Topic Notes
 
 - [Standard Library I/O](/standard-library/io/), io.Reader, io.Writer, io.Closer, and composition patterns
 - Interface Basics, interface satisfaction, the empty interface, and type assertions
-- Interface Design, small interfaces, accept interfaces return structs, and the io.Reader/Writer pattern
+- Interface Design, [small interfaces](/glossary/), accept interfaces return structs, and the io.Reader/Writer pattern
 - Type Switches and Embedding, type switches, interface embedding, and composing interfaces
 
 ### Key Concepts
 
-**Implicit satisfaction** means a type implements an interface without saying so. If a struct has a `Read([]byte) (int, error)` method, it satisfies `io.Reader`no `implements` keyword required. This makes interfaces easy to define and types easy to test.
+**[Implicit satisfaction](/glossary/)** means a type implements an interface without saying so. If a struct has a `Read([]byte) (int, error)` method, it satisfies `io.Reader`no `implements` keyword required. This makes interfaces easy to define and types easy to test.
 
 **Small interfaces** are the Go convention. `io.Reader` has one method. `io.Writer` has one method. `fmt.Stringer` has one method. Small interfaces are easier to satisfy, compose, and mock in tests. Design interfaces around behavior, not data.
 
@@ -781,10 +781,10 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 ### Topic Notes
 
-- [Goroutines](/concurrency/goroutines/), launching goroutines, WaitGroup, and the sync package
-- [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the select statement
-- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, context cancellation, and the worker pool
-- Sync Primitives, Mutex, RWMutex, Once, atomic operations, and sync.Map
+- [Goroutines](/concurrency/goroutines/), launching goroutines, [WaitGroup](/glossary/), and the sync package
+- [Channels](/concurrency/channels/), unbuffered, buffered, direction, and the [select statement](/glossary/)
+- [Concurrency Patterns](https://java.wyattau.com/06-concurrency/concurrency/), fan-out/fan-in, pipelines, [context](/glossary/) cancellation, and the worker pool
+- Sync Primitives, [Mutex](/glossary/), RWMutex, Once, [atomic operations](/glossary/), and sync.Map
 - [Context](https://computer-science.wyattau.com/6-theory-of-computation/context-free-languages/), cancellation, deadlines, and passing values across goroutines
 
 ### Key Concepts
@@ -793,27 +793,27 @@ Go's concurrency model is its most distinctive feature. Goroutines are lightweig
 
 **Channels** are typed conduits for sending and receiving values. Unbuffered channels synchronize sender and receiver, a send blocks until a receive is ready. Buffered channels allow a fixed number of sends without a corresponding receive. Use channels to communicate; use mutexes to protect shared state.
 
-**Select** blocks on multiple channel operations. It chooses the first ready case and executes it. If no case is ready, it blocks. Select is used for multiplexing, timeouts, and non-blocking channel operations.
+**Select** blocks on multiple [channel](/glossary/) operations. It chooses the first ready case and executes it. If no case is ready, it blocks. Select is used for multiplexing, timeouts, and non-blocking channel operations.
 
 ---
 
 ## Web Services and HTTP
 
-Go's standard library provides everything needed to build production web services. The `net/http` package, the `chi` or `gin` router, and Go's goroutine-per-request model make it straightforward to build scalable HTTP servers.
+Go's standard library provides everything needed to build production web services. The `net/http` package, the `chi` or `gin` [router](/glossary/), and Go's [goroutine](/glossary/)-per-request model [make](/glossary/) it straightforward to build scalable HTTP servers.
 
 ### Topic Notes
 
 - [HTTP Basics](https://networking.wyattau.com/05-http-https/http/), http.ListenAndServe, handlers, and the ResponseWriter
-- [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and middleware
+- [Routing](https://networking.wyattau.com/bgp-and-routing-protocols/), chi router, route groups, and [middleware](/glossary/)
 - [JSON and Serialization](https://languages.wyattau.com/python/05-standard-library/serialization/), encoding/json, struct tags, and custom marshalers
 - Database Access, database/sql, sqlx, and migrations
 - [Testing and Middleware](https://alevel.wyattau.com/computer-science/software-engineering/testing/), httptest, middleware chains, and integration tests
 
 ### Key Concepts
 
-**Goroutine-per-request** is Go's concurrency model for web servers. Each incoming request is handled in its own goroutine. This eliminates the thread-pool complexity of Java servlet containers, you write synchronous-looking code that is actually concurrent.
+**[Goroutine-per-request](/glossary/)** is Go's concurrency model for web servers. Each incoming request is handled in its own goroutine. This eliminates the thread-pool complexity of Java servlet containers, you write synchronous-looking code that is actually concurrent.
 
-**Middleware** is a function that wraps an HTTP handler. Middleware handles cross-cutting concerns, logging, authentication, CORS, rate limiting, and delegates to the next handler. Middleware chains compose functions, making it easy to add and remove behavior.
+**Middleware** is a function that wraps an HTTP [handler](/glossary/). Middleware handles cross-cutting concerns, logging, authentication, CORS, rate limiting, and delegates to the next handler. Middleware chains compose functions, making it easy to add and remove behavior.
 
 **database/sql** is Go's standard database interface. It provides connection pooling, prepared statements, and transaction support. Use sqlx for convenience methods or sqlc for compile-time SQL query verification.
 
@@ -825,9 +825,9 @@ Go handles errors with return values, not exceptions. Every function that can fa
 
 ### Topic Notes
 
-- [Error Handling](/intermediate/error-handling/), the full chapter, from the error interface to wrapping and sentinel errors
+- [Error Handling](/intermediate/error-handling/), the full chapter, from the [error interface](/glossary/) to wrapping and [sentinel errors](/glossary/)
 - Error Basics, the error interface, errors.New, and fmt.Errorf
-- Error Wrapping, %w verb, errors.Is, errors.As, and error chains
+- [Error Wrapping](/glossary/), %w verb, errors.Is, errors.As, and error chains
 - Custom Error Types, defining error types, sentinel errors, and the errors package
 
 ### Key Concepts
@@ -908,7 +908,7 @@ Go uses Go Modules for dependency management. The `go.mod` file declares the mod
 
 ### Is Go good for large codebases?
 
-Yes. Go was designed for large codebases with many contributors. Its simplicity, explicit error handling, and strong tooling (`go fmt`, `go vet`, `go test`) make it easy to maintain consistency across large teams. The language enforces a single style, reducing code review friction.
+Yes. Go was designed for large codebases with many contributors. Its simplicity, [explicit error handling](/glossary/), and strong tooling (`go fmt`, `go vet`, `go test`) make it easy to maintain consistency across large teams. The language enforces a single style, reducing code review friction.
 
 ---
 
@@ -976,12 +976,12 @@ Go is a programming language with a rich type system and ecosystem. Work through
 
 - **Fundamentals:** Types, functions, control flow, and error handling patterns
 - **Concurrency:** Goroutines, channels, sync primitives, and the CSP model
-- **Standard Library:** fmt, strings, io, net/http, encoding/json, and os packages
+- **Standard Library:** fmt, strings, io, [net/http](/glossary/), encoding/json, and os packages
 - **Best Practices:** Idiomatic Go patterns, project structure, and tooling
 
 ## Why This Matters
 
-Go was designed at Google for building large-scale network services and infrastructure. Its simplicity, fast compilation, and built-in concurrency make it ideal for microservices, CLI tools, and cloud-native applications. Understanding Go's design philosophy, explicit error handling, composition over inheritance, and the "less is more" approach, produces reliable, maintainable software.
+Go was designed at Google for building large-scale network services and infrastructure. Its simplicity, fast compilation, and built-in concurrency [make](/glossary/) it ideal for microservices, CLI tools, and cloud-native applications. Understanding Go's design philosophy, [explicit error handling](/glossary/), composition over inheritance, and the "less is more" approach, produces reliable, maintainable software.
 
 ## Intuition
 
@@ -993,11 +993,11 @@ Go was designed at Google for building large-scale network services and infrastr
 
 ## Common Mistakes
 
-**Assuming Go has classes:** Go uses structs and interfaces for object-oriented patterns, but there are no classes, inheritance, or constructors. Composition via struct embedding replaces inheritance. This is a deliberate design choice, not a limitation.
+**Assuming Go has classes:** Go uses structs and interfaces for object-oriented patterns, but there are no classes, inheritance, or constructors. Composition via [struct](/glossary/) embedding replaces inheritance. This is a deliberate design choice, not a limitation.
 
 **Not using `go vet` and `staticcheck`:** Go provides built-in static analysis tools. Running `go vet ./...` before committing catches common mistakes (printf format errors, unreachable code, incorrect struct tags). These tools are fast and should be part of your workflow.
 
-**Goroutine leaks:** Goroutines that block on channels or I/O without a way to exit will leak. Always provide a mechanism for goroutines to terminate (context cancellation, done channels, or timeout). Monitor goroutine counts in production.
+**[Goroutine](/glossary/) leaks:** Goroutines that block on channels or I/O without a way to exit will leak. Always provide a mechanism for goroutines to terminate ([context](/glossary/) cancellation, done channels, or timeout). Monitor goroutine counts in production.
 
 ## Cross-References
 
@@ -1071,7 +1071,7 @@ Garbage collector, and all dependencies. No external shared libraries are requir
 
 ## Installation
 
-Download from [go.dev/dl](https://go.dev/dl/) or use a package manager:
+Download from [go.dev/dl](https://go.dev/dl/) or use a [package](/glossary/) manager:
 
 ```bash
 ## Linux (snap)
@@ -1261,7 +1261,7 @@ Version control and never edited manually.
 
 **Go is simplicity by design:** Created at Google to solve real engineering problems, Go deliberately omits features found in other languages (generics were added later, no inheritance, no exceptions). This simplicity means faster compilation, easier maintenance, and less cognitive overhead.
 
-**Why it matters:** Go excels at concurrent servers, command-line tools, and cloud infrastructure. Its fast compilation and static binaries make it ideal for containerised deployments.
+**Why it matters:** Go excels at concurrent servers, command-line tools, and cloud infrastructure. Its fast compilation and static binaries [make](/glossary/) it ideal for containerised deployments.
 
 **The key insight:** Go's goroutines and channels make concurrent programming accessible, instead of complex thread management, you communicate between lightweight processes using channels.
 
@@ -1353,7 +1353,7 @@ Type of z: string, Value: hello
 a=int, b=float64, c=string
 ```
 
-**Key insight:** Go uses type inference to determine types from literals. `42` is an `int`, `3.14` is a `float64`, and `"hello"` is a `string`. You rarely need explicit type annotations.
+**Key insight:** Go uses [type inference](/glossary/) to determine types from literals. `42` is an `int`, `3.14` is a `float64`, and `"hello"` is a `string`. You rarely need explicit type annotations.
 
 ---
 
@@ -1459,7 +1459,7 @@ MyInt(42)
 Interface value: MyInt(42)
 ```
 
-**Key insight:** Go uses structural typing, any type that implements all methods of an interface automatically satisfies it. No explicit declaration needed.
+**Key insight:** Go uses structural typing, any type that implements all methods of an [interface](/glossary/) automatically satisfies it. No explicit declaration needed.
 
 ---
 
@@ -1527,7 +1527,7 @@ All workers finished
 
 ## Intuition
 
-**Go basics establish the foundation for all Go programming:** Types, functions, control flow, and error handling are the building blocks. Go's explicit error handling forces you to think about failure modes at every step.
+**Go basics establish the foundation for all Go programming:** Types, functions, control flow, and error handling are the building blocks. Go's [explicit error handling](/glossary/) forces you to think about failure modes at every step.
 
 **Why it matters:** Mastering Go basics enables you to write efficient, readable Go code that takes advantage of the language's simplicity and performance.
 
@@ -1537,14 +1537,14 @@ All workers finished
 
 **Ignoring error returns:** Go functions that can fail return error values. Forgetting to check `if err != nil` means silent failures that are hard to debug. Always handle errors explicitly, the linter will flag unchecked errors.
 
-**Confusing value receivers with pointer receivers:** Methods on value receivers operate on copies of the struct. Methods on pointer receivers modify the original. If your method needs to modify state, use a pointer receiver. Mixing receiver types inconsistently causes subtle bugs.
+**Confusing value receivers with [pointer](/glossary/) receivers:** Methods on value receivers operate on copies of the [struct](/glossary/). Methods on pointer receivers modify the original. If your [method](/glossary/) needs to modify state, use a pointer receiver. Mixing receiver types inconsistently causes subtle bugs.
 
-**Overusing `init()` functions:** Package-level `init()` runs automatically and implicitly. This makes control flow hard to follow and testing difficult. Prefer explicit initialization through constructors or dependency injection.
+**Overusing `init()` functions:** [Package](/glossary/)-level `init()` runs automatically and implicitly. This makes control flow hard to follow and testing difficult. Prefer explicit initialization through constructors or dependency injection.
 
 ## Cross-References
 
 - **[Types and Variables](/basics/types-and-variables/):** Detailed notes on Go types and variable declarations.
-- **[Functions](/basics/functions/):** Function definitions and method receivers.
+- **[Functions](/basics/functions/):** [Function](/glossary/) definitions and method receivers.
 - **[Control Flow](/basics/control-flow/):** Loops, conditionals, and switch statements.
 
 ---
@@ -1559,7 +1559,7 @@ URL: https://go.wyattau.com/practice-concurrency/
 **Problem:**
 Implement a worker pool that processes jobs concurrently with a fixed number of goroutines.
 
-**Hint:** Use a channel for jobs and a WaitGroup to wait for completion.
+**Hint:** Use a [channel](/glossary/) for jobs and a [WaitGroup](/glossary/) to wait for completion.
 
 ```go
 package main
@@ -1600,7 +1600,7 @@ func RunWorkerPool(numWorkers, numJobs int) \{
 **Problem:**
 Build a pipeline that generates numbers, squares them, and collects results using channels.
 
-**Hint:** Each stage is a goroutine that reads from an input channel and writes to an output channel.
+**Hint:** Each stage is a [goroutine](/glossary/) that reads from an input channel and writes to an output channel.
 
 ```go
 package main
@@ -1643,7 +1643,7 @@ func collect(in <-chan int) []int \{
 **Problem:**
 Implement fan-out (multiple workers reading from one channel) and fan-in (merging multiple channels into one).
 
-**Hint:** Use a merge function that spawns goroutines to forward from each input channel.
+**Hint:** Use a merge [function](/glossary/) that spawns goroutines to forward from each input channel.
 
 ```go
 package main
@@ -1699,7 +1699,7 @@ func fanIn(channels ...<-chan int) <-chan int \{
 **Problem:**
 Use `context.Context` to cancel a long-running goroutine gracefully.
 
-**Hint:** Pass context to goroutines and select on `ctx.Done()`.
+**Hint:** Pass [context](/glossary/) to goroutines and select on `ctx.Done()`.
 
 ```go
 package main
@@ -1809,7 +1809,7 @@ URL: https://go.wyattau.com/practice-interfaces/
 ## Exercise 1: io.Reader and io.Writer
 
 **Problem:**
-Implement a custom `io.Reader` that reads from a byte buffer and a custom `io.Writer` that writes to a string buffer.
+Implement a custom `io.Reader` that reads from a byte buffer and a custom `io.Writer` that writes to a [string](/glossary/) buffer.
 
 **Hint:** Implement the `Read(p []byte) (n int, err error)` and `Write(p []byte) (n int, err error)` methods.
 
@@ -1859,9 +1859,9 @@ func (w *StringWriter) String() string \{
 ## Exercise 2: Error Handling Patterns
 
 **Problem:**
-Implement a custom error type with context and a sentinel error for comparison.
+Implement a custom error type with [context](/glossary/) and a sentinel error for comparison.
 
-**Hint:** Implement the `error` interface and use `errors.Is` / `errors.As` for matching.
+**Hint:** Implement the `error` [interface](/glossary/) and use `errors.Is` / `errors.As` for matching.
 
 ```go
 package main
@@ -1898,7 +1898,7 @@ func ValidateAge(age int) error \{
 ## Exercise 3: Type Assertion
 
 **Problem:**
-Write a function that accepts an `interface{}` and performs type assertion to handle `string`, `int`, and `bool` values.
+Write a [function](/glossary/) that accepts an `interface{}` and performs [type assertion](/glossary/) to handle `string`, `int`, and `bool` values.
 
 **Hint:** Use comma-ok idiom `v, ok := x.(Type)` for safe assertion.
 
@@ -2030,7 +2030,7 @@ func (s *UserService) CreateUser(name string) \{
 
 **Why it matters:** Interfaces are the key to writing testable, reusable Go code. They enable dependency injection, mock testing, and polymorphism without inheritance.
 
-**The key insight:** Small interfaces (one or two methods) are more powerful than large ones, the io.Reader and io.Writer interfaces with a single method each are the most widely used interfaces in Go.
+**The key insight:** [Small interfaces](/glossary/) (one or two methods) are more powerful than large ones, the io.Reader and io.Writer interfaces with a single [method](/glossary/) each are the most widely used interfaces in Go.
 
 ## Common Mistakes
 
@@ -2038,7 +2038,7 @@ func (s *UserService) CreateUser(name string) \{
 
 **Defining interfaces too broadly:** Go interfaces should be small (1-3 methods). Large interfaces are hard to implement and test. The `io.Reader` interface (one method: `Read`) is the gold standard. Prefer many small interfaces over one large one.
 
-**Confusing interface satisfaction with struct embedding:** Embedding a struct gives you its methods automatically, but you can also implement an interface by defining the required methods directly. These are different mechanisms, dont assume embedding is the only way to satisfy interfaces.
+**Confusing interface satisfaction with [struct](/glossary/) embedding:** Embedding a struct gives you its methods automatically, but you can also implement an interface by defining the required methods directly. These are different mechanisms, dont assume embedding is the only way to satisfy interfaces.
 
 ## Cross-References
 
@@ -2125,7 +2125,7 @@ internal/
 
 ### pkg/
 
-Code in `pkg/` is intended for external consumption. Libraries that other projects may import:
+Code in `pkg/` is intended for external consumption. Libraries that other projects may [import](/glossary/):
 
 ```
 pkg/
@@ -2161,7 +2161,7 @@ require (
 
 ### Package Boundaries
 
-Each package should have a single, clear purpose. Signs a package is too large:
+Each [package](/glossary/) should have a single, clear purpose. Signs a package is too large:
 
 - Multiple unrelated types in the same package
 - Functions that only call other functions within the package
@@ -2195,7 +2195,7 @@ func NewService(repo Repository) *Service {
 }
 ```
 
-The `Service` accepts a `Repository` interface. Callers provide concrete implementations. The
+The `Service` accepts a `Repository` [interface](/glossary/). Callers provide concrete implementations. The
 Service does not depend on any specific database or storage mechanism.
 
 ## Interface Design
@@ -2203,7 +2203,7 @@ Service does not depend on any specific database or storage mechanism.
 ### Small Interfaces
 
 The standard library leads by example. `io.Reader`, `io.Writer`, and `fmt.Stringer` each have one
-method:
+[method](/glossary/):
 
 ```go
 type Reader interface {
@@ -2272,14 +2272,14 @@ func (e *Error) Error() string {
 
 ### Sentinel Errors vs Wrapped Errors
 
-Sentinel errors for expected, checkable conditions:
+[Sentinel errors](/glossary/) for expected, checkable conditions:
 
 ```go
 var ErrNotFound = errors.New("user not found")
 var ErrConflict = errors.New("user already exists")
 ```
 
-Wrapped errors for adding context:
+Wrapped errors for adding [context](/glossary/):
 
 ```go
 func (s *Service) GetUser(ctx context.Context, id string) (*User, error) {
@@ -2376,7 +2376,7 @@ go mod vendor    # create vendor directory
 go build -mod=vendor  # build using vendored deps
 ```
 
-Vendoring is optional in Go modules. Use it when you need guaranteed offline builds or when working
+Vendoring is optional in [Go modules](/glossary/). Use it when you need guaranteed offline builds or when working
 in restricted network environments.
 
 ## Project Structure Patterns
@@ -2596,7 +2596,7 @@ go test -tags=integration ./...
    implementation differences. Do not use build tags to include or exclude entire features that
    should be controlled at runtime with configuration.
 
-7. **Not using t.Cleanup in tests.** `defer` in tests only runs when the test function returns.
+7. **Not using t.Cleanup in tests.** `defer` in tests only runs when the test [function](/glossary/) returns.
    `t.Cleanup` runs after the test and all its subtests finish, making it the correct choice for
    resource teardown.
 
@@ -2700,7 +2700,7 @@ URL: https://go.wyattau.com/advanced/modules-and-packages/
 
 ## Packages
 
-Every Go file belongs to a package, declared at the top of the file. A directory contains one
+Every Go file belongs to a [package](/glossary/), declared at the top of the file. A directory contains one
 Package. Executables use `package main`; libraries use any other name.
 
 ```
@@ -2725,7 +2725,7 @@ myproject/
 
 ### Import Paths
 
-The import path is the module path plus the directory path:
+The [import](/glossary/) path is the module path plus the directory path:
 
 ```go
 import (
@@ -2777,7 +2777,7 @@ Fields:
 
 ## Semantic Versioning
 
-Go modules use semantic versioning: `MAJOR.MINOR.PATCH`.
+[Go modules](/glossary/) use semantic versioning: `MAJOR.MINOR.PATCH`.
 
 - `v1.2.3`: MAJOR=1, MINOR=2, PATCH=3
 - `v0.x.y`: pre-release -- no compatibility guarantee
@@ -3013,7 +3013,7 @@ URL: https://go.wyattau.com/advanced/networking/
 
 ### TCP Connections
 
-The `net` package provides TCP support via `net.Dial` and `net.Listen`:
+The `net` [package](/glossary/) provides TCP support via `net.Dial` and `net.Listen`:
 
 ```go
 // Client
@@ -3416,7 +3416,7 @@ client := &http.Client{
 3. **Default transport in high-throughput servers.** The default `http.Transport` has conservative
    connection pool limits. Tune `MaxIdleConnsPerHost` for your workload.
 
-4. **Not propagating context.** Handler code that calls external services without context cannot be
+4. **Not propagating [context](/glossary/).** [Handler](/glossary/) code that calls external services without context cannot be
    cancelled on client disconnect. Always use `r.Context()`.
 
 5. **Insecure TLS in production.** `insecure.NewCredentials()` is for development only. Production
@@ -3434,7 +3434,7 @@ client := &http.Client{
 
 - `net.Dial` / `net.Listen` handle TCP; `net.DialUDP` handles UDP. Always set deadlines.
 - `http.Client` supports configurable timeouts, connection pooling, redirect policies, and TLS.
-- `http.ServeMux` provides longest-prefix routing; middleware chains wrap handlers.
+- `http.ServeMux` provides longest-prefix routing; [middleware](/glossary/) chains wrap handlers.
 - Graceful shutdown via `srv.Shutdown(ctx)` drains in-flight requests on signal.
 - `gorilla/websocket` handles upgrade, ping/pong keepalives, and message framing.
 - gRPC uses protocol buffers for schema and `grpc.Dial` / `grpc.NewServer` for implementation.
@@ -3445,7 +3445,7 @@ client := &http.Client{
 
 ## Intuition
 
-Networking in Go is built on the net package which provides low-level TCP and UDP primitives, and the net/http package which layers HTTP semantics on top. TCP connections are persistent bidirectional streams -- you always set timeouts to prevent goroutines from blocking forever on a dead connection. The HTTP server uses a multiplexer that routes requests to handlers based on URL patterns, and middleware wraps handlers in a chain to add cross-cutting behavior like logging or authentication. Context propagation lets you cancel in-flight work when a client disconnects. WebSockets upgrade a standard HTTP connection into a persistent bidirectional channel for real-time communication.
+Networking in Go is built on the net package which provides low-level TCP and UDP primitives, and the [net/http](/glossary/) package which layers HTTP semantics on top. TCP connections are persistent bidirectional streams -- you always set timeouts to prevent goroutines from blocking forever on a dead connection. The HTTP server uses a multiplexer that routes requests to handlers based on URL patterns, and middleware wraps handlers in a chain to add cross-cutting behavior like logging or authentication. Context propagation lets you cancel in-flight work when a client disconnects. WebSockets upgrade a standard HTTP connection into a persistent bidirectional [channel](/glossary/) for real-time communication.
 
 ## Cross-References
 
@@ -3476,7 +3476,7 @@ URL: https://go.wyattau.com/advanced/pointers-and-memory/
 
 ## Pointer Basics
 
-Go has pointers, but no pointer arithmetic (except via `unsafe`). Pointers hold the memory address
+Go has pointers, but no [pointer](/glossary/) arithmetic (except via `unsafe`). Pointers hold the memory address
 of a value.
 
 ```go
@@ -3489,7 +3489,7 @@ fmt.Println(x)  // 100
 
 ### Zero Value
 
-The zero value of a pointer is `nil`. Dereferencing a nil pointer panics:
+The [zero value](/glossary/) of a pointer is `nil`. Dereferencing a nil pointer panics:
 
 ```go
 var p *int
@@ -3529,7 +3529,7 @@ Variable.
 
 ## Struct Pointers
 
-Pointer to a struct field:
+Pointer to a [struct](/glossary/) field:
 
 ```go
 type Person struct {
@@ -3568,7 +3568,7 @@ fmt.Println(alice.Age) // 31 -- changed
 ## Escape Analysis
 
 The Go compiler uses escape analysis to determine whether a variable can live on the stack or must
-be allocated on the heap. A variable "escapes" if it is reachable after the function returns.
+be allocated on the heap. A variable "escapes" if it is reachable after the [function](/glossary/) returns.
 
 ### What Causes Heap Allocation
 
@@ -3576,10 +3576,10 @@ A variable escapes to the heap when:
 
 1. Its address is returned from a function
 2. It is stored in a variable that outlives the function (e.g., a global, a pointer stored in a
-   struct field, a closure capture)
-3. It is passed to an interface value
+   struct field, a [closure](/glossary/) capture)
+3. It is passed to an [interface](/glossary/) value
 4. It is too large for the stack (implementation-defined, > a few MB)
-5. It is referenced by a goroutine that may outlive the function
+5. It is referenced by a [goroutine](/glossary/) that may outlive the function
 
 ```go
 func escapes() *int {
@@ -3638,7 +3638,7 @@ Extremely deep recursion (millions of frames) may exhaust memory.
 
 ## The unsafe Package
 
-The `unsafe` package provides operations that bypass Go's type safety. It should be used sparingly
+The `unsafe` [package](/glossary/) provides operations that bypass Go's type safety. It should be used sparingly
 and only when interfacing with C or implementing low-level data structures.
 
 ### Pointer Arithmetic
@@ -3715,7 +3715,7 @@ Pointers can also be compared to `nil`.
 1. **Dereferencing nil pointers.** Always check for nil before dereferencing, or ensure the pointer
    is initialized.
 
-2. **Returning slice that references stack-escaped data.** Slicing a local array and returning the
+2. **Returning [slice](/glossary/) that references stack-escaped data.** Slicing a local [array](/glossary/) and returning the
    slice escapes the array to the heap. This is handled correctly by the compiler but may surprise
    programmers expecting stack-only behavior.
 
@@ -3780,8 +3780,8 @@ URL: https://go.wyattau.com/advanced/reflection/
 
 ## Overview
 
-The `reflect` package provides runtime type introspection and manipulation. It allows programs to
-Examine types, inspect struct fields, call methods by name, and modify values dynamically.
+The `reflect` [package](/glossary/) provides runtime type introspection and manipulation. It allows programs to
+Examine types, inspect [struct](/glossary/) fields, call methods by name, and modify values dynamically.
 
 Reflection is powerful but slow and type-unsafe. Use it only when static typing is insufficient:
 Serialization, ORMs, configuration parsing, testing frameworks.
@@ -3790,7 +3790,7 @@ Serialization, ORMs, configuration parsing, testing frameworks.
 
 The two core types:
 
-- `reflect.Type` represents a Go type (int, string, struct, slice, etc.)
+- `reflect.Type` represents a Go type (int, [string](/glossary/), struct, [slice](/glossary/), etc.)
 - `reflect.Value` represents a value of any type
 
 ```go
@@ -3828,7 +3828,7 @@ fmt.Println(t.Kind()) // int
 
 ## Modifying Values
 
-`reflect.ValueOf` returns a non-settable value (a copy). To modify the original, pass a pointer:
+`reflect.ValueOf` returns a non-settable value (a copy). To modify the original, pass a [pointer](/glossary/):
 
 ```go
 x := 42
@@ -4113,7 +4113,7 @@ go test -short ./...   # skip long-running tests
 
 ### Subtests
 
-`t.Run` creates named subtests within a test function. Each subtest gets its own `t` and can be run
+`t.Run` creates named subtests within a test [function](/glossary/). Each subtest gets its own `t` and can be run
 independently with `-run`:
 
 ```go
@@ -4151,7 +4151,7 @@ func assertEqual[T comparable](https://alevel.wyattau.com/computer-science/softw
 
 ### Table-Driven Tests
 
-The idiomatic Go testing pattern. Define a slice of test cases and iterate:
+The idiomatic Go testing pattern. Define a [slice](/glossary/) of test cases and iterate:
 
 ```go
 func TestIsPalindrome(t *testing.T) {
@@ -4186,7 +4186,7 @@ func TestIsPalindrome(t *testing.T) {
 - `t.Error` / `t.Errorf`: logs the failure and continues running the test.
 - `t.Fatal` / `t.Fatalf`: logs the failure and **stops** the current test immediately.
 
-Use `Fatal` when subsequent code would panic (e.g., a nil pointer). Use `Error` to collect all
+Use `Fatal` when subsequent code would panic (e.g., a nil [pointer](/glossary/)). Use `Error` to collect all
 failures in a single run.
 
 ### Custom Error Types
@@ -4232,7 +4232,7 @@ type Repository interface {
 
 ### Manual Mocks
 
-The simplest approach, implement the interface inline:
+The simplest approach, implement the [interface](/glossary/) inline:
 
 ```go
 type MockStore struct {
@@ -4271,7 +4271,7 @@ mockRepo.AssertExpectations(t)
 
 ## Benchmarking
 
-Benchmark functions have the signature `func BenchmarkXxx(b *testing.B)`:
+[Benchmark](/glossary/) functions have the signature `func BenchmarkXxx(b *testing.B)`:
 
 ```go
 func BenchmarkAdd(b *testing.B) {
@@ -4344,7 +4344,7 @@ go test -fuzz=FuzzReverse -fuzztime=30s
 ```
 
 When a crash is found, the failing input is saved to `testdata/fuzz/FuzzReverse/` and will be
-replayed on subsequent test runs. The corpus grows over time, providing better coverage.
+replayed on subsequent test runs. The corpus grows over time, providing better [coverage](/glossary/).
 
 Supported fuzz types: `string`, `[]byte`, `int`, `int8`, `int16`, `int32`, `int64`, `uint`,
 `float32`, `float64`, `bool`.
@@ -4439,7 +4439,7 @@ fi
 5. **Low coverage on error paths.** Test both happy path and error paths. Use
    `go test -coverprofile` to identify uncovered code.
 
-6. **Modifying global state in tests.** Tests that modify package-level variables can interfere with
+6. **Modifying global state in tests.** Tests that modify [package](/glossary/)-level variables can interfere with
    each other. Use `t.Parallel()` where possible and isolate state per test.
 
 7. **Over-mocking.** Over-reliance on mocks produces tests that pass but code that fails in
@@ -4455,7 +4455,7 @@ fi
 - Interface-based design enables manual mocks, `go.uber.org/mock`, and `testify/mock`.
 - `go test -bench=.` with `-benchmem` reveals allocation hotspots.
 - Built-in fuzzing (`go test -fuzz`) finds edge cases with coverage-guided input generation.
-- `httptest` enables handler tests without starting a real server.
+- `httptest` enables [handler](/glossary/) tests without starting a real server.
 - `go test -coverprofile` generates profiles for HTML reports and CI enforcement.
 
 ## Worked Examples
@@ -4508,7 +4508,7 @@ b := [3]int{1, 2, 3}
 c := [...]int{1, 2, 3} // compiler infers length
 ```
 
-Arrays are values. Assigning or passing an array copies the entire array:
+Arrays are values. Assigning or passing an [array](/glossary/) copies the entire array:
 
 ```go
 a := [3]int{1, 2, 3}
@@ -4532,8 +4532,8 @@ fmt.Println(len(a)) // 5
 
 ## Slices
 
-Slices are dynamically-sized, flexible views into arrays. A slice is a descriptor containing a
-Pointer to an underlying array, a length, and a capacity:
+Slices are dynamically-sized, flexible views into arrays. A [slice](/glossary/) is a descriptor containing a
+[Pointer](/glossary/) to an underlying array, a length, and a capacity:
 
 ```
 +-------------------+
@@ -4666,7 +4666,7 @@ The difference matters for JSON marshaling: `nil` marshals to `null`. While `[]i
 
 ## Maps
 
-Maps are hash tables mapping keys to values. The zero value is `nil`. A `nil` map is empty but
+Maps are hash tables mapping keys to values. The [zero value](/glossary/) is `nil`. A `nil` map is empty but
 cannot be written to.
 
 ```go
@@ -4782,7 +4782,7 @@ fmt.Println(d.ID)   // 1 -- promoted field
 fmt.Println(d.Name) // "test" -- promoted field
 ```
 
-Promoted fields are accessed directly on the embedding struct. This is syntactic sugar -- there is
+Promoted fields are accessed directly on the embedding [struct](/glossary/). This is syntactic sugar -- there is
 no inheritance hierarchy. The embedded struct"s methods are also promoted.
 
 ### Comparing Structs
@@ -4819,7 +4819,7 @@ Structs containing slices or maps are not comparable.
 5. **Concurrent map access.** Maps are not safe for concurrent use. Use `sync.RWMutex` or `sync.Map`
    for concurrent access.
 
-6. **Struct embedding is not inheritance.** There is no `super` call, no method overriding in the
+6. **Struct embedding is not inheritance.** There is no `super` call, no [method](/glossary/) overriding in the
    OOP sense. Embedding is composition with syntactic sugar for field/method promotion.
 
 ## Summary
@@ -4894,7 +4894,7 @@ if err := doSomething(); err != nil {
 // err is not accessible here -- scoped to the if block
 ```
 
-This keeps the variable scoped to where it is needed and avoids polluting the enclosing function
+This keeps the variable scoped to where it is needed and avoids polluting the enclosing [function](/glossary/)
 Scope.
 
 ### Idiomatic Error Check
@@ -4945,7 +4945,7 @@ case x > 0:
 
 ### Type Switch
 
-A type switch compares types rather than values. It is used with interface values:
+A [type switch](/glossary/) compares types rather than values. It is used with [interface](/glossary/) values:
 
 ```go
 func inspect(i interface{}) {
@@ -5057,7 +5057,7 @@ for i, r := range s {
 
 #### Range over Channel
 
-Receives values from a channel until it is closed:
+Receives values from a [channel](/glossary/) until it is closed:
 
 ```go
 ch := make(chan int, 3)
@@ -5093,7 +5093,7 @@ for i := range items {
 fmt.Println(items) // [{2} {4} {6}]
 ```
 
-For pointers, the copy is still a pointer but dereferences the same underlying data:
+For pointers, the copy is still a [pointer](/glossary/) but dereferences the same underlying data:
 
 ```go
 items := []*int{new(int), new(int), new(int)}
@@ -5223,7 +5223,7 @@ Functions execute.
    default. This is a feature, not a bug, but surprises C programmers.
 
 2. **Modifying loop variable captures in closures.** The loop variable is reused across iterations.
-   Capturing it in a closure captures the same variable:
+   Capturing it in a [closure](/glossary/) captures the same variable:
 
    ```go
    for _, v := range values {
@@ -5239,7 +5239,7 @@ Fix: pass as an argument `go func(val int) { ... }(v)`.
    large loops, this can exhaust memory. Use an immediately-invoked function or call the cleanup
    directly.
 
-2. **Range over `nil` map/slice is safe.** `for range nil` does nothing -- it does not panic. This
+2. **Range over `nil` map/[slice](/glossary/) is safe.** `for range nil` does nothing -- it does not panic. This
    is by design.
 
 3. **Range copies values.** Modifying the range variable does not modify the original element. Use
@@ -5262,7 +5262,7 @@ implementation, and key applications.
 
 ## Intuition
 
-Go's control flow is deliberately simple. There is only one loop construct (for) that handles all iteration patterns -- classic, while, and infinite loops. Switch cases break automatically unless you explicitly fall through, which prevents accidental fall-through bugs from C. The defer keyword schedules cleanup to run when a function returns, executing in LIFO order so nested resources clean up correctly. Range copies values on each iteration, which means modifying the loop variable does not change the original collection -- use index-based access for mutations. Closures capture variables by reference, so loop variables shared across goroutines can cause surprising behavior unless you pass them as arguments.
+Go's control flow is deliberately simple. There is only one loop construct (for) that handles all iteration patterns -- classic, while, and infinite loops. Switch cases break automatically unless you explicitly fall through, which prevents accidental fall-through bugs from C. The [defer](/glossary/) keyword schedules cleanup to run when a function returns, executing in LIFO order so nested resources clean up correctly. Range copies values on each iteration, which means modifying the loop variable does not change the original collection -- use index-based access for mutations. Closures capture variables by reference, so loop variables shared across goroutines can cause surprising behavior unless you pass them as arguments.
 
 ## Cross-References
 
@@ -5327,7 +5327,7 @@ fmt.Println(result)
 
 ## Named Return Values
 
-Go supports named return values. They act as variables declared at the top of the function:
+Go supports named return values. They act as variables declared at the top of the [function](/glossary/):
 
 ```go
 func split(sum int) (x, y int) {
@@ -5382,7 +5382,7 @@ fmt.Println(sum(1, 2, 3))     // 6
 fmt.Println(sum(1, 2, 3, 4))  // 10
 ```
 
-Inside the function, `nums` is a slice of type `[]int`.
+Inside the function, `nums` is a [slice](/glossary/) of type `[]int`.
 
 ### Passing a Slice to a Variadic Function
 
@@ -5428,7 +5428,7 @@ fmt.Println(fn1 == fn2) // false -- different function literals
 
 ## Closures
 
-A closure is a function value that references variables from its enclosing scope. The closure
+A [closure](/glossary/) is a function value that references variables from its enclosing scope. The closure
 Captures the variables by reference, not by value:
 
 ```go
@@ -5509,9 +5509,9 @@ func (r *Rectangle) Scale(factor float64) {
 ### Value vs Pointer Receivers
 
 - **Value receiver** (`r Rectangle`): operates on a copy. Cannot modify the original. Suitable when
-  the method does not mutate the receiver and the receiver is small (to avoid copying cost).
+  the [method](/glossary/) does not mutate the receiver and the receiver is small (to avoid copying cost).
 
-- **Pointer receiver** (`r *Rectangle`): operates on the original. Can modify it. Required when the
+- **[Pointer](/glossary/) receiver** (`r *Rectangle`): operates on the original. Can modify it. Required when the
   method mutates the receiver or the receiver is large (avoids copying).
 
 Go automatically handles the conversion between `T` and `*T` when calling methods:
@@ -5527,7 +5527,7 @@ fmt.Println(p.Area()) // OK -- auto-dereferences
 ### Method Sets
 
 The method set of a type `T` contains all value receiver methods. The method set of `*T` contains
-all methods (value and pointer receiver). This matters for interface satisfaction -- if an interface
+all methods (value and pointer receiver). This matters for [interface](/glossary/) satisfaction -- if an interface
 Requires a method with a pointer receiver, only `*T` satisfies it, not `T`.
 
 ## Anonymous Functions
@@ -5581,7 +5581,7 @@ Key rules:
    value), not the local.
 
 2. **Pointer receivers on non-addressable values.** You cannot call a pointer receiver method on a
-   non-addressable value (e.g., a struct returned by a function call):
+   non-addressable value (e.g., a [struct](/glossary/) returned by a function call):
 
    ```go
    Rectangle{3, 4}.Scale(2) // compile error: cannot call pointer method on non-addressable value
@@ -5590,7 +5590,7 @@ Key rules:
 3. **Closure capture in loops.** All closures in a loop share the same loop variable. Use the
    `i := i` pattern or pass as an argument.
 
-4. **Defer in loops.** `defer` in a for-loop defers every call until the function returns. For
+4. **[Defer](/glossary/) in loops.** `defer` in a for-loop defers every call until the function returns. For
    resource cleanup in loops, call cleanup directly or wrap in an immediately-invoked function.
 
 5. **Variadic with no arguments.** A variadic parameter is never `nil` when called with at least one
@@ -5663,7 +5663,7 @@ Go provides signed and unsigned integers at standard widths:
 | `int32` / `uint32` | 4            | -2,147,483,648 to 2,147,483,647                         | 0 to 4,294,967,295              |
 | `int64` / `uint64` | 8            | -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 | 0 to 18,446,744,073,709,551,615 |
 | `int` / `uint`     | 4 or 8       | Same as `int32` or `int64` (platform-dependent)         | Same as `uint32` or `uint64`    |
-| `uintptr`          | 4 or 8       | Unsigned integer large enough to store a pointer value  |                                 |
+| `uintptr`          | 4 or 8       | Unsigned integer large enough to store a [pointer](/glossary/) value  |                                 |
 
 </div>
 
@@ -5738,7 +5738,7 @@ fmt.Println(!b) // false
 ## String Type
 
 Strings are immutable sequences of UTF-8 bytes. They are not null-terminated and their length is
-Stored explicitly. The zero value is `""`. Not `nil`.
+Stored explicitly. The [zero value](/glossary/) is `""`. Not `nil`.
 
 ```go
 s := "hello"
@@ -5747,7 +5747,7 @@ fmt.Println(s[0])          // 104 (byte value of 'h')
 fmt.Println(string(s[0]))  // "h"
 ```
 
-String indexing yields bytes, not runes. Use `for range` for character iteration:
+[String](/glossary/) indexing yields bytes, not runes. Use `for range` for character iteration:
 
 ```go
 s := "hello"
@@ -5789,12 +5789,12 @@ Zero. This eliminates uninitialized variable bugs.
 | `bool`    | `false`                               |
 | `string`  | `""`                                  |
 | Pointer   | `nil`                                 |
-| Slice     | `nil`                                 |
+| [Slice](/glossary/)     | `nil`                                 |
 | Map       | `nil`                                 |
-| Channel   | `nil`                                 |
-| Interface | `nil`                                 |
-| Struct    | All fields set to their zero values   |
-| Array     | All elements set to their zero values |
+| [Channel](/glossary/)   | `nil`                                 |
+| [Interface](/glossary/) | `nil`                                 |
+| [Struct](/glossary/)    | All fields set to their zero values   |
+| [Array](/glossary/)     | All elements set to their zero values |
 
 </div>
 
@@ -5831,7 +5831,7 @@ func main() {
 }
 ```
 
-`:=` cannot be used at package level. It is syntactic sugar for `var` with type inference.
+`:=` cannot be used at [package](/glossary/) level. It is syntactic sugar for `var` with [type inference](/glossary/).
 
 ### `new`
 
@@ -5846,7 +5846,7 @@ fmt.Println(*p) // 42
 
 ## Constants
 
-Constants are declared with `const`. They must be computable at compile time.
+[Constants](/glossary/) are declared with `const`. They must be computable at compile time.
 
 ```go
 const Pi = 3.14159
@@ -5953,7 +5953,7 @@ type Rune = int32
    comparison: `math.Abs(a-b) < epsilon`.
 
 2. **String indexing yields bytes.** `s[i]` returns a `byte`. Not a `rune`. For multi-byte UTF-8, this
-   can split a character. Use `for i, r := range s` for rune iteration.
+   can split a character. Use `for i, r := range s` for [rune](/glossary/) iteration.
 
 3. **Assuming `int` is 64-bit.** On 32-bit systems, `int` is 32 bits. Use `int64` explicitly when
    the value may exceed 2^31 - 1.
@@ -6028,7 +6028,7 @@ buf := make(chan int, 10)    // sender can buffer up to 10
 
 ## Select
 
-`select` allows a goroutine to wait on multiple channel operations simultaneously. It blocks until
+`select` allows a [goroutine](/glossary/) to wait on multiple [channel](/glossary/) operations simultaneously. It blocks until
 one of its cases can proceed, then executes that case:
 
 ```go
@@ -6254,7 +6254,7 @@ func processItems(items []Item, maxConcurrency int) {
 
 ## The context Package
 
-The `context` package provides cancellation, deadlines, and request-scoped values across goroutine
+The `context` [package](/glossary/) provides cancellation, deadlines, and request-scoped values across goroutine
 Boundaries. It is the standard mechanism for propagating cancellation signals in Go.
 
 ### Context Types
@@ -6263,9 +6263,9 @@ Boundaries. It is the standard mechanism for propagating cancellation signals in
 
 | Type                   | Purpose                                           |
 | ---------------------- | ------------------------------------------------- |
-| `context.Background`   | Root context, never cancelled                     |
+| `context.Background`   | Root [context](/glossary/), never cancelled                     |
 | `context.TODO`         | Placeholder when context is not yet available     |
-| `context.WithCancel`   | Returns a cancelable context and cancel function  |
+| `context.WithCancel`   | Returns a cancelable context and cancel [function](/glossary/)  |
 | `context.WithTimeout`  | Returns a context that cancels after a deadline   |
 | `context.WithDeadline` | Returns a context that cancels at a specific time |
 | `context.WithValue`    | Returns a context carrying a key-value pair       |
@@ -6357,7 +6357,7 @@ Client disconnects, the context is cancelled, propagating to all goroutines hand
    function parameters for structured data. Reserve context values for cross-cutting concerns
    (request IDs, tracing, auth tokens).
 
-4. **Buffered channel deadlocks.** If all goroutines are blocked sending to a channel and no
+4. **[Buffered channel](/glossary/) deadlocks.** If all goroutines are blocked sending to a channel and no
    goroutine is receiving (or vice versa), the program deadlocks. Ensure there is always at least
    one receiver for each sender.
 
@@ -6416,7 +6416,7 @@ URL: https://go.wyattau.com/concurrency/goroutines/
 
 ## Goroutines
 
-A goroutine is a lightweight thread managed by the Go runtime. Goroutines are multiplexed onto a
+A [goroutine](/glossary/) is a lightweight thread managed by the Go runtime. Goroutines are multiplexed onto a
 Small number of OS threads (default: GOMAXPROCS, equal to the number of CPU cores). The Initial
 stack size is small (2-8 KB) and grows/shrinks as needed.
 
@@ -6448,7 +6448,7 @@ Key components:
 
 - **G** (goroutine): the user-level thread
 - **M** (machine): the OS thread
-- **P** (processor): the context for scheduling, holds the run queue
+- **P** (processor): the [context](/glossary/) for scheduling, holds the run queue
 
 GOMAXPROCS controls the number of Ps (and thus the maximum parallelism):
 
@@ -6579,7 +6579,7 @@ single field read, `Mutex` may be faster.
 
 ## sync.Once
 
-`sync.Once` ensures a function is executed exactly once, regardless of how many goroutines call it:
+`sync.Once` ensures a [function](/glossary/) is executed exactly once, regardless of how many goroutines call it:
 
 ```go
 var instance *Singleton
@@ -6622,7 +6622,7 @@ Provide a safe communication mechanism without explicit locks.
 
 ### Unbuffered Channels
 
-An unbuffered channel blocks the sender until a receiver is ready:
+An unbuffered [channel](/glossary/) blocks the sender until a receiver is ready:
 
 ```go
 ch := make(chan int)
@@ -6637,7 +6637,7 @@ fmt.Println(v) // 42
 
 ### Buffered Channels
 
-A buffered channel does not block the sender until the buffer is full:
+A [buffered channel](/glossary/) does not block the sender until the buffer is full:
 
 ```go
 ch := make(chan int, 3)
@@ -6653,7 +6653,7 @@ v := <-ch // 1
 ### Closing Channels
 
 Only the sender should close a channel. Closing a closed channel panics. Receiving from a closed
-Channel returns the zero value and `false`:
+Channel returns the [zero value](/glossary/) and `false`:
 
 ```go
 ch := make(chan int, 2)
@@ -6686,7 +6686,7 @@ func receiver(ch <-chan int) {
 }
 ```
 
-Use directional channels in function signatures to make the intended usage explicit.
+Use directional channels in function signatures to [make](/glossary/) the intended usage explicit.
 
 ## Common Pitfalls
 
@@ -6702,7 +6702,7 @@ Use directional channels in function signatures to make the intended usage expli
 4. **Blocking on unbuffered channel with no receiver.** An unbuffered send blocks until a receiver
    is ready. If no receiver exists, the goroutine blocks forever.
 
-5. **Copying a Mutex after use.** `sync.Mutex` must not be copied after first use. The same applies
+5. **Copying a [Mutex](/glossary/) after use.** `sync.Mutex` must not be copied after first use. The same applies
    to `sync.RWMutex`, `sync.WaitGroup`, `sync.Cond` and `sync.Pool`. Use pointers.
 
 6. **Using goroutines without synchronization.** Starting a goroutine and not waiting for it or
@@ -6789,7 +6789,7 @@ go func() {
 ```
 
 The second example has no data race (accesses are synchronized) but has a race condition (the
-withdrawal may fail due to timing with another goroutine).
+withdrawal may fail due to timing with another [goroutine](/glossary/)).
 
 ## Detecting with go test -race
 
@@ -6860,8 +6860,8 @@ for i := 0; i < 100; i++ {
 }
 ```
 
-`append` writes the slice header (pointer, length, capacity). Concurrent appends race on these
-fields. Fix with a mutex or pre-allocate and use indexed writes with atomic.
+`append` writes the [slice](/glossary/) header ([pointer](/glossary/), length, capacity). Concurrent appends race on these
+fields. Fix with a [mutex](/glossary/) or pre-allocate and use indexed writes with atomic.
 
 ### Map Concurrent Access
 
@@ -6887,7 +6887,7 @@ for _, v := range values {
 }
 ```
 
-The goroutine closure captures `v` by reference, not value. By the time the goroutine runs, `v` may
+The goroutine [closure](/glossary/) captures `v` by reference, not value. By the time the goroutine runs, `v` may
 have changed. Fix by passing the variable as an argument:
 
 ```go
@@ -6903,7 +6903,7 @@ code.
 
 ## sync/atomic Package
 
-The `sync/atomic` package provides atomic operations on primitive types without locks. These
+The `sync/atomic` [package](/glossary/) provides [atomic operations](/glossary/) on primitive types without locks. These
 operations are faster than mutex-based synchronization for simple values.
 
 ### Int32 and Int64
@@ -7066,7 +7066,7 @@ for !condition() { // MUST be a loop
 mu.Unlock()
 ```
 
-`Broadcast` wakes all waiters. Use `Signal` when only one waiter can make progress -- it is more
+`Broadcast` wakes all waiters. Use `Signal` when only one waiter can [make](/glossary/) progress -- it is more
 efficient.
 
 ## golang.org/x/sync/errgroup
@@ -7110,7 +7110,7 @@ func fetchAll(urls []string) ([]string, error) {
 ```
 
 `g.Go` launches a goroutine. `g.Wait` blocks until all goroutines finish and returns the first
-non-nil error. The `SetLimit` method limits concurrency:
+non-nil error. The `SetLimit` [method](/glossary/) limits concurrency:
 
 ```go
 var g errgroup.Group
@@ -7189,7 +7189,7 @@ theory, practical implementation, and key applications.
 
 - **[Goroutines](/concurrency/goroutines/):** Lightweight threads that can introduce race conditions when accessing shared state.
 - **[Channels](/concurrency/channels/):** Communication mechanism that helps prevent race conditions through message passing.
-- **[Interfaces](/intermediate/interfaces/):** Interface design patterns that affect concurrency safety.
+- **[Interfaces](/intermediate/interfaces/):** [Interface](/glossary/) design patterns that affect concurrency safety.
 
 ## Related in this track
 
@@ -7214,7 +7214,7 @@ URL: https://go.wyattau.com/intermediate/error-handling/
 
 ## The Error Interface
 
-Go's error handling is convention-based. The `error` interface has a single method:
+Go's error handling is convention-based. The `error` [interface](/glossary/) has a single [method](/glossary/):
 
 ```go
 type error interface {
@@ -7247,7 +7247,7 @@ defer f.Close()
 
 ## Sentinel Errors
 
-Sentinel errors are predefined error values that the caller can compare against:
+[Sentinel errors](/glossary/) are predefined error values that the caller can compare against:
 
 ```go
 var ErrNotFound = errors.New("not found")
@@ -7300,7 +7300,7 @@ if errors.As(err, &perr) {
 
 ## Error Wrapping
 
-Go 1.13 introduced `fmt.Errorf` with `%w` verb for error wrapping, along with `errors.Is` and
+Go 1.13 introduced `fmt.Errorf` with `%w` verb for [error wrapping](/glossary/), along with `errors.Is` and
 `errors.As` for inspecting wrapped errors.
 
 ### Wrapping with `%w`
@@ -7321,7 +7321,7 @@ Accessible via `errors.Is` and `errors.As`.
 ### `%w` vs `%v`
 
 - `%w` wraps the error, making it accessible to `errors.Is` and `errors.As`.
-- `%v` (or `%s`) formats the error as a string. The original error is not accessible.
+- `%v` (or `%s`) formats the error as a [string](/glossary/). The original error is not accessible.
 
 ```go
 err1 := fmt.Errorf("context: %w", originalErr) // wrapped
@@ -7368,7 +7368,7 @@ if errors.As(err, &terr) {
 
 ### Custom Unwrap
 
-To make a custom error type compatible with `errors.Is` and `errors.As`Implement the
+To [make](/glossary/) a custom error type compatible with `errors.Is` and `errors.As`Implement the
 `Unwrap() error` method:
 
 ```go
@@ -7419,7 +7419,7 @@ Panics unwind the stack, running deferred functions. If unhandled, the program c
 
 ### Recover
 
-`recover` stops a panic and returns the panic value. It is only useful inside a deferred function:
+`recover` stops a panic and returns the panic value. It is only useful inside a deferred [function](/glossary/):
 
 ```go
 func safeDivide(a, b float64) (result float64, err error) {
@@ -7443,7 +7443,7 @@ func safeDivide(a, b float64) (result float64, err error) {
 Panics are appropriate for:
 
 - Invariant violations (programming bugs)
-- Unreachable code paths (`default` in a type switch covering all cases)
+- Unreachable code paths (`default` in a [type switch](/glossary/) covering all cases)
 - Initialization failures in `init()` functions
 
 Panics are not appropriate for:
@@ -7453,7 +7453,7 @@ Panics are not appropriate for:
 
 ### Recover at the Top Level
 
-In servers, recover panics at the handler level to prevent a single panic from crashing the entire
+In servers, recover panics at the [handler](/glossary/) level to prevent a single panic from crashing the entire
 Process:
 
 ```go
@@ -7472,9 +7472,9 @@ func handler(w http.ResponseWriter, r *http.Request) {
 
 **Errors are values, not exceptions:** Go treats errors like any other return value, you get them back from functions and check them explicitly. This is like a function that always hands you a receipt: you look at it to see if the transaction succeeded or failed. There's no hidden control flow, no try-catch blocks that might jump somewhere unexpected.
 
-**Why it matters:** Explicit error handling forces you to think about failure modes at every step. While it can feel verbose, it makes error paths visible and debuggable. You always know where errors are checked and how they propagate up the call stack.
+**Why it matters:** [Explicit error handling](/glossary/) forces you to think about failure modes at every step. While it can feel verbose, it makes error paths visible and debuggable. You always know where errors are checked and how they propagate up the call stack.
 
-**The key insight:** Error wrapping with %w creates a chain of context, each layer adds information about what it was trying to do, while preserving the ability to inspect the original error with errors.Is and errors.As.
+**The key insight:** Error wrapping with %w creates a chain of [context](/glossary/), each layer adds information about what it was trying to do, while preserving the ability to inspect the original error with errors.Is and errors.As.
 
 ## Common Pitfalls
 
@@ -7493,7 +7493,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 5. **Using `%v` instead of `%w` when wrapping.** `%v` formats the error as a string, losing the
    ability to inspect the chain with `errors.Is`/`errors.As`.
 
-6. **Recover outside of defer.** `recover` only works inside deferred functions. Calling it anywhere
+6. **Recover outside of [defer](/glossary/).** `recover` only works inside deferred functions. Calling it anywhere
    else always returns `nil`.
 
 7. **String-based error matching.** Using `strings.Contains(err.Error(), "not found")` is fragile.
@@ -7547,7 +7547,7 @@ at compile time.
 
 ## Type Parameters
 
-A generic function declares type parameters in square brackets after the function name:
+A generic [function](/glossary/) declares type parameters in square brackets after the function name:
 
 ```go
 func Map[T, U any](s []T, f func(T) U) []U {
@@ -7579,7 +7579,7 @@ strs := Map(nums, func(n int) string {
 
 ## Constraints
 
-A constraint is an interface that restricts which types can be used as a type argument. The `any`
+A constraint is an [interface](/glossary/) that restricts which types can be used as a type argument. The `any`
 Constraint (alias for `interface{}`) allows any type:
 
 ```go
@@ -7590,7 +7590,7 @@ func Print[T any](v T) {
 
 ### Built-in Constraints
 
-The `cmp` package provides ordered type constraints:
+The `cmp` [package](/glossary/) provides ordered type constraints:
 
 ```go
 import "cmp"
@@ -7655,7 +7655,7 @@ func Describe[T Stringer](v T) {
 ```
 
 This constraint requires the type to have an underlying type of `string` or `[]byte` AND to have a
-`String() string` method.
+`String() string` [method](/glossary/).
 
 ### The `constraints` Package
 
@@ -7768,7 +7768,7 @@ func MapKeys[K comparable, V any](m map[K]V) []K {
 
 ## Type Inference
 
-Go uses type inference for generic functions. The compiler infers type arguments from function
+Go uses [type inference](/glossary/) for generic functions. The compiler infers type arguments from function
 Arguments. When inference is ambiguous, you must specify explicitly:
 
 ```go
@@ -7846,7 +7846,7 @@ Specialization of the generic function or type. There is no boxing or type erasu
 4. **Overusing generics.** Not every function needs to be generic. If a function only works with one
    or two concrete types, concrete implementations are clearer and often more efficient.
 
-5. **Generic type assertion ambiguity.** When type parameters appear in the same signature position
+5. **Generic [type assertion](/glossary/) ambiguity.** When type parameters appear in the same signature position
    as concrete types, inference may fail. Specify type arguments explicitly in such cases.
 
 ## Summary
@@ -7891,7 +7891,7 @@ URL: https://go.wyattau.com/intermediate/interfaces/
 
 ## Interface Basics
 
-An interface in Go defines a set of method signatures. A type satisfies an interface by implementing
+An [interface](/glossary/) in Go defines a set of [method](/glossary/) signatures. A type satisfies an interface by implementing
 all of its methods. There is no explicit `implements` declaration -- satisfaction is implicit and
 Structural.
 
@@ -7970,11 +7970,11 @@ Avoid when:
 
 - You know the concrete type at compile time
 - A parameter accepts a small, known set of types (use a union type or an interface)
-- You are passing `any` through multiple function layers without ever checking the type
+- You are passing `any` through multiple [function](/glossary/) layers without ever checking the type
 
 ## Type Assertions
 
-A type assertion extracts the concrete value from an interface:
+A [type assertion](/glossary/) extracts the concrete value from an interface:
 
 ```go
 var i any = "hello"
@@ -8002,7 +8002,7 @@ func process(v any) {
 
 ## Type Switches
 
-A type switch performs multiple type assertions in sequence:
+A [type switch](/glossary/) performs multiple type assertions in sequence:
 
 ```go
 func inspect(v any) {
@@ -8061,7 +8061,7 @@ func main() {
 }
 ```
 
-The rule: if any method of an interface has a pointer receiver, only a pointer to the type (not the
+The rule: if any method of an interface has a [pointer](/glossary/) receiver, only a pointer to the type (not the
 Value itself) satisfies the interface. This is because calling a pointer receiver on a copy of the
 Value would be meaningless -- the method modifies the receiver, but the modification is lost when
 the copy is discarded.
@@ -8100,7 +8100,7 @@ func process(s Speaker) {
 
 ## Interface Zero Value
 
-The zero value of an interface is `nil`. Calling any method on a nil interface causes a panic:
+The [zero value](/glossary/) of an interface is `nil`. Calling any method on a nil interface causes a panic:
 
 ```go
 var s Speaker
@@ -8121,7 +8121,7 @@ Go"s standard library defines several pervasive interfaces:
 | `io.Reader`      | `Read(p []byte) (n int, err error)`            | Files, network connections     |
 | `io.Writer`      | `Write(p []byte) (n int, err error)`           | Files, buffers, HTTP responses |
 | `io.Closer`      | `Close() error`                                | Files, connections             |
-| `fmt.Stringer`   | `String() string`                              | Custom string representation   |
+| `fmt.Stringer`   | `String() string`                              | Custom [string](/glossary/) representation   |
 | `error`          | `Error() string`                               | Error values                   |
 | `sort.Interface` | `Len() int``Less(i,j int) bool``Swap(i,j int)` | Sorting                        |
 
@@ -8143,7 +8143,7 @@ fmt.Println(IPAddr{127, 0, 0, 1}) // 127.0.0.1
 
 **Interfaces are behavioral contracts, not inheritance hierarchies:** In Go, you don't declare that a type implements an interface, it just does. If a duck walks like a duck and quacks like a duck, it satisfies the Duck interface. This structural typing means interfaces emerge logically from concrete types, not from forced inheritance trees.
 
-**Why it matters:** Interfaces enable dependency injection, testability, and polymorphism without complex class hierarchies. The standard library is built on small interfaces (io.Reader, io.Writer) that thousands of types satisfy. Understanding interface satisfaction, pointer receivers, and nil interfaces is essential for writing idiomatic Go.
+**Why it matters:** Interfaces enable dependency injection, testability, and polymorphism without complex class hierarchies. The standard library is built on [small interfaces](/glossary/) (io.Reader, io.Writer) that thousands of types satisfy. Understanding interface satisfaction, pointer receivers, and nil interfaces is essential for writing idiomatic Go.
 
 **The key insight:** An interface value is a (type, value) tuple, even if the value is nil, the interface itself is not nil if it has a type. This is the most common source of nil interface bugs.
 
@@ -8186,7 +8186,7 @@ implementation, and key applications.
 ## Cross-References
 
 - **[Generics](/intermediate/generics/):** Generic programming as an alternative to interface-based abstraction.
-- **[Error Handling](/intermediate/error-handling/):** Error handling patterns using the error interface.
+- **[Error Handling](/intermediate/error-handling/):** Error handling patterns using the [error interface](/glossary/).
 - **[Practice Interfaces](/practice-interfaces/):** Practice problems covering interface design and implementation.
 
 ## Related in this track
@@ -8212,7 +8212,7 @@ URL: https://go.wyattau.com/standard-library/io/
 
 ## The io Package
 
-The `io` package defines the fundamental I/O interfaces that permeate Go's standard library:
+The `io` [package](/glossary/) defines the fundamental I/O interfaces that permeate Go's standard library:
 
 ```go
 type Reader interface {
@@ -8322,7 +8322,7 @@ rune, size, err := reader.ReadRune() // read a single Unicode rune
 
 ### bufio.Scanner
 
-`bufio.Scanner` provides a convenient interface for reading data line by line or token by token:
+`bufio.Scanner` provides a convenient [interface](/glossary/) for reading data line by line or token by token:
 
 ```go
 scanner := bufio.NewScanner(os.Stdin)
@@ -8362,7 +8362,7 @@ writer.WriteString("world\n")
 writer.Flush() // must flush to ensure all data is written
 ```
 
-Use `defer writer.Flush()` to ensure buffered data is written on function exit.
+Use `defer writer.Flush()` to ensure buffered data is written on [function](/glossary/) exit.
 
 ## The os Package
 
@@ -8453,7 +8453,7 @@ fmt.Errorf("failed: %w", err)   // format to error
 | Verb  | Meaning                        |
 | ----- | ------------------------------ |
 | `%v`  | Default format                 |
-| `%+v` | Struct with field names        |
+| `%+v` | [Struct](/glossary/) with field names        |
 | `%#v` | Go syntax representation       |
 | `%T`  | Type of the value              |
 | `%d`  | Decimal integer                |
@@ -8462,9 +8462,9 @@ fmt.Errorf("failed: %w", err)   // format to error
 | `%b`  | Binary integer                 |
 | `%f`  | Decimal float                  |
 | `%e`  | Scientific notation            |
-| `%s`  | String                         |
+| `%s`  | [String](/glossary/)                         |
 | `%q`  | Quoted string                  |
-| `%p`  | Pointer address                |
+| `%p`  | [Pointer](/glossary/) address                |
 | `%t`  | Boolean (true/false)           |
 | `%w`  | Error (wraps for errors.Is/As) |
 
@@ -8526,7 +8526,7 @@ encoder.Encode(item) // writes JSON followed by newline
 
 ### Raw JSON
 
-Use `json.RawMessage` to defer parsing of a portion of JSON:
+Use `json.RawMessage` to [defer](/glossary/) parsing of a portion of JSON:
 
 ```go
 type Envelope struct {
@@ -8589,7 +8589,7 @@ func (t *Time) UnmarshalJSON(data []byte) error {
 4. **Scanner token too long.** `bufio.Scanner` has a default 64 KB max token size. If you are
    reading long lines, increase the buffer with `scanner.Buffer()`.
 
-5. **JSON nil vs empty.** A `nil` slice marshals to `null`; an empty slice `[]T{}` marshals to `[]`.
+5. **JSON nil vs empty.** A `nil` [slice](/glossary/) marshals to `null`; an empty slice `[]T{}` marshals to `[]`.
    A `nil` map marshals to `null`; an empty map marshals to `{}`. This difference matters for API
    consumers.
 
@@ -8645,7 +8645,7 @@ URL: https://go.wyattau.com/standard-library/math-sort-log/
 
 ## The math Package
 
-The `math` package provides basic constants and mathematical functions for floating-point
+The `math` [package](/glossary/) provides basic [constants](/glossary/) and mathematical functions for floating-point
 arithmetic.
 
 ### Constants
@@ -8759,7 +8759,7 @@ The `sort` package provides primitives for sorting slices and user-defined colle
 
 ### sort.Slice
 
-Sort a slice in place using a comparator function:
+Sort a [slice](/glossary/) in place using a comparator [function](/glossary/):
 
 ```go
 nums := []int{5, 2, 8, 1, 9}
@@ -8907,7 +8907,7 @@ slog.Error("connection failed", "err", err)
 
 <div class="table-wrap">
 
-| Level | Method       | Typical Use              |
+| Level | [Method](/glossary/)       | Typical Use              |
 | ----- | ------------ | ------------------------ |
 | DEBUG | `slog.Debug` | Verbose development info |
 | INFO  | `slog.Info`  | Normal operations        |
@@ -8992,7 +8992,7 @@ func (r Request) LogValue() slog.Value {
 
 ### Context-Aware Logging
 
-Attach values to a context and log them:
+Attach values to a [context](/glossary/) and log them:
 
 ```go
 ctx := slog.NewContext(context.Background(), slog.Default().With("trace_id", "abc123"))
@@ -9013,7 +9013,7 @@ handler(ctx)
 | ------------- | ----------------- | ------------------------------ |
 | Structured    | No (text only)    | Yes (key-value pairs)          |
 | Levels        | Manual flags      | Built-in Debug/Info/Warn/Error |
-| Output        | Stderr by default | Configurable handler           |
+| Output        | Stderr by default | Configurable [handler](/glossary/)           |
 | Go version    | All               | Go 1.21+                       |
 | Machine-parse | No                | JSON handler                   |
 
@@ -9108,7 +9108,7 @@ URL: https://go.wyattau.com/standard-library/net-http/
 
 ## Introduction
 
-Go's `net/http` package provides everything needed to build HTTP servers and clients. It ships With
+Go's `net/http` [package](/glossary/) provides everything needed to build HTTP servers and clients. It ships With
 the standard library -- no frameworks, no external dependencies. For most services, `net/http` Is
 sufficient on its own or with minimal layering.
 
@@ -9139,17 +9139,17 @@ func main() {
 - The second argument to `ListenAndServe` is an `http.Handler`. When `nil`the default
   `http.DefaultServeMux` is used.
 - `ListenAndServe` blocks until an error occurs (e.g., port already in use).
-- The address string uses the form `host:port` (`":8080"` binds to all interfaces).
+- The address [string](/glossary/) uses the form `host:port` (`":8080"` binds to all interfaces).
 
 ### Handler Signature
 
-Every HTTP handler has the same signature:
+Every HTTP [handler](/glossary/) has the same signature:
 
 ```go
 func(w http.ResponseWriter, r *http.Request)
 ```
 
-- `http.ResponseWriter` is an interface for writing the response: status code, headers, and body.
+- `http.ResponseWriter` is an [interface](/glossary/) for writing the response: status code, headers, and body.
 - `*http.Request` contains all information about the incoming request.
 
 ### http.Handler Interface
@@ -9170,7 +9170,7 @@ func main() {
 }
 ```
 
-- `http.HandleFunc` registers a function -- `http.Handle` registers a value implementing
+- `http.HandleFunc` registers a [function](/glossary/) -- `http.Handle` registers a value implementing
   `http.Handler`.
 - `http.HandlerFunc` is an adapter that turns an ordinary function into an `http.Handler`.
 
@@ -9345,7 +9345,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 
 ### Default ServeMux
 
-`http.ServeMux` is Go's built-in router. It uses longest-prefix matching:
+`http.ServeMux` is Go's built-in [router](/glossary/). It uses longest-prefix matching:
 
 ```go
 func main() {
@@ -9422,7 +9422,7 @@ func main() {
 
 ## Middleware
 
-Middleware is a function that takes an `http.Handler` and returns an `http.Handler`. It wraps The
+[Middleware](/glossary/) is a function that takes an `http.Handler` and returns an `http.Handler`. It wraps The
 handler to add pre/post-processing logic.
 
 ### Middleware Pattern
@@ -9624,12 +9624,12 @@ Returns. The `context.WithTimeout` ensures shutdown does not hang indefinitely.
 
 </div>
 
-Without these timeouts, a slow client can hold a goroutine indefinitely, eventually exhausting
+Without these timeouts, a slow client can hold a [goroutine](/glossary/) indefinitely, eventually exhausting
 Server resources.
 
 ### Context Propagation
 
-Use `r.Context()` to get a request-scoped context for downstream operations:
+Use `r.Context()` to get a request-scoped [context](/glossary/) for downstream operations:
 
 ```go
 func handler(w http.ResponseWriter, r *http.Request) {
@@ -9656,7 +9656,7 @@ Downstream operations.
 
 **HTTP handlers are stateless functions:** Think of each HTTP request as a customer walking into a restaurant. The handler is the waiter, it takes the order (request), brings the food (response), and moves on to the next customer. The waiter doesn't remember previous customers (stateless), so each request must contain all the information needed to process it.
 
-**Why it matters:** Go's net/http is the foundation for web services, APIs, and microservices. Understanding handlers, middleware, routing, and context propagation is essential for building production-ready HTTP servers. The standard library is powerful enough that many teams don't need external frameworks.
+**Why it matters:** Go's [net/http](/glossary/) is the foundation for web services, APIs, and microservices. Understanding handlers, middleware, routing, and context propagation is essential for building production-ready HTTP servers. The standard library is powerful enough that many teams don't need external frameworks.
 
 **The key insight:** Middleware is just function composition, each middleware wraps the next handler, adding pre/post-processing. The request flows inward through the middleware chain, and the response flows back outward.
 
@@ -9728,7 +9728,7 @@ URL: https://go.wyattau.com/standard-library/strings-and-time/
 
 ## strings Package
 
-The `strings` package provides functions for manipulating UTF-8 encoded strings. Strings in Go are
+The `strings` [package](/glossary/) provides functions for manipulating UTF-8 encoded strings. Strings in Go are
 immutable byte slices -- all operations return new strings rather than modifying in place.
 
 ### Searching
@@ -9778,7 +9778,7 @@ strings.Repeat("ab", 3)                           // "ababab"
 
 ### strings.Builder
 
-For efficient string concatenation in loops, use `strings.Builder` instead of repeated `+=`:
+For efficient [string](/glossary/) concatenation in loops, use `strings.Builder` instead of repeated `+=`:
 
 ```go
 var b strings.Builder
@@ -9874,7 +9874,7 @@ fmt.Println(t.Format("15:04:05"))          // "14:30:00"
 
 ### Duration
 
-`time.Duration` is an `int64` representing nanoseconds. Constants help construct durations:
+`time.Duration` is an `int64` representing nanoseconds. [Constants](/glossary/) help construct durations:
 
 ```go
 d := 2 * time.Hour + 30 * time.Minute   // 2h30m0s
@@ -9929,7 +9929,7 @@ if stopped {
 }
 ```
 
-If the timer has already fired or been stopped, `Stop()` returns false. Always drain the channel if
+If the timer has already fired or been stopped, `Stop()` returns false. Always drain the [channel](/glossary/) if
 `Stop()` returns false:
 
 ```go
@@ -9952,7 +9952,7 @@ for i := 0; i < 5; i++ {
 }
 ```
 
-Always stop tickers with `defer ticker.Stop()` to prevent goroutine leaks.
+Always stop tickers with `defer ticker.Stop()` to prevent [goroutine](/glossary/) leaks.
 
 ### time.After and time.AfterFunc
 
@@ -9999,7 +9999,7 @@ t1.Equal(t2)  // true
 
 ## Intuition
 
-**Strings are just byte sequences with UTF-8 encoding:** Think of a Go string as an immutable array of bytes that happens to be encoded in UTF-8. The `strings` package gives you tools to manipulate these bytes, searching, splitting, trimming, and converting case. Time handling is about parsing and formatting these byte representations of dates and times.
+**Strings are just byte sequences with UTF-8 encoding:** Think of a Go string as an immutable [array](/glossary/) of bytes that happens to be encoded in UTF-8. The `strings` package gives you tools to manipulate these bytes, searching, splitting, trimming, and converting case. Time handling is about parsing and formatting these byte representations of dates and times.
 
 **Why it matters:** String manipulation is fundamental to data processing, parsing, and formatting. Understanding Go's string handling (UTF-8 aware, immutable) prevents bugs like assuming strings are arrays of characters. Time handling is essential for logging, scheduling, and data processing.
 
@@ -10011,7 +10011,7 @@ t1.Equal(t2)  // true
    `strings.Builder` for repeated concatenation.
 
 2. **Not checking strconv errors.** `Atoi` and `ParseInt` return errors for invalid input. Ignoring
-   the error yields a zero value, which can silently corrupt data.
+   the error yields a [zero value](/glossary/), which can silently corrupt data.
 
 3. **Using the wrong layout string for time.Parse.** The layout must use the reference date
    `2006-01-02 15:04:05`. Using other values (e.g., `2015-01-02`) causes incorrect parsing.

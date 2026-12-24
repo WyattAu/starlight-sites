@@ -58,7 +58,7 @@ corrects 1.
 Codeword positions (1-indexed): $p_1\; p_2\; d_1\; p_3\; d_2\; d_3\; d_4$. Place data bits: position
 3 = 1, position 5 = 0, position 6 = 1, position 7 = 1.
 
-Parity bits cover positions whose binary index has a 1 in the corresponding bit:
+Parity bits cover positions whose binary [index](/glossary/) has a 1 in the corresponding bit:
 
 $p_1$ covers positions with bit 0 set: {1, 3, 5, 7}. $p_2$ covers positions with bit 1 set: {2, 3,
 6, 7}. $p_3$ covers positions with bit 2 set: {4, 5, 6, 7}.
@@ -183,7 +183,7 @@ $2 \times 10^8$ m/s. Calculate the minimum frame size.
 
 One-way propagation delay: $$\tau = \frac{d}{v} = \frac{2000}{2 \times 10^8} = 10\;\mu\mathrm{s}
 
-Worst case: collision occurs at the far end, signal must travel back. Total time is
+Worst case: [collision](/glossary/) occurs at the far end, signal must travel back. Total time is
 $2\tau = 20\;\mu\mathrm{s}$.
 
 The sender must still be transmitting after $2\tau$:
@@ -312,7 +312,7 @@ A **Virtual LAN (VLAN)** logically segments a physical LAN into separate broadca
 
 | Field         | Size    | Description                      |
 | ------------- | ------- | -------------------------------- |
-| TPID          | 16 bits | Tag Protocol Identifier (0x8100) |
+| TPID          | 16 bits | Tag [Protocol](/glossary/) Identifier (0x8100) |
 | PCP           | 3 bits  | Priority Code Point (802.1p)     |
 | DEI           | 1 bit   | Drop Eligible Indicator          |
 | VLAN ID (VID) | 12 bits | VLAN identifier (1-4094)         |
@@ -322,15 +322,15 @@ A **Virtual LAN (VLAN)** logically segments a physical LAN into separate broadca
 **Trunking.** Links between switches that carry traffic for multiple VLANs. Frames are tagged with
 Their VLAN ID on trunk links.
 
-**Benefits:** Security (isolation between VLANs), broadcast containment, flexible network
+**Benefits:** Security ([isolation](/glossary/) between VLANs), broadcast containment, flexible network
 management, Reduced cost (no need for separate switches per segment).
 
 ### 3.6 Switching
 
 **Circuit switching.** A dedicated path is established for the entire duration. Used in traditional
-Telephone networks. Constant bandwidth but inefficient for bursty data.
+Telephone networks. Constant [bandwidth](/glossary/) but inefficient for bursty data.
 
-**Packet switching.** Data divided into packets, each routed independently.
+**[Packet](/glossary/) switching.** Data divided into packets, each routed independently.
 
 - **Datagram:** Each packet routed independently (IP). No setup; may arrive out of order.
 - **Virtual circuit:** Logical path established before data transfer (ATM, MPLS). Ordered delivery.
@@ -349,7 +349,7 @@ does not. $\blacksquare$
 | Aspect             | Store-and-Forward                 | Cut-Through                         |
 | ------------------ | --------------------------------- | ----------------------------------- |
 | Operation          | Receives entire frame first       | Reads destination MAC only          |
-| Latency            | $L/R + d_{\mathrm{prop}}$ per hop | $L_h/R + d_{\mathrm{prop}}$ per hop |
+| [Latency](/glossary/)            | $L/R + d_{\mathrm{prop}}$ per hop | $L_h/R + d_{\mathrm{prop}}$ per hop |
 | Error detection    | Can check FCS before forward      | Cannot check FCS                    |
 | Memory requirement | Must buffer full frame            | Only needs header buffer            |
 | Use case           | General-purpose switching         | Low-latency environments            |

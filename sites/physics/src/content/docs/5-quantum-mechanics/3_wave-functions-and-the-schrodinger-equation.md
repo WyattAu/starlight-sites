@@ -77,7 +77,7 @@ $-\hbar^2\nabla^2/2m$ rather than the other way round.
 
 ### 3.1 Wave Functions
 
-In the position representation, the state is described by a **wave function** $\psi(\mathbf{r}, t)$
+In the position representation, the state is described by a **[wave function](/glossary/)** $\psi(\mathbf{r}, t)$
 where $|\psi(\mathbf{r}, t)|^2$ is the probability density:
 
 $$
@@ -324,7 +324,7 @@ The normalization constant $A = \sqrt{2/L}$ ensures $\int_0^L |\phi_n|^2 dx = 1$
 
 $\blacksquare$
 
-**Intuition.** The energy levels scale as $n^2$, so the spacing between levels increases with $n$. The ground state energy $E_1$ is non-zero -- this is the zero-point energy, a direct consequence of the uncertainty principle. A particle confined to a region of size $L$ must have momentum $\sim \hbar/L$, giving kinetic energy $\sim \hbar^2/(2mL^2)$.
+**Intuition.** The energy levels scale as $n^2$, so the spacing between levels increases with $n$. The ground state energy $E_1$ is non-zero -- this is the zero-point energy, a direct consequence of the uncertainty principle. A particle confined to a region of size $L$ must have [momentum](/glossary/) $\sim \hbar/L$, giving [kinetic energy](/glossary/) $\sim \hbar^2/(2mL^2)$.
 
 </details>
 
@@ -458,7 +458,7 @@ $V_{fi} \to \langle f|\hat{V}_1|i\rangle$.
 
 ## Intuition
 
-The Schrodinger equation is the quantum version of Newton's second law: it tells you how a quantum state evolves in time. The wave function is like a ghostly cloud that describes where a particle might be found, with the square of its height giving the probability. A particle in a box is like a vibrating string fixed at both ends: only certain wavelengths fit, so only certain energies are allowed. The zero-point energy is the quantum version of the jitterbug: you cannot pin a particle down completely because the uncertainty principle demands it keep moving. Probability current is like water flow: the continuity equation ensures that probability is never created or destroyed, only moved around. Unitarity guarantees that quantum mechanics is reversible: if you run time backward, you recover the initial state, just like rewinding a video.
+The Schrodinger equation is the quantum version of [Newton's second law](/glossary/): it tells you how a quantum state evolves in time. The wave function is like a ghostly cloud that describes where a particle might be found, with the square of its height giving the probability. A particle in a box is like a vibrating string fixed at both ends: only certain wavelengths fit, so only certain energies are allowed. The zero-point energy is the quantum version of the jitterbug: you cannot pin a particle down completely because the uncertainty principle demands it keep moving. Probability current is like water flow: the continuity equation ensures that probability is never created or destroyed, only moved around. Unitarity guarantees that quantum mechanics is reversible: if you run time backward, you recover the initial state, just like rewinding a video.
 
 ## Counterexamples worth knowing by name
 

@@ -20,13 +20,13 @@ description: "Attention mechanisms allow a model to focus on different parts of 
 
 ## Attention Mechanisms and Transformers
 
-Attention mechanisms allow a model to focus on different parts of an input sequence when producing
+Attention mechanisms allow a [model](/glossary/) to focus on different parts of an input sequence when producing
 each element of an output. This capability, selectively attending to relevant information,
 replaced recurrence as the dominant paradigm for sequence modeling.
 
 ### Self-Attention
 
-Self-attention computes a weighted sum of all positions in a sequence, where the weights determine
+[Self-attention](/glossary/) computes a weighted sum of all positions in a sequence, where the weights determine
 how much each position contributes to the representation of another position. Given an input
 sequence X, the self-attention output is:
 
@@ -48,7 +48,7 @@ context-aware representation for each position.
 
 ### Multi-Head Attention
 
-A single attention head learns one type of relationship. Multi-head attention runs multiple
+A single attention head learns one type of relationship. [Multi-head attention](/glossary/) runs multiple
 attention operations in parallel with different learned projections, then concatenates the results:
 
 ```
@@ -63,7 +63,7 @@ transformers their expressiveness.
 ### Positional Encoding
 
 Self-attention is permutation-invariant, it processes a set of vectors, not a sequence. Positional
-encoding injects order information. The original transformer uses sinusoidal encodings:
+encoding injects order information. The original [transformer](/glossary/) uses sinusoidal encodings:
 
 ```
 PE(pos, 2i)   = sin(pos / 10000^(2i/d_model))
@@ -78,7 +78,7 @@ based on position, combining absolute and relative position information.
 
 The transformer consists of an encoder and a decoder. The encoder processes the input through
 stacked layers of multi-head self-attention and feed-forward networks with residual connections and
-layer normalization. The decoder adds masked self-attention (prevents attending to future tokens)
+[layer](/glossary/) normalization. The decoder adds masked self-attention (prevents attending to future tokens)
 and cross-attention over the encoder output.
 
 ```
@@ -99,11 +99,11 @@ Decoder layer:
 
 ### BERT and GPT
 
-BERT (Bidirectional Encoder Representations from Transformers) uses the encoder stack for
+[BERT](/glossary/) (Bidirectional Encoder Representations from Transformers) uses the encoder stack for
 understanding tasks, classification, question answering, named entity recognition. It is pretrained
 with masked language modeling (predict randomly masked tokens) and next sentence prediction.
 
-GPT (Generative Pre-trained Transformer) uses the decoder stack for generation tasks, text
+[GPT (Generative Pre-trained Transformer)](/glossary/) uses the decoder stack for generation tasks, text
 completion, dialogue, code generation. It is pretrained with causal language modeling (predict the
 next token given all previous tokens). Scaling up GPT models produced the large language model
 family that underpins modern generative AI.
@@ -121,14 +121,14 @@ family that underpins modern generative AI.
 
 ## Generative Models
 
-Generative models learn the distribution of training data and can produce new samples from that
+Generative models learn the distribution of [training data](/glossary/) and can produce new samples from that
 distribution. Three dominant families, VAEs, GANs, and diffusion models, approach this problem
 with different trade-offs between sample quality, diversity, and training stability.
 
 ### Variational Autoencoders (VAEs)
 
 A VAE consists of an encoder that maps input to a distribution in latent space and a decoder that
-reconstructs samples from latent samples. Unlike a standard autoencoder, which maps to a fixed
+reconstructs samples from latent samples. Unlike a standard [autoencoder](/glossary/), which maps to a fixed
 point, a VAE maps to a probability distribution. This stochasticity enables generation: sample from
 the latent prior and decode.
 
@@ -138,7 +138,7 @@ the latent prior and decode.
 Input x → Encoder q(z|x) → Latent z ~ N(μ, σ²) → Decoder p(x|z) → Reconstruction x̂
 ```
 
-The encoder outputs mean and variance parameters. During training, the loss function is the Evidence
+The encoder outputs mean and variance parameters. During training, the [loss function](/glossary/) is the Evidence
 Lower Bound (ELBO):
 
 ```
@@ -187,9 +187,9 @@ outputs 0.5 for everything.
 
 | Variant  | Contribution                  | Key Innovation                          |
 | -------- | ----------------------------- | --------------------------------------- |
-| DCGAN    | Deep convolutional GANs       | Batch norm, transposed convs            |
+| DCGAN    | Deep convolutional GANs       | [Batch](/glossary/) norm, transposed convs            |
 | StyleGAN | Style-based generation        | Mapping network, adaptive instance norm |
-| WGAN     | Wasserstein distance training | Weight clipping / gradient penalty      |
+| WGAN     | Wasserstein distance training | [Weight](/glossary/) clipping / gradient penalty      |
 | CycleGAN | Unpaired image translation    | Cycle consistency loss                  |
 | Pix2Pix  | Paired image translation      | Conditional GAN with L1 loss            |
 
@@ -220,7 +220,7 @@ diffusion (operating in a compressed latent space) accelerate this.
 
 ## Reinforcement Learning
 
-Reinforcement learning (RL) trains agents to make sequences of decisions by maximizing cumulative
+[Reinforcement learning](/glossary/) (RL) trains agents to make sequences of decisions by maximizing cumulative
 reward through trial and error. The agent interacts with an environment, receives observations and
 rewards, and learns a policy that maps states to actions.
 
@@ -250,7 +250,7 @@ expected return of taking action a in state s and following the optimal policy t
 Q(s, a) ← Q(s, a) + α[R + γ max_a' Q(s', a') - Q(s, a)]
 ```
 
-Deep Q-Networks (DQN) approximate Q(s,a) with a neural network. Key additions to make DQN stable:
+Deep Q-Networks (DQN) approximate Q(s,a) with a [neural network](/glossary/). Key additions to make DQN stable:
 experience replay (break temporal correlation), target networks (stabilize the learning target), and
 double Q-learning (reduce overestimation).
 
@@ -263,7 +263,7 @@ optimize the policy. The gradient of the expected return with respect to the pol
 ∇_θ J(θ) = E[Σ_t ∇_θ log π_θ(a_t | s_t) * G_t]
 ```
 
-REINFORCE is the simplest policy gradient algorithm. It samples full trajectories, computes returns,
+REINFORCE is the simplest policy gradient [algorithm](/glossary/). It samples full trajectories, computes returns,
 and updates the policy to increase probability of high-reward actions. The variance of gradient
 estimates is high, baselines, advantage functions, and actor-critic methods reduce this.
 
@@ -297,7 +297,7 @@ experience in multiple environments simultaneously.
 | --------- | ------------------------------- | --------------------------- |
 | Games     | Go (AlphaGo), Atari, Dota 2     | Massive state/action spaces |
 | Robotics  | Manipulation, locomotion        | Sim-to-real transfer        |
-| RLHF      | LLM alignment                   | Reward model accuracy       |
+| RLHF      | LLM alignment                   | Reward model [accuracy](/glossary/)       |
 | Finance   | Trading, portfolio optimization | Non-stationarity            |
 | Logistics | Routing, scheduling             | Combinatorial complexity    |
 
@@ -309,14 +309,14 @@ that PPO uses to fine-tune the language model.
 
 ## Transfer Learning
 
-Transfer learning applies knowledge gained from one task or domain to a different but related task.
-This is the dominant paradigm in modern deep learning, very few production models are trained from
+[Transfer learning](/glossary/) applies knowledge gained from one task or domain to a different but related task.
+This is the dominant paradigm in modern [deep learning](/glossary/), very few production models are trained from
 random initialization.
 
 ### Fine-Tuning
 
 Fine-tuning takes a pretrained model and continues training on a new task, in most cases with a
-smaller learning rate. The model retains its general knowledge from pretraining while adapting to
+smaller [learning rate](/glossary/). The model retains its general knowledge from pretraining while adapting to
 the specific task.
 
 ```python
@@ -342,7 +342,7 @@ optimizer = Adam([
 
 ### Feature Extraction
 
-Feature extraction freezes the entire pretrained model and uses its intermediate representations as
+[Feature](/glossary/) extraction freezes the entire pretrained model and uses its intermediate representations as
 input features for a new classifier. This is effective when the downstream task is simple or the
 dataset is small.
 
@@ -380,7 +380,7 @@ Approaches:
 | Meta-learning         | Learn to learn, train across many tasks              | MAML, Reptile        |
 | Prototypical networks | Compare to class prototypes in embedding space        | N-way K-shot         |
 | Prompt tuning         | Adapt pretrained models with text prompts             | GPT-3 in-context     |
-| LoRA                  | Low-rank adapters for parameter-efficient fine-tuning | Rank-4 decomposition |
+| LoRA                  | Low-rank adapters for [parameter](/glossary/)-efficient fine-tuning | Rank-4 decomposition |
 
 </div>
 
@@ -392,7 +392,7 @@ the two is where most production ML systems fail.
 ### ONNX
 
 ONNX (Open Neural Network Exchange) is a cross-format representation for trained models. Convert a
-PyTorch or TensorFlow model to ONNX for inference in environments that do not run the training
+[PyTorch](/glossary/) or [TensorFlow](/glossary/) model to ONNX for inference in environments that do not run the training
 framework.
 
 ```python
@@ -411,7 +411,7 @@ torch.onnx.export(
 ### TensorRT
 
 TensorRT (NVIDIA) optimizes ONNX or native models for GPU inference. It performs layer fusion,
-kernel auto-tuning, precision calibration (FP16, INT8), and memory optimization. Typical speedups
+kernel auto-tuning, [precision](/glossary/) calibration (FP16, INT8), and memory optimization. Typical speedups
 over naive inference range from 2x to 10x.
 
 ```python
@@ -495,7 +495,7 @@ products.
 binary classification task with 1000 labelled examples. **Solution:** Load the model with
 `from_pretrained`. Add a classification head: `Linear(768, 2)`. Freeze all encoder parameters. Train
 only the head with Adam (lr=1e-4) for 10 epochs. If validation loss plateaus, unfreeze the top 4
-encoder layers with lr=1e-5 and continue training. Use binary cross-entropy loss.
+encoder layers with lr=1e-5 and continue training. Use binary [cross-entropy loss](/glossary/).
 
 ### Example 3: PPO Update Calculation
 
@@ -632,8 +632,8 @@ $$
    with a 99% majority class is performing worse than random guessing on the minority class. Use
    precision, recall, F1, AUC-ROC, or task-specific metrics that reflect the actual cost of errors.
 
-2. **Training on test data.** Any information from the test set that leaks into the training
-   pipeline, through feature selection, hyperparameter tuning, or preprocessing, inflates
+2. **Training on [test data](/glossary/).** Any information from the test set that leaks into the training
+   [pipeline](/glossary/), through feature selection, [hyperparameter](/glossary/) tuning, or preprocessing, inflates
    performance estimates and produces models that fail in deployment. Maintain strict
    train/validation/test splits.
 
@@ -647,7 +647,7 @@ $$
 
 5. **Overfitting to validation set during hyperparameter search.** Running hundreds of
    hyperparameter configurations and selecting the best validation score implicitly fits to the
-   validation set. Use nested cross-validation or hold out a separate test set for final evaluation.
+   validation set. Use nested [cross-validation](/glossary/) or hold out a separate test set for final evaluation.
 
 6. **Ignoring computational cost.** A transformer model that achieves 2% higher accuracy but
    requires 10x the compute may not be worth deploying. Consider latency, memory, energy

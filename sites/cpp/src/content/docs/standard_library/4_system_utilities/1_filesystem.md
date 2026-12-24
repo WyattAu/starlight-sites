@@ -21,7 +21,7 @@ categories:
 
 ## Intuition
 
-The filesystem library abstracts platform differences between POSIX and Windows into a portable interface. It provides path manipulation that normalises separators and handles platform-specific quirks automatically. Directory iteration and recursive traversal let you walk file trees without writing platform-specific code. The library follows RAII principles, managing file handles and directory streams safely. Understanding the difference between paths and their string representations is key to writing portable file operations.
+The filesystem library abstracts platform differences between POSIX and Windows into a portable interface. It provides path manipulation that normalises separators and handles platform-specific quirks automatically. Directory iteration and recursive traversal let you walk file trees without writing platform-specific code. The library follows RAII principles, managing file handles and directory streams safely. Understanding the difference between paths and their [string](/glossary/) representations is key to writing portable file operations.
 
 ## The Filesystem Library
 
@@ -35,7 +35,7 @@ Iterators, recursive traversal, and common file operations.
 
 `std::filesystem` (C++17) provides a portable interface for manipulating paths, querying file
 Metadata, iterating directories, and performing file operations [N4950 §30.10]. It is declared in
-`<filesystem>` and lives in the `std::filesystem` namespace.
+`<filesystem>` and lives in the `std::filesystem` [namespace](/glossary/).
 
 The library abstracts away platform differences between POSIX and Windows file systems. Path
 Separators (`/` vs `\`), permissions models, and file metadata are normalized into a common
@@ -135,7 +135,7 @@ The library provides two directory iterators [N4950 §30.10.11]:
 
 <div class="table-wrap">
 
-| Iterator                           | Behavior                                            |
+| [Iterator](/glossary/)                           | Behavior                                            |
 | :--------------------------------- | :-------------------------------------------------- |
 | `fs::directory_iterator`           | Iterates over the immediate children of a directory |
 | `fs::recursive_directory_iterator` | Iterates over all descendants recursively           |
@@ -143,7 +143,7 @@ The library provides two directory iterators [N4950 §30.10.11]:
 </div>
 
 Both are input iterators and follow the RAII pattern, they close the directory handle in their
-Destructor.
+[Destructor](/glossary/).
 
 ```cpp
 #include <filesystem>
@@ -230,7 +230,7 @@ void recursive_list(const fs::path& root, int max_depth = 3) {
 
 :::note
 Directories that the current process lacks permission to read. Without this option, a
-`fs::filesystem_error` exception is thrown. This is essential for recursively scanning directories
+`fs::filesystem_error` [exception](/glossary/) is thrown. This is essential for recursively scanning directories
 like `/home` or `/tmp` where some subdirectories may have restricted permissions [N4950
 §30.10.11.1].
 :::
@@ -242,7 +242,7 @@ The `std::filesystem` namespace provides free functions for common file operatio
 
 <div class="table-wrap">
 
-| Function                           | Purpose                                         |
+| [Function](/glossary/)                           | Purpose                                         |
 | :--------------------------------- | :---------------------------------------------- |
 | `fs::copy(src, dst, options)`      | Copy files or directories                       |
 | `fs::copy_file(src, dst, options)` | Copy a single file (overwrite control)          |
@@ -556,7 +556,7 @@ void error_handling_demo() {
 
 :::tip
 (e.g., checking if a file exists by trying to open it). Exception-based error handling has overhead
-from stack unwinding, while error codes do not.
+from [stack](/glossary/) unwinding, while error codes do not.
 :::
 
 ### Temporary Files and Atomic Write Patterns
@@ -596,7 +596,7 @@ void atomic_write(const fs::path& target, std::string_view content) {
 ### Common Pitfalls
 
 1. **`fs::path` comparison is lexicographic:** `fs::path("a/b") != fs::path("a//b")`. They are not
-   the same path object even though they refer to the same file. Use `fs::canonical()` or
+   the same path [object](/glossary/) even though they refer to the same file. Use `fs::canonical()` or
    `fs::equivalent()` for semantic comparison.
 
 2. **`fs::remove_all` is not undoable:** There is no "trash" mechanism. Once called, the files are

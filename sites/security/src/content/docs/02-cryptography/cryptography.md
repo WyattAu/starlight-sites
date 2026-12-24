@@ -19,7 +19,7 @@ description: "Cryptography is the mathematical science of securing communication
 
 Cryptography is the mathematical science of securing communication and data. It is not a security
 Solution by itself, it is a tool that, when correctly applied within a secure system, provides
-Confidentiality, integrity, authentication, and non-repudiation.
+Confidentiality, integrity, [authentication](/glossary/), and non-repudiation.
 
 ### Cryptographic Primitives
 
@@ -27,9 +27,9 @@ Confidentiality, integrity, authentication, and non-repudiation.
 
 | Primitive                | Purpose                            | Examples               |
 | ------------------------ | ---------------------------------- | ---------------------- |
-| Symmetric encryption     | Confidentiality (high-speed)       | AES, ChaCha20          |
-| Asymmetric encryption    | Confidentiality (key exchange)     | RSA, ECIES             |
-| Hash functions           | Integrity, password storage        | SHA-256, SHA-3, bcrypt |
+| [Symmetric encryption](/glossary/)     | Confidentiality (high-speed)       | AES, ChaCha20          |
+| [Asymmetric encryption](/glossary/)    | Confidentiality ([key exchange](/glossary/))     | RSA, ECIES             |
+| [Hash](/glossary/) functions           | Integrity, password storage        | SHA-256, SHA-3, bcrypt |
 | Message authentication   | Integrity + authenticity           | HMAC, Poly1305         |
 | Digital signatures       | Non-repudiation, authenticity      | RSA-PSS, ECDSA, EdDSA  |
 | Key exchange             | Secure shared secret establishment | Diffie-Hellman, ECDH   |
@@ -51,7 +51,7 @@ Thousands of cryptanalysts. Your custom cipher has been studied by nobody.
 
 ## Symmetric Encryption
 
-Symmetric encryption uses the same key for encryption and decryption. It is fast (orders of
+Symmetric [encryption](/glossary/) uses the same key for encryption and decryption. It is fast (orders of
 Magnitude faster than asymmetric encryption) and is the standard for bulk data encryption.
 
 ### AES (Advanced Encryption Standard)
@@ -80,7 +80,7 @@ AES is a substitution-permutation network (SPN). Each round applies:
 ### Modes of Operation
 
 A block cipher operating on 128-bit blocks needs a mode of operation to handle messages longer than
-one block. The mode determines how blocks are chained together and how ciphertext is produced.
+one block. The mode determines how blocks are chained together and how [ciphertext](/glossary/) is produced.
 
 #### Electronic Codebook (ECB)
 
@@ -92,7 +92,7 @@ Block 2 + Key → Ciphertext Block 2
 Block 3 + Key → Ciphertext Block 3
 ```
 
-**Do not use ECB.** Identical plaintext blocks produce identical ciphertext blocks, revealing
+**Do not use ECB.** Identical [plaintext](/glossary/) blocks produce identical ciphertext blocks, revealing
 Patterns in the data. The classic demonstration is encrypting an image, ECB preserves visual
 Structure completely.
 
@@ -113,7 +113,7 @@ CBC requires:
 - **Padding** ( PKCS#7) to align plaintext to block boundaries.
 - Decryption is parallelizable; encryption is sequential.
 
-**Vulnerability**: CBC is vulnerable to padding oracle attacks if the system leaks information about
+**[Vulnerability](/glossary/)**: CBC is vulnerable to padding oracle attacks if the system leaks information about
 Whether padding is valid. The BEAST attack (2011) exploited CBC in TLS 1.0 where the IV was the last
 Ciphertext block of the previous record.
 
@@ -183,7 +183,7 @@ Devices).
 
 ### Key Management
 
-Symmetric encryption is only as secure as key management. The key must be:
+Symmetric encryption is only as secure as [key management](/glossary/). The key must be:
 
 1. **Generated with a CSPRNG** (never derived from passwords, timestamps, or process IDs)
 2. **Stored securely** (HSM, KMS, sealed secrets. Never in source code or environment variables)
@@ -201,7 +201,7 @@ dd if=/dev/urandom bs=32 count=1 2>/dev/null | base64
 ## Asymmetric Encryption
 
 Asymmetric (public-key) cryptography uses separate keys for encryption and decryption. The public
-Key encrypts, the private key decrypts. This eliminates the key distribution problem of symmetric
+Key encrypts, the [private key](/glossary/) decrypts. This eliminates the key distribution problem of symmetric
 Encryption at the cost of significantly slower performance.
 
 ### RSA
@@ -277,7 +277,7 @@ The most commonly used curves:
 :::
 
 :::note
-Generation that was not fully transparent (though no backdoor has been found), and
+Generation that was not fully transparent (though no [backdoor](/glossary/) has been found), and
 Curve25519/Ed25519 have simpler, faster implementations with fewer side-channel risks.
 
 ### Diffie-Hellman Key Exchange
@@ -323,7 +323,7 @@ Secure.
 
 ## Hash Functions
 
-A cryptographic hash function maps arbitrary-length input to a fixed-length output with the
+A [cryptographic hash function](/glossary/) maps arbitrary-length input to a fixed-length output with the
 Following properties:
 
 1. **Preimage resistance**: Given hash $h$ It is infeasible to find $m$ such that
@@ -350,7 +350,7 @@ Following properties:
 
 ### SHA-3 (Keccak)
 
-SHA-3 was selected by NIST in 2012 as a backup to SHA-2. It uses a different internal structure
+SHA-3 was selected by NIST in 2012 as a [backup](/glossary/) to SHA-2. It uses a different internal structure
 (sponge construction vs Merkle-Damgard in SHA-2), so an attack on SHA-2 would not necessarily affect
 SHA-3.
 
@@ -359,7 +359,7 @@ Implementations). Use SHA-3 when you want algorithmic diversity or are implement
 
 ### Password Hashing Functions
 
-Standard hash functions (SHA-256, SHA-3) are **not suitable for password hashing**. They are
+Standard hash functions (SHA-256, SHA-3) are **not suitable for [password hashing](/glossary/)**. They are
 Designed to be fast, which makes them vulnerable to brute-force and dictionary attacks with GPUs.
 
 Password hashing functions are designed to be slow and memory-hard, making brute-force attacks
@@ -491,7 +491,7 @@ tag and is designed for one-time use per key.
 ## Digital Signatures
 
 Digital signatures provide authentication, integrity, and non-repudiation. The signer uses their
-Private key to sign; anyone with the public key can verify.
+Private key to sign; anyone with the [public key](/glossary/) can verify.
 
 ### RSA-PSS
 
@@ -510,7 +510,7 @@ openssl dgst -sha256 -sigopt rsa_padding_mode:pss -sigopt rsa_pss_saltlen:32 \
 
 ### ECDSA
 
-ECDSA (Elliptic Curve Digital Signature Algorithm) provides equivalent security to RSA with much
+ECDSA (Elliptic Curve [Digital Signature](/glossary/) Algorithm) provides equivalent security to RSA with much
 Smaller keys. Used extensively in TLS, Bitcoin, and code signing.
 
 <div class="table-wrap">
@@ -896,6 +896,6 @@ linked above.
 
 ## Cross-References
 
-- [Authentication](/03-authentication/authentication/) applies cryptographic primitives to verify user identity through password hashing and token generation.
+- [Authentication](/03-authentication/authentication/) applies cryptographic primitives to verify user identity through password hashing and [token](/glossary/) generation.
 - [Security Fundamentals](/01-security-fundamentals/security-fundamentals/) defines the confidentiality and integrity goals that cryptographic algorithms are designed to achieve.
 - [Web Security](/04-web-security/web-security/) uses cryptography to protect web communications through TLS and encrypted data storage.

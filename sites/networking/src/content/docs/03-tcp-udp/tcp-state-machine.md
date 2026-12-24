@@ -21,7 +21,7 @@ categories:
 ## Overview
 
 The TCP connection state machine (defined in RFC 793, with updates in RFC 1122) is one of the most
-Precisely specified protocol behaviors in all of networking. Every TCP endpoint transitions through
+Precisely specified [protocol](/glossary/) behaviors in all of networking. Every TCP endpoint transitions through
 Defined states as connections are established, used, and torn down. Understanding these states is
 Essential for troubleshooting connection issues, writing robust network software, and operating
 High-performance servers.
@@ -115,7 +115,7 @@ State: LISTEN
 A two-way handshake would be vulnerable to stale duplicate SYNs from old connections. Consider:
 
 1. Client sends SYN (seq=1000). Network delay causes it to arrive late.
-2. Client times out, sends new SYN (seq=3000). Server responds, connection established.
+2. Client times out, sends new SYN (seq=3000). [Server](/glossary/) responds, connection established.
 3. Data exchanged, connection closed.
 4. The stale SYN (seq=1000) finally arrives. Server creates a half-open connection.
 5. Client receives SYN+ACK for a connection it never intended, sends RST.
@@ -204,7 +204,7 @@ ss -tan state fin-wait-2 | wc -l
 
 :::caution
 Side of the connection. This is a client application bug (not calling `close()` or `shutdown()`) or
-a firewall silently dropping the peer's FIN.
+a [firewall](/glossary/) silently dropping the peer's FIN.
 
 ## Simultaneous Open
 
@@ -379,7 +379,7 @@ Mitigations:
 
 - **Sequence number randomization** (RFC 6528) makes guessing ISNs infeasible
 - **TCP MD5 signatures** (RFC 2385) authenticate segments between BGP peers
-- **TCP-AO** (RFC 5925) provides a more modern authentication mechanism
+- **TCP-AO** (RFC 5925) provides a more modern [authentication](/glossary/) mechanism
 - **Firewall filtering** that drops unexpected RSTs from outside the connection path
 
 ### RST in LISTEN State
@@ -402,7 +402,7 @@ Side does not. Common causes:
    it. When the network recovers, the sender still thinks the connection is alive.
 2. **Application crash without close.** The crashed side's kernel does not send FIN. The other side
    has an open connection to nowhere.
-3. **Firewall dropping FIN.** A stateful firewall drops the FIN packet, leaving one side in
+3. **Firewall dropping FIN.** A stateful firewall drops the FIN [packet](/glossary/), leaving one side in
    ESTABLISHED and the other in CLOSE_WAIT or LAST_ACK.
 
 ### Detecting Half-Open Connections
@@ -602,7 +602,7 @@ watch -n 1 'ss -tan sport = :8080 | wc -l'
 ### Window Scaling (RFC 7323)
 
 Without window scaling, the TCP receive window is limited to 65,535 bytes (16-bit field). On
-High-bandwidth, high-latency links, this severely limits throughput.
+High-[bandwidth](/glossary/), high-[latency](/glossary/) links, this severely limits [throughput](/glossary/).
 
 The bandwidth-delay product determines the optimal window size:
 
@@ -653,7 +653,7 @@ sysctl net.ipv4.tcp_sack
 ### MPTCP (Multipath TCP, RFC 8684)
 
 MPTCP allows a single TCP connection to use multiple paths simultaneously. This is useful for mobile
-Devices that switch between WiFi and cellular, or servers with multiple network interfaces.
+Devices that [switch](/glossary/) between WiFi and cellular, or servers with multiple network interfaces.
 
 Key features:
 

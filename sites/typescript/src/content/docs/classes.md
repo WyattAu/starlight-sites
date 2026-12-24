@@ -20,7 +20,7 @@ categories: [TypeScript]
 
 ### Fields, Constructors, Methods
 
-A TypeScript class declares fields, a constructor, and methods. Unlike JavaScript, TypeScript
+A [TypeScript](/glossary/) class declares fields, a constructor, and methods. Unlike JavaScript, TypeScript
 Requires that all fields accessed in the class body be declared explicitly (under
 `strictPropertyInitialization`).
 
@@ -301,7 +301,7 @@ class UserFactory implements Deserializable<User> {
 
 <div class="table-wrap">
 
-| Feature                 | Interface                                       | Abstract Class                             |
+| Feature                 | [Interface](/glossary/)                                       | Abstract Class                             |
 | ----------------------- | ----------------------------------------------- | ------------------------------------------ |
 | Multiple implementation | A class can implement many interfaces           | A class can extend only one abstract class |
 | Instance fields         | Cannot have instance fields (only declarations) | Can have instance fields                   |
@@ -659,7 +659,7 @@ This compiles because `Vector2D` has the same public shape as `Point2D`.
 ### Simulating Nominal Typing with Branded Types
 
 When nominal typing is required (i.e., type compatibility based on the name rather than the shape),
-Use branded types:
+Use [branded types](/glossary/):
 
 ```ts
 type Brand<T, B extends string> = T & { __brand: B };
@@ -775,7 +775,7 @@ class Timer {
 new Timer().start();
 ```
 
-At runtime, `this` inside `tick` will be `undefined` (in strict mode) because the method was
+At runtime, `this` inside `tick` will be `undefined` (in [strict mode](/glossary/)) because the method was
 Extracted from its object. Use arrow functions or `bind`:
 
 ```ts

@@ -36,7 +36,7 @@ want could be satisfied simultaneously and there would be no need to choose, all
 
 :::note
 The start of the syllabus. CIE (9708) Paper 1 frequently opens with MCQs testing precise definitions
-of scarcity and opportunity cost.
+of scarcity and [opportunity cost](/glossary/).
 :::
 
 ### 1.2 Choice
@@ -283,7 +283,7 @@ We compare three systems using PPF analysis:
 </div>
 
 **Free market economies** tend to operate near the PPF because price signals allocate resources
-Efficiently. However, they may not achieve allocative efficiency (due to market failure, see Topic
+Efficiently. However, they may not achieve allocative efficiency (due to [market failure](/glossary/), see Topic
 3).
 
 **Command economies** often operate inside the PPF because central planners lack the information to

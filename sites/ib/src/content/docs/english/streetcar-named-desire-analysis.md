@@ -53,14 +53,14 @@ Conceal their true natures behind socially constructed facades.
 
 _Streetcar_ premiered on Broadway on 3 December 1947, directed by Elia Kazan, with Jessica Tandy as
 Blanche, Marlon Brando as Stanley, Kim Hunter as Stella, and Karl Malden as Mitch. It won the
-Pulitzer Prize for Drama and ran for 855 performances. The 1951 film adaptation, also directed by
+Pulitzer Prize for Drama and ran for 855 performances. The 1951 [film](/glossary/) adaptation, also directed by
 Kazan, brought the play to a global audience and cemented Brando's status as a generational icon.
 The play has since been revived repeatedly on stage and remains a staple of university syllabi and
 professional repertoires worldwide.
 
 ### The Concept of "Plastic Theater"
 
-Williams articulated his dramatic philosophy most in an essay titled "The Glass Menagerie" (1945),
+Williams articulated his dramatic [philosophy](/glossary/) most in an essay titled "The Glass Menagerie" (1945),
 but the principles apply equally to _Streetcar_. He advocated for what he called "plastic Theater"
 -- a mode of drama in which all elements of production (lighting, sound, set design, music, Gesture)
 function as expressive instruments on par with dialogue. In conventional realist theater, Stage
@@ -100,7 +100,7 @@ World. Their conflict is not merely interpersonal; it is civilisational.
 Williams locates the play within the Southern Gothic tradition -- a literary mode that uses the
 grotesque, the decayed, and the haunted to explore the pathologies of Southern culture. Like
 Faulkner, O'Connor, and McCullers, Williams presents the South as a place of beauty and horror
-Intertwined, where the weight of history produces both exquisite sensitivity and monstrous
+Intertwined, where the weight of [history](/glossary/) produces both exquisite sensitivity and monstrous
 Behaviour. The French Quarter setting -- with its mixture of architectural styles, its racial and
 ethnic diversity, its atmosphere of sensuality and decay -- embodies this tension between the
 Picturesque and the squalid.
@@ -144,7 +144,7 @@ it ideal for the kind of nuanced, multi-perspectival analysis that the IB assess
 
 Williams's stage directions in _Streetcar_ are among the most elaborate and self-conscious in modern
 Drama. They serve multiple functions simultaneously: they establish setting and atmosphere, they
-reveal character psychology, they introduce and develop symbolic patterns, and they provide a
+reveal character [psychology](/glossary/), they introduce and develop symbolic patterns, and they provide a
 running commentary on the action that guides the audience's interpretive response. For the IB
 Examiner, the ability to analyse stage directions as literary text -- not merely as production notes
 -- is a mark of sophisticated reading.

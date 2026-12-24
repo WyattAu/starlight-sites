@@ -19,7 +19,7 @@ description: "This section contains notes and study materials for IB Physics, ba
 IB Physics is structured like a building with five floors, each floor depending on the one below. Theme A (mechanics) is the foundation: if you do not understand forces and energy, the upper floors will wobble. Theme B explores what matter is made of at the molecular level, revealing that temperature is just atoms jiggling. Theme C shows that waves are disturbances that carry energy without carrying matter, like a Mexican wave in a stadium. Theme D introduces fields, which are nature's way of exerting force at a distance. Theme E pushes into the quantum world, where particles behave like waves and certainty dissolves into probability.
 
 This section contains notes and study materials for IB Physics, based on the 2025 syllabus. The
-course is available at both Standard Level (SL) and Higher Level (HL), with HL students covering
+course is available at both [Standard Level (SL)](/glossary/) and [Higher Level (HL)](/glossary/), with HL students covering
 Additional material in greater depth.
 
 ---
@@ -35,7 +35,7 @@ Additional material in greater depth.
 
 ## Course Structure
 
-The syllabus is organised into five thematic areas, labelled A through E. Each theme contains core
+The syllabus is organised into five thematic areas, labelled A through E. Each theme contains [core](/glossary/)
 Material studied at both SL and HL, with additional AHL (Additional Higher Level) extension content
 for HL students. The course also includes a practical programme culminating in the Internal
 Assessment (IA).
@@ -384,7 +384,7 @@ Motion.
   and wavelength; electromagnetic spectrum.
 - **C.3 Wave Phenomena:** Reflection, refraction, diffraction, interference, and standing waves;
   Snell's law; double-slit interference.
-- **C.4 Wave Model of Light:** Single-slit diffraction; resolution; thin film interference.
+- **C.4 Wave Model of Light:** Single-slit diffraction; resolution; thin [film](/glossary/) interference.
 
 **AHL content includes:**
 
@@ -836,7 +836,7 @@ The key differences between SL and HL are:
 
 <div class="table-wrap">
 
-| Component   | Description                                                                                                                                       | Weighting          |
+| Component   | Description                                                                                                                                       | [Weighting](/glossary/)          |
 | :---------- | :------------------------------------------------------------------------------------------------------------------------------------------------ | :----------------- |
 | **Paper 1** | Multiple-choice questions (MCQ) covering the full syllabus. Duration: 45 min (SL), 1h (HL).                                                       | 30% (SL), 20% (HL) |
 | **Paper 2** | Structured and extended-response questions covering the full syllabus. Data-based questions are included. Duration: 1h 15min (SL), 2h 15min (HL). | 50% (SL), 36% (HL) |

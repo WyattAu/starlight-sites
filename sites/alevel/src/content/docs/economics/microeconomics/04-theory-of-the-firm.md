@@ -273,7 +273,7 @@ $9.50 \times 15 = 142.50$. Discrimination increases profit.
   profitable. Microsoft offers Windows in Home, Pro, and Enterprise editions at very different
   prices, despite the marginal cost of an additional download being negligible. Student discounts
   exploit differences in PED.
-- **Uber surge pricing**: Second-degree discrimination based on real-time demand elasticity. When
+- **Uber surge pricing**: Second-degree discrimination based on real-time demand [elasticity](/glossary/). When
   demand spikes (rain, events), the algorithm raises prices, consumers with inelastic demand still
   ride, while price-sensitive consumers wait or use alternatives.
 
@@ -616,7 +616,7 @@ Traditional theory of the firm assumes profit maximisation. Behavioural economic
   may include market share, revenue growth, or managerial prestige.
 - **Principal-agent problem**: in large corporations, shareholders (principals) cannot perfectly
   monitor managers (agents). Managers may pursue their own objectives (empire-building, higher
-  salaries) rather than maximising shareholder profit. This is a form of market failure within the
+  salaries) rather than maximising shareholder profit. This is a form of [market failure](/glossary/) within the
   firm itself.
 - **Loss aversion**: firms may react asymmetrically to price changes, cutting prices reluctantly
   but matching competitors' cuts quickly (consistent with the kinked demand curve, but explained by

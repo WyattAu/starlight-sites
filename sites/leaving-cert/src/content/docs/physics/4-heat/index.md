@@ -5,7 +5,7 @@ description: "This section covers heat concepts, definitions, and applications w
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Heat
 
@@ -24,7 +24,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Work through index alongside the practice problems for Physics, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

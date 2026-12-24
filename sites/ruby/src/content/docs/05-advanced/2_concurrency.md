@@ -21,7 +21,7 @@ categories:
 
 ## Concurrency in Ruby
 
-Ruby supports both concurrency (dealing with multiple tasks at once) and parallelism (executing
+[Ruby](/glossary/) supports both concurrency (dealing with multiple tasks at once) and parallelism (executing
 multiple tasks simultaneously). The concurrency model has evolved significantly across Ruby
 versions:
 
@@ -463,7 +463,7 @@ puts pipeline.results.sort.first(10)
 
 ## Ractor (Ruby 3.0+)
 
-Ractor enables true parallelism by isolating objects between Ractors. Each Ractor has its own memory
+Ractor enables true parallelism by isolating objects between Ractors. [Each](/glossary/) Ractor has its own memory
 space and can only communicate through message passing.
 
 ### Basic Ractor Usage
@@ -587,7 +587,7 @@ results = parallel_reduce(large_data, chunk_size: 100) { |chunk| chunk.map { |n|
 ## Fiber
 
 Fibers are lightweight cooperative concurrency primitives. Unlike threads, fibers are not preemptive
--- they explicitly yield control:
+-- they explicitly [yield](/glossary/) control:
 
 ### Basic Fiber Usage
 
@@ -901,7 +901,7 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 
 ## Cross-References
 
-- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How Ruby's object model and GIL constrain concurrent object access
+- [OOP](https://languages.wyattau.com/ruby/04-oop/oop/) - How Ruby's [object](/glossary/) model and GIL constrain concurrent object access
 - [Metaprogramming](https://elixir.wyattau.com/04-advanced/metaprogramming/) - How thread safety considerations affect dynamically defined methods
 - [Methods and Blocks](https://languages.wyattau.com/ruby/03-methods-blocks/methods-and-blocks/) - How blocks and procs interact with Fiber and Thread scheduling
 
@@ -909,6 +909,6 @@ Fibers in Ruby are like coroutine workers who can pause and resume. A fiber is l
 
 **Assuming Ruby threads run in parallel.** Due to the Global Interpreter Lock (GIL), only one Ruby thread executes Ruby code at a time. Threads provide concurrency (interleaving), not parallelism (simultaneous execution). For CPU-bound parallelism, use processes (via `fork` or the `parallel` gem) instead of threads.
 
-**Forgetting that Fibers are cooperatively scheduled.** Fibers yield control explicitly with `Fiber.yield` and resume with `fiber.resume`. They do not preempt each other. If a fiber never yields, it blocks all other fibers. Students often expect fibers to automatically switch, which they do not.
+**Forgetting that Fibers are cooperatively scheduled.** Fibers yield control explicitly with `Fiber.yield` and resume with `fiber.resume`. They do not preempt each other. If a fiber never yields, it blocks all other fibers. Students often [expect](/glossary/) fibers to automatically switch, which they do not.
 
 **Not handling thread safety with Mutex.** Shared mutable state accessed by multiple threads requires a Mutex for synchronization. Without it, race conditions occur. Students sometimes modify shared hashes or arrays from multiple threads without locking, leading to corrupted data.

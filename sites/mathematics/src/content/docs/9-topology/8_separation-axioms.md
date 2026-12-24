@@ -25,7 +25,7 @@ Separation axioms formalise how well points and closed sets can be "separated" b
 **Definition.** $X$ is $T_0$ if for any two distinct points $x, y \in X$, at least one has an open
 neighbourhood not containing the other.
 
-**Example 8.1.** The Sierpiński space ${0, 1}$ with topology ${\emptyset, {0}, {0, 1}}$ is
+**Example 8.1.** The Sierpiński space ${0, 1}$ with [topology](/glossary/) ${\emptyset, {0}, {0, 1}}$ is
 $T_0$ but not $T_1$.
 
 ### 8.3 $T_1$ (Fréchet)
@@ -52,13 +52,13 @@ exist disjoint open sets $U, V$ with $x \in U$ and $y \in V$.
 **Proposition 8.2.** Every metric space is Hausdorff.
 
 **Proof.** Let $x \neq y$ and set $\delta = d(x, y) > 0$. The open balls $B(x, \delta/2)$ and
-$B(y, \delta/2)$ are disjoint: if $z$ lay in both, the triangle inequality would give
+$B(y, \delta/2)$ are disjoint: if $z$ lay in both, the triangle [inequality](/glossary/) would give
 $\delta = d(x, y) \leq d(x, z) + d(z, y) < \delta/2 + \delta/2 = \delta$, a contradiction. $\blacksquare$
 
-**Proposition 8.3.** In a Hausdorff space, every convergent sequence has a unique limit.
+**Proposition 8.3.** In a Hausdorff space, every convergent [sequence](/glossary/) has a unique [limit](/glossary/).
 
 **Proof.** Suppose $x_n \to x$ and $x_n \to y$ with $x \neq y$, and choose disjoint open
-$U \ni x$, $V \ni y$. Convergence gives $N_1$ with $x_n \in U$ for all $n \geq N_1$ and $N_2$ with
+$U \ni x$, $V \ni y$. [Convergence](/glossary/) gives $N_1$ with $x_n \in U$ for all $n \geq N_1$ and $N_2$ with
 $x_n \in V$ for all $n \geq N_2$. For $n \geq \max(N_1, N_2)$ the point $x_n$ lies in
 $U \cap V = \emptyset$, which is impossible. $\blacksquare$
 
@@ -100,7 +100,7 @@ and $x \notin K$, there are disjoint open sets $U \ni x$ and $V \supseteq K$; (b
 $K \subseteq X$ is closed.
 
 **Proof.** (a) For each $y \in K$, Hausdorffness gives disjoint open $U_y \ni x$ and $V_y \ni y$.
-The family ${V_y}_{y \in K}$ is an open cover of $K$, so compactness extracts a finite subcover
+The family ${V_y}_{y \in K}$ is an open cover of $K$, so [compactness](/glossary/) extracts a finite subcover
 $K \subseteq V_{y_1} \cup \cdots \cup V_{y_n}$. Set $U = U_{y_1} \cap \cdots \cap U_{y_n}$ and
 $V = V_{y_1} \cup \cdots \cup V_{y_n}$: these are open, $x \in U$, $K \subseteq V$, and they are
 disjoint because $U$ misses each $U_{y_i}$; hence misses $V_{y_i}$, hence misses $V$.
@@ -120,7 +120,7 @@ for each $i$ (each $U_{x_i}$ misses its own $V_{x_i}$, and $V \subseteq V_{x_i}$
 ### 8.6 Urysohn's Lemma
 
 **Theorem 8.1 (Urysohn's Lemma).** If $X$ is normal and $F_1, F_2$ are disjoint closed subsets, then
-there exists a continuous function $f : X \to [0, 1]$ with $f|_{F_1} = 0$ and $f|_{F_2} = 1$.
+there exists a continuous [function](/glossary/) $f : X \to [0, 1]$ with $f|_{F_1} = 0$ and $f|_{F_2} = 1$.
 
 This is a fundamental tool in topology, used to construct partitions of unity and to prove extension
 theorems. It deserves a complete proof.
@@ -177,7 +177,7 @@ The set is nonempty since $x \in U_1$ always, so $f$ is well defined with $0 \le
 If $x \in F_1$ then $x \in U_0$, so $f(x) = 0$. If $x \in F_2 = X \setminus U_1$ then
 $x \notin U_r$ for every $r < 1$, so $f(x) \geq 1$, i.e. $f(x) = 1$.
 
-*Continuity.* It suffices to show ${f < a}$ and ${f > a}$ are open for every real $a$, since
+*[Continuity](/glossary/).* It suffices to show ${f < a}$ and ${f > a}$ are open for every real $a$, since
 these intervals generate the topology of $[0, 1]$.
 
 First, ${f < a} = \bigcup_{r < a} U_r$: if $x \in U_r$ for some $r < a$ then $f(x) \leq r < a$;
@@ -262,7 +262,7 @@ theorem for every bounded interval. $\blacksquare$
 metrizable (its topology is induced by some metric).
 
 _Proof sketch._ Embed $X$ into the Hilbert cube $[0, 1]^\omega$ using a countable collection of
-Urysohn functions constructed from a countable basis. The Hilbert cube is metrizable, so the
+Urysohn functions constructed from a countable [basis](/glossary/). The Hilbert cube is metrizable, so the
 subspace topology on $X$ is metrizable. $\blacksquare$
 
 **Corollary 8.8.** A space is a separable metric space if and only if it is second-countable and

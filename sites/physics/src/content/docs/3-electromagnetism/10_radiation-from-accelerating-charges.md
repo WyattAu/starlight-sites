@@ -19,7 +19,7 @@ description: 'A non-relativistic charge undergoing acceleration radiates power: 
 
 **History.** Joseph Larmor derived his formula in 1897, the same year J. J. Thomson announced the corpuscle the formula's charge would belong to, and neither Lienard (1898) nor Wiechert (1900) had a physics community sure that electrons existed to radiate. The formula then refused to go away: applied to Rutherford's planetary atom it condemned the electron to spiral into the nucleus in about a hundred picoseconds, which forced Bohr's 1913 stationary-state postulate. And in 1947 engineers at General Electric watched electrons in their new betatron refuse to gain energy on schedule, the light of synchrotron radiation shining from the machine's window: the formula, relativised by Lienard, had become an engineering constraint.
 
-**Ponder (attempt the mechanism).** Why does acceleration radiate when constant velocity does not? Attempt the answer from the field pictures alone: a charge at rest has radial field lines, and a charge moving at constant velocity carries them rigidly along. Attempt to draw what the field lines must do when the charge's velocity suddenly changes, and follow the kink outward.
+**Ponder (attempt the mechanism).** Why does [acceleration](/glossary/) radiate when constant [velocity](/glossary/) does not? Attempt the answer from the field pictures alone: a charge at rest has radial field lines, and a charge moving at constant velocity carries them rigidly along. Attempt to draw what the field lines must do when the charge's velocity suddenly changes, and follow the kink outward.
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -30,7 +30,7 @@ The velocity change cannot inform the field everywhere at once: the old field, b
 </div>
 </details>
 
-**Ponder (attempt the collapse).** Apply the formula to Rutherford's atom: an electron circling a proton at the Bohr radius accelerates continuously. Attempt the energy bookkeeping: compute the radiated power, divide the orbital energy by it, and watch how long the classical atom survives. What did Bohr have to postulate to stop this?
+**Ponder (attempt the collapse).** Apply the formula to Rutherford's atom: an electron circling a proton at the Bohr radius accelerates continuously. Attempt the energy bookkeeping: compute the radiated [power](/glossary/), divide the orbital energy by it, and watch how long the classical atom survives. What did Bohr have to postulate to stop this?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -197,7 +197,7 @@ This is in the hard X-ray range, suitable for protein crystallography and materi
 
 ### 10.7 Worked Example: Bremsstrahlung Radiation
 
-**Problem.** An electron decelerates from $v = 0.1c$ to rest in a distance $d = 1$ mm inside a metal target. Estimate the fraction of kinetic energy radiated as bremsstrahlung.
+**Problem.** An electron decelerates from $v = 0.1c$ to rest in a distance $d = 1$ mm inside a metal target. Estimate the fraction of [kinetic energy](/glossary/) radiated as bremsstrahlung.
 
 <details>
 <summary>Solution</summary>

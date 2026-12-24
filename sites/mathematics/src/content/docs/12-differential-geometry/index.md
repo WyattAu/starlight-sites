@@ -52,7 +52,7 @@ Differential geometry is the study of geometric properties of spaces that posses
 
 ## Key Concepts
 
-A smooth manifold is a topological space that locally resembles Euclidean space $\mathbb{R}^n$ and admits a differentiable structure. Tangent spaces provide a linear approximation to the manifold at each point, enabling the definition of derivatives of maps between manifolds. Differential forms generalise the notion of functions and vectors, providing a unified framework for integration on manifolds through the exterior derivative and Stokes" theorem.
+A smooth manifold is a topological space that locally resembles Euclidean space $\mathbb{R}^n$ and admits a differentiable structure. Tangent spaces provide a linear approximation to the manifold at each point, enabling the definition of derivatives of maps between manifolds. Differential forms generalise the notion of functions and vectors, providing a unified framework for [integration](/glossary/) on manifolds through the exterior [derivative](/glossary/) and Stokes" theorem.
 
 ## Contents
 
@@ -69,7 +69,7 @@ A smooth manifold is a topological space that locally resembles Euclidean space 
 
 ### Extensions: forms meet topology
 
-Two graduate-level pages extend the track into algebraic topology, and both
+Two graduate-level pages extend the track into algebraic [topology](/glossary/), and both
 depend only on items 4 and 5 above.
 
 - [De Rham Cohomology](/12-differential-geometry/de-rham-cohomology/); closed
@@ -91,7 +91,7 @@ University-level differential geometry notes covering manifolds, forms, and Riem
 
 ## Topics Covered
 
-- **Manifolds and Tangent Spaces**: Smooth structures, vector fields, flows
+- **Manifolds and Tangent Spaces**: Smooth structures, [vector](/glossary/) fields, flows
 - **Differential Forms**: Exterior algebra, integration on manifolds
 - **Riemannian Geometry**: Metrics, geodesics, curvature tensors
 - **Curvature**: Gaussian curvature, sectional curvature, Ricci curvature
@@ -100,7 +100,7 @@ University-level differential geometry notes covering manifolds, forms, and Riem
 
 - Multivariable calculus (partial derivatives, Jacobians)
 - Linear algebra (vector spaces, inner products)
-- Basic topology (open sets, continuity)
+- Basic topology (open sets, [continuity](/glossary/))
 - Mathematical proofs and logic
 
 ## How to Use These Notes
@@ -126,9 +126,9 @@ Differential geometry equips smooth manifolds with a notion of distance and angl
 ## Common Mistakes
 
 **Mistake 1: Confusing tangent vectors with points on the manifold**
-Students often write $v \in M$ when they mean $v \in T_pM$. A tangent vector lives in the tangent space at a point, not on the manifold itself. The tangent bundle $TM$ is the correct space that pairs points with their tangent vectors.
+Students often write $v \in M$ when they [mean](/glossary/) $v \in T_pM$. A tangent vector lives in the tangent space at a point, not on the manifold itself. The tangent bundle $TM$ is the correct space that pairs points with their tangent vectors.
 
-**Mistake 2: Assuming coordinate expressions are basis-independent**
+**Mistake 2: Assuming coordinate expressions are [basis](/glossary/)-independent**
 When writing $X = X^i \partial/\partial x^i$, the components $X^i$ depend on the choice of coordinates. Under a coordinate change, the components transform contravariantly. Students frequently forget that formulas written in one chart may look different in another.
 
 **Mistake 3: Treating the differential as a linear map between tangent spaces of the same manifold**

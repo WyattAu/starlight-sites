@@ -30,18 +30,18 @@ bijection with smooth inverse, and maximality means nothing that is
 consistent with the family is left out.
 
 **Scope.** From [Level 1B](/17-core-course/1b-linear-algebra/): linear maps,
-rank–nullity. From [Level 2](/17-core-course/2a-topology/): the topological
+[rank](/glossary/)–nullity. From [Level 2](/17-core-course/2a-topology/): the topological
 manifold ingredients (Hausdorff, second countability once defined, subspace
 and product topologies with their characteristic properties). Two inputs
 from multivariable analysis are used as *stated*, because their proofs
 belong to a multivariable analysis course; everything geometric below is
 proved from them:
 
-1. **Chain rule**: if $g: \mathbb{R}^n \to \mathbb{R}^m$ is differentiable at
+1. **[Chain rule](/glossary/)**: if $g: \mathbb{R}^n \to \mathbb{R}^m$ is differentiable at
    $a$ and $f: \mathbb{R}^m \to \mathbb{R}^k$ is differentiable at $g(a)$,
    then $f \circ g$ is differentiable at $a$ with
    $(f \circ g)'(a) = f'(g(a)) \circ g'(a)$.
-2. **Inverse function theorem**: if $f: \mathbb{R}^n \to \mathbb{R}^n$ is
+2. **Inverse [function](/glossary/) theorem**: if $f: \mathbb{R}^n \to \mathbb{R}^n$ is
    continuously differentiable on an open set and $f'(a)$ is an invertible
    linear map, then $f$ restricts to a bijection $A \to B$ between open
    neighbourhoods of $a$ and $f(a)$, the inverse is differentiable, and
@@ -50,7 +50,7 @@ proved from them:
 Also assumed from set theory: $\mathbb{Q}$ is countable and dense in
 $\mathbb{R}$ (the density is proved in the [Real Analysis
 track](/3-real-analysis/)). Nothing else is assumed: in particular the
-smoothness of polynomial and rational functions is *proved* in Section 1,
+smoothness of [polynomial](/glossary/) and rational functions is *proved* in Section 1,
 which is why the sphere example needs no calculus at all.
 
 **History.** The manifold concept descends from Bernhard Riemann's 1854 habilitation lecture *On the Hypotheses which lie at the Foundations of Geometry*, where space itself was proposed as a manifold with a metric chosen, not given. Poincare's work on the three-body problem forced the technical definitions in the 1880s and 1890s: dynamics needed spaces that were neither planes nor spheres.
@@ -66,17 +66,17 @@ $$
 $$
 
 Then $L$ is unique (shown below) and is written $f'(a)$, the **(total)
-derivative** of $f$ at $a$. The map is **smooth** (or $C^\infty$) on an open
+[derivative](/glossary/)** of $f$ at $a$. The map is **smooth** (or $C^\infty$) on an open
 set $U$ if it is differentiable at every point of $U$ and the assignments
 $a \mapsto f'(a)$ are again differentiable, and so on through all orders;
-for this page, differentiability at every point of the domain (the $C^1$
+for this page, differentiability at every point of the [domain](/glossary/) (the $C^1$
 layer) is all the machinery that is ever invoked, and we use "smooth" for
 it, flagging nowhere that the higher orders ride along under the same
 chain rule.
 
 **Proposition 1.1 (uniqueness; partials determine the derivative).** The
 linear map $L$ in the definition, if it exists, is unique; its $(i, j)$
-matrix entry is $\partial f_i / \partial x_j\,(a)$, so a differentiable map
+[matrix](/glossary/) entry is $\partial f_i / \partial x_j\,(a)$, so a differentiable map
 has all partial derivatives, and they assemble into the **Jacobian matrix**
 of $f'(a)$.
 
@@ -125,7 +125,7 @@ $$
 with $\Delta_g = g(a{+}h) - g(a) - g'(a)h = o(\|h\|)$ and $\Delta_h$ likewise.
 Dividing by $\|h\|$: the first term dies because $\Delta_g = o(\|h\|)$ and
 $h(a)$ is a constant; the third dies as $o(\|h\|) \cdot o(\|h\|)$; and the
-middle dies since $g(a)$ is a constant. (For vector-valued factors, apply
+middle dies since $g(a)$ is a constant. (For [vector](/glossary/)-valued factors, apply
 componentwise.)
 
 *Reciprocal:* with everything evaluated at $a$ and $a{+}h$, a direct
@@ -137,7 +137,7 @@ $$
 {g(a{+}h)\, g(a)^2}.
 $$
 
-Since $g$ is continuous at $a$ (differentiability implies continuity, the
+Since $g$ is continuous at $a$ (differentiability implies [continuity](/glossary/), the
 definition with $Lh$ subtracted), $g(a{+}h) \to g(a) \neq 0$, so the
 denominator stays bounded away from $0$ near $h = 0$; the numerator is
 $o(\|h\|)$ plus (bounded linear in $h$) times $o(1)$: divided by $\|h\|$ it
@@ -191,7 +191,7 @@ this one remark. $\blacksquare$
 <div class="wn-spoiler-body">
 
 Slot 3: partials probe coordinate directions only; differentiability
-controls the limit along every path, so hunt for a two-path
+controls the [limit](/glossary/) along every path, so hunt for a two-path
 counterexample.
 
 Slot 5: the algebraic derivative makes smoothness a closure property;
@@ -205,7 +205,7 @@ needed.
 <summary>Answers</summary>
 <div class="wn-spoiler-body">
 
-**1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the topology demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
+**1.** The unique linear $L$ with $\|f(a+h) - f(a) - Lh\| = o(\|h\|)$. The tempting shortcut is reading charts as global coordinates; the error is assuming a single atlas member covers the manifold, which fails the moment the [topology](/glossary/) demands nontrivial transitions. **2.** Yes, when the derivative exists: the entries are the partials (Proposition 1.1). **3.** No: the Caution's counterexample has every directional derivative and no derivative. **4.** $h(a)\, g'(a) + g(a)\, h'(a)$ (Proposition 1.2): the product rule
 lives in the algebra's derivation, independent of coordinates. **5.** Polynomials and rational functions on their domains (Corollary 1.3).
 
 The trap is promoting the partial derivatives to a derivative: existence of every partial -- even of every directional derivative -- does not force the linear-approximation limit, and the Caution's $x^2 y/(x^4 + y^2)$ dies along the parabolic path $(t, t^2)$.
@@ -286,7 +286,7 @@ charts cover $W$. $\blacksquare$
 :::note[Quick check]
 
 1. (M) List the three clauses defining a topological manifold, and say what each rules out.
-2. (M) What is a base, and what does second countable mean?
+2. (M) What is a base, and what does second countable [mean](/glossary/)?
 3. (M) Why is the line with two origins not a manifold?
 4. (M) Is an open subset of a manifold a manifold?
 5. (E) Why is $\mathbb{R}^n$ second countable?

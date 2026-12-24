@@ -45,11 +45,11 @@ sources:
 
 ## Physical Chemistry
 
-Physical chemistry examines the physical principles underlying chemical systems. It draws on mathematics and physics to explain why reactions occur, how fast they proceed, and what determines the stability of molecular structures. Core topics include thermodynamics, chemical kinetics, quantum mechanics, and spectroscopy.
+Physical chemistry examines the physical principles underlying chemical systems. It draws on mathematics and physics to explain why reactions occur, how fast they proceed, and what determines the stability of molecular structures. Core topics include [thermodynamics](/glossary/), chemical [kinetics](/glossary/), quantum mechanics, and spectroscopy.
 
 ## Key Concepts
 
-Thermodynamics describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), entropy ($S$), and Gibbs free energy ($G$). The relationship $\Delta G = \Delta H - T \Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Chemical kinetics, by contrast, concerns the rate at which reactions occur and the mechanisms by which they proceed.
+Thermodynamics describes the energy changes and spontaneity of reactions through quantities such as enthalpy ($H$), [entropy](/glossary/) ($S$), and [Gibbs free energy](/glossary/) ($G$). The relationship $\Delta G = \Delta H - T \Delta S$ determines whether a process is thermodynamically favourable at a given temperature. Chemical kinetics, by contrast, concerns the rate at which reactions occur and the mechanisms by which they proceed.
 
 ## Worked Example: Calculating Gibbs Free Energy
 
@@ -68,7 +68,7 @@ University-level physical chemistry notes covering thermodynamics, kinetics, qua
 ## Topics Covered
 
 - **Thermodynamics**: Enthalpy, entropy, Gibbs free energy, phase equilibria
-- **Kinetics**: Rate laws, reaction mechanisms, catalysis, Arrhenius equation
+- **Kinetics**: Rate laws, reaction mechanisms, catalysis, [Arrhenius equation](/glossary/)
 - **Quantum Chemistry**: Wave functions, Schrodinger equation, molecular orbitals
 - **Spectroscopy**: IR, UV-Vis, NMR, mass spectrometry
 
@@ -105,7 +105,7 @@ Physical chemistry applies physics to chemical systems, asking why reactions hap
 2. **Practice regularly**: Physical chemistry requires active practice, not just reading
 3. **Work through derivations**: Practice deriving equations from first principles
 4. **Use mathematical tools**: Familiarise yourself with calculus and linear algebra techniques
-5. **Connect theory to experiment**: Relate theoretical concepts to experimental observations
+5. **Connect [theory](/glossary/) to experiment**: Relate theoretical concepts to experimental observations
 
 ## Common Mistakes
 
@@ -113,7 +113,7 @@ Physical chemistry applies physics to chemical systems, asking why reactions hap
 $\Delta G$ is the Gibbs free energy change under arbitrary conditions, while $\Delta G^\circ$ is the standard free energy change at defined standard states. The relationship $\Delta G = \Delta G^\circ + RT\ln Q$ connects them through the reaction quotient $Q$. At equilibrium ($Q = K$), $\Delta G = 0$ and $\Delta G^\circ = -RT\ln K$, but this does not mean $\Delta G = \Delta G^\circ$.
 
 **Mistake 2: Assuming the Arrhenius equation applies to all reactions**
-The Arrhenius equation $k = Ae^{-E_a/RT}$ assumes a single-step reaction with a well-defined activation energy. For multi-step mechanisms, the observed activation energy is an effective value that may not correspond to any single elementary step. Reactions with negative activation energies or complex temperature dependences require the Eyring equation from transition state theory.
+The Arrhenius equation $k = Ae^{-E_a/RT}$ assumes a single-step reaction with a well-defined [activation energy](/glossary/). For multi-step mechanisms, the observed activation energy is an effective value that may not correspond to any single elementary step. Reactions with negative activation energies or complex temperature dependences require the Eyring equation from transition state theory.
 
 **Mistake 3: Treating entropy as disorder without quantitative reasoning**
 Entropy is a quantitative thermodynamic quantity measured in $\text{J K}^{-1}$, not a qualitative measure of disorder. The entropy change $\Delta S = q_{\text{rev}}/T$ must be calculated from reversible heat transfer, not estimated from visual inspection. Students often predict sign errors by confusing the system entropy with the total (system + surroundings) entropy.

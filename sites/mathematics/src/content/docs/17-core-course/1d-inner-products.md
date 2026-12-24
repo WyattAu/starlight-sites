@@ -16,11 +16,11 @@ description: "The structure that gives geometry its measurements: inner products
 **The Defect.** Orthogonality arrives in linear algebra courses as a row
 operation (make the columns agree to zero) or as a picture of perpendicular
 arrows. Both miss the point. The inner product is a *measurement structure*
-added to a vector space: it defines length, angle, distance, and
-perpendicularity from a single bilinear function. Once it exists, it picks
+added to a [vector space](/glossary/): it defines length, angle, distance, and
+perpendicularity from a single bilinear [function](/glossary/). Once it exists, it picks
 out the maps that respect the measurement (self-adjoint ones), and the
 spectral theorem says those maps are exactly the ones diagonalisable in the
-most rigid way possible: by an orthonormal basis. This page proves all of it,
+most rigid way possible: by an orthonormal [basis](/glossary/). This page proves all of it,
 ending at the theorem that powers principal component analysis, quantum
 mechanics, and every least-squares fit ever computed.
 
@@ -30,20 +30,20 @@ that respect this measurement can be completely understood by eigenvalues,
 provided the field is honest about complex numbers.
 
 **Scope.** From [Level 1B](/17-core-course/1b-linear-algebra/): bases, basis
-extension, rank-nullity. From [Level
+extension, [rank](/glossary/)-nullity. From [Level
 1C](/17-core-course/1c-eigenthings/): eigenvalues, the characteristic
-polynomial, triangularisation, and the declared fundamental theorem of
+[polynomial](/glossary/), triangularisation, and the declared fundamental theorem of
 algebra, which this page re-uses exactly once (to know that the
 complexified characteristic polynomial splits). The page works over
 $\mathbb{R}$ as the primary field; the complex Hermitian variant is flagged
 wherever it differs. No other inputs are declared: Cauchy-Schwarz,
 Gram-Schmidt, and the spectral theorem are all proved here.
 
-**History.** Gram-Schmidt orthogonality was published by Erhard Schmidt in 1907, building on an 1883 paper of Gram; both were solving the same practical problem, extracting uncorrelated coordinates from correlated data. David Hilbert's $l^2$ space, the infinite-dimensional home of the theory, appeared in 1906 as part of his work on integral equations.
+**History.** Gram-Schmidt orthogonality was published by Erhard Schmidt in 1907, building on an 1883 paper of Gram; both were solving the same practical problem, extracting uncorrelated coordinates from correlated data. David Hilbert's $l^2$ space, the infinite-dimensional home of the theory, appeared in 1906 as part of his work on [integral](/glossary/) equations.
 
 ## 1. Inner Products and Norms
 
-**Definition.** An **inner product** on a real vector space $V$ is a function
+**Definition.** An **inner product** on a real [vector](/glossary/) space $V$ is a function
 $\langle \cdot, \cdot \rangle: V \times V \to \mathbb{R}$ that is
 
 1. **bilinear**: linear in each argument separately;
@@ -89,7 +89,7 @@ $$
 
 (bilinearity plus Lemma 1.1's expansion). The right side is a quadratic
 polynomial in $t$ with nonnegative value at every real $t$, so its
-discriminant cannot be positive:
+[discriminant](/glossary/) cannot be positive:
 
 $$
 (2 \langle u, v \rangle)^2 - 4 \|v\|^2 \|u\|^2 \leq 0
@@ -101,7 +101,7 @@ $u + t v = 0$ for its root $t$: dependence. Conversely, dependent vectors
 attain equality: for $u = c v$ both sides equal $|c| \, \|v\|^2$.
 $\blacksquare$
 
-**Theorem 1.3 (triangle inequality).** $\|u + v\| \leq \|u\| + \|v\|$, with
+**Theorem 1.3 (triangle [inequality](/glossary/)).** $\|u + v\| \leq \|u\| + \|v\|$, with
 equality iff one vector is a nonnegative multiple of the other.
 
 **Proof.** Square the claim and expand by bilinearity:
@@ -178,7 +178,7 @@ semidefinite form breaks the geometry the theorems run on.
 
 :::
 
-**Ponder (invent the projection subtractions).** Given two independent vectors $v, w$, attempt to invent a modified $w'$ that is orthogonal to $v$ while still spanning (with $v$) the same plane. What combination of $v$ and $w$ works, and what must you divide by?
+**Ponder (invent the projection subtractions).** Given two independent vectors $v, w$, attempt to invent a modified $w'$ that is orthogonal to $v$ while still spanning (with $v$) the same plane. What [combination](/glossary/) of $v$ and $w$ works, and what must you divide by?
 
 <details class="wn-spoiler">
 <summary>The resolution</summary>
@@ -390,7 +390,7 @@ all $u, v$. $T$ is **self-adjoint** (or symmetric) when $T^* = T$.
 
 **Theorem 4.1 (the adjoint exists, is unique, is linear).** In a
 finite-dimensional inner product space, every linear $T$ has exactly one
-adjoint, and it is linear. In an orthonormal basis, the matrix of $T^*$ is
+adjoint, and it is linear. In an orthonormal basis, the [matrix](/glossary/) of $T^*$ is
 the transpose of the matrix of $T$.
 
 **Proof.** Let $e_1, \dots, e_n$ be an orthonormal basis and let $B$ be the
@@ -457,7 +457,7 @@ The trap is defining the adjoint by transposing the matrix: transposition is bas
 ## 5. The Spectral Theorem
 
 **Lemma 5.1 (self-adjoint eigenvalues are real; invariant complements).**
-Let $T$ be self-adjoint. (i) Every complex eigenvalue of the complexified
+Let $T$ be self-adjoint. (i) Every complex [eigenvalue](/glossary/) of the complexified
 $T$ is real. (ii) Eigenspaces of distinct eigenvalues are orthogonal, and
 $E_\lambda^\perp$ is $T$-invariant for every eigenvalue $\lambda$.
 
@@ -500,7 +500,7 @@ basis is diagonal with real entries.
 V \otimes \mathbb{C}$ with the extended map $T_\mathbb{C}$ (still
 self-adjoint for the Hermitian extension). Its characteristic polynomial
 $\chi_T$ splits by the fundamental theorem of algebra (the declared input,
-as in 1C), so $T_\mathbb{C}$ has an eigenvector $v \neq 0$ with
+as in 1C), so $T_\mathbb{C}$ has an [eigenvector](/glossary/) $v \neq 0$ with
 eigenvalue $\lambda$; Lemma 5.1(i) shows $\lambda \in \mathbb{R}$.
 Then $T_\mathbb{C} v = \lambda v$ with $\lambda$ real means the real
 and imaginary parts of $v$ are eigenvectors of the real $T$ (real
@@ -605,7 +605,7 @@ results and require full written arguments.
    distance *simultaneously* for all $v$: the map $w \mapsto \|v -
    w\|^2$ on $W$ is a convex quadratic with unique minimiser $p_W(v)$.
    (Write $w = p_W(v) + z$ with $z \in W$; expand by Pythagoras; the square
-   of $\|z\|$ is the only variable term.)
+   of $\|z\|$ is the only [variable](/glossary/) term.)
 
 ### The One-Line Reveal (for this page)
 

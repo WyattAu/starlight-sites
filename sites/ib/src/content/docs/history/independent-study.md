@@ -23,7 +23,7 @@ categories:
 
 ## Overview
 
-Independent historical research is assessed in two components of the IB History course: the Internal Assessment (IA), a historical investigation of up to 2,200 words (20% at SL and HL), and the Extended Essay (EE), a 4,000-word research essay on a topic of the student's choosing (counted toward the diploma score). Both require the application of rigorous historical methodology, critical engagement with sources, and the construction of a sustained, evidence-based argument.
+Independent historical research is assessed in two components of the IB [History](/glossary/) course: the [Internal Assessment (IA)](/glossary/), a historical investigation of up to 2,200 words (20% at SL and HL), and the Extended Essay (EE), a 4,000-word research essay on a topic of the student's choosing (counted toward the diploma score). Both require the application of rigorous historical methodology, critical engagement with sources, and the construction of a sustained, evidence-based argument.
 
 ---
 
@@ -38,7 +38,7 @@ Independent historical research is assessed in two components of the IB History 
 
 ## Choosing a Research Question
 
-The quality of the research question determines the quality of the entire investigation. A strong question is focused, arguable, and researchable.
+The quality of the [research question](/glossary/) determines the quality of the entire investigation. A strong question is focused, arguable, and researchable.
 
 ### Characteristics of a Strong Research Question
 
@@ -54,7 +54,7 @@ The quality of the research question determines the quality of the entire invest
 
 - Choosing a topic based on personal interest without evaluating source availability.
 - Selecting a question that is too broad for the word limit.
-- Choosing a question that requires specialised knowledge (e.g., advanced economics, military strategy) that the student does not possess.
+- Choosing a question that requires specialised knowledge (e.g., advanced [economics](/glossary/), military strategy) that the student does not possess.
 - Selecting a question that is too narrow, resulting in insufficient material for a sustained argument.
 
 ---
@@ -106,7 +106,7 @@ The distinction is contextual. A history textbook is a secondary source for the 
 
 **For the IA:** At least two sources must be evaluated in detail (origin, purpose, content, value, limitation). These can be primary or secondary, but should be distinct in nature.
 
-**For the EE:** The student should demonstrate a broad reading of secondary literature and selective use of primary evidence. The bibliography should reflect engagement with academic scholarship, not merely online sources or textbooks.
+**For the EE:** The student should demonstrate a broad reading of secondary literature and selective use of primary evidence. The [bibliography](/glossary/) should reflect engagement with academic scholarship, not merely online sources or textbooks.
 
 ---
 
@@ -237,7 +237,7 @@ The EE follows a conventional academic essay structure:
 
 ## Supervisor Meetings
 
-The supervisor guides the student through the research process. Key meetings include:
+The [supervisor](/glossary/) guides the student through the research process. Key meetings include:
 
 - **Initial meeting:** Discuss the research question's feasibility, agree on reading, and set milestones.
 - **Progress meetings:** Review source material, argument development, and draft sections.
@@ -258,7 +258,7 @@ The student should maintain a research diary, come to meetings prepared, and mee
 
 ## Intuition
 
-Independent historical research is like detective work: you begin with a question, gather evidence from multiple witnesses (sources), evaluate their credibility, and construct a case. The research question is your case theory -- if it is weak, no amount of evidence will save the investigation. Source evaluation is not a checklist exercise but an act of empathy: you must imagine the world from the creator's position to understand what they could see and what they chose to hide. The reflection is your opportunity to show the jury how you grew as a thinker.
+Independent historical research is like detective work: you begin with a question, gather evidence from multiple witnesses (sources), evaluate their credibility, and construct a case. The research question is your case theory -- if it is weak, no amount of evidence will save the investigation. Source evaluation is not a checklist exercise but an act of empathy: you must imagine the world from the creator's position to understand what they could see and what they chose to hide. The reflection is your opportunity to show the jury how you grew as a [thinker](/glossary/).
 
 ## Common Pitfalls
 

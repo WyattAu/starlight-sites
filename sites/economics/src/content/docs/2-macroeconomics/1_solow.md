@@ -102,7 +102,7 @@ steady state, giving $\dot{k} \approx -(1 - \alpha)(n + g + \delta)(k - k^*)$. T
 speed is $\lambda = (1 - \alpha)(n + g + \delta)$; the coefficient the convergence regressions
 estimate. $\blacksquare$
 
-**Comparative static.** Raising $s$: $h(k)$ shifts up, the crossing moves right; higher $k^*$,
+**[Comparative static](/glossary/).** Raising $s$: $h(k)$ shifts up, the crossing moves right; higher $k^*$,
 higher steady-state income, but **no permanent growth effect**: once $k^*$ is reached, growth per
 effective worker is $g$ (from technology) regardless of $s$. This is the model's central
 discipline on policy: saving changes the *level*, only technology changes the *rate*. Explaining

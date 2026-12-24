@@ -101,7 +101,7 @@ Stokes is proved simplex by simplex, so squares and cubes must enter the
 theory as chains. Tile $J^2 = [0, 1]^2$ along the diagonal into two
 triangles, $T_1$ on vertices $(0, 0), (1, 0), (1, 1)$ and $T_2$ on
 vertices $(0, 0), (1, 1), (0, 1)$; the affine vertex maps from $\Delta^2$
-both have determinant $1$, so the singular simplices $\sigma_1,
+both have [determinant](/glossary/) $1$, so the singular simplices $\sigma_1,
 \sigma_2$ preserve orientation, and $\sigma_1 + \sigma_2$ is a 2-chain
 whose image is the square. The boundary algebra does the tiling's
 bookkeeping: the diagonal is a face of both triangles and the two induced
@@ -111,7 +111,7 @@ splits into six tetrahedra, one for each ordering $x_{\sigma(1)} \leq
 x_{\sigma(2)} \leq x_{\sigma(3)}$ of the coordinates; every interior
 triangle belongs to two of them with opposite induced orientations, so
 the cube chain's boundary is the six face squares, each itself tiled by
-two triangles. This is why Stokes holds beyond simplices: the integral
+two triangles. This is why Stokes holds beyond simplices: the [integral](/glossary/)
 over a region is the sum over its tiling pieces, the per-simplex
 identities add, and the shared interior faces cancel in pairs.
 
@@ -141,7 +141,7 @@ identities add, and the shared interior faces cancel in pairs.
 
 Slot 5: read the shared triangle once inside each tetrahedron's boundary;
 the two face maps differ by a transposition of vertices, an odd
-permutation, so the induced signs are opposite.
+[permutation](/glossary/), so the induced signs are opposite.
 
 Slot 8: every edge interior to the region belongs to exactly two squares
 and is traversed once per owner in opposite directions; only edges with a
@@ -155,7 +155,7 @@ single owner survive.
 <div class="wn-spoiler-body">
 
 **1.** For $T_1$ the vertex images $(0, 0), (1, 0), (1, 1)$ give the
-matrix $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ with determinant
+[matrix](/glossary/) $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}$ with determinant
 $1$; for $T_2$ the images $(0, 0), (1, 1), (0, 1)$ give
 $\begin{pmatrix} 1 & 0 \\ 1 & 1 \end{pmatrix}$, also determinant $1$.
 Both tiles carry the standard orientation, so the chain sums without any
@@ -235,7 +235,7 @@ regular value $y$.
 
 ### 2.3 The Topological FTA
 
-Every non-constant polynomial $p(z)$ has a root. Suppose not: then $p: \mathbb{C} \to \mathbb{C}$ maps into $\mathbb{C} \setminus \{0\} \cong S^1 \times \mathbb{R}_{>0}$. Since $|p(z)| \to \infty$, $p$ extends to a map $\widehat{p}: S^2 \to S^2$ of degree $\deg(p) = n > 0$. But $p$ misses $0$, so $\widehat{p}$ factors through $\mathbb{C} \setminus \{0\}$, which has $H_2 = 0$ -- contradiction.
+Every non-constant [polynomial](/glossary/) $p(z)$ has a root. Suppose not: then $p: \mathbb{C} \to \mathbb{C}$ maps into $\mathbb{C} \setminus \{0\} \cong S^1 \times \mathbb{R}_{>0}$. Since $|p(z)| \to \infty$, $p$ extends to a map $\widehat{p}: S^2 \to S^2$ of degree $\deg(p) = n > 0$. But $p$ misses $0$, so $\widehat{p}$ factors through $\mathbb{C} \setminus \{0\}$, which has $H_2 = 0$ -- contradiction.
 
 :::note[Quick check]
 
@@ -286,7 +286,7 @@ The trap is reading the degree as a count of preimages: it is a SIGNED count -- 
 
 ## 3. Volume Elements on Oriented Manifolds
 
-On an oriented $n$-manifold $M$ with a Riemannian metric, the **volume element** is the unique $n$-form $\omega$ with $\omega(e_1, \ldots, e_n) = 1$ for every positively oriented orthonormal basis $(e_1, \ldots, e_n)$. In coordinates, $\omega = \sqrt{\det(g_{ij})} \, dx^1 \wedge \cdots \wedge dx^n$.
+On an oriented $n$-manifold $M$ with a Riemannian metric, the **volume element** is the unique $n$-form $\omega$ with $\omega(e_1, \ldots, e_n) = 1$ for every positively oriented orthonormal [basis](/glossary/) $(e_1, \ldots, e_n)$. In coordinates, $\omega = \sqrt{\det(g_{ij})} \, dx^1 \wedge \cdots \wedge dx^n$.
 
 The integral $\int_M \omega$ is the volume of $M$ -- the globally defined analogue of the Riemannian volume, which exists precisely because $M$ is oriented.
 
@@ -324,7 +324,7 @@ Slot 5: test the normalisation on a reversed frame -- without a chosen orientati
 
 **3.** Reversing the orientation negates every orthonormal basis's sign, so the unique form satisfying the definition picks up a factor of $-1$.
 
-**4.** Existence: at each point, define $\omega$ on the oriented orthonormal frames; smoothness follows from the metric's smoothness. Uniqueness: two such forms differ by a smooth function equal to 1 on every frame -- hence identically 1.
+**4.** Existence: at each point, define $\omega$ on the oriented orthonormal frames; smoothness follows from the metric's smoothness. Uniqueness: two such forms differ by a smooth [function](/glossary/) equal to 1 on every frame -- hence identically 1.
 
 **5.** Without orientation, $\omega(e_1, \ldots, e_n) = 1$ and $\omega(-e_1, \ldots, -e_n) = -1$ contradict uniqueness: the volume element needs a consistent choice of "positive" basis.
 
@@ -358,6 +358,6 @@ QC ladders are completed with scores above the passing threshold.
 
 Stage 3E completes Spivak's *Calculus on Manifolds*: the chain complex
 and degree theory fill the last gap in the de Rham story. Stage N
-already uses the homology language; the algebraic topology track
+already uses the homology language; the algebraic [topology](/glossary/) track
 (Hatcher) continues from here into cohomology operations and
 characteristic classes.

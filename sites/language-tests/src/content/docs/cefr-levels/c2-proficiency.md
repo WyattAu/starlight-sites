@@ -25,7 +25,7 @@ The C2 level is the highest level of CEFR. At this level, you can understand wit
 
 - Read with ease virtually all forms of the written language
 - Understand abstract, structurally complex texts such as technical articles and literary works
-- Recognise stylistic differences in register
+- Recognise stylistic differences in [register](/glossary/)
 
 ### Speaking
 

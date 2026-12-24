@@ -570,7 +570,7 @@ When working with tmua preparation, follow a structured approach:
 
 ## Summary
 
-- The TMUA (Test of Mathematics for University Admission) is a 2-paper, 2-hour total assessment used
+- The [TMUA (Test of Mathematics for University Admission)](/glossary/) is a 2-paper, 2-hour total assessment used
   by several UK universities for maths and related courses.
 - Paper 1: 20 multiple-choice questions on mathematical thinking and problem-solving; Paper 2: 20
   questions on mathematical reasoning and logic.

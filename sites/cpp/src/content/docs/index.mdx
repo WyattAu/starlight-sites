@@ -26,7 +26,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 <CardGrid>
 <a href="/compilation_model/1_translation/preprocessing_ast_object/" class="landing-card">
 <Card title="1_translation" icon="document">
-    Understanding the translation stages are critical for debugging compilation errors, optimizing bu...
+    Understanding the translation stages are critical for debugging [compilation](/glossary/) errors, optimizing bu...
   </Card>
 </a>
 <a href="/compilation_model/2_modules/cpp_23/" class="landing-card">
@@ -61,7 +61,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 </a>
 <a href="/types/practice-types-resources/" class="landing-card">
 <Card title="Practice Types Resources" icon="document">
-    12 practice problems covering fundamental C++ concepts: types, RAII, ownership, move semantics, s...
+    12 practice problems covering fundamental C++ concepts: types, RAII, ownership, [move semantics](/glossary/), s...
   </Card>
 </a>
 </CardGrid>
@@ -71,7 +71,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 <CardGrid>
 <a href="/resource_management/1_ownership_and_raii/raii_patterns/" class="landing-card">
 <Card title="1_ownership_and_raii" icon="open-book">
-    RAII (Resource Acquisition Is Initialization) is the foundational C++ idiom that binds resource L...
+    [RAII (Resource Acquisition Is Initialization)](/glossary/) is the foundational C++ idiom that binds resource L...
   </Card>
 </a>
 <a href="/resource_management/2_value_categories_and_move/value_taxonomy/" class="landing-card">
@@ -91,17 +91,17 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 <CardGrid>
 <a href="/object_oriented/1_class_design/object_layout_vptr/" class="landing-card">
 <Card title="1_class_design" icon="open-book">
-    Understanding how the compiler lays out objects in memory is fundamental to writing correct and E...
+    Understanding how the [compiler](/glossary/) lays out objects in memory is fundamental to writing correct and E...
   </Card>
 </a>
 <a href="/object_oriented/2_runtime_polymorphism/vtables/" class="landing-card">
 <Card title="2_runtime_polymorphism" icon="document">
-    Virtual functions are the foundation of runtime polymorphism in C++. When a member function is De...
+    Virtual functions are the foundation of runtime [polymorphism](/glossary/) in C++. When a member [function](/glossary/) is De...
   </Card>
 </a>
 <a href="/object_oriented/flashcards-oop/" class="landing-card">
 <Card title="Flashcards Oop" icon="document">
-    PROGRAMMING 6_object_oriented flashcards: C++ Flashcards: Object-Oriented Programming. Comprehens...
+    PROGRAMMING 6_[object](/glossary/)_oriented flashcards: C++ Flashcards: Object-Oriented Programming. Comprehens...
   </Card>
 </a>
 </CardGrid>
@@ -116,7 +116,7 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 </a>
 <a href="/standard_library/2_algorithms_and_ranges/iterator_sentinel/" class="landing-card">
 <Card title="2_algorithms_and_ranges" icon="document">
-    C++20 fundamentally restructured the standard library around , introducing the Iterator-sentinel ...
+    C++20 fundamentally restructured the standard library around , introducing the [Iterator](/glossary/)-sentinel ...
   </Card>
 </a>
 <a href="/standard_library/3_input_output_formatting/stream_buffers/" class="landing-card">
@@ -160,11 +160,11 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 ## Common Mistakes
 
-**Forgetting rule of zero/three/five:** If your class manages a resource, define or delete the copy constructor, copy assignment, move constructor, and move assignment. If it does not, the compiler-generated defaults may silently cause double-free bugs or shallow copies of owned resources.
+**Forgetting rule of zero/three/five:** If your [class](/glossary/) manages a resource, define or delete the copy [constructor](/glossary/), copy assignment, move constructor, and move assignment. If it does not, the compiler-generated defaults may silently cause [double](/glossary/)-free bugs or shallow copies of owned resources.
 
-**Using raw `new`/`delete` instead of RAII:** Manual memory management with `new` and `delete` is error-prone, exceptions, early returns, and forgotten cleanup cause leaks and dangling pointers. Use smart pointers (`std::unique_ptr, std::shared_ptr`) and stack allocation to bind resource lifetime to scope.
+**Using raw `new`/`delete` instead of RAII:** Manual memory management with `new` and `delete` is error-prone, exceptions, early returns, and forgotten cleanup cause leaks and dangling pointers. Use smart pointers (`std::unique_ptr, std::shared_ptr`) and [stack](/glossary/) allocation to bind resource lifetime to scope.
 
-**Assuming `std::move` moves data:** `std::move` casts an lvalue to an rvalue reference, it does not itself move anything. The actual move happens in the move constructor or move assignment operator of the target type. Misusing `std::move` on objects after they have been moved-from leads to undefined or surprising behaviour.
+**Assuming `std::move` moves data:** `std::move` casts an lvalue to an [rvalue reference](/glossary/), it does not itself move anything. The actual move happens in the move constructor or move assignment operator of the target type. Misusing `std::move` on objects after they have been moved-from leads to undefined or surprising behaviour.
 
 ## Cross-References
 
@@ -176,6 +176,6 @@ import { Card, CardGrid } from '@astrojs/starlight/components';
 
 C++ is a language built on the principle that **you should not pay for what you do not use**. Unlike managed languages that provide runtime services (garbage collection, bounds checking, virtual dispatch) whether you need them or not, C++ gives you precise control over every aspect of your program: memory layout, calling conventions, compile-time vs runtime computation, and resource lifetimes. This control is the source of both C++'s power and its complexity, every feature exists because someone needed it, and understanding *why* a feature exists is the key to knowing when to use it.
 
-The notes are structured around the central concern of systems programming: **managing resources correctly and efficiently**. The compilation model explains how source code becomes machine code. The type system explains how data is represented and constrained. Resource management explains how to avoid leaks, dangling references, and undefined behaviour. The standard library provides tools built on these foundations. Object-oriented programming and concurrency add layers of abstraction for specific problem domains. Each section builds on the previous ones, forming a coherent mental model of the language.
+The notes are structured around the central concern of systems programming: **managing resources correctly and efficiently**. The compilation model explains how source code becomes machine code. The type system explains how data is represented and constrained. Resource management explains how to avoid leaks, dangling references, and undefined behaviour. The standard library provides tools built on these foundations. Object-oriented programming and concurrency add layers of [abstraction](/glossary/) for specific problem domains. Each section builds on the previous ones, forming a coherent mental model of the language.
 
 When studying, start with the compilation model and types, these are the foundations everything else depends on. Then move to resource management (RAII and ownership), which is the single most important concept in C++. Templates and the standard library build on top of these foundations. The common mistakes and cross-references throughout the notes are designed to help you see connections between sections and avoid the pitfalls that trap even experienced C++ programmers.

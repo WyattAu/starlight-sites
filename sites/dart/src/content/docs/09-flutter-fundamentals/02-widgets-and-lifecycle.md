@@ -24,7 +24,7 @@ categories:
 
 Flutter's rendering model is declarative. You do not mutate a view object in place; you describe
 what the UI should look like for a given state, and the framework diffs that description against the
-Current tree and applies the minimal set of changes. A **widget** is the immutable data structure
+Current tree and applies the minimal set of changes. A **[widget](/glossary/)** is the immutable data structure
 that carries that description.
 
 A widget is a **blueprint**, not a visual element. When you write `const Text('hello')`. You have
@@ -45,7 +45,7 @@ The critical mental model:
 </div>
 
 When you call `setState()`. The framework marks the owning `Element` as dirty. On the next frame, The
-framework calls `build()` on that Element, which produces a **new** Widget tree. The framework Then
+framework calls `build()` on that Element, which produces a **new** [Widget tree](/glossary/). The framework Then
 reconciles the new widget tree against the old one at the Element level, reusing Elements where
 Possible and destroying/recreating them where the widget type or key changes.
 
@@ -66,8 +66,8 @@ Element tree (persistent across rebuilds, owns lifecycle)
 RenderObject tree (persistent, handles layout/paint/hit-test)
 ```
 
-The Widget tree exists only as a momentary configuration snapshot. The Element tree is the actual
-Persistent tree that the framework walks during layout and paint. The RenderObject tree is a subset
+The Widget tree exists only as a momentary configuration snapshot. The [Element tree](/glossary/) is the actual
+Persistent tree that the framework walks during layout and paint. The [RenderObject](/glossary/) tree is a subset
 of the Element tree (only elements that need layout/paint create RenderObjects; structural elements
 like `Column`, `Builder` or `InheritedWidget` do not).
 
@@ -75,7 +75,7 @@ like `Column`, `Builder` or `InheritedWidget` do not).
 
 ### StatelessWidget
 
-An immutable widget whose configuration is fully determined by its constructor arguments. It has no
+An immutable widget whose configuration is fully determined by its [constructor](/glossary/) arguments. It has no
 Mutable internal state. The framework calls `build(BuildContext)` once per configuration change.
 
 ```dart
@@ -92,8 +92,8 @@ class TemperatureDisplay extends StatelessWidget {
 ```
 
 Use `StatelessWidget` when the widget's output depends solely on its constructor arguments and data
-Obtained from ancestor widgets (via `BuildContext`E.g., `Theme.of(context)`). The build method
-should be a pure function of its inputs.
+Obtained from ancestor widgets (via `BuildContext`E.g., `Theme.of(context)`). The [build method](/glossary/)
+should be a pure [function](/glossary/) of its inputs.
 
 ### StatefulWidget
 
@@ -127,7 +127,7 @@ Already available as `widget`.
 ### InheritedWidget
 
 A widget that establishes a shared data scope accessible by all descendants. When the
-InheritedWidget rebuilds, the framework efficiently notifies only those descendants that registered
+[InheritedWidget](/glossary/) rebuilds, the framework efficiently notifies only those descendants that registered
 A dependency (via `context.dependOnInheritedWidgetOfExactType`).
 
 ```dart
@@ -164,20 +164,20 @@ Child in a `MultiChildRenderObjectElement`). You rarely implement `ProxyWidget` 
 
 ### PreferredSizeWidget
 
-An interface (`PreferredSizeWidget`) implemented by widgets like `AppBar` that communicate their
+An [interface](/glossary/) (`PreferredSizeWidget`) implemented by widgets like `AppBar` that communicate their
 Preferred size to parent widgets ( `Scaffold`). This allows `Scaffold` to reserve the Correct amount
 of space in the layout without the AppBar needing to measure itself during the layout Phase.
 
 ### const Widgets
 
-When a widget constructor is invoked with `const`. The Dart VM canonicalizes the instance at compile
+When a widget constructor is invoked with `const`. The [Dart](/glossary/) VM canonicalizes the instance at compile
 Time. Every `const SizedBox(height: 8)` in your codebase resolves to the **same object identity** in
 Memory. This means the framework can skip the entire `==` / `runtimeType` check during
 Reconciliation, it performs a pointer identity check, which is O(1) and branch-predictor friendly.
 
 ## 3. BuildContext
 
-`BuildContext` is not a class you instantiate. It is an **abstract interface** implemented by
+`BuildContext` is not a [class](/glossary/) you instantiate. It is an **abstract interface** implemented by
 `Element`. When you receive a `BuildContext` inside `build()`. You are holding a handle to the
 `Element` that owns the widget currently being built. This handle represents that element's position
 in the tree.
@@ -264,7 +264,7 @@ cannot prove equivalence via `==`).
 ### const Constructors for Optimization
 
 If you can construct a `StatelessWidget` with `const`. The framework can skip the reconciliation Step
-entirely when the same const instance appears in consecutive builds. This is because pointer
+entirely when the same [const](/glossary/) instance appears in consecutive builds. This is because pointer
 Identity (`identical(oldWidget, newWidget)`) is checked first, before any `runtimeType` or `==`
 Comparison.
 
@@ -407,7 +407,7 @@ When you call `setState()`. The following occurs:
 
 1. The callback is executed synchronously (state is mutated immediately).
 2. The framework calls `markNeedsBuild()` on the owning `Element`.
-3. `markNeedsBuild()` adds the element to the `_dirtyElements` list on `WidgetsBinding`.
+3. `markNeedsBuild()` adds the element to the `_dirtyElements` [list](/glossary/) on `WidgetsBinding`.
 4. `WidgetsBinding` schedules a frame via `SchedulerBinding.scheduleFrame()`.
 5. On the next frame, `buildScope` iterates over dirty elements in depth-first order and calls
    `rebuild()` on each.
@@ -617,7 +617,7 @@ If the key is not const (e.g., `ValueKey(dynamicValue)`), the constructor cannot
 
 | Widget       | Purpose                                                            | Key Properties                                               |
 | ------------ | ------------------------------------------------------------------ | ------------------------------------------------------------ |
-| `Container`  | Convenience box with padding, margin, decoration, constraints      | `padding``margin``decoration``constraints``alignment``color` |
+| `Container`  | Convenience box with [padding](/glossary/), margin, decoration, constraints      | `padding``margin``decoration``constraints``alignment``color` |
 | `Padding`    | Adds empty space inside a parent                                   | `padding` (EdgeInsets)                                       |
 | `Align`      | Aligns child within itself                                         | `alignment``widthFactor``heightFactor`                       |
 | `Center`     | Centers child (shorthand for `Align(alignment: Alignment.center)`) | `widthFactor``heightFactor`                                  |
@@ -627,7 +627,7 @@ If the key is not const (e.g., `ValueKey(dynamicValue)`), the constructor cannot
 | `Wrap`       | Flow layout (wraps to next line)                                   | `direction``spacing``runSpacing``alignment`                  |
 | `Stack`      | Overlapping children                                               | `alignment``fit``clipBehavior`                               |
 | `Positioned` | Positions child within `Stack`                                     | `top``right``bottom``left``width``height`                    |
-| `Row`        | Horizontal flex layout                                             | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
+| `Row`        | Horizontal [flex](/glossary/) layout                                             | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
 | `Column`     | Vertical flex layout                                               | `mainAxisAlignment``crossAxisAlignment``mainAxisSize`        |
 
 </div>
@@ -680,7 +680,7 @@ should shrink-wrap).
 ### Stack and Positioned
 
 `Stack` lays children on top of each other. `Positioned` children are placed at absolute offsets
-within the stack. Non-positioned children are laid out by the stack's `alignment` property.
+within the [stack](/glossary/). Non-positioned children are laid out by the stack's `alignment` property.
 `Positioned.fill()` is a convenience for `Positioned(top: 0, right: 0, bottom: 0, left: 0)`.
 
 ## 10. The Element Tree
@@ -760,7 +760,7 @@ rebuilds.
 
 As discussed in Section 3, storing `BuildContext` beyond the synchronous scope of a method is
 Unsafe. After `deactivate()`. The context is no longer valid. Always check `mounted` before using a
-Context captured in a closure or async continuation.
+Context captured in a [closure](/glossary/) or async continuation.
 
 ```dart
 void _handleAsync() async {
@@ -772,7 +772,7 @@ void _handleAsync() async {
 
 ### Calling setState After dispose
 
-This occurs most frequently with timers, animations, and stream subscriptions that outlive the
+This occurs most frequently with timers, animations, and [stream](/glossary/) subscriptions that outlive the
 Widget's lifetime. The fix is always one of:
 
 - Cancel the resource in `dispose()`.
@@ -964,5 +964,5 @@ implementation, and key applications.
 ## Cross-References
 
 - [State Management](/10-state-management/state-management/) -- Widget lifecycle methods manage state creation and disposal, connecting widget building to state patterns.
-- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to route management.
-- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use inheritance and mixins to compose reusable UI components.
+- [Navigation](/09-flutter-fundamentals/navigation/) -- Widget trees are pushed and popped during navigation, linking the lifecycle to [route](/glossary/) management.
+- [Object-Oriented Programming](/04-object-oriented/classes-and-inheritance/) -- Widgets use [inheritance](/glossary/) and mixins to compose reusable UI components.

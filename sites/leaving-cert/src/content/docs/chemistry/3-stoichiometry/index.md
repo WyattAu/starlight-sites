@@ -5,7 +5,7 @@ description: "This section covers stoichiometry concepts, definitions, and appli
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Stoichiometry
 
@@ -23,8 +23,8 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Study Approach
 
-If Stoichiometry feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+If [Stoichiometry](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

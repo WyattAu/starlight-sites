@@ -24,7 +24,7 @@ categories:
 C++ provides two families of associative containers: **ordered** containers (`std::map`, `std::set`)
 Backed by balanced binary search trees with $O(\log n)$ operations, and **unordered** containers
 (`std::unordered_map`, `std::unordered_set`) backed by hash tables with $O(1)$ average-case
-Operations. This section covers their internal structure, performance characteristics, hash function
+Operations. This section covers their internal structure, performance characteristics, hash [function](/glossary/)
 Requirements, and guidance on choosing between them.
 
 ### `std::map` and `std::set`: Red-Black Tree, O(log n) Operations
@@ -171,7 +171,7 @@ m.try_emplace("key1", "value1");   // Constructs Expensive
 
 `std::unordered_map` and `std::unordered_set` are **unordered associative containers** that use a
 Hash table for $O(1)$ average-case insertion, deletion, and lookup [N4950 §22.5]. The standard
-Specifies that each bucket holds a singly-linked list of elements that hash to the same value, and
+Specifies that each bucket holds a singly-linked [list](/glossary/) of elements that hash to the same value, and
 Rehashing occurs when the load factor exceeds `max_load_factor()` [N4950 §22.5.5].
 
 #### Hash Table Collision Resolution
@@ -192,7 +192,7 @@ $$
 
 With default `max_load_factor = 1.0`. The average chain length is kept below 1.0, meaning most Lookups
 require at most one equality comparison. When the load factor exceeds `max_load_factor`. The Container
-**rehashes**: allocates a new bucket array ( $2\times$ the old count), recomputes Bucket indices for
+**rehashes**: allocates a new bucket [array](/glossary/) ( $2\times$ the old count), recomputes Bucket indices for
 all elements, and deallocates the old array. This is $O(n)$ but occurs Infrequently.
 
 The **load factor** is defined as [N4950 §22.5.5.3]:
@@ -239,13 +239,13 @@ int main() {
 The hash function `H` used by `std::unordered_map` and `std::unordered_set` must satisfy [N4950
 §22.5.3.2]:
 
-1. `H` is a function object whose return type is `std::size_t`
+1. `H` is a function [object](/glossary/) whose return type is `std::size_t`
 2. If `h1(k1) == h2(k2)` and `k1 == k2`. Then `h1(k1) == h2(k2)` must hold for the same key
 3. If `k1 == k2`. Then `H(k1) == H(k2)` must hold
 4. `H` must not throw exceptions
 
 The default hash `std::hash&lt;T>` is specialized for all arithmetic types, `std::string`
-`std::string_view`And all standard smart pointer types [N4950 §22.14.3]. For custom types, you Must
+`std::string_view`And all standard [smart pointer](/glossary/) types [N4950 §22.14.3]. For custom types, you Must
 provide a specialization:
 
 ```cpp
@@ -393,10 +393,10 @@ int main() {
 | Ordering              | Sorted by key                        | No ordering                       |
 | Lookup                | $O(\log n)$ worst case               | $O(1)$ average, $O(n)$ worst case |
 | Insert                | $O(\log n)$                          | $O(1)$ average                    |
-| Memory                | ~3 pointers per node                 | bucket array + 1 pointer per node |
+| Memory                | ~3 pointers per node                 | bucket array + 1 [pointer](/glossary/) per node |
 | Key requirement       | `operator&lt;`                       | `operator==` and hash             |
 | Range queries         | Supported (lower_bound, upper_bound) | Not supported                     |
-| Iterator invalidation | Only on erase                        | On rehash                         |
+| [Iterator](/glossary/) invalidation | Only on erase                        | On rehash                         |
 
 </div>
 
@@ -501,7 +501,7 @@ dst: delta echo(20)
 This API is critical for performance-sensitive code that needs to transfer elements between maps
 (such as sharding or repartitioning), because the alternative, erase from one map, then emplace
 into another, involves a redundant deallocation and allocation. With `extract`/`insert`. The node's
-Heap memory is reparented [N4950 §22.4.4.4].
+[Heap memory](/glossary/) is reparented [N4950 §22.4.4.4].
 
 ### Red-Black Tree Node Structure
 
@@ -529,7 +529,7 @@ Table 83]:
 
 <div class="table-wrap">
 
-| Operation | Iterator effect                      | Pointer/Reference effect             |
+| Operation | Iterator effect                      | Pointer/[Reference](/glossary/) effect             |
 | --------- | ------------------------------------ | ------------------------------------ |
 | `insert`  | No invalidation                      | No invalidation                      |
 | `emplace` | No invalidation                      | No invalidation                      |
@@ -601,14 +601,14 @@ that is comparable to `Key` and hashable.
 The standard provides the following guarantees [N4950 §22.4.4.4]:
 
 - **`insert` / `emplace`**: If the operation throws (e.g., key comparison throws during tree
-  traversal, or the element constructor throws), the container is unchanged (strong guarantee).
+  traversal, or the element [constructor](/glossary/) throws), the container is unchanged (strong guarantee).
 - **`erase`**: Never throws (destructors are `noexcept` for standard types).
 - **`extract`**: The node handle takes ownership of the extracted element. If the extraction fails
   (key not found), the container is unchanged.
 - **`swap`**: Never throws (pointer swap only).
 - **`clear`**: Never throws.
 
-For `std::unordered_map`, `rehash` provides the basic guarantee: if an exception occurs during
+For `std::unordered_map`, `rehash` provides the basic guarantee: if an [exception](/glossary/) occurs during
 Rehashing (e.g., hash computation throws), the container is in a valid but unspecified state [N4950
 §22.5.5.3].
 
@@ -652,7 +652,7 @@ Exists.
 
 ### `std::map` and `std::set` with Custom Comparators
 
-When the default `std::less<Key>` is not suitable (e.g., case-insensitive string comparison),
+When the default `std::less<Key>` is not suitable (e.g., case-insensitive [string](/glossary/) comparison),
 Provide a custom comparator:
 
 ```cpp
@@ -736,7 +736,7 @@ For performance-critical code where ordered iteration is not needed, consider al
 `std::unordered_map`:
 
 - **`std::vector&lt;std::pair&lt;K,V>>>` + `std::sort` + `std::lower_bound`**: For small maps (fewer
-  than ~100 elements), a sorted vector with binary search is faster than a hash table due to cache
+  than ~100 elements), a sorted [vector](/glossary/) with binary search is faster than a hash table due to cache
   locality. Lookup is $O(\log n)$ but with a very small constant.
 
 - **`boost::flat_map`**: A sorted vector adapter that provides map semantics. Excellent cache

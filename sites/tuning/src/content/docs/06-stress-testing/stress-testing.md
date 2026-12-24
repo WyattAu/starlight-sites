@@ -20,17 +20,17 @@ description: "Stress testing serves three purposes for a systems engineer: Compr
 Stress testing serves three purposes for a systems engineer:
 
 1. **Stability verification**. Confirming that hardware operates correctly under worst-case
-   conditions. Tuning changes (undervolting, overclocking, memory timing adjustments) must be
+   conditions. Tuning changes ([undervolting](/glossary/), [overclocking](/glossary/), memory timing adjustments) must be
    validated with systematic testing. A system that boots and runs a web browser is not proven
    stable.
 
 2. **Thermal profiling**. Establishing the thermal ceiling of your system under sustained load.
-   This information guides cooling decisions and identifies whether thermal throttling will occur in
+   This information guides cooling decisions and identifies whether [thermal throttling](/glossary/) will occur in
    production workloads.
 
 3. **Silicon quality assessment**. Stress testing reveals the headroom available in your specific
    silicon sample. Two identical CPUs may have very different thermal and stability profiles due to
-   manufacturing variance (the silicon lottery).
+   manufacturing variance (the [silicon lottery](/glossary/)).
 
 ### The Cost of Insufficient Testing
 
@@ -39,12 +39,12 @@ Untested instability can manifest as:
 - **Silent data corruption:** The most dangerous form. The system continues operating but produces
   incorrect results. Database corruption, file system errors, compilation failures with wrong
   output, and machine learning models trained on corrupted data are all possible outcomes.
-- **WHEA errors:** CPU-detected hardware errors that are corrected internally but indicate the
+- **[WHEA errors](/glossary/):** CPU-detected hardware errors that are corrected internally but indicate the
   silicon is operating outside its reliable envelope.
 - **Intermittent crashes:** BSODs, kernel panics, spontaneous reboots, and application crashes that
   are difficult to reproduce and diagnose.
 - **Reduced lifespan:** Sustained operation at excessive voltage and temperature causes
-  electromigration, accelerating silicon degradation.
+  electromigration, accelerating silicon [degradation](/glossary/).
 
 ---
 
@@ -61,7 +61,7 @@ Untested instability can manifest as:
 
 ### Prime95
 
-Prime95 is the gold standard for CPU stability testing. It uses GIMPS (Great Internet Mersenne Prime
+Prime95 is the gold standard for CPU [stability testing](/glossary/). It uses GIMPS (Great Internet Mersenne Prime
 Search) algorithms to stress the CPU with varying FFT (Fast Fourier Transform) sizes.
 
 <div class="table-wrap">
@@ -123,7 +123,7 @@ Monitoring and is useful for thermal profiling.
 
 ### y-cruncher
 
-Y-cruncher is a multi-threaded Pi computation program that stresses the CPU differently from
+[Y-cruncher](/glossary/) is a multi-threaded Pi computation program that stresses the CPU differently from
 Prime95:
 
 ```text
@@ -415,10 +415,10 @@ This tests:
 - CPU Package Temperature (target: &lt; 90 °C)
 - CPU Core Max (target: &lt; 95 °C)
 - CPU Package Power (compare against PL1/PL2 limits)
-- CPU Vcore (should be stable, not fluctuating wildly)
+- CPU [Vcore](/glossary/) (should be stable, not fluctuating wildly)
 - VRM Temperature (target: &lt; 80 °C)
 - GPU Temperature and Hotspot (target: &lt; 80 °C edge, &lt; 100 °C junction)
-- GPU Power Draw (compare against power limit)
+- GPU Power Draw (compare against [power limit](/glossary/))
 - WHEA Errors (target: 0)
 - +12V, +5V, +3.3V rails (should be within 5% of nominal)
 
@@ -886,7 +886,7 @@ For extended stress tests, configure HWiNFO64 for comprehensive logging:
 3. Configure logging interval to 1 second.
 4. Select all relevant sensors:
 
-- CPU: Temperature (all cores), Vcore, VID, Package Power, Power Limits, Multiplier, Core
+- CPU: Temperature (all cores), Vcore, VID, Package Power, Power Limits, [Multiplier](/glossary/), Core
   Utilization
 - GPU: Temperature (edge, junction, memory), Power, Core Clock, Memory Clock, Fan Speed, Hotspot
   Temperature

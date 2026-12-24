@@ -20,7 +20,7 @@ description: "Rust' s borrowing rules state that a shared reference () is immuta
 Rust's borrowing rules state that a shared reference (`&T`) is immutable, you cannot modify the
 Data through it. This is a compile-time guarantee that prevents data races and enables safe
 Concurrency. However, there are legitimate cases where you need to mutate data through a shared
-Reference. Interior mutability types provide this capability while maintaining safety guarantees.
+Reference. [Interior mutability](/glossary/) types provide this capability while maintaining safety guarantees.
 
 The core tension: `&T` promises the caller that the data will not change, but sometimes the data
 Needs to change in response to operations that only have a shared reference available. Interior
@@ -62,7 +62,7 @@ impl Counter {
 
 :::danger
 Creating two mutable references to the same data simultaneously. You are responsible for maintaining
-the aliasing invariant. Violating this is undefined behavior.
+the aliasing invariant. Violating this is [undefined behavior](/glossary/).
 
 ### Why `UnsafeCell` Exists
 
@@ -73,7 +73,7 @@ to implement `Cell`, `RefCell`, `Mutex` or any other interior mutability type.
 ### `UnsafeCell` and `Sync`
 
 Types containing `UnsafeCell` are not `Sync` by default. If you want to make a type containing
-`UnsafeCell` thread-safe, you must implement `Sync` manually with `unsafe impl Sync`:
+`UnsafeCell` [thread](/glossary/)-safe, you must implement `Sync` manually with `unsafe impl Sync`:
 
 ```rust
 use std::cell::UnsafeCell;
@@ -117,10 +117,10 @@ assert_eq!(counter.get(), 43);
 
 <div class="table-wrap">
 
-| Method           | Description                                        |
+| [Method](/glossary/)           | Description                                        |
 | ---------------- | -------------------------------------------------- |
 | `new(value)`     | Creates a new `Cell` containing `value`            |
-| `get()`          | Returns a copy of the value (requires `T: Copy`)   |
+| `get()`          | Returns a [copy](/glossary/) of the value (requires `T: Copy`)   |
 | `set(value)`     | Replaces the interior value                        |
 | `replace(value)` | Replaces and returns the old value (any `T`)       |
 | `take()`         | Replaces with `Default::default()` and returns old |
@@ -211,7 +211,7 @@ assert_eq!(f(), 3);
 ### `Cell` Performance
 
 `Cell` has zero overhead beyond the inline storage. There is no reference counting, no runtime
-Borrow checking, and no heap allocation. The compiler inlines all `Cell` operations.
+[Borrow](/glossary/) checking, and no heap allocation. The compiler inlines all `Cell` operations.
 
 ## `RefCell<T>`Reference-Based Interior Mutability
 
@@ -452,7 +452,7 @@ impl Config {
 
 ### `LazyLock<T>` (Stable since Rust 1.80)
 
-`LazyLock` initializes the value on first access using a closure:
+`LazyLock` initializes the value on first access using a [closure](/glossary/):
 
 ```rust
 use std::sync::LazyLock;
@@ -618,7 +618,7 @@ assert_eq!(std::mem::size_of::<RefCell<u64>>(), 16);  // 8 bytes value + overhea
 ### `Mutex` Overhead
 
 `Mutex` has a system-level overhead: on Linux, it uses `pthread_mutex_t` (40 bytes). Locking is a
-System call on contention and a single atomic operation when uncontended. `Mutex` always allocates
+System call on contention and a single [atomic](/glossary/) operation when uncontended. `Mutex` always allocates
 the value on the heap (it uses `alloc::sys::Exclusive::new` internally ).
 
 ```rust
@@ -662,11 +662,11 @@ Use `Mutex<T>` when:
    `RwLock` for multi-threaded interior mutability.
 
 3. **Holding `Ref` guards too long.** A `Ref` or `RefMut` guard keeps the borrow active until it is
-   dropped. If you store the guard in a struct or return it from a function, the borrow persists,
+   dropped. If you store the guard in a [struct](/glossary/) or return it from a function, the borrow persists,
    potentially causing later `borrow_mut()` calls to panic. Drop guards as soon as possible.
 
 4. **`Mutex` poisoning causing cascading failures.** If one thread panics while holding a `Mutex`
-   the mutex becomes poisoned. Subsequent `lock()` calls return `Err`. Use
+   the [mutex](/glossary/) becomes poisoned. Subsequent `lock()` calls return `Err`. Use
    `lock().unwrap_or_else(|e| e.into_inner())` if you want to recover from poisoning, but be aware
    that the data may be in an inconsistent state.
 
@@ -678,12 +678,12 @@ Use `Mutex<T>` when:
    use `borrow()` on a `RefCell` or `replace()`/`take()` on a `Cell`.
 
 7. **Forgetting that `UnsafeCell` requires `unsafe`.** Direct access to `UnsafeCell::get()` returns
-   a raw pointer. Dereferencing it requires `unsafe` and you must maintain the aliasing invariant
+   a [raw pointer](/glossary/). Dereferencing it requires `unsafe` and you must maintain the aliasing invariant
    manually. Prefer `Cell` or `RefCell` unless you are building a custom synchronization primitive.
 
 8. **Overusing interior mutability.** Interior mutability should be a deliberate design choice, not
    a default. If you find yourself wrapping everything in `RefCell`. Consider restructuring your
-   ownership model. Interior mutability hides mutation from the type system, making code harder to
+   [ownership](/glossary/) model. Interior mutability hides mutation from the type system, making code harder to
    reason about.
 
 9. **`LazyLock` initialization panics.** If the initialization closure panics, the `LazyLock` enters

@@ -22,18 +22,18 @@ description: "A is an inclusion of fields. We write and call an of . Comprehensi
 A **field extension** is an inclusion $F \subseteq E$ of fields. We write $E/F$ and call $E$ an
 **extension field** of $F$.
 
-The **degree** of the extension, denoted $[E : F]$ Is the dimension of $E$ as a vector space over
+The **degree** of the extension, denoted $[E : F]$ Is the dimension of $E$ as a [vector space](/glossary/) over
 $F$.
 
 **Proposition 12.1.** If $F \subseteq E \subseteq K$ are field extensions, then
 $[K : F] = [K : E][E : F]$.
 
-_Proof._ If ${\alpha_i}$ is a basis for $E/F$ and ${\beta_j}$ is a basis for $K/E$ Then
+_Proof._ If ${\alpha_i}$ is a [basis](/glossary/) for $E/F$ and ${\beta_j}$ is a basis for $K/E$ Then
 ${\alpha_i \beta_j}$ is a basis for $K/F$. Count dimensions. $\blacksquare$
 
 ### 12.2 Algebraic Extensions
 
-An element $\alpha \in E$ is **algebraic** over $F$ if there exists a non-zero polynomial
+An element $\alpha \in E$ is **algebraic** over $F$ if there exists a non-zero [polynomial](/glossary/)
 $f \in F[x]$ With $f(\alpha) = 0$. Otherwise $\alpha$ is **transcendental** over $F$.
 
 The **minimal polynomial** of $\alpha$ over $F$ is the monic polynomial of smallest degree in $F[x]$
@@ -150,7 +150,7 @@ Multiplication: $(a + b\alpha)(c + d\alpha) = (ac + 2bd) + (ad + bc)\alpha$. $\b
 
 ### 12.7 Intuition: What Are Field Extensions?
 
-A field extension answers the question: what happens when you adjoin a new number that was not previously available? Starting from the rationals $\mathbb{Q}$ and adjoining $\sqrt{2}$ creates a larger field $\mathbb{Q}(\sqrt{2})$ that contains all numbers of the form $a + b\sqrt{2}$. The degree of the extension measures how many new independent directions this added element creates. The tower law $[K:F] = [K:E][E:F]$ says that building an extension in stages multiplies the dimensions, just as building a vector space by adding basis vectors multiplies the total dimension.
+A field extension answers the question: what happens when you adjoin a new number that was not previously available? Starting from the rationals $\mathbb{Q}$ and adjoining $\sqrt{2}$ creates a larger field $\mathbb{Q}(\sqrt{2})$ that contains all numbers of the form $a + b\sqrt{2}$. The degree of the extension measures how many new independent directions this added element creates. The tower law $[K:F] = [K:E][E:F]$ says that building an extension in stages multiplies the dimensions, just as building a [vector](/glossary/) space by adding basis vectors multiplies the total dimension.
 
 The minimal polynomial is the irreducible polynomial that the new element satisfies, and its degree equals the extension degree. This connects field theory to polynomial algebra: irreducible polynomials are the "prime building blocks" for constructing new fields, much as prime numbers are building blocks for the integers. Finite fields exist only in sizes $p^n$ and are unique up to isomorphism, which is remarkable: it means $\mathbb{F}_9$ is essentially $\mathbb{F}_3[x]/(x^2+1)$ regardless of which irreducible quadratic you choose. The multiplicative group of any finite field is cyclic, which is why primitive elements exist and why discrete logarithms are well-defined in finite fields.
 

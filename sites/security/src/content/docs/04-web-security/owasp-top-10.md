@@ -96,13 +96,13 @@ def download():
 | --------------------- | ------------------------------------ |
 | Automated scanning    | OWASP ZAP, Burp Suite Pro            |
 | Manual testing        | Modify IDs, roles, paths in requests |
-| Code review           | Check for missing authorization      |
+| Code review           | Check for missing [authorization](/glossary/)      |
 | Access control matrix | Document and test all routes         |
 
 </div>
 
 :::tip
-Authentication by default, with explicit opt-in for public routes. This prevents the most common
+[Authentication](/glossary/) by default, with explicit opt-in for public routes. This prevents the most common
 Access control bug: forgetting to add `@require_auth` to a new route.
 
 ## A02: Cryptographic Failures
@@ -367,7 +367,7 @@ def handle_error(e):
 | Configuration audit     | CIS benchmarks, SCAP             |
 | Directory/file scanning | DirBuster, gobuster, ffuf        |
 | Header scanning         | SecurityHeaders.com, Observatory |
-| Automated compliance    | InSpec, Open Policy Agent        |
+| Automated [compliance](/glossary/)    | InSpec, Open Policy Agent        |
 
 </div>
 
@@ -677,12 +677,12 @@ if parsed.scheme not in ('http', 'https'):
 ### Relying on WAFs as Primary Defense
 
 Web Application Firewalls are defense-in-depth, not a substitute for secure coding. Attackers bypass
-WAFs with encoding tricks, chunked requests, and protocol-level manipulation. Fix the vulnerability,
+WAFs with encoding tricks, chunked requests, and protocol-level manipulation. Fix the [vulnerability](/glossary/),
 Do not mask it.
 
 ### Not Testing for All OWASP Categories
 
-Many organizations test for SQL injection and XSS but ignore access control, insecure design, and
+Many organizations test for [SQL injection](/glossary/) and XSS but ignore access control, insecure design, and
 SSRF. Use a comprehensive testing methodology that covers all 10 categories.
 
 ### Ignoring Security Headers
@@ -699,7 +699,7 @@ Means you are flying blind. Integrate scanning into every pull request and deplo
 
 OWASP Top 10 is a awareness document, not a compliance checklist. It does not cover all
 Vulnerabilities. Supplement with ASVS (Application Security Verification Standard), threat modeling,
-And regular penetration testing.
+And regular [penetration testing](/glossary/).
 
 ## Summary
 

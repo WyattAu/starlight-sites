@@ -19,7 +19,7 @@ description: "Curves and Surfaces: comprehensive educational content notes with 
 
 ### 5.1 Parametric Curves
 
-A **parametric curve** in $\mathbb{R}^3$ is a $C^1$ function $\mathbf{r} : [a, b] \to \mathbb{R}^3$
+A **parametric curve** in $\mathbb{R}^3$ is a $C^1$ [function](/glossary/) $\mathbf{r} : [a, b] \to \mathbb{R}^3$
 Written $\mathbf{r}(t) = (x(t),\, y(t),\, z(t))$.
 
 **Definition.** The **arc length** of $\mathbf{r}$ over $[a, b]$ is
@@ -33,8 +33,8 @@ $s(t) = \int_a^t \lVert \mathbf{r}'(\tau) \rVert\, d\tau$ Satisfies
 $\frac{ds}{dt} = \lVert \mathbf{r}'(t) \rVert$ And reparametrising by arc length gives a Unit-speed
 curve: $\lVert \frac{d\mathbf{r}}{ds} \rVert = 1$.
 
-_Proof._ By the Fundamental Theorem of Calculus, $\frac{ds}{dt} = \lVert \mathbf{r}'(t) \rVert$. If
-we reparametrise by $s$ I.e., write $\mathbf{r}(s) = \mathbf{r}(t(s))$ Then by the chain rule
+_Proof._ By the [Fundamental Theorem of Calculus](/glossary/), $\frac{ds}{dt} = \lVert \mathbf{r}'(t) \rVert$. If
+we reparametrise by $s$ I.e., write $\mathbf{r}(s) = \mathbf{r}(t(s))$ Then by the [chain rule](/glossary/)
 $\frac{d\mathbf{r}}{ds} = \mathbf{r}'(t) \cdot \frac{dt}{ds}$ So
 $\lVert \frac{d\mathbf{r}}{ds} \rVert = \lVert \mathbf{r}'(t) \rVert \cdot \left\lvert \frac{dt}{ds} \right\rvert = 1$.
 $\blacksquare$
@@ -87,7 +87,7 @@ $\blacksquare$
 **Definition.** Let $\mathbf{r}(s)$ be a unit-speed curve ($\lVert \mathbf{r}'(s) \rVert = 1$).
 Define:
 
-- **Unit tangent vector:** $\mathbf{T}(s) = \mathbf{r}'(s)$
+- **Unit tangent [vector](/glossary/):** $\mathbf{T}(s) = \mathbf{r}'(s)$
 - **Curvature:** $\kappa(s) = \lVert \mathbf{T}'(s) \rVert = \lVert \mathbf{r}''(s) \rVert$
 - **Principal normal:** $\mathbf{N}(s) = \frac{\mathbf{T}'(s)}{\lVert \mathbf{T}'(s) \rVert}$ (when
   $\kappa \neq 0$)
@@ -95,7 +95,7 @@ Define:
 - **Torsion:** $\tau(s) = -\mathbf{B}'(s) \cdot \mathbf{N}(s)$
 
 The vectors $\mathbf{T}$, $\mathbf{N}$, $\mathbf{B}$ form the **Frenet--Serret frame**, an
-orthonormal Basis that moves with the curve.
+orthonormal [Basis](/glossary/) that moves with the curve.
 
 **Theorem 5.2 (Frenet--Serret Formulas).**
 
@@ -217,7 +217,7 @@ $$
 _Derivation._ Partition $D$ into small rectangles $D_{ij}$ of area $\Delta u\, \Delta v$. The image
 $\mathbf{r}(D_{ij})$ is approximately a parallelogram spanned by $\mathbf{r}_u\, \Delta u$ and
 $\mathbf{r}_v\, \Delta v$ With area
-$\lVert \mathbf{r}_u \times \mathbf{r}_v \rVert\, \Delta u\, \Delta v$. Summing and taking the limit
+$\lVert \mathbf{r}_u \times \mathbf{r}_v \rVert\, \Delta u\, \Delta v$. Summing and taking the [limit](/glossary/)
 gives the formula. $\blacksquare$
 
 **Problem.** Find the surface area of the part of the paraboloid $z = x^2 + y^2$ that lies below The
@@ -261,7 +261,7 @@ $\blacksquare$
 
 ### 5.5 Surface Integrals
 
-**Definition (Scalar surface integral).** The integral of a scalar function $f$ over a parametric
+**Definition (Scalar surface [integral](/glossary/)).** The integral of a scalar function $f$ over a parametric
 Surface $S$ is
 
 $$
@@ -284,7 +284,7 @@ and $S$ is the hemisphere $x^2 + y^2 + z^2 = 4$, $z \geq 0$ With Upward orientat
 <details>
 <summary>Solution</summary>
 
-Use the divergence theorem on the closed hemisphere plus the disk at $z = 0$. Let $E$ be the solid
+Use the [divergence](/glossary/) theorem on the closed hemisphere plus the disk at $z = 0$. Let $E$ be the solid
 hemisphere. Then:
 
 $$
@@ -355,7 +355,7 @@ $\blacksquare$
 ### 5.6 Common Pitfalls
 
 :::caution
-- **Parameterisation domain.** Always verify that the parameterisation covers the entire surface and
+- **Parameterisation [domain](/glossary/).** Always verify that the parameterisation covers the entire surface and
   that the map is one-to-one (except possibly on the boundary).
 - **Normal orientation.** The cross product $\mathbf{r}_u \times \mathbf{r}_v$ determines the
   orientation. Swapping the order changes the sign of the flux integral.

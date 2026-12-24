@@ -187,7 +187,7 @@ flowchart LR
 
 | Event      | Description                                           |
 | ---------- | ----------------------------------------------------- |
-| Creation   | Private key generated, CSR created, submitted to CA   |
+| Creation   | [Private key](/glossary/) generated, CSR created, submitted to CA   |
 | Issuance   | CA validates domain, signs certificate, returns chain |
 | Deployment | Certificate and chain installed on server             |
 | Rotation   | Old certificate replaced with new one before expiry   |
@@ -421,7 +421,7 @@ add_header Strict-Transport-Security "max-age=31536000; includeSubDomains; prelo
 ## Forward Secrecy
 
 Forward secrecy ensures that compromising the server's private key does not allow decryption of past
-Sessions. Each session uses a unique ephemeral key exchange.
+Sessions. Each session uses a unique ephemeral [key exchange](/glossary/).
 
 <div class="table-wrap">
 
@@ -482,7 +482,7 @@ ssl_early_data on;
 
 :::caution
 0-RTT for idempotent, safe-to-replay requests (e.g., GET requests, non-critical analytics). Never
-Use 0-RTT for authentication, payment, or state-changing requests.
+Use 0-RTT for [authentication](/glossary/), payment, or state-changing requests.
 
 ## Mutual TLS (mTLS)
 
@@ -539,7 +539,7 @@ curl -s "https://crt.sh/?q=example.com&amp;output=json" | python3 -m json.tool
 
 ### HPKP (Deprecated)
 
-HTTP Public Key Pinning (HPKP) was a mechanism to pin specific public keys for a domain. It has been
+HTTP [Public Key](/glossary/) Pinning (HPKP) was a mechanism to pin specific public keys for a domain. It has been
 **removed** from all major browsers due to the risk of misconfiguration (which could permanently
 Block access to a site):
 
@@ -604,7 +604,7 @@ curl "https://api.ssllabs.com/api/v3/analyze?host=example.com&amp;publish=off&am
 
 **Why it matters:** TLS protects every HTTPS connection, from online banking to email. Understanding certificate management, the ACME protocol, and common configuration mistakes is essential for securing web services.
 
-**The key insight:** Let's Encrypt made TLS free and automated, the ACME protocol handles domain verification, certificate issuance, and renewal without manual intervention, making encryption the default for the web.
+**The key insight:** Let's Encrypt made TLS free and automated, the ACME protocol handles domain verification, certificate issuance, and renewal without manual intervention, making [encryption](/glossary/) the default for the web.
 
 ## Common Pitfalls
 
@@ -658,7 +658,7 @@ openssl x509 -in cert.pem -noout -text | grep -A1 "Subject Alternative Name"
 ### Disabling TLS 1.0/1.1 Too Early
 
 While TLS 1.0 and 1.1 are deprecated (RFC 8996), some legacy clients still require them. Disable
-them only after auditing client requirements. PCI DSS 3.2.1 mandated disabling TLS 1.0 by June 2018
+them only after auditing client requirements. [PCI DSS](/glossary/) 3.2.1 mandated disabling TLS 1.0 by June 2018
 and TLS 1.1 by June 2019.
 
 ## Summary

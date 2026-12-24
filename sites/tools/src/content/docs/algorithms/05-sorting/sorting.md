@@ -98,7 +98,7 @@ Flash memory with limited write cycles).
 
 ### Insertion Sort
 
-Build the sorted array one element at a time by inserting each element into its correct position.
+[Build](/glossary/) the sorted array one element at a time by inserting each element into its correct position.
 
 ```python
 def insertion_sort(arr):
@@ -119,7 +119,7 @@ def insertion_sort(arr):
 ```
 
 :::note
-This is why it is used as the base case in merge sort and quicksort implementations, and why TimSort
+This is why it is used as the base case in [merge](/glossary/) sort and quicksort implementations, and why TimSort
 (the default in Python, Java, and Rust) uses insertion sort for small runs.
 
 ### Merge Sort
@@ -607,7 +607,7 @@ def quickselect(arr, k):
 
 A deterministic quicksort that picks the first element as pivot degrades to $O(n^2)$ on
 Already-sorted or reverse-sorted input. This is exploitable: an attacker who can control the sort
-Input can cause a denial of service by triggering worst-case behaviour. Always use randomised pivot
+Input can cause a denial of [service](/glossary/) by triggering worst-case behaviour. Always use randomised pivot
 Selection or introsort.
 
 ### 2. Assuming All Sorts Are Stable
@@ -777,7 +777,7 @@ the left side of the pivot may pass over an equal element on the right side.
 
 ## Sorting Network Lower Bounds
 
-A sorting network is a fixed sequence of compare-and-swap operations that sorts any input. The depth
+A sorting [network](/glossary/) is a fixed sequence of compare-and-swap operations that sorts any input. The depth
 of a sorting network is the minimum number of parallel steps needed. Known bounds:
 
 <div class="table-wrap">

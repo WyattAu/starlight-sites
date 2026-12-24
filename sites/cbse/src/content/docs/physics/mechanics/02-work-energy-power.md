@@ -16,7 +16,7 @@ description: "Study notes for Work energy power with worked examples, practice p
 
 ## Work energy power
 
-Study notes for CBSE Class 12 physics - Work energy power.
+Study notes for CBSE [Class 12](/glossary/) physics - Work energy power.
 
 ## Key Concepts
 

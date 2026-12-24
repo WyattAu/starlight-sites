@@ -24,7 +24,7 @@ categories:
 
 :::note[Coming from Python or another scripting language? Start here]
 Read **[Before You Begin: Reading the C++ in These Courses](/before-you-begin/)**
-first. It builds compilation, static types, references versus values, and the
+first. It builds [compilation](/glossary/), static types, references versus values, and the
 STL from a Python starting point -- the assumptions every C++ listing on the
 numerical courses makes.
 :::
@@ -103,7 +103,7 @@ C++ has one of the most expressive type systems in any programming language. Und
 
 - Type System Overview, type categories, cv-qualifiers, and type deduction
 - Data Layout, size, alignment, padding, and memory representation
-- [Pointers, References, and Views](/types/2_pointers_references_views/), raw pointers, smart pointers, references, and std::string_view
+- [Pointers, References, and Views](/types/2_pointers_references_views/), raw pointers, smart pointers, references, and std::[string](/glossary/)_view
 - [Initialization and Lifetime](/types/3_initialization_and_lifetime/), construction, destruction, lifetime rules, and undefined behaviour
 
 ### Practice and Review
@@ -113,9 +113,9 @@ C++ has one of the most expressive type systems in any programming language. Und
 
 ### Key Concepts
 
-**Value categories** determine how expressions are evaluated. C++ distinguishes between lvalues (named objects you can take the address of), rvalues (temporary objects), and prvalues (pure rvalues). Understanding move semantics, which transfer resources from one object to another without copying, is essential for writing efficient C++ code.
+**Value categories** determine how expressions are evaluated. C++ distinguishes between lvalues (named objects you can take the address of), rvalues (temporary objects), and prvalues (pure rvalues). Understanding [move semantics](/glossary/), which transfer resources from one [object](/glossary/) to another without copying, is essential for writing efficient C++ code.
 
-**Smart pointers** replace raw pointers for most use cases. `std::unique_ptr` provides exclusive ownership with zero overhead. `std::shared_ptr` provides shared ownership with reference counting. Raw pointers should only be used for non-owning observation.
+**Smart pointers** replace raw pointers for most use cases. `std::unique_ptr` provides exclusive ownership with zero overhead. `std::shared_ptr` provides shared ownership with [reference](/glossary/) counting. Raw pointers should only be used for non-owning observation.
 
 **References** are aliases for existing objects. They cannot be null, cannot be reseated, and must be initialized. Use references when you want to communicate "this parameter is required and will not be null."
 
@@ -123,7 +123,7 @@ C++ has one of the most expressive type systems in any programming language. Und
 
 ## Resource Management
 
-C++ uses RAII (Resource Acquisition Is Initialization) as its primary resource management idiom. Resources, memory, file handles, network connections, locks, are acquired in constructors and released in destructors. This makes resource management automatic and exception-safe.
+C++ uses [RAII (Resource Acquisition Is Initialization)](/glossary/) as its primary resource management idiom. Resources, memory, file handles, network connections, locks, are acquired in constructors and released in destructors. This makes resource management automatic and [exception](/glossary/)-safe.
 
 ### Topic Notes
 
@@ -133,17 +133,17 @@ C++ uses RAII (Resource Acquisition Is Initialization) as its primary resource m
 
 ### Key Concepts
 
-**Move semantics** allow you to transfer resources from one object to another without copying. When you move a `std::vector`the new vector takes ownership of the underlying array, and the old vector becomes empty. This is a constant-time operation regardless of the vector's size.
+**Move semantics** allow you to transfer resources from one object to another without copying. When you move a `std::vector`the new [vector](/glossary/) takes ownership of the underlying [array](/glossary/), and the old vector becomes empty. This is a constant-time operation regardless of the vector's size.
 
-**Rule of Five**: if your class manages a resource, you should define (or delete) the destructor, copy constructor, copy assignment operator, move constructor, and move assignment operator. Violating this rule leads to subtle bugs with resource management.
+**Rule of Five**: if your [class](/glossary/) manages a resource, you should define (or delete) the [destructor](/glossary/), copy [constructor](/glossary/), copy assignment operator, move constructor, and move assignment operator. Violating this rule leads to subtle bugs with resource management.
 
-**RAII** is the single most important idiom in C++. If you acquire a resource in a constructor and release it in the destructor, the compiler guarantees cleanup, even when exceptions are thrown. This eliminates entire categories of memory leaks, file handle leaks, and lock leaks.
+**RAII** is the single most important idiom in C++. If you acquire a resource in a constructor and release it in the destructor, the [compiler](/glossary/) guarantees cleanup, even when exceptions are thrown. This eliminates entire categories of memory leaks, file handle leaks, and lock leaks.
 
 ---
 
 ## Object-Oriented Programming
 
-C++ supports object-oriented programming through classes, inheritance, and polymorphism. Unlike languages with garbage collection, C++ requires you to understand object lifetime, virtual dispatch, and the cost of abstraction.
+C++ supports object-oriented programming through classes, [inheritance](/glossary/), and [polymorphism](/glossary/). Unlike languages with garbage collection, C++ requires you to understand object lifetime, virtual dispatch, and the cost of [abstraction](/glossary/).
 
 ### Topic Notes
 
@@ -157,7 +157,7 @@ C++ supports object-oriented programming through classes, inheritance, and polym
 
 ### Key Concepts
 
-**Virtual functions** enable runtime polymorphism. When you call a virtual function through a base class pointer or reference, the program determines which implementation to call at runtime using the vtable. This has a small performance cost, one pointer indirection, but enables powerful design patterns like the strategy pattern and the template method pattern.
+**Virtual functions** enable runtime polymorphism. When you call a [virtual function](/glossary/) through a base class [pointer](/glossary/) or reference, the program determines which implementation to call at runtime using the vtable. This has a small performance cost, one pointer indirection, but enables powerful design patterns like the strategy pattern and the template method pattern.
 
 **Inheritance** models "is-a" relationships. A `Dog` is an `Animal`. Prefer composition over inheritance unless the relationship is genuinely taxonomic. Inheritance creates tight coupling and makes refactoring harder.
 
@@ -172,9 +172,9 @@ Templates are C++'s mechanism for generic programming and compile-time computati
 ### Topic Notes
 
 - [Templates Overview](/templates_and_metaprogramming/), generic programming and compile-time computation
-- [Generic Programming](/templates_and_metaprogramming/1_generic_programming/), function templates, class templates, and template argument deduction
+- [Generic Programming](/templates_and_metaprogramming/1_generic_programming/), [function](/glossary/) templates, class templates, and template argument deduction
 - [Concepts and Constraints](/templates_and_metaprogramming/2_concepts_and_constraints/), C++20 concepts, requires clauses, and constrained templates
-- [Compile-Time Computation](/templates_and_metaprogramming/3_compile_time_computation/), constexpr, consteval, and template metaprogramming
+- [Compile-Time Computation](/templates_and_metaprogramming/3_compile_time_computation/), [constexpr](/glossary/), consteval, and template metaprogramming
 
 ### Practice and Review
 
@@ -238,13 +238,13 @@ Functions are the building blocks of C++ programs. Understanding function design
 ### Topic Notes
 
 - Function Architecture Overview, function design principles and patterns
-- Parameter passing, by value, by reference, by const reference, and by rvalue reference
+- Parameter passing, by value, by reference, by [const](/glossary/) reference, and by [rvalue reference](/glossary/)
 - [Overload Resolution](/function_architecture/1_function_mechanics/overload_resolution/), how the compiler selects among overloaded functions
 - Lambda expressions, anonymous functions, captures, and generic lambdas
 
 ### Key Concepts
 
-**Pass by const reference** is the default for large objects. It avoids copying while preventing modification. Pass by value for small, cheap-to-copy types (int, double, pointers). Pass by non-const reference when the function needs to modify the argument.
+**Pass by const reference** is the default for large objects. It avoids copying while preventing modification. [Pass by value](/glossary/) for small, cheap-to-copy types (int, [double](/glossary/), pointers). Pass by non-const reference when the function needs to modify the argument.
 
 **Lambdas** are anonymous functions that can capture variables from their surrounding scope. They are used extensively with standard library algorithms, callbacks, and closures. Generic lambdas (with `auto` parameters) allow you to write templates without the template syntax.
 
@@ -257,7 +257,7 @@ C++ uses a compilation model based on translation units, headers, and object fil
 ### Topic Notes
 
 - Compilation Model Overview, translation units, linkage, and the build process
-- Header files and inclusion, include guards, forward declarations, and the preprocessor
+- Header files and inclusion, include guards, forward declarations, and the [preprocessor](/glossary/)
 - Linkage, internal and external linkage, anonymous namespaces, and ODR
 - [Preprocessing and AST Generation, and Object Code](/compilation_model/1_translation/preprocessing_ast_object/), the stages that turn source text into an AST and object files
 

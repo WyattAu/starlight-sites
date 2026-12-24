@@ -52,13 +52,13 @@ one store to another. The total energy in a closed system remains constant.
 
 ### 1.2 Kinetic and Potential Energy
 
-**Kinetic energy:**
+**[Kinetic energy](/glossary/):**
 
 $$
 E_k = \frac{1}{2}mv^2
 $$
 
-where $m$ is mass (kg) and $v$ is velocity (m/s).
+where $m$ is [mass](/glossary/) (kg) and $v$ is velocity (m/s).
 
 **Gravitational potential energy:**
 
@@ -93,7 +93,7 @@ surroundings.
 
 ### 1.4 Power and Work Done
 
-**Work done:** When a force moves an object, work is done.
+**Work done:** When a [force](/glossary/) moves an object, work is done.
 
 $$
 W = Fs
@@ -276,7 +276,7 @@ changes, reducing the force on the occupant.
 
 - **Amplitude ($A$):** Maximum displacement from the rest position (m).
 - **Wavelength ($\lambda$):** Distance between two consecutive identical points (m).
-- **Frequency ($f$):** Number of waves passing a point per second (Hz).
+- **[Frequency](/glossary/) ($f$):** Number of waves passing a point per second (Hz).
 - **Period ($T$):** Time for one complete wave (s). $T = \frac{1}{f}$.
 
 **Wave speed equation:**
@@ -308,7 +308,7 @@ cells and cause cancer.
 
 ### 3.4 Reflection and Refraction
 
-**Reflection:** Angle of incidence equals angle of reflection. $\theta_i = \theta_r$.
+**[Reflection](/glossary/):** [Angle](/glossary/) of incidence equals angle of reflection. $\theta_i = \theta_r$.
 
 **Refraction:** Light changes speed when entering a different medium, causing it to change
 direction.
@@ -444,7 +444,7 @@ is resistance ($\Omega$), $t$ is time (s), $Q$ is charge (C).
 
 - Magnetic materials: iron, steel, nickel, cobalt.
 - A magnet has two poles: **north** and **south**. Like poles repel; unlike poles attract.
-- **Magnetic field lines** run from north to south. Closer lines indicate a stronger field.
+- **[Magnetic field](/glossary/) lines** run from north to south. Closer lines indicate a stronger field.
 - A compass needle points towards magnetic north because the Earth itself acts as a giant magnet.
 
 ### 5.2 Electromagnets
@@ -562,13 +562,13 @@ $$
 
 ### 7.1 Atomic Structure and Radiation
 
-An unstable nucleus decays by emitting radiation to become more stable.
+An unstable [nucleus](/glossary/) decays by emitting radiation to become more stable.
 
 <div class="table-wrap">
 
 | Radiation        | Symbol               | Penetration | Ionising power | Stopped by                     |
 | ---------------- | -------------------- | ----------- | -------------- | ------------------------------ |
-| Alpha ($\alpha$) | $^4_2\text{He}$      | Very low    | High           | A few cm of air or paper       |
+| Alpha ($\alpha$) | $^4_2\text{He}$      | Very low    | High           | A few cm of air or [paper](/glossary/)       |
 | Beta ($\beta$)   | $^0_{-1}\text{e}$    | Moderate    | Moderate       | A few mm of aluminium          |
 | Gamma ($\gamma$) | Electromagnetic wave | Very high   | Low            | Several cm of lead or concrete |
 
@@ -669,8 +669,8 @@ square law), and shielding.
 | Potential difference           | $V = IR$                            | V      |
 | Electrical power               | $P = IV = I^2R = \frac{V^2}{R}$     | W      |
 | Electrical energy              | $E = Pt = QV$                       | J      |
-| Transformer ratio              | $\frac{V_p}{V_s} = \frac{n_p}{n_s}$ |,      |
-| Density                        | $\rho = \frac{m}{V}$                | kg/m³  |
+| Transformer [ratio](/glossary/)              | $\frac{V_p}{V_s} = \frac{n_p}{n_s}$ |,      |
+| [Density](/glossary/)                        | $\rho = \frac{m}{V}$                | kg/m³  |
 | Pressure                       | $p = \frac{F}{A}$                   | Pa     |
 | Gas law (Boyle)                | $p_1V_1 = p_2V_2$                   |,      |
 
@@ -704,7 +704,7 @@ square law), and shielding.
    marker.
 
 5. **Read graph questions carefully.** Identify the axes and units first. For V-I characteristics,
-   remember that the gradient gives resistance only for a straight-line graph. For curved graphs,
+   remember that the [gradient](/glossary/) gives resistance only for a straight-line graph. For curved graphs,
    the resistance at a point is given by $R = V/I$ at that point, not the gradient.
 
 6. **Distinguish between scalar and vector quantities.** Speed is scalar; velocity is vector.
@@ -744,7 +744,7 @@ square law), and shielding.
    poorly penetrating (stopped by paper). Beta is lighter, faster, moderately ionising, and
    moderately penetrating (stopped by aluminium).
 4. **Drawing current the wrong way in circuits.** Conventional current flows from positive to
-   negative (the long line on a cell symbol).
+   negative (the long line on a [cell](/glossary/) symbol).
 5. **Assuming the gradient of a V-I graph always equals resistance.** For a filament lamp,
    resistance = $V/I$ at a point, not the gradient.
 6. **Forgetting that temperature must be in kelvin for gas calculations.** $0^\circ C = 273 K$.
@@ -757,7 +757,7 @@ square law), and shielding.
 ### Example 1: Kinetic Energy Calculation
 
 **Problem:** A car of mass 1200 kg is travelling at 20 m/s. Calculate its kinetic energy. If the
-driver brakes and the car stops in 40 m, calculate the average braking force. **Solution:** Ek = 0.5
+driver brakes and the car stops in 40 m, calculate the [average](/glossary/) braking force. **[Solution](/glossary/):** Ek = 0.5
 x 1200 x 20^2 = 240,000 J = 240 kJ. Using work-energy: W = F x s = Ek, so F = 240,000 / 40 = 6000 N.
 
 ### Example 2: Transformer Calculation

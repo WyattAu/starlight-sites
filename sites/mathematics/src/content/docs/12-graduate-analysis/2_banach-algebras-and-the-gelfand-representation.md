@@ -18,7 +18,7 @@ description: "Banach algebras, characters and the Gelfand transform, the commuta
 The Gelfand representation is the theorem that turns algebra into analysis: a
 commutative Banach $*$-algebra with the right norm condition is *isomorphic to
 an algebra of continuous functions* on a compact space it builds out of its own
-characters. Spectrum becomes the range of a function; invertibility becomes
+characters. Spectrum becomes the range of a [function](/glossary/); invertibility becomes
 non-vanishing; and the spectral theorem's functional calculus, proved
 [by hand on the spectral theory page](/12-graduate-analysis/spectral-theory-of-self-adjoint-operators/),
 becomes a corollary of the isomorphism.
@@ -41,7 +41,7 @@ elements to functions on that space is an isomorphism.
 The pay-off is a method. To prove something about an algebra element, transport
 the question to functions on the character space, use whatever analysis $C(X)$
 offers, and transport back. The spectral radius formula
-$\rho(x) = \lim \|x^n\|^{1/n}$; whose limit one must first prove *exists*; is
+$\rho(x) = \lim \|x^n\|^{1/n}$; whose [limit](/glossary/) one must first prove *exists*; is
 the identity's first corollary, and the spectrum's non-emptiness is its first
 success: a Banach algebra element always has non-empty spectrum, which is false
 for general linear operators and is the analytic fact behind every existence
@@ -63,7 +63,7 @@ $\sigma(x) \neq \emptyset$, it is compact, and
 $\max_{\lambda \in \sigma(x)} |\lambda| = \rho(x) := \lim_{n\to\infty} \|x^n\|^{1/n}$.
 
 *Proof.* Invertibility is open: if $a$ is invertible and $\|h\| < 1/\|a^{-1}\|$, then $a + h = a(e + a^{-1}h)$ with $\|a^{-1}h\| < 1$, and the
-Neumann series $\sum_k (-a^{-1}h)^k$ converges to $(e + a^{-1}h)^{-1}$; so $a+h$
+Neumann [series](/glossary/) $\sum_k (-a^{-1}h)^k$ converges to $(e + a^{-1}h)^{-1}$; so $a+h$
 is invertible, and $\sigma(x)$ is closed. The bound $|\lambda| \leq \|x\|$ for
 $\lambda \in \sigma(x)$ follows from the Neumann series at $\lambda$ with
 $|\lambda| > \|x\|$: then $\|x/\lambda\| < 1$ makes $x/\lambda - e$ invertible.
@@ -83,9 +83,9 @@ makes the resolvent a holomorphic $\mathcal{A}$-valued function, and
 Cauchy's theorem applied on a large circle gives
 $\|(x-\lambda)^{-1}\| \leq C/|\lambda|$; but expanding
 $(x-\lambda)^{-1} = -\sum_n x^n/\lambda^{n+1}$ for $|\lambda| > \rho(x)$ and
-matching coefficients against Cauchy's integral for $x^n$ gives
+matching coefficients against Cauchy's [integral](/glossary/) for $x^n$ gives
 $\limsup \|x^n\|^{1/n} \leq |\lambda|$ for *every* $\lambda \notin \sigma(x)$,
-so $\limsup \leq \rho$; the reverse inequality is $\|x^n\| \geq \rho(x)^n$ from
+so $\limsup \leq \rho$; the reverse [inequality](/glossary/) is $\|x^n\| \geq \rho(x)^n$ from
 submultiplicativity applied at each factor, so the limit exists and equals
 $\rho(x)$. If $\sigma(x)$ were empty, $\rho(x)$ would be undefined; but the
 formula shows $\rho(x) \geq 0$ always, and for $x \neq 0$ the Neumann series at
@@ -102,12 +102,12 @@ theorem after this one reuses one of those four moves.
 **Definition.** A **character** of a commutative Banach algebra is a nonzero
 algebra homomorphism $\chi : \mathcal{A} \to \mathbb{C}$. The set
 $\Sigma(\mathcal{A})$ of characters is the **character space** (maximal ideal
-space), with the weak-* topology.
+space), with the weak-* [topology](/glossary/).
 
 **Proposition.** Every character is continuous with norm exactly 1, and
 $\lambda \in \sigma(x)$ iff $\lambda = \chi(x)$ for some character $\chi$.
 
-*Proof.* For continuity: $\chi$ is a linear functional with
+*Proof.* For [continuity](/glossary/): $\chi$ is a linear functional with
 $\ker\chi$ a maximal ideal; maximal because $\mathcal{A}/\ker\chi \cong \mathbb{C}$ is a field, and maximal ideals are closed in a Banach algebra
 (closure of a proper ideal is proper, since invertibility is open). A closed
 maximal ideal in a Banach space is the kernel of a continuous functional, and
@@ -134,7 +134,7 @@ formula above, and its kernel is the intersection of all maximal ideals, the
 *Proof.* $\|\Gamma(x)\|_\infty = \rho(x)$ from the character formula for the
 spectrum, and $\|\Gamma(x)\|_\infty \leq \|x\|$ gives
 $\rho(x^n) \leq \|x^n\|$; submultiplicativity gives
-$\|x^n\| \geq \rho(x)^n$... The clean statement: the sequence
+$\|x^n\| \geq \rho(x)^n$... The clean statement: the [sequence](/glossary/)
 $\|x^n\|^{1/n}$ converges because Fekete's subadditive-limit lemma applies -
 $\|x^{m+n}\| \leq \|x^m\|\|x^n\|$ makes $\log\|x^n\|$ subadditive; and its
 value is $\rho(x)$ by the character formula, since
@@ -210,8 +210,8 @@ $\pi$ with $\pi(g) \neq I$.
 positive-definite functions form a convex cone closed under translation; for
 $g \neq e$ a translation-invariant argument (Urysohn on a neighbourhood
 avoiding $g$) produces a positive-definite $f$ with $f(e) = 1$ and $f(g) \neq f(e)$. The GNS construction; build the Hilbert space from $f$ by
-quotienting the group algebra by the null space of its inner product; yields a
-cyclic unitary representation $\pi_f$ with a cyclic vector $v$ satisfying
+quotienting the group algebra by the [null space](/glossary/) of its inner product; yields a
+cyclic unitary representation $\pi_f$ with a cyclic [vector](/glossary/) $v$ satisfying
 $f(h) = \langle \pi_f(h)v, v\rangle$. Irreducibility is then obtained by
 Zorn's lemma on extensions: any non-irreducible $\pi_f$ has a proper invariant
 subspace whose orthogonal complement supports a sub-representation, and

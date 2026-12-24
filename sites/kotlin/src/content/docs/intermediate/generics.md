@@ -41,7 +41,7 @@ fun <T : Comparable<T>> maxOf(a: T, b: T): T = if (a > b) a else b
 ## Variance
 
 Variance describes how subtyping relationships between generic type arguments compose with the
-Container type. Kotlin uses **declaration-site variance** with `in` and `out` modifiers.
+Container type. [Kotlin](/glossary/) uses **declaration-site variance** with `in` and `out` modifiers.
 
 ### Invariance
 
@@ -213,7 +213,7 @@ println(isType<String>("hello"))  // true
 println(isType<Int>("hello"))     // false
 ```
 
-The `reified` modifier requires the function to be `inline`. The compiler substitutes the actual
+The `reified` modifier requires the [function](/glossary/) to be `inline`. The compiler substitutes the actual
 Type argument at each call site, making the type available at runtime.
 
 ### Common Reified Use Cases
@@ -286,7 +286,7 @@ at runtime in Kotlin.
 
 **Variance is about subtyping relationships:** Imagine a box of animals. Can you put a Dog box where an Animal box is expected? Covariance (out) says yes, a Producer<Dog> is a Producer<Animal>. Contravariance (in) says the opposite, a Consumer<Animal> can consume Dogs. Invariance says no conversion is safe.
 
-**Why it matters:** Variance determines how generic types relate to each other in inheritance hierarchies. Getting it wrong causes compile errors or, worse, runtime ClassCastExceptions. Kotlin's declaration-site variance (using `in`/`out` on the class) is cleaner than Java's use-site variance.
+**Why it matters:** Variance determines how generic types relate to each other in [inheritance](/glossary/) hierarchies. Getting it wrong causes compile errors or, worse, runtime ClassCastExceptions. Kotlin's declaration-site variance (using `in`/`out` on the class) is cleaner than Java's use-site variance.
 
 **The key insight:** Reified type parameters work because inline functions are expanded at compile time, the actual type is substituted at each call site, making runtime type information available.
 
@@ -302,7 +302,7 @@ at runtime in Kotlin.
 - \*\* Storing reified type parameters in collections. Since reified works through inline expansion,
   you cannot store a type parameter for later use. The type information is only available at the
   call site during compilation.
-- \*_ Using `List<_>` and then trying to add elements. Star projection makes the list effectively
+- \*_ Using `List<_>` and then trying to add elements. Star projection makes the [list](/glossary/) effectively
   read-only for generic types.
 
 ## Summary

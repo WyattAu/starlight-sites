@@ -19,17 +19,17 @@ description: "The Pomodoro Technique breaks work into 25-minute focused interval
 
 ### The Pomodoro Technique
 
-The Pomodoro Technique breaks work into 25-minute focused intervals (pomodoros) separated by
+The [Pomodoro Technique](/glossary/) breaks work into 25-minute focused intervals (pomodoros) separated by
 5-minute breaks, with a longer 15–30 minute break every 4 pomodoros. This structure:
 
 1. Creates a sense of urgency. 25 minutes is short enough to maintain focus
 2. Prevents burnout. Regular breaks maintain cognitive performance
 3. Makes work measurable. You can count pomodoros to estimate task size
-4. Reduces context switching. Commit to one task per pomodoro
+4. Reduces context switching. [Commit](/glossary/) to one task per pomodoro
 
 **Implementation for developers:**
 
-- Use a terminal timer: `pomotodo`, `tomato` or `tmux` timer plugin
+- Use a [terminal](/glossary/) timer: `pomotodo`, `tomato` or `tmux` timer plugin
 - During a pomodoro: code, debug, write tests, read documentation. One task.
 - During a break: stand up, stretch, look away from the screen. Do not context-switch to a different
   task.
@@ -37,8 +37,8 @@ The Pomodoro Technique breaks work into 25-minute focused intervals (pomodoros) 
 
 ### Time Blocking
 
-Time blocking assigns specific time slots to specific tasks. This prevents the reactive mode where
-you spend the entire day responding to Slack messages and pull request reviews.
+[Time blocking](/glossary/) assigns specific time slots to specific tasks. This prevents the reactive mode where
+you spend the entire day responding to Slack messages and [pull](/glossary/) request reviews.
 
 **Daily template for a systems engineer:**
 
@@ -47,8 +47,8 @@ you spend the entire day responding to Slack messages and pull request reviews.
 | Time Block  | Activity                              | Duration |
 | ----------- | ------------------------------------- | -------- |
 | 8:00–9:00   | Planning, email, Slack triage         | 60 min   |
-| 9:00–11:30  | Deep work (coding, debugging, design) | 150 min  |
-| 11:30–12:00 | Code review, team communication       | 30 min   |
+| 9:00–11:30  | [Deep work](/glossary/) (coding, debugging, design) | 150 min  |
+| 11:30–12:00 | [Code review](/glossary/), team communication       | 30 min   |
 | 12:00–13:00 | Lunch                                 | 60 min   |
 | 13:00–15:00 | Deep work (continued)                 | 120 min  |
 | 15:00–15:30 | Break, walk                           | 30 min   |
@@ -65,7 +65,7 @@ Distraction-free concentration, is the most valuable skill for a knowledge worke
 
 1. Schedule deep work blocks in advance. Treat them as non-negotiable appointments.
 2. Eliminate all notifications during deep work. Phone on silent, notification-free desktop.
-3. Work in a consistent environment (same desk, same time) to build a ritual.
+3. Work in a consistent environment (same desk, same time) to [build](/glossary/) a ritual.
 4. Have a clear objective for each deep work session (not just "work on the project").
 5. Track deep work hours weekly. Aim for 3–4 hours per day minimum.
 
@@ -85,7 +85,7 @@ Distraction-free concentration, is the most valuable skill for a knowledge worke
 ### Zettelkasten
 
 The Zettelkasten (slip-box) method, developed by sociologist Niklas Luhmann, organizes knowledge as
-A network of atomic notes:
+A [network](/glossary/) of atomic notes:
 
 1. **Literature notes:** Brief summaries of what you read (one per source).
 2. **Permanent notes:** Atomic ideas written in your own words, each with a unique identifier.
@@ -179,7 +179,7 @@ Deliberate practice for software engineering means:
    designing REST APIs).
 2. **Break the skill into components** and practice each component individually.
 3. **Get immediate feedback**. Use linters, type checkers, code review, and benchmarks.
-4. **Push beyond your comfort zone**. Attempt problems slightly harder than your current ability.
+4. **[Push](/glossary/) beyond your comfort zone**. Attempt problems slightly harder than your current ability.
 5. **Maintain focused practice sessions**. 60–90 minutes of concentrated effort is more effective
    than 4 hours of distracted work.
 
@@ -198,7 +198,7 @@ Deliberate practice for software engineering means:
 
 ### README-First Development
 
-Write the README before writing the code. The README defines:
+Write the [README](/glossary/) before writing the code. The README defines:
 
 1. What the project does (one paragraph)
 2. Why it exists (problem statement)
@@ -249,7 +249,7 @@ Members understand why the system is designed the way it is.
 A runbook documents operational procedures for common and critical tasks:
 
 - How to deploy the application
-- How to roll back a deployment
+- How to roll back a [deployment](/glossary/)
 - How to respond to an alert (e.g., "database connection pool exhausted")
 - How to scale the system up or down
 - How to recover from a disaster
@@ -413,7 +413,7 @@ For periods when you need maximum focus:
 
 For systems engineering, key papers to read:
 
-- Google's "Borg, Omega, and Kubernetes" papers
+- Google's "Borg, Omega, and [Kubernetes](/glossary/)" papers
 - Amazon's "Dynamo" paper
 - Raft consensus paper (Ongaro and Ousterhout)
 - MapReduce (Dean and Ghemawat)
@@ -577,7 +577,7 @@ For technical learning, create Anki decks with:
 - **Basic cards:** Front/back for factual recall (command flags, API parameters).
 - **Cloze deletion cards:** "The MESI protocol states: [cache line] is in Modified state when
   [condition]."
-- **Image occlusion cards:** Label diagrams (CPU architecture, network stack, ZFS pool layout).
+- **[Image](/glossary/) occlusion cards:** Label diagrams (CPU architecture, network stack, ZFS pool layout).
 
 **Anki configuration for technical learning:**
 
@@ -593,7 +593,7 @@ Structure your practice sessions:
 1. **Choose a specific skill** (e.g., "writing concurrent Go code").
 2. **Find a problem at the edge of your ability** (not too easy, not impossible).
 3. **Work on it for 60–90 minutes** without distractions.
-4. **Get feedback immediately** (run tests, use a linter, ask a reviewer).
+4. **Get feedback immediately** (run tests, use a [linter](/glossary/), ask a reviewer).
 5. **Reflect on what you learned** (what worked, what didn't, what to practice next).
 
 **Practice resources:**

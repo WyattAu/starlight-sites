@@ -81,7 +81,7 @@ internal/
 
 ### pkg/
 
-Code in `pkg/` is intended for external consumption. Libraries that other projects may import:
+Code in `pkg/` is intended for external consumption. Libraries that other projects may [import](/glossary/):
 
 ```
 pkg/
@@ -117,7 +117,7 @@ require (
 
 ### Package Boundaries
 
-Each package should have a single, clear purpose. Signs a package is too large:
+Each [package](/glossary/) should have a single, clear purpose. Signs a package is too large:
 
 - Multiple unrelated types in the same package
 - Functions that only call other functions within the package
@@ -151,7 +151,7 @@ func NewService(repo Repository) *Service {
 }
 ```
 
-The `Service` accepts a `Repository` interface. Callers provide concrete implementations. The
+The `Service` accepts a `Repository` [interface](/glossary/). Callers provide concrete implementations. The
 Service does not depend on any specific database or storage mechanism.
 
 ## Interface Design
@@ -159,7 +159,7 @@ Service does not depend on any specific database or storage mechanism.
 ### Small Interfaces
 
 The standard library leads by example. `io.Reader`, `io.Writer`, and `fmt.Stringer` each have one
-method:
+[method](/glossary/):
 
 ```go
 type Reader interface {
@@ -228,14 +228,14 @@ func (e *Error) Error() string {
 
 ### Sentinel Errors vs Wrapped Errors
 
-Sentinel errors for expected, checkable conditions:
+[Sentinel errors](/glossary/) for expected, checkable conditions:
 
 ```go
 var ErrNotFound = errors.New("user not found")
 var ErrConflict = errors.New("user already exists")
 ```
 
-Wrapped errors for adding context:
+Wrapped errors for adding [context](/glossary/):
 
 ```go
 func (s *Service) GetUser(ctx context.Context, id string) (*User, error) {
@@ -332,7 +332,7 @@ go mod vendor    # create vendor directory
 go build -mod=vendor  # build using vendored deps
 ```
 
-Vendoring is optional in Go modules. Use it when you need guaranteed offline builds or when working
+Vendoring is optional in [Go modules](/glossary/). Use it when you need guaranteed offline builds or when working
 in restricted network environments.
 
 ## Project Structure Patterns
@@ -552,7 +552,7 @@ go test -tags=integration ./...
    implementation differences. Do not use build tags to include or exclude entire features that
    should be controlled at runtime with configuration.
 
-7. **Not using t.Cleanup in tests.** `defer` in tests only runs when the test function returns.
+7. **Not using t.Cleanup in tests.** `defer` in tests only runs when the test [function](/glossary/) returns.
    `t.Cleanup` runs after the test and all its subtests finish, making it the correct choice for
    resource teardown.
 

@@ -581,7 +581,7 @@ X^2 - 3x + 5 &= 0
 \end{aligned}
 $$
 
-Discriminant: $\Delta = 9 - 20 = -11 < 0$. No real solutions.
+[Discriminant](/glossary/): $\Delta = 9 - 20 = -11 < 0$. No real solutions.
 
 </details>
 <b>If you get this wrong, revise:</b> [Algebraic fractions](#6-simplifying-algebraic-fractions) and [Quadratics](/maths/pure-mathematics/quadratics/)

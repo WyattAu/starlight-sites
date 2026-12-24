@@ -19,7 +19,7 @@ description: 'Measures: comprehensive educational content notes with precise def
 
 ### 2.1 Definition and Properties
 
-A **measure** on a measurable space $(X, \mathcal{F})$ is a function
+A **measure** on a measurable space $(X, \mathcal{F})$ is a [function](/glossary/)
 $\mu : \mathcal{F} \to [0, \infty]$ satisfying:
 
 1. $\mu(\varnothing) = 0$.
@@ -37,7 +37,7 @@ The triple $(X, \mathcal{F}, \mu)$ is called a **measure space**.
 _Proof._ $B = A \cup (B \setminus A)$ is a disjoint union, so
 $\mu(B) = \mu(A) + \mu(B \setminus A) \geq \mu(A)$. $\blacksquare$
 
-**Proposition 2.2 (Countable Subadditivity).** For any sequence ${A_n} \subseteq \mathcal{F}$:
+**Proposition 2.2 (Countable Subadditivity).** For any [sequence](/glossary/) ${A_n} \subseteq \mathcal{F}$:
 
 $$
 \mu\left(\bigcup_{n=1}^{\infty} A_n\right) \leq \sum_{n=1}^{\infty} \mu(A_n)
@@ -47,7 +47,7 @@ _Proof._ Define $B_1 = A_1$ and $B_n = A_n \setminus \bigcup_{k=1}^{n-1} A_k$ fo
 ${B_n}$ are pairwise disjoint with $\bigcup B_n = \bigcup A_n$. By countable additivity and
 monotonicity, $\mu(\bigcup A_n) = \sum \mu(B_n) \leq \sum \mu(A_n)$. $\blacksquare$
 
-**Proposition 2.3 (Continuity from Below).** If $A_1 \subseteq A_2 \subseteq \cdots$, then
+**Proposition 2.3 ([Continuity](/glossary/) from Below).** If $A_1 \subseteq A_2 \subseteq \cdots$, then
 
 $$
 \mu\left(\bigcup_{n=1}^{\infty} A_n\right) = \lim_{n \to \infty} \mu(A_n)
@@ -172,7 +172,7 @@ A measure assigns a "size" to sets in a way that is consistent under subdivision
 
 ### 2.9 Common Mistakes
 
-**Mistake 1: Confusing measures with probability measures**
+**Mistake 1: Confusing measures with [probability](/glossary/) measures**
 A probability measure satisfies $\mu(X) = 1$, but a general measure can take any value in $[0, \infty]$. Not every measure space is a probability space. For example, Lebesgue measure on $\mathbb{R}$ satisfies $m(\mathbb{R}) = \infty$. Always check whether the problem requires a probability measure or a general measure.
 
 **Mistake 2: Assuming countable additivity implies finite additivity**
@@ -184,7 +184,7 @@ A collection of sets closed under finite unions and complements is an algebra, n
 ## Cross-References
 
 - **[Sigma-Algebras and Measurable Spaces](/10-measure-theory/sigma-algebras-and-measurable-spaces/)**: Measures are defined on sigma-algebras, which determine which subsets of a space can be measured.
-- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: The Lebesgue integral is defined using measures and is essential for the convergence theorems of integration theory.
+- **[Lebesgue Integration](/10-measure-theory/lebesgue-integration/)**: The Lebesgue [integral](/glossary/) is defined using measures and is essential for the [convergence](/glossary/) theorems of [integration](/glossary/) theory.
 - **[Riemann Integration](/3-real-analysis/riemann-integration/)**: Lebesgue's criterion characterises Riemann integrability in terms of the measure of the discontinuity set.
 
 - [Quantum Mechanics](https://physics.wyattau.com/5-quantum-mechanics/)

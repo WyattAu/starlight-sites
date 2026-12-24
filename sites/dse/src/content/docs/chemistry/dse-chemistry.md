@@ -24,7 +24,7 @@ The Hong Kong Diploma of Secondary Education (DSE) Chemistry examination assesse
 Knowledge and understanding of chemical principles, their ability to apply chemistry to Real-world
 situations, and their skills in chemical investigation and analysis.
 
-The course is divided into **compulsory topics** (Papers 1A and 1B) and **elective topics** (Paper
+The course is divided into **compulsory topics** (Papers 1A and 1B) and **elective topics** ([Paper](/glossary/)
 2). All candidates must study the compulsory topics and choose ONE elective.
 
 ---
@@ -180,7 +180,7 @@ detailed notes.
 
 </div>
 
-Paper 2 consists of structured questions based on the chosen elective. Each elective carries equal
+[Paper 2](/glossary/) consists of structured questions based on the chosen elective. Each elective carries equal
 Weighting (20% of the total mark).
 
 ---

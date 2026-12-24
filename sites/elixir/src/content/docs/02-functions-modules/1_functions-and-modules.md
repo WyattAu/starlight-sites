@@ -22,7 +22,7 @@ categories:
 ## Named Functions
 
 Named functions are defined inside modules using `def` and `defp`. They are compiled and can be
-called from other modules (for `def`) or only within the defining module (for `defp`).
+called from other modules (for `def`) or only within the defining [module](/glossary/) (for `defp`).
 
 ### def and defp
 
@@ -51,7 +51,7 @@ iex> Math.double(4)
 
 ### Default Arguments
 
-Functions can have default values for parameters. Default arguments are evaluated at compile time:
+Functions can have default values for parameters. [Default arguments](/glossary/) are evaluated at compile time:
 
 ```elixir
 defmodule Greeter do
@@ -75,7 +75,7 @@ iex> Greeter.connect("example.com", 443, "https")
 "https://example.com:443"
 ```
 
-When using default arguments, Elixir generates multiple clause heads. This means the function can be
+When using default arguments, [Elixir](/glossary/) generates multiple clause heads. This means the function can be
 called with different arities. Use `&Greeter.greet/2` (with 2 args) or `&Greeter.greet/1` (with 1
 arg).
 
@@ -212,7 +212,7 @@ map_double = &Enum.map(&1, fn x -> x * 2 end)
 
 ### Capturing Module Functions
 
-The `&Module.function/arity` syntax captures a named function as a function value:
+The `&Module.function/arity` syntax captures a [named function](/glossary/) as a function value:
 
 ```elixir
 # From Enum module
@@ -301,7 +301,7 @@ end
 
 ### Module Attributes
 
-Module attributes are compile-time constants stored in the module:
+Module attributes are [compile-time](/glossary/) constants stored in the module:
 
 ```elixir
 defmodule Config do
@@ -337,14 +337,14 @@ Common module attributes:
 | `@doc`            | Documentation for the next function   |
 | `@doc false`      | Hide function from documentation      |
 | `@spec`           | Typespec for a function               |
-| `@type`           | Type alias                            |
-| `@callback`       | Behaviour callback definition         |
+| `@type`           | Type [alias](/glossary/)                            |
+| `@callback`       | [Behaviour](/glossary/) callback definition         |
 | `@impl`           | Mark behaviour implementation         |
 | `@behaviour`      | Declare a behaviour                   |
 | `@before_compile` | Callback before module is compiled    |
 | `@on_definition`  | Callback on every function definition |
 | `@derive`         | Auto-implement protocol               |
-| `@enforce_keys`   | Enforce keys in struct                |
+| `@enforce_keys`   | Enforce keys in [struct](/glossary/)                |
 
 </div>
 
@@ -590,7 +590,7 @@ Elixir ships with several built-in protocols:
 
 | Protocol       | Purpose               | Key Functions                     |
 | -------------- | --------------------- | --------------------------------- |
-| `Inspect`      | String representation | `inspect/1`                       |
+| `Inspect`      | [String](/glossary/) representation | `inspect/1`                       |
 | `String.Chars` | String conversion     | `to_string/1`                     |
 | `Enumerable`   | Collection operations | `Enum.reduce/3`, `Enum.member?/2` |
 | `List.Chars`   | Charlist conversion   | `to_charlist/1`                   |
@@ -885,7 +885,7 @@ Functions and modules are the organizational backbone of Elixir:
 
 Elixir modules are like toolboxes. Each toolbox has a name, contains specific tools (functions), and some tools are private (defp) so only you can use them inside the box. You can have many toolboxes, and you can combine tools from different toolboxes to build things. The module system gives you namespacing, so you never confuse a hammer from one project with a hammer from another.
 
-Protocols are like electrical outlets. The protocol defines the shape of the outlet (what functions it must provide). Any device (data type) that fits that shape can be plugged in. A List, a Map, and a Tuple can all implement the same protocol, and the code using the protocol does not care which device is plugged in. This is polymorphism without inheritance.
+Protocols are like electrical outlets. The protocol defines the shape of the outlet (what functions it must provide). Any device (data type) that fits that shape can be plugged in. A [List](/glossary/), a Map, and a [Tuple](/glossary/) can all implement the same protocol, and the code using the protocol does not care which device is plugged in. This is polymorphism without inheritance.
 
 ## Common Mistakes
 
@@ -898,5 +898,5 @@ Protocols are like electrical outlets. The protocol defines the shape of the out
 ## Cross-References
 
 - [Basics and Pattern Matching](/01-basics/basics-and-pattern-matching/) - How pattern matching enables multi-clause function dispatch
-- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How GenServer and supervisors use modules to structure concurrent processes
+- [Concurrency and OTP](/03-concurrency/concurrency-otp/) - How [GenServer](/glossary/) and supervisors use modules to structure concurrent processes
 - [Metaprogramming](/04-advanced/metaprogramming/) - How macros extend module functionality at compile time

@@ -663,7 +663,7 @@ Runnable r = () -> System.out.println(captured);  // OK, lambda captures effecti
 
 ## `instanceof` Pattern Matching (Java 16+)
 
-Pattern matching for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
+[Pattern matching](/glossary/) for `instanceof` ([JEP 394](https://openjdk.org/jeps/394), standardized in Java 16)
 Combines the type test, cast, and variable declaration into a single expression.
 
 ```java

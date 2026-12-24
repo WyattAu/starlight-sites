@@ -5,7 +5,7 @@ description: "This section covers inheritance variation evolution concepts, defi
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If Inheritance Variation Evolution feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. If [Inheritance](/glossary/) Variation Evolution feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Inheritance Variation Evolution
 

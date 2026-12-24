@@ -18,7 +18,7 @@ description: 'Normal Subgroups and Quotient Groups: comprehensive educational co
 </script>
 
 :::note[Historical Context]
-The concept of normal subgroups was introduced by Évariste Galois in his 1830 letter to Augustin-Louis Cauchy, written the night before his fatal duel. Galois showed that a polynomial equation is solvable by radicals if and only if its Galois group has a composition series whose factors are all abelian, a result that connected group theory to the ancient problem of solving polynomial equations. The quotient group $G/N$ was formalised later by Camille Jordan (1870) in his *Traité des substitutions*. Emmy Noether's work in the 1920s-30s showed that normal subgroups correspond to congruence relations, connecting group theory to lattice theory and universal algebra. Today, normal subgroups are fundamental to the classification of finite simple groups, one of the great achievements of 20th-century mathematics.
+The concept of normal subgroups was introduced by Évariste Galois in his 1830 letter to Augustin-Louis Cauchy, written the night before his fatal duel. Galois showed that a [polynomial](/glossary/) equation is solvable by radicals if and only if its Galois group has a composition [series](/glossary/) whose factors are all abelian, a result that connected group theory to the ancient problem of solving polynomial equations. The quotient group $G/N$ was formalised later by Camille Jordan (1870) in his *Traité des substitutions*. Emmy Noether's work in the 1920s-30s showed that normal subgroups correspond to congruence relations, connecting group theory to lattice theory and universal algebra. Today, normal subgroups are fundamental to the classification of finite simple groups, one of the great achievements of 20th-century mathematics.
 :::
 
 ### 4.1 Normal Subgroups
@@ -102,7 +102,7 @@ $\ker(\phi)$ and $GL_2(\mathbb{R})/\ker(\phi)$.
 <summary>Solution</summary>
 
 _Solution._ $\phi$ is a homomorphism since $\det(AB) = \det(A)\det(B)$. It is surjective: For any
-$r \in \mathbb{R}^*$ The matrix $\begin{pmatrix} r & 0 \\ 0 & 1 \end{pmatrix}$ has determinant $r$.
+$r \in \mathbb{R}^*$ The [matrix](/glossary/) $\begin{pmatrix} r & 0 \\ 0 & 1 \end{pmatrix}$ has [determinant](/glossary/) $r$.
 
 The kernel is $\ker(\phi) = \{A \in GL_2(\mathbb{R}) : \det(A) = 1\} = SL_2(\mathbb{R})$.
 

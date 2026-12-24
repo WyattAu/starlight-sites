@@ -44,7 +44,7 @@ arbitrary unions and *finite* intersections, so closed sets are closed under arb
 intersections and *finite* unions. This is why an infinite union of closed sets can fail to be
 closed: $\bigcup_{n=1}^{\infty} [1/n, 1] = (0, 1]$, which is not closed.
 
-**Example 3.1.** In $\mathbb{R}$ with the standard topology, $[a, b]$ is closed since
+**Example 3.1.** In $\mathbb{R}$ with the standard [topology](/glossary/), $[a, b]$ is closed since
 $\mathbb{R} \setminus [a, b] = (-\infty, a) \cup (b, \infty)$ is open.
 
 **Example 3.2.** Sets can be both open and closed (clopen). In the discrete topology every set is
@@ -188,7 +188,7 @@ $\operatorname{int}(A \cup B) = \operatorname{int}(\mathbb{R}) = \mathbb{R}$. $\
 
 The failure in (3) is not a technicality; it is the formal reason a boundary can be large. Since
 $\partial A = \overline{A} \setminus \operatorname{int}(A)$, the rationals have
-$\partial\mathbb{Q} = \mathbb{R}$: every point of $\mathbb{R}$ is simultaneously a limit of
+$\partial\mathbb{Q} = \mathbb{R}$: every point of $\mathbb{R}$ is simultaneously a [limit](/glossary/) of
 rationals and of irrationals. Only a separation hypothesis between the two sets (for instance
 $\overline{A} \cap \overline{B} = \emptyset$, or positive distance in a metric space) can restore
 equality in (3).
@@ -274,12 +274,12 @@ This illustrates that a set with empty interior is entirely contained in its bou
 
 - **Continuous functions on dense subsets:** If two continuous functions $f, g : X \to Y$ agree on a dense subset $D \subset X$, then $f = g$ everywhere. This is fundamental in analysis for extending functions.
 - **Baire category theorem:** Complete metric spaces cannot be expressed as a countable union of nowhere dense sets. This theorem underlies proofs of existence of continuous nowhere differentiable functions.
-- **Closure in function spaces:** The Stone--Weierstrass theorem characterises dense subalgebras of $C(X)$, enabling polynomial approximation of continuous functions.
+- **Closure in [function](/glossary/) spaces:** The Stone--Weierstrass theorem characterises dense subalgebras of $C(X)$, enabling [polynomial](/glossary/) approximation of continuous functions.
 - **Manifold boundaries:** The topological boundary of a manifold with boundary is distinct from its manifold boundary. For an $n$-manifold with boundary, $\partial M$ as a topological space is an $(n-1)$-manifold without boundary.
 
 ### Connections to Other Topics
 
-- **Analysis:** The closure operation is essential for defining compactness (every open cover has a finite subcover) and the Heine--Borel theorem.
+- **Analysis:** The closure operation is essential for defining [compactness](/glossary/) (every open cover has a finite subcover) and the Heine--Borel theorem.
 - **Algebraic topology:** The boundary operator $\partial$ in singular homology is defined using topological boundaries of simplices.
 - **Functional analysis:** The closure of a subspace in a normed space is central to the Hahn--Banach theorem and the definition of the dual space.
 - **Differential geometry:** The interior and boundary of a manifold with boundary are defined analogously, using charts to $\mathbb{R}^n_+$.
@@ -290,7 +290,7 @@ This illustrates that a set with empty interior is entirely contained in its bou
 
 **Solution.** By the Stone--Weierstrass theorem, any subalgebra of $C([0,1])$ that separates points and contains constant functions is dense. The polynomials form a subalgebra, contain constants, and separate points (the polynomial $p(x) = x$ distinguishes $x_1 \neq x_2$). Therefore $\overline{\mathcal{P}[0,1]} = C([0,1])$.
 
-In the language of closure: the closure of the polynomials in the sup-norm topology is the entire space of continuous functions. Every continuous function on $[0,1]$ can be approximated uniformly by a sequence of polynomials (Weierstrass approximation theorem).
+In the language of closure: the closure of the polynomials in the sup-norm topology is the entire space of continuous functions. Every continuous function on $[0,1]$ can be approximated uniformly by a [sequence](/glossary/) of polynomials (Weierstrass approximation theorem).
 
 ### Summary Table
 

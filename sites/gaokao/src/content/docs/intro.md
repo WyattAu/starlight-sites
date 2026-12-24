@@ -21,13 +21,13 @@ categories:
 
 ## Overview
 
-The **Gaokao** (高考, formally the National College Entrance Examination) is the standardised
+The **Gaokao** (高考, formally the [National College Entrance Examination](/glossary/)) is the standardised
 examination used for university admission in China. It is widely regarded as one of the most
 competitive and consequential examinations in the world, taken by approximately **10–12 million
 students** each year across the country.
 
 The Gaokao is administered annually in **early June** over a period of two to three days, depending
-on the province. The examination results determine university placement, with top-tier universities
+on the [province](/glossary/). The examination results determine university placement, with top-tier universities
 (e.g., Tsinghua University, Peking University, Fudan University) requiring exceptionally high
 scores.
 
@@ -38,7 +38,7 @@ Key features of the Gaokao:
 - Results are the **primary criterion** for university admission in most provinces
 - Content and format vary by **province**, though a national framework is maintained
 - The system has undergone significant reforms in recent years, with many provinces adopting the
-  **3+1+2 model**
+  **[3+1+2 model](/glossary/)**
 
 ## Subject Structure
 
@@ -46,19 +46,19 @@ Key features of the Gaokao:
 
 Historically, most provinces followed the **3+X model**:
 
-- **3 (mandatory subjects):** Chinese (语文), Mathematics (数学), and a Foreign Language (外语),
+- **3 (mandatory subjects):** [Chinese (语文)](/glossary/), [Mathematics (数学)](/glossary/), and a Foreign Language (外语),
   most commonly English
 - **X (elective subjects):** Students choose from a set of electives depending on their province and
   stream (Arts/Humanities or Science). In the traditional system:
   - **Science stream:** Physics (物理), Chemistry (化学), Biology (生物)
   - **Arts stream:** History (历史), Geography (地理), Politics (政治)
 
-Under this model, the total score is in most cases **750 points**:
+Under this model, the [total score](/glossary/) is in most cases **750 points**:
 
 - Chinese: 150 points
 - Mathematics: 150 points
 - Foreign Language: 150 points (including a 30-point listening component)
-- Comprehensive Science / Comprehensive Arts (combined paper): 300 points
+- [Comprehensive Science](/glossary/) / Comprehensive Arts (combined paper): 300 points
 
 ### The 3+1+2 Model (New Reform)
 
@@ -88,7 +88,7 @@ Scoring under the 3+1+2 model:
 
 ### The 3+3 Model
 
-Some provinces (e.g., Zhejiang, Shanghai) adopted an earlier reform using the **3+3 model**:
+Some provinces (e.g., Zhejiang, Shanghai) adopted an earlier reform using the **[3+3 model](/glossary/)**:
 
 - **3 (mandatory):** Chinese, Mathematics, Foreign Language
 - **3 (free electives):** Students choose any 3 from 7 options: Physics, Chemistry, Biology,
@@ -149,15 +149,15 @@ Notable examples:
 
 ## Available Subjects on This Site
 
-This site provides comprehensive revision notes for the following Gaokao subjects:
+This site provides comprehensive [revision notes](/glossary/) for the following Gaokao subjects:
 
 - **Mathematics**, covers both the Arts (文科数学) and Science (理科数学) streams, including all
   topics tested on national and provincial papers
-- **Physics**, mechanics, electromagnetism, thermodynamics, optics, and modern physics
-- **Chemistry**, stoichiometry, chemical bonding, reaction kinetics, equilibrium, organic
-  chemistry, and electrochemistry
+- **Physics**, mechanics, electromagnetism, thermodynamics, optics, and [modern physics](/glossary/)
+- **Chemistry**, [stoichiometry](/glossary/), chemical bonding, reaction kinetics, equilibrium, organic
+  chemistry, and [electrochemistry](/glossary/)
 - **Biology**, cell biology, genetics, ecology, human physiology, and evolution
-- **English**, reading comprehension, writing, vocabulary, grammar, and listening strategies
+- **English**, [reading comprehension](/glossary/), writing, [vocabulary](/glossary/), grammar, and listening strategies
 
 Each subject page covers key concepts aligned with the Gaokao syllabus, worked examples, exam-style
 questions, and detailed solutions.
@@ -168,7 +168,7 @@ questions, and detailed solutions.
 
 - **Master the fundamentals.** The Gaokao emphasises deep understanding of core concepts. Ensure you
   have a solid grasp of foundational knowledge before tackling advanced problems.
-- **Practise extensively.** Complete as many past papers as possible. The Gaokao has a large bank of
+- **Practise extensively.** Complete as many [past papers](/glossary/) as possible. The Gaokao has a large bank of
   published past questions available from various provinces. Aim to solve problems from multiple
   provinces to expose yourself to different question styles.
 - **Time management is critical.** The Gaokao is a timed examination with strict time limits for
@@ -191,11 +191,11 @@ questions, and detailed solutions.
 ### Exam Technique
 
 - **Answer every question.** In the Gaokao, there is generally **no penalty for guessing** on
-  multiple-choice questions. Never leave a blank answer.
+  [multiple-choice questions](/glossary/). Never leave a blank answer.
 - **Show all working for calculation questions.** Partial marks are awarded for correct methods,
   even if the final answer is incorrect.
 - **Read the entire paper before starting.** Quickly scan the paper to identify easy and difficult
-  questions. Start with questions you are confident about to secure marks and build momentum.
+  questions. Start with questions you are confident about to secure marks and build [momentum](/glossary/).
 - **Manage stress effectively.** The Gaokao is a high-pressure examination. Develop healthy coping
   strategies: adequate sleep, regular exercise, and balanced nutrition in the weeks leading up to
   the exam are as important as academic preparation.
@@ -279,9 +279,9 @@ Strategy is like a game plan in sports. You would not enter a basketball game wi
 
 ## Cross-References
 
-- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and inequalities tested in gaokao
+- [Algebra](https://sat.wyattau.com/mathematics/algebra/) - Core algebraic concepts including sets, logic, and [inequalities](/glossary/) tested in gaokao
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) - Fundamental function types and transformations that underpin many exam problems
-- [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential inorganic chemistry topics including equilibrium and electrochemistry
+- [Inorganic Chemistry](https://hsc.wyattau.com/chemistry/inorganic/) - Essential [inorganic chemistry](/glossary/) topics including equilibrium and electrochemistry
 
 ## Related in this track
 

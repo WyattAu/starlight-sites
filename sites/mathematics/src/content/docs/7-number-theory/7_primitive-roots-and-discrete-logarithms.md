@@ -22,7 +22,7 @@ categories:
 
 **Definition.** The **order** of $a$ modulo $n$ ($\gcd(a, n) = 1$) is the smallest positive $d$
 with $a^d \equiv 1 \pmod n$. It always exists (Fermat/Euler bound it by $p - 1$, $\varphi(n)$)
-and divides every exponent that kills $a$: if $a^k \equiv 1$ then $d \mid k$.
+and divides every [exponent](/glossary/) that kills $a$: if $a^k \equiv 1$ then $d \mid k$.
 
 *Proof of the division fact.* Write $k = qd + r$, $0 \leq r < d$. Then
 $a^k = (a^d)^q a^r \equiv a^r \equiv 1$; minimality of $d$ forces $r = 0$. $\blacksquare$
@@ -53,7 +53,7 @@ power of 3. Mod 7, 2 has order 3 ($2, 4, 1$); not a primitive root.
 ### 7.3 Indices (Discrete Logarithms)
 
 If $g$ is a primitive root mod $n$ and $\gcd(a, n) = 1$, the **index** of $a$ (base $g$) is the
-unique $k$ with $a \equiv g^k \pmod n$; the **discrete logarithm**. Indices turn multiplication
+unique $k$ with $a \equiv g^k \pmod n$; the **discrete [logarithm](/glossary/)**. Indices turn multiplication
 into addition, exactly like logarithms:
 
 $$

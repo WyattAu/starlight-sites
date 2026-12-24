@@ -19,19 +19,19 @@ description: "Normed and Banach spaces from the axioms up: completeness of the s
 
 ### 1.1 Normed Spaces
 
-A **normed space** is a vector space $X$ over $\mathbb{R}$ or $\mathbb{C}$ together with a **norm**
+A **normed space** is a [vector space](/glossary/) $X$ over $\mathbb{R}$ or $\mathbb{C}$ together with a **norm**
 $\|\cdot\| : X \to [0, \infty)$ satisfying:
 
 1. $\|x\| = 0 \iff x = 0$ (positive definiteness).
 2. $\|\alpha x\| = |\alpha| \cdot \|x\|$ for all scalars $\alpha$ (homogeneity).
-3. $\|x + y\| \leq \|x\| + \|y\|$ (triangle inequality).
+3. $\|x + y\| \leq \|x\| + \|y\|$ (triangle [inequality](/glossary/)).
 
 A norm induces a metric $d(x, y) = \|x - y\|$, making $X$ a metric space.
 
 **Example 1.** $(C[a, b], \|\cdot\|_\infty)$ with $\|f\|_\infty = \sup_{x \in [a,b]} |f(x)|$.
 
 **Example 2.** $(C[a, b], \|\cdot\|_1)$ with $\|f\|_1 = \int_a^b |f(x)|\, dx$. This norm is weaker:
-convergence in $\|\cdot\|_1$ does not imply pointwise convergence.
+[convergence](/glossary/) in $\|\cdot\|_1$ does not imply pointwise convergence.
 
 **Example 3.** $\ell^p = {(x_n) : \sum |x_n|^p < \infty}$ with $\|x\|_p = (\sum |x_n|^p)^{1/p}$
 for $1 \leq p < \infty$.
@@ -40,14 +40,14 @@ for $1 \leq p < \infty$.
 
 ### 1.2 Banach Spaces
 
-A **Banach space** is a complete normed space (every Cauchy sequence converges).
+A **Banach space** is a complete normed space (every [Cauchy sequence](/glossary/) converges).
 
 **Theorem 1.1.** $\ell^p$ is a Banach space for $1 \leq p \leq \infty$.
 
 **Proof.** First, $\ell^p$ *is* a normed space: positive definiteness and homogeneity are immediate,
 and the triangle inequality is Minkowski's inequality, proved in §1.8 below.
 
-Let $1 \leq p < \infty$ and let $(x^{(k)})$ be a Cauchy sequence in $\ell^p$, where
+Let $1 \leq p < \infty$ and let $(x^{(k)})$ be a Cauchy [sequence](/glossary/) in $\ell^p$, where
 $x^{(k)} = (x^{(k)}_1, x^{(k)}_2, \dots)$. For each coordinate $i$,
 
 $$
@@ -71,12 +71,12 @@ $p = \infty$ is identical with sums replaced by suprema. In particular $x^{(k)} 
 $x = x^{(k)} - (x^{(k)} - x) \in \ell^p$, and $x^{(k)} \to x$ in norm. $\blacksquare$
 
 Note the mechanism, which recurs throughout functional analysis: *Cauchy in norm forces coordinatewise
-convergence; the candidate limit is then shown to lie in the space and to be the norm limit, by
+convergence; the candidate [limit](/glossary/) is then shown to lie in the space and to be the norm limit, by
 letting a finite partial sum absorb the limit.*
 
 **Theorem 1.2.** $L^p(\mu)$ is a Banach space for $1 \leq p \leq \infty$.
 
-**Proof.** The norm axioms again reduce to Minkowski (the integral version, proved identically to
+**Proof.** The norm axioms again reduce to Minkowski (the [integral](/glossary/) version, proved identically to
 §1.8 with sums replaced by integrals; see the $L^p$ page in the measure theory track). For
 completeness, let $(f_n)$ be Cauchy in $L^p$, $1 \leq p < \infty$. Extract a subsequence with
 
@@ -84,14 +84,14 @@ $$
 \|g_{k+1} - g_k\|_p < 2^{-k}, \qquad g_k = f_{n_k}.
 $$
 
-Let $h = \sum_{k=1}^{\infty} |g_{k+1} - g_k|$, a function in $[0, \infty]$. By monotone convergence
+Let $h = \sum_{k=1}^{\infty} |g_{k+1} - g_k|$, a [function](/glossary/) in $[0, \infty]$. By monotone convergence
 and Minkowski,
 
 $$
 \|h\|_p \leq \sum_{k=1}^{\infty} \|g_{k+1} - g_k\|_p < \sum_{k=1}^{\infty} 2^{-k} = 1,
 $$
 
-so $h$ is finite almost everywhere. On the full-measure set ${h < \infty}$, the telescoping series
+so $h$ is finite almost everywhere. On the full-measure set ${h < \infty}$, the telescoping [series](/glossary/)
 $\sum_k (g_{k+1}(x) - g_k(x))$ converges absolutely, hence converges; define
 
 $$
@@ -120,7 +120,7 @@ define $f(x) = \lim_n f_n(x)$. Given $\varepsilon > 0$, choose $N$ with
 $|f_n(x) - f_m(x)| < \varepsilon$ for all $x$ and all $n, m \geq N$; holding $n$ and $x$ fixed and
 letting $m \to \infty$ gives $|f_n(x) - f(x)| \leq \varepsilon$ for *all* $x$; the convergence is
 uniform. A uniform limit of continuous functions is continuous: given $x_0$ and $\varepsilon$,
-pick $n$ with $\|f_n - f\|_\infty \leq \varepsilon$ and use the continuity of $f_n$ at $x_0$ in the
+pick $n$ with $\|f_n - f\|_\infty \leq \varepsilon$ and use the [continuity](/glossary/) of $f_n$ at $x_0$ in the
 $\varepsilon/3$ bound
 
 $$
@@ -134,9 +134,9 @@ constructed in Practice Problem 1 below. $\blacksquare$
 
 ### 1.3 Finite-Dimensional Normed Spaces
 
-**Theorem 1.4.** All norms on a finite-dimensional vector space are equivalent.
+**Theorem 1.4.** All norms on a finite-dimensional [vector](/glossary/) space are equivalent.
 
-**Proof.** Let $X$ have dimension $n$ with basis $e_1, \dots, e_n$, and let
+**Proof.** Let $X$ have dimension $n$ with [basis](/glossary/) $e_1, \dots, e_n$, and let
 $\|\cdot\|_\bullet$ be the auxiliary norm $\bigl\|\sum_i a_i e_i\bigr\|_\bullet = \sum_i |a_i|$.
 It suffices to show every norm $\|\cdot\|$ on $X$ is equivalent to $\|\cdot\|_\bullet$: equivalence
 of norms is transitive, and both inequalities below compose.
@@ -210,7 +210,7 @@ with $\theta = 1/2$ produces $x_{n+1}$ with $\|x_{n+1}\| = 1$ and $d(x_{n+1}, Y_
 
 For $i < j$ the point $x_i$ lies in $Y_{j-1}$, so
 $\|x_j - x_i\| \geq d(x_j, Y_{j-1}) \geq 1/2$. No subsequence is Cauchy, so the closed unit ball is
-not (sequentially) compact; and in a metric space compactness and sequential compactness
+not (sequentially) compact; and in a metric space [compactness](/glossary/) and sequential compactness
 coincide. $\blacksquare$
 
 This corollary is the first taste of what makes infinite dimensions genuinely different: in
@@ -376,7 +376,7 @@ ones:
 - The closed unit ball is not compact (Riesz's lemma).
 - There exist discontinuous linear operators (requires the axiom of choice).
 - Not every linear subspace is closed.
-- The weak topology differs from the norm topology.
+- The weak [topology](/glossary/) differs from the norm topology.
 
 ### 1.8 Hölder and Minkowski Inequalities
 
@@ -448,7 +448,7 @@ $$
 \|x + y\|_p^p \leq \bigl( \|x\|_p + \|y\|_p \bigr) \|x + y\|_p^{p/q}.
 $$
 
-If $\|x + y\|_p > 0$, divide both sides by $\|x + y\|_p^{p/q}$; the exponent satisfies
+If $\|x + y\|_p > 0$, divide both sides by $\|x + y\|_p^{p/q}$; the [exponent](/glossary/) satisfies
 $p - p/q = p(1 - 1/q) = 1$, leaving $\|x + y\|_p \leq \|x\|_p + \|y\|_p$. $\blacksquare$
 
 These inequalities prove that $\ell^p$ and $L^p$ are normed spaces. The integral versions follow
@@ -500,7 +500,7 @@ z_{x + y} = z_x + z_y \ \text{for all } x, y, \qquad z_{\alpha x} = \alpha z_x \
 $$
 
 and each of these conditions is closed; the map $(z_\bullet) \mapsto z_{x+y} - z_x - z_y$ is a
-finite combination of coordinate projections, hence continuous, and the condition is the preimage
+finite [combination](/glossary/) of coordinate projections, hence continuous, and the condition is the preimage
 of ${0}$. (Positivity of the norm needs no separate condition: $|z_x| \leq \|x\|$ is built into
 $D_x$, and it reproduces $\|f\| \leq 1$ by taking suprema.) A closed subset of a compact space is
 compact, so $\Phi(B)$; hence $B$; is compact. $\blacksquare$

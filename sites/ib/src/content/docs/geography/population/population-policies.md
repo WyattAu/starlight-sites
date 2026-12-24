@@ -38,7 +38,7 @@ information, incentive, and coercion.
 
 ### China's One-Child Policy (1979--2015)
 
-The one-child policy was the most extensive and controversial anti-natalist policy in history.
+The one-child policy was the most extensive and controversial anti-natalist policy in [history](/glossary/).
 
 **Context.** China's population grew from approximately 540 million (1949) to approximately 960
 Million (1978), an increase of approximately 78% in three decades. The government, influenced by

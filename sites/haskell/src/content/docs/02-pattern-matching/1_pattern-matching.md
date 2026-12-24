@@ -22,8 +22,8 @@ import Citations from '@components/Citations.astro'
 
 ## What Is Pattern Matching?
 
-Pattern matching is a mechanism for checking data against a pattern and deconstructing data into its
-components. It is one of the most powerful features in Haskell, enabling concise and expressive code
+[Pattern matching](/glossary/) is a mechanism for checking data against a pattern and deconstructing data into its
+components. It is one of the most powerful features in [Haskell](/glossary/), enabling concise and expressive code
 that directly reflects the structure of data types.
 
 When you write a function definition with multiple equations, each equation has a **pattern** on the
@@ -186,7 +186,7 @@ pairs = [(x, y) | x <- [1..3], y <- [1..3], x /= y]
 
 ### List Constructors
 
-Lists are built from two constructors: `[]` (empty list) and `:` (cons -- prepend an element to a
+Lists are built from two constructors: `[]` (empty [list](/glossary/)) and `:` (cons -- prepend an element to a
 list). Pattern matching on lists uses these constructors:
 
 ```haskell
@@ -455,7 +455,7 @@ describe _  = "other"
 -- are buried among general ones
 ```
 
-With guards, order matters because the first `True` guard wins:
+With guards, order matters because the first `True` [guard](/glossary/) wins:
 
 ```haskell
 -- Order matters here
@@ -579,7 +579,7 @@ Key differences:
 | Runtime overhead | Yes (heap allocation) | No (erased)                               |
 | Strictness       | Lazy by default       | Lazy by default                           |
 | Matching         | Always matches        | Always matches                            |
-| deriving         | Full support          | Full support + GeneralizedNewtypeDeriving |
+| [deriving](/glossary/)         | Full support          | Full support + GeneralizedNewtypeDeriving |
 
 </div>
 
@@ -688,7 +688,7 @@ describe a b = case (a, b) of
 
 ## Pattern Matching and Recursion
 
-Pattern matching and recursion are deeply intertwined in Haskell:
+Pattern matching and [recursion](/glossary/) are deeply intertwined in Haskell:
 
 ```haskell
 -- Recursive pattern matching on lists
@@ -725,7 +725,7 @@ myReverse = go []
    warnings.
 4. **Prefer data constructors over guards when the structure is being matched**: Constructors make
    the structure explicit.
-5. **Use newtype for type wrappers**: No runtime overhead and clearer intent.
+5. **Use [newtype](/glossary/) for type wrappers**: No runtime overhead and clearer intent.
 6. **Use `case` when matching on computed values**: Function equations match only on arguments.
 7. **Consider `-Wincomplete-patterns`**: GHC flag that turns incomplete pattern warnings into
    errors.
@@ -740,7 +740,7 @@ Guards are like bouncers at a club. Even if the shape of the value matches the p
 
 ### Example 1: Expression Evaluator with Pattern Matching
 
-**Problem:** Build a simple arithmetic expression evaluator using algebraic data types and pattern matching.
+**Problem:** Build a simple arithmetic [expression](/glossary/) evaluator using algebraic data types and pattern matching.
 
 ```haskell
 data Expr
@@ -832,7 +832,7 @@ bst = fromList [5, 3, 7, 1, 4, 6, 8]
 -- height bst => 3
 ```
 
-**Explanation:** Pattern matching on `Empty` and `Node` distinguishes the base case from the recursive case. The guard-based comparison (`x < val`, `x > val`, `x == val`) determines the direction of recursion. Each function follows the same structural pattern: handle `Empty` first, then deconstruct the `Node`.
+**Explanation:** Pattern matching on `Empty` and `Node` distinguishes the [base case](/glossary/) from the recursive case. The guard-based comparison (`x < val`, `x > val`, `x == val`) determines the direction of recursion. Each function follows the same structural pattern: handle `Empty` first, then deconstruct the `Node`.
 
 ---
 
@@ -920,5 +920,5 @@ json = JObj
 ## Cross-References
 
 - [Types and Functions](/01-basics/1_types-and-functions/) - How algebraic data types define the patterns that can be matched
-- [Type Classes](/03-type-classes/1_type-classes/) - How type class instances interact with pattern matching dispatch
+- [Type Classes](/03-type-classes/1_type-classes/) - How [type class](/glossary/) instances interact with pattern matching dispatch
 - [Monads and Functors](/04-monads/1_monads-and-functors/) - How pattern matching on monadic values enables do-notation desugaring

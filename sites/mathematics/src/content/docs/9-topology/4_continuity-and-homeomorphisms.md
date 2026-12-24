@@ -18,7 +18,7 @@ description: "Continuity via preimages, with all equivalent characterisations pr
 
 ### 4.1 Continuous Functions
 
-**Definition.** Let $(X, \tau_X)$ and $(Y, \tau_Y)$ be topological spaces. A function $f : X \to Y$
+**Definition.** Let $(X, \tau_X)$ and $(Y, \tau_Y)$ be topological spaces. A [function](/glossary/) $f : X \to Y$
 is **continuous** if the preimage of every open set is open: for all $U \in \tau_Y$,
 $f^{-1}(U) \in \tau_X$.
 
@@ -80,7 +80,7 @@ $\operatorname{id} : (X, \tau_1) \to (X, \tau_2)$ need not be.
 $g : Y \to Z$ are continuous, then $g \circ f : X \to Z$ is continuous.
 
 **Proof.** For $W$ open in $Z$, $(g \circ f)^{-1}(W) = f^{-1}(g^{-1}(W))$. The set $g^{-1}(W)$ is
-open in $Y$ by continuity of $g$; its preimage under $f$ is open in $X$ by continuity of $f$. $\blacksquare$
+open in $Y$ by [continuity](/glossary/) of $g$; its preimage under $f$ is open in $X$ by continuity of $f$. $\blacksquare$
 
 **Continuity at a point.** A function $f : X \to Y$ is **continuous at $x_0 \in X$** if for every
 neighbourhood $V$ of $f(x_0)$, there exists a neighbourhood $U$ of $x_0$ such that $f(U) \subseteq V$.
@@ -173,7 +173,7 @@ Proposition 4.2 applied to the continuous maps $g^{-1}$ and $f^{-1}$. $\blacksqu
 
 The following are topological invariants (preserved by homeomorphisms):
 
-- Compactness
+- [Compactness](/glossary/)
 - Connectedness
 - Separation axioms ($T_0$, $T_1$, $T_2$, etc.)
 - Countability axioms (first-countable, second-countable)
@@ -188,7 +188,7 @@ $f^{-1}(t) = \frac{1}{2} + \frac{1}{\pi}\arctan(t)$; both are continuous as comp
 continuous functions ($\tan$ and $\arctan$ are continuous on their domains, which the maps avoid
 leaving). So $(0, 1) \cong \mathbb{R}$. If boundedness were a topological property, $\mathbb{R}$
 would be bounded; but $\mathbb{R}$ is not bounded in its standard metric. Hence boundedness is a
-property of the *metric*, not of the *topology* it generates. $\blacksquare$
+property of the *metric*, not of the *[topology](/glossary/)* it generates. $\blacksquare$
 
 ### 4.5 Embeddings and Quotient Maps
 
@@ -262,7 +262,7 @@ The pasting lemma requires that the two pieces agree on their intersection and t
 ## Cross-References
 
 - **[Topological Spaces](/9-topology/topological-spaces/)**: Topological spaces provide the foundation for defining continuity and homeomorphisms.
-- **[Compactness](/9-topology/compactness/)**: Compactness is preserved by continuous functions and characterizes spaces where extreme value theorem holds.
+- **[Compactness](/9-topology/compactness/)**: Compactness is preserved by continuous functions and characterizes spaces where [extreme value theorem](/glossary/) holds.
 - **[Connectedness](/9-topology/connectedness/)**: Connectedness is a topological invariant preserved by homeomorphisms and continuous images.
 
 ## Related in this track

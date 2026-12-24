@@ -46,7 +46,7 @@ categories:
 
 Linux powers the majority of the world's servers, cloud infrastructure, embedded systems, and supercomputers. Whether you are managing a home server, deploying applications to the cloud, or administering enterprise infrastructure, Linux administration is an essential skill for any systems professional.
 
-Work through the Linux sections in order, starting with Cli Fundamentals and Diagnostics and building toward Cli Fundamentals, Diagnostics, File Systems, Networking, Package Management, Process Management, Security and Systemd, then check yourself with the practice problems for each topic. The guides cover the core competencies of Linux administration: the command line, file systems, process management, networking, systemd, security, and package management. Each section provides both conceptual understanding and practical, hands-on commands that you can apply immediately. The goal is not to memorise every command, but to understand the system deeply enough that you can solve problems you have never encountered before.
+Work through the Linux sections in order, starting with Cli Fundamentals and Diagnostics and building toward Cli Fundamentals, Diagnostics, File Systems, Networking, Package Management, [Process](/glossary/) Management, Security and [Systemd](/glossary/), then check yourself with the practice problems for each topic. The guides cover the core competencies of Linux administration: the command line, file systems, process management, networking, systemd, security, and package management. Each section provides both conceptual understanding and practical, hands-on commands that you can apply immediately. The goal is not to memorise every command, but to understand the system deeply enough that you can solve problems you have never encountered before.
 
 ## Table of Contents
 
@@ -112,7 +112,7 @@ Linux dominates the server market for several reasons:
 
 ## Linux Distributions
 
-Linux distributions package the Linux kernel with system libraries, package managers, and default configurations. The major distributions fall into several families.
+Linux distributions package the Linux [kernel](/glossary/) with system libraries, package managers, and default configurations. The major distributions fall into several families.
 
 ### Debian-Based
 
@@ -150,7 +150,7 @@ Linux distributions package the Linux kernel with system libraries, package mana
 
 ## CLI Fundamentals
 
-The command line is the primary interface for Linux administration. Mastering the CLI is the single most important skill for a Linux administrator.
+The command line is the primary [interface](/glossary/) for Linux administration. Mastering the CLI is the single most important skill for a Linux administrator.
 
 ### Navigation
 
@@ -270,11 +270,11 @@ Understanding Linux file systems is essential for managing storage, permissions,
 
 | Type | Description | Use Case |
 | ------ | ------------- | ---------- |
-| ext4 | Default Linux file system | General purpose |
+| ext4 | Default Linux [file system](/glossary/) | General purpose |
 | XFS | High-performance; large files | Databases, media |
 | Btrfs | Copy-on-write; snapshots | Desktops, backup targets |
 | ZFS | Advanced; RAID, compression, snapshots | Storage servers |
-| tmpfs | RAM-based file system | /tmp, /run |
+| tmpfs | RAM-based file system | [/tmp](/glossary/), /run |
 | proc | Virtual file system | Process and kernel info |
 
 </div>
@@ -298,7 +298,7 @@ The `/etc/fstab` file defines file systems mounted at boot:
 UUID=xxx  /mnt/data  ext4  defaults  0  2
 ```
 
-Fields: device, mount point, type, options, dump, fsck order.
+Fields: device, [mount](/glossary/) point, type, options, dump, fsck order.
 
 ---
 
@@ -437,7 +437,7 @@ firewall-cmd --add-service=ssh --permanent  # Allow SSH
 
 ## systemd
 
-systemd is the init system and service manager for most modern Linux distributions. It manages services, mounts, timers, and system state.
+systemd is the init system and [service](/glossary/) manager for most modern Linux distributions. It manages services, mounts, timers, and system state.
 
 ### Service Management
 
@@ -467,7 +467,7 @@ journalctl --vacuum-size=500M   # Limit journal to 500 MB
 
 ### Timers (Cron Replacement)
 
-systemd timers replace cron for scheduling tasks:
+[systemd timers](/glossary/) replace [cron](/glossary/) for scheduling tasks:
 
 ```ini
 # /etc/systemd/system/backup.timer
@@ -523,7 +523,7 @@ last                               # Show login history
 - Change the default SSH port
 - Restrict SSH access to specific users or groups
 - Use AllowUsers or AllowGroups in `/etc/ssh/sshd_config`
-- Enable fail2ban to block brute-force attempts
+- Enable [fail2ban](/glossary/) to block brute-force attempts
 
 ### File Permissions and Security
 
@@ -538,7 +538,7 @@ find / -writable -type f    # Find world-writable files
 
 ### AppArmor and SELinux
 
-- **AppArmor**, path-based mandatory access control (Ubuntu, SUSE)
+- **[AppArmor](/glossary/)**, [path](/glossary/)-based mandatory access control (Ubuntu, SUSE)
 - **SELinux**, label-based mandatory access control (RHEL, Fedora)
 
 Both restrict what processes can do, even as root. Learning to work with them (rather than disabling them) is essential for secure Linux administration.
@@ -557,7 +557,7 @@ clamscan                    # Antivirus scanning
 
 ## Package Management
 
-Package managers handle installing, updating, and removing software. Each distribution family has its own package manager.
+Package managers handle installing, updating, and removing software. Each distribution family has its own [package manager](/glossary/).
 
 ### APT (Debian/Ubuntu)
 
@@ -613,12 +613,12 @@ flatpak list                    # List installed Flatpaks
 
 ## LVM and Disk Partitioning
 
-LVM (Logical Volume Manager) provides flexible disk management, allowing you to resize volumes, add disks, and create snapshots.
+[LVM (Logical Volume Manager)](/glossary/) provides flexible disk management, allowing you to resize volumes, add disks, and create snapshots.
 
 ### LVM Concepts
 
-- **Physical Volume (PV)**, a disk or partition initialised for LVM
-- **Volume Group (VG)**, a pool of storage from one or more physical volumes
+- **Physical Volume (PV)**, a disk or [partition](/glossary/) initialised for LVM
+- **Volume [Group](/glossary/) (VG)**, a pool of storage from one or more physical volumes
 - **Logical Volume (LV)**, a virtual partition carved from a volume group
 
 ### LVM Operations
@@ -692,7 +692,7 @@ SysVinit is the traditional init system. Upstart replaced it in some distributio
 
 ### How do I recover from a broken system?
 
-Boot from a live USB or rescue mode. Mount your root filesystem. Use `chroot` to enter the installed system. Repair configuration files, reinstall bootloaders, or restore from backups. Having a rescue plan and regular backups is essential for any production system.
+Boot from a live USB or rescue mode. Mount your root [filesystem](/glossary/). Use `chroot` to enter the installed system. Repair configuration files, reinstall bootloaders, or restore from backups. Having a rescue plan and regular backups is essential for any production system.
 
 ### Do I need to learn Linux for a development career?
 
@@ -700,7 +700,7 @@ If you deploy to cloud servers (AWS, GCP, Azure), almost certainly yes. Most clo
 
 ### How do I keep a Linux system secure?
 
-Keep it updated. Minimise installed packages. Use firewall rules. Enable SELinux or AppArmor. Use SSH keys. Monitor logs. Run services with least privilege. Regularly audit for vulnerabilities. Security is not a one-time setup, it requires ongoing attention.
+Keep it updated. Minimise installed packages. Use [firewall](/glossary/) rules. Enable SELinux or AppArmor. Use SSH keys. Monitor logs. Run services with least privilege. Regularly audit for vulnerabilities. Security is not a one-time setup, it requires ongoing attention.
 
 ---
 

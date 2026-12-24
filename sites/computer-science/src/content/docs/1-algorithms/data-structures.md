@@ -26,7 +26,7 @@ sources:
 
 ### 1.1 Arrays
 
-An **array** is a contiguous block of memory storing elements of the same type, accessed by index in
+An **[array](/glossary/)** is a contiguous block of memory storing elements of the same type, accessed by [index](/glossary/) in
 $O(1)$ time.
 
 **Operations:**
@@ -57,7 +57,7 @@ INSERT(arr, x):
 
 ### 1.2 Linked Lists
 
-A **linked list** stores elements in nodes, each containing data and a pointer to the next node.
+A **[linked list](/glossary/)** stores elements in nodes, each containing data and a pointer to the next [node](/glossary/).
 
 **Singly Linked List:**
 
@@ -104,7 +104,7 @@ NODE = { data, prev, next }
 
 ### 2.1 Stacks
 
-A **stack** follows LIFO (Last In, First Out) order.
+A **[stack](/glossary/)** follows LIFO (Last In, First Out) order.
 
 ```
 PUSH(stack, x):
@@ -125,7 +125,7 @@ All operations are $O(1)$. Applications: expression evaluation, call stacks, DFS
 
 ### 2.2 Queues
 
-A **queue** follows FIFO (First In, First Out) order.
+A **[queue](/glossary/)** follows FIFO (First In, First Out) order.
 
 ```
 ENQUEUE(queue, x):
@@ -145,7 +145,7 @@ Implemented with a circular array. All operations are $O(1)$.
 
 ### 2.3 Priority Queues
 
-A **priority queue** orders elements by priority. Best implemented with a heap (see Section 5).
+A **priority queue** orders elements by priority. Best implemented with a [heap](/glossary/) (see Section 5).
 
 <div class="table-wrap">
 
@@ -166,7 +166,7 @@ circular array.
 
 ### 3.1 Hash Functions
 
-A **hash function** $h: U \to {0, 1, \ldots, m-1}$ maps keys from universe $U$ to table indices.
+A **[hash function](/glossary/)** $h: U \to {0, 1, \ldots, m-1}$ maps keys from universe $U$ to table indices.
 
 **Division method:** $h(k) = k \mod m$. Choose $m$ prime, not near a power of 2.
 
@@ -190,7 +190,7 @@ Each slot holds a linked list of all elements that hash to that index.
 
 ### 3.3 Open Addressing
 
-All elements stored in the table itself. On collision, **probe** for the next empty slot.
+All elements stored in the table itself. On [collision](/glossary/), **probe** for the next empty slot.
 
 **Probing strategies:**
 
@@ -230,7 +230,7 @@ allocate a larger table and rehash all entries.
 | ----------------- | ---------------------- | ------------------ |
 | Load factor       | $\alpha > 1$ OK        | $\alpha < 1$       |
 | Memory            | Extra for pointers     | Compact            |
-| Cache performance | Poor (pointer chasing) | Good (contiguous)  |
+| [Cache](/glossary/) performance | Poor (pointer chasing) | Good (contiguous)  |
 | Deletion          | Simple                 | Requires tombstone |
 
 </div>
@@ -262,7 +262,7 @@ BST_SEARCH(x, k):
     return x
 ```
 
-**Worst case:** $O(h)$ where $h = n$ for a degenerate tree.
+**Worst case:** $O(h)$ where $h = n$ for a degenerate [tree](/glossary/).
 
 **Expected height** (random insertions): $O(\log n)$.
 
@@ -290,7 +290,7 @@ POSTORDER(x):
 
 ### 4.3 AVL Trees
 
-An **AVL tree** is a self-balancing BST where for every node, the heights of left and right subtrees
+An **[AVL tree](/glossary/)** is a self-balancing BST where for every node, the heights of left and right subtrees
 differ by at most 1.
 
 **Balance factor:** $\text{bf}(v) = h(v.\text{left}) - h(v.\text{right}) \in {-1, 0, 1}$.
@@ -330,7 +330,7 @@ RIGHT_ROTATE(y):
 
 ### 4.4 Red-Black Trees
 
-A **red-black tree** satisfies:
+A **[red-black tree](/glossary/)** satisfies:
 
 1. Every node is red or black.
 2. Root is black.
@@ -404,7 +404,7 @@ B_TREE_SPLIT_CHILD(T, x, i):
 
 ### 5.1 Binary Heaps
 
-A **binary heap** is a complete binary tree satisfying the **heap property**:
+A **binary heap** is a [complete binary tree](/glossary/) satisfying the **heap property**:
 
 - **Max-heap:** $A[\text{parent}(i)] \geq A[i]$
 - **Min-heap:** $A[\text{parent}(i)] \leq A[i]$
@@ -494,7 +494,7 @@ A **Fibonacci heap** is a collection of trees (not necessarily binomial) support
 
 ### 6.1 Representations
 
-**Adjacency Matrix:** $A[i][j] = 1$ if edge $(i,j)$ exists.
+**Adjacency Matrix:** $A[i][j] = 1$ if [edge](/glossary/) $(i,j)$ exists.
 
 - Space: $O(V^2)$
 - Edge lookup: $O(1)$
@@ -581,7 +581,7 @@ TRIE_PREFIX(root, prefix):
 
 <div class="table-wrap">
 
-| Operation     | Trie                       | Hash Table      | BST/Map         |
+| Operation     | Trie                       | [Hash Table](/glossary/)      | BST/Map         |
 | ------------- | -------------------------- | --------------- | --------------- |
 | Insert        | $O(m)$                     | $O(m)$ avg      | $O(m \log n)$   |
 | Search        | $O(m)$                     | $O(m)$ avg      | $O(m \log n)$   |
@@ -616,7 +616,7 @@ $\$2k \geq k$ to pay for copying.
 
 ### 8.3 Potential (Physicist's) Method
 
-Define a **potential function** $\Phi$ on the data structure. Amortized cost of operation $i$:
+Define a **potential function** $\Phi$ on the [data structure](/glossary/). Amortized cost of operation $i$:
 
 $$
 \hat{c}_i = c_i + \Phi(D_i) - \Phi(D_{i-1})
@@ -648,7 +648,7 @@ Amortized cost: $O(1)$ per insert.
 
 ## 9. Common Pitfalls
 
-1. **Confusing worst-case and amortized complexity.** Amortized $O(1)$ does not guarantee $O(1)$ per
+1. **Confusing worst-case and amortized [complexity](/glossary/).** Amortized $O(1)$ does not guarantee $O(1)$ per
    operation. A single operation can be $O(n)$, but averaged over a sequence, each is $O(1)$.
 
 2. **Forgetting to rebalance BSTs after insertion/deletion.** A BST without rebalancing can
@@ -715,7 +715,7 @@ Data structures organize data for efficient access and modification. Arrays prov
 
 | Topic             | Link                                                        |
 | ----------------- | ----------------------------------------------------------- |
-| Algorithm Design  | [View](/1-algorithms/algorithm-design/)  |
+| [Algorithm](/glossary/) Design  | [View](/1-algorithms/algorithm-design/)  |
 | Graph Algorithms  | [View](https://alevel.wyattau.com/computer-science/algorithms/graph-algorithms/)  |
 | Complexity Theory | [View](/1-algorithms/complexity-theory/) |
 

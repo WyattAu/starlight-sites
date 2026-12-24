@@ -8,13 +8,13 @@ sidebar_position: 50
 
 ## Security Fundamentals Practice
 
-15 practice questions covering the CIA triad, encryption, authentication, network security, OWASP Top 10, and incident response.
+15 practice questions covering the [CIA triad](/glossary/), [encryption](/glossary/), [authentication](/glossary/), network security, OWASP Top 10, and [incident response](/glossary/).
 
 ---
 
 ### CIA Triad
 
-**Question 1.** Which of the following best describes the principle of least privilege?
+**Question 1.** Which of the following best describes the principle of [least privilege](/glossary/)?
 
 (A) Users should have the maximum permissions needed to perform any conceivable task
 (B) Users should be granted only the minimum permissions necessary to perform their job functions
@@ -31,7 +31,7 @@ sidebar_position: 50
 
 (A) Confidentiality, Integrity, Availability
 (B) Confidentiality, Identity, Authentication
-(C) Control, Integrity, Authorization
+(C) Control, Integrity, [Authorization](/glossary/)
 (D) Cryptography, Identification, Access
 
 **Correct Answer:** (A)
@@ -42,20 +42,20 @@ sidebar_position: 50
 
 ### Encryption
 
-**Question 3.** What is the fundamental difference between symmetric and asymmetric encryption?
+**Question 3.** What is the fundamental difference between symmetric and [asymmetric encryption](/glossary/)?
 
-(A) Symmetric encryption is faster; asymmetric encryption is slower and uses a single shared key
-(B) Symmetric encryption uses one shared key; asymmetric encryption uses a public-private key pair
+(A) [Symmetric encryption](/glossary/) is faster; asymmetric encryption is slower and uses a single shared key
+(B) Symmetric encryption uses one shared key; asymmetric encryption uses a public-[private key](/glossary/) pair
 (C) Symmetric encryption is used only for hashing; asymmetric encryption is used for encryption
 (D) There is no functional difference between them
 
 **Correct Answer:** (B)
 
-**Explanation:** Symmetric encryption uses a single shared secret key for both encryption and decryption (e.g., AES, ChaCha20). It is fast but requires secure key distribution. Asymmetric encryption uses a mathematically related key pair: a public key for encryption and a private key for decryption (e.g., RSA, ECC). It solves the key distribution problem but is computationally slower.
+**Explanation:** Symmetric encryption uses a single shared secret key for both encryption and decryption (e.g., AES, ChaCha20). It is fast but requires secure key distribution. Asymmetric encryption uses a mathematically related key pair: a [public key](/glossary/) for encryption and a private key for decryption (e.g., RSA, ECC). It solves the key distribution problem but is computationally slower.
 
 ---
 
-**Question 4.** A hash function used for password storage should have which property?
+**Question 4.** A [hash](/glossary/) function used for password storage should have which property?
 
 (A) Fast computation to minimize login delay
 (B) A salt should be applied to prevent rainbow table attacks
@@ -64,13 +64,13 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** Password hashes should use a salt (a random value per password) to ensure that identical passwords produce different hashes, defeating rainbow table and precomputation attacks. Modern password hashing functions (bcrypt, scrypt, Argon2) are intentionally slow to resist brute-force attacks. Passwords should never be stored reversibly. The salt should be stored alongside the hash.
+**Explanation:** Password hashes should use a salt (a random value per password) to ensure that identical passwords produce different hashes, defeating rainbow table and precomputation attacks. Modern [password hashing](/glossary/) functions (bcrypt, scrypt, Argon2) are intentionally slow to resist brute-force attacks. Passwords should never be stored reversibly. The salt should be stored alongside the hash.
 
 ---
 
 ### Authentication
 
-**Question 5.** Multi-factor authentication (MFA) requires:
+**Question 5.** [Multi-factor authentication (MFA)](/glossary/) requires:
 
 (A) Two or more passwords for the same account
 (B) Two or more independent factors from different categories (something you know, have, are)
@@ -79,7 +79,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** MFA requires credentials from at least two independent categories: something you know (password, PIN), something you have (security token, phone), and something you are (biometrics). Using two passwords from the same category (know) is not true MFA. MFA significantly reduces the risk of account compromise because an attacker must defeat multiple independent factors.
+**Explanation:** MFA requires credentials from at least two independent categories: something you know (password, PIN), something you have (security [token](/glossary/), phone), and something you are (biometrics). Using two passwords from the same category (know) is not true MFA. MFA significantly reduces the risk of account compromise because an attacker must defeat multiple independent factors.
 
 ---
 
@@ -88,7 +88,7 @@ sidebar_position: 50
 (A) Salted bcrypt with a high iteration count
 (B) NTLM (NT LAN Manager)
 (C) Kerberos with AES-256
-(D) OAuth 2.0 with PKCE
+(D) [OAuth](/glossary/) 2.0 with PKCE
 
 **Correct Answer:** (B)
 
@@ -126,7 +126,7 @@ sidebar_position: 50
 
 ### OWASP Top 10
 
-**Question 9.** SQL injection is classified under which OWASP category?
+**Question 9.** [SQL injection](/glossary/) is classified under which OWASP category?
 
 (A) Broken Access Control
 (B) Injection
@@ -148,7 +148,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** Broken Access Control encompasses vulnerabilities where users can perform actions beyond their authorized scope. This includes privilege escalation, IDOR (Insecure Direct Object References), forced browsing, and missing function-level access control. It is consistently one of the most prevalent vulnerability classes in web applications. Defenses include deny-by-default policies, server-side enforcement, and automated access control testing.
+**Explanation:** Broken Access Control encompasses vulnerabilities where users can perform actions beyond their authorized scope. This includes privilege escalation, IDOR (Insecure Direct Object References), forced browsing, and missing function-level access control. It is consistently one of the most prevalent [vulnerability](/glossary/) classes in web applications. Defenses include deny-by-default policies, server-side enforcement, and automated access control testing.
 
 ---
 
@@ -215,7 +215,7 @@ sidebar_position: 50
 
 **Correct Answer:** (B)
 
-**Explanation:** RTO is the maximum duration an organization can tolerate a system being offline after an incident before unacceptable business consequences occur. RPO (Recovery Point Objective) defines the maximum acceptable data loss measured in time (e.g., you can afford to lose at most 4 hours of data). RTO and RPO drive backup strategies and disaster recovery planning.
+**Explanation:** RTO is the maximum duration an organization can tolerate a system being offline after an incident before unacceptable business consequences occur. RPO (Recovery Point Objective) defines the maximum acceptable data loss measured in time (e.g., you can afford to lose at most 4 hours of data). RTO and RPO drive [backup](/glossary/) strategies and disaster recovery planning.
 
 ## Intuition
 
@@ -223,13 +223,13 @@ sidebar_position: 50
 
 **Why it matters:** Without understanding fundamentals, you cannot evaluate security products, design secure architectures, or respond to incidents effectively.
 
-**The key insight:** Security is a human problem as much as a technical one, social engineering exploits human psychology, not just software bugs.
+**The key insight:** Security is a human problem as much as a technical one, [social engineering](/glossary/) exploits human psychology, not just software bugs.
 
 ## Common Mistakes
 
 **Confusing authentication with authorisation:** Authentication verifies identity. Authorisation determines permissions. A user can be authenticated but unauthorised for specific actions. Implement both.
 
-**Using symmetric encryption for key exchange:** Symmetric encryption requires both parties to share the same key. Exchanging this key securely is the problem. Use asymmetric encryption for key exchange, then switch to symmetric for bulk data.
+**Using symmetric encryption for [key exchange](/glossary/):** Symmetric encryption requires both parties to share the same key. Exchanging this key securely is the problem. Use asymmetric encryption for key exchange, then switch to symmetric for bulk data.
 
 **Trusting client-side validation:** Client-side validation improves user experience but provides no security. Attackers can bypass it by modifying HTTP requests. Always validate on the server. Client-side checks are a convenience, not a security control.
 

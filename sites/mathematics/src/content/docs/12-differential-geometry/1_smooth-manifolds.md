@@ -22,7 +22,7 @@ description: 'An -dimensional is a topological space that is: Comprehensive educ
 An $n$-dimensional **topological manifold** $M$ is a topological space that is:
 
 1. **Hausdorff**: distinct points have disjoint neighborhoods.
-2. **Second countable**: the topology has a countable basis.
+2. **Second countable**: the [topology](/glossary/) has a countable [basis](/glossary/).
 3. **Locally Euclidean**: every point $p \in M$ has a neighborhood $U$ homeomorphic to an open
    subset of $\mathbb{R}^n$.
 
@@ -69,20 +69,20 @@ write $M \cong N$.
 For a smooth manifold $M$ of dimension $n$, the **tangent space** $T_p M$ at $p \in M$ can be
 defined in several equivalent ways:
 
-**Definition (Derivations).** A **tangent vector** at $p$ is a linear map
+**Definition (Derivations).** A **tangent [vector](/glossary/)** at $p$ is a linear map
 $v : C^\infty(M) \to \mathbb{R}$ satisfying the Leibniz rule:
 
 $$
 v(fg) = f(p)\, v(g) + v(f)\, g(p)
 $$
 
-The space of all such derivations is $T_p M$, an $n$-dimensional vector space.
+The space of all such derivations is $T_p M$, an $n$-dimensional [vector space](/glossary/).
 
 **Definition (Curves).** A tangent vector is an equivalence class of smooth curves
 $\gamma : (-\varepsilon, \varepsilon) \to M$ with $\gamma(0) = p$, where $\gamma_1 \sim \gamma_2$
-if they have the same derivative in any chart.
+if they have the same [derivative](/glossary/) in any chart.
 
-In local coordinates $(x^1, \ldots, x^n)$, a basis for $T_p M$ is given by the partial derivative
+In local coordinates $(x^1, \ldots, x^n)$, a basis for $T_p M$ is given by the [partial derivative](/glossary/)
 operators ${\partial/\partial x^i|_p}$.
 
 **The differential.** For a smooth map $f : M \to N$, the **pushforward** or **differential**
@@ -92,7 +92,7 @@ $$
 df_p(v)(g) = v(g \circ f)
 $$
 
-for $g \in C^\infty(N)$. In coordinates, $df_p$ is represented by the Jacobian matrix.
+for $g \in C^\infty(N)$. In coordinates, $df_p$ is represented by the Jacobian [matrix](/glossary/).
 
 ### 1.5 The Cotangent Space
 
@@ -102,7 +102,7 @@ The **cotangent space** $T_p^* M$ is the dual vector space to $T_p M$. Elements 
 In coordinates, the basis dual to ${\partial/\partial x^i}$ is ${dx^i}$, defined by
 $dx^i(\partial/\partial x^j) = \delta^i_j$.
 
-The **differential** of a function $f \in C^\infty(M)$ at $p$ is the covector:
+The **differential** of a [function](/glossary/) $f \in C^\infty(M)$ at $p$ is the covector:
 
 $$
 df_p(v) = v(f)
@@ -121,7 +121,7 @@ $$
 
 where $X^i$ are smooth functions.
 
-**Integral curves.** A curve $\gamma(t)$ is an integral curve of $X$ if
+**[Integral](/glossary/) curves.** A curve $\gamma(t)$ is an integral curve of $X$ if
 $\dot{\gamma}(t) = X_{\gamma(t)}$. The **flow** $\phi_t$ of $X$ is a one-parameter family of
 diffeomorphisms.
 

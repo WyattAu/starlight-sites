@@ -16,7 +16,7 @@ description: "Study notes for Electric field with worked examples, practice prob
 
 ## Electric field
 
-Study notes for CBSE Class 12 physics - Electric field.
+Study notes for CBSE [Class 12](/glossary/) physics - Electric field.
 
 ## Key Concepts
 

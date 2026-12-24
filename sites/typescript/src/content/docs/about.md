@@ -11,7 +11,7 @@ categories:
 
 ## About Wyatt's Notes, TypeScript
 
-Wyatt's Notes delivers comprehensive study materials for TypeScript programming. These notes cover TypeScript's type system, generics, utility types, and integration with JavaScript frameworks, building the skills needed for scalable web application development.
+Wyatt's Notes delivers comprehensive study materials for [TypeScript](/glossary/) programming. These notes cover TypeScript's type system, generics, utility types, and integration with JavaScript frameworks, building the skills needed for scalable web application development.
 
 ### Why Trust These Resources?
 

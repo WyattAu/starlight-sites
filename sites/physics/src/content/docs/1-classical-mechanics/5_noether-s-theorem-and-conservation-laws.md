@@ -22,15 +22,15 @@ description: "Noether's theorem: every continuous symmetry of the action gives a
 Attempt these from memory before reading.
 
 - State Noether's theorem in one sentence.
-- Which symmetry gives conservation of momentum? Of angular momentum? Of energy?
+- Which symmetry gives conservation of [momentum](/glossary/)? Of [angular momentum](/glossary/)? Of energy?
 - What does "up to a boundary term" mean in the statement?
 - Is Noether's theorem about symmetries of the equations, or of the Lagrangian?
 
 ## Motivation: the dictionary between symmetry and conservation
 
 Before Noether (1918), conservation laws were empirical facts, each proved
-separately: momentum conservation from Newton's third law, energy conservation
-from the work-energy theorem, angular momentum from central forces. Nothing
+separately: momentum conservation from [Newton's third law](/glossary/), energy conservation
+from the [work](/glossary/)-energy theorem, angular momentum from central forces. Nothing
 connected them.
 
 Noether's theorem says they are all the same phenomenon. A continuous symmetry
@@ -88,7 +88,7 @@ Is a constant of motion.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-The chain rule: dL/dt = (partial L / partial q) q-dot + (partial L / partial q-dot) q-ddot (no explicit time term). The Euler-Lagrange equation swaps partial L / partial q with d/dt (partial L / partial q-dot), so dL/dt = d/dt (q-dot partial L / partial q-dot). The quantity E := q-dot partial L / partial q-dot - L has zero derivative: E is conserved. For L = T - V with T quadratic in velocities, E equals the total energy T + V: the conservation of energy is exactly time-translation symmetry.
+The chain rule: dL/dt = (partial L / partial q) q-dot + (partial L / partial q-dot) q-ddot (no explicit time term). The Euler-Lagrange equation swaps partial L / partial q with d/dt (partial L / partial q-dot), so dL/dt = d/dt (q-dot partial L / partial q-dot). The quantity E := q-dot partial L / partial q-dot - L has zero derivative: E is conserved. For L = T - V with T quadratic in velocities, E equals the total energy T + V: the [conservation of energy](/glossary/) is exactly time-translation symmetry.
 
 </div>
 </details>
@@ -270,7 +270,7 @@ Boost symmetry is the case where the naive statement is wrong, and it is worth
 working through.
 
 A free particle has $L = \frac12 m \dot x^2$, which is *not* invariant under a
-Galilean boost $x \to x + vt$: the kinetic energy picks up
+Galilean boost $x \to x + vt$: the [kinetic energy](/glossary/) picks up
 $m v \dot x + \frac12 m v^2 t$. But those extra terms are a total time
 derivative, $\frac{d}{dt}(m v x + \frac12 m v^2 t)$, and Noether's theorem is
 stated "up to a boundary term" exactly for this reason.
@@ -282,7 +282,7 @@ Q = m\dot x - m v,
 $$
 
 which is the momentum in the boosted frame. The boost symmetry gives
-conservation of *the velocity of the centre of mass*, not a new independent
+conservation of *the [velocity](/glossary/) of the centre of mass*, not a new independent
 quantity. Getting this wrong -- expecting a new conserved quantity from every
 transformation -- is the standard error.
 
@@ -295,7 +295,7 @@ transformation -- is the standard error.
 | Discrete symmetries give conserved quantities | no | parity is a symmetry of electromagnetism but nothing is conserved by it |
 | Every conserved quantity comes from a symmetry of $q$ | no | momentum can be conserved with no obvious coordinate symmetry |
 | Symmetry of the *equations* is enough | no | the theorem needs symmetry of the *action* |
-| Noether's theorem applies to dissipative systems | no | friction is not derivable from a Lagrangian |
+| Noether's theorem applies to dissipative systems | no | [friction](/glossary/) is not derivable from a Lagrangian |
 
 </div>
 
@@ -310,7 +310,7 @@ symmetry, and neither produces a Noether current.
   requiring invariance under $SU(3) \times SU(2) \times U(1)$. Each gauge
   symmetry gives a conserved current, and the associated charges are electric
   charge, weak isospin and colour.
-- **General relativity.** Killing vectors of a spacetime metric play the role of
+- **[General relativity](/glossary/).** Killing vectors of a spacetime metric play the role of
   symmetry generators; a Killing vector gives a conserved quantity along
   geodesics, which is how energy and angular momentum are defined for orbits
   around a black hole.

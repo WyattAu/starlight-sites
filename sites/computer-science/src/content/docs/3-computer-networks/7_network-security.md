@@ -24,7 +24,7 @@ Must share the key securely before communication.
 
 <div class="table-wrap">
 
-| Algorithm | Key Size | Block Size | Status     |
+| [Algorithm](/glossary/) | Key Size | Block Size | Status     |
 | --------- | -------- | ---------- | ---------- |
 | DES       | 56 bits  | 64 bits    | Insecure   |
 | 3DES      | 168 bits | 64 bits    | Deprecated |
@@ -108,7 +108,7 @@ TLS 1.3 (RFC 8446) provides a clean, secure design:
 
 ### 7.4 Firewalls
 
-A **firewall** controls network traffic based on security rules.
+A **[firewall](/glossary/)** controls network traffic based on security rules.
 
 **Types:**
 
@@ -116,7 +116,7 @@ A **firewall** controls network traffic based on security rules.
 
 | Type                   | Layer | Mechanism                                  |
 | ---------------------- | ----- | ------------------------------------------ |
-| Packet filtering       | 3     | Permit/deny based on src, dst, port, proto |
+| [Packet](/glossary/) filtering       | 3     | Permit/deny based on src, dst, port, proto |
 | Stateful inspection    | 3--4  | Tracks connection state (TCP states)       |
 | Application gateway    | 7     | Proxy for specific applications            |
 | Next-generation (NGFW) | 3--7  | Deep packet inspection, IDS/IPS, app ID    |
@@ -170,7 +170,7 @@ A **Virtual Private Network** creates an encrypted tunnel over a public network.
 
 <div class="table-wrap">
 
-| Technology | Layer | Protocol      | Use Case                    |
+| Technology | Layer | [Protocol](/glossary/)      | Use Case                    |
 | ---------- | ----- | ------------- | --------------------------- |
 | IPsec      | 3     | AH, ESP       | Site-to-site, remote access |
 | SSL/TLS    | 4--7  | TLS 1.3       | Client-to-site (OpenVPN)    |
@@ -182,7 +182,7 @@ A **Virtual Private Network** creates an encrypted tunnel over a public network.
 **IPsec architecture (RFC 4301):**
 
 - **Security Association (SA):** A one-way logical connection with parameters: SPI (Security
-  Parameters Index), destination IP, protocol (AH or ESP), encryption algorithm, key, lifetime.
+  Parameters [Index](/glossary/)), destination IP, protocol (AH or ESP), encryption algorithm, key, lifetime.
 - **IKE (Internet Key Exchange):** Protocol for establishing SAs. IKEv2 is the current standard.
   Uses Diffie-Hellman for key exchange and digital signatures for authentication.
 - **AH (Authentication Header):** Provides integrity and authentication but NOT confidentiality.
@@ -235,7 +235,7 @@ TLS with certificate pinning, mutual authentication, VPNs.
 **ARP spoofing.** See Section 4.4. An attacker sends forged ARP messages to redirect traffic through
 Their machine.
 
-**DNS spoofing (cache poisoning).** Injecting forged DNS records into a resolver's cache,
+**DNS spoofing ([cache](/glossary/) poisoning).** Injecting forged DNS records into a resolver's cache,
 redirecting Users to malicious sites. Defences: DNSSEC (cryptographic signatures on DNS records),
 source port Randomisation, TSIG.
 

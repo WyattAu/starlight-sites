@@ -365,7 +365,7 @@ $$
 
 1. Protonation of the alcohol to form an alkyloxonium ion ($\mathrm{ROH}_2^+$), making
    $-\mathrm{OH}_2^+$ a good leaving group.
-2. Loss of water to form a carbocation (rate-determining step).
+2. Loss of water to form a carbocation ([rate-determining step](/glossary/)).
 3. Loss of a proton ($\mathrm{H}^+$) from an adjacent carbon, forming the C=C double bond.
 
 **Zaitsev's rule:** The major product is the more substituted alkene (the one with more alkyl groups

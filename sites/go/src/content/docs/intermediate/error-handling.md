@@ -20,7 +20,7 @@ categories:
 
 ## The Error Interface
 
-Go's error handling is convention-based. The `error` interface has a single method:
+Go's error handling is convention-based. The `error` [interface](/glossary/) has a single [method](/glossary/):
 
 ```go
 type error interface {
@@ -53,7 +53,7 @@ defer f.Close()
 
 ## Sentinel Errors
 
-Sentinel errors are predefined error values that the caller can compare against:
+[Sentinel errors](/glossary/) are predefined error values that the caller can compare against:
 
 ```go
 var ErrNotFound = errors.New("not found")
@@ -106,7 +106,7 @@ if errors.As(err, &perr) {
 
 ## Error Wrapping
 
-Go 1.13 introduced `fmt.Errorf` with `%w` verb for error wrapping, along with `errors.Is` and
+Go 1.13 introduced `fmt.Errorf` with `%w` verb for [error wrapping](/glossary/), along with `errors.Is` and
 `errors.As` for inspecting wrapped errors.
 
 ### Wrapping with `%w`
@@ -127,7 +127,7 @@ Accessible via `errors.Is` and `errors.As`.
 ### `%w` vs `%v`
 
 - `%w` wraps the error, making it accessible to `errors.Is` and `errors.As`.
-- `%v` (or `%s`) formats the error as a string. The original error is not accessible.
+- `%v` (or `%s`) formats the error as a [string](/glossary/). The original error is not accessible.
 
 ```go
 err1 := fmt.Errorf("context: %w", originalErr) // wrapped
@@ -174,7 +174,7 @@ if errors.As(err, &terr) {
 
 ### Custom Unwrap
 
-To make a custom error type compatible with `errors.Is` and `errors.As`Implement the
+To [make](/glossary/) a custom error type compatible with `errors.Is` and `errors.As`Implement the
 `Unwrap() error` method:
 
 ```go
@@ -225,7 +225,7 @@ Panics unwind the stack, running deferred functions. If unhandled, the program c
 
 ### Recover
 
-`recover` stops a panic and returns the panic value. It is only useful inside a deferred function:
+`recover` stops a panic and returns the panic value. It is only useful inside a deferred [function](/glossary/):
 
 ```go
 func safeDivide(a, b float64) (result float64, err error) {
@@ -249,7 +249,7 @@ func safeDivide(a, b float64) (result float64, err error) {
 Panics are appropriate for:
 
 - Invariant violations (programming bugs)
-- Unreachable code paths (`default` in a type switch covering all cases)
+- Unreachable code paths (`default` in a [type switch](/glossary/) covering all cases)
 - Initialization failures in `init()` functions
 
 Panics are not appropriate for:
@@ -259,7 +259,7 @@ Panics are not appropriate for:
 
 ### Recover at the Top Level
 
-In servers, recover panics at the handler level to prevent a single panic from crashing the entire
+In servers, recover panics at the [handler](/glossary/) level to prevent a single panic from crashing the entire
 Process:
 
 ```go
@@ -278,9 +278,9 @@ func handler(w http.ResponseWriter, r *http.Request) {
 
 **Errors are values, not exceptions:** Go treats errors like any other return value, you get them back from functions and check them explicitly. This is like a function that always hands you a receipt: you look at it to see if the transaction succeeded or failed. There's no hidden control flow, no try-catch blocks that might jump somewhere unexpected.
 
-**Why it matters:** Explicit error handling forces you to think about failure modes at every step. While it can feel verbose, it makes error paths visible and debuggable. You always know where errors are checked and how they propagate up the call stack.
+**Why it matters:** [Explicit error handling](/glossary/) forces you to think about failure modes at every step. While it can feel verbose, it makes error paths visible and debuggable. You always know where errors are checked and how they propagate up the call stack.
 
-**The key insight:** Error wrapping with %w creates a chain of context, each layer adds information about what it was trying to do, while preserving the ability to inspect the original error with errors.Is and errors.As.
+**The key insight:** Error wrapping with %w creates a chain of [context](/glossary/), each layer adds information about what it was trying to do, while preserving the ability to inspect the original error with errors.Is and errors.As.
 
 ## Common Pitfalls
 
@@ -299,7 +299,7 @@ func handler(w http.ResponseWriter, r *http.Request) {
 5. **Using `%v` instead of `%w` when wrapping.** `%v` formats the error as a string, losing the
    ability to inspect the chain with `errors.Is`/`errors.As`.
 
-6. **Recover outside of defer.** `recover` only works inside deferred functions. Calling it anywhere
+6. **Recover outside of [defer](/glossary/).** `recover` only works inside deferred functions. Calling it anywhere
    else always returns `nil`.
 
 7. **String-based error matching.** Using `strings.Contains(err.Error(), "not found")` is fragile.

@@ -40,7 +40,7 @@ The format of the binary dictates how the OS parses and maps the file into virtu
 - **MS-DOS Stub:** A legacy header ensuring the program prints "This program cannot be run in DOS
   mode" if executed on 16-bit DOS.
 - **PE Header:** Contains the "Optional Header" (which is actually mandatory) defining the entry
-  point, stack size, and subsystem (Console vs. GUI).
+  point, [stack](/glossary/) size, and subsystem (Console vs. GUI).
 - **Data Directories:** Pointers to tables like Imports, Exports, and Resources.
 
 ### 3. Mach-O (Mach Object)
@@ -223,10 +223,10 @@ Never both simultaneously.
 
 ### 2. Static Initialization Order Fiasco
 
-Code in `.init_array` executes before `main`. The order in which object files populate this array is
+Code in `.init_array` executes before `main`. The order in which [object](/glossary/) files populate this [array](/glossary/) is
 Generally undefined across translation units [N4950 S6.6.3.2].
 
-- **Risk:** If Global A depends on Global B, but A's constructor runs before B's, the program
+- **Risk:** If Global A depends on Global B, but A's [constructor](/glossary/) runs before B's, the program
   crashes.
 - **Solution:** Avoid global objects with non-trivial constructors. Use `constinit` (C++20) or the
   "Construct on First Use" idiom (static local variables).
@@ -246,7 +246,7 @@ non-zero values will bloat the file on disk.
 
 ELF is the dominant binary format on Linux and forms the basis for understanding how the OS
 Interacts with compiled C++ code. Every ELF file begins with an ELF header that identifies the file
-Class (32-bit or 64-bit), endianness, and file type (relocatable, executable, shared object, or core
+[Class](/glossary/) (32-bit or 64-bit), endianness, and file type (relocatable, executable, shared object, or core
 Dump).
 
 ### The ELF Header
@@ -327,7 +327,7 @@ And `.bss` share a `PT_LOAD` segment mapped as Read+Write.
 
 ### The `.eh_frame` Section
 
-This section contains **exception handling frame information** -- the data required for C++ stack
+This section contains **[exception](/glossary/) handling frame information** -- the data required for C++ stack
 Unwinding during exception propagation and for debuggers to walk the call stack. It is present even
 in `-fno-exceptions` builds because it is used by `std::terminate` and signal handlers.
 
@@ -342,7 +342,7 @@ in `-fno-exceptions` builds because it is used by `std::terminate` and signal ha
 These sections implement **dynamic linking** at runtime:
 
 - **GOT (Global Offset Table):** An array of pointers, one per external symbol. Initially points to
-  the PLT stub. After resolution, points to the actual function/data.
+  the PLT stub. After resolution, points to the actual [function](/glossary/)/data.
 - **PLT (Procedure Linkage Table):** Code stubs that jump through the GOT. On first call, the stub
   invokes the dynamic loader to resolve the symbol and patch the GOT entry.
 
@@ -472,7 +472,7 @@ target_compile_options(app PRIVATE -ftls-model=initial-exec)
 ```
 
 Use `initial-exec` for performance-critical `thread_local` variables in executables. It breaks if
-the variable is accessed from a dynamically loaded shared library
+the [variable](/glossary/) is accessed from a dynamically loaded shared library
 ---
 
 ## Mach-O Structure in Depth
@@ -501,7 +501,7 @@ the binary. Modifying any signed byte (including patching instructions) invalida
 and causes the OS to refuse to load the binary.
 This has implications for:
 
-- **JIT compilation:** Must use `MAP_JIT` with `pthread_jit_write_protect_np` on ARM64 macOS.
+- **JIT [compilation](/glossary/):** Must use `MAP_JIT` with `pthread_jit_write_protect_np` on ARM64 macOS.
 - **Self-modifying code:** Requires re-signing or disabling SIP (System Integrity Protection).
 
 ### dyld Shared Cache
@@ -524,8 +524,8 @@ Execution.
 | :-------------- | :----------------------------------------------------------------------- |
 | `.debug_info`   | Core debug info (type descriptions, variable locations)                  |
 | `.debug_abbrev` | Abbreviation tables for `.debug_info`                                    |
-| `.debug_line`   | Source file/line number mappings                                         |
-| `.debug_str`    | String literals (file paths, variable names)                             |
+| `.debug_line`   | [Source file](/glossary/)/line number mappings                                         |
+| `.debug_str`    | [String](/glossary/) literals (file paths, variable names)                             |
 | `.debug_frame`  | Call frame information for unwinding (`.eh_frame` is the runtime subset) |
 
 </div>
@@ -553,7 +553,7 @@ Executable itself. MSVC always generates a `.pdb` in debug builds and optionally
   swap). This is especially problematic on memory-constrained embedded systems.
 - **Forgetting that `const` globals go to `.rodata`. Not `.data`.** A `const` global initialized to a
   non-zero value does not increase `.data` size -- it increases `.rodata` size. However, if you take
-  a pointer to a `const` global and cast away constness, modifying it through that pointer will
+  a [pointer](/glossary/) to a `const` global and cast away constness, modifying it through that pointer will
   trigger a segfault (`.rodata` is mapped read-only).
 - **Not stripping debug symbols for release builds.** An unstripped release binary can be 2-10x
   larger than a stripped one, purely due to DWARF debug sections. Always strip before distribution,

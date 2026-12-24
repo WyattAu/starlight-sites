@@ -26,7 +26,7 @@ problems. The syllabus is designed to provide a balanced coverage of both classi
 physics.
 
 The course is structured into **compulsory topics** (Papers 1A and 1B) and **elective topics**
-(Paper 2). All candidates must study the compulsory topics; candidates then choose ONE elective
+([Paper](/glossary/) 2). All candidates must study the compulsory topics; candidates then choose ONE elective
 Topic from the four available options.
 
 ---
@@ -169,7 +169,7 @@ notes.
 
 </div>
 
-Paper 2 consists of structured questions based on the chosen elective. Each elective carries equal
+[Paper 2](/glossary/) consists of structured questions based on the chosen elective. Each elective carries equal
 Weighting (20% of the total mark).
 
 ---
@@ -693,7 +693,7 @@ measurement of $5.47 \mathrm{ mm}$ gives a corrected value of $5.47 - 0.03 = 5.4
 
 ### Structured Questions
 
-DSE Physics Paper 1 contains structured questions. Each question has 3-8 parts, progressing From
+DSE Physics [Paper 1](/glossary/) contains structured questions. Each question has 3-8 parts, progressing From
 basic recall to calculation and explanation.
 
 **Approach:**

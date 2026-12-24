@@ -9,20 +9,20 @@ description: "The binomial model with the replication argument proved, risk-neut
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"name": "Home", "url": "https://wyattau.com"}, {"name": "finance", "url": "https://finance.wyattau.com"}, {"name": "Derivatives", "url": "https://finance.wyattau.com/3-derivatives"}]}
 </script>
 
-Derivatives are where no-arbitrage earns its keep: the replication argument prices an option
+Derivatives are where no-[arbitrage](/glossary/) earns its keep: the [replication](/glossary/) argument prices an option
 without knowing anyone's risk preferences, and the binomial model is the cleanest laboratory for
 it.
 
-- **The binomial model**; one period, two states: the replicating portfolio solved, the
-  risk-neutral probability constructed, and multi-period extension by backward induction.
-- **Put-call parity and bounds**; from no-arbitrage directly, with the bound arguments for
+- **The binomial model**; one period, two states: the [replicating portfolio](/glossary/) solved, the
+  [risk-neutral probability](/glossary/) constructed, and multi-period extension by backward induction.
+- **[Put-call parity](/glossary/) and bounds**; from no-arbitrage directly, with the bound arguments for
   American features.
 
 Opening pages landing next in this track.
 
 ## Prerequisites
 
-The [principles track](/1-principles/); specifically replication and the law of one price; and
+The [principles track](/1-principles/); specifically replication and the [law of one price](/glossary/); and
 conditional expectation from probability. The continuous-time limit is stated honestly as a
 limit; no stochastic calculus is assumed at this level.
 

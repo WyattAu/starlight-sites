@@ -53,7 +53,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The IB Diploma Programme demands breadth and depth across six subject groups, plus the Core (TOK, Extended Essay, and CAS). This hub page is your roadmap to every resource on this site, organised by subject, with study strategies tailored to IB's unique assessment approach.
+The IB Diploma Programme demands breadth and depth across six subject groups, plus the [Core](/glossary/) (TOK, Extended Essay, and CAS). This hub page is your roadmap to every resource on this site, organised by subject, with study strategies tailored to IB's unique assessment approach.
 
 Whether you are preparing for Paper 1, Paper 2, or the internal assessments, this page connects you to everything you need. Start here, then drill into the subjects that matter most to your exam success.
 
@@ -238,7 +238,7 @@ IB Mathematics covers number and algebra, functions, geometry and trigonometry, 
 
 ## Computer Science
 
-IB Computer Science covers system fundamentals, computer organisation, networks, computational thinking, data structures, resource management, control, and object-oriented programming. The course balances theory with Java programming skills.
+IB [Computer Science](/glossary/) covers system fundamentals, computer organisation, networks, computational thinking, data structures, resource management, control, and object-oriented programming. The course balances theory with Java programming skills.
 
 ### Topic Notes
 
@@ -264,7 +264,7 @@ IB Computer Science covers system fundamentals, computer organisation, networks,
 
 ## Economics
 
-IB Economics covers microeconomics, macroeconomics, international economics, development economics, quantitative economics, and game theory. The course emphasises diagram analysis, evaluation, and real-world application.
+IB [Economics](/glossary/) covers microeconomics, macroeconomics, international economics, development economics, quantitative economics, and game theory. The course emphasises diagram analysis, evaluation, and real-world application.
 
 ### Topic Notes
 
@@ -287,7 +287,7 @@ IB Economics covers microeconomics, macroeconomics, international economics, dev
 
 ## Geography
 
-IB Geography covers climate change and hazards, freshwater issues, population distribution, urban environments, and economic development. The course combines case study knowledge with data interpretation skills.
+IB [Geography](/glossary/) covers climate change and hazards, freshwater issues, population distribution, urban environments, and economic development. The course combines case study knowledge with data interpretation skills.
 
 ### Topic Notes
 
@@ -314,7 +314,7 @@ IB Geography covers climate change and hazards, freshwater issues, population di
 
 ## History
 
-IB History examines the Cold War, authoritarian states, and comparative studies. The course demands source analysis, essay writing, and the ability to construct historically valid arguments.
+IB [History](/glossary/) examines the Cold War, authoritarian states, and comparative studies. The course demands source analysis, essay writing, and the ability to construct historically valid arguments.
 
 ### Topic Notes
 
@@ -345,7 +345,7 @@ IB English covers language and literature analysis, including poetry, prose, and
 
 ## Psychology
 
-IB Psychology covers biological, cognitive, developmental, social, and abnormal psychology, plus research methods. HL students study additional topics and complete an extended essay in psychology.
+IB [Psychology](/glossary/) covers biological, cognitive, developmental, social, and abnormal psychology, plus research methods. HL students study additional topics and complete an extended essay in psychology.
 
 ### Topic Notes
 

@@ -24,7 +24,7 @@ Classify the ODE $y"' + xy' + e^x y = \cos x$ by order, linearity, and homogenei
 <details>
 <summary>Solution</summary>
 
-_Solution._ Second-order (highest derivative is $y''$), linear ($y$, $y'$, $y''$ appear linearly
+_Solution._ Second-order (highest [derivative](/glossary/) is $y''$), linear ($y$, $y'$, $y''$ appear linearly
 with coefficient functions of $x$ only), nonhomogeneous ($\cos x \neq 0$). $\blacksquare$
 
 _If you get this wrong, revise:_ Section 1.2 (Classification of ODEs).
@@ -393,7 +393,7 @@ _If you get this wrong, revise:_ Section 5.8 (Worked Example: Inverse Laplace Tr
 
 ### Problem 18 (Fourier Series)
 
-Find the Fourier series of
+Find the Fourier [series](/glossary/) of
 $f(x) = \begin{cases} 1 & 0 \lt x \lt \pi \\ -1 & -\pi \lt x \lt 0 \end{cases}$ Extended
 $2\pi$-periodically (the square wave).
 
@@ -446,7 +446,7 @@ Find and classify the critical points of $x' = y - x^2$, $y' = x - y^2$.
 _Solution._ Set $y - x^2 = 0$ and $x - y^2 = 0$. From the first equation $y = x^2$ Substituting Into
 the second: $x - x^4 = 0$ So $x(1 - x^3) = 0$.
 
-$x = 0 \implies y = 0$. Critical point: $(0, 0)$. $x = 1 \implies y = 1$. Critical point: $(1, 1)$.
+$x = 0 \implies y = 0$. [Critical point](/glossary/): $(0, 0)$. $x = 1 \implies y = 1$. Critical point: $(1, 1)$.
 
 Jacobian: $J = \begin{pmatrix} -2x & 1 \\ 1 & -2y \end{pmatrix}$.
 
@@ -478,9 +478,9 @@ $\blacksquare$
 
 **Problem.** Solve $y'' - 5y' + 6y = e^x$.
 
-**Solution.** Complementary function (from above): $y_c = Ae^{2x} + Be^{3x}$.
+**Solution.** Complementary [function](/glossary/) (from above): $y_c = Ae^{2x} + Be^{3x}$.
 
-Particular integral: try $y_p = Ce^x$. Substituting:
+Particular [integral](/glossary/): try $y_p = Ce^x$. Substituting:
 $Ce^x - 5Ce^x + 6Ce^x = 2Ce^x = e^x \implies C = 1/2$.
 
 General solution: $y = Ae^{2x} + Be^{3x} + \frac{1}{2}e^x$.
@@ -489,7 +489,7 @@ $\blacksquare$
 
 ## Intuition
 
-Ordinary differential equations describe how quantities evolve, and each method in this problem set corresponds to a different structural pattern. Separable equations factorise the rate of change; linear first-order equations have integrating factors that straighten them out; constant-coefficient equations have exponential solutions because exponentials are eigenfunctions of differentiation. The Laplace transform converts differential equations into algebraic ones by shifting the problem from the time domain to the frequency domain. Phase plane analysis reveals the qualitative behaviour of systems without solving them explicitly, like reading the weather from a map rather than computing every air molecule.
+Ordinary differential equations describe how quantities evolve, and each method in this problem set corresponds to a different structural pattern. Separable equations factorise the rate of change; linear first-order equations have integrating factors that straighten them out; constant-coefficient equations have exponential solutions because exponentials are eigenfunctions of [differentiation](/glossary/). The Laplace transform converts differential equations into algebraic ones by shifting the problem from the time [domain](/glossary/) to the frequency domain. Phase plane analysis reveals the qualitative behaviour of systems without solving them explicitly, like reading the weather from a map rather than computing every air molecule.
 
 ## Common Pitfalls
 

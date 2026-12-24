@@ -19,7 +19,7 @@ description: 'Every bounded entire function is constant. Comprehensive education
 
 ### 11.1 Liouville's Theorem
 
-**Theorem 11.1 (Liouville's Theorem).** Every bounded entire function is constant.
+**Theorem 11.1 (Liouville's Theorem).** Every bounded entire [function](/glossary/) is constant.
 
 _Proof._ If $|f(z)| \leq M$ for all $z$, then by Cauchy's estimates with $R$ arbitrarily large:
 $|f'(z_0)| \leq \frac{M}{R} \to 0$ as $R \to \infty$. So $f'(z) = 0$ for all $z$, meaning $f$ is
@@ -27,7 +27,7 @@ constant. $\blacksquare$
 
 ### 11.2 The Fundamental Theorem of Algebra
 
-**Theorem 11.2 (Fundamental Theorem of Algebra).** Every non-constant polynomial
+**Theorem 11.2 (Fundamental Theorem of Algebra).** Every non-constant [polynomial](/glossary/)
 $p(z) \in \mathbb{C}[z]$ has a root in $\mathbb{C}$.
 
 _Proof._ Suppose $p(z)$ has no root. Then $f(z) = 1/p(z)$ is entire. Since $|p(z)| \to \infty$ as
@@ -36,8 +36,8 @@ constant, a contradiction. $\blacksquare$
 
 ### 11.3 The Maximum Modulus Principle
 
-**Theorem 11.3 (Maximum Modulus Principle).** If $f$ is analytic and non-constant on a domain $D$,
-then $|f|$ has no local maximum in $D$.
+**Theorem 11.3 (Maximum Modulus Principle).** If $f$ is analytic and non-constant on a [domain](/glossary/) $D$,
+then $|f|$ has no [local maximum](/glossary/) in $D$.
 
 **Corollary 11.4.** If $f$ is analytic on a bounded domain $D$ and continuous on
 $\bar{D} = D \cup \partial D$, then $|f|$ attains its maximum on $\partial D$.
@@ -98,7 +98,7 @@ $\mathbb{C}$. A stronger result (Picard's great theorem) states that the image o
 point. Liouville's theorem is used in proving both.
 
 **Application 3: Density of polynomials.** The set of polynomials is dense in the space of entire
-functions with respect to uniform convergence on compact subsets (Runge's theorem).
+functions with respect to uniform [convergence](/glossary/) on compact subsets (Runge's theorem).
 
 ### 11.8 Maximum Modulus Applications
 
@@ -186,7 +186,7 @@ Liouville's theorem states that bounded entire functions must be constant, which
 ## Cross-References
 
 - **[Cauchy's Integral Formula](/6-complex-analysis/cauchy-s-integral-formula/)**: Cauchy's estimates provide the quantitative foundation for Liouville's theorem.
-- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Power series representations reveal the local behavior of analytic functions near singularities.
+- **[Taylor and Laurent Series](/6-complex-analysis/taylor-and-laurent-series/)**: Power [series](/glossary/) representations reveal the local behavior of analytic functions near singularities.
 - **[Conformal Mappings](/6-complex-analysis/conformal-mappings/)**: The Riemann mapping theorem uses maximum modulus principles to establish conformal equivalences.
 
 - [Classical Mechanics](https://physics.wyattau.com/1-classical-mechanics/)

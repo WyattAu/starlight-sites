@@ -35,7 +35,7 @@ minimal restrictions.
 
 - **Permissions**: Use, copy, modify, merge, publish, distribute, sublicense, sell
 - **Conditions**: Include copyright notice, state changes, include licence
-- **Limitations**: No liability, no warranty, patent grant
+- **Limitations**: No liability, no warranty, [patent grant](/glossary/)
 - **Use case**: Enterprise software, large projects
 - **Popularity**: Second most popular, preferred by Google, Microsoft
 
@@ -55,7 +55,7 @@ minimal restrictions.
 
 ## Copyleft Licences
 
-Copyleft licences require derivative works to be distributed under the same
+[Copyleft](/glossary/) licences require derivative works to be distributed under the same
 licence terms, ensuring software remains free.
 
 ### GNU General Public Licence (GPL)
@@ -64,7 +64,7 @@ licence terms, ensuring software remains free.
 - **Conditions**: Include source code, same licence for derivatives
 - **Limitations**: No liability, no warranty
 - **Use case**: Operating systems (Linux), large projects
-- **Key feature**: Strong copyleft -- derivatives must be GPL
+- **Key feature**: [Strong copyleft](/glossary/) -- derivatives must be GPL
 
 ### GNU Lesser General Public Licence (LGPL)
 
@@ -72,7 +72,7 @@ licence terms, ensuring software remains free.
 - **Conditions**: Include source code, same licence for modifications
 - **Limitations**: No liability, no warranty
 - **Use case**: Libraries that want to allow proprietary use
-- **Key feature**: Weak copyleft -- only modifications to the library must be LGPL
+- **Key feature**: [Weak copyleft](/glossary/) -- only modifications to the library must be LGPL
 
 ### GNU Affero General Public Licence (AGPL)
 

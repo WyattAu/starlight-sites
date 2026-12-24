@@ -35,7 +35,7 @@ This can be find in `lib/main.dart` along with other source code.
 
 ## Overview
 
-Every Dart application starts at the `main()` function. This is the entry point
+Every [Dart](/glossary/) application starts at the `main()` [function](/glossary/). This is the entry point
 that the Dart VM or AOT compiler invokes when the program runs.
 
 ## Key Concepts

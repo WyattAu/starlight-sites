@@ -18,14 +18,14 @@ description: "Descriptors are the mechanism behind And the entire Attribute acce
 ## Descriptor Protocol
 
 Descriptors are the mechanism behind `property`, `classmethod`, `staticmethod` and the entire Attribute
-access system in Python. A descriptor is any object that implements at least one of
+access system in Python. A descriptor is any [object](/glossary/) that implements at least one of
 `__get__`, `__set__` or `__delete__`.
 
 ### Data vs Non-Data Descriptors
 
 <div class="table-wrap">
 
-| Type                | Methods                               | Behavior                                       |
+| [Type](/glossary/)                | Methods                               | Behavior                                       |
 | ------------------- | ------------------------------------- | ---------------------------------------------- |
 | Non-data descriptor | `__get__` only                        | Instance attribute takes precedence            |
 | Data descriptor     | `__get__` + `__set__` or `__delete__` | Descriptor always wins over instance attribute |
@@ -78,7 +78,7 @@ print(e.data)        # DataDescriptor for data (descriptor wins)
 When you access `obj.attr`Python follows this order:
 
 1. **`type(obj).__mro__`**. Search the MRO for a data descriptor with name `attr`.
-2. **`obj.__dict__`**. Check the instance dictionary.
+2. **`obj.__dict__`**. Check the instance [dictionary](/glossary/).
 3. **`type(obj).__mro__`**. Search the MRO for a non-data descriptor.
 4. Raise `AttributeError` if nothing is found.
 
@@ -179,7 +179,7 @@ class Property:
 
 ### cached_property
 
-`functools.cached_property` (Python 3.8+) caches the result of a property on the instance. It is a
+`functools.cached_property` (Python 3.8+) caches the result of a [property](/glossary/) on the instance. It is a
 non-data descriptor:
 
 ```python
@@ -220,7 +220,7 @@ Both are implemented as descriptors.
 
 ### classmethod
 
-`classmethod` transforms a method so it receives the class as its first argument instead of the
+`classmethod` transforms a [method](/glossary/) so it receives the [class](/glossary/) as its first [argument](/glossary/) instead of the
 Instance:
 
 ```python
@@ -264,7 +264,7 @@ class ClassMethod:
 
 ### staticmethod
 
-`staticmethod` wraps a function so it receives no implicit first argument:
+`staticmethod` wraps a [function](/glossary/) so it receives no implicit first argument:
 
 ```python
 class MathUtils:

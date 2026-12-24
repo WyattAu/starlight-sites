@@ -354,7 +354,7 @@ tasks.jar {
 ### Gradle Tasks
 
 Gradle's build model is based on tasks. Each task has inputs, outputs, and an action. Gradle's
-Incremental build system skips tasks whose inputs and outputs have not changed (up-to-date check).
+Incremental [build system](/glossary/) skips tasks whose inputs and outputs have not changed (up-to-date check).
 
 ```bash
 # List all available tasks

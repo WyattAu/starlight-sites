@@ -375,7 +375,7 @@ presented as restorative rather than transgressive.
 
 Both women are defined by their sexual purity -- or the loss of it. Angela is returned to her family
 because she is not a virgin; Blanche is expelled from Laurel and ultimately committed because her
-sexual history makes her unmarriageable. In both cases, the woman's value is reduced to a single
+sexual [history](/glossary/) makes her unmarriageable. In both cases, the woman's value is reduced to a single
 Physical attribute.
 
 The difference lies in agency and response. Angela exercises a form of passive resistance: she
@@ -834,7 +834,7 @@ Question 4
 - The Colombian setting is historically specific: La Violencia, the power of the Catholic Church,
   and the persistence of honour-based violence are all real features of mid-century Colombian
   society.
-- Argue that the setting is not merely backdrop but an active force: the town's geography, its
+- Argue that the setting is not merely backdrop but an active force: the town's [geography](/glossary/), its
   institutions, and its social structure all produce the conditions for Santiago's death.
 
 </details>

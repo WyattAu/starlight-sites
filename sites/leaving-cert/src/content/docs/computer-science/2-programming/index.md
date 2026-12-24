@@ -5,7 +5,7 @@ description: "This section covers programming concepts, definitions, and applica
 date: 2026-01-01T00:00:00Z
 ---
 
-This section covers computational thinking, data structures, algorithms, and systems. If Programming feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. If [Programming](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Programming
 
@@ -24,7 +24,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 If Programming feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 

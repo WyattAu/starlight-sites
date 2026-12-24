@@ -23,9 +23,9 @@ categories:
 
 ## Why Async Matters in Dart
 
-Dart runs on a **single-threaded event loop** with an isolated memory model. Unlike languages with
+[Dart](/glossary/) runs on a **single-threaded event loop** with an isolated memory model. Unlike languages with
 Threads (Java, C++, Rust), Dart uses **event-driven concurrency**, the single thread processes
-Events from a queue, interleaving async operations without blocking.
+Events from a [queue](/glossary/), interleaving async operations without blocking.
 
 This design is fundamental to Flutter's architecture: the UI must remain responsive (60 fps) while
 Performing I/O (network requests, file reads, database queries). If any operation blocks the thread,
@@ -47,7 +47,7 @@ flowchart TD
 
 ## Futures
 
-A `Future<T>` represents a value that will be available at some point in the future, either a value
+A `Future<T>` represents a value that will be available at some point in the [future](/glossary/), either a value
 of type `T` or an error. It is Dart's equivalent of JavaScript's `Promise` or Rust's `Future`.
 
 ### Creating Futures
@@ -82,7 +82,7 @@ Future<void> fail() {
 
 ### async/await
 
-The `async`/`await` syntax is syntactic sugar for working with Futures. `async` marks a function as
+The `async`/`await` syntax is syntactic sugar for working with Futures. `async` marks a [function](/glossary/) as
 Asynchronous, and `await` suspends execution until the Future completes:
 
 ```dart
@@ -267,7 +267,7 @@ class EventBus {
 
 ## Isolates
 
-Dart's answer to threads. Each isolate has its own **memory heap and event loop**, there is no
+Dart's answer to threads. Each [isolate](/glossary/) has its own **memory heap and event loop**, there is no
 Shared state between isolates. Communication is via **message passing** (ports), similar to Erlang
 Processes or Rust's `mpsc` channels.
 

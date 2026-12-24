@@ -82,11 +82,11 @@ the explanation.
 
 - **[Types and Variables](https://kotlin.wyattau.com/basics/types-and-variables/):** Type system fundamentals tested in the types section.
 - **[Control Flow](https://kotlin.wyattau.com/basics/control-flow/):** When expressions and lambda patterns.
-- **[Null Safety Deep Dive](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/):** Nullable type handling tested in null safety problems.
+- **[Null Safety Deep Dive](https://kotlin.wyattau.com/advanced/null-safety-deep-dive/):** Nullable type handling tested in [null safety](/glossary/) problems.
 
 ## Common Mistakes
 
-**Using `GlobalScope.launch`:** GlobalScope creates coroutines that outlive their intended scope and cannot be cancelled properly. Always use structured concurrency with `viewModelScope`, `lifecycleScope`, or custom scopes.
+**Using `GlobalScope.launch`:** GlobalScope creates [coroutines](/glossary/) that outlive their intended scope and cannot be cancelled properly. Always use structured concurrency with `viewModelScope`, `lifecycleScope`, or custom scopes.
 
 **Confusing `let`, `also`, `apply`, and `run`:** `let`/`run` return the last expression; `also`/`apply` return the receiver. Mixing them up leads to unexpected return values and confusing chains.
 

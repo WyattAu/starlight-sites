@@ -21,11 +21,11 @@ categories:
 
 ## Null Safety Deep Dive
 
-Dart 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
+[Dart](/glossary/) 2.12 introduced sound null safety. This is not a nullable annotation system bolted onto an
 Existing type system. It is a fundamental rewrite of the type hierarchy: `Null` is a subtype of
 every type, but only of nullable types. The compiler and runtime together guarantee that a
 non-nullable variable never holds `null` at runtime. This guarantee is **sound**, it holds across
-Function boundaries, class hierarchies, generic instantiations, and asynchronous code paths.
+[Function](/glossary/) boundaries, [class](/glossary/) hierarchies, generic instantiations, and asynchronous code paths.
 
 ### Sound vs Unsounded Null Safety
 
@@ -153,7 +153,7 @@ class Database {
 }
 ```
 
-This pattern is common in classes where initialization depends on constructor arguments or
+This pattern is common in classes where initialization depends on [constructor](/glossary/) arguments or
 Configuration that is not available at field declaration time. The `late` keyword avoids making the
 Field nullable, which would require null checks everywhere it is used.
 
@@ -229,7 +229,7 @@ int result = count ?? computeDefault();  // prints nothing if count is non-null
 #### Null-Aware Assignment (`??=`)
 
 Assigns the right-hand side to the left-hand side only if the left-hand side is null. Returns the
-Final value of the left-hand side.
+[Final](/glossary/) value of the left-hand side.
 
 ```dart
 String? name;
@@ -280,7 +280,7 @@ String? result = name
 
 ### Required Named Parameters
 
-Dart distinguishes between optional named parameters (which may be omitted and may be nullable) and
+Dart distinguishes between optional [named parameters](/glossary/) (which may be omitted and may be nullable) and
 Required named parameters (which must be provided by the caller).
 
 ```dart
@@ -305,7 +305,7 @@ void optionalNullable({String? name}) {
 }
 ```
 
-The `required` keyword is orthogonal to nullability. A required parameter can have a nullable type
+The `required` keyword is orthogonal to nullability. A required parameter can have a [nullable type](/glossary/)
 (if the caller must explicitly pass `null`), but in practice `required` is used with non-nullable
 Types to enforce that the caller provides a value.
 
@@ -403,7 +403,7 @@ String? getName() => 'Dart';
 :::
 
 :::caution
-Local is captured by a closure that could be invoked after the variable is nulled, the type checker
+Local is captured by a [closure](/glossary/) that could be invoked after the variable is nulled, the type checker
 will not promote it inside the closure.
 
 ### Migration Patterns
@@ -448,9 +448,9 @@ class User {
 
 ## Foreign Function Interface (dart:ffi)
 
-**Definition.** `dart:ffi` (Foreign Function Interface) is a Dart library that allows Dart code to
+**Definition.** `dart:ffi` (Foreign Function [Interface](/glossary/)) is a Dart library that allows Dart code to
 Call C functions directly, without writing glue code in an intermediate language. It provides
-Bindings for C types, pointers, structs, callbacks, and dynamic library loading. It is the mechanism
+Bindings for C types, pointers, structs, callbacks, and [dynamic](/glossary/) library loading. It is the mechanism
 by which Dart interacts with native system libraries, operating system APIs, and
 Performance-critical C/C++ code.
 
@@ -665,7 +665,7 @@ class PackedPoint extends Struct {
 }
 ```
 
-`@Packed(1)` means no padding between fields. `@Packed(2)` aligns fields to 2-byte boundaries, etc.
+`@Packed(1)` means no [padding](/glossary/) between fields. `@Packed(2)` aligns fields to 2-byte boundaries, etc.
 
 #### Creating and Passing Structs
 
@@ -722,7 +722,7 @@ callback.close();
 | Variant                       | Thread Safety        | Exception Handling                 | Use Case                    |
 | ----------------------------- | -------------------- | ---------------------------------- | --------------------------- |
 | `NativeCallable.listener`     | Any thread can call  | Exceptions become unhandled errors | Callbacks from any thread   |
-| `NativeCallable.isolateLocal` | Only calling isolate | Exceptions propagate to caller     | Callbacks from same isolate |
+| `NativeCallable.isolateLocal` | Only calling [isolate](/glossary/) | Exceptions propagate to caller     | Callbacks from same isolate |
 
 </div>
 :::
@@ -1133,7 +1133,7 @@ void main() {
 
 A `Completer<T>` is the manual control interface for a `Future`. Normally, `Future` values are
 Created by `async`/`await` or `Future.value`/`Future.error`. A `Completer` gives you explicit
-Control over when the future completes.
+Control over when the [future](/glossary/) completes.
 
 ```dart
 final completer = Completer<String>();
@@ -1287,7 +1287,7 @@ Pattern from TypeScript.
 
 ### Extension Methods
 
-Extension methods add functionality to existing types without subclassing or modifying the original
+[Extension methods](/glossary/) add functionality to existing types without subclassing or modifying the original
 Class.
 
 ```dart

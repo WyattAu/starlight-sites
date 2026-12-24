@@ -48,7 +48,7 @@ $\delta = 4.669\ldots$ A universal constant for all period-doubling transitions.
 <summary>The resolution</summary>
 <div class="wn-spoiler-body">
 
-After a few iterations the difference has amplified to the same scale as the values themselves (the map's Lyapunov exponent is positive: differences grow like 2 to the power of the iteration count), and the two trajectories occupy different halves of the interval. The prediction is not merely hard: it is impossible in principle past the Lyapunov time, because the initial condition's precision is finite. Lorenz's 1979 talk gave the phenomenon its name: does the flap of a butterfly's wings in Brazil set off a tornado in Texas?
+After a few iterations the difference has amplified to the same scale as the values themselves (the map's Lyapunov exponent is positive: differences grow like 2 to the [power](/glossary/) of the iteration count), and the two trajectories occupy different halves of the interval. The prediction is not merely hard: it is impossible in principle past the Lyapunov time, because the initial condition's precision is finite. Lorenz's 1979 talk gave the phenomenon its name: does the flap of a butterfly's wings in Brazil set off a tornado in Texas?
 
 </div>
 </details>
@@ -154,7 +154,7 @@ T = m\ell^2\dot\theta_1^2 + \tfrac{1}{2}m\ell^2\dot\theta_2^2
 V = -mg\ell(2\cos\theta_1 + \cos\theta_2)
 $$
 
-The kinetic energy is off-diagonal: the two angular velocities couple through the factor
+The [kinetic energy](/glossary/) is off-diagonal: the two angular velocities couple through the factor
 $\cos(\theta_1 - \theta_2)$, and that factor is where the nonlinearity concentrates. The
 Euler-Lagrange equations are two coupled second-order nonlinear ODEs with no closed-form
 solution. At small amplitude the coupling linearises ($\cos \to 1$, $\sin\theta \to \theta$)
@@ -254,7 +254,7 @@ different energies.
 <summary>Problem 19: Euler's Equations for an Asymmetric Body</summary>
 
 A rigid body with principal moments $I_1 = 1$, $I_2 = 2$, $I_3 = 3$ (in kg$\cdot$M$^2$) rotates
-freely with initial angular velocity $\boldsymbol{\omega}(0) = (0.1, 0.5, 1.0)$ rad/s.
+freely with initial angular [velocity](/glossary/) $\boldsymbol{\omega}(0) = (0.1, 0.5, 1.0)$ rad/s.
 
 (a) Verify that $T$ and $L^2$ are conserved by computing them at $t = 0$.
 
@@ -292,7 +292,7 @@ growing at the expense of $\omega_2$ Then reversing. This is the Dzhanibekov eff
 
 (a) Solve the Hamilton--Jacobi equation for a free particle in one dimension: $H = p^2/(2m)$.
 
-(b) Find the generating function $S(x, P, t)$ that transforms to constant momentum $P$.
+(b) Find the generating function $S(x, P, t)$ that transforms to constant [momentum](/glossary/) $P$.
 
 (c) Show that the new coordinate $X = \partial S/\partial P = x - Pt/m$ (a freely moving
 coordinate).
@@ -343,7 +343,7 @@ Nonlinear dynamics reveals that deterministic systems can produce unpredictable 
 
 - **[Hamiltonian Mechanics](/1-classical-mechanics/hamiltonian-mechanics/)**: Hamiltonian mechanics provides the phase space framework for analyzing nonlinear dynamics and chaos.
 - **[Hamiltonian Mechanics: Advanced Topics](/1-classical-mechanics/hamiltonian-mechanics-advanced-topics/)**: The KAM theorem and perturbation theory address the stability of Hamiltonian systems under perturbation.
-- **[Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)**: Linear stability analysis near equilibrium points provides the foundation for understanding chaotic behavior.
+- **[Small Oscillations and Normal Modes](/1-classical-mechanics/small-oscillations-and-normal-modes/)**: Linear stability analysis near [equilibrium](/glossary/) points provides the foundation for understanding chaotic behavior.
 
 - [Calculus](https://mathematics.wyattau.com/docs/calculus)
 - [Linear Algebra](https://mathematics.wyattau.com/2-linear-algebra/)

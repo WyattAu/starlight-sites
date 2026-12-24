@@ -264,7 +264,7 @@ subsidence compounds eustatic rise.
 | --------------------- | --------------------------------------------------- | ------------------------------------------------- | ------------------------------------------ |
 | **Beach nourishment** | Adding sand/shingle to a beach                      | Natural appearance, maintains tourism             | Requires regular maintenance, expensive    |
 | **Beach reprofiling** | Reshaping the beach to a gentler gradient           | Reduces wave energy, cheap                        | Temporary, may need repeated after storms  |
-| **Dune regeneration** | Planting marram grass and building sand fences      | Natural, creates habitats, cheap                  | Takes time, vulnerable to trampling        |
+| **Dune [regeneration](/glossary/)** | Planting marram grass and building sand fences      | Natural, creates habitats, cheap                  | Takes time, vulnerable to trampling        |
 | **Marsh creation**    | Allowing salt marsh to develop without intervention | Excellent wave energy absorber, high biodiversity | Requires land to be surrendered to the sea |
 | **Managed retreat**   | Allowing controlled flooding of low-value land      | Cheaper than hard engineering, creates habitats   | Compensating landowners, loss of farmland  |
 

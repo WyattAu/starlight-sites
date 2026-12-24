@@ -21,7 +21,7 @@ categories:
 
 ## Unicode Support
 
-C++ provides several character types for Unicode support and `u8` string literals for UTF-8 text.
+C++ provides several character types for Unicode support and `u8` [string](/glossary/) literals for UTF-8 text.
 However, the standard library provides minimal high-level Unicode text processing --- operations
 like case conversion, collation, normalization, and grapheme cluster segmentation require external
 Libraries. This section covers the character types, UTF-8 encoding, string literals, common
@@ -49,7 +49,7 @@ Distinct from both `unsigned char` and `char`Preventing accidental implicit conv
 
 ### UTF-8 Encoding
 
-UTF-8 is a variable-width encoding that represents every Unicode code point using 1 to 4 bytes
+UTF-8 is a [variable](/glossary/)-width encoding that represents every Unicode code point using 1 to 4 bytes
 [Unicode Standard, §3.9]:
 
 <div class="table-wrap">
@@ -157,7 +157,7 @@ Encoding-aware character types. The following challenges must be addressed with 
 A **code point** (a `char32_t` value) is not always a visible "character." Characters like `é` can
 be represented as:
 
-- **NFC (Canonical Decomposition, then Composition):** `U+00E9` (1 code point)
+- **NFC (Canonical Decomposition, then [Composition](/glossary/)):** `U+00E9` (1 code point)
 - **NFD (Canonical Decomposition):** `U+0065 U+0301` (2 code points: `e` + combining acute accent)
 
 A **grapheme cluster** is the smallest unit of text that a user perceives as a single character. The
@@ -165,7 +165,7 @@ Family emoji (U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466) is encoded a
 With zero-width joiners between them.
 
 :::caution
-Count, or grapheme cluster count. There is no standard library function to count code points or
+Count, or grapheme cluster count. There is no standard library [function](/glossary/) to count code points or
 Grapheme clusters. For production Unicode text processing, use a library like ICU, libunifex, or
 `std::text` (proposed for standardization).
 :::
@@ -236,7 +236,7 @@ void unicode_sorting_problem() {
 
 :::tip
 - **Case conversion:** Use ICU (`u_strToUpper`), or the `utf8proc` library.
-- **Collation/sorting:** Use ICU's `Collator` with the appropriate locale.
+- **Collation/[sorting](/glossary/):** Use ICU's `Collator` with the appropriate locale.
 - **Normalization:** Use ICU or `utf8proc` to normalize strings to NFC or NFD before comparison.
 - **Text segmentation:** Use ICU's `BreakIterator` for grapheme cluster, word, and sentence
   boundaries.
@@ -324,7 +324,7 @@ void utf16_utf32_literals() {
 UTF-16 is a variable-width encoding where characters in the Basic Multilingual Plane (BMP,
 U+0000..U+FFFF) are represented as a single 16-bit code unit, and supplementary characters
 (U+10000..U+10FFFF) use **surrogate pairs**, two 16-bit code units in the range `0xD800..0xDFFF`.
-This means `std::u16string::size()` does **not** return the code point count when the string
+This means `std::u16string::size()` does **not** [return](/glossary/) the code point count when the string
 Contains supplementary characters.
 
 UTF-32 is a fixed-width encoding where every code point is exactly one 32-bit code unit.
@@ -453,7 +453,7 @@ Unicode defines four normalization forms [Unicode Standard, §3.11]:
 
 <div class="table-wrap">
 
-| Form | Algorithm                                     | Use Case                                             |
+| Form | [Algorithm](/glossary/)                                     | Use Case                                             |
 | :--- | :-------------------------------------------- | :--------------------------------------------------- |
 | NFC  | Canonical Decomposition, then Composition     | Web text, general interchange                        |
 | NFD  | Canonical Decomposition                       | Internal processing, comparison                      |
@@ -464,7 +464,7 @@ Unicode defines four normalization forms [Unicode Standard, §3.11]:
 
 The critical difference between canonical and compatibility normalization is that **canonical**
 Forms preserve semantic identity (NFD `U+0065 U+0301` and NFC `U+00E9` are the same character `é`),
-While **compatibility** forms may change semantics (NFKD turns the ligature `ﬁ` into separate `f`
+While **compatibility** forms may change [semantics](/glossary/) (NFKD turns the ligature `ﬁ` into separate `f`
 And `i`And turns the superscript `²` into `2`).
 
 ```cpp

@@ -23,12 +23,12 @@ categories:
 
 C++17 introduced execution policies that enable many standard algorithms to run in parallel across
 Multiple threads. This section covers the three standard execution policies, which algorithms
-Support parallelism, data race pitfalls, the critical difference between `std::reduce` and
+Support [parallelism](/glossary/), data race pitfalls, the critical difference between `std::reduce` and
 `std::accumulate`And practical parallel pipeline patterns.
 
 ### Execution Policies
 
-C++17 introduced **execution policies** as the first argument to many standard algorithms, enabling
+C++17 introduced **execution policies** as the first [argument](/glossary/) to many standard algorithms, enabling
 Parallel and vectorized execution [N4950 §25.5]. The three standard policies are defined in
 `<execution>`:
 
@@ -47,15 +47,15 @@ Parallel and vectorized execution [N4950 §25.5]. The three standard policies ar
 The standard defines execution policies via the `is_execution_policy` type trait [N4950 §25.5.1] and
 Specifies constraints on element access functions:
 
-- **`seq`**: The element access function is invoked sequentially in the calling thread. The
-  invocation order is the same as the sequential overload. No concurrency, no vectorization.
+- **`seq`**: The element access [function](/glossary/) is invoked sequentially in the calling [thread](/glossary/). The
+  invocation order is the same as the sequential overload. No [concurrency](/glossary/), no vectorization.
 
 - **`par`**: The element access function may be invoked concurrently from multiple threads. The
   standard imposes no ordering guarantee on invocations. The implementation may partition the input
-  range and process each partition in a separate thread. Data races in the user function are the
+  range and [process](/glossary/) each partition in a separate thread. Data races in the user function are the
   caller"s responsibility.
 
-- **`par_unseq`**: In addition to `par` semantics, the element access function may be vectorized ---
+- **`par_unseq`**: In addition to `par` [semantics](/glossary/), the element access function may be vectorized ---
   that is, multiple elements may be processed within a single thread using SIMD instructions (e.g.,
   SSE, AVX). This imposes an additional constraint: **the function must not acquire locks, call
   blocking APIs, or access thread-local storage**, because the same thread may be processing
@@ -179,7 +179,7 @@ int main() {
 Uses `std::execution::par`. The user-provided function objects may be called concurrently from
 Multiple threads. The standard imposes specific requirements [N4950 §25.5.1]:
 
-1. The function object must not modify elements of the input range (unless the algorithm is
+1. The function [object](/glossary/) must not modify elements of the input range (unless the [algorithm](/glossary/) is
    documented as modifying them, like `sort` or `transform`).
 2. If the function object modifies any other data, the caller is responsible for ensuring
    synchronization.
@@ -343,9 +343,9 @@ Left-to-right evaluation. This is possible for all partitionings only if `op` is
 (re-grouping does not change the result) and commutative (re-ordering within or across subranges
 does not change the result).
 
-($\Leftarrow$) If `op` is associative and commutative, then any binary tree of `op` applications
+($\Leftarrow$) If `op` is associative and commutative, then any [binary tree](/glossary/) of `op` applications
 over the multiset ${init, a_1, \ldots, a_n}$ produces the same result. Since `reduce` may apply
-`op` in any tree structure and `accumulate` applies it in one specific left-associative tree, and
+`op` in any [tree](/glossary/) structure and `accumulate` applies it in one specific left-associative tree, and
 both operate on the same multiset, they must produce the same result. QED.
 
 This proof shows why floating-point addition is problematic: IEEE 754 addition is neither
@@ -397,7 +397,7 @@ int main() {
 The restriction on `par_unseq` is that the element access function must be **vectorization-safe**:
 It must not synchronize with other invocations (no mutexes, no atomics, no blocking calls). This is
 because SIMD lanes within a single thread process multiple elements "simultaneously" --- a mutex
-Acquire in one lane would deadlock the others.
+Acquire in one lane would [deadlock](/glossary/) the others.
 
 ### Interaction with Standard Allocators
 
@@ -531,8 +531,8 @@ int main() {
 | Locking in user function | Allowed            | Allowed                  | **Forbidden**               |
 | Thread-local storage     | Allowed            | Allowed                  | **Forbidden**               |
 | Blocking calls           | Allowed            | Allowed                  | **Forbidden**               |
-| SIMD auto-vectorization  | Compiler-dependent | Implementation-dependent | Guaranteed permitted        |
-| Best for                 | Small data, debug  | Large data, CPU-bound    | Array math, no side effects |
+| SIMD auto-vectorization  | [Compiler](/glossary/)-dependent | Implementation-dependent | Guaranteed permitted        |
+| Best for                 | Small data, debug  | Large data, CPU-bound    | [Array](/glossary/) math, no side effects |
 
 </div>
 
@@ -546,7 +546,7 @@ The key distinction:
 
 - **Algorithmic parallelism** (`std::sort(par, ...)`): The programmer specifies _what_ to compute
   but not _how_ to parallelize. The standard library implementation chooses the partitioning
-  strategy, grain size, and thread count. This is declarative and portable but gives less control.
+  [strategy](/glossary/), grain size, and thread count. This is declarative and portable but gives less control.
 
 - **Task parallelism** (`std::thread`, `std::async`): The programmer explicitly defines parallel tasks
   and their dependencies. This is imperative and gives full control over synchronization, load
@@ -613,7 +613,7 @@ int main() {
 When a parallel algorithm modifies elements in-place (e.g., `std::sort`, `std::transform`), the
 Element access function runs on multiple threads simultaneously. If the function constructs
 Temporary objects, those temporaries use the default allocator (`operator new`). The parallel
-Algorithm's internal thread pool management also uses the default allocator for thread-local
+Algorithm's internal [thread pool](/glossary/) management also uses the default allocator for thread-local
 Storage.
 
 If you are using PMR allocators for your containers, the elements are still allocated through the
@@ -694,12 +694,12 @@ Elements) is faster with `seq` because thread creation overhead dominates. Paral
 $O(n \log n)$ or $O(n)$ work is spread across multiple cores. Rule of thumb: do not parallelize for
 Fewer than ~10,000 elements.
 
-**5. Exception safety in parallel algorithms.** If the element access function throws, the
+**5. [Exception](/glossary/) safety in parallel algorithms.** If the element access function throws, the
 Implementation calls `std::terminate` [N4950 §25.5.1]. There is no mechanism to catch exceptions
-from individual elements and continue. If your function may throw, catch exceptions inside the
+from individual elements and [continue](/glossary/). If your function may throw, catch exceptions inside the
 Function and handle them gracefully.
 
-**6. Deadlock with `par_unseq` and shared state.** The `par_unseq` policy may interleave element
+**6. Deadlock with `par_unseq` and shared [state](/glossary/).** The `par_unseq` policy may interleave element
 Access function invocations from the same thread via SIMD. If the function accesses shared state
 without proper atomics, the interleaving causes data races even within a single thread. This is
 Unique to `par_unseq` and does not occur with `par` (where each thread's invocations are
@@ -783,7 +783,7 @@ Parallel-capable algorithms.
 
 **Parallel algorithms are like hiring a cleaning crew:** Instead of one person cleaning the entire house (sequential), you hire four people who each clean one room (parallel). The result is the same clean house, but it takes roughly one-quarter of the time. The execution policy (`std::execution::par`) is like telling the cleaner "hire as many people as you need." The downside is coordination overhead, the crew needs to communicate, and some tasks can't be split (like cleaning a chandelier).
 
-**Why it matters:** Parallel algorithms let you parallelize existing code with minimal changes, just add an execution policy parameter. But not all algorithms benefit from parallelism: `std::for_each` parallelizes well, but `std::exclusive_scan` has inherent sequential dependencies. Understanding which algorithms benefit from parallelism and when the overhead outweighs the benefit is essential.
+**Why it matters:** Parallel algorithms let you parallelize existing code with minimal changes, just add an execution policy [parameter](/glossary/). But not all algorithms benefit from parallelism: `std::for_each` parallelizes well, but `std::exclusive_scan` has inherent sequential dependencies. Understanding which algorithms benefit from parallelism and when the overhead outweighs the benefit is essential.
 
 **The key insight:** Adding `std::execution::par` to an algorithm parallelizes it automatically, but measure the performance, as parallelism overhead can outweigh benefits for small inputs.
 

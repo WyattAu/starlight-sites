@@ -27,10 +27,10 @@ Containerized environments. Key advantages over alternatives:
 
 | Feature                           | Traefik                            | Nginx Proxy Manager   | Caddy            |
 | --------------------------------- | ---------------------------------- | --------------------- | ---------------- |
-| Auto-discovery from Docker labels | Yes (native)                       | No (manual UI)        | Yes (via plugin) |
+| Auto-discovery from Docker labels | Yes (native)                       | No (manual UI)        | Yes (via [plugin](/glossary/)) |
 | TLS certificate management        | Built-in ACME                      | Built-in (UI)         | Built-in         |
 | Configuration method              | Labels, file, CLI                  | Web UI                | Caddyfile        |
-| Dynamic routing                   | Automatic on container start       | Manual per proxy host | Automatic        |
+| Dynamic routing                   | Automatic on [container](/glossary/) start       | Manual per proxy host | Automatic        |
 | Learning curve                    | Medium                             | Low                   | Low              |
 | Dashboard                         | Built-in                           | Built-in              | No               |
 | Docker Compose integration        | Excellent (labels on each service) | Separate container    | Good             |
@@ -43,10 +43,10 @@ Config file editing, no UI clicking.
 
 ## Prerequisites
 
-- TrueNAS SCALE with Apps/Docker support enabled
+- [TrueNAS](/glossary/) SCALE with Apps/Docker support enabled
 - A DDNS domain pointing to your public IP (Cloudflare, DuckDNS, No-IP, etc.)
 - ISP ports 80 and 443 forwarded to your TrueNAS server (or the machine running Traefik)
-- A Docker runtime (TrueNAS SCALE Apps, or Docker Compose via Portainer/Dockge)
+- A Docker runtime ([TrueNAS SCALE](/glossary/) Apps, or Docker Compose via Portainer/Dockge)
 
 ## Traefik Concepts
 
@@ -54,15 +54,15 @@ Before deploying, understand the core routing model:
 
 - **Routers**: Define how requests reach your services (host-based, path-based, etc.)
 - **Middlewares**: Modify requests before they reach services (authentication, headers, rate
-  limiting, compression)
+  limiting, [compression](/glossary/))
 - **Services**: Define the backend (container IP + port)
-- **EntryPoints**: Listening ports (80 for HTTP, 443 for HTTPS, 8080 for dashboard)
+- **EntryPoints**: Listening ports (80 for HTTP, 443 for [HTTPS](/glossary/), 8080 for dashboard)
 - **Providers**: Sources of configuration (Docker labels, file provider, etc.)
 - **TLS Stores/Certificates**: Managed by ACME (Let's Encrypt) with automatic renewal
 
 ## Docker Compose Deployment
 
-This is the recommended way to run Traefik on TrueNAS SCALE. Store this compose file in a dataset
+This is the recommended way to run Traefik on TrueNAS SCALE. Store this compose file in a [dataset](/glossary/)
 Accessible to your Docker runtime.
 
 Create the directory structure on your TrueNAS:
@@ -364,7 +364,7 @@ labels:
 
 ### Compression
 
-Enable gzip compression for responses:
+Enable [gzip](/glossary/) compression for responses:
 
 ```yaml
 labels:
@@ -410,7 +410,7 @@ Invaluable for debugging routing issues.
 Never expose the dashboard on port 8080 to the public internet without authentication. Options:
 
 1. **Authelia/Basic Auth**: Add an auth middleware to the dashboard router
-2. **Firewall**: Block port 8080 at the router level
+2. **[Firewall](/glossary/)**: Block port 8080 at the router level
 3. **IP allowlist**: Use Traefik's `ipwhitelist` middleware
 
 ```yaml

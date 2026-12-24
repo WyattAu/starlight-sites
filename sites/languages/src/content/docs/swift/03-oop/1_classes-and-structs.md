@@ -642,7 +642,7 @@ func makeIterator() -> some IteratorProtocol {
 
 ## Memory Management -- ARC
 
-Automatic Reference Counting (ARC) automatically manages memory for reference types.
+Automatic [Reference Counting](/glossary/) (ARC) automatically manages memory for reference types.
 
 ### Strong References
 

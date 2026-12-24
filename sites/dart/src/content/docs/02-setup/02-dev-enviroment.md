@@ -43,7 +43,7 @@ Appear.
 
 ### VS Code
 
-1. Install the Dart extension (dart-code.dart-code)
+1. Install the [Dart](/glossary/) extension (dart-code.dart-code)
 2. Install the Flutter extension (flutter.flutter-vs-code)
 3. Open a Dart file -- the extension auto-detects the SDK
 
@@ -114,5 +114,5 @@ get` to manage dependencies and `dart analyze` to catch issues early.
 ## Cross-References
 
 - [Introduction to Dart](/intro/) - Language overview
-- [Entry Point](/03-basics/entrypoint/) - The main() function
+- [Entry Point](/03-basics/entrypoint/) - The main() [function](/glossary/)
 - [Variables and Types](/03-basics/variables/) - Type system

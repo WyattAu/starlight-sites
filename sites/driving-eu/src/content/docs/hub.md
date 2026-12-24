@@ -42,7 +42,7 @@ categories:
 
 ## Why This Guide Exists
 
-Driving in Europe requires understanding a system that differs significantly from both the UK and US approaches. While each EU member state administers its own driving test and issues its own licence, the European Union has harmonised many aspects of driving law through directives and regulations. Road sign conventions follow the Vienna Convention on Road Signs and Signals, creating a recognisable system across most of Europe.
+Driving in Europe requires understanding a system that differs significantly from both the UK and US approaches. While each EU member state administers its own driving test and issues its own licence, the European Union has harmonised many aspects of driving law through directives and regulations. Road sign conventions follow the [Vienna Convention on Road Signs and Signals](/glossary/), creating a recognisable system across most of Europe.
 
 The EU driving licence is standardised across all member states, meaning a licence issued in France is valid in Germany, Spain, Italy, and every other EU country. However, the path to obtaining that licence varies by country: some require formal driving school attendance, others allow private instruction, and the theory test format ranges from multiple-choice to computer-based adaptive testing.
 
@@ -119,7 +119,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 - Mandatory Signs -- blue circular signs giving positive instructions
 - [Information and Direction Signs](https://physics.wyattau.com/2-thermal-physics/thermodynamics-of-information-processing/) -- rectangular signs for guidance and services
 - Country-Specific Signs -- signs unique to individual EU nations
-- [Motorway Signs](https://driving-uk.wyattau.com/highway-code/motorway-driving/) -- the blue or green motorway sign system and on-ramp markings
+- [Motorway Signs](https://driving-uk.wyattau.com/highway-code/motorway-driving/) -- the blue or green [motorway sign](/glossary/) system and on-ramp markings
 
 ### Practice and Review
 
@@ -128,7 +128,7 @@ European road signs follow the Vienna Convention system, creating a broadly reco
 
 ### Key Test Focus
 
-The core European sign system is consistent: red-bordered triangles warn, red-bordered circles prohibit, blue circles command, and rectangles inform. The speed limit sign (a number in a red circle) is universal. However, some countries use additional signs: Germany's Autobahn signs, France's toll motorway indicators, and Italy's ZTL (limited traffic zone) signs. Know the signs that apply to the country where you are taking your test.
+The core European sign system is consistent: red-bordered triangles warn, red-bordered circles prohibit, blue circles command, and rectangles inform. The [speed limit sign](/glossary/) (a number in a red circle) is universal. However, some countries use additional signs: Germany's Autobahn signs, France's toll motorway indicators, and Italy's ZTL (limited traffic zone) signs. Know the signs that apply to the country where you are taking your test.
 
 ---
 
@@ -144,7 +144,7 @@ While the EU harmonises many regulations, the rules of the road vary between cou
 - Mandatory Equipment -- warning triangles, high-visibility vests, first-aid kits, and breathalysers
 - Winter Tyres and Chains -- when winter tyres are required and snow chain regulations
 - Headlight Rules -- daytime running lights, dipped beam requirements, and country variations
-- Toll Systems -- vignettes, electronic tolls, and pay-per-use systems across Europe
+- [Toll Systems](/glossary/) -- vignettes, electronic tolls, and pay-per-use systems across Europe
 
 ### Practice and Review
 
@@ -153,7 +153,7 @@ While the EU harmonises many regulations, the rules of the road vary between cou
 
 ### Key Test Focus
 
-Speed limits are the most commonly tested topic. Know the standard EU limits: 50 km/h in urban areas, 90 or 100 km/h on rural roads, and 120 or 130 km/h on motorways (these vary by country). Understand that Germany has no general speed limit on unrestricted Autobahn sections, though recommended speeds apply. Know the alcohol limits: 0.0% in the Czech Republic, Hungary, and Romania; 0.2% in some countries; 0.5% in most of Western Europe; and 0.8% only in the UK (pre-Brexit) and Malta.
+Speed limits are the most commonly tested topic. Know the standard EU limits: 50 km/h in urban areas, 90 or 100 km/h on rural roads, and 120 or 130 km/h on motorways (these vary by country). Understand that Germany has no general speed limit on unrestricted Autobahn sections, though recommended speeds apply. Know the [alcohol limits](/glossary/): 0.0% in the Czech Republic, Hungary, and Romania; 0.2% in some countries; 0.5% in most of Western Europe; and 0.8% only in the UK (pre-Brexit) and Malta.
 
 ---
 
@@ -184,7 +184,7 @@ Germany requires formal driving school attendance before you can take the test. 
 
 ## International Driving Permits
 
-An International Driving Permit (IDP) is a document that translates your driving licence into several languages. It is not a licence itself but accompanies your national licence when driving abroad.
+An [International Driving Permit (IDP)](/glossary/) is a document that translates your driving licence into several languages. It is not a licence itself but accompanies your national licence when driving abroad.
 
 ### Topic Notes
 

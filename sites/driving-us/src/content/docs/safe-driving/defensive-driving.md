@@ -82,7 +82,7 @@ Increase to 4-6 seconds in these conditions:
 
 - Reduce speed by at least 1/3
 - Increase following distance to 5-6 seconds
-- Use headlights (required by law in most states)
+- Use [headlights](/glossary/) (required by law in most states)
 - Avoid cruise control on wet roads
 - Watch for hydroplaning at speeds above 35 MPH
 
@@ -103,7 +103,7 @@ Increase to 4-6 seconds in these conditions:
 
 ## Common Pitfalls
 
-1. **Driving too fast for conditions**: The posted speed limit is the
+1. **Driving too fast for conditions**: The posted [speed limit](/glossary/) is the
    maximum for ideal conditions. In rain, snow, fog, or heavy traffic,
    you must drive slower.
 

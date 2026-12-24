@@ -361,7 +361,7 @@ Li Hua
 "Her mother knocked gently on the door. 'Lisa, I know you're disappointed, but locking yourself away won't solve anything.' After a long silence, Lisa opened the door. Tears streamed down her face as she whispered, 'I don't understand what went wrong. I studied every night.' Her mother sat beside her and said softly, 'Sometimes the hardest exams aren't the ones on paper. They're the ones that teach us how to handle failure.'"
 
 第二段：
-"The next morning, Lisa asked her mother to help her make a new study plan. Instead of studying alone in her room, she joined a study group where they explained problems to each other. She also visited her Mathematics teacher, who helped her identify the concepts she had misunderstood. Within weeks, her confidence returned. She realised that one failure did not define her, it was how she responded to it that truly mattered.
+"The next morning, Lisa asked her mother to help her make a new [study plan](/glossary/). Instead of studying alone in her room, she joined a study group where they explained problems to each other. She also visited her Mathematics teacher, who helped her identify the concepts she had misunderstood. Within weeks, her confidence returned. She realised that one failure did not define her, it was how she responded to it that truly mattered.
 
 **考试技巧：** 续写要保持人物性格一致，情节发展合理。使用适当的连接词使文章连贯。
 
@@ -428,6 +428,6 @@ In persuasive and argumentative essays, the conclusion should synthesise existin
 
 ## Cross-References
 
-- [English Reading](/chinese/reading/) - Reading comprehension strategies that inform effective writing structure
+- [English Reading](/chinese/reading/) - [Reading comprehension](/glossary/) strategies that inform effective writing structure
 - [Chinese Writing](/chinese/writing/) - Cross-language essay writing techniques for narrative and argumentative styles
 - [Organic Chemistry](https://hsc.wyattau.com/chemistry/organic/) - Analytical thinking from chemistry problems that supports structured essay argumentation

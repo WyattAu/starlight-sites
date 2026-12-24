@@ -20,10 +20,10 @@ categories:
 
 ## Overview
 
-HTTP (Hypertext Transfer Protocol) is the application-layer protocol that powers the World Wide Web.
+[HTTP (Hypertext Transfer Protocol)](/glossary/) is the application-layer [protocol](/glossary/) that powers the World Wide Web.
 Originally designed for retrieving hypertext documents (RFC 1945, HTTP/1.0 in 1996), it has evolved
 into a general-purpose application protocol used for APIs, streaming, IoT communication, and
-Virtually every client-server interaction on the Internet.
+Virtually every client-[server](/glossary/) interaction on the [Internet](/glossary/).
 
 This section covers HTTP/1.1 (RFC 9112), HTTP/2 (RFC 9113), HTTP/3 (RFC 9114), and the practical
 Aspects of deploying and debugging HTTP-based services.
@@ -54,7 +54,7 @@ HTTP defines methods that indicate the desired action on a resource:
 
 </div>
 
-**Idempotent:** Repeating the request produces the same result. `PUT /users/1` with the same payload
+**Idempotent:** Repeating the request produces the same result. `PUT /users/1` with the same [payload](/glossary/)
 Creates or replaces user 1 -- calling it multiple times has the same effect. `POST /users` creates a
 New user each time.
 
@@ -126,7 +126,7 @@ Redirect a POST request, use 307/308 unless you explicitly want the method chang
 | Code | Meaning                | Use Case                                 |
 | ---- | ---------------------- | ---------------------------------------- |
 | 400  | Bad Request            | Malformed request syntax                 |
-| 401  | Unauthorized           | Authentication required                  |
+| 401  | Unauthorized           | [Authentication](/glossary/) required                  |
 | 403  | Forbidden              | Authenticated but not authorized         |
 | 404  | Not Found              | Resource does not exist                  |
 | 405  | Method Not Allowed     | Method not supported for this resource   |
@@ -146,7 +146,7 @@ Redirect a POST request, use 307/308 unless you explicitly want the method chang
 | Code | Meaning               | Use Case                                     |
 | ---- | --------------------- | -------------------------------------------- |
 | 500  | Internal Server Error | Unhandled server exception                   |
-| 502  | Bad Gateway           | Upstream server returned an invalid response |
+| 502  | Bad [Gateway](/glossary/)           | Upstream server returned an invalid response |
 | 503  | Service Unavailable   | Server overloaded or in maintenance          |
 | 504  | Gateway Timeout       | Upstream server did not respond in time      |
 | 507  | Insufficient Storage  | Server cannot store the representation       |
@@ -233,7 +233,7 @@ pedia\r\n
 \r\n
 ```
 
-Each chunk starts with its size in hexadecimal, followed by `\r\n`. The data, and `\r\n`. A Zero-size
+Each chunk starts with its size in [hexadecimal](/glossary/), followed by `\r\n`. The data, and `\r\n`. A Zero-size
 chunk terminates the transfer.
 
 ### HTTP/1.1 Limitations
@@ -268,7 +268,7 @@ Types:
 | RST_STREAM    | Aborts a stream                                                |
 | SETTINGS      | Configures connection parameters                               |
 | PUSH_PROMISE  | Server push notification                                       |
-| PING          | Measures RTT and keepalive                                     |
+| [PING](/glossary/)          | Measures RTT and keepalive                                     |
 | GOAWAY        | Graceful shutdown of the connection                            |
 | WINDOW_UPDATE | Advertises flow control credits                                |
 | CONTINUATION  | Continues a header block that did not fit in one HEADERS frame |
@@ -333,10 +333,10 @@ Server: PUSH_PROMISE: GET /script.js
 Server: 200 OK (script.js)
 ```
 
-Server push was intended to reduce latency by pre-loading assets, but it has been largely
+Server push was intended to reduce [latency](/glossary/) by pre-loading assets, but it has been largely
 Deprecated. Chrome removed support for server push in 2022. The issues include:
 
-1. **Cache duplication:** Pushed resources may already be in the browser cache, wasting bandwidth.
+1. **Cache duplication:** Pushed resources may already be in the browser cache, wasting [bandwidth](/glossary/).
 2. **Prioritization complexity:** Pushed resources compete with explicitly requested resources for
    bandwidth.
 3. **Resource management:** Servers can push resources the client does not need.
@@ -370,12 +370,12 @@ This is the primary motivation for HTTP/3.
 ## HTTP/3
 
 HTTP/3 (RFC 9114) replaces TCP with QUIC as the transport layer. QUIC is built on UDP and provides
-Reliability, ordering, congestion control, and built-in encryption (TLS 1.3).
+Reliability, ordering, congestion control, and built-in [encryption](/glossary/) (TLS 1.3).
 
 ### Key Improvements over HTTP/2
 
 1. **No TCP head-of-line blocking.** QUIC delivers packets from independent streams independently. A
-   lost packet in stream A does not block delivery of packets in stream B. This is the most
+   lost [packet](/glossary/) in stream A does not block delivery of packets in stream B. This is the most
    significant improvement over HTTP/2.
 
 2. **0-RTT connection establishment.** QUIC combines the transport and TLS handshakes, allowing the

@@ -21,15 +21,15 @@ categories:
 
 ## Irish LC Chemistry
 
-Leaving Certificate Chemistry covers atomic structure, bonding, stoichiometry, acids, bases, and
-organic chemistry. The course develops practical laboratory skills alongside theoretical
+[Leaving Certificate](/glossary/) Chemistry covers [atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), acids, bases, and
+[organic chemistry](/glossary/). The course develops practical laboratory skills alongside theoretical
 understanding.
 
 ### What is on the Leaving Cert Chemistry specification?
 
 The specification runs through five topic areas, all covered in full on
 this site: atomic structure, chemical bonding, stoichiometry (the
-mole, solutions, gas laws), acids and bases (pH, titration, water
+mole, solutions, gas laws), [acids and bases](/glossary/) (pH, titration, water
 chemistry), and organic chemistry (families, reactions, chromatography).
 Every topic section pairs the theory notes with worked examples, so you
 can read a concept and then see it applied the way exam questions apply it.
@@ -47,7 +47,7 @@ Atomic models, electron configuration, periodic trends, and radioactivity.
 
 ### Bonding
 
-Ionic, covalent, and metallic bonding, intermolecular forces, and molecular geometry.
+Ionic, covalent, and metallic bonding, intermolecular forces, and molecular [geometry](/glossary/).
 
 → **[Full notes](/chemistry/2-bonding/bonding/)**
 
@@ -83,7 +83,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -189,7 +189,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 

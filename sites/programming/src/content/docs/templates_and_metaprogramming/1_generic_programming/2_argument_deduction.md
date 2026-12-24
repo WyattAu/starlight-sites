@@ -21,14 +21,14 @@ categories:
 
 ## Argument Deduction (Class and Function)
 
-Template argument deduction allows the compiler to infer template parameters from the types of
-Arguments provided at call sites or construction sites. This section covers function template
-Argument deduction, class template argument deduction (CTAD, C++17), and explicit deduction guides.
+Template [argument](/glossary/) deduction allows the [compiler](/glossary/) to infer template parameters from the types of
+Arguments provided at call sites or construction sites. This section covers [function](/glossary/) template
+Argument deduction, [class](/glossary/) template argument deduction (CTAD, C++17), and explicit deduction guides.
 
 ## Function Template Argument Deduction
 
 The compiler deduces template arguments from the types of function call arguments [N4950 S13.8.2.1].
-The deduction rules follow pattern matching against the parameter types.
+The deduction rules follow pattern matching against the [parameter](/glossary/) types.
 
 ```cpp
 #include <iostream>
@@ -61,13 +61,13 @@ Specialization, or ambiguous partial ordering.
 
 ## Deduction Rules in Detail
 
-The deduction process treats each function parameter as a pattern and tries to match the argument
+The deduction [process](/glossary/) treats each function parameter as a pattern and tries to match the argument
 Type against it. The rules are:
 
 1. **Top-level CV-qualifiers are stripped** from the argument before matching.
 2. **References are not deduced differently** from non-references at the top level -- `T&` and `T`
    deduce the same `T`.
-3. **Array-to-pointer decay** and **function-to-pointer decay** apply to arguments.
+3. **[Array](/glossary/)-to-pointer decay** and **function-to-pointer decay** apply to arguments.
 4. Each deduced template parameter must produce a **consistent type** across all deduction sites.
 
 ```cpp
@@ -100,7 +100,7 @@ int main() {
 
 ### Formal Deduction Algorithm
 
-The deduction algorithm [N4950 S13.8.2.1] proceeds as follows:
+The deduction [algorithm](/glossary/) [N4950 S13.8.2.1] proceeds as follows:
 
 1. For each function parameter `P_i` and corresponding argument `A_i`. The compiler forms a deduction
    pair $\lt P_i, A_i \gt$.
@@ -111,7 +111,7 @@ The deduction algorithm [N4950 S13.8.2.1] proceeds as follows:
 4. If $P_i$ has the form `T(...)`A function type, and $A_i$ is a function type of compatible
    signature, `T` is deduced.
 5. Top-level cv-qualifiers on $A_i$ are ignored. Reference-ness on $A_i$ is ignored unless $P_i$ is
-   a reference type.
+   a [reference type](/glossary/).
 6. After all deduction pairs are processed, each template parameter must have received exactly one
    consistent deduction. If any parameter received contradictory deductions, deduction fails.
 
@@ -555,7 +555,7 @@ int main() {
 
 ## `auto` Deduction vs Template Deduction
 
-The `auto` keyword in variable declarations and function return types uses deduction rules that are
+The `auto` keyword in [variable](/glossary/) declarations and function [return](/glossary/) types uses deduction rules that are
 Similar to, but not identical with, template argument deduction [N4950 S10.1.7.1]. The key
 Difference appears with braced initializers.
 
@@ -846,7 +846,7 @@ int main() {
 2. **CV-qualifier stripping.** Top-level `const` and `volatile` qualifiers are stripped from
    arguments during deduction. The template parameter `T` in `f(const T&)` will never be `const`.
 
-3. **CTAD with string literals.** `std::pair p{"hello", "world"}` deduces
+3. **CTAD with [string](/glossary/) literals.** `std::pair p{"hello", "world"}` deduces
    `std::pair&lt;const char*, const char*&gt;`. Not `std::pair&lt;std::string, std::string&gt;`. Use
    `std::pair&lt;std::string, std::string&gt;` explicitly or provide a deduction guide.
 

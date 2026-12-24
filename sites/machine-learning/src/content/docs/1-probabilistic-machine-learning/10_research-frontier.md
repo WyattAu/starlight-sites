@@ -29,8 +29,8 @@ why it is hard; not to hand down the current best answer as settled.
 
 ## Intuition
 
-The nine pages built inference from i.i.d. data, a finite-dimensional parameter,
-a well-specified model, and a loss fixed in advance. Every one of those four
+The nine pages built inference from i.i.d. data, a finite-dimensional [parameter](/glossary/),
+a well-specified [model](/glossary/), and a loss fixed in advance. Every one of those four
 assumptions is a frontier. Drop the finite dimension and you get nonparametric
 Bayes, where posteriors contract at rates that depend on the prior's smoothness
 and can fail entirely. Drop the well-specified model and you get misspecification,
@@ -68,7 +68,7 @@ and honest adaptive credible sets (Bull; Nickl and Szabó).
 estimate; Step 4 on the mathematics page; and in infinite dimensions the
 prior's tail behaviour *is* the rate: a Gaussian prior with length scale $\ell$
 places its mass on functions with $\ell$ derivatives, and if the truth is rougher
-the posterior's bias term dominates. There is no dimension-free version of the
+the posterior's [bias](/glossary/) term dominates. There is no dimension-free version of the
 theorem, and the conditions are conditions on the *interaction* of the prior
 with the truth, not on the prior alone.
 
@@ -90,7 +90,7 @@ term of that sentence contradicts the classical bound's mechanism.
 **What is known.** Classical capacity cannot be the whole story, because it is
 data-independent and the phenomenon is data-dependent. Three partial accounts:
 
-- **Implicit regularisation of gradient descent.** The optimiser is not a
+- **Implicit regularisation of [gradient descent](/glossary/).** The optimiser is not a
   neutral ERM solver: gradient descent on overparameterised networks converges
   to particular interpolating solutions; low-norm, flat-minimum ones; and the
   bias is implicit in the dynamics, not in an explicit penalty. The
@@ -102,7 +102,7 @@ data-independent and the phenomenon is data-dependent. Three partial accounts:
   now reproduced across model classes, with the peak's location understood in
   linear models and open in general.
 - **Benign overfitting.** Bartlett, Long, Lugosi and Tsigler's analysis of
-  linear regression identifies exactly which spectra of the data covariance
+  [linear regression](/glossary/) identifies exactly which spectra of the data covariance
   allow interpolation without generalisation harm; the variance contributed by
   the interpolating directions is bounded by their small effective dimension.
   The linear case is settled; the nonlinear case is where the frontier is.
@@ -161,7 +161,7 @@ heuristic.
 the field's hardest failures are causal questions asked of predictive models:
 distribution shift is a causal event, fairness questions are causal questions
 ("does the model discriminate *because of* the protected attribute"), and
-off-policy evaluation in reinforcement learning is causal inference under
+off-policy evaluation in [reinforcement learning](/glossary/) is causal inference under
 another name. The modern frontier is combining the two: causal assumptions
 making machine learning targets identifiable, and machine learning making
 high-dimensional causal estimators feasible (double/debiased machine learning,

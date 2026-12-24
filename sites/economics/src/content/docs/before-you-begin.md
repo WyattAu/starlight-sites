@@ -89,7 +89,7 @@ covers all four. Nothing more exotic until the central limit theorem, proved the
 ### 6. Self-test
 
 1. Demand shifts from $Q = 100 - 2P$ to $Q = 120 - 2P$. What happens to $P^*$ and why, in one
-   sentence with the comparative static? (§2; $P^*$ rises by $\frac{20}{b+d}$-equivalent:
+   sentence with the [comparative static](/glossary/)? (§2; $P^*$ rises by $\frac{20}{b+d}$-equivalent:
    $\frac{\partial P^*}{\partial a} = \frac{1}{b+d}$.)
 2. A point elasticity is $-1.5$ at the current price. Price rises 2%. What happens to quantity,
    approximately? (§1; falls by about 3%.)

@@ -56,7 +56,7 @@ the speed of light.
 
 ## Resistance and Ohm's Law
 
-Ohm's law (for ohmic materials):
+[Ohm's law](/glossary/) (for ohmic materials):
 
 $$
 V = IR
@@ -126,7 +126,7 @@ $$
 \sum \Delta V = 0
 $$
 
-This is conservation of energy.
+This is [conservation of energy](/glossary/).
 
 ### Sign Conventions for KVL
 
@@ -321,7 +321,7 @@ reduces the Voltage across the measured component.
 
 ## Intuition
 
-Circuits are **networks of energy transfer**, charges gain energy from batteries (EMF sources) and lose it in resistors (dissipated as heat). Kirchhoff's laws are just conservation of charge and energy applied to circuit loops.
+Circuits are **networks of energy transfer**, charges gain energy from batteries (EMF sources) and lose it in resistors (dissipated as heat). [Kirchhoff's laws](/glossary/) are just conservation of charge and energy applied to circuit loops.
 
 **Ohm's law intuition:** $V = IR$ says that pushing more voltage through a resistor produces more current, but the resistor pushes back proportionally. It's like water pressure (voltage) pushing water (current) through a pipe with friction (resistance). Thinner pipe = more resistance = less flow for the same pressure.
 
@@ -353,7 +353,7 @@ Circuits are **networks of energy transfer**, charges gain energy from batteries
 7. **Mixing up power formulas.** $P = IV$ always. $P = I^2R$ and $P = V^2/R$ apply only to resistive
    elements, not to ideal EMF sources.
 8. **Ignoring internal resistance of batteries.** In many textbook problems the internal resistance
-   is negligible, but when it is given, it must be included in the circuit analysis.
+   is negligible, but when it is given, it must be included in the circuit [analysis](/glossary/).
 
 ## Practice Questions
 

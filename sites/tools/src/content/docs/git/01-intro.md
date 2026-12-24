@@ -24,7 +24,7 @@ categories:
 
 Git is a **distributed version control system** (DVCS) designed to track changes in source code
 during software development. Unlike centralized VCS (CVCS) such as Subversion or Perforce, where a
-Single server holds the authoritative repository, Git treats every clone as a **fully-fledged
+Single server holds the authoritative repository, Git treats every [clone](/glossary/) as a **fully-fledged
 Repository** with complete history. There is no intrinsic distinction between a "server" and a
 "client"; the difference is purely social (who pushes where).
 
@@ -43,14 +43,14 @@ Workflow:
 
 ### 1. Distributed by Default
 
-Every repository clone contains the **complete object database**, every commit, every tree, every
+Every repository clone contains the **complete object database**, every [commit](/glossary/), every tree, every
 Blob. This means:
 
-- **Offline operation**: `git log`, `git diff`, `git blame`, `git show` all work without network access.
-  You can commit, branch, and merge entirely offline.
+- **Offline operation**: `git log`, `git diff`, `git blame`, `git show` all work without [network](/glossary/) access.
+  You can commit, [branch](/glossary/), and [merge](/glossary/) entirely offline.
 - **Speed**: Local operations read from the filesystem, not the network. `git log` on a cold
   repository scans the local object store.
-- **Resilience**: No single point of failure. If the remote server burns down, any clone can
+- **Resilience**: No single point of failure. If the [remote](/glossary/) server burns down, any clone can
   recreate it entirely with `git push --mirror`.
 
 The cost is **disk space**, a full clone of the Linux kernel is $\sim$5 GB. Mitigations exist
@@ -216,9 +216,9 @@ This guide is organized into the following sections:
 | Section                                                                     | Content                                                   |
 | --------------------------------------------------------------------------- | --------------------------------------------------------- |
 | [Fundamentals](/git/02-fundamentals/the-three-trees/)                     | Three-tree architecture, Git objects, references          |
-| [Branching and Merging](/git/03-branching-and-merging/branching/)         | Branches, merge strategies, rebasing, conflict resolution |
-| [Remotes and Workflows](/git/04-remotes-and-workflows/remote-operations/) | Remote operations, branching strategies, pull requests    |
-| [Advanced Topics](/git/05-advanced-topics/reflog/)                        | Reflog, stash, bisect, submodules, worktrees              |
+| [Branching and Merging](/git/03-branching-and-merging/branching/)         | Branches, merge strategies, rebasing, [conflict](/glossary/) resolution |
+| [Remotes and Workflows](/git/04-remotes-and-workflows/remote-operations/) | Remote operations, branching strategies, [pull](/glossary/) requests    |
+| [Advanced Topics](/git/05-advanced-topics/reflog/)                        | Reflog, [stash](/glossary/), bisect, submodules, worktrees              |
 | [Internals](/git/06-internals/git-directory-structure/)                   | `.git` directory layout, pack files, hashing algorithm    |
 | [Others](/git/Others/gitea-on-truenas/)                                      | Self-hosting, commit history removal                      |
 

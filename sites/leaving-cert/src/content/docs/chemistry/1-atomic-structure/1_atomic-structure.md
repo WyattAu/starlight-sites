@@ -22,7 +22,7 @@ categories:
 
 ## Atomic Structure
 
-Atomic structure is the foundation of chemistry, covering the composition of atoms, electron
+[Atomic structure](/glossary/) is the foundation of chemistry, covering the composition of atoms, electron
 Configuration, atomic spectra, and periodic trends.
 
 ## Subatomic Particles (OL/HL)
@@ -93,7 +93,7 @@ $$
 
 ### Electron Shell Structure
 
-Electrons occupy shells (energy levels) around the nucleus:
+Electrons occupy shells ([energy](/glossary/) levels) around the nucleus:
 
 <div class="table-wrap">
 
@@ -171,7 +171,7 @@ Three unpaired electrons with parallel spins.
 
 ### Pauli Exclusion Principle (HL)
 
-No two electrons in an atom can have the same set of four quantum numbers. An orbital holds at most
+No two electrons in an atom can have the same set of four [quantum](/glossary/) numbers. An orbital holds at most
 two electrons with opposite spins.
 
 ## Quantum Numbers (HL)
@@ -181,7 +181,7 @@ two electrons with opposite spins.
 | Quantum number   | Symbol   | Values                       | Describes                  |
 | ---------------- | -------- | ---------------------------- | -------------------------- |
 | Principal        | $n$      | $1, 2, 3, \ldots$            | Energy level / shell       |
-| Angular momentum | $\ell$   | $0$ to $n-1$                 | Subshell ($s=0, p=1, d=2$) |
+| Angular [momentum](/glossary/) | $\ell$   | $0$ to $n-1$                 | Subshell ($s=0, p=1, d=2$) |
 | Magnetic         | $m_\ell$ | $-\ell$ to $+\ell$           | Orbital orientation        |
 | Spin             | $m_s$    | $+\frac{1}{2}, -\frac{1}{2}$ | Electron spin              |
 
@@ -205,7 +205,7 @@ $$
 \Delta E = E_{\mathrm{higher}} - E_{\mathrm{lower}} = hf = \frac{hc}{\lambda}
 $$
 
-**Balmer series** (transitions to $n = 2$): visible light.
+**Balmer [series](/glossary/)** (transitions to $n = 2$): visible light.
 
 **Lyman series** (transitions to $n = 1$): ultraviolet.
 
@@ -553,7 +553,7 @@ Each orbital is described by a wave function $\psi$ And $|\psi|^2$ gives the pro
 
 ### Radial Distribution Functions
 
-The radial distribution function shows the probability of finding an electron at a given distance
+The radial distribution function shows the [probability](/glossary/) of finding an electron at a given distance
 from the nucleus. For the $1s$ orbital, the most probable distance equals the Bohr radius
 ($a_0 = 52.9 \mathrm{ pm}$). For the $2s$ orbital, there is a node (zero probability) at a certain
 distance.
@@ -668,7 +668,7 @@ The first ionisation energy increases across a period with two notable dips:
 | Reactivity        | Increases down group        | Decreases down group        |
 | Electronegativity | Low                         | High                        |
 | Type of element   | Metal                       | Non-metal                   |
-| Bonding           | Metallic/ionic              | Covalent                    |
+| [Bonding](/glossary/)           | Metallic/ionic              | Covalent                    |
 | Typical ion       | $+1$                        | $-1$                        |
 
 </div>
@@ -743,7 +743,7 @@ $$
 $$
 
 Where $a$ and $b$ are constants. This established that atomic number (not atomic mass) is the
-fundamental property that determines an element's identity, leading to the modern periodic table.
+fundamental property that determines an element's identity, leading to the modern [periodic table](/glossary/).
 
 ---
 
@@ -802,7 +802,7 @@ And scanning electron microscopy (SEM) are two common types.
 | Bohr model energy        | $E_n = -13.6/n^2 \mathrm{ eV}$         | Quantised energy levels       |
 | Photon energy            | $E = hf = hc/\lambda$                 | Emitted/absorbed photons      |
 | De Broglie               | $\lambda = h/mv$                      | Wave-particle duality         |
-| Heisenberg               | $\Delta x \cdot \Delta p \geq h/4\pi$ | Measurement limits            |
+| Heisenberg               | $\Delta x \cdot \Delta p \geq h/4\pi$ | Measurement [limits](/glossary/)            |
 | Effective nuclear charge | $Z_{\mathrm{eff}} = Z - S$             | Shielding effects             |
 | Shell capacity           | $2n^2$                                | Maximum electrons per shell   |
 | Moseley's law            | $\sqrt{f} = a(Z - b)$                 | Atomic number defines element |
@@ -896,7 +896,7 @@ large-angle deflections could not be explained by a diffuse positive charge.
 The Bohr model successfully explained the hydrogen spectrum but failed for multi-electron atoms
 because:
 
-1. It treats electrons as particles in fixed orbits, not as standing waves
+1. It treats electrons as particles in fixed orbits, not as standing [waves](/glossary/)
 2. It cannot explain the fine structure of spectral lines (splitting due to spin-orbit coupling)
 3. It violates the Heisenberg uncertainty principle (specifying both orbit radius and momentum)
 
@@ -919,7 +919,7 @@ appropriate equations, and performing calculations with correct units and signif
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 

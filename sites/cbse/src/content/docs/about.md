@@ -11,11 +11,11 @@ categories:
 
 ## About Wyatt's Notes, CBSE
 
-Wyatt's Notes provides comprehensive study materials for the Central Board of Secondary Education (CBSE). CBSE is India's national education board, conducting the Class 10 (AISSE) and Class 12 (AISSCE) examinations that determine university admissions across India and are accepted by institutions worldwide.
+Wyatt's Notes provides comprehensive study materials for the Central Board of Secondary Education (CBSE). CBSE is India's national education board, conducting the Class 10 (AISSE) and [Class 12](/glossary/) (AISSCE) examinations that determine university admissions across India and are accepted by institutions worldwide.
 
 ### Why Trust These Resources?
 
-These notes are developed by **Wyatt**, an educator and content creator with thorough knowledge of the CBSE curriculum. Content is aligned to the NCERT textbook framework and the latest CBSE syllabus specifications, ensuring direct relevance to board examinations.
+These notes are developed by **Wyatt**, an educator and content creator with thorough knowledge of the CBSE curriculum. Content is aligned to the [NCERT textbook](/glossary/) framework and the latest CBSE syllabus specifications, ensuring direct relevance to board examinations.
 
 Materials are structured to match CBSE's emphasis on conceptual understanding over rote learning. The notes highlight step-marking approaches, common examiner expectations, and the application-based questions that CBSE increasingly uses.
 
@@ -61,7 +61,7 @@ This site provides comprehensive study materials covering:
 
 ## Study Resources
 
-- **Flashcards**, spaced repetition flashcards for key concepts and formulas
+- **[Flashcards](/glossary/)**, spaced repetition flashcards for key concepts and formulas
 - **Practice Problems**, graded problems from basic to advanced
 - **Diagnostic Tests**, identify your strengths and weaknesses
 - **Worked Examples**, step-by-step solutions to common problems

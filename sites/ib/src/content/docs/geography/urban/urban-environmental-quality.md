@@ -230,7 +230,7 @@ the urban fringe.
 
 | Criterion                | Brownfield                                                                | Greenfield                                                                 |
 | ------------------------ | ------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| **Availability**         | Limited; depends on industrial history                                    | Abundant at urban periphery                                                |
+| **Availability**         | Limited; depends on industrial [history](/glossary/)                                    | Abundant at urban periphery                                                |
 | **Development cost**     | Higher due to decontamination, demolition, ground investigation           | Lower (fewer site preparation costs)                                       |
 | **Environmental impact** | Reduces pressure on agricultural land and habitats; removes contamination | Destroys agricultural land and natural habitats; increases urban footprint |
 | **Infrastructure**       | Existing connections (roads, water, sewerage, electricity)                | New infrastructure required                                                |

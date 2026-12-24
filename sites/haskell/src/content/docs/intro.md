@@ -15,20 +15,20 @@ description: "Study notes for Haskell with worked examples, practice problems, a
 </script>
 
 :::note[New to functional programming? Start here]
-If your background is an imperative language -- Python, Java, C -- read
+If your background is an imperative language -- Python, Java, C -- [read](/glossary/)
 **[Before You Begin: The Ideas Haskell Assumes](/before-you-begin/)** first. It
 rebuilds expressions-versus-statements, types as contracts, immutability,
-recursion as the loop, and higher-order functions from the ground up, and ends
+[recursion](/glossary/) as the loop, and higher-order functions from the ground up, and ends
 with a self-test so confident readers can skip by assessment.
 :::
 
 ## Haskell
 
-Welcome to the Haskell notes. Haskell is a purely functional, lazily evaluated language with a strong static type system. Everything is an expression, side effects are managed through monads, and types are inferred unless you annotate them.
+Welcome to the [Haskell](/glossary/) notes. Haskell is a purely functional, lazily evaluated language with a strong static type system. Everything is an [expression](/glossary/), side effects are managed through monads, and types are inferred unless you annotate them.
 
 ## Why This Matters
 
-Haskell's approach to programming, purity, immutability, and referential transparency, forces you to think about program structure differently. Concepts learned in Haskell (monads, functors, type classes) directly transfer to other languages like Rust, Scala, and Kotlin. Understanding lazy evaluation helps you reason about performance and space leaks in any language.
+Haskell's approach to programming, purity, immutability, and referential transparency, forces you to think about program structure differently. Concepts learned in Haskell (monads, functors, type classes) directly transfer to other languages like Rust, Scala, and Kotlin. Understanding [lazy evaluation](/glossary/) helps you reason about performance and space leaks in any language.
 
 ## What You Will Learn
 
@@ -40,15 +40,15 @@ Haskell's approach to programming, purity, immutability, and referential transpa
 
 ## How to Get Started
 
-Install GHCup (<https://www.haskell.org/ghcup/>) to get GHC (the compiler), Cabal, and Stack. Start GHCi (`ghc`) and experiment with basic functions, pattern matching, and list comprehensions. The "Learn You a Haskell" tutorial (free online) is an excellent first resource. Work through exercises, reading Haskell without writing it does not build intuition.
+Install GHCup (<https://www.haskell.org/ghcup/>) to get GHC (the compiler), Cabal, and Stack. Start GHCi (`ghc`) and experiment with basic functions, [pattern matching](/glossary/), and [list](/glossary/) comprehensions. The "Learn You a Haskell" tutorial (free online) is an excellent first resource. Work through exercises, reading Haskell without writing it does not build intuition.
 
 ## Study Approach
 
-Start with the basics: pure functions, pattern matching, and list operations. Then move to type classes and algebraic data types. Monads come last, they are a consequence of understanding functors and applicatives, not a starting point. Use GHCi constantly to verify your mental model against the compiler's type inference.
+Start with the basics: pure functions, pattern matching, and list operations. Then move to type classes and algebraic data types. Monads come last, they are a consequence of understanding functors and applicatives, not a starting point. Use GHCi constantly to verify your mental model against the compiler's [type inference](/glossary/).
 
 ## Cross-References
 
-- **[Abstract Algebra](https://mathematics.wyattau.com/1-abstract-algebra/)**: Groups, rings, and fields, the algebraic structures that inspire Haskell's type class hierarchy.
+- **[Abstract Algebra](https://mathematics.wyattau.com/1-abstract-algebra/)**: Groups, rings, and fields, the algebraic structures that inspire Haskell's [type class](/glossary/) hierarchy.
 - **Category Theory**: Functors, natural transformations, and monads have their mathematical foundations here.
 
 Browse the content using the sidebar navigation on the left.
@@ -99,9 +99,9 @@ main = do
 
 **Confusing laziness with inefficiency:** Lazy evaluation delays computation until needed, which can save work (short-circuit evaluation, infinite data structures). But it can also cause space leaks when thunks accumulate. Strictness annotations (`BangPatterns`, `StrictData`) control this.
 
-**Assuming all Haskell code is pure:** The IO monad allows side effects (I/O, state, exceptions). Haskell is pure by default, but `IO` is a deliberate escape hatch. Understanding which code is pure and which is effectful is essential for reasoning about correctness.
+**Assuming all Haskell code is pure:** The [IO monad](/glossary/) allows side effects (I/O, state, exceptions). Haskell is pure by default, but `IO` is a deliberate escape hatch. Understanding which code is pure and which is effectful is essential for reasoning about correctness.
 
-**Overcomplicating simple problems:** Haskell beginners often reach for complex abstractions (monad transformers, free monads) when simpler solutions exist. Start with plain functions and basic types. Only add abstraction when you have a concrete need.
+**Overcomplicating simple problems:** Haskell beginners often reach for complex abstractions ([monad](/glossary/) transformers, free monads) when simpler solutions exist. Start with plain functions and basic types. Only add abstraction when you have a concrete need.
 
 ## Detailed Content
 

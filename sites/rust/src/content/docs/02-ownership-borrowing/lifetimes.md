@@ -17,11 +17,11 @@ description: "Rust' s borrow checker must ensure that every reference is valid f
 
 ## Why Lifetimes Exist
 
-Rust's borrow checker must ensure that every reference is valid for its entire use. Without lifetime
+Rust's [borrow](/glossary/) checker must ensure that every reference is valid for its entire use. Without [lifetime](/glossary/)
 Annotations, the compiler cannot prove that a reference outlives the scope in which it is used. This
 Prevents dangling references, references to memory that has been freed or invalidated.
 
-Consider the canonical dangling reference attempt:
+Consider the canonical [dangling reference](/glossary/) attempt:
 
 ```rust
 fn dangle() -> &String {

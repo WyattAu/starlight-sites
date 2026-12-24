@@ -34,12 +34,12 @@ An IPv4 address is a 32-bit number in dotted-decimal: `192.168.1.1`.
 | Version        | 4 bits  | Always 4                                      |
 | IHL            | 4 bits  | Header length in 32-bit words (5 = 20 bytes)  |
 | DSCP/ECN       | 8 bits  | Differentiated services / Explicit congestion |
-| Total Length   | 16 bits | Entire packet size (header + data)            |
+| Total Length   | 16 bits | Entire [packet](/glossary/) size (header + data)            |
 | Identification | 16 bits | Unique ID for fragments of the same datagram  |
 | Flags          | 3 bits  | DF (Don"t Fragment), MF (More Fragments)      |
 | Fragment Off.  | 13 bits | Offset in 8-byte units                        |
-| TTL            | 8 bits  | Time to live; decremented by each router      |
-| Protocol       | 8 bits  | Upper-layer protocol (6=TCP, 17=UDP, 1=ICMP)  |
+| TTL            | 8 bits  | Time to live; decremented by each [router](/glossary/)      |
+| [Protocol](/glossary/)       | 8 bits  | Upper-layer protocol (6=TCP, 17=UDP, 1=ICMP)  |
 | Checksum       | 16 bits | Header checksum only                          |
 | Src Address    | 32 bits | Source IPv4 address                           |
 | Dst Address    | 32 bits | Destination IPv4 address                      |
@@ -50,7 +50,7 @@ An IPv4 address is a 32-bit number in dotted-decimal: `192.168.1.1`.
 
 <div class="table-wrap">
 
-| Class | Range                        | Default Mask  | First Bits |
+| [Class](/glossary/) | Range                        | Default Mask  | First Bits |
 | ----- | ---------------------------- | ------------- | ---------- |
 | A     | 1.0.0.0 -- 126.255.255.255   | 255.0.0.0     | 0          |
 | B     | 128.0.0.0 -- 191.255.255.255 | 255.255.0.0   | 10         |
@@ -169,19 +169,19 @@ are Chained via the Next Header field:
 
 </div>
 
-**Transition mechanisms:** Dual stack, tunnelling (encapsulate IPv6 in IPv4), translation (NAT64).
+**Transition mechanisms:** Dual [stack](/glossary/), tunnelling (encapsulate IPv6 in IPv4), translation (NAT64).
 
 ### 4.4 ARP
 
 **Address Resolution Protocol** resolves IP addresses to MAC addresses on a local network.
 
-1. Host needs to send a packet to IP address $B$.
-2. Host checks its ARP cache for $B$'s MAC address.
+1. Host needs to send a packet to [IP address](/glossary/) $B$.
+2. Host checks its ARP [cache](/glossary/) for $B$'s MAC address.
 3. If not cached, broadcast an ARP request: "Who has $B$? Tell $A$."
 4. Host $B$ replies with its MAC address (unicast).
 5. Host $A$ caches the mapping ( with a timeout of minutes).
 
-**Gratuitous ARP.** A host broadcasts its own IP-to-MAC mapping, on startup or interface Change.
+**Gratuitous ARP.** A host broadcasts its own IP-to-MAC mapping, on startup or [interface](/glossary/) Change.
 Used for duplicate address detection, cache updates, and failover in high-availability setups.
 
 **ARP spoofing.** An attacker sends forged ARP messages to associate their MAC address with the IP
@@ -219,7 +219,7 @@ Routers exchange vectors with neighbours periodically.
 **Solution: Split horizon with poisoned reverse.** B advertises $d_B(A) = \infty$ to A (since B's
 Route to A goes through A).
 
-**Link State Routing.** Each router has complete topology. Uses Dijkstra's algorithm.
+**Link State Routing.** Each router has complete topology. Uses Dijkstra's [algorithm](/glossary/).
 
 - **OSPF:** Hierarchical design (areas), VLSM support, fast convergence. Link-state advertisements
   (LSAs) flooded throughout the area. Each router runs Dijkstra on the full topology graph. Uses
@@ -289,7 +289,7 @@ This prevents routing loops within the AS.
 | ------------ | ------------------ | ---------------------- | -------------------- |
 | Type         | Distance Vector    | Link State             | Path Vector          |
 | Algorithm    | Bellman-Ford       | Dijkstra               | Policy-based         |
-| Metric       | Hop count (max 15) | Cost (bandwidth-based) | AS_PATH + attributes |
+| Metric       | Hop count (max 15) | Cost ([bandwidth](/glossary/)-based) | AS_PATH + attributes |
 | Scope        | AS (interior)      | AS (interior)          | Inter-domain         |
 | Convergence  | Slow               | Fast                   | Configurable         |
 | Updates      | Periodic (30 s)    | Triggered (LSA flood)  | Incremental          |

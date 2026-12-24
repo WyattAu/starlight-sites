@@ -19,7 +19,7 @@ description: "Vector fields and flows built on the ODE theorems: maximal integra
 
 ### 3.1 Integral Curves
 
-Let $X$ be a smooth vector field on $M$. An **integral curve** of $X$ through $p$ is a smooth curve
+Let $X$ be a smooth [vector](/glossary/) field on $M$. An **[integral](/glossary/) curve** of $X$ through $p$ is a smooth curve
 $\gamma : I \to M$ such that $\gamma(0) = p$ and $\gamma'(t) = X_{\gamma(t)}$ for all $t \in I$.
 
 **Theorem 3.1 (Existence and Uniqueness).** For every $p \in M$, there exists a unique maximal
@@ -31,7 +31,7 @@ $\dot{\gamma}^i(t) = X^i(\gamma(t))$ with smooth right-hand side. The Picard--Li
 gives a unique local solution through $p$, and smooth dependence on initial data. If $\gamma_1$ and
 $\gamma_2$ are integral curves through $p$ on overlapping intervals, they agree on the connected
 component of the overlap containing $0$; the set ${t : \gamma_1(t) = \gamma_2(t)}$ is closed by
-continuity and open because both curves solve the same ODE with the same value at any common point
+[continuity](/glossary/) and open because both curves solve the same ODE with the same value at any common point
 (local uniqueness). So they glue to a single integral curve on the union of their intervals. Take
 the union over *all* integral curves through $p$: maximality is built in. $\blacksquare$
 
@@ -77,7 +77,7 @@ $D_{[X,[Y,Z]] + \cdots} = 0$ as an operator; since distinct derivations are dist
 
 ### 3.3 The Lie Derivative
 
-The **Lie derivative** of a vector field $Y$ along $X$ is $\mathcal{L}_X Y = [X, Y]$. For a function
+The **Lie [derivative](/glossary/)** of a vector field $Y$ along $X$ is $\mathcal{L}_X Y = [X, Y]$. For a [function](/glossary/)
 $f$, $\mathcal{L}_X f = X(f)$.
 
 The Lie derivative measures the rate of change of a geometric object along the flow of $X$.
@@ -110,13 +110,13 @@ $$
 = -Y_p(X f) + X_p(Y f),
 $$
 
-using the chain rule along the curve $t \mapsto \Phi_t(p)$, whose velocity at $t = 0$ is $X_p$.
+using the [chain rule](/glossary/) along the curve $t \mapsto \Phi_t(p)$, whose velocity at $t = 0$ is $X_p$.
 The total is $[X, Y]_p f$. Since $p$ and $f$ were arbitrary, the vector fields agree. $\blacksquare$
 
 ### 3.4 The Flow of a Vector Field
 
 The **flow** of a vector field $X$ is a smooth map $\Phi : \mathcal{D} \to M$, where
-$\mathcal{D} \subseteq \mathbb{R} \times M$ is an open domain, defined by $\Phi(t, p) = \gamma_p(t)$,
+$\mathcal{D} \subseteq \mathbb{R} \times M$ is an open [domain](/glossary/), defined by $\Phi(t, p) = \gamma_p(t)$,
 the integral curve of $X$ through $p$.
 
 **Proposition 3.4 (Flow Properties).** For each $p \in M$, there exists $\varepsilon > 0$ and a
@@ -143,7 +143,7 @@ theorem, assembled globally on the open domain $\mathcal{D}$; makes both maps sm
 (i.e., $\mathcal{D} = \mathbb{R} \times M$). This happens if the maximal interval $I_p$ is all of
 $\mathbb{R}$ for every $p \in M$.
 
-**Theorem 3.5 (Compactness Implies Completeness).** If $M$ is compact, then every smooth vector
+**Theorem 3.5 ([Compactness](/glossary/) Implies Completeness).** If $M$ is compact, then every smooth vector
 field on $M$ is complete.
 
 **Proof.** Let $\gamma : [0, T) \to M$ be a maximal integral curve with $T < \infty$; we derive a
@@ -208,7 +208,7 @@ $$
 \frac{d}{ds}\bigg|_{s} (\Phi_{-s}^Y)_* X = (\Phi_{-s}^Y)_*(-[Y, X]) = 0,
 $$
 
-(the differentiation formula applies at any $s$, not just $0$, by translating the flows), so
+(the [differentiation](/glossary/) formula applies at any $s$, not just $0$, by translating the flows), so
 $(\Phi_{-s}^Y)_*X = X$ for all $s$: $X$ is invariant under the $Y$-flow. Now fix $p$ and $s$ and
 consider the curve $\beta(t) = \Phi_s^Y(\Phi_t^X(p))$. Its derivative is
 
@@ -297,7 +297,7 @@ The Lie bracket satisfies anti-symmetry: $[X, Y] = -[Y, X]$. Students often writ
 A vector field on a non-compact manifold can be complete (e.g., $X = \partial/\partial x$ on $\mathbb{R}$), while a vector field on a compact manifold is always complete. Students sometimes assume that non-compact domains automatically produce incomplete flows, which is false -- completeness depends on the specific growth rate of the vector field.
 
 **Mistake 3: Miscomputing the Lie bracket in coordinates**
-The coordinate formula $[X, Y]^i = X^j \partial_j Y^i - Y^j \partial_j X^i$ requires differentiating the *component functions* of $Y$ along $X$ and vice versa. Students frequently differentiate the wrong components or forget that the partial derivatives act on the coefficients, not on the basis vector fields themselves.
+The coordinate formula $[X, Y]^i = X^j \partial_j Y^i - Y^j \partial_j X^i$ requires differentiating the *component functions* of $Y$ along $X$ and vice versa. Students frequently differentiate the wrong components or forget that the partial derivatives act on the coefficients, not on the [basis](/glossary/) vector fields themselves.
 
 ### 3.9 Practice Problems
 

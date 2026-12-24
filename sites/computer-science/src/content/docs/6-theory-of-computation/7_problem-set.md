@@ -21,9 +21,9 @@ description: "Construct a DFA over that accepts exactly those strings whose Leng
 
 **Testing the limits of what's computable:** Problem sets in theory of computation are like puzzles that probe the boundaries of computation, some are solvable with simple machines, some require infinite memory, and some are provably impossible. Working through them builds intuition for what's computationally feasible.
 
-**Why it matters:** These problems train you to think about computation abstractly, to see past the code and understand the fundamental limits. This is the knowledge that tells you when to keep searching for an algorithm and when to accept that none exists.
+**Why it matters:** These problems train you to think about computation abstractly, to see past the code and understand the fundamental limits. This is the knowledge that tells you when to keep searching for an [algorithm](/glossary/) and when to accept that none exists.
 
-**The key insight:** Reductions are the Swiss Army knife of complexity theory, if you can transform problem A into problem B, then B is at least as hard as A. This lets you prove hardness by reduction from known hard problems.
+**The key insight:** Reductions are the Swiss Army knife of [complexity](/glossary/) theory, if you can transform problem A into problem B, then B is at least as hard as A. This lets you prove hardness by reduction from known hard problems.
 
 ### 7.1 Regular Languages
 
@@ -75,7 +75,7 @@ a solution by finding one, or prove it has no solution.
 **Problem 13.** Show that if $\mathrm{P} = \mathrm{NP}$ Then $\mathrm{NP} = \mathrm{coNP}$.
 
 **Problem 14.** A **3-colouring** of a graph $G = (V, E)$ is a function $c : V \to {1, 2, 3}$ Such
-that $c(u) \neq c(v)$ for every edge $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
+that $c(u) \neq c(v)$ for every [edge](/glossary/) $(u, v) \in E$. Show that 3-SAT $\leq_p$ 3-Colouring By
 describing the reduction construction.
 
 **Problem 15.** Prove that $\mathrm{CLIQUE}$ is self-reducible: given an oracle for
@@ -87,7 +87,7 @@ time complexity of your algorithm?
 
 **Problem 17.** Define the language $\mathrm{EXACT}\mathrm{-CLIQUE} = \{\langle G, k \rangle : G$
 $\mathrm{ has} a clique of exactly size  k\}$. Show that $\mathrm{EXACT}\mathrm{-CLIQUE}$ is
-NP-complete.
+[NP-complete](/glossary/).
 
 **Problem 18.** A language $L$ is in **DP** (difference of two NP sets) if there exist
 $L_1, L_2 \in \mathrm{NP}$ such that $L = L_1 \cap \overline{L_2}$. Show that
@@ -101,7 +101,7 @@ is in DP. Is DP contained in $\Sigma_2^P$? Justify.
 regular using the pumping lemma. (b) Give a CFG for $L$ and prove it is correct. (c) Is $L$
 decidable? Justify.
 
-**Problem 20.** For each of the following languages, state the smallest complexity class (from
+**Problem 20.** For each of the following languages, state the smallest [complexity class](/glossary/) (from
 $\mathrm{Regular}$, $\mathrm{CFL}$, $\mathrm{Decidable}$, $\mathrm{NP}$ $\mathrm{PSPACE}$,
 $\mathrm{EXPTIME}$ Or "undecidable") that is known to contain it. Justify each answer briefly.
 
@@ -151,9 +151,9 @@ simulate for 100 steps). (e) PSPACE-complete (TQBF is PSPACE-complete).
 ## Common Pitfalls
 
 - **Confusing regular and context-free languages.** Regular: recognised by finite automata (no
-  memory). Context-free: recognised by pushdown automata (stack memory). **Fix:**
+  memory). Context-free: recognised by pushdown automata ([stack](/glossary/) memory). **Fix:**
   ${a^n b^n : n \geq 0}$ is context-free but not regular. ${a^n b^n c^n}$ is neither.
-- **Wrong halting problem understanding.** The halting problem is undecidable, no algorithm can
+- **Wrong [halting problem](/glossary/) understanding.** The halting problem is undecidable, no algorithm can
   determine for all programs whether they halt. **Fix:** This is a fundamental limitation; specific
   cases may be decidable, but the general problem is not.
 - **Confusing P and NP.** P: problems solvable in polynomial time (deterministic). NP: solutions
@@ -190,7 +190,7 @@ $\blacksquare$
 - Regular languages: DFAs, NFAs, regular expressions; closed under union, concatenation, Kleene
   star.
 - Context-free languages: CFGs, pushdown automata; pumping lemma for non-regular languages.
-- Computability: halting problem is undecidable; P vs NP is open; NP-completeness.
+- [Computability](/glossary/): halting problem is undecidable; P vs NP is open; NP-completeness.
 
 ## Cross-References
 

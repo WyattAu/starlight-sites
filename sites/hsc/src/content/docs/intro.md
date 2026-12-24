@@ -27,7 +27,7 @@ two major school-leaving qualifications in Australia. They are awarded upon comp
 secondary schooling and are the primary pathway to university admission.
 
 - **HSC**, administered by the **New South Wales Education Standards Authority (NESA)**, completed
-  by Year 12 students in NSW and the ACT.
+  by [Year 12](/glossary/) students in NSW and the ACT.
 - **VCE**, administered by the **Victorian Curriculum and Assessment Authority (VCAA)**, completed
   by Year 12 students in Victoria.
 
@@ -44,11 +44,11 @@ Although the two systems share a common purpose, they differ in several importan
 | Feature                | HSC (NSW)                                     | VCE (Victoria)                               |
 | ---------------------- | --------------------------------------------- | -------------------------------------------- |
 | Administering body     | NESA                                          | VCAA                                         |
-| Minimum units required | 12 units Preliminary + 10 units HSC           | 16 units over 2 years                        |
+| Minimum [units](/glossary/) required | 12 units Preliminary + 10 units HSC           | 16 units over 2 years                        |
 | Minimum units examined | At least 6 units (2 units English compulsory) | At least 4 VCE studies (3 English sequences) |
-| Internal assessment    | School-based, moderated by NESA               | School-based (SACs), moderated by VCAA       |
+| [Internal assessment](/glossary/)    | School-based, moderated by NESA               | School-based (SACs), moderated by VCAA       |
 | External exam          | NESA-set final exams                          | VCAA-set final exams                         |
-| Scaling method         | Raw marks scaled by NESA                      | Study scores scaled by VCAA                  |
+| [Scaling](/glossary/) method         | Raw marks scaled by NESA                      | Study scores scaled by VCAA                  |
 | ATAR conversion        | UAC                                           | VTAC                                         |
 
 </div>
@@ -66,8 +66,8 @@ in the HSC year (Year 12), including:
 
 Key KLAs include:
 
-- **Mathematics**, Mathematics Standard 1/2, Mathematics Advanced, Mathematics Extension 1,
-  Mathematics Extension 2
+- **Mathematics**, Mathematics Standard 1/2, [Mathematics Advanced](/glossary/), [Mathematics Extension 1](/glossary/),
+  [Mathematics Extension 2](/glossary/)
 - **Sciences**, Biology, Chemistry, Physics, Earth and Environmental Science, Investigating Science
 - **English**, English Standard, English Advanced, English Extension 1, English Extension 2, EAL/D
 - **Humanities**, Modern History, Ancient History, Geography, Economics, Business Studies, Legal
@@ -88,7 +88,7 @@ Students must complete a minimum of **16 units** over Years 11 and 12, including
 
 Popular VCE subjects include:
 
-- **Mathematics**, General Mathematics, Mathematical Methods, Specialist Mathematics
+- **Mathematics**, [General Mathematics](/glossary/), Mathematical Methods, Specialist Mathematics
 - **Sciences**, Biology, Chemistry, Physics, Psychology
 - **English**, English, English Language, Literature
 - **Humanities**, History (Revolutions), Geography, Economics, Business Management, Legal Studies,
@@ -114,7 +114,7 @@ scores with exam performance.
 
 ### External Exams
 
-**HSC:** Most HSC courses include a written external examination set and marked by NESA. These exams
+**HSC:** Most HSC courses include a written [external examination](/glossary/) set and marked by NESA. These exams
 are in most cases held in October–November. Some courses (e.g., Visual Arts, Music, Design and
 technology) also include a major work or performance submitted externally.
 
@@ -168,7 +168,7 @@ solutions.
 
 - **Start early.** Both HSC and VCE content is cumulative. Building a strong foundation in Year 11
   content is essential for success in Year 12.
-- **Use past papers.** NESA and VCAA publish past exam papers with marking guidelines. These are the
+- **Use [past papers](/glossary/).** NESA and VCAA publish past exam papers with marking guidelines. These are the
   most valuable resource for exam preparation. Aim to complete at least 5–10 past papers per
   subject.
 - **Understand the syllabus.** Both NESA and VCAA provide detailed syllabus documents. Use these as

@@ -12,7 +12,7 @@ URL: https://leaving-cert.wyattau.com/about/
 
 ## About Wyatt's Notes, Irish Leaving Certificate
 
-Wyatt's Notes offers comprehensive study materials for the Irish Leaving Certificate. The Leaving Cert is the final examination of the Irish secondary school system, taken at age 17-18 and serving as the primary entry qualification for Irish and international universities.
+Wyatt's Notes offers comprehensive study materials for the Irish [Leaving Certificate](/glossary/). The Leaving Cert is the final examination of the Irish secondary school system, taken at age 17-18 and serving as the primary entry qualification for Irish and international universities.
 
 ### Why Trust These Resources?
 
@@ -22,7 +22,7 @@ Materials are structured to address the specific demands of Leaving Cert exams, 
 
 ### What You'll Find
 
-- **Subject notes** covering core Leaving Cert subjects
+- **Subject notes** covering core Leaving Cert [subjects](/glossary/)
 - **Level-specific content** for Ordinary and Higher levels
 - **Exam technique** aligned to SEC marking schemes
 - **Revision guides** organised for efficient pre-exam study
@@ -85,11 +85,11 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Intuition
 
-Biology at the Leaving Cert level explores life from the cellular level to ecosystems. Cells are the fundamental unit of life, understanding their structure (cell membrane, nucleus, mitochondria) explains how organisms obtain energy, grow, and reproduce. Genetics reveals how traits are inherited through DNA, while ecology examines how organisms interact with each other and their environment in complex food webs and cycles.
+Biology at the Leaving Cert level explores life from the cellular level to ecosystems. Cells are the fundamental unit of life, understanding their structure (cell membrane, nucleus, mitochondria) explains how organisms obtain [energy](/glossary/), grow, and reproduce. [Genetics](/glossary/) reveals how traits are inherited through DNA, while [ecology](/glossary/) examines how organisms interact with each other and their environment in complex food webs and cycles.
 
 ## Common Pitfalls
 
-- **Photosynthesis vs respiration**: Confusing the two, photosynthesis stores energy (light → chemical), respiration releases it (chemical → ATP). They are opposite processes, not the same thing in reverse.
+- **[Photosynthesis](/glossary/) vs [respiration](/glossary/)**: Confusing the two, photosynthesis stores energy (light → chemical), respiration releases it (chemical → ATP). They are opposite processes, not the same thing in reverse.
 - **Osmosis direction**: Forgetting that water moves from low solute concentration to high solute concentration, students often reverse this, leading to wrong predictions about cell behaviour.
 - **Genotype vs phenotype**: Mixing up the genetic makeup (genotype) with the observable trait (phenotype), a plant with genotype Rr shows the dominant phenotype (round seeds), not the recessive one.
 
@@ -141,7 +141,7 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Intuition
 
-Chemistry explains the composition and behaviour of matter, atoms bond to form molecules, and chemical reactions rearrange those bonds to create new substances. The periodic table organises elements by electron configuration, predicting their chemical behaviour. Stoichiometry provides the quantitative framework: balancing equations and using mole ratios to predict how much product a reaction will yield. Acids donate H⁺ ions, bases accept them, neutralisation produces water and a salt.
+Chemistry explains the composition and behaviour of matter, atoms bond to form molecules, and chemical reactions rearrange those bonds to create new substances. The [periodic table](/glossary/) organises elements by electron configuration, predicting their chemical behaviour. [Stoichiometry](/glossary/) provides the quantitative framework: balancing equations and using mole ratios to predict how much product a reaction will yield. Acids donate H⁺ ions, bases accept them, neutralisation produces water and a salt.
 
 ## How to Use These Flashcards
 
@@ -163,8 +163,8 @@ Chemistry explains the composition and behaviour of matter, atoms bond to form m
 
 ## Cross-References
 
-- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Detailed notes on atomic structure and periodic trends covered by the flashcards.
-- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Covers ionic, covalent, and metallic bonding concepts included in the flashcard deck.
+- **[Atomic Structure](/chemistry/1-atomic-structure/atomic-structure/):** Detailed notes on [atomic structure](/glossary/) and periodic trends covered by the flashcards.
+- **[Chemical Bonding](/chemistry/2-bonding/bonding/):** Covers ionic, covalent, and metallic [bonding](/glossary/) concepts included in the flashcard deck.
 - **[Practice Chemistry](/chemistry/practice-chemistry/):** Interactive practice problems to reinforce flashcard learning with auto-graded questions.
 
 ## Detailed Content
@@ -205,12 +205,12 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Intuition
 
-Computer science is the study of computation, how to represent information, design algorithms, and build systems that solve problems efficiently. Hardware provides the physical substrate (CPU, RAM, storage), while software provides the instructions. Databases organise data for efficient retrieval, networks connect systems across distances, and algorithms determine how quickly (or slowly) problems get solved as input size grows.
+Computer science is the study of computation, how to represent information, design [algorithms](/glossary/), and build systems that solve problems efficiently. [Hardware](/glossary/) provides the physical substrate (CPU, RAM, storage), while software provides the instructions. [Databases](/glossary/) organise data for efficient retrieval, [networks](/glossary/) connect systems across distances, and algorithms determine how quickly (or slowly) problems get solved as input size grows.
 
 ## Common Pitfalls
 
-- **Binary conversion mistakes**: Forgetting that binary is positional (powers of 2), converting 1011₂ as 1+0+1+1 instead of 8+0+2+1 = 11₁₀.
-- **Loop boundary errors**: Off-by-one errors (iterating one too many or too few times) are the most common programming bug, check whether loops should use `<` or `<=`.
+- **[Binary](/glossary/) conversion mistakes**: Forgetting that binary is positional (powers of 2), converting 1011₂ as 1+0+1+1 instead of 8+0+2+1 = 11₁₀.
+- **Loop boundary errors**: Off-by-one errors (iterating one too many or too few times) are the most common [programming](/glossary/) bug, check whether loops should use `<` or `<=`.
 - **SQL join confusion**: Mixing up INNER JOIN (only matching rows) with LEFT JOIN (all left rows + matching right rows), the choice affects which rows appear in results.
 
 ---
@@ -261,7 +261,7 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Intuition
 
-Mathematics is the language of patterns and relationships. Algebra provides tools for solving unknowns (x in equations), calculus describes change (derivatives) and accumulation (integrals), geometry handles shapes and space, and trigonometry connects angles to side lengths in triangles. Probability quantifies uncertainty, the likelihood of events occurring, while statistics draws conclusions from data.
+Mathematics is the language of patterns and relationships. [Algebra](/glossary/) provides tools for solving unknowns (x in equations), [calculus](/glossary/) describes change (derivatives) and accumulation (integrals), [geometry](/glossary/) handles shapes and space, and [trigonometry](/glossary/) connects angles to side lengths in triangles. [Probability](/glossary/) quantifies uncertainty, the likelihood of events occurring, while [statistics](/glossary/) draws conclusions from data.
 
 ## Common Pitfalls
 
@@ -275,7 +275,7 @@ Mathematics is the language of patterns and relationships. Algebra provides tool
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered by the flashcards.
+- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, [sequences](/glossary/), and algebraic proofs covered by the flashcards.
 - **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration concepts included in the flashcard deck.
 - **[Practice Maths](/maths/practice-maths/):** Interactive practice problems to reinforce flashcard learning with auto-graded questions.
 
@@ -317,7 +317,7 @@ import { flashcard1, flashcard2, flashcard3, flashcard4 } from '@/data/flashcard
 
 ## Intuition
 
-Physics describes the fundamental laws of nature through mathematical equations. Mechanics relates force, mass, and acceleration (F = ma). Waves transfer energy through oscillations, sound waves through air, light waves through space. Electricity flows through circuits governed by Ohm's law (V = IR), where voltage drives current through resistance. Heat is kinetic energy at the molecular level, flowing from hot to cold until thermal equilibrium is reached.
+Physics describes the fundamental laws of nature through mathematical equations. [Mechanics](/glossary/) relates force, mass, and acceleration (F = ma). [Waves](/glossary/) transfer [energy](/glossary/) through oscillations, sound waves through air, light waves through space. [Electricity](/glossary/) flows through circuits governed by Ohm's law (V = IR), where voltage drives current through resistance. [Heat](/glossary/) is kinetic energy at the molecular level, flowing from hot to cold until thermal [equilibrium](/glossary/) is reached.
 
 ## Common Pitfalls
 
@@ -645,7 +645,7 @@ and continue to
 Both end with a self-test, so you know which sections to study.
 :::
 
-The Leaving Certificate is the state examination taken by students in Ireland at the end of secondary school, typically at age 17–18. It is the primary qualification used for university admissions in Ireland and is recognised by universities across the UK and internationally. Students typically sit 6–7 subjects, with the best 6 counting for their CAO points score.
+The [Leaving Certificate](/glossary/) is the state examination taken by students in Ireland at the end of secondary school, typically at age 17–18. It is the primary qualification used for university admissions in Ireland and is recognised by universities across the UK and internationally. Students typically sit 6–7 [subjects](/glossary/), with the best 6 counting for their [CAO points score](/glossary/).
 
 This hub page links every resource on this site, organised by subject, with study plans and exam strategies tailored to the Irish exam system. Every topic below links to detailed notes, practice questions, flashcards, and diagnostic quizzes.
 
@@ -685,16 +685,16 @@ Regenerated by the generator, never hand-edited: drift is caught by the CI gate.
 
 ## Biology
 
-Leaving Cert Biology covers cell biology, ecology, genetics, plant biology, and the human body. The exam tests both factual knowledge and the ability to apply biological understanding to practical scenarios.
+Leaving Cert Biology covers [cell biology](/glossary/), [ecology](/glossary/), [genetics](/glossary/), [plant biology](/glossary/), and the [human body](/glossary/). The exam tests both factual knowledge and the ability to apply biological understanding to practical scenarios.
 
 ### Topic Notes
 
 - [Biology Overview](/biology/), course structure and assessment format
 - [Cell Biology](/biology/1-cell/), cell structure, organelles, and cell division
-- [Ecology](/biology/2-ecology/), ecosystems, energy flow, and nutrient cycling
+- [Ecology](/biology/2-ecology/), ecosystems, [energy](/glossary/) flow, and nutrient cycling
 - [Genetics](/biology/3-genetics/), inheritance, DNA, and gene expression
-- [Plant Biology](/biology/4-plant-biology/), photosynthesis, transpiration, and plant responses
-- [Human Body](/biology/5-human-body/), organ systems, homeostasis, and disease
+- [Plant Biology](/biology/4-plant-biology/), [photosynthesis](/glossary/), transpiration, and plant responses
+- [Human Body](/biology/5-human-body/), organ systems, [homeostasis](/glossary/), and disease
 
 ### Practice and Review
 
@@ -710,14 +710,14 @@ Leaving Cert Biology emphasises practical skills, drawing and labelling diagrams
 
 ## Chemistry
 
-Leaving Cert Chemistry covers atomic structure, bonding, stoichiometry, acids and bases, and organic chemistry. The subject requires fluency with calculations and a strong understanding of chemical principles.
+Leaving Cert Chemistry covers [atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), [acids and bases](/glossary/), and [organic chemistry](/glossary/). The subject requires fluency with calculations and a strong understanding of chemical principles.
 
 ### Topic Notes
 
 - [Chemistry Overview](/chemistry/), course structure and assessment format
 - [Atomic Structure](/chemistry/1-atomic-structure/), electron configuration, periodic trends, and isotopes
 - [Bonding](/chemistry/2-bonding/), ionic, covalent, and metallic bonding
-- [Stoichiometry](/chemistry/3-stoichiometry/), mole concept, balancing equations, and yield calculations
+- [Stoichiometry](/chemistry/3-stoichiometry/), [mole concept](/glossary/), balancing equations, and yield calculations
 - [Acids and Bases](/chemistry/4-acids-bases/), pH, titrations, and neutralisation
 - [Organic Chemistry](/chemistry/5-organic/), hydrocarbons, functional groups, and reactions
 
@@ -729,19 +729,19 @@ Leaving Cert Chemistry covers atomic structure, bonding, stoichiometry, acids an
 
 ### Key Exam Focus
 
-Leaving Cert Chemistry places heavy emphasis on calculations, moles, concentrations, enthalpy changes, and equilibrium. The exam rewards clear, step-by-step working. Practise mole calculations and titration problems until the technique is automatic.
+Leaving Cert Chemistry places heavy emphasis on calculations, moles, concentrations, [enthalpy](/glossary/) changes, and [equilibrium](/glossary/). The exam rewards clear, step-by-step working. Practise mole calculations and titration problems until the technique is automatic.
 
 ---
 
 ## Computer Science
 
-Leaving Cert Computer Science covers hardware, programming, databases, networks, and algorithms. The course balances theoretical knowledge with practical programming skills.
+Leaving Cert Computer Science covers [hardware](/glossary/), [programming](/glossary/), [databases](/glossary/), [networks](/glossary/), and [algorithms](/glossary/). The course balances theoretical knowledge with practical programming skills.
 
 ### Topic Notes
 
 - [Computer Science Overview](/computer-science/), course structure and assessment format
 - [Hardware](/computer-science/1-hardware/), computer architecture, processors, and memory
-- [Programming](/computer-science/2-programming/), variables, control structures, and functions
+- [Programming](/computer-science/2-programming/), variables, control structures, and [functions](/glossary/)
 - [Databases](/computer-science/3-databases/), relational databases, SQL, and normalisation
 - [Networks](/computer-science/4-networks/), network types, protocols, and security
 - [Algorithms](/computer-science/5-algorithms/), searching, sorting, and complexity analysis
@@ -754,13 +754,13 @@ Leaving Cert Computer Science covers hardware, programming, databases, networks,
 
 ### Key Exam Focus
 
-Leaving Cert Computer Science tests both theory and practical application. The exam includes pseudocode tracing, algorithm design, database schema design, and short-answer theory questions. Practise writing clear pseudocode and drawing ER diagrams for database problems.
+Leaving Cert Computer Science tests both theory and practical application. The exam includes [pseudocode](/glossary/) tracing, algorithm design, database schema design, and short-answer theory questions. Practise writing clear pseudocode and drawing ER diagrams for database problems.
 
 ---
 
 ## Mathematics
 
-Leaving Cert Mathematics covers algebra, calculus, geometry and trigonometry, probability and statistics, and number sequences. The course is available at Ordinary Level and Higher Level.
+Leaving Cert Mathematics covers [algebra](/glossary/), [calculus](/glossary/), [geometry](/glossary/) and [trigonometry](/glossary/), [probability](/glossary/) and [statistics](/glossary/), and number [sequences](/glossary/). The course is available at Ordinary Level and Higher Level.
 
 ### Topic Notes
 
@@ -769,7 +769,7 @@ Leaving Cert Mathematics covers algebra, calculus, geometry and trigonometry, pr
 - Calculus, differentiation, integration, and applications
 - Geometry and Trigonometry, triangles, circles, coordinate geometry, and trigonometric identities
 - Probability and Statistics, probability rules, distributions, and data analysis
-- Number Sequences, arithmetic and geometric sequences and series
+- Number Sequences, arithmetic and geometric sequences and [series](/glossary/)
 
 ### Practice and Review
 
@@ -785,7 +785,7 @@ Leaving Cert Mathematics rewards structured, step-by-step working. Show every li
 
 ## Physics
 
-Leaving Cert Physics covers mechanics, waves, electricity, heat, and modern physics. The subject combines conceptual understanding with mathematical problem-solving.
+Leaving Cert Physics covers [mechanics](/glossary/), [waves](/glossary/), [electricity](/glossary/), [heat](/glossary/), and [modern physics](/glossary/). The subject combines conceptual understanding with mathematical problem-solving.
 
 ### Topic Notes
 
@@ -906,7 +906,7 @@ URL: https://leaving-cert.wyattau.com/
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-Leaving Cert revision notes covering core subjects with detailed explanations, worked examples, practice problems, and flashcards.
+Leaving Cert revision notes covering core [subjects](/glossary/) with detailed explanations, worked examples, practice problems, and flashcards.
 
 ## Subjects
 
@@ -940,7 +940,7 @@ Leaving Cert revision notes covering core subjects with detailed explanations, w
 
 ## Intuition
 
-**The Leaving Certificate is Ireland's gateway to higher education:** The subjects covered, biology, chemistry, physics, maths, computer science, develop analytical thinking and scientific literacy that serve you well beyond the exam.
+**The [Leaving Certificate](/glossary/) is Ireland's gateway to higher education:** The subjects covered, biology, chemistry, physics, maths, computer science, develop analytical thinking and scientific literacy that serve you well beyond the exam.
 
 **Why it matters:** These subjects open doors to university courses and careers in science, engineering, medicine, and technology.
 
@@ -957,9 +957,9 @@ Leaving Cert revision notes covering core subjects with detailed explanations, w
 ## Cross-References
 
 - **[Introduction](intro):** Overview of the Leaving Certificate exam structure, grading system, and how to use these notes effectively.
-- **[Biology](biology/):** Comprehensive biology notes covering cell biology, ecology, genetics, and human body systems.
-- **[Chemistry](chemistry/):** Chemistry notes covering atomic structure, bonding, stoichiometry, and organic chemistry.
-- **[Physics](physics/):** Physics notes covering mechanics, waves, electricity, heat, and modern physics.
+- **[Biology](biology/):** Comprehensive biology notes covering [cell biology](/glossary/), [ecology](/glossary/), [genetics](/glossary/), and [human body](/glossary/) systems.
+- **[Chemistry](chemistry/):** Chemistry notes covering [atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), and [organic chemistry](/glossary/).
+- **[Physics](physics/):** Physics notes covering [mechanics](/glossary/), [waves](/glossary/), [electricity](/glossary/), [heat](/glossary/), and [modern physics](/glossary/).
 
 ---
 
@@ -977,9 +977,9 @@ URL: https://leaving-cert.wyattau.com/intro/
 
 ## Irish Leaving Certificate
 
-The **Irish Leaving Certificate** (Leaving Cert or LC) is the final examination of the Irish
+The **Irish [Leaving Certificate](/glossary/)** (Leaving Cert or LC) is the final examination of the Irish
 Secondary school system, administered by the **State Examinations Commission** (SEC). It is taken by
-students aged 16 to 19 after two years of study in the Senior Cycle.
+students aged 16 to 19 after two years of study in the [Senior Cycle](/glossary/).
 
 ## Overview
 
@@ -1023,27 +1023,27 @@ All students must study:
 
 ### Subjects Covered in These Notes
 
-These notes provide comprehensive coverage for five Leaving Certificate subjects:
+These notes provide comprehensive coverage for five Leaving Certificate [subjects](/glossary/):
 
-1. **Mathematics** -- Algebra, calculus, geometry, trigonometry, probability, statistics, and number
+1. **Mathematics** -- [Algebra](/glossary/), [calculus](/glossary/), [geometry](/glossary/), [trigonometry](/glossary/), [probability](/glossary/), [statistics](/glossary/), and number
    theory.
-2. **Physics** -- Mechanics, light and waves, electricity, modern physics, and heat and
+2. **Physics** -- [Mechanics](/glossary/), light and [waves](/glossary/), [electricity](/glossary/), [modern physics](/glossary/), and [heat](/glossary/) and
    thermodynamics.
-3. **Chemistry** -- Atomic structure, bonding, stoichiometry, acids, bases, and organic chemistry.
-4. **Biology** -- Ecology, cell biology, human body systems, genetics and evolution, and plant
+3. **Chemistry** -- [Atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), acids, bases, and [organic chemistry](/glossary/).
+4. **Biology** -- [Ecology](/glossary/), [cell biology](/glossary/), [human body](/glossary/) systems, [genetics](/glossary/) and evolution, and plant
    biology.
-5. **Computer Science** -- Computer systems, data and databases, algorithms and programming,
+5. **Computer Science** -- Computer systems, data and [databases](/glossary/), [algorithms](/glossary/) and [programming](/glossary/),
    networking and security, and computational thinking.
 
 ## Exam Structure
 
 The Leaving Certificate examination is held annually in June. Each subject consists of one Or two
 written papers, each lasting between two and three hours. Some subjects also include Practical or
-project components that are assessed separately.
+[project](/glossary/) components that are assessed separately.
 
 ### Calculating Points
 
-For CAO (Central Applications Office) entry, Leaving Certificate results are converted to points.
+For [CAO (Central Applications Office)](/glossary/) entry, Leaving Certificate results are converted to points.
 The highest six subjects are counted. Higher Level Mathematics attracts a bonus of 25 points for
 grades H6 and above.
 
@@ -1099,7 +1099,7 @@ Through past papers under timed conditions is one of the most effective preparat
 
 ## Intuition
 
-The Irish Leaving Certificate is like the final exam of a two-year apprenticeship in learning itself -- it tests not just what you know but how well you can think under pressure. The SEC system values precision (in maths and science) and expression (in English and history) equally. Understanding the marking schemes is as important as understanding the content: knowing what the examiner rewards (showing working, using specific evidence, addressing the question) can mean the difference between grades. The most successful students treat the Leaving Cert as a skill to be practised, not just knowledge to be memorised.
+The Irish Leaving Certificate is like the final exam of a two-year [apprenticeship](/glossary/) in learning itself -- it tests not just what you know but how well you can think under pressure. The SEC system values precision (in maths and science) and expression (in English and history) equally. Understanding the marking schemes is as important as understanding the content: knowing what the examiner rewards (showing working, using specific evidence, addressing the question) can mean the difference between grades. The most successful students treat the Leaving Cert as a skill to be practised, not just knowledge to be memorised.
 
 ## Worked Examples
 
@@ -1139,9 +1139,9 @@ URL: https://leaving-cert.wyattau.com/biology/1-cell/cell/
 
 ## Cell Biology
 
-Cell biology is the study of the structure and function of cells, the basic units of life. This
+[Cell biology](/glossary/) is the study of the structure and function of cells, the basic units of life. This
 topic covers cell structure, organelles, membrane transport, cell division, and the biochemical
-Processes of photosynthesis and respiration.
+Processes of [photosynthesis](/glossary/) and [respiration](/glossary/).
 
 ## Cell Theory (OL/HL)
 
@@ -1214,7 +1214,7 @@ Processes of photosynthesis and respiration.
 
 ### Lysosomes
 
-- Contain digestive enzymes for intracellular digestion.
+- Contain digestive [enzymes](/glossary/) for intracellular digestion.
 - Break down worn-out organelles (autophagy).
 
 ### Cell Membrane (Plasma Membrane)
@@ -1277,7 +1277,7 @@ cell Wall prevents bursting by exerting inward pressure (turgor pressure) that o
 Entry.
 
 (b) $\psi_{\mathrm{solution}} = -700$ kPa (isotonic): No net water movement. The cell is in
-equilibrium with the solution.
+[equilibrium](/glossary/) with the solution.
 
 (c) $\psi_{\mathrm{solution}} = -1000$ kPa (hypertonic): Water leaves the cell. The cell membrane
 Pulls away from the cell wall (plasmolysis). The cell becomes flaccid.
@@ -1391,7 +1391,7 @@ Temperatures:
 
 </div>
 
-From 10 to 37$^{\circ}$C, the rate increases because higher temperature means more kinetic energy,
+From 10 to 37$^{\circ}$C, the rate increases because higher temperature means more kinetic [energy](/glossary/),
 So more enzyme-substrate collisions per unit time. At 37$^{\circ}$C, the rate is maximum. Above
 37$^{\circ}$C, the rate decreases because the enzyme begins to denature -- the active site changes
 Shape and the substrate can no longer bind. At 60$^{\circ}$C, the enzyme is completely denatured and
@@ -1572,7 +1572,7 @@ In plant cells, a cell plate forms across the middle, which develops into a new 
 
 - Growth: multicellular organisms grow by increasing cell number through mitosis.
 - Repair: damaged or worn-out cells are replaced by mitosis.
-- Asexual reproduction: some organisms reproduce by mitosis (e.g., binary fission in amoeba,
+- Asexual reproduction: some organisms reproduce by mitosis (e.g., [binary](/glossary/) fission in amoeba,
   vegetative propagation in plants).
 - Maintains chromosome number: each daughter cell receives the same number of chromosomes as the
   parent cell.
@@ -1733,7 +1733,7 @@ shortest supply (Blackman's law of limiting factors).
 - The rate levels off as $\mathrm{CO_2}$ is no longer limiting (another factor such as light or
   temperature becomes limiting).
 - Very high $\mathrm{CO_2}$ concentrations may reduce the rate of photosynthesis in some plants by
-  causing stomata to close, which limits $\mathrm{CO_2}$ uptake and reduces transpirational cooling.
+  causing stomata to close, which [limits](/glossary/) $\mathrm{CO_2}$ uptake and reduces transpirational cooling.
 
 **Temperature:**
 
@@ -1882,7 +1882,7 @@ Production at different light intensities.
 
 - Bubbles vary in size, so counting bubbles is imprecise. An improvement is to collect the oxygen
   gas in a gas syringe and measure the volume.
-- Heat from the lamp may affect the temperature. A heat filter (water bath) should be placed between
+- [Heat](/glossary/) from the lamp may affect the temperature. A heat filter (water bath) should be placed between
   the lamp and the plant.
 - The plant may deplete the $\mathrm{CO_2}$ in the water. Using sodium hydrogen carbonate solution
   ensures $\mathrm{CO_2}$ is not limiting.
@@ -1905,7 +1905,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to [functions](/glossary/), like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 
@@ -2331,7 +2331,7 @@ URL: https://leaving-cert.wyattau.com/biology/2-ecology/ecology/
 
 ## Ecology
 
-Ecology is the study of the relationships between living organisms and their environment. This topic
+[Ecology](/glossary/) is the study of the relationships between living organisms and their environment. This topic
 Covers ecosystems, food chains, nutrient cycles, population dynamics, and human impact on the
 environment.
 
@@ -2372,7 +2372,7 @@ Mineral availability.
 
 ### Food Chains and Food Webs (OL/HL)
 
-A **food chain** shows the flow of energy from producers through consumers.
+A **food chain** shows the flow of [energy](/glossary/) from producers through consumers.
 
 **Example (OL):** Grass $\to$ Rabbit $\to$ Fox $\to$ Hawk.
 
@@ -2390,8 +2390,8 @@ Relationships in an ecosystem.
 ### Energy Flow (OL/HL)
 
 - Only about 10% of energy is transferred from one trophic level to the next.
-- The rest is lost as heat through respiration, excretion, and uneaten parts.
-- This limits the number of trophic levels in a food chain ( 4-5).
+- The rest is lost as [heat](/glossary/) through [respiration](/glossary/), excretion, and uneaten parts.
+- This [limits](/glossary/) the number of trophic levels in a food chain ( 4-5).
 
 **Example (OL):** If producers have 10,000 kJ of energy, primary consumers have about 1,000 kJ,
 Secondary consumers about 100 kJ, and tertiary consumers about 10 kJ.
@@ -2415,7 +2415,7 @@ This demonstrates that most energy is lost at each trophic level.
 
 **Key processes:**
 
-1. **Photosynthesis:**
+1. **[Photosynthesis](/glossary/):**
    $\mathrm{CO_2} + \mathrm{H_2\mathrm{O}} \to \mathrm{C_6\mathrm{H_{12}\mathrm{O_6}}} + \mathrm{O_2}$
 2. **Respiration:**
    $\mathrm{C_6\mathrm{H_{12}\mathrm{O_6}}} + \mathrm{O_2} \to \mathrm{CO_2} + \mathrm{H_2\mathrm{O}} + \mathrm{energy}$
@@ -3286,7 +3286,7 @@ Males are more likely to be affected because they have only one X chromosome.
 
 ### Recombinant DNA Technology
 
-1. **Isolation:** the desired gene is cut from DNA using restriction enzymes.
+1. **Isolation:** the desired gene is cut from DNA using restriction [enzymes](/glossary/).
 2. **Insertion:** the gene is inserted into a vector (e.g., plasmid) using DNA ligase.
 3. **Transformation:** the vector is introduced into a host cell (e.g., bacterium).
 4. **Expression:** the host cell produces the protein coded by the inserted gene.
@@ -3413,7 +3413,7 @@ Carrier frequency for blood type A (I$^A$I$): \$2pr = 2(0.084)(0.6) = 0.101 = 10
 2. **Comparative anatomy:** homologous structures (similar origin, different function, e.g.,
    pentadactyl limb).
 3. **Comparative embryology:** early embryos of different species are similar.
-4. **Molecular evidence:** similar DNA sequences in related species.
+4. **Molecular evidence:** similar DNA [sequences](/glossary/) in related species.
 5. **Biogeography:** distribution of species reflects evolutionary history.
 
 ### Speciation (HL)
@@ -3483,7 +3483,7 @@ See the examples integrated throughout the sections above.
 ## Review: DNA Structure and Replication in Detail
 
 **The double helix:** DNA consists of two antiparallel strands wound into a double helix. The
-Sugar-phosphate backbone is on the outside, and the nitrogenous bases project inward. The two
+Sugar-phosphate backbone is on the outside, and the nitrogenous bases [project](/glossary/) inward. The two
 strands are held together by hydrogen bonds between complementary base pairs: A pairs with T (2
 Hydrogen bonds) and G pairs with C (3 hydrogen bonds).
 
@@ -3707,7 +3707,7 @@ Events, combining genomes from three different wild grass species.
 
 ## Review: Hardy-Weinberg -- Worked Problems
 
-**Worked Example 1: Determining if a population is in equilibrium.**
+**Worked Example 1: Determining if a population is in [equilibrium](/glossary/).**
 
 A population has the following genotype counts: AA = 360, Aa = 480, aa = 160. Total = 1000.
 
@@ -3847,7 +3847,7 @@ Fossils provide a record of organisms that lived in the past. The fossil record 
 Homologous structures (structures with a common evolutionary origin) provide evidence for common
 Descent. The pentadactyl limb (five-digit limb) is found in mammals, birds, reptiles, and
 amphibians, with the same basic bone arrangement (humerus, radius, ulna, carpals, metacarpals,
-Phalanges) adapted for different functions (grasping, swimming, flying, running).
+Phalanges) adapted for different [functions](/glossary/) (grasping, swimming, flying, running).
 
 **3. Biogeography:**
 
@@ -3864,7 +3864,7 @@ parts of the ear and throat in mammals) and a post-anal tail.
 
 ## Summary
 
-This topic covers the biological principles of genetics and evolution, including key concepts,
+This topic covers the biological principles of [genetics](/glossary/) and evolution, including key concepts,
 experimental evidence, and real-world applications.
 
 **Key concepts include:**
@@ -3880,7 +3880,7 @@ and evaluate experimental evidence critically.
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by [energy](/glossary/) from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 
@@ -3905,7 +3905,7 @@ URL: https://leaving-cert.wyattau.com/biology/5-human-body/human-body/
 
 ## Human Body Systems
 
-This topic covers the major organ systems of the human body: the circulatory, respiratory,
+This topic covers the major organ systems of the [human body](/glossary/): the circulatory, respiratory,
 Digestive, nervous, endocrine, immune, and excretory systems.
 
 ## The Circulatory System
@@ -3961,7 +3961,7 @@ Valve closes, and the semilunar valve in the aorta opens. Blood flows to the bod
 - **Plasma:** liquid component (water, dissolved substances, proteins).
 - **Red blood cells (erythrocytes):** transport oxygen (contain haemoglobin). No nucleus. Biconcave
   disc shape.
-- **White blood cells (leucocytes):** part of the immune system (phagocytes, lymphocytes).
+- **White blood cells (leucocytes):** part of the [immune system](/glossary/) (phagocytes, lymphocytes).
 - **Platelets (thrombocytes):** blood clotting.
 
 **Worked Example: Adaptations of red blood cells.**
@@ -4052,7 +4052,7 @@ Accessory organs: liver, pancreas, gall bladder.
 
 **Mechanical digestion:** chewing (mouth), churning (stomach), peristalsis.
 
-**Chemical digestion:** breakdown by enzymes.
+**Chemical digestion:** breakdown by [enzymes](/glossary/).
 
 <div class="table-wrap">
 
@@ -4077,7 +4077,7 @@ Accessory organs: liver, pancreas, gall bladder.
 
 ### The Liver (OL/HL)
 
-Functions:
+[Functions](/glossary/):
 
 - Produces bile (emulsifies fats).
 - Detoxification (breaks down alcohol, drugs).
@@ -4120,7 +4120,7 @@ Pathway: receptor $\to$ sensory neuron $\to$ relay neuron $\to$ motor neuron $\t
 
 **Example:** touching a hot object:
 
-1. Heat receptors detect the stimulus.
+1. [Heat](/glossary/) receptors detect the stimulus.
 2. Sensory neuron transmits impulse to spinal cord.
 3. Relay neuron connects to motor neuron.
 4. Motor neuron stimulates effector (arm muscle to withdraw hand).
@@ -4401,7 +4401,7 @@ Many drugs work by affecting synaptic transmission:
 
 </div>
 
-**Negative feedback:** The mechanism by which the body maintains homeostasis. When a condition
+**Negative feedback:** The mechanism by which the body maintains [homeostasis](/glossary/). When a condition
 Deviates from its set point, the body initiates a corrective response that brings the condition back
 to normal, then the corrective response is switched off.
 
@@ -4429,7 +4429,7 @@ hypothalamus, which acts as the body's thermostat.
 - **Piloerection:** Hair erector muscles contract, causing body hair to stand up and trap a layer of
   insulating air next to the skin.
 - **Shivering:** Rapid involuntary contractions of skeletal muscles generate heat as a by-product of
-  respiration.
+  [respiration](/glossary/).
 - **Increased metabolic rate:** The thyroid gland secretes more thyroxine, which increases the basal
   metabolic rate, generating more heat.
 - **Behavioural responses:** Curling up, putting on clothes, seeking shelter.
@@ -4440,7 +4440,7 @@ hypothalamus, which acts as the body's thermostat.
   maximising heat loss by radiation.
 - **Sweating:** Sweat glands secrete sweat onto the skin surface. The evaporation of sweat absorbs
   latent heat from the skin, cooling the body. Each gram of water that evaporates absorbs
-  approximately 2.4 kJ of heat energy.
+  approximately 2.4 kJ of heat [energy](/glossary/).
 - **Decreased metabolic rate:** Less thyroxine is secreted, reducing heat production.
 - **Behavioural responses:** Removing clothing, seeking shade, drinking cold fluids.
 
@@ -4471,7 +4471,7 @@ negative feedback in action.
 
 **Osmoregulation:**
 
-The body must maintain the water potential of the blood within narrow limits. The kidneys are the
+The body must maintain the water potential of the blood within narrow [limits](/glossary/). The kidneys are the
 main organs of osmoregulation.
 
 **How the kidneys regulate water balance:**
@@ -4702,7 +4702,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Work through index alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -4756,8 +4756,8 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Revision works best in one direction here: read Ecology, attempt the practice problems cold, and only then check the worked solutions.
-Use the cross-references to link related concepts across subjects where applicable.
+Revision works best in one direction here: read [Ecology](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -4793,7 +4793,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/biology/3-genetics/
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Genetics alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through [Genetics](/glossary/) alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Genetics
 
@@ -4812,7 +4812,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Use the diagnostic tests to find out whether Genetics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -4866,8 +4866,8 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 
 ## Study Approach
 
-Revision works best in one direction here: read Plant Biology, attempt the practice problems cold, and only then check the worked solutions.
-Use the cross-references to link related concepts across subjects where applicable.
+Revision works best in one direction here: read [Plant Biology](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -4903,7 +4903,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/biology/5-human-body/
 
-This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through Human Body alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
+This section covers core concepts in biology, from molecular mechanisms to whole-organism physiology. Work through [Human Body](/glossary/) alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
 
 # Human Body
 
@@ -4922,7 +4922,7 @@ This section covers core concepts in biology, from molecular mechanisms to whole
 ## Study Approach
 
 Work through Human Body alongside the practice problems for Biology, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -5024,7 +5024,7 @@ URL: https://leaving-cert.wyattau.com/biology/
 
 ## Irish LC Biology
 
-Leaving Certificate Biology explores cells, ecology, genetics, plants, and human body systems. The
+[Leaving Certificate](/glossary/) Biology explores cells, [ecology](/glossary/), [genetics](/glossary/), plants, and [human body](/glossary/) systems. The
 course covers a wide range of biological concepts from molecular to ecosystem level, with
 significant emphasis on mandatory practical activities.
 
@@ -5032,7 +5032,7 @@ significant emphasis on mandatory practical activities.
 
 ### Cell Biology
 
-Cell structure, membrane transport, cell division, enzymes, and respiration.
+Cell structure, membrane transport, cell division, [enzymes](/glossary/), and [respiration](/glossary/).
 
 → **[Full notes](/biology/1-cell/cell/)**
 
@@ -5050,7 +5050,7 @@ Mendelian genetics, DNA, mutations, natural selection, and evidence for evolutio
 
 ### Plant Biology
 
-Plant structure, photosynthesis, transport, reproduction, and plant responses.
+Plant structure, [photosynthesis](/glossary/), transport, reproduction, and plant responses.
 
 → **[Full notes](/biology/4-plant-biology/plant-biology/)**
 
@@ -5074,7 +5074,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -5180,7 +5180,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 
 ## Intuition
 
-Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by energy from food or sunlight. Understanding how structures relate to functions, like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
+Biology is the study of living systems at every scale, from molecules to ecosystems. Cells are the fundamental units of life, each one a factory of chemical reactions powered by [energy](/glossary/) from food or sunlight. Understanding how structures relate to [functions](/glossary/), like how the shape of an enzyme determines what it can do, helps you see why organisms work the way they do. The key insight is that all life shares common molecular machinery, from DNA to ATP, which is why studying one organism often reveals principles that apply across all life.
 
 ## Cross-References
 
@@ -5206,7 +5206,7 @@ URL: https://leaving-cert.wyattau.com/biology/4-plant-biology/plant-biology/
 ## Plant Biology
 
 This topic covers plant structure, transport in plants, reproduction, growth, and plant responses to
-stimuli. Plant biology is a core area of the Irish Leaving Certificate Biology syllabus and
+stimuli. [Plant biology](/glossary/) is a core area of the Irish [Leaving Certificate](/glossary/) Biology syllabus and
 underpins understanding of ecosystems, agriculture, and human physiology.
 
 ## Plant Structure
@@ -5222,7 +5222,7 @@ Root hair cells are specialised epidermal cells for absorption. The cuticle is m
 Lipid polymer secreted by epidermal cells, which is impermeable to water. This adaptation is
 particularly important in terrestrial plants that face the constant risk of desiccation.
 
-**Ground tissue (parenchyma):** fills the interior of the plant. Involved in photosynthesis,
+**Ground tissue (parenchyma):** fills the interior of the plant. Involved in [photosynthesis](/glossary/),
 Storage, and support. Parenchyma cells are thin-walled, living cells that remain capable of cell
 Division. In leaves, parenchyma cells in the mesophyll contain chloroplasts for photosynthesis. In
 roots and stems, parenchyma cells store starch, oils, or water. Two specialised forms of ground
@@ -5240,7 +5240,7 @@ Throughout the plant.
 - **Phloem:** transports organic substances (mainly sucrose) from leaves to the rest of the plant.
   Composed of living cells (sieve tube elements and companion cells). Sieve tube elements have
   perforated end walls called sieve plates that allow sap to flow. Companion cells are metabolically
-  active and provide energy for loading and unloading sugars.
+  active and provide [energy](/glossary/) for loading and unloading sugars.
 
 ### Leaf Structure (OL/HL)
 
@@ -5275,7 +5275,7 @@ opening the stomata.
 
 ### Root Structure (OL/HL)
 
-**Functions:** anchorage, absorption of water and minerals, and storage (in some species such as
+**[Functions](/glossary/):** anchorage, absorption of water and minerals, and storage (in some species such as
 Carrots and turnips).
 
 **Root hair cells:** increase surface area for absorption. Each root hair is a tubular extension of
@@ -5350,7 +5350,7 @@ Relies on the physical properties of water molecules.
 1. Water evaporates from the spongy mesophyll cell walls into the air spaces (transpiration).
 2. This creates a tension (negative pressure) that pulls water up the xylem. The water column is
    under tension, which can reach pressures as low as $-2$ MPa in tall trees.
-3. Water molecules cohere to each other via hydrogen bonding, creating a continuous unbroken column
+3. Water molecules cohere to each other via hydrogen [bonding](/glossary/), creating a continuous unbroken column
    from root to leaf.
 4. Water molecules adhere to the walls of the xylem (adhesion), which helps resist the downward pull
    of gravity.
@@ -5542,9 +5542,9 @@ develops if fertilisation has occurred, avoiding waste of resources.
 
 **Conditions for germination:**
 
-- **Water:** for enzyme activation (hydrolytic enzymes break down stored food), metabolic processes,
+- **Water:** for enzyme activation (hydrolytic [enzymes](/glossary/) break down stored food), metabolic processes,
   and to swell and burst the seed coat (imbibition).
-- **Oxygen:** for aerobic respiration to provide ATP for cell division and growth.
+- **Oxygen:** for aerobic [respiration](/glossary/) to provide ATP for cell division and growth.
 - **Suitable temperature:** for optimal enzyme activity ( $20$--$30\degree C$ for temperate
   species).
 - Some seeds also require light or specific temperature treatments (stratification, scarification)
@@ -6037,7 +6037,7 @@ import PracticeProblem from "@components/PracticeProblem";
 ## Cross-References
 
 - **[Cell Biology](/biology/1-cell/cell/):** Covers cell structure and organelle function in detail, providing the theory behind the practice questions.
-- **[Biology Diagnostic: Cell Biology](/biology/diagnostics/diag-cell-biology/):** Extended diagnostic tests for deeper assessment of cell biology concepts.
+- **[Biology Diagnostic: Cell Biology](/biology/diagnostics/diag-cell-biology/):** Extended diagnostic tests for deeper assessment of [cell biology](/glossary/) concepts.
 - **[Flashcards: Biology](/flashcards-biology/):** Interactive flashcards for quick revision of key biology terminology and concepts.
 - **[Ecology](/biology/2-ecology/ecology/):** Detailed notes on ecological topics including carbon cycles and food chains covered in the practice problems.
 
@@ -6059,7 +6059,7 @@ URL: https://leaving-cert.wyattau.com/chemistry/4-acids-bases/acids-bases/
 
 ## Acids, Bases and Salt Preparation
 
-This topic covers the properties of acids and bases, pH, strong and weak acids, buffers, and methods
+This topic covers the properties of [acids and bases](/glossary/), pH, strong and weak acids, buffers, and methods
 of salt preparation. It is essential for both Ordinary and Higher Level.
 
 ## Definitions of Acids and Bases (OL/HL)
@@ -6722,7 +6722,7 @@ pair (Lewis base). A dative covalent bond is formed.
 
 ### Method 1: Acid + Metal
 
-**Suitable for:** Salts of moderately reactive metals (above hydrogen in reactivity series).
+**Suitable for:** Salts of moderately reactive metals (above hydrogen in reactivity [series](/glossary/)).
 
 **Example:** Preparation of $\mathrm{ZnSO_4}$:
 
@@ -6942,7 +6942,7 @@ $$
 Although the blood pH of 7.4 is outside the optimal range ($pK_a \pm 1 = 5.37$ to $7.37$), the
 system works because:
 
-1. The body constantly removes $\mathrm{CO_2}$ through respiration
+1. The body constantly removes $\mathrm{CO_2}$ through [respiration](/glossary/)
 2. The kidneys regulate $\mathrm{HCO_3^-}$ levels
 3. Haemoglobin acts as an additional buffer
 
@@ -7025,7 +7025,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. [Bonding](/glossary/) is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 
@@ -7050,7 +7050,7 @@ URL: https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/atomic-struct
 
 ## Atomic Structure
 
-Atomic structure is the foundation of chemistry, covering the composition of atoms, electron
+[Atomic structure](/glossary/) is the foundation of chemistry, covering the composition of atoms, electron
 Configuration, atomic spectra, and periodic trends.
 
 ## Subatomic Particles (OL/HL)
@@ -7121,7 +7121,7 @@ $$
 
 ### Electron Shell Structure
 
-Electrons occupy shells (energy levels) around the nucleus:
+Electrons occupy shells ([energy](/glossary/) levels) around the nucleus:
 
 <div class="table-wrap">
 
@@ -7199,7 +7199,7 @@ Three unpaired electrons with parallel spins.
 
 ### Pauli Exclusion Principle (HL)
 
-No two electrons in an atom can have the same set of four quantum numbers. An orbital holds at most
+No two electrons in an atom can have the same set of four [quantum](/glossary/) numbers. An orbital holds at most
 two electrons with opposite spins.
 
 ## Quantum Numbers (HL)
@@ -7209,7 +7209,7 @@ two electrons with opposite spins.
 | Quantum number   | Symbol   | Values                       | Describes                  |
 | ---------------- | -------- | ---------------------------- | -------------------------- |
 | Principal        | $n$      | $1, 2, 3, \ldots$            | Energy level / shell       |
-| Angular momentum | $\ell$   | $0$ to $n-1$                 | Subshell ($s=0, p=1, d=2$) |
+| Angular [momentum](/glossary/) | $\ell$   | $0$ to $n-1$                 | Subshell ($s=0, p=1, d=2$) |
 | Magnetic         | $m_\ell$ | $-\ell$ to $+\ell$           | Orbital orientation        |
 | Spin             | $m_s$    | $+\frac{1}{2}, -\frac{1}{2}$ | Electron spin              |
 
@@ -7233,7 +7233,7 @@ $$
 \Delta E = E_{\mathrm{higher}} - E_{\mathrm{lower}} = hf = \frac{hc}{\lambda}
 $$
 
-**Balmer series** (transitions to $n = 2$): visible light.
+**Balmer [series](/glossary/)** (transitions to $n = 2$): visible light.
 
 **Lyman series** (transitions to $n = 1$): ultraviolet.
 
@@ -7581,7 +7581,7 @@ Each orbital is described by a wave function $\psi$ And $|\psi|^2$ gives the pro
 
 ### Radial Distribution Functions
 
-The radial distribution function shows the probability of finding an electron at a given distance
+The radial distribution function shows the [probability](/glossary/) of finding an electron at a given distance
 from the nucleus. For the $1s$ orbital, the most probable distance equals the Bohr radius
 ($a_0 = 52.9 \mathrm{ pm}$). For the $2s$ orbital, there is a node (zero probability) at a certain
 distance.
@@ -7696,7 +7696,7 @@ The first ionisation energy increases across a period with two notable dips:
 | Reactivity        | Increases down group        | Decreases down group        |
 | Electronegativity | Low                         | High                        |
 | Type of element   | Metal                       | Non-metal                   |
-| Bonding           | Metallic/ionic              | Covalent                    |
+| [Bonding](/glossary/)           | Metallic/ionic              | Covalent                    |
 | Typical ion       | $+1$                        | $-1$                        |
 
 </div>
@@ -7771,7 +7771,7 @@ $$
 $$
 
 Where $a$ and $b$ are constants. This established that atomic number (not atomic mass) is the
-fundamental property that determines an element's identity, leading to the modern periodic table.
+fundamental property that determines an element's identity, leading to the modern [periodic table](/glossary/).
 
 ---
 
@@ -7830,7 +7830,7 @@ And scanning electron microscopy (SEM) are two common types.
 | Bohr model energy        | $E_n = -13.6/n^2 \mathrm{ eV}$         | Quantised energy levels       |
 | Photon energy            | $E = hf = hc/\lambda$                 | Emitted/absorbed photons      |
 | De Broglie               | $\lambda = h/mv$                      | Wave-particle duality         |
-| Heisenberg               | $\Delta x \cdot \Delta p \geq h/4\pi$ | Measurement limits            |
+| Heisenberg               | $\Delta x \cdot \Delta p \geq h/4\pi$ | Measurement [limits](/glossary/)            |
 | Effective nuclear charge | $Z_{\mathrm{eff}} = Z - S$             | Shielding effects             |
 | Shell capacity           | $2n^2$                                | Maximum electrons per shell   |
 | Moseley's law            | $\sqrt{f} = a(Z - b)$                 | Atomic number defines element |
@@ -7924,7 +7924,7 @@ large-angle deflections could not be explained by a diffuse positive charge.
 The Bohr model successfully explained the hydrogen spectrum but failed for multi-electron atoms
 because:
 
-1. It treats electrons as particles in fixed orbits, not as standing waves
+1. It treats electrons as particles in fixed orbits, not as standing [waves](/glossary/)
 2. It cannot explain the fine structure of spectral lines (splitting due to spin-orbit coupling)
 3. It violates the Heisenberg uncertainty principle (specifying both orbit radius and momentum)
 
@@ -7947,7 +7947,7 @@ appropriate equations, and performing calculations with correct units and signif
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 
@@ -7972,8 +7972,8 @@ URL: https://leaving-cert.wyattau.com/chemistry/2-bonding/bonding/
 
 ## Bonding
 
-Chemical bonding explains how atoms combine to form compounds. This topic covers ionic, covalent,
-And metallic bonding, molecular geometry, intermolecular forces, and electronegativity.
+Chemical [bonding](/glossary/) explains how atoms combine to form compounds. This topic covers ionic, covalent,
+And metallic bonding, molecular [geometry](/glossary/), intermolecular forces, and electronegativity.
 
 ## Types of Bonding
 
@@ -7999,14 +7999,14 @@ $$
 **Properties of ionic compounds:**
 
 - High melting and boiling points.
-- Conduct electricity when molten or in solution (not when solid).
+- Conduct [electricity](/glossary/) when molten or in solution (not when solid).
 - Brittle.
 - Form crystalline lattices.
 
 **Worked Example 1 (OL):** Explain why $\mathrm{NaCl}$ has a high melting point.
 
 $\mathrm{NaCl}$ has a giant ionic lattice with strong electrostatic forces between $\mathrm{Na^+}$ and
-$\mathrm{Cl^-}$ ions. A large amount of energy is required to overcome these forces, giving a high
+$\mathrm{Cl^-}$ ions. A large amount of [energy](/glossary/) is required to overcome these forces, giving a high
 Melting point (801°C).
 
 ### Covalent Bonding (OL/HL)
@@ -8057,7 +8057,7 @@ Metals consist of a lattice of positive ions in a "sea" of delocalised electrons
 
 **Properties of metals:**
 
-- Good conductors of heat and electricity (delocalised electrons).
+- Good conductors of [heat](/glossary/) and electricity (delocalised electrons).
 - Malleable and ductile (ions can slide past each other).
 - High melting points (strong electrostatic attraction).
 - Shiny (delocalised electrons absorb and re-emit light).
@@ -8574,7 +8574,7 @@ Produce stronger electrostatic attraction.
 
 ## Bond Enthalpy (OL/HL)
 
-**Bond enthalpy** is the energy required to break one mole of a particular bond in the gaseous
+**Bond [enthalpy](/glossary/)** is the energy required to break one mole of a particular bond in the gaseous
 State.
 
 ### Average Bond Enthalpies
@@ -9281,7 +9281,7 @@ expected properties. The element has not yet been synthesised, so the claim rema
 ## Index
 URL: https://leaving-cert.wyattau.com/chemistry/1-atomic-structure/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. If Atomic Structure feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). If Atomic Structure feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Atomic Structure
 
@@ -9300,7 +9300,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 Work through Atomic Structure alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -9336,7 +9336,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/chemistry/2-bonding/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Bonding
 
@@ -9355,7 +9355,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 If Bonding feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -9391,7 +9391,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). The Chemistry section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Stoichiometry
 
@@ -9409,8 +9409,8 @@ This section covers fundamental chemical principles, from atomic structure and b
 
 ## Study Approach
 
-If Stoichiometry feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+If [Stoichiometry](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -9446,7 +9446,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/chemistry/4-acids-bases/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Work through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). Work through Acids Bases alongside the practice problems for Chemistry, then let the diagnostic tests tell you whether it stuck.
 
 # Acids Bases
 
@@ -9465,7 +9465,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 If Acids Bases feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -9501,7 +9501,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/chemistry/5-organic/
 
-This section covers fundamental chemical principles, from atomic structure and bonding to reaction kinetics and equilibrium. Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
+This section covers fundamental chemical principles, from [atomic structure](/glossary/) and [bonding](/glossary/) to reaction kinetics and [equilibrium](/glossary/). Revision works best in one direction here: read Organic, attempt the practice problems cold, and only then check the worked solutions.
 
 # Organic
 
@@ -9520,7 +9520,7 @@ This section covers fundamental chemical principles, from atomic structure and b
 ## Study Approach
 
 If Organic feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -9622,15 +9622,15 @@ URL: https://leaving-cert.wyattau.com/chemistry/
 
 ## Irish LC Chemistry
 
-Leaving Certificate Chemistry covers atomic structure, bonding, stoichiometry, acids, bases, and
-organic chemistry. The course develops practical laboratory skills alongside theoretical
+[Leaving Certificate](/glossary/) Chemistry covers [atomic structure](/glossary/), [bonding](/glossary/), [stoichiometry](/glossary/), acids, bases, and
+[organic chemistry](/glossary/). The course develops practical laboratory skills alongside theoretical
 understanding.
 
 ### What is on the Leaving Cert Chemistry specification?
 
 The specification runs through five topic areas, all covered in full on
 this site: atomic structure, chemical bonding, stoichiometry (the
-mole, solutions, gas laws), acids and bases (pH, titration, water
+mole, solutions, gas laws), [acids and bases](/glossary/) (pH, titration, water
 chemistry), and organic chemistry (families, reactions, chromatography).
 Every topic section pairs the theory notes with worked examples, so you
 can read a concept and then see it applied the way exam questions apply it.
@@ -9648,7 +9648,7 @@ Atomic models, electron configuration, periodic trends, and radioactivity.
 
 ### Bonding
 
-Ionic, covalent, and metallic bonding, intermolecular forces, and molecular geometry.
+Ionic, covalent, and metallic bonding, intermolecular forces, and molecular [geometry](/glossary/).
 
 → **[Full notes](/chemistry/2-bonding/bonding/)**
 
@@ -9684,7 +9684,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -9790,7 +9790,7 @@ Practise applying these concepts under timed conditions. Focus on understanding 
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 
@@ -9815,7 +9815,7 @@ URL: https://leaving-cert.wyattau.com/chemistry/5-organic/organic/
 
 ## Organic Chemistry
 
-Organic chemistry is the study of carbon compounds. This topic covers homologous series, functional
+[Organic chemistry](/glossary/) is the study of carbon compounds. This topic covers homologous [series](/glossary/), functional
 Groups, nomenclature, reaction mechanisms, and the chemistry of major organic families.
 
 ## Introduction to Organic Chemistry
@@ -9827,7 +9827,7 @@ Variety of compounds.
 
 ### Homologous Series (OL/HL)
 
-A homologous series is a family of organic compounds with the same functional group and general
+A homologous series is a family of organic compounds with the same [functional group](/glossary/) and general
 Formula, where each member differs from the next by $\mathrm{CH_2}$.
 
 Members of a homologous series show a gradual change in physical properties and similar chemical
@@ -10080,7 +10080,7 @@ Product: 2-hydroxypropanenitrile.
 ### Properties
 
 - Weak acids (partially dissociate in water).
-- Higher boiling points than comparable alcohols (hydrogen bonding plus additional dipole-dipole
+- Higher boiling points than comparable alcohols (hydrogen [bonding](/glossary/) plus additional dipole-dipole
   interactions).
 
 ### Reactions
@@ -10289,7 +10289,7 @@ $$
 \mathrm{CH_3\mathrm{COOH}} + \mathrm{CH_3\mathrm{CH_2\mathrm{OH \rightleftharpoons \mathrm{CH_3\mathrm{COOCH_2\mathrm{CH_3}}}}}} + \mathrm{H_2\mathrm{O}}
 $$
 
-Conditions: concentrated $\mathrm{H_2\mathrm{SO_4}}$ catalyst, heat under reflux.
+Conditions: concentrated $\mathrm{H_2\mathrm{SO_4}}$ catalyst, [heat](/glossary/) under reflux.
 
 The mechanism involves protonation of the carboxylic acid, nucleophilic attack by the alcohol,
 Proton transfer, and loss of water.
@@ -10742,7 +10742,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 
@@ -10782,7 +10782,7 @@ D. 2,8,9
 
 **Q2. The first ionisation energies of elements across Period 3 increase, but there is a notable decrease between magnesium (Mg) and aluminium (Al). What is the reason for this decrease?**
 
-A. &quot;Aluminium's outermost electron is in a 3p subshell, which is higher in energy and more efficiently removed than the 3s electron of magnesium&quot;, 'Aluminium has a smaller nuclear charge than magnesium
+A. &quot;Aluminium's outermost electron is in a 3p subshell, which is higher in [energy](/glossary/) and more efficiently removed than the 3s electron of magnesium&quot;, 'Aluminium has a smaller nuclear charge than magnesium
 B. Magnesium has a completely filled 3p subshell that is more stable
 C. The atomic radius of aluminium is significantly larger than magnesium',
 
@@ -10795,7 +10795,7 @@ C. The atomic radius of aluminium is significantly larger than magnesium',
 
 ### Bonding
 
-**Q3. Which type of bonding involves the sharing of electron pairs between atoms, and can be either polar or non-polar depending on the electronegativity difference?**
+**Q3. Which type of [bonding](/glossary/) involves the sharing of electron pairs between atoms, and can be either polar or non-polar depending on the electronegativity difference?**
 
 A. Ionic bonding
 B. Covalent bonding
@@ -10885,7 +10885,7 @@ D. 0.25 mol/dm3
 
 ### Organic Chemistry
 
-**Q9. Which homologous series has the general formula CnH2n and contains a carbon-carbon double bond?**
+**Q9. Which homologous [series](/glossary/) has the general formula CnH2n and contains a carbon-carbon double bond?**
 
 A. Alkenes
 B. Alkanes
@@ -10901,7 +10901,7 @@ D. Carboxylic acids
 
 **Q10. Which type of isomerism describes molecules that have the same molecular formula but different structural arrangements of atoms?**
 
-A. Structural isomerism (chain, positional, or functional group)
+A. Structural isomerism (chain, positional, or [functional group](/glossary/))
 B. Stereoisomerism (geometric or optical)
 C. Isotopes
 D. Allotropes',
@@ -10919,7 +10919,7 @@ D. Allotropes',
 
 **Why it matters:** Chemical understanding is essential for health (drug interactions), environment (pollution, climate change), and technology (batteries, materials).
 
-**The key insight:** Stoichiometry, the quantitative relationship between reactants and products, is chemistry's accounting system. It tells you exactly how much of each substance you need and will produce.
+**The key insight:** [Stoichiometry](/glossary/), the quantitative relationship between reactants and products, is chemistry's accounting system. It tells you exactly how much of each substance you need and will produce.
 
 ## Common Mistakes
 
@@ -10991,7 +10991,7 @@ URL: https://leaving-cert.wyattau.com/chemistry/3-stoichiometry/stoichiometry/
 
 ## Stoichiometry and Formulae
 
-Stoichiometry is the quantitative study of chemical reactions, including mole calculations,
+[Stoichiometry](/glossary/) is the quantitative study of chemical reactions, including mole calculations,
 Balancing equations, and determining empirical and molecular formulae. It also covers titration
 Calculations at Higher Level.
 
@@ -11328,7 +11328,7 @@ $$
 
 1. **Balancing equations** -- always check atoms on both sides.
 2. **Molar mass units** -- use g/mol for mass calculations.
-3. **Limiting reagent** -- identify which reactant limits the reaction by comparing required vs
+3. **Limiting reagent** -- identify which reactant [limits](/glossary/) the reaction by comparing required vs
    available ratios.
 4. **Titration** -- use the average titre (excluding rough titration) and ensure the balanced
    equation gives the correct mole ratio.
@@ -11830,7 +11830,7 @@ Errors that vary unpredictably (e.g., reading a burette to different decimal pla
 | ------------------- | ------------------------------- | ----------------------- |
 | Parallax            | Reading meniscus at wrong angle | Read at eye level       |
 | Air bubbles         | In burette or pipette           | Tap to remove           |
-| Heat loss           | Calorimetry                     | Use insulated container |
+| [Heat](/glossary/) loss           | Calorimetry                     | Use insulated container |
 | Incomplete reaction | Not enough reagent              | Use excess              |
 | Impurities          | Sample not pure                 | Recrystallise           |
 
@@ -11925,7 +11925,7 @@ $$
 
 ## Intuition
 
-Chemistry explains how atoms combine to form the substances that make up everything around you. Bonding is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The mole concept bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
+Chemistry explains how atoms combine to form the substances that make up everything around you. [Bonding](/glossary/) is about how electrons are shared or transferred between atoms, determining properties like melting point and conductivity. Chemical reactions are rearrangements of atoms, where old bonds break and new ones form. The [mole concept](/glossary/) bridges the atomic world and the laboratory, letting you predict exactly how much product a reaction will produce. Understanding these principles lets you predict the behavior of matter before you even enter the lab.
 
 ## Cross-References
 
@@ -11953,8 +11953,8 @@ URL: https://leaving-cert.wyattau.com/computer-science/5-algorithms/algorithms/
 ## Computational Thinking
 
 Computational thinking is a problem-solving approach that involves breaking down complex problems,
-Identifying patterns, abstracting details, and designing algorithms. This topic covers
-Decomposition, pattern recognition, abstraction, algorithm design, finite state machines, and
+Identifying patterns, abstracting details, and designing [algorithms](/glossary/). This topic covers
+Decomposition, pattern recognition, [abstraction](/glossary/), algorithm design, finite state machines, and
 regular expressions.
 
 ## Four Pillars of Computational Thinking
@@ -12001,7 +12001,7 @@ Focusing on the essential features of a problem while ignoring irrelevant detail
 **Example (OL):** When modelling a traffic system, focus on the number of cars, speed, and traffic
 Lights, while ignoring the colour of the cars or the brand.
 
-**Example (HL):** In object-oriented programming, a `Vehicle` class abstracts common properties
+**Example (HL):** In object-oriented [programming](/glossary/), a `Vehicle` class abstracts common properties
 (wheels, speed, colour) while `Car`, `Bicycle` and `Truck` inherit and specialise these properties.
 
 ### Algorithm Design (OL/HL)
@@ -12406,7 +12406,7 @@ print(merge_sort(numbers))
 
 **Time complexity:** $O(n \log n)$ in all cases.
 
-**Proof sketch.** The recursion tree has $\log_2 n$ levels. At each level, a total of $n$ elements
+**Proof sketch.** The [recursion](/glossary/) tree has $\log_2 n$ levels. At each level, a total of $n$ elements
 Are merged. Total work: $n \times \log_2 n = O(n \log n)$. $\blacksquare$
 
 ## Divide and Conquer in Detail (HL)
@@ -12792,7 +12792,7 @@ practical implementation, and key applications.
 **Key concepts include:**
 
 - Big O notation and complexity analysis
-- searching algorithms (binary, linear)
+- searching algorithms ([binary](/glossary/), linear)
 - sorting algorithms (bubble, merge, quick)
 - graph algorithms (Dijkstra, BFS, DFS)
 - dynamic programming
@@ -12848,7 +12848,7 @@ Compatible with ASCII.
 
 **Example (OL):** The letter "A' in ASCII is $65_{10} = 01000001_2$.
 
-**Worked Example (OL).** What is stored in binary for the word "Cat"?
+**Worked Example (OL).** What is stored in [binary](/glossary/) for the word "Cat"?
 
 C = 67 = 01000011, a = 97 = 01100001, t = 116 = 01110100.
 
@@ -13013,7 +13013,7 @@ An ER diagram shows entities, attributes, and relationships.
 - **Many-to-many (M:N):** many records in one table relate to many in another (e.g., students and
   courses). Resolved using a junction table.
 
-**Worked Example (HL).** A school has Teachers and Subjects. Each teacher teaches one subject, but a
+**Worked Example (HL).** A school has Teachers and [Subjects](/glossary/). Each teacher teaches one subject, but a
 Subject can be taught by many teachers. What is the relationship?
 
 Teacher (1) to (M) Subject. The foreign key is SubjectCode in the Teacher table.
@@ -13119,7 +13119,7 @@ SELECT * FROM Students
 ORDER BY LastName ASC;
 ```
 
-**Aggregate functions:**
+**Aggregate [functions](/glossary/):**
 
 ```sql
 SELECT COUNT(*) FROM Students;
@@ -13605,7 +13605,7 @@ See the examples integrated throughout the sections above.
 ## Cross-References
 
 - [Programming](/computer-science/2-programming/programming/) covers the languages and techniques used to interact with and manipulate database systems.
-- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that databases rely on for persistent data management.
+- [Hardware](/computer-science/1-hardware/hardware/) explains the storage infrastructure that [databases](/glossary/) rely on for persistent data management.
 - [Networks](/computer-science/4-networks/networks/) covers the distributed systems architecture that enables networked database access.
 
 ---
@@ -14153,7 +14153,7 @@ Time = $(2 \times 10^9 \times 3) / (2.5 \times 10^9) = 2.4$ seconds.
 ### Von Neumann Bottleneck (HL)
 
 Because instructions and data share a single bus, the CPU cannot fetch an instruction and read/write
-Data simultaneously. This limits throughput.
+Data simultaneously. This [limits](/glossary/) throughput.
 
 **Mitigation techniques:**
 
@@ -14200,7 +14200,7 @@ RAM because RAM is much faster. When you save your work, it is copied from RAM t
 so it persists after power off.
 
 **ROM (Read Only Memory):** Contains the BIOS/UEFI, which is the first code the CPU executes when
-The computer is powered on. The BIOS initialises hardware and loads the operating system from disk
+The computer is powered on. The BIOS initialises [hardware](/glossary/) and loads the operating system from disk
 into RAM. ROM is non-volatile so the computer can always start up.
 
 **DRAM vs SRAM (HL):**
@@ -14365,7 +14365,7 @@ Uses digits 0 and 1. Each digit is a **bit**. 8 bits = 1 **byte**.
 
 ### Conversions (OL/HL)
 
-**Binary to decimal:** multiply each bit by its position value ($2^n$) and sum.
+**[Binary](/glossary/) to decimal:** multiply each bit by its position value ($2^n$) and sum.
 
 **Example (OL):** Convert $1101_2$ to decimal.
 
@@ -14670,7 +14670,7 @@ Result: $01001 = 9$. Check: $6 + 3 = 9$. Correct.
 
 </div>
 
-**Process scheduling algorithms:**
+**Process scheduling [algorithms](/glossary/):**
 
 <div class="table-wrap">
 
@@ -14870,7 +14870,7 @@ original 8 bytes).
 
 ## Intuition
 
-Computer hardware follows the Von Neumann architecture like a factory follows an assembly line: instructions and data flow through the same channels, processed sequentially by the CPU. The memory hierarchy is a series of trade-offs: registers are fast but tiny, cache is faster than RAM but smaller, and secondary storage is vast but slow. The fetch-decode-execute cycle is the factory's heartbeat, and understanding it explains why some operations are fast (in cache) and others are slow (requiring disk access). The key is to think of hardware not as a black box but as a system of constrained resources competing for speed, space, and power.
+Computer hardware follows the Von Neumann architecture like a factory follows an assembly line: instructions and data flow through the same channels, processed sequentially by the CPU. The memory hierarchy is a [series](/glossary/) of trade-offs: registers are fast but tiny, cache is faster than RAM but smaller, and secondary storage is vast but slow. The fetch-decode-execute cycle is the factory's heartbeat, and understanding it explains why some operations are fast (in cache) and others are slow (requiring disk access). The key is to think of hardware not as a black box but as a system of constrained resources competing for speed, space, and power.
 
 ## Worked Examples
 
@@ -14896,7 +14896,7 @@ See the examples integrated throughout the sections above.
 
 ### Ordinary Level
 
-1. Describe the components of the CPU and their functions.
+1. Describe the components of the CPU and their [functions](/glossary/).
 2. Explain the fetch-decode-execute cycle.
 3. Convert $11010_2$ to decimal and $42_{10}$ to binary.
 4. Draw a truth table for an OR gate.
@@ -14963,7 +14963,7 @@ implementation, and key applications.
 ## Index
 URL: https://leaving-cert.wyattau.com/computer-science/1-hardware/
 
-This section covers computational thinking, data structures, algorithms, and systems. If Hardware feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. If [Hardware](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Hardware
 
@@ -14982,7 +14982,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 Use the diagnostic tests to find out whether Hardware needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -15018,7 +15018,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/computer-science/2-programming/
 
-This section covers computational thinking, data structures, algorithms, and systems. If Programming feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. If [Programming](/glossary/) feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
 
 # Programming
 
@@ -15037,7 +15037,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 If Programming feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -15073,7 +15073,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/computer-science/3-databases/
 
-This section covers computational thinking, data structures, algorithms, and systems. Revision works best in one direction here: read Databases, attempt the practice problems cold, and only then check the worked solutions.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. Revision works best in one direction here: read [Databases](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
 
 # Databases
 
@@ -15092,7 +15092,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 Revision works best in one direction here: read Databases, attempt the practice problems cold, and only then check the worked solutions.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -15128,7 +15128,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/computer-science/4-networks/
 
-This section covers computational thinking, data structures, algorithms, and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. The Computer Science section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Networks
 
@@ -15146,8 +15146,8 @@ This section covers computational thinking, data structures, algorithms, and sys
 
 ## Study Approach
 
-Work through Networks alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Work through [Networks](/glossary/) alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -15183,7 +15183,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/computer-science/5-algorithms/
 
-This section covers computational thinking, data structures, algorithms, and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
+This section covers computational thinking, data structures, [algorithms](/glossary/), and systems. Work through Algorithms alongside the practice problems for Computer Science, then let the diagnostic tests tell you whether it stuck.
 
 # Algorithms
 
@@ -15202,7 +15202,7 @@ This section covers computational thinking, data structures, algorithms, and sys
 ## Study Approach
 
 Use the diagnostic tests to find out whether Algorithms needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -15304,7 +15304,7 @@ URL: https://leaving-cert.wyattau.com/computer-science/
 
 ## Irish LC Computer Science
 
-Leaving Certificate Computer Science covers hardware, programming, databases, networking, and
+[Leaving Certificate](/glossary/) Computer Science covers [hardware](/glossary/), [programming](/glossary/), [databases](/glossary/), networking, and
 computational thinking. The course combines theoretical computer science with practical software
 development skills.
 
@@ -15336,14 +15336,14 @@ Network topologies, protocols, cybersecurity, encryption, and data privacy.
 
 ### Computational Thinking
 
-Problem decomposition, pattern recognition, abstraction, algorithm complexity, and AI fundamentals.
+Problem decomposition, pattern recognition, [abstraction](/glossary/), algorithm complexity, and AI fundamentals.
 
 → **[Full notes](/computer-science/5-algorithms/algorithms/)**
 
 ## Study Tips
 
-Practise coding regularly, the coursework project requires strong programming skills. Understand
-algorithms at the trace-table level. For theory, focus on being able to explain concepts precisely
+Practise coding regularly, the [coursework](/glossary/) [project](/glossary/) requires strong programming skills. Understand
+[algorithms](/glossary/) at the trace-table level. For theory, focus on being able to explain concepts precisely
 and precisely.
 
 ## Exam Information
@@ -15479,7 +15479,7 @@ URL: https://leaving-cert.wyattau.com/computer-science/4-networks/networks/
 
 ## Networking and Security
 
-This topic covers computer networks, network models, protocols, security threats, and defensive
+This topic covers computer [networks](/glossary/), network models, protocols, security threats, and defensive
 Measures.
 
 ## Network Fundamentals (OL/HL)
@@ -15619,7 +15619,7 @@ Addresses.
 - $172.16.0.0$ -- $172.31.255.255$ (Class B)
 - $192.168.0.0$ -- $192.168.255.255$ (Class C)
 
-**Worked Example (OL).** Convert the IP address 192.168.1.1 to binary.
+**Worked Example (OL).** Convert the IP address 192.168.1.1 to [binary](/glossary/).
 
 $192 = 11000000$$168 = 10101000$$1 = 00000001$$1 = 00000001$.
 
@@ -16140,7 +16140,7 @@ CA, which signs the intermediate, which signs the server certificate.
 | Symptom                     | Possible Cause             | Diagnostic Tool      |
 | --------------------------- | -------------------------- | -------------------- |
 | No Internet access          | DNS failure, router issue  | ping, nslookup       |
-| Slow network                | Congestion, hardware issue | speed test, ping     |
+| Slow network                | Congestion, [hardware](/glossary/) issue | speed test, ping     |
 | Intermittent connectivity   | Loose cable, interference  | continuous ping      |
 | Cannot access specific site | DNS issue, firewall block  | nslookup, traceroute |
 
@@ -16259,7 +16259,7 @@ When 192.168.1.2 sends a request to a web server:
 ### Ordinary Level
 
 1. Describe the difference between a LAN and a WAN.
-2. Explain the functions of a router and a switch.
+2. Explain the [functions](/glossary/) of a router and a switch.
 3. Describe three types of malware and how they differ.
 4. Explain what phishing is and how to protect against it.
 
@@ -16320,8 +16320,8 @@ ORDER BY average_score DESC;
 ## Cross-References
 
 - [Hardware](/computer-science/1-hardware/hardware/) covers the network interface hardware and communication protocols that enable network connectivity.
-- [Databases](/computer-science/3-databases/databases/) explains how databases can be distributed across networked systems using client-server architecture.
-- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph algorithms that underpin network path finding and optimisation.
+- [Databases](/computer-science/3-databases/databases/) explains how [databases](/glossary/) can be distributed across networked systems using client-server architecture.
+- [Algorithms](/computer-science/5-algorithms/algorithms/) provides the routing and graph [algorithms](/glossary/) that underpin network path finding and optimisation.
 
 ---
 
@@ -16366,9 +16366,9 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**Computer science is about solving problems systematically:** It combines logical thinking with practical skills to design algorithms, write programs, and build systems. The key is breaking complex problems into smaller, manageable pieces.
+**Computer science is about solving problems systematically:** It combines logical thinking with practical skills to design [algorithms](/glossary/), write programs, and build systems. The key is breaking complex problems into smaller, manageable pieces.
 
-**Why it matters:** Digital literacy is essential in the modern world, understanding programming, data, and systems helps you make informed decisions about technology.
+**Why it matters:** Digital literacy is essential in the modern world, understanding [programming](/glossary/), data, and systems helps you make informed decisions about technology.
 
 **The key insight:** Algorithms are not just for computers, they are step-by-step procedures for solving any problem, and choosing the right algorithm can mean the difference between a solution that takes seconds and one that takes years.
 
@@ -16378,7 +16378,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 **Ignoring time complexity in sorting algorithms:** Bubble sort is O(n^2) and practically unusable for large datasets. Merge sort is O(n log n) and handles large datasets well. Choosing the wrong algorithm for the data size leads to unacceptable performance.
 
-**Misunderstanding recursion limits:** Each recursive call adds a stack frame. Too many recursive calls cause stack overflow. Factorial(1000) overflows in most languages. Convert deep recursion to iteration or use tail-call optimisation where supported.
+**Misunderstanding [recursion](/glossary/) [limits](/glossary/):** Each recursive call adds a stack frame. Too many recursive calls cause stack overflow. Factorial(1000) overflows in most languages. Convert deep recursion to iteration or use tail-call optimisation where supported.
 
 ## See Also
 
@@ -16402,7 +16402,7 @@ URL: https://leaving-cert.wyattau.com/computer-science/2-programming/programming
 
 ## Algorithms and Programming
 
-This topic covers algorithm design, programming constructs, searching and sorting algorithms, and
+This topic covers algorithm design, [programming](/glossary/) constructs, searching and sorting [algorithms](/glossary/), and
 computational problem solving.
 
 ## What is an Algorithm? (OL/HL)
@@ -16416,7 +16416,7 @@ An algorithm is a step-by-step procedure for solving a problem. It must:
 
 ### Representing Algorithms
 
-- **Pseudocode:** structured English-like description.
+- **[Pseudocode](/glossary/):** structured English-like description.
 - **Flowcharts:** visual diagram using standard symbols (oval for start/end, rectangle for process,
   diamond for decision, parallelogram for I/O).
 
@@ -16636,7 +16636,7 @@ print(f"Found at index: {result}")  # 4
 
 **Time complexity:** $O(\log n)$.
 
-**Worked Example (HL).** Trace binary search on [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] searching
+**Worked Example (HL).** Trace [binary](/glossary/) search on [2, 5, 8, 12, 16, 23, 38, 56, 72, 91] searching
 For 23.
 
 Initial: low=0, high=9. Mid=4, arr[4]=16. 16 &lt; 23, so low=5. Low=5, high=9. Mid=7, arr[7]=56. 56
@@ -16748,7 +16748,7 @@ Big O notation describes the worst-case time complexity of an algorithm.
 
 ## Recursion (HL)
 
-A function that calls itself. Must have a base case to prevent infinite recursion.
+A function that calls itself. Must have a base case to prevent infinite [recursion](/glossary/).
 
 ```python
 def factorial(n):
@@ -17219,9 +17219,9 @@ URL: https://leaving-cert.wyattau.com/maths/1-algebra/algebra/
 
 ## Algebra
 
-Algebra is a fundamental area of the Leaving Certificate Mathematics syllabus, appearing in both
-paper 1 and Paper 2. This topic covers algebraic expressions, equations, inequalities, complex
-Numbers, matrices, and sequences.
+[Algebra](/glossary/) is a fundamental area of the [Leaving Certificate](/glossary/) Mathematics syllabus, appearing in both
+[paper 1](/glossary/) and [Paper 2](/glossary/). This topic covers algebraic expressions, equations, inequalities, complex
+Numbers, matrices, and [sequences](/glossary/).
 
 ## Algebraic Expressions
 
@@ -17965,8 +17965,8 @@ import DesmosGraph from "@components/DesmosGraph";
 
 ## Calculus
 
-Calculus is divided into two main branches: **differentiation** (finding rates of change) and
-**integration** (finding areas and reversing differentiation). This topic is central to Paper 1 at
+[Calculus](/glossary/) is divided into two main branches: **differentiation** (finding rates of change) and
+**integration** (finding areas and reversing differentiation). This topic is central to [Paper 1](/glossary/) at
 both levels.
 
 ## Differentiation
@@ -18012,7 +18012,7 @@ $$
 = \cos x \cdot \lim_{h \to 0}\frac{\cos h - 1}{h} - \sin x \cdot \lim_{h \to 0}\frac{\sin h}{h}
 $$
 
-Using the standard limits $\lim_{h \to 0}\frac{\sin h}{h} = 1$ and
+Using the standard [limits](/glossary/) $\lim_{h \to 0}\frac{\sin h}{h} = 1$ and
 $\lim_{h \to 0}\frac{\cos h - 1}{h} = 0$:
 
 $$
@@ -19216,8 +19216,8 @@ URL: https://leaving-cert.wyattau.com/maths/3-geometry-trig/geometry-trig/
 
 ## Geometry and Trigonometry
 
-Geometry and trigonometry form a significant part of the Leaving Certificate syllabus, particularly
-Paper 2. This topic covers coordinate geometry, trigonometric functions, identities, and geometric
+[Geometry](/glossary/) and [trigonometry](/glossary/) form a significant part of the [Leaving Certificate](/glossary/) syllabus, particularly
+[Paper 2](/glossary/). This topic covers coordinate geometry, trigonometric [functions](/glossary/), identities, and geometric
 Theorems and proofs.
 
 ## Coordinate Geometry
@@ -19996,8 +19996,8 @@ URL: https://leaving-cert.wyattau.com/maths/
 
 ## Irish LC Mathematics
 
-Leaving Certificate Mathematics is a core subject covering algebra, calculus, geometry, probability,
-statistics, and number theory. The course is offered at Higher and Ordinary Level, with Higher Level
+[Leaving Certificate](/glossary/) Mathematics is a core subject covering [algebra](/glossary/), [calculus](/glossary/), [geometry](/glossary/), [probability](/glossary/),
+[statistics](/glossary/), and number theory. The course is offered at Higher and Ordinary Level, with Higher Level
 attracting bonus CAO points.
 
 ## Topics
@@ -20016,7 +20016,7 @@ Differentiation, integration, rates of change, area under curves, and differenti
 
 ### Geometry & Trigonometry
 
-Coordinate geometry, theorems, trigonometric functions, identities, and solving triangles.
+Coordinate geometry, theorems, trigonometric [functions](/glossary/), identities, and solving triangles.
 
 → **[Full notes](/maths/3-geometry-trig/geometry-trig/)**
 
@@ -20028,7 +20028,7 @@ Probability theory, permutations, combinations, statistical distributions, and d
 
 ### Number Sets & Sequences
 
-Sets, number systems, sequences, series, arithmetic and geometric progressions, and financial maths.
+Sets, number systems, [sequences](/glossary/), [series](/glossary/), arithmetic and geometric progressions, and financial maths.
 
 → **[Full notes](/maths/5-number-sequences/number-sequences/)**
 
@@ -20046,7 +20046,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -20174,8 +20174,8 @@ URL: https://leaving-cert.wyattau.com/maths/5-number-sequences/number-sequences/
 
 ## Number Sets and Sequences
 
-This topic covers number systems, set theory, sequences, series, and financial mathematics. These
-concepts underpin much of the algebra and calculus in the Leaving Certificate course.
+This topic covers number systems, set theory, [sequences](/glossary/), [series](/glossary/), and [financial mathematics](/glossary/). These
+concepts underpin much of the [algebra](/glossary/) and [calculus](/glossary/) in the [Leaving Certificate](/glossary/) course.
 
 ## Number Systems
 
@@ -20809,7 +20809,7 @@ See the examples integrated throughout the sections above.
 2. **Sum to infinity** only converges when $|r| \lt 1$. If $|r| \ge 1$ The sum diverges.
 3. **Financial mathematics** -- ensure the rate and time period match (e.g., annual rate with annual
    compounding, or monthly rate with monthly compounding).
-4. **Limits** -- always divide by the highest power of $n$ in both numerator and denominator.
+4. **[Limits](/glossary/)** -- always divide by the highest power of $n$ in both numerator and denominator.
 5. **Sigma notation** -- be careful with the lower and upper limits. $\sum_{r=1}^{n} 1 = n$ Not $1$.
 6. **Set notation** -- do not confuse $\subset$ (subset) with $\in$ (element of).
 7. **Proof by contradiction** -- always state the assumption, derive a contradiction, and state what
@@ -21006,10 +21006,10 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Cross-References
 
-- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, sequences, and algebraic proofs covered in the practice problems.
+- **[Algebra](/maths/1-algebra/algebra/):** Detailed notes on equations, [sequences](/glossary/), and algebraic proofs covered in the practice problems.
 - **[Calculus](/maths/2-calculus/calculus/):** Covers differentiation and integration concepts included in the practice questions.
 - **[Geometry and Trigonometry](/maths/3-geometry-trig/geometry-trig/):** Covers circle theorems and trigonometric rules used in the practice problems.
-- **[Probability and Statistics](/maths/4-probability-statistics/probability-statistics/):** Detailed notes on probability rules and statistical measures.
+- **[Probability and Statistics](/maths/4-probability-statistics/probability-statistics/):** Detailed notes on [probability](/glossary/) rules and statistical measures.
 
 ---
 
@@ -21027,7 +21027,7 @@ URL: https://leaving-cert.wyattau.com/maths/4-probability-statistics/probability
 
 ## Probability and Statistics
 
-Probability and statistics appear on both papers of the Leaving Certificate Mathematics examination.
+[Probability](/glossary/) and [statistics](/glossary/) appear on both papers of the [Leaving Certificate](/glossary/) Mathematics examination.
 This topic covers counting principles, probability rules, distributions, hypothesis testing, and
 statistical measures.
 
@@ -22232,7 +22232,7 @@ import PhetSimulation from "@components/PhetSimulation";
 ## Electricity
 
 This topic covers electric charge, current, potential difference, resistance, circuits, and
-Electromagnetic induction. Electricity is one of the core areas of the Leaving Certificate Physics
+Electromagnetic induction. [Electricity](/glossary/) is one of the core areas of the [Leaving Certificate](/glossary/) Physics
 Syllabus.
 
 ## Electric Charge and Current
@@ -22293,7 +22293,7 @@ $$
 V = \frac{W}{Q}
 $$
 
-The potential difference (voltage) between two points is the energy transferred per unit charge.
+The potential difference (voltage) between two points is the [energy](/glossary/) transferred per unit charge.
 Unit: volt (V).
 
 ### Electromotive Force (EMF) (OL/HL)
@@ -22314,7 +22314,7 @@ $$
 
 ### Why Terminal PD Decreases with Current
 
-The internal resistance dissipates energy as heat. As current increases, the internal voltage drop
+The internal resistance dissipates energy as [heat](/glossary/). As current increases, the internal voltage drop
 ($Ir$) increases, and the terminal PD decreases. If the battery is short-circuited ($R = 0$), all
 the EMF is dropped across the internal resistance, and the terminal PD is zero. The current is
 $I = \varepsilon / r$ Which can be very large, potentially damaging the battery.
@@ -22398,7 +22398,7 @@ The total resistance is always less than the smallest individual resistance.
 4. Solve the resulting system of equations.
 
 **Example (HL):** Find the current in each resistor for the following circuit: a 12 V battery in
-Series with a 2 ohm resistor, then a parallel combination of 6 ohm and 3 ohm resistors.
+[Series](/glossary/) with a 2 ohm resistor, then a parallel combination of 6 ohm and 3 ohm resistors.
 
 Parallel resistance:
 $\frac{1}{R_p} = \frac{1}{6} + \frac{1}{3} = \frac{1}{2} \implies R_p = 2\mathrm{ ohms}$.
@@ -23047,7 +23047,7 @@ Block DC while passing AC signals.
 ## Cross-References
 
 - **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to electrical energy and circuits.
-- **[Light and Waves](/physics/2-waves/waves/):** Explores the electromagnetic spectrum and wave properties, linking to electromagnetic induction.
+- **[Light and Waves](/physics/2-waves/waves/):** Explores the [electromagnetic spectrum](/glossary/) and wave properties, linking to electromagnetic induction.
 - **[Heat and Thermodynamics](/physics/4-heat/heat/):** Covers energy transfer and thermodynamics, connecting to the energy dissipation in electrical circuits.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering electricity, circuits, and other physics topics.
 
@@ -23075,16 +23075,16 @@ URL: https://leaving-cert.wyattau.com/physics/4-heat/heat/
 
 ## Heat and Thermodynamics
 
-This topic covers temperature, heat transfer, specific heat capacity, latent heat, gas laws, and the
+This topic covers temperature, [heat](/glossary/) transfer, specific heat capacity, latent heat, gas laws, and the
 laws of thermodynamics. These concepts connect the microscopic behaviour of particles (kinetic
 Theory) to the macroscopic properties we can measure (pressure, volume, temperature), bridging
-Classical mechanics and statistical physics.
+Classical [mechanics](/glossary/) and statistical physics.
 
 ## Temperature and Heat
 
 ### Temperature Scales (OL/HL)
 
-Temperature is a measure of the average kinetic energy of the particles in a substance. Three scales
+Temperature is a measure of the average kinetic [energy](/glossary/) of the particles in a substance. Three scales
 are commonly used:
 
 <div class="table-wrap">
@@ -23135,7 +23135,7 @@ has more energy to give.
 ### Thermal Equilibrium
 
 When two objects at different temperatures are placed in contact, heat flows from the hotter to the
-colder until they reach the same temperature. At this point they are in **thermal equilibrium**, and
+colder until they reach the same temperature. At this point they are in **thermal [equilibrium](/glossary/)**, and
 no net heat transfer occurs. The zeroth law of thermodynamics formalises this: if A is in thermal
 Equilibrium with B, and B with C, then A is in thermal equilibrium with C.
 
@@ -23185,7 +23185,7 @@ molar mass. This predicts about $25\mathrm{ J/(mol K)}$ for many solids at room 
 Water has $c = 4180\mathrm{ J/(kg K)}$ Which is exceptionally high. This is because:
 
 - Water molecules have three translational, three rotational, and vibrational degrees of freedom.
-- Hydrogen bonding between molecules absorbs additional energy as the bonds stretch and deform.
+- Hydrogen [bonding](/glossary/) between molecules absorbs additional energy as the bonds stretch and deform.
 - This high value has significant consequences for climate, biology, and engineering.
 
 **Example (OL):** How much energy is needed to raise the temperature of 2 kg of water from
@@ -23497,7 +23497,7 @@ $$
 Consider a gas in a cubical container of side $L$. A molecule of mass $m$ moving with velocity
 $\mathbf{v} = (v_x, v_y, v_z)$ bounces elastically off a wall perpendicular to the x-axis.
 
-The change in momentum per collision with this wall is:
+The change in [momentum](/glossary/) per collision with this wall is:
 
 $$
 \Delta p = mv_x - (-mv_x) = 2mv_x
@@ -24016,7 +24016,7 @@ and past paper questions, is essential for success in examinations.
 
 - **[Mechanics](/physics/1-mechanics/mechanics/):** Covers work, energy, and power concepts that connect to heat transfer and thermodynamic processes.
 - **[Electricity](/physics/3-electricity/electricity/):** Explores electrical circuits and energy dissipation, relating to heat generation in resistors.
-- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers nuclear physics and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
+- **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers [nuclear physics](/glossary/) and radioactivity, connecting to the energy and temperature concepts in thermodynamics.
 - **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering heat, thermodynamics, and other physics topics.
 
 ---
@@ -24024,7 +24024,7 @@ and past paper questions, is essential for success in examinations.
 ## Index
 URL: https://leaving-cert.wyattau.com/physics/1-mechanics/
 
-This section covers key physical principles, from classical mechanics to modern physics. Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
 
 # Mechanics
 
@@ -24043,7 +24043,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Use the diagnostic tests to find out whether Mechanics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -24079,7 +24079,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/physics/2-waves/
 
-This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Waves
 
@@ -24098,7 +24098,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -24134,7 +24134,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/physics/3-electricity/
 
-This section covers key physical principles, from classical mechanics to modern physics. Revision works best in one direction here: read Electricity, attempt the practice problems cold, and only then check the worked solutions.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). Revision works best in one direction here: read [Electricity](/glossary/), attempt the practice problems cold, and only then check the worked solutions.
 
 # Electricity
 
@@ -24153,7 +24153,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 If Electricity feels solid, move on; if not, the worked examples below are the fastest way to repair it before the exam.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -24189,7 +24189,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/physics/4-heat/
 
-This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Heat
 
@@ -24208,7 +24208,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Work through index alongside the practice problems for Physics, then let the diagnostic tests tell you whether it stuck.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -24244,7 +24244,7 @@ Begin with the introductory material before progressing to advanced topics. Use 
 ## Index
 URL: https://leaving-cert.wyattau.com/physics/5-modern-physics/
 
-This section covers key physical principles, from classical mechanics to modern physics. The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
+This section covers key physical principles, from classical [mechanics](/glossary/) to [modern physics](/glossary/). The Physics section pairs worked examples with the common mistakes examiners see most, so misunderstandings get fixed while they are still cheap to fix.
 
 # Modern Physics
 
@@ -24263,7 +24263,7 @@ This section covers key physical principles, from classical mechanics to modern 
 ## Study Approach
 
 Use the diagnostic tests to find out whether Modern Physics needs another pass before your exam, rather than revising topics you have already mastered.
-Use the cross-references to link related concepts across subjects where applicable.
+Use the cross-references to link related concepts across [subjects](/glossary/) where applicable.
 
 ## Key Concepts
 
@@ -24365,14 +24365,14 @@ URL: https://leaving-cert.wyattau.com/physics/
 
 ## Irish LC Physics
 
-Leaving Certificate Physics covers mechanics, waves, electricity, heat, and modern physics. The
+[Leaving Certificate](/glossary/) Physics covers [mechanics](/glossary/), [waves](/glossary/), [electricity](/glossary/), [heat](/glossary/), and [modern physics](/glossary/). The
 course develops analytical and problem-solving skills through mathematical modelling of physical
 phenomena.
 
 ### What is on the Leaving Cert Physics specification?
 
 The specification runs through five topic areas, and every one of them is
-covered in full on this site: mechanics (kinematics, forces, momentum,
+covered in full on this site: mechanics (kinematics, forces, [momentum](/glossary/),
 circular motion, gravity), waves and sound, electricity and
 electromagnetism, heat and temperature, and modern physics (the electron,
 the nucleus, radioactivity). Each topic section pairs the theory notes
@@ -24383,13 +24383,13 @@ way exam questions use it.
 
 ### Mechanics
 
-Kinematics, forces, momentum, energy, circular motion, and gravity.
+Kinematics, forces, momentum, [energy](/glossary/), circular motion, and gravity.
 
 → **[Full notes](/physics/1-mechanics/mechanics/)**
 
 ### Light & Waves
 
-Wave properties, refraction, diffraction, interference, sound, and the electromagnetic spectrum.
+Wave properties, refraction, diffraction, interference, sound, and the [electromagnetic spectrum](/glossary/).
 
 → **[Full notes](/physics/2-waves/waves/)**
 
@@ -24426,7 +24426,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes
@@ -24549,8 +24549,8 @@ import PhetSimulation from "@components/PhetSimulation";
 
 ## Mechanics
 
-Mechanics is the study of motion and forces. It forms the largest single topic on the Leaving
-Certificate Physics paper and covers kinematics, dynamics, energy, momentum, and circular motion.
+[Mechanics](/glossary/) is the study of motion and forces. It forms the largest single topic on the Leaving
+Certificate Physics paper and covers kinematics, dynamics, [energy](/glossary/), [momentum](/glossary/), and circular motion.
 
 ## Physical Quantities and Units
 
@@ -24984,7 +24984,7 @@ Minimum speed at the top: $v_{\min} = \sqrt{gr}$ (when $T = 0$).
 ### Conditions
 
 An object undergoes SHM when the restoring force is proportional to the displacement from the
-Equilibrium position and directed towards it:
+[Equilibrium](/glossary/) position and directed towards it:
 
 $$
 F = -kx
@@ -25297,7 +25297,7 @@ Resistance acts).
 <Aside type="note">
 The study of projectile motion with air resistance requires numerical methods or
 
-Differential equations. At Leaving Certificate level, you are expected to describe the effects
+Differential equations. At [Leaving Certificate](/glossary/) level, you are expected to describe the effects
 Qualitatively.
 
 ### Example 22: Conservation of Momentum with External Forces
@@ -25437,18 +25437,18 @@ Errors:
 
 ## Cross-References
 
-- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties, optics, and the electromagnetic spectrum, complementing mechanics with wave phenomena.
+- **[Light and Waves](/physics/2-waves/waves/):** Covers wave properties, [optics](/glossary/), and the [electromagnetic spectrum](/glossary/), complementing mechanics with wave phenomena.
 - **[Electricity](/physics/3-electricity/electricity/):** Explores electric circuits and electromagnetic induction, connecting force and energy concepts.
 - **[Heat and Thermodynamics](/physics/4-heat/heat/):** Covers thermal physics and energy transfer, extending the energy conservation principles from mechanics.
-- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering mechanics, waves, electricity, and modern physics.
+- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering mechanics, [waves](/glossary/), [electricity](/glossary/), and [modern physics](/glossary/).
 
 ## Intuition
 
 Mechanics is the physics of **motion and its causes**. The core idea is Newton's second law: a net force causes acceleration proportional to mass. Everything else, kinematics equations, friction, energy, momentum, circular motion, flows from this single principle combined with careful vector resolution. The most important skill in mechanics is drawing correct free body diagrams: identify the object, draw all forces acting _on_ it, resolve forces into components, and apply $F = ma$ in each direction separately.
 
-Energy conservation is the most powerful problem-solving tool in mechanics because it is **path-independent**. You do not need to know the details of the motion, only the initial and final states. If a roller coaster starts at height $h$ and ends at height 0, conservation of energy tells you its final speed regardless of the track shape. When friction is present, the work-energy theorem extends this: the work done by non-conservative forces equals the change in total mechanical energy. This approach often avoids the need for calculus entirely.
+Energy conservation is the most powerful problem-solving tool in mechanics because it is **path-independent**. You do not need to know the details of the motion, only the initial and final states. If a roller coaster starts at height $h$ and ends at height 0, conservation of energy tells you its final speed regardless of the track shape. When friction is present, the work-energy theorem extends this: the work done by non-conservative forces equals the change in total mechanical energy. This approach often avoids the need for [calculus](/glossary/) entirely.
 
-Momentum conservation is the tool for **collision problems**. The total momentum before a collision equals the total after, provided no external forces act. In elastic collisions, kinetic energy is also conserved. In inelastic collisions (like objects sticking together), kinetic energy is lost, converted to heat, sound, or deformation. The impulse-momentum theorem ($F\Delta t = \Delta p$) explains why car crumple zones work: by increasing the collision time, they reduce the average force on the passenger, even though the change in momentum is the same.
+Momentum conservation is the tool for **collision problems**. The total momentum before a collision equals the total after, provided no external forces act. In elastic collisions, kinetic energy is also conserved. In inelastic collisions (like objects sticking together), kinetic energy is lost, converted to [heat](/glossary/), sound, or deformation. The impulse-momentum theorem ($F\Delta t = \Delta p$) explains why car crumple zones work: by increasing the collision time, they reduce the average force on the passenger, even though the change in momentum is the same.
 
 ---
 
@@ -25466,12 +25466,12 @@ URL: https://leaving-cert.wyattau.com/physics/5-modern-physics/modern-physics/
 
 ## Modern Physics
 
-Modern physics covers the physics of the very small (atomic and subatomic scale) and the very fast.
-Key topics include the photoelectric effect, atomic models, nuclear physics, and radioactivity.
-These subjects overturned classical mechanics and forced physicists to reconsider the fundamental
-Nature of energy, matter, and determinism.
+[Modern physics](/glossary/) covers the physics of the very small (atomic and subatomic scale) and the very fast.
+Key topics include the photoelectric effect, atomic models, [nuclear physics](/glossary/), and radioactivity.
+These [subjects](/glossary/) overturned classical [mechanics](/glossary/) and forced physicists to reconsider the fundamental
+Nature of [energy](/glossary/), matter, and determinism.
 
-The two pillars of modern physics are quantum mechanics and relativity. This chapter focuses
+The two pillars of modern physics are [quantum](/glossary/) mechanics and relativity. This chapter focuses
 Primarily on the quantum side: the experimental evidence that classical wave theory could not
 explain, and the theoretical framework that replaced it.
 
@@ -25555,7 +25555,7 @@ This equation explains all three key observations:
 
 ### The Photon Momentum
 
-Einstein also showed that photons carry momentum. From special relativity, for a massless particle:
+Einstein also showed that photons carry [momentum](/glossary/). From special relativity, for a massless particle:
 
 $$
 P = \frac{E}{c} = \frac{hf}{c} = \frac{h}{\lambda}
@@ -25792,7 +25792,7 @@ $$
 
 ### Spectral Series of Hydrogen
 
-The discrete spectral lines of hydrogen fall into series named after their discoverers:
+The discrete spectral lines of hydrogen fall into [series](/glossary/) named after their discoverers:
 
 <div class="table-wrap">
 
@@ -25914,7 +25914,7 @@ Clinton Davisson and Lester Germer directed a beam of electrons at a nickel crys
 diffraction pattern. The angles at which the electrons were diffracted matched the predictions of de
 Broglie's equation, providing direct experimental confirmation of wave-particle duality for matter.
 
-This was analogous to X-ray diffraction from crystals: if electrons behave as waves with wavelength
+This was analogous to X-ray diffraction from crystals: if electrons behave as [waves](/glossary/) with wavelength
 $\lambda = h/(mv)$ Then they should diffract from the crystal lattice planes according to Bragg's
 Law:
 
@@ -25973,7 +25973,7 @@ Spread in momentum, and vice versa.
 **Implications:**
 
 - Electrons in atoms cannot have well-defined orbits (as in the Bohr model). Instead, we describe
-  them using probability distributions (orbitals).
+  them using [probability](/glossary/) distributions (orbitals).
 - An electron confined to a nucleus ($\Delta x \approx 10^{-14}\mathrm{ m}$) would have a momentum
   uncertainty far exceeding $mc$ Implying relativistic speeds -- another argument against electrons
   existing inside the nucleus.
@@ -26407,7 +26407,7 @@ import PracticeProblem from "@components/PracticeProblem";
 
 ## Intuition
 
-**Physics is the science of measurement and prediction:** Every physics concept, force, energy, waves, electricity, is defined by how it is measured. Physics equations describe relationships between measurable quantities.
+**Physics is the science of measurement and prediction:** Every physics concept, force, [energy](/glossary/), [waves](/glossary/), [electricity](/glossary/), is defined by how it is measured. Physics equations describe relationships between measurable quantities.
 
 **Why it matters:** Physics understanding enables you to explain natural phenomena, design engineered systems, and make predictions about physical processes.
 
@@ -26444,7 +26444,7 @@ URL: https://leaving-cert.wyattau.com/physics/2-waves/waves/
 ## Light and Waves
 
 This topic covers the wave nature of light, sound, reflection, refraction, diffraction,
-Interference, and the electromagnetic spectrum. Waves are a major area of the Leaving Certificate
+Interference, and the [electromagnetic spectrum](/glossary/). [Waves](/glossary/) are a major area of the [Leaving Certificate](/glossary/)
 Physics syllabus.
 
 ## Wave Properties
@@ -26469,7 +26469,7 @@ light is a transverse wave, not a longitudinal one as Newton had believed.
 | ---------------------- | ------------------------------------------------ |
 | Wavelength ($\lambda$) | Distance between two consecutive points in phase |
 | Frequency ($f$)        | Number of complete oscillations per second (Hz)  |
-| Amplitude ($A$)        | Maximum displacement from equilibrium            |
+| Amplitude ($A$)        | Maximum displacement from [equilibrium](/glossary/)            |
 | Period ($T$)           | Time for one complete oscillation                |
 | Wave speed ($v$)       | Speed at which the wave propagates               |
 
@@ -26508,7 +26508,7 @@ Proportional for a given wave speed.
 ### Why Reflection Obeys the Law
 
 Huygens" principle: every point on a wavefront acts as a source of secondary wavelets. The envelope
-of these wavelets forms the reflected wavefront. Geometry dictates that the angle of reflection
+of these wavelets forms the reflected wavefront. [Geometry](/glossary/) dictates that the angle of reflection
 Equals the angle of incidence.
 
 ### Snell's Law of Refraction (OL/HL)
@@ -26698,7 +26698,7 @@ All EM waves travel at $c = 3 \times 10^8\mathrm{ m/s}$ in a vacuum.
 
 ### Why Higher Frequency EM Waves Are More Energetic
 
-The energy of a photon is $E = hf$. Higher frequency means higher energy per photon. This is why
+The [energy](/glossary/) of a photon is $E = hf$. Higher frequency means higher energy per photon. This is why
 Gamma rays (very high frequency) are extremely dangerous: each photon carries enough energy to break
 Chemical bonds and damage DNA. Radio photons have such low energy that they are harmless to
 biological tissue.
@@ -27238,4 +27238,4 @@ different densities.
 - **[Mechanics](/physics/1-mechanics/mechanics/):** Covers forces, motion, and energy concepts that provide the foundation for understanding wave phenomena.
 - **[Electricity](/physics/3-electricity/electricity/):** Explores electromagnetic induction and AC circuits, connecting to the electromagnetic spectrum covered here.
 - **[Modern Physics](/physics/5-modern-physics/modern-physics/):** Covers the photoelectric effect and wave-particle duality, extending the wave concepts from this topic.
-- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering waves, optics, and other physics topics.
+- **[Practice Physics](/physics/practice-physics/):** Interactive practice problems covering waves, [optics](/glossary/), and other physics topics.

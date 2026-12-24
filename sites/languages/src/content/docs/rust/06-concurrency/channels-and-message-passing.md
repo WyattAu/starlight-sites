@@ -17,10 +17,10 @@ description: "Channels implement the actor model, concurrent tasks communicate b
 
 ## Channel Fundamentals
 
-Channels implement the actor model, concurrent tasks communicate by sending messages rather than
+Channels implement the [actor model](/glossary/), concurrent tasks communicate by sending messages rather than
 Sharing memory. Rust provides several channel types, each optimized for different communication
 Patterns. The sender and receiver are separate endpoints; messages are moved from sender to
-Receiver, transferring ownership.
+Receiver, transferring [ownership](/glossary/).
 
 ### Channel Categories
 

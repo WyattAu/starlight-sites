@@ -61,8 +61,8 @@ rpm -q --scripts package.rpm     # install/remove scripts
 
 ## APT (Debian/Ubuntu)
 
-APT (Advanced Package Tool) is the high-level package manager for `.deb` distributions. It handles
-Dependency resolution, repository management, and package installation.
+[APT (Advanced Package Tool)](/glossary/) is the high-level [package manager](/glossary/) for `.deb` distributions. It handles
+[Dependency](/glossary/) resolution, [repository](/glossary/) management, and package installation.
 
 ### APT Commands
 
@@ -188,7 +188,7 @@ dpkg-query -W -f="${Package} ${Version}\n'    # custom format
 ## DNF (RHEL/Fedora)
 
 DNF (Dandified YUM) is the package manager for RPM-based distributions, succeeding YUM with better
-Dependency resolution, faster performance, and a plugin architecture.
+[Dependency resolution](/glossary/), faster performance, and a plugin architecture.
 
 ### DNF Commands
 
@@ -319,7 +319,7 @@ rpm -Va | grep '^..5'   # find all files with changed checksums
 
 ## pacman (Arch Linux)
 
-Pacman is the package manager for Arch Linux and its derivatives. It is simple, fast, and follows a
+[Pacman](/glossary/) is the package manager for Arch Linux and its derivatives. It is simple, fast, and follows a
 Rolling release model.
 
 ### pacman Commands
@@ -394,7 +394,7 @@ PKGBUILD inspection.
 ## Nix, Functional Package Management
 
 Nix is a fundamentally different approach to package management. Instead of a global package
-Database, Nix stores each package version in a unique path in the Nix store (`/nix/store/`),
+Database, Nix stores each package version in a unique [path](/glossary/) in the Nix store (`/nix/store/`),
 Identified by a content hash. This means multiple versions of the same package can coexist without
 Conflict, and package installations are reproducible.
 
@@ -420,7 +420,7 @@ graph TD
 | **Store Path** | `/nix/store/hash-name/`content-addressable storage        |
 | **Profile**    | A set of packages linked together in a user environment      |
 | **Channel**    | A named set of Nix expressions (like a repository)           |
-| **Shell**      | An isolated environment with specific packages               |
+| **[Shell](/glossary/)**      | An isolated environment with specific packages               |
 
 </div>
 
@@ -573,13 +573,13 @@ snap info firefox
 
 | Aspect                   | Flatpak                            | Snap                           |
 | ------------------------ | ---------------------------------- | ------------------------------ |
-| **Backend**              | OSTree (content-addressable)       | SquashFS (custom mount)        |
+| **Backend**              | OSTree (content-addressable)       | SquashFS (custom [mount](/glossary/))        |
 | **Default store**        | Flathub (community)                | Snap Store (Canonical)         |
-| **Sandbox**              | Bubblewrap (portals for access)    | AppArmor, seccomp (interfaces) |
+| **Sandbox**              | Bubblewrap (portals for access)    | [AppArmor](/glossary/), seccomp (interfaces) |
 | **Updates**              | User-controlled, no forced updates | Automatic, vendor-controlled   |
 | **Distribution support** | Most distributions                 | Primarily Ubuntu/Debian        |
 | **Disk usage**           | Shares runtimes between apps       | Each snap includes its runtime |
-| **Boot impact**          | None                               | Snap daemon starts at boot     |
+| **Boot impact**          | None                               | Snap [daemon](/glossary/) starts at boot     |
 
 </div>
 
@@ -757,7 +757,7 @@ cd /var/repo && python3 -m http.server 8080
 ### Pitfall: Running `apt upgrade` Without `apt update`
 
 Installing or upgrading packages without first updating the package index can lead to installing
-Outdated packages or missing security updates:
+Outdated packages or missing [security updates](/glossary/):
 
 ```bash
 # WRONG, may install stale cached packages
@@ -903,7 +903,7 @@ linked above.
 
 ## Intuition
 
-Processes are programs in execution, each with its own memory space and priority. Systemd manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding process states (running, sleeping, stopped, zombie) helps you diagnose why a service is not responding. Signals like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
+Processes are programs in execution, each with its own memory space and priority. [Systemd](/glossary/) manages the lifecycle of services, starting them at boot and restarting them if they fail. Understanding [process](/glossary/) states (running, sleeping, stopped, zombie) helps you diagnose why a [service](/glossary/) is not responding. [Signals](/glossary/) like SIGTERM and SIGKILL provide graceful and forceful ways to control processes.
 
 ## Cross-References
 

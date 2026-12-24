@@ -30,7 +30,7 @@ positions and momenta of all particles (or, in quantum mechanics, the quantum nu
 $E$, $T$, $P$).
 
 A single macrostate corresponds to a vast number of microstates. The number of microstates $W$ for a
-given macrostate is related to entropy:
+given macrostate is related to [entropy](/glossary/):
 
 $$
 S = k_B \ln W
@@ -422,7 +422,7 @@ to the average energy per particle.
 
 <div class="table-wrap">
 
-| Degree of Freedom           | Contribution to $U$ per mole |
+| Degree of Freedom           | Contribution to $U$ per [mole](/glossary/) |
 | --------------------------- | ----------------------------- |
 | Translation ($x, y, z$)    | $\frac{3}{2}RT$               |
 | Rotation (linear molecule) | $RT$                          |
@@ -553,7 +553,7 @@ leading to critical opalescence.
 ### Example 1: Calculating Entropy of an Ideal Gas
 
 **Problem:** Calculate the molar entropy of neon (Ne, monatomic, M = 20.18 g/mol) at 298 K and 1 atm using the Sackur-Tetrode equation.
-**Solution:** S = R[ln((2pi m k_B T/h^2)^(3/2) *(k_B T/P)* e^(5/2))]. With standard values, m = 20.18 x 10^-3 / 6.022e23 = 3.35 x 10^-26 kg. After substitution: S_m = 146.2 J K^-1 mol^-1 (literature value: 146.3 J K^-1 mol^-1).
+**[Solution](/glossary/):** S = R[ln((2pi m k_B T/h^2)^(3/2) *(k_B T/P)* e^(5/2))]. With standard values, m = 20.18 x 10^-3 / 6.022e23 = 3.35 x 10^-26 kg. After substitution: S_m = 146.2 J K^-1 mol^-1 (literature value: 146.3 J K^-1 mol^-1).
 
 ### Example 2: Boltzmann Distribution for a Two-Level System
 
@@ -586,7 +586,7 @@ Statistical mechanics bridges the gap between individual atoms and the bulk prop
 
 | Topic                    | Site        | Link                                                                  |
 | ------------------------ | ----------- | --------------------------------------------------------------------- |
-| Thermodynamics           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
+| [Thermodynamics](/glossary/)           | WyattsNotes | [View](https://alevel.wyattau.com/chemistry/thermodynamics/)                     |
 | Quantum Chemistry        | WyattsNotes | [View](/1-physical-chemistry/quantum-chemistry/)                  |
 | Solid-State Chemistry    | WyattsNotes | [View](/3-inorganic-chemistry/solid-state-chemistry/)              |
 | Statistical Mechanics, MIT 8.044 | MIT OCW | [View](https://ocw.mit.edu/courses/8-044-statistical-physics-i-spring-2013/) |

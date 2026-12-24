@@ -24,7 +24,7 @@ categories:
 
 ### 1.1 Extended Relational Algebra
 
-Beyond the basic operations (selection, projection, join, etc.), extended relational algebra
+Beyond the basic operations (selection, projection, [join](/glossary/), etc.), extended relational algebra
 includes:
 
 **Grouping and aggregation:** $\gamma_{F}(R)$ where $F$ is a list of aggregate functions and
@@ -99,7 +99,7 @@ Alice and Carol have taken all CS courses. Bob has not taken CS201.
 
 ### 1.2 Query Optimisation via Algebra
 
-The query optimiser transforms a query into an equivalent but more efficient form using algebraic
+The [query](/glossary/) optimiser transforms a query into an equivalent but more efficient form using algebraic
 equivalences.
 
 **Key equivalences:**
@@ -261,8 +261,8 @@ GROUP BY user_id, grp;
 ### 2.3 Recursive CTEs for Graph Traversal
 
 sql
-WITH RECURSIVE reachable(node, depth, path) AS (
-    SELECT start_node, 0, ARRAY[start_node]
+WITH RECURSIVE reachable([node](/glossary/), depth, path) AS (
+    SELECT start_node, 0, [ARRAY](/glossary/)[start_node]
     FROM Edges WHERE start_node = 'A'
     UNION ALL
     SELECT e.end_node, r.depth + 1, r.path || e.end_node
@@ -334,7 +334,7 @@ DKNF is the "ultimate" normal form: every relation in DKNF is free from insertio
 update anomalies. However, not every relation can be decomposed into DKNF while preserving
 dependencies.
 
-**Theorem 3.1 (Fagin, 1981).** There is no algorithm to decompose an arbitrary relation schema into
+**Theorem 3.1 (Fagin, 1981).** There is no [algorithm](/glossary/) to decompose an arbitrary relation [schema](/glossary/) into
 DKNF. This is in contrast to BCNF and 4NF, which can always be achieved via lossless decomposition.
 
 ### 3.3 Normalisation Algorithm Summary
@@ -369,7 +369,7 @@ The optimiser estimates the cost of each query plan and chooses the cheapest one
 | $R$       |        | Number of records                                 |
 | $V(A, R)$ |        | Number of distinct values of attribute $A$ in $R$ |
 | $bfr$     |        | Blocking factor (records per block)               |
-| $f_{rt}$  |        | Fan-out of internal nodes of a B+ tree            |
+| $f_{rt}$  |        | Fan-out of internal nodes of a B+ [tree](/glossary/)            |
 
 </div>
 
@@ -379,7 +379,7 @@ The optimiser estimates the cost of each query plan and chooses the cheapest one
 
 | Selection type                   | Cost (blocks)                                    |
 | -------------------------------- | ------------------------------------------------ |
-| Primary key equality (B+ tree)   | $h + 1$ (tree height + leaf)                     |
+| [Primary key](/glossary/) equality (B+ tree)   | $h + 1$ (tree height + leaf)                     |
 | Secondary key equality (B+ tree) | $h + \lceil n / f_{rt} \rceil$                   |
 | Linear scan                      | $\lceil R / bfr \rceil$                          |
 | Comparison on sorted file        | $\lceil \log_2 B \rceil + \lceil s / bfr \rceil$ |
@@ -387,7 +387,7 @@ The optimiser estimates the cost of each query plan and chooses the cheapest one
 </div>
 
 **Theorem 4.1.** For a selection $\sigma_{A=v}(R)$ with $V(A, R)$ distinct values, the expected cost
-of a secondary B+ tree index lookup is $\lceil R / (V(A, R) \cdot f_{rt}) \rceil + h + 1$.
+of a secondary B+ tree [index](/glossary/) lookup is $\lceil R / (V(A, R) \cdot f_{rt}) \rceil + h + 1$.
 
 ### 4.2 Join Algorithm Costs
 
@@ -407,7 +407,7 @@ Where $M$ is the number of available memory blocks.
 
 **Sort-merge join cost:** $O(B_r \log_{M-1} B_r + B_s \log_{M-1} B_s + B_r + B_s)$.
 
-**Hash join cost:** Build phase: scan $R$ and build hash table ($B_r$ blocks read + written). Probe
+**Hash join cost:** Build phase: scan $R$ and build [hash table](/glossary/) ($B_r$ blocks read + written). Probe
 phase: scan $S$ and probe ($B_s$ blocks read). Total: approximately $3(B_r + B_s)$ (reading +
 writing both phases).
 
@@ -448,7 +448,7 @@ records on average).
 The **System R optimiser** (Selinger et al., 1979) was the first cost-based query optimiser. Key
 ideas:
 
-1. **Dynamic programming.** Build optimal plans bottom-up for each subset of relations in the FROM
+1. **[Dynamic programming](/glossary/).** Build optimal plans bottom-up for each subset of relations in the FROM
    clause.
 2. **Interesting orders.** Only keep plans that produce output in an order useful for subsequent
    operations (e.g., sorted for sort-merge join or ORDER BY).
@@ -468,7 +468,7 @@ serial schedule by swapping non-conflicting operations (operations on different 
 reads).
 
 **Precedence graph (dependency graph).** Directed graph where nodes are transactions and there is an
-edge $T_i \to T_j$ if $T_i$ executes a write before $T_j$ reads or writes the same data item.
+[edge](/glossary/) $T_i \to T_j$ if $T_i$ executes a write before $T_j$ reads or writes the same data item.
 
 **Theorem 5.1.** A schedule is conflict-serialisable if and only if its precedence graph is acyclic.
 
@@ -495,7 +495,7 @@ Precedence graph:
   (read-write conflict on $A$).
 - $w_1(A)$ before $w_2(A)$: $T_1 \to T_2$ (write-write conflict on $A$).
 - $r_1(B)$ before $r_2(B)$: No conflict (both reads).
-- $r_1(B)$ before $w_1(B)$: Same transaction, no edge.
+- $r_1(B)$ before $w_1(B)$: Same [transaction](/glossary/), no edge.
 - $r_2(B)$ before $w_1(B)$: $T_2$ reads $B$ before $T_1$ writes $B$. Conflict: $T_2 \to T_1$
   (read-write conflict on $B$).
 - $w_1(B)$ before $w_2(B)$: $T_1 \to T_2$ (write-write conflict on $B$).
@@ -510,7 +510,7 @@ conflict-serialisable**.
 
 ### 5.2 View Serialisability
 
-A schedule is **view-serialisable** if it is equivalent to a serial schedule under view equivalence:
+A schedule is **[view](/glossary/)-serialisable** if it is equivalent to a serial schedule under view equivalence:
 
 1. **Initial read:** If $T_i$ reads the initial value of $A$ Then in the serial schedule, $T_i$ must
    also read the initial value.
@@ -520,7 +520,7 @@ A schedule is **view-serialisable** if it is equivalent to a serial schedule und
    perform the final write.
 
 **Theorem 5.2.** Every conflict-serialisable schedule is view-serialisable, but not vice versa.
-Determining view serialisability is NP-complete.
+Determining view serialisability is [NP-complete](/glossary/).
 
 ### 5.3 Two-Phase Locking (2PL)
 
@@ -553,7 +553,7 @@ acyclic, and by Theorem 5.1, the schedule is conflict-serialisable. $\blacksquar
 :::caution
 (e.g., wait-die, wound-wait) or detection (wait-for graph) is still needed. Additionally, 2PL may
 not be necessary: there exist conflict-serialisable schedules that cannot be produced by any 2PL
-protocol.
+[protocol](/glossary/).
 :::
 
 ### 5.4 Multi-Version Concurrency Control (MVCC)
@@ -585,7 +585,7 @@ new versions.
 
 </div>
 
-**Snapshot Isolation.** Each transaction reads from a snapshot as of its start. Writes are checked
+**Snapshot [Isolation](/glossary/).** Each transaction reads from a snapshot as of its start. Writes are checked
 for conflicts at commit time: if two transactions modify the same row, the later committer aborts.
 
 **Theorem 5.4.** Snapshot isolation prevents dirty reads, non-repeatable reads, and phantom reads
@@ -616,7 +616,7 @@ operation $i$ is written to disk.
 3. **Undo phase:** Undo all updates of uncommitted transactions.
 
 **Theorem 5.5.** ARIES guarantees that after recovery, the database reflects all committed
-transactions and no uncommitted transactions (atomicity and durability).
+transactions and no uncommitted transactions ([atomicity](/glossary/) and durability).
 
 ## 6. Distributed Databases
 
@@ -867,12 +867,12 @@ A **materialised view** stores the result of a query physically, like a table. U
 | -------------------------- | ------------------------------------- | ------------------- |
 | Complete refresh           | Recompute from scratch                | High, but simple    |
 | Incremental (fast refresh) | Apply only changes since last refresh | Low, but complex    |
-| On commit                  | Refresh after every transaction       | Highest consistency |
+| On commit                  | Refresh after every transaction       | Highest [consistency](/glossary/) |
 
 </div>
 
 **Theorem 11.1.** Materialised view maintenance adds overhead to every update on the base tables.
-The overhead is proportional to the number of rows affected and the complexity of the view query.
+The overhead is proportional to the number of rows affected and the [complexity](/glossary/) of the view query.
 
 ## 12. Advanced Transaction Patterns
 
@@ -967,7 +967,7 @@ synchronously.
 
 <div class="table-wrap">
 
-| Mode             | Latency                      | Durability | Consistency           |
+| Mode             | [Latency](/glossary/)                      | Durability | Consistency           |
 | ---------------- | ---------------------------- | ---------- | --------------------- |
 | Synchronous      | High (wait for all replicas) | High       | Strong (linearisable) |
 | Semi-synchronous | Medium (wait for majority)   | Medium     | Strong (with quorum)  |
@@ -1031,7 +1031,7 @@ This is prevented by serialisable isolation (which would detect the conflict).
 If the relations fit in memory ($B_r + B_s \leq M$): use in-memory sort. If not: use external merge
 sort.
 
-**External merge sort cost for relation $R$ with $B$ blocks and $M$ memory blocks:**
+**External [merge sort](/glossary/) cost for relation $R$ with $B$ blocks and $M$ memory blocks:**
 
 $$
 \text{Sort}(R) = 2B \left(1 + \lceil \log_{M-1} \lceil B / M \rceil \rceil \right)
@@ -1059,7 +1059,7 @@ attribute as the key. If $R$ fits in $M - 1$ blocks: single-pass hash join.
 
 **Cost:** Partition: $2(B_r + B_s)$. Build + probe: $B_r + B_s$. Total: $3(B_r + B_s)$.
 
-**Theorem 15.1.** Grace hash join works correctly if the hash function distributes tuples uniformly
+**Theorem 15.1.** Grace hash join works correctly if the [hash function](/glossary/) distributes tuples uniformly
 and the partition of $R$ fits in memory for each partition.
 
 ### 15.3 Index Nested-Loop Join Cost
@@ -1404,7 +1404,7 @@ If you get this wrong, revise: Section 5.1.
 
 ## Intuition
 
-Advanced databases tackle the hardest problems in data management. Distributed transactions are like ensuring a multi-city bank transfer completes everywhere or nowhere, the two-phase commit protocol is the handshake that makes this happen. Concurrency control is the traffic system that prevents two transactions from writing to the same row at the same time, locks are traffic lights, timestamps are reservation systems. Recovery and backup are the fire insurance of data, write-ahead logging ensures that even if the power cuts out, you can reconstruct what happened. These systems are the invisible infrastructure that keeps the digital world running reliably.
+Advanced databases tackle the hardest problems in data management. Distributed transactions are like ensuring a multi-city bank transfer completes everywhere or nowhere, the two-phase commit protocol is the handshake that makes this happen. Concurrency control is the traffic system that prevents two transactions from writing to the same row at the same time, locks are traffic lights, timestamps are reservation systems. Recovery and [backup](/glossary/) are the fire insurance of data, write-ahead logging ensures that even if the power cuts out, you can reconstruct what happened. These systems are the invisible infrastructure that keeps the digital world running reliably.
 
 ## Common Pitfalls
 
@@ -1466,7 +1466,7 @@ flowchart TD
 
 - Normalisation: 1NF (atomic), 2NF (no partial dependencies), 3NF (no transitive dependencies),
   BCNF.
-- ACID properties: Atomicity, Consistency, Isolation, Durability.
+- [ACID properties](/glossary/): Atomicity, Consistency, Isolation, Durability.
 - SQL: DDL (CREATE, ALTER, DROP), DML (SELECT, INSERT, UPDATE, DELETE), DCL (GRANT, REVOKE).
 - CAP theorem: distributed systems trade off consistency, availability, and partition tolerance.
 

@@ -21,10 +21,10 @@ Materials emphasise the practical implications of licensing choices for develope
 
 ### What You'll Find
 
-- **Licence categories** covering permissive, copyleft, and proprietary models
+- **Licence categories** covering permissive, [copyleft](/glossary/), and proprietary models
 - **Key licences** including MIT, GPL, Apache, and BSD
 - **Compliance requirements** with attribution, source distribution, and modification notices
-- **Patent considerations** and patent grant implications
+- **Patent considerations** and [patent grant](/glossary/) implications
 - **Licence compatibility** and combining code under different licences
 
 ### Credentials

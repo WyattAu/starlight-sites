@@ -37,7 +37,7 @@ categories:
 | DNA                       | Circular, single     | Linear, in chromosomes           |
 | Size                      | 0.1 -- 5 $\mu$ M      | 10 -- 100 $\mu$ M                 |
 | Ribosomes                 | 70S (smaller)        | 80S (larger)                     |
-| Cell division             | Binary fission       | Mitosis, meiosis                 |
+| Cell division             | Binary fission       | [Mitosis](/glossary/), [meiosis](/glossary/)                 |
 | Examples                  | Bacteria, Archaea    | Plants, animals, fungi, protists |
 
 </div>
@@ -118,11 +118,11 @@ The cell would shrink (crenate) as it loses water.
 
 - **Nuclear envelope:** Double membrane with nuclear pores.
 - **Chromatin:** DNA + histone proteins (condenses into chromosomes during cell division).
-- **Nucleolus:** Site of rRNA synthesis and ribosome assembly.
+- **Nucleolus:** Site of rRNA [synthesis](/glossary/) and ribosome assembly.
 
 ### Ribosomes
 
-- Site of protein synthesis (translation).
+- Site of protein synthesis ([translation](/glossary/)).
 - **Free ribosomes:** In cytoplasm, synthesize proteins for cytoplasmic use.
 - **Bound ribosomes:** On rough ER, synthesize proteins for secretion or membrane insertion.
 - Composed of large and small subunits made of rRNA and proteins.
@@ -159,7 +159,7 @@ A pancreatic cell produces insulin. Trace the path of insulin from synthesis to 
 
 - Membrane-bound vesicles containing hydrolytic enzymes.
 - Function in intracellular digestion, autophagy, and apoptosis (programmed cell death).
-- Internal pH $\approx 5$ (acidic) for optimal enzyme activity.
+- Internal pH $\approx 5$ (acidic) for optimal [enzyme](/glossary/) activity.
 - Defective lysosomes cause storage diseases (e.g., Tay-Sachs disease).
 
 ### Vacuoles
@@ -211,7 +211,7 @@ A pancreatic cell produces insulin. Trace the path of insulin from synthesis to 
 Mitochondria and chloroplasts evolved from free-living prokaryotes that were engulfed by ancestral
 Eukaryotic cells.
 
-**Evidence:**
+**[Evidence](/glossary/):**
 
 1. Both have their own circular DNA (similar to bacterial DNA).
 2. Both have their own ribosomes (70S, similar to bacterial ribosomes).
@@ -249,7 +249,7 @@ Eukaryotic cells.
 
 ### Apoptosis
 
-Programmed cell death, critical for development and homeostasis. Key regulators:
+Programmed cell death, critical for development and [homeostasis](/glossary/). Key regulators:
 
 - **Bcl-2 family:** Anti-apoptotic (Bcl-2) and pro-apoptotic (Bax, Bak) proteins.
 - **Caspases:** Proteases that cleave cellular proteins during apoptosis.
@@ -278,7 +278,7 @@ division signaling.
 3. Each RTK phosphorylates the tyrosine residues on the tail of the other RTK (autophosphorylation).
 4. The activated receptor can now activate intracellular relay proteins, triggering a
    phosphorylation cascade (often involving the Ras protein and a MAP kinase cascade).
-5. The final response is often the activation of transcription factors that alter gene expression.
+5. The final response is often the activation of [transcription](/glossary/) factors that alter gene expression.
 
 **Why RTKs are important:** Mutations that cause RTKs to be constitutively active (always "on") are
 Associated with many cancers. For example, HER2 is an RTK that is overexpressed in some breast
@@ -353,7 +353,7 @@ Receptors in the cytoplasm or nucleus.
    response, using the epinephrine signaling pathway as an example.
 
 9. A cell has a solute concentration of 0.3 M. It is placed in a 0.1 M solution. Predict the
-   direction of water movement and explain your reasoning.
+   direction of water movement and explain your [reasoning](/glossary/).
 
 10. Describe the structure and function of the extracellular matrix in animal cells. How do
     integrins connect the ECM to the cytoskeleton?
@@ -403,7 +403,7 @@ Receptors in the cytoplasm or nucleus.
 
 ## Review: Detailed Comparison of Transport Mechanisms
 
-Understanding the nuances of membrane transport is critical. Here is a more detailed analysis of
+Understanding the nuances of membrane transport is critical. Here is a more detailed [analysis](/glossary/) of
 each mechanism:
 
 **Simple diffusion:** Small, nonpolar molecules (e.g., $\mathrm{O_2}$, $\mathrm{CO_2}$ Steroid Hormones)

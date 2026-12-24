@@ -93,7 +93,7 @@ A good geographical investigation starts with a focused, manageable question or 
 **Examples:**
 
 - _Hypothesis_: "Cross-profile width of the River X increases with distance downstream."
-- _Research question_: "To what extent has regeneration improved the quality of the urban
+- _Research question_: "To what extent has [regeneration](/glossary/) improved the quality of the urban
   environment in Location Y?"
 - _Hypothesis_: "Perceptions of place differ significantly between long-term residents and recent
   arrivals in Location Z."

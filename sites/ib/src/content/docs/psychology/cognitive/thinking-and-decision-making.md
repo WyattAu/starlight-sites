@@ -20,7 +20,7 @@ description: "The study of thinking and decision making examines how people reas
 The study of thinking and decision making examines how people reason, judge, and choose. Research in
 this area has revealed that human thinking is subject to systematic biases and heuristics -- mental
 Shortcuts that are often useful but can lead to predictable errors. This research has had
-Far-reaching implications for economics, law, medicine, and public policy, and was recognised by the
+Far-reaching implications for [economics](/glossary/), law, medicine, and public policy, and was recognised by the
 award of the Nobel Prize in Economics to Daniel Kahneman in 2002.
 
 ## Heuristics and Biases
@@ -67,7 +67,7 @@ the similarity between the specific case and the category prototype.
 **The Linda problem (Tversky and Kahneman, 1983):**
 
 Participants were told: "Linda is 31 years old, single, outspoken, and very bright. She majored in
-philosophy. As a student, she was deeply concerned with issues of discrimination and social justice,
+[philosophy](/glossary/). As a student, she was deeply concerned with issues of discrimination and social justice,
 And also participated in anti-nuclear demonstrations."
 
 Participants were then asked which was more probable:
@@ -142,7 +142,7 @@ contributes to overconfidence in judgment.
 | Overconfidence bias | Tendency to overestimate the accuracy of one's judgments                                  | People consistently rate their judgments as more accurate than they actually are                                 |
 | Belief perseverance | Tendency to maintain beliefs even after the evidence supporting them has been discredited | Participants who were debriefed about a fabricated study still showed the belief it induced                      |
 | Framing effect      | Different presentations of the same information lead to different choices                 | People prefer a medical treatment described as having a "90% survival rate" over one with a "10% mortality rate" |
-| Sunk cost fallacy   | Tendency to continue investing in a losing course of action because of prior investment   | Continuing to watch a bad film because you have already paid for the ticket                                      |
+| Sunk cost fallacy   | Tendency to continue investing in a losing course of action because of prior investment   | Continuing to watch a bad [film](/glossary/) because you have already paid for the ticket                                      |
 
 </div>
 
@@ -222,7 +222,7 @@ asymmetry is reflected in the value function, which is steeper for losses than f
 (or loss) decreases as the magnitude of the gain (or loss) increases. The difference between USD 0
 and USD 100 feels larger than the difference between USD 900 and USD 1000.
 
-**4. Probability weighting:** People do not evaluate probabilities linearly. Small probabilities are
+**4. Probability [weighting](/glossary/):** People do not evaluate probabilities linearly. Small probabilities are
 Overweighted (leading to risk-seeking behaviour for gains and risk-averse behaviour for losses --
 Explaining the purchase of lottery tickets and insurance), while moderate to high probabilities are
 Underweighted.

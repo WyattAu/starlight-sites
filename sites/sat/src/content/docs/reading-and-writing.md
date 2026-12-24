@@ -28,7 +28,7 @@ split into two adaptive modules of 27 questions each (32 minutes per module). Al
 multiple-choice with four answer options.
 
 Questions are organised by passage -- each passage (or pair of passages) is accompanied by a set of
-questions that test a range of skills. Unlike the paper-based SAT, the digital version presents
+questions that test a [range](/glossary/) of skills. Unlike the paper-based SAT, the digital version presents
 shorter passages (in most cases 25-150 words) with a single question per passage (or occasionally
 two).
 
@@ -36,7 +36,7 @@ two).
 
 <div class="table-wrap">
 
-| Domain                           | Approximate Weight | Question Count |
+| [Domain](/glossary/)                           | Approximate Weight | Question Count |
 | -------------------------------- | ------------------ | -------------- |
 | **Information and Ideas**        | ~26%               | 12-14          |
 | **Craft and Structure**          | ~28%               | 13-15          |
@@ -97,11 +97,11 @@ passage_, not its most common dictionary definition.
 
 1. Read the surrounding sentence carefully to determine the context.
 2. Substitute each answer choice into the sentence and ask: does this make sense?
-3. Eliminate words that are too broad, too narrow, or have the wrong connotation.
+3. Eliminate words that are too broad, too narrow, or have the wrong [connotation](/glossary/).
 4. The correct answer must maintain the logical flow and meaning of the passage.
 
 > **Key principle:** Many answer choices will be valid definitions of the word, but only one will be
-> the correct meaning _in context_. Pay attention to connotation (positive/negative tone) and part
+> the correct meaning _in context_. Pay attention to connotation (positive/negative [tone](/glossary/)) and part
 > of speech.
 
 #### Standard English Conventions
@@ -110,8 +110,8 @@ These questions test grammar, punctuation, and sentence structure.
 
 **Strategy:**
 
-1. Identify the grammatical concept being tested (subject-verb agreement, pronoun consistency,
-   parallel structure, etc.).
+1. Identify the grammatical concept being tested ([subject-verb agreement](/glossary/), pronoun consistency,
+   [parallel structure](/glossary/), etc.).
 2. Read the full sentence, not just the underlined portion, to identify errors.
 3. For punctuation questions, consider how each choice affects the sentence structure (independent
    vs. dependent clauses).
@@ -123,8 +123,8 @@ These questions focus on logical organisation, clarity, and effectiveness of wri
 
 **Strategy:**
 
-1. Determine what the question is asking about -- transitions, sentence placement, relevance, or
-   conciseness.
+1. Determine what the question is asking about -- transitions, sentence placement, [relevance](/glossary/), or
+   [conciseness](/glossary/).
 2. For transition questions, identify the logical relationship between the sentences (contrast,
    continuation, cause/effect, emphasis).
 3. For placement questions, consider how the sentence connects to the surrounding context.
@@ -132,7 +132,7 @@ These questions focus on logical organisation, clarity, and effectiveness of wri
 
 #### Text Structure and Purpose
 
-These questions ask about the overall purpose, structure, or rhetorical strategy of a passage.
+These questions ask about the overall purpose, structure, or [rhetorical strategy](/glossary/) of a passage.
 
 **Strategy:**
 
@@ -180,7 +180,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
   - Correct: "The _collection of paintings_ **is** on display."
   - Incorrect: "The collection of paintings _are_ on display."
 
-**Pronoun-Antecedent Agreement:**
+**[Pronoun-Antecedent Agreement](/glossary/):**
 
 - Pronouns must agree in number and person with their antecedents.
   - Correct: "Each student must submit _his or her_ assignment."
@@ -217,7 +217,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
 
 - Introduce a list, explanation, or quotation after an independent clause.
   - Correct: "There are three stages: planning, execution, and review."
-- Do not use a colon after a verb or preposition that by definition introduces a list.
+- Do not use a [colon](/glossary/) after a verb or preposition that by definition introduces a list.
 
 **Dashes:**
 
@@ -233,7 +233,7 @@ The digital SAT tests grammar through passage-based questions rather than isolat
 
 ### Transitions and Logical Structure
 
-Transition words signal the logical relationship between ideas. Common categories:
+[Transition words](/glossary/) signal the logical relationship between ideas. Common categories:
 
 <div class="table-wrap">
 
@@ -295,7 +295,7 @@ The SAT tests vocabulary through context, not rote memorisation. Key strategies:
 
 ### Main Idea and Primary Purpose
 
-Identifying the main idea requires distinguishing between:
+Identifying the [main idea](/glossary/) requires distinguishing between:
 
 - **Thesis** -- The author's central claim or argument.
 - **Topic** -- The general subject matter (broader than the thesis).
@@ -318,7 +318,7 @@ The SAT tests your ability to identify rhetorical strategies:
 | Strategy                | Purpose                         | Example Signal                         |
 | ----------------------- | ------------------------------- | -------------------------------------- |
 | **Analogy**             | Clarify a concept by comparison | "like," "similar to," "just as"        |
-| **Appeal to emotion**   | Persuade through feeling        | Vivid imagery, emotional language      |
+| **Appeal to emotion**   | Persuade through feeling        | Vivid [imagery](/glossary/), emotional language      |
 | **Appeal to logic**     | Persuade through reason         | Statistics, logical arguments          |
 | **Appeal to authority** | Persuade through expertise      | Citations, expert testimony            |
 | **Repetition**          | Emphasise a point               | Repeated words or phrases              |
@@ -381,7 +381,7 @@ The SAT tests your ability to identify rhetorical strategies:
 The Reading & Writing section tests four core domains: Information and Ideas, Craft and Structure,
 Standard English Conventions, and Expression of Ideas. Success depends on:
 
-- Reading passages carefully and identifying the author's purpose, structure, and evidence.
+- Reading passages carefully and identifying the [author's purpose](/glossary/), structure, and evidence.
 - Understanding vocabulary and grammar in context, not through rote memorisation.
 - Applying evidence-based reasoning to every answer choice.
 - Managing time effectively across 54 questions in 64 minutes.
@@ -391,14 +391,14 @@ answer is grounded in the text.
 
 ## Cross-References
 
-- [Mathematics](/mathematics/) -- Numerical reasoning and data interpretation skills overlap with the Problem Solving domain here.
+- [Mathematics](/mathematics/) -- Numerical reasoning and [data interpretation](/glossary/) skills overlap with the Problem Solving domain here.
 - [Comprehension](/reading/comprehension/) -- Detailed strategies for command of evidence and main idea questions extend the overview here.
 - [Grammar](/reading/grammar/) -- Comprehensive coverage of standard English conventions builds on the writing rules outlined here.
 - [Essay](/writing/essay/) -- Essay writing strategies apply the analytical and organisational skills tested in Expression of Ideas.
 
 ## Intuition
 
-SAT Reading and Writing tests your ability to understand, analyze, and communicate ideas evidently. Reading is not about speed but about precision: you must identify the author's purpose, tone, and argument structure. Writing questions test whether you can improve clarity and correctness, like an editor who cuts unnecessary words and fixes grammatical errors. The best approach is to read actively, asking yourself "what is the author trying to say?" rather than passively absorbing words.
+SAT Reading and Writing tests your ability to understand, analyze, and communicate ideas evidently. Reading is not about speed but about [precision](/glossary/): you must identify the author's purpose, tone, and [argument structure](/glossary/). Writing questions test whether you can improve clarity and correctness, like an editor who cuts unnecessary words and fixes grammatical errors. The best approach is to read actively, asking yourself "what is the author trying to say?" rather than passively absorbing words.
 
 ## Worked Examples
 

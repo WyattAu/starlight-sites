@@ -20,8 +20,8 @@ categories:
 
 ## Projections and Callable Objects
 
-A **projection** is a callable that transforms an element before it is passed to an algorithm's
-Predicate or comparison function. Projections are a C++20 ranges feature that allows algorithms to
+A **projection** is a callable that transforms an element before it is passed to an [algorithm](/glossary/)'s
+Predicate or comparison [function](/glossary/). Projections are a C++20 ranges feature that allows algorithms to
 Operate on **derived data** without modifying the original elements or creating temporary copies.
 The actual swap, move, or assignment operates on the original element, while the algorithm "sees"
 The projected value.
@@ -331,7 +331,7 @@ int main() {
 
 ### Identity Projection and `std::identity`
 
-`std::identity` [N4950 §20.14.4] is the identity function object. It returns its argument unchanged.
+`std::identity` [N4950 §20.14.4] is the identity function [object](/glossary/). It returns its argument unchanged.
 It is useful as a projection when you want the predicate to receive the element directly, making the
 Intent explicit:
 
@@ -484,7 +484,7 @@ For these algorithms, use `std::views::transform` as a preprocessing step instea
 ### 1. Projection Return Type Must Match Comparator
 
 The projection's return type must be comparable by the given comparator. If the projection returns a
-Different type than the comparator expects, you get a compilation error deep inside the algorithm:
+Different type than the comparator expects, you get a [compilation](/glossary/) error deep inside the algorithm:
 
 ```cpp
 #include <vector>

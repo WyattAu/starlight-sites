@@ -20,7 +20,7 @@ categories:
 
 ## Reflection
 
-Reflection allows inspection of classes, functions, properties, and annotations at runtime. Kotlin
+Reflection allows inspection of classes, functions, properties, and annotations at runtime. [Kotlin](/glossary/)
 Reflection requires an additional dependency.
 
 ```kotlin
@@ -124,7 +124,7 @@ annotation class Deprecated(val message: String, val replaceWith: String = "")
 | `AnnotationTarget.CLASS`           | Classes, interfaces, objects, annotations |
 | `AnnotationTarget.FUNCTION`        | Functions (including constructors)        |
 | `AnnotationTarget.PROPERTY`        | Properties                                |
-| `AnnotationTarget.VALUE_PARAMETER` | Function/constructor parameters           |
+| `AnnotationTarget.VALUE_PARAMETER` | [Function](/glossary/)/constructor parameters           |
 | `AnnotationTarget.FIELD`           | Backing fields                            |
 | `AnnotationTarget.TYPE`            | Types in type usages                      |
 
@@ -215,7 +215,7 @@ fun render(message: Message): String = when (message) {
 }
 ```
 
-A type can both extend a sealed class and implement a sealed interface:
+A type can both extend a [sealed class](/glossary/) and implement a [sealed interface](/glossary/):
 
 ```kotlin
 sealed class Result<out T>
@@ -248,7 +248,7 @@ At runtime, `UserId` is represented as a plain `Long`. No object allocation occu
 
 ### Restrictions
 
-- Must have exactly one property in the primary constructor.
+- Must have exactly one property in the [primary constructor](/glossary/).
 - Cannot have `init` blocks that access the backing property before it is initialized (validation in
   `init` blocks is allowed).
 - Cannot extend other classes (but can implement interfaces).
@@ -380,12 +380,12 @@ val config = Config().invoke {
 - \*\* Overusing reflection for tasks that can be solved with compile-time mechanisms. Reflection
   bypasses the type system and has significant performance cost. Prefer code generation, annotation
   processors, or inline functions.
-- \*\* Using value classes where inheritance is needed. Value classes cannot extend other classes.
+- \*\* Using value classes where [inheritance](/glossary/) is needed. Value classes cannot extend other classes.
   If you need a type hierarchy, use a regular class or sealed class.
 - \*\* Overloading operators in ways that violate the principle of least surprise. The `+` operator
   should represent addition or concatenation, not arbitrary behavior.
 - \*\* Forgetting that `equals()` and `hashCode()` are not generated for value classes implementing
-  interfaces that declare them. The interface equality is used instead of structural equality.
+  interfaces that declare them. The [interface](/glossary/) equality is used instead of structural equality.
 - \*\* Using reflection on value classes. Value classes are represented as their underlying type at
   runtime. `KClass` for a value class may not behave as expected -- use the underlying type for
   reflection operations.
@@ -397,7 +397,7 @@ implementation, and key applications.
 
 **Key concepts include:**
 
-- variables, data types, and control flow
+- variables, data types, and control [flow](/glossary/)
 - functions and procedures
 - object-oriented programming
 - error handling and debugging
@@ -413,7 +413,7 @@ Reflection lets you inspect and manipulate types at runtime when compile-time in
 
 - [Classes and Objects](/basics/classes-and-objects/) -- data classes and sealed classes
 - [Functions](https://alevel.wyattau.com/maths/pure-mathematics/functions/) -- extension functions and higher-order functions
-- [Coroutines](/intermediate/coroutines/) -- suspend functions and structured concurrency
+- [Coroutines](/intermediate/coroutines/) -- suspend functions and [structured concurrency](/glossary/)
 
 ## Related in this track
 

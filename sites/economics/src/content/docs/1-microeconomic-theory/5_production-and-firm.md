@@ -61,7 +61,7 @@ optimum). $\blacksquare$
 
 The economic reading of $\lambda$: the **marginal cost of output**; the rate at which cost
 rises when the output target rises by one unit. This is not a definition but a *result*:
-$\lambda = \partial c / \partial y$ by the envelope theorem, proved in §4.
+$\lambda = \partial c / \partial y$ by the [envelope theorem](/glossary/), proved in §4.
 
 ### 3. Shephard's Lemma
 
@@ -74,7 +74,7 @@ $$
 - the partial derivative of the cost function with respect to input price $j$ is the
 conditional demand for input $j$.
 
-**Proof.** The proof mirrors Shephard's lemma for the expenditure function on the consumer
+**Proof.** The proof mirrors Shephard's lemma for the [expenditure function](/glossary/) on the consumer
 side: differentiate the identity $c(w, y) = w \cdot x(w, y)$ with respect to $w_j$:
 
 $$
@@ -143,7 +143,7 @@ feasible plans is concave; the same "infimum of linears is concave" argument as 
 function's convexity, with the min/max roles swapped). The recovery formula is the
 **indirect-direct duality**: the cost function encodes the technology's shape, and fixing any
 reference $w$ recovers the output level achievable from a given input bundle by inverting the
-cost function; the same duality as the consumer's indirect utility and Marshallian demand.
+cost function; the same duality as the consumer's [indirect utility](/glossary/) and Marshallian demand.
 $\blacksquare$
 
 ### 6. What the Duality Buys in Practice

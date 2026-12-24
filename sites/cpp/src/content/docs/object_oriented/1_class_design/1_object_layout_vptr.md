@@ -21,13 +21,13 @@ categories:
 
 ## Object Layout, vptr, and the `this` Pointer
 
-Understanding how the compiler lays out objects in memory is fundamental to writing correct and
+Understanding how the [compiler](/glossary/) lays out objects in memory is fundamental to writing correct and
 Efficient C++. This section covers the memory layout of simple and polymorphic classes, the `this`
-Pointer mechanism, and the Empty Base Optimization (EBO).
+[Pointer](/glossary/) mechanism, and the Empty Base Optimization (EBO).
 
 ## 1.1 Memory Layout of a Simple Class
 
-For a class with no virtual functions and no base classes, the memory layout is straightforward:
+For a [class](/glossary/) with no virtual functions and no base classes, the memory layout is straightforward:
 Data members are laid out in declaration order with potential padding between them for alignment
 [N4950 §11.4.1]. Each non-static data member occupies
 $\lceil \mathrm{size / \mathrm{alignment \rceil \times \mathrm{alignment}}}$ bytes.
@@ -75,8 +75,8 @@ Structs.
 
 ## 1.2 The `this` Pointer [N4950 §11.4.3.2]
 
-Every non-static member function receives an implicit first parameter: a pointer to the object on
-which the function is invoked. This pointer is named `this` and has the type `T*` in a non-const
+Every non-static member [function](/glossary/) receives an implicit first parameter: a pointer to the [object](/glossary/) on
+which the function is invoked. This pointer is named `this` and has the type `T*` in a non-[const](/glossary/)
 Member function, `const T*` in a const member function, and `volatile T*` in a volatile member
 Function.
 
@@ -236,11 +236,11 @@ int main() {
 
 When a class has virtual functions, the compiler adds a hidden pointer, the **vptr**, as the first
 Member of the object layout. The vptr points to a per-class virtual table (vtable) containing
-Function pointers for each virtual function. On 64-bit platforms, the vptr occupies 8 bytes.
+Function pointers for each [virtual function](/glossary/). On 64-bit platforms, the vptr occupies 8 bytes.
 
 ## 1.6 Multiple Inheritance Layout
 
-Multiple inheritance introduces a more complex layout because each base class contributes its own
+Multiple [inheritance](/glossary/) introduces a more complex layout because each base class contributes its own
 Vptr (if it has virtual functions) and the compiler must handle `this` pointer adjustments when
 Converting between derived and base pointers.
 
@@ -380,11 +380,11 @@ Often stores virtual base offsets in the vtable itself.
 
 **Performance cost:** Every access to a virtual base member requires an additional indirection
 Through the vbptr table. Construction of a diamond object requires multiple `this` adjustments as
-each base constructor is called.
+each base [constructor](/glossary/) is called.
 
 ## 1.8 vtable Internals
 
-The vtable is a compiler-generated array of function pointers, one per virtual function in the class
+The vtable is a compiler-generated [array](/glossary/) of function pointers, one per virtual function in the class
 Hierarchy. Each polymorphic class has its own vtable.
 
 ### vtable Structure (Itanium C++ ABI)
@@ -437,9 +437,9 @@ Disables `dynamic_cast` (except for upcasts, which are compile-time resolved).
 
 ### Pure Virtual Functions and Abstract Classes
 
-A class with at least one **pure virtual function** is abstract, it cannot be instantiated. In the
+A class with at least one **[pure virtual function](/glossary/)** is abstract, it cannot be instantiated. In the
 Vtable, a pure virtual function's slot points to `__cxa_pure_virtual` (Itanium ABI) or `_purecall`
-(MSVC), which triggers a runtime error if called:
+(MSVC), which triggers a [runtime error](/glossary/) if called:
 
 ```cpp
 #include <cstdio>
@@ -496,7 +496,7 @@ int main() {
 
 ## 1.9 Virtual Destructors and Object Destruction
 
-When deleting an object through a base class pointer, the destructor must be virtual to ensure the
+When deleting an object through a base class pointer, the [destructor](/glossary/) must be virtual to ensure the
 Derived destructor runs. Without `virtual`. Only the base destructor runs, causing resource leaks And
 Undefined Behavior.
 

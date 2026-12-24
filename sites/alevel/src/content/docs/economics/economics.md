@@ -41,7 +41,7 @@ course requires both mathematical fluency and the ability to construct clear, lo
 
 | Topic                                        | AQA     | Edexcel | OCR (A) | CIE (9708) |
 | -------------------------------------------- | ------- | ------- | ------- | ---------- |
-| Markets & Market Failure                     | Paper 1 | P1      | Paper 1 | P1         |
+| Markets & [Market Failure](/glossary/)                     | Paper 1 | P1      | Paper 1 | P1         |
 | The National Economy                         | Paper 2 | P1      | Paper 2 | P2         |
 | Individual & Market Behaviour (Micro)        | Paper 1 | P1      | Paper 1 | P1         |
 | The National & International Economy (Macro) | Paper 2 | P1      | Paper 2 | P2         |
@@ -60,9 +60,9 @@ course requires both mathematical fluency and the ability to construct clear, lo
 
 The study of individual economic agents, consumers, firms, and markets:
 
-1. **Methodology & the Economic Problem**. Scarcity, choice, opportunity cost, positive vs
+1. **Methodology & the Economic Problem**. Scarcity, choice, [opportunity cost](/glossary/), positive vs
    normative economics
-2. **Demand, Supply & Market Equilibrium**. The price mechanism, elasticity, and market adjustment
+2. **Demand, Supply & Market Equilibrium**. The price mechanism, [elasticity](/glossary/), and market adjustment
 3. **Market Failure & Government Intervention**. Externalities, public goods, information
    asymmetry, and policy responses
 4. **Theory of the Firm**. Production, costs, market structures (perfect competition, monopoly,
@@ -77,9 +77,9 @@ The study of the economy as a whole:
 
 1. **Macroeconomic Performance**. GDP, inflation, unemployment, the balance of payments
 2. **Aggregate Demand & Aggregate Supply**. The AD/AS model, multipliers, and the price level
-3. **The Financial Sector**. Banks, interest rates, monetary policy, the money supply
-4. **Fiscal Policy**. Government spending, taxation, budget deficits, and the national debt
-5. **Supply-Side Policy**. Productivity, labour market reforms, competition policy
+3. **The Financial Sector**. Banks, interest rates, [monetary policy](/glossary/), the money supply
+4. **[Fiscal Policy](/glossary/)**. Government spending, taxation, budget deficits, and the national debt
+5. **[Supply-Side Policy](/glossary/)**. Productivity, labour market reforms, competition policy
 6. **The International Economy**. Trade theory, exchange rates, globalisation, economic development
 7. **Macroeconomic Policy Debates**. Monetarism vs Keynesianism, rules vs discretion
 

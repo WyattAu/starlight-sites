@@ -136,7 +136,7 @@ Each page in this section includes:
 
 ## Key Topics
 
-- Core definitions and principles
+- [Core](/glossary/) definitions and principles
 - Application to examination-style questions
 - Links to related topics across the specification
 - Assessment objective alignment

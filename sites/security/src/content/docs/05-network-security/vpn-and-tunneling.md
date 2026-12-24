@@ -43,11 +43,11 @@ The three core functions are:
 ## WireGuard
 
 WireGuard is a modern, minimalist VPN protocol that uses the Noise protocol framework for key
-Exchange and ChaCha20 for encryption.
+Exchange and ChaCha20 for [encryption](/glossary/).
 
 ### Core Concepts
 
-WireGuard uses **cryptokey routing**: each peer has a public/private key pair, and each peer"s
+WireGuard uses **cryptokey routing**: each peer has a public/[private key](/glossary/) pair, and each peer"s
 Allowed IP addresses define which packets are routed through the tunnel.
 
 ```ini
@@ -142,8 +142,8 @@ wg-quick down wg0
 IPsec (Internet Protocol Security) operates at the network layer (L3) and is implemented in the
 Kernel. It consists of two protocols:
 
-- **IKE (Internet Key Exchange):** manages key exchange (IKEv1 is deprecated; use IKEv2)
-- **ESP (Encapsulating Security Payload):** provides encryption and authentication for IP packets
+- **IKE (Internet [Key Exchange](/glossary/)):** manages key exchange (IKEv1 is deprecated; use IKEv2)
+- **ESP (Encapsulating Security Payload):** provides encryption and [authentication](/glossary/) for IP packets
 
 ### IKEv2 Configuration (strongSwan)
 

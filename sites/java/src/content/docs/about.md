@@ -17,7 +17,7 @@ Wyatt's Notes offers comprehensive study materials for Java programming. These n
 
 These notes are developed by **Wyatt**, an educator and content creator with expertise in Java and enterprise software development. Content follows a structured progression from language basics through design patterns to advanced concurrency.
 
-Materials emphasise the object-oriented principles and design patterns that define professional Java development. Every concept includes practical examples and explains the JVM-specific behaviour that distinguishes Java from other languages.
+Materials emphasise the [object](/glossary/)-oriented principles and design patterns that define professional Java development. Every concept includes practical examples and explains the JVM-specific behaviour that distinguishes Java from other languages.
 
 ### What You'll Find
 
@@ -25,7 +25,7 @@ Materials emphasise the object-oriented principles and design patterns that defi
 - **Object-oriented design** with classes, interfaces, and design patterns
 - **Collections framework** covering data structures and algorithms in Java
 - **Concurrency** with threads, executors, and concurrent data structures
-- **JVM internals** including memory management and garbage collection
+- **JVM internals** including memory management and [garbage collection](/glossary/)
 
 ### Credentials
 

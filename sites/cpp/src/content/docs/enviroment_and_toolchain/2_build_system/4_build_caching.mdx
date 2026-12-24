@@ -13,11 +13,11 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 
 Compiling C++ is computationally expensive. Each Translation Unit (TU) must be preprocessed, parsed
 into an Abstract Syntax Tree (AST), optimized, and assembled into machine code. In a typical
-Workflow, changing a single header file can force the recompilation of hundreds of source files.
+Workflow, changing a single [header file](/glossary/) can force the recompilation of hundreds of source files.
 
-**Build Caching** intercepts compiler calls. It hashes the inputs (source code, compiler flags, and
-Environment variables). If a hash matches an entry in the local or remote cache, the compilation
-Step is skipped entirely, and the cached object file is retrieved. This results in **zero-cost
+**Build Caching** intercepts [compiler](/glossary/) calls. It hashes the inputs (source code, compiler flags, and
+Environment variables). If a hash matches an entry in the local or remote cache, the [compilation](/glossary/)
+Step is skipped entirely, and the cached [object](/glossary/) file is retrieved. This results in **zero-cost
 Compilation** for unchanged units.
 
 ## 1. The Caching Landscape
@@ -28,8 +28,8 @@ Compilation** for unchanged units.
 - **Support:** GCC, Clang.
 - **Platform:** Linux, macOS, MinGW.
 - **Mechanism:**
-- **Preprocessor Mode:** Runs the preprocessor (`-E`) and hashes the output. Accurate but slower.
-- **Direct Mode:** Hashes the source file stats and includes. Fast but requires strict header
+- **[Preprocessor](/glossary/) Mode:** Runs the preprocessor (`-E`) and hashes the output. Accurate but slower.
+- **Direct Mode:** Hashes the [source file](/glossary/) stats and includes. Fast but requires strict header
   hygiene.
 
 ### 1.2 Sccache (Shared Compiler Cache)
@@ -51,7 +51,7 @@ Compilation** for unchanged units.
 ### 1.4 Bazel / bazel-remote
 
 - **Architecture:** Content-addressable cache with remote backends.
-- **Mechanism:** Bazel builds include caching as a first-class concept. The `bazel-remote` project
+- **Mechanism:** Bazel builds include caching as a first-[class](/glossary/) concept. The `bazel-remote` project
   provides a gRPC/HTTP cache server. Bazel's caching is fine-grained, it caches individual build
   actions, not just compiler invocations.
 
@@ -176,7 +176,7 @@ Of a fresh compilation.
 1. The cache key is a cryptographic hash (SHA-256 in ccache) of all inputs that affect compilation
    output: source code content, all included header content, compiler flags, compiler binary path,
    and the compiler's output of `--version`.
-2. A cryptographic hash function $H$ has the property that $H(x) = H(y) \implies x = y$ (collision
+2. A cryptographic hash [function](/glossary/) $H$ has the property that $H(x) = H(y) \implies x = y$ (collision
    resistance). In practice, SHA-256 has no known collisions.
 3. If the cache key for the current compilation matches a stored key, then by collision resistance,
    all inputs are identical.
@@ -383,7 +383,7 @@ Which is generally optimal for development workflows.
    working on them).
 2. Files that have not been accessed in a long time are unlikely to be recompiled soon.
 3. LRU evicts the least recently accessed entries, preserving the entries most likely to be needed.
-4. This is an instance of the **stack algorithm** (Belady's optimal page replacement), which is
+4. This is an instance of the **[stack](/glossary/) [algorithm](/glossary/)** (Belady's optimal page replacement), which is
    optimal for the class of workloads where future accesses follow a recency pattern. QED.
 
 ## 8. Verification
@@ -596,7 +596,7 @@ This prevents one project's cache from evicting another project's entries.
 
 ## 11. Advanced: CCache Sloppiness
 
-The `CCACHE_SLOPPINESS` environment variable relaxes ccache's strictness, trading correctness for
+The `CCACHE_SLOPPINESS` environment [variable](/glossary/) relaxes ccache's strictness, trading correctness for
 Higher hit rates. Use with extreme caution:
 
 ```bash
@@ -610,7 +610,7 @@ Available sloppiness options:
 - `file_macro`: Ignore `__FILE__` path differences.
 - `include_file_mtime`: Ignore header modification time changes.
 - `pch_defines`: Ignore differences in precompiled header defines.
-- `locale`: Ignore locale settings (affects string literals in some locales).
+- `locale`: Ignore locale settings (affects [string](/glossary/) literals in some locales).
 - `system_headers`: Don't hash system headers (risky, system header updates won't invalidate
   cache).
 

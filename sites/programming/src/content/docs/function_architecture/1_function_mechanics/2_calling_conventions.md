@@ -22,13 +22,13 @@ categories:
 ## Calling Conventions and Stack Management
 
 The C++ Standard does not prescribe a calling convention [N4950 §8.4.4]. On x86-64 Linux and macOS,
-The **System V AMD64 ABI** governs how functions pass arguments, return values, and manage the
-Stack. On x86-64 Windows, the **Microsoft x64 ABI** is used instead.
+The **System V AMD64 ABI** governs how functions pass arguments, [return](/glossary/) values, and manage the
+[Stack](/glossary/). On x86-64 Windows, the **Microsoft x64 ABI** is used instead.
 
 ## 2.1 System V AMD64 ABI: Argument Passing
 
-Arguments are classified into four categories: INTEGER, SSE, MEMORY, and X87. The classification
-Determines which registers or stack slots receive each argument:
+Arguments are classified into four categories: [INTEGER](/glossary/), SSE, MEMORY, and X87. The classification
+Determines which registers or stack slots receive each [argument](/glossary/):
 
 <div class="table-wrap">
 
@@ -40,7 +40,7 @@ Determines which registers or stack slots receive each argument:
 
 </div>
 
-The first 6 INTEGER-class arguments go into RDI, RSI, RDX, RCX, R8, R9 (in order). The first 8
+The first 6 INTEGER-[class](/glossary/) arguments go into RDI, RSI, RDX, RCX, R8, R9 (in order). The first 8
 SSE-class (floating-point) arguments go into XMM0 through XMM7. If both integer and floating-point
 Registers are exhausted, remaining arguments are pushed onto the stack.
 
@@ -52,7 +52,7 @@ Each argument type is classified according to the System V ABI classification ru
 1. If the type is `__int128`. The eightbyte containing the lower 64 bits is INTEGER, and the eightbyte
    containing the upper 64 bits is INTEGER.
 2. If the type is `__m256` or `__m512`. All eightbytes are SSE.
-3. If the type is a structure or array, recursively classify each eightbyte (8-byte chunk).
+3. If the type is a structure or [array](/glossary/), recursively classify each eightbyte (8-byte chunk).
 4. If the type is smaller than 8 bytes and fits in a register, classify the whole type.
 5. If any eightbyte is classified differently from the others, or if the type exceeds 2 eightbytes
    (16 bytes), the entire argument is classified as MEMORY.
@@ -111,7 +111,7 @@ does not follow argument order in a single sequence, the two banks are tracked i
 </div>
 
 For large return types, the caller allocates space on the stack and passes a hidden pointer as the
-First argument. The callee writes the return value to this address and also returns the pointer in
+First argument. The callee writes the [return value](/glossary/) to this address and also returns the pointer in
 RAX.
 
 ### Return Value Classification Proof
@@ -121,7 +121,7 @@ Not via hidden pointer.
 
 **Proof:**
 
-1. By the System V ABI classification algorithm, a 16-byte struct composed of two INTEGER eightbytes
+1. By the System V ABI classification [algorithm](/glossary/), a 16-byte struct composed of two INTEGER eightbytes
    has classification (INTEGER, INTEGER).
 2. The aggregate classification for two eightbytes is MEMORY only if they have different classes or
    the type exceeds 16 bytes. Since both are INTEGER and the total size is exactly 16 bytes, the
@@ -147,7 +147,7 @@ Register passing.
 
 ## 2.3 Stack Frame Layout
 
-At function entry, the x86-64 stack frame looks like:
+At [function](/glossary/) entry, the x86-64 stack frame looks like:
 
 ```
 High Addresses
@@ -234,7 +234,7 @@ Variables without modifying RSP, avoiding the overhead of stack pointer manipula
 ```
 
 :::caution
-Signal handlers and interrupt contexts may clobber the red zone. Compiler flags like `-mno-red-zone`
+Signal handlers and interrupt contexts may clobber the red zone. [Compiler](/glossary/) flags like `-mno-red-zone`
 (used in OS kernels and JIT compilers) disable this optimization.
 :::
 
@@ -329,7 +329,7 @@ Space to spill register arguments. This simplifies debugging but adds overhead t
 
 The shadow space serves two purposes in the Microsoft x64 ABI:
 
-1. **Debugging:** A debugger can always find the first four arguments on the stack, even if the
+1. **Debugging:** A [debugger](/glossary/) can always find the first four arguments on the stack, even if the
    callee has already consumed the register values. Without shadow space, the debugger would need to
    unwind to the caller''s frame to retrieve original argument values.
 2. **Register spilling:** The callee can spill register arguments to the shadow space without
@@ -341,7 +341,7 @@ This can be significant.
 ### `va_list` Differences
 
 Variadic functions behave very differently across the two ABIs. Under System V, `va_list` is backed
-by a register save area that captures the current state of GP and SSE registers at the point of the
+by a register save area that captures the current [state](/glossary/) of GP and SSE registers at the point of the
 Ellipsis. Under Microsoft x64, `va_list` is a simple pointer that walks the stack.
 
 ```cpp
@@ -394,7 +394,7 @@ System APIs.
 
 | Attribute    | Argument Passing          | Stack Cleanup | Use Case                         |
 | :----------- | :------------------------ | :------------ | :------------------------------- |
-| `__cdecl`    | Stack (right to left)     | Caller        | C default; variable-argument fns |
+| `__cdecl`    | Stack (right to left)     | Caller        | C default; [variable](/glossary/)-argument fns |
 | `__stdcall`  | Stack (right to left)     | Callee        | Win32 API                        |
 | `__fastcall` | ECX, EDX, then stack      | Callee        | Performance-critical             |
 | `__thiscall` | ECX = `this`Rest on stack | Callee        | C++ member functions (MSVC)      |
@@ -536,7 +536,7 @@ extern "C" long takes_seven(long a, long b, long c, long d,
 **Proof:**
 
 1. By the Intel SDM, `movaps` requires a 16-byte aligned memory operand. If the effective address is
-   not divisible by 16, a `#GP` (General Protection) exception is generated.
+   not divisible by 16, a `#GP` (General Protection) [exception](/glossary/) is generated.
 2. After `CALL`, `RSP ≡ 8 (mod 16)`. If the callee stores a local variable at `[rsp]` and then loads
    it with `movaps`. The address is 8 mod 16, fault.
 3. The prologue must adjust RSP by at least 8 bytes to restore 16-byte alignment: `sub rsp, 8` (or
@@ -568,7 +568,7 @@ for specific argument values or compiler optimization levels.
    symbol name but not the calling convention. However, if the C library expects a specific ABI and
    the C++ compiler uses a different one, arguments will be garbled.
 2. **Mismatched `__stdcall`/`__cdecl`** in 32-bit code.
-3. **Variadic function prototype mismatch:** Declaring a function as `void f(int, ...)` but defining
+3. **[Variadic function](/glossary/) [prototype](/glossary/) mismatch:** Declaring a function as `void f(int, ...)` but defining
    it as `void f(int a, int b)` without the ellipsis.
 4. **Struct packing differences:** Passing structs by value across ABI boundaries when the struct
    layout differs due to different alignment/packing rules.

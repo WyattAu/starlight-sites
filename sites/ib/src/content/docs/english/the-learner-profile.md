@@ -17,7 +17,7 @@ sidebar_position: 13
 
 ## The IB Learner Profile in English
 
-The IB Learner Profile defines the attributes that the International Baccalaureate programme aims to develop in its students. In English, these attributes are not abstract ideals but practical requirements that shape how students read, write, discuss, and think. This page examines each relevant learner profile attribute in the context of English study, with specific attention to approaches to learning (ATL) skills, reflective practice, intellectual honesty, and connections to CAS (Creativity, Activity, Service).
+The IB Learner Profile defines the attributes that the International Baccalaureate programme aims to develop in its students. In English, these attributes are not abstract ideals but practical requirements that shape how students read, write, discuss, and think. This page examines each relevant learner profile attribute in the context of English study, with specific attention to approaches to learning (ATL) skills, [reflective](/glossary/) practice, intellectual honesty, and connections to [CAS (Creativity, Activity, Service)](/glossary/).
 
 ---
 
@@ -38,11 +38,11 @@ The IB identifies ten attributes that describe the qualities of an IB learner. W
 
 Inquirers ask questions and pursue understanding with curiosity and independence. In English, inquiry manifests as the willingness to interrogate a text beyond its surface meaning. An inquiring reader does not accept a single interpretation as definitive; they test readings against the text, consider alternative perspectives, and recognise that meaning is constructed, not merely discovered.
 
-**Practical application**: When analysing a poem, an inquirer asks not "What does this poem mean?" but "What are the possible meanings this poem supports, and what evidence exists for each?" This shift from seeking certainty to evaluating possibilities is the foundation of literary analysis.
+**Practical application**: When analysing a poem, an [inquirer](/glossary/) asks not "What does this poem mean?" but "What are the possible meanings this poem supports, and what evidence exists for each?" This shift from seeking certainty to evaluating possibilities is the foundation of literary analysis.
 
 ### 1.2 Knowledgeable
 
-Knowledgeable students develop understanding across disciplines and engage with issues of local and global significance. In English, knowledge encompasses both literary history and the cultural contexts in which texts are produced and received. A knowledgeable English student can situate a text within its historical moment while also recognising its continuing relevance.
+[Knowledgeable](/glossary/) students develop understanding across disciplines and engage with issues of local and global significance. In English, knowledge encompasses both literary [history](/glossary/) and the cultural contexts in which texts are produced and received. A knowledgeable English student can situate a text within its historical moment while also recognising its continuing relevance.
 
 **Practical application**: When studying a postcolonial text, a knowledgeable student understands the specific historical event the text addresses (for example, the Mau Mau Uprising in Walcott's "A Far Cry from Africa") while also connecting that event to broader questions about identity, language, and power.
 
@@ -50,29 +50,29 @@ Knowledgeable students develop understanding across disciplines and engage with 
 
 Thinkers use critical and creative thinking skills to analyse complex problems and make reasoned decisions. In English, thinking involves the ability to evaluate arguments, identify assumptions, and construct coherent interpretations. Thinkers do not merely respond to texts; they evaluate their own responses and consider how their assumptions shape their readings.
 
-**Practical application**: When reading a novel with an unreliable narrator, a thinker asks: "How does the narrator's unreliability shape my understanding of events? What does the author gain by presenting the story through this perspective? What alternative perspectives might the text imply?"
+**Practical application**: When reading a novel with an unreliable narrator, a [thinker](/glossary/) asks: "How does the narrator's unreliability shape my understanding of events? What does the author gain by presenting the story through this perspective? What alternative perspectives might the text imply?"
 
 ### 1.4 Communicators
 
-Communicators express ideas and information confidently in more than one language and in a variety of modes. In English, communication is both the medium and the subject of study. Students must communicate their interpretations precisely and persuasively in written and oral forms. The ability to adjust register, structure, and style for different audiences is a core competency.
+Communicators express ideas and information confidently in more than one language and in a variety of modes. In English, communication is both the medium and the subject of study. Students must communicate their interpretations precisely and persuasively in written and oral forms. The ability to adjust register, structure, and style for different audiences is a [core](/glossary/) competency.
 
-**Practical application**: A Paper 1 essay requires a different register than a reflective journal entry. A knowledgeable communicator recognises these differences and adapts their writing accordingly. The analytical essay demands formal diction, integrated quotations, and sustained argument; the reflective journal allows for tentativeness, personal voice, and exploratory thinking.
+**Practical application**: A Paper 1 essay requires a different register than a reflective journal entry. A knowledgeable [communicator](/glossary/) recognises these differences and adapts their writing accordingly. The analytical essay demands formal diction, integrated quotations, and sustained argument; the reflective journal allows for tentativeness, personal voice, and exploratory thinking.
 
 ### 1.5 Principled
 
-Principled students act with integrity and honesty, with a strong sense of fairness and justice. In English, principled conduct manifests primarily as intellectual honesty: the accurate representation of sources, the proper attribution of ideas, and the refusal to claim credit for work that is not one's own. This attribute also extends to the ethical dimension of literary study -- the recognition that texts represent real human experiences and that analysis should be conducted with respect and sensitivity.
+[Principled](/glossary/) students act with integrity and honesty, with a strong sense of fairness and justice. In English, principled conduct manifests primarily as intellectual honesty: the accurate representation of sources, the proper attribution of ideas, and the refusal to claim credit for work that is not one's own. This attribute also extends to the ethical dimension of literary study -- the recognition that texts represent real human experiences and that analysis should be conducted with respect and sensitivity.
 
 **Practical application**: When writing about a text that deals with trauma, poverty, or oppression, a principled student avoids sensationalising or trivialising the subject matter. They represent the text's content accurately, attribute interpretations to their sources, and acknowledge the limits of their own understanding.
 
 ### 1.6 Open-minded
 
-Open-minded students critically appreciate their own cultures and personal histories, as well as the values and traditions of others. In English, open-mindedness is essential for the study of texts from diverse cultural, historical, and linguistic traditions. An open-minded reader approaches unfamiliar texts with curiosity rather than judgement, and recognises that their own cultural position shapes their interpretation.
+[Open-minded](/glossary/) students critically appreciate their own cultures and personal histories, as well as the values and traditions of others. In English, open-mindedness is essential for the study of texts from diverse cultural, historical, and linguistic traditions. An open-minded reader approaches unfamiliar texts with curiosity rather than judgement, and recognises that their own cultural position shapes their interpretation.
 
 **Practical application**: When reading a text from a culture different from one's own, an open-minded student avoids imposing their own cultural assumptions on the text. They seek to understand the text on its own terms, consult contextual material where necessary, and acknowledge the limits of their cultural perspective.
 
 ### 1.7 Caring
 
-Caring students show empathy, compassion, and respect. In English, caring manifests as attentiveness to the human experiences represented in texts. A caring reader recognises that literature is not merely a technical exercise but a means of understanding other people's lives, fears, and aspirations. This attribute also extends to collaborative work: a caring student listens to others' interpretations with genuine interest and responds with respect.
+[Caring](/glossary/) students show empathy, compassion, and respect. In English, caring manifests as attentiveness to the human experiences represented in texts. A caring reader recognises that literature is not merely a technical exercise but a means of understanding other people's lives, fears, and aspirations. This attribute also extends to collaborative work: a caring student listens to others' interpretations with genuine interest and responds with respect.
 
 **Practical application**: In a class discussion about a text dealing with displacement or loss, a caring student considers how their own comments might affect classmates who have personal connections to the subject matter. They distinguish between analytical detachment and emotional insensitivity.
 
@@ -80,7 +80,7 @@ Caring students show empathy, compassion, and respect. In English, caring manife
 
 Risk-takers approach unfamiliar situations and uncertain circumstances with courage and forethought. In English, risk-taking involves the willingness to propose unconventional interpretations, to challenge received readings, and to expose one's thinking to critique. The tentative, exploratory nature of literary analysis requires a tolerance for uncertainty and a willingness to be wrong.
 
-**Practical application**: When a student proposes an interpretation that differs from the consensus view, they are taking a risk. A risk-taker supports their interpretation with evidence, acknowledges alternative readings, and remains open to revision. This is distinct from mere contrarianism: the risk is intellectual, not performative.
+**Practical application**: When a student proposes an interpretation that differs from the consensus view, they are taking a risk. A [risk-taker](/glossary/) supports their interpretation with evidence, acknowledges alternative readings, and remains open to revision. This is distinct from mere contrarianism: the risk is intellectual, not performative.
 
 ### 1.9 Balanced
 

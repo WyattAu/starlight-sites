@@ -21,8 +21,8 @@ categories:
 
 ## Irish LC Mathematics
 
-Leaving Certificate Mathematics is a core subject covering algebra, calculus, geometry, probability,
-statistics, and number theory. The course is offered at Higher and Ordinary Level, with Higher Level
+[Leaving Certificate](/glossary/) Mathematics is a core subject covering [algebra](/glossary/), [calculus](/glossary/), [geometry](/glossary/), [probability](/glossary/),
+[statistics](/glossary/), and number theory. The course is offered at Higher and Ordinary Level, with Higher Level
 attracting bonus CAO points.
 
 ## Topics
@@ -41,7 +41,7 @@ Differentiation, integration, rates of change, area under curves, and differenti
 
 ### Geometry & Trigonometry
 
-Coordinate geometry, theorems, trigonometric functions, identities, and solving triangles.
+Coordinate geometry, theorems, trigonometric [functions](/glossary/), identities, and solving triangles.
 
 → **[Full notes](/maths/3-geometry-trig/geometry-trig/)**
 
@@ -53,7 +53,7 @@ Probability theory, permutations, combinations, statistical distributions, and d
 
 ### Number Sets & Sequences
 
-Sets, number systems, sequences, series, arithmetic and geometric progressions, and financial maths.
+Sets, number systems, [sequences](/glossary/), [series](/glossary/), arithmetic and geometric progressions, and financial maths.
 
 → **[Full notes](/maths/5-number-sequences/number-sequences/)**
 
@@ -71,7 +71,7 @@ understanding.
 ### Assessment Structure
 
 The examination commonly consists of a written paper testing knowledge, understanding, and
-problem-solving across all topics. Coursework or project components may also contribute to the final
+problem-solving across all topics. [Coursework](/glossary/) or [project](/glossary/) components may also contribute to the final
 grade, depending on the subject and level.
 
 ### How to Use These Notes

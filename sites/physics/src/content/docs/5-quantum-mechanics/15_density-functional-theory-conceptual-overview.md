@@ -66,7 +66,7 @@ Hybrid functionals (e.g., B3LYP, HSE06) and range-separated functionals partiall
 <details>
 <summary>Worked Example 14.1: Thomas--Fermi Theory</summary>
 
-The simplest density functional theory: the Thomas--Fermi model treats the kinetic energy as a local
+The simplest density functional theory: the Thomas--Fermi model treats the [kinetic energy](/glossary/) as a local
 functional of the density:
 
 $$
@@ -108,7 +108,7 @@ $\blacksquare$
 ### Example 2: Uncertainty principle
 
 **Problem.** An electron is confined to a region of width $0.1 \mathrm{ nm}$. Estimate the minimum
-uncertainty in its momentum.
+uncertainty in its [momentum](/glossary/).
 
 **Solution.** $\Delta x = 0.1 \times 10^{-9} \mathrm{ m}$.
 ${\Delta p \geq \frac{\hbar}{2\Delta x} = \frac{1.055 \times 10^{-34}}{2 \times 10^{-10}} = 5.28 \times 10^{-25} \mathrm{ kg\cdot} m/s}$.
@@ -117,7 +117,7 @@ $\blacksquare$
 
 ## Common Pitfalls
 
-- **Confusing the wave function and probability density.** $|\psi(x)|^2$ is the probability density;
+- **Confusing the [wave function](/glossary/) and probability density.** $|\psi(x)|^2$ is the probability density;
   $\psi$ itself is complex and not directly observable. **Fix:** $P(x)\, dx = |\psi(x)|^2\, dx$ is
   the probability of finding the particle in $[x, x + dx]$.
 - **Wrong commutator interpretation.** If $[\hat{A}, \hat{B}] = 0$, the observables share

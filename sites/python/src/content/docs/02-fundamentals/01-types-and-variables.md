@@ -24,9 +24,9 @@ categories:
 Python is **dynamically typed** and **strongly typed**. These two properties are frequently
 Confused, so it is worth being precise about what they mean.
 
-- **Dynamic typing:** Variables do not carry type annotations that the interpreter enforces at
-  assignment. A name is bound to an object, and that object has a type. The same name can be rebound
-  to an object of a completely different type at any time. Type checking happens at runtime, not at
+- **[Dynamic typing](/glossary/):** Variables do not carry [type](/glossary/) annotations that the [interpreter](/glossary/) enforces at
+  assignment. A name is bound to an [object](/glossary/), and that object has a type. The same name can be rebound
+  to an object of a completely different type at any time. [Type checking](/glossary/) happens at runtime, not at
   compile time.
 - **Strong typing:** The interpreter does not perform implicit type coercions that could silently
   lose data. Operations between incompatible types raise `TypeError` rather than silently converting
@@ -59,7 +59,7 @@ Type declarations is a genuine barrier. Dynamic typing enables:
 
 The trade-off is that errors a compiler would catch in statically-typed languages surface at
 Runtime. Python mitigates this with extensive testing culture and, since Python 3.5, optional static
-Type checking via type hints (discussed later).
+Type checking via [type hints](/glossary/) (discussed later).
 
 ### Why Strong Typing
 
@@ -184,7 +184,7 @@ classDiagram
 
 This hierarchy has immediate consequences. Because `bool` is a subclass of `int`
 `isinstance(True, int)` returns `True`. Because `type` is a subclass of `object`And `object` is an
-Instance of `type`. The relationship is circular -- this is the metaclass mechanism.
+Instance of `type`. The relationship is circular -- this is the [metaclass](/glossary/) mechanism.
 
 ## Numeric Types
 
@@ -194,7 +194,7 @@ Python provides a rich set of numeric types that differ from most languages in c
 
 Python integers have **no fixed bit width**. They are arbitrary-precision (bignum), limited only by
 Available memory. There is no 32-bit or 64-bit overflow. This is a deliberate design choice that
-Eliminates an entire class of bugs.
+Eliminates an entire [class](/glossary/) of bugs.
 
 ```python
 # No overflow, ever
@@ -212,7 +212,7 @@ Likely to think about bit widths. The cost is performance: big-integer arithmeti
 Fixed-width register arithmetic. Python accepts this trade-off because correctness is prioritized
 over raw speed.
 
-Internally, CPython represents integers as variable-length arrays of digits (base $2^{30}$ on 64-bit
+Internally, CPython represents integers as [variable](/glossary/)-length arrays of digits (base $2^{30}$ on 64-bit
 Systems). Small integers in the range $[-5, 256]$ are **pre-allocated and interned** -- every
 Reference to `256` points to the same object. This is an optimization that exploits the fact that
 Small integers appear frequently.
@@ -271,7 +271,7 @@ print(abs(z))        # 5.0 (magnitude)
 
 ### `decimal.Decimal`: Exact Decimal Arithmetic
 
-The `decimal` module provides arbitrary-precision, base-10 arithmetic with configurable rounding. It
+The `decimal` [module](/glossary/) provides arbitrary-precision, base-10 arithmetic with configurable rounding. It
 is essential for financial calculations and any domain where binary floating-point representation
 Errors are unacceptable.
 
@@ -346,12 +346,12 @@ print(s)             # "hello"
 
 **Why are strings immutable?** Several deliberate reasons:
 
-1. **Hashability.** Immutable objects can be hashed, which makes them usable as dictionary keys and
+1. **Hashability.** Immutable objects can be hashed, which makes them usable as [dictionary](/glossary/) keys and
    set members. Mutable strings would require recalculating the hash on every modification, and
    would allow keys to change after insertion -- a source of subtle bugs.
 2. **Interning and sharing.** The interpreter can safely share identical string objects across the
    program. This reduces memory usage and enables fast identity comparisons.
-3. **Thread safety.** Immutable objects are inherently thread-safe. No lock is needed to read a
+3. **[Thread](/glossary/) safety.** Immutable objects are inherently thread-safe. No lock is needed to read a
    string that another thread might be "modifying" (it cannot be).
 4. **C API compatibility.** CPython's internal representation can store C strings directly when all
    characters are ASCII, avoiding per-character encoding overhead. This optimization is only safe
@@ -400,7 +400,7 @@ print(sys.getsizeof(emoji_str))  # 76 bytes (4 bytes/char + overhead)
 
 ### F-Strings (Formatted String Literals)
 
-F-strings (PEP 498, Python 3.6+) are the preferred way to embed expressions in strings. They are
+[F-strings](/glossary/) (PEP 498, Python 3.6+) are the preferred way to embed expressions in strings. They are
 Evaluated at runtime, not at definition time.
 
 ```python
@@ -573,7 +573,7 @@ print(None is None)  # True (identity, not equality)
 
 ### Why `None` Is a Singleton
 
-There is exactly one `None` object in any Python process. This is guaranteed by the language
+There is exactly one `None` object in any Python [process](/glossary/). This is guaranteed by the language
 Specification. The consequence is that identity comparison (`is`) is the correct way to check for
 `None`:
 
@@ -597,8 +597,8 @@ be overridden.
 
 ### Default Argument Pitfall
 
-The most common `None`-related bug involves mutable default arguments. Because default argument
-Values are evaluated once at function definition time (not at call time), using a mutable default
+The most common `None`-related bug involves mutable [default arguments](/glossary/). Because default [argument](/glossary/)
+Values are evaluated once at [function](/glossary/) definition time (not at call time), using a mutable default
 Causes all calls to share the same object.
 
 ```python
@@ -709,7 +709,7 @@ def get_name(obj: T) -> str:
 
 ### `Protocol`: Structural Subtyping (PEP 544)
 
-Python's type system supports both nominal typing (based on inheritance) and structural typing
+Python's type system supports both nominal typing (based on [inheritance](/glossary/)) and structural typing
 (based on shape). `Protocol` enables structural typing -- a type satisfies a protocol if it has the
 Required attributes and methods, regardless of inheritance.
 
@@ -987,7 +987,7 @@ linked above.
 
 ## Intuition
 
-Python variables are like labelled boxes: the label (name) points to a box (object) in memory. Unlike C, you do not declare types; Python figures out the type at runtime. Immutable types (int, str, tuple) cannot be changed in place; mutable types (list, dict, set) can. Think of `a = b` as putting a new label on the same box, not copying the box. This explains why modifying a list through one variable affects all references to it. Type hints exist for documentation and static checking, but Python remains dynamically typed.
+Python variables are like labelled boxes: the label (name) points to a box (object) in memory. Unlike C, you do not declare types; Python figures out the type at runtime. Immutable types (int, str, [tuple](/glossary/)) cannot be changed in place; mutable types ([list](/glossary/), dict, set) can. Think of `a = b` as putting a new label on the same box, not copying the box. This explains why modifying a list through one variable affects all references to it. Type hints exist for documentation and static checking, but Python remains dynamically typed.
 
 ## Cross-References
 

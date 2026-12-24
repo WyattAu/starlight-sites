@@ -13,7 +13,7 @@ categories:
 ## Overview
 
 Motorway driving in the UK requires specific knowledge and skills. The
-Motorway Rules section of the Highway Code covers joining, exiting, lane
+Motorway Rules section of the [Highway Code](/glossary/) covers joining, exiting, lane
 discipline, and emergency procedures. Motorways are high-speed roads with
 strict rules designed to keep traffic flowing safely.
 
@@ -21,7 +21,7 @@ strict rules designed to keep traffic flowing safely.
 
 ### Acceleration Lane
 
-1. Signal your intention to join at least 100 metres before the slip road
+1. Signal your intention to join at least 100 metres before the [slip road](/glossary/)
 2. Match the speed of traffic on the motorway using the acceleration lane
 3. Check mirrors and blind spots
 4. Merge when there is a safe gap in traffic
@@ -83,7 +83,7 @@ Smart motorways use technology to manage traffic flow.
 
 1. Pull onto the hard shoulder (left side)
 2. Stop as far left as possible
-3. Turn on hazard lights
+3. Turn on [hazard lights](/glossary/)
 4. Exit from the left door (away from traffic)
 5. Walk to the emergency refuge area if safe
 6. Call for roadside assistance
@@ -137,7 +137,7 @@ both you and traffic behind.
 You are on a smart motorway. The gantry shows 50 mph but traffic is moving
 at 70 mph.
 
-**Rule**: You must obey the displayed speed limit. The 50 mph limit is
+**Rule**: You must obey the displayed [speed limit](/glossary/). The 50 mph limit is
 legally enforceable.
 
 **Action**: Reduce to 50 mph. The speed cameras will enforce the limit.

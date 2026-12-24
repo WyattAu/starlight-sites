@@ -16,7 +16,7 @@ description: "Study notes for Crystal structure with worked examples, practice p
 
 ## Crystal structure
 
-Study notes for CBSE Class 12 chemistry - Crystal structure.
+Study notes for CBSE [Class 12](/glossary/) chemistry - Crystal structure.
 
 ## Key Concepts
 
