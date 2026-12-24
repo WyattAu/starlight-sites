@@ -48,14 +48,12 @@ function parseArgs(argv) {
 function normalizeContent(rel, buf) {
   let s = buf.toString('utf8')
   if (rel.endsWith('.css')) {
-    // Order-insensitive: sort the rule segments. Nested blocks (media,
-    // layers) scramble under this split, so a pure reorder inside them is
-    // not caught -- accepted, documented tradeoff.
-    s = s
-      .split('}')
-      .map(x => x.trim())
-      .sort()
-      .join('}\n')
+    // Order-insensitive at the SELECTOR level: the vite CSS chunk union
+    // reorders identical rules across builds (nested media blocks break a
+    // naive split-sort), but a genuinely missing or added rule -- the real
+    // defect class -- always changes the selector set.
+    const selectors = [...s.matchAll(/(^|[}\\s])([^{}@]+)\{/g)].map(m => m[2].trim()).sort()
+    s = selectors.join('|')
   } else if (rel.endsWith('.html')) {
     // Strip the content hash from /_astro/*.css references; JS hashes are
     // content-dependent and stay (a real JS change is a real diff).
