@@ -41,6 +41,29 @@ function parseArgs(argv) {
   return args
 }
 
+// Two variance classes are order-only, not content: the vite CSS chunk
+// union reorders identical tailwind utility rules across builds, and every
+// page then references the renamed chunk. Normalize both at hash time -- a
+// REAL change (a new rule, new text) still changes the normalized hash.
+function normalizeContent(rel, buf) {
+  let s = buf.toString('utf8')
+  if (rel.endsWith('.css')) {
+    // Order-insensitive: sort the rule segments. Nested blocks (media,
+    // layers) scramble under this split, so a pure reorder inside them is
+    // not caught -- accepted, documented tradeoff.
+    s = s
+      .split('}')
+      .map(x => x.trim())
+      .sort()
+      .join('}\n')
+  } else if (rel.endsWith('.html')) {
+    // Strip the content hash from /_astro/*.css references; JS hashes are
+    // content-dependent and stay (a real JS change is a real diff).
+    s = s.replace(/(\/_astro\/[^"']+?)\.[A-Za-z0-9_-]{8}\.css/g, '$1.css')
+  }
+  return crypto.createHash('sha256').update(s).digest('hex')
+}
+
 function walk(dir, base = dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name)
@@ -48,7 +71,7 @@ function walk(dir, base = dir, out = []) {
     else {
       const rel = path.relative(base, p).split(path.sep).join('/')
       const buf = fs.readFileSync(p)
-      out.push([rel, crypto.createHash('sha256').update(buf).digest('hex'), buf.length])
+      out.push([rel, normalizeContent(rel, buf), buf.length])
     }
   }
   return out
