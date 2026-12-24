@@ -168,7 +168,11 @@ function jsBudget(dir, budgetKb) {
       else if (e.name.endsWith('.html')) {
         const html = fs.readFileSync(p, 'utf8')
         const refs = new Set()
-        for (const m of html.matchAll(/(?:src|href)="(\/_astro\/[^"]+\.js)"/g)) {
+        // script/preload srcs AND astro-island hydration urls (Solid islands
+        // load via component-url/renderer-url attributes, not script tags).
+        for (const m of html.matchAll(
+          /(?:src|href|component-url|renderer-url)="(\/_astro\/[^"]+\.js)"/g,
+        )) {
           refs.add(m[1])
         }
         const total = [...refs].reduce(
