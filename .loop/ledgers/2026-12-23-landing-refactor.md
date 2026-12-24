@@ -21,7 +21,7 @@ Append-only. Status table first; evidence pointers below; resume block at the en
 | Route manifest root-sentinel bug | DONE committed | the per-site 12-dot junk route (path.relative(docs, '/') mapped the '/' sentinel; depth-dependent across runners) -- fixed, manifest re-emitted, gate green |
 | Prompt-library versioning protocol | DONE | d2c47619c: .loop/prompts/README.md (bump rules, green-verification gate, changelog) |
 | astro 8 prep | DONE committed | 72852e464: docs/astro-8-prep.md + roadmap day-entry |
-| Track landing pages + hub data layer deep refactor (components, reading-path data) | QUEUED | next session; the route manifest + hub coverage are its safety rails |
+| Hub data layer (items 1-2): the generated Track Directory | LANDED fbc056e88, pipeline in flight | scripts/hub-data.mjs regenerates the marked block in 45 hubs from the content tree (real titles, humanized dirs, counts, start-here links); hub-data --check blocks CI; the boilerplate fixer now skips generated blocks (their repetition is by design); llms refreshed |
 | Deploy verdict on 0e93abc0d | FAILED at the gate, nothing shipped | frontmatter YAML: the fractional title's unquoted colon (run 51245120148; canary/rollout/smoke all skipped). Fixed + contract bumped to v2.1 |
 | Per-track index enrichment (physics x7, maths spine) | DONE committed | 2af1805d6: 10 files, 330 lines, 299 links resolve, frontmatter clean; 12-graduate-analysis skipped (no index file exists) |
 | Deploy verdict on 2af1805d6 | DONE GREEN | run 51247338596: gate -> canary (2) -> rollout (44) -> smoke-urls -> mark-good, all success; smoke: 229 URLs, 0 hard fail, 0 inconclusive |
