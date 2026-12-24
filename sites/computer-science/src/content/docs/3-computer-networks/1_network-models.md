@@ -37,7 +37,7 @@ Communication:
 </div>
 
 **[Encapsulation](/glossary/).** Each layer adds its own header (and possibly trailer) to the data from the layer
-Above, forming a **[protocol](/glossary/) data unit (PDU)**:
+above, forming a **[protocol](/glossary/) data unit (PDU)**:
 
 $$
 \mathrm{Data} \xrightarrow{+\mathrm{th} \mathrm{Segment} \xrightarrow{+\mathrm{nh} \mathrm{Packet} \xrightarrow{+\mathrm{fh}+ft} \mathrm{Frame} \xrightarrow{\mathrm{encode} \mathrm{Bits}}}}

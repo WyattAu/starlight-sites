@@ -25,7 +25,7 @@ Portable but slow -- each instruction dispatch has overhead, and there is no opp
 Optimization across instruction boundaries.
 
 **[JIT compilation](/glossary/)** translates bytecode into native machine code at runtime. The compiled code runs
-At native speed, and the JIT can perform optimizations based on runtime profiling data that a static
+at native speed, and the JIT can perform optimizations based on runtime profiling data that a static
 Compiler (like `javac` or a C++ compiler) cannot see.
 
 The JVM starts by interpreting all methods. As a method is executed repeatedly, the JVM's profiling
