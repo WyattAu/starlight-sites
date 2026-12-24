@@ -425,7 +425,7 @@ jobs:
           node ../../scripts/dist-manifest.mjs --dir dist-1 --out dist-manifest-1.json
           node ../../scripts/dist-manifest.mjs --dir dist --out dist-manifest-2.json
           node ../../scripts/dist-manifest.mjs --compare dist-manifest-1.json dist-manifest-2.json \
-            --src-a dist-1 --src-b dist --diff-out ../determinism-diff || {
+            --src-a dist-1 --src-b dist --diff-out ./determinism-diff || {
             echo "determinism diff found -- see the uploaded artifact"
             exit 1
           }
