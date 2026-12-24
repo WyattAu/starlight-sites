@@ -127,6 +127,9 @@ jobs:
       - name: Config parity validation (ADR-013)
         run: node scripts/lint-config-parity.js
 
+      - name: Gate registry lint (the gate set matches gates.json)
+        run: node scripts/lint-gates.mjs
+
       - name: Shared-asset integrity (sites must match canonical shared/ source)
         run: node scripts/sync-shared.mjs --check
 

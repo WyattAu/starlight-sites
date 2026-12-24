@@ -1,0 +1,354 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "starlight-sites.gate-registry",
+  "updated_at": "2026-12-24T14:31:24Z",
+  "data": {
+    "ci.yml": [
+      {
+        "step": "Biome lint and format check",
+        "cmd": "bunx biome check ."
+      },
+      {
+        "step": "Boilerplate fingerprint (advisory -- de-boilerplating worklist)",
+        "cmd": "node scripts/lint-boilerplate.js"
+      },
+      {
+        "step": "Config parity validation (ADR-013)",
+        "cmd": "node scripts/lint-config-parity.js"
+      },
+      {
+        "step": "Config validation",
+        "cmd": "node scripts/lint-config.js"
+      },
+      {
+        "step": "Content depth validation",
+        "cmd": "node scripts/lint-depth.js"
+      },
+      {
+        "step": "Content validation",
+        "cmd": "node scripts/lint-content.js"
+      },
+      {
+        "step": "Dependency vulnerability audit (bun audit)",
+        "cmd": "bun audit --audit-level moderate --ignore=GHSA-wp8c-jm64-5g84"
+      },
+      {
+        "step": "Derive site list from sites/ directory",
+        "cmd": "echo \"sites=$(node scripts/list-sites.js --slugs)\" >> \"$GITHUB_OUTPUT\""
+      },
+      {
+        "step": "Description validation",
+        "cmd": "node scripts/lint-descriptions.js"
+      },
+      {
+        "step": "Display-math delimiter gate (content)",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-display-math.mjs --check"
+      },
+      {
+        "step": "Duplicate section collapse gate (content)",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-duplicate-blocks.mjs --check"
+      },
+      {
+        "step": "Forward reference detection",
+        "cmd": "node scripts/lint-forward-refs.js"
+      },
+      {
+        "step": "Gate registry lint (the gate set matches gates.json)",
+        "cmd": "node scripts/lint-gates.mjs"
+      },
+      {
+        "step": "Hand-wave detection",
+        "cmd": "node scripts/lint-handwaves.js"
+      },
+      {
+        "step": "Hub coverage gate (every track hub-linked; blocking since the backlog cleared)",
+        "cmd": "node scripts/hub-coverage.mjs --fail-strict"
+      },
+      {
+        "step": "Hub data gate (the generated Track Directory must match the content tree)",
+        "cmd": "node scripts/hub-data.mjs --check"
+      },
+      {
+        "step": "KaTeX / backslash-integrity lint (content)",
+        "cmd": "python3 scripts/check-katex.py"
+      },
+      {
+        "step": "LaTeX corruption detection",
+        "cmd": "node scripts/lint-latex.js"
+      },
+      {
+        "step": "LaTeX parseability gate (content)",
+        "cmd": "node --max-old-space-size=2048 scripts/fix-latex-braces.mjs --check"
+      },
+      {
+        "step": "Link graph analysis (advisory -- broken-link backlog tracked separately)",
+        "cmd": "node --max-old-space-size=1024 scripts/lint-link-graph.js"
+      },
+      {
+        "step": "Link validation",
+        "cmd": "node scripts/lint-links.js"
+      },
+      {
+        "step": "llms.txt freshness (content)",
+        "cmd": "node scripts/generate-llms-txt.js --check"
+      },
+      {
+        "step": "No-emoji lint (code, docs, config)",
+        "cmd": "node scripts/lint-no-emoji.js"
+      },
+      {
+        "step": "PracticeProblem corruption lint (content)",
+        "cmd": "node scripts/lint-practice-components.js"
+      },
+      {
+        "step": "Prose damage lint (content)",
+        "cmd": "python3 scripts/fix-prose-damage.py --check"
+      },
+      {
+        "step": "QC ladder compliance (v1.2 gate -- tags + hint + trap, blocking 100%)",
+        "cmd": "python3 .loop/audit-questions-4c.py"
+      },
+      {
+        "step": "Redirect map gate (sources dead, targets live)",
+        "cmd": "node scripts/lint-redirects.mjs"
+      },
+      {
+        "step": "Responsive-table gate (content)",
+        "cmd": "python3 scripts/wrap-tables.py --check"
+      },
+      {
+        "step": "Route manifest gate (route removals block; additions noted)",
+        "cmd": "node scripts/route-manifest.mjs --check"
+      },
+      {
+        "step": "Shared-asset integrity (sites must match canonical shared/ source)",
+        "cmd": "node scripts/sync-shared.mjs --check"
+      },
+      {
+        "step": "Table shape gate (content)",
+        "cmd": "node --max-old-space-size=2048 scripts/lint-tables.mjs --check"
+      },
+      {
+        "step": "Terminology lint (content)",
+        "cmd": "node scripts/lint-terminology.js"
+      }
+    ],
+    "deploy.yml": [
+      {
+        "step": "Aside directive lint",
+        "cmd": "node scripts/lint-asides.js"
+      },
+      {
+        "step": "Astro config parity validation (ADR-013)",
+        "cmd": "node scripts/lint-config-parity.js"
+      },
+      {
+        "step": "Biome lint and format check (pinned, matching ci.yml and the lockfile)",
+        "cmd": "bunx @biomejs/biome@2.5.15 check ."
+      },
+      {
+        "step": "Boilerplate fingerprint (advisory -- de-boilerplating worklist)",
+        "cmd": "node scripts/lint-boilerplate.js"
+      },
+      {
+        "step": "Config validation",
+        "cmd": "node scripts/lint-config.js"
+      },
+      {
+        "step": "Content depth validation",
+        "cmd": "node scripts/lint-depth.js"
+      },
+      {
+        "step": "Content validation",
+        "cmd": "node scripts/lint-content.js"
+      },
+      {
+        "step": "Course graph validation",
+        "cmd": "python3 scripts/check-course-graph.py"
+      },
+      {
+        "step": "Course map freshness (hub Course Map section)",
+        "cmd": "python3 scripts/gen-course-map.py --check"
+      },
+      {
+        "step": "Description validation",
+        "cmd": "node scripts/lint-descriptions.js"
+      },
+      {
+        "step": "Display-math delimiter gate",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-display-math.mjs --check"
+      },
+      {
+        "step": "Duplicate section collapse gate",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-duplicate-blocks.mjs --check"
+      },
+      {
+        "step": "Frontmatter YAML gate",
+        "cmd": "node --max-old-space-size=1024 scripts/lint-frontmatter-yaml.js"
+      },
+      {
+        "step": "Hand-wave detection",
+        "cmd": "node scripts/lint-handwaves.js"
+      },
+      {
+        "step": "Inline-math interrupt gate (course pages)",
+        "cmd": "python3 scripts/fix-inline-math-interrupts.py --check"
+      },
+      {
+        "step": "LaTeX parseability gate",
+        "cmd": "node --max-old-space-size=2048 scripts/fix-latex-braces.mjs --check"
+      },
+      {
+        "step": "Link graph analysis (advisory -- broken-link backlog tracked separately)",
+        "cmd": "node --max-old-space-size=1024 scripts/lint-link-graph.js"
+      },
+      {
+        "step": "Link validation",
+        "cmd": "node scripts/lint-links.js"
+      },
+      {
+        "step": "llms.txt freshness",
+        "cmd": "node scripts/generate-llms-txt.js --check"
+      },
+      {
+        "step": "MDX parse gate",
+        "cmd": "node --max-old-space-size=1024 scripts/lint-mdx-parse.js"
+      },
+      {
+        "step": "No-emoji lint",
+        "cmd": "node scripts/lint-no-emoji.js"
+      },
+      {
+        "step": "PracticeProblem corruption lint",
+        "cmd": "node scripts/lint-practice-components.js"
+      },
+      {
+        "step": "Prose damage lint",
+        "cmd": "python3 scripts/fix-prose-damage.py --check"
+      },
+      {
+        "step": "Secret pattern scan",
+        "cmd": "node scripts/lint-secrets.js"
+      },
+      {
+        "step": "Shared-asset integrity",
+        "cmd": "node scripts/sync-shared.mjs --check"
+      },
+      {
+        "step": "Site-nav parity validation",
+        "cmd": "node scripts/lint-site-nav-parity.js"
+      },
+      {
+        "step": "Table shape gate",
+        "cmd": "node --max-old-space-size=2048 scripts/lint-tables.mjs --check"
+      },
+      {
+        "step": "Theme validation (WCAG AA composited, Oklab separation)",
+        "cmd": "node scripts/validate-themes.mjs"
+      }
+    ],
+    "check-content-gates.sh": [
+      {
+        "step": "aside directives",
+        "cmd": "node scripts/lint-asides.js"
+      },
+      {
+        "step": "biome",
+        "cmd": "bunx biome check ."
+      },
+      {
+        "step": "content depth",
+        "cmd": "node scripts/lint-depth.js"
+      },
+      {
+        "step": "content validation",
+        "cmd": "node scripts/lint-content.js"
+      },
+      {
+        "step": "cross-site docs prefix",
+        "cmd": "python3 scripts/fix-cross-site-docs-prefix.py --check"
+      },
+      {
+        "step": "cross-site links",
+        "cmd": "node scripts/lint-cross-site-links.js --advisory"
+      },
+      {
+        "step": "description validation",
+        "cmd": "node scripts/lint-descriptions.js"
+      },
+      {
+        "step": "display math delimiters",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-display-math.mjs --check"
+      },
+      {
+        "step": "duplicate sections",
+        "cmd": "node --max-old-space-size=1024 scripts/fix-duplicate-blocks.mjs --check"
+      },
+      {
+        "step": "forward references",
+        "cmd": "node scripts/lint-forward-refs.js"
+      },
+      {
+        "step": "frontmatter YAML",
+        "cmd": "node scripts/lint-frontmatter-yaml.js"
+      },
+      {
+        "step": "generic boilerplate",
+        "cmd": "python3 scripts/fix-generic-boilerplate.py --check"
+      },
+      {
+        "step": "glued code spans",
+        "cmd": "python3 scripts/fix-glued-code-spans.py --check"
+      },
+      {
+        "step": "hand-wave detection",
+        "cmd": "node scripts/lint-handwaves.js"
+      },
+      {
+        "step": "latex corruption",
+        "cmd": "node scripts/lint-latex.js"
+      },
+      {
+        "step": "latex parseability",
+        "cmd": "node --max-old-space-size=2048 scripts/fix-latex-braces.mjs --check"
+      },
+      {
+        "step": "llms.txt freshness",
+        "cmd": "node scripts/generate-llms-txt.js --check"
+      },
+      {
+        "step": "mdx parse",
+        "cmd": "node --max-old-space-size=2048 scripts/lint-mdx-parse.js"
+      },
+      {
+        "step": "no emoji",
+        "cmd": "node scripts/lint-no-emoji.js"
+      },
+      {
+        "step": "prose damage",
+        "cmd": "python3 scripts/fix-prose-damage.py --check"
+      },
+      {
+        "step": "responsive tables",
+        "cmd": "python3 scripts/wrap-tables.py --check"
+      },
+      {
+        "step": "shared-asset integrity",
+        "cmd": "node scripts/sync-shared.mjs --check"
+      },
+      {
+        "step": "table shape",
+        "cmd": "node --max-old-space-size=2048 scripts/lint-tables.mjs --check"
+      },
+      {
+        "step": "template filler",
+        "cmd": "python3 scripts/fix-filler-content.py --check"
+      },
+      {
+        "step": "terminology",
+        "cmd": "node scripts/lint-terminology.js"
+      }
+    ]
+  }
+}
