@@ -2,11 +2,13 @@
 @import "../design/index.css";
 
 /* The content tree is excluded from candidate scanning: tailwind's parallel
-   scan races on prose/code candidates (`.truncate` was extracted from a
-   python variable and flickered between builds -- the determinism gate,
-   run 51520863999). Real styling lives in the design system and components,
-   which stay scanned. @source sits after the imports: CSS requires every
-   @import to precede any other at-rule. */
+   scan races on prose/code candidates -- a utility name was extracted from a
+   python variable in a code block and flickered between builds (the
+   determinism gate, run 51520863999). Real styling lives in the design
+   system and components, which stay scanned. @source sits after the imports:
+   CSS requires every @import to precede any other at-rule. NOTE: this
+   comment deliberately avoids naming any tailwind utility -- this file is
+   itself a scanned source, and a candidate here can flicker the same way. */
 @source not "../../src/content";
 @source not "../../public";
 
