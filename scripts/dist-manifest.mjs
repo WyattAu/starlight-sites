@@ -62,7 +62,7 @@ function emit(dir, out) {
   console.log(`manifest: ${files.length} files -> ${out}`)
 }
 
-function compare(aPath, bPath) {
+function compare(aPath, bPath, opts = {}) {
   const a = JSON.parse(fs.readFileSync(aPath, 'utf8'))
   const b = JSON.parse(fs.readFileSync(bPath, 'utf8'))
   const changed = []
@@ -77,6 +77,25 @@ function compare(aPath, bPath) {
     `determinism: ${changed.length} changed, ${added.length} added, ${removed.length} removed (of ${Object.keys(a).length})`,
   )
   for (const rel of [...changed, ...added, ...removed].slice(0, 10)) console.log(`  ${rel}`)
+  // Export the differing file PAIRS so the nondeterminism is diagnosable
+  // from the CI artifacts without a local rebuild.
+  if (opts.diffOut && opts.srcA && opts.srcB && (changed.length || added.length)) {
+    fs.mkdirSync(opts.diffOut, { recursive: true })
+    for (const rel of [...changed, ...added].slice(0, 5)) {
+      for (const [src, suffix] of [
+        [opts.srcA, 'build1'],
+        [opts.srcB, 'build2'],
+      ]) {
+        const p = path.join(src, rel)
+        if (fs.existsSync(p)) {
+          const out = path.join(opts.diffOut, rel.replace(/\//g, '__') + '.' + suffix)
+          fs.mkdirSync(path.dirname(out), { recursive: true })
+          fs.copyFileSync(p, out)
+        }
+      }
+    }
+    console.log(`diff pairs written to ${opts.diffOut} (up to 5 files x 2 builds)`)
+  }
   if (changed.length || added.length || removed.length) {
     console.error(
       'the build is not deterministic -- investigate before shipping content-order-dependent output',
