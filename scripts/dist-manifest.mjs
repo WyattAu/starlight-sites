@@ -170,10 +170,13 @@ function jsBudget(dir, budgetKb) {
         const refs = new Set()
         // script/preload srcs AND astro-island hydration urls (Solid islands
         // load via component-url/renderer-url attributes, not script tags).
+        // astro-compress strips attribute quotes, so all three spellings
+        // are accepted.
         for (const m of html.matchAll(
-          /(?:src|href|component-url|renderer-url)="(\/_astro\/[^"]+\.js)"/g,
+          /(?:src|href|component-url|renderer-url)=(?:"([^"]+\.js)"|'([^']+\.js)'|([^\s">]+\.js))/g,
         )) {
-          refs.add(m[1])
+          const v = m[1] ?? m[2] ?? m[3]
+          if (v && v.startsWith('/_astro/')) refs.add(v)
         }
         const total = [...refs].reduce(
           (n, r) => n + (astroJs.get(r.slice('/_astro/'.length)) ?? 0),
