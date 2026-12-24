@@ -94,8 +94,22 @@ function compare(aPath, bPath, opts = {}) {
     else if (b[rel] !== hash) changed.push(rel)
   }
   for (const rel of Object.keys(b)) if (!(rel in a)) added.push(rel)
+  // A content-identical RENAME (same normalized hash, different chunk
+  // filename) is benign: the vite CSS chunk hash rides on rule order.
+  // Cancel renames out of added/removed by matching normalized hashes.
+  const removedHashes = new Map(removed.map(rel => [a[rel], rel]))
+  const realAdded = []
+  for (const rel of added) {
+    const match = removedHashes.get(b[rel])
+    if (match !== undefined) {
+      removed.splice(removed.indexOf(match), 1)
+      removedHashes.delete(b[rel])
+    } else {
+      realAdded.push(rel)
+    }
+  }
   console.log(
-    `determinism: ${changed.length} changed, ${added.length} added, ${removed.length} removed (of ${Object.keys(a).length})`,
+    `determinism: ${changed.length} changed, ${realAdded.length} added, ${removed.length} removed (of ${Object.keys(a).length})`,
   )
   for (const rel of [...changed, ...added, ...removed].slice(0, 10)) console.log(`  ${rel}`)
   // Export the differing file PAIRS so the nondeterminism is diagnosable
@@ -126,7 +140,7 @@ function compare(aPath, bPath, opts = {}) {
     }
     console.log(`diff pairs written to ${opts.diffOut} (up to 5 files x 2 builds)`)
   }
-  if (changed.length || added.length || removed.length) {
+  if (changed.length || realAdded.length || removed.length) {
     console.error(
       'the build is not deterministic -- investigate before shipping content-order-dependent output',
     )

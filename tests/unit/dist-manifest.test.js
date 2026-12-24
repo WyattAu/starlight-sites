@@ -112,11 +112,11 @@ describe('dist-manifest: the normalization classes', () => {
     const m2 = path.join(dist, '..', 'm2.json')
     run(['--dir', dist, '--out', m2])
     const r = run(['--compare', m1, m2])
-    // The html reference compares clean (the reader-visible surface); the
-    // css rename still shows as added/removed (the file SET changed) --
-    // the known-benign class, documented.
-    assert.match(r.stdout, /0 changed/)
-    assert.match(r.stdout, /1 added, 1 removed/)
+    // The html reference compares clean AND the content-identical rename
+    // cancels out (same normalized hash, different chunk filename) -- the
+    // known-benign class, by design.
+    assert.equal(r.code, 0)
+    assert.match(r.stdout, /0 changed, 0 added, 0 removed/)
   })
 
   it('a genuinely missing CSS rule fails (the real defect class)', () => {
