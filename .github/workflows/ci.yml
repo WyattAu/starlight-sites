@@ -93,9 +93,8 @@ jobs:
         continue-on-error: true
         run: node --max-old-space-size=1024 scripts/lint-link-graph.js
 
-      - name: Hub coverage (advisory -- per-track hub drift worklist; promote to --fail-strict after cleanup)
-        continue-on-error: true
-        run: node scripts/hub-coverage.mjs
+      - name: Hub coverage gate (every track hub-linked; blocking since the backlog cleared)
+        run: node scripts/hub-coverage.mjs --fail-strict
 
       - name: Hub data gate (the generated Track Directory must match the content tree)
         run: node scripts/hub-data.mjs --check
