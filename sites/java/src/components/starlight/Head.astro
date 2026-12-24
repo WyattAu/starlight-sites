@@ -1,4 +1,5 @@
 ---
+import { execSync } from "node:child_process"
 import ClientRouter from "astro/components/ClientRouter.astro"
 import ErrorCapture from './ErrorCapture.astro'
 import JsonLd from './JsonLd.astro'
@@ -14,10 +15,21 @@ const description = entry?.data?.description || 'Free study notes, revision guid
 const site = 'https://wyattsnotes.wyattau.com';
 const pageUrl = Astro.url.href;
 
-// Get the current date for schema fallback
-const currentDate = new Date().toISOString();
+// Deterministic date fallback: the HEAD commit time, never the wall clock.
+// `new Date()` at build time stamped every page with its own build moment --
+// two builds of the same commit produced different HTML (the determinism
+// gate caught it: 146 pages, run 51488460587). The commit time is constant
+// per commit, which is also the honest semantic ("published as of this
+// build"). Without git, the fields are omitted -- JSON-LD is valid without
+// them.
+let headCommitIso: string | undefined
+try {
+  headCommitIso = execSync('git log -1 --format=%cI', { encoding: 'utf8' }).trim()
+} catch {
+  headCommitIso = undefined
+}
 
-// Use frontmatter dates if available, otherwise fallback to current date.
+// Use frontmatter dates if available, otherwise the commit-time fallback.
 // `date`/`datePublished`/`dateModified` are content frontmatter fields not
 // present in Starlight's generated entry type, hence the narrow cast.
 const frontmatterDates = entry?.data as {
@@ -25,8 +37,8 @@ const frontmatterDates = entry?.data as {
   dateModified?: string
   date?: string
 }
-const datePublished = frontmatterDates.datePublished || frontmatterDates.date || currentDate;
-const dateModified = frontmatterDates.dateModified || frontmatterDates.date || currentDate;
+const datePublished = frontmatterDates.datePublished || frontmatterDates.date || headCommitIso
+const dateModified = frontmatterDates.dateModified || frontmatterDates.date || headCommitIso
 
 // Determine the site name from the URL
 const urlParts = new URL(pageUrl).hostname.split('.');

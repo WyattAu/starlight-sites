@@ -84,8 +84,12 @@ export function generateArticleSchema(props: ArticleSchemaProps) {
     },
     url: props.url,
     image: props.image,
-    datePublished: props.datePublished ?? new Date().toISOString(),
-    dateModified: props.dateModified ?? new Date().toISOString(),
+    // Deterministic: omit when absent. The wall-clock fallback stamped every
+    // page with its build moment -- two builds of one commit produced
+    // different HTML (the determinism gate, run 51488460587). schema.org's
+    // Article is valid without dates.
+    ...(props.datePublished ? { datePublished: props.datePublished } : {}),
+    ...(props.dateModified ? { dateModified: props.dateModified } : {}),
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': props.url,
