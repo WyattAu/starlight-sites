@@ -95,13 +95,13 @@ describe('JSON-LD structured-data generators', () => {
       expect(schema.publisher.name).toBe("Wyatt's Notes")
     })
 
-    it('defaults datePublished/dateModified to ISO 8601', () => {
+    it('omits datePublished/dateModified when absent (deterministic builds)', () => {
       const schema = generateArticleSchema({ headline: 'H', description: 'D' })
-      // ISO 8601: YYYY-MM-DDTHH:MM:SS...
-      expect(schema.datePublished).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/)
-      expect(schema.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}/)
-      // Should be parseable as a valid date.
-      expect(new Date(schema.datePublished).toString()).not.toBe('Invalid Date')
+      // The wall-clock default stamped every page with its build moment --
+      // two builds of one commit produced different HTML (the determinism
+      // gate). schema.org Article is valid without dates.
+      expect(schema.datePublished).toBeUndefined()
+      expect(schema.dateModified).toBeUndefined()
     })
 
     it('respects explicit datePublished override', () => {
