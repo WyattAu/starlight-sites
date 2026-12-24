@@ -1,0 +1,146 @@
+#!/usr/bin/env node
+
+// dist-manifest.mjs -- build-determinism probe + JS budget (items 35/44).
+//
+// MODES:
+//   --dir dist --out m.json        emit a manifest: {path: sha256} for every
+//                                  file in a build output directory (content
+//                                  hashes only -- no timestamps, so two
+//                                  builds of the same commit are comparable
+//                                  across machines)
+//   --compare a.json b.json        diff two manifests: changed/added/removed
+//                                  counts plus the first offenders. Exit 1 on
+//                                  any difference (determinism gate).
+//   --dir dist --budget-kb N       JS budget report: per-page JavaScript =
+//                                  the unique set of _astro/*.js files the
+//                                  page's HTML references (scripts + module
+//                                  preloads). Reports the heaviest pages;
+//                                  exit 1 when a page exceeds the budget.
+//
+// The determinism probe runs twice on the canary build (same runner, same
+// commit): a content-order-dependent chunk hash or a nondeterministic
+// transform shows up as a diff. The JS budget is measure-first: run it as a
+// report, read the numbers, then set the budget and flip it blocking.
+
+import crypto from 'node:crypto'
+import fs from 'node:fs'
+import path from 'node:path'
+
+function parseArgs(argv) {
+  const args = {}
+  for (let i = 2; i < argv.length; i++) {
+    if (argv[i] === '--dir') args.dir = argv[++i]
+    else if (argv[i] === '--out') args.out = argv[++i]
+    else if (argv[i] === '--compare') args.compare = [argv[++i], argv[++i]]
+    else if (argv[i] === '--budget-kb') args.budgetKb = Number(argv[++i])
+    else throw new Error(`unknown argument: ${argv[i]}`)
+  }
+  return args
+}
+
+function walk(dir, base = dir, out = []) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name)
+    if (e.isDirectory()) walk(p, base, out)
+    else {
+      const rel = path.relative(base, p).split(path.sep).join('/')
+      const buf = fs.readFileSync(p)
+      out.push([rel, crypto.createHash('sha256').update(buf).digest('hex'), buf.length])
+    }
+  }
+  return out
+}
+
+function emit(dir, out) {
+  const files = walk(dir)
+  const manifest = {}
+  for (const [rel, hash] of files) manifest[rel] = hash
+  fs.writeFileSync(out, JSON.stringify(manifest, null, 2))
+  console.log(`manifest: ${files.length} files -> ${out}`)
+}
+
+function compare(aPath, bPath) {
+  const a = JSON.parse(fs.readFileSync(aPath, 'utf8'))
+  const b = JSON.parse(fs.readFileSync(bPath, 'utf8'))
+  const changed = []
+  const added = []
+  const removed = []
+  for (const [rel, hash] of Object.entries(a)) {
+    if (!(rel in b)) removed.push(rel)
+    else if (b[rel] !== hash) changed.push(rel)
+  }
+  for (const rel of Object.keys(b)) if (!(rel in a)) added.push(rel)
+  console.log(
+    `determinism: ${changed.length} changed, ${added.length} added, ${removed.length} removed (of ${Object.keys(a).length})`,
+  )
+  for (const rel of [...changed, ...added, ...removed].slice(0, 10)) console.log(`  ${rel}`)
+  if (changed.length || added.length || removed.length) {
+    console.error(
+      'the build is not deterministic -- investigate before shipping content-order-dependent output',
+    )
+    process.exit(1)
+  }
+}
+
+// Per-page JS: the unique _astro JS files the page pulls in (script src +
+// modulepreload links), summed. The page's own inline scripts are not
+// counted (they are content, and tiny relative to the bundle).
+function jsBudget(dir, budgetKb) {
+  const astroJs = new Map()
+  const jsDir = path.join(dir, '_astro')
+  if (fs.existsSync(jsDir)) {
+    for (const e of fs.readdirSync(jsDir)) {
+      if (!e.endsWith('.js')) continue
+      astroJs.set(e, fs.statSync(path.join(jsDir, e)).size)
+    }
+  }
+  const pages = []
+  const walkHtml = d => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name)
+      if (e.isDirectory()) walkHtml(p)
+      else if (e.name.endsWith('.html')) {
+        const html = fs.readFileSync(p, 'utf8')
+        const refs = new Set()
+        for (const m of html.matchAll(/(?:src|href)="(\/_astro\/[^"]+\.js)"/g)) {
+          refs.add(m[1])
+        }
+        const total = [...refs].reduce(
+          (n, r) => n + (astroJs.get(r.slice('/_astro/'.length)) ?? 0),
+          0,
+        )
+        pages.push({ page: path.relative(dir, p), total, refs: refs.size })
+      }
+    }
+  }
+  walkHtml(dir)
+  pages.sort((a, b) => b.total - a.total)
+  const limit = budgetKb * 1024
+  const over = pages.filter(p => limit && p.total > limit)
+  console.log(`js budget: ${pages.length} pages, heaviest:`)
+  for (const p of pages.slice(0, 8)) {
+    console.log(`  ${(p.total / 1024).toFixed(1).padStart(8)} KB  ${p.page} (${p.refs} bundles)`)
+  }
+  if (budgetKb) {
+    console.log(`budget: ${budgetKb} KB/page -- ${over.length} over`)
+    if (over.length) {
+      for (const p of over.slice(0, 5))
+        console.error(`OVER  ${(p.total / 1024).toFixed(1)} KB  ${p.page}`)
+      process.exit(1)
+    }
+  } else {
+    console.log('report-only (no --budget-kb set yet -- read the numbers first)')
+  }
+}
+
+function main() {
+  const args = parseArgs(process.argv)
+  if (args.compare) return compare(...args.compare)
+  if (args.out) return emit(args.dir, args.out)
+  if (args.budgetKb !== undefined || args.dir) return jsBudget(args.dir, args.budgetKb)
+  throw new Error(
+    'pass --dir/--out to emit, --compare to diff, or --dir [--budget-kb] for the JS report',
+  )
+}
+
+main()
