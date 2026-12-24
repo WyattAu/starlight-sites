@@ -97,6 +97,9 @@ jobs:
         continue-on-error: true
         run: node scripts/hub-coverage.mjs
 
+      - name: Hub data gate (the generated Track Directory must match the content tree)
+        run: node scripts/hub-data.mjs --check
+
       - name: Route manifest gate (route removals block; additions noted)
         run: node scripts/route-manifest.mjs --check
 

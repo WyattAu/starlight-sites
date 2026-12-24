@@ -86,20 +86,35 @@ def count_body_lines(content: str) -> int:
 
 
 def blocks(text: str):
-    """Yield (start, end, joined) for blank-line separated blocks outside fences."""
+    """Yield (start, end, joined) for blank-line separated blocks outside fences.
+
+    Generated marker blocks (hub-data) are load-bearing build output, the
+    same as fences: their paragraphs repeat by design across every hub, which
+    is exactly the fingerprint this fixer removes. Never a candidate.
+    """
     lines = text.split("\n")
     in_fence = False
+    in_generated = False
     start = None
     cur: list[str] = []
     for i, line in enumerate(lines):
         s = line.strip()
+        if "hub-data:start" in s:
+            if cur:
+                yield start, i, "\n".join(cur).strip()
+                cur = []
+            in_generated = True
+            continue
+        if s == "<!-- hub-data:end -->" or (in_generated and "hub-data:end" in s):
+            in_generated = False
+            continue
         if s.startswith("```") or s.startswith("~~~"):
             in_fence = not in_fence
             if cur:
                 yield start, i, "\n".join(cur).strip()
                 cur = []
             continue
-        if in_fence:
+        if in_fence or in_generated:
             continue
         if not s:
             if cur:
