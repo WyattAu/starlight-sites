@@ -1,16 +1,20 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
 @import "../design/index.css";
 
-/* The content tree is excluded from candidate scanning: tailwind's parallel
-   scan races on prose/code candidates -- a utility name was extracted from a
-   python variable in a code block and flickered between builds (the
-   determinism gate, run 51520863999). Real styling lives in the design
-   system and components, which stay scanned. @source sits after the imports:
-   CSS requires every @import to precede any other at-rule. NOTE: this
-   comment deliberately avoids naming any tailwind utility -- this file is
-   itself a scanned source, and a candidate here can flicker the same way. */
-@source not "../../src/content";
-@source not "../../public";
+/* Automatic source detection is OFF: it would also scan the content layer's
+   virtual modules, where prose candidates flicker between builds -- a
+   utility was extracted from a python variable in a code block and
+   dropped/readded nondeterministically (the determinism gate, run
+   51520863999). Explicit sources cover the real class usage: the synced
+   shared components, the starlight overrides and the pages. The content
+   tree carries no tailwind classes; its styling is the design system.
+   @source sits after the imports: CSS requires every @import to precede any
+   other at-rule, and this file is itself a scanned source, so it must not
+   name utilities. */
+@source "../../components/**/*.{astro,tsx,ts,css}";
+@source "../../pages/**/*";
+@source "../../layouts/**/*";
+@source "../../styles/**/*";
 
 /* === Custom Utilities === */
 @layer utilities {
