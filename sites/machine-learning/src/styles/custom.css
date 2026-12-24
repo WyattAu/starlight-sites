@@ -1,15 +1,14 @@
 @import "tailwindcss";
+@import "../design/index.css";
 
 /* The content tree is excluded from candidate scanning: tailwind's parallel
    scan races on prose/code candidates (`.truncate` was extracted from a
    python variable and flickered between builds -- the determinism gate,
    run 51520863999). Real styling lives in the design system and components,
-   which stay scanned. */
+   which stay scanned. @source sits after the imports: CSS requires every
+   @import to precede any other at-rule. */
 @source not "../../src/content";
 @source not "../../public";
-
-/* Shared design system (tokens, base, components) */
-@import "../design/index.css";
 
 /* === Custom Utilities === */
 @layer utilities {
