@@ -32,6 +32,9 @@ function parseArgs(argv) {
     if (argv[i] === '--dir') args.dir = argv[++i]
     else if (argv[i] === '--out') args.out = argv[++i]
     else if (argv[i] === '--compare') args.compare = [argv[++i], argv[++i]]
+    else if (argv[i] === '--diff-out') args.diffOut = argv[++i]
+    else if (argv[i] === '--src-a') args.srcA = argv[++i]
+    else if (argv[i] === '--src-b') args.srcB = argv[++i]
     else if (argv[i] === '--budget-kb') args.budgetKb = Number(argv[++i])
     else throw new Error(`unknown argument: ${argv[i]}`)
   }
@@ -135,7 +138,13 @@ function jsBudget(dir, budgetKb) {
 
 function main() {
   const args = parseArgs(process.argv)
-  if (args.compare) return compare(...args.compare)
+  if (args.compare) {
+    return compare(args.compare[0], args.compare[1], {
+      diffOut: args.diffOut,
+      srcA: args.srcA,
+      srcB: args.srcB,
+    })
+  }
   if (args.out) return emit(args.dir, args.out)
   if (args.budgetKb !== undefined || args.dir) return jsBudget(args.dir, args.budgetKb)
   throw new Error(
