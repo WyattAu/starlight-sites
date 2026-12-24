@@ -81,14 +81,16 @@ function compare(aPath, bPath, opts = {}) {
   // from the CI artifacts without a local rebuild.
   if (opts.diffOut && opts.srcA && opts.srcB && (changed.length || added.length)) {
     fs.mkdirSync(opts.diffOut, { recursive: true })
-    // Non-HTML first: the asset pairs (CSS chunk hashes) carry the variance
-    // signal that HTML pairs only reference.
+    // Renamed-hash pairs (added/removed) first -- they are the variance
+    // signal; then non-HTML changed; then the HTML pages that reference
+    // them. Removed files exist only in build 1; added only in build 2.
     const ordered = [
+      ...added,
+      ...removed,
       ...changed.filter(c => !c.endsWith('.html')),
       ...changed.filter(c => c.endsWith('.html')),
-      ...added,
     ]
-    for (const rel of ordered.slice(0, 8)) {
+    for (const rel of ordered.slice(0, 10)) {
       for (const [src, suffix] of [
         [opts.srcA, 'build1'],
         [opts.srcB, 'build2'],
