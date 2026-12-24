@@ -3566,7 +3566,7 @@ One Euler path: $1 \to 2 \to 3 \to 4 \to 5 \to 3 \to 1 \to 5$. All 7 edges are u
 </details>
 
 **[Algorithm](/glossary/) (Hierholzer's).** To find an Euler circuit: start at any vertex, follow unused edges
-Until returning to the start. If unused edges remain, find a vertex on the current circuit with
+until returning to the start. If unused edges remain, find a vertex on the current circuit with
 Unused edges, find a subtour, and splice it in. Repeat until all edges are used.
 
 :::caution
@@ -18008,7 +18008,7 @@ Communication:
 </div>
 
 **[Encapsulation](/glossary/).** Each layer adds its own header (and possibly trailer) to the data from the layer
-Above, forming a **[protocol](/glossary/) data unit (PDU)**:
+above, forming a **[protocol](/glossary/) data unit (PDU)**:
 
 $$
 \mathrm{Data} \xrightarrow{+\mathrm{th} \mathrm{Segment} \xrightarrow{+\mathrm{nh} \mathrm{Packet} \xrightarrow{+\mathrm{fh}+ft} \mathrm{Frame} \xrightarrow{\mathrm{encode} \mathrm{Bits}}}}
@@ -37420,7 +37420,7 @@ Communication:
 </div>
 
 **[Encapsulation](/glossary/).** Each layer adds its own header (and possibly trailer) to the data from the layer
-Above, forming a **[protocol](/glossary/) data unit (PDU)**:
+above, forming a **[protocol](/glossary/) data unit (PDU)**:
 
 \mathrm{Data} \xrightarrow{+\mathrm{th} \mathrm{Segment} \xrightarrow{+\mathrm{nh} \mathrm{Packet} \xrightarrow{+\mathrm{fh}+ft} \mathrm{Frame} \xrightarrow{\mathrm{encode} \mathrm{Bits}}}}
 
