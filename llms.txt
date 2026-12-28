@@ -1,0 +1,10 @@
+# starlight-sites
+
+> Single source of truth for how to work in this monorepo. Read before running anything.
+
+- [AGENTS.md](AGENTS.md)
+- [CONTENT_STANDARD.md](CONTENT_STANDARD.md)
+- [definition-of-done.md](docs/definition-of-done.md)
+- [package.json](package.json)
+- [packages](packages/)
+- [sites](sites/)
