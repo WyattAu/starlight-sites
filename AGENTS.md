@@ -76,3 +76,14 @@ site copies fail the gate's Shared-asset integrity check.
    sidebar slug without content, KV quota (10048; benign, exit 0).
 4. Rollout failures deploy nothing beyond canary; last-good tag is
    untouched unless canary itself shipped.
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Hard rules and known traps | `AGENTS.md` |
+| Content rules | `CONTENT_STANDARD.md` |
+| Package manifest | `package.json` |
+| Site sources | `sites/` |
+| Shared packages | `packages/` |
+| Completion gate | `docs/definition-of-done.md` |
